@@ -248,3 +248,23 @@ structure Lambda < Gamma_6 < Delta(2,3,8). This is the planned next step.
 (Peschmann, Cipollini), per-square-class finiteness (Asiryan), the L-function of the cuboid
 surface (Horie-Yamauchi). The question of which curves of genus <= 1 lie on the cuboid
 surface is still open in the literature.
+
+## Addendum (iteration 2): funnel extended to c ≤ 100
+
+`scripts/run_funnel.py 100` (run time about 45 min) gave these counts, stored in `results/funnel100.json`:
+
+| layer | survivors |
+|---|---|
+| everywhere locally solvable | 6573 |
+| after Fermat layer | 4800 |
+| after level-2 descent | 1513 |
+| after mirror certificate | 221 |
+| **open** | **39** |
+
+Consistency checks:
+- The layer assigned to each class is invariant under the relabelling group.
+- Every class with c ≤ 60 gets the same verdict as in `funnel60.json`.
+
+The 39 open classes form 11 relabelling orbits (one representative each):
+(1,17,15), (1,82,5), (1,97,65), (14,33,65), (15,11,61), (3,35,37), (31,82,59),
+(31,82,83), (37,38,77), (37,65,33), (87,83,13).
