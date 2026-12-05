@@ -75,6 +75,9 @@ because Delta(2,3,8) is maximal. Since Lambda is normal in Delta, p_2 = phi_gamm
 The image of W in X(8)^2 is then the graph of phi_gamma, and W maps birationally onto it, so a = deg p_1 = 1. QED.
 
 ## Remarks
+- Relation to the literature (`02_literature.md`, second check): Stoll–Testa Lemma 7.7 gives only
+  C.E >= 8 for non-conic rational curves, i.e. it excludes M = 6. This theorem excludes the whole étale family M = 2a+4.
+  No prior use of this Hecke-density argument was found.
 - The density identity N/(24a) = r/psi is the "fixed-point" heuristic of the addendum to
   `01_verification_report.md`, now exact.
 - Only the **unramified** case is settled. The general case 2 max(a,b) + 4 < M is still open.

@@ -20,3 +20,21 @@ Takeaways:
   c_j <= B) is a different, complementary family.
 - Our "Fermat layer" uses the same congruent-number curves E_n that Paulsen-West use, but
   with n = 2c1c2, c1c3, c2c3 instead of N = sf(abcg/2).
+
+## Second check (2026-12-05, 23:40): prior work on the next directions
+
+Sources read directly: Stoll–Testa v3 (PDF text, sections 4 and 7). Sources read only through
+summaries: Freitag–Salvati Manni and Garcia-Fritz–Urzúa (arXiv HTML), and the yachi/lean-playground README and PRs.
+
+| Source | What it proves about curves on the surface | Relation to `03_unramified_rational_curves.md` |
+|---|---|---|
+| Stoll–Testa 1009.0388v3 (Math. Comp. 2026), Lemma 7.6–7.7 | Lifts a curve to the double cover Y=(X(8)xX(8))/G0+, which fibres over a genus-2 curve. Genus-2 curves on Y are the 32 conic lifts (centraliser of G0 in Aut X(8) has order 32). A non-conic rational curve has C.E >= 8. All curves of degree <= 6 are classified. Question 7.5 (are all genus <= 1 curves in the known 140?) is **open**. | Their argument excludes only the case M = 6. Ours excludes every M = 2a+4 with both projections étale, a >= 2. **Not implied.** The last step (graph of an automorphism) is the same idea as their centraliser count. |
+| Freitag–Salvati Manni 1303.6495, Thm 3.1 | B = (H x H)/Δ(4,8) with Γ[8] in SL2(Z). Unibranch curves have degree d <= 176 + 16g. The proof counts zeros of theta tensors; no Hecke correspondences. | Different method. They use the cusped SL2(Z) uniformisation; we need the cocompact Δ(2,3,8) one, because p_2 need not send p_1-cusps to cusps. |
+| Garcia-Fritz–Urzúa 1804.07671 | Vojta/ω-integral curves. Genus <= 1 curves meet >= 2 singular points; deg C <= 4g + 44 if C is smooth at the nodes; rational C.E >= 8. | Different method, weaker for our case. |
+| yachi/lean-playground (Lean, Oct–Nov 2026, Claude-generated) | Elementary Lean proofs, using ξ=(a+g)/(b−ic): λ ≠ 1, three distinct X(8) characters, congruent-number links, fibre descents; 2-descent on E_N reduced to an open "QuarterFree" condition. | Same square-class starting point. **No** twist-class funnel, no Selmer sets over Q(i), no rational-curve or non-isogeny results. |
+| Ramsden–Sharipov 1303.0765 | 2- and 3-descent on two parametric families of elliptic curves | Body not readable; different families (Sharipov's programme). |
+
+Conclusions:
+- I found no prior use of the Hecke/commensurator argument on Δ(2,3,8). The unramified-case theorem appears new, but it still needs review.
+- The general (ramified) case is equivalent to part of Stoll–Testa Question 7.5, which is open.
+- The searches for the odd-degree isogeny gap found nothing relevant. A targeted check (e.g. Q-curves / CM twists over Q(i)) is still to do.
