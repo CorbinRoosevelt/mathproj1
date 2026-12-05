@@ -73,3 +73,31 @@ obstruction anywhere.
   quotients over ℚ(ζ₇)⁺. One such quotient is H₇ = F(P,Q) with P = xy, Q = x²+xy+y², and
   F(P,Q) = P³+3P²Q−4PQ²+Q³, the norm form of ℚ(ζ₇)⁺. These would need Jacobian rank
   bounds. PARI cannot do those, and this environment has no Magma.
+
+## Round 1 of the autonomous loop: p = 11, and why the pattern is not deep
+`scripts/sfltsel.py` is a generic version of the sieve. The twist → residue-symbol map is
+linear, so the sieve is a matrix computation.
+- It reproduces p = 7 exactly.
+- For p = 11 (h = 1, 2·11⁵ = 322,102 twists, q ≤ 400): after the q-sieve 8 classes remain.
+  The p-adic test kills 4 of them, and the survivors are again exactly 1, ζ, 1+ζ and 1−ζ.
+  (bnfinit with flag 1; not certified for p = 11.)
+
+**Why it happens.** P¹(F₂) = {(1:0), (0:1), (1:1)} and P¹(F₃) = P¹(F₂) ∪ {(1:−1)}. Modulo 2
+and modulo 3, every (x, y) reduces to a trivial point. The residue-symbol conditions at the
+primes above 2 and 3 therefore force μ to agree with trivial classes t₂ and t₃ on the
+respective symbol kernels. The impostor survivors look like mismatched pairs t₂ ≠ t₃, and the
+p-adic (Kummer-congruence) condition kills them.
+
+Whether this pins μ down for general p depends on whether U/U^p injects into the residue
+symbols at the primes above {2, 3, …}. That is a question of the Kummer–Vandiver–Furtwängler
+type about power residues of units, and it is not uniform in p.
+
+**Verdict (decision).** This track does not lead to a uniform proof.
+1. The local part is the classical local theory in modern "Selmer set" language. Its uniform
+   version is a known-hard question about units.
+2. The global part, (A)–(C), is a separate Chabauty problem for each p. That would be a
+   case-by-case proof of an infinite family, which we excluded.
+3. FLT₇ (indeed FLT for every regular p) already has an elliptic-free proof (Kummer). So
+   SFLT₇ alone adds nothing to FLT.
+
+SFLT₇ is parked. It is a fine standalone Diophantine target, but not on the path to FLT.
