@@ -58,3 +58,24 @@ which is specific to Z.
    for a fresh global ingredient: the Arakelov/Faltings-height identity for CM abelian
    varieties (averaged Colmez, now a theorem) applied to the Fermat-quotient CM Jacobians
    with a rational point. Screen it against barrier 2 and abc (5b) first.
+
+## Closed in round 4
+- McCallum's obstruction eigenspace: it is ω^{t_j}, with t_j the twists of the integral
+  Mordell–Weil lattice. That is circular and forces no parity (barrier 5a).
+- Faltings heights / Colmez: barrier 5b. Test (v) analysis: notes/round4.md §C.
+
+## Queue for round 5: the Catalan → FLT transfer gap
+Mihăilescu's proof of Catalan (2002–04) is a **successful, uniform, elliptic-free cyclotomic
+proof** of a two-exponent equation. Ingredients:
+- Stickelberger annihilation;
+- Thaine's theorem for the q-part of Cl(Q(ζ_p)^+), with q ≠ p ("tame");
+- double-Wieferich conditions;
+- archimedean smallness of ζ/x.
+
+Task:
+1. List each step and test whether FLT supplies the same input.
+2. The candidate gaps are (a) tame q ≠ p versus wild q = p, and (b) archimedean smallness.
+   In FLT the relative smallness is only about (x/y)^p/p.
+3. Literature check: Bilu's Bourbaki exposés, the Bilu–Bugeaud–Mignotte book, and
+   Mihăilescu's remarks on FLT. Is the transfer failure documented? Look for a reasonable
+   step nobody seems to have tried.
