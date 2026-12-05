@@ -13,7 +13,10 @@ Each round ends by updating this file. Criteria for choosing what to try next:
 - **SFLT₇ descent.** Parked (round 1). The local part is classical; the global part is
   per-p Chabauty.
 
-## Queue for round 2
+## Closed in round 2
+- AHBF / Krasner / Thaine-style density routes: barrier 2 (`notes/ahbf-frontier.md`).
+
+## Queue for round 2 (done)
 1. **Map the elliptic-free uniform frontier**, with exact statements and where each method
    stops:
    - Adleman–Heath-Brown–Fouvry: first case for infinitely many p (sieve plus Sophie
@@ -25,3 +28,15 @@ Each round ends by updating this file. Criteria for choosing what to try next:
    statement plus a complementary criterion. Check that nobody has already combined them.
 3. **Drop anything that needs Vandiver's conjecture**, or the absence of primes that are
    Wieferich to many bases at once.
+
+## Queue for round 3 (screen against the brief's barrier map FIRST)
+Candidate: Fontaine–Schoof-type nonexistence ("no finite flat group schemes / abelian varieties
+over Z[1/N]"), via discriminant bounds, applied to the p-torsion of a *higher-dimensional*
+Frey-type variety. This is allowed by the brief: no modularity. It uses Minkowski/Odlyzko,
+which is specific to Z.
+- Known obstruction to check: Fontaine's bound on the root discriminant, rd < p^{1+1/(p-1)},
+  grows with p, while Odlyzko's lower bounds are constant (about 22.3, or 44.7 under GRH).
+  So this works only for small p.
+- The question: does extra structure (an RM/CM action; ordinary at p; the RM field
+  Q(zeta_p)^+) let one pass to a subquotient whose field has p-independent root
+  discriminant? If not, close it quickly.
