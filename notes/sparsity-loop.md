@@ -78,8 +78,8 @@ Since φ_m(t) = Σ_i S(m,i) i! t^i (1−t)^{p−1−i}, and Σ_i S(m,i) i! t^i (
 **φ_m(t) = t (1−t)^{p−1−m} A_m(t) in F_p[t].** So for t ∉ {0,1}: φ_m(t) = 0 ⇔ A_m(t) ≡ 0 (mod p).
 
 The target becomes:
-> **(E)** No t ∈ F_p \ {0, ±1} is a root mod p of more than about p/4 of the odd-index Eulerian polynomials
-> A_3, A_5, …, A_{p−2}. Taking the max over the S₃-orbit of t is allowed.
+> **(E)** No t ∈ F_p \ {0, ±1} is a root mod p of more than about p/4 of the **even**-index Eulerian polynomials
+> A_2, A_4, …, A_{p−3}. (Slot n ↔ m = p−1−2n. *Corrected in the patterns round: an earlier draft said odd index.*) Taking the max over the S₃-orbit of t is allowed.
 
 (E) would prove the first case of FLT. Over ℚ, consecutive Eulerian polynomials have interlacing
 real roots and are coprime, so every common root mod p is a divisor of a resultant: an "accident",
@@ -130,6 +130,9 @@ with probability about 1/p, which matches the data. Nothing forces these acciden
    Beyond √p needs a pointwise input on the arithmetic of the coefficients, which is (E) itself.
 5. **No new algebraic rigidity:** neither the Eulerian recurrence (round 3) nor the characteristic-0 lift
    (Gras's Mirimanoff sums, which vanish exactly) supplies any.
+
+*(Round 3's consec.py used odd m, the wrong parity. The conclusion, no rigidity, is re-confirmed with even m in
+notes/patterns-and-cyclosplit.md.)*
 
 **Verdict:** the question is open. Every attack examined here reduces to proving that mod-p
 "accidents" are rare pointwise. That is the Vandiver/Kummer-type obstruction (barrier 5a/2),
