@@ -24,6 +24,7 @@ infinite family, which is excluded.
 | 13 | Faltings height / averaged Colmez | Needs a point-dependent family, so a height-vs-conductor inequality | 5b | round4.md |
 | 14 | "Specific to ℤ": H¹(ℤ, μ_p) = 0 | Fully used by Barlow–Abel; the next level (group schemes over ℤ) is either small-p or Serre level-1 (modularity) | per-p / 5c | round4.md §C |
 | 15 | Mihăilescu's Catalan method → FLT | Needs q ≠ p (unramified; root count p−1 > q−1) and Runge smallness |t| < (cp)^{−p/2}; FLT is wild and balanced | 5a + no archimedean smallness | round5-catalan-transfer.md |
+| 16 | Kummer–Mirimanoff count N(t) > i(p) (first case) | Needs, for every t, that ≥ p/4 incomplete Gauss-type sums Σ k^{−2n} t^k are nonzero mod p (sparsity of the polynomial interpolating k ↦ t^k). Known sparsity bounds are around √p at best; no bound on N(t) at all is known. A Quême equivalence identifies N(t) with the degree of a Galois minimal polynomial on one ideal class, which is again the class-group eigenspace structure | 5a (pointwise mod-p nonvanishing) | eichler-gap.md |
 
 ## The pattern
 Every route that is uniform in p and elliptic-free lands in one of two places:
