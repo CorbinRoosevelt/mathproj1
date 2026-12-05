@@ -1,5 +1,15 @@
 # Step 8 (L(ψ,1) ≠ 0, equivalently rank J₀(ℚ) = 0): what descent can and cannot do
 
+> **CORRECTION (supersedes the conjectural Bernoulli criterion below, which is FALSE).**
+> Local analysis at `p`: `J₀` has potentially good reduction with all layers of Raynaud slope
+> `1/2`, so a unit eigencomponent of level `c` is in the flat image iff `c ≥ p/2`. Every
+> `c ≡ 2 (mod 6)` with `(p+1)/2 ≤ c ≤ p-1` then contributes a forced cyclotomic-unit class to
+> the π-Selmer group: `N_p = #{c ≡ 2 (6) : (p+1)/2 ≤ c ≤ p-1}` classes, which is never `0` for
+> `p ≥ 13`. `N_p` is even for `p ≡ 1, 7 (mod 24)` and odd for `p ≡ 13, 19 (mod 24)`, i.e. it has
+> the parity of the root number. `N_7 = 0` (`X₀(49)`, rank 0), `N_19 = 1` (rank 1).
+> The forced classes are real: **`J₀(ℚ)` is infinite for all `p ∉ {7,13,37}`**. See
+> `rank-positive.md`.
+
 ## A precise descent bound (proved, given Theorem A's setup)
 
 **θ is ϖ⁻¹.** `J₀[𝔭] ⊂ Jac(C)[𝔭 O_K] = Jac(C)[λ³]`, whose layers are `1, ϖ⁻¹, ϖ⁻²`.

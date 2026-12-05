@@ -97,3 +97,14 @@ Status keys: **[Lean]** machine-checked · **[Lit]** checked against the source 
   `P₀`, which replaces non-hyperellipticity. **[Num]** The gaps at `P₀` for `p = 31` are
   `{1, 2, 3, 4, 8}`.
 - **Corollary C:** for `p ≡ 1 (mod 6)`, `p > 7`: `J₀(ℚ)` finite ⇒ `C'(ℚ) = {P₀}` ⇒ `FLT_p`.
+
+## The main line is vacuous (`notes/rank-positive.md`)
+
+- **[Lean]** `GapFour.gap_four_orbit`: `4` is a gap at `P₀` for every prime `p > 8` with
+  `ω²+ω+1 = 0`, `p ∉ {13, 37}`. **[Num]** The exceptions below 3000 are exactly `7, 13, 37`.
+- **[Hand]** With torsion exponent `| 2`, `D = Q₁'+Q₂'-2P₀` (branch points of `C → C'`, over
+  `x² - x + 1 = 0`) has infinite order. **[Num]** The fixed points of ρ are confirmed
+  (`scripts/fixpts.py`).
+- **[Hand]** Local descent: there are `N_p` forced Selmer classes, with parity equal to the root
+  number, and they are consistent with `p = 7, 19`. The earlier Bernoulli criterion is false.
+- Consequence: `J₀(ℚ)` is infinite, so the conditional theorem is vacuous.

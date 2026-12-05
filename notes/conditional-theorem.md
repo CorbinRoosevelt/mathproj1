@@ -1,5 +1,10 @@
 # The conditional theorem, assembled
 
+> **STATUS: VACUOUS.** `rank-positive.md` proves that `J₀(ℚ)` is infinite for every
+> `p ≡ 7 (mod 24)`, `p ≥ 31` (indeed every `p ≡ 1 (mod 3)`, `p ∉ {7,13,37}`). So the hypothesis
+> `L(ψ,1) ≠ 0` never holds (by Zhang), and the route through "`J₀(ℚ)` finite" is closed. The
+> text below is kept as a record of what was verified.
+
 > **Theorem.** Let `p ≡ 7 (mod 24)` be prime, `ω ∈ (0,p)` with `ω² + ω + 1 ≡ 0 (mod p)`,
 > `C : y^p = x^ω(1-x)`, `ρ` its order-3 automorphism over `ℚ`, `C' = C/⟨ρ⟩`,
 > `J₀ = Jac C'`. Let `ψ` be the Hecke character of `K' ⊂ ℚ(ζ_p)` (index 3) attached to
