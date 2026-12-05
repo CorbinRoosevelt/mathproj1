@@ -75,3 +75,16 @@ already implies (G) for all large p, with no pointwise information needed.
    periodicity results only, nothing on zero counts.
 No elliptic curves are used anywhere. Items 2 and 3 are open research problems that look far smaller than
 the original (E).
+
+## Loop 3, round 1: formalization and Fubini statistics
+- **Lean (`Mathproj/Orbit.lean`, compiles cleanly):**
+  - `S_inv`: S_m(t⁻¹) = t⁻¹·S_m(t) for even m (palindromy, so the conditions at t and 1/t coincide).
+  - `S_neg_one`: S_m(−1) = 0 for even m and odd p, so the orbit {−1, 2, 1/2} gives exactly one condition.
+  Together these formalize the "3 conditions / 1 condition" counting in the orbit table.
+- **Fubini zeros (scripts/fubinizeros.py, all 300 primes 7 ≤ p < 2000):**
+  - 140 zeros in total, mean 0.467 per prime.
+  - Per-prime histogram {0: 192, 1: 81, 2: 22, 3: 5}. Poisson(½) predicts {182, 91, 23, 4}.
+  - **Zero** coincidences with irregular slots (p | B_{p−1−m}).
+  - No visible correlation with q₂ = Fermat quotient of 2.
+  So the x ≡ y (mod p) case behaves like independent 1/p accidents. The maximum number of zeros seen is 3,
+  against a needed ≈ p/4.
