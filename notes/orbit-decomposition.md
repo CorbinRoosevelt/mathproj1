@@ -88,3 +88,11 @@ the original (E).
   - No visible correlation with q₂ = Fermat quotient of 2.
   So the x ≡ y (mod p) case behaves like independent 1/p accidents. The maximum number of zeros seen is 3,
   against a needed ≈ p/4.
+- **CM pattern test (scripts/jinvariant_test.py).** The S₃-orbit of t is exactly a fibre of the j-map
+  j(t) = 256(t²−t+1)³/(t²(t−1)²). The degenerate orbits are j = 1728 (x ≡ y) and j = 0 (6th roots), which are both
+  CM values. Do the generic pair coincidences prefer *other* CM j-invariants?
+  - 15 distinct pair events for p < 420; 2 of them sit at CM values (p = 71: j ≡ −3375, D = −7; p = 281: j ≡ 287496, D = −16).
+  - Chance predicts ≈ 1.5. **Not significant.** No CM pattern.
+- **Overall pattern verdict:** outside multiplicative orders 3, 4, 6, every statistic examined behaves like independent 1/p accidents:
+  single zeros, pairs, triples (none seen), Fubini zeros, correlations with irregular slots, q₂, and CM j-values.
+  The only structured phenomena are the small-order ones, and those are now proved.
