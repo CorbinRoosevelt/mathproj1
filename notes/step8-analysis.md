@@ -21,7 +21,9 @@ By Kummer theory over `ℚ(ζ_p)`, that `H¹` is the `ϖ^{1-k}`-part of
 
 Both Bernoulli families are `B_m` with **`m ≡ 2 (mod 6)`** (`p - k ≡ 2` for `k ≡ 5`). So
 
-> `rank J₀(ℚ) ≤ U + Σ_{m ≡ 2 (6), 2 ≤ m ≤ p-5} (dim A(ϖ^{1-m}) + dim A(ϖ^{m-?}))`,
+> `rank J₀(ℚ) ≤ U + 2 · Σ_{m ≡ 2 (6), 2 ≤ m ≤ p-5} dim A(ϖ^{1-m})`
+
+(both class-group terms are the eigenspace `ϖ^{1-m}`, since `ϖ^{p-m} = ϖ^{1-m}`; it is nonzero iff `p ∣ B_m`),
 
 where `U ≤ (p-1)/6` counts the odd-`k` layers whose cyclotomic-unit class satisfies the
 **local condition at `p`**.
