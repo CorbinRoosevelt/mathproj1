@@ -1,13 +1,18 @@
-# mathproj
+# mathproj: perfect cuboid investigations
 
-## GitHub configuration
+Computational and written work on whether a perfect cuboid exists (integer edges, face
+diagonals and space diagonal). The question remains **open**; nothing here settles it.
 
-To set up your new GitHub repository, follow these steps:
+- `docs/00_prior_findings.md`: handoff summary from an earlier research chat (unverified).
+- `docs/01_verification_report.md`: independent re-check of those findings. **Start here.**
+- `cuboid/`: Python library (arithmetic in Q(i) and its completions, local solvability,
+  Fermat layer, level-2 descent, mirror certificate).
+- `scripts/run_funnel.py`: full twist-class funnel; `results/funnel60.json` is its record
+  for c_j <= 60 (about 15 minutes).
+- `scripts/level8_centralizer.py`: exhaustive check of the level-8 step of the non-isogeny theorem.
+- `scripts/kummer8_symbolic.py`, `scripts/degree_one_curves.py`: symbolic checks.
+- `tests/`: `test_local.py` (local solver vs brute force), `test_points_consistency.py`
+  (every small point vs every layer).
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
+Requirements: PARI/GP + cypari2, eclib (`mwrank`), SymPy. Run with `PYTHONPATH=.`.
+The Lean/Mathlib project scaffold (`Mathproj/`) is unchanged.
