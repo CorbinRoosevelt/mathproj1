@@ -1,0 +1,46 @@
+# Generic Fermat quotients for p ≡ 3 (mod 4): the route that survives
+
+**Why.** The Hurwitz–Klein route died (`rank-positive.md`) because its extra automorphism
+`ρ` gives forced points. A generic quotient `C_{r,s} : yᵖ = xʳ(1-x)ˢ` has no such automorphism,
+and for `p ≡ 3 (mod 4)` it does not need one: its real-multiplication field already has odd
+degree.
+
+## Conditional theorem (assembled; status per step)
+
+> Let `p ≡ 3 (mod 4)`. If `L(ψ_{r,s}, 1) ≠ 0` for **some** `(r,s)` (`ψ_{r,s}` the Jacobi-sum
+> Hecke character of `ℚ(ζ_p)`, `L(J_{r,s}/ℚ, s) = L(ψ_{r,s}, s)`), then `FLT_p` holds.
+
+| Step | Statement | Status |
+|---|---|---|
+| 1 | `O_F ⊂ End_F(J_{r,s})`, `F = ℚ(ζ_p)⁺`, `dim J = (p-1)/2 = [F:ℚ]`: `GL₂`-type over `F` | [Hand]: `Gal(Q̄/F)` acts on `ℤ[ζ]` through `{1, c}`; fixed ring `= O_F` |
+| 2 | `[F:ℚ]` odd | iff `p ≡ 3 (mod 4)` |
+| 3 | central character trivial | [Hand]: same Stickelberger argument as `conditional-theorem.md` step 5. `𝔮` inert in `K/F` ⇔ `f = ord_p q` even; then `f/2` is odd, so `J = +q^{f/2}` and `ψ = -N` |
+| 4 | Zhang 2001 Thm A ⇒ `J_{r,s}(F)` (hence `J_{r,s}(ℚ)`) finite | [Lit] as before |
+| 5 | `J_{r,s}(ℚ)` finite ⇒ `C_{r,s}(ℚ)` = cusps | **to verify in the literature**: Gross–Rohrlich 1978 / Coleman's torsion packets (the torsion exponent divides `2p` by the `Frob_ℓ² = -ℓ` argument; the remaining step is that rational torsion points on the curve are cusps). Texts not reachable here |
+
+## Evidence
+
+* Root numbers (`scripts/wdist.py`, Witt-carry formula verified against Yanagihara): every
+  `p ≡ 3 (mod 4)` up to 107 has classes with `W = +1`. For `p ≡ 1 (mod 3)` one of them is the
+  Hurwitz–Klein class, which has positive rank (`rank-positive.md`), so it must be excluded.
+* `p = 7` (`scripts/famL.py`): both classes have `W = +1`, `L(1) = 0.97639…` for `(1,1)` and
+  `0.51615…` for `(1,2)`. The functional equation checks to 32–38 bits. Rank 0, consistent
+  with Gross–Rohrlich.
+* `p = 11`: the character for `(1,1)` was identified, but the conductor is `11¹¹` and PARI needs
+  `6·10⁸` coefficients even at 8 bits. Infeasible here. A dedicated lattice-sum code over
+  `O_{ℚ(ζ₁₁)}` (`h = 1`) could do it.
+* Generic and `r = s` classes have no forced points from automorphisms: the involution
+  `x ↦ 1-x` of `C_{r,r}` has quotient `ℙ¹`, so its fixed points give only 2-torsion.
+
+## The real obstacle
+
+"Some `L(ψ_{r,s},1) ≠ 0`" is equivalent (via Zhang plus BSD expectations) to "some Fermat
+quotient has rank 0". This is Gross–Rohrlich's original target. The family has about `p/6`
+members, while the analytic conductor is `≈ pᵖ`, so moment methods (family size `≫`
+conductor^δ) cannot work. Possible tools: congruence or nonvanishing-mod-`ℓ` of algebraic
+parts (Damerell/Katz/Hida style; Katz's `p`-adic L-function needs `ℓ` split in `ℚ(ζ_p)`, i.e.
+`ℓ ≡ 1 mod p`), or Selmer-group vanishing via `λ`-descent (but that reproduces Kummer-type
+class-number criteria, a known stall).
+
+Novelty: not established. Zhang (2001) postdates Gross–Rohrlich; whether anyone recorded
+"`p ≡ 3 mod 4`: one nonvanishing Jacobi-sum L-value ⇒ `FLT_p`" is unknown.
