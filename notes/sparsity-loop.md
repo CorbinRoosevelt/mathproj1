@@ -107,3 +107,30 @@ with probability about 1/p, which matches the data. Nothing forces these acciden
 - The heuristic says (E) is true with enormous room, but heuristics are not proofs (barrier 2).
 - One cheap structural probe is left: the Eulerian recurrence A_{m+1} = (1+mt)A_m + t(1−t)A_m′
   links consecutive indices. Check whether common roots of A_m and A_{m+2} are constrained.
+
+## Round 3 (2026-12-05): recurrence probe, and stop
+- I tested whether the Eulerian recurrence forbids t from being a common root of A_m and A_{m+2}
+  (scripts/consec.py, 12 primes from 101 to 1009).
+- Result: 12 adjacent common-root pairs, which come in t ↔ 1/t pairs, so 6 independent events.
+  Independence predicts about 6.7. **No rigidity:** adjacent indices vanish together at the random rate.
+
+## Outcome of this loop: open, beyond reach of the methods examined
+1. **The sufficient bound** (sparsity of the even part ≳ p/4 for every t) is equivalent to (E), a
+   statement on the mod-p roots of odd Eulerian polynomials.
+2. **Data** to p = 701 shows at most 4 even coefficients ever vanish, i.e. a deficit of O(log p).
+   It is consistent with independent 1/p accidents. Gras (2011) states the same heuristic.
+3. **Proved tools:**
+   - the uncertainty principle gives 1;
+   - CFKLLS sparse root bounds give about √(log p);
+   - Bourgain-type sparse sums give about (log log p)^{1/2};
+   - an unproved interval conjecture would give √p.
+4. **Structural ceiling (new as far as I found):** relations satisfied by k ↦ t^k are either additive
+   (they destroy sparsity) or multiplicative-compatible but nonlinear (they square the sparsity). So
+   "auxiliary sparse polynomial vanishes on an interval" arguments cannot exceed √p.
+   Beyond √p needs a pointwise input on the arithmetic of the coefficients, which is (E) itself.
+5. **No new algebraic rigidity:** neither the Eulerian recurrence (round 3) nor the characteristic-0 lift
+   (Gras's Mirimanoff sums, which vanish exactly) supplies any.
+
+**Verdict:** the question is open. Every attack examined here reduces to proving that mod-p
+"accidents" are rare pointwise. That is the Vandiver/Kummer-type obstruction (barrier 5a/2),
+for which no method exists. The loop is stopped.
