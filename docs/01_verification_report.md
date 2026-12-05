@@ -17,7 +17,7 @@ solvability over Q(i). No Magma/Sage. Status tags follow the prior document.
 | Level-2 Selmer sizes | 0, 4, 8, ... | 0 (420), 4 (79), 8 (5); and 16 for (277,326,161), 8 for (46,47,79) |
 | L(E_{-44597}, 1) | ~22.02 | 22.01914683... (2-Selmer bound 2, root number +1) |
 | Kummer classes of E_s[8] (section 6) | 1,044/1,044 numerical checks | **proved symbolically for all s** |
-| Non-isogeny theorem (section 6) | proved, one step to review | **even-degree step verified; odd degree n = 1, 5 (mod 8), n > 1 is a gap** |
+| Non-isogeny theorem (section 6) | proved, one step to review | **even-degree step verified; n ≡ 5 (mod 8) closed (degree is a square, `04_isogeny_degree.md`); n = d², d odd ≥ 3, reduced to a mirror-point dichotomy** |
 | Unramified rational-curve case (section 8) | finite Hecke check pending | **settled: only the 32 conics** (see `03_unramified_rational_curves.md`) |
 
 Net effect on the open list: the 13 open classes become 12, namely the orbits

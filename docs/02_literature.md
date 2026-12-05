@@ -1,4 +1,4 @@
-# Literature check (arXiv, December 2026)
+# Literature check (arXiv, December 2026; first pass 2026-12-05, 3:45 PM MST)
 
 Recent work on perfect cuboids that bears on this project. None of it uses the
 Q(i) twist-class funnel of `01_verification_report.md`.
@@ -21,7 +21,7 @@ Takeaways:
 - Our "Fermat layer" uses the same congruent-number curves E_n that Paulsen-West use, but
   with n = 2c1c2, c1c3, c2c3 instead of N = sf(abcg/2).
 
-## Second check (2026-12-05, 23:40): prior work on the next directions
+## Second check (2026-12-05, 4:40 PM MST, Idaho): prior work on the next directions
 
 Sources read directly: Stoll–Testa v3 (PDF text, sections 4 and 7). Sources read only through
 summaries: Freitag–Salvati Manni and Garcia-Fritz–Urzúa (arXiv HTML), and the yachi/lean-playground README and PRs.
