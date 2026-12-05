@@ -79,3 +79,13 @@ Task:
 3. Literature check: Bilu's Bourbaki exposés, the Bilu–Bugeaud–Mignotte book, and
    Mihăilescu's remarks on FLT. Is the transfer failure documented? Look for a reasonable
    step nobody seems to have tried.
+
+## Closed in round 5
+- Catalan → FLT transfer: it needs tameness (q ≠ p) and archimedean smallness; FLT has
+  neither. See notes/round5-catalan-transfer.md.
+
+## Round 6 plan
+Consolidate everything into a single **barrier atlas**: every route tried in this project,
+the exact step where it fails, and the barrier label from the brief. This is a deliverable
+for the user and a filter for future ideas. Then decide honestly whether any lead remains
+that is worth a further round. If none, stop the loop with a summary rather than churn.
