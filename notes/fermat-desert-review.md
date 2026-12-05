@@ -61,3 +61,51 @@ there, so the argument has no usable `t` at `p = 5` (`k = 1`).
   overlap harmless.
 * Before contacting the authors, this should be re-read by a human expert. Our reading may
   miss an implicit argument.
+
+## Task 2: testing the *statement* of Lemma 5 (`scripts/lemma5model.py`)
+
+**Abstract model.** Keep everything Lemma 5's proof uses except the Fermat input: `A = 𝔮` a
+degree-1 prime over `q` (conjugates pairwise coprime), `z = q`, and `β(t)` the normalized
+Jacobi number (computed exactly in `ℤ[ζ]` by counting, `ββ̄ = q²`, `β ≡ 1 mod λ²`) for
+`t ∈ J₁ \ {N}`. Look for primes `r ∤ pq` with `β(t) ≡ σβ(t) ≡ zᵏ (mod r)` for all `σ`.
+
+* `p = 7`: in **every** case (40 primes `q`, both `t`), `β(t) ≡ 1 ≡ zᵏ (mod 2)`.
+* `p = 11`: `D ⊇ (2)` for 7 of 25 primes `q` (all 10 `t`); `r = 3` also occurs.
+
+So Lemma 5 **does not follow** from the hypotheses its proof uses. Any proof must use
+`α = y + ζx`, `β(t)ᵖ = αᵗ` and `w | xy(x+y)`.
+
+**Why (Eisenstein reciprocity).** `β(t)` is primary and `2 ∤ β`, so
+`∏_{R|2} (β/R)_p = (β/2)_p = (2/β)_p = (2/A)_p^{φ(t)} = 1`, since `φ(t) = Σ n_c/c = 0` for `t` in
+the Fermat ideal.
+* `2` inert (`p = 11, 13`): a single symbol, so `β(t)` is a `p`-th power mod 2. **[Num]**
+  confirmed in all cases.
+* `p = 7`: the primes above 2 are `R, ȷR`. Since `ββ̄ = z^{2k}` with `z` rational and
+  `(z^{2k}/R)_p = 1`, we get `(β/ȷR)_p = (β/R)_p`, so `(β/R)_p² = 1`, so `(β/R)_p = 1`. As
+  `𝔽₈^× = μ₇`, `β(t) ≡ 1 (mod R)`. **[Num]** confirmed.
+* `p = 17, 31` (more primes above 2): only the product is constrained, and `β ≢ 1 (mod 2)` in
+  the data.
+
+**Consequence for the real setting at `p = 7`.** In any genuine solution, `z` is odd (coprime
+to `K`, which is even), `β(t)` is primary, and one of `x, y, x+y` is even. Take that one as `w`.
+Then every `R | 2` divides `w'`, and `β(t) ≡ 1 ≡ σβ(t) (mod R)` for all `σ`, so `R | D` and
+`D ≠ 1`. **Lemma 5 at `p = 7` is therefore equivalent to SFLT₇:** it cannot be an intermediate
+step, since it already carries the whole theorem. In general, the local information that
+reciprocity gives at primes `r | K` is Furtwängler-type, and Furtwängler's criterion is known
+not to exclude Wieferich primes (1093, 3511). The claimed Proposition 1 (`r ≡ ±1 mod p` for
+all `r | K'`) is far stronger than anything reciprocity yields.
+
+## Task 1: can the gap be repaired?
+
+* The specific step cannot be patched: `β(t) | χ` with `χ = (β(t) - zᵏ)/D` and
+  `(β(t), D) = 1` is equivalent to `β(t) | zᵏ`, which is false for any genuine solution
+  (`Aᵗ ∤ (zᵏ)`, see above). So Lemma 5 needs a new proof, not a fix.
+* By task 2, at `p = 7` that new proof would be a proof of SFLT₇ itself. The paper's
+  architecture (Lemma 5 ⇒ Lemma 6 ⇒ Prop. 1) adds no leverage there.
+* What survives: Lemmas 1–4 (`Aᵖ = (α)`, `β(t)ᵖ = αᵗ`, `K | Ψ_t - σΨ_t`, the `D_a`
+  factorization of `w'`) plus Eisenstein reciprocity. Together they give Furtwängler-type
+  local constraints at every prime `r | xy(x+y)`. They do not reach `r ≡ ±1 (mod p)`.
+
+**Verdict:** the claimed proof does not go through. Its weak point is not a local slip but
+the place where all the difficulty of the theorem sits. Not repairable by the paper's own
+means.
