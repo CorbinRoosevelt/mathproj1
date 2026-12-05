@@ -38,3 +38,40 @@ which is about p/4 + 0.92·p/ln p. The reason: every other slot is forced to hav
   This is the same kind of object as (E), but for **one specific, rational** t. That may allow p-adic L-function tools:
   Li_{−m}(½) is a value of a p-adic polylogarithm at a rational point, but not at a root of unity, so the
   cyclosplit/class-number tool does **not** apply directly.
+
+## Round 2 (loop): Fubini form, pair coincidences, and a counting escape from barrier 2
+
+**Everything in Fubini variables.** With s = t/(1−t), the slot condition at t is F_m(s) = 0, where
+F_m(s) = Σ_i S(m,i)·i!·s^i is the Fubini polynomial (round 1 of sparsity-loop). The S₃-orbit acts by:
+- t ↔ 1−t corresponds to s ↔ 1/s;
+- t ↦ t/(t−1) corresponds to s ↦ −s/(1+s).
+So:
+- **(G) pairs:** F_m(s) = F_m(1/s) = 0, i.e. s is a common root of F_m and its reciprocal polynomial.
+  Over ℝ the roots of F_m lie in [−1, 0) and those of the reciprocal lie in (−∞, −1], so the two are coprime over ℚ.
+- **(F):** t = 1/2 ↔ s = 1, so the condition is F_m(1) = a_m ≡ 0. That is the Fubini-number case.
+
+**Data (scripts/paircount.py):**
+- Generic pair coincidences {S_m(t) = S_m(1−t) = 0}: 30 events in total over all 77 primes 11 ≤ p < 420.
+  That is about 0.39 per prime; the Poisson heuristic gives about 0.5. There is **no rigidity**: pairs happen at the random rate.
+- Triple coincidences, which is what (G) actually needs: **none**, for any p tested (scripts/orbitzero.py).
+
+**Escape from barrier 2 (new observation).** For a single orbit point, the total deficit Σ_t (slots − N(t)) is about p/2,
+which exceeds the about p/4 room. So no *counting* bound can give the pointwise statement (E). That is why (E) sits behind barrier 2.
+For the generic case (G) things are different: the **total** number of pair coincidences over all (m, t) is heuristically
+O(1), while the room is about p/4. So a *deterministic counting bound*
+  T₂(p) := #{(m, s) : F_m(s) = F_m(1/s) = 0, s ∈ F_p generic} = o(p)
+already implies (G) for all large p, with no pointwise information needed.
+- The trivial (degree) bound is T₂ ≤ Σ_m m ≈ p²/4. The target needs a saving of about a factor of p over trivial.
+- That is a "large sieve for common roots of a structured polynomial family" problem. It is not obviously out of reach,
+  because F_m has an explicit generating function 1/(1 − s(eᶻ − 1)).
+- (F) has no such escape: it is a single sequence, and its expected zero count is about 1/2, again ≪ p/4.
+  But a pointwise statement about one explicit sequence is needed.
+
+**Map of the first case after this loop:**
+1. Small-order t (orders 3, 4, 6): **proved**. This includes the whole non-free orbit of 6th roots.
+2. Generic orbits: follow from **T₂(p) = o(p)**, a counting statement (heuristically T₂ = O(1); observed ≤ 4).
+3. x ≡ y (mod p) orbit: equivalent to **#{even m ≤ p−3 : p ∣ a_m} < p/4 + 0.92·p/ln p**, a statement about the
+   ordered Bell numbers mod p (observed ≤ 2). The literature (Gross, Poonen, Asgari–Jahangiri, Schreyer) has
+   periodicity results only, nothing on zero counts.
+No elliptic curves are used anywhere. Items 2 and 3 are open research problems that look far smaller than
+the original (E).
