@@ -1,4 +1,23 @@
-# Generic Fermat quotients for p ≡ 3 (mod 4): the route that survives
+# Generic Fermat quotients for p ≡ 3 (mod 4): closed except for one class
+
+> **STATUS (after reading Gross–Rohrlich 1978).** GR Theorem 2.1: for `p > 7`, every quotient
+> Jacobian `J_{r,s}(ℚ)` has a point of infinite order **except the hyperelliptic class
+> `(1,1,p-2)`** (`y^p = x(1-x)`, i.e. `w² = 1 - 4yᵖ`). By Zhang (step 4), `L(ψ_{r,s},1) = 0` for
+> all those classes. For `(1,1)`, `u = 1` and `W(1,1) = (q₂/p)` for `p ≡ 3 (mod 4)`, where
+> `q₂ = (2^{p-1}-1)/p` (checked for every `p < 5000` except the Wieferich prime 3511, where
+> `q₂ ≡ 0` and `W = (2/p)`). So:
+>
+> * **When `(q₂/p) = -1` (163 of 337 primes `p ≡ 3 mod 4` below 5000: 19, 23, 31, 47, 59, 131, …),
+>   every Fermat-quotient central value vanishes. The conditional theorem is vacuous at these
+>   `p`.**
+> * When `(q₂/p) = +1` (11, 43, 67, 71, 79, 83, 103, 107, …), the single remaining candidate is
+>   `L(ψ_{1,1},1)`. GR (Introduction): "It seems likely that all p − 2 factors have rational
+>   points of infinite order when p > 11." If so, the route is dead for all `p > 11`.
+> * GR also prove `J_{r,s}(ℚ)_{tors} = ℤ/p` for `p ≠ 7` (Thm 1.1), which covers part of step 5.
+> * McCallum–Tzermias (math/0210483, Thm 1.4): for regular `p ≥ 19`, `p ≡ 3 (mod 4)`, many tame or
+>   wild non-split quotients have `|Ш[p^∞]| ≥ p³`, so descent cannot prove rank 0 either.
+
+Original text, kept for the record:
 
 **Why.** The Hurwitz–Klein route died (`rank-positive.md`) because its extra automorphism
 `ρ` gives forced points. A generic quotient `C_{r,s} : yᵖ = xʳ(1-x)ˢ` has no such automorphism,

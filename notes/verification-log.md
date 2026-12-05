@@ -108,3 +108,13 @@ Status keys: **[Lean]** machine-checked · **[Lit]** checked against the source 
 - **[Hand]** Local descent: there are `N_p` forced Selmer classes, with parity equal to the root
   number, and they are consistent with `p = 7, 19`. The earlier Bernoulli criterion is false.
 - Consequence: `J₀(ℚ)` is infinite, so the conditional theorem is vacuous.
+
+## Literature read via GDZ / arXiv (the routes are closed)
+
+- **[Lit]** Gross–Rohrlich 1978 (GDZ OCR): Thm 1.1 (`J_{r,s}(ℚ)_tors = ℤ/p`, `p ≠ 7`); Thm 2.1
+  (points of infinite order on every non-hyperelliptic quotient, `p > 7`). `rank-positive.md`
+  is a rediscovery of a special case.
+- **[Lit]** McCallum–Tzermias (math/0210483): `Ш[p^∞]` large for many quotients;
+  Koblitz–Rohrlich: `J_{a,b,c}` is non-simple iff it is the Hurwitz–Klein class.
+- **[Num]** `W(1,1) = (q₂/p)` for `p ≡ 3 (mod 4)`; it is `-1` for 163/337 primes below 5000. At
+  those `p` every Fermat-quotient `L(ψ,1)` vanishes.

@@ -57,6 +57,16 @@ invariant differentials give gaps `{1,2,3,4,8}`, matching the formula.
 
 ## Novelty and status
 
+> **REDISCOVERY.** This is a special case of Gross–Rohrlich, Invent. Math. 44 (1978), Theorem
+> 2.1. There `P, P̄ = (η, η⁻¹)` (η a primitive 6th root of unity) are the fixed points of the
+> order-3 automorphism `(X,Y) ↦ (-Y/X, 1/X)` of the Fermat curve, and `φ_s(P + P̄ - 2c)` has
+> infinite order on **every** quotient `J_s(p)(ℚ)`, `p > 7`, except the hyperelliptic class
+> `(1,1,p-2)`. Our `Q₁', Q₂'` are the images of `P, P̄`. Only the Lean gap-4 lemma and the
+> exceptional set `{7, 13, 37}` for this particular argument are our own.
+> (Read via GDZ's OCR of the Inventiones scan.)
+
+Original text, kept for the record:
+
 Not established. Points from the branch points of `C → C'` are a natural construction, and
 the Gross–Rohrlich / Tzermias literature may contain this. Tzermias, Trans. AMS 356 (2004),
 "Low-degree points on Hurwitz–Klein curves", treats exactly `C₀ = F_{p,r}/⟨ρ⟩`, but its text was
