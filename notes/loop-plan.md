@@ -89,3 +89,17 @@ Consolidate everything into a single **barrier atlas**: every route tried in thi
 the exact step where it fails, and the barrier label from the brief. This is a deliverable
 for the user and a filter for future ideas. Then decide honestly whether any lead remains
 that is worth a further round. If none, stop the loop with a summary rather than churn.
+
+## Round 6: loop stopped
+I built the barrier atlas (notes/barrier-atlas.md) and checked the three "what would change
+the picture" items:
+- Archimedean smallness for balanced solutions: closeness only at primes ℓ | xyz gives a
+  Vojta/Roth-type inequality (5b).
+- Group schemes over ℤ[1/2] uniformly in p: Serre level 2, weight 2, which needs modularity.
+- Eigenspace control for all p: stronger than Vandiver.
+
+No uniform, elliptic-free lead remains, so I stopped the loop rather than churn. Restart
+criteria:
+- a new idea that names an ingredient failing in every viability test (i)–(vii); or
+- a bounded concrete task, e.g. SFLT₇ (A)–(C) by Chabauty given Magma, or a formal write-up
+  of any closure.
