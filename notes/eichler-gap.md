@@ -10,8 +10,16 @@ Status: open reduction, **not** a proof. Records what was checked and where it s
 - Let N(t) = #{n : φ_{p−2n}(t) ≢ 0}. Each such n forces p | B_{2n}, so N(t) ≤ i(p),
   the index of irregularity.
 - p^{i(p)} | h⁻ gives i(p) ≤ log_p h⁻ ≈ (p/4)(1 − 2 log(2π)/log p).
-- Eichler: the first case holds if i(p) < √p − 2. That is, the known lower bound on
-  max over the orbit of N(t) is only of order √p.
+- Eichler (Washington, Thm 6.23): if the first case fails, then the p-rank of the class group
+  is at least √p − 2. **Correction:** an earlier draft said Eichler's √p is a lower bound on N(t).
+  It is not. His proof multiplies the ideals (x + ζ^i y) with small exponents and uses
+  pigeonhole, without the Mirimanoff polynomials (Quême, arXiv math/0211467, Thm 8.12).
+  So no unconditional lower bound on N(t) of order √p is known to me.
+- Quême (same monograph, §9, not checked line by line) says the number of m with φ*_{2m+1}(t) ≡ 0
+  is exactly (p−1)/2 − r + 1, where r is the degree of the minimal polynomial of a Galois
+  generator acting on the class of the ideal attached to the solution. If that holds,
+  N(t) = r − 1, and "N(t) > i(p)" becomes a statement about the Galois-module structure
+  of a single class. It would be the same gap in algebraic form.
 
 ## Reformulation
 - φ_{p−2n}(t) is (up to a unit) the coefficient a_{2n} of the polynomial f_t of degree
@@ -37,7 +45,8 @@ prove the first case for all p. Nobody has proved it.
   be inherited this way.
 
 ## The gap
-- The proved lower bound on N is about √p (Eichler). The bound needed is about p/4.
+- No useful unconditional lower bound on N(t) is known to me; Eichler's √p bounds the p-rank, not N.
+  The bound needed is about p/4.
 - No sublinear unconditional upper bound on i(p) was found in the literature.
   Probabilistically i(p) ~ Poisson(1/2), but nothing better than log_p h⁻ is proved.
 - Beating √p here is a square-root-barrier problem for the sparsity of a polynomial
@@ -67,3 +76,12 @@ prove the first case for all p. Nobody has proved it.
   But the obstruction was that the trivial classes survive every local test (barrier 1),
   not that q's are hard to find. No help.
 - Conclusion: none of the routes in this repo becomes a proof of FLT under GRH alone.
+
+## Sparse-interpolation view (open)
+- N(t) small means a polynomial with few even-degree terms interpolates k ↦ t^k (even part)
+  on 1..p−1. A literature search for lower bounds on the sparsity of polynomials interpolating
+  x ↦ g^x over F_p (Meidl–Winterhof, Lange–Winterhof, Shparlinski) found nothing directly usable yet.
+- The multiplicative uncertainty principle on F_p^* is weak, because p−1 is composite:
+  |supp|·|supp^| ≥ p−1 gives only N ≥ 1. Any real bound must use the additive structure
+  of t^k, which is a sum-product-type problem. The empirically near-full N(t) is therefore
+  plausible, but no proof technique is in sight.
