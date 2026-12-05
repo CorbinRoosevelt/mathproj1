@@ -109,3 +109,19 @@ all `r | K'`) is far stronger than anything reciprocity yields.
 **Verdict:** the claimed proof does not go through. Its weak point is not a local slip but
 the place where all the difficulty of the theorem sits. Not repairable by the paper's own
 means.
+
+## Addendum: Mihăilescu, arXiv:2509.18275 ("The Strong Fermat–Catalan equation", v1, Sep 2025)
+Claim: (xᵖ+yᵖ)/(x+y) = pᵉz^q has no coprime solutions for p > 3 and distinct odd primes q ≠ p.
+
+- **Same gap.** Its Lemma 5 (D = 1) reproduces the step from v4 of Bartolomé–Mihăilescu:
+  - It gets β(t₁) | χ and β(t₂) | χ, then writes χ = β(t)χ′ with β(t) = β(t₁)β(t₂), without
+    showing β(t₁) and β(t₂) coprime.
+  - The divisibility of χ by β(t₂) uses z^k = β(t₂)^{1+ȷ}. Swapping the roles needs
+    z^k = β(t₁)^{1+ȷ} as well; this is asserted but not justified.
+  - The argument again never uses D ≠ 1. With D = 1 it would show β(t) | z^k, which is
+    absurd. The same objection as in the main review applies.
+- **Statement as written admits (x,y,z) = (1,1,1), e = 0**, because (1+1)/(1+1) = 1 = 1^q.
+  The proof's endgame (some w ∈ {x, y, x+y} is even, so 2 ≡ 1 mod q) would apply to this
+  triple too. So some step must use that the solution is nontrivial. I did not locate where;
+  this is a red flag, not by itself a proof of error.
+- Verdict: the Lemma 5 gap is unresolved here as well, so the result is not established.
