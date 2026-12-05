@@ -40,3 +40,21 @@ which is specific to Z.
 - The question: does extra structure (an RM/CM action; ordinary at p; the RM field
   Q(zeta_p)^+) let one pass to a subquotient whose field has p-independent root
   discriminant? If not, close it quickly.
+
+## Closed in round 3
+- Discriminant-bound nonexistence (Fontaine–Schoof–Odlyzko): Q(zeta_p) ⊂ K makes rd grow
+  like p, while Odlyzko's bounds are constant. Small p only.
+- McCallum–Chabauty: the second case needs saturation of A(Q) in A(Q_p). The obstruction is
+  an unramified extension in some eigenspace of Cl(Q(zeta_p))[p] (barrier 5a); the first
+  case gets only counting bounds (barrier 2).
+
+## Queue for round 4
+1. **Quick computation.** Work out the eigencharacter j(a,b,c,m) of the obstruction in
+   McCallum's Remark 1. If its parity is forced *plus* for every m (or for a suitable
+   choice of (a,b,c)), the second case reduces to p ∤ h⁺ (Vandiver), a single uniform
+   statement. That would be a clean reduction, not a proof, and needs a literature check
+   (Vandiver's second-case criteria may already say it).
+2. **Otherwise**, re-examine the brief's viability test (v), "use something specific to Z",
+   for a fresh global ingredient: the Arakelov/Faltings-height identity for CM abelian
+   varieties (averaged Colmez, now a theorem) applied to the Fermat-quotient CM Jacobians
+   with a rational point. Screen it against barrier 2 and abc (5b) first.
