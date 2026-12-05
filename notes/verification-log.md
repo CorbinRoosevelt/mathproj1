@@ -84,3 +84,16 @@ Status keys: **[Lean]** machine-checked · **[Lit]** checked against the source 
 - **[Num, exact rational linear algebra]** Rank `= 3g-3`, so non-hyperelliptic, for
   `p = 19, 31, 37, 43, 79, 103`. (`p = 7, 13` have genus 1, 2.)
   A proof for all `p` is still owed.
+
+## Step 7 closed (see `notes/torsion-step.md`)
+
+- **Theorem A [Hand + Lean coset lemma]:** `J₀(ℚ)[p] = 0` for every prime `p ≡ 1 (mod 3)`,
+  `p > 7`. `J₀[p]^{ss} = θ·⟨ϖ³⟩`, the Weil pairing forces `θ² ∈ ϖ⟨ϖ³⟩`, so the trivial
+  character cannot occur.
+  **[Num]** At `p = 31`: `31 ∣ #J₀(𝔽_ℓ) ⇔ 3 ∤ ord₃₁(ℓ)` for all 59 primes `ℓ < 300`
+  (`scripts/torsion_test.py`). `#J₀(𝔽₅) = 5⁵` certifies `J₀(ℚ)[31] = 0` directly.
+  **Correction to the brief:** "p divides #J₀(𝔽_ℓ) for every ℓ" is false.
+- **Theorem B [Hand + Lean `GapTwo.gap_two_orbit`]:** `2` is a Weierstrass gap at the cusp
+  `P₀`, which replaces non-hyperellipticity. **[Num]** The gaps at `P₀` for `p = 31` are
+  `{1, 2, 3, 4, 8}`.
+- **Corollary C:** for `p ≡ 1 (mod 6)`, `p > 7`: `J₀(ℚ)` finite ⇒ `C'(ℚ) = {P₀}` ⇒ `FLT_p`.
