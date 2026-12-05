@@ -18,7 +18,7 @@ solvability over Q(i). No Magma/Sage. Status tags follow the prior document.
 | L(E_{-44597}, 1) | ~22.02 | 22.01914683... (2-Selmer bound 2, root number +1) |
 | Kummer classes of E_s[8] (section 6) | 1,044/1,044 numerical checks | **proved symbolically for all s** |
 | Non-isogeny theorem (section 6) | proved, one step to review | **even-degree step verified; odd degree n = 1, 5 (mod 8), n > 1 is a gap** |
-| Unramified rational-curve case (section 8) | finite Hecke check pending | reduction made precise; degree-1 case = the 32 conics; check **not completed** |
+| Unramified rational-curve case (section 8) | finite Hecke check pending | **settled: only the 32 conics** (see `03_unramified_rational_curves.md`) |
 
 Net effect on the open list: the 13 open classes become 12, namely the orbits
 - 17/15: (1,17,15), (2,15,17), (15,34,1), (17,30,2), (30,1,34), (34,2,30)
