@@ -87,3 +87,24 @@ with mean₁ = (p−1)(p−2)/(6p) ≤ p/6, mean₂ ≤ κ_f(p+2), κ₃ = 4/9, 
 - So this class-number method works exactly when φ(d) ≤ 2, i.e. d ∈ {3, 4, 6} (d = 1, 2 are trivial or degenerate).
 - Going beyond needs a source of information about the *conjugate* ratios τ^c. A Fermat solution supplies none:
   its S₃-orbit is not Galois-stable.
+
+## Formalization status (Lean 4 + Mathlib, `Mathproj/SmallOrder.lean`; compiles with no errors and no `sorry`)
+Machine-checked:
+- `telescope_aux` and `telescope`: the algebraic skeleton of the cyclosplit identity (Step 1).
+- `moment_one`: 6·Σ_{a<p} a(2a−p) = p(p−1)(p−2), the F₁ second moment (Step 4).
+- `group3` and `group4`: G(r) = p·g(r mod f) for all p ≡ 1 mod f and all r (Step 4).
+- `periodic_sum3`, `periodic_sum4`, `moment_two_f3` (= 12·M·p²) and `moment_two_f4` (= 32·M·p²): these give the
+  exact constants c₃ = 2 and c₄ = 4. `sum_g3_zero` and `sum_g4_zero` show the j = 0 term vanishes.
+- `count_or`: the pigeonhole step (Step 3).
+
+Still on paper:
+- Faulhaber + p-integrality (Step 1, the mod-p part);
+- the Bernoulli reflection and duplication steps (Step 2);
+- character orthogonality wiring (Step 4);
+- the cited facts (K), (GK), (CNF);
+- the real-analytic margin (Step 5).
+
+## Extra validation
+- scripts/cyclosplit_general.py checks the Step-1 identity for **every** t (every order d) for p ≤ 29: 0 mismatches.
+- A fixed small integer t (t = 2, 3) shows the random zero rate (113 and 111 zeros vs about 116 expected, p < 1500).
+  So the structured zeros really are confined to small multiplicative order.
