@@ -69,3 +69,41 @@ unless T > c·L.*
 - Unknown to me whether this is proved. Search next round:
   "sparse polynomial zeros in an interval mod p", "Descartes rule finite field",
   and "rank of generalized Vandermonde at consecutive integers mod p".
+
+## Round 2 (2026-12-05): literature
+
+### Eulerian form, sharpened
+Since φ_m(t) = Σ_i S(m,i) i! t^i (1−t)^{p−1−i}, and Σ_i S(m,i) i! t^i (1−t)^{m−i} = t·A_m(t)
+(A_m the Eulerian polynomial, of degree m−1),
+**φ_m(t) = t (1−t)^{p−1−m} A_m(t) in F_p[t].** So for t ∉ {0,1}: φ_m(t) = 0 ⇔ A_m(t) ≡ 0 (mod p).
+
+The target becomes:
+> **(E)** No t ∈ F_p \ {0, ±1} is a root mod p of more than about p/4 of the odd-index Eulerian polynomials
+> A_3, A_5, …, A_{p−2}. Taking the max over the S₃-orbit of t is allowed.
+
+(E) would prove the first case of FLT. Over ℚ, consecutive Eulerian polynomials have interlacing
+real roots and are coprime, so every common root mod p is a divisor of a resultant: an "accident",
+with probability about 1/p, which matches the data. Nothing forces these accidents to be rare *pointwise*.
+
+### Literature
+- **Interval conjecture (a sparse polynomial cannot vanish on [1, L] unless T ≳ L):** not found.
+  - The relevant technology is Bourgain's 2005 bound for sparse exponential sums and its explicit
+    versions (Bhakta–Shparlinski, arXiv 2412.07989). Completing the incomplete sum turns this into
+    zero counts on an interval.
+  - That gives only a saving p^{−δ(T)} with δ(T) decaying in T, and it needs gcd conditions on the exponents.
+    The resulting bound is T ≳ log log p, so sparsity w ≳ (log log p)^{1/2}. This is far below √p, let alone beyond it.
+- **Gras, "Analysis of the classical cyclotomic approach to FLT" (arXiv 1103.4458, 2011):**
+  - He already introduces the *Mirimanoff sums* μ_φ(ξ) = Σ φ^{−1}(k) ξ^k in ℚ(μ_{p−1}). These are exactly the
+    characteristic-0 lift tried in groupdet.py. Not new.
+  - He gives the same probability-1/p heuristic per slot.
+  - He argues that these p-adic/Mirimanoff conditions are "probably too local to get any proof of the theorem".
+  - Our observation that some μ_h(ξ) **vanish exactly in ℂ** (groupdet.py, all p ≤ 43) is a small addendum:
+    such sums cannot carry an archimedean size argument.
+
+### Assessment after round 2
+- The question "sparsity beyond √p" is equivalent to (E), a pointwise statement about the mod-p roots
+  of a family of about p/2 integer polynomials.
+- Known techniques give at best log-type bounds, with √p as a natural ceiling for relation-based arguments (round 1).
+- The heuristic says (E) is true with enormous room, but heuristics are not proofs (barrier 2).
+- One cheap structural probe is left: the Eulerian recurrence A_{m+1} = (1+mt)A_m + t(1−t)A_m′
+  links consecutive indices. Check whether common roots of A_m and A_{m+2} are constrained.
