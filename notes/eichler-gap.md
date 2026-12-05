@@ -53,3 +53,17 @@ prove the first case for all p. Nobody has proved it.
 - Linear complexity of Fermat-quotient sequences: Ostafe–Shparlinski (arXiv 1001.1504)
   and Chen–Ostafe–Winterhof. These bound complexity from below by about √p or p^{1/2+ε}.
   They may be the right tools, but none reaches about p/4 for every t.
+
+## Would GRH help? (checked 2026-12-05, after news of the Alpöge–Claude RH/GRH claim)
+- Status of the claim: search results (Nov 2026) report an announced Lean proof. Sources disagree on
+  whether independent verification is complete. The primary pages were not reachable from
+  here (DNS blocked). Below, GRH is treated as a *hypothesis*, not a theorem.
+- Eichler gap: GRH gives no information on which B_{2n} are divisible by p.
+  The bound i(p) ≤ log_p h⁻ is unchanged, and so is the lower bound on N(t). No help.
+- AHB/Fouvry route: Lemma 1 needs primes q = 2kp+1 with k small, since #T_k = O(k²) must be
+  below about p. GRH gives the least such q at most (p log p)², i.e. k ≈ p log² p, which is
+  far too large. No help for *all* p.
+- Kummer-descent sieve: GRH gives effective Chebotarev, so auxiliary primes q exist early.
+  But the obstruction was that the trivial classes survive every local test (barrier 1),
+  not that q's are hard to find. No help.
+- Conclusion: none of the routes in this repo becomes a proof of FLT under GRH alone.
