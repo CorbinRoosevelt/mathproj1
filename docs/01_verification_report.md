@@ -223,3 +223,28 @@ H is all of G (then deg D = 2a <= 6). Smaller stabilisers give larger degrees.
    classes are the frontier for c_j <= 60.
 2. Find or construct the odd-degree argument for the non-isogeny theorem (n = 1, 5 mod 8).
 3. Quaternion-algebra computation for genus-0 Hecke intersections of Gamma_6.
+
+---
+
+## Addendum (loop iteration 1)
+
+**Open-class rank survey** (`c_j <= 60`). Each uncertified Selmer element has exactly 4
+mirror-descending j = 128 pieces. The ranks of their two Q-forms are always (1,2), (2,1) or (2,2):
+the K-rank of every descending piece is >= 3. Rank-0 certificates and naive Chabauty bounds
+cannot reach these classes. New ideas are needed (e.g. a Mordell-Weil sieve + Chabauty on the
+finitely many degenerate points of each Y_k; note that each Y_k has only finitely many
+points on any mirror, since those are points of a genus-17 curve over Q).
+
+**Heuristic for the unramified rational-curve case.** The 24 order-8 cone points of X(8)
+(the cusps) are CM points by O_L, L = Q(zeta_8) = Q(sqrt 2)(i), class number 1. A genus-0 quotient
+of a Hecke correspondence of degree a needs (a+2)/3 cusp-to-cusp incidences per cusp on
+average (4M = 8a + 16 incidences over 24 cusps). A level-n Hecke correspondence sends a CM point to
+at most r(n) = #{O_L-ideals of relative norm n} points with CM by O_L, and r(n) <= d(n) is much smaller than
+psi(n). For every n != 1 this suggests (a+2)/3 > r(n), i.e. only the 32 degree-1 conics. A proof
+needs the explicit maximal order of the (2,3,8) quaternion algebra over Q(sqrt 2) and the level
+structure Lambda < Gamma_6 < Delta(2,3,8). This is the planned next step.
+
+**Literature** (`02_literature.md`): Peschmann's citation is genuine; bounded-fibre theorems
+(Peschmann, Cipollini), per-square-class finiteness (Asiryan), the L-function of the cuboid
+surface (Horie-Yamauchi). The question of which curves of genus <= 1 lie on the cuboid
+surface is still open in the literature.
