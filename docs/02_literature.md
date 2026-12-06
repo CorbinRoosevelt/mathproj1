@@ -39,7 +39,7 @@ Conclusions:
 - The general (ramified) case is equivalent to part of Stoll–Testa Question 7.5, which is open.
 - The searches for the odd-degree isogeny gap found nothing relevant. A targeted check (e.g. Q-curves / CM twists over Q(i)) is still to do.
 
-## Third literature check (Dec 5, 2026, about 8:40 PM MST)
+## Third literature check (Dec 5, 2026, about 8:10 PM MST)
 Searches: perfect cuboid + Chabauty / Mordell–Weil sieve / covering curves; perfect cuboid arXiv 2025–2026; restriction-of-scalars Chabauty over Q(i).
 - **Peschmann, arXiv:2604.28072 (Apr 2026).** Uses a different slicing: the "master-tuple fibers" indexed by (m,n). Each fiber is a genus-3 curve H_{m,n}: v² = P(t²)Q(t²) over Q, with J ~ E_PQ × E_uV × E3. A fiber is proved to have only its 8 degenerate points when some quotient has rank 0 over Q and the torsion points lift to exactly 8 points ("torsion intersection"). This settles 1072 of the 2040 fibers with m ≤ 100. No Chabauty.
 - **Cipollini, arXiv:2609.14526 (Sep 2026; per its acknowledgements, largely AI-generated).** Settles the remaining 968 fibers with m ≤ 100. Tools: a genus-5 curve C_{U,V,W}; full 2-descent; a Q(i)-trace argument; Ono-type rank-zero arguments; bielliptic quadratic Chabauty on 15 fibers; a p-adic height sieve; higher 2-isogeny descent; L-value enclosures. Both papers explicitly say they are bounded-fiber theorems; the general problem remains open.
