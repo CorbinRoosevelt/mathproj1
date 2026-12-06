@@ -268,3 +268,28 @@ Consistency checks:
 The 39 open classes form 11 relabelling orbits (one representative each):
 (1,17,15), (1,82,5), (1,97,65), (14,33,65), (15,11,61), (3,35,37), (31,82,59),
 (31,82,83), (37,38,77), (37,65,33), (87,83,13).
+
+## Addendum (iteration 3): the shell 100 < max(c) <= 150
+
+Run with `scripts/run_funnel_shell.py 100 150`. It computes one class per relabelling orbit, skipping orbits that
+meet c <= 100, and stores results as JSON lines in `results/funnel_shell_100_150.jsonl`.
+- **Validation.** On the shell 40–50 the runner reproduced `funnel60.json` exactly: 4045 orbits, 0 mismatches.
+- **Bugs fixed along the way. None of them changes earlier results:**
+  - `gauss.places_with_norm_below` built p²-element residue tables for every inert p < 1156 before filtering. This cost several GB per process.
+  - `mirror.sp_to_pari` used `nsimplify`, which can produce spurious radicals. All 260 mirror/open classes of `funnel100.json` were rechecked with the exact version: 0 changes.
+  - `ec.rank_Q` now falls through to mwrank when `lfun` overflows the PARI stack.
+
+| layer | orbits | classes with 100 < max <= 150 |
+|---|---|---|
+| not locally solvable | 199530 | 401666 |
+| Fermat | 4131 | 8737 |
+| descent | 1076 | 2192 |
+| mirror | 101 | 229 |
+| **open** | **3** | **8** |
+
+New open orbits:
+- (15, 91, 109)
+- (31, 82, 115)
+- (41, 62, 127), which is the orbit of (31, 82, 254)
+
+Together with the 11 orbits from c ≤ 100, there are 14 open orbits with all entries ≤ 150. The family (31, 82, x) recurs: x = 59, 83, 115, and 254 via (41, 62, 127).

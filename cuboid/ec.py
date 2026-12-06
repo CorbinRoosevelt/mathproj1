@@ -33,9 +33,12 @@ def rank_Q(ainvs, use_L=True):
     except Exception:
         pass
     if res is None and use_L:
-        L1 = pari.lfun(E, 1)
-        if abs(float(L1)) > 1e-10:
-            res = (0, "L(E,1)=%.6g" % float(L1))
+        try:
+            L1 = pari.lfun(E, 1)
+            if abs(float(L1)) > 1e-10:
+                res = (0, "L(E,1)=%.6g" % float(L1))
+        except Exception:
+            pass  # e.g. PARI stack overflow for a very large conductor: fall through to mwrank
     if res is None:
         mw = mwrank(ainvs)
         if mw is not None:
