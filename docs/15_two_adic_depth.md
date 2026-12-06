@@ -69,3 +69,30 @@ odd primes; the latter run into B1.
 Searched "elliptic curves congruent mod 8 full 4-torsion traces congruent mod 32" (Dec 6, 2026). Found
 Chen's 8-congruent families ([arXiv:1405.6385](https://arxiv.org/abs/1405.6385)) and nothing on depth
 gaps for near-cuboids. The mod-32 lemma is elementary.
+
+## Addendum (Dec 6, 2026, ~2:40 PM MST): odd primes and the source of B2
+**Odd ℓ** (`scripts/experiments/nearcuboid_oddell.gp`). We counted the primes where a_P ≡ ±a′_P mod ℓ,
+at split p ≡ 1 (mod 4), p < 20000:
+
+| pair | primes | a = a′ | ℓ = 3 | ℓ = 5 | ℓ = 7 |
+|---|---|---|---|---|---|
+| Colman | 553 | 85 | 0.595 | 0.363 | 0.306 |
+| brick (44, 117, 240) | 538 | 78 | 0.591 | 0.403 | 0.290 |
+| brick (85, 132, 720) | 551 | 81 | 0.584 | 0.365 | 0.307 |
+| control 2+3i vs 5+i | 1123 | — | 0.568 | 0.343 | 0.258 |
+
+- The near-cuboid rates are at control level. The small excess equals the ≈ 15% of primes with
+  a = a′ exactly, which the mod-32 congruence makes likely.
+- **No odd-ℓ congruence**, as B1 predicts: near-cuboid pairs carry exactly one congruence, at level 8.
+
+**Why B2 is geometric (reinterpretation, not new).** The cuboid surface X is a double cover of the
+surface Y_ℓ ("ℓ may be irrational") for each of the seven lengths ℓ.
+- For the body diagonal, Y is the Euler-brick surface. Its Q-points come in infinite families
+  (Saunderson, etc.).
+- Every quadratic near-cuboid seen (bricks, Colman, face type) is the pullback of a Q-point of some
+  Y_ℓ. So **quadratic points of X are forced by the geometry**, as in Abramovich–Harris for curves.
+- A Q-cuboid is a Q-point of Y_ℓ where the length ℓ² becomes a square, simultaneously for one ℓ.
+- Any Q-specific argument therefore has to distinguish, among rational points of Y_ℓ, those on which
+  one quadratic form becomes a square: a sieve condition on a surface with dense points.
+- **New dead end, recorded as B6.** This is the classic near-miss formulation. It reduces to deciding
+  whether a dense set of rational points avoids a thin set, and that has no unconditional technique.

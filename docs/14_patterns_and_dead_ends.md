@@ -189,3 +189,7 @@ to collapse to.
   are the real place and global (class-number / reciprocity) input.
 - **Pattern-check lesson (B3 again).** Trace congruences mod 16 are automatic under full 4-torsion.
   Always run a control pair before reading a congruence depth.
+- **B6 (thin-set formulation).** X → Y_ℓ (seven double covers, Y_body = Euler-brick surface) explains
+  every quadratic near-cuboid. Q-cuboids = Q-points of Y_ℓ in the thin set {ℓ² is a square}. Deciding
+  whether a dense point set meets a thin set is open in general, so this is a framing, not a tool.
+  Odd-ℓ trace congruences of near-cuboid pairs are at control level (docs/15 addendum).
