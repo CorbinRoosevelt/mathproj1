@@ -1,0 +1,39 @@
+# 17. Idea ledger (one row per idea; the feedback loop)
+
+**Rules.**
+- Every idea gets a row **before** any computation, with the filter verdicts and a prediction.
+- Fill in the outcome afterwards.
+- A "Surprise?" mark of yes means the prediction was wrong. That is the learning signal: the
+  retrospective must explain it.
+- Mode column codes:
+  - F1–F6 as in docs/16;
+  - L = already in the literature;
+  - "new" = a failure mode not yet in docs/16, which must then be added there;
+  - S = survived (still open).
+
+| # | Date | Idea | Filter (F1/F3/F5) | Prediction (conf.) | Outcome | Mode | Surprise? | Cost |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Dec 6 | Near-cuboids have 2-adic depth exactly 4; a Q-cuboid needs ≥ 5 | F1 fail (Colman = cuboid over F) | not recorded | depth is exactly 5, and "level 16" was an artifact | F1 (+ B3 artifact) | — | medium |
+| 2 | Dec 6 | Odd-ℓ congruences of near-cuboid pairs | F1 fail | not recorded | at control level | F1 | — | low |
+| 3 | Dec 6 | Brick surface double cover explains B2 | — (framing) | — | B6 recorded | F2 | — | low |
+| 4 | Dec 6 | Primes of sqf(D) restricted mod 16 | F2 fail (d = 1 passes) | not recorded | only ≡ 1 mod 4, which is forced | F2 | — | low |
+| 5 | Dec 6 | Rank-uniform unit equations (ESS) | F3 fail (self-generated group) | not recorded | dead on reflection | F3 (B7) | — | low |
+| 6 | Dec 6 | No cuboids over odd-degree fields | F1 at risk | not recorded | Bremner 2017: cuboids in every degree ≥ 2 | L / F1 | — | low |
+| 7 | Dec 6 | RZB-type 2-adic image classification for Res E over Q | F4 fail | not recorded | moduli space = B | F4 / F5 | — | low |
+| 8 | Dec 6 | Derived-brick involution lifts to X | F5 fail (Kobayashi–Ochiai: finite Aut) | not recorded | does not lift | F5 | — | low |
+| 9 | Dec 6 | Cuboid over Q(i) (Heegner probe) | passes F1 as a *probe* | (should have been) null, uninformative | 0 found, 0.11 expected | expected hits ≪ 1 (rule added) | — | low |
+
+## Retrospectives (one per run, written at the end of the run)
+**R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
+- **Tally:** F1 ×4, F2 ×1, F3 ×1, F4 ×1, F5 ×2, literature ×1. There are **0 survivors**.
+- 8 of the 9 were killable by the filter before computing. The only exception was row 9, a probe whose
+  null result was predictable.
+- **Pattern:** every idea attacked the problem through *properties of solutions* (congruences,
+  residues, symmetries, Galois images). None attacked it through *how points are counted or bounded*
+  (heights). docs/16 says the heights region is the only one the filter leaves alive, and it was never
+  entered.
+- **Rule change:** the stall trigger below. The next run must work inside the surviving region:
+  a literature survey of unconditional height and gap results for rational points on surfaces
+  (Mumford gap, uniform Mordell of Dimitrov–Gao–Habegger, Vojta's method, Corvaja–Zannier, Faltings'
+  product theorem). For each result, ask what it needs that X lacks. That turns "no tool exists" into a
+  precise list of the missing ingredients.

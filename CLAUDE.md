@@ -12,10 +12,10 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    Single cases are worth computing only as experiments that test a conjectured *uniform* pattern.
 3. **What is the uniform statement being aimed at?** Write it down before computing. If none exists,
    stop and look for one rather than computing.
-4. **Have I missed a pattern in recent searches?** Look back over the recent searches, computations and
-   literature checks for patterns you may have missed. They may be new leads, or they may show that a
-   direction is a dead end (see `docs/14_patterns_and_dead_ends.md` for the known barriers). Record
-   anything found.
+4. **Have I missed a pattern in recent searches?** Read the latest retrospective and the mode tally in
+   `docs/17_idea_ledger.md`, not just memory. Look for repeated failure modes, repeated *kinds* of idea and
+   wrong predictions. They may be new leads, or they may show that a direction is a dead end (barriers:
+   `docs/14`; filter: `docs/16`). Record anything found.
 5. **No valid leads left?** Then attempt something that is (1) **random**, (2) **not found in the
    literature** (check, and record the check as in step 1) and (3) **not obviously a dead end** (check it
    against the barriers in `docs/14`). It may work, or it may reveal a new type of dead end; either outcome
@@ -26,6 +26,21 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    record it in one line and pick another. When an idea dies anyway, ask which failure mode it was. If it
    was none of F1–F6, add the new mode to docs/16. Before using a search as a probe, compute its expected
    number of hits under a random model; if that is ≪ 1, a null result is uninformative, so do not run it.
+
+7. **Ledger first.** Before computing, add a row to `docs/17_idea_ledger.md` with the filter verdicts and
+   a **prediction with confidence**. Fill in the outcome afterwards.
+8. **Stall trigger.** If the last 3 ledger rows all died by an *existing* mode, do not generate another
+   idea of the same kind. Change the kind of work: study the region the filter leaves alive (docs/16), or
+   sharpen the filter itself.
+
+## End-of-run retrospective (do this every run, before the final commit)
+Write a short retrospective in `docs/17_idea_ledger.md`:
+- the tally of failure modes for this run's rows;
+- every prediction that was wrong, and why;
+- whether any idea could have been killed earlier, and which test would have done it;
+- **one concrete change** to this file, docs/16 or the ledger rules, or an explicit
+  "no change, because ...".
+This step is what makes the process improve without outside reminders. Do not skip it.
 
 ## Conventions
 - Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.
