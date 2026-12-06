@@ -74,6 +74,15 @@ Long-shot line, with a kill criterion:
 - This is the Kani–Schanz/Horie–Yamauchi moduli description restated over Q, so it adds no new constraint. The same structure exists for Colman's point, with Q(√209) in place of Q(i) (LS1), so it cannot yield a contradiction by itself.
 - **Beauville map, re-checked.** B ⇢ (C × C)/ι would give finiteness via Faltings only if the genus-2 curve C were untwisted. It is twisted by c (docs/05), so §3 stands.
 
+**LS7: Brauer–Manin obstruction on B. KILLED in principle.**
+- B(Q) contains the degenerate (mirror/trivial) points, so B(A_Q)^Br ≠ ∅.
+- B(A_Q)^Br is open and closed in B(A_Q). The adelic points of the degenerate curves have empty interior there, so the Brauer–Manin set strictly contains them and cannot isolate them.
+- So no Brauer–Manin computation, transcendental classes included, can prove that every rational point is degenerate.
+
+**LS8: finiteness via a map from B to something with 1-forms (Sym² of a curve, a subvariety of an abelian variety, Faltings). KILLED in principle.**
+- q(B̃) = 0 and B is simply connected. Any dominant rational map B ⇢ Y pulls back nonzero holomorphic 1-forms from Y if h⁰(Ω¹_Y) > 0, which is impossible.
+- So B has no dominant map to a curve of positive genus, to Sym²C, or to any subvariety of an abelian variety. Faltings-type finiteness can only enter through correspondences B ← Z → Y. Here Z must be a cover of B, which is branched (B has no étale covers) and forces unbounded twists (§3). This closes the whole "map to something hyperbolic" family at once.
+
 **Structural by-products worth keeping**
 - **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
 - **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.
@@ -83,4 +92,6 @@ Long-shot line, with a kill criterion:
 **Queue of next long shots (literature check first)**
 - (a) **Non-isogenous 16-congruences.** Is anything known on pairs (E, Ē) over imaginary quadratic fields, or on 16-congruences (Kani–Schanz N = 16, Fisher)? A cuboid needs a non-isogenous 16-congruent conjugate pair with full 4-torsion over Q(i).
 - (b) **CM halving.** All Jacobian factors of D_c have CM: by Z[i] for the j = 1728 parts, by Z[√−2] for the genus-2 part. Look for a *uniform* consequence: e.g. the images of a point in the Z[i]-module structure satisfy an algebraic relation for every c at once (log_v(iP) = ι·log_v(P) at split v).
+- (a), (b), (c): all killed (see above).
+- Remaining open directions, all known to be hard: (i) Lang–Vojta for this surface (no unconditional technique exists, §4); (ii) a *Q-specific* arithmetic input, which every surviving idea must use since quadratic-field cuboids exist (Colman, Euler bricks).
 - (c) **Shape of c.** Classify the rational classes c with D_c(K) ≠ ∅ via the mod-8 Q-form picture, and ask whether non-mirror points force V_c to be realised by *two* non-isomorphic Q-curves (a uniform contradiction?).
