@@ -101,6 +101,8 @@ number of functions = 4 × number of buckets.
 
 ## Reading
 
+*(Caveat added in check 11: these runs have a + b ≤ 4, which Stoll–Testa already classified. They are sanity checks, not new evidence.)*
+
 The data are consistent with Conjecture R in a strong form: over F_13 and F_17,
 the Kummer triple (odd parts of N·D, N² + D², N² − D²) **determines s up to the 4
 trivial symmetries**, for all s of degree ≤ dmax. That is a uniform injectivity
@@ -204,7 +206,7 @@ genus-2 factor Y.
 - A nontrivial rational curve on Y would therefore give **a pair of rational curves on
   Km(J(C)) that are linked by C**. That is the next thing to analyse.
 
-Literature (Dec 6, 2026): searching for rational curves on (C × C)/(ι, ι) found only
+*(Superseded by literature check 11 below: Y is Stoll–Testa's Z.)* Literature (Dec 6, 2026): searching for rational curves on (C × C)/(ι, ι) found only
 results on symmetric squares and mixed quotients (arXiv:1708.01750, arXiv:2011.14649).
 Nothing on this diagonal quotient.
 
