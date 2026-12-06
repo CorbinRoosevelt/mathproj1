@@ -24,7 +24,7 @@ Consequently, **a perfect cuboid exists iff some E_s over Q(i) (full 4-torsion, 
 - None exist for ℓ ≥ 11, ℓ ≠ 13: Bilu–Parent–Rebolledo, Ann. Inst. Fourier 63 (2013).
 - None exist for ℓ = 13: Balakrishnan–Dogra–Müller–Tuitman–Vonk, Ann. of Math. 189 (2019), the split Cartan curve of level 13.
 
-**Step 2: ℓ = 3.** X_0(9) has Hauptmodul t = (η(τ)/η(9τ))³, with w_9 : t ↦ 27/t (checked numerically, `x09_norm.gp`).
+**Step 2: ℓ = 3.** X_0(9) has Hauptmodul t = (η(τ)/η(9τ))³, with w_9 : t ↦ 27/t. This is exact: η(−1/(9τ)) = √(9τ/i)·η(9τ) and η(−1/τ)… give t(w_9 τ) = 27/t(τ). Also checked numerically in `x09_norm.gp`.
 - The condition P̄ = w_9(P) becomes t·t̄ = 27, i.e. N_{K/Q}(t) = 27.
 - This is impossible in Q(i): 3 is inert, so every norm has even 3-adic valuation. PARI `bnfisnorm` confirms it.
 
@@ -42,7 +42,15 @@ Consequently, **a perfect cuboid exists iff some E_s over Q(i) (full 4-torsion, 
 - **Fibres.** A point of Z(Q) maps to E′(Q). Working through the fibres, Z(Q) has exactly 6 points:
   - (x, y) = (1, ±4i): the fixed points of w_25, which are CM;
   - (±i, ∓(1 ± i)) and their w_25-images, over (0, ±2).
-- **CM check.** The modular parametrisation x = (f_a + f_b)/(f_b − f_a) was identified from q-expansions (`x050_param.gp`). Solving x(τ) = i numerically (60 digits) gives only quadratic τ: 25τ² − 36τ + 13, 25τ² + 14τ + 2 (j = 1728) and 100τ² − 128τ + 41 (j = 287496). So these points are CM (`x050_cm_check.gp`). x = −i follows by complex conjugation. This step is numerical; an exact version would verify these CM points symbolically.
+- **Exact CM count.** At least 6 distinct CM points lie in Z(Q), so they exhaust it:
+  - **j = 1728.** E: y² = x³ − x, CM by Z[i]. Take C₂ ∈ {E[1+i], ⟨(1,0)⟩} (⟨(1,0)⟩ ~ ⟨(−1,0)⟩ via [i]) and C₂₅ ∈ {E[(2+i)²], E[(2−i)²]}. Each (E, C₂ + C₂₅) is a K-point of X_0(50).
+    - w_25 sends it to (E/C₂₅, …). Via the endomorphism (2+i)², whose kernel is C₂₅, this is ≅ (E, (2+i)²C₂, E[(2−i)²]).
+    - (2+i)² = 3 + 4i ≡ 1 mod 2 acts trivially on E[2], so (2+i)²C₂ = C₂.
+    - C₂ is Q-rational and conjugation sends E[(2+i)²] to E[(2−i)²]. Hence P̄ = w_25(P).
+    - Aut(E) = μ₄ fixes both C₂₅ and only identifies ⟨(1,0)⟩ with ⟨(−1,0)⟩. That leaves **4 distinct points**.
+  - **j = 287496.** E′ has CM by Z[2i]. Take C₂ = ker(E′ → E), the Q-rational 2-isogeny. The same argument applies, since 3 + 4i ∈ Z[2i] and 3 + 4i ≡ 1 mod 2Z[2i]. That gives **2 more points**.
+  - Together that is 6 distinct points of Z(Q), all CM. Since #Z(Q) = 6, **every point of Z(Q) is CM.** This is exact.
+  - Numerical confirmation (`x050_param.gp`, `x050_cm_check.gp`): with x = (f_a + f_b)/(f_b − f_a), solving x(τ) = i gives only quadratic τ (j = 1728, 287496).
 - **Cross-check.** A direct search in Zywina's N_sp(5) family found exactly j = 1728 (t = −2) and j = 287496 (t = −4). The family is j = (t+5)³(t²−5)³(t²+5t+10)³/(t²+5t+5)⁵, and its Cartan field is Q(√(t² − 20)) (`sp5_cartan_field.gp`, `sp5_search.gp`).
 - So the twisted X_sp(5) with level-2 structure has only CM points.
 
@@ -52,7 +60,7 @@ Every prime ℓ | d′ is excluded, a contradiction. □
 - docs/04 Theorems A and B, and the computed even-degree exclusion (`scripts/level8_centralizer.py`).
 - docs/01 step 2: j(E_s) ∈ Q forces a degenerate box, and E_s has no CM.
 - Published theorems: Bilu–Parent–Rebolledo (ℓ ≥ 11, ℓ ≠ 13) and Balakrishnan et al. (ℓ = 13).
-- PARI computations for ℓ = 3, 5, 7. The CM identification at ℓ = 5 is numerical.
+- PARI computations for ℓ = 3, 5, 7: ranks, torsion and 2-divisibility, all via exact algebraic methods. The CM identification at ℓ = 5 is now an exact count; the numerics are only a cross-check.
 
 ## Consequence for the main problem
 - **Reformulation 2.1 is now unconditional.** A perfect cuboid is exactly a non-isogenous, compatibly 8-congruent conjugate pair (E_s, Ē_s) over Q(i) with full 4-torsion.
