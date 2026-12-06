@@ -1,0 +1,41 @@
+# Mordell–Weil-refined descent: four open orbits closed
+
+Status: **computed, with two independent checks**, 2026-12-05 (Idaho time, MST).
+Scripts: `scripts/mw_kummer_check.py` (the clean argument) and `scripts/mw_sieve.py` (an independent Mordell–Weil sieve).
+
+## Result
+For the following classes, D_c(K) has **no non-cuspidal points**. Hence no perfect cuboid has these twist classes:
+
+| orbit (representative) | how |
+|---|---|
+| (31, 82, 59) | E_A Kummer class outside the MW image for all 4 Selmer elements; the MW sieve also empties at modulus 2 |
+| (31, 82, 83) | E_A outside the MW image for all 4 Selmer elements (E_B too for two of them) |
+| (31, 82, 115) | E_A outside the MW image for all 4 Selmer elements |
+| (41, 62, 127), the orbit of (31, 82, 254) | E_A outside the MW image for all 4 Selmer elements |
+
+**All four share c1·c2 = 2542 (31·82 = 41·62).** So they share the curve E_A : y² = x³ + 2542² x. The 2-Selmer group of E_A over K = Q(i) is larger than the image of E_A(K)/2E_A(K). The extra Selmer classes are exactly what let this family through the level-2 descent: the descent uses only local conditions, so it cannot tell Selmer from Mordell–Weil.
+
+Open orbits with all entries ≤ 150: 14 → **10**. Of these, 8 have explicit degenerate (real-s) K-points, so they need a Chabauty-type argument, not emptiness. The other 2, **(37,38,77) and (37,65,33)**, have no known points and are not decided by E_A and E_B.
+
+## The argument
+- **Setup.** Let s be a non-cuspidal K-point of D_c, i.e. s = c1 A², s² + 1 = c2 B², s² − 1 = c3 C². Its descent datum (u1, ui) = (class(s−1), class(s−i)) lies in the level-2 Selmer set S(c) (`cuboid/descent.py`).
+- **The point on E_A.** P_A = (dA s, dA² AB) lies on E_A : y² = x(x − i dA)(x + i dA), where dA = c1 c2.
+- **Its Kummer class.** The class of P_A in E_A(K)/2E_A(K) ⊂ (K*/K*²)³ has (x − i dA)-coordinate dA(s − i), i.e. class **dA·ui**.
+- **Same for E_B.** For E_B : y² = x(x − dB)(x + dB) with dB = c1 c3, the (x − dB)-coordinate is **dB·u1**.
+- **Conclusion.** If, for every (u1, ui) in S(c), dA·ui is not in the image of E_A(K) (or dB·u1 is not in the image of E_B(K)), then no such s exists.
+
+## The inputs, and why they are rigorous
+- **E(Q).** `ellrank` returns lo = hi, so the rank is proved. The returned points are saturated at primes ≤ 50 by `ellsaturation`. Only the 2-part matters here.
+- **E(K).** For y² = x³ ± d² x, [i] : (x, y) ↦ (−x, iy) is defined over K, and the −1 twist is Q-isomorphic to E. So E(K) ⊇ E(Q) + [i]E(Q) + E(K)_tors with 2-power index (2P = (P + σP) + (P − σP)).
+- **2-saturation over K.** This is checked exhaustively (`ellisdivisible` on every combination mod 2, replacing generators until none is divisible). It was needed: for d = 17, P + [i]P is divisible by 2.
+- **The image.** It is spanned by the classes of the generators; the image has size 2^(rank_K + 2). Membership is tested by `nfroots(x² − a)` over K, with no factorisation needed.
+
+## Checks
+- **Classes with points survive.** Ten classes with known K-points are **not** killed: (1,17,15), (3,35,37), (87,83,13), (14,33,65), (15,11,61), (1,82,5), (1,97,65), (15,91,109), (7,2,3) and (22,5,13).
+- **The sieve agrees.** The independent MW sieve (`mw_sieve.py`) uses two j = 1728 quotients, primary-part projections at 586 split places, and incremental moduli. On (31,82,59) it empties at modulus 2. On (1,17,15) and (10,29,21), which have points, survivors persist.
+- **Bugs caught by self-checks along the way.** PARI's `ellgroup` generators need not have orders matching `cyc`, and the second basis vector needed correcting. Both are now asserted.
+
+## Next
+- (37,38,77) and (37,65,33): run the full sieve, and add the third quotient E_C : y² = x³ + 4 dC² x.
+- Add this MW-refined descent as a funnel layer before the mirror certificate. It is cheap.
+- The 8 orbits with real-s points need Chabauty/Mordell–Weil-sieve "all points are known" arguments, not emptiness.

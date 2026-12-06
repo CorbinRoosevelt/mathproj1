@@ -293,3 +293,10 @@ New open orbits:
 - (41, 62, 127), which is the orbit of (31, 82, 254)
 
 Together with the 11 orbits from c ≤ 100, there are 14 open orbits with all entries ≤ 150. The family (31, 82, x) recurs: x = 59, 83, 115, and 254 via (41, 62, 127).
+
+## Addendum (iteration 4): Mordell–Weil-refined descent
+`docs/06_mw_sieve.md` closes the four open orbits with c1·c2 = 2542, i.e. (31,82,59), (31,82,83), (31,82,115) and (41,62,127).
+The 2-Selmer group of y² = x³ + 2542² x over Q(i) exceeds its Mordell–Weil image, and no descent datum survives
+once restricted to actual Mordell–Weil points. **Open orbits with entries ≤ 150: 10**:
+- 8 have degenerate real-s points;
+- 2 have no known points: (37,38,77) and (37,65,33).
