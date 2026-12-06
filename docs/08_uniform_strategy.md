@@ -128,3 +128,20 @@ Continuing to generate and kill ideas is becoming its own cycle. A further idea 
 - (a), (b), (c): all killed (see above).
 - Remaining open directions, all known to be hard: (i) Lang–Vojta for this surface (no unconditional technique exists, §4); (ii) a *Q-specific* arithmetic input, which every surviving idea must use since quadratic-field cuboids exist (Colman, Euler bricks).
 - (c) **Shape of c.** Classify the rational classes c with D_c(K) ≠ ∅ via the mod-8 Q-form picture, and ask whether non-mirror points force V_c to be realised by *two* non-isomorphic Q-curves (a uniform contradiction?).
+
+## 7. After docs/10 (Theorem D: E_s is never isogenous to its conjugate)
+**The pattern behind LS1–LS12 (per the user, Dec 5).** Every dead idea needed a handle that varies with the twist class c, and supp(c) is unbounded. Theorem D worked because the Q-structure (a Q-curve) forced points onto *fixed* modular curves of bounded level. **Only test ideas of that bounded-level kind.**
+
+**E1: edge permutations (experiment, Dec 6, ~12:20 AM MST).**
+- Question: do the three parametrisations s_a (one per choice of "first" edge) give independent elliptic curves? If so, a cuboid would carry extra congruences.
+- Colman's cuboid: s₆₃ = 30 + 2√209 and s₆₀ = (63 + 4√209)/5 (`scripts/experiments/edgeperm2.gp`, split primes < 3000).
+  - All four curves E_{s₆₃}, Ē_{s₆₃}, E_{s₆₀}, Ē_{s₆₀} are pairwise ≥ 16-congruent.
+  - |a_P(E_{s₆₃})| = |a_P(Ē_{s₆₀})| at all 420 primes, so the pair is **isogenous up to a quadratic twist**.
+  - s for the third edge has the same j as s₆₃.
+- **Conclusion:** edge permutations give no new isogeny classes. No extra constraint; recorded so it is not retried.
+
+**H1: degree inequality for rational curves on B (attempt, not a result).**
+- Setup: for a rational curve (s(x), t(x)) of bidegree (a, b), each j = 1728 quotient E_χ gives two maps φ_s, φ_t : W_χ → E_χ. For every unit u, φ_s − uφ_t sends each cusp-incidence point into E[1+i].
+- Counting zeros gives Σ_x min(m_s(x), m_t(x)) ≤ 3(a + b) − √2 Σ_k |⟨φ_s, φ_t⟩_k|. Here the sum is over the points where s and t both lie at cusps of the same type, and m_s, m_t are the multiplicities.
+- Equality holds for the trivial curves t = s. Combined with M ≥ 2 max(a, b) + 4 this gives no contradiction, so on its own it does not bound the degree.
+- Stoll–Testa already bound rational curves by degree ≤ 176, and settle degree ≤ 4.
