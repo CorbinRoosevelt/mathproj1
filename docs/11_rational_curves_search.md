@@ -81,7 +81,7 @@ Mod 5 the six special values {0, ∞, ±1, ±i} = {0, ∞, 1, 4, 2, 3} are **all
 So the whole group PGL₂(F_5) ≅ S₅ preserves the branch configuration, whereas in
 characteristic 0 only the octahedral S₄ does.
 
-- Every one of the 192 double-cover hits, and every printed hit of the degree-4 search,
+- Every one of the 192 double-cover hits, and all 1920 hits of the degree-4 search,
   is the graph t = g(s) of some g ∈ PGL₂(F_5). The checker is
   `scripts/rational_curves/mob5.py`.
 - Example: s = y/(y² + y + 1), t = 1/(2(1 + s)) mod 5. Here g = 1/(2s + 2) sends the axis
