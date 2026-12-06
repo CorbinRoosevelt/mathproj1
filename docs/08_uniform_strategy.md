@@ -145,3 +145,13 @@ Continuing to generate and kill ideas is becoming its own cycle. A further idea 
 - Counting zeros gives Σ_x min(m_s(x), m_t(x)) ≤ 3(a + b) − √2 Σ_k |⟨φ_s, φ_t⟩_k|. Here the sum is over the points where s and t both lie at cusps of the same type, and m_s, m_t are the multiplicities.
 - Equality holds for the trivial curves t = s. Combined with M ≥ 2 max(a, b) + 4 this gives no contradiction, so on its own it does not bound the degree.
 - Stoll–Testa already bound rational curves by degree ≤ 176, and settle degree ≤ 4.
+
+**The twist barrier (precise form of the pattern; Dec 6, ~12:30 AM MST).**
+- Every quadratic near-cuboid (an Euler brick with an irrational diagonal, or Colman's cuboid) is a rational point of a twist B^(r) of B by a sign change.
+- Any argument that depends only on twist-invariant data cannot tell B(Q) from B^(r)(Q). Such data include j(E_s), projective mod-N representations, isogeny classes, and the image in B/(signs).
+- So such arguments can *constrain* cuboids but never exclude them. Theorem D (docs/10) is of this kind: it removes a sub-case but cannot finish.
+- **A proof must be twist-sensitive and uniform in c.** The only known uniform twist-sensitive tools are density theorems for twist families (Smith's 2^∞-Selmer results).
+
+**D1: density-one exclusion via Smith. Already in the literature (checklist step 1).**
+- The idea: in docs/01 data, every class with some j = 1728 twist n_k ∈ {2c1c2, c1c3, c2c3} (squarefree part) ≡ 1, 2, 3 mod 8 is either killed by the Fermat layer or is one of Smith's density-zero exceptions. Classes with all three n_k ≡ 5, 6, 7 mod 8 (884 of 6573 for c ≤ 100) are never killed by Fermat.
+- Asiryan, arXiv:2609.38650 ("Finiteness in square classes and weighted zero density of perfect cuboids", 2026) already proves a weighted zero-density statement with Smith's results. **Not pursued**; recorded in docs/02.

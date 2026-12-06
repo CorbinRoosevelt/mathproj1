@@ -79,3 +79,8 @@ Search: genus-2 Jacobians split over a quadratic field into conjugate curves; Fr
 - arXiv:1212.4713 (surjectivity for quadratic Q-curves); Ellenberg math/0311497.
 - Zywina, "possible images of mod ℓ representations": N_sp(5) j-map.
 - None applies these results to cuboids. Used in docs/10.
+
+## Ninth literature check (Dec 6, 2026, ~12:30 AM MST): density of cuboid classes
+- Asiryan arXiv:2609.38650: finiteness in square classes and weighted zero density of perfect cuboids, via Smith's congruent-number theorems.
+- Smith (arXiv:1702.02325 and follow-ups): 100% of n ≡ 1, 2, 3 mod 8 are non-congruent.
+- Stoll–Testa arXiv:1009.0388: rational curves on B have degree ≤ 176; the genus ≤ 1 classification is complete up to degree 4; 140 known curves (80 rational, 60 elliptic).
