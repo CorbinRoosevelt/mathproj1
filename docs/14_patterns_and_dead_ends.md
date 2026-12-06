@@ -193,3 +193,22 @@ to collapse to.
   every quadratic near-cuboid. Q-cuboids = Q-points of Y_ℓ in the thin set {ℓ² is a square}. Deciding
   whether a dense point set meets a thin set is open in general, so this is a framing, not a tool.
   Odd-ℓ trace congruences of near-cuboid pairs are at control level (docs/15 addendum).
+
+## Addendum 4 (Dec 6, 2026, ~3:00 PM MST): random attempts under checklist step 5
+1. **Prime residues in the obstruction class** (`scripts/experiments/nearcuboid_sqfprimes.py`, edges ≤ 30 000):
+   - Setup: 35 bricks (sqf(D)) and 54 face-type points (sqf(b² + c²)), primes taken mod 16.
+   - Result: only residues 1, 5, 9, 13 occur, i.e. p ≡ 1 (mod 4), plus 2. That is forced by D = e² + c²
+     (sum of two squares). Residues 1 and 5 (mod 8) both occur, so there is **no hidden constraint**.
+   - Dead in one step.
+2. **Unit equations uniform in the rank.**
+   - Setup: a cuboid is a solution of Σ_j (w_j + w_j⁻¹) = −2 with w_j = e^{2iA_j} in the norm-1
+     torus T(Q) of Q(i)/Q, where the A_j are the angles between the space diagonal and the edges.
+   - Evertse–Schlickewei–Schmidt bound the number of solutions by a function of the rank of the group
+     alone (here ≤ 3), *not* of S. So at first sight this sidesteps B1.
+   - **Dead: new barrier B7 (self-generated group).** The bound counts solutions *inside one group*, and
+     every solution generates its own rank-≤3 group. To get a contradiction a cuboid would have to force
+     more than ~2^{32} non-degenerate solutions into its own group, while its symmetries give 48.
+   - Rank-uniform finiteness theorems (ESS, Beukers–Schlickewei, Evertse's S-unit bounds) cannot apply
+     unless something else produces many solutions per group. That leads back to heights, i.e. B1.
+3. **Recent claimed proof (Yelle, arXiv:2602.00239).** Flawed, and the claim is withdrawn in v2 (docs/02,
+   check 14).

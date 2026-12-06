@@ -131,3 +131,16 @@ Search: mod-8 congruent elliptic curves with full 4-torsion, trace congruences m
 (arXiv:1405.6385, families with the same mod-8 representation) and generic 2-adic image papers. The
 trace lemma a_P = N(P)+1−16 det N is elementary. Near-cuboid depth data appears nowhere. Result: docs/15
 (dead end of a new type; "level 16 automatic" corrected).
+
+## Fourteenth literature check (Dec 6, 2026, ~3:00 PM MST): unit equations, direction cosines, recent claims
+- **Direction-cosine / angle form** (cuboid ⇔ unit vector with three "Heron" direction cosines): known,
+  Sharipov arXiv:1104.1716 and arXiv:1704.00165. Not new.
+- **Unit-equation form** (Σ_j (w_j + w_j⁻¹) = −2, w_j in the norm-1 torus of Q(i)/Q): no prior source
+  found. It is dead on arrival, though (docs/14 addendum 4).
+- **Yelle, arXiv:2602.00239.** v1 (Jan 30, 2026) claims an elementary nonexistence proof.
+  - The descent never derives its starting divisibility p | a₁.
+  - It identifies face diagonals with legs of the space-diagonal triangles without justification. One
+    identity, d_bc = d_sp − a, is false for every cuboid.
+  - It never shows p divides a, b, d_ab, d_bc.
+  - v2 (Feb 9, 2026) drops the claim ("does not claim to resolve the existence problem").
+  - **Not a proof; problem still open.**
