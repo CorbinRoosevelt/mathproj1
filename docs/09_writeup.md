@@ -1,4 +1,4 @@
-# 09: Write-up of what is established (Dec 6, 2026, Idaho time)
+# 09: Write-up of what is established (Dec 5, 2026, Idaho time)
 
 A self-contained summary for readers outside this project.
 - Nothing here has been refereed. Every result is tagged by how it was obtained.
