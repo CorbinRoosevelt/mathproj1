@@ -144,3 +144,11 @@ trace lemma a_P = N(P)+1−16 det N is elementary. Near-cuboid depth data appear
   - It never shows p divides a, b, d_ab, d_bc.
   - v2 (Feb 9, 2026) drops the claim ("does not claim to resolve the existence problem").
   - **Not a proof; problem still open.**
+
+## Fifteenth literature check (Dec 6, 2026, ~3:30 PM MST): cuboids over odd-degree fields
+Search: perfect cuboids over cubic / odd-degree number fields. **Found: Bremner, "On perfect K-rational
+cuboids", Bull. Austral. Math. Soc. 2017.**
+- Perfect cuboids exist over infinitely many cubic fields (from a genus-3 curve) and over some field of
+  every degree n ≥ 2.
+- This kills hypothesis OD ("no cuboids over odd-degree fields") before any computation. See docs/14
+  addendum 5.

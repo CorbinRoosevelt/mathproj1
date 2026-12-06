@@ -212,3 +212,36 @@ to collapse to.
      unless something else produces many solutions per group. That leads back to heights, i.e. B1.
 3. **Recent claimed proof (Yelle, arXiv:2602.00239).** Flawed, and the claim is withdrawn in v2 (docs/02,
    check 14).
+
+## Addendum 5 (Dec 6, 2026, ~3:30 PM MST): the degree barrier and what it demands
+**Random attempt (step 5).**
+- Hypothesis OD: "X has no non-degenerate points over odd-degree fields". If true, it would have escaped
+  B2 (B2 only knew quadratic counterexamples).
+- **Killed by the literature:** Bremner (2017) gives perfect cuboids over infinitely many cubic fields
+  and over a field of every degree n ≥ 2.
+
+**B2′ (degree barrier).** Every degree n ≥ 2 carries perfect cuboids. A proof must therefore use
+[L : Q] = 1 itself: it must be **Mazur-like** (true over Q, false over fields of every higher degree).
+
+**Side observation (B3-type, recorded so it is not re-derived).**
+- Edge-type fields Q(√t), t < 0 (11 fields, |t| ≤ 486 591, including Colman's −209) all have ≥ 2
+  prime factors and 4 | h.
+- But the class-group input comes from the irrational length c itself: u² − c² = a² gives ideals
+  (u ± c) with square-class product, i.e. classes in Cl[2].
+- A Q-cuboid has no irrational length, so no such mechanism can transfer.
+
+**B8 (no Mazur-type tool on X).**
+- The known degree-1 mechanisms:
+  - Mazur's rank-0 quotient (Eisenstein ideal) method;
+  - Chabauty–Coleman;
+  - formal immersion at a fixed prime.
+- All of them need a nonconstant map from the variety to an abelian variety, or étale covers.
+- X (= B) has q = 0 and π₁ = 1. Any map to a curve of genus ≥ 1 would pull back a nonzero 1-form, so
+  there is no Albanese, no étale cover and no map to a positive-genus curve. So **every classical
+  degree-1 tool is structurally unavailable on X**, while B2′ says only a degree-1 tool can work.
+- The only Q-specific input type left is **classification of Galois images over Q**: Theorem D used
+  exactly that, on the isogenous locus.
+- For the generic point this would be an RZB-type classification of 2-adic images of *abelian
+  surfaces* A = Res_{K/Q} E over Q (GSp₄, image in the normaliser of GL₂ × GL₂, ≡ I mod 4 on G_K,
+  with the level-8 gluing). No such classification exists. It is the single concrete
+  "degree-1 tool" the problem appears to need.
