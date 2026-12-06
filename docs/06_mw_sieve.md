@@ -15,7 +15,20 @@ For the following classes, D_c(K) has **no non-cuspidal points**. Hence no perfe
 
 **All four share c1·c2 = 2542 (31·82 = 41·62).** So they share the curve E_A : y² = x³ + 2542² x. The 2-Selmer group of E_A over K = Q(i) is larger than the image of E_A(K)/2E_A(K). The extra Selmer classes are exactly what let this family through the level-2 descent: the descent uses only local conditions, so it cannot tell Selmer from Mordell–Weil.
 
-Open orbits with all entries ≤ 150: 14 → **10**. Of these, 8 have explicit degenerate (real-s) K-points, so they need a Chabauty-type argument, not emptiness. The other 2, **(37,38,77) and (37,65,33)**, have no known points and are not decided by E_A and E_B.
+Two more orbits are closed by the full MW sieve (`scripts/mw_sieve.py`, both curves, 584 places). It empties both **at modulus 4**:
+
+| orbit | survivors at modulus 2 | at modulus 4 |
+|---|---|---|
+| (37, 38, 77) | 16 | **0** |
+| (37, 65, 33) | 32 | **0** |
+
+Validation (`scripts/validate_mw_sieve.py`), run at the same depth:
+- **30 classes with known K-points**: all survive, 0 wrongly emptied.
+- **6 descent-killed classes**: all come out empty, consistent with the descent.
+
+**Open orbits with all entries ≤ 150: 14 → 8.** All 8 that remain have explicit degenerate (real-s) K-points:
+(1,17,15), (1,82,5), (1,97,65), (14,33,65), (15,11,61), (3,35,37), (87,83,13), (15,91,109).
+To close them, one must show that the known points are the only ones. That is a Chabauty or Mordell–Weil-sieve-plus-Chabauty argument, not an emptiness argument.
 
 ## The argument
 - **Setup.** Let s be a non-cuspidal K-point of D_c, i.e. s = c1 A², s² + 1 = c2 B², s² − 1 = c3 C². Its descent datum (u1, ui) = (class(s−1), class(s−i)) lies in the level-2 Selmer set S(c) (`cuboid/descent.py`).
@@ -36,6 +49,5 @@ Open orbits with all entries ≤ 150: 14 → **10**. Of these, 8 have explicit d
 - **Bugs caught by self-checks along the way.** PARI's `ellgroup` generators need not have orders matching `cyc`, and the second basis vector needed correcting. Both are now asserted.
 
 ## Next
-- (37,38,77) and (37,65,33): run the full sieve, and add the third quotient E_C : y² = x³ + 4 dC² x.
 - Add this MW-refined descent as a funnel layer before the mirror certificate. It is cheap.
 - The 8 orbits with real-s points need Chabauty/Mordell–Weil-sieve "all points are known" arguments, not emptiness.

@@ -297,6 +297,4 @@ Together with the 11 orbits from c ≤ 100, there are 14 open orbits with all en
 ## Addendum (iteration 4): Mordell–Weil-refined descent
 `docs/06_mw_sieve.md` closes the four open orbits with c1·c2 = 2542, i.e. (31,82,59), (31,82,83), (31,82,115) and (41,62,127).
 The 2-Selmer group of y² = x³ + 2542² x over Q(i) exceeds its Mordell–Weil image, and no descent datum survives
-once restricted to actual Mordell–Weil points. **Open orbits with entries ≤ 150: 10**:
-- 8 have degenerate real-s points;
-- 2 have no known points: (37,38,77) and (37,65,33).
+once restricted to actual Mordell–Weil points. The full MW sieve also closes (37,38,77) and (37,65,33). **Open orbits with entries ≤ 150: 8**, all with degenerate real-s points.
