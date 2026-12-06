@@ -60,6 +60,14 @@ Long-shot line, with a kill criterion:
 
 **LS5: uniform congruent-number obstruction (one of c1c2, c1c3, c2c3 always non-congruent). KILLED by data.** The open classes have positive ranks on all three j = 1728 quotients (docs/05, 06).
 
+**LS6: arithmetic of the space diagonal of Euler bricks. KILLED (explained by local reasons).**
+- Literature: classical divisibility facts for Euler bricks (an edge divisible by 4, 16, 3, 9, 5, 11) are known. No uniform obstruction on the squarefree part of a²+b²+c² was found.
+- Uniform target tested: a fixed prime or congruence class always divides the squarefree part r of d² = a²+b²+c² for primitive bricks, which would make d² never a square.
+- Data (`bricks.py`, scratch; 29 primitive bricks with edges ≤ 20000): r ≡ 1 mod 8, r ≡ 1 mod 3, all prime factors of r ≡ 1 mod 4, no prime common to all r, and r can be a single prime (e.g. 313921).
+- Each pattern is forced by local arithmetic: d² = f² + c² (f the face diagonal) is a sum of two coprime squares, and the classical parities and 3-adic facts fix r mod 24. A perfect cuboid has no local obstruction (docs/08 §3), so no pattern of this kind can give a proof.
+
+**Queue item (b), CM halving: KILLED on inspection.** log_v(iP) = ι·log_v(P) holds for every point of every CM curve. It is an identity, not a constraint, and is already used by the Z[i]-module Chabauty in docs/07. It cannot rule out points uniformly in c.
+
 **Structural by-products worth keeping**
 - **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
 - **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.
