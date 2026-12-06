@@ -231,6 +231,9 @@ def place_data(c, gensA, gensB, a4A, a4B, dA, dB, p, iota):
     return np.array(rows, dtype=np.int64), mods, allowed
 
 
+HISTORY = []   # (modulus, surviving lattice vectors, torsion orders) after each step
+
+
 def sieve(c, pmax=600, steps=(2, 2, 2, 3, 2, 5, 3, 2, 7, 2, 3, 5)):
     c1, c2, c3 = c
     dA, dB = c1 * c2, c1 * c3
@@ -306,6 +309,7 @@ def sieve(c, pmax=600, steps=(2, 2, 2, 3, 2, 5, 3, 2, 7, 2, 3, 5)):
                 break
         cand = np.concatenate(survivors) if survivors else np.zeros((0, R), dtype=np.int64)
         M = M2
+        HISTORY.append((M, cand.copy(), list(tor_orders)))
         print("  modulus %d: %d informative places, %d cosets survive" % (M, len(proj), len(cand)), flush=True)
         if len(cand) == 0:
             print("  => D_c(K) is EMPTY (sieve complete)", flush=True)

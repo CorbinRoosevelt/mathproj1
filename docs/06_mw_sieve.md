@@ -51,3 +51,23 @@ To close them, one must show that the known points are the only ones. That is a 
 ## Next
 - Add this MW-refined descent as a funnel layer before the mirror certificate. It is cheap.
 - The 8 orbits with real-s points need Chabauty/Mordell–Weil-sieve "all points are known" arguments, not emptiness.
+
+## Iteration 5: per-Selmer-element bookkeeping
+`scripts/sieve_by_element.py` maps each surviving MW coset (mod 2) to its descent datum (u1, ui) through the Kummer classes. `scripts/mirror_points.py` lists the points on all 9 mirrors, including Im s < 0; this corrects an earlier map that missed half of them.
+
+**Result for the 8 point orbits ≤ 150.**
+- In **every Selmer element that survives**, exactly one known degenerate point (up to the obvious symmetries) is present. The Selmer elements without a point are all killed:
+  - (14,33,65): elements with u1 ∈ {(56,∓7), (1,8), (−1,8)} are not in the E_B Kummer image.
+  - (1,82,5): the 4 point-free elements (ui ∈ {(1,1), (41,41), (−1,1), (−41,41)}) lie in the MW image but die in the sieve at modulus 4. The 4 elements with points keep 16 → 128 cosets up to modulus 240.
+  - The other six orbits have Selmer size 4 and 4 points, one per element.
+- So the 2-descent plus the MW sieve is **sharp** on these orbits. What remains is exactly the "only the known points" question on each element's covering curve. That is a Chabauty/Mordell–Weil-sieve problem of the classical kind (cf. Bruin–Stoll).
+
+**New orbits from the 150–200 shell.**
+- (77,179,37): the MW sieve empties at modulus 2, so it is **closed**.
+- (1,193,143): empty at modulus 4, so it is **closed**. At modulus 2 some cosets survived locally but mapped to no Selmer element.
+- (7,195,197): 4 points, s = ±14i, ±i/14.
+- (33,85,157): 4 points, s = ±11i/6, ±6i/11.
+
+**Status.** Open orbits with entries ≤ 200: 10. In each, the descent and the sieve can no longer separate anything from the known points.
+
+**Next.** The decisive step for these orbits is a local argument around the known points: residue-class Chabauty on the genus-5 D_c, or on a quotient with rank < genus, near each degenerate point. Alternatively, a uniform proof that a point whose residue disc lies in a degenerate (mirror) point's MW coset modulo every M must be that point.

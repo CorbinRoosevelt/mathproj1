@@ -298,3 +298,18 @@ Together with the 11 orbits from c ≤ 100, there are 14 open orbits with all en
 `docs/06_mw_sieve.md` closes the four open orbits with c1·c2 = 2542, i.e. (31,82,59), (31,82,83), (31,82,115) and (41,62,127).
 The 2-Selmer group of y² = x³ + 2542² x over Q(i) exceeds its Mordell–Weil image, and no descent datum survives
 once restricted to actual Mordell–Weil points. The full MW sieve also closes (37,38,77) and (37,65,33). **Open orbits with entries ≤ 150: 8**, all with degenerate real-s points.
+
+## Addendum (iteration 5): shell 150 < max ≤ 200
+The run used `scripts/run_funnel_shell.py 150 200` (spawn pool; resumed once after an OOM-killed worker). Output: `results/funnel_shell_150_200.jsonl.gz`.
+
+| layer | orbits |
+|---|---|
+| not locally solvable | 385246 |
+| Fermat | 6493 |
+| descent | 1709 |
+| mirror | 168 |
+| **open** | **4** |
+
+New open orbits: (1,193,143), (7,195,197), (33,85,157) and (77,179,37). See `docs/06_mw_sieve.md`, iteration 5: the MW sieve kills (1,193,143) and (77,179,37). The other two carry degenerate (Re s = 0) points.
+
+**Open orbits with all entries ≤ 200: 10.** All carry known degenerate points, and every surviving Selmer element contains one of them.
