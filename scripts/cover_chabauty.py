@@ -32,7 +32,7 @@ PREC = 30
 
 
 def kel(z):                       # Gaussian tuple -> PARI element of K
-    return pari(f'({z[0]}) + ({z[1]})*y')
+    return pari(f'Mod(({z[0]}) + ({z[1]})*y, y^2+1)')
 
 
 def mobius(T):
