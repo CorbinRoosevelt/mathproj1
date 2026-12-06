@@ -152,3 +152,16 @@ cuboids", Bull. Austral. Math. Soc. 2017.**
   every degree n ≥ 2.
 - This kills hypothesis OD ("no cuboids over odd-degree fields") before any computation. See docs/14
   addendum 5.
+
+## Sixteenth literature check (Dec 6, 2026, ~3:50 PM MST): 2-adic images of abelian surfaces over Q
+Search: classification of 2-adic / mod-8 images of abelian surfaces (GSp₄) over Q; Weil restrictions of
+elliptic curves over imaginary quadratic fields; (N,N)-split genus-2 Jacobians.
+- **No RZB-type classification for abelian surfaces exists.** Partial results:
+  - Brumer–Kramer, arXiv:1701.01890: large 2-adic image; non-existence of abelian surfaces over Q of
+    small conductor, via discriminant bounds;
+  - Vasiu, math/0307097: surjectivity criteria;
+  - Hennessey–Kermorgant–Zhu, arXiv:2510.06423: mod-5 images of LMFDB genus-2 curves;
+  - Bruin–Doerksen, arXiv:0902.3480: arithmetic of (4,4)-split genus-2 Jacobians;
+  - Fité–Guitart, arXiv:1511.02322: Weil restrictions of CM curves;
+  - Archiv Math. 2019 (doi 10.1007/s00013-019-01383-w): BSD over Q(⁴√5) via genus-2 curves. Not relevant.
+- The Brumer–Kramer method needs bounded conductor, so it is B1. Verdict in docs/14 addendum 6.

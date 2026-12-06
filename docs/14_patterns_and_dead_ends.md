@@ -245,3 +245,28 @@ to collapse to.
   surfaces* A = Res_{K/Q} E over Q (GSp₄, image in the normaliser of GL₂ × GL₂, ≡ I mod 4 on G_K,
   with the level-8 gluing). No such classification exists. It is the single concrete
   "degree-1 tool" the problem appears to need.
+
+## Addendum 6 (Dec 6, 2026, ~3:50 PM MST): the missing tool is the problem itself
+Addendum 5 named one remaining Q-specific input: an RZB-type classification of 2-adic images of
+A = Res_{K/Q} E_s over Q. Literature check 16 found none. On reflection it is **circular**:
+- RZB classifies images by finding the rational points of each relevant modular *curve*. It uses
+  Chabauty, rank-0 quotients and formal immersion, and it works because those curves have Jacobians.
+- For A, the moduli space of abelian surfaces with the cuboid-type level-8 image is the twisted
+  Humbert-type surface, i.e. **B itself**. B has q = 0 and π₁ = 1, so it has no Jacobian (B8).
+- So "classify the images" for this image type is literally "find B(Q) on the twists": the cuboid
+  problem. The other known non-existence technique (Brumer–Kramer: small conductor and discriminant
+  bounds) needs bounded ramification, which is B1.
+
+**Consolidated diagnosis after B1–B8.**
+- The cuboid problem is an instance of Lang's conjecture (rational points on a simply connected surface
+  of general type) for a surface that has points over fields of every degree ≥ 2.
+- Every known unconditional Q-specific tool works on curves or on varieties with non-trivial Albanese
+  or π₁. The surface has neither, and every reduction to curves found so far is either:
+  - special (B4: isogenous locus, étale correspondences, octahedral graphs), or
+  - twist-indexed (B1: infinitely many curves).
+- **A resolution therefore needs a genuinely new technique for rational points on surfaces with q = 0
+  and π₁ = 1.** No such unconditional technique is known for any such surface with points.
+- Step-5 random attempts remain worthwhile only if they bring a structure *other than*:
+  - a map to a curve or an abelian variety;
+  - a 2-adic or ℓ-adic congruence (B5, odd ℓ);
+  - a field-uniform statement (B2′).
