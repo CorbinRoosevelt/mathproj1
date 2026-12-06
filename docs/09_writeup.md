@@ -29,10 +29,10 @@ A self-contained summary for readers outside this project.
 - The Tate-curve valuation formula v(q′) = v(q)·δ/ε, together with v(q′) = v(q), forces deg = δ².
 
 **Theorem B [PROVED].** If E_s ~ Ē_s, then E_s is cyclically d-isogenous over K (d odd, d ≥ 3) to the curve of a **mirror (degenerate) point** of the same twist class (up to i-twists).
-- Even degrees are excluded by a Galois-twisted centralizer enumeration (`scripts/level8_centralizer.py`) [COMPUTED].
+- Even degrees are excluded by Lemma E, a hand proof (docs/04 addendum; sign caveat closed in docs/12). The enumeration `scripts/level8_centralizer.py` remains as a check.
 - So "a perfect cuboid gives a curve over Q(i) that is 8-congruent but not isogenous to its conjugate" holds except for an explicit Hecke condition linking the point to a mirror point.
 
-**Theorem D [PROVED, docs/10] (non-isogeny, unconditional).** For a non-degenerate perfect cuboid, E_s is never isogenous to Ē_s. Theorem B plus split Cartan curves: ℓ ≥ 11 by Bilu–Parent–Rebolledo and Balakrishnan et al. (ℓ = 13); ℓ = 3 by a norm argument; ℓ = 7 by descent on X_0(49); ℓ = 5 via the twisted X_0(50) and its rank-0 quotient (CM identification numerical).
+**Theorem D [PROVED, docs/10] (non-isogeny, unconditional).** For a non-degenerate perfect cuboid, E_s is never isogenous to Ē_s. Theorem B plus split Cartan curves: ℓ ≥ 11 by Bilu–Parent–Rebolledo and Balakrishnan et al. (ℓ = 13); ℓ = 3 by a norm argument; ℓ = 7 by descent on X_0(49); ℓ = 5 via the twisted X_0(50) and its rank-0 quotient (the CM count is exact). Independently re-verified without PARI in docs/12; the ℓ = 7 step is re-proved by a local 2-divisibility argument.
 
 ### 2.2 Rational curves on the box variety (docs/03)
 **Theorem C [PROVED].** In the unramified case (both projections étale), the only rational curves on B are the 32 known conics t ∈ {±s, ±1/s}.
