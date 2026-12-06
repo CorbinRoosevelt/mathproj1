@@ -140,3 +140,40 @@ their proofs.** The remaining computational inputs are:
 - the explicit local checks above.
 
 Theorem C (docs/03, the triangle-group commensurator) is still to be verified independently.
+
+## Addendum 2 (Dec 6, 2026, ~2:20 PM MST): arithmetic inputs of Theorem C (docs/03)
+Checked by `scripts/verify/verify_theoremC_inputs.py`, using mpmath and hand Hilbert symbols, without PARI.
+
+1. **The algebra A = (−3, √2) over F = Q(√2).**
+   - At the two real places: split where √2 > 0, ramified where √2 < 0.
+   - At the inert prime 3 (residue field F₉): √2 ≡ i has order 4 in the cyclic group F₉*
+     of order 8, so it is a square and A splits there.
+   - Odd primes other than 3: both entries are units, so A splits.
+   - Parity of the ramification set then forces A to ramify at p₂ = (√2). So
+     Ram(A) = {p₂, ∞₂}, matching Takeuchi's data for Δ(2,3,8). ✓
+2. **Covolume.** In closed form L(2, χ₈) = π²/(8√2), so ζ_F(2) = π⁴/(48√2), and
+   vol(O¹) = 8π·8^{3/2}·ζ_F(2)·(2 − 1)/(4π²)² = **π/6 exactly**. This equals
+   area Δ(3,3,4) = 2·area Δ(2,3,8). It is confirmed numerically to 30 digits via Hurwitz zeta.
+   - A first numerical run with a naive series was off by 1%. That was only slow
+     convergence; the closed form is exact.
+   - Δ⁽²⁾ has integral traces, so it lies in O¹/{±1} for some maximal order O. Equal
+     covolume then gives Δ⁽²⁾ = O¹/{±1}. ✓
+3. **The local count.** A prime 𝔭 of F splits in L = F(i) iff N𝔭 ≡ 1 mod 4. For norms
+   of primes of F this is the same as N𝔭 ≡ 1 mod 8.
+   - The smallest such norm is 9, from the prime above 3.
+   - So r/ψ ≤ 2/(N𝔭 + 1) ≤ 1/5 < 1/3 for every level n ≠ (1). ✓
+   - At inert primes the stable sublattices of O_{L,𝔭} are 𝔭^m·O_{L,𝔭}, which have
+     non-cyclic quotients, so r = 0 there. ✓ (re-read)
+
+**Not recomputed, only re-read:**
+- the strong-approximation product decomposition of Γ′\Δ⁽²⁾;
+- the identification of the cusps with the orbit of z₈;
+- the incidence bound N ≥ 4M.
+
+These are standard but should still be checked by an expert.
+
+**Overall status of open question 4.**
+- Theorems A, B and D are independently verified: exact or table-based, with the one
+  a_p-identification caveat.
+- Theorem C's numerical and arithmetic inputs are verified; its group-theoretic steps
+  were re-read but need an expert.

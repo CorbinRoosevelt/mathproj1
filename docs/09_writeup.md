@@ -88,7 +88,7 @@ Each entry gives the reason, so that nobody repeats it. Details are in docs/08.
 1. The ramified case of Theorem C (rational and elliptic curves on B; Stoll–Testa Q7.5).
 2. ~~Make Theorem B finite.~~ Done: Theorem D (docs/10).
 3. Find a Q-only property that constrains c. Its kill test: the argument must fail over Q(√−209) (Colman) and over real quadratic fields (Euler bricks).
-4. Independent verification. Theorem D: done (docs/12, PARI-free plus Cremona tables; ℓ = 7 step re-proved). Theorems A–C: still open.
+4. Independent verification. Theorem D: done (docs/12, PARI-free plus Cremona tables; ℓ = 7 step re-proved). Theorems A–C: arithmetic inputs verified (docs/12); group-theoretic steps of C re-read only.
 
 ## References
 - Freitag, Salvati Manni, arXiv:1303.6495; Horie, Yamauchi, arXiv:2512.22520 (box variety as a modular surface).
