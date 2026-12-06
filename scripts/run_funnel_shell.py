@@ -1,4 +1,4 @@
-"""Extend the funnel to the shell LO < max(c) <= HI, using 3 recycled processes and one class per relabelling orbit.
+"""Extend the funnel to the shell LO < max(c) <= HI, using 4 recycled processes and one class per relabelling orbit.
 
     PYTHONPATH=. python3 scripts/run_funnel_shell.py 100 150 results/funnel_shell_100_150.json
 
@@ -11,7 +11,7 @@ import json
 import os
 import sys
 import time
-from multiprocessing import Pool
+import multiprocessing as mp
 
 from cuboid.gauss import is_squarefree
 from cuboid.model import D_locally_solvable, relabel_orbit, Y_factors
@@ -69,8 +69,9 @@ def main(lo, hi, out):
             done = {json.loads(l)["key"] for l in f if l.strip()}
     reps = [r for r in representatives(lo, hi) if "%d,%d,%d" % r not in done]
     print("orbits to do:", len(reps), "already done:", len(done), flush=True)
-    # Recycle workers: PARI/SymPy caches grow without bound, and 4 workers at ~3.6 GB each ran out of memory.
-    with Pool(3, maxtasksperchild=50) as pool, open(out, "a") as f:
+    # Workers are recycled as a precaution (the old 3.6 GB-per-worker blow-up was the prime-table bug fixed in gauss.py).
+    # 'spawn', not fork: forked children inherit PARI's stack and segfault at start.
+    with mp.get_context("spawn").Pool(4, maxtasksperchild=200) as pool, open(out, "a") as f:
         for i, res in enumerate(pool.imap_unordered(classify, reps, chunksize=8)):
             f.write(json.dumps(res, sort_keys=True) + "\n")
             f.flush()

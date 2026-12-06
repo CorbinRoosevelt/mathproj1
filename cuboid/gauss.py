@@ -303,6 +303,8 @@ def rational_primes_upto(n):
 def places_with_norm_below(N):
     out = []
     for p in rational_primes_upto(N):
+        if p % 4 == 3 and p * p >= N:
+            continue  # inert place of norm p^2 >= N; do not build its p^2 residue table
         for P in primes_above(p):
             if P.q < N:
                 out.append(P)
