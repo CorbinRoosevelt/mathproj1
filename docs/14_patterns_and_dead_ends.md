@@ -270,3 +270,18 @@ A = Res_{K/Q} E_s over Q. Literature check 16 found none. On reflection it is **
   - a map to a curve or an abelian variety;
   - a 2-adic or ℓ-adic congruence (B5, odd ℓ);
   - a field-uniform statement (B2′).
+
+## Addendum 7 (Dec 6, 2026, ~4:10 PM MST): step-5 attempt with a symmetry structure
+**Idea.**
+- Euler's derived brick (a, b, c) ↦ (bc, ac, ab) is an involution of the brick surface Y.
+- If it lifted to the double cover X (D·D′ a square on Y), it would add an automorphism of X(Q). Symmetry
+  is a structure outside the B5–B8 list.
+**Result.** It does not lift.
+- On 7 primitive bricks, sqf(D) and sqf(D′) are different non-trivial classes, e.g.
+  (44, 117, 240): 2929 vs 6434041, and (140, 480, 693): 4321 vs 28249.
+- Derivation pairs bricks and **swaps** their obstruction classes. (429, 880, 2340) is the derived brick
+  of (44, 117, 240), with classes 6434041 and 2929.
+- For a perfect cuboid, D′ = (abc)²(a⁻² + b⁻² + c⁻²) is a square iff a⁻² + b⁻² + c⁻² is one. That is not
+  forced, so derivation sends a perfect cuboid to a plain Euler brick.
+- Dead: it gives no new automorphism of X. The known automorphisms of X are finite and already used
+  (octahedral, docs/11).
