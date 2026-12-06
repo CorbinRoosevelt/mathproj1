@@ -207,3 +207,72 @@ genus-2 factor Y.
 Literature (Dec 6, 2026): searching for rational curves on (C × C)/(ι, ι) found only
 results on symmetric squares and mixed quotients (arXiv:1708.01750, arXiv:2011.14649).
 Nothing on this diagonal quotient.
+
+## Literature check 11 (Dec 6, 2026, ~12:55 PM MST): what is already known about Y; status of Conjecture Y
+
+Sources read: Stoll–Testa arXiv:1009.0388v3, "Curves on the surface of cuboids", from the
+full PDF text, §§4, 5, 7; and Pakovich arXiv:2503.14413.
+
+**Already in Stoll–Testa (not new here):**
+- My Y is their **Z = S̄/G₀⁺**: the double cover of the quadric branched over a (6,6)
+  divisor, doubly covered by C × C with C: y² = 2(x⁵ − x). They note it is of general type
+  and go no further with it.
+- **Degree.** On S̄ the hyperplane class is K_S = π*O(1,1). So a rational curve with
+  parametrisation degrees (a, b) has degree K·C = a + b. Their classification covers all
+  integral curves of degree ≤ 6, i.e. a + b ≤ 6.
+  - Consequence: the p = 13, 17 runs above (a + b ≤ 4) and the Y run are **sanity checks
+    inside the known range**, not new evidence. Only a + b ≥ 8 is new; odd degrees do
+    not occur.
+- **Lemma 7.7.** A rational curve that is not a conic meets the exceptional divisor with
+  C·E ≥ 8; this recovers [GFU20]. Their proof uses the smooth double cover
+  (X × X)/G₀⁺ → C × C: genus-2 curves there are graphs of automorphisms of C.
+- **Automorphism-graph curves.** In their list, images of graphs of automorphisms of X
+  give the 32 conics, 3 × 16 genus-1 curves, and 16 curves isomorphic to the Fermat quartic
+  (genus 3).
+  - My octahedral-preimage table (4 V4 graphs → 32 conics; 12 graphs → 48 genus-1 curves;
+    8 graphs → 16 genus-3 curves) **reproduces exactly these numbers**. That independently
+    validates `octahedral_preimages.gp`.
+- **Question 7.5** (are all curves of genus ≤ 1 in their known set G?) is the open question.
+
+**New here** (not stated in Stoll–Testa or elsewhere that I found):
+- The reduction **Conjecture Y ⇒ (rational-curve half of Question 7.5)**, proved above.
+  It sends the genus-0 problem from the level-8 surface B (K² = 16, c₂ = 80) to the
+  genus-2 quotient Y. Invariants of Y: χ(O) = 5, p_g = 4, q = 0, K² = 4, c₂ = 56, with 36 A₁
+  points.
+- **Restatement.** For rational s, t, the odd-multiplicity parts of s⁻¹(S) and t⁻¹(S)
+  agree as divisors (S = the 6 octahedral points), if and only if t = g∘s with g
+  octahedral.
+
+**Pakovich (arXiv:2503.14413).** For A⁻¹(K) = B⁻¹(K), the theorems need K **infinite**
+(heights, Northcott). The paper says that for a finite set K the rational-function case
+"remains largely unresolved". The only general result is Bellaïche's, which needs
+infinitely many finite K. So no published tool covers one six-point set, even with
+the stronger full-preimage condition.
+
+### Finiteness assessment (checklist item 2)
+
+Every available route to Conjecture Y is either non-uniform or blocked:
+- **Bogomolov / Miyaoka effective bounds** need K² > c₂ on some cover where the curves have
+  bounded genus. Y has 4 < 56 and B has 16 < 80.
+  - C × C satisfies the inequality (K² = 8 > c₂ = 4), but rational curves on Y lift to
+    curves on C × C of **unbounded** genus g_D (the r odd points give g_D = r/2 − 1).
+    So it gives nothing uniform.
+- **Lattice / degree-form arguments.** f₁ ± f₂ : D → J(C), and the elliptic characters
+  give x(P ± Q) rational in x. These only reproduce deg(f₁ − f₂) + deg(f₁ + f₂) = 2(a + b)
+  and the parity conditions already used, so they add no constraint.
+- **Case-by-case in g_D** (g_D = 3 is étale double covers, g_D = 4, …) is the trap.
+  Moreover a + b ≤ 6 is already done by Stoll–Testa.
+- **Searches at a + b ≥ 8** with p ≥ 13 need about 13¹⁰ functions per side. That is
+  only bound-raising.
+
+**Decision.** Conjecture Y is the cleanest current form of the genus-0 problem, and the
+reduction Y ⇒ R is the finite, new result of this run. I see no finite route to proving
+Y, so I am stopping this line rather than computing more cases. Y is recorded as an
+open problem.
+
+**Same failure pattern as before.** Every tool here (Riemann–Hurwitz, degree forms,
+parity counts) sees only *discrete ramification data*. Exactly as with the twist
+barrier, that data is consistent with the expected-dimension count (all solutions are
+unlikely intersections) but cannot exclude them. A proof needs a genuinely hyperbolic
+input: an orbifold Miyaoka–Yau inequality strong enough for c₂ ≫ K², or a
+Bakker–Tsimerman-type argument made effective at small level.

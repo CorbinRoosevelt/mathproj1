@@ -94,3 +94,11 @@ Question: does a known function-field Frey–Mazur theorem settle genus-0 Stoll�
   Legendre curves are not semistable.
 
 None of them covers level 8. Details are in `docs/11_rational_curves_search.md`.
+
+## Eleventh literature check (Dec 6, 2026, ~12:55 PM MST): Stoll–Testa's genus-2 quotient Z; Pakovich
+- Stoll–Testa arXiv:1009.0388v3 already know my Y (their Z = S̄/G₀⁺), the degree a + b, the
+  classification for a + b ≤ 6, Lemma 7.7 (C·E ≥ 8), and the automorphism-graph curves.
+  They do **not** state the reduction to Z.
+- Pakovich arXiv:2503.14413: the finite-K case of shared preimages is open.
+
+Details are in `docs/11_rational_curves_search.md`.
