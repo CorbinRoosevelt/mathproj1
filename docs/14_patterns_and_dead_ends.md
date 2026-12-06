@@ -160,3 +160,21 @@ kind that could exclude the specific "conjugate, anti-symplectic, full level-4" 
 - Kill test: it must fail for Colman's pair over Q(√−209).
 - docs/00 notes that RZB is blind to the cuboid condition for a single curve. The *pair* image
   (E_s and Ē_s as a G_Q-module of rank 4, i.e. A = Res E_s) has not been checked.
+
+**Candidate test, done in the same run: closed (circular).**
+- For a cuboid, A = Res_{K/Q} E_s has G_Q-image in GSp₄(Z₂) contained in a specific open subgroup 𝒢:
+  - on G_K, the image is diagonal mod 16 under ψ (E_s[16] ≅ Ē_s[16]) and trivial mod 4;
+  - complex conjugation acts by the swap twisted by ψ.
+- So A is a Q-point of the Siegel modular threefold A₂(𝒢).
+- Any Mazur- or RZB-type input would have to classify Q-points of A₂(𝒢) away from special loci. But
+  the abelian surfaces of the form Res_{K/Q}(E) form a Humbert-type surface in A₂, and with this level
+  structure that surface is the twisted B.
+- Also, the mod-16 module W (E_s[16] with descent data) does **not** give a Q-point on a modular
+  *curve* X_W(16): conj sends (E_s, α) to (Ē_s, ᾱ), and that is not isomorphic to (E_s, αM), because
+  E_s ≇ Ē_s (Theorem D).
+- So non-isogeny keeps the problem on a surface. **Theorem D's template (a bounded-level curve with
+  known Q-points) cannot apply to the generic case, precisely because of Theorem D itself.**
+
+This last point is a structural explanation of B4: the special-locus method works on the isogenous
+locus *because* an isogeny collapses the pair to a single curve. On the complement there is no curve
+to collapse to.
