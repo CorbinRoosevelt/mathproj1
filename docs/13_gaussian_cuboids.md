@@ -86,3 +86,42 @@ uniform conjecture becomes:
 > modulo V4.
 
 That would be a candidate Q-specific property of exactly the kind docs/09 Q3 asks for.
+
+## Result of the next step: class groups of the failure fields (Dec 6, 2026, ~2:10 PM MST)
+Scripts:
+- `scripts/experiments/brick_classgroups.py` (Euler bricks with edges ≤ 20 000);
+- `scripts/experiments/edgecub_all.py` (edge type, as in Colman);
+- `scripts/experiments/facecub_all.py` (face-diagonal type);
+- `scripts/experiments/nearcuboid_classgroups.py`.
+
+Class groups use PARI `bnfinit`, which assumes GRH; the 2-ranks are also forced by genus theory.
+
+| near-cuboid type (the one irrational length) | fields Q(i, √D) | with odd class number |
+|---|---|---|
+| body diagonal (Euler bricks) | 29 | 0 |
+| edge (Colman type, D = −209, −2929, …) | 15 | 0 |
+| face diagonal | 47 | 0 |
+
+So GC fails over 91 fields plus Colman's, and **every one of them has even class number**.
+
+**But this is very likely genus theory, not a mechanism.**
+- Every D observed has ≥ 2 prime factors, e.g. 209 = 11·19, 589 = 19·31, 3826 = 2·1913.
+- Genus theory for F/Q(i) then forces a nontrivial 2-part.
+- A direct analysis of a point with t = σ(s) shows no class-group input:
+  - κ(s) = κ(σs) gives s/σ(s) ∈ F*² with norm ±1;
+  - Hilbert 90, using −1 = N(i), gives **s ∈ K*·F*²**, and the same for s² ± 1;
+  - this is a pure Galois-descent condition, with no ideals involved.
+
+**Verdict on GC_h** ("odd class number ⇒ injectivity").
+- It is not refuted: no counterexample among 92 fields.
+- It is unsupported by any mechanism, and plausibly an artifact of D always being composite.
+- The decisive test would be a near-cuboid with D = ±p or ±2p (few ramified primes), where genus
+  theory gives no 2-part. None occurs in these ranges.
+- GC_h is recorded as a weak heuristic, not pursued further. **GC over Q(i)** stays the main new
+  formulation of this file.
+
+**New structural fact (Galois descent of near-cuboid points).** For any quadratic F = K(√D) and any
+B-point (s, σs) over F, each of s, s² + 1, s² − 1 lies in K*·F*².
+- So such a point is a K-point of a **twist of B by D-classes**, which brings back the twist barrier.
+- In other words, quadratic near-cuboids are points of twists of B over K, matching the twist-barrier
+  description in docs/08.
