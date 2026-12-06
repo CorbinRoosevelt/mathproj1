@@ -83,6 +83,17 @@ Long-shot line, with a kill criterion:
 - q(B̃) = 0 and B is simply connected. Any dominant rational map B ⇢ Y pulls back nonzero holomorphic 1-forms from Y if h⁰(Ω¹_Y) > 0, which is impossible.
 - So B has no dominant map to a curve of positive genus, to Sym²C, or to any subvariety of an abelian variety. Faltings-type finiteness can only enter through correspondences B ← Z → Y. Here Z must be a cover of B, which is branched (B has no étale covers) and forces unbounded twists (§3). This closes the whole "map to something hyperbolic" family at once.
 
+**LS9: Beauville's double cover with an explicit twist. KILLED (matches §3).**
+- Q-specific hope: Minkowski's theorem (Q has no unramified extensions) forces the twist d_P of a rational point to be trivial. Then P lifts to X(Q) → (C × C)(Q), a finite set.
+- Computation: X = (X8 × X8)/ΔG′ and X8/G′ = C: y² = s(s⁴ − 1). Over a point (s, t) of B, the fibre of X is defined over K(√(s(s⁴−1))). So d_P = s(s⁴−1) = c1·c2·c3 mod squares, the product of the Kummer classes.
+- d_P is ramified exactly at the primes in the support of c, which is arbitrary, so Minkowski gives nothing. The lift lands on C_d × C_d with d = c1c2c3: the docs/05 genus-2 layer again, one twist per class.
+
+**Endless-cycle check (CLAUDE.md step 2), Dec 5, 2026, ~11:10 PM MST.** Nine long shots and three queue items are now dead. All the cheap uniform levers available on B fail for the same two structural reasons:
+- B has no 1-forms and no étale covers.
+- Quadratic-field cuboids exist.
+
+Continuing to generate and kill ideas is becoming its own cycle. A further idea is worth pursuing only if it names a specific Q-only property (Minkowski, class number one of Z[i], the unique real place) *and* a mechanism by which that property restricts the classes c. LS9 shows that the most natural such mechanism does not work.
+
 **Structural by-products worth keeping**
 - **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
 - **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.

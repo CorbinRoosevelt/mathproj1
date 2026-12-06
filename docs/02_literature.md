@@ -68,3 +68,7 @@ Search: non-isogenous 16-congruent elliptic curves; curves congruent to their Ga
 Search: genus-2 Jacobians split over a quadratic field into conjugate curves; Frey–Kani (N,N) gluing; Weil restriction.
 - Fité–Guitart arXiv:2212.11102; Hanselman–Schiavone–Sijsling arXiv:2005.03587 (gluing along 2-torsion); Bruin–Doerksen arXiv:0902.3480 ((4,4)-split); arXiv:2502.09753 (ℓ-torsion gluing).
 - None addresses level-8/16 gluing of Q(i)-conjugate pairs or cuboids. Outcome: docs/08, queue item (c) killed.
+
+## Seventh literature check (Dec 5, 2026, ~11:10 PM MST): rational distances, new 2026 claims
+- Rational distances from collinear centres: arXiv:2103.14932 (integer distances from collinear lattice points; genus-1 reduction). Love arXiv:2310.02534 and arXiv:1502.07312 (points at rational distance from the vertices of polygons). None treats reformulation 2.2 (s ∈ Q(i) with |s|, |s²±1| rational).
+- New 2026 claims re-checked: Yelle arXiv:2602.00239 (v2 is explicitly partial); Peschmann arXiv:2604.28072 (fibres); a Zenodo "complete solution" (unreviewed, not relied on). De Grey–Gibbs–Helm arXiv:2401.06784 (search algorithms, no proof). The problem is still open.
