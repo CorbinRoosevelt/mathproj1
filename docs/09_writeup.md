@@ -32,6 +32,8 @@ A self-contained summary for readers outside this project.
 - Even degrees are excluded by a Galois-twisted centralizer enumeration (`scripts/level8_centralizer.py`) [COMPUTED].
 - So "a perfect cuboid gives a curve over Q(i) that is 8-congruent but not isogenous to its conjugate" holds except for an explicit Hecke condition linking the point to a mirror point.
 
+**Theorem D [PROVED, docs/10] (non-isogeny, unconditional).** For a non-degenerate perfect cuboid, E_s is never isogenous to Ē_s. Theorem B plus split Cartan curves: ℓ ≥ 11 by Bilu–Parent–Rebolledo and Balakrishnan et al. (ℓ = 13); ℓ = 3 by a norm argument; ℓ = 7 by descent on X_0(49); ℓ = 5 via the twisted X_0(50) and its rank-0 quotient (CM identification numerical).
+
 ### 2.2 Rational curves on the box variety (docs/03)
 **Theorem C [PROVED].** In the unramified case (both projections étale), the only rational curves on B are the 32 known conics t ∈ {±s, ±1/s}.
 - The proof uses the commensurator of the (2,3,8) triangle group. It identifies Δ(3,3,4) = O¹/{±1} for a maximal order O in the quaternion algebra (−3, √2) over Q(√2), by a covolume check.
@@ -82,7 +84,7 @@ Each entry gives the reason, so that nobody repeats it. Details are in docs/08.
 
 ## 4. Open questions that would be genuine progress
 1. The ramified case of Theorem C (rational and elliptic curves on B; Stoll–Testa Q7.5).
-2. Make Theorem B finite: bound d in terms of c, or show the Hecke condition is impossible.
+2. ~~Make Theorem B finite.~~ Done: Theorem D (docs/10).
 3. Find a Q-only property that constrains c. Its kill test: the argument must fail over Q(√−209) (Colman) and over real quadratic fields (Euler bricks).
 4. Independent verification of Theorems A–C and of the computations, in Magma or Sage.
 

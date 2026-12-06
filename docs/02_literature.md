@@ -72,3 +72,10 @@ Search: genus-2 Jacobians split over a quadratic field into conjugate curves; Fr
 ## Seventh literature check (Dec 5, 2026, ~11:10 PM MST): rational distances, new 2026 claims
 - Rational distances from collinear centres: arXiv:2103.14932 (integer distances from collinear lattice points; genus-1 reduction). Love arXiv:2310.02534 and arXiv:1502.07312 (points at rational distance from the vertices of polygons). None treats reformulation 2.2 (s ∈ Q(i) with |s|, |s²±1| rational).
 - New 2026 claims re-checked: Yelle arXiv:2602.00239 (v2 is explicitly partial); Peschmann arXiv:2604.28072 (fibres); a Zenodo "complete solution" (unreviewed, not relied on). De Grey–Gibbs–Helm arXiv:2401.06784 (search algorithms, no proof). The problem is still open.
+
+## Eighth literature check (Dec 6, 2026, ~12:30 AM MST): Q-curves and split Cartan curves
+- Bilu–Parent–Rebolledo arXiv:1104.4641: quadratic Q-curves of degree N ↔ X_0^+(N); no non-CM points on X_sp(p) for p ≥ 11, p ≠ 13.
+- Balakrishnan–Dogra–Müller–Tuitman–Vonk (Annals 2019): X_s(13).
+- arXiv:1212.4713 (surjectivity for quadratic Q-curves); Ellenberg math/0311497.
+- Zywina, "possible images of mod ℓ representations": N_sp(5) j-map.
+- None applies these results to cuboids. Used in docs/10.
