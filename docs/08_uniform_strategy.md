@@ -174,3 +174,23 @@ Continuing to generate and kill ideas is becoming its own cycle. A further idea 
 | Density over c (Smith) | Done in the literature: Asiryan arXiv:2609.38650. |
 
 **Conclusion.** Under the twist barrier, the only uniform twist-sensitive tools are density theorems, and those cannot settle every case. I see no idea that "may work" in the sense of CLAUDE.md. Settling the problem appears to need a genuinely new uniform method for rational points in twist families of a fixed curve, which is currently out of reach. The finite, valid results of this phase are Theorem D (docs/10), Lemma E (docs/04) and Theorem C′ (docs/03).
+
+## 9. Frontier assessment (Dec 6, 2026, ~2:45 PM MST)
+Checklist run. The arXiv listing for cuboids/Euler bricks is unchanged since literature check 11; all recent
+papers are already logged in docs/02. Candidate next targets, each with its finiteness verdict:
+
+| Candidate | Verdict |
+|---|---|
+| **Conjecture Y** (docs/11), Theorem-C method | The étale case for Y is the same condition (r = M = 2a + 4) as Theorem C, so nothing is new. The ramified case has no group-theoretic description. |
+| Conjecture Y, **orbifold-étale extension** (s, t orbifold coverings of the (2,3,8) orbifold with the *same* pulled-back orbifold on P¹_x) | Theorem C's argument would go through, but this covers only a measure-zero family. The B-condition does not force equal ramification over the order-2 and order-3 cone points. Low value; not pursued. |
+| Conjecture Y, **degree-8 search** (new territory beyond Stoll–Testa's degree ≤ 6) | Degree bookkeeping: b ≤ 3a − 2 (from r ≥ 2b + 4 and r ≤ 6a), so a + b = 8 means (3,5) or (4,4). Brute force over F₁₃ needs ≈ 10¹⁰ keys (memory-infeasible). The solve-for-t route needs a Gröbner system for each of ≈ 3·10⁴ orbit representatives. Not finite in practice. |
+| **Q3: a Q-only property constraining c**, from Theorem D's non-isogeny | Forced multiplicative primes (3 by Lemma 1, and others from the classical divisibilities 5, 7, 11, 19 \| edge) give local Tate-curve conditions. Those conditions are exactly the local content of the twist class c. That is the twist barrier again. |
+| **Gluing H_s** (genus-2 curve over Q with J ~ Res E_s) | Known construction (Fité–Guitart). The twist depends on c. |
+| Bombieri–Lang-free finiteness for B | Needs an unconditional technique for simply connected general-type surfaces with K² < c₂: Bogomolov fails, there is no Albanese, and Lawrence–Venkatesh-type methods are not uniform over the base. None is known. |
+
+**Conclusion.** Every remaining line either repeats a settled case, is not finite, or meets the twist barrier.
+The project has reached the frontier of known technique. The two finite open items that remain are both
+reviews, not discoveries:
+1. Expert review of Theorem C's group-theoretic steps (docs/12).
+2. A rigorous Faltings–Serre identification E′ ~ 50b (or a direct 2-descent showing rank 0), to remove
+   the last a_p-based link in Theorem D.
