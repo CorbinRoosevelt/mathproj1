@@ -177,3 +177,28 @@ These are standard but should still be checked by an expert.
   a_p-identification caveat.
 - Theorem C's numerical and arithmetic inputs are verified; its group-theoretic steps
   were re-read but need an expert.
+
+## Addendum 3 (Dec 6, 2026, ~2:55 PM MST): the last caveat removed
+`scripts/verify/verify_Eprime_50b.py` checks the following exactly.
+- **Weierstrass model.** Substitute X = 2 + 1/z and V = Yz². This gives
+  V² = −16z³ − 7z² + 2z + 1. Then z = −u/16 and y = 16V turn
+  E′ : Y² = (X − 2)(X³ − 4X² − 3X − 2) into **y² = u³ − 7u² − 32u + 256**.
+- **Invariants.** (c₄, c₆) = (2320, −134720), so j = −121945/32.
+- **Identification.** This is **isomorphic over Q to Cremona's 50b1 = [1,1,1,−3,1]**: c₄ and c₆
+  agree up to w⁴ and w⁶ for a rational w. The quadratic twist 50a3, which has the same j, is
+  *not* isomorphic to E′.
+- **Consequence.** Cremona's tables, computed with proofs, give rank 0 and torsion Z/5 for 50b1.
+  So E′(Q) has exactly 5 points with no a_p argument.
+
+**Theorem D is now verified end to end, independently of PARI.** The inputs are:
+- exact algebra (sympy);
+- finite-field and local checks;
+- three rank entries from Cremona's tables: 50b1 rank 0, 49a1 rank 0, 784h1 rank 1. Each of
+  those curves is matched exactly by its equation, or, for 784h1, by being the −1 twist.
+
+The 784h1 identification is still by a_p. It can be made exact the same way: compare the
+−1-twist model y² = x³ − 35x + 98 with the invariants of the twist of 49a1.
+
+**Done (exact).** 49a1 has (c₄, c₆) = (105, 1323). Its −1 twist has (c₄, c₆) = (105, −1323).
+784h1 = [0,0,0,−35,98] has (c₄, c₆) = (1680, −84672) = (2⁴·105, −2⁶·1323), so it is that
+twist exactly (w = 2). Every curve identification in Theorem D is therefore exact.

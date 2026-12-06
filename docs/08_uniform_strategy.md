@@ -192,5 +192,5 @@ papers are already logged in docs/02. Candidate next targets, each with its fini
 The project has reached the frontier of known technique. The two finite open items that remain are both
 reviews, not discoveries:
 1. Expert review of Theorem C's group-theoretic steps (docs/12).
-2. A rigorous Faltings–Serre identification E′ ~ 50b (or a direct 2-descent showing rank 0), to remove
-   the last a_p-based link in Theorem D.
+2. ~~A rigorous identification E′ ~ 50b.~~ Done: E′ ≅ 50b1 exactly (docs/12 addendum 3); the
+   last a_p-based link in Theorem D is gone.
