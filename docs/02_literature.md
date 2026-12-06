@@ -49,3 +49,11 @@ Searches: perfect cuboid + Chabauty / Mordell–Weil sieve / covering curves; pe
 - **Method sources.** Siksek, "Explicit Chabauty over number fields" (restriction of scalars); Rayor Hast, two-cover descent for genus 2 (genus-5 covers handled by elliptic Chabauty over extensions); Bruin–Stoll for the MW sieve.
 
 **Relation to this project.** Our slicing is by Gaussian twist class c (one genus-5 curve D_c over Q(i), covers Y_k of genus 17), not by (m,n), so neither the results nor the fiber lists overlap directly. Methodologically, their "only degenerate points" step (a rank-0 or low-rank quotient plus torsion/Chabauty) is exactly what our remaining open classes need; see `docs/07_cover_chabauty.md`.
+
+## Fourth literature check (Dec 5, 2026, ~9:45 PM MST): uniform approaches
+- Freitag–Salvati Manni arXiv:1303.6495; Horie–Yamauchi arXiv:2512.22520: B ≅ (X(8) × X(8))/ΔG over Q(i). Points ↔ 8-congruent pairs with level-4 structure (Kani–Schanz modular diagonal quotient surfaces).
+- **Simply connected:** arXiv:2310.12710, "The fundamental group of surfaces parametrizing cuboids". The cuboid surface and its minimal resolution are simply connected. This rules out étale-cover/Albanese/Faltings strategies.
+- Chen, arXiv:1405.6385: infinitely many non-isogenous pairs over Q with the same mod-8 representation.
+- No literature found on "elliptic curve over Q(i) 8-congruent to its Galois conjugate" or on the rational-distance form |s|, |s²±1| ∈ Q.
+- No literature on Frey-curve/modular-method attacks on cuboids found.
+- Kani's cuboid talk (queensu.ca) could not be fetched: host blocked from this session.

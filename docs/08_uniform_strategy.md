@@ -1,0 +1,31 @@
+# 08: Strategy reset (Dec 5, 2026, ~9:45 PM MST): only uniform arguments
+
+**Decision (per the user).** Case-by-case closing of twist classes, orbits or shells is stopped. It is never-ending and cannot give a finite proof. Docs 06–07 (MW sieve, cover Chabauty) are retained as tools for *testing* uniform conjectures only. See `CLAUDE.md` for the start-of-run checklist.
+
+## 1. Structure of the problem (literature, checked Dec 5, 2026)
+- **Modular description.** Freitag–Salvati Manni (arXiv:1303.6495) and Horie–Yamauchi (arXiv:2512.22520): the box variety B is isomorphic over Q(i) to (X(8) × X(8))/ΔG, where G = ker(PSL2(Z/8) → PSL2(Z/4)) ≅ (Z/2)³. B has 48 nodes.
+- **Moduli interpretation.** This is a Kani–Schanz modular diagonal quotient surface: its points are pairs of elliptic curves with isomorphic mod-8 representations, with level-4 structure.
+- **Beauville's double cover.** Beauville's X → B is branched only at the 48 nodes, and X = (X8 × X8)/ΔG′. It maps with degree 4 onto C × C, where C = X8/G′ is the genus-2 curve y² = s(s⁴−1) (our docs/05 genus-2 piece).
+- **Our D_c.** D_c is the (Z/2)³ Kummer cover of X(4) = P¹_s branched at the 6 cusps {0, ∞, ±1, ±i}, i.e. a twist of X(8) → X(4) over K. The twist classes c ∈ H¹(K, (Z/2)³) are infinitely many.
+
+## 2. Uniform reformulations (all cases at once)
+1. **Elliptic curves.** A perfect cuboid gives E = E_s/Q(i) (Legendre λ = −(s²−1)²/(4s²), with full 4-torsion over K), and E[8] ≅ Ē[8] compatibly with the level-4 structures. This holds because the cuboid forces the twist class c to be rational, i.e. conjugation-invariant.
+   - The **isogenous case** E ~ Ē is reduced to mirror (degenerate) points, uniformly: docs/04, Theorems A and B.
+   - **Remaining uniform statement (≡ the perfect cuboid problem):** an E_s over Q(i) with full 4-torsion that is compatibly 8-congruent to its conjugate is isogenous to it.
+2. **Rational distances.** Equivalently, there is s ∈ Q(i), off the 9 mirrors, with |s|, |s² + 1| and |s² − 1| all rational. Equivalently, w = s² is at rational distance from −1, 0 and 1, and |w| is a rational square.
+   - Each norm condition corresponds to one face diagonal. Check on the integer-diagonal box (104, 153, 672; 697), which has two rational face diagonals: in every orientation exactly two of the three moduli are rational.
+   - Literature check: no source found stating this exact form. Nearest is J. Love, arXiv:2310.02534 (rational configuration problems).
+
+## 3. Uniform strategies ruled out (do not retry)
+- **Étale cover + Chevalley–Weil + Faltings.** B (and its resolution) is **simply connected** (arXiv:2310.12710), so q = 0 and there are no étale covers. Beauville's double cover maps to C × C and would give finiteness, but it is branched at the nodes. Rational points can reduce to a node mod p for any p, so the twists needed are unbounded. This is exactly why finiteness is only known conditionally on Bombieri–Lang.
+- **Modular method (Frey curve and level lowering).** The equations involve only squares, so there is no large prime exponent; mod-8 congruences are abundant (Chen, arXiv:1405.6385, gives infinitely many non-isogenous 8-congruent pairs over Q).
+- **Uniform local obstruction.** Impossible: locally solvable twist classes with points exist in every shell (docs/01).
+- **Uniform Chabauty in the fibrations.** Fibre ranks are unbounded; uniform Mordell bounds (Dimitrov–Gao–Habegger) depend on the rank.
+- **Case-by-case closing of classes or fibres.** Never terminates. Peschmann and Cipollini (2026) do this for m ≤ 100.
+
+## 4. What a finite proof would require
+A new uniform idea for the rational points on a simply connected surface of general type with q = 0. No such unconditional technique is known for any surface of this kind that has rational points. The most specific handle is reformulation 2.1, a statement purely about mod-8 Galois representations of curves over Q(i).
+
+Long-shot line, with a kill criterion:
+- **The idea.** A proof that compatible 8-congruence E[8] ≅ Ē[8] (together with full 4-torsion and the cuboid shape of the Kummer data) forces a 16-congruence, and inductively 2^∞, would imply E ~ Ē by Faltings' isogeny theorem.
+- **Kill criterion.** Search for non-isogenous examples in relaxations that keep the full level-4 structure and the conjugate pairing. If they exist, the lifting idea is false as stated, and any proof must use whatever the relaxation dropped.
