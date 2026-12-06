@@ -38,6 +38,13 @@ def representatives(lo, hi):
 
 
 def classify(c):
+    try:
+        return _classify(c)
+    except Exception as exc:  # record and move on; such classes are re-run after the fix
+        return {"key": "%d,%d,%d" % c, "layer": "error", "error": repr(exc)[:500]}
+
+
+def _classify(c):
     key = "%d,%d,%d" % c
     orbit = sorted("%d,%d,%d" % o for o in relabel_orbit(c))
     if not D_locally_solvable(c)[0]:
@@ -75,7 +82,7 @@ def main(lo, hi, out):
         for i, res in enumerate(pool.imap_unordered(classify, reps, chunksize=8)):
             f.write(json.dumps(res, sort_keys=True) + "\n")
             f.flush()
-            if res["layer"] in ("mirror", "open") or i % 2000 == 0:
+            if res["layer"] in ("mirror", "open", "error") or i % 2000 == 0:
                 print(i, res["key"], res["layer"], round(time.time() - t0), flush=True)
     print("finished", round(time.time() - t0))
 

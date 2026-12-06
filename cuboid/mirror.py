@@ -194,8 +194,11 @@ def weierstrass(fac_subset, r0):
 
 
 def sp_to_pari(v):
-    v = sp.nsimplify(v)
-    re, im = sp.Rational(sp.re(v)), sp.Rational(sp.im(v))
+    # Exact: the a-invariants are Gaussian rationals.  (sp.nsimplify was used here before; on large
+    # exact rationals it can return spurious radical forms such as 2**(14/19)*7**(11/19).)
+    v = sp.expand(v)
+    re, im = v.as_real_imag()
+    re, im = sp.Rational(sp.expand(re)), sp.Rational(sp.expand(im))
     return "(%s)+(%s)*y" % (re, im)
 
 
