@@ -94,3 +94,49 @@ Every computational input of Theorem D is reproduced by an independent method:
 
 The only non-rigorous link is the identification E′ ~ 50b, which rests on matching
 a_p for p < 60. PARI's direct rank computation for E′ covers it.
+
+## Addendum (Dec 6, 2026, ~2:00 PM MST): Theorems A and B, and Lemma E
+
+### Lemma 1 (3 is multiplicative) [re-checked]
+- **The case analysis was re-read.** Pythagorean faces give 3 | ab, ac, bc. So in every case
+  s ≡ ρ mod 3 for a cusp ρ ∈ {0, ∞, ±1, ±i}.
+- **Pole of j** (`scripts/verify/verify_lemma1.py`, sympy).
+  - j(s) = 16·N(s)³ / (s⁴(s−1)⁴(s+1)⁴(s²+1)⁴), with N = (s⁴ − 2s³ + 2s² + 2s + 1)(s⁴ + 2s³ + 2s² − 2s + 1).
+  - deg N³ = 24 and deg denominator = 20, so the pole at ∞ also has order 4.
+  - N(0)³·16 = 16 and N(±1)³·16 = N(±i)³·16 = 2¹⁶, and the leading coefficient is 16. All are 3-adic units.
+  - So v₃(j) = −4·v₃(s − ρ) < 0 exactly.
+- **Semistability** comes from Raynaud's criterion (E[4] ⊂ E(K), 3 ∤ 4). ✓
+
+### Theorem A (square degree) [re-read]
+- v_P(q′) = v_P(q) because j(Ē) = σ(j(E)), and σ fixes the inert prime 3.
+- deg φ = #C = δ·ε. The formula v(q′) = v(q)·δ/ε then forces δ = ε. ✓
+
+### The Kummer description of K(E_s[8]) [now verified exactly]
+`scripts/verify/verify_kummer8.py` uses the full-2-torsion halving criterion: P ∈ 2E(F) iff
+x(P) − e is a square in F for each e ∈ {0, 1, λ}. It applies this to the six 4-torsion
+x-coordinates over Q(i)(s):
+
+    ±i(s² − 1)/(2s),   (s + 1)²/(2s),   −(s − 1)²/(2s),   −(s² − 1)/2,   (s² − 1)/(2s²).
+
+The resulting square classes are listed in the script output. Reduce them modulo squares of
+Q(i)(s), using −1 = i², 2i = (1 + i)² and 2 ≡ i. They then span exactly ⟨i, s, s² + 1, s² − 1⟩.
+
+Hence K(s)(E_s[8]) = K(s)(ζ₈, √s, √(s² + 1), √(s² − 1)), with explicit Kummer characters
+for each 4-torsion point. This is the description Theorem B(3) uses; docs/04 had flagged it
+as "computed, not proved". The caveat is now discharged by an exact, standard derivation.
+
+### Lemma E: the "φ defined over K" caveat, closed by hand
+docs/04 settled the possibility that G_K acts on φ₀ by a sign ε by computer enumeration
+(`level8_centralizer.py`, twisted section). A hand proof:
+- Suppose θ h = ε(h)·h θ, with h = I + 4A and ε(h) = −1. Then θ + 4θA ≡ −θ − 4Aθ (mod 8),
+  so 2θ ≡ −4(θA + Aθ) (mod 8), so θ ≡ 0 (mod 2).
+- Step 4 of Lemma E shows θ̄ ≠ 0: otherwise ker θ ⊇ E[2], which is not cyclic.
+- So ε is trivial on H, i.e. φ₀ is G_K-invariant and defined over K.
+
+**Lemma E, and with it Theorems A, B and D, now have no exhaustive computation anywhere in
+their proofs.** The remaining computational inputs are:
+- the rank values from Cremona's tables (50b, 49a, 784h);
+- the a_p identification E′ ~ 50b;
+- the explicit local checks above.
+
+Theorem C (docs/03, the triangle-group commensurator) is still to be verified independently.
