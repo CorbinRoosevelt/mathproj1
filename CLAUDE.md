@@ -20,6 +20,12 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    literature** (check, and record the check as in step 1) and (3) **not obviously a dead end** (check it
    against the barriers in `docs/14`). It may work, or it may reveal a new type of dead end; either outcome
    clarifies what the problem is about. Record the result, including any new barrier, in `docs/14`.
+6. **Pre-flight filter (before computing anything).** Run the idea through the six kill tests in
+   `docs/16_failure_modes_filter.md` (F1 other-field test, F2 near-miss data, F3 per-instance finiteness,
+   F4 re-encoding, F5 missing structure on X, F6 special locus). If it fails F1, F3 or F5, do not compute;
+   record it in one line and pick another. When an idea dies anyway, ask which failure mode it was. If it
+   was none of F1–F6, add the new mode to docs/16. Before using a search as a probe, compute its expected
+   number of hits under a random model; if that is ≪ 1, a null result is uninformative, so do not run it.
 
 ## Conventions
 - Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.

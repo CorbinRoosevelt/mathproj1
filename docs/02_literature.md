@@ -165,3 +165,8 @@ elliptic curves over imaginary quadratic fields; (N,N)-split genus-2 Jacobians.
   - Fité–Guitart, arXiv:1511.02322: Weil restrictions of CM curves;
   - Archiv Math. 2019 (doi 10.1007/s00013-019-01383-w): BSD over Q(⁴√5) via genus-2 curves. Not relevant.
 - The Brumer–Kramer method needs bounded conductor, so it is B1. Verdict in docs/14 addendum 6.
+
+## Seventeenth literature check (Dec 6, 2026, ~4:50 PM MST): cuboids over Q(i)
+Search: perfect cuboids with Gaussian-integer edges and diagonals. Found Colman (Fibonacci Quart. 32,
+1994): a Gaussian cuboid with some zero diagonal, plus the open question of an all-nonzero one. Nothing
+later. Our search (docs/16 addendum) finds none with coordinates ≤ 200, where ≈ 0.11 are expected.
