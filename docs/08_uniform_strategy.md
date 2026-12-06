@@ -97,6 +97,19 @@ Long-shot line, with a kill criterion:
   - **Class numbers of F(i) for the 12 smallest fields:** 10, 8, 24, 12, 56, 40, 40, 64, 160, 208, 256, 180, all even.
 - **Why it dies:** the evenness is forced by genus theory. h(Q(i, √p)) is even for every prime p ≡ 1 mod 8 tested (17, …, 457). The local constraints (LS6) force exactly such r, so the pattern is local in origin. The would-be mechanism ("the Kummer data gives an unramified extension, impossible over Q(i)") fails: K(√c_j)/K may ramify at the primes of c (LS9).
 
+**LS11: automorphic translation (Bianchi modular forms). KILLED (reformulation only).**
+- Literature (Dec 5, 2026, ~11:40 PM MST): Caraiani–Newton arXiv:2301.10509 prove that every elliptic curve over Q(i) is modular. Nothing was found on Bianchi newforms congruent to their own conjugate f^σ.
+- Translation: a cuboid gives a non-CM, non-base-change rational Bianchi newform f over Q(i) with f ≡ f^σ mod 16 (compatibly) and f ≢ f^σ mod 32.
+- **Why it dies:**
+  - The residual representation mod 2 is trivial (full 2-torsion). Serre-type and level-lowering tools work mod a prime with irreducible residual representation, so they do not apply.
+  - Congruence-module / Asai-L-value results (Hida, Ghate, Urban) give only a *necessary divisibility* 2^4 | (Asai congruence number) for each s, not a contradiction.
+- Same information as reformulation 2.1, so no new lever.
+
+**LS12: integral points and the Subspace theorem (Corvaja–Zannier degeneracy on surfaces). KILLED.**
+- Corvaja–Zannier type theorems need S-integral points for a *fixed* S on the complement of a suitable divisor.
+- Cuboids are rational points of B; primitive integer solutions on the affine cone carry the same information.
+- On D_c the points are S-integral only for S ⊇ supp(c), which is unbounded (the same obstruction as LS9 and §3).
+
 **Endless-cycle check (CLAUDE.md step 2), Dec 5, 2026, ~11:10 PM MST.** Nine long shots and three queue items are now dead. All the cheap uniform levers available on B fail for the same two structural reasons:
 - B has no 1-forms and no étale covers.
 - Quadratic-field cuboids exist.
