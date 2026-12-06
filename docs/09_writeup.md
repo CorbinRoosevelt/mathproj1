@@ -40,6 +40,8 @@ A self-contained summary for readers outside this project.
 - A local count of cusp-to-cusp incidences then shows that a Hecke correspondence of level n ≠ 1 has too few.
 - Stoll–Testa Lemma 7.7 only excludes M = 6. The general (ramified) case is still open and is part of Stoll–Testa's Question 7.5.
 
+**Theorem C′ [PROVED, docs/03 addendum].** In the unramified case there are no curves of genus 1 on B. A curve of genus g ≥ 2 either comes from an automorphism (and is then rational) or has Hecke degree a ≤ 5(g − 1).
+
 ### 2.3 Twist classes with small entries (docs/01, 06, 07) [COMPUTED]
 - A "funnel" kills twist classes one by one, using:
   - local solvability;

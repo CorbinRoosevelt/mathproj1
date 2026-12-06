@@ -84,3 +84,21 @@ The image of W in X(8)^2 is then the graph of phi_gamma, and W maps birationally
   W is then a genuinely ramified correspondence on X(8)^2, with no group-theoretic description.
 - This should be checked by an expert before being relied upon. The points that most need checking:
   the identification Delta^(2) = O^1 (covolume check), and the local count at split primes.
+
+## Addendum (Dec 6, 2026, ~12:15 AM MST): curves of any genus, unramified case
+**Theorem C′ [PROVED here, unreviewed].** Let D ⊂ B be an irreducible curve of geometric genus g_D. Let W be its lift to X(8)² (normalisation of a component of the preimage), and suppose both projections p₁, p₂ : W → X(8) are étale (the *unramified case*), of degrees a, b. Then:
+1. If g_D ≤ 1, then D is one of the 32 conics. **There are no unramified elliptic curves on B.**
+2. In general, either the Hecke level is n = (1) and D is the image of the graph of an automorphism of X(8) commuting with G (so g_D = 0), or a ≤ 5(g_D − 1). So for each genus there are only finitely many possible Hecke degrees, and unramified curves of genus g_D on B lie on Hecke correspondences of bounded degree.
+
+*Proof.* As in the main theorem, with W/G = D in place of P¹_x.
+- **Genus of W.** W → D is Galois with group (Z/2)³ and M branch points, each with 4 preimages of ramification index 2. So 2g(W) − 2 = 8(2g_D − 2) + 4M.
+- **p₁ étale.** 2g(W) − 2 = 8a, so M = 2a − 4g_D + 4.
+- **Incidences.** Each branch point has 4 preimages fixed by a nontrivial element of G. Those map to cusps under both projections, so N ≥ 4M. The density identity gives
+  r/ψ = N/(24a) ≥ (2a − 4g_D + 4)/(6a) = 1/3 − (4g_D − 4)/(6a).
+- **The Hecke bound.** The local count of steps (iii)–(iv) is unchanged. If n ≠ (1), then r/ψ ≤ 2/10, which needs (4g_D − 4)/(6a) ≥ 2/15, i.e. a ≤ 5(g_D − 1).
+  - For g_D ≤ 1 the left side is ≥ 1/3 > 1/5, a contradiction. So n = (1).
+- **The case n = (1).** p₂ = φ_γ ∘ p₁ with φ_γ ∈ Aut X(8), and W maps birationally onto the graph, so a = 1.
+  - The (Z/2)³ acting on W is the diagonal ΔG, so φ_γ commutes with G, and D = W/ΔG ≅ X(8)/G = P¹.
+  - So D is rational, one of the 32 conics (`scripts/degree_one_curves.py`). □
+
+**Remark.** This settles the unramified part of the genus-1 half of Stoll–Testa's question (classify curves of genus ≤ 1 on B). The ramified case (some p_i branched) remains open for both genus 0 and 1. Stoll–Testa's bound (rational curves have degree ≤ 176) makes the genus-0 ramified case a finite problem.
