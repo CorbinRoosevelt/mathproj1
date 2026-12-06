@@ -38,3 +38,14 @@ Conclusions:
 - I found no prior use of the Hecke/commensurator argument on Δ(2,3,8). The unramified-case theorem appears new, but it still needs review.
 - The general (ramified) case is equivalent to part of Stoll–Testa Question 7.5, which is open.
 - The searches for the odd-degree isogeny gap found nothing relevant. A targeted check (e.g. Q-curves / CM twists over Q(i)) is still to do.
+
+## Third literature check (Dec 5, 2026, about 8:40 PM MST)
+Searches: perfect cuboid + Chabauty / Mordell–Weil sieve / covering curves; perfect cuboid arXiv 2025–2026; restriction-of-scalars Chabauty over Q(i).
+- **Peschmann, arXiv:2604.28072 (Apr 2026).** Uses a different slicing: the "master-tuple fibers" indexed by (m,n). Each fiber is a genus-3 curve H_{m,n}: v² = P(t²)Q(t²) over Q, with J ~ E_PQ × E_uV × E3. A fiber is proved to have only its 8 degenerate points when some quotient has rank 0 over Q and the torsion points lift to exactly 8 points ("torsion intersection"). This settles 1072 of the 2040 fibers with m ≤ 100. No Chabauty.
+- **Cipollini, arXiv:2609.14526 (Sep 2026; per its acknowledgements, largely AI-generated).** Settles the remaining 968 fibers with m ≤ 100. Tools: a genus-5 curve C_{U,V,W}; full 2-descent; a Q(i)-trace argument; Ono-type rank-zero arguments; bielliptic quadratic Chabauty on 15 fibers; a p-adic height sieve; higher 2-isogeny descent; L-value enclosures. Both papers explicitly say they are bounded-fiber theorems; the general problem remains open.
+- **Asiryan, arXiv:2610.10643.** Points out a gap in the Paulsen–West rank condition and repairs it. The result excludes only rank-1 configurations.
+- **Yelle, arXiv:2602.00239.** An elementary "obstruction" whose own text does not claim a full nonexistence proof.
+- **Unverified claims.** A Zenodo "formal proof" and other secondary claims of full proofs are unreviewed. Not relied on.
+- **Method sources.** Siksek, "Explicit Chabauty over number fields" (restriction of scalars); Rayor Hast, two-cover descent for genus 2 (genus-5 covers handled by elliptic Chabauty over extensions); Bruin–Stoll for the MW sieve.
+
+**Relation to this project.** Our slicing is by Gaussian twist class c (one genus-5 curve D_c over Q(i), covers Y_k of genus 17), not by (m,n), so neither the results nor the fiber lists overlap directly. Methodologically, their "only degenerate points" step (a rank-0 or low-rank quotient plus torsion/Chabauty) is exactly what our remaining open classes need; see `docs/07_cover_chabauty.md`.
