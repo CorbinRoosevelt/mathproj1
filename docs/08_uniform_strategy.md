@@ -155,3 +155,22 @@ Continuing to generate and kill ideas is becoming its own cycle. A further idea 
 **D1: density-one exclusion via Smith. Already in the literature (checklist step 1).**
 - The idea: in docs/01 data, every class with some j = 1728 twist n_k ∈ {2c1c2, c1c3, c2c3} (squarefree part) ≡ 1, 2, 3 mod 8 is either killed by the Fermat layer or is one of Smith's density-zero exceptions. Classes with all three n_k ≡ 5, 6, 7 mod 8 (884 of 6573 for c ≤ 100) are never killed by Fermat.
 - Asiryan, arXiv:2609.38650 ("Finiteness in square classes and weighted zero density of perfect cuboids", 2026) already proves a weighted zero-density statement with Smith's results. **Not pursued**; recorded in docs/02.
+
+## 8. Feasibility verdicts (Dec 6, 2026, ~12:50 AM MST)
+**#2: lowering Stoll–Testa's degree-176 bound for rational curves.**
+- *Finite in principle*: rational curves on B have degree ≤ 176, i.e. a + b ≤ 176 in our (s, t) model.
+- *No feasible route*:
+  - Enumerating pairs of rational functions with matching odd-cusp sets up to degree about 88 means searching Hurwitz spaces whose passport counts are astronomical.
+  - Lowering the bound needs a rigidity statement for ramified correspondences. None is known: H1 and the (1−i)-congruence φ_s ≡ φ_t mod (1−i)·Hom(J_W, E) are both satisfied with equality by the conics, so they give no bound.
+- Verdict: an open-ended process in practice, not pursued.
+
+**#3: twist-sensitive and uniform in c. Candidate screen; none passes.**
+| Candidate | Verdict |
+|---|---|
+| Uniform Chabauty bounds for twists (Stoll; Katz–Rabinoff–Zureick-Brown) | Needs rank J(D_c)(K) < 10 for all c. Open classes have descending pieces of K-rank ≥ 3 each (docs/01), and the ranks are unbounded. |
+| Parity / root numbers in twist families | Can only force rank ≥ 1, never rank 0. Cannot exclude points. |
+| Abelian division fields (González-Jiménez–Lozano-Robledo, transferred to A = Res E_s with Q(A[8]) abelian) | Q(A[8]) abelian ⇔ the classes c are rational, so this is B(Q) again (circular). |
+| A uniform Selmer-set contradiction (level-2 descent for all c at once) | Refuted by data: open classes pass every layer. |
+| Density over c (Smith) | Done in the literature: Asiryan arXiv:2609.38650. |
+
+**Conclusion.** Under the twist barrier, the only uniform twist-sensitive tools are density theorems, and those cannot settle every case. I see no idea that "may work" in the sense of CLAUDE.md. Settling the problem appears to need a genuinely new uniform method for rational points in twist families of a fixed curve, which is currently out of reach. The finite, valid results of this phase are Theorem D (docs/10), Lemma E (docs/04) and Theorem C′ (docs/03).
