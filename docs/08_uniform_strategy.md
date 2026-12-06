@@ -46,6 +46,7 @@ Long-shot line, with a kill criterion:
 - Colman's cuboid over F = Q(√−209): s = 30 + 2√−209·i = 30 − 2√209 and σ(s) = 30 + 2√209. All three norm conditions hold in every edge ordering.
 - E_s and E_{σs} (over Q(√209)) at 1982 good split primes: a_P ≡ ±a'_P (mod 16) at every one (minimum 2-adic depth exactly 4). But a_P ≠ ±a'_P at 1718 of them, so they are **not isogenous**.
 - So a cuboid automatically gives a 16-congruence, consistent with Y_k (genus 17) being twists of X(16). The congruence does not lift to 32, so no Galois-tower argument can work without Q-specific input.
+- **[Corrected Dec 6, docs/15]:** mod-16 trace agreement is automatic under full 4-torsion. The depth-4 primes were p ≡ 3 (mod 4). At split primes of Q(i, √209), a ≡ a′ (mod 32) always (the 8-congruence) and not mod 64: **no 16-congruence**. LS1 stays killed (the tower stops at 8).
 
 **LS2: archimedean / positivity obstruction. KILLED.** Any Euler brick (e.g. 44, 117, 240) is a perfect cuboid with positive real edges over the real quadratic field Q(√(a²+b²+c²)).
 
@@ -117,7 +118,7 @@ Long-shot line, with a kill criterion:
 Continuing to generate and kill ideas is becoming its own cycle. A further idea is worth pursuing only if it names a specific Q-only property (Minkowski, class number one of Z[i], the unique real place) *and* a mechanism by which that property restricts the classes c. LS9 shows that the most natural such mechanism does not work.
 
 **Structural by-products worth keeping**
-- **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
+- **[FALSE, see docs/15: level 8 only]** ~~Level 16 is automatic.~~ A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
 - **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.
 - The observed pattern "every surviving class carries mirror points" therefore says: whenever D_c(K) ≠ ∅, the G_Q-module V_c is realised by an elliptic curve over Q.
 - The cuboid conjecture is: *every K-point of D_c with c rational is fixed by one of the 9 antiholomorphic involutions*.

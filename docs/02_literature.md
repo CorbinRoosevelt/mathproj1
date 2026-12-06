@@ -125,3 +125,9 @@ general type such as B. Papers checked:
 
 **Verdict.** No method in the literature gives unconditional non-density on a surface like B.
 Details and the common failure mode are in docs/14 (addendum 2).
+
+## Thirteenth literature check (Dec 6, 2026, ~2:10 PM MST): 2-adic depth of near-cuboids
+Search: mod-8 congruent elliptic curves with full 4-torsion, trace congruences mod 32. Found only Chen
+(arXiv:1405.6385, families with the same mod-8 representation) and generic 2-adic image papers. The
+trace lemma a_P = N(P)+1−16 det N is elementary. Near-cuboid depth data appears nowhere. Result: docs/15
+(dead end of a new type; "level 16 automatic" corrected).

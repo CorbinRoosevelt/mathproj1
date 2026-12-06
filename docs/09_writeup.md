@@ -55,7 +55,7 @@ A self-contained summary for readers outside this project.
 - This is case-by-case and cannot settle the problem. It is retained only as a test bed.
 
 ### 2.4 Structural facts
-- **Level 16 is automatic.** Over any field, a cuboid gives a 16-congruence between E_s and its conjugate partner. For Colman's Gaussian cuboid over Q(√−209), the congruence has depth exactly 4 and the curves are non-isogenous (1718 of 1982 split primes have a_P ≠ ±a′_P) [COMPUTED].
+- **Exactly level 8 (corrected, docs/15).** The earlier "level 16 is automatic" was an artifact: under full 4-torsion, a_P ≡ N(P)+1 (mod 16) for every curve. Near-cuboid pairs (Colman, 7 Euler bricks) have trace depth exactly 5: 8-congruent, not 16-congruent. Unrelated control pairs have depth 4. The curves are non-isogenous [COMPUTED].
 - **Mirror points are Q-forms.** Mirror points of D_c are the rational points of the real forms of the twisted X(8), i.e. elliptic curves over Q realising the mod-8 module V_c.
 - **Beauville's twist.** Beauville's double cover X → B lifts a point (s, t) over K(√(s(s⁴ − 1))). So the twist is d = c1c2c3, landing on C_d × C_d with C_d: d y² = s⁵ − s (genus 2).
 - **Gluing.** A cuboid gives a Frey–Kani-type gluing of E_s with Ē_s, defined over Q: a simple abelian surface over Q that splits over Q(i).

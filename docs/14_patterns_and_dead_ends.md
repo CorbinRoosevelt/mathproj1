@@ -178,3 +178,14 @@ kind that could exclude the specific "conjugate, anti-symplectic, full level-4" 
 This last point is a structural explanation of B4: the special-locus method works on the isogenous
 locus *because* an isogeny collapses the pair to a single curve. On the complement there is no curve
 to collapse to.
+
+## Addendum 3 (Dec 6, 2026, ~2:10 PM MST): the 2-adic tower is saturated (docs/15)
+- **Correction.** Addendum 2's "E_s[16] ≅ Ē_s[16]" should read E_s[8] ≅ Ē_s[8]. Near-cuboids are
+  8- and **not** 16-congruent (mod-64 trace test). The argument stands at level 8.
+- **New barrier B5 (saturation).** Near-cuboids over quadratic fields reach exactly the 2-adic depth a
+  Q-cuboid needs (5, i.e. level 8), and the controls show this depth is not automatic. So no 2-adic
+  level separates Q from quadratic fields: any 2-adic argument collapses back to B at level 8.
+  Combined with B1 (odd primes are twist data), the only places left for a Q-specific obstruction
+  are the real place and global (class-number / reciprocity) input.
+- **Pattern-check lesson (B3 again).** Trace congruences mod 16 are automatic under full 4-torsion.
+  Always run a control pair before reading a congruence depth.
