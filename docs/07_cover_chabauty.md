@@ -89,3 +89,17 @@ Independent re-verification (e.g. in Magma) is still desirable.
 - Run a second descent (or a visible-Sha / Cassels–Tate check) to see whether some Selmer rank-2 quotients actually have rank ≤ 1.
 - Use a higher-genus quotient Z with a rank budget ≥ 2. The budget table says none exists with 2-Selmer bounds, so true ranks are needed.
 - Try quadratic Chabauty, as in Cipollini's bielliptic cases.
+
+## Iteration 7: the last four orbits — Selmer-rank-3 quotients
+- **Rank-2 quotients cannot help.** If the 2-Selmer rank is 2 and there is a point of infinite order, the rank is exactly 2 unless Sha is infinite: the Cassels–Tate pairing makes dim Sha[2] even when Sha is finite.
+- **Rank-3 quotients might.** Their rank is 1 or 3 (`scripts/rank3_points.py`).
+- **Search for (14,33,65), element 0.** Six quotients have Selmer rank 3. Up to height 15, two of them have 3 independent points. Of the remaining four, a search to height 45 finds 3 independent points on {s,s−1,s+1,s+i}. The other three still show only **one** independent point:
+  - {s,s−1,s+1,s−i}, δ = 5005i;
+  - {s,s−1,s−i,s+i}, δ = −1617+924i;
+  - {s,s+1,s−i,s+i}, δ = −1617−924i.
+- The other point elements of (14,33,65) show the same pattern up to height 15.
+- **What would close the element.** If two of these have rank 1 (with Sha[2] = (Z/2)²), the rank-1 Chabauty of iteration 6 applies.
+- **The tool needed.** To prove rank ≤ 1, run 2-isogeny descents over K (three isogenies per curve): rank ≤ dim Sel^φ + dim Sel^φ̂ − 2.
+  - The φ-side homogeneous spaces are (t − r1) ~ δd, (t − r2)(t − r3) ~ d, which `cuboid/local.py` already handles.
+  - The φ̂-side ones are general quartics, which need a new local solvability routine.
+- PARI's `lfun` over Q(i) overflows a 2 GB stack on these curves, so analytic ranks are not available.
