@@ -50,5 +50,5 @@ Status: **computed, negative**. Recorded so that nobody repeats it. Code: `cuboi
 
 ## Also recorded: rank budget for Chabauty on D_c
 Siksek-style Chabauty on D_c over K needs rank J(D_c)(K) ≤ 2(g − 1) = 8.
-- The three j = 1728 pieces alone have K-rank 6 for (31,82,59) and (31,82,83), 8 for six of the 14 orbits, and 10–12 for the other six (`scripts/diagnose_open.py` and the run notes).
+- The three j = 1728 pieces alone have K-rank 6 for (31,82,59) and (31,82,83), 8 for five of the 14 orbits, and 10–12 for the other seven (`scripts/diagnose_open.py` and the run notes).
 - The genus-2 part adds more, so classical Chabauty on D_c is out of reach for the open classes.
