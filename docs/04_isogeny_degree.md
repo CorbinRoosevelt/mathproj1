@@ -48,7 +48,10 @@ Combining Theorem A with the even-degree exclusion (`scripts/level8_centralizer.
 6. **The twist classes.** The class statement in point 3 follows from the Kummer description of K(E[8]) (prior findings, section 6). In K*/K*², 2 = −i(1+i)², so the class of 2 lies in {1, i}. □
 
 ## Caveats (to be checked)
-- **Is the generator φ0 defined over K?** The even-degree computation assumed that θ = α⁻¹φ commutes with the Galois image. If φ0 is defined only over a quadratic extension of K, then θ g = ε(g) g θ for a character ε, and the even-degree enumeration should be rerun allowing anticommutation. Theorems A and B(1–2) do not depend on this.
+- ~~Is the generator φ0 defined over K?~~ **Resolved.** `scripts/level8_centralizer.py` (twisted section) reruns the
+  even-degree enumeration with θ h = ε(h) h θ, for all 51 subspaces V and every character ε. No even-degree θ
+  exists in any of the 256 cases. Without the Galois constraint, even solutions do exist (n ≡ 0, 2, 4, 6),
+  so the exclusion really uses the Galois image.
 - **The class matching** in B(3) leans on the computed Kummer description, which is "COMPUTED" rather than proved in `00`.
 
 ## What this leaves

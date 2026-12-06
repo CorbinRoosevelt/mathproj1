@@ -81,3 +81,47 @@ for V in sorted(subspaces, key=len):
     res_even.setdefault(tuple(a), []).append(len(V))
 for k, v in sorted(res_even.items(), key=lambda kv: len(kv[0])):
     print("even allowed", k, "for", len(v), "subspaces of sizes", sorted(set(v)))
+
+
+# ---- twisted version (caveat 1 of docs/04_isogeny_degree.md).  If the generator phi0 of Hom(E, Ebar)
+# is defined only over a quadratic extension K(sqrt delta), Galois acts on it by a character eps, and
+# theta h = eps(h) h theta for h in the Galois image.  On H = I + 4V, eps is a linear functional V -> F_2.
+# Rerun the even-degree enumeration for every V and every eps.
+def functionals(V):
+    Vl = sorted(V)
+    out = []
+    for w in itertools.product(range(2), repeat=4):
+        out.append({A: sum(x*y for x, y in zip(w, A)) % 2 for A in Vl})
+    uniq = {tuple(sorted(f.items())) for f in out}
+    return [dict(u) for u in uniq]
+def allowed_even_twisted(V, eps):
+    pairs = [(tuple((d + 4*a) % M for d, a in zip((1, 0, 0, 1), A)), eps[A]) for A in V]
+    out = set()
+    for t in ALLM:
+        if (t[0] + t[3]) % M:
+            continue
+        ok = True
+        for h, e in pairs:
+            lhs = mul(t, h); rhs = mul(h, t)
+            if e:
+                rhs = tuple((-x) % M for x in rhs)
+            if lhs != rhs:
+                ok = False; break
+        if not ok:
+            continue
+        n = (-(t[0]*t[3]-t[1]*t[2])) % M
+        if n % 2 or mul(t, t) != (n, 0, 0, n) or not is_cyclic_kernel(t):
+            continue
+        out.add((n, kernel_size(t)))
+    return sorted(out)
+if __name__ == "__main__":
+    tw = {}
+    for V in sorted(subspaces, key=len):
+        if not any((A[0] + A[3]) % 2 for A in V):
+            continue
+        for eps in functionals(V):
+            a = allowed_even_twisted(V, eps)
+            tw.setdefault(tuple(a), 0)
+            tw[tuple(a)] += 1
+    for k, v in tw.items():
+        print("twisted even allowed", k, "for", v, "(V, eps) pairs")
