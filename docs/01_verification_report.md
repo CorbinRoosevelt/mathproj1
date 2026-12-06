@@ -313,3 +313,7 @@ The run used `scripts/run_funnel_shell.py 150 200` (spawn pool; resumed once aft
 New open orbits: (1,193,143), (7,195,197), (33,85,157) and (77,179,37). See `docs/06_mw_sieve.md`, iteration 5: the MW sieve kills (1,193,143) and (77,179,37). The other two carry degenerate (Re s = 0) points.
 
 **Open orbits with all entries ≤ 200: 10.** All carry known degenerate points, and every surviving Selmer element contains one of them.
+
+## Addendum (iteration 6)
+`docs/07_cover_chabauty.md` closes six point-carrying orbits by rank-1 elliptic Chabauty over Q(i) on the level-2 covers: (1,17,15), (1,97,65), (1,82,5), (15,11,61), (87,83,13) and (7,195,197).
+**Open orbits with all entries ≤ 200: 4**, namely (14,33,65), (3,35,37), (15,91,109) and (33,85,157).

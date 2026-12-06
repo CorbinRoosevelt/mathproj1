@@ -48,3 +48,44 @@ Results over all surviving Selmer elements:
 1. Prove rank E_T(K) = 1 for the rank-≤1 quotients by finding a point, for example the image of the known point.
 2. Implement the two-equation p-adic test (elliptic logs at the two primes above a split p, via the embeddings i ↦ ±ι), and combine it with the MW sieve to show that the only K-points of Z_H are the images of the known degenerate points.
 3. For the 4 failing orbits: run a second descent (Cassels–Tate / 4-descent) to see whether the Selmer ranks overestimate.
+
+## Iteration 6: rank-1 elliptic Chabauty over Q(i) — six point-carrying orbits closed
+Scripts: `scripts/cover_chabauty.py`, `scripts/cover_sieve.py`, `scripts/close_point_orbits.py`.
+
+**Method**, for each surviving Selmer element with known (mirror) points:
+1. **Two rank-1 quotients.** Pick two quotients E1 = E_T1 and E2 = E_T2 with 2-Selmer rank 1 over K, on which the known point P0 has infinite order (`ellorder` = 0). So rank E_j(K) = 1.
+2. **The two equations.** Take a split prime p ∤ classes, with places v1, v2 (i ↦ ±ι). Every P ∈ E_j(K) satisfies log_v1(P)·log_v2(P0) = log_v2(P)·log_v1(P0). Applied to P_j(s) this gives two analytic equations F_1, F_2 in the coordinates (s_v1, s_v2). The two coordinates are separated: each F_j is φ_j(s_v1) − ψ_j(s_v2).
+3. **Uniqueness in the known point's disc.** On the polydisc s = s0 + p·t, F(t) = p·A t + p²·(integral terms with separated variables), provided p ≥ 5, s0 and μ(s0) are v-integral, y(s0) and δ are v-units, and the logs are normalised by p^(−min v). If det A is a v-unit, F is injective on the polydisc, so s0 is the only K-point there.
+4. **Exclude every other disc.** At v1 and v2 the full cover must be locally solvable in the residue disc (`cuboid/local._solve` per disc). The disc pair (s mod v1, s mod v2) must also lie in the images of Z·P0 + E_j(K)_tors in E_j(F_v1) × E_j(F_v2), for j = 1, 2.
+   - Using Z·P0 is justified by a **non-divisibility certificate** in place of saturation: for every prime ℓ dividing the group orders used and every torsion τ, there is a split prime q with P0 + τ ∉ ℓE(F_q). So the index of Z·P0 + tors in E(K) is prime to ℓ.
+   - PARI's `ellsaturation` over Q(i) segfaults on these curves, which is why the certificate is used.
+   - Built-in consistency check: each known point's own disc must survive.
+5. **Conclusion.** If the surviving disc pairs are exactly the known points' discs, one point per disc, and each has det A a unit, then the element's only K-points are the known degenerate points.
+
+**Results**
+
+| orbit | p | elements closed | notes |
+|---|---|---|---|
+| (1,17,15) | 13 | 4/4 | the local test alone leaves one disc per place |
+| (1,97,65) | 17 | 4/4 | |
+| (1,82,5) | 13 | 4/4 with points; 4 point-free elements killed by the MW sieve (docs/06) | |
+| (15,11,61) | 13 | 4/4 | |
+| (87,83,13) | 37 | 4/4 | points have height 54, so the search bound was raised to 60 |
+| (7,195,197) | 17 | 4/4 | |
+
+(See `close_point_orbits.py` output for the prime and the pair of quotients used for each element.)
+
+**Open orbits with all entries ≤ 200: 10 → 4.** The remaining four are (14,33,65), (3,35,37), (15,91,109) and (33,85,157). Their point-carrying elements have no quotient of 2-Selmer rank ≤ 1, as expected from the budget table.
+
+**What the proof relies on** (beyond PARI's exact arithmetic):
+- completeness of the level-2 Selmer set (`cuboid/descent.py`, validated in docs/01);
+- the local solvability code (`cuboid/local.py`);
+- the complete 2-descent over Q(i) (`cuboid/ksel.py`, validated on y² = x³ − n²x);
+- p-adic logs computed to precision p^30.
+
+Independent re-verification (e.g. in Magma) is still desirable.
+
+**Next for the last four.**
+- Run a second descent (or a visible-Sha / Cassels–Tate check) to see whether some Selmer rank-2 quotients actually have rank ≤ 1.
+- Use a higher-genus quotient Z with a rank budget ≥ 2. The budget table says none exists with 2-Selmer bounds, so true ranks are needed.
+- Try quadratic Chabauty, as in Cipollini's bielliptic cases.
