@@ -27,7 +27,7 @@ from scripts.cover_sieve import local_discs, iota_of, image_pairs, red
 SPLIT = [p for p in range(5, 400) if pari.isprime(p) and p % 4 == 1]
 
 
-def known_points(c, H=40):
+def known_points(c, H=60):
     pts = set()
     for name, num, den in mirror_params(H):
         if on_D(num, den, c):
