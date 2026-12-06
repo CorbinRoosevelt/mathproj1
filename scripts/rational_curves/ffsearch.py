@@ -74,6 +74,6 @@ for k, L in buckets.items():
         if t == s or t == -s or t == 1/s or t == -1/s:
             continue
         hits += 1
-        if hits <= 40:
+        if hits <= int(__import__("os").environ.get("MAXPRINT", "40")):
             print("HIT deg", a, b, " s =", s, "  t =", t)
 print("nontrivial pairs:", hits)

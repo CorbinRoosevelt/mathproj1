@@ -63,14 +63,45 @@ for a positive density of p, once dmax ≥ its degrees. The required p need not 
 | 5 | 2 | — | — | 0 |
 | 5 | 3 | — | — | 0 |
 | 13 | 2 | 371 280 | 92 820 | 0 |
-RESULTS_PLACEHOLDER
+| 17 | 2 | 1 419 840 | 354 960 | 0 |
+| 5 | 4 | 1 953 120 | 488 160 | **1920**, a char-5 artifact (see below) |
 
-In every run each bucket is exactly an orbit of the 4-element group {s, −s, 1/s, −1/s}:
+**Double-cover variant** (`ffsearch_dc.py`). It looks for curves x ↦ (s(x²), t(x²)) with s, t of
+degree ≤ dmax in y = x², by dropping the parity at y = 0 and y = ∞ from the key:
+
+| p | dmax | nontrivial pairs |
+|---|------|------------------|
+| 5 | 2 | **192**, all char-5 artifacts |
+| 13 | 2 | 0 |
+| 17 | 2 | 0 |
+
+### The p = 5 hits are artifacts of characteristic 5
+
+Mod 5 the six special values {0, ∞, ±1, ±i} = {0, ∞, 1, 4, 2, 3} are **all of P¹(F_5)**.
+So the whole group PGL₂(F_5) ≅ S₅ preserves the branch configuration, whereas in
+characteristic 0 only the octahedral S₄ does.
+
+- Every one of the 192 double-cover hits, and every printed hit of the degree-4 search,
+  is the graph t = g(s) of some g ∈ PGL₂(F_5). The checker is
+  `scripts/rational_curves/mob5.py`.
+- Example: s = y/(y² + y + 1), t = 1/(2(1 + s)) mod 5. Here g = 1/(2s + 2) sends the axis
+  pair {0, ∞} to {3, 0}, which is not an axis pair, so g is not octahedral mod 5.
+- **Why these cannot lift to characteristic 0.** A characteristic-0 curve reducing to the
+  graph of g would be a (1,1)-curve, i.e. the graph of a Möbius map h. Such an h must
+  preserve S, hence be octahedral. Its reduction would then preserve the axis pairing,
+  but g does not.
+- The octahedral elements are defined over Q(i) ⊂ F_13 and F_17, so they are visible at
+  p = 13 and 17. There, no nontrivial pair appears even in the double-cover variant.
+
+Lesson: p = 5 must be excluded from such searches, since there S = P¹(F_p). Only primes
+p ≡ 1 mod 4 with p ≥ 13 are meaningful.
+
+In every run at p ≥ 13 each bucket is exactly an orbit of the 4-element group {s, −s, 1/s, −1/s}:
 number of functions = 4 × number of buckets.
 
 ## Reading
 
-The data are consistent with Conjecture R in a strong form: over these finite fields,
+The data are consistent with Conjecture R in a strong form: over F_13 and F_17,
 the Kummer triple (odd parts of N·D, N² + D², N² − D²) **determines s up to the 4
 trivial symmetries**, for all s of degree ≤ dmax. That is a uniform injectivity
 statement, and it is the shape a proof would take:
