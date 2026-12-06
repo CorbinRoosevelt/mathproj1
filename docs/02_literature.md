@@ -63,3 +63,8 @@ Search: non-isogenous 16-congruent elliptic curves; curves congruent to their Ga
 - Fisher arXiv:1105.1706 and "Explicit moduli spaces for congruences of elliptic curves": infinitely many non-isogenous N-congruent pairs over Q(T) for N ≤ 12. No 2-power level beyond 8.
 - Billerey arXiv:1605.09205 (17-congruences); arXiv:2501.01315 (curves conjugate mod N, N ≥ 7); arXiv:2111.05813; arXiv:2409.00881 ("Near coincidences and nilpotent division fields").
 - **Nothing specific to 16-congruences, nor to E/K being 16-congruent to its conjugate.** Colman's Gaussian cuboid (docs/08, LS1) is already an example of such a pair over a quadratic field, so no uniform "16-congruent conjugates are isogenous" statement exists. Queue item (a) cannot be a theorem over all quadratic fields; it needs Q-specific input.
+
+## Sixth literature check (Dec 5, 2026, ~10:45 PM MST): gluing a curve with its conjugate
+Search: genus-2 Jacobians split over a quadratic field into conjugate curves; Frey–Kani (N,N) gluing; Weil restriction.
+- Fité–Guitart arXiv:2212.11102; Hanselman–Schiavone–Sijsling arXiv:2005.03587 (gluing along 2-torsion); Bruin–Doerksen arXiv:0902.3480 ((4,4)-split); arXiv:2502.09753 (ℓ-torsion gluing).
+- None addresses level-8/16 gluing of Q(i)-conjugate pairs or cuboids. Outcome: docs/08, queue item (c) killed.

@@ -68,6 +68,12 @@ Long-shot line, with a kill criterion:
 
 **Queue item (b), CM halving: KILLED on inspection.** log_v(iP) = ι·log_v(P) holds for every point of every CM curve. It is an identity, not a constraint, and is already used by the Z[i]-module Chabauty in docs/07. It cannot rule out points uniformly in c.
 
+**Queue item (c), shape of c / "two Q-curves": KILLED (only a reformulation).**
+- Literature (Dec 5, 2026, ~10:45 PM MST): Frey–Kani gluing; Fité–Guitart arXiv:2212.11102 (gluing a curve over a quadratic field with its conjugate); Bruin–Doerksen arXiv:0902.3480 ((4,4)-split Jacobians); arXiv:2502.09753 (gluing along ℓ-torsion). None treats Q(i)-conjugate pairs at level 8 or 16, or cuboids.
+- A non-mirror point gives E_s over K, not a second curve over Q, so the premise of (c) is wrong. The correct Q-object is A = Res_{K/Q} E_s, a simple abelian surface with End = Z. When V_c extends to G_Q (e.g. via a mirror curve E0/Q), A[8] ≅ V_c ⊕ V_c ⊗ χ₋₁ ≅ E0[8] × E0^(−1)[8]. Equivalently, a cuboid is a Frey–Kani-type gluing of E_s and its conjugate, defined over Q.
+- This is the Kani–Schanz/Horie–Yamauchi moduli description restated over Q, so it adds no new constraint. The same structure exists for Colman's point, with Q(√209) in place of Q(i) (LS1), so it cannot yield a contradiction by itself.
+- **Beauville map, re-checked.** B ⇢ (C × C)/ι would give finiteness via Faltings only if the genus-2 curve C were untwisted. It is twisted by c (docs/05), so §3 stands.
+
 **Structural by-products worth keeping**
 - **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
 - **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.
