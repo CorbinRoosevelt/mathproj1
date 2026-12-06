@@ -52,3 +52,21 @@ Long-shot line, with a kill criterion:
 **LS3: obstruction from the ramification of (−1,−1) at {2, ∞}. KILLED** by the same real-quadratic Euler-brick cuboids, over which the algebra stays ramified at both real places.
 
 **Lesson.** A cuboid over a quadratic field is cheap: one non-square is absorbed. Any proof must use that **all** seven quantities are squares in Q, presumably through arithmetic special to Q, such as unique factorisation in Z[i] and in the Hurwitz quaternions. Note that Q(√−209) has class number > 1.
+
+**LS4: infinite descent via Hurwitz-quaternion and Gaussian factorisation. KILLED in principle.**
+- Literature: only unrefereed "proofs" (e.g. arXiv:2005.07514).
+- A descent needs a height-decreasing self-correspondence of solutions defined over Q. A surface of general type has no dominant rational self-maps of degree > 1 (Kobayashi–Ochiai). The Hecke correspondences of the modular surface (X8 × X8)/ΔG move rational points to points over extensions.
+- Any descent must therefore pass through auxiliary objects with a group law, which is exactly what the funnel's descent already does.
+
+**LS5: uniform congruent-number obstruction (one of c1c2, c1c3, c2c3 always non-congruent). KILLED by data.** The open classes have positive ranks on all three j = 1728 quotients (docs/05, 06).
+
+**Structural by-products worth keeping**
+- **Level 16 is automatic.** A cuboid over any field gives a 16-congruence between E_s and its conjugate partner (Colman: depth exactly 4). The level-2 covers Y_k (genus 17) are twists of X(16).
+- **Mirror points are Q-forms.** The mirror points of D_c are exactly the rational points of the real forms of the twisted X(8), i.e. elliptic curves *over Q* realising the mod-8 module V_c.
+- The observed pattern "every surviving class carries mirror points" therefore says: whenever D_c(K) ≠ ∅, the G_Q-module V_c is realised by an elliptic curve over Q.
+- The cuboid conjecture is: *every K-point of D_c with c rational is fixed by one of the 9 antiholomorphic involutions*.
+
+**Queue of next long shots (literature check first)**
+- (a) **Non-isogenous 16-congruences.** Is anything known on pairs (E, Ē) over imaginary quadratic fields, or on 16-congruences (Kani–Schanz N = 16, Fisher)? A cuboid needs a non-isogenous 16-congruent conjugate pair with full 4-torsion over Q(i).
+- (b) **CM halving.** All Jacobian factors of D_c have CM: by Z[i] for the j = 1728 parts, by Z[√−2] for the genus-2 part. Look for a *uniform* consequence: e.g. the images of a point in the Z[i]-module structure satisfy an algebraic relation for every c at once (log_v(iP) = ι·log_v(P) at split v).
+- (c) **Shape of c.** Classify the rational classes c with D_c(K) ≠ ∅ via the mod-8 Q-form picture, and ask whether non-mirror points force V_c to be realised by *two* non-isomorphic Q-curves (a uniform contradiction?).
