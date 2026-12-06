@@ -88,6 +88,15 @@ Long-shot line, with a kill criterion:
 - Computation: X = (X8 × X8)/ΔG′ and X8/G′ = C: y² = s(s⁴ − 1). Over a point (s, t) of B, the fibre of X is defined over K(√(s(s⁴−1))). So d_P = s(s⁴−1) = c1·c2·c3 mod squares, the product of the Kummer classes.
 - d_P is ramified exactly at the primes in the support of c, which is arbitrary, so Minkowski gives nothing. The lift lands on C_d × C_d with d = c1c2c3: the docs/05 genus-2 layer again, one twist per class.
 
+**LS10: class-number-one arithmetic (Z[i] is a PID) as the Q-specific input. KILLED (genus theory).**
+- Checklist: no literature found linking cuboids to class groups. The uniform target: "a cuboid over a quadratic F forces 2 | h(F(i)), and h(Q(i)) = 1."
+- Data (`scripts/experiments/`):
+  - **Quadratic cuboids with one irrational edge** (a, b ≤ 3000, `edgecub.py`): 15 fields. The smallest |r| is 209 (Colman); the others are 589, 962, −1869, −2929, …
+  - **One irrational face diagonal** (edges ≤ 10⁵, `bodycub.py`): 96 fields, all with r ≥ 610.
+  - **Over Q(√2)**, where Z[ζ8] is a PID (`sqrt2cub.py`, coefficients ≤ 40): 108 Euler bricks, no perfect cuboid. Inconclusive, as over Q.
+  - **Class numbers of F(i) for the 12 smallest fields:** 10, 8, 24, 12, 56, 40, 40, 64, 160, 208, 256, 180, all even.
+- **Why it dies:** the evenness is forced by genus theory. h(Q(i, √p)) is even for every prime p ≡ 1 mod 8 tested (17, …, 457). The local constraints (LS6) force exactly such r, so the pattern is local in origin. The would-be mechanism ("the Kummer data gives an unramified extension, impossible over Q(i)") fails: K(√c_j)/K may ramify at the primes of c (LS9).
+
 **Endless-cycle check (CLAUDE.md step 2), Dec 5, 2026, ~11:10 PM MST.** Nine long shots and three queue items are now dead. All the cheap uniform levers available on B fail for the same two structural reasons:
 - B has no 1-forms and no étale covers.
 - Quadratic-field cuboids exist.
