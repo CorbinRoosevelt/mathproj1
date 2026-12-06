@@ -39,3 +39,16 @@ Long-shot line, with a kill criterion:
 - **Literature: Colman, Fibonacci Quart. 32 (1994).** A *perfect cuboid in Gaussian integers*: edges 63, 60, √−3344; face diagonals 87, 25, 16; space diagonal 65. This is a non-degenerate point over Q(√−209), with s = (60 − √3344)/2 ∈ Q(√209) real.
   - **Consequence:** non-trivial points exist over some quadratic fields. Any uniform proof must use something specific to Q, the rationality of all four lengths. A purely geometric or Galois argument valid over all small-degree fields cannot work.
   - **Kill test for the long-shot lifting line (§4):** the argument must fail for Colman's point, so identify which step uses Q-rationality.
+
+## 6. Long-shot log (each idea gets a literature check and a kill test)
+
+**LS1: 2-adic lifting (8-congruence ⇒ 2^∞ ⇒ isogeny). KILLED.**
+- Colman's cuboid over F = Q(√−209): s = 30 + 2√−209·i = 30 − 2√209 and σ(s) = 30 + 2√209. All three norm conditions hold in every edge ordering.
+- E_s and E_{σs} (over Q(√209)) at 1982 good split primes: a_P ≡ ±a'_P (mod 16) at every one (minimum 2-adic depth exactly 4). But a_P ≠ ±a'_P at 1718 of them, so they are **not isogenous**.
+- So a cuboid automatically gives a 16-congruence, consistent with Y_k (genus 17) being twists of X(16). The congruence does not lift to 32, so no Galois-tower argument can work without Q-specific input.
+
+**LS2: archimedean / positivity obstruction. KILLED.** Any Euler brick (e.g. 44, 117, 240) is a perfect cuboid with positive real edges over the real quadratic field Q(√(a²+b²+c²)).
+
+**LS3: obstruction from the ramification of (−1,−1) at {2, ∞}. KILLED** by the same real-quadratic Euler-brick cuboids, over which the algebra stays ramified at both real places.
+
+**Lesson.** A cuboid over a quadratic field is cheap: one non-square is absorbed. Any proof must use that **all** seven quantities are squares in Q, presumably through arithmetic special to Q, such as unique factorisation in Z[i] and in the Hurwitz quaternions. Note that Q(√−209) has class number > 1.
