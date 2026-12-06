@@ -67,6 +67,7 @@ To close them, one must show that the known points are the only ones. That is a 
 - (1,193,143): empty at modulus 4, so it is **closed**. At modulus 2 some cosets survived locally but mapped to no Selmer element.
 - (7,195,197): 4 points, s = ±14i, ±i/14.
 - (33,85,157): 4 points, s = ±11i/6, ±6i/11.
+- For both, all 4 Selmer elements survive the sieve to modulus 4 (32 resp. 64 cosets each). Cosets mapping to no Selmer element (label −1) are discarded. The point-to-element assignment for these two has not yet been checked one by one.
 
 **Status.** Open orbits with entries ≤ 200: 10. In each, the descent and the sieve can no longer separate anything from the known points.
 
