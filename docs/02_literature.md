@@ -102,3 +102,26 @@ None of them covers level 8. Details are in `docs/11_rational_curves_search.md`.
 - Pakovich arXiv:2503.14413: the finite-K case of shared preimages is open.
 
 Details are in `docs/11_rational_curves_search.md`.
+
+## Twelfth literature check (Dec 6, 2026, ~3:30 PM MST): new finiteness and counting methods for rational points
+The question was whether any 2025–2026 method gives non-density or finiteness for a fixed surface of
+general type such as B. Papers checked:
+- **Fan–von Känel, arXiv:2501.17155**, "Rational points and rational moduli spaces".
+  - Method: a non-degeneracy criterion. If a projective model of X in the minimal compactification
+    M̄ of a moduli space of abelian varieties misses the singular boundary, a Parshin construction
+    gives U(Q) finite by Faltings.
+  - Not applicable to B. B meets the boundary: the degenerate boxes are the cusp curves, and by
+    Lemma 1 (docs/04) every cuboid point reduces into the boundary at 3.
+- **Chiu, arXiv:2610.06166** (Oct 2026). Rational points of height ≤ H on varieties with suitable
+  towers of étale covers are covered by polylog(H) proper subvarieties.
+  - It is proved only for abelian varieties; the Shimura case is deferred to later work.
+  - It needs étale towers, and B is simply connected. It gives counting, not finiteness.
+- **Memariansorkhabi, arXiv:2609.30033** (Sep 2026). Sparsity of rational points (count ≤ B^δ, with
+  δ → 0) on torsion-level covers of Hilbert modular varieties.
+  - It is a counting result, and it is for Hilbert modular varieties, not for products of modular
+    curves. In any case density statements are already known for cuboids (Asiryan).
+- Also seen: arXiv:2403.02030 ("Rational distances from given points in the plane") has a simply
+  connected general-type surface with the same obstacle, and treats it only conditionally.
+
+**Verdict.** No method in the literature gives unconditional non-density on a surface like B.
+Details and the common failure mode are in docs/14 (addendum 2).

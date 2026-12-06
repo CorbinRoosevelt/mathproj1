@@ -12,6 +12,10 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    Single cases are worth computing only as experiments that test a conjectured *uniform* pattern.
 3. **What is the uniform statement being aimed at?** Write it down before computing. If none exists,
    stop and look for one rather than computing.
+4. **Have I missed a pattern in recent searches?** Look back over the recent searches, computations and
+   literature checks for patterns you may have missed. They may be new leads, or they may show that a
+   direction is a dead end (see `docs/14_patterns_and_dead_ends.md` for the known barriers). Record
+   anything found.
 
 ## Conventions
 - Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.

@@ -112,3 +112,51 @@ generic argument, and none exists in the literature. The project's further usefu
 - the dead-end map (this file).
 
 These are what an expert would need to see.
+
+## Addendum 2 (Dec 6, 2026, ~3:30 PM MST): the pattern behind B1, and a pattern I had missed
+New checklist step 4 (look for missed patterns), applied to literature checks 1–12 and docs/01–13.
+
+**Missed pattern: every finiteness tool in the literature needs a bounded set S of bad primes, and the
+twist class c is exactly the unbounded part of S.**
+
+| Tool | Where it needs bounded S |
+|---|---|
+| Faltings / Shafarevich | abelian varieties with good reduction outside S |
+| Parshin / Kodaira–Parshin, Lawrence–Venkatesh | the family has good reduction outside S |
+| Fan–von Känel (2501.17155) | the model must miss the boundary, so S is automatically bounded |
+| Chevalley–Weil, étale descent | covers unramified outside S |
+| Chabauty–Kim on open U | S-integral points |
+
+- On B the boundary (degenerate boxes, cusps) is a union of curves inside B. A rational point reduces
+  into it at every prime dividing an edge-type quantity, so its bad set is unbounded.
+- B1 (twist barrier), the Minkowski / Chevalley–Weil failures and the Fan–von Känel failure are
+  **one phenomenon**: points of B reduce into the boundary at arbitrarily many primes.
+
+**A side observation, recorded as a possible lead and then closed.**
+- docs/03 shows X(8) = Λ\H with Λ cocompact inside Δ(2,3,8), the unit group of a quaternion *division*
+  algebra over Q(√2). So X(8) is also a compact Shimura curve, and in that model the 24 "cusps" are
+  the orbit of the order-8 elliptic point.
+- In a compact Shimura moduli interpretation every abelian variety has potentially good reduction
+  everywhere, so the boundary obstruction disappears.
+- But the obstruction comes back as **twists**. The set of abelian varieties over K with potentially
+  good reduction everywhere is infinite, closed under twisting by arbitrary characters, and Faltings
+  needs actual good reduction outside S. Changing c changes the twist, so the same barrier returns.
+- Verdict: no new leverage, but this is the precise reason why.
+
+**What a genuinely new approach must provide, sharpened:** a finiteness or rigidity statement that is
+**uniform over all bad-reduction sets S**, i.e. over all twists, and is false over Q(i, √D) (B2).
+
+The only uniform-in-S statements known are of three kinds, and none gives the Q-specific rigidity
+needed:
+- Mazur / Merel-type torsion and isogeny bounds, which are uniform and Q-specific. They gave
+  Theorem D, but only on the isogeny locus.
+- Uniform Mordell bounds (Dimitrov–Gao–Habegger), which depend on the rank.
+- Counting results (sparsity, polylog coverings).
+
+**Candidate test, kept for the next run.** Is there a uniform, Q-specific, Mazur-type statement about
+**pairs** (E, E′) that are 8- or 16-congruent and non-isogenous? An example would be a bound on the
+2-adic image of the pair, from Rouse–Zureick-Brown applied to the 2-adic image of E × E′, of the
+kind that could exclude the specific "conjugate, anti-symplectic, full level-4" image a cuboid needs.
+- Kill test: it must fail for Colman's pair over Q(√−209).
+- docs/00 notes that RZB is blind to the cuboid condition for a single curve. The *pair* image
+  (E_s and Ē_s as a G_Q-module of rank 4, i.e. A = Res E_s) has not been checked.
