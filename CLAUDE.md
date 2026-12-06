@@ -26,6 +26,8 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    record it in one line and pick another. When an idea dies anyway, ask which failure mode it was. If it
    was none of F1–F6, add the new mode to docs/16. Before using a search as a probe, compute its expected
    number of hits under a random model; if that is ≪ 1, a null result is uninformative, so do not run it.
+   Final question for every idea: **does it say anything about the support of the twist class c (statement SC,
+   docs/18)?** Every unconditional finiteness method needs SC, so an idea silent on SC cannot settle the problem.
 
 7. **Ledger first.** Before computing, add a row to `docs/17_idea_ledger.md` with the filter verdicts and
    a **prediction with confidence**. Fill in the outcome afterwards.

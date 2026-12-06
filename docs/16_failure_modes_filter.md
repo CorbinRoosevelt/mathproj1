@@ -121,3 +121,13 @@ Heegner field? A cuboid with all seven lengths in Q(i), say.
   Q(i)" is heuristically as expected as "no cuboid over Q", and it gives no structural signal.
 - **Lesson (added to F2/F3).** Before running a search as a probe, compute the expected number of hits
   under the random model. If it is ≪ 1, a null result carries no information, so do not run it.
+
+## F7 (added Dec 6, 2026, from docs/18). Counting is not finiteness
+Uniform unconditional upper bounds N(X, H) ≪ H^{θ+ε}, with θ > 0 (determinant method), never reach
+zero. Sparseness heuristics have the same flaw. **Kill test:** does the method's bound tend to a
+constant as H → ∞? If not, it cannot prove non-existence.
+
+## Unification (docs/18)
+F3 and B1 are the core: every unconditional finiteness method works once the twist class's support
+is bounded (SC), and none can prove SC. **New ideas must target SC directly, or show why the support
+is bounded.**

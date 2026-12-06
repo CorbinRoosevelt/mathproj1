@@ -1,0 +1,63 @@
+# 18. Survey of the surviving region: unconditional finiteness and height methods
+
+Dec 6, 2026, ~5:30 PM MST. This was required by the stall trigger (docs/17, R1).
+Ledger row 10.
+- Prediction (70%): every method needs π₁, 1-forms, or a boundary with a fixed set S of bad primes.
+- **Outcome:** confirmed, and sharpened. Every method fails at **one and the same point**, stated at
+  the end.
+
+| Method | What it needs | What X has | Verdict |
+|---|---|---|---|
+| Faltings / Vojta / Faltings product theorem (subvarieties of abelian varieties) | X embedded in an abelian variety | q = 0: no Albanese | F5 |
+| Chabauty–Coleman; Chabauty–Kim (non-abelian) | 1-forms; a nontrivial (unipotent) π₁ | q = 0, π₁ = 1 | F5 |
+| Mumford gap; uniform Mordell (Dimitrov–Gao–Habegger, Kühne) | a curve of genus ≥ 2; bounds grow with the rank | only fibers of fibrations, infinitely many, ranks unbounded | F3 |
+| Corvaja–Zannier / Subspace theorem | *integral* points, boundary with ≥ 4 components, fixed S | rational points; cuboids meet the boundary at unbounded primes | F3 (LS12) |
+| **Lawrence–Venkatesh** (p-adic period maps; Lawrence–Sawin; Baldi–Klingler–Ullmo) | S-integral points (S fixed); a family over the base with big monodromy | X proper, so X(Q) = X(Z[1/S₀]) and S is fixed. **But π₁(X) = 1**, so every family over all of X is isotrivial. A family must live on an open U = X − ∂, and cuboid points hit ∂ at unbounded primes. | F5 + F3; see the analysis below |
+| Determinant method (Bombieri–Pila, Heath-Brown, Salberger) | nothing: it is uniform and unconditional | gives N(X, H) ≪ H^{θ+ε} with θ > 0 | **new mode F7**: counting bounds never reach 0 |
+| Bogomolov / Miyaoka–Yau (c₁² > c₂) | geometric (bounded families of curves) | only constrains curves, not points | F6-like |
+| Bombieri–Lang / Vojta | — | conjectural | not unconditional |
+
+## The analysis that unifies them (orbifold Lawrence–Venkatesh)
+- A period-map or Galois-finiteness argument (Lawrence–Venkatesh, or Faltings' finiteness of Galois
+  representations) needs the fiber representations ρ_P to be **unramified outside a fixed S**.
+- Since π₁(X) = 1, a non-isotrivial family lives on U = X − ∂, with local monodromy around ∂.
+  - Infinite local monodromy: ρ_P ramifies at every p where P meets ∂.
+  - Finite local monodromy of order m: ρ_P is unramified at p iff the intersection multiplicity
+    v_p(P · ∂) ≡ 0 (mod m).
+- For the natural families (the Legendre curves E_s and the Kummer covers √s, √(s² ± 1)), m = 2, and
+  the multiplicities are v_p(s) and v_p(s² ± 1).
+- **The primes where they are odd are exactly the support of the twist class c** (docs/08).
+- So every period-map or Galois-finiteness method is unramified outside S₀ ∪ supp(c), and it works iff
+  supp(c) is bounded. With supp(c) bounded there are finitely many twists D_c, each with finitely many
+  points (Faltings, docs/04), and the problem becomes finite.
+
+**Central statement (the one missing ingredient).**
+> **(SC) Shafarevich-type bound for cuboids.** There is a finite set S₀ such that every cuboid's twist
+> class c is supported in S₀.
+
+- SC ⇒ the cuboid problem is decidable. With effective Chabauty on each D_c, it reduces to a finite
+  computation.
+- Every unconditional method surveyed is a route to finiteness *given* SC. None proves SC, because SC
+  is exactly the information that π₁(X) = 1 and q = 0 withhold.
+- B1 ("the twist class is unbounded") is therefore not one barrier among eight. **It is the only
+  barrier.** The others (F1, F4, F5) explain why particular tools cannot supply SC.
+
+## What a proof of SC would have to look like (filter applied)
+- **F1.** SC is false over quadratic fields: near-cuboids give unbounded supports. So a proof of SC must
+  use Q's arithmetic size.
+- **F3.** It must be uniform. It is a bound on *which primes* can occur, the same shape as Shafarevich's
+  conjecture, which Faltings proved using heights (Faltings height + isogeny estimates).
+- **Analogy that passes F1 and F3, not yet F5.** Faltings proved Shafarevich from *height bounds for
+  abelian varieties with good reduction outside S*. SC would need the reverse: show that a cuboid's
+  abelian surface A = Res E_s (fixed level-8 structure, primitive) **cannot** have arbitrarily many bad
+  primes. That would be a lower bound on the Faltings height in terms of the bad primes, balanced by an
+  upper bound coming from the cuboid structure.
+  - The upper-bound side is plausible: h(A) ≪ log H(s), and the cuboid makes H(s) a function of the
+    edges.
+  - The lower-bound side has the form h_F(A) ≥ c · Σ_{p ∈ supp c} log p, which is a Szpiro-type
+    inequality.
+  - **Szpiro is open, and equivalent to abc-type statements.** So this route needs abc, which fails F7
+    (conditional). The natural route to SC is therefore conditional on abc/Szpiro.
+- **Next check (ledger row 11).** Does abc (or Szpiro for abelian surfaces) actually imply SC, and hence
+  decidability? If so, the problem is "decidable under abc". A literature check is needed first.
+  This is a uniform statement and a real candidate result.

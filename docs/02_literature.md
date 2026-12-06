@@ -170,3 +170,14 @@ elliptic curves over imaginary quadratic fields; (N,N)-split genus-2 Jacobians.
 Search: perfect cuboids with Gaussian-integer edges and diagonals. Found Colman (Fibonacci Quart. 32,
 1994): a Gaussian cuboid with some zero diagonal, plus the open question of an all-nonzero one. Nothing
 later. Our search (docs/16 addendum) finds none with coordinates ≤ 200, where ≈ 0.11 are expected.
+
+## Eighteenth literature check (Dec 6, 2026, ~5:30 PM MST): finiteness methods for surfaces
+Lawrence–Venkatesh and its descendants:
+- Betts–Stix arXiv:2204.13674;
+- Baldi–Klingler–Ullmo arXiv:2112.13040;
+- Lawrence–Sawin (Shafarevich for hypersurfaces in abelian varieties);
+- Javanpeykar et al.;
+- arXiv:1907.13536, arXiv:2401.04981.
+
+No unconditional non-density result for rational points on simply connected surfaces of general type
+was found. All the methods need S-integrality with S fixed, plus big monodromy. Analysis in docs/18.

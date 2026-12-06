@@ -22,6 +22,8 @@
 | 7 | Dec 6 | RZB-type 2-adic image classification for Res E over Q | F4 fail | not recorded | moduli space = B | F4 / F5 | — | low |
 | 8 | Dec 6 | Derived-brick involution lifts to X | F5 fail (Kobayashi–Ochiai: finite Aut) | not recorded | does not lift | F5 | — | low |
 | 9 | Dec 6 | Cuboid over Q(i) (Heegner probe) | passes F1 as a *probe* | (should have been) null, uninformative | 0 found, 0.11 expected | expected hits ≪ 1 (rule added) | — | low |
+| 10 | Dec 6 | Survey of unconditional finiteness/height methods (stall-trigger work) | n/a (survey) | all need π₁ / 1-forms / fixed S (70%) | confirmed; all reduce to one statement SC (bounded twist support) | F3 core; new F7 | partly: the unification was not predicted | medium |
+| 11 | next | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | — | — | — | — |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -37,3 +39,15 @@
   (Mumford gap, uniform Mordell of Dimitrov–Gao–Habegger, Vojta's method, Corvaja–Zannier, Faltings'
   product theorem). For each result, ask what it needs that X lacks. That turns "no tool exists" into a
   precise list of the missing ingredients.
+
+**R2 (Dec 6, 2026, ~5:30 PM MST), row 10.**
+- **Prediction:** right in substance. Underpredicted: the survey did more than list missing
+  ingredients. It **unified** them: every method needs SC (bounded support of the twist class).
+- **Tally:** F5 ×2, F3 ×3, F7 (new) ×1, conditional ×1.
+- **Lesson:** stall-trigger work (studying the surviving region) produced the most structural
+  insight of the session, more than nine random ideas did.
+- **Rule change:**
+  - F7 added to docs/16.
+  - Future ideas are judged by one extra question: **"does this say anything about supp(c)?"** If not,
+    it cannot settle the problem.
+  - Row 11 is the first idea to pass all of F1, F3 and F5 before any computation.
