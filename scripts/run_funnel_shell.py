@@ -78,7 +78,7 @@ def main(lo, hi, out):
     print("orbits to do:", len(reps), "already done:", len(done), flush=True)
     # Workers are recycled as a precaution (the old 3.6 GB-per-worker blow-up was the prime-table bug fixed in gauss.py).
     # 'spawn', not fork: forked children inherit PARI's stack and segfault at start.
-    with mp.get_context("spawn").Pool(4, maxtasksperchild=200) as pool, open(out, "a") as f:
+    with mp.get_context("spawn").Pool(int(os.environ.get("FUNNEL_WORKERS", "4")), maxtasksperchild=200) as pool, open(out, "a") as f:
         for i, res in enumerate(pool.imap_unordered(classify, reps, chunksize=8)):
             f.write(json.dumps(res, sort_keys=True) + "\n")
             f.flush()
