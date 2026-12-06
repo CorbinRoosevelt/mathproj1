@@ -134,3 +134,76 @@ Caveat: the search proves nothing. It is evidence over small p and small degree 
   r ≥ 2·max(a, b) + 4. That inequality holds for each s separately, so a counting
   argument alone cannot prove Conjecture R. A proof needs the rigidity, i.e. hyperbolic
   geometry of X(8) beyond counting.
+
+## Character decomposition, and a sharper conjecture on the Bolza curve
+
+G = (Z/2)³ acts on X(8) with quotient P¹_s. Its 7 nontrivial characters χ correspond to
+nonempty sets of axes, χ ↔ J ⊂ {1, 2, 3}. The double cover X(8)/ker χ → P¹_s is branched
+over the axis pairs in J:
+
+- |J| = 1: genus 0 (3 characters).
+- |J| = 2: genus 1. These are y² = (s² − 1)(s² + 1), y² = s(s² − 1) and y² = s(s² + 1),
+  all with j = 1728 (3 characters).
+- |J| = 3: genus 2, the Bolza curve **C: y² = s(s⁴ − 1)**, with Aut(C) ≅ GL₂(F₃) of
+  order 48 (1 character).
+
+The genera sum to 0 + 3 + 2 = 5 = g(X(8)).
+
+B is the fibre product over P¹ × P¹ of three double covers: two Kummer K3s Km(E × E)
+with E = E_1728, and
+
+    Y : w² = s(s⁴ − 1) · t(t⁴ − 1),   Y ≅ (C × C)/⟨(ι, ι)⟩   (ι hyperelliptic).
+
+Y has general type, with K_Y the pullback of O(1,1). Every rational curve on B maps to a
+rational curve on Y. The 24 octahedral Möbius graphs t = g(s) lie on Y.
+
+**Conjecture Y (implies Conjecture R).** The only rational curves on Y that dominate
+both factors of P¹ × P¹ are the 24 octahedral graphs t = g(s).
+
+Equivalently: if a hyperelliptic curve D admits two maps to the Bolza curve C, each
+commuting with the hyperelliptic involutions, then they differ by an automorphism of C.
+This is a statement about **one fixed genus-2 curve**, with no level structure and no
+twist class.
+
+**Y ⇒ R [PROVED, `scripts/rational_curves/octahedral_preimages.gp`].**
+A rational curve on B maps onto a rational curve on Y. If Conjecture Y holds, its image
+in P¹ × P¹ is the graph of some octahedral g, so the curve is a component of the
+preimage in B of that graph.
+
+The components are the covers of P¹_s cut out by the classes κ(g(s))/κ(s). Exact
+factorisation over Q(i) gives:
+
+| g in the octahedral group | how many | rank of κ(g(s))/κ(s) | components in B | genus of each |
+|---------------------------|----------|----------------------|-----------------|---------------|
+| V4 = {±s, ±1/s} | 4 | 0 | 8 | 0 (the 32 conics) |
+| order-4 and similar elements | 12 | 1 | 4 | 1 (48 elliptic curves) |
+| the rest | 8 | 2 | 2 | 3 |
+
+A non-constant map from P¹ cannot land on a component of positive genus. So only the
+V4 graphs contribute, which proves Conjecture R. As a by-product, the 48 elliptic
+components are presumably among Stoll–Testa's 60 elliptic curves.
+
+**Evidence** (`ffsearch_Y.py`, key = odd part of N·D·(N⁴ − D⁴)):
+
+| p | dmax | functions | buckets | nontrivial |
+|---|------|-----------|---------|------------|
+| 13 | 1 | 2 184 | 91 | 0 |
+| 13 | 2 | 371 280 | 15 470 | 0 |
+
+Every bucket is exactly an octahedral orbit (functions = 24 × buckets).
+
+**Why this is a better target.** The Kummer factors have infinitely many rational curves
+(K3 surfaces), so they cannot carry the proof. The whole obstruction sits in the
+genus-2 factor Y.
+
+- q(Y) = 0, because ι acts by −1 on H⁰(Ω¹_C). So Y has no Albanese, and the
+  symmetric-square argument "the Jacobian is a torus, so there are no rational curves"
+  does not apply.
+- The difference and sum maps (P, Q) ↦ [P − Q], [P + Q − K] both send Y to the Kummer
+  surface Km(J(C)), with J(C) ~ E′² and E′ the CM curve with j = 8000.
+- A nontrivial rational curve on Y would therefore give **a pair of rational curves on
+  Km(J(C)) that are linked by C**. That is the next thing to analyse.
+
+Literature (Dec 6, 2026): searching for rational curves on (C × C)/(ι, ι) found only
+results on symmetric squares and mixed quotients (arXiv:1708.01750, arXiv:2011.14649).
+Nothing on this diagonal quotient.
