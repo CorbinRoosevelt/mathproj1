@@ -16,6 +16,10 @@ Goal: decide whether a perfect cuboid exists. Only work that could settle **all 
    literature checks for patterns you may have missed. They may be new leads, or they may show that a
    direction is a dead end (see `docs/14_patterns_and_dead_ends.md` for the known barriers). Record
    anything found.
+5. **No valid leads left?** Then attempt something that is (1) **random**, (2) **not found in the
+   literature** (check, and record the check as in step 1) and (3) **not obviously a dead end** (check it
+   against the barriers in `docs/14`). It may work, or it may reveal a new type of dead end; either outcome
+   clarifies what the problem is about. Record the result, including any new barrier, in `docs/14`.
 
 ## Conventions
 - Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.
