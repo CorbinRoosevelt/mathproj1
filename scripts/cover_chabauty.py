@@ -47,7 +47,7 @@ def mobius(T):
 
 def ksqrt(a):
     r = pari.nfroots(NF, pari('x^2') - a)
-    return r[0] if len(r) else None
+    return pari.Mod(pari.lift(r[0]), pari('y^2+1')) if len(r) else None
 
 
 def point_on_quotient(T, cl, s0):
@@ -65,13 +65,13 @@ def point_on_quotient(T, cl, s0):
 
 
 def weierstrass(d2, roots):
-    # Y^2 = prod (X - d2 r),  X = d2 t,  Y = d2^2 y
+    # Y^2 = prod (X - d2 r),  X = d2 t,  Y = d2^2 y.  Expand with lifted (polynomial) constants,
+    # since the variable y has higher priority than X and would swallow X inside a polmod.
     X = pari('X')
     pol = pari(1)
     for r in roots:
-        pol = pol * (X - kel(d2) * kel(r))
-    pol = pari.lift(pol) if False else pol
-    a2, a4, a6 = [pari.polcoef(pol, k, 'X') for k in (2, 1, 0)]
+        pol = pol * (X - pari.lift(kel(d2) * kel(r)))
+    a2, a4, a6 = [pari.Mod(pari.polcoef(pol, k, 'X'), pari('y^2+1')) for k in (2, 1, 0)]
     return [0, a2, 0, a4, a6]
 
 
