@@ -1,6 +1,6 @@
 # 10: The isogenous case is closed: E_s is never isogenous to its conjugate
 
-Date: Dec 5, 2026, about 11:50 PM MST (Idaho time). Status: **PROVED here (unreviewed)**. It combines docs/04 (Theorems A and B), the computed even-degree exclusion (docs/01 step 2) and published theorems on split Cartan curves. Scripts: `scripts/isogenous_case/`.
+Date: Dec 5, 2026, about 11:50 PM MST (Idaho time). Status: **PROVED here (unreviewed)**. It combines docs/04 (Theorems A and B), the even-degree exclusion (now proved by hand, docs/04 addendum Lemma E) and published theorems on split Cartan curves. Scripts: `scripts/isogenous_case/`.
 
 **Why this was done (CLAUDE.md step 3, the uniform target).** The target: *for every non-degenerate perfect cuboid, E_s is not isogenous to Ē_s*. This is one statement covering all cases. It closes the gap left in docs/04 ("not yet finite, because d is unbounded") using fixed modular curves of bounded level, so it is not subject to the unbounded-twist obstruction that killed LS1–LS12.
 - **Literature check (CLAUDE.md step 1).** Quadratic Q-curves of degree N are parametrised by X_0^+(N); Bilu–Parent–Rebolledo arXiv:1104.4641 treat X_0^+(p^r). No source applying this to cuboids was found.
@@ -57,7 +57,7 @@ Consequently, **a perfect cuboid exists iff some E_s over Q(i) (full 4-torsion, 
 Every prime ℓ | d′ is excluded, a contradiction. □
 
 ## What it relies on
-- docs/04 Theorems A and B, and the computed even-degree exclusion (`scripts/level8_centralizer.py`).
+- docs/04 Theorems A and B, and Lemma E (even degree; hand proof in the docs/04 addendum, with `scripts/level8_centralizer.py` as a check).
 - docs/01 step 2: j(E_s) ∈ Q forces a degenerate box, and E_s has no CM.
 - Published theorems: Bilu–Parent–Rebolledo (ℓ ≥ 11, ℓ ≠ 13) and Balakrishnan et al. (ℓ = 13).
 - PARI computations for ℓ = 3, 5, 7: ranks, torsion and 2-divisibility, all via exact algebraic methods. The CM identification at ℓ = 5 is now an exact count; the numerics are only a cross-check.

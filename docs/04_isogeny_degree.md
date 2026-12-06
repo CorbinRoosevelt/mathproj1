@@ -61,3 +61,24 @@ The non-isogeny theorem now fails only if E_s is d-isogenous, for some odd d ≥
 The Tate-curve argument (an inert multiplicative prime forces square degree for a Q-curve) is
 standard in the Q-curve literature, in the style of Ellenberg and Bennett–Chen. The new input is Lemma 1: for a perfect cuboid, the prime 3 is *always*
 multiplicative for E_s.
+
+## Addendum (Dec 6, 2026, ~12:35 AM MST): the even-degree exclusion, proved by hand
+This replaces the exhaustive search of `scripts/level8_centralizer.py`, which remains as a check.
+
+**Lemma E.** For a non-degenerate perfect cuboid, there is no cyclic isogeny φ : E_s → Ē_s over K of even degree n.
+
+*Proof.* Set θ = α⁻¹∘φ on E[8], where α : E[8] → Ē[8] is complex conjugation (docs/01 step 2).
+1. **What we know about θ.**
+   - θ is the restriction of the antiholomorphic map ρ(z) = ā z̄ on C/L, so tr θ = 0, and by Cayley–Hamilton θ² = −det θ = n.
+   - ker θ = ker φ ∩ E[8] is cyclic and nonzero, since n is even and ker φ is cyclic.
+   - θ commutes with the image H of G_K. Here φ is defined over K (docs/04 caveat, resolved), and α is G_K-equivariant because K(E[8])/Q is abelian for a cuboid.
+2. **The Galois image.** E[4] ⊂ E(K), so H = {I + 4A : A ∈ V} for a subspace V ⊂ M₂(F₂). Then θ(I + 4A) = (I + 4A)θ mod 8 is equivalent to θ̄A = Aθ̄ in M₂(F₂), where θ̄ = θ mod 2.
+3. **V has a trace-1 element.** ζ₈ = (1+i)/√2 ∈ K(E[8]) by the Weil pairing, and √2 ∉ K. So some τ ∈ G_K has τ(ζ₈) = ζ₈⁵. Its matrix I + 4A has det = 1 + 4 tr A ≡ 5 mod 8, so tr A = 1.
+4. **θ̄ is a nonzero nilpotent.** θ̄ has trace 0 and det ≡ n ≡ 0, so θ̄² = 0. If θ̄ = 0, then θ kills 4·(Z/8)² = E[2], which is not cyclic. So θ̄ = N with N ≠ 0 and N² = 0.
+5. **No such N commutes with a trace-1 A.**
+   - If det A = 1, then A satisfies x² + x + 1, so F₂[A] ≅ F₄ and the centraliser of A is F₄, which has no nonzero nilpotents.
+   - If det A = 0, then A is a nontrivial idempotent and its centraliser is the diagonal algebra F₂ × F₂, which also has none.
+
+Contradiction. □
+
+**Consequence.** Theorems A and B (and so Theorem D, docs/10) no longer depend on any exhaustive computation for the even case. The remaining computations in Theorem D are the rank, torsion and divisibility certificates at ℓ = 5, 7 and the norm check at ℓ = 3. All are standard exact algebraic computations.
