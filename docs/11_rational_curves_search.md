@@ -1,0 +1,105 @@
+# 11. Open-ended search for rational curves on B (genus-0 Stoll–Testa)
+
+Started Dec 6, 2026 (Idaho time). This is a discovery tool, not a proof.
+
+## Uniform statement aimed at
+
+**Conjecture R.** Every rational curve on the box variety B is one of the 32 known conics
+t ∈ {±s, ±1/s} (in the chart of `docs/00` §8).
+
+Every known conic parametrises *isomorphic* pairs: λ(−s) = λ(1/s) = λ(s). The cuboid problem
+needs an *irrational* point off the known curves, so Conjecture R is not the cuboid problem.
+It is a useful tool because it is the genus-0 half of the Stoll–Testa question: are the
+140 known curves all the curves of genus ≤ 1? Bombieri–Lang reduces the cuboid problem to
+that question.
+
+## Literature check 10 (Dec 6, 2026, ~4:50 AM MST): function-field Frey–Mazur at level 8
+
+The question was whether a published function-field Frey–Mazur theorem settles
+Conjecture R. Conjecture R is equivalent to: two non-isotrivial Legendre curves over C(x),
+with full 4-torsion and E1[8] ≅ E2[8], are isomorphic.
+
+- **Bakker–Tsimerman** (arXiv:1403.7168, Ann. of Math.). They classify curves up to
+  isogeny by E[p], for primes p > M(gonality). The bound is non-explicit, and the
+  theorem covers only prime levels.
+- **Cojocaru–Saia, appendix with Bakker** (arXiv:2510.20910). They extend this to
+  prime-power levels p^k ≤ N(g). The constant is non-explicit.
+- **Sajadi** (arXiv:2610.21529, Oct 2026). They prove the result for composite N with
+  (N, char) = 1 and N > C(genus), but only for **semistable** curves, and C is
+  non-explicit.
+  - Legendre curves E_s over C(x) have additive (I_n*) fibres over λ = ∞, so they are
+    not semistable.
+
+**Verdict.** None of these settles level 8. Each gives "N large ⇒ isogenous" with an
+inexplicit N. Level 8 is far below any bound such methods produce. Moreover, at small
+level the conclusion is false for general diagonal-quotient surfaces: Kani–Schanz list
+rational Z_{N,ε} for small N. So Conjecture R must use the extra level-4/cuboid
+structure of B. No paper found treats rational curves on B beyond Stoll–Testa's
+degree ≤ 4 classification.
+
+## Method (`scripts/rational_curves/ffsearch.py`)
+
+Over F̄_p(x), being a square depends only on the parities of multiplicities. So x ↦ (s, t)
+lands on B iff the odd parts (as binary forms, with the point at ∞) of N·D, N² + D² and
+N² − D² agree for s = N/D and t = N′/D′. The script:
+
+1. enumerates every s ∈ F_p(x) of degree ≤ dmax up to the common scalar of (N, D);
+2. hashes each by this triple of odd parts;
+3. reports pairs in a bucket that are not related by t ∈ {±s, ±1/s}.
+
+A pair of degrees (a, b) gives a curve of degree a + b. So dmax = 4 reaches curve degree
+8, beyond the degree ≤ 4 range that Stoll–Testa classify.
+
+**Scope.** The search detects only curves (and parametrisations) defined over F_p. A
+curve defined over a number field F reduces to one over F_p for primes splitting
+completely in F. Any rational curve on B is defined over a number field, because B and
+its Hilbert scheme components are over Q. So for every such curve the search finds it
+for a positive density of p, once dmax ≥ its degrees. The required p need not be small.
+
+## Results
+
+| p | dmax | functions s | buckets | nontrivial pairs |
+|---|------|-------------|---------|------------------|
+| 5 | 2 | — | — | 0 |
+| 5 | 3 | — | — | 0 |
+| 13 | 2 | 371 280 | 92 820 | 0 |
+RESULTS_PLACEHOLDER
+
+In every run each bucket is exactly an orbit of the 4-element group {s, −s, 1/s, −1/s}:
+number of functions = 4 × number of buckets.
+
+## Reading
+
+The data are consistent with Conjecture R in a strong form: over these finite fields,
+the Kummer triple (odd parts of N·D, N² + D², N² − D²) **determines s up to the 4
+trivial symmetries**, for all s of degree ≤ dmax. That is a uniform injectivity
+statement, and it is the shape a proof would take:
+
+> **Injectivity conjecture.** For s, t ∈ C(x) non-constant, if s·t, (s² + 1)(t² + 1) and
+> (s² − 1)(t² − 1) are all squares in C(x), then t ∈ {±s, ±1/s}.
+
+This is exactly Conjecture R. The finite-field evidence says there are no "accidental"
+collisions even at the level of F_p-forms, where additional collisions could
+a priori occur (characteristic p allows more square coincidences).
+
+Caveat: the search proves nothing. It is evidence over small p and small degree only.
+
+## Structural reformulation (monodromy form of Conjecture R)
+
+- The six special values S = {0, ∞, ±1, ±i} are the vertices of an octahedron. The
+  group V4 = {s, −s, 1/s, −1/s} is the kernel of the octahedral group acting on the 3 axes.
+- The quotient by V4 is s ↦ λ = −(s² − 1)²/(4s²), branched with index 2 over the three
+  points λ ∈ {0, 1, ∞}. So P¹_s − S → X(2) − {cusps} is an unramified V4-cover. Composing,
+  X(8) − cusps → X(2) − cusps is Galois with group Γ(2)/±Γ(8) of order 32.
+- The 24 cusps of X(8) are exactly the ramification points of X(8) → X(8)/G = P¹_s.
+  Each lies over a point of S with index 2, and there are 6 · 4 = 24 of them.
+- A rational curve x ↦ (s, t) on B therefore gives two holomorphic maps
+  λ_s, λ_t : P¹_x − Σ → X(2) − cusps that lift through P¹_s. Their induced homomorphisms
+  π₁ → F₂ ≅ Γ(2)/±1 agree modulo the index-32 normal subgroup ±Γ(8)/±1.
+- **Conjecture R in this form:** they then agree exactly (λ_s = λ_t), i.e. E_s ≅ E_t.
+  This is a rigidity statement, "congruence mod 8 of monodromy implies equality", for
+  genus-0 sources with this extra lift structure.
+- Riemann–Hurwitz applied to the pulled-back cover only reproduces the known inequality
+  r ≥ 2·max(a, b) + 4. That inequality holds for each s separately, so a counting
+  argument alone cannot prove Conjecture R. A proof needs the rigidity, i.e. hyperbolic
+  geometry of X(8) beyond counting.

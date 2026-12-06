@@ -84,3 +84,13 @@ Search: genus-2 Jacobians split over a quadratic field into conjugate curves; Fr
 - Asiryan arXiv:2609.38650: finiteness in square classes and weighted zero density of perfect cuboids, via Smith's congruent-number theorems.
 - Smith (arXiv:1702.02325 and follow-ups): 100% of n ≡ 1, 2, 3 mod 8 are non-congruent.
 - Stoll–Testa arXiv:1009.0388: rational curves on B have degree ≤ 176; the genus ≤ 1 classification is complete up to degree 4; 140 known curves (80 rational, 60 elliptic).
+
+## Tenth literature check (Dec 6, 2026, ~4:50 AM MST): function-field Frey–Mazur at level 8
+Question: does a known function-field Frey–Mazur theorem settle genus-0 Stoll–Testa
+(level 8 over C(x), with full 4-torsion)? Papers checked:
+- Bakker–Tsimerman arXiv:1403.7168: prime p only, bound M(gonality) non-explicit.
+- Cojocaru–Saia, appendix with Bakker, arXiv:2510.20910: prime powers, non-explicit bound.
+- Sajadi arXiv:2610.21529: composite N, non-explicit C(genus), semistable curves only;
+  Legendre curves are not semistable.
+
+None of them covers level 8. Details are in `docs/11_rational_curves_search.md`.
