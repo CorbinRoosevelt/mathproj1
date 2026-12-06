@@ -57,3 +57,9 @@ Searches: perfect cuboid + Chabauty / Mordell–Weil sieve / covering curves; pe
 - No literature found on "elliptic curve over Q(i) 8-congruent to its Galois conjugate" or on the rational-distance form |s|, |s²±1| ∈ Q.
 - No literature on Frey-curve/modular-method attacks on cuboids found.
 - Kani's cuboid talk (queensu.ca) could not be fetched: host blocked from this session.
+
+## Fifth literature check (Dec 5, 2026, ~10:30 PM MST): 16-congruences, conjugate pairs
+Search: non-isogenous 16-congruent elliptic curves; curves congruent to their Galois conjugate.
+- Fisher arXiv:1105.1706 and "Explicit moduli spaces for congruences of elliptic curves": infinitely many non-isogenous N-congruent pairs over Q(T) for N ≤ 12. No 2-power level beyond 8.
+- Billerey arXiv:1605.09205 (17-congruences); arXiv:2501.01315 (curves conjugate mod N, N ≥ 7); arXiv:2111.05813; arXiv:2409.00881 ("Near coincidences and nilpotent division fields").
+- **Nothing specific to 16-congruences, nor to E/K being 16-congruent to its conjugate.** Colman's Gaussian cuboid (docs/08, LS1) is already an example of such a pair over a quadratic field, so no uniform "16-congruent conjugates are isogenous" statement exists. Queue item (a) cannot be a theorem over all quadratic fields; it needs Q-specific input.
