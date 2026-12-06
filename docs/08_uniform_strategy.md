@@ -29,3 +29,13 @@ A new uniform idea for the rational points on a simply connected surface of gene
 Long-shot line, with a kill criterion:
 - **The idea.** A proof that compatible 8-congruence E[8] ≅ Ē[8] (together with full 4-torsion and the cuboid shape of the Kummer data) forces a 16-congruence, and inductively 2^∞, would imply E ~ Ē by Faltings' isogeny theorem.
 - **Kill criterion.** Search for non-isogenous examples in relaxations that keep the full level-4 structure and the conjugate pairing. If they exist, the lifting idea is false as stated, and any proof must use whatever the relaxation dropped.
+
+## 5. Falsification experiments for uniform conjectures (not case-by-case proofs)
+- **Relaxed matchings** (`scripts/relaxed_congruences.py`). For each of the 24 octahedral Möbius maps γ permuting the six X(4)-cusps, search s ∈ Q(i) with Kummer classes of s and γ(s̄) equal (s·g, (s²+1)(g²+1), (s²−1)(g²−1) squares; g = γ(s̄)).
+  - The mirrors (fixed loci of s ↦ δ(s̄)) give trivial solutions and are excluded.
+  - **Result:** 0 non-trivial solutions for all 24 γ, up to height 16 (6516 non-mirror candidates). The "only mirror points" phenomenon is uniform across all matchings, not special to the cuboid one (γ = id).
+- **No conjugation** (`scripts/gaussian_box_pairs.py`). Search pairs s ≠ t in Q(i) with identical Kummer classes and t not in the octahedral orbit of s, i.e. points of the box variety over Q(i) off the trivial curves.
+  - **Result:** none up to height 10 (1646 multi-point buckets, all orbit-related).
+- **Literature: Colman, Fibonacci Quart. 32 (1994).** A *perfect cuboid in Gaussian integers*: edges 63, 60, √−3344; face diagonals 87, 25, 16; space diagonal 65. This is a non-degenerate point over Q(√−209), with s = (60 − √3344)/2 ∈ Q(√209) real.
+  - **Consequence:** non-trivial points exist over some quadratic fields. Any uniform proof must use something specific to Q, the rationality of all four lengths. A purely geometric or Galois argument valid over all small-degree fields cannot work.
+  - **Kill test for the long-shot lifting line (§4):** the argument must fail for Colman's point, so identify which step uses Q-rationality.
