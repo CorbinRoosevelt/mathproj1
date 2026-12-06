@@ -1,0 +1,114 @@
+# 14. Patterns across all attempts, and the rules they imply
+
+Date: Dec 6, 2026 (Idaho time). Synthesis of docs/01–13. The aim is to stop re-exploring dead ends,
+and to state precisely what kind of idea is still possible.
+
+## The four barriers
+
+Every failed line failed for one of these reasons.
+
+**B1. Twist / local barrier.**
+- Some tools see only local, ramification or parity data. Examples: Kummer classes, local
+  solvability, Riemann–Hurwitz counts, Tate-curve conditions at a fixed prime, Brauer–Manin,
+  Chabauty in fibrations.
+- All of that data is the twist class c. Locally solvable classes with points exist at every size
+  (docs/01).
+- This includes Q-specific local conditions, such as the toric line at the inert prime 3: those
+  are already part of local solvability.
+- Examples: LS1–LS12 (docs/08), Riemann–Hurwitz and degree-form attempts on Conjecture Y (docs/11).
+
+**B2. Field barrier.**
+- Some tools give a statement valid over every number field, or over every quadratic extension of
+  Q(i).
+- Near-cuboids kill these: Colman's over Q(i, √209), and Euler bricks, edge-type and face-type
+  near-cuboids over Q(i, √D).
+- This rules out every purely geometric argument about B. Examples: injectivity of the Kummer map
+  fails over these fields (docs/13), and 2^∞-lifting is killed by Colman (LS1).
+
+**B3. Artifact barrier.** Every "pattern" found so far in search data was explained by elementary
+forcing:
+- the p = 5 collisions come from PGL₂(F₅) ≅ S₅ symmetry, since S = P¹(F₅) (docs/11);
+- the even class numbers of near-cuboid fields come from genus theory and Rédei: D is a sum of two
+  squares, so its prime factors are ≡ 1 mod 4, prime D are ≡ 1 mod 8, and then 4 | h(Q(√−p))
+  (docs/13);
+- "D has ≥ 2 prime factors" is simply false: there are 4 prime D, namely 14281, 86161, 313921 and
+  842209.
+
+**B4. Special-locus ceiling.**
+- Every *success* excludes a closed subset:
+  - the isogenous locus (Theorems A, B, D; Lemma E);
+  - the étale correspondences (Theorems C, C′);
+  - the octahedral graphs (the Y ⇒ R reduction).
+- These methods use structure that exists only on the special locus: an isogeny, or an isometric
+  lift to H. They cannot reach the generic point.
+
+## What the searches show (all consistent, no exceptions)
+
+| Setting | Nontrivial κ-collisions |
+|---|---|
+| Q(i), height ≤ 40 (7.1M s) | none |
+| Q, height ≤ 2000 | none |
+| F₁₃, F₁₇ (degree ≤ 2) | none |
+| F₅ | many, all PGL₂(F₅) artifacts |
+| quadratic extensions Q(i, √D) | many, **all of the form t = σ(s)** (Galois-conjugate pairs) |
+
+**Pattern P (conjugate pairs only).** Every known nontrivial point of B over any number field is a
+Galois-conjugate pair, up to octahedral maps. No "sporadic" pair (s, t) with t unrelated to s
+has ever appeared.
+- By the Hilbert 90 computation in docs/13, such pairs are exactly K-points of twists of B.
+- So the observable arithmetic of B is entirely "twisted descent from smaller fields". That is
+  the global form of B1.
+
+## Rules for future work (do not retry)
+1. **No local or parity invariant**, however Q-specific (B1).
+2. **No statement valid over all quadratic extensions of Q(i).** Every proposed lemma must be tested
+   against Colman's point and at least one Euler brick (B2).
+3. **No data pattern pursued without first asking whether genus theory, sums of squares, small
+   characteristic or symmetry force it** (B3).
+4. **No further special-locus exclusions** unless the locus is shown to contain a putative cuboid
+   (B4).
+5. **No more bound-raising searches:**
+   - Q(i) to height 40, Q to height 2000 and F_p to degree 2 or 4 are recorded;
+   - raising them is the CLAUDE.md trap.
+
+## What kind of idea remains possible
+A proof must be all three of:
+- **global**, beating B1, so it must use a product formula or reciprocity coupling many places;
+- **Q-specific**, beating B2: true for (s, s̄) over Q(i) but false for (s, σs) over Q(i, √D);
+- **generic**, beating B4: it must apply at points with no extra isogeny or étale structure.
+
+The only Q-specific global input used successfully so far is in Theorem A: **complex conjugation
+fixes the inert prime 3, where E_s is always multiplicative.** That gave v(q) = v(q′).
+
+**Concrete open question (finite to state).** Is there a global invariant of the pair
+(E_s, Ē_s) that:
+- vanishes on degenerate and mirror points;
+- is forced nonzero at the inert multiplicative prime 3 for every non-degenerate point;
+- satisfies a reciprocity law ∑_v inv_v = 0 whose other local terms can be controlled?
+
+Brauer–Manin is the obvious candidate, and docs/08 shows it fails: the degenerate rational points
+make the Brauer–Manin set open. So the invariant would have to be **non-abelian**, of étale-homotopy
+or descent type. Whether it could exist is the honest frontier.
+
+**Current status.** No candidate invariant is known, and no tool in the literature (checks 1–11)
+supplies one. This is where the project stands.
+
+## Addendum: the "non-abelian invariant" candidate is also closed (Dec 6, 2026)
+- **Finite descent, étale–Brauer.** B is simply connected (arXiv:2310.12710), so every torsor
+  under a finite group comes from the base field. These obstructions therefore reduce to
+  Brauer–Manin, which fails (docs/08).
+- **Descent on the open surface U = B ∖ (known curves ∪ nodes).** π₁(U) is large, but its covers
+  ramify along the known curves. A rational point of U lifts to twists of those covers indexed by
+  Kummer classes, i.e. by the twist classes c. That is B1 again.
+- **Chabauty–Kim.** π₁^un(B) is trivial. On U, rational points of B are not S-integral for any
+  fixed S, because cuboids can reduce into the known curves at arbitrary primes. So the method
+  does not apply. This is the same obstruction as Minkowski / Chevalley–Weil in docs/09 §3.
+
+**Conclusion.** Every currently known obstruction theory for rational points falls under B1, B2
+or simple connectivity. Settling the problem needs a genuinely new kind of global, Q-specific,
+generic argument, and none exists in the literature. The project's further useful outputs are:
+- the reductions (Y ⇒ R; GC over Q(i));
+- the verified special-locus theorems (A–D, C′);
+- the dead-end map (this file).
+
+These are what an expert would need to see.
