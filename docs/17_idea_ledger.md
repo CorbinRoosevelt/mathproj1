@@ -28,6 +28,9 @@
 | 13 | Dec 7 | Filter spot-check: re-open row 5 (unit equations) one step | — | kill stands (85%) | the cuboid gives ≤ ~100 solutions in one group of rank ≤ 6; the ESS bound is ~exp((6n)^{3n}) | F3 confirmed | no | low |
 | 14 | Dec 7 | Transfer Kani's (*) to the quasi-étale S₄-quotients Z_{8,r} (rational, K3, κ = 1); rigidity via covering-family argument | F1: geometric (conditional route) ✓; F3 ✓; F5 ✓; F4 exception (imports K3 and rational deformation theory) | prediction: a real reduction to a finite lattice enumeration (55%); risk: the explicit model is hard to get | Props 1–2 proved; **Prop 3 refuted by the control (row 15)** | F9 (new) | yes | medium |
 | 15 | Dec 7 | Control for row 14: genera of Hecke-graph images on Z_{8,r} | — | Kani reproduces; no elliptic D has a genus-1 K3 image (75%) | Kani ✓; **96 violations**, so Prop 3 is false (genericity fallacy) | F9 | yes | low |
+| 16 | Dec 7 | Option A: enumerate curves on Z̃_{8,1} to settle Stoll–Testa Q7.5 | goal check: it gives only *conditional* finiteness and cannot decide existence | — | **parked** as a side result: misaligned with the goal and large (degree bound 176) | goal-misaligned | — | — |
+| 17 | Dec 7 | Uniformly close all twist classes supported on {2, p} | F8-direction: a *lower* bound on supp(c), while SC needs an upper bound | dead (80%) | killed before computing. Data: no rational mirror point with odd support of size ≤ 1 up to height 400 (consistent with Fermat descent) | F8 | no | low |
+| 18 | Dec 7 | Dictionary: supp(c₁) ⊂ primes of 2·gcd(A, D)·gcd(B, C) | equivalence: a reformulation | — | proved for c₁. The twist primes are the primes at which the cuboid's right sub-triangles are non-primitive | reformulation | — | low |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -116,3 +119,16 @@
   the signature itself. Checking that is now the F9 kill test.
 - **Change:** F9 added to docs/16. docs/19 has been downgraded to "a reformulation with a computational
   advantage".
+
+**R9 (Dec 7), rows 16–18.**
+- No wrong predictions. Row 17 was killed by the filter at one line of cost, which is the intended
+  behaviour.
+- **Framing check:**
+  - The unconditional route is at the frontier: every route needs an upper bound on supp(c), i.e. on
+    the primes at which the cuboid's sub-triangles are non-primitive, and no known technique gives one.
+  - The conditional route (Q7.5) is well-defined and finite but does not decide existence.
+- **Change:** none to the rules. The next step is a **decision for the user**:
+  - (i) a consolidated write-up of what is proved, reduced and excluded (docs/09 refresh), as a stable
+    deliverable;
+  - (ii) the Q7.5 enumeration as a side result;
+  - (iii) continued idea search aimed specifically at an upper bound on supp(c).
