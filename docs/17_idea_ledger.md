@@ -24,6 +24,8 @@
 | 9 | Dec 6 | Cuboid over Q(i) (Heegner probe) | passes F1 as a *probe* | (should have been) null, uninformative | 0 found, 0.11 expected | expected hits ≪ 1 (rule added) | — | low |
 | 10 | Dec 6 | Survey of unconditional finiteness/height methods (stall-trigger work) | n/a (survey) | all need π₁ / 1-forms / fixed S (70%) | confirmed; all reduce to one statement SC (bounded twist support) | F3 core; new F7 | partly: the unification was not predicted | medium |
 | 11 | Dec 6–7 | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | No. abc over Q(i) gives \|c₁c₂c₃\| ≫ H^{2−ε}, a *lower* bound, vacuous (random s has ≈ H⁶). The cuboid condition is that c is *rational* (Galois-fixed), which abc cannot see | **new F8** (size-blind) | yes: the filter passed it, but the idea died in 10 minutes of algebra | low |
+| 12 | Dec 7 | BL ⇒ finiteness via classifying genus ≤ 1 curves on X (Stoll–Testa Q7.5): a genuine conditional *reduction*, passes the equivalence check | F1: geometric, so conditional only | known ground (80%) | already pursued in docs/11 and docs/03 and stopped: needs a hyperbolicity input (orbifold Miyaoka–Yau / effective Bakker–Tsimerman at level 8) | L (repo) | no | low |
+| 13 | Dec 7 | Filter spot-check: re-open row 5 (unit equations) one step | — | kill stands (85%) | the cuboid gives ≤ ~100 solutions in one group of rank ≤ 6; the ESS bound is ~exp((6n)^{3n}) | F3 confirmed | no | low |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -74,3 +76,15 @@
   - controls before claims;
   - process serving the mathematics.
 - These are explicitly **not** metrics.
+
+**R5 (Dec 7), rows 12–13.**
+- The repo memory worked: row 12 was caught as known before any recomputation.
+- The filter spot-check (row 13) found the filter correct this time. One check is no calibration, so
+  keep spot-checking occasionally.
+- **State of the frontier, stated honestly:**
+  - Unconditional finiteness ⇔ SC (a reformulation).
+  - Conditional finiteness (BL) reduces to Q7.5, which needs new hyperbolicity input.
+  - Both routes need techniques that do not yet exist.
+- **Change:** none to the rules. The next run should pick **one** of the two missing techniques and
+  study what a level-8 effective version would need, rather than generating new ideas. That is depth,
+  balanced against the breadth of the last runs.
