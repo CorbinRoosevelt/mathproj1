@@ -131,3 +131,10 @@ constant as H → ∞? If not, it cannot prove non-existence.
 F3 and B1 are the core: every unconditional finiteness method works once the twist class's support
 is bounded (SC), and none can prove SC. **New ideas must target SC directly, or show why the support
 is bounded.**
+
+## F8 (added Dec 7, 2026, from ledger row 11). Size-blind conditions
+- The cuboid condition and SC are Galois conditions: the Kummer classes c_j are *rational*, with
+  bounded support. Height, radical and abc/Szpiro inequalities constrain only magnitudes.
+- Example: abc over Q(i) forces |c₁c₂c₃| ≫ H^{2−ε}, while a random s has |c₁c₂c₃| ≈ H⁶.
+- **Kill test (two-line scaling check):** compute what the inequality demands and what a random point
+  achieves. If random points satisfy it easily, the inequality cannot detect cuboids.

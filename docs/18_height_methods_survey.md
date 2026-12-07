@@ -61,3 +61,14 @@ Ledger row 10.
 - **Next check (ledger row 11).** Does abc (or Szpiro for abelian surfaces) actually imply SC, and hence
   decidability? If so, the problem is "decidable under abc". A literature check is needed first.
   This is a uniform statement and a real candidate result.
+
+## Outcome of the abc check (ledger row 11, Dec 7)
+- abc does **not** give SC. It bounds |c₁c₂c₃| from **below** (≫ H^{2−ε}), which random points
+  satisfy (≈ H⁶).
+- SC needs an *upper* bound on supp(c), and the cuboid condition is that c is *rational*. Both are
+  invisible to radical sizes.
+- Elkies' abc ⇒ effective Mordell does not help either: it gives height bounds per curve D_c that grow
+  with c (F3).
+- **Refined target.** A route to SC must see the *Galois* nature of c, i.e. that a non-rational class
+  is excluded. That is exactly what the descent and Kummer machinery does locally (B1). So the open core
+  is: a *global* reason why rational Kummer classes with non-mirror points must have bounded support.

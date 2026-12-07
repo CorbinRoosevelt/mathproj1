@@ -23,7 +23,7 @@
 | 8 | Dec 6 | Derived-brick involution lifts to X | F5 fail (Kobayashi–Ochiai: finite Aut) | not recorded | does not lift | F5 | — | low |
 | 9 | Dec 6 | Cuboid over Q(i) (Heegner probe) | passes F1 as a *probe* | (should have been) null, uninformative | 0 found, 0.11 expected | expected hits ≪ 1 (rule added) | — | low |
 | 10 | Dec 6 | Survey of unconditional finiteness/height methods (stall-trigger work) | n/a (survey) | all need π₁ / 1-forms / fixed S (70%) | confirmed; all reduce to one statement SC (bounded twist support) | F3 core; new F7 | partly: the unification was not predicted | medium |
-| 11 | next | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | — | — | — | — |
+| 11 | Dec 6–7 | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | No. abc over Q(i) gives \|c₁c₂c₃\| ≫ H^{2−ε}, a *lower* bound, vacuous (random s has ≈ H⁶). The cuboid condition is that c is *rational* (Galois-fixed), which abc cannot see | **new F8** (size-blind) | yes: the filter passed it, but the idea died in 10 minutes of algebra | low |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -51,3 +51,16 @@
   - Future ideas are judged by one extra question: **"does this say anything about supp(c)?"** If not,
     it cannot settle the problem.
   - Row 11 is the first idea to pass all of F1, F3 and F5 before any computation.
+
+**R3 (Dec 7, 2026, ~MST), row 11.**
+- **Wrong prediction:** row 11 passed F1, F3 and F5 but died anyway. The filter had no test for it.
+- **New mode F8 (size-blind):** SC and the cuboid condition are *Galois* conditions (the classes c_j
+  are rational, and their support is bounded). Size and radical inequalities (abc, Szpiro, determinant
+  method) only see magnitude, and random points already satisfy them with room to spare.
+- **Rule change:**
+  - F8 added to docs/16.
+  - Before trusting any "conditional on X" route, do the **two-line scaling check**: compare what X
+    bounds with what a random point achieves. If random points pass easily, the route is dead.
+- **Process note:** the Kani slides (Queen's, "cuboids2-b.pdf") may already contain the
+  Bombieri–Lang/abc implication. Fetching was blocked: the host is now allowed, but the subagent's DNS
+  still failed, and a direct download was refused by the permission system. This is pending the user.
