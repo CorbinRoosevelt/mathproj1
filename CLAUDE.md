@@ -51,6 +51,8 @@ This step is what makes the process improve without outside reminders. Do not sk
   check whether the filter was wrong. A filter that is never wrong is too strict.
 - **Depth and breadth.** Mix sustained work on the best target with a small budget for new kinds of
   idea. Periodically question the framing itself (is B the right model? is the target true?).
+- **Change the tool, keep the target.** When a line stalls, ask which auxiliary choice (cover, model,
+  coordinates) caused it before abandoning the target. Build on what was done; do not re-walk its dead end.
 - **Controls before claims.** A structural claim needs a control or an independent check before it is
   recorded as fact.
 - **Process serves the mathematics.** Keep ledger rows and retrospectives short. If the bookkeeping

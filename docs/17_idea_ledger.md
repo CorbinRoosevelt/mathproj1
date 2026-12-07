@@ -26,6 +26,7 @@
 | 11 | Dec 6–7 | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | No. abc over Q(i) gives \|c₁c₂c₃\| ≫ H^{2−ε}, a *lower* bound, vacuous (random s has ≈ H⁶). The cuboid condition is that c is *rational* (Galois-fixed), which abc cannot see | **new F8** (size-blind) | yes: the filter passed it, but the idea died in 10 minutes of algebra | low |
 | 12 | Dec 7 | BL ⇒ finiteness via classifying genus ≤ 1 curves on X (Stoll–Testa Q7.5): a genuine conditional *reduction*, passes the equivalence check | F1: geometric, so conditional only | known ground (80%) | already pursued in docs/11 and docs/03 and stopped: needs a hyperbolicity input (orbifold Miyaoka–Yau / effective Bakker–Tsimerman at level 8) | L (repo) | no | low |
 | 13 | Dec 7 | Filter spot-check: re-open row 5 (unit equations) one step | — | kill stands (85%) | the cuboid gives ≤ ~100 solutions in one group of rank ≤ 6; the ESS bound is ~exp((6n)^{3n}) | F3 confirmed | no | low |
+| 14 | Dec 7 | Transfer Kani's (*) to the quasi-étale S₄-quotients Z_{8,r} (rational, K3, κ = 1); rigidity via covering-family argument | F1: geometric (conditional route) ✓; F3 ✓; F5 ✓; F4 exception (imports K3 and rational deformation theory) | prediction: a real reduction to a finite lattice enumeration (55%); risk: the explicit model is hard to get | Props 1–3 proved, modulo the K3 cusp case; program in docs/19 | S (survives) | — | medium |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -97,3 +98,11 @@
 - **Change:** docs/11 and docs/03 are to be read as partial progress on Kani's (*). The next run states
   precisely which genus ≤ 1 curves (*) still leaves open (the ramified ones), and what would have to be
   shown about them.
+
+**R7 (Dec 7), row 14.**
+- **Built on docs/11 instead of following it.** I kept its target, Kani's (*), and dropped its
+  mechanism, the curve-branched ψ-cover, which was the dead end. The new tool is the covering-family
+  rigidity argument.
+- **The control passed:** the e_orb and K² scalings match Kani's c₁² = 16.
+- **Change:** when a line stalls, ask *which choice of auxiliary object* caused the stall (here, the
+  cover), before abandoning the target. Added to the balance principles.

@@ -213,3 +213,10 @@ was found. All the methods need S-integrality with S fixed, plus big monodromy. 
 - Closing question, verbatim: "It would be interesting to know if it is possible to have a solution in
   Gaussian integers such that xyzuvwt ≠ 0." This confirms that the Q(i) probe of docs/16 is Colman's open
   question.
+
+## Twentieth literature check (Dec 7, 2026): Kani–Schanz quotients and the box variety
+- Kani–Schanz 1998, Thm 4, via Frengley arXiv:2408.09830, Thm 1.2: Z_{8,1} rational; Z_{8,3}, Z_{8,5}
+  elliptic K3; Z_{8,7} elliptic with κ = 1.
+- Chen arXiv:1405.6385: equations for the level-8 twists and their link to the Kani–Schanz surfaces.
+- No source uses B → Z_{8,r} (a quasi-étale S₄-cover) to study curves on the box variety. The transfer
+  in docs/19 appears to be new.
