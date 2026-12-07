@@ -88,3 +88,12 @@
 - **Change:** none to the rules. The next run should pick **one** of the two missing techniques and
   study what a level-8 effective version would need, rather than generating new ideas. That is depth,
   balanced against the breadth of the last runs.
+
+**R6 (Dec 7), literature now read (Kani 2014, Colman 1994).**
+- Kani independently reaches row 12's conclusion: [ST] + Lang ⇒ finitely many perfect cuboids.
+- He reduces [ST] to (*), "every genus ≤ 1 curve on B is modular or cuspidal", via his Theorem 3.
+- This externally confirms R5's choice of depth target: effective hyperbolicity at level 8, i.e.
+  proving (*).
+- **Change:** docs/11 and docs/03 are to be read as partial progress on Kani's (*). The next run states
+  precisely which genus ≤ 1 curves (*) still leaves open (the ramified ones), and what would have to be
+  shown about them.
