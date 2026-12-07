@@ -31,7 +31,7 @@ Ledger row 10.
   supp(c) is bounded. With supp(c) bounded there are finitely many twists D_c, each with finitely many
   points (Faltings, docs/04), and the problem becomes finite.
 
-**Central statement (the one missing ingredient).**
+**Central statement.** *Correction (Dec 7): SC is **equivalent** to the finiteness of perfect cuboids: SC ⇒ finite (above), and finite ⇒ SC trivially. It is a reformulation, not a reduction. The real content of this section is the mechanism: order-2 boundary monodromy makes the period and Galois methods see the twist class.*
 > **(SC) Shafarevich-type bound for cuboids.** There is a finite set S₀ such that every cuboid's twist
 > class c is supported in S₀.
 

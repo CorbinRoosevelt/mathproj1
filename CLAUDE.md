@@ -44,6 +44,18 @@ Write a short retrospective in `docs/17_idea_ledger.md`:
   "no change, because ...".
 This step is what makes the process improve without outside reminders. Do not skip it.
 
+## Balance principles (judgment, not metrics: never optimise a count or a score)
+- **Reformulation vs reduction.** For any "reduction" A of the problem, ask whether the problem also
+  implies A. If it does, A is a reformulation; say so and do not count it as progress.
+- **The filter is a prior, not a gate.** Now and then, push a filter-killed idea one step further to
+  check whether the filter was wrong. A filter that is never wrong is too strict.
+- **Depth and breadth.** Mix sustained work on the best target with a small budget for new kinds of
+  idea. Periodically question the framing itself (is B the right model? is the target true?).
+- **Controls before claims.** A structural claim needs a control or an independent check before it is
+  recorded as fact.
+- **Process serves the mathematics.** Keep ledger rows and retrospectives short. If the bookkeeping
+  grows faster than the mathematics, cut it.
+
 ## Conventions
 - Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.
 - Report times in Idaho time (Boise, MST/MDT).

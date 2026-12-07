@@ -64,3 +64,13 @@
 - **Process note:** the Kani slides (Queen's, "cuboids2-b.pdf") may already contain the
   Bombieri–Lang/abc implication. Fetching was blocked: the host is now allowed, but the subagent's DNS
   still failed, and a direct download was refused by the permission system. This is pending the user.
+
+**R4 (Dec 7), method review (prompted by the user).**
+- docs/18 overclaimed: SC is equivalent to finiteness, so it is a reformulation.
+- Added "Balance principles" to CLAUDE.md:
+  - the reformulation-vs-reduction check;
+  - the filter as a prior (spot-check killed ideas);
+  - a depth/breadth mix;
+  - controls before claims;
+  - process serving the mathematics.
+- These are explicitly **not** metrics.
