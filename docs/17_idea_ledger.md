@@ -26,7 +26,8 @@
 | 11 | Dec 6–7 | Does abc/Szpiro imply SC, hence decidability? | F1 pass (uses Q-size); F3 pass; F5 pass (needs no structure on X) | open (40% that a clean implication exists) | No. abc over Q(i) gives \|c₁c₂c₃\| ≫ H^{2−ε}, a *lower* bound, vacuous (random s has ≈ H⁶). The cuboid condition is that c is *rational* (Galois-fixed), which abc cannot see | **new F8** (size-blind) | yes: the filter passed it, but the idea died in 10 minutes of algebra | low |
 | 12 | Dec 7 | BL ⇒ finiteness via classifying genus ≤ 1 curves on X (Stoll–Testa Q7.5): a genuine conditional *reduction*, passes the equivalence check | F1: geometric, so conditional only | known ground (80%) | already pursued in docs/11 and docs/03 and stopped: needs a hyperbolicity input (orbifold Miyaoka–Yau / effective Bakker–Tsimerman at level 8) | L (repo) | no | low |
 | 13 | Dec 7 | Filter spot-check: re-open row 5 (unit equations) one step | — | kill stands (85%) | the cuboid gives ≤ ~100 solutions in one group of rank ≤ 6; the ESS bound is ~exp((6n)^{3n}) | F3 confirmed | no | low |
-| 14 | Dec 7 | Transfer Kani's (*) to the quasi-étale S₄-quotients Z_{8,r} (rational, K3, κ = 1); rigidity via covering-family argument | F1: geometric (conditional route) ✓; F3 ✓; F5 ✓; F4 exception (imports K3 and rational deformation theory) | prediction: a real reduction to a finite lattice enumeration (55%); risk: the explicit model is hard to get | Props 1–3 proved, modulo the K3 cusp case; program in docs/19 | S (survives) | — | medium |
+| 14 | Dec 7 | Transfer Kani's (*) to the quasi-étale S₄-quotients Z_{8,r} (rational, K3, κ = 1); rigidity via covering-family argument | F1: geometric (conditional route) ✓; F3 ✓; F5 ✓; F4 exception (imports K3 and rational deformation theory) | prediction: a real reduction to a finite lattice enumeration (55%); risk: the explicit model is hard to get | Props 1–2 proved; **Prop 3 refuted by the control (row 15)** | F9 (new) | yes | medium |
+| 15 | Dec 7 | Control for row 14: genera of Hecke-graph images on Z_{8,r} | — | Kani reproduces; no elliptic D has a genus-1 K3 image (75%) | Kani ✓; **96 violations**, so Prop 3 is false (genericity fallacy) | F9 | yes | low |
 
 ## Retrospectives (one per run, written at the end of the run)
 **R1 (Dec 6, 2026, ~5:05 PM MST), rows 1–9.**
@@ -106,3 +107,12 @@
 - **The control passed:** the e_orb and K² scalings match Kani's c₁² = 16.
 - **Change:** when a line stalls, ask *which choice of auxiliary object* caused the stall (here, the
   cover), before abandoning the target. Added to the balance principles.
+
+**R8 (Dec 7), rows 14–15.**
+- **Wrong prediction:** Proposition 3 died. It was caught by the built-in control *before* any
+  enumeration was built on it. "Controls before claims" paid off directly.
+- **New mode F9 (genericity fallacy):** "it moves, so contradiction" needs an *open* property.
+- **Could it have been killed earlier?** Yes. I had flagged the K3 cusp case but not the openness of
+  the signature itself. Checking that is now the F9 kill test.
+- **Change:** F9 added to docs/16. docs/19 has been downgraded to "a reformulation with a computational
+  advantage".

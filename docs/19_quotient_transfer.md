@@ -48,7 +48,9 @@ B is a common quasi-étale cover of all four.
   - (c) g_C = 0 with Euclidean signature: (2, 2, 2, 2), (3, 3, 3) or (2, 4, 4).
   (There is no element of order 6.)
 
-## Proposition 3 (rigidity; the new constraint)
+## Proposition 3: **FALSE as stated (refuted by the control, Dec 7; see the end of this file)**
+
+~~Proposition 3 (rigidity; the new constraint)~~
 *If C ⊂ Z satisfies (a), (b) or (c) and moves in a positive-dimensional family {C_t}, then B is covered
 by curves of genus ≤ 1.* The reason: for generic t, C_t meets the same exceptional components with the
 same multiplicities, so it keeps the same m_i.
@@ -96,3 +98,51 @@ or (c) on Z̃_{8,1}. If one maps to a moving curve, Proposition 3 or the model i
   and K3 surfaces), not about rational points.
 - **Equivalence check:** Proposition 3 is a *new constraint*, rigidity, that the ψ-route never had. It
   is not merely a restatement.
+
+## Control result (Dec 7): Proposition 3 is refuted; Propositions 1–2 stand
+`scripts/verify/verify_quotient_transfer.py` computes genera by pure group theory on X(8) → X(1).
+- **Hecke-graph curves on B:** D_α = X(8)/C_G(α), for α ∈ PSL₂(Z/8).
+- **Their images on Z_{8,r}:** X(8)/H_β, with H_β = {g : βgβ⁻¹ = ±g} and β = α⁻¹·diag(1, r).
+
+**Independent check.** The code reproduces Kani's criterion, g(D_α) ≤ 1 ⇔ ord α | 8, for all 192 α ✓.
+
+| ord α | g(D) on B | g(image) on Z_{8,1}, Z_{8,3}, Z_{8,5}, Z_{8,7} | # α |
+|---|---|---|---|
+| 1 | 0 | 0, 0, 0, 0 | 1 |
+| 2 | 0 | 0, 0, 0, 0 | 7 |
+| 2 | 1 | 0, 0, 1, 0 | 4 |
+| 2 | 1 | 0, 1, 0, 1 | 16 |
+| 2 | 1 | 0, 1, 1, 1 | 4 |
+| 4 | 0 | 0, 0, 0, 0 | 24 |
+| 4 | 1 | 1, 0, 0, 0 | 4 |
+| 4 | 1 | 1, 1, 0, 1 | 4 |
+| 4 | 1 | 1, 1, 1, 1 | 16 |
+| 8 | 1 | 0, 0, 0, 1 | 16 |
+| 8 | 1 | 0, 1, 0, 0 | 16 |
+| 8 | 1 | 0, 1, 0, 1 | 16 |
+
+**Prediction violated.** 96 elliptic D_α have a *genus-1* image on the K3 quotients Z_{8,3} or Z_{8,5}.
+Proposition 3 says this is impossible.
+
+**Diagnosis.** Proposition 3 assumed that a deforming image C_t keeps the local monodromies m_i of C.
+That is false.
+- m_i = 1 at a cone point occurs when the branch of C is the image of a germ upstairs that is *not*
+  preserved by the stabiliser. Downstairs, this is a special contact condition with the exceptional
+  curve: at an A₁ point, two lifted germs give contact 2 with E.
+- A generic deformation splits the contact into transverse crossings, each with m = 2.
+- So "same signature" is a **closed** condition. With the correct orbifold deformation count, rigidity
+  "among curves with the same contact data" is equivalent to D being rigid on B. That holds
+  automatically, since B is of general type. **The rigidity constraint is vacuous.**
+
+**What survives.**
+- Proposition 1: B → Z_{8,r} is a quasi-étale S₄-cover for every r.
+- Proposition 2: the lifting criterion.
+- The genus table above, which is new data.
+  - On Z_{8,1} (rational), the images of the elliptic D_α are rational for ord α = 2 and 8, and of
+    genus 1 for ord α = 4.
+  - In the K3 quotients, the genus-1 images must be fibers of elliptic pencils that pass through the
+    cone points with special contact.
+- The program reduces to an enumeration on the explicit rational surface Z̃_{8,1}, with contact data
+  and Stoll–Testa's degree bound. That is finite, as it already was on B. The gain is practical (an
+  explicit rational surface), not a new constraint.
+- Status: **a reformulation with a computational advantage, not a reduction.**

@@ -138,3 +138,10 @@ is bounded.**
 - Example: abc over Q(i) forces |c₁c₂c₃| ≫ H^{2−ε}, while a random s has |c₁c₂c₃| ≈ H⁶.
 - **Kill test (two-line scaling check):** compute what the inequality demands and what a random point
   achieves. If random points satisfy it easily, the inequality cannot detect cuboids.
+
+## F9 (added Dec 7, 2026, from docs/19). Genericity fallacy
+- The error: treating a special (closed) condition as preserved under deformation. Example: an
+  orbifold signature with m = 1 at a cone point needs special contact with the exceptional curve, and a
+  generic deformation destroys it.
+- **Kill test:** for every "it moves, so contradiction" argument, check that the property used is
+  *open* in the family. If it is closed, the argument is invalid.
