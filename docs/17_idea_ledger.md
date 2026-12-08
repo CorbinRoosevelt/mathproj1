@@ -270,3 +270,10 @@
 - Therefore E1/basis-form blocker conjecture remains a genuinely global obstruction, subject to Theorem 2.4: every putative perfect cuboid scales to a primitive brick, then to a Master-Hit, and its space-diagonal condition is exactly f1 square.
 - The often-repeated “height/discriminant estimate” in §4.6 of arXiv:2605.00573 is not a stated theorem or explicit inequality. It is the authors' proposed direction: combine the Master quartic M=□ with the hypothetical Pythagorean condition xi²+eta²=□; discriminant factor control is said to be unavailable for general (m,n).
 - Next valid task: derive the exact simultaneous Diophantine locus for E1 failure, determine its geometry over the (m,n)-base, and only then search for a uniform theorem. Do not jump straight to vague height-bound brainstorming or fixed-fibre computations. See docs/26 §2.33.
+
+
+**R17 (Dec 8), E1 equivalence audit.**
+- Derived with \(g=\gcd(U_1,U_2)\), \(d=U_2/g\), \(e=U_1/g\), \(h=\gcd(W_1,V_2)\), \(w=W_1/h\), \(v=V_2/h\): \(g_0=gh\), \(\xi=dw\), \(\eta=ev\), with \(\gcd(d,e)=\gcd(w,v)=1\).
+- Hence E1 failure \(\xi^2+\eta^2=\square\) is exactly \(f_1=\square\), i.e. the space-diagonal condition after gcd normalization. Combining it with \(M=\square\) yields \(q^2+(gde)^2=(ht)^2\), where \(gde,Y=dV_1,Z=ehv\) are the original primitive brick edges and \(q^2=Y^2+Z^2\). This is the original space-diagonal equation, not an additional independent constraint.
+- Classification: E1 is a globally scoped and useful normalized reformulation, but not finite compression or a reduction in difficulty by itself. The “height/discriminant estimate” proposed in §4.6 of arXiv:2605.00573 would need to prove the equivalent global assertion; no explicit inequality is supplied.
+- This is a correction to the overly optimistic strategic framing of E1 as a promising single obstruction. Retain it only if the gcd-normalized formulation yields a genuinely new uniform lemma. Full derivation: docs/26 §2.34.
