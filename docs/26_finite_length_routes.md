@@ -158,7 +158,44 @@ The exponent-one blocker conjecture is stronger than needed. The weaker assertio
 
 **Finite-length assessment:** E1 is an attractive single global target—no prime-pattern enumeration—but its four integer parameters are unbounded. It is not a finite computation merely because it is one statement. A proof must derive a uniform height/support bound or a uniform algebraic argument over all fibres. Fixed-\((m,n)\) Mordell–Weil enumeration is explicitly not an acceptable completion.
 
-### 2.8 The bounded master-fibre frontier and a new prime-cofactor condition
+### 2.8 Exact gcd of the two Brahmagupta factors
+
+This is an elementary refinement of Peschmann's factorization \(f_1=LR\). Set
+\[
+L=W_1W_2-V_1V_2,qquad R=W_1W_2+V_1V_2,
+\]
+and
+\[
+h_1=\gcd(W_1,V_2),\qquad h_2=\gcd(W_2,V_1).
+\]
+Then
+\[
+\boxed{\gcd(L,R)=\gcd(W_1W_2,V_1V_2)=h_1h_2,\qquad \gcd(h_1,h_2)=1.}
+\]
+
+**Proof.** Put \(P=W_1W_2\), \(Q=V_1V_2\). Here \(P\) is odd and \(Q\) is even, so the gcd is odd. For any odd prime \(p\), if \(v_p(P)\ne v_p(Q)\), both \(P-Q\) and \(P+Q\) have valuation \(\min(v_p(P),v_p(Q))\). If the valuations are equal to \(t\), after dividing by \(p^t\) the two residual sums/differences cannot both be divisible by odd \(p\); hence the minimum valuation is exactly \(t\). Thus
+\[
+v_p(\gcd(P-Q,P+Q))=\min(v_p(P),v_p(Q)),
+\]
+which proves \(\gcd(L,R)=\gcd(P,Q)\). Since each primitive Euclid pair has \(\gcd(W_i,V_i)=1\), every common prime of \(W_1W_2\) and \(V_1V_2\) lies in exactly one cross-pair \((W_1,V_2)\) or \((W_2,V_1)\), with the same minimum valuation. The cross gcds are coprime, proving the formula.
+
+Every prime dividing \(h_1\) divides \(W_1=a^2+b^2\), and every prime dividing \(h_2\) divides \(W_2=m^2+n^2\). Since the parameter pairs are primitive and the hypotenuses are odd, all prime divisors of \(h_1h_2\) are \(1\bmod4\).
+
+Since \(f_1=LR\), the perfect-cuboid condition \(f_1=\square\) is now equivalent to the simultaneous pair
+\[
+\boxed{L/(h_1h_2)=u^2,\qquad R/(h_1h_2)=v^2,\qquad \gcd(u,v)=1.}
+\]
+Indeed, after dividing by the exact gcd, the two positive factors are coprime; their product is a square iff each is a square. Because \(L,R,h_1h_2\) are odd, \(u,v\) are odd. Adding and subtracting gives
+\[
+\frac{W_1W_2}{h_1h_2}=\frac{u^2+v^2}{2},\qquad
+\frac{V_1V_2}{h_1h_2}=\frac{v^2-u^2}{2}.
+\]
+
+This does not yet prove E1: it replaces one square condition by two coprime square conditions with an explicit gcd. The potentially useful feature is that the common squarefree factor is supported exactly on the two cross-gcds, whose primes are all split primes \(1\bmod4\). The missing global step would be to show that the Master-Hit equation \(M=\square\) is incompatible with both coprime-square conditions, uniformly in all four parameters. The factors \(h_1,h_2\) are not uniformly bounded, so this is not a finite case split.
+
+Targeted phrase searches did not locate this exact gcd identity in the sources checked, but it is an elementary consequence of the published factorization and is recorded as a derived lemma, **not claimed as a novel theorem**.
+
+### 2.9 The bounded master-fibre frontier and a new prime-cofactor condition
 
 Cipollini, arXiv:2609.14526v1, claims to eliminate the 968 master-tuple fibres left after Peschmann's 1,072, thereby excluding every admissible fibre with \(m\le100\). The paper explicitly says this remains a bounded-fibre result. Its p-adic height-sieve tail estimate is load-bearing and deferred to a companion proof file; it needs independent audit before we rely on those 968 eliminations. Even if correct, the theorem leaves all \(m\ge101\).
 
