@@ -133,7 +133,7 @@ is equivalent to \(g=1\), not a necessary condition for a primitive Euler brick.
 \[
 X=g\,\gcd(X,Y)\gcd(X,Z).
 \]
-For the Euler brick \((44,117,240)\), with odd edge \(X=117\), one has \(d=1,e=3,g=39\), so it is represented by the master tuple \((a,b,m,n)=(121,4,64,25)\) even though \(X\ne de\). The earlier assertion that the Euler brick lies outside the Master-Hit parametrization was false.
+For the Euler brick \((44,117,240)\), with odd edge \(X=117\), one has \(d=1,e=3,g=39\), so it is represented by the master tuple \((a,b,m,n)=(11,2,8,5)\) even though \(X\ne de\). The earlier assertion that the Euler brick lies outside the Master-Hit parametrization was false.
 
 Primary source: https://arxiv.org/html/2604.28072v1, especially Theorem 2.4 and its proof.
 
