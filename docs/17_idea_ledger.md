@@ -197,7 +197,7 @@
 
 
 
-| 28 | Dec 8 | Rational \(G_8\) character decomposition and Stoll-method preflight | exploit the rational \((\mathbb Z/2)^3\) subgroup rather than relying only on the \(\mathbb Q(i)\) quotient | \(C_T/G_8=E_{\rm base}\) elliptic; four index-two quotients are genus two with elliptic Pryms; three other quotients are elliptic and 2-isogenous to \(E_{\rm base}\); Kani–Rosen gives five elliptic factors over \(\mathbb Q\) | N / exact quotient genera and character dimensions; explicit kernel not yet computed | test whether the five-factor isogeny kernel is rational 2-torsion and whether Stoll-style covering collections can replace ordinary Chabauty | high |
+| 28 | Dec 8 | Rational \(G_8\) character decomposition and Stoll-method preflight | exploit the rational \((\mathbb Z/2)^3\) subgroup rather than relying only on the \(\mathbb Q(i)\) quotient | \(C_T/G_8=E_{\rm base}\) elliptic; four index-two quotients are genus two with elliptic Pryms; three other quotients are elliptic and 2-isogenous to \(E_{\rm base}\); Kani–Rosen gives five elliptic factors over \(\mathbb Q\) | N / exact quotient genera and character dimensions; kernel later computed in R38 | superseded by the explicit rational diagonal model and full kernel proof in R38 | high |
 
 
 
@@ -205,7 +205,7 @@
 
 
 
-| 30 | Dec 8 | Rational diagonal genus-five structure and Stoll method | find a rational \((C_2)^4\) subgroup with genus-zero quotient | quotient coordinate \(t=x_E(2P+T)\); branch values \(\infty,-A,2,-2,2+4\kappa\); corrected inertia \(\delta B,C,\upsilon B,\upsilon C,\delta\); diagonal canonical equations in docs/26 §2.19 up to four twist classes | P / explicit branch set, inertia fixed-point checks, Legendre parameters and diagonal equations with \(d_4=1\); remaining \(d_0,\ldots,d_3\) undetermined | determine the four twists, ten conics, and Stoll covering/Selmer data; seek uniformity in \(\kappa\) | very high |
+| 30 | Dec 8 | Rational diagonal genus-five structure and Stoll method | find a rational \((C_2)^4\) subgroup with genus-zero quotient | quotient coordinate \(t=x_E(2P+T)\); branch values \(\infty,-A,2,-2,2+4\kappa\); corrected inertia \(\delta B,C,\upsilon B,\upsilon C,\delta\); diagonal canonical equations in docs/26 §2.19; twist classes later fixed in R34 and kernel in R38 | P / explicit branch set, inertia fixed-point checks and Legendre parameters; twist and kernel gaps subsequently closed | superseded: see R34, R38–R40 for twists, conics, kernel, covers and common field | very high |
 
 
 
