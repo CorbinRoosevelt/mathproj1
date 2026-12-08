@@ -270,12 +270,17 @@ This is a research target, not a theorem. A divisibility statement of the form \
 
 | Route | Finite-length potential | Present status |
 |---|---|---|
-| Uniform twist-support bound | Directly feeds the existing arithmetic-geometric finiteness framework | Best-aligned global target; no proof mechanism yet |
-| Prime-divisibility upgrade of the Chebyshev argument | Could in principle bound prime support or angle heights uniformly | Worth a short derivation; must close a uniform size loop |
-| Fixed \(p^2q\) orbit elimination | Finite for that stratum only | Reject as a stand-alone route |
+| Prove E1 uniformly on all Master-Hits | One global arithmetic statement; coverage of every primitive brick is proved by Peschmann Theorem 2.4 | Best concrete target. Open; needs a uniform argument over all \((m,n)\), not separate fibre computations |
+| Uniform twist-support/height bound in the project's \(\mathbb Q(i)\) model | Directly feeds the existing arithmetic-geometric finiteness framework | Best-aligned global geometric target; no unconditional mechanism yet |
+| Effective global theorem on the fixed parameter surface | Could replace infinitely many fibre cases by one global argument | Lang gives a conditional route in the current project; unconditional hyperbolicity/effective arithmetic remains open |
+| Prime-cofactor edge inequality | Global necessary condition on every edge | Potential auxiliary input only; cofactor is unbounded, so it is not a finite reduction by itself |
+| Prime-divisibility upgrade of Chebyshev | Could in principle bound support or height | Secondary speculative route; must close a uniform size loop |
+| Fixed \(m,n\) fibre elimination (including \(m\le100\)) | Infinite exclusions on each fibre, but infinitely many fibres remain | Useful partial progress, not a complete route |
+| Fixed \(p^2q\) orbit elimination | Finite for one factorization stratum only | Reject as a stand-alone route |
 | Fixed near-miss slice / Chabauty | Finite for one fixed slice | Reject absent a theorem reducing all cuboids to finitely many slices |
 | Colman's Gaussian-integer problem | Different ambient ring/problem | Reject for the integer-cuboid goal |
 | More local valuation/orientation classifications | Usually leave arbitrary prime support | Reject unless a global coupling produces an upper bound |
+
 
 ## 5. Falsification checks before further work
 
