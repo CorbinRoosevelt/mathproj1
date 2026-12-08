@@ -3009,7 +3009,12 @@ Combining this with (2.45.1),
 h_{E_i,O_i}(\phi_i(P))-h_{E_j,O_j}(\phi_j(P))=O_{U,V,W}(1)
 \qquad(P\in C(\overline{\mathbb Q})).
 \]
-Equivalently, after replacing each elliptic height by its canonical height, the same bounded-difference statement holds. Locally, the only nontrivial divisor correction between the fifth map and any of the first four is the principal divisor of \(T\); with compatible local-height normalizations the difference is \(\pm\log|T|_v+O_v(1)\). The sign depends on the convention for local Weil functions. The global principal term cancels by the product formula.
+Equivalently, after replacing each elliptic height by its canonical height, the same bounded-difference statement holds. Locally, with the convention \(\lambda_{\operatorname{div}(f),v}=-\log|f|_v\), the correction is
+\[
+\lambda_{E_B,O_B}(\phi_B(P))-\lambda_{E_{UV},O_{UV}}(\phi_{UV}(P))
+=-\log|T(P)|_v+O_v(1).
+\]
+The other three pair maps and \(\phi_A\) have the same pullback divisor \(D_\infty\), so their local-height differences are bounded after compatible choices. The global principal term cancels by the product formula.
 
 **What this does and does not give.** The fifth map is geometrically eligible for the same height-comparison framework as the four simpler maps; its pullback divisor is not a new line-bundle class. If \(E_B(\mathbb Q)\) has rank one on a fiber and a certified generator is available, its p-adic logarithm can in principle be inserted as an additional scalar term in the height sieve. If its rank is at least two, the one-variable rank-one reduction is unavailable without a higher-dimensional height analysis. No independence of the resulting p-adic equations has been proved here. In particular, (2.45.2) is a fixed-fiber divisor calculation, not a uniform height bound as \((U,V,W)\) varies.
 
