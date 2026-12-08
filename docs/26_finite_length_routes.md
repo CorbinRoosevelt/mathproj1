@@ -1007,13 +1007,14 @@ over the respective branch values \(\infty,-A,2,-2,2+4\kappa\) computed in §2.1
 
 The character group of \(A_{\rm diag}\) is split over \(\mathbb Q\). Exactly five nontrivial characters are nontrivial on four of the five inertia groups; their quotient curves are genus one. These give five distinct one-dimensional eigenspaces in \(H^0(C_T,K)\). Since the five canonical characters are distinct and their pairwise products are all distinct and nontrivial, the off-diagonal monomials in \(\operatorname{Sym}^2 H^0(C_T,K)\) lie in distinct nontrivial character spaces. No such monomial can occur in the canonical ideal of a smooth irreducible curve; hence the three-dimensional canonical ideal is diagonal. Thus the canonical model is an intersection of three diagonal quadrics in \(\mathbb P^4\) over \(\mathbb Q\).
 
-**Strategic consequence.** This establishes that the Stoll 2018 method for diagonal genus-five curves is a genuine candidate, not merely an analogy. The precise status is:
-1. The rational \((\mathbb Z/2)^4\)-cover, its five rational branch values, and the correct inertia generators are explicit in §§2.18–2.19.
-2. The canonical diagonal equations and all ten conics \(Q_{ij}\) are explicit up to four rational squareclasses \(d_0,\ldots,d_3\).
-3. The rational point above \(O\in E_A(\mathbb Q)\) gives rational points on all ten conics. The associated nine divisor-difference classes lie in \(J(C_T)[2](\mathbb Q)\), with four standard relations; exact dimension five and equality with the isogeny kernel remain to be checked.
-4. Stoll's method then requires the relevant étale double covers, 2-Selmer/local-image calculations, and elliptic Chabauty over quartic fields with rank strictly less than four.
+**Strategic consequence.** Stoll's 2018 diagonal-genus-five method is now instantiated explicitly, not merely identified as an analogy. The subsequent sections close the geometric setup:
+1. The rational \((\mathbb Z/2)^4\)-cover, five rational branch values, and inertia generators are explicit.
+2. The canonical diagonal equations and all ten rational conics are explicit; a local expansion fixes all five character-quotient twists.
+3. The nine conic divisor-difference classes are proved to span the full rational kernel \(\ker\varphi\cong(\mathbb Z/2)^5\).
+4. All 31 nonzero kernel classes have normalized étale double-cover models with rational lifts of the known orbit.
+5. Every quartic étale algebra in Stoll's 90 coordinate/representation choices lies in the common field \(\mathbb Q(i,\sqrt\kappa)\).
 
-This does **not** yet prove the cuboid problem. The main unresolved issue is uniformity in the Pythagorean parameter: a successful calculation for one fixed \(\kappa\) does not control all rational specializations.
+This does **not** yet prove the cuboid problem. The unresolved work is arithmetic: determine the local Selmer-image cosets and derive rank bounds for the associated genus-one curves over subfields of \(\mathbb Q(i,\sqrt\kappa)\), then find a uniform argument in \(\kappa\).
 
 The exact canonical-model match to Swinarski's \((32,27)\) family remains a useful shortcut, but it is no longer needed to establish diagonal genus-five structure.
 
