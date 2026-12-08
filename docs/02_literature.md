@@ -285,3 +285,42 @@ reduces the existence of a blocker to Conjecture E1: \(\xi^2+\eta^2\) is never a
 Source: https://arxiv.org/pdf/2605.00573
 
 **Route assessment.** Conjecture E1 is a finite-dimensional Diophantine subproblem and worth retaining as a possible bounded algebraic route, but it is not yet a global route: (i) E1 is open, and (ii) Master-Hit coverage of all primitive cuboids is not established. Fixed-(m,n) Mordell–Weil enumeration is rejected as a global strategy because it leaves infinitely many fibres. The next admissible step would be a uniform height/discriminant theorem or a finite reduction to a fixed list of curves, together with a coverage theorem.
+
+
+## Twenty-fourth literature/archive check (Dec 8, 2026): master-tuple coverage correction and global tail
+
+### Peschmann, arXiv:2604.28072v1 — structural reduction
+
+Read the full HTML text, especially Theorem 2.4 and its proof. It proves that every primitive Euler brick is represented by a unique master tuple up to swapping the two even edges, with the primitive brick obtained by dividing the master-tuple edge triple by
+\[
+g=\gcd(U_1,U_2).
+\]
+For odd edge \(X\), let \(d=\gcd(X,Y)\), \(e=\gcd(X,Z)\). The two primitive Pythagorean triples give
+\[
+U_1=X/d,\quad V_1=Y/d,\qquad U_2=X/e,\quad V_2=Z/e.
+\]
+Then \(\gcd(d,e)=1\), \(d=U_2/g\), \(e=U_1/g\), and
+\[
+(X,Y,Z)=g^{-1}(U_1U_2,V_1U_2,U_1V_2).
+\]
+This corrects the prior statement below that coverage was not established. The odd-edge gcd-product condition \(X=de\) is only the special case \(g=1\), not a necessary condition. For the Euler brick (44,117,240), the master tuple (121,4,64,25) has \(g=39\).
+
+Source: https://arxiv.org/html/2604.28072v1
+
+### Peschmann, arXiv:2605.00573v1 — Conjecture E1 is global after coverage
+
+The decomposition \(f_1=g_0^2(\xi^2+\eta^2)\) and Conjecture E1 remain as stated. With Theorem 2.4 coverage, E1 is a single global obstruction for all primitive perfect cuboids, not a restricted-family conjecture. The exponent-one refinement is stronger than necessary; it is enough to prove that \(\xi^2+\eta^2\) is nonsquare for every master tuple. The paper's own proof discussion (§4.6) identifies a height/discriminant estimate on the elliptic fibres as the unresolved step.
+
+Source: https://arxiv.org/html/2605.00573v1
+
+### Cipollini, arXiv:2609.14526v1 — all 2,040 fibres with m≤100
+
+The paper claims to eliminate the remaining 968 fibres after Peschmann's 1,072, completing all admissible master fibres with \(m\le100\). It explicitly states this remains a bounded-fibre theorem. A machine-generated review flags the all-order p-adic height-sieve tail bound, deferred to a companion proof file, as load-bearing and requiring independent verification. We have not independently audited that bound or the full package; do not treat the 968-fibre result as independently certified here.
+
+Source: https://arxiv.org/abs/2609.14526
+
+### Yi Yu, Zenodo 10.5281/zenodo.24702719 (Dec 1, 2026) — prime/cofactor edge bound
+
+The indexed abstract claims that for each edge \(a\) of a primitive perfect cuboid, with \(N=a\) if odd and \(N=a/2\) if even, every exact prime-power factor \(p^k\parallel N\) with cofactor \(m=N/p^k\) satisfies \(p\le m^2\). In particular no edge is \(4p^k\) for \(p\ge5\). The preprint declares itself AI-produced, not Lean-formalized, and not human peer-reviewed. We have checked only the indexed statement, not the proof. The inequality is global but does not bound the cofactor, so alone it does not yield a finite prime-support or height bound.
+
+Source: https://zenodo.org/records/24702719
