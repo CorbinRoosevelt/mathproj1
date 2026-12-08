@@ -2759,7 +2759,18 @@ A rational point on the \(-1\)-twist \(E^+_t\) corresponds to a point on \(E^-_t
 \[
 \boxed{\operatorname{rank}E^+_t(\mathbb Q(t))=0.}
 \]
-Equivalently, the \(-2\)-twist carries the \(P_1\) rank-one direction, whereas the \(-1\)-twist relevant to \(E_{UV}\) does not.
+In fact the two free directions give the complete quadratic-twist rank table:
+\[
+\begin{array}{c|c|c}
+d & \text{Galois character} & \operatorname{rank}E^{-\, (d)}(\mathbb Q(t))\\
+\hline
+1 & 1 & 1\\
+-1 & \chi_{-1} & 0\\
+2 & \chi_{2} & 0\\
+-2 & \chi_{-2} & 1
+\end{array}
+\]
+The \(-2\)-twist carries the \(P_1\) rank-one direction, whereas the \(-1\)-twist relevant to \(E_{UV}\) does not. Over \(\mathbb Q(i)(t)\) and \(\mathbb Q(\sqrt2)(t)\), the \(-1\)-twist has rank one; over \(\mathbb Q(i,\sqrt2)(t)\) it has rank two. These are exactly the lower-bound field conditions in Naskrecki's 2016 Theorem 3.2, and the geometric rank-two lattice makes the bounds exact.
 
 **Interpretation.** This is a generic function-field rank statement, not a rank bound for rational specializations. It explains why the plus-plus quotient is a rank-zero family generically, while any nondegenerate Euler-brick point forces a specialization with rank at least one by §2.42(c). A perfect cuboid must therefore lie on a rank-jump specialization of this specific elliptic surface. The rank-jump set may still be infinite; no uniform bound follows.
 
