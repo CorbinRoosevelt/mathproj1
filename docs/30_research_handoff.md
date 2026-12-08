@@ -418,11 +418,11 @@ This supplement makes several high-value facts explicit for a fresh assistant. I
 
 The foundational arithmetic setup is not merely the Pythagorean parametrization in §1. The current project formulation is:
 
-- A perfect cuboid is equivalent to a parameter (s\in\mathbb Q(i)), away from the nine excluded mirror loci, for which the Kummer classes of (s), (s^2+1), and (s^2-1) agree with the corresponding classes for \(\bar s\).
-- Equivalently, the associated Legendre curves (E_s) and \(\bar E_s\), each with full rational 4-torsion, have compatible 8-torsion: \(E_s[8]\cong\bar E_s[8]\) with the specified compatibility.
-- The parameter surface is \(B\cong(X(8)\times X(8))/\Delta(\mathbb Z/2)^3\), a simply connected surface of general type with \(q=0\).
+- A perfect cuboid is equivalent to a parameter (s\in\mathbb Q(i)), away from the nine excluded mirror loci, for which the Kummer classes of (s), (s^2+1), and (s^2-1) agree with the corresponding classes for `\bar s`.
+- Equivalently, the associated Legendre curves (E_s) and `\bar E_s`, each with full rational 4-torsion, have compatible 8-torsion: `E_s[8]\cong\bar E_s[8]` with the specified compatibility.
+- The parameter surface is `B\cong(X(8)\times X(8))/\Delta(\mathbb Z/2)^3`, a simply connected surface of general type with `q=0`.
 
-The exact definitions, excluded loci, and equivalence proof are in `docs/01_verification_report.md` and the numbered source notes; do not reconstruct them from this summary alone. The current status records Theorem D (non-isogeny of \(E_s\) and \(\bar E_s\)), the isogeny-locus and unramified-rational-curve reductions, and the level-8 trace-depth result. These are substantial reductions, not a solution of the rational-point problem.
+The exact definitions, excluded loci, and equivalence proof are in `docs/01_verification_report.md` and the numbered source notes; do not reconstruct them from this summary alone. The current status records Theorem D (non-isogeny of `E_s` and `\bar E_s`), the isogeny-locus and unramified-rational-curve reductions, and the level-8 trace-depth result. These are substantial reductions, not a solution of the rational-point problem.
 
 ## 13.2 The actual global bottleneck: twist-prime support
 
@@ -438,17 +438,17 @@ The genus-five auxiliary curve (C_T) has the documented five-elliptic decomposit
 ```
 J(C_T) ~_Q E_A × E_1 × E_1^(-1) × E_2 × E_2^(-1).
 ```
-The rational 2-isogeny kernel has structure \((\mathbb Z/2)^5\); its ten rational conic classes generate it, and all 31 nonzero kernel classes have explicit normalized étale double-cover models. The quartic étale algebras in the Stoll construction lie in the single biquadratic extension \(\mathbb Q(i,\sqrt\kappa)\) per parameter.
+The rational 2-isogeny kernel has structure `(\mathbb Z/2)^5`; its ten rational conic classes generate it, and all 31 nonzero kernel classes have explicit normalized étale double-cover models. The quartic étale algebras in the Stoll construction lie in the single biquadratic extension `\mathbb Q(i,\sqrt\kappa)` per parameter.
 
 The later function-field calculation is stronger and more nuanced than simply saying “generic rank zero”:
-- \(\operatorname{rk}E_j(\mathbb Q(r))=\operatorname{rk}E_j^{(-1)}(\mathbb Q(r))=0\) for (j=1,2).
+- `\operatorname{rk}E_j(\mathbb Q(r))=\operatorname{rk}E_j^{(-1)}(\mathbb Q(r))=0` for (j=1,2).
 - The (E_A) elliptic surface has geometric Mordell–Weil rank zero by the recorded Shioda–Tate calculation.
-- Consequently \(\operatorname{rk}J(C_T)(\mathbb Q(r))=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0\).
-- The full geometric rank over \(\overline{\mathbb Q}(r)\) is nevertheless eight. Do not conflate arithmetic generic rank with geometric generic rank.
+- Consequently `\operatorname{rk}J(C_T)(\mathbb Q(r))=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0`.
+- The full geometric rank over `\overline{\mathbb Q}(r)` is nevertheless eight. Do not conflate arithmetic generic rank with geometric generic rank.
 
-A non-branch rational point in the stated range has non-torsion projection to (E_1), forcing at least a two-unit specialization rank jump over \(\mathbb Q(i)\). This does not establish the rank-nine threshold needed for the Dem'yanenko–Manin alternative, does not bound all specialized ranks, and does not exclude a cuboid.
+A non-branch rational point in the stated range has non-torsion projection to (E_1), forcing at least a two-unit specialization rank jump over `\mathbb Q(i)`. This does not establish the rank-nine threshold needed for the Dem'yanenko–Manin alternative, does not bound all specialized ranks, and does not exclude a cuboid.
 
-For the Stoll covering collection, the representative Case-2 cover fails the strict generic rank-\(<4\) condition; the (P_0)-normalized Case-1 cover meets it with generic rank two, but other Selmer cosets remain unranked. Even successful per-fiber Chabauty or Dem'yanenko–Manin computations are not a global argument without uniform specialization/height control. Full derivations and qualifications: `docs/26_finite_length_routes.md`, especially §§2.18–2.48.
+For the Stoll covering collection, the representative Case-2 cover fails the strict generic rank-`<4` condition; the (P_0)-normalized Case-1 cover meets it with generic rank two, but other Selmer cosets remain unranked. Even successful per-fiber Chabauty or Dem'yanenko–Manin computations are not a global argument without uniform specialization/height control. Full derivations and qualifications: `docs/26_finite_length_routes.md`, especially §§2.18–2.48.
 
 ## 13.4 Master-tuple / finite-length literature frontier
 
