@@ -95,6 +95,41 @@ The first two faces are nonprimitive (their parameter gcds are 4 and 3), exactly
 
 Primary source: https://arxiv.org/pdf/2602.00239
 
+
+### 2.6 Master-Hit exponent-one blocker: a finite algebraic subproblem, but incomplete coverage
+
+René Peschmann, “Exponent-one blockers and a Mordell–Weil construction of Euler bricks,” arXiv:2605.00573v1, gives a useful fixed-dimensional reformulation for a restricted class. For coprime opposite-parity pairs \((a,b)\), \((m,n)\), put
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\]
+\[
+U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2.
+\]
+The Master-Hit condition is
+\[
+M=(V_1U_2)^2+(U_1V_2)^2=\square,
+\]
+and the space-diagonal condition is
+\[
+f_1=(W_1U_2)^2+(U_1V_2)^2=\square.
+\]
+The paper explicitly does **not** claim that every body cuboid arises from this parametrization (its Remark 2.3). Thus any theorem in this family alone would not settle the unrestricted problem.
+
+The paper's useful exact compression is
+\[
+g_0=\gcd(W_1U_2,U_1V_2),\quad
+\xi=W_1U_2/g_0,\quad \eta=U_1V_2/g_0,
+\]
+with \(\gcd(\xi,\eta)=1\) and
+\[
+f_1=g_0^2(\xi^2+\eta^2).
+\]
+It reduces the no-square claim to Conjecture E1: \(\xi^2+\eta^2\) is never a square for a Master-Hit. This is a fixed four-parameter Diophantine statement, rather than a prime-by-prime enumeration, and is therefore a plausible finite-length subproblem. But the paper states it as a conjecture, verifies it computationally on 151,575 fully factored Master-Hits, and says its proposed proof stalls at a height/discriminant estimate on the elliptic fibres. The exponent-one refinement outside the 29 canonical parameter expressions is also conjectural; it is stronger than needed for nonexistence.
+
+**Decision: retain Conjecture E1 as a finite-dimensional test problem, not as a global route yet.** The shortest useful next step would be to derive the explicit polynomial system obtained by imposing both \(M=Q^2\) and \(\xi^2+\eta^2=R^2\), split according to the exact gcd factors, and see whether it reduces to a fixed finite list of curves of genus at least two or to a uniform height bound. Do not enumerate fixed \((m,n)\) elliptic fibres: that would reintroduce infinitely many cases. Even a proof of E1 would still require a coverage theorem showing that every primitive perfect cuboid is a Master-Hit.
+
+Primary source: https://arxiv.org/pdf/2605.00573
+
 ## 3. Multivariate Chebyshev test: exact setup and obstruction
 
 Let
