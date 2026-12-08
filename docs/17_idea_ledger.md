@@ -233,19 +233,19 @@
 
 
 
-| 37 | Dec 8 | Tangent-line equations and Stoll double covers | turn the diagonal model and rational conics into explicit étale covers | ten rational tangent forms computed; the eight-point rational orbit supplies a point off any chosen pair of tangent lines; 30 formal pair-difference classes have explicit normalizing constants \(\gamma_{ef}\) | P / tangent equations and cover models; distinctness in actual \(J[2]\) still awaits span check | verify the conic-class span has dimension five, then compute the exceptional class normalization and quartic-field elliptic curves | very high |
+| 37 | Dec 8 | Tangent-line equations and Stoll double covers | turn the diagonal model and rational conics into explicit étale covers | ten rational tangent forms and 30 normalized pair-difference covers computed; actual kernel distinctness and exceptional normalization subsequently proved in R38–R39 | P / tangent equations and cover models; superseded by the full kernel and 31-cover results | derive Stoll genus-one curves and audit their rank conditions | very high |
 
 
 
-| 38 | Dec 8 | Prove conic divisor classes span the full isogeny kernel | close the remaining gap in the diagonal genus-five covering collection | branch-divisor parity lemma gives a 3D independent subgroup from \(D_{ij}\) with \(i,j<4\); differences \(D_{i4}-D_{j4}=\pi^*(S_i-S_j)\) generate an independent 2D \(\pi^*E_A[2]\); total dimension five equals \(|\ker\varphi|=2^5\) | P / explicit divisor-orbit description and \(\delta\)-eigenfunction argument | fix the exceptional cover normalization, then derive the quartic-field genus-one curves and their Selmer/rank bounds | very high |
+| 38 | Dec 8 | Prove conic divisor classes span the full isogeny kernel | close the remaining gap in the diagonal genus-five covering collection | branch-divisor parity lemma gives a 3D independent subgroup from (D_{ij}) with (i,j<4); differences (D_{i4}-D_{j4}=pi^*E_A[2]) generate an independent 2D subgroup; total dimension five equals (|kerarphi|=2^5) | P / explicit divisor-orbit description and (delta)-eigenfunction argument | completed; see R39 for exceptional normalization and R41 for the next arithmetic obstruction | very high |
 
 
 
-| 39 | Dec 8 | Normalize the exceptional 31st étale cover | complete the covering collection for the rational 2-isogeny kernel | local expansion to order \(u^{28}\) gives leading coefficient \(2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3\) for the product of ten tangent lines; its inverse is \(\gamma_\Theta\), giving a rational point above \(P_0\) | P / exact local expansion and normalization | derive the associated quartic-field genus-one curves and compute Selmer/rank bounds | very high |
+| 39 | Dec 8 | Normalize the exceptional 31st étale cover | complete the covering collection for the rational 2-isogeny kernel | local expansion to order (u^{28}) gives leading coefficient (2^{20}kappa^{13}ho_+^{13}(kappa-1)^3); its inverse is (gamma_Theta), giving a rational point above (P_0) | P / exact local expansion and normalization | completed; R41 gives the first explicit genus-one model and shows its generic rank condition fails | very high |
 
 
 
-| 40 | Dec 8 | Collapse all Stoll quartic fields to one common extension | avoid treating 90 coordinate choices as 90 unrelated number fields | every conic coefficient has squareclass in \(\{1,-1,\kappa,-\kappa\}\); all Stoll parameters \(b,b'\) are coefficient ratios, so every quartic algebra lies in \(L=\mathbb Q(i,\sqrt\kappa)\) | P / exact coefficient-squareclass table and Pythagorean identities | derive the 30/90 genus-one models over subfields of \(L\), then seek a uniform Selmer/rank bound | very high |
+| 40 | Dec 8 | Collapse all Stoll quartic étale algebras to one common extension | avoid treating 90 coordinate choices as unrelated number fields | every conic coefficient has squareclass in ({1,-1,kappa,-kappa}); all Stoll parameters are coefficient ratios, so every quartic étale algebra is split by (L=mathbb Q(i,sqrtkappa)) | P / exact coefficient-squareclass table and Pythagorean identities | completed; R41 shows one especially simple algebra splits already over (mathbb Q(q)) but still has rank sum four | very high |
 
 
 
