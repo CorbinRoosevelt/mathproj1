@@ -164,3 +164,6 @@
 
 
 | 21 | Dec 8 | Exact gcd of Brahmagupta factors L,R in the Master-Hit identity | expected gcd(L,R) to be controlled by the two cross-gcds | proved gcd(L,R)=gcd(W1W2,V1V2)=gcd(W1,V2)gcd(W2,V1), with coprime cross factors; f1 square iff L/h and R/h are coprime squares | L / exact reformulation of E1; targeted phrase search found no exact statement, novelty not claimed | no: it gives a cleaner simultaneous-square system but h1,h2 remain unbounded and no contradiction with M=□ yet | medium |
+
+
+| 22 | Dec 8 | Audit of external Condition-D elliptic-fibration proof chain | expected a fixed-curve global route might close the problem | finite architecture exists in principle, but the claimed rank-zero family theorem uses a nonuniform/incomplete 2-descent: root-difference identity is misread (k² called 2k²), and 2-isogeny candidate divisors involve primes of k and k²−4; O0 rank also open | L / reject current proof claim, retain architecture only if full uniform descent is proved | yes: archive's later README overstates what its detailed note proves | medium |
