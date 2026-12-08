@@ -545,7 +545,7 @@ v_p(alpha_UV) >= -4 and v_p(alpha_A) >= -4.
 If these valuations hold, the Bianchi–Padurariu coefficient estimate gives the required degree-22 truncation modulo p^20. This is a conditional uniform lemma; it has not been verified for every fiber/prime in Cipollini's package.
 - The companion archive has a reproducibility issue: closure manifests for (87,40) and (99,28) were reported missing. This is a rerunability defect pending repair, not proof that the claimed exclusions are false.
 
-The audit therefore supports a substantial single-fiber case study and isolates a uniform sufficient condition, but it does not independently certify the full 968-fiber theorem or its tail estimate on every fiber. Details: docs/26 §§2.38–2.41 and the linked external audit.
+The audit therefore supports a substantial single-fiber case study and isolates a uniform sufficient condition, but it does not independently certify the full 968-fiber theorem or its tail estimate on every fiber. Details: docs/26 §§2.38–2.41; independent case-study repository: https://github.com/ProjectThreefold/cuboid-71-64-audit; Cipollini companion package: https://github.com/mrricky22/968-fibers; reported missing-manifest issue: https://github.com/mrricky22/968-fibers/issues/1.
 
 ## 13.10 Foundational funnel: exact bounded frontier and code map
 
@@ -578,7 +578,7 @@ The executable architecture is:
 - tests/: local solver vs brute force and point/layer consistency.
 - results/: JSON and compressed shell-search records. Large result files are data artifacts; inspect their generating scripts and metadata before interpreting them.
 
-README lists PARI/GP + cypari2, eclib/mwrank, and SymPy, and says to run with PYTHONPATH=.. There is no pinned Python requirements/lock file in the current tree. The Lean project in this repository is only a minimal Mathlib scaffold (Mathproj/Basic.lean, Mathproj.lean); the external yachi/lean-playground is a separate research lead and has not been independently built in this project. Do not conflate external Lean source review with a local Lean build or CI pass.
+README lists PARI/GP + cypari2, eclib/mwrank, and SymPy, and says to run with PYTHONPATH=. There is no pinned Python requirements/lock file in the current tree. The Lean project in this repository is only a minimal Mathlib scaffold (Mathproj/Basic.lean, Mathproj.lean); the external yachi/lean-playground is a separate research lead and has not been independently built in this project. Do not conflate external Lean source review with a local Lean build or CI pass.
 
 ## 13.11 Status hierarchy, historical corrections, and how to read this handoff
 
