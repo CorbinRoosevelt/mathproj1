@@ -534,3 +534,7 @@ For a covering-collection construction, a rational point on each conic is not en
 
 For independence of divisor classes supported on the branch locus of a double cover, use the deck involution on functions: if a principal divisor is deck-invariant, then \(f\) is an eigenfunction. Invariant functions descend and have even valuation at every branch point; anti-invariant functions are \(z\,g\) and have odd valuation at every branch point. Thus the only possible parity vectors of principal divisors supported entirely on the branch set are zero and the all-branch-points vector. This can turn a formal \(\mathbb F_2\) incidence calculation into an actual Jacobian 2-torsion independence proof.
 
+
+
+For descent methods over number fields generated from a diagonal conic pencil, inspect the squareclasses of the conic coefficients before constructing every extension separately. If all coefficients lie in a small squareclass subgroup, every quartic field in the covering collection may lie in one common multiquadratic extension. This can replace dozens of apparently unrelated field computations by a single local analysis.
+
