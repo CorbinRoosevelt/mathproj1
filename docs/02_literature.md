@@ -348,29 +348,13 @@ Sources:
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
 
 
-### Peschmann genus-five Kummer cover: V4 decomposition refinement (Dec 8, 2026)
+### Withdrawn: proposed fixed-point-free V4 / five-elliptic splitting of Peschmann's genus-five cover
 
-Peschmann's genus-five curve (C_T:z^2=f(P+T)/f(P)) has a rational fixed-point-free (V_4)-action lifting translations by (E_A[2]). With (T) chosen so (2T=T_2=(2,0)), the two lifts are
-\[
-(P,z)\mapsto(P+T_1,z),\qquad
-(P,z)\mapsto(P+T_2,(f(P)/f(P+T))z).
-\]
-They commute and square to the identity by Peschmann's formulas for (f(P+T_i)/f(P)). Their quotient has genus two and maps degree two to (E_A/E_A[2]), branched at two points. The (V_4)-character decomposition gives
-\[
-J(C_T)\sim_{\mathbb Q}E_0\times E_1\times E_2\times E_3\times E_4
-\]
-with all five factors elliptic over (mathbb Q): (J(D)sim E_0\times E_4) for the genus-two quotient (D), and the other three are the nontrivial character factors of the étale (V_4)-cover (C_T\to D). This decomposes Peschmann's otherwise undecomposed four-dimensional Prym into four elliptic factors.
-
-The relation (2T_4=T_1) in the proof of Peschmann Theorem 5.4(c) appears inconsistent with the labels fixed in §1 and used in §5(a): the rational 4-torsion halves (T_2=(2,0)), since (A+2=4\kappa^2), whereas (A^2-4=-16c^2\kappa^2) is negative for the nondegenerate real parameter range and (T_1=(-A,0)) is not rationally 2-divisible. Replacing (T_1,T_2) in that one paragraph repairs the labeling; the divisor coefficients remain all odd, so the stated nontriviality conclusion survives.
-
-This is a structural decomposition, not a cuboid proof: no uniform rank bound in (s) follows. The next task is to derive explicit Weierstrass models for the four Prym elliptic curves and test whether their rank sum has a uniform bound or can be handled by a finite covering-collection argument.
-
-Prior-art classification: standard V4/Kani–Rosen character decomposition and Prym theory; Stoll's diagonal genus-five work is a related precedent for elliptic splitting. Targeted searches did not find this exact V4 action on Peschmann's (C_T). Treat as a potentially new application, not a novelty claim.
-
-Sources:
-- https://arxiv.org/html/2604.09328v1 (Theorem 5.4 and §8)
-- https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
-
+The claim previously recorded here—that translations by both (T_1) and (T_2) lift to a fixed-point-free (V_4)-action and yield a genus-two quotient with five elliptic factors—is **incorrect and withdrawn**. The (T_2)-lift fails because
+[
+F(P+T_2)/F(P)=F(P)^{-3},
+]
+which is nonsquare. The later correction and the valid deck/(T_1) action are recorded immediately below and in docs/26 §§2.12–2.13. Do not cite the withdrawn construction.
 
 ### Correction: withdraw the claimed V4 splitting of Peschmann's genus-five cover
 
@@ -390,3 +374,30 @@ J(C_T)sim_{mathbb Q}E_A	imes A_+	imes A_-,
 qquad operatorname{Prym}_4sim_{mathbb Q}A_+	imes A_-,
 ]
 where (A_+,A_-) are abelian surfaces (Pryms of the two genus-three double covers of (E_A/langle T_1angle)). Thus a two-surface decomposition is valid; the earlier four-elliptic decomposition remains withdrawn. This still does not reduce the Chabauty rank obstruction, since the rank is the sum of the ranks of (E_A,A_+,A_-), and no uniform bound on the two surface ranks is known. See docs/26_finite_length_routes.md §2.12 for the action, quotient genera, and function-field descriptions.
+
+
+### Twenty-fifth literature/archive check (Dec 8, 2026): inversion symmetry of the Peschmann genus-five cover
+
+A direct calculation from Peschmann's §5 translation identities gives an automorphism
+[
+\rho(P,z)=(-P,iz/f(P+T))
+]
+of (C_T:z^2=f(P+T)/f(P)), for (2T=T_2). It satisfies (ho^2=delta) (the deck involution) and conjugates the (T_1)-translation lift (sigma) to (deltasigma). Since (arho=deltaho), the induced isomorphism of the two genus-three quotients is anti-invariant on their Pryms. Thus the two Prym surfaces are quadratic twists by (-1), and
+[
+\operatorname{Prym}_4\sim_{\mathbb Q}
+A_+\times A_+^{(-1)}
+\sim_{\mathbb Q}\operatorname{Res}_{\mathbb Q(i)/\mathbb Q}(A_{+,mathbb Q(i)}).
+]
+Consequently
+[
+\operatorname{rk}J(C_T)(\mathbb Q)
+=\operatorname{rk}E_A(\mathbb Q)+\operatorname{rk}A_+(\mathbb Q(i)).
+]
+This consolidates the two rational surface ranks into one rank over (mathbb Q(i)); it does not lower their sum or establish the Chabauty bound.
+
+**Nearby prior art found:** AMRAL Radical-FDRS R4 (Oct 3, 2026) derives a five-elliptic decomposition for a different fixed-(n) genus-five fiber built from two quartic square-lift gates. The overview explicitly limits that work to fixed slices; we have not shown its curve is isomorphic to (C_T). This is a related construction, not established equivalence. Peschmann arXiv:2604.09328v1 §8 leaves the Prym of (C_T) undecomposed. Exact searches for the inversion lift/twist relation did not locate the same application. Classification: potentially new application, not a novelty claim.
+
+Sources:
+- https://arxiv.org/html/2604.09328v1
+- https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/
+- https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/files/Perfect_Cuboid_Radical_FDRS_R4_Conic_Elliptic_FiveFactor_Decomposition.md
