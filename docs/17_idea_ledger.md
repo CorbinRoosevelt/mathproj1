@@ -173,3 +173,12 @@
 
 
 | 24 | Dec 8 | Symmetry preflight on Peschmann genus-five cover | expected a rational V4 action might split the fourfold Prym | proposed T2 lift fails: F(P+T2)/F(P)=F^-3 nonsquare; but deck involution plus T1 lift gives a valid non-étale V4 action and Kani--Rosen splits Prym4 ~ A+ × A- into two abelian surfaces | N / valid two-surface splitting; standard character decomposition, exact action appears not in targeted search; novelty not claimed | rank invariant unchanged: rk J = rk E_A + rk A+ + rk A-; no uniform rank bound, so not a proof route yet | yes: invalid four-elliptic claim withdrawn; retain only two-surface splitting | high |
+
+
+| 25 | Dec 8 | Inversion lift and twist relation for Peschmann's genus-five Kummer cover | expected the two Prym surfaces to be unrelated; test whether the deck/T1 symmetry has a larger normalizer | derived \(\rho(P,z)=(-P,iz/f(P+T))\), \(\rho^2=\delta\), \(\rho\sigma\rho^{-1}=\delta\sigma\); the two Pryms are quadratic twists by \(-1\), so \(\operatorname{Prym}_4\sim_Q\operatorname{Res}_{Q(i)/Q}(A_{+,Q(i)})\) | N / exact structural identity; Peschmann §8 leaves Prym undecomposed; AMRAL R4 is close but a different fixed-fibre genus-five curve; no novelty claim | no rank reduction: the rank sum becomes \(\operatorname{rk}A_+(Q(i))\); no uniform Chabauty bound | medium-high |
+
+**R13 (Dec 8), inversion lift and archive comparison.**
+- The valid deck/(T_1) Klein-four action has a larger dihedral normalizer over \(\mathbb Q(i)\). The extra inversion lift makes the two genus-three quotients isomorphic over \(\mathbb Q(i)\), with conjugate isomorphism differing by the deck involution. On Pryms this is the sign cocycle, hence a quadratic twist by \(-1\).
+- This is a genuine structural simplification of the genus-five Jacobian, but not an arithmetic rank bound: restriction of scalars preserves the combined Mordell–Weil rank.
+- Archive search found AMRAL Radical-FDRS R4's five-elliptic decomposition of a different fixed-slice genus-five fiber. This is close enough to prevent broad novelty claims, but no equivalence with Peschmann's \(C_T\) was established.
+- **Process adjustment:** compare covering diagrams and branch data, not just genus or the words “Prym decomposition”; when retracting, supersede the false statement in place as well as appending the correction.
