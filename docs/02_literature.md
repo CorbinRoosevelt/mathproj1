@@ -346,3 +346,27 @@ Sources:
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-04-2descent-E-lambda.md
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
+
+
+### Peschmann genus-five Kummer cover: V4 decomposition refinement (Dec 8, 2026)
+
+Peschmann's genus-five curve (C_T:z^2=f(P+T)/f(P)) has a rational fixed-point-free (V_4)-action lifting translations by (E_A[2]). With (T) chosen so (2T=T_2=(2,0)), the two lifts are
+\[
+(P,z)\mapsto(P+T_1,z),\qquad
+(P,z)\mapsto(P+T_2,(f(P)/f(P+T))z).
+\]
+They commute and square to the identity by Peschmann's formulas for (f(P+T_i)/f(P)). Their quotient has genus two and maps degree two to (E_A/E_A[2]), branched at two points. The (V_4)-character decomposition gives
+\[
+J(C_T)\sim_{\mathbb Q}E_0\times E_1\times E_2\times E_3\times E_4
+\]
+with all five factors elliptic over (mathbb Q): (J(D)sim E_0\times E_4) for the genus-two quotient (D), and the other three are the nontrivial character factors of the étale (V_4)-cover (C_T\to D). This decomposes Peschmann's otherwise undecomposed four-dimensional Prym into four elliptic factors.
+
+The relation (2T_4=T_1) in the proof of Peschmann Theorem 5.4(c) appears inconsistent with the labels fixed in §1 and used in §5(a): the rational 4-torsion halves (T_2=(2,0)), since (A+2=4\kappa^2), whereas (A^2-4=-16c^2\kappa^2) is negative for the nondegenerate real parameter range and (T_1=(-A,0)) is not rationally 2-divisible. Replacing (T_1,T_2) in that one paragraph repairs the labeling; the divisor coefficients remain all odd, so the stated nontriviality conclusion survives.
+
+This is a structural decomposition, not a cuboid proof: no uniform rank bound in (s) follows. The next task is to derive explicit Weierstrass models for the four Prym elliptic curves and test whether their rank sum has a uniform bound or can be handled by a finite covering-collection argument.
+
+Prior-art classification: standard V4/Kani–Rosen character decomposition and Prym theory; Stoll's diagonal genus-five work is a related precedent for elliptic splitting. Targeted searches did not find this exact V4 action on Peschmann's (C_T). Treat as a potentially new application, not a novelty claim.
+
+Sources:
+- https://arxiv.org/html/2604.09328v1 (Theorem 5.4 and §8)
+- https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
