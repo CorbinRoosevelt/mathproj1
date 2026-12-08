@@ -1393,3 +1393,90 @@ Projecting this point by forgetting \(X_i,X_j\) gives a rational point on every 
 \]
 This makes the ten rational conics completely explicit and supplies rational base points for constructing Stoll's tangent-line equations.
 
+
+
+### 2.26 Rational tangent lines and 30 explicit candidate étale double covers
+
+For the ten conics in §2.19, take the tangent line at the projected point of \(P_0\). With \(\rho_+^2=1+\kappa\), normalize the ten linear forms as follows:
+\[
+\begin{array}{c|l@{\qquad}c|l}
+01&\kappa X_3-\rho_+X_2&
+02&\kappa X_3-X_1\\
+03&\rho_+X_2-X_1&
+04&-X_1+\rho_+(1-\kappa)X_2+\kappa^2X_3\\
+12&X_3-2\rho_+X_0&
+13&X_2-2\kappa X_0\\
+14&2X_0+X_2-\rho_+X_3&
+23&X_1-2\kappa\rho_+X_0\\
+24&2\rho_+(1-\kappa)X_0+X_1-X_3&
+34&-2\kappa^2X_0+\rho_+X_1-X_2.
+\end{array}
+\]
+Here, for example, \(01\) denotes the tangent line to \(Q_{01}\). The forms are defined up to nonzero rational scalars; the displayed normalization fixes the constants below.
+
+The eight rational points in the \(A_{\rm diag}\)-orbit of \(P_0\) are
+\[
+P_{\epsilon}=
+\left[\frac1{\kappa\rho_+}:2\epsilon_1:
+\frac{2\epsilon_2}{\rho_+}:\frac{2\epsilon_3}{\kappa}:0\right],
+\qquad \epsilon_i\in\{\pm1\}.
+\]
+For every pair of distinct conics \(e,f\), at least one of these eight points has \(\ell_e(P_\epsilon)\ell_f(P_\epsilon)\ne0\). The following table selects one such point for 30 pair-difference classes in the formal divisor group modulo the four star relations. It gives
+\[
+\gamma_{ef}=\ell_e(P_\epsilon)\ell_f(P_\epsilon),
+\]
+so the singular model
+\[
+\boxed{\gamma_{ef}w^2=\ell_e(X)\ell_f(X)}
+\]
+has a rational point above \(P_\epsilon\) with \(w=1\); its normalization is the corresponding étale double cover.
+
+\[
+\begin{array}{c|c|c}
+(e,f)&(\epsilon_1,\epsilon_2,\epsilon_3)&\gamma_{ef}\\ \hline
+(01,02)&(+,+,-)&16\\
+(01,03)&(+,-,+)&-16\\
+(01,04)&(+,+,-)&16\kappa\\
+(01,12)&(+,+,-)&16/\kappa\\
+(02,12)&(+,+,-)&16/\kappa\\
+(03,12)&(+,-,-)&16/\kappa\\
+(04,12)&(+,+,-)&16\\
+(01,13)&(+,-,+)&-16/\rho_+\\
+(02,13)&(+,-,-)&16/\rho_+\\
+(03,13)&(+,-,+)&16/\rho_+\\
+(04,13)&(+,-,+)&16(1-\kappa)/\rho_+\\
+(01,14)&(+,+,-)&-16\rho_+/ \kappa\\
+(02,14)&(+,+,-)&-16\rho_+/\kappa\\
+(03,14)&(+,-,+)&16/\rho_+\\
+(04,14)&(+,+,-)&-16\rho_+\\
+(01,23)&(-,+,-)&16\\
+(02,23)&(-,+,+)&-16\\
+(03,23)&(-,+,+)&-16\\
+(04,23)&(-,+,+)&-16\\
+(01,24)&(+,+,-)&-16/\kappa\\
+(02,24)&(+,+,-)&-16/\kappa\\
+(03,24)&(+,-,-)&-16/\kappa\\
+(04,24)&(+,+,-)&-16\\
+(01,34)&(+,-,+)&16/\rho_+\\
+(02,34)&(+,-,-)&-16/\rho_+\\
+(03,34)&(+,-,+)&-16/\rho_+\\
+(04,34)&(+,-,+)&16(1-\kappa)/\rho_+\\
+(14,23)&(-,+,-)&-16\rho_+/\kappa\\
+(13,24)&(+,-,-)&-16/( \kappa\rho_+)\\
+(12,34)&(+,-,-)&-16/( \kappa\rho_+)
+\end{array}
+\]
+
+A finite \(\mathbb F_2\) row reduction on the ten formal divisor labels \(D_{ij}\), modulo the four independent star relations, gives 30 distinct nonzero classes represented by pair differences \(D_e-D_f\). The one remaining nonzero formal class is
+\[
+\Theta_{\rm formal}=\left[\sum_{i<j}D_{ij}-5H\right],
+\]
+where \(H\) is a hyperplane section. Its associated unramified double-cover model is
+\[
+w^2=\gamma_\Theta\,
+\frac{\prod_{i<j}\ell_{ij}}{L^{10}},
+\]
+with \(L\) any rational linear form not identically zero on \(C_T\); the divisor of the right-hand rational function is twice \(\sum D_{ij}-5H\).
+
+**Important qualification:** the 30-class count is in the formal divisor-label quotient. To assert that these are 30 distinct elements of \(\ker\varphi\), and that \(\Theta_{\rm formal}\) is the remaining nonzero kernel class, we still need to verify that the actual conic divisor classes have no additional relations. The explicit tangent equations and rational lifts now make that a finite, concrete 2-torsion computation. The normalizing constant \(\gamma_\Theta\) for the exceptional cover must also be fixed by a local expansion at \(P_0\), since all ten tangent forms vanish there.
+
