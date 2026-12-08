@@ -84,3 +84,6 @@ No uniform bound for this sum has been proved. Per-fiber Chabauty alone is not a
 - The conditional finiteness route uses Lang's conjecture together with Q7.5; neither is established here, and that route does not decide existence.
 - Separately, unconditional finiteness is equivalent to SC, a reformulation of the open problem rather than a reduction.
 - A resolution appears to require new input on rational points of this simply connected surface of general type; bounding twist-prime support is the main obstruction identified by the methods surveyed here, not a proved necessary condition for every conceivable approach.
+
+
+The rational subgroup \(G_8=\langle\delta,\sigma,\upsilon\rangle\cong(\mathbb Z/2)^3\) gives a second, purely \(\mathbb Q\)-defined character decomposition: \(C_T/G_8=E_{\rm base}\) is elliptic, three index-two quotients are elliptic and 2-isogenous to \(E_{\rm base}\), and four free index-two quotients have genus two with elliptic Pryms. Thus \(J(C_T)\sim_{\mathbb Q}E_{\rm base}\times P_{00}\times P_{10}\times P_{01}\times P_{11}\). The next test is the exact kernel and exponent of this five-elliptic isogeny, to determine whether Stoll-style covering/elliptic-Chabauty methods apply.
