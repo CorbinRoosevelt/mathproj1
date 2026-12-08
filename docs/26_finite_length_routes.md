@@ -1219,3 +1219,76 @@ The five elliptic factors used by Stoll are the coordinate-sign quotients of the
 
 **Strategic consequence.** Stoll notes that for a typical rational point on a diagonal genus-five curve, its sign-change orbit often generates positive rank on each elliptic factor, forcing \(\operatorname{rk}J\ge5\) and blocking ordinary Chabauty. That generic obstruction is absent for this distinguished branch point: its orbit contributes only torsion. This does not prove the five elliptic ranks are small, but it removes an automatic rank lower bound. The trade-off is that the orbit supplies no non-torsion generators for the Mordell–Weil groups needed in elliptic Chabauty; those must come from descent or other explicit sections.
 
+
+
+### 2.22 The four twist classes are fixed by a local expansion at the rational branch point
+
+The remaining \(d_0,\ldots,d_3\) in §2.19 can be determined without constructing the quotient maps globally. Let \(P_0\) be the point above \(O\in E_A\), and put \(u=1/z\), a rational uniformizer at \(P_0\). On \(E_A\), use \(s=-x/y\) as the local parameter at \(O\). Since
+\[
+f(P)=\frac{2y(P)}{(x(P)-2)(x(P)+2)}=-2s+O(s^2),
+\qquad f(T)=1,
+\]
+we have
+\[
+F(P)=\frac{f(P+T)}{f(P)}=-\frac1{2s}+O(1),
+\qquad
+u^2=\frac1{F(P)}=-2s+O(s^2).
+\]
+The invariant quotient coordinate satisfies
+\[
+t(P)=x_E(2P+T)
+=t_*+4y(T)s+O(s^2)
+=t_*-2y(T)u^2+O(u^4).
+\]
+
+For \(i=0,1,2,3\), write
+\[
+Y_i^2=d_iF_i(t),\qquad
+F_i(t)=\prod_{\substack{j\ne i\\0\le j\le4}}(t-b_j),
+\]
+where the finite branch values are \(b_1=-A,b_2=2,b_3=-2,b_4=t_*\); for \(i=0\), this is the quartic polynomial with all four finite roots. Since \(t_*\) is a simple root of each \(F_i\), locally
+\[
+Y_i=\beta_i u+O(u^3),\qquad
+\beta_i^2=-2y(T)d_iF_i'(t_*).
+\]
+The differential \(dt/Y_i\) is defined over \(\mathbb Q\), and its value at the rational point \(P_0\), relative to the rational parameter \(u\), is
+\[
+\left.\frac{dt}{Y_i}\right|_{P_0}
+=-\frac{4y(T)}{\beta_i}\,du.
+\]
+Its coefficient is rational. Therefore
+\[
+d_i\equiv -\frac{8y(T)}{F_i'(t_*)}
+\pmod{\mathbb Q^{\times2}}.
+\]
+Now \(y(T)=8\kappa(1+\kappa)\), and direct differentiation gives
+\[
+\begin{aligned}
+F_0'(t_*)&=64\kappa^2(1+\kappa)^2,\\
+F_1'(t_*)&=16\kappa(1+\kappa),\\
+F_2'(t_*)&=16\kappa(1+\kappa)^2,\\
+F_3'(t_*)&=16\kappa^2(1+\kappa).
+\end{aligned}
+\]
+For the Pythagorean parameter, \(1+\kappa\) is a rational square. Hence
+\[
+\boxed{d_0\equiv-\kappa,\quad d_1\equiv-1,\quad
+d_2\equiv-1,\quad d_3\equiv-\kappa,\quad d_4=1.}
+\]
+This removes the four remaining twist ambiguities.
+
+Substituting these classes into the diagonal model of §2.19 gives the explicit canonical intersection of three quadrics
+\[
+\boxed{\begin{aligned}
+X_1^2-X_2^2-4\kappa^3X_0^2&=0,\\
+\kappa X_3^2-X_2^2-4\kappa X_0^2&=0,\\
+X_4^2+X_2^2-4\kappa^2X_0^2&=0.
+\end{aligned}}
+\]
+The conic table in §2.19 is now fully explicit by substituting
+\[
+(u_0,u_1,u_2,u_3,u_4)
+=(-\kappa X_0^2,-X_1^2,-X_2^2,-\kappa X_3^2,X_4^2).
+\]
+The key point is that the twist constants were determined from a local expansion at a rational branch point, rather than by constructing four global quotient maps. This is both shorter and independently checkable.
+
