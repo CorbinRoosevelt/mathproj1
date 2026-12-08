@@ -195,7 +195,44 @@ This does not yet prove E1: it replaces one square condition by two coprime squa
 
 Targeted phrase searches did not locate this exact gcd identity in the sources checked, but it is an elementary consequence of the published factorization and is recorded as a derived lemma, **not claimed as a novel theorem**.
 
-### 2.9 The bounded master-fibre frontier and a new prime-cofactor condition
+### 2.9 Two primitive Gaussian representations of the space-diagonal norm
+
+There is a second exact gcd identity that sharpens the previous (L,R) decomposition. Put
+\[
+g=\gcd(U_1,U_2),\quad
+h_1=\gcd(W_1,V_2),\quad h_2=\gcd(W_2,V_1),\quad
+d=\gcd(V_1,V_2).
+\]
+Then
+\[
+\boxed{\gcd(W_1U_2,U_1V_2)=g h_1,\qquad
+\gcd(W_2U_1,U_2V_1)=g h_2,\qquad
+\gcd(V_1U_2,U_1V_2)=g d.}
+\]
+For example, the first identity follows prime-by-prime from
+\(\gcd(W_1,U_1)=\gcd(U_2,V_2)=1\): the only possible common prime contributions are from the cross-pair ((W_1,V_2)) and the shared factor ((U_1,U_2)), and these are coprime. The other identities are symmetric.
+
+The space-diagonal norm has two equal representations:
+\[
+\boxed{f_1=(W_1U_2)^2+(U_1V_2)^2
+=(W_2U_1)^2+(U_2V_1)^2.}
+\]
+Indeed, subtracting the two right sides gives
+\((W_1^2-V_1^2)U_2^2-(W_2^2-U_2^2)U_1^2=0\).
+
+The cross gcds (h_1,h_2) are pairwise coprime and each is coprime to (g). Every prime dividing either is (1\bmod4): it divides one of the primitive odd hypotenuses (W_1,W_2). If (f_1=S^2), then each coordinate gcd in either sum-of-two-squares representation divides (S), so
+\[
+g h_1\mid S,\qquad g h_2\mid S,
+\qquad\text{and hence}\qquad
+\boxed{g h_1h_2\mid S.}
+\]
+Thus the previous (h=h_1h_2=\gcd(L,R)) is a necessary divisor of the *primitive* space diagonal (S/g).
+
+This is a genuine exact divisibility refinement, but not yet a contradiction: the factors (h_1,h_2) are unbounded split-prime gcds. The two primitive Pythagorean representations of (S/(g h_i)) are just the two standard Gaussian factorizations of the same norm; their coexistence alone does not give a finite bound. Do not turn this into a prime-by-prime enumeration.
+
+**Prior-art check:** Peschmann's arXiv:2605.00573 already records the canonical gcd (g_0=\gcd(W_1U_2,U_1V_2)) and two alternative Gaussian gcd formulas, and arXiv:2604.09328 already records the equivalent simultaneous-square/genus-three reduction. The displayed cross-gcd identities and divisibility (g h_1h_2\mid S) are recorded as deductions from those structures, not as a novelty claim.
+
+### 2.10 The bounded master-fibre frontier and a new prime-cofactor condition
 
 Cipollini, arXiv:2609.14526v1, claims to eliminate the 968 master-tuple fibres left after Peschmann's 1,072, thereby excluding every admissible fibre with \(m\le100\). The paper explicitly says this remains a bounded-fibre result. Its p-adic height-sieve tail estimate is load-bearing and deferred to a companion proof file; it needs independent audit before we rely on those 968 eliminations. Even if correct, the theorem leaves all \(m\ge101\).
 
