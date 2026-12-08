@@ -2448,6 +2448,6 @@ for every rational point \(P\) in the non-branch locus of \(C_T\) with \(0<r<1\)
 \[
 \operatorname{rk}E_1(\mathbb Q)\ge1.
 \]
-Since \(E_1^{(-1)}\cong E_1\) over \(\mathbb Q(i)\), the isotypic pair \(E_1\times E_1^{(-1)}\) then contributes at least rank \(2\) to \(J(C_T)(\mathbb Q(i))\).
+Since \(E_1^{(-1)}\cong E_1\) over \(\mathbb Q(i)\), the isotypic pair \(E_1\times E_1^{(-1)}\) then contributes at least rank \(2\) to \(J(C_T)(\mathbb Q(i))\). By §2.36, the generic Jacobian rank over \(\mathbb Q(i)(r)\) is zero, so this is a genuine specialization rank jump of at least two in that isotypic part.
 
 **Scope.** This establishes non-torsion for the \(E_1\)-projection only. It does not yet establish non-torsion on the other four factors, nor the rank-nine lower bound. The analogous torsion-projection audits for \(E_1^{(-1)},E_2,E_2^{(-1)},E_A\) remain open.
