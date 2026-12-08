@@ -1,0 +1,226 @@
+# 27. Research operating system: progress, efficiency, and self-correction
+
+Status: working protocol, introduced Dec 8, 2026. This document supplements (does not replace) the mathematical status, failure filter, and idea ledger.
+
+## Purpose
+
+Optimize two things together:
+1. Mathematical progress toward deciding the perfect-cuboid problem.
+2. The efficiency and reliability of the research process that seeks that progress.
+
+Do not optimize activity, page count, number of ideas, computations, or apparent novelty. Optimize the quality of the next research decision and the amount of independently checkable knowledge gained per unit of effort.
+
+This is a practical protocol, not a claim that research can be reduced to a numerical score. Use judgment; do not invent precision by assigning arbitrary weights.
+
+## Read-in order for a new research session
+
+1. `docs/20_status.md`: current mathematical state and actual bottlenecks.
+2. This document: how to choose and execute work.
+3. `docs/16_failure_modes_filter.md`: known traps and cheap kill tests.
+4. `docs/17_idea_ledger.md`: previous predictions, outcomes, and retrospectives.
+5. Relevant source documents and scripts; then check `docs/02_literature.md` for prior art.
+
+The README's verification report remains important when auditing foundational claims. Do not treat any status summary, ledger label, or prior assistant statement as proof: open the underlying argument and independently verify claims that the proposed work depends on.
+
+If documents disagree, do not silently choose the more convenient version. Identify the conflict, trace it to primary sources or calculations, correct the source-of-truth document, and record the correction. Keep the status page concise and point to detailed proofs.
+
+## The decision loop
+
+### 1. Orient before generating
+
+State in a few sentences:
+- the precise global goal;
+- the strongest established reductions;
+- the current load-bearing obstruction(s);
+- what has changed since the last session;
+- which claims are proved, computationally checked, conditional, conjectural, or merely strategic.
+
+Do not assume the latest conversation contains the whole project state. Re-read the repository entry points.
+
+### 2. Diagnose the bottleneck
+
+Ask what actually prevents the desired conclusion. Distinguish:
+- the original theorem from an intermediate target;
+- a necessary condition from a sufficient one;
+- a reformulation from a genuine reduction;
+- a local/per-instance result from a uniform result;
+- a structural description from an arithmetic consequence.
+
+For each proposed intermediate target, explicitly ask: if we proved it, would that settle the original problem? If not, what additional theorem would be needed, and is that additional theorem at least as hard?
+
+Do not assume the currently named bottleneck is fundamental. Periodically challenge it: perhaps it is an artifact of the current formulation, or a stronger target than necessary.
+
+### 3. Generate genuinely different approaches
+
+Use several independent starting points rather than making many cosmetic variations of one idea:
+- intrinsic structure of the mathematical objects;
+- known theorems and their missing hypotheses;
+- consequences of assuming a solution exists;
+- known failure mechanisms and what they leave untouched;
+- adjacent mathematical fields and alternative formulations;
+- computational experiments designed to distinguish competing explanations.
+
+Cluster related ideas by their underlying mechanism. Ten parametrizations that all need the same unbounded-prime estimate are one research direction, not ten independent ones.
+
+### 4. Choose the next task by decision value
+
+Before starting substantial work, answer:
+
+1. What concrete mathematical or strategic uncertainty does this task resolve?
+2. What decision will we be able to make after it that we cannot make now?
+3. What is the cheapest experiment or theorem check that could settle that uncertainty?
+4. If the result is negative, what reusable knowledge remains?
+5. What other task might be more valuable to do first?
+
+Prefer high-information, low-cost tests; reusable lemmas; work that unlocks multiple branches; and tasks that distinguish between competing hypotheses. Do not automatically choose the task with the largest possible theorem.
+
+Consider impact, plausibility, information value, cost, reusability, dependencies, and prior-art risk qualitatively. Do not manufacture numerical scores. A cheap literature check or counterexample test can dominate a lengthy derivation.
+
+### 5. Pre-register the approach
+
+Before substantial computation, add an idea-ledger row with:
+- precise proposed statement and intended implication;
+- mechanism expected to prove it;
+- known prior art or search terms still to check;
+- applicable F-filters and any new failure risk;
+- the cheapest decisive test;
+- predicted outcome and confidence;
+- explicit stop condition.
+
+For a long project, also record dependencies: which lemma is needed, which result it would unlock, and whether another route bypasses it.
+
+A one-line idea may need only a one-line row. Do not let paperwork exceed the expected value of the work.
+
+### 6. Run cheap tests in increasing-cost order
+
+Use the order that best fits the problem, usually:
+1. conceptual implication check;
+2. literature and theorem search;
+3. symbolic/algebraic verification;
+4. adversarial examples and degenerate cases;
+5. small computation or independently written check;
+6. structural test: does the proposed mechanism actually control the obstruction?
+7. full model construction, large computation, or proof development.
+
+Move literature earlier when duplication risk is high. Move a tiny symbolic test earlier when the proposed identity is uncertain. The order is a heuristic, not bureaucracy.
+
+Design tests to break the idea: shared factors, exceptional primes, zero denominators, singular fibers, boundary cases, nonprimitive inputs, failure of coprimality, and loss of uniformity. Typical examples alone are weak controls.
+
+### 7. Audit before claiming
+
+For a substantial claim:
+- verify definitions, hypotheses, and all exceptional cases;
+- check both directions of equivalences and the converse of every parametrization;
+- independently derive key identities where feasible;
+- test dimensions, degrees, divisors, gcds, valuations, and signs;
+- distinguish exact proof from numerical evidence;
+- check whether a quotient or normalization loses relevant information;
+- identify what is uniform and what depends on fixed data;
+- trace the claim to primary literature or a reproducible calculation.
+
+A failed computational test falsifies the tested claim or implementation. A successful finite test does not prove a universal statement.
+
+### 8. Update the research map
+
+After the task, record:
+- actual result versus prediction;
+- what was proved, checked, conjectured, or left open;
+- why the approach succeeded, failed, or stalled;
+- reusable outputs and scripts;
+- which other approaches share the same obstruction;
+- whether the bottleneck map or priority order changed.
+
+Write a retrospective when there is a learning signal: a wrong prediction, unexpected result, newly recognized failure mode, search inefficiency, or useful process change. Avoid repetitive diary entries.
+
+## Literature-search protocol
+
+Search at multiple levels:
+1. problem name and standard terminology;
+2. exact equations, invariants, curves, surfaces, groups, and constructions;
+3. the theorem needed to complete the argument;
+4. equivalent formulations in adjacent fields;
+5. references and citations of the closest primary sources;
+6. preprints, databases, archives, code, and formalization repositories where relevant.
+
+Search both before and after developing a substantial result. Beforehand prevents duplication; afterward compares the actual theorem, not just its vocabulary, with prior art.
+
+Classify findings conservatively:
+- known result;
+- known method, new application;
+- equivalent reformulation;
+- related but non-equivalent result;
+- not found in the targeted search;
+- potentially new, pending expert and primary-source verification.
+
+Absence from this repository or a keyword search is not evidence of novelty. Record source, version/date, exact theorem or section, and what was independently checked. Distinguish an author's claim from a verified proof.
+
+## Computation and tool efficiency
+
+- First inspect existing scripts, tests, cached results, and dependencies. Reuse them where valid; do not rerun expensive work without a reason.
+- Prefer small discriminating tests before broad searches. Estimate expected hits and runtime before launching searches; a null result with expected hits much less than one is uninformative.
+- Make computations reproducible: record command, parameters, software/dependency versions where material, runtime, output location, and whether the calculation is exhaustive.
+- Use independent implementations or theoretical checks for high-stakes computations. Avoid testing code against itself.
+- Cache intermediate results when they are expensive and stable; make scripts accept parameters and document what they certify.
+- Automate repetitive verification only after the mathematical specification is clear. Automation can scale a correct test or a mistaken assumption.
+- Stop computations when their output cannot change the next decision.
+
+## Stop, redirect, or continue
+
+Stop or redirect a branch when:
+- its key symmetry, identity, or lifting condition fails;
+- its output is equivalent to the original obstruction with no imported theorem;
+- the required estimate is per-instance while the problem needs uniformity;
+- the argument only treats a special/closed locus, not the generic case;
+- a random or generic point already satisfies the proposed size inequality;
+- its computation has negligible expected information;
+- the needed hypotheses are unavailable and no credible route to them is identified.
+
+Do not stop merely because an idea is difficult. If the direction has high potential and the obstacle is sharply identified, isolate the smallest lemma or experiment that tests the obstacle.
+
+Sunk cost is not a reason to continue. But a killed approach may contain reusable lemmas, examples, code, or a better diagnosis; preserve those.
+
+Periodically spot-check a previously rejected direction. The failure filter is a calibrated prior, not an infallible blacklist. If a supposedly dead idea survives a new test, update the filter.
+
+## Process improvement without infinite meta-work
+
+Treat research-process improvement as an ordinary research direction with a cost and a test.
+
+Change the process when there is a concrete repeated inefficiency or a meaningful missed opportunity. Examples:
+- late algebraic errors -> add earlier symbolic checks;
+- repeated rediscovery -> improve literature search and source records;
+- poor task selection -> require a decision-value statement;
+- duplicated approaches -> cluster by underlying obstruction;
+- forgotten failure reasons -> improve the ledger and handoff;
+- expensive uninformative searches -> estimate expected hits and decision impact first.
+
+Make the smallest change likely to help. Evaluate it on subsequent work. Do not endlessly optimize the protocol instead of doing mathematics.
+
+## Handoff contract for every future research session
+
+A future researcher should be able to answer, from the repository:
+1. What is the exact goal and current best global reduction?
+2. What is the present load-bearing obstruction?
+3. Which claims are proved, computationally checked, conditional, or conjectural?
+4. Which approaches have been tried, and why did they fail?
+5. What prior art is relevant?
+6. What is the highest-value next task, what would it decide, and what is its stop condition?
+7. What tools, scripts, and data can be reused?
+
+If these questions cannot be answered quickly, improve the handoff before launching another large exploratory branch.
+
+## Session closeout template
+
+Keep this short; omit fields that genuinely do not apply.
+
+- **State read / changed:**
+- **Question attacked:**
+- **Why this task was prioritized:**
+- **Cheapest decisive test and outcome:**
+- **Result class:** proved / computationally checked / conditional / conjectural / reformulation / dead end.
+- **What changed in the bottleneck map:**
+- **Prior-art status:**
+- **Reusable artifacts:**
+- **Next best task and why:**
+- **Process lesson (if any):**
+
+The standard is not that every session produces a theorem. It is that every session either advances the mathematics or improves the next research decision in a specific, recorded way.
