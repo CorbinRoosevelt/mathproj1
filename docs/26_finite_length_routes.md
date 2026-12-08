@@ -479,7 +479,13 @@ F(P+T_2)=
 =\frac1{F(P)}.
 \]
 
-Consequently both
+The divisor is
+\[
+\operatorname{div}(F)=
+(T_1+3T)+(3T)+(T_2)+(T_3)
+-(T)-(T_1+T)-(T_1)-(O),
+\]
+so the eight branch points are distinct and simple in the nondegenerate family. Consequently both
 \[
 \sigma(P,z)=(P+T_1,z),\qquad
 \upsilon(P,z)=(P+T_2,1/z)
@@ -661,7 +667,7 @@ An invariant coordinate for the induced base involution \(P\mapsto-P+T_1\) on \(
 \[
 q=\frac{y}{x+A}.
 \]
-It has simple poles at \(O,T_1\), hence degree two. The eight branch points of \(C_T\to E_A\) are
+It has simple poles at \(O,T_1\), hence degree two. The divisor above shows that the eight branch points of \(C_T\to E_A\) are
 \[
 O,\ T_1,\ T_2,\ T_3,\ T,\ 3T,\ T+T_1,\ 3T+T_1.
 \]
@@ -671,9 +677,20 @@ q^2+4i\kappa q-4=0.
 \]
 For the latter assertion, substitute \(T=(2+4\kappa,8\kappa(1+\kappa))\) into the addition formula for \(P+T\), with \(2P=T_1\) and \(f(P+T)=i\).
 
-The invariant function \(w=z+\gamma z\) satisfies, by direct substitution in the elliptic addition law,
+For an explicit check of the quotient equation, the elliptic addition law gives
 \[
-w^2=-i\,\frac{q(q^2+4i\kappa q-4)}{q^2-4}.
+f(P)=\frac2q,\qquad
+f(P+T)=\frac{2x-q(q-4\kappa)}{q^2-4},
+\]
+where \(x\) satisfies \(x^2-q^2x-Aq^2-4=0\). Since
+\[
+\gamma z=-\frac{iz}{f(P+T)},\qquad
+w=z+\gamma z,
+\]
+substitution yields
+\[
+w^2=\frac{q}{2}\left(f(P+T)-\frac1{f(P+T)}-2i\right)
+=-i\,\frac{q(q^2+4i\kappa q-4)}{q^2-4}.
 \]
 Putting \(W=(q^2-4)w\), we obtain the explicit genus-two model over \(K=\mathbb Q(i)\):
 \[
