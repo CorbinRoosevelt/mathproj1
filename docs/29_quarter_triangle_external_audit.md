@@ -536,3 +536,22 @@ Thus the C1 squareclass conclusion is not an independent restriction once the de
 The class \(k_1\) is one of the four-gcd products underlying the Beauville/Stoll–Testa twist classes. Consequently \(W_1\) having the same squareclass as \(k_1\) in the quarter case is compatible with the pairwise-distinct \(\mu_i\) results; it does not make one of those classes trivial. I found no contradiction with the rank-one Kummer pair system in §3. The comparison between the conjugated product \(\beta_2\overline{\beta_3}\) and the unconjugated product \(\beta_2\beta_3\) remains a possible algebraic avenue, but no independent condition has been extracted.
 
 **Formalization caveat:** this file's introduction commit had a cancelled workflow. Its identities were checked algebraically here, but the external Lean build is not certified by CI.
+
+
+## 6. Cipollini's explicit fifth-quotient use
+
+The line-by-line audit of arXiv:2609.14526v1 §3 found an important prior-art correction: the fifth quotient is explicitly used to eliminate the two fibers \((80,33)\) and \((94,93)\). The positive-three-square map sends a hypothetical point to
+\[
+E_B:\quad Y^2=R(R+U^4)(R+V^4),\quad
+R=U^2V^2+\frac{U^2V^2W^2}{T^2},\quad
+Y=\frac{U^2V^2W^2y_Uy_Vy_W}{T^3}.
+\]
+Higher \(2\)-isogeny descent proves rank zero for both specialized curves. Complete torsion arithmetic then forces \(T^2\) to be an integer with odd \(3\)-adic valuation, a contradiction. Thus the fifth quotient is established prior art as a rank-zero exclusion tool.
+
+The eight rows in the paper's rank-one height/Kummer table (14) are
+\[
+(38,29),(41,18),(64,49),(64,55),(73,64),(74,3),(92,13),(100,59).
+\]
+That table names only \(E_{UV},E_{UW},E_{VW},E_A\); it gives no rank assertion for \(E_B\) on those fibers. The next finite audit should calculate exact ranks/descent bounds for \(E_B\) on those eight rows. Rank zero would directly eliminate a row; rank one could potentially add a height equation. Rank at least one alone does not justify the scalar rank-one height formula.
+
+The fifth Kummer condition is also not automatically independent: its three Kummer coordinates are squares by identities on the genus-five curve itself. Whether this prunes Cipollini's recorded finite states depends on whether those identities are already built into the full-five descent and local-cover coordinates. Do not count it as a new sieve condition without checking the actual state construction.
