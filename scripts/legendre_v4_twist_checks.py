@@ -8,7 +8,8 @@ At kappa=2:
       P = (-6, 6*sqrt(-6)); reductions have orders 4 mod 5 and 3 mod 7.
 
 The selected primes split in the indicated quadratic fields and are primes of
-good reduction. The coprime reduction orders rule out torsion.
+good reduction. The reduction orders, together with the point not being
+2-torsion in the first case, rule out torsion.
 """
 
 
