@@ -125,3 +125,6 @@ The canonical rational point and all ten conic points are now explicit: \(P_0=[1
 
 
 The ten tangent lines at the rational conic points are explicit, and 30 pair-difference cover models \(\gamma_{ef}w^2=\ell_e\ell_f\) have rational normalizing constants from the eight-point orbit. The formal divisor-label quotient has 30 pair classes plus one exceptional class \(\Theta_{\rm formal}\); actual independence in \(J[2]\) remains to be checked. Details in docs/26 §2.26.
+
+
+The rational conic classes are now proved to generate the full isogeny kernel: a branch-divisor parity argument gives three independent classes from the six conics \(Q_{ij}\) with \(i,j<4\), and the four conics \(Q_{i4}\) contribute the independent subgroup \(\pi^*E_A[2]\) of dimension two. Hence \(\ker\varphi=\langle T_{ij}\rangle\cong(\mathbb Z/2)^5\) is rational. The 30 pair-difference covers in docs/26 §2.26 are therefore distinct kernel classes; only the normalization of the exceptional 31st cover remains.
