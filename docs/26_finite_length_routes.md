@@ -402,77 +402,41 @@ The (h_2) case is symmetric, with (Y,Z) interchanged. Therefore, conditionally o
 This says the cross-gcd part of the space diagonal is supported on the two even edges, but is disjoint from the remaining face diagonal. It is a conditional gcd profile, not an upper bound.
 
 
-### 2.11 A V4-étale quotient of the genus-five Kummer cover
+### 2.11 Symmetry preflight and correction: the proposed V4 action does not exist
 
-This is a structural refinement of Peschmann's proposed genus-five route. It is a theorem about the cover, not yet a cuboid nonexistence theorem.
+The previous draft of this note claimed that the genus-five Kummer cover
+\[
+C_T:z^2=F(P),\qquad F(P)=\frac{f(P+T)}{f(P)}
+\]
+has a fixed-point-free (V_4)-action lifting translations by (T_1,T_2\in E_A[2]). This claim is **withdrawn**. The second proposed lift was based on an incorrect translation calculation.
 
-Let
+Peschmann's Theorem 5.4 gives
 \[
-E_A:y^2=(x+A)(x-2)(x+2),\qquad
-f(P)=\frac{2y(P)}{(x(P)-2)(x(P)+2)}.
+\frac{f(P+T_1)}{f(P)}=-1,\qquad
+\frac{f(P+T_2)}{f(P)}=-\frac1{f(P)^2}.
 \]
-Use Peschmann's 2-torsion labels
-\(T_1=(-A,0), T_2=(2,0), T_3=(-2,0)\). Put
+Writing (q(P)=f(P+T)/f(P)=F(P)), we obtain
 \[
-\kappa=\frac{4ab(a^2-b^2)}{(a^2+b^2)^2},\qquad
-c=\frac{a^4-6a^2b^2+b^4}{(a^2+b^2)^2};
-\quad c^2+\kappa^2=1.
+F(P+T_1)=F(P),
 \]
-The rational order-four point can be taken as
-\[
-T=(2+4\kappa,\ 8\kappa(1+\kappa)),\qquad 2T=T_2.
-\]
-Indeed, the two root differences at \(x=2\) are
-\(2-(-A)=A+2=4\kappa^2\) and \(2-(-2)=4\), so the standard halving criterion gives a rational half. In particular \\(T_1\\) is not the double of a rational point in the nondegenerate real range, since
-\(A^2-4=-16c^2\kappa^2<0\). The sentence in the proof of Peschmann Theorem 5.4(c) that writes \(T_1=2T_4\) is inconsistent with its own labels and displayed curve; replacing \\(T_1\\) there by \\(T_2\\) repairs the label. The divisor computation still has eight odd coefficients, so its nontriviality conclusion survives.
+so translation by (T_1) does lift: ((P,z)\mapsto(P+T_1,z)).
 
-Set
+But for (T_2),
 \[
-F(P)=\frac{f(P+T)}{f(P)},\qquad C_T:z^2=F(P).
+F(P+T_2)
+=\frac{f(P+T+T_2)}{f(P+T_2)}
+=\frac{f(P)^2}{f(P+T)^2}
+=F(P)^{-2}.
 \]
-Peschmann computes
+Consequently
 \[
-\frac{f(P+T_1)}{f(P)}=-1,\quad
-\frac{f(P+T_2)}{f(P)}=-\frac1{f(P)^2},\quad
-\frac{f(P+T_3)}{f(P)}=\frac1{f(P)^2}.
+\frac{F(P+T_2)}{F(P)}=F(P)^{-3},
 \]
-Put \\(g(P)=f(P)/f(P+T)\\). Then direct substitution gives
-\[
-\frac{F(P+T_1)}{F(P)}=1,\qquad
-\frac{F(P+T_2)}{F(P)}=g(P)^2,
-\]
-and
-\[
-g(P+T_1)=g(P),\qquad g(P+T_2)=g(P)^{-1}.
-\]
-Consequently the maps
-\[
-\sigma_1(P,z)=(P+T_1,z),\qquad
-\sigma_2(P,z)=(P+T_2,g(P)z)
-\]
-are commuting involutions of (C_T), defined over (mathbb Q). They generate (V\cong(\mathbb Z/2)^2\). Every nonidentity element is fixed-point-free, because it projects to translation by a nonzero 2-torsion point on \\(E_A\\).
+not a square in (mathbb Q(E_A)^*) in general. In fact, Peschmann's divisor computation for (f(P+T)/f(P)) has eight odd coefficients, so (F) is not a square in the function field; hence (F^{-3}) is not a square either. There is no lift of the base translation (T_2) to (C_T) over (mathbb Q(E_A)). Thus the previously proposed map ((P,z)\mapsto(P+T_2,g(P)z)), the (V_4)-action, the genus-two quotient, and the five-elliptic Jacobian decomposition were all invalid.
 
-Riemann--Hurwitz therefore gives
-\[
-g(D)=2,\qquad D:=C_T/V.
-\]
-The induced map (D\to E_A/E_A[2]) has degree two. The branch set of (C_T\to E_A) is the eight-point subgroup
-\(H=\langle T,T_1\rangle\cong\mathbb Z/4\times\mathbb Z/2\); quotienting by (E_A[2]=\langle 2T,T_1\rangle\) sends it to the two cosets (H/E_A[2]). Thus (D\to E_A/E_A[2]) is branched at exactly two points.
+The valid (T_1)-lift is a free involution (it projects to a nonzero translation on (E_A)). Its quotient has genus three by Riemann--Hurwitz. This yields only the familiar type of genus-three quotient / dimension-two Prym decomposition, not a reduction of the Prym rank problem.
 
-Now apply the character decomposition for the étale (V_4)-cover (C_T\to D). The invariant factor is (J(D)). For each of the three nontrivial characters, the corresponding factor has dimension
-\[
-g(C_T/\ker\chi)-g(D)=3-2=1,
-\]
-since each quotient (C_T/\ker\chi\) is a free degree-two quotient of a genus-five curve and hence has genus three. Each factor is an elliptic curve over \\(\\mathbb Q\\). Also, because (D\to E_A/E_A[2]) is a double cover of elliptic curves, its Jacobian is isogenous over \\(\\mathbb Q\\) to the product of the base elliptic curve and its one-dimensional Prym. Therefore
-\[
-\boxed{J(C_T)\sim_{\mathbb Q} E_0\times E_1\times E_2\times E_3\times E_4,}
-\]
-a product of five elliptic curves over (mathbb Q). Here (E_0=E_A/E_A[2]\) (isogenous to (E_A)); (E_1,\ldots,E_4) are the three nontrivial (V_4)-character factors and the Prym elliptic factor of (D\to E_0).
+**Symmetry-preflight verdict:** the proposed transformation preserved the genus-five Jacobian rank (up to isogeny) but was supposed to distribute it among five elliptic factors. The exact lift test fails before any quotient or Prym calculation. Even if a valid isogeny decomposition were found, it would not simplify the Chabauty obstacle unless it supplied a uniform rank bound or a finite uniform treatment of the rational points. This is now an explicit rejection criterion for future routes: check the cocycle condition for every proposed lift, then check whether the hard invariant is reduced, before computing quotient models.
 
-**What this does and does not buy:** it decomposes Peschmann's previously undecomposed four-dimensional Prym into four elliptic factors, using only the torsion translation identities. It makes the genus-five Jacobian rank a sum of five elliptic ranks (up to (mathbb Q)-isogeny), so rank \\( <5\\) becomes the concrete inequality \\(r(E_0)+r(E_1)+r(E_2)+r(E_3)+r(E_4)<5\\) on each fibre. It does *not* prove a uniform rank bound as \\(s\\) varies, nor does it by itself eliminate rational points uniformly over infinitely many fibres. The next finite-length target is to derive explicit Weierstrass models for (E_1,\ldots,E_4), identify their isogeny/twist relations, and test whether their rank sum admits a uniform bound or a finite covering-collection treatment.
-
-**Prior-art classification:** the V4 character/Prym decomposition is standard Kani--Rosen/étale-cover machinery; Stoll's work on diagonal genus-five curves similarly exploits Jacobian splitting into elliptic factors. Targeted archive searches did not locate this particular V4 action or the resulting five-elliptic decomposition for Peschmann's (C_T). Treat as a potentially new application of standard machinery, not as a novelty claim until the explicit quotient models and prior art are checked.
-
-Sources:
-- Peschmann, arXiv:2604.09328v1, §§5 and 8: https://arxiv.org/html/2604.09328v1
-- Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational Diophantine quintuples*: https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
+Prior art: Peschmann, arXiv:2604.09328v1, Theorem 5.4 and §8:
+https://arxiv.org/html/2604.09328v1
