@@ -1785,12 +1785,12 @@ Both have cubic-polynomial discriminant \(512\) (equivalently, Weierstrass discr
 =\operatorname{rk}E_-(\mathbb Q(q))=1.
 \]
 
-**Consequence for Stoll's rank condition.** The split algebra has four components, two isomorphic to \(E_+\) and two to \(E_-\). Hence the Mordell–Weil rank of the Weil-restriction group over the generic field is exactly
+**Consequence for Stoll's rank condition.** The split algebra has four components, two isomorphic to \(E_+\) and two to \(E_-\). Over the intermediate field \(\mathbb Q(q)\), the four quartic-Jacobian factors have total rank exactly
 \[
 2\operatorname{rk}E_+(\mathbb Q(q))
 +2\operatorname{rk}E_-(\mathbb Q(q))=4.
 \]
-After base change from \(\mathbb Q(q)\) to the cuboid function field \(\mathbb Q(r)\), the four non-torsion sections remain non-torsion, so the rank is at least four there as well. For rational specializations, Silverman's specialization theorem implies that these sections remain non-torsion for all but finitely many parameter values. Thus this particular \(T\) cannot satisfy Stoll's strict rank-\(<4\) elliptic-Chabauty condition generically. It may still be useful at exceptional specializations, but it is not the generic cover to pursue.
+After base change to the actual cuboid function field \(\mathbb Q(r)\), the four non-torsion sections remain non-torsion, so the Stoll Weil-restriction group has rank at least four there; its exact rank may increase under this base change. For rational specializations, Silverman's specialization theorem implies that these sections remain non-torsion for all but finitely many parameter values. Thus this particular \(T\) cannot satisfy Stoll's strict rank-\(<4\) elliptic-Chabauty condition generically. It may still be useful at exceptional specializations, but it is not the generic cover to pursue.
 
 This is a useful negative result: it prevents us from mistaking a split quartic algebra or a low rank on each individual factor for a successful rank bound on the full four-dimensional Weil restriction. The next search should classify other \(T\)-classes by the rank of the *sum* of their four component ranks, before investing in their local Selmer calculations.
 
