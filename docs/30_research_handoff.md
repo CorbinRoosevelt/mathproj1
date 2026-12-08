@@ -74,7 +74,7 @@ $$
 It is 2-isogenous to the pair-curve model
 
 $$
-E_*:\\quad y^2=xigl(x+(2UV)^2igr)(x+W^4).
+E_*:\\quad y^2=x\bigl(x+(2UV)^2\bigr)(x+W^4).
 $$
 
 Writing (A=2UV), (B=W^2), this is (y^2=x(x+A^2)(x+B^2)). Isogenous elliptic curves over (mathbb Q) have the same Mordell–Weil rank. Thus a pair-curve rank computation may inform (E_B), but the isogenous model is not an additional independent rank contribution.
