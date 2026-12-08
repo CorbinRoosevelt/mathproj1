@@ -1796,13 +1796,13 @@ This is a useful negative result: it prevents us from mistaking a split quartic 
 
 
 
-### 2.31 Case 1 for \(T=[D_{01}-D_{23}]\): a quadratic field and an exact generic rank-one result
+### 2.31 Case 1 for \(T=[D_{01}-D_{23}]\): two quadratic components and an exact generic rank-one result
 
 We now take the disjoint-pair class
 \[
 T=[D_{01}-D_{23}],
 \]
-which is Stoll's Case 1 with \((i,j,k,l,m)=(0,1,2,3,4)\). This is the first Case-1 representation to test because its quartic étale algebra collapses to a quadratic field, and the generic rank can be computed exactly.
+which is Stoll's Case 1 with \((i,j,k,l,m)=(0,1,2,3,4)\). This is the first Case-1 representation to test because its quartic étale algebra splits as two copies of one quadratic field, and the rank of each component can be computed exactly.
 
 **The conics and the covering field.** Substituting
 \[
@@ -1856,7 +1856,7 @@ The genus-one curve is therefore
 \end{aligned}}
 \tag{2.31.1}
 \]
-It has the \(K\)-rational point induced by \(P_0\).
+It has the \(\mathbb Q(i)(r)\)-rational point induced by \(P_0\).
 
 **An explicit quartic and Weierstrass model.** Put \(U=X_3/X_1\), \(V=X_4/X_1\), and parameterize the conic by the line \(V=t(U-1/\kappa)\) through \((U,V)=(1/\kappa,0)\). The second intersection is
 \[
