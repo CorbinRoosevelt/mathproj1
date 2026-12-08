@@ -20,25 +20,21 @@ Ledger row 10.
 ## The analysis that unifies them (orbifold Lawrence–Venkatesh)
 - A period-map or Galois-finiteness argument (Lawrence–Venkatesh, or Faltings' finiteness of Galois
   representations) needs the fiber representations ρ_P to be **unramified outside a fixed S**.
-- Since π₁(X) = 1, a non-isotrivial family lives on U = X − ∂, with local monodromy around ∂.
+- Since π₁(X) = 1, every local system on X has trivial topological monodromy. **This alone does not imply that every period or classifying map is constant.** To rule out a non-isotrivial family over all of X, one needs an additional rigidity theorem appropriate to that family (for example, a bounded-period-domain or curvature argument). For the natural Legendre and Kummer families considered here, the relevant non-isotrivial families are defined on an open U = X − ∂, and their local monodromy around ∂ must be tracked.
   - Infinite local monodromy: ρ_P ramifies at every p where P meets ∂.
   - Finite local monodromy of order m: ρ_P is unramified at p iff the intersection multiplicity
     v_p(P · ∂) ≡ 0 (mod m).
 - For the natural families (the Legendre curves E_s and the Kummer covers √s, √(s² ± 1)), m = 2, and
   the multiplicities are v_p(s) and v_p(s² ± 1).
 - **The primes where they are odd are exactly the support of the twist class c** (docs/08).
-- So every period-map or Galois-finiteness method is unramified outside S₀ ∪ supp(c), and it works iff
-  supp(c) is bounded. With supp(c) bounded there are finitely many twists D_c, each with finitely many
-  points (Faltings, docs/04), and the problem becomes finite.
+- Thus the direct fixed-S implementation for these natural families has bad primes contained in S₀ ∪ supp(c). A uniform application of the standard fixed-S finiteness theorems therefore requires a bound on supp(c). This diagnoses these implementations; it is not a theorem that every possible period-map or Galois method must require SC. With supp(c) bounded there are finitely many twists D_c, each of genus 5 and hence with finitely many rational points by Faltings; the problem becomes a finite union of finite sets.
 
 **Central statement.** *Correction (Dec 7): SC is **equivalent** to the finiteness of perfect cuboids: SC ⇒ finite (above), and finite ⇒ SC trivially. It is a reformulation, not a reduction. The real content of this section is the mechanism: order-2 boundary monodromy makes the period and Galois methods see the twist class.*
 > **(SC) Shafarevich-type bound for cuboids.** There is a finite set S₀ such that every cuboid's twist
 > class c is supported in S₀.
 
-- SC ⇒ the cuboid problem is decidable. With effective Chabauty on each D_c, it reduces to a finite
-  computation.
-- Every unconditional method surveyed is a route to finiteness *given* SC. None proves SC, because SC
-  is exactly the information that π₁(X) = 1 and q = 0 withhold.
+- SC implies finiteness. To turn that into an effective decision procedure, one additionally needs an explicit bound/set S₀ and effective algorithms for the rational points on the finitely many twists D_c. SC as a bare existence statement does not itself provide those algorithms.
+- The unconditional methods surveyed here give routes to finiteness *given* SC, but this survey does not prove that no other method can establish SC. The facts π₁(X) = 1 and q = 0 explain why several familiar tools lack their usual inputs; they are not an impossibility theorem for all future methods.
 - B1 ("the twist class is unbounded") is therefore not one barrier among eight. **It is the only
   barrier.** The others (F1, F4, F5) explain why particular tools cannot supply SC.
 
