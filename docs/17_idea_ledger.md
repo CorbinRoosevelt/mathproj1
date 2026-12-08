@@ -255,3 +255,11 @@
 
 | 42 | Dec 8 | Compute the generic rank of the P0-normalized Case-1 Stoll cover (T=D_{01}-D_{23}) | test whether a disjoint-pair covering class meets elliptic Chabauty’s strict rank threshold | the degree-four étale algebra is (mathbb Q(i)(r)^2); for the P0-normalized twist, each component has rank 1, so the full Weil-restriction rank is 2<4; other Selmer-coset twists remain unranked, proved by a quadratic-tower decomposition and Galois eigenspaces | P / Shioda–Tate upper bounds, two independent geometric sections, Galois eigenspaces, and modular non-torsion certificates | determine whether rational cuboid specializations can have rank jumps; seek a uniform specialization or Selmer bound and compute local images for the relevant covering cosets | very high |
 
+
+
+**R15 (Dec 8), Stoll prior-art and uniformity correction.**
+- Primary-source audit of Stoll (2019), §§2 Steps 1–4, confirms that the proposed \(H_0,H_1,H'_0/H_1\) local-Selmer computation, the Case-1/Case-2 genus-one covers, Weil-restriction Pryms, and rank-\(<4\) elliptic-Chabauty criterion are all established method. Do not present these as new ideas.
+- Dujella–Gusić–Lasić (2014) already construct rank-two twists of Legendre curves over quadratic function-field extensions. Our nonconstant parameter \(\lambda=\mu^2\) and twist \(2(\mu^2+1)\) were not located in the targeted search; retain only as a parameter-specific calculation, with no novelty claim.
+- **Correction to R42's proposed next step:** computing local images for a selected rational specialization is only a per-fiber calculation. The specialized five elliptic curves, their 2-Selmer groups, local images, and \(H'_0/H_1\) vary with \(r_0\). The generic function-field rank in R42 does not upper-bound specialized ranks and does not rank other Selmer twists.
+- Before spending on more individual fibers, require a uniform statement controlling the specialized Selmer data over all cuboid parameters, or identify a fixed finite reduction of those parameters. No such result is presently known in the project. Until a credible route to that uniformity is identified, classify the Stoll branch as a potentially useful per-fiber method, not a global finite-length route.
+- Details and primary-source citations are in docs/26 §2.32.
