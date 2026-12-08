@@ -203,3 +203,7 @@
 
 | 29 | Dec 8 | Match the genus-five cover to the known \((32,27)\) family | test whether the order-32 signature identifies a known canonical family | group presentation matches SmallGroup \((32,27)\); Swinarski's canonical three-quadric family has signature \((2,2,2,4)\); quotient elliptic Legendre parameters suggest \(c_8=\pm4(1-\kappa)/(1+\kappa)\) up to S3 transforms | K / strong invariant match, but marked Galois-cover isomorphism not yet proved | derive Nielsen/branch-cycle identification or explicit canonical coordinate change; if confirmed, use the canonical model to compute the isogeny kernel | high |
 
+
+
+| 30 | Dec 8 | Rational diagonal genus-five structure and Stoll method | find a rational \((C_2)^4\) subgroup with genus-zero quotient | \(B(P,z)=(-P-T,1/z)\), \(C(P,z)=(-P-T-T_1,1/z)\), together with \(\delta,\upsilon\), generate a rational \(A_{\rm diag}\cong(C_2)^4\); quotient is \(\mathbb P^1\) with five rational branch points of inertia two | P / group action, branch inertia, and character dimensions derived; explicit canonical coefficient matrix not yet computed | compute branch points and diagonal model; identify five elliptic quotients and use Stoll's rational 2-torsion covering collection | very high |
+
