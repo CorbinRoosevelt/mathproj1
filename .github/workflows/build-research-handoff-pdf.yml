@@ -32,6 +32,7 @@ jobs:
 
       - name: Build PDF
         run: |
+          set -euo pipefail
           pandoc docs/30_research_handoff.md \
             --from markdown+tex_math_dollars+pipe_tables \
             --standalone \
