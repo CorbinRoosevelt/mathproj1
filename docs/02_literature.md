@@ -411,3 +411,5 @@ The five-elliptic decomposition is a known phenomenon, not a new general theorem
 
 The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-elliptic character decomposition of \(J(C_T)\). The immediate comparison with Stoll is therefore the exact kernel of the isogeny to the five elliptic factors and the associated covering collection. The fact that the factors are elliptic is not sufficient by itself to import Stoll's method.
 
+
+- David Swinarski, “Finding equations of a 1-parameter family of genus 5 Riemann surfaces with 32 automorphisms,” https://faculty.fordham.edu/dswinarski/RiemannSurfaceAutomorphisms/Genus-5/Genus-5-32-27.htm. This gives the SmallGroups-library group \((32,27)\), signature \((2,2,2,4)\), and the canonical three-quadric family above. The group and signature derived for \(C_T\) match exactly. The quotient elliptic invariant suggests \(c_8=\pm4(1-\kappa)/(1+\kappa)\) up to Legendre transformations, but the isomorphism of marked Galois covers has not yet been established.
