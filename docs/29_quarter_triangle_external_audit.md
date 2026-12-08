@@ -341,7 +341,11 @@ This has the primitive parity pattern \(a,g\) odd and \(b,c\) even, and \(\gcd(a
 \[
 g^2=1830609\ne374884985=a^2+b^2+c^2.
 \]
-Thus even (P''), (V2), \(D=1\), and rational edge-product reconstruction do not enforce (SD).
+For the same data, \(t_1=121/135\), \(t_2=7/8\), \(t_3=1/1681\), and
+\[
+t_1t_2+t_1t_3+t_2t_3=\frac{11881}{15129}\ne1.
+\]
+Equivalently, the compatibility equation would require \(t_3=Z=233/1913\), not \(1/1681\). Thus even (P''), (V2), \(D=1\), and rational edge-product reconstruction do not enforce either (SD) or (IC).
 
 ### 3.6 The additional rank-one configuration compatibility
 
