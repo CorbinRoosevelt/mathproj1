@@ -132,3 +132,13 @@
     deliverable;
   - (ii) the Q7.5 enumeration as a side result;
   - (iii) continued idea search aimed specifically at an upper bound on supp(c).
+
+
+| 19 | Dec 8 | Three body-triangle primitive hypotenuses: gcd/lcm and Gaussian source coupling | Literature-first audit was late | expected elementary consequence | gcd/lcm formulas proved; (p\mid g\Rightarrow p\equiv1\pmod4) is known (Roberts 2010); Gaussian source/gcd-profile territory overlaps AMRAL GSC-00–10 and PITC R23–R25 | L / reformulation; novelty unresolved for internal gcd formulas | yes: apparent new direction was already a crowded research area | low |
+
+**R10 (Dec 8), archive audit prompted by the user.**
+- The previous three-triangle branch was not checked against a sufficiently broad archive before development.
+- A direct search found the 2023 Gaussian Pythagorean-triple group paper and AMRAL's extensive common-hypotenuse/Gaussian-source packages (GSC-00–10; PITC R23–R26). R23 explicitly advertises Gaussian source completeness and exact gcd profiles; R24 common-hypotenuse transfer; R25 Gaussian–Euclid certificates and gcd-stratified coverage.
+- This is not evidence that every AMRAL claim is correct: the site says it has not reviewed packages individually, and the Lean kernel is unverified in R23. It is evidence that our line is not safe to call novel.
+- Yuan Si's 2026 square-distance work is another close neighbouring line: opposite-corner squareclasses, Gaussian models and congruent-number curves.
+- **Rule change:** no extension of docs/21–24 without first comparing their exact statements against these archives. Search equivalent constructions and theorem statements, not only the names used in our notes.
