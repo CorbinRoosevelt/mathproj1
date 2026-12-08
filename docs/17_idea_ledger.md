@@ -243,3 +243,7 @@
 
 | 39 | Dec 8 | Normalize the exceptional 31st étale cover | complete the covering collection for the rational 2-isogeny kernel | local expansion to order \(u^{28}\) gives leading coefficient \(2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3\) for the product of ten tangent lines; its inverse is \(\gamma_\Theta\), giving a rational point above \(P_0\) | P / exact local expansion and normalization | derive the associated quartic-field genus-one curves and compute Selmer/rank bounds | very high |
 
+
+
+| 40 | Dec 8 | Collapse all Stoll quartic fields to one common extension | avoid treating 90 coordinate choices as 90 unrelated number fields | every conic coefficient has squareclass in \(\{1,-1,\kappa,-\kappa\}\); all Stoll parameters \(b,b'\) are coefficient ratios, so every quartic algebra lies in \(L=\mathbb Q(i,\sqrt\kappa)\) | P / exact coefficient-squareclass table and Pythagorean identities | derive the 30/90 genus-one models over subfields of \(L\), then seek a uniform Selmer/rank bound | very high |
+
