@@ -59,7 +59,7 @@ This is a potentially useful **auxiliary-curve** route, not a direct method on \
 \]
 A later function-field calculation (docs/26 §§2.35–2.36) proves rk J(C_T)(Q(r)) = 0. This does not bound the ranks of the rational fibers: no uniform bound for the specialized sum has been proved. Per-fiber Chabauty alone is not a global solution; the remaining issue is a uniform specialization or rational-point argument across all admissible parameters. Also, Peschmann §5.4(c)'s statement \(2T_4=T_1\) conflicts with the actual rational 4-torsion: halves of \(T_1=(-A,0)\) have negative discriminant, while rational order-four points halve \(T_2=(2,0)\). Treat identification with the paper's notation accordingly.
 
-## Excluded approaches (docs/14, docs/16; one line each)
+## Excluded approaches (docs/14, docs/16, consolidated in docs/28; one line each)
 - **F1 / B2′:** perfect cuboids exist over fields of every degree ≥ 2 (Euler bricks, Colman, Bremner).
   So no field-uniform, Galois or local property can work.
 - **F2:** patterns in near-miss data are satisfied trivially by d = 1.
