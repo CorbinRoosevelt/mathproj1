@@ -28,7 +28,7 @@ jobs:
       - name: Install Pandoc and XeLaTeX
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended poppler-utils
 
       - name: Build PDF
         run: |
@@ -43,9 +43,11 @@ jobs:
             -V monofont="DejaVu Sans Mono" \
             -V colorlinks=true \
             -o docs/research_handoff.pdf
-          pdfinfo docs/research_handoff.pdf | head -n 12
+          pdfinfo docs/research_handoff.pdf | grep -E '^(Pages|Page size|File size|PDF version):'
           test -s docs/research_handoff.pdf
           file docs/research_handoff.pdf
+          pdftotext docs/research_handoff.pdf - | grep -q 'A second, distinct genus-five curve'
+          pdftotext docs/research_handoff.pdf - | grep -q 'Status hierarchy, historical corrections'
 
       - name: Commit generated PDF to this branch
         run: |
