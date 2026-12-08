@@ -122,3 +122,6 @@ The four twists are now explicitly identified: the five character elliptics are 
 
 
 The canonical rational point and all ten conic points are now explicit: \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\), with \(\rho_+^2=1+\kappa\); each \(Q_{ij}\) receives its projected rational point. This supplies the rational tangent points needed to write the étale double-cover equations in Stoll's construction. See docs/26 §2.25.
+
+
+The ten tangent lines at the rational conic points are explicit, and 30 pair-difference cover models \(\gamma_{ef}w^2=\ell_e\ell_f\) have rational normalizing constants from the eight-point orbit. The formal divisor-label quotient has 30 pair classes plus one exceptional class \(\Theta_{\rm formal}\); actual independence in \(J[2]\) remains to be checked. Details in docs/26 §2.26.
