@@ -285,6 +285,92 @@ For completeness, the quarter triangle's even leg is (4k_i rs	au^2). Thus its ex
 
 These are exact identities under the indicated quarter orientation, but by themselves they do not give a contradiction or a uniform exclusion.
 
+### 3.5 Cross-triangle reconstruction and the remaining space-diagonal equation
+
+The parameter squareclasses above are not the whole compatibility problem. Write the three primitive derived Pythagorean triples as
+[
+T_1=(u_1,v_1,h_1),quad T_2=(u_2,v_2,h_2),quad T_3=(u_3,v_3,h_3),
+]
+where the coordinates correspond, in order, to
+[
+(ag,bc,de),quad(bg,ac,df),quad(cg,ab,ef),
+]
+and let their scales be (k_1,k_2,k_3). In a genuine cuboid,
+[
+egin{aligned}
+a^2&=rac{k_1k_2}{k_3}rac{u_1v_2}{u_3},&
+b^2&=rac{k_1k_2}{k_3}rac{u_2v_1}{u_3},\
+c^2&=rac{k_2k_3}{k_1}rac{u_3v_2}{u_1},&
+g^2&=rac{k_1k_2}{k_3}rac{u_1u_2}{v_3}.
+end{aligned}
+]
+Since (k_1k_2k_3) is a square, each scale ratio displayed is a square. The three edge-reconstruction squareclasses therefore reduce to
+[
+[u_1u_3v_2],quad [u_2u_3v_1],quad [u_1u_2v_3].
+]
+The equal-area identities (u_iv_isim 2N) show that these three classes are equal. Thus the three derived triangles reconstruct rational edge products precisely when their common class is trivial. In the (T_3)-quarter orientation, (u_3=(r^2-s^2)^2) is already a square, so the common class is simply
+[
+oxed{D=[(m_1^2-n_1^2)(m_2^2-n_2^2)].}
+	ag{D}
+]
+The parameter conditions (P'') do not force (D=1).
+
+There is also an exact space-diagonal condition. Put
+[
+ho_1=rac{ag}{bc}=rac{m_1^2-n_1^2}{2m_1n_1},quad
+ho_2=rac{bg}{ac}=rac{2m_2n_2}{m_2^2-n_2^2},quad
+ho_3=rac{cg}{ab}=rac{(r^2-s^2)^2}{4rs(r^2+s^2)}.
+]
+Then
+[
+oxed{ho_1+ho_2+ho_3=ho_1ho_2ho_3}
+	ag{SD}
+]
+is exactly (g^2=a^2+b^2+c^2), after multiplying by (abc/g). It is not implied by the Kummer pair squareclasses or the quarter condition. It is a useful normalized equation for studying their intersection, not a new independent theorem.
+
+For the (T_3)-quarter orientation with (v_2(c)<v_2(b)), let
+[
+A=v_2(m_1n_1),quad B=v_2(m_2n_2),quad C=v_2(rs).
+]
+The actual edge scales have (v_2(k_1)=0) and (v_2(k_2)=v_2(k_3)=v_2(c)). The identities (bg=k_2(2m_2n_2)), (ab=k_3(4rs(r^2+s^2))), and (bc=k_1(2m_1n_1)), together with (a,g) odd and (b,c) even, give
+[
+oxed{B=C+1,qquad A-C=2v_2(c)+1ge3.}
+	ag{V2}
+]
+This is an exact necessary local condition, not merely a parity statement. It explains why many abstract parameter matches fail to come from a primitive cuboid.
+
+**Control example: the squareclass system alone has nontrivial solutions.** Take
+[
+(m_1,n_1)=(8,7),quad(m_2,n_2)=(128,7),quad(r,s,	au)=(21,20,29).
+]
+Then
+[
+A_1=120sim30,quad B_1=7,qquad
+A_2=17280sim30,quad B_2=847sim7,
+]
+and (A_iB_isim2rssim210). Also
+[
+m_1m_2(m_1+n_1)(m_2+n_2)=1440^2,
+]
+and the edge class (D) is trivial. The primitive triangles are
+[
+(15,112,113),quad(1792,16335,16433),quad
+(1681,1412880,1412881).
+]
+They can be scaled by (k_1=156948,k_2=1189,k_3=132), for which (k_1k_2k_3=156948^2), and their leg products agree exactly. The corresponding edge products reconstruct
+[
+(a,b,c,g)=(14355,12992,1353,164).
+]
+But this is **not** a cuboid: (g) is even, (c) is odd, and (g^2
+e a^2+b^2+c^2). In ratio form,
+[
+(ho_1,ho_2,ho_3)=
+left(rac{15}{112},rac{1792}{16335},rac{1681}{1412880}ight),
+]
+which fails (SD) by a wide margin. This example is a control showing that the squareclass conditions and the three derived Pythagorean triangles do not enforce the original cuboid compatibility.
+
+A bounded exploratory search of primitive parameter pairs through (mle500), combined with generated quarter pairs from Pythagorean triples with Euclid parameters below (150), found examples satisfying the squareclass conditions and (V2), but their class (D) was nontrivial (the observed example had (D=697=17cdot41)). No example in that finite search satisfied both (D=1) and (V2). This is only a computational pattern: the search is incomplete, no universal bound is proved, and it is not evidence that the intersection is empty. The next precise question is whether (D=1) and (V2) can coexist under the cross-gcd restrictions of the shared cuboid variables, and then whether (SD) can hold.
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
