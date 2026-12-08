@@ -1351,7 +1351,7 @@ is an isogeny and its dual satisfies
 \]
 In particular \(\ker\varphi\subset J(C_T)[2]\) and has order \(2^5\). The coordinate-sign quotient elliptics are isogenous to the five character elliptics in §2.23; the repeated \(j\)-pairs do not invalidate the isogeny, because the cross-correspondences vanish by character orthogonality.
 
-The conic classes \(T_{ij}\) from §2.19 lie in \(\ker\varphi\) and generate a rational subgroup of dimension at most five. To identify this subgroup with the full kernel, it remains to verify that the nine displayed classes have exactly the four standard relations (equivalently, that their span has dimension five). This is now a finite explicit 2-torsion calculation in the displayed diagonal model, rather than a generic non-isogeny assumption.
+The conic classes \(T_{ij}\) from §2.19 lie in \(\ker\varphi\) and generate the full rational kernel of dimension five, as proved by the branch-divisor argument in §2.27. The argument does not rely on pairwise geometric non-isogeny of the elliptic factors.
 
 
 
@@ -1481,7 +1481,7 @@ w^2=\gamma_\Theta\,
 \]
 with \(L\) any rational linear form not identically zero on \(C_T\); the divisor of the right-hand rational function is twice \(\sum D_{ij}-5H\).
 
-**Status after §2.27:** the conic classes have now been proved to span the full five-dimensional kernel, so the 30 formal pair-difference classes are 30 distinct nonzero elements of \(\ker\varphi\), and \(\Theta_{\rm formal}\) is its remaining nonzero element. The only unfinished point in this cover list is the normalizing constant \(\gamma_\Theta\) for the exceptional cover; all ten tangent forms vanish at \(P_0\), so it must be fixed by a local leading-coefficient calculation.
+**Status after §2.28:** the conic classes span the full five-dimensional kernel, the 30 pair-difference classes are distinct nonzero elements, and \(\Theta_{\rm formal}\) is its remaining nonzero element. Its normalizing constant is fixed by the local expansion in §2.28. Thus all 31 nonzero kernel classes have normalized étale-cover models.
 
 
 
@@ -1632,13 +1632,13 @@ Combining §§2.26–2.28, all 31 nonzero elements of the rational kernel \(\ker
 
 
 
-### 2.29 All 90 Stoll quartic fields lie in one biquadratic extension
+### 2.29 All 90 Stoll quartic étale algebras are split by one biquadratic extension
 
 The two Stoll cases in §2.26 attach an étale algebra \(K=\mathbb Q(\sqrt b,\sqrt{b'})\) to each pair-difference class. The values \(b,b'\) are ratios of coefficients in the three-variable conic equations. In our canonical model, the ten conic coefficient vectors in the variables \(X_i^2\) have the following squareclasses, in the order of the remaining indices:
 \[
 \begin{array}{c|c|c}
 Q_{ij}&\text{coefficients of }(X_k^2)&\text{squareclasses}\\ \hline
-Q_{01}&(-(1+\kappa),\ \kappa^2,\ -1)&(1,1,-1)\\
+Q_{01}&(-(1+\kappa),\ \kappa^2,\ -1)&(-1,1,-1)\\
 Q_{02}&(-1,\ \kappa^2,\ \kappa-1)&(-1,1,-1)\\
 Q_{03}&(-1,\ 1+\kappa,\ \kappa)&(-1,1,\kappa)\\
 Q_{04}&(-1,\ 1-\kappa^2,\ \kappa^3)&(-1,1,\kappa)\\
