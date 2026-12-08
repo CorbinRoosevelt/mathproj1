@@ -506,3 +506,7 @@ When a double cover is branched on a union of torsion cosets, compute the full s
 
 When a finite automorphism group emerges, identify its abstract group (including a presentation, center, commutator subgroup, and element orders) and search classifications by **group plus ramification signature**, not only by the curve equation or problem name. Compare quotient genera and branch-cycle data; matching group order alone is insufficient. This check has identified the present order-32 action with the known group \((32,27)\), preventing a false novelty claim and revealing a canonical-model comparison.
 
+
+
+When a curve has a finite abelian group action, test whether a rational elementary-abelian subgroup has quotient \(\mathbb P^1\). For a \((\mathbb Z/2)^4\)-cover branched at five rational points, the canonical curve is a diagonal genus-five curve; this can unlock a specialized covering-collection/elliptic-Chabauty method even when ordinary Chabauty fails. Do not stop at a five-elliptic isogeny: identify the sign subgroup, its inertia groups, and the rationality of the branch points.
+
