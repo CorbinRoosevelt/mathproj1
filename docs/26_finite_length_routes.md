@@ -412,9 +412,19 @@ E_A:y^2=(x+A)(x-2)(x+2),\qquad
 f(P)=\frac{2y(P)}{(x(P)-2)(x(P)+2)}.
 \]
 Use Peschmann's 2-torsion labels
-\(T_1=(-A,0), T_2=(2,0), T_3=(-2,0)\). The rational order-four point (T) satisfies
-\(2T=T_2\), not (T_1\): indeed (A+2=4\kappa^2\), where
-\(\kappa^2=1-c(s)^2\), and the halving criterion at (x=2) has square differences (A+2=4\kappa^2) and (4). (The sentence in the proof of Peschmann Theorem 5.4(c) that writes (T_1=2T_4) is inconsistent with its own labels and the displayed curve; relabeling (T_1,T_2) in that paragraph repairs the divisor computation. The conclusion that the relevant quotient character is nontrivial still follows because all eight coefficients remain odd.)
+\(T_1=(-A,0), T_2=(2,0), T_3=(-2,0)\). Put
+\[
+\kappa=\frac{4ab(a^2-b^2)}{(a^2+b^2)^2},\qquad
+c=\frac{a^4-6a^2b^2+b^4}{(a^2+b^2)^2};
+\quad c^2+\kappa^2=1.
+\]
+The rational order-four point can be taken as
+\[
+T=(2+4\kappa,\ 8\kappa(1+\kappa)),\qquad 2T=T_2.
+\]
+Indeed, the two root differences at \(x=2\) are
+\(2-(-A)=A+2=4\kappa^2\) and \(2-(-2)=4\), so the standard halving criterion gives a rational half. In particular (T_1) is not the double of a rational point in the nondegenerate real range, since
+\(A^2-4=-16c^2\kappa^2<0\). The sentence in the proof of Peschmann Theorem 5.4(c) that writes \(T_1=2T_4\) is inconsistent with its own labels and displayed curve; replacing (T_1) there by (T_2) repairs the label. The divisor computation still has eight odd coefficients, so its nontriviality conclusion survives.
 
 Set
 \[
