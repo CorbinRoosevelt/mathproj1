@@ -872,7 +872,7 @@ where \(\delta\) is the deck involution, \(\sigma\) translates by \(T_1\), and \
 \[
 C_T/G_8=E_{\rm base}:=E_A/\langle T_1,T_2\rangle
 \]
-is an elliptic curve.
+is an elliptic curve. Since \(\langle T_1,T_2\rangle=E_A[2]\), the quotient \(E_{\rm base}\) is isomorphic to \(E_A\) via \([2]\).
 
 There are seven index-two subgroups of \(G_8\). Three contain \(\delta\):
 \[
@@ -892,13 +892,13 @@ H_{01}&=\langle\sigma,\delta\upsilon\rangle, &
 H_{11}&=\langle\delta\sigma,\delta\upsilon\rangle.
 \end{aligned}
 \]
-Each acts freely, so \(C_T/H_{ij}\) has genus two. Its degree-two map to \(E_{\rm base}\) is branched at two points, and its Prym is elliptic. The character decomposition for \(G_8\) therefore gives
+Each acts freely, so \(C_T/H_{ij}\) has genus two. Its degree-two map to \(E_{\rm base}\) is branched at two points, and its Prym is elliptic. The cover \(C_T\to E_{\rm base}\) is a Galois \((\mathbb Z/2)^3\)-cover of degree eight, branched at two rational points (the images of \(E_A[2]\) and \(T+E_A[2]\)). The character decomposition for \(G_8\) therefore gives
 \[
 \boxed{
 J(C_T)\sim_{\mathbb Q}E_{\rm base}\times P_{00}\times P_{10}\times P_{01}\times P_{11},
 }
 \]
-with four elliptic Pryms \(P_{ij}\). Since \(E_{\rm base}\) is 4-isogenous to \(E_A\), this is compatible with the five factors in §2.14; the four Pryms are, up to permutation and isogeny, \(E_1,E_1^{(-1)},E_2,E_2^{(-1)}\).
+with four elliptic Pryms \(P_{ij}\). Since \(E_{\rm base}=E_A/ E_A[2]\) is isomorphic to \(E_A\) via the multiplication-by-two isogeny, this is compatible with §2.14. By cancellation in the isogeny category, the product of the four Pryms is isogenous to \(E_1\times E_1^{(-1)}\times E_2\times E_2^{(-1)}\); identifying the individual Pryms requires matching the four quotient models.
 
 **Why this matters.** This gives a rational group-action construction of the five elliptic factors, independent of the \(\mathbb Q(i)\) bielliptic genus-two quotient used to identify their explicit equations. It is structurally close to the method in Stoll's work on diagonal genus-five curves: an isogeny to a product of five elliptic curves, rational 2-torsion, and covering collections can sometimes replace ordinary Chabauty when the Jacobian rank is at least the genus.
 
