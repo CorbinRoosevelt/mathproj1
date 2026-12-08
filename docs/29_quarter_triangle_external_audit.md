@@ -117,6 +117,46 @@ The key unresolved question is whether system (K), together with the two other d
 
 A first diagnostic is to combine (K) with the corresponding cyclic systems for (T_2,T_3), not to treat the three derived triangles independently. Their parameters and gcds are not independent: they are built from the same (a,b,c,d,e,f,g). The quarter-triangle example ((49,1200,1201)) shows why single-triangle arguments alone cannot suffice.
 
+### 3.1 Exact gcd profile of the three derived triangles (new calculation)
+
+Assume `gcd(a,b,c)=1` and (g^2=a^2+b^2+c^2). Define
+[
+k_1=gcd(ag,bc),quad k_2=gcd(bg,ac),quad k_3=gcd(cg,ab).
+]
+A prime-by-prime valuation analysis gives the exact identities
+[
+egin{aligned}
+k_1&=gcd(a,b)gcd(a,c)gcd(b,g)gcd(c,g),\\
+k_2&=gcd(a,b)gcd(b,c)gcd(a,g)gcd(c,g),\\
+k_3&=gcd(a,c)gcd(b,c)gcd(a,g)gcd(b,g).
+end{aligned}
+	ag{G}
+]
+The six pairwise gcd factors among (a,b,c,g) are pairwise coprime. Indeed, if a prime divides two of (a,b,c), primitivity excludes the third and the equation for (g^2) then excludes (g); if it divides (g) and one edge, it cannot divide either other edge. For (k_1), a prime dividing both (ag) and (bc) must therefore occur in exactly one of the four pairs ((a,b),(a,c),(b,g),(c,g)), and its exponent in the gcd is the minimum of the two valuations in that pair. This proves the first identity; the other two follow by cycling.
+
+Consequently,
+[
+gcd(k_1,k_2)=gcd(a,b)gcd(c,g),quad
+gcd(k_2,k_3)=gcd(b,c)gcd(a,g),quad
+gcd(k_3,k_1)=gcd(a,c)gcd(b,g),
+]
+and
+[
+k_1k_2k_3=
+igl(gcd(a,b)gcd(a,c)gcd(b,c)
+gcd(a,g)gcd(b,g)gcd(c,g)igr)^2.
+	ag{G'}
+]
+In particular the three (k_i) are not generally pairwise coprime, but their product is a square.
+
+**Consequence for simultaneous quarter triangles.** If all three (T_i) are quarter triangles, then each of
+[
+ag/k_1,quad bg/k_2,quad cg/k_3
+]
+is a square (this is the first coordinate in the quarter-triangle forms). Multiplying and using (G') gives (abcg^3) a square, hence (abcg) a square. Thus the squarefree invariant (N=\operatorname{sf}(abcg/2)) would equal (2). But a perfect cuboid forces (N) to be a congruent number, whereas (2) is not a congruent number. Therefore **all three derived triangles cannot simultaneously be quarter triangles**.
+
+This does not settle the rank-one obstruction: the rank-one pattern currently forces a quarter condition on at least one derived triangle, not all three. The result is nevertheless useful because it is a genuine interaction among the three shared cuboid triangles, and it rules out one possible simultaneous configuration. The next question is whether the other Kummer relations force a second quarter-type condition, or an equivalent squareclass restriction on a second (T_i).
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
