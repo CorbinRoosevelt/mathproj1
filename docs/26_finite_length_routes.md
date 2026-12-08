@@ -144,6 +144,32 @@ The smallest Euler brick \((44,117,240)\) fails this condition for every choice 
 \]
 Thus even the basic Euler brick is outside the Master-Hit parametrized class. This does not rule out the possibility that every *perfect* cuboid satisfies the condition, but it shows that such a coverage theorem would be a substantive extra theorem, not a routine converse.
 
+There is a useful exact reformulation of the coverage gap. For a primitive cuboid define
+\[
+d_{ab}=\gcd(a,b),\quad d_{ac}=\gcd(a,c),\quad d_{bc}=\gcd(b,c),
+\]
+and residuals
+\[
+\alpha=\frac{a}{d_{ab}d_{ac}},\quad
+\beta=\frac{b}{d_{ab}d_{bc}},\quad
+\gamma=\frac{c}{d_{ac}d_{bc}}.
+\]
+These are positive integers. The Master-Hit form with distinguished edge \(a\) is equivalent to \(\alpha=1\): if \(\alpha=1\), the two primitive Pythagorean face pairs
+\[
+(d_{ac},d_{bc}\beta),\qquad(d_{ab},d_{bc}\gamma)
+\]
+give the two Euclid pairs and reconstruct
+\[
+(a,b,c)=(U_1U_2,V_1U_2,U_1V_2).
+\]
+Conversely, the Master-Hit gcd identities force \(a=d_{ab}d_{ac}\), i.e. \(\alpha=1\). Permuting the edges gives the other two cases.
+
+Thus a clean global bridge would be the single lemma:
+\[
+\boxed{\text{Every primitive perfect cuboid has }\min(\alpha,\beta,\gamma)=1.}
+\]
+This is not proved. The Euler brick has \((\alpha,\beta,\gamma)=(11,39,20)\), so the statement is false for general Euler bricks and would have to use the body-diagonal condition in an essential way. It is, however, a precise finite-length target: if proved, every perfect cuboid would lie in one of the three Master-Hit charts, where Conjecture E1 could be attacked by a fixed-dimensional algebraic argument. The proof must not assume the lemma from primitive face-triple properties alone.
+
 **Decision: retain Conjecture E1 as a finite-dimensional test problem, not as a global route yet.** The shortest useful next step would be to derive the explicit polynomial system obtained by imposing both \(M=Q^2\) and \(\xi^2+\eta^2=R^2\), split according to the exact gcd factors, and see whether it reduces to a fixed finite list of curves of genus at least two or to a uniform height bound. Do not enumerate fixed \((m,n)\) elliptic fibres: that would reintroduce infinitely many cases. Even a proof of E1 would still require a coverage theorem showing that every primitive perfect cuboid is a Master-Hit.
 
 Primary source: https://arxiv.org/pdf/2605.00573
