@@ -605,7 +605,7 @@ Important status boundaries:
 - External papers' claims, external code, and this repository's independent checks must be labelled separately.
 - The external congruent-number/quarter-triangle project is a distinct but relevant route. Asiryan's published rank-at-least-two theorem is stated unconditionally in the paper; the external Lean repository's alternative Kummer branch still has an open QuarterFree hypothesis. Do not confuse the paper's theorem with that incomplete formalization.
 
-**Snapshot and reading rule.** This handoff is a navigation document, not a substitute for the source proofs. Sections 13.1–13.11 are the current-state supplement and take precedence over older chronological route summaries in §§1–12 if wording differs. For a new session, read this document first, then follow the read-in order in §2 and inspect the source files relevant to the chosen claim. Revalidate the branch head and CI before making new assertions.
+**Snapshot and reading rule.** This handoff is a navigation document, not a substitute for the source proofs. Sections 13.1–13.12 are the current-state supplement and take precedence over older chronological route summaries in §§1–12 if wording differs. For a new session, read this document first, then follow the read-in order in §2 and inspect the source files relevant to the chosen claim. Revalidate the branch head and CI before making new assertions.
 
 ## 13.12 Congruent-number rank, quarter triangles, and the open compatibility condition
 
