@@ -58,3 +58,5 @@ jobs:
           fi
           git commit -m "Build research continuity handoff PDF"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+# Trigger a fresh build after the handoff LaTeX correction.
