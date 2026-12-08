@@ -1734,7 +1734,16 @@ There are only two isomorphism classes among the four sign choices: \((\epsilon,
 \[
 \boxed{E_s:\quad y^2=x\left(x^2+4(1+s q-q^2)x-4(1-sq)^2(1-q^2)\right).}
 \]
-One way to verify this model is to take the determinant of the pencil of the two quadrics defining the genus-one curve. Its discriminant is
+For an invariant check, the binary quartic
+\[
+f(t)=(t^2+2\epsilon qt-\kappa)(t^2+2\eta t-\kappa)
+\]
+has invariants
+\[
+I=4(q^4-2s q^3-4q^2+2s q+7),\qquad
+J=-16(q^6-3s q^5+9q^4-4s q^3-27q^2+15s q+17).
+\]
+Its Jacobian has short Weierstrass model \(y^2=x^3-27Ix-27J\); comparing \(c_4,c_6\) gives the displayed \(E_s\) after a rational scaling by \(3\). Its minimal discriminant is
 \[
 \Delta=4096(1-q^2)^2(2-q^2)(1-sq)^4.
 \]
