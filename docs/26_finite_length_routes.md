@@ -1730,10 +1730,16 @@ After setting \(Y=w(t^2+\kappa)/(\kappa p)\), the genus-one curve becomes the qu
 \]
 This is an explicit Stoll genus-one model, not just a field-containment statement. Its four branch points are rational over \(\mathbb Q(q,p)\), and the quartic has rational points at infinity.
 
-There are only two isomorphism classes among the four sign choices: \((\epsilon,\eta)\) and \((-\epsilon,-\eta)\) are interchanged by \(t\mapsto-t\). Put \(s=\epsilon\eta\). The Jacobian is isomorphic over \(\mathbb Q(q)\) to
+There are only two isomorphism classes among the four sign choices: \((\epsilon,\eta)\) and \((-\epsilon,-\eta)\) are interchanged by \(t\mapsto-t\). Put \(s=\epsilon\eta\). The Jacobian of the displayed quartic over \(\mathbb Q(q)\) is isomorphic to
 \[
 \boxed{E_s:\quad y^2=x\left(x^2+4(1+s q-q^2)x-4(1-sq)^2(1-q^2)\right).}
 \]
+The original Stoll curve is identified with this quartic after base change to \(\mathbb Q(r)=\mathbb Q(q,p)\), where \(p^2=2-q^2\). The pencil determinant and the quartic binary form have invariants differing by the twist scalar
+\[
+c=\frac{4(2-q^2)}{(q^2-1)^4}
+=\left(\frac{2p}{(q^2-1)^2}\right)^2,
+\]
+so their Jacobians are indeed isomorphic over \(\mathbb Q(r)\). We only use the \(\mathbb Q(q)\)-model to exhibit a non-torsion section that survives this base change.
 For an invariant check, the binary quartic
 \[
 f(t)=(t^2+2\epsilon qt-\kappa)(t^2+2\eta t-\kappa)
