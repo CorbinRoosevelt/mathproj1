@@ -2714,3 +2714,53 @@ P_{UV}=(T^2,T y_Uy_V)\in E_{UV}(\mathbb Q),
 and its three Kummer coordinates are \(T^2,y_U^2,y_V^2\). Hence \(P_{UV}\in2E_{UV}(\mathbb Q)\). For \(T>0\), it is neither \(O\) nor \((0,0)\). Since the torsion subgroup is \(C_2\times C_4\), its doubling image is only \(\{O,(0,0)\}\); therefore \(P_{UV}\) cannot be torsion. This gives rank at least one whenever the first two Pythagorean conditions have a nondegenerate rational solution.
 
 **Consequence for the research route.** Every primitive master fibre already has an explicit non-torsion point on \(E_A\); any actual Euler brick/cuboid point also forces \(E_{UV}\) to have positive rank. Thus a rank-zero calculation on \(E_{UV}\) is a genuine fibre obstruction, while a rank-one calculation on \(E_A\) can use the explicit point \(Q_A\) as a starting generator. These facts do not bound either rank above and do not solve the specialization problem. They do, however, remove repeated torsion calculations for \(E_{UV}\) and give a uniform non-torsion section for \(E_A\).
+
+
+### 2.43 The plus-plus quotient has generic rank zero: a twist-character calculation
+
+There is a more specific function-field result behind the rank-zero/rank-one split in the master fibres. Let
+\[
+E^-_t:\quad y^2=x\bigl(x-(t^2-1)^2\bigr)(x-4t^2).
+\]
+For a primitive Pythagorean triple, after a rational scaling and possibly swapping the two legs, this is \(E_A\). The other quotient is
+\[
+E^+_t:\quad y^2=x\bigl(x+(t^2-1)^2\bigr)(x+4t^2),
+\]
+which is the quadratic twist of \(E^-_t\) by \(-1\), via \((x,y)\mapsto(-x,iy)\). It is the normalized \(E_{UV}\) family.
+
+Naskrecki, Lemma 6.5, proves
+\[
+E^-_t(\overline{\mathbb Q}(t))/
+E^-_t(\overline{\mathbb Q}(t))_{\rm tors}
+=\mathbb Z P_1\oplus\mathbb Z P_2,
+\]
+with
+\[
+P_1=\left(
+2(1+\sqrt2)(t-1)^2t,\,
+2i(1+\sqrt2)((\sqrt2-t)^2-1)(t-1)^2t
+\right),
+\]
+\[
+P_2=\left(2(t-1)^2,\,
+2(t-1)^2(t^2+2t-1)\right).
+\]
+Here \(P_2\) is rational over \(\mathbb Q(t)\). Naskrecki also proves that the automorphism \(\sigma_i\) with \(i\mapsto-i\), \(\sqrt2\mapsto\sqrt2\) sends \(P_1\) to \(-P_1\).
+
+Now let \(\sigma_2\) send \(\sqrt2\mapsto-\sqrt2\), \(i\mapsto i\). Direct addition on \(E^-_t\) gives
+\[
+\boxed{\ P_1+\sigma_2(P_1)=(4t^2,0).\ }
+\]
+For verification, the slope between \(P_1\) and \(\sigma_2(P_1)\) is \(i(t-1)^2\); the elliptic addition formula gives \(x=4t^2,y=0\), a rational 2-torsion point. Thus \(\sigma_2\) acts by \(-1\) on the free class of \(P_1\), while it fixes the free class of \(P_2\). The free Mordell–Weil representation therefore has two characters:
+- the trivial character on \(P_2\);
+- the quadratic character of \(\mathbb Q(\sqrt{-2})/\mathbb Q\) on \(P_1\), since both \(\sigma_i\) and \(\sigma_2\) act by \(-1\) modulo torsion.
+
+A rational point on the \(-1\)-twist \(E^+_t\) corresponds to a point on \(E^-_t\) that is anti-invariant under \(\sigma_i\) and fixed by \(\sigma_2\). The only free direction anti-invariant under \(\sigma_i\) is \(P_1\), but \(\sigma_2\) also negates that direction. There is therefore no nonzero free direction satisfying both conditions:
+\[
+\boxed{\operatorname{rank}E^+_t(\mathbb Q(t))=0.}
+\]
+Equivalently, the \(-2\)-twist carries the \(P_1\) rank-one direction, whereas the \(-1\)-twist relevant to \(E_{UV}\) does not.
+
+**Interpretation.** This is a generic function-field rank statement, not a rank bound for rational specializations. It explains why the plus-plus quotient is a rank-zero family generically, while any nondegenerate Euler-brick point forces a specialization with rank at least one by §2.42(c). A perfect cuboid must therefore lie on a rank-jump specialization of this specific elliptic surface. The rank-jump set may still be infinite; no uniform bound follows.
+
+**Prior-art classification.** Naskrecki's 2013 paper proves the geometric rank-two lattice and records in Remark 6.6 the broader family \(y^2=x(x-\alpha a^2)(x-\beta b^2)\), with \(\alpha a^2+\beta b^2+\gamma c^2=0\), asking for rank upper bounds. The present \(E^+_t\) is the \((\alpha,\beta,\gamma)=(-1,-1,1)\) case. The paper does not state the above twist-character conclusion. The calculation is a direct deduction from its published generators plus the displayed group-law computation; it may settle this one generic sign case, but novelty is not claimed pending a broader archive search.
