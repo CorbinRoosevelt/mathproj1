@@ -2023,3 +2023,26 @@ Combining this with the rank-zero untwisted term in (2.31.4) gives the exact res
 This is not yet a uniform solution of the cuboid problem. The elliptic-Chabauty calculation on a rational specialization \(r=r_0\) uses the rank over the number field \(\mathbb Q(i)\). A generic function-field rank computation does not rule out rank jumps at special rational \(r_0\). We have proved the generic rank condition, not a rank-\(\le1\) bound for every cuboid specialization, nor the required finite-index subgroup and local Selmer images for every covering coset. The next question is whether the exceptional rank-jump locus can be controlled in the restricted cuboid parameter set, or whether the other Stoll representations give a uniform alternative.
 
 **Prior-art classification.** Stoll's Case-1 construction, the four-representation isogeny principle, elliptic-Chabauty rank threshold, and Shioda–Tate method are established. Dujella–Gusić–Lasić (2014) also give a general construction of rank-two quadratic twists of Legendre curves over quadratic function-field extensions. The exact specialization here—\(\lambda=\mu^2\), twist \(2(\mu^2+1)\), its \(I_4^2I_2^2(I_0^*)^2\) K3 surface, and the arithmetic rank-one eigenspace over \(\mathbb Q(i)(\mu)\)—was not located in the targeted searches of those sources and the AMRAL index. This is not a novelty claim; it is a precise lead for a broader literature check.
+
+
+### 2.32 Stoll-method literature audit and the specialization bottleneck
+
+A primary-source audit of Stoll, *Diagonal genus 5 curves, elliptic curves over* \\(\\mathbb Q(t)\\), *and rational diophantine quintuples*, Acta Arith. 190 (2019), 239–261, changes the status of the current Case-1 lead.
+
+Stoll §§2, Steps 1–4, already prescribe the full method now being contemplated:
+- compute the five elliptic 2-Selmer groups and the groups \(H_0,H_1\);
+- compute local images \(\delta_v(C(\mathbb Q_v))\) at a finite set of places and intersect them to obtain \(H'_0\);
+- take representatives of \(H'_0/H_1\);
+- for each surviving class \(\xi\), search the 15 nonzero kernel classes \(T\) and their representations for a genus-one cover with rank below the degree-four threshold, then run elliptic-curve Chabauty.
+
+Stoll explicitly notes that the local maps are locally constant and can be computed finitely for a fixed curve; he also warns that ranks and the number of surviving classes vary, and that a gap between known points and the Selmer rank bound can prevent the Chabauty step. The method, its local-Selmer step, the Case-1/Case-2 constructions, and the strict rank threshold are therefore established prior art, not new leads. Primary source: https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf, especially pp. 4–7 (arXiv:1711.00500).
+
+**Uniformity correction.** Stoll's local computation is for a fixed curve over \(\mathbb Q\). In our family, the five elliptic curves, their 2-Selmer groups, the local images, and the surviving quotient \(H'_0/H_1\) all depend on the rational specialization \(r=r_0\). Computing them for one or finitely many sample values settles only those fibers. A proof for all cuboid parameters would require a separate uniform theorem controlling these specialized Selmer data (or a reduction of the cuboid parameter set to finitely many fibers). No such theorem has been established in this project or located in the targeted literature search.
+
+The Case-1 result of §2.31 is only the generic function-field rank of the \(P_0\)-normalized twist. It does not upper-bound the rank of the specialized elliptic curves; specialization can add sections. Nor does it rank the other Selmer twists \(\xi\). Thus the proposal to “compute local \(H'_0/H_1\)” must not be treated as a global next step unless it is first reformulated as a uniform-in-\(r_0\) statement.
+
+**Quadratic-twist prior art.** Dujella–Gusić–Lasić, “On quadratic twists of elliptic curves \(y^2=x(x-1)(x-\\lambda)\),” Rad HAZU 18 (2014), 27–34, constructs rank-two twists of Legendre curves over quadratic function-field extensions. This establishes the broad rank-two-twist construction mechanism. Their stated setup begins with a fixed \(\lambda\in\mathbb Q\), whereas our calculation uses the nonconstant Legendre parameter \(\lambda=\mu^2\) over \(\mathbb Q(i)(\mu)\). Targeted exact-formula searches did not locate our particular twist \(2(\mu^2+1)\) or its displayed K3 model. Classification: known general mechanism; parameter-specific calculation not located; no novelty claim.
+
+Sources:
+- Stoll: https://arxiv.org/abs/1711.00500
+- Dujella–Gusić–Lasić: https://hrcak.srce.hr/file/188449
