@@ -62,6 +62,10 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 - **Kill test:** does the argument use a structure, such as an isogeny or a lift, that exists only on
   a curve inside X? If so, it can only ever close that curve.
 
+## Scope and limitations of this filter
+
+This filter summarizes failure modes encountered in the approaches studied so far; it is not a classification theorem for all possible methods. Its broad statements should be applied to the exact mechanism of a proposed argument, not to superficial similarities in vocabulary. For example, a method involving Galois data is not automatically F1: ask whether the decisive implication truly holds over the comparison fields. A method involving a curve, cover, or group action is not automatically F5: identify the specific structure required and prove that the projective surface lacks it in the relevant setting. New mathematics can invalidate, refine, or bypass a filter. Record such counterexamples and revise the filter rather than protecting it.
+
 ## The common root
 - All of the cuboid condition's geometric, Galois and local content is the single surface B, with its
   level-8 structure. That content is the same over every field (F1, F4).
@@ -83,7 +87,7 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 5. F5: check that the idea needs no map out of X, cover of X or self-map of X.
 6. F6: check that it reaches the generic point.
 
-An idea that cannot pass 1, 3 and 5 is not worth computing.
+An idea that cannot pass 1, 3 and 5 is usually not worth an expensive computation. But first identify the exact mechanism and the precise failed step. A cheap exploratory calculation may still be useful for discovering a counterexample, locating the boundary of a filter, or exposing a missing hypothesis. The filter is a navigation aid, not a substitute for mathematical analysis.
 
 ## Navigation: what passes the filter, and the cheapest calibrating probe
 Step 1 asks which property of Q, as against every other field, is used. The candidates:
