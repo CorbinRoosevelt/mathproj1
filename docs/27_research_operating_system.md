@@ -522,3 +522,7 @@ When importing a named arithmetic-geometric method, inspect its actual rank thre
 
 Before importing a generic heuristic from a method's paper, test it on the actual distinguished point and group orbit in the present curve. Stoll remarks that a typical orbit on a diagonal genus-five curve contributes positive rank on each elliptic factor; that is not automatic. Here the distinguished point lies on the branch divisor, and its entire sign-group orbit maps to torsion on every elliptic factor. Record both sides: this avoids a generic rank lower bound, but also removes a source of non-torsion Mordell–Weil generators.
 
+
+
+If an isogeny-product argument normally invokes “the factors are pairwise non-isogenous,” check whether the group action gives a stronger representation-theoretic reason for cross-correspondences to vanish. Distinct one-dimensional characters can force the off-diagonal homomorphisms to be zero even when two elliptic factors become isomorphic over an algebraic closure (as happens for quadratic-twist pairs here). State the field of definition and the actual equivariance argument.
+
