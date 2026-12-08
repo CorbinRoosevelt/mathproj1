@@ -195,3 +195,7 @@
 
 | 27 | Dec 8 | Order-four translation symmetry of the genus-five cover | test whether the branch divisor stabilizer is larger than \(E_A[2]\) | \(S=E_A[2]\cup(T+E_A[2])\) is preserved by translation by \(T\); the lift \(\lambda(P,z)=(P+T,iz/f(P+T))\) satisfies \(\lambda^2=\upsilon\) and, with \(\rho,\sigma\), generates an order-32 subgroup over \(\mathbb Q(i)\) with quotient signature \((4,2,2,2)\) | N / exact lift and group order from base projection; full automorphism group not claimed | no new rank bound yet; investigate quotient correspondences and possible simplification of intermediate genus-two curves | high |
 
+
+
+| 28 | Dec 8 | Rational \(G_8\) character decomposition and Stoll-method preflight | exploit the rational \((\mathbb Z/2)^3\) subgroup rather than relying only on the \(\mathbb Q(i)\) quotient | \(C_T/G_8=E_{\rm base}\) elliptic; four index-two quotients are genus two with elliptic Pryms; three other quotients are elliptic and 2-isogenous to \(E_{\rm base}\); Kani–Rosen gives five elliptic factors over \(\mathbb Q\) | N / exact quotient genera and character dimensions; explicit kernel not yet computed | test whether the five-factor isogeny kernel is rational 2-torsion and whether Stoll-style covering collections can replace ordinary Chabauty | high |
+
