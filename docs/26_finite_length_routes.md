@@ -1019,7 +1019,7 @@ The exact canonical-model match to Swinarski's \((32,27)\) family remains a usef
 
 
 
-### 2.19 Explicit quotient coordinate, five branch values, and diagonal model up to four twists
+### 2.19 Explicit quotient coordinate, five branch values, diagonal model, and conics
 
 Write the elliptic curve in the model used in §§2.12–2.18:
 \[
@@ -1097,7 +1097,7 @@ d_4X_4^2-d_2X_2^2+4\kappa d_0X_0^2&=0,
 \end{aligned}}
 \qquad d_4=1.
 \]
-This is explicit up to the four remaining rational squareclasses \(d_0,d_1,d_2,d_3\). The quotient branch sets give the following Legendre parameters (one choice for each ordering):
+The four squareclasses are fixed in §2.22, and the exact elliptic-curve identifications are given in §2.23. The quotient branch sets give the following Legendre parameters (one choice for each ordering):
 \[
 \begin{array}{c|ccccc}
 \text{omitted branch value}&\infty&-A&2&-2&t_*\\
@@ -1112,7 +1112,7 @@ j_{-A}=j_{-2}&=256\frac{(\kappa^2+\kappa+1)^3}{\kappa^2(\kappa+1)^2}=j(E_1),\\
 j_{t_*}&=256\frac{(\kappa^4-\kappa^2+1)^3}{\kappa^4(\kappa^2-1)^2}=j(E_A).
 \end{aligned}
 \]
-This matches the three \(j\)-invariants and multiplicities in the five-factor decomposition of §2.14. It is consistent with the character factors being \(E_A,E_1,E_1^{(-1)},E_2,E_2^{(-1)}\), but the exact \(\mathbb Q\)-isomorphisms and the four twist classes \(d_0,\ldots,d_3\) have not yet been checked. The canonical diagonal form is explicit modulo these twist identifications.
+This matches the three \(j\)-invariants and multiplicities in the five-factor decomposition of §2.14. The exact \(\mathbb Q\)-isomorphisms and all four twist classes are now established in §§2.22–2.23.
 
 **The ten conics.** Put \(u_i=d_iX_i^2\). The three canonical quadrics are equivalent to
 \[
@@ -1144,9 +1144,9 @@ lie in \(J(C_T)[2](\mathbb Q)\). They satisfy the four independent relations
 \[
 \sum_{j\ne i}T_{ij}=0\qquad(i=0,1,2,3),
 \]
-with the fifth relation dependent. This gives a rational subgroup of dimension at most five. To identify it with the full kernel of the five-elliptic quotient isogeny, verify the expected degree \(2^5\) and that these nine classes span a five-dimensional group; the rational-point and diagonal-model hypotheses required by Stoll are now established.
+with the fifth relation dependent. The branch-divisor argument in §2.27 proves that these classes span the full five-dimensional kernel of the five-elliptic quotient isogeny.
 
-**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). The diagonal canonical model and ten rational conics are explicit. The nine divisor-difference classes from the conics satisfy four independent relations and span a rational subgroup of \(J(C_T)[2]\) of dimension at most five; the remaining algebraic check is that this subgroup has dimension five and equals the isogeny kernel.
+**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). The diagonal canonical model, ten rational conics, and all 31 normalized étale double covers are explicit. The nine divisor-difference classes from the conics span the full rational kernel \(\ker\varphi\cong(\mathbb Z/2)^5\), as proved in §2.27.
 
 Stoll's method is more specific than ordinary Chabauty on \(J(C_T)\): for each nonzero kernel class it constructs étale double covers and genus-one curves over (typically) biquadratic quartic fields, then applies elliptic-curve Chabauty when the relevant Mordell–Weil rank is strictly less than four. The algorithm requires 2-Selmer bounds, local images, and finite-index Mordell–Weil subgroups for those quartic-field elliptic curves. Thus it avoids the condition \(\operatorname{rk}J(C_T)<5\), but it is not automatic and remains a per-fiber computation unless these data can be controlled uniformly in \(\kappa\). No such uniform result is yet available.
 
