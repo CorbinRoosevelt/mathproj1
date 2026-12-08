@@ -860,3 +860,51 @@ This is a subgroup of the automorphism group; no claim that it is the full autom
 
 This extra lift does not change the five-elliptic rank formula in §2.14. It does show that the earlier symmetry scan was incomplete: testing only \(E_A[2]\)-translations missed the order-four translation because its lift requires adjoining \(i\). A potentially useful next question is whether the order-32 action yields additional quotient correspondences or a simpler explicit model for one of the four genus-two intermediate quotients.
 
+
+
+### 2.17 A rational \((\mathbb Z/2)^3\)-quotient decomposition and a possible elliptic-Chabauty route
+
+Let
+\[
+G_8=\langle\delta,\sigma,\upsilon\rangle\cong(\mathbb Z/2)^3,
+\]
+where \(\delta\) is the deck involution, \(\sigma\) translates by \(T_1\), and \(\upsilon\) translates by \(T_2\) while sending \(z\mapsto1/z\). This group is defined over \(\mathbb Q\), and
+\[
+C_T/G_8=E_{\rm base}:=E_A/\langle T_1,T_2\rangle
+\]
+is an elliptic curve.
+
+There are seven index-two subgroups of \(G_8\). Three contain \(\delta\):
+\[
+\langle\delta,\sigma\rangle,\quad
+\langle\delta,\upsilon\rangle,\quad
+\langle\delta,\sigma\upsilon\rangle.
+\]
+Their quotients are the elliptic curves \(E_A/\langle T_1\rangle\), \(E_A/\langle T_2\rangle\), and \(E_A/\langle T_3\rangle\), all 2-isogenous to \(E_{\rm base}\); they contribute no new Prym dimension.
+
+The other four index-two subgroups are the graphs of the four homomorphisms
+\(\langle T_1,T_2\rangle\to\langle\delta\rangle\):
+\[
+\begin{aligned}
+H_{00}&=\langle\sigma,\upsilon\rangle, &
+H_{10}&=\langle\delta\sigma,\upsilon\rangle,\\
+H_{01}&=\langle\sigma,\delta\upsilon\rangle, &
+H_{11}&=\langle\delta\sigma,\delta\upsilon\rangle.
+\end{aligned}
+\]
+Each acts freely, so \(C_T/H_{ij}\) has genus two. Its degree-two map to \(E_{\rm base}\) is branched at two points, and its Prym is elliptic. The character decomposition for \(G_8\) therefore gives
+\[
+\boxed{
+J(C_T)\sim_{\mathbb Q}E_{\rm base}\times P_{00}\times P_{10}\times P_{01}\times P_{11},
+}
+\]
+with four elliptic Pryms \(P_{ij}\). Since \(E_{\rm base}\) is 4-isogenous to \(E_A\), this is compatible with the five factors in §2.14; the four Pryms are, up to permutation and isogeny, \(E_1,E_1^{(-1)},E_2,E_2^{(-1)}\).
+
+**Why this matters.** This gives a rational group-action construction of the five elliptic factors, independent of the \(\mathbb Q(i)\) bielliptic genus-two quotient used to identify their explicit equations. It is structurally close to the method in Stoll's work on diagonal genus-five curves: an isogeny to a product of five elliptic curves, rational 2-torsion, and covering collections can sometimes replace ordinary Chabauty when the Jacobian rank is at least the genus.
+
+**Unfinished test.** Determine the exact isogeny kernel of
+\[
+J(C_T)\longrightarrow E_{\rm base}\times\prod P_{ij}.
+\]
+The character projectors show that it is 2-primary, but do not yet show that it is rational 2-torsion or determine its exponent. Then determine whether the associated étale double covers of \(C_T\) have Pryms that admit usable elliptic/Weil-restriction descriptions. This is the concrete test for adapting Stoll's elliptic-Chabauty covering method. Do not assume the method applies merely because there are five elliptic factors: Stoll's diagonal-curve hypotheses and the exact kernel structure must be checked.
+
