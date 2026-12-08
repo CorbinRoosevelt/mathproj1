@@ -2128,3 +2128,167 @@ and \(q^2=Y^2+Z^2\). Thus \(ht\) is precisely the space diagonal. This derivatio
 **Strategic consequence.** E1 is a clean primitive-sum-of-two-squares reformulation and may expose useful gcd or Gaussian structure. But calling it a “global obstruction” describes its scope, not a reduction in difficulty: proving E1 is equivalent to proving there is no perfect cuboid, once the master-tuple coverage theorem is used. The paper's suggested height/discriminant argument would have to prove that equivalent global assertion; no separate height inequality is currently supplied. Do not count E1 itself as finite compression or as progress toward a proof until an additional theorem is found that rules out this normalized Pythagorean pair for structural reasons.
 
 This is a strategic diagnosis, not a rejection of the E1 formulation. Its value depends on whether the gcd-normalized variables admit a genuinely new uniform constraint.
+
+
+### 2.35 A biquadratic twist decomposition gives generic rank zero for the four variable elliptic factors
+
+This section sharpens §2.20. The K3 argument there gives only
+\[
+\operatorname{rk}E_1(\overline{\mathbb Q}(r))\le2.
+\]
+In fact the arithmetic Mordell–Weil rank of (E_1) over both (\mathbb Q(r)) and (\mathbb Q(i)(r)) is zero. The geometric rank is exactly two. The point is to use the full biquadratic cover (r\mapsto\kappa), rather than only its total elliptic-surface model.
+
+Put
+\[
+\kappa=\frac{4r(1-r^2)}{(1+r^2)^2},\qquad
+\rho_+=\frac{1+2r-r^2}{1+r^2},\qquad
+\rho_-=\frac{1-2r-r^2}{1+r^2}.
+\]
+Then (\rho_+^2=1+\kappa), (\rho_-^2=1-\kappa). The four distinct transformations
+\[
+r\longmapsto r,\quad -\frac1r,\quad
+\frac{1-r}{1+r},\quad\frac{1+r}{r-1}
+\]
+all fix (\kappa); the rational map (r\mapsto\kappa) has degree four. Hence
+\[
+\mathbb Q(r)/\mathbb Q(\kappa)
+\]
+is Galois with group (V_4), and its three nontrivial quadratic characters are represented by
+\[
+d_+=1+\kappa,\qquad d_-=1-\kappa,qquad
+d_0=(1+\kappa)(1-\kappa)=1-\kappa^2.
+\]
+For an elliptic curve (E/F), the (V_4)-character decomposition gives
+\[
+\operatorname{rk}E(\mathbb Q(r))
+=\sum_{d\in\{1,d_+,d_-,d_0\}}
+\operatorname{rk}E^{(d)}(\mathbb Q(\kappa)),
+\tag{2.35.1}
+\]
+and the same identity holds after replacing (\mathbb Q) by (\mathbb Q(i)).
+
+Scale (E_1) to the Legendre model
+\[
+E:\quad y^2=x(x-1)(x+\kappa).
+\]
+For (d\in\mathbb Q(\kappa)^\times/\mathbb Q(\kappa)^{\times2}), use the standard twist model
+\[
+E^{(d)}:\quad Y^2=X(X-d)(X+d\kappa),
+\]
+equivalently (Y_0^2=d,x(x-1)(x+\kappa)) after (X=dx, Y=dY_0).
+
+**The untwisted and (d_+)-twisted terms have geometric rank zero.** The Legendre surface has fibers (I_2) at (\kappa=0,-1) and (I_2^*) at infinity. Its root lattice has rank eight, so Shioda–Tate on the rational elliptic surface gives geometric Mordell–Weil rank zero. For (d_+=1+\kappa), the twist has fibers
+\[
+I_2\text{ at }0,\infty,\qquad I_2^*\text{ at }-1.
+\]
+Again the surface is rational and the root rank is eight, so its geometric Mordell–Weil rank is zero.
+
+**The (d_-)-twist has geometric rank one, but arithmetic rank zero over both constant fields.** Its fibers are
+\[
+I_2\text{ at }0,-1,\infty,\qquad I_0^*\text{ at }1.
+\]
+This is a rational elliptic surface with root rank seven, hence geometric Mordell–Weil rank exactly one. In the model (Y_0^2=d_-x(x-1)(x+\kappa)), it has the section
+\[
+P_-=(x,Y_0)=
+\left(\kappa,\kappa(1-\kappa)\sqrt{-2}\right).
+\]
+At (\kappa=2), the standard model (Y^2=X(X+1)(X-2)) has the point
+\[
+(X,Y)=(-2,2\sqrt{-2}).
+\]
+At the split good primes (11,17) of (\mathbb Q(\sqrt{-2})), take (\sqrt{-2}=3,7), respectively. The reduced point orders are (8) and (6). These force any torsion order to divide (2), whereas the point is not 2-torsion. Thus (P_-) is non-torsion and spans the unique geometric rank-one line. Conjugation of (\sqrt{-2}) sends (P_-) to (-P_-). Therefore
+\[
+\operatorname{rk}E^{(d_-)}(\mathbb Q(\kappa))=
+\operatorname{rk}E^{(d_-)}(\mathbb Q(i)(\kappa))=0;
+\]
+over (\mathbb Q(i)), the same nontrivial character is represented by adjoining (\sqrt2).
+
+**The (d_0)-twist also has geometric rank one and arithmetic rank zero.** In its model (Y_0^2=d_0x(x-1)(x+\kappa)), it has the section
+\[
+P_0=(x,Y_0)=
+\left(\kappa,\kappa(1-\kappa)\sqrt{-2(1+\kappa)}\right).
+\]
+To prove it is non-torsion, specialize at (\kappa=2). The standard model is
+\[
+Y^2=X(X+3)(X-6),
+\]
+with (P_0=(-6,6\sqrt{-6})). At the split good primes (5,7) of (\mathbb Q(\sqrt{-6})), take (\sqrt{-6}=2,1); the reduced point orders are (4) and (3). Hence (P_0) is non-torsion.
+
+It remains to bound the geometric rank of this twist by one. By §2.20, the base-changed (E)-surface over (\mathbb Q(r)) has geometric rank at most two. Apply the (V_4)-decomposition over (\overline{\mathbb Q}(\kappa)): the untwisted term and the (d_+)-term have rank zero, and the (d_-)-term has rank one. Thus the (d_0)-term has rank at most one. The displayed section makes its rank exactly one. Since the unique generator is defined over (\mathbb Q(\sqrt{-2(1+\kappa)})(\kappa)) and the nontrivial automorphism sends it to its negative, its invariant rank over (\mathbb Q(\kappa)) is zero. Over (\mathbb Q(i)(\kappa)), the defining quadratic extension is (\sqrt{2(1+\kappa)}), still nontrivial (it has odd valuation at (\kappa=-1)); so the invariant rank is zero there as well.
+
+Substituting these four terms in (2.35.1) proves
+\[
+\boxed{
+\operatorname{rk}E_1(\mathbb Q(r))=
+\operatorname{rk}E_1(\mathbb Q(i)(r))=0.
+}
+\]
+The two nontrivial geometric character lines, from (d_-) and (d_0), show at the same time that
+\[
+\operatorname{rk}E_1(\overline{\mathbb Q}(r))=2;
+\]
+the K3 upper bound in §2.20 is sharp. Since
+\[
+\operatorname{rk}E_1(\mathbb Q(i)(r))
+=\operatorname{rk}E_1(\mathbb Q(r))
++\operatorname{rk}E_1^{(-1)}(\mathbb Q(r)),
+\]
+the constant (-1)-twist also has rank zero over (\mathbb Q(r)).
+
+Finally, (E_2(\kappa)) is the (-1)-twist of (E_1(-\kappa)), and (\kappa(1/r)=-\kappa(r)). The field automorphism (r\mapsto1/r) therefore transfers the same calculation to (E_2) and its (-1)-twist. We obtain
+\[
+\boxed{
+\operatorname{rk}E_j(\mathbb Q(r))
+=\operatorname{rk}E_j^{(-1)}(\mathbb Q(r))=0
+\quad(j=1,2).
+}
+\]
+
+**Scope warning.** These are exact Mordell–Weil ranks over the function field (\mathbb Q(r)), not ranks of every specialized curve (E_j(r_0)/\mathbb Q). Specialization can add sections. The result improves the generic arithmetic input to Stoll's method, but it does not provide the uniform specialized rank bound needed for all cuboid parameters.
+
+The finite-field point-order certificates are reproduced in
+`scripts/legendre_v4_twist_rank_checks.py`.
+
+### 2.36 A uniform geometric bound for (E_A), and the generic genus-five rank
+
+The remaining elliptic factor is also a member of the same one-parameter Legendre family. Put
+\[
+c=\frac{1-6r^2+r^4}{(1+r^2)^2},\qquad c^2+\kappa^2=1.
+\]
+Since (A=-2+4\kappa^2=2-4c^2), the change (X=x+2, Y=y) gives the exact (\mathbb Q(r))-isomorphism
+\[
+E_A:\ y^2=(x+A)(x^2-4)
+\quad\cong\quad
+\mathcal L_{-c^2}:\ Y^2=X(X-4c^2)(X-4).
+\]
+This makes the five factors in §2.14 specializations of the single family
+\[
+\mathcal L_u:\quad y^2=x(x+4u)(x-4):
+\]
+they are (\mathcal L_{-c^2},\mathcal L_{\kappa},\mathcal L_{\kappa}^{(-1)},
+\mathcal L_{-\kappa},\mathcal L_{-\kappa}^{(-1)}), with the last two possibly interchanged according to the chosen twist convention; concretely (E_2=\mathcal L_{-\kappa}^{(-1)}) and (E_2^{(-1)}=\mathcal L_{-\kappa}).
+
+We can bound the geometric function-field rank of (E_A) directly. Its Weierstrass discriminant and (c_4) are
+\[
+\Delta=16(A^2-4)^2=4096\kappa^4c^4,
+\qquad c_4=16(A^2+12).
+\]
+There are eight simple zeros of (\kappa c): four zeros of (\kappa) at (r=0,\pm1,\infty), and four distinct zeros of (c). At each, (c_4\ne0) and (v(\Delta)=4), giving an (I_4)-fiber. At (r=\pm i), both (c) and (\kappa) have poles of order two; after the minimal change (x=t^{-4}X, y=t^{-6}Y), the fiber has (v(c_4)=0, v(\Delta)=8), hence type (I_8). There are no other singular fibers. The Euler number is
+\[
+8\cdot4+2\cdot8=48,
+\]
+so (\chi(\mathcal O)=4) and (h^{1,1}=10\chi+2=42). The reducible-fiber root rank is
+\[
+8(4-1)+2(8-1)=38.
+\]
+Shioda–Tate and (\rho\le h^{1,1}) give
+\[
+\boxed{\operatorname{rk}E_A(\overline{\mathbb Q}(r))\le2.}
+\]
+
+Combining this with §2.35 and the five-factor isogeny of §2.14 yields the exact generic arithmetic statement
+\[
+\boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))
+=\operatorname{rk}E_A(\mathbb Q(r))\le2<5.}
+\]
+Thus the genus-five Chabauty rank inequality holds over the generic function field with room to spare. This is a genuine generic-family result. It is **not** a uniform bound on (\operatorname{rk}J(C_{T,r_0})(\mathbb Q)) for every rational specialization (r_0); that specialization problem remains the load-bearing gap.
