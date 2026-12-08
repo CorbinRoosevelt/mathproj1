@@ -538,3 +538,7 @@ For independence of divisor classes supported on the branch locus of a double co
 
 For descent methods over number fields generated from a diagonal conic pencil, inspect the squareclasses of the conic coefficients before constructing every extension separately. If all coefficients lie in a small squareclass subgroup, every quartic field in the covering collection may lie in one common multiquadratic extension. This can replace dozens of apparently unrelated field computations by a single local analysis.
 
+
+
+When a descent method reduces a four-dimensional Prym to a Weil restriction, assess the rank of the *whole Weil restriction*, not the rank of one elliptic factor. A split quartic étale algebra can make the field look simpler while producing four rational elliptic factors whose ranks add. Before doing detailed Selmer calculations, instantiate one representative cover, derive its genus-one models, and compare the resulting rank sum with the method's strict threshold. A generic rank equal to the threshold is already a negative result for that cover.
+
