@@ -57,6 +57,6 @@
    uninformative.
 
 ## Verdict
-- The problem is equivalent to an instance of Lang's conjecture for which no unconditional tool exists.
-- A resolution needs a new method for rational points on simply connected surfaces of general type,
-  specifically one that bounds the twist primes.
+- The conditional finiteness route uses Lang's conjecture together with Q7.5; neither is established here, and that route does not decide existence.
+- Separately, unconditional finiteness is equivalent to SC, a reformulation of the open problem rather than a reduction.
+- A resolution appears to require new input on rational points of this simply connected surface of general type; bounding twist-prime support is the main obstruction identified by the methods surveyed here, not a proved necessary condition for every conceivable approach.
