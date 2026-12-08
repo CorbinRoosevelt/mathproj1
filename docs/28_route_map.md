@@ -1,38 +1,38 @@
 # 28. Route map: what to stop repeating, what remains open
 
-Status: first consolidated map, Dec 8, 2026. This is a navigation index, not a theorem that classifies all possible approaches. The detailed derivations remain in the linked documents. A route is classified by its **mechanism and exact scope**, not by broad subject labels such as “elliptic curves,” “Gaussian integers,” or “geometry.”
+Status: first consolidated map, Dec 8, 2026. This is a navigation index, not a theorem that classifies all possible approaches. No broad mathematical subject is declared dead here. Even an exact negative result closes only the precise implication or construction proved false; the surrounding structure remains available for a different use. The detailed derivations remain in the linked documents. A route is classified by its **mechanism and exact scope**, not by broad subject labels such as “elliptic curves,” “Gaussian integers,” or “geometry.”
 
 ## How to use this map
 
 Before investing in a proposed route, identify the mathematical mechanism it adds. Compare that mechanism—not merely its notation—with the entries below.
 
-- **Closed in the tested form:** an exact identity, invalid lift, or proved obstruction disposes of that specific construction. Do not repeat it without changing a hypothesis or mechanism.
-- **Collapses to the original problem:** the proposed extra equation is equivalent to the original space-diagonal condition. It may still be a useful coordinate system, but is not progress by itself.
-- **Blocked by uniformity:** the method works for a fixed curve, twist, fiber, or parameter, but no bound uniform over all parameters is available.
-- **Bounded frontier:** a finite range has been treated; the unbounded tail remains.
+- **Exact claim refuted / identity collapses:** the particular asserted implication is false or the displayed expression is proved to be a tautology. This does not close neighboring constructions.
+- **No independent information in this formulation:** the proposed extra equation is equivalent to the original space-diagonal condition. The variables and parametrization may still reveal a pattern when combined with other information.
+- **Uniformity gap:** the method works for a fixed curve, twist, fiber, or parameter, but no bound uniform over all parameters is currently available. A new uniformity mechanism could revive it.
+- **Bounded frontier:** a finite range has been treated; the unbounded tail remains. The finite-range work can still expose patterns in the tail.
 - **Open / worth preserving:** a real structure or theorem has been obtained, but a further arithmetic step is missing.
 - **Not assessed:** no conclusion should be inferred from absence in this document.
 
 A route can move between categories when a new theorem changes its hypotheses. “Do not repeat” means do not repeat the same mechanism without new input; it does not mean the entire mathematical subject is forbidden.
 
-## A. Specific constructions that are closed or collapse
+## A. Specific claims refuted or exact identities with no extra information
 
 | Mechanism / proposal | Verdict and exact reason | Where the audit lives |
 |---|---|---|
-| Field-uniform necessary conditions derived only from the cuboid equations, Galois invariance, or local behavior | **Closed in this form.** Euler-brick/cuboid analogues over other number fields satisfy the same field-uniform conditions. A viable revision must identify a genuinely ℚ-specific arithmetic step, not just rationality as Galois invariance. | `docs/16` F1; `docs/13`; `docs/14` |
+| Field-uniform necessary conditions derived only from the cuboid equations, Galois invariance, or local behavior | **The universal version is refuted by the comparison examples.** Euler-brick/cuboid analogues over other number fields satisfy the same field-uniform conditions. A viable revision must identify a genuinely ℚ-specific arithmetic step, not just rationality as Galois invariance. | `docs/16` F1; `docs/13`; `docs/14` |
 | Near-miss obstruction statistics intended to exclude the perfect case | **Closed in this form.** The perfect case has obstruction parameter (d=1), which satisfies multiplicative and residue patterns trivially. A new argument must exclude (d=1) for a structural reason other than size. | `docs/16` F2; `docs/14`; `docs/15` |
-| Re-encoding the same rational-point surface by Galois images, Kani gluing, Bianchi forms, (\mathrm{GSp}_4), or related moduli data | **No reduction unless a theorem on the new object is imported.** When its moduli space is (B) or a twist of (B), this is a change of language, not a new constraint. | `docs/16` F4; `docs/19` |
+| Re-encoding the same rational-point surface by Galois images, Kani gluing, Bianchi forms, (\mathrm{GSp}_4), or related moduli data | **No reduction has been obtained by re-encoding alone.** When its moduli space is (B) or a twist of (B), this is a change of language, not a new constraint. | `docs/16` F4; `docs/19` |
 | Direct methods requiring (q>0), a nontrivial étale fundamental group, a dominant self-map, or an Albanese on (B) | **Closed for the stated direct-on-(B) mechanisms** by the established geometry (q=0), (\pi_1=1), and general type. Auxiliary curves over individual fibers are not covered by this exclusion. | `docs/16` F5; `docs/20` |
 | Special-locus arguments based on isogeny, étale correspondence, or octahedral-graph structure | **Insufficient for the global problem as used.** They control closed/special loci, not the generic point of (B). They remain valid for the loci they actually classify. | `docs/16` F6; `docs/03`, `docs/04`, `docs/10`–`docs/12` |
 | Counting estimates with a positive power of the height | **Cannot prove nonexistence.** A bound growing with height does not reach zero. | `docs/16` F7; `docs/18` |
 | Size, radical, height, or abc inequalities that are satisfied by generic points and do not detect the rational Kummer condition | **Size-blind in the tested form.** Such inequalities do not distinguish the Galois/squareclass condition required here. | `docs/16` F8; `docs/18` |
 | Deformation arguments that treat a closed special property as open | **Invalid unless openness is proved.** The orbifold/contact example in the earlier route failed because generic deformation destroys the special contact. | `docs/16` F9; `docs/19` |
 | The proposed genus-five lift by (T_2) with an incorrect multiplier / the resulting earlier quotient decomposition | **Withdrawn.** The reciprocal lift was missed. Use the corrected (T_2)-lift and current (D_8\times C_2) / five-elliptic analysis instead; do not cite the withdrawn no-lift calculation. | `docs/26` §§2.11–2.14; correction propagated to `docs/20`, `docs/27` |
-| The 12-factor (j=128) product as a parity obstruction | **Tautology.** The incidence matrix has rank five over \(\mathbb F_2\), with seven dependencies; the total product cancels. | `docs/21`; `docs/22` |
+| The 12-factor (j=128) product as a parity obstruction | **Tautology in this aggregate identity.** The incidence matrix has rank five over \(\mathbb F_2\), with seven dependencies; the total product cancels. | `docs/21`; `docs/22` |
 | Gaussian cyclic product of the three shared-edge factors | **Tautology.** Their product is (g^6) by cancellation; no new independent square condition remains. | `docs/21`; `docs/25` |
-| The six Pythagorean-scale divisibility conditions as a route to a finite prime-support bound | **Insufficient as derived.** They locate possible prime support and constrain hypotenuse primes, but provide no upper bound on the number or size of support primes. | `docs/23`; `docs/24` |
+| The six Pythagorean-scale divisibility conditions as a route to a finite prime-support bound | **Insufficient as derived so far.** They locate possible prime support and constrain hypotenuse primes, but provide no upper bound on the number or size of support primes. | `docs/23`; `docs/24` |
 | Pairwise cross-products, Jacobi-symbol comparisons, and the tested edge/face cubic-root reflection | **No new support obstruction in the derived forms.** The identities reduce to existing equations, elementary residue conditions, or unit resultants. A different invariant would be needed. | `docs/22`; `docs/23`; `docs/24` |
-| The proposed extra simultaneous-Pythagorean system from the E1 normalization | **Equivalent to the original cuboid system.** The gcd-normalized variables reconstruct the original edges and space diagonal exactly. Keep the normalization as a coordinate tool, not as an independent obstruction. | `docs/26` §2.34 |
+| The proposed extra simultaneous-Pythagorean system from the E1 normalization | **Equivalent to the original cuboid system in the displayed normalization.** The gcd-normalized variables reconstruct the original edges and space diagonal exactly. Keep the normalization as a coordinate tool, not as an independent obstruction. | `docs/26` §2.34 |
 | The tested local (p)-adic boundary-cancellation strategy | **Exhausted in tested form.** Cancellation can occur at the boundary, and for (p\equiv1\pmod8) the relevant local lifts persist to arbitrary order. A new local invariant would be required. | `docs/22`; `docs/23` |
 
 ## B. Methods that are real but blocked by uniformity
@@ -86,4 +86,4 @@ Do not require every exploratory idea to pass all six questions before a small t
 
 ## Current navigation verdict
 
-The map rules out several repeated *mechanisms*, not whole mathematical subjects. The global problem is still open. The strongest current unconditional bottleneck remains the lack of a uniform arithmetic restriction on rational points / twist-prime support; the auxiliary genus-five route has substantial valid generic structure but no uniform specialization theorem. The most useful next work is therefore either (i) a genuinely new uniform arithmetic input, or (ii) a carefully chosen attack on a specific missing uniformity theorem—not another cosmetic reformulation of a route already listed above.
+The map records several repeated mechanisms that have not yet produced the needed conclusion; only exact false claims and tautological identities are genuinely closed. It does not rule out the surrounding mathematical subjects or hidden combinations of these structures. The global problem is still open. The strongest current bottleneck identified by the methods surveyed remains the lack of a uniform arithmetic restriction on rational points / twist-prime support; the auxiliary genus-five route has substantial valid generic structure but no uniform specialization theorem. The most useful next work is to look for new combinations and invariants that the current route map does not anticipate, while using the map only to avoid repeating exact calculations without new input.
