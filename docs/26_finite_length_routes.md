@@ -2659,3 +2659,58 @@ v_p(\rho_n)\ge
 which is at least the coefficient bound used by Cipollini. After \(T=pz\) and multiplication by \(p^3\), the same degree-22 truncation gives the required complete congruence modulo \(p^{20}\) for \(p\ge11\).
 
 This isolates what must actually be checked fibre by fibre: good reduction of the curve and maps, ordinarity, and the two valuations in (2.41.1). The local ramification argument itself is uniform; no separate genus-five analytic proof is needed for each \((m,n)\). If either \(\alpha\)-valuation is below \(-4\), this sufficient condition fails and the prime must be changed or the coefficient estimate sharpened. This is a conditional uniform lemma, not yet a verification that every p-adic fibre in Cipollini's package satisfies (2.41.1). The (71,64) audit verifies it at four primes; the other fibres remain to be checked.
+
+
+### 2.42 Uniform rank facts for the two elliptic quotients
+
+The p-adic fibres use the pair
+\[
+E_{UV}:y^2=x(x+U^2)(x+V^2),\qquad
+E_A:Y^2=(X+U^2)(X+V^2)(X+W^2),
+\]
+where \(U,V,W\) is a primitive Pythagorean triple. Two useful rank facts can be separated from the fibre-by-fibre computations.
+
+**(a) \(E_A(\mathbb Q)\) always has positive rank — known.** Set \(x=X+W^2\). Since \(W^2=U^2+V^2\), this identifies \(E_A\) with
+\[
+E_2:y^2=x(x-U^2)(x-V^2)
+=x(x^2-W^2x+U^2V^2).
+\]
+The point \(P_A=(X,Y)=(0,UVW)\) becomes
+\[
+C=(W^2,UVW)\in E_2(\mathbb Q).
+\]
+It is non-torsion. One direct proof uses the generalized Nagell–Lutz theorem: for an integral equation \(y^2=f(x)\) with \(f\) monic cubic, a torsion point with \(y\ne0\) has \(y\) dividing the discriminant of \(f\). Here
+\[
+\operatorname{disc}(f)=U^4V^4(U^2-V^2)^2.
+\]
+If \(C\) were torsion, then \(UVW\mid U^4V^4(U^2-V^2)^2\). Since \(\gcd(W,UV)=1\), this forces \(W\mid(U^2-V^2)^2\). But \(\gcd(W,U^2-V^2)=1\): any common odd prime would divide both \(U\) and \(V\), contrary to primitivity, and \(W\) is odd. Hence \(W=1\), impossible. Thus \(\operatorname{rank}E_A(\mathbb Q)\ge1\) for every primitive triple.
+
+This is not new: Hellegouarch–Schneps, The Fabric of the Universe (2001), Exercise II(7) in its Pythagorean-triple chapter, states this exact non-torsion problem for \(E_2\) and \(C=(W^2,UVW)\). The generalized Nagell–Lutz divisibility used above is also given there. The point \(Q_A\) from §2.40 at \(T=0\),
+\[
+Q_A=(UV+UW+VW,\ (U+V)(U+W)(V+W)),
+\]
+is a rational half of \(P_A\), hence is itself non-torsion. It is therefore a canonical explicit non-torsion point available on every master fibre; when \(E_A\) has rank one it is a natural generator candidate, although its 2-saturation must still be checked.
+
+**(b) \(E_{UV}(\mathbb Q)_{\rm tors}\cong C_2\times C_4\) for every primitive triple — derived here, novelty unclaimed.** The curve has full rational 2-torsion and
+\[
+R=(UV,UV(U+V)),\qquad 2R=(0,0),
+\]
+so \(R\) has order four. Mazur's classification leaves only \(C_2\times C_4\) or \(C_2\times C_8\). In \(C_2\times C_8\), every point of order four is divisible by two. But \(R\notin2E_{UV}(\mathbb Q)\): the full-2-torsion Kummer criterion would require
+\[
+UV,\quad U(U+V),\quad V(U+V)
+\]
+all to be rational squares. In particular \(UV\) would be a square; since \(\gcd(U,V)=1\), this forces \(U=a^2,V=b^2\). Then
+\[
+W^2=U^2+V^2=a^4+b^4,
+\]
+contradicting Fermat's theorem that \(x^4+y^4=z^2\) has no nonzero integer solutions. Thus \(C_2\times C_8\) is impossible and the torsion subgroup is exactly \(C_2\times C_4\).
+
+A targeted search found adjacent literature on the minus-sign family \(y^2=x(x-U^2)(x-V^2)\), and Cipollini's 2026 paper computes this \(C_2\times C_4\) torsion structure on selected plus-sign fibres. I did not find a source asserting the universal plus-sign statement above. The proof is elementary and no novelty claim is made.
+
+**(c) Any nondegenerate rational point on \(C_{U,V,W}\) forces \(\operatorname{rank}E_{UV}(\mathbb Q)\ge1\).** Such a point gives
+\[
+P_{UV}=(T^2,T y_Uy_V)\in E_{UV}(\mathbb Q),
+\]
+and its three Kummer coordinates are \(T^2,y_U^2,y_V^2\). Hence \(P_{UV}\in2E_{UV}(\mathbb Q)\). For \(T>0\), it is neither \(O\) nor \((0,0)\). Since the torsion subgroup is \(C_2\times C_4\), its doubling image is only \(\{O,(0,0)\}\); therefore \(P_{UV}\) cannot be torsion. This gives rank at least one whenever the first two Pythagorean conditions have a nondegenerate rational solution.
+
+**Consequence for the research route.** Every primitive master fibre already has an explicit non-torsion point on \(E_A\); any actual Euler brick/cuboid point also forces \(E_{UV}\) to have positive rank. Thus a rank-zero calculation on \(E_{UV}\) is a genuine fibre obstruction, while a rank-one calculation on \(E_A\) can use the explicit point \(Q_A\) as a starting generator. These facts do not bound either rank above and do not solve the specialization problem. They do, however, remove repeated torsion calculations for \(E_{UV}\) and give a uniform non-torsion section for \(E_A\).
