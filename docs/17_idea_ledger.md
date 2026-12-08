@@ -251,3 +251,7 @@
 
 | 41 | Dec 8 | Audit the actual Stoll rank threshold on a representative Case-2 cover | determine whether the common-field simplification yields an effective Chabauty curve | for (T=D_{01}-D_{02}), (K=mathbb Q(r)^4), already split over (mathbb Q(q)); each component has a non-torsion section from a rank-one quartic Jacobian over (mathbb Q(q)), so total rank over (mathbb Q(r)) is at least 4 | P / explicit quartic, elliptic surfaces, Shioda–Tate and non-torsion sections | classify the remaining 29 classes by the rank sum of their four components; prioritize a class whose generic sum is below 4 | very high |
 
+
+
+| 42 | Dec 8 | Compute the generic rank of the Case-1 Stoll cover \(T=D_{01}-D_{23}\) | test whether a disjoint-pair covering class meets elliptic Chabauty’s strict rank threshold | the étale algebra is \(\mathbb Q(i)(r)\); after a quadratic-tower decomposition, the Legendre term has rank 0 and its twist \(2(\mu^2+1)\) has rank 1 over \(\mathbb Q(i)(\mu)\), hence the Stoll curve has rank exactly 1 over \(\mathbb Q(i)(r)\) | P / Shioda–Tate upper bounds, two independent geometric sections, Galois eigenspaces, and modular non-torsion certificates | determine whether rational cuboid specializations can have rank jumps; seek a uniform specialization or Selmer bound and compute local images for the relevant covering cosets | very high |
+
