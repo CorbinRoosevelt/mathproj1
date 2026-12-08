@@ -1,89 +1,99 @@
 ---
-title: "Perfect Cuboid Research — Continuity Handoff"
-subtitle: "State of work, mathematical map, verification status, and next actions"
+title: "Perfect Cuboid Research — Clean Continuity Handoff"
+subtitle: "Research state, mathematical map, evidence levels, and next actions"
 date: "8 December 2026"
 ---
 
-# Purpose and instructions to the next research session
+# Purpose
 
-This document is a continuity handoff for a new ChatGPT conversation. It is a map into the repository, not a substitute for checking the repository. The perfect cuboid problem is **not solved**. Treat every claim below as provisional until checked against the linked source, proof, computation, and current CI state.
+This document is intended to seed a fresh ChatGPT research conversation. It is a navigation aid, not a proof and not a substitute for checking the live repository. The perfect cuboid problem remains open: no example is known, and nonexistence has not been proved.
 
-**First actions for the next session**
+**Important notation policy for this handoff:** mathematical expressions are written as plain-text code blocks, not TeX. This is deliberate: the previous PDF build failed because Pandoc interpreted TeX fragments in prose as math mode. Keep future edits in this plain-text style unless the PDF pipeline is separately tested with a dedicated math renderer.
 
-1. Read the repository at the current branch head, not just this PDF. Start with `docs/20_status.md`, `docs/26_finite_length_routes.md`, `docs/27_research_operating_system.md`, `docs/28_route_map.md`, `docs/29_quarter_triangle_external_audit.md`, and `docs/17_idea_ledger.md`.
-2. Inspect recent commits, open issues/PRs, workflow runs, source archives, and companion scripts before proposing a “new” idea. Search by equations, curve models, parameter pairs, and map formulas, not only by project title.
-3. Challenge this handoff and prior assistant conclusions. Re-derive identities and signs; look for hidden assumptions, degenerate cases, duplicate arguments, and overlooked prior art.
-4. Keep the distinctions explicit: (a) mathematical proof, (b) Lean source, (c) successful Lean build, (d) CI result, (e) finite computation, and (f) literature novelty. None implies all the others.
-5. Do not declare a route dead unless the exact family and hypotheses are proved impossible. Preserve unresolved variants in the idea ledger.
+# 1. The problem and base parametrization
 
-# 1. The problem
+Find positive integers a,b,c,x,y,z,w satisfying:
 
-A perfect cuboid would be a rectangular box with integer edges, face diagonals, and space diagonal. Find positive integers (a,b,c,x,y,z,w) satisfying
+```text
+a^2 + b^2 = x^2
+a^2 + c^2 = y^2
+b^2 + c^2 = z^2
+a^2 + b^2 + c^2 = w^2
+```
 
-$$
-a^2+b^2=x^2,\
-a^2+c^2=y^2,\
-b^2+c^2=z^2,\
-a^2+b^2+c^2=w^2.
-$$
+A standard primitive Pythagorean parametrization is:
 
-No perfect cuboid is known, and nonexistence has not been proved. Do not present computational searches or partial descent results as a solution.
+```text
+U = m^2 - n^2
+V = 2mn
+W = m^2 + n^2
+gcd(m,n) = 1
+m,n have opposite parity
+U^2 + V^2 = W^2
+```
 
-A standard primitive Pythagorean parametrization is
+The project studies rational/integer parameters T for which T^2+U^2, T^2+V^2, and T^2+W^2 are squares, together with related squareclass, twist, elliptic-curve, and height conditions. These are tools for organizing constraints, not a solution.
 
-$$
-U=m^2-n^2,\\quad V=2mn,\\quad W=m^2+n^2,
-$$
-
-with (gcd(m,n)=1) and (m,n) of opposite parity. It gives (U^2+V^2=W^2). Several project routes study rational/integer (T) for which (T^2+U^2), (T^2+V^2), and (T^2+W^2) are squares, or satisfy related squareclass/twist conditions. The associated curve and its elliptic quotients are a way to organize constraints, not a proof by themselves.
-
-# 2. Current repository state
+# 2. Repository and live-state instructions
 
 - Repository: https://github.com/CorbinRoosevelt/mathproj1
 - Working branch: `ccr-92cf07cd-v02ct4`
-- Branch head checked on 8 Dec 2026: `63ee41d7a235e5f34bf6de6a12d18222b1d77fac`
-- Latest commit: [Tabulate double-angle curves for terminal height fibers](https://github.com/CorbinRoosevelt/mathproj1/commit/63ee41d7a235e5f34bf6de6a12d18222b1d77fac)
+- The handoff source is `docs/30_research_handoff.md`.
+- Recheck the live branch head, recent commits, open issues/PRs, and workflow runs before relying on any snapshot below.
 
-## CI status at that head
+Read these project documents first:
 
-The push-triggered **Lean Action CI run 48163577253 failed**. The Lean build step itself completed successfully. The failure occurred in `leanprover-community/docgen-action@v1`: multiple `srcUri.github` targets failed with `resource exhausted (error code: 12, not enough memory)`. This is a documentation-generation resource failure, not evidence that the Lean source failed to compile. Equally, do not call the whole workflow green. Recheck the latest run before making any current CI claim.
+1. `docs/20_status.md`
+2. `docs/26_finite_length_routes.md`
+3. `docs/27_research_operating_system.md`
+4. `docs/28_route_map.md`
+5. `docs/29_quarter_triangle_external_audit.md`
+6. `docs/17_idea_ledger.md`
 
-# 3. Main repository documents
+Do not assume this list is exhaustive. Search the repository, archives, and companion scripts by equations, curve models, parameter pairs, and explicit map formulas—not only by project title.
 
-Read these in conjunction, and check their latest contents:
+## Evidence standards
 
-- `docs/20_status.md` — current project status and consolidated claims.
-- `docs/26_finite_length_routes.md` — detailed finite-length route work; §2.45 onward contains the fifth quotient, double-angle pair model, height/divisor discussion, common-twist rigidity, fourth pair-descent map, and terminal curve table.
-- `docs/27_research_operating_system.md` — research methodology, audits, bottleneck checks, and safeguards against circular reformulations.
-- `docs/28_route_map.md` — route overview and external finite-fiber data.
-- `docs/29_quarter_triangle_external_audit.md` — quarter-character/Gaussian audit and twist rigidity.
-- `docs/17_idea_ledger.md` — dated idea ledger; preserve unresolved ideas and negative results here.
+Keep these categories separate:
 
-Earlier documents contain substantial relevant history; use the repository index and links rather than assuming the six files above are exhaustive.
+- Mathematical proof, with exact hypotheses.
+- Lean source code.
+- Successful local Lean build.
+- Successful CI run, including which job and commit.
+- Finite computation, with reproducible script/certificate.
+- Literature and novelty audit.
 
-# 4. Elliptic-curve and quotient framework
+None of these automatically implies the others. A source scan is not a build. A finite search is not a uniform theorem. An isogeny is not a new independent rank factor. A workflow failure in documentation generation is not evidence of a Lean compilation failure.
 
-The project has studied elliptic maps/factors associated with the pairs ((U,V)), ((U,W)), and ((V,W)), as well as two further models commonly denoted (E_A) and (E_B). These maps should not be counted as independent rank factors without checking isogenies and the actual Jacobian decomposition.
+# 3. Elliptic curves and the fifth quotient
 
-The fifth quotient is
+The project studies pair curves for (U,V), (U,W), and (V,W), along with models E_A and E_B. Do not count these as independent rank contributions without checking isogenies and the actual Jacobian decomposition.
 
-$$
-E_B:\\quad Y^2=R(R+U^4)(R+V^4).
-$$
+The fifth quotient is:
 
-It is 2-isogenous to the pair-curve model
+```text
+E_B: Y^2 = R(R + U^4)(R + V^4)
+```
 
-$$
-E_*:\\quad y^2=x\bigl(x+(2UV)^2\bigr)(x+W^4).
-$$
+It is 2-isogenous to:
 
-Writing (A=2UV), (B=W^2), this is (y^2=x(x+A^2)(x+B^2)). Isogenous elliptic curves over (mathbb Q) have the same Mordell–Weil rank. Thus a pair-curve rank computation may inform (E_B), but the isogenous model is not an additional independent rank contribution.
+```text
+E_*: y^2 = x(x + (2UV)^2)(x + W^4)
+```
 
-## Eight terminal fibers: explicit (E_*) parameters
+Set A=2UV and B=W^2. Then E_* has the form:
 
-These are the exact ((A,B)=(2UV,W^2)) values tabulated in the latest project commit. **Their ranks have not been certified in the audited state described here.** Do not infer rank from the table.
+```text
+y^2 = x(x + A^2)(x + B^2)
+```
 
-| ((m,n)) | (A=2UV) | (B=W^2) |
+Isogenous elliptic curves over Q have the same Mordell-Weil rank. E_* is an alternative model of E_B, not an independent rank factor.
+
+## Eight terminal fibers and E_* parameters
+
+The following parameter values were tabulated in the project. Their E_* / E_B ranks were not certified in the audited state summarized here. Do not infer ranks from these numbers.
+
+| (m,n) | A = 2UV | B = W^2 |
 |---|---:|---:|
 | (38,29) | 2,658,024 | 5,221,225 |
 | (41,18) | 4,005,864 | 4,020,025 |
@@ -94,163 +104,192 @@ These are the exact ((A,B)=(2UV,W^2)) values tabulated in the latest project com
 | (92,13) | 39,683,280 | 74,528,689 |
 | (100,59) | 153,848,400 | 181,737,361 |
 
-**Highest-value immediate test:** certify ranks or at least rigorous 2-Selmer upper bounds for these eight (E_*) curves. Rank zero would exclude a fiber. A proven rank-one upper bound might yield an additional scalar height equation. A mere point/rank lower bound does not exclude anything. Use independently checkable descent certificates where possible.
+**Highest-value immediate computation:** obtain rigorous rank or 2-Selmer upper-bound certificates for these eight E_* curves. Rank zero would exclude a fiber. A proven rank-one upper bound may yield an additional scalar height equation. A mere rank lower bound or a point found on the curve does not exclude a fiber. Save scripts and independently checkable certificates.
 
-# 5. Fifth quotient, descent, and height facts
+# 4. Uniform fourth pair-descent map
 
-The fifth quotient and its isogenous pair model provide a bridge to existing pair-curve machinery. They do not automatically provide a new independent obstruction.
+Suppose rational quantities satisfy:
 
-A uniform fourth pair-descent identity has been derived. Suppose
+```text
+R^2 = M^2 + U^2 e^2
+S^2 = M^2 + V^2 e^2
+H^2 = M^2 + W^2 e^2
+W^2 = U^2 + V^2
+```
 
-$$
-R^2=M^2+U^2e^2,\\quad
-S^2=M^2+V^2e^2,\\quad
-H^2=M^2+W^2e^2,\\quad W^2=U^2+V^2.
-$$
+Define:
 
-Set
+```text
+M* = U V W^2 e^2
+e* = M H
+R* = U V (2M^2 + W^2 e^2)
+H* = W^2 R S
+```
 
-$$
-M^*=UVW^2e^2,\\quad e^*=MH,
-$$
-$$
-R^*=UV(2M^2+W^2e^2),\\quad H^*=W^2RS.
-$$
+Then the derived identities are:
 
-Then
+```text
+(M*)^2 + (2UV)^2 (e*)^2 = (R*)^2
+(M*)^2 + W^4 (e*)^2 = (H*)^2
+```
 
-$$
-(M^*)^2+(2UV)^2(e^*)^2=(R^*)^2,
-$$
-$$
-(M^*)^2+W^4(e^*)^2=(H^*)^2.
-$$
+The second identity follows from:
 
-The second identity uses
+```text
+R^2 S^2
+ = (M^2 + U^2 e^2)(M^2 + V^2 e^2)
+ = M^2 H^2 + U^2 V^2 e^4
+```
 
-$$
-R^2S^2=(M^2+U^2e^2)(M^2+V^2e^2)
-      =M^2H^2+U^2V^2e^4.
-$$
+This gives a uniform rational-solution implication to the pair (2UV,W^2), subject to precise nondegeneracy hypotheses. It is an algebraic descent target. Since the corresponding elliptic curve is isogenous to E_B, do not present it as an independent elliptic rank factor.
 
-This gives a uniform rational-solution implication to the pair ((2UV,W^2)), subject to precise nondegeneracy hypotheses. It is an algebraic descent target, but because its elliptic curve is isogenous to (E_B), it must not be sold as an independent elliptic rank factor. Formalize the map in Lean, state all hypotheses, handle zero/degenerate cases, and test the eight terminal pairs.
+Next proof obligations:
+- Formalize the map in Lean with exact hypotheses.
+- Handle zero and degenerate cases explicitly.
+- Prove both identities, not merely test examples.
+- Add tests for the eight terminal parameter pairs.
+- Determine whether the image condition genuinely strengthens the known descent.
 
-## Divisors and heights
+# 5. Divisors and heights
 
-In the genus-five model under discussion, the three pair maps and (E_A) pull back elliptic origins to (D_\infty), while the fifth quotient pulls back its origin to (D_0). The function divisor is
+In the genus-five model under discussion, the three pair maps and E_A pull back elliptic origins to D_infinity, while the fifth quotient pulls its origin back to D_zero. The function divisor is:
 
-$$
-\\operatorname{div}(T)=D_0-D_\infty,
-$$
+```text
+div(T) = D_zero - D_infinity
+```
 
-so (D_0) and (D_\infty) are linearly equivalent. Compatible global height functions therefore differ by bounded terms. Under the local Weil-function convention (lambda_{\mathrm{div}(f),v}=-\log|f|_v), the fifth-versus-pair local correction is
+Thus D_zero and D_infinity are linearly equivalent. Compatible global height functions differ by bounded terms.
 
-$$
--\log|T(P)|_v+O_v(1).
-$$
+Under the local Weil-function convention lambda_div(f),v = -log|f|_v, the fifth-versus-pair local correction is:
 
-This is a height bridge, not automatically an independent (p)-adic equation. The next proof obligation is to construct the actual height/Kummer state and prove that the new condition is independent of existing ones, rather than a reformulation.
+```text
+-log|T(P)|_v + O_v(1)
+```
+
+This is a height bridge, not automatically an independent p-adic equation. The key next obligation is to construct the actual height/Kummer state and prove that the new condition is independent of existing ones rather than a reformulation.
+
+For every proposed transformation, audit: symmetry, dimension/genus, rank, torsion, local conditions, squareclasses, heights, Kummer maps, and whether the map is invertible, finite-to-one, a quotient, an isogeny, or only a reparameterization.
 
 # 6. Common twist rigidity
 
-The external `TwistRigidity` work gives a rational descent statement: a common positive rational squareclass shared by four sums of a rational triple must be trivial. A project corollary is:
+The external TwistRigidity work gives a rational descent statement: a common positive rational squareclass shared by four sums of a rational triple must be trivial.
 
-If (U^2+V^2=W^2) and (T^2+U^2), (T^2+V^2), (T^2+W^2) all lie in one positive rational squareclass (k), then (k) is trivial.
+A project corollary is:
 
-Scope matters. This does **not** show that independently twisted equations have trivial twists, bound the relevant elliptic ranks, or exclude rational points on the untwisted genus-five curve. Inspect the exact Lean theorem and hypotheses before relying on it.
+If U^2+V^2=W^2 and T^2+U^2, T^2+V^2, and T^2+W^2 all lie in one positive rational squareclass k, then k is trivial.
 
-# 7. Quarter-triangle / Gaussian route audit
+Scope limitations:
+- This does not show that independently twisted equations have trivial twists.
+- It does not bound the relevant elliptic ranks.
+- It does not exclude rational points on the untwisted genus-five curve.
+- Inspect the exact Lean theorem and hypotheses before relying on it.
 
-A checked identity is
+External Lean repository: https://github.com/yachi/lean-playground
 
-$$
-W_1=(e+a)(g+e)(d+a)(g+d),
-$$
-$$
-2W_1=(de+ag)(a+d+e+g)^2.
-$$
-
-In the quarter case (de+ag=2k_1m^2), hence
-
-$$
-W_1=k_1m^2(a+d+e+g)^2.
-$$
-
-Therefore this squareclass consequence follows from elementary identities already in the setup; it is not an independent obstruction. Gaussian factorization remains a useful encoding, but the norm calculation recovers existing relations. The conjugated/unconjugated Gaussian-product comparison remains unresolved. Do not discard the whole Gaussian route; only the checked norm/squareclass consequence has been shown redundant.
-
-# 8. External work and prior-art checkpoints
-
-## Lean playground
-
-External repository: https://github.com/yachi/lean-playground
-
-Snapshot previously inspected: commit `fa9f1abf44db835b54667120a3c545a7eb2c30e7`.
+Previously inspected snapshot: commit `fa9f1abf44db835b54667120a3c545a7eb2c30e7`.
 
 Relevant files:
-
 - `LeanPlayground/PerfectCuboid/FiberList.lean`
 - `LeanPlayground/PerfectCuboid/Kubert.lean`
 - `LeanPlayground/PerfectCuboid/TwistRigidity.lean`
 - `LeanPlayground/PerfectCuboid/TwistTwo.lean`
 - `LeanPlayground/PerfectCuboid/QuarterCharacters.lean`
 
-No `sorry`, `admit`, or `axiom` was found in the two inspected files `TwistRigidity.lean` and `TwistTwo.lean`. That source scan does not establish a successful build of the external repository. The commits adding the 91-fiber list and fifth-quotient isogeny had cancelled CI runs; later runs did not rebuild unchanged files. Treat this as source-level/manual audit, not CI-certified theorem, unless reverified.
+No sorry/admit/axiom was found in the two inspected files TwistRigidity.lean and TwistTwo.lean. That source scan does not establish a successful build of the external repository. The commits adding the 91-fiber list and fifth-quotient isogeny had cancelled CI runs; later runs did not rebuild unchanged files. Treat this as source-level/manual audit, not CI-certified theorem, unless reverified.
 
-The external README reports 91 finite fiber exclusions: 41 via ((V,W)), 21 via ((U,W)), 24 via ((U,V)), 2 via the fifth quotient's isogenous pair ((2UV,W^2)), and 3 via the fifth quotient itself. It also reports PARI/GP rank zero for Kubert/fifth quotient on 112 of 331 Pythagorean fibers with (m\leq40). These are finite computations/exclusions, not a uniform theorem. Overlap with Cipollini's 968 fibers has not been independently audited.
+# 7. Finite-fiber data and literature checkpoints
 
-Direct fifth-quotient cases listed externally: ((m,n)=(14,5),(30,7),(39,38)). Isogenous pair cases: ((19,2),(31,12)), with ((2UV,W^2)=(54264,133225)) and ((1215696,1221025)).
+The external README reports 91 finite fiber exclusions:
+- 41 via (V,W)
+- 21 via (U,W)
+- 24 via (U,V)
+- 2 via the fifth quotient's isogenous pair (2UV,W^2)
+- 3 via the fifth quotient itself
 
-## Cipollini paper
+It also reports PARI/GP rank zero for the Kubert/fifth quotient on 112 of 331 Pythagorean fibers with m <= 40. These are finite computations/exclusions, not a uniform theorem. Overlap with Cipollini's 968 fibers has not been independently audited.
 
-Preprint: https://arxiv.org/abs/2609.14526
+Direct fifth-quotient cases listed externally: (m,n)=(14,5), (30,7), (39,38).
 
-The previously inspected version explicitly uses (E_B) for rank-zero exclusions at ((m,n)=(80,33)) and ((94,93)), with higher 2-isogeny descent, torsion checks, and a 3-adic valuation argument. This corrects an earlier mistaken impression that the fifth quotient was absent from terminal exclusions.
+Isogenous pair cases: (19,2) and (31,12), with respective (2UV,W^2) values:
+- (54264,133225)
+- (1215696,1221025)
+
+Cipollini preprint: https://arxiv.org/abs/2609.14526
+
+The previously inspected version explicitly uses E_B for rank-zero exclusions at (m,n)=(80,33) and (94,93), with higher 2-isogeny descent, torsion checks, and a 3-adic valuation argument. This corrects an earlier mistaken impression that the fifth quotient was absent from terminal exclusions.
 
 Eight rank-one height/Kummer fibers displayed in the paper:
 
-$$
-(38,29),(41,18),(64,49),(64,55),
-(73,64),(74,3),(92,13),(100,59).
-$$
+```text
+(38,29), (41,18), (64,49), (64,55),
+(73,64), (74,3), (92,13), (100,59)
+```
 
-The displayed rank-one table does not state the (E_B) rank on these eight. Inspect the paper's companion scripts and determine exactly what “full-five 2-descent” includes before counting any fifth-quotient Kummer information as new. Do not double-count.
+The displayed rank-one table does not state the E_B rank on these eight. Inspect the paper's companion scripts and determine exactly what “full-five 2-descent” includes before counting any fifth-quotient Kummer information as new. Avoid double-counting.
 
-# 9. Research routes: what has and has not been achieved
+# 8. Quarter-triangle / Gaussian route audit
 
-| Route | What is established in the audited notes | What remains |
+A checked identity is:
+
+```text
+W1 = (e+a)(g+e)(d+a)(g+d)
+2W1 = (de+ag)(a+d+e+g)^2
+```
+
+In the quarter case, de+ag=2 k1 m^2, hence:
+
+```text
+W1 = k1 m^2 (a+d+e+g)^2
+```
+
+This squareclass consequence follows from elementary identities already in the setup; it is not an independent obstruction. Gaussian factorization remains a useful encoding, but the norm calculation recovers existing relations.
+
+The conjugated/unconjugated Gaussian-product comparison remains unresolved. Do not discard the whole Gaussian route; only the checked norm/squareclass consequence has been shown redundant.
+
+# 9. Route status and remaining work
+
+| Route | Established in the audited notes | Still open |
 |---|---|---|
 | Pair elliptic quotients | Useful maps and finite rank-zero exclusions | Uniform control of all fibers; verify independence |
-| Fifth quotient (E_B) | Explicit model and 2-isogenous pair model | Rank/Selmer certificates on eight terminal fibers; determine whether prior descent already includes it |
-| Fourth pair descent | Uniform algebraic identities | Lean formalization with exact hypotheses; test terminal cases; assess genuine strength |
-| Heights/divisors | Divisor relation and bounded global height bridge | Independent Kummer/height condition, not just another coordinate description |
-| Common twist rigidity | Common positive rational squareclass is trivial under stated setup | Broader independently twisted setting and connection to global obstruction |
-| Quarter/Gaussian | Exact norm identity and audit of one redundant squareclass consequence | A genuinely new invariant from conjugated/unconjugated products |
+| Fifth quotient E_B | Explicit model and 2-isogenous pair model | Rank/Selmer certificates on eight terminal fibers; determine whether prior descent already includes it |
+| Fourth pair descent | Uniform algebraic identities | Lean formalization, exact hypotheses, terminal tests, genuine-strength assessment |
+| Heights/divisors | Divisor relation and bounded global height bridge | Independent Kummer/height condition, not another coordinate description |
+| Common twist rigidity | Common positive rational squareclass is trivial under stated setup | Broader independently twisted setting and global obstruction |
+| Quarter/Gaussian | Exact norm identity and audit of one redundant consequence | New invariant from conjugated/unconjugated products |
 | Finite fiber tables | Reported external finite exclusions/computations | Independently verify certificates and overlap; derive uniform finite reduction |
 
 # 10. Prioritized next actions
 
-1. **Revalidate the live state.** Check branch head, docs, commit history, issues/PRs, archives, and CI. The branch may have advanced since the snapshot in this handoff.
-2. **Diagnose the eight (E_*) curves.** Compute/certify rank and 2-Selmer upper bounds, prioritize rank zero, and save reproducible certificates/scripts.
-3. **Inspect Cipollini companion scripts.** Establish whether the “full-five 2-descent” already contains (E_B) Kummer conditions. Audit the overlap between the 91 external exclusions and Cipollini's 968 fibers.
-4. **Formalize the fourth pair map.** Include all nondegeneracy hypotheses, prove both identities, and add examples for the eight terminal parameter pairs.
-5. **Compare height/Kummer data.** Write the actual linear forms, local conditions, and Kummer maps for (E_B/E_*) next to the existing two rank-one height equations. Test independence explicitly.
-6. **Seek a uniform finite reduction.** The goal is a theorem reducing all possible cuboids to a finite certified set, not a growing list of individually eliminated parameters.
-7. **Revisit Gaussian work only with a new invariant.** The checked norm consequence is redundant; a new route must produce information not implied by the existing relations.
+1. Revalidate the live state: branch head, docs, commits, issues/PRs, archives, companion scripts, and CI.
+2. Diagnose the eight E_* curves. Prioritize rigorous rank-zero or 2-Selmer upper-bound certificates; preserve scripts and certificates.
+3. Inspect Cipollini's companion scripts. Establish whether “full-five 2-descent” already contains E_B Kummer conditions.
+4. Audit overlap between the 91 external exclusions and Cipollini's 968 fibers.
+5. Formalize the fourth pair map in Lean, including all nondegeneracy hypotheses and zero cases.
+6. Compare the actual E_B/E_* height and Kummer data against the existing two rank-one height equations. Test independence explicitly.
+7. Seek a uniform finite reduction: a theorem reducing all possible cuboids to a finite certified set, not an indefinitely growing list of individually eliminated parameters.
+8. Revisit Gaussian work only if a new invariant can be extracted. The checked norm consequence is redundant, but the conjugated/unconjugated comparison remains open.
 
-# 11. Method safeguards
+# 11. Research operating rules
 
-For every claimed result, record: exact hypotheses; proof source; Lean formalization status; exact successful build/CI status; computational certificate and reproducibility; literature/prior-art status; remaining gap.
+For every claimed result, record:
+- Exact hypotheses.
+- Proof source.
+- Lean formalization status.
+- Exact successful build/CI status and commit.
+- Computational certificate and reproducibility.
+- Literature/prior-art status.
+- Remaining gap.
 
-For every transformation, ask what it preserves: dimension/genus, rational-point correspondence, rank, torsion, local conditions, squareclasses, symmetries, and heights. State whether it is invertible, finite-to-one, a quotient, an isogeny, or merely a reparameterization. A transformation is useful only if it removes a real obstruction: fewer independent variables, lower genus/rank, a stronger invariant, a smaller certified search, a usable descent, or a stronger theorem.
+For every transformation, ask what it preserves and what it reduces. A useful transformation should remove a real obstruction: fewer independent variables, lower genus/rank, a stronger invariant, a smaller certified search, a usable descent, or a stronger theorem.
 
-Keep small falsifiable checkpoints. Re-derive identities and check signs, conjugations, and degenerate cases. Computation is an error detector, not a proof. Avoid infinite case-by-case strategies when a finite-length theorem may exist. Do not optimize a single productivity metric at the expense of mathematical judgment.
+Keep small falsifiable checkpoints. Re-derive identities; check signs, conjugations, and degenerate cases. Computation is an error detector, not a proof. Avoid infinite case-by-case strategies when a finite-length theorem may exist. Do not optimize one productivity metric at the expense of mathematical judgment. Do not discard a route unless its exact family and hypotheses have been rigorously shown impossible.
 
 # 12. Useful links
 
 - Main repository: https://github.com/CorbinRoosevelt/mathproj1
 - Working branch: https://github.com/CorbinRoosevelt/mathproj1/tree/ccr-92cf07cd-v02ct4
-- Latest commit at handoff: https://github.com/CorbinRoosevelt/mathproj1/commit/63ee41d7a235e5f34bf6de6a12d18222b1d77fac
-- Detailed finite-length routes: https://github.com/CorbinRoosevelt/mathproj1/blob/ccr-92cf07cd-v02ct4/docs/26_finite_length_routes.md
+- Finite-length routes: https://github.com/CorbinRoosevelt/mathproj1/blob/ccr-92cf07cd-v02ct4/docs/26_finite_length_routes.md
+- Research operating system: https://github.com/CorbinRoosevelt/mathproj1/blob/ccr-92cf07cd-v02ct4/docs/27_research_operating_system.md
 - Route map: https://github.com/CorbinRoosevelt/mathproj1/blob/ccr-92cf07cd-v02ct4/docs/28_route_map.md
 - Quarter-triangle audit: https://github.com/CorbinRoosevelt/mathproj1/blob/ccr-92cf07cd-v02ct4/docs/29_quarter_triangle_external_audit.md
 - External Lean repository: https://github.com/yachi/lean-playground
@@ -258,4 +297,4 @@ Keep small falsifiable checkpoints. Re-derive identities and check signs, conjug
 
 ---
 
-**Handoff principle:** inherit the repository's evidence, not the previous assistant's confidence. Recheck the mathematics, archives, code, and CI before extending any claim.
+**Handoff principle:** inherit the repository's evidence, not the previous assistant's confidence. Recheck mathematics, archives, code, and CI before extending any claim.
