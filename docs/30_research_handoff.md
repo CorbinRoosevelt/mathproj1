@@ -606,3 +606,32 @@ Important status boundaries:
 - The external congruent-number/quarter-triangle project is a distinct but relevant route. Asiryan's published rank-at-least-two theorem is stated unconditionally in the paper; the external Lean repository's alternative Kummer branch still has an open QuarterFree hypothesis. Do not confuse the paper's theorem with that incomplete formalization.
 
 **Snapshot and reading rule.** This handoff is a navigation document, not a substitute for the source proofs. Sections 13.1–13.11 are the current-state supplement and take precedence over older chronological route summaries in §§1–12 if wording differs. For a new session, read this document first, then follow the read-in order in §2 and inspect the source files relevant to the chosen claim. Revalidate the branch head and CI before making new assertions.
+
+## 13.12 Congruent-number rank, quarter triangles, and the open compatibility condition
+
+The external congruent-number branch is a separate route, but it is important prior art and should not be rediscovered. Asiryan's published theorem (arXiv:2610.10643v1) states unconditionally that the three points associated to any positive cuboid configuration on a congruent-number curve generate a subgroup of rank at least two. This is a necessary condition, not an exclusion of rank-two configurations. The converse between positive configurations and rational cuboids is attributed to Paulsen–West, Proposition 3.1.
+
+The external Lean repository has a separate Kummer/2-descent route. Its rank-one reduction leaves a QuarterFree hypothesis open; that incomplete formalization is not the proof of Asiryan's unconditional published theorem. The same external project proves the quarter-triangle parametrization: for coprime opposite-parity m>n>0, a Pythagorean triangle is a quarter triangle exactly when m, m-n, and m+n are all squares. The explicit example (49,1200,1201) shows quarter triangles exist in general.
+
+For a cuboid, the three derived Pythagorean triples are:
+```
+(ag, bc, de), (bg, ac, df), (cg, ab, ef).
+```
+The exact gcd profile and coupled Kummer equations are in docs/29 §§3.1–3.5. A useful rank-one configuration compatibility is:
+```
+t1*t2 + t1*t3 + t2*t3 = 1,
+Z = (1 - t1*t2)/(t1+t2) must be a rational square.
+```
+In the T3-quarter orientation, the parameters are:
+```
+t1 = (m1-n1)/(m1+n1),
+t2 = n2/m2,
+t3 = ((r-s)/(r+s))^2.
+```
+The resulting explicit Z expression is in docs/29 §3.6. A bounded search found nine parameter matches satisfying the earlier pairwise conditions, but none of their four distinct Z values was a rational square. This is finite diagnostic evidence only: the search does not bound the unrestricted parameters and is not a theorem.
+
+The exact gcd audit also proves that all three derived triangles cannot simultaneously be quarter triangles: their square conditions would force abcg to be a square, contradicting that the associated congruent number is not a square. This does not rule out the rank-one pattern, which currently forces at least one quarter condition, not all three. The open target “no derived triangle of a perfect cuboid is a quarter triangle” (Theorem K in the external project) remains open; do not claim it is necessary for every possible cuboid proof.
+
+The type-A-box / Sharipov third-polynomial correspondence in docs/29 §4 is a nearby but distinct Diophantine branch. It is an equivalence with an auxiliary face-box problem, not a perfect-cuboid exclusion; existence of type-A boxes remains open. Likewise, the checked quarter/Gaussian norm identity in docs/29 §5 is redundant, while the conjugated-versus-unconjugated Gaussian product comparison remains unresolved.
+
+External source and formalization caveats: https://github.com/yachi/lean-playground. The external Lean repository has not been independently built in this project. Read docs/29 in full before extending this route; it contains the exact formulas, counterexamples to overly weak conditions, and the current task list.
