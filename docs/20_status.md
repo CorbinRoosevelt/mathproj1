@@ -138,3 +138,6 @@ makes the normalized exceptional cover split above \(P_0\). Thus all 31 nonzero 
 
 
 A further arithmetic simplification: all quartic étale algebras arising from the 90 Stoll representations are contained in the single field \(L=\mathbb Q(i,\sqrt\kappa)\). This follows because every conic coefficient has squareclass in \(\langle-1,\kappa\rangle\), using that \(1\pm\kappa\) are rational squares. Thus the genus-one curves are all defined over subfields of one biquadratic extension per parameter; only the rank/Selmer analysis remains. See docs/26 §2.29.
+
+
+A concrete Stoll Case-2 cover \(T=[D_{01}-D_{02}]\) has split étale algebra \(\mathbb Q(q)^4\), but its four genus-one components are two copies each of elliptic curves \(E_+,E_-\) of generic rank one over \(\mathbb Q(q)\). The total rank is exactly four, so Stoll's strict rank-\(<4\) condition fails generically for this \(T\), and by specialization for all but finitely many rational parameters. See docs/26 §2.30. This is a negative result for one cover, not for the entire covering collection.
