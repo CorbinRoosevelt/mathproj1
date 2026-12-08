@@ -3056,3 +3056,29 @@ The torsion of \(E_*\) is exactly \(C_2\times C_4\). It has full rational 2-tors
 More explicitly, with \(a=2UV\), \(b=W^2\), the point \(R=(ab,ab(a+b))\) has order four and \(2R=(0,0)\). Since the torsion group is \(C_2\times C_4\), this identifies \(2E_*(\mathbb Q)_{\rm tors}=\{O,(0,0)\}\). But (2.46.1) is positive and nonzero for \(T\ne0\), so \(\psi(P_B)\) is non-torsion. This independently checks the fifth-factor rank contribution.
 
 **Use and limitation.** The isogenous pair model is useful because it can be fed directly into the existing IsSol/pair-curve rank-zero machinery. If \(E_*(\mathbb Q)\) has rank zero on a particular fiber, the fiber is excluded immediately. This is not a sixth independent factor: \(E_*\) is isogenous to \(E_B\), so it contributes the same Mordell–Weil rank. Its pullback identity divisor under \(\psi\circ\phi_B\) is \(2D_0\sim2D_\infty\), consistent with §2.45.
+
+
+### 2.47 No nontrivial common twist on a Pythagorean fiber
+
+The twist-rigidity lemma audited in docs/29 has an immediate corollary for the master genus-five family. Suppose \(U,V,W\in\mathbb Q_{>0}\) satisfy \(U^2+V^2=W^2\), and for some \(T\in\mathbb Q\) the three quantities
+\[
+T^2+U^2,\qquad T^2+V^2,\qquad T^2+W^2
+\]
+all lie in one positive rational squareclass \(k\). Then \(k\) is the trivial squareclass.
+
+Indeed, write
+\[
+T^2+U^2=k r^2,\quad
+T^2+V^2=k s^2,\quad
+T^2+W^2=k t^2.
+\]
+Apply the rational twist-rigidity theorem to the four sums associated to the triple \((T,U,V)\):
+\[
+\begin{array}{ll}
+T^2+U^2=kr^2, & T^2+V^2=ks^2,\\
+U^2+V^2=W^2, & T^2+U^2+V^2=T^2+W^2=kt^2.
+\end{array}
+\]
+Three sums have coefficient \(k\), and the remaining sum has coefficient \(1\); hence \(k\in\mathbb Q^{\times2}\). If \(T=0\), the same conclusion follows immediately from \(U^2=kr^2\).
+
+Thus the genus-five fiber has no rational point on a nontrivial **common quadratic twist** of its three square conditions. This does not say that three independently twisted equations have trivial twists, and it does not bound ranks or exclude rational points on the untwisted curve. It is a useful restriction on any route that tries to introduce a single common twist parameter for all three \(T^2+d_i^2\).
