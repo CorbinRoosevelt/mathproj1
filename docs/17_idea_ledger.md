@@ -219,3 +219,7 @@
 
 | 33 | Dec 8 | Stoll orbit-rank preflight | check whether the known rational point forces the genus-five Jacobian rank to be at least five | the distinguished point above \(O\) has an 8-point \(A_{\rm diag}\)-orbit equal to the branch divisor; its images on four character elliptics are branch 2-torsion and on \(E_A\) are \(\pm T\) of order four; hence all five elliptic-factor images are torsion | P / orbit and torsion images determined | exploit the absence of Stoll's usual automatic rank lower bound, while recognizing that non-torsion Mordell–Weil generators must be obtained separately | high |
 
+
+
+| 34 | Dec 8 | Determine the four diagonal twist classes | use the rational branch point to normalize the character quotient functions | local parameters \(s=-x/y\) at \(O\), \(u=1/z\) at \(P_0\) give \(t-t_*=-2y(T)u^2+O(u^4)\); rationality of \(dt/Y_i\) forces \(d_i\equiv-8y(T)/F_i'(t_*)\), hence \((d_0,d_1,d_2,d_3,d_4)=(-\kappa,-1,-1,-\kappa,1)\) in squareclasses | P / explicit local expansion and all five twists; canonical model fully explicit | now verify the canonical model independently from the group action and use its conics to build Stoll's étale double covers | very high |
+
