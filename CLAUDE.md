@@ -1,20 +1,19 @@
 # Perfect cuboid project: standing instructions
 
-Goal: decide whether a perfect cuboid exists. Only work that could settle **all cases at once** is worth doing.
+Goal: decide whether a perfect cuboid exists. Keep the global goal in view, but intermediate work is worthwhile when it has a credible path to the goal, tests an important uncertainty, or produces reusable mathematics.
 Current state: `docs/20_status.md` (read it first). Research method: `docs/27_research_operating_system.md` (read it before choosing work).
 
 ## Before working on an idea (keep each answer to a line or two)
-0. **Choose well.** Apply `docs/27`: identify the bottleneck, generate distinct mechanisms, and state what decision the task will change. Prefer the cheapest high-information test. Do not start substantial work without a stop condition.
+0. **Choose well.** Apply `docs/27`: identify the bottleneck, consider distinct mechanisms, and explain why the task is worthwhile. Prefer cheap high-information tests when available, but do not let short-term feedback crowd out deep work with credible upside. Set a review point, not an inflexible stop condition.
 1. **Known?** Check `docs/02_literature.md`, `docs/17_idea_ledger.md` and the literature. Record new checks,
    with the date in Idaho time, in docs/02.
 2. **Uniform?** State the uniform statement aimed at. Case-by-case work (twist classes, fibers, orbits, search
    bounds) is a trap. Compute single cases only to test a uniform conjecture.
 3. **Filter** (`docs/16`): F1 also true over other fields? F3 per-instance only? F5 needs structure X lacks?
    F8 size-blind? F9 uses a closed property as if open? Does it bound the twist primes (SC) from *above*?
-   If the idea fails, write one ledger line and move on.
+   If the idea fails, record the precise failure and reusable output. Redirect when the mechanism is genuinely blocked; do not discard a broader direction solely because one formulation failed.
 4. **Predict**, with a confidence, in a ledger row. For a search, compute the expected number of hits first.
-5. **No leads left?** Change the tool, keep the target, or try something random that is new and not
-   excluded by the filter.
+5. **No leads left?** Re-examine the target, assumptions, and bottleneck. Try a different mathematical lens or a deliberately exploratory idea; do not generate novelty for its own sake.
 
 ## After
 - Fill in the outcome. Write a retrospective **only if something was learned** (a wrong prediction, a new
