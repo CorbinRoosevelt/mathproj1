@@ -220,3 +220,20 @@ was found. All the methods need S-integrality with S fixed, plus big monodromy. 
 - Chen arXiv:1405.6385: equations for the level-8 twists and their link to the Kani–Schanz surfaces.
 - No source uses B → Z_{8,r} (a quasi-étale S₄-cover) to study curves on the box variety. The transfer
   in docs/19 appears to be new.
+
+
+## Twenty-first literature check (Dec 8, 2026): body-diagonal prime factors and common hypotenuses
+
+Triggered by the three-scaled-hypotenuse calculation in docs/24. The archive check found direct prior art:
+
+- **Roberts (2010), “Some constraints on the existence of a perfect cuboid,” AustMS Gazette 37, 29–31, Theorem 3.** Proves every prime factor of the primitive space diagonal is 1 mod 4, using the three common-hypotenuse identities
+  `g²=a²+d_bc²=b²+d_ac²=c²+d_ab²`.
+  Source: https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf
+- **Korec (1992), “Lower bounds for perfect rational cuboids,” Mathematica Slovaca 42, Theorem 5.1.** The space diagonal is neither a prime power nor a product of two primes.
+  Source: https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf
+- **yachi/lean-playground.** The Lean formalization includes `IsPerfectCuboid.prime_dvd_space_diagonal` and formalizes Korec's two factorization exclusions:
+  https://github.com/yachi/lean-playground
+- **AMRAL, “Which body diagonals a perfect cuboid can have” (2026-11-08, v0.1).** Directly works in a common-hypotenuse framework, re-derives Korec's p^e and pq cases, and studies the p²q frontier (22 orbits left open). It explicitly says it does not solve the perfect-cuboid problem:
+  https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/
+
+**Impact on our work.** The conclusion that all prime divisors of g are 1 mod 4 is emphatically not new. The exact gcd/lcm identities for h_i=g/r_i follow immediately from the pairwise-coprime scale lemma; this search did not locate those formulas verbatim, but they are elementary repackaging and are not to be presented as a research advance. More importantly, the AMRAL common-hypotenuse programme is a close, recent neighbouring line and must be checked before further work on fixed-g factorization, Gaussian prime representations, or leg-state relations. We should inspect its precursor archive and compare exact variables before entering that territory.
