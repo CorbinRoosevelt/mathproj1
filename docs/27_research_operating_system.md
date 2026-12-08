@@ -548,3 +548,6 @@ Also distinguish three base fields explicitly in every specialization argument: 
 
 
 For function-field rank calculations, do not stop at a geometric Shioda–Tate bound if the Chabauty threshold is one lower. Look for a useful tower of quadratic function-field extensions. Decompose the Mordell–Weil group into invariant and anti-invariant parts under the deck involution; compute the two twist ranks separately. A geometric rank-two bound can then yield arithmetic rank one if the two geometric generators lie in distinct Galois eigenspaces and only one eigenspace descends to the required constant field. Keep the distinction between generic function-field rank and ranks of rational specializations explicit: specialization can jump, so the former is not a uniform bound on the latter.
+
+
+For multiquadratic covering constructions, retain the étale algebra as a tensor product of quadratic algebras until every factor is decomposed. Do not replace it prematurely by the compositum field: if one radicand is a square, the tensor product may be a product of two copies of the other quadratic field. Count every factor, its multiplicity, and its rank in the Weil restriction before comparing with the Chabauty threshold. This exact bookkeeping caught and corrected the initial Case-1 degree error in docs/26 §2.31.
