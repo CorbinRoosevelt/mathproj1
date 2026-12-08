@@ -91,3 +91,6 @@ The rational subgroup \(G_8=\langle\delta,\sigma,\upsilon\rangle\cong(\mathbb Z/
 
 The order-32 group generated over \(\mathbb Q(i)\) is identified as SmallGroups-library \((32,27)\), with signature \((2,2,2,4)\). This group/signature and a one-parameter canonical three-quadric family are already in Swinarski's classification. The quotient elliptic curves suggest the parameter relation \(c_8=\pm4(1-\kappa)/(1+\kappa)\) up to Legendre transformations; exact identification of the marked Galois covers remains open. The group action and five-elliptic decomposition are therefore not claimed as new general phenomena.
 
+
+
+A stronger conclusion is now available: \(C_T\) has a rational subgroup \(A_{\rm diag}\cong(\mathbb Z/2)^4\) with quotient \(\mathbb P^1\), branched at five rational points of inertia two. Hence \(C_T\) is a diagonal genus-five curve over \(\mathbb Q\), not merely a curve with a five-elliptic Jacobian decomposition. Stoll's covering-collection/elliptic-Chabauty method is structurally applicable; the next task is to compute the five branch points, diagonal coefficient matrix, five quotient elliptics, and rational 2-torsion isogeny kernel. This offers an alternative to the ordinary Chabauty rank-<5 condition, but no uniform cuboid exclusion has yet been obtained.
