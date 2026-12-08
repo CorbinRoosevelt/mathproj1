@@ -142,3 +142,13 @@
 - This is not evidence that every AMRAL claim is correct: the site says it has not reviewed packages individually, and the Lean kernel is unverified in R23. It is evidence that our line is not safe to call novel.
 - Yuan Si's 2026 square-distance work is another close neighbouring line: opposite-corner squareclasses, Gaussian models and congruent-number curves.
 - **Rule change:** no extension of docs/21–24 without first comparing their exact statements against these archives. Search equivalent constructions and theorem statements, not only the names used in our notes.
+
+
+| 20 | Dec 8 | Finite-length route audit: multivariate Chebyshev, triangular-remainder descent, Master-Hit blocker | expected that three face constraints might provide independent equations | face constraints collapse to one equation; Yelle's flexible descent has no decreasing invariant; Peschmann's E1 is fixed-dimensional but Master-Hit coverage is incomplete (Euler brick 44,117,240 fails the necessary gcd-product condition) | L / finite-dimensional subproblem retained, global routes rejected | yes: three seemingly promising routes fail the finite-global-compression test | medium |
+
+**R11 (Dec 8), finite-length proof filter.**
+- New explicit rule: no fixed-prime, fixed-factorization, or fixed-fibre casework unless the number of cases is uniformly bounded.
+- The prime-power Chebyshev argument is a model of genuine compression; the p²q 22-orbit frontier is not a global reduction.
+- Yelle's triangular-remainder identity is correct, but the claimed flexible descent does not supply a decreasing invariant. The Euler brick explicitly satisfies the local face-gluing equations.
+- Peschmann's Master-Hit blocker reformulation gives a finite-dimensional conjecture (E1), but its parameterization is not exhaustive for body cuboids. In fact every Master-Hit has a distinguished edge x satisfying x = gcd(x,y)gcd(x,z), while the Euler brick violates this for every edge. A theorem that all *perfect* cuboids satisfy that criterion would be an additional, substantial result.
+- **Selection rule for the next run:** pursue only a uniform twist-support/height bound or a fixed-dimensional algebraic reduction with a separately proved coverage theorem. No further local orientation or fixed-(m,n) enumeration as a primary route.
