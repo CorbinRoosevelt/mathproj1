@@ -484,3 +484,6 @@ Specific twist-family audit: Naskrecki (Acta Arith. 160 (2013), Lemma 6.5 and Re
 
 
 Naskrecki follow-up audit: the 2016 paper “Mordell-Weil ranks of families of elliptic curves parametrized by binary quadratic forms” (arXiv:1609.04715) studies exactly y^2=x(x-alpha a^2)(x-beta b^2) with alpha a^2+beta b^2=gamma c^2. For the master-fibre plus-plus quotient, (alpha,beta,gamma)=(-1,-1,-1); the 2016 Theorem 3.2 lower-bound hypotheses (-2 gamma square or alpha beta gamma square) both fail over Q. Combining the full geometric rank-two lattice and explicit generators from Naskrecki's 2013/2016 work with the extra sqrt(2)-conjugation identity in docs/26 §2.43 gives generic rank zero over Q(t) for this exact sign case. This does not bound ranks of rational specializations and does not close the route.
+
+
+The twist-character computation in docs/26 §2.43 also determines all four quadratic twists of the Pythagorean function-field curve: the untwisted family and its (-2)-twist have rank one over Q(t), while the (-1)- and 2-twists have rank zero. The (-1)-twist is precisely the master-fibre E_UV quotient. After extending constants to Q(i) or Q(sqrt(2)) it has rank one, and over Q(i,sqrt(2)) rank two; this agrees with Naskrecki 2016, Theorem 3.2, whose squareclass hypotheses become exact once combined with the geometric rank-two lattice.
