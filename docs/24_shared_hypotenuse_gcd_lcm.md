@@ -48,3 +48,33 @@ Equivalently, (g) itself is a sum of two integer squares.
 This is an exact consequence of the three primitive body-diagonal triangles and pairwise-coprime scales. It does not bound the number of prime factors of (g), their sizes, or their exponents. It does not constrain how the split primes are distributed between the Gaussian factors beyond the already established local orientation data.
 
 No novelty claim is made: the result is an elementary structural consequence and should be compared with the classical divisibility properties of the space diagonal before being presented as new.
+
+
+## Prior-art audit (Dec 8, 2026) — downgrade novelty
+
+A targeted archive search after writing this note found that the headline consequence
+`every prime divisor of g is 1 mod 4` is classical, not new:
+
+- Tim S. Roberts, “Some constraints on the existence of a perfect cuboid,”
+  *Gazette of the Australian Mathematical Society* 37 (2010), 29–31, Theorem 3.
+  The proof uses the three identities
+  `g²=a²+d_bc²=b²+d_ac²=c²+d_ab²`.
+  Full text: https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf
+- Korec, “Lower bounds for perfect rational cuboids,” *Mathematica Slovaca* 42 (1992),
+  Theorem 5.1, proves in particular that g is neither a prime power nor a product of two primes.
+- The public Lean repository yachi/lean-playground currently formalizes the all-prime-factors
+  restriction as `IsPerfectCuboid.prime_dvd_space_diagonal`:
+  https://github.com/yachi/lean-playground
+- AMRAL's Nov 8, 2026 preprint, “Which body diagonals a perfect cuboid can have,” explicitly
+  uses the common-hypotenuse framework and revisits Korec's restrictions:
+  https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/
+
+The exact formulas for gcds/lcms of our *three scaled primitive hypotenuses* are an elementary
+consequence of pairwise coprimality of r_4,r_5,r_6. I found no source in this targeted search
+stating those exact formulas in this notation, but they are too immediate to claim as a substantive
+novel theorem without a much broader search. Treat this note as bookkeeping/structural organization,
+not a novelty claim. The prime-factor conclusion is explicitly prior art.
+
+Correction to research process: this audit should have preceded the note and any language suggesting
+a fresh structural discovery. Future candidate results will be searched before being promoted or
+written up.
