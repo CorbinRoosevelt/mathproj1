@@ -303,7 +303,7 @@ Then \(\gcd(d,e)=1\), \(d=U_2/g\), \(e=U_1/g\), and
 \[
 (X,Y,Z)=g^{-1}(U_1U_2,V_1U_2,U_1V_2).
 \]
-This corrects the prior statement below that coverage was not established. The odd-edge gcd-product condition \(X=de\) is only the special case \(g=1\), not a necessary condition. For the Euler brick (44,117,240), the master tuple (121,4,64,25) has \(g=39\).
+This corrects the prior statement below that coverage was not established. The odd-edge gcd-product condition \(X=de\) is only the special case \(g=1\), not a necessary condition. For the Euler brick (44,117,240), the master tuple (11,2,8,5) has \(g=39\).
 
 Source: https://arxiv.org/html/2604.28072v1
 
