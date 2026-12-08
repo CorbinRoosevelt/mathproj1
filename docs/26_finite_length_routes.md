@@ -1545,3 +1545,79 @@ Finally, the three-dimensional branch-support subgroup intersects \(\pi^*E_A[2]\
 \]
 In particular the kernel is rational, the formal 30 pair-difference classes in §2.26 are genuinely distinct, and the exceptional class \(\Theta_{\rm formal}\) is the remaining nonzero element.
 
+
+
+### 2.28 The exceptional cover is also normalized explicitly
+
+It remains to determine \(\gamma_\Theta\) in the exceptional cover from §2.26. Work in the chart \(X_0=1\), put \(q=u^2\) with \(u=1/z\), and use \(s=-x/y\) at \(O\in E_A\). Formal expansion of the elliptic addition law gives
+\[
+q=-2s-8\kappa s^2+O(s^3),
+\]
+and
+\[
+t=t_*+32\kappa(1+\kappa)s
++128\kappa(1+\kappa)^2s^2+O(s^3).
+\]
+Eliminating \(s\),
+\[
+t=t_*-16\kappa(1+\kappa)q
++32\kappa(1+\kappa)q^2+O(q^3).
+\]
+
+The canonical coordinate ratios are
+\[
+R_1=\frac{X_1}{X_0}=\frac{Y_0}{Y_1}
+=2\kappa\rho_+
+\sqrt{1+\frac{t-t_*}{4\kappa(1+\kappa)}},
+\]
+\[
+R_2=\frac{X_2}{X_0}=\frac{Y_0}{Y_2}
+=2\kappa\sqrt{1+\frac{t-t_*}{4\kappa}},
+\qquad
+R_3=\frac{X_3}{X_0}=\frac{Y_0}{Y_3}
+=2\rho_+\sqrt{1+\frac{t-t_*}{4(1+\kappa)}},
+\]
+where the square-root branches are chosen to give the coordinates of \(P_0\) in §2.25. Substituting their \(q\)-expansions into the ten tangent forms of §2.26 gives
+\[
+\begin{array}{c|l}
+01&4\kappa\rho_+q+O(q^2)\\
+02&4\kappa\rho_+(1-\kappa)q+O(q^2)\\
+03&-4\kappa^2\rho_+q+O(q^2)\\
+04&-4\kappa^2\rho_+(1-\kappa)q^2+O(q^3)\\
+12&-4\kappa\rho_+q+O(q^2)\\
+13&-4\kappa(1+\kappa)q+O(q^2)\\
+14&-4\kappa(1+\kappa)q^2+O(q^3)\\
+23&-4\kappa\rho_+q+O(q^2)\\
+24&-4\kappa\rho_+(1-\kappa)q^2+O(q^3)\\
+34&4\kappa^2(1+\kappa)q^2+O(q^3).
+\end{array}
+\]
+There are six order-\(q\) factors and four order-\(q^2\) factors. Their product is
+\[
+\prod_{i<j}\ell_{ij}
+=2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3q^{14}
++O(q^{15}).
+\]
+Thus, for
+\[
+g_\Theta=\frac{\prod_{i<j}\ell_{ij}}{X_0^{10}},
+\]
+we have
+\[
+g_\Theta=
+2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3u^{28}
++O(u^{30})
+\]
+at \(P_0\). Choosing
+\[
+\boxed{\gamma_\Theta=
+\frac{1}{2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3}}
+\]
+makes \(\gamma_\Theta g_\Theta=u^{28}+O(u^{30})\). Hence the normalization of
+\[
+w^2=\gamma_\Theta g_\Theta
+\]
+has a rational point above \(P_0\), with \(w/u^{14}=1\) at that point. This fixes the final twist.
+
+Combining §§2.26–2.28, all 31 nonzero elements of the rational kernel \(\ker\varphi\) now have explicit normalized étale double-cover models with rational lifts of the known \(A_{\rm diag}\)-orbit. The remaining Stoll work is arithmetic: determine the Selmer-image cosets and derive/rank-bound the associated genus-one curves over the quartic fields.
+
