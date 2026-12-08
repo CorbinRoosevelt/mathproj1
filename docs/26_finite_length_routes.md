@@ -2381,7 +2381,7 @@ Indeed, if \(v_3(\kappa)<0\), then
 \]
 contradicting that this ratio is a square in \(\mathbb Q_3\). If \(v_3(\kappa)=0\), then \(\kappa\equiv1\) or \(2\pmod3\), and one of \(1+\kappa,1-\kappa\) is a nonsquare unit modulo 3.
 
-At \(3\), the curve has multiplicative reduction: \(c_4=16(\kappa^2+\kappa+1)\) is a unit and the reduced cubic is
+At \(3\), the curve has multiplicative reduction: \(c_4=256(\kappa^2+\kappa+1)\) is a unit and the reduced cubic is
 \[
 y^2=x^2(x-1).
 \]
