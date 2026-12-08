@@ -157,6 +157,45 @@ is a square (this is the first coordinate in the quarter-triangle forms). Multip
 
 This does not settle the rank-one obstruction: the rank-one pattern currently forces a quarter condition on at least one derived triangle, not all three. The result is nevertheless useful because it is a genuine interaction among the three shared cuboid triangles, and it rules out one possible simultaneous configuration. The next question is whether the other Kummer relations force a second quarter-type condition, or an equivalent squareclass restriction on a second (T_i).
 
+### 3.2 The Kummer pair relation supplies a second coupled system
+
+Suppose the rank-one pattern singles out (Q_3), corresponding to (T_3=(cg,ab,ef)), as the quarter point. Put
+[
+P_1=de+bc,quad P_2=df+ac,quad
+R_1=P_1+ag,quad R_2=P_2+bg.
+]
+The Kummer pair relation for (Q_1,Q_2), translated to cuboid coordinates in the external file `KummerAddition.lean` (`IsRatCuboid.pair_iff)), gives
+[
+NabP_1P_2inmathbb Q^2,qquad
+2R_1R_2P_1P_2inmathbb Q^2.
+]
+Since (N=\operatorname{sf}(abcg/2)) in squareclass and the quarter triangle gives (cg/k_3inmathbb Q^2), these become exactly
+[
+oxed{rac{P_1P_2}{2k_3}inmathbb Q^2,qquad
+k_3R_1R_2inmathbb Q^2,}
+	ag{Kpair}
+]
+where (k_3=gcd(cg,ab)). The third pair-coordinate square condition follows from these two and
+[
+(P_1-ag)(P_1+ag)=2bcP_1,qquad
+(P_2-bg)(P_2+bg)=2acP_2;
+]
+it is not an independent extra condition in this setting.
+
+Combining (Kpair) with the quarter-triangle system (K) yields a coupled Diophantine system on the same seven cuboid variables. In particular, (Kpair) is not a second quarter-triangle condition: it controls products across the *other two* derived triangles. This is a more faithful target than trying to force a second one of (T_1,T_2) to be quarter.
+
+There is also an immediate 2-adic orientation restriction. In a primitive cuboid take (a) odd and (b,c) even. Since (T_3=(cg,ab,ef)) is a primitive Pythagorean triple after dividing by (k_3), exactly one of (cg/k_3) and (ab/k_3) is odd. The quarter condition on the *first* leg (cg/k_3) is impossible if it is even (the even-leg theorem in `QuarterTriangle.lean`). Therefore, if (T_3) is quarter,
+[
+v_2(c)<v_2(b),qquad v_2(k_3)=v_2(c).
+]
+Here (P_1=de+bc) is odd, while (P_2=df+ac) is even. The first equation in (Kpair) consequently forces
+[
+v_2(P_2)-v_2(c)equiv1pmod2.
+]
+The condition is compatible with the elementary lower bound (v_2(P_2)ge v_2(c)+1), but restricts its excess valuation to an odd integer. No contradiction follows yet.
+
+This is a useful refinement: a rank-one configuration with quarter point (T_3) must choose the smaller-2-adic-valuation even edge as (c), and then satisfy two explicit cross-triangle square conditions. The cyclic cases (T_1,T_2) have their own parity orientation; they should be handled separately rather than assumed symmetric in the unique-odd-edge normalization.
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
