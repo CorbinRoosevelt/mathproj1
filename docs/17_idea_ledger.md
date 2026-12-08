@@ -170,3 +170,6 @@
 
 
 | 23 | Dec 8 | Paired primitive representations of f1 and cross-gcd divisibility | expected second representation might couple E1 to M more tightly | proved f1=(W1U2)^2+(U1V2)^2=(W2U1)^2+(U2V1)^2; gcds are g h1 and g h2; if f1=S² then g h1 h2 divides S | L / exact divisibility refinement; Peschmann's Gaussian alternatives are prior art, no novelty claim | no contradiction: h1,h2 are unbounded split-prime gcds; both representations are the same norm | medium |
+
+
+| 24 | Dec 8 | Rational V4 action on Peschmann's genus-five Kummer cover | expected the genus-five Prym might have more symmetry than its abstract E×Prym description | proved explicit commuting fixed-point-free lifts of E[2] translations on C_T; quotient has genus 2; V4 character decomposition plus genus-2 double-cover Prym gives J(C_T) ~ five elliptic curves over Q | N / standard character/Prym decomposition applied to this cover; Peschmann leaves Prym4 undecomposed; targeted archive search found no exact application, novelty not claimed | still no uniform rank bound in s; must compute the four Prym elliptic models and their rank behavior | high |
