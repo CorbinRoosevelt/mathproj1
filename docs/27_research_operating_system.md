@@ -526,3 +526,7 @@ Before importing a generic heuristic from a method's paper, test it on the actua
 
 If an isogeny-product argument normally invokes “the factors are pairwise non-isogenous,” check whether the group action gives a stronger representation-theoretic reason for cross-correspondences to vanish. Distinct one-dimensional characters can force the off-diagonal homomorphisms to be zero even when two elliptic factors become isomorphic over an algebraic closure (as happens for quadratic-twist pairs here). State the field of definition and the actual equivariance argument.
 
+
+
+For a covering-collection construction, a rational point on each conic is not enough: the tangent-line product must be normalized so that the desired rational point lifts. If the distinguished point lies on every tangent line, use its finite group orbit and select an orbit point off the chosen pair; if no such point exists, compute the local leading coefficient at the branch point. Keep the formal combinatorial class count separate from independence in the actual Jacobian.
+
