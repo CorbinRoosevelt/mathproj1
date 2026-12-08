@@ -429,3 +429,6 @@ The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-ellip
 
 
 **Common-field reduction for the Stoll covers.** Docs/26 §2.29 shows that the ten conic coefficient vectors have squareclasses in \(\langle-1,\kappa\rangle\), because \(1\pm\kappa\) are squares for the Pythagorean parameter. Thus all 90 Stoll quartic algebras lie in \(\mathbb Q(i,\sqrt\kappa)\). This is a special simplification of the present family; it does not imply uniform rank bounds.
+
+
+**Stoll Case-2 rank audit for the cuboid diagonal curve.** Docs/26 §2.30 derives the genus-one model for \(T=[D_{01}-D_{02}]\). Its quartic étale algebra splits completely; the four factors are two copies each of two elliptic curves of generic rank one over \(\mathbb Q(q)\). The total rank is four, so the strict elliptic-Chabauty rank bound fails generically for this cover. This is a case-specific negative result, not an obstruction to the other 29 kernel classes.
