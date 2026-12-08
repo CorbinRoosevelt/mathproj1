@@ -956,3 +956,66 @@ c_8=\pm4\frac{1-\kappa}{1+\kappa},
 \]
 up to the six usual Legendre transformations of \(\lambda\). This is strong evidence that \(C_T\) belongs to Swinarski's \((32,27)\) family. The exact isomorphism of Galois covers is not yet proved: the remaining check is to match the Nielsen/branch-cycle marking (or construct the canonical coordinate transformation). Do not claim the family identification until that check is complete.
 
+
+
+### 2.18 A rational elementary-abelian sign subgroup: \(C_T\) is a diagonal genus-five curve over \(\mathbb Q\)
+
+The order-32 symmetry group contains a rational subgroup of order 16 that was not visible from the initial \(\langle\delta,\sigma,\upsilon\rangle\) scan. Define
+\[
+B=\rho\lambda,\qquad C=\rho\lambda\sigma.
+\]
+The formulas simplify to
+\[
+B(P,z)=(-P-T,1/z),\qquad
+C(P,z)=(-P-T-T_1,1/z).
+\]
+Both are defined over \(\mathbb Q\), are involutions, and commute. They also commute with the rational involutions
+\[
+\delta(P,z)=(P,-z),\qquad
+\upsilon(P,z)=(P+T_2,1/z).
+\]
+Thus
+\[
+A_{\rm diag}:=\langle\delta,\upsilon,B,C\rangle
+\cong(\mathbb Z/2)^4
+\]
+is a \(\mathbb Q\)-defined subgroup. Moreover \(BC=\sigma\), so the rational \(G_8\) subgroup is contained in \(A_{\rm diag}\).
+
+The full order-32 group has quotient \(\mathbb P^1\) and branch-cycle generators
+\[
+\rho,\quad \rho\sigma,\quad \rho\lambda,\quad \rho\lambda\sigma
+\]
+of orders \(4,2,2,2\), respectively, with product one. Of these, \(\rho\) and \(\rho\sigma\) lie outside \(A_{\rm diag}\), while \(\rho\lambda=B\) and \(\rho\lambda\sigma=C\) lie inside it. Hence \(C_T/A_{\rm diag}\to C_T/G\cong\mathbb P^1\) is a double cover branched at exactly two points, so \(C_T/A_{\rm diag}\cong\mathbb P^1\). The cover
+\[
+C_T\longrightarrow C_T/A_{\rm diag}\cong\mathbb P^1
+\]
+is therefore a Galois cover with group \((\mathbb Z/2)^4\), branched at five points, each with inertia of order two. Riemann–Hurwitz gives
+\[
+2g(C_T)-2=16(-2)+5\cdot8=8,
+\]
+as required.
+
+The five inertia subgroups in \(A_{\rm diag}\) can be represented by
+\[
+\langle\delta\rangle,\quad
+\langle B\rangle,\quad
+\langle\delta\upsilon B\rangle,\quad
+\langle C\rangle,\quad
+\langle\upsilon C\rangle.
+\]
+They are rational, distinct, generate \(A_{\rm diag}\), and their product is the identity. Thus the five branch points are individually \(\mathbb Q\)-rational. The character group of \(A_{\rm diag}\) is split over \(\mathbb Q\). Exactly five nontrivial characters are nontrivial on four of the five inertia groups; their quotient curves are genus one. These give five distinct one-dimensional eigenspaces in \(H^0(C_T,K)\). The canonical ideal is consequently the three-dimensional invariant subspace of diagonal quadrics, so the canonical model is an intersection of three diagonal quadrics in \(\mathbb P^4\) over \(\mathbb Q\).
+
+**This is the important strategic consequence:** the Stoll 2018 method for diagonal genus-five curves is structurally applicable. In particular, for the canonical five elliptic quotient curves \(F_j\) with Jacobians \(E_j\), the isogeny
+\[
+\varphi:J(C_T)\longrightarrow\prod_{j=0}^4 E_j
+\]
+has a rational kernel \(G\subset J(C_T)[2]\) of dimension five, and the dual isogeny can be normalized so that both compositions are multiplication by two. Stoll's covering-collection/elliptic-Chabauty method can therefore be tested without first proving \(\operatorname{rk}J(C_T)<5\).
+
+This does **not** yet prove the cuboid problem. The remaining concrete work is:
+1. Compute the five rational branch points of \(C_T/A_{\rm diag}\) in a coordinate on \(\mathbb P^1\), hence an explicit diagonal coefficient matrix.
+2. Identify the five quotient elliptic curves \(E_j\) and match them to the explicit factors \(E_A,E_1,E_1^{(-1)},E_2,E_2^{(-1)}\) from §2.14.
+3. Construct the ten conics \(Q_{ij}\), the nine standard generators of the rational kernel \(G\), and the corresponding étale double covers.
+4. Test whether the local Selmer-image computations and elliptic Chabauty can be made uniform in the cuboid parameter. Per-fiber success alone is not a global proof.
+
+The exact canonical-model match to Swinarski's \((32,27)\) family remains a useful shortcut, but it is no longer needed to establish diagonal genus-five structure.
+
