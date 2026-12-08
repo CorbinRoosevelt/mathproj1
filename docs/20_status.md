@@ -1,4 +1,4 @@
-# 20. Status of the project (Dec 7, 2026): what is proved, reduced and excluded
+# 20. Status of the project (Dec 8, 2026): what is proved, reduced and excluded
 
 ## Setup
 - A perfect cuboid is equivalent to s ∈ Q(i), off the 9 mirrors, with the Kummer classes of
@@ -34,6 +34,31 @@
   problem (rational curves have degree ≤ 176), now reducible to an enumeration on the rational surface
   Z̃_{8,1}. This is a real reduction, but it **cannot decide existence**.
 
+## Auxiliary genus-five Chabauty route (new structural reduction)
+
+The rational order-four Kummer cover \(C_T:z^2=f(P+T)/f(P)\), with \(2T=T_2\), is genus five. Its symmetry audit now gives
+\[
+J(C_T)\sim_{\mathbb Q}
+E_A\times E_1\times E_1^{(-1)}\times E_2\times E_2^{(-1)},
+\]
+where
+\[
+E_A:y^2=(x+A)(x^2-4),\quad A=-2+4\kappa^2,
+\]
+\[
+E_1:Y^2=X(X+4\kappa)(X-4),\qquad
+E_2:Y^2=X(X+4\kappa)(X+4).
+\]
+The key correction is the reciprocal lift \( (P,z)\mapsto(P+T_2,1/z)\), since \(F(P+T_2)=F(P)^{-1}\). Together with the inversion lift this yields a \(D_8\times C_2\) symmetry and a bielliptic genus-two quotient. The full derivation and quotient maps are in docs/26 §§2.11–2.14.
+
+This is a potentially useful **auxiliary-curve** route, not a direct method on \(B\), so it does not contradict F5 below. Peschmann's Chabauty condition becomes the explicit five-elliptic rank inequality
+\[
+\operatorname{rk}E_A(\mathbb Q)+
+\operatorname{rk}E_1(\mathbb Q)+\operatorname{rk}E_1^{(-1)}(\mathbb Q)+
+\operatorname{rk}E_2(\mathbb Q)+\operatorname{rk}E_2^{(-1)}(\mathbb Q)<5.
+\]
+No uniform bound for this sum has been proved. Per-fiber Chabauty alone is not a global solution; the remaining issue is a uniform rank or rational-point argument across all admissible parameters. Also, Peschmann §5.4(c)'s statement \(2T_4=T_1\) conflicts with the actual rational 4-torsion: halves of \(T_1=(-A,0)\) have negative discriminant, while rational order-four points halve \(T_2=(2,0)\). Treat identification with the paper's notation accordingly.
+
 ## Excluded approaches (docs/14, docs/16; one line each)
 - **F1 / B2′:** perfect cuboids exist over fields of every degree ≥ 2 (Euler bricks, Colman, Bremner).
   So no field-uniform, Galois or local property can work.
@@ -41,8 +66,7 @@
 - **F3 / B1:** finiteness that holds per twist, per S or per group fails, because each cuboid
   generates its own data.
 - **F4:** re-encodings (Galois images, Kani gluing, Bianchi forms, GSp₄) land back on B.
-- **F5 / B8:** q = 0 and π₁ = 1 rule out Mazur-type methods, Chabauty, descent, period maps and
-  symmetries.
+- **F5 / B8:** q = 0 and π₁ = 1 rule out methods requiring the corresponding structure on B itself (e.g. direct Mazur-type methods, direct Chabauty/formal immersion, or a nontrivial cover/self-map of B). This does not rule out auxiliary curves attached to individual fibers; F3 then requires any resulting bound to be uniform.
 - **F6 / B4:** special-locus methods cannot reach the generic point.
 - **F7:** counting bounds never reach 0.
 - **F8:** size and abc bounds are blind to the Galois condition (abc gives only |c| ≫ H^{2−ε}).
