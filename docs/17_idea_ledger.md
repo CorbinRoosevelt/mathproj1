@@ -199,3 +199,7 @@
 
 | 28 | Dec 8 | Rational \(G_8\) character decomposition and Stoll-method preflight | exploit the rational \((\mathbb Z/2)^3\) subgroup rather than relying only on the \(\mathbb Q(i)\) quotient | \(C_T/G_8=E_{\rm base}\) elliptic; four index-two quotients are genus two with elliptic Pryms; three other quotients are elliptic and 2-isogenous to \(E_{\rm base}\); Kani–Rosen gives five elliptic factors over \(\mathbb Q\) | N / exact quotient genera and character dimensions; explicit kernel not yet computed | test whether the five-factor isogeny kernel is rational 2-torsion and whether Stoll-style covering collections can replace ordinary Chabauty | high |
 
+
+
+| 29 | Dec 8 | Match the genus-five cover to the known \((32,27)\) family | test whether the order-32 signature identifies a known canonical family | group presentation matches SmallGroup \((32,27)\); Swinarski's canonical three-quadric family has signature \((2,2,2,4)\); quotient elliptic Legendre parameters suggest \(c_8=\pm4(1-\kappa)/(1+\kappa)\) up to S3 transforms | K / strong invariant match, but marked Galois-cover isomorphism not yet proved | derive Nielsen/branch-cycle identification or explicit canonical coordinate change; if confirmed, use the canonical model to compute the isogeny kernel | high |
+
