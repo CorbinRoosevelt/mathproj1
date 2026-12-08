@@ -408,3 +408,70 @@ Keep small falsifiable checkpoints. Re-derive identities; check signs, conjugati
 ---
 
 **Handoff principle:** inherit the repository's evidence, not the previous assistant's confidence. Recheck mathematics, archives, code, and CI before extending any claim.
+
+
+# 13. Dec 8, 2026 snapshot supplement: central formulation and global frontier
+
+This supplement makes several high-value facts explicit for a fresh assistant. It does not replace the detailed derivations in the linked source files. Treat `docs/20_status.md`, `docs/26_finite_length_routes.md`, and the numbered proofs as authoritative when checking any claim.
+
+## 13.1 Central Q(i) / compatible 8-torsion formulation
+
+The foundational arithmetic setup is not merely the Pythagorean parametrization in §1. The current project formulation is:
+
+- A perfect cuboid is equivalent to a parameter (s\in\mathbb Q(i)), away from the nine excluded mirror loci, for which the Kummer classes of (s), (s^2+1), and (s^2-1) agree with the corresponding classes for \(\bar s\).
+- Equivalently, the associated Legendre curves (E_s) and \(\bar E_s\), each with full rational 4-torsion, have compatible 8-torsion: \(E_s[8]\cong\bar E_s[8]\) with the specified compatibility.
+- The parameter surface is \(B\cong(X(8)\times X(8))/\Delta(\mathbb Z/2)^3\), a simply connected surface of general type with \(q=0\).
+
+The exact definitions, excluded loci, and equivalence proof are in `docs/01_verification_report.md` and the numbered source notes; do not reconstruct them from this summary alone. The current status records Theorem D (non-isogeny of \(E_s\) and \(\bar E_s\)), the isogeny-locus and unramified-rational-curve reductions, and the level-8 trace-depth result. These are substantial reductions, not a solution of the rational-point problem.
+
+## 13.2 The actual global bottleneck: twist-prime support
+
+The current status identifies unconditional finiteness with the condition called SC: a uniform upper bound on the prime support of the twist class. This is a reformulation/diagnosis of the obstruction in the current framework, **not** a theorem that every possible proof must establish SC.
+
+The twist dictionary in the status notes places the support of the relevant class among primes dividing the specified gcd expression (see `docs/20_status.md`, “Twist dictionary”). The research target is to bound that support uniformly from above. Per-twist, per-(S), per-group, fixed-factorization, and fixed-fiber finiteness do not suffice when the data defining those sets can grow with the putative cuboid.
+
+The conditional finiteness route is separate: Lang's conjecture together with Stoll–Testa Q7.5 / Kani's modular-or-cuspidal statement would give finiteness, but the needed condition is not proved here and this route does not decide existence. The finite Q7.5 reduction on the rational surface is a side problem, not a cuboid-existence decision.
+
+## 13.3 Genus-five route: precise rank distinctions and latest arithmetic
+
+The genus-five auxiliary curve (C_T) has the documented five-elliptic decomposition
+```
+J(C_T) ~_Q E_A × E_1 × E_1^(-1) × E_2 × E_2^(-1).
+```
+The rational 2-isogeny kernel has structure \((\mathbb Z/2)^5\); its ten rational conic classes generate it, and all 31 nonzero kernel classes have explicit normalized étale double-cover models. The quartic étale algebras in the Stoll construction lie in the single biquadratic extension \(\mathbb Q(i,\sqrt\kappa)\) per parameter.
+
+The later function-field calculation is stronger and more nuanced than simply saying “generic rank zero”:
+- \(\operatorname{rk}E_j(\mathbb Q(r))=\operatorname{rk}E_j^{(-1)}(\mathbb Q(r))=0\) for (j=1,2).
+- The (E_A) elliptic surface has geometric Mordell–Weil rank zero by the recorded Shioda–Tate calculation.
+- Consequently \(\operatorname{rk}J(C_T)(\mathbb Q(r))=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0\).
+- The full geometric rank over \(\overline{\mathbb Q}(r)\) is nevertheless eight. Do not conflate arithmetic generic rank with geometric generic rank.
+
+A non-branch rational point in the stated range has non-torsion projection to (E_1), forcing at least a two-unit specialization rank jump over \(\mathbb Q(i)\). This does not establish the rank-nine threshold needed for the Dem'yanenko–Manin alternative, does not bound all specialized ranks, and does not exclude a cuboid.
+
+For the Stoll covering collection, the representative Case-2 cover fails the strict generic rank-\(<4\) condition; the (P_0)-normalized Case-1 cover meets it with generic rank two, but other Selmer cosets remain unranked. Even successful per-fiber Chabauty or Dem'yanenko–Manin computations are not a global argument without uniform specialization/height control. Full derivations and qualifications: `docs/26_finite_length_routes.md`, especially §§2.18–2.48.
+
+## 13.4 Master-tuple / finite-length literature frontier
+
+The finite-length audit in `docs/26_finite_length_routes.md` records a structural master-tuple representation for every primitive Euler brick (Peschmann, arXiv:2604.28072v1, Theorem 2.4), and a global conjectural obstruction E1 in the resulting master-tuple variables. E1 would rule out all cuboids if proved, but remains conjectural; checking finite data or each fixed fiber is not enough. The audit also records exact gcd refinements of the two Gaussian representations, while explicitly declining novelty claims.
+
+Cipollini, arXiv:2609.14526, claims bounded-family elimination through the 968 master-tuple fibers with (m\le100), but its load-bearing p-adic height-sieve tail estimate is deferred to a companion proof file and requires independent audit. Even if correct, it leaves (m\ge101). Do not present this as a global nonexistence result.
+
+The multivariate Chebyshev test has one independent real-geometric compatibility equation, not three: the three body-diagonal triangle equations collapse to (a^2+b^2+c^2=g^2). The prime-power monic-polynomial mechanism therefore does not directly generalize to multiple prime factors. A useful extension would need a new arithmetic divisibility/height argument giving uniform denominator, prime-support, or height control.
+
+## 13.5 Congruent-number configuration and common-twist cleanup
+
+The current Dec 8 status records an equivalence between a positive configuration on a congruent-number curve and a rational perfect cuboid, with the converse attributed to Paulsen–West, Proposition 3.1 (as cited by Asiryan, arXiv:2610.10643v1). The external Lean source `TwistRigidity.lean` supplies an elementary descent for triviality of a **common** positive rational squareclass under its stated four-sum hypotheses. This removes a common-twist bookkeeping condition in the congruent-number passage.
+
+Scope is essential: it does not trivialize three independently chosen twists, prove a rank bound, or rule out rational points on the genus-five curve. The external source snapshot previously inspected is commit `fa9f1abf44db835b54667120a3c545a7eb2c30e7`; a source scan finding no `sorry`/`admit`/`axiom` is not evidence of a successful Lean build or CI run. See `docs/29_quarter_triangle_external_audit.md` and the external repository for exact statements and proof status.
+
+## 13.6 Recommended first-session decision
+
+Do not begin by extending a finite list of excluded fibers. First revalidate the live branch, source versions, companion scripts, and CI. Then choose a task that could change the global bottleneck:
+
+1. Audit the companion proof/scripts for Cipollini's 968-fiber tail estimate and the exact role of the fifth quotient.
+2. Test whether the master-tuple E1 formulation admits a uniform height/discriminant or prime-support bound.
+3. Continue Stoll arithmetic only if it attacks the surviving Selmer classes **and** has a credible uniform-specialization mechanism.
+4. Keep the eight (E_*/E_B) terminal fibers as a bounded, independently checkable subtask, not as the main global strategy.
+5. Preserve the distinction between proved theorem, source-level Lean formalization, successful build/CI, finite computation, conditional implication, and conjecture.
+
+The project's actual global bottleneck is uniform compression of unbounded arithmetic data. Any proposed route should state exactly which unbounded quantity it controls and why the control is uniform.
