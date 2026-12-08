@@ -87,3 +87,7 @@ No uniform bound for this sum has been proved. Per-fiber Chabauty alone is not a
 
 
 The rational subgroup \(G_8=\langle\delta,\sigma,\upsilon\rangle\cong(\mathbb Z/2)^3\) gives a second, purely \(\mathbb Q\)-defined character decomposition: \(C_T/G_8=E_{\rm base}\) is elliptic, three index-two quotients are elliptic and 2-isogenous to \(E_{\rm base}\), and four free index-two quotients have genus two with elliptic Pryms. Thus \(J(C_T)\sim_{\mathbb Q}E_{\rm base}\times P_{00}\times P_{10}\times P_{01}\times P_{11}\). The next test is the exact kernel and exponent of this five-elliptic isogeny, to determine whether Stoll-style covering/elliptic-Chabauty methods apply.
+
+
+The order-32 group generated over \(\mathbb Q(i)\) is identified as SmallGroups-library \((32,27)\), with signature \((2,2,2,4)\). This group/signature and a one-parameter canonical three-quadric family are already in Swinarski's classification. The quotient elliptic curves suggest the parameter relation \(c_8=\pm4(1-\kappa)/(1+\kappa)\) up to Legendre transformations; exact identification of the marked Galois covers remains open. The group action and five-elliptic decomposition are therefore not claimed as new general phenomena.
+
