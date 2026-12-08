@@ -2947,3 +2947,70 @@ This is exactly the genus. Therefore classical Chabauty–Coleman using the full
 E'' : Y^2=(X+V^2W^2)(X+U^2W^2)(X+U^2V^2),
 \]
 identifies it with Kubert's \(C_2\times C_8\) family, lists all 16 torsion points, and proves a uniform lemma: no torsion point with \(X>0\) has \(X+U^2V^2\) square. This is precisely the cuboid point's non-torsion obstruction in the translated \(E_B\) model. The relevant Lean additions were first committed on 2026-10-28; the CI run for this commit succeeded (run 40685906471) (commit d83f0c5071c4c89dbffae8e82c6f938420d0bbaf); see LeanPlayground/PerfectCuboid/Kubert.lean and FermatTriangle.lean. The same repository formalizes Fermat's square-area theorem and the corollary that \(a^2+b^2\) and \(a^2-b^2\) cannot both be squares. I have inspected the source but have not independently built the repository. Thus the \(E_B\) torsion classification and its cuboid-specific non-torsion lemma are not new results of this project. The six-\(I_4\) and \(I_8^4I_2^4\) Shioda–Tate rank-zero calculations and the proposed pointwise rank-five synthesis remain separate deductions; their novelty still needs a full comparison with this repository, Stoll, and Cipollini's package.
+
+
+### 2.45 The five elliptic maps pull back the same divisor class
+
+This gives a precise geometric test for whether the fifth quotient can add a p-adic height equation.
+
+Let \(C=C_{U,V,W}\) be the smooth projective model of
+\[
+y_U^2=T^2+U^2,\qquad y_V^2=T^2+V^2,\qquad y_W^2=T^2+W^2.
+\]
+Write \(D_\infty\) for the sum of the eight rational points above \(T=\infty\), and \(D_0\) for the sum of the eight rational points above \(T=0\). The points are rational because the leading coefficients at infinity and the three values \(U^2,V^2,W^2\) at zero are squares. At each of these points, respectively \(1/T\) and \(T\) is a local parameter. Hence
+\[
+\operatorname{div}_C(T)=D_0-D_\infty.
+\tag{2.45.1}
+\]
+
+For the three pair maps
+\[
+\phi_{ij}:C\longrightarrow E_{ij},\qquad
+(T,y_U,y_V,y_W)\longmapsto (T^2,T y_i y_j),
+\]
+and the first triple map
+\[
+\phi_A:C\longrightarrow E_A,\qquad
+(T,y_U,y_V,y_W)\longmapsto
+(T^2+W^2,y_Uy_Vy_W),
+\]
+the elliptic identity point has pullback
+\[
+\phi_{ij}^*(O_{ij})=D_\infty,
+\qquad
+\phi_A^*(O_A)=D_\infty.
+\]
+Indeed, the elliptic local parameter \(-x/y\) has a simple zero at each point over infinity, and there are no other poles of the displayed x-coordinates.
+
+For the fifth map
+\[
+\phi_B:C\longrightarrow E_B,\qquad
+x_B=U^2V^2\frac{T^2+W^2}{T^2},\quad
+y_B=\frac{U^2V^2W^2y_Uy_Vy_W}{T^3},
+\]
+the same local parameter \(-x_B/y_B\) has a simple zero at each point over \(T=0\), and the map is finite at infinity. Thus
+\[
+\phi_B^*(O_B)=D_0.
+\]
+Combining this with (2.45.1),
+\[
+\boxed{
+\phi_{UV}^*(O_{UV})\sim
+\phi_{UW}^*(O_{UW})\sim
+\phi_{VW}^*(O_{VW})\sim
+\phi_A^*(O_A)\sim
+\phi_B^*(O_B).
+}
+\tag{2.45.2}
+\]
+
+**Height consequence.** For this fixed fiber, the five naive Weil height functions pulled back from the elliptic identity divisors therefore differ by bounded functions:
+\[
+h_{E_i,O_i}(\phi_i(P))-h_{E_j,O_j}(\phi_j(P))=O_{U,V,W}(1)
+\qquad(P\in C(\overline{\mathbb Q})).
+\]
+Equivalently, after replacing each elliptic height by its canonical height, the same bounded-difference statement holds. Locally, the only nontrivial divisor correction between the fifth map and any of the first four is the principal divisor of \(T\); with compatible local-height normalizations the difference is \(\pm\log|T|_v+O_v(1)\). The sign depends on the convention for local Weil functions. The global principal term cancels by the product formula.
+
+**What this does and does not give.** The fifth map is geometrically eligible for the same height-comparison framework as the four simpler maps; its pullback divisor is not a new line-bundle class. If \(E_B(\mathbb Q)\) has rank one on a fiber and a certified generator is available, its p-adic logarithm can in principle be inserted as an additional scalar term in the height sieve. If its rank is at least two, the one-variable rank-one reduction is unavailable without a higher-dimensional height analysis. No independence of the resulting p-adic equations has been proved here. In particular, (2.45.2) is a fixed-fiber divisor calculation, not a uniform height bound as \((U,V,W)\) varies.
+
+**Prior-art status.** Pullback of canonical heights along maps and the bounded-height invariance under linear equivalence are standard. The explicit identification \(\phi_B^*(O_B)=D_0\sim D_\infty\) is a direct calculation from the fifth map already present in Cipollini's and the external Lean formulations. I have not found a source that states the five-divisor identity in this exact form, but this targeted check is not sufficient for a novelty claim.
