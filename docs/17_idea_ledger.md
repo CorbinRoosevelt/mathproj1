@@ -227,3 +227,7 @@
 
 | 35 | Dec 8 | Identify the five character elliptics and justify isogeny with repeated j | avoid relying on pairwise geometric non-isogeny, which fails for the two quadratic-twist pairs | local twist calculation plus explicit Möbius changes identifies \(E_2,E_1,E_2^{(-1)},E_1^{(-1)},E_A\); distinct \(A_{\rm diag}\)-characters force off-diagonal quotient correspondences to vanish; the product map has degree \(2^5\) | P / explicit equations and character-orthogonality argument | verify the nine conic divisor classes span the full 5-dimensional kernel | very high |
 
+
+
+| 36 | Dec 8 | Explicit rational points on the diagonal model and conics | make the Stoll covering equations concretely constructible | \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\) lies on the canonical model; its ten coordinate projections give rational points on every \(Q_{ij}\) | P / direct substitution in all three quadrics and conic projections | write the tangent-line forms and construct the 31 étale double-cover families | high |
+
