@@ -2064,3 +2064,67 @@ The distinction matters. Subject to the correctness of Theorem 2.4, every primit
 Primary sources:
 - https://arxiv.org/html/2604.28072v1, Theorem 1.2 / §2.3
 - https://arxiv.org/html/2605.00573v1, Remark 2.3 and §§4.5–4.6
+
+
+### 2.34 E1 is an exact normalization of the space-diagonal condition
+
+The E1 normalization is exact, but it does not yet add an independent obstruction beyond the perfect-cuboid equation. This should be stated plainly when assessing the route.
+
+Write
+\[
+g=\gcd(U_1,U_2),\quad d=U_2/g,\quad e=U_1/g,
+\quad h=\gcd(W_1,V_2).
+\]
+Then \(\gcd(d,e)=1\), and the cross-gcd identity gives
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=g h.
+\]
+Put \(w=W_1/h\), \(v=V_2/h\). Since \(h=\gcd(W_1,V_2)\), \(\gcd(w,v)=1\), and
+\[
+\boxed{\xi=dw,\qquad \eta=ev.}
+\]
+Thus E1 is the assertion that the explicit coprime pair \((dw,ev)\) is never a Pythagorean leg pair.
+
+But
+\[
+f_1=g_0^2(\xi^2+\eta^2)
+=(gh)^2(d^2w^2+e^2v^2).
+\]
+Consequently
+\[
+\boxed{f_1\text{ is a square}\iff d^2w^2+e^2v^2\text{ is a square}.}
+\]
+The right side is exactly the original space-diagonal condition after extracting the coordinate gcd. It is not a second independent arithmetic condition. The master condition \(M=\square\) remains the separate face-diagonal condition.
+
+For clarity, the simultaneous Pythagorean system obtained by combining E1 failure with the Master-Hit condition is also just the original cuboid system in changed variables. Let
+\[
+U_1=ge,\quad U_2=gd,\quad W_1=hw,\quad V_2=hv.
+\]
+The two primitive face triples give
+\[
+(ge)^2+V_1^2=(hw)^2,\qquad
+(gd)^2+(hv)^2=W_2^2.
+\]
+E1 failure gives
+\[
+(dw)^2+(ev)^2=t^2.
+\]
+The Master-Hit condition gives an integer \(q\) with
+\[
+(dV_1)^2+(ehv)^2=q^2.
+\]
+Using \(V_1^2=h^2w^2-g^2e^2\), this last equation becomes
+\[
+q^2=h^2t^2-(gde)^2,
+\qquad\text{or}\qquad
+\boxed{q^2+(gde)^2=(ht)^2.}
+\]
+Here the primitive brick edges are exactly
+\[
+X=gde,\qquad Y=dV_1,\qquad Z=ehv,
+\]
+and \(q^2=Y^2+Z^2\). Thus \(ht\) is precisely the space diagonal. This derivation confirms that no extra independent equation has appeared.
+
+**Strategic consequence.** E1 is a clean primitive-sum-of-two-squares reformulation and may expose useful gcd or Gaussian structure. But calling it a “global obstruction” describes its scope, not a reduction in difficulty: proving E1 is equivalent to proving there is no perfect cuboid, once the master-tuple coverage theorem is used. The paper's suggested height/discriminant argument would have to prove that equivalent global assertion; no separate height inequality is currently supplied. Do not count E1 itself as finite compression or as progress toward a proof until an additional theorem is found that rules out this normalized Pythagorean pair for structural reasons.
+
+This is a strategic diagnosis, not a rejection of the E1 formulation. Its value depends on whether the gcd-normalized variables admit a genuinely new uniform constraint.
