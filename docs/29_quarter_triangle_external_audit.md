@@ -198,178 +198,192 @@ This is a useful refinement: a rank-one configuration with quarter point (T_3) m
 
 ### 3.3 Correct parameter-level reduction of the coupled rank-one system
 
-**Correction to the first draft of this section:** the earlier draft incorrectly wrote (P_2+bg=k_2(m_2+n_2)^2) when the odd reduced leg of (T_2) is (ac). In fact (P_2=df+ac=2k_2m_2^2), so (P_2+bg=2k_2m_2(m_2+n_2)). The earlier claimed reduction to a single condition (2m_1(m_1+n_1)) square, and the conclusions (m_1=2u^2), (m_1+n_1=v^2), (n_1(m_1-n_1)sim rs), are withdrawn. The corrected calculation follows.
+**Correction to the first draft of this section:** the earlier draft incorrectly wrote \(P_2+bg=k_2(m_2+n_2)^2\) when \(ac\) is the odd reduced leg of \(T_2\). In fact \(P_2=df+ac=2k_2m_2^2\), so \(P_2+bg=2k_2m_2(m_2+n_2)\). The earlier claimed reduction to a single condition \(2m_1(m_1+n_1)\) square, and the conclusions \(m_1=2u^2\), \(m_1+n_1=v^2\), \(n_1(m_1-n_1)\sim rs\), are withdrawn.
 
-Assume (T_3=(cg,ab,ef)) is the quarter triangle and (v_2(c)<v_2(b)). Parameterize the other two primitive derived triangles by
-[
-egin{aligned}
-T_1=(ag,bc,de):quad&
-ag=k_1(m_1^2-n_1^2),quad bc=2k_1m_1n_1,quad
-de=k_1(m_1^2+n_1^2),\
-T_2=(bg,ac,df):quad&
-ac=k_2(m_2^2-n_2^2),quad bg=2k_2m_2n_2,quad
-df=k_2(m_2^2+n_2^2).
-end{aligned}
-]
-The orientation of (T_2) is as displayed because (ac/k_2) is its odd reduced leg. Let (r>s>0) be coprime of opposite parity, with (	au^2=r^2+s^2), for the quarter triangle:
-[
-cg=k_3(r^2-s^2)^2,quad
-ab=4k_3rs	au^2,quad
-ef=k_3(	au^4+4r^2s^2).
-]
+Assume \(T_3=(cg,ab,ef)\) is the quarter triangle and \(v_2(c)<v_2(b)\). Parameterize the other two primitive derived triangles by
+\[
+\begin{aligned}
+ag&=k_1(m_1^2-n_1^2),&bc&=2k_1m_1n_1,&de&=k_1(m_1^2+n_1^2),\\
+bg&=2k_2m_2n_2,&ac&=k_2(m_2^2-n_2^2),&df&=k_2(m_2^2+n_2^2).
+\end{aligned}
+\]
+For the quarter triangle, let \(r>s>0\) be coprime of opposite parity, with \(\tau^2=r^2+s^2\):
+\[
+cg=k_3(r^2-s^2)^2,\quad ab=4k_3rs\tau^2,\quad
+ef=k_3(\tau^4+4r^2s^2).
+\]
 
-For each triangle put (P_i=H_i+V_i) and (R_i=P_i+U_i), where (U_i,V_i) are its displayed legs and (H_i) its hypotenuse. Then
-[
-egin{aligned}
-P_1&=k_1(m_1+n_1)^2,& R_1&=2k_1m_1(m_1+n_1),\
-P_2&=2k_2m_2^2,& R_2&=2k_2m_2(m_2+n_2).
-end{aligned}
-]
-The two pair-Kummer conditions (Kpair) are therefore:
-- (P_1P_2/(2k_3)) is a square. Its squareclass is (k_1k_2/k_3), which is automatically trivial because (k_1k_2k_3) is a square by (G').
-- (k_3R_1R_2) is a square. Since (k_1k_2k_3) is a square, this reduces exactly to
-[
-oxed{m_1m_2(m_1+n_1)(m_2+n_2)inmathbb Q^2.}
-	ag{P'}
-]
-Thus the Kummer pair relation couples the two non-quarter parameter pairs; it does not single out one of them.
+For each triangle put \(P_i=H_i+V_i\) and \(R_i=P_i+U_i\), where \(U_i,V_i\) are its displayed legs and \(H_i\) its hypotenuse. Then
+\[
+\begin{aligned}
+P_1&=k_1(m_1+n_1)^2,&R_1&=2k_1m_1(m_1+n_1),\\
+P_2&=2k_2m_2^2,&R_2&=2k_2m_2(m_2+n_2).
+\end{aligned}
+\]
+The two pair-Kummer conditions are:
+- \(P_1P_2/(2k_3)\) is a square. Its squareclass is \(k_1k_2/k_3\), which is trivial because \(k_1k_2k_3\) is a square by the shared-gcd identity.
+- \(k_3R_1R_2\) is a square. This reduces exactly to
+\[
+\boxed{m_1m_2(m_1+n_1)(m_2+n_2)\in\mathbb Q^2.}
+\tag{P'}
+\]
 
-All three derived triangles have the same area (abcg/2). Consequently
-[
-egin{aligned}
-N&sim m_1n_1(m_1^2-n_1^2),\
-N&sim m_2n_2(m_2^2-n_2^2),\
-N&sim 2rs.
-end{aligned}
-	ag{Area}
-]
-Write (A_i=m_i(m_i+n_i)) and (B_i=n_i(m_i-n_i)). Then (P') says (A_1A_2) is a square, so (A_1sim A_2). The two area identities imply (A_1B_1sim A_2B_2), hence
-[
-oxed{A_1sim A_2,qquad B_1sim B_2,qquad A_1B_1sim2rs.}
-	ag{P''}
-]
-Equivalently, the two non-quarter primitive Pythagorean parameter pairs have matching squareclasses in both the (m(m+n)) and (n(m-n)) factors, and their common product has squareclass (2rs).
-
-This is the actual reduced arithmetic target. I do not know whether (P'') plus the cross-gcd restrictions of the shared cuboid forces a contradiction. In particular, no coprimality between factors belonging to different Pythagorean triangles has been proved.
+All three derived triangles have the same area. Consequently
+\[
+m_1n_1(m_1^2-n_1^2)\sim
+m_2n_2(m_2^2-n_2^2)\sim2rs.
+\]
+Write \(A_i=m_i(m_i+n_i)\) and \(B_i=n_i(m_i-n_i)\). Condition (P') gives \(A_1\sim A_2\), and equality of the area squareclasses then gives \(B_1\sim B_2\). Thus the exact reduced squareclass system is
+\[
+\boxed{
+A_1\sim A_2,\qquad B_1\sim B_2,\qquad A_1B_1\sim2rs.
+}
+\tag{P''}
+\]
+This is a coupled condition on the two non-quarter parameter pairs; it does not single out one pair.
 
 ### 3.4 Cyclic form and exact 2-adic information
 
-The preceding calculation is cyclic. If any one derived triangle (T_i) is the quarter triangle, the other two triangles have primitive Euclid parameter pairs ((m_j,n_j)), ((m_k,n_k)). Exactly one of their numerator legs is odd after primitive reduction; the other is even. Their pair-Kummer conditions and the square identity (k_ak_bk_cinmathbb Q^2) give
-[
-oxed{m_jm_k(m_j+n_j)(m_k+n_k)inmathbb Q^2.}
-]
-Equality of their areas and the quarter-triangle area then gives
-[
-oxed{
-m_j(m_j+n_j)sim m_k(m_k+n_k),quad
-n_j(m_j-n_j)sim n_k(m_k-n_k),quad
-m_jn_j(m_j^2-n_j^2)sim2rs.
-}
-]
-These are necessary conditions for the rank-one-plus-quarter case in each cyclic orientation.
+The preceding reduction is cyclic. If \(T_i\) is the quarter triangle and the other two primitive Euclid pairs are \((m_j,n_j)\), \((m_k,n_k)\), then
+\[
+m_j(m_j+n_j)\sim m_k(m_k+n_k),\quad
+n_j(m_j-n_j)\sim n_k(m_k-n_k),\quad
+m_jn_j(m_j^2-n_j^2)\sim2rs.
+\]
+These are necessary conditions in each cyclic orientation.
 
-There is a modest 2-adic consequence. Since (m_j+n_j) and (m_k+n_k) are odd, the first square condition forces
-[
-v_2(m_j)+v_2(m_k)equiv0pmod2.
-]
-Thus (m_j,m_k) have the same parity of 2-adic valuation. Because each Euclid pair has opposite parity, the even parameter in the two non-quarter pairs is either both (m)'s or both (n)'s. The area-squareclass equality forces those two even parameters to have the same valuation parity. More precisely, that parity is
-[
-v_2(N)equiv1+v_2(rs)pmod2.
-]
-This is a relation among the primitive triangle parameters, not a proved restriction that (v_2(b)) and (v_2(c)) have the same parity.
+For the \(T_3\)-quarter orientation with \(v_2(c)<v_2(b)\), put
+\[
+A=v_2(m_1n_1),\quad B=v_2(m_2n_2),\quad C=v_2(rs).
+\]
+The actual gcd scales satisfy \(v_2(k_1)=0\) and \(v_2(k_2)=v_2(k_3)=v_2(c)\). From the exact edge products \(bc=k_1(2m_1n_1)\), \(bg=k_2(2m_2n_2)\), and \(ab=k_3(4rs\tau^2)\), together with \(a,g\) odd and \(b,c\) even, we obtain
+\[
+\boxed{B=C+1,\qquad A-C=2v_2(c)+1\ge3.}
+\tag{V2}
+\]
+This is stronger than the parity consequence of (P''). It is an exact local compatibility condition, not a contradiction by itself.
 
-For completeness, the quarter triangle's even leg is (4k_i rs	au^2). Thus its exact edge-valuation translation is:
-- quarter (T_a=(ag,bc,de)): (v_2(b)+v_2(c)=2+v_2(rs)), since (k_a) is odd;
-- quarter (T_b=(bg,ac,df)): (v_2(c)-v_2(b)=2+v_2(rs));
-- quarter (T_c=(cg,ab,ef)): (v_2(b)-v_2(c)=2+v_2(rs)).
+### 3.5 Cross-triangle reconstruction and the space-diagonal equation
 
-These are exact identities under the indicated quarter orientation, but by themselves they do not give a contradiction or a uniform exclusion.
+Write the three primitive derived triples as
+\[
+T_1=(u_1,v_1,h_1),\quad T_2=(u_2,v_2,h_2),\quad T_3=(u_3,v_3,h_3),
+\]
+in the coordinate order \((ag,bc,de)\), \((bg,ac,df)\), \((cg,ab,ef)\), with scales \(k_1,k_2,k_3\). In a genuine cuboid,
+\[
+\begin{aligned}
+a^2&=\frac{k_1k_2}{k_3}\frac{u_1v_2}{u_3},&
+b^2&=\frac{k_1k_2}{k_3}\frac{u_2v_1}{u_3},\\
+c^2&=\frac{k_2k_3}{k_1}\frac{u_3v_2}{u_1},&
+g^2&=\frac{k_1k_2}{k_3}\frac{u_1u_2}{v_3}.
+\end{aligned}
+\]
+Since \(k_1k_2k_3\) is a square, all displayed scale ratios are squares. Equal areas give \([u_iv_i]=[2N]\) for all three triangles. It follows that the three edge-reconstruction squareclasses
+\[
+[u_1u_3v_2],\quad [u_2u_3v_1],\quad [u_1u_2v_3]
+\]
+are equal. In the \(T_3\)-quarter orientation \(u_3=(r^2-s^2)^2\) is a square, so their common class is
+\[
+\boxed{D=[(m_1^2-n_1^2)(m_2^2-n_2^2)].}
+\tag{D}
+\]
+Rational edge reconstruction requires \(D=1\). The parameter conditions (P'') alone do not imply this.
 
-### 3.5 Cross-triangle reconstruction and the remaining space-diagonal equation
+There is a further exact equation. Put
+\[
+\rho_1=\frac{ag}{bc},\quad \rho_2=\frac{bg}{ac},\quad
+\rho_3=\frac{cg}{ab}.
+\]
+The space-diagonal equation is exactly
+\[
+\boxed{\rho_1+\rho_2+\rho_3=\rho_1\rho_2\rho_3.}
+\tag{SD}
+\]
+In the present parameterization,
+\[
+\rho_1=\frac{m_1^2-n_1^2}{2m_1n_1},\quad
+\rho_2=\frac{2m_2n_2}{m_2^2-n_2^2},\quad
+\rho_3=\frac{(r^2-s^2)^2}{4rs(r^2+s^2)}.
+\]
+Equation (SD) is the original space-diagonal relation in ratio coordinates; it is not implied by the Kummer squareclasses or the quarter condition.
 
-The parameter squareclasses above are not the whole compatibility problem. Write the three primitive derived Pythagorean triples as
-[
-T_1=(u_1,v_1,h_1),quad T_2=(u_2,v_2,h_2),quad T_3=(u_3,v_3,h_3),
-]
-where the coordinates correspond, in order, to
-[
-(ag,bc,de),quad(bg,ac,df),quad(cg,ab,ef),
-]
-and let their scales be (k_1,k_2,k_3). In a genuine cuboid,
-[
-egin{aligned}
-a^2&=rac{k_1k_2}{k_3}rac{u_1v_2}{u_3},&
-b^2&=rac{k_1k_2}{k_3}rac{u_2v_1}{u_3},\
-c^2&=rac{k_2k_3}{k_1}rac{u_3v_2}{u_1},&
-g^2&=rac{k_1k_2}{k_3}rac{u_1u_2}{v_3}.
-end{aligned}
-]
-Since (k_1k_2k_3) is a square, each scale ratio displayed is a square. The three edge-reconstruction squareclasses therefore reduce to
-[
-[u_1u_3v_2],quad [u_2u_3v_1],quad [u_1u_2v_3].
-]
-The equal-area identities (u_iv_isim 2N) show that these three classes are equal. Thus the three derived triangles reconstruct rational edge products precisely when their common class is trivial. In the (T_3)-quarter orientation, (u_3=(r^2-s^2)^2) is already a square, so the common class is simply
-[
-oxed{D=[(m_1^2-n_1^2)(m_2^2-n_2^2)].}
-	ag{D}
-]
-The parameter conditions (P'') do not force (D=1).
-
-There is also an exact space-diagonal condition. Put
-[
-ho_1=rac{ag}{bc}=rac{m_1^2-n_1^2}{2m_1n_1},quad
-ho_2=rac{bg}{ac}=rac{2m_2n_2}{m_2^2-n_2^2},quad
-ho_3=rac{cg}{ab}=rac{(r^2-s^2)^2}{4rs(r^2+s^2)}.
-]
+**Control example.** Take
+\[
+(m_1,n_1)=(128,7),\quad(m_2,n_2)=(8,7),\quad(r,s,\tau)=(21,20,29).
+\]
 Then
-[
-oxed{ho_1+ho_2+ho_3=ho_1ho_2ho_3}
-	ag{SD}
-]
-is exactly (g^2=a^2+b^2+c^2), after multiplying by (abc/g). It is not implied by the Kummer pair squareclasses or the quarter condition. It is a useful normalized equation for studying their intersection, not a new independent theorem.
-
-For the (T_3)-quarter orientation with (v_2(c)<v_2(b)), let
-[
-A=v_2(m_1n_1),quad B=v_2(m_2n_2),quad C=v_2(rs).
-]
-The actual edge scales have (v_2(k_1)=0) and (v_2(k_2)=v_2(k_3)=v_2(c)). The identities (bg=k_2(2m_2n_2)), (ab=k_3(4rs(r^2+s^2))), and (bc=k_1(2m_1n_1)), together with (a,g) odd and (b,c) even, give
-[
-oxed{B=C+1,qquad A-C=2v_2(c)+1ge3.}
-	ag{V2}
-]
-This is an exact necessary local condition, not merely a parity statement. It explains why many abstract parameter matches fail to come from a primitive cuboid.
-
-**Control example: the squareclass system alone has nontrivial solutions.** Take
-[
-(m_1,n_1)=(8,7),quad(m_2,n_2)=(128,7),quad(r,s,	au)=(21,20,29).
-]
-Then
-[
-A_1=120sim30,quad B_1=7,qquad
-A_2=17280sim30,quad B_2=847sim7,
-]
-and (A_iB_isim2rssim210). Also
-[
+\[
+A_1=17280\sim30,\quad B_1=847\sim7,\qquad
+A_2=120\sim30,\quad B_2=7,
+\]
+and \(A_iB_i\sim2rs\sim210\). Also
+\[
 m_1m_2(m_1+n_1)(m_2+n_2)=1440^2,
-]
-and the edge class (D) is trivial. The primitive triangles are
-[
-(15,112,113),quad(1792,16335,16433),quad
+\]
+and \(D=1\), since
+\[
+(m_1^2-n_1^2)(m_2^2-n_2^2)=16335\cdot15=495^2.
+\]
+The primitive derived triples are
+\[
+(16335,1792,16433),\quad(112,15,113),\quad
 (1681,1412880,1412881).
-]
-They can be scaled by (k_1=156948,k_2=1189,k_3=132), for which (k_1k_2k_3=156948^2), and their leg products agree exactly. The corresponding edge products reconstruct
-[
-(a,b,c,g)=(14355,12992,1353,164).
-]
-But this is **not** a cuboid: (g) is even, (c) is odd, and (g^2
-e a^2+b^2+c^2). In ratio form,
-[
-(ho_1,ho_2,ho_3)=
-left(rac{15}{112},rac{1792}{16335},rac{1681}{1412880}ight),
-]
-which fails (SD) by a wide margin. This example is a control showing that the squareclass conditions and the three derived Pythagorean triangles do not enforce the original cuboid compatibility.
+\]
+They can be scaled by \(k_1=1189,k_2=156948,k_3=132\), with
+\[
+k_1k_2k_3=156948^2,
+\]
+and their leg products agree exactly. The shared edge products reconstruct
+\[
+(a,b,c,g)=(14355,12992,164,1353).
+\]
+This has the primitive parity pattern \(a,g\) odd and \(b,c\) even, and \(\gcd(a,b,c)=1\), but it is not a cuboid:
+\[
+g^2=1830609\ne374884985=a^2+b^2+c^2.
+\]
+Thus even (P''), (V2), \(D=1\), and rational edge-product reconstruction do not enforce (SD).
 
-A bounded exploratory search of primitive parameter pairs through (mle500), combined with generated quarter pairs from Pythagorean triples with Euclid parameters below (150), found examples satisfying the squareclass conditions and (V2), but their class (D) was nontrivial (the observed example had (D=697=17cdot41)). No example in that finite search satisfied both (D=1) and (V2). This is only a computational pattern: the search is incomplete, no universal bound is proved, and it is not evidence that the intersection is empty. The next precise question is whether (D=1) and (V2) can coexist under the cross-gcd restrictions of the shared cuboid variables, and then whether (SD) can hold.
+### 3.6 The additional rank-one configuration compatibility
+
+The external formalization's IsConfig condition (Asiryan's cuboid-configuration relation) is stronger than the pairwise Kummer squareclasses. For a genuine cuboid, the three elliptic-curve abscissas are
+\[
+x_i=-N\,t_i,\qquad t_i=\frac{U_i}{H_i+V_i},
+\]
+and the IsConfig compatibility is
+\[
+x_1x_2+x_1x_3+x_2x_3=N^2.
+\]
+Therefore
+\[
+\boxed{t_1t_2+t_1t_3+t_2t_3=1.}
+\tag{IC}
+\]
+In the \(T_3\)-quarter orientation these parameters simplify to
+\[
+t_1=\frac{m_1-n_1}{m_1+n_1},\quad
+t_2=\frac{n_2}{m_2},\quad
+t_3=\left(\frac{r-s}{r+s}\right)^2.
+\]
+Solving (IC) for \(t_3\) gives the additional necessary square condition
+\[
+\boxed{
+Z:=\frac{1-t_1t_2}{t_1+t_2}
+=\frac{m_2(m_1+n_1)-n_2(m_1-n_1)}
+       {m_2(m_1-n_1)+n_2(m_1+n_1)}
+\in\mathbb Q^2.
+}
+\tag{Q}
+\]
+This is a much sharper test than (P'') alone. It also shows why the squareclass and quarter conditions are not the full rank-one configuration: the compatibility of the three x-coordinates must be imposed.
+
+A bounded exploratory search with \(m_i\le500\) and quarter-pair Euclid parameters below \(150\) found nine ordered parameter matches satisfying (P'') and (V2): six with \(D=1\), and three with \(D=697=17\cdot41\). The four distinct values of \(Z\) were
+\[
+\frac{233}{1913},\quad \frac{797}{11885},\quad
+\frac{100801}{15121},\quad \frac{131897}{191369};
+\]
+none is a rational square. This is only a finite computational observation, not a theorem and not evidence that the unrestricted system is empty. The search did not impose every cross-gcd condition or prove a bound on the parameters.
+
+**Formalization caveat.** The inspected external Lean files RankOneReduction.lean, CongruentRank.lean, DivPolyFormula.lean, and Torsion.lean formalize the reduction to the odd/odd/even index pattern and prove the torsion and division-polynomial ingredients. However, PrimitiveDivisorStep is still introduced as a hypothesis in CongruentRank.lean; the final not_rankOne_of_primitiveDivisorStep theorem remains conditional on it. I have not independently run the external Lean build or verified that this hypothesis is discharged elsewhere. Thus this audit does **not** certify an unconditional rank-one exclusion from that repository alone.
 
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
