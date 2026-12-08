@@ -144,31 +144,37 @@ The smallest Euler brick \((44,117,240)\) fails this condition for every choice 
 \]
 Thus even the basic Euler brick is outside the Master-Hit parametrized class. This does not rule out the possibility that every *perfect* cuboid satisfies the condition, but it shows that such a coverage theorem would be a substantive extra theorem, not a routine converse.
 
-There is a useful exact reformulation of the coverage gap. For a primitive cuboid define
+There is a useful exact reformulation of the coverage gap. In a primitive cuboid exactly one edge is odd; call it \(a\), and call the even edges \(b,c\). Define
 \[
 d_{ab}=\gcd(a,b),\quad d_{ac}=\gcd(a,c),\quad d_{bc}=\gcd(b,c),
+\qquad
+\alpha=\frac{a}{d_{ab}d_{ac}}.
 \]
-and residuals
+The Master-Hit form with distinguished edge \(a\) is equivalent to \(\alpha=1\). Indeed, if \(\alpha=1\), the two primitive Pythagorean face pairs
 \[
-\alpha=\frac{a}{d_{ab}d_{ac}},\quad
-\beta=\frac{b}{d_{ab}d_{bc}},\quad
-\gamma=\frac{c}{d_{ac}d_{bc}}.
+(d_{ac},d_{bc}\,b/(d_{ab}d_{bc}))=(d_{ac},b/d_{ab})
+\quad\text{and}\quad
+(d_{ab},d_{bc}\,c/(d_{ac}d_{bc}))=(d_{ab},c/d_{ac})
 \]
-These are positive integers. The Master-Hit form with distinguished edge \(a\) is equivalent to \(\alpha=1\): if \(\alpha=1\), the two primitive Pythagorean face pairs
-\[
-(d_{ac},d_{bc}\beta),\qquad(d_{ab},d_{bc}\gamma)
-\]
-give the two Euclid pairs and reconstruct
+have odd first legs and even second legs, and their hypotenuses are the corresponding face diagonals divided by \(d_{ab}\) and \(d_{ac}\). They supply the two Euclid pairs and reconstruct
 \[
 (a,b,c)=(U_1U_2,V_1U_2,U_1V_2).
 \]
-Conversely, the Master-Hit gcd identities force \(a=d_{ab}d_{ac}\), i.e. \(\alpha=1\). Permuting the edges gives the other two cases.
-
-Thus a clean global bridge would be the single lemma:
+Conversely, in every Master-Hit, primitivity of the Euclid pairs gives
 \[
-\boxed{\text{Every primitive perfect cuboid has }\min(\alpha,\beta,\gamma)=1.}
+\gcd(a,b)=U_2,\qquad \gcd(a,c)=U_1,
 \]
-This is not proved. The Euler brick has \((\alpha,\beta,\gamma)=(11,39,20)\), so the statement is false for general Euler bricks and would have to use the body-diagonal condition in an essential way. It is, however, a precise finite-length target: if proved, every perfect cuboid would lie in one of the three Master-Hit charts, where Conjecture E1 could be attacked by a fixed-dimensional algebraic argument. The proof must not assume the lemma from primitive face-triple properties alone.
+so \(a=U_1U_2=d_{ab}d_{ac}\), i.e. \(\alpha=1\). The distinguished edge must be the odd edge; permuting the labels does not turn an even edge into the distinguished Master-Hit edge.
+
+Thus a clean global bridge would be the single lemma
+\[
+\boxed{a_{\rm odd}=\gcd(a_{\rm odd},b)\gcd(a_{\rm odd},c).}
+\]
+This is not proved. For the Euler brick, the odd edge is \(117\), and
+\[
+\gcd(117,44)\gcd(117,240)=1\cdot3=3\ne117.
+\]
+So the statement is false for general Euler bricks and would have to use the body-diagonal condition in an essential way. It is nevertheless a precise finite-length target: if proved for perfect cuboids, every primitive perfect cuboid would lie in the Master-Hit chart, where Conjecture E1 could be attacked by a fixed-dimensional algebraic argument. The proof must not assume it from primitive face-triple properties alone.
 
 **Decision: retain Conjecture E1 as a finite-dimensional test problem, not as a global route yet.** The shortest useful next step would be to derive the explicit polynomial system obtained by imposing both \(M=Q^2\) and \(\xi^2+\eta^2=R^2\), split according to the exact gcd factors, and see whether it reduces to a fixed finite list of curves of genus at least two or to a uniform height bound. Do not enumerate fixed \((m,n)\) elliptic fibres: that would reintroduce infinitely many cases. Even a proof of E1 would still require a coverage theorem showing that every primitive perfect cuboid is a Master-Hit.
 
