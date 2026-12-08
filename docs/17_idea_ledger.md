@@ -167,3 +167,6 @@
 
 
 | 22 | Dec 8 | Audit of external Condition-D elliptic-fibration proof chain | expected a fixed-curve global route might close the problem | finite architecture exists in principle, but the claimed rank-zero family theorem uses a nonuniform/incomplete 2-descent: root-difference identity is misread (k² called 2k²), and 2-isogeny candidate divisors involve primes of k and k²−4; O0 rank also open | L / reject current proof claim, retain architecture only if full uniform descent is proved | yes: archive's later README overstates what its detailed note proves | medium |
+
+
+| 23 | Dec 8 | Paired primitive representations of f1 and cross-gcd divisibility | expected second representation might couple E1 to M more tightly | proved f1=(W1U2)^2+(U1V2)^2=(W2U1)^2+(U2V1)^2; gcds are g h1 and g h2; if f1=S² then g h1 h2 divides S | L / exact divisibility refinement; Peschmann's Gaussian alternatives are prior art, no novelty claim | no contradiction: h1,h2 are unbounded split-prime gcds; both representations are the same norm | medium |
