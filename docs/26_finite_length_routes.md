@@ -2352,3 +2352,96 @@ In that event the rank-\(<9\) Dem'yanenko–Manin criterion is automatically una
 There is one immediate refinement, conditional on the exact cuboid-to-canonical-coordinate dictionary. Each quotient \(F_i\to\mathbb P^1_t\) is a double cover branched at four of the five values \(\{\infty,-A,2,-2,t_*\}\); with the origins fixed in §§2.21–2.23, those four branch points are precisely the \(2\)-torsion points on the corresponding elliptic factor. If the seven nonzero-length conditions imply that a cuboid point has all five canonical coordinates nonzero, then its \(t\)-value avoids all five branch values, and none of its five elliptic projections is \(2\)-torsion. That implication must be checked from the original cuboid parameter map before using it. Under that condition, any torsion projection has order \(>2\) and at most \(12\) by Mazur's theorem, since the point and all five quotient maps are rational over \(\mathbb Q\).
 
 The next discriminating task is therefore finite and explicit: use the five quotient maps and division polynomials for orders \(3,\ldots,12\) to classify the torsion-projection loci, then test whether their preimages contain any nondegenerate rational cuboid point. If all five projections are forced non-torsion, record the rank-nine lower bound as a necessary condition and redirect the DM route; if a higher-order torsion projection is possible, isolate its exact parameter locus and test it against the seven nonzero length conditions.
+
+
+### 2.38 A non-branch rational point has non-torsion projection to \(E_1\)
+
+This proves one instance of Stoll's “usually” orbit-rank observation for every rational point in the non-branch locus of the present family.
+
+Assume \(r\in\mathbb Q\) with \(0<r<1\), so
+\[
+0<\kappa<1,\qquad
+\rho_+^2=1+\kappa,\qquad \rho_-^2=1-\kappa,
+\qquad \rho_\pm\in\mathbb Q.
+\]
+The \(i=1\) quotient in §2.23 is
+\[
+E_1:\quad y^2=x(x+4\kappa)(x-4),\qquad x=2-t.
+\]
+The rational 2-torsion points correspond to the four branch values \(t=2,-2,t_*,\infty\) of \(F_1\to\mathbb P^1_t\). Thus a point of \(C_T(\mathbb Q)\) away from the five branch values has non-2-torsion image on \(E_1\).
+
+We first determine the rational torsion subgroup of \(E_1\). Since \(1\pm\kappa\) are squares in \(\mathbb Q\), one has
+\[
+v_3(\kappa)>0.
+\]
+Indeed, if \(v_3(\kappa)<0\), then
+\[
+\frac{1+\kappa}{1-\kappa}
+\equiv -1\pmod 3,
+\]
+contradicting that this ratio is a square in \(\mathbb Q_3\). If \(v_3(\kappa)=0\), then \(\kappa\equiv1\) or \(2\pmod3\), and one of \(1+\kappa,1-\kappa\) is a nonsquare unit modulo 3.
+
+At \(3\), the curve has multiplicative reduction: \(c_4=16(\kappa^2+\kappa+1)\) is a unit and the reduced cubic is
+\[
+y^2=x^2(x-1).
+\]
+Its node has tangent cone \(y^2+x^2=0\), nonsplit over \(\mathbb F_3\). For nonsplit multiplicative reduction, the nonsingular reduction group has order \(3+1=4\), the rational component group has order at most \(2\), and the formal subgroup is torsion-free. Hence
+\[
+\#E_1(\mathbb Q_3)_{\rm tors}\le8,
+\qquad
+\#E_1(\mathbb Q)_{\rm tors}\le8.
+\]
+On the other hand, \(E_1(\mathbb Q)\) contains the full 2-torsion and the point
+\[
+P_1=\bigl(4(1+\rho_+),\,8\rho_+(1+\rho_+)\bigr),
+\qquad 2P_1=(4,0).
+\]
+Together with \((0,0)\), this gives a subgroup \(C_4\times C_2\) of order eight. Therefore
+\[
+E_1(\mathbb Q)_{\rm tors}\cong C_4\times C_2.
+\]
+Its order-four points have precisely the two possible \(x\)-coordinates
+\[
+x_+=4(1+\rho_+),\qquad
+x_-=-4(\rho_+-1).
+\]
+
+Now let \(P\in C_T(\mathbb Q)\) be away from the five branch values, and suppose its image on \(E_1\) is torsion. It must have order four. Since \(X_0\ne0\), normalize \(X_0=1\). The canonical equations in §2.19, with \(d_0=-\kappa,d_1=d_2=-1,d_3=-\kappa,d_4=1\), give the exact square conditions
+\[
+X_1^2=\kappa(4\kappa^2-x),\quad
+X_2^2=-\kappa x,\quad
+X_3^2=4-x,\quad
+X_4^2=\kappa(x+4\kappa).
+\tag{2.38.1}
+\]
+If \(x=x_+>0\), then \(X_2^2=-\kappa x<0\), impossible over \(\mathbb Q\).
+
+If \(x=x_-=-4(\rho_+-1)\), then (2.38.1) gives
+\[
+X_3^2=4\rho_+,\qquad
+X_2^2=4(\rho_+-1)^2(\rho_++1).
+\]
+Thus there are \(u,v\in\mathbb Q\) with
+\[
+\rho_+=u^2,\qquad \rho_++1=v^2.
+\]
+Since \(\kappa=\rho_+^2-1=u^4-1\) and \(\rho_-^2=1-\kappa\), there is also \(w\in\mathbb Q\) with
+\[
+v^2=u^2+1,\qquad w^2=2-u^4.
+\]
+This system has no solution over \(\mathbb Q_3\): if \(u\in\mathbb Z_3\), then \(u\equiv0\pmod3\) makes \(w^2\equiv2\pmod3\), while \(u\equiv\pm1\pmod3\) makes \(v^2\equiv2\pmod3\). If \(v_3(u)<0\), then
+\[
+(w/u^2)^2=2/u^4-1\equiv-1\pmod3,
+\]
+again impossible. Hence \(x=x_-\) is also excluded.
+
+We conclude
+\[
+\boxed{\pi_1(P)\in E_1(\mathbb Q)\text{ is non-torsion}}
+\]
+for every rational point \(P\) in the non-branch locus of \(C_T\) with \(0<r<1\). In particular, if the cuboid-to-canonical-model dictionary identifies every nondegenerate cuboid point with this non-branch locus, then any perfect cuboid forces
+\[
+\operatorname{rk}E_1(\mathbb Q)\ge1.
+\]
+
+**Scope.** This establishes non-torsion for the \(E_1\)-projection only. It does not yet establish non-torsion on the other four factors, nor the rank-nine lower bound. The analogous torsion-projection audits for \(E_1^{(-1)},E_2,E_2^{(-1)},E_A\) remain open.
