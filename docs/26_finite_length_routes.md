@@ -96,91 +96,86 @@ The first two faces are nonprimitive (their parameter gcds are 4 and 3), exactly
 Primary source: https://arxiv.org/pdf/2602.00239
 
 
-### 2.6 Master-Hit exponent-one blocker: a finite algebraic subproblem, but incomplete coverage
+### 2.6 Master-tuple reduction and the global E1 obstruction (Peschmann, 2026)
 
-René Peschmann, “Exponent-one blockers and a Mordell–Weil construction of Euler bricks,” arXiv:2605.00573v1, gives a useful fixed-dimensional reformulation for a restricted class. For coprime opposite-parity pairs \((a,b)\), \((m,n)\), put
-\[
-U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
-\]
-\[
-U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2.
-\]
-The Master-Hit condition is
-\[
-M=(V_1U_2)^2+(U_1V_2)^2=\square,
-\]
-and the space-diagonal condition is
-\[
-f_1=(W_1U_2)^2+(U_1V_2)^2=\square.
-\]
-The paper explicitly does **not** claim that every body cuboid arises from this parametrization (its Remark 2.3). Thus any theorem in this family alone would not settle the unrestricted problem.
+The earlier version of this note incorrectly treated coverage by Master-Hits as open. This is corrected here.
 
-The paper's useful exact compression is
+Peschmann, “A torsion-intersection proof of perfect-cuboid nonexistence on 1,072 explicit master-tuple fibers,” arXiv:2604.28072v1, Theorem 2.4, proves that **every primitive Euler brick is represented by a master tuple, up to the explicit common scale**. The proof is elementary and should be regarded as a proved structural reduction, subject to the usual independent verification of the paper:
+
+Let \((X,Y,Z)\) be primitive, with \(X\) the unique odd edge, and put
 \[
-g_0=\gcd(W_1U_2,U_1V_2),\quad
-\xi=W_1U_2/g_0,\quad \eta=U_1V_2/g_0,
+d=\gcd(X,Y),\qquad e=\gcd(X,Z).
 \]
-with \(\gcd(\xi,\eta)=1\) and
+Then \((X/d,Y/d)\) and \((X/e,Z/e)\) are primitive Pythagorean leg pairs. Euclid parametrization gives
+\[
+U_1=X/d,\quad V_1=Y/d,\qquad
+U_2=X/e,\quad V_2=Z/e,
+\]
+with \(U_i^2+V_i^2=W_i^2\). Also \(\gcd(d,e)=1\), since a common prime would divide \(X,Y,Z\). Put \(g=\gcd(U_1,U_2)\). The primitive-brick condition gives
+\[
+d=U_2/g,\qquad e=U_1/g,
+\]
+and hence
+\[
+(X,Y,Z)=\frac1g(U_1U_2,V_1U_2,U_1V_2).
+\]
+The third face condition is precisely that
+\[
+M=(V_1U_2)^2+(U_1V_2)^2
+\]
+is a square after the same scaling. This is the Master-Hit condition. The paper's Theorem 2.4 also establishes uniqueness up to swapping the two even edges.
+
+**Correction to the previous proposed gcd lemma.** The identity
+\[
+X=\gcd(X,Y)\gcd(X,Z)
+\]
+is equivalent to \(g=1\), not a necessary condition for a primitive Euler brick. In general
+\[
+X=g\,\gcd(X,Y)\gcd(X,Z).
+\]
+For the Euler brick \((44,117,240)\), with odd edge \(X=117\), one has \(d=1,e=3,g=39\), so it is represented by the master tuple \((a,b,m,n)=(121,4,64,25)\) even though \(X\ne de\). The earlier assertion that the Euler brick lies outside the Master-Hit parametrization was false.
+
+Primary source: https://arxiv.org/html/2604.28072v1, especially Theorem 2.4 and its proof.
+
+### 2.7 Conjecture E1: a genuinely global one-statement obstruction
+
+Peschmann, “Exponent-one blockers and a Mordell–Weil construction of Euler bricks,” arXiv:2605.00573v1, defines
+\[
+f_1=(W_1U_2)^2+(U_1V_2)^2,
+\quad
+g_0=\gcd(W_1U_2,U_1V_2),
+\]
+\[
+\xi=W_1U_2/g_0,\qquad \eta=U_1V_2/g_0.
+\]
+Then \(\gcd(\xi,\eta)=1\) and
 \[
 f_1=g_0^2(\xi^2+\eta^2).
 \]
-It reduces the no-square claim to Conjecture E1: \(\xi^2+\eta^2\) is never a square for a Master-Hit. This is a fixed four-parameter Diophantine statement, rather than a prime-by-prime enumeration, and is therefore a plausible finite-length subproblem. But the paper states it as a conjecture, verifies it computationally on 151,575 fully factored Master-Hits, and says its proposed proof stalls at a height/discriminant estimate on the elliptic fibres. The exponent-one refinement outside the 29 canonical parameter expressions is also conjectural; it is stronger than needed for nonexistence.
+Conjecture E1 says that \(\xi^2+\eta^2\) is never a square for any Master-Hit. By the structural reduction above, proving E1 would rule out every perfect cuboid, not merely a restricted subfamily: a primitive perfect cuboid yields a master tuple and its scaled space-diagonal square condition makes \(f_1\) a square.
 
-A quick coverage test makes the gap concrete. In every Master-Hit,
-\[
-x=U_1U_2,\quad y=V_1U_2,\quad z=U_1V_2,
-\]
-and the two Euclid pairs are primitive, so
-\[
-\gcd(x,y)=U_2,\qquad \gcd(x,z)=U_1.
-\]
-Consequently the distinguished edge necessarily satisfies
-\[
-\boxed{x=\gcd(x,y)\gcd(x,z).}
-\]
-The smallest Euler brick \((44,117,240)\) fails this condition for every choice of distinguished edge:
-\[
-44\ne1\cdot4,\quad117\ne1\cdot3,\quad240\ne4\cdot3.
-\]
-Thus even the basic Euler brick is outside the Master-Hit parametrized class. This does not rule out the possibility that every *perfect* cuboid satisfies the condition, but it shows that such a coverage theorem would be a substantive extra theorem, not a routine converse.
+The exponent-one blocker conjecture is stronger than needed. The weaker assertion that at least one odd-exponent prime divides \(f_1\) is equivalent to E1 and suffices for nonexistence. E1 has been checked on the paper's finite data, but remains conjectural. The paper itself identifies the obstruction to proof as a height/discriminant estimate on the elliptic fibres; it says the discriminant is explicit but not factor-controllable for general \((m,n)\) (arXiv:2605.00573v1, §4.6).
 
-There is a useful exact reformulation of the coverage gap. In a primitive cuboid exactly one edge is odd; call it \(a\), and call the even edges \(b,c\). Define
-\[
-d_{ab}=\gcd(a,b),\quad d_{ac}=\gcd(a,c),\quad d_{bc}=\gcd(b,c),
-\qquad
-\alpha=\frac{a}{d_{ab}d_{ac}}.
-\]
-The Master-Hit form with distinguished edge \(a\) is equivalent to \(\alpha=1\). Indeed, if \(\alpha=1\), the two primitive Pythagorean face pairs
-\[
-(d_{ac},d_{bc}\,b/(d_{ab}d_{bc}))=(d_{ac},b/d_{ab})
-\quad\text{and}\quad
-(d_{ab},d_{bc}\,c/(d_{ac}d_{bc}))=(d_{ab},c/d_{ac})
-\]
-have odd first legs and even second legs, and their hypotenuses are the corresponding face diagonals divided by \(d_{ab}\) and \(d_{ac}\). They supply the two Euclid pairs and reconstruct
-\[
-(a,b,c)=(U_1U_2,V_1U_2,U_1V_2).
-\]
-Conversely, in every Master-Hit, primitivity of the Euclid pairs gives
-\[
-\gcd(a,b)=U_2,\qquad \gcd(a,c)=U_1,
-\]
-so \(a=U_1U_2=d_{ab}d_{ac}\), i.e. \(\alpha=1\). The distinguished edge must be the odd edge; permuting the labels does not turn an even edge into the distinguished Master-Hit edge.
+**Finite-length assessment:** E1 is an attractive single global target—no prime-pattern enumeration—but its four integer parameters are unbounded. It is not a finite computation merely because it is one statement. A proof must derive a uniform height/support bound or a uniform algebraic argument over all fibres. Fixed-\((m,n)\) Mordell–Weil enumeration is explicitly not an acceptable completion.
 
-Thus a clean global bridge would be the single lemma
-\[
-\boxed{a_{\rm odd}=\gcd(a_{\rm odd},b)\gcd(a_{\rm odd},c).}
-\]
-This is not proved. For the Euler brick, the odd edge is \(117\), and
-\[
-\gcd(117,44)\gcd(117,240)=1\cdot3=3\ne117.
-\]
-So the statement is false for general Euler bricks and would have to use the body-diagonal condition in an essential way. It is nevertheless a precise finite-length target: if proved for perfect cuboids, every primitive perfect cuboid would lie in the Master-Hit chart, where Conjecture E1 could be attacked by a fixed-dimensional algebraic argument. The proof must not assume it from primitive face-triple properties alone.
+### 2.8 The bounded master-fibre frontier and a new prime-cofactor condition
 
-**Decision: retain Conjecture E1 as a finite-dimensional test problem, not as a global route yet.** The shortest useful next step would be to derive the explicit polynomial system obtained by imposing both \(M=Q^2\) and \(\xi^2+\eta^2=R^2\), split according to the exact gcd factors, and see whether it reduces to a fixed finite list of curves of genus at least two or to a uniform height bound. Do not enumerate fixed \((m,n)\) elliptic fibres: that would reintroduce infinitely many cases. Even a proof of E1 would still require a coverage theorem showing that every primitive perfect cuboid is a Master-Hit.
+Cipollini, arXiv:2609.14526v1, claims to eliminate the 968 master-tuple fibres left after Peschmann's 1,072, thereby excluding every admissible fibre with \(m\le100\). The paper explicitly says this remains a bounded-fibre result. Its p-adic height-sieve tail estimate is load-bearing and deferred to a companion proof file; it needs independent audit before we rely on those 968 eliminations. Even if correct, the theorem leaves all \(m\ge101\).
 
-Primary source: https://arxiv.org/pdf/2605.00573
+Source: https://arxiv.org/abs/2609.14526
+
+A newly indexed Dec 1, 2026 preprint by Yi Yu, “The Perfect Cuboid Problem: A Prime–Cofactor Bound on Edges,” Zenodo 10.5281/zenodo.24702719, claims the following necessary condition: for any edge \(a\) of a primitive perfect cuboid, put \(N=a\) if \(a\) is odd and \(N=a/2\) if \(a\) is even. Whenever \(N=p^k m\), with \(p\) prime, \(k\ge1\), and \(p\nmid m\), one has
+\[
+p\le m^2.
+\]
+In particular it excludes an edge \(4p^k\) for \(p\ge5\). The result is advertised as a partial theorem, not a solution; its own metadata says AI-produced, not formalized in Lean, and not human peer-reviewed. I have only checked the indexed statement, not the full proof.
+
+This is a global necessary condition but **does not by itself give finite compression**: the cofactor \(m\) is unbounded, and the inequality permits arbitrarily large primes when the remaining cofactor grows. It may be useful only if combined with a second cuboid-specific estimate that bounds the cofactor or couples the three edge factorizations.
+
+Source: https://zenodo.org/records/24702719
 
 ## 3. Multivariate Chebyshev test: exact setup and obstruction
+
 
 Let
 \[
