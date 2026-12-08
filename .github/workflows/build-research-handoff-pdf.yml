@@ -43,6 +43,7 @@ jobs:
             -V monofont="DejaVu Sans Mono" \
             -V colorlinks=true \
             -o docs/research_handoff.pdf
+          pdfinfo docs/research_handoff.pdf | head -n 12
           test -s docs/research_handoff.pdf
           file docs/research_handoff.pdf
 
