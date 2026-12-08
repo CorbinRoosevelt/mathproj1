@@ -426,3 +426,6 @@ The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-ellip
 
 
 **Local normalization technique.** In docs/26 §2.22, the four quadratic-character twists are recovered from a single rational branch point: expand the quotient coordinate and a rational uniformizer on the original double cover, then use the rationality of the pulled-back canonical differentials \(dt/Y_i\). This avoids constructing each quotient map globally. It is a method-specific calculation here, not a general novelty claim.
+
+
+**Common-field reduction for the Stoll covers.** Docs/26 §2.29 shows that the ten conic coefficient vectors have squareclasses in \(\langle-1,\kappa\rangle\), because \(1\pm\kappa\) are squares for the Pythagorean parameter. Thus all 90 Stoll quartic algebras lie in \(\mathbb Q(i,\sqrt\kappa)\). This is a special simplification of the present family; it does not imply uniform rank bounds.
