@@ -81,7 +81,9 @@ conjugated/unconjugated Gaussian comparison remains open.
 ## Required read-in order for a fresh assistant
 
 Follow `docs/27_research_operating_system.md` rather than treating this handoff as the whole
-project. The prescribed order is:
+project. Begin with its **Quick start: how to conduct the next research session** and
+**The search principles that matter most here**; use its full decision loop and detailed
+protocol when choosing and developing a direction. The prescribed order is:
 
 1. `docs/20_status.md` — current mathematical state, qualifications, and bottlenecks.
 2. `docs/27_research_operating_system.md` — research method and decision loop.
