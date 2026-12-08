@@ -498,3 +498,7 @@ The standard is not that every session produces a theorem or a process improveme
 
 For a double cover \(z^2=F(P)\), do not test a base automorphism only by asking whether \(F(P')/F(P)\) is a square. If the transformed radicand is \(F(P)^{-1}\), the map \(z\mapsto z^{-1}\) is a valid lift. Check reciprocal and sign-changing transformations before declaring a translation or involution unable to lift. In the present genus-five cover, overlooking this reciprocal lift hid a free \(V_4\)-action and the larger \(D_8\times C_2\) symmetry.
 
+
+
+When a double cover is branched on a union of torsion cosets, compute the full stabilizer of the branch divisor in the relevant torsion subgroup, not only its \(2\)-torsion. A translation by a rational \(4\)-torsion point may preserve the branch divisor and lift only over a quadratic extension; test the resulting square-multiplier and its powers. In the present cover this produces an order-four lift \(\lambda\) with \(\lambda^2=\upsilon\), enlarging the known symmetry subgroup to order 32.
+
