@@ -1669,3 +1669,112 @@ This remains true for all 90 choices of representations and coordinate orderings
 
 **Why this matters.** The covering collection no longer produces 90 unrelated quartic fields. For each cuboid parameter, every genus-one curve in the Stoll reduction is defined over a subfield of the same \(L\); the only variable quadratic generator is \(\sqrt\kappa\). In particular, the field discriminants are supported only at \(2\) and primes dividing the numerator/denominator of \(\kappa\). This is a genuine arithmetic simplification, but it does not itself bound the ranks or Selmer groups of the genus-one curves.
 
+
+
+### 2.30 A representative Case-2 cover: its étale algebra splits, but its rank threshold fails generically
+
+Take
+\[
+T=[D_{01}-D_{02}],
+\]
+which is Stoll's Case 2 with \((i,j,k,l,m)=(0,1,2,3,4)\). Write
+\[
+q=\rho_-=\frac{1-2r-r^2}{1+r^2},\qquad
+p=\rho_+=\frac{1+2r-r^2}{1+r^2},
+\]
+so \(q^2=1-\kappa\), \(p^2=1+\kappa=2-q^2\).
+
+In the canonical coordinates \(X_0,\ldots,X_4\), the three conics required by Stoll's Case 2 are
+\[
+\begin{aligned}
+Q_{12}:&\quad 4(1+\kappa)X_0^2=X_3^2+\kappa^{-1}X_4^2,\\
+Q_{02}:&\quad \kappa^{-2}X_1^2=X_3^2-\frac{1-\kappa}{\kappa^2}X_4^2,\\
+Q_{01}:&\quad \frac{1+\kappa}{\kappa^2}X_2^2=X_3^2-\frac1{\kappa^2}X_4^2.
+\end{aligned}
+\]
+Thus Stoll's parameters are
+\[
+a=4(1+\kappa),\quad b=-1/\kappa,\quad
+b'=q^2/\kappa^2,\quad b''=1/\kappa^2.
+\]
+Both \(b'\) and \(b''\) are squares already in \(\mathbb Q(q)\). The quartic étale algebra
+\[
+K=\mathbb Q(q)(\sqrt{b'},\sqrt{b''})
+\]
+is therefore the split algebra \(\mathbb Q(q)^4\), not a quartic field. This is stronger than merely embedding it in \(\mathbb Q(i,\sqrt\kappa)\).
+
+Choose the signs \(\epsilon,\eta\in\{\pm1\}\) for the two square roots \(q/\kappa\) and \(1/\kappa\). The point \(P_0\) has \(X_3=2/\kappa,\ X_4=0\), so Stoll's normalization is
+\[
+\gamma=(X_3-\epsilon qX_4/\kappa)(X_3-\eta X_4/\kappa)\big|_{P_0}
+=\frac4{\kappa^2}.
+\]
+The genus-one curve in the corresponding component of the split étale algebra is
+\[
+\begin{aligned}
+4(1+\kappa)X_0^2&=X_3^2+\kappa^{-1}X_4^2,\\
+\frac4{\kappa^2}w^2&=
+\left(X_3-\frac{\epsilon q}{\kappa}X_4\right)
+\left(X_3-\frac{\eta}{\kappa}X_4\right).
+\end{aligned}
+\]
+It has the rational point induced by \(P_0\).
+
+Parameterize the first conic by \(U=X_3/X_0,\ V=X_4/X_0\), using its point \((U,V)=(2p,0)\):
+\[
+U=\frac{2p(t^2-\kappa)}{t^2+\kappa},\qquad
+V=-\frac{4\kappa pt}{t^2+\kappa}.
+\]
+After setting \(Y=w(t^2+\kappa)/(\kappa p)\), the genus-one curve becomes the quartic
+\[
+\boxed{Y^2=(t^2+2\epsilon qt-\kappa)(t^2+2\eta t-\kappa).}
+\]
+This is an explicit Stoll genus-one model, not just a field-containment statement. Its four branch points are rational over \(\mathbb Q(q,p)\), and the quartic has rational points at infinity.
+
+There are only two isomorphism classes among the four sign choices: \((\epsilon,\eta)\) and \((-\epsilon,-\eta)\) are interchanged by \(t\mapsto-t\). Put \(s=\epsilon\eta\). The Jacobian is isomorphic over \(\mathbb Q(q)\) to
+\[
+\boxed{E_s:\quad y^2=x\left(x^2+4(1+s q-q^2)x-4(1-sq)^2(1-q^2)\right).}
+\]
+One way to verify this model is to take the determinant of the pencil of the two quadrics defining the genus-one curve. Its discriminant is
+\[
+\Delta=4096(1-q^2)^2(2-q^2)(1-sq)^4.
+\]
+
+In fact each \(E_s\) has generic Mordell–Weil rank exactly one over \(\mathbb Q(q)\). Here is the geometric calculation. The minimal elliptic surface over \(\mathbb P^1_q\) has multiplicative fibers
+\[
+I_6\text{ at }q=s,\quad I_2\text{ at }q=-s,\quad
+I_1\text{ at }q=\sqrt2,-\sqrt2,\quad I_2\text{ at }q=\infty.
+\]
+The \(c_4\)-invariant is nonzero at these fibers after minimalization, and the discriminant valuations are respectively \(6,2,1,1,2\). The Euler number is 12, so this is a rational elliptic surface. Its reducible-fiber root lattice has rank \(5+1+1=7\); Shioda–Tate gives geometric Mordell–Weil rank \(10-2-7=1\).
+
+The rank-one section is already defined over \(\mathbb Q(q)\). To see this explicitly, in the quartic take the rational branch point \(t=1-\epsilon q\) as origin and put
+\[
+u=\frac1{t-(1-\epsilon q)},\qquad
+v=\frac{Y}{(t-(1-\epsilon q))^2}.
+\]
+Then
+\[
+v^2=(1+2u)\left(1+2(1-\epsilon q+\eta)u+
+\big((1-\epsilon q+\eta)^2-(2-q^2)\big)u^2\right),
+\]
+and \(P=(u,v)=(0,1)\) is a rational section. It is non-torsion: at \(q=0\), for \((\epsilon,\eta)=(+,+)\) and \((+,-)\), the respective integral Weierstrass models and points are
+\[
+\begin{array}{c|c}
+Y^2=X^3+10X^2+24X+16 &(X,Y)=(0,4)\\
+Y^2=X^3-2X^2-8X+16 &(X,Y)=(0,4).
+\end{array}
+\]
+Both have discriminant \(512\); the point has order \(8\) modulo \(5\) and order \(6\) modulo \(7\). Good-reduction specialization and Mazur's theorem rule out rational torsion, so the generic section is non-torsion. Combined with the geometric rank-one bound, this proves
+\[
+\operatorname{rk}E_+(\mathbb Q(q))
+=\operatorname{rk}E_-(\mathbb Q(q))=1.
+\]
+
+**Consequence for Stoll's rank condition.** The split algebra has four components, two isomorphic to \(E_+\) and two to \(E_-\). Hence the Mordell–Weil rank of the Weil-restriction group over the generic field is exactly
+\[
+2\operatorname{rk}E_+(\mathbb Q(q))
++2\operatorname{rk}E_-(\mathbb Q(q))=4.
+\]
+After base change from \(\mathbb Q(q)\) to the cuboid function field \(\mathbb Q(r)\), the four non-torsion sections remain non-torsion, so the rank is at least four there as well. For rational specializations, Silverman's specialization theorem implies that these sections remain non-torsion for all but finitely many parameter values. Thus this particular \(T\) cannot satisfy Stoll's strict rank-\(<4\) elliptic-Chabauty condition generically. It may still be useful at exceptional specializations, but it is not the generic cover to pursue.
+
+This is a useful negative result: it prevents us from mistaking a split quartic algebra or a low rank on each individual factor for a successful rank bound on the full four-dimensional Weil restriction. The next search should classify other \(T\)-classes by the rank of the *sum* of their four component ranks, before investing in their local Selmer calculations.
+
