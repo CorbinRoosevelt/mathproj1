@@ -1825,12 +1825,16 @@ a'=4\kappa^2(\kappa+1),\quad b'=-1,\qquad
 a''=\frac{\kappa^2}{1-\kappa},\quad
 b''=-\frac1{1-\kappa}.
 \]
-The quartic étale algebra is
+The Stoll quartic étale algebra is the tensor product
 \[
-K=\mathbb Q(r)(\sqrt b,\sqrt{b'})
-=\mathbb Q(r)(\kappa,i)=\boxed{\mathbb Q(i)(r)}.
+\mathcal K=\mathbb Q(r)[\sqrt b]\otimes_{\mathbb Q(r)}
+             \mathbb Q(r)[\sqrt{b'}].
 \]
-Its degree over the cuboid function field \(\mathbb Q(r)\) is two, so the relevant elliptic-Chabauty threshold is \(2\), not \(4\).
+Since \(b=\kappa^2\) is a square and \(b'=-1\) is not, this is
+\[
+\boxed{\mathcal K\cong\mathbb Q(i)(r)\times\mathbb Q(i)(r),}
+\]
+a degree-four étale algebra with two isomorphic field factors. The curve (2.31.1) is one component, over \(\mathbb Q(i)(r)\). The other component, corresponding to \(\sqrt b=-\kappa\), is isomorphic by \(X_3\mapsto-X_3,\ w\mapsto i w\). Thus both components have rank one, and the full Weil-restriction rank is \(2\), to be compared with the degree-four threshold.
 
 The rational point from §2.25 is
 \[
@@ -2009,11 +2013,12 @@ They span the geometric Mordell–Weil group modulo torsion. The Galois-invarian
 \]
 Combining this with the rank-zero untwisted term in (2.31.4) gives the exact result
 \[
-\boxed{\operatorname{rk}\mathcal E(\mathbb Q(i)(r))=1.}
+\boxed{\operatorname{rk}\mathcal E(\mathbb Q(i)(r))=1,\qquad
+\operatorname{rk}\operatorname{Res}_{\mathcal K/\mathbb Q(r)}\mathcal E=2.}
 \tag{2.31.6}
 \]
 
-**Consequence and boundary.** For this Case-1 cover, the generic Mordell–Weil rank is exactly \(1\), strictly below the relative field degree \(2\). Thus the generic function-field rank obstruction that defeated the Case-2 cover in §2.30 is absent here. This is a genuine positive result for the Stoll route.
+**Consequence and boundary.** For this Case-1 cover, each of the two degree-two field components has generic Mordell–Weil rank \(1\), so the full degree-four Weil-restriction group has rank \(2<4\). Thus the generic function-field rank obstruction that defeated the Case-2 cover in §2.30 is absent here. This is a genuine positive result for the Stoll route.
 
 It is not yet a uniform solution of the cuboid problem. The elliptic-Chabauty calculation on a rational specialization \(r=r_0\) uses the rank over the number field \(\mathbb Q(i)\). A generic function-field rank computation does not rule out rank jumps at special rational \(r_0\). We have proved the generic rank condition, not a rank-\(\le1\) bound for every cuboid specialization, nor the required finite-index subgroup and local Selmer images for every covering coset. The next question is whether the exceptional rank-jump locus can be controlled in the restricted cuboid parameter set, or whether the other Stoll representations give a uniform alternative.
 
