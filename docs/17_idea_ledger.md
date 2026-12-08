@@ -247,3 +247,7 @@
 
 | 40 | Dec 8 | Collapse all Stoll quartic fields to one common extension | avoid treating 90 coordinate choices as 90 unrelated number fields | every conic coefficient has squareclass in \(\{1,-1,\kappa,-\kappa\}\); all Stoll parameters \(b,b'\) are coefficient ratios, so every quartic algebra lies in \(L=\mathbb Q(i,\sqrt\kappa)\) | P / exact coefficient-squareclass table and Pythagorean identities | derive the 30/90 genus-one models over subfields of \(L\), then seek a uniform Selmer/rank bound | very high |
 
+
+
+| 41 | Dec 8 | Audit the actual Stoll rank threshold on a representative Case-2 cover | determine whether the common-field simplification yields an effective Chabauty curve | for \(T=D_{01}-D_{02}\), \(K=\mathbb Q(q)^4\); four components are two copies each of rank-one \(E_+,E_-\), so total rank is exactly 4 and fails the strict threshold | P / explicit quartic, elliptic surfaces, Shioda–Tate and non-torsion sections | classify the remaining 29 classes by the rank sum of their four components; prioritize a class whose generic sum is below 4 | very high |
+
