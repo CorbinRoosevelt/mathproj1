@@ -65,6 +65,7 @@ Sources and scope checks:
 ## D. Preserve these structures; do not tape off the whole subject
 
 7. **Quarter triangles and Kummer conditions.** The single-triangle quarter condition has explicit Pythagorean parametrization and nontrivial examples; the shared-cuboid system remains open. See `docs/29_quarter_triangle_external_audit.md`.
+8. **Correlated p-adic height/Kummer sieves.** Do not discard this method because one all-order bound or one fibre is hard to audit. For (71,64), the coefficient bound has a local-analytic derivation and an external same-point reconstruction of the height/Kummer join; extension to other fibres remains a live route requiring their own rank, local-image, and chart hypotheses. See `docs/26` §§2.39–2.40.
 
 1. **Master-Hit parametrization and gcd identities.** Coverage is proved; E1 itself is equivalent to the space-diagonal condition, but a new theorem about the normalized variables could still help. `docs/26` §§2.33–2.34; `docs/24`.
 2. **Gaussian-integer arithmetic.** Several proposed products and valuation arguments collapse, but Gaussian factorization remains central to the twist dictionary. A new argument must produce information not already encoded by the norm and the original squareclasses. `docs/21`, `docs/25`.
