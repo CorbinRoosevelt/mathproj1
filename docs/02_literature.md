@@ -324,3 +324,25 @@ Source: https://arxiv.org/abs/2609.14526
 The indexed abstract claims that for each edge \(a\) of a primitive perfect cuboid, with \(N=a\) if odd and \(N=a/2\) if even, every exact prime-power factor \(p^k\parallel N\) with cofactor \(m=N/p^k\) satisfies \(p\le m^2\). In particular no edge is \(4p^k\) for \(p\ge5\). The preprint declares itself AI-produced, not Lean-formalized, and not human peer-reviewed. We have checked only the indexed statement, not the proof. The inequality is global but does not bound the cofactor, so alone it does not yield a finite prime-support or height bound.
 
 Source: https://zenodo.org/records/24702719
+
+
+### Condition-D elliptic-fibration attempt (AtomGit archive, Dec 4, 2026)
+
+A public AI-generated research archive proposes a finite global route through an elliptic fibration \(E_\lambda\), claiming uniform rank zero and no 8-torsion. The fixed-curve architecture is worth noting, but the rank-zero claim is not established by its detailed 2-descent note.
+
+For the transformed curve \(E_a:W^2=(X^2-1)(2X+a)\), \(a=k^2-2\), the note writes
+\[
+(e_1-e_2)(e_1-e_3)=2(1+a/2)=k^2,
+\]
+then immediately refers to the squarefree part of \(2k^2\), an arithmetic mismatch. In standard 2-isogeny coordinates the curve is
+\[
+y^2=x(x^2+(k^2+4)x+4k^2),
+\]
+and its 2-isogenous partner has constant term \((k^2-4)^2\). The descent candidate classes are squarefree divisors of these coefficients (subject to quartic and local conditions), so their prime supports involve the unbounded factors of \(k\) and \(k^2-4\). A fixed squarefree part does not give a four-class bound. The detailed note itself says its Selmer calculation is simplified, checks only finitely many primes on 40 fibres, and leaves complete local solubility open. Its README's later “rank zero for all \(\lambda\)” assertion is not justified.
+
+The same archive leaves a fixed octic factor O0 without a rigorous normalization/Jacobian-rank or complete rational-point determination; bounded point searches are not a proof. Therefore this is a finite-length architecture only conditionally on two missing results (uniform full 2-descent and O0 arithmetic), not a current proof.
+
+Sources:
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-04-2descent-E-lambda.md
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
