@@ -442,74 +442,84 @@ Prior art: Peschmann, arXiv:2604.09328v1, Theorem 5.4 and §8:
 https://arxiv.org/html/2604.09328v1
 
 
-### 2.12 The valid V4 action: deck involution plus the T1 lift
+### 2.12 Correct translation lifts and the Klein-four symmetries
 
-The failure of the proposed (T_2)-lift does **not** mean (C_T) has no useful Klein-four symmetry. Let
+Use the actual rational point of order four
 \[
-\delta(P,z)=(P,-z),\qquad
-\sigma(P,z)=(P+T_1,z).
+T=(2+4\kappa,\;8\kappa(1+\kappa)),\qquad 2T=T_2=(2,0),
 \]
-Since (F(P+T_1)=F(P)), these are commuting involutions over (mathbb Q). The deck involution (delta) has the eight branch points as fixed points; (sigma) and (deltasigma) are fixed-point-free because both project to translation by (T_1) on (E_A). Thus this is a (V_4)-action, but **not** an étale (V_4)-action.
+where
+\[
+A=2-4c^2=-2+4\kappa^2,\qquad c^2+\kappa^2=1.
+\]
+The point lies on \(E_A:y^2=(x+A)(x^2-4)\), and the duplication formula gives \(2T=T_2\).
 
-The three intermediate quotient genera are
+**Torsion-label correction.** Peschmann §5.4(c) writes \(2T_4=T_1\), with \(T_1=(-A,0)\), while also calling \(T_4\) rational. For the real nondegenerate family this is impossible: a half \(P=(x,y)\) of \(T_1\) must satisfy \(x^2+2Ax+4=0\), whose discriminant is
 \[
-g(C_T/\langle\delta\rangle)=1,qquad
-g(C_T/\langle\sigma\rangle)=3,qquad
-g(C_T/\langle\delta\sigma\rangle)=3.
+4(A^2-4)=-64c^2\kappa^2<0.
 \]
-The full quotient is
-\[
-C_T/V_4\cong E_A/\langle T_1\rangle=:E_0,
-\]
-which has genus one. The first equality is the original map (C_T/\langle\delta\rangle=E_A). The genus-three equalities follow because the corresponding involutions are free. The quotient by the full group is the quotient of (E_A) by translation by (T_1).
+The rational order-four points instead halve \(T_2\), as the displayed \(T\) does. The calculations below use this actual rational 4-torsion point. The source's \(T_1/T_2\) label in that line should be checked against any later erratum.
 
-Kani--Rosen's (V_4) character decomposition therefore gives
+Peschmann's §5.4 translation identities are
 \[
-J(C_T)\sim_{mathbb Q} E_A\times A_+\times A_-,
+f(P+T_1)=-f(P),\qquad
+f(P+T_2)=-\frac1{f(P)},\qquad
+f(P+T_3)=\frac1{f(P)}.
 \]
-where (A_+,A_-) are the two-dimensional nontrivial character factors associated with the two genus-three quotients. More concretely, each genus-three quotient maps degree two to (E_0), and its Jacobian is isogenous to (E_0\times A_\pm), where (A_\pm) is the dimension-two Prym of that ramified double cover. Since (E_A) and (E_0) are 2-isogenous, and (J(C_T)\sim E_A\times\operatorname{Prym}_4), we obtain
+For \(F(P)=f(P+T)/f(P)\) and \(2T=T_2\), they imply
 \[
-\boxed{\operatorname{Prym}_4\sim_{mathbb Q} A_+\times A_-.}
+F(P+T_1)=F(P),\qquad F(P+T_2)=F(P)^{-1}.
 \]
-Thus the fourfold Prym does split into two abelian surfaces. This is the valid symmetry consequence; the earlier claim of four elliptic Prym factors was false.
-
-There is a useful function-field description. Since (f(P+T_1)=-f(P)), the function (f) is anti-invariant under (T_1), while (F) is invariant. Hence the two genus-three quotients have quadratic function fields over (E_0=E_A/\langle T_1\rangle) represented by
+The second identity follows explicitly from
 \[
-D_+:quad w_+^2=F(P),\qquad
-D_-:quad w_-^2=F(P)/f(P)^2,
+F(P+T_2)=
+\frac{f(P+T_2+T)}{f(P+T_2)}
+=
+\frac{-1/f(P+T)}{-1/f(P)}
+=\frac1{F(P)}.
 \]
-where the right sides are (T_1)-invariant and so descend to rational functions on (E_0). Both covers have four branch points and genus three. Their pullbacks to (E_A) recover (C_T).
 
-**Symmetry preflight verdict:** this is a genuine decomposition of the fourfold Prym into two surfaces, but it does not yet reduce the Chabauty rank obstruction. Isogeny preserves Mordell--Weil rank:
+Consequently both
 \[
-\operatorname{rk}J(C_T)(\mathbb Q)
-=\operatorname{rk}E_A(\mathbb Q)+
-\operatorname{rk}A_+(\mathbb Q)+\operatorname{rk}A_-(\mathbb Q).
+\sigma(P,z)=(P+T_1,z),\qquad
+\upsilon(P,z)=(P+T_2,1/z)
 \]
-The required inequality remains that this sum be (<5). Each (A_\pm) is still an abelian surface whose rank is not uniformly bounded in the parameter. This is therefore a structural decomposition and a possible route to explicit genus-two Prym models, **not yet a finite-length proof**.
-
-For completeness, the base translation test is now clean:
+are automorphisms of \(C_T:z^2=F(P)\). They commute, are involutions, and their product projects to translation by \(T_3\). Every nonidentity element of
 \[
-\frac{F(P+T_1)}{F(P)}=1,\qquad
-\frac{F(P+T_2)}{F(P)}=F(P)^{-3},\qquad
-\frac{F(P+T_3)}{F(P)}=F(P)^{-3}.
+H=\langle\sigma,\upsilon\rangle\cong V_4
 \]
-The last two ratios are nonsquares because ([F]
-e1) in the function-field squareclass group (its divisor has eight odd coefficients). Thus among the three nonzero 2-torsion translations, only (T_1) lifts to the double cover (C_T\to E_A).
-
-Prior-art status: the (V_4) character decomposition is standard Kani--Rosen machinery. Peschmann explicitly left the Prym undecomposed in §8. Targeted searches found no exact application of the deck/(T_1) action to this (C_T); treat the two-surface splitting as a potentially new application, not a novelty claim. The important audit conclusion is that it does not by itself bound the rank.
-
-
-The elliptic base quotient has an explicit model. After shifting (X=x+A), write
+projects to a nonzero translation on \(E_A\), so the action is free. Riemann–Hurwitz gives
 \[
-E_A:quad y^2=X^3-2AX^2+(A^2-4)X.
+g(C_T/H)=2.
 \]
-The standard 2-isogeny with kernel ((0,0)), corresponding to (T_1), gives
-\[
-\boxed{E_0:quad Y^2=X^3+4AX^2+16X.}
-\]
-This makes the base of both genus-three covers explicit. The remaining model-building task is to express the invariant functions (F) and (F/f^2) in the (E_0) coordinates; however, the symmetry preflight says not to do that merely for cosmetic explicitness. First one needs a theorem about the two resulting Prym surfaces (for example, a relation forcing their combined rank below (4-operatorname{rk}E_A), or a uniform finite Chabauty criterion). Without such a theorem, deriving large quotient equations would be another dictionary change.
+This is the correct free \(V_4\)-action. The earlier no-lift conclusion for \(T_2\), based on the erroneous formula \(F(P+T_2)/F(P)=F(P)^{-3}\), is withdrawn: the lift uses \(z\mapsto1/z\), not multiplication by a square root.
 
+There is also the distinct, non-étale \(V_4\)-action generated by the deck involution
+\[
+\delta(P,z)=(P,-z)
+\]
+and \(\sigma\). The involution \(\delta\) has eight fixed branch points; \(\sigma\) and \(\delta\sigma\) are free. The quotient genera are
+\[
+g(C_T/\langle\delta\rangle)=1,\qquad
+g(C_T/\langle\sigma\rangle)=3,\qquad
+g(C_T/\langle\delta\sigma\rangle)=3,
+\]
+and the full quotient is
+\[
+C_T/\langle\delta,\sigma\rangle
+\cong E_A/\langle T_1\rangle=:E_0,
+\]
+of genus one.
+
+Kani–Rosen therefore gives
+\[
+J(C_T)\sim_{\mathbb Q}E_A\times A_+\times A_-,
+\]
+where \(A_+,A_-\) are the two-dimensional Pryms of the genus-three double covers of \(E_0\). Since \(E_A\) and \(E_0\) are 2-isogenous,
+\[
+\boxed{\operatorname{Prym}_4\sim_{\mathbb Q}A_+\times A_-.}
+\]
+This decomposition is valid, but by itself does not bound the combined rank. The larger symmetry in §2.13–§2.14 gives a further elliptic decomposition.
 
 ### 2.13 An inversion lift: the two Prym surfaces are quadratic twists
 
@@ -613,3 +623,130 @@ Sources:
 - Peschmann, arXiv:2604.09328v1, §§5 and 8: https://arxiv.org/html/2604.09328v1
 - AMRAL Radical-FDRS R4, §§10–22: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/files/Perfect_Cuboid_Radical_FDRS_R4_Conic_Elliptic_FiveFactor_Decomposition.md
 - AMRAL Radical-FDRS overview and scope: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/
+
+
+### 2.14 The genus-two quotient is bielliptic: an explicit five-elliptic decomposition
+
+This completes the structural decomposition of the genus-five Jacobian, up to isogeny.
+
+Retain \(T,\delta,\sigma,\upsilon,\rho\) from §§2.12–2.13, with
+\[
+\rho(P,z)=\left(-P,\frac{iz}{f(P+T)}\right),\qquad
+\gamma=\rho\sigma.
+\]
+The relations are
+\[
+\rho^2=\delta,\quad
+\rho\sigma\rho^{-1}=\delta\sigma,\quad
+\rho\upsilon=\upsilon\rho,\quad
+\sigma\upsilon=\upsilon\sigma.
+\]
+Thus \(\langle\rho,\sigma,\upsilon\rangle\cong D_8\times C_2\), where \(D_8\) denotes the dihedral group of order eight. In particular, \(\gamma^2=1\), and \(\upsilon,\delta\upsilon\) commute with \(\gamma\), so they descend to the quotient
+\[
+G=C_T/\langle\gamma\rangle.
+\]
+
+The involution \(\gamma\) has four fixed points. Indeed, its base action is \(P\mapsto-P+T_1\), so a fixed base point satisfies \(2P=T_1\). Put \(Q=P+T\); then \(2Q=T_3=(-2,0)\). The duplication formula gives
+\[
+x(Q)^2+4x(Q)+4A-4=0,
+\]
+and hence
+\[
+f(Q)^2+1=
+\frac{x(Q)^2+4x(Q)+4A-4}{x(Q)^2-4}=0.
+\]
+Thus \(f(Q)=\pm i\). Exactly two of the four base points have \(f(Q)=-i\), and above each of those both points of \(C_T\) are fixed by \(\gamma\). Riemann–Hurwitz gives \(g(G)=2\).
+
+An invariant coordinate for the induced base involution \(P\mapsto-P+T_1\) on \(E_A\) is
+\[
+q=\frac{y}{x+A}.
+\]
+It has simple poles at \(O,T_1\), hence degree two. The eight branch points of \(C_T\to E_A\) are
+\[
+O,\ T_1,\ T_2,\ T_3,\ T,\ 3T,\ T+T_1,\ 3T+T_1.
+\]
+Their four \(\gamma\)-orbits give \(q=\infty,0,2,-2\). The two additional branch values of \(G\to\mathbb P^1_q\), arising from the fixed points of \(\delta\gamma\), are the roots of
+\[
+q^2+4i\kappa q-4=0.
+\]
+For the latter assertion, substitute \(T=(2+4\kappa,8\kappa(1+\kappa))\) into the addition formula for \(P+T\), with \(2P=T_1\) and \(f(P+T)=i\).
+
+The invariant function \(w=z+\gamma z\) satisfies, by direct substitution in the elliptic addition law,
+\[
+w^2=-i\,\frac{q(q^2+4i\kappa q-4)}{q^2-4}.
+\]
+Putting \(W=(q^2-4)w\), we obtain the explicit genus-two model over \(K=\mathbb Q(i)\):
+\[
+\boxed{
+G:\quad W^2=-i\,q(q^2-4)(q^2+4i\kappa q-4).
+}
+\]
+
+The two involutions induced by \(\upsilon\) and \(\delta\upsilon\) on \(G\) are
+\[
+\iota_+(q,W)=\left(-\frac4q,\frac{8iW}{q^3}\right),\qquad
+\iota_-(q,W)=\left(-\frac4q,-\frac{8iW}{q^3}\right).
+\]
+They are distinct commuting involutions whose product is the hyperelliptic involution. Their quotient maps are degree two and have genus-one targets. Set
+\[
+u=q-\frac4q,\qquad
+v_+=\frac{W(q-2i)}{q^2},\qquad
+v_-=\frac{W(q+2i)}{q^2}.
+\]
+The quotient equations are
+\[
+v_+^2=-i\,u(u+4i\kappa)(u-4i),\qquad
+v_-^2=-i\,u(u+4i\kappa)(u+4i).
+\]
+After \(u=iX\) and \(Y_\pm=iv_\pm\), these become the rational elliptic curves
+\[
+\boxed{
+E_1:\ Y^2=X(X+4\kappa)(X-4),\qquad
+E_2:\ Y^2=X(X+4\kappa)(X+4).
+}
+\]
+Kani–Rosen for the two commuting non-hyperelliptic involutions gives
+\[
+J(G)\sim_K E_{1,K}\times E_{2,K}.
+\]
+
+It remains to identify \(J(G)\) with the Prym surface \(A_+\) from §2.12. The quotient map \(C_T\to G\) identifies \(J(G)_K\), up to isogeny, with the \(\gamma\)-invariant subvariety of \(J(C_T)_K\). In the decomposition
+\[
+J(C_T)_K\sim E_{A,K}\times A_{+,K}\times A_{-,K},
+\]
+\(\gamma=\rho\sigma\) acts as \([-1]\) on \(E_A\), while on \(A_+\times A_-\) it swaps the two factors through the isomorphism induced by \(\rho\), with the signs forced by \(\sigma\). Its invariant subvariety is the graph of an isomorphism \(A_+\to A_-\), hence is isogenous to \(A_+\). Therefore
+\[
+\boxed{A_{+,K}\sim_K E_{1,K}\times E_{2,K}.}
+\]
+
+Combining with §2.13's quadratic-twist relation \(A_-\cong A_+^{(-1)}\) yields the five-elliptic decomposition over \(\mathbb Q\):
+\[
+\boxed{
+J(C_T)\sim_{\mathbb Q}
+E_A\times E_1\times E_1^{(-1)}
+\times E_2\times E_2^{(-1)}.
+}
+\]
+Here \(E_j^{(-1)}\) is the quadratic twist by \(-1\). Equivalently,
+\[
+J(C_T)\sim_{\mathbb Q}
+E_A\times\operatorname{Res}_{\mathbb Q(i)/\mathbb Q}
+(E_{1,\mathbb Q(i)}\times E_{2,\mathbb Q(i)}).
+\]
+Consequently the Chabauty rank is exactly the sum
+\[
+\boxed{
+\begin{aligned}
+\operatorname{rk}J(C_T)(\mathbb Q)
+={}&\operatorname{rk}E_A(\mathbb Q)
++\operatorname{rk}E_1(\mathbb Q)
++\operatorname{rk}E_1^{(-1)}(\mathbb Q)\\
+&+\operatorname{rk}E_2(\mathbb Q)
++\operatorname{rk}E_2^{(-1)}(\mathbb Q).
+\end{aligned}
+}
+\]
+This supplies the explicit Prym decomposition Peschmann §8 left open, for the rational order-four cover \(2T=T_2\). It does **not** prove the needed uniform inequality that this sum is below five. The next arithmetic question is whether the five explicit elliptic families admit a uniform rank/2-Selmer bound or a stronger relation; the decomposition alone does not settle that.
+
+**Prior-art positioning.** The Kani–Rosen and bielliptic-genus-two steps are standard. Peschmann arXiv:2604.09328v1 §8 leaves the fourfold Prym undecomposed. AMRAL Radical-FDRS R4 has a five-elliptic decomposition for a different fixed-\(n\) genus-five fiber; no isomorphism with this \(C_T\) has been established. Exact searches for the displayed \(E_1,E_2\) family and this quotient construction did not locate the same application. Classification: a potentially new application of standard quotient/isogeny machinery, not a novelty claim. A full comparison with the AMRAL fixed-slice construction and other genus-five decompositions remains necessary.
+
