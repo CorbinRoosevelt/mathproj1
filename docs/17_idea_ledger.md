@@ -239,3 +239,7 @@
 
 | 38 | Dec 8 | Prove conic divisor classes span the full isogeny kernel | close the remaining gap in the diagonal genus-five covering collection | branch-divisor parity lemma gives a 3D independent subgroup from \(D_{ij}\) with \(i,j<4\); differences \(D_{i4}-D_{j4}=\pi^*(S_i-S_j)\) generate an independent 2D \(\pi^*E_A[2]\); total dimension five equals \(|\ker\varphi|=2^5\) | P / explicit divisor-orbit description and \(\delta\)-eigenfunction argument | fix the exceptional cover normalization, then derive the quartic-field genus-one curves and their Selmer/rank bounds | very high |
 
+
+
+| 39 | Dec 8 | Normalize the exceptional 31st étale cover | complete the covering collection for the rational 2-isogeny kernel | local expansion to order \(u^{28}\) gives leading coefficient \(2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3\) for the product of ten tangent lines; its inverse is \(\gamma_\Theta\), giving a rational point above \(P_0\) | P / exact local expansion and normalization | derive the associated quartic-field genus-one curves and compute Selmer/rank bounds | very high |
+
