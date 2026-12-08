@@ -231,3 +231,7 @@
 
 | 36 | Dec 8 | Explicit rational points on the diagonal model and conics | make the Stoll covering equations concretely constructible | \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\) lies on the canonical model; its ten coordinate projections give rational points on every \(Q_{ij}\) | P / direct substitution in all three quadrics and conic projections | write the tangent-line forms and construct the 31 étale double-cover families | high |
 
+
+
+| 37 | Dec 8 | Tangent-line equations and Stoll double covers | turn the diagonal model and rational conics into explicit étale covers | ten rational tangent forms computed; the eight-point rational orbit supplies a point off any chosen pair of tangent lines; 30 formal pair-difference classes have explicit normalizing constants \(\gamma_{ef}\) | P / tangent equations and cover models; distinctness in actual \(J[2]\) still awaits span check | verify the conic-class span has dimension five, then compute the exceptional class normalization and quartic-field elliptic curves | very high |
+
