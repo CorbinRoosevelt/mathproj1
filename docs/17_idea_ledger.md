@@ -191,3 +191,7 @@
 - Together with the rational elliptic factor \(E_A\) and the two \(-1\)-twists, this gives a five-elliptic decomposition up to \(\mathbb Q\)-isogeny.
 - This is structural progress, not a solution: the required uniform bound on the five elliptic ranks remains open.
 - Process correction: when testing lifts of a double cover, include reciprocal transformations \(z\mapsto1/z\), not only multipliers \(z\mapsto h(P)z\).
+
+
+| 27 | Dec 8 | Order-four translation symmetry of the genus-five cover | test whether the branch divisor stabilizer is larger than \(E_A[2]\) | \(S=E_A[2]\cup(T+E_A[2])\) is preserved by translation by \(T\); the lift \(\lambda(P,z)=(P+T,iz/f(P+T))\) satisfies \(\lambda^2=\upsilon\) and, with \(\rho,\sigma\), generates an order-32 subgroup over \(\mathbb Q(i)\) with quotient signature \((4,2,2,2)\) | N / exact lift and group order from base projection; full automorphism group not claimed | no new rank bound yet; investigate quotient correspondences and possible simplification of intermediate genus-two curves | high |
+
