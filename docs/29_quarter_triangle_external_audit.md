@@ -488,3 +488,51 @@ This result does **not** prove QuarterFree, does not exclude rank-two configurat
 - The source files contain no occurrences of the Lean placeholders sorry/admit or any axiom declaration. The integer descent and rational denominator-clearing argument have been checked mathematically here.
 - **CI caveat:** the commit that introduced TwistRigidity.lean (a839339e9bbde8724202933e38675f5f8b23c5e5) had its workflow cancelled; its later update workflow was also cancelled. The current main-branch workflow did not rebuild this unchanged file (its reported failure was in the documentation job). Therefore I am treating the Lean source as an unverified formalization, not as a CI-certified build.
 - **Novelty caveat:** the configuration/cuboid equivalence is prior art (Asiryan explicitly attributes the converse to Paulsen–West). The general four-sum twist-rigidity lemma was not located in the targeted literature check, but no novelty or publishability claim is made.
+
+
+## 5. QuarterCharacters: useful Gaussian identities, but no new obstruction yet
+
+The external source **QuarterCharacters.lean** (introduced in commit 229a2f18da578213f88eae3947bf9168cd86f505) gives two relevant statements for a body cuboid with integral \(d,e,g\).
+
+For
+\[
+k_1=\gcd(ag,bc),\qquad
+W_1=(e+a)(g+e)(d+a)(g+d),
+\]
+it proves \(k_1W_1\) is a square if \(ag/k_1\) is odd, and \(2k_1W_1\) is a square if \(ag/k_1\) is even. The same result holds cyclically for the other two derived triangles. In particular, if \(T_1=(ag,bc,de)\) is a quarter triangle in the orientation where \(ag/k_1\) is its odd leg, then \(k_1W_1\) is square.
+
+It also proves the Gaussian identity
+\[
+(ag+ibc)\,W_1\,(2(a+g))^2=(\beta_2\overline{\beta_3})^2,
+\]
+where
+\[
+\beta_2=(a+e)(e+g)+ibc,\qquad
+\overline{\beta_3}=(a+d)(d+g)+ibc.
+\]
+Combining this with the quarter parameterization
+\[
+ag=k_1(m^2-n^2),\quad bc=2k_1mn,\quad
+m+n=\sigma^2,\quad m-n=\delta^2
+\]
+gives
+\[
+\beta_2\overline{\beta_3}
+=\pm(1+i)w(a+g)(\sigma^2-i\delta^2),
+\qquad w^2=k_1W_1.
+\]
+This is a clean Gaussian encoding of the quarter condition.
+
+**Audit of whether this is new leverage.** In the odd-leg case the squareclass identity is already explained by the elementary cuboid identity
+\[
+2W_1=(de+ag)(a+d+e+g)^2.
+\]
+Indeed \(de+ag=2k_1m^2\), so
+\[
+W_1=k_1m^2(a+d+e+g)^2.
+\]
+Thus the C1 squareclass conclusion is not an independent restriction once the derived Pythagorean triangle and the cuboid equations are used. The Gaussian factorization is obtained by inserting the quarter parameterization into the same Gaussian identity; its norm recovers the existing hypotenuse relation. This is consistent with the source's own warning that the factorization is a restatement and can hold in degenerate cases.
+
+The class \(k_1\) is one of the four-gcd products underlying the Beauville/Stoll–Testa twist classes. Consequently \(W_1\) having the same squareclass as \(k_1\) in the quarter case is compatible with the pairwise-distinct \(\mu_i\) results; it does not make one of those classes trivial. I found no contradiction with the rank-one Kummer pair system in §3. The comparison between the conjugated product \(\beta_2\overline{\beta_3}\) and the unconjugated product \(\beta_2\beta_3\) remains a possible algebraic avenue, but no independent condition has been extracted.
+
+**Formalization caveat:** this file's introduction commit had a cancelled workflow. Its identities were checked algebraically here, but the external Lean build is not certified by CI.
