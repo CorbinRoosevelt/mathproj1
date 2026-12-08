@@ -3029,7 +3029,11 @@ with \(x_B=U^2V^2(T^2+W^2)/T^2\). Quotienting \(E_B\) by \((0,0)\), then transla
 \qquad
 E_*:y^2=x(x+4U^2V^2)(x+W^4),
 \]
-whose x-coordinate is
+which in the standard 2-isogeny coordinates is
+\[
+\psi(x,y)=\left(\frac{(x-U^2V^2)^2}{x},\;y\left(1-\frac{U^4V^4}{x^2}\right)\right).
+\]
+In particular its x-coordinate is
 \[
 x(\psi(P_B))=\frac{(x_B-U^2V^2)^2}{x_B}
 =\left(\frac{UVW^2}{T y_W}\right)^2.
