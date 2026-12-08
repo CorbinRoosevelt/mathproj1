@@ -46,7 +46,8 @@ B is a common quasi-étale cover of all four.
   - (a) g_C = 1 and every m_i = 1;
   - (b) g_C = 0 with spherical signature: (m), (m, m), (2, 2, n), (2, 3, 3) or (2, 3, 4);
   - (c) g_C = 0 with Euclidean signature: (2, 2, 2, 2), (3, 3, 3) or (2, 4, 4).
-  (There is no element of order 6.)
+  - (d) g_C = 0 with empty signature (C avoids the branch points); then every connected component is an unramified cover of P¹ and has degree one, hence genus zero.
+  (There is no element of order 5 or 6 in S₄. Here m_i is the inertia/ramification order on the chosen connected component after base change; it may be smaller than the ambient point-stabilizer order).
 
 ## Proposition 3: **FALSE as stated (refuted by the control, Dec 7; see the end of this file)**
 
