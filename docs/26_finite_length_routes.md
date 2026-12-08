@@ -498,3 +498,14 @@ The last two ratios are nonsquares because ([F]
 e1) in the function-field squareclass group (its divisor has eight odd coefficients). Thus among the three nonzero 2-torsion translations, only (T_1) lifts to the double cover (C_T\to E_A).
 
 Prior-art status: the (V_4) character decomposition is standard Kani--Rosen machinery. Peschmann explicitly left the Prym undecomposed in §8. Targeted searches found no exact application of the deck/(T_1) action to this (C_T); treat the two-surface splitting as a potentially new application, not a novelty claim. The important audit conclusion is that it does not by itself bound the rank.
+
+
+The elliptic base quotient has an explicit model. After shifting (X=x+A), write
+\[
+E_A:quad y^2=X^3-2AX^2+(A^2-4)X.
+\]
+The standard 2-isogeny with kernel ((0,0)), corresponding to (T_1), gives
+\[
+\boxed{E_0:quad Y^2=X^3+4AX^2+16X.}
+\]
+This makes the base of both genus-three covers explicit. The remaining model-building task is to express the invariant functions (F) and (F/f^2) in the (E_0) coordinates; however, the symmetry preflight says not to do that merely for cosmetic explicitness. First one needs a theorem about the two resulting Prym surfaces (for example, a relation forcing their combined rank below (4-operatorname{rk}E_A), or a uniform finite Chabauty criterion). Without such a theorem, deriving large quotient equations would be another dictionary change.
