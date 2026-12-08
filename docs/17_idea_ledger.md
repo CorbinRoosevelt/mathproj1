@@ -161,3 +161,6 @@
 - The odd-edge gcd-product identity is not a global coverage target; it forces the special subcase g=1 and is false for general primitive Euler bricks.
 - New Dec 1 preprint Yi Yu, Zenodo 10.5281/zenodo.24702719, claims a prime-cofactor inequality p≤m² for every prime-power divisor p^k||N of each edge (N=a for odd edge, a/2 for even). This is a global necessary condition but not a uniform bound; full proof not yet audited.
 - Cipollini arXiv:2609.14526 claims all 2,040 master fibres with m≤100 eliminated, but still leaves m unbounded; p-adic tail-bound proof requires audit.
+
+
+| 21 | Dec 8 | Exact gcd of Brahmagupta factors L,R in the Master-Hit identity | expected gcd(L,R) to be controlled by the two cross-gcds | proved gcd(L,R)=gcd(W1W2,V1V2)=gcd(W1,V2)gcd(W2,V1), with coprime cross factors; f1 square iff L/h and R/h are coprime squares | L / exact reformulation of E1; targeted phrase search found no exact statement, novelty not claimed | no: it gives a cleaner simultaneous-square system but h1,h2 remain unbounded and no contradiction with M=□ yet | medium |
