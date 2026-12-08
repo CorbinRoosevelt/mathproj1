@@ -64,6 +64,8 @@ Sources and scope checks:
 
 ## D. Preserve these structures; do not tape off the whole subject
 
+7. **Quarter triangles and Kummer conditions.** The single-triangle quarter condition has explicit Pythagorean parametrization and nontrivial examples; the shared-cuboid system remains open. See `docs/29_quarter_triangle_external_audit.md`.
+
 1. **Master-Hit parametrization and gcd identities.** Coverage is proved; E1 itself is equivalent to the space-diagonal condition, but a new theorem about the normalized variables could still help. `docs/26` §§2.33–2.34; `docs/24`.
 2. **Gaussian-integer arithmetic.** Several proposed products and valuation arguments collapse, but Gaussian factorization remains central to the twist dictionary. A new argument must produce information not already encoded by the norm and the original squareclasses. `docs/21`, `docs/25`.
 3. **Auxiliary curves and genus-five geometry.** The direct-on-(B) F5 obstruction does not apply to auxiliary curves. The current symmetry and five-elliptic decomposition are valid; the unresolved issue is arithmetic uniformity, not the existence of the decomposition. `docs/26` §§2.11–2.37.
