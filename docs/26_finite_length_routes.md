@@ -2482,3 +2482,80 @@ The claimed lower bound (\ge20) for all (p\ge11,N\ge23) is correct. Proof: put (
 5. If the estimate is correct, investigate whether its mechanism can be made uniform in the master parameters, or whether the constants/chart set necessarily depend on the fixed fiber. A fixed-fiber proof may contain a reusable uniform lemma hidden inside it.
 
 **Classification:** open and important; not a dead end. The elementary valuation consequence is checked. The analytic coefficient estimate and its global chart-uniform derivation remain unaudited because the companion source has not yet been inspected. Do not dismiss the paper on the basis of a machine-generated review; equally, do not certify the tail estimate merely because the paper states it.
+
+
+### 2.39 The p-adic tail bound has a published local-analytic derivation on the fibre (71,64)
+
+This revises the provisional audit note at the end of §2.38. The all-order coefficient estimate is no longer unsupported for the particular fibre \((m,n)=(71,64)\). The key input is Bianchi–Padurariu, *Rational points on rank 2 genus 2 bielliptic curves in the LMFDB*, Proposition 3.12 and its proof (especially Lemmas 3.2, 3.5, 3.7, 3.9, 3.10): https://www.ams.org/books/conm/796/16003.
+
+The genus-five curve used by Cipollini is
+\[
+C_{U,V,W}:\quad y_U^2=T^2+U^2,\quad
+y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
+\]
+It has two degree-eight maps
+\[
+\phi_{UV}(P)=(T^2,T y_Uy_V)\in
+E_{UV}:Y^2=X(X+U^2)(X+V^2),
+\]
+\[
+\phi_A(P)=(T^2,y_Uy_Vy_W)\in
+E_A:Y^2=(X+U^2)(X+V^2)(X+W^2).
+\]
+Although Bianchi–Padurariu state Proposition 3.12 for degree-two maps from a genus-two curve, the coefficient proof uses only the local pullback of an elliptic parameter. The source curve's genus and the global degree of the maps do not enter those coefficient estimates.
+
+For these two maps the local ramification indices are exactly \(1\) or \(2\):
+- \(\phi_{UV}\) has simple ramification precisely at the eight points above \(y_W=0\); elsewhere, including the \(y_U=0,y_V=0,T=0\), and infinity loci, it is unramified.
+- \(\phi_A\) has simple ramification precisely at the eight points above \(T=0\); it is unramified above \(y_Uy_Vy_W=0\) and at infinity.
+
+At a point with local parameter \(u\), if \(S_i\) is a local parameter on the target elliptic curve, this gives
+\[
+S_i\circ\phi_i=u^{e_i}\,h_i(u),\qquad
+e_i\in\{1,2\},\quad h_i(u)\in\mathbb Z_p[[u]]^\times.
+\]
+This is exactly the local input of Bianchi–Padurariu Lemmas 3.9–3.10. Their other ingredients are estimates on the elliptic local height and elliptic logarithm on the target curves, so their proof applies verbatim after replacing the genus-two source by this genus-five source, provided the curves and maps have good integral reduction and the two elliptic curves are ordinary at \(p\). At infinity the individual local heights have logarithmic singularities, but they cancel: with \(u=1/T\), the formal parameters satisfy
+\[
+s_{UV}/s_A=u\,y_W\in\mathbb Z_p[[u]]^\times,
+\]
+so the remaining logarithm is that of an integral unit series. There is no extra coefficient loss from the missing \(-2\log(T)\) term in the genus-two formula.
+
+For a non-anomalous prime \(p\), the order of every elliptic reduction point is prime to \(p\). The Bianchi–Padurariu bounds then give coefficient valuation at least \(-v_p(n)\) for the local-height terms and at least
+\[
+-\lfloor\log_p(n-1)\rfloor-v_p(n)
+\]
+for the coefficients of the squared elliptic logarithms. On this fibre the independently recorded height coefficients satisfy \(v_p(\alpha_{UV})=v_p(\alpha_A)=-1\) at each of \(p=11,13,19,29\). Therefore, for every chart and every \(n\ge2\),
+\[
+\boxed{
+v_p(\rho_n)\ge
+-1-\lfloor\log_p(n-1)\rfloor-v_p(n)
+\ge
+-1-\lfloor\log_p(n-1)\rfloor-\lfloor\log_p n\rfloor.
+}
+\tag{2.39.1}
+\]
+This is stronger than Cipollini's printed bound
+\[
+v_p(\rho_n)\ge-4-2\lfloor\log_p(n+1)\rfloor
+\]
+by at least three valuation units. Indeed, each of the two floors in (2.39.1) is at most \(\lfloor\log_p(n+1)\rfloor\).
+
+After substituting \(T=pz\) and multiplying by \(p^3\), every omitted term of degree \(n\ge23\) has valuation at least
+\[
+n+2-\lfloor\log_p n\rfloor-\lfloor\log_p(n-1)\rfloor\ge20
+\qquad(p\ge11).
+\]
+Thus the degree-22 truncation determines the full analytic function modulo \(p^{20}\) on every residue disk. This independently supplies the all-order tail control needed for the finite congruence test on this fibre.
+
+**Arithmetic hypotheses recorded for (71,64).** The external audit gives exact finite-field counts:
+\[
+\begin{array}{c|rrrr}
+p&11&13&19&29\\ \hline
+\#E_{UV}(\mathbb F_p)&8&16&16&32\\
+\#E_A(\mathbb F_p)&16&16&24&32
+\end{array}
+\]
+so all four primes are non-anomalous; the recorded traces are nonzero modulo \(p\), so the reductions are ordinary. The audit also checks that \(p\) avoids \(2UVW\prod_{i<j}(d_i^2-d_j^2)\), that all finite-chart leading coefficients are units, and that the listed residue disks are covered by the \(T=0\), ordinary, branch, and infinity charts. Its logs record \(v_p(\alpha_{UV})=v_p(\alpha_A)=-1\) at all four primes. The audit's reported chart counts are respectively \(16,24,16,40\).
+
+**Independent computational audit and scope.** The external project https://github.com/ProjectThreefold/cuboid-71-64-audit reports an independent rebuild of the ranks, generators, saturation, height coefficients, all twelve local charts, bad-prime target sets, Kummer states, and disk certificates for (71,64), plus a positive control with a known rational point. Its method note explicitly labels computational evidence separately from proof and says the work has not been specialist-reviewed. We have checked the local-analytic extension above against the published Bianchi–Padurariu proof and inspected the audit's recorded hypotheses and logs; we have not rerun its Sage computations.
+
+This does **not** certify the other p-adic fibres or all of Cipollini's 968-fibre theorem. A separate public issue on the companion package reports that closure-manifest files for fibres (87,40) and (99,28) are missing, preventing those two closures from being rerun from the published archive: https://github.com/mrricky22/968-fibers/issues/1. Treat that as a reproducibility defect pending repair, not by itself as evidence that either mathematical conclusion is false. The all-order tail route remains open for other fibres, but the specific concern recorded in §2.38 is resolved for (71,64).
