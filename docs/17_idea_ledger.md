@@ -144,11 +144,20 @@
 - **Rule change:** no extension of docs/21–24 without first comparing their exact statements against these archives. Search equivalent constructions and theorem statements, not only the names used in our notes.
 
 
-| 20 | Dec 8 | Finite-length route audit: multivariate Chebyshev, triangular-remainder descent, Master-Hit blocker | expected that three face constraints might provide independent equations | face constraints collapse to one equation; Yelle's flexible descent has no decreasing invariant; Peschmann's E1 is fixed-dimensional but Master-Hit coverage is incomplete (Euler brick 44,117,240 fails the necessary gcd-product condition) | L / finite-dimensional subproblem retained, global routes rejected | yes: three seemingly promising routes fail the finite-global-compression test | medium |
+| 20 | Dec 8 | Finite-length route audit: multivariate Chebyshev, triangular-remainder descent, Master-Hit blocker | expected that three face constraints might provide independent equations | face constraints collapse to one equation; Yelle's flexible descent has no decreasing invariant; Peschmann's E1 is a global obstruction on the complete master-tuple parametrization; prior coverage objection was false (Euler brick is represented up to scale) | L / finite-dimensional subproblem retained, global routes rejected | yes: three seemingly promising routes fail the finite-global-compression test | medium |
 
 **R11 (Dec 8), finite-length proof filter.**
 - New explicit rule: no fixed-prime, fixed-factorization, or fixed-fibre casework unless the number of cases is uniformly bounded.
 - The prime-power Chebyshev argument is a model of genuine compression; the p²q 22-orbit frontier is not a global reduction.
 - Yelle's triangular-remainder identity is correct, but the claimed flexible descent does not supply a decreasing invariant. The Euler brick explicitly satisfies the local face-gluing equations.
-- Peschmann's Master-Hit blocker reformulation gives a finite-dimensional conjecture (E1), but its parameterization is not exhaustive for body cuboids. In fact every Master-Hit has a distinguished edge x satisfying x = gcd(x,y)gcd(x,z), while the Euler brick violates this for every edge. A theorem that all *perfect* cuboids satisfy that criterion would be an additional, substantial result.
+- Peschmann's Theorem 2.4 (arXiv:2604.28072) proves every primitive Euler brick is represented by a master tuple up to scale. The earlier claim that coverage was open was false. The condition X=gcd(X,Y)gcd(X,Z) is only the special case g=gcd(U1,U2)=1; the Euler brick has g=39 and is still represented.
 - **Selection rule for the next run:** pursue only a uniform twist-support/height bound or a fixed-dimensional algebraic reduction with a separately proved coverage theorem. No further local orientation or fixed-(m,n) enumeration as a primary route.
+
+
+**R12 (Dec 8), correction after primary-source audit.**
+- Read Peschmann arXiv:2604.28072v1, Theorem 2.4 and proof. Master-tuple coverage is proved, not open.
+- For primitive brick (44,117,240), the master tuple (121,4,64,25) has U1=14625, U2=3471, g=gcd(U1,U2)=39; the primitive brick is (U1U2/g,V1U2/g,U1V2/g). This explicitly corrects our prior false assertion that the Euler brick was outside the parametrization.
+- Therefore Conjecture E1, if proved for all master tuples, would be a global obstruction to every perfect cuboid. The exponent-one refinement is unnecessary; the basis blocker/E1 statement suffices.
+- The odd-edge gcd-product identity is not a global coverage target; it forces the special subcase g=1 and is false for general primitive Euler bricks.
+- New Dec 1 preprint Yi Yu, Zenodo 10.5281/zenodo.24702719, claims a prime-cofactor inequality p≤m² for every prime-power divisor p^k||N of each edge (N=a for odd edge, a/2 for even). This is a global necessary condition but not a uniform bound; full proof not yet audited.
+- Cipollini arXiv:2609.14526 claims all 2,040 master fibres with m≤100 eliminated, but still leaves m unbounded; p-adic tail-bound proof requires audit.
