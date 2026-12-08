@@ -552,3 +552,6 @@ For function-field rank calculations, do not stop at a geometric Shioda–Tate b
 
 
 For multiquadratic covering constructions, retain the étale algebra as a tensor product of quadratic algebras until every factor is decomposed. Do not replace it prematurely by the compositum field: if one radicand is a square, the tensor product may be a product of two copies of the other quadratic field. Count every factor, its multiplicity, and its rank in the Weil restriction before comparing with the Chabauty threshold. This exact bookkeeping caught and corrected the initial Case-1 degree error in docs/26 §2.31.
+
+
+For any rank-threshold method (Chabauty, Dem'yanenko–Manin, or a rank-based descent criterion), perform an adversarial **target-point lower-bound check before promoting it**: determine whether the very kind of point being excluded, through its orbit or independent quotient images, would force the target Jacobian/abelian variety to have rank at least the method's threshold. If so, the method is unavailable on the target fibers unless one proves an exceptional torsion relation. Record the conditional hypotheses explicitly; generic “usually” statements do not establish them for every target point. The rank-nine DM audit in docs/26 §2.37 is the current example.
