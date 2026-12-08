@@ -619,6 +619,11 @@ The relations are
 \rho\upsilon=\upsilon\rho,\quad
 \sigma\upsilon=\upsilon\sigma.
 \]
+For the non-obvious commutation, use \(f(P-T)=-1/f(P+T)\):
+\[
+\rho\upsilon(P,z)=\upsilon\rho(P,z)
+=\left(-P+T_2,-\frac{i\,f(P+T)}{z}\right).
+\]
 Thus \(\langle\rho,\sigma,\upsilon\rangle\cong D_8\times C_2\), where \(D_8\) denotes the dihedral group of order eight. In particular, \(\gamma^2=1\), and \(\upsilon,\delta\upsilon\) commute with \(\gamma\), so they descend to the quotient
 \[
 G=C_T/\langle\gamma\rangle.
@@ -647,7 +652,16 @@ Their four \(\gamma\)-orbits give \(q=\infty,0,2,-2\). The two additional branch
 \[
 q^2+4i\kappa q-4=0.
 \]
-For the latter assertion, substitute \(T=(2+4\kappa,8\kappa(1+\kappa))\) into the addition formula for \(P+T\), with \(2P=T_1\) and \(f(P+T)=i\).
+For the latter assertion, the same addition formula gives
+\[
+f(P+T)=\frac{2x-q(q-4\kappa)}{q^2-4},\qquad
+x=-\frac{Aq^2+8}{q^2+2A}
+\]
+when \(2P=T_1\). Reducing with \(A=-2+4\kappa^2\) shows
+\[
+f(P+T)=i\iff q^2+4i\kappa q-4=0,\qquad
+f(P+T)=-i\iff q^2-4i\kappa q-4=0.
+\]
 
 For an explicit check of the quotient equation, the elliptic addition law gives
 \[
