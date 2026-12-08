@@ -292,4 +292,8 @@ This is a research target, not a theorem. A divisibility statement of the form \
 
 ## 6. Verdict
 
-No unconditional finite-length proof route has emerged from this audit. The naive multivariate-Chebyshev extension through three independent face equations is **refuted by the exact identity above**: the equations collapse to the original space-diagonal relation. A narrower prime-divisibility/height upgrade remains conceivable, but it is worth only a bounded derivation-and-falsification phase. If it does not produce a uniform support or height bound, abandon it rather than expanding into infinitely many factorization cases.
+No unconditional finite-length proof has emerged. The most concrete global target is now **Conjecture E1**, because the master-tuple coverage theorem removes the former coverage objection: proving E1 for every master tuple would rule out every primitive perfect cuboid. The exact gcd refinement \(\gcd(L,R)=\gcd(W_1,V_2)\gcd(W_2,V_1)\) turns the hypothetical square condition into two coprime square equations, but the cross-gcd factor remains unbounded and no contradiction with the Master-Hit equation \(M=\square\) has yet been extracted.
+
+The Dec 1 prime-cofactor inequality is a possible auxiliary constraint, not a global compression theorem. The 2,040-fibre result with \(m\le100\), even if all deferred p-adic details withstand audit, remains a bounded-fibre result. Neither is to be presented as a route to completion without a further uniform theorem.
+
+The next admissible phase is therefore narrowly defined: combine the exact \(L,R\) gcd decomposition with \(M=\square\) and the two primitive Pythagorean parametrizations, and seek a contradiction or a uniform height bound without fixing \((m,n)\) or prime support. If this only produces another family of local congruences or a list of fibres, stop. The other serious global route remains a uniform twist-support/height theorem in the project's parameter-surface framework.
