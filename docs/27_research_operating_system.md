@@ -530,3 +530,7 @@ If an isogeny-product argument normally invokes “the factors are pairwise non-
 
 For a covering-collection construction, a rational point on each conic is not enough: the tangent-line product must be normalized so that the desired rational point lifts. If the distinguished point lies on every tangent line, use its finite group orbit and select an orbit point off the chosen pair; if no such point exists, compute the local leading coefficient at the branch point. Keep the formal combinatorial class count separate from independence in the actual Jacobian.
 
+
+
+For independence of divisor classes supported on the branch locus of a double cover, use the deck involution on functions: if a principal divisor is deck-invariant, then \(f\) is an eigenfunction. Invariant functions descend and have even valuation at every branch point; anti-invariant functions are \(z\,g\) and have odd valuation at every branch point. Thus the only possible parity vectors of principal divisors supported entirely on the branch set are zero and the all-branch-points vector. This can turn a formal \(\mathbb F_2\) incidence calculation into an actual Jacobian 2-torsion independence proof.
+
