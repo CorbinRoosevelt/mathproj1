@@ -2451,3 +2451,34 @@ for every rational point \(P\) in the non-branch locus of \(C_T\) with \(0<r<1\)
 Since \(E_1^{(-1)}\cong E_1\) over \(\mathbb Q(i)\), the isotypic pair \(E_1\times E_1^{(-1)}\) then contributes at least rank \(2\) to \(J(C_T)(\mathbb Q(i))\). By §2.36, the generic Jacobian rank over \(\mathbb Q(i)(r)\) is zero, so this is a genuine specialization rank jump of at least two in that isotypic part.
 
 **Scope.** This establishes non-torsion for the \(E_1\)-projection only. It does not yet establish non-torsion on the other four factors, nor the rank-nine lower bound. The analogous torsion-projection audits for \(E_1^{(-1)},E_2,E_2^{(-1)},E_A\) remain open.
+
+
+### 2.38 Cipollini's all-order p-adic tail estimate: exact numerical consequence checked; analytic derivation still unaudited (Dec 8, 2026)
+
+Primary source: Ricky Cipollini, arXiv:2609.14526v1, §3, especially PDF pp. 5–6, lines 437–513 in the extracted text: https://arxiv.org/pdf/2609.14526. The paper's companion computational package is linked at https://github.com/mrricky22/968-fibers and contains only a ZIP archive in the repository tree. The current GitHub text-fetch interface cannot inspect that binary archive; therefore the cited file `proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md` and its derivation have **not** yet been independently read or verified in this audit.
+
+The paper asserts that on every accepted local chart, the coefficient (c_N) of (T^N) in the omitted part of the height series (ho(T)) satisfies
+[
+v_p(c_N)\ge -4-2\lfloor\log_p(N+1)\rfloor.
+]
+It retains degrees (0,ldots,22), substitutes (T=pz), and multiplies by (p^3). For each omitted (N\ge23), the resulting coefficient has valuation at least
+[
+N+3-4-2\lfloor\log_p(N+1)\rfloor
+=N-1-2\lfloor\log_p(N+1)\rfloor.
+]
+The claimed lower bound (\ge20) for all (p\ge11,N\ge23) is correct. Proof: put (k=\lfloor\log_p(N+1)\rfloor). If (k=1), the expression is (N-3\ge20). If (k\ge2), then (N+1\ge p^k\ge11^k), so the expression is at least (11^k-2-2k\ge117), hence certainly at least 20. (For (N\ge23), (k\ge1).) Since this lower bound tends to infinity with (N), the omitted tail converges uniformly into (p^{20}\mathbb Z_p) on (z\in\mathbb Z_p), provided the asserted coefficient estimate applies to the entire chart expansion.
+
+**What this check does and does not establish.**
+- It verifies the numerical implication from the asserted all-order coefficient bound to the (p^{20})-congruence. That part is elementary and sound.
+- It does **not** verify the all-order coefficient estimate itself, its uniformity over every accepted chart, the construction/normalization of the height series, or the division-polynomial-to-series derivation. Those are the load-bearing analytic steps.
+- Naskręcki–Verzobio, *Common valuations of division polynomials*, Proc. Roy. Soc. Edinburgh A 155 (2025), 1646–1660, DOI 10.1017/prm.2024.7, proves a local formula for cancellation between division-polynomial valuations and component corrections. It supports the local-height/division-polynomial component of the method, but it does not by itself imply Cipollini's coefficient bound for the analytic series ρ(T). The transition must be derived, not assumed.
+- The paper applies Proposition 5 to 44 fibers and lists eight further rank-one height/Kummer fibers, so the asserted tail estimate is load-bearing for up to 52 fiber eliminations. This is a substantial finite-range result if all hypotheses and computations check out; it is not evidence for a uniform theorem as (m,n\to\infty).
+
+**Independent-audit plan (not a rejection).**
+1. Obtain and inspect the companion ZIP, especially `proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md`, the accepted-chart definitions, and the exact local-series files.
+2. Re-derive the coefficient estimate symbolically from the normalized local height / division-polynomial expressions. Track denominators, chart changes, exceptional reduction types, and the constants (-4) and (2\lfloor\log_p(N+1)\rfloor) explicitly.
+3. Check the eight rank-one fibers first, because the paper lists their prime sequence and state counts explicitly; reproduce one fiber's entire local series independently before attempting all 52.
+4. For diagnostics, compute exact rational/p-adic coefficients to high order on representative charts (including branch and infinity charts). Such finite checks can find errors but cannot prove the all-order statement.
+5. If the estimate is correct, investigate whether its mechanism can be made uniform in the master parameters, or whether the constants/chart set necessarily depend on the fixed fiber. A fixed-fiber proof may contain a reusable uniform lemma hidden inside it.
+
+**Classification:** open and important; not a dead end. The elementary valuation consequence is checked. The analytic coefficient estimate and its global chart-uniform derivation remain unaudited because the companion source has not yet been inspected. Do not dismiss the paper on the basis of a machine-generated review; equally, do not certify the tail estimate merely because the paper states it.
