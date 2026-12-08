@@ -312,36 +312,47 @@
 
 
 **R21 (Dec 8), Kummer pair constraints coupled to a quarter derived triangle.**
-- External lead: https://github.com/yachi/lean-playground, especially `KummerAddition.lean`, `KummerDescent.lean`, and `QuarterTriangle.lean`. The files contain no literal `sorry`, `admit`, or `axiom` tokens in the inspected source, but this project has not run the external Lean build or checked all theorem dependencies. Treat its formalization as a strong source of exact lemmas, not as independently reproduced verification.
-- The quarter condition on a primitive Pythagorean triangle has an explicit doubling parametrization: its Euclid parameters are (m=	au^2,n=2rs), where (r^2+s^2=	au^2) and (gcd(r,s)=1). Quarter triangles exist (e.g. ((49,1200,1201))); a one-triangle impossibility claim is false.
-- New elementary gcd profile for (k_a=gcd(ag,bc)), (k_b=gcd(bg,ac)), (k_c=gcd(cg,ab)):
-  [
-  egin{aligned}
-  k_a&=gcd(a,b)gcd(a,c)gcd(b,g)gcd(c,g),\
-  k_b&=gcd(a,b)gcd(b,c)gcd(a,g)gcd(c,g),\
-  k_c&=gcd(a,c)gcd(b,c)gcd(a,g)gcd(b,g).
-  end{aligned}
-  ]
-  The six pairwise gcd factors are pairwise coprime, so (k_ak_bk_c) is a square.
-- In a rank-one Kummer pattern, if one derived triangle is the quarter triangle, the pair relation on the other two reduces to
-  [
-  m_jm_k(m_j+n_j)(m_k+n_k)inmathbb Q^2.
-  ]
-  Equality of the three derived-triangle areas then gives
-  [
-  m_j(m_j+n_j)sim m_k(m_k+n_k),quad
-  n_j(m_j-n_j)sim n_k(m_k-n_k),quad
-  m_jn_j(m_j^2-n_j^2)sim2rs.
-  ]
-  Full derivation and hypotheses are in `docs/29_quarter_triangle_external_audit.md`.
-- **Correction log:** an initial calculation incorrectly treated (P_2+bg) as (k_2(m_2+n_2)^2) when (ac) is the odd reduced leg. The correct expression is (2k_2m_2(m_2+n_2)). This invalidates the earlier single-factor condition (2m_1(m_1+n_1)square), the consequent (m_1=2u^2), and the claimed same-parity restriction on (v_2(b),v_2(c)). Those claims have been withdrawn in docs/29. The corrected squareclass system remains open.
-- Next mathematical task: derive exact cross-gcd restrictions among the two non-quarter primitive parameter pairs from the fact that all six Pythagorean triangles share (a,b,c,d,e,f,g). Determine whether the matching squareclasses above force a descent or can be realized by a positive-dimensional family of abstract parameter data. Do not assume coprimality across the two parameter pairs.
+- External lead: https://github.com/yachi/lean-playground, especially KummerAddition.lean, KummerDescent.lean, RankOneReduction.lean, CongruentRank.lean, and QuarterTriangle.lean. The inspected files contain no literal sorry/admit/axiom tokens in the relevant modules, but this project has not run the external Lean build or checked every dependency.
+- A quarter primitive Pythagorean triangle has Euclid parameters \(m=\tau^2,n=2rs\), where \(r^2+s^2=\tau^2\), \(\gcd(r,s)=1\), and \(r,s\) have opposite parity. Quarter triangles exist; for example \((49,1200,1201)\). A one-triangle impossibility claim is false.
+- For \(k_a=\gcd(ag,bc)\), \(k_b=\gcd(bg,ac)\), \(k_c=\gcd(cg,ab)\), the exact gcd profile is
+  \[
+  \begin{aligned}
+  k_a&=\gcd(a,b)\gcd(a,c)\gcd(b,g)\gcd(c,g),\\
+  k_b&=\gcd(a,b)\gcd(b,c)\gcd(a,g)\gcd(c,g),\\
+  k_c&=\gcd(a,c)\gcd(b,c)\gcd(a,g)\gcd(b,g).
+  \end{aligned}
+  \]
+  The six pairwise gcd factors are pairwise coprime, so \(k_ak_bk_c\) is a square.
+- In the \(T_3\)-quarter orientation, the two pair-Kummer conditions and equal areas reduce to
+  \[
+  A_1\sim A_2,\quad B_1\sim B_2,\quad A_1B_1\sim2rs,
+  \]
+  where \(A_i=m_i(m_i+n_i)\), \(B_i=n_i(m_i-n_i)\). Full derivation is in docs/29 §§3.3–3.4.
+- Cross-triangle reconstruction gives a common edge squareclass
+  \[
+  D=[(m_1^2-n_1^2)(m_2^2-n_2^2)].
+  \]
+  Rational edge reconstruction requires \(D=1\). The primitive cuboid parity and shared gcds give the exact 2-adic conditions \(B=C+1\), \(A-C=2v_2(c)+1\ge3\), with \(A=v_2(m_1n_1)\), \(B=v_2(m_2n_2)\), \(C=v_2(rs)\).
+- A control example with \((m_1,n_1)=(128,7)\), \((m_2,n_2)=(8,7)\), and \((r,s,\tau)=(21,20,29)\) satisfies the parameter squareclasses, \(D=1\), the exact 2-adic conditions, and reconstructs integer edge products with the correct primitive parity:
+  \[
+  (a,b,c,g)=(14355,12992,164,1353).
+  \]
+  It is not a cuboid because \(g^2\ne a^2+b^2+c^2\). This is a concrete warning that the squareclass, quarter, and edge-product conditions do not enforce the space diagonal.
+- The additional rank-one configuration compatibility in the external formalization is
+  \[
+  t_1t_2+t_1t_3+t_2t_3=1,\quad
+  t_1=\frac{m_1-n_1}{m_1+n_1},\quad
+  t_2=\frac{n_2}{m_2},\quad
+  t_3=\left(\frac{r-s}{r+s}\right)^2.
+  \]
+  It forces
+  \[
+  Z=\frac{m_2(m_1+n_1)-n_2(m_1-n_1)}
+          {m_2(m_1-n_1)+n_2(m_1+n_1)}
+  \]
+  to be a rational square. See docs/29 §3.6.
+- A bounded exploratory search with \(m_i\le500\) and quarter-pair Euclid parameters below \(150\) found nine ordered parameter matches satisfying the reduced squareclasses and the exact 2-adic conditions: six had \(D=1\), three had \(D=697\). The four distinct values of \(Z\) found were \(233/1913\), \(797/11885\), \(100801/15121\), and \(131897/191369\); none was a square. This is a finite diagnostic only, not a theorem.
+- **Formalization caveat:** the external files prove the torsion and division-polynomial ingredients and formalize the reduction to the odd/odd/even index pattern, but the final rank-one exclusion still assumes a PrimitiveDivisorStep hypothesis in CongruentRank.lean. I have not independently run the Lean build or found a proof of that hypothesis in the inspected repository. Do not cite the repository alone as an unconditional rank-one exclusion.
+- **Correction log:** the first parameter calculation had the \(T_2\) leg orientation wrong and produced an invalid single-factor square condition; it is withdrawn. A subsequent bounded-search report also treated the two non-quarter parameter pairs as unordered. Since the exact 2-adic conditions distinguish their roles, both orderings must be checked. The corrected ordered search finds six \(D=1\) cases as well as three \(D=697\) cases. The earlier claim that no \(D=1\) case meets the 2-adic conditions is withdrawn.
+- Next task: investigate whether the rational-square condition \(Z\in\mathbb Q^2\), together with the paired squareclasses and the exact cross-gcd restrictions, can be ruled out uniformly or transformed into a tractable curve/descent. Do not treat the bounded search as evidence of impossibility.
 
-
-
-**R21 continuation: exact shared-product compatibility.**
-- In the (T_3)-quarter orientation, the rank-one parameter squareclasses are not enough. The primitive derived triples must also reconstruct rational edge products. With (T_1=(u_1,v_1,h_1)), (T_2=(u_2,v_2,h_2)), (T_3=(u_3,v_3,h_3)), the three edge squareclasses are equal; their common class is (D=[(m_1^2-n_1^2)(m_2^2-n_2^2)]). Rational edge reconstruction requires (D=1).
-- The original space-diagonal condition is the ratio equation (ho_1+ho_2+ho_3=ho_1ho_2ho_3), with (ho_1,ho_2,ho_3) given explicitly in docs/29 §3.5. It is an additional condition, not implied by the Kummer squareclasses.
-- For a primitive cuboid in the (T_3)-quarter orientation (v_2(c)<v_2(b)), the exact 2-adic edge conditions are (B=C+1) and (A-C=2v_2(c)+1ge3), where (A=v_2(m_1n_1),B=v_2(m_2n_2),C=v_2(rs)).
-- Control example ((m_1,n_1)=(8,7)), ((m_2,n_2)=(128,7)), ((r,s,	au)=(21,20,29)) satisfies the parameter squareclasses, (D=1), and can be scaled to three derived Pythagorean triples with common leg-product and rational edge products ((a,b,c,g)=(14355,12992,1353,164)). It fails the required primitive parity and space-diagonal equation. This is a concrete warning not to mistake the reduced squareclass system for the cuboid system.
-- A bounded exploratory search ((m_ile500), quarter-pair Euclid parameters (<150)) found three examples satisfying the squareclass conditions and the exact (T_3)-quarter 2-adic constraints; all had (D=697), not (1). No example in that finite search satisfied both (D=1) and the 2-adic constraints. This is only a computational pattern, not a theorem. The next target is the interaction of (D=1), the exact 2-adic constraints, the cross-gcd data, and the space-diagonal ratio equation.
