@@ -2559,3 +2559,54 @@ so all four primes are non-anomalous; the recorded traces are nonzero modulo \(p
 **Independent computational audit and scope.** The external project https://github.com/ProjectThreefold/cuboid-71-64-audit reports an independent rebuild of the ranks, generators, saturation, height coefficients, all twelve local charts, bad-prime target sets, Kummer states, and disk certificates for (71,64), plus a positive control with a known rational point. Its method note explicitly labels computational evidence separately from proof and says the work has not been specialist-reviewed. We have checked the local-analytic extension above against the published Bianchi–Padurariu proof and inspected the audit's recorded hypotheses and logs; we have not rerun its Sage computations.
 
 This does **not** certify the other p-adic fibres or all of Cipollini's 968-fibre theorem. A separate public issue on the companion package reports that closure-manifest files for fibres (87,40) and (99,28) are missing, preventing those two closures from being rerun from the published archive: https://github.com/mrricky22/968-fibers/issues/1. Treat that as a reproducibility defect pending repair, not by itself as evidence that either mathematical conclusion is false. The all-order tail route remains open for other fibres, but the specific concern recorded in §2.38 is resolved for (71,64).
+
+
+### 2.40 The height/Kummer join is a same-point sieve, not an intersection of unrelated necessary conditions
+
+The external (71,64) audit also addresses a possible logical gap in Proposition 5: could the global Kummer class, the bad-prime height target, and the good-prime disk pattern be realised by different points? They must not be. The correct construction couples them to one point, and the independent audit's local-image code does this explicitly.
+
+For \(i,j\in\{U,V,W\}\), the genus-five point gives the elliptic points
+\[
+P_{ij}=(T^2,T y_i y_j)\in E_{ij},\qquad
+P_A=(T^2,y_Uy_Vy_W)\in E_A.
+\]
+It also gives rational halves
+\[
+Q_{ij}=\big((T+y_i)(T+y_j),\,
+(T+y_i)(T+y_j)(y_i+y_j)\big),\quad 2Q_{ij}=P_{ij},
+\]
+and
+\[
+Q_A=\big(T^2+y_Uy_V+y_Uy_W+y_Vy_W,\,
+(y_U+y_V)(y_U+y_W)(y_V+y_W)\big),\quad 2Q_A=P_A.
+\]
+Substitution in the split cubics verifies these identities. Their Kummer coordinates are exactly
+\[
+\delta_{ij}(Q_{ij})=
+\big((T+y_i)(T+y_j),\ (T+y_i)(y_i+y_j),\
+(T+y_j)(y_i+y_j)\big),
+\]
+\[
+\delta_A(Q_A)=
+\big((y_U+y_V)(y_U+y_W),\
+(y_U+y_V)(y_V+y_W),\
+(y_U+y_W)(y_V+y_W)\big)
+\]
+in the corresponding three squareclasses.
+
+At a bad prime \(q\), the relevant object is therefore not a product of three separately computed sets. It is the joint image
+\[
+\Lambda_q=
+\left\{\big(\delta_A(Q_A(P)),\delta_{UV}(Q_{UV}(P)),
+\ell_q(P_A)-\ell_q(P_{UV})\big):
+P\in C(\mathbb Q_q)\right\},
+\]
+including all eight sign lifts. The external audit's local-image code computes the two Kummer classes and the height difference from the same \(q\)-adic cell and the same sign lift. It reports no unresolved cells at the ten support primes \(2,3,5,7,17,71,79,127,479,9137\). In particular, at \(q=2\) it retains the odd component of the order-20 component group; it does not discard the factor \(5\). This is the essential compatibility check behind the bad-prime part of the sieve.
+
+At a good prime \(\ell\), a hypothetical rational point has one of the globally enumerated half-Kummer states, and its reduction lies in one residue disk of \(C(\mathbb Q_\ell)\). On a finite disk the factors \(T+y_i\) and \(y_i+y_j\) are units: a zero would force \(d_i=0\) or \(d_i^2=d_j^2\) modulo \(\ell\), excluded by good reduction. Their squareclasses are consequently constant on that disk for each sign lift. At infinity the individual factors can have valuation \(1\) or \(-1\), but each Kummer coordinate is a product of two such factors. Its parameter valuation is therefore even; after removing that square power, its leading unit is fixed by the sign pattern and the nonzero differences \(d_i^2-d_j^2\). The audit enumerates all eight sign lifts, rather than assuming the same residue signs for the three square roots.
+
+The global state list is exhaustive at the 2-primary level because each quotient has rank one, the full rational torsion is included, and the recorded generator is 2-saturated. At each good prime the disk sieve intersects that global state with the Kummer patterns of the very same disks that survived the p-adic height equation. Thus a rational point would have to survive the height condition and the Kummer condition on one and the same point; no invalid inference is made by intersecting unrelated supersets.
+
+**A small 2-adic wording clarification.** The paper's final \((71,64)\) argument notes that \(T\) integral and odd is impossible because \(T^2+945^2\equiv2\pmod8\). The adjacent case \(v_2(T)=1\) is also impossible, since then \(T^2+945^2\equiv5\pmod8\). Therefore the surviving integral case has \(v_2(T)\ge2\), not merely \(T\) even; this is exactly what ensures both denominator terms vanish. The other branch \(v_2(T)<0\) gives \(d_A-d_{UV}=-2\). This fills in a short omitted congruence, not a counterexample to the argument.
+
+**Audit boundary.** The issue report records independent reconstruction of 2,304 equality-sieve rows, 384 Kummer states, 381 disk-sieve certificates, the bad-prime joint images, and the final 2-adic closure. The local-image log gives, for each bad prime, the number of distinct \((\delta_A,\delta_{UV})\) pairs attached to each height value, with zero unresolved cells. We have checked the same-point logic and the explicit half/Kummer formulas, and inspected the method note, code, and logs; we have not rerun the Python/Sage package. The external audit has not had specialist review. This is substantial support for the single fibre (71,64), not independent certification of the other fibres or of the full 968-fibre theorem.
