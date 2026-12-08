@@ -1734,12 +1734,13 @@ There are only two isomorphism classes among the four sign choices: \((\epsilon,
 \[
 \boxed{E_s:\quad y^2=x\left(x^2+4(1+s q-q^2)x-4(1-sq)^2(1-q^2)\right).}
 \]
-The original Stoll curve is identified with this quartic after base change to \(\mathbb Q(r)=\mathbb Q(q,p)\), where \(p^2=2-q^2\). The pencil determinant and the quartic binary form have invariants differing by the twist scalar
+The original Stoll curve is identified with this quartic after base change to \(\mathbb Q(r)=\mathbb Q(q,p)\), where \(p^2=2-q^2\). If \(I_{\rm pen},J_{\rm pen}\) denote the invariants of the pencil determinant and \(I_f,J_f\) those of the displayed quartic, then
 \[
+I_{\rm pen}=c^2 I_f,\qquad J_{\rm pen}=c^3J_f,\qquad
 c=\frac{4(2-q^2)}{(q^2-1)^4}
-=\left(\frac{2p}{(q^2-1)^2}\right)^2,
+=\left(\frac{2p}{(q^2-1)^2}\right)^2.
 \]
-so their Jacobians are indeed isomorphic over \(\mathbb Q(r)\). We only use the \(\mathbb Q(q)\)-model to exhibit a non-torsion section that survives this base change.
+Thus the two Jacobians differ by the quadratic twist \(c\), which is trivial over \(\mathbb Q(r)\). We only use the \(\mathbb Q(q)\)-model to exhibit a non-torsion section that survives this base change.
 For an invariant check, the binary quartic
 \[
 f(t)=(t^2+2\epsilon qt-\kappa)(t^2+2\eta t-\kappa)
