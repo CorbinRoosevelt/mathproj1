@@ -128,3 +128,10 @@ The ten tangent lines at the rational conic points are explicit, and 30 pair-dif
 
 
 The rational conic classes are now proved to generate the full isogeny kernel: a branch-divisor parity argument gives three independent classes from the six conics \(Q_{ij}\) with \(i,j<4\), and the four conics \(Q_{i4}\) contribute the independent subgroup \(\pi^*E_A[2]\) of dimension two. Hence \(\ker\varphi=\langle T_{ij}\rangle\cong(\mathbb Z/2)^5\) is rational. The 30 pair-difference covers in docs/26 §2.26 are therefore distinct kernel classes; only the normalization of the exceptional 31st cover remains.
+
+
+The exceptional 31st cover is now normalized as well. With \(\rho_+^2=1+\kappa\),
+\[
+\gamma_\Theta=\bigl(2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3\bigr)^{-1}
+\]
+makes the normalized exceptional cover split above \(P_0\). Thus all 31 nonzero elements of the rational 2-isogeny kernel have explicit normalized étale double-cover models with rational lifts of the known orbit. The remaining Stoll work is the arithmetic of the quartic-field genus-one curves.
