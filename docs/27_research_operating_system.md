@@ -518,3 +518,7 @@ When computing inertia in a Galois cover obtained by lifting a base group action
 
 When importing a named arithmetic-geometric method, inspect its actual rank threshold and intermediate objects rather than paraphrasing it as “Chabauty applies.” Stoll's diagonal-genus-five method uses a 2-torsion covering collection and elliptic Chabauty on genus-one curves over quartic fields; its key threshold is rank \(<4\) on those curves, not rank \(<5\) on the original genus-five Jacobian. Record exactly which group, field, Selmer set, and rank condition the method requires.
 
+
+
+Before importing a generic heuristic from a method's paper, test it on the actual distinguished point and group orbit in the present curve. Stoll remarks that a typical orbit on a diagonal genus-five curve contributes positive rank on each elliptic factor; that is not automatic. Here the distinguished point lies on the branch divisor, and its entire sign-group orbit maps to torsion on every elliptic factor. Record both sides: this avoids a generic rank lower bound, but also removes a source of non-torsion Mordell–Weil generators.
+
