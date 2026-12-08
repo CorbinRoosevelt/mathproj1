@@ -239,3 +239,9 @@ Keep this short; omit fields that genuinely do not apply.
 - **Process lesson (if any):**
 
 The standard is not that every session produces a theorem or a process improvement. Some sessions should be devoted to understanding, exploring, or carefully developing an idea whose value is not yet measurable. The aim is cumulative, honest mathematical progress—not compliance with this document. If following the protocol becomes less useful than exercising judgment, exercise judgment and then improve the protocol.
+
+
+## Two safeguards learned from the latest audit
+
+- For curves and covers, compare the actual function fields, branch divisors, deck groups, quotient genera, and fields of definition. A shared genus or a superficially similar Jacobian decomposition is not evidence that two curve families are isomorphic. Nearby fixed-slice constructions must be classified as related until an explicit correspondence is proved.
+- When a mathematical claim is retracted, mark the original claim as withdrawn in place and point to the correction. Do not leave a false claim looking current merely because a later addendum corrects it. Corrections should propagate to summaries, literature notes, and ledgers where they affect decisions.
