@@ -3150,3 +3150,24 @@ R+V^4=(VW y_U/T)^2
 hold identically on the master curve. Hence this condition may already be encoded in the full-five descent or be tautological on the chosen local cover. It must be compared against the actual state construction before counting it as an independent sieve restriction.
 
 **Source:** Cipollini, arXiv:2609.14526v1, §3, lines corresponding to the two algebraic rows \((80,33),(94,93)\), equations for \(R,Y\) and the rank-zero/torsion argument. The eight-row table (14) lists the rank-one pairs and contains no \(E_B\) rank assertion. This is a correction to the earlier narrower summary in this document: the fifth quotient is explicitly used for two rank-zero exclusions, while its possible extra height role on the eight rank-one rows remains open.
+
+
+For an exact descent audit, the isogenous pair models on those eight fibers are
+\[
+E_*:y^2=x(x+a^2)(x+b^2),\qquad a=2UV,\quad b=W^2.
+\]
+The parameters, computed directly from \(U=m^2-n^2,V=2mn,W=m^2+n^2\), are:
+\[
+\begin{array}{c|r|r}
+(m,n)&a=2UV&b=W^2\\\hline
+(38,29)&2\,658\,024&5\,221\,225\\
+(41,18)&4\,005\,864&4\,020\,025\\
+(64,49)&21\,262\,080&42\,211\,009\\
+(64,55)&15\,079\,680&50\,708\,641\\
+(73,64)&23\,042\,304&88\,830\,625\\
+(74,3)&4\,854\,696&30\,085\,225\\
+(92,13)&39\,683\,280&74\,528\,689\\
+(100,59)&153\,848\,400&181\,737\,361
+\end{array}
+\]
+These are the exact curves whose rank should be certified first; their ranks equal that of \(E_B\) by the stated \(2\)-isogeny. No rank computation for these eight curves has been carried out in this audit. The paper's phrase "full-five \(2\)-descent" may already incorporate the fifth quotient's \(2\)-descent data; the displayed text does not identify the factor-by-factor contribution, so the companion scripts must be inspected before claiming the \(E_B\) Kummer condition is new.
