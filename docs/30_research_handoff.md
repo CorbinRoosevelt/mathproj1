@@ -10,6 +10,116 @@ This document is intended to seed a fresh ChatGPT research conversation. It is a
 
 **Important notation policy for this handoff:** mathematical expressions are written as plain-text code blocks, not TeX. This is deliberate: the previous PDF build failed because Pandoc interpreted TeX fragments in prose as math mode. Keep future edits in this plain-text style unless the PDF pipeline is separately tested with a dedicated math renderer.
 
+# Current-state orientation (read this before the chronological route notes)
+
+This section is the compact entry point for a new research session. The detailed source of truth is
+`docs/20_status.md`; this handoff is a map, not a replacement for its proofs and qualifications.
+The global perfect-cuboid problem remains open: no perfect cuboid is known, and this repository
+does not prove nonexistence.
+
+## The project's central framework
+
+The foundational verification in `docs/01_verification_report.md` rebuilds the arithmetic funnel
+from the prior handoff, including the Q(i) twist-class dictionary, local-solvability stage,
+Fermat layer, level-2 descent, mirror certificate, and symbolic Kummer-class calculation for
+E_s[8]. It also audits the non-isogeny theorem and the unramified rational-curve reduction.
+The current status document formulates the central geometric/arithmetic viewpoint as a parameter
+surface B built from compatible 8-torsion/Kummer data. Do not mistake the extensive verified
+reductions for a solution of the remaining rational-point problem.
+
+The current status document distinguishes:
+- **Proved/independently checked statements:** the exact claims and scope are listed in
+  `docs/20_status.md` and supported by `docs/01_verification_report.md` and numbered source notes.
+- **Conditional route:** Lang's conjecture together with the Stoll–Testa/Kani Q7.5 statement gives
+  a finiteness route, but the condition is not established here and this route does not decide
+  existence.
+- **Unconditional bottleneck identified by the current approach:** finiteness is reformulated as
+  a uniform bound on the prime support of the twist class (SC). This is a diagnosis/reformulation,
+  not a theorem that every conceivable proof must pass through SC.
+- **Finite computations and bounded-family exclusions:** valuable evidence and certified
+  exclusions where documented, but not a uniform theorem for all parameters.
+
+## Major current result: the auxiliary genus-five curve
+
+Do not resume from the older, abbreviated genus-five summary later in this handoff without first
+reading `docs/20_status.md` and `docs/26_finite_length_routes.md`, especially §§2.11–2.48.
+The current documented structure includes:
+
+- A corrected order-four translation lift and reciprocal lift, yielding the D8 × C2 symmetry
+  and a five-elliptic decomposition of the genus-five Jacobian.
+- A rational diagonal model with an elementary-abelian sign subgroup, five rational branch values,
+  ten rational conics, and a rational 2-isogeny kernel isomorphic to (Z/2)^5.
+- Explicit normalized étale double-cover models for all 31 nonzero kernel classes, and a
+  biquadratic extension containing the quartic étale algebras in the Stoll covering construction.
+- A generic function-field rank-zero result for the genus-five Jacobian over Q(r) and Q(i)(r).
+  This is **not** a bound on every rational specialization: specialized fibers can acquire rank.
+- A non-branch rational point has non-torsion projection to E1, forcing a specialization rank
+  jump of at least two in the stated setting. This does **not** establish the rank-nine threshold
+  or exclude a cuboid.
+- One representative Stoll Case-1 cover meets its generic rank threshold; a representative
+  Case-2 cover fails it generically. Other Selmer cosets and uniform specialization control remain
+  unresolved. The per-fiber Dem'yanenko–Manin alternative is also fiber-dependent.
+
+These are structural and generic arithmetic advances, not a global nonexistence proof. Preserve
+the distinction between function-field generic rank, specialized rational rank, and geometric
+rank; the status document explains the different claims.
+
+## Other active elliptic-curve work and literature boundary
+
+The pair quotients and fifth quotient E_B are useful but must not be counted as independent rank
+factors when they are isogenous. Cipollini's preprint already uses E_B for rank-zero exclusions
+on two fibers; the eight terminal rank-one height/Kummer fibers do not report E_B's rank.
+The eight E_* terminal fibers and their possible 2-Selmer/rank certificates remain a targeted
+open audit. See `docs/26` §§2.40–2.48 and `docs/02_literature.md`.
+
+The congruent-number-curve connection and common-positive-twist rigidity are recorded in
+`docs/29_quarter_triangle_external_audit.md`. The common-twist theorem removes a shared
+squareclass under its hypotheses; it does not rule out independently twisted equations.
+The quarter/Gaussian norm identity checked so far is redundant, while the
+conjugated/unconjugated Gaussian comparison remains open.
+
+## Required read-in order for a fresh assistant
+
+Follow `docs/27_research_operating_system.md` rather than treating this handoff as the whole
+project. The prescribed order is:
+
+1. `docs/20_status.md` — current mathematical state, qualifications, and bottlenecks.
+2. `docs/27_research_operating_system.md` — research method and decision loop.
+3. `docs/16_failure_modes_filter.md` — tested failure mechanisms; not a blacklist.
+4. `docs/28_route_map.md` — conservative map of literature and routes.
+5. `docs/29_quarter_triangle_external_audit.md` — current external Lean/congruent-curve lead.
+6. `docs/17_idea_ledger.md` — prior predictions, outcomes, and retrospectives.
+7. `docs/01_verification_report.md`, `docs/26_finite_length_routes.md`, and the relevant
+   numbered derivations, scripts, tests, and primary literature for the proposed task.
+
+Read `README.md` for the computational architecture and dependencies. In particular, the
+Python funnel, scripts, and tests are part of the research record, not merely ancillary files.
+Do not claim a computation, Lean theorem, build, or CI check succeeded unless its reproducible
+artifact and successful run are actually present. The external Lean repository is a research lead,
+not a dependency or a locally verified build of this project.
+
+## Immediate research priorities
+
+1. Revalidate branch head, working tree, recent commits, workflow runs, scripts, and primary-source
+   versions before relying on this snapshot.
+2. Continue the finite-length question: seek a genuinely uniform compression, rather than a
+   growing list of individually excluded fibers.
+3. Audit Cipollini's companion scripts to determine exactly whether the eight terminal
+   height/Kummer computations already include E_B information.
+4. Establish rigorous rank/2-Selmer upper-bound certificates for the eight E_* terminal fibers,
+   while checking isogeny and Kummer dependence.
+5. Continue the Stoll covering-collection arithmetic only with explicit attention to the
+   surviving Selmer classes and the uniform-specialization gap.
+6. Formalize the fourth pair-descent map only after stating all hypotheses, degeneracies, and
+   the exact strengthening it would provide; it is not a new independent elliptic factor.
+7. Revisit the Gaussian route only for a genuinely new invariant, not the already-redundant
+   norm identity.
+
+For every next result, label whether it is a proof, a formalized source claim, a successful Lean
+build, CI evidence, a finite computation, a conditional theorem, or a conjectural strategy.
+Record exact hypotheses and the remaining gap. Never promote a generic result to a uniform
+specialization theorem.
+
 # 1. The problem and base parametrization
 
 Find positive integers a,b,c,x,y,z,w satisfying:
