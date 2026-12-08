@@ -126,6 +126,24 @@ f_1=g_0^2(\xi^2+\eta^2).
 \]
 It reduces the no-square claim to Conjecture E1: \(\xi^2+\eta^2\) is never a square for a Master-Hit. This is a fixed four-parameter Diophantine statement, rather than a prime-by-prime enumeration, and is therefore a plausible finite-length subproblem. But the paper states it as a conjecture, verifies it computationally on 151,575 fully factored Master-Hits, and says its proposed proof stalls at a height/discriminant estimate on the elliptic fibres. The exponent-one refinement outside the 29 canonical parameter expressions is also conjectural; it is stronger than needed for nonexistence.
 
+A quick coverage test makes the gap concrete. In every Master-Hit,
+\[
+x=U_1U_2,\quad y=V_1U_2,\quad z=U_1V_2,
+\]
+and the two Euclid pairs are primitive, so
+\[
+\gcd(x,y)=U_2,\qquad \gcd(x,z)=U_1.
+\]
+Consequently the distinguished edge necessarily satisfies
+\[
+\boxed{x=\gcd(x,y)\gcd(x,z).}
+\]
+The smallest Euler brick \((44,117,240)\) fails this condition for every choice of distinguished edge:
+\[
+44\ne1\cdot4,\quad117\ne1\cdot3,\quad240\ne4\cdot3.
+\]
+Thus even the basic Euler brick is outside the Master-Hit parametrized class. This does not rule out the possibility that every *perfect* cuboid satisfies the condition, but it shows that such a coverage theorem would be a substantive extra theorem, not a routine converse.
+
 **Decision: retain Conjecture E1 as a finite-dimensional test problem, not as a global route yet.** The shortest useful next step would be to derive the explicit polynomial system obtained by imposing both \(M=Q^2\) and \(\xi^2+\eta^2=R^2\), split according to the exact gcd factors, and see whether it reduces to a fixed finite list of curves of genus at least two or to a uniform height bound. Do not enumerate fixed \((m,n)\) elliptic fibres: that would reintroduce infinitely many cases. Even a proof of E1 would still require a coverage theorem showing that every primitive perfect cuboid is a Master-Hit.
 
 Primary source: https://arxiv.org/pdf/2605.00573
