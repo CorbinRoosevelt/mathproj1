@@ -49,7 +49,7 @@ E_A:y^2=(x+A)(x^2-4),\quad A=-2+4\kappa^2,
 E_1:Y^2=X(X+4\kappa)(X-4),\qquad
 E_2:Y^2=X(X+4\kappa)(X+4).
 \]
-The key correction is the reciprocal lift \( (P,z)\mapsto(P+T_2,1/z)\), since \(F(P+T_2)=F(P)^{-1}\). Together with the inversion lift this yields a \(D_8\times C_2\) symmetry and a bielliptic genus-two quotient. The full derivation and quotient maps are in docs/26 §§2.11–2.14.
+The larger symmetry audit also finds an order-four translation lift \(\lambda(P,z)=(P+T,iz/f(P+T))\), with \(\lambda^2=\upsilon\); the generated subgroup has order 32 and quotient signature \((4,2,2,2)\). The key correction is the reciprocal lift \( (P,z)\mapsto(P+T_2,1/z)\), since \(F(P+T_2)=F(P)^{-1}\). Together with the inversion lift this yields a \(D_8\times C_2\) symmetry and a bielliptic genus-two quotient. The full derivation and quotient maps are in docs/26 §§2.11–2.14.
 
 This is a potentially useful **auxiliary-curve** route, not a direct method on \(B\), so it does not contradict F5 below. Peschmann's Chabauty condition becomes the explicit five-elliptic rank inequality
 \[
