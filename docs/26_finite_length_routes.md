@@ -1352,3 +1352,44 @@ In particular \(\ker\varphi\subset J(C_T)[2]\) and has order \(2^5\). The coordi
 
 The conic classes \(T_{ij}\) from §2.19 lie in \(\ker\varphi\) and generate a rational subgroup of dimension at most five. To identify this subgroup with the full kernel, it remains to verify that the nine displayed classes have exactly the four standard relations (equivalently, that their span has dimension five). This is now a finite explicit 2-torsion calculation in the displayed diagonal model, rather than a generic non-isogeny assumption.
 
+
+
+### 2.25 Explicit rational point on the canonical model and on all ten conics
+
+Write
+\[
+r=b/a,\qquad \rho_+=\frac{1+2r-r^2}{1+r^2},
+\]
+so \(\rho_+^2=1+\kappa\). With the signs of the canonical differentials chosen consistently, the point \(P_0\) above \(O\in E_A\) has canonical coordinates
+\[
+\boxed{P_0=
+\left[\frac1{\kappa\rho_+}:2:\frac2{\rho_+}:\frac2\kappa:0\right].}
+\]
+Substitution verifies all three diagonal quadrics:
+\[
+\begin{aligned}
+4-\frac4{\rho_+^2}-\frac{4\kappa}{\rho_+^2}&=0,\\
+\frac4\kappa-\frac4{\rho_+^2}-\frac4{\kappa\rho_+^2}&=0,\\
+\frac4{\rho_+^2}-\frac4{\rho_+^2}&=0.
+\end{aligned}
+\]
+Thus the rationality of \(P_0\) is visible directly in the canonical model.
+
+Projecting this point by forgetting \(X_i,X_j\) gives a rational point on every conic \(Q_{ij}\). In the order of the remaining coordinates, representatives are
+\[
+\begin{array}{c|c}
+(i,j)&Q_{ij}(\mathbb Q)\text{ contains}\\ \hline
+(0,1)&[1/\rho_+:1/\kappa:0]\\
+(0,2)&[1:1/\kappa:0]\\
+(0,3)&[1:1/\rho_+:0]\\
+(0,4)&[1:1/\rho_+:1/\kappa]\\
+(1,2)&[1/(\kappa\rho_+):1/\kappa:0]\\
+(1,3)&[1/(\kappa\rho_+):1/\rho_+:0]\\
+(1,4)&[1/(\kappa\rho_+):1/\rho_+:1/\kappa]\\
+(2,3)&[1/(\kappa\rho_+):1:0]\\
+(2,4)&[1/(\kappa\rho_+):1:1/\kappa]\\
+(3,4)&[1/(\kappa\rho_+):1:1/\rho_+].
+\end{array}
+\]
+This makes the ten rational conics completely explicit and supplies rational base points for constructing Stoll's tangent-line equations.
+
