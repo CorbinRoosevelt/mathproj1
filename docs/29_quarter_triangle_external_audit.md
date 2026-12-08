@@ -196,6 +196,76 @@ The condition is compatible with the elementary lower bound (v_2(P_2)ge v_2(c)+1
 
 This is a useful refinement: a rank-one configuration with quarter point (T_3) must choose the smaller-2-adic-valuation even edge as (c), and then satisfy two explicit cross-triangle square conditions. The cyclic cases (T_1,T_2) have their own parity orientation; they should be handled separately rather than assumed symmetric in the unique-odd-edge normalization.
 
+### 3.3 Parameter-level reduction of the coupled rank-one system
+
+Continue with the same case (T_3=(cg,ab,ef)) quarter and (v_2(c)<v_2(b)). Write the primitive Pythagorean parameters of the other two derived triangles as
+[
+egin{aligned}
+T_1=(ag,bc,de):quad&
+ag=k_1(m_1^2-n_1^2),quad bc=2k_1m_1n_1,quad
+de=k_1(m_1^2+n_1^2),\
+T_2=(bg,ac,df):quad&
+ac=k_2(m_2^2-n_2^2),quad bg=2k_2m_2n_2,quad
+df=k_2(m_2^2+n_2^2).
+end{aligned}
+]
+Here (m_i>n_i>0) are coprime of opposite parity. The orientation of (T_2) is as displayed because (v_2(c)<v_2(b)), so (ac/k_2) is its odd reduced leg.
+
+For the quarter triangle (T_3), the doubling parametrization gives coprime opposite-parity (r>s>0), (	au^2=r^2+s^2), with
+[
+cg=k_3(r^2-s^2)^2,qquad
+ab=4k_3rs	au^2,qquad
+ef=k_3(	au^4+4r^2s^2).
+]
+Equivalently its Euclid parameters are (m_3=	au^2, n_3=2rs).
+
+Now substitute these parameterizations into the two Kummer pair conditions (Kpair):
+[
+egin{aligned}
+P_1&=k_1(m_1+n_1)^2,&
+R_1&=2k_1m_1(m_1+n_1),\
+P_2&=2k_2m_2^2,&
+R_2&=k_2(m_2+n_2)^2.
+end{aligned}
+]
+The first condition (P_1P_2/(2k_3)inmathbb Q^2) is equivalent to
+[
+k_1k_2k_3inmathbb Q^2,
+]
+which is automatic from the exact gcd identity (G'). The second condition (k_3R_1R_2inmathbb Q^2) reduces exactly to
+[
+oxed{2m_1(m_1+n_1)inmathbb Q^2.}
+	ag{P}
+]
+All dependence on the (T_2) parameters cancels. This is a striking simplification, but (P) alone is possible: the quarter-triangle file gives ((m,n)=(8,1)) as an example where (2m(m+n)) is square. It is only the conjunction with the additional square (mn) that is ruled out by its theorem Q2.
+
+There is one more cross-triangle relation from the fact that all three derived triangles have the same area (abcg/2=Ns^2). For (T_1),
+[
+Nsim m_1n_1(m_1^2-n_1^2).
+]
+Condition (P), with (gcd(m_1,m_1+n_1)=1) and (m_1+n_1) odd, forces
+[
+m_1=2u^2,qquad m_1+n_1=v^2
+]
+for coprime positive integers (u,v) (after absorbing the square part). For the quarter triangle (T_3),
+[
+Nsim m_3n_3(m_3^2-n_3^2)sim 2rs.
+]
+Equating these squareclasses and using (m_1+n_1=v^2) gives
+[
+oxed{n_1(m_1-n_1)sim rs}
+	ag{A}
+]
+in (mathbb Q^*/mathbb Q^{*2}).
+
+Thus the rank-one-plus-quarter hypothesis has been reduced, in this orientation, to:
+- the quarter parameters (r,s) with (	au^2=r^2+s^2);
+- (m_1=2u^2, m_1+n_1=v^2), with (gcd(m_1,n_1)=1);
+- the squareclass matching (A);
+- the exact edge/diagonal compatibility equations and gcd profiles.
+
+I do not yet know whether (A) plus the cross-gcd restrictions forces a contradiction. The missing step is now quite specific: control the common prime support of (n_1(m_1-n_1)) and (rs), using the fact that both parameter pairs arise from the same cuboid. If they were coprime, (A) would force both products to be squares; but that coprimality has **not** been proved and must not be assumed.
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
