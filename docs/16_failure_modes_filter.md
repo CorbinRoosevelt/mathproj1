@@ -52,7 +52,7 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 - What it is: tools that need 1-forms, an Albanese, étale covers, dominant self-maps, or a group law.
 - Why it fails: X has q = 0 and π₁ = 1, and it is of general type, so Kobayashi–Ochiai leaves it only
   a finite group of birational self-maps.
-- Killed: LS4 (descent), LS8, B8 (Mazur, Chabauty, formal immersion), the derived-brick symmetry.
+- Killed on B itself: LS4 (descent), LS8, B8 (Mazur, direct Chabauty/formal immersion), the derived-brick symmetry.
 - **Kill test:** does the tool need a map out of X, a cover of X, or a self-map of X? If so, dead.
 
 **F6. Special locus only.**
@@ -65,6 +65,8 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 ## Scope and limitations of this filter
 
 This filter summarizes failure modes encountered in the approaches studied so far; it is not a classification theorem for all possible methods. Its broad statements should be applied to the exact mechanism of a proposed argument, not to superficial similarities in vocabulary. For example, a method involving Galois data is not automatically F1: ask whether the decisive implication truly holds over the comparison fields. A method involving a curve, cover, or group action is not automatically F5: identify the specific structure required and prove that the projective surface lacks it in the relevant setting. New mathematics can invalidate, refine, or bypass a filter. Record such counterexamples and revise the filter rather than protecting it.
+
+**Important boundary of F5:** it concerns a method that needs the missing structure on the parameter surface \(B\) itself. It does not rule out constructing an auxiliary curve or cover over a single fiber/parameter and applying Chabauty there. Such a route is instead exposed to F3: the rank or point bound must be uniform over all admissible parameters. The Peschmann genus-five cover in docs/26 §§2.11–2.14 is an example of this distinction; its five-elliptic decomposition is real structural progress, but its rank sum is not yet uniformly bounded.
 
 ## The common root
 - All of the cuboid condition's geometric, Galois and local content is the single surface B, with its
