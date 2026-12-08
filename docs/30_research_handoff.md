@@ -20,20 +20,20 @@ This document is a continuity handoff for a new ChatGPT conversation. It is a ma
 
 A perfect cuboid would be a rectangular box with integer edges, face diagonals, and space diagonal. Find positive integers (a,b,c,x,y,z,w) satisfying
 
-[
+$$
 a^2+b^2=x^2,\
 a^2+c^2=y^2,\
 b^2+c^2=z^2,\
 a^2+b^2+c^2=w^2.
-]
+$$
 
 No perfect cuboid is known, and nonexistence has not been proved. Do not present computational searches or partial descent results as a solution.
 
 A standard primitive Pythagorean parametrization is
 
-[
-U=m^2-n^2,quad V=2mn,quad W=m^2+n^2,
-]
+$$
+U=m^2-n^2,\\quad V=2mn,\\quad W=m^2+n^2,
+$$
 
 with (gcd(m,n)=1) and (m,n) of opposite parity. It gives (U^2+V^2=W^2). Several project routes study rational/integer (T) for which (T^2+U^2), (T^2+V^2), and (T^2+W^2) are squares, or satisfy related squareclass/twist conditions. The associated curve and its elliptic quotients are a way to organize constraints, not a proof by themselves.
 
@@ -67,15 +67,15 @@ The project has studied elliptic maps/factors associated with the pairs ((U,V)),
 
 The fifth quotient is
 
-[
-E_B:quad Y^2=R(R+U^4)(R+V^4).
-]
+$$
+E_B:\\quad Y^2=R(R+U^4)(R+V^4).
+$$
 
 It is 2-isogenous to the pair-curve model
 
-[
-E_*:quad y^2=xigl(x+(2UV)^2igr)(x+W^4).
-]
+$$
+E_*:\\quad y^2=xigl(x+(2UV)^2igr)(x+W^4).
+$$
 
 Writing (A=2UV), (B=W^2), this is (y^2=x(x+A^2)(x+B^2)). Isogenous elliptic curves over (mathbb Q) have the same Mordell–Weil rank. Thus a pair-curve rank computation may inform (E_B), but the isogenous model is not an additional independent rank contribution.
 
@@ -102,36 +102,36 @@ The fifth quotient and its isogenous pair model provide a bridge to existing pai
 
 A uniform fourth pair-descent identity has been derived. Suppose
 
-[
-R^2=M^2+U^2e^2,quad
-S^2=M^2+V^2e^2,quad
-H^2=M^2+W^2e^2,quad W^2=U^2+V^2.
-]
+$$
+R^2=M^2+U^2e^2,\\quad
+S^2=M^2+V^2e^2,\\quad
+H^2=M^2+W^2e^2,\\quad W^2=U^2+V^2.
+$$
 
 Set
 
-[
-M^*=UVW^2e^2,quad e^*=MH,
-]
-[
-R^*=UV(2M^2+W^2e^2),quad H^*=W^2RS.
-]
+$$
+M^*=UVW^2e^2,\\quad e^*=MH,
+$$
+$$
+R^*=UV(2M^2+W^2e^2),\\quad H^*=W^2RS.
+$$
 
 Then
 
-[
+$$
 (M^*)^2+(2UV)^2(e^*)^2=(R^*)^2,
-]
-[
+$$
+$$
 (M^*)^2+W^4(e^*)^2=(H^*)^2.
-]
+$$
 
 The second identity uses
 
-[
+$$
 R^2S^2=(M^2+U^2e^2)(M^2+V^2e^2)
       =M^2H^2+U^2V^2e^4.
-]
+$$
 
 This gives a uniform rational-solution implication to the pair ((2UV,W^2)), subject to precise nondegeneracy hypotheses. It is an algebraic descent target, but because its elliptic curve is isogenous to (E_B), it must not be sold as an independent elliptic rank factor. Formalize the map in Lean, state all hypotheses, handle zero/degenerate cases, and test the eight terminal pairs.
 
@@ -139,15 +139,15 @@ This gives a uniform rational-solution implication to the pair ((2UV,W^2)), subj
 
 In the genus-five model under discussion, the three pair maps and (E_A) pull back elliptic origins to (D_\infty), while the fifth quotient pulls back its origin to (D_0). The function divisor is
 
-[
-operatorname{div}(T)=D_0-D_\infty,
-]
+$$
+\\operatorname{div}(T)=D_0-D_\infty,
+$$
 
 so (D_0) and (D_\infty) are linearly equivalent. Compatible global height functions therefore differ by bounded terms. Under the local Weil-function convention (lambda_{\mathrm{div}(f),v}=-\log|f|_v), the fifth-versus-pair local correction is
 
-[
+$$
 -\log|T(P)|_v+O_v(1).
-]
+$$
 
 This is a height bridge, not automatically an independent (p)-adic equation. The next proof obligation is to construct the actual height/Kummer state and prove that the new condition is independent of existing ones, rather than a reformulation.
 
@@ -163,18 +163,18 @@ Scope matters. This does **not** show that independently twisted equations have 
 
 A checked identity is
 
-[
+$$
 W_1=(e+a)(g+e)(d+a)(g+d),
-]
-[
+$$
+$$
 2W_1=(de+ag)(a+d+e+g)^2.
-]
+$$
 
 In the quarter case (de+ag=2k_1m^2), hence
 
-[
+$$
 W_1=k_1m^2(a+d+e+g)^2.
-]
+$$
 
 Therefore this squareclass consequence follows from elementary identities already in the setup; it is not an independent obstruction. Gaussian factorization remains a useful encoding, but the norm calculation recovers existing relations. The conjugated/unconjugated Gaussian-product comparison remains unresolved. Do not discard the whole Gaussian route; only the checked norm/squareclass consequence has been shown redundant.
 
@@ -208,10 +208,10 @@ The previously inspected version explicitly uses (E_B) for rank-zero exclusions 
 
 Eight rank-one height/Kummer fibers displayed in the paper:
 
-[
+$$
 (38,29),(41,18),(64,49),(64,55),
 (73,64),(74,3),(92,13),(100,59).
-]
+$$
 
 The displayed rank-one table does not state the (E_B) rank on these eight. Inspect the paper's companion scripts and determine exactly what “full-five 2-descent” includes before counting any fifth-quotient Kummer information as new. Do not double-count.
 
