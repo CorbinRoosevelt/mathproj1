@@ -348,7 +348,7 @@ Sources:
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
 
 
-### ### Withdrawn: the earlier no-\(T_2\)-lift calculation
+### Withdrawn: the earlier no-\(T_2\)-lift calculation
 
 The earlier statement that \(F(P+T_2)/F(P)=F(P)^{-3}\), and hence that translation by \(T_2\) does not lift, is **wrong and withdrawn**. The correct identity for \(2T=T_2\) is
 \[
