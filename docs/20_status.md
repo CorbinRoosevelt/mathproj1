@@ -170,7 +170,8 @@ The detailed calculations are in \`docs/26_finite_length_routes.md\`; this secti
   \]
   The remaining elliptic surface \(E_A/\mathbb Q(r)\) has eight \(I_4\)-fibers and two \(I_8\)-fibers. Its Euler number is 48, \(h^{1,1}=40\), and its reducible-fiber root rank is 38; Shioda–Tate forces its geometric Mordell–Weil rank to be zero. Consequently
   \[
-  \boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))=0.}
+  \boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))
+=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0.}
   \]
   The full geometric rank over \(\overline{\mathbb Q}(r)\) is nevertheless eight, because the four variable elliptic factors each have geometric rank two and nontrivial Galois characters. This is an arithmetic generic-rank-zero result, not geometric rank zero for the whole Jacobian.
 - **Boundary:** none of these function-field ranks bounds the ranks of every rational fiber \(J(C_{T,r_0})(\mathbb Q)\). Specialization can add sections. Thus the genus-five Chabauty inequality holds generically over \(\mathbb Q(r)\), but a uniform rational-specialization/Selmer theorem is still missing. The result does not yet exclude any cuboid.
