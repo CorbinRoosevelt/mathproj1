@@ -144,3 +144,34 @@ A concrete Stoll Case-2 cover \(T=[D_{01}-D_{02}]\) has étale algebra \(K=\math
 
 
 **Stoll Case 1 has a positive generic rank result for the \(P_0\)-normalized twist.** For \(T=[D_{01}-D_{23}]\), the degree-four étale algebra is \(\mathbb Q(i)(r)\times\mathbb Q(i)(r)\). Each component elliptic curve has exact function-field rank \(1\), so the full Weil-restriction rank is \(2<4\). The proof decomposes the Legendre curve with \(\lambda=\mu^2\) across the quadratic tower \(\mathbb Q(i)(\mu)\subset\mathbb Q(i)(r)\); its quadratic twist \(2(\mu^2+1)\) has geometric rank \(2\), but only a one-dimensional Galois-invariant subspace over \(\mathbb Q(i)\). Other Selmer cosets give further twists not yet ranked. See docs/26 §2.31 and the reproducible reduction checks in scripts/case1_twist_rank_checks.py. This is a generic function-field result only: it does not bound the rank of every rational specialization \(r=r_0\).
+
+
+## Auxiliary genus-five route: current status (Dec 8, 2026)
+
+The detailed calculations are in \`docs/26_finite_length_routes.md\`; this section supersedes the older chronological notes that previously followed the verdict.
+
+- The correct rational order-four point satisfies \(2T=T_2\). The reciprocal lift
+  \[
+  \upsilon(P,z)=(P+T_2,1/z)
+  \]
+  is valid because \(F(P+T_2)=F(P)^{-1}\). Together with the inversion lift, it yields the \(D_8\times C_2\) symmetry and the explicit five-elliptic decomposition
+  \[
+  J(C_T)\sim_{\mathbb Q}
+  E_A\times E_1\times E_1^{(-1)}\times E_2\times E_2^{(-1)}.
+  \]
+  The earlier no-\(T_2\)-lift calculation is withdrawn.
+- The rational diagonal model, the \(A_{\rm diag}\cong(C_2)^4\) quotient, all ten rational conics, the full kernel \((C_2)^5\), and all 31 normalized nonzero kernel covers are explicit in docs/26 §§2.18–2.29.
+- The representative Stoll Case-2 cover has generic Weil-restriction rank at least four and fails the strict rank-\(<4\) condition. The \(P_0\)-normalized Case-1 cover has generic rank two and meets the condition, but the other Selmer cosets remain unranked. Stoll's covering and local-Selmer method is established prior art; the unresolved issue is uniform control of specializations and surviving covering classes.
+- **New generic-rank calculation (docs/26 §§2.35–2.36):** the biquadratic cover \(\mathbb Q(r)/\mathbb Q(\kappa)\) and its four twist eigenspaces prove
+  \[
+  \operatorname{rk}E_j(\mathbb Q(r))
+  =\operatorname{rk}E_j^{(-1)}(\mathbb Q(r))=0
+  \quad(j=1,2).
+  \]
+  The remaining elliptic surface \(E_A/\mathbb Q(r)\) has eight \(I_4\)-fibers and two \(I_8\)-fibers. Its Euler number is 48, \(h^{1,1}=40\), and its reducible-fiber root rank is 38; Shioda–Tate forces its geometric Mordell–Weil rank to be zero. Consequently
+  \[
+  \boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))=0.}
+  \]
+  The full geometric rank over \(\overline{\mathbb Q}(r)\) is nevertheless eight, because the four variable elliptic factors each have geometric rank two and nontrivial Galois characters. This is an arithmetic generic-rank-zero result, not geometric rank zero for the whole Jacobian.
+- **Boundary:** none of these function-field ranks bounds the ranks of every rational fiber \(J(C_{T,r_0})(\mathbb Q)\). Specialization can add sections. Thus the genus-five Chabauty inequality holds generically over \(\mathbb Q(r)\), but a uniform rational-specialization/Selmer theorem is still missing. The result does not yet exclude any cuboid.
+
