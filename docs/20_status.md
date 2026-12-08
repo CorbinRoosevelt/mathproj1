@@ -135,3 +135,6 @@ The exceptional 31st cover is now normalized as well. With \(\rho_+^2=1+\kappa\)
 \gamma_\Theta=\bigl(2^{20}\kappa^{13}\rho_+^{13}(\kappa-1)^3\bigr)^{-1}
 \]
 makes the normalized exceptional cover split above \(P_0\). Thus all 31 nonzero elements of the rational 2-isogeny kernel have explicit normalized étale double-cover models with rational lifts of the known orbit. The remaining Stoll work is the arithmetic of the quartic-field genus-one curves.
+
+
+A further arithmetic simplification: all quartic étale algebras arising from the 90 Stoll representations are contained in the single field \(L=\mathbb Q(i,\sqrt\kappa)\). This follows because every conic coefficient has squareclass in \(\langle-1,\kappa\rangle\), using that \(1\pm\kappa\) are rational squares. Thus the genus-one curves are all defined over subfields of one biquadratic extension per parameter; only the rank/Selmer analysis remains. See docs/26 §2.29.
