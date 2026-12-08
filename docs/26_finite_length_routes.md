@@ -384,3 +384,19 @@ Sources:
 - https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
 
 **Decision:** retain this as a finite-length architecture only if someone proves the full uniform 2-descent and resolves O0. Do not treat the claimed rank-zero family theorem as established. The current version is not a proof and its computational evidence does not close either gap.
+
+
+There is also a clean separation from the third face diagonal. If (p\mid h_1), then (p\mid W_1,V_2), while (p\nmid U_1,V_1,U_2) by the primitive-triple gcds. Hence
+\[
+p\mid Z:=U_1V_2/g,\qquad p\nmid Y:=V_1U_2/g,
+\]
+and
+\[
+M=(V_1U_2)^2+(U_1V_2)^2\equiv(V_1U_2)^2\not\equiv0\pmod p.
+\]
+The (h_2) case is symmetric, with (Y,Z) interchanged. Therefore, conditionally on (f_1=S^2),
+\[
+\boxed{h_1\mid\gcd(S,Z),\quad h_2\mid\gcd(S,Y),\quad
+\gcd(h_1h_2,\sqrt M/g)=1.}
+\]
+This says the cross-gcd part of the space diagonal is supported on the two even edges, but is disjoint from the remaining face diagonal. It is a conditional gcd profile, not an upper bound.
