@@ -510,3 +510,7 @@ When a finite automorphism group emerges, identify its abstract group (including
 
 When a curve has a finite abelian group action, test whether a rational elementary-abelian subgroup has quotient \(\mathbb P^1\). For a \((\mathbb Z/2)^4\)-cover branched at five rational points, the canonical curve is a diagonal genus-five curve; this can unlock a specialized covering-collection/elliptic-Chabauty method even when ordinary Chabauty fails. Do not stop at a five-elliptic isogeny: identify the sign subgroup, its inertia groups, and the rationality of the branch points.
 
+
+
+When computing inertia in a Galois cover obtained by lifting a base group action through a double cover, **do not identify inertia solely from the base stabilizer**. Evaluate the lift on the fiber above a fixed base point: the deck involution may have to be multiplied in (or removed) for the lift to fix a point. Record the fixed-point equation and the fiber multiplier. In this genus-five cover, the base reflection \(B\) has \(F=-1\) at its fixed points, so the actual inertia is \(\delta B\); over another branch value the actual inertia is \(\upsilon B\), not \(\delta\upsilon B\). This corrected the inertia vectors and therefore the character labels, while leaving the branch-value set unchanged.
+
