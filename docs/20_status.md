@@ -124,10 +124,10 @@ The four twists are now explicitly identified: the five character elliptics are 
 The canonical rational point and all ten conic points are now explicit: \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\), with \(\rho_+^2=1+\kappa\); each \(Q_{ij}\) receives its projected rational point. This supplies the rational tangent points needed to write the étale double-cover equations in Stoll's construction. See docs/26 §2.25.
 
 
-The ten tangent lines at the rational conic points are explicit, and 30 pair-difference cover models \(\gamma_{ef}w^2=\ell_e\ell_f\) have rational normalizing constants from the eight-point orbit. The formal divisor-label quotient has 30 pair classes plus one exceptional class \(\Theta_{\rm formal}\); actual independence in \(J[2]\) remains to be checked. Details in docs/26 §2.26.
+The ten tangent lines at the rational conic points are explicit. The conic classes generate the full rational kernel \((\mathbb Z/2)^5\), and all 31 nonzero kernel classes have normalized étale double-cover models (docs/26 §§2.27–2.28).
 
 
-The rational conic classes are now proved to generate the full isogeny kernel: a branch-divisor parity argument gives three independent classes from the six conics \(Q_{ij}\) with \(i,j<4\), and the four conics \(Q_{i4}\) contribute the independent subgroup \(\pi^*E_A[2]\) of dimension two. Hence \(\ker\varphi=\langle T_{ij}\rangle\cong(\mathbb Z/2)^5\) is rational. The 30 pair-difference covers in docs/26 §2.26 are therefore distinct kernel classes; only the normalization of the exceptional 31st cover remains.
+The rational conic classes are proved to generate the full isogeny kernel \(\ker\varphi=\langle T_{ij}\rangle\cong(\mathbb Z/2)^5\), by a branch-divisor parity argument. All 31 nonzero kernel classes have normalized étale-cover models (docs/26 §§2.27–2.28).
 
 
 The exceptional 31st cover is now normalized as well. With \(\rho_+^2=1+\kappa\),
