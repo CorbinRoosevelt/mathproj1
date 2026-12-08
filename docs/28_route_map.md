@@ -49,7 +49,7 @@ These are not disproved. The failure is that the available theorem or computatio
 | Congruent-number curves and their 2-descent | A useful encoding of cuboid data and local information | The tested valuation patterns match 2-torsion patterns and do not bound the global twist support. |
 | Generic function-field Mordell–Weil rank calculations | Exact ranks over (\mathbb Q(r)) or (\mathbb Q(i)(r)), including rank zero for the current genus-five Jacobian family | No automatic upper bound on ranks at rational specializations (r=r_0); specialization may jump. |
 
-Primary details: `docs/18`, `docs/20), `docs/26` §§2.11–2.37, and `scripts/legendre_v4_twist_checks.py`, `scripts/case1_twist_rank_checks.py`.
+Primary details: `docs/18`, `docs/20`, `docs/26` §§2.11–2.37, and `scripts/legendre_v4_twist_checks.py`, `scripts/case1_twist_rank_checks.py`.
 
 ## C. Bounded frontiers: do not confuse a large finite range with a global result
 
