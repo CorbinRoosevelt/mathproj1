@@ -223,3 +223,7 @@
 
 | 34 | Dec 8 | Determine the four diagonal twist classes | use the rational branch point to normalize the character quotient functions | local parameters \(s=-x/y\) at \(O\), \(u=1/z\) at \(P_0\) give \(t-t_*=-2y(T)u^2+O(u^4)\); rationality of \(dt/Y_i\) forces \(d_i\equiv-8y(T)/F_i'(t_*)\), hence \((d_0,d_1,d_2,d_3,d_4)=(-\kappa,-1,-1,-\kappa,1)\) in squareclasses | P / explicit local expansion and all five twists; canonical model fully explicit | now verify the canonical model independently from the group action and use its conics to build Stoll's étale double covers | very high |
 
+
+
+| 35 | Dec 8 | Identify the five character elliptics and justify isogeny with repeated j | avoid relying on pairwise geometric non-isogeny, which fails for the two quadratic-twist pairs | local twist calculation plus explicit Möbius changes identifies \(E_2,E_1,E_2^{(-1)},E_1^{(-1)},E_A\); distinct \(A_{\rm diag}\)-characters force off-diagonal quotient correspondences to vanish; the product map has degree \(2^5\) | P / explicit equations and character-orthogonality argument | verify the nine conic divisor classes span the full 5-dimensional kernel | very high |
+
