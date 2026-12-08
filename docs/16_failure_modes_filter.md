@@ -1,4 +1,4 @@
-# 16. Why ideas die fast: six failure modes and a pre-flight filter
+# 16. Failure modes as a falsifiable navigation aid (not a blacklist)
 
 Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 - LS1–LS12 (docs/08);
@@ -6,15 +6,12 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 - B1–B8 (docs/14);
 - this session's step-5 attempts.
 
-**Process error.** Each barrier was recorded after the idea died, but never turned into a test applied
-*before* generating or computing. Almost every death below could have been predicted in a minute.
+**Process lesson, with an important limit.** These tests can expose repeated logical failures, but they are not a catalogue of dead mathematical subjects. A filter entry applies only when the proposed argument uses the exact mechanism described. A new combination, invariant, hypothesis, or cross-link can reopen a route at any time. Do not reject an idea merely because it uses a familiar tool or resembles a listed failure.
 
-## The six failure modes (with the ideas each one killed)
+## The tested failure mechanisms (with the arguments they currently constrain)
 **F1. Necessary-condition / Galois-invariant properties (within the tested comparison-field setup).**
-- What it is: anything derived from the cuboid equations by algebra, Galois theory or local analysis
-  over a general field.
-- Why it fails: cuboids exist over fields of every degree ≥ 2 (Euler bricks, Colman, Bremner's cubic
-  fields), so every such property also holds for those cuboids and cannot distinguish Q.
+- What it is: a proposed necessary condition whose decisive derivation is field-uniform and transfers unchanged to the comparison fields tested.
+- Why that version fails: cuboid analogues exist over fields of several degrees (Euler bricks, Colman, Bremner's cubic fields), so a condition satisfied there cannot by itself distinguish the rational-field case. This does not exclude a Galois/local argument with a genuinely Q-specific ingredient, nor an interaction between local data at different places.
 - Killed: LS1–LS3, LS5, the 2-adic depth tower (docs/15), odd-ℓ congruences, odd degree (OD),
   Kummer injectivity over general fields.
 - **Kill test:** run the argument over Colman's Q(√−209), a brick field Q(√2929), and a cubic Bremner
@@ -23,26 +20,22 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 **F2. Near-miss (obstruction-class) data.**
 - What it is: statistics of the class d of the one irrational length in near-cuboids: residues, prime
   counts, class numbers of Q(√d) or Q(i, √d).
-- Why it fails: a Q-cuboid has d = 1, and d = 1 satisfies every multiplicative, residue or
-  class-group pattern trivially. Patterns on d are either forced by the near-cuboid's own structure
-  (genus theory, sum of two squares) or are size statements ("d is never small"), which are
-  abc-type and unprovable.
+- Why the tested versions stall: at a perfect cuboid the near-miss parameter specializes to d = 1. Any statistic that becomes tautological at d = 1 supplies no obstruction. Other statistics must be evaluated at that specialization individually; they are not ruled out by this observation.
 - Killed: LS6, LS10, GC_h, sqf-prime residues, 4 | h of edge-type fields.
 - **Kill test:** does the pattern exclude d = 1 for a reason other than size? If not, it is dead.
 
 **F3. Per-instance finiteness.**
 - What it is: finiteness for fixed data, such as a twist class c, a set of primes S, a group Γ, a
   fiber, or a single curve.
-- Why it fails: the cuboid generates its own data, which is unbounded.
+- Why it is insufficient alone: the cuboid generates its own data, which is unbounded. Per-instance finiteness can still be useful when combined with a uniform theorem, a descent between instances, or a restriction on the data.
 - Killed: B1, Chabauty per twist, Brauer–Manin per twist (LS7), the Subspace theorem (LS12),
   rank-uniform unit equations (B7).
-- **Kill test:** is the bound uniform over all data a solution can generate itself? If it is only
-  uniform per instance, it is dead.
+- **Scope test:** is the bound uniform over all data a solution can generate itself? If not, record the missing uniformity input. Do not call the per-instance theorem useless or the whole method dead.
 
 **F4. Re-encoding.**
 - What it is: passing to Galois representations, Kani gluing or genus-2 Jacobians, Bianchi forms,
   Siegel threefold points, Res_{K/Q}, direction cosines, or Stoll–Testa's Z.
-- Why it fails: the new object's moduli space is B or a twist of it.
+- Why re-encoding alone has not reduced the problem: in the tested cases the new object's moduli space is B or a twist of it. A different arithmetic theorem on that object, a useful integral model, or an exploitable map may still make the re-encoding productive.
 - Killed: LS11, the GSp₄ image classification (docs/14 addendum 6), the Y and Z reformulations.
 - **Kill test:** write down the moduli space of the new object. If it is birational to (a twist of)
   B, it is only a reformulation. Such moves are useful only if they import a theorem *about that
@@ -50,10 +43,9 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 
 **F5. Structure X does not have.**
 - What it is: tools that need 1-forms, an Albanese, étale covers, dominant self-maps, or a group law.
-- Why it fails: X has q = 0 and π₁ = 1, and it is of general type, so Kobayashi–Ochiai leaves it only
-  a finite group of birational self-maps.
+- Why the listed direct-on-B arguments lack their required input: X has q = 0 and π₁ = 1, and is of general type, so the particular methods requiring those structures cannot be applied directly. This says nothing against auxiliary varieties or a different construction.
 - Killed on B itself: LS4 (descent), LS8, B8 (Mazur, direct Chabauty/formal immersion), the derived-brick symmetry.
-- **Kill test:** does the tool need a map out of X, a cover of X, or a self-map of X? If so, dead.
+- **Scope test:** does the tool require a map out of X, a cover of X, or a self-map of X? If so, verify that this exact structure exists on the object to which the theorem is applied; if not, try auxiliary varieties rather than discarding the subject.
 
 **F6. Special locus only.**
 - What it is: a method that excludes a closed subset (isogenous locus, étale correspondences,
@@ -64,7 +56,7 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 
 ## Scope and limitations of this filter
 
-This filter summarizes failure modes encountered in the approaches studied so far; it is not a classification theorem for all possible methods. Its broad statements should be applied to the exact mechanism of a proposed argument, not to superficial similarities in vocabulary. For example, a method involving Galois data is not automatically F1: ask whether the decisive implication truly holds over the comparison fields. A method involving a curve, cover, or group action is not automatically F5: identify the specific structure required and prove that the projective surface lacks it in the relevant setting. New mathematics can invalidate, refine, or bypass a filter. Record such counterexamples and revise the filter rather than protecting it.
+This filter summarizes failure modes encountered in the approaches studied so far; it is not a classification theorem for all possible methods. Its entries are provisional, mechanism-specific, and explicitly open to revision. Its broad statements should be applied to the exact mechanism of a proposed argument, not to superficial similarities in vocabulary. For example, a method involving Galois data is not automatically F1: ask whether the decisive implication truly holds over the comparison fields. A method involving a curve, cover, or group action is not automatically F5: identify the specific structure required and prove that the projective surface lacks it in the relevant setting. New mathematics can invalidate, refine, or bypass a filter. Record such counterexamples and revise the filter rather than protecting it.
 
 **Important boundary of F5:** it concerns a method that needs the missing structure on the parameter surface \(B\) itself. It does not rule out constructing an auxiliary curve or cover over a single fiber/parameter and applying Chabauty there. Such a route is instead exposed to F3: the rank or point bound must be uniform over all admissible parameters. The Peschmann genus-five cover in docs/26 §§2.11–2.14 is an example of this distinction; its five-elliptic decomposition is real structural progress, but its rank sum is not yet uniformly bounded.
 
@@ -89,7 +81,7 @@ This filter summarizes failure modes encountered in the approaches studied so fa
 5. F5: check that the idea needs no map out of X, cover of X or self-map of X.
 6. F6: check that it reaches the generic point.
 
-An idea that cannot pass 1, 3 and 5 is usually not worth an expensive computation. But first identify the exact mechanism and the precise failed step. A cheap exploratory calculation may still be useful for discovering a counterexample, locating the boundary of a filter, or exposing a missing hypothesis. The filter is a navigation aid, not a substitute for mathematical analysis.
+An idea that appears not to pass 1, 3 or 5 should trigger a scope check and, where useful, a cheap exploratory test—not automatic rejection. First identify the exact mechanism and precise failed step. A cheap calculation may expose a counterexample, a missing hypothesis, a hidden interaction, or a way around the filter. The filter is a navigation aid, not a substitute for mathematical analysis.
 
 ## Navigation: what passes the filter, and the cheapest calibrating probe
 Step 1 asks which property of Q, as against every other field, is used. The candidates:
@@ -103,9 +95,7 @@ Step 1 asks which property of Q, as against every other field, is used. The cand
 
 So the cheapest navigation probe is: **does X have non-degenerate points over Q(i)**, or over another
 Heegner field? A cuboid with all seven lengths in Q(i), say.
-- If one is found, every argument based on {discrete ring of integers, unique factorisation, no units}
-  is dead in one stroke. Only "the unique place at infinity is real" would remain as Q's distinguishing
-  feature, which tells a proof what it must use.
+- If one is found, any argument relying solely on those shared features would be invalidated. Other combinations of those features with genuinely Q-specific input would remain open.
 - If none is found, the probe is inconclusive, but cheap.
 - Result: see the addendum below.
 
@@ -133,10 +123,8 @@ Uniform unconditional upper bounds N(X, H) ≪ H^{θ+ε}, with θ > 0 (determina
 zero. Sparseness heuristics have the same flaw. **Kill test:** does the method's bound tend to a
 constant as H → ∞? If not, it cannot prove non-existence.
 
-## Unification (docs/18)
-F3 and B1 are the core: every unconditional finiteness method works once the twist class's support
-is bounded (SC), and none can prove SC. **New ideas must target SC directly, or show why the support
-is bounded.**
+## Current common bottleneck in the methods surveyed (docs/18)
+In the standard unconditional finiteness methods surveyed in docs/18, bounded twist support (SC) is a recurring sufficient input, and none of those surveyed methods proves SC. This is a map of the methods examined, not an impossibility theorem and not proof that every future route must establish SC. A new method may bypass twist support entirely.
 
 ## F8 (added Dec 7, 2026, from ledger row 11). Size-blind conditions
 - The cuboid condition and SC are Galois conditions: the Kummer classes c_j are *rational*, with
