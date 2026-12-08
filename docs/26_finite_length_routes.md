@@ -402,45 +402,17 @@ The (h_2) case is symmetric, with (Y,Z) interchanged. Therefore, conditionally o
 This says the cross-gcd part of the space diagonal is supported on the two even edges, but is disjoint from the remaining face diagonal. It is a conditional gcd profile, not an upper bound.
 
 
-### 2.11 Symmetry preflight and correction: the proposed V4 action does not exist
+### 2.11 Withdrawn calculation: the reciprocal \(T_2\)-lift was missed
 
-The previous draft of this note claimed that the genus-five Kummer cover
+An earlier draft incorrectly concluded that translation by \(T_2\) does not lift to \(C_T:z^2=F(P)\). The error was in computing \(F(P+T_2)\): it is \(F(P)^{-1}\), not \(F(P)^{-2}\). Therefore the map
 \[
-C_T:z^2=F(P),\qquad F(P)=\frac{f(P+T)}{f(P)}
+(P,z)\longmapsto(P+T_2,1/z)
 \]
-has a fixed-point-free (V_4)-action lifting translations by (T_1,T_2\in E_A[2]). This claim is **withdrawn**. The second proposed lift was based on an incorrect translation calculation.
+is a valid lift. The earlier claim \(F(P+T_2)/F(P)=F(P)^{-3}\), the no-lift verdict, and the assertion that no free \(V_4\)-action exists are withdrawn.
 
-Peschmann's Theorem 5.4 gives
-\[
-\frac{f(P+T_1)}{f(P)}=-1,\qquad
-\frac{f(P+T_2)}{f(P)}=-\frac1{f(P)^2}.
-\]
-Writing (q(P)=f(P+T)/f(P)=F(P)), we obtain
-\[
-F(P+T_1)=F(P),
-\]
-so translation by (T_1) does lift: ((P,z)\mapsto(P+T_1,z)).
+The old proposed five-elliptic decomposition was also unsupported: it relied on the incorrect square-multiplier test. The corrected reciprocal lift, its \(D_8\times C_2\) symmetry, and the independently derived five-elliptic decomposition are given in §§2.12–2.14. Those later calculations use the actual rational 4-torsion point \(2T=T_2\) and explicit quotient maps; they are not a repair of the old invalid lift formula.
 
-But for (T_2),
-\[
-F(P+T_2)
-=\frac{f(P+T+T_2)}{f(P+T_2)}
-=\frac{f(P)^2}{f(P+T)^2}
-=F(P)^{-2}.
-\]
-Consequently
-\[
-\frac{F(P+T_2)}{F(P)}=F(P)^{-3},
-\]
-not a square in (mathbb Q(E_A)^*) in general. In fact, Peschmann's divisor computation for (f(P+T)/f(P)) has eight odd coefficients, so (F) is not a square in the function field; hence (F^{-3}) is not a square either. There is no lift of the base translation (T_2) to (C_T) over (mathbb Q(E_A)). Thus the previously proposed map ((P,z)\mapsto(P+T_2,g(P)z)), the (V_4)-action, the genus-two quotient, and the five-elliptic Jacobian decomposition were all invalid.
-
-The valid (T_1)-lift is a free involution (it projects to a nonzero translation on (E_A)). Its quotient has genus three by Riemann--Hurwitz. This yields only the familiar type of genus-three quotient / dimension-two Prym decomposition, not a reduction of the Prym rank problem.
-
-**Symmetry-preflight verdict:** the proposed transformation preserved the genus-five Jacobian rank (up to isogeny) but was supposed to distribute it among five elliptic factors. The exact lift test fails before any quotient or Prym calculation. Even if a valid isogeny decomposition were found, it would not simplify the Chabauty obstacle unless it supplied a uniform rank bound or a finite uniform treatment of the rational points. This is now an explicit rejection criterion for future routes: check the cocycle condition for every proposed lift, then check whether the hard invariant is reduced, before computing quotient models.
-
-Prior art: Peschmann, arXiv:2604.09328v1, Theorem 5.4 and §8:
-https://arxiv.org/html/2604.09328v1
-
+**Process correction:** for a double cover \(z^2=F(P)\), test reciprocal lifts \(z\mapsto1/z\) whenever a base map sends \(F\) to \(F^{-1}\). Do not infer nonexistence of a lift merely because no square-multiplier lift exists.
 
 ### 2.12 Correct translation lifts and the Klein-four symmetries
 
