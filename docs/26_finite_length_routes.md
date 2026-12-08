@@ -1005,19 +1005,15 @@ The five inertia subgroups are
 \]
 over the respective branch values \(\infty,-A,2,-2,2+4\kappa\) computed in §2.19. They are rational, distinct, generate \(A_{\rm diag}\), and their product is the identity. **The lift by the deck involution matters:** the base reflection \(P\mapsto-P-T\) is \(B\), but at its fixed points \(F(P)=-1\), so \(B\) does not fix the points above them; \(\delta B\) does. Likewise the inertia above \(2\) is \(\upsilon B\), not \(\delta\upsilon B\). The earlier list \(\langle\delta\rangle,\langle B\rangle,\langle\delta\upsilon B\rangle,\langle C\rangle,\langle\upsilon C\rangle\) is withdrawn.
 
-The character group of \(A_{\rm diag}\) is split over \(\mathbb Q\). Exactly five nontrivial characters are nontrivial on four of the five inertia groups; their quotient curves are genus one. These give five distinct one-dimensional eigenspaces in \(H^0(C_T,K)\). Since the five canonical characters are distinct and their pairwise products are all distinct and nontrivial, the off-diagonal monomials in \(\operatorname{Sym}^2 H^0(C_T,K)\) lie in distinct nontrivial character spaces. No such monomial can occur in the canonical ideal of a smooth irreducible curve; hence the three-dimensional canonical ideal is diagonal. Thus the canonical model is an intersection of three diagonal quadrics in \(\mathbb P^4\) over \(\mathbb Q$.
+The character group of \(A_{\rm diag}\) is split over \(\mathbb Q\). Exactly five nontrivial characters are nontrivial on four of the five inertia groups; their quotient curves are genus one. These give five distinct one-dimensional eigenspaces in \(H^0(C_T,K)\). Since the five canonical characters are distinct and their pairwise products are all distinct and nontrivial, the off-diagonal monomials in \(\operatorname{Sym}^2 H^0(C_T,K)\) lie in distinct nontrivial character spaces. No such monomial can occur in the canonical ideal of a smooth irreducible curve; hence the three-dimensional canonical ideal is diagonal. Thus the canonical model is an intersection of three diagonal quadrics in \(\mathbb P^4\) over \(\mathbb Q\).
 
-**This is the important strategic consequence:** the Stoll 2018 method for diagonal genus-five curves is structurally applicable. In particular, for the canonical five elliptic quotient curves \(F_j\) with Jacobians \(E_j\), the isogeny
-\[
-\varphi:J(C_T)\longrightarrow\prod_{j=0}^4 E_j
-\]
-has a rational kernel \(G\subset J(C_T)[2]\) of dimension five, and the dual isogeny can be normalized so that both compositions are multiplication by two. Stoll's covering-collection/elliptic-Chabauty method can therefore be tested without first proving \(\operatorname{rk}J(C_T)<5\).
+**Strategic consequence.** This establishes that the Stoll 2018 method for diagonal genus-five curves is a genuine candidate, not merely an analogy. The precise status is:
+1. The rational \((\mathbb Z/2)^4\)-cover, its five rational branch values, and the correct inertia generators are explicit in §§2.18–2.19.
+2. The canonical diagonal equations and all ten conics \(Q_{ij}\) are explicit up to four rational squareclasses \(d_0,\ldots,d_3\).
+3. The rational point above \(O\in E_A(\mathbb Q)\) gives rational points on all ten conics. The associated nine divisor-difference classes lie in \(J(C_T)[2](\mathbb Q)\), with four standard relations; exact dimension five and equality with the isogeny kernel remain to be checked.
+4. Stoll's method then requires the relevant étale double covers, 2-Selmer/local-image calculations, and elliptic Chabauty over quartic fields with rank strictly less than four.
 
-This does **not** yet prove the cuboid problem. The remaining concrete work is:
-1. Compute the five rational branch points of \(C_T/A_{\rm diag}\) in a coordinate on \(\mathbb P^1\), hence an explicit diagonal coefficient matrix.
-2. Identify the five quotient elliptic curves \(E_j\) and match them to the explicit factors \(E_A,E_1,E_1^{(-1)},E_2,E_2^{(-1)}\) from §2.14.
-3. Construct the ten conics \(Q_{ij}\), the nine standard generators of the rational kernel \(G\), and the corresponding étale double covers.
-4. Test whether the local Selmer-image computations and elliptic Chabauty can be made uniform in the cuboid parameter. Per-fiber success alone is not a global proof.
+This does **not** yet prove the cuboid problem. The main unresolved issue is uniformity in the Pythagorean parameter: a successful calculation for one fixed \(\kappa\) does not control all rational specializations.
 
 The exact canonical-model match to Swinarski's \((32,27)\) family remains a useful shortcut, but it is no longer needed to establish diagonal genus-five structure.
 
