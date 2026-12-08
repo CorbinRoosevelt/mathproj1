@@ -1,9 +1,10 @@
 # Perfect cuboid project: standing instructions
 
 Goal: decide whether a perfect cuboid exists. Only work that could settle **all cases at once** is worth doing.
-Current state: `docs/20_status.md` (read it first).
+Current state: `docs/20_status.md` (read it first). Research method: `docs/27_research_operating_system.md` (read it before choosing work).
 
 ## Before working on an idea (keep each answer to a line or two)
+0. **Choose well.** Apply `docs/27`: identify the bottleneck, generate distinct mechanisms, and state what decision the task will change. Prefer the cheapest high-information test. Do not start substantial work without a stop condition.
 1. **Known?** Check `docs/02_literature.md`, `docs/17_idea_ledger.md` and the literature. Record new checks,
    with the date in Idaho time, in docs/02.
 2. **Uniform?** State the uniform statement aimed at. Case-by-case work (twist classes, fibers, orbits, search
@@ -20,6 +21,10 @@ Current state: `docs/20_status.md` (read it first).
   failure mode, a rule change).
 
 ## Principles (judgment, never metrics)
+- **Optimize decisions, not activity.** A task should produce mathematical progress or materially improve the next research decision.
+- **Cluster mechanisms.** Different parametrizations that preserve the same obstruction are one direction, not independent leads.
+- **Pre-mortem and post-mortem.** Identify cheap falsifiers before work; record the reason for failure and reusable output afterward.
+- **Search at theorem level.** Search the target, exact objects, needed theorem, equivalent formulations, and cited primary sources.
 - **Reformulation vs reduction.** Ask whether the problem also implies A. If it does, A is only a
   reformulation, so say so.
 - **Controls before claims.** Every structural claim needs an independent check.
