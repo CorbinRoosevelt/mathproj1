@@ -10,7 +10,7 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 *before* generating or computing. Almost every death below could have been predicted in a minute.
 
 ## The six failure modes (with the ideas each one killed)
-**F1. Necessary-condition / Galois-invariant properties.**
+**F1. Necessary-condition / Galois-invariant properties (within the tested comparison-field setup).**
 - What it is: anything derived from the cuboid equations by algebra, Galois theory or local analysis
   over a general field.
 - Why it fails: cuboids exist over fields of every degree ≥ 2 (Euler bricks, Colman, Bremner's cubic
@@ -18,7 +18,7 @@ Dec 6, 2026, ~4:30 PM MST. Written after ~25 killed ideas:
 - Killed: LS1–LS3, LS5, the 2-adic depth tower (docs/15), odd-ℓ congruences, odd degree (OD),
   Kummer injectivity over general fields.
 - **Kill test:** run the argument over Colman's Q(√−209), a brick field Q(√2929), and a cubic Bremner
-  field. Name the step that breaks. If none breaks, the idea is dead.
+  field. Name the step that breaks. If none breaks, the proposed field-uniform mechanism does not distinguish Q. This does not rule out a modified argument that uses a genuinely Q-specific arithmetic input.
 
 **F2. Near-miss (obstruction-class) data.**
 - What it is: statistics of the class d of the one irrational length in near-cuboids: residues, prime
