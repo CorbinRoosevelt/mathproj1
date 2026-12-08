@@ -509,3 +509,100 @@ The standard 2-isogeny with kernel ((0,0)), corresponding to (T_1), gives
 \boxed{E_0:quad Y^2=X^3+4AX^2+16X.}
 \]
 This makes the base of both genus-three covers explicit. The remaining model-building task is to express the invariant functions (F) and (F/f^2) in the (E_0) coordinates; however, the symmetry preflight says not to do that merely for cosmetic explicitness. First one needs a theorem about the two resulting Prym surfaces (for example, a relation forcing their combined rank below (4-operatorname{rk}E_A), or a uniform finite Chabauty criterion). Without such a theorem, deriving large quotient equations would be another dictionary change.
+
+
+### 2.13 An inversion lift: the two Prym surfaces are quadratic twists
+
+This strengthens §2.12. It does **not** give a rank bound, but it identifies the two surface factors as the two rational eigenspaces of one restriction-of-scalars construction.
+
+Let (Tin E_A(mathbb Q)) have order four with (2T=T_2), and retain
+[
+F(P)=\frac{f(P+T)}{f(P)},\qquad C_T:z^2=F(P).
+]
+Peschmann's translation identity
+[
+\frac{f(Q+T_2)}{f(Q)}=-\frac1{f(Q)^2}
+]
+with (Q=P-T) gives
+[
+f(P+T)f(P-T)=-1.
+]
+Since (f(-P)=-f(P)), it follows that
+[
+f(-P+T)=\frac1{f(P+T)},\qquad
+F(-P)=-\frac{F(P)}{f(P+T)^2}.
+]
+Consequently the formula
+[
+\boxed{\rho(P,z)=\left(-P,\frac{iz}{f(P+T)}\right)}
+]
+defines an automorphism of the smooth projective curve (C_T) over (K=\mathbb Q(i)). The displayed equation verifies that it preserves (z^2=F(P)); as a birational self-map of a smooth projective curve it extends across the zeros and poles of the displayed rational functions.
+
+Let
+[
+\delta(P,z)=(P,-z),\qquad \sigma(P,z)=(P+T_1,z)
+]
+be the involutions from §2.12. Direct substitution gives
+[
+\rho^2=\delta,\qquad
+\rho\sigma=\delta\sigma\rho,
+\qquad
+\rho\sigma\rho^{-1}=\delta\sigma.
+]
+Thus (\langle\rho,\sigma\rangle) is a dihedral group of order eight. In particular, (C_T/\langle\rho\rangle\cong E_A/\langle[-1]\rangle\cong\mathbb P^1).
+
+Write (D_+=C_T/\langle\sigma\rangle) and (D_-=C_T/\langle\delta\sigma\rangle), and let (A_+,A_-) be the Pryms of their degree-two maps to (E_0=E_A/\langle T_1\rangle). Since (\rho) conjugates the two involutions, it induces an isomorphism
+[
+\phi:D_{+,K}\longrightarrow D_{-,K}.
+]
+But complex conjugation sends (\rho) to (\delta\rho). Hence
+[
+\overline\phi=\delta_-\circ\phi,
+]
+where (\delta_-) is the deck involution of (D_-/E_0). The deck involution acts as ([-1]) on its Prym (A_-). Restricting to Pryms therefore gives
+[
+\overline{\phi|_{A_+}}=-\phi|_{A_+}.
+]
+This is exactly the descent cocycle for the quadratic twist by (K/\mathbb Q=\mathbb Q(i)/\mathbb Q). Thus
+[
+\boxed{A_-\cong A_+^{(-1)}\quad\text{over }\mathbb Q,}
+]
+where (A_+^{(-1)}) denotes the quadratic twist by (-1).
+
+Combining with §2.12 and the standard restriction-of-scalars isogeny gives
+[
+\boxed{
+\operatorname{Prym}_4
+\sim_{\mathbb Q} A_+\times A_+^{(-1)}
+\sim_{\mathbb Q}\operatorname{Res}_{K/\mathbb Q}(A_{+,K}),
+}
+]
+and therefore
+[
+\boxed{
+J(C_T)\sim_{\mathbb Q}
+E_A\times\operatorname{Res}_{K/\mathbb Q}(A_{+,K}).
+}
+]
+In particular,
+[
+\boxed{
+\operatorname{rk}J(C_T)(\mathbb Q)
+=
+\operatorname{rk}E_A(\mathbb Q)
++
+\operatorname{rk}A_+(\mathbb Q(i)).
+}
+]
+The Chabauty condition (\operatorname{rk}J(C_T)(\mathbb Q)<5) is now a one-surface-over-(\mathbb Q(i)\) condition:
+[
+\operatorname{rk}E_A(\mathbb Q)+\operatorname{rk}A_+(\mathbb Q(i))<5.
+]
+This is an exact consolidation, **not** a rank estimate. The rank of (A_+(\mathbb Q(i))) is precisely the sum of the two former rational ranks; it is not made smaller by changing fields. No uniform bound follows.
+
+**Prior-art check.** Peschmann, arXiv:2604.09328v1, §8 explicitly leaves the four-dimensional Prym undecomposed and names an explicit Prym decomposition or uniform rank bound as missing work. Targeted searches for this inversion lift and the resulting twist relation did not locate the same construction. There is, however, close but non-identical prior art: AMRAL Radical-FDRS R4 (2026-10-03) gives a five-elliptic decomposition for a different fixed-(n) genus-five fiber built from two quartic square-lift gates. Its own overview stresses that it treats fixed slices and does not settle the global problem. We have not established an isomorphism between that fiber and (C_T); equal genus is not enough. Classification: potentially new application to Peschmann's cover, pending expert/primary-source verification; no novelty claim.
+
+Sources:
+- Peschmann, arXiv:2604.09328v1, §§5 and 8: https://arxiv.org/html/2604.09328v1
+- AMRAL Radical-FDRS R4, §§10–22: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/files/Perfect_Cuboid_Radical_FDRS_R4_Conic_Elliptic_FiveFactor_Decomposition.md
+- AMRAL Radical-FDRS overview and scope: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/
