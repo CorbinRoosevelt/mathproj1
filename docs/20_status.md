@@ -93,4 +93,7 @@ The order-32 group generated over \(\mathbb Q(i)\) is identified as SmallGroups-
 
 
 
-A stronger conclusion is now available: \(C_T\) has a rational subgroup \(A_{\rm diag}\cong(\mathbb Z/2)^4\) with quotient \(\mathbb P^1\), branched at five rational points of inertia two. Hence \(C_T\) is a diagonal genus-five curve over \(\mathbb Q\), not merely a curve with a five-elliptic Jacobian decomposition. Stoll's covering-collection/elliptic-Chabauty method is structurally applicable; the next task is to compute the five branch points, diagonal coefficient matrix, five quotient elliptics, and rational 2-torsion isogeny kernel. This offers an alternative to the ordinary Chabauty rank-<5 condition, but no uniform cuboid exclusion has yet been obtained.
+A stronger conclusion is now available: \(C_T\) has a rational subgroup \(A_{\rm diag}\cong(\mathbb Z/2)^4\) with quotient \(\mathbb P^1\), branched at the five rational values \(\infty,-A,2,-2,2+4\kappa\). The inertia generators are \(\delta B,C,\upsilon B,\upsilon C,\delta\), respectively; the deck factor in the first and third is essential. The quotient coordinate is \(t=x_E(2P+T)\). The canonical diagonal model is explicit up to four rational twist classes \(d_0,\ldots,d_3\), with \(d_4=1\); see docs/26 §2.19. Thus Stoll's covering-collection/elliptic-Chabauty method is genuinely applicable per fiber (and \(C_T(\mathbb Q)\ne\varnothing\)), but no uniform Selmer/covering argument across \(\kappa\) has been obtained.
+
+
+**Important correction:** the earlier inertia list in docs/26 §2.18 omitted the deck involution from two reflection stabilizers. The corrected list and fixed-point verification are in §§2.18–2.19. The branch values themselves are unchanged.
