@@ -545,3 +545,6 @@ When a descent method reduces a four-dimensional Prym to a Weil restriction, ass
 
 
 Also distinguish three base fields explicitly in every specialization argument: the original constant field, the intermediate function field where a family is simplest, and the larger function field obtained by adjoining the parameterization data. A rank computation over the intermediate field gives a lower bound after base change, but a geometric rank upper bound may increase under that base change. Do not silently transfer an exact rank across a nontrivial function-field extension.
+
+
+For function-field rank calculations, do not stop at a geometric Shioda–Tate bound if the Chabauty threshold is one lower. Look for a useful tower of quadratic function-field extensions. Decompose the Mordell–Weil group into invariant and anti-invariant parts under the deck involution; compute the two twist ranks separately. A geometric rank-two bound can then yield arithmetic rank one if the two geometric generators lie in distinct Galois eigenspaces and only one eigenspace descends to the required constant field. Keep the distinction between generic function-field rank and ranks of rational specializations explicit: specialization can jump, so the former is not a uniform bound on the latter.
