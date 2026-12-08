@@ -2922,11 +2922,16 @@ U^2V^2+U^2VW+UV^2W+UVW^2,\,
 (UV+UW)(UV+VW)(UW+VW)
 \right).
 \]
-Thus \(2E_B(\mathbb Q)_{\rm tors}\) contains the order-four points with \(x\)-coordinates \(U^2V^2\) and \(-U^2V^2\), as well as the relevant 2-torsion point. Its only positive finite \(x\)-coordinate is \(U^2V^2\). But
+Since \(E_B(\mathbb Q)_{\rm tors}\cong C_2\times C_8\), its doubling image is cyclic of order four. The point \(R\) has order four and is divisible by two (with half \(S\)), so
+\[
+2E_B(\mathbb Q)_{\rm tors}=\langle R\rangle
+=\{O,(0,0),R,-R\}.
+\]
+In particular, its only finite nonzero \(x\)-coordinate is \(U^2V^2\). But
 \[
 x_B=U^2V^2\frac{T^2+W^2}{T^2}>U^2V^2,
 \]
-so \(P_B\) cannot be torsion. (The positivity comparison is important; the negative order-four coordinate must not be omitted.)
+so \(P_B\) cannot be torsion. The order-four point with negative \(x\)-coordinate is not in the doubling image; it must not be included here.
 
 We have proved the conditional but uniform statement
 \[
