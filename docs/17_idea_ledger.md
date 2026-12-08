@@ -235,3 +235,7 @@
 
 | 37 | Dec 8 | Tangent-line equations and Stoll double covers | turn the diagonal model and rational conics into explicit étale covers | ten rational tangent forms computed; the eight-point rational orbit supplies a point off any chosen pair of tangent lines; 30 formal pair-difference classes have explicit normalizing constants \(\gamma_{ef}\) | P / tangent equations and cover models; distinctness in actual \(J[2]\) still awaits span check | verify the conic-class span has dimension five, then compute the exceptional class normalization and quartic-field elliptic curves | very high |
 
+
+
+| 38 | Dec 8 | Prove conic divisor classes span the full isogeny kernel | close the remaining gap in the diagonal genus-five covering collection | branch-divisor parity lemma gives a 3D independent subgroup from \(D_{ij}\) with \(i,j<4\); differences \(D_{i4}-D_{j4}=\pi^*(S_i-S_j)\) generate an independent 2D \(\pi^*E_A[2]\); total dimension five equals \(|\ker\varphi|=2^5\) | P / explicit divisor-orbit description and \(\delta\)-eigenfunction argument | fix the exceptional cover normalization, then derive the quartic-field genus-one curves and their Selmer/rank bounds | very high |
+
