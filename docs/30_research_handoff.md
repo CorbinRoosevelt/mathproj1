@@ -446,7 +446,7 @@ The later function-field calculation is stronger and more nuanced than simply sa
 - Consequently `\operatorname{rk}J(C_T)(\mathbb Q(r))=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0`.
 - The full geometric rank over `\overline{\mathbb Q}(r)` is nevertheless eight. Do not conflate arithmetic generic rank with geometric generic rank.
 
-A non-branch rational point in the stated range has non-torsion projection to (E_1), forcing at least a two-unit specialization rank jump over `\mathbb Q(i)`. This does not establish the rank-nine threshold needed for the Dem'yanenko–Manin alternative, does not bound all specialized ranks, and does not exclude a cuboid.
+A non-branch rational point with 0 < r < 1 has non-torsion projection to E1, forcing at least a two-unit specialization rank jump over Q(i). This does not establish the rank-nine threshold needed for the Dem'yanenko–Manin alternative, does not bound all specialized ranks, and does not exclude a cuboid.
 
 For the Stoll covering collection, the representative Case-2 cover fails the strict generic rank-`<4` condition; the (P_0)-normalized Case-1 cover meets it with generic rank two, but other Selmer cosets remain unranked. Even successful per-fiber Chabauty or Dem'yanenko–Manin computations are not a global argument without uniform specialization/height control. Full derivations and qualifications: `docs/26_finite_length_routes.md`, especially §§2.18–2.48.
 
@@ -577,6 +577,12 @@ The executable architecture is:
 - scripts/verify/: independent verification scripts for theorems and inputs.
 - tests/: local solver vs brute force and point/layer consistency.
 - results/: JSON and compressed shell-search records. Large result files are data artifacts; inspect their generating scripts and metadata before interpreting them.
+
+Rebuild the documented funnel only when needed (README estimates about 15 minutes at bound 60):
+```
+PYTHONPATH=. python3 scripts/run_funnel.py 60 results/funnel60.json
+```
+Run `python3 tests/test_local.py` for the local square/solvability checks. The end-to-end point/layer consistency script is `python3 tests/test_points_consistency.py [B]` (default B=30); it reads the committed `results/funnel60.json`, so it is not a self-contained test of a newly generated funnel.
 
 README lists PARI/GP + cypari2, eclib/mwrank, and SymPy, and says to run with PYTHONPATH=. There is no pinned Python requirements/lock file in the current tree. The Lean project in this repository is only a minimal Mathlib scaffold (Mathproj/Basic.lean, Mathproj.lean); the external yachi/lean-playground is a separate research lead and has not been independently built in this project. Do not conflate external Lean source review with a local Lean build or CI pass.
 
