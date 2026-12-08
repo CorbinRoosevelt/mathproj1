@@ -2249,7 +2249,7 @@ Finally, (E_2(\kappa)) is the (-1)-twist of (E_1(-\kappa)), and (\kappa(1/r)=-\k
 The finite-field point-order certificates are reproduced in
 `scripts/legendre_v4_twist_rank_checks.py`.
 
-### 2.36 A uniform geometric bound for (E_A), and the generic genus-five rank
+### 2.36 The remaining elliptic factor is extremal: the generic genus-five Jacobian has rank zero
 
 The remaining elliptic factor is also a member of the same one-parameter Legendre family. Put
 \[
@@ -2261,34 +2261,41 @@ E_A:\ y^2=(x+A)(x^2-4)
 \quad\cong\quad
 \mathcal L_{-c^2}:\ Y^2=X(X-4c^2)(X-4).
 \]
-This makes the five factors in §2.14 specializations of the single family
-\[
-\mathcal L_u:\quad y^2=x(x+4u)(x-4):
-\]
-they are (\mathcal L_{-c^2},\mathcal L_{\kappa},\mathcal L_{\kappa}^{(-1)},
-\mathcal L_{-\kappa},\mathcal L_{-\kappa}^{(-1)}), with the last two possibly interchanged according to the chosen twist convention; concretely (E_2=\mathcal L_{-\kappa}^{(-1)}) and (E_2^{(-1)}=\mathcal L_{-\kappa}).
 
-We can bound the geometric function-field rank of (E_A) directly. Its Weierstrass discriminant and (c_4) are
+We can determine the geometric Mordell–Weil rank of this elliptic surface exactly. For
 \[
-\Delta=16(A^2-4)^2=4096\kappa^4c^4,
+E_A:\quad y^2=x^3+Ax^2-4x-4A,
+\]
+the invariants are
+\[
+\Delta=256(A^2-4)^2=65536\kappa^4c^4,
 \qquad c_4=16(A^2+12).
 \]
 There are eight simple zeros of (\kappa c): four zeros of (\kappa) at (r=0,\pm1,\infty), and four distinct zeros of (c). At each, (c_4\ne0) and (v(\Delta)=4), giving an (I_4)-fiber. At (r=\pm i), both (c) and (\kappa) have poles of order two; after the minimal change (x=t^{-4}X, y=t^{-6}Y), the fiber has (v(c_4)=0, v(\Delta)=8), hence type (I_8). There are no other singular fibers. The Euler number is
 \[
 8\cdot4+2\cdot8=48,
 \]
-so (\chi(\mathcal O)=4) and (h^{1,1}=10\chi+2=42). The reducible-fiber root rank is
+so (\chi(\mathcal O)=4). For an elliptic surface over (\mathbb P^1) with section, (q=0), (p_g=\chi-1=3), and
+\[
+h^{1,1}=b_2-2p_g=(48-2)-6=40.
+\]
+The reducible-fiber root rank is
 \[
 8(4-1)+2(8-1)=38.
 \]
-Shioda–Tate and (\rho\le h^{1,1}) give
+Shioda–Tate gives
 \[
-\boxed{\operatorname{rk}E_A(\overline{\mathbb Q}(r))\le2.}
+\rho=2+38+\operatorname{rk}E_A(\overline{\mathbb Q}(r)).
+\]
+Since (\rho\le h^{1,1}=40), the geometric Mordell–Weil rank is exactly
+\[
+\boxed{\operatorname{rk}E_A(\overline{\mathbb Q}(r))=0.}
 \]
 
-Combining this with §2.35 and the five-factor isogeny of §2.14 yields the exact generic arithmetic statement
+Together with §2.35, all four variable elliptic factors (E_1,E_1^{(-1)},E_2,E_2^{(-1)}) have arithmetic rank zero over (\mathbb Q(r)), and (E_A) has geometric rank zero. The five-factor isogeny of §2.14 therefore gives the stronger generic statement
 \[
-\boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))
-=\operatorname{rk}E_A(\mathbb Q(r))\le2<5.}
+\boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))=0.}
 \]
-Thus the genus-five Chabauty rank inequality holds over the generic function field with room to spare. This is a genuine generic-family result. It is **not** a uniform bound on (\operatorname{rk}J(C_{T,r_0})(\mathbb Q)) for every rational specialization (r_0); that specialization problem remains the load-bearing gap.
+In fact the geometric rank of the full Jacobian over (\overline{\mathbb Q}(r)) is eight: each of the four variable factors has geometric rank two, while (E_A) has geometric rank zero. The arithmetic rank-zero statement over (\mathbb Q(r)) is thus a genuine Galois-invariant phenomenon, not a geometric rank-zero assertion for the whole Jacobian.
+
+**Scope warning.** This proves the generic function-field rank condition (0<5), not that every rational specialization (C_{T,r_0}/\mathbb Q) has Jacobian rank zero or even rank below five. Specialized elliptic curves can acquire additional rational points. The uniform specialization problem remains the load-bearing gap for applying Stoll's method to all cuboid parameters.
