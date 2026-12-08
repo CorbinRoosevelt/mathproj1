@@ -418,7 +418,7 @@ This supplement makes several high-value facts explicit for a fresh assistant. I
 
 The foundational arithmetic setup is not merely the Pythagorean parametrization in §1. The current project formulation is:
 
-- A perfect cuboid is equivalent to a parameter (s\in\mathbb Q(i)), away from the nine excluded mirror loci, for which the Kummer classes of (s), (s^2+1), and (s^2-1) agree with the corresponding classes for `\bar s`.
+- A perfect cuboid is equivalent to a parameter s in the Gaussian rational field Q(i), away from the nine excluded mirror loci, for which the Kummer classes of s, s squared plus 1, and s squared minus 1 agree with the corresponding classes for the complex conjugate of s.
 - Equivalently, the associated Legendre curves (E_s) and `\bar E_s`, each with full rational 4-torsion, have compatible 8-torsion: `E_s[8]\cong\bar E_s[8]` with the specified compatibility.
 - The parameter surface is `B\cong(X(8)\times X(8))/\Delta(\mathbb Z/2)^3`, a simply connected surface of general type with `q=0`.
 
@@ -454,7 +454,7 @@ For the Stoll covering collection, the representative Case-2 cover fails the str
 
 The finite-length audit in `docs/26_finite_length_routes.md` records a structural master-tuple representation for every primitive Euler brick (Peschmann, arXiv:2604.28072v1, Theorem 2.4), and a global conjectural obstruction E1 in the resulting master-tuple variables. E1 would rule out all cuboids if proved, but remains conjectural; checking finite data or each fixed fiber is not enough. The audit also records exact gcd refinements of the two Gaussian representations, while explicitly declining novelty claims.
 
-Cipollini, arXiv:2609.14526, claims bounded-family elimination through the 968 master-tuple fibers with (m\le100), but its load-bearing p-adic height-sieve tail estimate is deferred to a companion proof file and requires independent audit. Even if correct, it leaves (m\ge101). Do not present this as a global nonexistence result.
+Cipollini, arXiv:2609.14526, claims bounded-family elimination through the 968 master-tuple fibers with m <= 100, but its load-bearing p-adic height-sieve tail estimate is deferred to a companion proof file and requires independent audit. Even if correct, it leaves m >= 101. Do not present this as a global nonexistence result.
 
 The multivariate Chebyshev test has one independent real-geometric compatibility equation, not three: the three body-diagonal triangle equations collapse to (a^2+b^2+c^2=g^2). The prime-power monic-polynomial mechanism therefore does not directly generalize to multiple prime factors. A useful extension would need a new arithmetic divisibility/height argument giving uniform denominator, prime-support, or height control.
 
