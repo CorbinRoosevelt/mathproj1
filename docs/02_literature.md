@@ -237,3 +237,22 @@ Triggered by the three-scaled-hypotenuse calculation in docs/24. The archive che
   https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/
 
 **Impact on our work.** The conclusion that all prime divisors of g are 1 mod 4 is emphatically not new. The exact gcd/lcm identities for h_i=g/r_i follow immediately from the pairwise-coprime scale lemma; this search did not locate those formulas verbatim, but they are elementary repackaging and are not to be presented as a research advance. More importantly, the AMRAL common-hypotenuse programme is a close, recent neighbouring line and must be checked before further work on fixed-g factorization, Gaussian prime representations, or leg-state relations. We should inspect its precursor archive and compare exact variables before entering that territory.
+
+
+## Twenty-second literature/archive check (Dec 8, 2026): Gaussian sources and common hypotenuses
+
+A broad archive sweep found a substantial neighbouring AMRAL perfect-cuboid programme that was absent from our prior literature file:
+- PC–GSC GSC-00 through GSC-10 (Nov 23, 2026), on shared hypotenuses, square relations, Gaussian sources, and (p^2q)/(p^3q) orbit reductions. Hub: https://amral.evemisslab.com/en/research-packages/pc-gsc/
+- Perfect Cuboid × PITC R23 (Nov 21): Gaussian source completeness and exact gcd profiles for (g=p^2q^2).
+- R24: finite Gaussian source-index formalization and common-hypotenuse transfer.
+- R25: dual Gaussian–Euclid source certificates and gcd-stratified coverage.
+- R26: parity normalization and 2-adic separation.
+- Hub and index: https://amral.evemisslab.com/en/perfect-cuboid/ and https://amral.evemisslab.com/en/links/
+
+The AMRAL overview explicitly states that the site has not reviewed packages one by one; its replay-level labels are draft metadata. These are therefore important prior-art leads, not independently verified theorems. Nonetheless, the titles and stated scopes overlap our docs/21–24 line closely enough that the latter's novelty is unresolved and the Gaussian/common-hypotenuse branch is paused pending line-by-line comparison.
+
+Also found:
+- Wongpradit–Sangwisut, *The group of primitive Pythagorean triples over Gaussian integers*, Heliyon 9 (2023), e16747: group structure and fixed-hypotenuse enumeration. https://doi.org/10.1016/j.heliyon.2023.e16747
+- Yuan Si, *Arithmetic constraints and covering curves for rational distances in a square* (Zenodo, Oct 25 2026), and *Gaussian-Field Reduction, Exact p-Adic Logarithms, and Unconditional Kernel Exclusions for the Rational-Distance Square Problem* (Zenodo v2, Nov 20 2026). These develop opposite-corner squareclasses, Gaussian models, congruent-number elliptic curves and p-adic restrictions. https://zenodo.org/records/23638745 ; https://zenodo.org/records/24410304
+
+Our condition (|s|in Q), (|s^2pm1|in Q) corresponds to rational products of opposite distances from (s) to ({pm1,pm i}), weaker than four individually rational distances. The relationship is adjacent, not yet shown equivalent. See docs/25 for the scope and novelty audit.
