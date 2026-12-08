@@ -671,7 +671,11 @@ G:\quad W^2=-i\,q(q^2-4)(q^2+4i\kappa q-4).
 }
 \]
 
-The two involutions induced by \(\upsilon\) and \(\delta\upsilon\) on \(G\) are
+Addition by \(T_2\) sends \(q\mapsto-4/q\). The polynomial
+\[
+P(q)=q(q^2-4)(q^2+4i\kappa q-4)
+\]
+satisfies \(P(-4/q)=-64P(q)/q^6\). The two involutions induced by \(\upsilon\) and \(\delta\upsilon\) on \(G\) are
 \[
 \iota_+(q,W)=\left(-\frac4q,\frac{8iW}{q^3}\right),\qquad
 \iota_-(q,W)=\left(-\frac4q,-\frac{8iW}{q^3}\right).
