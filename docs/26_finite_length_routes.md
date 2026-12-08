@@ -1118,5 +1118,37 @@ j_{t_*}&=256\frac{(\kappa^4-\kappa^2+1)^3}{\kappa^4(\kappa^2-1)^2}=j(E_A).
 \]
 This matches the five elliptic factors in §2.14: the two quotients omitting \(\infty,2\) are the two \(E_2\)-twist factors, the two omitting \(-A,-2\) are the two \(E_1\)-twist factors, and the quotient omitting \(t_*\) is \(E_A\), up to isomorphism over \(\mathbb Q\). The exact assignment of the two twists within each repeated-\(j\) pair, equivalently the four \(d_i\), still needs to be computed. The canonical diagonal form is now explicit modulo this small twist-identification problem.
 
-**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). Stoll's construction then gives rational points on all ten conics \(Q_{ij}\) associated with the diagonal model, and the kernel \(G=\ker(J(C_T)\to\prod_i E_i)\) is a rational subgroup of \(J(C_T)[2]\) of dimension five. This is exactly the structural setup used in Stoll, §§2–3. His method still requires the relevant elliptic Mordell–Weil/2-Selmer data and finite local-image computations; applying it to each fixed \(\kappa\) only gives a per-fiber computation. To affect the cuboid problem, the Selmer/covering analysis must be made uniform over the Pythagorean parameter \(\kappa\) (or be replaced by a theorem on the total parameter surface). No such uniform result is yet available.
+**The ten conics.** Put \(u_i=d_iX_i^2\). The three canonical quadrics are equivalent to
+\[
+u_1=(A+2)u_0+u_2,\qquad
+u_3=4u_0+u_2,\qquad
+u_4=-4\kappa u_0+u_2.
+\]
+For each pair \(i<j\), the conic \(Q_{ij}\) is the image after forgetting \(X_i,X_j\); the following table gives its equation in the three remaining coordinates. Each displayed equation is \(\sum \alpha_k u_k=0\), with \(u_k=d_kX_k^2\).
+\[
+\begin{array}{c|c|l}
+(i,j)&\text{remaining indices}&Q_{ij}\\ \hline
+(0,1)&2,3,4&(\kappa+1)u_2-\kappa u_3-u_4=0\\
+(0,2)&1,3,4&u_1-\kappa u_3+(\kappa-1)u_4=0\\
+(0,3)&1,2,4&u_1-(\kappa+1)u_2+\kappa u_4=0\\
+(0,4)&1,2,3&u_1+(\kappa^2-1)u_2-\kappa^2u_3=0\\
+(1,2)&0,3,4&4(\kappa+1)u_0-u_3+u_4=0\\
+(1,3)&0,2,4&4\kappa u_0-u_2+u_4=0\\
+(1,4)&0,2,3&-4u_0-u_2+u_3=0\\
+(2,3)&0,1,4&4\kappa(\kappa+1)u_0-u_1+u_4=0\\
+(2,4)&0,1,3&4(\kappa^2-1)u_0-u_1+u_3=0\\
+(3,4)&0,1,2&4\kappa^2u_0-u_1+u_2=0.
+\end{array}
+\]
+These are nonsingular diagonal conics for the nondegenerate parameter range. Since \(C_T(\mathbb Q)\ne\varnothing\), the image of the rational point above \(O\) gives a rational point on each \(Q_{ij}\). Thus the degree-four divisors \(D_{ij}\) obtained by pulling back these points are rational. Taking \(D_{01}\) as base, the nine classes
+\[
+T_{ij}=[D_{01}-D_{ij}],\qquad \{i,j\}\ne\{0,1\},
+\]
+lie in \(J(C_T)[2](\mathbb Q)\). They satisfy the four independent relations
+\[
+\sum_{j\ne i}T_{ij}=0\qquad(i=0,1,2,3),
+\]
+with the fifth relation dependent. This gives a rational subgroup of dimension at most five. To identify it with the full kernel of the five-elliptic quotient isogeny, verify the expected degree \(2^5\) and that these nine classes span a five-dimensional group; the rational-point and diagonal-model hypotheses required by Stoll are now established.
+
+**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). The diagonal canonical model, all ten rational conics, and the rational candidate 2-torsion subgroup are explicit. This is the structural setup used in Stoll, §§2–3. His method still requires the elliptic Mordell–Weil/2-Selmer data, local images, and rank bounds for the associated elliptic curves over quartic fields. Applying it to each fixed \(\kappa\) only gives a per-fiber computation. To affect the cuboid problem, the Selmer/covering analysis must be made uniform over the Pythagorean parameter \(\kappa\) (or be replaced by a theorem on the total parameter surface). No such uniform result is yet available.
 
