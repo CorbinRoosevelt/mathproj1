@@ -72,6 +72,7 @@ Sources and scope checks:
 4. **Stoll's method.** The covering-collection framework is established mathematics and structurally applies per fiber. The rank and Selmer conditions must be checked on the whole Weil restriction/étale algebra, not one factor. `docs/26` §§2.28–2.32.
 5. **The conditional Lang / Q7.5 route.** This is a real conditional finiteness route and a finite side problem, but it does not decide existence and depends on unproved hypotheses. `docs/20`; `docs/03`.
 6. **Prime-support (SC) target.** It remains the main unconditional obstruction identified by the current survey, but SC is a reformulation of finiteness, not a proved necessary condition for every conceivable future method. `docs/18`; `docs/20`.
+7. **Quarter-triangle / Kummer compatibility branch.** The quarter-triangle condition has a genuine infinite parametrization. Its coupling to the rank-one Kummer relations yields explicit cross-triangle squareclasses, edge-reconstruction conditions, and an exact 2-adic filter; the remaining intersection with the space-diagonal equation is open. Do not classify this branch as exhausted. `docs/29`; `docs/17` R21.
 
 ## E. The short preflight
 
