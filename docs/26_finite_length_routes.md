@@ -2466,7 +2466,7 @@ It retains degrees (0,ldots,22), substitutes (T=pz), and multiplies by (p^3). Fo
 N+3-4-2\lfloor\log_p(N+1)\rfloor
 =N-1-2\lfloor\log_p(N+1)\rfloor.
 ]
-The claimed lower bound (\ge20) for all (p\ge11,N\ge23) is correct. Proof: put (k=\lfloor\log_p(N+1)\rfloor). If (k=1), the expression is (N-3\ge20). If (k\ge2), then (N+1\ge p^k\ge11^k), so the expression is at least (11^k-2-2k\ge117), hence certainly at least 20. (For (N\ge23), (k\ge1).) Since this lower bound tends to infinity with (N), the omitted tail converges uniformly into (p^{20}\mathbb Z_p) on (z\in\mathbb Z_p), provided the asserted coefficient estimate applies to the entire chart expansion.
+The claimed lower bound (\ge20) for all (p\ge11,N\ge23) is correct. Proof: put (k=\lfloor\log_p(N+1)\rfloor). If (k=0), the expression is (N-1\ge22). If (k=1), it is (N-3\ge20). If (k\ge2), then (N+1\ge p^k\ge11^k), so the expression is at least (11^k-2-2k\ge115), hence certainly at least 20. Since this lower bound tends to infinity with (N), the omitted tail converges uniformly into (p^{20}\mathbb Z_p) on (z\in\mathbb Z_p), provided the asserted coefficient estimate applies to the entire chart expansion.
 
 **What this check does and does not establish.**
 - It verifies the numerical implication from the asserted all-order coefficient bound to the (p^{20})-congruence. That part is elementary and sound.
