@@ -436,3 +436,55 @@ Keep this branch distinct from system (K). A connection between type-A boxes and
 4. Search prior art for “quarter triangle”, “Pythagorean triple with square generators”, and the system (K), including the exact equations and not only the perfect-cuboid keyword.
 
 Do not assume that proving Theorem K is necessary for a cuboid solution. It is one potentially useful rank-one obstruction, not a proven global reduction.
+
+
+## 4. Twist-rigidity descent: the common twist is forced to be trivial
+
+A later audit of the current yachi/lean-playground tree found **TwistRigidity.lean** and **TwistTwo.lean**. This supplies a second, elementary proof of the configuration-to-cuboid implication and a useful common-twist corollary for the master genus-five fiber.
+
+### 4.1 Integer rigidity statement
+
+Let \(s\) be squarefree, \(A,B,C\in\mathbb N\) not all zero, and \(D,E,F,G\in\mathbb N\). Suppose
+\[
+\begin{aligned}
+u_1D^2&=A^2+B^2,\\
+u_2E^2&=A^2+C^2,\\
+u_3F^2&=B^2+C^2,\\
+u_4G^2&=A^2+B^2+C^2,
+\end{aligned}
+\qquad u_i\in\{1,s\},
+\]
+with at least three of the \(u_i\) equal to \(s\). Then \(s=1\).
+
+**Proof audit.** Suppose a prime \(p\mid s\). If the three twisted sums are the three face sums, then for odd \(p\),
+\[
+2A^2=(A^2+B^2)+(A^2+C^2)-(B^2+C^2),
+\]
+and the two analogous identities show \(p\mid A,B,C\). For \(p=2\), the three even face sums force \(A,B,C\) to have the same parity. If all three were odd, their total \(A^2+B^2+C^2\) would be \(3\bmod8\), impossible because the fourth sum is either a square or \(s\) times a square with \(2\mid s\). Thus \(2\mid A,B,C\).
+
+If the three twisted sums include the space sum and two face sums, subtracting the equations gives the three edge squares individually; this proves \(p\mid A,B,C\) for every prime \(p\), including \(2\). The other choices of three sums are permutations of these cases.
+
+Now \(p^2\) divides each of the four sums. Since each \(u_i\) is squarefree, \(p^2\mid u_iD_i^2\) forces \(p\mid D_i\) for each diagonal variable. Dividing all seven variables by \(p\) gives a smaller nonzero integer solution with the same coefficients \(u_i\). Infinite descent is impossible. Hence no prime divides \(s\), so \(s=1\).
+
+The rational version follows by writing \(k=sq^2\) with \(s\) squarefree, absorbing \(q\) into the diagonal variables whose coefficient is \(k\), clearing all denominators, and applying the integer statement. It says: if at least three of the four sums have squareclass \(k>0\), and the fourth has squareclass either \(1\) or \(k\), then \(k\) is a rational square.
+
+### 4.2 Application to positive configurations
+
+The external formalization constructs from a positive congruent-number configuration a \(k\)-twisted cuboid: all three face-diagonal sums have common coefficient \(k\), while the space-diagonal sum has coefficient \(1\). The rational rigidity theorem forces \(k\) to be a square. Rescaling the three face diagonals by \(\sqrt{k}\) gives a rational cuboid.
+
+Consequently, **no additional squareclass condition is needed** in the positive-configuration-to-cuboid direction. The equivalence between existence of a perfect cuboid and existence of a positive configuration on some congruent-number curve is already stated in Asiryan, arXiv:2610.10643v1, with the converse attributed there to Paulsen–West, Proposition 3.1. The descent above is an independent elementary proof of the twist-triviality step, not a new cuboid equivalence.
+
+There is also a direct corollary for the master genus-five curve (docs/26 §2.47): if \(U^2+V^2=W^2\) and \(T^2+U^2,T^2+V^2,T^2+W^2\) all have one common positive rational squareclass \(k\), then \(k\) is trivial. The fourth sum \(U^2+V^2=W^2\) is the untwisted square in the rigidity argument.
+
+### 4.3 Sharpness and limitations
+
+The fourth-sum hypothesis matters. **TwistTwo.lean** proves that three twisted face sums alone force only \(s\in\{1,2\}\), and gives nontrivial \(s=2\) examples, including the primitive box \((23,289,527)\). Thus one must not infer that three common face twists are automatically trivial without using the space-diagonal relation.
+
+This result does **not** prove QuarterFree, does not exclude rank-two configurations, and does not give a global nonexistence theorem. It removes a spurious common-twist obstruction from the configuration correspondence and gives a useful restriction on common twists of the Pythagorean genus-five fiber.
+
+### 4.4 Formalization and prior-art status
+
+- External source: [TwistRigidity.lean](https://github.com/yachi/lean-playground/blob/fa9f1abf44db835b54667120a3c545a7eb2c30e7/LeanPlayground/PerfectCuboid/TwistRigidity.lean) and [TwistTwo.lean](https://github.com/yachi/lean-playground/blob/fa9f1abf44db835b54667120a3c545a7eb2c30e7/LeanPlayground/PerfectCuboid/TwistTwo.lean).
+- The source files contain no occurrences of the Lean placeholders sorry/admit or any axiom declaration. The integer descent and rational denominator-clearing argument have been checked mathematically here.
+- **CI caveat:** the commit that introduced TwistRigidity.lean (a839339e9bbde8724202933e38675f5f8b23c5e5) had its workflow cancelled; its later update workflow was also cancelled. The current main-branch workflow did not rebuild this unchanged file (its reported failure was in the documentation job). Therefore I am treating the Lean source as an unverified formalization, not as a CI-certified build.
+- **Novelty caveat:** the configuration/cuboid equivalence is prior art (Asiryan explicitly attributes the converse to Paulsen–West). The general four-sum twist-rigidity lemma was not located in the targeted literature check, but no novelty or publishability claim is made.
