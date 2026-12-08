@@ -2046,3 +2046,21 @@ The Case-1 result of §2.31 is only the generic function-field rank of the \(P_0
 Sources:
 - Stoll: https://arxiv.org/abs/1711.00500
 - Dujella–Gusić–Lasić: https://hrcak.srce.hr/file/188449
+
+
+### 2.33 Cross-paper audit: Master-Hit coverage and the E1 global scope
+
+A cross-check of Peschmann's two companion papers found a textual scope inconsistency that must be made explicit.
+
+- In *A torsion-intersection proof...* arXiv:2604.28072v1, Theorem 1.2 / Theorem 2.4 states that every primitive Euler brick, with its unique odd edge designated, comes from a master tuple. The proof is an elementary Euclid-parametrization argument: set \(d=\gcd(X,Y)\), \(e=\gcd(X,Z)\); the two normalized face triangles are primitive Pythagorean triples, hence have unique Euclid pairs \((a,b)\), \((m,n)\). Since \(\gcd(d,e)=1\) and \(X=dU_1=eU_2\), writing \(g=\gcd(U_1,U_2)\) gives \(d=U_2/g\), \(e=U_1/g\), and the claimed edge formulas. The remaining face condition gives \(M=g^2(Y^2+Z^2)\), a square. This proof checks out directly.
+- In *Exponent-one blockers...* arXiv:2605.00573v1, Remark 2.3 says the converse is not claimed and restricts the paper to the class constructible from two Euclid pairs. This statement conflicts with the later/companion reduction theorem. The 2605 paper's Remark 2.3 should be treated as stale or editorially inconsistent, not as a refutation of Theorem 2.4. The author should clarify the version relationship; no resolution from the papers themselves was found.
+
+The distinction matters. Subject to the correctness of Theorem 2.4, every primitive perfect cuboid yields a Master-Hit, and its space-diagonal condition is exactly \(f_1=\square\). Thus the weaker basis-form Conjecture 4.7 / E1 obstruction in arXiv:2605.00573 really is a global obstruction, not merely an obstruction for a restricted family. The proof is: scale any putative perfect cuboid to a primitive one; apply Theorem 2.4; then use \(f_1=g^2(X^2+Y^2+Z^2)\). This bridge is valid and should not be downgraded merely because of the contradictory remark in the companion paper.
+
+**What the E1 paper actually leaves open.** Section 4.6 does not state a concrete height inequality or a proved discriminant estimate. It says that a contradiction is expected from combining (i) the Master quartic \(H_{m,n}\), encoding \(M=\square\), with (ii) the hypothetical Pythagorean condition \(\xi^2+\eta^2=w^2\), and that the explicit discriminant of \(E_{m,n}\) is not factor-controllable for general \((m,n)\). The proposed estimate is therefore a research intuition, not a named theorem or a well-posed lemma ready to apply. The exponent-one refinement adds further conditions (blocker outside the canonical parameter support and valuation exactly one); for nonexistence, the weaker basis form is the right target.
+
+**Research decision.** Retain E1 as a genuinely global single conjecture, but do not chase “a height/discriminant estimate” as a slogan. The next mathematical task must first turn E1 failure into an explicit simultaneous Diophantine system, identify its natural curve/surface over the \((m,n)\)-base, compute its geometry and maps, and then ask whether an existing theorem gives uniform control over all coprime \((m,n)\). Fixed-fibre Faltings or Mordell–Weil calculations do not suffice. No claim of novelty is made.
+
+Primary sources:
+- https://arxiv.org/html/2604.28072v1, Theorem 1.2 / §2.3
+- https://arxiv.org/html/2605.00573v1, Remark 2.3 and §§4.5–4.6
