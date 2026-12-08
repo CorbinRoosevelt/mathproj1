@@ -542,3 +542,6 @@ For descent methods over number fields generated from a diagonal conic pencil, i
 
 When a descent method reduces a four-dimensional Prym to a Weil restriction, assess the rank of the *whole Weil restriction*, not the rank of one elliptic factor. A split quartic étale algebra can make the field look simpler while producing four rational elliptic factors whose ranks add. Before doing detailed Selmer calculations, instantiate one representative cover, derive its genus-one models, and compare the resulting rank sum with the method's strict threshold. A generic rank equal to the threshold is already a negative result for that cover.
 
+
+
+Also distinguish three base fields explicitly in every specialization argument: the original constant field, the intermediate function field where a family is simplest, and the larger function field obtained by adjoining the parameterization data. A rank computation over the intermediate field gives a lower bound after base change, but a geometric rank upper bound may increase under that base change. Do not silently transfer an exact rank across a nontrivial function-field extension.
