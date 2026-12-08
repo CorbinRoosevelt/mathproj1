@@ -1794,3 +1794,227 @@ After base change to the actual cuboid function field \(\mathbb Q(r)\), the four
 
 This is a useful negative result: it prevents us from mistaking a split quartic algebra or a low rank on each individual factor for a successful rank bound on the full four-dimensional Weil restriction. The next search should classify other \(T\)-classes by the rank of the *sum* of their four component ranks, before investing in their local Selmer calculations.
 
+
+
+### 2.31 Case 1 for \(T=[D_{01}-D_{23}]\): a quadratic field and an exact generic rank-one result
+
+We now take the disjoint-pair class
+\[
+T=[D_{01}-D_{23}],
+\]
+which is Stoll's Case 1 with \((i,j,k,l,m)=(0,1,2,3,4)\). This is the first Case-1 representation to test because its quartic étale algebra collapses to a quadratic field, and the generic rank can be computed exactly.
+
+**The conics and the covering field.** Substituting
+\[
+(u_0,u_1,u_2,u_3,u_4)
+=(-\kappa X_0^2,-X_1^2,-X_2^2,-\kappa X_3^2,X_4^2)
+\]
+in the conic table of §2.19 gives
+\[
+\begin{aligned}
+Q_{01}:&\quad -(\kappa+1)X_2^2=X_4^2-\kappa^2X_3^2,\\
+Q_{23}:&\quad 4\kappa^2(\kappa+1)X_0^2=X_4^2+X_1^2,\\
+Q_{02}:&\quad \frac{\kappa^2}{1-\kappa}X_3^2
+=X_4^2+\frac1{1-\kappa}X_1^2.
+\end{aligned}
+\]
+Thus the Case-1 parameters in Stoll's notation are
+\[
+a=-(\kappa+1),\quad b=\kappa^2,\qquad
+a'=4\kappa^2(\kappa+1),\quad b'=-1,\qquad
+a''=\frac{\kappa^2}{1-\kappa},\quad
+b''=-\frac1{1-\kappa}.
+\]
+The quartic étale algebra is
+\[
+K=\mathbb Q(r)(\sqrt b,\sqrt{b'})
+=\mathbb Q(r)(\kappa,i)=\boxed{\mathbb Q(i)(r)}.
+\]
+Its degree over the cuboid function field \(\mathbb Q(r)\) is two, so the relevant elliptic-Chabauty threshold is \(2\), not \(4\).
+
+The rational point from §2.25 is
+\[
+P_0=\left[\frac1{\kappa\rho_+}:2:\frac2{\rho_+}:\frac2\kappa:0\right],
+\qquad
+\rho_+=\frac{1+2r-r^2}{1+r^2}.
+\]
+For this point, Stoll's normalizing constant is
+\[
+\gamma=(X_4-\kappa X_3)(X_4-iX_1)\big|_{P_0}
+=(-2)(-2i)=4i.
+\]
+The genus-one curve is therefore
+\[
+\boxed{
+\begin{aligned}
+\kappa^2X_3^2&=(1-\kappa)X_4^2+X_1^2,\\
+4i\,w^2&=(X_4-\kappa X_3)(X_4-iX_1).
+\end{aligned}}
+\tag{2.31.1}
+\]
+It has the \(K\)-rational point induced by \(P_0\).
+
+**An explicit quartic and Weierstrass model.** Put \(U=X_3/X_1\), \(V=X_4/X_1\), and parameterize the conic by the line \(V=t(U-1/\kappa)\) through \((U,V)=(1/\kappa,0)\). The second intersection is
+\[
+U=\frac{-\kappa^2+(\kappa-1)t^2}
+        {\kappa(\kappa^2+(\kappa-1)t^2)},\qquad
+V=\frac{-2\kappa t}{\kappa^2+(\kappa-1)t^2}.
+\]
+With \(Y=2(\kappa^2+(\kappa-1)t^2)w\), equation (2.31.1) becomes
+\[
+\boxed{
+Y^2=\big((\kappa-1)t^2+2\kappa t-\kappa^2\big)
+     \big((\kappa-1)t^2-2i\kappa t+\kappa^2\big).
+}
+\tag{2.31.2}
+\]
+A direct birational transformation gives the Weierstrass model
+\[
+\boxed{
+\mathcal E:\quad
+y^2=x^3+8i\kappa^2x^2+64\kappa^6x+512i\kappa^8.
+}
+\tag{2.31.3}
+\]
+For a reproducible transformation, write \(f(t)\) for the right side of (2.31.2), and put
+\[
+\alpha=\kappa-1,\quad \beta=\kappa(1-i),\quad
+\gamma_0=-\frac{i\kappa^2}{\kappa-1},\quad
+L=-\frac{2(1+i)\kappa^4}{\kappa-1},\quad
+M=\frac{\kappa^5(\kappa-2)}{(\kappa-1)^2}.
+\]
+Then \(P(t)=\alpha t^2+\beta t+\gamma_0\) satisfies \(P(t)^2-f(t)=Lt+M\). Set
+\[
+z=Y+P(t),\quad v=tz,\quad Z=4\alpha v-(L-2\beta z),
+\quad x_{\mathcal E}=8\alpha z,\quad y_{\mathcal E}=8\alpha Z.
+\]
+Substitution gives (2.31.3). The rational point at \(t=0,Y=i\kappa^2\) maps to
+\[
+\bigl(8i\kappa^2(\kappa-2),\,
+32(1+i)\kappa^3(\kappa-1)\bigr).
+\]
+
+**Identify the Legendre curve and the quadratic tower.** Set
+\[
+\rho_-=\frac{1-2r-r^2}{1+r^2},\qquad
+\mu=\frac{\rho_+}{\rho_-}
+=\frac{1+2r-r^2}{1-2r-r^2}.
+\]
+Then \(\rho_+^2=1+\kappa\), \(\rho_-^2=1-\kappa\), and
+\[
+\lambda=\frac{1+\kappa}{1-\kappa}=\mu^2.
+\]
+For the model (2.31.3), the invariants are
+\[
+c_4=-1024\kappa^4(3\kappa^2+1),\qquad
+c_6=-32768i\kappa^6(9\kappa^2-1).
+\]
+For the Legendre curve
+\[
+E_\lambda:\quad y^2=x(x-1)(x-\lambda),
+\]
+the ratios of invariants are
+\[
+\frac{c_4(\mathcal E)}{c_4(E_\lambda)}
+=-64\kappa^4(\kappa-1)^2,\qquad
+\frac{c_6(\mathcal E)}{c_6(E_\lambda)}
+=-512i\kappa^6(\kappa-1)^3.
+\]
+These are \(d_0^2,d_0^3\), respectively, for
+\[
+d_0=8i\kappa^2(\kappa-1)
+=\big((2+2i)i\kappa\rho_-\big)^2.
+\]
+Thus \(\mathcal E\cong E_{\mu^2}\) over \(K=\mathbb Q(i)(r)\).
+
+The quadratic extension \(\mathbb Q(i)(r)/\mathbb Q(i)(\mu)\) is obtained from
+\[
+(\mu-1)r^2+2(\mu+1)r-(\mu-1)=0;
+\]
+its discriminant has squareclass
+\[
+d=2(\mu^2+1).
+\]
+For any elliptic curve \(E/F\) and quadratic extension \(F(\sqrt d)/F\), the \(+1\) and \(-1\) eigenspaces give
+\[
+\operatorname{rk}E(F(\sqrt d))
+=\operatorname{rk}E(F)+\operatorname{rk}E^{(d)}(F).
+\]
+Consequently,
+\[
+\operatorname{rk}E_{\mu^2}(\mathbb Q(i)(r))
+=\operatorname{rk}E_{\mu^2}(\mathbb Q(i)(\mu))
++\operatorname{rk}E_d(\mathbb Q(i)(\mu)),
+\tag{2.31.4}
+\]
+where
+\[
+E_d:\quad y^2=2(\mu^2+1)x(x-1)(x-\mu^2).
+\]
+
+**The untwisted term has rank zero.** The elliptic surface
+\[
+y^2=x(x-1)(x-\mu^2)\longrightarrow\mathbb P^1_\mu
+\]
+has fibers \(I_4\) at \(\mu=0,\infty\) and \(I_2\) at \(\mu=\pm1\). Its Euler number is \(12\), so it is a rational elliptic surface. The reducible-fiber root lattice is \(A_3^2\oplus A_1^2\), of rank \(8\). Shioda–Tate therefore gives
+\[
+\operatorname{rk}E_{\mu^2}(\overline{\mathbb Q}(\mu))
+=10-2-8=0.
+\]
+In particular its rank over \(\mathbb Q(i)(\mu)\) is zero.
+
+**The twist has geometric rank two but arithmetic rank one over \(\mathbb Q(i)(\mu)\).** After \(X=dx,\ Y=dy\), the twist becomes
+\[
+\boxed{
+E_d:\quad
+Y^2=X^3-2(\mu^2+1)^2X^2
+       +4\mu^2(\mu^2+1)^2X.
+}
+\tag{2.31.5}
+\]
+Its singular fibers are
+\[
+I_4\text{ at }0,\infty;\quad
+I_2\text{ at }1,-1;\quad
+I_0^*\text{ at }i,-i.
+\]
+The Euler number is \(24\), so this is a K3 elliptic surface. Its reducible-fiber root lattice has rank
+\[
+2\cdot3+2\cdot1+2\cdot4=16.
+\]
+Since \(\rho\le20\), Shioda–Tate gives the geometric upper bound
+\[
+\operatorname{rk}E_d(\overline{\mathbb Q}(\mu))\le2.
+\]
+
+There are two independent sections over \(\mathbb Q(i,\sqrt2)(\mu)\):
+\[
+Q_1=\bigl(-2(\mu^2+1),\,4i(\mu^2+1)^2\bigr),
+\qquad
+Q_2=(2\mu^2,\,2\sqrt2\,\mu^3).
+\]
+They lie on (2.31.5) by direct substitution. Both are non-torsion. Here is a finite-reduction certificate. At \(\mu=2\), (2.31.5) is
+\[
+Y^2=X^3-50X^2+400X.
+\]
+For \(Q_1\), reduction at \(17\) with \(i=4\) gives \((7,9)\) of order \(10\), and reduction at \(29\) with \(i=12\) gives \((19,11)\) of order \(18\). Since the reductions are good, these two orders force any possible torsion order of \(Q_1\) to divide \(2\), which it does not. For \(Q_2\), reduction at \(17\) with \(\sqrt2=6\) gives \((8,11)\) of order \(5\), and reduction at \(41\) with \(\sqrt2=17\) gives \((8,26)\) of order \(6\). These force any possible torsion order of \(Q_2\) to be \(1\), a contradiction. The modular group-law checks are reproduced in scripts/case1_twist_rank_checks.py.
+
+The automorphism \(\sqrt2\mapsto-\sqrt2\) fixes \(Q_1\) and sends \(Q_2\) to \(-Q_2\). Since \(Q_2\) is non-torsion, the two sections are independent. Together with the geometric upper bound, this proves
+\[
+\operatorname{rk}E_d(\overline{\mathbb Q}(\mu))=2.
+\]
+They span the geometric Mordell–Weil group modulo torsion. The Galois-invariant subspace over \(\mathbb Q(i)\) is exactly the \(Q_1\)-line, so
+\[
+\boxed{\operatorname{rk}E_d(\mathbb Q(i)(\mu))=1.}
+\]
+Combining this with the rank-zero untwisted term in (2.31.4) gives the exact result
+\[
+\boxed{\operatorname{rk}\mathcal E(\mathbb Q(i)(r))=1.}
+\tag{2.31.6}
+\]
+
+**Consequence and boundary.** For this Case-1 cover, the generic Mordell–Weil rank is exactly \(1\), strictly below the relative field degree \(2\). Thus the generic function-field rank obstruction that defeated the Case-2 cover in §2.30 is absent here. This is a genuine positive result for the Stoll route.
+
+It is not yet a uniform solution of the cuboid problem. The elliptic-Chabauty calculation on a rational specialization \(r=r_0\) uses the rank over the number field \(\mathbb Q(i)\). A generic function-field rank computation does not rule out rank jumps at special rational \(r_0\). We have proved the generic rank condition, not a rank-\(\le1\) bound for every cuboid specialization, nor the required finite-index subgroup and local Selmer images for every covering coset. The next question is whether the exceptional rank-jump locus can be controlled in the restricted cuboid parameter set, or whether the other Stoll representations give a uniform alternative.
+
+**Prior-art classification.** Stoll's Case-1 construction, the four-representation isogeny principle, elliptic-Chabauty rank threshold, and Shioda–Tate method are established. Dujella–Gusić–Lasić (2014) also give a general construction of rank-two quadratic twists of Legendre curves over quadratic function-field extensions. The exact specialization here—\(\lambda=\mu^2\), twist \(2(\mu^2+1)\), its \(I_4^2I_2^2(I_0^*)^2\) K3 surface, and the arithmetic rank-one eigenspace over \(\mathbb Q(i)(\mu)\)—was not located in the targeted searches of those sources and the AMRAL index. This is not a novelty claim; it is a precise lead for a broader literature check.
