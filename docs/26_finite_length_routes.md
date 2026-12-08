@@ -56,6 +56,45 @@ AMRAL's PC–GSC and PC–PITC archives contain direct prior-art overlap with ou
 
 **Decision: pause as a primary proof route.** Resume only if a line-by-line audit uncovers a global theorem not already in those packages and one that gives uniform compression.
 
+
+### 2.5 Triangular-remainder descent proposal (Yelle, 2026)
+
+Stéphane Yelle, “An Elementary Obstruction to the Existence of a Perfect Cuboid,” arXiv:2602.00239v2 (9 Feb 2026), introduces
+\[
+r=a+b-c,\quad x=c-a,\quad y=c-b,
+\]
+and correctly derives \(r^2=2xy\). The three-face edge identifications in the paper are
+\[
+A=r_1+x_1=r_3+y_3,\quad
+B=r_2+x_2=r_3+x_3,\quad
+C=r_1+y_1=r_2+y_2.
+\]
+The paper's “flexible” descent then asserts that shared divisibility propagates and that factoring out a maximal common divisor produces a smaller configuration, but it does not specify a forced divisibility recurrence or a strictly decreasing positive integer invariant. The scale relation it proposes is not derived from edge equality alone.
+
+There is also a concrete check on the scope of the local gluing equations. The Euler brick \((A,B,C)=(44,117,240)\), with face diagonals \(244,267,125\), satisfies them exactly:
+\[
+(r_1,x_1,y_1)=(40,4,200),\quad
+(r_2,x_2,y_2)=(90,27,150),\quad
+(r_3,x_3,y_3)=(36,81,8).
+\]
+Indeed,
+\[
+r_1^2=2x_1y_1=1600,\quad
+r_2^2=2x_2y_2=8100,\quad
+r_3^2=2x_3y_3=1296,
+\]
+and
+\[
+r_1+x_1=r_3+y_3=44,\
+r_2+x_2=r_3+x_3=117,\
+r_1+y_1=r_2+y_2=240.
+\]
+The first two faces are nonprimitive (their parameter gcds are 4 and 3), exactly illustrating why the paper's rigid primitive-face subcase is not general. This does not contradict any theorem about perfect cuboids—the Euler brick has no integer space diagonal—but it shows that the local face-gluing system itself has nontrivial solutions. Any valid descent must use the body-diagonal equation and must exhibit an actual decreasing invariant.
+
+**Decision: reject the proposed descent as currently written.** Retain the triangular-remainder coordinates as a convenient parametrization only; do not treat the asserted propagation/descent as a theorem or as a finite-length proof route.
+
+Primary source: https://arxiv.org/pdf/2602.00239
+
 ## 3. Multivariate Chebyshev test: exact setup and obstruction
 
 Let
