@@ -2886,7 +2886,7 @@ For \(E_{UV}\), the torsion group is \(C_2\times C_4\), as in §2.42. The same i
 \[
 R_{ij}=(d_i d_j,d_i d_j(d_i+d_j)),\qquad 2R_{ij}=(0,0).
 \]
-If \(R_{UW}\) were divisible by two, the Kummer criterion would force \(UW\) to be a square; since \(\gcd(U,W)=1\), both \(U,W\) would be squares, and then \(V^2=W^2-U^2\) would be a nonzero difference of fourth powers equal to a square. Fermat's descent rules this out. The \(VW\) case is identical, and the \(UV\) case is excluded by \(W^2=U^2+V^2\) and Fermat's theorem on sums of two fourth powers. Mazur's theorem now gives \(E_{ij}(\mathbb Q)_{\rm tors}=C_2\times C_4\) in all three cases. Since \(P_{ij}\) is nonzero and 2-divisible, it is non-torsion.
+The other two-torsion points on each \(E_{ij}\) are not divisible by two (one of their root differences is negative), so any rational order-eight point would have to halve one of the four halves of \((0,0)\). The halves with negative x-coordinate cannot themselves be halved. For the positive-x half \(R_{UW}\), the Kummer criterion would force \(UW\) to be a square; since \(\gcd(U,W)=1\), both \(U,W\) would be squares, and then \(V^2=W^2-U^2\) would be a nonzero difference of fourth powers equal to a square. Fermat's descent rules this out. The \(VW\) case is identical, and the \(UV\) case is excluded by \(W^2=U^2+V^2\) and Fermat's theorem on sums of two fourth powers. Thus there is no rational order-eight point, and Mazur's theorem gives \(E_{ij}(\mathbb Q)_{\rm tors}=C_2\times C_4\) in all three cases. Since \(P_{ij}\) is nonzero and 2-divisible, it is non-torsion.
 
 The point
 \[
