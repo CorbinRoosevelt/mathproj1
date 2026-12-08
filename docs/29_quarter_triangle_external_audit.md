@@ -376,12 +376,22 @@ Z:=\frac{1-t_1t_2}{t_1+t_2}
 \]
 This is a much sharper test than (P'') alone. It also shows why the squareclass and quarter conditions are not the full rank-one configuration: the compatibility of the three x-coordinates must be imposed.
 
-A bounded exploratory search with \(m_i\le500\) and quarter-pair Euclid parameters below \(150\) found nine ordered parameter matches satisfying (P'') and (V2): six with \(D=1\), and three with \(D=697=17\cdot41\). The four distinct values of \(Z\) were
+A bounded exploratory search with \(m_i\le500\) and quarter-pair Euclid parameters \(R,S<150\) found nine ordered parameter matches satisfying (P'') and (V2): six with \(D=1\), and three with \(D=697=17\cdot41\). The complete enumeration is reproducible with scripts/quarter_triangle_rank1_search.py. Its rows are:
 \[
-\frac{233}{1913},\quad \frac{797}{11885},\quad
-\frac{100801}{15121},\quad \frac{131897}{191369};
+\begin{array}{c|c|c|c|c}
+(m_1,n_1)&(m_2,n_2)&(r,s)&D&Z\\ \hline
+(128,7)&(8,7)&(21,20)&1&233/1913\\
+(128,7)&(8,7)&(35,12)&1&233/1913\\
+(352,9)&(88,81)&(77,36)&1&797/11885\\
+(352,9)&(88,81)&(275,252)&1&797/11885\\
+(480,361)&(120,1)&(140,51)&1&100801/15121\\
+(480,361)&(120,1)&(340,189)&1&100801/15121\\
+(384,41)&(408,121)&(1107,476)&697&131897/191369\\
+(384,41)&(408,121)&(2788,525)&697&131897/191369\\
+(384,41)&(408,121)&(14637,484)&697&131897/191369
+\end{array}
 \]
-none is a rational square. This is only a finite computational observation, not a theorem and not evidence that the unrestricted system is empty. The search did not impose every cross-gcd condition or prove a bound on the parameters.
+None of the four distinct \(Z\) values is a rational square. This is only a finite computational observation, not a theorem and not evidence that the unrestricted system is empty. The search did not impose every cross-gcd condition or prove a bound on the parameters.
 
 **Formalization and literature caveat.** The inspected external Lean files RankOneReduction.lean, CongruentRank.lean, DivPolyFormula.lean, and Torsion.lean formalize the reduction to the odd/odd/even index pattern and prove the torsion and division-polynomial ingredients. In that repository, PrimitiveDivisorStep is still introduced as a hypothesis in CongruentRank.lean; the final not_rankOne_of_primitiveDivisorStep theorem remains conditional on it. A separate KummerDescent route leaves a QuarterFree hypothesis open. I have not independently run the external Lean build or verified all theorem dependencies. **This is an incompleteness in the inspected formalization, not evidence that the published rank theorem is conditional.** Asiryan's paper, arXiv:2610.10643v1, states Theorem 1 unconditionally and explicitly specializes Ingram's published primitive-divisor Lemma 7 to every positive squarefree \(N\) and every non-torsion \(G\) with \(X(G)<0\), then derives the additive index relation and positivity contradiction. The paper's argument is visible in its §§5–6 / Theorem 2 discussion. We have not independently re-proved Ingram's lemma, but the paper does state the required hypotheses and the application.
 
