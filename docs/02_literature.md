@@ -370,3 +370,13 @@ Prior-art classification: standard V4/Kani–Rosen character decomposition and P
 Sources:
 - https://arxiv.org/html/2604.09328v1 (Theorem 5.4 and §8)
 - https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
+
+
+### Correction: withdraw the claimed V4 splitting of Peschmann's genus-five cover
+
+The Dec 8, 2026 addendum above claiming a fixed-point-free (V_4)-action on (C_T:z^2=F(P)), (F(P)=f(P+T)/f(P)), and a five-elliptic decomposition of (J(C_T)) is **incorrect and withdrawn**. The error is in the translation calculation:
+[
+F(P+T_2)=f(P)^2/f(P+T)^2=F(P)^{-2},
+]
+so (F(P+T_2)/F(P)=F(P)^{-3}), not a square. Peschmann's eight odd coefficients in (operatorname{div}(F)) show that (F) is not a square in the function field, so this ratio is not a square either. Hence the proposed lift of translation by (T_2) does not exist; the asserted (V_4)-action, genus-two quotient, and five-elliptic splitting do not follow. The only lift established here is the (T_1)-translation, whose free quotient has genus three and does not reduce the four-dimensional Prym problem. See the correction and cocycle audit in docs/26_finite_length_routes.md.
+
