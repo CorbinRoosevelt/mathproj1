@@ -309,3 +309,31 @@
 - The non-branch condition excludes the 2-torsion images. The two possible order-four \(x\)-coordinates are \(4(1+\rho_+)\) and \(-4(\rho_+-1)\). The first contradicts the real square condition \(X_2^2=-\kappa x\); the second forces \(v^2=u^2+1\) and \(w^2=2-u^4\), which has no \(\mathbb Q_3\)-solution.
 - Thus the \(E_1\)-image of every rational point in the non-branch locus is non-torsion. This is stronger than Stoll's generic “usually” statement for this one quotient factor, but it does not yet establish non-torsion on the other four factors. Since \(E_1^{(-1)}\cong E_1\) over \(\mathbb Q(i)\), this one non-torsion rational point also forces the \(E_1\)-isotypic pair to contribute rank at least \(2\) to \(J(C_T)(\mathbb Q(i))\).
 - Check explicitly that the original seven-nonzero-length cuboid locus maps into this non-branch locus, then repeat the torsion audit for \(E_1^{(-1)},E_2,E_2^{(-1)},E_A\). Do not infer the rank-nine lower bound until all five factors are handled.
+
+
+**R21 (Dec 8), Kummer pair constraints coupled to a quarter derived triangle.**
+- External lead: https://github.com/yachi/lean-playground, especially `KummerAddition.lean`, `KummerDescent.lean`, and `QuarterTriangle.lean`. The files contain no literal `sorry`, `admit`, or `axiom` tokens in the inspected source, but this project has not run the external Lean build or checked all theorem dependencies. Treat its formalization as a strong source of exact lemmas, not as independently reproduced verification.
+- The quarter condition on a primitive Pythagorean triangle has an explicit doubling parametrization: its Euclid parameters are (m=	au^2,n=2rs), where (r^2+s^2=	au^2) and (gcd(r,s)=1). Quarter triangles exist (e.g. ((49,1200,1201))); a one-triangle impossibility claim is false.
+- New elementary gcd profile for (k_a=gcd(ag,bc)), (k_b=gcd(bg,ac)), (k_c=gcd(cg,ab)):
+  [
+  egin{aligned}
+  k_a&=gcd(a,b)gcd(a,c)gcd(b,g)gcd(c,g),\
+  k_b&=gcd(a,b)gcd(b,c)gcd(a,g)gcd(c,g),\
+  k_c&=gcd(a,c)gcd(b,c)gcd(a,g)gcd(b,g).
+  end{aligned}
+  ]
+  The six pairwise gcd factors are pairwise coprime, so (k_ak_bk_c) is a square.
+- In a rank-one Kummer pattern, if one derived triangle is the quarter triangle, the pair relation on the other two reduces to
+  [
+  m_jm_k(m_j+n_j)(m_k+n_k)inmathbb Q^2.
+  ]
+  Equality of the three derived-triangle areas then gives
+  [
+  m_j(m_j+n_j)sim m_k(m_k+n_k),quad
+  n_j(m_j-n_j)sim n_k(m_k-n_k),quad
+  m_jn_j(m_j^2-n_j^2)sim2rs.
+  ]
+  Full derivation and hypotheses are in `docs/29_quarter_triangle_external_audit.md`.
+- **Correction log:** an initial calculation incorrectly treated (P_2+bg) as (k_2(m_2+n_2)^2) when (ac) is the odd reduced leg. The correct expression is (2k_2m_2(m_2+n_2)). This invalidates the earlier single-factor condition (2m_1(m_1+n_1)square), the consequent (m_1=2u^2), and the claimed same-parity restriction on (v_2(b),v_2(c)). Those claims have been withdrawn in docs/29. The corrected squareclass system remains open.
+- Next mathematical task: derive exact cross-gcd restrictions among the two non-quarter primitive parameter pairs from the fact that all six Pythagorean triangles share (a,b,c,d,e,f,g). Determine whether the matching squareclasses above force a descent or can be realized by a positive-dimensional family of abstract parameter data. Do not assume coprimality across the two parameter pairs.
+
