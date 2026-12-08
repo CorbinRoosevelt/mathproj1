@@ -2691,21 +2691,21 @@ Q_A=(UV+UW+VW,\ (U+V)(U+W)(V+W)),
 \]
 is a rational half of \(P_A\), hence is itself non-torsion. It is therefore a canonical explicit non-torsion point available on every master fibre; when \(E_A\) has rank one it is a natural generator candidate, although its 2-saturation must still be checked.
 
-**(b) \(E_{UV}(\mathbb Q)_{\rm tors}\cong C_2\times C_4\) for every primitive triple — derived here, novelty unclaimed.** The curve has full rational 2-torsion and
+**(b) \(E_{UV}(\mathbb Q)_{\rm tors}\cong C_2\times C_4\) for every primitive triple — a corollary of a published criterion, not a new classification theorem.** The curve has full rational 2-torsion and
 \[
 R=(UV,UV(U+V)),\qquad 2R=(0,0),
 \]
-so \(R\) has order four. Mazur's classification leaves only \(C_2\times C_4\) or \(C_2\times C_8\). In \(C_2\times C_8\), every point of order four is divisible by two. But \(R\notin2E_{UV}(\mathbb Q)\): the full-2-torsion Kummer criterion would require
+so it has a rational point of order four. Knaf–Selder–Spindler, *Four rational squares in arithmetic progressions and a family of elliptic curves with positive Mordell-Weil rank* (2020), Theorem 2, prove that for \(y^2=x(x+r)(x+s)\), \(0<r<s\), a rational point of order eight exists if and only if
 \[
-UV,\quad U(U+V),\quad V(U+V)
+r=a^4,\qquad s=b^4,\qquad a^2+b^2=c^2
 \]
-all to be rational squares. In particular \(UV\) would be a square; since \(\gcd(U,V)=1\), this forces \(U=a^2,V=b^2\). Then
+for positive integers \(a,b,c\). Applying this with \(r=U^2,s=V^2\), order eight would force \(U=a^2,V=b^2\), and then
 \[
 W^2=U^2+V^2=a^4+b^4,
 \]
-contradicting Fermat's theorem that \(x^4+y^4=z^2\) has no nonzero integer solutions. Thus \(C_2\times C_8\) is impossible and the torsion subgroup is exactly \(C_2\times C_4\).
+contrary to Fermat's theorem on \(x^4+y^4=z^2\). Thus there is no point of order eight. Since the curve has full rational 2-torsion and a point of order four, Mazur's classification gives exactly \(C_2\times C_4\).
 
-A targeted search found adjacent literature on the minus-sign family \(y^2=x(x-U^2)(x-V^2)\), and Cipollini's 2026 paper computes this \(C_2\times C_4\) torsion structure on selected plus-sign fibres. I did not find a source asserting the universal plus-sign statement above. The proof is elementary and no novelty claim is made.
+The earlier argument in this subsection that tried to exclude \(C_2\times C_8\) by showing the particular point \(R\) was not divisible by two was invalid: \(C_2\times C_8\) has order-four points that are not doubles. It is withdrawn. The corrected argument uses the published order-eight criterion. The family-specific conclusion is a short corollary of Knaf–Selder–Spindler's general theorem and Fermat's descent; it should not be presented as an independent novel torsion classification.
 
 **(c) Any nondegenerate rational point on \(C_{U,V,W}\) forces \(\operatorname{rank}E_{UV}(\mathbb Q)\ge1\).** Such a point gives
 \[
@@ -2882,17 +2882,17 @@ P_{ij}=(T^2,T y_i y_j)\in E_{ij}(\mathbb Q)
 \]
 has all three Kummer coordinates \(T^2,T^2+d_i^2,T^2+d_j^2\) square, hence lies in \(2E_{ij}(\mathbb Q)\).
 
-For \(E_{UV}\), the torsion group is \(C_2\times C_4\), as in §2.42. The same is true for \(E_{UW}\) and \(E_{VW}\): each has full rational 2-torsion and the rational order-four point
+For all three pair factors, the published Knaf–Selder–Spindler Theorem 2 gives the exact order-eight criterion. In \(E_{UV}\), order eight would force \(U=a^2,V=b^2\) and \(a^2+b^2\) square, contradicting \(W^2=a^4+b^4\) by Fermat's theorem on sums of two fourth powers. In \(E_{UW}\), order eight would force \(U=a^2,W=b^2\) and \(a^2+b^2=c^2\). Since \(W^2=U^2+V^2\), this gives
 \[
-R_{ij}=(d_i d_j,d_i d_j(d_i+d_j)),\qquad 2R_{ij}=(0,0).
+V^2=b^4-a^4=(b^2-a^2)(b^2+a^2)=c^2(b^2-a^2).
 \]
-The other two-torsion points on each \(E_{ij}\) are not divisible by two (one of their root differences is negative), so any rational order-eight point would have to halve one of the four halves of \((0,0)\). The halves with negative x-coordinate cannot themselves be halved. For the positive-x half \(R_{UW}\), the Kummer criterion would force \(UW\) to be a square; since \(\gcd(U,W)=1\), both \(U,W\) would be squares, and then \(V^2=W^2-U^2\) would be a nonzero difference of fourth powers equal to a square. Fermat's descent rules this out. The \(VW\) case is identical, and the \(UV\) case is excluded by \(W^2=U^2+V^2\) and Fermat's theorem on sums of two fourth powers. Thus there is no rational order-eight point, and Mazur's theorem gives \(E_{ij}(\mathbb Q)_{\rm tors}=C_2\times C_4\) in all three cases. Since \(P_{ij}\) is nonzero and 2-divisible, it is non-torsion.
+Thus \(a^2+(V/c)^2=b^2\) and \(a^2+b^2=c^2\). These two right-triangle relations produce a rational right triangle of square area: with \(x=a/b\), \(u=V/(bc)\), \(v=c/b\), we have \(u^2=1-x^2\), \(v^2=1+x^2\), so \(A=(v+u)/2,B=(v-u)/2\) satisfy \(A^2+B^2=1\) and \(AB/2=x^2/4\). Fermat's theorem that no rational right triangle has square area rules this out. The \(E_{VW}\) case is identical with \(U,V\) interchanged. Hence none of the three pair factors has order eight. Each has full rational 2-torsion and the rational order-four point
+\[
+R_{ij}=(d_i d_j,d_i d_j(d_i+d_j)),\qquad 2R_{ij}=(0,0),
+\]
+so Mazur's theorem gives \(E_{ij}(\mathbb Q)_{\rm tors}=C_2\times C_4\). Since \(P_{ij}\) is nonzero and 2-divisible, it is non-torsion.
 
-The point
-\[
-P_A=(T^2,y_Uy_Vy_W)\in E_A(\mathbb Q)
-\]
-also has trivial Kummer class. The three rational 2-torsion points of \(E_A\) are not divisible by two: for the two nontrivial difference conditions one would need \(U^2-V^2\) or \(V^2-U^2\) to be a square, again contradicting Fermat's difference-of-fourth-powers theorem; the third condition is negative. Thus \(E_A(\mathbb Q)_{\rm tors}=C_2\times C_2\), and \(P_A\) is non-torsion.
+No torsion classification of the candidate's \(E_A\)-projection is needed. Independently, \(E_A(\mathbb Q)\) has rank at least one for every primitive triple by the explicit non-torsion point in §2.42(a). This supplies the fifth rank contribution whether or not the candidate's particular projection \(P_A=(T^2,y_Uy_Vy_W)\) is torsion. I withdraw the previous claim that \(P_A\) is necessarily non-torsion based on an unproved \(C_2\times C_2\) torsion classification.
 
 The fifth projection is particularly useful. Under the quartic-to-cubic substitution above, the point
 \[
@@ -2922,7 +2922,11 @@ U^2V^2+U^2VW+UV^2W+UVW^2,\,
 (UV+UW)(UV+VW)(UW+VW)
 \right).
 \]
-Thus \(2E_B(\mathbb Q)_{\rm tors}=\langle R\rangle\), whose only finite nonzero \(x\)-coordinate is \(U^2V^2\). But \(x_B>0\), and \(x_B=U^2V^2\) would imply \(y_W^2=T^2\), contradicting \(y_W^2=T^2+W^2\). So \(P_B\) is non-torsion.
+Thus \(2E_B(\mathbb Q)_{\rm tors}\) contains the order-four points with \(x\)-coordinates \(U^2V^2\) and \(-U^2V^2\), as well as the relevant 2-torsion point. Its only positive finite \(x\)-coordinate is \(U^2V^2\). But
+\[
+x_B=U^2V^2\frac{T^2+W^2}{T^2}>U^2V^2,
+\]
+so \(P_B\) cannot be torsion. (The positivity comparison is important; the negative order-four coordinate must not be omitted.)
 
 We have proved the conditional but uniform statement
 \[
