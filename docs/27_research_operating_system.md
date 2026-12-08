@@ -514,3 +514,7 @@ When a curve has a finite abelian group action, test whether a rational elementa
 
 When computing inertia in a Galois cover obtained by lifting a base group action through a double cover, **do not identify inertia solely from the base stabilizer**. Evaluate the lift on the fiber above a fixed base point: the deck involution may have to be multiplied in (or removed) for the lift to fix a point. Record the fixed-point equation and the fiber multiplier. In this genus-five cover, the base reflection \(B\) has \(F=-1\) at its fixed points, so the actual inertia is \(\delta B\); over another branch value the actual inertia is \(\upsilon B\), not \(\delta\upsilon B\). This corrected the inertia vectors and therefore the character labels, while leaving the branch-value set unchanged.
 
+
+
+When importing a named arithmetic-geometric method, inspect its actual rank threshold and intermediate objects rather than paraphrasing it as “Chabauty applies.” Stoll's diagonal-genus-five method uses a 2-torsion covering collection and elliptic Chabauty on genus-one curves over quartic fields; its key threshold is rank \(<4\) on those curves, not rank \(<5\) on the original genus-five Jacobian. Record exactly which group, field, Selmer set, and rank condition the method requires.
+
