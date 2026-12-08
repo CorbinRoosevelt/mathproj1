@@ -180,3 +180,16 @@ The detailed calculations are in \`docs/26_finite_length_routes.md\`; this secti
 - **Per-fiber alternative to Chabauty (docs/26 §2.37):** over \(\mathbb Q(i)\), \(J(C_T)\sim E_A\times E_1^2\times E_2^2\), so its endomorphism algebra has dimension at least nine. Dem'yanenko–Manin therefore gives effective finiteness of a fixed fiber's \(C_T(\mathbb Q(i))\) whenever \(\operatorname{rk}J(C_T)(\mathbb Q(i))<9\), extending the rank range beyond Chabauty. The condition and the height constant are still fiber-dependent; no uniform cuboid exclusion follows yet. There is also a possible threshold obstruction: if a non-branch cuboid point has non-torsion images on all five rational elliptic factors, then the same decomposition forces rank at least 9 over Q(i), so the rank-<9 criterion would not apply on that fiber. Stoll states this rank contribution only as typical; the torsion exceptions remain to be checked.
 
 - **One-factor torsion exclusion (docs/26 §2.38):** for every rational point in the non-branch locus with \(0<r<1\), its image on \(E_1\) is non-torsion. The proof uses \(v_3(\kappa)>0\), nonsplit multiplicative reduction at 3, \(E_1(\mathbb Q)_{\rm tors}=C_4\times C_2\), and a local obstruction to lifting either order-four point. This proves one factor's rank contribution; because E1 and its -1 twist become isomorphic over Q(i), the E1-isotypic pair contributes at least rank 2 to J(Q(i)). Since the generic Jacobian rank over Q(i)(r) is zero, this forces a specialization rank jump of at least 2. It does not prove the rank-nine lower bound; the other four projections and the cuboid-to-nonbranch dictionary still need auditing.
+
+
+## Congruent-number configuration and common-twist rigidity (Dec 8, 2026)
+
+A positive configuration on a congruent-number curve is equivalent to a rational perfect cuboid; Asiryan, arXiv:2610.10643v1, attributes the converse to Paulsen–West, Proposition 3.1. The external Lean source TwistRigidity.lean gives an independent elementary descent proof of the twist-triviality step: if at least three of the four sums
+\[
+A^2+B^2,\quad A^2+C^2,\quad B^2+C^2,\quad A^2+B^2+C^2
+\]
+have one positive rational squareclass \(k\), and the fourth has squareclass \(1\) or \(k\), then \(k\) is a square. Thus no additional squareclass condition is needed when passing from a positive configuration to a rational cuboid.
+
+A corollary for the master genus-five fiber is that if \(U^2+V^2=W^2\) and the three quantities \(T^2+U^2,T^2+V^2,T^2+W^2\) share one positive squareclass, that class is trivial (docs/26 §2.47). This rules out a nontrivial *common* twist, not three independent twists.
+
+This is a structural equivalence and a useful cleanup of the twist bookkeeping, not a cuboid nonexistence result. The rank-at-least-two theorem and the quarter-free problem remain unchanged. The external Lean source contains no sorry/admit/axiom, but its introduction commit's CI was cancelled and later CI did not rebuild the unchanged file; the mathematical descent was audited manually, while the Lean build remains uncertified. Details and the sharpness warning (three face sums alone permit squareclass \(2\)) are in docs/29 §4.
