@@ -256,3 +256,32 @@ Also found:
 - Yuan Si, *Arithmetic constraints and covering curves for rational distances in a square* (Zenodo, Oct 25 2026), and *Gaussian-Field Reduction, Exact p-Adic Logarithms, and Unconditional Kernel Exclusions for the Rational-Distance Square Problem* (Zenodo v2, Nov 20 2026). These develop opposite-corner squareclasses, Gaussian models, congruent-number elliptic curves and p-adic restrictions. https://zenodo.org/records/23638745 ; https://zenodo.org/records/24410304
 
 Our condition (|s|in Q), (|s^2pm1|in Q) corresponds to rational products of opposite distances from (s) to ({pm1,pm i}), weaker than four individually rational distances. The relationship is adjacent, not yet shown equivalent. See docs/25 for the scope and novelty audit.
+
+
+## Twenty-third literature/archive check (Dec 8, 2026): finite-proof candidates
+
+### Yelle, arXiv:2602.00239v2
+
+Read the full 8-page PDF, not just the abstract. The triangular-remainder substitution
+\[
+r=a+b-c,\quad x=c-a,\quad y=c-b
+\]
+does correctly give \(r^2=2xy\). The three face-gluing equations are also correctly written as linear edge identifications. But the proposed flexible descent (§7.2) does not specify a forced divisibility recurrence or a strictly decreasing positive integer; the assertion that a maximal propagated gcd can be factored out to obtain a smaller configuration is not proved. The rigid subcase assumes primitive face triples and is not general. The Euler brick (44,117,240) explicitly satisfies the unrestricted face-gluing equations with triangular-remainder data
+\[
+(40,4,200),\quad(90,27,150),\quad(36,81,8).
+\]
+Thus local face gluing alone cannot be the obstruction; the body-diagonal condition must enter a valid descent. The v2 paper itself says it does not claim to resolve the problem.
+Source: https://arxiv.org/pdf/2602.00239
+
+### Peschmann, arXiv:2605.00573v1
+
+Read the full PDF. For the restricted Master-Hit family, the exact decomposition
+\[
+f_1=g_0^2(\xi^2+\eta^2),\quad
+g_0=\gcd(W_1U_2,U_1V_2),\quad
+\gcd(\xi,\eta)=1
+\]
+reduces the existence of a blocker to Conjecture E1: \(\xi^2+\eta^2\) is never a square. The stronger exponent-one blocker outside 29 canonical parameter expressions is Conjecture 4.1. Both remain conjectural; the exponent-one version is computationally verified on 151,575 fully factored Master-Hits. The paper explicitly says it does not prove the Master-Hit parametrization is exhaustive for all body cuboids (Remark 2.3). It also identifies the bottleneck for E1 as a height/discriminant estimate on the elliptic fibres (lines 727–764 of the PDF).
+Source: https://arxiv.org/pdf/2605.00573
+
+**Route assessment.** Conjecture E1 is a finite-dimensional Diophantine subproblem and worth retaining as a possible bounded algebraic route, but it is not yet a global route: (i) E1 is open, and (ii) Master-Hit coverage of all primitive cuboids is not established. Fixed-(m,n) Mordell–Weil enumeration is rejected as a global strategy because it leaves infinitely many fibres. The next admissible step would be a uniform height/discriminant theorem or a finite reduction to a fixed list of curves, together with a coverage theorem.
