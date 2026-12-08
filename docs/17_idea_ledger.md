@@ -215,3 +215,7 @@
 
 | 32 | Dec 8 | Function-field rank of the elliptic factors | use the Pythagorean parameter to turn the variable elliptic factors into explicit elliptic surfaces | \(E_1,E_2\) are Legendre pullbacks over \(\mathbb Q(r)\); their K3 surfaces have fibers \(I_2^4I_4^4\), so Shioda–Tate gives geometric generic rank \(\le2\); 2-descent classes lie in \(\langle-1,\kappa\rangle\) | P / fiber configuration and rank bound; generic MW groups not determined | apply Stoll's specialization-injectivity method to determine exact \(E_i(\mathbb Q(r))\); do not infer bounds on all specializations | high |
 
+
+
+| 33 | Dec 8 | Stoll orbit-rank preflight | check whether the known rational point forces the genus-five Jacobian rank to be at least five | the distinguished point above \(O\) has an 8-point \(A_{\rm diag}\)-orbit equal to the branch divisor; its images on four character elliptics are branch 2-torsion and on \(E_A\) are \(\pm T\) of order four; hence all five elliptic-factor images are torsion | P / orbit and torsion images determined | exploit the absence of Stoll's usual automatic rank lower bound, while recognizing that non-torsion Mordell–Weil generators must be obtained separately | high |
+
