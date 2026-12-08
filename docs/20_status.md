@@ -193,3 +193,8 @@ have one positive rational squareclass \(k\), and the fourth has squareclass \(1
 A corollary for the master genus-five fiber is that if \(U^2+V^2=W^2\) and the three quantities \(T^2+U^2,T^2+V^2,T^2+W^2\) share one positive squareclass, that class is trivial (docs/26 §2.47). This rules out a nontrivial *common* twist, not three independent twists.
 
 This is a structural equivalence and a useful cleanup of the twist bookkeeping, not a cuboid nonexistence result. The rank-at-least-two theorem and the quarter-free problem remain unchanged. The external TwistRigidity.lean and TwistTwo.lean files contain no sorry/admit/axiom, but the introduction commit's CI was cancelled and later CI did not rebuild the unchanged files; the mathematical descent was audited manually, while the Lean build remains uncertified. Details and the sharpness warning (three face sums alone permit squareclass \(2\)) are in docs/29 §4.
+
+
+### Fifth-quotient prior-art correction (Dec 8, 2026)
+
+Cipollini's arXiv:2609.14526v1 §3 explicitly uses the fifth quotient \(E_B:y^2=R(R+U^4)(R+V^4)\) on fibers \((80,33)\) and \((94,93)\), proving rank zero by higher \(2\)-isogeny descent and excluding the torsion points. The fifth quotient is therefore already a concrete rank-zero fiber tool. The eight terminal rank-one height/Kummer rows in that paper use other pairs of elliptic quotients; the rank of \(E_B\) on those eight rows is not reported. A rank-zero result there would give direct exclusions; rank one could add a height equation. The fact that the \(E_B\) Kummer coordinates are squares identically on \(C\) does not automatically give a new independent state restriction. See docs/26 §2.48.
