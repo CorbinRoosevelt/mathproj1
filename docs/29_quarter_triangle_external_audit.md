@@ -196,9 +196,11 @@ The condition is compatible with the elementary lower bound (v_2(P_2)ge v_2(c)+1
 
 This is a useful refinement: a rank-one configuration with quarter point (T_3) must choose the smaller-2-adic-valuation even edge as (c), and then satisfy two explicit cross-triangle square conditions. The cyclic cases (T_1,T_2) have their own parity orientation; they should be handled separately rather than assumed symmetric in the unique-odd-edge normalization.
 
-### 3.3 Parameter-level reduction of the coupled rank-one system
+### 3.3 Correct parameter-level reduction of the coupled rank-one system
 
-Continue with the same case (T_3=(cg,ab,ef)) quarter and (v_2(c)<v_2(b)). Write the primitive Pythagorean parameters of the other two derived triangles as
+**Correction to the first draft of this section:** the earlier draft incorrectly wrote (P_2+bg=k_2(m_2+n_2)^2) when the odd reduced leg of (T_2) is (ac). In fact (P_2=df+ac=2k_2m_2^2), so (P_2+bg=2k_2m_2(m_2+n_2)). The earlier claimed reduction to a single condition (2m_1(m_1+n_1)) square, and the conclusions (m_1=2u^2), (m_1+n_1=v^2), (n_1(m_1-n_1)sim rs), are withdrawn. The corrected calculation follows.
+
+Assume (T_3=(cg,ab,ef)) is the quarter triangle and (v_2(c)<v_2(b)). Parameterize the other two primitive derived triangles by
 [
 egin{aligned}
 T_1=(ag,bc,de):quad&
@@ -209,139 +211,79 @@ ac=k_2(m_2^2-n_2^2),quad bg=2k_2m_2n_2,quad
 df=k_2(m_2^2+n_2^2).
 end{aligned}
 ]
-Here (m_i>n_i>0) are coprime of opposite parity. The orientation of (T_2) is as displayed because (v_2(c)<v_2(b)), so (ac/k_2) is its odd reduced leg.
-
-For the quarter triangle (T_3), the doubling parametrization gives coprime opposite-parity (r>s>0), (	au^2=r^2+s^2), with
+The orientation of (T_2) is as displayed because (ac/k_2) is its odd reduced leg. Let (r>s>0) be coprime of opposite parity, with (	au^2=r^2+s^2), for the quarter triangle:
 [
-cg=k_3(r^2-s^2)^2,qquad
-ab=4k_3rs	au^2,qquad
+cg=k_3(r^2-s^2)^2,quad
+ab=4k_3rs	au^2,quad
 ef=k_3(	au^4+4r^2s^2).
 ]
-Equivalently its Euclid parameters are (m_3=	au^2, n_3=2rs).
 
-Now substitute these parameterizations into the two Kummer pair conditions (Kpair):
+For each triangle put (P_i=H_i+V_i) and (R_i=P_i+U_i), where (U_i,V_i) are its displayed legs and (H_i) its hypotenuse. Then
 [
 egin{aligned}
-P_1&=k_1(m_1+n_1)^2,&
-R_1&=2k_1m_1(m_1+n_1),\
-P_2&=2k_2m_2^2,&
-R_2&=k_2(m_2+n_2)^2.
+P_1&=k_1(m_1+n_1)^2,& R_1&=2k_1m_1(m_1+n_1),\
+P_2&=2k_2m_2^2,& R_2&=2k_2m_2(m_2+n_2).
 end{aligned}
 ]
-The first condition (P_1P_2/(2k_3)inmathbb Q^2) is equivalent to
+The two pair-Kummer conditions (Kpair) are therefore:
+- (P_1P_2/(2k_3)) is a square. Its squareclass is (k_1k_2/k_3), which is automatically trivial because (k_1k_2k_3) is a square by (G').
+- (k_3R_1R_2) is a square. Since (k_1k_2k_3) is a square, this reduces exactly to
 [
-k_1k_2k_3inmathbb Q^2,
+oxed{m_1m_2(m_1+n_1)(m_2+n_2)inmathbb Q^2.}
+	ag{P'}
 ]
-which is automatic from the exact gcd identity (G'). The second condition (k_3R_1R_2inmathbb Q^2) reduces exactly to
-[
-oxed{2m_1(m_1+n_1)inmathbb Q^2.}
-	ag{P}
-]
-All dependence on the (T_2) parameters cancels. This is a striking simplification, but (P) alone is possible: the quarter-triangle file gives ((m,n)=(8,1)) as an example where (2m(m+n)) is square. It is only the conjunction with the additional square (mn) that is ruled out by its theorem Q2.
+Thus the Kummer pair relation couples the two non-quarter parameter pairs; it does not single out one of them.
 
-There is one more cross-triangle relation from the fact that all three derived triangles have the same area (abcg/2=Ns^2). For (T_1),
+All three derived triangles have the same area (abcg/2). Consequently
 [
-Nsim m_1n_1(m_1^2-n_1^2).
+egin{aligned}
+N&sim m_1n_1(m_1^2-n_1^2),\
+N&sim m_2n_2(m_2^2-n_2^2),\
+N&sim 2rs.
+end{aligned}
+	ag{Area}
 ]
-Condition (P), with (gcd(m_1,m_1+n_1)=1) and (m_1+n_1) odd, forces
+Write (A_i=m_i(m_i+n_i)) and (B_i=n_i(m_i-n_i)). Then (P') says (A_1A_2) is a square, so (A_1sim A_2). The two area identities imply (A_1B_1sim A_2B_2), hence
 [
-m_1=2u^2,qquad m_1+n_1=v^2
+oxed{A_1sim A_2,qquad B_1sim B_2,qquad A_1B_1sim2rs.}
+	ag{P''}
 ]
-for coprime positive integers (u,v) (after absorbing the square part). For the quarter triangle (T_3),
-[
-Nsim m_3n_3(m_3^2-n_3^2)sim 2rs.
-]
-Equating these squareclasses and using (m_1+n_1=v^2) gives
-[
-oxed{n_1(m_1-n_1)sim rs}
-	ag{A}
-]
-in (mathbb Q^*/mathbb Q^{*2}).
+Equivalently, the two non-quarter primitive Pythagorean parameter pairs have matching squareclasses in both the (m(m+n)) and (n(m-n)) factors, and their common product has squareclass (2rs).
 
-Thus the rank-one-plus-quarter hypothesis has been reduced, in this orientation, to:
-- the quarter parameters (r,s) with (	au^2=r^2+s^2);
-- (m_1=2u^2, m_1+n_1=v^2), with (gcd(m_1,n_1)=1);
-- the squareclass matching (A);
-- the exact edge/diagonal compatibility equations and gcd profiles.
+This is the actual reduced arithmetic target. I do not know whether (P'') plus the cross-gcd restrictions of the shared cuboid forces a contradiction. In particular, no coprimality between factors belonging to different Pythagorean triangles has been proved.
 
-I do not yet know whether (A) plus the cross-gcd restrictions forces a contradiction. The missing step is now quite specific: control the common prime support of (n_1(m_1-n_1)) and (rs), using the fact that both parameter pairs arise from the same cuboid. If they were coprime, (A) would force both products to be squares; but that coprimality has **not** been proved and must not be assumed.
+### 3.4 Cyclic form and exact 2-adic information
 
-### 3.4 Cyclic interpretation: one odd-numerator triangle is singled out
-
-The preceding calculation is not special to the label (T_3). Let
+The preceding calculation is cyclic. If any one derived triangle (T_i) is the quarter triangle, the other two triangles have primitive Euclid parameter pairs ((m_j,n_j)), ((m_k,n_k)). Exactly one of their numerator legs is odd after primitive reduction; the other is even. Their pair-Kummer conditions and the square identity (k_ak_bk_cinmathbb Q^2) give
 [
-T_a=(ag,bc,de),quad T_b=(bg,ac,df),quad T_c=(cg,ab,ef),
+oxed{m_jm_k(m_j+n_j)(m_k+n_k)inmathbb Q^2.}
 ]
-with scales (k_a,k_b,k_c). In a primitive cuboid with (a) odd, (b,c) even, the 2-adic valuations (v_2(b)) and (v_2(c)) are unequal: otherwise the two legs (bg,ac) (or (cg,ab)) of the corresponding derived Pythagorean triangle would both have the same parity after primitive reduction.
-
-If one (T_i) is the quarter triangle, its numerator leg must be odd after primitive reduction. If (T_i) is one of the even-edge triangles, this forces it to be the one whose edge has the smaller 2-adic valuation. Among the other two derived triangles, exactly one then has odd reduced numerator (e g/k_j); call it (T_j), and call the remaining one (T_k). Their Euclid parametrizations have the two orientations
+Equality of their areas and the quarter-triangle area then gives
 [
-egin{array}{c|c|c|c}
-&	ext{numerator leg}&	ext{other leg}&	ext{hypotenuse}\
-T_j&k_j(m^2-n^2)&2k_jmn&k_j(m^2+n^2)\
-T_k&2k_kM N&k_k(M^2-N^2)&k_k(M^2+N^2).
-end{array}
+oxed{
+m_j(m_j+n_j)sim m_k(m_k+n_k),quad
+n_j(m_j-n_j)sim n_k(m_k-n_k),quad
+m_jn_j(m_j^2-n_j^2)sim2rs.
+}
 ]
-Thus for (P_j=H_j+V_j), (R_j=P_j+U_j), and similarly (P_k,R_k),
-[
-P_j=k_j(m+n)^2,quad R_j=2k_jm(m+n),qquad
-P_k=2k_kM^2,quad R_k=k_k(M+N)^2.
-]
-The two pair-Kummer conditions, after using the squarefree area invariant and (k_ak_bk_cinmathbb Q^2), reduce exactly to
-[
-oxed{2m(m+n)inmathbb Q^2.}
-]
-The other primitive parameter pair (M,N) cancels. The proof is the same multiplication of squareclasses as in §3.3 and is invariant under cyclic permutation of the three edges.
+These are necessary conditions for the rank-one-plus-quarter case in each cyclic orientation.
 
-The quarter triangle has smaller parameters (r,s) and area squareclass (2rs). The singled-out odd-numerator triangle has area squareclass (m n(m^2-n^2)). Therefore every rank-one configuration with a quarter point yields
+There is a modest 2-adic consequence. Since (m_j+n_j) and (m_k+n_k) are odd, the first square condition forces
 [
-m=2u^2,quad m+n=v^2,quad
-oxed{n(m-n)sim rs.}
+v_2(m_j)+v_2(m_k)equiv0pmod2.
 ]
-This is the common arithmetic core of all three cyclic cases. It is not a contradiction by itself. It identifies the next genuine bottleneck: derive a restriction on the common prime support of (n(m-n)) and (rs) from the shared cuboid variables. Do not assume the two products are coprime.
-
-### 3.5 A new 2-adic consequence of the area-squareclass match
-
-The relation (n(m-n)sim rs) has an immediate parity consequence that is easy to miss.
-
-The singled-out non-quarter triangle has (m=2u^2) and (n,m-n) odd. Hence
+Thus (m_j,m_k) have the same parity of 2-adic valuation. Because each Euclid pair has opposite parity, the even parameter in the two non-quarter pairs is either both (m)'s or both (n)'s. The area-squareclass equality forces those two even parameters to have the same valuation parity. More precisely, that parity is
 [
-v_2(n(m-n))=0.
+v_2(N)equiv1+v_2(rs)pmod2.
 ]
-Since squareclasses have the same valuation parity, (v_2(rs)) must be even. But (r,s) are coprime of opposite parity, so (rs) is even and therefore
-[
-oxed{v_2(rs)ge2.}
-]
-The even leg of the quarter triangle is (4rs	au^2), with (	au) odd, so its 2-adic valuation is
-[
-2+v_2(rs)ge4,qquad 2+v_2(rs)equiv0pmod2.
-]
+This is a relation among the primitive triangle parameters, not a proved restriction that (v_2(b)) and (v_2(c)) have the same parity.
 
-Translating back to the original even edges gives a necessary condition for **any rank-one configuration**:
-[
-oxed{v_2(b)equiv v_2(c)pmod2,qquad v_2(b)
-e v_2(c).}
-	ag{2-adic rank-one filter}
-]
-More precisely:
-- If the quarter triangle is (T_a=(ag,bc,de)), then
-  [
-  v_2(b)+v_2(c)=2+v_2(rs)ge4
-  ]
-  is even. Here (k_a=gcd(ag,bc)) is odd.
-- If it is (T_b=(bg,ac,df)), then
-  [
-  v_2(c)-v_2(b)=2+v_2(rs)ge4.
-  ]
-- If it is (T_c=(cg,ab,ef)), then
-  [
-  v_2(b)-v_2(c)=2+v_2(rs)ge4.
-  ]
+For completeness, the quarter triangle's even leg is (4k_i rs	au^2). Thus its exact edge-valuation translation is:
+- quarter (T_a=(ag,bc,de)): (v_2(b)+v_2(c)=2+v_2(rs)), since (k_a) is odd;
+- quarter (T_b=(bg,ac,df)): (v_2(c)-v_2(b)=2+v_2(rs));
+- quarter (T_c=(cg,ab,ef)): (v_2(b)-v_2(c)=2+v_2(rs)).
 
-The unequal-valuation fact (v_2(b)
-e v_2(c)) already follows from (b^2+c^2=f^2): equal valuations would make (v_2(f^2)) odd. Thus the new content is that their valuations must have the **same parity**, with a stronger gap when the quarter point is on an even-edge triangle.
-
-This does not rule out a perfect cuboid or even a rank-one configuration in every 2-adic class. It does give a clean local filter: if a hypothetical cuboid has (v_2(b)) and (v_2(c)) of opposite parity, its congruent-number configuration cannot have rank one. The external project already proves rank at least two by a different route; this is an independently derived Kummer/quarter-triangle consequence, not a new proof of the global problem.
+These are exact identities under the indicated quarter orientation, but by themselves they do not give a contradiction or a uniform exclusion.
 
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
