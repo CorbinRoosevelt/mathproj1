@@ -399,3 +399,15 @@ Sources:
 - AMRAL Radical-FDRS R4: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/files/Perfect_Cuboid_Radical_FDRS_R4_Conic_Elliptic_FiveFactor_Decomposition.md
 - AMRAL Radical-FDRS overview: https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/
 
+
+
+### Genus-five decomposition prior art and elliptic-Chabauty methods
+
+The five-elliptic decomposition is a known phenomenon, not a new general theorem.
+
+- Andrew Bremner, “Some special curves of genus 5,” *Acta Arithmetica* 79 (1997), 41–51, DOI [10.4064/aa-79-1-41-51](https://doi.org/10.4064/aa-79-1-41-51). For curves that are intersections of three diagonal quadrics in \(\mathbb P^4\), the Jacobian is isogenous to a product of five elliptic curves. The present \(C_T\) has a different explicitly exhibited \(D_8\times C_2\)-type and order-32 symmetry structure; it has not been shown to be a diagonal genus-five curve.
+- Michael Stoll, “Diagonal genus 5 curves, elliptic curves over \(\mathbb Q(t)\), and rational diophantine quintuples” (2018), https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf. Stoll uses the five-elliptic isogeny, a large rational 2-torsion subgroup, étale double covers, and elliptic-curve Chabauty. He notes that for a typical rational point on a diagonal genus-five curve, the five elliptic factors acquire positive rank, so ordinary Chabauty is often unavailable. This is a promising methodological analogue, not a direct theorem for \(C_T\).
+- A separate AI-generated archive, https://github.com/weiqi-kids/perfect-cuboid-problem, studies a different joint genus-five system \(e^2=5q^4-16q^2+20,\ g^2=5q^4+20\) and related genus-two quotients. No birational equivalence with \(C_T\) was found; its calculations are a lead, not independent certification.
+
+The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-elliptic character decomposition of \(J(C_T)\). The immediate comparison with Stoll is therefore the exact kernel of the isogeny to the five elliptic factors and the associated covering collection. The fact that the factors are elliptic is not sufficient by itself to import Stoll's method.
+
