@@ -156,7 +156,7 @@
 
 **R12 (Dec 8), correction after primary-source audit.**
 - Read Peschmann arXiv:2604.28072v1, Theorem 2.4 and proof. Master-tuple coverage is proved, not open.
-- For primitive brick (44,117,240), the master tuple (121,4,64,25) has U1=14625, U2=3471, g=gcd(U1,U2)=39; the primitive brick is (U1U2/g,V1U2/g,U1V2/g). This explicitly corrects our prior false assertion that the Euler brick was outside the parametrization.
+- For primitive brick (44,117,240), the master tuple (11,2,8,5) has U1=14625, U2=3471, g=gcd(U1,U2)=39; the primitive brick is (U1U2/g,V1U2/g,U1V2/g). This explicitly corrects our prior false assertion that the Euler brick was outside the parametrization.
 - Therefore Conjecture E1, if proved for all master tuples, would be a global obstruction to every perfect cuboid. The exponent-one refinement is unnecessary; the basis blocker/E1 statement suffices.
 - The odd-edge gcd-product identity is not a global coverage target; it forces the special subcase g=1 and is false for general primitive Euler bricks.
 - New Dec 1 preprint Yi Yu, Zenodo 10.5281/zenodo.24702719, claims a prime-cofactor inequality p≤m² for every prime-power divisor p^k||N of each edge (N=a for odd edge, a/2 for even). This is a global necessary condition but not a uniform bound; full proof not yet audited.
