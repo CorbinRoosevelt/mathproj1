@@ -103,3 +103,16 @@ A new auxiliary arithmetic bound: over the Pythagorean function field \(\mathbb 
 
 
 The distinguished rational point \(P_0\) on \(C_T\) has an eight-point orbit equal to the branch divisor of \(C_T\to E_A\). Its images on the four non-\(E_A\) character elliptics are branch 2-torsion, and its images on \(E_A\) are \(\pm T\) of order four. Hence the orbit contributes only torsion to all five elliptic factors; Stoll's generic rank-\(\ge5\) orbit obstruction does not apply automatically. Details in docs/26 §2.21.
+
+
+The four canonical twist classes left open in §2.19 are now determined by the local expansion at the rational point above \(O\):
+\[
+(d_0,d_1,d_2,d_3,d_4)\equiv(-\kappa,-1,-1,-\kappa,1)
+\]
+in rational squareclasses. Thus the canonical model is the explicit intersection
+\[
+X_1^2-X_2^2-4\kappa^3X_0^2=0,\quad
+\kappa X_3^2-X_2^2-4\kappa X_0^2=0,\quad
+X_4^2+X_2^2-4\kappa^2X_0^2=0.
+\]
+See docs/26 §2.22 for the local-parameter derivation.
