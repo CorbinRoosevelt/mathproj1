@@ -211,3 +211,7 @@
 
 | 31 | Dec 8 | Audit inertia elements over the five branch values | distinguish base stabilizers from actual stabilizers on the double cover | at a fixed base point, \(B\) has \(F=-1\), so \(\delta B\), not \(B\), fixes the lifted points; similarly \(\upsilon B\), not \(\delta\upsilon B\), is inertia over \(t=2\) | P / explicit fiber-coordinate fixed-point check; previous inertia list withdrawn | use the corrected inertia vectors in all character and diagonal-model calculations | high |
 
+
+
+| 32 | Dec 8 | Function-field rank of the elliptic factors | use the Pythagorean parameter to turn the variable elliptic factors into explicit elliptic surfaces | \(E_1,E_2\) are Legendre pullbacks over \(\mathbb Q(r)\); their K3 surfaces have fibers \(I_2^4I_4^4\), so Shioda–Tate gives geometric generic rank \(\le2\); 2-descent classes lie in \(\langle-1,\kappa\rangle\) | P / fiber configuration and rank bound; generic MW groups not determined | apply Stoll's specialization-injectivity method to determine exact \(E_i(\mathbb Q(r))\); do not infer bounds on all specializations | high |
+
