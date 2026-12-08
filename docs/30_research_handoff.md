@@ -475,3 +475,128 @@ Do not begin by extending a finite list of excluded fibers. First revalidate the
 5. Preserve the distinction between proved theorem, source-level Lean formalization, successful build/CI, finite computation, conditional implication, and conjecture.
 
 The project's actual global bottleneck is uniform compression of unbounded arithmetic data. Any proposed route should state exactly which unbounded quantity it controls and why the control is uniform.
+
+## 13.7 A second, distinct genus-five curve: the master Pythagorean fiber
+
+**Do not conflate the two genus-five curves.** The curve C_T in §§2.11–2.37 is the auxiliary order-four Kummer cover used in the Stoll/Chabauty analysis. The curve C_{U,V,W} in §§2.38–2.48 is the master Pythagorean fiber used in Cipollini's height/Kummer sieve. They are different constructions, with different maps, elliptic factors, and rank statements.
+
+For a primitive Pythagorean triple U,V,W, the master fiber is:
+```
+C_{U,V,W}: y_U^2=T^2+U^2,
+             y_V^2=T^2+V^2,
+             y_W^2=T^2+W^2.
+```
+Its Jacobian has five elliptic quotient factors:
+```
+J(C_{U,V,W}) ~_Q E_UV × E_UW × E_VW × E_A × E_B,
+E_ij: y^2=x(x+d_i^2)(x+d_j^2),
+E_A:  y^2=(x+U^2)(x+V^2)(x+W^2),
+E_B:  y^2=x(x+U^4)(x+V^4).
+```
+The fifth factor E_B is the elliptic quotient of the genus-two triple branch. It is 2-isogenous to:
+```
+E_*: y^2=x(x+(2UV)^2)(x+W^4).
+```
+This is an alternate model of the same rank, not a sixth independent factor.
+
+**Generic rank facts and the pointwise rank-five obstruction.** The current audit records:
+- E_A has generic rank one over Q(t), with a known non-torsion section.
+- E_UV has generic rank zero over Q(t), although its geometric rank is two.
+- E_UW, E_VW, and E_B have geometric generic rank zero by Shioda–Tate.
+- Hence J(C_{U,V,W}) has arithmetic generic rank one over Q(t), rank two over Q(i)(t), and geometric generic rank four.
+
+A nondegenerate rational point with T>0 forces positive rank on all five specialized factors. For the three pair factors, the point is 2-divisible and the published order-eight criterion plus Fermat's descent rules out torsion. The fifth projection to E_B is 2-divisible and non-torsion by the exact C2 × C8 torsion analysis; equivalently, the isogenous E_* projection is non-torsion. The E_A factor has a known non-torsion point on every primitive fiber, independently of whether the candidate's own projection is torsion.
+
+The resulting uniform conditional statement is:
+```
+If C_{U,V,W}(Q) has a point with T>0, then
+rank J(C_{U,V,W})(Q) >= 5 = genus(C_{U,V,W}).
+```
+Thus classical Chabauty–Coleman on the full genus-five Jacobian cannot exclude a fiber that actually contains a candidate. This does not rule out elliptic Chabauty, quadratic Chabauty, covering methods, or p-adic height sieves. The strategic opportunity is simultaneous specialization rank jumps in four generically rank-zero factors; whether the five p-adic height constraints are independent is open. Full proof and prior-art caveats: docs/26_finite_length_routes.md §2.44 and docs/28_route_map.md.
+
+## 13.8 Fifth quotient, fourth pair descent, and height dependence
+
+The fifth quotient is not merely a theoretical model. Cipollini explicitly uses E_B for rank-zero exclusions at (m,n)=(80,33) and (94,93). The eight rows
+```
+(38,29), (41,18), (64,49), (64,55),
+(73,64), (74,3), (92,13), (100,59)
+```
+remain the target for rigorous E_B/E_* rank or 2-Selmer upper bounds. Their ranks were not certified in the audited project state. The companion scripts must be checked before counting a fifth Kummer condition as independent of the existing full-five descent.
+
+The fourth square-distance map is explicit: a nondegenerate solution for (U,V,W) produces one for (2UV,W^2). This is the square-distance form of the 2-isogeny to E_*, so it is a useful additional pair-curve attack but not an independent elliptic rank factor. See §4 and docs/26 §§2.46–2.47 for formulas and degeneracy obligations.
+
+All five elliptic maps pull back the identity divisors to linearly equivalent divisors: four to D_infinity, and E_B to D_0, with
+```
+div(T) = D_0 - D_infinity.
+```
+Consequently the five pulled-back height functions differ by bounded terms on a fixed fiber. The local correction for the fifth-versus-pair comparison is minus log absolute value of T(P), plus O_v(1). This makes the fifth map eligible for the height framework, but it does not automatically create an independent p-adic equation. One needs a certified rank-one specialization and a genuine independence argument; no uniform height constant in the triple parameters is known.
+
+## 13.9 Cipollini tail estimate: what is audited and what is not
+
+Cipollini's 968-fiber continuation is a bounded-family result (in addition to Peschmann's 1,072-fiber master-tuple reduction, under the papers' accounting); it does not settle fibers with larger parameters. The p-adic height-sieve tail estimate is load-bearing and must not be accepted or rejected by slogan.
+
+The later audit sharpens the status:
+- For the specific fiber (m,n)=(71,64), a local-analytic derivation of the all-order coefficient bound has been checked against Bianchi–Padurariu's published local expansion argument. An independent public audit repository reports rebuilt ranks, generators, saturation, height coefficients, local charts, Kummer states, and disk certificates. We inspected its method note and logs but did not rerun its Sage computations, and it has not had specialist review.
+- The same-point logic coupling Kummer classes, bad-prime height targets, and good-prime residue disks has been audited for that fiber. The conditions are computed from one point and one sign lift, not from unrelated supersets.
+- The geometric local-ramification argument is uniform for admissible Pythagorean triples. A simple sufficient condition at a good ordinary prime p >= 11 is:
+```
+v_p(alpha_UV) >= -4 and v_p(alpha_A) >= -4.
+```
+If these valuations hold, the Bianchi–Padurariu coefficient estimate gives the required degree-22 truncation modulo p^20. This is a conditional uniform lemma; it has not been verified for every fiber/prime in Cipollini's package.
+- The companion archive has a reproducibility issue: closure manifests for (87,40) and (99,28) were reported missing. This is a rerunability defect pending repair, not proof that the claimed exclusions are false.
+
+The audit therefore supports a substantial single-fiber case study and isolates a uniform sufficient condition, but it does not independently certify the full 968-fiber theorem or its tail estimate on every fiber. Details: docs/26 §§2.38–2.41 and the linked external audit.
+
+## 13.10 Foundational funnel: exact bounded frontier and code map
+
+The foundational computation is a separate branch of the project from the genus-five rank/height work. docs/01_verification_report.md records a from-scratch rebuild using PARI/GP 2.15.4 via cypari2, eclib/mwrank, SymPy, and the repository's own local-solvability code. Its reported funnel for c_j <= 60 is:
+- 1,705 locally soluble twist classes;
+- 1,201 killed by the Fermat layer;
+- 420 killed by level-2 descent (empty Selmer set);
+- 72 killed by the mirror certificate;
+- 12 open classes/orbits remain.
+
+The 12 listed open representatives/orbits are:
+```
+17/15 orbit:
+(1,17,15), (2,15,17), (15,34,1),
+(17,30,2), (30,1,34), (34,2,30)
+35/37 orbit:
+(3,35,37), (6,37,35)
+41 orbit:
+(5,41,1), (10,1,41), (41,2,10)
+remaining:
+(59,41,31)
+```
+The extra mirror exclusion (33,41,23) is explicitly flagged in docs/01 as needing an independent check. The symbolic Kummer description of E_s[8] is proved for all parameters in the report. The non-isogeny theorem is treated as proved in docs/10 and independently verified in docs/12; the latter's final addenda close the earlier intermediate caveats. The unramified rational-curve result is in docs/03; docs/12 says its numerical/arithmetic inputs were checked, while some group-theoretic steps were re-read rather than independently reconstructed. Keep that verification boundary visible.
+
+The executable architecture is:
+- cuboid/: arithmetic in Q(i), local solvability, Fermat layer, level-2 descent, mirror certificate.
+- scripts/run_funnel.py: full twist-class funnel; results/funnel60.json is the documented c_j <= 60 record.
+- scripts/level8_centralizer.py, scripts/kummer8_symbolic.py, scripts/degree_one_curves.py: structural/symbolic checks.
+- scripts/verify/: independent verification scripts for theorems and inputs.
+- tests/: local solver vs brute force and point/layer consistency.
+- results/: JSON and compressed shell-search records. Large result files are data artifacts; inspect their generating scripts and metadata before interpreting them.
+
+README lists PARI/GP + cypari2, eclib/mwrank, and SymPy, and says to run with PYTHONPATH=.. There is no pinned Python requirements/lock file in the current tree. The Lean project in this repository is only a minimal Mathlib scaffold (Mathproj/Basic.lean, Mathproj.lean); the external yachi/lean-playground is a separate research lead and has not been independently built in this project. Do not conflate external Lean source review with a local Lean build or CI pass.
+
+## 13.11 Status hierarchy, historical corrections, and how to read this handoff
+
+Use this order when sources appear to conflict:
+1. docs/20_status.md is the current summary, but inspect the detailed derivation it cites.
+2. docs/26_finite_length_routes.md contains the latest genus-five/master-fiber calculations and corrections; it includes explicit withdrawals of earlier false claims.
+3. docs/12_theoremD_verification.md contains later addenda that supersede its own earlier interim verdicts and close the stated Theorem D verification inputs.
+4. docs/01_verification_report.md is foundational, but its initial discussion predates later addenda; read its final addenda and cross-check docs/12.
+5. docs/27_research_operating_system.md, docs/28_route_map.md, and docs/29_quarter_triangle_external_audit.md preserve method, literature, and external-source caveats.
+6. docs/02_literature.md, docs/16_failure_modes_filter.md, and docs/17_idea_ledger.md preserve prior art, failed mechanisms, and research history.
+
+Important status boundaries:
+- The perfect-cuboid problem remains open; no example or nonexistence proof is established.
+- The current framework's SC statement concerns a uniform upper bound on twist-prime support. It is a diagnosis/reformulation for the methods surveyed, not a theorem that every conceivable proof must pass through SC.
+- The Lang + Stoll–Testa/Kani Q7.5 route is conditional and does not decide existence.
+- Function-field generic rank, geometric generic rank, and specialized rational rank are different quantities. Specialization can jump.
+- A Lean source scan is not a successful build; a successful build is not automatically CI evidence; finite computations are not uniform theorems.
+- External papers' claims, external code, and this repository's independent checks must be labelled separately.
+- The external congruent-number/quarter-triangle project is a distinct but relevant route. Asiryan's published rank-at-least-two theorem is stated unconditionally in the paper; the external Lean repository's alternative Kummer branch still has an open QuarterFree hypothesis. Do not confuse the paper's theorem with that incomplete formalization.
+
+**Snapshot and reading rule.** This handoff is a navigation document, not a substitute for the source proofs. Sections 13.1–13.11 are the current-state supplement and take precedence over older chronological route summaries in §§1–12 if wording differs. For a new session, read this document first, then follow the read-in order in §2 and inspect the source files relevant to the chosen claim. Revalidate the branch head and CI before making new assertions.
