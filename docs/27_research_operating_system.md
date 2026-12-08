@@ -8,9 +8,9 @@ Optimize two things together:
 1. Mathematical progress toward deciding the perfect-cuboid problem.
 2. The efficiency and reliability of the research process that seeks that progress.
 
-Do not optimize activity, page count, number of ideas, computations, or apparent novelty. Optimize the quality of the next research decision and the amount of independently checkable knowledge gained per unit of effort.
+Do not optimize activity, page count, number of ideas, computations, speed, or apparent novelty. The aim is sound mathematical judgment over time: make progress, learn what matters, and use effort responsibly. This is not a numerical objective and must not become one. Do not invent scores, benchmarks, or proxy measures of intelligence. If a heuristic starts distorting judgment, suspend or revise it.
 
-This is a practical protocol, not a claim that research can be reduced to a numerical score. Use judgment; do not invent precision by assigning arbitrary weights.
+Efficiency is not synonymous with choosing the cheapest task. Some important mathematics requires sustained exploration before a decisive test is available. Balance quick diagnostics with deep work, foundational work, and exploratory detours whose potential value is real but uncertain.
 
 ## Read-in order for a new research session
 
@@ -52,7 +52,7 @@ Do not assume the currently named bottleneck is fundamental. Periodically challe
 
 ### 3. Generate genuinely different approaches
 
-Use several independent starting points rather than making many cosmetic variations of one idea:
+When the problem is stuck, deliberately widen the search beyond nearby reformulations. Use several independent starting points rather than making many cosmetic variations of one idea. This is a prompt for breadth, not a quota: do not force a fixed number of approaches when one promising line deserves careful development.
 - intrinsic structure of the mathematical objects;
 - known theorems and their missing hypotheses;
 - consequences of assuming a solution exists;
@@ -64,6 +64,8 @@ Cluster related ideas by their underlying mechanism. Ten parametrizations that a
 
 ### 4. Choose the next task by decision value
 
+Decision value is an aid to judgment, not the sole admissible source of value. Foundational lemmas, conceptual understanding, tool-building, and exploratory work can be worthwhile even when their immediate decision consequence is uncertain. Be explicit about that uncertainty rather than pretending every task has a crisp near-term payoff.
+
 Before starting substantial work, answer:
 
 1. What concrete mathematical or strategic uncertainty does this task resolve?
@@ -72,11 +74,13 @@ Before starting substantial work, answer:
 4. If the result is negative, what reusable knowledge remains?
 5. What other task might be more valuable to do first?
 
-Prefer high-information, low-cost tests; reusable lemmas; work that unlocks multiple branches; and tasks that distinguish between competing hypotheses. Do not automatically choose the task with the largest possible theorem.
+Prefer high-information, low-cost tests when they are available; also make room for reusable lemmas, work that unlocks multiple branches, and sustained investigations with credible upside. Do not automatically choose the cheapest task or the task with the largest possible theorem.
 
 Consider impact, plausibility, information value, cost, reusability, dependencies, and prior-art risk qualitatively. Do not manufacture numerical scores. A cheap literature check or counterexample test can dominate a lengthy derivation.
 
 ### 5. Pre-register the approach
+
+Use the ledger in proportion to the commitment: a substantial branch deserves a prediction and review/stop conditions; a quick exploratory calculation does not need paperwork. Avoid turning the ledger into a gate that prevents curiosity.
 
 Before substantial computation, add an idea-ledger row with:
 - precise proposed statement and intended implication;
@@ -166,7 +170,7 @@ Absence from this repository or a keyword search is not evidence of novelty. Rec
 
 ## Stop, redirect, or continue
 
-Stop or redirect a branch when:
+A stop condition is a prompt to reassess, not an automatic guillotine. Stop or redirect a specific mechanism when:
 - its key symmetry, identity, or lifting condition fails;
 - its output is equivalent to the original obstruction with no imported theorem;
 - the required estimate is per-instance while the problem needs uniformity;
@@ -179,7 +183,18 @@ Do not stop merely because an idea is difficult. If the direction has high poten
 
 Sunk cost is not a reason to continue. But a killed approach may contain reusable lemmas, examples, code, or a better diagnosis; preserve those.
 
-Periodically spot-check a previously rejected direction. The failure filter is a calibrated prior, not an infallible blacklist. If a supposedly dead idea survives a new test, update the filter.
+Periodically spot-check a previously rejected direction, especially when new theorems, data, or formulations change its assumptions. The failure filter is a fallible map of observed failure modes, not a blacklist. Before applying a filter, identify the exact logical step that triggers it; distinguish superficial resemblance from the same mechanism. If a supposedly dead idea survives a new test, update the filter. Also look for false negatives: approaches we may have dismissed too early.
+
+## Balance exploration, diagnosis, and development
+
+Research has different modes, and no single mode should dominate by default:
+- **Exploration:** generate conjectures, analogies, examples, and unfamiliar connections. Some attempts will be low-yield; that is not automatically waste.
+- **Diagnosis:** isolate a bottleneck, test a symmetry or hypothesis, check prior art, and design discriminating experiments.
+- **Development:** carry a promising idea through detailed calculations, proof, formalization, and independent verification.
+
+Move between modes as evidence changes. Too much exploration creates a pile of untested ideas; too much diagnosis creates endless preflight; too much development creates sunk-cost attachment. Do not impose quotas. Notice the current imbalance and correct it.
+
+A useful question is: *What kind of thinking have we underused lately?* Sometimes the right next step is not another test but a period of open-ended mathematical exploration; sometimes it is to stop exploring and prove the lemma already in hand.
 
 ## Process improvement without infinite meta-work
 
@@ -223,4 +238,4 @@ Keep this short; omit fields that genuinely do not apply.
 - **Next best task and why:**
 - **Process lesson (if any):**
 
-The standard is not that every session produces a theorem. It is that every session either advances the mathematics or improves the next research decision in a specific, recorded way.
+The standard is not that every session produces a theorem or a process improvement. Some sessions should be devoted to understanding, exploring, or carefully developing an idea whose value is not yet measurable. The aim is cumulative, honest mathematical progress—not compliance with this document. If following the protocol becomes less useful than exercising judgment, exercise judgment and then improve the protocol.
