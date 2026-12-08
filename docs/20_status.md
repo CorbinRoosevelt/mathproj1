@@ -93,7 +93,7 @@ The order-32 group generated over \(\mathbb Q(i)\) is identified as SmallGroups-
 
 
 
-A stronger conclusion is now available: \(C_T\) has a rational subgroup \(A_{\rm diag}\cong(\mathbb Z/2)^4\) with quotient \(\mathbb P^1\), branched at the five rational values \(\infty,-A,2,-2,2+4\kappa\). The inertia generators are \(\delta B,C,\upsilon B,\upsilon C,\delta\), respectively; the deck factor in the first and third is essential. The quotient coordinate is \(t=x_E(2P+T)\). The canonical diagonal model is explicit up to four rational twist classes \(d_0,\ldots,d_3\), with \(d_4=1\); see docs/26 §2.19. Thus Stoll's covering-collection/elliptic-Chabauty method is genuinely applicable per fiber (and \(C_T(\mathbb Q)\ne\varnothing\)), but no uniform Selmer/covering argument across \(\kappa\) has been obtained.
+A stronger conclusion is now available: \(C_T\) has a rational subgroup \(A_{\rm diag}\cong(\mathbb Z/2)^4\) with quotient \(\mathbb P^1\), branched at the five rational values \(\infty,-A,2,-2,2+4\kappa\). The inertia generators are \(\delta B,C,\upsilon B,\upsilon C,\delta\), respectively; the deck factor in the first and third is essential. The quotient coordinate is \(t=x_E(2P+T)\). The canonical diagonal model, all twist classes, ten rational conics, full rational kernel, and 31 normalized étale covers are explicit in docs/26 §§2.19–2.28. Thus Stoll's covering-collection/elliptic-Chabauty method is structurally applicable per fiber, but no uniform Selmer/covering argument across \(\kappa\) has been obtained.
 
 
 **Important correction:** the earlier inertia list in docs/26 §2.18 omitted the deck involution from two reflection stabilizers. The corrected list and fixed-point verification are in §§2.18–2.19. The branch values themselves are unchanged.
@@ -118,7 +118,7 @@ X_4^2+X_2^2-4\kappa^2X_0^2=0.
 See docs/26 §2.22 for the local-parameter derivation.
 
 
-The four twists are now explicitly identified: the five character elliptics are \(E_2,E_1,E_2^{(-1)},E_1^{(-1)},E_A\), in branch-omission order \(i=0,\ldots,4\) (docs/26 §2.23). Despite repeated \(j\)-invariants, the five-elliptic quotient isogeny is justified by distinct \(A_{\rm diag}\)-characters: all off-diagonal correspondences vanish. Its kernel has order \(2^5\) and lies in \(J(C_T)[2]\); the rational conic classes are contained in it, and their exact span dimension five remains to be checked (docs/26 §2.24).
+The four twists are now explicitly identified: the five character elliptics are \(E_2,E_1,E_2^{(-1)},E_1^{(-1)},E_A\), in branch-omission order \(i=0,\ldots,4\) (docs/26 §2.23). Despite repeated \(j\)-invariants, the five-elliptic quotient isogeny is justified by distinct \(A_{\rm diag}\)-characters: all off-diagonal correspondences vanish. Its kernel has order \(2^5\) and lies in \(J(C_T)[2]\); the rational conic classes are proved to span it exactly (docs/26 §§2.24, 2.27).
 
 
 The canonical rational point and all ten conic points are now explicit: \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\), with \(\rho_+^2=1+\kappa\); each \(Q_{ij}\) receives its projected rational point. This supplies the rational tangent points needed to write the étale double-cover equations in Stoll's construction. See docs/26 §2.25.
