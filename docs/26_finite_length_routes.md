@@ -1502,6 +1502,12 @@ r_i(P)=-P+S_i,\qquad
 \]
 The four \(S_i\) are exactly the four points of \(T+E_A[2]\).
 
+First, each \(T_{ij}=D_{01}-D_{ij}\) lies in \(\ker\varphi\). Fix \(k\) and let \(F_k=C_T/\langle v_k\rangle\). For \(i\ne k\), the involution \(v_i\) descends to \(F_k\) and acts on its invariant differential by \(-1\), so, after identifying \(F_k\) with its Jacobian using \(\pi_k(P_0)\) as origin, it has the form
+\[
+Q\longmapsto A_i-Q.
+\]
+For \(i,j\ne k\), the commuting product \(v_iv_j\) acts as translation by \(A_i-A_j\); since it has order two, \(A_i-A_j\in F_k[2]\), and hence \(2A_i=2A_j\). The pushforward \(\pi_{k,*}D_{ij}\) is the orbit divisor under \(\langle v_i,v_j\rangle\): if \(k\notin\{i,j\}\), its four points have group-law sum \(2A_i\); if \(k=i\) or \(k=j\), it is twice a two-point reflection orbit and has sum \(2A_j\). These sums are all equal for fixed \(k\). Degree-four divisors on an elliptic curve are linearly equivalent exactly when their group-law sums agree. Thus \(\pi_{k,*}(D_{ij}-D_{i'j'})=0\) for every \(k\), proving \(T_{ij}\in\ker\varphi\).
+
 The fiber of \(C_T\to Q_{ij}\) over the projection of \(P_0=P_O\) is the orbit under \(\langle v_i,v_j\rangle\). Therefore:
 - for \(0\le i<j\le3\), the subgroup has trivial intersection with \(\langle\delta\rangle\), and
   \[
