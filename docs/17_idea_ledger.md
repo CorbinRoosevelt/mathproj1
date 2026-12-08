@@ -249,5 +249,5 @@
 
 
 
-| 41 | Dec 8 | Audit the actual Stoll rank threshold on a representative Case-2 cover | determine whether the common-field simplification yields an effective Chabauty curve | for \(T=D_{01}-D_{02}\), \(K=\mathbb Q(q)^4\); four components are two copies each of rank-one \(E_+,E_-\), so total rank is exactly 4 and fails the strict threshold | P / explicit quartic, elliptic surfaces, Shioda–Tate and non-torsion sections | classify the remaining 29 classes by the rank sum of their four components; prioritize a class whose generic sum is below 4 | very high |
+| 41 | Dec 8 | Audit the actual Stoll rank threshold on a representative Case-2 cover | determine whether the common-field simplification yields an effective Chabauty curve | for (T=D_{01}-D_{02}), (K=mathbb Q(r)^4), already split over (mathbb Q(q)); each component has a non-torsion section from a rank-one quartic Jacobian over (mathbb Q(q)), so total rank over (mathbb Q(r)) is at least 4 | P / explicit quartic, elliptic surfaces, Shioda–Tate and non-torsion sections | classify the remaining 29 classes by the rank sum of their four components; prioritize a class whose generic sum is below 4 | very high |
 
