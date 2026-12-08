@@ -317,18 +317,27 @@ and bounds only the single squareclass coordinate \(X-1\) by observing
 \[
 (e_1-e_2)(e_1-e_3)=a+2=k^2.
 \]
-The full Kummer map for the three rational 2-torsion roots has three components
+The detailed note's 2-descent argument has a more concrete arithmetic problem. Its displayed root-difference identity is
 \[
-\delta(P)=(X-1,\ X+1,\ 2X+a)
-\quad\text{in }(\mathbb Q^*/\mathbb Q^{*2})^3,
+(e_1-e_2)(e_1-e_3)=2(1+a/2)=a+2=k^2,
 \]
-with product a square. Bounding the first coordinate alone by four squareclasses does not bound the full image unless the kernel of projection to that coordinate is proved trivial. No such injectivity/kernel argument is supplied. The second coordinate's allowed squareclasses involve
-\[
-(e_2-e_1)(e_2-e_3)=4-k^2,
-\]
-whose squarefree part is not uniformly bounded by the displayed identity \(a+2=k^2\).
+but the next line calls the squarefree part that of \(2k^2\), namely 2. That does not follow: the displayed expression is \(k^2\), whose squareclass is 1.
 
-The same note explicitly labels its Selmer computation “simplified”: it checks only primes \(2,3,5,7,11,13\) for 40 sample fibres and says a complete 2-descent needs all primes dividing the discriminant and exact local solubility. Its README later upgrades this to “rank zero for all \(\lambda\)” without supplying the missing uniform argument. That upgrade is not justified by the detailed note.
+More importantly, even the correct standard 2-isogeny model shows why the candidate-class count is not uniform. Set \(t=X-1\), \(x=2t\), \(y=2W\). Then
+\[
+E:\ y^2=x\bigl(x^2+(k^2+4)x+4k^2\bigr).
+\]
+Its 2-isogenous curve is
+\[
+E':\ y^2=x\bigl(x^2-2(k^2+4)x+(k^2-4)^2\bigr).
+\]
+For a curve \(y^2=x^3+Ax^2+Bx\), the 2-isogeny descent classes are represented by signed squarefree divisors of \(B\) (subject to quartic solubility and local conditions); for the dual curve they are represented by signed squarefree divisors of \(A^2-4B\). Here those coefficients are
+\[
+B=4k^2,\qquad B'=(k^2-4)^2.
+\]
+Their squareclasses are trivial, but their **sets of squarefree divisors are not**: they may involve every prime dividing the numerator/denominator of \(k\) or \(k^2-4\). Thus “the squarefree part is fixed” does not bound the 2-isogeny descent groups by four classes. The archive has not computed both full descent images or proved the projection-kernel condition needed to replace them by one coordinate.
+
+The detailed note itself calls its calculation “simplified,” checks only a finite set of primes for 40 sample fibres, and explicitly says a complete 2-descent requires all primes dividing the discriminant and exact local solubility. Its README's later global rank-zero assertion is therefore unsupported; the rank-zero step is not established.
 
 Independently, the proposed 8-torsion exclusion still has one fixed octic factor O0 whose smooth projective normalization/Jacobian rank is not rigorously computed; the archive reports only bounded point searches and a numerical match of division-polynomial roots. Thus there are **two** global proof gaps: the family-wide rank-zero claim and the fixed O0 rational-point computation.
 
