@@ -1697,11 +1697,11 @@ Thus Stoll's parameters are
 a=4(1+\kappa),\quad b=-1/\kappa,\quad
 b'=q^2/\kappa^2,\quad b''=1/\kappa^2.
 \]
-Both \(b'\) and \(b''\) are squares already in \(\mathbb Q(q)\). The quartic étale algebra
+Both \(b'\) and \(b''\) are squares already in \(\mathbb Q(q)\). The Stoll étale algebra over the cuboid function field is
 \[
-K=\mathbb Q(q)(\sqrt{b'},\sqrt{b''})
+K=\mathbb Q(r)(\sqrt{b'},\sqrt{b''})\cong\mathbb Q(r)^4.
 \]
-is therefore the split algebra \(\mathbb Q(q)^4\), not a quartic field. This is stronger than merely embedding it in \(\mathbb Q(i,\sqrt\kappa)\).
+Indeed, both square roots \(q/\kappa\) and \(1/\kappa\) already lie in the subfield \(\mathbb Q(q)\subset\mathbb Q(r)\). Thus the algebra is split before adjoining anything to the cuboid function field, not merely contained in \(\mathbb Q(i,\sqrt\kappa)\).
 
 Choose the signs \(\epsilon,\eta\in\{\pm1\}\) for the two square roots \(q/\kappa\) and \(1/\kappa\). The point \(P_0\) has \(X_3=2/\kappa,\ X_4=0\), so Stoll's normalization is
 \[
@@ -1772,7 +1772,7 @@ Y^2=X^3+10X^2+24X+16 &(X,Y)=(0,4)\\
 Y^2=X^3-2X^2-8X+16 &(X,Y)=(0,4).
 \end{array}
 \]
-Both have discriminant \(512\); the point has order \(8\) modulo \(5\) and order \(6\) modulo \(7\). Good-reduction specialization and Mazur's theorem rule out rational torsion, so the generic section is non-torsion. Combined with the geometric rank-one bound, this proves
+Both have cubic-polynomial discriminant \(512\) (equivalently, Weierstrass discriminant \(8192\)); the point has order \(8\) modulo \(5\) and order \(6\) modulo \(7\). Good-reduction specialization and Mazur's theorem rule out rational torsion, so the generic section is non-torsion. Combined with the geometric rank-one bound, this proves
 \[
 \operatorname{rk}E_+(\mathbb Q(q))
 =\operatorname{rk}E_-(\mathbb Q(q))=1.
