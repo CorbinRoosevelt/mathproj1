@@ -3087,3 +3087,37 @@ U^2+V^2=W^2, & T^2+U^2+V^2=T^2+W^2=kt^2.
 Three sums have coefficient \(k\), and the remaining sum has coefficient \(1\); hence \(k\in\mathbb Q^{\times2}\). If \(T=0\), the same conclusion follows immediately from \(U^2=kr^2\).
 
 Thus the genus-five fiber has no rational point on a nontrivial **common quadratic twist** of its three square conditions. This does not say that three independently twisted equations have trivial twists, and it does not bound ranks or exclude rational points on the untwisted curve. It is a useful restriction on any route that tries to introduce a single common twist parameter for all three \(T^2+d_i^2\).
+
+
+A useful uniform formulation is the induced map on square-distance systems. Suppose
+\[
+R^2=M^2+U^2e^2,\quad
+S^2=M^2+V^2e^2,\quad
+H^2=M^2+W^2e^2,\qquad W^2=U^2+V^2.
+\]
+Then define
+\[
+\begin{aligned}
+M_*&=UVW^2e^2,& e_*&=MH,\\
+R_*&=UV(2M^2+W^2e^2),&
+H_*&=W^2RS.
+\end{aligned}
+\]
+A direct calculation gives
+\[
+\begin{aligned}
+M_*^2+(2UV)^2e_*^2
+&=U^2V^2\bigl(W^4e^4+4M^2H^2\bigr)
+=R_*^2,\\
+M_*^2+W^4e_*^2
+&=W^4\bigl(U^2V^2e^4+M^2H^2\bigr)
+=W^4R^2S^2
+=H_*^2.
+\end{aligned}
+\]
+The second equality uses
+\[
+R^2S^2=(M^2+U^2e^2)(M^2+V^2e^2)
+=M^2H^2+U^2V^2e^4.
+\]
+Thus every nondegenerate rational solution of the \((U,V,W)\) three-square system produces a solution for the pair \((2UV,W^2)\). This is the exact square-distance form of the 2-isogeny \(\psi\circ\phi_B\), and it gives a fourth pair-curve descent target in addition to \((U,V),(U,W),(V,W)\). It is a uniform implication, independent of any rank computation.
