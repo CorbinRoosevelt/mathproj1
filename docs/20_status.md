@@ -119,3 +119,6 @@ See docs/26 §2.22 for the local-parameter derivation.
 
 
 The four twists are now explicitly identified: the five character elliptics are \(E_2,E_1,E_2^{(-1)},E_1^{(-1)},E_A\), in branch-omission order \(i=0,\ldots,4\) (docs/26 §2.23). Despite repeated \(j\)-invariants, the five-elliptic quotient isogeny is justified by distinct \(A_{\rm diag}\)-characters: all off-diagonal correspondences vanish. Its kernel has order \(2^5\) and lies in \(J(C_T)[2]\); the rational conic classes are contained in it, and their exact span dimension five remains to be checked (docs/26 §2.24).
+
+
+The canonical rational point and all ten conic points are now explicit: \(P_0=[1/(\kappa\rho_+):2:2/\rho_+:2/\kappa:0]\), with \(\rho_+^2=1+\kappa\); each \(Q_{ij}\) receives its projected rational point. This supplies the rational tangent points needed to write the étale double-cover equations in Stoll's construction. See docs/26 §2.25.
