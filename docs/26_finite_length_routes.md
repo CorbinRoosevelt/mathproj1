@@ -297,3 +297,44 @@ No unconditional finite-length proof has emerged. The most concrete global targe
 The Dec 1 prime-cofactor inequality is a possible auxiliary constraint, not a global compression theorem. The 2,040-fibre result with \(m\le100\), even if all deferred p-adic details withstand audit, remains a bounded-fibre result. Neither is to be presented as a route to completion without a further uniform theorem.
 
 The next admissible phase is therefore narrowly defined: combine the exact \(L,R\) gcd decomposition with \(M=\square\) and the two primitive Pythagorean parametrizations, and seek a contradiction or a uniform height bound without fixing \((m,n)\) or prime support. If this only produces another family of local congruences or a list of fibres, stop. The other serious global route remains a uniform twist-support/height theorem in the project's parameter-surface framework.
+
+
+### 2.10 Condition-D global elliptic-fibration attempt (Dec 4, 2026): finite target, incomplete descent
+
+A newly surfaced AtomGit archive, “Perfect Cuboid: Condition D,” proposes a genuinely global route: map a nondegenerate rational point on a fixed three-quadric variety to a rational point on a fibre
+\[
+E_\lambda:\ y^2=x^3+A_2x^2+A_4x,
+\quad A_2=\lambda^4+6\lambda^2+1,\quad
+A_4=4\lambda^2(\lambda^2+1)^2,
+\]
+then prove all fibres have rank zero and exclude the only possible torsion growth (8-torsion) via fixed division-polynomial factors. If valid, this would be a finite global proof architecture: one uniform family theorem plus a fixed finite list of curves, not infinitely many prime cases.
+
+However, the archive's own detailed 2-descent note does **not** establish the claimed uniform rank-zero theorem. It transforms a curve to
+\[
+E_a:\ W^2=(X^2-1)(2X+a),\qquad a=k^2-2,
+\]
+and bounds only the single squareclass coordinate \(X-1\) by observing
+\[
+(e_1-e_2)(e_1-e_3)=a+2=k^2.
+\]
+The full Kummer map for the three rational 2-torsion roots has three components
+\[
+\delta(P)=(X-1,\ X+1,\ 2X+a)
+\quad\text{in }(\mathbb Q^*/\mathbb Q^{*2})^3,
+\]
+with product a square. Bounding the first coordinate alone by four squareclasses does not bound the full image unless the kernel of projection to that coordinate is proved trivial. No such injectivity/kernel argument is supplied. The second coordinate's allowed squareclasses involve
+\[
+(e_2-e_1)(e_2-e_3)=4-k^2,
+\]
+whose squarefree part is not uniformly bounded by the displayed identity \(a+2=k^2\).
+
+The same note explicitly labels its Selmer computation “simplified”: it checks only primes \(2,3,5,7,11,13\) for 40 sample fibres and says a complete 2-descent needs all primes dividing the discriminant and exact local solubility. Its README later upgrades this to “rank zero for all \(\lambda\)” without supplying the missing uniform argument. That upgrade is not justified by the detailed note.
+
+Independently, the proposed 8-torsion exclusion still has one fixed octic factor O0 whose smooth projective normalization/Jacobian rank is not rigorously computed; the archive reports only bounded point searches and a numerical match of division-polynomial roots. Thus there are **two** global proof gaps: the family-wide rank-zero claim and the fixed O0 rational-point computation.
+
+Sources:
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-04-2descent-E-lambda.md
+- https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studperfect-cuboid-studyy/blob/main/notes/2026-12-03-8torsion-final-archive.md
+
+**Decision:** retain this as a finite-length architecture only if someone proves the full uniform 2-descent and resolves O0. Do not treat the claimed rank-zero family theorem as established. The current version is not a proof and its computational evidence does not close either gap.
