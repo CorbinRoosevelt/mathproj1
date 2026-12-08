@@ -423,8 +423,8 @@ The rational order-four point can be taken as
 T=(2+4\kappa,\ 8\kappa(1+\kappa)),\qquad 2T=T_2.
 \]
 Indeed, the two root differences at \(x=2\) are
-\(2-(-A)=A+2=4\kappa^2\) and \(2-(-2)=4\), so the standard halving criterion gives a rational half. In particular (T_1) is not the double of a rational point in the nondegenerate real range, since
-\(A^2-4=-16c^2\kappa^2<0\). The sentence in the proof of Peschmann Theorem 5.4(c) that writes \(T_1=2T_4\) is inconsistent with its own labels and displayed curve; replacing (T_1) there by (T_2) repairs the label. The divisor computation still has eight odd coefficients, so its nontriviality conclusion survives.
+\(2-(-A)=A+2=4\kappa^2\) and \(2-(-2)=4\), so the standard halving criterion gives a rational half. In particular \\(T_1\\) is not the double of a rational point in the nondegenerate real range, since
+\(A^2-4=-16c^2\kappa^2<0\). The sentence in the proof of Peschmann Theorem 5.4(c) that writes \(T_1=2T_4\) is inconsistent with its own labels and displayed curve; replacing \\(T_1\\) there by \\(T_2\\) repairs the label. The divisor computation still has eight odd coefficients, so its nontriviality conclusion survives.
 
 Set
 \[
@@ -436,7 +436,7 @@ Peschmann computes
 \frac{f(P+T_2)}{f(P)}=-\frac1{f(P)^2},\quad
 \frac{f(P+T_3)}{f(P)}=\frac1{f(P)^2}.
 \]
-Put (g(P)=f(P)/f(P+T)). Then direct substitution gives
+Put \\(g(P)=f(P)/f(P+T)\\). Then direct substitution gives
 \[
 \frac{F(P+T_1)}{F(P)}=1,\qquad
 \frac{F(P+T_2)}{F(P)}=g(P)^2,
@@ -450,7 +450,7 @@ Consequently the maps
 \sigma_1(P,z)=(P+T_1,z),\qquad
 \sigma_2(P,z)=(P+T_2,g(P)z)
 \]
-are commuting involutions of (C_T), defined over (mathbb Q). They generate (V\cong(\mathbb Z/2)^2\). Every nonidentity element is fixed-point-free, because it projects to translation by a nonzero 2-torsion point on (E_A).
+are commuting involutions of (C_T), defined over (mathbb Q). They generate (V\cong(\mathbb Z/2)^2\). Every nonidentity element is fixed-point-free, because it projects to translation by a nonzero 2-torsion point on \\(E_A\\).
 
 Riemann--Hurwitz therefore gives
 \[
@@ -463,13 +463,13 @@ Now apply the character decomposition for the étale (V_4)-cover (C_T\to D). The
 \[
 g(C_T/\ker\chi)-g(D)=3-2=1,
 \]
-since each quotient (C_T/\ker\chi\) is a free degree-two quotient of a genus-five curve and hence has genus three. Each factor is an elliptic curve over (mathbb Q). Also, because (D\to E_A/E_A[2]) is a double cover of elliptic curves, its Jacobian is isogenous over (mathbb Q) to the product of the base elliptic curve and its one-dimensional Prym. Therefore
+since each quotient (C_T/\ker\chi\) is a free degree-two quotient of a genus-five curve and hence has genus three. Each factor is an elliptic curve over \\(\\mathbb Q\\). Also, because (D\to E_A/E_A[2]) is a double cover of elliptic curves, its Jacobian is isogenous over \\(\\mathbb Q\\) to the product of the base elliptic curve and its one-dimensional Prym. Therefore
 \[
 \boxed{J(C_T)\sim_{\mathbb Q} E_0\times E_1\times E_2\times E_3\times E_4,}
 \]
 a product of five elliptic curves over (mathbb Q). Here (E_0=E_A/E_A[2]\) (isogenous to (E_A)); (E_1,\ldots,E_4) are the three nontrivial (V_4)-character factors and the Prym elliptic factor of (D\to E_0).
 
-**What this does and does not buy:** it decomposes Peschmann's previously undecomposed four-dimensional Prym into four elliptic factors, using only the torsion translation identities. It makes the genus-five Jacobian rank a sum of five elliptic ranks (up to (mathbb Q)-isogeny), so rank (<5) becomes the concrete inequality \\(r(E_0)+r(E_1)+r(E_2)+r(E_3)+r(E_4)<5\\) on each fibre. It does *not* prove a uniform rank bound as \\(s\\) varies, nor does it by itself eliminate rational points uniformly over infinitely many fibres. The next finite-length target is to derive explicit Weierstrass models for (E_1,\ldots,E_4), identify their isogeny/twist relations, and test whether their rank sum admits a uniform bound or a finite covering-collection treatment.
+**What this does and does not buy:** it decomposes Peschmann's previously undecomposed four-dimensional Prym into four elliptic factors, using only the torsion translation identities. It makes the genus-five Jacobian rank a sum of five elliptic ranks (up to (mathbb Q)-isogeny), so rank \\( <5\\) becomes the concrete inequality \\(r(E_0)+r(E_1)+r(E_2)+r(E_3)+r(E_4)<5\\) on each fibre. It does *not* prove a uniform rank bound as \\(s\\) varies, nor does it by itself eliminate rational points uniformly over infinitely many fibres. The next finite-length target is to derive explicit Weierstrass models for (E_1,\ldots,E_4), identify their isogeny/twist relations, and test whether their rank sum admits a uniform bound or a finite covering-collection treatment.
 
 **Prior-art classification:** the V4 character/Prym decomposition is standard Kani--Rosen/étale-cover machinery; Stoll's work on diagonal genus-five curves similarly exploits Jacobian splitting into elliptic factors. Targeted archive searches did not locate this particular V4 action or the resulting five-elliptic decomposition for Peschmann's (C_T). Treat as a potentially new application of standard machinery, not as a novelty claim until the explicit quotient models and prior art are checked.
 
