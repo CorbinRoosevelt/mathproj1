@@ -7,8 +7,7 @@ Current state: `docs/20_status.md` (read it first). Research method: `docs/27_re
 0. **Choose well.** Apply `docs/27`: identify the bottleneck, consider distinct mechanisms, and explain why the task is worthwhile. Prefer cheap high-information tests when available, but do not let short-term feedback crowd out deep work with credible upside. Set a review point, not an inflexible stop condition.
 1. **Known?** Check `docs/02_literature.md`, `docs/17_idea_ledger.md` and the literature. Record new checks,
    with the date in Idaho time, in docs/02.
-2. **Uniform?** State the uniform statement aimed at. Case-by-case work (twist classes, fibers, orbits, search
-   bounds) is a trap. Compute single cases only to test a uniform conjecture.
+2. **Scope?** State whether the goal is global or deliberately local. Per-instance results are not a global solution, but can reveal structure, supply lemmas, falsify conjectures, or unlock a uniform theorem. Do not mistake a growing list of cases for a uniform argument.
 3. **Filter** (`docs/16`): F1 also true over other fields? F3 per-instance only? F5 needs structure X lacks?
    F8 size-blind? F9 uses a closed property as if open? Does it bound the twist primes (SC) from *above*?
    If the idea fails, record the precise failure and reusable output. Redirect when the mechanism is genuinely blocked; do not discard a broader direction solely because one formulation failed.
