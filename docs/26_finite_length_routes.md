@@ -2610,3 +2610,52 @@ The global state list is exhaustive at the 2-primary level because each quotient
 **A small 2-adic wording clarification.** The paper's final \((71,64)\) argument notes that \(T\) integral and odd is impossible because \(T^2+945^2\equiv2\pmod8\). The adjacent case \(v_2(T)=1\) is also impossible, since then \(T^2+945^2\equiv5\pmod8\). Therefore the surviving integral case has \(v_2(T)\ge2\), not merely \(T\) even; this is exactly what ensures both denominator terms vanish. The other branch \(v_2(T)<0\) gives \(d_A-d_{UV}=-2\). This fills in a short omitted congruence, not a counterexample to the argument.
 
 **Audit boundary.** The issue report records independent reconstruction of 2,304 equality-sieve rows, 384 Kummer states, 381 disk-sieve certificates, the bad-prime joint images, and the final 2-adic closure. The local-image log gives, for each bad prime, the number of distinct \((\delta_A,\delta_{UV})\) pairs attached to each height value, with zero unresolved cells. We have checked the same-point logic and the explicit half/Kummer formulas, and inspected the method note, code, and logs; we have not rerun the Python/Sage package. The external audit has not had specialist review. This is substantial support for the single fibre (71,64), not independent certification of the other fibres or of the full 968-fibre theorem.
+
+
+### 2.41 A uniform sufficient condition for the all-order tail bound on every master fibre
+
+The local-analytic argument in §2.39 is not special to \((71,64)\). Its geometric part is uniform in every admissible Pythagorean triple \(U,V,W\) with \(0<U<V<W\) and \(U^2+V^2=W^2\).
+
+For
+\[
+C_{U,V,W}:\ y_i^2=T^2+d_i^2\quad(d_i=U,V,W),
+\]
+the maps
+\[
+\phi_{UV}:P\mapsto(T^2,T y_Uy_V),\qquad
+\phi_A:P\mapsto(T^2,y_Uy_Vy_W)
+\]
+are degree-eight maps to the split elliptic curves \(E_{UV}\) and \(E_A\). Their ramification is always simple: \(\phi_{UV}\) ramifies at the eight points above \(y_W=0\), and \(\phi_A\) at the eight points above \(T=0\). Riemann–Hurwitz confirms the total ramification \(8=2g(C)-2\). They are unramified at the other branch loci and at infinity. If
+\[
+p\nmid 2UVW\prod_{i<j}(d_i^2-d_j^2),
+\]
+the maps and their local parameters have good integral reduction, with pullback parameter \(u\cdot\text{unit}\) or \(u^2\cdot\text{unit}\) on every residue disk. At infinity the formal parameters again satisfy \(s_{UV}/s_A=u\,y_W\), a unit series, so the logarithmic singularities cancel.
+
+Consequently the Bianchi–Padurariu local coefficient proof applies to this genus-five source for every such fibre. Write
+\[
+\epsilon_p=\min\left\{
+v_p(\alpha_{UV}),\,
+-2v_p(\#E_{UV}(\mathbb F_p)),\,
+v_p(\alpha_A),\,
+-2v_p(\#E_A(\mathbb F_p))
+\right\}.
+\]
+At an ordinary good prime, for every local chart and every \(n\ge2\),
+\[
+v_p(\rho_n)\ge
+\epsilon_p-\lfloor\log_p(n-1)\rfloor-v_p(n).
+\]
+For \(p\ge11\), Hasse's bound gives \(\#E(\mathbb F_p)<2p\), hence \(v_p(\#E(\mathbb F_p))\le1\). Therefore the simple, checkable sufficient condition
+\[
+v_p(\alpha_{UV})\ge-4,\qquad v_p(\alpha_A)\ge-4
+\tag{2.41.1}
+\]
+implies \(\epsilon_p\ge-4\), even if one of the reductions is anomalous. It follows that
+\[
+v_p(\rho_n)\ge
+-4-\lfloor\log_p(n-1)\rfloor-v_p(n)
+\ge -4-2\lfloor\log_p(n+1)\rfloor,
+\]
+which is at least the coefficient bound used by Cipollini. After \(T=pz\) and multiplication by \(p^3\), the same degree-22 truncation gives the required complete congruence modulo \(p^{20}\) for \(p\ge11\).
+
+This isolates what must actually be checked fibre by fibre: good reduction of the curve and maps, ordinarity, and the two valuations in (2.41.1). The local ramification argument itself is uniform; no separate genus-five analytic proof is needed for each \((m,n)\). If either \(\alpha\)-valuation is below \(-4\), this sufficient condition fails and the prime must be changed or the coefficient estimate sharpened. This is a conditional uniform lemma, not yet a verification that every p-adic fibre in Cipollini's package satisfies (2.41.1). The (71,64) audit verifies it at four primes; the other fibres remain to be checked.
