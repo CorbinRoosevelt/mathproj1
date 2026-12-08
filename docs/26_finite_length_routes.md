@@ -757,3 +757,49 @@ This supplies the explicit Prym decomposition Peschmann §8 left open, for the r
 
 **Prior-art positioning.** The Kani–Rosen and bielliptic-genus-two steps are standard. Peschmann arXiv:2604.09328v1 §8 leaves the fourfold Prym undecomposed. AMRAL Radical-FDRS R4 has a five-elliptic decomposition for a different fixed-\(n\) genus-five fiber; no isomorphism with this \(C_T\) has been established. Exact searches for the displayed \(E_1,E_2\) family and this quotient construction did not locate the same application. Classification: a potentially new application of standard quotient/isogeny machinery, not a novelty claim. A full comparison with the AMRAL fixed-slice construction and other genus-five decompositions remains necessary.
 
+
+
+### 2.15 The five elliptic families: explicit invariants and the remaining rank bottleneck
+
+The factors are Legendre-type curves with full rational \(2\)-torsion. Their discriminants and \(j\)-invariants are
+\[
+\begin{aligned}
+\Delta(E_A)&=2^{16}\kappa^4c^4,&
+j(E_A)&=256\frac{(1-\kappa^2c^2)^3}{\kappa^4c^4},\\
+\Delta(E_1)&=2^{16}\kappa^2(1+\kappa)^2,&
+j(E_1)&=256\frac{(\kappa^2+\kappa+1)^3}{\kappa^2(1+\kappa)^2},\\
+\Delta(E_2)&=2^{16}\kappa^2(1-\kappa)^2,&
+j(E_2)&=256\frac{(\kappa^2-\kappa+1)^3}{\kappa^2(1-\kappa)^2}.
+\end{aligned}
+\]
+The \(-1\)-twists have the same \(j\)-invariants and discriminants. For the original Pythagorean parameter \(a>b>0\),
+\[
+\kappa=\frac{4ab(a^2-b^2)}{(a^2+b^2)^2},
+\]
+and
+\[
+1+\kappa=r_+^2,\quad
+r_+=\frac{a^2+2ab-b^2}{a^2+b^2};
+\qquad
+1-\kappa=r_-^2,\quad
+r_-=\frac{a^2-2ab-b^2}{a^2+b^2}.
+\]
+Thus some factors have additional rational \(4\)-torsion:
+\[
+P_1=(4(1+r_+),\,8r_+(1+r_+))\in E_1(\mathbb Q),
+\qquad 2P_1=(4,0).
+\]
+For the standard model
+\[
+E_2^{(-1)}:\ Y^2=X^3-4(1+\kappa)X^2+16\kappa X,
+\]
+the point
+\[
+P_2=(4(1-r_-),\,8r_-(1-r_-))
+\]
+satisfies \(2P_2=(4,0)\). The base factor \(E_A\) has the rational order-four point \(T\) from §2.12.
+
+These facts simplify the torsion and 2-descent setup, but they do not yet give a uniform rank bound. The discriminants have variable bad-prime support as \(a,b\) vary; knowing that the discriminants are squares or that \(1\pm\kappa\) are rational squares does not by itself control the local Selmer conditions at primes dividing the corresponding numerators and denominators. In particular, the squareclass of a product of root differences is not a substitute for analyzing all local conditions at primes of bad reduction.
+
+**Next arithmetic test:** compute the local \(2\)-isogeny/2-Selmer conditions for \(E_A,E_1,E_1^{(-1)},E_2,E_2^{(-1)}\) at (i) primes dividing \(\kappa\), (ii) primes dividing \(c\), and (iii) the fixed prime \(2\). Determine whether the contributions from the variable bad primes cancel or add across the five factors. Until this is done, the five-elliptic decomposition is structural progress, not a Chabauty rank bound.
+
