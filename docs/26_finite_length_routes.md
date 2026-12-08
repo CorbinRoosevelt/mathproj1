@@ -908,3 +908,51 @@ J(C_T)\longrightarrow E_{\rm base}\times\prod P_{ij}.
 \]
 The character projectors show that it is 2-primary, but do not yet show that it is rational 2-torsion or determine its exponent. Then determine whether the associated étale double covers of \(C_T\) have Pryms that admit usable elliptic/Weil-restriction descriptions. This is the concrete test for adapting Stoll's elliptic-Chabauty covering method. Do not assume the method applies merely because there are five elliptic factors: Stoll's diagonal-curve hypotheses and the exact kernel structure must be checked.
 
+
+
+**Identification with a known genus-five automorphism family.** The order-32 group is not merely of the same order as a known group: set
+\[
+A=\rho\sigma,\qquad B=\rho\lambda,\qquad C=\rho\lambda\sigma.
+\]
+These are involutions, \(B\) and \(C\) commute, and
+\[
+ABC=\rho
+\]
+has order four. Their central commutators are
+\[
+[A,B]=\delta\upsilon,\qquad [A,C]=\upsilon,\qquad [B,C]=1.
+\]
+This is the PC presentation of the SmallGroups-library group \((32,27)\). David Swinarski's genus-five automorphism table gives a one-parameter family with this group and signature \((2,2,2,4)\), with canonical model
+\[
+\begin{cases}
+x_0^2+x_3^2+x_4^2=0,\\
+x_1x_2+x_3^2+x_4^2=0,\\
+x_1^2+x_2^2+c_8x_3x_4=0.
+\end{cases}
+\]
+Thus the abstract group, signature, and existence of a one-parameter canonical family are prior art.
+
+The quotient of this canonical model by the order-16 subgroup corresponding to \(L=\langle\delta,\sigma,\lambda\rangle\) has an explicit elliptic model. On \(x_0=1\), put \(t=x_1\), \(x_2=1/t\), \(r=x_3\), \(s=x_4\), and
+\[
+u=t^2+t^{-2},\quad v=t^2-t^{-2},\quad w=r^2-s^2.
+\]
+The three quadrics give \(r^2+s^2=-1\) and \(u=-c_8rs\). The \(L\)-invariants \(U=u^2\), \(V=uvw\) satisfy
+\[
+E_{c_8}:\quad V^2=U(U-4)(1-4U/c_8^2),
+\]
+whose Legendre parameter is \(\lambda_{c_8}=c_8^2/16\).
+
+For our cover, the same quotient is \(E_A/\langle T,T_1\rangle\), equivalently the quotient of \(E_A\) by its \(2\)-torsion followed by the image of \(T\). A direct 2-isogeny calculation gives
+\[
+E_*:\quad Y^2=X\bigl(X-4(1+\kappa)^2\bigr)\bigl(X-4(1-\kappa)^2\bigr),
+\]
+with Legendre parameter
+\[
+\lambda_\kappa=\left(\frac{1-\kappa}{1+\kappa}\right)^2.
+\]
+Therefore the candidate parameter identification is
+\[
+c_8=\pm4\frac{1-\kappa}{1+\kappa},
+\]
+up to the six usual Legendre transformations of \(\lambda\). This is strong evidence that \(C_T\) belongs to Swinarski's \((32,27)\) family. The exact isomorphism of Galois covers is not yet proved: the remaining check is to match the Nielsen/branch-cycle marking (or construct the canonical coordinate transformation). Do not claim the family identification until that check is complete.
+
