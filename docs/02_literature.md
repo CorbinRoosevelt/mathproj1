@@ -432,3 +432,6 @@ The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-ellip
 
 
 **Stoll Case-2 rank audit for the cuboid diagonal curve.** Docs/26 §2.30 derives the genus-one model for \(T=[D_{01}-D_{02}]\). Its quartic étale algebra splits completely; the four factors are two copies each of two elliptic curves of generic rank one over \(\mathbb Q(q)\). The total rank is four, so the strict elliptic-Chabauty rank bound fails generically for this cover. This is a case-specific negative result, not an obstruction to the other 29 kernel classes.
+
+
+**Case-1 Stoll cover and its rank.** Docs/26 §2.31 gives an exact rank-one computation over the generic field for \(T=[D_{01}-D_{23}]\). The calculation uses the standard quadratic-twist decomposition in a quadratic function-field extension. Prior art includes Stoll's diagonal-genus-five covering method (2019) and Dujella–Gusić–Lasić, *On quadratic twists of elliptic curves \(y^2=x(x-1)(x-\lambda)\)* (2014), which constructs rank-two twists over quadratic function-field extensions. The precise cuboid specialization and Galois-eigenspace calculation are not identified in those sources; treat this as a targeted-search result, not a novelty claim.
