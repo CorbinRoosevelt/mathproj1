@@ -4,7 +4,10 @@ Computational and written work on whether a perfect cuboid exists (integer edges
 diagonals and space diagonal). The question remains **open**; nothing here settles it.
 
 - `docs/00_prior_findings.md`: handoff summary from an earlier research chat (unverified).
-- `docs/01_verification_report.md`: independent re-check of those findings. **Start here.**
+- `docs/01_verification_report.md`: independent re-check of those findings. **Start here for foundational verification.**
+- `docs/20_status.md`: current mathematical state and bottlenecks.
+- `docs/27_research_operating_system.md`: standing protocol for selecting, testing, auditing, and improving research directions.
+- `docs/16_failure_modes_filter.md` and `docs/17_idea_ledger.md`: known failure modes and the prediction/outcome feedback loop.
 - `cuboid/`: Python library (arithmetic in Q(i) and its completions, local solvability,
   Fermat layer, level-2 descent, mirror certificate).
 - `scripts/run_funnel.py`: full twist-class funnel; `results/funnel60.json` is its record
