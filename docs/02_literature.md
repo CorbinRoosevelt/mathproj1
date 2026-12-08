@@ -416,3 +416,10 @@ The rational \(G_8=(\mathbb Z/2)^3\)-action in docs/26 §2.17 gives a five-ellip
 
 
 **Stoll-method status for \(C_T\).** The explicit quotient coordinate and branch set in docs/26 §2.19 verify the diagonal genus-five hypotheses. The rational point above \(O\in E_A(\mathbb Q)\) ensures the ten conics in Stoll's construction have rational points. The remaining work is to determine the four twist classes in the diagonal equations and carry out the covering/Selmer calculations uniformly in the Pythagorean parameter; per-fiber application is not a global cuboid exclusion.
+
+
+### Legendre elliptic surfaces and specialization caveat
+
+- Jerson Caro and Hector Pasten, “On the fibres of an elliptic surface where the rank does not jump,” *Bull. Austral. Math. Soc.* 108 (2023), 276–282, DOI [10.1017/S0004972722001368](https://doi.org/10.1017/S0004972722001368). They record the standard Legendre elliptic surface \(y^2=x(x+1)(x+\lambda)\), with fibers \(I_2,I_2,I_2^*\) at \(0,-1,\infty\), and show that infinitely many rank-nonjumping fibers would follow conditionally from infinitely many Mersenne primes. This is relevant background for the Legendre pullbacks in docs/26 §2.20; it does not give a bound for every rational specialization.
+- The \(I_2^4I_4^4\) K3 configuration in §2.20 is obtained here by a specific degree-four ramified base change of the standard Legendre surface. The Shioda–Tate bound \(\operatorname{rk}E_i(\overline{\mathbb Q}(r))\le2\) is an application of standard elliptic-surface theory, not a novelty claim. The targeted search did not establish whether this exact base change or its Mordell–Weil group has appeared previously.
+
