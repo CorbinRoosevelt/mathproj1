@@ -440,3 +440,61 @@ The valid (T_1)-lift is a free involution (it projects to a nonzero translation 
 
 Prior art: Peschmann, arXiv:2604.09328v1, Theorem 5.4 and §8:
 https://arxiv.org/html/2604.09328v1
+
+
+### 2.12 The valid V4 action: deck involution plus the T1 lift
+
+The failure of the proposed (T_2)-lift does **not** mean (C_T) has no useful Klein-four symmetry. Let
+\[
+\delta(P,z)=(P,-z),\qquad
+\sigma(P,z)=(P+T_1,z).
+\]
+Since (F(P+T_1)=F(P)), these are commuting involutions over (mathbb Q). The deck involution (delta) has the eight branch points as fixed points; (sigma) and (deltasigma) are fixed-point-free because both project to translation by (T_1) on (E_A). Thus this is a (V_4)-action, but **not** an étale (V_4)-action.
+
+The three intermediate quotient genera are
+\[
+g(C_T/\langle\delta\rangle)=1,qquad
+g(C_T/\langle\sigma\rangle)=3,qquad
+g(C_T/\langle\delta\sigma\rangle)=3.
+\]
+The full quotient is
+\[
+C_T/V_4\cong E_A/\langle T_1\rangle=:E_0,
+\]
+which has genus one. The first equality is the original map (C_T/\langle\delta\rangle=E_A). The genus-three equalities follow because the corresponding involutions are free. The quotient by the full group is the quotient of (E_A) by translation by (T_1).
+
+Kani--Rosen's (V_4) character decomposition therefore gives
+\[
+J(C_T)\sim_{mathbb Q} E_A\times A_+\times A_-,
+\]
+where (A_+,A_-) are the two-dimensional nontrivial character factors associated with the two genus-three quotients. More concretely, each genus-three quotient maps degree two to (E_0), and its Jacobian is isogenous to (E_0\times A_\pm), where (A_\pm) is the dimension-two Prym of that ramified double cover. Since (E_A) and (E_0) are 2-isogenous, and (J(C_T)\sim E_A\times\operatorname{Prym}_4), we obtain
+\[
+\boxed{\operatorname{Prym}_4\sim_{mathbb Q} A_+\times A_-.}
+\]
+Thus the fourfold Prym does split into two abelian surfaces. This is the valid symmetry consequence; the earlier claim of four elliptic Prym factors was false.
+
+There is a useful function-field description. Since (f(P+T_1)=-f(P)), the function (f) is anti-invariant under (T_1), while (F) is invariant. Hence the two genus-three quotients have quadratic function fields over (E_0=E_A/\langle T_1\rangle) represented by
+\[
+D_+:quad w_+^2=F(P),\qquad
+D_-:quad w_-^2=F(P)/f(P)^2,
+\]
+where the right sides are (T_1)-invariant and so descend to rational functions on (E_0). Both covers have four branch points and genus three. Their pullbacks to (E_A) recover (C_T).
+
+**Symmetry preflight verdict:** this is a genuine decomposition of the fourfold Prym into two surfaces, but it does not yet reduce the Chabauty rank obstruction. Isogeny preserves Mordell--Weil rank:
+\[
+\operatorname{rk}J(C_T)(\mathbb Q)
+=\operatorname{rk}E_A(\mathbb Q)+
+\operatorname{rk}A_+(\mathbb Q)+\operatorname{rk}A_-(\mathbb Q).
+\]
+The required inequality remains that this sum be (<5). Each (A_\pm) is still an abelian surface whose rank is not uniformly bounded in the parameter. This is therefore a structural decomposition and a possible route to explicit genus-two Prym models, **not yet a finite-length proof**.
+
+For completeness, the base translation test is now clean:
+\[
+\frac{F(P+T_1)}{F(P)}=1,\qquad
+\frac{F(P+T_2)}{F(P)}=F(P)^{-3},\qquad
+\frac{F(P+T_3)}{F(P)}=F(P)^{-3}.
+\]
+The last two ratios are nonsquares because ([F]
+e1) in the function-field squareclass group (its divisor has eight odd coefficients). Thus among the three nonzero 2-torsion translations, only (T_1) lifts to the double cover (C_T\to E_A).
+
+Prior-art status: the (V_4) character decomposition is standard Kani--Rosen machinery. Peschmann explicitly left the Prym undecomposed in §8. Targeted searches found no exact application of the deck/(T_1) action to this (C_T); treat the two-surface splitting as a potentially new application, not a novelty claim. The important audit conclusion is that it does not by itself bound the rank.
