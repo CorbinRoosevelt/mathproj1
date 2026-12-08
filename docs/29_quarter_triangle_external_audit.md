@@ -266,6 +266,40 @@ Thus the rank-one-plus-quarter hypothesis has been reduced, in this orientation,
 
 I do not yet know whether (A) plus the cross-gcd restrictions forces a contradiction. The missing step is now quite specific: control the common prime support of (n_1(m_1-n_1)) and (rs), using the fact that both parameter pairs arise from the same cuboid. If they were coprime, (A) would force both products to be squares; but that coprimality has **not** been proved and must not be assumed.
 
+### 3.4 Cyclic interpretation: one odd-numerator triangle is singled out
+
+The preceding calculation is not special to the label (T_3). Let
+[
+T_a=(ag,bc,de),quad T_b=(bg,ac,df),quad T_c=(cg,ab,ef),
+]
+with scales (k_a,k_b,k_c). In a primitive cuboid with (a) odd, (b,c) even, the 2-adic valuations (v_2(b)) and (v_2(c)) are unequal: otherwise the two legs (bg,ac) (or (cg,ab)) of the corresponding derived Pythagorean triangle would both have the same parity after primitive reduction.
+
+If one (T_i) is the quarter triangle, its numerator leg must be odd after primitive reduction. If (T_i) is one of the even-edge triangles, this forces it to be the one whose edge has the smaller 2-adic valuation. Among the other two derived triangles, exactly one then has odd reduced numerator (e g/k_j); call it (T_j), and call the remaining one (T_k). Their Euclid parametrizations have the two orientations
+[
+egin{array}{c|c|c|c}
+&	ext{numerator leg}&	ext{other leg}&	ext{hypotenuse}\
+T_j&k_j(m^2-n^2)&2k_jmn&k_j(m^2+n^2)\
+T_k&2k_kM N&k_k(M^2-N^2)&k_k(M^2+N^2).
+end{array}
+]
+Thus for (P_j=H_j+V_j), (R_j=P_j+U_j), and similarly (P_k,R_k),
+[
+P_j=k_j(m+n)^2,quad R_j=2k_jm(m+n),qquad
+P_k=2k_kM^2,quad R_k=k_k(M+N)^2.
+]
+The two pair-Kummer conditions, after using the squarefree area invariant and (k_ak_bk_cinmathbb Q^2), reduce exactly to
+[
+oxed{2m(m+n)inmathbb Q^2.}
+]
+The other primitive parameter pair (M,N) cancels. The proof is the same multiplication of squareclasses as in §3.3 and is invariant under cyclic permutation of the three edges.
+
+The quarter triangle has smaller parameters (r,s) and area squareclass (2rs). The singled-out odd-numerator triangle has area squareclass (m n(m^2-n^2)). Therefore every rank-one configuration with a quarter point yields
+[
+m=2u^2,quad m+n=v^2,quad
+oxed{n(m-n)sim rs.}
+]
+This is the common arithmetic core of all three cyclic cases. It is not a contradiction by itself. It identifies the next genuine bottleneck: derive a restriction on the common prime support of (n(m-n)) and (rs) from the shared cuboid variables. Do not assume the two products are coprime.
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
