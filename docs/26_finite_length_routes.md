@@ -2334,8 +2334,16 @@ This is a larger rank threshold than Chabauty–Coleman, which requires \(\opera
 
 The method is established prior art. Roberto Hernández, *Rational points on a family of genus 3 hyperelliptic curves*, J. Number Theory 286 (2026), DOI 10.1016/j.jnt.2026.02.008, applies Dem'yanenko–Manin using two independent maps from a genus-three curve to the same elliptic curve when that elliptic curve has rank one; the paper derives explicit height-difference bounds for its family. The present observation is a different application, using the larger endomorphism algebra of \(J(C_T)\).
 
-**Limitation.** The condition \(\operatorname{rk}J(C_{T,r_0})(\mathbb Q(i))<9\) is not known uniformly. In factor notation it is
+**Limitations and an adversarial check.** The condition \(\operatorname{rk}J(C_{T,r_0})(\mathbb Q(i))<9\) is not known uniformly. In factor notation it is
 \[
 r_A(r_0)+2r_1(r_0)+2r_2(r_0)<9,
 \]
-where the \(r_j(r_0)\) are specialized ranks over \(\mathbb Q(i)\). The generic function-field rank zero from §§2.35–2.36 does not upper-bound these specialized ranks. Moreover, the effective height constant in Dem'yanenko–Manin must be controlled as \(r_0\) varies before this becomes a global cuboid argument. Treat this as a promising per-fiber method and a possible source of a relative height inequality, not as a uniform proof.
+where the \(r_j(r_0)\) are specialized ranks over \(\mathbb Q(i)\). The generic function-field rank zero from §§2.35–2.36 does not upper-bound these specialized ranks. Moreover, the effective height constant in Dem'yanenko–Manin must be controlled as \(r_0\) varies before this becomes a global cuboid argument.
+
+There is a further possible obstruction specific to the points we want to exclude. Stoll observes that for a *typical* rational point on a diagonal genus-five curve, the sign-change orbit differences generate positive rank on each of the five elliptic factors; he explicitly says “usually,” not always. If a non-branch cuboid point has non-torsion image on all five rational factors, then over \(\mathbb Q(i)\) the two twist pairs contribute at least rank two each to \(E_1(\mathbb Q(i))\) and \(E_2(\mathbb Q(i))\), while \(E_A\) contributes at least one. The five-factor isogeny would then force
+\[
+\operatorname{rk}J(C_{T,r_0})(\mathbb Q(i))\ge 2\cdot2+2\cdot2+1=9.
+\]
+In that event the rank-\(<9\) Dem'yanenko–Manin criterion is automatically unavailable on the very fiber containing the cuboid point. This implication is conditional: Stoll's generic observation does not prove that every non-branch point has all five projections non-torsion. The torsion exceptions must be analyzed explicitly before treating §2.37 as a useful cuboid-exclusion route.
+
+The next discriminating task is to derive the five quotient maps at a hypothetical nondegenerate cuboid point and determine whether any projection can be torsion over \(\mathbb Q(i)\). If all five are forced non-torsion, record the rank-nine lower bound as a necessary condition and redirect the DM route; if a torsion projection is possible, identify the exact torsion cases and test whether they are excluded by the seven nonzero length conditions.
