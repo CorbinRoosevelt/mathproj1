@@ -3121,3 +3121,32 @@ R^2S^2=(M^2+U^2e^2)(M^2+V^2e^2)
 =M^2H^2+U^2V^2e^4.
 \]
 Thus every nondegenerate rational solution of the \((U,V,W)\) three-square system produces a solution for the pair \((2UV,W^2)\). This is the exact square-distance form of the 2-isogeny \(\psi\circ\phi_B\), and it gives a fourth pair-curve descent target in addition to \((U,V),(U,W),(V,W)\). It is a uniform implication, independent of any rank computation.
+
+
+### 2.48 Cipollini already uses the fifth quotient on two terminal fibers
+
+A closer line-by-line audit of Cipollini, arXiv:2609.14526v1, corrects the earlier impression that the fifth quotient was absent from his terminal methods. Section 3, immediately after the list of 46 fibers handled by variants of Proposition 5, explicitly treats \((m,n)=(80,33)\) and \((94,93)\) by the positive-three-square map to
+\[
+E_B:\quad Y^2=R(R+U^4)(R+V^4),
+\]
+with
+\[
+R=U^2V^2+\frac{U^2V^2W^2}{T^2},\qquad
+Y=\frac{U^2V^2W^2\,y_Uy_Vy_W}{T^3}.
+\]
+This is exactly the fifth quotient used above. Cipollini proves rank zero for both specialized curves by Fisher's higher \(2\)-isogeny descent, checks their complete torsion, and rules out the only positive torsion abscissas by showing the resulting \(T^2\) has odd \(3\)-adic valuation. Thus the fifth quotient is already a known successful **rank-zero fiber-exclusion tool** on these two rows; it is not merely a theoretical extra factor.
+
+This sharpens the current research question. The useful unexplored target is not whether \(E_B\) can ever be used, but whether its rank/Kummer information adds anything on the eight fibers in Cipollini's rank-one height/Kummer table:
+\[
+(38,29),(41,18),(64,49),(64,55),(73,64),(74,3),(92,13),(100,59).
+\]
+The table uses only pairs among \(E_{UV},E_{UW},E_{VW},E_A\). The paper does not give the rank of \(E_B\) on those eight fibers. A rank-zero computation would immediately exclude the fiber, as in the two algebraic rows; a rank-one upper bound could potentially supply another scalar height equation. Rank merely at least one is insufficient for that latter step.
+
+There is a second possible use: impose the fifth quotient's exact \(2\)-Kummer image alongside the two rank-one quotients. But the identities
+\[
+R=(UVy_W/T)^2,\quad R+U^4=(UW y_V/T)^2,\quad
+R+V^4=(VW y_U/T)^2
+\]
+hold identically on the master curve. Hence this condition may already be encoded in the full-five descent or be tautological on the chosen local cover. It must be compared against the actual state construction before counting it as an independent sieve restriction.
+
+**Source:** Cipollini, arXiv:2609.14526v1, §3, lines corresponding to the two algebraic rows \((80,33),(94,93)\), equations for \(R,Y\) and the rank-zero/torsion argument. The eight-row table (14) lists the rank-one pairs and contains no \(E_B\) rank assertion. This is a correction to the earlier narrower summary in this document: the fifth quotient is explicitly used for two rank-zero exclusions, while its possible extra height role on the eight rank-one rows remains open.
