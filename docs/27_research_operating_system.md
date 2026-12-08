@@ -17,8 +17,9 @@ Efficiency is not synonymous with choosing the cheapest task. Some important mat
 1. `docs/20_status.md`: current mathematical state and actual bottlenecks.
 2. This document: how to choose and execute work.
 3. `docs/16_failure_modes_filter.md`: known traps and cheap kill tests.
-4. `docs/17_idea_ledger.md`: previous predictions, outcomes, and retrospectives.
-5. Relevant source documents and scripts; then check `docs/02_literature.md` for prior art.
+4. `docs/28_route_map.md`: consolidated map of closed, blocked, bounded, and preserved routes.
+5. `docs/17_idea_ledger.md`: previous predictions, outcomes, and retrospectives.
+6. Relevant source documents and scripts; then check `docs/02_literature.md` for prior art.
 
 The README's verification report remains important when auditing foundational claims. Do not treat any status summary, ledger label, or prior assistant statement as proof: open the underlying argument and independently verify claims that the proposed work depends on.
 
