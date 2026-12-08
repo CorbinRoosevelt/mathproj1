@@ -2293,9 +2293,12 @@ Since \(\rho\le h^{1,1}=40\), the geometric Mordell–Weil rank is exactly
 \boxed{\operatorname{rk}E_A(\overline{\mathbb Q}(r))=0.}
 \]
 
-Together with §2.35, all four variable elliptic factors \(E_1,E_1^{(-1)},E_2,E_2^{(-1)}\) have arithmetic rank zero over \(\mathbb Q(r)\), and \(E_A\) has geometric rank zero. The five-factor isogeny of §2.14 therefore gives the stronger generic statement
+Together with §2.35, all four variable elliptic factors \(E_1,E_1^{(-1)},E_2,E_2^{(-1)}\) have arithmetic rank zero over \(\mathbb Q(r)\). In fact they all have rank zero over \(\mathbb Q(i)(r)\): §2.35 proves this for \(E_1,E_2\), and their \(-1\)-twists become isomorphic to them over \(\mathbb Q(i)\). The factor \(E_A\) has geometric rank zero. The five-factor isogeny of §2.14 therefore gives
 \[
-\boxed{\operatorname{rk}J(C_T)(\mathbb Q(r))=0.}
+\boxed{
+\operatorname{rk}J(C_T)(\mathbb Q(r))
+=\operatorname{rk}J(C_T)(\mathbb Q(i)(r))=0.
+}
 \]
 In fact the geometric rank of the full Jacobian over \(\overline{\mathbb Q}(r)\) is eight: each of the four variable factors has geometric rank two, while \(E_A\) has geometric rank zero. The arithmetic rank-zero statement over \(\mathbb Q(r)\) is thus a genuine Galois-invariant phenomenon, not a geometric rank-zero assertion for the whole Jacobian.
 
