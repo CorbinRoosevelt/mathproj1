@@ -1627,3 +1627,42 @@ has a rational point above \(P_0\), with \(w/u^{14}=1\) at that point. This fixe
 
 Combining §§2.26–2.28, all 31 nonzero elements of the rational kernel \(\ker\varphi\) now have explicit normalized étale double-cover models with rational lifts of the known \(A_{\rm diag}\)-orbit. The remaining Stoll work is arithmetic: determine the Selmer-image cosets and derive/rank-bound the associated genus-one curves over the quartic fields.
 
+
+
+### 2.29 All 90 Stoll quartic fields lie in one biquadratic extension
+
+The two Stoll cases in §2.26 attach an étale algebra \(K=\mathbb Q(\sqrt b,\sqrt{b'})\) to each pair-difference class. The values \(b,b'\) are ratios of coefficients in the three-variable conic equations. In our canonical model, the ten conic coefficient vectors in the variables \(X_i^2\) have the following squareclasses, in the order of the remaining indices:
+\[
+\begin{array}{c|c|c}
+Q_{ij}&\text{coefficients of }(X_k^2)&\text{squareclasses}\\ \hline
+Q_{01}&(-(1+\kappa),\ \kappa^2,\ -1)&(1,1,-1)\\
+Q_{02}&(-1,\ \kappa^2,\ \kappa-1)&(-1,1,-1)\\
+Q_{03}&(-1,\ 1+\kappa,\ \kappa)&(-1,1,\kappa)\\
+Q_{04}&(-1,\ 1-\kappa^2,\ \kappa^3)&(-1,1,\kappa)\\
+Q_{12}&(-4\kappa(1+\kappa),\ \kappa,\ 1)&(-\kappa,\kappa,1)\\
+Q_{13}&(-4\kappa^2,\ 1,\ 1)&(-1,1,1)\\
+Q_{14}&(4\kappa,\ 1,\ -\kappa)&(\kappa,1,-\kappa)\\
+Q_{23}&(-4\kappa^2(1+\kappa),\ 1,\ 1)&(-1,1,1)\\
+Q_{24}&(4\kappa(1-\kappa^2),\ 1,\ -\kappa)&(\kappa,1,-\kappa)\\
+Q_{34}&(-4\kappa^3,\ 1,\ -1)&(-\kappa,1,-1).
+\end{array}
+\]
+Here we used the Pythagorean identities
+\[
+1+\kappa=\left(\frac{a^2+2ab-b^2}{a^2+b^2}\right)^2,\qquad
+1-\kappa=\left(\frac{a^2-2ab-b^2}{a^2+b^2}\right)^2.
+\]
+Thus every coefficient has squareclass in
+\[
+\langle -1,\kappa\rangle
+=\{1,-1,\kappa,-\kappa\}
+\subset\mathbb Q^\times/\mathbb Q^{\times2}.
+\]
+Every \(b,b'\) in Stoll's Case 1 or Case 2 is a ratio of two such coefficients. Therefore every associated quartic étale algebra embeds in
+\[
+\boxed{L=\mathbb Q(i,\sqrt{\kappa}).}
+\]
+This remains true for all 90 choices of representations and coordinate orderings; the algebra may be a proper subfield or a split étale algebra, but its Galois closure is contained in this single biquadratic field. If \(\kappa\) is a rational square, \(L=\mathbb Q(i)\) and the quartic algebras degenerate accordingly.
+
+**Why this matters.** The covering collection no longer produces 90 unrelated quartic fields. For each cuboid parameter, every genus-one curve in the Stoll reduction is defined over a subfield of the same \(L\); the only variable quadratic generator is \(\sqrt\kappa\). In particular, the field discriminants are supported only at \(2\) and primes dividing the numerator/denominator of \(\kappa\). This is a genuine arithmetic simplification, but it does not itself bound the ranks or Selmer groups of the genus-one curves.
+
