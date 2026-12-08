@@ -2776,3 +2776,161 @@ The \(-2\)-twist carries the \(P_1\) rank-one direction, whereas the \(-1\)-twis
 **Interpretation.** This is a generic function-field rank statement, not a rank bound for rational specializations. It explains why the plus-plus quotient is a rank-zero family generically, while any nondegenerate Euler-brick point forces a specialization with rank at least one by §2.42(c). A perfect cuboid must therefore lie on a rank-jump specialization of this specific elliptic surface. The rank-jump set may still be infinite; no uniform bound follows.
 
 **Prior-art classification.** Naskrecki's 2016 paper, arXiv:1609.04715, studies exactly the two-factor family \(y^2=x(x-\alpha a^2)(x-\beta b^2)\) under \(\alpha a^2+\beta b^2=\gamma c^2\). Our plus-plus model has \((\alpha,\beta,\gamma)=(-1,-1,-1)\), equivalently \((-1,-1,1)\) in the sign convention of his 2013 Remark 6.6. The 2016 Theorem 3.1 supplies the geometric rank-two lattice for the Pythagorean family; Theorem 3.2 gives lower bounds when \(-2\gamma\) or \(\alpha\beta\gamma\) is a square. In our case these are \(2\) and \(-1\), neither square in \(\mathbb Q\), so that theorem is silent. The 2013 Lemma 6.5 supplies the explicit generators and the \(i\)-conjugation action used above. The additional \(\sqrt2\)-conjugation identity is our direct group-law calculation. This appears to determine the generic \(\mathbb Q(t)\)-rank for this specific sign case, but it does not solve the specialization rank-upper-bound problem posed in Remark 6.6; novelty is not claimed pending a broader archive search.
+
+
+
+### 2.44. The fifth elliptic quotient of the master genus-five curve
+
+This is a separate audit of the genus-five curve used in the master-fibre method, not the \(C_T\) curve of §§2.11–2.37. Fix a primitive Pythagorean triple
+\[
+U=t^2-1,\qquad V=2t,\qquad W=t^2+1,\qquad U^2+V^2=W^2,
+\]
+and consider
+\[
+C_{U,V,W}:\quad
+y_U^2=T^2+U^2,\quad y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
+\]
+Its sign-change group \((\mathbb Z/2)^3\) gives three genus-one pair quotients
+\[
+D_{ij}:z_{ij}^2=(T^2+d_i^2)(T^2+d_j^2)
+\quad (ij=UV,UW,VW)
+\]
+and one genus-two triple quotient
+\[
+D_{UVW}:z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2).
+\]
+The latter has the two involutions \((T,z)\mapsto(-T,z)\) and \((T,z)\mapsto(-T,-z)\), with elliptic quotients
+\[
+E_A:\ Y^2=(X+U^2)(X+V^2)(X+W^2)
+\]
+and
+\[
+D_B:\ Y^2=X(X+U^2)(X+V^2)(X+W^2).
+\]
+The Jacobian of \(D_B\) is the elliptic curve
+\[
+E_B:\ y^2=x(x+U^4)(x+V^4).
+\]
+Indeed, with \(A=U^2,B=V^2,C=W^2\), the quartic-to-cubic substitution
+\[
+u=\frac{ABC}{X},\qquad v=\frac{ABC\,Y}{X^2},\qquad x=u+AB
+\]
+gives \(v^2=x(x+A^2)(x+B^2)\). This is the fifth factor: the three \(D_{ij}\) quotients, together with \(E_A,E_B\), yield
+\[
+\boxed{J(C_{U,V,W})\ \sim_{\mathbb Q}\
+E_{UV}\times E_{UW}\times E_{VW}\times E_A\times E_B,}
+\]
+where
+\[
+E_{ij}:\ y^2=x(x+d_i^2)(x+d_j^2).
+\]
+The quotient construction is standard; Cipollini's 2026 paper already uses the second elliptic quotient of the genus-two triple branch in its negative-branch analysis. The point here is to audit all five factors together.
+
+**Generic ranks of the five factors.**
+
+1. \(E_A\), after \(x=X+W^2\), is \(y^2=x(x-U^2)(x-V^2)\). It has rank one over \(\mathbb Q(t)\) and geometric rank two, by the Naskrecki generators cited in §2.43.
+2. \(E_{UV}\) is the \((-1)\)-twist of \(E_A\). The character calculation in §2.43 gives
+   \[
+   \operatorname{rank}E_{UV}(\mathbb Q(t))=0,\qquad
+   \operatorname{rank}E_{UV}(\overline{\mathbb Q}(t))=2.
+   \]
+3. For \(E_{UW}\) and \(E_{VW}\), the minimal Weierstrass models have
+   \[
+   \begin{aligned}
+   E_{UW}:&\quad a_2=2(t^4+1),\quad a_4=(t^4-1)^2,\\
+   E_{VW}:&\quad a_2=t^4+6t^2+1,\quad a_4=4t^2(t^2+1)^2.
+   \end{aligned}
+   \]
+   Their invariants satisfy
+   \[
+   c_4(E_{UW})=c_4(E_{VW})=16(t^8+14t^4+1),\quad
+   c_6(E_{UW})=-c_6(E_{VW}),
+   \]
+   and
+   \[
+   \Delta(E_{UW})=\Delta(E_{VW})
+   =256t^4(t^4-1)^4.
+   \]
+   Each minimal elliptic surface has six \(I_4\) fibers, at \(0,\pm1,\pm i,\infty\). It is a K3 surface, so \(h^{1,1}=20\); the trivial lattice already has rank \(2+6\cdot3=20\). Shioda–Tate therefore gives geometric Mordell–Weil rank zero for both. They are \((-1)\)-twists of one another.
+4. For \(E_B:y^2=x(x+U^4)(x+V^4)\),
+   \[
+   \Delta(E_B)=16U^8V^8(U^4-V^4)^2
+   =4096t^8(t^2-1)^8(t^2+1)^4(t^4-6t^2+1)^2.
+   \]
+   Its minimal surface has fibers \(I_8\) at \(0,\pm1,\infty\), \(I_4\) at \(\pm i\), and \(I_2\) at the four roots of \(t^4-6t^2+1\). Thus \(\chi=4\), \(h^{1,1}=40\), and the reducible-fiber root lattice has rank
+   \[
+   4\cdot7+2\cdot3+4\cdot1=38.
+   \]
+   The trivial lattice has rank \(2+38=40\), so Shioda–Tate gives
+   \[
+   \operatorname{rank}E_B(\overline{\mathbb Q}(t))=0.
+   \]
+   The \(c_4\) is nonzero at every listed singular fiber; the model is minimal there and at infinity.
+
+Consequently,
+\[
+\operatorname{rank}J(C_{U,V,W})(\mathbb Q(t))=1,\qquad
+\operatorname{rank}J(C_{U,V,W})(\overline{\mathbb Q}(t))=4.
+\]
+Over \(\mathbb Q(i)(t)\), the two \((-1)\)-twist pairs become isomorphic; the function-field rank is two.
+
+**A nondegenerate rational point forces all five specialized factors to have positive rank.**
+
+Suppose \(T>0\) and \(y_U,y_V,y_W\in\mathbb Q\) satisfy the three equations. For each pair,
+\[
+P_{ij}=(T^2,T y_i y_j)\in E_{ij}(\mathbb Q)
+\]
+has all three Kummer coordinates \(T^2,T^2+d_i^2,T^2+d_j^2\) square, hence lies in \(2E_{ij}(\mathbb Q)\).
+
+For \(E_{UV}\), the torsion group is \(C_2\times C_4\), as in §2.42. The same is true for \(E_{UW}\) and \(E_{VW}\): each has full rational 2-torsion and the rational order-four point
+\[
+R_{ij}=(d_i d_j,d_i d_j(d_i+d_j)),\qquad 2R_{ij}=(0,0).
+\]
+If \(R_{UW}\) were divisible by two, the Kummer criterion would force \(UW\) to be a square; since \(\gcd(U,W)=1\), both \(U,W\) would be squares, and then \(V^2=W^2-U^2\) would be a nonzero difference of fourth powers equal to a square. Fermat's descent rules this out. The \(VW\) case is identical, and the \(UV\) case is excluded by \(W^2=U^2+V^2\) and Fermat's theorem on sums of two fourth powers. Mazur's theorem now gives \(E_{ij}(\mathbb Q)_{\rm tors}=C_2\times C_4\) in all three cases. Since \(P_{ij}\) is nonzero and 2-divisible, it is non-torsion.
+
+The point
+\[
+P_A=(T^2,y_Uy_Vy_W)\in E_A(\mathbb Q)
+\]
+also has trivial Kummer class. The three rational 2-torsion points of \(E_A\) are not divisible by two: for the two nontrivial difference conditions one would need \(U^2-V^2\) or \(V^2-U^2\) to be a square, again contradicting Fermat's difference-of-fourth-powers theorem; the third condition is negative. Thus \(E_A(\mathbb Q)_{\rm tors}=C_2\times C_2\), and \(P_A\) is non-torsion.
+
+The fifth projection is particularly useful. Under the quartic-to-cubic substitution above, the point
+\[
+(T^2,T y_Uy_Vy_W)\in D_B
+\]
+maps to
+\[
+P_B=\left(
+\frac{U^2V^2(T^2+W^2)}{T^2},
+\frac{U^2V^2W^2y_Uy_Vy_W}{T^3}
+\right)\in E_B(\mathbb Q).
+\]
+Its three Kummer coordinates are
+\[
+x_B=\left(\frac{UVy_W}{T}\right)^2,\quad
+x_B+U^4=\left(\frac{UW y_V}{T}\right)^2,\quad
+x_B+V^4=\left(\frac{VW y_U}{T}\right)^2.
+\]
+Hence \(P_B\in2E_B(\mathbb Q)\). The torsion group of \(E_B\) is exactly \(C_2\times C_8\): it has full rational 2-torsion, and
+\[
+R=(U^2V^2,U^2V^2W^2),\quad 2R=(0,0),
+\]
+is itself divisible by two, with a rational half
+\[
+S=\left(
+U^2V^2+U^2VW+UV^2W+UVW^2,\,
+(UV+UW)(UV+VW)(UW+VW)
+\right).
+\]
+Thus \(2E_B(\mathbb Q)_{\rm tors}=\langle R\rangle\), whose only finite nonzero \(x\)-coordinate is \(U^2V^2\). But \(x_B>0\), and \(x_B=U^2V^2\) would imply \(y_W^2=T^2\), contradicting \(y_W^2=T^2+W^2\). So \(P_B\) is non-torsion.
+
+We have proved the conditional but uniform statement
+\[
+\boxed{\text{If }C_{U,V,W}(\mathbb Q)\text{ has a point with }T>0,
+\text{ then }\operatorname{rank}J(C_{U,V,W})(\mathbb Q)\ge5.}
+\]
+This is exactly the genus. Therefore classical Chabauty–Coleman using the full genus-five Jacobian cannot apply on a fiber that actually contains a nondegenerate cuboid point. This does **not** rule out elliptic Chabauty, quadratic Chabauty, covering methods, or p-adic height sieves.
+
+**Strategic consequence — preserve as a live route.** A perfect cuboid candidate forces simultaneous rank jumps in the geometrically rank-zero factors \(E_{UW},E_{VW},E_B\), as well as a rational-rank jump in \(E_{UV}\); \(E_A\) supplies the generic rank-one factor. This suggests testing whether the extra elliptic projections give independent p-adic height constraints beyond the two-quotient sieve in Cipollini. It is not yet a contradiction: specialized ranks can jump, and the five height conditions may be dependent. The next audit should derive the five maps' pullbacks on \(J(C)\), check their isogeny relations and local height pairings, and only then decide whether the additional factors strengthen the uniform sieve.
+
+**Prior-art classification.** The pair/triple quotient construction is standard and the four simpler quotients are explicit in Cipollini, arXiv:2609.14526; the second elliptic quotient of the genus-two triple branch is also used there in the negative-branch analysis. The fifth factor \(E_B\) is therefore not claimed as a new curve. The six-\(I_4\) and \(I_8^4I_4^2I_2^4\) Shioda–Tate rank-zero calculations, the exact \(C_2\times C_8\) torsion audit, and the resulting simultaneous rank-jump condition are the additional deductions recorded here. No novelty claim is made pending a wider archive search.
