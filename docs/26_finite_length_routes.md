@@ -3014,3 +3014,41 @@ Equivalently, after replacing each elliptic height by its canonical height, the 
 **What this does and does not give.** The fifth map is geometrically eligible for the same height-comparison framework as the four simpler maps; its pullback divisor is not a new line-bundle class. If \(E_B(\mathbb Q)\) has rank one on a fiber and a certified generator is available, its p-adic logarithm can in principle be inserted as an additional scalar term in the height sieve. If its rank is at least two, the one-variable rank-one reduction is unavailable without a higher-dimensional height analysis. No independence of the resulting p-adic equations has been proved here. In particular, (2.45.2) is a fixed-fiber divisor calculation, not a uniform height bound as \((U,V,W)\) varies.
 
 **Prior-art status.** Pullback of canonical heights along maps and the bounded-height invariance under linear equivalence are standard. The explicit identification \(\phi_B^*(O_B)=D_0\sim D_\infty\) is a direct calculation from the fifth map already present in Cipollini's and the external Lean formulations. I have not found a source that states the five-divisor identity in this exact form, but this targeted check is not sufficient for a novelty claim.
+
+
+### 2.46 The fifth factor has a second pair-curve model
+
+There is a useful alternate model for the fifth projection. Put
+\[
+E_B:y^2=x(x+U^4)(x+V^4),\qquad
+P_B=(x_B,y_B),
+\]
+with \(x_B=U^2V^2(T^2+W^2)/T^2\). Quotienting \(E_B\) by \((0,0)\), then translating the new x-coordinate by \(-W^4\), gives a degree-two isogeny
+\[
+\psi:E_B\longrightarrow E_*,
+\qquad
+E_*:y^2=x(x+4U^2V^2)(x+W^4),
+\]
+whose x-coordinate is
+\[
+x(\psi(P_B))=\frac{(x_B-U^2V^2)^2}{x_B}
+=\left(\frac{UVW^2}{T y_W}\right)^2.
+\tag{2.46.1}
+\]
+The other two Kummer coordinates are also explicit squares:
+\[
+\begin{aligned}
+x(\psi(P_B))+4U^2V^2
+&=\left(\frac{UV(2T^2+W^2)}{T y_W}\right)^2,\\
+x(\psi(P_B))+W^4
+&=\left(\frac{W^2y_Uy_V}{T y_W}\right)^2.
+\end{aligned}
+\tag{2.46.2}
+\]
+Thus \(\psi(P_B)\in2E_*(\mathbb Q)\). This is the elliptic-curve form of the external Lean theorem Kubert.isSol_isogeny: a cuboid point gives an IsSol(2UV,W²) solution on the double-angle Pythagorean triple \((2UV,U^2-V^2,W^2)\).
+
+The torsion of \(E_*\) is exactly \(C_2\times C_4\). It has full rational 2-torsion and order-four points because its two positive parameters \((2UV)^2,W^4\) are squares. An order-eight point, by Knaf–Selder–Spindler's criterion, would require \(2UV\) itself to be a square. But then the area \(UV/2\) of the primitive Pythagorean triangle \((U,V,W)\) would be a rational square, contradicting Fermat's square-area theorem. There is no 3-primary torsion: \(E_B\) has torsion \(C_2\times C_8\), and the degree-two isogeny has no odd-order kernel. Mazur's theorem now gives \(E_*(\mathbb Q)_{\rm tors}\cong C_2\times C_4\).
+
+Since \(2E_*(\mathbb Q)_{\rm tors}=\{O,(0,0)\}\), while (2.46.1) is positive and nonzero for \(T\ne0\), the point \(\psi(P_B)\) is non-torsion. This independently checks the fifth-factor rank contribution.
+
+**Use and limitation.** The isogenous pair model is useful because it can be fed directly into the existing IsSol/pair-curve rank-zero machinery. If \(E_*(\mathbb Q)\) has rank zero on a particular fiber, the fiber is excluded immediately. This is not a sixth independent factor: \(E_*\) is isogenous to \(E_B\), so it contributes the same Mordell–Weil rank. Its pullback identity divisor under \(\psi\circ\phi_B\) is \(2D_0\sim2D_\infty\), consistent with §2.45.
