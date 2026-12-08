@@ -205,5 +205,9 @@
 
 
 
-| 30 | Dec 8 | Rational diagonal genus-five structure and Stoll method | find a rational \((C_2)^4\) subgroup with genus-zero quotient | \(B(P,z)=(-P-T,1/z)\), \(C(P,z)=(-P-T-T_1,1/z)\), together with \(\delta,\upsilon\), generate a rational \(A_{\rm diag}\cong(C_2)^4\); quotient is \(\mathbb P^1\) with five rational branch points of inertia two | P / group action, branch inertia, and character dimensions derived; explicit canonical coefficient matrix not yet computed | compute branch points and diagonal model; identify five elliptic quotients and use Stoll's rational 2-torsion covering collection | very high |
+| 30 | Dec 8 | Rational diagonal genus-five structure and Stoll method | find a rational \((C_2)^4\) subgroup with genus-zero quotient | quotient coordinate \(t=x_E(2P+T)\); branch values \(\infty,-A,2,-2,2+4\kappa\); corrected inertia \(\delta B,C,\upsilon B,\upsilon C,\delta\); diagonal canonical equations in docs/26 §2.19 up to four twist classes | P / explicit branch set, inertia fixed-point checks, Legendre parameters and diagonal equations with \(d_4=1\); remaining \(d_0,\ldots,d_3\) undetermined | determine the four twists, ten conics, and Stoll covering/Selmer data; seek uniformity in \(\kappa\) | very high |
+
+
+
+| 31 | Dec 8 | Audit inertia elements over the five branch values | distinguish base stabilizers from actual stabilizers on the double cover | at a fixed base point, \(B\) has \(F=-1\), so \(\delta B\), not \(B\), fixes the lifted points; similarly \(\upsilon B\), not \(\delta\upsilon B\), is inertia over \(t=2\) | P / explicit fiber-coordinate fixed-point check; previous inertia list withdrawn | use the corrected inertia vectors in all character and diagonal-model calculations | high |
 
