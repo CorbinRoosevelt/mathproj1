@@ -1116,7 +1116,7 @@ j_{-A}=j_{-2}&=256\frac{(\kappa^2+\kappa+1)^3}{\kappa^2(\kappa+1)^2}=j(E_1),\\
 j_{t_*}&=256\frac{(\kappa^4-\kappa^2+1)^3}{\kappa^4(\kappa^2-1)^2}=j(E_A).
 \end{aligned}
 \]
-This matches the five elliptic factors in §2.14: the two quotients omitting \(\infty,2\) are the two \(E_2\)-twist factors, the two omitting \(-A,-2\) are the two \(E_1\)-twist factors, and the quotient omitting \(t_*\) is \(E_A\), up to isomorphism over \(\mathbb Q\). The exact assignment of the two twists within each repeated-\(j\) pair, equivalently the four \(d_i\), still needs to be computed. The canonical diagonal form is now explicit modulo this small twist-identification problem.
+This matches the three \(j\)-invariants and multiplicities in the five-factor decomposition of §2.14. It is consistent with the character factors being \(E_A,E_1,E_1^{(-1)},E_2,E_2^{(-1)}\), but the exact \(\mathbb Q\)-isomorphisms and the four twist classes \(d_0,\ldots,d_3\) have not yet been checked. The canonical diagonal form is explicit modulo these twist identifications.
 
 **The ten conics.** Put \(u_i=d_iX_i^2\). The three canonical quadrics are equivalent to
 \[
@@ -1150,5 +1150,58 @@ lie in \(J(C_T)[2](\mathbb Q)\). They satisfy the four independent relations
 \]
 with the fifth relation dependent. This gives a rational subgroup of dimension at most five. To identify it with the full kernel of the five-elliptic quotient isogeny, verify the expected degree \(2^5\) and that these nine classes span a five-dimensional group; the rational-point and diagonal-model hypotheses required by Stoll are now established.
 
-**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). The diagonal canonical model, all ten rational conics, and the rational candidate 2-torsion subgroup are explicit. This is the structural setup used in Stoll, §§2–3. His method still requires the elliptic Mordell–Weil/2-Selmer data, local images, and rank bounds for the associated elliptic curves over quartic fields. Applying it to each fixed \(\kappa\) only gives a per-fiber computation. To affect the cuboid problem, the Selmer/covering analysis must be made uniform over the Pythagorean parameter \(\kappa\) (or be replaced by a theorem on the total parameter surface). No such uniform result is yet available.
+**Stoll-method applicability check.** The point of \(C_T\) above \(P=O\in E_A(\mathbb Q)\) is rational: \(O\) is a rational simple branch point of \(C_T\to E_A\). Thus \(C_T(\mathbb Q)\ne\varnothing\). The diagonal canonical model and ten rational conics are explicit. The nine divisor-difference classes from the conics satisfy four independent relations and span a rational subgroup of \(J(C_T)[2]\) of dimension at most five; the remaining algebraic check is that this subgroup has dimension five and equals the isogeny kernel.
 
+Stoll's method is more specific than ordinary Chabauty on \(J(C_T)\): for each nonzero kernel class it constructs étale double covers and genus-one curves over (typically) biquadratic quartic fields, then applies elliptic-curve Chabauty when the relevant Mordell–Weil rank is strictly less than four. The algorithm requires 2-Selmer bounds, local images, and finite-index Mordell–Weil subgroups for those quartic-field elliptic curves. Thus it avoids the condition \(\operatorname{rk}J(C_T)<5\), but it is not automatic and remains a per-fiber computation unless these data can be controlled uniformly in \(\kappa\). No such uniform result is yet available.
+
+
+
+### 2.20 Function-field elliptic surfaces for \(E_1,E_2\): a uniform generic-rank bound
+
+Put
+\[
+r=b/a,\qquad
+\kappa=\frac{4r(1-r^2)}{(1+r^2)^2},
+\]
+so
+\[
+1+\kappa=\left(\frac{1+2r-r^2}{1+r^2}\right)^2,\qquad
+1-\kappa=\left(\frac{1-2r-r^2}{1+r^2}\right)^2.
+\]
+After \(X=4x,\ Y=8y\), the factor \(E_1\) becomes
+\[
+\mathcal L_{-\kappa}:\quad y^2=x(x-1)(x+\kappa),
+\]
+the Legendre family with parameter \(\lambda=-\kappa\). The factor \(E_2\), after \(X=-4x,\ Y=8y\), is the quadratic twist by \(-1\) of the Legendre family with parameter \(\lambda=\kappa\).
+
+The Legendre elliptic surface over \(\mathbb P^1_\lambda\) has singular fibers \(I_2\) at \(\lambda=0,1\) and \(I_2^*\) at \(\lambda=\infty\). The degree-four map \(r\mapsto\kappa(r)\) has:
+- four simple preimages of \(0\): \(r=0,1,-1,\infty\);
+- two double preimages of \(1\), because \(1-\kappa\) is a square with two simple roots before squaring;
+- two double poles at \(r=\pm i\).
+
+For \(\lambda=-\kappa\), the same statement holds with the two double preimages of \(-1\) in place of \(1\). Under base change, \(I_2\) pulls back to \(I_2\) at the four simple points and to \(I_4\) at the two double points; \(I_2^*\) under quadratic ramification becomes \(I_4\). Hence both elliptic surfaces have fiber configuration
+\[
+I_2^4 I_4^4.
+\]
+Their Euler number is \(4\cdot2+4\cdot4=24\), so they are elliptic K3 surfaces. The reducible-fiber root lattice has rank
+\[
+4(2-1)+4(4-1)=16.
+\]
+By Shioda–Tate,
+\[
+\rho=2+16+\operatorname{rk}E_i(\overline{\mathbb Q}(r)),
+\]
+and \(\rho\le20\) for a K3 surface. Therefore
+\[
+\boxed{\operatorname{rk}E_1(\overline{\mathbb Q}(r))\le2,\qquad
+\operatorname{rk}E_2(\overline{\mathbb Q}(r))\le2.}
+\]
+The same geometric bound holds for their constant \(-1\)-twists. This is a proved uniform bound on the **generic function-field ranks**, not on the ranks of all specialized curves \(E_i(r_0)(\mathbb Q)\); specialization can increase rank. It therefore does not yet supply the rank bounds needed in every Stoll quartic-field cover, but it gives a small finite-dimensional starting point for a function-field descent.
+
+There is an additional simplification for 2-descent over \(\mathbb Q(r)\). For \(E_1\), the three root differences are \(-1,\kappa,1+\kappa\), and \(1+\kappa\) is a square in \(\mathbb Q(r)\). For \(E_2\), they are \(-1,\kappa,1-\kappa\), and \(1-\kappa\) is a square. Since
+\[
+[\kappa]=[-r(r-1)(r+1)]\in\mathbb Q(r)^\times/\mathbb Q(r)^{\times2},
+\]
+the 2-descent image is contained in the subgroup generated by the two squareclasses \([-1]\) and \([\kappa]\) in each component. Thus the naive function-field 2-Selmer container has dimension at most four (three components with product one). This makes Stoll's specialization-injectivity method for \(E(\mathbb Q(r))\) a concrete next test: compute the exact descent image and use a small number of rational specializations to determine the generic Mordell–Weil group.
+
+**Limitation:** even an exact determination of \(E_i(\mathbb Q(r))\) does not bound \(E_i(r_0)(\mathbb Q)\) for every rational \(r_0\). The K3 rank bound and function-field descent are useful structural inputs, not a uniform specialization theorem.
