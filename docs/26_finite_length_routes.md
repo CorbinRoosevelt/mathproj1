@@ -1292,3 +1292,63 @@ The conic table in §2.19 is now fully explicit by substituting
 \]
 The key point is that the twist constants were determined from a local expansion at a rational branch point, rather than by constructing four global quotient maps. This is both shorter and independently checkable.
 
+
+
+### 2.23 Explicit identification of all five character elliptics
+
+Let \(\rho_+=\sqrt{1+\kappa}\in\mathbb Q\). The twist classes from §2.22 give the following explicit isomorphisms of the five character quotient curves with the elliptic factors of §2.14.
+
+- \(i=1\): \(Y_1^2=-(t-2)(t+2)(t-t_*)\). With \(X=2-t\), this is
+  \[
+  Y_1^2=X(X+4\kappa)(X-4)=E_1.
+  \]
+- \(i=3\): \(Y_3^2=-\kappa(t+A)(t-2)(t-t_*)\). With \(X=(t-2)/\kappa\), this is \(Y_3^2=-\kappa^4X(X+4\kappa)(X-4)\). Thus \(\widehat Y_3=Y_3/\kappa^2\) gives \(E_1^{(-1)}\).
+- \(i=2\): \(Y_2^2=-(t+A)(t+2)(t-t_*)\). With \(X=(t-t_*)/(1+\kappa)\), this is \(Y_2^2=-(1+\kappa)^3X(X+4\kappa)(X+4)\). Thus \(\widehat Y_2=Y_2/\rho_+^3\) gives \(E_2^{(-1)}\).
+- \(i=0\): put
+  \[
+  X=-\frac{4\kappa^2(t+2)}{4\kappa^2+t-2},\qquad D=4\kappa^2+t-2.
+  \]
+  Direct substitution gives
+  \[
+  \frac{(t+A)(t-2)(t+2)(t-t_*)}{D^4}
+  =-\frac{X(X+4)(X+4\kappa)}
+  {64\kappa^3(\kappa-1)^2(1+\kappa)}.
+  \]
+  Since \(Y_0^2=-\kappa(t+A)(t-2)(t+2)(t-t_*)\), the coordinate
+  \[
+  \widehat Y_0=\frac{8\kappa(\kappa-1)\rho_+Y_0}{D^2}
+  \]
+  satisfies \(\widehat Y_0^2=X(X+4)(X+4\kappa)=E_2\).
+- \(i=4\): \(Y_4=y_E(2P+T)\) gives \(E_A\) directly.
+
+Consequently the five character elliptics are exactly
+\[
+E_2,\quad E_1,\quad E_2^{(-1)},\quad E_1^{(-1)},\quad E_A
+\]
+in the order \(i=0,1,2,3,4\). This completes the twist identification left open in §2.19.
+
+
+
+### 2.24 Character orthogonality supplies the five-elliptic isogeny despite repeated \(j\)-invariants
+
+There are repeated geometric isomorphism classes among the five factors: \(E_1\) and \(E_1^{(-1)}\) have the same \(j\), as do \(E_2\) and \(E_2^{(-1)}\). Thus one must not justify the five-factor isogeny by claiming that all five elliptic curves are pairwise non-isogenous over \(\overline{\mathbb Q}\).
+
+Instead use the \(A_{\rm diag}\)-action. The five holomorphic differentials \(dt/Y_i\) transform by five distinct characters \(\chi_i\). Let \(\pi_i:C_T\to F_i=C_T/\langle v_i\rangle\) be the degree-two quotient by the \(i\)-th coordinate-sign involution, and let \(E_i^{\rm Stoll}=\operatorname{Jac}(F_i)\). The pullback \(\pi_i^*H^0(F_i,\Omega^1)\) is the \(\chi_i\)-eigenspace. For \(i\ne j\), the correspondence
+\[
+\pi_{j,*}\pi_i^*:E_i^{\rm Stoll}\longrightarrow E_j^{\rm Stoll}
+\]
+is \(A_{\rm diag}\)-equivariant, but its source and target differentials have distinct characters. Hence this homomorphism is zero, even when the elliptic curves become isomorphic over \(\overline{\mathbb Q}\).
+
+The diagonal compositions are multiplication by two. Therefore the product map
+\[
+\varphi:J(C_T)\longrightarrow\prod_{i=0}^4 E_i^{\rm Stoll}
+\]
+is an isogeny and its dual satisfies
+\[
+\widehat\varphi\varphi=[2]_{J(C_T)},\qquad
+\varphi\widehat\varphi=[2]_{\prod E_i^{\rm Stoll}}.
+\]
+In particular \(\ker\varphi\subset J(C_T)[2]\) and has order \(2^5\). The coordinate-sign quotient elliptics are isogenous to the five character elliptics in §2.23; the repeated \(j\)-pairs do not invalidate the isogeny, because the cross-correspondences vanish by character orthogonality.
+
+The conic classes \(T_{ij}\) from §2.19 lie in \(\ker\varphi\) and generate a rational subgroup of dimension at most five. To identify this subgroup with the full kernel, it remains to verify that the nine displayed classes have exactly the four standard relations (equivalently, that their span has dimension five). This is now a finite explicit 2-torsion calculation in the displayed diagonal model, rather than a generic non-isogeny assumption.
+
