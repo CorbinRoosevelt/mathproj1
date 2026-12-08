@@ -300,6 +300,49 @@ m=2u^2,quad m+n=v^2,quad
 ]
 This is the common arithmetic core of all three cyclic cases. It is not a contradiction by itself. It identifies the next genuine bottleneck: derive a restriction on the common prime support of (n(m-n)) and (rs) from the shared cuboid variables. Do not assume the two products are coprime.
 
+### 3.5 A new 2-adic consequence of the area-squareclass match
+
+The relation (n(m-n)sim rs) has an immediate parity consequence that is easy to miss.
+
+The singled-out non-quarter triangle has (m=2u^2) and (n,m-n) odd. Hence
+[
+v_2(n(m-n))=0.
+]
+Since squareclasses have the same valuation parity, (v_2(rs)) must be even. But (r,s) are coprime of opposite parity, so (rs) is even and therefore
+[
+oxed{v_2(rs)ge2.}
+]
+The even leg of the quarter triangle is (4rs	au^2), with (	au) odd, so its 2-adic valuation is
+[
+2+v_2(rs)ge4,qquad 2+v_2(rs)equiv0pmod2.
+]
+
+Translating back to the original even edges gives a necessary condition for **any rank-one configuration**:
+[
+oxed{v_2(b)equiv v_2(c)pmod2,qquad v_2(b)
+e v_2(c).}
+	ag{2-adic rank-one filter}
+]
+More precisely:
+- If the quarter triangle is (T_a=(ag,bc,de)), then
+  [
+  v_2(b)+v_2(c)=2+v_2(rs)ge4
+  ]
+  is even. Here (k_a=gcd(ag,bc)) is odd.
+- If it is (T_b=(bg,ac,df)), then
+  [
+  v_2(c)-v_2(b)=2+v_2(rs)ge4.
+  ]
+- If it is (T_c=(cg,ab,ef)), then
+  [
+  v_2(b)-v_2(c)=2+v_2(rs)ge4.
+  ]
+
+The unequal-valuation fact (v_2(b)
+e v_2(c)) already follows from (b^2+c^2=f^2): equal valuations would make (v_2(f^2)) odd. Thus the new content is that their valuations must have the **same parity**, with a stronger gap when the quarter point is on an even-edge triangle.
+
+This does not rule out a perfect cuboid or even a rank-one configuration in every 2-adic class. It does give a clean local filter: if a hypothetical cuboid has (v_2(b)) and (v_2(c)) of opposite parity, its congruent-number configuration cannot have rank one. The external project already proves rank at least two by a different route; this is an independently derived Kummer/quarter-triangle consequence, not a new proof of the global problem.
+
 ## 4. A nearby but distinct branch: type-A boxes and Sharipov's third polynomial
 
 The same Lean project defines a type-A box as a face cuboid ((x,y,c)) with the additional square
