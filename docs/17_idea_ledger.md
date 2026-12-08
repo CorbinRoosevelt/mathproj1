@@ -182,3 +182,13 @@
 - This is a genuine structural simplification of the genus-five Jacobian, but not an arithmetic rank bound: restriction of scalars preserves the combined Mordell–Weil rank.
 - Archive search found AMRAL Radical-FDRS R4's five-elliptic decomposition of a different fixed-slice genus-five fiber. This is close enough to prevent broad novelty claims, but no equivalence with Peschmann's \(C_T\) was established.
 - **Process adjustment:** compare covering diagrams and branch data, not just genus or the words “Prym decomposition”; when retracting, supersede the false statement in place as well as appending the correction.
+
+
+| 26 | Dec 8 | Reciprocal \(T_2\)-lift and five-elliptic Prym decomposition | re-audit the no-\(T_2\)-lift conclusion by testing all birational lifts, not just square multipliers | \(F(P+T_2)=F(P)^{-1}\), so \(\upsilon(P,z)=(P+T_2,1/z)\) is an automorphism; with \(\rho,\sigma,\delta\) it gives \(D_8\times C_2\); genus-two quotient is bielliptic and yields \(E_1,E_2\); \(J(C_T)\sim_{\mathbb Q}E_A\times E_1\times E_1^{(-1)}\times E_2\times E_2^{(-1)}\) | N / exact quotient and isogeny derivation; Peschmann §8 leaves Prym undecomposed; AMRAL R4 is a related but different fixed-slice genus-five decomposition | no uniform bound on the five elliptic ranks; Peschmann's \(2T_4=T_1\) label conflicts with the actual rational 4-torsion, which halves \(T_2\) | high |
+
+**R14 (Dec 8), reciprocal lift and complete elliptic factorization.**
+- Corrected the earlier erroneous claim \(F(P+T_2)/F(P)=F^{-3}\). The correct formula is \(F(P+T_2)=F(P)^{-1}\), so \(z\mapsto1/z\) supplies a lift.
+- The extra lift commutes with the inversion lift \(\rho\), enlarging the symmetry to \(D_8\times C_2\). A genus-two quotient is bielliptic and gives two explicit elliptic curves \(E_1,E_2\) over \(\mathbb Q\).
+- Together with the rational elliptic factor \(E_A\) and the two \(-1\)-twists, this gives a five-elliptic decomposition up to \(\mathbb Q\)-isogeny.
+- This is structural progress, not a solution: the required uniform bound on the five elliptic ranks remains open.
+- Process correction: when testing lifts of a double cover, include reciprocal transformations \(z\mapsto1/z\), not only multipliers \(z\mapsto h(P)z\).
