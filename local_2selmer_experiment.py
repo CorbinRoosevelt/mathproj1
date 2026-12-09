@@ -170,6 +170,45 @@ def global_selmer_dimension(m, n):
     }
 
 
+def point_count_mod_p(m, n, p):
+    """Count points on the displayed Weierstrass model over F_p."""
+    U = m * m - n * n
+    V = 2 * m * n
+    B = 4 * U * U - 2 * V * V
+    count = 1  # point at infinity
+    for x in range(p):
+        rhs = ((x * x - 4 * V ** 4) * (x + B)) % p
+        if rhs == 0:
+            count += 1
+        elif pow(rhs, (p - 1) // 2, p) == 1:
+            count += 2
+    return count
+
+
+def sample_rank_zero_check(m, n, primes=(11, 13)):
+    """Combine prototype Selmer dimension and two good-reduction counts."""
+    result = global_selmer_dimension(m, n)
+    U, V, d = result["U"], result["V"], result["d"]
+    counts = []
+    for p in primes:
+        if (2 * U * V * d) % p == 0:
+            raise ValueError(f"{p} is not a good-reduction prime")
+        counts.append((p, point_count_mod_p(m, n, p)))
+    g = 0
+    for _, count in counts:
+        from math import gcd
+        g = gcd(g, count)
+    result["reduction_counts"] = counts
+    result["gcd_reduction_counts"] = g
+    result["rank_zero_candidate"] = (
+        result["selmer_dimension"] == 2 and g == 8
+    )
+    return result
+
+
 if __name__ == "__main__":
     for pair in ((3, 2), (4, 1), (5, 2), (5, 4), (7, 2), (7, 4)):
         print(global_selmer_dimension(*pair))
+    print("rank-zero sample checks:")
+    for pair in ((3, 2), (4, 1), (5, 4)):
+        print(sample_rank_zero_check(*pair))
