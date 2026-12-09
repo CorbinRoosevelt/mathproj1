@@ -311,3 +311,16 @@ The pair-(T) branch does not yield the same individual-square conclusion by this
 [(1-t_1^2)(1-t_2^2)]=[N],
 \]
 which are compatible with the two individual factors having nontrivial, different squareclasses. Keep the O and T branches separate.
+
+
+### 8.1 Novelty and strength audit of the quartic reformulation
+
+The quartic \(v^2=1-N^2u^4\) is not a new elliptic curve construction. Its birational model \(Y^2=X^3+4N^2X\) is the standard 2-isogenous curve associated with the congruent-number curve \(E_N:Y^2=X^3-N^2X\). Thus the existence of an individual nontrivial point on this quartic is not, by itself, a new obstruction under the hypothetical cuboid assumption: Asiryan's rank theorem already gives positive rank on \(E_N\), and isogenous curves have the same rank.
+
+The potentially meaningful content is not the existence of either quartic point separately. It is the *paired condition*: the two points arising from \(t_1,t_2\) have the same full Kummer class, and their parameters must also satisfy
+\[
+t_1t_2+t_3(t_1+t_2)=1
+\]
+with \(t_3\) lying on the same \(D_N\). The common squareclass of \(1+t_i\) (equivalently \(1-t_i\)) is the remaining information in the pair-O condition. A future argument must exploit this coupling; merely computing the rank of \(Y^2=X^3+4N^2X\) or finding its rational points would not address it.
+
+Accordingly, §8 should be regarded as an algebraic normalization of one parity branch, not a claimed new obstruction. If the paired quartic points do not lead to a descent or a contradiction after imposing the third point, this branch should be deprioritized.
