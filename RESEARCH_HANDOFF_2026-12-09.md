@@ -1159,3 +1159,21 @@ and the identity (m^2-\kappa^2=SQ) gives
 \boxed{h^2(r^2+k)=s^2Q.}
 ]
 Here (0<k<r^2), (gcd(r,k)=1), (r,s) are odd, and (k) is divisible by (16) (since (v_2(R)\ge8), (h) is odd, and (kappa^2=R)). From the kernel decomposition (R=(\alpha\beta u_1^2)(\alpha\gamma u_2^2)(\beta\gamma u_3^2)), with (\gcd(\alpha\beta\gamma,m)=1), one has (\alpha\beta\gamma\mid k), because (h\mid u_1u_2u_3). This is a concrete coupled Diophantine system to attack; no contradiction has been derived from it yet.
+
+
+## §48. Prime-support split in the coupled square system (2026-12-09)
+
+A further hand deduction from the coupled system in §47.5 is recorded in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`.
+
+For every hypothetical product-only cuboid, with
+\[
+m=hr^2,\quad \kappa=hk,\quad S=(r^2-k)s^2,\quad
+h^2(r^2+k)=s^2Q,
+\]
+primes dividing exactly one coordinate satisfy (v_p(s)\ge v_p(h)); primes dividing exactly two coordinates with unequal coordinate valuations satisfy (v_p(s)=0); equal-valuation two-coordinate primes satisfy (v_p(Q)=2v_p(h)) and (v_p(r^2+k)=2v_p(s)) in the good-pair case. Thus the part (h_1) of (h) supported on one-coordinate primes divides (s).
+
+This is a genuine structural refinement of the square-system bookkeeping, but **not** a global obstruction: it neither bounds (h_1) nor eliminates equal-valuation two-coordinate support. No novelty claim is made. The exact note includes the proof and the remaining gap.
+
+A separate enumeration through (x\le1500) found 20 primitive product-only triples with (R) square and (Q>0), but none had (m/h) square. This is a bounded observation only; it is not used to establish §48 and must not be presented as a global result.
+
+**Next target:** turn (h_1\mid s) into a size/divisibility contradiction using the explicit coordinate expressions for (S) and (Q), or prove that the equal-valuation two-coordinate primes cannot supply the missing support. If neither yields a global inequality or descent, do not keep extending the local classification.
