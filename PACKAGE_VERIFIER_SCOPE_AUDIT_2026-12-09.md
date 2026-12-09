@@ -2,19 +2,41 @@
 
 **Date:** 2026-12-09  
 **Branch inspected:** 968-fibers-(Cipollini), head 00ed220872bb2083c0d9c29f7e4a35717d9f5387  
-**Classification:** audit finding about verifier scope; no mathematical defect or counterexample established.
+**Classification:** audit finding about repository snapshot integrity and verifier scope; no mathematical defect or counterexample established.
 
 ## Novelty gate
 
 - **Prior art:** the package README and verifier on the 968-fibers branch; the existing completion specification in docs/60 and global descent gate in docs/61.
-- **Question:** What does the package's advertised verification command actually establish, and which arithmetic proofs does it execute?
+- **Question:** What does the package's advertised verification command actually establish, and which arithmetic proofs does it execute in the committed snapshot?
 - **Known:** the package has a 968-row method index, artifact hashes, replay metadata, and a verifier.
-- **Possible delta:** an exact source-level inventory of integrity checks versus executed mathematical certificate checks.
-- **Value:** prevents a successful package-integrity run from being mistaken for a replay of all 968 proofs.
-- **Pruning condition:** stop once every verifier branch and the optional replay list have been enumerated; do not attempt heavy Sage/Magma replay without the required runtimes and exact package expansion.
-- **Effort cap:** inspect only README.md, verify_package.py, replay.py, STATUS.json, REPLAY_INDEX.json, and the method index.
+- **Possible delta:** an exact comparison of the committed Git tree against the physical manifest, plus a source-level inventory of integrity checks versus executed mathematical certificate checks.
+- **Value:** prevents a successful package-integrity run from being assumed, and prevents package metadata from being mistaken for a replay of all 968 proofs.
+- **Pruning condition:** stop once the manifest mismatch and optional replay list are enumerated; do not attempt heavy Sage/Magma replay until the missing files are restored.
+- **Effort cap:** inspect only the repository tree, README.md, verify_package.py, replay.py, STATUS.json, REPLAY_INDEX.json, ALIASES.json, MANIFEST_SHA256.json, and the method index.
 
-## 1. Independently checked package index
+## 1. A blocking manifest/tree mismatch
+
+At the inspected branch head 00ed220872bb2083c0d9c29f7e4a35717d9f5387, I compared the recursive Git tree returned by GitHub with MANIFEST_SHA256.json.
+
+| Quantity | Count |
+|---|---:|
+| Tracked file blobs in the Git tree, excluding MANIFEST_SHA256.json | 492 |
+| Physical entries expected by MANIFEST_SHA256.json | 5,584 |
+| Paths present in both | 40 |
+| Manifest paths absent from the Git tree | 5,544 |
+| Tracked files absent from the manifest | 452 |
+
+The Git tree response was not marked truncated. A direct fetch of a representative missing path, 00_COMMON/artifacts/baseline_842/890/full5_exact.py, returns GitHub 404. Other absent manifest paths include 00_COMMON/artifacts/baseline_842/890/selmer_full2.py and evidence/full5_hardened_certificate_968.tsv.
+
+This is not merely a README wording issue. replay.py's verify_storage() computes the actual tracked-file set and requires exact equality with the manifest keys before it expands any aliases. Therefore, on the inspected commit, the first storage check in verify_package.py is expected to stop with:
+
+    Physical manifest coverage mismatch
+
+I did not execute the repository verifier end-to-end; this conclusion follows directly from its first guard and the exact set comparison above. The package's own integrity command cannot be reported as passing on this branch snapshot unless the manifest or committed file tree is repaired and the check is rerun.
+
+The missing full5_exact.py / selmer_full2.py paths are especially relevant to docs/61: although the artifact map and manifest list them, their source contents are not present in the inspected Git tree. Their mathematical contents therefore cannot be audited from this snapshot.
+
+## 2. Independently checked package index
 
 The branch's FIBER_METHOD_INDEX.json was fetched and parsed independently. It contains:
 
@@ -27,9 +49,9 @@ The counts are 585, 96, 93, 34, 12, 15, 1, 12, 44, 2, 35, 23, 6, 8, 1, and 1, to
 
 This verifies the internal index's cardinality, uniqueness, status labels, and method partition. It does not verify that the mathematical argument assigned to any row is correct.
 
-## 2. What the default verifier checks
+## 3. What the default verifier is designed to check
 
-Source inspection of verify_package.py and replay.py shows that the default command is primarily a package-integrity, accounting, and provenance check. In particular, it checks:
+Source inspection of verify_package.py and replay.py shows that, after storage integrity succeeds, the default command checks:
 
 1. Physical file coverage and SHA256 hashes against MANIFEST_SHA256.json.
 2. Exact logical alias slices and hashes in ALIASES.json, then expansion of the logical package layout.
@@ -45,9 +67,9 @@ Source inspection of verify_package.py and replay.py shows that the default comm
 
 The nested replay.py --check-only call validates replay-map paths and required shared inputs. It does not execute the mathematical producers or certificate computations.
 
-These are useful and substantial reproducibility checks. They establish that the delivered package is internally consistent with its own manifests and accounting declarations.
+These are useful package-integrity, accounting, and provenance checks. They are not a substitute for mathematical replay.
 
-## 3. What --certificates executes
+## 4. What --certificates is configured to execute
 
 The optional --certificates branch iterates only over REPLAY_INDEX.json's self_verifying_legacy_components. That list contains seven scripts:
 
@@ -58,13 +80,13 @@ The verifier does not automatically run every producer or replay script indexed 
 
 The --stage mode in replay.py reconstructs indexed source files and checks their recorded hashes/sizes. It only executes a computation if an explicit --run script is supplied.
 
-## 4. Correct interpretation of a successful run
+## 5. Correct interpretation of a successful run
 
-A successful default run supports the statement:
+If the storage mismatch is repaired and the default verifier then passes, that result would support the statement:
 
-> The 968-fiber supplement's delivered files, aliases, hashes, fiber accounting, selected embedded provenance links, and replay-map structure are internally consistent with the package's manifests.
+> The delivered package files, aliases, hashes, fiber accounting, selected embedded provenance links, and replay-map structure are internally consistent with the package's manifests.
 
-A successful --certificates run additionally supports successful execution of the seven listed legacy certificate scripts, under the required runtime.
+A successful --certificates run would additionally support successful execution of the seven listed legacy certificate scripts, under the required runtime.
 
 Neither result alone establishes:
 
@@ -74,16 +96,16 @@ Neither result alone establishes:
 - an independent end-to-end proof of the bounded m<=100 theorem;
 - or the unrestricted Perfect Cuboid conjecture.
 
-This is not a criticism of the package design: the README accurately describes the default verifier as checking integrity/accounting and separately provides replay instructions. The distinction matters when summarizing what has actually been verified.
+## 6. Highest-value continuation
 
-## 5. Highest-value continuation
+The pre-existing docs/61 global gate remains the main logical concern: recover the exact object, descent map, local Selmer conditions, three degenerate generators, sign action, and per-fiber completeness evidence for the common full-five 2-descent.
 
-The pre-existing docs/61 global gate remains the main logical concern: recover the exact object, descent map, local Selmer conditions, three degenerate generators, sign action, and per-fiber completeness evidence for the common full-five 2-descent. The package verifier's index and hashes cannot replace that mathematical specification.
+Before that mathematical audit can proceed from this branch, the immediate repository repair is to restore the 5,544 missing manifest paths (or regenerate the manifest and alias map from the intended committed snapshot), remove or manifest the 452 unlisted tracked files, and rerun verify_storage(). Only after the package can be expanded consistently should the full-five source be inspected and bound to a representative row.
 
-A bounded next audit should locate the exact source artifact for the full-five descent and bind it to one representative row. If no such artifact exists in the package's indexed logical layout, record that precise omission; do not infer that the descent is invalid.
+This finding is about the committed repository snapshot, not a claim that the underlying 968-fiber mathematics is false.
 
 ## Sources inspected
 
-- 968-fibers-(Cipollini): README.md, verify_package.py, replay.py, STATUS.json, REPLAY_INDEX.json, FIBER_METHOD_INDEX.json.
+- 968-fibers-(Cipollini): recursive Git tree, README.md, verify_package.py, replay.py, STATUS.json, REPLAY_INDEX.json, ALIASES.json, MANIFEST_SHA256.json, FIBER_METHOD_INDEX.json.
 - Branch head: 00ed220872bb2083c0d9c29f7e4a35717d9f5387.
 - Existing project notes: docs/46_standing_novelty_gate_and_ledger.md, docs/60_end_to_end_968_fiber_completion_target.md, docs/61_common_full_five_descent_global_gate.md.
