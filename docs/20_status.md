@@ -211,3 +211,12 @@ The all-order coefficient estimate used by Cipollini's p-adic height sieves rema
 A sufficient all-order criterion is now isolated in [docs/33](33_formal_series_tail_criterion.md). For \(A(T)\in1+T\mathbb Z_p[[T]]\), the degree-\(N\) coefficient of \(\log A(T)\) has valuation at least \(-\lfloor\log_p N\rfloor\), directly from the logarithm series. A product of two such logarithms therefore has coefficient valuation at least \(-2\lfloor\log_p(N+1)\rfloor\). Consequently, any chart expression built from integral power series and at most two such logarithmic factors, with total fixed prefactor valuation at least \(-4\), satisfies Cipollini's target estimate.
 
 This is a proved formal-series lemma and a concrete normal-form target. It is **not yet** a proof that the actual \((38,29)\) local-height chart expressions have this form. The next task is to extract those exact expressions and verify integrality of their substitutions and prefactors chart by chart. The companion-file derivation remains the decisive input.
+
+
+### Direct p-adic height coefficient-bound precedent (Dec 8, 2026)
+
+A literature check found a potentially more direct route than expanding the sigma function by hand. Duque-Rosero–Hashimoto–Spelier, *Geometric quadratic Chabauty and p-adic heights*, Proposition 5.2, give a residue-disk coefficient bound for Nekovář-height coordinates:
+\[
+v_p(a_n)\ge n-1-2\lfloor\log_p n\rfloor+v,
+\]
+with an explicit geometry/filtration-dependent constant (v). Under a parameter scaling (T=p\nu), this becomes a bound of the same logarithmic-denominator shape as the Cipollini tail estimate. The constant is not universal, and the theorem's hypotheses concern their geometric quadratic Chabauty construction; applicability to Cipollini's elliptic quotient height differences is not established. The next comparison is to identify whether the companion's \(\rho(T)\) is a Nekovář-height coordinate (or a controlled combination), track the exact parameter scaling, and calculate its constant. See [docs/33](33_formal_series_tail_criterion.md).
