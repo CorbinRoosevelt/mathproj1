@@ -1144,7 +1144,7 @@ The first execution attempt timed out because the script factored every coordina
 - 13 two-coordinate equal-exponent good cases;
 - 1 two-coordinate equal-exponent bad case.
 
-All exact rational valuation assertions and both branch identities passed. This is a finite consistency audit, not a proof and not an independent formal verification. The script's current SHA on the research branch is `dfa69b2c541a17e9fccfe13156f728d30a0b3828`.
+All exact rational valuation assertions and both branch identities passed. This is a finite consistency audit, not a proof and not an independent formal verification. The script's current SHA on the research branch is `bdcee221158ce2b5599e7fcdf78e4013da0fde7f`.
 
 ### 47.5 Scope and next step
 
