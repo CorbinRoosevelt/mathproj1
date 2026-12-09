@@ -1177,3 +1177,12 @@ This is a genuine structural refinement of the square-system bookkeeping, but **
 A separate enumeration through (x\le1500) found 20 primitive product-only triples with (R) square and (Q>0), but none had (m/h) square. This is a bounded observation only; it is not used to establish §48 and must not be presented as a global result.
 
 **Next target:** turn (h_1\mid s) into a size/divisibility contradiction using the explicit coordinate expressions for (S) and (Q), or prove that the equal-valuation two-coordinate primes cannot supply the missing support. If neither yields a global inequality or descent, do not keep extending the local classification.
+
+
+The note also records a coordinate-difference corollary. If (h_1=H_xH_yH_z) groups the one-coordinate prime powers according to which coordinate they divide, then
+\[
+H_x^2\mid y^2-z^2,\qquad
+H_y^2\mid x^2-z^2,\qquad
+H_z^2\mid x^2+y^2.
+\]
+This follows from (h_1\mid s), hence (h_1^2\mid S), and subtracting the square of the coordinate divisible by the relevant prime power. It gives simultaneous divisibility constraints on the three factors of (R), but no contradiction has yet been extracted.
