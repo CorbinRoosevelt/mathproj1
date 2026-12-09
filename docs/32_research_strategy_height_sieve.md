@@ -61,3 +61,13 @@ Bianchi §4.1, equation (11), provides the local-height expression on an arbitra
 The matching simple zeros make the quotient analytic throughout the disk. This is the precise theorem to invoke for finite charts; it avoids treating a point outside the formal group as if it were already in it. Our \((38,29)\) enumeration supplies \(m=2\) on all finite disks at 11, and \(m=2,4\) at 13.
 
 The local-height summands in Cipollini's equation (9) are therefore logarithms of analytic units. The remaining terms are the explicit global rank-one corrections \(\alpha_i L_i^2\), whose sufficient scalar condition is \(v_p(\alpha_i)\ge-4\). Do not confuse the \(\gamma\) defining Bianchi's local sigma function with Cipollini's \(\alpha_i\): they arise from different parts of the height decomposition. See docs/34 §7.
+
+
+## All-order estimate reduced to exact scalar checks (Dec 8, 2026)
+
+The coefficient-growth part is now proved conditionally in docs/34 §8. The remaining arithmetic is narrowly defined:
+- certify \(v_{11}(\alpha_{UV}),v_{11}(\alpha_{UW}),v_{13}(\alpha_{UV}),v_{13}(\alpha_{UW})\ge-4\) in the package's exact height/log normalization;
+- verify that the cancelled sigma/division-polynomial quotients are integral units in the minimal good ordinary models;
+- close the infinity sigma ratio with the exact signs.
+
+The first item cannot be inferred merely from rank one: \(\alpha_i=h_p(G_i)/\log_p(G_i)^2\), and the p-adic valuation of the generator's logarithm matters. The package's actual generators are necessary. No more finite coefficient experiments are warranted until those exact scalars are checked; a computation to degree 50 would not replace the all-order lemma now proved.
