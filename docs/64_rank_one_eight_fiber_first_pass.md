@@ -108,9 +108,9 @@ parity tests described in the proof note.
 - For each pair quotient
   `E_ij: y^2=x(x+d_i^2)(x+d_j^2)`, the point
   `P=(d_i*d_j, d_i*d_j*(d_i+d_j))` doubles to `(0,0)`.
-  Together with the independent 2-torsion point `(-d_i^2,0)), it generates
+  Together with the independent 2-torsion point `(-d_i^2,0)`, it generates
   eight distinct rational torsion points.
-- For each `Eplus/E_A), the three nonzero rational 2-torsion points have
+- For each `Eplus/E_A`, the three nonzero rational 2-torsion points have
   nontrivial full-2 Kummer classes, so none is divisible by 2 over Q; hence
   there is no rational 4-torsion.
 - I counted `#E(F_p)` at 18--23 good primes `p>8` for each curve. The gcd
