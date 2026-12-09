@@ -93,7 +93,7 @@ Standard p-adic height constructions use local parameters and the p-adic sigma f
 
 The same denominator estimate applies to a broader class than literal logarithms of units.
 
-**Primitive-series lemma.** If (g(T)=\sum_{n\ge0}b_nT^n\in\mathbb Z_p[[T]]), and
+**Primitive-series lemma.** If \(g(T)=\sum_{n\ge0}b_nT^n\in\mathbb Z_p[[T]]\), and
 \[
 F(T)=\int_0^T g(t)\,dt=\sum_{N\ge1}\frac{b_{N-1}}{N}T^N,
 \]
@@ -101,11 +101,11 @@ then
 \[
 v_p([T^N]F)\ge-\lfloor\log_p N\rfloor.
 \]
-This is immediate from (v_p(b_{N-1})\ge0) and (v_p(N)\le\lfloor\log_pN\rfloor). In particular, the formal group logarithm has this bound whenever the invariant differential, expressed in an integral formal parameter on a good-reduction chart, has integral coefficients. Its square therefore satisfies the same two-factor bound as a product of two logarithms.
+This is immediate from \(v_p(b_{N-1})\ge0\) and \(v_p(N)\le\lfloor\log_pN\rfloor\). In particular, the formal group logarithm has this bound whenever the invariant differential, expressed in an integral formal parameter on a good-reduction chart, has integral coefficients. Its square therefore satisfies the same two-factor bound as a product of two logarithms.
 
-**Integral substitution.** If \(\phi(T)\in T\mathbb Z_p[[T]]\), then (A(\phi(T))\in1+T\mathbb Z_p[[T]]) for every (A\in1+T\mathbb Z_p[[T]]). Thus integral changes of chart preserve the logarithm lemma. The same is true for primitive series after composing the integral differential with an integral chart map and applying the chain rule.
+**Integral substitution.** If \(\phi(T)\in T\mathbb Z_p[[T]]\), then \(A(\phi(T))\in1+T\mathbb Z_p[[T]]\) for every \(A\in1+T\mathbb Z_p[[T]]\). Thus integral changes of chart preserve the logarithm lemma. The same is true for primitive series after composing the integral differential with an integral chart map and applying the chain rule.
 
-These observations fit the standard local-height architecture: the canonical p-adic sigma function is (\sigma_p(t)=tS(t)), with (S(t)\in1+t\mathbb Z_p[[t]]) on the formal group, so the nonsingular unit factor contributes (\log S(t)). The formal logarithm contributes a primitive series, and its square is a two-factor term. Harvey's thesis records the integral sigma expansion and the local height expression in terms of sigma; Mazur–Stein–Tate give explicit sigma-function computation. See [Harvey, *The canonical p-adic height*](https://www.sagemath.org/files/thesis/harvey-thesis-2008.pdf) and [Mazur–Stein–Tate, *Computation of p-adic heights and log convergence*](https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/a/189/files/2023/01/Computation-of-p-Adic-Heights-and-Log-Convergence.pdf).
+These observations fit the standard local-height architecture: the canonical p-adic sigma function is  \(\sigma_p(t)=tS(t)\), with \(S(t)\in1+t\mathbb Z_p[[t]]\) on the formal group, so the nonsingular unit factor contributes (\log S(t)). The formal logarithm contributes a primitive series, and its square is a two-factor term. Harvey's thesis records the integral sigma expansion and the local height expression in terms of sigma; Mazur–Stein–Tate give explicit sigma-function computation. See [Harvey, *The canonical p-adic height*](https://www.sagemath.org/files/thesis/harvey-thesis-2008.pdf) and [Mazur–Stein–Tate, *Computation of p-adic heights and log convergence*](https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/a/189/files/2023/01/Computation-of-p-Adic-Heights-and-Log-Convergence.pdf).
 
 **Important chart caveat.** This does not license treating \(\log t\) as a power series at \\(t=0\\): it is singular there. A chart whose sigma/local-height expression contains such a term must either stay on a unit chart, factor and remove the known zero/pole contribution exactly, or prove that the singular term cancels in the height difference. Likewise, a nonintegral chart substitution or division by a nonunit series changes the coefficient budget and must be accounted for explicitly. The chart normal form must display these operations, not hide them inside the phrase "analytic expansion."
 
@@ -119,4 +119,4 @@ The useful target is now a slightly broader closure class:
 - multiplication by integral series and finite sums;
 - integral chart substitutions.
 
-A total fixed prefactor valuation of at least \\(-4\\) then gives the target (c_N) bound. The companion proof must still show that every accepted chart belongs to this class, with all singular factors, denominators, and component corrections explicitly handled. This remains the missing application step, not a consequence of general sigma-function existence alone.
+A total fixed prefactor valuation of at least \\(-4\\) then gives the target \(c_N\) bound. The companion proof must still show that every accepted chart belongs to this class, with all singular factors, denominators, and component corrections explicitly handled. This remains the missing application step, not a consequence of general sigma-function existence alone.
