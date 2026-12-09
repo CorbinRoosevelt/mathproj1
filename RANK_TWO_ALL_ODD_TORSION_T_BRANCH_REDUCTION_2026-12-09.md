@@ -159,3 +159,75 @@ is made.
 - The corrected Kummer identities and product identity are recorded in
   \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\` and
   \`RANK_TWO_ALL_ODD_CONIC_OBSTRUCTION_2026-12-09.md\`.
+
+
+## 4. Explicit elliptic model of the residual quartic
+
+The residual square condition is itself a genus-one problem. For fixed
+rational (C) in the admissible interval
+[
+\frac{10\sqrt3}{9}\le C<2,
+]
+consider
+[
+\mathcal E_C:\quad y^2=D_C(r)
+=4r^4-4Cr^3+4r^2+C^2-4.
+]
+The rational point ((r,y)=(1,2-C)) is available because
+(D_C(1)=(2-C)^2). Put (h=r-1), and write
+[
+a=4,\quad b=16-4C,\quad c_0=28-12C,\quad
+d_0=24-12C,\quad Q_0=2-C.
+]
+Then
+[
+y^2=ah^4+bh^3+c_0h^2+d_0h+Q_0^2.
+]
+Since (Q_0\ne0), the standard quartic-to-Weierstrass substitution is
+[
+X=\frac{2Q_0(y+Q_0)+d_0h}{h^2},
+]
+[
+Y=\frac{4Q_0^2(y+Q_0)+2Q_0(d_0h+c_0h^2)
+-d_0^2h^2/(2Q_0)}{h^3}.
+]
+It gives the Weierstrass equation
+[
+\boxed{
+Y^2+12XY+8(C-4)(C-2)Y
+=X^3-4(3C+2)X^2-16(C-2)^2X
++64(C-2)^2(3C+2).
+}
+]
+The inverse map, on its domain of definition, is
+[
+h=\frac{2Q_0(X+c_0)-d_0^2/(2Q_0)}{Y},
+\qquad
+y=-Q_0+\frac{h(hX-d_0)}{2Q_0},
+\qquad r=1+h.
+]
+In particular, this is a birational equivalence over \(\mathbb Q\) for
+each rational admissible (C). The chosen point ((1,2-C)) maps to
+the point at infinity.
+
+The Weierstrass discriminant, with the usual integral
+Weierstrass-model convention, simplifies to
+[
+\boxed{\Delta_C=-4096(C-2)^3(C+2)^3(27C^2-100).}
+]
+It is nonzero throughout the admissible rational range. Indeed,
+(C\ne\pm2), and (27C^2=100) would force
+(C=10/(3\sqrt3)), which is irrational. Thus every rational
+parameter (C) arising in this branch gives a nonsingular elliptic
+curve, not a degenerate quartic.
+
+This reformulation does not by itself settle the branch: the desired
+points must map back to rational (r) with (0<r<C/2), and must also
+satisfy (q/N\in\mathbb Q^{*2}) and the three individual curve
+conditions. It does, however, replace the quartic-square test by a
+specific elliptic-curve rational-point problem, making rank and
+descent computations available for fixed (C).
+
+The transformation is the standard quartic-to-Weierstrass formula;
+see I. Connell, *Elliptic Curve Handbook*, §1.2,
+https://www.math.rug.nl/~top/ian.pdf.
