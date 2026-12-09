@@ -111,3 +111,12 @@ The sigma numerator and division polynomial have the same simple zeros, so their
 The exact \((38,29)\) residue-order enumeration therefore supplies the prime-to-\(p\) multiplication indices required by this theorem on every finite disk: \(m=2\) at 11, and \(m=2,4\) at 13. The remaining coefficient estimate is then the sum of (i) one logarithm of an integral unit for each local-height summand, and (ii) the two squared formal-logarithm terms with prefactors \(\alpha_{UV},\alpha_{UW}\). The sufficient scalar condition remains \(v_p(\alpha_i)\ge-4\). The sigma formula does not remove the need to verify these global rank-one scalars.
 
 The eight infinity points are not covered by the finite residue-disk formula with a finite elliptic point; their local-height difference is handled by the formal-parameter ratio in docs/34. See docs/34 §7 for the normalization and integrality caveats.
+
+
+### Scalar-budget caution
+
+The bound \(v_p(\alpha_i)\ge-4\) is a sufficient condition for the two global rank-one correction terms. It is not a consequence of rank one alone. Since
+\[
+\alpha_i=\frac{h_p(G_i)}{\log_p(G_i)^2},
+\]
+the valuation depends on the actual generator and the normalization of both the global height and elliptic logarithm. The fact that \(h_p(G_i)\) and \(\log_p(G_i)\) are \(p\)-adically integral (or divisible by \(p\)) does not bound the ratio unless one also controls the valuation of the logarithm. Thus the exact package generator and height data, rather than a generic integrality argument, are needed to close this step.
