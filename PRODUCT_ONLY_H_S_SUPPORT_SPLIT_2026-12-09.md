@@ -422,3 +422,59 @@ There is also the correct Legendre condition from \(p^3\mid r^2+k\): since \(p\n
 \boxed{\left(\frac{-k}{p}\right)=1.}
 \]
 As \(p\equiv1\pmod3\) and \(p\) is odd, this allows both residue classes \(p\equiv1,7\pmod{12}\). More precisely, \((k/p)=1\) in the first class and \((k/p)=-1\) in the second. No unconditional \(1\pmod{12}\) conclusion follows.
+
+
+## Explicit transformation to Peschmann master-tuple coordinates (2026-12-09)
+
+This section derives the bridge from the all-odd product-only variables to the standard master tuple. It uses the normal-form definitions in Kantharr `Basic.lean` and `Converse.lean`, together with Peschmann's exhaustive master-tuple parametrization.
+
+Let the primitive physical cuboid edges be \((A,B,C)\), with \(A\) the unique odd edge, and let \(E,F,G,D\) be its two face diagonals adjacent to \(A\), its remaining face diagonal, and its space diagonal:
+\[
+E^2=A^2+B^2,\quad F^2=A^2+C^2,\quad G^2=B^2+C^2,\quad D^2=A^2+B^2+C^2.
+\]
+The product-only coordinates are \(x=E-B\), \(y=F-C\), \(z=D-G\).
+
+For the master tuple put
+\[
+U_1=a^2-b^2,\ V_1=2ab,\ W_1=a^2+b^2,\qquad
+U_2=m_0^2-n^2,\ V_2=2m_0n,\ W_2=m_0^2+n^2,
+\]
+where \(m_0,n\) are master parameters (not the product \(m=xyz\)). Let \(g=\gcd(U_1,U_2)\), \(u=U_1/g\), \(v=U_2/g\). Then \(\gcd(u,v)=1\), and Peschmann's formulas give
+\[
+A=guv,\quad B=vV_1,\quad C=uV_2,
+\quad E=vW_1,\quad F=uW_2.
+\]
+Thus the exact coordinate transformation is
+\[
+\boxed{x=v(a-b)^2,\qquad y=u(m_0-n)^2.}
+\]
+For the remaining coordinate, using \(A^2=(D-G)(D+G)\),
+\[
+\boxed{z=\frac{g^2u^2v^2}{D+G}},
+\]
+where
+\[
+D=\frac{\sqrt{(W_1U_2)^2+(U_1V_2)^2}}{g},\qquad
+G=\frac{\sqrt{(V_1U_2)^2+(U_1V_2)^2}}{g}.
+\]
+Both roots are integers for a perfect cuboid. Equivalently, \(D^2=E^2+C^2\) and \(G^2=B^2+C^2\).
+
+Several consequences follow immediately:
+\[
+\boxed{xy=uv\big((a-b)(m_0-n)\big)^2,\qquad uv=A/g.}
+\]
+In particular, if \(\operatorname{sf}(N)\) denotes the squarefree kernel of a positive integer,
+\[
+\boxed{\operatorname{sf}(x)=\operatorname{sf}(v),\quad
+\operatorname{sf}(y)=\operatorname{sf}(u),\quad
+\gcd(\operatorname{sf}(x),\operatorname{sf}(y))=1.}
+\]
+Equivalently no prime can divide both \(x\) and \(y\) to odd valuation. This does *not* say \(\gcd(x,y)=1\) or that \(\gcd(x,y)\) is a square; a common prime may occur to an even exponent in one coordinate.
+
+Combining this map with the product-only valuation theorem gives a particularly concrete compatibility condition on a master tuple:
+\[
+A=rs=guv,\qquad r^2=\operatorname{lcm}(x,y,z),\qquad \gcd(s,xyz)=1,
+\]
+where \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), and \(z=A^2/(D+G)\). Thus the square-LCM condition is not merely a statement about arbitrary odd triples: it constrains the two Euclid parameter pairs and the space-/face-diagonal difference simultaneously.
+
+This is an exact coordinate bridge, not yet an obstruction. It does not prove that the square-LCM condition is automatic for master tuples, nor that it is impossible. The next useful question is whether the simultaneous square conditions defining \(D,G\), together with the coprime squarefree kernels of \(x,y\), force a restriction on \(z\) or on the master-tuple gcd split \(g=g_+g_-\).
