@@ -1,0 +1,1256 @@
+{
+  "schema": "root_euv35_geometry_hostile_audit_v1",
+  "status": "PASS_GEOMETRY_TORSION_AND_POSITIVE_CHART_35",
+  "network_used": false,
+  "sage_or_magma_called": false,
+  "ledger_changed": false,
+  "count": 35,
+  "all_rank0_rows_match_current_v2": true,
+  "all_finite_field_counts_recomputed": true,
+  "all_duplication_quartics_have_modular_no_root_witness": true,
+  "all_positive_chart_signs_proved": true,
+  "rows": [
+    {
+      "fiber": [
+        36,
+        25
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "83169932167676",
+      "duplication_no_root_mod_prime": 37,
+      "positive_chart_endpoint_S2": "24935861190724",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-3600/1921",
+        "3600/1921"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        36,
+        29
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "151887504561788",
+      "duplication_no_root_mod_prime": 47,
+      "positive_chart_endpoint_S2": "14782102562500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-4176/2137",
+        "4176/2137"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        38,
+        21
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          37,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "47858258372924",
+      "duplication_no_root_mod_prime": 37,
+      "positive_chart_endpoint_S2": "48760696888996",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-3192/1885",
+        "3192/1885"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        44,
+        9
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-44214931196932",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "108605369532100",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-1584/2017",
+        "1584/2017"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        45,
+        4
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-65025430074244",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "93068815139524",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-720/2041",
+        "720/2041"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        46,
+        11
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-54971428540612",
+      "duplication_no_root_mod_prime": 37,
+      "positive_chart_endpoint_S2": "168052591520100",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-2024/2237",
+        "2024/2237"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        47,
+        4
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-92355606388996",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "130142144576196",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-752/2225",
+        "752/2225"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        48,
+        35
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "1014218716855676",
+      "duplication_no_root_mod_prime": 47,
+      "positive_chart_endpoint_S2": "221011692397444",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-6720/3529",
+        "6720/3529"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        48,
+        37
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "1270392681186428",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "182540365562500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-7104/3673",
+        "7104/3673"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        48,
+        41
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "1919437731303164",
+      "duplication_no_root_mod_prime": 29,
+      "positive_chart_endpoint_S2": "97408333028356",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-7872/3985",
+        "7872/3985"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        52,
+        35
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "1385275608766076",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "501271888366404",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-7280/3929",
+        "7280/3929"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        56,
+        37
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "2320228139407484",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "934253824900356",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-8288/4505",
+        "8288/4505"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        59,
+        24
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "229723372278908",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "1602007829508100",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-5664/4057",
+        "5664/4057"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        59,
+        40
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "3920542519432316",
+      "duplication_no_root_mod_prime": 83,
+      "positive_chart_endpoint_S2": "1359497335735044",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-9440/5081",
+        "9440/5081"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        61,
+        18
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-346604734875076",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "1797874821033316",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-4392/4045",
+        "4392/4045"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        65,
+        32
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "1975915397068796",
+      "duplication_no_root_mod_prime": 47,
+      "positive_chart_endpoint_S2": "3628426053470724",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-8320/5249",
+        "8320/5249"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        65,
+        48
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "12074622035527676",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "2406736226016004",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-12480/6529",
+        "12480/6529"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        68,
+        7
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-1745793156039172",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "2649032226562500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-1904/4673",
+        "1904/4673"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        69,
+        22
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          19,
+          16
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-658827372656836",
+      "duplication_no_root_mod_prime": 29,
+      "positive_chart_endpoint_S2": "5017692711034276",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-6072/5245",
+        "6072/5245"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        71,
+        46
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "14271004619570108",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "6412910504422500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-13064/7157",
+        "13064/7157"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        72,
+        25
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-384285801757444",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "7360140635552644",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-7200/5809",
+        "7200/5809"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        73,
+        32
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "2437655323613948",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "9010803087562500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-9344/6353",
+        "9344/6353"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        75,
+        56
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "39676190703181436",
+      "duplication_no_root_mod_prime": 47,
+      "positive_chart_endpoint_S2": "7297850580341764",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-16800/8761",
+        "16800/8761"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        77,
+        32
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "2402814559508348",
+      "duplication_no_root_mod_prime": 47,
+      "positive_chart_endpoint_S2": "13584510897812100",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-9856/6953",
+        "9856/6953"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        78,
+        1
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-5476850439458116",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "5765062095136036",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-312/6085",
+        "312/6085"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        79,
+        28
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-482684064705796",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "15613598580636996",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-8848/7025",
+        "8848/7025"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        79,
+        40
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          29,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "10907468963151356",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "17277105043529604",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-12640/7841",
+        "12640/7841"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        79,
+        68
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "106571863473439484",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "4883704410852036",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-21488/10865",
+        "21488/10865"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        85,
+        12
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-9917752113098884",
+      "duplication_no_root_mod_prime": 11,
+      "positive_chart_endpoint_S2": "17755631257066564",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-4080/7369",
+        "4080/7369"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        86,
+        9
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-11407010457519172",
+      "duplication_no_root_mod_prime": 23,
+      "positive_chart_endpoint_S2": "17433439278062500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-3096/7477",
+        "3096/7477"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        87,
+        20
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          37,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-9392309296250884",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "26947114197800644",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-6960/7969",
+        "6960/7969"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        89,
+        10
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          17,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          23,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-14885806890630724",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "23503110449646564",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-3560/8021",
+        "3560/8021"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        97,
+        54
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          19,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "89244945899452604",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "87671530107813796",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-20952/12325",
+        "20952/12325"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        98,
+        13
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-31360489588575172",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "54054980557452900",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-5096/9773",
+        "5096/9773"
+      ],
+      "inverse_u_values_le_2": true
+    },
+    {
+      "fiber": [
+        98,
+        27
+      ],
+      "rank0_v2_bound": 0,
+      "finite_field_counts": [
+        [
+          11,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "gcd_bound": 16,
+      "unique_rational_2torsion_root": "-18541736232884932",
+      "duplication_no_root_mod_prime": 19,
+      "positive_chart_endpoint_S2": "76919555664062500",
+      "positive_chart_y_sign_proof": true,
+      "inverse_u_values": [
+        "-2",
+        "-2",
+        "2",
+        "2",
+        "-10584/10333",
+        "10584/10333"
+      ],
+      "inverse_u_values_le_2": true
+    }
+  ],
+  "hashes": {
+    "hostile_audit_script": "46815496207e27c0df3683806cd91bb8e989b23042170f50b9040ca51cbe2eca",
+    "geometry_json": "fe46c6adeaacabb53f87cf42e029f61084b5c944dbee8784108fb0e7861c77d4",
+    "geometry_script": "f21077aae72e2555203f77f7e3b44501d65a3a076c2553175e5f2131baaadf66",
+    "current_v2_rank_report": "5a73d48c01d1c7c0a71822c32bf73ed0f36e7dd6dcc74ad04dfdf6aa2e620250",
+    "historical_primary_rank_report": "02f8333fafce38a3d8f24b61178930d8bedf28a7fcbc50fe2e5077e1ac152385",
+    "frozen_ledger": "dec4bb8c6beae918da2fd167fec988ee7ed6488afa2bfe8bdb46d46b9103d0ed"
+  },
+  "provenance": {
+    "geometry_script_hash_matches_record": true,
+    "geometry_rank_hash_key": "audit/root_euv43_primary_rank_audit_v2.json",
+    "geometry_recorded_rank_hash": "5a73d48c01d1c7c0a71822c32bf73ed0f36e7dd6dcc74ad04dfdf6aa2e620250",
+    "geometry_rank_hash_matches_file": true,
+    "current_v2_rank_hash": "5a73d48c01d1c7c0a71822c32bf73ed0f36e7dd6dcc74ad04dfdf6aa2e620250",
+    "current_v2_rank_hash_matches_geometry": true,
+    "warning": null
+  }
+}

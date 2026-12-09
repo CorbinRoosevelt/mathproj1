@@ -1,0 +1,103 @@
+===== SOURCE NOTE: evidence/work/v1/audit/PROOF_EUV_35_UNCONDITIONAL.md =====
+# Unconditional rank replacements for 35 EuV fibers
+
+This proof replaces the GRH-dependent rank step in 35 previously closed
+fibers. It does not close any of the original 46 open fibers. The exact list
+and all coefficients are in `root_euv35_geometry.json` and the accepted
+transition record. No C± lifting lemma is used here.
+
+Fix m>n>0, gcd(m,n)=1 and opposite parity. Put U=m²−n², V=2mn,
+W=m²+n². In the original master tuple let a>b>0, U1=a²−b²,
+V1=2ab and W1=a²+b². A perfect specialization requires rational square
+roots h,d of
+
+    M=(U V1)²+(V U1)²,     F=(U W1)²+(V U1)².
+
+Let t=a/b, u=t+1/t and Y=hd/(ab)², with positive h,d. Then u>2 and Y>0.
+Direct expansion gives
+
+    Y²=(V²u²+4(U²−V²))(W²u²−4V²)
+       =A²u⁴+Bu²+C,
+    A=VW, B=4(W²(U²−V²)−V⁴), C=−16V²(U²−V²).
+
+These identities, including their relationship to the master tuple rather
+than only the auxiliary curve, are checked in `root_euv35_geometry.py`.
+
+On the nonsingular raw cubic
+
+    E: y²=(x+B)(x²−4A²C),
+
+the explicit necessary map is
+
+    X=Y+Au², x=2AX, y=2A(X²−C)/u.
+
+Indeed X²−C=(2AX+B)u², which proves the cubic equation. The inverse
+parameter where y≠0 is u=(x²−4A²C)/(2Ay). These formulas are checked
+symbolically modulo the quartic equation. The map extends to the smooth
+projective curves: the two quartic infinities go to O and (−B,0), respectively.
+In our positive chart u>2, so the map has no zero denominator. C is
+nonsquare on every listed fiber, hence X²−C cannot vanish for rational X.
+Thus the necessary image is finite and y≠0.
+
+The six affine quartic points
+
+    (u,Y)=(±2,±4U²),    (±2V/W,0),
+
+and its two infinities map to eight distinct rational torsion points of E.
+Their exact orders are 1,2,4,4,8,8,8,8. Three distinct good odd primes per
+fiber give a torsion-order bound of16 by direct enumeration of y²=f(x) over
+the finite fields. The cubic has only one rational nonzero 2-torsion point.
+An enlargement beyond the displayed cyclic8 group would therefore be cyclic16.
+The exact duplication quartic above a displayed order8 generator has no
+rational point lifting that generator. All rational x-roots are enumerated
+over Q and their ordinate-square conditions are tested. Consequently the
+eight displayed points are the full torsion group. This argument uses no
+Mordell–Weil basis or saturation, and does not infer completeness from a
+bounded point search.
+
+For every listed curve, a rational 2-isogeny connects E to the full-2-torsion
+model used in the rank computation. If r is the unique rational cubic root,
+translation gives y²=x(x²+A0x+B0), where
+
+    A0=3r+a2, B0=3r²+2a2r+a4.
+
+The standard codomain is y²=x(x²−2A0x+A0²−4B0). The audit constructs the
+degree2 isogeny and checks its codomain against this model over Q. Its three
+rational roots are 0,A0±2√B0; B0 is a nonzero rational square in all35 cases.
+Isogeny preserves rational Mordell–Weil rank.
+
+Two independently submitted Magma V2.29-10 descents return rank upper bound0
+on each of these35 codomains. Primary seed20260908 and independent seed271828182
+are explicit. The independent runs choose T=(0,0); some primary runs choose a
+different rational 2-torsion point, so intermediate dimensions need not agree.
+Both calls use `Cutoff:=0, MaxSteps:=6`, with no GRH, analytic-rank or
+auxiliary-bad-primes hypothesis. Raw inputs, XML outputs, service metadata,
+Selmer bases and staged pairing matrices are preserved.
+
+The implemented higher-isogeny descent bounds the two rational isogeny
+quotients by nested Selmer images. With final dimensions d,d', rank≤d+d'−2.
+Fisher's Theorem2.1 identifies the successive kernels of the higher pairings;
+Lemma2.2 gives the rank bound. These statements do not assume finiteness of
+Sha. The official routine uses rational quadratic forms rather than
+class-group/unit calculations. References:
+[Fisher, Higher descents](https://www.dpmms.cam.ac.uk/~taf1000/papers/higherdesc.pdf),
+[Magma higher 2-power descent documentation](https://magma.maths.usyd.edu.au/magma/handbook/text/1570).
+
+This is a reproducible computational proof using that documented Magma
+implementation. primary reviewer additionally checks exact models, rational isogenies,
+printed target and seed bindings, XML/text identity, basis independence and
+nesting, every matrix kernel dimension, and the final rank formula. These
+checks do not claim to be a separate implementation of the local Hilbert
+pairings. The independent runs supply a fresh computational replication.
+
+Rank0 makes every E(Q) point one of the eight torsion points. The finite
+inverse parameters are ±2 and ±2V/W, all at most2 since 0<V<W; the other
+two points are the excluded projective images. This contradicts u>2.
+Therefore each listed original fiber admits no positive perfect cuboid.
+
+Independent geometry auditors are `ROOT_HOME/baseline_verifier` and
+`ROOT_HOME/magma_adversary`; independent rank auditor is `ROOT_HOME/lvalue_adversary`.
+All are independent reviewer with max reasoning. primary reviewer adjudicates the final transition.
+The conclusion is unconditional for these35 explicit fibers only. It is
+neither a global perfect-cuboid theorem nor an unconditional claim for the
+whole bounded ledger while other conditional fibers remain.

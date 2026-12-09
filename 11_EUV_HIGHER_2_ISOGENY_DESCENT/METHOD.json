@@ -1,0 +1,16 @@
+{
+  "all_fibers_unconditional": true,
+  "description": "35 former GRH rows upgraded unconditionally by exact Magma higher 2-isogeny descent on EuV and torsion inverse-u obstruction.",
+  "fiber_count": 35,
+  "heavy_replay_software": [
+    "SageMath 10.9",
+    "PARI 2.17.3",
+    "Magma 2.29-10"
+  ],
+  "layout": "artifacts/ preserves the decisive source/output trees used by this method; PROOF.txt consolidates human proof notes when the paper delegates details to the package.",
+  "method_id": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+  "paper_method_name": "EuV higher 2-isogeny descent",
+  "shared_dependencies": [
+    "00_COMMON"
+  ]
+}

@@ -1,0 +1,2578 @@
+[
+  {
+    "bytes": 1510,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.json",
+    "role": "decisive_final120",
+    "sha256": "d6b8a74661217030466063cc31072237d286f0d84bec654f40a45e80c5fc0e4c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.json"
+  },
+  {
+    "bytes": 998,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.m",
+    "role": "decisive_final120",
+    "sha256": "96a3836478b8a7f6efac27bbaee8863f8e3ebe1735022bdb16353d4438a743b1",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.m"
+  },
+  {
+    "bytes": 6653,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.txt",
+    "role": "decisive_final120",
+    "sha256": "33ba647a879e05491d0396b37483b6be69273c2e7512f32e0bcf78b71d50bfe8",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.txt"
+  },
+  {
+    "bytes": 8889,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.xml",
+    "role": "decisive_final120",
+    "sha256": "946cb4c3dd410d086484d63575df2af66919bd13ba062835eed20ebb77ea65cb",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_25_U671_V1800.xml"
+  },
+  {
+    "bytes": 1511,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.json",
+    "role": "decisive_final120",
+    "sha256": "a2d4df179e433f8a98eb839fa0a1da826ab53e39510806d5b8c3b2e3c9805685",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.json"
+  },
+  {
+    "bytes": 1005,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.m",
+    "role": "decisive_final120",
+    "sha256": "9191b2e8887e433987bb3c731cb2fc39eef0aea31961fd51a09462845451b202",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.m"
+  },
+  {
+    "bytes": 6627,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.txt",
+    "role": "decisive_final120",
+    "sha256": "a3f8d39afceed45108be69bb91bb2e39deda8778d08041046184d7bdbcb2ea68",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.txt"
+  },
+  {
+    "bytes": 8779,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.xml",
+    "role": "decisive_final120",
+    "sha256": "86583dc34671603924da20b1d33561c59a68d9dad87fae676a9712a67698c8af",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_36_29_U455_V2088.xml"
+  },
+  {
+    "bytes": 1514,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.json",
+    "role": "decisive_final120",
+    "sha256": "52fd1ec98186c00adbdc7b77068442ae8893881980ef8c4cb26a976d8b485dac",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.json"
+  },
+  {
+    "bytes": 997,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.m",
+    "role": "decisive_final120",
+    "sha256": "1f4ceadca4fb6a1f35eebb5f716183c176656b211d5b3ccf6fc1515c9c688891",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.m"
+  },
+  {
+    "bytes": 6760,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.txt",
+    "role": "decisive_final120",
+    "sha256": "dd79f1d7f4995951e1a357652e06df99a35c503a6b4552db6346a72a0fa04e8c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.txt"
+  },
+  {
+    "bytes": 8960,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.xml",
+    "role": "decisive_final120",
+    "sha256": "b767cb58897fa48d064b3be06516f11073f80df93638ad9c871028b37f770111",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_38_21_U1003_V1596.xml"
+  },
+  {
+    "bytes": 1505,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.json",
+    "role": "decisive_final120",
+    "sha256": "9d41cfc4bc0d0cf8d1e2334fa39028586bf5947ac72a4bfffe06bf8b63d73859",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.json"
+  },
+  {
+    "bytes": 986,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.m",
+    "role": "decisive_final120",
+    "sha256": "12b319e209e3bf6f0f6de8d7b3931a1998138dd6dc27ada53aebb638b7b00339",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.m"
+  },
+  {
+    "bytes": 6599,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.txt",
+    "role": "decisive_final120",
+    "sha256": "03c3677eaae226ebfdf3124f0785664b05c21db3c56b123283a1a3feaea072e1",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.txt"
+  },
+  {
+    "bytes": 8811,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.xml",
+    "role": "decisive_final120",
+    "sha256": "65035985296db600c74fd62c1c17384b1ac6c02d88ba77e516ce628401fb1f25",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_44_9_U1855_V792.xml"
+  },
+  {
+    "bytes": 1504,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.json",
+    "role": "decisive_final120",
+    "sha256": "f39842aee1b6b597a358667ed476c2a05efd747e83386b895284fe55b3edd85f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.json"
+  },
+  {
+    "bytes": 977,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.m",
+    "role": "decisive_final120",
+    "sha256": "c427701790af3313c56bf1eb10d885e14c68039f04e8f35e8c4fbacc4a3b1eff",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.m"
+  },
+  {
+    "bytes": 6731,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.txt",
+    "role": "decisive_final120",
+    "sha256": "0fd57404acea6f7c0f9e2465416f38a6fb3593a87021249b44690c1c452864be",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.txt"
+  },
+  {
+    "bytes": 8931,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.xml",
+    "role": "decisive_final120",
+    "sha256": "a862cea1350030f5d27e43091517e4e3c80f3d43b1480e61d51d5350179a52c5",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_45_4_U2009_V360.xml"
+  },
+  {
+    "bytes": 1515,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.json",
+    "role": "decisive_final120",
+    "sha256": "c068f9b2cae1d3036c4ee1d9afd880b7e5b8beb7ae9216f7a0f27826723f5a54",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.json"
+  },
+  {
+    "bytes": 991,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.m",
+    "role": "decisive_final120",
+    "sha256": "b5ab1dd581a4afdccf6fff44e8f7b00b92cd09b3ead29bd24ab9a2e6b09d735c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.m"
+  },
+  {
+    "bytes": 6647,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.txt",
+    "role": "decisive_final120",
+    "sha256": "e6957c9893304005564ec1ec090e412a0ca9400ca37cf084f7c40a457a1bb9f4",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.txt"
+  },
+  {
+    "bytes": 8798,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.xml",
+    "role": "decisive_final120",
+    "sha256": "f3c84afd72e9a571e4d0e01b3eb0842f6e687ff11379b0212db2b230bbc4af1c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_46_11_U1995_V1012.xml"
+  },
+  {
+    "bytes": 1505,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.json",
+    "role": "decisive_final120",
+    "sha256": "d417cd92a13e32088d019d114991da7744af9d38805bafc4ac1d5838d41dc574",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.json"
+  },
+  {
+    "bytes": 979,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.m",
+    "role": "decisive_final120",
+    "sha256": "0c2a9128ef8a2aaf932164396a07e532e731caddb768d753b216d8f1549c85ae",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.m"
+  },
+  {
+    "bytes": 6771,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.txt",
+    "role": "decisive_final120",
+    "sha256": "4f81fbb462ab86ff4b1b26a5f7073d0c97fad944ef2140e3a3b275390bc1d888",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.txt"
+  },
+  {
+    "bytes": 8995,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.xml",
+    "role": "decisive_final120",
+    "sha256": "fbd7b046924c4bc2a82166feebbdc3ff376e0fa4e58a22b777b482707aafef2d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_47_4_U2193_V376.xml"
+  },
+  {
+    "bytes": 1516,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.json",
+    "role": "decisive_final120",
+    "sha256": "80a6f770343374528c97c6971916fbbe0ee805d2041cbae384e17b4dc1d4798b",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.json"
+  },
+  {
+    "bytes": 1028,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.m",
+    "role": "decisive_final120",
+    "sha256": "ace6e56c3a5a1d42b889ec95479335c7618ef54663589702f6d56fbdb0948234",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.m"
+  },
+  {
+    "bytes": 6795,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.txt",
+    "role": "decisive_final120",
+    "sha256": "0fd92d1b6acca966d48455b26c29de17d51e4d4d651a398b0aaa2a0c65eb95e8",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.txt"
+  },
+  {
+    "bytes": 9019,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.xml",
+    "role": "decisive_final120",
+    "sha256": "1ee51b95d5cc5aa99045021d9e016905a6755d61d63ebc66d8f82ac9d81882d0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_35_U1079_V3360.xml"
+  },
+  {
+    "bytes": 1510,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.json",
+    "role": "decisive_final120",
+    "sha256": "07bb033a9a09be240d74c9c2b4a52ea1d867fd153c0aca799977e3fc8ff91d27",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.json"
+  },
+  {
+    "bytes": 1026,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.m",
+    "role": "decisive_final120",
+    "sha256": "d292f27d65228e0c39c97cc45dfbce15503ad1220fd65301a0ee45c72808e655",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.m"
+  },
+  {
+    "bytes": 6734,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.txt",
+    "role": "decisive_final120",
+    "sha256": "1acccfddb116a89b3e9cb8cd61902674a4c5b96438f1981c92143b5482f84a6f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.txt"
+  },
+  {
+    "bytes": 8933,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.xml",
+    "role": "decisive_final120",
+    "sha256": "a78817894c1973f8a728d844aac11c127242069e0b0dee018a44f8066172e89f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_37_U935_V3552.xml"
+  },
+  {
+    "bytes": 1511,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.json",
+    "role": "decisive_final120",
+    "sha256": "ec22fd29ed6c3f6d8e6f70312ebb97a765994d4154e90e3fabf4be1d9940552c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.json"
+  },
+  {
+    "bytes": 1028,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.m",
+    "role": "decisive_final120",
+    "sha256": "23585acc72bf5bde97772e75c34f4dcf66a6244752a229a71ba72846ba063d90",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.m"
+  },
+  {
+    "bytes": 6784,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.txt",
+    "role": "decisive_final120",
+    "sha256": "b740f65e67c080517d3d94fe1424d5c4337da83c9bda939df27f3afe74d063c0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.txt"
+  },
+  {
+    "bytes": 9007,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.xml",
+    "role": "decisive_final120",
+    "sha256": "8a8c51fd136fa891a7b0f056b0670b364dc7fad9d4a1d2072bff4065c9775e72",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_48_41_U623_V3936.xml"
+  },
+  {
+    "bytes": 1517,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.json",
+    "role": "decisive_final120",
+    "sha256": "ede19b7a9a1983b0ceb241266a3153b30dd65afc648b4ed0461484666e59c66d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.json"
+  },
+  {
+    "bytes": 1028,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.m",
+    "role": "decisive_final120",
+    "sha256": "812bff60124a2ac4ca67d03dea231a2fa510dbf59d861e9cdae6c6c4a4315f96",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.m"
+  },
+  {
+    "bytes": 6752,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.txt",
+    "role": "decisive_final120",
+    "sha256": "40afb691427c8b03cc229e0e22b2ca1e453dff6da2084702207fa88354ca62ee",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.txt"
+  },
+  {
+    "bytes": 8952,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.xml",
+    "role": "decisive_final120",
+    "sha256": "0d9fd02a66c6a7291f46e7e62c20913888ef1a9764dc12fd890d07d6c2967eff",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_52_35_U1479_V3640.xml"
+  },
+  {
+    "bytes": 1516,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.json",
+    "role": "decisive_final120",
+    "sha256": "e625e394ab523982f0ec03735296aa946aad98bffeaec6ed0f256e37a739b0b0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.json"
+  },
+  {
+    "bytes": 1032,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.m",
+    "role": "decisive_final120",
+    "sha256": "80d54aed0bd4ba9510a1dfc9f9fd51820c64e4337650d10707467bb29159f6f4",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.m"
+  },
+  {
+    "bytes": 6734,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.txt",
+    "role": "decisive_final120",
+    "sha256": "fb780ff8937e0bcc66b64f76143d562f9ccfe0181e12a5f4d8f3b8dcdc2bdfb5",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.txt"
+  },
+  {
+    "bytes": 8909,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.xml",
+    "role": "decisive_final120",
+    "sha256": "6caf082aab1a6d012aa8dd60a182849927aca9f5b96bf524a4805faa859bd865",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_56_37_U1767_V4144.xml"
+  },
+  {
+    "bytes": 1515,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.json",
+    "role": "decisive_final120",
+    "sha256": "868622b80a5ea6df12dfba4afa3a870b73da3729a1dfc2eee0e3fb991311e89c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.json"
+  },
+  {
+    "bytes": 1013,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.m",
+    "role": "decisive_final120",
+    "sha256": "59f0b6e8d55d08ff15f9d0bc345125d8359b1ac422897e34b74f3462bcbe8ab2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.m"
+  },
+  {
+    "bytes": 6730,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.txt",
+    "role": "decisive_final120",
+    "sha256": "ace06109f621b9fafd3a7e25f4ec1aa0aee85a8d05f8cc71e0f403112b9c48ee",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.txt"
+  },
+  {
+    "bytes": 8929,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.xml",
+    "role": "decisive_final120",
+    "sha256": "d69a31cef5fc7466687d724f9a29227a66a31ae32acb439701505998984398c0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_24_U2905_V2832.xml"
+  },
+  {
+    "bytes": 1517,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.json",
+    "role": "decisive_final120",
+    "sha256": "47421c3448e15c5e229b52add3ab4685e01ccbc8a0bca1988770108ffd4ed0f8",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.json"
+  },
+  {
+    "bytes": 1036,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.m",
+    "role": "decisive_final120",
+    "sha256": "8fec40891a71b67d4883304d028d46dab600b47eee3bb953809d83ab32da419d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.m"
+  },
+  {
+    "bytes": 6780,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.txt",
+    "role": "decisive_final120",
+    "sha256": "2ee4243ebbc820fa24f54dc0cc2e4ddead344f56446bd3fbb9addd684baee3ee",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.txt"
+  },
+  {
+    "bytes": 8991,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.xml",
+    "role": "decisive_final120",
+    "sha256": "6ff62a95052f317b43afdc5db59b0fd5c020e39430e73c69aad9aad8ddf64bb6",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_59_40_U1881_V4720.xml"
+  },
+  {
+    "bytes": 1517,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.json",
+    "role": "decisive_final120",
+    "sha256": "7145b5ce239b777ca68f7e18d740e32a9f2e7997179764905f009c67637883fc",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.json"
+  },
+  {
+    "bytes": 1014,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.m",
+    "role": "decisive_final120",
+    "sha256": "183133a6a25b0fb95a2b6c330ff2babdfaa6b1d51a3acc3e0720bbaa27a789e1",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.m"
+  },
+  {
+    "bytes": 6772,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.txt",
+    "role": "decisive_final120",
+    "sha256": "406a12d415fd499f7f9c023c5d694a5a13e5db44827a05630e9d44f821085947",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.txt"
+  },
+  {
+    "bytes": 8971,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.xml",
+    "role": "decisive_final120",
+    "sha256": "df2a136acd21731eb4ee07427c9e181cd433ba9fae3623ad0ea889efcbca91ea",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_61_18_U3397_V2196.xml"
+  },
+  {
+    "bytes": 1517,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.json",
+    "role": "decisive_final120",
+    "sha256": "84b93201852a97b1689bd3dd94456d1a7e5290d787b36d0f8bad8ae130e6417f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.json"
+  },
+  {
+    "bytes": 1030,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.m",
+    "role": "decisive_final120",
+    "sha256": "122d668ab5d41e6dd6e7362bb076a771850cac94678b6599b5c975d6436866ff",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.m"
+  },
+  {
+    "bytes": 6814,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.txt",
+    "role": "decisive_final120",
+    "sha256": "154697f5862ecac77c064b1d60a4ee1b315ded37534913477077c8440fda5525",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.txt"
+  },
+  {
+    "bytes": 9037,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.xml",
+    "role": "decisive_final120",
+    "sha256": "d0cd80ba0886341d3fc6e74f518e3828cb62a92ebb4a63c14a61a7449e7290fd",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_32_U3201_V4160.xml"
+  },
+  {
+    "bytes": 1519,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.json",
+    "role": "decisive_final120",
+    "sha256": "81ad1f39bf964d2fd72e4bd50b0c497d9b901f905e061033dc20cbe8032dcf99",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.json"
+  },
+  {
+    "bytes": 1049,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.m",
+    "role": "decisive_final120",
+    "sha256": "0bf6f3b7189d5db2ce8563a4a5d2533da46abd5c3fb7bd4335c0b645b4dc046c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.m"
+  },
+  {
+    "bytes": 6870,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.txt",
+    "role": "decisive_final120",
+    "sha256": "2aa5ab73eca3da3ee005212d475ea5d01091e4f4a059408139c7dc511f1a88ed",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.txt"
+  },
+  {
+    "bytes": 9141,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.xml",
+    "role": "decisive_final120",
+    "sha256": "699068620ee3ba9e1336a6841d27c4899f76f103cfa025496c8da1e02b383f32",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_65_48_U1921_V6240.xml"
+  },
+  {
+    "bytes": 1508,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.json",
+    "role": "decisive_final120",
+    "sha256": "8efee87fb749514a829cecd0cc0350aa3232ed4f13f52a2cfa59500cf15566f6",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.json"
+  },
+  {
+    "bytes": 1008,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.m",
+    "role": "decisive_final120",
+    "sha256": "ad640267f700cad22e15742b8b8e76aa3729709e0c5f2ae5166e987b7d53dd88",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.m"
+  },
+  {
+    "bytes": 6722,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.txt",
+    "role": "decisive_final120",
+    "sha256": "78516ac4228733b82d01ffbe11a107fe70605ba73166e1ff22ce545561d430af",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.txt"
+  },
+  {
+    "bytes": 8981,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.xml",
+    "role": "decisive_final120",
+    "sha256": "fd03f13811cad90a5e8e94dd3fe755dbd1cde2ab09e11c0286b3c87dd84d1d51",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_68_7_U4575_V952.xml"
+  },
+  {
+    "bytes": 1516,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.json",
+    "role": "decisive_final120",
+    "sha256": "b89026fa18b51a0b67a315449d4a6c9fb8c9aa990a7501f7b28664c1a4b106fd",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.json"
+  },
+  {
+    "bytes": 1021,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.m",
+    "role": "decisive_final120",
+    "sha256": "a75f3ecdd66678fb472245d4785b9a85d60610019a8efe008a4608ecb9afd35d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.m"
+  },
+  {
+    "bytes": 6903,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.txt",
+    "role": "decisive_final120",
+    "sha256": "bc46d914a8c1e3c6ae53a968b5c253fc24715ab9842a7e7d9f7f47478f946ec4",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.txt"
+  },
+  {
+    "bytes": 9150,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.xml",
+    "role": "decisive_final120",
+    "sha256": "4b2181dc7aea1e352d1af8398e6fa827cca1296c41e680ed0dfecdfe8c9af6ce",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_69_22_U4277_V3036.xml"
+  },
+  {
+    "bytes": 1517,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.json",
+    "role": "decisive_final120",
+    "sha256": "2c247fc67b61868b28919dfd517d18f5c186fd692a863e1728970b673e280711",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.json"
+  },
+  {
+    "bytes": 1049,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.m",
+    "role": "decisive_final120",
+    "sha256": "077cd8a342a2cbee93fb89258e3fd1593cf72215d696908a6a007682d54fbc37",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.m"
+  },
+  {
+    "bytes": 6784,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.txt",
+    "role": "decisive_final120",
+    "sha256": "724f02bb01688704990006ad9c0b9779e3d8b3c3d22b6fd120cf1174c01d4209",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.txt"
+  },
+  {
+    "bytes": 9006,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.xml",
+    "role": "decisive_final120",
+    "sha256": "d47a66cb09fb679a291ef7b40f829073ea3c3c904bfcc0963079d9a8a79cbfd6",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_71_46_U2925_V6532.xml"
+  },
+  {
+    "bytes": 1515,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.json",
+    "role": "decisive_final120",
+    "sha256": "84c0ca654b754c6810acf1d398bc359c891ef9879da1759727ad8b239f61f463",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.json"
+  },
+  {
+    "bytes": 1025,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.m",
+    "role": "decisive_final120",
+    "sha256": "55425acd6f74cb97e1fa8efc488d9e386020bc18f7c7ed9226f8cffcc0b9e776",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.m"
+  },
+  {
+    "bytes": 6866,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.txt",
+    "role": "decisive_final120",
+    "sha256": "ba4d78e3bcffd24ba47061dfab74dd83071974078d65e796834abbfb287398da",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.txt"
+  },
+  {
+    "bytes": 9113,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.xml",
+    "role": "decisive_final120",
+    "sha256": "9f7422cd66bdc473425e07641d706db743bc1da047a74615f02582c52505070c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_72_25_U4559_V3600.xml"
+  },
+  {
+    "bytes": 1516,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.json",
+    "role": "decisive_final120",
+    "sha256": "bbce3e5aa2cc09110f78ca73947cbd5af8a5b218d5cbbd4d2e2f4b1cd45704c2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.json"
+  },
+  {
+    "bytes": 1030,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.m",
+    "role": "decisive_final120",
+    "sha256": "c73c8d7ead83fa7d51b202255808d46ecf582755802fe6d20b0e5e90413c38ea",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.m"
+  },
+  {
+    "bytes": 6491,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.txt",
+    "role": "decisive_final120",
+    "sha256": "6049e1a5212602613930a4c978824e82a978583963e86fe353f53974d6805ed4",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.txt"
+  },
+  {
+    "bytes": 8666,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.xml",
+    "role": "decisive_final120",
+    "sha256": "6ccb5440435d806c0dd028890aac5f8c3011b58e49609639c713a0c2698ec9b1",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_73_32_U4305_V4672.xml"
+  },
+  {
+    "bytes": 1519,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.json",
+    "role": "decisive_final120",
+    "sha256": "67ba3f6eebe156720dd86fd586574157ad2e6c789de72c6fbe9fb03533e95749",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.json"
+  },
+  {
+    "bytes": 1057,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.m",
+    "role": "decisive_final120",
+    "sha256": "1087eee2f98179f1cceaa80d85fbc02cfdb88058b36a23c28e376bc2fac7eaae",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.m"
+  },
+  {
+    "bytes": 6735,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.txt",
+    "role": "decisive_final120",
+    "sha256": "d62c826c11e7687a02f55ae37476eb864c1ba544fa05f51cf21ff6080110d162",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.txt"
+  },
+  {
+    "bytes": 8934,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.xml",
+    "role": "decisive_final120",
+    "sha256": "705c82e7dfe87bcc65649379db76eae13958685525396e24a54f6c21974c75de",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_75_56_U2489_V8400.xml"
+  },
+  {
+    "bytes": 1514,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.json",
+    "role": "decisive_final120",
+    "sha256": "0d3aab68469bc718245b94fba397084ff5c6c75aa03db9e8cb3521f064a18e8f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.json"
+  },
+  {
+    "bytes": 1023,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.m",
+    "role": "decisive_final120",
+    "sha256": "56b430fc264543a471881650ef76e26a5b3a78c34b07bdb333eb68d1097c87fe",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.m"
+  },
+  {
+    "bytes": 6609,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.txt",
+    "role": "decisive_final120",
+    "sha256": "f52ec7786a843b9d2a29e562f9f6f729482dc8f367dcc32d22c024e73fe85f96",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.txt"
+  },
+  {
+    "bytes": 8820,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.xml",
+    "role": "decisive_final120",
+    "sha256": "a0ddff33e41df5b120dd414065c06d5f3d48db7e7a337dce6a8e3d31037ba343",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_77_32_U4905_V4928.xml"
+  },
+  {
+    "bytes": 1510,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.json",
+    "role": "decisive_final120",
+    "sha256": "e527b4d234fa77e4be73aeee541d6e26fe41b33c7d2b06a5b6cf80fd1919eacb",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.json"
+  },
+  {
+    "bytes": 993,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.m",
+    "role": "decisive_final120",
+    "sha256": "a4b4ecf51e89425d239cf2b80a1204fd462c7dbeb5ee6e1a2a821e664823f058",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.m"
+  },
+  {
+    "bytes": 6708,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.txt",
+    "role": "decisive_final120",
+    "sha256": "c2db484c1bcfdd0e2a9a4a3599515b4381b687b61eaa19ce897f6466429e127c",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.txt"
+  },
+  {
+    "bytes": 8884,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.xml",
+    "role": "decisive_final120",
+    "sha256": "270b0299ca4115d88fbf18e4d564c04c12a4e6a61c58a575923c8cef48fecaa0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_78_1_U6083_V156.xml"
+  },
+  {
+    "bytes": 1515,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.json",
+    "role": "decisive_final120",
+    "sha256": "f5caf0355864e98df6127ba8a98060c4e3b3da3bd0a0ad266befc45dccf1e962",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.json"
+  },
+  {
+    "bytes": 1027,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.m",
+    "role": "decisive_final120",
+    "sha256": "512e9f2654ec935bb5d21da8d3b26d51ad55912d8ff2e76d57823d73d5d074e1",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.m"
+  },
+  {
+    "bytes": 6728,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.txt",
+    "role": "decisive_final120",
+    "sha256": "7781e874bcfa8c085e44438797d355f9ec5b8f873c276e0bd8e7a714b4ffd173",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.txt"
+  },
+  {
+    "bytes": 8903,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.xml",
+    "role": "decisive_final120",
+    "sha256": "482d83bec87f704d5662aad7db64f61ea19635f10d3c6cece59972a66d9bf716",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_28_U5457_V4424.xml"
+  },
+  {
+    "bytes": 1519,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.json",
+    "role": "decisive_final120",
+    "sha256": "e02dd50a509b03b17a7cb5aec3ff38f543a36e097b774b86b4e1bdbd1ea0f449",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.json"
+  },
+  {
+    "bytes": 1049,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.m",
+    "role": "decisive_final120",
+    "sha256": "44516cede49098b87a91f0a3b26da6be1b73b70197f6464e6ad331a2cbf51685",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.m"
+  },
+  {
+    "bytes": 6780,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.txt",
+    "role": "decisive_final120",
+    "sha256": "193641496ca85e9e00b7d1f95b32764295d874ecf38e81116b66f15ee098e9d0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.txt"
+  },
+  {
+    "bytes": 9004,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.xml",
+    "role": "decisive_final120",
+    "sha256": "eb44368ff7c05b874c6c41043d5623084e61edb469fea72d3c548c5d9a79f0b3",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_40_U4641_V6320.xml"
+  },
+  {
+    "bytes": 1523,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.json",
+    "role": "decisive_final120",
+    "sha256": "431214782561f9d3499c302fcabfaeb73071c68194d63d8bdc5d33296b50f089",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.json"
+  },
+  {
+    "bytes": 1073,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.m",
+    "role": "decisive_final120",
+    "sha256": "1960ddf445896bc1fb519bc6797df080720fb875166f0326601253cb8a770ab0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.m"
+  },
+  {
+    "bytes": 6776,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.txt",
+    "role": "decisive_final120",
+    "sha256": "ab7b0677091dcb9b3670432ba5dc349091fd030532c65ed9aaa8a871e15f1634",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.txt"
+  },
+  {
+    "bytes": 8975,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.xml",
+    "role": "decisive_final120",
+    "sha256": "2fe75a181670f36d9fe9fa4c158caf3806051714c3fed467148847906c9ed93d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_79_68_U1617_V10744.xml"
+  },
+  {
+    "bytes": 1519,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.json",
+    "role": "decisive_final120",
+    "sha256": "2cfe4e80dbec0855eb9e0bf925aa6c28f6d30b4979f9b671dbe7a7e09e8e9dc4",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.json"
+  },
+  {
+    "bytes": 1032,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.m",
+    "role": "decisive_final120",
+    "sha256": "417971cf650583b27f704a16331e702267205f364401d609fe525a47fe02272f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.m"
+  },
+  {
+    "bytes": 6671,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.txt",
+    "role": "decisive_final120",
+    "sha256": "ae0eb1bc207d54b7a3e81be010e4c875a6ccd870e934800c159facc272f70bfc",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.txt"
+  },
+  {
+    "bytes": 8919,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.xml",
+    "role": "decisive_final120",
+    "sha256": "7cf460012cddc6761cf0ca17c2d120a4d4f621ba5c5e6d0d46f13c2dbdb7952e",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_85_12_U7081_V2040.xml"
+  },
+  {
+    "bytes": 1516,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.json",
+    "role": "decisive_final120",
+    "sha256": "b533839acb7393a5ea788408d15ac2a8346706afc82ff3bc54ff572fcbd8c736",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.json"
+  },
+  {
+    "bytes": 1030,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.m",
+    "role": "decisive_final120",
+    "sha256": "2e142832fb6004f88c3dfee19631c335177cd5bed1b84c9dde8a2621541fa23f",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.m"
+  },
+  {
+    "bytes": 6769,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.txt",
+    "role": "decisive_final120",
+    "sha256": "6b850832f098ae3ac26127db37ee89619cda1abe313831e758f8176df84b7b59",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.txt"
+  },
+  {
+    "bytes": 8969,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.xml",
+    "role": "decisive_final120",
+    "sha256": "3f066fe15cc30add885a045933639b0d9df45a82fefa30c7fc7bd14d84ee07b2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_86_9_U7315_V1548.xml"
+  },
+  {
+    "bytes": 1521,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.json",
+    "role": "decisive_final120",
+    "sha256": "f94e9478d841777ab37ed5165b1d9f36c71f4c44889ff1cd39871dee0c6fbe13",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.json"
+  },
+  {
+    "bytes": 1037,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.m",
+    "role": "decisive_final120",
+    "sha256": "d6ebdf77b54d095fb0a64424858796365e077e540a84347bc469ffe8a662c694",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.m"
+  },
+  {
+    "bytes": 7014,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.txt",
+    "role": "decisive_final120",
+    "sha256": "a6eee18777a9a6c8d72db3233df8d1bb8ea32021bbb8a78a9d9bdabf87de733b",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.txt"
+  },
+  {
+    "bytes": 9298,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.xml",
+    "role": "decisive_final120",
+    "sha256": "fbdb60d521bfb496320a437fbda9d7a83c7907faa0c1c9f4eb8d593423495640",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_87_20_U7169_V3480.xml"
+  },
+  {
+    "bytes": 1521,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.json",
+    "role": "decisive_final120",
+    "sha256": "c6afa8ad287edbc02c1745268146b7687f5bd508e543f255f436a7842726c39e",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.json"
+  },
+  {
+    "bytes": 1033,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.m",
+    "role": "decisive_final120",
+    "sha256": "eca0c3619be4ca2763f8bad69b69cec43c64076af77e40c80d920b791f1b42d2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.m"
+  },
+  {
+    "bytes": 6795,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.txt",
+    "role": "decisive_final120",
+    "sha256": "b951d4b499007d39a860ddd64a4d64ba7f83e09c1319c2246827732ded87a7ff",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.txt"
+  },
+  {
+    "bytes": 8995,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.xml",
+    "role": "decisive_final120",
+    "sha256": "d078edb8a64dc649da1bc613e97ce024e920952c8418ce7d0e7a18b8528ff4d2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_89_10_U7821_V1780.xml"
+  },
+  {
+    "bytes": 1524,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.json",
+    "role": "decisive_final120",
+    "sha256": "3077b5e405a1922d9e9ab325dc9557d789b22a667613299ca6bb6fe853f676f3",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.json"
+  },
+  {
+    "bytes": 1066,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.m",
+    "role": "decisive_final120",
+    "sha256": "d5af39f7c88138c508d2f3221650b7814ab76f8c59f95ffff5c2d15466df0236",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.m"
+  },
+  {
+    "bytes": 6971,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.txt",
+    "role": "decisive_final120",
+    "sha256": "5952892ec42da03dfef87fdb6abefef6f652dc34cb14ac5fc5bcb2bfe6d012ef",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.txt"
+  },
+  {
+    "bytes": 9267,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.xml",
+    "role": "decisive_final120",
+    "sha256": "58d252aa9c680a8a846c032a67cb73c83c17773fd2b910afa56fb51561d4f7c2",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_97_54_U6493_V10476.xml"
+  },
+  {
+    "bytes": 1522,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.json",
+    "role": "decisive_final120",
+    "sha256": "adb319323d8a1e225f82932c062993f299abbfed9ddd5518497fd42349781d96",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.json"
+  },
+  {
+    "bytes": 1042,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.m",
+    "role": "decisive_final120",
+    "sha256": "9521475b813341513cd7ea5cee41bf8810a2eb85ce8ada8c8d5296f9561fc4c3",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.m"
+  },
+  {
+    "bytes": 6853,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.txt",
+    "role": "decisive_final120",
+    "sha256": "3a4c9dc14d2c3f126b053f613eca0db316c69a6b47c5e2de3fe91dcd7527bb07",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.txt"
+  },
+  {
+    "bytes": 9090,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.xml",
+    "role": "decisive_final120",
+    "sha256": "f28e1643db6574983b35862c20882e5f466f77f1783518573396ecc8e770b5c0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_13_U9435_V2548.xml"
+  },
+  {
+    "bytes": 1519,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.json",
+    "role": "decisive_final120",
+    "sha256": "7efe5ba89967e769685fd3b4a49da5a51943c44050bdd8347e4b21afab0eab34",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.json"
+  },
+  {
+    "bytes": 1050,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.m",
+    "role": "decisive_final120",
+    "sha256": "957ef6509e980ecefa3b4f068a7e87a6b13053528b74bd1e6d3f121339d19a7d",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.m"
+  },
+  {
+    "bytes": 6734,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.txt",
+    "role": "decisive_final120",
+    "sha256": "56637f1bd5c7c460b91bfc055142187e714769f32dc077c15954da95e583d820",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.txt"
+  },
+  {
+    "bytes": 8922,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.xml",
+    "role": "decisive_final120",
+    "sha256": "de8de36fbafe03d2003b4b6d375d892861431e6754fa6f6d6b94407b1d2f07df",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/EuV_98_27_U8875_V5292.xml"
+  },
+  {
+    "bytes": 18375,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/verification.json",
+    "role": "decisive_final120",
+    "sha256": "7d54cf9752951df647f4e15a3dd48169c942c851a477e4cdddaedf475786d9b0",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/magma_euv35_replay/verification.json"
+  },
+  {
+    "bytes": 26019,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_adversary/root_euv35_geometry_hostile_audit.json",
+    "role": "decisive_final120",
+    "sha256": "077f182e377a17617f9fc0e2773bc9430f7bcfc458ba144c12fab6d992c2040c",
+    "source_path": "evidence/work/v1/agents/magma_adversary/root_euv35_geometry_hostile_audit.json"
+  },
+  {
+    "bytes": 9042,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_adversary/root_euv35_geometry_hostile_audit.py",
+    "role": "decisive_final120",
+    "sha256": "46815496207e27c0df3683806cd91bb8e989b23042170f50b9040ca51cbe2eca",
+    "source_path": "evidence/work/v1/agents/magma_adversary/root_euv35_geometry_hostile_audit.py"
+  },
+  {
+    "bytes": 2464,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.json",
+    "role": "decisive_final120",
+    "sha256": "65ede0c99bd0ed4389fbca79feb79856d8ab17110a6c351d434f0c70f9347ef0",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.json"
+  },
+  {
+    "bytes": 1109,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.m",
+    "role": "decisive_final120",
+    "sha256": "368f24d75475f7692fe55e35898f1803ea60ba15a574d174c9909f14216ea2c5",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.m"
+  },
+  {
+    "bytes": 6801,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.txt",
+    "role": "decisive_final120",
+    "sha256": "9b4b18cc1485c178b2e22e6694c9ffe3d752a5ef846dcb6daa11be728a163f5d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.txt"
+  },
+  {
+    "bytes": 9037,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.xml",
+    "role": "decisive_final120",
+    "sha256": "7441a2b029e47273853db725e9f07ef7dc474246bbaa28ef6f3b6969acbcecbf",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_100_59_U6519_V11800.xml"
+  },
+  {
+    "bytes": 2442,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.json",
+    "role": "decisive_final120",
+    "sha256": "cbe509558429aebb9bdfec8612b3328da9e42f7fe57dac391c3a33c4326f19ce",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.json"
+  },
+  {
+    "bytes": 1038,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.m",
+    "role": "decisive_final120",
+    "sha256": "7ac3dd696be43c7f6554ab22f1971b26b2e2c7511a5c1420ebed4d61601c5e05",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.m"
+  },
+  {
+    "bytes": 6587,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.txt",
+    "role": "decisive_final120",
+    "sha256": "397358c510a9a932b64e36d98067dcac5e713043158ca0faab48910eb1e21620",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.txt"
+  },
+  {
+    "bytes": 8810,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.xml",
+    "role": "decisive_final120",
+    "sha256": "9dd6fbe055d9e4acd891da9b69edcda8bce06f20782d7fcbaa82e03c54167283",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_25_U671_V1800.xml"
+  },
+  {
+    "bytes": 2444,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.json",
+    "role": "decisive_final120",
+    "sha256": "b97427b9257cba76c0ae21da1948874fa1820c949008d2a177ce4fd5397d1082",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.json"
+  },
+  {
+    "bytes": 1045,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.m",
+    "role": "decisive_final120",
+    "sha256": "0310a877c7c828c53b66fef72554fc68e93ca5c9a6472d442960046ab334720f",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.m"
+  },
+  {
+    "bytes": 6561,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.txt",
+    "role": "decisive_final120",
+    "sha256": "ab2aa9c5b840bde6149fc2290192990347174522da9fabce621d88a18ba104c9",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.txt"
+  },
+  {
+    "bytes": 8701,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.xml",
+    "role": "decisive_final120",
+    "sha256": "d07315695a99f2e9eeea0a69b4a02b8498640d3b3e5147f6931eb6a8e668cf91",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_36_29_U455_V2088.xml"
+  },
+  {
+    "bytes": 2448,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.json",
+    "role": "decisive_final120",
+    "sha256": "aa54db231652f8791f9e9a78978367e903d5ff1be6917716a2cb175477804214",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.json"
+  },
+  {
+    "bytes": 1038,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.m",
+    "role": "decisive_final120",
+    "sha256": "c391d54852f7b62200562c354539cfba69535b99e9750203b7a749c5e5d1166a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.m"
+  },
+  {
+    "bytes": 6695,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.txt",
+    "role": "decisive_final120",
+    "sha256": "ea8280fa626d5b1799a413572f3fd2eab4f52c44ea99c21f9ce37b6e4bf36776",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.txt"
+  },
+  {
+    "bytes": 8883,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.xml",
+    "role": "decisive_final120",
+    "sha256": "7a77afd4ca89301f892d4bb60e9a28b141bafe711c9116ae2cff8f63405af039",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_21_U1003_V1596.xml"
+  },
+  {
+    "bytes": 2444,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.json",
+    "role": "decisive_final120",
+    "sha256": "4f8bbb4280fe5f97683a0c5f813165491036d2e48f0f8b3987f2a59bc0e8b95e",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.json"
+  },
+  {
+    "bytes": 1047,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.m",
+    "role": "decisive_final120",
+    "sha256": "f22f13854a0759c4f77488e9e09d6144ddbf8bac8cbd39e5d95ee60d7f36dee5",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.m"
+  },
+  {
+    "bytes": 6710,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.txt",
+    "role": "decisive_final120",
+    "sha256": "ab3b4c2fe08b5063d89de6c5c76353280c047365ae3110d405fd1798d330ef00",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.txt"
+  },
+  {
+    "bytes": 8922,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.xml",
+    "role": "decisive_final120",
+    "sha256": "e544a4eb8361ef53183d11b9706c3c655404391c435c5d36ca8e1a5973594787",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_38_29_U603_V2204.xml"
+  },
+  {
+    "bytes": 2454,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.json",
+    "role": "decisive_final120",
+    "sha256": "1fe0354e815973c6f9c2bab8b0e6ace882461e72208845dbc3d076ff3b733a29",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.json"
+  },
+  {
+    "bytes": 1042,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.m",
+    "role": "decisive_final120",
+    "sha256": "934f81c8fff1900d5af112f69ae053e10acf454320df647253a9ff251a6e5a75",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.m"
+  },
+  {
+    "bytes": 6561,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.txt",
+    "role": "decisive_final120",
+    "sha256": "5721abab8512c2e0551cdeed67d6766a34bf704c0ba846d18d4773e2b7f178e3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.txt"
+  },
+  {
+    "bytes": 8713,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.xml",
+    "role": "decisive_final120",
+    "sha256": "c55e8397170da0ff7510346ef7a5e00c434e858e9f444cc3b7b3cb0b2ca58be3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_44_9_U1855_V792.xml"
+  },
+  {
+    "bytes": 2453,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.json",
+    "role": "decisive_final120",
+    "sha256": "8652bcc557697c4ca46d8ece35c7c402fa33d4ee3abe85e3e04185f0e0203452",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.json"
+  },
+  {
+    "bytes": 1034,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.m",
+    "role": "decisive_final120",
+    "sha256": "962ba04cdb9d91b7a4ce9965e9edfcabba9cc07a9c25f47ad8d9d6c698310517",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.m"
+  },
+  {
+    "bytes": 6574,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.txt",
+    "role": "decisive_final120",
+    "sha256": "9c08ce4603d75e8b8e4451ac21819c09c20328f9bc6de8b287f448d6320a59b2",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.txt"
+  },
+  {
+    "bytes": 8714,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.xml",
+    "role": "decisive_final120",
+    "sha256": "cd9074460d1f8d064ff2546c57aecd05b75bbbcb18e092efd1875d44382539bc",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_45_4_U2009_V360.xml"
+  },
+  {
+    "bytes": 2463,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.json",
+    "role": "decisive_final120",
+    "sha256": "40c0d554b87b25534104a117a897d0e002aeac6084cd0ee58b28bc9cf22b2888",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.json"
+  },
+  {
+    "bytes": 1046,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.m",
+    "role": "decisive_final120",
+    "sha256": "aab7c430313168336ac2dc9a01d91dec7b66f65ccdff80a3cea2d4b84912cb91",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.m"
+  },
+  {
+    "bytes": 6600,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.txt",
+    "role": "decisive_final120",
+    "sha256": "e61b982a643cd5d39058fb783725bbcc1bc27ad5b4f91d986d09ac09ef12012b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.txt"
+  },
+  {
+    "bytes": 8740,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.xml",
+    "role": "decisive_final120",
+    "sha256": "081ae8ff91f4032b5ab02248212de58513b8ead2ed930a02a76143072a3d1095",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_46_11_U1995_V1012.xml"
+  },
+  {
+    "bytes": 2454,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.json",
+    "role": "decisive_final120",
+    "sha256": "81b2eeeb2f7a4069f66a88daa66db97ad6d399f2e8a5fd21f83ad0eb7c11b0a6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.json"
+  },
+  {
+    "bytes": 1036,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.m",
+    "role": "decisive_final120",
+    "sha256": "c52e05c234e4aaa8b4ee43fd2ab88427e21d0f9ee1b5cce4517a14727b6b5042",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.m"
+  },
+  {
+    "bytes": 6709,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.txt",
+    "role": "decisive_final120",
+    "sha256": "40549fe95fd88c06399384c842c72133be54fdf33a7a3b944758a0b9ac6ca95b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.txt"
+  },
+  {
+    "bytes": 8921,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.xml",
+    "role": "decisive_final120",
+    "sha256": "1a2e665caeb096683fe1dbf7160cf4e07f05347e5e8d5cf1b2774f9000681f05",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_47_4_U2193_V376.xml"
+  },
+  {
+    "bytes": 2449,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.json",
+    "role": "decisive_final120",
+    "sha256": "85644ac9d806ff66df6a1d7f02ace56197390a0168e8bc922154b5c67959081d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.json"
+  },
+  {
+    "bytes": 1066,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.m",
+    "role": "decisive_final120",
+    "sha256": "3bdab24d72f876de9482b160302c8e772ba8bffafc50edb282c7fb3fde6ec07f",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.m"
+  },
+  {
+    "bytes": 6727,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.txt",
+    "role": "decisive_final120",
+    "sha256": "41e9730ca5b5aabead0198f00d8fc1cba2636461f34e85fdc1904f8b2c162f17",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.txt"
+  },
+  {
+    "bytes": 8939,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.xml",
+    "role": "decisive_final120",
+    "sha256": "0b95bb130d86dff57954e1a2c8087ddb01bd6a58ecbd59a4beefe2107d8f96bc",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_35_U1079_V3360.xml"
+  },
+  {
+    "bytes": 2446,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.json",
+    "role": "decisive_final120",
+    "sha256": "ecd409e5498ff814c9a3b5178d9e407cf9b24b76b734ab75375d7e2c7da9c5fb",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.json"
+  },
+  {
+    "bytes": 1064,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.m",
+    "role": "decisive_final120",
+    "sha256": "a40879ebfcfbb2a8c54ccc244a27eacb647e8d0c8313dc30fdfd388773560e74",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.m"
+  },
+  {
+    "bytes": 6666,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.txt",
+    "role": "decisive_final120",
+    "sha256": "62d9fcb5f02d03aa2a4e26a12106cf8e0e6ab4cc8cd695806b90d9c24f2d161a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.txt"
+  },
+  {
+    "bytes": 8854,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.xml",
+    "role": "decisive_final120",
+    "sha256": "1f2af3400108194321a4d76d4fa58f9ebfc762d642f453eafa5a5186b597a1df",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_37_U935_V3552.xml"
+  },
+  {
+    "bytes": 2445,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.json",
+    "role": "decisive_final120",
+    "sha256": "d42b5c58e44849abf0ed9aebc20cc5864da0bec0d47768624621a7c74441d742",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.json"
+  },
+  {
+    "bytes": 1066,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.m",
+    "role": "decisive_final120",
+    "sha256": "d7e7f8c9cad4b59ba53f17201469107384180335d7249350354ebc1b534a788d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.m"
+  },
+  {
+    "bytes": 6716,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.txt",
+    "role": "decisive_final120",
+    "sha256": "72c131e1cebfa053537d4a8682b89d99357224088e06ca28fb323e973e3203ed",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.txt"
+  },
+  {
+    "bytes": 8928,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.xml",
+    "role": "decisive_final120",
+    "sha256": "e3e1071f80fc4cd4e145f329fadd9bac5c069b2216f9857ddb5bbae888ae7038",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_48_41_U623_V3936.xml"
+  },
+  {
+    "bytes": 2450,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.json",
+    "role": "decisive_final120",
+    "sha256": "a887ea1dcdf9f609d7d83c7eb4ba577df7f97a6b44181f1a2d5c0a41666943a4",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.json"
+  },
+  {
+    "bytes": 1066,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.m",
+    "role": "decisive_final120",
+    "sha256": "0d4d61100cd5c08527a2359f66f36e0c9932f84aa9cff383a78a3fcb75edc59f",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.m"
+  },
+  {
+    "bytes": 6684,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.txt",
+    "role": "decisive_final120",
+    "sha256": "1f7af712e66975b72218845d312f66cd3c43fb8dfc7d5e2e59af3a0035cea6cb",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.txt"
+  },
+  {
+    "bytes": 8872,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.xml",
+    "role": "decisive_final120",
+    "sha256": "f1ce0f7eb8cb9c55f7503ee7d2fde18a0e3df92df25200c86bd56f0961f6f52e",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_52_35_U1479_V3640.xml"
+  },
+  {
+    "bytes": 2449,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.json",
+    "role": "decisive_final120",
+    "sha256": "aaaaa29820aa2d4d7976a630d0d8a708fc9c2aada1ff76944534f19a708c3be5",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.json"
+  },
+  {
+    "bytes": 1070,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.m",
+    "role": "decisive_final120",
+    "sha256": "fab54b9da0f2a93a5b9b5cd65db606ea7c1bde4f1e6a190a2ea6988d703b20c5",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.m"
+  },
+  {
+    "bytes": 6666,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.txt",
+    "role": "decisive_final120",
+    "sha256": "8f4d428686532c84d3c691b07c7254f46083d92b9e0ff75901b2b6131648282c",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.txt"
+  },
+  {
+    "bytes": 8829,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.xml",
+    "role": "decisive_final120",
+    "sha256": "d24f0dab54138b9fe05f55b7dea36ed4675a225edf9635ce214df79995eab827",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_56_37_U1767_V4144.xml"
+  },
+  {
+    "bytes": 2463,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.json",
+    "role": "decisive_final120",
+    "sha256": "de4d597a0f4b2692cfcebafacbc36b409943cf23312da3654aeeed3eb6d905aa",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.json"
+  },
+  {
+    "bytes": 1066,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.m",
+    "role": "decisive_final120",
+    "sha256": "3d7383b8dc8c02f66b80fe79c0712790abd9ea070283615337e2107805188d40",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.m"
+  },
+  {
+    "bytes": 6410,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.txt",
+    "role": "decisive_final120",
+    "sha256": "1b439d67aa8ce2e6780bac3fe1e57cb68ced0518845ece1d22b87bc087910d74",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.txt"
+  },
+  {
+    "bytes": 8574,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.xml",
+    "role": "decisive_final120",
+    "sha256": "5e382087e0a9081716cab1a50c849bc1130fddac694ad856068f375f5ec3aeff",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_24_U2905_V2832.xml"
+  },
+  {
+    "bytes": 2451,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.json",
+    "role": "decisive_final120",
+    "sha256": "a773a78fbd7381db5df3941265f7b2b8206d60bd6785062732c6cebbca19c875",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.json"
+  },
+  {
+    "bytes": 1074,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.m",
+    "role": "decisive_final120",
+    "sha256": "ae56c85e6b7dfb59077574b51972e3dd887dc9f79db508177615a04ab13887ff",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.m"
+  },
+  {
+    "bytes": 6712,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.txt",
+    "role": "decisive_final120",
+    "sha256": "4a58f3b1dd37b3624074935a669b810ec554fbb0df7853f8510c02bd4b47ffcf",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.txt"
+  },
+  {
+    "bytes": 8912,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.xml",
+    "role": "decisive_final120",
+    "sha256": "d2f5eb0960f9b22257b6802a545b499d2249b3f888f172b23ac32367a9f09b55",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_59_40_U1881_V4720.xml"
+  },
+  {
+    "bytes": 2466,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.json",
+    "role": "decisive_final120",
+    "sha256": "b0dc9eccd82d4d4b684df528f15452d39aae9622503df18faa201ca1e41ccc63",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.json"
+  },
+  {
+    "bytes": 1068,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.m",
+    "role": "decisive_final120",
+    "sha256": "0c136a0ea986cda6513ee9e42cd12d79d50cdf057c6e232782fd216e7c891765",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.m"
+  },
+  {
+    "bytes": 6606,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.txt",
+    "role": "decisive_final120",
+    "sha256": "955d035c999f5e9093196c8cb3d889835164bfd698698c9bfe8fc11c56ea1c4e",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.txt"
+  },
+  {
+    "bytes": 8746,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.xml",
+    "role": "decisive_final120",
+    "sha256": "e490fc414bee0e9053bac23370c93040c9e6188b97ebeee98f37ffabc8844fb7",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_61_18_U3397_V2196.xml"
+  },
+  {
+    "bytes": 2451,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.json",
+    "role": "decisive_final120",
+    "sha256": "e739d163d4fe600b6e4c27eae5e5b9069ddd636406930be280a3071832b939b4",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.json"
+  },
+  {
+    "bytes": 1087,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.m",
+    "role": "decisive_final120",
+    "sha256": "7b61eecde32572dee9d97fc7c6cfc2295a1d01cea1770b3ef2d26f9cfb13b909",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.m"
+  },
+  {
+    "bytes": 6703,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.txt",
+    "role": "decisive_final120",
+    "sha256": "f22cf76da77c670bc87cd9b93dc83e1cc73cedd9a08565f3480829fbb0a4db46",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.txt"
+  },
+  {
+    "bytes": 8914,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.xml",
+    "role": "decisive_final120",
+    "sha256": "536e81ede953be319e4c626db6190a37e29d5c61f55ea704d89de61c930d652d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_64_55_U1071_V7040.xml"
+  },
+  {
+    "bytes": 2449,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.json",
+    "role": "decisive_final120",
+    "sha256": "253db4d4085c0888aa03007081476469d77a441ee751e6fa3afb1b8db919338a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.json"
+  },
+  {
+    "bytes": 1068,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.m",
+    "role": "decisive_final120",
+    "sha256": "3598b1ad5247f05625ce1850c11a6b4c7efe514f83ec9395833237f975ce4b84",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.m"
+  },
+  {
+    "bytes": 6746,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.txt",
+    "role": "decisive_final120",
+    "sha256": "cdddb4a028bcd01e381b3711ca25e6776785ae3b5a38fb7285f2d9c482a154bb",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.txt"
+  },
+  {
+    "bytes": 8957,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.xml",
+    "role": "decisive_final120",
+    "sha256": "ef8af349a950f2215eb6ea2646e4769f39eb9cd3b72fc5ff07f05fbf0de54113",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_32_U3201_V4160.xml"
+  },
+  {
+    "bytes": 2453,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.json",
+    "role": "decisive_final120",
+    "sha256": "ef3f12d3793877d00ab6b84a9ee24df283f77e35d45eae10704c7bb54e6041db",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.json"
+  },
+  {
+    "bytes": 1085,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.m",
+    "role": "decisive_final120",
+    "sha256": "5da3d30e62a1246d2c2131d39e5ccc52f703818d6a00b046141e25c685f591b6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.m"
+  },
+  {
+    "bytes": 6800,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.txt",
+    "role": "decisive_final120",
+    "sha256": "f7512e1acfc2985f046d3e626130ef26f109180990aebddd5d54fe6eb979811d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.txt"
+  },
+  {
+    "bytes": 9060,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.xml",
+    "role": "decisive_final120",
+    "sha256": "6276bedfa0d33ea559f3ed5a82c3da076766d1b4f95448d610196d0652e061ea",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_65_48_U1921_V6240.xml"
+  },
+  {
+    "bytes": 2458,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.json",
+    "role": "decisive_final120",
+    "sha256": "a6a637081500c1aae3137c65e44e871890f1d343e51eded2c4aa67d052058970",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.json"
+  },
+  {
+    "bytes": 1063,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.m",
+    "role": "decisive_final120",
+    "sha256": "25d2f28c4f896884e78e8ae7776b8af624969078dd657dd66acd2ce20e58be0b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.m"
+  },
+  {
+    "bytes": 6497,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.txt",
+    "role": "decisive_final120",
+    "sha256": "79795fe93558b384b08546245e45aa0fc9743882edf5035b9a4bb14040856531",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.txt"
+  },
+  {
+    "bytes": 8708,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.xml",
+    "role": "decisive_final120",
+    "sha256": "36cc26fcde44ce2583166d8332ff294253d5c955ef39afedceafe9c581631d1b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_68_7_U4575_V952.xml"
+  },
+  {
+    "bytes": 2468,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.json",
+    "role": "decisive_final120",
+    "sha256": "f70b86d0ff1bbc856cce316ae28ddd99ac976121cdcfa3eae94ccba122b5f570",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.json"
+  },
+  {
+    "bytes": 1074,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.m",
+    "role": "decisive_final120",
+    "sha256": "f5ee319be8b9a4e9c39a847344c554a2d2ab7f74973dcfabe1de8b0a1e809332",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.m"
+  },
+  {
+    "bytes": 6511,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.txt",
+    "role": "decisive_final120",
+    "sha256": "07040deb88be919ffcb21b7247c23150961ac1c908afd17478d06c22a28121e7",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.txt"
+  },
+  {
+    "bytes": 8699,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.xml",
+    "role": "decisive_final120",
+    "sha256": "767137e4c28563f3076693b1ff078857ea3f479570ac4d92a2dd4a9a2f83e3ee",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_69_22_U4277_V3036.xml"
+  },
+  {
+    "bytes": 2452,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.json",
+    "role": "decisive_final120",
+    "sha256": "177d4f144ac6193b672b70b818a82aab9fcb3a3937aabe4b474a8afb034988ff",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.json"
+  },
+  {
+    "bytes": 1085,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.m",
+    "role": "decisive_final120",
+    "sha256": "04339f117a17616e0ac022425d896b615e42d6b80801f3cfa34a5c61948bad2b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.m"
+  },
+  {
+    "bytes": 6714,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.txt",
+    "role": "decisive_final120",
+    "sha256": "0416a5c3908792051454d7e5332ec07c7540a11b153209d53c3c7d9c981492f2",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.txt"
+  },
+  {
+    "bytes": 8926,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.xml",
+    "role": "decisive_final120",
+    "sha256": "56481fd7f353e87fc451f8a99de92e8da9cb29ae6736dec8f2567dde70197ac4",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_46_U2925_V6532.xml"
+  },
+  {
+    "bytes": 2448,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.json",
+    "role": "decisive_final120",
+    "sha256": "c06333452b3a304cf716b63710c6f3a31eea5b4df1c39ca2e376c64de79e1c2c",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.json"
+  },
+  {
+    "bytes": 1095,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.m",
+    "role": "decisive_final120",
+    "sha256": "1bdd9940772d9d77b73d90850f133ad3501e4491a1cbde60dd9fab0523492d2a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.m"
+  },
+  {
+    "bytes": 6713,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.txt",
+    "role": "decisive_final120",
+    "sha256": "b2c133c87bd4ebdfb7019b2c7241c4781ab946c3aaa8cf745f9b484bbfe669cd",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.txt"
+  },
+  {
+    "bytes": 8925,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.xml",
+    "role": "decisive_final120",
+    "sha256": "42023671648c2a1b5b9daff2ea76fb26d17704a2df6893019ef9cc67b765eb71",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_71_64_U945_V9088.xml"
+  },
+  {
+    "bytes": 2462,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.json",
+    "role": "decisive_final120",
+    "sha256": "c00a8fafd92c9a2c569e26ea32f4b284f0d148117cf951200aae1d851b09d051",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.json"
+  },
+  {
+    "bytes": 1078,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.m",
+    "role": "decisive_final120",
+    "sha256": "e83e5a9b35cbfd9ca9dc9e9ca052d06e47e806787898d5acfc5cd8b6a9d3889f",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.m"
+  },
+  {
+    "bytes": 6715,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.txt",
+    "role": "decisive_final120",
+    "sha256": "2259e91c8e984dca3cdf7f2267fe7037cf263532b35e6a8e3fb394799a9f5719",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.txt"
+  },
+  {
+    "bytes": 8903,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.xml",
+    "role": "decisive_final120",
+    "sha256": "8a9674a054947e1da0f69b19413d7b385abb9e82af009d56e1c72461877562dc",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_72_25_U4559_V3600.xml"
+  },
+  {
+    "bytes": 2450,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.json",
+    "role": "decisive_final120",
+    "sha256": "27f2a40c4b8b33528e08110ae3db67a2b1aaae9546454567ac9996c7205a4a60",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.json"
+  },
+  {
+    "bytes": 1068,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.m",
+    "role": "decisive_final120",
+    "sha256": "d5c65de4b780e5f58a91f643cbf36de4149f2054c9424e9f90e5cd0103f2461c",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.m"
+  },
+  {
+    "bytes": 6423,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.txt",
+    "role": "decisive_final120",
+    "sha256": "da8aef42d255476f922fdfa3000748440d8a35425f05b560dc12f0a9e4ab6202",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.txt"
+  },
+  {
+    "bytes": 8586,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.xml",
+    "role": "decisive_final120",
+    "sha256": "c10606bd37f18889db37b432a058e67b0b536671f7c5c450dd4643ffaab5a903",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_32_U4305_V4672.xml"
+  },
+  {
+    "bytes": 2450,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.json",
+    "role": "decisive_final120",
+    "sha256": "7646bd0194d4560317f99714b2a94eb490a2e0017cb285ae19eaedebd90f188e",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.json"
+  },
+  {
+    "bytes": 1097,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.m",
+    "role": "decisive_final120",
+    "sha256": "767066f43f22a85ee9ae2df966bf628bac43b49935c8ff7bd7e47416ee0309f7",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.m"
+  },
+  {
+    "bytes": 6768,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.txt",
+    "role": "decisive_final120",
+    "sha256": "0b173b6d6c9e2ea8ef2df166d5ca938d346c5b2c498d439882d7ba15069541eb",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.txt"
+  },
+  {
+    "bytes": 9004,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.xml",
+    "role": "decisive_final120",
+    "sha256": "995c0837e101edf1b45d419da40d8215da0f37e828f65957f600360cdc3e72c8",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_73_64_U1233_V9344.xml"
+  },
+  {
+    "bytes": 2461,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.json",
+    "role": "decisive_final120",
+    "sha256": "e5117c5715bb6e093339ad4ca95df9e10069c830b006765f434ca43823898e52",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.json"
+  },
+  {
+    "bytes": 1060,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.m",
+    "role": "decisive_final120",
+    "sha256": "cb236350aa74f0a895ecdbec91ce8d4f3813c0361e73c28807d522442d0ec8b0",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.m"
+  },
+  {
+    "bytes": 6722,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.txt",
+    "role": "decisive_final120",
+    "sha256": "8a91f6da1aa93809a068e66def52e2f3bb324b154c5dfb8c4a29848c1389321e",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.txt"
+  },
+  {
+    "bytes": 8910,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.xml",
+    "role": "decisive_final120",
+    "sha256": "f0792bd439b8249b6f704ef9d63a2143ba5f4f27b5b2264fd76f8dceec6d16a7",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_74_3_U5467_V444.xml"
+  },
+  {
+    "bytes": 2453,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.json",
+    "role": "decisive_final120",
+    "sha256": "4352ec13049b29ef0dba9ce9bff834486724812c945d6abf17c27225a2c82665",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.json"
+  },
+  {
+    "bytes": 1093,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.m",
+    "role": "decisive_final120",
+    "sha256": "e1d53d2e8bd47a1979dd13877641b4d23e5ddf0e616d26b5580a2deba9f6aa3c",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.m"
+  },
+  {
+    "bytes": 6665,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.txt",
+    "role": "decisive_final120",
+    "sha256": "1be811aa70e7687f99064692378f74bd3391943f9dd53650fc5da4db756cbf77",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.txt"
+  },
+  {
+    "bytes": 8853,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.xml",
+    "role": "decisive_final120",
+    "sha256": "8a8ddc76f624f8744f3006e7fa437efc123aa5f641f726cabb5c6211e838f906",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_75_56_U2489_V8400.xml"
+  },
+  {
+    "bytes": 2448,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.json",
+    "role": "decisive_final120",
+    "sha256": "a2cedd87fe453ff70e655f5b882252f1b709f32abebbea26ebbc5ddb786d9192",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.json"
+  },
+  {
+    "bytes": 1062,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.m",
+    "role": "decisive_final120",
+    "sha256": "1ecd3ddd12019ae04119e4fa52f9d6d39fa3a5f7b31958a42d31e13b35aead00",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.m"
+  },
+  {
+    "bytes": 6542,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.txt",
+    "role": "decisive_final120",
+    "sha256": "c57e88ccbbaadbb93c234d1477c351716a698a7e0b6ce4b418a5f349f973b6fe",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.txt"
+  },
+  {
+    "bytes": 8742,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.xml",
+    "role": "decisive_final120",
+    "sha256": "d6b832a0b7ff8cfe12dcc84165c9983303636899bfa4aab251351d9b7f3d6c51",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_77_32_U4905_V4928.xml"
+  },
+  {
+    "bytes": 2460,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.json",
+    "role": "decisive_final120",
+    "sha256": "30e0f4ebed6aebbcd85158d020cb142e83891246891aeb231f8d75f6c95501d3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.json"
+  },
+  {
+    "bytes": 1052,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.m",
+    "role": "decisive_final120",
+    "sha256": "0e868ece0a4c8b0eb33a036537bc9a723c3a5adcb0ae537d29cae86babf4dec2",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.m"
+  },
+  {
+    "bytes": 6624,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.txt",
+    "role": "decisive_final120",
+    "sha256": "a05c3dc71f94d22cb1d99e7750aa813dd47de54d8809622571987c7de95ff823",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.txt"
+  },
+  {
+    "bytes": 8764,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.xml",
+    "role": "decisive_final120",
+    "sha256": "334cc9a1850ae2d5b23026c0f21d884e589d0bd48698e7944d98942f21fe4bec",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_78_1_U6083_V156.xml"
+  },
+  {
+    "bytes": 2467,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.json",
+    "role": "decisive_final120",
+    "sha256": "61900fd9e45173addb150ca237de8a5086fa871562d6623e803b96a8f92ccf98",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.json"
+  },
+  {
+    "bytes": 1080,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.m",
+    "role": "decisive_final120",
+    "sha256": "b5b3031d2e186cff6b388da717d1fe3b9c6911c67743baecbc4c6c8134f1467b",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.m"
+  },
+  {
+    "bytes": 6619,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.txt",
+    "role": "decisive_final120",
+    "sha256": "cac27935193a0f4c0469a93fb228551f238c7729af240c0a94602e61d50ec55c",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.txt"
+  },
+  {
+    "bytes": 8759,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.xml",
+    "role": "decisive_final120",
+    "sha256": "dbbd80c37b203b1b39e56cf63d078a2779c4390d2ace23ecc991cc9e7edca0f6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_28_U5457_V4424.xml"
+  },
+  {
+    "bytes": 2452,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.json",
+    "role": "decisive_final120",
+    "sha256": "8ac8ae6873c511bcf76a39fd75bbb3bff8d1d957ae62a62cddc8a8cb610b2f8d",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.json"
+  },
+  {
+    "bytes": 1085,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.m",
+    "role": "decisive_final120",
+    "sha256": "b32c265ea00c9d4171b0a6878c972edd4ee5327811ab33604dcd8a60e7044173",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.m"
+  },
+  {
+    "bytes": 6710,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.txt",
+    "role": "decisive_final120",
+    "sha256": "d23fe12ee8ec6a7cc1c0d58d4482ffe433f9499e4f2c4a935cb6afec01cca0e3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.txt"
+  },
+  {
+    "bytes": 8922,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.xml",
+    "role": "decisive_final120",
+    "sha256": "1af227d8b435f8a7ad2fa45022617c958ced7df282dde60fa9501dced45eab69",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_40_U4641_V6320.xml"
+  },
+  {
+    "bytes": 2458,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.json",
+    "role": "decisive_final120",
+    "sha256": "c43b288a4b4695ab76c6b110ae446b2679ad6187e5fa5af73cbe7d95826b22c6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.json"
+  },
+  {
+    "bytes": 1107,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.m",
+    "role": "decisive_final120",
+    "sha256": "9a30045ba87b620924cf9d95941039fd7c59e89c58a2e0eb52ef72b22f198735",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.m"
+  },
+  {
+    "bytes": 6704,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.txt",
+    "role": "decisive_final120",
+    "sha256": "4b192ec8ec6fd999ef588d9fdc8e2877c7af8afefc1eef589c4184af51babce9",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.txt"
+  },
+  {
+    "bytes": 8892,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.xml",
+    "role": "decisive_final120",
+    "sha256": "93b162889f3430b8818de5ff261b9947cfa8b4e6c54174d42a9e33410a305f76",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_79_68_U1617_V10744.xml"
+  },
+  {
+    "bytes": 2469,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.json",
+    "role": "decisive_final120",
+    "sha256": "a5113b68e7cab55c0b4caf50a53b2720b2f98a302b5e0e4f3caf21fe1132ddd2",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.json"
+  },
+  {
+    "bytes": 1086,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.m",
+    "role": "decisive_final120",
+    "sha256": "26844ff7d1c5735f4cf29c2a89efb958ce50be01aab8470b1b1c37b28840cae2",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.m"
+  },
+  {
+    "bytes": 6487,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.txt",
+    "role": "decisive_final120",
+    "sha256": "4d76ddd79d0f3301b711e980aa6f4ccbc70be9145f97c8eabef6073e61ccda15",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.txt"
+  },
+  {
+    "bytes": 8651,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.xml",
+    "role": "decisive_final120",
+    "sha256": "c22fa6214340b6ad7d56acaada49ad2d5b42616110ca1d28eb05d09476de5df6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_85_12_U7081_V2040.xml"
+  },
+  {
+    "bytes": 2466,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.json",
+    "role": "decisive_final120",
+    "sha256": "593f09bf8b5510f7896f36c7b67a3e79a5a698350d789f53cf6ad34e58166d48",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.json"
+  },
+  {
+    "bytes": 1085,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.m",
+    "role": "decisive_final120",
+    "sha256": "c5d9454b3575b47fd42bbc2e8a6939620e31fd55bba5cda6d9ace493f4863a76",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.m"
+  },
+  {
+    "bytes": 6715,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.txt",
+    "role": "decisive_final120",
+    "sha256": "d771fef287bd00293c672a8e49b619594e9d1bb498eb96b74799872f8e755fb3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.txt"
+  },
+  {
+    "bytes": 8903,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.xml",
+    "role": "decisive_final120",
+    "sha256": "a8c9fc14066a65a888352d18b2c975a90064a252789794f0858b143fe5cdcb25",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_86_9_U7315_V1548.xml"
+  },
+  {
+    "bytes": 2471,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.json",
+    "role": "decisive_final120",
+    "sha256": "80d03d2c5837deed6c195a3f5a3168fef1fa81e5c76e6cca797f8b072528ab7a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.json"
+  },
+  {
+    "bytes": 1090,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.m",
+    "role": "decisive_final120",
+    "sha256": "34fab6f2b96e3fb79b8a746b887c452560de29dfd41659f34591c1a3f495616a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.m"
+  },
+  {
+    "bytes": 6729,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.txt",
+    "role": "decisive_final120",
+    "sha256": "1b82ef4b2f4b3127a1cd798159d007e1912ffedd4001506280f4916a45613db6",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.txt"
+  },
+  {
+    "bytes": 8929,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.xml",
+    "role": "decisive_final120",
+    "sha256": "2a7c9ff91ac449a92d3d0ba5ee559772e084444539ba37ca1993bce9aa393d0a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_87_20_U7169_V3480.xml"
+  },
+  {
+    "bytes": 2471,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.json",
+    "role": "decisive_final120",
+    "sha256": "2cde0bd2cc4b6d0ab1880701a3e5f9bc3ea1eef7a211ab8ca9c83bb291465a94",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.json"
+  },
+  {
+    "bytes": 1087,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.m",
+    "role": "decisive_final120",
+    "sha256": "0d989f5287675ae5fe0c6c78050bbb728fd5bf8a51a7e90771544dd7b62bc8ca",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.m"
+  },
+  {
+    "bytes": 6622,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.txt",
+    "role": "decisive_final120",
+    "sha256": "0c594dbc320c0599797200160bd296ab3a498dec7984b2306d304aa72b63bb70",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.txt"
+  },
+  {
+    "bytes": 8822,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.xml",
+    "role": "decisive_final120",
+    "sha256": "7625718ef4f2763df34e115b1023f3e97064b311db1ba50fa40f822d0fb410f9",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_10_U7821_V1780.xml"
+  },
+  {
+    "bytes": 2451,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.json",
+    "role": "decisive_final120",
+    "sha256": "46f952625c59b8ea170561fb42c147b263b9776e087763da39c9991cf67220fa",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.json"
+  },
+  {
+    "bytes": 1085,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.m",
+    "role": "decisive_final120",
+    "sha256": "4ac5d2cb9a6a9b6cbecf0e704076c54b40cfedf8232106e44807dd7688878797",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.m"
+  },
+  {
+    "bytes": 6690,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.txt",
+    "role": "decisive_final120",
+    "sha256": "eb2520a0c43cb142b529ea1825e4ac324df69fa630bcf93898f4dbe169ee6ecc",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.txt"
+  },
+  {
+    "bytes": 8901,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.xml",
+    "role": "decisive_final120",
+    "sha256": "78dd2dd8b9c1b30aa1bbf01bf26f3a2b81790bbab974a291cc79b2c2b4fc743a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_89_40_U6321_V7120.xml"
+  },
+  {
+    "bytes": 2470,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.json",
+    "role": "decisive_final120",
+    "sha256": "a9a985d18b5b29bc289e24588b801454c55344033820bda4fb67c22349a4ce6a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.json"
+  },
+  {
+    "bytes": 1091,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.m",
+    "role": "decisive_final120",
+    "sha256": "a831b8e775e2e4d9b4d6300b9240ceb338466fe09384c08926a11de912aa75ac",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.m"
+  },
+  {
+    "bytes": 6723,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.txt",
+    "role": "decisive_final120",
+    "sha256": "6fca6c0e965f070bf7807ae1c3d4aa76036563cce6020e18cfa051819f20e9af",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.txt"
+  },
+  {
+    "bytes": 8922,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.xml",
+    "role": "decisive_final120",
+    "sha256": "3ff53f50a0e177afe57b35992c2f3a87d50f882e12e4b62b424ea499aea3cdd8",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_92_13_U8295_V2392.xml"
+  },
+  {
+    "bytes": 2456,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.json",
+    "role": "decisive_final120",
+    "sha256": "6ff68c131ed97efd0ac5255e17c937573b03ed19cc6bca2863e1602b58460d17",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.json"
+  },
+  {
+    "bytes": 1100,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.m",
+    "role": "decisive_final120",
+    "sha256": "3a0f3ce71434371b312ff3b8324a4b0a1c88340d4e680bbd916969a3f61cc1f3",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.m"
+  },
+  {
+    "bytes": 6899,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.txt",
+    "role": "decisive_final120",
+    "sha256": "23ac8c18d37ae20b28f7a0cb0e545a4d93cb73af8c0596bfe9fdba1652a599f9",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.txt"
+  },
+  {
+    "bytes": 9183,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.xml",
+    "role": "decisive_final120",
+    "sha256": "0efb0a29eeb854d4e31278955053f1b005851fb22bc0e7860b6cee56518ec538",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_97_54_U6493_V10476.xml"
+  },
+  {
+    "bytes": 2473,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.json",
+    "role": "decisive_final120",
+    "sha256": "d44681b6d926c4fb9bdd28c7b6c90cfb8254804166f2fe34fa99c710180abcaa",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.json"
+  },
+  {
+    "bytes": 1096,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.m",
+    "role": "decisive_final120",
+    "sha256": "00c39d0792420d0102c313c3f491239ae0086260fb4bed337819139017526d38",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.m"
+  },
+  {
+    "bytes": 6816,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.txt",
+    "role": "decisive_final120",
+    "sha256": "fd4dcf1e55dc205113089e85b2d4e8128f91657edce44cfe98aa12772b00ad2f",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.txt"
+  },
+  {
+    "bytes": 9040,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.xml",
+    "role": "decisive_final120",
+    "sha256": "e6ce837668ead7884800b208185ef8e8e0d5181d9b3cdf86f00ae024387ffa64",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_13_U9435_V2548.xml"
+  },
+  {
+    "bytes": 2469,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.json",
+    "role": "decisive_final120",
+    "sha256": "12d28849a1b4dac51a86c55b61718e56b9c5f1d4a333833467d2dc230216455a",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.json"
+  },
+  {
+    "bytes": 1102,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.m",
+    "role": "decisive_final120",
+    "sha256": "95c362f7e02fc046a82fb87e1fb25ce17f9d438bc85739813f08a4a4e19a8acf",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.m"
+  },
+  {
+    "bytes": 6512,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.txt",
+    "role": "decisive_final120",
+    "sha256": "0e5262fe259d49be5f3d1682c78aa3ac76918b438fbbc26c552fb15dd0616ddb",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.txt"
+  },
+  {
+    "bytes": 8652,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.xml",
+    "role": "decisive_final120",
+    "sha256": "3ea1bd6a4db4b881a1cd625a71f499f79e8d68a5392e29210f0f61bf3a62e2b0",
+    "source_path": "evidence/work/v1/agents/magma_priority_runs/EuV_98_27_U8875_V5292.xml"
+  },
+  {
+    "bytes": 5251,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/audit/PROOF_EUV_35_UNCONDITIONAL.md",
+    "role": "restored_secondary",
+    "sha256": "5cf894e3b582d630bf2b65ba6edae6627919f04c8561c016e6a07fda9da1afb7",
+    "source_path": "audit/PROOF_EUV_35_UNCONDITIONAL.md"
+  },
+  {
+    "bytes": 84381,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/audit/root_euv35_geometry.json",
+    "role": "decisive_final120",
+    "sha256": "33164a1c051dc07af4b289319d242320d0e9220ac382d6d5696dde04e7797fa7",
+    "source_path": "evidence/work/v1/audit/root_euv35_geometry.json"
+  },
+  {
+    "bytes": 222204,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/audit/root_euv35_independent_rank_audit_v2.json",
+    "role": "decisive_final120",
+    "sha256": "5ad3505e15e47b70a188a6b8ba857f2ae707462865c379cba232fbe9581dec9d",
+    "source_path": "evidence/work/v1/audit/root_euv35_independent_rank_audit_v2.json"
+  },
+  {
+    "bytes": 259703,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/audit/root_euv43_primary_rank_audit_v2.json",
+    "role": "decisive_final120",
+    "sha256": "d0bb3c0944f398c19beaba0a1c6d008f79229657f4e3eb1d4ed25dabebc1267b",
+    "source_path": "evidence/work/v1/audit/root_euv43_primary_rank_audit_v2.json"
+  },
+  {
+    "bytes": 6218,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/scripts/accept_euv35_upgrades.py",
+    "role": "decisive_final120",
+    "sha256": "aa7df804f2f1e953c00557d8bb0f7cf92e5973eb2cff44e4b567cf9b50a53dcc",
+    "source_path": "evidence/work/v1/scripts/accept_euv35_upgrades.py"
+  },
+  {
+    "bytes": 10440,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/scripts/audit_higher_descent_transcripts.py",
+    "role": "decisive_final120",
+    "sha256": "be038b1e8bcf2cdf00fcf15677f9236cdcfa534c875e070aedbaedb55b1d20df",
+    "source_path": "evidence/work/v1/scripts/audit_higher_descent_transcripts.py"
+  },
+  {
+    "bytes": 5472,
+    "method": "11_EUV_HIGHER_2_ISOGENY_DESCENT",
+    "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/scripts/root_euv35_geometry.py",
+    "role": "decisive_final120",
+    "sha256": "a2680c7f22b605db0beeea3668db65152e220a45e73c0fdd251abda85b2f8076",
+    "source_path": "evidence/work/v1/scripts/root_euv35_geometry.py"
+  }
+]
