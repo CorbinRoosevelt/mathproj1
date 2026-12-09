@@ -358,3 +358,26 @@ But \(m/h=r^2\). Hence the square parameter is not merely a square quotient:
 Equivalently, the largest exponent with which any prime occurs among \(x,y,z\) is even. In particular every edge divides \(r^2\), and \(\operatorname{rad}(xyz)\mid r\).
 
 This is a useful reformulation of the valuation synthesis. It does not add a contradiction by itself; the next question is whether the LCM-square condition interacts with the explicit equation \(Q=th^2\) more strongly than the aggregate product formulation.
+
+
+## A primitive three-square-difference representation of t
+
+The LCM formulation makes the quotient \(t=Q/h^2\) more concrete. The valuation formula for \(h\) shows that \(h\) divides each of \(xy,xz,yz\): at a prime shared by two coordinates, the exponent of \(h\) is the smaller coordinate exponent, no larger than its exponent in any pair product; at a one-coordinate prime it is zero. Define positive integers
+\[
+U=\frac{xz}{h},\qquad V=\frac{yz}{h},\qquad W=\frac{xy}{h}.
+\]
+Then
+\[
+\boxed{t=U^2+V^2-W^2.}
+\]
+Moreover \(\gcd(U,V,W)=1\). Indeed, if \(p\) divides exactly one coordinate, one of \(U,V,W\) has p-valuation zero. If \(p\) divides exactly two coordinates with valuations \(a,b\), the three valuations are, up to permutation,
+\[
+\max(a-b,0),\quad \max(b-a,0),\quad \max(a,b),
+\]
+so their minimum is zero. Since \(x,y,z,h\) are odd, \(U,V,W\) are odd. Finally \(\gcd(t,UVW)=1\), because every prime dividing \(UVW\) divides \(xyz=m\), whereas \(\gcd(t,m)=1\).
+
+Thus the common quotient is itself a positive integer represented as a difference of three squares by a primitive odd triple, with the represented value coprime to the triple:
+\[
+\boxed{t=U^2+V^2-W^2,\quad \gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
+\]
+This is an exact reformulation, not an obstruction: primitive odd triples with such positive differences can occur. Its possible leverage is the simultaneous second representation \(r^2+k=ts^2\), together with \(\gcd(t,rks h)=1\).
