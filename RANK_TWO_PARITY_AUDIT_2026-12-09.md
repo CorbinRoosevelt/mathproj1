@@ -180,3 +180,65 @@ The external `QuarterTriangle.lean` gives a precise parity split for a cuboid-de
 Therefore, in the rank-two parity argument, every one-odd pattern (whose torsion sum is (S) or (U)) either dies immediately or forces one of the three derived triangles of the cuboid to be a quarter triangle. The remaining obstruction is exactly Theorem K in the external file: **no derived triangle of a perfect cuboid is a quarter triangle**. That theorem is explicitly not proved in the external project. A quarter triangle does exist in isolation, e.g. ((49,1200,1201)), so this is a cuboid-specific obstruction, not a statement about all Pythagorean triangles.
 
 This sharply focuses the one-odd branch but does not close it. The two-odd (O/T) patterns and all-odd (S) pattern remain independent unresolved branches.
+
+
+## 7. Pair and all-odd conditions in cuboid coordinates
+
+For a rational cuboid write
+[
+A_1=ag,quad A_2=bg,quad A_3=cg,
+]
+[
+D_1=de+bc,quad D_2=df+ac,quad D_3=ef+ab,
+]
+so (x_i=-NA_i/D_i), and the twist identity is
+[
+2D_1D_2D_3=g^2(af+be+cd)^2.
+]
+The external `KummerAddition.lean` proves the pair-(T) translation (its `IsRatCuboid.pair_iff`). The pair-(O) translation follows directly by substituting the same (x_i) into the two Kummer square conditions.
+
+For the pair ({1,2}):
+- torsion sum (O):
+  [
+  abD_1D_2inmathbb Q^{*2},qquad
+  (D_1+A_1)(D_2+A_2)D_1D_2inmathbb Q^{*2};
+  ]
+- torsion sum (T):
+  [
+  NabD_1D_2inmathbb Q^{*2},qquad
+  2(D_1+A_1)(D_2+A_2)D_1D_2inmathbb Q^{*2}.
+  ]
+Cyclically permute indices for the other two pairs. The third Kummer-coordinate condition follows from the two displayed ones and the elliptic-curve equations.
+
+Multiplying the two displayed conditions in each branch gives the shorter necessary condition
+[
+ab(D_1+A_1)(D_2+A_2)inmathbb Q^{*2}quad(O),
+]
+or
+[
+2Nab(D_1+A_1)(D_2+A_2)inmathbb Q^{*2}quad(T).
+]
+Using (Nequiv abcg/2pmod{mathbb Q^{*2}}), the latter simplifies to
+[
+cg(D_1+A_1)(D_2+A_2)inmathbb Q^{*2}.
+]
+These are additional arithmetic constraints, not contradictions.
+
+For the all-odd pattern, the (S)-sum conditions become
+[
+prod_{i=1}^3(D_i+A_i)cdot D_1D_2D_3inmathbb Q^{*2},qquad
+prod_{i=1}^3(D_i-A_i)cdot D_1D_2D_3inmathbb Q^{*2}.
+]
+Their product is automatically a square. Indeed,
+[
+D_1^2-A_1^2=2bcD_1,quad
+D_2^2-A_2^2=2acD_2,quad
+D_3^2-A_3^2=2abD_3,
+]
+so the product of the two left-hand expressions is
+[
+8a^2b^2c^2(D_1D_2D_3)^3,
+]
+which is square by (2D_1D_2D_3=g^2(af+be+cd)^2). Thus the all-odd case imposes one independent squareclass condition, not two.
+
+This edge-coordinate form may be easier to compare with the Gaussian/Beauville gcd-product restrictions in `BeauvilleCharacters.lean` and `QuarterCharacters.lean`. No implication from these conditions to a contradiction has been established.
