@@ -503,3 +503,26 @@ Do not continue treating the general Gaussian-state framework, common-hypotenuse
 The only potentially distinct part of our recent work is the particular scale-factor formulation \(D=h_0h_xh_yh_z\), its pairwise-coprime edge support, and the complementary local valuation split when \(p\mid h_x\) and \(p\mid h_0\). The literature search above does not establish that this exact bookkeeping is absent from the programme's source packages; absence from the summaries is not evidence of novelty. Before investing further, compare these formulas directly with the programme's underlying packages. If they translate into its existing seven-state orbits without adding a stronger invariant, stop this line rather than duplicate it.
 
 **Status:** literature overlap established; novelty of the scale-factor refinement unestablished; no new global theorem obtained.
+
+
+## 17. Novelty check on the scale-factor refinement
+
+The scale-factor bookkeeping in §§2, 8 and 10 is not an independent Gaussian invariant. It is exactly the rational-prime content of each Gaussian integer already used in the common-hypotenuse method.
+
+For example, let \(T_x=x+iu\), let \(p=\pi\bar\pi\), and put \(e=v_p(D)\). Then
+\[
+A_x=v_\pi(T_x),\qquad B_x=v_{\bar\pi}(T_x),\qquad A_x+B_x=2e.
+\]
+By unique factorization in \(\mathbb Z[i]\), both \(\pi^k\) and \(\bar\pi^k\) divide \(T_x\) exactly when the rational integer \(p^k\) divides both coordinates \(x,u\). Consequently
+\[
+\min(A_x,B_x)=v_p(\gcd(x,u))=v_p(h_x)=\delta_x.
+\]
+Thus
+\[
+\{A_x,B_x\}=\{\delta_x,2e-\delta_x\}
+\]
+is simply the Gaussian-prime form of the gcd scale factor. The same holds cyclically. The residual exponent in \(h_0\) is just \(e-\delta_x-\delta_y-\delta_z\), and at most one of the three \(\delta_j\) is nonzero.
+
+This identifies the §10 Gaussian state and the §8 valuation split with the ordinary local factorization of the Gaussian representation. The two complementary exponents in §8 do not constitute a new independent constraint: they are the two sides of the same pair \((\delta,2e-\delta)\). Likewise, the sign information in §15 is the local choice of which conjugate Gaussian prime carries the larger exponent, expressed through the three face equations.
+
+**Conclusion of the audit:** the scale factors are useful notation and the proofs in §§2 and 8 are valid elementary bookkeeping, but the current work has not found an invariant beyond the Gaussian prime allocation framework already used in the cited common-hypotenuse programme. There is no justification for claiming novelty or continuing this route as though its central mechanism were new. Further work on it is warranted only if a concrete argument resolves at least one of the published open relation classes or applies uniformly without fixing a factorization type of \(D\).
