@@ -15,30 +15,30 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
-**Current strategic direction:** work on the global congruent-number configuration and its rank-two Kummer constraints. The rank-two relation and all seven parity patterns are audited in [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md); the earlier formalization/quarter-abscissa context is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md). The broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
+**Priority clarification (2026-12-09):** the global congruent-number configuration and its rank-two Kummer constraints remain a major parallel line; the rank-two relation and all seven parity patterns are audited in [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md). The latest short-term target in RESEARCH_HANDOFF_2026-12-09.md §§42–44 is the rational-root-specific modular sieve for Sharipov's third polynomial, with the explicit warning that no fixed finite set of root-mod-p tests can finish the problem. The earlier quarter-abscissa context is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md); the broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
 
 A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
 
 The current mathematical research state, literature audit, explicit local Kummer-image calculations, open tasks, and retracted exploratory claims are recorded in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md). The latest full rank-two parity audit is linked above. The external 91-fiber descent and the Kubert (E'') quotient are audited in [EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md](EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md). Start there when continuing the project.
 
-The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](local_2selmer_experiment.py); its assumptions and sample outputs are documented in the research handoff. It is not an independently verified proof certificate.
+The exploratory full-2-Selmer enumerator is [local_2selmer_experiment.py](local_2selmer_experiment.py); its assumptions and sample outputs are documented in the research handoff. It is not an independently verified proof certificate.
 
+**Research status:** The initial quarantine of local_2selmer_experiment.py was reversed after rechecking the standard special-point Kummer formula; the original torsion triple was correctly ordered. Its outputs remain provisional pending independent Magma/Sage verification. See the latest correction at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
 
-**Research status:** The initial quarantine of `local_2selmer_experiment.py` was reversed after rechecking the standard special-point Kummer formula; the original torsion triple was correctly ordered. Its outputs remain provisional pending independent Magma/Sage verification. See the latest correction at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
-
-Regression checks for the exploratory descent are in [`test_local_2selmer_experiment.py`](test_local_2selmer_experiment.py) and can be run with `python -m unittest test_local_2selmer_experiment.py`. They test internal consistency only; independent Magma/Sage verification is still outstanding.
-
+Regression checks for the exploratory descent are in [test_local_2selmer_experiment.py](test_local_2selmer_experiment.py) and can be run with python -m unittest test_local_2selmer_experiment.py. They test internal consistency only; independent Magma/Sage verification is still outstanding.
 
 ## Additional GitHub research landscape
 
-The 2026-12-09 sweep of independent Lean, PARI/GP, SageMath, and C/C++ projects is summarized in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The strongest new global lead is the three-parameter product-only reduction in `Kantharr/PerfectCuboidResearch`; the yachi Lean project supplies 91 finite fiber certificates and extensive prime-support/Kummer results; the weiqi-kids archive documents rank-three fibers and several important retractions. All are distinguished carefully from a complete proof.
-
+The 2026-12-09 sweep of independent Lean, PARI/GP, SageMath, and C/C++ projects is summarized in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The strongest new global lead is the three-parameter product-only reduction in Kantharr/PerfectCuboidResearch; the yachi Lean project supplies 91 finite fiber certificates and extensive prime-support/Kummer results; the weiqi-kids archive documents rank-three fibers and several important retractions. All are distinguished carefully from a complete proof.
 
 ## Broad GitHub and literature sweep
 
 A second, broader search covered the Sharipov polynomial conjectures, prime-power local obstructions, genus-2/genus-3 coverings, and the AMRAL/fizawa research archives. New leads and explicit audit cautions are recorded in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§9–14, with a continuation summary in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§29–32. The strongest new formal candidate is the p^2q/p^3q space-diagonal exclusion in Rfishmio/perfect-cuboid-p2q-p3q; it still needs our independent replay and comparison with the AMRAL orbit ledgers.
 
-
 ## Additional archive and rank-curve leads
 
 The expanded audit now includes the separate AMRAL PC–NTC line (64 rounds), Asiryan's 54/76 factor-pattern theorem for Sharipov's third polynomial, and the corrected Paulsen–West rank≥2 obstruction. See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§15–17, and [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§33–34.
+
+## 968-fiber package audit
+
+The separate branch 968-fibers-(Cipollini) contains a 968-row method index and a substantial artifact archive. The exact scope of its package verifier is documented in [PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md](PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md): integrity/accounting checks are extensive, while the optional mathematical replay list contains seven legacy certificate scripts rather than a full replay of all 968 proof rows. The common full-five descent remains the highest-priority global proof gate identified in that branch's docs/61.
