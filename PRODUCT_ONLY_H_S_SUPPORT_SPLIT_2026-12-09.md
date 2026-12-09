@@ -29,16 +29,15 @@ For a prime \(p\mid m\):
 
 3. If \(p\) divides exactly two coordinates with equal valuations, the good-pair condition gives
    \[
-   v_p(Q)=2v_p(h),\qquad v_p(r^2+k)=2v_p(s).
+   v_p(Q)=2v_p(h),\qquad v_p(r)=\tfrac12v_p(h)>0,\qquad p\nmid k.
    \]
-   In this case the displayed equation imposes the local square condition
-   \(r^2\equiv-k\pmod {p^{2v_p(s)}}\), but does not force either \(p\mid s\) or \(p\nmid s\).
+   Thus \(r^2+k\) is a p-adic unit, and the equation forces \(v_p(s)=0\). The bad-pair case is impossible for a hypothetical cuboid.
 
 Consequently, if \(h_{1}\) is the factor of \(h\) supported on primes dividing exactly one coordinate, then
 \[
 \boxed{h_1\mid s.}
 \]
-The remaining prime support of \(\gcd(h,s)\) can only come from equal-valuation two-coordinate primes.
+In fact the three cases show the exact identity \(\boxed{\gcd(h,s)=h_1}\): every one-coordinate prime occurs in \(s\) to at least its exponent in \(h\), and no two-coordinate prime occurs in \(s\).
 
 ## Proof
 
@@ -76,20 +75,16 @@ Suppose \(p^a\parallel x,y\), \(p\nmid z\), with equal exponent \(a\). The bad-p
 \[
 v_p(\kappa)=v_p(h)=a,\qquad v_p(Q)=2a.
 \]
-Here \(r,k\) are units. Substitution into the equation gives
-\[
-2a+v_p(r^2+k)=2v_p(s)+2a,
-\]
-hence \(v_p(r^2+k)=2v_p(s)\). The other coordinate pairs are identical with the appropriate plus/minus normalized factor.
+Since \(v_p(m)=2a\), we have \(v_p(m_1)=a\). The already-proved square condition on \(m_1=r^2\) forces \(a\) even and \(v_p(r)=a/2>0\), while \(p\nmid k\). Hence \(r^2+k\) is a p-adic unit. The coupled equation now gives \(v_p(s)=0\). The other coordinate pairs are identical with the appropriate plus/minus normalized factor.
 
 ## Why this is not yet a global obstruction
 
 The lemma identifies a clean separation:
 - one-coordinate primes in \(h\) are forced into \(s\);
 - unequal two-coordinate primes in \(h\) are forbidden from \(s\);
-- equal two-coordinate primes are governed by a local square congruence.
+- no two-coordinate prime can divide \(s\), including the equal-valuation good-pair case.
 
-But it supplies no bound forcing the one-coordinate part \(h_1\) to be too large, nor does it rule out the equal-valuation support. A global contradiction would need to combine \(h_1\mid s\) with the coordinate-size relations, kernel decomposition, or a genuinely global restriction on the equal-support primes. This is a structural lemma, not a proof of nonexistence.
+Thus \(\gcd(h,s)=h_1\), and the equal-valuation two-coordinate primes do not provide any hidden common support. The remaining gap is to bound or eliminate the one-coordinate common factor \(h_1\) using the coordinate-size relations and kernel decomposition. This is a structural lemma, not a proof of nonexistence.
 
 ## Finite consistency check
 
