@@ -98,7 +98,57 @@ in the earlier structural note are algebraically consistent. This check is
 symbolic algebra on the displayed formulas; it does not replace the missing
 fiber-specific sign, local-disk, or terminal-state certificates.
 
-## 5. Independent local-Omega records: structurally consistent
+## 5. Torsion and full-2 Kummer parity checks: PASS
+
+I reconstructed the full rational torsion subgroup for each of the 25 quotient
+curves represented in these eight fibers, then independently repeated the
+parity tests described in the proof note.
+
+**Torsion groups.**
+- For each pair quotient
+  `E_ij: y^2=x(x+d_i^2)(x+d_j^2)`, the point
+  `P=(d_i*d_j, d_i*d_j*(d_i+d_j))` doubles to `(0,0)`.
+  Together with the independent 2-torsion point `(-d_i^2,0)), it generates
+  eight distinct rational torsion points.
+- For each `Eplus/E_A), the three nonzero rational 2-torsion points have
+  nontrivial full-2 Kummer classes, so none is divisible by 2 over Q; hence
+  there is no rational 4-torsion.
+- I counted `#E(F_p)` at 18--23 good primes `p>8` for each curve. The gcd
+  of the orders is 8 and remains 8 after omitting any one tested prime. The
+  standard reduction bound therefore bounds rational torsion by 8. Combined
+  with the explicit order-8 subgroup on pair quotients, and the absence of
+  4-torsion plus full rational 2-torsion on `Eplus`, this gives the exact
+  torsion orders stated in the proof notes: 8 for pair quotients and 4 for
+  `Eplus`.
+
+**Parity enumeration.** For each curve I used the exact group law on its raw
+Weierstrass model. For every nonzero coefficient vector
+`(epsilon_1,...,epsilon_r) in {0,1}^r` and every rational torsion translate
+`T`, I computed the full-2 Kummer class of
+`epsilon_1*G_1+...+epsilon_r*G_r+T`. At a 2-torsion root I used the standard
+product-of-the-other-two-root-differences convention; at O the class is
+identity. A class was declared nontrivial whenever at least one coordinate
+was not a rational square.
+
+Result:
+- 25 quotient curves;
+- 300 parity/torsion-translate tests;
+- zero trivial classes among the tested nonzero parity vectors.
+
+The test counts agree exactly with the proof note's per-curve counts:
+`(2^r-1)*|E(Q)_tors|`. In particular the rank-three quotient for `(41,18)`
+has 56 tests; the rank-two quotients have 12 or 24 according to torsion order;
+rank-one pair quotients have 8; rank-one `Eplus` quotients have 4.
+
+Consequently, for these 25 curves the displayed point sets are independent
+modulo torsion and generate a subgroup that is 2-saturated in E(Q), assuming
+the stated full rational torsion groups. Together with the matching Magma
+rank upper bounds, this establishes the finite-odd-index subgroup property
+needed by the height/Kummer argument. This is a substantial independent
+reconstruction of the proof note's Kummer-parity step; it does not certify
+the p-adic analytic sieve or its final empty-state outputs.
+
+## 6. Independent local-Omega records: structurally consistent
 
 All eight `independent_omega_*.json` files report:
 - status `PASS_INDEPENDENT_EXHAUSTIVE_OMEGA_OVERAPPROXIMATION`;
@@ -128,7 +178,7 @@ vectors and coverage flags, but the executable producer/checker and the
 terminal p-adic root-solver certificates are not exposed as ordinary files
 in this method folder.
 
-## 6. The p-adic tail arithmetic is correct conditional on the coefficient bound
+## 7. The p-adic tail arithmetic is correct conditional on the coefficient bound
 
 The proof claims
 `v_p([u^N] rho) >= -4 - 2 floor(log_p(N+1))`.
@@ -143,7 +193,7 @@ Thus the truncation arithmetic to obtain a congruence modulo `p^20`
 checks out **if** the all-order coefficient estimate and the retained
 coefficient precision are established.
 
-## 7. Remaining analytic proof obligations
+## 8. Remaining analytic proof obligations
 
 The visible `PROOF_UNIFORM_HEIGHT_UPGRADES.md` is a substantive mathematical
 summary, but its all-order bridge is still stated more than demonstrated.
@@ -151,7 +201,7 @@ It asserts that algebraic square-root series, formal logarithms, local sigma
 identities, and exact scalar valuations imply the coefficient bound on every
 accepted chart. It also refers to `audit_half_identities.py` for the power-block inequality
 check. The explicit duplication identities have now been independently
-verified symbolically in section 3 above.
+verified symbolically in section 4 above.
 
 The current recursive Git tree does not expose that script or the full
 chart-by-chart p-adic expansion/terminal-solver source and outputs. The
@@ -174,7 +224,7 @@ proof's table of empty final state sets remains a source assertion until the
 corresponding per-prime series, precision, and root-exclusion outputs are
 available and mechanically bound to these eight fiber inputs.
 
-## 8. Current conclusion
+## 9. Current conclusion
 
 The following parts now have meaningful independent support:
 - genus-five curve and forward map: previously checked in
