@@ -1045,3 +1045,29 @@ mid bc), then (A+G) is even; in particular, odd (A) forces (pmid g,f).
 The full derivation and limitations are in QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md. This is only a conditional valuation filter; it does not contradict known prime-support results or prove Theorem K. It must not be described as a new global obstruction.
 
 **Priority change:** deprioritize pair-O unless the paired quartic points and the third-point condition yield a descent beyond the standard 2-isogeny. For the quarter-triangle route, seek an independent global restriction on the indicated common prime support/valuation patterns, not another restatement of the quartic or Gaussian identities. Keep rank three separate and preserve the open status of the perfect-cuboid problem.
+
+
+## §46. Research-procedure audit and corrective protocol (2026-12-09)
+
+The continuation immediately preceding this section did **not** meet the project's own research-process rules. The failure is procedural, not a claim that the local mathematics is false:
+
+1. It pursued a narrow 3-adic refinement in the all-odd torsion-(T) rank-two branch without first reconciling the README's active unrestricted common-hypotenuse line with the later rank-two task notes.
+2. It did not first state the global coverage gap: generated rank three is untouched by rank-two Kummer relations, and most rank-two parity/target cases remain open.
+3. It added a local necessary condition and local examples, but did not perform a targeted prior-art search before recording it. Novelty is therefore unassessed.
+4. It corrected a structural assertion in `torsion_t_branch_real_component_audit.py`, but did **not** execute that repository script after the correction. The conversational statement that the polynomial identities and mod-7 audit had been independently rechecked was too strong. What was actually done was source inspection plus a separate exact-rational check of the two 3-adic examples in a fresh Python calculation. The repository script itself remains to be run.
+5. It treated persistence as a reason to keep extending the current branch rather than applying the handoff's stopping rule and asking whether the work changed the unrestricted problem.
+
+The 3-adic asymmetry note is retained as a **strict local necessary condition** with exact local examples. It is not a branch elimination, its novelty is not established, and it should not displace the unrestricted line.
+
+### Corrective action
+
+`RESEARCH_PROTOCOL.md` is now the governing procedure. The README links it. The default global target is the unrestricted common-hypotenuse system, retaining all three face triples, all three pairwise-coprime scale factors, the residual factor, and every equal-valuation case. The immediate mathematical bottleneck remains coupling the three cross-face Pythagorean equations with the Euclidean parameter identities. Rank-two Kummer work is parallel; rank three remains separate and open. The fixed-prime third-polynomial sieve cannot be completed merely by adding more primes (see §43), and the quarter-triangle branch remains conditional (see §45).
+
+### Verification debt explicitly carried forward
+
+- Run `torsion_t_branch_3adic_asymmetry_audit.py` and check its output against the proof note.
+- Run `torsion_t_branch_real_component_audit.py` after its assertion correction; do not describe it as passed until it has actually passed.
+- Perform a targeted literature search for the 3-adic asymmetry statement before any novelty language is used.
+- Do not continue this local branch unless it combines with global denominator/height information or eliminates a genuine case.
+
+No complete proof has been obtained. This section records a process correction, not mathematical progress toward nonexistence.
