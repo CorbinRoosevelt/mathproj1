@@ -204,3 +204,10 @@ Cipollini's arXiv:2609.14526v1 §3 explicitly uses the fifth quotient \(E_B:y^2=
 
 The all-order coefficient estimate used by Cipollini's p-adic height sieves remains a load-bearing proof obligation, not an independently verified theorem in this project. Conditional on
 \(v_p(c_N)\ge -4-2\lfloor\log_p(N+1)\rfloor\), the rescaled term \(p^3c_N(pz)^N\) has valuation at least \(N-1-2\lfloor\log_p(N+1)\rfloor\ge20\) for \(p\ge11,N\ge23\); the elementary tail arithmetic is sound. Naskręcki–Verzobio's Theorem 1.1 and Lemma 3.3 give exact pointwise local-height/division-polynomial valuation identities, but do not alone imply coefficientwise bounds for a varying analytic family or uniformity over accepted charts. The independent audit target is the (38,29) pair \(E_{UV},E_{UW}\) at \(p=11,13\). See [docs/31](31_uniform_padic_height_tail_audit.md) for the proof obligations and decision rule. The supplied bad-prime \(\Omega\) certificate is a distinct stage and does not certify the good-prime Taylor tail.
+
+
+### Formal-series criterion for the height tail (Dec 8, 2026)
+
+A sufficient all-order criterion is now isolated in [docs/33](33_formal_series_tail_criterion.md). For \(A(T)\in1+T\mathbb Z_p[[T]]\), the degree-\(N\) coefficient of \(\log A(T)\) has valuation at least \(-\lfloor\log_p N\rfloor\), directly from the logarithm series. A product of two such logarithms therefore has coefficient valuation at least \(-2\lfloor\log_p(N+1)\rfloor\). Consequently, any chart expression built from integral power series and at most two such logarithmic factors, with total fixed prefactor valuation at least \(-4\), satisfies Cipollini's target estimate.
+
+This is a proved formal-series lemma and a concrete normal-form target. It is **not yet** a proof that the actual \((38,29)\) local-height chart expressions have this form. The next task is to extract those exact expressions and verify integrality of their substitutions and prefactors chart by chart. The companion-file derivation remains the decisive input.
