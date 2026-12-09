@@ -309,26 +309,31 @@ y_d/T=\epsilon_d(1+d^2z^2)^{1/2}\in\mathbb Z_p[[z]]^\times.
 Thus the formal parameters \(t_{ij}=-z/(s_i s_j)\) are integral series with unit linear coefficient, and the sigma-ratio argument in §4 is an integral-unit calculation.
 
 
-## 9. Height-normalization reconciliation (new)
+## 9. Height-normalization reconciliation (corrected)
 
-A normalization comparison that initially looked like a possible extra factor of \(p\) can now be made precise.
+A direct comparison of the defining formulas corrects the provisional warning that mixing Bianchi's and Harvey's conventions necessarily costs one factor of \(p\). It does **not**.
 
-Bianchi explicitly defines the global cyclotomic height in Theorem 1.7 as
+Bianchi defines her global cyclotomic height by
 \[
-h_p^{\mathrm{Bia}}=(-2p)\,h_p^{\mathrm{MST06}}.
+h_p^{\mathrm{Bia}}=(-2p)\,h_p^{\mathrm{MST06}}
 \]
-In the ordinary case she then chooses the unit-root splitting, obtains
-\(\lambda_p(P)=-2\log_p(\sigma_p(P))\) on the formal group, and states that the resulting global height coincides with the Mazur--Tate height in that convention. Her §4.1 residue-disk identity is
+(Theorem 1.7, p. 2373). Harvey states that his computational height is the height of Mazur--Stein--Tate [7] multiplied by \(2p\) (Theorem 3 discussion, p. 46), and on the formal subgroup gives
+\[
+h_p^{\mathrm{Har}}(P)=2\log_p\!\left(\frac{\sigma_p(P)}{d(P)}\right).
+\]
+Thus the two cited conventions differ by a **sign**, not by a factor of \(p\):
+\[
+h_p^{\mathrm{Bia}}=-h_p^{\mathrm{Har}}
+\]
+when the underlying MST06 convention and the local/global decomposition are identified as in those papers. At \(p=11,13\), this sign does not affect any valuation, and \(2\) is a \(p\)-adic unit. In particular, the earlier statement that switching between these two published normalizations could shift \(v_p(\alpha_i)\) by one was incorrect and is withdrawn.
+
+Bianchi's local sigma formula is
 \[
 \lambda_p(Q)=-\frac{2}{m^2}
 \log_p\!\left(\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}\right).
 \]
-These are the conventions most directly relevant to Cipollini, who cites Bianchi and describes equation (9) as the same rank-one height mechanism used in quadratic Chabauty.
+Harvey's formula on the formal subgroup has the opposite sign in the displayed global-height convention. This is consistent with the sign difference above; it is not evidence of an extra factor \(p\) in the local term. Sage's padic_height_via_multiply documentation separately describes its sign and factor conventions relative to the p-adic BSD normalization, so the exact routine used by the companion should still be identified. But the Harvey-vs-Bianchi comparison alone supplies no one-unit valuation penalty.
 
-Harvey separately says his computational height is \(2p\) times the height of [MST06]. The apparent sign discrepancy reflects differing sign conventions for the height; the important point for the valuation budget is the explicit factor \(p\). It is not correct to mix Harvey's computed height scalar with Bianchi's local \(\lambda_p\) without converting the entire global/local decomposition.
+**Corrected consequence for the tail audit.** The normalization issue is now primarily a sign / model / differential compatibility check. The \(\alpha_i\) valuation condition is unchanged by the Bianchi-Harvey sign. The remaining arithmetic task is still to obtain the actual \(h_p(G_i)\) and \(\log_p(G_i)\) at adequate precision, and verify the companion uses the same invariant differential and height convention in both the global scalar and local sigma expression. No value or valuation of \(\alpha_i\) has yet been certified.
 
-**Consequence for this audit.** The factor \(p\) is not automatically an additional loss to be charged to \(\alpha_i\): if both \(h_p(G_i)\) and \(\lambda_i\) in equation (9) use Bianchi's convention, the conversion is already built into the matching global/local height decomposition. Conversely, if the companion computes \(h_p(G_i)\) using Harvey/Sage's convention while its local sigma term is Bianchi-normalized, then \(\alpha_i\) is off by a factor of \(p\) (and possibly a sign), and the coefficient budget must be corrected. The paper's citation to Bianchi makes the former interpretation natural, but the companion implementation's actual height routine and output convention still need to be checked before certifying the scalar valuations.
-
-This narrows the normalization task: it is no longer an unspecified literature ambiguity. It is a concrete implementation consistency check between (a) the local sigma quotient in \(\lambda_i\), (b) the global height used to form \(h_p(G_i)\), and (c) the logarithm normalization \(L_i\). The sign alone does not affect \(v_p(\alpha_i)\), but a factor \(p\) changes it by one.
-
-**References:** Bianchi, arXiv:1904.04622v2, Theorem 1.7 and §2.1.2 (especially the definition \(h_p=(-2p)h_p^{\mathrm{MST06}}\), the ordinary sigma formula, and the statement about the global height); Harvey, arXiv:0708.3404 / *LMS J. Comput. Math.* 11 (2008), discussion preceding Theorem 3 (his computed height is \(2p\) times [MST06]).
+**References:** Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, Theorem 1.7 and §4.1; Harvey, *Efficient computation of p-adic heights*, pp. 45–46, especially the normalization paragraph and equation (2); SageMath documentation for padic_height_via_multiply.
