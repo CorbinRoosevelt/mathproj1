@@ -37,51 +37,54 @@ C:=a^2-2=\frac{2(1-6u^2+u^4)}{(1+u^2)^2}.
 \]
 Since \(s_1,q>0\), necessarily \(C>0\), so
 \[
-0<u<\sqrt2-1.
+0<u<\sqrt2-1,\qquad 0<C<2.
 \]
 
-## 2. Eliminate the three-root condition to two rational square tests
+## 2. Exact split-cubic reduction
 
 The \(t_i\) are the roots of
 \[
 f(X)=X^3-(C-q)X^2+X-q.
 \]
 Choose one root \(r\in\mathbb Q\cap(0,1)\). Solving \(f(r)=0\)
-for \(q\) gives the exact formula
+for \(q\) gives
 \[
-\boxed{\displaystyle q=\frac{r^3-Cr^2+r}{1-r^2}.}
+\boxed{\displaystyle q=\frac{r(1-Cr+r^2)}{1-r^2}.}
 \]
-Thus the remaining two roots have sum and product
+The other two roots have sum and product
 \[
-S=C-q-r,\qquad P=\frac qr.
+\boxed{\displaystyle S=\frac{C-2r}{1-r^2},\qquad
+P=\frac{1-Cr+r^2}{1-r^2}.}
 \]
-They are rational precisely when
+Their discriminant simplifies to
 \[
-\boxed{\displaystyle d^2=S^2-4P
-=(C-q-r)^2-\frac{4q}{r}}
+\boxed{\displaystyle d^2
+=C^2-4Cr^3+4r^4+4r^2-4}
 \]
-for some \(d\in\mathbb Q\). In that case they are
+for some \(d\in\mathbb Q\). Thus the remaining roots are
 \[
 t_2=\frac{S+d}{2},\qquad t_3=\frac{S-d}{2}.
 \]
 
-Consequently every point in this branch supplies rational numbers
-\(u,r,c,d\) satisfying
+Since \(S=t_2+t_3>0\), this immediately sharpens the root range to
+\[
+\boxed{0<r<C/2.}
+\]
+The necessary arithmetic system for this branch is therefore
 \[
 \begin{gathered}
-0<u<\sqrt2-1,\quad 0<r<1,\quad
-q=\frac{r^3-Cr^2+r}{1-r^2}=Nc^2,\quad 0<q<1,\\
-d^2=(C-q-r)^2-\frac{4q}{r},
+0<u<\sqrt2-1,\quad C=\frac{2(1-6u^2+u^4)}{(1+u^2)^2},\quad
+0<r<C/2,\\
+q=\frac{r(1-Cr+r^2)}{1-r^2}=Nc^2,\quad 0<q<1,\\
+d^2=C^2-4Cr^3+4r^4+4r^2-4,\quad c,d\in\mathbb Q.
 \end{gathered}
 \]
-with \(C=2(1-6u^2+u^4)/(1+u^2)^2\), together with
+The positivity of the two remaining roots can be checked by
 \[
-0<S<2,\quad 0<P<1,\quad 1-S+P>0.
+S>0,\quad P>0,\quad 1-S+P>0,\quad P<1.
 \]
-The last three inequalities ensure that both remaining roots lie in
-\((0,1)\): their sum and product are positive, their complementary
-product \((1-t_2)(1-t_3)\) is positive, and \(P<1\) rules out both
-roots being greater than one.
+These conditions mean their sum and product are positive, their
+complementary product is positive, and they cannot both exceed one.
 
 This is an exact reduction of rational splitting and positivity, not
 a sufficient condition for a cuboid: the individual equations
@@ -89,17 +92,16 @@ a sufficient condition for a cuboid: the individual equations
 
 ## 3. What this does and does not accomplish
 
-The branch is now expressed using two independent rational-square
-conditions: \(q/N\) is a square, and the residual quadratic
-discriminant is a square. The root parameter \(r\) removes the
-otherwise implicit requirement that a cubic split completely.
+The remaining split condition is now a single explicit quartic
+square condition in \(r\), with \(C\) rationally parametrized by
+\(u\); simultaneously \(q/N\) must be a rational square. This is
+more explicit than the original requirement that a cubic split into
+three rational roots. It also gives the strict bound \(r<C/2\).
 
 No contradiction with \(N\) being squarefree or congruent has been
-derived from this system. In particular, the circle parameter
-restriction \(0<u<\sqrt2-1\) is only a necessary real/rational
-restriction, not a local obstruction. This note records a concrete
-residual Diophantine system for subsequent attack; it makes no
-novelty or nonexistence claim.
+derived from this system. The system is a concrete residual
+Diophantine target, not an exclusion theorem, and no novelty claim
+is made.
 
 ## References
 
