@@ -339,3 +339,22 @@ Combining this with \(m=hr^2\) gives \(h\mid r^2\). Since \(Q=th^2\) and \(\gcd(
 \]
 
 These are global support/exponent identities for every hypothetical cuboid in this branch. They do not by themselves contradict existence. They may be useful when comparing the coordinate factorization of \(Q\) with the reduced parameter \(r\).
+
+
+## The square parameter is the square root of the edge LCM
+
+The valuation description of \(h\) has a clean coordinate interpretation. Since \(\gcd(x,y,z)=1\), no prime divides all three coordinates. For a prime dividing exactly one coordinate, its valuation in \(h=\gcd(m,\kappa)\) is zero. For a prime dividing exactly two coordinates, say with valuations \(a,b>0\), the defining factors of \(R\) give \(v_p(h)=\min(a,b)\). This is exactly its valuation in the corresponding pairwise gcd and is zero in the other two pairwise gcds. Therefore
+\[
+\boxed{h=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
+\]
+The three pairwise gcds are pairwise coprime because the triple gcd is 1. The standard three-variable LCM identity now gives
+\[
+\operatorname{lcm}(x,y,z)=\frac{xyz}{\gcd(x,y)\gcd(x,z)\gcd(y,z)}=\frac mh.
+\]
+But \(m/h=r^2\). Hence the square parameter is not merely a square quotient:
+\[
+\boxed{\operatorname{lcm}(x,y,z)=r^2.}
+\]
+Equivalently, the largest exponent with which any prime occurs among \(x,y,z\) is even. In particular every edge divides \(r^2\), and \(\operatorname{rad}(xyz)\mid r\).
+
+This is a useful reformulation of the valuation synthesis. It does not add a contradiction by itself; the next question is whether the LCM-square condition interacts with the explicit equation \(Q=th^2\) more strongly than the aggregate product formulation.
