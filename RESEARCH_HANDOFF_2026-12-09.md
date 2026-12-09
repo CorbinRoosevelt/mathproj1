@@ -949,3 +949,18 @@ The final internet sweep and source-level checks are in §§10.1–10.7 of [INTE
 A public Zenodo/GitHub claim of a Lean proof of global nonexistence was inspected at source level and rejected: its final theorem assumes the key torsion classification and a hand-defined perfection equation, while its parity lemma assumes a particular mod-8 residue pattern. The file does not define a cuboid structure or prove any bridge from the cuboid equations to those assumptions. Do not cite it as a proof. Yelle's January 2026 paper likewise explicitly says it does not claim to resolve the problem.
 
 **Updated top priority:** the PCP-relevant intersection of the third-polynomial 12-pattern list with the 94.7728% Lean modular sieve; then independent reproduction of Asiryan's second-conjecture Magma/3-adic certificates. Full global Kummer work remains important, including rank three. The unrestricted perfect-cuboid problem remains open.
+
+
+## §42. Rational-root-specific modular sieve for the third cuboid polynomial
+
+A new computation supersedes the immediate priority of crossing all 12 PCP-compatible factorization patterns with the irreducibility sieve. Sharipov's Theorem 4.1 (arXiv:1108.5348) says a perfect cuboid yields positive coprime parameters (a,b,u) and a rational root t of the monic integer polynomial P_{a,b,u}; hence t is an integer and the reduction has a linear factor modulo every prime. Here u is the third parameter c of cuboidThreePoly, not a cuboid edge.
+
+The new script THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py computes exactly, for each prime p≤127, the number of triples (a,b,u) mod p for which P has at least one root mod p. For 13≤p≤79 the counts match the degree-one possibility extracted from yachi's Lean-certified factorization tables; the script also reproduces the 94.7727673507% many-prime irreducibility coverage when full subset-sum sets are intersected. Direct exhaustive counts at 7,11,83,89,97,101,103,107,109,113,127 extend the root-only sieve but are not yet kernel-certified.
+
+CRT over all primes p≤127 leaves exactly the fraction
+249363848231057807818302960922816129435827070560709028268171008792869695887107962896293214079028125 / 319146931220057756409311612904875455466584771988968236005754779580884490194584013578152376734515840932067389
+(about 7.81345×10⁻¹⁰, or 0.0000000781345%) of parameter residue triples root-possible at every tested prime. The 17 Lean-table primes 13≤p≤79 alone leave about 2.92109×10⁻⁶. This is a necessary sieve only; each local allowed set is nonempty, so CRT leaves infinitely many integer parameter triples. A test triple (7,280,285) survives the 17-prime sieve and Sharipov's inequalities can be met at t=293, but it is not a root (all admissible integer t=286,...,293 were checked).
+
+Formalization target: if t is an integer root, use the monic divisor X-C(t) and natDegree_mem_lookupSums to prove 1 belongs to every prime's lookupSums. A missing 1 at any prime rules out rational roots. Then formalize the finite root tables, and combine the thin residue condition with Sharipov's inequalities and the global Diophantine constraints. Full details are in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
+
+Priority update: formalize this rational-root criterion first; only return to the 12-pattern intersection if it yields additional information beyond the linear-root sieve.
