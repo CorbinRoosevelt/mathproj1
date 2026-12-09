@@ -8,7 +8,7 @@
 
 The all-odd Kummer-\(T\) reduction gives rational parameters \(k,r,d\) with
 \[
-0<k<\frac2{25},\qquad 0<r<1-\frac{k}{2},\qquad d^2=D_k(r),
+0<k<k_*,\qquad 0<r<1-\frac{k}{2},\qquad d^2=D_k(r),
 \]
 where
 \[
@@ -34,7 +34,10 @@ R_k=(-4k,\,4k(k-4)).
 \]
 
 The earlier real bound \(C\ge10\sqrt3/9\), with \(k=2-C\), gives
-\(0<k<2-10\sqrt3/9<2/25\). Since \(C\) is rational, the irrational endpoint cannot occur.
+\[
+k_*:=2-\frac{10\sqrt3}{9},\qquad 0<k<k_*<\frac2{25}.
+\]
+Since \(C\) is rational, equality at the irrational endpoint cannot occur.
 
 ## 2. The admissible quartic interval maps to the nonidentity real component
 
@@ -76,7 +79,7 @@ Every coefficient is positive, so \(g_k(X)>0\) for \(X\ge-4k\); in particular, a
 \operatorname{disc}(g_k)
 =-256k^3(k-4)^3(27k^2-108k+8)>0
 \]
-throughout \(0<k<2/25\), so there are three distinct real roots
+throughout \(0<k<k_*\), so there are three distinct real roots
 \(\alpha<\beta<\gamma<-4k\). For a real point with \(X<-4k\) and
 \(W^2=g_k(X)\ge0\), the cubic sign pattern forces
 \(\alpha\le X\le\beta\). This is the compact, nonidentity component.
@@ -91,7 +94,7 @@ This component separation is uniform over the entire admissible real parameter r
 
 The component argument gives an arithmetic condition on any rational specialization supporting a point in the admissible quartic interval.
 
-**Theorem 2 (rank/halving/2-torsion trichotomy).** Let \(k\in\mathbb Q\) satisfy \(0<k<2/25\). Suppose \(E_k\) has a rational point arising from a rational solution
+**Theorem 2 (rank/halving/2-torsion trichotomy).** Let \(k\in\mathbb Q\) satisfy \(0<k<k_*\). Suppose \(E_k\) has a rational point arising from a rational solution
 \[
 0<r<1-k/2,\qquad d^2=D_k(r).
 \]
