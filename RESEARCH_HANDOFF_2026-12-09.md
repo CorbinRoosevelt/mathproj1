@@ -712,3 +712,40 @@ The first coordinate is the difference e2-e1; the second coordinate (the i=2 coo
 Therefore the claimed coordinate swap in the preceding erratum did not occur. The script has been restored to its original torsion triple and is no longer disabled. The prior Selmer dimensions are not withdrawn on account of that alleged coordinate error.
 
 However, the original caution still stands for a different reason: the local bases and the global computation have not yet been independently verified against Magma/Sage, and a separate line-by-line audit of every local generator and the real condition is still required. Treat all sample dimensions and rank-zero fiber claims as provisional until that work is completed. The preceding false erratum should be disregarded in full except for its sensible recommendation to audit the local calculations from the standard Kummer map.
+
+
+## 21. Post-audit sanity checks and current status
+
+After correcting the false coordinate-order audit in the preceding section, I reimplemented the finite squareclass intersection in a fresh Python notebook and checked it against the handoff's exhaustive enumeration and F_2-linear formulation. For these eight fibers, the dimensions agree:
+
+    (m,n)       dim Sel_2 (prototype)
+    (3,2)             2
+    (4,1)             2
+    (5,2)             3
+    (5,4)             2
+    (7,2)             2
+    (7,4)             2
+    (80,33)           3
+    (94,93)           4
+
+I also rechecked the explicit local generators in the following finite sample:
+- At 2, the three listed classes are independent (span size 8) for q=2,3,4,5 and have coordinatewise product square.
+- At odd primes, the listed bases span dimension 2 and have coordinatewise product square in sample cases p|U, p|V, and p|d.
+- The torsion class at T2 was checked directly from the special-point Kummer formula and is indeed (-1,-d,d) in the fixed coordinate order (e1,e2,e3).
+
+These checks catch elementary coding and coordinate mistakes, but they do **not** independently prove the local-basis classification for all primes or replace a CAS implementation of the global Selmer group. The local basis derivations in §§11, 13, and 16 are supported by explicit Hensel-point constructions and local-dimension arguments; a formal proof should still audit the finite-field character counts and all valuation cases carefully.
+
+A regression test file has been added:
+
+    python -m unittest test_local_2selmer_experiment.py
+
+It checks:
+- special-point Kummer coordinates from root differences;
+- independence and norm-one condition for the 2-adic generators;
+- dimensions and norm-one condition for representative odd-prime local bases;
+- agreement of brute-force and F_2-linear Selmer calculations on six small fibers and the two historical hard fibers;
+- the stated finite-field point counts at 11 and 13 for the three rank-zero candidates.
+
+The regression suite is not an independent implementation of the local mathematics: it tests internal consistency of the current prototype. The key remaining verification is an independent Magma/Sage computation of Sel_2 for (3,2), then (4,1) and (5,4), with exact local images or explicit covering curves. Until that is done, the three rank-zero exclusions remain conditional computational candidates and should not be promoted to PROOF.txt.
+
+The earlier quarantine was itself based on an incorrect reading of the special-point Kummer formula. The correct formula and restoration are documented in the correction immediately above. The prototype is active again, but its output status remains provisional.
