@@ -570,3 +570,76 @@ Combining this with the four-factor identity, put \(d_0=d_{--}d_{+-}d_{-+}=g/d_{
 \boxed{(g/s)^2=(d_0q)^2\mid xyz=m.}
 \]
 This is a new compact necessary condition on the master gcd relative to the product-only volume. It does not yet contradict the known divisibility \(h^2\mid m\), but gives an independent square divisor of \(m\) with an explicit master-tuple factorization.
+
+
+## Novelty audit and refined residual-factor valuations (2026-12-09)
+
+### Prior-art assessment
+
+A targeted search of Peschmann's arXiv:2604.28072, Cipollini's arXiv:2609.14526, and the public yachi Lean corpus found the following overlap:
+
+- The coprime split \(g_+g_-=\gcd(U_1,U_2)\), with \(g_+^2\mid R\) and \(g_-^2\mid L\), is already Peschmann, Theorem 2.1 and Corollary 2.3. It is prior art for the general gcd-splitting method.
+- The four cross-gcd factors \(d_{++},d_{--},d_{+-},d_{-+}\) are a sign-factor refinement of that theorem. Their existence is elementary from sums and differences. Do not claim the bare four-factor decomposition as a novel theorem.
+- The coordinate formulas \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), and the subsequent support analysis are a more specialized bridge to the product-only normal form. No exact match for the full support statement or the residual divisibility \(q^2\mid z\) was found in the sources checked.
+- The combined result \((g/s)^2\mid xyz\) is a synthesis of the four-factor divisibilities, not an independent obstruction. Its exact product-only interpretation may be new, but priority is unestablished.
+- The refinements below, especially \(q^2\mid xyz/h\), were not located in the sources checked. This is a candidate contribution, not a verified novelty claim. The search was targeted and cannot certify absence from all literature or code.
+
+Relevant sources: Peschmann, *A torsion-intersection proof of perfect-cuboid nonexistence on 1,072 explicit master-tuple fibers*, arXiv:2604.28072; Cipollini, *Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem*, arXiv:2609.14526; yachi/lean-playground, PerfectCuboid files and master-tuple formalization.
+
+### The factor d_{--} is deeply contained in h
+
+Recall \(d_{--}=\gcd(a-b,m_0-n)\). Then
+\[
+\boxed{d_{--}^{,2}\mid\gcd(x,y)\mid h.}
+\]
+For \(p^e\Vert d_{--}\), set \(\alpha=v_p(a-b)\), \(\delta=v_p(m_0-n)\), so \(e=\min(\alpha,\delta)\). Since p divides neither corresponding sum and \(v_p(g)=e\), the coordinate formulas give
+\[
+v_p(x)=2\alpha+\delta-e\ge2e,\qquad
+v_p(y)=2\delta+\alpha-e\ge2e.
+\]
+Thus \(p^{2e}\mid\gcd(x,y)\), proving the claim prime by prime. Since \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\), the second divisibility follows.
+
+In particular \(d_{--}^4\mid xyz\), using \(h^2\mid xyz\).
+
+### Exact valuation of h at primes in q
+
+Write \(d_{++}=sq\), \(\gcd(s,q)=1\). Let \(p^e\Vert q\), and set
+\[
+\alpha=v_p(a+b),\qquad \gamma=v_p(m_0+n),\qquad e=\min(\alpha,\gamma).
+\]
+Since p is in q rather than s, the support characterization gives p|xyz and \(\alpha\ne\gamma\). The coordinate formulas give
+\[
+v_p(x)=\gamma-e,\qquad v_p(y)=\alpha-e.
+\]
+The previously proved residual-factor valuation gives
+\[
+v_p(z)=2\max(\alpha,\gamma).
+\]
+One of x,y is a p-unit, and the other has valuation \(|\alpha-\gamma|\), strictly smaller than the valuation of z. Therefore exactly one pairwise gcd involving z contributes, and
+\[
+\boxed{v_p(h)=|\alpha-\gamma|.}
+\]
+This gives an exact local description of the q-part inside h. In particular q need not divide h: its p-exponent is \(\min(\alpha,\gamma)\), while the h-exponent is \(|\alpha-\gamma|\).
+
+Subtracting these valuations from the product valuation gives
+\[
+v_p(xyz/h)=2\max(\alpha,\gamma)\ge2\min(\alpha,\gamma)=2v_p(q).
+\]
+As this holds for every p|q,
+\[
+\boxed{q^2\mid xyz/h.}
+\]
+This is stronger than q²|z alone: the residual common-sum factor remains squared in the volume after removing the full pairwise-gcd product.
+
+### Combined placement of the master gcd factors
+
+With \(d_0=d_{--}d_{+-}d_{-+}\), the established results now read
+\[
+d_{--}^2\mid h,\qquad d_{+-}^2\mid y,\qquad
+d_{-+}^2\mid x,\qquad q^2\mid z,
+\]
+and
+\[
+\boxed{(g/s)^2=(d_0q)^2\mid xyz,\qquad q^2\mid xyz/h.}
+\]
+The first three coordinate-specific divisibilities are pairwise support-separated at the level of the four d-factors. The q-factor has the additional exact h-valuation above. These are necessary conditions only; no contradiction has been derived.
