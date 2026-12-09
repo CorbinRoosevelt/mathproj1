@@ -239,3 +239,66 @@ The following labels should be used in subsequent notes:
 ---
 
 **Bottom line:** the best immediate global-facing targets are (i) the 12 PCP-relevant degree patterns left after the rational-root constraint, and (ii) the rank-two Kummer squareclass patterns with rank three handled separately. The prime–cofactor and mod-77 papers are fresh leads, but their AI-assisted/no-human-peer-review status makes independent proof audit mandatory before using them as established lemmas. The bounded 2,040-fiber programme and AMRAL finite searches remain valuable but cannot be promoted to a global proof.
+
+
+## 8. Further AMRAL cross-check: the p²q frontier and adjacent packages
+
+A deeper follow-up search opened the full body-diagonal factorization report and two adjacent archive collections.
+
+### 8.1 Exact p²q orbit accounting
+
+Source: https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/
+
+The crystallized report is more precise than the short overview:
+- For (g=p^2q), the seven leg states yield 105 relations.
+- Conjugation of the Gaussian prime above (q) organizes these into 57 orbits.
+- 15 orbits are closed by elementary arguments.
+- 20 more are closed by a 2-adic valuation gate. The paper says the gate's model was tested on 23,562 prime samples, then upgraded to an elementary lemma in the independent review.
+- 22 orbits remain open.
+- An orbit is only closed if both conjugate relations are excluded. Three programme arguments initially treated only one conjugate; the recomputation checked that all three still hold after repairing the proof obligation.
+- The paper explicitly does not claim (p^2q) is impossible. It also says other programme routes (Phases 1B, 1E, and a four-class route through a Pocklington quartic) were not recomputed.
+
+This gives a sharply defined open frontier: **22 of 57 Gaussian-conjugation orbits**, not a blanket p²q exclusion. The 20 2-adic closures are more than a numerical observation according to the report's stated review, but the public overview also specifies what was and was not independently recomputed. Keep the scope attached to the exact 57-orbit reduction and its evidence.
+
+### 8.2 XDG-12 necessary condition for (g=p^2q)
+
+Source: https://amral.evemisslab.com/en/research-packages/fdrs-xdg/
+
+The XDG-12 README claims that for primitive spatial-diagonal shape (g=p^2q), a cuboid would force
+[
+q\le9p^8.
+]
+It further claims that for the nine fixed primes
+[
+p\in\{5,13,17,29,37,41,53,61,73\},
+]
+the unbounded-(q) subfamily is excluded by certificates, while other (p) remain open.
+
+**Status:** the archive says its site did not rerun these packages and the replay labels are inferred from filenames/README keywords, not a package-by-package review. XDG-01 also expressly says its regression tests are not a proof of nonexistence. Treat the (q\le9p^8) inequality and nine-prime exclusions as audit leads, not established project facts, until the underlying XDG-12 file, code, certificates, and hypotheses are independently checked.
+
+### 8.3 PITC rounds are not a second verified proof line
+
+Source: https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/
+
+The PITC index lists 54 packages from 2026-11-20 to 2026-11-23. Its own page warns:
+- R30 did not obtain a Lean kernel pass;
+- R46's Lean items are proof candidates not compiled by the kernel;
+- R47 is marked Draft / UNCOMPILED;
+- the linked proof-gateway repository was internal, so public readers cannot inspect the draft PR or CI records;
+- 31 files are downloadable as byte-identical copies, while 23 are withheld;
+- replay levels/status labels are drafts inferred from README/file names, and the site did not rerun or review each package.
+
+Thus, do not count the 54 PITC packages as 54 formalized theorems or as independent confirmation of the crystallized body-diagonal paper. They are a catalogue of necessary-condition and modular-obstruction leads with mixed proof status. In particular, an R-round title containing “certified”, “Lean”, or “complete” is not enough to establish a theorem.
+
+### 8.4 Crosswalk deliverable
+
+The next useful finite data artifact is a single orbit ledger with:
+- AMRAL (p^2q) orbit ID and both conjugate relation IDs;
+- status (elementary / 2-adic / open);
+- exact source lemma and proof file;
+- whether the orbit is covered by Rfishmio's Lean (p^2q) or (p^3q) theorem;
+- whether it overlaps XDG-12's nine fixed-prime certificates;
+- whether it appears in any GSC or PITC package;
+- independent replay status and unresolved assumptions.
+
+Do not assume that the 22 AMRAL open orbits, the 2,040 master-tuple fibers, and any of the fixed-(p) XDG subfamilies are the same parameter space. Prove the maps between their parameterizations before comparing counts.
