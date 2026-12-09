@@ -1,3 +1,41 @@
+> **CORRECTION — 2026-12-09: the coordinate conversion in this file is wrong.**
+>
+> Sections 1, 3, and 6–8 below use (x_i=-Nt_i). That is not the Paulsen–West/Asiryan map to the Weierstrass model (E_N:y^2=X^3-N^2X). The actual abscissa is
+> [
+> X_i=N\frac{1+t_i}{1-t_i}>N,qquad 0<t_i<1.
+> ]
+> Consequently the sign filter in §3 is reversed, and the displayed (t_i)-squareclass translations and their downstream conclusions in §§3, 6, 7, and 8 are **not valid**. The abstract lattice statement in §2 and the exact divisibility observation in §9 remain valid, but their Kummer consequences must be recomputed. Do not cite the old branch classifications or quartic reduction as established.
+>
+> For the correct map, the Kummer coordinates (kappa(P_i)=(X_i,X_i-N,X_i+N)) are
+> [
+> kappa(P_i)=igl([N(1-t_i^2)],[2Nt_i(1-t_i)],[2N(1-t_i)]igr)
+> ]
+> in ((\mathbb Q^*/\mathbb Q^{*2})^3). All three entries are positive squareclasses. Thus in any primitive rank-two relation (sum r_iP_i=T_0), with odd-index set (I), the first coordinate forces (T_0in{O,(N,0)}), **regardless of whether (|I|) is one, two, or three**. The old assignment of one-/three-odd patterns to ((0,0)) or ((-N,0)), and of two-odd patterns to (O) or ((N,0)), is the opposite of the correct sign conclusion.
+>
+> More explicitly, writing (k=|I|), the corrected necessary conditions are:
+> - If (T_0=O), then each of
+> [
+> N^k\prod_{i\in I}(1-t_i^2),quad
+> (2N)^k\prod_{i\in I}t_i(1-t_i),quad
+> (2N)^k\prod_{i\in I}(1-t_i)
+> ]
+> is a rational square.
+> - If (T_0=(N,0)), their squareclasses are respectively ([N]), ([2]), and ([2N]).
+>
+> Multiplying the last two coordinates gives the additional compact consequence
+> [
+> \left[\prod_{i\in I}t_i\right]=
+> \begin{cases}
+> 1,&T_0=O,\\
+> [N],&T_0=(N,0).
+> \end{cases}
+> ]
+> These are necessary conditions only; no parity branch is thereby excluded. The conversion follows directly from (X=N(1+t)/(1-t)) and the standard Kummer map. See Asiryan, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, arXiv:2609.38650, §2, equations (10), (13)–(15): https://arxiv.org/abs/2609.38650.
+>
+> **Research status after correction:** the earlier pair-(O) quartic conclusion (1-t_i^2\in\mathbb Q^{*2}), (t_i/N\in\mathbb Q^{*2}) has not been established by this audit and must be withdrawn. A fresh derivation of all parity branches is required. This correction is an error repair, not a proof of nonexistence or a new obstruction.
+>
+> ---
+>
 # Rank-two Kummer parity audit — 2026-12-09
 
 ## Scope
