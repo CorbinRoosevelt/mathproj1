@@ -35,6 +35,7 @@ Then:
 1. Each \(e_i\) is either zero or an odd integer.
 2. Exactly two of \(e_1,e_2,e_3\) cannot be negative.
 3. If all three \(e_i\) are nonnegative, exactly one is positive and the other two are zero.
+4. If \(p\equiv3\pmod4\), exactly one \(e_i\) is nonzero. The other two coordinates are \(p\)-adic units. If the nonzero valuation is positive, those two units are congruent to the same sign \(\pm1\pmod p\); if it is negative, they are congruent to opposite signs.
 
 Equivalently, for each \(p\mid N\), the number of reduced denominators among \(t_1,t_2,t_3\) divisible by \(p\) is \(0\), \(1\), or \(3\), never \(2\). In the zero-denominator case, \(p\) divides the reduced numerator of exactly one \(t_i\), to an odd exponent. Every denominator occurrence has odd exponent as well.
 
@@ -102,20 +103,61 @@ This equality concerns only primes dividing \(N\); primes outside \(N\) are not 
 
 The theorem is useful as an exact sieve on candidate rational triples: for each prime of \(N\), a denominator pattern with precisely two occurrences is impossible before any elliptic-curve rank computation or search over the residual quartic.
 
-## 4. Verification
+## 5. Verification
 
 The proof is valuation-theoretic and applies to every prime, including \(p=2\). The companion script
 \`torsion_t_branch_local_valuation_audit.py\`
 independently checks the parity deductions and exhaustively checks the resulting valuation-pattern classification in a finite box. The finite enumeration is a consistency audit, not a substitute for the proof above.
 
-## 5. Scope and novelty caution
+## 6. Scope and novelty caution
 
 This is a branch-specific local restriction, not an exclusion of the all-odd \(T\)-branch and not a proof that perfect cuboids do not exist. It does not force any prime divisor of \(N\) into a particular congruence class.
 
-A targeted search of the recent perfect-cuboid literature and older rational-cuboid parameter work did not locate this exact statement in the \(t_i\)-coordinates used here. That search is not exhaustive, so the repository records it as a new derived lemma in this project, not as a definitive priority claim. Related background includes:
+A targeted search did not locate the (p\equiv3\pmod4) residue refinement in these (t_i)-coordinates. However, the broad denominator-allocation theme has a close antecedent: Korec's 1992 Lemma 3.5(i) gives pairwise-coprimality restrictions for three integer parameters attached to a cuboid with a prime factor of its body diagonal. Thus the denominator pattern alone is not presented as a novel discovery. The (p\equiv3\pmod4) one-nonzero-valuation and same/opposite-sign refinement is the potentially new part; priority is not claimed because the literature search is not exhaustive. Related background includes:
 
 - V. Asiryan, *On the Rank Condition for Perfect Cuboids*, arXiv:2610.10643 (2026): https://arxiv.org/abs/2610.10643
 - V. Asiryan, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, arXiv:2609.38650 (2026): https://arxiv.org/abs/2609.38650
 - I. Korec, *Lower Bounds for Perfect Rational Cuboids*, Mathematica Slovaca 42 (1992), 565–582: https://dml.cz/handle/10338.dmlcz/132903
 
 The result is compatible with the known open status of the perfect-cuboid problem.
+
+
+## 4. A sharper restriction at primes \(p\equiv3\pmod4\)
+
+The local theorem has a useful quadratic-residue refinement.
+
+**Corollary.** If \(p\mid N\) is an odd prime with \(p\equiv3\pmod4\), exactly one of \(v_p(t_1),v_p(t_2),v_p(t_3)\) is nonzero. The other two valuations are zero. Moreover:
+
+- If the nonzero valuation is positive, the two \(p\)-adic unit coordinates are congruent to the same sign, either both \(1\) or both \(-1\), modulo \(p\).
+- If the nonzero valuation is negative, the two \(p\)-adic unit coordinates are congruent to opposite signs modulo \(p\), and their sum has valuation equal to the negative of the nonzero valuation.
+
+**Proof.** Suppose first that all three \(e_i\) are nonzero. Write
+\[
+t_i=p^{e_i}\alpha_i,\qquad \alpha_i\in\mathbb Z_p^\times,\qquad n=N/p\in\mathbb Z_p^\times.
+\]
+For \(e_i>0\), the unit part of \(t_i(1-t_i^2)/N\), after removing its even power of \(p\), is \(\alpha_i/n\). For \(e_i<0\), it is \(-\alpha_i^3/n\). Since each quotient is a rational square, each of these unit classes is a square modulo \(p\).
+
+The unit part of \(q/N\) is \(\alpha_1\alpha_2\alpha_3/n\), also a square modulo \(p\). Multiplying the three individual square classes and dividing by this last square class leaves
+\[
+(-1)^m\left(\frac{\prod_{e_i<0}\alpha_i}{n}\right)^2
+\]
+as a square modulo \(p\), where \(m=\#\{i:e_i<0\}\). Thus \((-1)^m\) is a quadratic residue modulo \(p\).
+
+The compatibility equation rules out \(m=0\), since then all three terms have positive valuation. The denominator-allocation theorem rules out \(m=2\). Hence, when all \(e_i\ne0\), one has \(m=1\) or \(m=3\), so \(m\) is odd. If \(p\equiv3\pmod4\), then \(-1\) is a nonresidue, a contradiction. Therefore at least one \(e_i=0\).
+
+By the parity relation \(e_1+e_2+e_3\equiv1\pmod2\), the number of nonzero \(e_i\) is odd. Since at least one is zero, exactly one is nonzero.
+
+Let \(e_1\ne0\) and \(e_2=e_3=0\). For each unit coordinate, (1) in the proof of the theorem gives \(v_p(1-t_i^2)>0\), so
+\[
+t_2,t_3\equiv\pm1\pmod p.
+\]
+If \(e_1>0\), the term \(t_2t_3\) is the unique term of valuation zero in the compatibility equation, so \(t_2t_3\equiv1\pmod p\). Thus the two signs agree.
+
+If \(e_1<0\), rewrite compatibility as
+\[
+t_1(t_2+t_3)=1-t_2t_3.
+\]
+The right side cannot be divisible by \(p\): if \(t_2t_3\equiv1\), then \(t_2,t_3\) have the same sign and \(t_2+t_3\) is a unit, making the left side have negative valuation. Hence \(t_2t_3\equiv-1\pmod p\), so the signs are opposite. The right side is then a unit, and the equality gives \(v_p(t_2+t_3)=-e_1\). \(\square\)
+
+This refinement is specific to odd primes \(p\equiv3\pmod4\). It does not assert that such primes cannot divide \(N\).
+
