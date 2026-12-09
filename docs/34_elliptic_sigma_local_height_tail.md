@@ -307,3 +307,28 @@ At infinity, \(z=1/T\) and
 y_d/T=\epsilon_d(1+d^2z^2)^{1/2}\in\mathbb Z_p[[z]]^\times.
 \]
 Thus the formal parameters \(t_{ij}=-z/(s_i s_j)\) are integral series with unit linear coefficient, and the sigma-ratio argument in §4 is an integral-unit calculation.
+
+
+## 9. Height-normalization reconciliation (new)
+
+A normalization comparison that initially looked like a possible extra factor of \(p\) can now be made precise.
+
+Bianchi explicitly defines the global cyclotomic height in Theorem 1.7 as
+\[
+h_p^{\mathrm{Bia}}=(-2p)\,h_p^{\mathrm{MST06}}.
+\]
+In the ordinary case she then chooses the unit-root splitting, obtains
+\(\lambda_p(P)=-2\log_p(\sigma_p(P))\) on the formal group, and states that the resulting global height coincides with the Mazur--Tate height in that convention. Her §4.1 residue-disk identity is
+\[
+\lambda_p(Q)=-\frac{2}{m^2}
+\log_p\!\left(\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}\right).
+\]
+These are the conventions most directly relevant to Cipollini, who cites Bianchi and describes equation (9) as the same rank-one height mechanism used in quadratic Chabauty.
+
+Harvey separately says his computational height is \(2p\) times the height of [MST06]. The apparent sign discrepancy reflects differing sign conventions for the height; the important point for the valuation budget is the explicit factor \(p\). It is not correct to mix Harvey's computed height scalar with Bianchi's local \(\lambda_p\) without converting the entire global/local decomposition.
+
+**Consequence for this audit.** The factor \(p\) is not automatically an additional loss to be charged to \(\alpha_i\): if both \(h_p(G_i)\) and \(\lambda_i\) in equation (9) use Bianchi's convention, the conversion is already built into the matching global/local height decomposition. Conversely, if the companion computes \(h_p(G_i)\) using Harvey/Sage's convention while its local sigma term is Bianchi-normalized, then \(\alpha_i\) is off by a factor of \(p\) (and possibly a sign), and the coefficient budget must be corrected. The paper's citation to Bianchi makes the former interpretation natural, but the companion implementation's actual height routine and output convention still need to be checked before certifying the scalar valuations.
+
+This narrows the normalization task: it is no longer an unspecified literature ambiguity. It is a concrete implementation consistency check between (a) the local sigma quotient in \(\lambda_i\), (b) the global height used to form \(h_p(G_i)\), and (c) the logarithm normalization \(L_i\). The sign alone does not affect \(v_p(\alpha_i)\), but a factor \(p\) changes it by one.
+
+**References:** Bianchi, arXiv:1904.04622v2, Theorem 1.7 and §2.1.2 (especially the definition \(h_p=(-2p)h_p^{\mathrm{MST06}}\), the ordinary sigma formula, and the statement about the global height); Harvey, arXiv:0708.3404 / *LMS J. Comput. Math.* 11 (2008), discussion preceding Theorem 3 (his computed height is \(2p\) times [MST06]).
