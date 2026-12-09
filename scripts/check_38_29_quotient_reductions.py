@@ -105,11 +105,10 @@ def check_curve_residue_disks(p: int, U: int, V: int, W: int,
 
 def main() -> None:
     U, V, W = 603, 2204, 2285
-    for p, expected in (
+    for p, counts, expected_uv, expected_uw in (
         (11, {"UV": 8, "UW": 16}, {2: 8}, {2: 8}),
         (13, {"UV": 16, "UW": 16}, {2: 8, 4: 8}, {2: 16}),
     ):
-        counts, expected_uv, expected_uw = expected
         check_quotient(p, "UV", U, V, counts["UV"])
         check_quotient(p, "UW", U, W, counts["UW"])
         check_curve_residue_disks(p, U, V, W, expected_uv, expected_uw)
