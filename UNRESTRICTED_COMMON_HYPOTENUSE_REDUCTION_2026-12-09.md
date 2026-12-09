@@ -268,3 +268,34 @@ Combined with the prime-divisor restriction in §5, it follows that the space di
 The common-hypotenuse factorization \(D=h_0h_xh_yh_z\) offers a way to organize these primes by their edge support. For any prime \(p\mid D\), it divides at most one of \(h_x,h_y,h_z\); if it divides none, it occurs in the residual part. The valuation split in this section describes the case where it divides one scale factor and may also divide the residual part.
 
 Reference: I. Korec, [Lower bounds for perfect rational cuboids](https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf), *Mathematica Slovaca* 42 (1992), 565–582, especially Theorem 5.1.
+
+
+## 10. Gaussian-prime state of the three common-hypotenuse triples
+
+The local valuation split can be encoded exactly in the Gaussian integers. Fix a prime \(p\mid D\), write \(e=v_p(D)\), and choose a Gaussian prime \(\pi\) with \(p=\pi\bar\pi\). Set
+\[
+T_x=x+iu,\qquad T_y=y+iv,\qquad T_z=z+iw.
+\]
+For each \(j\in\{x,y,z\}\), define
+\[
+A_j=v_\pi(T_j),\qquad B_j=v_{\bar\pi}(T_j),\qquad
+\delta_j=v_p(h_j).
+\]
+Because \(T_j\bar T_j=D^2\), and because divisibility of \(T_j\) by the rational integer \(p^k=\pi^k\bar\pi^k\) is equivalent to divisibility of both integer coordinates by \(p^k\), we obtain
+\[
+\boxed{A_j+B_j=2e,\qquad \min(A_j,B_j)=\delta_j.}
+\]
+Equivalently,
+\[
+\boxed{\{A_j,B_j\}=\{\delta_j,2e-\delta_j\}.}
+\]
+This includes the balanced case \(\delta_j=e\), where \(A_j=B_j=e\).
+
+The pairwise-coprimality theorem for \(h_x,h_y,h_z\) says that at most one of \(\delta_x,\delta_y,\delta_z\) is positive. Thus the local Gaussian state at every prime \(p\mid D\) has this form:
+
+- either all three triples are fully polarized, with exponent pairs \((0,2e)\) or \((2e,0)\);
+- or exactly one triple has a partially balanced pair \((\delta,2e-\delta)\), with \(1\leq\delta\leq e\), while the other two remain fully polarized.
+
+The choice of which coordinate of each ordered pair receives the larger exponent depends on the chosen Gaussian prime \(\pi\); conjugating \(\pi\) reverses all orientations. The unordered exponent-pair statement is canonical.
+
+This gives a compact prime-by-prime encoding of the common-hypotenuse factorization, retaining the possibility that a prime divides both one edge's scale factor and the residual factor. It is a local classification only: the three cross-relations \(u^2=y^2+z^2\), \(v^2=x^2+z^2\), and \(w^2=x^2+y^2\) still have to be imposed globally. A proof of nonexistence would need to show that no collection of these local states can satisfy all three relations simultaneously.
