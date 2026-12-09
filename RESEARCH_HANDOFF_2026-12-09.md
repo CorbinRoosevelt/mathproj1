@@ -682,3 +682,33 @@ Next work must start from scratch at the Kummer-map layer:
 5. Only then rebuild the global Selmer matrix and independently compare it with Magma/Sage.
 
 No statement in the earlier Selmer sections that depended on the old bases should be promoted to PROOF.txt.
+
+
+# CORRECTION TO THE AUDIT ERRATUM ABOVE — 2026-12-09
+
+The preceding “CRITICAL AUDIT ERRATUM” incorrectly diagnosed a coordinate-order error. That diagnosis was itself wrong and is withdrawn.
+
+For the standard ordered Kummer triple
+
+    delta(P) = (x-e1, x-e2, x-e3)
+
+away from 2-torsion, the special-point rule at T_i=(e_i,0) is:
+- coordinate i is (e_i-e_j)(e_i-e_k);
+- coordinate j is e_i-e_j;
+- coordinate k is e_i-e_k.
+
+For T2=(e2,0), with roots e1=2V^2, e2=-2V^2, e3=-B, we have
+
+    e2-e1 = -4V^2  ~ -1,
+    e2-e3 =  4(U^2-V^2) ~ d,
+    (e2-e1)(e2-e3) ~ -d.
+
+Thus in coordinate order (e1,e2,e3),
+
+    delta(T2) = (-1,-d,d).
+
+The first coordinate is the difference e2-e1; the second coordinate (the i=2 coordinate) is the product. This is exactly the convention used by the original script. Similarly delta(T3)=(-1,-d,d), consistent with T2+T3=T1 and T1=2R.
+
+Therefore the claimed coordinate swap in the preceding erratum did not occur. The script has been restored to its original torsion triple and is no longer disabled. The prior Selmer dimensions are not withdrawn on account of that alleged coordinate error.
+
+However, the original caution still stands for a different reason: the local bases and the global computation have not yet been independently verified against Magma/Sage, and a separate line-by-line audit of every local generator and the real condition is still required. Treat all sample dimensions and rank-zero fiber claims as provisional until that work is completed. The preceding false erratum should be disregarded in full except for its sensible recommendation to audit the local calculations from the standard Kummer map.
