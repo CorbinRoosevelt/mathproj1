@@ -381,3 +381,44 @@ Thus the common quotient is itself a positive integer represented as a differenc
 \boxed{t=U^2+V^2-W^2,\quad \gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
 \]
 This is an exact reformulation, not an obstruction: primitive odd triples with such positive differences can occur. Its possible leverage is the simultaneous second representation \(r^2+k=ts^2\), together with \(\gcd(t,rks h)=1\).
+
+
+## Literature crosswalk and correction to the common-prime congruence (2026-12-09)
+
+### Comparison with Peschmann's master-tuple gcd structure
+
+Peschmann, *A torsion-intersection proof ...* (arXiv:2604.28072), §2.1–2.2, proves for a master tuple
+\[
+A=am+bn,\ B=an+bm,\ C=am-bn,\ D=an-bm,
+\]
+that, with \(g_+=\gcd(A,B)\), \(g_- = \gcd(C,D)\),
+\[
+\boxed{g_+g_- = \gcd(U_1,U_2),\qquad \gcd(g_+,g_-)=1,}
+\]
+and factors the perfect-cuboid expression as
+\[
+f_1=(W_1U_2)^2+(U_1V_2)^2
+=(A^2+B^2)(C^2+D^2).
+\]
+Moreover \(g_+^2\mid A^2+B^2\) and \(g_-^2\mid C^2+D^2\). This is significant prior art for the *methodological shape* of our valuation splitting: a global gcd is separated into coprime pieces supported on opposite sum-of-two-squares factors. It is not literally the same identity as \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\), since our \(x,y,z\) are the all-odd variables in Kantharr's three-parameter normal form, not the physical cuboid edges or Peschmann's Euclid parameters.
+
+Peschmann's Theorem 1.2 also says every primitive Euler brick arises from a master tuple \((a,b,m,n)\), with physical edges \((U_1U_2/g,V_1U_2/g,U_1V_2/g)\), exactly one of which is odd. Consequently any hypothetical cuboid in our product-only normal form must also admit such a master tuple after reconstructing its physical edges. However, an explicit algebraic map from Kantharr's \((x,y,z)\) to \((a,b,m,n)\) has not yet been derived here. Do not identify these variables directly.
+
+### Correction: common prime divisors of s and t
+
+An earlier conversational statement that every prime \(p\mid\gcd(s,t)\) satisfies \(p\equiv1\pmod{12}\) was too strong. The proven congruence is only
+\[
+\boxed{p\equiv1\pmod3.}
+\]
+Indeed \(p\) is odd, \(p\nmid xyz\), \(p\mid S,Q\). Modulo \(p\), \(z^2=x^2+y^2\), and
+\[
+0\equiv Q=z^2(x^2+y^2)-x^2y^2
+\equiv z^4-x^2y^2=(z^2-xy)(z^2+xy).
+\]
+Thus for \(u=x/y\ne0\pmod p\), either \(u^2-u+1=0\) or \(u^2+u+1=0\). Both have discriminant \(-3\), so \((-3/p)=1\) unless \(p=3\). The case \(p=3\) is impossible because \(3\nmid xyz\) implies \(x^2\equiv y^2\equiv z^2\equiv1\pmod3\), hence \(S\equiv1\pmod3\). Therefore \(p\equiv1\pmod3\).
+
+There is also the correct Legendre condition from \(p^3\mid r^2+k\): since \(p\nmid r\),
+\[
+\boxed{\left(\frac{-k}{p}\right)=1.}
+\]
+As \(p\equiv1\pmod3\) and \(p\) is odd, this allows both residue classes \(p\equiv1,7\pmod{12}\). More precisely, \((k/p)=1\) in the first class and \((k/p)=-1\) in the second. No unconditional \(1\pmod{12}\) conclusion follows.
