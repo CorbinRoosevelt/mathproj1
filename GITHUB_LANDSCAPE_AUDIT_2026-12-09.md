@@ -262,9 +262,9 @@ New or newly indexed partial results:
 
 - **Asiryan, arXiv:2610.25319**: proves Sharipov's second, degree-10 cuboid polynomial irreducible for all coprime positive parameters. The proof is a genus-2 rank-one Chabauty–Coleman argument at 3. This is a genuine intermediate theorem, not PCP nonexistence. https://arxiv.org/abs/2610.25319
 - **Sharipov third polynomial, mod 77 family, aiXiv:2612.00435**: proves irreducibility for triples satisfying gcd(c,77)=1, a^2 congruent to 58 c^2 and b^2 congruent to 4 c^2 modulo 77, including infinitely many (17+77k,2,1). This covers a family only. https://aixiv.online/abs/2612.00435
-- **Third-polynomial factor patterns, aiXiv:2611.01009**: claims a normal form for complete factorisations and excludes 54 of 76 nontrivial degree partitions. This is a structural sieve on the third conjecture, not a complete irreducibility proof. https://aixiv.online/abs/2611.01009
+- **Third-polynomial factor patterns, Asiryan arXiv:2611.10012** (the aiXiv index lists a different identifier for the same title): proves a uniform factorisation normal form and excludes 54 of 76 nontrivial degree partitions. The normal form leaves 22 patterns, with an obligatory even factor of degree at least six or an even quartic with positive square constant. This is a structural sieve on the third conjecture, not a complete irreducibility proof. https://arxiv.org/abs/2611.10012
 - **Prime–cofactor edge bound, aiXiv:2612.00398**: claims that for any edge of a primitive perfect cuboid, writing N=a for odd a and N=a/2 for even a, every N=p^k m with p not dividing m must satisfy p≤m^2; in particular no primitive edge is 4p^k for p≥5. The archive labels this AI-assisted, written-proof only, not Lean-formalized and not human peer-reviewed. Preserve as a candidate lemma and independently check the proof before use. https://aixiv.online/abs/2612.00398
-- **Paulsen–West rank condition**: an attempted proof that a congruent-number curve attached to every perfect cuboid has rank at least two has a published counterexample to its intermediate torsion-translation claim. Do not rely on that rank≥2 conclusion. https://aixiv.online/problems/paulsen-west-rank-condition-for-perfect-cuboids
+- **Paulsen–West rank condition**: the original proof has a gap in its torsion-translation step, but Asiryan's arXiv:2610.10643 supplies a replacement proof of the rank obstruction using division polynomials and Ingram's primitive-divisor theorem. A hypothetical cuboid forces the three associated points to generate a subgroup of rank at least two, even if the ambient congruent-number curve has larger rank. Retain this as a genuine necessary condition; it is not a nonexistence theorem. https://arxiv.org/abs/2610.10643
 
 The first cuboid conjecture has a formal Lean proof indexed as aiXiv:2609.01097. The second is now independently represented by the formal Lean project in §10. The third remains the unresolved polynomial bridge most directly related to PCP. A root-descent theorem in yachi/lean-playground is useful but does not eliminate the positive-square/rational-root case; see §1 and the handoff.
 
@@ -359,3 +359,37 @@ Large literature/research archive covering Sharipov, Ramsden, and elliptic famil
 7. Keep finite searches and fixed-fibre rank-zero work as a supporting database, not the global argument.
 
 No new result in this sweep is a complete proof of the perfect-cuboid conjecture. The most promising new leads are the formal p^2q/p^3q exclusions, the p^3 local lift theorem, and the uniformisation problems for the genus-3/genus-2 covering families.
+
+
+## 15. Additional AMRAL line: PC–NTC (64 packages)
+
+A second, distinct AMRAL archive line was found: https://amral.evemisslab.com/en/research-packages/pc-ntc/ . It contains 64 packages R01–R63 dated 2026-11-23 through 2026-12-06. The archive itself says:
+- the packages are finite configuration searches / exclusion ledgers, not proofs of global existence or nonexistence;
+- it did not rerun the packages;
+- replay/status labels are inferred from README keywords and filenames, not independent review;
+- code is not publicly hosted for most packages (large ZIPs are withheld).
+
+The titles indicate several potentially useful method clusters:
+- R03/R05: Gaussian valuation stratification and prime-cube Gaussian descent for p^2q;
+- R06–R10: five elliptic quotient decompositions, 2-isogeny / Cassels pairings, and parity screens;
+- R17–R24: Gaussian elliptic quotients, relative quadratic-field descent, Chabauty, and Kummer-image refinements;
+- R40–R63: height rigidity, multiple quotient projections, saturation, torsion translation, and higher 2-adic descent. R63 (2026-12-06) is titled as a bridge-quotient anchor correction and ten-stage 2-adic descent.
+
+These titles are an index of leads only. The primary files are not available for independent code audit through the archive page, and the archive explicitly grants no L4 independent-replay status. Do not import any claimed closure. Compare its p^2q/p^3q Gaussian classifications with the public Rfishmio Lean development if source material becomes available.
+
+## 16. Sharipov's third polynomial: exact remaining factor-pattern target
+
+Asiryan arXiv:2611.10012 is especially useful because it gives a finite, explicit target for the third conjecture. For positive pairwise-distinct rational parameters, it proves that every complete factorisation of the even degree-12 polynomial has:
+- at most two even quadratic factors, each of the form t^2+s^2;
+- higher even irreducible factors with constant term a signed rational square;
+- every non-even irreducible factor paired with its reflected factor under t -> -t;
+- a degree equation and sign equation;
+- an obligatory even factor: either degree at least six, or an even quartic with positive square constant.
+
+The paper excludes 54 of the 76 nontrivial complete degree partitions, leaving 22 necessary patterns (largest degrees 10, 8, 6, or 4). The remaining patterns are not claimed to occur. This gives a concrete finite algebraic target for combining the third-conjecture modular sieve, yachi's root descent, and local prime-power constraints.
+
+## 17. Corrected rank-curve lead
+
+Asiryan arXiv:2610.10643 resolves the Paulsen–West proof gap rather than refuting its rank conclusion. The original torsion-translation argument only swaps the relevant abscissa sequences on odd indices; Asiryan replaces it with a division-polynomial / primitive-divisor argument. A perfect cuboid's three associated points generate rank at least two on the congruent-number curve, even when the ambient curve has rank greater than two.
+
+This is a global necessary condition that can be combined with the actual squarefree parameter N=sf(abcg/2). It does not by itself exclude the rank-two or higher curves. Any future use must distinguish the valid theorem from the flawed original proof.
