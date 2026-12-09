@@ -211,6 +211,19 @@ In particular, this is a birational equivalence over \(\mathbb Q\) for
 each rational admissible \(C\). The chosen point \((1,2-C)\) maps to
 the point at infinity.
 
+The other rational point above \(r=1\), namely \((1,C-2)\), maps
+to the finite rational point
+\[
+\boxed{Q_C=\bigl(4(3C+2),\,-8(C+2)(C+10)\bigr).}
+\]
+This follows by taking the limit of the displayed quartic-to-Weierstrass
+formulas along the branch \(y(1)=C-2\). Direct substitution verifies
+that \(Q_C\) lies on the displayed Weierstrass model. Thus the model
+comes with a visible rational point in addition to its identity. No
+claim about the order or generation of \(Q_C\) is made here; its
+Mordell--Weil role would need to be determined for each specialization
+of \(C\).
+
 The Weierstrass discriminant, computed from the standard
 invariants
 \[
