@@ -331,3 +331,97 @@ This is a separate 64-package archive from PITC. Its own page says:
 - the site did not rerun the packages, and status/replay labels are inferred rather than reviewed.
 
 The archive is a lead index for finite configuration searches and exclusion ledgers, not an independently validated proof line. Keep it separate from the 123-file crystallization programme and from PITC. If a specific PC–NTC round becomes relevant, inspect its paper, parent chain, code, certificates, and checksums; do not infer correctness from the round number or a claimed replay level.
+
+
+## 10. Final sweep: the three Sharipov conjectures, the latest Lean coverage, and an apparent global-proof claim
+
+This final pass was deliberately aimed at finding a claimed complete proof, checking it against the source code, and identifying which of Sharipov's three polynomial conjectures now remain.
+
+### 10.1 The three-conjecture programme has materially advanced
+
+Sharipov's 2011 paper introduced three polynomial irreducibility conjectures whose combined truth would imply nonexistence of a perfect cuboid. The current landscape is:
+
+| Sharipov component | Latest status found | Scope / caution |
+|---|---|---|
+| First, degree-8 polynomial | Formalized in Lean 4 in the Google DeepMind `formal-conjectures` project (2026-08-20); also an elementary descent proof is recorded | Machine-checked polynomial irreducibility theorem, not by itself PCP nonexistence |
+| Second, degree-10 polynomial | Asiryan claims a proof for all coprime positive (p\ne q), arXiv:2610.25319 (2026-10-18) | Detailed genus-2 rank-one Chabauty–Coleman proof with a Magma rank-bound certificate and exact local arithmetic; not independently replayed in this audit and not Lean-formalized |
+| Third, degree-12 polynomial | Still open in full generality | New unconditional factorization normal form excludes 54/76 patterns; project Lean code proves large congruence subfamilies, but no full irreducibility theorem |
+
+Sources:
+- Sharipov's original programme: https://arxiv.org/abs/1108.5348
+- First-conjecture formalization: https://aixiv.online/abs/2609.01097 and https://github.com/google-deepmind/formal-conjectures
+- Second-conjecture proof: https://arxiv.org/abs/2610.25319
+- Third-conjecture normal form: https://arxiv.org/abs/2611.10012
+
+**Strategic implication:** the Sharipov route is no longer a balanced three-frontier problem. If the first and second conjectures withstand independent review, the third degree-12 conjecture is the remaining polynomial gate in that route. The perfect-cuboid problem itself is not thereby solved today: the third conjecture is not proved in full, and the second-conjecture paper still deserves independent reproduction.
+
+### 10.2 New second-conjecture proof: why it is more than a finite search
+
+Asiryan's arXiv:2610.25319 reduces a rational linear or quadratic factor of a normalized quintic (P_s) to a rational point or a horizontal conjugate pair on a fixed genus-2 curve. The paper claims:
+- a certified upper bound (operatorname{rank} J(mathbb Q)\le1), computed in Magma with class-group bounds set to full Minkowski bounds (the author says this makes the bound unconditional and GRH-free);
+- an exact rank-one annihilating differential at 3;
+- a complete six-point rational affine list for the auxiliary horizontal-pair model, with a 3-adic integrality argument ensuring every rational point lies in one of the six residue disks;
+- exact divisor and local arithmetic certificates in an appendix;
+- exclusion of both linear and quadratic factors, followed by a separate argument to show irreducibility survives composition (P_s(t^2)).
+
+The paper explicitly distinguishes its finite-field/residue-disk completeness proof from a bounded-height rational-point search. This is a substantial proof architecture and a high-priority independent-reproduction target. However, this audit read the paper but did not run Magma or independently verify its rank certificate, divisor calculations, and 3-adic local uniqueness proof. Classify as **strong preprint theorem claim; not independently replayed here**, not as a Lean-checked result.
+
+The theorem concerns the second polynomial only. It is not itself a proof of the perfect-cuboid conjecture.
+
+### 10.3 New Lean progress on the third polynomial: 94.77% modular coverage
+
+The current `yachi/lean-playground` main branch now contains a more extensive third-polynomial formalization than the earlier two-prime audit alone captured:
+- `ThirdConjectureModP.lean` proves a general two-prime criterion and kernel-checks the modular irreducibility certificates.
+- `ThirdConjecture1317.lean` gives a first explicit family covering about 2.73% of residue triples modulo 221.
+- `ThirdConjectureMulti.lean` combines 17 primes (13\le p\le79), with 4,880 certified table entries, and states that the resulting criterion proves irreducibility on approximately 94.7728% of all parameter triples modulo their product.
+- The coverage calculation is exact and multiplicative over the prime residue classes; the irreducibility certificates themselves are checked in Lean by `decide +kernel`.
+
+This is genuine kernel-checked progress on large explicit congruence classes. It is still not the universal third conjecture: the remaining approximately 5.23% of residue classes are not covered by this check, and the README says these are mostly classes where every prime permits a (6+6) factor-degree split. Moreover, the PCP application has its own positivity, coprimality, distinctness, and non-exceptionality hypotheses; the Lean theorem is stated more broadly in some variables but only when its computed Boolean check succeeds.
+
+Relevant source:
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/ThirdConjectureMulti.lean
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/ThirdConjecture1317.lean
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/ThirdConjectureModP.lean
+
+**New concrete opportunity:** intersect the 94.7728%-coverage residue sieve with the 12 rational-root-compatible factorization patterns left by Asiryan's 54/76 theorem. This could eliminate some remaining PCP-relevant pattern/parameter combinations even if it does not close the full third conjecture. The intersection must be computed on the actual parameter map, not by multiplying percentages or assuming uniform independence.
+
+### 10.4 A public “formal proof of nonexistence” was source-audited and does not prove the conjecture
+
+A Zenodo record (19074228, March 11 2026) and linked repository advertise a Lean 4 formal proof of perfect-cuboid nonexistence:
+- https://zenodo.org/records/19074228
+- https://github.com/AEjonanonymous/Non-existence-of-Perfect-Cuboids
+
+I inspected the repository README and the complete `NoPerfectCuboids.lean` source file. **The advertised global theorem is not established by that Lean file.** The actual source contains:
+1. `parity_wall_consistency`, a valid modular contradiction under the explicitly assumed residues (x^2\equiv4), (y^2\equiv0), (z^2\equiv1\pmod8). It does not prove that every hypothetical perfect cuboid has that residue pattern; the code contains no cuboid structure or theorem deriving those hypotheses from a cuboid.
+2. `is_torsion_point`, a definition that simply says (u\in\{0,1,-1\}).
+3. `perfection_locus_empty`, which proves a hand-defined polynomial is nonzero on those three assumed values.
+4. `no_perfect_cuboid_final`, which assumes both `h_rational_limit : is_torsion_point u` and `h_perfection_req : phi_perfection u = 0`, then combines the previous lemma to obtain False.
+
+The crucial missing bridge is exactly the hard part: no theorem in the file constructs (u) from a cuboid, proves the alleged genus-3 Jacobian has rank zero, proves that every relevant rational point is one of the three hard-coded values, or derives the invented `phi_perfection` equation from the cuboid equations. The source does not define a perfect-cuboid structure at all. The README's numerical residual floor near (10^{-18}) is also not a proof of an exact algebraic nonvanishing statement.
+
+**Verdict:** this is a conditional/vacuous formal contradiction from assumed premises, not a formal proof of perfect-cuboid nonexistence. This conclusion is based on direct source inspection; I did not run its Lean build. Do not cite or use this repository as a mathematical exclusion theorem. If useful, retain it only as an example of why a formal proof audit must inspect theorem hypotheses and the actual bridge from the original problem.
+
+### 10.5 Yelle's “elementary obstruction” is explicitly exploratory, not a global proof
+
+The January 2026 arXiv paper by Stéphane Yelle has an attention-grabbing title and abstract wording about infinite descent. Its own introduction says it is **not** claiming a definitive impossibility result; its conclusion says it does not resolve the perfect-cuboid existence problem and only identifies limitations of the particular cyclic face-gluing strategies considered. The flexible-gluing section describes divisibility propagation as a mechanism but does not supply a universally quantified, verified descent map for every cuboid. The paper should be categorized as exploratory obstruction analysis, not a nonexistence theorem.
+
+Source: https://arxiv.org/abs/2602.00239
+
+### 10.6 Independent current-status cross-check
+
+The final status sweep found no accepted or independently verified global solution. The math.observer problem record reviewed 2026-11-22 still marks the problem open and explicitly says no perfect cuboid is known and no impossibility proof exists. The 2026 Stoll–Testa paper, *Curves on the surface of cuboids*, likewise describes rational cuboids as an open problem while determining the Picard group/Galois module of the desingularized surface. AMRAL's crystallized overview also expressly says its programme does not bear on global existence.
+
+Sources:
+- https://math.observer/problems/perfect-cuboid/
+- https://wrap.warwick.ac.uk/id/eprint/48790/
+- https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/
+
+### 10.7 Final priority order after the last sweep
+
+1. **Third-polynomial residual intersection:** cross the 12 rational-root-compatible factorization patterns with the 94.7728% Lean modular coverage and the exact PCP parameter map. This is the most concrete newly identified finite target.
+2. **Independent reproduction of Asiryan's second-conjecture proof:** rerun the Magma rank bound, validate the genus-2 model isomorphism, divisor certificate, exact 3-adic differential, and all six residue-disk arguments.
+3. **Audit the AI-assisted prime–cofactor bound and mod-77 families** before using either as a theorem.
+4. **Complete the global Kummer rank-two cases**, retaining rank three as a separate case.
+5. **Keep bounded fibers and (p^2q) body-diagonal orbits as supporting tracks**, with their precise unresolved frontiers.
+
+The final search did not find a valid global proof. It did find a better-defined route through Sharipov's third polynomial and a purported global Lean proof whose source code makes its missing hypotheses explicit.
