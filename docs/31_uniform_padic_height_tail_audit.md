@@ -96,3 +96,18 @@ The finite/branch disks are therefore much closer to settled than the earlier ch
 The remaining decisive numerical obligation is the normalization-aware valuation of \(\alpha_{UV},\alpha_{UW}\): the current sufficient bound is \(v_p(\alpha_i)\ge-4\). Exact local-height/differential normalizations must be included. If these pass, the sigma-unit terms lose at most one logarithmic factor and the squared formal logarithms lose at most \(2\lfloor\log_p(N+1)\rfloor\), yielding the target all-order estimate. Full derivation and reproducible finite-field script are in [docs/34](34_elliptic_sigma_local_height_tail.md) and [scripts/check_38_29_quotient_reductions.py](../scripts/check_38_29_quotient_reductions.py).
 
 Method review: this is now the preferred path because it matches the actual elliptic-height decomposition in equation (9), rather than trying to force the whole expression into an abstract Nekovář-height theorem. It is not a metric-driven detour: the finite-field checks establish the exact prime-to-\(p\) hypotheses needed by the sigma identity. Do not generalize to the other seven terminal fibers until the (38,29) alpha and infinity checks are closed.
+
+
+## 7. Exact literature formula now identified (Dec 8, 2026)
+
+Bianchi, §4.1 equation (11), gives exactly the residue-disk identity needed for the local-height summands:
+\[
+\lambda_p(Q)=-\frac{2}{m^2}\log_p\left(
+\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}
+\right),\qquad m\overline Q=O,\quad p\nmid m.
+\]
+The sigma numerator and division polynomial have the same simple zeros, so their quotient extends analytically across the disk. Bianchi's footnote 7 explicitly allows \(m\) to be the order of the reduced point. In the ordinary case \(\sigma_p^{(\gamma)}\) is the Mazur–Tate sigma function for the unit-root splitting. This is a direct statement about the entire local height \(\lambda_p\), not just its formal-group restriction.
+
+The exact \((38,29)\) residue-order enumeration therefore supplies the prime-to-\(p\) multiplication indices required by this theorem on every finite disk: \(m=2\) at 11, and \(m=2,4\) at 13. The remaining coefficient estimate is then the sum of (i) one logarithm of an integral unit for each local-height summand, and (ii) the two squared formal-logarithm terms with prefactors \(\alpha_{UV},\alpha_{UW}\). The sufficient scalar condition remains \(v_p(\alpha_i)\ge-4\). The sigma formula does not remove the need to verify these global rank-one scalars.
+
+The eight infinity points are not covered by the finite residue-disk formula with a finite elliptic point; their local-height difference is handled by the formal-parameter ratio in docs/34. See docs/34 §7 for the normalization and integrality caveats.
