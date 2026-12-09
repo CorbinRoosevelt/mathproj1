@@ -425,3 +425,26 @@ Sources:
 5. **Keep bounded fibers and (p^2q) body-diagonal orbits as supporting tracks**, with their precise unresolved frontiers.
 
 The final search did not find a valid global proof. It did find a better-defined route through Sharipov's third polynomial and a purported global Lean proof whose source code makes its missing hypotheses explicit.
+
+
+### 10.8 New result: a rational-root-specific modular sieve (2026-12-09)
+
+A more direct target than intersecting the 12 PCP-compatible factorization patterns is available: a hypothetical cuboid gives a **rational root** of Sharipov's degree-12 polynomial. Since the polynomial is monic with integer coefficients, that root is an integer, and it remains a linear factor modulo every prime.
+
+Sharipov's Theorem 4.1 in [arXiv:1108.5348](https://arxiv.org/abs/1108.5348) says a perfect cuboid exists iff there are positive coprime integers (a,b,u) and rational t with t>a,b,u, (a+t)(b+t)>2t², and P_{a,b,u}(t)=0. The polynomial is exactly the third cuboid polynomial in the yachi Lean project with its third parameter c=u. The parameters are not the cuboid edges.
+
+I therefore computed, for each prime p, the exact number of triples (a,b,u) in F_p³ for which P_{a,b,u}(T) has at least one root in F_p. Because P is even, write A=a², B=b², C=u² and test the sextic f_{A,B,C}(x²). The script THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py performs exact finite enumeration using only the Python standard library, weighting square classes by their exact numbers of preimages.
+
+For p=13,17,...,79, the local root-allowing counts agree exactly with a separate extraction from the existing Lean factorization tables: a degree-one divisor is possible exactly when the certified factor-degree subset-sum set contains 1. The direct evaluation also reproduces the existing many-prime irreducibility coverage (94.7727673507%) when the full subset-sum sets, rather than just degree 1, are intersected. Additional direct exhaustive root tests were made at p=7,11,83,89,97,101,103,107,109,113,127; these additional counts are exact computations but are not yet Lean-kernel certificates.
+
+Across all primes p≤127, the CRT density of parameter triples surviving every root-possible test is exactly
+[
+rac{249363848231057807818302960922816129435827070560709028268171008792869695887107962896293214079028125}{319146931220057756409311612904875455466584771988968236005754779580884490194584013578152376734515840932067389}
+]
+which is approximately 7.81344966337356×10⁻¹⁰ of all residue triples (about 0.0000000781345% survive; 99.9999999218655% are eliminated). For only the 17 Lean-table primes 13≤p≤79, the survival density is approximately 2.92109090416057×10⁻⁶.
+
+This is a strong necessary condition, **not a proof**: every local allowed set is nonempty, so the CRT survivor set is nonempty and has positive density. A concrete coprime, positive, pairwise-distinct, non-exceptional triple (7,280,285) passes all 17 tests for 13≤p≤79; it also admits t=293 under Sharipov's inequalities, but P_{7,280,285}(t) is nonzero for all admissible integer t=286,...,293. Thus the sieve does not itself produce a cuboid.
+
+The formal route is now clearer than the previous 12-pattern intersection: use natDegree_mem_lookupSums with the monic linear divisor X-C(t). Any integer root forces 1 into every prime's lookupSums; if one table omits 1, there is no rational root. Package this as a root-specific Lean Boolean check, then add small kernel-checkable tables for selected extra primes and combine the resulting thin residue restriction with Sharipov's inequalities and other Diophantine constraints.
+
+Detailed derivation, local counts, exact CRT fraction, caveats, and formalization plan: [THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md](THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md). The computation is reproduced by [THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py](THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py).
