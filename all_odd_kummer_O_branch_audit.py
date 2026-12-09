@@ -21,6 +21,7 @@ def unique_minimum(values):
 def audit_valuation_box(bound=31):
     odd_nonzero = [0] + [n for n in range(-bound, bound + 1) if n % 2]
     checked = 0
+    excluded_two_nonzero = 0
     surviving_even_sum = []
 
     for e in product(odd_nonzero, repeat=3):
@@ -42,12 +43,13 @@ def audit_valuation_box(bound=31):
             # strictly positive if both are positive, otherwise negative.
             assert m != 0
             assert (m > 0) == all(x >= 0 for x in e)
-            raise AssertionError(f"two nonzero valuations should be excluded: {e}")
+            excluded_two_nonzero += 1
+            continue
 
         assert nz == 0
         surviving_even_sum.append(e)
 
-    return checked, len(surviving_even_sum)
+    return checked, excluded_two_nonzero, len(surviving_even_sum)
 
 
 def audit_sign_residues(prime_bound=97):
@@ -66,10 +68,11 @@ def audit_sign_residues(prime_bound=97):
 
 
 if __name__ == "__main__":
-    valuations, surviving = audit_valuation_box()
+    valuations, excluded, surviving = audit_valuation_box()
     prime_count, sign_checks = audit_sign_residues()
     print(f"Parity-compatible valuation triples checked: {valuations}")
-    print(f"Survivors: {surviving} (the all-zero triple only)")
+    print(f"Two-nonzero patterns excluded by a unique nonzero minimum: {excluded}")
+    print(f"Survivors after local compatibility: {surviving} (the all-zero triple only)")
     print(f"Odd primes checked: {prime_count}")
     print(f"Sign triples checked: {sign_checks}")
     print("All finite consistency checks passed.")
