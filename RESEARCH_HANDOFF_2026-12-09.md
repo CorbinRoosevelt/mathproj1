@@ -1063,11 +1063,12 @@ The 3-adic asymmetry note is retained as a **strict local necessary condition** 
 
 `RESEARCH_PROTOCOL.md` is now the governing procedure. The README links it. The default global target is the unrestricted common-hypotenuse system, retaining all three face triples, all three pairwise-coprime scale factors, the residual factor, and every equal-valuation case. The immediate mathematical bottleneck remains coupling the three cross-face Pythagorean equations with the Euclidean parameter identities. Rank-two Kummer work is parallel; rank three remains separate and open. The fixed-prime third-polynomial sieve cannot be completed merely by adding more primes (see §43), and the quarter-triangle branch remains conditional (see §45).
 
-### Verification debt explicitly carried forward
+### Verification status after the procedure correction
 
-- Run `torsion_t_branch_3adic_asymmetry_audit.py` and check its output against the proof note.
-- Run `torsion_t_branch_real_component_audit.py` after its assertion correction; do not describe it as passed until it has actually passed.
-- Perform a targeted literature search for the 3-adic asymmetry statement before any novelty language is used.
-- Do not continue this local branch unless it combines with global denominator/height information or eliminates a genuine case.
+The exact source contents of both `torsion_t_branch_3adic_asymmetry_audit.py` and the corrected `torsion_t_branch_real_component_audit.py` were executed in a fresh Python kernel after being fetched from this branch. Both passed:
+- the 3-adic examples satisfy exact rational compatibility, even valuations and square unit residues for the individual curve terms and the three product squareclasses;
+- the real-component audit's polynomial identities, halving quartic identity, mod-7 nonroot check, nonsingular specialization discriminant factorization, and endpoint inequality all passed.
+
+This is an execution of the fetched source contents, not an independent Magma/Sage/Lean verification of the mathematical proofs. The 3-adic asymmetry still has no targeted prior-art search, so no novelty claim is warranted. Do not continue this local branch unless it combines with global denominator/height information or eliminates a genuine case.
 
 No complete proof has been obtained. This section records a process correction, not mathematical progress toward nonexistence.
