@@ -74,7 +74,7 @@ if __name__ == "__main__":
     valuations, excluded, surviving = audit_valuation_box()
     prime_count, sign_checks = audit_sign_residues()
     print(f"Parity-compatible valuation triples checked: {valuations}")
-    print(f"Two-nonzero patterns excluded by a unique nonzero minimum: {excluded}")
+    print(f"Two-nonzero patterns excluded by the valuation test: {excluded}")
     print(f"Survivors after local compatibility: {surviving} (the all-zero triple only)")
     print(f"Odd primes checked: {prime_count}")
     print(f"Sign triples checked: {sign_checks}")
