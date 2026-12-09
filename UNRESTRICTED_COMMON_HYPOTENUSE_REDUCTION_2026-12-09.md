@@ -464,3 +464,42 @@ Thus exactly one of the two prime-ideal evaluations of \(T_y\) vanishes modulo \
 **What this does and does not establish.** This is a genuine cross-face compatibility check: it identifies the Gaussian orientation of the two triples not supported on \(h_x\) in terms of the signs in the three face congruences. But it gives no contradiction. All four choices of \((\varepsilon,\kappa)\) are algebraically allowed, and the lower bound \(2\delta\) on the vanishing evaluations is compatible with their total valuation \(2e\) because \(\delta\leq e\). In particular, this local calculation does not prove that the Gaussian orientations at different primes are globally incompatible.
 
 The useful next question is whether the sign choices can be lifted coherently beyond \(p^{2\delta}\) while satisfying the exact integer equations, not merely their reductions. Any claimed obstruction must use more than the first Hensel-level sign information recorded here.
+
+
+## 16. Literature audit: the Gaussian/common-hypotenuse route is already developed
+
+A literature search on 2026-12-09 found a close and substantially more developed public research line. This changes the priority of the present investigation.
+
+### 16.1 Direct overlap: common hypotenuse, Gaussian prime states, and 2-adic gates
+
+The November 2026 manuscript *Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of \(p^2q\)* explicitly uses the same structural reformulation: the three edges and three face diagonals are six legs of right triangles with common hypotenuse \(g\), and the three even legs themselves form a Pythagorean triple. It writes the prime factors as Gaussian splits \(p_i=\pi_i\bar\pi_i\), encodes representations by Gaussian divisors, and reduces the \(g=p^2q\) case to seven even-leg states and 105 possible internal Pythagorean relations. Conjugation of a Gaussian prime pairs the relations into 57 orbits.
+
+Its §5.3 proves a detailed 2-adic valuation lemma for those seven Gaussian even-leg states and uses it to eliminate 20 additional orbits. The paper reports 35 of 57 orbits closed and 22 still open. It expressly does **not** claim that \(p^2q\) is impossible or that the unrestricted perfect-cuboid problem is solved.
+
+This is very close to the direction pursued in §§10, 12 and 15 here. In particular:
+- the Gaussian-prime allocation viewpoint is not new;
+- the common-hypotenuse/internal-even-leg Pythagorean relation is not new;
+- deriving 2-adic restrictions on the even legs and using them to filter candidate Pythagorean relations is not new;
+- the explicit local sign congruences in §15 are a local reformulation of the same compatibility problem, not a demonstrated new obstruction.
+
+The cited manuscript distinguishes the original research programme from a subsequent recomputation. Its authorship/contribution statement attributes the seven-state system and 2-adic gate to the programme, and the orbit-by-orbit checking/corrections to the recomputation. The public page reports that the 22 remaining \(p^2q\) orbits are an exact open frontier for that case.
+
+### 16.2 A related higher-multiplicity family
+
+A public 21 November 2026 package, *Perfect Cuboid × PITC — R19*, addresses the selected family \(g=p^2q^2\). Its summary reports 12 Gaussian even-leg states, 660 directed Pythagorean relations, 344 conjugacy orbits and 179 full classes. It reports eliminating 159 classes through prime-valuation and 2-adic gates, while the remaining 20 classes inherit descent claims from earlier rounds. The package explicitly says it does not establish the unrestricted problem and that the 179/179 subfamily claim is still a proof candidate requiring full mathematical review. The hosting page further says it has not itself rerun or reviewed the package.
+
+This is evidence that the same general Gaussian-state/valuation programme has been extended beyond \(p^2q\), but its stated verification boundary must be respected.
+
+### 16.3 Other relevant literature
+
+- W. J. A. Colman's 1994 paper, *A Perfect Cuboid in Gaussian Integers*, constructs perfect cuboids over Gaussian integers. It is an early use of Gaussian-integer parametrization in a related setting, but it is not a proof about positive integer perfect cuboids and does not appear to contain the present common-hypotenuse prime-allocation descent.
+- Chris Busenhart, Lorenz Halbeisen, Norbert Hungerbühler and Oliver Riesen (2021), *On primitive solutions of the Diophantine equation \(x^2+y^2=M\)*, gives explicit Gaussian-integer formulas for primitive representations when \(M\) is a product of powers of primes congruent to 1 modulo 4. This is background for the Gaussian representation step, not a cuboid compatibility theorem.
+- Stéphane Yelle's February 2026 arXiv preprint, *An Elementary Obstruction to the Existence of a Perfect Cuboid*, studies common-face gluing through triangular remainders and divisibility propagation, explicitly avoiding Gaussian factorization. Its abstract may sound stronger, but the text says it is exploratory and does not claim a definitive impossibility result; its conclusion is limited to the gluing strategies analyzed. It is a distinct formulation of the compatibility problem, not an established solution.
+
+### 16.4 Research decision
+
+Do not continue treating the general Gaussian-state framework, common-hypotenuse reduction, or basic 2-adic even-leg gate as a fresh route. The public \(p^2q\) manuscript already develops these in much greater depth and leaves 22 explicit orbits unresolved; the \(p^2q^2\) package pushes a similar programme further, with stated proof-boundary caveats.
+
+The only potentially distinct part of our recent work is the particular scale-factor formulation \(D=h_0h_xh_yh_z\), its pairwise-coprime edge support, and the complementary local valuation split when \(p\mid h_x\) and \(p\mid h_0\). The literature search above does not establish that this exact bookkeeping is absent from the programme's source packages; absence from the summaries is not evidence of novelty. Before investing further, compare these formulas directly with the programme's underlying packages. If they translate into its existing seven-state orbits without adding a stronger invariant, stop this line rather than duplicate it.
+
+**Status:** literature overlap established; novelty of the scale-factor refinement unestablished; no new global theorem obtained.
