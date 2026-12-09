@@ -1,0 +1,50 @@
+{
+  "E_Z_ainvs": [
+    0,
+    1572824296131841,
+    0,
+    618359298485483766127656960000,
+    0
+  ],
+  "UVW": [
+    5311,
+    5280,
+    7489
+  ],
+  "candidate_R": "4583287289856000",
+  "candidate_t2": "11615439",
+  "candidate_t2_factor": "3 * 11 * 47 * 7489",
+  "candidate_t2_is_square": false,
+  "explicit_torsion_points": 16,
+  "m": 80,
+  "map_identity_checked": true,
+  "n": 33,
+  "order2_x": [
+    "-795619109571841",
+    "-777205186560000",
+    "0"
+  ],
+  "order4_x": [
+    "-786358250726400",
+    "786358250726400"
+  ],
+  "order8_x": [
+    "-792895420416000",
+    "-779874977914560",
+    "134916111380160",
+    "4583287289856000"
+  ],
+  "order8_x_above_threshold": [
+    "4583287289856000"
+  ],
+  "rank_call_made": false,
+  "status": "CONDITIONAL_MAP_LIFT_AFTER_MAGMA_RANKBOUND_0",
+  "target": "CA_80_33_E_Z",
+  "threshold_R": "786358250726400",
+  "torsion_order_census": {
+    "1": 1,
+    "2": 3,
+    "4": 4,
+    "8": 8
+  }
+}

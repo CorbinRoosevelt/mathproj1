@@ -1,0 +1,217 @@
+{
+  "utc": "2026-09-08T17:27:40.510893+00:00",
+  "symbolic_explicit_half_map": "PASS",
+  "root_certificate_sha256": "d0edb17e67c4f884b1ce1a9a688d5888b11ba03442e04431e2fa637d4a9828e3",
+  "independent_certificate_sha256": "fe666a72c8bb2445499b693bac1b770683d3c2dd07142626389a82e06753d822",
+  "count": 23,
+  "checks": [
+    {
+      "fiber": [
+        19,
+        16
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        76,
+        5
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        56,
+        9
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        56,
+        11
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        88,
+        9
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        48,
+        31
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        49,
+        30
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        44,
+        39
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        80,
+        17
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        42,
+        23
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        53,
+        40
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        84,
+        41
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        71,
+        44
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        58,
+        7
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        76,
+        59
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        72,
+        55
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        69,
+        40
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        96,
+        31
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        89,
+        72
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        96,
+        65
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        94,
+        25
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        82,
+        23
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    },
+    {
+      "fiber": [
+        85,
+        44
+      ],
+      "intervals_positive_and_overlap": true,
+      "torsion_reduction_gcd": 8,
+      "root_adjudication": "PASS"
+    }
+  ],
+  "status": "PASS_FOR_UNCONDITIONAL_UPGRADE"
+}

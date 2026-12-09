@@ -1,0 +1,47 @@
+{
+  "status": "PASS_UNCONDITIONAL_CLOSURE",
+  "fiber": [
+    94,
+    93
+  ],
+  "conditional_assumptions": [],
+  "software_sage": "10.9",
+  "rank_upper_bound": 0,
+  "rank_provenance": "Magma V2.29-10 higher 2-power isogeny descent; independent fresh replay",
+  "independent_auditors": [
+    "magma_adversary",
+    "model_paper"
+  ],
+  "root_checks": {
+    "master_tuple_map": true,
+    "positive_three_square_map": true,
+    "pairing_kernel_dimensions": [
+      0,
+      2
+    ],
+    "torsion_points_checked": 16,
+    "good_prime_counts": [
+      [
+        19,
+        16
+      ],
+      [
+        23,
+        32
+      ]
+    ],
+    "torsion_order_upper_bound": 16,
+    "positive_candidates": 2,
+    "candidate_t_squared": "1626105",
+    "odd_3_adic_valuation": 1
+  },
+  "hashes": {
+    "agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.m": "c73a63680b20647c059193e6e6da599ab7381cd7788e91e9fa51e0689ab37134",
+    "agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.txt": "ce98ff451a35396b17e943a03d893062c8f8629624ada4a9bbb44b9e85288e8c",
+    "agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908_metadata.json": "33668bdb9705467d72ba9e13106157d4f4a0acf32290d194ec076595c36b5d70",
+    "agents/magma_higher_descent/E_Z94_93.txt": "f57d0eda57fb37ed92654dad34429f5e2372a68c3273ca3561632419e792ed02",
+    "agents/model_paper/positive3_rankzero_94_93_audit.json": "59853c2e8641b6fba841e92d5594daccfbb5563d3114fb5b3aa383f30065e1b2",
+    "scripts/adjudicate_94_93.py": "bd8a40b137536ec0a316186b88a851ec2a5f7c89757167fa545fe83d34097dc2"
+  },
+  "utc": "2026-09-08T18:19:23.535766+00:00"
+}
