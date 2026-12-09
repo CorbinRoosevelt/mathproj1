@@ -15,6 +15,10 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
+**Current strategic direction:** the main line has shifted to the global congruent-number compatibility surface in `DIRECTION_REVIEW_2026-12-09.md`. This decision follows the 2026 Asiryan fixed-invariant finiteness/weighted-density results and the Stoll–Testa global surface geometry. The fixed-(m,n) 2-Selmer work is retained as a supporting branch, not the main proof strategy.
+
+See the expanded [literature and direction review](DIRECTION_REVIEW_2026-12-09.md).
+
 A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
 
 The current mathematical research state, literature audit, explicit local Kummer-image calculations, open tasks, and retracted exploratory claims are recorded in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md). Start there when continuing the project.
