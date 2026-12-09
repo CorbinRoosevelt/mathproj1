@@ -499,3 +499,17 @@ Prior-art clarification for the genus-five rank lower bound: Stoll, “Diagonal 
 
 
 A further prior-art search found yachi/lean-playground (public GitHub repository). Commit d83f0c5071c4c89dbffae8e82c6f938420d0bbaf dated 2026-10-28 adds LeanPlayground/PerfectCuboid/Kubert.lean: it identifies the fifth quotient \(E''=(X+V^2W^2)(X+U^2W^2)(X+U^2V^2)\) with Kubert's \(C_2\times C_8\) family, explicitly lists its 16 torsion points, and proves that no torsion point with \(X>0\) has \(X+U^2V^2\) square. This is the same cuboid-specific non-torsion fact as the \(E_B\) projection after translation. The same repository's FermatTriangle.lean gives a Lean proof of Fermat's right-triangle square-area theorem and the corollary that \(a^2+b^2\) and \(a^2-b^2\) cannot both be squares. These are public, machine-checkable prior-art artifacts (not a peer-reviewed paper); we have inspected the source but not independently run the build. Therefore the fifth-factor torsion classification/non-torsion argument is not novel here. The remaining possible new statement is a uniform rank-five lower bound for every nondegenerate rational point on this particular genus-five curve, which should be compared against Stoll's “usually rank five” discussion and the full Cipollini companion package before any novelty claim.
+
+
+### Naskręcki–Verzobio: precise scope of the division-polynomial valuation theorem (Dec 8, 2026)
+
+Naskręcki and Verzobio, “Common valuations of division polynomials,” *Proceedings of the Royal Society of Edinburgh A* 155 (2025), 1646–1660, DOI 10.1017/prm.2024.7, Theorem 1.1, prove that for a minimal model and a point singular modulo a discrete valuation \(v\),
+\[
+k_{v,n}:=\min\{v(\psi_n(P)^2),v(\phi_n(P))\}
+=n^2c_v(P)-c_v(nP),
+\]
+with the nonsingular-reduction formula \(k_{v,n}=\min\{0,n^2v(x(P))\}\). Their Lemma 3.3 gives
+\[
+\widehat\lambda_v(nP)=n^2\widehat\lambda_v(P)+v(\psi_n(P))-\frac{n^2-1}{12}v(\Delta)
+\]
+when \(nP\ne O\). This is directly relevant background for the division-polynomial/local-height part of Cipollini's p-adic height argument. It is not, without an additional analytic argument, a theorem bounding Taylor coefficients of a varying point \(P(T)\) uniformly on p-adic charts. Do not cite it as if it alone proves the all-order coefficient estimate in arXiv:2609.14526v1. The precise distinction and audit checklist are recorded in docs/31.
