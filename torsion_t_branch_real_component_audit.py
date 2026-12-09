@@ -61,7 +61,7 @@ assert all(value != 0 for value in values_mod_7)
 g1 = sp.expand(g.subs(k, 1))
 Q1x, Q1y = 20, -132
 assert Q1y**2 == g1.subs(X, Q1x)
-disc1 = sp.discriminant(g1, X)
+disc1 = 16*sp.discriminant(g1, X)  # elliptic discriminant is 16 times cubic discriminant
 assert sp.factorint(abs(int(disc1))) == {2: 12, 3: 3, 73: 1}
 
 # The admissible interval endpoint is below 2/25, and the discriminant
