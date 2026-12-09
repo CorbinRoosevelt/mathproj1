@@ -1283,3 +1283,17 @@ With \(u=x/y\), the first sign gives \(u^2-u+1=0\), hence \(u\) has exact order 
 \boxed{p\mid\gcd(s,t)\Longrightarrow p\equiv1\pmod{12}.}
 \]
 This is a stronger local restriction on the unresolved overlap, not a proof that the overlap vanishes.
+
+
+## §54. Additional p-adic conditions at shared primes
+
+For \(p\mid\gcd(s,t)\), let \(a=v_p(s)\), \(b=v_p(t)\). Then
+\[
+v_p(r^2+k)=b+2a,
+\]
+so \(-k\) is a nonzero square modulo p. Since §53 gives \(p\equiv1\pmod{12}\), \(-1\) is also a square, and hence \((k/p)=1\). The full local package is
+\[
+p\equiv1\pmod{12},\quad (k/p)=1,\quad
+p^{2a}\mid S,\quad p^b\mid Q,\quad p^{b+2a}\mid r^2+k.
+\]
+This remains compatible local data, not an obstruction.
