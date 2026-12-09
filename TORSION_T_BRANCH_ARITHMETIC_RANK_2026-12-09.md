@@ -102,7 +102,7 @@ The full absolute Galois action need not be computed: the fixed-space bound from
 
 ## 5. Reproducibility
 
-The companion script torsion_t_branch_galois_action.py verifies by exact rational-function arithmetic that:
+The companion script `torsion_t_branch_galois_action.py` verifies by exact rational-function arithmetic that:
 1. \(P\) lies on the displayed curve;
 2. \(\bar P=-P-3Q\);
 3. \(2P+3Q\) has the displayed coordinates.
