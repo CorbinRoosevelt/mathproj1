@@ -103,22 +103,19 @@ Equivalently, if (M) denotes the odd part of (N), the condition at all odd prime
 M\equiv1\text{ or }7\pmod8.
 \]
 
-## 4. Combining with the established congruent-number restriction
+## 4. What the rank theorem does not add
 
-A positive cuboid configuration gives (\operatorname{rank}E_N(\mathbb Q)\ge2), by Asiryan's rank theorem. In particular, (N) is a squarefree congruent number. The classical congruent-number congruence restriction is
-\[
-N\equiv5,6,\text{ or }7\pmod8.
-\]
-Combining this with (M\equiv1\text{ or }7\pmod8) sharpens the all-odd (T_0=O) branch to
-\[
-\boxed{\operatorname{oddpart}(N)\equiv7\pmod8.}
-\]
+The rank-at-least-two theorem implies that (N) is a congruent number, but it does **not** imply (N\equiv5,6,7\pmod8). Those three residue classes are not a necessary condition for congruence: for example, (34\equiv2\pmod8) is a squarefree congruent number (see the standard congruent-number discussion in Milne's *Elliptic Curves*, Chapter 15).
 
-Indeed:
-- if (N) is odd, then (N=M\in\{5,7\}\pmod8), so (M\equiv7\pmod8);
-- if (N=2M) is even, then (N\equiv6\pmod8), so (M\equiv3\pmod4); together with (M\equiv1\text{ or }7\pmod8), this gives (M\equiv7\pmod8).
-
-So the all-odd (T_0=O) branch can occur only when the odd part of the squarefree cuboid invariant is (7\pmod8), and every odd prime factor of that invariant is (1) or (7\pmod8).
+Accordingly, no further restriction on the residue class of the odd part follows merely by intersecting the conic condition with a supposed (5,6,7\pmod8) rule. The valid conclusion from this argument is exactly:
+[
+\boxed{p\mid N,\ p\text{ odd}\implies p\equiv1\text{ or }7\pmod8,}
+]
+or equivalently
+[
+\boxed{\operatorname{oddpart}(N)\equiv1\text{ or }7\pmod8.}
+]
+Do not strengthen this to odd part (7\pmod8) without an additional theorem.
 
 ## 5. The other all-odd branch
 
