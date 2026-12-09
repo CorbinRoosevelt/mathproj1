@@ -1245,3 +1245,28 @@ From §50 and \(r^2+k=t s^2\), one also gets
 \gcd(t,k)=\gcd(t,r^2-k)=1.
 \]
 For the first identity, a common prime divisor of t and k would divide r², contradicting \(\gcd(t,r)=1\). For the second, a common prime divisor of t and r²−k also divides r²+k, hence 2r²; since t is odd and coprime to r, this is impossible. Thus t is coprime to \(r k(r^2-k)h\). This remains a necessary-condition package, not an obstruction; primes common to t and s remain possible.
+
+
+## §52. Quartic support for primes shared by s and t (2026-12-09)
+
+The residual overlap \(\gcd(s,t)\) has a stronger exact constraint. With
+\[
+r^2+k=ts^2,\quad Q=th^2,\quad S=(r^2-k)s^2,
+\]
+we have \(\gcd(t,r^2-k)=\gcd(t,h)=1\). The identity
+\[
+F(x,y):=x^4+x^2y^2+y^4=Q+S(x^2+y^2)
+\]
+therefore yields, prime by prime,
+\[
+\boxed{\gcd(s^2,t)\mid F(x,y).}
+\]
+Indeed, for \(p\mid\gcd(s^2,t)\), if \(a=v_p(s)\) and \(b=v_p(t)\), then \(v_p(S)=2a\), \(v_p(Q)=b\), and hence \(v_p(F)\geq\min(2a,b)\).
+
+The factorization
+\[
+F(x,y)=(x^2+xy+y^2)(x^2-xy+y^2)
+\]
+shows that each prime in this overlap is allocated to one of the two Eisenstein norm factors. From the preceding modular argument, every such prime is \(1\pmod3\), and it is coprime to \(xyz\); hence it cannot divide both factors, whose difference is \(2xy\).
+
+This sharpens the remaining overlap condition but does not prove \(\gcd(s,t)=1\). It is a divisor constraint, not a contradiction.
