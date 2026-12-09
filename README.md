@@ -15,11 +15,11 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
-**Current strategic direction:** work on the global congruent-number configuration and its rank-two Kummer constraints. The detailed next-step program, including newly found Lean formalization prior art and the quarter-abscissa reduction, is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md). The broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
+**Current strategic direction:** work on the global congruent-number configuration and its rank-two Kummer constraints. The rank-two relation and all seven parity patterns are audited in [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md); the earlier formalization/quarter-abscissa context is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md). The broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
 
 A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
 
-The current mathematical research state, literature audit, explicit local Kummer-image calculations, open tasks, and retracted exploratory claims are recorded in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md). Start there when continuing the project.
+The current mathematical research state, literature audit, explicit local Kummer-image calculations, open tasks, and retracted exploratory claims are recorded in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md). The latest full rank-two parity audit is linked above. Start there when continuing the project.
 
 The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](local_2selmer_experiment.py); its assumptions and sample outputs are documented in the research handoff. It is not an independently verified proof certificate.
 
