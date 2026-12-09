@@ -84,50 +84,52 @@ Do not spend the next iteration on more coefficient bounds. First locate and aud
 If the package remains inaccessible, do not speculate about its contents. Record the precise missing artifacts and pursue a mathematically independent reconstruction of the descent map only if its definition is recoverable from the paper and cited literature. Otherwise, the honest status remains unresolved pending those artifacts.
 
 
-## New structural reconstruction: why “five” may refer to five elliptic factors
+## New structural reconstruction: a five-elliptic-factor isogeny
 
 The pinned source explicitly defines
-\[
-C:\quad y_U^2=T^2+U^2,\quad y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
-\]
-Let \(G\cong(\mathbb Z/2)^3\) act by independent sign changes of \(y_U,y_V,y_W\). The quotient by the subgroup preserving the product character has function field
-\[
-D:\quad z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2),
-\qquad z=y_Uy_Vy_W.
-\]
-This is a genus-two curve: its degree-two map to the \(T\)-line is branched at the six distinct values \(\pm iU,\pm iV,\pm iW\).
+\\[
+C:\\quad y_U^2=T^2+U^2,\\quad y_V^2=T^2+V^2,\\quad y_W^2=T^2+W^2.
+\\]
+Assume, as in the admissible fibers, that U,V,W are nonzero and pairwise distinct. The group
+\\[
+G\\cong(\\mathbb Z/2)^3
+\\]
+acts by independent sign changes of y_U,y_V,y_W. For each nonempty subset S of {U,V,W}, the quotient by the kernel of the character that changes the sign of the product y_S=\\prod_{i\\in S}y_i has function field
+\\[
+\\mathbb Q(T,y_S),\\qquad y_S^2=\\prod_{i\\in S}(T^2+i^2).
+\\]
+For |S|=1 this quotient has genus zero; for |S|=2 it has genus one; for S={U,V,W} it has genus two. The seven nontrivial characters therefore contribute three genus-one factors, one genus-two factor, and three genus-zero factors. The group-algebra character decomposition (equivalently, the standard isogeny decomposition for this (Z/2)^3-cover) yields
+\\[
+\\operatorname{Jac}(C)\\sim E_{UV}\\times E_{UW}\\times E_{VW}\\times\\operatorname{Jac}(D)
+\\]
+over Q, where
+\\[
+D:\\quad z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2),\\qquad z=y_Uy_Vy_W.
+\\]
+The curve D is genus two, since its degree-two map to the T-line is branched at the six distinct values ±iU, ±iV, ±iW.
 
-The three pair-product characters give the three displayed elliptic quotients
-\[
-E_{UV},\quad E_{UW},\quad E_{VW},
-\]
-with maps of the form \((T,y_i,y_j)\mapsto (X,Y)=(T^2,T y_i y_j)\), as in the paper.
+The genus-two quotient D has two elliptic quotients:
+- Under (T,z)↦(-T,z), the invariant coordinates (X,Y)=(T²,z) give
+  \\
+  \\[E_A:\\quad Y^2=(X+U^2)(X+V^2)(X+W^2).\\]
+- Under (T,z)↦(-T,-z), invariant coordinates (X,Y)=(T⁻²,z/T³) give
+  \\
+  \\[E_B:\\quad Y^2=(1+U^2X)(1+V^2X)(1+W^2X).\\]
 
-The genus-two quotient \(D\) has two further elliptic quotients:
-- Under \((T,z)\mapsto(-T,z)\), the invariant coordinates \((X,Y)=(T^2,z)\) give
-  \[
-  E_A:\quad Y^2=(X+U^2)(X+V^2)(X+W^2),
-  \]
-  which is the fourth quotient explicitly displayed in the paper.
-- Under \((T,z)\mapsto(-T,-z)\), invariant coordinates \((X,Y)=(T^{-2},z/T^3)\) give
-  \[
-  E_B:\quad Y^2=(1+U^2X)(1+V^2X)(1+W^2X).
-  \]
-  This is a fifth elliptic quotient, not displayed in the main manuscript.
+Both are nonsingular genus-one curves for pairwise distinct nonzero U,V,W. The two involutions are distinct non-hyperelliptic involutions; their quotient maps induce an isogeny
+\\[
+\\operatorname{Jac}(D)\\sim E_A\\times E_B
+\\]
+over Q. Combining the decompositions gives
+\\[
+\\boxed{\\operatorname{Jac}(C)\\sim E_{UV}\\times E_{UW}\\times E_{VW}\\times E_A\\times E_B.}
+\\]
+This is dimensionally consistent: 1+1+1+1+1=5=genus(C). The three pair quotients have models E_ij:Y²=X(X+d_i²)(X+d_j²), as in the paper; E_A is the fourth simple elliptic quotient explicitly displayed there; E_B is a fifth elliptic quotient derived from the genus-two product quotient.
 
-The standard character/idempotent decomposition for this abelian cover therefore gives, over \(\mathbb Q\), an isogeny
-\[
-\operatorname{Jac}(C)\ \sim\ E_{UV}\times E_{UW}\times E_{VW}\times E_A\times E_B.
-\]
-The dimensions check: \(1+1+1+1+1=5=\dim\operatorname{Jac}(C)\). Equivalently, the three pair-character factors contribute genus three, and the product-character genus-two quotient contributes the last two elliptic factors.
+**Primary-source nuance.** The paper itself says that C has “four very simple elliptic quotients” and displays E_UV,E_UW,E_VW,E_A. The full-five 2-descent assertion appears later, after the paper changes to the equivalent four-square coordinate x=T²+W², where x, x−U², x−V², x−W² are squares. Thus the five-factor Jacobian decomposition is a valid independent geometric refinement, but the source does not connect the phrase “full-five” to E_B or to this decomposition. Calling this the intended meaning of “full-five” would be speculation; the earlier wording “plausibly refer” should be read only as a hypothesis, not evidence.
 
-**Audit classification:** independently reconstructed from the curve equations in the pinned primary source; this is a structural isogeny decomposition, not a reconstruction of Cipollini's descent algorithm. It makes “full-five” plausibly refer to a descent that retains all five elliptic factors (or their joint covering data). It does not prove that this is the authors' intended meaning. The paper body never names \(E_B\), never states this five-factor decomposition, and never defines a Selmer group attached to it.
+**Audit classification:** independently reconstructed geometric isogeny decomposition from the source's curve equations; not a reconstruction of Cipollini's descent algorithm. The main paper does not name E_B, state the five-factor decomposition, or define a Selmer group attached to it.
 
-Important caution: even if the Jacobian is isogenous to a product of five elliptic curves, five independent elliptic 2-Selmer computations do **not** automatically constitute a full 2-descent on \(\operatorname{Jac}(C)\). The isogeny kernel, its 2-primary structure, and the compatibility/gluing conditions between factor classes must be accounted for. A product-level calculation that omits those data can overcount or undercount the actual covering classes.
+Even if the Jacobian is isogenous to a product of five elliptic curves, five independent elliptic 2-Selmer computations do **not** automatically constitute a full 2-descent on Jac(C). The isogeny kernel, its 2-primary structure, and compatibility/gluing conditions between factor classes must be accounted for. A product-level calculation that omits those data can overcount or undercount the actual covering classes.
 
-This narrows the audit question but does not close it. The companion specification must identify whether the descent is:
-1. a 2-descent on \(\operatorname{Jac}(C)\) with the five-factor isogeny used as a computational decomposition;
-2. a joint descent on the five elliptic quotient maps, including their compatibility relations; or
-3. another five-square/five-cover construction.
-
-Until the exact descent map and Selmer conditions are recovered, “full-five” remains a label rather than a reproducible mathematical definition.
+The companion specification must identify the actual descent object/map and say whether the five-factor decomposition is used, how its isogeny kernel and gluing are handled, or whether “full-five” refers to another construction. Until that is recovered, “full-five” remains a label rather than a reproducible mathematical definition.
