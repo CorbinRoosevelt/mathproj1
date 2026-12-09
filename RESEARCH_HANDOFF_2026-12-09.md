@@ -797,3 +797,21 @@ See [EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md](EXTERNAL_FIBER_DESCENT_AUDIT_20
 ## 26. Clarification of external descent hypotheses
 
 The external `FiberList.lean` README contains the sentence that the descent can only work on a pair whose curve has rank zero and (Sha[2]=0). However, the actual generic theorem `Descent.not_isSol` assumes only the elementary pair data and a finite `Covered` certificate; it has no rank or (Sha) hypothesis. `FiberDescent.lean` likewise says PARI/GP ranks only motivate the search and are not proof dependencies. Therefore the 91 Lean fiber theorems are unconditional as stated, with kernel-replayed finite certificates. Rank/Sha calculations are selection heuristics, not theorem hypotheses. The external README wording is imprecise/inconsistent; see §5 of `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md`.
+
+
+## 27. Broad GitHub project sweep (2026-12-09)
+
+See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md) for a detailed source audit of `yachi/lean-playground`, `Kantharr/PerfectCuboidResearch`, `weiqi-kids/perfect-cuboid-problem`, Michael Stoll's Lean elliptic-curve library, and several computational/formal projects.
+
+The most important new direction is Kantharr/PerfectCuboidResearch's three-parameter reduction. In its formalized normal form, a hypothetical cuboid yields odd (x>y>z>0), (m=xyz), (S=x^2+y^2-z^2), (Q=x^2z^2+y^2z^2-x^2y^2), and
+[
+R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2,quad
+0<\kappa<m,quad A^2(m-\kappa)=mS,quad Q>0.
+]
+The subfamily (y^2=xz) is eliminated by an elementary infinite descent in its Lean source. The remaining product-only branch (y^2\ne xz) is searched via squarefree kernel decomposition and elliptic fibers, but remains open. The associated paper is described as not yet submitted and is not present in the repository; audit the formal source and converse theorem independently before relying on every paper-level claim.
+
+The yachi project contributes 91 finite fiber certificates, rank-one/Kummer and quarter-triangle formalizations, prime-power and prime-support restrictions, and the fifth elliptic quotient (E''). Our three small Selmer candidates are already among the 91. Michael Stoll's separate Lean library provides a potentially useful sorry-free formal foundation for general Mordell–Weil/2-descent/local Selmer theory.
+
+The weiqi-kids archive independently confirms two strategic warnings: its Pick 9 report finds rank-three fibers, so no uniform rank-(le2) assumption is tenable; its consolidated status retracts a false Pila–Zannier finiteness inference. Its 4-descent and height-bound notes also clearly label unresolved/conditional steps.
+
+**Revised priority:** reconstruct and audit the three-parameter product-only reduction and its exact converse, then seek uniform restrictions on the squarefree kernel triple ((\alpha,\beta,\gamma)) and the bad-prime conditions. Keep formalized fiber descents and the global Kummer route as supporting lines. No complete proof has been found.
