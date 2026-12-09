@@ -304,3 +304,30 @@ The next useful finite data artifact is a single orbit ledger with:
 - independent replay status and unresolved assumptions.
 
 Do not assume that the 22 AMRAL open orbits, the 2,040 master-tuple fibers, and any of the fixed-(p) XDG subfamilies are the same parameter space. Prove the maps between their parameterizations before comparing counts.
+
+
+## 9. Additional cross-check: perfect-cuboid-study mirror and PC–NTC archive
+
+### 9.1 perfect-cuboid-study (AtomGit mirror)
+
+Source: https://gitcode.com/2401_87097737/perfect-cuboid-studperfect-cuboid-studyy
+
+This appears to be the same `perfect-cuboid-study` line already mentioned in the existing GitHub landscape audit (the README is dated 2026-12-04). The newly opened README is unusually explicit about its trust boundary:
+- It says the work is mainly AI-generated (DeepSeek v4.1 flash MAX), the compiler is not a professional mathematician, and the document is not a paper, preprint, or formal proof.
+- Its Condition-D route maps rational points on a three-quadric surface to a family (E_\lambda), claims a structural rank-zero result by 2-descent, then attempts to show all rational torsion points are degenerate.
+- The remaining 8-torsion issue is reduced to an octic factor (O0). The README says the rational-point search up to height 10,000 matches the expected four singular/infinity points, but the Jacobian rank of (O0) has not been rigorously computed. It explicitly says this is strong numerical evidence, not a completed proof.
+- The reported numerical work includes exact Sage `torsion_order` checks for 127,998 parameter values, all with torsion order 8 and no point of order 8, plus finite rational-root searches. These are finite parameter checks; they do not prove the universal absence of 8-torsion.
+
+**Audit conclusion:** this is not a new proof. It is a useful, unusually well-documented example of the exact failure mode to guard against: a universal descent/rank claim followed by finite torsion searches, with the final division-curve Jacobian rank still open. Keep the O0 rank computation as the explicit blocker. Do not promote the 127,998-parameter scan to a universal theorem.
+
+### 9.2 PC–NTC archive (64 rounds, 2026-11-23 to 2026-12-06)
+
+Source: https://amral.evemisslab.com/en/research-packages/pc-ntc/
+
+This is a separate 64-package archive from PITC. Its own page says:
+- R01 is a finite replayable configuration search, not a proof, and has no Lean kernel check;
+- later rounds embed parents and update an exclusion ledger;
+- only five of 64 ZIP packages are downloadable through the site; the other 59 exceed the 5 MiB limit;
+- the site did not rerun the packages, and status/replay labels are inferred rather than reviewed.
+
+The archive is a lead index for finite configuration searches and exclusion ledgers, not an independently validated proof line. Keep it separate from the 123-file crystallization programme and from PITC. If a specific PC–NTC round becomes relevant, inspect its paper, parent chain, code, certificates, and checksums; do not infer correctness from the round number or a claimed replay level.
