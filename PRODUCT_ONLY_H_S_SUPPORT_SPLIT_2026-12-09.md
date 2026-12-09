@@ -734,3 +734,37 @@ The productive global question is therefore not "can we push the same valuation 
 - Peschmann, arXiv:2604.28072: §2.1–2.3 (master-tuple gcd and factorization), §3 (genus-three curve and elliptic quotients), §4.2–4.5 (torsion intersection and rank-zero certification).
 - Cipollini, arXiv:2609.14526: §1 (master-tuple and genus-five curve), Lemma 4 (Kummer parity), §2 (full 2-descent and infinity-class elimination), §3 (p-adic height sieve).
 - yachi/lean-playground: `MasterTuple.lean`, `MasterTupleGcd.lean`, `Fiber.lean`, and `FiberPairs.lean` document/formalize the master-tuple reduction, gcd split, genus-three quotient and pair-curve descent. The README is an index, not a substitute for checking each proof file.
+
+
+### Sharpening the Kummer bridge: the first factor is exactly the squareclass of xy
+
+The preceding transfer can be made more intrinsic. Since
+\[
+T+y_U=\frac vu(a+b)^2,\qquad
+x=v(a-b)^2,\quad y=u(m_0-n)^2,
+\]
+and \(u,v\) are coprime, we obtain
+\[
+\boxed{[T+y_U]=[v/u]=[xy]\in\mathbb Q^*/\mathbb Q^{*2}.}
+\]
+Here \([N]\) denotes the squareclass of a nonzero rational number. In terms of the physical cuboid, \(T=B/u\), \(y_U=E/u\), and \(E-B=x\), so
+\[
+T+y_U=\frac{B+E}{u}=\frac{A^2}{ux}
+=\frac{r^2s^2}{ux}.
+\]
+The last equality uses \((E-B)(E+B)=A^2\) and \(A=rs\). Thus the product-only squareclass \([xy]\) is exactly the Kummer squareclass of the positive linear factor \(T+y_U\) in Cipollini's construction.
+
+For the other two roots, in physical diagonal notation,
+\[
+y_V=G/u,\qquad y_W=D/u,
+\]
+so
+\[
+T+y_V=(B+G)/u,\qquad T+y_W=(B+D)/u.
+\]
+Their products with the corresponding negative factors are
+\[
+(T+y_V)(T-y_V)=-C^2/u^2,\qquad
+(T+y_W)(T-y_W)=-F^2/u^2.
+\]
+These identities constrain their paired squareclasses, but do not yet determine either positive class from \(x,y,z,h,r,s,t\). That is the precise missing arithmetic input for making the three elliptic Kummer conditions interact with the product-only normal form.
