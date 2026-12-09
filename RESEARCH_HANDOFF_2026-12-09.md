@@ -625,3 +625,13 @@ This does not invalidate the master-hit construction: it simplifies it. It means
 The arXiv paper states the Cassels curve, X-map and tau function, and formulates the positive-square test in Lemma 3.1: https://arxiv.org/abs/2605.00573 (see §3.1). A separate Lean formalization repository records the corrected Y-coordinate and an explicit counterexample to the paper-printed auxiliary Y-expression: https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2605.00573. We independently obtain the same corrected Y-coordinate from the inverse formula above.
 
 This observation is why the rank-zero argument in §19 applies directly to the quartic: there is no hidden squareclass obstruction left between E(Q) and H_(m,n)(Q), away from the listed boundary points.
+
+
+### Comparison with the two repository's existing hard fibers
+
+The linear-algebra implementation also gives preliminary dimensions for the two fibers already treated in PROOF.txt:
+
+- (80,33): dim Sel_2 = 3, hence rank upper bound 1 using the visible Z/4 x Z/2 subgroup.
+- (94,93): dim Sel_2 = 4, hence rank upper bound 2.
+
+These are only outputs of the current prototype and have not been independently checked in Magma/Sage. In any event, these bounds are not enough to replace the repository's existing higher 2-power isogeny descents for those fibers. This is consistent with the distinction between our new local full-2-descent setup and the stronger certificates already recorded there.
