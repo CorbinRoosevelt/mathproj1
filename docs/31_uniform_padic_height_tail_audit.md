@@ -120,3 +120,18 @@ The bound \(v_p(\alpha_i)\ge-4\) is a sufficient condition for the two global ra
 \alpha_i=\frac{h_p(G_i)}{\log_p(G_i)^2},
 \]
 the valuation depends on the actual generator and the normalization of both the global height and elliptic logarithm. The fact that \(h_p(G_i)\) and \(\log_p(G_i)\) are \(p\)-adically integral (or divisible by \(p\)) does not bound the ratio unless one also controls the valuation of the logarithm. Thus the exact package generator and height data, rather than a generic integrality argument, are needed to close this step.
+
+
+## 8. Conditional all-order coefficient proof now explicit
+
+Docs/34 §8 proves the needed coefficient lemmas. If \(u(s)\in p\mathbb Z_p+s\mathbb Z_p[[s]]\) and \(\ell(t)=\sum b_nt^n/n\) is an integral formal-group logarithm, then
+\[
+v_p([s^N]\ell(u(s)))\ge-\lfloor\log_p(N+1)\rfloor.
+\]
+If \(U(s)\in1+s\mathbb Z_p[[s]]\), then
+\[
+v_p([s^N]\log U(s))\ge-\lfloor\log_p N\rfloor.
+\]
+These are all-order statements, not finite precision observations. Applying them to the local sigma quotient and the two squared elliptic logarithms proves the desired tail estimate on each finite chart, and the sigma-ratio argument gives the same result at infinity, provided the exact integral-unit and normalization conditions hold and \(v_p(\alpha_i)\ge-4\).
+
+Thus the remaining question is now sharply localized: certify the two scalar valuations and verify that the companion's chosen invariant differentials and p-adic height conventions give the integral units/logarithms used in docs/34. The geometric and coefficient-growth parts are otherwise reduced to explicit lemmas.
