@@ -149,3 +149,24 @@ Important limitations:
 - It is not yet known whether Cipollini's (\rho\) is literally a Nekovář height coordinate, a difference of such coordinates, or a related elliptic local-height expression.
 
 **Reference:** J. Duque-Rosero, S. Hashimoto, and P. Spelier, “Geometric quadratic Chabauty and (p)-adic heights,” *Expositiones Mathematicae* 41 (2023), 631–674, DOI 10.1016/j.exmath.2023.05.003, especially Proposition 5.2 and Remark 5.3.
+
+
+## Addendum: the actual elliptic local-height decomposition (Dec 8, 2026)
+
+The full Cipollini paper is now accessible. Its equation (9) writes the terminal series as
+\[
+\rho(T)=\lambda_B(P_B(T))-\lambda_C(P_C(T))
+-\alpha_B L_B(P_B(T))^2+\alpha_C L_C(P_C(T))^2.
+\]
+This makes the elliptic sigma-function route more direct than a generic Nekovář-height comparison.
+
+Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, arXiv:1904.04622v2, Proposition 2.5 and §4.1, records
+\[
+\lambda_p(P)=-2\log_p(\sigma_p(P)),\qquad
+\lambda_p([m]P)=m^2\lambda_p(P)-2\log_p(f_m(P)).
+\]
+On a residue disk where the reduced point has order \(m\) prime to \(p\), the sigma function at \([m]P\) and the division polynomial \(f_m(P)\) have the same simple zero divisor. Their quotient is therefore an analytic unit after cancellation, giving a local height as a fixed scalar times the logarithm of an integral unit, once the integral-model hypotheses are checked. Bianchi explicitly uses this common-zero cancellation to replace double Coleman integrals by sigma functions and division polynomials.
+
+For the (38,29) quotients at \(p=11,13\), the finite-field group orders are respectively \(8,16\) at 11 and \(16,16\) at 13. Thus all finite residue-point orders are prime to \(p\). This resolves the multiplication-index issue on finite charts. The remaining scalar budget is the exact condition \(v_p(\alpha_B),v_p(\alpha_C)\ge-4\), with all normalization factors included; branch-chart integrality and infinity cancellation also remain to be checked. See [docs/34](34_elliptic_sigma_local_height_tail.md) for the derivation and obligations.
+
+The earlier Proposition 5.2 precedent of Duque-Rosero–Hashimoto–Spelier remains an independent conceptual cross-check, but it is no longer the primary path: the sigma/division-polynomial expression matches the elliptic terms that actually occur in \(\rho\).
