@@ -366,3 +366,95 @@ It also does not imply that the specialized Mordell--Weil rank is
 zero or one. Its value is that the family has no rational 2-torsion
 section over the parameter line, so a generic 2-descent cannot start
 from a rational 2-torsion point.
+
+
+## 7. Verification audit and generic nontorsion of the visible section
+
+The formulas in §§4--6 were independently rechecked algebraically.
+In particular:
+
+- Substitution of the quartic-to-Weierstrass map into the quartic
+  relation gives the displayed generalized Weierstrass equation.
+- Completing the square with
+  \(W=Y+6X+4k(k+2)\), where \(k=2-C\), gives exactly the cubic
+  model in §5.
+- The displayed coordinates of \(Q\) satisfy that cubic identically.
+- The chord-and-tangent formulas for \(2Q\), followed by the inverse
+  birational map, give the displayed formula for \(r(2Q)\).
+- The cubic discriminant in the completed-square model is
+  \[
+  \operatorname{disc}(g_k)
+  =-256k^3(k-4)^3(27k^2-108k+8).
+  \]
+  Since the upper endpoint of the admissible interval is
+  \(k_*=2-10\sqrt3/9\), and
+  \(27k^2-108k+8\) is positive for \(0<k<k_*\) and zero at
+  \(k=k_*\), the cubic has negative discriminant for every
+  admissible rational \(k\). At the endpoint it has a repeated root,
+  but that endpoint is irrational and so is not a rational parameter.
+- The Weierstrass discriminant is
+  \[
+  \Delta=-\frac{64}{27}(C-2)^3(C+2)^3(27C^2-100),
+  \]
+  consistent with the nonsingularity assertion for rational
+  admissible \(C\).
+
+There is also a useful strengthening: the visible section \(Q\) is
+of infinite order over the function field \(\mathbb Q(k)\).
+
+To prove this, specialize at \(k=1\). The specialized integral model
+is
+\[
+E_1:\quad W^2=X^3+16X^2+128X+464,
+\qquad Q_1=(20,-132).
+\]
+Its discriminant is
+\[
+\Delta(E_1)=-8073216=-2^{12}\,3^3\,73,
+\]
+so 5 and 7 are primes of good reduction. Reducing \(Q_1\) gives
+\[
+Q_1\bmod5=(0,3),\qquad Q_1\bmod7=(6,1).
+\]
+Direct addition on the two finite-field curves gives
+\[
+\operatorname{ord}(Q_1\bmod5)=9,qquad
+\operatorname{ord}(Q_1\bmod7)=12.
+\]
+For clarity, the successive nonidentity multiples are:
+
+\[
+\begin{array}{c|ccccccccc}
+\mathbb F_5 & Q&2Q&3Q&4Q&5Q&6Q&7Q&8Q&9Q\\
+\hline
+(X,W)&(0,3)&(3,3)&(1,2)&(4,1)&(4,4)&(1,3)&(3,2)&(0,2)&O
+\end{array}
+\]
+and
+\[
+\begin{array}{c|cccccccccccc}
+\mathbb F_7 & Q&2Q&3Q&4Q&5Q&6Q&7Q&8Q&9Q&10Q&11Q&12Q\\
+\hline
+(X,W)&(6,1)&(2,1)&(4,6)&(3,2)&(0,4)&(1,0)&(0,3)&(3,5)&(4,1)&(2,6)&(6,6)&O.
+\end{array}
+\]
+If \(Q_1\) were a rational torsion point, reduction at every good
+prime would preserve its primary component of order prime to that
+prime. The 3-primary component would therefore have order 9 modulo
+5 and order 3 modulo 7, which is impossible: both reductions must
+preserve the same rational 3-primary subgroup. Hence \(Q_1\) is
+nontorsion.
+
+If the generic section \(Q\) were torsion over \(\mathbb Q(k)\),
+some fixed multiple \(nQ\) would be the identity section. Since the
+model has good reduction at \(k=1\) and the section specializes to
+the finite point \(Q_1\), this identity would specialize to
+\(nQ_1=O\), contradicting nontorsion. Thus \(Q\) has infinite
+order over \(\mathbb Q(k)\).
+
+The specialization \(k=1\) is only a device to prove generic
+nontorsion; it is outside the small real interval required by the
+cuboid branch. This result does not prove that the specialized curves
+for admissible rational \(k\) have positive rank, nor that their
+rational points enter \(0<r<C/2\). The generic rank is at least one,
+not determined exactly.
