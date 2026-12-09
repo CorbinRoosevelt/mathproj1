@@ -1324,3 +1324,16 @@ The pairwise gcds are pairwise coprime. Applying the standard LCM identity and \
 \boxed{\operatorname{lcm}(x,y,z)=\frac{xyz}{h}=r^2.}
 \]
 Thus the maximum exponent of every prime among the three edges is even; in particular each edge divides \(r^2\). This is an exact global reformulation, not a contradiction. Full derivation is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+
+
+## §57. Primitive difference-of-three-squares representation of t (2026-12-09)
+
+Since \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\), its valuation at any prime is no larger than its valuation in each pair product. Hence \(h\mid xy,xz,yz\). Put
+\[
+U=xz/h,\quad V=yz/h,\quad W=xy/h.
+\]
+Then \(t=Q/h^2=U^2+V^2-W^2\). A prime dividing exactly one coordinate makes one of \(U,V,W\) a unit; a prime dividing exactly two coordinates with valuations \(a,b\) gives (up to permutation) valuations \(\max(a-b,0),\max(b-a,0),\max(a,b)\), whose minimum is zero. Thus \(\gcd(U,V,W)=1\). All three are odd, and \(\gcd(t,UVW)=1\) because \(UVW\) is supported only on primes dividing \(m\), while \(\gcd(t,m)=1\). Therefore
+\[
+\boxed{t=U^2+V^2-W^2,\quad \gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
+\]
+This is an exact representation of the common quotient, not a contradiction. The potential leverage is its compatibility with \(r^2+k=ts^2\) and the remaining coordinate identities. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
