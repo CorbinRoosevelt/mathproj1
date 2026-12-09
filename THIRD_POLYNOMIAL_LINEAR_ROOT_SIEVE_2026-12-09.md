@@ -168,3 +168,28 @@ The useful new theorem to pursue is not “the third polynomial is irreducible f
 > If the third cuboid polynomial has a rational root, then its parameter triple lies in the explicit root-allowing residue set at every prime in the chosen sieve.
 
 The remaining task is to exploit the extremely thin but nonempty CRT survivor set together with the inequalities and Diophantine structure of a cuboid.
+
+
+### 5.1. Lean proof skeleton from the actual APIs
+
+The current yachi source exposes natDegree_mem_lookupSums with hypotheses tbl.all (entryOK p) = true, a monic divisor v, and v ∣ cuboidThreePoly a b c. Mathlib supplies Polynomial.dvd_iff_isRoot, Polynomial.monic_X_sub_C, and the integral-root theorem Polynomial.exists_integer_of_is_root_of_monic.
+
+The integer-root step is therefore not an obstacle. For a rational root of a monic integer polynomial, use exists_integer_of_is_root_of_monic to obtain an integer root. Then the central local lemma should have this shape (names/namespace qualifiers may need adjustment when inserted into the target project; this sketch has not yet been compiled):
+
+```lean
+theorem one_mem_lookupSums_of_int_root
+    {p : ℕ} [Fact p.Prime] {tbl : List Entry}
+    (htbl : tbl.all (entryOK p) = true)
+    {a b c t : ℤ}
+    (hroot : (cuboidThreePoly a b c).eval t = 0) :
+    1 ∈ lookupSums p tbl a b c (normKey p a b c) := by
+  have hdiv : X - C t ∣ cuboidThreePoly a b c :=
+    Polynomial.dvd_iff_isRoot.mpr hroot
+  have hmem := natDegree_mem_lookupSums htbl a b c (X - C t)
+    (Polynomial.monic_X_sub_C t) hdiv (normKey p a b c)
+  simpa using hmem
+```
+
+The proof is conceptually one line after the factor theorem: the divisor X-C(t) is monic and has natural degree one. Applying the existing degree-subset-sum lemma forces 1 into the lookup list.
+
+For the 17-prime list, package the property as a Boolean conjunction over certTables: every table's lookupSums must contain 1. A rational root forces this conjunction to be true. The contrapositive is the useful exclusion theorem: if any one prime table omits 1, then the third polynomial has no rational root. The existing certTables_ok theorem supplies all table-validity hypotheses. This is a substantially smaller formal target than the existing full irreducibility theorem.
