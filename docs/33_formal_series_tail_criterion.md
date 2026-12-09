@@ -120,3 +120,32 @@ The useful target is now a slightly broader closure class:
 - integral chart substitutions.
 
 A total fixed prefactor valuation of at least \(-4\) then gives the target \(c_N\) bound. The companion proof must still show that every accepted chart belongs to this class, with all singular factors, denominators, and component corrections explicitly handled. This remains the missing application step, not a consequence of general sigma-function existence alone.
+
+
+## 2026-12-08 literature check: a direct coefficient-bound precedent
+
+A more directly relevant precedent surfaced than the sigma-normal-form route. Duque-Rosero, Hashimoto, and Spelier, *Geometric quadratic Chabauty and p-adic heights*, **Expositiones Mathematicae 41 (2023), 631–674**, Proposition 5.2, state a coefficient bound for the local height coordinates on a residue disk. In their notation, for the height coordinates (the last \(\rho-1\) components), the coefficient of \(\nu^n\) has valuation at least
+\[
+n-1-2\lfloor\log_p n\rfloor+v,
+\]
+where (v) is an explicit constant built from the filtration splitting and local geometric data. They explain that this follows from the analytic coefficient estimate for Nekovář heights in their cited Lemma 4.5, after the coordinate normalization; their Remark 5.3 computes (v=0) in an example and discusses when this may occur more generally.
+
+This is strikingly close to the target in the Cipollini audit. If the companion's chart parameter is (T=p\nu), then a bound
+\[
+v_p([\nu^n]\rho(p\nu))\ge n-1-2\lfloor\log_p n\rfloor+v
+\]
+is equivalent to
+\[
+v_p([T^n]\rho(T))\ge -1-2\lfloor\log_p n\rfloor+v.
+\]
+Thus the target (-4-2\lfloor\log_p(n+1)\rfloor) would follow, up to the harmless (n) versus (n+1) index adjustment, if the relevant height coordinate has the same analytic construction and its explicit constant satisfies (v\ge-3).
+
+**This is a genuine alternative to forcing the expression into the elementary two-log normal form.** The direct height theorem already handles the analytic height object and its coefficient growth. The audit should now first compare the Cipollini \(\rho(T)\) with the Nekovář-height coordinate covered by Proposition 5.2, identify the exact coordinate scaling, and calculate the corresponding constant (v). Only if the constructions do not match should we return to a chart-by-chart sigma expansion.
+
+Important limitations:
+- Proposition 5.2 is stated in the geometric quadratic Chabauty setting and does not automatically apply to Cipollini's elliptic quotient height differences.
+- Its constant (v) depends on explicit data; the example with (v=0) is not a universal bound.
+- The source's coefficient estimate is for its own chosen residue-disk coordinates. Any change of variable must be tracked exactly.
+- It is not yet known whether Cipollini's (\rho\) is literally a Nekovář height coordinate, a difference of such coordinates, or a related elliptic local-height expression.
+
+**Reference:** J. Duque-Rosero, S. Hashimoto, and P. Spelier, “Geometric quadratic Chabauty and (p)-adic heights,” *Expositiones Mathematicae* 41 (2023), 631–674, DOI 10.1016/j.exmath.2023.05.003, especially Proposition 5.2 and Remark 5.3.
