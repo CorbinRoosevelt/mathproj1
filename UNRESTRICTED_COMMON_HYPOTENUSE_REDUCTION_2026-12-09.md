@@ -201,3 +201,70 @@ If \(\beta=\gamma\), the two terms can cancel p-adically; this is precisely the 
 \]
 
 **Possible next step:** use the pairwise coprime moduli \(h_x^2,h_y^2,h_z^2\) and the three inverse-square congruences together with the Euclidean parameter equations. A valid descent would need to control the equal-valuation cancellation case as well as primes dividing the residual factor \(h_0\); simply assuming primitive face triples would miss it.
+
+
+## 8. Exact valuation split at a prime of a scale factor
+
+Fix an odd prime \(p\mid h_x\), and put
+\[
+\alpha=v_p(D),\qquad
+\beta=v_p(x),\qquad
+\gamma=v_p(u),\qquad
+\delta=v_p(h_x).
+\]
+By the gcd identity,
+\[
+\delta=\min(\alpha,\beta)=\min(\alpha,\gamma).
+\]
+There are exactly two regimes.
+
+**Regime A: \(\delta<\alpha\).** The two minima force
+\[
+\beta=\gamma=\delta.
+\]
+Write
+\[
+x=p^\delta X,\quad u=p^\delta U,\quad D=p^\delta H.
+\]
+Then \(p\nmid XU\), \(v_p(H)=\alpha-\delta\), and
+\[
+X^2+U^2=H^2.
+\]
+In particular,
+\[
+\boxed{(XU^{-1})^2\equiv-1\pmod {p^{2(\alpha-\delta)}}.}
+\]
+At the same time, since \(u^2=y^2+z^2\) and \(p\nmid yz\),
+\[
+\boxed{(yz^{-1})^2\equiv-1\pmod {p^{2\delta}}.}
+\]
+Thus the exponent \(\alpha\) is split into two complementary exponents \(\delta\) and \(\alpha-\delta\), with square roots of \(-1\) arising from two different edge ratios. The congruence modulo \(p^0=1\) is understood as vacuous when \(\delta=0\).
+
+**Regime B: \(\delta=\alpha\).** Here \(p^\alpha\mid x,u,D\). The reduced triple
+\[
+(x/p^\alpha)^2+(u/p^\alpha)^2=(D/p^\alpha)^2
+\]
+has a \(p\)-unit hypotenuse. At least one of its two legs is a \(p\)-unit: if both were divisible by \(p\), its left side would be divisible by \(p^2\), while its right side is a unit. The other reduced leg may or may not be divisible by \(p\). Independently, \(p^{2\alpha}\mid y^2+z^2\), so
+\[
+(yz^{-1})^2\equiv-1\pmod {p^{2\alpha}}.
+\]
+
+The two regimes are exhaustive. In particular, the tempting simplification “the residual exponent in \(D/h_x\) is always zero” is false: Regime A allows \(p\mid h_x\) and \(p\mid h_0\) simultaneously. Conversely, when \(p\nmid h_xh_yh_z\), the prime lies wholly in the residual part and each of the three common-hypotenuse triples gives a square-root-of-\(-1\) congruence modulo \(p^{2\alpha}\).
+
+This is a local structural lemma, not yet a contradiction. Its potential use is to couple the two complementary root congruences with the Euclidean identities
+\[
+m_1^2+n_1^2=D/h_x,\qquad
+x/h_x=2m_1n_1,\qquad
+u/h_x=m_1^2-n_1^2.
+\]
+A descent based on \(p\)-adic valuations must preserve both regimes and their boundary cases.
+
+## 9. Established restriction on the prime factorization of \(D\)
+
+Korec proved that the body diagonal of a perfect rational cuboid is neither a prime power nor a product of two primes. The original result is Theorem 5.1 of I. Korec, “Lower bounds for perfect rational cuboids,” *Mathematica Slovaca* 42 (1992), 565–582. Its proof uses a finite computation as part of the paper's lower-bound programme; this is an established published theorem, not a result of the present note.
+
+Combined with the prime-divisor restriction in §5, it follows that a primitive perfect cuboid's space diagonal must have at least three distinct prime divisors. Thus the residual global problem begins at three or more distinct primes, not at an arbitrary odd integer.
+
+The common-hypotenuse factorization \(D=h_0h_xh_yh_z\) offers a way to organize these primes by their edge support. For any prime \(p\mid D\), it divides at most one of \(h_x,h_y,h_z\); if it divides none, it occurs in the residual part. The valuation split in this section describes the case where it divides one scale factor and may also divide the residual part.
+
+Reference: I. Korec, [Lower bounds for perfect rational cuboids](https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf), *Mathematica Slovaca* 42 (1992), 565–582, especially Theorem 5.1.
