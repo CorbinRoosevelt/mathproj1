@@ -70,3 +70,29 @@ Do not mark the 968-fiber theorem disproved or verified on the basis of this aud
 
 - Cipollini, “Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem,” arXiv:2609.14526v1 (2026), [arXiv](https://arxiv.org/abs/2609.14526), especially §3, Proposition 5, and the terminal-fiber table.
 - Naskręcki–Verzobio, “Common valuations of division polynomials,” *Proc. R. Soc. Edinburgh A* 155 (2025), 1646–1660, [DOI](https://doi.org/10.1017/prm.2024.7).
+
+
+## 6. New direct local-height route for (38,29) (Dec 8, 2026)
+
+The paper's equation (9) makes the target series explicit:
+\[
+\rho=\lambda_{UV}(P_{UV})-\lambda_{UW}(P_{UW})
+-\alpha_{UV}L_{UV}(P_{UV})^2+\alpha_{UW}L_{UW}(P_{UW})^2.
+\]
+Bianchi's sigma/division-polynomial identities give a local normal form for each finite-disk height:
+\[
+\lambda_p(P)=-\frac{2}{m^2}
+\log_p\!\left(\frac{\sigma_p(t([m]P))}{f_m(P)}\right),
+\]
+where \(m\) is the order of the reduction of \(P\), provided \(p\nmid m\). The quotient is an integral analytic unit after cancellation of its common simple zero divisor. The abelian logarithm terms are formal-group logarithms after the same prime-to-\(p\) multiplication.
+
+For (38,29), exact point counts and a complete enumeration of the affine genus-five \(\mathbb F_p\)-points give:
+- \(p=11\): 8 affine points; the \(UV\) and \(UW\) quotient points all have order 2.
+- \(p=13\): 16 affine points; \(UV\)-orders are 2 (8 points) and 4 (8 points); all \(UW\)-orders are 2.
+- The eight points at infinity are handled separately: with \(z=1/T\), \(t_{ij}=-z/(s_i s_j)\), so the ratio of the two sigma functions is an analytic unit and the singular local-height terms cancel.
+
+The finite/branch disks are therefore much closer to settled than the earlier checklist suggested. The quotient maps \(P_{ij}=(T^2,T y_i y_j)\) are integral on the finite affine model, so the local unit and formal logarithm pull back integrally even at ramification points. The smoothness check is \(U,V,W\not\equiv0\) and \(U^2,V^2,W^2\) pairwise distinct mod \(p\), which holds at 11 and 13.
+
+The remaining decisive numerical obligation is the normalization-aware valuation of \(\alpha_{UV},\alpha_{UW}\): the current sufficient bound is \(v_p(\alpha_i)\ge-4\). Exact local-height/differential normalizations must be included. If these pass, the sigma-unit terms lose at most one logarithmic factor and the squared formal logarithms lose at most \(2\lfloor\log_p(N+1)\rfloor\), yielding the target all-order estimate. Full derivation and reproducible finite-field script are in [docs/34](34_elliptic_sigma_local_height_tail.md) and [scripts/check_38_29_quotient_reductions.py](../scripts/check_38_29_quotient_reductions.py).
+
+Method review: this is now the preferred path because it matches the actual elliptic-height decomposition in equation (9), rather than trying to force the whole expression into an abstract Nekovář-height theorem. It is not a metric-driven detour: the finite-field checks establish the exact prime-to-\(p\) hypotheses needed by the sigma identity. Do not generalize to the other seven terminal fibers until the (38,29) alpha and infinity checks are closed.
