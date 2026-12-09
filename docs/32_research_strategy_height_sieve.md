@@ -48,3 +48,16 @@ The next sprint is deliberately narrow:
 4. If these checks pass, write the all-order coefficient proof and compare it to the companion statement. If any fails, isolate the exact failed scalar or chart rather than widening the project.
 
 The finite/branch disk work is no longer a reason to inspect every branch series separately: the quotient maps are integral on the finite affine model, so the elliptic local unit pulls back integrally even at ramification points. Do not move to the other seven terminal fibers until the (38,29) scalar and infinity checks are complete. See docs/34 and docs/31.
+
+
+## Further refinement: exact disk identity, not just formal-group sigma (Dec 8, 2026)
+
+Bianchi §4.1, equation (11), provides the local-height expression on an arbitrary residue disk:
+\[
+\lambda_p(Q)=-\frac{2}{m^2}\log_p
+\left(\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}\right),
+\quad m=\operatorname{ord}(\overline Q),\quad p\nmid m.
+\]
+The matching simple zeros make the quotient analytic throughout the disk. This is the precise theorem to invoke for finite charts; it avoids treating a point outside the formal group as if it were already in it. Our \((38,29)\) enumeration supplies \(m=2\) on all finite disks at 11, and \(m=2,4\) at 13.
+
+The local-height summands in Cipollini's equation (9) are therefore logarithms of analytic units. The remaining terms are the explicit global rank-one corrections \(\alpha_i L_i^2\), whose sufficient scalar condition is \(v_p(\alpha_i)\ge-4\). Do not confuse the \(\gamma\) defining Bianchi's local sigma function with Cipollini's \(\alpha_i\): they arise from different parts of the height decomposition. See docs/34 §7.
