@@ -232,19 +232,19 @@ b_6=a_3^2+4a_6,
 \]
 \\[
 b_8=a_1^2a_6+4a_2a_6-a_1a_3a_4+a_2a_3^2-a_4^2,
-\\quad
-\\Delta=-(b_2^2b_8+8b_4^3+27b_6^2-9b_2b_4b_6),
-\\]
+\quad
+\Delta=-(b_2^2b_8+8b_4^3+27b_6^2-9b_2b_4b_6),
+\]
 simplifies to
-\\[
-\\boxed{\\Delta_C=-\\frac{4096}{27}(C-2)^3(C+2)^3(27C^2-100).}
-\\]
+\[
+\boxed{\Delta_C=-\frac{4096}{27}(C-2)^3(C+2)^3(27C^2-100).}
+\]
 **Correction:** an earlier edit incorrectly changed the coefficient to
-\\(-64/27\\). The standard expression in the \\(b_i\\)-invariants has no
-factor of \\(1/1728\\); that denominator occurs instead in
-\\((c_4^3-c_6^2)/1728\\). The corrected discriminant is nonzero
-throughout the admissible rational range: \\(C\\ne\\pm2\\), and
-\\(27C^2=100\\) would force \\(C=10/(3\\sqrt3)\\), which is irrational.
+\(-64/27\). The standard expression in the \(b_i\)-invariants has no
+factor of \(1/1728\); that denominator occurs instead in
+\((c_4^3-c_6^2)/1728\). The corrected discriminant is nonzero
+throughout the admissible rational range: \(C\ne\pm2\), and
+\(27C^2=100\) would force \(C=10/(3\sqrt3)\), which is irrational.
 Thus every rational parameter \(C\) arising in this branch gives a
 nonsingular elliptic curve, not a degenerate quartic.
 
