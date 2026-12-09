@@ -1337,3 +1337,10 @@ Then \(t=Q/h^2=U^2+V^2-W^2\). A prime dividing exactly one coordinate makes one 
 \boxed{t=U^2+V^2-W^2,\quad \gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
 \]
 This is an exact representation of the common quotient, not a contradiction. The potential leverage is its compatibility with \(r^2+k=ts^2\) and the remaining coordinate identities. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+
+
+## §58. Master-tuple literature crosswalk and correction (2026-12-09)
+
+Peschmann arXiv:2604.28072 §2.1–2.2 proves the master-tuple gcd splitting \(g_+g_- = \gcd(U_1,U_2)\), \(\gcd(g_+,g_-)=1\), where \(g_+=\gcd(am+bn,an+bm)\), \(g_- = \gcd(am-bn,an-bm)\), and factors the space-diagonal expression into the product of two sums of squares. This is strong methodological prior art for valuation splitting, though not the same literal formula as our \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\). Peschmann Theorem 1.2 classifies every primitive Euler brick by a master tuple; our all-odd \(x,y,z\) are not the physical edges (which have exactly one odd member), and an explicit map from Kantharr's three-parameter normal form to Peschmann's \((a,b,m,n)\) remains to be derived. Full comparison and correction are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+
+Correction: the earlier chat's claim \(p\equiv1\pmod{12}\) for \(p\mid\gcd(s,t)\) was overstated. The proof gives \(p\equiv1\pmod3\), with both classes 1 and 7 mod 12 possible. The valid additional condition is \((-k/p)=1\), from \(p^3\mid r^2+k\), not \((k/p)=1\) unconditionally. The p=3 case is excluded by \(S\not\equiv0\pmod3\).
