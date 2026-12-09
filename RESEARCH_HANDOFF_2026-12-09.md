@@ -815,3 +815,14 @@ The yachi project contributes 91 finite fiber certificates, rank-one/Kummer and 
 The weiqi-kids archive independently confirms two strategic warnings: its Pick 9 report finds rank-three fibers, so no uniform rank-(le2) assumption is tenable; its consolidated status retracts a false Pila–Zannier finiteness inference. Its 4-descent and height-bound notes also clearly label unresolved/conditional steps.
 
 **Revised priority:** reconstruct and audit the three-parameter product-only reduction and its exact converse, then seek uniform restrictions on the squarefree kernel triple ((\alpha,\beta,\gamma)) and the bad-prime conditions. Keep formalized fiber descents and the global Kummer route as supporting lines. No complete proof has been found.
+
+
+## 28. Further GitHub finds: base census and Peschmann's code archive (2026-12-09)
+
+The continuing sweep found [drew2apps/perfect-cuboid-census](https://github.com/drew2apps/perfect-cuboid-census), started in November 2026. It fixes each primitive Pythagorean base ((a,b,d)) and uses four elliptic curves (three pair curves plus a quartic/Jacobian) to exclude a base whenever one curve has rank zero and no torsion point with nonzero square abscissa. This is a valid fixed-base criterion. The project reports 1,629 of the 2,040 bases with (m\le100) closed by this criterion. Its additional Gaussian-norm two-step descent reports 274 more, but the README explicitly says the two programs have not been reviewed; treat those 274 as experimental until audited. The rank-one Mordell–Weil sieve on 369 bases only checks (|k|\le10^6), with no proven upper bound, and is explicitly not a closure.
+
+The census compares its data with Peschmann's 1,072-fiber list and reports 1,917 of 2,040 bases closed by one or the other, with 123 open in both. This is a finite comparison, not a global theorem.
+
+Also inspected [renpe/euler-brick-obstructions](https://github.com/renpe/euler-brick-obstructions), the public script archive for Peschmann's three papers. Paper 3's README describes 117 rank-zero/torsion-4 fibers at (M_{\max}=50), with additional inconclusive rank/torsion groups requiring further work. Its Sage/PARI scripts and CSV are useful for reproducibility and coverage comparisons; we have not rerun them.
+
+See §6–7 of [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The base-census route is a useful complementary fixed-base filter; the Gaussian two-step experiment is a potentially interesting new method but must be independently audited before use.
