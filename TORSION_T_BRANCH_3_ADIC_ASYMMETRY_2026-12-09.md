@@ -1,0 +1,129 @@
+# A 3-adic asymmetry forced by the all-odd torsion-T branch
+
+**Date:** 2026-12-09  
+**Branch:** research/internet-update-2026-12-09  
+**Status:** exact local refinement; not a global exclusion.
+
+## 1. Statement
+
+Assume
+\[
+N\eta_i^2=t_i(1-t_i^2),\quad 0<t_i<1,\qquad
+t_1t_2+t_1t_3+t_2t_3=1,
+\]
+with \(N\) squarefree, and assume the all-odd Kummer-\(T\) conditions
+\[
+q/N\in\mathbb Q^{*2},\qquad
+A:=\prod_i(1+t_i)\in\mathbb Q^{*2},\qquad
+B:=\prod_i(1-t_i)\in\mathbb Q^{*2}.
+\]
+Suppose \(3\mid N\). The established local allocation theorem says that exactly one \(t_i\) has nonzero 3-adic valuation. Relabel so
+\[
+e=v_3(t_1)\ne0,\qquad v_3(t_2)=v_3(t_3)=0.
+\]
+For \(j=2,3\), put \(f_j=v_3(1-t_j^2)\). These are positive odd integers.
+
+**Theorem.** Exactly one of \(f_2,f_3\) equals \(|e|\), and the other is strictly larger:
+\[
+\boxed{\{f_2,f_3\}=\{|e|,f\}\quad\text{for some odd }f>|e|.}
+\]
+Thus a hypothetical all-odd torsion-\(T\) configuration with \(3\mid N\) has an unavoidable 3-adic asymmetry between the two unit coordinates.
+
+This is a refinement, not an exclusion: rational examples below show that the local conditions are compatible.
+
+## 2. Proof
+
+Write \(N=3m\), where \(m\in\mathbb Z_3^\times\). A 3-adic unit is a square in \(\mathbb Q_3\) exactly when its residue modulo 3 is 1.
+
+### Case \(e>0\)
+
+The local sign refinement gives \(t_2,t_3\equiv\epsilon\pmod3\) for one \(\epsilon\in\{1,-1\}\). Write
+\[
+t_1=3^e u,\qquad
+t_2=\epsilon+3^{f_2}a,\qquad
+t_3=\epsilon+3^{f_3}b,
+\]
+with \(u,a,b\in\mathbb Z_3^\times\).
+
+The individual square conditions imply
+\[
+\frac{t_1(1-t_1^2)}N
+=3^{e-1}\frac{u(1-3^{2e}u^2)}m,
+\]
+and, for \(j=2,3\), the unit part of \(t_j(1-t_j^2)/N\) is respectively
+\(-2a/m\) and \(-2b/m\). Since \(e-1\) is even and all three quotients are squares,
+\[
+u\equiv a\equiv b\equiv m\pmod3.
+\]
+
+Compatibility can be written
+\[
+3^eu( t_2+t_3)=1-t_2t_3.
+\]
+Equivalently, after expansion,
+\[
+2\epsilon 3^e u+\epsilon3^{f_2}a+\epsilon3^{f_3}b
++3^{f_2+f_3}ab
++3^eu(3^{f_2}a+3^{f_3}b)=0. \tag{1}
+\]
+If \(\min(f_2,f_3)<e\), the lowest-valuation term in (1) cannot cancel: if the two \(f_j\) are equal its leading coefficient is \(a+b\equiv2m\ne0\), and if they differ there is a unique lowest term. If both \(f_j>e\), the first term is uniquely lowest. Therefore
+\[
+\min(f_2,f_3)=e.
+\]
+If both were equal to \(e\), dividing (1) by \(3^e\) and reducing modulo 3 would give
+\[
+2u+a+b\equiv4m\equiv m\not\equiv0\pmod3,
+\]
+a contradiction. Exactly one \(f_j\) is therefore \(e\), and the other is larger.
+
+### Case \(e<0\)
+
+Now the local sign refinement gives \(t_2\equiv\epsilon\) and \(t_3\equiv-\epsilon\pmod3\). Write
+\[
+t_1=3^e u,\qquad
+t_2=\epsilon+3^{f_2}a,\qquad
+t_3=-\epsilon+3^{f_3}b.
+\]
+The unit part of \(t_1(1-t_1^2)/N\), after removing its even valuation \(3e-1\), is \(-u^3/m\). The unit parts for the other two coordinates are \(-2a/m\) and \(-2b/m\). Their being squares gives
+\[
+u\equiv-m,\qquad a\equiv b\equiv m\pmod3. \tag{2}
+\]
+
+Use
+\[
+t_1(t_2+t_3)=1-t_2t_3.
+\]
+The right side is a 3-adic unit congruent to 2. Also \(t_2+t_3\) has valuation \(\min(f_2,f_3)\): if the exponents are equal, its leading coefficient is \(a+b\equiv2m\ne0\). It follows that
+\[
+\min(f_2,f_3)=-e.
+\]
+If both exponents equalled \(-e\), the leading-coefficient equation would be
+\[
+u(a+b)\equiv2\pmod3.
+\]
+But (2) makes its left side congruent to
+\[
+(-m)(2m)=-2m^2\equiv1\pmod3,
+\]
+a contradiction. Hence exactly one \(f_j=-e\), and the other is larger. This proves the theorem.
+
+## 3. Exact local examples: the asymmetry is not an obstruction
+
+Both sign cases occur with positive rational \(t_i\), exact compatibility, and all the required square classes in \(\mathbb Q_3\). The following examples use \(N=3\).
+
+| Case | \(t_1\) | \(t_2\) | \(t_3\) | \(e\) | \((f_2,f_3)\) |
+|---|---:|---:|---:|---:|---:|
+| \(e>0\) | \(3/10\) | \(788/1043\) | \(74/101\) | \(1\) | \((1,3)\) |
+| \(e<0\) | \(175/699\) | \(5/8\) | \(53/55\) | \(-1\) | \((1,3)\) |
+
+For each row, direct rational arithmetic gives
+\[
+t_1t_2+t_1t_3+t_2t_3=1.
+\]
+Each of the three numbers \(t_i(1-t_i^2)/3\) has even 3-adic valuation and unit residue 1, so it is a square in \(\mathbb Q_3\). The same is true of \(q/3,A,B\). Thus the local all-odd torsion-\(T\) conditions do not rule out \(3\mid N\).
+
+The companion script torsion_t_branch_3adic_asymmetry_audit.py checks these exact rational examples, their compatibility, valuations, and square-unit residues.
+
+## 4. Scope
+
+The theorem gives a rigid local pattern at the prime 3, but it does not bound the rational heights, eliminate \(3\mid N\), or produce a global contradiction. In particular, it should not be promoted to a perfect-cuboid nonexistence result. Its possible value is as an input to a future global denominator or descent argument.
