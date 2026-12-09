@@ -439,3 +439,25 @@ The repository's logs show:
 - the two theorem constants depend only on Lean's standard propext, Classical.choice, and Quot.sound axioms.
 
 This is strong evidence of a genuine kernel-checked partial theorem, although our project has not independently installed the pinned toolchain and replayed the build. It should be treated as an established external formal result conditional on the source/log integrity, not merely an experimental computation. It still leaves all other body-diagonal factorisation patterns open.
+
+
+## 22. Cipollini's 968-fiber companion package: high-value audit target
+
+Paper: Ricky Cipollini, arXiv:2609.14526, https://arxiv.org/abs/2609.14526
+
+The paper claims to eliminate the 968 master-tuple fibres not covered by Peschmann's 1,072-fibre theorem, completing all 2,040 admissible coprime opposite-parity parameter pairs with m≤100. This is still a bounded set of base fibres, but each fibre exclusion is intended to cover all positive specialisations in the remaining Pythagorean parameter pair; it is much stronger than a bounded edge search.
+
+The paper's own route counts:
+- 585 fibres from concordant/rank-zero elliptic quotient arguments and a uniform infinity-class argument;
+- 263 more from strengthened rank-zero, trace, negative-branch genus-two, bielliptic quadratic-Chabauty, Gaussian, and CRT arguments;
+- 120 final fibres requiring higher 2-descent, torsion arithmetic, and a correlated p-adic height/Kummer sieve on the genus-five curve.
+
+Companion package: https://github.com/mrricky22/968-fibers . The repository contains a single 90,276,716-byte ZIP package. The paper cites the internal file proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md for the all-order p-adic height-series tail bound
+v_p(coefficient of T^N) ≥ -4 - 2 floor(log_p(N+1)).
+That bound is used to make finite truncations complete modulo p^20; without it, omitted power-series terms might affect the local disk exclusions. The package is too large for our current connector's single-file retrieval limit, so we have not extracted or audited the proof file.
+
+A third-party AI review record (Pith) flags this tail estimate as a major load-bearing point, estimating that 52 of the 968 eliminations depend on it (44 variants of the main height proposition plus 8 rank-one height/Kummer cases). This review explicitly says it did not read the full paper or verify the objection against the source, so this is an audit lead, not an established flaw. The main paper itself defers the all-order derivation to the companion ZIP.
+
+Important cross-check: Drew Carlson's census also enumerates 2,040 primitive Pythagorean bases with m≤100. The parameter counts appear to match the same finite base set, but compare the raw pair lists and conventions before asserting exact identity. If they are the same, the two projects provide complementary coverage data and potentially independent checks of the 2,040-fibre region.
+
+Priority: obtain/extract the 90 MB companion ZIP, inspect proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md and the exact local-disk logic, then compare all 2,040 parameter pairs with the Drew census and Peschmann's CSV.
