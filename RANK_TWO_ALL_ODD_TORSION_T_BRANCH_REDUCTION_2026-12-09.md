@@ -4,6 +4,13 @@
 **Branch:** \`research/internet-update-2026-12-09\`  
 **Status:** exact necessary reduction; not an exclusion theorem.
 
+**Branch status update (2026-12-09):** the companion note
+\`ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md\`
+proves that the other all-odd Kummer target, \(O\), is impossible. Thus this
+\(T=(N,0)\) case is the only remaining all-odd Kummer-target branch. It
+is not eliminated by the present reduction.
+
+
 ## 1. Starting point
 
 Assume a positive cuboid configuration
