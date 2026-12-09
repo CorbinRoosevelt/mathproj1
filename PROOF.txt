@@ -1,0 +1,154 @@
+===== SOURCE NOTE: evidence/work/v1/audit/PROOF_80_33_UNCONDITIONAL.md =====
+# Unconditional exclusion of master-tuple fiber (80,33)
+
+This proof concerns this single fiber in the supplied residual ledger. It has
+no global-exhaustion implication. No GRH, BSD, analytic rank, finite search,
+Mordell--Weil generator, or saturation assumption enters the proof.
+
+## Original fiber and necessary map
+
+Write U=m²−n²=5311, V=2mn=5280, W=m²+n²=7489. Thus W²=U²+V².
+The original master tuple uses a>b>0 and U1=a²−b², V1=2ab,
+W1=a²+b². Its two required square conditions are
+M=(UV1)²+(VU1)²=h² and f1=(UW1)²+(VU1)²=d². These are precisely the
+master and perfect conditions in Peschmann's construction (paper pp.1–6;
+the preserved extraction is `agents/model_paper/source_extract.md`).
+Dividing by U1² gives rational positive quantities
+
+    t=UV1/U1, A=UW1/U1, B=h/U1, C=d/U1,
+    A²=t²+U², B²=t²+V², C²=t²+W².
+
+The common primitive scaling of the edges is irrelevant to these homogeneous
+square identities. Set K=U²V²W² and
+
+    R=K/t²+U²V², Y=KABC/t³.
+
+Direct substitution proves Y²=R(R+U⁴)(R+V⁴), on the nonsingular curve
+
+    E: [0,1572824296131841,0,618359298485483766127656960000,0].
+
+Moreover R>U²V²=786358250726400. This implication requires no assumption
+about a Selmer lift or the additional genus-three model used elsewhere.
+
+## Unconditional rank certificate
+
+Two independent fresh Magma V2.29-10 runs, with local seeds 1 and 20260908,
+applied `TwoPowerIsogenyDescentRankBound(E,T:Cutoff:=0,MaxSteps:=6)` to
+T=(0,0). Neither input sets GRH or calls an analytic rank routine. The roots
+0,−U⁴,−V⁴ are rational and distinct; T is rational of order two, and E has
+full rational two-torsion. These check the routine's hypotheses, including
+the extra sixth step.
+
+The documented algorithm computes upper bounds using images of iterated
+isogeny Selmer groups. Its global calculations use rational quadratic forms
+of ranks three and four and do not use class groups or unit groups. The
+theoretical basis is Fisher's higher descent and Cassels--Tate pairings;
+see the official [Higher 2-power Isogeny Descents handbook section](https://magma.maths.usyd.edu.au/magma/handbook/text/1570).
+
+The returned image dimensions are [1,1,1,1,0,0] and [5,3,3,3,2,2]. The
+full verbose primary transcript preserves all pairing matrices. In
+particular S4 has basis [7489], S4' has basis [−1,876315,2], and
+Theta4=[0 0 1]. Its left kernel has dimension zero and its right kernel
+dimension two. Thus S5=0, S5'=[876315,−1]; the sixth step preserves these
+dimensions. The returned rank upper bound is zero. The independently
+replayed result and original input/output are under `agents/magma_adversary/`;
+the decisive primary transcript is frozen in `audit/80_33_primary_verbose2_frozen.md`
+(extracted from the growing `agents/magma_higher_descent/MAGMA_ONLINE_REPORT.md`).
+This is a reproducible exact computational proof relying on the documented
+Magma implementation, not a separately hand-recomputed local pairing certificate.
+
+## Exhaustive rational-point exclusion
+
+Since the rank is zero, every rational point is torsion. The independent
+Sage audit lists all 16 points. Root's replay checks each point and exact
+order by group arithmetic and independently bounds the entire torsion order
+by good-prime finite-field point counts, whose gcd is 16. Consequently this
+list is exhaustive; no saturation question remains.
+
+Only the two points with R=4583287289856000 satisfy R>U²V². Both would give
+
+    t²=K/(R−U²V²)=UVW/(U+V+W)=n(m−n)W
+      =11615439=3·11·47·7489.
+
+Its 3-adic valuation is one, so it cannot be a rational square. This
+contradiction excludes every original positive master/perfect specialization.
+
+## Exceptional cases and replay
+
+For an actual tuple U1,V1,U,V and t are nonzero. Thus no original solution is
+lost at a denominator. The identity O is not the image of this finite map;
+R=U²V² would require 1/t²=0. All other torsion points have R<U²V² and fail
+positivity. Both signs of Y are included. The cubic is smooth since its
+three roots are distinct. The argument only needs the forward map and the
+necessary inverse value t², so it makes no surjectivity assertion.
+
+Replay order: submit the preserved Magma `.m` input in a clean Magma session;
+compare the full output and dimensions; run
+`agents/model_paper/positive3_rankzero_80_33_audit.py` using Sage Python;
+then run `scripts/adjudicate_80_33.py`. The latter writes
+`audit/root_80_33_adjudication.json`, including hashes, exact finite-field
+counts, and the fiber binding. Independent roles: `magma_adversary` checked
+the rank computation and hypotheses, `model_paper` checked the map and all
+torsion exceptions, and primary reviewer inspected the decisive evidence and reran the
+algebra and torsion bound.
+
+===== SOURCE NOTE: evidence/work/v1/audit/PROOF_94_93_UNCONDITIONAL.md =====
+# Unconditional exclusion of master-tuple fiber (94,93)
+
+Apply the uniform forward master-tuple and positive-three-square map proved
+in `PROOF_80_33_UNCONDITIONAL.md`, now with U=187, V=17484, W=17485.
+The nonsingular target is
+
+    E: Y²=R(R+187⁴)(R+17484⁴)
+      =[0,93446533836176497,0,114269313277695163211940096,0].
+
+Every positive perfect-cuboid specialization on this fiber supplies rational
+t,A,B,C with t>0, A²=t²+U², B²=t²+V², C²=t²+W² and maps to
+R=U²V²W²/t²+U²V², Y=U²V²W²ABC/t³. All original denominators are nonzero.
+
+Two fresh Magma V2.29-10 higher 2-power isogeny descent runs, seeds 1 and
+20260908, returned rank upper bound zero. Exact inputs and complete outputs
+are `agents/magma_higher_descent/E_Z94_93.{m,txt}` and
+`E_Z94_93_adversary_setseed20260908.{m,txt}`. The former exposes the complete
+pairing matrices. Both use T=(0,0), Cutoff=0, MaxSteps=6; neither uses GRH,
+class-group assumptions, analytic rank or a point-search inference. E has
+full rational two-torsion, so the extra sixth step is available. The
+algorithm and theorem hypotheses are those documented in the 80/33 proof.
+
+The image dimensions are [1,1,1,1,0,0] and [3,3,3,3,2,2]. Before the
+decisive pairing, S4=[143377], S4'=[−1,374,4371]; Theta4=[0 1 1]. Its
+left kernel is zero and its right kernel has dimension two, represented by
+S5'=[−1,1634754]. The sixth stage retains dimensions zero and two, giving
+rank upper bound zero. Root inspected the full stages and independently
+checked the terminal kernel dimensions.
+
+All rational points are therefore torsion. The independent model audit
+enumerates 16 exact torsion points with orders 1,2,4,8. Root checks each point
+and order and counts the reductions directly: #E(F19)=16 and #E(F23)=32.
+Their gcd bounds the rational torsion by 16. These are distinct good odd
+primes; the prime-to-characteristic injection at both primes also excludes
+any hidden 19- or 23-primary factor. Hence the list exhausts E(Q).
+
+Only the two points with R=2020464947053344 satisfy
+R>U²V²=10689682562064. Their necessary inverse value is
+
+    t²=U²V²W²/(R−U²V²)=UVW/(U+V+W)
+      =n(m−n)W=93·17485=1626105=3·5·13·31·269.
+
+The valuation at 3 is odd, contradicting t rational. The identity O cannot
+be the image of the finite forward map; R=U²V² has zero inverse denominator;
+every other torsion point has R<U²V² and fails positivity. Both Y signs are
+included, and no other exceptional point remains.
+
+Thus (94,93) is CLOSED_UNCONDITIONAL. No unproved mathematical assumption is
+used. The exact computational component relies on the documented Magma
+implementation and its independently reproduced higher descent, not on a
+hand-recomputed local pairing. It concerns only this master-tuple fiber and
+does not establish global exhaustion.
+
+Replay the two preserved Magma inputs in clean sessions, then use Sage Python
+to run `agents/model_paper/positive3_rankzero_parameterized_audit.py --m 94 --n 93`
+and `scripts/adjudicate_94_93.py`. The latter writes the root audit JSON with
+model bindings, exact checks and SHA256 hashes. Independent roles were
+`magma_adversary` for the descent and `model_paper` for the map/torsion census;
+primary reviewer inspected and reran the decisive algebra and finite-field bounds.

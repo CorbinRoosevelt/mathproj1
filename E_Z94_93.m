@@ -1,0 +1,10 @@
+SetSeed(1);
+SetVerbose("cbrank",2);
+U := 187; V := 17484;
+a := U^4 + V^4; b := U^4*V^4;
+E := EllipticCurve([0,a,0,b,0]);
+T := E![0,0,1];
+print "TARGET E_Z(94,93) raw split model CLEAN SETSEED1 NO_GRH VERBOSE2";
+print "U,V", U,V; print "a,b", a,b; print E; print "T", T;
+r,im1,im2 := TwoPowerIsogenyDescentRankBound(E,T : Cutoff:=0, MaxSteps:=6);
+print "RESULT rankbound", r; print "IMAGE_DIMS_phi", im1; print "IMAGE_DIMS_dual", im2;

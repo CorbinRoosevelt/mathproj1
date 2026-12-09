@@ -1,0 +1,202 @@
+[
+  {
+    "bytes": 984,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.json",
+    "role": "restored_secondary",
+    "sha256": "1818a08d4a85f650f8f490ef70c9268244fb0b37d310e23fcf4538e79cb62a82",
+    "source_path": "evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.json"
+  },
+  {
+    "bytes": 5593,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.py",
+    "role": "restored_secondary",
+    "sha256": "0908c682dc6f9564ffa97a58692baea5cb7e7da4a92fc5f1cbf0e966ce4f04ba",
+    "source_path": "evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.py"
+  },
+  {
+    "bytes": 698,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/replay_input_20260908.m",
+    "role": "restored_secondary",
+    "sha256": "74ea3472e8ee04b85717e8ea25c8b505ccf214af0a64a3090e87c21649b35be9",
+    "source_path": "evidence/work/v1/agents/magma_adversary/replay_input_20260908.m"
+  },
+  {
+    "bytes": 4674,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/replay_output_20260908.txt",
+    "role": "restored_secondary",
+    "sha256": "f788015752d2215cc3e007bb6191f7c5125163829f3337e2311d7abdc146515c",
+    "source_path": "evidence/work/v1/agents/magma_adversary/replay_output_20260908.txt"
+  },
+  {
+    "bytes": 434,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93.m",
+    "role": "manual_primary",
+    "sha256": "abf6d399d16006137150f79ab6ab6bf432b0cfb6fe5c4f41f30de766995836dc",
+    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93.m"
+  },
+  {
+    "bytes": 6950,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93.txt",
+    "role": "manual_primary",
+    "sha256": "f57d0eda57fb37ed92654dad34429f5e2372a68c3273ca3561632419e792ed02",
+    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93.txt"
+  },
+  {
+    "bytes": 707,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.m",
+    "role": "restored_secondary",
+    "sha256": "c73a63680b20647c059193e6e6da599ab7381cd7788e91e9fa51e0689ab37134",
+    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.m"
+  },
+  {
+    "bytes": 4681,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.txt",
+    "role": "restored_secondary",
+    "sha256": "ce98ff451a35396b17e943a03d893062c8f8629624ada4a9bbb44b9e85288e8c",
+    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.txt"
+  },
+  {
+    "bytes": 46697,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/MAGMA_ONLINE_REPORT.md",
+    "role": "restored_secondary",
+    "sha256": "ed6e9b34ca2be718b8ab0610bcc49ae6f42a9b1659595f77648fd03018594792",
+    "source_path": "evidence/work/v1/agents/magma_higher_descent/MAGMA_ONLINE_REPORT.md"
+  },
+  {
+    "bytes": 3437,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.json",
+    "role": "manual_primary",
+    "sha256": "ca588f91bd5e4d30b23c775befd2409f974e3dae39b5e329e43e4fdc2a67f698",
+    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.json"
+  },
+  {
+    "bytes": 7208,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.py",
+    "role": "manual_primary",
+    "sha256": "2afa39dfe945ff8a56de808c6704be6149a43a0bff0688201531e894f9857fca",
+    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.py"
+  },
+  {
+    "bytes": 8226,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_parameterized_audit.py",
+    "role": "manual_primary",
+    "sha256": "b9b207a411f96589bbe8c831ae5ecc1860be7bfd8d0af8ef9e9b20cc8c35ce33",
+    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_parameterized_audit.py"
+  },
+  {
+    "bytes": 5807,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/source_extract.md",
+    "role": "restored_secondary",
+    "sha256": "321bad7a5d20a0cee31f9ab2c509e3abaf4a7180404f8995a549156c53486a33",
+    "source_path": "evidence/work/v1/agents/model_paper/source_extract.md"
+  },
+  {
+    "bytes": 8258,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/80_33_primary_verbose2_frozen.md",
+    "role": "restored_secondary",
+    "sha256": "6fc6a56ec03fc454d6e7517525dff8ab4a962e2dbcfb77b6f44776d9129d1f83",
+    "source_path": "evidence/work/v1/audit/80_33_primary_verbose2_frozen.md"
+  },
+  {
+    "bytes": 8258,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/80_33_primary_verbose2_frozen.txt",
+    "role": "manual_primary",
+    "sha256": "6fc6a56ec03fc454d6e7517525dff8ab4a962e2dbcfb77b6f44776d9129d1f83",
+    "source_path": "evidence/work/v1/audit/80_33_primary_verbose2_frozen.md"
+  },
+  {
+    "bytes": 4763,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/PROOF_80_33_UNCONDITIONAL.md",
+    "role": "restored_secondary",
+    "sha256": "cdd6420b6fe6b5f3dc4d867b1adbed99677c9429a757dfc06752f5b82bde23f3",
+    "source_path": "evidence/work/v1/audit/PROOF_80_33_UNCONDITIONAL.md"
+  },
+  {
+    "bytes": 3283,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/PROOF_94_93_UNCONDITIONAL.md",
+    "role": "restored_secondary",
+    "sha256": "18414c03f4f66864068cca6a4ddc22c664c155db9de4aa793bed01dd0e7fd13a",
+    "source_path": "evidence/work/v1/audit/PROOF_94_93_UNCONDITIONAL.md"
+  },
+  {
+    "bytes": 45299,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/lvalue_rankzero_all23.jsonl",
+    "role": "manual_primary",
+    "sha256": "d0edb17e67c4f884b1ce1a9a688d5888b11ba03442e04431e2fa637d4a9828e3",
+    "source_path": "evidence/work/v1/audit/lvalue_rankzero_all23.jsonl"
+  },
+  {
+    "bytes": 1553,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_80_33_adjudication.json",
+    "role": "manual_primary",
+    "sha256": "3de924d6aed6edac1fd3a4a089057e5130771cd97ad01c660ddb321db52e426a",
+    "source_path": "evidence/work/v1/audit/root_80_33_adjudication.json"
+  },
+  {
+    "bytes": 1613,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_94_93_adjudication.json",
+    "role": "manual_primary",
+    "sha256": "08b6b09f5cd37735758ec013f0987037b99095dabb95f71a5168014ca32667d6",
+    "source_path": "evidence/work/v1/audit/root_94_93_adjudication.json"
+  },
+  {
+    "bytes": 4412,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_uw23_adjudication.json",
+    "role": "manual_primary",
+    "sha256": "f565439bc6ec30273f6112542e30bfe9b9d9b735c81410784ec29b3fc0a348aa",
+    "source_path": "evidence/work/v1/audit/root_uw23_adjudication.json"
+  },
+  {
+    "bytes": 4032,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/adjudicate_80_33.py",
+    "role": "restored_secondary",
+    "sha256": "22f61efa2776c8856687eee2e2295ef8b015fbbf048e253371c268b9fd222328",
+    "source_path": "evidence/work/v1/scripts/adjudicate_80_33.py"
+  },
+  {
+    "bytes": 3519,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/adjudicate_94_93.py",
+    "role": "restored_secondary",
+    "sha256": "bd8a40b137536ec0a316186b88a851ec2a5f7c89757167fa545fe83d34097dc2",
+    "source_path": "evidence/work/v1/scripts/adjudicate_94_93.py"
+  },
+  {
+    "bytes": 4851,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/certify_lvalues_ball.py",
+    "role": "manual_primary",
+    "sha256": "d0c8e6384a37bf0ba2c89f1cbb3825084da6e186392109719533b8a2c4751d7b",
+    "source_path": "evidence/work/v1/scripts/certify_lvalues_ball.py"
+  },
+  {
+    "bytes": 2138,
+    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
+    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/verify_uw23_adjudication.py",
+    "role": "manual_primary",
+    "sha256": "bf7fa1e9cc273c9ba7423f8935596c173f88a66b033cc9b5e7a0611b016cd534",
+    "source_path": "evidence/work/v1/scripts/verify_uw23_adjudication.py"
+  }
+]
