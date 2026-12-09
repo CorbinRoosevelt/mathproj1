@@ -32,7 +32,7 @@ Maintain separate coverage for:
 
 A rank-two relation cannot address generated rank three. A fixed-parameter or bounded-fiber result cannot be presented as a global argument without a proved exhaustive reduction. A local condition is not a branch elimination unless it actually contradicts the branch.
 
-**Priority rule:** prefer arguments that constrain the unrestricted cuboid equations or simultaneously couple all three face-Pythagorean equations. Use rank-two Kummer, third-polynomial, quarter-triangle, and fixed-fiber work as parallel/supporting lines unless they produce a proved bridge or a decisive global obstruction. The current unrestricted common-hypotenuse formulation is the default global line: preserve all three scaling factors and the residual factor; do not assume the face triples are primitive.
+**Priority rule:** choose the global line only after reconciling coverage, the latest handoff, and prior-art overlap. An exhaustive reduction can be a global route even if its residual branch is narrower, provided the bridge from every cuboid is proved. Do not treat a mathematically valid reformulation as the primary line when its main mechanism duplicates a developed external programme. The current priority is the three-parameter product-only reduction in §9; the common-hypotenuse/Gaussian-state formulation is paused as supporting work.
 
 ## 3. Define a mathematical target before calculating
 
