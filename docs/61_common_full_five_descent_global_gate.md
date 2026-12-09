@@ -82,3 +82,52 @@ The companion proof and package need to answer:
 Do not spend the next iteration on more coefficient bounds. First locate and audit the exact full-five descent proof/certificate specification. The public paper's package description says the companion package contains exact inputs, scripts, outputs, valuation trees, component/Kummer images, local series, descent outputs, and the final fiber ledger; the public GitHub repository currently exposes only a binary ZIP through its tree, and prior attempts did not provide inspectable internal files.
 
 If the package remains inaccessible, do not speculate about its contents. Record the precise missing artifacts and pursue a mathematically independent reconstruction of the descent map only if its definition is recoverable from the paper and cited literature. Otherwise, the honest status remains unresolved pending those artifacts.
+
+
+## New structural reconstruction: why “five” may refer to five elliptic factors
+
+The pinned source explicitly defines
+\[
+C:\quad y_U^2=T^2+U^2,\quad y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
+\]
+Let \(G\cong(\mathbb Z/2)^3\) act by independent sign changes of \(y_U,y_V,y_W\). The quotient by the subgroup preserving the product character has function field
+\[
+D:\quad z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2),
+\qquad z=y_Uy_Vy_W.
+\]
+This is a genus-two curve: its degree-two map to the \(T\)-line is branched at the six distinct values \(\pm iU,\pm iV,\pm iW\).
+
+The three pair-product characters give the three displayed elliptic quotients
+\[
+E_{UV},\quad E_{UW},\quad E_{VW},
+\]
+with maps of the form \((T,y_i,y_j)\mapsto (X,Y)=(T^2,T y_i y_j)\), as in the paper.
+
+The genus-two quotient \(D\) has two further elliptic quotients:
+- Under \((T,z)\mapsto(-T,z)\), the invariant coordinates \((X,Y)=(T^2,z)\) give
+  \[
+  E_A:\quad Y^2=(X+U^2)(X+V^2)(X+W^2),
+  \]
+  which is the fourth quotient explicitly displayed in the paper.
+- Under \((T,z)\mapsto(-T,-z)\), invariant coordinates \((X,Y)=(T^{-2},z/T^3)\) give
+  \[
+  E_B:\quad Y^2=(1+U^2X)(1+V^2X)(1+W^2X).
+  \]
+  This is a fifth elliptic quotient, not displayed in the main manuscript.
+
+The standard character/idempotent decomposition for this abelian cover therefore gives, over \(\mathbb Q\), an isogeny
+\[
+\operatorname{Jac}(C)\ \sim\ E_{UV}\times E_{UW}\times E_{VW}\times E_A\times E_B.
+\]
+The dimensions check: \(1+1+1+1+1=5=\dim\operatorname{Jac}(C)\). Equivalently, the three pair-character factors contribute genus three, and the product-character genus-two quotient contributes the last two elliptic factors.
+
+**Audit classification:** independently reconstructed from the curve equations in the pinned primary source; this is a structural isogeny decomposition, not a reconstruction of Cipollini's descent algorithm. It makes “full-five” plausibly refer to a descent that retains all five elliptic factors (or their joint covering data). It does not prove that this is the authors' intended meaning. The paper body never names \(E_B\), never states this five-factor decomposition, and never defines a Selmer group attached to it.
+
+Important caution: even if the Jacobian is isogenous to a product of five elliptic curves, five independent elliptic 2-Selmer computations do **not** automatically constitute a full 2-descent on \(\operatorname{Jac}(C)\). The isogeny kernel, its 2-primary structure, and the compatibility/gluing conditions between factor classes must be accounted for. A product-level calculation that omits those data can overcount or undercount the actual covering classes.
+
+This narrows the audit question but does not close it. The companion specification must identify whether the descent is:
+1. a 2-descent on \(\operatorname{Jac}(C)\) with the five-factor isogeny used as a computational decomposition;
+2. a joint descent on the five elliptic quotient maps, including their compatibility relations; or
+3. another five-square/five-cover construction.
+
+Until the exact descent map and Selmer conditions are recovered, “full-five” remains a label rather than a reproducible mathematical definition.
