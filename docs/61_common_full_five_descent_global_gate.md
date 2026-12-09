@@ -150,3 +150,37 @@ That local context may be mathematically relevant to the intended descent, but i
 - identifying them would be an unsupported inference until the companion package is inspected.
 
 This also prevents a subtle circularity in our audit: Kani–Rosen is the standard framework supporting the geometric decomposition, but its presence in the bibliography alone is not evidence that the authors used it to construct or certify their descent.
+
+
+## 2026-12-08 consistency correction: local context of “full-five”
+
+A fresh read of the exact native TeX lines 113–205 changes the most useful interpretation strategy.
+
+The paper first defines the genus-five curve
+\[
+C: y_U^2=T^2+U^2,\quad y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
+\]
+It then says, explicitly, that this curve has **four very simple elliptic quotients**: the three pair-product curves \(E_{UV},E_{UW},E_{VW}\), and \(E_A\). It gives explicit rational halves of the corresponding points and a Kummer parity lemma. Only after this does §2 change to the equivalent four-square coordinate
+\[
+x,\ x-U^2,\ x-V^2,\ x-W^2\quad\text{all squares}
+\]
+and assert the “exact full-five 2-descent”.
+
+This source order means we must not describe the asserted descent as already identified with the five elliptic factors of \(\operatorname{Jac}(C)\). The four displayed quotients are unambiguous; the phrase “full-five” remains undefined. The four-square reformulation is the immediate textual context and deserves priority in reconstructing the descent.
+
+A fresh repository-wide GitHub code search for exact variants of “full-five”, “full five 2-descent”, “survivor space”, and the distinctive phrase plus “perfect cuboid” returned no independent definition or companion source. The pinned paper TeX was the only relevant hit. This is a negative search result, not proof that no external definition exists.
+
+### Revised hypothesis ranking
+
+1. **Source fact:** the curve has genus five; the paper explicitly displays four simple elliptic quotients; the full-five descent is asserted immediately after the four-square reformulation.
+2. **Geometric fact independently reconstructed:** the Jacobian is also isogenous to five elliptic factors, with a fifth factor \(E_B\) obtained from the second elliptic quotient of the genus-two product quotient.
+3. **Unresolved:** whether the authors' “full-five” means a full descent on the genus-five Jacobian, a five-factor isogeny descent, a five-dimensional family of coverings, or another named construction.
+4. **Pruned:** treating the five-factor decomposition as the default interpretation. It remains a useful candidate architecture only; no source evidence connects it to the authors' phrase.
+
+### Next exact task
+
+Reconstruct the descent from the four-square model itself. Start by writing the relevant covering equations and their squareclass parameterization, then identify why there are five descent coordinates/objects if that is what “full-five” denotes. Check whether the three degenerate generators and sign automorphisms arise naturally in that model. Do not force the five-factor Jacobian interpretation if the covering construction points elsewhere.
+
+The four elliptic quotients and explicit halves are relevant because a point on \(C\) maps to correlated 2-divisible points on all four quotients. But those four images alone do not prove the full Selmer survivor claim; the missing global compatibility and completeness argument still needs to be located.
+
+**Updated status:** the prior claim “the common descent is plausibly through the five elliptic factors” is downgraded to a secondary hypothesis. The main route is now the actual four-square covering model, with the genus-five Jacobian decomposition retained as independent structural information.
