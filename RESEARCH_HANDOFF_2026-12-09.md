@@ -826,3 +826,43 @@ The census compares its data with Peschmann's 1,072-fiber list and reports 1,917
 Also inspected [renpe/euler-brick-obstructions](https://github.com/renpe/euler-brick-obstructions), the public script archive for Peschmann's three papers. Paper 3's README describes 117 rank-zero/torsion-4 fibers at (M_{\max}=50), with additional inconclusive rank/torsion groups requiring further work. Its Sage/PARI scripts and CSV are useful for reproducibility and coverage comparisons; we have not rerun them.
 
 See §6–7 of [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The base-census route is a useful complementary fixed-base filter; the Gaussian two-step experiment is a potentially interesting new method but must be independently audited before use.
+
+
+## §29. Broad search expansion (2026-12-09)
+
+Expanded beyond repositories titled “perfect cuboid” to include Euler bricks, Pythagorean boxes, Sharipov's three cuboid polynomials, Chabauty, Selmer groups, Gaussian norms, prime-power congruences, and large research archives. The detailed inventory is in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§9–14.
+
+The most important new formal candidate is Rfishmio/perfect-cuboid-p2q-p3q, whose Lean source claims to exclude space diagonals p^2 q and p^3 q. Its own build/replay logs report success and no project-specific axioms; we have not independently replayed it. Compare the seven/ten finite candidate classifications against AMRAL's p^2q/p^3q orbit tables before adopting it.
+
+A new modular local path is GrubGrubgit/cuboid-search: the general p^3 [0,0,1] valuation theorem says that when exactly one edge has p-adic valuation one and the other two are units, the total square condition is automatic unless the sum of the two unit-edge squares is divisible by p^2; in that exceptional case a simple ratio r+1 squareclass condition decides whether the lift is stuck. This may combine with global prime support and the Kantharr kernel factorisation.
+
+Other valuable but incomplete paths: EgbertRijke/ai-cuboids (genus-3 two-cover descent and exponent-one blocker conjecture), nkc-daiki/perfect-cuboid-chabauty (genus-2 Prym/Chabauty, fixed fibres through 500, uniform rank gap), and heya1234/perfect-cuboid-study (literature archive; do not trust its single-coordinate Kummer-to-rank argument without full 2-descent).
+
+The third Sharipov polynomial remains a direct global bridge. yachi/lean-playground's rational-root descent forces any nonzero root to be ± a square, but does not exclude the positive-square root that corresponds to a cuboid. The mod-77 irreducibility family and the 54/76 factor-pattern sieve are complementary partial restrictions only.
+
+## §30. New archive and formalisation leads
+
+- AnanasClassic/cuboid-2: complete Lean proof of Sharipov's second cuboid conjecture; overlaps Asiryan 2610.25319 and does not settle PCP.
+- fizawa460-bit/perfect-cuboid-game: huge staged archive; StageA2 closes a published Hilbert-cube subfamily, Stage34/35 contain Peschmann fibre work, Stage38 contains Cassels–Tate material. Every closure is explicitly family/fibre-scoped.
+- AMRAL archive: preserve GSC-02 p^2q and GSC-03 p^3q candidate classifications and their earlier open-orbit ledgers.
+- paulklemstine/Lean: Berggren-tree/Saunderson family obstruction, not a universal Euler-brick parametrisation.
+- profzivkovic/EulerBrickResearch and Sunrise689/math-cluster-verification: finite enumeration datasets useful for testing conjectured prime-support rules.
+- lefttosolve2/open-math-agents and calr3/tinycryptids: formal implications/search-machine equivalences, not nonexistence proofs.
+- JAgbanwa/Perfect-Cuboid-Lean-Proof: conditional theorem's extra valuation hypothesis appears impossible for a sum of two nonzero squares at a prime 3 mod 4; quarantine as vacuous pending a parameter audit.
+
+## §31. Literature and archive status
+
+The aiXiv perfect-cuboid index (https://aixiv.online/problems/perfect-cuboid-problem) continues to mark the global problem unresolved. Newly indexed partials include:
+- 2612.00398 prime–cofactor bound on edge factors (written, AI-reviewed, no Lean, no human peer review);
+- 2612.00435 mod-77 family for the third cuboid polynomial;
+- 2611.01009 excluding 54 of 76 factorisation degree patterns;
+- 2610.25319 Asiryan's rank-one Chabauty proof of the second cuboid conjecture.
+The attempted Paulsen–West rank≥2 proof has a counterexample to its key torsion-translation step and must not be used.
+
+## §32. Immediate next tasks
+
+1. Independently compile and audit Rfishmio's p^2q/p^3q Lean theorem; compare its candidate classes to AMRAL.
+2. Derive an integer-level corollary from GrubGrub's p^3 ratio lemma and test its interaction with Kantharr's squarefree kernels.
+3. Audit the genus-3 distinguished cover in EgbertRijke's archive for uniformity and exceptional loci.
+4. Audit the nkc local 2-Selmer computation; find a true uniform rank argument rather than extrapolating from finite specialisations.
+5. Work on the positive-square root gap in Sharipov's third polynomial, not the already-handled negative-square/type-A branch.
