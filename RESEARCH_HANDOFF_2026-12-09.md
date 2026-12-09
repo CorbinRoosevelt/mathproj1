@@ -879,3 +879,10 @@ Correction to the earlier rank-condition note: Paulsen–West's original torsion
 ## §34. Immediate third-polynomial work
 
 Map the 22 retained degree patterns from arXiv:2611.10012 against yachi's residue classes and the mod-77 family. For each retained pattern, identify which even factor or reflected pair would have to exist, then derive a genus-one/genus-two quotient or local obstruction. Do not spend more time on the 54 already-excluded patterns unless checking a dependency.
+
+
+## §35. PCP-specific target inside the third-conjecture factor patterns
+
+The third polynomial route can be narrowed further. A hypothetical perfect cuboid gives a positive rational root r of the third degree-12 polynomial. The yachi descent forces r to be a rational square, not a nonsquare. Hence the polynomial has the reflected linear pair (X-m)(X+m), and the corresponding complete factor pattern is 10+1+1: an even irreducible degree-10 quotient plus two linear factors. This is among the 22 patterns retained by Asiryan's 54/76 classification; the normal form forces the degree-10 factor to have positive square constant term.
+
+This suggests attacking 10+1+1 directly rather than attempting all 22 patterns or the full third conjecture at once. Derive the exact coefficient and constant-term conditions for this factorisation and test them against the rational-root map, modular residue sieve, p^2q/p^3q restrictions, and the prime–cofactor edge bound. The negative-square/type-A branch is not the PCP-relevant branch.
