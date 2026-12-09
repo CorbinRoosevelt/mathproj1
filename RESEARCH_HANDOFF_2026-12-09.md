@@ -182,3 +182,28 @@ The counterexample was checked with exact integer arithmetic:
 - **Literature result:** Peschmann's bounded-fiber results and cited descent propositions, within their exact hypotheses and curves.
 - **Open:** explicit full local Kummer image for E_(m,n), global Selmer consequence, and global exhaustion of all parameter pairs.
 - **Withdrawn:** the claimed identity gcd(U1*U2,Q)=g and all deductions from it.
+
+
+## 10. 2013 Ramsden–Sharipov prior-art comparison (full paper inspected)
+
+The full 37-page paper arXiv:1303.0765 has now been inspected. It studies two cuboid-associated parameter families of curves
+
+    2*(w^2-1) = P_i * alpha^3,  i=1,2,
+
+where P_i are rational functions of two parameters b,c (paper §1, pp. 1–2). After a change of variables these become
+
+    y^2 = x^3 + 16*R^4*N^2,
+
+a j=0 family (paper §2, p. 3). Its §6 develops a standard 2-isogeny descent for curves with one rational point of order 2, and later sections develop 3-descent for curves with rational 3-torsion. The paper's own conclusion describes rank computation as a first step toward rational-point searches.
+
+This is genuine prior art for descent on cuboid-related elliptic curves, but it is not the same fixed-(m,n) curve E_(m,n) above:
+- The Ramsden–Sharipov Weierstrass curves have j=0.
+- Our E_(m,n) has
+      j = 256*(U^4-U^2*V^2+V^4)^3 /
+          (U^4*V^4*(U^2-V^2)^2),
+  which is strictly positive for the admissible nonzero U,V with U^2 != V^2. In particular j != 0.
+- Their §6 descent is a 2-isogeny descent for a curve with one rational 2-torsion point; our E_(m,n) has full rational 2-torsion.
+
+Thus there is no direct Q-isomorphism between the generic models. This does not rule out a more indirect relation (for example, a relation between the underlying cuboid surfaces or an isogeny after specialization), but it means the 2013 paper does not already compute the full local Kummer image for E_(m,n). It should be cited as historical/methodological prior art, not as a solution of our local problem.
+
+Primary full text: https://arxiv.org/abs/1303.0765 and PDF https://pdfs.assets.alphaxiv.org/1303.0765v1.pdf.
