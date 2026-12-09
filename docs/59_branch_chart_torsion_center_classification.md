@@ -69,6 +69,25 @@ P_{jk}(0)=
 \]
 where \(t_0^2=-d_i^2\) and \(y_{j,0}^2=d_j^2-d_i^2\), \(y_{k,0}^2=d_k^2-d_i^2\). The \(Y\)-coordinate is generally nonzero. This center is not automatically torsion; it is generally a point over a local residue extension. Its local elliptic logarithm/height expansion must be handled as a non-torsion-centered analytic chart unless a separate torsion relation is proved.
 
+## Instantiation for the eight supplied rank-one quotient pairs
+
+The quotient pairs below are taken from the user's supplied proof summary, not independently extracted from the companion package. Applying the preceding exact criterion gives:
+
+| Fiber | Quotient pair | Branch \(U\) | Branch \(V\) | Branch \(W\) |
+|---|---|---|---|---|
+| (38,29) | \(E_{UV},E_{UW}\) | T/T | T/N | N/T |
+| (41,18) | \(E_{UW},E_{VW}\) | T/N | N/T | T/T |
+| (64,49) | \(E_{UV},E_{VW}\) | T/N | T/T | N/T |
+| (64,55) | \(E_{UV},E_A\) | T/T | T/T | T/T |
+| (73,64) | \(E_{UV},E_A\) | T/T | T/T | T/T |
+| (74,3) | \(E_{UV},E_{VW}\) | T/N | T/T | N/T |
+| (92,13) | \(E_{UW},E_{VW}\) | T/N | N/T | T/T |
+| (100,59) | \(E_{UW},E_{VW}\) | T/N | N/T | T/T |
+
+Here T means the quotient image is centered at rational 2-torsion; N means the image is generally non-torsion-centered and no torsion claim follows from the map alone. Each of these quotient pairs shares at least one index, so each fiber has one branch family where both quotient centers are 2-torsion and two mixed torsion/non-torsion branch families. None of these eight pairs produces a non-torsion/non-torsion branch family.
+
+This table is a derived structural classification conditional on the quotient-pair data in the supplied summary. It does not say which branch residue disks are actually accepted at a particular prime, nor does it prove that the local height series has the required coefficient bound on any of them.
+
 ## Why this matters for the all-order estimate
 
 The branch chart is not one uniform formal situation:
