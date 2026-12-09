@@ -105,17 +105,17 @@ M\equiv1\text{ or }7\pmod8.
 
 ## 4. What the rank theorem does not add
 
-The rank-at-least-two theorem implies that (N) is a congruent number, but it does **not** imply (N\equiv5,6,7\pmod8). Those three residue classes are not a necessary condition for congruence: for example, (34\equiv2\pmod8) is a squarefree congruent number (see the standard congruent-number discussion in Milne's *Elliptic Curves*, Chapter 15).
+The rank-at-least-two theorem implies that \(N\) is a congruent number, but it does **not** imply \(N\equiv5,6,7\pmod8\). Those three residue classes are not a necessary condition for congruence: for example, \(34\equiv2\pmod8\) is a squarefree congruent number (see the standard congruent-number discussion in Milne's *Elliptic Curves*, Chapter 15).
 
-Accordingly, no further restriction on the residue class of the odd part follows merely by intersecting the conic condition with a supposed (5,6,7\pmod8) rule. The valid conclusion from this argument is exactly:
-[
+Accordingly, no further restriction on the residue class of the odd part follows merely by intersecting the conic condition with a supposed \(5,6,7\pmod8\) rule. The valid conclusion from this argument is exactly:
+\[
 \boxed{p\mid N,\ p\text{ odd}\implies p\equiv1\text{ or }7\pmod8,}
-]
+\]
 or equivalently
-[
+\[
 \boxed{\operatorname{oddpart}(N)\equiv1\text{ or }7\pmod8.}
-]
-Do not strengthen this to odd part (7\pmod8) without an additional theorem.
+\]
+Do not strengthen this to odd part \(7\pmod8\) without an additional theorem.
 
 ## 5. The other all-odd branch
 
@@ -131,7 +131,7 @@ and (q=Nc^2) for some rational (a,b,c). This is a different arithmetic branch; t
 
 ## 6. Scope, novelty, and next test
 
-**Proved in this note:** the conic (*) is necessary in the all-odd (T_0=O) branch; every odd prime divisor of (N) must be (1) or (7\pmod8); and, using the established rank-at-least-two theorem, the odd part of (N) must be (7\pmod8).
+**Proved in this note:** the conic (*) is necessary in the all-odd \(T_0=O\) branch; every odd prime divisor of \(N\) must be \(1\) or \(7\pmod8\), equivalently the odd part of \(N\) is \(1\) or \(7\pmod8\).
 
 **Not proved:** that this branch is empty for all (N); that the (T_0=T) branch is impossible; or that any rank-two configuration exists. The condition is a branch-specific filter, not a proof of nonexistence.
 
