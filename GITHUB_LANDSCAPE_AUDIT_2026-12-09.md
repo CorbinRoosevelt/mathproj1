@@ -250,3 +250,112 @@ Repository: https://github.com/drew2apps/magic-square-of-squares-lean
 The perfect-cuboid base census explicitly borrows its first Gaussian-norm descent from this project. The magic-square repository has a detailed evidence ledger separating Lean-kernel proofs, computer-algebra results, AI-reviewed written arguments, and mere computation. Its README explicitly says the central magic-square existence problem remains open, and its written proofs have not been independently checked line by line.
 
 This is useful methodological context for auditing `perfect-cuboid-census`'s local squareclass sieve: inspect the exact source sections and tier of the borrowed norm-descent lemma rather than assuming the new adaptation inherits a formal proof. The magic-square repository is not itself a cuboid proof and should not be counted as a direct PCP exclusion.
+
+
+## 9. Broader discovery pass: aiXiv, related conjectures, and recent papers
+
+A wider search across GitHub, arXiv, Zenodo, and the aiXiv problem archive found a connected literature around Sharipov's three cuboid conjectures, Paulsen–West rank conditions, Hilbert cubes of squares, and local prime-power obstructions.
+
+Useful live index: https://aixiv.online/problems/perfect-cuboid-problem . It currently marks the perfect-cuboid problem unresolved and distinguishes author claims from formalized or reproduced results.
+
+New or newly indexed partial results:
+
+- **Asiryan, arXiv:2610.25319**: proves Sharipov's second, degree-10 cuboid polynomial irreducible for all coprime positive parameters. The proof is a genus-2 rank-one Chabauty–Coleman argument at 3. This is a genuine intermediate theorem, not PCP nonexistence. https://arxiv.org/abs/2610.25319
+- **Sharipov third polynomial, mod 77 family, aiXiv:2612.00435**: proves irreducibility for triples satisfying gcd(c,77)=1, a^2 congruent to 58 c^2 and b^2 congruent to 4 c^2 modulo 77, including infinitely many (17+77k,2,1). This covers a family only. https://aixiv.online/abs/2612.00435
+- **Third-polynomial factor patterns, aiXiv:2611.01009**: claims a normal form for complete factorisations and excludes 54 of 76 nontrivial degree partitions. This is a structural sieve on the third conjecture, not a complete irreducibility proof. https://aixiv.online/abs/2611.01009
+- **Prime–cofactor edge bound, aiXiv:2612.00398**: claims that for any edge of a primitive perfect cuboid, writing N=a for odd a and N=a/2 for even a, every N=p^k m with p not dividing m must satisfy p≤m^2; in particular no primitive edge is 4p^k for p≥5. The archive labels this AI-assisted, written-proof only, not Lean-formalized and not human peer-reviewed. Preserve as a candidate lemma and independently check the proof before use. https://aixiv.online/abs/2612.00398
+- **Paulsen–West rank condition**: an attempted proof that a congruent-number curve attached to every perfect cuboid has rank at least two has a published counterexample to its intermediate torsion-translation claim. Do not rely on that rank≥2 conclusion. https://aixiv.online/problems/paulsen-west-rank-condition-for-perfect-cuboids
+
+The first cuboid conjecture has a formal Lean proof indexed as aiXiv:2609.01097. The second is now independently represented by the formal Lean project in §10. The third remains the unresolved polynomial bridge most directly related to PCP. A root-descent theorem in yachi/lean-playground is useful but does not eliminate the positive-square/rational-root case; see §1 and the handoff.
+
+## 10. New formalized subfamilies: body diagonal p^2 q and p^3 q
+
+Repository: https://github.com/Rfishmio/perfect-cuboid-p2q-p3q
+
+The repository states Lean theorems excluding a cuboid whose space diagonal is p^2*q or p^3*q for distinct primes p,q, without a primitive-only restriction in the public statement. The source route is:
+1. reduce to a primitive cuboid and invoke the established prime-power / prime-product exclusions for lower exponents;
+2. use that prime divisors of the primitive space diagonal are 1 mod 4;
+3. split the relevant Pythagorean sums in Z[i];
+4. enumerate seven even-leg candidates for p^2 q and ten for p^3 q;
+5. dispatch all possible Pythagorean relations by exact valuation, parity, and inequality arguments.
+
+The repository includes a pinned Lean toolchain, lean-build.log, lean-audit.log, and lean-replay.log; its README reports a successful complete build/replay, no sorry, and no project-specific mathematical axioms. Our GitHub code search found no sorry, axiom, or admit hits in this repository. We have **not** independently run the build or line-by-line audited every branch. Treat this as the strongest new formal candidate found in this pass, not yet as a theorem adopted into our own proof.
+
+Cross-check with the AMRAL archive:
+- Its earlier p^2 q paper records 22 open orbits after its first 35/57 closures.
+- Its later GSC-02 paper is explicitly labelled a proof candidate, splitting 105 relations into elementary, 2-adic, and arithmetic classes and requesting external review.
+- Its p^3 q GSC-03 ledger still records 81 retained relations.
+These are not immediate contradictions: they are different dated approaches/classifications. The Rfishmio Lean theorem may close cases those earlier analyses had not closed, or there may be a hidden mismatch in hypotheses/normalisation. This discrepancy deserves a dedicated comparison of the 7- and 10-candidate lists against the AMRAL orbit tables.
+
+## 11. New local modular obstruction line: GrubGrub/cuboid-search
+
+Repository: https://github.com/GrubGrubgit/cuboid-search (created 2026-12-07; active experimental project with explicit claim/debt ledgers).
+
+Potentially reusable human-proved residue lemmas:
+
+- **Modulo 343, all edges coprime to 7 are impossible**: reducing unit squares to {1,2,4} mod 7, the pair-sum condition forces all three edge-square residues equal; their total is then one of {3,6,5}, never a square. Thus at least one edge is divisible by 7. The repo marks novelty unverified; the underlying divisibility condition is known in the classical congruence-obstruction family.
+- **Modulo 343, valuation pattern (1,1,1) is impossible**: after dividing edges by 7, the same mod-7 argument makes the total non-square.
+- **Modulo 169, if all edges are coprime to 13, the space diagonal must be divisible by 13**: a 216-case square-pair argument shows the three unit square residues are a permutation of (1,3,9), whose sum is 0 mod 13. The extension to mod 169 requires 13 | g.
+- **General p^3 lemma (H31)**: for odd prime p, a residue Euler triple mod p^3 with edge valuations [0,0,1] mod p^2, say p does not divide a b and v_p(c)=1, let s=a^2+b^2, t=c^2, G=s+t. The face condition makes s a square mod p^3; t=p^2 t' with t' a unit square mod p. If p^2 does not divide s, then G extends to a square mod p^3 by unit Hensel. If p^2 divides s, write s=p^2s'; extension is equivalent to s'+t' being square or zero mod p. For nonzero r=s'/t' square, the lift is stuck exactly when r+1 is a nonsquare. If p is 3 mod 4, -1 is nonsquare, so p does not divide s for unit a,b, and every such [0,0,1] lift extends. For p=1 mod 4, the bad ratio set is {r square : r+1 nonsquare}; examples: p=5 gives {1}, p=13 gives {1,4,10}, p=17 gives {2,4,9,13}, p=29 gives {1,7,9,13,16,20,25}.
+- The project has exact enumeration corroboration at 5^3, 13^3, 17^3, 19^3, 23^3. The p^3 statement is more useful than the raw tables; its novelty is unverified and it is not a global contradiction.
+
+This is a plausible local-to-global ingredient for a future proof: combine the p^3 ratio restrictions with global edge prime-support restrictions, the Kantharr square-radicand kernels, or a fixed-base parametrisation. Do not infer global nonexistence from any single residue lemma.
+
+## 12. New arithmetic-geometry and descent repositories
+
+### EgbertRijke/ai-cuboids
+
+Repository: https://github.com/EgbertRijke/ai-cuboids
+
+An AI-generated research archive containing several distinct routes:
+- A genus-3 family H_{m,n} and a finite family of 2-coverings indexed by squareclasses supported on rad(2U). One distinguished cover is intended to encode the exact cuboid target.
+- A detailed two-cover descent ledger and an exact rational-point closure for a hard fixed fibre (reported as (m,n)=(5,2)).
+- A quadratic-Chabauty programme on genus-5 fibres and a Brauer-group/open-surface programme.
+- An Euler-brick “exponent-one blocker” conjecture: proving every primitive Euler brick has a prime occurring to exponent exactly one in a specified obstruction integer would rule out a perfect cuboid, since a perfect cuboid forces the corresponding product to be a square.
+
+The archive is useful because it makes covering maps, exceptional fibres, and quantifiers explicit. It is not externally reviewed; several claims are labelled as candidates or conditional. The finite fibre result and the proposed blocker theorem do not yet give a uniform statement for every (m,n).
+
+### nkc-daiki/perfect-cuboid-chabauty
+
+Repository: https://github.com/nkc-daiki/perfect-cuboid-chabauty
+
+This is a genus-2 Prym / Chabauty route. The repository claims:
+- a reduction from the cuboid to a genus-2 family C_r;
+- fixed-fibre Chabauty exclusions for r=2,...,500 (499 fibres);
+- a conditional theorem that rank zero forces only the six Weierstrass rational points;
+- local reduction/Frobenius observations that may help a uniform 2-Selmer calculation.
+
+The global gap is explicit: prove a uniform rank-zero (or sufficiently small rank) theorem for all r. A finite run of rank-zero specialisations does **not** prove generic rank zero by Silverman's specialization theorem; the finite exceptional set has no supplied bound. The repository's experimental “full Selmer” script also needs a careful local Kummer-image audit before use. Preserve the genus-2/Prym construction and fixed-fibre certificates as leads, not a global proof.
+
+### heya1234/perfect-cuboid-study
+
+Repository: https://github.com/heya1234/perfect-cuboid-study
+
+Large literature/research archive covering Sharipov, Ramsden, and elliptic families. It proposes a family E_lambda and a structural rank-zero argument. The critical audit warning: bounding only the single coordinate class X-1 does not by itself bound E(Q)/2E(Q) for an elliptic curve with full rational 2-torsion; the full 2-descent (or complementary isogeny descent) is required. Its own notes also identify missing torsion/rank arguments in the O_0 branch. Keep its references and computations, but do not use the claimed uniform rank-zero conclusion without a complete local/global descent audit.
+
+## 13. Additional repositories and archive material worth retaining
+
+- **AMRAL perfect-cuboid research archive**: https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/ . Its many PITC/GSC rounds preserve prime-factorisation and common-hypotenuse approaches, orbit tables, 2-adic closure candidates, p^2 q / p^3 q branches, and explicit “not a proof” boundaries. Particularly relevant: GSC-02 (p^2 q, 105 relation classes), GSC-03 (p^3 q, 81 retained relations), and the earlier 22-open-orbit ledger. It is a lead archive, not independent proof certification.
+- **fizawa460-bit/perfect-cuboid-game**: https://github.com/fizawa460-bit/perfect-cuboid-game . A very large 19,000+ file staged archive. Useful items include StageA1/A2 on anchored Hilbert cubes of squares (A2 closes one published equation-(6) family via two-cover / rank-zero methods, but explicitly has no general coverage), Stage34/35 on Peschmann master-tuple fibres and genus-5 fibrations, and Stage38's Cassels–Tate pairing material. Its own handoffs repeatedly state that fibre closure, family closure, and global PCP closure are distinct.
+- **paulklemstine/Lean**: https://github.com/paulklemstine/Lean . Contains a Berggren-tree treatment of primitive Pythagorean triples, Saunderson's special Euler-brick construction, and a Pocklington-type quartic obstruction. Useful for one explicit family and for exact enumeration of primitive triples; not a universal parametrisation of all Euler bricks.
+- **gkamal666/two-prime-perfect-cuboid-restriction**: https://github.com/gkamal666/two-prime-perfect-cuboid-restriction . An odd-edge prime-support argument; likely subsumed by or overlapping yachi's stronger edge-support theorem (every edge has at least three distinct prime factors). Retain as an independent proof-pattern/source, not new global progress until compared line-by-line.
+- **hty942/perfect-cuboid-survey**: https://github.com/hty942/perfect-cuboid-survey . A broad computationally checked survey and useful reference index; not a new global obstruction.
+- **profzivkovic/EulerBrickResearch**: https://github.com/profzivkovic/EulerBrickResearch . Large finite Euler-brick enumeration (reported 19,244 primitive bricks to a large edge bound); useful for exact pattern tests, not proof.
+- **Sunrise689/math-cluster-verification**: https://github.com/Sunrise689/math-cluster-verification . Finite search / cluster-verification material; bounded evidence only.
+- **lefttosolve2/open-math-agents**: https://github.com/lefttosolve2/open-math-agents . Formalises a reduction showing a perfect Euler brick would force failures of Sharipov's cuboid conjectures. This is a useful implication, not a proof of those conjectures or PCP.
+- **calr3/tinycryptids**: https://github.com/calr3/tinycryptids/tree/main/perfectcuboid . Formalises a Turing machine that halts iff a perfect cuboid exists, with an exhaustive enumeration schedule. This is an elegant encoding of the search, not a non-halting proof.
+- **AnanasClassic/cuboid-2**: https://github.com/AnanasClassic/cuboid-2 . Complete Lean formalisation of Sharipov's second cuboid conjecture, with no sorry and an axiom audit; overlaps Asiryan's theorem. It explicitly says this does not prove or disprove PCP. Useful as a formal reference for factorisation classification, Gaussian/octic descent, and genus-2 Chabauty.
+- **JAgbanwa/Perfect-Cuboid-Lean-Proof**: contains a conditional nonexistence theorem. Its key extra hypothesis asks for a prime p=3 mod 4 with odd valuation of r2^2+r3^2; for nonzero integers r2,r3, valuations of a sum of two squares at primes 3 mod 4 are always even. Thus that extra condition is impossible, and the theorem is vacuous unless the parameter setup differs from the apparent integer one. Do not count it as a proof.
+- **morluto/jacobian**: includes a finite-scope cuboid-predicate audit benchmark. Useful for keeping Euler bricks, partial boxes, and perfect cuboids semantically distinct; it proves no global theorem.
+
+## 14. Updated priority queue after the broad search
+
+1. Independently replay and audit Rfishmio/perfect-cuboid-p2q-p3q; compare its seven/ten candidate lists with AMRAL GSC-02/GSC-03 and identify exactly which orbit classes are new.
+2. Translate the GrubGrubgit p^3 ratio lemma into a theorem on the integer edge/prime valuations of a hypothetical primitive cuboid; combine with yachi prime support and Kantharr squarefree kernels.
+3. Audit EgbertRijke/ai-cuboids's distinguished 2-cover and its relation to the exact H_{m,n} cuboid target; see whether its finite cover family can be made uniform in (m,n).
+4. Audit the nkc-daiki genus-2 local Selmer computation and find a uniform rank/2-Selmer argument; do not infer generic rank zero from 499 specialisations.
+5. Continue the third Sharipov polynomial route: integrate the mod-77 family, 54/76 factor-pattern sieve, yachi's modular residue certificates, and the positive-square rational-root gap.
+6. Audit the prime–cofactor edge bound (aiXiv:2612.00398) and test whether it yields a new necessary condition compatible with the squarefree-kernel factorisation.
+7. Keep finite searches and fixed-fibre rank-zero work as a supporting database, not the global argument.
+
+No new result in this sweep is a complete proof of the perfect-cuboid conjecture. The most promising new leads are the formal p^2q/p^3q exclusions, the p^3 local lift theorem, and the uniformisation problems for the genus-3/genus-2 covering families.
