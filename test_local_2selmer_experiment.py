@@ -34,7 +34,7 @@ class SelmerPrototypeChecks(unittest.TestCase):
             # Each triple has square product, as required by the norm-one
             # description of H^1(Q_2,E[2]).
             for vector in basis:
-                self.assertEqual(tuple(vector[i] ^ vector[i+1] ^ vector[i+2]
+                self.assertEqual(tuple(vector[i] ^ vector[i+3] ^ vector[i+6]
                                        for i in range(3)), (0, 0, 0))
 
     def test_odd_local_images_have_dimension_two(self):
@@ -50,7 +50,7 @@ class SelmerPrototypeChecks(unittest.TestCase):
             basis = s.odd_local_basis(p, kind, U, V, d)
             self.assertEqual(len(s.span(basis)), 4)
             for vector in basis:
-                self.assertEqual(tuple(vector[i] ^ vector[i+1]
+                self.assertEqual(tuple(vector[i] ^ vector[i+2] ^ vector[i+4]
                                        for i in range(2)), (0, 0))
 
     def test_bruteforce_and_linear_selmer_agree(self):
