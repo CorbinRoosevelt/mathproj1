@@ -68,7 +68,7 @@ def odd_local_basis(p, kind, U, V, d):
 
     if kind == "d":
         e = v_p(d, p)
-        T = (-d, -1, d)
+        T = (-1, -d, d)
         C = (1, eps, eps)
         triples = [T, C]
         if p % 8 == 1 and e % 2 == 0:
