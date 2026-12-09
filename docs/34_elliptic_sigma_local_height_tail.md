@@ -114,3 +114,10 @@ At a branch disk, \(T\) may not be a valid local parameter on the genus-five cur
 This is now a stronger and more targeted route than the earlier abstract formal-series criterion. It uses the precise decomposition in Cipollini's equation (9), Bianchi's sigma/division-polynomial identity, and the concrete fact that \(11\) and \(13\) divide none of the four finite-field group orders for the two (38,29) quotients.
 
 It is not yet a proof of the all-order tail bound: the alpha valuations, exact chart substitutions, and branch/infinity uniformity still need certification. But the central local-height terms now have a plausible integral-logarithm normal form, and the p-divisible multiplication issue is removed for every finite residue disk in this fiber.
+
+
+## References and normalization notes
+
+- F. Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, arXiv:1904.04622v2, Proposition 2.5 and §2.1.2 for the ordinary local-height/sigma formula; §4.1 for the common-zero comparison of \(\sigma_p([m]Q)\) and \(f_m(Q)\).
+- B. Mazur, W. Stein, and J. Tate, *Computation of p-adic heights and log convergence*, Doc. Math. (Extra Volume, 2006), especially the theorem characterizing \(\sigma(t)=t+\cdots\in t\mathbb Z_p[[t]]\) at good ordinary primes. Sage's padic_sigma reference documents the same integral output convention for a minimal model at a good ordinary prime.
+- The local-height formula must be transported to Cipollini's chosen invariant differentials and logarithm conventions. Any change of invariant differential rescales the formal parameter and sigma normalization; any height normalization rescales the displayed fixed prefactor. Those are included in the still-open scalar-budget check, not silently assumed to be units.
