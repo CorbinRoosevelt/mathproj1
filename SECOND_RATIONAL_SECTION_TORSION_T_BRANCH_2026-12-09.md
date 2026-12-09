@@ -119,10 +119,10 @@ The remaining three equations are therefore a system in just \((\lambda,b,c)\). 
 
 ## 5. Current status
 
-- The surface still has geometric Mordell--Weil rank \(2\), by the previously recorded \(I_3,I_3,IV\) fiber calculation and Shioda--Tate.
-- \(Q\) is a rational nontorsion section, so the arithmetic rank over \(\mathbb Q(k)\) is at least \(1\) and at most \(2\).
-- The corrected monic section \(S\) is exactly \(-Q+2R\); it does not establish arithmetic rank \(2\).
-- The next decisive calculation is to solve the full seven-variable coefficient ideal over \(\overline{\mathbb Q}\), including both \(a=0\) and \(a\ne0\), then determine the Galois action on its section solutions. No claim about arithmetic rank \(2\), or about the perfect-cuboid conjecture, is made.
+ - The surface has geometric Mordell--Weil rank \(2\), and its arithmetic rank over \(\mathbb Q(k)\) is now determined to be exactly \(1\).
+- The apparent second monic section \(S\) is exactly \(-Q+2R\); it is a torsion translate and adds no new generator.
+- A separate explicit section over \(\mathbb Q(i)(k)\), together with its conjugation identity, proves the arithmetic-rank statement. See `TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md`.
+- This result concerns the generic auxiliary elliptic surface only; it does not prove nonexistence of perfect cuboids.
 
 Literature and code:
 - B. Butler and A.-S. Elsenhans, “Arithmetic information of rational elliptic surfaces, and Shioda’s rank 68 surface” (2026), especially Theorem 1.2: https://link.springer.com/article/10.1007/s40993-026-00803-5
