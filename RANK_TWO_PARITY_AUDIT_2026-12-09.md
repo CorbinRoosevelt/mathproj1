@@ -242,3 +242,72 @@ so the product of the two left-hand expressions is
 which is square by (2D_1D_2D_3=g^2(af+be+cd)^2). Thus the all-odd case imposes one independent squareclass condition, not two.
 
 This edge-coordinate form may be easier to compare with the Gaussian/Beauville gcd-product restrictions in `BeauvilleCharacters.lean` and `QuarterCharacters.lean`. No implication from these conditions to a contradiction has been established.
+
+
+## 8. A sharper reduction of the two-odd, torsion-O branch
+
+There is a useful extra consequence in the pair-(O) case once one uses that all three points lie on the **same** curve \(D_N\). Fix the two odd-coefficient positions, say 1 and 2. The Kummer relation with torsion sum \(O\) gives
+\[
+[t_1t_2]=1,\qquad
+[(1+t_1)(1+t_2)]=1,\qquad
+[(1-t_1)(1-t_2)]=1
+\]
+in \(\mathbb Q^*/\mathbb Q^{*2}\). Write \(X_i=1-t_i^2\). Multiplying the last two conditions gives
+\[
+[X_1X_2]=1.
+\]
+On the other hand, because both points lie on \(D_N:N\eta_i^2=t_i(1-t_i^2)\),
+\[
+[t_iX_i]=[N]\quad(i=1,2).
+\]
+Dividing these two identities gives \([t_1/t_2][X_1/X_2]=1\). Since \([t_1t_2]=1\), the squareclass \([t_1/t_2]\) is also trivial, so
+\[
+[X_1/X_2]=1.
+\]
+Together, \([X_1X_2]=[X_1/X_2]=1\) imply
+\[
+\boxed{1-t_1^2\in\mathbb Q^{*2},\qquad
+1-t_2^2\in\mathbb Q^{*2}.}
+\]
+Substituting back into the common-curve equations then gives
+\[
+\boxed{t_1/N\in\mathbb Q^{*2},\qquad
+t_2/N\in\mathbb Q^{*2}.}
+\]
+Thus there are nonzero rationals \(u_1,u_2,v_1,v_2\) with
+\[
+t_i=Nu_i^2,\qquad v_i^2=1-N^2u_i^4
+\quad(i=1,2).
+\]
+
+In particular, each of the two selected points gives a rational point on the quartic
+\[
+C_N:\quad v^2=1-N^2u^4.
+\]
+For \(u\ne0\), the explicit map
+\[
+X=\frac{2(1+v)}{u^2},\qquad
+Y=\frac{4(1+v)}{u^3}
+\]
+sends \(C_N\) to
+\[
+E_N^+:\quad Y^2=X^3+4N^2X.
+\]
+Indeed, substituting \(v^2=1-N^2u^4\) gives \(Y^2=X^3+4N^2X\) identically. The point has \(X>0\) because \(0<t_i<1\) allows the positive choice \(v_i=\sqrt{1-t_i^2}>0\).
+
+This is a stronger necessary condition than the pair-(O) Kummer equations as previously listed: the same-curve condition forces each selected coordinate separately onto the quartic \(C_N\), rather than merely imposing products of squareclasses. It is not a contradiction. The quartic is a genus-one curve with its own rational-point problem, and the two points must still satisfy the original compatibility equation with the third point. No rank or torsion claim about \(E_N^+\) is made here.
+
+### Research value and limitations
+
+This reduction gives a concrete secondary elliptic curve attached to the pair-(O) parity branch. It suggests a targeted test: determine whether the two points on \(C_N\) can coexist with
+\[
+t_3=\frac{1-t_1t_2}{t_1+t_2}
+\]
+and the requirement that \(t_3(1-t_3^2)/N\) is a rational square. That combined condition is the actual remaining obstruction; merely proving that \(C_N\) has no rational points for some values of \(N\) would only eliminate those parameters.
+
+The pair-(T) branch does not yield the same individual-square conclusion by this argument. Its class equations instead give
+\[
+[t_1t_2]=[N],\qquad
+[(1-t_1^2)(1-t_2^2)]=[N],
+\]
+which are compatible with the two individual factors having nontrivial, different squareclasses. Keep the O and T branches separate.
