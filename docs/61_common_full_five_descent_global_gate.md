@@ -133,3 +133,20 @@ This is dimensionally consistent: 1+1+1+1+1=5=genus(C). The three pair quotients
 Even if the Jacobian is isogenous to a product of five elliptic curves, five independent elliptic 2-Selmer computations do **not** automatically constitute a full 2-descent on Jac(C). The isogeny kernel, its 2-primary structure, and compatibility/gluing conditions between factor classes must be accounted for. A product-level calculation that omits those data can overcount or undercount the actual covering classes.
 
 The companion specification must identify the actual descent object/map and say whether the five-factor decomposition is used, how its isogeny kernel and gluing are handled, or whether “full-five” refers to another construction. Until that is recovered, “full-five” remains a label rather than a reproducible mathematical definition.
+
+
+### Consistency check against the paper's bibliography and terminology
+
+A source-level search of the complete pinned TeX gives an additional caution. The bibliography includes Kani–Rosen, *Idempotent relations and factors of Jacobians* (1989), but the key `KR` is not cited anywhere in the manuscript body. Fisher is cited for specific elliptic higher 2-isogeny / 8-descent computations, not for the common “full-five” assertion. Thus the bibliography does not supply a citation that identifies “full-five” with the five-factor Jacobian decomposition above.
+
+The phrase occurs in the paragraph immediately after the paper rewrites the genus-five curve as the four-square condition
+\[
+x,\quad x-U^2,\quad x-V^2,\quad x-W^2\quad\text{all squares}.
+\]
+That local context may be mathematically relevant to the intended descent, but it still does not define the descent object, the meaning of “five,” or the Selmer map. The source-consistent conclusion is therefore:
+- the five-elliptic-factor isogeny is independently established geometry;
+- the main text separately asserts an exact “full-five” 2-descent;
+- no textual citation or definition in the manuscript connects those two facts;
+- identifying them would be an unsupported inference until the companion package is inspected.
+
+This also prevents a subtle circularity in our audit: Kani–Rosen is the standard framework supporting the geometric decomposition, but its presence in the bibliography alone is not evidence that the authors used it to construct or certify their descent.
