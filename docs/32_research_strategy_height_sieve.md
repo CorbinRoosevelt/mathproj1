@@ -33,3 +33,18 @@ At the current research branch head, the project repository contains the audit n
 - Uniformity over every accepted chart: open audit obligation.
 - 968-fiber theorem: neither disproved nor independently certified by this audit.
 - Global perfect-cuboid nonexistence: open.
+
+
+## Update: preferred local-height route (Dec 8, 2026)
+
+The exact equation (9) in Cipollini's paper shows that \(\rho\) is a difference of two elliptic local \(p\)-adic heights plus two squared elliptic logarithms. The preferred next proof attempt is now the sigma/division-polynomial normal form from Bianchi, not a generic reconstruction of the height expression from first principles.
+
+For (38,29), the finite-field hypotheses have been checked completely at \(p=11,13\): the genus-five curve has good reduction; every affine residue point and its two quotient images have been enumerated; all reduction orders are 2 or 4, hence prime to \(p\). The eight points at infinity admit a separate cancellation of the two local-height singularities by the ratio of their elliptic formal parameters.
+
+The next sprint is deliberately narrow:
+1. Obtain and certify the exact normalization-aware valuations of \(\alpha_{UV},\alpha_{UW}\) at \(p=11,13\).
+2. Verify the sigma/division-polynomial unit identity in the exact local-height normalization used in the package.
+3. Close the infinity-chart ratio with the package's exact quotient-pair signs.
+4. If these checks pass, write the all-order coefficient proof and compare it to the companion statement. If any fails, isolate the exact failed scalar or chart rather than widening the project.
+
+The finite/branch disk work is no longer a reason to inspect every branch series separately: the quotient maps are integral on the finite affine model, so the elliptic local unit pulls back integrally even at ramification points. Do not move to the other seven terminal fibers until the (38,29) scalar and infinity checks are complete. See docs/34 and docs/31.
