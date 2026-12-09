@@ -15,6 +15,8 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
+**Current unrestricted line (2026-12-09):** the new [common-hypotenuse reduction](UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md) rewrites every primitive perfect cuboid as three Pythagorean triples with common hypotenuse and proves that their three primitive scaling factors are pairwise coprime divisors of the space diagonal. This is a complete reformulation, not a nonexistence proof; it explicitly retains nonprimitive face triples. It is the active independent line and does not depend on the 968-fiber package.
+
 **Priority clarification (2026-12-09):** the global congruent-number configuration and its rank-two Kummer constraints remain a major parallel line; the rank-two relation and all seven parity patterns are audited in [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md). The latest short-term target in RESEARCH_HANDOFF_2026-12-09.md §§42–44 is the rational-root-specific modular sieve for Sharipov's third polynomial, with the explicit warning that no fixed finite set of root-mod-p tests can finish the problem. The earlier quarter-abscissa context is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md); the broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
 
 A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
@@ -39,6 +41,6 @@ A second, broader search covered the Sharipov polynomial conjectures, prime-powe
 
 The expanded audit now includes the separate AMRAL PC–NTC line (64 rounds), Asiryan's 54/76 factor-pattern theorem for Sharipov's third polynomial, and the corrected Paulsen–West rank≥2 obstruction. See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§15–17, and [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§33–34.
 
-## 968-fiber package audit
+## Historical 968-fiber package audit (inactive)
 
 The separate branch 968-fibers-(Cipollini) contains a 968-row method index, but its inspected Git snapshot has a blocking manifest mismatch: only 492 tracked files are present against 5,584 physical manifest entries, with 5,544 expected paths missing. The default verifier therefore cannot pass on that snapshot. The audit is in [PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md](PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md). The optional mathematical replay list is also only seven legacy certificate scripts, not a full replay of all 968 proof rows. The common full-five descent remains the highest-priority global proof gate identified in that branch's docs/61; its listed source files are among the missing paths.
