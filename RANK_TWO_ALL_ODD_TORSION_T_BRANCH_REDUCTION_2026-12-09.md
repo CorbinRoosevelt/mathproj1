@@ -460,8 +460,8 @@ The specialization \(k=1\) is only a device to prove generic
 nontorsion; it is outside the small real interval required by the
 cuboid branch. This result does not prove that the specialized curves
 for admissible rational \(k\) have positive rank, nor that their
-rational points enter \(0<r<C/2\). The generic rank is at least one,
-not determined exactly.
+rational points enter \(0<r<C/2\). **Update from §8:** the geometric generic rank is exactly two;
+over \\(\\mathbb Q(k)\\) the rank is either one or two.
 
 
 ## 8. The geometric generic Mordell--Weil rank is exactly two
