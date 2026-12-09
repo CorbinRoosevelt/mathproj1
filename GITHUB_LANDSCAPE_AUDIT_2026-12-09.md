@@ -393,3 +393,15 @@ The paper excludes 54 of the 76 nontrivial complete degree partitions, leaving 2
 Asiryan arXiv:2610.10643 resolves the Paulsen–West proof gap rather than refuting its rank conclusion. The original torsion-translation argument only swaps the relevant abscissa sequences on odd indices; Asiryan replaces it with a division-polynomial / primitive-divisor argument. A perfect cuboid's three associated points generate rank at least two on the congruent-number curve, even when the ambient curve has rank greater than two.
 
 This is a global necessary condition that can be combined with the actual squarefree parameter N=sf(abcg/2). It does not by itself exclude the rank-two or higher curves. Any future use must distinguish the valid theorem from the flawed original proof.
+
+
+## 18. Sharipov third polynomial: isolate the PCP-relevant retained pattern
+
+The combination of yachi's ThirdConjecture descent and Asiryan's 22-pattern normal form suggests a sharper target than proving all of the third conjecture at once.
+
+- A hypothetical nondegenerate cuboid gives a positive rational root of the third degree-12 polynomial (equivalently a factor X^2-r with r>0).
+- The yachi descent proves every nonzero rational root r is either a rational square or the negative of a rational square. It does **not** exclude the positive-square case.
+- A positive square root r=m^2 gives the reflected rational linear factors (X-m)(X+m). In the complete degree partition this is the 10+1+1 pattern: a degree-10 even irreducible factor plus the two linear factors. This is one of the 22 patterns retained by Asiryan's 54/76 theorem.
+- The normal form further forces the degree-10 factor to be an even irreducible factor with positive square constant term. This is a concrete algebraic target.
+
+Priority: attack the 10+1+1 pattern first. Derive its exact coefficient/constant-term constraints and compare them with the rational-root parametrisation, yachi's cuboid equivalence, and local prime restrictions. The other 21 retained patterns may be relevant to full irreducibility, but they are not the first PCP-specific target. The negative-square root / type-A branch is not the branch that rules out a perfect cuboid.
