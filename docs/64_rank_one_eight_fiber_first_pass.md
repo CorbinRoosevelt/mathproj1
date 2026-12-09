@@ -219,6 +219,47 @@ the main issues:
 5. independent terminal root-solver certificates showing the final state
    sets are empty.
 
+### A conditional all-order coefficient lemma
+
+The claimed tail exponent has a short formal-series derivation once the
+chartwise integrality inputs are proved. On one accepted chart, suppose:
+1. the chart parameter is `s), the formal-group argument has the form
+   `u(s) in p*Z_p + s*Z_p[[s]]), and the formal logarithm has integral
+   coefficients `sum b_n*u^n/n`, with `b_n in Z_p`;
+2. the centered local logarithm is `L(s)=L_0+I_0(s)), with
+   `v_p(L_0)>=-1`, and `I_0=integral(omega)`;
+3. `omega` and `X*omega` have integral power-series coefficients in
+   `Z_p[[s]] ds`, `I_1=integral(X*omega)`, and the local-height identity is
+   `lambda=lambda_0+c_2*I_0^2+2*integral(omega*I_1)+K*I_0`, with
+   `c_2,K in Z_p`;
+4. the exact scalar has `v_p(alpha)>=-3`.
+
+Then for every positive degree N,
+`v_p([s^N]lambda) >= -2*floor(log_p(N+1))`.
+Indeed, each formal integration divides the coefficient of degree n by
+n+1, losing at most `floor(log_p(n+1))`; the two-integral term loses at
+most twice this amount. The same estimate holds for `I_0^2).
+
+For the composed formal logarithm, the coefficient of degree N in
+`u(s)^n` is integral when n<=N. When n>N, at least n-N factors must
+come from the constant term of u, which is p-divisible. After division
+by n, the valuation is at least `n-N-v_p(n)`, which is no smaller than
+`-floor(log_p(N+1)`. Thus
+`v_p([s^N]I_0)>=-floor(log_p(N+1))`. The positive-degree coefficients
+of `alpha*L(s)^2` are consequently bounded below by
+`-4-2*floor(log_p(N+1))` under the stated `L_0) and alpha bounds.
+Combining the local-height and squared-log terms gives the claimed
+`-4-2*floor(log_p(N+1))` lower bound for `rho).
+
+This is a conditional lemma, not a claim that the current package has
+verified its hypotheses on every chart. It isolates the genuine work:
+prove integrality of the pulled-back differentials and sigma/local-height
+unit on every ordinary, branch, zero, two-torsion, and infinity chart;
+certify `v_p(L_0)>=-1`, `c_2,K in Z_p`, and
+`v_p(alpha)>=-3` exactly; then verify the retained-coefficient precision.
+The finite tail arithmetic checked in section 7 follows from this lemma
+once those hypotheses are instantiated.
+
 The eight Omega files are not the terminal root-solver certificates. The
 proof's table of empty final state sets remains a source assertion until the
 corresponding per-prime series, precision, and root-exclusion outputs are
