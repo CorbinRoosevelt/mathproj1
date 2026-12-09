@@ -198,3 +198,9 @@ This is a structural equivalence and a useful cleanup of the twist bookkeeping, 
 ### Fifth-quotient prior-art correction (Dec 8, 2026)
 
 Cipollini's arXiv:2609.14526v1 §3 explicitly uses the fifth quotient \(E_B:y^2=R(R+U^4)(R+V^4)\) on fibers \((80,33)\) and \((94,93)\), proving rank zero by higher \(2\)-isogeny descent and excluding the torsion points. The fifth quotient is therefore already a concrete rank-zero fiber tool. The eight terminal rank-one height/Kummer rows in that paper use other pairs of elliptic quotients; the rank of \(E_B\) on those eight rows is not reported. A rank-zero result there would give direct exclusions; rank one could add a height equation. The fact that the \(E_B\) Kummer coordinates are squares identically on \(C\) does not automatically give a new independent state restriction. See docs/26 §2.48.
+
+
+### Uniform p-adic height-tail audit (Dec 8, 2026)
+
+The all-order coefficient estimate used by Cipollini's p-adic height sieves remains a load-bearing proof obligation, not an independently verified theorem in this project. Conditional on
+\(v_p(c_N)\ge -4-2\lfloor\log_p(N+1)\rfloor\), the rescaled term \(p^3c_N(pz)^N\) has valuation at least \(N-1-2\lfloor\log_p(N+1)\rfloor\ge20\) for \(p\ge11,N\ge23\); the elementary tail arithmetic is sound. Naskręcki–Verzobio's Theorem 1.1 and Lemma 3.3 give exact pointwise local-height/division-polynomial valuation identities, but do not alone imply coefficientwise bounds for a varying analytic family or uniformity over accepted charts. The independent audit target is the (38,29) pair \(E_{UV},E_{UW}\) at \(p=11,13\). See [docs/31](31_uniform_padic_height_tail_audit.md) for the proof obligations and decision rule. The supplied bad-prime \(\Omega\) certificate is a distinct stage and does not certify the good-prime Taylor tail.
