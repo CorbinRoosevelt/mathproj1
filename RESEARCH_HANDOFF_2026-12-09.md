@@ -593,3 +593,35 @@ and its inverse-map parameter is t=1; changing the sign of Y gives t=-1. The poi
 **Conditional proof-status statement:** if the local Kummer bases and the resulting Selmer enumeration in local_2selmer_experiment.py are independently verified, the three fibers (3,2), (4,1), and (5,4) are unconditionally excluded from master hits by a rank-zero 2-descent plus the torsion calculation above. Until an independent Magma/Sage reproduction is recorded, treat this as a strong computationally supported result, not yet a certified theorem.
 
 The earlier sentence in §17 saying the dimension-2 cases merely leave rank at most 1 was wrong: it overlooked the rational point of order 4. Also, the earlier “extra square test” in §3 is withdrawn as explained in §18.
+
+
+## 20. The published tau-square filter is automatic on the Cassels model
+
+The corrected birational map also explains a subtle point in Peschmann's Section 3.1. The paper defines the same Cassels model
+
+    E: Y^2 = (X+B)(X-2*gamma^2)(X+2*gamma^2)
+         = (X+B)(X^2-4*gamma^4)
+
+and the rational function
+
+    tau(X) = 4*gamma^2*(X+B)/(X^2-4*gamma^4).
+
+With the correct Y-coordinate
+
+    Y = (X^2-4*gamma^4)*t/(2*gamma),
+
+the inverse is
+
+    t = 2*gamma*Y/(X^2-4*gamma^4),
+
+and therefore, on every rational point P=(X,Y) away from the two poles,
+
+    tau(P) = (2*gamma*Y/(X^2-4*gamma^4))^2.
+
+Thus tau(P) is automatically a rational square. It is positive whenever it is nonzero; tau(P)=0 occurs at the third 2-torsion point X=-B, which corresponds to t=0 and is not an admissible Euclid parameter. Consequently the paper's positive-square lifting filter is redundant for the displayed Cassels Weierstrass model once the correct Y-coordinate is used. The only exceptional points are the two poles X=±2*gamma^2 and the zero point X=-B, all corresponding to boundary values t=0 or t=infinity.
+
+This does not invalidate the master-hit construction: it simplifies it. It means every nonexceptional rational point of this E gives a rational quartic point, and the remaining Master-Hit conditions are the arithmetic conditions |t|>1, reduced numerator/denominator coprime (automatic in lowest terms), and opposite parity. The sign t -> -t does not matter for the Master-Hit.
+
+The arXiv paper states the Cassels curve, X-map and tau function, and formulates the positive-square test in Lemma 3.1: https://arxiv.org/abs/2605.00573 (see §3.1). A separate Lean formalization repository records the corrected Y-coordinate and an explicit counterexample to the paper-printed auxiliary Y-expression: https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2605.00573. We independently obtain the same corrected Y-coordinate from the inverse formula above.
+
+This observation is why the rank-zero argument in §19 applies directly to the quartic: there is no hidden squareclass obstruction left between E(Q) and H_(m,n)(Q), away from the listed boundary points.
