@@ -1236,3 +1236,12 @@ This proof is recorded in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md, now upda
 r^2+k=t s^2,\quad Q=t h^2,\quad S=(r^2-k)s^2.
 \]
 This is a useful support separation, but not yet a global obstruction. Do not claim that it proves nonexistence or that the resulting system has no integer solutions without the remaining coordinate compatibility conditions.
+
+
+## §51. Coprimality among the reduced parameters (2026-12-09)
+
+From §50 and \(r^2+k=t s^2\), one also gets
+\[
+\gcd(t,k)=\gcd(t,r^2-k)=1.
+\]
+For the first identity, a common prime divisor of t and k would divide r², contradicting \(\gcd(t,r)=1\). For the second, a common prime divisor of t and r²−k also divides r²+k, hence 2r²; since t is odd and coprime to r, this is impossible. Thus t is coprime to \(r k(r^2-k)h\). This remains a necessary-condition package, not an obstruction; primes common to t and s remain possible.
