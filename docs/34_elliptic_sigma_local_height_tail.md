@@ -136,3 +136,22 @@ The exact distributions are:
 - \(p=13\): sixteen affine curve points; the \(UV\)-quotient orders are \(2\) (eight points) and \(4\) (eight points), while all sixteen \(UW\)-quotient points have order \(2\).
 
 The smooth projective curve has eight rational points at infinity, treated separately by the sigma-ratio cancellation in §4. Thus every finite residue disk of the genus-five curve at these two primes has an explicitly checked, prime-to-\(p\) multiplication index: \(m=2\) at \(p=11\), and \(m\in\{2,4\}\) for \(UV\) and \(m=2\) for \(UW\) at \(p=13\). This is stronger than merely knowing \(p\nmid\#E(\mathbb F_p)\), and directly matches the local-disk parameterization needed by the sieve.
+
+
+### Branch-disk simplification
+
+The finite-disk argument is naturally made on the elliptic quotient, then pulled back to the genus-five curve. On the finite affine chart the quotient maps are given by the integral formulas
+\[
+P_{ij}=(T^2,T y_i y_j).
+\]
+At \(p=11,13\), the genus-five model has good reduction: \(U,V,W\) are nonzero modulo \(p\), and \(U^2,V^2,W^2\) are pairwise distinct modulo \(p\), so its six branch values remain distinct. The enumeration in the script covers every affine \(\mathbb F_p\)-point of this smooth model. Each such point maps into an elliptic residue disk whose reduction order is \(2\) or \(4\), as listed above.
+
+Therefore the local sigma/division-polynomial unit on the elliptic residue disk can be pulled back through \(P_{ij}\). Since the map is given by integral functions on the finite affine chart, the pullback remains an integral analytic unit even when the map is ramified at a branch point. In particular, branch points do not require a separate nonintegral change from \(T\) to a square-root parameter for the coefficient estimate; they require only that the quotient map be used as a morphism on the integral model. The explicit formulas provide that on the finite chart.
+
+Likewise, the elliptic abelian logarithm pulls back integrally: on each finite disk,
+\[
+L_i(P_i)=m_i^{-1}\log_{\widehat E_i}([m_i]P_i),
+\]
+where \(m_i\in\{2,4\}\) is a \(p\)-adic unit and \([m_i]P_i\) lies in the formal group. The formal logarithm has coefficient loss at most \(v_p(n)\), and composition with the integral quotient map preserves the bound.
+
+This reduces the finite/branch chart obligation to checking the local model and normalizations, rather than computing a separate series at each branch. Infinity remains separate because the quotient points map to \(O\) there and the two singular local heights must be cancelled against each other.
