@@ -13,7 +13,7 @@ The global perfect-cuboid problem remains open. The fresh search found useful ne
 
 The most actionable additions are:
 
-1. **A recent prime–cofactor restriction on edges** (Yi Yu, Zenodo 24702719 / aiXiv 2612.00398, dated 2026-12-01): if (a) is an edge of a primitive perfect cuboid and (N=a) for odd (a), (N=a/2) for even (a), then every factorization (N=p^k m), with (p
+1. **A recent prime–cofactor restriction on edges** (Yi Yu, Zenodo 24702719 / aiXiv 2612.00398, dated 2026-12-01): if $a$ is an edge of a primitive perfect cuboid and $N=a$ for odd $a$, $N=a/2$ for even $a$, then every factorization (N=p^k m), with (p
 mid m), satisfies (p\le m^2). In particular, an edge (4p^k) with (p\ge5) is impossible. This is a promising arithmetic filter, but the paper self-identifies as AI-assisted, not Lean-formalized, and not human peer-reviewed; its proof has not been independently audited here.
 2. **A new mod-77 family for Sharipov's third cuboid polynomial** (Yi Yu, Zenodo 24700459 / aiXiv 2612.00435, dated 2026-11-30): irreducibility is claimed under (gcd(c,77)=1), (a^2\equiv58c^2\pmod{77}), (b^2\equiv4c^2\pmod{77}). The paper says the full problem remains open and discloses AI derivation/review with no human peer review. Treat it as a family-specific candidate lemma pending proof audit.
 3. **A detailed normal form for factorization of the degree-12 third cuboid polynomial** (Valery Asiryan, arXiv:2611.10012, 2026-11-04): 54 of 76 nontrivial complete irreducible degree patterns are excluded; 22 remain. Crucially, the paper explicitly says it does **not** exclude rational roots. Since the cuboid-relevant positive rational root is a square, the relevant residual target is the subset of those 22 patterns containing a reflected pair of rational linear factors. Existing project notes enumerate 12 such patterns. This is a sharper target than attempting all 22 indiscriminately.
@@ -228,6 +228,9 @@ The following labels should be used in subsequent notes:
 - Yi Yu, *A Prime–Cofactor Bound on Edges*, https://aixiv.online/abs/2612.00398 and https://zenodo.org/records/24702719
 - Yi Yu, *An Irreducibility Family Modulo 77*, https://aixiv.online/abs/2612.00435 and https://zenodo.org/records/24700459
 - AMRAL, *The perfect cuboid at measured strength*, https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/
+- AMRAL, *Which body diagonals a perfect cuboid can have*, https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/
+- AMRAL, *FDRS–XDG*, https://amral.evemisslab.com/en/research-packages/fdrs-xdg/
+- AMRAL, *Perfect Cuboid × PITC*, https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/
 - Peschmann, https://arxiv.org/abs/2604.28072
 - Cipollini, https://arxiv.org/abs/2609.14526
 - yachi/lean-playground, https://github.com/yachi/lean-playground
