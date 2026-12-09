@@ -40,7 +40,7 @@ The earlier real bound \(C\ge10\sqrt3/9\), with \(k=2-C\), gives
 
 **Theorem 1.** For every real \(k,r,d\) satisfying
 \[
-0<k<2/25,\quad 0<r<1-k/2,\quad d^2=D_k(r),
+0<k<k_*,\quad 0<r<1-k/2,\quad d^2=D_k(r),
 \]
 the corresponding point on \(E_k(\mathbb R)\) has
 \[
