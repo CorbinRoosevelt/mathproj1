@@ -13,6 +13,10 @@ To set up your new GitHub repository, follow these steps:
 After following the steps above, you can remove this section from the README file.
 
 
+## Latest product-only audit
+
+- [Product-only valuation synthesis](PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md): every hypothetical cuboid in the product-only branch forces (m_1=xyz/\gcd(xyz,\kappa)) and (e=S/(m_1-\kappa/\gcd(xyz,\kappa))) to be squares; the exact finite audit is `product_only_m1_valuation_audit.py`. This is a deduction from existing source lemmas, not a novelty claim or a branch elimination.
+
 ## Research protocol
 
 Future work must follow [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md): initialize from the current README and handoff, reconcile conflicting priorities, state global case coverage before calculations, verify scripts by actually running them, distinguish independent verification from internal checks, and commit only after assessing mathematical force and prior art. The current primary global line is the three-parameter product-only reduction and its square-radicand family; the common-hypotenuse/Gaussian-state line is paused because of substantial prior-art overlap. Generated rank two and rank three remain separate in the congruent-number approach. Never modify `main`, and do not work on the 968-fiber package unless explicitly requested.
