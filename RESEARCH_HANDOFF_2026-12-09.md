@@ -1024,3 +1024,24 @@ The best immediate target is the two-odd, torsion-O branch: combine its new quar
 t_3=\frac{1-t_1t_2}{t_1+t_2}
 \]
 and the same-curve condition \(N\eta_3^2=t_3(1-t_3^2)\). Determine whether this creates a genus-one or higher-genus covering with a tractable descent. In parallel, keep the torsion-T and all-odd branches open. The generated-rank-three case remains a separate global intersection problem on the compatibility surface in \(E_N^3\); no rank-two Kummer relation applies there.
+
+
+## §45. Rank-two relation correction and quarter-triangle valuation filter
+
+The pair-O quartic is a standard 2-isogenous reformulation, not a new obstruction; see §8.1 of RANK_TWO_PARITY_AUDIT_2026-12-09.md. The exact rank-two relation also has arbitrary odd coefficients in its odd positions. In particular, a pair-O pattern gives
+[
+r_1Q_1+r_2Q_2+2kQ_3=O,qquad r_1,r_2	ext{ odd},
+]
+not generally (Q_1+Q_2+2kQ_3=O). Writing (r_1=2u+1,r_2=2v+1) yields (Q_1+Q_2in2H), with (H=langle Q_1,Q_2,Q_3angle); it does not identify the half as a multiple of (Q_3). This correction and the general subset formula are in §9 of RANK_TWO_PARITY_AUDIT_2026-12-09.md. No useful bound on the odd coefficients has been found, so do not continue the EDS idea by treating them as 1.
+
+A separate, concrete conditional filter has been derived from the open quarter-triangle branch in the external yachi Lean project. If (T_1=(ag,bc,de)) is a quarter triangle and (k=gcd(ag,bc)), then (ag/k) is a square. For each prime (pmid a), with (A=v_p(a),B=v_p(b),C=v_p(c),G=v_p(g)), primitivity (gcd(a,b,c)=1) gives the exact necessary conditions:
+- if (pmid b), then (p
+mid c,g) and (A-min(A,B)) is even;
+- if (pmid c), then (p
+mid b,g) and (A-min(A,C)) is even;
+- if (p
+mid bc), then (A+G) is even; in particular, odd (A) forces (pmid g,f).
+
+The full derivation and limitations are in QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md. This is only a conditional valuation filter; it does not contradict known prime-support results or prove Theorem K. It must not be described as a new global obstruction.
+
+**Priority change:** deprioritize pair-O unless the paired quartic points and the third-point condition yield a descent beyond the standard 2-isogeny. For the quarter-triangle route, seek an independent global restriction on the indicated common prime support/valuation patterns, not another restatement of the quartic or Gaussian identities. Keep rank three separate and preserve the open status of the perfect-cuboid problem.
