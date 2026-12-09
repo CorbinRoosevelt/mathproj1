@@ -4,6 +4,10 @@ Last updated: 2026-12-09
 
 This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
 
+Latest literature audit: see [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). In particular, Asiryan's October 2026 paper proves that the three congruent-number-curve points associated with any positive cuboid configuration generate a subgroup of rank at least two; this is a necessary condition, not a nonexistence proof. Yelle's January 2026 paper is explicitly exploratory and does not claim a definitive impossibility result. The new audit is based on the primary arXiv texts.
+
+Editorial caution: the earlier section titled “CRITICAL AUDIT ERRATUM” contains a withdrawn false diagnosis of the Kummer-coordinate ordering. The correction later in this file is authoritative: the original class (-1,-d,d) is correct. Do not use the false erratum as a mathematical claim.
+
 ## 0. Global status and scope
 
 The perfect-cuboid problem remains open. The repository's PROOF.txt documents unconditional exclusions of the two individual fibers (80,33) and (94,93); it does not establish exhaustion over all coprime opposite-parity (m,n). METHOD.json describes those two fibers. Do not describe these computations as a global proof.
