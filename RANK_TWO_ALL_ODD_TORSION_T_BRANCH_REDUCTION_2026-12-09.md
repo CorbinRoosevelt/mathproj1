@@ -396,7 +396,7 @@ In particular:
   and so is not a rational parameter.
 - The Weierstrass discriminant is
   \[
-  \Delta=-\frac{64}{27}(C-2)^3(C+2)^3(27C^2-100),
+  \Delta=-\frac{4096}{27}(C-2)^3(C+2)^3(27C^2-100),
   \]
   consistent with the nonsingularity assertion for rational
   admissible \(C\).
