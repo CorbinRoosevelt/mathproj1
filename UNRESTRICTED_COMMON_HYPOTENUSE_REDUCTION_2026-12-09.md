@@ -359,3 +359,45 @@ v_2(m_2n_2)\geq v_2(m_1n_1)+2,
 and the symmetric statement holds if \(v_2(y)<v_2(x)\). Because each Euclid pair is coprime and of opposite parity, the valuation of its product is exactly the valuation of its unique even member.
 
 This is an unrestricted necessary condition on the three Euclid pairs. It is a genuine constraint on the full parameterization, but it does not by itself force a contradiction: the three even parameters can have precisely this valuation pattern. It is useful as a first gate before attempting odd-prime compatibility or a global descent. A closely related valuation gate is used in the recent fixed-factorization analysis of \(D=p^2q\), but the lemma above requires no factorization hypothesis on \(D\).
+
+
+## 13. Modularly forced edge divisors
+
+There is a simple local test that applies directly to the four square conditions. For a prime \(p\), let \(S_p\) be the set of quadratic residues modulo \(p\), including zero. If
+\[
+a=x^2,\quad b=y^2,\quad c=z^2\pmod p,
+\]
+then a perfect cuboid requires
+\[
+a,b,c,\ a+b,a+c,b+c,\ a+b+c\in S_p.
+\]
+Thus, if every unordered triple \(a,b,c\in S_p\) satisfying these four sum conditions contains zero, at least one edge is divisible by \(p\).
+
+An exact enumeration gives the following small-prime results:
+
+| Prime \(p\) | \(|S_p|\) | Number of admissible unordered residue triples | Conclusion |
+|---:|---:|---:|---|
+| 3 | 2 | 2 | \(3\mid xyz\) |
+| 5 | 3 | 4 | \(5\mid xyz\) |
+| 7 | 4 | 7 | \(7\mid xyz\) |
+| 11 | 6 | 11 | \(11\mid xyz\) |
+| 19 | 10 | 28 | \(19\mid xyz\) |
+
+For \(p=7\), the complete admissible list is
+\[
+(0,0,0),(0,0,1),(0,0,2),(0,0,4),
+(0,1,1),(0,2,2),(0,4,4).
+\]
+Every triple contains zero. This confirms Roberts's divisibility conclusion, while correcting a minor omission in the list printed in his proof: \((0,1,1)\) also satisfies all four square-residue conditions. The omission does not affect the theorem's conclusion.
+
+The corresponding enumeration for \(p=19\) has 28 admissible unordered triples; all contain zero. This independently verifies the modular conclusion stated by Roberts for 19. The 3-, 5-, and 11-divisibility restrictions are also included in Roberts's discussion of previously known constraints.
+
+I added [forced_edge_divisors_modular_scan.py](forced_edge_divisors_modular_scan.py), a standard-library script that performs the exact residue test for every prime up to a requested bound using integer bitsets. Running it with the default limit 5000 returns exactly
+\[
+\boxed{3,5,7,11,19.}
+\]
+This last statement is a **bounded computational observation**, not a theorem that no larger prime can pass the same test. The five individual divisibility conclusions are exact: they follow from exhaustive enumeration of the finite residue sets for those five primes.
+
+The forced primes need not divide the same edge. Since the cuboid is primitive, no prime can divide all three edges, but this local argument alone does not determine how the five primes are distributed among the three edges. That allocation problem is a possible bridge to the pairwise-coprime scale factors \(h_x,h_y,h_z\), although the forced-edge primes need not divide \(D\).
+
+Reference for the 7- and 19-divisibility theorems and the cited earlier 3-, 5-, and 11-divisibility constraints: Tim S. Roberts, [Some constraints on the existence of a perfect cuboid](https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf), *Australian Mathematical Society Gazette* (2010), pp. 29–31.
