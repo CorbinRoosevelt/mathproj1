@@ -1,0 +1,150 @@
+FIXED_LOCAL_SEED 271828182
+TARGET EuV_56_37_U1767_V4144
+UVW 1767 4144 4505
+ORIGINAL_RAW_AINVS [ 0, -2320228139407484, 0, -5381938028027748115689452339200,
+12487324057177205486239753616084813545786572800 ]
+ORIGINAL_T (2320228139407484 : 0 : 1)
+ISOGENOUS_AINVS [ 0, -9280912557629936, 0, 21527752112110992462757809356800, 0 ]
+ISOGENOUS_2TORSION_ROOTS [ 0, 4562466770018800, 4718445787611136 ]
+T (0 : 0 : 1)
+2T (0 : 1 : 0)
+a = -580057034851871
+b = 84092781687933564307647692800
+S = [ -1, 2, 3, 5, 7, 17, 19, 23, 31, 37, 53, 257, 2377 ]
+The vector space S1 = S^(phi)(E/Q) has basis
+[]
+The vector space S1' = S^(phihat)(E'/Q) has basis
+[ 391, 7, 1258, 9010, 514, 80818 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=                 0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=                 6  |
+  |     Therefore rank E(Q) <= 4                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta1 : S1 x S1 -> Z/2Z ***
+The pairing Theta1 : S1 x S1 -> Z/2Z has matrix
+Matrix with 0 rows and 0 columns
+The vector space S2 = ker(Theta1) has basis
+[]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=              0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=                 6  |
+  |     Therefore rank E(Q) <= 4                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta1' : S1' x S1' -> Z/2Z ***
+The pairing Theta1' : S1' x S1' -> Z/2Z has matrix
+[0 0 0 0 0 0]
+[0 0 1 0 1 1]
+[0 1 0 0 1 1]
+[0 0 0 0 0 0]
+[0 1 1 0 0 0]
+[0 1 1 0 0 0]
+The vector space S2' = ker(Theta1') has basis
+[ 391, 9010, 1131571, 615643 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=              0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=              4  6  |
+  |     Therefore rank E(Q) <= 2                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta2 : S2 x S2' -> Z/2Z ***
+The pairing Theta2 : S2 x S2' -> Z/2Z has matrix
+Matrix with 0 rows and 4 columns
+The vector space S3 = ker_L(Theta2) has basis
+[]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=           0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=              4  6  |
+  |     Therefore rank E(Q) <= 2                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta2' : S2' x S2 -> Z/2Z ***
+The pairing Theta2' : S2' x S2 -> Z/2Z has matrix
+Matrix with 4 rows and 0 columns
+This is the transpose of Theta2 as expected.
+The vector space S3' = ker_L(Theta2') has basis
+[ 391, 9010, 1131571, 615643 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=           0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=           4  4  6  |
+  |     Therefore rank E(Q) <= 2                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta3 : S3 x S3 -> Z/2Z ***
+The pairing Theta3 : S3 x S3 -> Z/2Z has matrix
+Matrix with 0 rows and 0 columns
+The vector space S4 = ker(Theta3) has basis
+[]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=        0  0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=           4  4  6  |
+  |     Therefore rank E(Q) <= 2                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta3' : S3' x S3' -> Z/2Z ***
+The pairing Theta3' : S3' x S3' -> Z/2Z has matrix
+[0 1 1 1]
+[1 0 1 0]
+[1 1 0 1]
+[1 0 1 0]
+The vector space S4' = ker(Theta3') has basis
+[ 13793850490, 5546943430 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=        0  0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=        2  4  4  6  |
+  |     Therefore rank E(Q) <= 0                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta4 : S4 x S4' -> Z/2Z ***
+The pairing Theta4 : S4 x S4' -> Z/2Z has matrix
+Matrix with 0 rows and 2 columns
+The vector space S5 = ker_L(Theta4) has basis
+[]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=     0  0  0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=        2  4  4  6  |
+  |     Therefore rank E(Q) <= 0                      |
+  \---------------------------------------------------/
+*** Computing the pairing Theta4' : S4' x S4 -> Z/2Z ***
+The pairing Theta4' : S4' x S4 -> Z/2Z has matrix
+Matrix with 2 rows and 0 columns
+This is the transpose of Theta4 as expected.
+The vector space S5' = ker_L(Theta4') has basis
+[ 13793850490, 5546943430 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=     0  0  0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=     2  2  4  4  6  |
+  |     Therefore rank E(Q) <= 0                      |
+  \---------------------------------------------------/
+*** Preparing to compute the pairing Theta5' : S5' x S5' -> Z/2Z ***
+*** Computing the pairing Theta5' : S5' x S5' -> Z/2Z ***
+(1) : . . . [0 0]
+(2) : . . . [0 0]
+The pairing Theta5' : S5' x S5' -> Z/2Z has matrix
+[0 0]
+[0 0]
+The vector space S6' = ker(Theta5') has basis
+[ 13793850490, 5546943430 ]
+  /---------------------------------------------------\
+  |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
+  |---------------------------------------------------|
+  |  dim_2 ( E'(Q)/phi E(Q) )   <=     0  0  0  0  0  |
+  |  dim_2 ( E(Q)/phi'E'(Q) )   <=  2  2  2  4  4  6  |
+  |     Therefore rank E(Q) <= 0                      |
+  \---------------------------------------------------/
+RESULT rankbound 0
+IMAGE_DIMS_phi [ 0, 0, 0, 0, 0 ]
+IMAGE_DIMS_dual [ 6, 4, 4, 2, 2, 2 ]
+
