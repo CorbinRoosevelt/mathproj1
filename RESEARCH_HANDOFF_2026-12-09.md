@@ -1135,7 +1135,16 @@ This does **not** eliminate the product-only branch. It makes precise why both s
 
 ### 47.4 Exact computational audit
 
-A separate standard-library Python audit, `product_only_m1_valuation_audit.py`, enumerates odd primitive triples through (x\le1500) with (R) square and (Q>0), then checks the exact rational valuation formulas above for every prime dividing (xyz). It found no discrepancy. This is an exact finite audit, not a proof and not an independent formal verification. Its output is recorded in the companion note.
+The first execution attempt timed out because the script factored every coordinate inside the innermost cubic loop. That was a genuine audit-script performance defect; the script was corrected to factor coordinates only after the exact (R=\kappa^2), (Q>0) filters pass. The corrected fetched source was then executed in a fresh Python kernel. It passed for (x\le1500), with:
+- 20 product-only primitive (R)-square triples having (Q>0);
+- 82 prime-coordinate incidences checked;
+- 51 one-coordinate cases with (v_p(\kappa)<v_p(x_i));
+- 4 one-coordinate cases with (v_p(\kappa)\ge v_p(x_i));
+- 13 two-coordinate unequal-exponent cases;
+- 13 two-coordinate equal-exponent good cases;
+- 1 two-coordinate equal-exponent bad case.
+
+All exact rational valuation assertions and both branch identities passed. This is a finite consistency audit, not a proof and not an independent formal verification. The script's current SHA on the research branch is `dfa69b2c541a17e9fccfe13156f728d30a0b3828`.
 
 ### 47.5 Scope and next step
 
