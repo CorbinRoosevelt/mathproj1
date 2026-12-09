@@ -499,3 +499,20 @@ These are exploratory computations, not certified Selmer outputs yet. The next v
 The dimensions are consistent with the unavoidable rational 2-torsion image: T1 is divisible by 2, while T2 and T3 have the same nonzero class in E(Q)/2E(Q). A Selmer dimension of 2 or 3 is not itself a rank determination, since nontrivial Sha[2] may contribute. No nonexistence conclusion follows from this table.
 
 Primary reference for the general Selmer/local-duality framework: Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, https://math.mit.edu/~poonen/f01/weakmw.pdf.
+
+
+### Squareclass representatives for independent reimplementation
+
+The script's current global Selmer elements, represented by triples (b1,b2,b3) modulo coordinatewise rational squares, are:
+
+- (m,n)=(3,2), dimension 2:
+      (1,1,1), (-15,21,-315), (15,51,765), (-1,119,-119).
+- (m,n)=(4,1), dimension 2:
+      (1,1,1), (-30,-14,420), (30,46,1380), (-1,-161,161).
+- (m,n)=(5,2), dimension 3:
+      (1,1,1), (21,1,21), (-5,-5,25), (-105,-5,525),
+      (-1,-41,41), (-21,-41,861), (5,205,1025), (105,205,21525).
+- (m,n)=(5,4), dimension 2:
+      (1,1,1), (10,10,100), (-1,31,-31), (-10,310,-3100).
+
+These are finite squareclass representatives from the prototype, not claimed rational points. An independent Magma/Sage implementation should reproduce the same subspaces (up to changing representatives by squares) before we rely on the dimensions.
