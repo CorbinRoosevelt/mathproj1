@@ -324,3 +324,27 @@ At p dividing U, the discriminant valuation is 4*v_p(U), the colliding-root diff
 At p dividing V, the analogous statements hold with v_p(V): split multiplicative I_(4*v_p(V)) and Tamagawa number 4*v_p(V).
 
 Together with §11, this now gives an explicit basis for the full local Kummer image at **every odd prime dividing the discriminant** of E_(m,n). The prime 2 remains to be treated separately. These local bases do not, by themselves, yield a global Selmer bound.
+
+
+## 14. First 2-adic reduction of the fixed-fiber model (not yet the full local image)
+
+Shift x=e1+z, where e1=2*V^2. The curve becomes
+
+    y^2 = z*(z+4*V^2)*(z+4*U^2).
+
+For admissible (m,n), U is odd and V is even. Therefore
+
+    4*V^2 = 0 mod 8
+    4*U^2 = 4 mod 8.
+
+If z is odd, then
+
+    z*(z+4*V^2)*(z+4*U^2) = z^2*(z+4) mod 8.
+
+An odd 2-adic square is 1 mod 8, so every Q_2-point with odd z must satisfy
+
+    z = 5 mod 8.
+
+Conversely, if z is any odd integer congruent to 5 mod 8, the product is 1 mod 8 and hence is a square in Q_2, so this gives a Q_2-point. Its Kummer class is (5,5,1) in the shifted-root coordinate order (z,z+4*V^2,z+4*U^2).
+
+This is only one class and one necessary condition. The full local Kummer image at 2 has dimension 3 and still needs to be computed, with separate treatment of even z and the cases v_2(V)=1 versus v_2(V)>=2. Do not treat this preliminary congruence as a complete 2-adic descent.
