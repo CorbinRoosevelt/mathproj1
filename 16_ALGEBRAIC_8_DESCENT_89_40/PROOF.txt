@@ -1,0 +1,100 @@
+===== SOURCE NOTE: proofs/PROOF_89_40_ALGEBRAIC_DESCENT.md =====
+Canonical source: work/v1/solo_grh_two_hours_20260910/PROOF_89_40_ALGEBRAIC_DESCENT.md. Relative source references resolve from that directory.
+
+# (89,40): unconditional rank zero and an exhaustive torsion obstruction
+
+Conclusion: CLOSED_UNCONDITIONAL, subject to the final acceptance report.
+This fiber uses a purely algebraic rank-zero proof, not the p-adic height sieve.
+
+U=6321,V=7120,W=9521. A point on the original positive fiber maps, by the
+forward map in PROOF_UNIFORM_HEIGHT_UPGRADES.md, to finite t>0 with
+y_U^2=t^2+6321^2 and y_W^2=t^2+9521^2. Therefore
+
+    (X,Y)=(t^2,t*y_U*y_W)
+
+is a rational point on
+
+    E: Y^2=X(X+39955041)(X+90649441)
+       =X^3+130604482 X^2+3621902131782081 X,
+
+with positive square X. This polynomial map has no finite denominator or
+singularity; t=0 and infinity are the excluded nonpositive/degenerate boundary.
+
+## Exact rank-zero computation and its hypotheses
+
+E has full rational 2-torsion. Its global minimal model is
+
+    [0,1,0,-2063941441047360,7342594178303257619508].
+
+Magma 2.29-10, using TwoPowerIsogenyDescentRankBound with Cutoff:=0 and
+MaxSteps:=6, proves algebraic rank upper bound zero. Two new independent remote
+sessions repeat this with different rational 2-isogeny kernels:
+
+| Raw kernel | Seed | Phi image dimensions | Dual image dimensions | Rank upper |
+|---|---:|---|---|---:|
+| (0,0) | 20260911 | 1,1,1,1,0,0 | 3,3,3,3,2,2 | 0 |
+| (-39955041,0) | 20260912 | 0,0,0,0,0 | 6,4,4,4,4,2 | 0 |
+
+The complete inputs assert the kernel has order two, save the raw and minimal
+coefficients, assert the resulting bound is zero, and print an end marker.
+The XML response, extracted text and submission metadata are saved with hashes.
+verify_magma89.py checks their binding, seeds, exact curves, kernels, all final
+image dimensions, the rank formula, and the absence of conditional or analytic
+commands. Both remote transcripts and the local verification are replayed in
+the fresh-workspace audit. The initial weaker PARI bound [0,2] is preserved as
+historical evidence and is not substituted for this full descent.
+
+The algorithm is Fisher's higher 2-isogeny descent. Theorem 2.1 describes the
+successive pairing kernels; Lemma 2.2 gives the upper bound from the resulting
+images (at the full eight-descent level, dim S5+dim S6'-2). Here it is 0+2-2=0.
+The rational 2-torsion and rational 2-isogeny hypotheses hold exactly. The
+algorithm works with rational conics and quadric surfaces; there is no unproved
+number-field class-group bound in this computation. Finiteness of Sha is not
+assumed in the pairing argument. [Fisher, Higher descents on an elliptic curve
+with a rational 2-torsion point](https://arxiv.org/html/1509.03234v1).
+Magma documents this implementation in its
+[2.21 release notes](https://magma.maths.usyd.edu.au/magma/releasenotes/2/21/).
+
+The verbose (0,0)-kernel transcript additionally records the support
+[-1,2,3,5,7,43,89,9521], the initial image bases [445] and [129,-1,9521], and
+the higher pairings. Its first nonzero displayed pairing is Theta4=[1,0,1]
+(dual transpose); the resulting final image bases are [] and [-1,1228209].
+The following dual pairing is zero. These are saved computational outputs with
+their generating program, not an assertion that their numeric ranks alone
+replace the descent theorem. Ordinary trust in the documented exact CAS
+implementation remains, as for the other reproducible certificates.
+
+## Complete torsion group, independently certified
+
+The following eight rational points are exhibited and checked exactly:
+
+    O, (0,0), (-39955041,0), (-90649441,0),
+    (-60182241, +192583171200), (-60182241, -192583171200),
+    ( 60182241, +953407061922), ( 60182241, -953407061922).
+
+Exact multiplication verifies they are torsion. Independent finite-field
+enumeration at the good primes 11,13,17,19,23 gives orders 16,16,16,16,24.
+Their gcd is 8. The usual prime-to-residue-characteristic torsion injection
+therefore bounds the rational torsion group by 8: for any prime l, choose the
+good reduction primes different from l, whose counts give the same necessary
+l-adic bound. In particular no residue-characteristic torsion exception is
+being hidden in the gcd argument. The eight exhibited points are the entire
+group. Rank zero now implies E(Q) consists exactly of these points.
+
+The sole positive torsion X is 60182241. It lies strictly between consecutive
+squares:
+
+    7757^2=60171049 < 60182241 < 60186564=7758^2.
+
+An integer which is a rational square is an integer square, by reducing the
+fraction to lowest terms. Thus none of E(Q) has positive rational-square X.
+The necessary image X=t^2>0 is impossible. This excludes the original positive
+fiber unconditionally. It also excludes all finite nonzero t on the direct
+genus-five curve; the sixteen boundary points remain exactly as described in
+the uniform note.
+
+Decisive artifacts are magma_audit89_zero.*, magma_audit89_other.*,
+verify_magma89.json and audit_89_torsion.json. The latter records the exact
+points, finite reductions and consecutive-square bounds. Both the primary and
+fresh replay copies are included. No subgroup saturation, Chabauty hypothesis,
+finite point-search completeness, GRH, BSD or analytic rank is used here.
