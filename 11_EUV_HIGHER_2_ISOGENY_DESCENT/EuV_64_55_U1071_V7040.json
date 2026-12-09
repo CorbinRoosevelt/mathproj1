@@ -1,0 +1,47 @@
+{
+    "target":  "EuV_64_55_U1071_V7040",
+    "family":  "EuV",
+    "fiber":  [
+                  64,
+                  55
+              ],
+    "conductor":  "13538728131073530",
+    "input_file":  "EuV_64_55_U1071_V7040.m",
+    "raw_output_file":  "EuV_64_55_U1071_V7040.txt",
+    "raw_xml_file":  "EuV_64_55_U1071_V7040.xml",
+    "run_model":  "isogenous_codomain",
+    "original_curve_order2_T":  "19645554744257276,0,1",
+    "run_T":  "0,0,1",
+    "calculator_url":  "https://magma.maths.usyd.edu.au/calc/",
+    "endpoint":  "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+    "software_version":  "Magma V2.29-10",
+    "service_seed":  299581307,
+    "local_script_seed":  20260908,
+    "total_time_seconds":  25.469,
+    "total_memory":  "64.12MB",
+    "calculator_max_seconds":  60,
+    "calculator_max_input_bytes":  50000,
+    "http_status":  200,
+    "rankbound":  "2",
+    "image_dims_phi":  "[ 0, 0, 0, 0, 0 ]",
+    "image_dims_dual":  "[ 4, 4, 4, 4, 4, 4 ]",
+    "no_grh_setting_in_input":  true,
+    "no_analytic_rank_call":  true,
+    "rank_transfer_via_Q_isogeny":  true,
+    "no_ledger_change":  true,
+    "review_history":  [
+                           {
+                               "status":  "AUTO_REVIEW_REJECTED",
+                               "reason":  "Batch upload of 43 locally generated research-model files to an untrusted external calculator was rejected as unacceptable risk before any EuV request was sent.",
+                               "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File work/v1/agents/magma_priority_runs/submit_euv_runs.ps1",
+                               "justification":  "May I submit the 43 conductor-sorted EuV codomain runs to the public Magma Calculator, preserving each raw transcript and service metadata?"
+                           },
+                           {
+                               "status":  "USER_EXPLICIT_APPROVAL",
+                               "authorization":  "User explicitly approved: Approve mathematical submissions; further curve calculations for research to public Magma.",
+                               "scope":  "Prepared MAGMA_PUBLIC_SUBMISSION_REVIEW and unchanged EuV43 batch.",
+                               "source":  "Root-agent authorization message dated 2026-09-08."
+                           }
+                       ],
+    "captured_utc":  "2026-09-08T18:41:19.1905784Z"
+}

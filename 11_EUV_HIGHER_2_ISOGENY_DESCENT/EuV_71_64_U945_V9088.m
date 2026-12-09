@@ -1,0 +1,22 @@
+// Clean fixed-seed no-GRH higher-descent proposal run: EuV fiber (71,64).
+// The rank routine is applied to the exact Q-isogenous full-E[2] codomain.
+SetSeed(20260908);
+SetVerbose("cbrank", 2);
+U := 945; V := 9088; W := 9137;
+assert W^2 eq U^2 + V^2;
+E0 := EllipticCurve([0,-54567979441089788,0,-2977664370107259807362072071634944,162485128130478526661442359891719329176354262351872]);
+T0 := E0![54567979441089788,0,1];
+E := EllipticCurve([0,-218271917764359152,0,11910657480429039229448288286539776,0]);
+T := E![0,0,1];
+print "FIXED_LOCAL_SEED", 20260908;
+print "TARGET", "EuV_71_64_U945_V9088";
+print "UVW", U, V, W;
+print "ORIGINAL_RAW_AINVS", [0,-54567979441089788,0,-2977664370107259807362072071634944,162485128130478526661442359891719329176354262351872];
+print "ORIGINAL_T", T0;
+print "ISOGENOUS_AINVS", [0,-218271917764359152,0,11910657480429039229448288286539776,0];
+print "T", T;
+print "2T", 2*T;
+r, im1, im2 := TwoPowerIsogenyDescentRankBound(E,T : Cutoff:=0, MaxSteps:=6);
+print "RESULT rankbound", r;
+print "IMAGE_DIMS_phi", im1;
+print "IMAGE_DIMS_dual", im2;

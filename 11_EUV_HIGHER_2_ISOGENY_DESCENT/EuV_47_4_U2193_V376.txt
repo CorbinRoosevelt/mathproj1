@@ -1,20 +1,19 @@
-FIXED_LOCAL_SEED 271828182
+FIXED_LOCAL_SEED 20260908
 TARGET EuV_47_4_U2193_V376
 UVW 2193 376 2225
 ORIGINAL_RAW_AINVS [ 0, 92355606388996, 0, 29560407448651607736320000,
 2730069355026013371257802612917534720000 ]
 ORIGINAL_T (-92355606388996 : 0 : 1)
 ISOGENOUS_AINVS [ 0, 369422425555984, 0, -118241629794606430945280000, 0 ]
-ISOGENOUS_2TORSION_ROOTS [ -369742220330000, 0, 319794774016 ]
-T (0 : 0 : 1)
+T (-369742220330000 : 0 : 1)
 2T (0 : 1 : 0)
-a = 23088901597249
-b = -461881366385181370880000
+a = -46237764714626
+b = 534482621579503405233770625
 S = [ -1, 2, 3, 5, 7, 17, 23, 43, 47, 79, 89, 367 ]
 The vector space S1 = S^(phi)(E/Q) has basis
 []
 The vector space S1' = S^(phihat)(E'/Q) has basis
-[ -161, -2, 1645, -395, -89, -1835 ]
+[ 345, 1505, 17, 553, 89, 5505 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
@@ -36,14 +35,14 @@ The vector space S2 = ker(Theta1) has basis
   \---------------------------------------------------/
 *** Computing the pairing Theta1' : S1' x S1' -> Z/2Z ***
 The pairing Theta1' : S1' x S1' -> Z/2Z has matrix
-[0 0 1 1 0 1]
+[0 1 0 0 1 0]
+[1 0 0 0 1 1]
 [0 0 0 0 0 0]
-[1 0 0 0 1 1]
-[1 0 0 0 1 1]
-[0 0 1 1 0 1]
-[1 0 1 1 1 0]
+[0 0 0 0 0 0]
+[1 1 0 0 0 1]
+[0 1 0 0 1 0]
 The vector space S2' = ker(Theta1') has basis
-[ -2, -25991, 14329, 396727 ]
+[ 17, 553, 1848441, 8441 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
@@ -68,7 +67,7 @@ The pairing Theta2' : S2' x S2 -> Z/2Z has matrix
 Matrix with 4 rows and 0 columns
 This is the transpose of Theta2 as expected.
 The vector space S3' = ker_L(Theta2') has basis
-[ -2, -25991, 14329, 396727 ]
+[ 17, 553, 1848441, 8441 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
@@ -95,7 +94,7 @@ The pairing Theta3' : S3' x S3' -> Z/2Z has matrix
 [0 0 0 0]
 [0 0 0 0]
 The vector space S4' = ker(Theta3') has basis
-[ -2, -25991, 14329, 396727 ]
+[ 17, 553, 1848441, 8441 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
@@ -120,7 +119,7 @@ The pairing Theta4' : S4' x S4 -> Z/2Z has matrix
 Matrix with 4 rows and 0 columns
 This is the transpose of Theta4 as expected.
 The vector space S5' = ker_L(Theta4') has basis
-[ -2, -25991, 14329, 396727 ]
+[ 17, 553, 1848441, 8441 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
@@ -131,16 +130,16 @@ The vector space S5' = ker_L(Theta4') has basis
 *** Preparing to compute the pairing Theta5' : S5' x S5' -> Z/2Z ***
 *** Computing the pairing Theta5' : S5' x S5' -> Z/2Z ***
 (1) : . . . [0 1 1 1]
-(2) : . . . [1 0 0 0]
-(3) : . . . [1 0 0 0]
-(4) : . . . [1 0 0 0]
+(2) : . . . [1 0 1 0]
+(3) : . . . [1 1 0 1]
+(4) : . . . [1 0 1 0]
 The pairing Theta5' : S5' x S5' -> Z/2Z has matrix
 [0 1 1 1]
-[1 0 0 0]
-[1 0 0 0]
-[1 0 0 0]
+[1 0 1 0]
+[1 1 0 1]
+[1 0 1 0]
 The vector space S6' = ker(Theta5') has basis
-[ -7600511, -4667873 ]
+[ 354636609, 4667873 ]
   /---------------------------------------------------\
   |   SUMMARY TABLE      Step No :  6  5  4  3  2  1  |
   |---------------------------------------------------|
