@@ -392,6 +392,8 @@ In particular:
   \(k=k_*\), while \(k-4<0\), the cubic has **positive**
   discriminant for every admissible rational \(k\). It therefore has
   three distinct real roots throughout the rational admissible interval.
+  Every coefficient of \(g_k(X)\) is positive for \(k>0\), so
+  \(g_k(X)>0\) for \(X\ge0\); all three roots are therefore negative.
   At the endpoint it has a repeated root, but that endpoint is irrational
   and so is not a rational parameter.
 - The Weierstrass discriminant is
