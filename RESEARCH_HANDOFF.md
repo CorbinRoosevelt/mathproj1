@@ -1,0 +1,91 @@
+# Research handoff — Cipollini 968-fiber audit
+
+Last updated: 2026-12-08
+Canonical repository: https://github.com/CorbinRoosevelt/mathproj1
+Working branch: ccr-92cf07cd-v02ct4
+Latest known research commit at handoff creation: 4ebe6b6497906e2e45f7dc64fb0bdef22470026c
+Primary subject repository: https://github.com/mrricky22/968-fibers
+Primary paper: Cipollini, arXiv:2609.14526v1
+Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/210328/source0.tex
+
+## Read this first in every new conversation
+1. Read this file.
+2. Read docs/46_standing_novelty_gate_and_ledger.md before proposing a research task.
+3. Read docs/39, docs/40, docs/49, docs/50, and docs/51 for current proof intake, structural checks, scope audit, independent Lean overlap, and corrected 44-fiber list.
+4. Check the current branch head before writing. This SHA is a checkpoint, not a guarantee that no later commits exist.
+5. Do not ask the user to resend the proof summary or independent_omega_38_29.json data. Both were supplied in this conversation and are summarized below.
+6. Never infer that a file was independently opened merely because its contents were summarized by the user.
+
+## User's standing research instructions
+- Seek novelty before doing work. Do not rediscover published results or reproduce existing package computations without a clear audit purpose.
+- For every substantial task, state prior art, exact possible new delta, value, and a pruning condition before doing it.
+- Periodically interrogate the method and prune redundant paths.
+- Add substantive discoveries and corrections to the repository as work progresses.
+- Be honest about what is user-supplied, independently checked, or still unverified.
+- Do not repeatedly ask for the full archive or same proof file. The user already supplied a detailed proof summary for the eight unconditional replacement fibers.
+- Do not claim autonomous background progress between turns.
+
+## Objective and scope
+Audit the mathematical and computational support for Cipollini's elimination of 968 residual perfect-cuboid master-tuple fibers, especially the uniform all-order p-adic height-tail estimate and its role in the height/Kummer sieve. This is a bounded-fiber result (m <= 100), not a proof of the unrestricted perfect cuboid conjecture.
+
+## Archive status
+The public mrricky22/968-fibers repository exposes one binary artifact, 968_fiber_package.zip (90,276,716 bytes; previously recorded blob SHA 2ed52afdfdb2e285907e6f27316aca0e2a9b675b). No separate proof file, certificate index, or scripts are publicly indexed. Repeated GitHub searches did not expose the internals. Do not waste time repeating ZIP extraction/search attempts.
+
+The user supplied the substance of proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md in a detailed summary. Treat that summary as available evidence, but distinguish it from direct inspection of the original file. Do not ask for it again.
+
+## Current mathematical state
+### Structural facts checked algebraically
+- The genus-five fiber curve is the degree-eight cover with three quadratic equations y_i^2=t^2+d_i^2, six geometric branch values, total ramification 24, genus 5.
+- The positive master-tuple construction gives a valid forward map into the curve when the two required square conditions hold. No inverse surjectivity is needed.
+- The four elliptic quotient models and listed rational half-point Kummer coordinates are algebraically consistent.
+- A finite odd-index subgroup maps surjectively to every finite 2-primary quotient; full odd-prime saturation is not needed.
+- These checks validate architecture only; they do not verify actual rank, torsion, component, local-tree, height, or terminal certificates.
+
+### User-supplied summary for eight unconditional replacement fibers
+Pairs: (38,29), (41,18), (64,49), (64,55), (73,64), (74,3), (92,13), (100,59).
+The supplied summary describes the genus-five curve and forward map; four elliptic quotients and explicit halves; PARI/Magma rank bounds, Kummer parity and torsion tests; exact component/Kummer images; complete bad-prime Omega trees; division-polynomial local heights; rank-one p-adic height equality and exact alpha scalars; the all-order estimate v_p([u^N]rho) >= -4-2 floor(log_p(N+1)); p^20 finite precision with independent expansions and terminal disk searches; and empty final global state sets.
+The summary reports detailed per-prime outputs. These claims are not independently source-verified here. Structural parts above were independently checked; computational certificates and the all-order proof remain source-level audit obligations.
+
+### All-order tail lemma and literature
+The paper asserts the coefficient bound on every accepted chart and defers its derivation to proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. Existing literature (Balakrishnan et al. Lemma 4.5/Prop. 4.6; Duque-Rosero–Hashimoto–Spelier Prop. 5.2) supplies related logarithmic coefficient losses. This is precedent for the logarithmic loss, not Cipollini's exact -4 constant, chart coverage, scalar valuations, or finite precision.
+A conditional formal-group derivation is recorded in docs/34_elliptic_sigma_local_height_tail.md: integral formal logarithms and normalized sigma/division-polynomial units give logarithmic losses; exact scalar valuation and chart normalization remain necessary. Do not redo this derivation absent a specific counterexample or missing hypothesis.
+
+### Paper's fiber partition — corrected
+The native TeX source says among the final 120 fibers, 46 are handled first; 44 use variants of Proposition 5; two, (80,33) and (94,93), use a purely algebraic higher 2-isogeny rank-zero target.
+The other 74 consist of 35 higher 2-isogeny rank-zero cases, 23 central-L-value rank-zero cases, six genus-three/full-five/CM cases, eight rank-one height/Kummer cases, plus (71,64) and (89,40). Thus there are 44 Proposition-5 variants plus eight separate rank-one height/Kummer cases = 52 cases in the broad height/Kummer family.
+Do not call all 52 identical computations: the 44 Proposition-5 variants are heterogeneous (three rank-one quotients, direct genus-five calculation, genus-three/CM bridge, extra square/component/Kummer conditions). Proposition 5's proof explicitly relies on the all-order tail estimate for each terminal polynomial test. Exact per-fiber rho/chart/hypothesis mapping still needs extraction from companion records.
+The exact displayed 46-fiber list and corrected removal of (80,33),(94,93) are in docs/51_exact_44_fiber_list_and_tail_scope.md. Earlier wording accidentally called the 46 displayed rows 44; corrected in commit 4ebe6b6497906e2e45f7dc64fb0bdef22470026c.
+
+## Novelty gate
+Before any substantial task, record: (1) prior art; (2) exact possible new delta; (3) value; (4) pruning condition; (5) result label: known / independently checked / audit finding / new method / new theorem / unresolved.
+Do not claim novelty merely because a calculation is repeated independently. Independent verification can still be valuable, but label it accurately.
+
+## Paths already pruned or deprioritized
+- Re-deriving genus-five geometry, forward map, Kummer identities, odd-index group theory: established and algebraically checked.
+- More generic literature surveys on p-adic sigma functions and rank bounds: sufficient prior art located.
+- More finite coefficient experiments: finite samples cannot prove an all-order bound.
+- Repeated public GitHub searches for binary package internals: no useful route found.
+- Porting the independent Lean rank-zero descent to the eight rank-one target fibers: none of the eight appears in its 91-fiber list, and its README says its method needs rank zero and Sha[2]=0. Keep that project only as a reference for independent finite-certificate checking.
+
+## Best next research task
+Build a dependency/coverage matrix for the 44 Proposition-5 variants, not a blanket claim that all 52 are identical. For each of the 44 list: exact variant and geometric reduction; whether a p-adic rho series is used; exact rho expression and quotient(s); primes and chart families; scalar alpha bounds if relevant; all-order tail lemma invocation and matching hypotheses; finite-degree precision evidence separately from the infinite tail; terminal solver completeness.
+Then compare with the eight rank-one cases already summarized. The potential contribution is identifying a missing hypothesis or uncovered chart/application. If the companion proof has a uniform theorem and complete table covering all rows, close this question and move to independent source/certificate verification of one representative nontrivial case.
+Do not reconstruct the package proof from scratch unless a concrete gap is identified.
+
+## Important existing research notes
+docs/39_unconditional_eight_fiber_proof_audit_intake.md
+docs/40_structural_checks_unconditional_eight_fibers.md
+docs/41_rank_bounds_and_division_polynomial_literature.md
+docs/42_magma_descent_provenance.md
+docs/43_all_order_tail_sigma_bridge.md
+docs/44_magma_rank_bound_exact_interpretation.md
+docs/45_novelty_pruning_checkpoint.md
+docs/46_standing_novelty_gate_and_ledger.md
+docs/47_external_review_prior_art_and_finite_test_correction.md
+docs/48_archive_discoverability_check.md
+docs/49_scope_audit_uniform_height_tail_52_applications.md
+docs/50_independent_lean_fiber_overlap_and_pruning.md
+docs/51_exact_44_fiber_list_and_tail_scope.md
+
+## New-conversation bootstrap prompt
+Continue the Cipollini 968-fiber proof audit. First read RESEARCH_HANDOFF.md in CorbinRoosevelt/mathproj1 on branch ccr-92cf07cd-v02ct4, then read docs/46_standing_novelty_gate_and_ledger.md and the latest scope notes. Check the current branch head. Do not ask me to resend the proof summary or the 38_29 Omega data. Apply the novelty/pruning gate before every substantial task, avoid repeating completed work, distinguish user-supplied from independently verified evidence, and commit substantive updates to the repository. Continue with the dependency matrix for the 44 Proposition-5 variants; stop if the companion proof already covers all hypotheses.
