@@ -264,3 +264,28 @@ x^4+x^2y^2+y^4=(x^2+xy+y^2)(x^2-xy+y^2).
 Every prime dividing \(\gcd(s^2,t)\) is coprime to \(xyz\), and the previous local argument shows it is congruent to \(1\pmod3\). In particular it is odd and cannot divide both displayed factors: their difference is \(2xy\), a unit at such a prime. Thus the prime-power contribution of \(\gcd(s^2,t)\) is supported in exactly one of the two Eisenstein norm factors.
 
 **Status and limitation.** This does not force the overlap to be trivial: primes \(p\equiv1\pmod3\) can divide either factor. It converts the unresolved overlap into a divisor of a specific quartic in the original coordinates, with a precise allocation between two coprime factors. No contradiction or descent follows yet.
+
+
+## Sharpening the shared-prime congruence to 1 modulo 12
+
+The earlier conclusion \(p\equiv1\pmod3\) for \(p\mid\gcd(s,t)\) can be strengthened using the square represented by the original coordinate \(z\).
+
+For such a prime, \(p\nmid xyz\), \(p\ne2,3\), and modulo \(p\) we have
+\[
+z^2=x^2+y^2,\qquad Q=0.
+\]
+As before,
+\[
+0\equiv Q=z^2(x^2+y^2)-x^2y^2
+\equiv z^4-x^2y^2=(z^2-xy)(z^2+xy).
+\]
+Put \(u=x/y\in\mathbb F_p^\times\).
+
+- If \(z^2=xy\), then \(u^2-u+1=0\). Thus \((u+1)(u^2-u+1)=u^3+1=0\). Since \(p\ne3\), \(u\ne-1\), so \(u\) has exact order 6. But \(u=(z/y)^2\) is a square in \(\mathbb F_p^\times\).
+- If \(z^2=-xy\), then \(u^2+u+1=0\). Thus \(u^3=1\), and since \(p\ne3\), \(u\ne1\), so \(u\) has exact order 3. Hence \(-u\) has exact order 6. But \(-u=(z/y)^2\) is a square.
+
+In a cyclic group of order \(p-1\), an element of exact order 6 is a square only if \(12\mid p-1\). Therefore
+\[
+\boxed{p\mid\gcd(s,t)\Longrightarrow p\equiv1\pmod{12}.}
+\]
+This strengthens the previous mod-3 restriction. It still does not rule out such primes.
