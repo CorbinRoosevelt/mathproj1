@@ -1061,7 +1061,7 @@ The 3-adic asymmetry note is retained as a **strict local necessary condition** 
 
 ### Corrective action
 
-`RESEARCH_PROTOCOL.md` is now the governing procedure. The README links it. The default global target is the unrestricted common-hypotenuse system, retaining all three face triples, all three pairwise-coprime scale factors, the residual factor, and every equal-valuation case. The immediate mathematical bottleneck remains coupling the three cross-face Pythagorean equations with the Euclidean parameter identities. Rank-two Kummer work is parallel; rank three remains separate and open. The fixed-prime third-polynomial sieve cannot be completed merely by adding more primes (see §43), and the quarter-triangle branch remains conditional (see §45).
+`RESEARCH_PROTOCOL.md` is now the governing procedure. The README links it. At the time §46 was first written, it selected the unrestricted common-hypotenuse system as the default target. That choice was premature: it did not reconcile the prior-art audit in §§16–17 of the common-hypotenuse note with the broader product-only reduction in handoff §27 and GITHUB_LANDSCAPE_AUDIT §§2–2.4. Section §47 supersedes that priority.
 
 ### Verification status after the procedure correction
 
@@ -1072,3 +1072,71 @@ The exact source contents of both `torsion_t_branch_3adic_asymmetry_audit.py` an
 This is an execution of the fetched source contents, not an independent Magma/Sage/Lean verification of the mathematical proofs. The 3-adic asymmetry still has no targeted prior-art search, so no novelty claim is warranted. Do not continue this local branch unless it combines with global denominator/height information or eliminates a genuine case.
 
 No complete proof has been obtained. This section records a process correction, not mathematical progress toward nonexistence.
+
+
+## §47. Priority arbitration and first audit of the product-only branch (2026-12-09)
+
+### 47.1 Reconcile the contradictory priorities
+
+A fresh repository-wide read found a contradiction that the previous procedure correction had failed to resolve:
+- README and protocol §9 named the common-hypotenuse line as primary.
+- The common-hypotenuse note §§16–17 explicitly says its Gaussian-state, common-hypotenuse and basic 2-adic mechanisms substantially overlap the AMRAL (p^2q) orbit programme, and should be paused unless a named open orbit is resolved or a factorization-uniform theorem is obtained.
+- GITHUB_LANDSCAPE_AUDIT §§2–2.4 and handoff §27 identify the Kantharr three-parameter product-only reduction as the primary new global-facing line, with an exhaustive normal form and a concrete unresolved branch.
+- DIRECTION_REVIEW §6 recommends the congruent-number compatibility surface as a separate global line; its rank-two/rank-three distinction remains important, but it does not erase the later product-only reduction.
+
+The earlier §46 decision to make common-hypotenuse the default was therefore not adequately justified. The current primary line is now the **three-parameter product-only reduction**. The common-hypotenuse formulation is retained as a supporting equivalence but paused because its central mechanism is already developed in prior work. This is a priority choice based on coverage, specificity of the residual problem, and novelty leverage—not a theorem that the product-only route will succeed.
+
+### 47.2 Target card
+
+**Universal target:** prove that no primitive perfect cuboid exists.
+
+**Exhaustive reduction being audited:** the external Kantharr Lean source normalizes every cuboid to (x>y>z>0), (x,y,z) odd and primitive; proves the (y^2=xz) subfamily impossible by an elementary quartic descent; and reduces every remaining hypothetical cuboid to the product-only case (y^2\ne xz), with
+[
+R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2,\quad
+Q=x^2z^2+y^2z^2-x^2y^2>0,
+]
+and the branch equation
+[
+A^2(xyz-\kappa)=xyz(x^2+y^2-z^2).
+]
+Its `ConverseFull.lean` gives an exact no-bad-prime criterion for integrality. The source files `Master.lean`, `Quartic.lean`, `Converse.lean`, `Valuation.lean`, `ConverseFull.lean`, and `Kernels.lean` were inspected. This remains a source-level audit; the external Lean project has not been built independently here.
+
+**Remaining bottleneck:** exclude the product-only configurations satisfying the square-radicand, positive-branch, integer-square, and no-bad-prime conditions. The Route F code's relevant candidate variables are
+[
+h=\gcd(m,\kappa),\quad m_1=m/h,\quad k_1=\kappa/h,\quad d=m_1-k_1,\quad e=S/d.
+]
+A hypothetical cuboid forces (d\mid S), (A^2=m_1e), and the square conditions on (m_1,e). The unresolved task is to prove that no product-only triple satisfies all these constraints, not merely to find more local filters.
+
+**Falsifier:** any exact product-only triple with (R=\kappa^2), (Q>0), (d\mid S), both (m_1) and (e) squares, and no bad prime would refute the proposed exclusion. A local residue class alone is not a counterexample; it must satisfy the exact global integer conditions.
+
+### 47.3 Exact valuation synthesis: every hypothetical cuboid has (m_1) square
+
+Let (m=xyz), (S=x^2+y^2-z^2), (h=\gcd(m,\kappa)), and (m_1=m/h). The following is a hand-proved corollary of the external source's existing identities and valuation lemmas; novelty is **not established**.
+
+For a hypothetical cuboid, (A^2Q=m(m+\kappa)), (A^2(m-\kappa)=mS), and (\kappa^2=R).
+
+For a prime (p\mid m), primitivity means that (p) divides exactly one or exactly two of (x,y,z).
+
+- If (p\mid x) and (p\nmid yz), then (Q\equiv y^2z^2\not\equiv0\pmod p). Put (a=v_p(x)), (b=v_p(\kappa)). Then
+  [
+  v_p(m_1)=\max(a-b,0).
+  ]
+  If (b<a), the identity (A^2Q=m(m+\kappa)) gives (v_p(A^2)=a+b), which has the same parity as (a-b). If (b\ge a), (v_p(m_1)=0). Thus (v_p(m_1)) is even because (A^2) is a square. The cases where the unique variable is (y) or (z) follow from (Q\equiv x^2z^2) or (Q\equiv -x^2y^2\pmod p).
+
+- If (p\mid x,y) and (p\nmid z), then (S\not\equiv0\pmod p) and (U=(x^2-z^2)(y^2-z^2)\not\equiv0\pmod p). If (a=v_p(x)\ne b=v_p(y)), then (v_p(\kappa)=\min(a,b)); the branch equation gives (v_p(A^2)=\max(a,b)), which is also (v_p(m_1)). If (a=b=e_0), write (x=p^{e_0}x_0), (y=p^{e_0}y_0). If (p\mid x_0^2+y_0^2), the source's `pair_bad` lemma contradicts the cuboid divisibility (p^{e_0}\mid A^2). Otherwise (v_p(\kappa)=e_0) and (v_p(A^2)=v_p(m_1)=e_0). Hence this exponent is even. The pairs ((x,z)) and ((y,z)) use the same argument with the minus sign and the corresponding unit factor.
+
+Therefore every prime exponent in (m_1) is even:
+[
+\boxed{m_1\text{ is a perfect square}.}
+]
+Since (d=m_1-k_1), (gcd(m_1,k_1)=1), and (A^2d=m_1S), one gets (d\mid S) and (A^2=m_1e) with (e=S/d). Thus (e) is also a perfect square.
+
+This does **not** eliminate the product-only branch. It makes precise why both square tests are necessary. It also shows that an odd-exponent prime of (m_1) supported on two variables is not an automatic escape: unequal exponents give the exact maximum-exponent valuation; equal exponents are either the bad-prime exclusion or the good exact-valuation case.
+
+### 47.4 Exact computational audit
+
+A separate standard-library Python audit, `product_only_m1_valuation_audit.py`, enumerates odd primitive triples through (x\le1500) with (R) square and (Q>0), then checks the exact rational valuation formulas above for every prime dividing (xyz). It found no discrepancy. This is an exact finite audit, not a proof and not an independent formal verification. Its output is recorded in the companion note.
+
+### 47.5 Scope and next step
+
+The result above is a synthesis of the source's `A_sq_mul_Q`, `onevar`, `twovar_lt`, `twovar_eq_good`, and `twovar_eq_bad` mechanisms. It may overlap the unpublished Odom paper's Route F / Proposition 6.1 work; no novelty claim is made. The immediate research task is to derive a genuinely new global restriction on the simultaneous square conditions (m_1=r^2), (e=s^2), the squarefree kernels ((\alpha,\beta,\gamma)), and the no-bad-prime condition. Do not merely rerun a larger bounded scan or repeat the local valuation bookkeeping.
