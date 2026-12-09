@@ -324,3 +324,39 @@ t_1t_2+t_3(t_1+t_2)=1
 with \(t_3\) lying on the same \(D_N\). The common squareclass of \(1+t_i\) (equivalently \(1-t_i\)) is the remaining information in the pair-O condition. A future argument must exploit this coupling; merely computing the rank of \(Y^2=X^3+4N^2X\) or finding its rational points would not address it.
 
 Accordingly, §8 should be regarded as an algebraic normalization of one parity branch, not a claimed new obstruction. If the paired quartic points do not lead to a descent or a contradiction after imposing the third point, this branch should be deprioritized.
+
+
+## 9. Exact Mordell–Weil relation versus its Kummer shadow
+
+A useful correction to a tempting shorthand: a two-odd parity pattern does **not** give an exact relation of the form
+\[
+Q_1+Q_2+2kQ_3=O.
+\]
+The primitive rank-two relation has arbitrary odd coefficients in the selected positions. For the pair-(O) pattern it is
+\[
+r_1Q_1+r_2Q_2+2kQ_3=O,
+\qquad r_1,r_2\text{ odd},
+\]
+after relabelling. Write \(r_1=2a+1\) and \(r_2=2b+1\). Then the exact relation gives
+\[
+Q_1+Q_2=-2(aQ_1+bQ_2+kQ_3).
+\]
+Thus \(Q_1+Q_2\in 2H\), where \(H=\langle Q_1,Q_2,Q_3\rangle\). It does **not** say that the half is a multiple of \(Q_3\).
+
+More generally, if \(S\subseteq\{1,2,3\}\) is the set of odd coefficients in a primitive relation
+\[
+\sum_i r_iQ_i=T_0,\qquad T_0\in E_N[2],
+\]
+then writing \(r_i=2a_i+1\) for \(i\in S\) and \(r_i=2a_i\) otherwise gives the exact lattice statement
+\[
+\boxed{\sum_{i\in S}Q_i-T_0\in 2H.}
+\]
+The Kummer calculation only records the weaker ambient-group condition that this element lies in \(2E_N(\mathbb Q)\). The rank-two relation upgrades it to divisibility inside the generated subgroup.
+
+### Novelty audit and decision
+
+This is a correct integral-lattice refinement, but not yet a new arithmetic obstruction: it is an immediate rewriting of the primitive relation and supplies no bound on the odd coefficients \(r_i\), no height inequality, and no contradiction with the positive configuration. The pair-(O) quartic in §8 does not identify the half as a multiple of the third point. Any attempt to use elliptic divisibility sequences must retain the arbitrary odd coefficients; importing a rank-one primitive-divisor argument without a new uniform estimate would simply revisit Asiryan's already-established rank-one result.
+
+The targeted literature search found Asiryan's rank theorem (arXiv:2610.10643), whose division-polynomial/primitive-divisor argument excludes generated rank one, and the fixed-\(N\) compatibility-surface/Mordell–Lang theorem (arXiv:2609.38650), which proves finiteness but not emptiness. It did not locate a published theorem eliminating the rank-two lattice patterns above. This is a search result, not a proof that no such work exists.
+
+**Decision:** do not promote this observation as a breakthrough or continue the pair-(O) line by merely restating divisibility. A genuine next step would have to control the odd relation coefficients or exploit the extra condition \(\sum_{i\in S}Q_i-T_0\in2H\) together with the positive compatibility surface in a way not already supplied by quantitative Mordell–Lang. Otherwise pivot away.
