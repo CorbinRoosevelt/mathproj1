@@ -144,3 +144,30 @@ Consequently every prime dividing (m=xyz) is absent from (s):
 In particular (\gcd(s,r)=\gcd(s,h)=1), since both (r) and (h) divide powers of (m) (indeed (r^2\mid m) and (h\mid m)).
 
 This is the clean form to carry forward. The earlier (h_1,D_x,D_y,D_z) decomposition is vacuous because (h_1=1); it is retained above as a record of the path and correction, not as an independent obstruction.
+
+
+## Integral common quotient
+
+Because (\gcd(s,h)=1), the coupled equation
+[
+h^2(r^2+k)=s^2Q
+]
+implies (s^2\mid r^2+k). Define the positive integer
+[
+t=\frac{r^2+k}{s^2}.
+]
+The same equation then gives
+[
+oxed{r^2+k=t s^2,\qquad Q=t h^2.}
+]
+Together with (S=(r^2-k)s^2), the hypothetical cuboid therefore forces the simultaneous representation
+[
+\boxed{
+r^2+k=t s^2,qquad
+Q=t h^2,qquad
+S=(r^2-k)s^2,
+}
+]
+with (\gcd(s,m)=1), (\gcd(r,k)=1), and (0<k<r^2). Since (\gcd(s,r)=1), the first equation also implies (\gcd(s,k)=1): a prime dividing both (s) and (k) would divide (r^2).
+
+This packages the two square equations around a common integer quotient (t). It is a necessary reformulation, not yet a contradiction or an independently established descent.
