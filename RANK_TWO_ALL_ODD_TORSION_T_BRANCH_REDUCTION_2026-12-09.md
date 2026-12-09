@@ -556,3 +556,25 @@ rank statement for every rational specialization in the cuboid
 interval. The Shioda--Tate formula used here is the standard identity
 \(\rho=2+\sum_v(m_v-1)+\operatorname{rank}MW\); see the cited
 elliptic-surface references.
+
+
+## 9. New real-component specialization obstruction
+
+The companion note
+\`TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md\`
+proves that every rational point satisfying the admissible split-quartic
+conditions \(0<r<C/2\) maps to the compact, nonidentity real component
+of the auxiliary elliptic curve \(E_k\). The visible section \(Q_k\)
+lies on the identity component. Consequently, any rational
+specialization supporting the residual quartic point must satisfy at
+least one of:
+\[
+E_k(\mathbb Q)[2]\ne0,\qquad
+Q_k\in2E_k(\mathbb Q),\qquad
+\operatorname{rank}E_k(\mathbb Q)\ge2.
+\]
+The companion note also proves \(Q\notin2E(\mathbb Q(k))\) by a
+mod-7 obstruction after specializing at \(k=1\). This isolates the
+remaining rational parameters to specializations where 2-torsion or
+a half of \(Q\) appears, or the rank jumps. It does not eliminate
+those specializations.
