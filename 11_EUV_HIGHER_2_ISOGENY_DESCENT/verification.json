@@ -1,0 +1,643 @@
+{
+  "schema": "magma_euv35_replay_verification_v1",
+  "generated_utc": "2026-09-08T19:31:11.765Z",
+  "seed": 271828182,
+  "count": 35,
+  "pass_count": 35,
+  "fail_count": 0,
+  "rankbound0_count": 35,
+  "rows": [
+    {
+      "target": "EuV_36_25_U671_V1800",
+      "fiber": {
+        "m": 36,
+        "n": 25
+      },
+      "conductor": "107879227295070",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 0, 0, 0 ]",
+      "image_dims_dual": "[ 7, 5, 4, 2, 2, 2 ]",
+      "service_seed": 2370287646,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_36_29_U455_V2088",
+      "fiber": {
+        "m": 36,
+        "n": 29
+      },
+      "conductor": "702583121022510",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 2, 2, 2 ]",
+      "service_seed": 4030383557,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_38_21_U1003_V1596",
+      "fiber": {
+        "m": 38,
+        "n": 21
+      },
+      "conductor": "2325284795026830",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 4, 4, 2, 2, 2 ]",
+      "service_seed": 3355639248,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_44_9_U1855_V792",
+      "fiber": {
+        "m": 44,
+        "n": 9
+      },
+      "conductor": "694833827366910",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 0, 0, 0 ]",
+      "image_dims_dual": "[ 5, 5, 4, 2, 2, 2 ]",
+      "service_seed": 3322737630,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_45_4_U2009_V360",
+      "fiber": {
+        "m": 45,
+        "n": 4
+      },
+      "conductor": "68648629677810",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 4, 4, 2, 2, 2 ]",
+      "service_seed": 3272210085,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_46_11_U1995_V1012",
+      "fiber": {
+        "m": 46,
+        "n": 11
+      },
+      "conductor": "6674924332897590",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 2, 2, 2 ]",
+      "service_seed": 214313233,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_47_4_U2193_V376",
+      "fiber": {
+        "m": 47,
+        "n": 4
+      },
+      "conductor": "428198880804870",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+      "service_seed": 3238786232,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_48_35_U1079_V3360",
+      "fiber": {
+        "m": 48,
+        "n": 35
+      },
+      "conductor": "8096602683113490",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+      "service_seed": 3675385481,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_48_37_U935_V3552",
+      "fiber": {
+        "m": 48,
+        "n": 37
+      },
+      "conductor": "8952520122428190",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 400372210,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_48_41_U623_V3936",
+      "fiber": {
+        "m": 48,
+        "n": 41
+      },
+      "conductor": "9224493041326710",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+      "service_seed": 299579388,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_52_35_U1479_V3640",
+      "fiber": {
+        "m": 52,
+        "n": 35
+      },
+      "conductor": "58496716814507790",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 3508266798,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_56_37_U1767_V4144",
+      "fiber": {
+        "m": 56,
+        "n": 37
+      },
+      "conductor": "57936365280227910",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 517224579,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_59_24_U2905_V2832",
+      "fiber": {
+        "m": 59,
+        "n": 24
+      },
+      "conductor": "1747278433389090",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 416431790,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_59_40_U1881_V4720",
+      "fiber": {
+        "m": 59,
+        "n": 40
+      },
+      "conductor": "35224421772024870",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 6, 6, 2, 2, 2 ]",
+      "service_seed": 770120680,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_61_18_U3397_V2196",
+      "fiber": {
+        "m": 61,
+        "n": 18
+      },
+      "conductor": "33781815442251870",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 4, 4, 2, 2, 2 ]",
+      "service_seed": 466697563,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_65_32_U3201_V4160",
+      "fiber": {
+        "m": 65,
+        "n": 32
+      },
+      "conductor": "15419170974837630",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+      "service_seed": 702750491,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_65_48_U1921_V6240",
+      "fiber": {
+        "m": 65,
+        "n": 48
+      },
+      "conductor": "172411099877652090",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 6, 6, 4, 4, 2 ]",
+      "service_seed": 636420943,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_68_7_U4575_V952",
+      "fiber": {
+        "m": 68,
+        "n": 7
+      },
+      "conductor": "20377534203226410",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 0, 0, 0 ]",
+      "image_dims_dual": "[ 5, 5, 4, 4, 4, 2 ]",
+      "service_seed": 569050888,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_69_22_U4277_V3036",
+      "fiber": {
+        "m": 69,
+        "n": 22
+      },
+      "conductor": "309046528297817310",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 4, 4, 4, 4, 2 ]",
+      "service_seed": 770116369,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_71_46_U2925_V6532",
+      "fiber": {
+        "m": 71,
+        "n": 46
+      },
+      "conductor": "22211776779549630",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 13252518,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_72_25_U4559_V3600",
+      "fiber": {
+        "m": 72,
+        "n": 25
+      },
+      "conductor": "6216526133343330",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 4, 4, 4, 4, 2 ]",
+      "service_seed": 803539175,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_73_32_U4305_V4672",
+      "fiber": {
+        "m": 73,
+        "n": 32
+      },
+      "conductor": "13155342406019310",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 1, 1, 0 ]",
+      "image_dims_dual": "[ 3, 3, 3, 3, 2, 2 ]",
+      "service_seed": 939331751,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_75_56_U2489_V8400",
+      "fiber": {
+        "m": 75,
+        "n": 56
+      },
+      "conductor": "294745259454112110",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 433270400,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_77_32_U4905_V4928",
+      "fiber": {
+        "m": 77,
+        "n": 32
+      },
+      "conductor": "395935627263330",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 0, 0, 0 ]",
+      "image_dims_dual": "[ 5, 5, 4, 2, 2, 2 ]",
+      "service_seed": 871961759,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_78_1_U6083_V156",
+      "fiber": {
+        "m": 78,
+        "n": 1
+      },
+      "conductor": "106763527503002370",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 1039604347,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_79_28_U5457_V4424",
+      "fiber": {
+        "m": 79,
+        "n": 28
+      },
+      "conductor": "86553896899178730",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 400367820,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_79_40_U4641_V6320",
+      "fiber": {
+        "m": 79,
+        "n": 40
+      },
+      "conductor": "529067382205080810",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 1073027177,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_79_68_U1617_V10744",
+      "fiber": {
+        "m": 79,
+        "n": 68
+      },
+      "conductor": "760552811022157230",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 299574791,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_85_12_U7081_V2040",
+      "fiber": {
+        "m": 85,
+        "n": 12
+      },
+      "conductor": "17233525513673490",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 1, 1, 0, 0, 0 ]",
+      "image_dims_dual": "[ 7, 5, 4, 2, 2, 2 ]",
+      "service_seed": 1873106956,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_86_9_U7315_V1548",
+      "fiber": {
+        "m": 86,
+        "n": 9
+      },
+      "conductor": "721260448821964590",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+      "service_seed": 1839684125,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_87_20_U7169_V3480",
+      "fiber": {
+        "m": 87,
+        "n": 20
+      },
+      "conductor": "1952536414243503270",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 10, 4, 4, 4, 4, 2 ]",
+      "service_seed": 1908111833,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_89_10_U7821_V1780",
+      "fiber": {
+        "m": 89,
+        "n": 10
+      },
+      "conductor": "1079406078947226030",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 6, 6, 2, 2, 2 ]",
+      "service_seed": 3272203031,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_97_54_U6493_V10476",
+      "fiber": {
+        "m": 97,
+        "n": 54
+      },
+      "conductor": "629581368433044930",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 8, 6, 6, 4, 4, 2 ]",
+      "service_seed": 3422999596,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_98_13_U9435_V2548",
+      "fiber": {
+        "m": 98,
+        "n": 13
+      },
+      "conductor": "1384958734419779610",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+      "service_seed": 3355627597,
+      "failures": [],
+      "status": "PASS"
+    },
+    {
+      "target": "EuV_98_27_U8875_V5292",
+      "fiber": {
+        "m": 98,
+        "n": 27
+      },
+      "conductor": "7820396540275830",
+      "source_model_bound": true,
+      "exact_isogenous_codomain": true,
+      "original_order2_root": true,
+      "codomain_full_rational_2torsion": true,
+      "printed_rankbound": "0",
+      "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+      "image_dims_dual": "[ 6, 4, 4, 2, 2, 2 ]",
+      "service_seed": 1300710798,
+      "failures": [],
+      "status": "PASS"
+    }
+  ],
+  "ledger_sha256": "dec4bb8c6beae918da2fd167fec988ee7ed6488afa2bfe8bdb46d46b9103d0ed",
+  "inventory_sha256": "4868b83e8603b2831f676e193f5f6d13b14e5dc1a3a5e741ca20d8c840e31f6d"
+}
