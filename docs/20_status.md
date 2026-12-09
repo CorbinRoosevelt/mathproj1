@@ -241,3 +241,16 @@ All four curves have good ordinary reduction and their group orders are prime to
 At infinity, both quotient points tend to \(O\), but their local parameters satisfy \(t_{ij}=-z/(s_i(z)s_j(z))\) for \(z=1/T\) and \(s_i(0)=\pm1\). The ratio of the two sigma functions is therefore an analytic unit, so the difference of local heights has a plausible logarithm-of-a-unit expression there as well.
 
 This gives a much more specific route than the generic formal-series criterion. It is not yet the tail proof: the exact \(\alpha_B,\alpha_C\) valuations (required to be at least \(-4\) after normalization), every finite/branch chart substitution, and the infinity signs still need certification. Full details and the conditional coefficient budget are in [docs/34](34_elliptic_sigma_local_height_tail.md). The geometric quadratic Chabauty coefficient-bound precedent in [docs/33](33_formal_series_tail_criterion.md) remains useful background, but the elliptic sigma route now better matches the actual equation.
+
+
+### Exact Bianchi residue-disk formula located (Dec 8, 2026)
+
+A full-text check of Bianchi's *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture* found the precise identity: §4.1, equation (11), writes the whole local height on a residue disk as
+\[
+\lambda_p(Q)=-\frac{2}{m^2}\log_p\left(
+\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}
+\right),
+\]
+where \(m\) is prime to \(p\) and kills the reduction of \(Q\). The sigma and division-polynomial zeros match simply, so the quotient extends across the disk. Footnote 7 explicitly permits \(m=\operatorname{ord}(\overline Q)\). At good ordinary primes this is the Mazur–Tate sigma function for the unit-root splitting.
+
+This precisely supports the local-height part of Cipollini's \(\rho\)-series. Combined with the exact \((38,29)\) disk-order enumeration, it establishes the prime-to-\(p\) multiplication hypothesis on every finite disk: \(m=2\) at 11, and \(m=2,4\) at 13. It does not settle the coefficient bound by itself: the cancelled quotient must be shown integral in the chosen minimal model/differential normalization, and the global rank-one scalars \(\alpha_{UV},\alpha_{UW}\) must satisfy the sufficient valuation bound \(v_p(\alpha_i)\ge-4\). The infinity disks require the separate sigma-ratio argument in docs/34. See docs/02, docs/31, and docs/34.
