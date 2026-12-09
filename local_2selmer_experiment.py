@@ -308,6 +308,10 @@ def point_count_mod_p(m, n, p):
 def sample_rank_zero_check(m, n, primes=(11, 13)):
     """Combine prototype Selmer dimension and two good-reduction counts."""
     result = global_selmer_dimension(m, n)
+    linear = global_selmer_dimension_linear(m, n)
+    if result["selmer_dimension"] != linear["selmer_dimension"]:
+        raise AssertionError("Brute-force and linear Selmer computations disagree")
+    result["linear_selmer_dimension"] = linear["selmer_dimension"]
     U, V, d = result["U"], result["V"], result["d"]
     counts = []
     for p in primes:
