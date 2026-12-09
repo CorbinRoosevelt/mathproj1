@@ -190,3 +190,54 @@ The GitHub audit suggests a two-pronged strategy:
 4. Keep the global Kummer rank-two/rank-three route alive, but do not expect it to cover rank three without a new idea.
 
 **Bottom line:** the most promising new lead found in this sweep is not a new claim of a complete proof. It is the exact three-parameter reduction and its product-only square-radicand family. That gives us a clean, global Diophantine target, while the yachi formalization supplies a large stock of reusable necessary conditions and finite certificates. No complete proof has been found.
+
+
+## 6. New census project: one-base-at-a-time elliptic obstruction
+
+Repository: https://github.com/drew2apps/perfect-cuboid-census
+
+This project (started 2026-11-23; README says it is AI-assisted, directed by Drew, and nobody has reviewed it) is a fresh, relevant addition.
+
+### 6.1 A sound elementary reduction
+
+Fix a primitive Pythagorean base ((a,b,d)=(m^2-n^2,2mn,m^2+n^2)). A cuboid on this base gives a rational (t\ne0) such that (t^2+a^2,t^2+b^2,t^2+d^2) are all squares. Put (X=t^2). Then the same (X) is a rational point abscissa on four curves:
+[
+E_{ab}:Y^2=X(X+a^2)(X+b^2),quad
+E_{ad}:Y^2=X(X+a^2)(X+d^2),
+]
+[
+E_{bd}:Y^2=X(X+b^2)(X+d^2),
+]
+and the quartic (E_2:Y^2=X(X+a^2)(X+b^2)(X+d^2)), whose Jacobian is also given explicitly in the code. If any one of these four curves has rank zero and none of its rational torsion points has a nonzero square abscissa (after the quartic coordinate conversion for (E_2)), that base is excluded. This is a valid sufficient condition for a fixed base.
+
+### 6.2 Reported census and limitations
+
+The committed PARI/cypari2 census reports 2,040 primitive bases with (m\le100), of which 1,629 are closed by a rank-zero curve and its torsion list. The README states that 171 open bases have an unresolved PARI rank interval, so a hidden rank-zero curve is possible there.
+
+The project's additional two-step descent experiment reports closing 274 of the 411 remaining bases, leaving 137. Its method is a local squareclass sieve for three Gaussian norm forms followed by genus-one curves over (mathbb Q(i)). However, the README explicitly says the two programs have not been read/reviewed by anyone. The local-disc truncation is deliberately an over-approximation, but the global descent, curve construction, conjugation argument, torsion calculation over (mathbb Q(i)), and rank-zero inputs need independent mathematical and computational audit before these 274 are treated as proved.
+
+The rank-one Mordell–Weil sieve reports no surviving coefficient (0<|k|\le10^6) on 369 bases. The README correctly says this is **not a closure**: there is no proved upper bound on (|k|), and the claimed edge-size translation is heuristic. 42 bases have no rank-one generator and are untreated.
+
+### 6.3 Relation to Peschmann's data
+
+The census compares its list with Peschmann's 1,072-fiber list: it reports 1,917 of 2,040 bases closed by one or the other project and 123 open in both. This is a comparison of lists, not a proof audit. It is useful for prioritizing overlaps and residual bases, but does not extend beyond (m\le100).
+
+**Research value:** the four-curve base criterion is an independent formulation of the same underlying requirement that all three remaining diagonal squares hold. It may be an effective complement to master-tuple fibers: for any fixed base we should compare the pair-curve rank-zero obstruction with the yachi/Peschmann three-pair descent and (E''). The experimental Gaussian two-step descent is worth auditing carefully because, if correct, it could close many bases by a method not yet in our own notes.
+
+## 7. Peschmann's code repository and machine-readable fiber data
+
+Repository: https://github.com/renpe/euler-brick-obstructions
+
+This repository contains the computational scripts for three Peschmann papers:
+- arXiv:2604.09328 (genus-3 quartic reductions and elliptic obstructions);
+- arXiv:2605.00573 (master tuples, exponent-one blockers, Mordell–Weil construction);
+- arXiv:2604.28072 (torsion-intersection proof on explicit fibers).
+
+Paper 3's repository README describes a companion result with 117 rank-zero/torsion-(4) fibers at (M_{\max}=50), plus separate inconclusive groups (61 with torsion not equal to 4; about 340 with total rank at least 3, for which quadratic Chabauty is needed). It contains Sage/PARI scripts and a machine-readable `proven_fibers.csv`. The paper README states its finite fiber theorem is rigorous under its rank/torsion certificates, but we have not independently rerun those scripts or checked the full mathematical proof.
+
+The repository also includes:
+- Paper 2 rank scans and a large `pari_ranks.csv`;
+- Paper 3 genus-3 and Chabauty scripts;
+- Kummer-character, blocker-prime, and modular-search experiments.
+
+This is useful for reproducing specific computations and comparing exact fiber coverage. It does not change the global quantifier: all of these lists are finite and leave infinitely many master tuples.
