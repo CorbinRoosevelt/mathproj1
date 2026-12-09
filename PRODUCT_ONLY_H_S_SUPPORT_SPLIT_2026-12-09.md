@@ -94,3 +94,18 @@ But it supplies no bound forcing the one-coordinate part \(h_1\) to be too large
 ## Finite consistency check
 
 A separate exact enumeration through \(x\le1500\) found 20 primitive product-only triples with \(R\) square and \(Q>0\); none passed even the necessary \(m/h\) square test. This is only a bounded observation and is not used in the proof above. It does not replace a global argument.
+
+
+## Coordinate-difference corollary
+
+Write \(h_1=H_xH_yH_z\), where (H_x,H_y,H_z) collect the prime powers in (h_1) whose primes divide only (x,y,z), respectively. Their prime supports are pairwise disjoint. Since (h_1\mid s), one has (h_1^2\mid s^2\), and therefore
+\[
+d h_1^2\mid S=x^2+y^2-z^2,\qquad d=r^2-k.
+\]
+For each prime power (p^e\parallel H_x), we have (p^e\mid x) and (p^{2e}\mid S). Subtracting (x^2\), which is divisible by (p^{2e}), gives (p^{2e}\mid y^2-z^2). The other two coordinate supports give the analogous conditions. Hence
+\[
+\boxed{H_x^2\mid y^2-z^2,\quad
+H_y^2\mid x^2-z^2,\quad
+H_z^2\mid x^2+y^2.}
+\]
+This packages the one-coordinate part of the h-divisibility into three simultaneous divisibilities among the face-form expressions. It may be useful alongside the squarefree-kernel factorization of (R), but no contradiction follows from these divisibilities alone.
