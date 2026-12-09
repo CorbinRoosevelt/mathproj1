@@ -60,6 +60,26 @@ Thus
 q:=t_1t_2t_3\in\mathbb Q^{\*2}. \tag{1}
 \]
 
+
+
+### Coordinate translation
+
+The project also uses the origin-preserving map
+\[
+G(Q)=(-Nt,N^2\eta),
+\]
+for which the positive-coordinate map satisfies
+\[
+F(Q)=U_E-G(Q),\qquad U_E=(-N,0).
+\]
+If all three coefficients \(r_i\) are odd, then
+\[
+\sum_i r_iF(Q_i)=O
+\quad\Longleftrightarrow\quad
+\sum_i r_iG(Q_i)=U_E.
+\]
+Thus the theorem excludes **every odd-coefficient relation to \(U_E=(-N,0)\)** in the origin-preserving model. This extends the earlier signed unit-coefficient exclusion for that target from coefficients \(\pm1\) to arbitrary odd integers. The other all-odd target in the origin-preserving model, \(S=(0,0)\), corresponds to target \(T=(N,0)\) in the positive-coordinate model and remains open for arbitrary odd coefficients.
+
 ## 2. Local valuation lemma
 
 Fix a prime \(p\mid N\), and set \(e_i=v_p(t_i)\). Since \(N\) is squarefree,
