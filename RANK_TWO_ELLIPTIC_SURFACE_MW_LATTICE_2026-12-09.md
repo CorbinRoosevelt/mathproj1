@@ -70,8 +70,8 @@ The classification above shows that this is the entire geometric torsion subgrou
    \frac{|\mathrm{MW}_{\rm tors}|^2}{\det(A_2^3)}
    =\frac{9}{27}=\frac13.
    \]
-3. The previously constructed section \(Q\) is defined over \(\mathbb Q(k)\) and is nontorsion. Thus the arithmetic rank over \(\mathbb Q(k)\) is at least \(1\) and at most \(2\).
-4. The remaining concrete task is to find a second independent section and determine its field of definition. The geometric lattice result guarantees one over \(\overline{\mathbb Q}(k)\), but does not identify its coordinates or its field.
+3. The arithmetic rank over \(\mathbb Q(k)\) is now proved to be exactly \(1\). A second independent section is defined over \(\mathbb Q(i)(k)\), and complex conjugation sends it to \(-P-3Q\); see `TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md`.
+4. The geometric free part has rank two, while the rational fixed subspace under complex conjugation has rank one.
 5. None of this eliminates the cuboid branch. The original rationality, positivity, square-class, and individual \(\eta_i\)-conditions still need to be imposed on any section or rational point arising from the quartic reduction.
 
 ## 5. Verification note
