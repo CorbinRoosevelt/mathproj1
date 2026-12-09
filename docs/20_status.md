@@ -236,7 +236,7 @@ For (38,29), \(U=603,V=2204,W=2285\). Direct finite-field counts give
 \#E_{UV}(\mathbb F_{11})=8,\quad \#E_{UW}(\mathbb F_{11})=16,\quad
 \#E_{UV}(\mathbb F_{13})=\#E_{UW}(\mathbb F_{13})=16.
 \]
-All four curves have good ordinary reduction and their group orders are prime to the sieve prime. Hence every finite residue point has reduction order \(m\) prime to \(p\), eliminating a possible denominator loss in the sigma/division-polynomial identity.
+All four curves have good ordinary reduction and their group orders are prime to the sieve prime. A stronger exact enumeration of the genus-five fiber gives the finite-disk order distributions: at \(p=11\), all eight affine \(\mathbb F_p\)-points induce order \(2\) on both quotients; at \(p=13\), the eight-plus-eight \(UV\) points have orders \(2,4\), while all sixteen \(UW\) points have order \(2\). Thus every finite disk has an explicitly checked prime-to-\(p\) multiplication index. The eight infinity points are treated by a separate sigma-ratio cancellation. The pure-Python check is in [scripts/check_38_29_quotient_reductions.py](../scripts/check_38_29_quotient_reductions.py).
 
 At infinity, both quotient points tend to \(O\), but their local parameters satisfy \(t_{ij}=-z/(s_i(z)s_j(z))\) for \(z=1/T\) and \(s_i(0)=\pm1\). The ratio of the two sigma functions is therefore an analytic unit, so the difference of local heights has a plausible logarithm-of-a-unit expression there as well.
 
