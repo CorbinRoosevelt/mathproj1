@@ -207,3 +207,65 @@ This is genuine prior art for descent on cuboid-related elliptic curves, but it 
 Thus there is no direct Q-isomorphism between the generic models. This does not rule out a more indirect relation (for example, a relation between the underlying cuboid surfaces or an isogeny after specialization), but it means the 2013 paper does not already compute the full local Kummer image for E_(m,n). It should be cited as historical/methodological prior art, not as a solution of our local problem.
 
 Primary full text: https://arxiv.org/abs/1303.0765 and PDF https://pdfs.assets.alphaxiv.org/1303.0765v1.pdf.
+
+
+## 11. Explicit local Kummer image at every odd p dividing U^2-V^2
+
+This is a new family-specific calculation in the present work. It is a local statement only; it does not yet imply a global Selmer obstruction.
+
+Let p be an odd prime dividing d=U^2-V^2, put e=v_p(d), and let epsilon be any nonsquare unit class in Q_p^*/Q_p^{*2}. Since p divides P_-P_+, the established facts give p>=7, p does not divide U*V, and p is 1 or 7 mod 8. Write the Kummer map in coordinate order (e1,e2,e3)=(2V^2,-2V^2,-B):
+
+    delta(P) = (x-e1, x-e2, x-e3) mod squares.
+
+The local image has dimension 2 over F_2: E[2] is fully rational, and for p odd local Tate duality gives dim H^1(Q_p,E[2])=4 with the Kummer image a maximal isotropic subspace of dimension 2.
+
+Define
+
+    C = (1, epsilon, epsilon)
+    T = delta((-2*V^2,0)) = (-1, -d, d),
+
+where entries are squareclasses. The formula for T follows from
+e2-e1=-4*V^2, e2-e3=4*d.
+
+**Claim.** The full local Kummer image is:
+- span{T,C} if p=7 mod 8;
+- span{T,C} if p=1 mod 8 and e is odd;
+- span{C,D} if p=1 mod 8 and e is even, where D=(1,p,p).
+
+Here is a direct construction of C. Put c=4*V^2 mod p, a nonzero square. There exists z in F_p with z nonsquare and z-c nonzero square. Indeed, if chi is the quadratic character, the number of such z is
+
+    N = 1/4 * sum_{z notin {0,c}} (1-chi(z))*(1+chi(z-c))
+      = (p-chi(-1))/4 > 0.
+
+Choose an integer lift z0. Take x=e2+z0. Then x-e1=z0-4*V^2 is a square unit by Hensel, x-e2=z0 is a nonsquare unit, and
+
+    (x-e3)/(x-e2) = 1 + 4*d/z0
+
+is a square since it is 1 mod p. Hence the product (x-e1)(x-e2)(x-e3) is a square in Q_p, so this x gives a point P in E(Q_p) with delta(P)=C.
+
+For p=1 mod 8 and e even, construct D by taking x=e2+p. Since -1 is a square modulo p, x-e1=p-4*V^2 is a square unit by Hensel. Also
+
+    (x-e3)/(x-e2) = 1 + 4*d/p
+
+is a square because v_p(4*d/p)=e-1>=1. Thus delta(P)=D=(1,p,p).
+
+Independence:
+- If p=7 mod 8, the first coordinate of T is the nonsquare class [-1], while C has first coordinate 1.
+- If p=1 mod 8 and e is odd, T has odd valuation in its second and third coordinates, while C has only unit coordinates.
+- If p=1 mod 8 and e is even, C and D are independent because their second coordinates represent the independent unit-nonsquare and uniformizer classes epsilon and p.
+
+In each case we have two independent classes in the two-dimensional local Kummer image, so they span it. This gives the complete local condition at every odd prime dividing P_-P_+ for this E_(m,n) model.
+
+Caution: the statement uses the usual full 2-descent Kummer map and local Tate duality. A formal write-up should state the local-duality theorem being invoked and check the coordinate convention for the Kummer map at 2-torsion. The direct point constructions above establish membership of C and D without relying on a computer algebra system.
+
+### Consequence and limitation
+
+The missing local direction is now explicit:
+- at p=7 mod 8, and at p=1 mod 8 with e odd, it is represented by C alongside the 2-torsion class T;
+- at p=1 mod 8 with e even, C and D span the entire local image.
+
+This is not yet a global obstruction. The next step is to insert these local subspaces into a correct global full-2-Selmer computation, including all bad primes dividing 2*U*V*d and the real place, and test whether the resulting global squareclass restrictions interact with the lifting condition
+
+    t^2 = 4*V^2*(X+B)/(X^2-4*V^4).
+
+Do not infer that local conditions at p|d alone reduce the rank or exclude master-hit points.
