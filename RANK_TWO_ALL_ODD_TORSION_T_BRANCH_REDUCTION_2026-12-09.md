@@ -73,6 +73,53 @@ Since \(S=t_2+t_3>0\), this immediately sharpens the root range to
 \[
 \boxed{0<r<C/2.}
 \]
+
+The positivity conditions simplify further. From the formulas above,
+\[
+P-1=\frac{r(2r-C)}{1-r^2}<0,\qquad
+1-S+P=\frac{2-C}{1-r}>0,
+\]
+and \(P>0\) follows from \(C<2\), \(0<r<C/2\). Thus, once
+\(0<r<C/2\), the only remaining root-splitting condition is \(D\ge0\)
+(and then \(D\) must in fact be a rational square).
+
+There is a useful factorization:
+\[
+D=(C-2r^3)^2-4(1-r^2)^2(1+r^2).
+\]
+Because \(C>2r>2r^3\), the condition \(D\ge0\) implies
+\[
+C\ge 2\left(r^3+(1-r^2)\sqrt{1+r^2}\right).
+\]
+The function
+\[
+h(r)=r^3+(1-r^2)\sqrt{1+r^2}
+\]
+has derivative
+\[
+h'(r)=-\frac{r(3r^2-3r\sqrt{1+r^2}+1)}{\sqrt{1+r^2}},
+\]
+and its unique interior minimum on \((0,1)\) occurs at
+\(r=1/\sqrt3\). Its minimum is \(5\sqrt3/9\). Therefore
+\[
+\boxed{C\ge\frac{10\sqrt3}{9}\approx1.9245008973.}
+\]
+Since
+\[
+C(u)=\frac{2(1-6u^2+u^4)}{(1+u^2)^2}
+\]
+is strictly decreasing for \(0<u<\sqrt2-1\), this forces
+\[
+u<0.06902\ldots,\qquad\text{in particular}\qquad
+\boxed{u<\frac7{100}.}
+\]
+The last rational bound follows by evaluating
+\(C(7/100)=194124802/100982401<10\sqrt3/9\).
+
+This is a sharper real restriction on the all-odd \(T\)-branch:
+the circle parameter is not merely below \(\sqrt2-1\), but below
+\(0.07\). It is still only necessary; it does not rule out rational
+\(u,r\) satisfying the square conditions.
 The necessary arithmetic system for this branch is therefore
 \[
 \begin{gathered}
