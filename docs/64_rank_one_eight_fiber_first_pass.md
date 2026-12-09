@@ -149,8 +149,9 @@ The visible `PROOF_UNIFORM_HEIGHT_UPGRADES.md` is a substantive mathematical
 summary, but its all-order bridge is still stated more than demonstrated.
 It asserts that algebraic square-root series, formal logarithms, local sigma
 identities, and exact scalar valuations imply the coefficient bound on every
-accepted chart. It also refers to `audit_half_identities.py` for the
-duplication identities and the power-block inequality check.
+accepted chart. It also refers to `audit_half_identities.py` for the power-block inequality
+check. The explicit duplication identities have now been independently
+verified symbolically in section 3 above.
 
 The current recursive Git tree does not expose that script or the full
 chart-by-chart p-adic expansion/terminal-solver source and outputs. The
@@ -180,6 +181,7 @@ The following parts now have meaningful independent support:
   `docs/40_structural_checks_unconditional_eight_fibers.md`;
 - displayed quotient points: 35/35 exact equation checks pass;
 - Magma raw inputs and rank-bound transcript targets: 27/27 match;
+- full rational torsion and Kummer parity: 25 curves / 300 tests pass;
 - local-Omega records: all eight report complete valuation coverage and
   no depth-limit exclusions;
 - final tail inequality arithmetic: correct conditional on the claimed
