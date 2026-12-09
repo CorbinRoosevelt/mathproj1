@@ -412,3 +412,16 @@ Priority: attack the 10+1+1 pattern first. Derive its exact coefficient/constant
 A positive rational root of the sextic gives a reflected pair of rational linear factors of the degree-12 polynomial. It does **not** force the entire remaining degree-10 quotient to be irreducible. Therefore the PCP-relevant subset of Asiryan's 22 retained complete patterns is the subset containing at least one paired degree-1 factor, not only 10+1+1. The 10+1+1 pattern is the simplest case, when the quotient is irreducible.
 
 In the 10+1+1 case, the normal form has one even degree-10 factor and H of degree 1. The sign equation gives its constant term as a **negative** rational square. The positive-square constant alternative applies to the special even-quartic branch of the obligatory-factor theorem, not to this degree-10 case. Preserve this sign carefully in any coefficient comparison.
+
+
+## 20. Explicit linear-pair subset of the 22 patterns
+
+Reading the retained-pattern table together with the reflection condition gives 12 retained patterns containing at least one paired linear factor:
+- 10+1+1;
+- 8+2+1+1, 8+1^4;
+- 6+4+1+1, 6+2+2+1+1, 6+2+1^4, 6+1^6;
+- 4+4+2+1+1, 4+4+1^4, 4+2^2+1^4, 4+3^2+1^2, 4+1^8.
+
+These are the patterns relevant to a rational root. The other ten retained patterns have no linear factor and cannot encode a rational root of the degree-12 polynomial. This is a sharper PCP-specific finite target than all 22 patterns.
+
+For any of these 12 patterns, the signed-square constant equation is product(epsilon_j)=(-1)^m, where m is the degree of one half of the non-even reflected factors. This should be used pattern-by-pattern; in particular 10+1+1 has m=1 and its sole degree-10 even factor has negative square constant.
