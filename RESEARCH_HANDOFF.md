@@ -3,7 +3,8 @@
 Last updated: 2026-12-08
 Canonical repository: https://github.com/CorbinRoosevelt/mathproj1
 Working branch: ccr-92cf07cd-v02ct4
-Latest known research commit at handoff creation: 4ebe6b6497906e2e45f7dc64fb0bdef22470026c
+Latest handoff content commit: 05ea6cdcdf86ea980fbd691f0974f2966e6c576a
+Latest research update: dfe6751ef28710860dc1eed129bce4160c81dcd6
 Primary subject repository: https://github.com/mrricky22/968-fibers
 Primary paper: Cipollini, arXiv:2609.14526v1
 Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/210328/source0.tex
@@ -11,7 +12,7 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 ## Read this first in every new conversation
 1. Read this file.
 2. Read docs/46_standing_novelty_gate_and_ledger.md before proposing a research task.
-3. Read docs/39, docs/40, docs/49, docs/50, and docs/51 for current proof intake, structural checks, scope audit, independent Lean overlap, and corrected 44-fiber list.
+3. Read docs/39, docs/40, docs/49, docs/50, docs/51, and docs/52 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, and the resolved 52-case tail dependency.
 4. Check the current branch head before writing. This SHA is a checkpoint, not a guarantee that no later commits exist.
 5. Do not ask the user to resend the proof summary or independent_omega_38_29.json data. Both were supplied in this conversation and are summarized below.
 6. Never infer that a file was independently opened merely because its contents were summarized by the user.
@@ -54,7 +55,9 @@ A conditional formal-group derivation is recorded in docs/34_elliptic_sigma_loca
 The native TeX source says among the final 120 fibers, 46 are handled first; 44 use variants of Proposition 5; two, (80,33) and (94,93), use a purely algebraic higher 2-isogeny rank-zero target.
 The other 74 consist of 35 higher 2-isogeny rank-zero cases, 23 central-L-value rank-zero cases, six genus-three/full-five/CM cases, eight rank-one height/Kummer cases, plus (71,64) and (89,40). Thus there are 44 Proposition-5 variants plus eight separate rank-one height/Kummer cases = 52 cases in the broad height/Kummer family.
 Do not call all 52 identical computations: the 44 Proposition-5 variants are heterogeneous (three rank-one quotients, direct genus-five calculation, genus-three/CM bridge, extra square/component/Kummer conditions). Proposition 5's proof explicitly relies on the all-order tail estimate for each terminal polynomial test. Exact per-fiber rho/chart/hypothesis mapping still needs extraction from companion records.
-The exact displayed 46-fiber list and corrected removal of (80,33),(94,93) are in docs/51_exact_44_fiber_list_and_tail_scope.md. Earlier wording accidentally called the 46 displayed rows 44; corrected in commit 4ebe6b6497906e2e45f7dc64fb0bdef22470026c.
+The exact displayed 46-fiber list and corrected removal of (80,33),(94,93) are in docs/51_exact_44_fiber_list_and_tail_scope.md
+docs/52_primary_source_tail_dependency_52_cases.md. Earlier wording accidentally called the 46 displayed rows 44; corrected in commit 4ebe6b6497906e2e45f7dc64fb0bdef22470026c.
+The direct source audit in docs/52_primary_source_tail_dependency_52_cases.md resolves that the all-order tail estimate is load-bearing for all 44 Proposition-5 variants, plus the eight separate rank-one height/Kummer cases. The per-fiber rho/chart/precision mapping remains open.
 
 ## Novelty gate
 Before any substantial task, record: (1) prior art; (2) exact possible new delta; (3) value; (4) pruning condition; (5) result label: known / independently checked / audit finding / new method / new theorem / unresolved.
@@ -88,4 +91,4 @@ docs/50_independent_lean_fiber_overlap_and_pruning.md
 docs/51_exact_44_fiber_list_and_tail_scope.md
 
 ## New-conversation bootstrap prompt
-Continue the Cipollini 968-fiber proof audit. First read RESEARCH_HANDOFF.md in CorbinRoosevelt/mathproj1 on branch ccr-92cf07cd-v02ct4, then read docs/46_standing_novelty_gate_and_ledger.md and the latest scope notes. Check the current branch head. Do not ask me to resend the proof summary or the 38_29 Omega data. Apply the novelty/pruning gate before every substantial task, avoid repeating completed work, distinguish user-supplied from independently verified evidence, and commit substantive updates to the repository. Continue with the dependency matrix for the 44 Proposition-5 variants; stop if the companion proof already covers all hypotheses.
+Continue the Cipollini 968-fiber proof audit. First read RESEARCH_HANDOFF.md in CorbinRoosevelt/mathproj1 on branch ccr-92cf07cd-v02ct4, then read docs/46_standing_novelty_gate_and_ledger.md and the latest scope notes. Check the current branch head. Do not ask me to resend the proof summary or the 38_29 Omega data. Apply the novelty/pruning gate before every substantial task, avoid repeating completed work, distinguish user-supplied from independently verified evidence, and commit substantive updates to the repository. Continue with the per-fiber dependency matrix for the 44 Proposition-5 variants and the eight rank-one cases; the global fact that the tail bound is load-bearing for all 52 is already established from the paper. Focus on whether the companion proof's all-accepted-chart lemma covers every rho/chart transformation.
