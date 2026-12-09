@@ -263,7 +263,7 @@ A descent based on \(p\)-adic valuations must preserve both regimes and their bo
 
 Korec proved that the body diagonal of a perfect rational cuboid is neither a prime power nor a product of two primes. The original result is Theorem 5.1 of I. Korec, “Lower bounds for perfect rational cuboids,” *Mathematica Slovaca* 42 (1992), 565–582. Its proof uses a finite computation as part of the paper's lower-bound programme; this is an established published theorem, not a result of the present note.
 
-Combined with the prime-divisor restriction in §5, it follows that a primitive perfect cuboid's space diagonal must have at least three distinct prime divisors. Thus the residual global problem begins at three or more distinct primes, not at an arbitrary odd integer.
+Combined with the prime-divisor restriction in §5, it follows that the space diagonal is not a prime power and is not squarefree with exactly two prime factors. In particular, its prime factorization has at least two distinct prime divisors and at least three prime factors counted with multiplicity. This does **not** imply three distinct prime divisors: the shape \(p^2q\) is a genuine next case.
 
 The common-hypotenuse factorization \(D=h_0h_xh_yh_z\) offers a way to organize these primes by their edge support. For any prime \(p\mid D\), it divides at most one of \(h_x,h_y,h_z\); if it divides none, it occurs in the residual part. The valuation split in this section describes the case where it divides one scale factor and may also divide the residual part.
 
