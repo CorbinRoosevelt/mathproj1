@@ -964,3 +964,6 @@ CRT over all primes p≤127 leaves exactly the fraction
 Formalization target: if t is an integer root, use the monic divisor X-C(t) and natDegree_mem_lookupSums to prove 1 belongs to every prime's lookupSums. A missing 1 at any prime rules out rational roots. Then formalize the finite root tables, and combine the thin residue condition with Sharipov's inequalities and the global Diophantine constraints. Full details are in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
 
 Priority update: formalize this rational-root criterion first; only return to the 12-pattern intersection if it yields additional information beyond the linear-root sieve.
+
+
+Formal API check: the target Lean source has natDegree_mem_lookupSums; Mathlib has Polynomial.dvd_iff_isRoot, Polynomial.monic_X_sub_C, and Polynomial.exists_integer_of_is_root_of_monic. Thus the core local proof is to take X - C t as the monic degree-one divisor of a root and apply natDegree_mem_lookupSums. A rational root is first converted to an integer root by the integral-root theorem. A concrete uncompiled proof skeleton is in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
