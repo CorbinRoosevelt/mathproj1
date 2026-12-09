@@ -37,3 +37,8 @@ The 2026-12-09 sweep of independent Lean, PARI/GP, SageMath, and C/C++ projects 
 ## Broad GitHub and literature sweep
 
 A second, broader search covered the Sharipov polynomial conjectures, prime-power local obstructions, genus-2/genus-3 coverings, and the AMRAL/fizawa research archives. New leads and explicit audit cautions are recorded in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§9–14, with a continuation summary in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§29–32. The strongest new formal candidate is the p^2q/p^3q space-diagonal exclusion in Rfishmio/perfect-cuboid-p2q-p3q; it still needs our independent replay and comparison with the AMRAL orbit ledgers.
+
+
+## Additional archive and rank-curve leads
+
+The expanded audit now includes the separate AMRAL PC–NTC line (64 rounds), Asiryan's 54/76 factor-pattern theorem for Sharipov's third polynomial, and the corrected Paulsen–West rank≥2 obstruction. See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§15–17, and [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§33–34.
