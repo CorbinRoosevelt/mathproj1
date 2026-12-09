@@ -42,7 +42,7 @@ The user supplied the substance of proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md in a 
 ### Structural facts checked algebraically
 - The genus-five fiber curve is the degree-eight cover with three quadratic equations y_i^2=t^2+d_i^2, six geometric branch values, total ramification 24, genus 5.
 - The positive master-tuple construction gives a valid forward map into the curve when the two required square conditions hold. No inverse surjectivity is needed.
-- The four elliptic quotient models and listed rational half-point Kummer coordinates are algebraically consistent.
+- The four elliptic quotient models and listed rational half-point Kummer coordinates are algebraically consistent. A new structural reconstruction from the genus-five curve gives a fifth elliptic factor: the product quotient genus-two curve `z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2)` has elliptic quotients `E_A` and `E_B: Y^2=(1+U^2X)(1+V^2X)(1+W^2X)`. Together with the three pair-product elliptic factors, `Jac(C)` is isogenous over Q to a product of five elliptic curves. This makes “full-five” plausibly refer to a five-factor Jacobian descent, but the authors' intended construction is still unverified; see docs/61. Five independent 2-Selmer computations do not automatically give a full Jacobian descent without isogeny-kernel and gluing conditions.
 - A finite odd-index subgroup maps surjectively to every finite 2-primary quotient; full odd-prime saturation is not needed.
 - These checks validate architecture only; they do not verify actual rank, torsion, component, local-tree, height, or terminal certificates.
 
@@ -81,6 +81,10 @@ Do not claim novelty merely because a calculation is repeated independently. Ind
 - More finite coefficient experiments: finite samples cannot prove an all-order bound.
 - Repeated public GitHub searches for binary package internals: no useful route found.
 - Porting the independent Lean rank-zero descent to the eight rank-one target fibers: none of the eight appears in its 91-fiber list, and its README says its method needs rank zero and Sha[2]=0. Keep that project only as a reference for independent finite-certificate checking.
+
+## Latest structural refinement (2026-12-08)
+
+The full-five audit now has a concrete candidate structure. From `C: y_i^2=T^2+d_i^2`, the product quotient `D: z^2=∏(T^2+d_i^2)` is genus two. Its two elliptic quotients are `E_A` and `E_B: Y^2=∏(1+d_i^2 X)`. The three pair-product genus-one factors are isogenous to the displayed `E_UV,E_UW,E_VW`. Hence `Jac(C)` is isogenous over Q to five elliptic factors. This is a derived structural fact, not proof that “full-five” names this exact construction. The crucial unresolved issue is how the companion descent handles the 2-primary isogeny kernel and compatibility between factor Selmer classes. The derivation is recorded in docs/61.
 
 ## Highest-priority next research task
 Audit the common full-five 2-descent asserted at the start of §2: it is claimed for every one of the 968 fibers and reduces all relevant rational points to the identity and infinity covering classes. This is a common prerequisite to every later fiber method and outranks the tail-bound audit in global importance. See docs/61. Obtain its precise descent object/map, Selmer definition, three degenerate generators, local conditions, sign-orbit argument, per-fiber certificates, and completeness checker. Do not infer the meaning of “full-five” from the phrase alone.
