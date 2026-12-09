@@ -1220,3 +1220,19 @@ It follows from (h^2(r^2+k)=s^2Q) and (gcd(s,h)=1) that (s^2\mid r^2+k). Definin
 Also (gcd(s,k)=1), since (gcd(s,r)=1) and the first equation precludes a prime dividing both (s,k).
 
 This supersedes the tentative nontrivial (h_1,D_x,D_y,D_z) line: the one-coordinate part of (h) is actually empty, so those factors are all 1. The corrected proof and common-quotient reformulation are in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`. Still no contradiction has been derived; the next question is whether (Q=t h^2) and (r^2+k=t s^2), with the coordinate definitions of (Q,S), force a global obstruction.
+
+
+## §50. The common quotient avoids every coordinate prime (2026-12-09)
+
+The common quotient in §49 satisfies the additional exact restriction
+\[
+\boxed{\gcd(t,xyz)=1.}
+\]
+For a prime dividing exactly one coordinate, all three factors of \(R\) and the value of \(Q\) are p-adic units, so \(p\nmid hQ\), and \(Q=t h^2\) gives \(p\nmid t\). If a prime divides exactly two coordinates with unequal valuations \(a\ne b\), the unique lowest-valuation term of \(Q\) has valuation \(2\min(a,b)\), while the factors of \(R\) give \(v_p(h)=\min(a,b)\). In the equal-valuation good-pair case, the normalized pair factor is a unit, giving the same equality \(v_p(Q)=2v_p(h)\); the equal bad-pair case is already excluded by the pair-bad lemma. Thus \(v_p(t)=0\) in every case.
+
+This proof is recorded in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md, now updated on the research branch. Together with §49:
+\[
+\gcd(s,m)=\gcd(t,m)=1,\quad
+r^2+k=t s^2,\quad Q=t h^2,\quad S=(r^2-k)s^2.
+\]
+This is a useful support separation, but not yet a global obstruction. Do not claim that it proves nonexistence or that the resulting system has no integer solutions without the remaining coordinate compatibility conditions.
