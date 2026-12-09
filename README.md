@@ -13,6 +13,10 @@ To set up your new GitHub repository, follow these steps:
 After following the steps above, you can remove this section from the README file.
 
 
+## Research protocol
+
+Future work must follow [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md): initialize from the current README and handoff, state global case coverage before pursuing a local lemma, verify scripts by actually running them, distinguish independent verification from internal consistency checks, and commit only after the result's mathematical force and literature status are clear. The default global line is the unrestricted common-hypotenuse formulation; generated rank two and rank three remain separate in the congruent-number approach. Never modify `main`, and do not work on the 968-fiber package unless explicitly requested.
+
 ## Research handoff
 
 **Current unrestricted line (2026-12-09):** the new [common-hypotenuse reduction](UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md) rewrites every primitive perfect cuboid as three Pythagorean triples with common hypotenuse and proves that their three primitive scaling factors are pairwise coprime divisors of the space diagonal. This is a complete reformulation, not a nonexistence proof; it explicitly retains nonprimitive face triples. It is the active independent line and does not depend on the 968-fiber package.
