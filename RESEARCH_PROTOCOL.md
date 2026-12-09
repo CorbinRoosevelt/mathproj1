@@ -1,0 +1,153 @@
+# Research protocol for the perfect-cuboid project
+
+**Version:** 1.0  
+**Date:** 2026-12-09  
+**Working branch:** `research/internet-update-2026-12-09`  
+**Purpose:** prevent narrow-result drift, repeated dead ends, overclaiming, and unverified mathematics.
+
+This protocol governs future research sessions. It supplements, and where priorities conflict supersedes, informal conversational momentum. It does not claim a solution.
+
+## 1. Session initialization: read the project, not just the conversation
+
+At the beginning of every substantial session:
+
+1. Read this file and the repository `README.md`.
+2. Read the beginning and the latest dated sections of `RESEARCH_HANDOFF_2026-12-09.md`; do not rely on an old summary or an earlier assistant message.
+3. Check the current branch and the latest commits. Work only on `research/internet-update-2026-12-09`; never modify `main`.
+4. Read the current active mathematical note and its companion code before extending it.
+5. Record the user's standing constraints. In particular, do not spend time on the 968-fiber package unless explicitly requested.
+
+If README, handoff, and dated notes disagree, do not silently choose one. Identify the conflict, compare dates and mathematical scope, and reconcile the active priority in both README and handoff before substantial new work.
+
+## 2. Global coverage comes before attractive local lemmas
+
+Every proposed route must state exactly which hypothetical cuboids it covers and which it leaves open.
+
+Maintain separate coverage for:
+
+- the unrestricted primitive-cuboid problem, including nonprimitive face Pythagorean triples and all scale-factor cases;
+- the congruent-number model, distinguishing generated rank two from generated rank three;
+- in generated rank two, all seven nonzero parity patterns and both allowed Kummer torsion targets;
+- any restricted parametrization or fiber family, with a proved bridge from every cuboid to that family.
+
+A rank-two relation cannot address generated rank three. A fixed-parameter or bounded-fiber result cannot be presented as a global argument without a proved exhaustive reduction. A local condition is not a branch elimination unless it actually contradicts the branch.
+
+**Priority rule:** prefer arguments that constrain the unrestricted cuboid equations or simultaneously couple all three face-Pythagorean equations. Use rank-two Kummer, third-polynomial, quarter-triangle, and fixed-fiber work as parallel/supporting lines unless they produce a proved bridge or a decisive global obstruction. The current unrestricted common-hypotenuse formulation is the default global line: preserve all three scaling factors and the residual factor; do not assume the face triples are primitive.
+
+## 3. Define a mathematical target before calculating
+
+For each task, write a short target card in the handoff or working note:
+
+- **Universal statement sought:** what would be proved if successful?
+- **Hypotheses and variables:** include positivity, integrality/rationality, coprimality, squarefree assumptions, and exceptional cases.
+- **Coverage:** which rank/scale/parity cases are included and excluded?
+- **Known reductions:** exact forward and inverse maps; list points or parameter values where maps fail.
+- **Bottleneck:** the one mathematical implication that is currently missing.
+- **Falsifier:** what computation, local example, or special case would show the proposed lemma is false?
+
+Do not begin by generating more cases, primes, or symbolic identities without a stated mechanism by which they could yield a uniform contradiction.
+
+## 4. Literature and novelty discipline
+
+Before describing a result as new:
+
+1. Search the exact equation, invariant, map, and claimed conclusion—not merely broad keywords.
+2. Inspect primary sources, not only abstracts, search snippets, AI reviews, or aggregator summaries.
+3. Compare hypotheses, quantifiers, exceptional cases, and the exact curve/surface. Similar-looking elliptic curves or parametrizations are not interchangeable.
+4. Record what was searched and what was actually read.
+5. Use provisional language unless the search is sufficiently comprehensive to justify more.
+
+A standard identity in a new notation is not a novel obstruction. A finite-prime sieve with nonempty local classes is not a global exclusion. A necessary condition that still admits local examples must be recorded as a surviving possibility, not celebrated as a breakthrough.
+
+## 5. Proof and computation gates
+
+Keep the following evidence levels distinct:
+
+- **Proved:** a complete written argument with all hypotheses and cases.
+- **Formally verified:** the exact theorem compiles in a named proof assistant and the source/build provenance is recorded.
+- **Independently computationally verified:** a second implementation or independent CAS reproduces the exact result.
+- **Audited computationally:** exact code and tests pass, but they share assumptions or implementation with the derivation.
+- **Experimental:** bounded searches, heuristics, numerical evidence, or unverified external claims.
+- **Conjectural:** a proposed pattern or mechanism not yet proved.
+
+For every symbolic or computational claim:
+
+1. Use exact integer/rational arithmetic; avoid floating-point evidence for proof claims.
+2. Run the submitted audit script and its regression tests. A script that has merely been read or uploaded has not been run.
+3. Check the algebra independently on paper or with a second method; a test that repeats the same formula is not independent verification.
+4. Test boundary cases, sign changes, valuation ties, exceptional points of birational maps, and deliberately chosen counterexamples.
+5. For load-bearing Selmer, rank, or local-image claims, obtain an independent Magma/Sage/Lean computation or an explicit hand-checkable certificate. Internal regression tests alone do not suffice.
+6. If the script fails, correct it and rerun it. Do not report a correction as verified until the corrected version has actually passed.
+
+For every claimed theorem, state whether the proof depends on an external result and quote that result's exact scope. Do not silently upgrade a source-level inspection into an independent build or verification.
+
+## 6. Decision gate: does the result move the global problem?
+
+Before committing a result, answer:
+
+1. Does it eliminate a nonempty case, reduce the number of unrestricted cases, or give a genuinely stronger uniform bound?
+2. Does it use the full cuboid conditions, or only a projection that loses essential square/compatibility data?
+3. Does it leave an obvious complementary case (especially generated rank three or nonprimitive face triples)?
+4. Is it stronger than known literature, or merely a reformulation?
+5. Has it survived the proof and computation gates above?
+
+Classify the outcome by actual force:
+
+- **Global elimination / uniform theorem**
+- **Substantial branch elimination**
+- **Strict new necessary condition**
+- **Structural reformulation**
+- **Computational filter**
+- **Negative result / route closed**
+
+Do not promote a lower category into a higher one in prose, filenames, README headlines, or commit messages. A negative result that disproves a proposed route is useful: record it, explain the exact failure, and stop repeating that route.
+
+## 7. Research-loop discipline
+
+Work one bottleneck at a time:
+
+1. Derive the claim.
+2. Try to break it with exact examples, local analysis, and adversarial edge cases.
+3. If it survives, prove it.
+4. Verify it independently to the appropriate level.
+5. Check prior art.
+6. Decide whether it changes the global plan.
+7. Only then write the durable note and commit.
+
+Do not substitute persistence for progress. Do not manufacture a lemma merely to have an update. If a substantial session yields no theorem, say so plainly and record the failed route only if it will prevent wasted repetition.
+
+Avoid spending a long session refining a narrow branch while a more global branch remains untouched. Set a stopping rule in advance: if the chosen local method produces only compatible local examples or repeats known squareclass data, stop and return to the global bottleneck.
+
+## 8. Repository and communication discipline
+
+- Make changes only on `research/internet-update-2026-12-09`.
+- Never modify `main`.
+- Keep proofs, code, and status labels together; link every audit script from its note.
+- After a commit, fetch the committed files and inspect their content. For important changes, fetch the commit metadata too.
+- Update README's active priority and the handoff's latest section when the priority or status changes. Do not leave contradictory "next task" statements.
+- Report the exact commit and the evidence level. Do not say a script passed unless it was run.
+- Distinguish "I inspected", "I derived", "I executed", "I independently verified", and "I proved". They are not synonyms.
+- Give the user substantive mathematical findings, failed approaches, and scope limitations—not progress narration.
+
+## 9. Current priority arbitration
+
+The README's unrestricted common-hypotenuse line has the best current coverage because it retains all three face triples and their nontrivial scale factors. It is therefore the default global attack. Its immediate bottleneck is the compatibility of the three Euclidean parameter pairs across the three cross-face Pythagorean equations, including the equal-valuation and residual-factor cases.
+
+The rank-two Kummer program remains a separate high-value line, but it must carry all seven parity patterns and both Kummer targets without assuming the generated subgroup has rank exactly two. Generated rank three remains a distinct open case. The third-polynomial modular sieve is a necessary filter only; the finite-prime limitation already recorded in handoff §43 rules out treating further fixed-prime accumulation as a complete strategy. The quarter-triangle route is conditional and should not displace the unrestricted line unless it yields a global prime-support contradiction.
+
+This priority is a working choice, not a theorem. Reassess it only after a concrete result changes the coverage or leverage.
+
+## 10. Session-end checklist
+
+Before stopping, record:
+
+- the exact universal target attempted;
+- what was proved, disproved, computed, or merely conjectured;
+- which cases remain untouched;
+- scripts actually executed and their outputs;
+- independent verification performed or still missing;
+- literature searched and novelty confidence;
+- whether the global priority changed;
+- the next single bottleneck.
+
+The project remains open unless a complete proof covers every possible cuboid.
