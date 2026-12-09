@@ -87,43 +87,43 @@ If the package remains inaccessible, do not speculate about its contents. Record
 ## New structural reconstruction: a five-elliptic-factor isogeny
 
 The pinned source explicitly defines
-\\[
-C:\\quad y_U^2=T^2+U^2,\\quad y_V^2=T^2+V^2,\\quad y_W^2=T^2+W^2.
-\\]
+\[
+C:\quad y_U^2=T^2+U^2,\quad y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2.
+\]
 Assume, as in the admissible fibers, that U,V,W are nonzero and pairwise distinct. The group
-\\[
-G\\cong(\\mathbb Z/2)^3
-\\]
-acts by independent sign changes of y_U,y_V,y_W. For each nonempty subset S of {U,V,W}, the quotient by the kernel of the character that changes the sign of the product y_S=\\prod_{i\\in S}y_i has function field
-\\[
-\\mathbb Q(T,y_S),\\qquad y_S^2=\\prod_{i\\in S}(T^2+i^2).
-\\]
+\[
+G\cong(\mathbb Z/2)^3
+\]
+acts by independent sign changes of y_U,y_V,y_W. For each nonempty subset S of {U,V,W}, the quotient by the kernel of the character that changes the sign of the product y_S=\prod_{i\in S}y_i has function field
+\[
+\mathbb Q(T,y_S),\qquad y_S^2=\prod_{i\in S}(T^2+d_i^2).
+\]
 For |S|=1 this quotient has genus zero; for |S|=2 it has genus one; for S={U,V,W} it has genus two. The seven nontrivial characters therefore contribute three genus-one factors, one genus-two factor, and three genus-zero factors. The group-algebra character decomposition (equivalently, the standard isogeny decomposition for this (Z/2)^3-cover) yields
-\\[
-\\operatorname{Jac}(C)\\sim E_{UV}\\times E_{UW}\\times E_{VW}\\times\\operatorname{Jac}(D)
-\\]
+\[
+\operatorname{Jac}(C)\sim E_{UV}\times E_{UW}\times E_{VW}\times\operatorname{Jac}(D)
+\]
 over Q, where
-\\[
-D:\\quad z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2),\\qquad z=y_Uy_Vy_W.
-\\]
+\[
+D:\quad z^2=(T^2+U^2)(T^2+V^2)(T^2+W^2),\qquad z=y_Uy_Vy_W.
+\]
 The curve D is genus two, since its degree-two map to the T-line is branched at the six distinct values ±iU, ±iV, ±iW.
 
 The genus-two quotient D has two elliptic quotients:
 - Under (T,z)↦(-T,z), the invariant coordinates (X,Y)=(T²,z) give
-  \\
-  \\[E_A:\\quad Y^2=(X+U^2)(X+V^2)(X+W^2).\\]
+  \
+  \[E_A:\quad Y^2=(X+U^2)(X+V^2)(X+W^2).\]
 - Under (T,z)↦(-T,-z), invariant coordinates (X,Y)=(T⁻²,z/T³) give
-  \\
-  \\[E_B:\\quad Y^2=(1+U^2X)(1+V^2X)(1+W^2X).\\]
+  \
+  \[E_B:\quad Y^2=(1+U^2X)(1+V^2X)(1+W^2X).\]
 
 Both are nonsingular genus-one curves for pairwise distinct nonzero U,V,W. The two involutions are distinct non-hyperelliptic involutions; their quotient maps induce an isogeny
-\\[
-\\operatorname{Jac}(D)\\sim E_A\\times E_B
-\\]
+\[
+\operatorname{Jac}(D)\sim E_A\times E_B
+\]
 over Q. Combining the decompositions gives
-\\[
-\\boxed{\\operatorname{Jac}(C)\\sim E_{UV}\\times E_{UW}\\times E_{VW}\\times E_A\\times E_B.}
-\\]
+\[
+\boxed{\operatorname{Jac}(C)\sim E_{UV}\times E_{UW}\times E_{VW}\times E_A\times E_B.}
+\]
 This is dimensionally consistent: 1+1+1+1+1=5=genus(C). The three pair quotients have models E_ij:Y²=X(X+d_i²)(X+d_j²), as in the paper; E_A is the fourth simple elliptic quotient explicitly displayed there; E_B is a fifth elliptic quotient derived from the genus-two product quotient.
 
 **Primary-source nuance.** The paper itself says that C has “four very simple elliptic quotients” and displays E_UV,E_UW,E_VW,E_A. The full-five 2-descent assertion appears later, after the paper changes to the equivalent four-square coordinate x=T²+W², where x, x−U², x−V², x−W² are squares. Thus the five-factor Jacobian decomposition is a valid independent geometric refinement, but the source does not connect the phrase “full-five” to E_B or to this decomposition. Calling this the intended meaning of “full-five” would be speculation; the earlier wording “plausibly refer” should be read only as a hypothesis, not evidence.
