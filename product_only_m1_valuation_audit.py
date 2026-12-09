@@ -52,14 +52,11 @@ def main(limit):
 
     for x in range(3, limit + 1, 2):
         xx = x * x
-        fx = factor(x)
         for y in range(3, x, 2):
             yy = y * y
-            fy = factor(y)
             for z in range(1, y, 2):
                 if gcd(gcd(x, y), z) != 1 or y * y == x * z:
                     continue
-                fz = factor(z)
                 zz = z * z
                 F1, F2, F3 = xx + yy, xx - zz, yy - zz
                 R = F1 * F2 * F3
@@ -72,6 +69,7 @@ def main(limit):
                     continue
 
                 counts["R_square_Q_positive"] += 1
+                fx, fy, fz = factor(x), factor(y), factor(z)
                 S = xx + yy - zz
                 A2 = Fraction(m * S, m - k)
                 h = gcd(m, k)
