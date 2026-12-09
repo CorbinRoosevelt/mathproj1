@@ -4,7 +4,7 @@ Last updated: 2026-12-08
 Canonical repository: https://github.com/CorbinRoosevelt/mathproj1
 Working branch: ccr-92cf07cd-v02ct4
 Latest handoff content commit: 05ea6cdcdf86ea980fbd691f0974f2966e6c576a
-Latest research update: 03b91a0779a425b17314f8d1fd4bfc922c20b2db
+Latest research update: 134ce65783578712c7933e04977b12d57ad9efda
 Primary subject repository: https://github.com/mrricky22/968-fibers
 Primary paper: Cipollini, arXiv:2609.14526v1
 Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/210328/source0.tex
@@ -12,7 +12,7 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 ## Read this first in every new conversation
 1. Read this file.
 2. Read docs/46_standing_novelty_gate_and_ledger.md before proposing a research task.
-3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, docs/55, docs/56, docs/57, docs/58, docs/59, and docs/60 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, standing research discipline, applied chart-family burden matrix, meta-learning protocol, finite-test audit, branch-chart torsion-center classification, and the end-to-end 968-fiber completion target.
+3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, docs/55, docs/56, docs/57, docs/58, docs/59, docs/60, and docs/61 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, standing research discipline, applied chart-family burden matrix, meta-learning protocol, finite-test audit, branch-chart torsion-center classification, end-to-end 968-fiber completion target, and the common full-five descent global gate.
 4. Check the current branch head before writing. This SHA is a checkpoint, not a guarantee that no later commits exist.
 5. Do not ask the user to resend the proof summary or independent_omega_38_29.json data. Both were supplied in this conversation and are summarized below.
 6. Never infer that a file was independently opened merely because its contents were summarized by the user.
@@ -27,7 +27,7 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 - Do not claim autonomous background progress between turns.
 
 ## Objective and scope
-The end goal is a complete, independently auditable proof of Cipollini's bounded residual-fiber theorem: eliminate all 968 residual perfect-cuboid master-tuple fibers in the stated range (m <= 100). This is not a proof of the unrestricted Perfect Cuboid conjecture. The uniform all-order p-adic height-tail estimate is one supporting dependency, not the project goal. See docs/60 for the full end-to-end completion obligations and current proof-status ledger.
+The end goal is a complete, independently auditable proof of Cipollini's bounded residual-fiber theorem: eliminate all 968 residual perfect-cuboid master-tuple fibers in the stated range (m <= 100). This is not a proof of the unrestricted Perfect Cuboid conjecture. The uniform all-order p-adic height-tail estimate is one supporting dependency, not the project goal. The newly identified common full-five 2-descent is a higher-priority shared dependency across all 968 rows. See docs/60 for the full end-to-end completion obligations and current proof-status ledger.
 
 The complete proof must cover the input range, the master-tuple reduction, the exhaustive partition of all 968 fibers, every proof-family hypothesis and certificate, local/global completeness, and the final contradiction back to the original problem. The current independent audit has not yet verified all 968 rows; do not describe the paper's claimed result as independently proved.
 
@@ -80,8 +80,10 @@ Do not claim novelty merely because a calculation is repeated independently. Ind
 - Repeated public GitHub searches for binary package internals: no useful route found.
 - Porting the independent Lean rank-zero descent to the eight rank-one target fibers: none of the eight appears in its 91-fiber list, and its README says its method needs rank zero and Sha[2]=0. Keep that project only as a reference for independent finite-certificate checking.
 
-## Best next research task
-Build a dependency/coverage matrix for the 44 Proposition-5 variants, not a blanket claim that all 52 are identical. For each of the 44 list: exact variant and geometric reduction; whether a p-adic rho series is used; exact rho expression and quotient(s); primes and chart families; scalar alpha bounds if relevant; all-order tail lemma invocation and matching hypotheses; finite-degree precision evidence separately from the infinite tail; terminal solver completeness.
+## Highest-priority next research task
+Audit the common full-five 2-descent asserted at the start of §2: it is claimed for every one of the 968 fibers and reduces all relevant rational points to the identity and infinity covering classes. This is a common prerequisite to every later fiber method and outranks the tail-bound audit in global importance. See docs/61. Obtain its precise descent object/map, Selmer definition, three degenerate generators, local conditions, sign-orbit argument, per-fiber certificates, and completeness checker. Do not infer the meaning of “full-five” from the phrase alone.
+
+After that common gate is established, build the dependency/coverage matrix for the 44 Proposition-5 variants, not a blanket claim that all 52 are identical. For each of the 44 list: exact variant and geometric reduction; whether a p-adic rho series is used; exact rho expression and quotient(s); primes and chart families; scalar alpha bounds if relevant; all-order tail lemma invocation and matching hypotheses; finite-degree precision evidence separately from the infinite tail; terminal solver completeness.
 Then compare with the eight rank-one cases already summarized. The potential contribution is identifying a missing hypothesis or uncovered chart/application. If the companion proof has a uniform theorem and complete table covering all rows, close this question and move to independent source/certificate verification of one representative nontrivial case.
 Do not reconstruct the package proof from scratch unless a concrete gap is identified.
 
