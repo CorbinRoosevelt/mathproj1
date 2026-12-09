@@ -15,9 +15,7 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
-**Current strategic direction:** the main line has shifted to the global congruent-number compatibility surface in `DIRECTION_REVIEW_2026-12-09.md`. This decision follows the 2026 Asiryan fixed-invariant finiteness/weighted-density results and the Stoll–Testa global surface geometry. The fixed-(m,n) 2-Selmer work is retained as a supporting branch, not the main proof strategy.
-
-See the expanded [literature and direction review](DIRECTION_REVIEW_2026-12-09.md).
+**Current strategic direction:** work on the global congruent-number configuration and its rank-two Kummer constraints. The detailed next-step program, including newly found Lean formalization prior art and the quarter-abscissa reduction, is in [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md). The broader literature/pivot review is in [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md). The fixed-(m,n) 2-Selmer work is a supporting branch.
 
 A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
 
