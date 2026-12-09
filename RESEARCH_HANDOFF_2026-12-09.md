@@ -481,7 +481,7 @@ The common class C=(5,5,1) comes from z=5 in every case. The T formulas above us
 
 A standard full 2-descent for E_(m,n) has global squareclass triples (b1,b2,b3) with product square. Outside the primes dividing 2*U*V*d, the good-reduction local condition forces even valuations; hence each coordinate is represented by a squareclass supported on -1 and the finite bad-prime set. The local conditions at the bad primes are the explicit bases in §§11, 13, and 16. At the real place, since the cubic has three real roots, the local image has two classes: the identity and the class of T2. In sign coordinates this is (1,1,1) together with (-1,-1,1) when d>0, or (-1,1,-1) when d<0.
 
-The new script local_2selmer_experiment.py enumerates this finite global squareclass space and intersects all these local conditions. It uses only the Python standard library. Its current sample output is:
+The script local_2selmer_experiment.py has two implementations: exhaustive enumeration of the finite global squareclass space, and a separate F_2 linear-algebra computation using annihilators of the local Kummer subspaces. The rank-zero sample checks assert agreement between these two implementations. It uses only the Python standard library. Its current sample output is:
 
     (m,n)   U    V    d       bad primes                 dim Sel_2
     (3,2)    5    12   -119   2,3,5,7,17                 2
