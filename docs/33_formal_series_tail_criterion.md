@@ -7,7 +7,7 @@ Dec 8, 2026.
 The target all-order estimate in the Cipollini height sieve is
 
 \[
-v_p(c_N)\ge -4-2\lfloor\log_p(N+1)\rfloor.
+v_p\\(c_N\\)\ge -4-2\lfloor\log_p(N+1)\rfloor.
 \]
 
 This note isolates a sufficient algebraic criterion for that estimate. It does **not** claim that the specific \((38,29)\) chart expressions have yet been put into this form.
@@ -107,7 +107,7 @@ This is immediate from (v_p(b_{N-1})\ge0) and (v_p(N)\le\lfloor\log_pN\rfloor). 
 
 These observations fit the standard local-height architecture: the canonical p-adic sigma function is (\sigma_p(t)=tS(t)), with (S(t)\in1+t\mathbb Z_p[[t]]) on the formal group, so the nonsingular unit factor contributes (\log S(t)). The formal logarithm contributes a primitive series, and its square is a two-factor term. Harvey's thesis records the integral sigma expansion and the local height expression in terms of sigma; Mazur–Stein–Tate give explicit sigma-function computation. See [Harvey, *The canonical p-adic height*](https://www.sagemath.org/files/thesis/harvey-thesis-2008.pdf) and [Mazur–Stein–Tate, *Computation of p-adic heights and log convergence*](https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/a/189/files/2023/01/Computation-of-p-Adic-Heights-and-Log-Convergence.pdf).
 
-**Important chart caveat.** This does not license treating \(\log t\) as a power series at (t=0): it is singular there. A chart whose sigma/local-height expression contains such a term must either stay on a unit chart, factor and remove the known zero/pole contribution exactly, or prove that the singular term cancels in the height difference. Likewise, a nonintegral chart substitution or division by a nonunit series changes the coefficient budget and must be accounted for explicitly. The chart normal form must display these operations, not hide them inside the phrase "analytic expansion."
+**Important chart caveat.** This does not license treating \(\log t\) as a power series at \\(t=0\\): it is singular there. A chart whose sigma/local-height expression contains such a term must either stay on a unit chart, factor and remove the known zero/pole contribution exactly, or prove that the singular term cancels in the height difference. Likewise, a nonintegral chart substitution or division by a nonunit series changes the coefficient budget and must be accounted for explicitly. The chart normal form must display these operations, not hide them inside the phrase "analytic expansion."
 
 ## Sharpened test for the companion derivation
 
@@ -119,4 +119,4 @@ The useful target is now a slightly broader closure class:
 - multiplication by integral series and finite sums;
 - integral chart substitutions.
 
-A total fixed prefactor valuation of at least (-4) then gives the target (c_N) bound. The companion proof must still show that every accepted chart belongs to this class, with all singular factors, denominators, and component corrections explicitly handled. This remains the missing application step, not a consequence of general sigma-function existence alone.
+A total fixed prefactor valuation of at least \\(-4\\) then gives the target (c_N) bound. The companion proof must still show that every accepted chart belongs to this class, with all singular factors, denominators, and component corrections explicitly handled. This remains the missing application step, not a consequence of general sigma-function existence alone.
