@@ -453,7 +453,7 @@ For the standard local-duality background, see Bjorn Poonen, *The Selmer Group, 
 
 not (-1,d,d). The sign in the second coordinate is essential.
 
-Let q=v_2(V)>=1. The complete local Kummer image at 2 has the following three generators, in shifted coordinate order (z,z+4*V^2,z+4*U^2):
+Let q=v_2(V)>=1. For the admissible coprime opposite-parity parameters (m,n), one of m,n is even, so V=2mn is divisible by 4 and in fact q>=2; the q=1 case below is included only to describe the slightly larger family with V merely even. The complete local Kummer image at 2 has the following three generators, in shifted coordinate order (z,z+4*V^2,z+4*U^2):
 
 - q=1:
       T = (7,3,5),  C = (5,5,1),  D = (2,6,3).
