@@ -272,3 +272,13 @@ A further refinement of the enumeration records the \(T\)-coordinates themselves
 - At \(p=13\), the eight points with \(T=0\) are joined by exactly eight more points: four at \(T=2\) and four at \(T=-2\equiv11\pmod{13}\). These are precisely the rational \(W\)-branch points, since \(T^2+W^2=0\) there. No other finite \(T\)-coordinate occurs.
 
 Thus the finite-chart audit for these primes is unusually small: at 11 only the eight \(T=0\) boundary disks occur; at 13 the only additional finite disks are the two \(W\)-branch disks. At a \(W\)-branch disk, \(y_W\) is a local parameter; the map to \(E_{UW}\) is unramified to first order, while the map to \(E_{UV}\) is ramified of order 2. Since 2 is a unit at 13, the pullback of the cancelled elliptic unit and of the formal logarithm remains integral. The script now asserts the exact \(T\)-support as well as the quotient-point order distributions.
+
+
+The order data can be refined by \(T\)-stratum:
+| prime | \(T\) | number of curve points | order on \(E_{UV}\) | order on \(E_{UW}\) |
+|---|---:|---:|---:|---:|
+| 11 | 0 | 8 | 2 (all) | 2 (all) |
+| 13 | 0 | 8 | 2 (all) | 2 (all) |
+| 13 | 2 or 11 | 4 at each value | 4 (all) | 2 (all) |
+
+So the two nonzero \(T\)-strata at 13 are precisely the tame \(W\)-branch disks, and their quotient reduction orders are explicitly \(4\) and \(2\), respectively. This makes the local multiplication indices completely transparent.
