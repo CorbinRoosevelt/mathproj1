@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small exact full-2-Selmer prototype for the fixed-(m,n) elliptic fiber.
+"""QUARANTINED: preliminary full-2-Selmer prototype; outputs are not valid.\n\nSmall full-2-Selmer prototype for the fixed-(m,n) elliptic fiber.
 
 This script assembles the local Kummer bases recorded in
 RESEARCH_HANDOFF_2026-12-09.md. It uses only Python's standard library.
@@ -68,7 +68,7 @@ def odd_local_basis(p, kind, U, V, d):
 
     if kind == "d":
         e = v_p(d, p)
-        T = (-1, -d, d)
+        T = (-d, -1, d)
         C = (1, eps, eps)
         triples = [T, C]
         if p % 8 == 1 and e % 2 == 0:
