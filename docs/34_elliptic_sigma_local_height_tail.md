@@ -242,3 +242,8 @@ N(r)=rN_1(r),\qquad D(r)=rD_1(r),
 and \(N/D=N_1/D_1\in\mathbb Z_p[[r]]^\times\). After dividing by its constant unit, it lies in \(1+r\mathbb Z_p[[r]]\). If the genus-five-to-elliptic map is ramified, the quotient is simply composed with the integral local map; a unit remains a unit. At the rational branch disks at \(p=13\), the ramification index is 2, which is tame.
 
 This supplies the integral-unit step for the finite charts, provided the exact Weierstrass differential and sigma normalization in the companion agree with the minimal good ordinary model. It also explains why the common-zero cancellation is stronger than mere analytic continuation: it gives integral coefficients after cancellation.
+
+
+### Integral sigma-series reference
+
+For the coefficient argument, the integral-series input is explicit in David Harvey, *Efficient computation of p-adic heights*, Theorem 2: for good ordinary reduction the Mazur–Tate sigma function is a series \(\sigma_p(t)\in\mathbb Z_p[[t]]\), with \(t=-x/y\). This complements Bianchi's residue-disk identity: Bianchi supplies the analytic quotient on the whole disk; Harvey supplies the integral coefficient ring for the formal sigma series. The exact invariant differential and minimal-model convention must still agree with the companion's implementation.
