@@ -220,3 +220,24 @@ A literature check found a potentially more direct route than expanding the sigm
 v_p(a_n)\ge n-1-2\lfloor\log_p n\rfloor+v,
 \]
 with an explicit geometry/filtration-dependent constant (v). Under a parameter scaling (T=p\nu), this becomes a bound of the same logarithmic-denominator shape as the Cipollini tail estimate. The constant is not universal, and the theorem's hypotheses concern their geometric quadratic Chabauty construction; applicability to Cipollini's elliptic quotient height differences is not established. The next comparison is to identify whether the companion's \(\rho(T)\) is a Nekovář-height coordinate (or a controlled combination), track the exact parameter scaling, and calculate its constant. See [docs/33](33_formal_series_tail_criterion.md).
+
+
+### Elliptic sigma-function route to the height tail (Dec 8, 2026)
+
+The actual equation (9) in Cipollini's paper is a difference of two elliptic local \(p\)-adic heights plus/minus two squared elliptic logarithms. Bianchi's *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture* gives the local identities
+\[
+\lambda_p(P)=-2\log_p(\sigma_p(P)),\qquad
+\lambda_p([m]P)=m^2\lambda_p(P)-2\log_p(f_m(P)).
+\]
+On a residue disk whose reduced point has order \(m\) prime to \(p\), the quotient \(\sigma_p([m]P)/f_m(P)\) is an analytic unit after cancellation of the common simple zero divisor. Thus the local height is a fixed \(p\)-adic unit times the logarithm of an integral unit, provided the integral-model/chart hypotheses are checked. This is a direct local normal form for the two height summands in \(\rho\).
+
+For (38,29), \(U=603,V=2204,W=2285\). Direct finite-field counts give
+\[
+\#E_{UV}(\mathbb F_{11})=8,\quad \#E_{UW}(\mathbb F_{11})=16,\quad
+\#E_{UV}(\mathbb F_{13})=\#E_{UW}(\mathbb F_{13})=16.
+\]
+All four curves have good ordinary reduction and their group orders are prime to the sieve prime. Hence every finite residue point has reduction order \(m\) prime to \(p\), eliminating a possible denominator loss in the sigma/division-polynomial identity.
+
+At infinity, both quotient points tend to \(O\), but their local parameters satisfy \(t_{ij}=-z/(s_i(z)s_j(z))\) for \(z=1/T\) and \(s_i(0)=\pm1\). The ratio of the two sigma functions is therefore an analytic unit, so the difference of local heights has a plausible logarithm-of-a-unit expression there as well.
+
+This gives a much more specific route than the generic formal-series criterion. It is not yet the tail proof: the exact \(\alpha_B,\alpha_C\) valuations (required to be at least \(-4\) after normalization), every finite/branch chart substitution, and the infinity signs still need certification. Full details and the conditional coefficient budget are in [docs/34](34_elliptic_sigma_local_height_tail.md). The geometric quadratic Chabauty coefficient-bound precedent in [docs/33](33_formal_series_tail_criterion.md) remains useful background, but the elliptic sigma route now better matches the actual equation.
