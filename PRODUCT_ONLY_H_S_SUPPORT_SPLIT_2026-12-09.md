@@ -478,3 +478,22 @@ A=rs=guv,\qquad r^2=\operatorname{lcm}(x,y,z),\qquad \gcd(s,xyz)=1,
 where \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), and \(z=A^2/(D+G)\). Thus the square-LCM condition is not merely a statement about arbitrary odd triples: it constrains the two Euclid parameter pairs and the space-/face-diagonal difference simultaneously.
 
 This is an exact coordinate bridge, not yet an obstruction. It does not prove that the square-LCM condition is automatic for master tuples, nor that it is impossible. The next useful question is whether the simultaneous square conditions defining \(D,G\), together with the coprime squarefree kernels of \(x,y\), force a restriction on \(z\) or on the master-tuple gcd split \(g=g_+g_-\).
+
+
+### Sharpening: the square factor divides both Euclid parameter sums
+
+The previous conclusion \(s\mid g_-\) can be strengthened to
+\[
+\boxed{s\mid\gcd(a+b,m_0+n).}
+\]
+Here \(m_0,n\) denote the second master Euclid pair, to distinguish \(m_0\) from the product-only \(m=xyz\).
+
+Proof prime by prime. Let \(p^e\Vert s\). Since \(\gcd(s,xyz)=1\), and \(v\mid x\), \(u\mid y\), we have \(p\nmid u v\). As \(s\mid g\), it follows that \(p^e\mid g\), hence \(p^e\mid U_1=gu\) and \(p^e\mid U_2=gv\). But \(x=v(a-b)^2\) and \(p\nmid x,v\), so \(p\nmid a-b\); therefore \(p^e\mid(a+b)\), because \(U_1=(a-b)(a+b)\). Similarly \(y=u(m_0-n)^2\) and \(p\nmid y,u\) imply \(p\nmid m_0-n\), hence \(p^e\mid(m_0+n)\). This holds for every prime power in \(s\), proving the divisibility.
+
+Also \(\gcd(a+b,m_0+n)\mid g_-\): modulo any common divisor, \(a\equiv-b\) and \(m_0\equiv-n\), so both \(am_0-bn\) and \(an-bm_0\) vanish. Thus the earlier \(s\mid g_-\) follows as a corollary. Peschmann's Corollary 2.3 then gives the further necessary condition
+\[
+\boxed{s^2\mid (am_0-bn)^2+(an-bm_0)^2
+=(a^2+b^2)(m_0^2+n^2)-4abm_0n.}
+\]
+
+This is the strongest master-coordinate restriction obtained from the coprimality \(\gcd(s,xyz)=1\) so far. It is still a necessary condition, not a contradiction.
