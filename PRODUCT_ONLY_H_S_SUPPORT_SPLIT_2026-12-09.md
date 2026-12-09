@@ -104,3 +104,30 @@ D_y^2\mid x^2-z^2,\quad
 D_z^2\mid x^2+y^2.}
 \]
 This packages the one-coordinate part of the h-divisibility into three simultaneous divisibilities among the face-form expressions. It may be useful alongside the squarefree-kernel factorization of (R), but no contradiction follows from these divisibilities alone.
+
+
+## Stronger observation from the defining product for R
+
+There is a simpler fact that collapses the remaining one-coordinate support. If (p) divides exactly one of (x,y,z), then it divides none of
+[
+x^2+y^2,qquad x^2-z^2,qquad y^2-z^2,
+]
+because the other two coordinates are p-adic units. Therefore (v_p(R)=0), and since (R=\kappa^2), (v_p(\kappa)=0). In particular (v_p(h)=0).
+
+Thus **no one-coordinate prime divides (h)** at all:
+[
+oxed{h_1=1.}
+]
+Combining this with the corrected support-split lemma yields the stronger identity
+[
+oxed{\gcd(h,s)=1.}
+]
+
+This does not require the coordinate-difference corollary; it follows immediately from the three factors defining (R). Accordingly (D_x=D_y=D_z=1), so the three divisibilities in that corollary are vacuous. They should not be presented as a nontrivial new restriction.
+
+The remaining coupled system is therefore a coprime-factor system:
+[
+m=hr^2,quad \kappa=hk,quad S=(r^2-k)s^2,quad
+h^2(r^2+k)=s^2Q,quad \gcd(h,s)=1.
+]
+This is a cleaner reduction, but the displayed equations still do not by themselves give a contradiction.
