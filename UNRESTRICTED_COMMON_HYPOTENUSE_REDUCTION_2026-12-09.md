@@ -401,3 +401,24 @@ This last statement is a **bounded computational observation**, not a theorem th
 The forced primes need not divide the same edge. Since the cuboid is primitive, no prime can divide all three edges, but this local argument alone does not determine how the five primes are distributed among the three edges. That allocation problem is a possible bridge to the pairwise-coprime scale factors \(h_x,h_y,h_z\), although the forced-edge primes need not divide \(D\).
 
 Reference for the 7- and 19-divisibility theorems and the cited earlier 3-, 5-, and 11-divisibility constraints: Tim S. Roberts, [Some constraints on the existence of a perfect cuboid](https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf), *Australian Mathematical Society Gazette* (2010), pp. 29–31.
+
+
+## 14. A stopping criterion for the residue-only prime search
+
+The residue test in §13 has a clear mathematical ceiling. Modulo 13, the nonzero quadratic residues
+\[
+S_{13}=\{1,3,4,9,10,12\}
+\]
+contain the triple
+\[
+(a,b,c)=(1,3,9).
+\]
+Its three pair sums and total sum are
+\[
+a+b=4,\quad a+c=10,\quad b+c=12,\quad a+b+c=0\pmod {13},
+\]
+all quadratic residues. Thus the four square conditions are compatible modulo 13 with none of \(x,y,z\) divisible by 13. This is an explicit local counterexample to any claim that the elementary quadratic-residue test forces 13 to divide an edge.
+
+For comparison, exact enumeration gives 18 admissible unordered triples modulo 13, and the displayed one is among the nine with all entries nonzero. Modulo 17 there are 45 admissible unordered triples, including \((1,1,15)\), also with no zero entry. These examples show why continuing the prime scan is not a promising route to a global theorem: already at 13 the local obstruction disappears, and it does not reappear at 17.
+
+**Research decision:** do not spend further effort extending the one-prime quadratic-residue scan. It has recovered known small-prime divisibility constraints, but the local conditions quickly admit nonzero edge-square residues. To make progress, a future modular argument must couple different primes or incorporate stronger information (for example, the exact gcd/valuation structure of the three Pythagorean triples); another larger finite list of primes would not be meaningful progress.
