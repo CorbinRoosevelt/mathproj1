@@ -123,18 +123,17 @@ the circle parameter is not merely below \(\sqrt2-1\), but below
 The necessary arithmetic system for this branch is therefore
 \[
 \begin{gathered}
-0<u<\sqrt2-1,\quad C=\frac{2(1-6u^2+u^4)}{(1+u^2)^2},\quad
+0<u<7/100,\quad C=\frac{2(1-6u^2+u^4)}{(1+u^2)^2},\quad
 0<r<C/2,\\
 q=\frac{r(1-Cr+r^2)}{1-r^2}=Nc^2,\quad 0<q<1,\\
 d^2=C^2-4Cr^3+4r^4+4r^2-4,\quad c,d\in\mathbb Q.
 \end{gathered}
 \]
-The positivity of the two remaining roots can be checked by
-\[
-S>0,\quad P>0,\quad 1-S+P>0,\quad P<1.
-\]
-These conditions mean their sum and product are positive, their
-complementary product is positive, and they cannot both exceed one.
+For this range the positivity checks are automatic: (S>0) by
+(r<C/2), (P>0) since (1-Cr+r^2>(1-r)^2>0),
+(P<1) since (r<C/2), and
+(1-S+P=(2-C)/(1-r)>0). Thus, together with (D=d^2),
+the two remaining roots are indeed in ((0,1)).
 
 This is an exact reduction of rational splitting and positivity, not
 a sufficient condition for a cuboid: the individual equations
