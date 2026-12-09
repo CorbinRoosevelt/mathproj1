@@ -123,3 +123,16 @@ It is not yet a proof of the all-order tail bound: the alpha valuations, exact c
 - The local-height formula must be transported to Cipollini's chosen invariant differentials and logarithm conventions. Any change of invariant differential rescales the formal parameter and sigma normalization; any height normalization rescales the displayed fixed prefactor. Those are included in the still-open scalar-budget check, not silently assumed to be units.
 
 The finite-field counts in §3 are independently reproducible with [scripts/check_38_29_quotient_reductions.py](../scripts/check_38_29_quotient_reductions.py), which asserts good reduction, ordinarity, the exact group orders, and (p\nmid\#E(\mathbb F_p)).
+
+
+### Stronger disk-by-disk finite-field check
+
+The script now enumerates every affine \(\mathbb F_p\)-point of the genus-five fiber, not just the ambient elliptic groups. It computes the actual orders of the induced quotient points
+\[
+P_{UV}=(T^2,T y_Uy_V),\qquad P_{UW}=(T^2,T y_Uy_W).
+\]
+The exact distributions are:
+- \(p=11\): eight affine curve points; all eight give order \(2\) on both quotients.
+- \(p=13\): sixteen affine curve points; the \(UV\)-quotient orders are \(2\) (eight points) and \(4\) (eight points), while all sixteen \(UW\)-quotient points have order \(2\).
+
+The smooth projective curve has eight rational points at infinity, treated separately by the sigma-ratio cancellation in §4. Thus every finite residue disk of the genus-five curve at these two primes has an explicitly checked, prime-to-\(p\) multiplication index: \(m=2\) at \(p=11\), and \(m\in\{2,4\}\) for \(UV\) and \(m=2\) for \(UW\) at \(p=13\). This is stronger than merely knowing \(p\nmid\#E(\mathbb F_p)\), and directly matches the local-disk parameterization needed by the sieve.
