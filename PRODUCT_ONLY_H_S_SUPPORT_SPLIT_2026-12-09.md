@@ -534,3 +534,39 @@ The product-of-cross-gcds step uses that all four parameter sums/differences are
 \boxed{g=d_{++}d_{--}d_{+-}d_{-+}}
 \]
 with pairwise-coprime factors, and the product-only square factor \(s\) lies in the distinguished \(d_{++}\) factor.
+
+
+### The residual common-sum factor has square dividing z
+
+Put \(d_{++}=\gcd(a+b,m_0+n)\). We proved \(s\) is its full factor supported outside \(xyz\), so \(d_{++}=s q\) with \(\gcd(s,q)=1\). Then
+\[
+\boxed{q^2\mid z.}
+\]
+Proof prime by prime. Let \(p^e\Vert d_{++}\), and put \(e_1=v_p(a+b)\), \(e_2=v_p(m_0+n)\), so \(e=\min(e_1,e_2)\). Since \(p\) is odd and \(p\mid a+b,m_0+n\), it divides neither \(a-b\) nor \(m_0-n\). Hence
+\[
+v_p(U_1)=e_1,\quad v_p(U_2)=e_2,\quad v_p(g)=e,
+\]
+\[
+v_p(x)=e_2-e,\qquad v_p(y)=e_1-e,
+\]
+and, since \(A=guv\),
+\[
+v_p(A)=\max(e_1,e_2).
+\]
+If \(p\mid s\), then \(p\nmid xyz\), so \(p\nmid r\) from \(r^2=\operatorname{lcm}(x,y,z)\). As \(A=rs\), this forces \(v_p(s)=v_p(A)=\max(e_1,e_2)\). But \(s\mid g\) gives \(v_p(s)\le e=\min(e_1,e_2)\); therefore \(e_1=e_2=e\), and the full \(p^e\) is in \(s\).
+
+If \(p\nmid s\), the unitary-support characterization of \(s\) gives \(v_p(s)=0\), hence \(v_p(r)=\max(e_1,e_2)\). The square-LCM identity now says
+\[
+\max(v_p(x),v_p(y),v_p(z))=2\max(e_1,e_2).
+\]
+But \(\max(v_p(x),v_p(y))=|e_1-e_2|<2\max(e_1,e_2)\), so necessarily
+\[
+v_p(z)=2\max(e_1,e_2)\ge2e.
+\]
+Thus every prime power in \(q=d_{++}/s\) occurs squared in \(z\), proving \(q^2\mid z\).
+
+Combining this with the four-factor identity, put \(d_0=d_{--}d_{+-}d_{-+}=g/d_{++}\). Since \(d_{--}^2\mid\gcd(x,y)\), \(d_{+-}^2\mid y\), and \(d_{-+}^2\mid x\), pairwise coprimality gives \(d_0^2\mid xy\). Since \(q^2\mid z\) and \(\gcd(q,d_0)=1\), we conclude
+\[
+\boxed{(g/s)^2=(d_0q)^2\mid xyz=m.}
+\]
+This is a new compact necessary condition on the master gcd relative to the product-only volume. It does not yet contradict the known divisibility \(h^2\mid m\), but gives an independent square divisor of \(m\) with an explicit master-tuple factorization.
