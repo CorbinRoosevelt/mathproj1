@@ -4,7 +4,7 @@ Last updated: 2026-12-08
 Canonical repository: https://github.com/CorbinRoosevelt/mathproj1
 Working branch: ccr-92cf07cd-v02ct4
 Latest handoff content commit: 05ea6cdcdf86ea980fbd691f0974f2966e6c576a
-Latest research update: 134ce65783578712c7933e04977b12d57ad9efda
+Latest research update: 4d330c0993cf237b4b53a401c26f43c3287f3670
 Primary subject repository: https://github.com/mrricky22/968-fibers
 Primary paper: Cipollini, arXiv:2609.14526v1
 Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/210328/source0.tex
@@ -12,7 +12,7 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 ## Read this first in every new conversation
 1. Read this file.
 2. Read docs/46_standing_novelty_gate_and_ledger.md before proposing a research task.
-3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, docs/55, docs/56, docs/57, docs/58, docs/59, docs/60, and docs/61 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, standing research discipline, applied chart-family burden matrix, meta-learning protocol, finite-test audit, branch-chart torsion-center classification, end-to-end 968-fiber completion target, and the common full-five descent global gate.
+3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, docs/55, docs/56, docs/57, docs/58, docs/59, docs/60, docs/61, and docs/62 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, standing research discipline, applied chart-family burden matrix, meta-learning protocol, finite-test audit, branch-chart torsion-center classification, end-to-end 968-fiber completion target, common full-five descent global gate, and independent reconstruction of the 968 input set.
 4. Check the current branch head before writing. This SHA is a checkpoint, not a guarantee that no later commits exist.
 5. Do not ask the user to resend the proof summary or independent_omega_38_29.json data. Both were supplied in this conversation and are summarized below.
 6. Never infer that a file was independently opened merely because its contents were summarized by the user.
@@ -29,10 +29,12 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 ## Objective and scope
 The end goal is a complete, independently auditable proof of Cipollini's bounded residual-fiber theorem: eliminate all 968 residual perfect-cuboid master-tuple fibers in the stated range (m <= 100). This is not a proof of the unrestricted Perfect Cuboid conjecture. The uniform all-order p-adic height-tail estimate is one supporting dependency, not the project goal. The newly identified common full-five 2-descent is a higher-priority shared dependency across all 968 rows. See docs/60 for the full end-to-end completion obligations and current proof-status ledger.
 
-The complete proof must cover the input range, the master-tuple reduction, the exhaustive partition of all 968 fibers, every proof-family hypothesis and certificate, local/global completeness, and the final contradiction back to the original problem. The current independent audit has not yet verified all 968 rows; do not describe the paper's claimed result as independently proved.
+The complete proof must cover the input range, the master-tuple reduction, the exhaustive partition of all 968 fibers, every proof-family hypothesis and certificate, local/global completeness, and the final contradiction back to the original problem. The input set itself is now independently reconstructed from Peschmann's public scan data (docs/62); the main global bottleneck is the full-five 2-descent on every one of the 968 fibers (docs/61). The current independent audit has not yet verified all 968 rows; do not describe the paper's claimed result as independently proved.
 
 ## Archive status
-The public mrricky22/968-fibers repository exposes one binary artifact, 968_fiber_package.zip (90,276,716 bytes; previously recorded blob SHA 2ed52afdfdb2e285907e6f27316aca0e2a9b675b). No separate proof file, certificate index, or scripts are publicly indexed. Repeated GitHub searches did not expose the internals. Do not waste time repeating ZIP extraction/search attempts.
+The public mrricky22/968-fibers repository exposes one binary artifact, 968_fiber_package.zip (90,276,716 bytes; previously recorded blob SHA 2ed52afdfdb2e285907e6f27316aca0e2a9b675b). Do not repeat archive extraction/search attempts.
+
+New independent input-set source: Peschmann's public repository `renpe/euler-brick-obstructions`, pinned commit `358593717e23b3d867f9aea1e774831dca2deff7`, file `paper3/data/scan_full_M100.jsonl` (blob SHA recorded in docs/62). Exact integer enumeration confirms 2,040 unique admissible pairs, one JSONL row per pair, 1,072 `proven=true`, and 968 `proven=false`. The 968 false rows have been extracted to `data/peschmann_968_residual_fibers.csv` with the upstream rank-interval metadata. All 62 actual fiber pairs explicitly named in Cipollini's paper body are in the 968 complement; none is in the 1,072 proven set. This validates the input complement and its cardinality, not Cipollini's subsequent eliminations. No separate proof file, certificate index, or scripts are publicly indexed. Repeated GitHub searches did not expose the internals. Do not waste time repeating ZIP extraction/search attempts.
 
 The user supplied the substance of proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md in a detailed summary. Treat that summary as available evidence, but distinguish it from direct inspection of the original file. Do not ask for it again.
 
