@@ -15,6 +15,8 @@ After following the steps above, you can remove this section from the README fil
 
 ## Research handoff
 
+A fresh primary-source literature check is in [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). It records the new rank-at-least-two obstruction, clarifies why it is not a complete proof, and flags a misleading search-index result.
+
 The current mathematical research state, literature audit, explicit local Kummer-image calculations, open tasks, and retracted exploratory claims are recorded in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md). Start there when continuing the project.
 
 The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](local_2selmer_experiment.py); its assumptions and sample outputs are documented in the research handoff. It is not an independently verified proof certificate.
