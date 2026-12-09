@@ -168,3 +168,15 @@ The seven-pattern reduction is correct as a necessary-condition argument, subjec
 6. Continue auditing the fixed-(N) finiteness paper and its positive-coset lemma; finiteness per (N) and zero density do not imply emptiness.
 
 **Status:** no parity pattern has been excluded here; no complete proof has been obtained.
+
+
+## 6. One-odd patterns reduce to the quarter-triangle obstruction
+
+The external `QuarterTriangle.lean` gives a precise parity split for a cuboid-derived right triangle ((U,V,H)), where the Kummer point has abscissa (x=-NU/(H+V)), and the area relation is (N s^2=k^2mn(m^2-n^2)).
+
+- If the reduced numerator leg (U/gcd(U,V)) is odd, the (S)-translate square conditions are impossible (`odd_leg_S_impossible`), while the (U)-translate conditions are equivalent to a quarter pair (`quarterTriangle_iff`).
+- If that reduced leg is even, the (U)-translate conditions are impossible (`even_leg_U_impossible`), while the (S)-translate conditions are equivalent to a quarter pair (`even_leg_S_iff`).
+
+Therefore, in the rank-two parity argument, every one-odd pattern (whose torsion sum is (S) or (U)) either dies immediately or forces one of the three derived triangles of the cuboid to be a quarter triangle. The remaining obstruction is exactly Theorem K in the external file: **no derived triangle of a perfect cuboid is a quarter triangle**. That theorem is explicitly not proved in the external project. A quarter triangle does exist in isolation, e.g. ((49,1200,1201)), so this is a cuboid-specific obstruction, not a statement about all Pythagorean triangles.
+
+This sharply focuses the one-odd branch but does not close it. The two-odd (O/T) patterns and all-odd (S) pattern remain independent unresolved branches.
