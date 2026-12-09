@@ -635,3 +635,50 @@ The linear-algebra implementation also gives preliminary dimensions for the two 
 - (94,93): dim Sel_2 = 4, hence rank upper bound 2.
 
 These are only outputs of the current prototype and have not been independently checked in Magma/Sage. In any event, these bounds are not enough to replace the repository's existing higher 2-power isogeny descents for those fibers. This is consistent with the distinction between our new local full-2-descent setup and the stronger certificates already recorded there.
+
+
+# CRITICAL AUDIT ERRATUM — 2026-12-09 (supersedes §§15–20 and prior Selmer claims)
+
+The preceding exploratory 2-descent work contains a coordinate-order error and must not be used as a proof or as a source of numerical Selmer dimensions.
+
+For the ordered roots
+
+    e1 =  2*V^2,
+    e2 = -2*V^2,
+    e3 = -B,       B=4*U^2-2*V^2,
+
+the standard full-2-torsion Kummer map at the point T2=(e2,0) is
+
+    delta(T2) = ((e2-e1)*(e2-e3), e2-e1, e2-e3)
+              = (-d, -1, d),
+
+where d=U^2-V^2. It is NOT (-1,-d,d), which appeared throughout the earlier notes and in the initial Python prototype. The latter incorrectly swaps the first two coordinates.
+
+After translating X=e1+z, the three Kummer coordinates are ordered as
+
+    (z, z+4*V^2, z+4*U^2),
+
+so this ordering is exactly (e1,e2,e3), and the corrected torsion class remains (-d,-1,d).
+
+The script local_2selmer_experiment.py has therefore been quarantined: the Selmer functions now raise RuntimeError rather than emit misleading dimensions. Its prior output table, squareclass lists, and the purported rank-zero exclusions for (3,2), (4,1), and (5,4) are withdrawn. The finite-field point counts themselves are independent arithmetic counts, but they do not rescue the rank-zero claims without a valid Selmer calculation.
+
+The explicit 2-adic and odd-prime local bases in §§11, 13, 15, and 16 were derived using the incorrect torsion coordinate order in some cases and have not been independently rederived. They are also quarantined pending a fresh derivation from the standard Kummer map. In particular, do not use the previous assertion that the listed three classes are the full 2-adic image.
+
+The structural formulas that do not depend on this Kummer-coordinate error remain useful as separate algebraic statements, subject to their own proof checks:
+- the elliptic model E: Y^2=(X+B)(X^2-4V^4);
+- the birational inverse t=2*V*Y/(X^2-4*V^4), away from exceptional points;
+- the rational 2-torsion points at the three roots;
+- the order-four point R=(2*V^2+4*U*V, 8*U*V*(U+V)), whose double is (2*V^2,0), subject to direct group-law verification in each model.
+
+The standard Kummer formula and finite bad-prime support are given in Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, §10:
+https://math.mit.edu/~poonen/f01/weakmw.pdf
+In particular, §10 states that for y^2=(x-e1)(x-e2)(x-e3), a non-2-torsion point maps to (x-e1,x-e2,x-e3), and at a torsion point the missing coordinate is determined by the product-one condition and the two nonzero differences. This is the source to follow in rebuilding the local computations.
+
+Next work must start from scratch at the Kummer-map layer:
+1. Freeze the root order (e1,e2,e3) in code and in every derivation.
+2. Derive the special-point classes for all three rational 2-torsion points from the formula above.
+3. Re-derive each odd-prime local image, with explicit points and a dimension/completeness argument.
+4. Re-derive Q_2 images, including all valuation regimes that actually occur (for admissible m,n, v2(V)>=2).
+5. Only then rebuild the global Selmer matrix and independently compare it with Magma/Sage.
+
+No statement in the earlier Selmer sections that depended on the old bases should be promoted to PROOF.txt.
