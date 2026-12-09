@@ -27,3 +27,8 @@ The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](loca
 **Research status:** The initial quarantine of `local_2selmer_experiment.py` was reversed after rechecking the standard special-point Kummer formula; the original torsion triple was correctly ordered. Its outputs remain provisional pending independent Magma/Sage verification. See the latest correction at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
 
 Regression checks for the exploratory descent are in [`test_local_2selmer_experiment.py`](test_local_2selmer_experiment.py) and can be run with `python -m unittest test_local_2selmer_experiment.py`. They test internal consistency only; independent Magma/Sage verification is still outstanding.
+
+
+## Additional GitHub research landscape
+
+The 2026-12-09 sweep of independent Lean, PARI/GP, SageMath, and C/C++ projects is summarized in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The strongest new global lead is the three-parameter product-only reduction in `Kantharr/PerfectCuboidResearch`; the yachi Lean project supplies 91 finite fiber certificates and extensive prime-support/Kummer results; the weiqi-kids archive documents rank-three fibers and several important retractions. All are distinguished carefully from a complete proof.
