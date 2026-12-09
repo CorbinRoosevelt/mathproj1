@@ -337,3 +337,12 @@ Harvey's formula on the formal subgroup has the opposite sign in the displayed g
 **Corrected consequence for the tail audit.** The normalization issue is now primarily a sign / model / differential compatibility check. The \(\alpha_i\) valuation condition is unchanged by the Bianchi-Harvey sign. The remaining arithmetic task is still to obtain the actual \(h_p(G_i)\) and \(\log_p(G_i)\) at adequate precision, and verify the companion uses the same invariant differential and height convention in both the global scalar and local sigma expression. No value or valuation of \(\alpha_i\) has yet been certified.
 
 **References:** Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, Theorem 1.7 and §4.1; Harvey, *Efficient computation of p-adic heights*, pp. 45–46, especially the normalization paragraph and equation (2); SageMath documentation for padic_height_via_multiply.
+
+
+### Sage implementation cross-check
+
+The Sage source for padic_height_via_multiply (the routine documented for good ordinary primes and attributed to Harvey's point-multiplication algorithm) forms the sigma value and returns
+\[
+-\frac{2}{n^2}\log_p(\text{sigma-value}),
+\]
+with the multiplication factors included in \(n\). The source comment says the minus sign was changed to make the result correct for the \(p\)-adic BSD normalization. This matches the sign and factor \(2\) in Bianchi's local sigma formula on the formal subgroup, rather than introducing a new factor \(p\). The current Sage source available for inspection is 10.10; Sage 9.4/10.8 documentation records the same routine and normalization description. The package reports SageMath 10.9, so the 10.9 source should be treated as the relevant version to verify if the companion calls this routine directly. The package's actual call site is not visible in the public ZIP-only repository, so this is a strong convention match, not proof of the companion's implementation path.
