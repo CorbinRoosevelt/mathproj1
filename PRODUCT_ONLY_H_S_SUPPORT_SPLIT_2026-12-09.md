@@ -307,3 +307,35 @@ p\equiv1\pmod{12},\quad (k/p)=1,\quad
 p^{2a}\mid S,\quad p^b\mid Q,\quad p^{b+2a}\mid r^2+k.
 \]
 These are compatible local conditions so far; they are not a contradiction. In particular the aggregate \(\gcd(s,t)\) (and \(\gcd(s^2,t)\)) is congruent to 1 modulo 12, with the convention that 1 satisfies this too.
+
+
+## Every coordinate prime divides r; exact gcd(Q,m)
+
+The valuation cases used in the square-\(m/h\) argument give a further support conclusion that is easy to miss. Let \(p\mid m=xyz\). Primitivity leaves exactly one or exactly two coordinates divisible by \(p\).
+
+- If exactly one coordinate is divisible by \(p\), none of the three factors defining \(R\) is divisible by \(p\), so \(v_p(h)=0\). Hence \(v_p(m/h)=v_p(m)>0\).
+- If exactly two coordinates have valuations \(a,b>0\), the factor valuations in \(R\) give \(v_p(h)=\min(a,b)\). (The equal-valuation bad-pair case is excluded; in the good case the normalized pair factor is a unit.) Thus
+  \[
+  v_p(m/h)=a+b-\min(a,b)=\max(a,b)>0.
+  \]
+
+Since \(m/h=r^2\), in either case \(v_p(r)>0\). Therefore
+\[
+\boxed{\operatorname{rad}(m)=\operatorname{rad}(xyz)\mid r.}
+\]
+This says the reduced square parameter \(r\) contains every prime in the original edge product, even though its exponents can be smaller.
+
+There is a companion divisibility. For every \(p\mid m\), the same cases give
+\[
+2v_p(h)\leq v_p(m):
+\]
+it is immediate when \(v_p(h)=0\), and in the two-coordinate case it is \(2\min(a,b)\leq a+b\). Hence
+\[
+\boxed{h^2\mid m.}
+\]
+Combining this with \(m=hr^2\) gives \(h\mid r^2\). Since \(Q=th^2\) and \(\gcd(t,m)=1\), the divisibility \(h^2\mid m\) yields the exact identity
+\[
+\boxed{\gcd(Q,m)=h^2.}
+\]
+
+These are global support/exponent identities for every hypothetical cuboid in this branch. They do not by themselves contradict existence. They may be useful when comparing the coordinate factorization of \(Q\) with the reduced parameter \(r\).
