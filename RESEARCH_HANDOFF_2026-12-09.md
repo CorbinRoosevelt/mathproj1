@@ -1200,3 +1200,23 @@ The corrected exact support statement is therefore
 \boxed{\gcd(h,s)=h_1},
 \]
 where (h_1) is the part of (h) supported on primes dividing exactly one coordinate. Every two-coordinate prime is absent from (s), whether its coordinate valuations are unequal or equal (the bad equal case is impossible). The note was corrected and now uses (D_x,D_y,D_z), not (H_x,H_y,H_z), for the coordinate-support factors. This is a structural sharpening, still not a global contradiction.
+
+
+## §49. Full coprimality and common quotient (2026-12-09)
+
+A further recheck uses the actual defining product
+(R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2), not just the branch equation.
+
+If (p) divides exactly one coordinate, all three factors of (R) are p-adic units. Hence (p\nmid\kappa), (p\nmid h), and the square condition (m/h=r^2) gives (p\mid r). Also (Q) is a p-adic unit and (r^2+k) is a unit, so (h^2(r^2+k)=s^2Q) forces (p\nmid s). For primes dividing exactly two coordinates, the unequal-valuation case and the good equal-valuation case both force (p\nmid s); the bad equal case is impossible. Therefore
+[
+\boxed{\gcd(s,m)=1}.
+]
+In particular (gcd(s,h)=gcd(s,r)=1).
+
+It follows from (h^2(r^2+k)=s^2Q) and (gcd(s,h)=1) that (s^2\mid r^2+k). Defining (t=(r^2+k)/s^2), the same equation yields the common-quotient system
+[
+\boxed{r^2+k=t s^2,\qquad Q=t h^2,\qquad S=(r^2-k)s^2.}
+]
+Also (gcd(s,k)=1), since (gcd(s,r)=1) and the first equation precludes a prime dividing both (s,k).
+
+This supersedes the tentative nontrivial (h_1,D_x,D_y,D_z) line: the one-coordinate part of (h) is actually empty, so those factors are all 1. The corrected proof and common-quotient reformulation are in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`. Still no contradiction has been derived; the next question is whether (Q=t h^2) and (r^2+k=t s^2), with the coordinate definitions of (Q,S), force a global obstruction.
