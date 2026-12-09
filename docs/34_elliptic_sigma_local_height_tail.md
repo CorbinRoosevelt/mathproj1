@@ -247,3 +247,19 @@ This supplies the integral-unit step for the finite charts, provided the exact W
 ### Integral sigma-series reference
 
 For the coefficient argument, the integral-series input is explicit in David Harvey, *Efficient computation of p-adic heights*, Theorem 2: for good ordinary reduction the Mazur–Tate sigma function is a series \(\sigma_p(t)\in\mathbb Z_p[[t]]\), with \(t=-x/y\). This complements Bianchi's residue-disk identity: Bianchi supplies the analytic quotient on the whole disk; Harvey supplies the integral coefficient ring for the formal sigma series. The exact invariant differential and minimal-model convention must still agree with the companion's implementation.
+
+
+### Coefficient-bound clarification: finite-disk logarithms have a constant term
+
+On a finite residue disk, \(L_i(P_i(s))\) need not vanish at the disk center. The product estimate must therefore include the constant term rather than silently treating the logarithm as a series in \(s\) with zero constant term. Write
+\[
+L_i(P_i(s))=c_i+\widetilde L_i(s),\qquad
+\widetilde L_i(s)\in s\mathbb Q_p[[s]].
+\]
+Since \(m_iP_i(0)\) reduces to \(O\), its formal parameter lies in \(p\mathbb Z_p\); the formal-log lemma gives \(c_i\in p\mathbb Z_p\). For \(N\ge1\),
+\[
+[s^N]L_i(P_i(s))^2
+=2c_i[s^N]\widetilde L_i(s)
++\sum_{j=1}^{N-1}[s^j]\widetilde L_i(s)\,[s^{N-j}]\widetilde L_i(s).
+\]
+The first term has valuation at least \(1-\lfloor\log_p(N+1)\rfloor\); the convolution has valuation at least \(-2\lfloor\log_p(N+1)\rfloor\). Thus the claimed two-logarithm bound remains valid, now with the constant term explicitly accounted for. At infinity the logarithms do vanish at \(z=0\), but the same bound applies.
