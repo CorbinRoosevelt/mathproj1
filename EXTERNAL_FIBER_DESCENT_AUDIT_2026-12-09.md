@@ -97,3 +97,16 @@ It does change the practical order of work:
 5. Never infer global nonexistence from a finite fiber list or from density zero.
 
 **Status:** the 91-fiber results and (E'') torsion lemma are external formalized prior art. We have inspected their source but not independently built the Lean project. No complete perfect-cuboid proof has been found.
+
+
+## 5. Clarification: rank-zero / Sha[2] wording in the external README
+
+There is a documentation inconsistency worth preserving rather than silently smoothing over.
+
+- `FiberList.lean` says: “The descent can only work on a pair whose curve has rank 0 and Ш[2] = 0.”
+- `FiberDescent.lean` says the PARI/GP rank computations are only the reason to expect the descent to work and that the proofs do not depend on them.
+- The actual theorem signature in `Descent.lean` is `not_isSol`: it assumes positivity/coprimality, a Pythagorean difference identity, and a finite `Covered` certificate. It has no rank or Tate–Shafarevich-group hypothesis. The proof proceeds by strong descent on (|e|), using the certificate to produce a strictly smaller solution.
+
+Accordingly, the 91 individual Lean theorems are unconditional relative to their stated integer/fiber hypotheses: the kernel-replayed finite certificate is the proof. The rank-zero and (Sha[2]=0) computations are described as search/selection criteria for finding promising pairs, not logical assumptions of `not_isSol`. The phrase in `FiberList.lean` should be understood as an informal description of the intended elliptic-curve search regime, or as imprecise documentation; it is not reflected in the theorem dependencies.
+
+This does not mean the finite-certificate method will always find a certificate, nor that all rank-positive curves are excluded. The finite list remains finite.
