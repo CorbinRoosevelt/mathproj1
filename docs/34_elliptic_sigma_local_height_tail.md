@@ -225,3 +225,20 @@ The local-height terms satisfy the stronger one-log bound and hence fit inside t
 At infinity, write \(z=1/T\), \(t_{UV}=-z/(s_U s_V)\), and \(t_{UW}=-z/(s_U s_W)\). Since \(\sigma_i(t)=tS_i(t)\) with \(S_i\in1+t\mathbb Z_p[[t]]\), the ratio \(\sigma_{UV}(t_{UV})/\sigma_{UW}(t_{UW})\) is an integral unit after its constant \(\pm1\) is normalized. Its logarithm obeys the one-log bound. Each \(L_i=\ell_i(t_i(z))\) obeys the formal-log lemma with \(u_i(z)\in z\mathbb Z_p[[z]]\), so the same two-log bound applies. Thus the identical coefficient estimate holds at infinity under the same \(\alpha_i\) and normalization conditions.
 
 **What is still conditional:** the exact \(\alpha_i\) valuations, the invariant-differential/height normalization match, and the integral-unit assertion for each cancelled quotient in the precise minimal model. The lemma itself is all-order and does not require numerical truncation.
+
+
+### Integral-unit cancellation on an elliptic residue disk
+
+The unit assertion can be justified locally before pulling back to the genus-five curve. Let \(\bar Q\in E(\mathbb F_p)\) have order \(m\) with \(p\nmid m\). Good reduction and the étaleness of \(E[m]\) imply that there is a unique \(m\)-torsion lift \(Q_0\) in the residue disk of \(\bar Q\). In an integral local parameter \(r\) centered at \(Q_0\), the functions
+\[
+N(r)=\sigma_p^{(\gamma)}(t([m]Q(r))),\qquad
+D(r)=f_m(Q(r))
+\]
+belong to \(\mathbb Z_p[[r]]\). Both vanish to order one: multiplication by \(m\) is étale, the sigma series begins with \(t\), and the division polynomial has a simple zero at every prime-to-\(p\) torsion point. Their linear coefficients are units. Hence
+\[
+N(r)=rN_1(r),\qquad D(r)=rD_1(r),
+\quad N_1,D_1\in\mathbb Z_p[[r]]^\times,
+\]
+and \(N/D=N_1/D_1\in\mathbb Z_p[[r]]^\times\). After dividing by its constant unit, it lies in \(1+r\mathbb Z_p[[r]]\). If the genus-five-to-elliptic map is ramified, the quotient is simply composed with the integral local map; a unit remains a unit. At the rational branch disks at \(p=13\), the ramification index is 2, which is tame.
+
+This supplies the integral-unit step for the finite charts, provided the exact Weierstrass differential and sigma normalization in the companion agree with the minimal good ordinary model. It also explains why the common-zero cancellation is stronger than mere analytic continuation: it gives integral coefficients after cancellation.
