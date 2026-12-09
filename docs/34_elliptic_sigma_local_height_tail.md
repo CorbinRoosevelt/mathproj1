@@ -173,3 +173,55 @@ For an integral coefficient statement, one must still check the local model and 
 For the two \((38,29)\) quotients, the finite-disk orders found above are all \(m=2\) at \(p=11\), and \(m=2\) or \(4\) at \(p=13\). Thus the exact hypotheses \(p\nmid m\) hold on every finite disk. The remaining independent coefficient-budget check is the valuation of the global rank-one scalars \(\alpha_{UV},\alpha_{UW}\), with the sufficient threshold \(v_p(\alpha_i)\ge-4\). No numerical value for these scalars is asserted here.
 
 **Reference:** F. Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, Algebra & Number Theory 14 (2020), no. 9, 2369–2416, arXiv:1904.04622v2, Proposition 2.5, §2.1.2, and §4.1, equation (11), especially footnote 7.
+
+
+## 8. Conditional all-order coefficient lemma
+
+Here is the coefficient argument in a form that can be checked chart by chart.
+
+**Lemma (formal-log coefficient bound on a residue disk).** Let
+\[
+u(s)\in p\mathbb Z_p+s\mathbb Z_p[[s]],\qquad
+\ell(t)=\sum_{n\ge1}\frac{b_n}{n}t^n,\quad b_n\in\mathbb Z_p.
+\]
+Then for every \(N\ge1\),
+\[
+v_p([s^N]\ell(u(s)))\ge-\lfloor\log_p(N+1)\rfloor.
+\]
+Indeed, for \(n\le N\), the coefficient of \(s^N\) in \(u(s)^n\) is integral and division by \(n\) costs at most \(\lfloor\log_p N\rfloor\). For \(n>N\), at least \(n-N\) factors in every contribution to \([s^N]u(s)^n\) come from the constant term of \(u\), so that coefficient has valuation at least \(n-N\). After division by \(n\), this is still at least \(-\lfloor\log_p(N+1)\rfloor\). The sum converges \(p\)-adically.
+
+Likewise, if \(U(s)\in1+s\mathbb Z_p[[s]]\), then
+\[
+v_p([s^N]\log U(s))\ge-\lfloor\log_p N\rfloor.
+\]
+This follows by expanding \(\log U=\sum_{k\ge1}(-1)^{k+1}(U-1)^k/k\); only \(k\le N\) contribute to degree \(N\).
+
+For a finite residue disk on \(C_{U,V,W}\), let \(m_i\in\{2,4\}\) be the order of the reduced quotient point and let \(s\) be an integral local parameter on the genus-five curve. The quotient map is integral, and
+\[
+u_i(s)=t_i([m_i]P_i(s))\in p\mathbb Z_p+s\mathbb Z_p[[s]].
+\]
+Since \(m_i\) is a \(p\)-adic unit,
+\[
+L_i(P_i(s))=m_i^{-1}\ell_i(u_i(s))
+\]
+has the coefficient bound in the lemma. Consequently
+\[
+v_p([s^N]L_i(P_i(s))^2)
+\ge-2\lfloor\log_p(N+1)\rfloor.
+\]
+Bianchi's residue-disk identity expresses \(\lambda_i(P_i(s))\) as the logarithm of the cancelled sigma/division-polynomial unit. If that unit is in \(1+s\mathbb Z_p[[s]]\) after its constant is normalized, its degree-\(N\) coefficient has valuation at least \(-\lfloor\log_p N\rfloor\).
+
+It follows that on every finite disk, if
+\[
+v_p(\alpha_{UV})\ge-4,\qquad
+v_p(\alpha_{UW})\ge-4,
+\]
+then
+\[
+v_p([s^N]\rho)\ge-4-2\lfloor\log_p(N+1)\rfloor.
+\]
+The local-height terms satisfy the stronger one-log bound and hence fit inside this budget.
+
+At infinity, write \(z=1/T\), \(t_{UV}=-z/(s_U s_V)\), and \(t_{UW}=-z/(s_U s_W)\). Since \(\sigma_i(t)=tS_i(t)\) with \(S_i\in1+t\mathbb Z_p[[t]]\), the ratio \(\sigma_{UV}(t_{UV})/\sigma_{UW}(t_{UW})\) is an integral unit after its constant \(\pm1\) is normalized. Its logarithm obeys the one-log bound. Each \(L_i=\ell_i(t_i(z))\) obeys the formal-log lemma with \(u_i(z)\in z\mathbb Z_p[[z]]\), so the same two-log bound applies. Thus the identical coefficient estimate holds at infinity under the same \(\alpha_i\) and normalization conditions.
+
+**What is still conditional:** the exact \(\alpha_i\) valuations, the invariant-differential/height normalization match, and the integral-unit assertion for each cancelled quotient in the precise minimal model. The lemma itself is all-order and does not require numerical truncation.
