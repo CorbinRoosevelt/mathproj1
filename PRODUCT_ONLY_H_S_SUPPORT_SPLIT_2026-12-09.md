@@ -760,3 +760,71 @@ Their products with the corresponding negative factors are
 (T+y_W)(T-y_W)=-F^2/u^2.
 \]
 These identities constrain their paired squareclasses, but do not yet determine either positive class from \(x,y,z,h,r,s,t\). That is the precise missing arithmetic input for making the three elliptic Kummer conditions interact with the product-only normal form.
+
+
+### The three common-leg descents in our coordinates
+
+The Lean formalization `FiberPairs.lean` and `Descent.lean` expose a second useful route that is more elementary in its input than the genus-five construction. Fix the second Euclid pair and write
+\[
+U=U_2=m_0^2-n^2=gv,\quad
+V=V_2=2m_0n,\quad W=W_2=m_0^2+n^2.
+\]
+The physical edges are
+\[
+A=guv=Uu,\quad B=vV_1,\quad C=uV.
+\]
+Thus choose the common-leg pair of edges \(X=C=Vu\), \(Z=A=Uu\), and third edge \(Y=B\). The perfect-cuboid equations give all three:
+\[
+\boxed{
+B^2+U^2u^2=E^2,\quad
+B^2+V^2u^2=G^2,\quad
+B^2+W^2u^2=D^2.
+}
+\]
+The first is the face through \(A,B\); the second is the face through \(B,C\); the third is the space diagonal because \(F=uW\) and \(B^2+F^2=D^2\).
+
+Multiplying by \(V^2\) gives the three simultaneous common-leg systems
+\[
+(VB)^2+U^2(Vu)^2=(VE)^2,
+\]
+\[
+(VB)^2+V^2(Vu)^2=(VG)^2,
+\]
+\[
+(VB)^2+W^2(Vu)^2=(VD)^2.
+\]
+Consequently the same nonzero solution \((M,e)=(VB,Vu)\) exists for each pair
+\[
+(V,W),\qquad (U,W),\qquad (U,V).
+\]
+This is exactly the three-pair reduction formalized in `FiberPairs.lean`. In particular the rational parameter in the two-right-triangles descent is
+\[
+\frac Me=\frac{VB}{Vu}=\frac Bu=T.
+\]
+So the genus-five curve's parameter T is also the common-leg ratio used by the elementary 2-descent.
+
+For a coprime positive pair \(p<q\), the common-leg problem is the existence of nonzero rational \(T\) such that \(T^2+p^2\) and \(T^2+q^2\) are squares. It corresponds to the split elliptic curve
+\[
+Y^2=X(X+p^2)(X+q^2),\qquad X=T^2.
+\]
+The generic descent in `Descent.lean` starts from such a solution, writes the two square roots as
+\[
+T=\frac p2\left(k-\frac1k\right)
+=\frac q2\left(j-\frac1j\right),
+\]
+clears coprime numerators and denominators, obtains a divisor \(\lambda\mid pq\), splits the four coprime numerator factors, and derives a positive \(\sigma\mid(q^2-p^2)\lambda'^2\). A 2-descent then says the half-point must lie in a torsion Kummer class if the 2-Selmer group is exhausted by torsion; the torsion translate gives a strictly smaller solution, contradiction. The essential hypothesis is not merely rank zero: the method needs the 2-Selmer image to be exactly the torsion image (equivalently in the paper's stated setup, rank zero and \(\Sha[2]=0\)). The finite congruence certificate checks the remaining algebraic cases, not an arbitrary bounded search.
+
+### What this suggests for the unbounded problem
+
+Every hypothetical cuboid in our product-only branch supplies three simultaneous common-leg solutions, for the three pairs \((V,W),(U,W),(U,V)\), and the same parameter T. The fiber papers eliminate a fiber whenever at least one corresponding elliptic curve has the needed rank/Selmer property. This gives a concrete global target:
+
+\[
+\text{Can the product-only constraints force at least one of these three curves
+to have torsion-only 2-Selmer image, uniformly in }(m_0,n)?
+\]
+
+There is no proof of that at present; it is a genuine arithmetic rank/Selmer question, not a consequence of the valuations already established. Our extra input is the squareclass identity
+\[
+[T+y_U]=[xy],
+\]
+and the pairwise-coprime squarefree kernels of x and y. The next test should be to compute the three 2-Selmer/Kummer images symbolically in terms of the master parameters and see whether this product-only class excludes one of the non-torsion classes for every fiber. If it does not, the method still gives a principled fiber-by-fiber program but not a global contradiction.
