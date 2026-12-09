@@ -135,3 +135,6 @@ v_p([s^N]\log U(s))\ge-\lfloor\log_p N\rfloor.
 These are all-order statements, not finite precision observations. Applying them to the local sigma quotient and the two squared elliptic logarithms proves the desired tail estimate on each finite chart, and the sigma-ratio argument gives the same result at infinity, provided the exact integral-unit and normalization conditions hold and \(v_p(\alpha_i)\ge-4\).
 
 Thus the remaining question is now sharply localized: certify the two scalar valuations and verify that the companion's chosen invariant differentials and p-adic height conventions give the integral units/logarithms used in docs/34. The geometric and coefficient-growth parts are otherwise reduced to explicit lemmas.
+
+
+A further exact refinement: the finite \(T\)-support is only \(T=0\) (eight points) at \(p=11\), and \(T=0\) (eight points) plus \(T=\pm2\) (four points each) at \(p=13\). The latter are precisely the two rational \(W\)-branch disks. Thus there are no generic finite \(T\)-residue disks to audit at either sieve prime. At \(T=\pm2\), \(y_W\) is a local parameter; the \(UW\) quotient map is unramified and the \(UV\) map has tame ramification index 2. The script asserts this exact \(T\)-support.
