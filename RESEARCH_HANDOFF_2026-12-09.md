@@ -1311,3 +1311,16 @@ The same valuations show \(2v_p(h)\leq v_p(m)\) for every \(p\mid m\), so \(h^2\
 \boxed{\gcd(Q,m)=h^2.}
 \]
 These are exact global necessary conditions, not a contradiction. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+
+
+## §56. Exact LCM-square formulation (2026-12-09)
+
+The valuation formula for \(h=\gcd(m,\kappa)\) identifies it exactly with the product of pairwise edge gcds. Since \(\gcd(x,y,z)=1\), a prime divides either one or two coordinates. In the one-coordinate case its valuation in \(h\) is zero; in the two-coordinate case with valuations \(a,b\), its valuation in \(h\) is \(\min(a,b)\), exactly its valuation in the one pairwise gcd containing that prime. Thus
+\[
+\boxed{h=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
+\]
+The pairwise gcds are pairwise coprime. Applying the standard LCM identity and \(m/h=r^2\) gives
+\[
+\boxed{\operatorname{lcm}(x,y,z)=\frac{xyz}{h}=r^2.}
+\]
+Thus the maximum exponent of every prime among the three edges is even; in particular each edge divides \(r^2\). This is an exact global reformulation, not a contradiction. Full derivation is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
