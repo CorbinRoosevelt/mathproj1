@@ -138,3 +138,6 @@ Thus the remaining question is now sharply localized: certify the two scalar val
 
 
 A further exact refinement: the finite \(T\)-support is only \(T=0\) (eight points) at \(p=11\), and \(T=0\) (eight points) plus \(T=\pm2\) (four points each) at \(p=13\). The latter are precisely the two rational \(W\)-branch disks. Thus there are no generic finite \(T\)-residue disks to audit at either sieve prime. At \(T=\pm2\), \(y_W\) is a local parameter; the \(UW\) quotient map is unramified and the \(UV\) map has tame ramification index 2. The script asserts this exact \(T\)-support.
+
+
+One coefficient detail was checked explicitly in docs/34: on a finite disk the abelian logarithm need not have zero constant term. Its constant is nevertheless in \(p\mathbb Z_p\), because the reduced quotient point is killed by \(m_i\) and \(m_iP_i\) lies in the formal group. Splitting \(L_i=c_i+\widetilde L_i\) with \(c_i\in p\mathbb Z_p\) preserves the same two-logarithm coefficient bound for \(L_i^2\). This avoids an implicit zero-constant assumption in the product estimate.
