@@ -171,3 +171,40 @@ S=(r^2-k)s^2,
 with (\gcd(s,m)=1), (\gcd(r,k)=1), and (0<k<r^2). Since (\gcd(s,r)=1), the first equation also implies (\gcd(s,k)=1): a prime dividing both (s) and (k) would divide (r^2).
 
 This packages the two square equations around a common integer quotient (t). It is a necessary reformulation, not yet a contradiction or an independently established descent.
+
+
+## Common quotient is coprime to the coordinate product
+
+The common quotient has a further exact support restriction:
+\[
+\boxed{\gcd(t,m)=1.}
+\]
+Here is the valuation proof, retaining all coordinate-support cases.
+
+Let \(p\mid m=xyz\). Primitivity implies that \(p\) divides exactly one or exactly two coordinates.
+
+- **Exactly one coordinate.** The three factors defining \(R\) are all \(p\)-adic units, so \(p\nmid\kappa\), hence \(p\nmid h\). The congruence reductions of \(Q\) are respectively \(y^2z^2\), \(x^2z^2\), and \(-x^2y^2\), all nonzero modulo \(p\). Thus \(p\nmid Q\). Since \(Q=t h^2\), it follows that \(p\nmid t\).
+
+- **Exactly two coordinates, with unequal valuations.** For example, let \(p^a\parallel x\), \(p^b\parallel y\), \(p\nmid z\), with \(a<b\). In
+  \[
+  R=(x^2+y^2)(x^2-z^2)(y^2-z^2),
+  \]
+  the three factor valuations are \(2a,0,0\). Hence \(v_p(\kappa)=a\), and because \(v_p(m)=a+b\), we have \(v_p(h)=a\). In \(Q=x^2z^2+y^2z^2-x^2y^2\), the unique lowest-valuation term is \(x^2z^2\), so \(v_p(Q)=2a=2v_p(h)\). The equation \(Q=t h^2\) forces \(v_p(t)=0\). The case \(b<a\) and the other coordinate pairs are identical.
+
+- **Exactly two coordinates, with equal valuations.** Suppose \(p^a\parallel x,y\), \(p\nmid z\). Write \(x=p^a x_0\), \(y=p^a y_0\). The equal-valuation bad case \(p\mid x_0^2+y_0^2\) is excluded for a hypothetical cuboid by the existing pair-bad lemma. In the good case, \(x_0^2+y_0^2\) is a p-adic unit. Thus the factor valuations in \(R\) are \(2a,0,0\), giving \(v_p(\kappa)=a=v_p(h)\). The normalized leading term of \(Q/p^{2a}\) is \(z^2(x_0^2+y_0^2)\), a p-adic unit, so \(v_p(Q)=2a=2v_p(h)\). Again \(v_p(t)=0\). The other pairs use the corresponding plus/minus normalized factor.
+
+Every prime dividing \(m\) is therefore absent from \(t\), proving the boxed claim.
+
+Combining this with the prior coprimalities gives
+\[
+\gcd(t,m)=\gcd(s,m)=1,\qquad
+\gcd(t,h)=\gcd(t,r)=1,\qquad
+\gcd(s,rhk)=1.
+\]
+The last equality uses \(\gcd(s,m)=1\), \(h\mid m\), \(r\mid m\), and \(\gcd(s,k)=1\).
+
+**Important limitation.** This is a sharpening of the necessary arithmetic normal form, not a contradiction. It says the same integer \(t\) is simultaneously represented by
+\[
+t=\frac{r^2+k}{s^2}=\frac{Q}{h^2}
+\]
+while being coprime to all three original coordinates. The next meaningful target is to exploit this support separation against the explicit three-coordinate expression for \(Q\), rather than to repeat local valuations at primes dividing \(m\).
