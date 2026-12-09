@@ -127,4 +127,5 @@ The remaining three equations are therefore a system in just \((\lambda,b,c)\). 
 Literature and code:
 - B. Butler and A.-S. Elsenhans, “Arithmetic information of rational elliptic surfaces, and Shioda’s rank 68 surface” (2026), especially Theorem 1.2: https://link.springer.com/article/10.1007/s40993-026-00803-5
 - Their public Magma implementation: https://github.com/BlairButler/Rational-Elliptic-Surface
+- A family-specific runner (expects the two cited Magma source files in the working directory) is `TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m` in this repository.
 - Oguiso--Shioda, “The Mordell-Weil lattice of a rational elliptic surface” (1991), for the geometric lattice classification.
