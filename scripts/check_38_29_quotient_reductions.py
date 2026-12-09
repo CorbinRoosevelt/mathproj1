@@ -71,7 +71,8 @@ def check_quotient(p: int, label: str, A: int, B: int, expected: int) -> None:
 
 def check_curve_residue_disks(p: int, U: int, V: int, W: int,
                               expected_uv: dict[int, int],
-                              expected_uw: dict[int, int]) -> None:
+                              expected_uw: dict[int, int],
+                              expected_T: dict[int, int]) -> None:
     assert len({U * U % p, V * V % p, W * W % p}) == 3
     affine_points = []
     for T in range(p):
@@ -85,7 +86,9 @@ def check_curve_residue_disks(p: int, U: int, V: int, W: int,
 
     uv_orders: dict[int, int] = {}
     uw_orders: dict[int, int] = {}
+    T_counts: dict[int, int] = {}
     for T, yu, yv, yw in affine_points:
+        T_counts[T] = T_counts.get(T, 0) + 1
         P_uv = (T * T % p, T * yu * yv % p)
         P_uw = (T * T % p, T * yu * yw % p)
         o_uv = point_order(P_uv, U, V, p)
@@ -95,23 +98,30 @@ def check_curve_residue_disks(p: int, U: int, V: int, W: int,
 
     assert uv_orders == expected_uv, (p, "UV disk orders", uv_orders)
     assert uw_orders == expected_uw, (p, "UW disk orders", uw_orders)
+    assert T_counts == expected_T, (p, "T-coordinate distribution", T_counts)
+    if p == 11:
+        assert set(T_counts) == {0}
+    if p == 13:
+        assert set(T_counts) == {0, 2, 11}
+        assert all((T * T + W * W) % p == 0 for T in (2, 11))
     assert all(p % order != 0 for order in uv_orders)
     assert all(p % order != 0 for order in uw_orders)
     print(f"p={p:2d} C(F_p) affine points={len(affine_points)}, "
-          f"UV orders={uv_orders}, UW orders={uw_orders}")
+          f"T distribution={T_counts}, UV orders={uv_orders}, UW orders={uw_orders}")
     print(" " * 5 + "The eight points at infinity are treated by the "
           "separate sigma-ratio cancellation.")
 
 
 def main() -> None:
     U, V, W = 603, 2204, 2285
-    for p, counts, expected_uv, expected_uw in (
-        (11, {"UV": 8, "UW": 16}, {2: 8}, {2: 8}),
-        (13, {"UV": 16, "UW": 16}, {2: 8, 4: 8}, {2: 16}),
+    for p, counts, expected_uv, expected_uw, expected_T in (
+        (11, {"UV": 8, "UW": 16}, {2: 8}, {2: 8}, {0: 8}),
+        (13, {"UV": 16, "UW": 16}, {2: 8, 4: 8}, {2: 16},
+         {0: 8, 2: 4, 11: 4}),
     ):
         check_quotient(p, "UV", U, V, counts["UV"])
         check_quotient(p, "UW", U, W, counts["UW"])
-        check_curve_residue_disks(p, U, V, W, expected_uv, expected_uw)
+        check_curve_residue_disks(p, U, V, W, expected_uv, expected_uw, expected_T)
 
 
 if __name__ == "__main__":
