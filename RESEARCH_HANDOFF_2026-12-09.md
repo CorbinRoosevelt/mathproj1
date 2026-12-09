@@ -1190,3 +1190,13 @@ This follows from (h_1\mid s), hence (h_1^2\mid S), and subtracting the square o
 
 ### Notation clarification
 The factors previously denoted (H_x,H_y,H_z) in the coordinate-difference corollary are renamed (D_x,D_y,D_z). They are ordinary positive-integer prime-support factors, not generalized harmonic numbers. Accordingly, the divisibilities are (D_x^2\mid y^2-z^2), (D_y^2\mid x^2-z^2), and (D_z^2\mid x^2+y^2). The dedicated note has been corrected to use only (D_x,D_y,D_z).
+
+
+### §48 correction and strengthening (same date)
+A careful recheck of the equal-valuation two-coordinate case found and corrected a mistake in the first version of the support-split note. If (p^a) divides exactly two coordinates in the good-pair case, then (v_p(m)=2a), (v_p(h)=a), and (v_p(m_1)=a). Since (m_1=r^2), (a) is even and (v_p(r)=a/2>0); meanwhile (p\nmid k). Thus (r^2+k) is a p-adic unit, and the coupled equation forces (v_p(s)=0). The earlier statement that (r,k) were both units and that equal-support primes might divide (s) was wrong.
+
+The corrected exact support statement is therefore
+\[
+\boxed{\gcd(h,s)=h_1},
+\]
+where (h_1) is the part of (h) supported on primes dividing exactly one coordinate. Every two-coordinate prime is absent from (s), whether its coordinate valuations are unequal or equal (the bad equal case is impossible). The note was corrected and now uses (D_x,D_y,D_z), not (H_x,H_y,H_z), for the coordinate-support factors. This is a structural sharpening, still not a global contradiction.
