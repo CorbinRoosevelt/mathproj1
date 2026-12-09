@@ -21,3 +21,5 @@ The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](loca
 
 
 **Research status:** The initial quarantine of `local_2selmer_experiment.py` was reversed after rechecking the standard special-point Kummer formula; the original torsion triple was correctly ordered. Its outputs remain provisional pending independent Magma/Sage verification. See the latest correction at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
+
+Regression checks for the exploratory descent are in [`test_local_2selmer_experiment.py`](test_local_2selmer_experiment.py) and can be run with `python -m unittest test_local_2selmer_experiment.py`. They test internal consistency only; independent Magma/Sage verification is still outstanding.
