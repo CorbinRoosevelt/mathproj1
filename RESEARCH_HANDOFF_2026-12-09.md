@@ -757,3 +757,21 @@ It checks:
 The regression suite is not an independent implementation of the local mathematics: it tests internal consistency of the current prototype. The key remaining verification is an independent Magma/Sage computation of Sel_2 for (3,2), then (4,1) and (5,4), with exact local images or explicit covering curves. Until that is done, the three rank-zero exclusions remain conditional computational candidates and should not be promoted to PROOF.txt.
 
 The earlier quarantine was itself based on an incorrect reading of the special-point Kummer formula. The correct formula and restoration are documented in the correction immediately above. The prototype is active again, but its output status remains provisional.
+
+
+## 24. Full rank-two Kummer parity audit (2026-12-09)
+
+The seven-pattern argument in `RANK_TWO_KUMMER_RESEARCH_2026-12-09.md` has now been expanded and checked against the exact Kummer formulas in the external Lean project `yachi/lean-playground`. See [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md).
+
+The first-coordinate torsion table (1,-1,N,-N) is correct: at (S=(0,0)), the first special Kummer coordinate is ((0-N)(0+N)=-N^2), hence class (-1). (An in-session attempted correction of this sign was itself incorrect and has been withdrawn.)
+
+For rank exactly two, the kernel of (mathbb Z^3	olangle Q_1,Q_2,Q_3angle/mathrm{tors}) is saturated of rank one, so it has a primitive generator and gives one of seven nonzero parity patterns. The sign filter leaves:
+- one odd coefficient: torsion sum (S) or (U);
+- two odd coefficients: (O) or (T);
+- all three odd: (S), using (-x_1x_2x_3) square and squarefree (N>1).
+
+The audit writes the full square conditions in both (x_i) and (t_i=-x_i/N) coordinates. In particular, the all-odd relation requires (prod(1+t_i)) and (prod(1-t_i)) both square; their product is already square from the configuration equations, so this is one remaining squareclass condition. No parity pattern has yet been excluded.
+
+A further literature/formalization audit of `yachi/lean-playground` shows the external project contains more relevant results than the quarter-point note alone: `KummerAddition.lean` proves a sharp rank-one dichotomy, `TwistClass.lean` proves the twist-class identity, and `GaussianQuartic.lean` / `BeauvilleCharacters.lean` give further squareclass restrictions. These are rank-one/global cuboid constraints, not a rank-two or rank-three exclusion. Source text has been inspected; we have not independently cloned or built the project.
+
+**Updated priority:** test the (S)-single, (O/T)-pair, and all-odd square systems against derived-triangle and Gaussian-character identities. Rank three remains separate and is not addressed by this relation method.
