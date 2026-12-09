@@ -578,9 +578,9 @@ To conclude that these fibers have no admissible t>1, we also need to show the r
 
 Both primes are of good reduction in each case. The prime-to-p torsion injectivity theorem, applied at both distinct good primes, bounds the full rational torsion order by the gcd; since the subgroup Z/4 x Z/2 already has order 8, the torsion group is exactly that subgroup.
 
-The eight torsion points are O, T1, T2, T3, R, -R, T2+R, T2-R. Under the inverse birational map:
-- O and the exceptional points T1,T2 correspond to points at infinity on the quartic;
-- T3 maps to t=0;
+The eight torsion points are O, T1, T2, T3, R, -R, T2+R, T2-R. Under the birational correspondence:
+- O and T3 are the two points above t=0;
+- T1 and T2 are the two points at t=infinity;
 - R and T2+R map to t=1;
 - -R and T2-R map to t=-1.
 
