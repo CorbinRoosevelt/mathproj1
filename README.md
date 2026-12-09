@@ -32,3 +32,8 @@ Regression checks for the exploratory descent are in [`test_local_2selmer_experi
 ## Additional GitHub research landscape
 
 The 2026-12-09 sweep of independent Lean, PARI/GP, SageMath, and C/C++ projects is summarized in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The strongest new global lead is the three-parameter product-only reduction in `Kantharr/PerfectCuboidResearch`; the yachi Lean project supplies 91 finite fiber certificates and extensive prime-support/Kummer results; the weiqi-kids archive documents rank-three fibers and several important retractions. All are distinguished carefully from a complete proof.
+
+
+## Broad GitHub and literature sweep
+
+A second, broader search covered the Sharipov polynomial conjectures, prime-power local obstructions, genus-2/genus-3 coverings, and the AMRAL/fizawa research archives. New leads and explicit audit cautions are recorded in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§9–14, with a continuation summary in [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§29–32. The strongest new formal candidate is the p^2q/p^3q space-diagonal exclusion in Rfishmio/perfect-cuboid-p2q-p3q; it still needs our independent replay and comparison with the AMRAL orbit ledgers.
