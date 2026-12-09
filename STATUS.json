@@ -1,0 +1,33 @@
+{
+  "artifact_kind": "PUBLICATION_METHOD_ORGANIZED_REPRODUCIBLE_SUPPLEMENT",
+  "counts": {
+    "CLOSED_CONDITIONAL": 0,
+    "CLOSED_UNCONDITIONAL": 968,
+    "NEEDS_REVIEW": 0,
+    "OPEN": 0
+  },
+  "markdown_policy": "Exactly two physical Markdown files: README.md and proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. Other inherited notes are retained in plain-text proof files; ALIASES.json reconstructs their exact original bytes and paths.",
+  "method_counts": {
+    "01_CORE_585_CONCORDANT_CPM": 585,
+    "02_QI_TRACE_RANK_ZERO": 96,
+    "03_CONCORDANT_ONO_RANK_ZERO": 93,
+    "04_CPM_EXACT_RANK_ZERO": 34,
+    "05_NEGATIVE_BRANCH_GENUS2": 12,
+    "06_BIELLIPTIC_QUADRATIC_CHABAUTY": 15,
+    "07_EUV_EXACT_RANK_ZERO": 1,
+    "08_GAUSSIAN_MORDELL_WEIL_CRT": 12,
+    "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS": 44,
+    "10_POSITIVE_THREE_SQUARE_ALGEBRAIC": 2,
+    "11_EUV_HIGHER_2_ISOGENY_DESCENT": 35,
+    "12_EUW_CENTRAL_LVALUE_RANK_ZERO": 23,
+    "13_CPM_HIGHER_DESCENT_CM": 6,
+    "14_RANK_ONE_HEIGHT_KUMMER": 8,
+    "15_TWO_PRIMARY_2ADIC_71_64": 1,
+    "16_ALGEBRAIC_8_DESCENT_89_40": 1
+  },
+  "replay_plumbing": "Corrected internal certificate bindings by restoring pinned payloads, accidental function-name replacements, shared input staging, missing strict-series input, artifact sizes and verifier coverage. Details and exact changes are in REPAIR_REPORT.json.",
+  "schema": "perfect_cuboid_968_method_organized_v2_reproducible",
+  "scope": "The 968 residual fibers in the bounded m<=100 master-tuple ledger only; not a global Perfect Cuboid proof.",
+  "source_publication_minimal_sha256": "359dc732fc678e7246ff4a2e6b9c11c808bdfbb90ad07a0f90de64f5d17c3244",
+  "source_publication_minimal_zip": "perfect_cuboid_968_unconditional_PUBLICATION_MINIMAL(1).zip"
+}

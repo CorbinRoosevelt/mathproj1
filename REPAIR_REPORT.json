@@ -1,0 +1,2264 @@
+{
+  "status": "PASS_TARGETED_PACKAGING_REPAIR",
+  "source_archive": {
+    "name": "968_fiber_package_minimal_final_fixed.zip",
+    "bytes": 181129217,
+    "sha256": "490e317dd8c7171102a0f22f74669db49663058501b7c8cc7a2987a2fa697ece",
+    "unchanged": true
+  },
+  "scope": "Minimal repairs to the supplied method-organized 968-fiber supplement. No new fiber elimination, assumption upgrade, or full 968-fiber mathematical reproof is claimed.",
+  "ledger": {
+    "counts": {
+      "CLOSED_CONDITIONAL": 0,
+      "CLOSED_UNCONDITIONAL": 968,
+      "NEEDS_REVIEW": 0,
+      "OPEN": 0
+    },
+    "canonical_fiber_set": 968,
+    "fiber_index_and_method_assignment_files_byte_identical": true,
+    "fiber_statuses_changed": false
+  },
+  "preservation": {
+    "original_files_removed": 0,
+    "original_manifested_files_unchanged": 6603,
+    "original_manifested_files_changed": 49,
+    "added_payload_or_replay_files": [
+      "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/generator_61/genus5_direct_series_61_14_p19_deg24_prec64_strict.json",
+      "replay.py"
+    ],
+    "added_repair_record": "REPAIR_REPORT.json",
+    "also_updated": "MANIFEST_SHA256.json",
+    "nested_zip_files": 0,
+    "sqlite_files": 0
+  },
+  "changes": [
+    {
+      "path": "00_COMMON/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "e2e33f488212827f171ceefb5dd0f60736c8962ddcf29c520de312053fa5d436",
+      "after_sha256": "11a12eec76a55de993f30d95c985310f9ed12590d7ecc576c5dc99e26a049fe0"
+    },
+    {
+      "path": "00_COMMON/artifacts/final120/evidence/work/solo_audit_2228/h98_affine_fresh.sage",
+      "reason": "Load exact model definitions in an isolated namespace; do not execute the generic CLI during import",
+      "before_sha256": "2556671f6795c17a40d8e7d04645dbe02cd5bfb617486c3d76de861ea5b8dbad",
+      "after_sha256": "c3c428281a53e8dc4070bcc3e84585b797e461a5659105d7962710769cbdfe54"
+    },
+    {
+      "path": "00_COMMON/artifacts/final120/evidence/work/v1/agents/baseline_ledger/conditional_rankzero_targets.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "dbac685dfa2e4253a64c55e5fdff543237ecef21c633861774cab1eb95a14d0f",
+      "after_sha256": "dec4bb8c6beae918da2fd167fec988ee7ed6488afa2bfe8bdb46d46b9103d0ed"
+    },
+    {
+      "path": "02_QI_TRACE_RANK_ZERO/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "9ce1cd4161e2701f5cb9c5a0a99e7bfd8d08c390e81735f5e0114d021e7c3d79",
+      "after_sha256": "b5c9466fec71b7fd3a16a716094f2abea2f63480f937661456987998f95be109"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "4b7c92efd2e133660808ac3183db91f195f5b20da11a19b050b686b18a62e793",
+      "after_sha256": "64fe947a5e908962a49a3ff2344859db20fa12494fdd42e94b5b9c31a1e889c8"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/SHA256_99_28_CLOSURE.txt",
+      "reason": "Reseal affected local inventory after restoring pinned certificate bytes",
+      "before_sha256": "8250b635ed22cbdc6ae4032b6ce8f022c20540b5663e39a6ae149be183c2602f",
+      "after_sha256": "4d8fb8e9457320bf65f0531e910f039658d3090c821aa63f8bdaa1a930339e20"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/SHA256_87_40_B_CLOSURE.txt",
+      "reason": "Reseal affected local inventory after restoring pinned certificate bytes",
+      "before_sha256": "349735b503a1cf3e90aad082fa1345606cc6a9b76856d5c60791976d14b32777",
+      "after_sha256": "7c36d255301e5a07913da61adbee614cb88dc1e8db0ac9916c9976b823284131"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/SHA256_88_73_CLOSURE.txt",
+      "reason": "Reseal affected local inventory after restoring pinned certificate bytes",
+      "before_sha256": "6fd21399e99a1150b5576d9e92d628b9751936ca7cc27f50763258f856402f30",
+      "after_sha256": "ff5d0e34e75c68f82908859f19748ec78e32bc7a37e17b9da3eafca3bf51de31"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/SHA256_93_44_CLOSURE.txt",
+      "reason": "Reseal affected local inventory after restoring pinned certificate bytes",
+      "before_sha256": "8e3cc6cc6c4c2ad29cd347a232d29630cac864282821a5547649130f7bebaf24",
+      "after_sha256": "bd605c7d382bd988b8adbf5f8d1f6c4f4087f0212dcb89fa81ed65ee26c03061"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/atomic_87_40_B_compact10.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "6e14bc82bbab886cca66080eb069418cf3d2fd95d4bf9cabe1d983e97869eae8",
+      "after_sha256": "13c938e8aaa3cc6d5dfe30bfa2dd1488ab9c288bbe9894a91710e679f061d249"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/atomic_88_73_P_compact10.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "35d495d6a0a00ef103a24e40c8f72cc84435ad593447efe958d639ade8bf30ef",
+      "after_sha256": "62c0e2dbc0e70118eaffcae56956dfd132f0cb2abd07333a7095de7d314d8025"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/atomic_88_73_Q_compact10.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "13abc25e6e68232d8157c7b560b53ab971e0ed8f7d2409b621dff7a88bc8a70a",
+      "after_sha256": "237fac26ae1d8970b90dfef831daef9976c00c78037c65c002e186ed9fa830f1"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/joint_87_40_B/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "35e1edca1d650862ca1cdc9a5fcdcd47d426067502bef76f841e8ab31bff158d",
+      "after_sha256": "2ecd0505e34a37b4b0f960ece67fed7076cd0c7e80d7b2afb8c8a2a322741efa"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/joint_88_73_P/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "64ab86bc11ea4ff1a778dcf64a8f2afcaeb47eff3e776ef89c5767869e5db6ec",
+      "after_sha256": "b98ac10b619825a208231b042e0452d10735e2c22d4c2df98460fe01ecf88d53"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/joint_88_73_Q/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "3b91f73f3878160be3fb239ae72bd4e038fe4b14cdb009d33d24ac7d081cb3e6",
+      "after_sha256": "60f6b430f2140e4272986474f3415b8659dc1cfd65cf830986667edfa26f47dc"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_87_40_B/atomic_B.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "34e5096370e58dcbdbf66e8fbc6eefc6068135c57b3007c06b53de9f20797c37",
+      "after_sha256": "8a71a61dbd7a35798bbdb774ce11e94397e552b2020a8eb1a4ab9f4fcf914eaa"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_87_40_B/joint/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "0ccfcbc39c4bdac5b28b036442cf2b24d51eee5f0dd3190c272e37ca434ca104",
+      "after_sha256": "94bcea1b2f8402b3a3ded6c7900f8ea53fa50ef38601bb44e240e08c27f99453"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_88_73_P/atomic_P.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "f9e81e776f75ec8ff69a300c59c59aa04f1674fdfb04bdc6ba6af30bf619af86",
+      "after_sha256": "3ec449029785d63518999ff3bcbfc536b2955727ebfba5e2eb1d3e0116f73c9a"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_88_73_P/joint/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "4b8681f8e30fbef8e9c14a37498390b9c4f196c93abce6913a6e4a2bd6fe3006",
+      "after_sha256": "341febe1ca00a11398ea15a3d650ab627af7d33a28dc1386a98f0ddafb3e5d00"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_93_44_P/atomic_P.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "d3f1964c2ca0ee56875447c9367056d43b1cee9a880d2a0d10b68ccd137f698b",
+      "after_sha256": "bf10bdb4f558d880b963db1fcb710826026ad61c223730bcd4fddcf321005681"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/replay_93_44_P/joint/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "6258119682ba688d8941fe27d0c5752ca3f200431d0a651811e7fc24a769f794",
+      "after_sha256": "53c83ff377d0c50dee57d2671e10299908f33ea0dd0bf0957de31b1c0e455a38"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_87_40_B_closure.py",
+      "reason": "Resolve historical certificate paths within the package and reseal affected local inventory",
+      "before_sha256": "7be2d4d6685f2c43d61bbcc08f01ef20777bd0019b0fa077a9279cb3d3bd659a",
+      "after_sha256": "9f9cc23d45e4a98c886bdca39c5a70cbafbb0a5a7c3cce049bf1a088f77f0903"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_88_73_closure.py",
+      "reason": "Update only the affected local manifest pin after restoring certificate payloads",
+      "before_sha256": "d01b07ada05cb6d7b90e874d91e928d9ebb2dd107d06ff1eda692ee69769040f",
+      "after_sha256": "8bd492ec25cf374a93667f7515fee3532f7de72381dbd722fdf9fe816bec5c71"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_93_44_closure.py",
+      "reason": "Update only the affected local manifest pin after restoring certificate payloads",
+      "before_sha256": "af36777c5aec29770f703ea76f372a190fdc9921112b95a67d72345a316dd547",
+      "after_sha256": "db19626c478df7d3eba4f3880fe4d1f4ef1be163ee3269a20420c5a1e4bf51dd"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/atomic_93_44_P_compact10.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "5750672d00b305828ba2ffb12800acc7c8004007ebbdb87763fdeb72e7cf17ca",
+      "after_sha256": "3294ccbc250d8f9157d58857fec975413d0c6de95ddbc0117eae69de7e87a73d"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/atomic_99_28_Q_compact10.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "82ed5ec183187eaed068b120e85df8135c103bbe2edbd6766fc10c8b6b8d369f",
+      "after_sha256": "af32e945d738de247a57eb2cb270148185e6a4371e8b8779d76d416248ec58b4"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/joint_93_44_P/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "543bcbedff917cf1f5473d4efde159a77242b467fd46fa9ff8b6c54749e1e27a",
+      "after_sha256": "0dd16fc65f890adf63b001cf800338237f493d561dfe3597bf9cede64bb484ab"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/joint_99_28_Q/joint_mw_states_v10_1.json",
+      "reason": "Restore original bytes required by unchanged internal provenance pins",
+      "before_sha256": "f32b681a35cbaa555b19fe70bcb9bab7703061ff085699a0e669f92229b461d0",
+      "after_sha256": "496b1365f18daa2f3b623f9386ccae2f037d6413e763d7055cffd9a211ab473b"
+    },
+    {
+      "path": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/verify_99_28_closure.py",
+      "reason": "Update only the affected local manifest pin after restoring certificate payloads",
+      "before_sha256": "ff8f71a97f8b3a86d9dd3621b1d74b6391ecfb508fd3686346bfaa71fe9c257c",
+      "after_sha256": "f7ebb546eaf4086653896a2316800aa597f5655635b775aa3f942a5dfc83289b"
+    },
+    {
+      "path": "07_EUV_EXACT_RANK_ZERO/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "bb929a5910e20412586bec0622510d2a9b57df59ee90a62893b25e09eead5061",
+      "after_sha256": "971c9aebd7074dbc3bbb25af9656bc09e3d924ffc44e17d28bd14887b800460a"
+    },
+    {
+      "path": "08_GAUSSIAN_MORDELL_WEIL_CRT/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "07dce2db3847ebddb5957d06a92466485259c0bc634b253178d6ed2085e983ab",
+      "after_sha256": "e719c722f1ab5862c99edfadb5291f8dcc42ee3bb91ff88d590996d1784eafbb"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "ee2abe0ccb81481db29b6c9cfa2b5923c4d575cc7c8e1ae598984ff99bc223bc",
+      "after_sha256": "3a647bba0abe0af479c8da14c2e7c4a7275e0e8dc239a585efe58d1b86dd8e6a"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/ca_four_descent/genus5_gens/76_29_audit/genus5_qc_terminal_7629_p11_strict_v1.sage",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "f00b338c6b2c8c2b0ac0c71453b21b83d42a5247ba805dc776cf0d29a050a784",
+      "after_sha256": "a5218a57b43135064c4b1b2329d1c0c7384d98862d0db91fa47a72d790e57252"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/generator_61/independent_hensel_6114_p19.py",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "4542ea7da5b4492c96ddc65b886c32417f4660036a6c0b608530af42fc8df957",
+      "after_sha256": "9400f8ba7e1320ce760870e9df983b54f38dd8bb075a9c95615091155b319868"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/genus5_height_geometry/genus5_qc_terminal_final_v1.sage",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "817f5b3b8bb76ad9bee2f313a8e9fd2f514f59aebd56000613fefb7431f0ea29",
+      "after_sha256": "1bb15c4ba12bd020e01da5970197d5df2833dc07925df995f9632a6e1ce6fb45"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/higher_descent_rankzero/audit_61_14/genus5_qc_terminal_6114_p19_hensel_v3_centers_audit.sage",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "078a78f232b9c21e1186389242a067f2fae9909c695194d732abc7d13c7acb49",
+      "after_sha256": "5c30f8f4fb16e3d6d6df13c6dd34c3af7f7c005dcaf727e561b37d30bdd1c08a"
+    },
+    {
+      "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/agents/magma_adversary/h98_hostile/h98_hostile_replay.sage",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "6440dc63134e0cdabb37d0e593014980a88f926bf79db34b0d66215356a0218f",
+      "after_sha256": "a8d3180a7acde6a899a6f7e6f0f5ef07abd7ab7da92fcb00874f46813b58f350"
+    },
+    {
+      "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "112f320082c64e478306316f1d0d462bd9726a28bd0237d8802e4249de5b0c59",
+      "after_sha256": "29dbe0b4e0e6c72850a6b08fb032c71beceb8f2d592fffd77a714284e25e7536"
+    },
+    {
+      "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "0ee277958fc9f543b6521a66b1f63fdcafa97dd06452b83588f115a7a6474423",
+      "after_sha256": "55d7a804da21b5bedddb32a95f63d17c15ca8b3743be4adadeae6268d71061e1"
+    },
+    {
+      "path": "11_EUV_HIGHER_2_ISOGENY_DESCENT/artifacts/final120/evidence/work/v1/scripts/audit_higher_descent_transcripts.py",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "0b2a7ec0e535f043e388e68b4590a8f0b589780576d813b6047830d01aa7d741",
+      "after_sha256": "be038b1e8bcf2cdf00fcf15677f9236cdcfa534c875e070aedbaedb55b1d20df"
+    },
+    {
+      "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "27e204d04fc6025cd00c307416cb1afe4e93841e4d203677a796a338d81be669",
+      "after_sha256": "3e293faa4f44ae80d63748bb92569e636c3d0f5c553260654fb174b5e51bba80"
+    },
+    {
+      "path": "13_CPM_HIGHER_DESCENT_CM/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "05e773b93b8c6647a87fc433690c4e2b9e73ef248e0841c660151bec04773114",
+      "after_sha256": "8d8868076900e49a4166d01881d53e76534898c376394f45021143377c197008"
+    },
+    {
+      "path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/scripts/audit_higher_descent_transcripts_cpm.py",
+      "reason": "Repair accidental function-name replacement; retain mathematical assertions",
+      "before_sha256": "208ef65848936030c72a9118b75b4271d5bb4e7dbeec099355f9a735b0a57ebf",
+      "after_sha256": "d879740bbb00387ed87551fe6c5abc2e865c66538c0e8974098c3a10ba7e01c0"
+    },
+    {
+      "path": "14_RANK_ONE_HEIGHT_KUMMER/ARTIFACT_INDEX.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "4931b43c2f0733f26ebdc0c7f87655cda82d4bb7fd0db07002ff2cf112a2c28f",
+      "after_sha256": "ad8ae2a6fb7374278bf60106c385e481393954cb61eed4f910501635d597b395"
+    },
+    {
+      "path": "README.md",
+      "reason": "Document corrected replay commands, source aliases and verification scope",
+      "before_sha256": "6737a7b55e8606d74d90d9a3232e1095ee957fab81af16c44e0f3f3ffc9356a2",
+      "after_sha256": "0d2bbe8fde447adb69a879209223f0efaffcfdecdd1f64eb140fee87691ecbf0"
+    },
+    {
+      "path": "REPLAY_INDEX.json",
+      "reason": "Document corrected replay commands, source aliases and verification scope",
+      "before_sha256": "16e106fafad0503d5c38fc21debee3fa33f67f948969910f566a9541dd828962",
+      "after_sha256": "58e0e2a3526776abfbd6be9db0b74fa407d5a6875c8a3e4dbf95c3aa4773d860"
+    },
+    {
+      "path": "SOURCE_ARTIFACT_MAP.json",
+      "reason": "Correct artifact hashes/sizes and index the required restored input",
+      "before_sha256": "ff5fdb4197f7e7718f27b42cd54618b640381e0e5db23deebcf36045fc9dc82f",
+      "after_sha256": "1fb625b5b7f9ea5e74c0f417353c98794c3f1cbee6aff084de3ed59f30c291c3"
+    },
+    {
+      "path": "STATUS.json",
+      "reason": "Document corrected replay commands, source aliases and verification scope",
+      "before_sha256": "a4ca1ea823de00706ac746c5ad9a3f6829cdeeeb3ac7ee7128fc768b1a2124ad",
+      "after_sha256": "3465db96025f90ff54800115e30491914cf67c11cbf6b8cad2a38ba509bb3f37"
+    },
+    {
+      "path": "verify_package.py",
+      "reason": "Validate exact file coverage, byte sizes, local indexes, 1109 internal bindings and replay prerequisites; add optional certificate replay",
+      "before_sha256": "fd61821ea6d7427785f91996c5e892481abba1f6aa8e414d8d290d0a814ef7ee",
+      "after_sha256": "17b02ae74120e20776a30dd927cd193854ade45c834548683f476d4205c7a135"
+    }
+  ],
+  "repairs": [
+    "Restored exact pinned atomic and joint certificates; all mathematical assertions and internal pins retained.",
+    "Fixed accidental re.fullmatch name corruption in seven source files.",
+    "Restored the frozen descent input required by its existing asserted digest.",
+    "Resolved historical certificate paths for the (87,40) verifier within the package.",
+    "Added one missing 1,905,610-byte strict-series input for the (61,14) replay.",
+    "Added one source-tree staging helper, with logged executable path substitutions and 29 aliases to existing byte-identical payloads.",
+    "Isolated the H98 dependency load so its model definitions are imported without invoking the generic command-line computation.",
+    "Corrected artifact byte sizes and corresponding indexes/manifests; strengthened the top-level verifier."
+  ],
+  "verification": {
+    "legacy_certificate_verifiers": [
+      {
+        "script": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/verify_99_28_closure.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/verify_99_28_closure.py"
+        ],
+        "exit_code": 0,
+        "seconds": 32.746198415756226,
+        "stdout": "PASS: sealed 822-file evidence manifest\nPASS: all nine proof-source hashes\nPASS: negative rank-one basis, torsion completeness, and exact 48-atom expansion\nPASS: exact 2-isogeny transport, PARI rank upper bound one, and saturated companion basis\nPASS: exact conditioner reproduces the complete 768 -> 13 state space\nPASS: every fast necessary-screen chain is globally index-continuous\nPASS: all 13 full p-adic chains terminate in the empty set; zero nondegenerate hits\nFINAL: VERIFIED_FIBER_99_28_CLOSED_ON_Q\n",
+        "stderr": ""
+      },
+      {
+        "script": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_93_44_closure.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_93_44_closure.py"
+        ],
+        "exit_code": 0,
+        "seconds": 13.897217035293579,
+        "stdout": "PASS: sealed 137-file manifest and proof sources\nPASS: fresh v7 replay and exact nine-atom expansion\nPASS: exact eclib seed reconstruction, PARI [1,1], saturation index 1, gens_certain\nPASS: independent conditioner reproduces the exact 144 -> 3 joint state space\nPASS: global Omega indices invariant across every prime and both complete runs\nPASS: all exact target chains continuous; all three full-QC terminals empty; zero nondegenerate hits\nFINAL: VERIFIED_FIBER_93_44_CLOSED_ON_P_WITH_INDEPENDENT_REPLAY\n",
+        "stderr": ""
+      },
+      {
+        "script": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_87_40_B_closure.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_87_40_B_closure.py"
+        ],
+        "exit_code": 0,
+        "seconds": 144.78969812393188,
+        "stdout": "PASS: sealed 1439-file manifest and pinned proof sources\nPASS: independent v7 replay and complete 22-atom B expansion\nPASS: companion PARI rank bound, full saturation, and proof-certain primitive basis\nPASS: independent conditioner replay and exhaustive 22 x 16 = 352 to 20 state space\nPASS: every fast/full target chain, Omega signature, and survivor hash replays exactly\nPASS: all 20 states terminate empty under full QC; zero nondegenerate hits\nPASS: exact-model good ordinary primes and primitive projective denominator reductions\nFINAL: VERIFIED_FIBER_87_40_CLOSED_ON_B_WITH_INDEPENDENT_REPLAY\n",
+        "stderr": ""
+      },
+      {
+        "script": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/legacy_component/v11_21_63_to_55_CUMULATIVE_FULL_AUDITED/pc_frontier_rank0_v11_21_35_4_full_audited/verify_v11_21_certificates.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/legacy_component/v11_21_63_to_55_CUMULATIVE_FULL_AUDITED/pc_frontier_rank0_v11_21_35_4_full_audited/verify_v11_21_certificates.py"
+        ],
+        "exit_code": 0,
+        "seconds": 18.1999249458313,
+        "stdout": "PASS: inherited v11.20 verifier\nPASS: v11.21 QC source hashes pinned\nPASS: frontier 56 -> 55 exactly by removing (35,4)\nPASS: clean v7 replay reproduces exact P/Q/B results; P has 112 exact MW states\nPASS: clean atomic + conditioner replay reproduces exact 1792 -> 53 joint problem\nPASS: all 53 conditioned states independently reproduce exact fast/full target chains and close\nPASS: early-class state0/p61 full survivors contained in slow and fast necessary sets (2 <= 3,3)\nPASS: late-class state44/p103 full survivors contained in slow and fast necessary sets (4 <= 5,5)\nFINAL: VERIFIED_FIBER_35_4_CLOSED_V11_21\nFRONTIER: 56 -> 55\n",
+        "stderr": ""
+      },
+      {
+        "script": "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_88_73_closure.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_88_73_closure.py"
+        ],
+        "exit_code": 0,
+        "seconds": 14.308573722839355,
+        "stdout": "PASS: sealed 278-file manifest and all proof-source hashes\nPASS: independent v7 replay and exact four-atom P/Q expansions\nPASS: direct PARI rank bounds, full saturation, proof-certain bases, and 64 -> 5 joint spaces\nPASS: P discovery/replay are exact; P and Q each close all five full-QC target chains\nPASS: degenerates retained and classified; no nondegenerate four-square hit\nPASS: exact good/ordinary primes and primitive projective denominator reductions\nFINAL: VERIFIED_FIBER_88_73_CLOSED_INDEPENDENTLY_ON_P_AND_Q\n",
+        "stderr": ""
+      },
+      {
+        "script": "08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_8_78_to_73_FULL_AUDITED/pc_frontier_rank0_v11_8_four_more_full_audited/verify_v11_8_certificates.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_8_78_to_73_FULL_AUDITED/pc_frontier_rank0_v11_8_four_more_full_audited/verify_v11_8_certificates.py"
+        ],
+        "exit_code": 0,
+        "seconds": 0.37051963806152344,
+        "stdout": "PASS (81, 56) Q: 64 classes, 62 nonanchors eliminated, anchors degenerate-only\nPASS (94, 29) Q: 256 classes, 254 nonanchors eliminated, anchors degenerate-only\nPASS (95, 26) P: 512 classes, 510 nonanchors eliminated, anchors degenerate-only\nPASS (76, 69) P: 512 classes, 510 nonanchors eliminated, anchors degenerate-only\nPASS (38,27) Q regression: generalized final source reproduces the known v11.7 closure pattern\nPASS: all four v11.8 closures verified; 1336 non-anchor Gaussian classes eliminated in total\nFINAL: VERIFIED_FOUR_ADDITIONAL_FRONTIER_FIBERS_CLOSED_V11_8\n",
+        "stderr": ""
+      },
+      {
+        "script": "08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_10_67_to_66_FULL_AUDITED/pc_frontier_rank0_v11_10_seven_more_full_audited/verify_v11_10_certificates.py",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/package/968_fiber_package/08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_10_67_to_66_FULL_AUDITED/pc_frontier_rank0_v11_10_seven_more_full_audited/verify_v11_10_certificates.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.711965799331665,
+        "stdout": "OK 63_52: classes=256, nonanchors=254, root-first-unique-prime=47\nOK 67_44: classes=256, nonanchors=254, root-first-unique-prime=71\nOK 72_61: classes=512, nonanchors=510, root-first-unique-prime=43\nOK 92_83: classes=256, nonanchors=254, root-first-unique-prime=37\nOK 94_71: classes=256, nonanchors=254, root-first-unique-prime=7\nOK 98_47: classes=256, nonanchors=254, root-first-unique-prime=23\nFINAL: VERIFIED_SIX_ADDITIONAL_FRONTIER_FIBERS_CLOSED_V11_9\nFRONTIER: 73 -> 67\nOK 38_23_Q_rank2: classes=128, nonanchors=126, max_intermediate_states=14112\nFINAL: VERIFIED_SEVEN_ADDITIONAL_FRONTIER_FIBERS_CLOSED_V11_10\nFRONTIER: 73 -> 66\n",
+        "stderr": ""
+      }
+    ],
+    "staged_replays": [
+      {
+        "name": "euv_primary",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": 43,
+        "seconds": 3.7067625522613525,
+        "log": "euv_primary.log",
+        "stdout_and_stderr": "EuV_36_25_U671_V1800 RANK_BOUND 0 PAIRINGS 9\nEuV_36_29_U455_V2088 RANK_BOUND 0 PAIRINGS 9\nEuV_38_21_U1003_V1596 RANK_BOUND 0 PAIRINGS 9\nEuV_38_29_U603_V2204 RANK_BOUND 2 PAIRINGS 9\nEuV_44_9_U1855_V792 RANK_BOUND 0 PAIRINGS 9\nEuV_45_4_U2009_V360 RANK_BOUND 0 PAIRINGS 9\nEuV_46_11_U1995_V1012 RANK_BOUND 0 PAIRINGS 9\nEuV_47_4_U2193_V376 RANK_BOUND 0 PAIRINGS 9\nEuV_48_35_U1079_V3360 RANK_BOUND 0 PAIRINGS 9\nEuV_48_37_U935_V3552 RANK_BOUND 0 PAIRINGS 9\nEuV_48_41_U623_V3936 RANK_BOUND 0 PAIRINGS 9\nEuV_52_35_U1479_V3640 RANK_BOUND 0 PAIRINGS 9\nEuV_56_37_U1767_V4144 RANK_BOUND 0 PAIRINGS 9\nEuV_59_24_U2905_V2832 RANK_BOUND 0 PAIRINGS 9\nEuV_59_40_U1881_V4720 RANK_BOUND 0 PAIRINGS 9\nEuV_61_18_U3397_V2196 RANK_BOUND 0 PAIRINGS 9\nEuV_64_55_U1071_V7040 RANK_BOUND 2 PAIRINGS 9\nEuV_65_32_U3201_V4160 RANK_BOUND 0 PAIRINGS 9\nEuV_65_48_U1921_V6240 RANK_BOUND 0 PAIRINGS 9\nEuV_68_7_U4575_V952 RANK_BOUND 0 PAIRINGS 9\nEuV_69_22_U4277_V3036 RANK_BOUND 0 PAIRINGS 9\nEuV_71_46_U2925_V6532 RANK_BOUND 0 PAIRINGS 9\nEuV_71_64_U945_V9088 RANK_BOUND 2 PAIRINGS 9\nEuV_72_25_U4559_V3600 RANK_BOUND 0 PAIRINGS 9\nEuV_73_32_U4305_V4672 RANK_BOUND 0 PAIRINGS 9\nEuV_73_64_U1233_V9344 RANK_BOUND 2 PAIRINGS 9\nEuV_74_3_U5467_V444 RANK_BOUND 2 PAIRINGS 9\nEuV_75_56_U2489_V8400 RANK_BOUND 0 PAIRINGS 9\nEuV_77_32_U4905_V4928 RANK_BOUND 0 PAIRINGS 9\nEuV_78_1_U6083_V156 RANK_BOUND 0 PAIRINGS 9\nEuV_79_28_U5457_V4424 RANK_BOUND 0 PAIRINGS 9\nEuV_79_40_U4641_V6320 RANK_BOUND 0 PAIRINGS 9\nEuV_79_68_U1617_V10744 RANK_BOUND 0 PAIRINGS 9\nEuV_85_12_U7081_V2040 RANK_BOUND 0 PAIRINGS 9\nEuV_86_9_U7315_V1548 RANK_BOUND 0 PAIRINGS 9\nEuV_87_20_U7169_V3480 RANK_BOUND 0 PAIRINGS 9\nEuV_89_10_U7821_V1780 RANK_BOUND 0 PAIRINGS 9\nEuV_89_40_U6321_V7120 RANK_BOUND 2 PAIRINGS 9\nEuV_92_13_U8295_V2392 RANK_BOUND 2 PAIRINGS 9\nEuV_97_54_U6493_V10476 RANK_BOUND 0 PAIRINGS 9\nEuV_98_13_U9435_V2548 RANK_BOUND 0 PAIRINGS 9\nEuV_98_27_U8875_V5292 RANK_BOUND 0 PAIRINGS 9\nEuV_100_59_U6519_V11800 RANK_BOUND 2 PAIRINGS 9\nALL_PASS 43\n"
+      },
+      {
+        "name": "euv_independent",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": 35,
+        "seconds": 3.8511815071105957,
+        "log": "euv_independent.log",
+        "stdout_and_stderr": "EuV_36_25_U671_V1800 RANK_BOUND 0 PAIRINGS 9\nEuV_36_29_U455_V2088 RANK_BOUND 0 PAIRINGS 9\nEuV_38_21_U1003_V1596 RANK_BOUND 0 PAIRINGS 9\nEuV_44_9_U1855_V792 RANK_BOUND 0 PAIRINGS 9\nEuV_45_4_U2009_V360 RANK_BOUND 0 PAIRINGS 9\nEuV_46_11_U1995_V1012 RANK_BOUND 0 PAIRINGS 9\nEuV_47_4_U2193_V376 RANK_BOUND 0 PAIRINGS 9\nEuV_48_35_U1079_V3360 RANK_BOUND 0 PAIRINGS 9\nEuV_48_37_U935_V3552 RANK_BOUND 0 PAIRINGS 9\nEuV_48_41_U623_V3936 RANK_BOUND 0 PAIRINGS 9\nEuV_52_35_U1479_V3640 RANK_BOUND 0 PAIRINGS 9\nEuV_56_37_U1767_V4144 RANK_BOUND 0 PAIRINGS 9\nEuV_59_24_U2905_V2832 RANK_BOUND 0 PAIRINGS 9\nEuV_59_40_U1881_V4720 RANK_BOUND 0 PAIRINGS 9\nEuV_61_18_U3397_V2196 RANK_BOUND 0 PAIRINGS 9\nEuV_65_32_U3201_V4160 RANK_BOUND 0 PAIRINGS 9\nEuV_65_48_U1921_V6240 RANK_BOUND 0 PAIRINGS 9\nEuV_68_7_U4575_V952 RANK_BOUND 0 PAIRINGS 9\nEuV_69_22_U4277_V3036 RANK_BOUND 0 PAIRINGS 9\nEuV_71_46_U2925_V6532 RANK_BOUND 0 PAIRINGS 9\nEuV_72_25_U4559_V3600 RANK_BOUND 0 PAIRINGS 9\nEuV_73_32_U4305_V4672 RANK_BOUND 0 PAIRINGS 9\nEuV_75_56_U2489_V8400 RANK_BOUND 0 PAIRINGS 9\nEuV_77_32_U4905_V4928 RANK_BOUND 0 PAIRINGS 9\nEuV_78_1_U6083_V156 RANK_BOUND 0 PAIRINGS 9\nEuV_79_28_U5457_V4424 RANK_BOUND 0 PAIRINGS 9\nEuV_79_40_U4641_V6320 RANK_BOUND 0 PAIRINGS 9\nEuV_79_68_U1617_V10744 RANK_BOUND 0 PAIRINGS 9\nEuV_85_12_U7081_V2040 RANK_BOUND 0 PAIRINGS 9\nEuV_86_9_U7315_V1548 RANK_BOUND 0 PAIRINGS 9\nEuV_87_20_U7169_V3480 RANK_BOUND 0 PAIRINGS 9\nEuV_89_10_U7821_V1780 RANK_BOUND 0 PAIRINGS 9\nEuV_97_54_U6493_V10476 RANK_BOUND 0 PAIRINGS 9\nEuV_98_13_U9435_V2548 RANK_BOUND 0 PAIRINGS 9\nEuV_98_27_U8875_V5292 RANK_BOUND 0 PAIRINGS 9\nALL_PASS 35\n"
+      },
+      {
+        "name": "cpm_primary",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": 6,
+        "seconds": 1.682279109954834,
+        "log": "cpm_primary.log",
+        "stdout_and_stderr": "Cminus_42_41_U83_V3444 RANK_BOUND 0 PAIRINGS 9\nCplus_57_56_U113_V6384 RANK_BOUND 0 PAIRINGS 9\nCplus_73_24_U4753_V3504 RANK_BOUND 0 PAIRINGS 9\nCplus_73_50_U2829_V7300 RANK_BOUND 0 PAIRINGS 9\nCminus_88_83_U855_V14608 RANK_BOUND 0 PAIRINGS 9\nCminus_97_66_U5053_V12804 RANK_BOUND 0 PAIRINGS 9\nALL_PASS 6\n"
+      },
+      {
+        "name": "cpm_independent",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": 6,
+        "seconds": 1.5286390781402588,
+        "log": "cpm_independent.log",
+        "stdout_and_stderr": "Cminus_42_41_U83_V3444 RANK_BOUND 0 PAIRINGS 9\nCplus_57_56_U113_V6384 RANK_BOUND 0 PAIRINGS 9\nCplus_73_24_U4753_V3504 RANK_BOUND 0 PAIRINGS 9\nCplus_73_50_U2829_V7300 RANK_BOUND 0 PAIRINGS 9\nCminus_88_83_U855_V14608 RANK_BOUND 0 PAIRINGS 9\nCminus_97_66_U5053_V12804 RANK_BOUND 0 PAIRINGS 9\nALL_PASS 6\n"
+      },
+      {
+        "name": "independent_61",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": null,
+        "seconds": 28.280176639556885,
+        "log": "independent_61.log",
+        "stdout_and_stderr": "{\n  \"centre_quotient_status_counts\": {\n    \"CERTIFIED_NO_COMMON_ROOT_HENSEL\": 8\n  },\n  \"depth_counts\": {\n    \"0\": 3808,\n    \"1\": 24,\n    \"8\": 8\n  },\n  \"output\": \"/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/staged_inputs/work/v1/agents/generator_61/independent_hensel_6114_p19.json\",\n  \"status\": \"PASS_T0_ALL_NONCENTRE_AND_CENTER_QUOTIENT_HENSEL\",\n  \"status_counts\": {\n    \"CERTIFIED_NO_COMMON_ROOT_HENSEL\": 3832,\n    \"UNRESOLVED_PRECISION_OR_TAIL\": 8\n  },\n  \"tail_base\": 17\n}\n"
+      },
+      {
+        "name": "final_ten_fresh",
+        "exit_code": 0,
+        "pass": true,
+        "expected_count": null,
+        "seconds": 220.20672965049744,
+        "log": "final_ten_fresh.log",
+        "stdout_and_stderr": "38_29_omega 0 2.7\n41_18_omega 0 3.1\n64_49_omega 0 3.4\n38_29_component_Eplus 0 1.5\n41_18_component_Eplus 0 1.5\n64_49_component_E_UV 0 1.7\n38_29_component_E_UV 0 3.3\n64_49_component_E_VW 0 2.9\n64_49_global 0 1.5\n38_29_component_E_UW 0 2.1\n38_29_component_E_VW 0 1.5\n64_49_p11_equality_general_series.py 0 2.3\n38_29_global 0 1.5\n64_49_p11_equality_general_sieve.py 0 1.7\n38_29_p11_equality_general_series.py 0 2.2\n38_29_p11_equality_general_sieve.py 0 1.3\n64_49_p11_independent_equality_series.py 0 3.5\n64_49_p11_independent_equality_terminal.py 0 1.6\n38_29_p11_independent_equality_series.py 0 3.4\n64_49_disk 0 1.3\n38_29_p11_independent_equality_terminal.py 0 1.3\n38_29_p13_equality_general_series.py 0 2.4\n64_49_independent_groups 0 4.1\n64_49_independent_disk 0 0.3\n38_29_p13_equality_general_sieve.py 0 1.3\n64_49_polynomial 0 2.3\n41_18_component_E_UV 0 23.0\n64_49_boundary 0 2.2\n41_18_component_E_UW 0 1.5\n38_29_p13_independent_equality_series.py 0 5.1\n38_29_p13_independent_equality_terminal.py 0 1.5\n41_18_component_E_VW 0 2.0\n38_29_disk 0 1.4\n41_18_global 0 1.5\n41_18_p11_equality_general_series.py 0 2.0\n41_18_p11_equality_general_sieve.py 0 1.4\n41_18_p11_independent_equality_series.py 0 5.0\n64_55_omega 0 13.0\n41_18_p11_independent_equality_terminal.py 0 1.4\n64_55_component_Eplus 0 1.5\n38_29_independent_groups 0 11.8\n38_29_independent_disk 0 0.4\n64_55_component_E_UV 0 1.5\n41_18_p13_equality_general_series.py 0 2.4\n38_29_polynomial 0 1.5\n41_18_p13_equality_general_sieve.py 0 1.5\n64_55_component_E_VW 0 1.6\n38_29_boundary 0 1.5\n64_55_global 0 1.3\n64_55_p13_equality_general_series.py 0 2.5\n41_18_p13_independent_equality_series.py 0 4.2\n64_55_p13_equality_general_sieve.py 0 1.4\n41_18_p13_independent_equality_terminal.py 0 1.4\n41_18_disk 0 1.3\n64_55_p13_independent_equality_series.py 0 5.6\n71_64_omega 0 10.7\n64_55_p13_independent_equality_terminal.py 0 1.4\n71_64_component_Eplus 0 1.4\n64_55_p19_equality_general_series.py 0 2.5\n71_64_component_E_UV 0 1.5\n64_55_p19_equality_general_sieve.py 0 1.6\n71_64_global 0 1.6\n71_64_p11_equality_general_series.py 0 2.3\n71_64_p11_equality_general_sieve.py 0 1.8\n64_55_p19_independent_equality_series.py 0 5.4\n64_55_p19_independent_equality_terminal.py 0 1.5\n64_55_disk 0 1.4\n71_64_p11_independent_equality_series.py 0 4.4\n71_64_p11_independent_equality_terminal.py 0 3.1\n64_55_independent_groups 0 3.4\n64_55_independent_disk 0 0.4\n71_64_p13_equality_general_series.py 0 2.5\n64_55_polynomial 0 2.3\n71_64_p13_equality_general_sieve.py 0 2.0\n64_55_boundary 0 2.3\n71_64_p13_independent_equality_series.py 0 5.5\n73_64_omega 0 5.8\n71_64_p13_independent_equality_terminal.py 0 1.8\n73_64_component_Eplus 0 1.4\n71_64_p19_equality_general_series.py 0 2.3\n73_64_component_E_UV 0 2.2\n71_64_p19_equality_general_sieve.py 0 1.7\n73_64_component_E_UW 0 4.6\n73_64_component_E_VW 0 1.5\n71_64_p19_independent_equality_series.py 0 5.2\n73_64_global 0 1.5\n71_64_p19_independent_equality_terminal.py 0 1.9\n73_64_p11_equality_general_series.py 0 2.4\n73_64_p11_equality_general_sieve.py 0 1.5\n71_64_p29_equality_general_series.py 0 3.5\n71_64_p29_equality_general_sieve.py 0 2.6\n73_64_p11_independent_equality_series.py 0 4.5\n73_64_p11_independent_equality_terminal.py 0 3.0\n73_64_p17_equality_general_series.py 0 2.6\n41_18_independent_groups 0 57.7\n41_18_independent_disk 0 0.4\n73_64_p17_equality_general_sieve.py 0 1.5\n71_64_p29_independent_equality_series.py 0 9.6\n41_18_polynomial 0 1.5\n41_18_boundary 0 1.4\n71_64_p29_independent_equality_terminal.py 0 2.6\n73_64_p17_independent_equality_series.py 0 5.2\n71_64_disk 0 1.8\n74_3_omega 0 3.6\n73_64_p17_independent_equality_terminal.py 0 1.4\n71_64_independent_groups 0 1.5\n74_3_component_E_UV 0 1.3\n71_64_independent_disk 0 0.8\n74_3_component_E_UW 0 1.5\n73_64_p19_equality_general_series.py 0 2.6\n74_3_component_E_VW 0 1.5\n73_64_p19_equality_general_sieve.py 0 1.4\n71_64_two_adic 0 4.2\n74_3_global 0 1.4\n71_64_independent_two_adic 0 1.5\n74_3_p13_equality_general_series.py 0 2.2\n73_64_p19_independent_equality_series.py 0 4.8\n74_3_p13_equality_general_sieve.py 0 1.4\n71_64_polynomial 0 2.3\n73_64_p19_independent_equality_terminal.py 0 1.4\n71_64_boundary 0 2.3\n74_3_p13_independent_equality_series.py 0 4.9\n73_64_p37_equality_general_series.py 0 4.3\n74_3_p13_independent_equality_terminal.py 0 1.4\n73_64_p37_equality_general_sieve.py 0 1.5\n74_3_disk 0 1.3\n92_13_omega 0 6.8\n74_3_independent_groups 0 2.1\n74_3_independent_disk 0 0.3\n92_13_component_E_UW 0 1.4\n74_3_polynomial 0 1.4\n92_13_component_E_VW 0 1.5\n74_3_boundary 0 2.8\n92_13_global 0 2.6\n92_13_p11_equality_general_series.py 0 2.1\n92_13_p11_equality_general_sieve.py 0 1.4\n73_64_p37_independent_equality_series.py 0 11.5\n100_59_omega 0 4.7\n73_64_p37_independent_equality_terminal.py 0 1.5\n100_59_component_Eplus 0 1.9\n100_59_component_E_UW 0 1.4\n92_13_p11_independent_equality_series.py 0 3.7\n73_64_p41_equality_general_series.py 0 3.1\n100_59_component_E_VW 0 1.5\n92_13_p11_independent_equality_terminal.py 0 1.4\n73_64_p41_equality_general_sieve.py 0 1.4\n100_59_global 0 1.3\n92_13_p17_equality_general_series.py 0 2.4\n100_59_p11_equality_general_series.py 0 2.2\n92_13_p17_equality_general_sieve.py 0 1.5\n100_59_p11_equality_general_sieve.py 0 1.3\n100_59_p11_independent_equality_series.py 0 3.4\n92_13_p17_independent_equality_series.py 0 4.5\n73_64_p41_independent_equality_series.py 0 7.5\n100_59_p11_independent_equality_terminal.py 0 1.4\n92_13_p17_independent_equality_terminal.py 0 1.5\n73_64_p41_independent_equality_terminal.py 0 1.6\n100_59_p19_equality_general_series.py 0 2.2\n92_13_p19_equality_general_series.py 0 2.2\n100_59_p19_equality_general_sieve.py 0 1.4\n92_13_p19_equality_general_sieve.py 0 1.4\n73_64_p43_equality_general_series.py 0 4.0\n73_64_p43_equality_general_sieve.py 0 1.5\n100_59_p19_independent_equality_series.py 0 3.7\n92_13_p19_independent_equality_series.py 0 3.6\n100_59_p19_independent_equality_terminal.py 0 1.4\n92_13_p19_independent_equality_terminal.py 0 1.5\n100_59_disk 0 1.4\n92_13_disk 0 1.4\n92_13_independent_groups 0 1.4\n92_13_independent_disk 0 0.4\n92_13_polynomial 0 2.7\n92_13_boundary 0 1.4\n100_59_independent_groups 0 7.2\n100_59_independent_disk 0 1.3\n100_59_polynomial 0 1.5\n100_59_boundary 0 1.3\n73_64_p43_independent_equality_series.py 0 19.9\n73_64_p43_independent_equality_terminal.py 0 1.5\n73_64_disk 0 1.3\n73_64_independent_groups 0 22.5\n73_64_independent_disk 0 0.6\n73_64_polynomial 0 2.1\n73_64_boundary 0 1.8\ngeneric_half_maps 0 1.2\n89_torsion 0 1.3\n89_descent_transcripts 0 0.3\nPASS_GUARDED_FRESH_REPLAY_ALL_TEN_PROPOSED_UPGRADES 187\n"
+      },
+      {
+        "name": "h98",
+        "command": [
+          "/home/ricky/miniforge3/envs/sage/bin/python",
+          "-B",
+          "/mnt/c/Users/Ricky/Documents/Codex/2026-09-08/perfect-cuboid-full-research-computational-attack-9/work/fix_minimal_final_20260913_v1/staged_inputs/work/solo_audit_2228/h98_affine_fresh.sage"
+        ],
+        "exit_code": 0,
+        "seconds": 16.949623346328735,
+        "source_sha256": "c3c428281a53e8dc4070bcc3e84585b797e461a5659105d7962710769cbdfe54",
+        "staged_sha256": "a4b0f0e9c39982fdbda8de42e2e4e5b2996e68b0ec50e2e7f7c1f5d154c4fcec",
+        "log": "h98_corrected.log",
+        "pass": true,
+        "certificate": {
+          "failures": [],
+          "fiber": {
+            "U": 3043,
+            "V": 15876,
+            "W": 16165,
+            "a": 18919,
+            "b": -12833,
+            "m": 98,
+            "n": 81
+          },
+          "regions_checked": 88,
+          "status": "PASS_H98_EXACT_AFFINE",
+          "tail_rows": [
+            {
+              "finite_computed": 9,
+              "finite_recorded": 9,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 2
+            },
+            {
+              "finite_computed": 7,
+              "finite_recorded": 7,
+              "infinity_computed": 7,
+              "infinity_recorded": 7,
+              "q": 3
+            },
+            {
+              "finite_computed": 5,
+              "finite_recorded": 5,
+              "infinity_computed": 3,
+              "infinity_recorded": 3,
+              "q": 5
+            },
+            {
+              "finite_computed": 5,
+              "finite_recorded": 5,
+              "infinity_computed": 5,
+              "infinity_recorded": 5,
+              "q": 7
+            },
+            {
+              "finite_computed": 4,
+              "finite_recorded": 4,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 17
+            },
+            {
+              "finite_computed": 4,
+              "finite_recorded": 4,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 41
+            },
+            {
+              "finite_computed": 5,
+              "finite_recorded": 5,
+              "infinity_computed": 3,
+              "infinity_recorded": 3,
+              "q": 53
+            },
+            {
+              "finite_computed": 5,
+              "finite_recorded": 5,
+              "infinity_computed": 3,
+              "infinity_recorded": 3,
+              "q": 61
+            },
+            {
+              "finite_computed": 4,
+              "finite_recorded": 4,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 179
+            },
+            {
+              "finite_computed": 4,
+              "finite_recorded": 4,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 313
+            },
+            {
+              "finite_computed": 4,
+              "finite_recorded": 4,
+              "infinity_computed": 4,
+              "infinity_recorded": 4,
+              "q": 18919
+            }
+          ]
+        }
+      }
+    ],
+    "fresh_final_ten": {
+      "status": "PASS_GUARDED_FRESH_REPLAY_ALL_TEN_PROPOSED_UPGRADES",
+      "steps": 187,
+      "all_exit_codes_zero": true,
+      "source_workspace_reads_blocked": true,
+      "seconds": 219.9787940979004,
+      "copied_inputs": [
+        {
+          "relative": "solo_grh_two_hours_20260910/rank_inventory.json",
+          "sha256": "9964766d07b48aeb7c758e1c8ce7643e107f9cd7b0e2dfb4b24234f0b9813eb1"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/pairs.json",
+          "sha256": "8e984c536f9544c38f91ff0d422022f95b0bd24c1da6b462b9c4c7dcf5b94c39"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/curve_component.py",
+          "sha256": "a50b9cc21401860283bbe1f2e0f3b00628a74b63ccb105be6cbabbaf17fcb489"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/global_states.py",
+          "sha256": "982cb2f52134f6974200b3921390e4861c562367f56f4ac4cfd8baf170664705"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/equality_general_series.py",
+          "sha256": "6ce873a32e7bf4ef63db0f6e630dd1fdfc31754c43d2da1d639bc75e1394af73"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/equality_general_sieve.py",
+          "sha256": "3e539c5275db9317feb8039758913e629d91a4c9f70b6dc538f41b20fbadee29"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/disk_sieve.py",
+          "sha256": "d771a562482bcc5cd3644a2fae34466cbdbba680bb2de1c14690e0c58bdced7f"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_equality_series.py",
+          "sha256": "2388f2cd5fbb5d52d91b7fe6a7e30cb9acd5f36b1a89e3247374bb7258c3469c"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_equality_terminal.py",
+          "sha256": "6bc0bf41e9415c95be224a7591125380aefd3fd16f91670e47b216dce2ea959a"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_groups_fast.py",
+          "sha256": "f8f9a26e6aff90f1a83604b383486745fe065ce1f5620b4bc5a810e15b4f1ae7"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_disk.py",
+          "sha256": "f80756c0977ab66b1fbd48618c3ca5257407c67bff927b53de98a510e5ed1de7"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_two_audit.py",
+          "sha256": "5dfcde92f89a0cf33f79abd1d2b708be579e1cd6b2c426582c0781ca4def6cc5"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/two_adic_states.py",
+          "sha256": "eae4a415adeebd9793215ac745f236d7f3cf1da5836e19786ccd46ecd5e00487"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/independent_two_adic_71.py",
+          "sha256": "8009c25405850930511416ae07592da7c80765faa4f1f017f605061389a3d9d9"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/audit_89_torsion.py",
+          "sha256": "36696c3d51efb1c2ec2a2a7148fef771594f6af9319e7ac79275f9998f9b9617"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/verify_magma89.py",
+          "sha256": "f616e5afeee795c25624968114afb664e4544134e62ea1449cc2f5b59eec5f22"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/audit_half_identities.py",
+          "sha256": "ba8e1462a65fec0d90d936accf5da2378834c161407a991f7a1263ab43acc827"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/rank_inventory.json",
+          "sha256": "9964766d07b48aeb7c758e1c8ce7643e107f9cd7b0e2dfb4b24234f0b9813eb1"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/pairs.json",
+          "sha256": "c82431e9ab5e3647c4ad86bb07043fbb9c1dccfc4e7a648217dca7a5d1b5dd31"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/equality_general_series.py",
+          "sha256": "6ce873a32e7bf4ef63db0f6e630dd1fdfc31754c43d2da1d639bc75e1394af73"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/equality_general_sieve.py",
+          "sha256": "3e539c5275db9317feb8039758913e629d91a4c9f70b6dc538f41b20fbadee29"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/disk_sieve.py",
+          "sha256": "d771a562482bcc5cd3644a2fae34466cbdbba680bb2de1c14690e0c58bdced7f"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/independent_equality_series.py",
+          "sha256": "2388f2cd5fbb5d52d91b7fe6a7e30cb9acd5f36b1a89e3247374bb7258c3469c"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/independent_equality_terminal.py",
+          "sha256": "6bc0bf41e9415c95be224a7591125380aefd3fd16f91670e47b216dce2ea959a"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/independent_groups_fast.py",
+          "sha256": "f8f9a26e6aff90f1a83604b383486745fe065ce1f5620b4bc5a810e15b4f1ae7"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/independent_disk.py",
+          "sha256": "f80756c0977ab66b1fbd48618c3ca5257407c67bff927b53de98a510e5ed1de7"
+        },
+        {
+          "relative": "solo_grh_alt73_20260910/independent_two_audit.py",
+          "sha256": "5dfcde92f89a0cf33f79abd1d2b708be579e1cd6b2c426582c0781ca4def6cc5"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/curve_component.py",
+          "sha256": "a50b9cc21401860283bbe1f2e0f3b00628a74b63ccb105be6cbabbaf17fcb489"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/global_states.py",
+          "sha256": "982cb2f52134f6974200b3921390e4861c562367f56f4ac4cfd8baf170664705"
+        },
+        {
+          "relative": "agents/generator_61/genus5_direct_series_61_14_p19_deg24_prec64_strict.sage",
+          "sha256": "28889a26d90003229220fa7790be3079b12088ad05fc1f2f2c1855d2dd599142"
+        },
+        {
+          "relative": "agents/covering_collections/genus5_direct_omega_exact_generic.sage",
+          "sha256": "36cc2309dde272551f07988eb357cf7853174b7dd4c0f27612d510705eafdebe"
+        },
+        {
+          "relative": "agents/covering_collections/probe_generic_poly_audit.sage",
+          "sha256": "b022cebdf2bc7ce5be9d0e9e1431dbf9612445abe33d1ceae3c766b60991c469"
+        },
+        {
+          "relative": "agents/covering_collections/probe_generic_source_t0.sage",
+          "sha256": "a4eaad199be46cb52a8cea8ee6065c5958a77c179531d1ff009542bdfb40c52e"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_other.m",
+          "sha256": "6db340f80475a7609b93a6aca61e19368baacbda8a633b7d0e948b826990ac5a"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_other.submission.json",
+          "sha256": "b7ae5ef479b471cce6e5ed9347dcc50c69156f955cdf6eb3f686893a674cc6a8"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_other.txt",
+          "sha256": "3c2739651353f6856fcec9fa9938b85555b315dfadeccfd57fddc54e28658eed"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_other.xml",
+          "sha256": "8cfa347d2a847355e8c9c9eaa71c8f835c02dc3cf9dd9cd5f5edadd211f4ea82"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_zero.m",
+          "sha256": "1aef8f68039ba7edd568f83fab3be78ec7485bc636ca75adfd3836853970136f"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_zero.submission.json",
+          "sha256": "3d26aed22159584c4e8ad8929fa207e47bc1e6df33b61600a3a99c455a2ea233"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_zero.txt",
+          "sha256": "77d74c0a6cf131d8d7379ed9e1270c82d083841f4d6495b8dc337abb5d21229d"
+        },
+        {
+          "relative": "solo_grh_two_hours_20260910/magma_audit89_zero.xml",
+          "sha256": "a626da9fdf114083b187331219aea1cbefcca963e0bae184352d4b63a67574ec"
+        }
+      ],
+      "step_outputs": [
+        {
+          "name": "38_29_omega",
+          "exit_code": 0,
+          "seconds": 2.699727773666382,
+          "log": "38_29_omega.log",
+          "log_sha256": "8cb32ad5a1bbfc8516c7d94b17c412002633a579728a421f48dd264c266aa968"
+        },
+        {
+          "name": "41_18_omega",
+          "exit_code": 0,
+          "seconds": 3.0860400199890137,
+          "log": "41_18_omega.log",
+          "log_sha256": "289ec373051a333cad6fddf18f22cf1fa5a1394d096433d6d79cabb30cad854d"
+        },
+        {
+          "name": "64_49_omega",
+          "exit_code": 0,
+          "seconds": 3.4035656452178955,
+          "log": "64_49_omega.log",
+          "log_sha256": "d9ae16a967ee5a5690d98d61c86f7c776cc3bb44ffbf4e807a499166abdfb194"
+        },
+        {
+          "name": "38_29_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.5495150089263916,
+          "log": "38_29_component_Eplus.log",
+          "log_sha256": "ef318a3c2ae6550facc71c0aebcc500958a098be422d4458703022d945050e47"
+        },
+        {
+          "name": "41_18_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.542191505432129,
+          "log": "41_18_component_Eplus.log",
+          "log_sha256": "5cdb2be16d7eb87149fa05c12b0d607cca2e4d85acb48407f2a575f538e63d7e"
+        },
+        {
+          "name": "64_49_component_E_UV",
+          "exit_code": 0,
+          "seconds": 1.678652048110962,
+          "log": "64_49_component_E_UV.log",
+          "log_sha256": "15a61ffc0e58850a56d63297ced0179f1a095e501341ec5752568240d457a339"
+        },
+        {
+          "name": "38_29_component_E_UV",
+          "exit_code": 0,
+          "seconds": 3.2551865577697754,
+          "log": "38_29_component_E_UV.log",
+          "log_sha256": "5b643cf42e0ae60fe6879838268213372c89f5c92d811488889ea90284114243"
+        },
+        {
+          "name": "64_49_component_E_VW",
+          "exit_code": 0,
+          "seconds": 2.94421124458313,
+          "log": "64_49_component_E_VW.log",
+          "log_sha256": "eabb0362e57cbe80c31adbc8655544b9566034e8aa162cacb1017480e35fe7e0"
+        },
+        {
+          "name": "64_49_global",
+          "exit_code": 0,
+          "seconds": 1.5326645374298096,
+          "log": "64_49_global.log",
+          "log_sha256": "c91013371b44d161ace202f6fee6c91f80c248949e8e0761292aba75299e3e5d"
+        },
+        {
+          "name": "38_29_component_E_UW",
+          "exit_code": 0,
+          "seconds": 2.0619561672210693,
+          "log": "38_29_component_E_UW.log",
+          "log_sha256": "7635798f0345bb2c992215dcf6091a6d3f08b22a286f1204db6e200e797df825"
+        },
+        {
+          "name": "38_29_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.5182409286499023,
+          "log": "38_29_component_E_VW.log",
+          "log_sha256": "7583a7ace6399d0b30144135432ba154c6acb98083acd39853c7ed42d43b4f6c"
+        },
+        {
+          "name": "64_49_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.3256564140319824,
+          "log": "64_49_p11_equality_general_series.py.log",
+          "log_sha256": "60c6c3336177face108c22226a2ec4dbf2b8813bfae6e74dd41f4df9ea779f1c"
+        },
+        {
+          "name": "38_29_global",
+          "exit_code": 0,
+          "seconds": 1.4639379978179932,
+          "log": "38_29_global.log",
+          "log_sha256": "54259c7265526a6fc5cb103137fd980ef228710f032e9a6882ab4984365482a3"
+        },
+        {
+          "name": "64_49_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.692791223526001,
+          "log": "64_49_p11_equality_general_sieve.py.log",
+          "log_sha256": "0651a337f7585b87f673868f3713dbca6a9dc07bef9de2b2ff703c04ca28505d"
+        },
+        {
+          "name": "38_29_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.2300965785980225,
+          "log": "38_29_p11_equality_general_series.py.log",
+          "log_sha256": "ee1e6b252d2d06082ffa9965892ac489925a4f6bfb9d3e7df3d97af2d6ec2d57"
+        },
+        {
+          "name": "38_29_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.305781364440918,
+          "log": "38_29_p11_equality_general_sieve.py.log",
+          "log_sha256": "5decd00f14b1d5ce6aad3cefafb0564eead3680b18b61d2c1143c2c67ff7b8b9"
+        },
+        {
+          "name": "64_49_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.4783976078033447,
+          "log": "64_49_p11_independent_equality_series.py.log",
+          "log_sha256": "5040fafe557fc76e8db289dfd606d4b7784a0709deb32d743037295e5aa30e37"
+        },
+        {
+          "name": "64_49_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.558440923690796,
+          "log": "64_49_p11_independent_equality_terminal.py.log",
+          "log_sha256": "386ba75250676d30b013a051fe626f4a800c3d6c860e2ed1d0e1e020e5a9185b"
+        },
+        {
+          "name": "38_29_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.3922998905181885,
+          "log": "38_29_p11_independent_equality_series.py.log",
+          "log_sha256": "e8de565bd479423addf3b73ffdd441884b5fa9f03c3c02bd9f533ed27cef8b20"
+        },
+        {
+          "name": "64_49_disk",
+          "exit_code": 0,
+          "seconds": 1.3109233379364014,
+          "log": "64_49_disk.log",
+          "log_sha256": "8e9063e125c34b735560b7e64ac8765ea06452b45db15e45bbeeb8e64da181d5"
+        },
+        {
+          "name": "38_29_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.3218255043029785,
+          "log": "38_29_p11_independent_equality_terminal.py.log",
+          "log_sha256": "68f177cde66c9a871925a2c8470597f0b4a075fd969f63566acc555797b44682"
+        },
+        {
+          "name": "38_29_p13_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.3578240871429443,
+          "log": "38_29_p13_equality_general_series.py.log",
+          "log_sha256": "0c1e72a0b452e83fbd114bd1d4fe7599324402fdf00a267425e913aba4d4c2c2"
+        },
+        {
+          "name": "64_49_independent_groups",
+          "exit_code": 0,
+          "seconds": 4.081135511398315,
+          "log": "64_49_independent_groups.log",
+          "log_sha256": "27025779c084b1cb682ea0ba51bb2a03bf8f9b8952187af51bfffdfc420336bc"
+        },
+        {
+          "name": "64_49_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.3112030029296875,
+          "log": "64_49_independent_disk.log",
+          "log_sha256": "2bb5c497026ab1ce6cfa3f86c4af1e32562c8a05adaf509d987b1c8674ad1d1a"
+        },
+        {
+          "name": "38_29_p13_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.329601526260376,
+          "log": "38_29_p13_equality_general_sieve.py.log",
+          "log_sha256": "065927ef3761d79ab28d16a16aaae202af2532f51565cfae59a5593c09e52501"
+        },
+        {
+          "name": "64_49_polynomial",
+          "exit_code": 0,
+          "seconds": 2.2712669372558594,
+          "log": "64_49_polynomial.log",
+          "log_sha256": "958b09861e78fcd37e116f121ef14a516885ab50a562957e3ed3318a976bc5c0"
+        },
+        {
+          "name": "41_18_component_E_UV",
+          "exit_code": 0,
+          "seconds": 22.95954442024231,
+          "log": "41_18_component_E_UV.log",
+          "log_sha256": "65f90d2af5aedd7025985a2b19b8b6e21717e504e5627e081990283f63ecd401"
+        },
+        {
+          "name": "64_49_boundary",
+          "exit_code": 0,
+          "seconds": 2.2129218578338623,
+          "log": "64_49_boundary.log",
+          "log_sha256": "bf544806bf77f1e83f7974663522020da5de3bca3067fc488fbc025c62961589"
+        },
+        {
+          "name": "41_18_component_E_UW",
+          "exit_code": 0,
+          "seconds": 1.5318036079406738,
+          "log": "41_18_component_E_UW.log",
+          "log_sha256": "f1fae90dd0ae535b97804558c25fa76dbd803b2b09cfe324dd44d41e60da25db"
+        },
+        {
+          "name": "38_29_p13_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.067579746246338,
+          "log": "38_29_p13_independent_equality_series.py.log",
+          "log_sha256": "cd655b849f3878118348f15201388df3a04368b8a2dea07839f0b89e98b936b2"
+        },
+        {
+          "name": "38_29_p13_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4501698017120361,
+          "log": "38_29_p13_independent_equality_terminal.py.log",
+          "log_sha256": "9cbf99f79c7d6efc13e522b8729c1da94e5a50e9102d8243b64ebf181bac9552"
+        },
+        {
+          "name": "41_18_component_E_VW",
+          "exit_code": 0,
+          "seconds": 2.0315825939178467,
+          "log": "41_18_component_E_VW.log",
+          "log_sha256": "7d5863b1f97422a1ca2b1611422fc4d4ff6ce4e4bb27f74a789c8ad533724381"
+        },
+        {
+          "name": "38_29_disk",
+          "exit_code": 0,
+          "seconds": 1.4025204181671143,
+          "log": "38_29_disk.log",
+          "log_sha256": "3d041f4532acc634fe7ba4165e0053f69be3d00afc5b5e2d78c78353fdc2e417"
+        },
+        {
+          "name": "41_18_global",
+          "exit_code": 0,
+          "seconds": 1.466928482055664,
+          "log": "41_18_global.log",
+          "log_sha256": "b72335a1edb64a90a3a71b6377d620e6dc655eba642cb87dcec2838c4f109501"
+        },
+        {
+          "name": "41_18_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.0438232421875,
+          "log": "41_18_p11_equality_general_series.py.log",
+          "log_sha256": "d401473ef0245a2f910360019e475882641212bb74975f78acce2e581ff3aaba"
+        },
+        {
+          "name": "41_18_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3899497985839844,
+          "log": "41_18_p11_equality_general_sieve.py.log",
+          "log_sha256": "8edbaf832d2b81050382f72e2871800d8d6e1a35bb035c3e17519963564ce736"
+        },
+        {
+          "name": "41_18_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.984625816345215,
+          "log": "41_18_p11_independent_equality_series.py.log",
+          "log_sha256": "0fe89f7b7d0999923a618aaac697879cc3795459a46907c95da6a05524a31cc6"
+        },
+        {
+          "name": "64_55_omega",
+          "exit_code": 0,
+          "seconds": 12.955180406570435,
+          "log": "64_55_omega.log",
+          "log_sha256": "a63d5a4ec79245d55f177f109c93ea5378d72e87ced829716a244d2e69c71cc9"
+        },
+        {
+          "name": "41_18_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4147825241088867,
+          "log": "41_18_p11_independent_equality_terminal.py.log",
+          "log_sha256": "68f177cde66c9a871925a2c8470597f0b4a075fd969f63566acc555797b44682"
+        },
+        {
+          "name": "64_55_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.5409801006317139,
+          "log": "64_55_component_Eplus.log",
+          "log_sha256": "7a7a579e62204f175d88ade0778b34774aa210f66c66bc8e4153fe63b8c4f5d5"
+        },
+        {
+          "name": "38_29_independent_groups",
+          "exit_code": 0,
+          "seconds": 11.757033824920654,
+          "log": "38_29_independent_groups.log",
+          "log_sha256": "0fca0680fc4b22959136746954d661f26af7d907555b2b464b014cb3326372ef"
+        },
+        {
+          "name": "38_29_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.3611576557159424,
+          "log": "38_29_independent_disk.log",
+          "log_sha256": "8f50a9adbe004e569bdb839085a949ecd19a8db553b4547117434f8c214f4b80"
+        },
+        {
+          "name": "64_55_component_E_UV",
+          "exit_code": 0,
+          "seconds": 1.513862133026123,
+          "log": "64_55_component_E_UV.log",
+          "log_sha256": "08072e1a0694a49c94a450ce2e755bab997c4d398ec4f075d2ced4f60fb652d5"
+        },
+        {
+          "name": "41_18_p13_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.4492623805999756,
+          "log": "41_18_p13_equality_general_series.py.log",
+          "log_sha256": "ce451fac9ed5bbda2df246b10f882684e6d928822f94794f2fa757a2de2d4615"
+        },
+        {
+          "name": "38_29_polynomial",
+          "exit_code": 0,
+          "seconds": 1.5373494625091553,
+          "log": "38_29_polynomial.log",
+          "log_sha256": "8f8378207df02e44cc6967c75763d38890597019b09f74ad21b9935486aca2c4"
+        },
+        {
+          "name": "41_18_p13_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.5011484622955322,
+          "log": "41_18_p13_equality_general_sieve.py.log",
+          "log_sha256": "071c88f0aecff49f7f3915bbe1b8027aa76a15083a36b543abde6b860e6fa347"
+        },
+        {
+          "name": "64_55_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.5671718120574951,
+          "log": "64_55_component_E_VW.log",
+          "log_sha256": "85470e046f3fa97fa75b7542e697df13218e03f938b8b82c8fc14680b94b827b"
+        },
+        {
+          "name": "38_29_boundary",
+          "exit_code": 0,
+          "seconds": 1.4523916244506836,
+          "log": "38_29_boundary.log",
+          "log_sha256": "992320006b05b147d5663901440726ab0c959816369d6f6d74a7ab8a2214d7a7"
+        },
+        {
+          "name": "64_55_global",
+          "exit_code": 0,
+          "seconds": 1.3389575481414795,
+          "log": "64_55_global.log",
+          "log_sha256": "92d654c6ea01cb1c36dff70afd90817dc17ff29daed4c33328105e69640d124e"
+        },
+        {
+          "name": "64_55_p13_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.4689369201660156,
+          "log": "64_55_p13_equality_general_series.py.log",
+          "log_sha256": "0fe8c81f2b472c29a29e97280476761126ff36b793c66485436f0bd02bfc0015"
+        },
+        {
+          "name": "41_18_p13_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.183987140655518,
+          "log": "41_18_p13_independent_equality_series.py.log",
+          "log_sha256": "2546ea9d219f563614f32a90515ef1340c75b76db955deaff9dcec6292571b57"
+        },
+        {
+          "name": "64_55_p13_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3896596431732178,
+          "log": "64_55_p13_equality_general_sieve.py.log",
+          "log_sha256": "1d7a8c92bc117e44b70c94de67ad2a94726a1088e5bca30e1c5b60cf6ef092b1"
+        },
+        {
+          "name": "41_18_p13_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.3816156387329102,
+          "log": "41_18_p13_independent_equality_terminal.py.log",
+          "log_sha256": "9cbf99f79c7d6efc13e522b8729c1da94e5a50e9102d8243b64ebf181bac9552"
+        },
+        {
+          "name": "41_18_disk",
+          "exit_code": 0,
+          "seconds": 1.3452513217926025,
+          "log": "41_18_disk.log",
+          "log_sha256": "697aee8b9e5163c65e0e503a39689b65fe172ee29b935161c6c83d992d60a4d3"
+        },
+        {
+          "name": "64_55_p13_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.563303232192993,
+          "log": "64_55_p13_independent_equality_series.py.log",
+          "log_sha256": "d67b6eb935ecc2ed03c207329bd563d563c602cd6ba95050278c7c695af2bd3c"
+        },
+        {
+          "name": "71_64_omega",
+          "exit_code": 0,
+          "seconds": 10.741609811782837,
+          "log": "71_64_omega.log",
+          "log_sha256": "fb8e04000b013070534f9141de1fbcc9c8f32dd56329ef781a915bf0103346ae"
+        },
+        {
+          "name": "64_55_p13_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4041647911071777,
+          "log": "64_55_p13_independent_equality_terminal.py.log",
+          "log_sha256": "1a91312fe4c6014e35cfb262f3950ee6ff40e5e726c2475ec0102823863929b0"
+        },
+        {
+          "name": "71_64_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.357013463973999,
+          "log": "71_64_component_Eplus.log",
+          "log_sha256": "8309bf972319211a6835d4a9a225792d73d6620ce41b89b940c4cbfab770ddff"
+        },
+        {
+          "name": "64_55_p19_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.480517625808716,
+          "log": "64_55_p19_equality_general_series.py.log",
+          "log_sha256": "ccc19d89cf0e834ab994f1fbd2fd3baf7ac93562547a18d748ffc1dc422357d8"
+        },
+        {
+          "name": "71_64_component_E_UV",
+          "exit_code": 0,
+          "seconds": 1.4847211837768555,
+          "log": "71_64_component_E_UV.log",
+          "log_sha256": "6dbccffd188d9004118235593752985afaa559c3ac335aef19904ca9c7b48d49"
+        },
+        {
+          "name": "64_55_p19_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.6144683361053467,
+          "log": "64_55_p19_equality_general_sieve.py.log",
+          "log_sha256": "234e3e80ae6d3a8ea22a374c61525a34c2c1ac6ad4ef14fb04f3fb682b130e09"
+        },
+        {
+          "name": "71_64_global",
+          "exit_code": 0,
+          "seconds": 1.569005012512207,
+          "log": "71_64_global.log",
+          "log_sha256": "f6ff30e8acabfa1a5fd530293bd58e2af8ab38025f06da7f7b7507c46739efa9"
+        },
+        {
+          "name": "71_64_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.292597532272339,
+          "log": "71_64_p11_equality_general_series.py.log",
+          "log_sha256": "cee5eabfc564c06b7d2b5e2611ab2fd9a40fee02a704837adffa602f2323e3f0"
+        },
+        {
+          "name": "71_64_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.793602466583252,
+          "log": "71_64_p11_equality_general_sieve.py.log",
+          "log_sha256": "b035b174846ba22b29df71ff0b1e0f61bc55d3aeb878c4ca6a0943ce4165085c"
+        },
+        {
+          "name": "64_55_p19_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.351512670516968,
+          "log": "64_55_p19_independent_equality_series.py.log",
+          "log_sha256": "4e7cb9f3b1adc9587c7fca880b154e7868ed6ca253660b80bce68bd9fb497b22"
+        },
+        {
+          "name": "64_55_p19_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.462559461593628,
+          "log": "64_55_p19_independent_equality_terminal.py.log",
+          "log_sha256": "a1ebd5bb26c3331d3aee11402a24e95ab05d5c519b72ffa7f989a16d2b97d950"
+        },
+        {
+          "name": "64_55_disk",
+          "exit_code": 0,
+          "seconds": 1.4246315956115723,
+          "log": "64_55_disk.log",
+          "log_sha256": "53e9f8e8ff01580794ff83bb18b1d58fcd867f8e5986c0602f5af97255434092"
+        },
+        {
+          "name": "71_64_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.367563247680664,
+          "log": "71_64_p11_independent_equality_series.py.log",
+          "log_sha256": "6ddeeaa27ad6e8fe1ec4d4eec464acc90d1762e52ae663f5ede3b7b8df13a7a3"
+        },
+        {
+          "name": "71_64_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 3.087707757949829,
+          "log": "71_64_p11_independent_equality_terminal.py.log",
+          "log_sha256": "2590aaee1a5fa01afd5ca21b4d12a0185238843b385d62be744ffa0d6c0130e3"
+        },
+        {
+          "name": "64_55_independent_groups",
+          "exit_code": 0,
+          "seconds": 3.376842498779297,
+          "log": "64_55_independent_groups.log",
+          "log_sha256": "4b294959422fc295afbd9c6c2db6f08d608b87b8d7cc462935067b9430a672c7"
+        },
+        {
+          "name": "64_55_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.4044327735900879,
+          "log": "64_55_independent_disk.log",
+          "log_sha256": "d194208be8cde7c96c4501804083c85ddf866c5abfd1df7eb37c6fd102b6a23b"
+        },
+        {
+          "name": "71_64_p13_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.5178239345550537,
+          "log": "71_64_p13_equality_general_series.py.log",
+          "log_sha256": "c863d69053e2172a8262200651598a3f16d70fac460b5ef2001a1561e65f033d"
+        },
+        {
+          "name": "64_55_polynomial",
+          "exit_code": 0,
+          "seconds": 2.310187816619873,
+          "log": "64_55_polynomial.log",
+          "log_sha256": "c2a7a1a0ba20f7dd60ba113f060a8d3606881a14a4dc02b153bbe586e632bea5"
+        },
+        {
+          "name": "71_64_p13_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 2.0363125801086426,
+          "log": "71_64_p13_equality_general_sieve.py.log",
+          "log_sha256": "16b0b062ffa8c73508151686a399762f14b50901b4cdbe03d93435ffbd7035f9"
+        },
+        {
+          "name": "64_55_boundary",
+          "exit_code": 0,
+          "seconds": 2.2638349533081055,
+          "log": "64_55_boundary.log",
+          "log_sha256": "cb55747aff9c6889cc0e52092e168878f91765332b79b102078893d77386fd30"
+        },
+        {
+          "name": "71_64_p13_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.516672372817993,
+          "log": "71_64_p13_independent_equality_series.py.log",
+          "log_sha256": "e0797bc3afbfedf52cbede1663d2f802ba8c7bf6e00490e6bc49c8903a6045c1"
+        },
+        {
+          "name": "73_64_omega",
+          "exit_code": 0,
+          "seconds": 5.811626434326172,
+          "log": "73_64_omega.log",
+          "log_sha256": "62d327b96e8165b1392ded895867acf0926c55332e93340b179ec39b97121143"
+        },
+        {
+          "name": "71_64_p13_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.7895171642303467,
+          "log": "71_64_p13_independent_equality_terminal.py.log",
+          "log_sha256": "8f360120a37ee40a5a9bf0a7ab7d27db2801d0d41adf60e1d47039cab2695c41"
+        },
+        {
+          "name": "73_64_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.35170578956604,
+          "log": "73_64_component_Eplus.log",
+          "log_sha256": "34792c6f2a1fcc45f5ca4519e1f7238bd077c68208accc28e92c06af34260964"
+        },
+        {
+          "name": "71_64_p19_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.2826640605926514,
+          "log": "71_64_p19_equality_general_series.py.log",
+          "log_sha256": "ce4976612c151e2e8bd5be2dd9dd0de3788e3851fdeb5aa4ea14021b814340c7"
+        },
+        {
+          "name": "73_64_component_E_UV",
+          "exit_code": 0,
+          "seconds": 2.2271697521209717,
+          "log": "73_64_component_E_UV.log",
+          "log_sha256": "98942be37d63cd71fdadc91845c11b5c4390e8e13f095b2e951dc53e0958e981"
+        },
+        {
+          "name": "71_64_p19_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.6937782764434814,
+          "log": "71_64_p19_equality_general_sieve.py.log",
+          "log_sha256": "0294b3cb1cc758c04bde096ed1566a3b6693e4ba6f2560fc2a466bfa3e58ebc8"
+        },
+        {
+          "name": "73_64_component_E_UW",
+          "exit_code": 0,
+          "seconds": 4.573400497436523,
+          "log": "73_64_component_E_UW.log",
+          "log_sha256": "9eff4e239a492583ecee70dc7c47bfea287f86c8f3c2965d2addfe59bc5471e8"
+        },
+        {
+          "name": "73_64_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.5239520072937012,
+          "log": "73_64_component_E_VW.log",
+          "log_sha256": "96891ef0991128e110147b99fd28aa6ee06d19a0a5a8676fe46328c56b220da5"
+        },
+        {
+          "name": "71_64_p19_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.198280572891235,
+          "log": "71_64_p19_independent_equality_series.py.log",
+          "log_sha256": "4ccf10ccbd3b8ab492f72f77fb9c647d5cdd4dddb9f45b79585f99bce4806670"
+        },
+        {
+          "name": "73_64_global",
+          "exit_code": 0,
+          "seconds": 1.5106086730957031,
+          "log": "73_64_global.log",
+          "log_sha256": "1f6ad781bbd0250571a58c03526d28aa826c9af4a1321f28bf4bbbfe71b59107"
+        },
+        {
+          "name": "71_64_p19_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.8545379638671875,
+          "log": "71_64_p19_independent_equality_terminal.py.log",
+          "log_sha256": "d045ba570403e176915d8766403ba56dc4a4f71c54031d0d163d6bd6f7f767a2"
+        },
+        {
+          "name": "73_64_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.4362447261810303,
+          "log": "73_64_p11_equality_general_series.py.log",
+          "log_sha256": "958dd58bdb274ed3cb7db7ff0b804d146ff0f0c64ef817795f9a9a02f9e409af"
+        },
+        {
+          "name": "73_64_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.4503188133239746,
+          "log": "73_64_p11_equality_general_sieve.py.log",
+          "log_sha256": "27b25156e87807839ac73418f3f3567d4a8c8d491c17db8a65fa4b02f573c584"
+        },
+        {
+          "name": "71_64_p29_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 3.5050241947174072,
+          "log": "71_64_p29_equality_general_series.py.log",
+          "log_sha256": "8a16defe0241a7b2e0e7995549a75145cc0db13d6e332ffd042e70e0047073b1"
+        },
+        {
+          "name": "71_64_p29_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 2.6077497005462646,
+          "log": "71_64_p29_equality_general_sieve.py.log",
+          "log_sha256": "92ba94144772ef95b7f7674c2ff1804e19923c83f738a22b38d332493aefb6cb"
+        },
+        {
+          "name": "73_64_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.539905309677124,
+          "log": "73_64_p11_independent_equality_series.py.log",
+          "log_sha256": "3126ec830b92f72db4b6d143936950aa9845838bd3041429eb42a764356847b3"
+        },
+        {
+          "name": "73_64_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 2.9798054695129395,
+          "log": "73_64_p11_independent_equality_terminal.py.log",
+          "log_sha256": "e8ad881c8e83e61cf7c20ced60e0b65e6e5ec1398b849b516149ed40592ec39b"
+        },
+        {
+          "name": "73_64_p17_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.5959393978118896,
+          "log": "73_64_p17_equality_general_series.py.log",
+          "log_sha256": "2e02e58fcf82a702263f54fb964eab5d9d2410a9de984dc4215b463ba98b1b17"
+        },
+        {
+          "name": "41_18_independent_groups",
+          "exit_code": 0,
+          "seconds": 57.65191435813904,
+          "log": "41_18_independent_groups.log",
+          "log_sha256": "4315b1ff4bd0a4cb33386b1b0a62e45e1947a999b1870a735484f4e701aa8f4b"
+        },
+        {
+          "name": "41_18_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.37088871002197266,
+          "log": "41_18_independent_disk.log",
+          "log_sha256": "1830292ea5f2cff6de830c4054eace45948f38156b6d96422db88dc6246ebdb5"
+        },
+        {
+          "name": "73_64_p17_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.517090082168579,
+          "log": "73_64_p17_equality_general_sieve.py.log",
+          "log_sha256": "28987cc09a7d8fde0b0636ac50c7e87fda625cb964c31dfaf63e2078aaa94c96"
+        },
+        {
+          "name": "71_64_p29_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 9.604100227355957,
+          "log": "71_64_p29_independent_equality_series.py.log",
+          "log_sha256": "8d8da1049806b9fe0e2b6b995f1b88413820cce7f8294ab6c697104997988d7c"
+        },
+        {
+          "name": "41_18_polynomial",
+          "exit_code": 0,
+          "seconds": 1.536034107208252,
+          "log": "41_18_polynomial.log",
+          "log_sha256": "2179d3de99a0d95f89960d486828caec435816ac5a91a8d4752994c7eb23a260"
+        },
+        {
+          "name": "41_18_boundary",
+          "exit_code": 0,
+          "seconds": 1.4442377090454102,
+          "log": "41_18_boundary.log",
+          "log_sha256": "8dbaa52ab9cc9b4027f0df91f11ea2191dda46ca4d0314e1ff6b9c4346cbe44b"
+        },
+        {
+          "name": "71_64_p29_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 2.5921390056610107,
+          "log": "71_64_p29_independent_equality_terminal.py.log",
+          "log_sha256": "a2c71761fe6868294e1ce74506b694cb8d99dfdba79eae0ac02d85b81dcdd42f"
+        },
+        {
+          "name": "73_64_p17_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 5.198764324188232,
+          "log": "73_64_p17_independent_equality_series.py.log",
+          "log_sha256": "7ed3658f20079a007908c1dbdc125518833928ccbfc099139277f03da90efaf4"
+        },
+        {
+          "name": "71_64_disk",
+          "exit_code": 0,
+          "seconds": 1.7900390625,
+          "log": "71_64_disk.log",
+          "log_sha256": "89b93d3cc6317b9469f27284fb226b80ad7cc87f2f07f9d9e190d5a2abe17df9"
+        },
+        {
+          "name": "74_3_omega",
+          "exit_code": 0,
+          "seconds": 3.6160640716552734,
+          "log": "74_3_omega.log",
+          "log_sha256": "3ce4b1dc090c5f1c6038c5936b47d7b16f43b8710049ec661f7df3652a92e2a5"
+        },
+        {
+          "name": "73_64_p17_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.3735415935516357,
+          "log": "73_64_p17_independent_equality_terminal.py.log",
+          "log_sha256": "0150fd0714391fa33a4d6a63cb90b48daf1edfeba56086050454e377c9b5c727"
+        },
+        {
+          "name": "71_64_independent_groups",
+          "exit_code": 0,
+          "seconds": 1.4733710289001465,
+          "log": "71_64_independent_groups.log",
+          "log_sha256": "6b0104b12499d81d6588f2b842a8aa0f1f993126ca78a9707ade2b707c674323"
+        },
+        {
+          "name": "74_3_component_E_UV",
+          "exit_code": 0,
+          "seconds": 1.3350317478179932,
+          "log": "74_3_component_E_UV.log",
+          "log_sha256": "4864ad28ce3a532e3d0caff6e6f0febcef8ce01f91ef3a3ebf7690ca09f749cb"
+        },
+        {
+          "name": "71_64_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.7565031051635742,
+          "log": "71_64_independent_disk.log",
+          "log_sha256": "6bf3ddea4746d5262f346c56d2f5d443ab37cd391ee87666ccd39197b6594ddb"
+        },
+        {
+          "name": "74_3_component_E_UW",
+          "exit_code": 0,
+          "seconds": 1.4900665283203125,
+          "log": "74_3_component_E_UW.log",
+          "log_sha256": "754997a8210247d248a4728daced143e435e387af02f66d271cc58adb0dbd4d4"
+        },
+        {
+          "name": "73_64_p19_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.6334385871887207,
+          "log": "73_64_p19_equality_general_series.py.log",
+          "log_sha256": "0a154871460500307a7dd129d39a0fc4b4b3748b8b7fadfe9357def9931e77e0"
+        },
+        {
+          "name": "74_3_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.5171468257904053,
+          "log": "74_3_component_E_VW.log",
+          "log_sha256": "f8866200aa1280fd23edaf7a12d1c537362333ddc09e5e2cd040287f8398113f"
+        },
+        {
+          "name": "73_64_p19_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.4267594814300537,
+          "log": "73_64_p19_equality_general_sieve.py.log",
+          "log_sha256": "1407a46bf6b093bf7e786323b7c52230df0fde8cd8ef7339a862b1ab4c791dcd"
+        },
+        {
+          "name": "71_64_two_adic",
+          "exit_code": 0,
+          "seconds": 4.168341636657715,
+          "log": "71_64_two_adic.log",
+          "log_sha256": "c2f714b6141c16f34c5b8cd91b3638d38ad0ee81088a3b69923974c7d8f9b388"
+        },
+        {
+          "name": "74_3_global",
+          "exit_code": 0,
+          "seconds": 1.4383790493011475,
+          "log": "74_3_global.log",
+          "log_sha256": "5b576ed15254f1c52065eca2c3ba65158967cc26bb863b014854b9ce180fc8a4"
+        },
+        {
+          "name": "71_64_independent_two_adic",
+          "exit_code": 0,
+          "seconds": 1.5090489387512207,
+          "log": "71_64_independent_two_adic.log",
+          "log_sha256": "ff7b588ca033ac5ed2980262250a58d277ff6ea19a278fac65214b82d8acb3a0"
+        },
+        {
+          "name": "74_3_p13_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.2350239753723145,
+          "log": "74_3_p13_equality_general_series.py.log",
+          "log_sha256": "554aeda93a8ef13889cfb6e3ef49187fe69273ff634cfcf304df29dedcd07d09"
+        },
+        {
+          "name": "73_64_p19_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.784558057785034,
+          "log": "73_64_p19_independent_equality_series.py.log",
+          "log_sha256": "e24cf5429593ef3a670037b6af27c25b65c5ad02f5e4cea73cd3055897491d21"
+        },
+        {
+          "name": "74_3_p13_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3849503993988037,
+          "log": "74_3_p13_equality_general_sieve.py.log",
+          "log_sha256": "065927ef3761d79ab28d16a16aaae202af2532f51565cfae59a5593c09e52501"
+        },
+        {
+          "name": "71_64_polynomial",
+          "exit_code": 0,
+          "seconds": 2.313067674636841,
+          "log": "71_64_polynomial.log",
+          "log_sha256": "6990d3d420307955e065fb326ea3bba4dce651d2dcd421067b115a4d689cfb9b"
+        },
+        {
+          "name": "73_64_p19_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4486796855926514,
+          "log": "73_64_p19_independent_equality_terminal.py.log",
+          "log_sha256": "a1ebd5bb26c3331d3aee11402a24e95ab05d5c519b72ffa7f989a16d2b97d950"
+        },
+        {
+          "name": "71_64_boundary",
+          "exit_code": 0,
+          "seconds": 2.3483681678771973,
+          "log": "71_64_boundary.log",
+          "log_sha256": "c49238c1a721d71f1986b276b91dba66eb168012295222959bf3ddd337d97421"
+        },
+        {
+          "name": "74_3_p13_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.857139587402344,
+          "log": "74_3_p13_independent_equality_series.py.log",
+          "log_sha256": "b820798967ab6392ffd7274775fd96620fe64b1f0cee52aef65ce9e505d17895"
+        },
+        {
+          "name": "73_64_p37_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 4.272516489028931,
+          "log": "73_64_p37_equality_general_series.py.log",
+          "log_sha256": "312f800a8ce014529be7cab432ed5659469754eea8729c57cfc54a8aeca87513"
+        },
+        {
+          "name": "74_3_p13_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.3846089839935303,
+          "log": "74_3_p13_independent_equality_terminal.py.log",
+          "log_sha256": "9cbf99f79c7d6efc13e522b8729c1da94e5a50e9102d8243b64ebf181bac9552"
+        },
+        {
+          "name": "73_64_p37_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.4729578495025635,
+          "log": "73_64_p37_equality_general_sieve.py.log",
+          "log_sha256": "da1a1756868b59bfa195646efc2ee7b9b5efcbe3783e7ac9d91a82a9a4e9f3af"
+        },
+        {
+          "name": "74_3_disk",
+          "exit_code": 0,
+          "seconds": 1.2694058418273926,
+          "log": "74_3_disk.log",
+          "log_sha256": "1db7d645e50b35d306632d7ef9f1b68a7f0c6b3152c654626f7369e26da139b0"
+        },
+        {
+          "name": "92_13_omega",
+          "exit_code": 0,
+          "seconds": 6.834398508071899,
+          "log": "92_13_omega.log",
+          "log_sha256": "15be7a2cc45b8261bd070abbc7596767ca5b41c4e269b2991325065500260aeb"
+        },
+        {
+          "name": "74_3_independent_groups",
+          "exit_code": 0,
+          "seconds": 2.098461389541626,
+          "log": "74_3_independent_groups.log",
+          "log_sha256": "9fd24fbee0474bedc50a057a97208961b4677e03bc5196996bd6977eff773f1c"
+        },
+        {
+          "name": "74_3_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.2734522819519043,
+          "log": "74_3_independent_disk.log",
+          "log_sha256": "7f3b8c0ee5a51d7f179b05b7e4be69c7ce6d4027575fb87c5b93dda82d648e47"
+        },
+        {
+          "name": "92_13_component_E_UW",
+          "exit_code": 0,
+          "seconds": 1.4359807968139648,
+          "log": "92_13_component_E_UW.log",
+          "log_sha256": "2b0389a7bcffdd68caf0d9e72a6a11849f3267a4f513090adb984256bc3e01fb"
+        },
+        {
+          "name": "74_3_polynomial",
+          "exit_code": 0,
+          "seconds": 1.3981471061706543,
+          "log": "74_3_polynomial.log",
+          "log_sha256": "84622464514cb2ed5748932d6b1072cc197df4c01db85a802d63daa2842d30d6"
+        },
+        {
+          "name": "92_13_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.4787194728851318,
+          "log": "92_13_component_E_VW.log",
+          "log_sha256": "aa6b326b1700bb1fd253e6f3a185c59e4a89dd41f9a68c3517f389ffa1fdb1bb"
+        },
+        {
+          "name": "74_3_boundary",
+          "exit_code": 0,
+          "seconds": 2.768627882003784,
+          "log": "74_3_boundary.log",
+          "log_sha256": "bced6de0717bcf1ee2fdfcea5698ac9f31bf0f2e90efb20f02425e46c9bfa8f6"
+        },
+        {
+          "name": "92_13_global",
+          "exit_code": 0,
+          "seconds": 2.6289894580841064,
+          "log": "92_13_global.log",
+          "log_sha256": "83194d77e6258b17617d7fdacaa55f6a19ed8d35c79e828835f721a32d2cc1ad"
+        },
+        {
+          "name": "92_13_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.1324620246887207,
+          "log": "92_13_p11_equality_general_series.py.log",
+          "log_sha256": "86b966ee26e7a505d7452c94dafa5518f0e09584660f986a54b85638caf144de"
+        },
+        {
+          "name": "92_13_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.43656587600708,
+          "log": "92_13_p11_equality_general_sieve.py.log",
+          "log_sha256": "27b25156e87807839ac73418f3f3567d4a8c8d491c17db8a65fa4b02f573c584"
+        },
+        {
+          "name": "73_64_p37_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 11.483959436416626,
+          "log": "73_64_p37_independent_equality_series.py.log",
+          "log_sha256": "75a8862829d2ad8614cfb5497ffb33cdb054caaaec06c66ab522481cc66638c6"
+        },
+        {
+          "name": "100_59_omega",
+          "exit_code": 0,
+          "seconds": 4.6659910678863525,
+          "log": "100_59_omega.log",
+          "log_sha256": "7a29d692c5a4daa582ddba0a5b47fbb7dad30fda282496f10e4b5a6859da29cc"
+        },
+        {
+          "name": "73_64_p37_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.5483393669128418,
+          "log": "73_64_p37_independent_equality_terminal.py.log",
+          "log_sha256": "ed916ee7545fe49fc16480fc3611c2c8ec677a88345bfba38e91edd86fdbed27"
+        },
+        {
+          "name": "100_59_component_Eplus",
+          "exit_code": 0,
+          "seconds": 1.8730614185333252,
+          "log": "100_59_component_Eplus.log",
+          "log_sha256": "ac90e0db244fb847e4df89be6cb9603ce02e515495433aa39483052f4b039eeb"
+        },
+        {
+          "name": "100_59_component_E_UW",
+          "exit_code": 0,
+          "seconds": 1.4119558334350586,
+          "log": "100_59_component_E_UW.log",
+          "log_sha256": "8eea0a631918f96d1ba2fc907e3ac7249950ee386fe44884bddb4a3921d85e45"
+        },
+        {
+          "name": "92_13_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.7099108695983887,
+          "log": "92_13_p11_independent_equality_series.py.log",
+          "log_sha256": "989eaaf8de36fa5ea482518fc59177b2fbf579fdf1e2a32ac9eabc6ef5d1755f"
+        },
+        {
+          "name": "73_64_p41_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 3.056917905807495,
+          "log": "73_64_p41_equality_general_series.py.log",
+          "log_sha256": "609e713aaded9f76912f1c9e328ab701dec149b21238d194ee05fbf92496d1c3"
+        },
+        {
+          "name": "100_59_component_E_VW",
+          "exit_code": 0,
+          "seconds": 1.5228562355041504,
+          "log": "100_59_component_E_VW.log",
+          "log_sha256": "a6ee228f63e22b21f06865fc88339b0cb5f03a2b6ca0e67b6f682c079d1cbe6e"
+        },
+        {
+          "name": "92_13_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.3754136562347412,
+          "log": "92_13_p11_independent_equality_terminal.py.log",
+          "log_sha256": "125f29b8a02a7ac2fef671d014ba428de783c4073905ea736163024f90422fe1"
+        },
+        {
+          "name": "73_64_p41_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3642899990081787,
+          "log": "73_64_p41_equality_general_sieve.py.log",
+          "log_sha256": "09ee2de0441e9512a76ac15774cb169e773414ce1e7ee0f8ccefd15855fb4764"
+        },
+        {
+          "name": "100_59_global",
+          "exit_code": 0,
+          "seconds": 1.2686715126037598,
+          "log": "100_59_global.log",
+          "log_sha256": "eeb40f2e4a9d79a5eb358dd81d8563a7d585e1b59f8a59dd511a32b178aea333"
+        },
+        {
+          "name": "92_13_p17_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.364466667175293,
+          "log": "92_13_p17_equality_general_series.py.log",
+          "log_sha256": "25f764190d0dd6946c6b2762af67b1b9677b92cfef17278ae326862dfbf91c22"
+        },
+        {
+          "name": "100_59_p11_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.2092082500457764,
+          "log": "100_59_p11_equality_general_series.py.log",
+          "log_sha256": "dceae374322315466c615baf62ecf584e88e8d8a35501757f3b42b2488013264"
+        },
+        {
+          "name": "92_13_p17_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.4995486736297607,
+          "log": "92_13_p17_equality_general_sieve.py.log",
+          "log_sha256": "a420d1a8fa26783abab4c175833a3f6320a3cbc0ddf2831e227b971a4746c0f1"
+        },
+        {
+          "name": "100_59_p11_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3388445377349854,
+          "log": "100_59_p11_equality_general_sieve.py.log",
+          "log_sha256": "75439a9079437929c210d32f2176e0c919af859c9d01096fa61ade37cf9dd605"
+        },
+        {
+          "name": "100_59_p11_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.4220798015594482,
+          "log": "100_59_p11_independent_equality_series.py.log",
+          "log_sha256": "03a00af61985fe725bc2b904a5576317dda42d0dd3d289ae756635a9d28865b7"
+        },
+        {
+          "name": "92_13_p17_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 4.542328119277954,
+          "log": "92_13_p17_independent_equality_series.py.log",
+          "log_sha256": "e8122c06b6e96e9189967b395e5e39887fab7d92f9830eab2159b9d35d40e03e"
+        },
+        {
+          "name": "73_64_p41_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 7.541783809661865,
+          "log": "73_64_p41_independent_equality_series.py.log",
+          "log_sha256": "43f60b61eab3106f853fdffbc10126383760e35ebad22eb6e811c0869cee8149"
+        },
+        {
+          "name": "100_59_p11_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4396109580993652,
+          "log": "100_59_p11_independent_equality_terminal.py.log",
+          "log_sha256": "b91c8215915fb3f0f97f8f44af9492efef154d2716baeb8155679791b848f917"
+        },
+        {
+          "name": "92_13_p17_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.5163159370422363,
+          "log": "92_13_p17_independent_equality_terminal.py.log",
+          "log_sha256": "3850c2e93e31a34b76a4681bb6f8a00219e32c7f60bbe687f22b86043bed90fd"
+        },
+        {
+          "name": "73_64_p41_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.5702097415924072,
+          "log": "73_64_p41_independent_equality_terminal.py.log",
+          "log_sha256": "d0884b949f296cbaf7c3a3a4425b2a328c7d2e8e5b90fb873733d217fb754a4e"
+        },
+        {
+          "name": "100_59_p19_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.1786084175109863,
+          "log": "100_59_p19_equality_general_series.py.log",
+          "log_sha256": "03338681d3c02b62c83b535072624ecb056d09b81c134faba9bd34695c7a86aa"
+        },
+        {
+          "name": "92_13_p19_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 2.228595495223999,
+          "log": "92_13_p19_equality_general_series.py.log",
+          "log_sha256": "d5986a8fea36ed8c7029a34509db2130a00c6317dc9b5f3d2db23a8ac1ee4fed"
+        },
+        {
+          "name": "100_59_p19_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3805620670318604,
+          "log": "100_59_p19_equality_general_sieve.py.log",
+          "log_sha256": "234e3e80ae6d3a8ea22a374c61525a34c2c1ac6ad4ef14fb04f3fb682b130e09"
+        },
+        {
+          "name": "92_13_p19_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.3804092407226562,
+          "log": "92_13_p19_equality_general_sieve.py.log",
+          "log_sha256": "efb5245829b23371d0b2939601d30748408244d811bb1ef6dab7240c0f95d9ad"
+        },
+        {
+          "name": "73_64_p43_equality_general_series.py",
+          "exit_code": 0,
+          "seconds": 3.9833810329437256,
+          "log": "73_64_p43_equality_general_series.py.log",
+          "log_sha256": "b1fab189a3f3f8e8217c82ce6f25bca98d2a06c3c3fb13beca871734392c369f"
+        },
+        {
+          "name": "73_64_p43_equality_general_sieve.py",
+          "exit_code": 0,
+          "seconds": 1.4711260795593262,
+          "log": "73_64_p43_equality_general_sieve.py.log",
+          "log_sha256": "7ba58872197e72924bebbe3d53f290169fad24fa3574400960bec4378e1c036a"
+        },
+        {
+          "name": "100_59_p19_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.6609411239624023,
+          "log": "100_59_p19_independent_equality_series.py.log",
+          "log_sha256": "7fe278caf074d401270bcce837a07845cfb204818aa7b5d2498cded988cf1f25"
+        },
+        {
+          "name": "92_13_p19_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 3.6339266300201416,
+          "log": "92_13_p19_independent_equality_series.py.log",
+          "log_sha256": "9e2d4f58c90a408a8dfb9851e45d9ad5f410fe11aac29a32a5b91579094c9641"
+        },
+        {
+          "name": "100_59_p19_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4412672519683838,
+          "log": "100_59_p19_independent_equality_terminal.py.log",
+          "log_sha256": "f2d2de798b5e3c1a86d2eb2856755ea893cce187469bc1967b5a7eb696cfa343"
+        },
+        {
+          "name": "92_13_p19_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.4963197708129883,
+          "log": "92_13_p19_independent_equality_terminal.py.log",
+          "log_sha256": "3281e4a6b681e681ac64eab07f26f7e371c558d7904424ab47ecd22ec0fa1988"
+        },
+        {
+          "name": "100_59_disk",
+          "exit_code": 0,
+          "seconds": 1.3891167640686035,
+          "log": "100_59_disk.log",
+          "log_sha256": "c114e49ba909ff19337ca7bc71fdecc566801d96c14328a83965936ed9f0b65e"
+        },
+        {
+          "name": "92_13_disk",
+          "exit_code": 0,
+          "seconds": 1.4458420276641846,
+          "log": "92_13_disk.log",
+          "log_sha256": "5f1ab3240db432997327c1e153e30394bc0f5ca2faddd364e25a7947f1c73c3b"
+        },
+        {
+          "name": "92_13_independent_groups",
+          "exit_code": 0,
+          "seconds": 1.4480130672454834,
+          "log": "92_13_independent_groups.log",
+          "log_sha256": "d5c08eb1aa7246e3ac73ae9b52448ca80f4ee31785a75c9485d7c62802171367"
+        },
+        {
+          "name": "92_13_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.35067129135131836,
+          "log": "92_13_independent_disk.log",
+          "log_sha256": "74a987f0aa0bad4f5eea9a3653c7e030e8483159ba895c831378a941e5cc0d85"
+        },
+        {
+          "name": "92_13_polynomial",
+          "exit_code": 0,
+          "seconds": 2.6997318267822266,
+          "log": "92_13_polynomial.log",
+          "log_sha256": "0c81c3d5b60a1b68cc88b0a66b1e29853e2b73349e7fd70676cec991f6778d1e"
+        },
+        {
+          "name": "92_13_boundary",
+          "exit_code": 0,
+          "seconds": 1.4132306575775146,
+          "log": "92_13_boundary.log",
+          "log_sha256": "19a489ae3a88d2ecdbf1c5e4667ced472b5c6d48cb023d4120495ae399e31574"
+        },
+        {
+          "name": "100_59_independent_groups",
+          "exit_code": 0,
+          "seconds": 7.231726408004761,
+          "log": "100_59_independent_groups.log",
+          "log_sha256": "e9a8ce2f4f29ea0a6588dd239ea403e944b930a83a1fb594673201be2600d70a"
+        },
+        {
+          "name": "100_59_independent_disk",
+          "exit_code": 0,
+          "seconds": 1.2679307460784912,
+          "log": "100_59_independent_disk.log",
+          "log_sha256": "88d3f59fb6c886692e2f0a8478f7f2a1079f257119a8c34ecc028a16ea0e0d2b"
+        },
+        {
+          "name": "100_59_polynomial",
+          "exit_code": 0,
+          "seconds": 1.4534680843353271,
+          "log": "100_59_polynomial.log",
+          "log_sha256": "0d820e0f23ab27a72bf130064901a62ea53829900f8a0f01c53e6437fc09c873"
+        },
+        {
+          "name": "100_59_boundary",
+          "exit_code": 0,
+          "seconds": 1.3266141414642334,
+          "log": "100_59_boundary.log",
+          "log_sha256": "d6a660581e20c1e0309b7acaf5aeb511775fb9ffe95481020f124c741f3ec672"
+        },
+        {
+          "name": "73_64_p43_independent_equality_series.py",
+          "exit_code": 0,
+          "seconds": 19.892118453979492,
+          "log": "73_64_p43_independent_equality_series.py.log",
+          "log_sha256": "7dfbc51e66aa64da080b0f52fff576ac4a4fb52a54335fdc8feb34de719d2741"
+        },
+        {
+          "name": "73_64_p43_independent_equality_terminal.py",
+          "exit_code": 0,
+          "seconds": 1.5322952270507812,
+          "log": "73_64_p43_independent_equality_terminal.py.log",
+          "log_sha256": "b259dc30f060af12425e7a5420fd10e640594ff54c23097550c9b276ada9ff56"
+        },
+        {
+          "name": "73_64_disk",
+          "exit_code": 0,
+          "seconds": 1.309805154800415,
+          "log": "73_64_disk.log",
+          "log_sha256": "8ad77ee0fff17420bcae0f9d0a92fd9e7f4af7100fe3dc318cb155525a7bbcbe"
+        },
+        {
+          "name": "73_64_independent_groups",
+          "exit_code": 0,
+          "seconds": 22.511083126068115,
+          "log": "73_64_independent_groups.log",
+          "log_sha256": "c1e25ed25877ca2168a5455732e492bae84761644eca01650e98fa0d9d90bc88"
+        },
+        {
+          "name": "73_64_independent_disk",
+          "exit_code": 0,
+          "seconds": 0.5553121566772461,
+          "log": "73_64_independent_disk.log",
+          "log_sha256": "dd38c29f7d73ed0d8df0a0034aa9a7b32109193c2f044e08f907f92b427944ca"
+        },
+        {
+          "name": "73_64_polynomial",
+          "exit_code": 0,
+          "seconds": 2.089879274368286,
+          "log": "73_64_polynomial.log",
+          "log_sha256": "6cc7d31dec8a078466c8e803ac390ded3ba0703a20f00b6e835e0f538122abf7"
+        },
+        {
+          "name": "73_64_boundary",
+          "exit_code": 0,
+          "seconds": 1.8341352939605713,
+          "log": "73_64_boundary.log",
+          "log_sha256": "7528815ccb610f87f0a4629024d41f9265ca846b8c2d30b141480a9bc45f44ad"
+        },
+        {
+          "name": "generic_half_maps",
+          "exit_code": 0,
+          "seconds": 1.1531822681427002,
+          "log": "generic_half_maps.log",
+          "log_sha256": "57720acc3f8c86e1381b68f8e60d3ac4998dd11904c3fa246a3b90a04b90b86c"
+        },
+        {
+          "name": "89_torsion",
+          "exit_code": 0,
+          "seconds": 1.250053882598877,
+          "log": "89_torsion.log",
+          "log_sha256": "9faef96322b1a3949505acb8b26c9bf12ddb463b7129e20663be39077ec43acf"
+        },
+        {
+          "name": "89_descent_transcripts",
+          "exit_code": 0,
+          "seconds": 0.2904932498931885,
+          "log": "89_descent_transcripts.log",
+          "log_sha256": "e65caab6bcffed42df9aef85a2fc7ef21e73d2ba78f715575735bfb06e4fbbd9"
+        }
+      ]
+    },
+    "python_source_scan": {
+      "python_files_parsed": 280,
+      "syntax_or_suspicious_replacement_identifiers": []
+    },
+    "replay_aliases": [
+      {
+        "logical": "work/v1/solo_grh_alt73_20260910/disk_sieve_73_64.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_alt73_20260910/disk_sieve_73_64.json",
+        "sha256": "258f02cd044de8694fa1c8e7aa151b7649ba3a62ec615c9333cb8bc2291db819"
+      },
+      {
+        "logical": "work/v1/solo_grh_alt73_20260910/global_states_73_64.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_alt73_20260910/global_states_73_64.json",
+        "sha256": "15644e6aa521d766d80d37b1ce35a4e6176578f9a50357c4f15dcc381ec1705b"
+      },
+      {
+        "logical": "work/v1/solo_grh_alt73_20260910/independent_two_audit.py",
+        "action": "alias_existing_identical_payload",
+        "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_hour2_20260909/independent_two_audit.py",
+        "sha256": "5dfcde92f89a0cf33f79abd1d2b708be579e1cd6b2c426582c0781ca4def6cc5"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/curve_component.py",
+        "action": "alias_existing_identical_payload",
+        "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_two_hours_20260909/curve_component.py",
+        "sha256": "a50b9cc21401860283bbe1f2e0f3b00628a74b63ccb105be6cbabbaf17fcb489"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/disk_sieve.py",
+        "sha256": "d771a562482bcc5cd3644a2fae34466cbdbba680bb2de1c14690e0c58bdced7f"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_100_59.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_100_59.json",
+        "sha256": "486051c6e282c877008dab50a3634fdc08e6e9ebd2eb4f5054b9b44dbc7e6b4f"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_38_29.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_38_29.json",
+        "sha256": "b955330fa96494ea086944174e21318bda71016cb1fdb5991a57225c64fc1f04"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_41_18.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_41_18.json",
+        "sha256": "7972fc8d9a05c0957021af94ccd1f45f75ad2d81f9963f73167c0cd654bec573"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_64_49.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_64_49.json",
+        "sha256": "f8acc43e7db3135c5a9ebf2a2b3484dba8df5c775ba5bda1c163aef3da96bfc7"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_64_55.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_64_55.json",
+        "sha256": "358932e08e9ece96e4d01108c9eda335c8be64dbac1f9da6afed52b35da35eaf"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_71_64.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_71_64.json",
+        "sha256": "0a0e29b3dce6aeea69d7473264ec5af301746200a55f2711ce093cec6a9e2359"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_74_3.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_74_3.json",
+        "sha256": "fde1be711350f4de34fe49d065942a47ba9fc434fd61a904311d0250e08e9070"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/disk_sieve_92_13.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_92_13.json",
+        "sha256": "279a00e00151555805a632d60093190db2aeaac06b37ee3fc9fb74c32873a1c8"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/equality_general_series.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/equality_general_series.py",
+        "sha256": "6ce873a32e7bf4ef63db0f6e630dd1fdfc31754c43d2da1d639bc75e1394af73"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/equality_general_sieve.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/equality_general_sieve.py",
+        "sha256": "3e539c5275db9317feb8039758913e629d91a4c9f70b6dc538f41b20fbadee29"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_100_59.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_100_59.json",
+        "sha256": "ae0d47bee8de65d779ed6f38bd91ce7fd0eb5161ce308f348415edbc5cc5d644"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_38_29.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_38_29.json",
+        "sha256": "8f443c89b7b7c2ac06f4e86adaae0f218dc9a3fc29eeef8ad96f47cc38afdc1a"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_41_18.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_41_18.json",
+        "sha256": "59751b0a841aba8ca3b234e26e08a0e4b6f4d266cbd61ea5a3c262cc0307d6bd"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_64_49.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_64_49.json",
+        "sha256": "6ceba0d675af150d05dbb6de2285abe6d0433750fbf920e4bd15f014572ad46b"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_64_55.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_64_55.json",
+        "sha256": "780914ea397378314cc9a405051051356cb6a4ce72dbe9d0a101dd9c9bbb943c"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_71_64.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_71_64.json",
+        "sha256": "b9e25b5bc979aca3d0ebcd9a3b6f36c253147f5030597a503b2de15de1069db2"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_74_3.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_74_3.json",
+        "sha256": "c086bbca23d9e3463db1c075d83fe64755365121ebc2bef8102a56510d0abd0a"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/global_states_92_13.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_92_13.json",
+        "sha256": "8d6acebd65ec535fa9c347633017260d88e16cda9b1b49ac090da815702d78dc"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/independent_disk.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_disk.py",
+        "sha256": "f80756c0977ab66b1fbd48618c3ca5257407c67bff927b53de98a510e5ed1de7"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/independent_equality_series.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_equality_series.py",
+        "sha256": "2388f2cd5fbb5d52d91b7fe6a7e30cb9acd5f36b1a89e3247374bb7258c3469c"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/independent_equality_terminal.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_equality_terminal.py",
+        "sha256": "6bc0bf41e9415c95be224a7591125380aefd3fd16f91670e47b216dce2ea959a"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/independent_groups_fast.py",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_groups_fast.py",
+        "sha256": "f8f9a26e6aff90f1a83604b383486745fe065ce1f5620b4bc5a810e15b4f1ae7"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/independent_two_audit.py",
+        "action": "alias_existing_identical_payload",
+        "path": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_hour2_20260909/independent_two_audit.py",
+        "sha256": "5dfcde92f89a0cf33f79abd1d2b708be579e1cd6b2c426582c0781ca4def6cc5"
+      },
+      {
+        "logical": "work/v1/solo_grh_two_hours_20260910/rank_inventory.json",
+        "action": "alias_existing_identical_payload",
+        "path": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/rank_inventory.json",
+        "sha256": "9964766d07b48aeb7c758e1c8ce7643e107f9cd7b0e2dfb4b24234f0b9813eb1"
+      }
+    ],
+    "software": {
+      "SageMath": "10.9",
+      "PARI": "2.17.3",
+      "WSL_Python": "3.12.13",
+      "packaging_Python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "qualification": "The descent transcript checks validate exact arithmetic and bindings of retained Magma outputs; they do not submit new Magma jobs. The (61,14) local replay retains its eight center branches and does not alone constitute its complete closure proof."
+  },
+  "provenance_note": "The supplied package had intentionally edited historical text and path metadata, so it is not globally byte-identical to earlier archives. Only payloads needed to repair the checked proof bindings were restored; unrelated historical material was left unchanged. Exact source-archive-to-repaired-package changes are listed above.",
+  "reproduce": "Run python verify_package.py. For the seven legacy verifiers, use sage -python verify_package.py --certificates. See REPLAY_INDEX.json for the shared source staging and further arithmetic replay commands."
+}

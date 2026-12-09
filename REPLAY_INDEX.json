@@ -1,0 +1,88 @@
+{
+  "remaining_methods": "Their exact producers/inputs/outputs are retained under each method ARTIFACT_INDEX.json; the package does not duplicate them into a second replay tree.",
+  "repaired_relative_path_entrypoints": {
+    "01_CORE_585_CONCORDANT_CPM": "python 01_CORE_585_CONCORDANT_CPM/replay.py --check-only  # remove --check-only to recompute under Sage",
+    "02_QI_TRACE_RANK_ZERO": "python 02_QI_TRACE_RANK_ZERO/replay.py --check-only",
+    "05_NEGATIVE_BRANCH_GENUS2": "python 05_NEGATIVE_BRANCH_GENUS2/replay.py --check-only",
+    "16_ALGEBRAIC_8_DESCENT_89_40": "python 16_ALGEBRAIC_8_DESCENT_89_40/replay.py --check-only"
+  },
+  "schema": "perfect_cuboid_968_replay_index_v2",
+  "self_verifying_legacy_components": {
+    "06_BIELLIPTIC_QUADRATIC_CHABAUTY": [
+      "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/verify_99_28_closure.py",
+      "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_93_44_closure.py",
+      "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_87_40_B_closure.py",
+      "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/legacy_component/v11_21_63_to_55_CUMULATIVE_FULL_AUDITED/pc_frontier_rank0_v11_21_35_4_full_audited/verify_v11_21_certificates.py",
+      "06_BIELLIPTIC_QUADRATIC_CHABAUTY/artifacts/baseline_922_six/agent_computational_attack/verify_88_73_closure.py"
+    ],
+    "08_GAUSSIAN_MORDELL_WEIL_CRT": [
+      "08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_8_78_to_73_FULL_AUDITED/pc_frontier_rank0_v11_8_four_more_full_audited/verify_v11_8_certificates.py",
+      "08_GAUSSIAN_MORDELL_WEIL_CRT/artifacts/legacy_component/v11_10_67_to_66_FULL_AUDITED/pc_frontier_rank0_v11_10_seven_more_full_audited/verify_v11_10_certificates.py"
+    ]
+  },
+  "shared_sixcurve_replay": {
+    "command": "sage -python 00_COMMON/artifacts/baseline_842/890/reproduce_sixcurve_69.py",
+    "helper": "00_COMMON/artifacts/baseline_842/890/scan_remaining184_six_curves.py",
+    "methods": [
+      "03_CONCORDANT_ONO_RANK_ZERO",
+      "04_CPM_EXACT_RANK_ZERO",
+      "07_EUV_EXACT_RANK_ZERO"
+    ]
+  },
+  "software": [
+    "SageMath 10.9",
+    "PARI 2.17.3",
+    "Magma 2.29-10"
+  ],
+  "certificate_replay_command": "sage -python verify_package.py --certificates",
+  "shared_source_staging": {
+    "check": "python replay.py --check-only",
+    "prepare": "sage -python replay.py --stage ../968_replay",
+    "description": "Reconstructs the original source paths from the artifact map in a new directory. PROJECT_ROOT substitutions occur only in copied executable files and are recorded in STAGING_REPORT.json. Certificate JSON bytes remain unchanged. Use Sage Python for --run; on Windows invoke it within WSL with Linux-visible paths. Use a persistent directory for separate WSL invocations, or --stage and --run together in one invocation.",
+    "one_step_example": "sage -python replay.py --stage ../968_replay_h98 --run work/solo_audit_2228/h98_affine_fresh.sage",
+    "commands_from_prepared_directory": [
+      "sage -python work/solo_audit_2228/h98_affine_fresh.sage",
+      "sage -python work/v1/agents/generator_61/independent_hensel_6114_p19.py",
+      "sage -python work/v1/scripts/audit_higher_descent_transcripts.py --family EuV --lane agents/magma_priority_runs --out audit/euv_primary_replay.json",
+      "sage -python work/v1/scripts/audit_higher_descent_transcripts.py --family EuV --lane agents/lvalue_adversary/magma_euv35_replay --out audit/euv_independent_replay.json",
+      "sage -python work/v1/scripts/audit_higher_descent_transcripts_cpm.py --family CPM --lane agents/magma_priority_runs --out audit/cpm_primary_replay.json",
+      "sage -python work/v1/scripts/audit_higher_descent_transcripts_cpm.py --family CPM --lane agents/lvalue_adversary/magma_six_replay --out audit/cpm_independent_replay.json",
+      "sage -python work/v1/solo_grh_two_hours_20260910/fresh_replay.py --fresh ../968_fresh_ten"
+    ]
+  },
+  "staged_source_aliases": {
+    "work/v1/solo_grh_alt73_20260910/disk_sieve_73_64.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_alt73_20260910/disk_sieve_73_64.json",
+    "work/v1/solo_grh_alt73_20260910/global_states_73_64.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_alt73_20260910/global_states_73_64.json",
+    "work/v1/solo_grh_alt73_20260910/independent_two_audit.py": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_hour2_20260909/independent_two_audit.py",
+    "work/v1/solo_grh_two_hours_20260910/curve_component.py": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_two_hours_20260909/curve_component.py",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/disk_sieve.py",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_100_59.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_100_59.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_38_29.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_38_29.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_41_18.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_41_18.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_64_49.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_64_49.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_64_55.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_64_55.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_71_64.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_71_64.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_74_3.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_74_3.json",
+    "work/v1/solo_grh_two_hours_20260910/disk_sieve_92_13.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/disk_sieve_92_13.json",
+    "work/v1/solo_grh_two_hours_20260910/equality_general_series.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/equality_general_series.py",
+    "work/v1/solo_grh_two_hours_20260910/equality_general_sieve.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/equality_general_sieve.py",
+    "work/v1/solo_grh_two_hours_20260910/global_states_100_59.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_100_59.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_38_29.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_38_29.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_41_18.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_41_18.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_64_49.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_64_49.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_64_55.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_64_55.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_71_64.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_71_64.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_74_3.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_74_3.json",
+    "work/v1/solo_grh_two_hours_20260910/global_states_92_13.json": "00_COMMON/artifacts/final120/evidence/work/solo_grh_portable_20260910_v1/work/v1/solo_grh_two_hours_20260910/global_states_92_13.json",
+    "work/v1/solo_grh_two_hours_20260910/independent_disk.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_disk.py",
+    "work/v1/solo_grh_two_hours_20260910/independent_equality_series.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_equality_series.py",
+    "work/v1/solo_grh_two_hours_20260910/independent_equality_terminal.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_equality_terminal.py",
+    "work/v1/solo_grh_two_hours_20260910/independent_groups_fast.py": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/independent_groups_fast.py",
+    "work/v1/solo_grh_two_hours_20260910/independent_two_audit.py": "09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS/artifacts/final120/evidence/work/v1/solo_hour2_20260909/independent_two_audit.py",
+    "work/v1/solo_grh_two_hours_20260910/rank_inventory.json": "00_COMMON/artifacts/final120/evidence/work/v1/solo_grh_alt73_20260910/rank_inventory.json"
+  },
+  "deduplicated_storage": {
+    "expand": "python replay.py --expand ../968_expanded",
+    "direct_method_commands": "Run method-local entrypoints, shared_sixcurve_replay, and self_verifying_legacy_components from ../968_expanded. Root verify_package.py automatically expands a temporary layout, and root replay.py --stage resolves aliases directly."
+  }
+}

@@ -1,26 +1,68 @@
-# mathproj: perfect cuboid investigations
+This package contains exactly one top-level folder for each elimination method used in the final 968-fiber accounting, plus `00_COMMON/` for shared prerequisites and `proofs/` for the one proof file cited by exact path in the paper. All 968 fibers are unconditional. The theorem remains the bounded `m <= 100` residual-fiber result; this package does not claim global Perfect Cuboid nonexistence.
 
-Computational and written work on whether a perfect cuboid exists (integer edges, face
-diagonals and space diagonal). The question remains **open**; nothing here settles it.
+## Final method partition
 
-- `docs/00_prior_findings.md`: handoff summary from an earlier research chat (unverified).
-- `docs/01_verification_report.md`: independent re-check of those findings. **Start here for foundational verification.**
-- `docs/30_research_handoff.md`: **fresh-session handoff**; read this first for the current map, distinctions between the two genus-five curves, evidence levels, and prioritized next tasks. `docs/research_handoff.pdf` is the rendered copy.
-- `docs/20_status.md`: current mathematical state and global bottlenecks.
-- `docs/01_verification_report.md`: foundational funnel and independent verification report.
-- `docs/26_finite_length_routes.md`: detailed genus-five and master-fiber calculations, finite-length routes, corrections, and open gaps.
-- `docs/27_research_operating_system.md`: standing research protocol.
-- `docs/28_route_map.md` and `docs/02_literature.md`: literature/prior-art map.
-- `docs/29_quarter_triangle_external_audit.md`: congruent-number, quarter-triangle, and external Lean audit.
-- `docs/16_failure_modes_filter.md` and `docs/17_idea_ledger.md`: known failure mechanisms and research history.
-- `cuboid/`: Python library (arithmetic in Q(i) and its completions, local solvability,
-  Fermat layer, level-2 descent, mirror certificate).
-- `scripts/run_funnel.py`: full twist-class funnel; `results/funnel60.json` is its record
-  for c_j <= 60 (about 15 minutes).
-- `scripts/level8_centralizer.py`: exhaustive check of the level-8 step of the non-isogeny theorem.
-- `scripts/kummer8_symbolic.py`, `scripts/degree_one_curves.py`: symbolic checks.
-- `tests/`: `test_local.py` (local solver vs brute force), `test_points_consistency.py`
-  (every small point vs every layer).
+| Folder | Fibers | Method |
+|---|---:|---|
+| `01_CORE_585_CONCORDANT_CPM` | 585 | 585 core: whole-fiber concordant forms plus C± identity cross-covers |
+| `02_QI_TRACE_RANK_ZERO` | 96 | Q(i)-trace rank-zero argument |
+| `03_CONCORDANT_ONO_RANK_ZERO` | 93 | Exact concordant / Ono-type rank-zero argument |
+| `04_CPM_EXACT_RANK_ZERO` | 34 | C± exact rank-zero argument |
+| `05_NEGATIVE_BRANCH_GENUS2` | 12 | Negative-branch genus-two companion argument |
+| `06_BIELLIPTIC_QUADRATIC_CHABAUTY` | 15 | Bielliptic quadratic-Chabauty / Mordell-Weil sieve argument |
+| `07_EUV_EXACT_RANK_ZERO` | 1 | EuV exact rank-zero argument |
+| `08_GAUSSIAN_MORDELL_WEIL_CRT` | 12 | Isogeny-aware Gaussian Mordell-Weil and exact CRT argument |
+| `09_CORRELATED_PADIC_HEIGHT_KUMMER_VARIANTS` | 44 | Correlated p-adic height/Kummer variants for the former open fibers |
+| `10_POSITIVE_THREE_SQUARE_ALGEBRAIC` | 2 | Positive-three-square algebraic rank-zero target |
+| `11_EUV_HIGHER_2_ISOGENY_DESCENT` | 35 | EuV higher 2-isogeny descent |
+| `12_EUW_CENTRAL_LVALUE_RANK_ZERO` | 23 | EUW rigorous central L-value enclosure and rank-zero theorem |
+| `13_CPM_HIGHER_DESCENT_CM` | 6 | C± higher descent plus full-five / CM infinity bridge |
+| `14_RANK_ONE_HEIGHT_KUMMER` | 8 | Rank-one height/Kummer sieve |
+| `15_TWO_PRIMARY_2ADIC_71_64` | 1 | Exact 2-primary projection at 2 for (71,64) |
+| `16_ALGEBRAIC_8_DESCENT_89_40` | 1 | Full algebraic 8-descent for (89,40) |
 
-Requirements: PARI/GP + cypari2, eclib (`mwrank`), SymPy. Run with `PYTHONPATH=.`.
-The Lean/Mathlib project scaffold (`Mathproj/`) is unchanged.
+Total: **968**.
+
+## Navigation
+
+Each method folder contains:
+
+- `METHOD.json` — concise method description, count and dependencies;
+- `fibers.csv` — the exact disjoint fibers assigned to that method;
+- `ARTIFACT_INDEX.json` — every retained source/input/output/certificate in the folder, with SHA256 and original path;
+- `PROOF.txt` when additional human proof notes are needed beyond the paper itself;
+- `artifacts/` — the exact decisive computational material, preserving enough original subtree structure for replay.
+
+Identical certificate/source payloads are stored only once. `ALIASES.json` maps their original logical paths to the retained physical files or exact byte slices. Artifact indexes describe this logical layout. The root verifier checks physical integrity and aliases, then temporarily reconstructs the original layout outside this folder. For direct method-local replay commands, first run `python replay.py --expand ../968_expanded` and run those commands inside `../968_expanded`. Shared-source staging via root `replay.py --stage` resolves aliases directly. Mathematical evidence and the fiber ledger are unchanged.
+
+## Global indexes
+
+- `FIBER_METHOD_INDEX.json` / `.csv`: one row for every one of the 968 fibers, assigned to exactly one final method.
+- `SOURCE_ARTIFACT_MAP.json`: maps retained artifacts to their source paths and SHA256 hashes.
+- `STATUS.json`: final theorem scope and method counts.
+- `MANIFEST_SHA256.json`: SHA256 of every physical delivered file except the manifest itself; `ALIASES.json` preserves the original logical paths.
+- `REPLAY_INDEX.json`: canonical replay entrypoints, including wrappers for the few historical producers whose relative paths changed during reorganization.
+
+## Verification
+
+Run:
+
+```bash
+python verify_package.py
+```
+
+The verifier checks the package manifest, all 968 unique fibers, the exact method counts, method-local fiber indexes, the exact paper-cited all-order proof path, and every artifact hash in `SOURCE_ARTIFACT_MAP.json`.
+
+For heavy from-source arithmetic replay, use `REPLAY_INDEX.json` together with the producer scripts and exact saved inputs in the expanded method folder. SageMath 10.9, PARI 2.17.3 and Magma 2.29-10 (https://magma.maths.usyd.edu.au/calc/) are the recorded software versions. The inherited Gaussian/CRT and bielliptic-QC components retain their own verifier scripts inside their method folders.
+
+## Minimal repair and replay
+
+Run `python verify_package.py` for hashes, sizes, accounting and internal
+certificate bindings; use `sage -python verify_package.py --certificates` for
+all listed legacy certificate checks. `replay.py` reconstructs shared source
+paths in a new directory; exact commands are in `REPLAY_INDEX.json`. On Windows,
+run Sage commands inside WSL with Linux-visible paths. Historical path strings
+inside restored certificates are provenance metadata, not required user folders.
+`REPAIR_REPORT.json` records the minimal changes and validation; fiber statuses
+and the method partition are unchanged. These repairs are not a new reproof of
+all 968 fibers.
