@@ -23,7 +23,7 @@ g = (
 Xmap = 2*k*(y+k+6*(r-1))/(r-1)**2
 
 # Identity controlling the sign of X+4k.
-assert sp.factor(L**2-D) == 4*(4-k)*(1-r)**2*(1+r)
+assert sp.factor(L**2-D-4*(4-k)*(1-r)**2*(1+r)) == 0
 assert sp.factor(Xmap+4*k - 2*k*(y-L)/(1-r)**2) == 0
 
 # The shifted cubic is strictly positive for z >= 0 and 0 < k < k_* < 2/25.
