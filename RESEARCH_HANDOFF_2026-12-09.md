@@ -967,3 +967,16 @@ Priority update: formalize this rational-root criterion first; only return to th
 
 
 Formal API check: the target Lean source has natDegree_mem_lookupSums; Mathlib has Polynomial.dvd_iff_isRoot, Polynomial.monic_X_sub_C, and Polynomial.exists_integer_of_is_root_of_monic. Thus the core local proof is to take X - C t as the monic degree-one divisor of a root and apply natDegree_mem_lookupSums. A rational root is first converted to an integer root by the integral-root theorem. A concrete uncompiled proof skeleton is in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
+
+
+## §43. Why no fixed finite-prime root sieve can finish
+
+A further exact construction is documented in [FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md](FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md).
+
+For any finite set of primes S, choose N>4 divisible by every p in S and set
+(a,b,u,t)=(N,N+3,N+4,2N). Then gcd(a,b,u)=1; the parameters are positive, distinct and non-exceptional; t>a,b,u; and
+((a+t)(b+t)-2t²)=N²+9N>0. For each p in S, (a,b,u,t)≡(0,3,4,0) mod p, so P_{a,b,u}(t)≡P_{0,3,4}(0)=0 mod p. Yet exact expansion gives
+
+P_{N,N+3,N+4}(2N)=N⁴(5625N⁸+43500N⁷+152750N⁶+195980N⁵+207041N⁴+118992N³+299232N²+435456N+186624)>0.
+
+Thus even a *common integer candidate root* can satisfy every root-mod-p test in any preselected finite prime set, as well as Sharipov's elementary inequalities and gcd condition, without being an actual root. This is a precise obstruction to finishing by merely adding more fixed primes. It does not undermine the sieve's value as a necessary filter; it says the next step must use additional global arithmetic, such as the full parametrization identities, root-height constraints, or descent.
