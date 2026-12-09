@@ -1186,3 +1186,7 @@ H_y^2\mid x^2-z^2,\qquad
 H_z^2\mid x^2+y^2.
 \]
 This follows from (h_1\mid s), hence (h_1^2\mid S), and subtracting the square of the coordinate divisible by the relevant prime power. It gives simultaneous divisibility constraints on the three factors of (R), but no contradiction has yet been extracted.
+
+
+### Notation clarification
+The factors previously denoted (H_x,H_y,H_z) in the coordinate-difference corollary are renamed (D_x,D_y,D_z). They are ordinary positive-integer prime-support factors, not generalized harmonic numbers. Accordingly, the divisibilities are (D_x^2\mid y^2-z^2), (D_y^2\mid x^2-z^2), and (D_z^2\mid x^2+y^2). The dedicated note has been corrected to use only (D_x,D_y,D_z).
