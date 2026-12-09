@@ -1,3 +1,7 @@
+> **Correction — 2026-12-09:** The sign-only all-odd conclusion in §4 of this historical note uses the wrong coordinate conversion and is superseded. In the positive-coordinate model \(F(Q)=U_E-G(Q)\), the correct Kummer first-coordinate filter allows only \(O\) or \(T=(N,0)\) for every odd-index set. The \(O\) target is now excluded for the all-odd pattern by [ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md](ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md); the remaining all-odd target is \(T\), analyzed in [RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md](RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md). For the corrected full parity table, use [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md). This warning supersedes the obsolete sign-filter sentences below.
+
+---
+
 # Rank-two and Kummer research note — 2026-12-09
 
 ## 1. Newly located formalization and its scope
