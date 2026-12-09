@@ -348,3 +348,98 @@ An odd 2-adic square is 1 mod 8, so every Q_2-point with odd z must satisfy
 Conversely, if z is any odd integer congruent to 5 mod 8, the product is 1 mod 8 and hence is a square in Q_2, so this gives a Q_2-point. Its Kummer class is (5,5,1) in the shifted-root coordinate order (z,z+4*V^2,z+4*U^2).
 
 This is only one class and one necessary condition. The full local Kummer image at 2 has dimension 3 and still needs to be computed, with separate treatment of even z and the cases v_2(V)=1 versus v_2(V)>=2. Do not treat this preliminary congruence as a complete 2-adic descent.
+
+
+## 15. Complete explicit 2-adic Kummer image
+
+This completes the local Kummer calculation at the remaining bad prime 2.
+
+Let q=v_2(V)>=1, U odd, d=U^2-V^2. Translate x=e1+z, so
+
+    E: y^2 = z*(z+4*V^2)*(z+4*U^2).
+
+Use squareclass triples in the coordinate order (z,z+4*V^2,z+4*U^2), with odd 2-adic unit classes represented by residues 1,3,5,7 mod 8. The Kummer class of T2=(-2*V^2,0) is
+
+    T = (-1,d,d).
+
+Since U is odd:
+- if q=1, d=U^2-V^2 = 5 mod 8, so T=(7,5,5);
+- if q>=2, d=1 mod 8, so T=(7,1,1).
+
+Two further classes come from explicit local points.
+
+First, z=5 gives a Q_2-point, because
+
+    z = 5 mod 8,
+    z+4*V^2 = 5 mod 8,
+    z+4*U^2 = 1 mod 8.
+
+The product is an odd 2-adic unit congruent to 1 mod 8, hence a square. Its Kummer class is
+
+    C = (5,5,1).
+
+For the third class, distinguish the two possible valuation regimes.
+
+### Case q=1
+
+Take
+
+    z = 4*(20-U^2).
+
+Then
+
+    z = 4*(20-U^2),
+    z+4*V^2 = 4*(20-d),
+    z+4*U^2 = 80.
+
+The three squareclasses are respectively 3, 7, 5 modulo 8, so
+
+    D = (3,7,5).
+
+To verify that this is a point, the product is
+
+    z*(z+4*V^2)*(z+4*U^2)
+      = 64*20*(20-U^2)*(20-d).
+
+The odd unit factor has residue 5*3*7 = 105 = 1 mod 8, while 64*20 has even valuation. Thus the product is a square in Q_2.
+
+### Case q>=2
+
+Take
+
+    z = 4*(16-U^2).
+
+Then
+
+    z = 4*(16-U^2),
+    z+4*V^2 = 4*(16-d),
+    z+4*U^2 = 64,
+
+so the Kummer class is
+
+    D = (7,7,1).
+
+The product is
+
+    64*16*(16-U^2)*(16-d).
+The two odd factors are both 7 mod 8, so their product is 1 mod 8; the remaining factor 64*16 is a square. Hence this is a Q_2-point.
+
+### Completeness
+
+For q=1 the three classes are
+
+    T=(7,5,5), C=(5,5,1), D=(3,7,5).
+
+For q>=2 they are
+
+    T=(7,1,1), C=(5,5,1), D=(7,7,1).
+
+In either case they are independent in the product of the three Q_2 squareclass groups (direct multiplication gives eight distinct combinations).
+
+Since E[2] is constant over Q_2, H^1(Q_2,E[2]) has dimension 6 over F_2: each of the two independent coordinates is a class in Q_2^*/Q_2^{*2}, which has dimension 3. The local Tate pairing induced by the Weil pairing is nondegenerate, and the Kummer image E(Q_2)/2E(Q_2) is its own orthogonal complement. Therefore its dimension is 3. The three explicit independent classes above consequently form the **entire** local Kummer image.
+
+Thus, for every admissible coprime opposite-parity (m,n), the full local Kummer image is now explicitly determined at 2 as well as at every odd prime dividing the discriminant.
+
+Caution: this is only the local part of the global 2-descent. The global Selmer group still requires assembling compatible global squareclasses supported on the finite bad-prime set, and imposing the real local condition. It remains to compute that global group and test the t^2-square lifting condition. This result alone does not exclude any master-hit fiber.
+
+For the standard local-duality background, see Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, especially the discussion of Tate local duality and Selmer local conditions: https://math.mit.edu/~poonen/f01/weakmw.pdf.
