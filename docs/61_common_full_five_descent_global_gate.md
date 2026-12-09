@@ -73,7 +73,8 @@ The companion proof and package need to answer:
 - **Source-stated:** the full-five 2-descent is asserted for every one of the 968 fibers and yields only the rank-three degenerate subgroup; two relevant covering classes remain after signs.
 - **Source-stated:** the 585, 263, 120 partition and the final arithmetic count \(848+46+74=968\).
 - **Independently checked in this audit:** the paper's logical architecture makes the full-five reduction a common prerequisite to all later fiber methods; the finite set \(\mathcal P_{100}\) defined in §1 has cardinality 2040 (direct exact enumeration).
-- **Not independently checked:** the 968 complement identifiers, any full-five Selmer computation, the three generators, the local conditions, or the row-by-row descent certificates.
+- **Independently checked in docs/62:** the 968 complement identifiers and their exact cardinality from Peschmann's public scan data.
+- **Not independently checked:** any full-five Selmer computation, the three generators, the local conditions, or the row-by-row descent certificates.
 - **Not claimed:** a defect, counterexample, or failure of the descent.
 
 ## Next action and stopping rule
