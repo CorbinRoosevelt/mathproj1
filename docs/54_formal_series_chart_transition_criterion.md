@@ -72,6 +72,34 @@ A branch substitution of the form \(T=u^e h(u)\) preserves a bound already prove
 
 This criterion therefore does not verify any specific Cipollini chart by itself. It identifies exactly which chart records must be inspected and prevents a false inference from one chart to another.
 
+## Adversarial refinement: centres divisible by p
+
+The blanket warning above can be sharpened. Suppose \(p\ge11\), \(b\in p\mathbb Z_p\), and
+\[
+\phi(u)=b+\psi(u),\qquad \psi(u)\in u\mathbb Z_p[[u]].
+\]
+Then \(f(\phi(u))=\sum b_Nu^N\) is coefficientwise convergent and
+\[
+v_p(b_N)\ge -c-1-2\lfloor\log_p(N+1)\rfloor.
+\]
+If \(b\in p^2\mathbb Z_p\), the original bound with \(-c\) is preserved.
+
+**Proof.** In degree \(N\), expand
+\[
+\phi(u)^n=\sum_{k=0}^{\min(n,N)}\binom nk b^{n-k}\psi(u)^k.
+\]
+Each coefficient of \(\psi^k\) is integral. For \(n\le N\), the original bound suffices. For \(n=N+d>N\), we have \(n-k\ge d\), so every summand has valuation at least
+\[
+d-c-2\lfloor\log_p(N+d+1)\rfloor.
+\]
+Write \(\Delta=\lfloor\log_p(N+d+1)\rfloor-\lfloor\log_p(N+1)\rfloor\). It counts powers \(p^j\) in an interval of length \(d\); consecutive such thresholds are separated by at least \(p-1\), hence
+\[
+\Delta\le\lfloor d/(p-1)\rfloor+1,\qquad 2\Delta\le d+1\quad(p\ge11).
+\]
+This proves the one-unit-loss bound. If \(v_p(b)\ge2\), the constant factor contributes at least \(2d\), and \(2\Delta\le2d\), so there is no loss. In either case the lower bound tends to \(+\infty\) as \(n\to\infty\), giving coefficientwise convergence.
+
+**Audit consequence.** A chart centered at \(b\in p\mathbb Z_p\) need not be treated like a unit-centered chart: its translated expansion is controlled, with at most one extra unit of coefficient loss (or none for \(b\in p^2\mathbb Z_p\)). A unit center still requires an independent centered expansion. This refinement is elementary and not a new theorem; it tightens the chart checklist.
+
 ## Status
 
 - **Classification:** elementary reusable audit criterion; not a new theorem.
