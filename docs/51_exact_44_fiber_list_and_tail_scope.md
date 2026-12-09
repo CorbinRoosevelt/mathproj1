@@ -11,13 +11,15 @@ Date: 2026-12-08
 
 ## Exact primary-source extraction
 
-The paper says that among the final 120 fibers, 46 are handled first; 44 use variants of Proposition 5, and two (80,33), (94,93) use a purely algebraic higher 2-isogeny rank-zero target. The 44 Proposition-5-variant fibers are:
+The paper says that among the final 120 fibers, 46 are handled first; 44 use variants of Proposition 5, and two (80,33), (94,93) use a purely algebraic higher 2-isogeny rank-zero target. The 46 fibers in the displayed list are:
 
 (28,27), (40,1), (43,8), (43,42), (48,25), (48,29), (49,48), (53,30), (61,14), (62,61),
 (63,22), (64,7), (64,39), (65,12), (65,34), (67,12), (67,20), (67,66), (70,19), (72,37),
 (73,14), (76,29), (79,12), (79,58), (80,33), (81,10), (83,36), (83,54), (83,58), (83,70),
 (84,47), (85,66), (86,19), (87,28), (88,43), (91,72), (92,21), (92,47), (94,93), (95,12),
 (95,72), (96,89), (97,20), (97,24), (97,68), (98,81).
+
+Remove (80,33) and (94,93): those two are explicitly assigned to the purely algebraic higher 2-isogeny rank-zero method, leaving exactly 44 Proposition-5 variants.
 
 The paper describes heterogeneous variants: three rank-one quotients, direct calculations on the genus-five curve, the genus-three/CM bridge, and extra square/component/Kummer conditions. It does not say all 44 use one identical rho-function or one identical chart family.
 
@@ -34,7 +36,7 @@ The paper nevertheless states the coefficient estimate on every accepted chart a
 
 ## Revised audit matrix
 
-For each of the 44 fibers record:
+For each of the 44 Proposition-5 fibers (not the two algebraic rows) record:
 1. Proposition-5 variant actually used;
 2. whether a p-adic rho-series is evaluated at all;
 3. if yes, exact rho expression, quotient curves, prime(s), chart families, center types, and rescaling;
