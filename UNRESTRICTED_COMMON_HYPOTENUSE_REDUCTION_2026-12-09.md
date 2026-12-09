@@ -317,3 +317,45 @@ The Lean source is a machine-checkable proof artifact, but this project has not 
 - [PrimeSupport.lean](https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/PrimeSupport.lean), which gives a complete local prime-support classification for the seven lengths.
 
 These restrictions still do not solve the global problem: they constrain the prime support of individual lengths, but do not yet force incompatible supports across all six Pythagorean relations.
+
+
+## 12. The 2-adic signature of the three even common-hypotenuse legs
+
+Relabel the primitive cuboid so that \(x,y\) are even and \(z\) is odd. Then \(w\) is even, while \(u,v,D\) are odd, and the three even legs of the common-hypotenuse triples
+\[
+(x,u,D),\qquad (y,v,D),\qquad (z,w,D)
+\]
+are exactly \(x,y,w\). They satisfy the internal Pythagorean relation
+\[
+x^2+y^2=w^2.
+\]
+
+For any positive integers \(X,Y,Z\) with \(X^2+Y^2=Z^2\), put \(a=v_2(X)\), \(b=v_2(Y)\), and suppose \(a\leq b\). Then
+\[
+\boxed{b\geq a+2,\qquad v_2(Z)=a.}
+\]
+Indeed, if \(b=a\), division by \(2^{2a}\) gives two odd squares whose sum is \(2\pmod 8\), impossible for a square. If \(b=a+1\), the reduced sum is \(1+4\pmod 8\), also impossible. Thus \(b\geq a+2\); after division by \(2^{2a}\), the sum is \(1\pmod 8\), so the reduced hypotenuse is odd and \(v_2(Z)=a\).
+
+Applying this to \(x^2+y^2=w^2\) yields the exact pattern
+\[
+\boxed{\{v_2(x),v_2(y),v_2(w)\}=\{r,r,s\},\quad s\geq r+2,}
+\]
+where the two entries equal to \(r\) are one of the edges and the face diagonal \(w\). In particular, it is not possible for the two even edges to have equal 2-adic valuation.
+
+This translates directly into the Euclidean parameters of §4. Since \(D,h_x,h_y,h_z\) are odd and
+\[
+x/h_x=2m_1n_1,\quad y/h_y=2m_2n_2,\quad w/h_z=2m_3n_3,
+\]
+we have
+\[
+\boxed{\{v_2(m_1n_1),v_2(m_2n_2),v_2(m_3n_3)\}
+=\{q,q,r'\},\quad r'\geq q+2.}
+\]
+More precisely, if \(v_2(x)<v_2(y)\), then
+\[
+v_2(m_1n_1)=v_2(m_3n_3),\qquad
+v_2(m_2n_2)\geq v_2(m_1n_1)+2,
+\]
+and the symmetric statement holds if \(v_2(y)<v_2(x)\). Because each Euclid pair is coprime and of opposite parity, the valuation of its product is exactly the valuation of its unique even member.
+
+This is an unrestricted necessary condition on the three Euclid pairs. It is a genuine constraint on the full parameterization, but it does not by itself force a contradiction: the three even parameters can have precisely this valuation pattern. It is useful as a first gate before attempting odd-prime compatibility or a global descent. A closely related valuation gate is used in the recent fixed-factorization analysis of \(D=p^2q\), but the lemma above requires no factorization hypothesis on \(D\).
