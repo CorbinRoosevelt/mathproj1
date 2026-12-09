@@ -4,7 +4,7 @@ Last updated: 2026-12-08
 Canonical repository: https://github.com/CorbinRoosevelt/mathproj1
 Working branch: ccr-92cf07cd-v02ct4
 Latest handoff content commit: 05ea6cdcdf86ea980fbd691f0974f2966e6c576a
-Latest research update: 7ff499117fe622d798f6ca84d2f12218211c8f89
+Latest research update: 1eff44aaec51ba35d420fb94b8bd6d5fe8334b98
 Primary subject repository: https://github.com/mrricky22/968-fibers
 Primary paper: Cipollini, arXiv:2609.14526v1
 Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/210328/source0.tex
@@ -12,7 +12,7 @@ Pinned native-TeX mirror: https://github.com/AlexenderSokolov/cross-theory-forma
 ## Read this first in every new conversation
 1. Read this file.
 2. Read docs/46_standing_novelty_gate_and_ledger.md before proposing a research task.
-3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, and docs/55 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, and standing research discipline.
+3. Read docs/39, docs/40, docs/49, docs/50, docs/51, docs/52, docs/53, docs/54, docs/55, and docs/56 for proof intake, structural checks, scope, independent Lean overlap, corrected 44-fiber list, family-level tail dependency, accepted-chart qualification, formal-series chart-transition criterion, standing research discipline, and the applied chart-family burden matrix.
 4. Check the current branch head before writing. This SHA is a checkpoint, not a guarantee that no later commits exist.
 5. Do not ask the user to resend the proof summary or independent_omega_38_29.json data. Both were supplied in this conversation and are summarized below.
 6. Never infer that a file was independently opened merely because its contents were summarized by the user.
@@ -59,6 +59,7 @@ The exact displayed 46-fiber list and corrected removal of (80,33),(94,93) are i
 docs/53_accepted_chart_scope_and_variant_mapping.md
 docs/54_formal_series_chart_transition_criterion.md
 docs/55_standing_research_discipline.md
+docs/56_chart_family_burden_matrix.md
 docs/52_primary_source_tail_dependency_52_cases.md. Earlier wording accidentally called the 46 displayed rows 44; corrected in commit 4ebe6b6497906e2e45f7dc64fb0bdef22470026c.
 The direct source audit in docs/52_primary_source_tail_dependency_52_cases.md establishes the family-level dependency: the Proposition-5 terminal disk argument uses the all-order tail estimate, and the paper assigns 44 rows to variants of that principle, in addition to eight separate rank-one height/Kummer cases. Do not describe these as 52 identical applications or claim row-level chart coverage is independently verified. docs/53_accepted_chart_scope_and_variant_mapping.md records the exact limitation: the generic rho formula is stated for two rank-one quotients, while the 44 variants are heterogeneous and the paper body does not map each row to its rho/chart transformations. Companion proof inspection is required to close this uniformity question.
 
