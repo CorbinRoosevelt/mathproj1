@@ -857,7 +857,7 @@ The aiXiv perfect-cuboid index (https://aixiv.online/problems/perfect-cuboid-pro
 - 2612.00435 mod-77 family for the third cuboid polynomial;
 - 2611.01009 excluding 54 of 76 factorisation degree patterns;
 - 2610.25319 Asiryan's rank-one Chabauty proof of the second cuboid conjecture.
-The attempted Paulsen–West rank≥2 proof has a counterexample to its key torsion-translation step and must not be used.
+The original Paulsen–West proof's torsion-translation step is invalid, but Asiryan arXiv:2610.10643 repairs the argument and proves the rank≥2 obstruction by a different division-polynomial / primitive-divisor route. Retain the rank≥2 conclusion as a necessary condition; do not reuse the original proof.
 
 ## §32. Immediate next tasks
 
@@ -866,3 +866,16 @@ The attempted Paulsen–West rank≥2 proof has a counterexample to its key tors
 3. Audit the genus-3 distinguished cover in EgbertRijke's archive for uniformity and exceptional loci.
 4. Audit the nkc local 2-Selmer computation; find a true uniform rank argument rather than extrapolating from finite specialisations.
 5. Work on the positive-square root gap in Sharipov's third polynomial, not the already-handled negative-square/type-A branch.
+
+
+## §33. AMRAL PC–NTC archive and Sharipov third-polynomial target
+
+A second AMRAL line, PC–NTC, contains 64 rounds R01–R63 dated 2026-11-23 through 2026-12-06. The archive explicitly says it has not rerun them, most code is not public, and the status labels are inferred rather than reviewed. Preserve the title-level method index (Gaussian p^2q/p^3q, five elliptic quotients, 2-isogeny/Cassels pairings, quadratic-field descent, Chabauty, quotient projections, height rigidity, torsion translation, higher 2-adic descent) as leads only. See audit §15.
+
+Asiryan arXiv:2611.10012 gives a uniform normal form for the third degree-12 cuboid polynomial and excludes 54/76 nontrivial complete factorisation patterns, leaving 22 necessary patterns. This is now the most concrete finite target on the Sharipov third-conjecture route. See audit §16 and https://arxiv.org/abs/2611.10012.
+
+Correction to the earlier rank-condition note: Paulsen–West's original torsion-translation step has a gap, but Asiryan arXiv:2610.10643 proves the rank≥2 obstruction by a different argument using division polynomials and Ingram's primitive-divisor theorem. This remains a useful global necessary condition, not a nonexistence theorem. See audit §17 and https://arxiv.org/abs/2610.10643.
+
+## §34. Immediate third-polynomial work
+
+Map the 22 retained degree patterns from arXiv:2611.10012 against yachi's residue classes and the mod-77 family. For each retained pattern, identify which even factor or reflected pair would have to exist, then derive a genus-one/genus-two quotient or local obstruction. Do not spend more time on the 54 already-excluded patterns unless checking a dependency.
