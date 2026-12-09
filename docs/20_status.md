@@ -267,3 +267,6 @@ This is a genuine all-order derivation conditional on the remaining exact arithm
 
 
 The finite support is even smaller than the point counts alone suggest: at \(p=11\), every affine residue point has \(T=0\); at \(p=13\), the only affine \(T\)-coordinates are \(0,\pm2\), with the latter exactly the two \(W\)-branch values. Thus the finite residue disks to check are eight \(T=0\) disks at 11, and eight \(T=0\) plus eight \(W\)-branch points at 13. No generic finite \(T\)-disk occurs. The checker asserts this support explicitly.
+
+
+The local chart geometry has now been made explicit in docs/34: at \(T=0\), use \(T\) and the three binomial square-root expansions; at the two \(p=13\) \(W\)-branch disks, use \(s=y_W\), with \(P_{UV}\) ramified of order 2 and \(P_{UW}\) unramified; at infinity, use \(z=1/T\). The formal-log coefficient argument also explicitly handles the nonzero constant term on a finite disk: it lies in \(p\mathbb Z_p\), so the same squared-log bound follows. The finite/branch coefficient proof is therefore reduced to the exact scalar and normalization checks, not further chart discovery.
