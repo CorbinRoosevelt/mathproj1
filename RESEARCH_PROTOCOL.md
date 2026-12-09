@@ -1,6 +1,6 @@
 # Research protocol for the perfect-cuboid project
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Date:** 2026-12-09  
 **Working branch:** `research/internet-update-2026-12-09`  
 **Purpose:** prevent narrow-result drift, repeated dead ends, overclaiming, and unverified mathematics.
@@ -131,11 +131,17 @@ Avoid spending a long session refining a narrow branch while a more global branc
 
 ## 9. Current priority arbitration
 
-The README's unrestricted common-hypotenuse line has the best current coverage because it retains all three face triples and their nontrivial scale factors. It is therefore the default global attack. Its immediate bottleneck is the compatibility of the three Euclidean parameter pairs across the three cross-face Pythagorean equations, including the equal-valuation and residual-factor cases.
+Do not choose the next line by reading one headline or by continuing the most recent conversation thread. Reconcile the README, latest handoff sections, active mathematical notes, and prior-art audit. An exact unrestricted reformulation is not automatically the best research target if the same mechanism is already developed elsewhere.
 
-The rank-two Kummer program remains a separate high-value line, but it must carry all seven parity patterns and both Kummer targets without assuming the generated subgroup has rank exactly two. Generated rank three remains a distinct open case. The third-polynomial modular sieve is a necessary filter only; the finite-prime limitation already recorded in handoff §43 rules out treating further fixed-prime accumulation as a complete strategy. The quarter-triangle route is conditional and should not displace the unrestricted line unless it yields a global prime-support contradiction.
+**Current primary line: the three-parameter product-only reduction** in `Kantharr/PerfectCuboidResearch`, as audited in `GITHUB_LANDSCAPE_AUDIT_2026-12-09.md` §§2–2.4 and `RESEARCH_HANDOFF_2026-12-09.md` §27. The Lean source gives a normal form and exact converse: after the proved quartic exclusion of (y^2=xz), every hypothetical cuboid lies in the product-only branch (x>y>z>0), odd primitive, (R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2), (Q>0), with the branch equation and the explicit no-bad-prime condition. This is an exhaustive global reduction if the source theorems are correct; our audit is source-level and has not independently built the external Lean project. The bottleneck is the remaining product-only square-radicand family, especially the simultaneous square conditions arising from (m_1=m/\gcd(m,\kappa)) and (e=S/(m_1-\kappa/\gcd(m,\kappa))), together with no-bad-prime.
 
-This priority is a working choice, not a theorem. Reassess it only after a concrete result changes the coverage or leverage.
+**Paused supporting line: unrestricted common-hypotenuse/Gaussian-state reduction.** It is a valid unrestricted equivalence and retains nonprimitive face triples, but the direct literature audit in `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` §§16–17 finds substantial prior-art overlap with the AMRAL (p^2q) orbit programme. Do not extend its general Gaussian-state or basic 2-adic machinery. Resume only to resolve a named open orbit or prove a factorization-uniform theorem not already in that programme.
+
+**Parallel line: congruent-number compatibility surface.** Keep generated rank two and rank three separate. Rank-two Kummer work must cover all seven nonzero parity patterns and both allowed targets; it cannot silently assume rank exactly two. The rank-three intersection problem remains open.
+
+The third-polynomial fixed-prime sieve is a necessary filter only; handoff §43 proves that no preselected finite set of root-mod-prime tests can finish it. The quarter-triangle route is conditional. The fixed-fiber/Selmer work is supporting, not a global substitute. Do not work on the 968-fiber package unless explicitly requested.
+
+This priority is a working choice based on global coverage, a concrete residual arithmetic target, and prior-art overlap—not a theorem that this route is easiest or will succeed. Reassess it when an audited result changes the balance.
 
 ## 10. Session-end checklist
 
