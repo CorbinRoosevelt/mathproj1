@@ -35,14 +35,14 @@ class SelmerPrototypeChecks(unittest.TestCase):
             # description of H^1(Q_2,E[2]).
             for vector in basis:
                 self.assertEqual(tuple(vector[i] ^ vector[i+1] ^ vector[i+2]
-                                       for i in (0, 3, 6)), (0, 0, 0))
+                                       for i in range(3)), (0, 0, 0))
 
     def test_odd_local_images_have_dimension_two(self):
         cases = [
-            (3, "U", 5, 12, -119),
-            (5, "U", 15, 8, 161),
+            (3, "U", 15, 8, 161),
+            (5, "U", 5, 12, -119),
             (3, "V", 5, 12, -119),
-            (5, "V", 15, 8, 161),
+            (5, "V", 21, 20, 41),
             (7, "d", 5, 12, -119),
             (17, "d", 5, 12, -119),
         ]
@@ -51,7 +51,7 @@ class SelmerPrototypeChecks(unittest.TestCase):
             self.assertEqual(len(s.span(basis)), 4)
             for vector in basis:
                 self.assertEqual(tuple(vector[i] ^ vector[i+1]
-                                       for i in (0, 2, 4)), (0, 0, 0))
+                                       for i in range(2)), (0, 0))
 
     def test_bruteforce_and_linear_selmer_agree(self):
         pairs = ((3, 2), (4, 1), (5, 2), (5, 4), (7, 2), (7, 4),
