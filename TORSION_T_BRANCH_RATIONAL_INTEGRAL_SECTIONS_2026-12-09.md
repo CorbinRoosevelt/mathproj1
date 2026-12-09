@@ -98,11 +98,7 @@ Consequently, **every \(\mathbb Q\)-coefficient integral section in this bounded
 
 Butler--Elsenhans prove that the algebraic-coefficient integral sections in this bounded family generate \(E(\overline{\mathbb Q}(k))\). The calculation above classifies only the rational-coefficient members of that finite set. It shows that no second independent generator is itself represented by a rational-coefficient integral section.
 
-It does not yet prove
-\[
-\operatorname{rank}E(\mathbb Q(k))=1.
-\]
-A Galois-invariant combination of non-rational integral sections could be a rational point without itself being one of the rational-coefficient integral sections. To determine the arithmetic rank, we still need the Galois action on the geometric Mordell--Weil lattice (equivalently, its fixed subspace after tensoring with \(\mathbb Q\)). The prepared Magma runner in this branch is intended to compute that action. It has not yet been executed.
+It does not by itself prove the arithmetic rank, because a Galois-invariant combination of non-rational integral sections could be rational without itself being a rational-coefficient integral section. That remaining issue has now been settled by an explicit \(\mathbb Q(i)(k)\)-section and its complex-conjugation action; see `TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md`. The resulting generic arithmetic rank is exactly one.
 
 ## 5. Literature
 
