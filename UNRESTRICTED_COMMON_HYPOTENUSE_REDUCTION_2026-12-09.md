@@ -422,3 +422,45 @@ all quadratic residues. Thus the four square conditions are compatible modulo 13
 For comparison, exact enumeration gives 18 admissible unordered triples modulo 13, and the displayed one is among the nine with all entries nonzero. Modulo 17 there are 45 admissible unordered triples, including \((1,1,15)\), also with no zero entry. These examples show why continuing the prime scan is not a promising route to a global theorem: already at 13 the local obstruction disappears, and it does not reappear at 17.
 
 **Research decision:** do not spend further effort extending the one-prime quadratic-residue scan. It has recovered known small-prime divisibility constraints, but the local conditions quickly admit nonzero edge-square residues. To make progress, a future modular argument must couple different primes or incorporate stronger information (for example, the exact gcd/valuation structure of the three Pythagorean triples); another larger finite list of primes would not be meaningful progress.
+
+
+## 15. Cross-face sign compatibility at a prime supported on one edge
+
+The Gaussian encoding in §10 can be tested against the cross-face equations locally. Fix an odd prime \(p\mid h_x\), and write \(e=v_p(D)\), \(\delta=v_p(h_x)\). Pairwise coprimality gives \(p\nmid h_yh_z\), and the primitive-edge argument gives \(p\nmid yz\). In particular,
+\[
+p^\delta\mid x,u,\qquad p^\delta\mid D.
+\]
+The three cross-face equations imply
+\[
+v^2=x^2+z^2\equiv z^2\pmod {p^{2\delta}},\qquad
+w^2=x^2+y^2\equiv y^2\pmod {p^{2\delta}},
+\]
+and
+\[
+u^2=y^2+z^2\equiv0\pmod {p^{2\delta}}.
+\]
+Since \(p\nmid yz\), these give sign choices
+\[
+v\equiv\varepsilon z\pmod {p^{2\delta}},\qquad
+w\equiv\kappa y\pmod {p^{2\delta}},
+\]
+where \(\varepsilon,\kappa\in\{+1,-1\}\) (the two roots of each unit square congruence are distinct for odd p). Also, after choosing a square root \(r\) of \(-1\) modulo \(p^{2\delta}\), the last congruence gives
+\[
+y\equiv\eta r z\pmod {p^{2\delta}}
+\]
+for some \(\eta\in\{+1,-1\}\).
+
+Now evaluate the Gaussian coordinates at the two roots \(i= r\) and \(i=-r\). Modulo \(p^{2\delta}\),
+\[
+\begin{array}{ll}
+T_y(r)=y+rv\equiv rz(\eta+\varepsilon),&
+T_y(-r)=y-rv\equiv rz(\eta-\varepsilon),\\
+T_z(r)=z+rw\equiv z(1-\kappa\eta),&
+T_z(-r)=z-rw\equiv z(1+\kappa\eta).
+\end{array}
+\]
+Thus exactly one of the two prime-ideal evaluations of \(T_y\) vanishes modulo \(p^{2\delta}\), and exactly one of those of \(T_z\) vanishes. This is consistent with the polarized Gaussian exponent pairs for \(T_y,T_z\), since \(p\nmid h_yh_z\): their exponent pairs are \((0,2e)\) or \((2e,0)\). The sign choices determine which prime ideal receives the exponent \(2e\).
+
+**What this does and does not establish.** This is a genuine cross-face compatibility check: it identifies the Gaussian orientation of the two triples not supported on \(h_x\) in terms of the signs in the three face congruences. But it gives no contradiction. All four choices of \((\varepsilon,\kappa)\) are algebraically allowed, and the lower bound \(2\delta\) on the vanishing evaluations is compatible with their total valuation \(2e\) because \(\delta\leq e\). In particular, this local calculation does not prove that the Gaussian orientations at different primes are globally incompatible.
+
+The useful next question is whether the sign choices can be lifted coherently beyond \(p^{2\delta}\) while satisfying the exact integer equations, not merely their reductions. Any claimed obstruction must use more than the first Hensel-level sign information recorded here.
