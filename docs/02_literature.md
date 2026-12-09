@@ -513,3 +513,16 @@ with the nonsingular-reduction formula \(k_{v,n}=\min\{0,n^2v(x(P))\}\). Their L
 \widehat\lambda_v(nP)=n^2\widehat\lambda_v(P)+v(\psi_n(P))-\frac{n^2-1}{12}v(\Delta)
 \]
 when \(nP\ne O\). This is directly relevant background for the division-polynomial/local-height part of Cipollini's p-adic height argument. It is not, without an additional analytic argument, a theorem bounding Taylor coefficients of a varying point \(P(T)\) uniformly on p-adic charts. Do not cite it as if it alone proves the all-order coefficient estimate in arXiv:2609.14526v1. The precise distinction and audit checklist are recorded in docs/31.
+
+
+### Bianchi and Mazur–Tate: local elliptic heights via sigma functions (Dec 8, 2026)
+
+Francesca Bianchi, “Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture,” arXiv:1904.04622v2 (2020), Proposition 2.5 and §2.1.2, gives the ordinary local-height identity
+\[
+\lambda_p(P)=-2\log_p(\sigma_p(P))
+\]
+on the formal group and the multiplication relation
+\[
+\lambda_p([m]P)=m^2\lambda_p(P)-2\log_p(f_m(P)).
+\]
+In §4.1 she explains that the local expansions of \(\sigma_p([m]Q)\) and the division polynomial \(f_m(Q)\) have the same zeros with the same multiplicities, allowing local-height computations to be expressed through their quotient. Mazur–Stein–Tate, “Computation of p-adic heights and log convergence,” *Documenta Mathematica*, Extra Volume (2006), gives the integral normalization \(\sigma(t)=t+\cdots\in t\mathbb Z_p[[t]]\) at good ordinary primes. These results supply the local analytic input for the sigma/division-polynomial route in docs/34. They do not by themselves prove chart-uniform integrality after pullback to the genus-five curve; that remains an explicit obligation.
