@@ -643,3 +643,94 @@ and
 \boxed{(g/s)^2=(d_0q)^2\mid xyz,\qquad q^2\mid xyz/h.}
 \]
 The first three coordinate-specific divisibilities are pairwise support-separated at the level of the four d-factors. The q-factor has the additional exact h-valuation above. These are necessary conditions only; no contradiction has been derived.
+
+
+## Learning from the fiber papers: transferred Kummer structure (2026-12-09)
+
+This section records a deliberate proof-method transfer, not just a literature comparison.
+
+### What the papers actually do
+
+Peschmann's method is not simply "find a rank-zero elliptic curve." The chain is:
+
+1. Parametrize every primitive Euler brick by a unique master tuple.
+2. Fix the second Euclid pair \((m_0,n)\), producing a genus-three curve \(H_{m_0,n}\) whose rational points encode the first pair \((a,b)\).
+3. Use the Klein-four involutions to obtain degree-two maps from this genus-three curve to three elliptic quotients.
+4. If one quotient has rank zero, its rational points are torsion. Since a degree-two quotient with no rational ramification has at most two rational preimages per rational torsion point, the rational-point count on the genus-three curve is bounded by twice the torsion order.
+5. The eight known rational points are all degenerate cuboids. If the bound is eight, the fiber is eliminated.
+
+The important reusable idea is the *cover-to-quotient point-count argument*, including careful treatment of rational ramification and lift counts. It is not a valuation argument.
+
+Cipollini adds a second, more arithmetic route. A perfect specialization gives a rational point on the genus-five curve
+\[
+C_{U,V,W}:\quad y_U^2=T^2+U^2,\quad
+y_V^2=T^2+V^2,\quad y_W^2=T^2+W^2,
+\]
+where \((U,V,W)=(m_0^2-n^2,2m_0n,m_0^2+n^2)\) is the fixed Pythagorean triple of the fiber. Each pair of equations maps to a split elliptic curve
+\[
+E_{ij}:Y^2=X(X+U_i^2)(X+U_j^2).
+\]
+The point \(P_{ij}=(T^2,T y_i y_j)\) has the explicit rational half
+\[
+Q_{ij}=((T+y_i)(T+y_j),(T+y_i)(T+y_j)(y_i+y_j)).
+\]
+Thus a hypothetical cuboid supplies *correlated 2-divisibility data on three elliptic curves*, not just three unrelated square conditions. Cipollini's Kummer parity lemma says the three root-coordinate square classes are homomorphisms and that doubling forces the corresponding Kummer coordinates to be squares. This feeds exact 2-descent, finite Selmer survivor classes, and then covers / rank / local-global arguments.
+
+The p-adic height sieve is a terminal method for certain remaining fibers, not a universal black box. Its stated all-order tail estimate is load-bearing for a subset of cases and is deferred to the companion proof package in the manuscript. A third-party machine review flags this as a point requiring independent verification; that review is not peer review and its criticism should be treated as a lead to inspect, not as an established flaw.
+
+### Exact transfer into our product-only coordinates
+
+Use the already-derived bridge
+\[
+U_1=a^2-b^2=gu,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\]
+\[
+U_2=m_0^2-n^2=gv,\quad V_2=2m_0n,\quad W_2=m_0^2+n^2,
+\]
+with \(g=\gcd(U_1,U_2)\), \(u=U_1/g\), \(v=U_2/g\), and
+\[
+x=v(a-b)^2,\qquad y=u(m_0-n)^2.
+\]
+Cipollini's direct genus-five parameter and first square root are
+\[
+T=\frac{U_2V_1}{U_1}=\frac vu V_1,
+\qquad y_U=\frac{U_2W_1}{U_1}=\frac vu W_1.
+\]
+Consequently the two linear factors are exactly
+\[
+\boxed{T+y_U=\frac vu(a+b)^2,\qquad
+T-y_U=-\frac vu(a-b)^2.}
+\]
+Since
+\[
+\frac xy=\frac vu\left(\frac{a-b}{m_0-n}\right)^2,
+\]
+their positive squareclasses are fixed by the product-only coordinates:
+\[
+\boxed{[T+y_U]=[x/y],\qquad
+[-(T-y_U)]=[x/y]\quad\text{in }\mathbb Q^*/\mathbb Q^{*2}.}
+\]
+Equivalently, the first Euclid pair's two linear factors in the direct-curve construction carry exactly the squareclass of the ratio of our two product-only coordinates. This is a genuine bridge from the product-only squarefree-kernel separation to the Kummer coordinates used in the fiber paper.
+
+For each pair \((i,j)\), the explicit half-point has
+\[
+X(Q_{ij})=(T+y_i)(T+y_j).
+\]
+Thus for the \((U,V)\) quotient,
+\[
+[X(Q_{UV})]=[x/y]\,[T+y_V]
+\quad\text{in }\mathbb Q^*/\mathbb Q^{*2}.
+\]
+The analogous expressions for \((U,W)\) are also available. The unresolved part is to express/control the other factors \([T+y_V]\), \([T+y_W]\) in terms of \(h,r,s,t\) or the master gcd factors. This is the concrete next Kummer calculation; merely knowing \(q^2\mid xyz/h\) does not determine those classes.
+
+### Why the fiber methods do not immediately give a global proof
+
+The genus-three quotient method needs a fixed fiber and a rank-zero/torsion computation on an elliptic quotient. The genus-five method needs rank/Selmer information and correlated local conditions on the three elliptic quotients. None of these rank bounds follows from the elementary identities \(Q=th^2\), \(r^2+k=ts^2\), or \((g/s)^2\mid xyz\) alone.
+
+The productive global question is therefore not "can we push the same valuation at another prime?" It is whether the product-only squareclass identities force the three elliptic Kummer classes into a restricted 2-Selmer subspace uniformly in the fiber parameters. If so, one might get a global descent; if not, the methods may still help fiber-by-fiber but will not solve the unbounded parameter problem.
+
+### Source-reading record
+
+- Peschmann, arXiv:2604.28072: §2.1–2.3 (master-tuple gcd and factorization), §3 (genus-three curve and elliptic quotients), §4.2–4.5 (torsion intersection and rank-zero certification).
+- Cipollini, arXiv:2609.14526: §1 (master-tuple and genus-five curve), Lemma 4 (Kummer parity), §2 (full 2-descent and infinity-class elimination), §3 (p-adic height sieve).
+- yachi/lean-playground: `MasterTuple.lean`, `MasterTupleGcd.lean`, `Fiber.lean`, and `FiberPairs.lean` document/formalize the master-tuple reduction, gcd split, genus-three quotient and pair-curve descent. The README is an index, not a substitute for checking each proof file.
