@@ -936,3 +936,16 @@ The internet update was committed on the non-main branch `research/internet-upda
 
 
 Further cross-checks in the internet update: the AtomGit `perfect-cuboid-study` mirror explicitly leaves the O0 octic Jacobian rank (the universal 8-torsion obstruction) unresolved despite a 127,998-parameter torsion scan; this remains numerical evidence only. The separate PC–NTC archive has 64 rounds, was not rerun by its host, and is a lead index rather than an independently verified proof line. See §§9.1–9.2 of the internet update.
+
+
+## §41. Final sweep: Sharipov frontier and claimed global proof audit
+
+The final internet sweep and source-level checks are in §§10.1–10.7 of [INTERNET_RESEARCH_UPDATE_2026-12-09.md](INTERNET_RESEARCH_UPDATE_2026-12-09.md). Key strategic update:
+
+- Sharipov's **first** degree-8 polynomial conjecture is formally proved in Lean 4 in Google DeepMind's `formal-conjectures` project (2026-08-20).
+- Asiryan's **second** degree-10 polynomial conjecture is claimed proved for all coprime positive (p\ne q) in arXiv:2610.25319 (2026-10-18), using a genus-2 rank-one Chabauty–Coleman argument. It is a substantial, certificate-backed preprint but was not independently replayed in this audit.
+- The **third** degree-12 conjecture remains open. The current yachi Lean source has a many-prime modular criterion with 4,880 kernel-checked table entries over 17 primes and approximately 94.7728% residue-class coverage. This is a new concrete target to intersect with the 12 rational-root-compatible patterns left by Asiryan's 54/76 normal-form theorem.
+
+A public Zenodo/GitHub claim of a Lean proof of global nonexistence was inspected at source level and rejected: its final theorem assumes the key torsion classification and a hand-defined perfection equation, while its parity lemma assumes a particular mod-8 residue pattern. The file does not define a cuboid structure or prove any bridge from the cuboid equations to those assumptions. Do not cite it as a proof. Yelle's January 2026 paper likewise explicitly says it does not claim to resolve the problem.
+
+**Updated top priority:** the PCP-relevant intersection of the third-polynomial 12-pattern list with the 94.7728% Lean modular sieve; then independent reproduction of Asiryan's second-conjecture Magma/3-adic certificates. Full global Kummer work remains important, including rank three. The unrestricted perfect-cuboid problem remains open.
