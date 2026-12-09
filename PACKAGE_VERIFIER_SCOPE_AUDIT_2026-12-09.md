@@ -109,3 +109,16 @@ This finding is about the committed repository snapshot, not a claim that the un
 - 968-fibers-(Cipollini): recursive Git tree, README.md, verify_package.py, replay.py, STATUS.json, REPLAY_INDEX.json, ALIASES.json, MANIFEST_SHA256.json, FIBER_METHOD_INDEX.json.
 - Branch head: 00ed220872bb2083c0d9c29f7e4a35717d9f5387.
 - Existing project notes: docs/46_standing_novelty_gate_and_ledger.md, docs/60_end_to_end_968_fiber_completion_target.md, docs/61_common_full_five_descent_global_gate.md.
+
+
+## 7. Historical-recovery spot check
+
+To distinguish an accidental recent deletion from an artifact set that was never committed to this branch, I also checked the representative missing source path
+
+    00_COMMON/artifacts/baseline_842/890/full5_exact.py
+
+at four historical snapshots on the 968-fibers branch: the inspected head (00ed220), the earlier research-handoff commit (78f81fd), its parent (60a9893), and an earlier upload checkpoint (044d7f2). GitHub returned 404 at all four refs.
+
+This limited history check does **not** prove that the file never existed in any unreachable commit, another branch, or an external archive. It does show that simply checking out these recent historical snapshots does not recover the missing full-five source. No placeholder or reconstructed source was added: without the original contents, doing so would create false provenance.
+
+The next recovery avenue should be the original archive/upload source or another branch/repository that contains the exact bytes, followed by SHA256 comparison against the existing manifest. Until then, the 968 package remains unauditable at the common full-five descent source level.
