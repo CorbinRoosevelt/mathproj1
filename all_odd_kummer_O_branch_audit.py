@@ -37,12 +37,15 @@ def audit_valuation_box(bound=31):
 
         if nz == 2:
             vals = pair_sum_valuations(e)
-            assert unique_minimum(vals)
             m = min(vals)
-            # With exactly two nonzero entries, the unique minimum is
-            # strictly positive if both are positive, otherwise negative.
-            assert m != 0
-            assert (m > 0) == all(x >= 0 for x in e)
+            # If both nonzero entries are positive, every pair-sum
+            # valuation is positive (the minimum need not be unique).
+            # Otherwise the minimum is unique and negative.
+            if all(x > 0 for x in e if x != 0):
+                assert m > 0
+            else:
+                assert unique_minimum(vals)
+                assert m < 0
             excluded_two_nonzero += 1
             continue
 
