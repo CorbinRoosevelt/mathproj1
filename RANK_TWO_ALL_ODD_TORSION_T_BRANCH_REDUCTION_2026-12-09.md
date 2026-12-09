@@ -56,14 +56,17 @@ The other two roots have sum and product
 \boxed{\displaystyle S=\frac{C-2r}{1-r^2},\qquad
 P=\frac{1-Cr+r^2}{1-r^2}.}
 \]
-Their discriminant simplifies to
+Their discriminant is
 \[
-\boxed{\displaystyle d^2
-=C^2-4Cr^3+4r^4+4r^2-4}
+S^2-4P=\frac{D}{(1-r^2)^2},\qquad
+D:=C^2-4Cr^3+4r^4+4r^2-4.
 \]
-for some \(d\in\mathbb Q\). Thus the remaining roots are
+Since the denominator is a rational square, the remaining roots are
+rational precisely when \(D=d^2\) for some \(d\in\mathbb Q\). They are
+then
 \[
-t_2=\frac{S+d}{2},\qquad t_3=\frac{S-d}{2}.
+t_2=\frac{S+d/(1-r^2)}{2},\qquad
+t_3=\frac{S-d/(1-r^2)}{2}.
 \]
 
 Since \(S=t_2+t_3>0\), this immediately sharpens the root range to
