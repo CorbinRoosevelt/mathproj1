@@ -7,32 +7,41 @@
               ],
     "conductor":  "529067382205080810",
     "input_file":  "EuV_79_40_U4641_V6320.m",
-    "input_sha256":  "44516cede49098b87a91f0a3b26da6be1b73b70197f6464e6ad331a2cbf51685",
     "raw_output_file":  "EuV_79_40_U4641_V6320.txt",
     "raw_xml_file":  "EuV_79_40_U4641_V6320.xml",
+    "run_model":  "isogenous_codomain",
+    "original_curve_order2_T":  "10907468963151356,0,1",
+    "run_T":  "0,0,1",
     "calculator_url":  "https://magma.maths.usyd.edu.au/calc/",
     "endpoint":  "https://magma.maths.usyd.edu.au/xml/calculator.xml",
     "software_version":  "Magma V2.29-10",
-    "service_seed":  1073027177,
-    "local_script_seed":  271828182,
-    "total_time_seconds":  27.48,
+    "service_seed":  3238785387,
+    "local_script_seed":  20260908,
+    "total_time_seconds":  27.57,
     "total_memory":  "96.16MB",
     "calculator_max_seconds":  60,
     "calculator_max_input_bytes":  50000,
     "http_status":  200,
-    "response_xml_sha256":  "eb44368ff7c05b874c6c41043d5623084e61edb469fea72d3c548c5d9a79f0b3",
     "rankbound":  "0",
     "image_dims_phi":  "[ 0, 0, 0, 0, 0 ]",
     "image_dims_dual":  "[ 4, 4, 4, 4, 4, 2 ]",
-    "run_model":  "isogenous_codomain",
-    "original_curve_order2_T":  "10907468963151356,0,1",
-    "run_T":  "0,0,1",
-    "no_conditional_or_analytic_setting_in_input":  true,
     "no_grh_setting_in_input":  true,
     "no_analytic_rank_call":  true,
-    "no_bad_primes_hypothesis":  true,
     "rank_transfer_via_Q_isogeny":  true,
     "no_ledger_change":  true,
-    "error":  null,
-    "captured_utc":  "2026-09-08T19:19:40.1362469Z"
+    "review_history":  [
+                           {
+                               "status":  "AUTO_REVIEW_REJECTED",
+                               "reason":  "Batch upload of 43 locally generated research-model files to an untrusted external calculator was rejected as unacceptable risk before any EuV request was sent.",
+                               "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File work/v1/agents/magma_priority_runs/submit_euv_runs.ps1",
+                               "justification":  "May I submit the 43 conductor-sorted EuV codomain runs to the public Magma Calculator, preserving each raw transcript and service metadata?"
+                           },
+                           {
+                               "status":  "USER_EXPLICIT_APPROVAL",
+                               "authorization":  "User explicitly approved: Approve mathematical submissions; further curve calculations for research to public Magma.",
+                               "scope":  "Prepared MAGMA_PUBLIC_SUBMISSION_REVIEW and unchanged EuV43 batch.",
+                               "source":  "Root-agent authorization message dated 2026-09-08."
+                           }
+                       ],
+    "captured_utc":  "2026-09-08T18:47:00.2014001Z"
 }
