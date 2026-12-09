@@ -1,0 +1,908 @@
+{
+  "status": "PASS_INDEPENDENT_EXHAUSTIVE_OMEGA_OVERAPPROXIMATION",
+  "fiber": [
+    74,
+    3
+  ],
+  "records": [
+    {
+      "q": 2,
+      "counts": {
+        "visited": 5,
+        "square_rejected": 2,
+        "square_unknown_retained": 1,
+        "stable": 2,
+        "max_depth": 1,
+        "two_adic_unit_subresidues": 48,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "-2",
+          "0",
+          "-2"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 3,
+      "tail_data": [
+        {
+          "h": 4,
+          "psi_line": [
+            4,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            -2,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            4,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            -2,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "-2",
+        "0",
+        "-2"
+      ]
+    },
+    {
+      "q": 3,
+      "counts": {
+        "visited": 9,
+        "square_rejected": 4,
+        "square_unknown_retained": 0,
+        "stable": 3,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 5,
+      "counts": {
+        "visited": 10,
+        "square_rejected": 4,
+        "square_unknown_retained": 1,
+        "stable": 5,
+        "max_depth": 1,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 7,
+      "counts": {
+        "visited": 21,
+        "square_rejected": 8,
+        "square_unknown_retained": 0,
+        "stable": 11,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 11,
+      "counts": {
+        "visited": 33,
+        "square_rejected": 12,
+        "square_unknown_retained": 0,
+        "stable": 19,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 23,
+      "counts": {
+        "visited": 46,
+        "square_rejected": 18,
+        "square_unknown_retained": 0,
+        "stable": 27,
+        "max_depth": 1,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "primary_vectors": 1,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 37,
+      "counts": {
+        "visited": 259,
+        "square_rejected": 162,
+        "square_unknown_retained": 6,
+        "stable": 91,
+        "max_depth": 3,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "-1",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1"
+        ]
+      ],
+      "primary_vectors": 3,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 71,
+      "counts": {
+        "visited": 213,
+        "square_rejected": 72,
+        "square_unknown_retained": 0,
+        "stable": 139,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 257,
+      "counts": {
+        "visited": 1028,
+        "square_rejected": 706,
+        "square_unknown_retained": 2,
+        "stable": 319,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "primary_vectors": 1,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 1097,
+      "counts": {
+        "visited": 3291,
+        "square_rejected": 1384,
+        "square_unknown_retained": 6,
+        "stable": 1905,
+        "max_depth": 2,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1"
+        ]
+      ],
+      "primary_vectors": 2,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 4,
+          "psi_line": [
+            0,
+            30
+          ],
+          "phi_line": [
+            0,
+            32
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "q": 5023,
+      "counts": {
+        "visited": 10046,
+        "square_rejected": 3768,
+        "square_unknown_retained": 0,
+        "stable": 6277,
+        "max_depth": 1,
+        "two_adic_unit_subresidues": 0,
+        "unmatched_unknown_cells_refined": 0
+      },
+      "vectors": [
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "primary_vectors": 1,
+      "safe_subset_of_primary": true,
+      "tail_start": 2,
+      "tail_data": [
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 2,
+          "psi_line": [
+            0,
+            6
+          ],
+          "phi_line": [
+            0,
+            8
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        },
+        {
+          "h": 1,
+          "psi_line": [
+            0,
+            0
+          ],
+          "phi_line": [
+            0,
+            2
+          ],
+          "all_leading_dominance_inequalities": true
+        }
+      ],
+      "tail_difference": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "all_integral_and_negative_valuations_covered": true,
+  "two_adic_unit_test": "For a fixed even valuation, enumerate every z modulo 8 in the normalized integral radicand polynomial; reject only when none is 1 modulo 8.",
+  "no_depth_limit_exclusions": true,
+  "assumptions": [],
+  "seconds": 1.510725498199463,
+  "primary_sha256": "9f431006ccd10cfbc0c8f4f9ad65a3b4ba4540583ee86ac9b997f996dc020b99",
+  "source_sha256": "9dfb40d4e22298b1301e12fcf41dc98db4197e597502952c74fe863b144ded27"
+}

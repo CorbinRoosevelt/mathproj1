@@ -1,0 +1,432 @@
+===== SOURCE NOTE: evidence/work/v1/solo_grh_two_hours_20260910/FIBER_DATA_AND_CERTIFICATE_INDEX.md =====
+# Exact fiber data and decisive certificate index
+
+Paths in this index are relative to the delivered package root. The first guarded replay is the canonical coherent certificate set. Historical producer outputs remain preserved but are not mixed with this set.
+
+The uniform proof uses the following exact models and certified subgroups. Coordinates are rational numbers in the raw model; neither a decimal approximation nor an odd-prime saturation claim is involved.
+
+## (38,29)
+
+U,V,W = [603, 2204, 2285]; genus 5; equality pair ['E_UV', 'E_UW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 4. Height-prime trajectory: 11:1, 13:0.
+
+### Eplus: rank 2
+
+Raw a-invariants: `['0', '10442450', '0', '29027463396769', '9222108202169456400']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-5084983, 382431294).
+- G2 = (-69898300857913/14341369, 8672613692991780456/54310764403).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 12. Common-prime modulus before doubling reduction: 4.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '5221225', '0', '1766272896144', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-13257884895009732/6990464881, 1714869611348469636555612/584465778235529).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_UW: rank 1
+
+Raw a-invariants: `['0', '5584834', '0', '1898484401025', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (431726287195461825/118897216, 283887650026225262679292575/1296455243264).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '10078841', '0', '25362706099600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (169963429825/9216, 89214508449351775/884736).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (41,18)
+
+U,V,W = [1357, 1476, 2005]; genus 5; equality pair ['E_UW', 'E_VW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 8. Height-prime trajectory: 11:1, 13:0.
+
+### Eplus: rank 2
+
+Raw a-invariants: `['0', '8040050', '0', '20172337597249', '16127281411843395600']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (7683097, 33154944626).
+- G2 = (-160890946486007/104019601, 719966782299383294558/1060895910599).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 12. Common-prime modulus before doubling reduction: 4.
+
+### E_UV: rank 3
+
+Raw a-invariants: `['0', '4020025', '0', '4011736596624', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-1855824, 92791200).
+- G2 = (-24135705148284/11082241, 837740686837054140/36892780289).
+- G3 = (-52664049/25, 25068087324/125).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 56. Common-prime modulus before doubling reduction: 8.
+
+### E_UW: rank 1
+
+Raw a-invariants: `['0', '5861474', '0', '7402671016225', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (15158148333362064672262739539600/682848820967695955954724841, 7296921417698920935867854629581309119087696163500/17843779413561546600416094762918231887861).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '6198601', '0', '8757929984400', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (2877683013523931220/1168565887909849, 5871562801489593145020684751740/39946598702115435801757).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (64,49)
+
+U,V,W = [1695, 6272, 6497]; genus 5; equality pair ['E_UV', 'E_VW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 144. Height-prime trajectory: 11:0.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '42211009', '0', '113019011481600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-177411017/9, 2179249536464/27).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '81548993', '0', '1660495996665856', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (56060272208864/2968729, 1325688727121269711200/5115120067).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (64,55)
+
+U,V,W = [1071, 7040, 7121]; genus 5; equality pair ['E_UV', 'Eplus'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 24. Height-prime trajectory: 13:6, 19:0.
+
+### Eplus: rank 1
+
+Raw a-invariants: `['0', '101417282', '0', '2628215459292481', '2882745026164736409600']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (34965409, 511388404450).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 4. Common-prime modulus before doubling reduction: 4.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '50708641', '0', '56849187225600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-29688120, 129766772520).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_VW: rank 2
+
+Raw a-invariants: `['0', '100270241', '0', '2513201381785600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (785375431808/7921, 1047936648542027904/704969).
+- G2 = (1328355446253440/3845521, 55440744173915822789760/7541066681).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 24. Common-prime modulus before doubling reduction: 4.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (71,64)
+
+U,V,W = [945, 9088, 9137]; genus 5; equality pair ['E_UV', 'Eplus'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 768. Height-prime trajectory: 11:132, 13:26, 19:10, 29:6.
+
+### Eplus: rank 1
+
+Raw a-invariants: `['0', '166969538', '0', '7043463147168961', '6157543712365121126400']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (100259681, 1843508066850).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 4. Common-prime modulus before doubling reduction: 4.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '83484769', '0', '73756492185600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-6555056256/1849, 2167538704087680/79507).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (73,64)
+
+U,V,W = [1233, 9344, 9425]; genus 5; equality pair ['E_UV', 'Eplus'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_alt73_20260910`.
+
+Initial states: 24. Height-prime trajectory: 11:8, 17:4, 19:2, 37:2, 41:2, 43:0.
+
+### Eplus: rank 1
+
+Raw a-invariants: `['0', '177661250', '0', '8023616881297729', '11791105643442677760000']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (64925023, 1247112060928).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 4. Common-prime modulus before doubling reduction: 4.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '88830625', '0', '132736943407104', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (104750420862252524483350656/1540227136180501129, 1638183639891284191602311902272438307200/1911512559953098800453972133).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_UW: rank 2
+
+Raw a-invariants: `['0', '90350914', '0', '135048222050625', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (3694977, 42225525342).
+- G2 = (2470469625/10201, 6352807699748250/1030301).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 24. Common-prime modulus before doubling reduction: 8.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '176140961', '0', '7755831715840000', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (1864382624000/2401, 2834400395058336000/117649).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (74,3)
+
+U,V,W = [5467, 444, 5485]; genus 5; equality pair ['E_UV', 'E_VW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 4. Height-prime trajectory: 13:0.
+
+### E_UV: rank 1
+
+Raw a-invariants: `['0', '30085225', '0', '5892018313104', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (9275117376/2209, 2604197893452960/103823).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+### E_UW: rank 2
+
+Raw a-invariants: `['0', '59973314', '0', '899189882385025', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (1020584033/4, 36436052885589/8).
+- G2 = (676786390919/616225, 15758428405906812672/483736625).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 24. Common-prime modulus before doubling reduction: 4.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '30282361', '0', '5930880915600', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (98570273429870333006264129136/5538901423701661327225, 51042580870380800810371280056672788807292416/412226070092488628493123858914125).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (92,13)
+
+U,V,W = [8295, 2392, 8633]; genus 5; equality pair ['E_UW', 'E_VW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 64. Height-prime trajectory: 11:24, 17:4, 19:0.
+
+### E_UW: rank 1
+
+Raw a-invariants: `['0', '143335714', '0', '5128097367240225', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (3234060143825/16129, 7894301078337915150/2048383).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '80250353', '0', '426428116818496', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (109478319275/841, 46412066563341570/24389).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 4.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (100,59)
+
+U,V,W = [6519, 11800, 13481]; genus 5; equality pair ['E_UW', 'E_VW'].
+
+Certificate directory: `work/solo_grh_clean_20260910_v1/work/v1/solo_grh_two_hours_20260910`.
+
+Initial states: 32. Height-prime trajectory: 11:10, 19:0.
+
+### Eplus: rank 2
+
+Raw a-invariants: `['0', '363474722', '0', '38945800928884321', '1075400401004025656040000']`.
+
+Complete torsion group order: 4; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (-42382871, 39310634770).
+- G2 = (-5731039, 929489386482).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 12. Common-prime modulus before doubling reduction: 8.
+
+### E_UW: rank 1
+
+Raw a-invariants: `['0', '224234722', '0', '7723358237604321', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (287423550951/169, 164130344535059040/2197).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+### E_VW: rank 1
+
+Raw a-invariants: `['0', '320977361', '0', '25305110145640000', '0']`.
+
+Complete torsion group order: 8; certified subgroup index: finite and odd.
+
+Certified point basis:
+
+- G1 = (1859105314040/1849, 2938990482019477080/79507).
+
+Exact 2-saturation replacements: 0. Final parity/torsion tests: 8. Common-prime modulus before doubling reduction: 8.
+
+Decisive file hashes are in FIBER_CERTIFICATE_INDEX.json.
+
+## (89,40)
+
+See PROOF_89_40_ALGEBRAIC_DESCENT.md for the exact curve and all eight torsion points. The rank-zero and torsion certificates are in the same fresh main directory.

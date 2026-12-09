@@ -1,0 +1,418 @@
+[
+  {
+    "bytes": 14280,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/FIBER_DATA_AND_CERTIFICATE_INDEX.md",
+    "role": "restored_secondary",
+    "sha256": "d31a45a1c181447b124e844ee7235466cb02a64356c2aac81737d615be8d3172",
+    "source_path": "solo_grh_two_hours_20260910/FIBER_DATA_AND_CERTIFICATE_INDEX.md"
+  },
+  {
+    "bytes": 19114,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_100_59.json",
+    "role": "decisive_final120",
+    "sha256": "e3559e527055b1a65ad7a12556c8952d18f0c64225b60db37edd1bb89f32f262",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_100_59.json"
+  },
+  {
+    "bytes": 272,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_100_59.log",
+    "role": "decisive_final120",
+    "sha256": "0daef32374851ae0ec57fcf37290e2368f9357e9915d43ad9048061e45ee6709",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_100_59.log"
+  },
+  {
+    "bytes": 15824,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_38_29.json",
+    "role": "decisive_final120",
+    "sha256": "400bf662b8d8224a1e09f9a5fbb96f347f8a78138a1e51f9d8419ab7ed919e82",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_38_29.json"
+  },
+  {
+    "bytes": 224,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_38_29.log",
+    "role": "decisive_final120",
+    "sha256": "602dbd8b3a8a774b80d2085671886076a48c119ec51f2f1fa2300018c02dc2f8",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_38_29.log"
+  },
+  {
+    "bytes": 15821,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18.json",
+    "role": "decisive_final120",
+    "sha256": "cb7ea813c94fc316612d513ca218f2aa684d339aad7a52cd967d886a0f44dd40",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18.json"
+  },
+  {
+    "bytes": 223,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18.log",
+    "role": "decisive_final120",
+    "sha256": "d5bb0d397a3365489935adb7db1996c7c2006e537598ed0dda7ae6dcbf7f373f",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18.log"
+  },
+  {
+    "bytes": 679,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18_broad_cells.log",
+    "role": "decisive_final120",
+    "sha256": "52aa0775f8254d10fc36dba7cc3426e281506d3b7fbe0fc255a48f9c265aaa47",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_41_18_broad_cells.log"
+  },
+  {
+    "bytes": 17654,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_49.json",
+    "role": "decisive_final120",
+    "sha256": "3ca86807b505045fbf667cf8e9e1699a5e85bb9690e1934ba3b10a4810b4137b",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_49.json"
+  },
+  {
+    "bytes": 238,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_49.log",
+    "role": "decisive_final120",
+    "sha256": "5bd35f11a92154910f29e5998a9bdfeb764eb6baabf46a3ea13a5cf5d3539c42",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_49.log"
+  },
+  {
+    "bytes": 16203,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_55.json",
+    "role": "decisive_final120",
+    "sha256": "fcfa3e8018ea147db2792a8caacc74cb65428b4e8f667a91c49791cf717563cb",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_55.json"
+  },
+  {
+    "bytes": 227,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_55.log",
+    "role": "decisive_final120",
+    "sha256": "b521c4c643b92d7fa9be8dd3532e770b1387eccd0daefd806a5ae00c4261914a",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_64_55.log"
+  },
+  {
+    "bytes": 16275,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_73_64.json",
+    "role": "decisive_final120",
+    "sha256": "83ef31b225035b0e0213be3b3638e9639c505a22e27b81d34f9b82d14cf2bc1e",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_73_64.json"
+  },
+  {
+    "bytes": 226,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_73_64.log",
+    "role": "decisive_final120",
+    "sha256": "64657df664a87e575760eb1789d5fe65b52aaf74f88e876cfa9641d3b26403ec",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_73_64.log"
+  },
+  {
+    "bytes": 17279,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_74_3.json",
+    "role": "decisive_final120",
+    "sha256": "156d1e06272224ccd55bd670142306810c2faaa08bfd2c85b3decb29cdf4bb4d",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_74_3.json"
+  },
+  {
+    "bytes": 230,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_74_3.log",
+    "role": "decisive_final120",
+    "sha256": "6225d782cc8440147313881fbf5dbf15f096f43cbbcaa4af4b79d51b7704c64d",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_74_3.log"
+  },
+  {
+    "bytes": 17437,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_92_13.json",
+    "role": "decisive_final120",
+    "sha256": "6cb40b40f304bc5c42a89448bc3897b3c4aca26416a6afb1ecbe90a9e884380c",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_92_13.json"
+  },
+  {
+    "bytes": 243,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_92_13.log",
+    "role": "decisive_final120",
+    "sha256": "951b514a10f4bbe92a1e43eea45892cbce82f2d0bf3e388653048106ceb71225",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_92_13.log"
+  },
+  {
+    "bytes": 1099,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.m",
+    "role": "decisive_final120",
+    "sha256": "e133aab84e94b9279d7427f02aff2ba5bd8d704065816204c14c8d46df9ff5f3",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.m"
+  },
+  {
+    "bytes": 460,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.submission.json",
+    "role": "decisive_final120",
+    "sha256": "7474547a23a518b26a9c22c81831be6c5f4bd5f199af32f184071ade2ef4fc78",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.submission.json"
+  },
+  {
+    "bytes": 13259,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.txt",
+    "role": "decisive_final120",
+    "sha256": "b3f8797141fcaf4fdc18c794b0a6817c18add077aa8ba0c813891b67e75c390f",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.txt"
+  },
+  {
+    "bytes": 16415,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.xml",
+    "role": "decisive_final120",
+    "sha256": "74d1184b8b06e532a6251084e101b2e0da176758ba70ae50abf5e601a3a2f908",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_100_59.xml"
+  },
+  {
+    "bytes": 1399,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.m",
+    "role": "decisive_final120",
+    "sha256": "14b67805e6b639e20659cbb66767f9fb894f39c9991083dff5daceaf826c543d",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.m"
+  },
+  {
+    "bytes": 459,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.submission.json",
+    "role": "decisive_final120",
+    "sha256": "cf01c6179f8aea4bfd94ae55a497d09aa938529da8eba20b81c06eb484bdd685",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.submission.json"
+  },
+  {
+    "bytes": 17745,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.txt",
+    "role": "decisive_final120",
+    "sha256": "3415a1f7e1a5e17afbcd259080f1ae0874c5a1a41990e1c2823771e7f80ec6ac",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.txt"
+  },
+  {
+    "bytes": 21913,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.xml",
+    "role": "decisive_final120",
+    "sha256": "151c53dea61584dbbdc72a5699d0bd8d52ddf3597bb2cc855d1a64b4e5ff0bcd",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_38_29.xml"
+  },
+  {
+    "bytes": 1398,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.m",
+    "role": "decisive_final120",
+    "sha256": "ab847710500044c3f5100c482f4db9e726f57b311e3a6bc0a067290ca0367def",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.m"
+  },
+  {
+    "bytes": 459,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.submission.json",
+    "role": "decisive_final120",
+    "sha256": "a7974978c0d65a6e0a86361286941006ad3cf860e63410a4130bbc57591108c3",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.submission.json"
+  },
+  {
+    "bytes": 17738,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.txt",
+    "role": "decisive_final120",
+    "sha256": "ed924d058562215d5faf7de0e1abc92cc7e36a2ad9a1a058310b8a9ebe5db16c",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.txt"
+  },
+  {
+    "bytes": 21906,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.xml",
+    "role": "decisive_final120",
+    "sha256": "279b6111f818ff8c114eac1404089abab935f73b4db698248b770e7780acbf3b",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_41_18.xml"
+  },
+  {
+    "bytes": 728,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.m",
+    "role": "decisive_final120",
+    "sha256": "33bf48f0a600e3f8d86a84f13f40404990056ef04db0e2215950f62d0532d45e",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.m"
+  },
+  {
+    "bytes": 460,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.submission.json",
+    "role": "decisive_final120",
+    "sha256": "df78a189209eb990c03ea51d7d4a1df795322c3eaebdf6458d7497d3c40dce60",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.submission.json"
+  },
+  {
+    "bytes": 9111,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.txt",
+    "role": "decisive_final120",
+    "sha256": "78f5531e06aad6f6efeae337df0f4b96559462fb06f4a67ea1df47555dc674e5",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.txt"
+  },
+  {
+    "bytes": 11341,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.xml",
+    "role": "decisive_final120",
+    "sha256": "206bf93f39d96f1314194516de4e3cb8da71e325a3d2a1ef36cc8b447b33d4bc",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_49.xml"
+  },
+  {
+    "bytes": 1087,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.m",
+    "role": "decisive_final120",
+    "sha256": "259c15f59b92fc302beb07a3717f01143ccb6a8366af6986d0edcca1d3f39ffa",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.m"
+  },
+  {
+    "bytes": 459,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.submission.json",
+    "role": "decisive_final120",
+    "sha256": "7c18d8929bc991fad002c34fc0af2dc79180cbff583a38d3835ca614a01ab41b",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.submission.json"
+  },
+  {
+    "bytes": 13242,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.txt",
+    "role": "decisive_final120",
+    "sha256": "5f3a6170ff7c9b20d3df0e9708fcaa55f65b20a1a4615cc0a6e17280aff7ed42",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.txt"
+  },
+  {
+    "bytes": 16398,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.xml",
+    "role": "decisive_final120",
+    "sha256": "c2f457efd00b0fd359cc8c462388bc2523ee007776c32a29d1facb7a08839c01",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_64_55.xml"
+  },
+  {
+    "bytes": 1416,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.m",
+    "role": "decisive_final120",
+    "sha256": "94aaa54db685c47bbf61e40a4468dfae62a063dc4a264677b8582d9d4ff9a512",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.m"
+  },
+  {
+    "bytes": 459,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.submission.json",
+    "role": "decisive_final120",
+    "sha256": "ab6dc4279e4c53a13b5e398a402eae982d14d19b5f8f21744e458c20d6650f9d",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.submission.json"
+  },
+  {
+    "bytes": 17753,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.txt",
+    "role": "decisive_final120",
+    "sha256": "39a37945db53113150ec1cff401f1a74f385da400468c2d39becb739732d6601",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.txt"
+  },
+  {
+    "bytes": 21921,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.xml",
+    "role": "decisive_final120",
+    "sha256": "6bdf955f6399776c7168ec9d25fdd903191217bfedcd987cdbff9cae4f816952",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_73_64.xml"
+  },
+  {
+    "bytes": 1047,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.m",
+    "role": "decisive_final120",
+    "sha256": "b71310453101185c14980e77fdf999820dbd4c75f1b6a5221716f00feb819889",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.m"
+  },
+  {
+    "bytes": 460,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.submission.json",
+    "role": "decisive_final120",
+    "sha256": "23e386f0c6fd707ff9dbce9afdc254fefee33f73e7ad4d3bbcd59a70adadb068",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.submission.json"
+  },
+  {
+    "bytes": 13631,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.txt",
+    "role": "decisive_final120",
+    "sha256": "eb352ce207b2bbcd5d1ad18e104308c44f25b86c91c80861f67318399177ce64",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.txt"
+  },
+  {
+    "bytes": 16873,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.xml",
+    "role": "decisive_final120",
+    "sha256": "b32409f6987ee3b0be6eee58235de860ab86fa23252c732a510267f0cf89f796",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_74_3.xml"
+  },
+  {
+    "bytes": 729,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.m",
+    "role": "decisive_final120",
+    "sha256": "4051341fd18740a06df3daee388e3c756232f4a0bd5ea2b6c538e73872f28a35",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.m"
+  },
+  {
+    "bytes": 460,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.submission.json",
+    "role": "decisive_final120",
+    "sha256": "d042cd12275c4e5ac8388346efb7fcc41d89250e561e10b60053efcaa5eb7237",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.submission.json"
+  },
+  {
+    "bytes": 9116,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.txt",
+    "role": "decisive_final120",
+    "sha256": "12de417fdfdbedcf0afe775b1e4caa273ec27b88351229e5ba29c69b0fe0b857",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.txt"
+  },
+  {
+    "bytes": 11346,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "14_RANK_ONE_HEIGHT_KUMMER/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.xml",
+    "role": "decisive_final120",
+    "sha256": "fe435bf285c2927b23ba371b9c0315f4ba55cdc4f03b7becb0e65fbfec16a46c",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_92_13.xml"
+  },
+  {
+    "bytes": 14428,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "proofs/FIBER_DATA_AND_CERTIFICATE_INDEX.md",
+    "role": "restored_secondary",
+    "sha256": "ec833203feff1d2fbc2dabab96076938553ad18ae15e4f2396ee7b7bbbcb43e9",
+    "source_path": "proofs/FIBER_DATA_AND_CERTIFICATE_INDEX.md"
+  },
+  {
+    "bytes": 14606,
+    "method": "14_RANK_ONE_HEIGHT_KUMMER",
+    "path": "proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md",
+    "role": "paper_cited_proof",
+    "sha256": "bef13ecd33180f9b330be3be9c1ba50d228cc1510371f00edaf3c65a8485d682",
+    "source_path": "proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md"
+  }
+]

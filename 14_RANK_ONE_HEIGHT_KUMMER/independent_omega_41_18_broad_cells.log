@@ -1,0 +1,14 @@
+41_18 2 5 2 2
+41_18 3 12 3 3
+41_18 5 10 2 2
+41_18 7 14 1 1
+41_18 17 68 1 1
+41_18 23 69 2 2
+41_18 41 287 3 3
+41_18 59 177 2 2
+41_18 401 1203 2 2
+Traceback (most recent call last):
+  File "PROJECT_ROOT/work/v1/solo_grh_two_hours_20260910/independent_omega.py", line 65, in <module>
+    expected={tuple(map(QQ,v)) for v in primary['local'][str(q)]['joint']['vectors']};assert vectors<=expected,('safe independent vectors missing in primary',tag,q,sorted(vectors-expected))
+                                                                                             ^^^^^^^^^^^^^^^^^
+AssertionError: ('safe independent vectors missing in primary', '41_18', 2833, [(0, -1/2, -1/2)])

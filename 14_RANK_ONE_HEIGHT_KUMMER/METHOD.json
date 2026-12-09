@@ -1,0 +1,17 @@
+{
+  "all_fibers_unconditional": true,
+  "description": "Eight former GRH rows upgraded by exact rank-one height/Kummer same-disk sieves. The all-order coefficient proof is retained at the exact paper-cited path proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md.",
+  "fiber_count": 8,
+  "heavy_replay_software": [
+    "SageMath 10.9",
+    "PARI 2.17.3",
+    "Magma 2.29-10"
+  ],
+  "layout": "artifacts/ preserves the decisive source/output trees used by this method; PROOF.txt consolidates human proof notes when the paper delegates details to the package.",
+  "method_id": "14_RANK_ONE_HEIGHT_KUMMER",
+  "paper_method_name": "Rank-one height/Kummer sieve",
+  "shared_dependencies": [
+    "00_COMMON",
+    "proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+  "http_status": 200,
+  "input_sha256": "33bf48f0a600e3f8d86a84f13f40404990056ef04db0e2215950f62d0532d45e",
+  "response_sha256": "206bf93f39d96f1314194516de4e3cb8da71e325a3d2a1ef36cc8b447b33d4bc",
+  "seconds": 23.687273025512695,
+  "utc": "2026-09-10T14:41:10.007257+00:00",
+  "authorization": "Existing user approval of mathematical submissions and further curve calculations."
+}
