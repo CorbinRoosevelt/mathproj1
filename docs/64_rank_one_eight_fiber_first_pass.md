@@ -72,7 +72,33 @@ are therefore essential; point membership alone is not enough.
 The Magma jobs were not re-executed in this environment. This is an input /
 transcript consistency audit, not an independent rerun.
 
-## 4. Independent local-Omega records: structurally consistent
+## 4. Explicit half-point identities: independent symbolic check
+
+I independently verified the displayed half-point formulas over the rational
+function fields with the defining quadratic relations imposed.
+
+For a pair quotient, with
+`x_Q=(t+y_i)(t+y_j)` and
+`Y_Q=(t+y_i)(t+y_j)(y_i+y_j)`, reduction modulo
+`y_i^2=t^2+d_i^2` and `y_j^2=t^2+d_j^2` gives:
+- `Q` lies on `Y^2=X(X+d_i^2)(X+d_j^2)`;
+- the elliptic duplication formula gives `x(2Q)=t^2`;
+- it gives `y(2Q)=t y_i y_j`.
+
+For the three-factor quotient, with
+`X_Q=t^2+y_Uy_V+y_Uy_W+y_Vy_W` and
+`Y_Q=(y_U+y_V)(y_U+y_W)(y_V+y_W)`, reduction modulo
+`y_i^2=t^2+d_i^2` gives:
+- `Q` lies on `Y^2=(X+U^2)(X+V^2)(X+W^2)`;
+- duplication gives `x(2Q)=t^2`;
+- duplication gives `y(2Q)=y_Uy_Vy_W`.
+
+Thus the two families of explicit halves and the Kummer-coordinate formulas
+in the earlier structural note are algebraically consistent. This check is
+symbolic algebra on the displayed formulas; it does not replace the missing
+fiber-specific sign, local-disk, or terminal-state certificates.
+
+## 5. Independent local-Omega records: structurally consistent
 
 All eight `independent_omega_*.json` files report:
 - status `PASS_INDEPENDENT_EXHAUSTIVE_OMEGA_OVERAPPROXIMATION`;
@@ -95,7 +121,7 @@ vectors and coverage flags, but the executable producer/checker and the
 terminal p-adic root-solver certificates are not exposed as ordinary files
 in this method folder.
 
-## 5. The p-adic tail arithmetic is correct conditional on the coefficient bound
+## 6. The p-adic tail arithmetic is correct conditional on the coefficient bound
 
 The proof claims
 `v_p([u^N] rho) >= -4 - 2 floor(log_p(N+1))`.
@@ -110,7 +136,7 @@ Thus the truncation arithmetic to obtain a congruence modulo `p^20`
 checks out **if** the all-order coefficient estimate and the retained
 coefficient precision are established.
 
-## 6. Remaining analytic proof obligations
+## 7. Remaining analytic proof obligations
 
 The visible `PROOF_UNIFORM_HEIGHT_UPGRADES.md` is a substantive mathematical
 summary, but its all-order bridge is still stated more than demonstrated.
@@ -131,7 +157,7 @@ the main issues:
    on each accepted chart, including mixed torsion/non-torsion branch charts;
 2. exact valuation bounds for each `alpha` scalar;
 3. finite-precision propagation for the retained coefficients;
-4. exact vanishing before the boundary `z^2)-factor is removed;
+4. exact vanishing before the boundary `z^2` factor is removed;
 5. independent terminal root-solver certificates showing the final state
    sets are empty.
 
@@ -140,7 +166,7 @@ proof's table of empty final state sets remains a source assertion until the
 corresponding per-prime series, precision, and root-exclusion outputs are
 available and mechanically bound to these eight fiber inputs.
 
-## 7. Current conclusion
+## 8. Current conclusion
 
 The following parts now have meaningful independent support:
 - genus-five curve and forward map: previously checked in
