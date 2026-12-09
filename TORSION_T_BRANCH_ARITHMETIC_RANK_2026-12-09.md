@@ -112,3 +112,9 @@ The geometric rank and torsion input are documented in RANK_TWO_ELLIPTIC_SURFACE
 ## 6. Scope
 
 This settles the **generic arithmetic rank of this auxiliary elliptic surface**. It does not determine the ranks of all rational fibers \(E_{k_0}\), does not eliminate rational points on the residual quartic at individual admissible parameters, and does not settle the perfect-cuboid problem. It is a field-of-definition result for the all-odd torsion-\(T\) branch family.
+
+
+## References
+
+- K. Oguiso and T. Shioda, “The Mordell-Weil lattice of a rational elliptic surface” (1991), Main Theorem, row 39: the \(A_2^3\) root configuration has geometric rank \(2\), torsion order \(3\), and Mordell--Weil lattice \(A_2^*\). [Author-uploaded full text](https://www.researchgate.net/publication/240320684_The_Mordell-Weil_lattice_of_a_rational_elliptic_surface); the relevant table row is reproduced at https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md.
+- B. Butler and A.-S. Elsenhans, “Arithmetic information of rational elliptic surfaces, and Shioda's rank 68 elliptic surface” (2026), Theorem 1.2 and Section 3: [article](https://link.springer.com/article/10.1007/s40993-026-00803-5).
