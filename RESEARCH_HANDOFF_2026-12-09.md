@@ -775,3 +775,20 @@ The audit writes the full square conditions in both (x_i) and (t_i=-x_i/N) coord
 A further literature/formalization audit of `yachi/lean-playground` shows the external project contains more relevant results than the quarter-point note alone: `KummerAddition.lean` proves a sharp rank-one dichotomy, `TwistClass.lean` proves the twist-class identity, and `GaussianQuartic.lean` / `BeauvilleCharacters.lean` give further squareclass restrictions. These are rank-one/global cuboid constraints, not a rank-two or rank-three exclusion. Source text has been inspected; we have not independently cloned or built the project.
 
 **Updated priority:** test the (S)-single, (O/T)-pair, and all-odd square systems against derived-triangle and Gaussian-character identities. Rank three remains separate and is not addressed by this relation method.
+
+
+## 25. External 91-fiber descent and fifth elliptic quotient (2026-12-09)
+
+A source audit of `yachi/lean-playground` found 91 unconditional master-tuple fiber exclusions in its `FiberList.lean`. The generic method uses all three pair curves for (U=m^2-n^2,V=2mn,W=m^2+n^2); a perfect cuboid on a fiber gives a solution for all three pairs, so one certified pair descent suffices. The finite descent certificates are replayed in Lean. The PARI/GP rank computations guide which pair to try but, according to `FiberDescent.lean`, are not hypotheses of those finite certificate proofs.
+
+This covers all three small rank-zero candidates from our `local_2selmer_experiment.py`: ((3,2),(4,1),(5,4)). Do not describe their exclusion as a new result of our Selmer prototype. The external list does not include our earlier ((80,33)) and ((94,93)) fibers.
+
+The same external project has a fifth elliptic quotient
+[
+E'':Y^2=(X+V^2W^2)(X+U^2W^2)(X+U^2V^2).
+]
+A cuboid gives a positive-(X) point in (2E''(mathbb Q)) with all four relevant square coordinates. The curve has visible torsion (mathbb Z/2	imesmathbb Z/8), and the project proves no positive-(X) torsion point is twice a rational point: the only positive torsion abscissas are (pm P_8), and (X(P_8)+U^2V^2=(2m(m+n))^2mn(m^2-n^2)), with the last factor nonsquare by Fermat's right-triangle theorem. Hence rank zero of (E'') conditionally excludes any fiber. The same curve and its 2-isogenous pair curve are used in additional unconditional certificate exclusions.
+
+See [EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md](EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md) for source links and scope distinctions. We inspected the external source but have not cloned or built it independently.
+
+**Revised practical priority:** for any new fiber, investigate all three pair curves and (E'') in parallel. Do not duplicate the 91 listed fibers. The global obstacle remains unchanged: no known uniform theorem covers every admissible ((m,n)).
