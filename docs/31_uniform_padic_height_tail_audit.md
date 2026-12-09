@@ -1,0 +1,72 @@
+# 31. Audit of the uniform p-adic height tail bound
+
+**Date:** 2026-12-08  
+**Status:** proof obligation isolated; no independent proof of the all-order coefficient bound yet.
+
+## 1. Target and conditional truncation
+
+The Cipollini bounded-fiber paper, arXiv:2609.14526v1, states an all-order estimate for the coefficient \(c_N\) of the local height-difference expansion on each accepted chart:
+\[
+v_p(c_N)\ge -4-2\lfloor\log_p(N+1)\rfloor.
+\]
+After putting \(T=pz\) and multiplying the series by \(p^3\), the \(N\)-th term has valuation at least
+\[
+N-1-2\lfloor\log_p(N+1)\rfloor.
+\]
+For \(p\ge 11\) and \(N\ge23\), this is at least 20. Indeed it is enough to prove
+\(2\lfloor\log_{11}(N+1)\rfloor\le N-21\). If
+\(k=\lfloor\log_{11}(N+1)\rfloor\), then for \(k=1\) this follows from \(N\ge23\); for \(k\ge2\), \(N\ge11^k-1\), so \(N-21\ge11^k-22\ge2k\). Thus the claimed coefficient bound, if established on every accepted chart, is sufficient for the claimed mod-\(p^{20}\) tail truncation.
+
+This is a conditional implication, not a proof of the coefficient estimate.
+
+## 2. What Naskręcki–Verzobio actually supplies
+
+B. Naskręcki and M. Verzobio, “Common valuations of division polynomials,” *Proceedings of the Royal Society of Edinburgh A* **155** (2025), 1646–1660, DOI [10.1017/prm.2024.7](https://doi.org/10.1017/prm.2024.7), prove a precise formula for the common/cancellation valuation
+\[
+k_{v,n}=\min\{v(\psi_n(P)^2),v(\phi_n(P))\}.
+\]
+For a minimal Weierstrass model and a point singular modulo \(v\), their Theorem 1.1 gives
+\[
+k_{v,n}=n^2c_v(P)-c_v(nP),
+\]
+where \(c_v(P)\) depends only on the component of the Néron model met by \(P\), and the correction term is periodic along the multiples \(nP\). For nonsingular reduction they give
+\(k_{v,n}=\min\{0,n^2v(x(P))\}\).
+Their Lemma 3.3 also gives, when \(nP\ne O\),
+\[
+\widehat\lambda_v(nP)
+=n^2\widehat\lambda_v(P)+v(\psi_n(P))
+-\frac{n^2-1}{12}v(\Delta).
+\]
+These are strong pointwise identities for a fixed elliptic curve and a fixed point over a discrete valuation field. The paper also recalls
+\(x(nP)=\phi_n(P)/\psi_n(P)^2\) and the division-polynomial recurrence identities.
+
+**Important limitation:** these results do not, by themselves, bound the valuations of every Taylor coefficient of a *varying analytic family* \(P=P(T)\), nor do they establish uniformity over all accepted residue disks/charts. A pointwise bound in the multiplication index \(n\) is not automatically a coefficientwise bound in the chart parameter \(T\). A separate analytic/formal-group argument is required to pass from the local-height/division-polynomial identities to the claimed \(c_N\) estimate.
+
+## 3. Exact proof obligations for the (38,29) test case
+
+The first independent test should be the two quotient curves named in the paper's terminal row for (38,29), \(E_{UV}\) and \(E_{UW}\), at the stated good primes \(p=11,13\). For each quotient and each accepted chart, record:
+
+1. The minimal Weierstrass model over \(\mathbb Q_p\), its discriminant valuation, and the reduction type.
+2. The chart's explicit analytic point \(P(T)\), its parameter normalization, and the exact disk/domain of convergence.
+3. The local height-difference function \(\rho(T)\), including all component/correction terms and the sign convention.
+4. An explicit coefficient formula or recurrence for \(c_N\), derived from the chart expansion (not inferred only from sampled values).
+5. A proof of the uniform lower bound for all \(N\), including denominators and cancellations.
+6. A proof that the same estimate holds on every accepted chart, including any exceptional/branch/infinity charts.
+
+Finite coefficient calculations through \(N=50\) are a useful falsification screen, but cannot prove an all-order estimate. A single counterexample coefficient would refute the proposed bound on that chart; passing the finite screen is not a proof.
+
+## 4. Current evidence and interpretation
+
+- The user's supplied independent \(\Omega\)-overapproximation certificate for (38,29) reports PASS_INDEPENDENT_EXHAUSTIVE_OMEGA_OVERAPPROXIMATION, ten bad primes, no depth-limit exclusions, and conservative retention of unknown square tests. This supports the finite bad-prime state computation as advertised, but it does not establish the good-prime height-series tail.
+- The paper's (38,29) terminal row is reported as a global Kummer/height-state reduction \(4\to1\to0\), with the bad-prime \(\Omega\) stage separate from the good-prime height sieves at 11 and 13. These are state counts, not rational-point counts.
+- The machine-generated Pith review of arXiv:2609.14526v1 identifies the deferred all-order tail estimate as a major audit target. It is not a human referee report and is not itself evidence that the estimate is false.
+- The five-quotient/fifth-quotient route is not a substitute for auditing this claimed proof. Reconstruct the published \(\Omega\to4\to1\to0\) chain first; only pursue an additional quotient if it gives a demonstrably independent restriction.
+
+## 5. Decision rule
+
+Do not mark the 968-fiber theorem disproved or verified on the basis of this audit. The tail estimate remains a load-bearing conditional proof obligation until its derivation is reconstructed. If the coefficient bound is derived, test it on (38,29) and then audit chart uniformity. If it fails, identify exactly which of the 52 height-sieve fibers depend on the affected chart/lemma before revising any global conclusion.
+
+## References
+
+- Cipollini, “Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem,” arXiv:2609.14526v1 (2026), [arXiv](https://arxiv.org/abs/2609.14526), especially §3, Proposition 5, and the terminal-fiber table.
+- Naskręcki–Verzobio, “Common valuations of division polynomials,” *Proc. R. Soc. Edinburgh A* 155 (2025), 1646–1660, [DOI](https://doi.org/10.1017/prm.2024.7).
