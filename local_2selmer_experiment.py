@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QUARANTINED: preliminary full-2-Selmer prototype; outputs are not valid.\n\nSmall full-2-Selmer prototype for the fixed-(m,n) elliptic fiber.
+"""Preliminary full-2-Selmer prototype for the fixed-(m,n) elliptic fiber.
 
 This script assembles the local Kummer bases recorded in
 RESEARCH_HANDOFF_2026-12-09.md. It uses only Python's standard library.
