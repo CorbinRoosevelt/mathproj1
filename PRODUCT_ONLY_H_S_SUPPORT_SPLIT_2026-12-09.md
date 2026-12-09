@@ -208,3 +208,20 @@ The last equality uses \(\gcd(s,m)=1\), \(h\mid m\), \(r\mid m\), and \(\gcd(s,k
 t=\frac{r^2+k}{s^2}=\frac{Q}{h^2}
 \]
 while being coprime to all three original coordinates. The next meaningful target is to exploit this support separation against the explicit three-coordinate expression for \(Q\), rather than to repeat local valuations at primes dividing \(m\).
+
+
+## Further coprimality inside the reduced parameters
+
+The first quotient equation also gives
+\[
+\boxed{\gcd(t,k)=1.}
+\]
+If a prime divided both t and k, then \(r^2+k=t s^2\) would imply that it divides \(r^2\), contradicting \(\gcd(t,r)=1\). Since t is odd, the same equation and \(\gcd(t,r)=1\) imply
+\[
+\boxed{\gcd(t,r^2-k)=1.}
+\]
+Indeed, a common prime divisor of t and r²−k also divides r²+k, hence divides 2r² and therefore r, impossible. Thus
+\[
+\gcd(t,rk(r^2-k)h)=1.
+\]
+Here h|m, and the previous result gives gcd(t,m)=1. These are exact necessary conditions, but they still do not constrain primes shared by t and s.
