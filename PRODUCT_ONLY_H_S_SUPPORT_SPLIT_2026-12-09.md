@@ -514,3 +514,23 @@ Second, for every \(p\mid s\), the already proved \(p\mid a+b,m_0+n\), together 
 \boxed{\gcd(s,abm_0n)=1,\qquad s\mid\gcd(a+b,m_0+n).}
 \]
 The latter divisibility is stronger and more explicit than \(s\mid g_-\). In particular, the square factor \(s\) is a common divisor of the *sums* of the two coprime Euclid pairs, while being coprime to all four parameters themselves.
+
+
+### Four-factor identity for Peschmann's gcds
+
+For completeness, the four cross-gcd factorization used above follows directly from sums and differences. Since the two Euclid parameter pairs have opposite parity, each of \(am_0+bn, an+bm_0\) and \(am_0-bn, an-bm_0\) has opposite parity, so their gcds are odd. Hence taking sums and differences does not change the gcd:
+\[
+\begin{aligned}
+g_+&=\gcd(am_0+bn,an+bm_0)\\
+&=\gcd((a+b)(m_0+n),(a-b)(m_0-n))\\
+&=\gcd(a+b,m_0-n)\,\gcd(a-b,m_0+n)=d_{+-}d_{-+},\\[2mm]
+g_-&=\gcd(am_0-bn,an-bm_0)\\
+&=\gcd((a-b)(m_0+n),(a+b)(m_0-n))\\
+&=\gcd(a-b,m_0-n)\,\gcd(a+b,m_0+n)=d_{--}d_{++}.
+\end{aligned}
+\]
+The product-of-cross-gcds step uses that all four parameter sums/differences are odd and \(\gcd(a-b,a+b)\mid2\), \(\gcd(m_0-n,m_0+n)\mid2\); the resulting four cross-gcd factors are pairwise coprime. Thus
+\[
+\boxed{g=d_{++}d_{--}d_{+-}d_{-+}}
+\]
+with pairwise-coprime factors, and the product-only square factor \(s\) lies in the distinguished \(d_{++}\) factor.
