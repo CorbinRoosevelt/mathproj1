@@ -263,3 +263,12 @@ Since \(m_iP_i(0)\) reduces to \(O\), its formal parameter lies in \(p\mathbb Z_
 +\sum_{j=1}^{N-1}[s^j]\widetilde L_i(s)\,[s^{N-j}]\widetilde L_i(s).
 \]
 The first term has valuation at least \(1-\lfloor\log_p(N+1)\rfloor\); the convolution has valuation at least \(-2\lfloor\log_p(N+1)\rfloor\). Thus the claimed two-logarithm bound remains valid, now with the constant term explicitly accounted for. At infinity the logarithms do vanish at \(z=0\), but the same bound applies.
+
+
+### Exact support of the finite residue disks
+
+A further refinement of the enumeration records the \(T\)-coordinates themselves:
+- At \(p=11\), all eight affine points have \(T=0\). There are no other affine residue disks.
+- At \(p=13\), the eight points with \(T=0\) are joined by exactly eight more points: four at \(T=2\) and four at \(T=-2\equiv11\pmod{13}\). These are precisely the rational \(W\)-branch points, since \(T^2+W^2=0\) there. No other finite \(T\)-coordinate occurs.
+
+Thus the finite-chart audit for these primes is unusually small: at 11 only the eight \(T=0\) boundary disks occur; at 13 the only additional finite disks are the two \(W\)-branch disks. At a \(W\)-branch disk, \(y_W\) is a local parameter; the map to \(E_{UW}\) is unramified to first order, while the map to \(E_{UV}\) is ramified of order 2. Since 2 is a unit at 13, the pullback of the cancelled elliptic unit and of the formal logarithm remains integral. The script now asserts the exact \(T\)-support as well as the quotient-point order distributions.
