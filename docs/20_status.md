@@ -257,3 +257,10 @@ This precisely supports the local-height part of Cipollini's \(\rho\)-series. Co
 
 
 The remaining scalar check is genuinely arithmetic, not just a formal normalization exercise. Since \(\alpha_i=h_p(G_i)/\log_p(G_i)^2\), rank one and integrality of numerator/denominator do not by themselves imply \(v_p(\alpha_i)\ge-4\): the actual generator's logarithm may have extra \(p\)-divisibility. The package's exact rank-one generators and height/logarithm normalizations are needed to certify the valuation. The finite residue-disk orders and branch pullbacks are now checked; see docs/34 §5–7.
+
+
+### Conditional all-order coefficient proof completed (Dec 8, 2026)
+
+The local-height tail argument is now reduced to explicit all-order lemmas in [docs/34 §8](34_elliptic_sigma_local_height_tail.md). For an integral formal logarithm composed with \(u(s)\in p\mathbb Z_p+s\mathbb Z_p[[s]]\), the degree-\(N\) coefficient loses at most \(\lfloor\log_p(N+1)\rfloor\) powers of \(p\). The logarithm of an integral analytic unit loses at most \(\lfloor\log_p N\rfloor\). Hence the two squared elliptic logarithms and two local-height sigma quotients imply Cipollini's stated tail bound, conditional on integral-unit normalization and \(v_p(\alpha_i)\ge-4\). The infinity chart has the same bound because the ratio of the two sigma functions is an integral unit.
+
+This is a genuine all-order derivation conditional on the remaining exact arithmetic inputs, not a check through a finite degree. The remaining load-bearing work is to certify the package's exact \(\alpha_{UV},\alpha_{UW}\) valuations and match the invariant differentials/height normalizations. The finite-disk reduction orders and branch pullbacks are already checked for (38,29) at 11 and 13.
