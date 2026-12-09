@@ -526,3 +526,16 @@ on the formal group and the multiplication relation
 \lambda_p([m]P)=m^2\lambda_p(P)-2\log_p(f_m(P)).
 \]
 In §4.1 she explains that the local expansions of \(\sigma_p([m]Q)\) and the division polynomial \(f_m(Q)\) have the same zeros with the same multiplicities, allowing local-height computations to be expressed through their quotient. Mazur–Stein–Tate, “Computation of p-adic heights and log convergence,” *Documenta Mathematica*, Extra Volume (2006), gives the integral normalization \(\sigma(t)=t+\cdots\in t\mathbb Z_p[[t]]\) at good ordinary primes. These results supply the local analytic input for the sigma/division-polynomial route in docs/34. They do not by themselves prove chart-uniform integrality after pullback to the genus-five curve; that remains an explicit obligation.
+
+
+### Bianchi's exact residue-disk sigma identity (Dec 8, 2026)
+
+The most directly applicable statement is Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, §4.1, equation (11). For a good ordinary prime, a residue disk represented by \(Q\), and \(m\) prime to \(p\) with \(m\overline Q=O\), it gives
+\[
+\lambda_p(Q)=-\frac{2}{m^2}\log_p\left(
+\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}
+\right).
+\]
+Here \(\sigma_p^{(\gamma)}\) is the sigma function associated to the local height splitting; in the ordinary case \(\gamma\) is the unit-root Frobenius constant and the function is the Mazur–Tate sigma function. The numerator and division polynomial have the same simple zeros, so the quotient extends analytically across the entire disk. Footnote 7 explicitly says one can take \(m\) to be the order of the reduced point, allowing different \(m\)'s on different disks.
+
+This is stronger and more exact than citing only the formal-group identity \(\lambda_p=-2\log\sigma_p\): it gives the local height on an arbitrary residue disk after prime-to-\(p\) multiplication. It is the key literature input for the finite-disk part of the (38,29) audit. Integrality of the cancelled quotient after pullback, and the exact model/differential normalization, must still be checked for the particular quotient curves.
