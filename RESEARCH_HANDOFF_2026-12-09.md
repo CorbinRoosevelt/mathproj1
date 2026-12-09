@@ -891,3 +891,13 @@ Prioritize 10+1+1, then the other retained patterns with a paired linear factor.
 ## §36. Correction: rational root means a linear-pair subfamily, not necessarily only 10+1+1
 
 The positive rational root forces a reflected linear pair, but the remaining degree-10 quotient may factor. Thus the PCP-relevant target is every retained degree pattern containing a paired degree-1 factor. The 10+1+1 pattern is only the simplest case. In that case H has degree one and the even degree-10 factor has negative square constant term by the sign equation. Do not use a positive-square constant for this case.
+
+
+## §37. Explicit 12-pattern PCP-relevant subset
+
+The 22 retained patterns from Asiryan's normal form reduce to 12 that contain a paired linear factor and hence can encode a rational root:
+10+1+1;
+8+2+1+1, 8+1^4;
+6+4+1+1, 6+2+2+1+1, 6+2+1^4, 6+1^6;
+4+4+2+1+1, 4+4+1^4, 4+2^2+1^4, 4+3^2+1^2, 4+1^8.
+The other ten retained patterns have no linear factor and cannot encode a rational root. Use the sign equation product(epsilon_j)=(-1)^m pattern-by-pattern; 10+1+1 has m=1 and a negative-square constant for its sole degree-10 even factor.
