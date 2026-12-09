@@ -52,6 +52,15 @@ def audit(bound: int = 15) -> tuple[int, int, int]:
             assert sum(e > 0 for e in exponents) == 1
             no_denominator_cases += 1
 
+        # If all three valuations are nonzero, compatibility forces one or
+        # three negative entries; the odd-prime square-class argument then
+        # excludes this entire case for p == 3 (mod 4).
+        if all(e != 0 for e in exponents):
+            assert negative_count in (1, 3)
+
+    # The residue corollary is structural: for p == 3 (mod 4),
+    # an all-nonzero triple would force (-1/p) = 1, impossible.
+
     return checked, allowed, no_denominator_cases
 
 
