@@ -1270,3 +1270,16 @@ F(x,y)=(x^2+xy+y^2)(x^2-xy+y^2)
 shows that each prime in this overlap is allocated to one of the two Eisenstein norm factors. From the preceding modular argument, every such prime is \(1\pmod3\), and it is coprime to \(xyz\); hence it cannot divide both factors, whose difference is \(2xy\).
 
 This sharpens the remaining overlap condition but does not prove \(\gcd(s,t)=1\). It is a divisor constraint, not a contradiction.
+
+
+## §53. Every prime shared by s and t is 1 modulo 12 (2026-12-09)
+
+For \(p\mid\gcd(s,t)\), the established support separation gives \(p\nmid xyz\), and \(p\) is odd. Also \(p\ne3\), since otherwise the three nonzero squares \(x^2,y^2,z^2\) are all 1 modulo 3, contradicting \(p\mid S\). From \(p\mid S,Q\),
+\[
+z^2=x^2+y^2,\qquad (z^2-xy)(z^2+xy)=0\pmod p.
+\]
+With \(u=x/y\), the first sign gives \(u^2-u+1=0\), hence \(u\) has exact order 6; moreover \(u=(z/y)^2\). The second sign gives \(u^2+u+1=0\), hence \(u\) has exact order 3, while \(-u=(z/y)^2\) has exact order 6. In either case an element of exact order 6 in \(\mathbb F_p^\times\) is a square, forcing \(12\mid p-1\). Thus
+\[
+\boxed{p\mid\gcd(s,t)\Longrightarrow p\equiv1\pmod{12}.}
+\]
+This is a stronger local restriction on the unresolved overlap, not a proof that the overlap vanishes.
