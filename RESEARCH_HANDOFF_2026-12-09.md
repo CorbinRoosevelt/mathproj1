@@ -933,3 +933,6 @@ A further literature and archive sweep is recorded in [INTERNET_RESEARCH_UPDATE_
 **Current priority refinement:** (1) make the 12-pattern rational-root matrix for the third cuboid polynomial; (2) independently audit the prime–cofactor paper before integrating it with the existing edge prime-support theorem; (3) crosswalk AMRAL's 22 open (p^2q) orbits against Rfishmio's formal (p^2q/p^3q) exclusions and XDG-12 without assuming the parameter spaces coincide; (4) continue rank-two Kummer patterns while preserving the separate rank-three case.
 
 The internet update was committed on the non-main branch `research/internet-update-2026-12-09`; no existing branch was overwritten.
+
+
+Further cross-checks in the internet update: the AtomGit `perfect-cuboid-study` mirror explicitly leaves the O0 octic Jacobian rank (the universal 8-torsion obstruction) unresolved despite a 127,998-parameter torsion scan; this remains numerical evidence only. The separate PC–NTC archive has 64 rounds, was not rerun by its host, and is a lead index rather than an independently verified proof line. See §§9.1–9.2 of the internet update.
