@@ -1364,3 +1364,12 @@ Using \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), for every \(p^e\Vert s\) we have \(p\nmi
 Peschmann's \(g=g_+g_-\), \(\gcd(g_+,g_-)=1\), \(g_-^2\mid L=(am_0-bn)^2+(an-bm_0)^2\) then yields \(s^2\mid L\). Also the sign analysis for \(p\mid g_+\) shows \(p\mid a-b\) or \(p\mid m_0-n\), hence \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
 
 This is an exact necessary compatibility theorem, not a contradiction. The derivation and detailed prime-power proof are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. Literature source: Peschmann arXiv:2604.28072, Theorems 1.2, 2.1 and Corollary 2.3.
+
+
+## §60. Residual master-gcd square divides the product-only volume (2026-12-09)
+
+With \(d_{++}=\gcd(a+b,m_0+n)\), the square factor \(s\) is the full part of \(d_{++}\) supported outside \(xyz\). Write \(d_{++}=sq\), \(\gcd(s,q)=1\). The prime valuations of \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), and \(A=guv=rs\), together with \(r^2=\operatorname{lcm}(x,y,z)\), show \(q^2\mid z\). The other three cross-gcd factors \(d_0=d_{--}d_{+-}d_{-+}=g/d_{++}\) satisfy \(d_0^2\mid xy\). Therefore
+\[
+\boxed{(g/s)^2=(d_0q)^2\mid xyz=m.}
+\]
+The full prime-by-prime proof is appended to PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. This is a necessary compatibility condition, not a contradiction.
