@@ -1,0 +1,20 @@
+// Clean fixed-seed no-GRH higher-descent proposal run: Cminus fiber (42,41).
+SetSeed(20260908);
+SetVerbose("cbrank", 2);
+U := 83; V := 3444; W := 3445;
+a2 := -23164346;
+a4 := -536260080144100;
+a6 := 12422114042445662258600;
+assert W^2 eq U^2 + V^2;
+E := EllipticCurve([0,a2,0,a4,a6]);
+T := E![-23157290,0,1];
+print "FIXED_LOCAL_SEED", 20260908;
+print "TARGET", "Cminus_42_41";
+print "UVW", U, V, W;
+print "RAW_AINVS", [0,a2,0,a4,a6];
+print "T", T;
+print "2T", 2*T;
+r, im1, im2 := TwoPowerIsogenyDescentRankBound(E,T : Cutoff:=0, MaxSteps:=6);
+print "RESULT rankbound", r;
+print "IMAGE_DIMS_phi", im1;
+print "IMAGE_DIMS_dual", im2;

@@ -1,0 +1,16 @@
+{
+  "all_fibers_unconditional": true,
+  "description": "Six C\u00b1 rows: full-five identity/infinity split, higher descent rank zero on the C\u00b1 cubic, same-source lift, and uniform CM infinity obstruction.",
+  "fiber_count": 6,
+  "heavy_replay_software": [
+    "SageMath 10.9",
+    "PARI 2.17.3",
+    "Magma 2.29-10"
+  ],
+  "layout": "artifacts/ preserves the decisive source/output trees used by this method; PROOF.txt consolidates human proof notes when the paper delegates details to the package.",
+  "method_id": "13_CPM_HIGHER_DESCENT_CM",
+  "paper_method_name": "C\u00b1 higher descent plus full-five / CM infinity bridge",
+  "shared_dependencies": [
+    "00_COMMON"
+  ]
+}

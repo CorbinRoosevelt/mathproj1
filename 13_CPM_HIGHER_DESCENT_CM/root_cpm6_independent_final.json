@@ -1,0 +1,1627 @@
+{
+  "status": "PASS_RANK_CERTIFICATE_ARITHMETIC_ONLY",
+  "sage": "10.9",
+  "ledger_changed": false,
+  "frozen_ledger_sha256": "dec4bb8c6beae918da2fd167fec988ee7ed6488afa2bfe8bdb46d46b9103d0ed",
+  "script_sha256": "9afd55b5896c2965ad79d3689bcf8cb02f400de7cde66c78a9bf0ecf42c98c32",
+  "rank_provenance": "Documented Magma higher isogeny descent implementation; matrix/nesting/model audit by primary reviewer",
+  "count": 6,
+  "rows": [
+    {
+      "fiber": [
+        42,
+        41
+      ],
+      "family": "Cminus",
+      "raw_ainvs": [
+        "0",
+        "-23164346",
+        "0",
+        "-536260080144100",
+        "12422114042445662258600"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_dimensions": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "bases": {
+          "S1": [],
+          "S1'": [
+            "205",
+            "3445",
+            "415",
+            "3361"
+          ],
+          "S2": [],
+          "S2'": [
+            "205",
+            "3445",
+            "415",
+            "3361"
+          ],
+          "S3": [],
+          "S3'": [
+            "205",
+            "3445",
+            "415",
+            "3361"
+          ],
+          "S4": [],
+          "S4'": [
+            "205",
+            "3445",
+            "415",
+            "3361"
+          ],
+          "S5": [],
+          "S5'": [
+            "205",
+            "3445",
+            "415",
+            "3361"
+          ],
+          "S6'": [
+            "11723335",
+            "11578645"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "eee8680d754fc28feef41519bf8fbd645b1472ab7a27014d876115e556617fc5"
+      },
+      "input_sha256": "d53e602d5776c684c6275db9a5a8f381d817fe9b5716949e2f1370138b05ab0c",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.txt",
+      "raw_xml_sha256": "a6eee1c43f09bf425f7c0701f2bd723a6f80155ac94f5c0e35e44000951800e9",
+      "metadata_sha256": "4d2da4cca3a2fdb849446f9bca76cc0b56d89df5ae28d16b1e8e4535921f8b53",
+      "explicit_seed": 314159265,
+      "service_seed": 972227939,
+      "raw_xml_matches_output": true
+    },
+    {
+      "fiber": [
+        57,
+        56
+      ],
+      "family": "Cplus",
+      "raw_ainvs": [
+        "0",
+        "-82979234",
+        "0",
+        "-6883471649556100",
+        "571185204740881618027400"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_dimensions": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "bases": {
+          "S1": [],
+          "S1'": [
+            "7",
+            "-6497",
+            "-2",
+            "6385"
+          ],
+          "S2": [],
+          "S2'": [
+            "7",
+            "-6497",
+            "-2",
+            "6385"
+          ],
+          "S3": [],
+          "S3'": [
+            "7",
+            "-6497",
+            "-2",
+            "6385"
+          ],
+          "S4": [],
+          "S4'": [
+            "7",
+            "-6497",
+            "-2",
+            "6385"
+          ],
+          "S5": [],
+          "S5'": [
+            "7",
+            "-6497",
+            "-2",
+            "6385"
+          ],
+          "S6'": [
+            "90958",
+            "-41483345"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "d7178e83426d22d7cde7aa3ed1fa47618df348816d34cef46af915caf97a735b"
+      },
+      "input_sha256": "f0ce7c2f27306c9454f8878d3e983e5d7296a731697968d51141e2a3b30a1563",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.txt",
+      "raw_xml_sha256": "fb04ba4f7a3562ad61358d9dbd8626deb42da90921568c2707b3495ede1caa49",
+      "metadata_sha256": "882ca2660100a0c49c5b4b2a80e7dbe70978879e9ff18a1a62bcb184e6141dcb",
+      "explicit_seed": 314159265,
+      "service_seed": 939330223,
+      "raw_xml_matches_output": true
+    },
+    {
+      "fiber": [
+        73,
+        24
+      ],
+      "family": "Cplus",
+      "raw_ainvs": [
+        "0",
+        "-103047074",
+        "0",
+        "-9509208380128900",
+        "979896099628562887838600"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_dimensions": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "bases": {
+          "S1": [],
+          "S1'": [
+            "35",
+            "3",
+            "2",
+            "-1",
+            "8257",
+            "5905"
+          ],
+          "S2": [],
+          "S2'": [
+            "6",
+            "-1",
+            "8257",
+            "5905"
+          ],
+          "S3": [],
+          "S3'": [
+            "6",
+            "-1",
+            "8257",
+            "5905"
+          ],
+          "S4": [],
+          "S4'": [
+            "6",
+            "-1",
+            "8257",
+            "5905"
+          ],
+          "S5": [],
+          "S5'": [
+            "6",
+            "-1",
+            "8257",
+            "5905"
+          ],
+          "S6'": [
+            "49542",
+            "-35430"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              6,
+              6
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "9526c6a9bf73bb55d6091318b451480e3a685ea62cdf776c0aa0ec3ddc7fb88c"
+      },
+      "input_sha256": "972425ada2384a7b465d5198245d814ab2e026c67edb045ca8d50d032a1e709d",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.txt",
+      "raw_xml_sha256": "cb42984245f21500c0bf938d792c864a2220126600a99aa06440dcf7598c73ae",
+      "metadata_sha256": "2a5c7452f7528b433be2a6cd009d4bc5dbd1997b97ed2965d223105742746823",
+      "explicit_seed": 314159265,
+      "service_seed": 871960275,
+      "raw_xml_matches_output": true
+    },
+    {
+      "fiber": [
+        73,
+        50
+      ],
+      "family": "Cplus",
+      "raw_ainvs": [
+        "0",
+        "-163889882",
+        "0",
+        "-25153922570413924",
+        "4122473401902274695516968"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_dimensions": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "bases": {
+          "S1": [],
+          "S1'": [
+            "-2",
+            "-23",
+            "10129",
+            "-7829"
+          ],
+          "S2": [],
+          "S2'": [
+            "-2",
+            "-23",
+            "10129",
+            "-7829"
+          ],
+          "S3": [],
+          "S3'": [
+            "-2",
+            "-23",
+            "10129",
+            "-7829"
+          ],
+          "S4": [],
+          "S4'": [
+            "-2",
+            "-23",
+            "10129",
+            "-7829"
+          ],
+          "S5": [],
+          "S5'": [
+            "-2",
+            "-23",
+            "10129",
+            "-7829"
+          ],
+          "S6'": [
+            "465934",
+            "-360134"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "b5120f3ceba4940f96dab6d28c6413bf9111a2e14cc77a06cb7f1db645fb8996"
+      },
+      "input_sha256": "266dd3dd1574c8e291afd6b36c1fe3231b022339646a9fad83bef1d5811c8a61",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.txt",
+      "raw_xml_sha256": "1c77e42ac62629833725d3d1a91c4024eda5f20077bd9cc9b91405b9317d621f",
+      "metadata_sha256": "6d3de9d25d70937230fe9fc60f9359106023a38fd62d067e0cac8c902fb441fd",
+      "explicit_seed": 314159265,
+      "service_seed": 2960825600,
+      "raw_xml_matches_output": true
+    },
+    {
+      "fiber": [
+        88,
+        83
+      ],
+      "family": "Cminus",
+      "raw_ainvs": [
+        "0",
+        "-403269698",
+        "0",
+        "-162002464912108804",
+        "65330685100361713932221192"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "dual_dimensions": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "bases": {
+          "S1": [
+            "-2"
+          ],
+          "S1'": [
+            "969",
+            "201441",
+            "61941489"
+          ],
+          "S2": [
+            "-2"
+          ],
+          "S2'": [
+            "969",
+            "201441",
+            "61941489"
+          ],
+          "S3": [
+            "-2"
+          ],
+          "S3'": [
+            "969",
+            "201441",
+            "61941489"
+          ],
+          "S4": [
+            "-2"
+          ],
+          "S4'": [
+            "969",
+            "201441",
+            "61941489"
+          ],
+          "S5": [],
+          "S5'": [
+            "21688481",
+            "23076241"
+          ],
+          "S6'": [
+            "21688481",
+            "23076241"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              1,
+              1
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 1,
+            "matrix": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              3,
+              3
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 3,
+            "matrix": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              1,
+              3
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 1,
+            "matrix": [
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              3,
+              1
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 3,
+            "matrix": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              1,
+              1
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 1,
+            "matrix": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              3,
+              3
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 3,
+            "matrix": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              1,
+              3
+            ],
+            "rank": 1,
+            "left_kernel_dimension": 0,
+            "matrix": [
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              3,
+              1
+            ],
+            "rank": 1,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              2,
+              2
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "efa3926b72278167c7268ca66d99736272b1ddbddbe5673d8af3d3e311387d46"
+      },
+      "input_sha256": "a87aa54cb9be011118b674c3b5ad0a8874de7b17cc16d28278833c097198f718",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.txt",
+      "raw_xml_sha256": "57b5d635c21f421a5fef5463c3085ef68e3f918d6e1b4d986ed9a6e034fdd164",
+      "metadata_sha256": "31e396629bb237da2fd099d8d79924711d0d983a407e5d43d5cf9156e8d0b2fb",
+      "explicit_seed": 314159265,
+      "service_seed": 1005651611,
+      "raw_xml_matches_output": true
+    },
+    {
+      "fiber": [
+        97,
+        66
+      ],
+      "family": "Cminus",
+      "raw_ainvs": [
+        "0",
+        "-249553226",
+        "0",
+        "-45533171028100900",
+        "11362949720072316248503400"
+      ],
+      "model_and_isogeny_check": true,
+      "isogeny": null,
+      "rank_audit": {
+        "rank_bound": 0,
+        "phi_dimensions": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_dimensions": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "bases": {
+          "S1": [],
+          "S1'": [
+            "345",
+            "2",
+            "33",
+            "163",
+            "5055",
+            "13765"
+          ],
+          "S2": [],
+          "S2'": [
+            "33",
+            "112470",
+            "5055",
+            "189957"
+          ],
+          "S3": [],
+          "S3'": [
+            "33",
+            "112470",
+            "5055",
+            "189957"
+          ],
+          "S4": [],
+          "S4'": [
+            "33",
+            "112470",
+            "5055",
+            "189957"
+          ],
+          "S5": [],
+          "S5'": [
+            "33",
+            "112470",
+            "5055",
+            "189957"
+          ],
+          "S6'": [
+            "83385258",
+            "148083870"
+          ]
+        },
+        "pairings": [
+          {
+            "pairing": "Theta1",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta1'",
+            "shape": [
+              6,
+              6
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta2",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta2'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta3",
+            "shape": [
+              0,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta3'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "pairing": "Theta4",
+            "shape": [
+              0,
+              4
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 0,
+            "matrix": []
+          },
+          {
+            "pairing": "Theta4'",
+            "shape": [
+              4,
+              0
+            ],
+            "rank": 0,
+            "left_kernel_dimension": 4,
+            "matrix": [
+              [],
+              [],
+              [],
+              []
+            ]
+          },
+          {
+            "pairing": "Theta5'",
+            "shape": [
+              4,
+              4
+            ],
+            "rank": 2,
+            "left_kernel_dimension": 2,
+            "matrix": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "sha256": "89af7d60f76cc9d469b21c0dd70bd12a7da1bb57b4cd3b358bdff506e260e06e"
+      },
+      "input_sha256": "8d1788043adf4593554df21bdb3511c4efcea6fc415b837a7d1bafacb5956979",
+      "source_input": "agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.m",
+      "source_output": "agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.txt",
+      "raw_xml_sha256": "69b050d7fb73eb6f0edcb32522da74de5d1c41f6f1184e97e3eefb3b006e5a8c",
+      "metadata_sha256": "baf791e8d120c71b73c3c2e4fe334227b7c8a936c85e305d80443eab928f8e16",
+      "explicit_seed": 314159265,
+      "service_seed": 905906361,
+      "raw_xml_matches_output": true
+    }
+  ]
+}

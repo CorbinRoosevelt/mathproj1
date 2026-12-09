@@ -1,0 +1,7 @@
+{
+  "status": "PASS_EXACT_FORWARD_CPM_MAP_AND_INVERSE",
+  "forward_X": "2*A*B*(q+B/A)/s^2",
+  "forward_Y": "s*(X^2-(2*A*B)^2)/(2*B)",
+  "exception_proof": "At X=2AB the quartic gives s^2*(1-B/A)^2=0; at X=-2AB it gives s^2*(1+B/A)^2=0. A= W, B=U+/-V are nonzero with A^2!=B^2. All constructed nondegenerate s are finite nonzero.",
+  "source_sha256": "9582b34cf10de988b5f769d8af8a4556475b15a981ae909581d2b127c1261683"
+}

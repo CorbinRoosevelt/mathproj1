@@ -1,0 +1,17 @@
+CPM6 geometry verifier replay
+command: wsl -d Ubuntu --exec python -B PROJECT_ROOT/work/v1/agents/cpm6_geometry/verify_cpm6_geometry.sage
+proof.all(True): true
+status: PASS_EXACT_CPM_SIX_GEOMETRY
+target_count: 6
+targets: 57/56 Cplus; 42/41 Cminus; 73/24 Cplus; 88/83 Cminus; 73/50 Cplus; 97/66 Cminus
+rank evidence: two independent Magma rankbound=0 metadata rows per target; no GRH setting; no analytic rank call
+torsion: exact Sage torsion_subgroup() gives [2,4], order 8 on every target; generators and all eight points serialized in JSON
+torsion upper bound: gcd of exact good-prime reductions reaches 8 on every target, independently matching torsion_subgroup order
+quartic map: exact polynomial identity reduces to zero modulo raw cubic relation on every target
+exception divisor: (s)=(O)+(c,0)-(a,0)-(-a,0); O,(c,0)->0 and +/-a->infinity; q/s^2 branches +1,-1
+inverse support: exactly {0, infinity, +/-1, +/-R/W} with multiplicities 2,2,1,1,1,1
+raw/minimal map: exact forward and inverse Weierstrass tuples and torsion roundtrips pass
+scope: geometry/torsion only; fiber closure and sign/infinity bridge deliberately not claimed
+output: work/v1/agents/cpm6_geometry/cpm6_geometry_certificate.json
+source_sha256: 5451348608cba7ed5efa3cd7e019ae01754db253f9600b99928857bfe281022c
+ledger_sha256: c773411897dc19a190cf817de4c6cce00a74c0ec0a930fccc09f7a9a68c8d964

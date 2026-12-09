@@ -1,0 +1,249 @@
+===== SOURCE NOTE: evidence/work/v1/audit/PROOF_CPM_6_UNCONDITIONAL.md =====
+# Unconditional exclusion on the six C+/C- fibers
+
+This note gives the integrated theorem for the six former
+`AUDITED_CPM_*_ARUB0_GRH` rows. It combines the exact full-five class
+certificate, the same-source C+/C- lift, the h-infinity-to-CM bridge, and two
+independent no-GRH higher-isogeny rank descents for each C+/C- elliptic curve.
+It changes no ledger or proposal file. The conclusion is for these six
+explicit fibers only.
+
+## The six fibers and their quartics
+
+For the paper's canonical pair m>n>0, gcd(m,n)=1, m-n odd, put
+
+    U=m^2-n^2,  V=2mn,  W=m^2+n^2.
+
+The six rows use R=U+V for C+ and R=U-V for C-. Their common auxiliary
+quartic is
+
+    C_R: q^2=(s^2-1)*(s^2-(R/W)^2).                 (1)
+
+| fiber (m,n) | family | (U,V,W) | R | R/W |
+|---|---|---|---:|---:|
+| (57,56) | C+ | (113, 6384, 6385) | 6497 | 6497/6385 |
+| (42,41) | C- | (83, 3444, 3445) | -3361 | -3361/3445 |
+| (73,24) | C+ | (4753, 3504, 5905) | 8257 | 8257/5905 |
+| (88,83) | C- | (855, 14608, 14633) | -13753 | -13753/14633 |
+| (73,50) | C+ | (2829, 7300, 7829) | 10129 | 10129/7829 |
+| (97,66) | C- | (5053, 12804, 13765) | -7751 | -7751/13765 |
+
+## From a nondegenerate master point to the two covers
+
+In the original master tuple write U1=a^2-b^2, V1=2ab, W1=a^2+b^2,
+with a>b>0. A perfect specialization has
+
+    t=U*V1/U1>0,
+    alpha^2=t^2+V^2,  gamma^2=t^2+U^2,  beta^2=t^2+W^2.      (2)
+
+Choose any compatible signed roots. The exact same-source parameter is
+
+    s0=(U*alpha-V*gamma)/(W*t).                              (3)
+
+The translated full-five Kummer calculation gives, in the identity/sign
+coset, rational q+,q- with
+
+    q+^2=(s0^2-1)*(s0^2-((U+V)/W)^2),
+    q-^2=(s0^2-1)*(s0^2-((U-V)/W)^2).                        (4)
+
+The exact replay checks the fourteen polynomial identities behind (4),
+including the translated (rather than raw doubled-point) Kummer coordinates.
+Its scope is precisely the identity coset; it does not silently identify an
+arbitrary full-five class with this coset. The sign/deck replay checks that
+the two cross-cover squareclasses are unchanged by gA and gP.
+
+The hardened full-five certificate has, for each of these six rows,
+survivors=8, deg_rank=3, equals_deg=True, and ok=True. Hence the eight
+surviving classes are Gamma=<gA,gP,hInfinity>, with identity coset
+<gA,gP> and infinity coset hInfinity+<gA,gP>. The identity coset gives (4).
+The infinity coset is handled separately below.
+
+The pinned certificate is
+`work/v1/agents/baseline_verifier/source_lane/nested_890/perfect_cuboid_853_bundle_FULL_AUDITED/evidence/full5_hardened_certificate_968.tsv`,
+SHA-256 `a7f6d080c18fe8b2d56de3281370e421c06d51eb1be11476046f00b85f695505`.
+
+The exact identity-lift audit records the needed nonvanishing. For a positive
+nondegenerate point, t,U,V,W are nonzero, U^2 != V^2, and alpha,beta,gamma
+are nonzero. The factors t +/- alpha and t +/- gamma cannot vanish. If
+S=U*alpha-V*gamma or C=U*alpha+V*gamma vanished, squaring would force
+(U^2-V^2)*t^2=0. The remaining factors in the explicit lift are nonzero by
+
+    (p-UV+t^2)*(p-UV-t^2)=S^2,  p=alpha*gamma,
+
+and the audited factorization of the Z-coordinates. Thus (3)-(4) are an
+affine rational point on both covers, with no omitted positive chart.
+
+## The exact cubic map and all branch values
+
+For each row define the raw split cubic
+
+    E_R: Y^2=(X-2WR)*(X+2WR)*(X-(W^2+R^2)).                  (5)
+
+On the nonexceptional chart the map to (1) is
+
+    s=2*R*Y/(X^2-(2WR)^2),
+    q=R*(X-2W^2)*(X-2R^2)/(W*(X^2-(2WR)^2)).                 (6)
+
+Clearing the denominator and reducing by (5) gives exactly (1). Put
+
+Conversely, every finite nonzero s in (1) maps to (5) by
+
+    X=2WR*(q+R/W)/s^2,
+    Y=s*(X^2-(2WR)^2)/(2R).
+
+The root exact symbolic replay checks this equation and both compositions.
+If X=2WR or X=-2WR, the quartic equation would force respectively
+s^2*(1-R/W)^2=0 or s^2*(1+R/W)^2=0. Since R^2 differs from W^2 by
+nonzero 2UV, these are impossible in this chart. Thus (6) recovers the
+constructed s and q, so the argument covers every rational point supplied
+by the identity-class lift. The check is in root_cpm_forward_map.json.
+
+For the projective divisor calculation put
+
+    a=2WR,  c=W^2+R^2.
+
+The divisor and projective limits are
+
+    (s)=(O)+(c,0)-(a,0)-(-a,0),
+
+    O,(c,0) -> s=0,   (a,0),(-a,0) -> s=infinity,
+
+with q/s^2=+1 at (a,0) and q/s^2=-1 at (-a,0). The two remaining pairs
+of finite torsion points map to
+
+    s=+1,-1,+R/W,-R/W,  q=0.                                 (7)
+
+Thus the complete exceptional support is {0,infinity,+/-1,+/-R/W}; 0 and
+infinity occur twice in the eight-point torsion catalogue, and the other four
+once each. The source value s0 in (3) is finite, nonzero, and avoids
+ +/-1,+/-R/W by the nonvanishing identities above. Consequently a
+nondegenerate master point cannot be one of the projective or branch
+exceptions in (7).
+
+## Rank, minimal models, and exact torsion
+
+The raw models, their global minimal models, and the exact rational
+isomorphism used by the independent geometry replay are listed below. The map
+column is the raw-to-minimal map (x,y) -> (x',y'); its inverse is stored in
+the certificate and was checked by round trip.
+
+| fiber/family | raw a-invariants [a1,a2,a3,a4,a6] | global minimal a-invariants | raw-to-minimal map |
+|---|---|---|---|
+| 57/56 C+ | [0,-82979234,0,-6883471649556100,571185204740881618027400] | [1,0,0,-35854125291530,82633621618337996052] | (x/16-13829873/8, -x/32+y/64+13829873/16) |
+| 42/41 C- | [0,-23164346,0,-536260080144100,12422114042445662258600] | [0,1,0,-44695149292500,115010796650410382400] | (x/4-3860725/2, y/8) |
+| 73/24 C+ | [0,-103047074,0,-9509208380128900,979896099628562887838600] | [1,0,0,-50971776823370,139699774897726926612] | (x/16-17174513/8, -x/32+y/64+17174513/16) |
+| 88/83 C- | [0,-403269698,0,-162002464912108804,65330685100361713932221192] | [1,0,0,-844575317788200,9447226615041644765232] | (x/16-67211617/8, -x/32+y/64+67211617/16) |
+| 73/50 C+ | [0,-163889882,0,-25153922570413924,4122473401902274695516968] | [0,1,0,-2131701273608660,37847448194132665334400] | (x/4-27314981/2, y/8) |
+| 97/66 C- | [0,-249553226,0,-45533171028100900,11362949720072316248503400] | [0,1,0,-4143256785235620,100376350458700007023200] | (x/4-41592205/2, y/8) |
+
+The raw models have full rational 2-torsion. Each primary and independent
+Magma input calls the documented
+`TwoPowerIsogenyDescentRankBound(E,T : Cutoff:=0, MaxSteps:=6)` routine on a
+rational 2-torsion point. Both lanes have HTTP-verified output, no GRH or
+BadPrimesHypothesis setting, and no analytic-rank call. The final image
+dimensions are:
+
+| fiber/family | IMAGE_DIMS_phi | IMAGE_DIMS_dual | rank bound |
+|---|---|---|---:|
+| 57/56 C+ | [0,0,0,0,0] | [4,4,4,4,4,2] | 0 |
+| 42/41 C- | [0,0,0,0,0] | [4,4,4,4,4,2] | 0 |
+| 73/24 C+ | [0,0,0,0,0] | [6,4,4,4,4,2] | 0 |
+| 88/83 C- | [1,1,1,1,0] | [3,3,3,3,2,2] | 0 |
+| 73/50 C+ | [0,0,0,0,0] | [4,4,4,4,4,2] | 0 |
+| 97/66 C- | [0,0,0,0,0] | [6,4,4,4,4,2] | 0 |
+
+The rank formula checked in both reports is the final-dimension sum minus two.
+The two independent rank-zero reports are
+`work/v1/audit/root_cpm6_primary_final.json` (SHA-256
+`68573ff565ff478692f3260ed174ac6cb14e5c1a205eceac4a1514d8b46ac21a`) and
+`work/v1/audit/root_cpm6_independent_final.json` (SHA-256
+`fbad1f7fbcf4faec8e88fd97b256972e909c07bd0d8af58cf46ee47855bf918d`).
+The primary report is PASS_RANK_CERTIFICATE_ARITHMETIC_ONLY; the independent
+report has the same status and the same six models and pairing data.
+
+For every row Sage with proof.all(True) computes
+
+    E_R(Q)_tors ~= Z/2Z x Z/4Z,  |E_R(Q)_tors|=8.
+
+The exact torsion generators generate all eight listed points. Independent
+good-reduction counts reach the same upper bound:
+
+| fiber/family | good-prime counts used | gcd bound |
+|---|---|---:|
+| 57/56 C+ | #E(F_11)=8 | 8 |
+| 42/41 C- | #E(F_11)=8 | 8 |
+| 73/24 C+ | #E(F_11)=16, #E(F_13)=8 | 8 |
+| 88/83 C- | #E(F_7)=8 | 8 |
+| 73/50 C+ | #E(F_11)=8 | 8 |
+| 97/66 C- | #E(F_7)=8 | 8 |
+
+This is an exact group computation plus a torsion upper bound, not a bounded
+point search. The independent geometry certificate is
+`work/v1/agents/cpm6_geometry/cpm6_geometry_certificate.json` (SHA-256
+`a3ddb7f4ca982ee0367405c90d5aefbfd8e64300c9dacedba71d4fba0947a794`), with
+the replay and scope described in
+`work/v1/agents/cpm6_geometry/CPM6_GEOMETRY_AUDIT.md`.
+
+## Excluding both full-five cosets
+
+The identity coset is excluded by (4), (6), rank zero, and the complete
+torsion support (7): the rational point s0 supplied by a nondegenerate master
+point would have to be one of the six values in (7), while the exact
+nonvanishing audit excludes all six.
+
+For the infinity coset, put
+
+    p=alpha*gamma, X=(t+alpha)*(t+gamma),
+    eta=(beta+alpha)*(beta+gamma), L=alpha+gamma+beta+t.
+
+The first translated Kummer coordinates are
+
+    dA1=[UV*X],  dB1=[2*eta].
+
+The hInfinity+<gA,gP> masks force dA1 to be [UV] or [-UV], and dB1=[2].
+Thus X is a square in Q(i) and eta is a rational square. The exact identities
+
+    (p+beta*t)*L^2=2*eta*X,
+    (p+beta*t)*(p-beta*t)=U^2*V^2
+
+give r^2=(p+beta*t)/2 and z=r+i*U*V/(2*r), so z^2=beta*t+i*U*V.
+With lambda=(beta+t)/W and kappa=((U+iV)/W)^2,
+
+    (lambda^2+kappa)*(lambda^2-conjugate(kappa))
+      =(2*lambda/W)^2*(beta*t+i*U*V),
+
+and w=(2*lambda/W)*z is a rational point on the mixed infinity cover.
+The denominator audit excludes X=0,L=0,r=0,lambda=0 for a positive
+nondegenerate point; lambda=infinity is only the excluded projective chart.
+
+The mixed cover maps to E0:y^2=x^3-x over K=Q(i). The exact terminal audit
+proves rank E0(Q)=0, rank E0^(-1)(Q)=0, rank E0(K)=0, and computes the
+complete eight-point torsion group. Good split reductions at 5 and 13 both
+have cardinality 8. The finite x-coordinates are 0,+/-1,+/-i: +/-i have no
+square roots in Q(i), while x=+/-1 gives nonrational lambda when U*V != 0.
+x=0 and the origin give lambda=0,infinity, the excluded projective cases.
+Therefore the infinity coset has no nondegenerate rational point.
+
+The uniform bridge and terminal check are recorded in
+`work/v1/audit/PROOF_FULL5_INFINITY_CM_BRIDGE.md` and
+`work/v1/audit/root_cm_infinity_bridge.json` (status
+`PASS_EXACT_CM_BRIDGE_ALGEBRA_AND_TERMINAL`). Independent replays are in
+`work/v1/agents/model_paper/43_bridge_algebra/verify_hinf_to_cm.pass.log` and
+`work/v1/agents/full_cover_geometry/verify_hinf_cm_bridge.pass.log`.
+
+## Theorem and scope
+
+For each of the six rows, a positive nondegenerate perfect cuboid would
+produce a rational point in either the identity or infinity coset of the
+certified full-five Kummer group. The identity coset maps to the corresponding
+C+ or C- quartic, whose rank-zero cubic has only the exceptional values (7).
+The infinity coset maps to the CM mixed cover, whose complete rank-zero and
+torsion audit has no nondegenerate lift. All denominator, branch, projective,
+and sign-chart exceptions are exactly the zero-edge or boundary cases listed
+above and are excluded by a>b>0 and U,V,W>0.
+
+Hence none of these six fibers contains a positive rational perfect cuboid.
+This is an unconditional replacement of their former GRH rank step, under the
+documented exact Magma higher-isogeny descent and the preserved algebraic
+certificates. It makes no statement about the other fibers, the remaining
+open ledger, or a global perfect-cuboid nonexistence theorem.

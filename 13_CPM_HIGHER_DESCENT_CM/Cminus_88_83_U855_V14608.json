@@ -1,0 +1,23 @@
+{
+    "target":  "Cminus_88_83_U855_V14608",
+    "input_file":  "Cminus_88_83_U855_V14608.m",
+    "raw_output_file":  "Cminus_88_83_U855_V14608.txt",
+    "raw_xml_file":  "Cminus_88_83_U855_V14608.xml",
+    "calculator_url":  "https://magma.maths.usyd.edu.au/calc/",
+    "endpoint":  "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+    "software_version":  "Magma V2.29-10",
+    "service_seed":  889069259,
+    "local_script_seed":  20260908,
+    "total_time_seconds":  18.96,
+    "total_memory":  "96.16MB",
+    "calculator_max_seconds":  60,
+    "calculator_max_input_bytes":  50000,
+    "http_status":  200,
+    "rankbound":  "0",
+    "image_dims_phi":  "[ 1, 1, 1, 1, 0 ]",
+    "image_dims_dual":  "[ 3, 3, 3, 3, 2, 2 ]",
+    "no_grh_setting_in_input":  true,
+    "no_analytic_rank_call":  true,
+    "no_ledger_change":  true,
+    "captured_utc":  "2026-09-08T18:23:39.9397183Z"
+}

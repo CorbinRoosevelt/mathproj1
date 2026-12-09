@@ -1,0 +1,1834 @@
+{
+  "geometry_scope": {
+    "fiber_closure_claimed": false,
+    "finite_search_used": false,
+    "inverse_s_support": "{0, infinity, +/-1, +/-R/W} on the complete E(Q)=torsion group",
+    "method": "exact symbolic identity, exact projective divisor exceptions, and Sage proof-gated torsion subgroup",
+    "raw_cubic": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+    "raw_quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+    "sign_infinity_bridge_claimed": false
+  },
+  "pari_factor_proven": 1,
+  "pari_version": "2.17.3",
+  "proof_all": true,
+  "records": [
+    {
+      "R": 6497,
+      "UVW": [
+        113,
+        6384,
+        6385
+      ],
+      "family": "Cplus",
+      "fiber": [
+        57,
+        56
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "1",
+          "0",
+          "0",
+          "-35854125291530",
+          "82633621618337996052"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:24:25.5023946Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_57_56_U113_V6384.m",
+            "input_file_sha256": "1afc3df90460d6f3102b3f13af52471a4fe052f27680c01656360aae0052f325",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cplus_57_56_U113_V6384.json",
+            "metadata_sha256": "7e2e64e3d3193bf7246f94ae86a1450dcb007ec077d53edd5f2384faa75b918a",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_57_56_U113_V6384.txt",
+            "raw_output_file_sha256": "58e6bff779b5c2243d2a3f9f81f399f1876c4e817d93fe806a8c648cb67c2306",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_57_56_U113_V6384.xml",
+            "raw_xml_file_sha256": "721b5dde90bf85967fb1fcf234035e5c78aa6fe6debe428f9e6b03e34be91461",
+            "service_seed": 2472126866,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_57_56_U113_V6384"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:35:11.9670907Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.m",
+            "input_file_sha256": "f0ce7c2f27306c9454f8878d3e983e5d7296a731697968d51141e2a3b30a1563",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.json",
+            "metadata_sha256": "882ca2660100a0c49c5b4b2a80e7dbe70978879e9ff18a1a62bcb184e6141dcb",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.txt",
+            "raw_output_file_sha256": "d7178e83426d22d7cde7aa3ed1fa47618df348816d34cef46af915caf97a735b",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_57_56_U113_V6384.xml",
+            "raw_xml_file_sha256": "fb04ba4f7a3562ad61358d9dbd8626deb42da90921568c2707b3495ede1caa49",
+            "service_seed": 939330223,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_57_56_U113_V6384"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "6497/6385",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-82979234",
+          "0",
+          "-6883471649556100",
+          "571185204740881618027400"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "-82966690",
+          "82966690",
+          "82979234"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "16*x + 27659746",
+          "32*x + 64*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/4",
+          "-13829873/8",
+          "-1/2",
+          "13829873/16"
+        ],
+        "rational_maps": [
+          "1/16*x - 13829873/8",
+          "-1/32*x + 1/64*y + 13829873/16"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "4",
+          "27659746",
+          "2",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": 1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-6497/6385": 1,
+          "0": 2,
+          "1": 1,
+          "6497/6385": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-6497/6385",
+          "0",
+          "1",
+          "6497/6385",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "81536450",
+              "18424351680",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "82966690",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "-82966690",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "6497/6385",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "81536450",
+              "-18424351680",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "6497/6385"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "81536450",
+              "18424351680",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-6497/6385"
+          },
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "82966690",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "82979234",
+              "0",
+              "1"
+            ],
+            "q": "-6497/6385",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "84422018",
+              "-18747535296",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "84422018",
+              "18747535296",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 8,
+              "p": 11
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": -3361,
+      "UVW": [
+        83,
+        3444,
+        3445
+      ],
+      "family": "Cminus",
+      "fiber": [
+        42,
+        41
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "0",
+          "1",
+          "0",
+          "-44695149292500",
+          "115010796650410382400"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:23:20.1740851Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_42_41_U83_V3444.m",
+            "input_file_sha256": "9dc8c4885713198c4b35a077abb108056e125014910e73223deba39eeee207e8",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cminus_42_41_U83_V3444.json",
+            "metadata_sha256": "27be8030d5e1631e6665606f62ad3f55ed427436cc76434383676b6952ec8161",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_42_41_U83_V3444.txt",
+            "raw_output_file_sha256": "d61dcc49bb0f4924f3c2bbab324e95086c431de29c9eb7cd64d55522fc4d4473",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_42_41_U83_V3444.xml",
+            "raw_xml_file_sha256": "8ee35b1373c558817c7395c428c899594f345b286f79ddea9c1806c9c0c628da",
+            "service_seed": 2286072406,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_42_41_U83_V3444"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:34:09.0392118Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.m",
+            "input_file_sha256": "d53e602d5776c684c6275db9a5a8f381d817fe9b5716949e2f1370138b05ab0c",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.json",
+            "metadata_sha256": "4d2da4cca3a2fdb849446f9bca76cc0b56d89df5ae28d16b1e8e4535921f8b53",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.txt",
+            "raw_output_file_sha256": "eee8680d754fc28feef41519bf8fbd645b1472ab7a27014d876115e556617fc5",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_42_41_U83_V3444.xml",
+            "raw_xml_file_sha256": "a6eee1c43f09bf425f7c0701f2bd723a6f80155ac94f5c0e35e44000951800e9",
+            "service_seed": 972227939,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_42_41_U83_V3444"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "-3361/3445",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-23164346",
+          "0",
+          "-536260080144100",
+          "12422114042445662258600"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "23157290",
+          "-23157290",
+          "23164346"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "4*x + 7721450",
+          "8*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/2",
+          "-3860725/2",
+          "0",
+          "0"
+        ],
+        "rational_maps": [
+          "1/4*x - 3860725/2",
+          "1/8*y"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "2",
+          "7721450",
+          "0",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": -1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-3361/3445": 1,
+          "0": 2,
+          "1": 1,
+          "3361/3445": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-3361/3445",
+          "0",
+          "1",
+          "3361/3445",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "22592642",
+              "3842994288",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "23157290",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "-23157290",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "-3361/3445",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "22592642",
+              "-3842994288",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "22592642",
+              "3842994288",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          },
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "23157290",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "23164346",
+              "0",
+              "1"
+            ],
+            "q": "3361/3445",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "23736050",
+              "-3939040560",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "3361/3445"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "23736050",
+              "3939040560",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-3361/3445"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 8,
+              "p": 11
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 8257,
+      "UVW": [
+        4753,
+        3504,
+        5905
+      ],
+      "family": "Cplus",
+      "fiber": [
+        73,
+        24
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "1",
+          "0",
+          "0",
+          "-50971776823370",
+          "139699774897726926612"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:24:45.7486862Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_24_U4753_V3504.m",
+            "input_file_sha256": "1a520f9c877b295832ae167ebd7b160feffaf588db995178bf3330feefc64056",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cplus_73_24_U4753_V3504.json",
+            "metadata_sha256": "d15ff623e05749167de6e3f926193857409ceeb9c8d550ec7d873ca8042246df",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_24_U4753_V3504.txt",
+            "raw_output_file_sha256": "24b69c1ba3f9a11deec0acf1b82784b272b6a17bed0f8a41aa5fcee13873004b",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_24_U4753_V3504.xml",
+            "raw_xml_file_sha256": "b9c0ff33cb40c4c05425ac926fc3ff6289b0e6ebae78903d3600dfb5f46192f1",
+            "service_seed": 3978811269,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_73_24_U4753_V3504"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:35:33.1186920Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.m",
+            "input_file_sha256": "972425ada2384a7b465d5198245d814ab2e026c67edb045ca8d50d032a1e709d",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.json",
+            "metadata_sha256": "2a5c7452f7528b433be2a6cd009d4bc5dbd1997b97ed2965d223105742746823",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.txt",
+            "raw_output_file_sha256": "9526c6a9bf73bb55d6091318b451480e3a685ea62cdf776c0aa0ec3ddc7fb88c",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_24_U4753_V3504.xml",
+            "raw_xml_file_sha256": "cb42984245f21500c0bf938d792c864a2220126600a99aa06440dcf7598c73ae",
+            "service_seed": 871960275,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_73_24_U4753_V3504"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "8257/5905",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-103047074",
+          "0",
+          "-9509208380128900",
+          "979896099628562887838600"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "-97515170",
+          "97515170",
+          "103047074"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "16*x + 34349026",
+          "32*x + 64*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/4",
+          "-17174513/8",
+          "-1/2",
+          "17174513/16"
+        ],
+        "rational_maps": [
+          "1/16*x - 17174513/8",
+          "-1/32*x + 1/64*y + 17174513/16"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "4",
+          "34349026",
+          "2",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": 1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-8257/5905": 1,
+          "0": 2,
+          "1": 1,
+          "8257/5905": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-8257/5905",
+          "0",
+          "1",
+          "8257/5905",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "69738050",
+              "393379573440",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "97515170",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "-97515170",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "8257/5905",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "103047074",
+              "0",
+              "1"
+            ],
+            "q": "-8257/5905",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "136356098",
+              "-550065222336",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "136356098",
+              "550065222336",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "69738050",
+              "-393379573440",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "8257/5905"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "69738050",
+              "393379573440",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-8257/5905"
+          },
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "97515170",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 16,
+              "p": 11
+            },
+            {
+              "cardinality": 8,
+              "p": 13
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": -13753,
+      "UVW": [
+        855,
+        14608,
+        14633
+      ],
+      "family": "Cminus",
+      "fiber": [
+        88,
+        83
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "1",
+          "0",
+          "0",
+          "-844575317788200",
+          "9447226615041644765232"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:23:39.9397183Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 3, 3, 3, 3, 2, 2 ]",
+            "image_dims_phi": "[ 1, 1, 1, 1, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_88_83_U855_V14608.m",
+            "input_file_sha256": "c7870fb5d0f90e8d1a3281bd865afde83e3dd091a1ee340444f8d1dea50f83a3",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cminus_88_83_U855_V14608.json",
+            "metadata_sha256": "f3b81a6d1a01bae621e3844c258dc5cd046d02210a76471470071c7fc218a8ea",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_88_83_U855_V14608.txt",
+            "raw_output_file_sha256": "de489d2500088b58e06b140fb7d3d01f055f115e46e3908ba4ce45570de5cf1a",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_88_83_U855_V14608.xml",
+            "raw_xml_file_sha256": "0ae540ef5dff9c0e5d1587c463ea173da854d5db1be6aaa0a749f6d6a2cf2d9a",
+            "service_seed": 889069259,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_88_83_U855_V14608"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:34:28.4097323Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 3, 3, 3, 3, 2, 2 ]",
+            "image_dims_phi": "[ 1, 1, 1, 1, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.m",
+            "input_file_sha256": "a87aa54cb9be011118b674c3b5ad0a8874de7b17cc16d28278833c097198f718",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.json",
+            "metadata_sha256": "31e396629bb237da2fd099d8d79924711d0d983a407e5d43d5cf9156e8d0b2fb",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.txt",
+            "raw_output_file_sha256": "efa3926b72278167c7268ca66d99736272b1ddbddbe5673d8af3d3e311387d46",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_88_83_U855_V14608.xml",
+            "raw_xml_file_sha256": "57b5d635c21f421a5fef5463c3085ef68e3f918d6e1b4d986ed9a6e034fdd164",
+            "service_seed": 1005651611,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_88_83_U855_V14608"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "-13753/14633",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-403269698",
+          "0",
+          "-162002464912108804",
+          "65330685100361713932221192"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "402495298",
+          "-402495298",
+          "403269698"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "16*x + 134423234",
+          "32*x + 64*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/4",
+          "-67211617/8",
+          "-1/2",
+          "67211617/16"
+        ],
+        "rational_maps": [
+          "1/16*x - 67211617/8",
+          "-1/32*x + 1/64*y + 67211617/16"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "4",
+          "134423234",
+          "2",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": -1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-13753/14633": 1,
+          "0": 2,
+          "1": 1,
+          "13753/14633": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-13753/14633",
+          "0",
+          "1",
+          "13753/14633",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "378290018",
+              "687091078080",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "402495298",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "-402495298",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "-13753/14633",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "378290018",
+              "-687091078080",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "378290018",
+              "687091078080",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          },
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "402495298",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "403269698",
+              "0",
+              "1"
+            ],
+            "q": "13753/14633",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "428249378",
+              "-731055314880",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "13753/14633"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "428249378",
+              "731055314880",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-13753/14633"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 8,
+              "p": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": 10129,
+      "UVW": [
+        2829,
+        7300,
+        7829
+      ],
+      "family": "Cplus",
+      "fiber": [
+        73,
+        50
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "0",
+          "1",
+          "0",
+          "-2131701273608660",
+          "37847448194132665334400"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:25:06.2000267Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_50_U2829_V7300.m",
+            "input_file_sha256": "367495347ba46c140fccc22c57b763a6e0fc17307cebf700171f5872d60bed11",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cplus_73_50_U2829_V7300.json",
+            "metadata_sha256": "6f0270852e60627de92d1fb472e038ec5162eb04f97c9e692645eb7c17613c1c",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_50_U2829_V7300.txt",
+            "raw_output_file_sha256": "de2b7dfcff66d88ae34f3a42a00087f4f70a99a4c0020f730d59ed1d200f97f2",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cplus_73_50_U2829_V7300.xml",
+            "raw_xml_file_sha256": "d57ef77a7f5d2019d6c6f31b2bb129b2d55d5e78452fd3707e8005deb31347cc",
+            "service_seed": 4012234136,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_73_50_U2829_V7300"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:35:57.3942368Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 4, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.m",
+            "input_file_sha256": "266dd3dd1574c8e291afd6b36c1fe3231b022339646a9fad83bef1d5811c8a61",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.json",
+            "metadata_sha256": "6d3de9d25d70937230fe9fc60f9359106023a38fd62d067e0cac8c902fb441fd",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.txt",
+            "raw_output_file_sha256": "b5120f3ceba4940f96dab6d28c6413bf9111a2e14cc77a06cb7f1db645fb8996",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cplus_73_50_U2829_V7300.xml",
+            "raw_xml_file_sha256": "1c77e42ac62629833725d3d1a91c4024eda5f20077bd9cc9b91405b9317d621f",
+            "service_seed": 2960825600,
+            "software_version": "Magma V2.29-10",
+            "target": "Cplus_73_50_U2829_V7300"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "10129/7829",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-163889882",
+          "0",
+          "-25153922570413924",
+          "4122473401902274695516968"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "-158599882",
+          "158599882",
+          "163889882"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "4*x + 54629962",
+          "8*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/2",
+          "-27314981/2",
+          "0",
+          "0"
+        ],
+        "rational_maps": [
+          "1/4*x - 27314981/2",
+          "1/8*y"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "2",
+          "54629962",
+          "0",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": 1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-10129/7829": 1,
+          "0": 2,
+          "1": 1,
+          "10129/7829": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-10129/7829",
+          "0",
+          "1",
+          "10129/7829",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "122586482",
+              "646728637200",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "158599882",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "-158599882",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "10129/7829",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "122586482",
+              "-646728637200",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "10129/7829"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "122586482",
+              "646728637200",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-10129/7829"
+          },
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "158599882",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "163889882",
+              "0",
+              "1"
+            ],
+            "q": "-10129/7829",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "205193282",
+              "-836724277200",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "205193282",
+              "836724277200",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 8,
+              "p": 11
+            }
+          ]
+        }
+      }
+    },
+    {
+      "R": -7751,
+      "UVW": [
+        5053,
+        12804,
+        13765
+      ],
+      "family": "Cminus",
+      "fiber": [
+        97,
+        66
+      ],
+      "minimal_model": {
+        "ainvs": [
+          "0",
+          "1",
+          "0",
+          "-4143256785235620",
+          "100376350458700007023200"
+        ],
+        "global_minimal": true
+      },
+      "quartic_equation": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+      "quartic_map": {
+        "exact_polynomial_identity_verified": true,
+        "normalization": "t=W*s, q_raw=W^2*q with A=W and B=R",
+        "q_map": "R*(X-2*W^2)*(X-2*R^2)/(W*(X^2-(2*W*R)^2))",
+        "quartic": "q^2=(s^2-1)*(s^2-(R/W)^2)",
+        "raw_cubic_relation": "Y^2=(X-2AB)(X+2AB)(X-(A^2+B^2))",
+        "s_map": "2*R*Y/(X^2-(2*W*R)^2)"
+      },
+      "rank_zero_provenance": {
+        "complete_rational_group": "E(Q)=E(Q)_tors because both independent rank bounds are 0",
+        "proof_sources": [
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:24:04.5826456Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_97_66_U5053_V12804.m",
+            "input_file_sha256": "cf6458818cae7e144af0b767ee5fe295982bc009264ce3a17e214f69c58324d1",
+            "local_script_seed": 20260908,
+            "metadata": "work/v1/agents/magma_priority_runs/Cminus_97_66_U5053_V12804.json",
+            "metadata_sha256": "01e24792115a81169295b46fc8e97d9b74e3d0c2ba0eca9bbfc044ee89225b8e",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_97_66_U5053_V12804.txt",
+            "raw_output_file_sha256": "0184b8d2606d3afe7cc5cd6e659841f9044982c3da409a0c391fd2852d4b85cb",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/magma_priority_runs/Cminus_97_66_U5053_V12804.xml",
+            "raw_xml_file_sha256": "98ed77f0d92bf49d3e039489430d75f7c44c5fb643adaebec23d48b442e74d8c",
+            "service_seed": 2522655922,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_97_66_U5053_V12804"
+          },
+          {
+            "calculator_url": "https://magma.maths.usyd.edu.au/calc/",
+            "captured_utc": "2026-09-08T18:34:52.3264372Z",
+            "endpoint": "https://magma.maths.usyd.edu.au/xml/calculator.xml",
+            "image_dims_dual": "[ 6, 4, 4, 4, 4, 2 ]",
+            "image_dims_phi": "[ 0, 0, 0, 0, 0 ]",
+            "input_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.m",
+            "input_file_sha256": "8d1788043adf4593554df21bdb3511c4efcea6fc415b837a7d1bafacb5956979",
+            "local_script_seed": 314159265,
+            "metadata": "work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.json",
+            "metadata_sha256": "baf791e8d120c71b73c3c2e4fe334227b7c8a936c85e305d80443eab928f8e16",
+            "no_analytic_rank_call": true,
+            "no_grh_setting_in_input": true,
+            "rankbound": "0",
+            "raw_output_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.txt",
+            "raw_output_file_sha256": "89af7d60f76cc9d469b21c0dd70bd12a7da1bb57b4cd3b358bdff506e260e06e",
+            "raw_xml_file_path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/lvalue_adversary/magma_six_replay/Cminus_97_66_U5053_V12804.xml",
+            "raw_xml_file_sha256": "69b050d7fb73eb6f0edcb32522da74de5d1c41f6f1184e97e3eefb3b006e5a8c",
+            "service_seed": 905906361,
+            "software_version": "Magma V2.29-10",
+            "target": "Cminus_97_66_U5053_V12804"
+          }
+        ],
+        "rank_statement": "rank(E(Q))=0 from two independent rank-bound-zero replays"
+      },
+      "ratio_R_over_W": "-7751/13765",
+      "raw_model": {
+        "ainvs": [
+          "0",
+          "-249553226",
+          "0",
+          "-45533171028100900",
+          "11362949720072316248503400"
+        ],
+        "discriminant_nonzero": true,
+        "equation": "Y^2=(X-2WR)(X+2WR)(X-(W^2+R^2))",
+        "roots": [
+          "213385030",
+          "-213385030",
+          "249553226"
+        ]
+      },
+      "raw_to_minimal_isomorphism": {
+        "inverse_rational_maps": [
+          "4*x + 83184410",
+          "8*y"
+        ],
+        "inverse_tuple_u_r_s_t": [
+          "1/2",
+          "-41592205/2",
+          "0",
+          "0"
+        ],
+        "rational_maps": [
+          "1/4*x - 41592205/2",
+          "1/8*y"
+        ],
+        "reverse_torsion_roundtrip": true,
+        "torsion_roundtrip": true,
+        "tuple_u_r_s_t": [
+          "2",
+          "83184410",
+          "0",
+          "0"
+        ]
+      },
+      "scope_flags": {
+        "closure_status": "NOT_CLAIMED",
+        "fiber_closure_claimed": false,
+        "sign_infinity_bridge_claimed": false,
+        "sign_infinity_bridge_status": "PENDING_EXTERNAL_PROOF"
+      },
+      "sign": -1,
+      "torsion_and_inverse_catalog": {
+        "exception_divisor": "(s)=(O)+(c,0)-(a,0)-(-a,0), a=2WR, c=W^2+R^2",
+        "exception_values": {
+          "(-a,0)": "infinity",
+          "(a,0)": "infinity",
+          "(c,0)": "0",
+          "O": "0"
+        },
+        "infinity_branch_q_over_s2": {
+          "(-a,0)": "-1",
+          "(a,0)": "1"
+        },
+        "inverse_s_multiplicities": {
+          "-1": 1,
+          "-7751/13765": 1,
+          "0": 2,
+          "1": 1,
+          "7751/13765": 1,
+          "infinity": 2
+        },
+        "inverse_s_values": [
+          "-1",
+          "-7751/13765",
+          "0",
+          "1",
+          "7751/13765",
+          "infinity"
+        ],
+        "no_finite_point_search": true,
+        "torsion_exponent": 4,
+        "torsion_generation_check": true,
+        "torsion_generators": [
+          {
+            "order": 4,
+            "point": [
+              "120156002",
+              "2005915766448",
+              "1"
+            ]
+          },
+          {
+            "order": 2,
+            "point": [
+              "213385030",
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "torsion_invariants": [
+          2,
+          4
+        ],
+        "torsion_order": 8,
+        "torsion_points": [
+          {
+            "chart": "branch_at_infinity_plus",
+            "order": 2,
+            "point": [
+              "-213385030",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "1",
+            "s": "infinity"
+          },
+          {
+            "chart": "projective_infinity_O",
+            "order": 1,
+            "point": [
+              "0",
+              "1",
+              "0"
+            ],
+            "q": "-7751/13765",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "120156002",
+              "-2005915766448",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-1"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "120156002",
+              "2005915766448",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "1"
+          },
+          {
+            "chart": "branch_at_infinity_minus",
+            "order": 2,
+            "point": [
+              "213385030",
+              "0",
+              "1"
+            ],
+            "q": "infinity",
+            "q_over_s2_at_infinity": "-1",
+            "s": "infinity"
+          },
+          {
+            "chart": "affine_s_zero",
+            "order": 2,
+            "point": [
+              "249553226",
+              "0",
+              "1"
+            ],
+            "q": "7751/13765",
+            "q_over_s2_at_infinity": null,
+            "s": "0"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "378950450",
+              "-3562305576720",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "7751/13765"
+          },
+          {
+            "chart": "affine",
+            "order": 4,
+            "point": [
+              "378950450",
+              "3562305576720",
+              "1"
+            ],
+            "q": "0",
+            "q_over_s2_at_infinity": null,
+            "s": "-7751/13765"
+          }
+        ],
+        "torsion_points_complete": true,
+        "torsion_reduction_upper_bound": {
+          "equals_exact_torsion_order": true,
+          "gcd": 8,
+          "method": "gcd(#E(F_p)) over listed good primes; torsion reduction injectivity",
+          "rows": [
+            {
+              "cardinality": 8,
+              "p": 7
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sage_version": "10.9",
+  "schema": "PC_CPM_SIX_GEOMETRY_CERTIFICATE_V1_2026-09-08",
+  "source_ledger": {
+    "path": "work/v1/agents/baseline_ledger/grh_curve_models.json",
+    "sha256": "c773411897dc19a190cf817de4c6cce00a74c0ec0a930fccc09f7a9a68c8d964"
+  },
+  "source_script": {
+    "path": "13_CPM_HIGHER_DESCENT_CM/artifacts/final120/evidence/work/v1/agents/cpm6_geometry/verify_cpm6_geometry.sage",
+    "sha256": "5451348608cba7ed5efa3cd7e019ae01754db253f9600b99928857bfe281022c"
+  },
+  "status": "PASS_EXACT_CPM_SIX_GEOMETRY",
+  "target_count": 6,
+  "targets": [
+    [
+      57,
+      56,
+      "Cplus"
+    ],
+    [
+      42,
+      41,
+      "Cminus"
+    ],
+    [
+      73,
+      24,
+      "Cplus"
+    ],
+    [
+      88,
+      83,
+      "Cminus"
+    ],
+    [
+      73,
+      50,
+      "Cplus"
+    ],
+    [
+      97,
+      66,
+      "Cminus"
+    ]
+  ]
+}

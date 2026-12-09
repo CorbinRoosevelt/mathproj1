@@ -1,0 +1,9 @@
+Command: sage verify_hinf_cm_bridge.sage
+Sage: 10.9
+cross-product identity PASS
+L denominator identity PASS
+norm p+beta*t PASS
+CM square-root identity PASS
+hInf root to infinity cross-cover PASS
+EXCEPTIONS: p+beta*t nonzero by norm U^2V^2; L nonzero since L*(aa+gg+t-beta)=2X.
+PASS_HINF_CM_BRIDGE
