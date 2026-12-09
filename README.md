@@ -20,4 +20,4 @@ The current mathematical research state, literature audit, explicit local Kummer
 The exploratory full-2-Selmer enumerator is [`local_2selmer_experiment.py`](local_2selmer_experiment.py); its assumptions and sample outputs are documented in the research handoff. It is not an independently verified proof certificate.
 
 
-**Research status warning:** `local_2selmer_experiment.py` is quarantined pending correction of its Kummer-coordinate conventions. Do not rely on its former Selmer dimensions or the three sample rank-zero claims in older handoff sections. The controlling audit erratum is at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
+**Research status:** The initial quarantine of `local_2selmer_experiment.py` was reversed after rechecking the standard special-point Kummer formula; the original torsion triple was correctly ordered. Its outputs remain provisional pending independent Magma/Sage verification. See the latest correction at the end of [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md).
