@@ -908,3 +908,12 @@ The other ten retained patterns have no linear factor and cannot encode a ration
 A source-level audit confirms the theorem is stated for all integral cuboids (the proof internally reduces to the standard primitive core). The Lean build log reports 2020 successful jobs, the fresh theorem replay exits 0, and the axiom audit lists only propext, Classical.choice, and Quot.sound for both forbidden-diagonal theorems. The cuboid structure includes all three face-diagonal equations and the body-diagonal equation, so its statement matches the standard PCP definition.
 
 This is a genuine formal partial exclusion if the public source and logs correspond. We have not independently rerun the pinned toolchain. Priority is now to understand/generalise its Gaussian even-leg classification and compare it against AMRAL's p^2q/p^3q orbit work, rather than treating the result as mere computational evidence.
+
+
+## §39. Cipollini 968-fiber package and finite-base cross-check
+
+Cipollini arXiv:2609.14526 claims to eliminate all 968 fibers complementary to Peschmann's 1,072, giving all 2,040 admissible fibers with m≤100. The paper counts 585 rank-zero/concordant/infinity-class closures, 263 further covering/trace/Chabauty/Gaussian/CRT closures, and 120 final higher-descent/height-sieve cases.
+
+The companion repository is mrricky22/968-fibers and contains a 90,276,716-byte ZIP. The paper defers its all-order p-adic height-series tail estimate to proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. A Pith AI review flags this as a potentially load-bearing gap affecting 52 fibers, but the review did not independently verify its objection. Treat it as the first file to audit, not as a proven error. We have not extracted the ZIP.
+
+Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤100. The counts appear to match the same finite set; verify exact conventions and raw lists before claiming identity. See audit §22.
