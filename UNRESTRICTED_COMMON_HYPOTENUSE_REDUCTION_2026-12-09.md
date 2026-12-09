@@ -299,3 +299,21 @@ The pairwise-coprimality theorem for \(h_x,h_y,h_z\) says that at most one of \(
 The choice of which coordinate of each ordered pair receives the larger exponent depends on the chosen Gaussian prime \(\pi\); conjugating \(\pi\) reverses all orientations. The unordered exponent-pair statement is canonical.
 
 This gives a compact prime-by-prime encoding of the common-hypotenuse factorization, retaining the possibility that a prime divides both one edge's scale factor and the residual factor. It is a local classification only: the three cross-relations \(u^2=y^2+z^2\), \(v^2=x^2+z^2\), and \(w^2=x^2+y^2\) still have to be imposed globally. A proof of nonexistence would need to show that no collection of these local states can satisfy all three relations simultaneously.
+
+
+## 11. Additional formalized restrictions from an independent Lean project
+
+A separate public Lean 4 development, [yachi/lean-playground](https://github.com/yachi/lean-playground), contains proof files for two further restrictions:
+
+1. **No edge is a product of powers of at most two distinct primes.** Its `EdgeTwoPrimes.lean` states that every edge has at least three distinct prime factors, with no primitivity assumption. The file gives a proof based on the three Pythagorean relations containing a fixed edge and a residual Diophantine equation.
+2. **No face diagonal is a prime power.** Its `DiagonalPrimePower.lean` proves this for every face diagonal, again without assuming primitivity.
+
+In the notation of this note, the first restriction applies to each of \(x,y,z\), and the second to each of \(u,v,w\). These are stronger than the basic common-hypotenuse gcd constraints and should be included in any eventual global descent. In particular, none of the three Euclidean parameterizations may produce a face diagonal that is a prime power.
+
+The Lean source is a machine-checkable proof artifact, but this project has not been built or independently checked as part of the present repository update. I therefore record these as externally formalized results and do not claim to have independently verified their compilation here.
+
+- [EdgeTwoPrimes.lean](https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/EdgeTwoPrimes.lean)
+- [DiagonalPrimePower.lean](https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/DiagonalPrimePower.lean)
+- [PrimeSupport.lean](https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/PrimeSupport.lean), which gives a complete local prime-support classification for the seven lengths.
+
+These restrictions still do not solve the global problem: they constrain the prime support of individual lengths, but do not yet force incompatible supports across all six Pythagorean relations.
