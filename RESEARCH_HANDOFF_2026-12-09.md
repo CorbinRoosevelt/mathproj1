@@ -1297,3 +1297,17 @@ p\equiv1\pmod{12},\quad (k/p)=1,\quad
 p^{2a}\mid S,\quad p^b\mid Q,\quad p^{b+2a}\mid r^2+k.
 \]
 This remains compatible local data, not an obstruction.
+
+
+## §55. The reduced parameter r contains every coordinate prime (2026-12-09)
+
+The valuation cases proving \(m/h=r^2\) also show that every prime dividing \(m=xyz\) divides \(r\). If \(p\) divides exactly one coordinate, \(v_p(h)=0\), so \(v_p(m/h)=v_p(m)>0\). If \(p\) divides exactly two coordinates with valuations \(a,b>0\), the defining factors of \(R\) give \(v_p(h)=\min(a,b)\), with the equal bad-pair case excluded; hence \(v_p(m/h)=\max(a,b)>0\). As \(m/h=r^2\),
+\[
+\boxed{\operatorname{rad}(xyz)=\operatorname{rad}(m)\mid r.}
+\]
+
+The same valuations show \(2v_p(h)\leq v_p(m)\) for every \(p\mid m\), so \(h^2\mid m\). Since \(m=hr^2\), this gives \(h\mid r^2\). Finally, \(Q=th^2\), \(\gcd(t,m)=1\), and \(h^2\mid m\) imply
+\[
+\boxed{\gcd(Q,m)=h^2.}
+\]
+These are exact global necessary conditions, not a contradiction. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
