@@ -155,3 +155,23 @@ L_i(P_i)=m_i^{-1}\log_{\widehat E_i}([m_i]P_i),
 where \(m_i\in\{2,4\}\) is a \(p\)-adic unit and \([m_i]P_i\) lies in the formal group. The formal logarithm has coefficient loss at most \(v_p(n)\), and composition with the integral quotient map preserves the bound.
 
 This reduces the finite/branch chart obligation to checking the local model and normalizations, rather than computing a separate series at each branch. Infinity remains separate because the quotient points map to \(O\) there and the two singular local heights must be cancelled against each other.
+
+
+## 7. Exact residue-disk identity from Bianchi (important sharpening)
+
+Bianchi's paper gives the precise identity needed here, not merely the formal-group formula. In §4.1, equation (11), for a good ordinary prime and a residue disk represented by \(Q\), choose \(m\) prime to \(p\) such that \(m\overline Q=O\) (one may take \(m=\operatorname{ord}(\overline Q)\)). Then
+\[
+\lambda_p(Q)=
+-\frac{2}{m^2}\log_p\!\left(
+\frac{\sigma_p^{(\gamma)}(mQ)}{f_m(Q)}
+\right),
+\]
+where \(\sigma_p^{(\gamma)}\) is the sigma function associated to the local height splitting. In the ordinary case, \(\gamma\) is the unit-root Frobenius constant and this is the Mazur–Tate sigma function. The formula is Bianchi's equation (11), derived from Proposition 2.5 and the quasi-quadratic multiplication law. Bianchi notes that the numerator and denominator have precisely the same zeros, each with multiplicity one, so the quotient gives the analytic expression throughout the entire residue disk. Her footnote 7 explicitly recommends using the order of the reduced point for \(m\), which is exactly the disk-by-disk integer enumerated by our script.
+
+This clarifies the role of the gamma parameter: the local height \(\lambda_p\) already includes the \(\gamma\operatorname{Log}^2\) term in the Coleman-integral representation. The identity above expresses that *whole local height* as one logarithm of a sigma/division-polynomial quotient. In Cipollini's equation (9), the separate \(\alpha_i L_i^2\) terms are then additional global-rank-one corrections; they are not to be absorbed into \(\gamma\) without checking the height conventions.
+
+For an integral coefficient statement, one must still check the local model and the exact differential normalization. On a minimal good ordinary model, \(\sigma_p^{(\gamma)}(t)=t+\cdots\) has integral coefficients. Since \(m\) is prime to \(p\), multiplication by \(m\) is étale on the special fiber; at a residue point killed by \(m\), both numerator and denominator vanish simply. Their quotient after cancellation is therefore an integral analytic unit, after dividing by its constant unit. Its logarithm has degree-\(N\) coefficient valuation at least \(-\lfloor\log_p(N+1)\rfloor\).
+
+For the two \((38,29)\) quotients, the finite-disk orders found above are all \(m=2\) at \(p=11\), and \(m=2\) or \(4\) at \(p=13\). Thus the exact hypotheses \(p\nmid m\) hold on every finite disk. The remaining independent coefficient-budget check is the valuation of the global rank-one scalars \(\alpha_{UV},\alpha_{UW}\), with the sufficient threshold \(v_p(\alpha_i)\ge-4\). No numerical value for these scalars is asserted here.
+
+**Reference:** F. Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, Algebra & Number Theory 14 (2020), no. 9, 2369–2416, arXiv:1904.04622v2, Proposition 2.5, §2.1.2, and §4.1, equation (11), especially footnote 7.
