@@ -1,0 +1,103 @@
+===== SOURCE NOTE: proofs/PROOF_71_64_TWO_PRIMARY_PROJECTION.md =====
+Canonical source: work/v1/solo_grh_two_hours_20260910/PROOF_71_64_TWO_PRIMARY_PROJECTION.md. Relative source references resolve from that directory.
+
+# (71,64): remove the last six states without odd-prime saturation
+
+Conclusion: CLOSED_UNCONDITIONAL, subject to the final acceptance report.
+Use the exact original map, quotient maps, halves, height identities and
+exceptional-point analysis in PROOF_UNIFORM_HEIGHT_UPGRADES.md.
+
+Here U=945,V=9088,W=9137. The only required global groups are E_A and E_UV,
+both of exact algebraic rank one. Their certified subgroups have odd index.
+The rank-one equality uses the ordered pair E_UV,E_A. The common-prime joint
+Kummer/component states fall from 768 to 132 at 11, to 26 at 13, to 10 at 19,
+and to six at 29. Additional finite-field primes retained in the logs leave
+exactly these same six states; those extra primes are not necessary premises.
+
+## The projection lemma
+
+Let E/Q have a finite-odd-index subgroup H containing its rational torsion.
+At a prime q let the rational component group Phi have order c=2^a h with h
+odd. The map
+
+    E(Q) -> E(Q)/2E(Q) x Phi[2-primary],
+    Q -> (delta(Q), component(2h Q))
+
+has 2-primary image. Therefore its image from H equals its image from E(Q).
+Indeed the quotient of these images is both of odd order (dividing [E:H]) and
+of 2-power order. If 2^a=4, coefficients modulo 2 and the full torsion list
+suffice for the second coordinate as well as delta. A component correction is
+evaluated on this image afterwards. No assertion about the omitted h-primary
+component of Q or 2Q is made.
+
+## Exact local models at 2
+
+Use X_raw=u^2 X_min+r. In the order (E_A,E_UV), the models are:
+
+    E_A:  [0,-1,0,-2249479059475520,-41048547648944428090368]
+          u=1, r=-55656513, Kodaira I24*, c=4.
+    E_UV: [1,0,0,-140592441217220,641383557014756688912]
+          u=2, r=-27828256, split Kodaira I20, c=20.
+
+A separate generic Tate algorithm over the degree-one number field Q[a]/(a-1)
+confirms these reduction data. Its minimal model can differ by an integral
+unit-scale isomorphism, which is explicitly checked. It is a different
+implementation from the primary rational-model local-data calculation.
+
+For E_A retain gamma(2Q) directly. For E_UV retain gamma(5*2Q), which belongs
+to the order-four primary component. Split I20 has cyclic components j modulo
+20 with gamma(j)=-j(20-j)/20, including residue characteristic 2. For each
+observed gamma(5*2Q), enumerate ALL j with gamma(5j) equal to that value and
+retain all their gamma(j). This deliberately retains every possibility for
+the unknown order-five component. It is not a 5-saturation claim.
+The component formula, including characteristic 2, is Lemma 3.4 of
+[Naskrecki-Verzobio](https://arxiv.org/html/2203.02015v3).
+
+The primary table uses shifted non-torsion points, direct root-difference
+Kummer classes, and exact 4- and 8-multiplication formulas, which agree. The
+independent table uses unshifted points kG+T, k=0,1, including O and all torsion
+points. It evaluates coprime Psi_4^2/Phi_4 by the minimum-valuation formula.
+Every Kummer class, projected correction and retained option set agrees.
+
+## Denominators: every possible valuation of t
+
+The bounded correction gamma is not the full local height coefficient: the
+denominator terms d=max(0,-v_2(X_min)) must be included.
+
+If v_2(t)<0, integral r gives v_2(t^2-r)=2v_2(t) on both models, whence
+
+    d_A-d_UV=2v_2(u_A)-2v_2(u_UV)=-2.
+
+If t is 2-adically integral and odd, t^2+945^2 is 2 modulo 8 and cannot be a
+square. Thus t is even. Then t^2-r_A is integral, and t^2-r_UV is divisible
+by 4; both minimal X coordinates are integral, so d_A=d_UV=0. An independent
+enumeration modulo 128, versus the primary modulus 64, confirms exactly this
+necessary denominator profile for every residue passing all three square tests.
+These two cases exhaust Q_2; there is no bound on the numerator or denominator.
+
+Hence the full difference ell_A-ell_UV lies among gamma_A-gamma_UV plus 0 or
+-2. This exact superset suffices to exclude every remaining state.
+
+## The six terminal contradictions
+
+The Kummer mask support, root order and target numbering are fixed by the fresh
+global_states_71_64.json and omega_71_64.json, not by a hand-selected target.
+Masks are in order E_A,E_UV. The independent target-first reconstruction obtains:
+
+| Omega target indices | Kummer masks | Required ell_A-ell_UV | All retained possibilities |
+|---|---|---|---|
+| 22,23,94,95 | (386,384,2); (94,412,450) | -2 | -1/5,9/5,11/5,3,21/5,5 |
+| 296,297 | (0,0,0); (0,0,0) | 21/5 | -2,0,6/5,14/5,16/5,24/5 |
+
+Neither required value occurs in its option set. Thus all six states are
+excluded. This is a rational finite set calculation, with no floating-point
+comparison and no assumption about an odd subgroup index beyond its parity.
+The final direct-curve point set is the eight points at t=0 and eight at
+infinity, so no positive master-tuple specialization occurs on this fiber.
+
+Decisive fresh files are two_adic_states_71_64.json,
+independent_two_adic_71.json, independent_groups_71_64.json and
+independent_disk_71_64.json under the fresh main directory in the certificate
+index. The primary and independent scripts, every exact table and both replay
+logs are included. The same primary reviewer author conducted both implementations and
+the hostile audit; this is not an audit by a second person.

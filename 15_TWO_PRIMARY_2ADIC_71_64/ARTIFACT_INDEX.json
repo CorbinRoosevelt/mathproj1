@@ -1,0 +1,58 @@
+[
+  {
+    "bytes": 16131,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_71_64.json",
+    "role": "decisive_final120",
+    "sha256": "3d883e899795396c9753fee3f1358eb0335289ccee44ec1239f11993d0195515",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_71_64.json"
+  },
+  {
+    "bytes": 225,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_71_64.log",
+    "role": "decisive_final120",
+    "sha256": "4c9c476e7e5bfaf79ef601099c51525b0de0f28120bc92667a7c55d63133868d",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/independent_omega_71_64.log"
+  },
+  {
+    "bytes": 757,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.m",
+    "role": "decisive_final120",
+    "sha256": "2e66927b078c9d6191c741396830aae5ef25112d185ea110dd71635509399ab8",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.m"
+  },
+  {
+    "bytes": 460,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.submission.json",
+    "role": "decisive_final120",
+    "sha256": "908d52b484b0187375d7dcd07a8751545bd7417a7b2d8dac7c9fac9ca36641a8",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.submission.json"
+  },
+  {
+    "bytes": 8722,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.txt",
+    "role": "decisive_final120",
+    "sha256": "add3b462e4498578005a95a0801d10d137488ec005f90c9714be1bbde062edde",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.txt"
+  },
+  {
+    "bytes": 10866,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "15_TWO_PRIMARY_2ADIC_71_64/artifacts/final120/evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.xml",
+    "role": "decisive_final120",
+    "sha256": "be965281d5db80b40fb1792cad612e528017ddb8218a66c509972cb39aef85e6",
+    "source_path": "evidence/work/v1/solo_grh_two_hours_20260910/magma_rank_audit_71_64.xml"
+  },
+  {
+    "bytes": 5366,
+    "method": "15_TWO_PRIMARY_2ADIC_71_64",
+    "path": "proofs/PROOF_71_64_TWO_PRIMARY_PROJECTION.md",
+    "role": "restored_secondary",
+    "sha256": "15b9d5019175b5b5ec1818a6a47f0db88d5b9484134eca34b8162e4c1d2ee338",
+    "source_path": "proofs/PROOF_71_64_TWO_PRIMARY_PROJECTION.md"
+  }
+]

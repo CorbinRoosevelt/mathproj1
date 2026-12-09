@@ -1,0 +1,16 @@
+{
+  "all_fibers_unconditional": true,
+  "description": "The exceptional (71,64) exact 2-primary component/Kummer projection at 2, retaining odd-component corrections.",
+  "fiber_count": 1,
+  "heavy_replay_software": [
+    "SageMath 10.9",
+    "PARI 2.17.3",
+    "Magma 2.29-10"
+  ],
+  "layout": "artifacts/ preserves the decisive source/output trees used by this method; PROOF.txt consolidates human proof notes when the paper delegates details to the package.",
+  "method_id": "15_TWO_PRIMARY_2ADIC_71_64",
+  "paper_method_name": "Exact 2-primary projection at 2 for (71,64)",
+  "shared_dependencies": [
+    "00_COMMON"
+  ]
+}
