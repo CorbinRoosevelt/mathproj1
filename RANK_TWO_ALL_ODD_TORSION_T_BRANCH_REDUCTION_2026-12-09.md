@@ -462,3 +462,90 @@ cuboid branch. This result does not prove that the specialized curves
 for admissible rational \(k\) have positive rank, nor that their
 rational points enter \(0<r<C/2\). The generic rank is at least one,
 not determined exactly.
+
+
+## 8. The geometric generic Mordell--Weil rank is exactly two
+
+The completed-square family from §5 is
+\[
+E_k:\quad W^2=X^3+A_2(k)X^2+A_4(k)X+A_6(k),
+\]
+where
+\[
+A_2=4+12k,\quad A_4=32k^2+96k,\quad
+A_6=16k^2(k^2-8k+36).
+\]
+Its standard invariants, computed from the short Weierstrass
+coefficients, are
+\[
+c_4=256(3k^2-12k+1),
+\]
+\[
+c_6=-512(27k^4-216k^3+468k^2-144k+8),
+\]
+\[
+\Delta=-4096k^3(k-4)^3(27k^2-108k+8).
+\]
+
+We determine all singular fibers of the minimal elliptic surface over
+\(\mathbb P^1_k\).
+
+**Finite fibers.**
+- At \(k=0\), \(v(\Delta)=3\) and \(c_4(0)=256\ne0\), so the
+  fiber is multiplicative of type \(I_3\).
+- At \(k=4\), \(v(\Delta)=3\) and \(c_4(4)=256\ne0\), again
+  type \(I_3\).
+- At each root of \(27k^2-108k+8\), the discriminant has a simple
+  zero. The resultant of this quadratic with
+  \(3k^2-12k+1\) is \(9\ne0\), so \(c_4\ne0\) there. Each such
+  fiber is type \(I_1\). The two roots are distinct.
+
+**The fiber at infinity.**
+Put \(t=1/k\) and use the integral local coordinates
+\(x=t^2X\), \(w=t^3W\). The local equation has coefficients
+\[
+a_2=t^2A_2=4t^2+12t,\quad
+a_4=t^4A_4=32t^2+96t^3,
+\]
+\[
+a_6=t^6A_6=16t^2-128t^3+576t^4.
+\]
+It is minimal at \(t=0\), since \(v_t(a_2)=1\). The transformed
+invariants have
+\[
+v_t(c_4)=2,\qquad v_t(c_6)=2,\qquad
+v_t(\Delta)=4.
+\]
+Tate's algorithm in characteristic zero gives Kodaira type \(IV\)
+at infinity.
+
+The coefficient degrees show that this is an elliptic surface with
+fundamental line bundle \(\mathcal O_{\mathbb P^1}(1)\), hence
+\(\chi(\mathcal O_S)=1\). Its relatively minimal smooth model is
+therefore a rational elliptic surface, so its geometric Picard number
+is \(\rho(S)=10\).
+
+The reducible fibers are \(I_3,I_3,IV\). Their root lattices are
+\(A_2,A_2,A_2\), with total rank 6; the two \(I_1\) fibers
+contribute no root lattice. The Shioda--Tate formula now gives
+\[
+\boxed{
+\operatorname{rank}E_k(\overline{\mathbb Q}(k))
+=10-2-(2+2+2)=2.
+}
+\]
+This is an exact **geometric** generic rank computation.
+
+The section \(Q\) from §5 is nontorsion, as established by the
+good-reduction specialization at \(k=1\). Thus it accounts for one
+of these two independent geometric directions. Consequently
+\[
+1\le \operatorname{rank}E_k(\mathbb Q(k))\le2.
+\]
+The calculation does not yet decide whether the second independent
+section is defined over \(\mathbb Q(k)\) or only over an algebraic
+extension of the parameter field. In particular, it does not give a
+rank statement for every rational specialization in the cuboid
+interval. The Shioda--Tate formula used here is the standard identity
+\(\rho=2+\sum_v(m_v-1)+\operatorname{rank}MW\); see the cited
+elliptic-surface references.
