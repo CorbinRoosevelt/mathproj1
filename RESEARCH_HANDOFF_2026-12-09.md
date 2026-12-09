@@ -980,3 +980,15 @@ For any finite set of primes S, choose N>4 divisible by every p in S and set
 P_{N,N+3,N+4}(2N)=N⁴(5625N⁸+43500N⁷+152750N⁶+195980N⁵+207041N⁴+118992N³+299232N²+435456N+186624)>0.
 
 Thus even a *common integer candidate root* can satisfy every root-mod-p test in any preselected finite prime set, as well as Sharipov's elementary inequalities and gcd condition, without being an actual root. This is a precise obstruction to finishing by merely adding more fixed primes. It does not undermine the sieve's value as a necessary filter; it says the next step must use additional global arithmetic, such as the full parametrization identities, root-height constraints, or descent.
+
+
+## §44. Audit of the 17-prime Lean table entry count
+
+A source-level audit found a documentation mismatch in yachi/lean-playground. `ThirdConjectureMulti.lean` says the 17 imported tables contain 4,880 entries, but the generated headers and actual top-level entry counts in T13, T17, …, T79 sum to **3,861**:
+9, 17, 33, 41, 70, 85, 129, 141, 172, 193, 259, 332, 358, 439, 472, 525, 586.
+Independent SymPy factorization enumeration recovers the same per-prime counts. This is a documentation mismatch, not a theorem failure: the imported entries are still checked by `certTables_ok`. The reported many-prime irreducibility coverage is independently reproduced at 94.7727673507%. Full audit: [LEAN_TABLE_COUNT_AUDIT_2026-12-09.md](LEAN_TABLE_COUNT_AUDIT_2026-12-09.md).
+
+Research consequences:
+- Do not repeat 4,880 as the current count without qualification; use 3,861 entries present in the current imported table files and note the stale source comment.
+- The root-specific sieve counts for p=13,…,79 independently agree with the table-derived degree-one condition.
+- Continue toward global arithmetic/parametrization constraints; the fixed finite-prime root tests have the exact limitation in §43.
