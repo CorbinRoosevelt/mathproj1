@@ -1,0 +1,116 @@
+# Elliptic sigma-function route to the uniform height tail
+
+Date: 2026-12-08
+
+## 1. The exact object in the terminal sieve
+
+Cipollini's equation (9) on the genus-five curve is
+\[
+\rho(T)=\lambda_B(P_B(T))-\lambda_C(P_C(T))
+-\alpha_B L_B(P_B(T))^2+\alpha_C L_C(P_C(T))^2.
+\]
+Here \(P_B,P_C\) are points on two split elliptic quotients, \(L_B,L_C\) are their elliptic abelian logarithms, and
+\(\alpha_i=h_p(G_i)/L_i(G_i)^2\) for chosen non-torsion generators. The right-hand side of the height equation is a finite target set from the bad-prime calculation. Thus the all-order tail question is specifically a coefficient bound for two local elliptic height functions and two squared elliptic logarithms, pulled back to the same curve disk.
+
+This structure is more useful than treating \(\rho\) as an arbitrary analytic function.
+
+## 2. Literature identity for the local height
+
+Francesca Bianchi, *Quadratic Chabauty for (bi)elliptic curves and Kim's conjecture*, arXiv:1904.04622v2, gives the relevant elliptic local-height identities.
+
+For good ordinary reduction, on the formal group,
+\[
+\lambda_p(P)=-2\log_p(\sigma_p(P)),
+\]
+where \(\sigma_p(t)=t+\cdots\) is the Mazur--Tate \(p\)-adic sigma function and \(t=-x/y\) is the formal parameter. The local-height multiplication formula is
+\[
+\lambda_p([m]P)=m^2\lambda_p(P)-2\log_p(f_m(P)),
+\]
+with \(f_m\) the \(m\)-th division polynomial (up to the fixed normalization convention). Bianchi also explains that on a residue disk the local expansions of \(\sigma_p([m]P)\) and \(f_m(P)\) have precisely the same zeros, with the same multiplicity one. See her Proposition 2.5 and the discussion around the sigma/division-polynomial replacement in §4.1.
+
+Consequently, on a residue disk \(D\) whose reduced point \(\bar P_0\) has order \(m\) prime to \(p\), \([m]P\) lies in the formal group throughout \(D\), and
+\[
+\lambda_p(P)=-\frac{2}{m^2}
+ \log_p\!\left(\frac{\sigma_p(t([m]P))}{f_m(P)}\right).
+\]
+The quotient is an analytic unit on the disk: the numerator and denominator have the same simple zero divisor there. With integral good-ordinary sigma and an integral local parameter, Weierstrass preparation gives an integral analytic unit after cancellation of that common divisor. Its logarithm therefore has the standard coefficient loss of a single logarithm:
+\[
+v_p([s^N]\log U(s))\ge -\lfloor\log_p(N+1)\rfloor
+\]
+for \(U(s)\in 1+s\mathbb Z_p[[s]]\). Since \(p\nmid m\), the factor \(2/m^2\) costs no \(p\)-adic valuation for odd \(p\).
+
+This is the key local normal form to verify on Cipollini's accepted finite charts. It also resolves the apparent singularity of \(\log\sigma_p(t)\) at the origin: the division-polynomial factor cancels it before taking the logarithm.
+
+## 3. Concrete finite-field check for (38,29)
+
+For \((m,n)=(38,29)\),
+\[
+U=603,\qquad V=2204,\qquad W=2285.
+\]
+The two quotient curves in the terminal row are
+\[
+E_{UV}:y^2=x(x+U^2)(x+V^2),\qquad
+E_{UW}:y^2=x(x+U^2)(x+W^2).
+\]
+
+Direct finite-field point counts give:
+
+| prime | quotient | residues of the two parameters | discriminant factor \(A^2-B^2\) mod \(p\) | \(\#E(\mathbb F_p)\) |
+|---|---|---:|---:|---:|
+| 11 | \(E_{UV}\) | \(U=9,V=4\) | 10 | 8 |
+| 11 | \(E_{UW}\) | \(U=9,W=8\) | 6 | 16 |
+| 13 | \(E_{UV}\) | \(U=5,V=7\) | 2 | 16 |
+| 13 | \(E_{UW}\) | \(U=5,W=10\) | 3 | 16 |
+
+All four curves have good reduction, and all four group orders are prime to \(p\). Their traces are respectively \(4,-4,-2,-2\), so all four reductions are ordinary. Therefore, for every finite residue point on either quotient at either sieve prime, its reduction order \(m\) divides the displayed group order and is prime to \(p\). This removes the potentially serious \(p\)-divisibility loss in the multiplication-by-\(m\) sigma formula, uniformly over all finite residue disks.
+
+The point counts can be reproduced by summing \(1+\chi(x(x+A^2)(x+B^2))\) over \(x\in\mathbb F_p\), with the point at infinity added.
+
+## 4. Coefficient budget for \(\rho\)
+
+On a finite residue disk, if the sigma/division-polynomial quotient above is an integral unit for each quotient, the two local-height terms are logarithms of integral units times \(p\)-adic units. Their coefficient losses are at most one logarithmic loss each.
+
+The abelian logarithm \(L_i(P_i(s))\), after multiplying by the prime-to-\(p\) order of the reduced point to enter the formal group, is a formal-group logarithm. Its degree-\(j\) coefficient has valuation at least \(-v_p(j)\). Thus
+\[
+v_p([s^N]L_i(P_i(s))^2)\ge
+-2\lfloor\log_p(N+1)\rfloor.
+\]
+It follows that the target estimate
+\[
+v_p([s^N]\rho)\ge -4-2\lfloor\log_p(N+1)\rfloor
+\]
+is implied if the two fixed coefficients satisfy
+\[
+v_p(\alpha_B)\ge -4,\qquad v_p(\alpha_C)\ge -4,
+\]
+and the local chart substitutions and sigma/division-polynomial unit quotients are integral. The local-height terms themselves fit within this same budget. More generally, the exact condition is that the minimum valuation of all fixed prefactors in the four summands is at least \(-4\).
+
+At infinity, the individual local heights have logarithmic singularities because both elliptic points tend to \(O\), but their difference is regular. Put \(z=1/T\) and write
+\[
+y_i=T\,s_i(z),\qquad s_i(z)^2=1+d_i^2z^2,\quad s_i(0)\in\{\pm1\}.
+\]
+For \(P_{ij}=(T^2,T y_i y_j)\), the elliptic formal parameter is
+\[
+t_{ij}=-x/y=-z/(s_i(z)s_j(z)).
+\]
+Hence the ratio \(t_B/t_C\) is an integral analytic unit at \(z=0\), and so is
+\(\sigma_p(t_B)/\sigma_p(t_C)\). The difference
+\(\lambda_B(P_B)-\lambda_C(P_C)=-2\log_p(\sigma_p(t_B)/\sigma_p(t_C))\)
+is therefore a logarithm of an integral unit. The elliptic logarithms themselves vanish analytically at \(O\), so their squares are regular. This gives a candidate uniform treatment of the infinity chart, subject to checking the exact pair of quotient maps and chosen signs.
+
+At a branch disk, \(T\) may not be a valid local parameter on the genus-five curve. The local parameter must be taken on the curve (for example one of the \(y_i\)); the quotient maps must then be checked to have integral expansions. No claim of chart uniformity is made until that is done.
+
+## 5. Remaining exact obligations
+
+1. Verify that Cipollini's \(\lambda_i\) and \(L_i\) use exactly the local-height and abelian-logarithm normalizations above; record any scalar conversion.
+2. Extract the exact \(\alpha_B,\alpha_C\) data for (38,29) at \(p=11,13\) and certify the valuations. The required threshold is at least \(-4\), after all normalization factors are included.
+3. For every accepted finite residue disk, compute the reduction order \(m_i\), and certify the sigma/division-polynomial quotient is in \(1+s\mathbb Z_p[[s]]\) after its constant unit is normalized.
+4. Check the actual genus-five-to-elliptic quotient maps in every branch chart, not just the generic \(T\)-chart.
+5. Check the infinity cancellation using the exact quotient-pair signs and normalizations in the package.
+6. Repeat only after the (38,29) proof is complete; do not assume the same group-order or alpha-valuation bounds for the other seven terminal fibers.
+
+## 6. Assessment
+
+This is now a stronger and more targeted route than the earlier abstract formal-series criterion. It uses the precise decomposition in Cipollini's equation (9), Bianchi's sigma/division-polynomial identity, and the concrete fact that \(11\) and \(13\) divide none of the four finite-field group orders for the two (38,29) quotients.
+
+It is not yet a proof of the all-order tail bound: the alpha valuations, exact chart substitutions, and branch/infinity uniformity still need certification. But the central local-height terms now have a plausible integral-logarithm normal form, and the p-divisible multiplication issue is removed for every finite residue disk in this fiber.
