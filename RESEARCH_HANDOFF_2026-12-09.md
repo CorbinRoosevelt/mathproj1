@@ -917,3 +917,19 @@ Cipollini arXiv:2609.14526 claims to eliminate all 968 fibers complementary to P
 The companion repository is mrricky22/968-fibers and contains a 90,276,716-byte ZIP. The paper defers its all-order p-adic height-series tail estimate to proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. A Pith AI review flags this as a potentially load-bearing gap affecting 52 fibers, but the review did not independently verify its objection. Treat it as the first file to audit, not as a proven error. We have not extracted the ZIP.
 
 Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤100. The counts appear to match the same finite set; verify exact conventions and raw lists before claiming identity. See audit §22.
+
+
+## §40. Fresh internet research update (2026-12-09)
+
+A further literature and archive sweep is recorded in [INTERNET_RESEARCH_UPDATE_2026-12-09.md](INTERNET_RESEARCH_UPDATE_2026-12-09.md). This memo adds:
+- Yi Yu's 2026-12-01 AI-assisted prime–cofactor edge bound (p\le m^2), and the special exclusion of edges (4p^k) for (p\ge5). The paper is not Lean-formalized or human peer-reviewed, and its PDF/proof was not independently checked; treat it as a lead only.
+- Yi Yu's 2026-11-30 AI-derived mod-77 irreducibility family for Sharipov's third polynomial. It is family-specific and not human peer-reviewed; audit before use.
+- A full-PDF check of Asiryan arXiv:2611.10012: the normal form excludes 54/76 nontrivial degree patterns but explicitly does not exclude rational roots. With the cuboid rational-root/square condition, the relevant retained target is the 12 patterns already listed in §§35–37.
+- A deeper AMRAL crystallization cross-check: for (g=p^2q), 105 relations fall into 57 Gaussian-conjugation orbits; 15 are closed elementarily, 20 via a 2-adic gate, and 22 remain open. Closure requires both conjugate relations. Three one-conjugate proof obligations were corrected in the recomputation. The paper explicitly does not close (p^2q).
+- XDG-12's claimed (q\le9p^8) necessary condition and nine fixed-prime subfamilies, marked as not independently rerun.
+- PITC's 54 packages, whose own index says some Lean candidates were not kernel-compiled, some files are withheld, and the archive did not rerun/review packages individually. Do not count those as verified theorems.
+- A conditional Lean framework `umpolungfish/perfect_cuboid` with three explicit descent axioms; not a proof.
+
+**Current priority refinement:** (1) make the 12-pattern rational-root matrix for the third cuboid polynomial; (2) independently audit the prime–cofactor paper before integrating it with the existing edge prime-support theorem; (3) crosswalk AMRAL's 22 open (p^2q) orbits against Rfishmio's formal (p^2q/p^3q) exclusions and XDG-12 without assuming the parameter spaces coincide; (4) continue rank-two Kummer patterns while preserving the separate rank-three case.
+
+The internet update was committed on the non-main branch `research/internet-update-2026-12-09`; no existing branch was overwritten.
