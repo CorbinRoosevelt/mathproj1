@@ -1,0 +1,108 @@
+===== SOURCE NOTE: evidence/work/v1/audit/PROOF_UW_23_UNCONDITIONAL.md =====
+# Unconditional replacement certificates for 23 positive-UW fibers
+
+This is a replacement of the rank-zero step in 23 previously GRH-conditional
+closures. It does not eliminate any of the original 46 open fibers. All the
+arguments below are unconditional. The individual curve data and exact rational
+enclosures are in `lvalue_rankzero_all23.jsonl`; independent computations at a
+different precision and truncation are in
+`../agents/lvalue_adversary/independent_replay_all23.json`.
+
+## Exact necessary map and an elementary doubling obstruction
+
+Fix the paper's primitive pair m>n>0 and put U=m^2-n^2, V=2mn,
+W=m^2+n^2. For a nondegenerate master tuple write
+U1=a^2-b^2, V1=2ab, W1=a^2+b^2, with a>b>0.
+The unscaled brick is (U1 U, V1 U, U1 V). Its remaining face square is
+M=(V1 U)^2+(U1 V)^2 and its space square is
+F=(W1 U)^2+(U1 V)^2. Division by the common scale used for the primitive
+brick does not affect rational squareness of these expressions.
+
+Set t=U V1/U1. Every perfect specialization gives positive rational t,A,B with
+
+    A=U W1/U1,       A^2=t^2+U^2,
+    B=sqrt(F)/U1,   B^2=t^2+W^2.
+
+Thus P=(t^2,tAB) belongs to the nonsingular elliptic curve
+
+    E: Y^2=X(X+U^2)(X+W^2).
+
+The roots are distinct because 0<U<W. The map divides only by U1, which is
+strictly positive on the original fiber. Zero-edge cases a=0, b=0, a=±b
+are excluded by the original positivity hypotheses. P is finite and has X>0.
+This is a necessary map, so an inverse parametrization of all E(Q) is not
+required for exclusion.
+
+An explicit half proves P lies in 2E(Q), without a saturation assumption.
+Put S=t+A+B and T=tA+tB+AB. Then
+
+    Q=(t^2+T, tAB-S T)
+
+is rational, lies on E, and 2Q=-P. These are polynomial identities after
+substituting U^2=A^2-t^2 and W^2=B^2-t^2; they are checked in
+`verify_uw23_adjudication.py`. Here t,A,B>0 ensure that the displayed half
+has nonzero ordinate, so the affine duplication formula has no zero denominator.
+
+For each of the 23 curves, exact torsion enumeration gives Z/2 x Z/4,
+and its doubled subgroup is exactly {O,(0,0)}. The independent model auditor
+also counted reductions at good primes, and the gcd of the counts is 8;
+the four distinct rational 2-torsion points and
+(UW,UW(U+W)) of order 4 supply the lower bound 8. Hence the torsion bound
+does not depend on numerical rank, a generator search, or saturation.
+
+If rank E(Q)=0, every rational point is torsion and 2E(Q)={O,(0,0)}.
+This contradicts P in 2E(Q) with finite X=t^2>0.
+
+## Certified analytic input
+
+By modularity, E/Q has the weight-two modular L-function of conductor N.
+For root number +1 the Mellin transform and functional equation give
+
+    L(E,1)=2 sum_{j>=1} (a_j/j) exp(-2*pi*j/sqrt(N)).
+
+The coefficients are exact integers obtained from PARI's elliptic-curve
+coefficient algorithm through Sage `anlist`, with all proof flags enabled.
+Hasse's bound and the local Euler factors give
+|a_j| <= d(j)*sqrt(j) <= 2j; the last inequality follows by pairing divisors
+around sqrt(j). With z=exp(-2*pi/sqrt(N)), truncation after k terms has error
+at most 4*z^(k+1)/(1-z).
+
+The root computation uses Arb real balls at 128 bits and k=4*(isqrt(N)+1).
+The independent auditor uses 192 bits and k=3*(isqrt(N)+1). Both use rigorous
+ball arithmetic for pi, sqrt, exp, products, division and summation. The ball
+endpoints are converted with `exact_rational()`, preserving their outward
+dyadic bounds. A rational upper endpoint of the positive tail ball is added
+on both sides. Every resulting exact interval is strictly positive; the two
+independent intervals overlap for each curve. These are enclosures, not
+floating-point equality tests or heuristic analytic-rank estimates.
+
+The established modularity–Kolyvagin theorem implies
+L(E,1) != 0 => rank E(Q)=0. No GRH, BSD, Manin-constant bound, or semistability
+assumption is needed. In particular this proof does not use Sage `L_ratio`.
+
+Primary references: Breuil–Conrad–Diamond–Taylor, *On the modularity of elliptic
+curves over Q: Wild 3-adic exercises*, JAMS 14 (2001), 843–939,
+https://doi.org/10.1090/S0894-0347-01-00370-8;
+Kolyvagin, *Finiteness of E(Q) and Sha(E,Q) for a subclass of Weil curves*,
+Math. USSR-Izv. 32 (1989), 523–541,
+https://www.mathnet.ru/eng/im1191 (the standard rank-zero consequence includes
+the established auxiliary nonvanishing results).
+For the same convergent central-value expansion and certified tail workflow,
+see the official Sage reference and installed source:
+https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/lseries_ell.html.
+Our conservative coefficient bound is twice the tail bound used there and
+is derived explicitly above.
+
+## Scope and audit
+
+Fibers: (19,16), (42,23), (44,39), (48,31), (49,30), (53,40), (56,9),
+(56,11), (58,7), (69,40), (71,44), (72,55), (76,5), (76,59), (80,17),
+(82,23), (84,41), (85,44), (88,9), (89,72), (94,25), (96,31), (96,65).
+
+Independent auditor: `ROOT_HOME/lvalue_adversary` (independent reviewer, max reasoning).
+Root primary reviewer inspected the scripts, the exact interval endpoints, the torsion
+data, and the complete fiber implication, and replayed the symbolic half-map
+and ledger transition checks. The global final audit remains a later run phase.
+The accepted baseline partition after these replacements is
+968 = 871 CLOSED_UNCONDITIONAL + 51 CLOSED_CONDITIONAL(GRH) + 46 OPEN.
+Total closed remains 922. No global-exhaustion theorem is asserted.

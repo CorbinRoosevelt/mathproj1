@@ -1,0 +1,50 @@
+[
+  {
+    "bytes": 5392,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/final120/evidence/work/v1/audit/PROOF_UW_23_UNCONDITIONAL.md",
+    "role": "restored_secondary",
+    "sha256": "1ba6d7b5361229b0b061b5d82e4cede1bce6ddcf680323a03f8387302d2a04df",
+    "source_path": "audit/PROOF_UW_23_UNCONDITIONAL.md"
+  },
+  {
+    "bytes": 47967,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/primary/evidence/work/v1/agents/lvalue_adversary/independent_replay_all23.json",
+    "role": "primary_lvalue_evidence",
+    "sha256": "356f132b2f8dfc6f70ada779db973fd801443f3b0f15a9cfe3a151108d0d8698",
+    "source_path": "evidence/work/v1/agents/lvalue_adversary/independent_replay_all23.json"
+  },
+  {
+    "bytes": 45299,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/primary/evidence/work/v1/audit/lvalue_rankzero_all23.jsonl",
+    "role": "primary_lvalue_evidence",
+    "sha256": "d0edb17e67c4f884b1ce1a9a688d5888b11ba03442e04431e2fa637d4a9828e3",
+    "source_path": "evidence/work/v1/audit/lvalue_rankzero_all23.jsonl"
+  },
+  {
+    "bytes": 4412,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/primary/evidence/work/v1/audit/root_uw23_adjudication.json",
+    "role": "primary_lvalue_evidence",
+    "sha256": "f565439bc6ec30273f6112542e30bfe9b9d9b735c81410784ec29b3fc0a348aa",
+    "source_path": "evidence/work/v1/audit/root_uw23_adjudication.json"
+  },
+  {
+    "bytes": 4851,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/primary/evidence/work/v1/scripts/certify_lvalues_ball.py",
+    "role": "primary_lvalue_evidence",
+    "sha256": "d0c8e6384a37bf0ba2c89f1cbb3825084da6e186392109719533b8a2c4751d7b",
+    "source_path": "evidence/work/v1/scripts/certify_lvalues_ball.py"
+  },
+  {
+    "bytes": 2138,
+    "method": "12_EUW_CENTRAL_LVALUE_RANK_ZERO",
+    "path": "12_EUW_CENTRAL_LVALUE_RANK_ZERO/artifacts/primary/evidence/work/v1/scripts/verify_uw23_adjudication.py",
+    "role": "primary_lvalue_evidence",
+    "sha256": "bf7fa1e9cc273c9ba7423f8935596c173f88a66b033cc9b5e7a0611b016cd534",
+    "source_path": "evidence/work/v1/scripts/verify_uw23_adjudication.py"
+  }
+]
