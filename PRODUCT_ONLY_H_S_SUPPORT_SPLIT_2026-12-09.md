@@ -131,3 +131,16 @@ m=hr^2,quad \kappa=hk,quad S=(r^2-k)s^2,quad
 h^2(r^2+k)=s^2Q,quad \gcd(h,s)=1.
 ]
 This is a cleaner reduction, but the displayed equations still do not by themselves give a contradiction.
+
+
+## Full coprimality with the coordinate product
+
+The same observation gives more than (\gcd(h,s)=1). For a one-coordinate prime (p\mid m), the defining product gives (v_p(\kappa)=0), so (v_p(h)=0), (v_p(r)=v_p(m)/2>0), and (p\nmid k). Hence (r^2+k) is a p-adic unit. Also (Q) is a p-adic unit. Taking valuations in (h^2(r^2+k)=s^2Q) forces (v_p(s)=0). For two-coordinate primes, the unequal-valuation and equal-valuation good-pair arguments above already force (v_p(s)=0); the bad equal case is impossible.
+
+Consequently every prime dividing (m=xyz) is absent from (s):
+[
+oxed{\gcd(s,m)=1.}
+]
+In particular (\gcd(s,r)=\gcd(s,h)=1), since both (r) and (h) divide powers of (m) (indeed (r^2\mid m) and (h\mid m)).
+
+This is the clean form to carry forward. The earlier (h_1,D_x,D_y,D_z) decomposition is vacuous because (h_1=1); it is retained above as a record of the path and correction, not as an independent obstruction.
