@@ -401,7 +401,14 @@ The combination of yachi's ThirdConjecture descent and Asiryan's 22-pattern norm
 
 - A hypothetical nondegenerate cuboid gives a positive rational root of the third degree-12 polynomial (equivalently a factor X^2-r with r>0).
 - The yachi descent proves every nonzero rational root r is either a rational square or the negative of a rational square. It does **not** exclude the positive-square case.
-- A positive square root r=m^2 gives the reflected rational linear factors (X-m)(X+m). In the complete degree partition this is the 10+1+1 pattern: a degree-10 even irreducible factor plus the two linear factors. This is one of the 22 patterns retained by Asiryan's 54/76 theorem.
-- The normal form further forces the degree-10 factor to be an even irreducible factor with positive square constant term. This is a concrete algebraic target.
+- A positive square root r=m^2 gives the reflected rational linear factors (X-m)(X+m). If the remaining degree-10 quotient is irreducible, the complete degree pattern is 10+1+1; this is one of the 22 patterns retained by Asiryan's 54/76 theorem. If the quotient factors further, the complete pattern is one of the other retained patterns that also contains a paired linear factor.
+- In the 10+1+1 case, the normal-form sign equation has H-degree 1, so the degree-10 even factor has **negative** square constant term (not positive). More generally the sign equation constrains the product of signed-square constants according to the total degree of the non-even half H. This is a concrete algebraic target.
 
 Priority: attack the 10+1+1 pattern first. Derive its exact coefficient/constant-term constraints and compare them with the rational-root parametrisation, yachi's cuboid equivalence, and local prime restrictions. The other 21 retained patterns may be relevant to full irreducibility, but they are not the first PCP-specific target. The negative-square root / type-A branch is not the branch that rules out a perfect cuboid.
+
+
+## 19. Corrected scope of the positive-root factor-pattern target
+
+A positive rational root of the sextic gives a reflected pair of rational linear factors of the degree-12 polynomial. It does **not** force the entire remaining degree-10 quotient to be irreducible. Therefore the PCP-relevant subset of Asiryan's 22 retained complete patterns is the subset containing at least one paired degree-1 factor, not only 10+1+1. The 10+1+1 pattern is the simplest case, when the quotient is irreducible.
+
+In the 10+1+1 case, the normal form has one even degree-10 factor and H of degree 1. The sign equation gives its constant term as a **negative** rational square. The positive-square constant alternative applies to the special even-quartic branch of the obligatory-factor theorem, not to this degree-10 case. Preserve this sign carefully in any coefficient comparison.
