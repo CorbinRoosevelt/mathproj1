@@ -792,3 +792,8 @@ A cuboid gives a positive-(X) point in (2E''(mathbb Q)) with all four relevant s
 See [EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md](EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md) for source links and scope distinctions. We inspected the external source but have not cloned or built it independently.
 
 **Revised practical priority:** for any new fiber, investigate all three pair curves and (E'') in parallel. Do not duplicate the 91 listed fibers. The global obstacle remains unchanged: no known uniform theorem covers every admissible ((m,n)).
+
+
+## 26. Clarification of external descent hypotheses
+
+The external `FiberList.lean` README contains the sentence that the descent can only work on a pair whose curve has rank zero and (Sha[2]=0). However, the actual generic theorem `Descent.not_isSol` assumes only the elementary pair data and a finite `Covered` certificate; it has no rank or (Sha) hypothesis. `FiberDescent.lean` likewise says PARI/GP ranks only motivate the search and are not proof dependencies. Therefore the 91 Lean fiber theorems are unconditional as stated, with kernel-replayed finite certificates. Rank/Sha calculations are selection heuristics, not theorem hypotheses. The external README wording is imprecise/inconsistent; see §5 of `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md`.
