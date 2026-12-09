@@ -992,3 +992,35 @@ Research consequences:
 - Do not repeat 4,880 as the current count without qualification; use 3,861 entries present in the current imported table files and note the stale source comment.
 - The root-specific sieve counts for p=13,…,79 independently agree with the table-derived degree-one condition.
 - Continue toward global arithmetic/parametrization constraints; the fixed finite-prime root tests have the exact limitation in §43.
+
+
+## 8. Updated strategy after the October 2026 rank theorem and pair-O reduction
+
+The primary text of Valery Asiryan, *On the Rank Condition for Perfect Cuboids*, arXiv:2610.10643, has been read through its proof. It proves that the three points attached to any positive cuboid configuration generate a subgroup of rank at least two, not merely that the ambient curve has rank at least two. The proof repairs a parity gap in Paulsen–West using a geometric signed-sum lemma and Ingram primitive divisors. This is a necessary condition, not a nonexistence result. It fully closes rank zero and rank one, so no further research effort should be spent reproving those cases.
+
+The rank-two Kummer parity audit is the relevant next line. Its seven mod-2 patterns are already classified as necessary squareclass conditions, and the external Lean formalization covers the basic Kummer addition identities. A new consequence has now been added in §8 of RANK_TWO_PARITY_AUDIT_2026-12-09.md: in a two-odd, torsion-O pattern, using that both points lie on the same curve forces each of
+\[
+1-t_i^2\quad\text{and}\quad t_i/N
+\]
+to be rational squares. Hence each selected point gives a positive rational point on the genus-one quartic
+\[
+v^2=1-N^2u^4,
+\]
+birational to \(Y^2=X^3+4N^2X\). This is an exact strengthening of the pair-O branch, but not yet a contradiction; the third point and compatibility equation remain essential. The torsion-T pair branch is different and does not yield the same individual-square conclusion.
+
+### Research process rules
+
+1. **Literature before novelty claims.** Search for the exact reduction, not only broad keywords; inspect primary texts and state what is already established.
+2. **Partition the logical cases.** Keep generated rank two and generated rank three separate. The seven Kummer parity patterns cover rank two only.
+3. **One bottleneck at a time.** Derive a concrete lemma for a named parity branch, then test whether it actually excludes anything. Do not expand a sieve or parameter search without a mechanism that could prove a universal statement.
+4. **Independent verification.** Use symbolic algebra and exact rational calculations to catch sign/normalization errors, then prove the resulting identities on paper. External Lean results are references until independently built and audited.
+5. **A useful negative result must change the plan.** If a local condition is compatible or merely repackages known data, record that and stop repeating it.
+6. **No global overclaim.** Fixed-parameter finiteness, density zero, finite searches, and rank lower bounds are all compatible with the existence of an isolated perfect cuboid.
+
+### Current priority
+
+The best immediate target is the two-odd, torsion-O branch: combine its new quartic points with the formula
+\[
+t_3=\frac{1-t_1t_2}{t_1+t_2}
+\]
+and the same-curve condition \(N\eta_3^2=t_3(1-t_3^2)\). Determine whether this creates a genus-one or higher-genus covering with a tractable descent. In parallel, keep the torsion-T and all-odd branches open. The generated-rank-three case remains a separate global intersection problem on the compatibility surface in \(E_N^3\); no rank-two Kummer relation applies there.
