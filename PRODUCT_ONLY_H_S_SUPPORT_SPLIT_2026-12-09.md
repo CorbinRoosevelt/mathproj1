@@ -225,3 +225,42 @@ Indeed, a common prime divisor of t and r²−k also divides r²+k, hence divide
 \gcd(t,rk(r^2-k)h)=1.
 \]
 Here h|m, and the previous result gives gcd(t,m)=1. These are exact necessary conditions, but they still do not constrain primes shared by t and s.
+
+
+## Prime support of the overlap between s and t
+
+The remaining possible overlap between the reduced parameters has a stronger exact description. Recall
+\[
+r^2+k=t s^2,\quad Q=t h^2,\quad S=(r^2-k)s^2,
+\]
+with \(\gcd(t,r^2-k)=\gcd(t,h)=1\). Put
+\[
+F(x,y)=x^4+x^2y^2+y^4.
+\]
+The polynomial identity
+\[
+\boxed{F(x,y)=Q+S(x^2+y^2)}
+\]
+follows by substituting the definitions of \(Q\) and \(S\).
+
+For any prime \(p\mid\gcd(s^2,t)\), write \(a=v_p(s)>0\) and \(b=v_p(t)>0\). The two coprimalities above give
+\[
+v_p(S)=2a,\qquad v_p(Q)=b.
+\]
+Consequently the identity for \(F\) implies
+\[
+v_p(F)\geq\min(2a,b).
+\]
+Prime by prime, this proves the exact divisibility
+\[
+\boxed{\gcd(s^2,t)\mid x^4+x^2y^2+y^4.}
+\]
+This is stronger than merely saying that primes shared by \(s,t\) divide the quartic.
+
+The quartic factors as
+\[
+x^4+x^2y^2+y^4=(x^2+xy+y^2)(x^2-xy+y^2).
+\]
+Every prime dividing \(\gcd(s^2,t)\) is coprime to \(xyz\), and the previous local argument shows it is congruent to \(1\pmod3\). In particular it is odd and cannot divide both displayed factors: their difference is \(2xy\), a unit at such a prime. Thus the prime-power contribution of \(\gcd(s^2,t)\) is supported in exactly one of the two Eisenstein norm factors.
+
+**Status and limitation.** This does not force the overlap to be trivial: primes \(p\equiv1\pmod3\) can divide either factor. It converts the unresolved overlap into a divisor of a specific quartic in the original coordinates, with a precise allocation between two coprime factors. No contradiction or descent follows yet.
