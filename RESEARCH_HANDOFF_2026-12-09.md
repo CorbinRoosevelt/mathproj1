@@ -1149,3 +1149,13 @@ All exact rational valuation assertions and both branch identities passed. This 
 ### 47.5 Scope and next step
 
 The result above is a synthesis of the source's `A_sq_mul_Q`, `onevar`, `twovar_lt`, `twovar_eq_good`, and `twovar_eq_bad` mechanisms. It may overlap the unpublished Odom paper's Route F / Proposition 6.1 work; no novelty claim is made. The immediate research task is to derive a genuinely new global restriction on the simultaneous square conditions (m_1=r^2), (e=s^2), the squarefree kernels ((\alpha,\beta,\gamma)), and the no-bad-prime condition. Do not merely rerun a larger bounded scan or repeat the local valuation bookkeeping.
+
+A useful exact repackaging of this remaining system is obtained by writing (m_1=r^2), (e=s^2), (k_1=k), (d=r^2-k). Then
+[
+m=xyz=hr^2,quad \kappa=hk,quad S=(r^2-k)s^2,
+]
+and the identity (m^2-\kappa^2=SQ) gives
+[
+\boxed{h^2(r^2+k)=s^2Q.}
+]
+Here (0<k<r^2), (gcd(r,k)=1), (r,s) are odd, and (k) is divisible by (16) (since (v_2(R)\ge8), (h) is odd, and (kappa^2=R)). From the kernel decomposition (R=(\alpha\beta u_1^2)(\alpha\gamma u_2^2)(\beta\gamma u_3^2)), with (\gcd(\alpha\beta\gamma,m)=1), one has (\alpha\beta\gamma\mid k), because (h\mid u_1u_2u_3). This is a concrete coupled Diophantine system to attack; no contradiction has been derived from it yet.
