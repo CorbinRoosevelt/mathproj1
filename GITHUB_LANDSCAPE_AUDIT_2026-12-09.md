@@ -241,3 +241,12 @@ The repository also includes:
 - Kummer-character, blocker-prime, and modular-search experiments.
 
 This is useful for reproducing specific computations and comparing exact fiber coverage. It does not change the global quantifier: all of these lists are finite and leave infinitely many master tuples.
+
+
+## 8. Drew Carlson's magic-square-of-squares Lean project: method source, not cuboid result
+
+Repository: https://github.com/drew2apps/magic-square-of-squares-lean
+
+The perfect-cuboid base census explicitly borrows its first Gaussian-norm descent from this project. The magic-square repository has a detailed evidence ledger separating Lean-kernel proofs, computer-algebra results, AI-reviewed written arguments, and mere computation. Its README explicitly says the central magic-square existence problem remains open, and its written proofs have not been independently checked line by line.
+
+This is useful methodological context for auditing `perfect-cuboid-census`'s local squareclass sieve: inspect the exact source sections and tier of the borrowed norm-descent lemma rather than assuming the new adaptation inherits a formal proof. The magic-square repository is not itself a cuboid proof and should not be counted as a direct PCP exclusion.
