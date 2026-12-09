@@ -425,3 +425,17 @@ Reading the retained-pattern table together with the reflection condition gives 
 These are the patterns relevant to a rational root. The other ten retained patterns have no linear factor and cannot encode a rational root of the degree-12 polynomial. This is a sharper PCP-specific finite target than all 22 patterns.
 
 For any of these 12 patterns, the signed-square constant equation is product(epsilon_j)=(-1)^m, where m is the degree of one half of the non-even reflected factors. This should be used pattern-by-pattern; in particular 10+1+1 has m=1 and its sole degree-10 even factor has negative square constant.
+
+
+## 21. Rfishmio theorem-scope audit: formal statement and build evidence
+
+A closer source check confirms that the public theorem is stated as ForbiddenDiagonal k for all integral cuboids, not merely primitive ones. The Cuboid structure contains positive integer-valued (integer-coerced) edges, all three face diagonals, and the body diagonal, with exactly the four Pythagorean-square equations. The Primitive predicate is the standard condition that no integer d>1 divides all three edges.
+
+The p^2q and p^3q theorems reduce an arbitrary cuboid to its primitive core; every possible primitive diagonal divisor of p^k q is then either a prime power, pq, p^2q, or (for k=3) p^3q. The prime-power and pq cases are discharged by the earlier known obstructions, and the new Gaussian/EvenLegs arguments discharge the last cases.
+
+The repository's logs show:
+- Build completed successfully (2020 jobs).
+- a fresh replay of CuboidTheorems completed with exit 0;
+- the two theorem constants depend only on Lean's standard propext, Classical.choice, and Quot.sound axioms.
+
+This is strong evidence of a genuine kernel-checked partial theorem, although our project has not independently installed the pinned toolchain and replayed the build. It should be treated as an established external formal result conditional on the source/log integrity, not merely an experimental computation. It still leaves all other body-diagonal factorisation patterns open.
