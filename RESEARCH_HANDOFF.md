@@ -110,3 +110,13 @@ docs/51_exact_44_fiber_list_and_tail_scope.md
 
 ## New-conversation bootstrap prompt
 Continue the Cipollini 968-fiber proof audit. First read RESEARCH_HANDOFF.md in CorbinRoosevelt/mathproj1 on branch ccr-92cf07cd-v02ct4, then read docs/46_standing_novelty_gate_and_ledger.md and the latest scope notes. Check the current branch head. Do not ask me to resend the proof summary or the 38_29 Omega data. Apply the novelty/pruning gate before every substantial task, avoid repeating completed work, distinguish user-supplied from independently verified evidence, and commit substantive updates to the repository. Continue with the per-fiber dependency matrix for the 44 Proposition-5 variants and the eight rank-one cases; the global fact that the tail bound is load-bearing for all 52 is already established from the paper. Focus on whether the companion proof's all-accepted-chart lemma covers every rho/chart transformation.
+
+## Search-strategy correction (2026-12-08)
+
+The latest consistency pass read native TeX lines 113–205 directly. The paper explicitly lists **four** simple elliptic quotients of the genus-five curve (three pair-product quotients and E_A), then changes to the four-square model and immediately asserts an “exact full-five 2-descent.” The phrase is not defined in the body. Do not assume “full-five” means the independently reconstructed five-elliptic-factor Jacobian isogeny. That is a genuine geometric fact, but no source passage connects it to the descent claim.
+
+A targeted GitHub code search for “full-five”, “full five 2-descent”, “survivor space”, and “perfect cuboid” found no separate definition or exposed companion proof. This is only a negative search result. The public companion repository still exposes the large ZIP as its sole artifact; a direct fetch exceeds the connector's 64 MiB decoded-content limit. Do not repeat broad archive extraction or generic phrase searches.
+
+**Revised next task:** reconstruct the actual descent from the four-square condition: x, x-U^2, x-V^2, x-W^2 all squares. Identify its covering equations, squareclass variables, local conditions, and the origin of the rank-three degenerate subgroup and two sign-orbits. The four elliptic quotient maps and rational halves in the preceding section are correlated necessary images, not by themselves the full Selmer proof. Keep the five-factor Jacobian decomposition as secondary structural context, not as an interpretation of “full-five”.
+
+The status remains unresolved: the paper asserts a full descent for all 968 fibers; no descent definition, row ledger, or certificates have been independently inspected.
