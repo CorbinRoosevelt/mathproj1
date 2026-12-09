@@ -443,3 +443,59 @@ Thus, for every admissible coprime opposite-parity (m,n), the full local Kummer 
 Caution: this is only the local part of the global 2-descent. The global Selmer group still requires assembling compatible global squareclasses supported on the finite bad-prime set, and imposing the real local condition. It remains to compute that global group and test the t^2-square lifting condition. This result alone does not exclude any master-hit fiber.
 
 For the standard local-duality background, see Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, especially the discussion of Tate local duality and Selmer local conditions: https://math.mit.edu/~poonen/f01/weakmw.pdf.
+
+
+## 16. Erratum and corrected complete 2-adic Kummer basis
+
+**This section supersedes the incorrect 2-adic generator formula in §15.** The Kummer class of T2=(-2*V^2,0) is
+
+    T = (-1,-d,d),  d=U^2-V^2,
+
+not (-1,d,d). The sign in the second coordinate is essential.
+
+Let q=v_2(V)>=1. The complete local Kummer image at 2 has the following three generators, in shifted coordinate order (z,z+4*V^2,z+4*U^2):
+
+- q=1:
+      T = (7,3,5),  C = (5,5,1),  D = (2,6,3).
+  The third class comes from z=8. Indeed
+      z*(z+4*V^2)*(z+4*U^2)
+        = 256*(1+2*(V/2)^2)*(U^2+2),
+  and the two odd factors are both 3 mod 8, so their product is 1 mod 8. The three coordinate squareclasses are 2, 6, 3.
+
+- q=2:
+      T = (7,7,1),  C = (5,5,1),  D = (1,5,5).
+  The third class comes from z=16. Since V=4w with w odd,
+      z+4*V^2 = 16*(1+4*w^2),
+      z+4*U^2 = 4*(4+U^2).
+  Both parenthesized odd units are 5 mod 8, so the product is a square. The coordinate classes are 1, 5, 5.
+
+- q>=3:
+      T = (7,7,1),  C = (5,5,1),  D = (2,2,1).
+  The third class comes from z=32. Here 4*V^2/32 has valuation at least 3, so (z+4*V^2)/z is a square unit; also z+4*U^2=4*(8+U^2) is a square because U^2+8 is 1 mod 8. Thus the coordinate classes are 2, 2, 1.
+
+In all three cases the displayed generators are independent and generate eight classes. Since E[2] is constant over Q_2, H^1(Q_2,E[2]) has dimension 6; the local Tate pairing makes the Kummer image a maximal isotropic subspace of dimension 3. Hence these three classes give the full local Kummer image.
+
+The common class C=(5,5,1) comes from z=5 in every case. The T formulas above use the standard special-point definition of the Kummer map at T2.
+
+## 17. First global full-2-Selmer prototype
+
+A standard full 2-descent for E_(m,n) has global squareclass triples (b1,b2,b3) with product square. Outside the primes dividing 2*U*V*d, the good-reduction local condition forces even valuations; hence each coordinate is represented by a squareclass supported on -1 and the finite bad-prime set. The local conditions at the bad primes are the explicit bases in §§11, 13, and 16. At the real place, since the cubic has three real roots, the local image has two classes: the identity and the class of T2. In sign coordinates this is (1,1,1) together with (-1,-1,1) when d>0, or (-1,1,-1) when d<0.
+
+The new script local_2selmer_experiment.py enumerates this finite global squareclass space and intersects all these local conditions. It uses only the Python standard library. Its current sample output is:
+
+    (m,n)   U    V    d       bad primes                 dim Sel_2
+    (3,2)    5    12   -119   2,3,5,7,17                 2
+    (4,1)    15   8    161    2,3,5,7,23                 2
+    (5,2)    21   20   41     2,3,5,7,41                 3
+    (5,4)    9    40   -1519  2,3,5,7,31                 2
+    (7,2)    45   28   1241   2,3,5,7,17,73              2
+    (7,4)    33   56   -2047  2,3,7,11,23,89             2
+
+These are exploratory computations, not certified Selmer outputs yet. The next verification is to independently reproduce them in Magma or Sage, checking every local basis and the real-place condition. In particular:
+- the script assumes the local basis theorems in §§11, 13, and 16;
+- the support restriction at good primes must be stated using the standard unramified Kummer condition;
+- an independent implementation should compare the actual 2-Selmer group, not merely rank estimates or a rational-point search.
+
+The dimensions are consistent with the unavoidable rational 2-torsion image: T1 is divisible by 2, while T2 and T3 have the same nonzero class in E(Q)/2E(Q). A Selmer dimension of 2 or 3 is not itself a rank determination, since nontrivial Sha[2] may contribute. No nonexistence conclusion follows from this table.
+
+Primary reference for the general Selmer/local-duality framework: Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, https://math.mit.edu/~poonen/f01/weakmw.pdf.
