@@ -16,7 +16,7 @@ N=6,\qquad t=\frac1{49},\qquad \eta=\frac{20}{343}.
 Then
 \[
 6\eta^2
-=\frac{400}{117649}
+=\frac{2400}{117649}
 =\frac1{49}\left(1-\frac1{49^2}\right)
 =t(1-t^2).
 \]
