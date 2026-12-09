@@ -103,17 +103,15 @@ At a branch disk, \(T\) may not be a valid local parameter on the genus-five cur
 ## 5. Remaining exact obligations
 
 1. Verify that Cipollini's \(\lambda_i\) and \(L_i\) use exactly the local-height and abelian-logarithm normalizations above; record any scalar conversion.
-2. Extract the exact \(\alpha_B,\alpha_C\) data for (38,29) at \(p=11,13\) and certify the valuations. The required threshold is at least \(-4\), after all normalization factors are included.
-3. For every accepted finite residue disk, compute the reduction order \(m_i\), and certify the sigma/division-polynomial quotient is in \(1+s\mathbb Z_p[[s]]\) after its constant unit is normalized.
-4. Check the actual genus-five-to-elliptic quotient maps in every branch chart, not just the generic \(T\)-chart.
-5. Check the infinity cancellation using the exact quotient-pair signs and normalizations in the package.
-6. Repeat only after the (38,29) proof is complete; do not assume the same group-order or alpha-valuation bounds for the other seven terminal fibers.
+2. Extract the exact \(\alpha_{UV},\alpha_{UW}\) values (or enough exact \(p\)-adic precision to determine their valuations) for \(p=11,13\). The sufficient threshold remains \(v_p(\alpha_i)\ge-4\), after all normalization factors are included. No generic rank-one argument alone supplies this bound: the denominator \(\log_p(G)^2\) can be unusually \(p\)-divisible, so the actual generators and height normalization matter.
+3. Verify integrality of the cancelled sigma/division-polynomial unit in the exact minimal models and invariant-differential normalizations used in the package. The prime-to-\(p\) reduction orders needed for this step have been exhaustively computed: \(m=2\) on all eight finite disks at \(p=11\); at \(p=13\), \(m=2,4\) on the \(UV\) disks and \(m=2\) on the \(UW\) disks.
+4. Verify that the quotient maps and local parameters in the package agree with the integral finite-chart formulas. The genus-five model is smooth at 11 and 13, and the explicit maps \(P_{ij}=(T^2,T y_i y_j)\) are integral; their pullbacks remain integral at the ramification points. The finite branch-disk order enumeration is included in the script.
+5. Close the infinity cancellation using the exact quotient-pair signs and height/differential normalizations in the package.
+6. Only after these checks pass, compare the reconstructed coefficient proof with the companion derivation and then repeat the audit on the other seven terminal fibers. Do not assume their reduction-order or scalar bounds are the same.
 
 ## 6. Assessment
 
-This is now a stronger and more targeted route than the earlier abstract formal-series criterion. It uses the precise decomposition in Cipollini's equation (9), Bianchi's sigma/division-polynomial identity, and the concrete fact that \(11\) and \(13\) divide none of the four finite-field group orders for the two (38,29) quotients.
-
-It is not yet a proof of the all-order tail bound: the alpha valuations, exact chart substitutions, and branch/infinity uniformity still need certification. But the central local-height terms now have a plausible integral-logarithm normal form, and the p-divisible multiplication issue is removed for every finite residue disk in this fiber.
+The finite-disk part is now substantially narrowed: the exact Bianchi residue-disk identity applies with prime-to-\(p\) multiplication indices on every finite disk, and the quotient maps are integral on the smooth finite model, including branch points. The remaining load-bearing checks are the normalization-aware \(\alpha_i\) valuations, integrality of the cancelled unit in those exact models, and the infinity-chart cancellation. This is not yet an all-order tail proof, but the finite/branch geometry is no longer an open search problem.
 
 
 ## References and normalization notes
