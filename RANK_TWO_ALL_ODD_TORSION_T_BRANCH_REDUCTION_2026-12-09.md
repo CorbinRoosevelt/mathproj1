@@ -389,9 +389,11 @@ In particular:
   Since the upper endpoint of the admissible interval is
   \(k_*=2-10\sqrt3/9\), and
   \(27k^2-108k+8\) is positive for \(0<k<k_*\) and zero at
-  \(k=k_*\), the cubic has negative discriminant for every
-  admissible rational \(k\). At the endpoint it has a repeated root,
-  but that endpoint is irrational and so is not a rational parameter.
+  \(k=k_*\), while \(k-4<0\), the cubic has **positive**
+  discriminant for every admissible rational \(k\). It therefore has
+  three distinct real roots throughout the rational admissible interval.
+  At the endpoint it has a repeated root, but that endpoint is irrational
+  and so is not a rational parameter.
 - The Weierstrass discriminant is
   \[
   \Delta=-\frac{64}{27}(C-2)^3(C+2)^3(27C^2-100),
