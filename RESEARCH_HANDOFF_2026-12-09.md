@@ -901,3 +901,10 @@ The 22 retained patterns from Asiryan's normal form reduce to 12 that contain a 
 6+4+1+1, 6+2+2+1+1, 6+2+1^4, 6+1^6;
 4+4+2+1+1, 4+4+1^4, 4+2^2+1^4, 4+3^2+1^2, 4+1^8.
 The other ten retained patterns have no linear factor and cannot encode a rational root. Use the sign equation product(epsilon_j)=(-1)^m pattern-by-pattern; 10+1+1 has m=1 and a negative-square constant for its sole degree-10 even factor.
+
+
+## §38. Rfishmio p^2q/p^3q result: stronger verification status
+
+A source-level audit confirms the theorem is stated for all integral cuboids (the proof internally reduces to the standard primitive core). The Lean build log reports 2020 successful jobs, the fresh theorem replay exits 0, and the axiom audit lists only propext, Classical.choice, and Quot.sound for both forbidden-diagonal theorems. The cuboid structure includes all three face-diagonal equations and the body-diagonal equation, so its statement matches the standard PCP definition.
+
+This is a genuine formal partial exclusion if the public source and logs correspond. We have not independently rerun the pinned toolchain. Priority is now to understand/generalise its Gaussian even-leg classification and compare it against AMRAL's p^2q/p^3q orbit work, rather than treating the result as mere computational evidence.
