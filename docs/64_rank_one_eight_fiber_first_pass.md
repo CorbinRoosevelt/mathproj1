@@ -119,7 +119,7 @@ I also independently recomputed the expected bad-support set as the prime
 divisors of
 `2*U*V*W*(U^2-V^2)*(U^2-W^2)*(V^2-W^2)`.
 For each of the eight fibers, that prime set (ignoring the sign) matches
-exactly the `q)-list in its independent Omega JSON. This checks that the
+exactly the `q`-list in its independent Omega JSON. This checks that the
 visible local records use the full elementary root-difference support.
 
 This is favorable evidence for the local-Omega overapproximation. It is not
