@@ -44,6 +44,24 @@ Thus the public Peschmann scan partitions the exact admissible set into 1,072 pr
 
 The extracted CSV is \`data/peschmann_968_residual_fibers.csv\`. It retains the exact \((m,n)\) identifiers and the upstream rank-interval fields for the three quotient curves. It does not upgrade any \`proven=false\` row to a theorem; it simply records the complement of Peschmann's \`proven=true\` flag.
 
+## Meaning of the upstream \`proven\` flag
+
+The pinned upstream worker source was also inspected:
+https://github.com/renpe/euler-brick-obstructions/blob/358593717e23b3d867f9aea1e774831dca2deff7/paper3/analysis/jh_torsion_full_worker.py
+
+For each input pair, \`analyze_fiber\` constructs the three quotient curves \(E_{PQ},E_{uV},E_3\), computes rank bounds, and sets \`proven=true\) when one quotient has certified rank interval \([0,0]\) and exact torsion size equal to the required target:
+- \(E_3\): torsion order \(4\);
+- \(E_{uV}\): torsion order \(6\);
+- \(E_{PQ}\): torsion order \(6\).
+
+There is an additional \(E_{uV}\) lift-count refinement when rank is zero and torsion order is \(8\). The worker only accepts this refinement if the enumerated affine points plus points at infinity account for all eight torsion points and the lifted preimage count is exactly eight.
+
+The worker's rank routine uses PARI \`ellrank\`; when its interval is \([0,k]\) with \(k>0\), it may certify rank zero from a nonzero modular-symbol \(L(E,1)/\Omega_E\) value, with the code separately recording semistability because its Manin-constant justification depends on that hypothesis.
+
+This matches the mathematical description of Peschmann's torsion-intersection theorem in the native paper source: rank zero plus the appropriate torsion condition forces the genus-three curve's rational points to be only the eight degenerate points. It therefore gives strong provenance for identifying the JSONL \`proven=true\` set with Peschmann's 1,072-fiber set.
+
+**Limit:** this is a source-level interpretation of the public worker and paper, not an independent re-execution or complete correctness audit of Sage/PARI/Arb. The upstream script's logic and hypotheses still deserve their own audit if Peschmann's 1,072 theorem is part of the final chain.
+
 ## Cross-check against Cipollini's explicit fiber names
 
 A parser of the native TeX body extracted 63 distinct parenthesized integer pairs, one of which is the irrelevant \((0,0)\) from an algebraic expression. All 62 actual named fiber pairs occur in the 968-row complement. None occurs in the 1,072-row proven set.
