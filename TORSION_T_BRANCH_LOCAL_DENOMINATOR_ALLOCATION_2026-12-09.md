@@ -196,6 +196,99 @@ H>N_{\mathrm{ns}}^{1/4}.
 \]
 It is a restriction on the nonresidue-prime part of \(N\), not on primes \(p\equiv1\pmod4\). It does not give an absolute bound on \(N\), since the rational denominators may grow.
 
+## 4. The prime \(2\) and all primes where \(-1\) is not a square
+
+The same local square-class argument also applies at \(p=2\), because
+\(-1\) is not a square in \(\mathbb Q_2\).
+
+**Corollary.** For every prime \(p\mid N\) such that
+\[
+p=2\quad\text{or}\quad p\equiv3\pmod4,
+\]
+exactly one of \(v_p(t_1),v_p(t_2),v_p(t_3)\) is nonzero.
+
+For odd \(p\equiv3\pmod4\), the two unit coordinates have the same sign modulo \(p\) when the nonzero valuation is positive, and opposite signs when it is negative, as proved in §4 below. At \(p=2\), the same-sign distinction is not meaningful modulo 2.
+
+**Proof.** The proof in §4 below that all three valuations cannot be nonzero used only that \(-1\) is not a square in the local field: multiplying the three individual square conditions and dividing by the square condition for \(q/N\) shows that \((-1)^m\) must be a local square, where \(m\) is the number of negative valuations. Compatibility and the unique-minimum valuation argument force \(m\) to be odd if all three valuations are nonzero. This contradicts nonsquareness of \(-1\) in \(\mathbb Q_2\), as well as in \(\mathbb Q_p\) for \(p\equiv3\pmod4\). Thus at least one valuation is zero. Their sum is odd, so the number of nonzero valuations is odd; with at least one zero among three, it must be exactly one. \(\square\)
+
+## 5. A global denominator divisibility bound
+
+This local allocation has a global consequence in the original rational coordinates.
+
+Write each parameter in lowest terms:
+\[
+t_i=\frac{a_i}{b_i},\qquad 0<a_i<b_i,\qquad
+\gcd(a_i,b_i)=1.
+\]
+Define
+\[
+D_i=b_jb_k-a_ja_k,\qquad
+S_i=b_jb_k+a_ja_k,
+\qquad \{i,j,k\}=\{1,2,3\}.
+\]
+All six integers are positive.
+
+Let
+\[
+N_{\mathrm{ns}}=
+\prod_{\substack{p\mid N\\p=2\ \text{or}\ p\equiv3\pmod4}}p
+\]
+be the squarefree part of \(N\) supported on primes at which \(-1\) is not a local square.
+
+**Theorem.** In the all-odd torsion-\(T\) branch,
+\[
+\boxed{\quad
+N_{\mathrm{ns}}\ \mid\
+\prod_{i=1}^3(D_iS_i)
+=
+\prod_{i=1}^3
+\left((b_jb_k)^2-(a_ja_k)^2\right).
+\quad}
+\]
+In particular, with \(H=b_1b_2b_3\),
+\[
+\boxed{N_{\mathrm{ns}}<H^4.}
+\]
+
+### Proof
+
+Fix an odd prime \(p\mid N\) with \(p\equiv3\pmod4\). By the preceding corollary, there is a unique index \(i\) with \(v_p(t_i)\ne0\); the other two parameters \(t_j,t_k\) are \(p\)-adic units.
+
+If \(v_p(t_i)>0\), compatibility gives
+\[
+t_jt_k+t_i(t_j+t_k)=1,
+\]
+hence \(t_jt_k\equiv1\pmod p\). Therefore
+\[
+a_ja_k\equiv b_jb_k\pmod p,
+\]
+so \(p\mid D_i\).
+
+If \(v_p(t_i)<0\), the residue refinement in §4 gives
+\(t_jt_k\equiv-1\pmod p\). Therefore
+\[
+a_ja_k\equiv-b_jb_k\pmod p,
+\]
+so \(p\mid S_i\).
+
+For \(p=2\), the unique nonzero valuation again leaves \(t_j,t_k\) odd 2-adic units. Compatibility modulo 2 gives \(t_jt_k\equiv1\pmod2\), so \(2\mid D_i\).
+
+Thus every prime dividing \(N_{\mathrm{ns}}\) divides at least one of the six integers \(D_i,S_i\). Since \(N\) is squarefree, these distinct primes together divide their product, proving the divisibility. Finally,
+\[
+0<D_iS_i=(b_jb_k)^2-(a_ja_k)^2<(b_jb_k)^2.
+\]
+Multiplying over \(i=1,2,3\) gives
+\[
+0<\prod_iD_iS_i<(b_1b_2b_3)^4=H^4,
+\]
+and hence \(N_{\mathrm{ns}}<H^4\). \(\square\)
+
+This gives a denominator-height lower bound
+\[
+H>N_{\mathrm{ns}}^{1/4}.
+\]
+It is a restriction on the nonresidue-prime part of \(N\), not on primes \(p\equiv1\pmod4\). It does not give an absolute bound on \(N\), since the rational denominators may grow.
+
 ## 7. Verification
 
 The local statements are proved by valuations; the companion scripts `torsion_t_branch_local_valuation_audit.py` and `torsion_t_branch_denominator_divisibility_audit.py` provide finite consistency checks. The latter enumerates exact rational triples satisfying compatibility and checks the product identity and strict height bound. These computations are audits, not substitutes for the proofs.
@@ -252,5 +345,22 @@ The right side cannot be divisible by \(p\): if \(t_2t_3\equiv1\), then \(t_2,t_
 
 This refinement is specific to odd primes \(p\equiv3\pmod4\). It does not assert that such primes cannot divide \(N\).
 
+
+
+## 7. Verification
+
+The local statements are proved by valuations; the companion scripts `torsion_t_branch_local_valuation_audit.py` and `torsion_t_branch_denominator_divisibility_audit.py` provide finite consistency checks. The latter enumerates exact rational triples satisfying compatibility and checks the product identity and strict height bound. These computations are audits, not substitutes for the proofs.
+
+## 8. Scope and novelty caution
+
+This is a branch-specific restriction, not an exclusion of the all-odd T-branch and not a proof that perfect cuboids do not exist. It gives a lower bound on the product of the denominators in terms of the part of N supported on 2 and primes 3 modulo 4, but gives no absolute bound on N.
+
+Korec's 1992 Lemma 3.5(i) gives related pairwise-coprimality restrictions in a different integer parameterization when the body diagonal has a prime factor. The targeted search did not locate the local one-nonzero-valuation theorem for primes where -1 is a nonsquare, or the resulting global divisibility statement for N_ns, in this positive t_i model. This is a provisional novelty assessment, not a priority claim; the search is not exhaustive. Related background includes:
+
+- V. Asiryan, *On the Rank Condition for Perfect Cuboids*, arXiv:2610.10643 (2026): https://arxiv.org/abs/2610.10643
+- V. Asiryan, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, arXiv:2609.38650 (2026): https://arxiv.org/abs/2609.38650
+- I. Korec, *Lower Bounds for Perfect Rational Cuboids*, Mathematica Slovaca 42 (1992), 565–582: https://dml.cz/handle/10338.dmlcz/132903
+
+The result is compatible with the known open status of the perfect-cuboid problem.
 
 
