@@ -282,3 +282,28 @@ The order data can be refined by \(T\)-stratum:
 | 13 | 2 or 11 | 4 at each value | 4 (all) | 2 (all) |
 
 So the two nonzero \(T\)-strata at 13 are precisely the tame \(W\)-branch disks, and their quotient reduction orders are explicitly \(4\) and \(2\), respectively. This makes the local multiplication indices completely transparent.
+
+
+### Explicit integral local parameters for all finite strata
+
+At \(T=0\), each of the eight residue points is described by
+\[
+y_d(T)=\epsilon_d d\left(1+\frac{T^2}{d^2}\right)^{1/2},
+\qquad \epsilon_d\in\{\pm1\},\quad d\in\{U,V,W\}.
+\]
+Since \(d\) is a \(p\)-adic unit at 11 and 13, the binomial series has coefficients in \(\mathbb Z_p\), and \(T\) is an integral local parameter.
+
+At a \(W\)-branch point for \(p=13\), choose \(\iota\in\mathbb Z_{13}\) with \(\iota^2=-1\) and \(T_0=\pm\iota W\), with residue \(T_0\equiv\pm2\pmod{13}\). Set \(s=y_W\). Then
+\[
+T(s)=T_0\left(1+\frac{s^2}{T_0^2}\right)^{1/2},
+\qquad
+y_U(s)^2=T_0^2+U^2+s^2,\quad
+y_V(s)^2=T_0^2+V^2+s^2.
+\]
+The last two square roots have nonzero residues at these points, so Hensel's lemma gives integral power series in \(s^2\). Consequently \(P_{UV}\) is an even series in \(s\) (ramification index 2), while the \(Y\)-coordinate of \(P_{UW}\) is \(T(s)y_U(s)s\), with unit linear coefficient (unramified map). This explicitly verifies the tame integral pullback at both \(W\)-branch disks.
+
+At infinity, \(z=1/T\) and
+\[
+y_d/T=\epsilon_d(1+d^2z^2)^{1/2}\in\mathbb Z_p[[z]]^\times.
+\]
+Thus the formal parameters \(t_{ij}=-z/(s_i s_j)\) are integral series with unit linear coefficient, and the sigma-ratio argument in §4 is an integral-unit calculation.
