@@ -497,3 +497,20 @@ Also \(\gcd(a+b,m_0+n)\mid g_-\): modulo any common divisor, \(a\equiv-b\) and \
 \]
 
 This is the strongest master-coordinate restriction obtained from the coprimality \(\gcd(s,xyz)=1\) so far. It is still a necessary condition, not a contradiction.
+
+
+### Exact support refinements for the master gcd split
+
+The same sign analysis gives two useful refinements.
+
+First, for every odd prime \(p\mid g_+\), the congruences \(a^2\equiv b^2\) and \(m_0^2\equiv n^2\pmod p\) give signs \(a\equiv\epsilon b\), \(m_0\equiv\delta n\). The conditions \(p\mid am_0+bn\) and \(p\mid an+bm_0\) force \(\epsilon=-\delta\): if the signs agreed, both plus-combinations would be nonzero multiples of \(2bn\pmod p\). Thus either \(p\mid a-b\) or \(p\mid m_0-n\), so
+\[
+\boxed{\operatorname{rad}(g_+)\mid\operatorname{rad}(xy).}
+\]
+This sharpens the earlier support-in-\(xyz\) statement: no prime divisor of \(g_+\) can occur only in \(z\).
+
+Second, for every \(p\mid s\), the already proved \(p\mid a+b,m_0+n\), together with \(\gcd(a,b)=\gcd(m_0,n)=1\), implies \(p\nmid abm_0n\). Hence
+\[
+\boxed{\gcd(s,abm_0n)=1,\qquad s\mid\gcd(a+b,m_0+n).}
+\]
+The latter divisibility is stronger and more explicit than \(s\mid g_-\). In particular, the square factor \(s\) is a common divisor of the *sums* of the two coprime Euclid pairs, while being coprime to all four parameters themselves.
