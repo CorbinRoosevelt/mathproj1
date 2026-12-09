@@ -178,7 +178,7 @@ a_ja_k\equiv-b_jb_k\pmod p,
 \]
 so \(p\mid S_i\).
 
-For \(p=2\), the unique nonzero valuation again leaves \(t_j,t_k\) odd 2-adic units. Compatibility modulo 2 gives \(t_jt_k\equiv1\pmod2\), so \(2\mid D_i\).
+For \(p=2\), the unique nonzero valuation again leaves \(t_j,t_k\) odd 2-adic units. Thus their reduced numerators and denominators are all odd, so \(D_i=b_jb_k-a_ja_k\) is even and \(2\mid D_i\). This argument works whether the nonzero valuation is positive or negative.
 
 Thus every prime dividing \(N_{\mathrm{ns}}\) divides at least one of the six integers \(D_i,S_i\). Since \(N\) is squarefree, these distinct primes together divide their product, proving the divisibility. Finally,
 \[
