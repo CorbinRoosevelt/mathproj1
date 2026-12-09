@@ -1344,3 +1344,23 @@ This is an exact representation of the common quotient, not a contradiction. The
 Peschmann arXiv:2604.28072 §2.1–2.2 proves the master-tuple gcd splitting \(g_+g_- = \gcd(U_1,U_2)\), \(\gcd(g_+,g_-)=1\), where \(g_+=\gcd(am+bn,an+bm)\), \(g_- = \gcd(am-bn,an-bm)\), and factors the space-diagonal expression into the product of two sums of squares. This is strong methodological prior art for valuation splitting, though not the same literal formula as our \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\). Peschmann Theorem 1.2 classifies every primitive Euler brick by a master tuple; our all-odd \(x,y,z\) are not the physical edges (which have exactly one odd member), and an explicit map from Kantharr's three-parameter normal form to Peschmann's \((a,b,m,n)\) remains to be derived. Full comparison and correction are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
 
 Correction: the earlier chat's claim \(p\equiv1\pmod{12}\) for \(p\mid\gcd(s,t)\) was overstated. The proof gives \(p\equiv1\pmod3\), with both classes 1 and 7 mod 12 possible. The valid additional condition is \((-k/p)=1\), from \(p^3\mid r^2+k\), not \((k/p)=1\) unconditionally. The p=3 case is excluded by \(S\not\equiv0\pmod3\).
+
+## §59. Explicit master-tuple bridge for the product-only normal form (2026-12-09)
+
+Let \((A,B,C)\) be the primitive physical edges with \(A\) odd, and \(E,F,G,D\) the face/space diagonals. Kantharr's variables are \(x=E-B\), \(y=F-C\), \(z=D-G\). For Peschmann's master tuple \((a,b,m_0,n)\), put \(U_1=a^2-b^2\), \(V_1=2ab\), \(W_1=a^2+b^2\), \(U_2=m_0^2-n^2\), \(V_2=2m_0n\), \(W_2=m_0^2+n^2\), \(g=\gcd(U_1,U_2)\), \(u=U_1/g\), \(v=U_2/g\). Then \(\gcd(u,v)=1\), and the master tuple gives \(A=guv\), \(B=vV_1\), \(C=uV_2\), \(E=vW_1\), \(F=uW_2\). Consequently
+\[
+\boxed{x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad z=A^2/(D+G).}
+\]
+Here \(D=\sqrt{(vW_1)^2+(uV_2)^2}\) and \(G=\sqrt{(vV_1)^2+(uV_2)^2}\). Thus \(xy=uv((a-b)(m_0-n))^2\), \(\operatorname{sf}(x)=\operatorname{sf}(v)\), \(\operatorname{sf}(y)=\operatorname{sf}(u)\), and these two squarefree kernels are coprime.
+
+Combining with the product-only theorem \(A=rs\), \(r^2=\operatorname{lcm}(x,y,z)\), \(\gcd(s,xyz)=1\), gives \(rs=guv\), hence \(s\mid g\) and \(r=(g/s)uv\). In fact \(s\) is exactly the full part of \(g\) supported outside \(xyz\):
+\[
+s=\prod_{p\mid g,\ p\nmid xyz}p^{v_p(g)}.
+\]
+Using \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), for every \(p^e\Vert s\) we have \(p\nmid uv(a-b)(m_0-n)\) and \(p^e\mid U_1,U_2\), so \(p^e\mid a+b,m_0+n\). Therefore
+\[
+\boxed{s\mid\gcd(a+b,m_0+n),\quad s\mid g_-:=\gcd(am_0-bn,an-bm_0),\quad \gcd(s,abm_0n)=1.}
+\]
+Peschmann's \(g=g_+g_-\), \(\gcd(g_+,g_-)=1\), \(g_-^2\mid L=(am_0-bn)^2+(an-bm_0)^2\) then yields \(s^2\mid L\). Also the sign analysis for \(p\mid g_+\) shows \(p\mid a-b\) or \(p\mid m_0-n\), hence \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
+
+This is an exact necessary compatibility theorem, not a contradiction. The derivation and detailed prime-power proof are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. Literature source: Peschmann arXiv:2604.28072, Theorems 1.2, 2.1 and Corollary 2.3.
