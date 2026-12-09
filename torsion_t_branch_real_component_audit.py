@@ -27,9 +27,10 @@ assert sp.factor(L**2-D-4*(4-k)*(1-r)**2*(1+r)) == 0
 assert sp.factor(Xmap+4*k - 2*k*(y-L)/(1-r)**2) == 0
 
 # The shifted cubic is strictly positive for z >= 0 and 0 < k < k_* < 2/25.
-assert sp.expand(g.subs(X, z-4*k)) == (
-    z**3 + 4*z**2 + 16*k*(4-k)*z + 16*k**2*(4-k)**2
-)
+assert sp.factor(
+    g.subs(X, z-4*k)
+    - (z**3 + 4*z**2 + 16*k*(4-k)*z + 16*k**2*(4-k)**2)
+) == 0
 
 # Derive the necessary quartic for a rational half of Q_k.
 a2 = 4+12*k
