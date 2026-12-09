@@ -289,3 +289,21 @@ In a cyclic group of order \(p-1\), an element of exact order 6 is a square only
 \boxed{p\mid\gcd(s,t)\Longrightarrow p\equiv1\pmod{12}.}
 \]
 This strengthens the previous mod-3 restriction. It still does not rule out such primes.
+
+
+## Further p-adic data at a shared prime
+
+If \(p\mid\gcd(s,t)\), put \(a=v_p(s)\) and \(b=v_p(t)\). The first common-quotient equation gives the exact valuation
+\[
+\boxed{v_p(r^2+k)=b+2a.}
+\]
+In particular \(-k\) is a nonzero quadratic residue modulo \(p\). Since the preceding result gives \(p\equiv1\pmod{12}\), we have \((-1/p)=1\), and therefore
+\[
+\boxed{\left(\frac{k}{p}\right)=1.}
+\]
+So every prime shared by \(s,t\) is simultaneously constrained by
+\[
+p\equiv1\pmod{12},\quad (k/p)=1,\quad
+p^{2a}\mid S,\quad p^b\mid Q,\quad p^{b+2a}\mid r^2+k.
+\]
+These are compatible local conditions so far; they are not a contradiction. In particular the aggregate \(\gcd(s,t)\) (and \(\gcd(s^2,t)\)) is congruent to 1 modulo 12, with the convention that 1 satisfies this too.
