@@ -35,6 +35,18 @@ https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d
 
 Relevant source range: §2 opening, immediately after “The first 848 fibers”.
 
+## What the main manuscript actually defines
+
+A literal search of the pinned native TeX source finds:
+- “full-five”: 3 occurrences;
+- “Selmer”: 1 occurrence;
+- “survivor space”: 1 occurrence;
+- no other occurrence of “2-descent” or “2 descent”.
+
+The only substantive description is the opening paragraph of §2 quoted above. The other uses are a cross-reference in the six \(C_\pm\) rows and a brief acknowledgement. The main manuscript does not define the descent object, the descent map, the local Selmer conditions, the three degenerate generators, or the sign action. These details are therefore necessarily delegated to the companion package.
+
+This is a concrete **exposition/provenance gap in the paper body**, not a mathematical counterexample. It makes the companion descent proof and its per-fiber certificate ledger indispensable to independent verification.
+
 ## Why this outranks the tail-bound audit
 
 The tail estimate is a supporting analytic dependency for p-adic terminal disk tests. The full-five descent is a common reduction on every one of the 968 fibers. It asserts that every rational point relevant to the perfect-cuboid problem lies in one of the two covering classes later treated.
