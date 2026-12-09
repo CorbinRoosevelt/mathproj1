@@ -162,3 +162,42 @@ Study the three pairwise-coprime scale factors and the residual factor \(h_0\) t
 - Tim S. Roberts, [Some constraints on the existence of a perfect cuboid](https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf), *Australian Mathematical Society Gazette* (2010). The paper proves, among other constraints, that all prime factors of the space diagonal are \(1\pmod4\).
 - René Peschmann, [Quartic reductions and elliptic obstructions for perfect Euler bricks](https://arxiv.org/abs/2604.09328) (2026), for a different two-Euclid-pair reduction and the residual genus-3 square-value problem.
 - Stéphane Yelle, [An Elementary Obstruction to the Existence of a Perfect Cuboid](https://arxiv.org/abs/2602.00239) (2026). Its arXiv version explicitly presents exploratory gluing strategies and does **not** claim a global impossibility proof.
+
+
+## 7. Divisibility constraints carried by the scaling factors
+
+The gcd identity gives more than a convenient normalization. Since
+\[
+h_x\mid x,\quad h_x\mid D,\quad h_x=\gcd(D,u),
+\]
+we also have \(h_x\mid u\), and therefore
+\[
+\boxed{h_x^2\mid y^2+z^2.}
+\]
+Likewise,
+\[
+h_y^2\mid x^2+z^2,\qquad
+h_z^2\mid x^2+y^2.
+\]
+Furthermore, \(\gcd(h_x,yz)=\gcd(h_y,xz)=\gcd(h_z,xy)=1\). For example, if a prime divided both \(h_x\) and \(y\), it would divide \(D,x,y\), hence also \(z\), contradicting primitive edges.
+
+Consequently the following are *simultaneous* square-root congruences:
+\[
+\begin{aligned}
+(yz^{-1})^2&\equiv -1\pmod {h_x^2},\\
+(xz^{-1})^2&\equiv -1\pmod {h_y^2},\\
+(xy^{-1})^2&\equiv -1\pmod {h_z^2}.
+\end{aligned}
+\]
+The inverses exist by the coprimality just proved. These congruences are not additional independent conditions once the original Pythagorean equations are imposed, but they isolate exactly where the scale factors sit: each is a modulus on which a *different ratio of the other two edges* is a square root of -1.
+
+At an odd prime \(p\mid h_x\), write \(\alpha=v_p(D)\), \(\beta=v_p(x)\), and \(\gamma=v_p(u)\). From \(x^2+u^2=D^2\), if \(\beta\ne\gamma\), the nonarchimedean valuation of the left side is \(2\min(\beta,\gamma)\), so
+\[
+\min(\beta,\gamma)=\alpha.
+\]
+If \(\beta=\gamma\), the two terms can cancel p-adically; this is precisely the exceptional regime that must not be discarded. In particular, one cannot assume that \(v_p(x)=v_p(u)=v_p(D)\). The exact gcd identity only says
+\[
+\min(\alpha,\beta)=\min(\alpha,\gamma).
+\]
+
+**Possible next step:** use the pairwise coprime moduli \(h_x^2,h_y^2,h_z^2\) and the three inverse-square congruences together with the Euclidean parameter equations. A valid descent would need to control the equal-valuation cancellation case as well as primes dividing the residual factor \(h_0\); simply assuming primitive face triples would miss it.
