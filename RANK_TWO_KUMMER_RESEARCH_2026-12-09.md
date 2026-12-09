@@ -65,6 +65,13 @@ The seven nonzero parity patterns for `(r_1,r_2,r_3) mod 2` should be classified
 
 This is only a proposed reduction program for the rank-two case. The existence of a primitive relation in rank two is elementary, but the Kummer relation alone may be too weak. In rank three there is no nontrivial integral relation among these three generators; that case needs a different argument, perhaps using the geometry of the compatibility surface, height bounds, or a relation involving additional rational points. We must not silently assume rank two or claim that the seven parity patterns cover rank three.
 
+A first sign-only filter already reduces the torsion possibilities in these seven patterns. Let the torsion points be `O,S=(0,0),T=(N,0),U=(-N,0)`, with first Kummer coordinates `1,-1,N,-N`. Since every configuration point has `-N<x_i<0`, its first Kummer coordinate is negative. Therefore:
+- one odd coefficient: the torsion sum must be `S` or `U`;
+- two odd coefficients: it must be `O` or `T`;
+- three odd coefficients: it must be `S` or `U` by sign, and the cuboid identity `-x_1x_2x_3` square forces the product class `x_1x_2x_3` to be `-1`; for squarefree `N>1`, only `S` has first Kummer coordinate class `-1`. Thus the all-odd parity pattern forces the torsion sum to be `S`.
+
+For a one-odd pattern, the `U` alternative forces the corresponding point into `U+2E_N(Q)` and hence gives a quarter abscissa. The `S` alternative remains. For a two-odd pattern, the product of the two negative abscissas is positive and must be a square or have squareclass `N`, according as the torsion sum is `O` or `T`. This is a genuine first reduction, but not yet a contradiction; the other two Kummer coordinates and the compatibility equation still need to be imposed.
+
 ## 5. Audit flags for the finiteness paper
 
 The abstract of Asiryan's arXiv:2609.38650 asserts fixed-N finiteness and a rank-exponential bound, not nonexistence. A third-party automated review at Pith (not peer reviewed and not independently verified) raises three technical audit leads:
