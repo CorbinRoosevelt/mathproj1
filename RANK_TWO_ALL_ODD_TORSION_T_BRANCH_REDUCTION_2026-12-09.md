@@ -211,16 +211,29 @@ In particular, this is a birational equivalence over \(\mathbb Q\) for
 each rational admissible \(C\). The chosen point \((1,2-C)\) maps to
 the point at infinity.
 
-The Weierstrass discriminant, with the usual integral
-Weierstrass-model convention, simplifies to
+The Weierstrass discriminant, computed from the standard
+invariants
 \[
-\boxed{\Delta_C=-4096(C-2)^3(C+2)^3(27C^2-100).}
+b_2=a_1^2+4a_2,\quad b_4=2a_4+a_1a_3,\quad
+b_6=a_3^2+4a_6,
 \]
-It is nonzero throughout the admissible rational range. Indeed,
-\(C\ne\pm2\), and \(27C^2=100\) would force
-\(C=10/(3\sqrt3)\), which is irrational. Thus every rational
-parameter \(C\) arising in this branch gives a nonsingular elliptic
-curve, not a degenerate quartic.
+\[
+b_8=a_1^2a_6+4a_2a_6-a_1a_3a_4+a_2a_3^2-a_4^2,
+\quad
+\Delta=-\frac{b_2^2b_8+8b_4^3+27b_6^2-9b_2b_4b_6}{1728},
+\]
+simplifies to
+\[
+\boxed{\Delta_C=-\frac{64}{27}(C-2)^3(C+2)^3(27C^2-100).}
+\]
+**Correction:** an earlier version of this note displayed the same
+factorization with coefficient \(-4096\); that coefficient was an
+arithmetic error. The Weierstrass equation and the nonsingularity
+conclusion are unchanged. The corrected discriminant is nonzero
+throughout the admissible rational range: \(C\ne\pm2\), and
+\(27C^2=100\) would force \(C=10/(3\sqrt3)\), which is irrational.
+Thus every rational parameter \(C\) arising in this branch gives a
+nonsingular elliptic curve, not a degenerate quartic.
 
 This reformulation does not by itself settle the branch: the desired
 points must map back to rational \(r\) with \(0<r<C/2\), and must also
