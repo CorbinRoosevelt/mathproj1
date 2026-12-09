@@ -325,3 +325,44 @@ model with small polynomial coefficients in the small parameter
 experiments. The completed-square equation and the doubling formulas
 were checked by direct substitution into the curve and inverse
 birational map.
+
+
+## 6. Generic absence of rational 2-torsion
+
+The completed-square model has cubic
+\[
+g_k(X)=X^3+(4+12k)X^2+(32k^2+96k)X
++16k^2(k^2-8k+36).
+\]
+As a polynomial in \(X\) over the function field \(\mathbb Q(k)\),
+this cubic is irreducible. Indeed, it is monic in \(X\), and its
+specialization at \(k=1\) is
+\[
+g_1(X)=X^3+16X^2+128X+464.
+\]
+Modulo 5 this becomes
+\[
+\overline g_1(X)=X^3+X^2+3X+4.
+\]
+Its values at \(X=0,1,2,3,4\) are respectively
+\(4,4,2,4,1\) modulo 5, so it has no root in \(\mathbb F_5\).
+A cubic over a field is irreducible exactly when it has no root;
+hence \(\overline g_1\), and therefore \(g_1\) over \(\mathbb Q\),
+is irreducible. If \(g_k\) factored over \(\mathbb Q(k)\), its
+monicity and Gauss's lemma would give a factorization by positive
+degree monic polynomials in \(\mathbb Q[k][X]\); specializing
+\(k=1\) would preserve their degrees and contradict irreducibility
+of \(g_1\).
+
+Consequently the generic elliptic curve over \(\mathbb Q(k)\) has
+no nonidentity rational point of order 2: such a point would have
+\(W=0\), hence its \(X\)-coordinate would be a root of \(g_k\)
+in \(\mathbb Q(k)\).
+
+This is a generic-function-field statement only. It does **not**
+exclude rational 2-torsion on individual rational specializations
+\(k=k_0\); specialization can make an irreducible cubic reducible.
+It also does not imply that the specialized Mordell--Weil rank is
+zero or one. Its value is that the family has no rational 2-torsion
+section over the parameter line, so a generic 2-descent cannot start
+from a rational 2-torsion point.
