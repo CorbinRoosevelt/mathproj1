@@ -681,6 +681,24 @@
       "source_ids": [
         "SRC-YACHI"
       ]
+    },
+    {
+      "id": "M-05",
+      "statement": "For a physical cuboid, 5 divides the space diagonal iff at least one of the three gcds between an edge and its opposite face diagonal is divisible by 5; equivalently, if 5 does not divide the space diagonal, all three E1 cross-gcds are 5-adic units.",
+      "status": "hand_proof_in_scope",
+      "scope": "three physical edge/opposite-face-diagonal pairs of a perfect cuboid",
+      "evidence": "elementary modulo-5 proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+      "source_files": [
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
+      ],
+      "gaps": [
+        "This is a support-location lemma, not an E1 exclusion; combine with Plick's modulo-125 distribution and the p^2q cases p=5 or q=5."
+      ],
+      "source_ids": [
+        "SRC-PLICK",
+        "SRC-YACHI",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
