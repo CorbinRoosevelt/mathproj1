@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c938aa8e33649a391cfeda889152d3e4091b0952",
+  "snapshot_commit": "970e3db0bdc55af4bee197d91c46689b88038513",
   "count": 214,
   "entries": [
     {
@@ -119,7 +119,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "7003633061a76e95ef98fe8a1aed645bec0d6c7f",
+      "blob_sha": "3fc7a384099ff062f32cdc2a19a8567929cc2c7a",
       "size_bytes": 19808,
       "category": "structured_data"
     },
@@ -1235,14 +1235,14 @@
     },
     {
       "path": "valuation_leader_star_audit.py",
-      "blob_sha": "9506e7edb525173cd6af4fb00ccf3528fdf8029e",
-      "size_bytes": 1562,
+      "blob_sha": "8615f8638a64337dd66b1c5d3f6edf7bac9a589d",
+      "size_bytes": 1711,
       "category": "computational_script"
     },
     {
       "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
-      "blob_sha": "2d813e07872a2cc8bb1f18ebc112ff70636c70f1",
-      "size_bytes": 7803,
+      "blob_sha": "bc3ad55b0b2d49df722ce5107c55cd3c210e3545",
+      "size_bytes": 8795,
       "category": "research_note"
     },
     {
