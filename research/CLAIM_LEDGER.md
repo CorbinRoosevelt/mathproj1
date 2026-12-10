@@ -75,4 +75,4 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 
 ## How to update this ledger
 
-Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update \`research/claims.json\` in the same change.
+Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update `research/claims.json` in the same change.
