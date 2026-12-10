@@ -182,3 +182,8 @@ The completed physical atom-to-T-index map now has a candidate downstream interf
 ## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
 
 `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
+
+
+## M-32 exact magnitude crosslink
+
+The diagonal-atom proof already gives |v_p(t_1)|=v_p(A)+v_p(D) on q_A, with cyclic analogues for q_B and q_C. M-32 places this alongside the ordinary-edge gap law and singleton-support law, and emphasizes that the sign is not determined by the support atom. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
