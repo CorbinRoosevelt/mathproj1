@@ -1,0 +1,71 @@
+# Research status — canonical snapshot
+
+**Snapshot branch:** \`research/internet-update-2026-12-09\`  
+**Snapshot commit:** \`1d950a5b0071bc637a804775181c75498b6d2248\` (update this after edits)  
+**Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
+
+This file is the current status authority. The chronological \`RESEARCH_HANDOFF_2026-12-09.md\`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and \`RESEARCH_PROTOCOL.md\`.
+
+## Executive summary
+
+There are several independent reductions, but none currently closes the global problem.
+
+1. **Master-tuple route — strongest direct global obstruction target.** Peschmann's Theorem 2.4 is reported to parametrize every primitive Euler brick by a standard master tuple. The perfect-cuboid condition adds a second square condition. Peschmann's E1 assertion says the resulting primitive sum of two squares can never be a square; it is explicitly a conjecture, not a theorem. Proving E1 for all master tuples would exclude every perfect cuboid. Our new gcd split makes the two square conditions more transparent but has not proved E1.
+2. **Product-only route — strongest independent explicit normal form.** The Kantharr Lean project gives an exhaustive three-parameter reduction, including exclusion of the \(y^2=xz\) branch and a residual square-radicand family. Our local valuation synthesis and corrected support split constrain that family. The external Lean project has been source-inspected, not independently built in this repository.
+3. **Congruent-number route — powerful global finiteness and rank constraints.** Asiryan proves rank at least two for the three points attached to a cuboid and finiteness for every fixed squarefree invariant \(N\). This does not bound \(N\), prove any fixed-\(N\) fiber empty, or settle rank three by the rank-two Kummer method.
+4. **Conditional abc/Vojta route.** The user-authorized conjectures yield conditional inequalities and a Vojta non-density reduction to curves on a K3-related double cover. The exceptional curves are not classified, so this is not a finiteness or nonexistence proof.
+5. **Sharipov polynomial route.** The first two intermediate irreducibility conjectures have substantial proofs; the third remains open with many factorization patterns excluded. This is complementary, not yet a complete cuboid exclusion.
+
+## Recommended priority
+
+**Primary target: prove or refute E1 in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to test whether the crossed-Pythagorean system in \`LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md\` plus the known master gcd factorization forces an impossible primitive parametrization. The result is not assumed true.
+
+**Parallel independent target: continue the product-only normal form.** Use the corrected normalization in \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
+
+**Supporting tracks only:**
+- rank-two Kummer: local necessary conditions; O branches and rank-three remain open;
+- Vojta: classify low-odd-branch-intersection curves, without assuming effectiveness of the exceptional set;
+- Sharipov degree-12 polynomial: only PCP-compatible rational-root patterns matter;
+- fixed-fiber computations: retain the two isolated fiber results and do not restart the completed \(m,n\le100\) census;
+- common-hypotenuse/Gaussian-state: paused due prior-art overlap; resume only for a named uncovered orbit or genuinely uniform theorem.
+
+## What is actually established, by evidence class
+
+| Item | Status | Scope / limitation |
+|---|---|---|
+| Peschmann master-tuple parametrization | External theorem reported in paper | Every primitive Euler brick; independent proof audit not completed here |
+| Peschmann E1 | Conjecture | Would exclude perfect cuboids if universal; not proved |
+| Peschmann + Cipollini bounded fibers | External papers report 2,040 exclusions | Only admissible fibers with \(\max(m,n)\le100\) |
+| Kantharr product-only reduction | External Lean source inspected | Exhaustive reduction claimed by source; not built locally |
+| Product-only valuation synthesis | Hand-derived necessary condition plus bounded regression | Does not eliminate residual branch |
+| Corrected product-only support split | Hand-derived local theorem plus regression | Supersedes invalid earlier continuation |
+| Asiryan rank \(\ge2\) | External theorem reported in paper | Necessary condition, not exclusion |
+| Asiryan fixed-\(N\) finiteness | External theorem reported in paper | Each fixed \(N\); no global bound on \(N\) |
+| Rank-two Kummer O/T results | Branch-specific hand derivations | Local necessary conditions and one branch exclusion; rank three untouched |
+| abc applications | Conditional derivations | Radical upper bounds still missing |
+| Vojta double-cover application | Conditional geometric reduction | Low-genus exceptional curves remain |
+| Two isolated fibers (80,33), (94,93) | Proof notes and computational transcripts in repo | No global exhaustion; evidence tree is incomplete |
+| Sharipov third-polynomial sieve | Exact finite computation | Necessary filter only; no global root exclusion |
+
+## Critical corrections and supersessions
+
+- **Product-only support:** \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\` is authoritative. The earlier \`PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md\` contains a valid initial lemma but also a withdrawn false inference. Do not use its withdrawn continuation.
+- **Rank-two coordinates:** \`RANK_TWO_PARITY_AUDIT_2026-12-09.md\` begins with a correction. Its old \(X_i=-Nt_i\) formulas and downstream tables are invalid. Use \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\` and \`RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md\`.
+- **All-odd T branch:** the three-nonzero local pattern in early §75 is superseded by §76 and the full-N denominator-allocation note. The exact-one law applies only to that rank-two parity/target branch, not all cuboids.
+- **Coordinatewise T squareclasses:** the identities in §77 are dependent consequences of the curve equations and \(q=Nr^2\), not independent descent conditions.
+- **Sato manuscript:** future-dated, Hexagon-hosted, and not peer-reviewed; treat as an unverified lead only.
+- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in \`archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json\`; the root index is being reconciled to actual files.
+
+## Standing hypotheses
+
+The user has authorized assuming standard abc over \(\mathbb Q\) and full standard Vojta over number fields as working hypotheses. Every dependent conclusion must remain explicitly conditional. Do not infer uniform number-field abc or an effective Vojta bound.
+
+## Start here
+
+1. \`RESEARCH_PROTOCOL.md\` — workflow and evidence standards.
+2. This file — current state and priorities.
+3. \`research/CLAIM_LEDGER.md\` — claim-by-claim status.
+4. \`research/DEPENDENCY_MAP.md\` — what would imply what.
+5. \`research/FILE_CATALOG.md\` — where supporting material lives.
+6. \`research/COMPUTATION_STATUS.md\` — what was actually run and what remains provisional.
+7. \`RESEARCH_HANDOFF_2026-12-09.md\` — chronological archive only; do not treat every historical "next task" as current.
