@@ -87,3 +87,8 @@ For t_1, the omitted pair is (F-C,F+C); for t_2, the pairs are (E-A,E+A) and (G-
 
 ## M-36 coupled 5-adic sign test
 The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
+
+
+## M-37 master-tuple realization crosslink
+
+The residue character factors in master coordinates as rho_1=overline(W_1/V_1)·overline(W_2/V_2). The local involution a/b↦−b/a preserves U_1/V_1 and flips W_1/V_1, showing that the master and E1 square equations do not select the sign on the Q_5 q_A fiber. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
