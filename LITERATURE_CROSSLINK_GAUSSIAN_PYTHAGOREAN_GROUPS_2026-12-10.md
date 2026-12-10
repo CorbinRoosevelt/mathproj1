@@ -178,3 +178,25 @@ Accordingly, the genuinely open part of the repository's question is not “what
 > Which six orientation vectors, belonging to the six different normalized hypotenuses in M-50, can occur simultaneously when the six triangles share the physical legs \(A,B,C,E,F,G\) and the common space diagonal \(D\), and how do the q_B/q_C torsion characters constrain those vectors?
 
 The cited literature does not answer that coupled problem. This sharper formulation avoids rediscovering the fixed-hypotenuse classification and focuses future work on the shared-side compatibility equations.
+
+
+## 11. Murru–Abrate–Barbero–Cerruti (2017): other group laws and conic coordinates
+
+Nadir Murru, Marco Abrate, Stefano Barbero, and Umberto Cerruti, “Groups and monoids of Pythagorean triples connected to conics,” *Open Mathematics* 15 (2017), 1323–1331, DOI 10.1515/math-2017-0111.  
+Primary full text: https://iris.unitn.it/retrieve/e3835196-d3d6-72ef-e053-3705fe0ad821/14%20-%20Groups%20and%20monoids%20of%20Pythagorean%20triples%20%282017%29.pdf
+
+The paper recovers the Eckert operation
+\[
+(x_1,y_1,z_1)\cdot(x_2,y_2,z_2)
+=(x_1x_2-y_1y_2,\ x_1y_2+y_1x_2,\ z_1z_2),
+\]
+and studies additional operations induced by natural injections from triples to \(3\times3\) matrices. It characterizes broad families of commutative monoids preserving Pythagorean triples. In §5 it transports a two-parameter family of these operations to a product on the conics
+\[
+x^2+2\beta xy-(1-2\gamma)y^2=z.
+\]
+The conic at \(z=1\) is a group; Theorem 5.4 maps that group to a group of Pythagorean triples and gives an explicit inverse. The conic multiplication is related to Pell equations through the norm form
+\[
+(x+\beta y)^2-(\beta^2-2\gamma+1)y^2.
+\]
+
+**Relevance to this project:** it confirms that there are several natural group structures on Pythagorean triples, and that some are governed by binary quadratic norm forms/Pell equations rather than Gaussian multiplication. This may offer alternate coordinates for a future descent or local-global comparison. However, these parameterized operations are not interchangeable with the Eckert/Gaussian product, and the paper does not discuss Gaussian split-prime orientation or the six cuboid triangles. For the M-50 problem, use the Gaussian/Eckert group law when tracking \(\mathbb Z[i]\)-prime factors; use the conic/Pell group only if an explicit map from the cuboid variables is first established.
