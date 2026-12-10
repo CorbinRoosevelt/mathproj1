@@ -206,3 +206,7 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 
 - [E1 residual selector / product-diagonal identity](E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md) — M-54; both q_B and q_C M-51 formulas reduce to the same normalized ratio EF/BC, and the product identity (EF)^2=(BC)^2+(AD)^2 forces lambda_p^2-1 to be a square modulo p. M-52's lambda_13=6 remains compatible; no global obstruction is claimed.
+
+
+## Expanded classical and computational literature sweep (2026-12-10)
+- [Expanded literature keyword sweep](LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md) — primary-text review of de Grey–Gibbs–Helm (plinths, BPCs, SFP and elliptic rank-zero aspect-ratio exclusions), Korec (Gaussian factor allocation and body-diagonal prime restrictions), Plick (modulo-125 constraint), Top–Yui (cuboid surface and semi-perfect K3/Kummer variants), and Bremner (perfect cuboids over number fields). Also records bibliographic-only leads and explicit novelty limits.
