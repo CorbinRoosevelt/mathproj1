@@ -4,9 +4,9 @@ Last updated: 2026-12-09
 
 This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
 
-**Current strategic direction (2026-12-09):** pivot the main line from isolated fixed-(m,n) master-hit 2-Selmer calculations to the global positive compatibility surface inside E_N^3, where N=sf(abcg/2). See [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md) for the primary-source audit and detailed task list. The new literature gives fixed-N finiteness and weighted zero density, but not emptiness for every N. Keep the fixed-fiber descent as a supporting computational branch.
+**Current primary direction (RESEARCH_PROTOCOL v1.1; 2026-12-09):** continue the three-parameter product-only normal form and its exact valuation/support analysis. The active bottleneck is to control the one-coordinate contribution h_1 in the support split, and to use the full branch equation together with the master-tuple identities without assuming h_1=1. Read RESEARCH_PROTOCOL.md and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md before extending this line. The earlier strategic recommendation in DIRECTION_REVIEW_2026-12-09.md to prioritize the global E_N^3 compatibility surface is superseded as a priority decision; that congruent-number/Kummer work remains a parallel supporting line.
 
-Refinement after locating the public Lean formalization yachi/lean-playground: the next concrete target is the rank-two Kummer relation among the three congruent-number points, not the already-excluded rank-one case. The external formalization records the rank-one pattern and the associated quarter-abscissa/quarter-triangle condition, but marks the corresponding quarter-free statement as unproved. See [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md) for the exact formulas, caveats, and seven parity-pattern plan. The same note records unverified technical audit leads concerning Asiryan's fixed-N finiteness proof; these are not treated as established errors.
+The public yachi/lean-playground formalization and the rank-two Kummer relation remain useful parallel work, especially for understanding the congruent-number obstruction. See RANK_TWO_KUMMER_RESEARCH_2026-12-09.md for formulas and caveats. Do not let that branch displace the product-only primary target. The fixed-fiber descent remains a supporting computational branch.
 
 Latest literature audit: see [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). In particular, Asiryan's October 2026 paper proves that the three congruent-number-curve points associated with any positive cuboid configuration generate a subgroup of rank at least two; this is a necessary condition, not a nonexistence proof. Yelle's January 2026 paper is explicitly exploratory and does not claim a definitive impossibility result. The new audit is based on the primary arXiv texts.
 
@@ -1272,72 +1272,63 @@ shows that each prime in this overlap is allocated to one of the two Eisenstein 
 This sharpens the remaining overlap condition but does not prove \(\gcd(s,t)=1\). It is a divisor constraint, not a contradiction.
 
 
-## §53. Every prime shared by s and t is 1 modulo 12 (2026-12-09)
+## §53. Shared-prime refinement with the corrected quotient
 
-For \(p\mid\gcd(s,t)\), the established support separation gives \(p\nmid xyz\), and \(p\) is odd. Also \(p\ne3\), since otherwise the three nonzero squares \(x^2,y^2,z^2\) are all 1 modulo 3, contradicting \(p\mid S\). From \(p\mid S,Q\),
+Use the corrected normalization
 \[
-z^2=x^2+y^2,\qquad (z^2-xy)(z^2+xy)=0\pmod p.
+h=h_1h_0,\qquad s=h_1s_0,\qquad
+r^2+k=ts_0^2,\qquad Q=th_0^2,
 \]
-With \(u=x/y\), the first sign gives \(u^2-u+1=0\), hence \(u\) has exact order 6; moreover \(u=(z/y)^2\). The second sign gives \(u^2+u+1=0\), hence \(u\) has exact order 3, while \(-u=(z/y)^2\) has exact order 6. In either case an element of exact order 6 in \(\mathbb F_p^\times\) is a square, forcing \(12\mid p-1\). Thus
+where \(h_1\) is the part of \(h\) supported on one-coordinate primes, \(h_0\) is the product of the three pairwise coordinate gcds, and \(\gcd(h_0,s_0)=1\). If \(p\mid\gcd(s_0,t)\), then \(p\nmid m\), \(p\) is odd, \(p^3\mid r^2+k\), and \(p\mid S,Q\). The resulting roots of \(u^2\pm u+1=0\) give
 \[
-\boxed{p\mid\gcd(s,t)\Longrightarrow p\equiv1\pmod{12}.}
+\boxed{p\equiv1\pmod3,\qquad \left(\frac{-k}{p}\right)=1.}
 \]
-This is a stronger local restriction on the unresolved overlap, not a proof that the overlap vanishes.
+Do not use the old \(p\equiv1\pmod{12}\) claim or the old unnormalized quotient \((r^2+k)/s^2\). Full proof: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
 
+## §54. Correct p-adic package at a shared prime
 
-## §54. Additional p-adic conditions at shared primes
-
-For \(p\mid\gcd(s,t)\), let \(a=v_p(s)\), \(b=v_p(t)\). Then
+For \(p\mid\gcd(s_0,t)\), put \(a=v_p(s_0)\), \(b=v_p(t)\). Then
 \[
-v_p(r^2+k)=b+2a,
+v_p(r^2+k)=b+2a,\quad p^{b+2a}\mid r^2+k,\quad
+p^{2a}\mid S,\quad p^b\mid Q.
 \]
-so \(-k\) is a nonzero square modulo p. Since §53 gives \(p\equiv1\pmod{12}\), \(-1\) is also a square, and hence \((k/p)=1\). The full local package is
+The valid residue conditions are \(p\equiv1\pmod3\) and \((-k/p)=1\). There is no unconditional conclusion \(p\equiv1\pmod{12}\) or \((k/p)=1\).
+
+## §55. Correct prime-support and gcd identities
+
+Let \(h_1\) be the one-coordinate prime-power part of \(h\), and \(h_0=h/h_1\). Then
 \[
-p\equiv1\pmod{12},\quad (k/p)=1,\quad
-p^{2a}\mid S,\quad p^b\mid Q,\quad p^{b+2a}\mid r^2+k.
+\boxed{\gcd(h,s)=\gcd(s,m)=h_1,\qquad
+h_0=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
 \]
-This remains compatible local data, not an obstruction.
-
-
-## §55. The reduced parameter r contains every coordinate prime (2026-12-09)
-
-The valuation cases proving \(m/h=r^2\) also show that every prime dividing \(m=xyz\) divides \(r\). If \(p\) divides exactly one coordinate, \(v_p(h)=0\), so \(v_p(m/h)=v_p(m)>0\). If \(p\) divides exactly two coordinates with valuations \(a,b>0\), the defining factors of \(R\) give \(v_p(h)=\min(a,b)\), with the equal bad-pair case excluded; hence \(v_p(m/h)=\max(a,b)>0\). As \(m/h=r^2\),
+Consequently
 \[
-\boxed{\operatorname{rad}(xyz)=\operatorname{rad}(m)\mid r.}
+\boxed{h_0^2\mid m,\quad h_0\mid r^2,\quad
+\operatorname{rad}(m)\mid r h_1,\quad
+\gcd(Q,m)=h_0^2.}
 \]
+The earlier claims \(\gcd(h,s)=1\), \(\gcd(s,m)=1\), \(\operatorname{rad}(m)\mid r\), \(h^2\mid m\), and \(\gcd(Q,m)=h^2\) are withdrawn. See the correction note for the one-coordinate equality case.
 
-The same valuations show \(2v_p(h)\leq v_p(m)\) for every \(p\mid m\), so \(h^2\mid m\). Since \(m=hr^2\), this gives \(h\mid r^2\). Finally, \(Q=th^2\), \(\gcd(t,m)=1\), and \(h^2\mid m\) imply
+## §56. Correct LCM formulation
+
+The pairwise gcd product is \(h_0\), not necessarily \(h\). Thus
 \[
-\boxed{\gcd(Q,m)=h^2.}
+\boxed{\operatorname{lcm}(x,y,z)=m/h_0=h_1r^2.}
 \]
-These are exact global necessary conditions, not a contradiction. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+The earlier formula \(\operatorname{lcm}(x,y,z)=r^2\) is withdrawn unless a separate proof establishes \(h_1=1\).
 
+## §57. Correct primitive difference-of-three-squares representation
 
-## §56. Exact LCM-square formulation (2026-12-09)
-
-The valuation formula for \(h=\gcd(m,\kappa)\) identifies it exactly with the product of pairwise edge gcds. Since \(\gcd(x,y,z)=1\), a prime divides either one or two coordinates. In the one-coordinate case its valuation in \(h\) is zero; in the two-coordinate case with valuations \(a,b\), its valuation in \(h\) is \(\min(a,b)\), exactly its valuation in the one pairwise gcd containing that prime. Thus
+Define
 \[
-\boxed{h=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
+U=xz/h_0,\quad V=yz/h_0,\quad W=xy/h_0.
 \]
-The pairwise gcds are pairwise coprime. Applying the standard LCM identity and \(m/h=r^2\) gives
+Then
 \[
-\boxed{\operatorname{lcm}(x,y,z)=\frac{xyz}{h}=r^2.}
+\boxed{t=U^2+V^2-W^2,\quad
+\gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
 \]
-Thus the maximum exponent of every prime among the three edges is even; in particular each edge divides \(r^2\). This is an exact global reformulation, not a contradiction. Full derivation is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
-
-
-## §57. Primitive difference-of-three-squares representation of t (2026-12-09)
-
-Since \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\), its valuation at any prime is no larger than its valuation in each pair product. Hence \(h\mid xy,xz,yz\). Put
-\[
-U=xz/h,\quad V=yz/h,\quad W=xy/h.
-\]
-Then \(t=Q/h^2=U^2+V^2-W^2\). A prime dividing exactly one coordinate makes one of \(U,V,W\) a unit; a prime dividing exactly two coordinates with valuations \(a,b\) gives (up to permutation) valuations \(\max(a-b,0),\max(b-a,0),\max(a,b)\), whose minimum is zero. Thus \(\gcd(U,V,W)=1\). All three are odd, and \(\gcd(t,UVW)=1\) because \(UVW\) is supported only on primes dividing \(m\), while \(\gcd(t,m)=1\). Therefore
-\[
-\boxed{t=U^2+V^2-W^2,\quad \gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
-\]
-This is an exact representation of the common quotient, not a contradiction. The potential leverage is its compatibility with \(r^2+k=ts^2\) and the remaining coordinate identities. Full proof is in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
-
+The old definitions with denominator \(h\) and the old quotient \(Q=th^2\) are withdrawn. The corrected proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
 
 ## §58. Master-tuple literature crosswalk and correction (2026-12-09)
 
@@ -1345,68 +1336,55 @@ Peschmann arXiv:2604.28072 §2.1–2.2 proves the master-tuple gcd splitting \(g
 
 Correction: the earlier chat's claim \(p\equiv1\pmod{12}\) for \(p\mid\gcd(s,t)\) was overstated. The proof gives \(p\equiv1\pmod3\), with both classes 1 and 7 mod 12 possible. The valid additional condition is \((-k/p)=1\), from \(p^3\mid r^2+k\), not \((k/p)=1\) unconditionally. The p=3 case is excluded by \(S\not\equiv0\pmod3\).
 
-## §59. Explicit master-tuple bridge for the product-only normal form (2026-12-09)
+## §59. Corrected master-tuple crosswalk
 
-Let \((A,B,C)\) be the primitive physical edges with \(A\) odd, and \(E,F,G,D\) the face/space diagonals. Kantharr's variables are \(x=E-B\), \(y=F-C\), \(z=D-G\). For Peschmann's master tuple \((a,b,m_0,n)\), put \(U_1=a^2-b^2\), \(V_1=2ab\), \(W_1=a^2+b^2\), \(U_2=m_0^2-n^2\), \(V_2=2m_0n\), \(W_2=m_0^2+n^2\), \(g=\gcd(U_1,U_2)\), \(u=U_1/g\), \(v=U_2/g\). Then \(\gcd(u,v)=1\), and the master tuple gives \(A=guv\), \(B=vV_1\), \(C=uV_2\), \(E=vW_1\), \(F=uW_2\). Consequently
+The direct Peschmann identities
 \[
-\boxed{x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad z=A^2/(D+G).}
+x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad A=guv
 \]
-Here \(D=\sqrt{(vW_1)^2+(uV_2)^2}\) and \(G=\sqrt{(vV_1)^2+(uV_2)^2}\). Thus \(xy=uv((a-b)(m_0-n))^2\), \(\operatorname{sf}(x)=\operatorname{sf}(v)\), \(\operatorname{sf}(y)=\operatorname{sf}(u)\), and these two squarefree kernels are coprime.
+remain valid, as does the product-only identity \(A=rs\). Hence \(rs=guv\). However, the old inference \(s\mid g\) is not justified.
 
-Combining with the product-only theorem \(A=rs\), \(r^2=\operatorname{lcm}(x,y,z)\), \(\gcd(s,xyz)=1\), gives \(rs=guv\), hence \(s\mid g\) and \(r=(g/s)uv\). In fact \(s\) is exactly the full part of \(g\) supported outside \(xyz\):
+Define \(\sigma\) to be the part of \(s\) supported on primes outside \(m=xyz\):
 \[
-s=\prod_{p\mid g,\ p\nmid xyz}p^{v_p(g)}.
+\sigma=\prod_{p\nmid m}p^{v_p(s)}.
 \]
-Using \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), for every \(p^e\Vert s\) we have \(p\nmid uv(a-b)(m_0-n)\) and \(p^e\mid U_1,U_2\), so \(p^e\mid a+b,m_0+n\). Therefore
+Since \(r^2\mid m\), \(u\mid y\), and \(v\mid x\), the equation \(rs=guv\) shows that \(\sigma\) is exactly the part of \(g\) supported outside \(m\). For \(p\mid\sigma\), \(p\nmid uv(a-b)(m_0-n)\) and \(p\mid U_1,U_2\), hence \(p\mid a+b,m_0+n\). Therefore
 \[
-\boxed{s\mid\gcd(a+b,m_0+n),\quad s\mid g_-:=\gcd(am_0-bn,an-bm_0),\quad \gcd(s,abm_0n)=1.}
+\boxed{\sigma\mid d_{++}:=\gcd(a+b,m_0+n),\quad
+\sigma\mid g_-,\quad \sigma^2\mid L.}
 \]
-Peschmann's \(g=g_+g_-\), \(\gcd(g_+,g_-)=1\), \(g_-^2\mid L=(am_0-bn)^2+(an-bm_0)^2\) then yields \(s^2\mid L\). Also the sign analysis for \(p\mid g_+\) shows \(p\mid a-b\) or \(p\mid m_0-n\), hence \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
-
-This is an exact necessary compatibility theorem, not a contradiction. The derivation and detailed prime-power proof are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. Literature source: Peschmann arXiv:2604.28072, Theorems 1.2, 2.1 and Corollary 2.3.
-
-
-## §60. Residual master-gcd square divides the product-only volume (2026-12-09)
-
-With \(d_{++}=\gcd(a+b,m_0+n)\), the square factor \(s\) is the full part of \(d_{++}\) supported outside \(xyz\). Write \(d_{++}=sq\), \(\gcd(s,q)=1\). The prime valuations of \(x=v(a-b)^2\), \(y=u(m_0-n)^2\), and \(A=guv=rs\), together with \(r^2=\operatorname{lcm}(x,y,z)\), show \(q^2\mid z\). The other three cross-gcd factors \(d_0=d_{--}d_{+-}d_{-+}=g/d_{++}\) satisfy \(d_0^2\mid xy\). Therefore
+Also the direct cross-factor divisibilities
 \[
-\boxed{(g/s)^2=(d_0q)^2\mid xyz=m.}
+d_{--}^2\mid\gcd(x,y),\qquad d_{+-}^2\mid y,\qquad d_{-+}^2\mid x
 \]
-The full prime-by-prime proof is appended to PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. This is a necessary compatibility condition, not a contradiction.
+remain valid. The old claims \(s\mid g\), \(s\mid d_{++}\), and \(s\mid g_-\) are withdrawn; replace \(s\) by \(\sigma\) only for the outside-\(m\) part.
 
+## §60. Residual master-gcd factor: open after correction
 
-## §61. All-odd Kummer-T prime allocation sharpened to every prime of N (2026-12-09)
+Write \(d_{++}=\sigma q_0\), where \(q_0\) is supported on primes dividing \(m\). The previous proof of \(q_0^2\mid z\) used \(\gcd(s,m)=1\), which is false in the one-coordinate equality case. Therefore
+\[
+q_0^2\mid z,\qquad (g/s)^2\mid m
+\]
+are **withdrawn**, not established. The next task is to classify the one-coordinate \(p\)-adic alternatives for \(p\mid q_0\) using \(A=rs\), the exact valuations of \(x,y\), and the support-split lemma. Do not reuse the old residual-square conclusion without a new proof.
 
-In the all-odd Kummer target (T=(N,0)) branch, the corrected Kummer conditions give
-[
-[q]=[N],qquad A=prod_i(1+t_i)inmathbb Q^{*2},qquad
-B=prod_i(1-t_i)inmathbb Q^{*2}.
-]
-Using the square condition on (A), a valuation argument now proves that for **every** prime (pmid N), exactly one of (v_p(t_1),v_p(t_2),v_p(t_3)) is nonzero, and that valuation is odd. This improves the earlier local denominator-allocation note, which obtained the exactly-one conclusion only for (p=2) or (pequiv3pmod4). The missing case of three nonzero valuations is ruled out: all-positive is incompatible with the compatibility sum; two-negative has a unique least-valuation pair product; one-negative/two-positive gives (v_p(A)) equal to the negative odd valuation; all-negative gives (v_p(A)) equal to the odd sum of three valuations.
+## §61. Parallel line: all-odd Kummer-T prime allocation
 
-For reduced fractions (t_i=a_i/b_i), define (D_i=b_jb_k-a_ja_k) and (S_i=b_jb_k+a_ja_k). The unique nonzero valuation and the compatibility equation show that each (pmid N) divides one of (D_i,S_i). Hence the stronger global divisibility and denominator bound are
-[
-oxed{Nmidprod_iD_iS_i,qquad
-N<(b_1b_2b_3)^4.}
-]
-The full proof and scope limitations are recorded in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. This is a genuine branch-specific strengthening, not a contradiction: denominators may grow, so it does not bound (N) absolutely or eliminate the branch.
+This is a supporting congruent-number/Kummer branch, not the primary product-only direction. In the all-odd Kummer target \(T=(N,0)\) case, the corrected Kummer conditions give
+\[
+[q]=[N],\qquad A_t=\prod_i(1+t_i)\in\mathbb Q^{*2},\qquad
+B_t=\prod_i(1-t_i)\in\mathbb Q^{*2}.
+\]
+For every prime \(p\mid N\), exactly one of \(v_p(t_1),v_p(t_2),v_p(t_3)\) is nonzero, and that valuation is odd. For reduced fractions \(t_i=a_i/b_i\), this gives \(N\mid\prod_iD_iS_i\), where \(D_i=b_jb_k-a_ja_k\), \(S_i=b_jb_k+a_ja_k\). Full proof: TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. This is not a cuboid nonexistence result.
 
-## §62. Audit of Asiryan's fixed-N real-coset lemma (2026-12-09)
+## §62. Audit of Asiryan's fixed-N real-coset lemma
 
-The v2 primary text of Asiryan arXiv:2609.38650 was checked directly. The apparent gap in the three-nonconstant-projection case of Lemma 2 is not present. With (A_i) the inverse image of (T_+=(N,0)) and (Z_i) the inverse image of (O), the angle identity gives (A_isubseteq Z_jcap Z_k); the (A_i) are pairwise disjoint. Thus, for fixed (j), the two disjoint subsets (A_i,A_ksubset Z_j) give (n_jge n_i+n_k), cyclically, an impossibility. The constant-projection case and the descent from geometric cosets to rational torsion differences were also checked.
+The v2 primary text of Asiryan arXiv:2609.38650 was checked directly. The apparent gap in the three-nonconstant-projection case of Lemma 2 is not present: with \(A_i\) the inverse image of \(T_+=(N,0)\) and \(Z_i\) the inverse image of \(O\), the angle identity gives \(A_i\subseteq Z_j\cap Z_k\), and the \(A_i\) are pairwise disjoint. For fixed \(j\), \(A_i,A_k\subset Z_j\) therefore give \(n_j\ge n_i+n_k\), cyclically, an impossibility. The constant-projection case and rational-coset reduction were also checked. See ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md. This audit resolves that specific review concern; it does not independently reprove the cited quantitative Mordell–Lang theorem. The fixed-N conclusion remains finiteness, not emptiness.
 
-Audit note: ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md. This resolves that specific third-party review concern in favor of the paper's proof. It does not independently reprove the cited quantitative Mordell–Lang theorem or the weighted rank-statistics inputs. The fixed-N conclusion remains finiteness, not emptiness.
+## §63. Parallel-line denominator-height corollary
 
+In the all-odd Kummer-T branch, with \(H=b_1b_2b_3\) and \(q=t_1t_2t_3\), the local allocation and \(q/N\) squareclass give \(N\mid qH^2\). Compatibility gives \(q<1/(3\sqrt3)\), hence
+\[
+\boxed{H^2>3\sqrt3\,N.}
+\]
+This is only a denominator-height lower bound in the parallel congruent-number branch. It does not replace or advance the primary product-only target. Full derivation is in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md.
 
-## §63. Sharpened denominator height in the all-odd Kummer-T branch
-
-The all-prime allocation theorem immediately gives
-[
-Nmidprod_i a_i b_i=H a_1a_2a_3=qH^2,
-quad t_i=a_i/b_i,quad H=b_1b_2b_3,quad q=t_1t_2t_3.
-]
-Because (u=t_1t_2), (v=t_1t_3), (w=t_2t_3) are positive and (u+v+w=1), AM-GM gives (q^2=uvwle1/27), with equality impossible for rational (t_i). Hence (q<1/(3sqrt3)), and
-[
-oxed{H^2>3sqrt3,N.}
-]
-This is sharper than the auxiliary (Nmidprod_iD_iS_i) estimate (N<H^4). Both divisibilities are recorded in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. The bound is still only a denominator-height lower bound and does not bound N absolutely.
