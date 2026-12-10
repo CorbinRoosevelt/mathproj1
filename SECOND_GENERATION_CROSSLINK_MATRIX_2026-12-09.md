@@ -308,3 +308,8 @@ This is an exact graph interpretation of the existing algebra, documented in `K4
 ## 9. Opposite-edge quotient crosslink
 
 The six physical gcd atoms are paired by opposite K4 edges. With X=[u q_B], Y=[v q_C], Z=[e q_A], the three derived-triangle characters are XY,YZ,XZ. The 3x3 map has rank 2 and common-twist kernel, so Beauville characters determine only the quotient class of (X,Y,Z). This is a different kernel from the six-edge K4 cycle space and the M-19 residual visibility direction. See OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The quotient has not yet been connected to the Kummer-T prime-index/sign allocation.
+
+
+## 10. Joint reconstruction theorem (M-21)
+
+Stacking physical incidence M, product-only selector P, and opposite-edge pairing O gives rank 6 over F2. Only O's first two rows are needed once M and P are present. The M+P residual cycle is the B-C-D triangle; M+O alone has rank 4 and a two-dimensional kernel. The combined three views therefore reconstruct all six atom parity bits. This is not the same as the M-20 common-twist recovery: M-20 reconstructs three opposite-pair square classes from the Beauville classes plus L, while M-21 reconstructs the six underlying atom parity coordinates from three incidence projections. See the joint reconstruction note and audit script.
