@@ -110,3 +110,17 @@ The external Lean project was inspected but not built independently. The hand pr
 ## Exact audit
 
 The companion \`product_only_m1_valuation_audit.py\` enumerates odd primitive product-only triples through \(x\le1500\) with \(R\) square and \(Q>0\). It checks the exact rational valuation formulas in both support cases for every prime dividing \(xyz\). Passing the audit is not a proof of the theorem and does not establish novelty.
+
+
+## Finite diagnostic execution (2026-12-09)
+
+The companion audit script was executed through \(x\le1500\). All assertions passed, with counts:
+- 20 \(R\)-square, \(Q>0\), \(m>\kappa\) candidates;
+- 51 one-coordinate prime instances with \(v_p(\kappa)<v_p(m)\);
+- 4 one-coordinate prime instances with \(v_p(\kappa)\ge v_p(m)\);
+- 13 two-coordinate unequal-valuation instances;
+- 13 two-coordinate equal-good instances;
+- 1 two-coordinate equal-bad instance;
+- 82 prime instances total.
+
+This is a bounded consistency check of the local valuation formulas, not a proof. The scan does not filter candidates by requiring \(A^2=mS/(m-\kappa)\) to be a rational square. Its four one-coordinate \(v_p(\kappa)\ge v_p(m)\) instances are therefore diagnostics of the invalid “all three R-factors are units” inference, not counterexamples to the full cuboid branch. The exact witness and corrected support normalization are documented in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
