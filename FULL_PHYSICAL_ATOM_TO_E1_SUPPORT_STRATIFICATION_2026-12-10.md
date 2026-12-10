@@ -192,12 +192,15 @@ The new synthesis replaces a six-atom lookup with a three-layer E1 support archi
 2. **Common layer:** q_B/q_C primes form H=gcd(R,L), lie in neither G_+,G_-, and must have even residual exponents on both normalized factors after H is removed (M-48).
 3. **Invisible layer:** e and the g-external parts of u,v divide neither R nor L. They must be controlled by the other two E1 orientations, by the master Gaussian square, or by the congruent-curve/Kummer layer; this particular E1 factorization cannot see them.
 
-The remaining major task is now sharply specified: carry the other two E1 norms
+The next major task is not to invent two more integer norm products: the identities
 \[
-(W_2U_1)^2+(U_2V_1)^2,\qquad
+(W_2U_1)^2+(U_2V_1)^2
+=
 T^2+(U_1U_2)^2
+=
+(W_1U_2)^2+(U_1V_2)^2
 \]
-through their own coprime Brahmagupta factorizations. The cross-gcd trident already gives their normalization gcds \(gq_B\) and \(gq_A\). Their factor-level gcds should reveal whether the "common" and "invisible" roles of the first E1 orientation rotate cyclically across all three body-diagonal triangles. Do not infer the answer by symmetry; calculate the two factorizations and their exact gcds.
+show that all three body-diagonal Gaussian representations have the same norm. M-50 completes the missing q_B representation and records the six-triangle network. The remaining arithmetic target is to exploit the simultaneous primitive Gaussian-square representations of this one norm, and to determine whether their three coordinate gcds \(gq_A,gq_B,gq_C\) impose a new relation on the Gaussian prime orientations that is not already captured by R,L,H,G_±.
 
 No global E1 obstruction, perfect-cuboid nonexistence result, or absolute novelty claim is made.
 
@@ -214,3 +217,8 @@ No global E1 obstruction, perfect-cuboid nonexistence result, or absolute novelt
 ## 8. Bounded regression audit
 
 The companion script full_physical_atom_e1_support_audit.py checks the g-channel/sign table, the common-content placement of q_B/q_C, and the E1 invisibility of e and the g-external parts of u,v over all primitive opposite-parity master-pair quadruples with parameters below 28. It passed on 23,104 tuples. The prime-incidence counts were: g 12,334; u_out 36,002; v_out 36,002; e 34,570; q_B 3,271; q_C 3,271. Counts are repeated incidences across tuples, not distinct primes. This is a bounded regression, not a proof; the universal arguments are in Sections 2–5.
+
+
+## M-50 six-triangle network crosslink
+
+M-50 identifies all six physical atoms as normalizers of the six primitive Pythagorean triangles and adds the q_B body-diagonal Gaussian representation. It also proves that the three body-diagonal Gaussian representations are the same E1 norm, not three distinct E1 norms. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
