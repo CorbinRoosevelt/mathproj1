@@ -13,13 +13,14 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `research/DEPENDENCY_MAP.md` — implication/dependency graph.
 - `research/COMPUTATION_STATUS.md` — scripts, formalization, and reproducibility.
 - `research/FILE_CATALOG.md` — this catalog.
-- `LITERATURE_SWEEP_2026-12-09.md` — comprehensive literature update, cross-paper patterns, evidence cautions, and next research order.
+- `LITERATURE_SWEEP_2026-12-09.md` — cross-paper synthesis, evidence cautions, and research priorities.
+- `EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md` — expanded historical, algorithmic, elliptic, K3/Kummer, number-field, and formalization bibliography; includes evidence tiers and cross-program targets.
 - `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — common area, exact gcd-product square, total half-angle square class, and the physical/Euclid/hyperbola forms of the residual all-odd T condition.
 - `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 44 source records, including the corrected Asiryan third-polynomial identifier arXiv:2611.10012.
+- `research/sources.json` — 53 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
 
 ## Primary global arithmetic routes
 
