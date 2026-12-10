@@ -177,3 +177,8 @@ No absolute novelty claim is made; the contribution is the repository-wide cross
 - M-44: BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
 - M-48/M-49: SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md and FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
 - Physical/master gcd trident: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md.
+
+
+## M-51 local orientation crosslink
+
+The q_B/q_C residual E1 selector decomposes into the corresponding torsion sign, the q_B/q_C body-diagonal Gaussian coordinate ratio, and the common master factor K/T. The face triangle supplies one of the two local signs in each torsion character, but not the remaining body/master compatibility. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
