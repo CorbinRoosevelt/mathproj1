@@ -216,3 +216,8 @@ Korec's proof explicitly starts from this face-triangle equation (his (3.2.5)) a
 \]
 
 Theorem 3.1 remains a useful simultaneous parameterization of the three body-diagonal triangles. On k_1=0 it gives theta_B=a_1/(4b_1); on k_2=0 it gives theta_C=a_2/(4b_2); on k_3=0 it gives theta_A=G/A=4b_3/a_3. These are parameter descriptions of the existing triangle slopes, not a new residual-side rule. The proposed M-55 elimination using Theorem 3.2 is therefore closed as tautological.
+
+
+## Product-triangle geometric interpretation
+
+M-54's common residue lambda_p=EF/BC is the hypotenuse/leg slope of the primitive product-diagonal triangle after dividing (BC,AD,EF) by uvq_Bq_C. This identifies the same selector geometrically on q_B and q_C; it does not collapse it to the torsion sign. Exact gcd proof: PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md.
