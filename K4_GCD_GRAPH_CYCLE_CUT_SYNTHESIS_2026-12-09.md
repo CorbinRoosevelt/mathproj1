@@ -214,3 +214,7 @@ M-31 identifies a dual K4 whose vertices are the four genus-five elliptic quotie
 ## Weighted cut-code refinement (M-83)
 
 The valuation-leader star selects one of the four vertex cuts, but its three positive edge coordinates have exact weights: for an atom-supported edge XY they are (r_X+r_Y, |r_X-r_Y|, |r_X-r_Y|), with the sum on XY; for singleton support they are (r,r,r). This is a weighted lift of the cut-code word and a valuation-level complement to the F2 atom decoder. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
+
+## S4 representation crosslink (M-84)
+
+Stoll–Testa's geometric S4 action permutes the four square-coordinate labels (A^2,B^2,C^2,-D^2), whose six pair sums are indexed by the six edges of K4. Those edge labels are exactly the six physical gcd atoms. Transporting this S4 edge-permutation action through M-22 gives the explicit matrices in S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md. This is a geometric representation crosswalk only; it does not assert preservation of positive integral cuboids.
