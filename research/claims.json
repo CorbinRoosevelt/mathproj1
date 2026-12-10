@@ -499,7 +499,8 @@
         "The 2-isogeny rank formula is proved in the note; the script checks identities and point counts only."
       ],
       "source_ids": [
-        "SRC-AMRAL-P2Q-ORBIT"
+        "SRC-AMRAL-P2Q-ORBIT",
+        "SRC-DIXIT-MURTY-PATHAK-2DESC"
       ]
     }
   ]
