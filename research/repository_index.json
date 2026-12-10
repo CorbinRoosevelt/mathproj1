@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1e73e47a1db261fc758db2b9e386e4b8195208f8",
+  "snapshot_commit": "3e63b62f5f6e088217a0c75692b7cf2927143dbe",
   "count": 207,
   "entries": [
     {
@@ -215,8 +215,8 @@
     },
     {
       "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
-      "blob_sha": "013cf10219c3ab9a98fb83d9c67d2906d6c402c1",
-      "size_bytes": 12359,
+      "blob_sha": "ba1cc82019a8975729decf4158b23018d1fe4c6e",
+      "size_bytes": 12970,
       "category": "research_note"
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "path": "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
-      "blob_sha": "7b0a3b2ab2f9a1e3e0bc20b39d590a38b6cc6a07",
-      "size_bytes": 7708,
+      "blob_sha": "0c25fa68c9313e12a46e7c11b663c05661e95b4b",
+      "size_bytes": 8190,
       "category": "research_note"
     },
     {
@@ -425,8 +425,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "e99fdcb3de4f670832318396fbdeaf49eefee5f4",
-      "size_bytes": 12042,
+      "blob_sha": "9839d0c925c1d99ca84df3ba207e841729a13cec",
+      "size_bytes": 12477,
       "category": "research_note"
     },
     {
@@ -599,15 +599,15 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "fbd5ce22c0ffe7cea9f1568f4bb250f3be2f866f",
-      "size_bytes": 13330,
+      "blob_sha": "e2f480a682818cbf77e2968632273bec1d5dde56",
+      "size_bytes": 13948,
       "category": "research_note"
     },
     {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "e8c68ef67b2c8126fabd6176db63fa33d782dfa0",
-      "size_bytes": 11568
+      "blob_sha": "6d39a68b6728249915b71ecb4dbfbf9e60879862",
+      "size_bytes": 11972
     },
     {
       "path": "master_e1_nested_gaussian_square_audit.py",
@@ -665,8 +665,8 @@
     },
     {
       "path": "NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md",
-      "blob_sha": "4474136ec4e150ae4fd300c659cfcce04f70816b",
-      "size_bytes": 11017,
+      "blob_sha": "4856857e2e7df8d483c1ea03e49e348f4a509cf5",
+      "size_bytes": 11593,
       "category": "structured_data"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
-      "blob_sha": "ab1e73a573bc9b547d0eb4e0ecbdd6311fea26ae",
-      "size_bytes": 7118,
+      "blob_sha": "4df143864cc9e1965bc9c54f0c1ab1f6e6bd97a3",
+      "size_bytes": 8329,
       "category": "research_note"
     },
     {
