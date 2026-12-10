@@ -54,8 +54,18 @@ for target, combo in zip(targets, combos):
 for bits in product((0,1), repeat=6):
     assert image(bits) == tuple(sum(row[j]*bits[j] for j in range(6)) % 2 for row in M12)
 
+# A single nonzero sum-edge bit is seen on exactly the two incident faces.
+for edge in range(6):
+    bits = tuple(1 if j == edge else 0 for j in range(6))
+    out = image(bits)
+    face_vectors = [out[0:3], out[3:6], out[6:9], out[9:12]]
+    nonzero = [v for v in face_vectors if any(v)]
+    assert len(nonzero) == 2
+    assert all(sum(v) == 2 for v in nonzero)
+
 print("M-29 fourth-quotient Kummer factorization: PASS")
 print("M-29 full 12x6 matrix rank: 5")
 print("M-29 kernel: {000000, 111111}")
 print("M-29 fourth-face rows lie in first-three-quotient row span: PASS")
 print("M-29 exhaustive six-bit audit: PASS (64 inputs)")
+print("M-30 single-edge/two-face support audit: PASS (6 edge states)")
