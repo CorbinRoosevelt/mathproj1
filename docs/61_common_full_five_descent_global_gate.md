@@ -191,3 +191,8 @@ The four elliptic quotients and explicit halves are relevant because a point on 
 The genus-five curve in this audit is now identified, via the exact physical-coordinate map recorded in the master-tuple branch, as the B-star cover of the cuboid K4: the scaled triangles (A,B,E), (B,C,G), and (B,F,D), with atom normalizers (v,e,q_B). Their six half-Kummer linear forms form a second K4 on {B,E,G,D}. The crosswalk also identifies the repeated rank-two three-bit pairwise-sum matrix in the Kummer and Gaussian torsion-orientation layers, without identifying their arithmetic inputs. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md and the audit script in that branch.
 
 This geometry may help organize a future reconstruction of the common full-five descent, but it does not identify the descent object or its isogeny-kernel/gluing conditions. The global proof gate in this note remains open; the 968-fiber theorem is still bounded to m<=100.
+
+
+## Infinity character matrix crosslink (M-89)
+
+The six explicit Kummer half-functions have divisors at the eight rational infinity points equal to the six weight-one/weight-two characters of the genus-five deck group (Z/2)^3. The missing weight-three character is the triple-product genus-two quotient whose Jacobian contributes the final two elliptic factors. The master-tuple branch gives the exact divisor orders and 8x8 Hadamard audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md. The divisors are principal, so this does not by itself produce a Selmer obstruction or define the full-five descent.
