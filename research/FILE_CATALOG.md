@@ -293,3 +293,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Full physical atom / E1 support stratification
 - FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md — M-49; extends the signed Gaussian channel to all primes in g and classifies all six physical gcd atoms relative to R,L,H,G_±.
 - full_physical_atom_e1_support_audit.py — bounded regression for M-49's g-channel sign table and six-atom support placement.
+
+## Six-triangle Gaussian network
+- SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md — M-50; maps all six physical gcd atoms to the six primitive Pythagorean/Gaussian triangles and completes the three body-diagonal representations of the same E1 norm.
