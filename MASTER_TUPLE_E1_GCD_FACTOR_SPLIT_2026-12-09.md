@@ -200,3 +200,8 @@ The M-14 5-atom/E1 normalization signature now has a common comparison table wit
 ## M-37 signed-torsion crosslink (2026-12-10)
 
 The q_A 5-adic sign ambiguity persists on the local master-parameter fiber: x=a/b↦−1/x preserves U_1/V_1 and reverses W_1/V_1, leaving both M and f_1 square conditions invariant. Thus the master/E1 square equations alone do not determine rho_1. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`. Exact positive-integer gcd and signed-blocker constraints remain open.
+
+
+## M-39 nested Gaussian-square crosslink
+
+If the master norm and f1 are both squares, the normalized master Gaussian integer and the E1 Gaussian integer normalized by g0=δc must both be Gaussian squares up to units. Their common imaginary numerator U1V2 yields the exact ratio d/g0, where d=gcd(V1U2,U1V2). In addition f1−M=(U1U2)^2 yields a primitive Pythagorean triple after dividing by gcd(T,U1U2). See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
