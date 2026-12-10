@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "56e678764c0270827421fe9c762be7fb6bbbeb03",
+  "snapshot_commit": "ec3224be2f4add03dc0513aa74cb0266fa593931",
   "count": 111,
   "entries": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "95edd710f8597381e8e1fa23dd2802fd8e786daa",
+      "blob_sha": "22aede6c38236c281210956d5885104c23b98199",
       "size_bytes": 9642,
       "category": "structured_data"
     },
@@ -155,8 +155,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "b81dbf905be5ac3ab1d3b42596cbf6244a14244f",
-      "size_bytes": 31456,
+      "blob_sha": "2511c06e8af6d005c63890111da0216fa0ad8692",
+      "size_bytes": 31719,
       "category": "research_note"
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "b40660fd41e8604a904ccf3241ca085804a84f8c",
-      "size_bytes": 6505,
+      "blob_sha": "395db0b959055b07d329d5d6177c1b1b5530e240",
+      "size_bytes": 6832,
       "category": "research_note"
     },
     {
@@ -305,8 +305,8 @@
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "042dfc2b1a39a232cd7189d09816eb8f726debb5",
-      "size_bytes": 150223,
+      "blob_sha": "5a25670908139db2d78e30339255d5c2e1871246",
+      "size_bytes": 151087,
       "category": "transcript_or_legacy_note"
     },
     {
