@@ -89,6 +89,12 @@ Ando integer Saunderson parameter r=2,...,500
 Weilun Da Gaussian criterion
     -> hypothetical cuboid iff N(t), N(t^2-1), N(t^2+1) are squares
     -> [OPEN: use gcd/split-prime arithmetic to make the three norms incompatible]
+
+Plick's modulo-125 theorem
+    -> one of seven segment lengths has v_5 >= 2
+    -> among the other six: another v_5 >= 2, or at least two v_5 >= 1
+    -> 5^4 divides the product of all seven lengths
+    -> [OPEN: translate the full 5-adic alternatives into E1, product-only and p^2q coordinates]
 ```
 
 The first line is a factorization-shape theorem, not rational-root exclusion. The second and third are fixed-parameter claims. The Ando manuscript's generic-rank inference from finitely many specializations is not valid as written. The Gaussian criterion is an unreviewed preprint lead, not an independently checked theorem here.
