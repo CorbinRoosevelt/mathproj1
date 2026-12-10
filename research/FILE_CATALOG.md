@@ -6,6 +6,9 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
+## Deep literature connection map
+- `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md` — bibliography-mined crosswalk of Stoll–Testa's Picard lattice, Galois action, K3 quotients and fibrations; symmetric-differential/Vojta curve bounds; Freitag–Salvati Manni level-8 modular interpretation; Top–Yui congruent-number/Kummer literature; Bremner and Colman parameterizations; and prioritized atom/torsion/curve crosswalks.
+
 ## Governance and navigation
 - `research/repository_index.json` — exact path/blob/size/category index for every tracked file in the indexed snapshot.
 - `research/sources.json` — structured literature and external-project registry.
@@ -24,7 +27,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 87 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+- `research/sources.json` — 95 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
 
 ## Primary global arithmetic routes
 
