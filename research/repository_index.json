@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "64cd222e494c9f367574b1a9771042f5d621866a",
-  "count": 133,
+  "count": 134,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -368,6 +368,12 @@
       "category": "research_note",
       "blob_sha": "4d2c597158988d41ab557f64bf9613365fa03477",
       "size_bytes": 9016
+    },
+    {
+      "path": "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
+      "blob_sha": "dae0fcb0aedbbcde5126f2b31fd832190227671f",
+      "size_bytes": 5654,
+      "category": "research_note"
     },
     {
       "path": "PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md",
