@@ -118,3 +118,6 @@ The user has authorized assuming **both abc and Vojta's conjecture** for this re
 ## Conditional abc/Vojta applications
 
 The user has authorized assuming both abc over Q and full Vojta for algebraic points over number fields. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) for scope and use rules, and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md) for two exact abc inequalities and the Vojta geometry target. The abc inequalities are conditional necessary bounds, not an elimination. The weighted-projective model is a regular-sequence complete intersection with dualizing sheaf O(4), but is reducible and has a degenerate surface component; normalization/conductor analysis is required before applying Vojta to the residual component.
+
+
+A promising Vojta model is now recorded in §7 of the conditional application note: the \(\kappa^2=R\) base is a K3 double cover, and the residual \(A^2=mS/(m-\kappa)\) extension has candidate branch divisor \(B=D_m+S_-+Q_+\sim2(H+Q_+)\), with \(H+Q_+\) big. The exceptional-resolution and SNC/canonical-singularity checks are still required before claiming the residual surface is of general type or invoking Vojta to obtain non-density.
