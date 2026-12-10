@@ -1915,3 +1915,31 @@ This is an exact alternative global formulation, not a new obstruction.
 
 
 A deeper source-level audit of Ando's revised \`PROOF_FINAL.md\` found two explicit proof gaps, now recorded as claims L-11 and L-12. First, its §6.2 treats \(f(u)\equiv0\pmod5\) as if \(u\) were an exact rational root/Weierstrass point; this is only a valuation statement and does not exclude a square value. Its claimed \(15\mid Q\) Theorem C is therefore not proved as written. Second, §§4.1–4.2 use finitely many rank-zero specializations to infer generic rank zero, while §4.2 itself correctly warns that specialization gives only a lower bound; §16 nevertheless labels generic rank zero proven. The no-sections Theorem B depends on this invalid inference. The finite integer slice \(r=2,\ldots,500\) is logically separate and may still stand if its individual Selmer/Chabauty certificates are correct; we have not reproduced the Magma computations.
+
+
+## Cross-gcd trident and product-only valuation refinement (2026-12-09)
+
+New note: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md; exact regression: cross_gcd_trident_census.py.
+
+For a primitive cuboid with odd edge A, even edges B,C, face diagonals E,F,G, and space diagonal D, define
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+These three opposite-edge/face-diagonal gcds are pairwise coprime and every prime divisor is 1 mod 4. For a perfect cuboid, \(q_Aq_Bq_C\mid D\). In the Peschmann master tuple,
+\[
+q_A\mid g,\qquad \gcd(q_B,g)=\gcd(q_C,g)=1,
+\]
+and the three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), whose pairwise gcds are all exactly g.
+
+The product-only variables \(x=E-B,y=F-C,z=D-G\) satisfy
+\[
+\gcd(x,A^2/x)=v,\quad \gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A,
+\]
+with \(u,v,q_A\) pairwise coprime. Hence for every p|A at most one of x,y,z can have an intermediate valuation strictly between 0 and \(2v_p(A)\). The partial coordinate, if any, is identified by p|v, p|u, or p|q_A. This is a new synthesis of the common-odd-leg divisor form, Kantharr's product-only support split, and Peschmann's master tuple.
+
+The exact script enumerates all primitive Euler bricks with odd edge A<=100,000, without bounding the even edges. It found 120; all passed the trident, prime-residue, q_A|g, q_B,q_C coprimality, and first two complementary-gcd tests. q_A,q_B,q_C were nontrivial in 17,20,24 cases respectively. This is a finite regression, not a proof of the theorem; the theorem is proved directly in the note.
+
+The new literature audit also checked Solovyov's AX-136694 common-odd-leg divisor manuscript. Its f_i variables are exactly x,y,z, and its bounds overlap existing product-only consequences. Its line 159 inequality used to force the denominator Z negative is reversed: it requires f2^2>2f1^2, contrary to the paper's own f2/f1<sqrt(2). Thus its selected single-root formula is not established as written. The source is an archive preprint that explicitly disclaims peer review. This audit is recorded as L-13.
+
+The canonical database now has 36 source records and 47 claims. The new trident and valuation results are claims M-06 and M-07.
