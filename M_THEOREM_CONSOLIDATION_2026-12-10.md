@@ -162,3 +162,8 @@ For every odd p|H=q_Bq_C, the normalized residual valuations are exactly {0,2(v_
 ### M-78/M-79 interface refinement from M-82
 
 The diagonal support-to-torsion index theorem (M-78's component M-25) and the E1 common-content theorem (M-79) now meet exactly at q_B/q_C. In the all-odd rank-two T branch, a q_B/q_C prime p|N has v_p(D)=v_p(q_i), so its normalized E1 residual valuations vanish. At any q_B/q_C prime, including p\nmid N, the general residual pair is {0,2(v_p(D)-v_p(q_i))}. Thus the common-content parity test is automatic, and the only unresolved q_B/q_C datum is which side carries a possibly positive even residual at primes outside N. This does not determine lambda_p or prove E1.
+
+
+### M-78/M-79 product-triangle support map
+
+In the all-odd rank-two T branch, M-82 composes the exact torsion-index table with the primitive product triangle (AD/K_A,BC/K_A,EF/K_A), K_A=uvq_Bq_C. Every odd p|N divides exactly one of its two legs: AD/K_A precisely when t_1 is selected, and BC/K_A precisely when t_2 or t_3 is selected. For q_B/q_C support this uses v_p(D)=v_p(q_i), forced by M-25 exact-one torsion and M-82's product-diagonal valuation. The primitive hypotenuse is p-unit. This is a support dictionary within M-76/M-78/M-79, not an additional rank obstruction; see QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
