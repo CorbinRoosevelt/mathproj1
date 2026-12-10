@@ -144,6 +144,10 @@ gq_A,\quad gq_B,\quad gq_C
 Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md uses the product K_A K_B K_C square to identify [t_1t_2t_3]=[N]; ATOM_VISIBILITY_MATRIX_2026-12-09.md explains why the character rows add no rank beyond physical incidence; QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md records prime-local refinements. The Beauville/level-8 bridge to DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md still requires explicit divisor/Galois-coordinate maps.
 
 
+## Modular X(8) and Gaussian-twist crosslink (2026-12-10)
+
+The detailed literature audit is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md. Stoll–Testa identify the global cuboid surface as (X(8)×X(8))/G0 over Q(i); the yachi Lean identities give the three twist classes d1=[2ξ], d2=[ξ²−1], d3=[ξ²+1] and show that the derived-triangle gcd classes correspond to pairwise products d2d3, d1d3, d1d2, with the exact factor-2 correction in the even orientations. In the six-atom basis the three character rows have rank two and sum zero. This supplies the modular square-class interface, but not the still-missing pullback from the master-tuple fibre to X(8) or a prime-by-prime E1 valuation identity.
+
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
