@@ -180,3 +180,7 @@ The E1 common-content layer H=q_Bq_C is the diagonal part of the exact product-d
 ## Three-matching normalizer crosslink
 
 The Kummer/E1 support table can be read against the three physical perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\). The complementary triangle normalizers are \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\); their parity rows are redundant combinations of physical A/B/C incidence. Under the dual Kummer K4, the three matching pairs map to \(\{BG,GD\}\), \(\{0,BD\}\), \(\{BE,ED\}\). See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+## Three-triangle torsion star-code crosslink
+
+The prime-stratum table in this note can now be read geometrically across all three matching triangles. `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` proves that each odd p|N in the all-odd rank-two T branch occupies exactly one normalized leg in each primitive triangle, and those three legs form the star centered at B for t2, at C for t3, or at A/D for t1. This adds a second/third-triangle discriminator to the M-82 first-triangle map; it does not determine torsion sign or E1 residual orientation.
