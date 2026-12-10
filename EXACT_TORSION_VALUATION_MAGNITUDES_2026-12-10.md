@@ -16,15 +16,15 @@ Then the unique nonunit parameter has the following exact valuation magnitude:
 
 | Physical support of p | Unique nonunit | Exact magnitude |
 |---|---|---|
-| u=(A,C) | t1 if r_A>r_C; t3 if r_C>r_A | |v_p(t_i)| = |r_A-r_C| |
-| v=(A,B) | t1 if r_A>r_B; t2 if r_B>r_A | |v_p(t_i)| = |r_A-r_B| |
-| e=(B,C) | t2 if r_B>r_C; t3 if r_C>r_B | |v_p(t_i)| = |r_B-r_C| |
-| q_A=(A,D) | t1 | |v_p(t1)| = r_A+r_D |
-| q_B=(B,D) | t2 | |v_p(t2)| = r_B+r_D |
-| q_C=(C,D) | t3 | |v_p(t3)| = r_C+r_D |
-| only A | t1 | |v_p(t1)| = r_A |
-| only B | t2 | |v_p(t2)| = r_B |
-| only C | t3 | |v_p(t3)| = r_C |
+| u=(A,C) | t1 if r_A>r_C; t3 if r_C>r_A | abs(v_p(t_i)) = abs(r_A-r_C) |
+| v=(A,B) | t1 if r_A>r_B; t2 if r_B>r_A | abs(v_p(t_i)) = abs(r_A-r_B) |
+| e=(B,C) | t2 if r_B>r_C; t3 if r_C>r_B | abs(v_p(t_i)) = abs(r_B-r_C) |
+| q_A=(A,D) | t1 | abs(v_p(t1)) = r_A+r_D |
+| q_B=(B,D) | t2 | abs(v_p(t2)) = r_B+r_D |
+| q_C=(C,D) | t3 | abs(v_p(t3)) = r_C+r_D |
+| only A | t1 | abs(v_p(t1)) = r_A |
+| only B | t2 | abs(v_p(t2)) = r_B |
+| only C | t3 | abs(v_p(t3)) = r_C |
 | only D | impossible in this branch | — |
 
 In every allowed row, the displayed magnitude is odd: p divides N, and the exact-one Kummer-T theorem says the unique nonzero valuation is odd. The sign is not determined by the support stratum. It is positive or negative according to which member of the relevant sum/difference pair has the larger valuation.
