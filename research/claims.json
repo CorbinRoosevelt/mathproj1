@@ -1284,6 +1284,35 @@
           "Do not conflate the q_B/q_C composition selector with the Euclid compensation bit."
         ]
       }
+    },
+    {
+      "id": "M-86",
+      "statement": "For every odd p|N in the all-odd rank-two Kummer-T branch, each of the three matching-derived primitive triangles has exactly one p-divisible leg. The weighted K4 star identifies that leg, M-25 identifies the unique selected t_i triangle, and the sign of the selected valuation or the residue sign of a unit t_j identifies the exact Euclid factor m_i, n_i, m_i-n_i, or m_i+n_i carrying p, as in the eight-case table.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p|N in the all-odd rank-two Kummer-T branch with the standard three matching-triangle Euclid parametrization and unique even-numerator triangle.",
+      "evidence": "Composition of M-83's weighted star support, M-25's unique torsion-index map, the exact half-angle Euclid formulas, and the local unit-residue conditions t_j=±1 mod p; all eight factor cases proved directly and audited.",
+      "source_files": [
+        "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
+        "weighted_star_euclid_factor_incidence_audit.py",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not prove global simultaneous realization of the local factor choices.",
+        "Does not impose the six Gaussian shared-side coordinate equations or solve the E1 coprime-square system.",
+        "Does not cover p=2, rank three, or other Kummer targets."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_synthesis_external_priority_unchecked",
+        "prior_art": "The weighted star, atom-to-index map, and Euclid half-angle parametrization are established separately in the repository. M-86 composes them into an exact leg-to-factor table.",
+        "connection": "M-86 completes the local factor-location step anticipated by M-85 and gives the missing factor-level input for coupling the weighted K4 star to the Gaussian and E1 layers.",
+        "confidence": "high",
+        "caveats": [
+          "The eight-case audit is finite corroboration; the table follows from the exact formulas.",
+          "This is local incidence, not global arithmetic obstruction."
+        ]
+      }
     }
   ],
   "consolidation": {
