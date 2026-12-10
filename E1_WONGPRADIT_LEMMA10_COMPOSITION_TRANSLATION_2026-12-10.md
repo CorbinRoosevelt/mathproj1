@@ -196,6 +196,6 @@ The literature tool is now integrated exactly at the level it supports:
 
 - **Established:** q_B/q_C primes select the conjugate/direct Gaussian composition of the two Brahmagupta factors, respectively.
 - **Not established:** the q_B/q_C torsion signs \(\rho_2,\rho_3\) determine \(\lambda_p\), or the selected composition forces extra cancellation in \(R\) or \(L\).
-- **Next target:** compare the selected product \(Z_B\) or \(Z_C\), after dividing its two coordinates by \(p^h\), with the normalized body-triangle Gaussian integer and the M-51 factor \(\theta_i(K/T)\). Any claimed equality must preserve the M-52 residue \(\lambda_{13}=6\).
+- **Completed next comparison (M-54):** \(Z_B=g(F+iB)\) and \(Z_C=g(E+iC)\) exactly. Combining these with M-51 collapses both residual formulas to \(\lambda_p=EF/BC\) after p-adic normalization. The identity \((EF)^2=(BC)^2+(AD)^2\) gives \(\lambda_p^2-1\) a square residue. This preserves the M-52 value \(\lambda_{13}=6\); it supplies no fixed selector or global obstruction. See `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md`.
 
 The source is Wongpradit–Sangwisut (2023), Lemma 10, primary text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10279819/. Their lemma is stated for \(p^2\); the arbitrary-\(h\) extension above is proved here directly from the same identities. No global perfect-cuboid obstruction is claimed.
