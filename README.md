@@ -73,3 +73,6 @@ The separate branch 968-fibers-(Cipollini) contains a 968-row method index, but 
 
 
 **Priority and support-split correction (2026-12-09):** RESEARCH_PROTOCOL.md v1.1 governs priority: the product-only three-parameter normal form remains the primary line; the congruent-number/Kummer rank-two work is parallel support. A critical one-coordinate-prime inference in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md has been withdrawn. Use PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md for the corrected h_1,h_0,s_0 normalization and common quotient. In particular, do not assume h_1=1, gcd(s,xyz)=1, or use the old q^2|z claim without a new proof.
+
+
+The corrected master-tuple residual estimate is now (q_0^2mid z s^2), hence ((g/sigma)^2mid m s^2); the stronger (q_0^2mid z) and ((g/sigma)^2mid m) remain unproved. See §5 of PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and handoff §60.
