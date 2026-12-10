@@ -224,7 +224,7 @@ The current main branch of yachi's Lean project, commit fa9f1abf44db835b54667120
   \]
   is never \(2^k m^2\). These are the three pairwise products of the Beauville square classes \(\mu_1,\mu_2,\mu_3\), proving those classes pairwise distinct.
 - CongruentCharacters.lean: the three corresponding diagonal-sum products are congruent numbers. Their square classes avoid \(p\,m^2\) for \(p\equiv3\bmod8\) and \(2p\,m^2\) for \(p\equiv5\bmod8\).
-- EdgeTwoPrimes.lean: every edge of a perfect cuboid has at least three distinct prime factors; the third Pythagorean triangle through the space diagonal is essential.
+- EdgeTwoPrimes.lean: every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors; the third Pythagorean triangle through the space diagonal is essential.
 
 Here \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), \(e=\gcd(B,C)\), and \(q_A,q_B,q_C\) are the three opposite-edge/face-diagonal gcds. Our new six-gcd orthogonality lemma shows these six factors are pairwise coprime. Therefore the three four-factor products are disjoint unions of prime supports. Each subset must contain an atom with nontrivial odd squarefree part; because each atom occurs in exactly two of the three subsets, at least two distinct gcd atoms must have nontrivial odd squarefree part. If exactly two do, they cannot belong to the same pair-intersection \(\{u,q_B\}\), \(\{v,q_C\}\), or \(\{e,q_A\}\).
 
