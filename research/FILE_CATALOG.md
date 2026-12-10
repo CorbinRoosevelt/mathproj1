@@ -222,3 +222,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` — M-34 combined prime-local table linking physical atom, torsion index/magnitude, second-K4 sum edge, and genus-five quotient faces.
 - `unified_prime_fingerprint_audit.py` — exact (mathbb F_2) audit of the M-34 support permutation, face incidence, common-twist kernel, and all six one-edge states.
+
+
+- TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md — M-35 exact residue-character formula for the sign of the unique nonunit torsion valuation; factors the sign into two local orientation signs.
+- torsion_sign_residue_character_audit.py — finite local integer audit of the valuation-sign formula, explicitly not a global cuboid search.
