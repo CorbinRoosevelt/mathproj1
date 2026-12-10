@@ -1054,7 +1054,7 @@
       "url": "https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0",
       "type": "computational_artifact",
       "status": "source_inspected_not_run",
-      "notes": "README and scripts g4.py, prop32/checks.py, prop32/cusp.py, prop32/detcheck2.py, prop32/mirrors.py, sweep_fixed.py, crossing_test.py, run_all.sh source-inspected. Uses Python standard library and claims to reproduce Appendix A. The finite group enumeration and analytical upper bound support the modular group calculations; Appendix A.5 geodesic tables/sweeps are consistency checks only. The small-vector sweep bounds Gaussian coordinates by 2, caps index at 192, and uses a key explicitly not a full symmetry normal form; it is not exhaustive. The scripts were not executed in this repository."
+      "notes": "README and scripts g4.py, prop32/checks.py, prop32/cusp.py, prop32/detcheck2.py, prop32/mirrors.py, sweep_fixed.py, crossing_test.py, run_all.sh source-inspected. Uses Python standard library and claims to reproduce Appendix A. The finite group enumeration and analytical upper bound support the modular group calculations; Appendix A.5 geodesic tables/sweeps are consistency checks only. The small-vector sweep bounds Gaussian coordinates by 2, caps index at 192, and uses a key explicitly not a full symmetry normal form; it is not exhaustive. The scripts were not executed in this repository. The geodesic setup routine additionally searches isotropic vectors with Gaussian coordinates bounded by 4 and tests saturation using denominators up to 64; the published sweep log records 12 setup failures where no isotropic pair was found in that finite box."
     }
   ]
 }
