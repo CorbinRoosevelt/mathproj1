@@ -309,3 +309,6 @@ Paulsen–West (2022) gives a necessary condition involving a common congruent n
 Tou (2025) parameterizes rational cuboids (edges plus face diagonals only) using elliptic-curve methods. This belongs to the Euler-brick layer; the final body-diagonal condition is an additional lift/cover. Compare Tou's elliptic curve and exceptional parameters with Colman's quartic and the Peschmann master tuple before importing anything.
 
 MacLeod's almost-cuboids and the Sawyer–Reiter/Sokolowsky–VanHooft–Volkert–Reiter perfect parallelepipeds change the metric geometry. They are technique sources and contrast models, not instances of the orthogonal cuboid surface. An orthogonality specialization map would be required for transfer.
+
+
+The E1 normalization gives a sharp completion of M-19: h_A/g=q_A, h_B/g=q_B, h_C/g=q_C, with q_A|g and q_B,q_C coprime to g. Either q_B or q_C as an added selector kills the sole kernel [e q_B q_C] and raises the combined incidence rank to 6; q_A alone does not. This is the exact algebraic role of the two even-edge E1 orientations. See §7 of `ATOM_VISIBILITY_MATRIX_2026-12-09.md`.
