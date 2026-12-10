@@ -220,3 +220,8 @@ The three pairwise elliptic halves have Kummer images that factor as pairwise pr
 ## M-29: the fourth elliptic quotient is the fourth sum-K4 face
 
 The explicit `Q_Sigma` half has Kummer factors `(E+G)(E+D)`, `(E+G)(G+D)`, `(E+D)(G+D)`. Thus the four elliptic quotients see all four triangular faces of the sum K4 on `{B,E,G,D}`. The fourth quotient adds no F2 rank: its three rows are combinations of the first nine and the full `12×6` map has rank 5 with common-twist kernel. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+
+## M-30 two-face support law
+
+Combining the M-28 physical atom-to-sum parity table with M-29's four-quotient matrix shows that a nonzero local sum-edge bit is visible on exactly the two elliptic quotient faces containing that edge. The diagonal atoms map `q_A→GD`, `q_B→BD`, `q_C→ED`; the ordinary atoms `v,e` map to `BE,BG`. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
