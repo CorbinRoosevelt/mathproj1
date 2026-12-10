@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "85f75112ec5d10fd056984784442f302c6680ca7",
+  "snapshot_commit": "056131ea0a35d9ef7e0678b11c6ac036cf46a70c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 118,
+  "count": 119,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -73,6 +73,13 @@
       "description": "Bounded exact audit for M-44: f1=R*L, gcd(R,L)=q_B*q_C, and the two normalized square tests.",
       "blob_sha": "c2fb75f03b158bda21bfaf3cd34b48bae4dc10f7",
       "size_bytes": 1648
+    },
+    {
+      "path": "BRANCH_REFRESH_AUDIT_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Five-branch scope, snapshot, integrity and crosslink audit.",
+      "blob_sha": "c612765aeb1a4f0872b34665f2d50f9f89f7c56f",
+      "size_bytes": 5981
     },
     {
       "path": "certify_lvalues_ball.py",
@@ -462,8 +469,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "80685015c86c94c1ffc9853931bbd4f9b921673c",
-      "size_bytes": 37429
+      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
+      "size_bytes": 37640
     },
     {
       "path": "replay_input_20260908.m",
@@ -498,8 +505,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "1f06a4e1721d4e4f94f466b54f064bb6c42808ca",
-      "size_bytes": 46533
+      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
+      "size_bytes": 46684
     },
     {
       "path": "research/sources.json",
@@ -510,8 +517,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "8fe0ec98f9963815fcc5de9a8810ff95501a847c",
-      "size_bytes": 90017
+      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
+      "size_bytes": 90241
     },
     {
       "path": "root_80_33_adjudication.json",
