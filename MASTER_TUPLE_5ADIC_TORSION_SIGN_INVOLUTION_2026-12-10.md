@@ -139,3 +139,9 @@ This is an exact algebraic involution; the radical residues are checked by (626\
 - M-35: `TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md`
 - Master/E1 gcd split: `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md`
 - Peschmann's standard master-tuple reduction is reported in arXiv:2604.28072; the E1 norm and its unresolved universal blocker are described in arXiv:2605.00573. The latter's universal blocker remains conjectural, not an input to this local proof.
+
+
+## M-38 integer-point comparison
+
+The local involution in M-37 does not by itself produce two rational parameter lifts above one fixed ratio point. However, M-38 finds two different positive integer Master-Hits with the same q_A 5-adic E1-gcd signature and opposite torsion signs, carried by d_{++} and d_{+-}. Both satisfy the observed 29-expression exponent-one blocker condition; neither has f_1 square. This isolates the additional f_1=□ condition as the remaining possible global discriminator.
+See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
