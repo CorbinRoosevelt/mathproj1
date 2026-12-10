@@ -152,3 +152,8 @@ Added OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The six K4 atoms pair in
 ## Fifth-generation matrix synthesis: joint six-atom reconstruction (2026-12-09)
 
 Added JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md and joint_incidence_opposite_pair_audit.py. The earlier M-19 physical-plus-product matrix left the B-C-D triangle class [e q_B q_C]; M-20 compressed the six atoms into opposite-edge pair products. The new joint calculation stacks M (physical K4 incidence), P (product-only partial-coordinate selector), and O (opposite-edge pairing). Over F2 the combined rank is 6 with trivial kernel; even the first two rows of O complete rank six after M and P. The script exhaustively checks injectivity on all 64 parity vectors. This is a new repository-level synthesis, not a global cuboid restriction and not an external novelty claim. It does not recover valuation magnitudes or the Kummer-T index/sign. Next: lift to weighted p-adic data and analyze cancellation in the exact half-angle formulas.
+
+
+## Matrix synthesis update (2026-12-10)
+
+M-22 sharpens M-21: all six atom parities can be recovered from a minimal six-scalar observation basis, namely the physical A,B,C incidence rows, product-only selectors u and v, and the opposite-edge class [u q_B]. The inverse is explicit: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. This is an exact F2 statement and has an exhaustive 64-state audit. It does not determine valuation magnitudes or the Kummer-T index/sign. Next target: derive exact p-adic expansions of the half-angle parameters by K4 atom stratum and identify cancellation orders. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
