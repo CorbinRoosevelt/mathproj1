@@ -120,7 +120,7 @@
       "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
       "type": "survey",
       "status": "core_historical_and_geometric_survey",
-      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, van Luijk's general-type result, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source. Detailed reading: §6–8 distinguish full seven-coordinate box surface from two different six-coordinate semi-perfect variants. First semi-perfect model birational to u^2=(s^2t^2+1)(s^2+t^2), then Kummer of 2-isogenous elliptic curves. Second has elliptic fibration y^2=x(x+4t^2)(x+(1-t^2)^2), Kummer description over Q(sqrt2), and rank-two section. Always label which coordinate is relaxed."
+      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, van Luijk's general-type result, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source. Detailed reading: §6–8 distinguish full seven-coordinate box surface from two different six-coordinate semi-perfect variants. First semi-perfect model birational to u^2=(s^2t^2+1)(s^2+t^2), then Kummer of 2-isogenous elliptic curves. Second has elliptic fibration y^2=x(x+4t^2)(x+(1-t^2)^2), Kummer description over Q(sqrt2), and rank-two section. Always label which coordinate is relaxed.\n\nFull primary survey PDF read 2026-12-10, §§6–8. Defines the full perfect-rational-cuboid projective surface in P^6 by the four Pythagorean equations and reports van Luijk's result that it is of general type. Records Korec's 1984 small-cuboid bound and Butler's 2004 computational improvement. Separately studies semi-perfect variants obtained by dropping one of the seven rationality requirements. For one variant, affine model x^2+y^2=1, y^2+z^2=q^2, 1+z^2=w^2 is birational to u^2=(s^2t^2+1)(s^2+t^2); the survey connects these relaxed surfaces with K3/Kummer geometry and proves infinitely many rational solutions in the semi-perfect settings. These are not solutions of the full seven-distance problem. Prior art for the surface/rational-point and K3/Kummer context; not for physical atom-local refinements."
     },
     {
       "id": "SRC-KANTHARR",
@@ -315,7 +315,7 @@
       "url": "https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf",
       "type": "peer_reviewed_article",
       "status": "classical_theorem_and_computation",
-      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations."
+      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations.\n\nFull primary PDF read 2026-12-10. Theorem 1: if q|z is prime and z=nq, then n>11*10^6; z>8*10^9; maximal edge>4*10^9, with first two bounds computational. Lemma 2.1 proves every prime divisor of the primitive cuboid body diagonal z is 1 mod 4. Lemmas 2.2–2.3 use Gaussian-integer factorization/allocation of representations as sums of squares and explicit prime-power formulas. Theorem 5.1 proves z is neither a prime power nor a product of two primes. This is prior art for Gaussian factor allocation and diagonal split-prime support; no exact map to the six physical gcd atoms or repository E1 signed channels is given."
     },
     {
       "id": "SRC-PLICK",
@@ -325,7 +325,7 @@
       "url": "https://math.colgate.edu/~integers/r3/r3.pdf",
       "type": "peer_reviewed_article",
       "status": "proved_5_adic_constraint",
-      "notes": "Modulo-125 argument: one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or two are divisible by 5. Hence 5^4 divides the product of all seven lengths, improving the previous 5^3 divisibility. Plick (2017) proves that one of seven perfect-cuboid segment lengths is divisible by 25 and among the other six either one more is divisible by 25 or two are divisible by 5; hence 5^4 divides the product. Prior art for strong 5-adic segment divisibility in M-75. Not identical to the repository's theorem that exactly one of six physical pairwise-gcd atoms contains 5, nor to its pullback to the three E1 normalization gcds."
+      "notes": "Modulo-125 argument: one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or two are divisible by 5. Hence 5^4 divides the product of all seven lengths, improving the previous 5^3 divisibility. Plick (2017) proves that one of seven perfect-cuboid segment lengths is divisible by 25 and among the other six either one more is divisible by 25 or two are divisible by 5; hence 5^4 divides the product. Prior art for strong 5-adic segment divisibility in M-75. Not identical to the repository's theorem that exactly one of six physical pairwise-gcd atoms contains 5, nor to its pullback to the three E1 normalization gcds.\n\nFull primary PDF read 2026-12-10. The proof is modulo 125: if x^2+y^2=z^2 mod 125 then one of the three squares is 0,25,100 mod 125; case analysis across all four cuboid equations proves one of seven segment lengths is divisible by 25 and among the other six either another is divisible by 25 or two are divisible by 5. Therefore 5^4 divides the product of all seven segment lengths. Plick explicitly notes the theorem does not force two lengths divisible by 25 and supplies a residue pattern with only one such length. Prior art for M-75's global 5-adic segment constraint, not the exact six-atom localization or its master/E1 pullback."
     },
     {
       "id": "SRC-ROBERTS",
@@ -345,7 +345,7 @@
       "url": "https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf",
       "type": "peer_reviewed_article",
       "status": "related_elliptic_curve_method",
-      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints."
+      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints.\n\nBibliographic page and abstract inspected 2026-12-10; PDF endpoint was inaccessible. Scope is parallelepipeds with four rectangular faces and rational edges/face/space diagonals, i.e. almost-cuboids rather than rectangular boxes. Abstract identifies elliptic curves and descent; references include Bremner, Leech, van Luijk, and Sawyer–Reiter. Do not import conclusions as perfect-cuboid results without reading the full paper."
     },
     {
       "id": "SRC-SOLOVYOV-DIVISOR",
@@ -445,7 +445,7 @@
       "url": "https://doi.org/10.1017/S0004972717000697",
       "type": "peer_reviewed_article",
       "status": "number_field_existence_theorem",
-      "notes": "Constructs perfect K-rational cuboids over infinitely many cubic fields and over some number field of every degree n>=2. Does not settle the rational-Q problem; useful for understanding field-of-definition dependence and Riemann–Roch constructions."
+      "notes": "Constructs perfect K-rational cuboids over infinitely many cubic fields and over some number field of every degree n>=2. Does not settle the rational-Q problem; useful for understanding field-of-definition dependence and Riemann–Roch constructions.\n\nFull primary PDF read 2026-12-10. Proves perfect K-rational cuboids exist over a number field of every degree n>=2 and over infinitely many distinct cubic fields; this does not solve the Q-rational problem. The even-degree construction uses the classical first-three-equation parametrization and the genus-three curve Y^2=X^8+68X^6-122X^4+68X^2+1; rational points on this curve are explicitly listed using a rank-zero elliptic quotient. Odd-degree construction parametrizes the three face Pythagorean equations by three Euclid parameter pairs, takes a discriminant, and imposes two quartic square conditions; gives explicit cubic and quintic examples. The quintic construction uses a genus-five curve, degree-five divisor, Riemann–Roch, and a rank-one elliptic curve to generate infinitely many cubic fields. This genus-five curve is distinct from Cipollini's fibre curve, Peschmann's torsion cover, and Stoll–Testa's X(8)."
     },
     {
       "id": "SRC-DEGREY-GIBBS-HELM",
@@ -455,7 +455,7 @@
       "url": "https://arxiv.org/abs/2401.06784",
       "type": "computational_article_and_preprint",
       "status": "search_algorithm_and_aspect_ratio_constraints",
-      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof."
+      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof.\n\nPrimary-text audit 2026-12-10, §§2–7: perfect-plinth scaling uses d^2-a^2=bc; perfect-picture-frame reduction gives shared-leg k and geometric-progression legs l,m,n with m^2=ln, and PC condition l^2-ln square. Defines bi-perfect cuboids by squarefree-part classes; classifies the 3-BPC cases into face and internal-rectangle types. SFP-keyed search over Euclidean Pythagorean pairs has ~99.8% unique keys for p<=10^4. Product of all seven PC squared distances is square; split elliptic curves EF1–EF4 and EI1–EI4 yield rank-zero exclusions for specified Pythagorean face/internal aspect ratios. Two-BPC subtypes lead to hyperelliptic curves; bounded search q<p<2^16 found no small examples. Theorem 5 gives two parametric families of edge cuboids. These are search/necessary-condition results, not global PC nonexistence. This source is prior art for SFP and elliptic rank-based aspect-ratio restrictions, but not for the repository's six physical gcd atoms/K4 decoder or atom-to-torsion/Kummer map."
     },
     {
       "id": "SRC-LEECH-1977",
@@ -465,7 +465,7 @@
       "url": "https://doi.org/10.1080/00029890.1977.11994405",
       "type": "peer_reviewed_article",
       "status": "classical_foundational_reference",
-      "notes": "Foundational systematic treatment of rational/integer cuboids and divisibility constraints; erratum in American Mathematical Monthly 85 (1978), 472. Revisit exact hypotheses and erratum before importing individual lemmas."
+      "notes": "Foundational systematic treatment of rational/integer cuboids and divisibility constraints; erratum in American Mathematical Monthly 85 (1978), 472. Revisit exact hypotheses and erratum before importing individual lemmas.\n\nBibliographic record and DOI verified 2026-12-10; cited by de Grey–Gibbs–Helm for the historical 4:3 face-aspect-ratio descent suggestion, which they note was not explicitly supplied. The full article and 1978 erratum were not read in this pass; do not rely on detailed formulations until both are checked."
     },
     {
       "id": "SRC-BREBNER-1988",
@@ -475,7 +475,7 @@
       "url": "https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-18/issue-1",
       "type": "peer_reviewed_article",
       "status": "surface_geometry_prior_art",
-      "notes": "Classical quartic-surface approach to the rational cuboid problem, cited in Top–Yui (2008). Relevant antecedent to later K3 and surface methods; exact article text should be consulted before using detailed claims."
+      "notes": "Classical quartic-surface approach to the rational cuboid problem, cited in Top–Yui (2008). Relevant antecedent to later K3 and surface methods; exact article text should be consulted before using detailed claims.\n\nBibliographic record, DOI, volume/pages, and repeated citations in Plick/Top–Yui/MacLeod were verified 2026-12-10. Full article text was not obtained in this pass; retain as a quartic-surface prior-art lead only and do not attribute detailed theorem statements without primary-text review."
     },
     {
       "id": "SRC-NARUMIYA-SHIGA",
@@ -525,7 +525,7 @@
       "url": "https://www.math.leidenuniv.nl/reports/2001-12.shtml",
       "type": "thesis",
       "status": "surface_general_type_and_semi_perfect_geometry",
-      "notes": "Top–Yui reports that the perfect-cuboid surface is of general type and cites this thesis for semi-perfect cuboid geometry and rational-point/K3 methods. Important bridge to modern Stoll–Testa surface work; obtain and inspect thesis before importing detailed arguments."
+      "notes": "Top–Yui reports that the perfect-cuboid surface is of general type and cites this thesis for semi-perfect cuboid geometry and rational-point/K3 methods. Important bridge to modern Stoll–Testa surface work; obtain and inspect thesis before importing detailed arguments.\n\nTop–Yui's primary survey reports that van Luijk's 2000 undergraduate thesis proves the full cuboid surface is of general type and is a source for semi-perfect cuboid geometry. Thesis itself was not obtained in this pass; detailed claims remain second-hand pending direct review."
     },
     {
       "id": "SRC-SPOHN-INTEGRAL",
