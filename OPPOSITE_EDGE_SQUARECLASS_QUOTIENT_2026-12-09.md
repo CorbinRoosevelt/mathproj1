@@ -183,3 +183,8 @@ The opposite-pair quotient loses the common twist when viewed only through T=HO.
 ## Second occurrence of the pairwise-product quotient (M-27)
 
 The same (3\times3) matrix (H) occurs in the Kummer images of the three pairwise elliptic halves on the genus-five curve: (([t+y_i],[t+y_j],[y_i+y_j])) maps to the three pairwise products. This is formally the same diagonal/common-twist quotient as the opposite-edge-to-derived-triangle map, but the classes are not identified. Physical forms and the second K4 are recorded in GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
+
+
+## Second K4 comparison (M-28)
+
+The M-27 genus-five half-point construction produces a different six-edge K4 on `(B,E,G,D)`. Its stacked pairwise-product Kummer map has rank 5 and common all-six-edge twist kernel, as shown in `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`. This is analogous in form to M-20's gauge kernel, but the input edge sets and maps are distinct; do not identify the two kernels as the same arithmetic class.
