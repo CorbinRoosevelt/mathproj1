@@ -1912,3 +1912,6 @@ The Plick crosswalk was extended with an exact modulo-5 placement lemma: \(5\mid
 x_1^2+x_2^2=x_3^2,\qquad x_i^2+4\in\mathbb Q^2\quad(i=1,2,3).
 \]
 This is an exact alternative global formulation, not a new obstruction.
+
+
+A deeper source-level audit of Ando's revised \`PROOF_FINAL.md\` found two explicit proof gaps, now recorded as claims L-11 and L-12. First, its §6.2 treats \(f(u)\equiv0\pmod5\) as if \(u\) were an exact rational root/Weierstrass point; this is only a valuation statement and does not exclude a square value. Its claimed \(15\mid Q\) Theorem C is therefore not proved as written. Second, §§4.1–4.2 use finitely many rank-zero specializations to infer generic rank zero, while §4.2 itself correctly warns that specialization gives only a lower bound; §16 nevertheless labels generic rank zero proven. The no-sections Theorem B depends on this invalid inference. The finite integer slice \(r=2,\ldots,500\) is logically separate and may still stand if its individual Selmer/Chabauty certificates are correct; we have not reproduced the Magma computations.
