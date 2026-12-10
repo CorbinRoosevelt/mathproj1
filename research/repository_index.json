@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "344ed28ff1b34537ce4575e182fa029126bb9a74",
-  "count": 154,
+  "snapshot_commit": "c6d89e4d7e336b9aa3f611bdfcb1d5d96a01559d",
+  "count": 156,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "3323651affc2baac8df7b815fafc91a2636cf21c",
-      "size_bytes": 11651,
+      "blob_sha": "97a0d38ba8d52e3fc5ca2e2e94e09b5a00ccccee",
+      "size_bytes": 11836,
       "category": "structured_data"
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
-      "blob_sha": "99a05f18d27fa5422be6d5e45ea2d55d29c5938b",
-      "size_bytes": 11922,
+      "blob_sha": "013cf10219c3ab9a98fb83d9c67d2906d6c402c1",
+      "size_bytes": 12359,
       "category": "research_note"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
-      "blob_sha": "ed753e3e79baf3e1548849cb4e6efb99c7707b06",
-      "size_bytes": 11193,
+      "blob_sha": "8ab018108697da754ce503aea1e7a7eed897e699",
+      "size_bytes": 11630,
       "category": "research_note"
     },
     {
@@ -532,6 +532,18 @@
       "category": "research_note"
     },
     {
+      "path": "Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md",
+      "blob_sha": "b5a6c230b80e09f2a97f2b55507eefcba4cc7305",
+      "size_bytes": 4609,
+      "category": "research_note"
+    },
+    {
+      "path": "qA_5adic_torsion_sign_local_audit.py",
+      "blob_sha": "ab13d6d1c22848648148347d252542b95f694d10",
+      "size_bytes": 3349,
+      "category": "research_note"
+    },
+    {
       "path": "QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md",
       "blob_sha": "aa0f73b18b2d2eeee88d386388bf47b547fe43b2",
       "size_bytes": 3570,
@@ -605,8 +617,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "8289cd3c3288adbb3d4166966ada551e6a2aa822",
-      "size_bytes": 14061,
+      "blob_sha": "362e9f1fe12f6ecec50e43bf64880edfa43af676",
+      "size_bytes": 14356,
       "category": "governance"
     },
     {
@@ -647,14 +659,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "18ea9aaec0bbdc4bdada57deebf4bcca65dab4d5",
-      "size_bytes": 31615,
+      "blob_sha": "de9db3d0e4bac99f67007b5edbbd0402f5ea8765",
+      "size_bytes": 32455,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4d67240ce4a86753c07a0afd9cf369009590ce8d",
-      "size_bytes": 71679,
+      "blob_sha": "0082b9044e7c60c44a7484b4af6af522d15b26df",
+      "size_bytes": 73165,
       "category": "structured_data"
     },
     {
@@ -671,8 +683,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "954662682ca8f2501a7eb645bd8ee2164518b051",
-      "size_bytes": 25385,
+      "blob_sha": "5b041b99dbe1c4e43a8dd2c3a1b91f550a824a2d",
+      "size_bytes": 25705,
       "category": "research_note"
     },
     {
@@ -683,8 +695,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "77976df8258dac16024ca4ccbe5f3d09faa742c3",
-      "size_bytes": 42119,
+      "blob_sha": "84b4d0bab32133aff37b8a122b7dc8d1760a53d8",
+      "size_bytes": 42865,
       "category": "research_note"
     },
     {
@@ -767,8 +779,8 @@
     },
     {
       "path": "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
-      "blob_sha": "bbe979a1f73eac8a5b2f2213714f46eb68301b52",
-      "size_bytes": 6115,
+      "blob_sha": "05414c102b0ca6c030b3fcfe299dde67cc44200b",
+      "size_bytes": 6552,
       "category": "research_note"
     },
     {
@@ -875,8 +887,8 @@
     },
     {
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
-      "blob_sha": "745d69542ca4a3bbb1b6b5101c6fba541f739600",
-      "size_bytes": 7970,
+      "blob_sha": "c85791349ba0f4d20c41ad69597eead8ebf60a77",
+      "size_bytes": 8407,
       "category": "research_note"
     },
     {
