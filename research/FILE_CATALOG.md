@@ -406,3 +406,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Weighted-star Euclid-factor incidence
 - WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md — M-86 exact local map from weighted K4 star legs to Euclid half-factors in all three matching triangles.
 - weighted_star_euclid_factor_incidence_audit.py — eight-case audit of the selected/unit and odd/even triangle factor table.
+
+
+## q_A Gaussian common half-angle twist
+- QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md — M-87 common local sign lifting the q_A Gaussian orientation pair to the two unit half-angle residues and exact Euclid-factor locations.
+- qa_gaussian_common_half_angle_twist_audit.py — exhaustive F2 audit of the rank-two common-twist map and its simultaneous-flip kernel.
