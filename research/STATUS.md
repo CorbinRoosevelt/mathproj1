@@ -14,6 +14,14 @@ Added a stable architecture/preservation protocol (`RESEARCH_ARCHITECTURE.md`) w
 
 A new bibliography-mining pass added the Stoll–Testa Picard/Galois/K3/fibration results, the Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa low-genus curve bounds, the level-8 modular interpretation, and the Bremner/Colman/Narumiya–Shiga antecedents. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. The most actionable new geometric target is to compare our branch-count covers and rational pencils against Stoll–Testa's 11 genus-5 fibrations, 15 elliptic fibrations on the Euler-brick K3 quotient, and exceptional-divisor intersection bounds. The new sources are literature records, not new theorem claims.
 
+## Latest literature integration (2026-12-10)
+
+Added a primary-source crosswalk for the Beauville/X(8)/Gaussian-character keywords. Read the Stoll–Testa accepted manuscript (including §4's explicit X(8) quotient), Freitag–Salvati Manni's theta-function paper, Beauville's product-quotient note, Bruin–Thomas–Várilly-Alvarado's symmetric-differential paper, and Ramsden–Sharipov's 2-/3-descent manuscript. Inspected the relevant yachi Lean files at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7; not locally rebuilt. Integrated these into research/sources.json (now 101 records), the expanded bibliography, the literature archive matrix, README, and file catalog. Detailed synthesis: LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+
+The central exact connection is that Stoll–Testa's global cuboid surface is a quotient of X(8)×X(8) over Q(i), while the yachi Gaussian identities give three twist square classes 2ξ, ξ²−1, ξ²+1. The repository's derived-triangle gcds are uvq_Bq_C, veq_Aq_C, ueq_Aq_B in the six physical atom coordinates; their F2 character matrix has rank two and sum zero. This is a two-dimensional projection of the six-atom vector, not a replacement for the M-22 six-observation decoder. Cipollini's genus-five master-tuple fibre remains a distinct curve; no map to X(8) is known.
+
+Corrected a previous Sato manuscript audit: 92 curves lie on the singular surface (32 conics + 60 genus-one curves); adding 48 exceptional curves on the resolution gives 140. The PDF has a bibliography. The manuscript remains unverified because it is explicitly AI-generated without human understanding and has not been peer-reviewed or independently audited.
+
 ## Executive summary
 
 There are several independent reductions, but none currently closes the global problem.
