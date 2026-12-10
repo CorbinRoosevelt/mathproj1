@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 106,
+  "count": 108,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -102,8 +102,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "197ec8598f4814d072a32bd440d2aa7b2b014130",
-      "size_bytes": 7185,
+      "blob_sha": "20aea26f30de21a8a1b4f46fe6d30ac3c6315121",
+      "size_bytes": 7801,
       "kind": "research_note",
       "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
     },
@@ -392,8 +392,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "a781e586c47437a47087cbd7dfe335439c7e8104",
-      "size_bytes": 34195
+      "blob_sha": "feb068e8b2bba7104779beab46c05fc031d7d3c8",
+      "size_bytes": 34680
     },
     {
       "path": "replay_input_20260908.m",
@@ -410,8 +410,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "06c05af67d148b5e05113f615f791a1756a7f431",
-      "size_bytes": 89870
+      "blob_sha": "c9a3266f479b753b36ca28dce6aecd2884f92e0d",
+      "size_bytes": 92147
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -428,8 +428,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "c717fe4d7cddee216e4397caf4eece71f4254b8d",
-      "size_bytes": 43713
+      "blob_sha": "6ce67801f64660c8ab76a07439fff2b715e3a98c",
+      "size_bytes": 44045
     },
     {
       "path": "research/sources.json",
@@ -440,8 +440,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "7167cbf05c2774056ab4d92c0efc893a58203a55",
-      "size_bytes": 85232
+      "blob_sha": "52fc671389eb1a97e1a40c3207c76e79699a06c4",
+      "size_bytes": 85940
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -649,9 +649,23 @@
       "kind": "python_source"
     },
     {
+      "path": "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
+      "blob_sha": "0cfd2c734fe05f8588dcf277db40c9e90e8f5229",
+      "size_bytes": 6159,
+      "kind": "research_note",
+      "description": "M-86 exact local map from weighted K4 star legs to Euclid half-factors in the three matching triangles."
+    },
+    {
+      "path": "weighted_star_euclid_factor_incidence_audit.py",
+      "blob_sha": "8a5c7d34676932e9f5a2729df75328bce416cf31",
+      "size_bytes": 1166,
+      "kind": "verification_script",
+      "description": "Eight-case audit of the M-86 selected/unit and odd/even triangle factor table."
+    },
+    {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "0eec667f88154f508e390b04b04afe571e2c0aaa",
-      "size_bytes": 11452,
+      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
+      "size_bytes": 11939,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
