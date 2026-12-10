@@ -181,3 +181,8 @@ M-25 shows that every odd prime \(p\mid N\) must divide at least one of \(A,B,C\
 ## T-branch prime partition crosslink (M-25)
 
 In the all-odd rank-two T branch, the odd squarefree invariant splits into pairwise-coprime factors \(N_1N_2N_3=N_{\rm odd}\), with \(N_1\mid A,N_2\mid B,N_3\mid C\), where \(p\mid N_i\) exactly when \(t_i\) is the unique nonunit at \(p\). Translating this edge-supported prime partition into the master-tuple and E1 variables is a new concrete target; no such parameter formula is claimed here.
+
+
+## Genus-five Kummer crosslink (M-26)
+
+The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). The three pairwise split elliptic quotients and the fourth three-factor quotient carry four explicit points that are all doubles; their Kummer images are trivial and their halves are correlated. M-25's \(N_i\)-partition becomes \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The atom-divisor pullback to the four elliptic halves remains open. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
