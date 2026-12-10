@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4e47d34eaa21c584d94d02db68a728f2b41acb61",
+  "snapshot_commit": "1bd7afe333442a9bd4c86c4f64a0bc50a86aab17",
   "count": 147,
   "entries": [
     {
@@ -203,8 +203,8 @@
     },
     {
       "path": "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
-      "blob_sha": "75eae3d51ca99e8713fc555b886e47a31e241671",
-      "size_bytes": 6293,
+      "blob_sha": "3c86417c99c728c6263b6bd7089c2ad3456d57d5",
+      "size_bytes": 6329,
       "category": "research_note"
     },
     {
