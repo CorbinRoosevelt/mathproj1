@@ -461,3 +461,10 @@ The residual class has two useful local fingerprints: since all q-primes are 1 m
 ## 11. Second-generation crosslink expansion
 
 The expanded cross-program navigation and file routing are now maintained in SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md. It adds explicit edges among the product-only m_1 square theorem, the Kummer-T symmetric-square and denominator identities, the master-tuple E1 gcd factorization, the unique-5-atom signature, rank-two split-cubic/Mordell-Weil work, the p^2q orbit frontier, finite-prime sieve limitation, and auxiliary K3 low-genus curve audits. It also records the script/data evidence boundary for each cluster. The central unsolved edge remains physical atom -> half-angle index/sign -> signed Delta factor.
+
+
+## 12. Third-generation graph interpretation: the six atoms are K4 edges
+
+See `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. The four physical lengths (A,B,C,D) are vertices of (K_4), and the six pairwise gcd atoms are its six edges. The physical incidence matrix (M) is exactly the binary vertex-edge incidence matrix. Its rank 3 and 3-dimensional kernel are therefore the connected-graph rank theorem and the cycle space of (K_4). The three invisible classes ([uq_Aq_C]), ([vq_Aq_B]), ([eq_Bq_C]) are the three triangles through (D). The derived-triangle character rows are cuts (four-edge cuts, also 4-cycles in (K_4)); they lie in the cut space/row space of (M). The product-only selector (P) is the star at the odd vertex (A), leaving exactly the opposite triangle (BCD). Either E1 edge (q_B=BD) or (q_C=CD) detects that last cycle and completes rank six. This explains the existing matrix theorem graph-theoretically; it does not obstruct the E1 square sum.
+
+The graph model also sharpens the prime-local question: each prime is either attached to one edge (a gcd atom) or at most one vertex; when attached to an edge, its contribution to (N) is the parity of the valuation difference across that edge. The remaining open map is a signed colouring from this weighted (K_4) prime state to the unique nonunit half-angle coordinate (t_i) and the selected (Delta_i^\pm).
