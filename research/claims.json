@@ -945,6 +945,37 @@
         "SRC-YACHI",
         "SRC-ST"
       ]
+    },
+    {
+      "id": "M-13",
+      "statement": "For a hypothetical primitive perfect cuboid with N=sf(ABCD/2), Asiryan's three positive half-angle parameters satisfy [t1*t2*t3]=[N] in Q*/Q*^2.",
+      "status": "hand_proof_in_scope",
+      "scope": "all hypothetical positive rational perfect cuboids",
+      "evidence": "Hand proof from the three derived primitive Pythagorean triangles: the leg gcd product K_A*K_B*K_C is a square, and exactly one of the second and third numerator legs is even after primitive normalization, contributing exactly one factor 2. Literature comparison found no statement of this square-class identity in the inspected Asiryan, yachi, Peschmann, or Stoll-Testa sources.",
+      "depends_on": [
+        "M-06",
+        "M-09",
+        "M-12",
+        "G-07",
+        "G-09"
+      ],
+      "source_files": [
+        "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+        "RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md"
+      ],
+      "gaps": [
+        "The identity is a necessary structural condition, not a cuboid exclusion.",
+        "Novelty is supported relative to the inspected corpus, not asserted as absolute priority.",
+        "The all-three-odd T-target branch still requires prod(1-t_i) to be a square; other parity branches and rank three remain open."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE",
+        "SRC-ASI-RANK",
+        "SRC-YACHI",
+        "SRC-PES-E1",
+        "SRC-ST"
+      ]
     }
   ]
 }
