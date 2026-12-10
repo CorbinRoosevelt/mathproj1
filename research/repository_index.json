@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8e8ba07bc19d01edee0c2a391bf580b9d4b162a3",
+  "snapshot_commit": "e4ae318be1945017d664a403b0f9ae992c4a0cf2",
   "count": 142,
   "entries": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "af15049d1a7c33683f13ca696f082fe89bfcc5f7",
+      "blob_sha": "30d8746b2e4fcceca506df0f735b9ca0d4a83796",
       "size_bytes": 10905,
       "category": "structured_data"
     },
@@ -257,8 +257,8 @@
     },
     {
       "path": "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
-      "blob_sha": "e663f1faa2ab07f5f39a36e7f1be93ebd3737e3b",
-      "size_bytes": 7854,
+      "blob_sha": "3e878b6a9b05013164eaade5fbf22561cb715969",
+      "size_bytes": 8586,
       "category": "research_note"
     },
     {
