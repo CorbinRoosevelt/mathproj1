@@ -318,7 +318,24 @@ Set \(q_1=q_0/(\tau h_{1,z})\). The factorization becomes
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
 \]
-This is an exact positive-integer factorization of the square-root parameter r.
+This is an exact positive-integer factorization of the square-root parameter r. The same local table proves
+\[
+\boxed{q_1^2\mid z.}
+\]
+For \(d>0,p\mid z\), \(v_p(q_1)=e\) and \(v_p(z)=2M\ge2e\); for \(d>0,p\nmid z\), \(q_1\) is p-unit; for \(d=0\), the only nontrivial case is \(b<c\), where \(v_p(q_1)=e-b\) and \(v_p(z)=2e-b\ge2(e-b)\).
+
+Since \(g=\sigma d_0q_0\), \(s_0=\sigma\tau\), and \(q_0=\tau h_{1,z}q_1\),
+\[
+\frac{g}{s_0h_{1,z}}=d_0q_1.
+\]
+Also \(s_0h_{1,z}=s/(h_{1,x}h_{1,y})\). Combining \(d_0^2\mid xy\) and \(q_1^2\mid z\) gives the corrected square-divisor statement
+\[
+\boxed{\frac{g h_{1,x}h_{1,y}}{s}\mid r,\qquad
+\left(\frac{g h_{1,x}h_{1,y}}{s}\right)^2
+=\left(\frac{g}{s_0h_{1,z}}\right)^2
+\mid \frac{m}{h}.}
+\]
+This is the valid replacement for the withdrawn \((g/s)^2\mid m\) claim.
 
 ## 7. Research status
 
