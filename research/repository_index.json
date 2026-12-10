@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f88e479d48035e14ebeee34ff7751126247f38e1",
-  "count": 119,
+  "snapshot_commit": "257a2415b878ed5c39645df498cf7046b7d50d3a",
+  "count": 120,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -455,8 +455,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "7b0c77d63fa4fb46bee2aaceab32f5f804209aaf",
-      "size_bytes": 4946,
+      "blob_sha": "ce398ee800aba6c04eb432d454b7dbd57c35ccd3",
+      "size_bytes": 5165,
       "category": "research_note"
     },
     {
@@ -469,6 +469,12 @@
       "path": "replay_output_20260908.txt",
       "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
       "size_bytes": 4674,
+      "category": "research_note"
+    },
+    {
+      "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
+      "blob_sha": "7570b877eefe9feb0cb2d6438aac5ce4c96365ee",
+      "size_bytes": 29850,
       "category": "research_note"
     },
     {
@@ -503,14 +509,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1bfb194b4d1bb3895df660eae6b3583c7f833d56",
-      "size_bytes": 15549,
+      "blob_sha": "9f52ee541bf287e6c75f6548a36d7b52eeb262ff",
+      "size_bytes": 16226,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5a4d30fc5d36f6aa11828d615ededb8a71c5b8ef",
-      "size_bytes": 15349,
+      "blob_sha": "c08911f5e7540ffda08ea5665b83cf922d3bcf1b",
+      "size_bytes": 15673,
       "category": "research_note"
     },
     {
@@ -521,8 +527,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "f1a62a1a43837ce6846689f4df5269330ff77dee",
-      "size_bytes": 17840,
+      "blob_sha": "7c2dfa5646671aeb2f93060f7d3dcc58eafdd93b",
+      "size_bytes": 18639,
       "category": "research_note"
     },
     {
