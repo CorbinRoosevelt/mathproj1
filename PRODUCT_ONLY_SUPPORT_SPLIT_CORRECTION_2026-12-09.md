@@ -351,6 +351,13 @@ The exact factorization of r is
 \[
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
+
+Since \(\gcd(r,g)=d_0q_1\), this is equivalently
+\[
+\boxed{\frac{r}{\gcd(r,g)}
+=\frac{u}{h_{1,y}}\frac{v}{h_{1,x}}.}
+\]
+The two factors on the right are coprime, with \(u/h_{1,y}\mid y\), \(v/h_{1,x}\mid x\), and both dividing r.
 \]
 Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected square-divisor statement
 \[
