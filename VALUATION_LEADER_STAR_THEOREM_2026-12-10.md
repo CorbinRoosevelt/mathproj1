@@ -158,3 +158,7 @@ This is complementary to the genus-five sum-\(K_4\) Kummer fingerprint. That sec
 - \`K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md\` — physical atom graph and cut/cycle spaces.
 - \`DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md\` — T-branch diagonal-atom index classification.
 - \`QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md\` — q_B/q_C valuation equality used by the earlier T-branch star proof.
+
+## Weighted valuation refinement (M-83)
+
+The six exact normalized-leg valuation formulas have a stronger weighted consequence: on every two-vertex atom support with endpoint valuations r,s, the three positive star-leg valuations are (r+s, |r-s|, |r-s|), and the unique sum is on the normalized leg corresponding to the supporting physical atom. Singleton support gives (r,r,r). Thus the weighted star identifies the atom and recovers both endpoint valuations. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md and its 480-pattern audit. M-32's T-branch torsion magnitude is an independent check: gap for ordinary atoms, sum for diagonal atoms.
