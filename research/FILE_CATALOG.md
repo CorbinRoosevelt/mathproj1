@@ -1,8 +1,11 @@
 # Repository file catalog
 
-The repository remains physically flat for backward-compatible links. This catalog supplies the logical structure; the next cleanup pass can move files into directories after internal links and scripts are rewritten systematically.
+The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
 ## Governance and navigation
+- `research/repository_index.json` — exact path/blob/size/category index for every tracked file in the indexed snapshot.
+- `research/sources.json` — structured literature and external-project registry.
+- `research/claims.json` — machine-readable claim ledger.
 - \`README.md\` — landing page.
 - \`RESEARCH_PROTOCOL.md\` — mandatory workflow.
 - \`research/STATUS.md\` — current state and priority authority.
