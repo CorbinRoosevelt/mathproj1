@@ -185,3 +185,8 @@ For each odd \(p\mid N\), the unique torsion index selects a vertex of the ordin
 ## Genus-five Kummer crosslink (M-26)
 
 The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). The three pairwise split elliptic quotients and the fourth three-factor quotient carry four explicit points that are all doubles; their Kummer images are trivial and their halves are correlated. M-25's \(N_i\)-partition becomes \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The atom-divisor pullback to the four elliptic halves remains open. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
+
+
+## A second K4 from genus-five half-points (M-27/M-28)
+
+The original K4 has vertices `(A,B,C,D)` and gcd-atom edges. The genus-five half-point K4 has vertices `(B,E,G,D)` and sum edges `(B+E,B+G,B+D,E+G,E+D,G+D)`. Five sum/difference products are squares and the `EG` product is `A^2-C^2`. M-28 computes local sum-parity fingerprints from the original atom strata and the rank-5 half-Kummer incidence map. This is a two-layer graph comparison, not an isomorphism or an atom-divisor equality.
