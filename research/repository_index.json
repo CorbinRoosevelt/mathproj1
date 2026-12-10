@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f9fad7a6a75779dfea713426dbb73d62676add4c",
+  "snapshot_commit": "b78f8b1780955c0cc3e0fe065302cd1963700a33",
   "count": 187,
   "entries": [
     {
@@ -233,8 +233,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "555db89569277af5daa641cd386698c8e25b799f",
-      "size_bytes": 38364,
+      "blob_sha": "cf25eb2703faa4ef82c56c119341181e188cd5bc",
+      "size_bytes": 38522,
       "category": "research_note"
     },
     {
@@ -839,8 +839,8 @@
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "bed9dbcd86e4613ffac9597ea919130d15472913",
-      "size_bytes": 108934,
+      "blob_sha": "554518f12f8e182297072377a7327070c0804bcc",
+      "size_bytes": 109298,
       "category": "research_note"
     },
     {
