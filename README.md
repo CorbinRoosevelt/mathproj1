@@ -95,3 +95,8 @@ The second K4 on `(B,E,G,D)` is now connected locally to the original six gcd at
 ### Two-face local Kummer support (M-30)
 
 The M-28/M-29 incidence calculation now identifies the local support pattern across all four genus-five elliptic halves: a nonzero sum-edge bit is visible on exactly the two quotient faces containing that edge. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+
+### Dual quotient K4 (M-31)
+
+`PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` packages the local physical-support-to-Kummer pattern as a single edge of the dual K4 on the four elliptic quotient halves.
