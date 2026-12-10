@@ -201,3 +201,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md` — M-29 factorization of the fourth elliptic half and proof that its Kummer rows complete the sum-K4 face system without increasing rank beyond 5.
 - `genus_five_fourth_quotient_kummer_audit.py` — symbolic fourth-half factorization and exhaustive 64-state audit of the full four-quotient `12×6` F2 map.
+
+- `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 corollary: a nonzero local sum-edge parity bit produces nontrivial Kummer vectors on exactly the two incident elliptic faces.
