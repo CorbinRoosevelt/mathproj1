@@ -38,7 +38,7 @@ The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sourc
 - common-hypotenuse/Gaussian-state: active only on the 15 remaining (p^2q) discriminant classes; cross-check the (5)-adic alternatives, but do not re-derive the external seven-state setup;
 - divisor-form model: test the exact rational Pythagorean triple (x_1^2+x_2^2=x_3^2) with all (x_i^2+4) square for local or height obstructions.
 
-On the congruent-number side, use M-13 before doing any new rank-two case split: replace every subset product condition on \(t_i\) by its complementary-subset condition using \([t_1t_2t_3]=[N]\). The all-three-odd T-target branch has only the \(\prod(1-t_i)\)-square condition left; the all-three-odd O-target branch is independently seen to force \(N=1\).
+On the congruent-number side, use M-13 before doing any new rank-two case split: replace every subset product condition on \(t_i\) by its complementary-subset condition using \([t_1t_2t_3]=[N]\). The all-three-odd T-target branch has only the \(\prod(1-t_i)\)-square condition left; equivalently, \((EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2\), or the product of the three Euclid factors \(m_i(m_i+n_i)\) is square. The all-three-odd O-target branch is independently seen to force \(N=1\).
 
 ## What is actually established, by evidence class
 
