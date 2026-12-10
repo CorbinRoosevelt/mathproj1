@@ -219,3 +219,8 @@ The branch contents are complementary research records, not a linear supersessio
 - claude/hopeful-mayer-mvn5fv is a separate Fermat/cyclotomic line, including the cyclosplit identity, small-order 3,4,6 analysis, generalized Bernoulli values, and minus class-number bounds.
 
 The Claude branch shares broad tools with this project—Kummer theory, character decompositions, local congruences, and class-group information—but the arithmetic objects differ. Its cyclotomic class-number argument has not been mapped to the cuboid's Gaussian prime-orientation system, and the cuboid's F2 pairwise-product matrix is not a substitute for the cyclotomic eigenspace argument. No exact theorem transfer or common geometric object is currently established. Preserve that branch as a valid independent research stream; do not force a crosslink beyond this methodological comparison.
+
+
+## Infinity character/divisor matrix crosslink (M-89)
+
+The six Kummer linear forms (L_U,L_V,L_W,S_{UV},S_{UW},S_{VW}) have divisors supported at the eight infinity points, with coefficient vectors (-chi_U,-chi_V,-chi_W,-chi_{UV},-chi_{UW},-chi_{VW}). The missing triple character (chi_{UVW}) is the genus-two quotient whose Jacobian supplies the final two elliptic factors. The full 8-by-8 Hadamard table and audit are in GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
