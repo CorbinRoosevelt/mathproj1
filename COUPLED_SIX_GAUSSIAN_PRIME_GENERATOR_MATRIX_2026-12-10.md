@@ -152,7 +152,7 @@ In F2 sign bits \(r_i=1_{\{\rho_i=-1\}}\) and \(s_A,s_B,s_C=1_{\{\sigma_A,\sigma
 \begin{pmatrix}1\\1\\1\end{pmatrix}.
 \tag{O2}
 \]
-The matrix has rank two and kernel \(\langle(1,1,1)\rangle\). Thus pairwise torsion products recover the three body-orientation bits only up to simultaneous conjugation of all three body Gaussian integers. This common-conjugation kernel is a real symmetry, not a missing calculation.
+The matrix has rank two and formal kernel \(\langle(1,1,1)\rangle\). This is a stacked incidence matrix across the three different atom-support strata, not a simultaneous local map at one prime: pairwise coprimality of q_A,q_B,q_C means a fixed p lies in at most one of these three rows. In each actual local stratum, only the indicated pair of body orientations and its one torsion sign are observed. The common-flip kernel describes the global bookkeeping ambiguity under simultaneous conjugation of the three oriented body Gaussian representations; it must not be read as a same-prime three-sign relation.
 
 The face-triangle orientation bits \(s_v,s_u,s_e\) do not occur in (O2). They remain in (G),(S) and may be coupled to body orientations by the shared-side equations, but M-35's torsion products cancel them. The full six-triangle generator therefore has six orientation coordinates; the three torsion signs see only a rank-two quotient of the three body coordinates.
 
