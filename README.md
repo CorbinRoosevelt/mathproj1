@@ -189,3 +189,5 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 - [Full physical atom to E1 support stratification](FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md) — M-49 extends the signed Gaussian selector to all primes in g and classifies the six physical atoms into exclusive, common-content, and E1-invisible layers.
 
 - [Six-atom / six-Gaussian-triangle network](SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md) — M-50 identifies each physical gcd atom as the normalizer of one of the six primitive Pythagorean triangles and completes the q_B body-diagonal Gaussian representation.
+
+- [q_B/q_C residual Gaussian orientation factorization](QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md) — M-51 factors the common-content residual selector into the torsion character, the body-triangle Gaussian orientation, and the shared master factor; identifies exactly what the face triangle contributes and what remains open.
