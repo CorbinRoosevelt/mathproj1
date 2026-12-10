@@ -298,3 +298,7 @@ M-48 also completes the split-prime support of the diagonal trident: every odd p
 ## M-49 — full physical-atom to E1 support stratification (2026-12-10)
 
 M-49 extends the signed rho_1/G_± channel from q_A to every odd prime in g=gcd(U_1,U_2). Such primes are in exactly one signed d-channel, have t_1 as their unique nonunit, and the sign selects the exclusive R_0 or L_0 factor. The six physical atoms split into three E1 roles: q_A and the g-internal parts of u,v are exclusive-side primes; q_B/q_C are common H=gcd(R,L) primes; e and the g-external parts of u,v are absent from R,L. The bounded regression passed on 23,104 master-pair tuples. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
+
+## M-50 — six physical atoms / six Gaussian triangle network (2026-12-10)
+
+The six physical gcd atoms are exactly the six leg-gcd normalizers of the three face and three body-diagonal Pythagorean triangles. Each normalized Gaussian integer is primitive with square norm. In master coordinates, the two odd-edge face triangles are the Euclid squares, the B,C,G face triangle is the master square, and the three body-diagonal representations have coordinate gcds gq_A,gq_B,gq_C but all represent the same E1 norm g²D². The q_B body-triangle representation omitted from the earlier M-40 display is now explicit. This is a structural reformulation, not a new obstruction. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
