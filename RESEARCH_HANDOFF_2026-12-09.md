@@ -1463,7 +1463,13 @@ with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only p
 \[
 \boxed{h_1\mid guv,\qquad r s_0=\frac{guv}{h_1}.}
 \]
-The full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §6.
+Let \(\tau\) be the m-supported part of \(s_0\), and write \(g=\sigma g_m\), where \(\sigma\) is the outside-m part of \(s\). Then \(g_m=d_0q_0\) and
+\[
+\boxed{r\tau=d_0\left(\frac{q_0}{h_{1,z}}\right)
+\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
+\]
+All quotients are integral; no pairwise-coprimality among these factors is asserted. Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §6.
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
 
