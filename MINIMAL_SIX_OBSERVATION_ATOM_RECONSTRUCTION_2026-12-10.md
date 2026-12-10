@@ -145,3 +145,8 @@ N_{\rm odd}=N_1N_2N_3,\qquad \gcd(N_i,N_j)=1,\qquad
 N_1\mid A,\quad N_2\mid B,\quad N_3\mid C.
 \]
 The F2 decoder identifies the six-atom support; M-24 uses the valuation leader on \(u,v,e\), and M-25 fixes the diagonal atoms \(q_A,q_B,q_C\) and excludes D-only support. The parity matrix itself does not encode the valuation leader. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## S3-equivariant M-22 audit (2026-12-10)
+
+The companion `s3_equivariant_atom_decoder_audit.py` transports the six M-22 rows under all six permutations of (A,B,C) (fixing (D)). All six matrices have rank six; the script exhaustively checks all 64 atom vectors for each permutation (384 cases). The minimal decoder therefore has a full (S_3)-orbit of valid bases, as suggested by Sharipov's multisymmetric treatment. This does not make the chosen coordinates canonical and does not add arithmetic constraints on realizable cuboids.
