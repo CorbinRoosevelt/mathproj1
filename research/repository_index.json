@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2d6030d68a169a8cf47a419ca7c738206d1d8f1e",
+  "snapshot_commit": "f2d35b21794582bc18b316ca61ba895e2cb831ef",
   "count": 140,
   "entries": [
     {
@@ -563,8 +563,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "f7544152c87891b16556dd864f3ecdbdf5c2682c",
-      "size_bytes": 43560,
+      "blob_sha": "e7c19d726a39bc4c88d7103bf9d19c50023f9c18",
+      "size_bytes": 44289,
       "category": "research_note"
     },
     {
@@ -599,14 +599,14 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "883afc824523d571464ccbac38b65958620a987b",
-      "size_bytes": 8823,
+      "blob_sha": "27cd1564a5efc25470d7191a6ff37fded84a9bf4",
+      "size_bytes": 9184,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "b0e0e33e34f302fdba1edc3bf14e413e52472e86",
-      "size_bytes": 24275,
+      "blob_sha": "0b68d3c2aec8a1a19f2d021407a7de1ecae57f6a",
+      "size_bytes": 24996,
       "category": "research_note"
     },
     {
