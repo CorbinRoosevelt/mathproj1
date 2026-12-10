@@ -151,4 +151,4 @@ The F2 decoder identifies the six-atom support; M-24 uses the valuation leader o
 
 ## M-28 5-adic crosslink
 
-If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the unique T-index from the unique 5-divisible physical atom. M-28 then gives the local parity vector of the six genus-five half-point sums in that atom stratum. The `v,e,q_B,q_C` cases may carry one parity bit determined by the minimum endpoint valuation; the other six-atom cases have even sum valuations. This does not yet contradict the E1 normalization signature.
+If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the unique T-index from the unique 5-divisible physical atom. M-28 then gives the local parity vector of the six genus-five half-point sums in that atom stratum. The `v,e,q_A,q_B,q_C` cases may carry one parity bit determined by the minimum endpoint valuation; the `u` case has all six sum valuations even. The singleton-B case retains the exceptional `E+G` bit. This does not yet contradict the E1 normalization signature.
