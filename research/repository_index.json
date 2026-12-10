@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "cf9da90ef6ed175d3384bc55854b7f778ad21369",
-  "count": 185,
+  "count": 186,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -749,8 +749,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bb02720a561b89d3c7521d80012f65e6c37324ac",
-      "size_bytes": 22605,
+      "blob_sha": "c609c90caeff73f4c0adc375541ad63fb41dc8ad",
+      "size_bytes": 22873,
       "category": "research_note"
     },
     {
@@ -791,14 +791,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "d7d20d5b17d082c72b0c79c52832336cca0c6415",
-      "size_bytes": 42970,
+      "blob_sha": "b3381208126361745051ce7dd68bd532d0570dca",
+      "size_bytes": 43419,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "04a705d70b88113bb31d6ecebe337817c4e44fd9",
-      "size_bytes": 96761,
+      "blob_sha": "2db7d7507b57b28cbd45a60f63778a87c59c6f63",
+      "size_bytes": 98158,
       "category": "structured_data"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5e476a29036cc149bb7a19930d7e3fa473f370d0",
-      "size_bytes": 33005,
+      "blob_sha": "e49ff56abf574b8bad2316ebba9c721de8ee61b4",
+      "size_bytes": 33280,
       "category": "research_note"
     },
     {
@@ -827,8 +827,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "a31b6d43dffde2de5de9287f87dd7fb7ca34f8a1",
-      "size_bytes": 58156,
+      "blob_sha": "acdfa28b75f0d62b9db78b8c0381129c813528c0",
+      "size_bytes": 58551,
       "category": "research_note"
     },
     {
@@ -881,8 +881,8 @@
     },
     {
       "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
-      "blob_sha": "4ab1422e14b1645bbfad2ecb8d51398009bec6df",
-      "size_bytes": 8323,
+      "blob_sha": "c5543119a73d9e47df70758ea4d81afcf67cb5d8",
+      "size_bytes": 8647,
       "category": "research_note"
     },
     {
@@ -1109,8 +1109,14 @@
     },
     {
       "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
-      "blob_sha": "1d01cad4a5da23cfb273640838d087e5fcebd9ac",
-      "size_bytes": 7045,
+      "blob_sha": "9925c9600df98bf19d3f2041312d205040c3d4fe",
+      "size_bytes": 7402,
+      "category": "research_note"
+    },
+    {
+      "path": "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
+      "blob_sha": "c38b45de7f183546011a5b7175d0eba371a6e7cb",
+      "size_bytes": 4531,
       "category": "research_note"
     }
   ],
