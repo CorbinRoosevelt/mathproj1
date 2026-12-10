@@ -337,6 +337,26 @@ A further signed-gcd restriction is \(q_A\perp d_{--}\), hence \(q_A\mid d_{++}d
 
 **Action:** carry this trident through the four signed gcd factors and the \(h_0,h_1,r,s\) support split. It may reduce the prime-by-prime case tree before any new descent is attempted. Full proof and a 120-brick exact regression are documented in the cross-gcd trident note and its census script.
 
+### Pattern I: six pairwise-coprime gcd atoms are the support coordinates of the Beauville characters
+
+The primitive cuboid has six pairwise-coprime gcd atoms
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),\quad
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+They satisfy
+\[
+uvq_A\mid A,\quad veq_B\mid B,\quad ueq_C\mid C,\quad
+q_Aq_Bq_C\mid D.
+\]
+The external yachi character products are exactly
+\[
+uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C.
+\]
+Because the six atoms are pairwise coprime, these are disjoint support unions. Their non-\(2^k\)-square property implies at least two distinct atoms have nontrivial odd squarefree part, and the three classes are pairwise distinct. This is the most direct current bridge to the rank-two congruent-number/Kummer track.
+
+**Action:** compute the squarefree kernels of the six atoms in the local master-tuple normal form, then translate the three character products into the odd-index Kummer table. Test whether any primitive rank-two relation forces a forbidden equality among these three classes.
+
 ## 3. What not to do
 
 - Do not treat any of the finite searches (\(g\le10^{12}\), odd edge \(\le10^9\), 499 integer Saunderson parameters, 91 or 2,040 master fibers) as a global theorem.
