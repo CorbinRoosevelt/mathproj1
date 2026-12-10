@@ -1,4 +1,4 @@
-# Claim ledger
+| M-24 | For p|N in u,v,e, the larger-valuation endpoint selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3), whose valuation magnitude is exactly the endpoint gap |r_X-r_Y| | Hand proof from the odd-prime sum/difference valuation-pair lemma and cyclic symmetry | Proved for odd primes in ordinary-edge atoms; unique-index use is all-odd rank-two Kummer-T | The sign of v_p(t_i), and therefore the signed Delta_i factor, depends on which sum/difference factor carries the high valuation |
 
 This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
 
@@ -179,3 +179,8 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 ## M-31 — physical support to dual genus-five K4
 
 **Status:** exact combinatorial reformulation of M-28 through M-30. The four quotient halves are vertices of a dual K4; a nonzero local sum-edge bit selects one dual edge. The five physical atom strata `v,e,q_A,q_B,q_C` and singleton-B support bijectively label its six edges. The bit may vanish, and M-31 adds no new arithmetic or obstruction.
+
+
+## M-32 — exact torsion-valuation magnitudes
+
+**Status:** hand proof in scope. For odd p|N in the all-odd rank-two Kummer-T branch, the unique nonunit t_i has exact magnitude equal to the endpoint valuation gap on ordinary-edge atoms u,v,e; the endpoint valuation sum on diagonal atoms q_A,q_B,q_C; and the lone valuation on singleton A,B,C supports. D-only support is impossible. The sign remains dependent on which sum/difference factor has the high valuation. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`. This is a local magnitude theorem, not a global obstruction.
