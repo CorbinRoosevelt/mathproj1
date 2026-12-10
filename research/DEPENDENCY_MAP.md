@@ -90,6 +90,19 @@ The first and second Sharipov conjectures concern separate polynomials and do no
 
 Peschmann's 1,072 plus Cipollini's 968 fiber exclusions cover only the admissible \(\max(m,n)\le100\) list. The two local fibers (80,33), (94,93) are even narrower isolated exclusions in a separate fixed-fiber setup. These results are valuable test cases and method sources, but do not imply a global bound on \((m,n)\).
 
-## 7. Paused common-hypotenuse equivalence
+## 7. Common-hypotenuse / Gaussian-state route
 
-The common-hypotenuse construction is an unrestricted equivalence with three possibly nonprimitive face triples. It is not a reduction to primitive triples without the three scaling factors. Its Gaussian-state machinery overlaps substantially with existing AMRAL orbit work. It is paused; only resume for a specific uncovered orbit or a theorem uniform in the factorization pattern.
+The unrestricted common-hypotenuse construction is an equivalence with three possibly nonprimitive face triples. It is not a reduction to primitive triples without the three scaling factors. Its broad Gaussian-state framework overlaps existing AMRAL work, so do not re-derive that setup.
+
+A specific new refinement now exists for the (g=p^2q) slice:
+```text
+hypothetical cuboid with primitive body diagonal g=p^2 q
+    -> AMRAL seven-state rational-slope model
+    -> 22 open conjugation-orbits
+    -> exact quadratic discriminants in eta=tan(beta)
+    -> rational-square conditions in xi=tan(alpha)
+    -> 7 orbits excluded (rank-zero quartic + 3-not-sum-of-two-squares)
+    -> [OPEN: 15 remaining orbits]
+```
+
+The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` and checked by `verify_p2q_discriminant_obstructions.py`. This is only a (p^2q) factorization subcase; it neither proves all (p^2q) diagonals impossible nor excludes other body-diagonal factorizations. The immediate continuation is to analyze the 15 remaining discriminant classes, not to restart the already-closed 35-orbit census.
