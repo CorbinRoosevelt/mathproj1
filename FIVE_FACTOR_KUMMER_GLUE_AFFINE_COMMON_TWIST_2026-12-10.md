@@ -124,10 +124,10 @@ The result does **not** show that the full-five descent is this five-factor cons
 
 ## 5. Matrix and graph interpretation
 
-There are now three appearances of the same rank-two pairwise-sum operator (with row permutations determined by output ordering):
+There are two exact appearances of the same rank-two pairwise-sum operator (with row permutations determined by output ordering):
 1. pairwise products on each of the five elliptic halves, in Kummer order \((xy,xz,yz)\);
-2. the affine Gaussian torsion-orientation map O2, whose displayed rows are a permutation of the Kummer rows;
-3. the 8-by-8 Hadamard table supplies the character labels for the six half-functions; it is not itself the 3-by-3 operator.
+2. the affine Gaussian torsion-orientation map O2, whose displayed rows are a permutation of the Kummer rows.
+The 8-by-8 Hadamard table supplies the character labels for the six half-functions and organizes this operator, but is not itself the 3-by-3 map.
 
 M-89 identifies the six unweighted sum forms with six weight-one/weight-two characters. M-90 adds the complementary elliptic factor and its weighted sums. M-91 shows that these weighted sums are not independent: their Kummer vector is an affine recombination of the four earlier quotient vectors. The common-flip kernel is therefore a genuine shared gauge direction across the five-factor distinguished-point system.
 
