@@ -141,3 +141,40 @@ M-89 identifies the six unweighted sum forms with six weight-one/weight-two char
 - 968-fibers-(Cipollini)/docs/61_common_full_five_descent_global_gate.md — the unresolved full-five descent gate.
 
 Next target: combine the affine gluing relation with M-28's sparse local sum-edge image and M-90's weighted-sum difference identities. The target is a local restriction on the five-factor gluing class; merely restating the rank-five common kernel is not progress.
+
+
+## 4A. The M-28 sparse local image collapses by opposite K4 edges
+
+In the all-odd rank-two Kummer-\(T\) branch, M-28 proves that for an odd \(p\mid N\), the six unweighted sum-edge parity vector
+\[
+s_p=(BE,BG,BD,EG,ED,GD)\bmod2
+\]
+is either zero or one-hot. The linear part of the fifth-factor formula in §2 is the map
+\[
+\phi:
+\begin{pmatrix}BE\\BG\\BD\\EG\\ED\\GD\end{pmatrix}
+\longmapsto
+\begin{pmatrix}
+BG+BD+EG+ED\\
+BE+BD+EG+GD\\
+BE+BG+ED+GD
+\end{pmatrix}.
+\]
+Its matrix has rank two and image the even-weight subspace of \(\mathbb F_2^3\). On the seven M-28 local states:
+\[
+\begin{array}{c|c}
+s_p&\phi(s_p)\\ \hline
+000000&000\\
+100000\ (BE)&011\\
+010000\ (BG)&101\\
+001000\ (BD)&110\\
+000100\ (EG)&110\\
+000010\ (ED)&101\\
+000001\ (GD)&011
+\end{array}
+\]
+Thus the fifth-factor Kummer vector at p is \(c_p+\phi(s_p)\), where \(c_p\) is the valuation-parity vector of the fixed offset c. It sees the six nonzero sum edges only in three opposite-edge pairs:
+\[
+BE\sim GD,\qquad BG\sim ED,\qquad BD\sim EG.
+\]
+This does not lose information from the full four-quotient system: M-46 already proves that the four-quotient map is injective on M-28's seven admissible local states. It does show that the fifth factor alone is a coarser local fingerprint, and that its local value is completely predicted by the old sparse edge vector plus c_p.
