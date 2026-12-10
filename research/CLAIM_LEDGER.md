@@ -17,6 +17,12 @@ The active machine-readable registry now contains **7 overarching M-theorem fami
 
 The detailed M-01–M-54 entries later in this ledger are retained as historical component-level statements. Cite M-75–M-81 for current overarching claims and use the old IDs to identify exact sublemmas and audits.
 
+### Literature novelty status (2026-12-10)
+
+See [NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md](../NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md) for the family-by-family prior-art map and primary-source comparisons. The active claims now carry machine-readable literature_assessment fields and expanded source_ids.
+
+**Bottom line:** the master tuple, common congruent-number bridge, Cipollini genus-five curve/four quotients/Kummer halves, Peschmann E1 norm and signed Gaussian channels, Gaussian Pythagorean composition selector, and global cuboid-surface Picard geometry are all prior art. Candidate new interfaces are (i) the physical six-atom support crosswalk to master/E1 normalization (M-75/M-79), (ii) the branch-specific atom/gcd/quarter-character refinement of the congruent-number setup (M-76), (iii) the physical atom-to-Cipollini six-sum genus-five local fingerprint (M-78), and (iv) the cuboid-specific six-observation F2 decoder (M-77). These are provisional novelty candidates, not priority claims. M-80 is imported external Lean prior art; M-81 is conditional and not a new arithmetic connection.
+
 ## Global problem and major reductions
 
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
