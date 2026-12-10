@@ -165,3 +165,14 @@ Z_B=U_1W_2+iV_1U_2,\qquad Z_C=W_1U_2+iU_1V_2
 of f_1=RL. q_B primes divide both coordinates of Z_B; q_C primes divide both coordinates of Z_C, to their full common-content exponent. This is the conjugate/direct composition choice of the two Brahmagupta Gaussian factors P_++iQ_+ and P_-+iQ_-.
 
 It does not constrain the ratio lambda_p=(X/p^h)/(Y/p^h) beyond the common-content divisibility. In particular the M-52 value lambda_13=6 is compatible with the q_B composition branch. Thus the literature tool is translated exactly, but the M-51 torsion/body/master residual factor problem remains open. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+
+
+## M-54: symmetric product-diagonal reduction
+
+The two M-51 formulas now collapse to one physical ratio on both equal-valuation strata:
+\[
+\lambda_p=\overline{(EF/p^h)/(BC/p^h)}.
+\]
+Indeed, on q_B, multiply \(\rho_2=(E/A)(G/C)\), \(\theta_B=F/B\), and \(K/T=A/G\); on q_C, multiply \(\rho_3=(F/A)(G/B)\), \(\theta_C=E/C\), and \(K/T=A/G\). Both give EF/BC.
+
+The six cuboid equations also imply \((EF)^2=(BC)^2+(AD)^2\). After dividing by \(p^{2h}\), this yields \(\lambda_p^2-1=\delta_p^2\pmod p\), where \(\delta_p=\overline{(AD/p^h)/(BC/p^h)}\). This is a local quadratic-residue restriction, not a side selector; M-52's value 6 mod 13 satisfies it. Full proof and scope: `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md`.
