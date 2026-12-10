@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "11300900764d5125fffa0ebe34ec74f0cc1a6a96",
-  "count": 207,
+  "snapshot_commit": "3559c44cb755a73d36e829c0b8a4ca721eb84efb",
+  "count": 208,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "b57d9641ee45e6a1485838d5091d0a91b1a1c55c",
-      "size_bytes": 17358,
+      "blob_sha": "9f30caba5bfe56f0f62910ec301766c4204fedae",
+      "size_bytes": 17537,
       "category": "structured_data"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
-      "blob_sha": "649cb460d9482bbde57310717af66832c636d28c",
-      "size_bytes": 8856,
+      "blob_sha": "2cba97a656c26ccb476a004cc7125424abe675a2",
+      "size_bytes": 9287,
       "category": "research_note"
     },
     {
@@ -812,6 +812,12 @@
       "blob_sha": "4750db95fd5260b7f59907e35fc0d7a861195026",
       "size_bytes": 10838,
       "category": "research_note"
+    },
+    {
+      "path": "qb_qc_residual_parity_audit.py",
+      "blob_sha": "b30e7091950cf811b319f63442b57f1c984d83d2",
+      "size_bytes": 1719,
+      "category": "computational_script"
     },
     {
       "path": "QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md",
@@ -935,8 +941,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "36852b79ade6871387aa6e94fa47ab3a2c82650a",
-      "size_bytes": 81188,
+      "blob_sha": "3726f73af354c20f4f6b178461a858b54b10169c",
+      "size_bytes": 81230,
       "category": "structured_data"
     },
     {
@@ -953,8 +959,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "76b4d66fcd6e5b457d16e51d0480d764fb7bdcfb",
-      "size_bytes": 39458,
+      "blob_sha": "3f1042e19996ad2de0120c53f597395427a3fb86",
+      "size_bytes": 39690,
       "category": "research_note"
     },
     {
