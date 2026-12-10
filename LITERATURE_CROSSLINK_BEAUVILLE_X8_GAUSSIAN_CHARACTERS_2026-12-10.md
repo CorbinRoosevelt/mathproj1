@@ -34,7 +34,7 @@ The diagonal action of \(G_0\) on \(X\times X\) has invariant coordinates which 
 \]
 over \(\mathbb Q(i)\), not over \(\mathbb Q\) in that displayed product presentation. The quotient \(X/G_0\cong X(4)\cong\mathbb P^1\). A rational point of \(\bar S\) over \(\mathbb Q\) has a twisted moduli interpretation: an elliptic curve over \(\mathbb Q(i)\) with a basis of its 4-torsion and a conjugation-compatible isomorphism of its 8-torsion with that of its conjugate.
 
-**Repository consequence.** The (X(8)) model is the correct geometric home for the Beauville twist characters described below. It is not the same object as the master-tuple fibre curves. Stoll–Testa's other results—Picard saturation, Galois action, K3 quotient, genus-five and elliptic fibrations, and degree-at-most-six curve classification—belong to the global surface route and do not themselves exclude nondegenerate rational points.
+**Repository consequence.** The (X(8)) model is the correct geometric home for the Beauville twist characters described below. It is not the same object as the master-tuple fibre curves. Stoll–Testa's other results—Picard saturation, Galois action, K3 quotient, genus-five and elliptic fibrations, and degree-at-most-six curve classification—belong to the global surface route and do not themselves exclude nondegenerate rational points. Their Lemma 7.7 also gives the exceptional-divisor intersection bounds \(C\\cdot E\\ge8\) for rational curves that are not conics and \(C\\cdot E\\ge4\) for genus-one curves; the latter improves the earlier lower bound of two.
 
 ## 2. Freitag–Salvati Manni: theta functions and the modular quotient
 
