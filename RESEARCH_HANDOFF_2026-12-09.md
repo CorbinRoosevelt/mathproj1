@@ -6,7 +6,7 @@
 
 Last updated: 2026-12-09
 
-This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
+This is the chronological continuation record for the research. It preserves derivations, literature checks, corrections, and historical next tasks. It is not the current status authority and is not a proof of the perfect-cuboid conjecture.
 
 **Current primary direction (RESEARCH_PROTOCOL v1.2; 2026-12-09):** continue the three-parameter product-only normal form and its corrected \(h_1,h_0,s_0\) support analysis. The one-coordinate contribution is now placed exactly in the Peschmann master tuple, and the key crosswalk is
 \[
