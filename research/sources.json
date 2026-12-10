@@ -305,7 +305,7 @@
       "url": "https://arxiv.org/abs/1108.5348",
       "type": "peer_reviewed_article_and_preprint",
       "status": "foundational_reduction",
-      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication."
+      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication.\n\nPrimary source distinction: arXiv:1108.5348/Ufa Math. J. 4 (2012) is the polynomial-irreducibility paper; the separate 2015 asymptotic paper is SRC-SHARIPOV-ASYMPTOTIC-2015. The 2012 paper's S3/multisymmetric reduction and its exact parameter-domain caveats remain relevant; do not conflate the later papers' polynomial families."
     },
     {
       "id": "SRC-KOREC-92",
@@ -335,7 +335,7 @@
       "url": "https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf",
       "type": "peer_reviewed_article",
       "status": "proved_divisibility_constraints",
-      "notes": "Elementary proofs that a primitive perfect cuboid has an edge divisible by 7 and one divisible by 19, and every prime factor of the space diagonal is 1 mod 4."
+      "notes": "Elementary proofs that a primitive perfect cuboid has an edge divisible by 7 and one divisible by 19, and every prime factor of the space diagonal is 1 mod 4.\n\nFull primary Gazette article read 2026-12-10. Theorem 1: at least one edge of a primitive perfect cuboid is divisible by 7; Theorem 2: at least one edge divisible by 19; Theorem 3: every prime factor of the space diagonal is 1 mod 4. The first two are residue-class enumerations modulo 7 and 19. The third uses the three derived right triangles a^2+d_bc^2=d_s^2, etc., and the primitive-edge gcd to rule out a prime 3 mod 4 in d_s. This split-prime conclusion independently overlaps Korec 1992 Lemma 2.1. Prior art for edge divisibility and diagonal prime support, not for the repository's atom-specific valuation allocation."
     },
     {
       "id": "SRC-MACLEOD",
@@ -345,7 +345,7 @@
       "url": "https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf",
       "type": "peer_reviewed_article",
       "status": "related_elliptic_curve_method",
-      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints.\n\nBibliographic page and abstract inspected 2026-12-10; PDF endpoint was inaccessible. Scope is parallelepipeds with four rectangular faces and rational edges/face/space diagonals, i.e. almost-cuboids rather than rectangular boxes. Abstract identifies elliptic curves and descent; references include Bremner, Leech, van Luijk, and Sawyer–Reiter. Do not import conclusions as perfect-cuboid results without reading the full paper."
+      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints.\n\nBibliographic page and abstract inspected 2026-12-10; PDF endpoint was inaccessible. Scope is parallelepipeds with four rectangular faces and rational edges/face/space diagonals, i.e. almost-cuboids rather than rectangular boxes. Abstract identifies elliptic curves and descent; references include Bremner, Leech, van Luijk, and Sawyer–Reiter. Do not import conclusions as perfect-cuboid results without reading the full paper.\n\nFull primary PDF read 2026-12-10. Geometry is a parallelepiped with four rectangular faces, not a rectangular box. Derives the quartic Y^2=X^4+(4q^2-2a^2)X^2+a^4 and birational elliptic curve V^2=U(U+a^2)(U+q^2); uses elliptic points/descent to generate ten rational almost-cuboid examples. Records Conjecture 4.1 on infinitely many such objects and Conjecture 4.2 excluding nontrivial solutions in a special torsion family; extensive computation is explicitly not proof. Do not conflate with perfect rectangular cuboids."
     },
     {
       "id": "SRC-SOLOVYOV-DIVISOR",
@@ -545,7 +545,7 @@
       "url": "https://doi.org/10.4153/CMB-1974-102-6",
       "type": "peer_reviewed_article",
       "status": "derived_family_local_divisibility",
-      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations."
+      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations.\n\nFull primary PDF read 2026-12-10. Defines the derived cuboid by pairwise products of an Euler brick's three edges, then reduction. For the derived Eulerian family, factors the body-diagonal square as F1F2F3F4, derives pairwise gcd restrictions (e.g. gcd(F1,F2)=gcd(F3,F4)=1), and shows the remaining square case forces a generator divisibility condition 705180. It is a family-specific exclusion with an exceptional case, not a global theorem."
     },
     {
       "id": "SRC-CHEIN-DERIVED",
@@ -555,7 +555,7 @@
       "url": "https://doi.org/10.4153/CMB-1977-076-8",
       "type": "peer_reviewed_article",
       "status": "derived_eulerian_family_exclusion",
-      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids."
+      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids.\n\nFull primary PDF read 2026-12-10. Closes Spohn's exceptional-generator case for the derived Eulerian triple: for a primitive Pythagorean generator (a,b,c), the derived triple's sum of squares is never a square. The proof rewrites the expression as a sum of two coprime squares and uses the primitive Pythagorean parametrization to obtain a contradiction. Scope is exactly the derived Eulerian family, not all Euler bricks or all perfect cuboids."
     },
     {
       "id": "SRC-LAGRANGE-DERIVED",
@@ -635,7 +635,7 @@
       "url": "https://www.fq.math.ca/Scanned/26-4/colman.pdf",
       "type": "peer_reviewed_article",
       "status": "iterated_parameterizations_and_quartic",
-      "notes": "Develops two-parameter rational-cuboid families from quartic conditions and iterates parameterizations. Particularly relevant to the repository's product-only normal form and to avoiding mistaken claims that generated parameterizations are independent."
+      "notes": "Develops two-parameter rational-cuboid families from quartic conditions and iterates parameterizations. Particularly relevant to the repository's product-only normal form and to avoiding mistaken claims that generated parameterizations are independent.\n\nFull primary PDF read 2026-12-10. Studies the Euler-brick equations x^2+y^2=u^2, x^2+z^2=v^2, y^2+z^2=w^2. A four-parameter solution reduces the final square condition to w^4+2Aw^3+2w^2-2Aw+1=t^2 with A=D+D^{-1}; an ansatz squaring a quadratic gives an iteration generating infinitely many rational solutions/two-parameter formulas of increasing degree and complexity. A second construction uses an elliptic curve in m with involution m↦A^2/m and generates further parameter families. This is prior art for iterative Euler-brick parameterizations, but not the later complete primitive master-tuple theorem or physical atom crosswalk."
     },
     {
       "id": "SRC-COLMAN-GAUSSIAN",
@@ -1255,6 +1255,26 @@
       "type": "peer_reviewed_article",
       "status": "primary_text_read",
       "notes": "Full primary text read 2026-12-10. For quadratic UFD rings, partitions Pythagorean triples by eta=gamma-beta, gives explicit parameterizations and constructs ring structures; treats ramified/split/inert behaviour of 2 and the prime delta above 2 when ramified. Relevant as a parity-at-2 generalization; does not add a direct integer cuboid obstruction."
+    },
+    {
+      "id": "SRC-SHARIPOV-ASYMPTOTIC-2015",
+      "author": "R. A. Sharipov",
+      "title": "Asymptotic approach to the perfect cuboid problem",
+      "identifier": "Ufa Mathematical Journal 7(3) (2015), 95–107; DOI:10.13108/2015-7-3-95",
+      "url": "https://www.mathnet.ru/eng/ufa292",
+      "type": "peer_reviewed_article",
+      "status": "conditional_search_reduction",
+      "notes": "Abstract and bibliographic record inspected 2026-12-10; detailed PDF not fully audited. Applies asymptotic methods to a high-degree characteristic equation under the second cuboid conjecture, narrowing integer parameter ranges to improve computation. Treat as conditional/search reduction, not unrestricted nonexistence."
+    },
+    {
+      "id": "SRC-DRAGAN-2014",
+      "author": "Valeriu Dragan",
+      "title": "Notes on a Particular Class of Perfect Cuboids",
+      "identifier": "WSEAS Transactions on Mathematics 13 (2014), 811–819",
+      "url": "https://wseas.com/journals/articles.php?id=4926",
+      "type": "restricted_class_article",
+      "status": "abstract_only_low_confidence",
+      "notes": "Abstract/metadata inspected 2026-12-10 only. Treats the class with exactly two even edges via Euclid parametrizations; parameter pairs are not assumed coprime, so face triangles need not be primitive. Abstract says computer algebra and independent numerical comparisons were used and further generalization is needed. No theorem-level conclusion imported."
     }
   ]
 }
