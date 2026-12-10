@@ -1837,6 +1837,30 @@
         "The invisible layer e and g-external u/v must be controlled by the other E1 orientations, master Gaussian square, or congruent-curve/Kummer constraints.",
         "No global E1 obstruction or perfect-cuboid nonexistence theorem follows."
       ]
+    },
+    {
+      "id": "M-50",
+      "statement": "For a primitive perfect cuboid in the standard master-tuple orientation, the six physical gcd atoms u,v,e,q_A,q_B,q_C are exactly the leg-gcd normalizers of the six face/body Pythagorean triangles. Dividing each triangle's two legs by its gcd gives a primitive Gaussian integer with square norm, hence a Gaussian square up to a unit. In master coordinates, the two odd-edge face triangles give U_1+iV_1=(a+ib)^2 and U_2+iV_2=(m+in)^2; the B,C,G face triangle is the master square; the three body-diagonal Gaussian integers have coordinate gcds gq_A,gq_B,gq_C and all represent the same E1 norm g^2D^2. The q_B body-diagonal representation is explicitly added to the earlier M-40 picture.",
+      "status": "hand_proof_in_scope",
+      "scope": "Primitive perfect cuboid satisfying the standard primitive opposite-parity master-tuple parametrization; conditional on the E1/space-diagonal square.",
+      "evidence": "Six right-triangle identities; gcd-of-legs equals gcd-of-leg-and-hypotenuse; exact master coordinate substitutions; cross-gcd trident identities for gq_A,gq_B,gq_C; algebraic equality of the three body-diagonal norms.",
+      "depends_on": [
+        "M-22",
+        "M-39",
+        "M-40",
+        "M-44",
+        "M-49"
+      ],
+      "source_files": [
+        "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md"
+      ],
+      "gaps": [
+        "This is a reformulation of the six Pythagorean equations and gives no additional obstruction by itself.",
+        "It assumes a perfect cuboid/E1 square; it does not construct one.",
+        "The simultaneous Gaussian-square side-gluing has not been shown insoluble or sufficient."
+      ]
     }
   ]
 }
