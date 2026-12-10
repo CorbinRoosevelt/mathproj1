@@ -13,9 +13,10 @@ This repository is a research database, not a single linear proof. Its notes con
 5. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
 6. [Literature source registry](research/sources.json) — machine-readable bibliography with evidence-quality labels.
 7. [Expanded literature bibliography](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) — historical and modern literature, surface/elliptic methods, number-field variants, formalization repositories, and research crosswalks.
-8. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
-9. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
-10. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
+8. [Second-wave literature sweep](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md) — newly recovered primary sources on derived cuboids, classical tables, Gaussian-integer cuboids, Luca's square-triangle equivalence, and the modular box surface.
+9. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
+10. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
+11. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
 
 ## Main mathematical routes
 
