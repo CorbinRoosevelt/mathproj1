@@ -172,3 +172,8 @@ Asiryan's \(D_N:N\eta^2=t-t^3\) has three positive rational points with first co
 \frac{AD}{EF+BC},\quad \frac{BD}{EG+AC},\quad \frac{CD}{FG+AB},
 \]
 which are exactly the \(t_1,t_2,t_3\) used here. Thus M-25 is not merely an analogous allocation: it says that, in the all-odd rank-two T branch, each odd prime \(p\mid N\) is nonunit in exactly one of Asiryan's three point coordinates, and the index selects \(N_i\mid A,B,C\). Asiryan's corrected rank theorem proves that these three points generate a subgroup of rank at least two. The same paper repairs a parity gap in the original Paulsen–West rank-one proof; cite Asiryan for the corrected result. See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md.
+
+
+## Genus-five half-point target (M-27)
+
+The completed physical atom-to-T-index map now has a candidate downstream interface: the three elliptic half-points have Kummer coordinates built from the six sums (B+E,B+G,B+D,E+G,E+D,G+D). Determining how the M-25 selected signed factor controls valuations of these sums is the next open bridge; M-27 supplies the exact Kummer factorization, not the valuation theorem. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
