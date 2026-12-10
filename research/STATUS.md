@@ -363,4 +363,4 @@ The common-content residual selector has been decomposed exactly on the equal-va
 
 ## 13-adic q_B orientation test (M-52, 2026-12-10)
 
-An exact Z_13 local solution lifts to the Euclid/master parametrization and has q_B-type support, rho_2=1, and theta_B(K/T)=6 mod 13. Therefore the shared-D equations and local master parametrization do not force the proposed first-order identity. Global integer parity/gcd/positivity and simultaneous orientation compatibility remain open.
+Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B and q_C support strata; the corresponding torsion sign is 1 and the residual factor is 6 mod 13. Therefore the shared-D equations and local master parametrization do not force the proposed first-order identity. Global integer parity/gcd/positivity and simultaneous orientation compatibility remain open.
