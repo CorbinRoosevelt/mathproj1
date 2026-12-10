@@ -44,3 +44,6 @@ This repository is a research database, not a single linear proof. Its notes con
 - Never modify \`main\`; work only on \`research/internet-update-2026-12-09\`.
 
 - [Second-generation crosslink matrix](SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md) — maps the physical six-atom layer into product-only, E1/master-tuple, Kummer-T, congruent-number, K3/Vojta, polynomial, bounded-fiber, and computational evidence clusters.
+
+
+[ K4 graph / cycle-cut synthesis](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md) — explains the six gcd atoms as edges of (K_4), the matrix kernel as its cycle space, product-only visibility as the star at (A), and E1 completion as observing an edge of the opposite triangle.
