@@ -128,3 +128,7 @@ The half-points (Q_{UV},Q_{UW},Q_{VW}) are correlated because they arise from th
 ## M-29 fourth-quotient completion
 
 The fourth half `Q_Sigma` contributes the Kummer vector `([(E+G)(E+D)],[(E+G)(G+D)],[(E+D)(G+D)])`, i.e. the remaining `EG,ED,GD` triangle of the sum K4. These rows are already in the span of the first three quotient maps; the full `12×6` matrix has rank 5 and common-twist kernel. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+## External 2-cover descent comparison
+
+Hast (arXiv:2009.10313v4) realizes 2-descent on genus-two curves through genus-five Kummer hyperplane sections and an isogeny of the genus-five Jacobian to a restriction of scalars of a genus-one Jacobian. The Cassels squareclass map (J(k)/2J(k)\to L^*/L^{*2}k^*) is a useful analogue for thinking about our six-sum Kummer parity matrix. It is not the same Jacobian or curve: the repository's genus-five master fibre is not shown to be a 2-cover quotient of a genus-two curve. A concrete bridge would require an explicit genus-two quotient and pullback of the six atom/sum functions.
