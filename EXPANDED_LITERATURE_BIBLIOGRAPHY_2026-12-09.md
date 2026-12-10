@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Registry:** `research/sources.json` (87 source records after the second-wave sweep)
+**Registry:** `research/sources.json` (94 source records after the deep literature expansion)
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
