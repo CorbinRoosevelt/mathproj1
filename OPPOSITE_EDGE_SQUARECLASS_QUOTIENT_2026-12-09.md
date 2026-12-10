@@ -178,3 +178,8 @@ No new computation was required for the 3-by-3 matrix: its rank and kernel are v
 ## 8. Joint reconstruction with the physical and product-only projections
 
 The opposite-pair quotient loses the common twist when viewed only through T=HO. M-21 shows a different and stronger reconstruction when the full atom coordinates are retained: stack the physical incidence M, the product-only selector P, and O. The resulting six-column map has rank six over F2; the first two O rows suffice. Thus the opposite-edge pairing information complements the product-only star projection to recover every atom parity. This does not contradict the H-kernel: H is a quotient from three pair classes to three character products, whereas M+P+O is a map on the original six atom coordinates. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md.
+
+
+## Second occurrence of the pairwise-product quotient (M-27)
+
+The same (3\times3) matrix (H) occurs in the Kummer images of the three pairwise elliptic halves on the genus-five curve: (([t+y_i],[t+y_j],[y_i+y_j])) maps to the three pairwise products. This is formally the same diagonal/common-twist quotient as the opposite-edge-to-derived-triangle map, but the classes are not identified. Physical forms and the second K4 are recorded in GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
