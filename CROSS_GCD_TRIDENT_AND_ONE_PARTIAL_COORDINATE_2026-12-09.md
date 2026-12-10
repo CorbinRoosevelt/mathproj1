@@ -174,6 +174,33 @@ so
 \]
 Equivalently \(q_A=\gcd(g,G)\). Thus the only possible partial-valuation supports of the product-only coordinates are now identified directly in master-tuple data: \(v\) controls \(x\), \(u\) controls \(y\), and a divisor of \(g\) controls \(z\).
 
+### 5.1 The third cross-gcd avoids the double-support sign class
+
+Use the four signed gcd factors already defined in the product-only/master-tuple bridge:
+\[
+d_{++}=\gcd(a+b,m_0+n),\quad d_{--}=\gcd(a-b,m_0-n),
+\]
+\[
+d_{+-}=\gcd(a+b,m_0-n),\quad d_{-+}=\gcd(a-b,m_0+n),
+\]
+with \(g=d_{++}d_{--}d_{+-}d_{-+}\) and pairwise-coprime factors.
+
+Since \(p\mid d_{--}\) forces \(p\mid x=v(a-b)^2\) and \(p\mid y=u(m_0-n)^2\), while \(p\mid q_A\) forces \(p\mid z\), the primitive condition \(\gcd(x,y,z)=1\) gives
+\[
+\boxed{\gcd(q_A,d_{--})=1,\qquad
+q_A\mid d_{++}d_{+-}d_{-+}.}
+\]
+So the third E1 cross-gcd can occupy only three of the four signed classes; it can never occupy the class that simultaneously supports \(x\) and \(y\).
+
+More precisely, for every prime \(p\mid q_A\):
+- if \(p\mid d_{++}\), then \(p\nmid x,y\), and \(z\) is the only product-only coordinate in its support;
+- if \(p\mid d_{+-}\), then \(p\mid y\), \(p\nmid x\), and \(v_p(y)=2v_p(A)\), while \(z\) is partial;
+- if \(p\mid d_{-+}\), then \(p\mid x\), \(p\nmid y\), and \(v_p(x)=2v_p(A)\), while \(z\) is partial.
+
+This is the sharp signed-gcd form of the one-partial-coordinate rule for primes in \(q_A\). It identifies exactly which signed gcd factors can carry the third E1 normalization factor.
+
+
+
 The other two cross-gcds have explicit Euclid-factor forms:
 \[
 q_B=\gcd(B,F)=\gcd(V_1,W_2),\qquad
