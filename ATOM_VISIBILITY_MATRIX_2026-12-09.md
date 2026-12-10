@@ -224,3 +224,8 @@ The fourth elliptic half supplies the remaining sum-K4 face `(EG,ED,GD)`, but it
 ## M-34 downstream visibility
 
 M-22 reconstructs physical atom parity; M-23–M-25 and M-32 attach the unique torsion index and exact valuation magnitude; M-28–M-31 send the same prime support to a possible single edge and its two quotient faces in the genus-five sum K4. M-34 collects these as a unified local fingerprint. The map is not lossless: the half-Kummer edge bit may vanish, and the sign of the torsion valuation remains hidden. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`.
+
+
+## Three derived-triangle normalizers in the observation row space
+
+The three derived-triangle gcd parities are \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\), where \(a,b,c\) are the physical A/B/C incidence rows. Their 3-by-6 atom matrix has rank two and lies entirely in the physical row space. Thus the K4 perfect-matching normalizer system is a redundant observation layer, consistent with M-77's minimal six-observation decoder. Exact K4 organization and pairwise normalizer gcds: THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
