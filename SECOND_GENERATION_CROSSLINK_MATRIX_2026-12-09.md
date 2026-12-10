@@ -350,3 +350,10 @@ M-28's atom-to-sum parity table and M-29's full four-quotient matrix imply that 
 ## M-32 exact valuation-magnitude crosslink
 
 M-22 recovers the six atom support parities; M-23–M-25 identify the unique torsion index; M-32 now gives its exact valuation magnitude on every allowed odd-prime support stratum. Ordinary-edge atoms give the endpoint gap, diagonal atoms the endpoint sum, and singleton A/B/C supports the lone valuation. The sign remains a sum-versus-difference choice. This is complementary to M-28–M-31, which map the same physical support to the dual genus-five quotient K4. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
+
+
+## Literature sweep augmentation (2026-12-10)
+
+The archive sweep adds a proposed Gaussian two-channel layer to the existing master-tuple/E1 matrix. Peschmann's Proposition 4.21 proves that the prime supports of \(\gcd(am+bn,an+bm)\) and \(\gcd(am-bn,an-bm)\) are disjoint; M-04 already decomposes \(g_0=\gcd(W_1U_2,U_1V_2)\) into coprime \(\delta c\). The exact incidence of these Gaussian channels with \(\delta,c\), the six physical K4 atoms, and the residual exponent-two primes is not yet derived. Keep a separate residual column for exponent-two primes invisible to all three gcd channels.
+
+The same sweep distinguishes the common-odd-leg divisor chart in Solovyov's archive manuscript from the six-atom K4 coordinates (no map established), and distinguishes Sato's global cuboid surface from Cipollini's genus-five master-tuple fibre (no rational correspondence established). See LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
