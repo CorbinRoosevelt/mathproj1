@@ -178,24 +178,23 @@ Indeed, on q_B, multiply \(\rho_2=(E/A)(G/C)\), \(\theta_B=F/B\), and \(K/T=A/G\
 The six cuboid equations also imply \((EF)^2=(BC)^2+(AD)^2\). After dividing by \(p^{2h}\), this yields \(\lambda_p^2-1=\delta_p^2\pmod p\), where \(\delta_p=\overline{(AD/p^h)/(BC/p^h)}\). This is a local quadratic-residue restriction, not a side selector; M-52's value 6 mod 13 satisfies it. Full proof and scope: `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md`.
 
 
-## M-55: Korec's three-body compatibility translated to the residual slopes
+## M-55 correction: Korec Theorem 3.2 is the existing face equation
 
-Korec 1992, Theorem 3.1, uses the even-first body triangles
+A direct re-read of the primary PDF, including the page images for pp. 566 and 569–570, corrected the earlier indexing. Korec's variables satisfy
 \[
-(x_1,y_1)=(B,F),\quad(x_2,y_2)=(C,E),\quad(x_3,y_3)=(G,A),
+x_1^2+x_2^2=y_3^2,\quad
+x_1^2+x_3^2=y_2^2,\quad
+x_2^2+x_3^2=y_1^2,\quad
+x_i^2+y_i^2=z^2.
 \]
-corresponding to q_B,q_C,q_A. On the rational q-block k_i=0, his exact formulas give
+The physical correspondence is
 \[
-\theta_B=F/B=a_1/(4b_1),\quad
-\theta_C=E/C=a_2/(4b_2),\quad
-\theta_A=A/G=a_3/(4b_3),
+(x_1,y_1)=(B,F),\quad(x_2,y_2)=(C,E),\quad(x_3,y_3)=(A,G),
 \]
-after removing the common p-adic valuation. For k_i=1,2, the other body slopes are the explicit formulas in KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md.
+so k_1=0, k_2=0, k_3=0 correspond respectively to q_B,q_C,q_A.
 
-Korec Theorem 3.2 is exactly
+Theorem 3.2 defines
 \[
-Q_1+Q_2-Q_3=0,
-\quad
 Q_i=
 \begin{cases}
 b_i^2(u^2+16v^2),&k_i=0,\\
@@ -203,8 +202,17 @@ b_i^2(u^2+16v^2),&k_i=0,\\
 (b_i u+a_i v)^2,&k_i=2.
 \end{cases}
 \]
-Combining with M-54, the q_B/q_C residual selector is
+Theorem 3.1's formulas show exactly that
+\[
+Q_1=(x_1/4)^2,\quad Q_2=(x_2/4)^2,\quad Q_3=(y_3/4)^2.
+\]
+Hence Q_1+Q_2-Q_3=0 is simply
+\[
+\boxed{B^2+C^2=G^2.}
+\]
+Korec's proof explicitly starts from this face-triangle equation (his (3.2.5)) and obtains the parameter equation by substitution. Thus Theorem 3.2 is not an additional three-body compatibility constraint and cannot, by itself, sharpen M-54's
 \[
 \lambda_p=\theta_B\theta_C.
 \]
-Thus on q_B, k_1=0 and theta_B is a_1/(4b_1); on q_C, k_2=0 and theta_C is a_2/(4b_2). The common quadratic relation now gives an exact equation to eliminate the remaining Korec factor coordinates against the M-51/M-54 variables. It does not yet yield a lambda-only constraint, and k_i=1,2 are not torsion signs. Full derivation and caveats are in KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md.
+
+Theorem 3.1 remains a useful simultaneous parameterization of the three body-diagonal triangles. On k_1=0 it gives theta_B=a_1/(4b_1); on k_2=0 it gives theta_C=a_2/(4b_2); on k_3=0 it gives theta_A=G/A=4b_3/a_3. These are parameter descriptions of the existing triangle slopes, not a new residual-side rule. The proposed M-55 elimination using Theorem 3.2 is therefore closed as tautological.
