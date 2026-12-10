@@ -1241,7 +1241,7 @@
     },
     {
       "id": "M-25",
-      "statement": "For an odd prime p|N in the all-odd rank-two Kummer-T branch, a prime in q_A=(A,D), q_B=(B,D), or q_C=(C,D) forces respectively t1,t2,t3 to be the unique nonunit; a prime supported only on D is impossible. Combined with M-23/M-24, this completes the support-to-index classification for all six atom strata and singleton A,B,C.",
+      "statement": "For an odd prime p|N in the all-odd rank-two Kummer-T branch, a prime in q_A=(A,D), q_B=(B,D), or q_C=(C,D) forces respectively t1,t2,t3 to be the unique nonunit; a prime supported only on D is impossible. Combined with M-23/M-24, this completes the support-to-index classification for all six atom strata and singleton A,B,C. In particular, the odd part of N divides rad(ABC).",
       "status": "hand_proof_in_scope",
       "scope": "Odd primes p|N; all-odd rank-two Kummer-T target; diagonal atoms q_A,q_B,q_C and D-only support",
       "evidence": "Product-difference identities (EF+BC)(EF-BC)=A^2D^2 and cyclic analogues; p odd forces one factor valuation zero and the other full product valuation; exact-one allocation K-02; cyclic symmetry",
