@@ -22,7 +22,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | M-08 | (q_A) is coprime to (d_{--}), hence supported only on (d_{++},d_{+-},d_{-+}); its prime has (z) as the unique possible partial coordinate | Hand proof from signed gcds and (gcd(x,y,z)=1) | Proved support refinement | Not yet used to eliminate an E1 or product-only case |
 | M-09 | The six gcd atoms (u,v,e,q_A,q_B,q_C) are pairwise coprime and form the edge/space-diagonal incidence pattern (uvq_A\mid A, veq_B\mid B, ueq_C\mid C, q_Aq_Bq_C\mid D) | Hand proof + exact 120-brick census | Proved structural partition in scope | Push the six disjoint squarefree supports into the E1 and Kummer arguments |
 | M-10 | yachi's Lean project proves the six-gcd Beauville product and three four-factor products are non-\(2^k\)-squares; the three character classes are the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace and force at least two distinct gcd atoms to have nontrivial odd squarefree part | External formalization source inspected, not rebuilt | Borrowed theorem lead | Map the three square classes into the local rank-two Kummer table |
-| M-11 | Every edge of a perfect cuboid has at least three distinct prime factors; the space-diagonal triangle is essential | External formalization source inspected, not rebuilt | Borrowed theorem lead | Cross-check assumptions and combine with the six-atom edge incidence |
+| M-11 | Every edge has at least three distinct prime factors and two odd prime factors; the odd edge has at least three distinct odd prime factors | External formalization source inspected, not rebuilt | Borrowed theorem lead | Cross-check assumptions and combine with the six-atom edge incidence |
 
 
 
