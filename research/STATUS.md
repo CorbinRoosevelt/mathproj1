@@ -368,7 +368,7 @@ Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B
 
 ## Gaussian Pythagorean group literature integration (2026-12-10)
 
-Added LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md after reading the primary texts of Wongpradit–Sangwisut (2023), Somboonkulavudi–Harnchoowong (2012), Zanardo–Zannier (1991), Busenhart–Halbeisen–Hungerbühler–Riesen (2021), Yekutieli (2023), and Colman (1994). The source registry now has 123 records, including explicit "primary text read" versus "bibliographic lead only" statuses for the older Cross/Kubota/Sexauer/Eckert references.
+Added LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md after reading the primary texts of Wongpradit–Sangwisut (2023), Somboonkulavudi–Harnchoowong (2012), Zanardo–Zannier (1991), Murru–Abrate–Barbero–Cerruti (2017), Busenhart–Halbeisen–Hungerbühler–Riesen (2021), Yekutieli (2023), and Colman (1994). The source registry now has 124 records, including explicit "primary text read" versus "bibliographic lead only" statuses for the older Cross/Kubota/Sexauer/Eckert references.
 
 The important correction to the research target is that **single-triangle Gaussian orientation is already classified**. For a primitive integer hypotenuse \(h=\prod_{j=1}^{k}p_j^{e_j}\), all \(p_j\equiv1\pmod4\), and
 \[
