@@ -154,3 +154,8 @@ No research note has been deleted in this cleanup. This preserves provenance and
 
 ## Fourth-generation opposite-edge matrix synthesis
 - OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md — pairs the six K4 gcd atoms into three opposite-edge products; factors the derived-triangle/Beauville character map through a 3x3 rank-two matrix and identifies the common square-class twist lost by that map. Includes the exact matrix factorization T=HO and the remaining prime-local bridge.
+
+
+## Fifth-generation joint matrix reconstruction
+- `JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md` — stacks physical K4 incidence M, product-only selector P, and opposite-edge pairing O; proves rank six/trivial kernel over F2, with exact comparison ranks and the residual B-C-D triangle interpretation.
+- `joint_incidence_opposite_pair_audit.py` — self-contained F2 Gaussian-elimination and exhaustive 64-state injectivity audit; also checks T=HO.
