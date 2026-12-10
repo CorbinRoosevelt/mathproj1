@@ -308,3 +308,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Gaussian Pythagorean group and prime-orientation literature
 - LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md — primary-source synthesis of Gaussian Pythagorean triple groups and the integer fixed-hypotenuse classification; includes exact split-prime orientation variables, scope distinctions, and the remaining six-triangle shared-side compatibility problem.
+
+
+## E1 Gaussian composition selector
+- E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-53; prime-power translation of Wongpradit–Sangwisut Lemma 10. Identifies q_B with the conjugate composition Z_B and q_C with the direct composition Z_C of the two Brahmagupta Gaussian factors; explicitly does not resolve the residual R/L selector.
