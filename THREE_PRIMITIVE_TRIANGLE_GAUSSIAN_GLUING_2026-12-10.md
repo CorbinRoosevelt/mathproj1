@@ -196,3 +196,8 @@ The script checks the three gcd identities and primitive normalization identitie
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## M-43 split-prime consequence
+
+The crossed hypotenuse equations in this note immediately imply q_A|r^2+s^2 and q_C|R^2+S^2. Since both parameter pairs are primitive, every odd prime dividing q_A or q_C must be 1 mod 4. For p|q_A, E/C≡r/s is a square root of -1 mod p; the face triangle also gives (B/C)^2≡-1, and E/B is their relative sign. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
