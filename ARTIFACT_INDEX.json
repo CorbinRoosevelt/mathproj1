@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "4728aaf7aea528e1ab8596f03fd6a0b221b248c3",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 69,
+  "count": 70,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -164,6 +164,18 @@
       "kind": "python_source"
     },
     {
+      "path": "local_kummer_sparse_image_audit.py",
+      "blob_sha": "acffbf1f95ff22b8420a6487c12ddd77b465e99d",
+      "size_bytes": 1771,
+      "kind": "computational_script"
+    },
+    {
+      "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+      "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
+      "size_bytes": 6171,
+      "kind": "research_note"
+    },
+    {
       "path": "lvalue_rankzero_all23.jsonl",
       "blob_sha": "5d3a644112790ad705411dec9f9b0b64864f73e8",
       "size_bytes": 45299,
@@ -297,6 +309,12 @@
       "kind": "python_source"
     },
     {
+      "path": "support_stratified_e1_common_content_audit.py",
+      "blob_sha": "5e6a8ff32d8aea462779f7de336404aa08c6bbc5",
+      "size_bytes": 3143,
+      "kind": "python_source"
+    },
+    {
       "path": "test_local_2selmer_experiment.py",
       "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
       "size_bytes": 3433,
@@ -409,18 +427,6 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
-    },
-    {
-      "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
-      "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
-      "size_bytes": 6171,
-      "kind": "research_note"
-    },
-    {
-      "path": "local_kummer_sparse_image_audit.py",
-      "blob_sha": "acffbf1f95ff22b8420a6487c12ddd77b465e99d",
-      "size_bytes": 1771,
-      "kind": "computational_script"
     }
   ]
 }
