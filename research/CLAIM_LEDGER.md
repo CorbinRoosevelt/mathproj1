@@ -17,6 +17,9 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | G-09 | The three cuboid-associated points generate rank at least two | External theorem (Asiryan, arXiv:2610.10643) | Reported unconditional necessary condition | Does not eliminate rank-two or rank-three cases |
 | M-04 | E1 common gcd factors as \\(g_0=\\gcd(U_1,U_2)\\gcd(W_1,V_2)\\), with coprime factors; primes in the second factor are \\(1\\bmod4\\) | Hand proof + exact 1,442,000-case regression | Proved elementary master-tuple identity | No E1 contradiction yet; combine with four signed gcd factors and product-only support |
 | M-05 | (5\mid D) iff one of the three edge/opposite-face-diagonal E1 cross-gcds is divisible by 5 | Hand proof modulo 5 | Proved support-location lemma | No E1 exclusion; combine with Plick's modulo-125 distribution and the (p=5) cases |
+| M-06 | The three opposite-edge/face-diagonal gcds (q_A,q_B,q_C) are pairwise coprime, supported on primes (1\bmod4); in a master tuple (q_A\mid g), (q_B,q_C\perp g), and the three E1 normalization gcds have pairwise gcd (g) | Hand proof + exact 120-brick census | Proved structural trident in scope | Does not prove E1; formalization and global use remain open |
+| M-07 | The complementary gcds of product-only (x,y,z) are pairwise coprime (v,u,q_A); at most one coordinate has an intermediate (p)-adic valuation for each (p\mid A) | Hand proof from divisor factorizations | Proved one-partial-coordinate principle | Propagate through the existing (h_0,h_1,r,s) support split |
+
 
 ## Branch-specific mathematical claims
 
@@ -102,4 +105,5 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 | L-10 | Exhaustive modulo-125 residue census: 53 square residues, 2,113 admissible edge-square triples, and complete 5-adic patterns for three E1 pairs | Exact finite computation | Reproducible local census; verifies Plick alternatives | Only modulo 125; no global conclusion |
 | L-11 | Ando's claimed (15\mid Q) obstruction has a root-mod-5 versus exact-root logical gap | Proof gap identified by direct audit | Do not rely on Theorem C as written | A corrected valuation argument may still exist, but is not supplied |
 | L-12 | Ando's generic-rank/no-sections proof uses finitely many good specializations to infer generic rank zero, contradicting Silverman's specialization direction and its own §4.2 warning | Proof gap / internal contradiction identified | Do not rely on Theorem B as written | Finite (r=2,ldots,500) Theorem A may stand on individual certificates; not reproduced |
+| L-13 | Solovyov AX-136694's proof that its denominator (Z) is always negative uses an invalid inequality; the single-root formula is not established as written | Direct algebra audit | Do not rely on the selected-root invariant formula without repair | The original quadratic equation remains valid; a separate full-equation sign argument would be needed |
 
