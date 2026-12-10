@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "4c6a86c022bd56246d4f39fb6c657a8edbea077f",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 64,
+  "count": 65,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -292,6 +292,12 @@
       "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
       "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
       "size_bytes": 2900,
+      "kind": "python_source"
+    },
+    {
+      "path": "three_triangle_gaussian_gluing_audit.py",
+      "blob_sha": "675074b16ce57b11ab5d26af40d7588d8bd258d1",
+      "size_bytes": 1999,
       "kind": "python_source"
     },
     {
