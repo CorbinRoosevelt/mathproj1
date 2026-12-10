@@ -39,6 +39,8 @@ def main():
         legs = normalized_leg_valuations(*vals)
         got = tuple(int(x > 0) for x in legs)
         assert got == STARS[leader], (vals, got, STARS[leader])
+        # First-leg selectors have odd Hamming weight: 100, 010, 001, or 111.
+        assert sum(got[2 * i] for i in range(3)) % 2 == 1, (vals, got)
         for i in range(3):
             assert (legs[2 * i] > 0) != (legs[2 * i + 1] > 0), (vals, legs)
         checked += 1
