@@ -79,3 +79,6 @@ The six explicit Kummer half-functions have divisors at the eight rational infin
 
 
 The master-tuple branch has also derived an explicit half on the complementary fifth elliptic factor E_B, with a new weighted-sum Kummer channel: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. The full-five descent audit gate remains open.
+
+
+A further master-tuple result gives the exact affine Kummer gluing relation for the fifth E_B factor, while showing the common all-six twist survives: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md. The full-five descent gate remains open.
