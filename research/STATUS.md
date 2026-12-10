@@ -126,3 +126,6 @@ Added `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19. The existing physic
 
 
 **M-19 refinement:** the residual direction is killed by either even-edge E1 normalization ratio, since h_B/g=q_B or h_C/g=q_C. The odd-edge ratio q_A does not kill it. Thus [M;P;Q_B] and [M;P;Q_C] have full rank 6, while [M;P;Q_A] remains rank 5. This completes the formal incidence reconstruction but does not prove the numerical E1 condition impossible.
+
+
+The residual class has exact local fingerprints: at 3 it is divisible by 3 iff 3|e; at 5 it has odd valuation iff the unique 5-atom is e,q_B,or q_C. Combined with the E1 signature, this separates the e orientation from u,v even when the three E1 gcd valuations are equal. These facts focus the unresolved atom-to-half-angle map on p=3 and p=5, but do not determine the half-angle index.
