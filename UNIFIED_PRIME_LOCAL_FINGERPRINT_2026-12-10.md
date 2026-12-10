@@ -58,16 +58,7 @@ R=
 Thus the six nonzero-capable support strata label the six sum edges bijectively. This does **not** say the parity bit is nonzero, nor that the physical and sum graphs are globally isomorphic.
 
 Order the four quotient faces as \((Q_{UV},Q_{UW},Q_{VW},Q_\Sigma)\). Their edge-face incidence matrix is
-\[
-F=
-\begin{pmatrix}
-1&1&0&0&0&0\\
-1&0&0&0&1&0\\
-0&1&1&0&0&0\\
-0&0&0&1&0&0
-\end{pmatrix}
-\]
-if rows are read as face-edge incidence? For clarity, the actual face-edge matrix (rows = faces, columns = edges \(BE,BG,BD,EG,ED,GD\)) is
+The face-edge matrix (rows = faces, columns = edges \(BE,BG,BD,EG,ED,GD\)) is
 \[
 F_{\rm face}=
 \begin{pmatrix}
