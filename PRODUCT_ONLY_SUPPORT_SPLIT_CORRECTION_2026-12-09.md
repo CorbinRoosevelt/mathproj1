@@ -301,8 +301,3 @@ This replaces the old relation \(r=(g/s)uv\), which relied on the invalid assump
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
 
 The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
-
-
-The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
-
-The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
