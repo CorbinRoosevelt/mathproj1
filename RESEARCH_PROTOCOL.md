@@ -18,7 +18,7 @@ At the beginning of every substantial session:
 5. Read the active mathematical note and companion code before extending it. Search the literature and relevant repositories for existing theorems/tools before deriving a result.
 6. Record standing constraints, including the instruction not to work on the 968-fiber package unless explicitly requested.
 
-If README, handoff, and dated notes disagree, do not silently choose one. Identify the conflict, compare dates and mathematical scope, and reconcile the active priority in both README and handoff before substantial new work.
+If README, STATUS, claim ledger, and dated notes disagree, do not silently choose one. Identify the conflict and reconcile the canonical STATUS, claim ledger, dependency map, and README. Treat the chronological handoff as archival; add a dated correction only when preserving provenance is important.
 
 ## 2. Global coverage comes before attractive local lemmas
 
@@ -125,7 +125,7 @@ Avoid spending a long session refining a narrow branch while a more global branc
 - Never modify `main`.
 - Keep proofs, code, and status labels together; link every audit script from its note.
 - After a commit, fetch the committed files and inspect their content. For important changes, fetch the commit metadata too.
-- Update README's active priority and the handoff's latest section when the priority or status changes. Do not leave contradictory "next task" statements.
+- When priority or claim status changes, update research/STATUS.md, research/CLAIM_LEDGER.md, research/claims.json, research/DEPENDENCY_MAP.md, and README together. Do not append another competing priority to the chronological handoff; add only a concise archival correction when needed.
 - Report the exact commit and the evidence level. Do not say a script passed unless it was run.
 - Distinguish "I inspected", "I derived", "I executed", "I independently verified", and "I proved". They are not synonyms.
 - Give the user substantive mathematical findings, failed approaches, and scope limitations—not progress narration.
@@ -156,7 +156,8 @@ Before stopping, record:
 - independent verification performed or still missing;
 - literature searched and novelty confidence;
 - whether the global priority changed;
-- the next single bottleneck.
+- the next single bottleneck;
+- consistency of README, STATUS, claim ledger, JSON database, dependency map, and artifact index.
 
 The project remains open unless a complete proof covers every possible cuboid.
 
