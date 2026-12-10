@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Structured registry after this pass:** 85 source records  
+**Structured registry after this pass:** 87 source records  
 **Scope:** a second bibliography-mining pass, starting from the full references and cuboid sections of Top–Yui (2008), Leech (1977, 1981), Spohn (1972, 1974), Chein (1977), Lagrange (1975–79), and related citation chains.
 
 This note supplements, rather than replaces, `EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md`. It distinguishes (i) results about the full perfect cuboid, (ii) results about Euler bricks/rational cuboids or derived families, (iii) semi-perfect variants, and (iv) general arithmetic-geometry tools. The unrestricted positive rational/integer perfect-cuboid problem remains open.
@@ -103,7 +103,7 @@ Top–Yui also cites Chabauty, Coleman, Faltings, Gross–Zagier, Kolyvagin, Tun
 
 ## 7. Registry additions and evidence labels
 
-This pass added 32 source records to the existing database and removed two duplicate alias records, leaving 85 distinct records. New entries cover:
+This pass added 34 source records to the existing database and removed two duplicate alias records, leaving 87 distinct records. New entries cover:
 - Spohn, Chein, Lagrange, and Leech's derived-cuboid chain;
 - classical cuboid tables and generator records;
 - Colman's parameterization and Gaussian-integer papers;
@@ -126,3 +126,9 @@ A few bibliographic records remain leads rather than fully verified theorem sour
 - MacLeod, [2015 article](https://doi.org/10.3336/gm.50.2.02).
 
 This is a much deeper second pass through the classical and geometric citation chains, but not a mathematical proof or a claim that every old recreational, computational, and number-theoretic mention has been found. The next high-value pass is to mine the complete reference lists of Stoll–Testa, Leech, and the 2025 Tou article, and then read the newly identified primary papers against the current claims ledger.
+
+
+## Additional public research leads captured
+
+- The public [AMRAL Perfect Cuboid × PITC catalogue](https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/) indexes R01–R53 and related packages. Its own descriptions flag numerous Lean candidates as uncompiled or not kernel-passed, and report duplicated package files. It is a useful certificate/archive index, not a verified global proof.
+- A public Zenodo/Hexagon item attributed to Jonathan Reed claims a nonexistence proof. It is now recorded as an **unverified claimed proof**, not accepted as a theorem. In particular, numerical rank indications or nonzero residues do not by themselves certify Mordell–Weil rank zero. Any future audit must inspect the exact Lean axiom boundary and proof dependencies.
