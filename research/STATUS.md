@@ -6,6 +6,12 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
+## M-theorem consolidation (2026-12-10)
+
+The active M-claim database has been reduced from 54 component claims to 12 overarching theorem families, M-55–M-66. This is lossless consolidation: old IDs M-01–M-54 are assigned exactly once as legacy component aliases, and their original full records are archived in `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`. No supporting note or audit script was deleted or renamed. Read [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the unified prime-local architecture, theorem statements, scopes, non-results, and next questions.
+
+**Central structural chain:** physical six-atom support → torsion index/valuation/sign → sparse genus-five Kummer state → signed master Gaussian channels → E1 common content and two coprime square conditions. The F2 results form one observation/decoder system; the Gaussian triangle network glues physical and master coordinates. This consolidation does not prove E1 or solve the perfect-cuboid problem. The q_A channel selection is understood, while q_B/q_C residual square orientation remains open.
+
 ## Latest literature and organization update (2026-12-09)
 
 Added a stable architecture/preservation protocol (`RESEARCH_ARCHITECTURE.md`) without moving existing files. Added a literature supplement on Paulsen–West's three-Heron-angle congruent-number condition, Tou's elliptic parameterization of rational cuboids, and adjacent parallelepiped work by MacLeod, Sawyer–Reiter, and Sokolowsky et al. Five source records were added. Key next bridge: identify whether the Paulsen–West common congruent number equals our N and translate their rank-one exclusion into the three Beauville character classes. Keep rational cuboids, perfect cuboids, semi-perfect variants, and parallelepipeds separate.
