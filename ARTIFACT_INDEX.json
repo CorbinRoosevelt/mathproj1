@@ -412,8 +412,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "02fa18fc09178c709ac11d012703445469c3fb42",
-      "size_bytes": 84403
+      "blob_sha": "09f7351ea344f99608d143be8d233306a53236fb",
+      "size_bytes": 84509
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -636,8 +636,8 @@
     },
     {
       "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
-      "blob_sha": "f0be719bc340d32d004722b9d64352d0663bb141",
-      "size_bytes": 11089,
+      "blob_sha": "697a510dd5315ce534928adecfc0cfd203789f10",
+      "size_bytes": 11414,
       "kind": "research_note",
       "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
     },
