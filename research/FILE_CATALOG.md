@@ -176,3 +176,8 @@ No research note has been deleted in this cleanup. This preserves provenance and
 ## 2026-12-10: diagonal atom torsion-index completion
 
 - DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md — M-25; exact q_A/q_B/q_C-to-t_1/t_2/t_3 assignment, exclusion of the D-only prime-support stratum in the all-odd rank-two T branch, and complete support-to-index table when combined with M-23/M-24.
+
+
+## Literature crosslink: descent and symmetry
+
+See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the detailed primary-source crosswalk. In particular, Peschmann's delta_1,delta_2,delta_3 2-descent support rule is a candidate new incidence layer over the six physical gcd atoms; Sharipov's S3-multisymmetric equations motivate constructing all six permuted versions of the M-22 decoder. Both are research tasks, not established equivalences.
