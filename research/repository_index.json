@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ceda873a2d328c5687be8ddc9ea472c1f8c67126",
-  "count": 228,
+  "snapshot_commit": "64f780028b003f372e36826f8ba862a70cc2a341",
+  "count": 230,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "a226e2125a9a7ad4e7f68ab5d6dc7f14b6d82218",
-      "size_bytes": 24378,
+      "blob_sha": "f5f8e9b54c8f672569c29dbb0e3d5187633e17cf",
+      "size_bytes": 25128,
       "category": "structured_data"
     },
     {
@@ -185,8 +185,8 @@
     },
     {
       "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
-      "blob_sha": "e8388864d3931d40cb3f59e9f1f00cf16ca64f5c",
-      "size_bytes": 13054,
+      "blob_sha": "331724759f6ed7889712bda2ee8f4e5c371343fd",
+      "size_bytes": 13563,
       "category": "research_note"
     },
     {
@@ -395,8 +395,20 @@
     },
     {
       "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
-      "blob_sha": "8d298f46706e0c581a59edc18179e0bafc14acc1",
-      "size_bytes": 14626,
+      "blob_sha": "a23bd248ab87969863d6c724f159e20a0cf041ca",
+      "size_bytes": 15312,
+      "category": "research_note"
+    },
+    {
+      "path": "genus_five_star_k4_crosslink_audit.py",
+      "blob_sha": "e0a735f96e64f5d70918a525e217023b8bc0a7be",
+      "size_bytes": 1555,
+      "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+      "blob_sha": "419abf63328c58cd4bb715e38b3241e1f39b3393",
+      "size_bytes": 11121,
       "category": "research_note"
     },
     {
@@ -935,8 +947,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "51a85f367078286cc86d89d7b9f3b410af812096",
-      "size_bytes": 35175,
+      "blob_sha": "57fb994d8ed64a54f8f7d06f92cca1acfc7ea10f",
+      "size_bytes": 35801,
       "category": "research_note"
     },
     {
@@ -1001,8 +1013,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "c585dcd7c11c13fc79bf8a27256cb14cad72dae9",
-      "size_bytes": 44417,
+      "blob_sha": "dd56d7ef3fec86b13e79920b02588a027da0c30b",
+      "size_bytes": 44952,
       "category": "research_note"
     },
     {
@@ -1013,8 +1025,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "e79b839bfcd6da3061dc07971e5203f91e37d94e",
-      "size_bytes": 86624,
+      "blob_sha": "e17af55da11b463d1808f2a2c5c09cfd4bd337be",
+      "size_bytes": 87411,
       "category": "research_note"
     },
     {
@@ -1049,8 +1061,8 @@
     },
     {
       "path": "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
-      "blob_sha": "3baf1a2b1199452c48d28e730128bbf81a11d8c2",
-      "size_bytes": 7533,
+      "blob_sha": "108ff5c06978db8ef59ae2dbb78637507f0224ba",
+      "size_bytes": 8042,
       "category": "research_note"
     },
     {
