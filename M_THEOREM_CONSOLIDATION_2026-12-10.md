@@ -212,3 +212,6 @@ M-90 completes the five-factor genus-five geometry at the level of rational poin
 ## Component crosslink M-91 (2026-12-10)
 
 M-91 derives the affine gluing relation for the fifth elliptic factor's Kummer vector in terms of the other four quotient vectors and a fixed Euclid-triple offset. The combined 15-by-6 observation matrix remains rank 5 with the common all-six twist in its kernel. The fifth factor therefore does not resolve M-29's ambiguity, but supplies a concrete compatibility condition for any genuine five-factor descent. See FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+
+
+M-91 also composes the fifth-factor map with M-28's sparse local edge image: its rank-two linear part identifies opposite sum-K4 edges in pairs, while M-46's four-quotient map remains injective on the seven admissible local states. This is a deterministic coarsening, not new local discrimination.
