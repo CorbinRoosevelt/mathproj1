@@ -1988,3 +1988,24 @@ Consequences for rank-two Kummer bookkeeping:
 - every subset product condition can be rewritten as the complementary-subset condition using total class \([N]\).
 
 Literature comparison: Asiryan arXiv:2609.38650 §2 gives \(t_i,N\), yachi's QuarterCharacters/Beauville/CongruentCharacters files give the derived-triangle and gcd-squareclass inputs, and Peschmann/Stoll–Testa give the master/Beauville context. I searched the full Asiryan paper for \(t_1t_2t_3\) and inspected the relevant yachi files; the explicit product square-class statement and complement reformulation were not found stated there. This is a new explicit synthesis relative to those inspected sources, not an absolute-priority claim and not a cuboid exclusion. Full proof and limitations: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+
+### Physical form of the remaining all-odd T Kummer condition
+
+The identity
+\[
+1-\frac{U}{H+V}=\frac{2V}{H+U+V}
+\]
+on each derived right triangle gives
+\[
+\prod_i(1-t_i)=\frac{8A^2B^2C^2}{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
+\]
+Thus the all-three-odd T-target Kummer condition is equivalent to
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2.
+\]
+For primitive Euclid parameters \((m_i,n_i)\) of the three derived triangles, each factor \(H_i+U_i+V_i\) equals \(2K_i m_i(m_i+n_i)\). Since \(K_AK_BK_C\) is square, this is equivalently
+\[
+\prod_i m_i(m_i+n_i)\text{ is a square}.
+\]
+This puts the remaining Kummer condition directly into the three-triangle Euclid parameter system. The next open question is the cross-triangle gcd pattern of the six factors \(m_i,m_i+n_i\); no pairwise coprimality across triangles is assumed.
