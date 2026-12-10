@@ -526,3 +526,6 @@ For odd p|q_A∩N in the all-odd rank-two T branch, the Gaussian orientation sig
 ## Cross-branch genus-five/K4 bridge (2026-12-10)
 
 A new exact crosswalk identifies the genus-five master-fiber curve as the B-star cover of the physical cuboid K4: it is the common scaling of (A,B,E), (B,C,G), and (B,F,D), with atom normalizers (v,e,q_B). Its six elliptic-half linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum matrix appears in the half-Kummer map and as the linear part of the affine torsion-orientation map O2; the inputs remain distinct and the three O2 rows are mutually exclusive support strata. See `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` and its audit. This is an exact crosslink, not a new Selmer obstruction. It does not define Cipollini's full-five descent; the unresolved audit gate in the 968-fiber branch remains open.
+
+
+M-88 is registered as a component crosslink inside the existing genus-five/Kummer and K4/Gaussian families, not as an eighth overarching theorem family. The claims registry and ledger record its scope and explicit non-results.
