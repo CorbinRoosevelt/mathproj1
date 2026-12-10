@@ -1534,4 +1534,10 @@ A Vojta model was also identified. In weighted projective coordinates \((x:y:z:A
 \]
 This is a positive canonical-class calculation for the full scheme, but the scheme is reducible: it contains the two-dimensional degenerate component \(S=0,\kappa=m\), with \(A\) free, since \(R-m^2=S(x^2y^2-x^2z^2-y^2z^2)\). The cuboid branch lies on residual component(s) with \(m-\kappa\ne0\). To use Vojta, compute their normalization and conductor, then show the resulting log-canonical divisor is big. At every actual cuboid point, the Jacobian minor in the \(A,\kappa\) columns is \(-4A\kappa(m-\kappa)\ne0\), so the branch variety is smooth there.
 
+On the intersection with the degenerate component, the residual relation \(F_3=A^2Q-m(m+\kappa)=0\) gives \(S=0,\kappa=m,A^2Q=2m^2\). On \(z\ne0\), setting \(u=x/z,v=y/z,a=A/z\) gives \(u^2+v^2=1\), \(a^2(1-u^2v^2)=2u^2v^2\). The standard conic parameterization yields the genus-three hyperelliptic model
+\[
+W^2=2(t^4-2t^3+2t^2+2t+1)(t^4+2t^3+2t^2-2t+1).
+\]
+The quartic factors are coprime and each has discriminant \(2304\), so the degree-eight polynomial is squarefree. Faltings therefore gives finitely many rational points on this candidate intersection curve. Equality with the full conductor remains to be checked; other exceptional curves on the residual surface are uncontrolled.
+
 **Next target:** saturate \((F_1,F_2)\) by \(m-\kappa\) (and the other cuboid-open factors as needed), identify the residual projective component(s), compute their normalization and conductor, resolve the boundary, and determine whether the resulting log-canonical divisor is big. Then apply Vojta and analyze every exceptional curve. In parallel, seek radical upper bounds for the two abc inequalities from the four master-tuple gcd factors. Full derivation and caveats are in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md.
