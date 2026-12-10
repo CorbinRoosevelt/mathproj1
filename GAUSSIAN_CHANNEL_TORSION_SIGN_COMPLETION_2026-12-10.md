@@ -126,3 +126,8 @@ This gives a useful design rule for future searches: do not try to infer the tor
 ## M-43 root-of-minus-one interpretation
 
 For every odd p|q_A, M-43 shows p≡1 mod 4 and identifies E/C and B/C as roots of -1 modulo p. The orientation bit E/B records their relative choice; combined with F/C it is precisely the torsion/Gaussian-channel sign in M-42. Thus M-42's signed Gaussian channel has a concrete primitive-triangle root interpretation, while both signs remain possible. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44: the signed channel chooses an E1 square side
+
+M-44 identifies the exact common divisor of the two Brahmagupta factors as q_Bq_C and shows E1 requires both coprime quotients to be squares. The M-42 Gaussian-channel bit now has a global square-side meaning: rho=-1 places q_A primes in G_+^2|R, while rho=+1 places them in G_-^2|L. Both square sides are required, so this is an allocation theorem, not a sign obstruction. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
