@@ -249,7 +249,7 @@ The formulas t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD) imply that 
 
 ## Ordinary-edge valuation leader theorem (M-24)
 
-For an odd prime p in one of u=(A,C), v=(A,B), e=(B,C), the endpoint valuations are unequal whenever p|N. The larger-valuation endpoint among A,B,C determines the unique nonunit torsion parameter: A↦t1, B↦t2, C↦t3. The proof treats cancellation in the equal-valuation denominator explicitly; cancellation only increases the valuation of the already selected parameter. See [ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md](ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md) (M-24).
+For an odd prime p in one of u=(A,C), v=(A,B), e=(B,C), the endpoint valuations are unequal whenever p|N. The larger-valuation endpoint among A,B,C determines the unique nonunit torsion parameter: A↦t1, B↦t2, C↦t3. The corrected valuation-pair argument shows that the selected parameter has exact magnitude equal to the endpoint valuation gap; its sign can be either positive or negative depending on which of the sum/difference factors carries the high valuation. See M-32 for the full support-stratum magnitude theorem. See [ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md](ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md) (M-24).
 
 This completes the atom-to-index lookup on the three ordinary-edge atoms, but not on q_A,q_B,q_C or the D-only/no-atom stratum. It is valid as an all-three-odd rank-two Kummer-T index statement; the local valuation inequalities themselves are elementary cuboid identities.
 
@@ -272,3 +272,8 @@ The F2 decoder identifies the six-atom support; M-24 uses the valuation leader o
 ## Genus-five Kummer crosslink (M-26)
 
 The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). The three pairwise split elliptic quotients and the fourth three-factor quotient carry four explicit points that are all doubles; their Kummer images are trivial and their halves are correlated. M-25's \(N_i\)-partition becomes \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The atom-divisor pullback to the four elliptic halves remains open. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
+
+
+## Exact magnitude/sign correction (M-32)
+
+The earlier M-24 proof's assertion that the selected ordinary-edge torsion valuation is always positive was too strong: cancellation in the selected sum can make its valuation the larger member of the pair. The corrected statement is that its absolute value is exactly the endpoint valuation gap, while its sign is selected by the sum-versus-difference factor. M-32 extends the exact-magnitude rule to diagonal atoms and singleton A/B/C supports. This correction does not alter the unique-index table or the sign-to-Delta rule in Sections 2–3.
