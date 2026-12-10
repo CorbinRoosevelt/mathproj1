@@ -42,3 +42,8 @@ A second, broader search covered the Sharipov polynomial conjectures, prime-powe
 ## Additional archive and rank-curve leads
 
 The expanded audit now includes the separate AMRAL PC–NTC line (64 rounds), Asiryan's 54/76 factor-pattern theorem for Sharipov's third polynomial, and the corrected Paulsen–West rank≥2 obstruction. See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§15–17, and [RESEARCH_HANDOFF_2026-12-09.md](RESEARCH_HANDOFF_2026-12-09.md), §§33–34.
+
+
+## Cross-branch genus-five / K4 synthesis
+
+The master-tuple branch now records the exact identification of Cipollini's genus-five curve as the physical B-star cover, the (v,e,q_B) Gaussian-triangle interface, the second K4 of six Kummer sums, and the repeated rank-two three-bit matrix in Kummer and torsion-orientation maps: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. The crosswalk is a structural synthesis only; the bounded 968-fiber claim and the unrestricted perfect-cuboid conjecture retain their separate scopes.
