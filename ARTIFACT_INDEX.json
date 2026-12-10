@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "203023e898b8188da1e9eae7b0bc997cee22b32c",
+  "snapshot_commit": "c7f9d7d63514b687548cba604b6db0b6895a7c10",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 86,
+  "count": 87,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -85,6 +85,13 @@
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
       "kind": "verification_script"
+    },
+    {
+      "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
+      "blob_sha": "06bb16257b937c78a2d10a5aff8fb3cd04ea1c03",
+      "size_bytes": 13903,
+      "kind": "research_note",
+      "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
     },
     {
       "path": "E_Z94_93_adversary_setseed20260908.m",
