@@ -96,3 +96,8 @@ The following are method references, not direct perfect-cuboid results:
 The sweep queried arXiv, journal and institutional repositories, historical bibliography citations, and GitHub formalization/search projects. It followed the references in Top–Yui's 2008 survey and cross-checked current arXiv identifiers for the major 2026 preprints. The structured source registry now has 53 records and labels peer-reviewed articles, preprints, theses, formalization repositories, computational packages, and unverified leads separately.
 
 This is deliberately a **living bibliography**, not a claim of exhaustive coverage of every paper ever mentioning Euler bricks. Several older primary texts and unpublished items (especially Beukers–van Geemen and van Luijk's thesis) remain to be obtained and read directly. The next literature pass should mine the full reference lists of Leech, Tou, Stoll–Testa, and the Peschmann/Cipollini papers, and search MathSciNet/ zbMATH citation chains for uncatalogued papers. Every imported theorem must be checked against its original statement and hypotheses.
+
+
+## Second-wave source supplement
+
+The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The canonical registry now contains 85 distinct source records.
