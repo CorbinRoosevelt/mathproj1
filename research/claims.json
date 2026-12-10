@@ -1029,7 +1029,7 @@
   "consolidation": {
     "active_M_claims": "M-75 through M-81",
     "active_M_count": 7,
-    "prior_family_archive": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
+    "prior_family_archive": "archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json",
     "intermediate_family_archive": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
     "original_component_archive": "archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json",
     "consolidation_note": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
