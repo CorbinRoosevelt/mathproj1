@@ -76,3 +76,8 @@ Equivalently, none of x² ± xy + y² and x² + y², or their analogues for the 
   slots at once. A rank argument might show that the vectors (B_{1,χω^m})_χ cannot lie in a fixed hyperplane for
   more than about i_{total} values of m. This is the next concrete target.
 - The obstacle for large d is unchanged: when d is about p there are about p characters and no compression.
+
+
+## Cross-branch scope boundary
+
+This repository also contains a separate perfect-cuboid research stream. The two lines share broad tools (Kummer theory, character decompositions, local congruences, and class-group methods), but their arithmetic objects and proof obligations differ. No theorem transfer is established. The branch-by-branch scope audit is here: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/BRANCH_REFRESH_AUDIT_2026-12-10.md. This note's small-order exclusion remains conditional on the unresolved Parseval derivation and asymptotic positivity proof described above.
