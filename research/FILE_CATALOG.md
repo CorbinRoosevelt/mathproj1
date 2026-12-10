@@ -187,3 +187,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `s3_equivariant_atom_decoder_audit.py` — exhaustive rank/injectivity check for all six (S_3)-translates of the M-22 minimal six-observation matrix (384 cases).
 - `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` — primary-source literature analysis and cross-program research plan.
+
+
+## Genus-five / Kummer literature crosswalk
+- GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md — exact master-tuple-to-Cipollini genus-five coordinate map, four split elliptic quotient points and explicit correlated halves, Kummer-triviality, M-25 prime-partition translation, bounded 2,040-fiber literature frontier, and the unverified companion-package height-tail audit gap.
