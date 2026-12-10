@@ -238,3 +238,5 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 
 
 - [THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md](THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md) — organizes the three derived-triangle gcd normalizers as complementary four-cycles of the physical K4; their pairwise gcds recover the three omitted perfect matchings. Includes an exact 729-pattern audit.
+
+- [Three-triangle torsion star code](THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md) — composes the complete T-branch prime-to-index map with all three primitive matching triangles: the selected torsion index is exactly a common-vertex star across their six normalized legs; audited by `three_triangle_torsion_star_audit.py`.
