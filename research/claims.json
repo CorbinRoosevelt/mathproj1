@@ -1260,6 +1260,28 @@
         "Branch-specific; no extension to O-targets or rank three.",
         "This is a necessary divisibility condition, not a global perfect-cuboid obstruction."
       ]
+    },
+    {
+      "id": "M-26",
+      "statement": "For the standard Peschmann master tuple of a primitive Euler brick, Cipollini's genus-five coordinates are exactly (tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A), and M-25's N_i edge support translates to N_1|U_1U/g, N_2|V_1U/g, N_3|U_1V/g.",
+      "status": "hand_proof_in_scope",
+      "scope": "Primitive Euler-brick master-tuple coordinates; necessary map to Cipollini's genus-five curve; M-25 branch-specific N_i refinement",
+      "evidence": "Direct substitution using A=U_1U/g, B=V_1U/g, C=U_1V/g, E=W_1U/g, sqrt(M)=gG and sqrt(F_master)=gD; physical Pythagorean equations",
+      "depends_on": [
+        "G-02",
+        "M-25"
+      ],
+      "source_files": [
+        "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+        "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not prove a converse map from every rational genus-five point to a primitive perfect cuboid without checking exceptional/degenerate loci.",
+        "Does not pull back the six atom divisors to the four elliptic halves or derive a new local obstruction.",
+        "Cipollini's 2,040-fiber result is bounded to m<=100; its p-adic height-tail proof and package have not been independently audited here.",
+        "No global perfect-cuboid obstruction."
+      ]
     }
   ]
 }
