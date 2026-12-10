@@ -7,7 +7,7 @@
 
 This sweep adds two useful external frameworks:
 
-1. **Wongpradit–Sangwisut (2023), “The group of primitive Pythagorean triples over Gaussian integers.”** Its Theorems 9 and 12 put primitive Gaussian Pythagorean triples into a free abelian group, with one generator for each odd Gaussian-prime hypotenuse and independent orientation signs. Lemma 10 gives an exclusive conjugate/direct composition alternative modulo the square of an odd Gaussian prime. This is individual-triangle prior art and a natural language for the repository's Gaussian orientation bits; it is not a simultaneous compatibility theorem for the three cuboid body triangles.
+1. **Wongpradit–Sangwisut (2023), “The group of primitive Pythagorean triples over Gaussian integers.”** Its Theorems 9 and 12 put primitive Gaussian Pythagorean triples into a free abelian group, with one generator for each odd Gaussian-prime hypotenuse and independent orientation signs. Lemma 10 gives an exclusive conjugate/direct composition alternative modulo the square of an odd Gaussian prime. This is individual-triangle prior art; the general norm-one group construction is already in Zanardo–Zannier (1991), while the 2023 article supplies a specialized Gaussian treatment and local selector. Neither paper gives simultaneous compatibility for the three cuboid body triangles.
 2. **AMRAL crystallization papers (2026-11), three self-hosted version-0.1 preprints.** They recast the body diagonal as a common hypotenuse, enumerate its Gaussian-prime representations, and give a 2-adic valuation gate for the seven even-leg states when \(g=p^2q\). The p-power and \(pq\) exclusions are Korec's 1992 theorems, not new. Their \(p^2q\) analysis leaves 22 conjugation orbits open; it is a finite frontier, not an exclusion. A separate genus-two Chabauty result excludes only the fixed edge/body-diagonal ratio \(448:1073\). The \(g\le10^{12}\) search lies inside Matson's published odd-edge bound and is an independent recomputation, not a stronger bound.
 
 The new synthesis is a proposed **two-axis local architecture**: the repository's odd-prime physical-atom/weighted-star data and its signed Gaussian channels can be studied alongside the common-hypotenuse 2-adic representation states. These are distinct prime-local layers; no direct identification is asserted.
@@ -83,6 +83,34 @@ The right next object is a **coupled Gaussian generator matrix**: for each ratio
 Repository crosslinks: LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md, THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md, GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md, GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md, PRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
 
 ---
+
+
+### 1.5 Zanardo–Zannier (1991): the general norm-one group and class-group correction
+
+**Primary source:** P. Zanardo and U. Zannier, “The Group of Pythagorean Triples in Number Fields,” *Annali di Matematica Pura ed Applicata* (IV) 159 (1991), 81–88. Full eight-page primary article read: https://doi.org/10.1007/BF01766294
+
+This paper is the more general prior-art framework behind the Gaussian Pythagorean group. For a number field \(K\) with \(i\notin K\), ring of integers \(R\), and \(S=\mathcal O_{K(i)}\), it identifies equivalence classes of primitive Pythagorean triples with
+\[
+\operatorname{PPT}(R)\cong
+\{x\in K(i)^*:N_{K(i)/K}(x)=1\},
+\qquad
+(a,b,c)\longmapsto a/c+i\,b/c.
+\]
+Thus the Pythagorean group law is simply multiplication in the norm-one torus. The identity and inverse are inherited from multiplication and complex conjugation. This is exactly the conceptual origin of the 2023 Gaussian triple operation:
+\[
+(a+ib)(d+ie)/(cf)
+=(ad-be+i(ae+bd))/(cf).
+\]
+The group law itself is therefore not new to the 2023 paper.
+
+The 1991 paper goes further than the 2023 Gaussian specialization. It separates the integral-unit part \(G=\operatorname{PPT}(R)\cap S\) from the free part \(F\), and constructs a free basis from conjugate pairs of split prime ideals, subject to a relation in the ideal class group modulo ambiguous ideals (Theorem 3). If \(S\) is a UFD, the class-group obstruction disappears and the free part has a direct prime-generator description (Proposition 4). When \(S=R[i]\), the torsion subgroup is exactly \(\{1,-1,i,-i\}\) (Proposition 6). The rank of the integral-unit part is the number of complex places of \(K\), and \(G/G^*\) is a 2-torsion quotient described by ambiguous principal ideals (Propositions 7–8).
+
+For the repository's base field \(K=\mathbb Q\), \(S=\mathbb Z[i]\) is a PID/UFD, so the class-group correction vanishes and the norm-one Pythagorean group has a particularly simple free part indexed by split rational primes \(p\equiv1\pmod4\), together with the global unit torsion \(\{\pm1,\pm i\}\). This supplies a clean algebraic model for the prime-by-prime Gaussian allocation exponents in the six normalized cuboid triangles.
+
+**Important distinction for the repository:** the local sign \(\rho_i\) in M-42 is a conjugate-prime orientation/exponent-difference character at a split prime; it is not the global order-four unit torsion \(\{\pm1,\pm i\}\). The six-triangle shared-side equations couple the individual norm-one group elements, so their prime-generator exponents are not independent. The class-group term is trivial over \(\mathbb Q(i)\), but it would reappear in any attempted generalization to a non-UFD quadratic extension.
+
+This reading sharpens the priority statement: Zanardo–Zannier already gives the norm-one group and general split-prime/class-group architecture; Wongpradit–Sangwisut gives a later explicit Gaussian treatment, including its Lemma 10 local selector and a concrete prime-generator basis. The repository's added work is the cuboid-specific six-triangle coupling, the physical \(q_B/q_C\) translation of the local selector, and its connection to torsion/E1/Kummer data—not the existence of a group law on primitive Gaussian Pythagorean triples.
+
 
 ## 2. Korec (1992): the common-hypotenuse Gaussian allocation is exact prior art
 
