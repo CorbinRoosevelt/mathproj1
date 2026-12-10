@@ -333,3 +333,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Deep classical literature review (2026-12-10)
 - `LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md` — detailed source review of Leech 1977/erratum, Bremner 1988, van Luijk 2000, Korec 1983, and Korec 1984; includes exact scope distinctions, p-adic prior art, the 1984 formula-error warning, and revised M-75–M-81 novelty boundaries.
+
+## Further literature review (2026-12-10)
+- `LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md` — S3/multisymmetric factor equations, Sharipov's polynomial conjectures, BPC squarefree-part/elliptic rank methods, and provisional AMRAL Gaussian-orbit/search/fixed-slice preprints; includes revised novelty boundaries for M-75–M-81.
+
