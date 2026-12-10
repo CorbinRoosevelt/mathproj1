@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "67047c17508c35d945cfeaadb2b9e50bd47d5f57",
-  "tree_sha": "54e5ac9d291e16f56ba731a1f04c45fd138b97df",
+  "snapshot_commit": "c1a11cf1c311dee63a4c684ed0698aa9add5725f",
+  "tree_sha": "3019e1912edae7c96a84d17b27ccb833d502b0ae",
   "file_count": 105,
   "description": "Complete inventory of all tracked files at snapshot_commit. This file excludes itself; artifact-specific inventory is ARTIFACT_INDEX.json.",
   "entries": [
@@ -524,8 +524,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f6e70d539dd645179beefafbaf7f7f02af7a936a",
-      "size_bytes": 7423,
+      "blob_sha": "b727643e6b128a73f5219b6e00b7d4fa59cd28a9",
+      "size_bytes": 11015,
       "category": "canonical_knowledge_base"
     },
     {
