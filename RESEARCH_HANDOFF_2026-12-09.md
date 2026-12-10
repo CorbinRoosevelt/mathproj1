@@ -1762,3 +1762,6 @@ X^3-\bigl(1+Nr^2(W^2+1)\bigr)X^2
 +\bigl(W^2-Nr^2(W^2+1)\bigr)X-W^2.
 \]
 This is an exact Markov-Hurwitz-type reformulation. The cubic surface and square product alone have rational examples; the extra hyperbola, q-squareclass, and coordinatewise square conditions are essential. No Vieta-jumping descent has been found. Full derivation in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md, §8.
+
+
+**§77 clarification:** the coordinatewise identities \([1-t_i^2]=[t_jt_k]\) are not independent extra restrictions. Since \(q=Nr^2\), they follow directly from \(N\eta_i^2=t_i(1-t_i^2)\), with \((1-t_i^2)/(t_jt_k)=(\eta_i/r)^2\). In \(v_i=(1+t_i)/(1-t_i)\) coordinates they simply restate that \(x_i=Nv_i\) lies on \(E_N\). Retain them as a convenient form, not as an additional descent condition. The detailed audit is §9 of ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
