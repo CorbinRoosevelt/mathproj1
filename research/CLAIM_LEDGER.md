@@ -149,3 +149,11 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 
 **M-25 edge-factor corollary.** Let \(N_i\) be the product of odd primes \(p\mid N\) whose unique nonunit is \(t_i\). Then \(N_{\rm odd}=N_1N_2N_3\), the \(N_i\) are pairwise coprime, and \(N_1\mid A,\ N_2\mid B,\ N_3\mid C\). This follows from the complete support-to-index table in DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## M-26 — master-tuple/genus-five coordinate crosswalk
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-26 | Cipollini's genus-five coordinates are exactly \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\); M-25's prime partition translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). | Direct algebraic substitution in the standard master tuple | Proved coordinate identity in the master-tuple domain | Does not pull back atom divisors to the four elliptic halves; no new global obstruction |
+
