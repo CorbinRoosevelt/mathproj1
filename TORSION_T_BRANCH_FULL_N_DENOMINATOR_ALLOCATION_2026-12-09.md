@@ -1,0 +1,116 @@
+# Full prime allocation in the all-odd Kummer-T branch
+
+**Date:** 2026-12-09  
+**Branch:** research/internet-update-2026-12-09  
+**Status:** proved local strengthening and denominator bound; not a cuboid nonexistence result.
+
+## 1. Hypotheses
+
+Let N be positive squarefree and suppose
+[
+N\eta_i^2=t_i(1-t_i^2),\qquad 0<t_i<1,
+]
+[
+t_1t_2+t_1t_3+t_2t_3=1.
+]
+Assume the all-odd rank-two Kummer relation has target T=(N,0). The corrected Kummer calculation and the product of the three curve equations give
+[
+q:=t_1t_2t_3,\qquad [q]=[N],\qquad
+A:=\prod_i(1+t_i)\in\mathbb Q^{*2},\qquad
+B:=\prod_i(1-t_i)\in\mathbb Q^{*2}.
+]
+Only A being a square is needed for the prime-allocation theorem below.
+
+## 2. Strengthened local allocation theorem
+
+**Theorem.** For every prime p dividing N, exactly one of
+[
+v_p(t_1),\quad v_p(t_2),\quad v_p(t_3)
+]
+is nonzero. That nonzero valuation is odd. The other two coordinates are p-adic units.
+
+This strengthens the earlier denominator-allocation result, which obtained the exactly-one conclusion only for p=2 or p congruent to 3 modulo 4, by using the additional square condition A in the all-odd Kummer-T branch.
+
+**Proof.** Fix p dividing N, and write e_i=v_p(t_i). Since v_p(N)=1, the individual curve equations imply
+[
+e_i+v_p(1-t_i^2)-1\equiv0\pmod2.
+]
+If e_i>0, then v_p(1-t_i^2)=0, so e_i is odd. If e_i<0, then v_p(1-t_i^2)=2e_i, so 3e_i-1 is even and e_i is odd. If e_i=0, no parity assertion about e_i is needed.
+
+The condition q/N in Q-squares gives
+[
+e_1+e_2+e_3\equiv1\pmod2. \tag{1}
+]
+Thus the number of nonzero e_i is odd: it is either one or three.
+
+We show that all three cannot be nonzero. There are four sign patterns.
+
+- If all three e_i>0, all three terms t_it_j have positive valuation, contradicting their sum being 1.
+- If exactly two valuations are negative, say e_1,e_2<0<e_3, then e_1+e_2 is strictly smaller than both e_1+e_3 and e_2+e_3. Thus t_1t_2 is the unique term of least valuation in the compatibility sum, impossible.
+- If exactly one valuation is negative, say e_1<0<e_2,e_3, then v_p(1+t_1)=e_1, while 1+t_2 and 1+t_3 are units. Hence v_p(A)=e_1, which is odd, contradicting that A is a square.
+- If all three valuations are negative, then v_p(A)=e_1+e_2+e_3, a sum of three odd integers and therefore odd. This again contradicts that A is a square.
+
+So at least one e_i is zero. In view of (1), the number of nonzero valuations is odd and cannot be three; it must be exactly one. Its valuation is odd by the individual curve equation. (square)
+
+## 3. Sign allocation and a denominator product bound for the full N
+
+Write each parameter in lowest terms:
+[
+t_i=\frac{a_i}{b_i},\qquad 0<a_i<b_i,\qquad \gcd(a_i,b_i)=1.
+]
+For {i,j,k}={1,2,3}, define
+[
+D_i=b_jb_k-a_ja_k,\qquad
+S_i=b_jb_k+a_ja_k.
+]
+Then D_i,S_i are positive integers and
+[
+D_iS_i=(b_jb_k)^2-(a_ja_k)^2<(b_jb_k)^2.
+]
+
+**Theorem.** In the all-odd Kummer-T branch,
+[
+N\mid\prod_{i=1}^3D_iS_i
+=\prod_{i=1}^3\bigl((b_jb_k)^2-(a_ja_k)^2\bigr).
+]
+Consequently, with H=b_1b_2b_3,
+[
+N<H^4,\qquad H>N^{1/4}.
+]
+
+**Proof.** Fix p dividing N, and let i be the unique index with e_i=v_p(t_i) nonzero. The other two coordinates t_j,t_k are p-adic units. Their individual curve equations give
+[
+v_p(1-t_j^2)>0,\qquad v_p(1-t_k^2)>0.
+]
+For odd p, this means t_j,t_k are congruent to plus or minus 1 modulo p. For p=2, their reduced numerators and denominators are all odd.
+
+If e_i>0, compatibility gives
+[
+t_jt_k+t_i(t_j+t_k)=1,
+]
+hence t_jt_k is congruent to 1 modulo p. Therefore a_ja_k is congruent to b_jb_k modulo p, so p divides D_i. This argument also works at p=2, where both products are odd and their difference is even.
+
+If e_i<0 and p is odd, use
+[
+t_i(t_j+t_k)=1-t_jt_k.
+]
+The left side has negative valuation unless t_j+t_k is divisible by p. Since the right side is p-integral, it follows that t_j+t_k is congruent to zero modulo p. As t_j,t_k are each congruent to plus or minus 1, they have opposite signs, so t_jt_k is congruent to -1 modulo p. Thus p divides S_i. At p=2, both a_ja_k and b_jb_k are odd, so their sum is even and again 2 divides S_i.
+
+Every prime divisor of the squarefree integer N therefore divides at least one factor D_iS_i. This proves the divisibility. Finally,
+[
+\prod_iD_iS_i<\prod_i(b_jb_k)^2=(b_1b_2b_3)^4=H^4,
+]
+so N<H^4. (square)
+
+## 4. What changed and what did not
+
+The earlier note TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md gave
+[
+N_{\rm ns}\mid\prod_iD_iS_i,\qquad
+N_{\rm ns}=\prod_{\substack{p\mid N\\p=2\text{ or }p\equiv3\pmod4}}p.
+]
+The new argument uses the square condition A=product(1+t_i) to rule out the remaining three-nonzero-valuation pattern at primes p congruent to 1 modulo 4 as well. The divisibility therefore holds for all of N, not just N_ns.
+
+This is a genuine strengthening of the branch-specific denominator restriction. It is still not a global obstruction: the denominators b_i may grow, and H>N^{1/4} supplies no absolute upper bound on N. It does not eliminate the all-odd Kummer-T branch, the other rank-two parity patterns, or the rank-three case.
+
+No novelty or priority claim is made. The result is a direct valuation refinement of the existing Kummer-T and positive-coordinate identities.
