@@ -146,3 +146,7 @@ No research note has been deleted in this cleanup. This preserves provenance and
 
 ## Repository-wide second-generation crosslinks
 - SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md — cross-program graph, local-prime fingerprints, mathematical dependencies, script/data evidence edges, file-by-file topic routing, and prioritized open bridges.
+
+
+## Third-generation graph synthesis
+- `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md` — interprets the six physical gcd atoms as the six edges of (K_4); explains the incidence rank/kernel via cycle and cut spaces, the product-only selector as the star at (A), E1 completion via an edge of the opposite triangle, and formulates the weighted prime-to-half-angle colouring problem.
