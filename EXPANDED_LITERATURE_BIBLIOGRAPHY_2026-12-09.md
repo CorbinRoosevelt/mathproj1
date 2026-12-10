@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Registry:** `research/sources.json` (101 source records as of 2026-12-10)
+**Registry:** `research/sources.json` (106 source records as of 2026-12-10)
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
@@ -135,4 +135,16 @@ See `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` for the exact prop
 - **John Ramsden and Ruslan Sharipov, “Two and three descent for elliptic curves associated with perfect cuboids,” arXiv:1303.0765 (2013).** Primary 37-page manuscript read. Studies two parameter-dependent Mordell-curve families with 2-isogeny descent in the rational-2-torsion case and 3-descent otherwise. Its parameter \(N_0\) is unrelated notation to the repository's squarefree invariant \(N\); no exact master-tuple coordinate map is known. [arXiv](https://arxiv.org/abs/1303.0765).
 
 The detailed crosswalk is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md. It records the three Gaussian twist classes \(2\\xi,\\xi^2-1,\\xi^2+1\), their pairwise elliptic twists, the exact derived-triangle gcd products in the six physical atom coordinates, and the rank-two \(\\mathbb F_2\) character matrix. The global \(X(8)\) curve must not be conflated with Cipollini's genus-five master-tuple fibre curve.
+
+
+
+## 11. Picard modular congruence towers and the cuboid surface (2026-12-10)
+
+- **A. Muhammed Uludağ, “Covering Relations Between Ball-Quotient Orbifolds,” Math. Ann. 328 (2004), 503–523; arXiv:math/0304412.** Primary manuscript read. Constructs towers of ball-quotient orbifolds on \(\mathbb P^2\) and K3 surfaces. Its four-line/three-diagonal arrangement is the base orbifold used in the cuboid surface's Gaussian Picard modular presentation. [arXiv](https://arxiv.org/abs/math/0304412).
+- **Rolf-Peter Holzapfel and Maria Petkova, “An Octahedral Galois-Reflection Tower of Picard Modular Congruence Subgroups,” Progress in Mathematics 304 (2013), 377–401.** Primary PDF read. Over \(\mathbb Z[i]\), they construct the tower \(\Gamma(2)\triangleleft\Gamma'\triangleleft\Gamma(1-i)\triangleleft\Gamma\), with \(\Gamma/\Gamma(2)\cong\mathbb Z/2\times S_4\); the index-24 intermediate group \(\Gamma'\) is the Uludağ surface group. [DOI](https://doi.org/10.1007/978-3-0348-0487-5_11).
+- **Benjamin Bakker and Jacob Tsimerman, “The Kodaira dimension of complex hyperbolic manifolds with cusps,” Compositio Math. 154 (2018), 549–564, DOI 10.1112/S0010437X1700762X.** Primary PDF read. General cusp-volume, divisor positivity, and Kodaira-dimension results; a methodological citation in Sato's proof, not a direct cuboid classification theorem. [DOI](https://doi.org/10.1112/S0010437X1700762X).
+- **Ernst Kani, “Perfect Cuboids and the Box Variety,” CMS conference abstract (2014).** One-page abstract only; useful orientation, not a technical theorem source. [Abstract](https://www2.cms.math.ca/Reunions/hiver14/res/pdf/aag-ek.pdf).
+- **aomussi, perfect-cuboid-curves computational companion, tag v1.0.0 (commit 7270ef1).** Source-inspected README and scripts; not executed here. Appendix A.5 finite sweeps are consistency checks only and do not enter the proof. [Code](https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0).
+
+**Group-theoretic crosswalk.** Sato's index-24 subgroup \(\Gamma_P=\pi_2^{-1}(Z(G_2))\) is the same Gaussian Picard subgroup as Holzapfel–Petkova's \(\Gamma'=\langle\Gamma(2),\sigma_0\rangle\). Its index-64 level-four subgroup \(\Lambda\) has quotient \((\mathbb Z/2)^6\), matching the sign deck group of the cuboid surface. The full quotient of order 1536 has the same exact extension by \((\mathbb Z/2)^6\) and \(S_4\) as Stoll–Testa's full automorphism group. The detailed comparison and the caveat that Sato's uniformization remains unverified are in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
 
