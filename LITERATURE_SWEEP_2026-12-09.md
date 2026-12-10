@@ -232,6 +232,22 @@ Peschmann/Cipollini, AMRAL's \(448:1073\) slice and Ando's Prym family all show 
 
 **Action:** choose a parameterization where the fibre's genus-two quotient and its rank can be bounded uniformly, or show that the exceptional rank-jump locus is itself a curve/surface whose rational points are tractable. Never infer a generic-rank statement from finitely many good specializations.
 
+### Pattern E: prime-support restrictions and the E1 blocker should be unified
+
+Peschmann's blocker is a split prime \(p\equiv1\pmod4\) at which the two conjugate Gaussian valuations are unequal. yachi's support theorem constrains which of the seven cuboid lengths a prime may divide, and its edge theorem gives at least three distinct prime factors. The product-only work has a stronger exact support split, including a unitary divisor \(s\mid g\) and \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
+
+**Action:** pull every E1 blocker prime back through the master tuple and the physical cuboid lengths. Classify whether it is (i) a prime in \(g_0\), (ii) a prime supported on a pairwise gcd of the product-only triple, or (iii) a genuinely new split prime invisible to the current gcd factors. Peschmann's data says many higher-power factors are not visible in the three simple gcds; that residual population may be where a global argument is needed.
+
+### Pattern F: Plick's \(5\)-adic condition is a missing global support constraint
+
+Plick's theorem is stronger than merely saying that some length is divisible by \(5\): at least one of the seven lengths has \(v_5\ge2\), and among the other six either another has \(v_5\ge2\) or at least two have \(v_5\ge1\). Thus
+\[
+v_5(abcdefg)\ge4.
+\]
+The proof is a short but nontrivial classification modulo \(125\), applied to the four square equations. The external yachi README still lists the older Leech product divisibility with \(5^3\), so this sharper theorem does not appear to be formalized in that library snapshot.
+
+**Action:** translate the complete Plick residue alternatives into (i) the product-only \(h,r,s,t\) valuation system, (ii) the master-tuple \(d_{\pm\pm}\) and E1 factors, and (iii) the common-hypotenuse state variables. In the \(p^2q\) branch, split \(5\mid g\) from \(5\nmid g\); if \(5\nmid g\), the 5-adic valuations of the six integer legs can be read from their normalized rational states. This is a potential local gate on the 15 remaining orbits, but no orbit is closed by Plick's theorem alone.
+
 ### Pattern G: the divisor-form surface may be a useful independent global model
 
 The yachi Lean theorem is an exact equivalence, not a heuristic parametrization. In the variables
@@ -245,22 +261,6 @@ x_1^2+x_2^2=x_3^2,\qquad y_i^2-x_i^2=4,\quad x_i,y_i\in\mathbb Q_{>0}.
 Equivalently, a perfect cuboid exists iff there is a positive rational Pythagorean triple \((x_1,x_2,x_3)\) for which all three \(x_i^2+4\) are rational squares. This packages the six cuboid square conditions into a single Pythagorean triple plus three conic-square conditions.
 
 **Action:** compare this model with the E1 primitive pair and the congruent-number curve. The \(x_i\) are rational differences \(r_i-r_i^{-1}\), not the E1 pair \((\xi,\eta)\) without an additional map. The product surface is a potentially useful target for \(2\)-adic/5-adic local analysis and for a conditional height argument, but the equivalence itself is not an obstruction.
-
-### Pattern F: Plick's \(5\)-adic condition is a missing global support constraint
-
-Plick's theorem is stronger than merely saying that some length is divisible by \(5\): at least one of the seven lengths has \(v_5\ge2\), and among the other six either another has \(v_5\ge2\) or at least two have \(v_5\ge1\). Thus
-\[
-v_5(abcdefg)\ge4.
-\]
-The proof is a short but nontrivial classification modulo \(125\), applied to the four square equations. The external yachi README still lists the older Leech product divisibility with \(5^3\), so this sharper theorem does not appear to be formalized in that library snapshot.
-
-**Action:** translate the complete Plick residue alternatives into (i) the product-only \(h,r,s,t\) valuation system, (ii) the master-tuple \(d_{\pm\pm}\) and E1 factors, and (iii) the common-hypotenuse state variables. In the \(p^2q\) branch, split \(5\mid g\) from \(5\nmid g\); if \(5\nmid g\), the 5-adic valuations of the six integer legs can be read from their normalized rational states. This is a potential local gate on the 15 remaining orbits, but no orbit is closed by Plick's theorem alone.
-
-### Pattern E: prime-support restrictions and the E1 blocker should be unified
-
-Peschmann's blocker is a split prime \(p\equiv1\pmod4\) at which the two conjugate Gaussian valuations are unequal. yachi's support theorem constrains which of the seven cuboid lengths a prime may divide, and its edge theorem gives at least three distinct prime factors. The product-only work has a stronger exact support split, including a unitary divisor \(s\mid g\) and \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
-
-**Action:** pull every E1 blocker prime back through the master tuple and the physical cuboid lengths. Classify whether it is (i) a prime in \(g_0\), (ii) a prime supported on a pairwise gcd of the product-only triple, or (iii) a genuinely new split prime invisible to the current gcd factors. Peschmann's data says many higher-power factors are not visible in the three simple gcds; that residual population may be where a global argument is needed.
 
 ## 3. What not to do
 
