@@ -64,3 +64,8 @@ This is a precise incidence statement between the original physical gcd graph an
 - It does not establish local Selmer incompatibility or global perfect-cuboid nonexistence.
 
 The next arithmetic question is whether the two-face Kummer pattern, together with the M-25 selected T-index and the sign of the relevant sum/difference factor, is compatible with the local Kummer images of all four elliptic curves simultaneously.
+
+
+## M-31 dual-K4 interpretation
+
+The two-face support rule is equivalently a single-edge state in the dual K4 on quotient vertices `(Q_UV,Q_UW,Q_VW,Q_Sigma)`. M-31 records the bijection from `v,e,q_A,q_B,q_C` and singleton-B support to its six dual edges. See `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md`.
