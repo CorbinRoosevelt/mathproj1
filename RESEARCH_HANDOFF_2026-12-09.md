@@ -1765,3 +1765,25 @@ This is an exact Markov-Hurwitz-type reformulation. The cubic surface and square
 
 
 **§77 clarification:** the coordinatewise identities \([1-t_i^2]=[t_jt_k]\) are not independent extra restrictions. Since \(q=Nr^2\), they follow directly from \(N\eta_i^2=t_i(1-t_i^2)\), with \((1-t_i^2)/(t_jt_k)=(\eta_i/r)^2\). In \(v_i=(1+t_i)/(1-t_i)\) coordinates they simply restate that \(x_i=Nv_i\) lies on \(E_N\). Retain them as a convenient form, not as an additional descent condition. The detailed audit is §9 of ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
+
+
+## §79. Scope correction and expansion across rank-two parity branches (2026-12-09)
+
+The all-odd T exact-one valuation conclusion is **not** a theorem about every cuboid. It applies to a specific primitive rank-two Kummer relation with odd-index set \(\{1,2,3\}\) and target \(T=(N,0)\). Correction to the immediately preceding user-facing wording: the all-odd T exact-one result was already established in the earlier repository file TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md; it was not newly discovered in the preceding turn.
+
+A new organized local audit across the rank-two parity cases is in RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md. In particular:
+- two-odd T also forces, for every p|N, exactly one nonzero valuation among all three t_i, and its index lies in the odd set;
+- one-odd T forces the selected t_i valuation positive; locally either it is the only nonzero valuation, or it equals a second positive valuation while the remaining coordinate has negative valuation;
+- one- and two-odd O cases retain local alternatives and are not eliminated here;
+- three-odd O was already excluded;
+- generated rank three is outside the primitive-relation/Kummer method.
+
+This expands the local method to more of the rank-two parity tree, but does not produce an all-cuboid valuation law.
+
+## §80. Asiryan's fixed-N theorem: borrowed method and independent geometry audit (2026-12-09)
+
+A full-text audit of Valery Asiryan, arXiv:2609.38650, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, confirms a much broader existing theorem: for every fixed squarefree cuboid invariant N, there are finitely many rational cuboid similarity classes with that N, with a theoretical bound exponential in rank. The set of N admitting any cuboid has relative density zero. Neither result proves nonexistence, finiteness of the total set over all N, or a global height bound.
+
+The method applies to all positive cuboids at fixed N, not just rank two: embed their three positive points in the compatibility surface S_N⊂E_N^3; use the real angle identity θ_1+θ_2+θ_3=π to exclude positive-dimensional real abelian cosets; then use Mordell–Lang and the fact each geometric coset contains at most one positive rational point. The quantitative version uses David–Nakamaye–Philippon; the weighted density step additionally uses Smith's twist-family rank statistics.
+
+The angle identity and the two cases of the no-coset proof were independently reconstructed in ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md. This is a proof-architecture audit and a borrowing of established literature, not a new theorem. Future work should target emptiness of the finite fibers or a global height/parameter bound, not reprove fixed-N finiteness.
