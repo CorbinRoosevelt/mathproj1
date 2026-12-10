@@ -288,7 +288,7 @@ Thus \(v_p(h_1)=v_p(v)\) at every x-only prime.
 
 **For p dividing y only.** The symmetric argument, using \(y(F+C)=A^2\) and \(y=u(m_0-n)^2\), gives \(v_p(h_1)=v_p(u)\).
 
-**For p dividing z only.** Since \(z(D+G)=A^2\), p divides A. As p divides neither x nor y, it divides neither u nor v, so it must divide g. It divides U1 and U2 but neither a-b nor \(m_0-n\), hence it divides a+b and \(m_0+n\). The valuations of these two sums are equal to \(v_p(g)\), so (v_p(d_{++})=v_p(g)). The one-coordinate valuation table then gives (v_p(h_1)le v_p(g)), hence (h_{1,z}mid d_{++}). Since these primes divide m, they lie in the m-supported part (q_0=d_{++}/\sigma).
+**For p dividing z only.** Since \(z(D+G)=A^2\), p divides A. As p divides neither x nor y, it divides neither u nor v, so it must divide g. It divides \(U_1\) and \(U_2\) but neither \(a-b\) nor \(m_0-n\), hence it divides \(a+b\) and \(m_0+n\). The valuations of these two sums are equal to \(v_p(g)\), so \(v_p(d_{++})=v_p(g)\). The one-coordinate valuation table then gives \(v_p(h_1)\le v_p(g)\), hence \(h_{1,z}\mid d_{++}\). Since these primes divide m, they lie in the m-supported part \(q_0=d_{++}/\sigma\).
 
 This proves the displayed factorization and, in particular, \(h_1\mid guv\). Since \(A=rs=guv\) and \(s=h_1s_0\), we obtain the corrected exact relation
 \[
