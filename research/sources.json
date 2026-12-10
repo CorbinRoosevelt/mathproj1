@@ -50,7 +50,7 @@
       "url": "https://arxiv.org/abs/2610.10643",
       "type": "preprint",
       "status": "external_theorem_reported",
-      "notes": "Three cuboid-associated points generate rank at least two. Primary-source full-text audit (arXiv:2610.10643v1): corrects a gap in Paulsen–West's rank-one argument (the 2-torsion translation swaps the two point sequences only at odd indices), supplies the missing even-index parity case using Ingram primitive divisors and a positivity lemma, and proves the three points of every positive cuboid configuration generate a subgroup of rank at least two. It explicitly identifies N=sf(abcg/2), Q1=(ag/(de+bc),2s/(de+bc)) and cyclic Q2,Q3 on D_N:N eta^2=t-t^3. With our A,B,C,D / E,F,G labels, the x-coordinates are exactly the repository's t_1,t_2,t_3."
+      "notes": "Unconditional subgroup-rank theorem: the three points of every positive cuboid configuration generate a subgroup of rank at least two, even if ambient E_N has larger rank. Primary-source proof audited: Paulsen-West 2-torsion sequence swap is valid only at odd indices; Asiryan resolves the remaining parity pattern by a Riemann-Roch positivity lemma (no signed sum of the three points equals S), division-polynomial leading terms, and Ingram primitive denominator prime at the maximal index, forcing an additive relation among indices that contradicts positivity. Exact map identifies these points with repository t_1,t_2,t_3. This excludes generated rank one, not rank >=2; our rank-two Kummer analysis is a refinement only when the generated subgroup has rank exactly two."
     },
     {
       "id": "SRC-ASI-FINITE",
