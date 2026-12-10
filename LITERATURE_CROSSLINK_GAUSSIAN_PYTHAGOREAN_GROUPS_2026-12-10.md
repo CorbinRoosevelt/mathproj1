@@ -6,7 +6,7 @@
 
 ## 1. Main result of the literature search
 
-The direct prior art is substantially stronger than the elementary Euclid-formula reference alone:
+The direct prior art is substantially stronger than the elementary Euclid-formula reference alone. Two additional integer-coordinate papers are especially decisive: Busenhart–Halbeisen–Hungerbühler–Riesen (2021) give an explicit Gaussian-prime subset formula for primitive sums of two squares, and Yekutieli (2023) gives a fixed-hypotenuse orientation parametrization via the rational unit circle.
 
 1. **Sexauer (1966), Kubota (1972), and Cross (1986)** establish the Gaussian/UFD parameterization and generation framework for Pythagorean triples. The 2012 paper below explicitly cites and uses these foundations.
 2. **Zanardo–Zannier (1991)** place groups of primitive Pythagorean triples over number fields in the multiplicative norm-one group of the quadratic extension \(K(i)/K\), and describe the free part using units and prime ideals/class groups.
@@ -32,7 +32,7 @@ for nonassociate Gaussian primes. Since \(\gcd(x,y)=1\), no odd Gaussian prime d
 \]
 up to a Gaussian unit. Equivalently, each split rational prime dividing the primitive hypotenuse contributes one binary orientation choice.
 
-This is the prime-by-prime orientation variable relevant to each normalized Gaussian integer in M-50. The proof is the standard UFD argument in \(\mathbb Z[i]\): \(\alpha\bar\alpha=h^2\), conjugation swaps \(\pi_p\) and \(\bar\pi_p\), and primitivity makes the two conjugate factors coprime away from the ramified prime \(1+i\), which cannot divide \(\alpha\) when \(h\) is odd and \(x,y\) have opposite parity.
+This is the prime-by-prime orientation variable relevant to each normalized Gaussian integer in M-50. The exact count and parametrization are not new: Busenhart–Halbeisen–Hungerbühler–Riesen (2021, Theorem 4 and Proposition 5) and Yekutieli (2023, Theorem 19 and Corollary 20) make the orientation choices explicit for a single primitive integer representation. The proof is the standard UFD argument in \(\mathbb Z[i]\): \(\alpha\bar\alpha=h^2\), conjugation swaps \(\pi_p\) and \(\bar\pi_p\), and primitivity makes the two conjugate factors coprime away from the ramified prime \(1+i\), which cannot divide \(\alpha\) when \(h\) is odd and \(x,y\) have opposite parity.
 
 **Important scope:** this is an individual-triangle statement. It does not say that the choices for two different triangles sharing a side are independent, nor that the q_B/q_C torsion characters \(\rho_2,\rho_3\) equal any one of these Gaussian orientation bits.
 
@@ -135,3 +135,46 @@ The literature suggests the right refinement of the open compatibility question:
 5. Use the \(1+i\) parity constraints and ordinary integer positivity/gcd conditions to search for a genuinely global gluing restriction. The 13-adic M-52 model shows that a simple odd-prime first-order identity is insufficient.
 
 No new claim number is assigned: this is a literature crosswalk and a derived dictionary, not a new theorem about the existence of perfect cuboids.
+
+
+## 9. Two direct integer-coordinate orientation papers
+
+### 9.1 Busenhart–Halbeisen–Hungerbühler–Riesen (2021)
+
+Chris Busenhart, Lorenz Halbeisen, Norbert Hungerbühler, and Oliver Riesen, “On primitive solutions of the Diophantine equation \(x^2+y^2=M\),” *Open Mathematics* 19(1) (2021), 863–868, DOI 10.1515/math-2021-0087.  
+Primary full text: https://www.degruyterbrill.com/document/doi/10.1515/math-2021-0087/html
+
+This is the most direct paper for the integer-coordinate prime-orientation statement. For distinct split rational primes \(p_\ell=\alpha_\ell\bar\alpha_\ell\) and
+\[
+M=\prod_{\ell=1}^{n}p_\ell^{k_\ell},
+\]
+Theorem 4 constructs a primitive representation by choosing, independently for each \(\ell\), either \(\alpha_\ell^{k_\ell}\) or \(\bar\alpha_\ell^{k_\ell}\), multiplying the choices, and taking real and imaginary parts. Proposition 5 proves that there are exactly \(2^{n-1}\) positive primitive unordered solutions when the prime factors are all \(1\bmod4\) and the exponent of 2 is at most one; otherwise there are no primitive solutions. The complement of a chosen subset conjugates the product and gives the same unordered pair, explaining the factor \(2^{n-1}\).
+
+For a primitive Pythagorean hypotenuse \(h\), apply this with \(M=h^2\): if \(h=\prod p_\ell^{e_\ell}\), then \(M=\prod p_\ell^{2e_\ell}\). The Gaussian factor at \(p_\ell\) is selected with exponent \(2e_\ell\), exactly as in the orientation lemma above.
+
+### 9.2 Yekutieli (2023)
+
+Amnon Yekutieli, “Pythagorean Triples, Complex Numbers, Abelian Groups and Prime Numbers,” *The American Mathematical Monthly* 130(4) (2023), 321–334, DOI 10.1080/00029890.2023.2176114.  
+Primary full text: https://www.tandfonline.com/doi/full/10.1080/00029890.2023.2176114
+
+Yekutieli encodes a normalized integer triple by the rational unit-circle point
+\[
+\zeta=\frac{a}{c}+i\frac{b}{c}\in G(\mathbb Q).
+\]
+Theorem 17 describes \(G(\mathbb Q)\) as its four-element unit subgroup times a free abelian group with one generator \(\zeta_p\) for each rational prime \(p\equiv1\bmod4\). Theorem 19 then gives an explicit bijection for normalized triples with a fixed hypotenuse
+\[
+c=\prod_{\ell=1}^{k}p_\ell^{n_\ell}:
+\]
+after fixing the sign of the first prime generator, the signs of the remaining \(k-1\) generators are independent. Corollary 20 gives exactly \(2^{k-1}\) normalized positive triples with hypotenuse \(c\), and none if a prime divisor of \(c\) is not \(1\bmod4\). The paper explicitly notes that Theorem 17 and Corollary 20 were already known, while the constructive fixed-hypotenuse parametrization in Theorem 19 appears to be new.
+
+This is an integer-coordinate formulation of the same split-prime orientation vector. Its independent signs are not a new cuboid compatibility theorem: the theorem concerns one hypotenuse at a time. In the M-50 network, the six hypotenuses differ and the six triangles share edge coordinates, so the cross-triangle equations remain additional constraints.
+
+## 10. Updated literature conclusion
+
+The fixed-hypotenuse orientation problem for a *single* primitive integer Pythagorean triangle is already completely understood. For each split prime \(p\) in its hypotenuse, one chooses one of the two conjugate Gaussian primes; choices are independent across distinct rational primes, with global conjugation/complement identifying the same positive unordered triangle. The number of normalized positive triangles is \(2^{\omega(h)-1}\).
+
+Accordingly, the genuinely open part of the repository's question is not “what are the Gaussian orientations of one triangle?” It is:
+
+> Which six orientation vectors, belonging to the six different normalized hypotenuses in M-50, can occur simultaneously when the six triangles share the physical legs \(A,B,C,E,F,G\) and the common space diagonal \(D\), and how do the q_B/q_C torsion characters constrain those vectors?
+
+The cited literature does not answer that coupled problem. This sharper formulation avoids rediscovering the fixed-hypotenuse classification and focuses future work on the shared-side compatibility equations.
