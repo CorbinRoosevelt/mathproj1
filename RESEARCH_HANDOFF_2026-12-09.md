@@ -1665,3 +1665,16 @@ Summing gives (sumho_qleq(E+L/2)cdot C=2N), hence (ggeq1). The equality case fo
 The external tagged repository README lists finite computations for the group and stabilizer data; it explicitly describes the A.5 sweeps as consistency checks not used in the proofs. There is no `prop41/` script suite. I have not run the complete `run_all.sh` in this pass.
 
 **Current status:** local Proposition 4.1 calculation: internally audited, no error found. Uniformization, cusp/toroidal area identity, and arithmetic stabilizer classification: still not independently verified. If the claimed classification is true, the user's standing Vojta hypothesis would imply conditional finiteness of rational perfect cuboids up to scaling, not nonexistence. See `EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md` for the complete audit and provenance references.
+
+
+## §74. Cusp normalization check and remaining finiteness barrier (2026-12-09)
+
+A further check of Sato Lemma 3.7 found a mismatch in its displayed cusp constants. From (u=exp(2pi x_e/sigma)) and (ho=-2operatorname{Re}x_e-|x_g|^2), the formulas should read
+[
+|dx_e|=rac{sigma}{2pi}|u|^{-1}|du|,
+qquad
+ho=-rac{sigma}{pi}log|u|-|v|^{2/m}.
+]
+The paper instead prints (2/pi) and (pi/2), respectively. Those printed constants are incompatible with the stated variable (sigma). This appears harmless for the Stokes argument: only (hoasymp|log|u||) is used to obtain (rpartial_rPhi=O(1/|log r|)), so the boundary term still vanishes. Record as a normalization correction, **not** as a fatal counterexample.
+
+Even if the external Theorems 1 and 2 are fully correct, Vojta/Bombieri–Lang yields only finitely many nondegenerate rational points on the cuboid surface. It does not rule out isolated rational points. Standard qualitative abc/Vojta as assumed here does not automatically give an effective height bound or show that this finite set is empty. The remaining decisive target is therefore an arithmetic exclusion of isolated nondegenerate rational points (or an effective height bound plus certified exhaustive check), not another unrestricted search. No fatal gap in Lemma 3.7 or Proposition 4.1 has been established in this pass. See the external lead note for the derivation.
