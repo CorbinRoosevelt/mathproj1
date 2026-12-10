@@ -749,6 +749,75 @@
       "source_ids": [
         "SRC-ANDO-CHABAUTY"
       ]
+    },
+    {
+      "id": "M-06",
+      "statement": "For a primitive Euler brick, the three opposite-edge/face-diagonal gcds q_A=gcd(A,G), q_B=gcd(B,F), q_C=gcd(C,E) are pairwise coprime and every prime dividing them is 1 mod 4. In a Peschmann master tuple q_A divides g while q_B and q_C are coprime to g; the three polynomial E1 normalization gcds are gq_A, gq_B, gq_C and have pairwise gcd exactly g. For a perfect cuboid q_A q_B q_C divides D.",
+      "status": "hand_proof_in_scope",
+      "scope": "all primitive Euler bricks for the gcd statements; perfect cuboids for the product-divides-D statement",
+      "evidence": "direct gcd and residue proof in CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md; exact census over 120 primitive Euler bricks with odd edge <=100000",
+      "depends_on": [
+        "G-02",
+        "G-03"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "cross_gcd_trident_census.py",
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "The lemma is hand-proved, not formalized in the local Lean project.",
+        "It is a structural constraint, not a contradiction or proof of E1."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1",
+        "SRC-ROBERTS",
+        "SRC-YACHI"
+      ]
+    },
+    {
+      "id": "M-07",
+      "statement": "For a primitive perfect cuboid with product-only coordinates x=E-B, y=F-C, z=D-G and odd edge A, the complementary gcds gcd(x,A^2/x), gcd(y,A^2/y), gcd(z,A^2/z) are pairwise-coprime factors v,u,q_A. Consequently, for every p|A, at most one of v_p(x),v_p(y),v_p(z) is strictly between 0 and 2v_p(A).",
+      "status": "hand_proof_in_scope",
+      "scope": "all primitive perfect cuboids",
+      "evidence": "direct proof from the three difference-of-squares factorizations and pairwise coprimality of gcd(A,B), gcd(A,C), gcd(A,G)",
+      "depends_on": [
+        "M-06",
+        "P-01"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
+      ],
+      "gaps": [
+        "The new valuation allocation has not yet been propagated through every existing h0/h1/r/s case.",
+        "The result does not rule out any complete cuboid class by itself."
+      ],
+      "source_ids": [
+        "SRC-KANTHARR",
+        "SRC-YACHI",
+        "SRC-SOLOVYOV-DIVISOR",
+        "SRC-PES-FIBERS"
+      ]
+    },
+    {
+      "id": "L-13",
+      "statement": "Solovyov's AX-136694 proof that Z=f1^2 f2^2+f1^2 f3^2-f2^2 f3^2 is always negative uses an invalid inequality: it asserts f2^2(f2^2-f1^2)>f1^2 f2^2, equivalent to f2^2>2f1^2, while its own bound gives f2^2<2f1^2. The claimed single-positive-root formula is not established as written.",
+      "status": "proof_gap_identified",
+      "scope": "Solovyov AX-136694 lines 157-164",
+      "evidence": "direct algebra audit; (81,99,121) gives an ordered odd triple with square radicand and Z=16867521>0",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "The gap invalidates the stated sign argument; an additional argument from the full cuboid equation might conceivably recover a sign restriction, but the manuscript does not provide it."
+      ],
+      "source_ids": [
+        "SRC-SOLOVYOV-DIVISOR"
+      ]
     }
   ]
 }
