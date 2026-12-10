@@ -6,7 +6,7 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
-## Executive summary
+## Latest literature-driven geometry update (2026-12-09)\n\nA new bibliography-mining pass added the Stoll–Testa Picard/Galois/K3/fibration results, the Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa low-genus curve bounds, the level-8 modular interpretation, and the Bremner/Colman/Narumiya–Shiga antecedents. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. The most actionable new geometric target is to compare our branch-count covers and rational pencils against Stoll–Testa's 11 genus-5 fibrations, 15 elliptic fibrations on the Euler-brick K3 quotient, and exceptional-divisor intersection bounds. The new sources are literature records, not new theorem claims.\n\n## Executive summary
 
 There are several independent reductions, but none currently closes the global problem.
 
