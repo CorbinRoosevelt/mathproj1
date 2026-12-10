@@ -112,3 +112,7 @@ The next genuine arithmetic target is to couple the **sign** of \(v_p(t_i)\) wit
 
 ## M-35 signed residue-character refinement
 The remaining sign variable is now an explicit local residue rho_i, the normalized leading-unit ratio of the two equal-valuation factors in the selected product-difference identity. rho_i factors into two hypotenuse/leg orientation signs; the six-edge genus-five parity matrix sees at most some of these through sum-edge divisibility and loses the full residue data. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md. This identifies the next weighted local-data target but does not give a global obstruction.
+
+
+## M-36 coupled 5-adic sign test
+The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
