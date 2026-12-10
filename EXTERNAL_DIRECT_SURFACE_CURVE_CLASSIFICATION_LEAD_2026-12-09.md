@@ -5,7 +5,7 @@ Working branch: `research/internet-update-2026-12-09`
 
 ## Why this matters
 
-A web search surfaced Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, manuscript identifier 2612.00964v1:
+A web search surfaced Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, PDF filename `2612.00964v1` (not an arXiv identifier):
 
 - PDF: https://hexagonmath.org/pdf/2612.00964v1
 - Source repository named by the manuscript: https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0
