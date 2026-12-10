@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "39932660a1ddfc6719cc12db497ad559ba6bd105",
-  "count": 171,
+  "snapshot_commit": "45ef6ab11a3369edae1eb0ebacc23025e117b2ca",
+  "count": 172,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -211,6 +211,12 @@
       "path": "E_Z94_93.txt",
       "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
       "size_bytes": 6950,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md",
+      "blob_sha": "672c6c9089bdef412b1f19958dd0bb40639017c9",
+      "size_bytes": 5639,
       "category": "research_note"
     },
     {
@@ -695,8 +701,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "39932660a1ddfc6719cc12db497ad559ba6bd105",
-      "size_bytes": 19368,
+      "blob_sha": "10e1d1d9197e32e5307acf72a828b5298506c7fa",
+      "size_bytes": 20164,
       "category": "governance"
     },
     {
@@ -737,14 +743,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "39196587060f392376d3f88fb94abb395421365d",
-      "size_bytes": 38401,
+      "blob_sha": "f06c0a47444a156e9b8bd41fa77edd61f042713a",
+      "size_bytes": 38945,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "ad8b14d4577aa5aa2feaf0fc80440e2cb66bcabd",
-      "size_bytes": 84657,
+      "blob_sha": "05318784c5ea4bfa066d64f2f07e8fd71a1ba6d5",
+      "size_bytes": 85567,
       "category": "structured_data"
     },
     {
@@ -761,8 +767,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "79638aa4e6d7205c54d56aefe0d56ee7cef666b3",
-      "size_bytes": 29240,
+      "blob_sha": "b66900f4cd7913ee55ddc00b4dc06506809e2bd9",
+      "size_bytes": 29586,
       "category": "research_note"
     },
     {
@@ -773,8 +779,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4d8d53c4f7fd62184e10de70f5087b80aca4a836",
-      "size_bytes": 50687,
+      "blob_sha": "dff12818dc250c052cffc7f1b37e4a25ddb49188",
+      "size_bytes": 51434,
       "category": "research_note"
     },
     {
