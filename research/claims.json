@@ -1714,6 +1714,24 @@
       "source_ids": [
         "SRC-PES-FIBERS"
       ]
+    },
+    {
+      "id": "M-45",
+      "statement": "E1 is equivalent to a coprime product-and-sum system H(r^2+s^2)=W1W2 and Hrs=2abmn, with the even parameter having 2-adic valuation 1+v2(abmn).",
+      "status": "hand_proof_in_scope",
+      "scope": "standard primitive opposite-parity master-tuple domain; H=q_B q_C",
+      "evidence": "Exact algebraic equivalence derived from M-44; gcd and parity arguments prove the coprime parameterization and 2-adic valuation.",
+      "source_files": [
+        "E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
+      ],
+      "gaps": [
+        "No contradiction is derived from the parameter system plus the Master-Hit quartic.",
+        "The elementary prime-allocation descent stalls after removing the exact common cross-content H."
+      ],
+      "source_ids": [
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
