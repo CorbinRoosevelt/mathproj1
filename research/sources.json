@@ -1065,6 +1065,26 @@
       "type": "peer_reviewed_article",
       "status": "primary_text_read_key_section_7",
       "notes": "Primary 28-page manuscript read, especially Section 7 on the Kummer surface of the rational cuboid problem. Constructs Picard-modular ball quotient models from the Gaussian CM elliptic curve E=C/Z[i] and the Kummer surface (E×E)/⟨−1⟩; gives congruence subgroup chains and identifies the Kummer surface as a compactified ball quotient. Its Section 7 states Γ/Γ(2) is the binary octahedral group 2O of order 48. This conflicts with Holzapfel–Petkova (2013) and Sato (2026), who compute Z/2×S4; these groups are nonisomorphic (one versus 19 involutions). Sato explicitly flags the 2004 description as incompatible with his lattice and does not use it. The discrepancy is unresolved at the level of exact kernel conventions and must be preserved, not silently reconciled."
+    },
+    {
+      "id": "SRC-KNS89",
+      "author": "Ryoichi Kobayashi, Shu Nakamura, and Fumio Sakai",
+      "title": "A Numerical Characterization of Ball Quotients for Normal Surfaces with Branch Loci",
+      "identifier": "Proceedings of the Japan Academy, Series A 65 (1989), 238–241; DOI 10.3792/pjaa.65.238",
+      "url": "https://doi.org/10.3792/pjaa.65.238",
+      "type": "peer_reviewed_note",
+      "status": "full_text_read",
+      "notes": "Full four-page primary note read. Develops log-canonical normal surface pairs with branch divisors, constructs complete negative Kähler–Einstein orbifold metrics, and proves a Miyaoka–Yau-type inequality; equality characterizes finite-volume complex 2-ball quotients. This is the foundational numerical criterion used in Sato's cuboid-surface uniformization argument, but it does not itself verify that Sato's specific pair satisfies the hypotheses or equality."
+    },
+    {
+      "id": "SRC-STOVER11",
+      "author": "Matthew Stover",
+      "title": "Volumes of Picard Modular Surfaces",
+      "identifier": "Proceedings of the American Mathematical Society 139 (2011), 3045–3056; arXiv:1005.4436; DOI 10.1090/S0002-9939-2011-10786-X",
+      "url": "https://arxiv.org/abs/1005.4436",
+      "type": "peer_reviewed_article",
+      "status": "full_text_read",
+      "notes": "Full 14-page primary paper read. In §5.3, the standard Gaussian Picard modular group Γ1=PU(2,1;Z[i]) is maximal and its orbifold Euler–Poincaré characteristic is 1/32. Its Hermitian form Hs=[[0,0,1],[0,1,0],[1,0,0]] is integrally equivalent to Sato's H0=diag(1,1,-1) via P=[[0,1,1],[1,-1,-1],[1,0,-1]], det(P)=1, P*HsP=H0. Thus the same base lattice has χ=1/32; combining with Sato's reported index [Γ1:Λ]=1536 gives χ(B²/Λ)=48, matching Sato's orbifold Euler number. This is an exact consistency check conditional on Sato's index/uniformization, not an independent proof of them."
     }
   ]
 }
