@@ -340,3 +340,8 @@ M-25 gives the prime support and unique torsion index; M-27 factors the half-poi
 ## M-29: fourth quotient completes, but does not enlarge, the Kummer map
 
 The fourth genus-five elliptic half `Q_Sigma` gives the missing triangle `(EG,ED,GD)` on the six-sum K4. Its three Kummer rows are explicit linear combinations of the first nine rows, so the full four-quotient `12×6` map remains rank 5 with common-twist kernel. This closes the face-incidence bookkeeping while leaving the arithmetic local-image comparison open. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+
+## M-30: the local two-face law
+
+M-28's atom-to-sum parity table and M-29's full four-quotient matrix imply that a nonzero local sum-edge bit is seen on exactly the two elliptic quotient faces containing that edge. This gives a compact physical-support-to-quotient-support law, including the diagonal-atom correspondence `q_A→GD`, `q_B→BD`, `q_C→ED`. The parity bit may vanish, and no local Selmer contradiction is claimed. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
