@@ -1137,7 +1137,7 @@
     },
     {
       "id": "M-20",
-      "statement": "Define opposite-edge square classes X=[u q_B], Y=[v q_C], Z=[e q_A] from the three opposite-edge pairs of K4. The derived-triangle gcd classes satisfy [K_A]=XY, [K_B]=YZ, [K_C]=XZ. The F2 map (x,y,z)->(x+y,y+z,x+z) has rank 2 and kernel <(1,1,1)>, so the Beauville character plane records the opposite-edge classes only modulo a common square-class twist.",
+      "statement": "Pair the six atoms into opposite-edge classes X=[u q_B], Y=[v q_C], Z=[e q_A]. Then [K_A]=XY, [K_B]=YZ, [K_C]=XZ. The F2 map (x,y,z)->(x+y,y+z,x+z) has rank 2 and kernel <(1,1,1)>; the total six-atom class L=[uve q_A q_B q_C]=XYZ fixes the common twist and recovers X=L[K_B], Y=L[K_C], Z=L[K_A].",
       "status": "hand_proof_in_scope",
       "scope": "square-class compression of the six physical gcd atoms and the three derived-triangle gcd/Beauville characters",
       "evidence": "direct substitution from the six-atom formulas and exact 3x3 F2 matrix calculation; no new computation or external formalization claimed",
@@ -1153,8 +1153,8 @@
         "ATOM_VISIBILITY_MATRIX_2026-12-09.md"
       ],
       "gaps": [
-        "The common twist is not identified by the derived-triangle characters alone.",
-        "No map from opposite-edge valuation data to the Kummer-T half-angle index i(p) or sign of v_p(t_i) is proved.",
+        "The derived-triangle characters alone forget the common twist; recovery uses the independent physical six-atom product class L.",
+        "No map from recovered opposite-edge valuation data to the Kummer-T half-angle index i(p) or sign of v_p(t_i) is proved.",
         "This is a structural reformulation and does not prove E1 or eliminate any cuboid case."
       ]
     }
