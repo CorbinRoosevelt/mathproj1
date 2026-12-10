@@ -23,7 +23,7 @@ The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sourc
 
 ## Recommended priority
 
-**Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to test whether the crossed-Pythagorean system in `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` plus the known master gcd factorization forces an impossible primitive parametrization. The result is not assumed true.
+**Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to combine the new exact split (g_0=\delta c), (c=\gcd(a^2+b^2,mn)) (all (c)-primes are (1\bmod4)), with the four signed gcd factors and product-only support split; then test whether the crossed-Pythagorean system forces an impossible primitive parametrization. The result is not assumed true.
 
 **Parallel independent target: continue the product-only normal form.** Use the corrected normalization in `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
 
