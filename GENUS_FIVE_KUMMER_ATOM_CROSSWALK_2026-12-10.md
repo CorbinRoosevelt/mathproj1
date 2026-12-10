@@ -215,3 +215,8 @@ The three pairwise elliptic halves have Kummer images that factor as pairwise pr
 ## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
 
 `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
+
+
+## M-29: the fourth elliptic quotient is the fourth sum-K4 face
+
+The explicit `Q_Sigma` half has Kummer factors `(E+G)(E+D)`, `(E+G)(G+D)`, `(E+D)(G+D)`. Thus the four elliptic quotients see all four triangular faces of the sum K4 on `{B,E,G,D}`. The fourth quotient adds no F2 rank: its three rows are combinations of the first nine and the full `12×6` map has rank 5 with common-twist kernel. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
