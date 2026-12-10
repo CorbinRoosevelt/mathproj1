@@ -313,30 +313,41 @@ For support, if \(p\mid\tau\), then p is a one-coordinate prime with \(v_p(\kapp
 
 For exponents at \(p^e\Vert q_0\), the local table above gives \(v_p(\tau)+v_p(h_{1,z})\le e\): if \(d>0,p\nmid z\), then \(v_p(\tau)=e\) and \(h_{1,z}\) is p-unit; if \(d>0,p\mid z\), both are p-units; if \(d=0\), the three cases \(b<c,b>c,b=c\) give respectively \(0+b\le e\), \(0+e=e\), and \((e-c)+c=e\). Hence \(\tau h_{1,z}\mid q_0\).
 
-Set \(q_1=q_0/(\tau h_{1,z})\). The factorization becomes
+Set
 \[
-\boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
-\left(\frac{v}{h_{1,x}}\right).}
+s^\sharp=s_0h_{1,z}=\frac{s}{h_{1,x}h_{1,y}}=\sigma\tau h_{1,z}.
 \]
-This is an exact positive-integer factorization of the square-root parameter r. The same local table proves
+Then \(s^\sharp\mid d_{++}=\sigma q_0\). In fact
+\[
+\boxed{s^\sharp=\gcd(s,d_{++}).}
+\]
+Prime by prime: outside m, \(\sigma\) is the full outside-m part of both s and d++; for \(p\mid m,d_{++}\), the local table gives \(v_p(s^\sharp)=\min(v_p(s),v_p(d_{++}))\); and for \(p\mid m,p\nmid d_{++}\), the x-only/y-only case analysis in §6 shows that the p-part of s is exactly canceled by \(h_{1,x}\) or \(h_{1,y}\), while two-coordinate primes have \(v_p(s)=0\) and z-only primes lie in d++.
+
+Define
+\[
+q_1=\frac{d_{++}}{s^\sharp}=\frac{q_0}{\tau h_{1,z}}.
+\]
+The same local table proves
 \[
 \boxed{q_1^2\mid z.}
 \]
 For \(d>0,p\mid z\), \(v_p(q_1)=e\) and \(v_p(z)=2M\ge2e\); for \(d>0,p\nmid z\), \(q_1\) is p-unit; for \(d=0\), the only nontrivial case is \(b<c\), where \(v_p(q_1)=e-b\) and \(v_p(z)=2e-b\ge2(e-b)\).
 
-Since \(g=\sigma d_0q_0\), \(s_0=\sigma\tau\), and \(q_0=\tau h_{1,z}q_1\),
+Since \(g=d_0d_{++}\),
 \[
-\frac{g}{s_0h_{1,z}}=d_0q_1.
+\frac{g}{s^\sharp}=d_0q_1.
 \]
-Also \(s_0h_{1,z}=s/(h_{1,x}h_{1,y})\). Combining \(d_0^2\mid xy\) and \(q_1^2\mid z\) gives the corrected square-divisor statement
+The exact factorization of r is
 \[
-\boxed{\frac{g h_{1,x}h_{1,y}}{s}\mid r,\qquad
-\left(\frac{g h_{1,x}h_{1,y}}{s}\right)^2
-=\left(\frac{g}{s_0h_{1,z}}\right)^2
-\mid \frac{m}{h}.}
+\boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
 \]
-This is the valid replacement for the withdrawn \((g/s)^2\mid m\) claim.
-
+Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected square-divisor statement
+\[
+\boxed{\frac{g}{\gcd(s,d_{++})}\mid r,\qquad
+\left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid\frac{m}{h}.}
+\]
+This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim.
 ## 7. Research status
 
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
