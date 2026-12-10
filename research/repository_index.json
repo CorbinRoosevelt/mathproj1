@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "9339963517a584434cf4d8ec6e70b89562505261",
-  "count": 175,
+  "count": 176,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -412,6 +412,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_CROSSLINK_KUMMER_TRANSLATION_AND_LOCAL_FACTORIZATION_2026-12-10.md",
+      "blob_sha": "b7cdcc3abad1f12df119947ab8e89a26a4b8bba2",
+      "size_bytes": 15159,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md",
       "blob_sha": "aff2fc10eb55498f5a1372609d724e0ba9f7a388",
       "size_bytes": 9199,
@@ -785,20 +791,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "692071a395532bdacbab6282c74bd7af0b1d5a0b",
-      "size_bytes": 30422,
+      "blob_sha": "a14c9bccc509d0b390bacd4fa67a53f65e164903",
+      "size_bytes": 31034,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "a9c0d86f073520b3e166783a9c79369bf2713781",
-      "size_bytes": 95051,
-      "category": "research_database"
+      "blob_sha": "4165a3364a98f52a5c8cab61c9a583dc4caca295",
+      "size_bytes": 97050,
+      "category": "research_note"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d1ae73e2f9e55bdda61b3e4ef37f9ea4325a65fd",
-      "size_bytes": 52988,
+      "blob_sha": "5486ba16ca0e4cd2ca68e533eb31d95090259ffc",
+      "size_bytes": 54105,
       "category": "research_note"
     },
     {
