@@ -1882,3 +1882,26 @@ The seven closed orbit representatives are:
 Both orientations under \(D\leftrightarrow E,\ F\leftrightarrow G\) have been checked. Thus 15 of the 22 remain. This is only the \(g=p^2q\) factorization slice and does not prove all \(p^2q\) body diagonals impossible.
 
 The exact identities, quartic birational map, and finite-field counts are checked by verify_p2q_discriminant_obstructions.py; it passes 14 closure/conjugate discriminant checks and verifies all 22 frontier representatives. The hand 2-isogeny descent is in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md. Repository status, claim ledger, dependency map, computation status, source registry, and indexes were updated. Next target: the 15 remaining discriminant classes, especially the two sextic families and the remaining quartic products. Keep the Peschmann E1 master-tuple route as the primary global target.
+
+
+### §83 literature sweep and E1 gcd normalization update
+
+A fresh literature-first sweep is recorded in \`LITERATURE_SWEEP_2026-12-09.md\`. The source registry now has 31 records and the claim database has 38 entries. New entries include:
+- Asiryan's third-polynomial paper, correctly identified as arXiv:2611.10012 (the former registry ID 2611.01009 was wrong); its \(2\)-adic factorization normal form excludes 54/76 nontrivial complete-factorization degree patterns, leaving 22, but does not exclude rational roots.
+- Weilun Da's unreviewed Gaussian criterion \(N(t),N(t^2-1),N(t^2+1)\in\mathbb Q^2\), a potential coordinate bridge to E1 and the product-only Gaussian formulation.
+- AMRAL's 448:1073 fixed-ratio genus-two/Mordell–Weil sieve/quadratic-Chabauty claim and its bounded \(g\le10^{12}\) search; both are explicitly limited in scope. The fixed-slice proof's p-adic series/subdivision were not independently recomputed by its proof-side reviewer.
+- Daiki Ando's genus-five-to-genus-two Prym/Chabauty repository; its finite integer parameter range may be useful, but its generic-rank inference from finitely many specializations is invalid as written.
+- yachi's formalized quarter-triangle Kummer route, 91 finite fiber certificates, and prime-support results.
+- Tou's rational-cuboid parameterization survey, Paulsen–West, Matson and Rathbun search sources.
+
+A new elementary E1 normalization identity was derived and proved. With \(\delta=\gcd(U_1,U_2)\) and \(c=\gcd(W_1,V_2)=\gcd(W_1,2mn)=\gcd(a^2+b^2,mn)\),
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=\delta c,\qquad \gcd(\delta,c)=1.
+\]
+Every prime dividing \(c\) is \(1\bmod4\). Therefore
+\[
+(\xi,\eta)=((W_1/c)(U_2/\delta),(U_1/\delta)(V_2/c)).
+\]
+The physical interpretation is \((\xi,\eta)=(d_{XY}/c,Z/c)\), the primitive legs of the space-diagonal triangle formed by one face diagonal and the opposite edge. This is a normalization/gcd refinement, not an E1 contradiction. The proof and 1,442,000-case exact regression are in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and \`verify_e1_gcd_factor_split.py\`.
+
+Canonical status, dependency map, claim ledger, computation status, file catalog, README, and source/claim JSON registries were updated. The global problem remains open; E1 remains conjectural. Next work is to combine \(c\)'s \(1\bmod4\) support with the four signed master gcd factors and the product-only support split, not to claim that the gcd identity itself closes E1.
