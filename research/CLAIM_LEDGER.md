@@ -375,3 +375,5 @@ Since p^h divides D, BC, and EF on either stratum, this yields
 \delta_p=\overline{(AD/p^h)/(BC/p^h)}.
 \]
 Thus lambda_p squared minus one is a quadratic residue. M-52's lambda_13=6 passes (6^2-1=9 mod 13), so this is a real compatibility restriction but not a side selector or obstruction. See E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md.
+
+The q_A/q_B/q_C diagonal-atom trichotomy is recorded in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`: q_A is exclusive and sign-selected (GD edge); q_B/q_C are common-content and composition-selected (BD/ED edges). Do not infer the q_A sign from its Kummer edge parity.
