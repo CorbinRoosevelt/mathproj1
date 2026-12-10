@@ -2,7 +2,7 @@
 
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
-## Governance and navigation
+## Repository-wide synthesis\n- `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.\n\n## Governance and navigation
 - `research/repository_index.json` — exact path/blob/size/category index for every tracked file in the indexed snapshot.
 - `research/sources.json` — structured literature and external-project registry.
 - `research/claims.json` — machine-readable claim ledger.
