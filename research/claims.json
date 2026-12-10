@@ -1020,10 +1020,10 @@
     },
     {
       "id": "M-79",
-      "statement": "The normalized master/E1 Gaussian integers are physical primitive triangle representations after division by exact atom gcds; the six physical atoms normalize the six face/body right triangles and their shared sides give a Gaussian gluing network. The signed master gcd channels factor G_+=d_{+-}d_{-+}, G_-=d_{++}d_{--}, with q_A torsion signs selecting the corresponding E1 square-extraction channel. The E1 norm factors f_1=RL with exact common content H=gcd(R,L)=q_Bq_C, so E1 is equivalent to R/H and L/H both being squares, or to the coprime product-and-sum system. q_B/q_C primes occupy common content and their Gaussian composition allocation is known, but the residual leading-unit orientation/cancellation remains unresolved; local 13-adic countermodels rule out a simple rigidity shortcut. A cross-family corollary synchronizes q_B/q_C common-content valuation parity with the genus-five BD/ED sum-edge bits; q_B selects the conjugate Gaussian product and BD, while q_C selects the direct product and ED. The two residual parity defects are v_p(R/H),v_p(L/H). The diagonal atoms are asymmetric: q_A maps to the GD Kummer edge and an exclusive signed G_+/G_- channel, whereas q_B/q_C map to BD/ED and common content with conjugate/direct Gaussian composition; q_A's Kummer bit and sign are independent.",
+      "statement": "The normalized master/E1 Gaussian integers are physical primitive triangle representations after division by exact atom gcds; the six physical atoms normalize the six face/body right triangles and their shared sides give a Gaussian gluing network. The signed master gcd channels factor G_+=d_{+-}d_{-+}, G_-=d_{++}d_{--}, with q_A torsion signs selecting the corresponding E1 square-extraction channel. The E1 norm factors f_1=RL with exact common content H=gcd(R,L)=q_Bq_C, so E1 is equivalent to R/H and L/H both being squares, or to the coprime product-and-sum system. q_B/q_C primes occupy common content and their Gaussian composition allocation is known, but the residual leading-unit orientation/cancellation remains unresolved; local 13-adic countermodels rule out a simple rigidity shortcut. A cross-family corollary synchronizes q_B/q_C common-content valuation parity with the genus-five BD/ED sum-edge bits; q_B selects the conjugate Gaussian product and BD, while q_C selects the direct product and ED. The q_B/q_C residual side remains orientation-dependent, but its residual exponent is now exactly 0 or 2(v_p(D)-v_p(q_i)); hence its parity is automatic. M-82 closes the q_B/q_C local E1 parity test. The unresolved E1 square obstruction is outside H, not in the common-content atoms. The diagonal atoms are asymmetric: q_A maps to the GD Kummer edge and an exclusive signed G_+/G_- channel, whereas q_B/q_C map to BD/ED and common content with conjugate/direct Gaussian composition; q_A's Kummer bit and sign are independent.",
       "status": "hand_proof_in_scope",
       "scope": "Standard primitive opposite-parity master-tuple domain for Gaussian normalizations and E1 factorization; q_A/q_B/q_C torsion refinements on their stated odd-prime support strata; local 13-adic models are local only.",
-      "evidence": "Overarching synthesis of the archived component-family proofs; the intermediate family statements and original component claims are preserved losslessly in the dated archives.",
+      "evidence": "Overarching synthesis of the archived component-family proofs; the intermediate family statements and original component claims are preserved losslessly in the dated archives. M-82 derives the exact q_B/q_C residual valuation pair from (EF-BC)(EF+BC)=(AD)^2.",
       "source_files": [
         "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
         "master_e1_nested_gaussian_square_audit.py",
@@ -1055,7 +1055,8 @@
         "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
         "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
         "LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md",
-        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md"
+        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+        "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-PES-E1",
@@ -1073,7 +1074,8 @@
       "gaps": [
         "The Gaussian triangle side-gluing equations have not been shown insoluble.",
         "The two coprime E1 square conditions have not been shown insoluble with the Master-Hit quartic.",
-        "q_A channel selection does not control the remaining conjugate Gaussian-prime contribution; q_B/q_C composition does not determine residual R-versus-L cancellation."
+        "q_A channel selection does not control the remaining conjugate Gaussian-prime contribution; q_B/q_C composition does not determine residual R-versus-L cancellation.",
+        "The q_B/q_C residual side is still not selected by torsion or composition, but the normalized residual exponents are automatically even by M-82; the remaining global E1 obstruction lies outside H."
       ],
       "legacy_component_ids": [
         "M-71",
