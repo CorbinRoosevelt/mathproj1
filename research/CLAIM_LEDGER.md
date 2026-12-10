@@ -397,3 +397,7 @@ The same M-82 note also proves that in the all-odd rank-two T branch, the unique
 ### Three-matching normalizer matrix crosslink
 
 THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md organizes the three already-known derived-triangle gcd normalizers as the complementary four-cycles of the physical K4. Their pairwise gcds are the three omitted perfect matchings; at parity level their rows are \(b+c,a+c,a+b\), hence rank two and redundant over physical incidence. The first normalizer \(K_A=uvq_Bq_C\) is the M-82 triangle; this does not extend M-82's E1 valuation formula to \(K_B,K_C\). This is a structural crosslink inside M-76/M-77/M-79, not a new obstruction.
+
+### M-83 — weighted valuation-leader star reconstruction
+
+For every odd prime p|N in a hypothetical primitive perfect cuboid, the three normalized legs incident to the valuation-leading vertex have valuations (r+s, |r-s|, |r-s|) when p is supported on a physical gcd atom with endpoint valuations r,s; the sum occurs on the leg corresponding to that atom. For singleton support they are (r,r,r). Thus the weighted star alone identifies the supporting atom and recovers both positive endpoint valuations. In the all-odd rank-two Kummer-T branch, M-32 supplies the independent check that |v_p(t_i)| is the gap on ordinary atoms and the sum on diagonal atoms. The sign remains a separate Gaussian orientation datum. This is a local reconstruction result, not a global obstruction. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md and weighted_valuation_star_audit.py.
