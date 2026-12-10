@@ -428,3 +428,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Fifth elliptic quotient
 - `GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md` — M-90; explicit rational half on the complementary E_B factor, its pairwise-product Kummer vector, and weighted-sum difference identities.
 - `genus_five_fifth_elliptic_half_audit.py` — symbolic duplication-formula and weighted-sum identity audit.
+
+M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Rightarrow p\equiv1,7\pmod8), with the split/inert distinction in \(\mathbb Q(i)\).
