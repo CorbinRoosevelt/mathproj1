@@ -120,3 +120,8 @@ A targeted GitHub code search for “full-five”, “full five 2-descent”, �
 **Revised next task:** reconstruct the actual descent from the four-square condition: x, x-U^2, x-V^2, x-W^2 all squares. Identify its covering equations, squareclass variables, local conditions, and the origin of the rank-three degenerate subgroup and two sign-orbits. The four elliptic quotient maps and rational halves in the preceding section are correlated necessary images, not by themselves the full Selmer proof. Keep the five-factor Jacobian decomposition as secondary structural context, not as an interpretation of “full-five”.
 
 The status remains unresolved: the paper asserts a full descent for all 968 fibers; no descent definition, row ledger, or certificates have been independently inspected.
+
+
+## Cross-branch B-star/K4 crosswalk
+
+The genus-five master-fiber curve is the B-star cover of the physical cuboid K4, built from the three triangles (A,B,E), (B,C,G), and (B,F,D), with gcd atoms (v,e,q_B). Its six elliptic-half linear forms form a second K4. The exact crosswalk and F2 audit are recorded in the master-tuple research branch: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This is a geometric crosslink, not a reconstruction of Cipollini's full-five descent or a change to the bounded m<=100 scope.
