@@ -1,5 +1,7 @@
 # Research handoff — perfect cuboid project
 
+**Standing conditional assumptions (added 2026-12-09):** the user authorizes assuming both the standard abc conjecture over Q and full Vojta for algebraic points over number fields. These are working hypotheses, not unconditional theorems. Every dependent result must be labelled conditional; Vojta's exceptional set and the exact height setup must be handled. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md).
+
 Last updated: 2026-12-09
 
 This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
@@ -1504,3 +1506,32 @@ This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) clai
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The next target is to exploit the trimmed square divisor \(g/\gcd(s,d_{++})\mid r\) together with the primitive representation \(t=U^2+V^2-W^2\) and the pairwise-coprime Peschmann factors, to obtain a global obstruction or a sharper divisibility.
 
+
+
+## §66. User-authorized abc and Vojta assumptions; first conditional applications
+
+The user has explicitly authorized assuming both abc over \(\mathbb Q\) and full Vojta for algebraic points over number fields. These are standing conditional axioms for this project, not unconditional proof claims. The exact scope and restrictions are in CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md; the protocol is updated in §11.
+
+The corrected normalized equations give two primitive abc triples:
+\[
+(r^2-k)+k=r^2,
+\]
+\[
+(r^2-k)+2k=r^2+k=t s_0^2.
+\]
+Both are pairwise coprime under \(r\) odd, \(16\mid k\), \(\gcd(r,k)=1\), \(\gcd(r,s_0)=\gcd(k,s_0)=1\), and \(\gcd(t,m)=1\). Consequently, conditional on abc,
+\[
+r^2\le C_\epsilon\operatorname{rad}(r(r^2-k)k)^{1+\epsilon},
+\]
+\[
+r^2+k\le C_\epsilon\operatorname{rad}(2k(r^2-k)t s_0)^{1+\epsilon}.
+\]
+These are genuine conditional necessary inequalities, but no sufficiently strong upper bound on the radicals has been found. They do not eliminate the product-only branch.
+
+A Vojta model was also identified. In weighted projective coordinates \((x:y:z:A:\kappa)\) of weights \((1,1,1,1,3)\), the branch equations \(F_1=\kappa^2-R=0\), \(F_2=A^2(m-\kappa)-mS=0\) have degrees \(6,5\). However, the unsaturated scheme contains the two-dimensional degenerate component \(S=0,\kappa=m\), with \(A\) free, because
+\[
+R-m^2=S(x^2y^2-x^2z^2-y^2z^2).
+\]
+This component is excluded by the cuboid condition \(m>\kappa\), but it invalidates a naive complete-intersection adjunction calculation. At every actual cuboid point, the Jacobian minor in the \(A,\kappa\) columns is \(-4A\kappa(m-\kappa)\ne0\), so the branch variety is smooth there.
+
+**Next target:** saturate \((F_1,F_2)\) by \(m-\kappa\) (and the other cuboid-open factors as needed), identify the residual projective surface, resolve its boundary, and determine whether \(K_{\widetilde X}+D\) is big. Then apply Vojta and analyze every exceptional curve. In parallel, seek radical upper bounds for the two abc inequalities from the four master-tuple gcd factors. Full derivation and caveats are in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md.
