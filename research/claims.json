@@ -836,6 +836,31 @@
       "source_ids": [
         "SRC-SOLOVYOV-DIVISOR"
       ]
+    },
+    {
+      "id": "M-08",
+      "statement": "In the product-only/master-tuple bridge, q_A=gcd(A,G) is coprime to d_{--}=gcd(a-b,m_0-n), hence q_A divides d_{++}d_{+-}d_{-+}. For a q_A-prime, z is the unique possible partial coordinate: the prime is either z-only, paired with full x, or paired with full y.",
+      "status": "hand_proof_in_scope",
+      "scope": "all primitive perfect cuboids in the product-only/master-tuple parametrization",
+      "evidence": "q_A divides g and is coprime to u,v; p|d_{--} would force p|x,y,z, contradicting gcd(x,y,z)=1; the remaining sign classes give the three stated valuation patterns",
+      "depends_on": [
+        "M-06",
+        "M-07",
+        "P-01"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "The restriction has not yet been used to eliminate a full E1 or product-only case."
+      ],
+      "source_ids": [
+        "SRC-KANTHARR",
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
