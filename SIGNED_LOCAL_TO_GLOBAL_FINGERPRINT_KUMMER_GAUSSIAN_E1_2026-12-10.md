@@ -22,14 +22,14 @@ These are not all the same map: M-22 is a physical-atom decoder; M-46 is a spars
 
 Assume the standard primitive opposite-parity master-tuple domain and the all-odd rank-two Kummer-T branch. Let p be an odd prime dividing q_A=(A,D). Write
 \[
-a=v_p(A),\quad d=v_p(D),\quad \mu=v_p(E)=v_p(B),\quad \nu=v_p(F)=v_p(C).
+\alpha=v_p(A),\quad \delta=v_p(D),\quad \mu=v_p(E)=v_p(B),\quad \nu=v_p(F)=v_p(C).
 \]
 The earlier support and torsion theorems give:
 
 1. **Physical support and torsion index (M-25):** p lies in the q_A atom and the unique nonunit is t_1.
 2. **Torsion weight (M-32):**
    \[
-   |v_p(t_1)|=a+d.
+   |v_p(t_1)|=\alpha+\delta.
    \]
 3. **Second-K4 parity (M-28/M-34):** in edge order (BE,BG,BD,EG,ED,GD),
    \[
@@ -43,7 +43,7 @@ The earlier support and torsion theorems give:
    \quad
    v_p(t_1)=
    \begin{cases}
-   +(a+d),&\rho_1=+1,\\
+   +(\alpha+\delta),&\rho_1=+1,\\
    -(a+d),&\rho_1=-1.
    \end{cases}
    \]
@@ -62,7 +62,7 @@ The earlier support and torsion theorems give:
 
 This is the combined local fingerprint:
 \[
-\boxed{(q_A,\ t_1,\ a+d,\ K(s_p),\ \sigma_1).}
+\boxed{(q_A,\ t_1,\ \alpha+\delta,\ K(s_p),\ \sigma_1).}
 \]
 The Kummer coordinate and signed Gaussian coordinate are genuinely complementary: M-36/M-37 give local branches with identical physical valuations and Kummer parity observations but opposite \(\sigma_1\).
 
