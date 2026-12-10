@@ -140,3 +140,7 @@ For each of the six one-edge basis states, the full four-quotient map has exactl
 
 ## M-46 sparse-image corollary
 M-28's local image has Hamming weight at most one. Therefore the common-twist kernel in the full four-quotient Kummer map does not identify two admissible local states; see LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
+
+## Literature comparison: genus-five Kummer two-coverings
+
+Hast's explicit two-cover descent for genus-two curves constructs genus-five curves as hyperplane sections of twisted Kummer surfaces and proves their Jacobians are isogenous to restrictions of scalars of elliptic curves. This supplies an independent, explicit example of genus-five/Kummer/elliptic decomposition technology. It is a distinct construction from the present fourth quotient and Cipollini's master-fibre curve; no birational or isogeny identification is claimed. See GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md.
