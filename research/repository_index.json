@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8c76d2760ed6a7221255a68fbedbe5d2d38b4384",
+  "snapshot_commit": "0c524b88f304ea11438385a91f8c33c86f988d4b",
   "count": 142,
   "entries": [
     {
@@ -599,8 +599,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "f45e7a2f8f375ac630368b8303b1a3947c25e27b",
-      "size_bytes": 25390,
+      "blob_sha": "92f9a4da993092b8dce658a965550923f53aea64",
+      "size_bytes": 25983,
       "category": "governance"
     },
     {
@@ -611,8 +611,8 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "27cd1564a5efc25470d7191a6ff37fded84a9bf4",
-      "size_bytes": 9184,
+      "blob_sha": "49ea7a866d689aabbd8a20eb92c9faea75f42bca",
+      "size_bytes": 9633,
       "category": "research_note"
     },
     {
