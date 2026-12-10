@@ -1215,6 +1215,29 @@
         "No global perfect-cuboid obstruction."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-24",
+      "statement": "For an odd prime p|N in an ordinary-edge atom u=(A,C), v=(A,B), or e=(B,C), the two endpoint valuations are unequal and the endpoint with larger p-adic valuation selects the unique nonunit torsion parameter: A↦t1, B↦t2, C↦t3. The valuation proof handles possible cancellation in the selected denominator.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes in u,v,e; deterministic torsion-index recovery within the all-odd rank-two Kummer-T branch",
+      "evidence": "Exact p-adic valuation comparisons in EF+BC, EG+AC, FG+AB; cyclic symmetry; M-18 parity criterion and exact-one T allocation theorem",
+      "depends_on": [
+        "M-18",
+        "M-23",
+        "K-02"
+      ],
+      "source_files": [
+        "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
+        "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+        "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not resolve q_A,q_B,q_C or the D-only/no-atom case.",
+        "Determines positivity of the selected torsion valuation, not its exact magnitude or the signed Delta_i factor.",
+        "The unique-index interpretation is branch-specific; no extension to O-targets or rank three.",
+        "No global perfect-cuboid obstruction."
+      ]
     }
   ]
 }
