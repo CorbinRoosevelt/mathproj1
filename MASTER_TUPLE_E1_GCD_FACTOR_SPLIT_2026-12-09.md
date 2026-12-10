@@ -161,3 +161,8 @@ The pair-class labels are \(0\) (5-adic unit), \(1\) (length valuation exactly o
 \]
 The space-diagonal classes occur 1,050 times with \(v_5(D)=0\), 606 times with \(v_5(D)=1\), and 457 times with \(v_5(D)\ge2\). The modulo-5 equivalence above is visible in the table: the 1,050 \(5\)-unit space-diagonal cases have all three cross-gcds 5-adic units; every case with \(5\mid D\) has at least one cross-gcd divisible by 5.
 
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md gives q_A|g and q_B,q_C coprime to g; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md classifies the 5-adic valuations of h_A,h_B,h_C; ATOM_VISIBILITY_MATRIX_2026-12-09.md proves that either even-edge ratio h_B/g or h_C/g completes the six-atom F2 support reconstruction. No identification of c with a physical q-atom is asserted.
