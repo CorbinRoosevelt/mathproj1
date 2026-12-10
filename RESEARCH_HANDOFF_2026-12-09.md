@@ -922,3 +922,8 @@ Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤
 ## Cross-branch genus-five / K4 bridge (2026-12-10)
 
 The exact physical-coordinate map to the genus-five curve is now interpreted as the B-star of the physical K4: the common scaling of (A,B,E), (B,C,G), and (B,F,D). The three star atom normalizers are (v,e,q_B); the six half-Kummer linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum operator occurs in the Kummer-half map and the affine torsion-orientation matrix, but their inputs are not identified. Full synthesis and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This does not establish a new global obstruction or define the 968-fiber full-five descent.
+
+
+## Genus-five infinity divisor matrix (M-89)
+
+At the eight infinity points of the genus-five master-fiber curve, the six Kummer half-functions have divisor orders given by the six weight-one/weight-two characters of (Z/2)^3. The missing triple character defines the genus-two quotient, whose Jacobian contributes the last two elliptic factors. This is a geometric organization result with principal divisors, not a new Selmer obstruction. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
