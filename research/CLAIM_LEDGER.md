@@ -209,4 +209,4 @@ Thus the base Gaussian Picard lattices are conjugate over \(\mathrm{GL}_3(\mathb
 \]
 exactly matching Sato's reported orbifold Euler number.
 
-This is an independent volume consistency check on the reported lattice index and ball quotient. It does not prove the index, the uniformization, or Sato's genus-at-most-one classification. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md; sources SRC-STOVER11, SRC-KNS89, and SRC-SATO.
+This is an independent volume consistency check on the reported lattice index and ball quotient. The exact matrix and covering-degree identities are checked by picard_lattice_volume_crosscheck.py. It does not prove the index, the uniformization, or Sato's genus-at-most-one classification. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md; sources SRC-STOVER11, SRC-KNS89, and SRC-SATO.
