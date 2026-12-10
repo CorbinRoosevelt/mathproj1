@@ -100,4 +100,4 @@ This is deliberately a **living bibliography**, not a claim of exhaustive covera
 
 ## Second-wave source supplement
 
-The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The canonical registry now contains 85 distinct source records.
+The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The canonical registry now contains 87 distinct source records.
