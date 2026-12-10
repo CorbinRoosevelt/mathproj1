@@ -217,3 +217,8 @@ The fourth elliptic quotient `E_Sigma` has now been incorporated. Its explicit h
 ## Two-face local Kummer support (2026-12-10; M-30)
 
 Combining M-28's physical atom-to-sum parity table with M-29's four-face Kummer matrix gives a sharper local shape theorem: whenever the single potentially odd sum-edge bit is nonzero, exactly the two elliptic quotient faces incident to that sum edge have nontrivial half-point Kummer vectors, each with two nonzero coordinates. The physical support-to-edge map includes `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, and singleton `B→EG`. The `u`, singleton-A, and singleton-C strata give the zero vector. This remains a local necessary pattern, not a Selmer contradiction.
+
+
+## Dual quotient K4 interpretation (2026-12-10; M-31)
+
+The M-30 two-face law can be rephrased on the dual K4 whose vertices are the four genus-five elliptic quotient halves. For a nonzero local bit, the physical supports `v,e,q_A,q_B,q_C` and singleton `B` map bijectively to the six dual edges. The `u`, singleton-A, and singleton-C strata give zero; singleton-D is impossible in the T branch. This is a combinatorial packaging of M-28–M-30, not additional arithmetic or an obstruction. See `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md`.
