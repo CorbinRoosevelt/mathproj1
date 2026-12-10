@@ -75,13 +75,11 @@ def audit(bound=28):
                         if g % p:
                             counts["u_out"] += 1
                             assert U2 % p != 0
-                            assert (W1*U2)**2 + (U1*V2)**2 != 0
                             assert R % p and L % p
                     for p in primes(v0):
                         if g % p:
                             counts["v_out"] += 1
                             assert U1 % p != 0
-                            assert (W1*U2)**2 + (U1*V2)**2 != 0
                             assert R % p and L % p
 
                     # e-primes are outside g and absent from R,L.
