@@ -250,3 +250,8 @@ Added `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md`. The sweep 
 ## Signed torsion valuation update (2026-12-10; M-35)
 
 The sign ambiguity in M-32 is now isolated as an exact residue character. For the selected t_i, the normalized leading-unit ratio of the two equal-valuation factors in its product-difference identity is rho_i in {+1,-1}; the sign of v_p(t_i) is positive for rho_i=+1 and negative for rho_i=-1. Each rho_i splits into two local orientation signs of hypotenuse/leg pairs. This is more precise than the earlier statement that the sign depends on which sum/difference factor is highly divisible: it identifies the exact residue bit and the pairs controlling it. The current physical-atom and genus-five F2 matrices still do not determine that bit. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md and its local valuation audit. No global obstruction is claimed.
+
+
+## Coupled 5-adic torsion-sign test (M-36; 2026-12-10)
+
+The q_A branch at p=5 has now been tested against all four coupled Pythagorean equations, not just the EF±BC product identity. The local data A=25,B=1,C=32 give square values 626,1649,1025,1650, all squares in Q_5. The two E-root branches E≡±1 mod 5, with F≡2 mod 5, give opposite signs v_5(t_1)=±3 while t_2,t_3 stay units. The support remains q_A and the triple (A,G,D) has total 5-adic valuation 4, meeting the Plick budget. Thus the elementary coupled local system and the 5^4 budget do not fix the sign. This does not lift to a global integer cuboid and leaves master-tuple/global constraints as the next possible source. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md.
