@@ -124,17 +124,30 @@ They are weighted homogeneous for weights
 with degrees \(6\) and \(5\), respectively. Thus they define a natural candidate in
 \(\mathbb P(1,1,1,1,3)\).
 
-**Important obstruction to a naive adjunction argument:** this projective scheme is not the clean complete-intersection surface one might first expect. The identity
+The scheme is reducible, but the two equations do form a regular sequence. Indeed, over \(\mathbb Q(x,y,z)\), \(R\) is not a square: in
 \[
-R-m^2=S\bigl(x^2y^2-x^2z^2-y^2z^2\bigr)
+R=(x^2+y^2)(x-z)(x+z)(y-z)(y+z)
 \]
-shows that \(F_1=F_2=0\) contains the entire degenerate locus
-\[
-S=0,\qquad \kappa=m,
-\]
-with \(A\) free. This is a two-dimensional component of the projective scheme. It is excluded from the cuboid branch by \(m>\kappa\), but it invalidates an unqualified use of the complete-intersection adjunction formula on the unsaturated scheme.
+each displayed irreducible factor has odd valuation. Hence \(F_1=\kappa^2-R\) is irreducible in \(\mathbb Q[x,y,z,A,\kappa]\). The polynomial \(F_2\) has degree one in \(\kappa\), so \(F_1\nmid F_2\). Thus \((F_1,F_2)\) is a regular sequence of codimension two.
 
-There is nevertheless a useful local fact: every actual cuboid point lies in the open set
+The weighted-projective ambient space \(\mathbb P(1,1,1,1,3)\) has its only quotient-singular point at \([0:0:0:0:1]\), and this point is not on \(F_1=0\). Consequently the complete-intersection dualizing sheaf is given by weighted adjunction:
+\[
+\boxed{\omega_X\simeq\mathcal O_X(6+5-(1+1+1+1+3))
+=\mathcal O_X(4).}
+\]
+The restriction of \(\mathcal O(1)\) is ample as a \(\mathbb Q\)-line bundle. This is a genuine positive canonical-class calculation for the full (possibly reducible and singular) complete-intersection scheme.
+
+However, \(X\) contains the two-dimensional degenerate component
+\[
+Y_0:\quad S=0,\qquad \kappa=m,
+\]
+with \(A\) free, because
+\[
+R-m^2=S(x^2y^2-x^2z^2-y^2z^2).
+\]
+The cuboid branch lies on the complementary component(s), in the open set \(m-\kappa\ne0\). One cannot simply apply Vojta to the reducible/singular scheme \(X\), nor automatically identify \(\mathcal O_X(4)\) with the canonical divisor of an individual residual component. The normalization and conductor along the intersection with \(Y_0\) must be computed. The likely useful object is the log pair consisting of a normalized residual component together with its conductor and the remaining boundary; its log-canonical divisor may inherit bigness from \(\omega_X=\mathcal O_X(4)\), but that implication must be proved.
+
+There is a useful local fact: every actual cuboid point lies in
 \[
 A\kappa(m-\kappa)\ne0,
 \]
@@ -148,13 +161,20 @@ and the Jacobian minor in the \(A,\kappa\) columns is
 \]
 Hence the affine branch variety is smooth at every point arising from a hypothetical cuboid.
 
-**Vojta target:** saturate the homogeneous ideal \((F_1,F_2)\) by the cuboid-open factors (at least \(m-\kappa\), and as needed \(m,Q,A,\kappa\)); identify the residual projective surface and its boundary. Then resolve its boundary/singularities and compute whether \(K_{\widetilde X}+D\) is big. Only after that can Vojta be applied to rational cuboid points. Its exceptional Zariski-closed set must then be analyzed component by component; Vojta does not automatically give finiteness if all relevant points lie on an exceptional curve.
+An equivalent pair of equations on the cuboid open set is useful. Put
+\[
+F_3:=A^2Q-m(m+\kappa).
+\]
+The polynomial identity
+\[
+\boxed{mF_1=(m-\kappa)F_3-QF_2}
+\]
+shows that, when \(m(m-\kappa)\ne0\), the equations \(F_1=F_2=0\) are equivalent to \(F_2=F_3=0\). Their weighted degrees are \(5,6\). On \(F_3=0\), the \(A,\kappa\) Jacobian minor for \((F_2,F_3)\) is \(4Am\kappa\), also nonzero at every cuboid point. The scheme \(F_2=F_3=0\) has its own boundary components on \(m=0\), so this is an equation change on the open branch, not yet a clean projective compactification.
 
-No general-type or Vojta finiteness conclusion is claimed here. The saturated geometry is the next real bottleneck.
-
+**Vojta target:** isolate the residual component(s) of \(X\) by saturation with \(m-\kappa\), compute their normalizations and conductor divisors, and resolve the remaining boundary. Determine whether the resulting log-canonical divisor is big. Then apply Vojta to the smooth projective resolutions and analyze every exceptional curve. Vojta does not automatically give finiteness if all relevant points lie on an exceptional curve.
 ## 6. Research status
 
 - **Proved conditional consequences:** the two displayed abc inequalities, from pairwise-coprime triples.
 - **Not proved:** a radical upper bound strong enough to contradict either inequality.
-- **Vojta:** a weighted projective model and smoothness at all cuboid points are identified; the unsaturated model has a degenerate surface component, so its naive adjunction argument is invalid. Saturation, resolution, log-canonical bigness, and exceptional-locus analysis remain open.
+- **Vojta:** a weighted-projective complete intersection with \\(\omega_X=\mathcal O_X(4)\\) is identified by a regular-sequence and adjunction calculation. The scheme is reducible and contains a degenerate surface component; the residual component's normalization/conductor and log-canonical bigness remain to be proved before applying Vojta.
 - **Global coverage:** all statements are necessary conditions on the hypothetical product-only cuboid branch; none eliminates it.
