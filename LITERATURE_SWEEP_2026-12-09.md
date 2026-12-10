@@ -202,7 +202,11 @@ is always negative. Line 159 uses
 \[
 f_2^2(f_2^2-f_1^2)>f_1^2f_2^2,
 \]
-which is equivalent to \(f_2^2>2f_1^2\), contradicting the paper's own earlier bound \(f_2/f_1<\sqrt2\). The sign assertion is false: \((f_1,f_2,f_3)=(81,99,121)\) has an exact-square radicand and \(Z=16{,}867{,}521>0\). Thus the paper has not justified discarding one quadratic root or its claimed single-root invariant formula. The original quadratic equation before root selection remains valid. The geometric-progression exclusion may be repairable by proving its denominator nonzero directly, independently of the false sign claim.
+which is equivalent to \(f_2^2>2f_1^2\), contradicting the paper's own earlier bound \(f_2/f_1<\sqrt2\). The sign assertion is false: \((f_1,f_2,f_3)=(81,99,121)\) has an exact-square radicand and \(Z=16{,}867{,}521>0\). Thus the paper has not justified discarding one quadratic root or its claimed single-root invariant formula. The original quadratic equation before root selection remains valid. The geometric-progression exclusion may be repairable by proving its denominator nonzero directly, independently of the false sign claim. A second gap appears in the claimed elliptic-curve elimination of the complete-splitting branch (lines 203-205). With the manuscript's own definitions \(X=z^2\), \(Y=z(x_2^2-x_1^2)/2\), \(u=x_1x_2\), and \(x_1^2+x_2^2=2z^2\), direct expansion gives
+\[
+Y^2=X^3-u^2X,
+\]
+not \(X^3-X\). The fixed curve \(E_1\) would require \(u^2=1\), but \(x_1,x_2>1\), so \(u>1\). The stated "complete splitting" conditions do not supply \(u=1\). Thus Theorem 4's fixed-elliptic-curve contradiction is not established; the correct curve is the variable congruent-number curve \(E_u:y^2=x^3-u^2x\). This does not rule out a different proof of that branch, but the displayed map does not prove it.
 
 The new repository note CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md develops the part not present in this manuscript: the gcds of each divisor parameter with its complementary divisor, their pairwise-coprime structure, and the resulting one-partial-coordinate valuation principle.
 
