@@ -9,7 +9,8 @@ def main():
                 r3 = g3 ^ tau
                 images.add((r2, r3))
                 assert (r2 ^ r3) == (g2 ^ g3)
-                assert ((g2 ^ 1) ^ (g3 ^ 1), tau ^ 1) == (r2, r3)
+                assert ((g2 ^ 1) ^ (tau ^ 1)) == r2
+                assert ((g3 ^ 1) ^ (tau ^ 1)) == r3
     assert images == {(0, 0), (0, 1), (1, 0), (1, 1)}
     print("PASS: rank-two map from (Gaussian orientations, common twist) onto both unit half-angle residues.")
     print("PASS: kernel is exactly the simultaneous flip (1,1,1).")
