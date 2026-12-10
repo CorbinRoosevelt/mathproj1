@@ -399,3 +399,8 @@ This is the exact literature-to-master-coordinate translation, but it resolves t
 ## Latest E1 Gaussian-orientation refinement (2026-12-10): M-54
 
 The M-53 composition products are exactly the q_B and q_C body-triangle Gaussian integers multiplied by g: Z_B=g(F+iB), Z_C=g(E+iC). Substituting the M-51 torsion/body/master factorizations on either equal-valuation support stratum collapses the residual selector to the same physical ratio lambda_p=(EF/p^h)/(BC/p^h) mod p. The six cuboid equations give the exact product-diagonal Pythagorean identity (EF)^2=(BC)^2+(AD)^2, hence lambda_p^2-1 is a square modulo p. M-52's lambda_13=6 survives since 35=9 mod 13. This is a sharper local compatibility condition, not a fixed side selector or a global obstruction. Full proof: E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md (M-54).
+
+
+## Expanded literature sweep (2026-12-10)
+
+A second keyword-diversified literature pass has been integrated in `LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md`. Primary texts read include de Grey–Gibbs–Helm (2024), Korec (1992), Plick (2017), Top–Yui (2008), and Bremner (2018). This strengthens the prior-art boundary for elliptic rank/aspect-ratio methods, Gaussian factor allocation, 5-adic segment constraints, cuboid-surface/K3 geometry, and number-field-valued cuboids. It does **not** change the provisional novelty verdict for M-75–M-81: the candidate contribution remains the physical six-atom/master/E1/torsion/Kummer crosswalk, not the surrounding classical methods. The search is not an exhaustive MathSciNet/zbMATH or multilingual priority search. Leech (1977) plus erratum, Bremner (1988), van Luijk (2000), and Korec (1984) remain priority full-text leads.
