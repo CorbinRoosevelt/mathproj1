@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "bfcd30716bc0d8a6e957ae806fb5853b4a55fe15",
+  "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 98,
   "artifacts": [
@@ -594,7 +594,7 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "a57aeb8f9da5ede196b51b33f97910db30d4a018",
+      "blob_sha": "97dc98cd244959da1457d2122eba4f7abece4c55",
       "size_bytes": 9703,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
