@@ -184,3 +184,8 @@ The Kummer/E1 support table can be read against the three physical perfect match
 ## Three-triangle torsion star-code crosslink
 
 The prime-stratum table in this note can now be read geometrically across all three matching triangles. `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` proves that each odd p|N in the all-odd rank-two T branch occupies exactly one normalized leg in each primitive triangle, and those three legs form the star centered at B for t2, at C for t3, or at A/D for t1. This adds a second/third-triangle discriminator to the M-82 first-triangle map; it does not determine torsion sign or E1 residual orientation.
+
+
+## Geometric star-code crosslink
+
+The physical support/valuation data in this table also determine a branch-independent six-bit code across the three matching derived triangles: the p-divisible normalized legs are the three edges incident to the unique largest-valuation vertex of the physical K4. In the all-odd rank-two T branch, this center maps to the unique nonunit torsion index. This is a different six-bit space from the sum-K4 Kummer parity vector and should be kept as a separate coordinate layer. See `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
