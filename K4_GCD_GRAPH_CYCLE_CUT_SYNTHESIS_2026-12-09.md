@@ -155,3 +155,8 @@ The graph-theoretic facts (rank of a connected incidence matrix, cycle space, cu
 - E1 completion with observing either edge of the residual opposite triangle.
 
 This is an exact explanatory synthesis of existing identities. It is not claimed as a new theorem in the literature, and no absolute novelty claim is made. The next mathematical advance would be a proved weighted-edge-to-half-angle rule or a counterexample to a plausible rule.
+
+
+## Opposite-edge compression
+
+The six edges also form three opposite-edge pairs: (u,q_B), (v,q_C), (e,q_A). Their product square classes X,Y,Z satisfy K_A=XY, K_B=YZ, K_C=XZ. The derived-character map is the rank-two matrix H with kernel <(1,1,1)>, so it loses the common twist. This quotient kernel is not the K4 cycle-space kernel described above. See OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md for the exact factorization T=HO and the remaining p-adic question.
