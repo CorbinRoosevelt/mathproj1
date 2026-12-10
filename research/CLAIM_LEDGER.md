@@ -174,3 +174,8 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 ## M-30 — two-face local Kummer support
 
 **Status:** exact corollary of M-28 and M-29. For an odd prime in the all-odd rank-two T branch, if the single potentially odd sum-edge bit is nonzero, exactly the two elliptic quotient faces containing that edge have nontrivial Kummer vectors, each with two nonzero coordinates. Physical supports map as `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, singleton `B→EG`. The bit can vanish; this is not a local Selmer contradiction.
+
+
+## M-31 — physical support to dual genus-five K4
+
+**Status:** exact combinatorial reformulation of M-28 through M-30. The four quotient halves are vertices of a dual K4; a nonzero local sum-edge bit selects one dual edge. The five physical atom strata `v,e,q_A,q_B,q_C` and singleton-B support bijectively label its six edges. The bit may vanish, and M-31 adds no new arithmetic or obstruction.
