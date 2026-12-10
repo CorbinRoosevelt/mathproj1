@@ -271,3 +271,8 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 ## Cross-triangle Euclid-factor compensation (2026-12-10)
 
 [CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md](CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md) records M-85: in the all-odd rank-two Kummer-T branch, each odd prime of N has a unique nonunit half-angle parameter, and its sign determines the parity pattern of the three matching-triangle factors m_i(m_i+n_i). On q_A this identifies the G_+/G_- Gaussian channel with the parity of the other two triangle factors. The companion audit is cross_triangle_euclid_factor_compensation_audit.py. This is a necessary global compatibility law, not a nonexistence proof.
+
+
+## Weighted-star Euclid-factor incidence (2026-12-10)
+
+[WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md](WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md) records M-86, completing the local map from the weighted K4 star to the exact Euclid factor carrying each odd p|N in the all-odd rank-two Kummer-T branch. The companion audit is weighted_star_euclid_factor_incidence_audit.py. The remaining challenge is global simultaneous compatibility, not local factor identification.
