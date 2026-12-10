@@ -349,3 +349,8 @@ M-48 also completes the split-prime support of the diagonal trident: every odd p
 ## Full atom-to-E1 support stratification (M-49, 2026-12-10)
 
 The q_A-only signed Gaussian bridge has been extended to every odd prime in g=gcd(U_1,U_2). The same rho_1 character chooses G_- / L_0 for positive sign and G_+ / R_0 for negative sign; this includes the g-internal parts of ordinary atoms u and v. The remaining six-atom architecture is now explicit: q_B/q_C form the common E1 content H, while e and the g-external parts of u,v are invisible to the first R,L factorization. This identifies exactly why the first E1 orientation cannot control every physical atom. The other two E1 norm orientations are the next target. The bounded M-49 audit passed on 23,104 tuples; no global obstruction follows.
+
+
+## Six-triangle Gaussian network (M-50, 2026-12-10)
+
+All six physical gcd atoms now have a single geometric interpretation: each is the exact gcd normalizer of one of the three face or three body-diagonal right triangles. Their normalized Gaussian integers are primitive and have square norm. The three body-diagonal Gaussian representations have different normalizers gq_A,gq_B,gq_C but the same integer norm g²D²; the q_B representation is now explicitly crosslinked. This organizes the atom decoder, master square, and E1 square without adding a new obstruction.
