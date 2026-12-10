@@ -364,8 +364,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "c0744a05a9e3212a1119adc4d794102a01bf9023",
-      "size_bytes": 32322
+      "blob_sha": "28d2a75e5e7beb9aea72d5be391c43d825e52b69",
+      "size_bytes": 32833
     },
     {
       "path": "replay_input_20260908.m",
@@ -400,20 +400,20 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "5a0b654299731401c1d66ebbe4bbf681de8e09d0",
-      "size_bytes": 42560
+      "blob_sha": "6d7dedd680df8d465c89b099e6bff1122500a22b",
+      "size_bytes": 42802
     },
     {
       "path": "research/sources.json",
       "kind": "research_note",
-      "blob_sha": "f6383f011086fe367b611962dcc86bc7cb490e90",
+      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
       "size_bytes": 150135
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "70a1e81550ca39aaa3e4fe2bdbe6d0a06751a6cc",
-      "size_bytes": 82824
+      "blob_sha": "8d24ef09c670db8b688b32e97365448f6c87ec2c",
+      "size_bytes": 83457
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -473,8 +473,8 @@
     },
     {
       "path": "THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md",
-      "blob_sha": "df8578de31f617496d8a7c63386a4523732b44e2",
-      "size_bytes": 18170,
+      "blob_sha": "f640c57b7e3702a122a4bb6178aaf59422bb0a6b",
+      "size_bytes": 21524,
       "kind": "literature_synthesis",
       "description": "Third-wave primary-source synthesis: Gaussian Pythagorean group, Korec common-hypotenuse allocations, AMRAL p2q/2-adic frontier and fixed-slice results."
     },
