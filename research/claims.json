@@ -23,7 +23,8 @@
       "source_files": [],
       "gaps": [
         "All possible primitive cuboids must be excluded."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "G-02",
@@ -36,6 +37,9 @@
       ],
       "gaps": [
         "Source theorem not independently reproved in this repository."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS"
       ]
     },
     {
@@ -52,6 +56,9 @@
       ],
       "gaps": [
         "Universal proof absent; finite verification is not proof."
+      ],
+      "source_ids": [
+        "SRC-PES-E1"
       ]
     },
     {
@@ -66,6 +73,10 @@
       ],
       "gaps": [
         "No coverage beyond bound; companion package p-adic tail proof not independently audited."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-CIP"
       ]
     },
     {
@@ -80,6 +91,9 @@
       ],
       "gaps": [
         "External project not built/replayed locally; preserve converse conditions."
+      ],
+      "source_ids": [
+        "SRC-KANTHARR"
       ]
     },
     {
@@ -93,6 +107,9 @@
       ],
       "gaps": [
         "No uniform bound over N; no proof any fiber is empty."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE"
       ]
     },
     {
@@ -106,6 +123,9 @@
       ],
       "gaps": [
         "Necessary condition only; rank 2 and rank >=3 remain."
+      ],
+      "source_ids": [
+        "SRC-ASI-RANK"
       ]
     },
     {
@@ -120,7 +140,8 @@
       ],
       "gaps": [
         "No branch elimination."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "P-02",
@@ -134,7 +155,8 @@
       ],
       "gaps": [
         "Does not imply h1=1 or gcd(s,m)=1."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "P-03",
@@ -145,7 +167,8 @@
       "source_files": [
         "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
       ],
-      "gaps": []
+      "gaps": [],
+      "source_ids": []
     },
     {
       "id": "M-01",
@@ -158,6 +181,10 @@
       ],
       "gaps": [
         "Recheck parameter hypotheses when importing to any variant parametrization."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
       ]
     },
     {
@@ -174,6 +201,9 @@
       ],
       "gaps": [
         "No contradiction extracted."
+      ],
+      "source_ids": [
+        "SRC-PES-E1"
       ]
     },
     {
@@ -190,7 +220,8 @@
       ],
       "gaps": [
         "Necessary local restriction only."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "K-01",
@@ -203,6 +234,11 @@
       ],
       "gaps": [
         "Does not cover T target or other parity sets."
+      ],
+      "source_ids": [
+        "SRC-ASI-RANK",
+        "SRC-ASI-FINITE",
+        "SRC-YACHI"
       ]
     },
     {
@@ -217,6 +253,10 @@
       ],
       "gaps": [
         "Local allocation does not eliminate branch globally."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE",
+        "SRC-YACHI"
       ]
     },
     {
@@ -230,6 +270,10 @@
       ],
       "gaps": [
         "No global contradiction."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE",
+        "SRC-YACHI"
       ]
     },
     {
@@ -243,6 +287,10 @@
       ],
       "gaps": [
         "No global contradiction."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE",
+        "SRC-YACHI"
       ]
     },
     {
@@ -256,7 +304,8 @@
       ],
       "gaps": [
         "Need global support/denominator coupling."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "K-06",
@@ -269,7 +318,8 @@
       ],
       "gaps": [
         "Separate rank-three method needed."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "A-01",
@@ -282,7 +332,8 @@
       ],
       "gaps": [
         "Required radical upper bounds missing."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "V-01",
@@ -296,6 +347,9 @@
       ],
       "gaps": [
         "Needs independent algebraic-geometry review."
+      ],
+      "source_ids": [
+        "SRC-ST"
       ]
     },
     {
@@ -312,7 +366,8 @@
       ],
       "gaps": [
         "Exceptional curves/points not classified; no effective height bound."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "V-03",
@@ -328,7 +383,8 @@
       ],
       "gaps": [
         "All such curves on base remain to be classified."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "S-01",
@@ -342,6 +398,11 @@
       ],
       "gaps": [
         "Third polynomial PCP-compatible patterns not eliminated."
+      ],
+      "source_ids": [
+        "SRC-ASI-POLY1",
+        "SRC-ASI-POLY2",
+        "SRC-ASI-POLY3"
       ]
     },
     {
@@ -355,7 +416,8 @@
       ],
       "gaps": [
         "Does not rule out adaptive/infinite/local-global methods."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "C-01",
@@ -372,7 +434,8 @@
       ],
       "gaps": [
         "Full historical artifact tree missing; clean independent replay not performed in this cleanup."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "C-02",
@@ -386,7 +449,8 @@
       ],
       "gaps": [
         "Local Kummer images not independently certified."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "C-03",
@@ -399,7 +463,8 @@
       ],
       "gaps": [
         "Regression is corroborative only; written proof carries theorem."
-      ]
+      ],
+      "source_ids": []
     },
     {
       "id": "X-01",
@@ -412,6 +477,9 @@
       ],
       "gaps": [
         "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
+      ],
+      "source_ids": [
+        "SRC-SATO"
       ]
     }
   ]
