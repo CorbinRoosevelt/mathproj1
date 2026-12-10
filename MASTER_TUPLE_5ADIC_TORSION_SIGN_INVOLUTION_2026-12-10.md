@@ -145,3 +145,8 @@ This is an exact algebraic involution; the radical residues are checked by (626\
 
 The local involution in M-37 does not by itself produce two rational parameter lifts above one fixed ratio point. However, M-38 finds two different positive integer Master-Hits with the same q_A 5-adic E1-gcd signature and opposite torsion signs, carried by d_{++} and d_{+-}. Both satisfy the observed 29-expression exponent-one blocker condition; neither has f_1 square. This isolates the additional f_1=□ condition as the remaining possible global discriminator.
 See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
+
+
+## M-42 Gaussian-channel interpretation
+
+The involution's sign flip is not merely a change in an abstract residue: M-41 identifies it exactly with switching between Peschmann's disjoint Gaussian gcd bundles G_- and G_+. M-42 shows that the half-Kummer parity matrices remain blind to this switch, so the Gaussian channel is the missing signed coordinate. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
