@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "9e53b3b776cb93bcb021cfa4fa6367376ca41fff",
+  "snapshot_commit": "dd1c5981850990177b3479198fc23e6da430244f",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 112,
   "artifacts": [
@@ -191,8 +191,8 @@
     },
     {
       "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
-      "blob_sha": "419abf63328c58cd4bb715e38b3241e1f39b3393",
-      "size_bytes": 11121,
+      "blob_sha": "04751de5626f45f158b4dda1da48a7ccfa032829",
+      "size_bytes": 12484,
       "kind": "research_note",
       "description": "Exact cross-branch identification of the genus-five curve as the physical B-star cover; links the atom K4, second Kummer-sum K4, and affine torsion-orientation matrix."
     },
