@@ -418,3 +418,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `genus_five_star_k4_crosslink_audit.py` — symbolic verification of the three B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated 3-bit operator.
 
 - M-88 is registered in `research/claims.json` and `research/CLAIM_LEDGER.md` as a component crosslink, not a new overarching theorem family.
+
+
+## Genus-five character/divisor layer
+- `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md` — M-89; exact divisors of the six Kummer half-functions at the eight infinity points, 8-by-8 Hadamard character table, second-K4 edge labels, and triple-character genus-two quotient.
+- `genus_five_infinity_character_matrix_audit.py` — exact Hadamard orthogonality, divisor-sign, and second-K4 character-label audit.
