@@ -292,3 +292,6 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 
 
 - [Fifth elliptic factor explicit half](GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md) — derives a rational half on the complementary E_B quotient, completing the correlated five-point/five-half package; its new Kummer input is a weighted-sum triple. M-90; not a full-five descent proof.
+
+
+M-90 also proves that every odd prime dividing the exceptional weighted factor (V^2-U^2) is (1) or (7mod8): the former splits and the latter is inert in (mathbb Q(i)). This is a parameter-prime restriction only, not a statement that the prime divides the cuboid product.
