@@ -289,3 +289,16 @@ Asiryan's second paper proves that for each fixed positive squarefree \(N\), the
 p\mid N_i\quad\Longleftrightarrow\quad v_p(t_i)\ne0
 \]
 within the all-odd rank-two T branch and for odd \(p\mid N\). The forward edge divisibility is M-25; uniqueness of the nonunit is K-02/M-23–M-25. No statement is made at \(p=2\) or outside that branch.
+
+
+## 9. Asiryan's Sharipov-polynomial program: local fields plus low-genus curves
+
+The repository already records three successive polynomial papers; their scopes should be read as a ladder of partial irreducibility results, not as one completed cuboid proof.
+
+- **First polynomial, degree 8 (arXiv:2510.11768, v4 dated 2026-11-04).** The paper proves irreducibility of the first Sharipov cuboid polynomial for nonzero integer parameters with \(u^2\ne a^2\). Over \(\mathbb Q(\sqrt2)\), it factors into conjugate quartics; a hypothetical further factorization would yield a rational point on a genus-one quartic whose elliptic model is \(Y^2=X(X-8)(X-9)\), a rank-zero curve of conductor 48. The rational-point calculation then rules out the needed parameter values.
+- **Second polynomial, degree 10 (arXiv:2610.25319, v2).** The paper proves irreducibility for coprime positive parameters \(p\ne q\). It reduces possible linear and quadratic factors to rational points and horizontal conjugate pairs on a fixed genus-two curve, and uses a certified Jacobian rank bound plus a rank-one Chabauty–Coleman differential at the prime 3.
+- **Third polynomial, degree 12 (arXiv:2611.10012).** A uniform \(\mathbb Q_2\) factorization normal form, Newton polygons, Hensel lifting and a \(\mathbb Q_2(i)\)-norm obstruction exclude 54 of the 76 nontrivial complete degree partitions. Exactly 22 necessary patterns remain. The paper explicitly does not claim those patterns occur or prove full irreducibility.
+
+**Connection to our local matrix.** The degree-12 argument is particularly relevant methodologically: it converts polynomial factorization into a finite local support/degree-pattern problem, using \(2\)-adic valuations and a Gaussian norm obstruction. Our six-atom decoder likewise converts physical gcd data into a finite \(\mathbb F_2\) support vector, while M-24/M-25 lift support to \(p\)-adic valuations. A plausible crosswalk is to express the three Sharipov polynomial factor constants in terms of the six atoms and compare their \(\mathbb Q_2\)- and \(\mathbb Q_2(i)\)-square classes with the M-22 observation rows. This remains a proposed calculation; the polynomial factorization normal form is not a direct theorem about the M-25 \(N_i\).
+
+The first and second polynomial results use low-genus arithmetic (rank zero on a genus-one quotient; rank-one Chabauty on genus two), while Peschmann's final square condition leads to a genus-three curve and three elliptic quotients. This suggests an efficient strategy: use the lower-genus polynomial models to eliminate parameter subfamilies before invoking the more expensive genus-three/Mordell–Weil fiber machinery. The exact parameter maps and exceptional loci must be checked before combining these methods.
