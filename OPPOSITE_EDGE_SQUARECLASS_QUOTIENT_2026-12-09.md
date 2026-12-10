@@ -173,3 +173,8 @@ Suggested exact tests:
 The identities in §1 and the matrix calculation in §2 follow by direct substitution from the established six-atom and derived-triangle gcd formulas. The repository's K4 note already identifies the opposite edges geometrically, but the explicit three-variable factorization \(K_A=XY,K_B=YZ,K_C=XZ\), its rank-two quotient, and the common-twist ambiguity were not stated in the inspected K4, atom-visibility, or second-generation crosslink notes. This is a **new repository-level synthesis**, not an absolute novelty claim.
 
 No new computation was required for the 3-by-3 matrix: its rank and kernel are verified by direct row reduction. No scripts, external Lean builds, or independent CAS runs were performed in this pass. The result is a structural reformulation only. It does not eliminate a cuboid case, prove E1, or establish unrestricted nonexistence.
+
+
+## 8. Joint reconstruction with the physical and product-only projections
+
+The opposite-pair quotient loses the common twist when viewed only through T=HO. M-21 shows a different and stronger reconstruction when the full atom coordinates are retained: stack the physical incidence M, the product-only selector P, and O. The resulting six-column map has rank six over F2; the first two O rows suffice. Thus the opposite-edge pairing information complements the product-only star projection to recover every atom parity. This does not contradict the H-kernel: H is a quotient from three pair classes to three character products, whereas M+P+O is a map on the original six atom coordinates. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md.
