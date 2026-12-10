@@ -105,15 +105,20 @@ def check_d_plus_plus_residual():
             tau_exp = 0
             h1z_exp = 0
             q1_exp = e
+            r_exp = M
             assert 2 * q1_exp <= z_exp
+            assert q1_exp == min(r_exp, e)
 
             # If z is a p-unit, the one-coordinate branch puts p^e in s0.
             z_exp = 0
             tau_exp = e
             h1z_exp = 0
             q1_exp = 0
+            r_exp = 0
+            s_exp = M
             assert tau_exp + h1z_exp <= e
-            assert q1_exp == 0
+            assert q1_exp == min(r_exp, e)
+            assert e - q1_exp == min(s_exp, e)
         else:
             e = A
             # b<c with b+c=2e.
@@ -123,7 +128,11 @@ def check_d_plus_plus_residual():
                 h1z_exp = b
                 q1_exp = e - b
                 assert tau_exp + h1z_exp <= e
+                r_exp = e - b
+                s_exp = b
                 assert 2 * q1_exp <= c
+                assert q1_exp == min(r_exp, e)
+                assert e - q1_exp == min(s_exp, e)
 
             # b>c with c=e.
             for b in range(e + 1, 17):
@@ -132,7 +141,11 @@ def check_d_plus_plus_residual():
                 h1z_exp = e
                 q1_exp = 0
                 assert tau_exp + h1z_exp <= e
+                r_exp = 0
+                s_exp = e
                 assert 2 * q1_exp <= c
+                assert q1_exp == min(r_exp, e)
+                assert e - q1_exp == min(s_exp, e)
 
             # b=c with c<=e.
             for c in range(1, e + 1):
@@ -140,7 +153,11 @@ def check_d_plus_plus_residual():
                 h1z_exp = c
                 q1_exp = 0
                 assert tau_exp + h1z_exp == e
+                r_exp = 0
+                s_exp = e
                 assert 2 * q1_exp <= c
+                assert q1_exp == min(r_exp, e)
+                assert e - q1_exp == min(s_exp, e)
 
 
 def main():
