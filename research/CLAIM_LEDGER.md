@@ -210,3 +210,14 @@ Thus the base Gaussian Picard lattices are conjugate over \(\mathrm{GL}_3(\mathb
 exactly matching Sato's reported orbifold Euler number.
 
 This is an independent volume consistency check on the reported lattice index and ball quotient. The exact matrix and covering-degree identities are checked by picard_lattice_volume_crosscheck.py. It does not prove the index, the uniformization, or Sato's genus-at-most-one classification. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md; sources SRC-STOVER11, SRC-KNS89, and SRC-SATO.
+
+
+## M-34 — Unified physical-atom / torsion-weight / genus-five face fingerprint
+
+**Status:** exact synthesis of existing local theorems in the odd-prime all-odd rank-two Kummer-T branch; no global obstruction.
+
+The combined table in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` places, on one row for each allowed physical prime-support stratum, (i) the unique nonunit torsion parameter, (ii) its exact valuation magnitude from M-32, (iii) the only potentially odd edge among the six genus-five sums `BE,BG,BD,EG,ED,GD`, and (iv) the two elliptic quotient faces affected if that parity bit is nonzero.
+
+For the six support strata capable of a nonzero sum-edge bit, ordered `(v,e,q_A,q_B,q_C,singleton-B)`, the map to sum edges ordered `(BE,BG,BD,EG,ED,GD)` is a permutation matrix. The face-edge incidence matrix has rank 3, and each sum edge belongs to exactly two quotient faces. The full four-face Kummer matrix has rank 5 and common all-six-edge twist kernel. The companion `unified_prime_fingerprint_audit.py` checks the matrix ranks, all six one-edge states, and all 64 parity vectors.
+
+The synthesis highlights that the torsion index and magnitude can be fully determined even when the half-Kummer parity vector is zero (the (u), singleton-(A), and singleton-(C) strata). A nonzero half-Kummer image is therefore additional information, not a restatement of torsion allocation. The selected torsion sign and the relevant sum/difference factor remain unresolved. See M-23–M-25, M-28–M-32, and M-34's detailed note.
