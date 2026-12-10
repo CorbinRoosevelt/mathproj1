@@ -1,3 +1,5 @@
+> **SUPPORTING HISTORICAL AUDIT.** The QuarterFree route is not the primary line; Asiryan's rank-at-least-two theorem closes the rank-one bottleneck. Current priorities are in [research/STATUS.md](research/STATUS.md).
+
 # Strategic audit: do not spend the main effort on QuarterFree
 
 **Date:** 2026-12-09  
