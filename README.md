@@ -199,3 +199,6 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 
 - [E1 Gaussian composition translation](E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md) — M-53 translates Wongpradit–Sangwisut Lemma 10 exactly into the two E1-norm Gaussian compositions: q_B selects the conjugate product and q_C the direct product, to full common-content exponent. It does not determine the residual R/L cancellation.
+
+
+- [E1 residual selector / product-diagonal identity](E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md) — M-54; both q_B and q_C M-51 formulas reduce to the same normalized ratio EF/BC, and the product identity (EF)^2=(BC)^2+(AD)^2 forces lambda_p^2-1 to be a square modulo p. M-52's lambda_13=6 remains compatible; no global obstruction is claimed.
