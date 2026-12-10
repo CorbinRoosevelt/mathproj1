@@ -153,7 +153,6 @@
       "id": "SRC-AMRAL",
       "author": "AMRAL/PITC contributors",
       "title": "Perfect-cuboid formal and computational packages",
-      "url": "https://github.com/",
       "type": "grey_literature_archive",
       "status": "unverified",
       "notes": "Some packages explicitly uncompiled/unreviewed; do not count as verified theorems."
