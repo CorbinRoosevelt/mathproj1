@@ -165,3 +165,8 @@ The six edges also form three opposite-edge pairs: (u,q_B), (v,q_C), (e,q_A). Th
 ## Joint-view refinement
 
 The residual M-19 cycle is the triangle B-C-D. The opposite-edge matrix O observes pairings (u,q_B), (v,q_C), (e,q_A). Appending O to M+P kills the residual cycle and in fact makes the six-column map injective. This gives a direct graph explanation of M-21: the odd-root star and two opposite-edge pairing parities distinguish all six edge labels. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md. This remains a parity-level statement, not a weighted prime-to-Kummer theorem.
+
+
+## Minimal rooted-star decoder (M-22)
+
+The product-only data reveal two edges of the A-star, u=AC and v=AB. The A-incidence parity then reveals AD=q_A. One opposite-edge parity u+q_B reveals BD. The B-incidence parity then reveals BC=e, and C-incidence reveals CD=q_C. Thus the minimal decoder is a rooted propagation around K4: two known star edges plus A,B,C vertex incidences and one opposite-edge pair suffice. Exact inverse: see MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md. This is an F2 support decoder only.
