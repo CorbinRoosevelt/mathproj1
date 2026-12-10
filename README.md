@@ -298,3 +298,5 @@ M-90 also proves that every odd prime dividing the exceptional weighted factor (
 
 
 - [Five-factor affine Kummer gluing](FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md) — the fifth E_B Kummer vector is an affine function of the other four quotient vectors; the stacked 15x6 map remains rank 5 with the common all-six twist in its kernel. M-91; a concrete gluing relation, not a full Selmer computation.
+
+M-91 also maps M-28's six one-hot local sum-edge states through the fifth factor to three opposite-edge classes: BE/GD, BG/ED, and BD/EG. The four-quotient map remains injective on the seven local states, so this fifth-factor map is a coarser fingerprint rather than added discrimination.
