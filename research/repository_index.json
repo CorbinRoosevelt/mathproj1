@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5d0629f4e5e5739f56161d73b68669429b59cabd",
+  "snapshot_commit": "15eb03e892f585b75be970498dafeaba05013fb2",
   "count": 149,
   "entries": [
     {
@@ -209,8 +209,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "1d2bc55a659f141c05ab248b1f623aa532c158f6",
-      "size_bytes": 27561,
+      "blob_sha": "8ff8979739095917e53889bcebd736117a4e784c",
+      "size_bytes": 30146,
       "category": "research_note"
     },
     {
@@ -347,8 +347,8 @@
     },
     {
       "path": "LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md",
-      "blob_sha": "1446e511a90f7adbb23f2ce5d3a0e905dbf39885",
-      "size_bytes": 18333,
+      "blob_sha": "dff8f403e85375dc62b0d2ef9ecf6643e98931ed",
+      "size_bytes": 21017,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
-      "blob_sha": "277d92507811709fa55aa1a0c202b3e89aa65c51",
-      "size_bytes": 15447,
+      "blob_sha": "213edd53df494e2079a32849d639485345cfc1ef",
+      "size_bytes": 22800,
       "category": "research_note"
     },
     {
@@ -599,8 +599,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b0af8c328b1c95788864c57cd6b7ec3ce1910de1",
-      "size_bytes": 13106,
+      "blob_sha": "b54571f8a57f535501c0980e1bd595bfc112fd48",
+      "size_bytes": 13166,
       "category": "governance"
     },
     {
@@ -665,20 +665,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e2113faf0428c87504ccbb7b22f8d527feb777be",
-      "size_bytes": 24084,
+      "blob_sha": "8497ea30e7dc734448b79f62392d06ca288023bc",
+      "size_bytes": 24357,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "5226b1cf5dd2d63dd4fcea2031b25efe2dfe6738",
-      "size_bytes": 76149,
+      "blob_sha": "a36cb82d2d2a955323571e21a91fb2d0fb1911f5",
+      "size_bytes": 81711,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "210c66b25a81120978182dfec723f11254a6c561",
-      "size_bytes": 39200,
+      "blob_sha": "8c51a6cfb34c55da5350954b69e77a3da38bdc78",
+      "size_bytes": 40138,
       "category": "research_note"
     },
     {
