@@ -128,3 +128,8 @@ The AMRAL (g=p^2q) common-hypotenuse analysis gives a separate 2-adic valuation 
 ## Geometric S4 context (M-84)
 
 The K4 vertex-star in M-83 is the same edge-incidence geometry underlying the S4 action on the cuboid surface's four square-coordinate labels. M-84 identifies the six gcd atoms with the six K4 pair-sum edge labels and transports S4 into the M-22 observation basis. The weighted star adds endpoint sum/gap data to this incidence representation; the geometric S4 action itself does not guarantee preservation of the positive integral locus. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
+
+
+## M-85 crosslink: star legs and Euclid compensation factors
+
+M-83 identifies the unique p-divisible leg in each matching-triangle star from the weighted K4 valuation profile. M-85 adds the complementary Euclid-factor orientation: C_i=m_i(m_i+n_i) has odd p-valuation exactly when the selected t_i is negative, while for unit triangles C_j has odd valuation exactly when t_j=-1 mod p. The remaining task is to identify, in each star row, whether the p-divisible leg contributes the m_j, m_j+n_j, n_j, or m_j-n_j factor. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
