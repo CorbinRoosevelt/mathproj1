@@ -75,44 +75,21 @@ Suppose \(e_1\ne0\) and \(e_2=e_3=0\). Since \(t_2,t_3\) are p-adic units and \(
 
 These are exact residue restrictions, not contradictions. For p=2, the residue signs coalesce; the compatibility equation instead gives the corresponding valuation condition on \(t_2+t_3\).
 
-## 4. Refined shape of the three-nonzero case
+## 4. Why the three-nonzero case is now fully superseded
 
-Suppose all \(e_i\ne0\). Each is odd. Sort them as \(e_1\le e_2\le e_3\).
-
-If \(e_1<e_2\), the pair-sum valuation \(e_1+e_2\) is uniquely minimal unless \(e_2=e_3\). Thus a necessary condition is
+The intermediate pair-sum analysis shows that, if all three valuations are nonzero, the only patterns not immediately ruled out by a unique least-valuation summand are
 \[
-\boxed{e_1<e_2=e_3,}
+e_1<e_2=e_3
+\quad\text{or}\quad
+e_1=e_2=e_3.
 \]
-or else
-\[
-\boxed{e_1=e_2=e_3.}
-\]
-The strict pattern \(e_1<e_2<e_3\) and the pattern \(e_1=e_2<e_3\) are impossible because \(t_1t_2\) would be the unique least-valuation summand.
+In the first pattern, compatibility rules out all-positive valuations, leaving either exactly one negative valuation or three negative valuations. In the equal pattern, compatibility forces the common valuation to be negative. Thus every surviving three-nonzero pattern has an odd number of negative \(e_i\).
 
-In the \(e_1<e_2=e_3\) case, write \(t_j=p^{e_j}u_j\) with p-adic units \(u_j\). Then
-\[
-t_1t_2+t_1t_3=t_1(t_2+t_3),\qquad v_p(t_2t_3)=2e_2.
-\]
-Put \(a=e_1+v_p(t_2+t_3)\) and \(b=2e_2\). Since \(v_p(t_1(t_2+t_3)+t_2t_3)=0\), the exact alternatives are: (i) \(a=0<b\); (ii) \(a=b=0\) and the two unit residues do not sum to zero; or (iii) \(a=b<0\) and cancellation raises the valuation of their sum to zero. The case \(b<a\) is impossible because then the second summand is the unique least-valuation term; likewise \(a<b\) with \(a<0\) is impossible. In particular, if \(e_2>0\), then \(b>0\) and necessarily \(a=0\). If \(e_2<0\), then \(b<0\) and necessarily \(a=b<0\), with cancellation. If \(e_1+e_2>0\), the original pair products all have positive valuation and the equation is impossible; if \(e_1+e_2=0\), then the first two terms are units and their sum with the positive-valuation third term must be 1 modulo \(p\).
+But \(v_p(1-t_i)=e_i\) when \(e_i<0\), and \(v_p(1-t_i)=0\) when \(e_i>0\). The valuation of \(\prod_i(1-t_i)\) is therefore odd, contradicting its square condition. This is the complete elimination; no separate cancellation classification is needed for the current argument.
 
-In the equal case \(e_1=e_2=e_3=e\), all three pair products have valuation \(2e\). If \(e>0\), their sum cannot equal 1. Thus \(e<0\), and the unit parts must satisfy
-\[
-u_1u_2+u_1u_3+u_2u_3=p^{-2e}.
-\]
-This is a genuine cancellation condition, not an immediate contradiction.
+## 5. The prime 2
 
-## 5. The prime 2 gives one additional exclusion
-
-If \(2\mid N\), then \(e_i=v_2(t_i)\) obey the same parity conclusions from (1). In the three-nonzero equal-valuation case \(e_1=e_2=e_3=e\), each \(u_i\) is a 2-adic unit, hence odd. If \(e>0\), all three pair products are divisible by 4 and cannot sum to 1. If \(e<0\), then
-\[
-v_2(u_1u_2+u_1u_3+u_2u_3)=0,
-\]
-because the sum of three odd numbers is odd. Therefore the left side of the compatibility equation has valuation \(2e<0\), again impossible. So when \(2\mid N\), the equal three-nonzero valuation pattern is excluded:
-\[
-\boxed{e_1=e_2=e_3\ne0\text{ cannot occur at }p=2.}
-\]
-
-This leaves, at p=2, only the one-nonzero pattern or the strict two-level pattern \(e_1<e_2=e_3\).
+The three-nonzero case is already excluded at every prime, including \(p=2\), by the squareclass argument in §2. The earlier observation that the equal three-nonzero pattern is separately impossible at \(p=2\) is therefore redundant. At \(p=2\), the only surviving local possibility is exactly one nonzero \(e_i\). The two unit parameters are odd 2-adic rationals, and the compatibility equation imposes a high-order condition on their sum if the nonzero valuation is negative; this has not yet yielded a contradiction.
 
 ## 6. What remains
 
