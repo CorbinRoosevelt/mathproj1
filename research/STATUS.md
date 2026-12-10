@@ -1,7 +1,7 @@
 # Research status — canonical snapshot
 
 **Snapshot branch:** \`research/internet-update-2026-12-09\`  
-**Snapshot commit:** \`1d950a5b0071bc637a804775181c75498b6d2248\` (update this after edits)  
+**Snapshot commit:** see the branch head recorded in `research/repository_index.json`.
 **Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
 
 This file is the current status authority. The chronological \`RESEARCH_HANDOFF_2026-12-09.md\`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and \`RESEARCH_PROTOCOL.md\`.
