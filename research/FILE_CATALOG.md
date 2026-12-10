@@ -3,6 +3,7 @@
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
 ## Theorem consolidation
+- NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md — primary-source prior-art and family-by-family novelty audit for M-75–M-81; records known ingredients, candidate new cross-coordinate connections, evidence limits, and follow-up comparisons.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
 - `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json` — verbatim snapshot of the original M-01–M-54 claim registry.
 - `archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json` — first-pass 12-family registry snapshot.
