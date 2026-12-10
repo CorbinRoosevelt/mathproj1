@@ -51,6 +51,8 @@ There is **no local formalization of the perfect-cuboid reductions or theorems**
 
 There are also four Magma `.m` inputs and five `.txt` transcripts/reports in the root. See `research/FILE_CATALOG.md` for the complete list.
 
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — hand proof only; no script is needed for the primitive-Pythagorean square-class argument. It has not been formalized in the local Lean starter project. The proof's only imported structural inputs are the six-gcd identities and the established 2-adic separation of the two even edges.
+
 ## Important evidence gaps
 
 1. The former 25-entry `ARTIFACT_INDEX.json` referred to nested `10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/...` paths that are all absent from the current tree. It is preserved in `archive/`; do not cite those missing paths as present evidence.
