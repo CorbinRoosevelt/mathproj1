@@ -716,44 +716,17 @@
       ]
     },
     {
-      "id": "M-55",
-      "statement": "In the standard primitive opposite-parity master-tuple domain, the master/E1 normalization gcds have the exact coprime common-factor splits recorded in the component proofs; the master square condition forces the stated strict 2-adic gap, and the physical 5-support criterion identifies when the three E1 cross-gcds can be 5-adic units. These are exact coordinate constraints and crossed-triangle constructions, not an E1 contradiction.",
+      "id": "M-67",
+      "statement": "For primitive Euler bricks, the six pairwise-coprime gcd atoms u,v,e,q_A,q_B,q_C are exactly the six pairwise gcds of A,B,C,D and obey the physical length-incidence pattern. In the standard primitive opposite-parity master-tuple coordinates, the normalization gcds have the exact common-factor decompositions, the strict master 2-adic gap holds, and the physical 5-support criterion and one-atom 5-divisibility law give the recorded E1 signatures. Product-only complementary gcds impose the one-partial-coordinate rule; odd-prime valuation gaps determine support in N=sf(ABCD/2), and the stated q_A/q_C primes split in Z[i].",
       "status": "hand_proof_in_scope",
-      "scope": "Standard primitive opposite-parity master tuples; the 5-support clause is for hypothetical physical perfect cuboids.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Primitive Euler bricks for atom and 5-support structure; standard master tuples for normalization and 2-adic statements; perfect cuboids for D-divisibility, product-only coordinates, and N.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md",
         "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-        "verify_e1_gcd_factor_split.py"
-      ],
-      "source_ids": [
-        "SRC-PES-E1",
-        "SRC-PES-FIBERS",
-        "SRC-PLICK",
-        "SRC-YACHI"
-      ],
-      "gaps": [
-        "The crossed triples and gcd decompositions do not contradict E1",
-        "the 5-adic criterion locates support only."
-      ],
-      "legacy_component_ids": [
-        "M-01",
-        "M-02",
-        "M-03",
-        "M-04",
-        "M-05"
-      ]
-    },
-    {
-      "id": "M-56",
-      "statement": "For primitive Euler bricks, the six pairwise-coprime atoms u,v,e,q_A,q_B,q_C are exactly the six pairwise gcds of A,B,C,D and obey the four-length incidence pattern. The product-only complementary gcds impose the one-partial-coordinate rule. For odd primes, atom endpoint valuation gaps determine support in N=sf(ABCD/2), and exactly one atom contains 5; the stated q_A/q_C support primes split in Z[i].",
-      "status": "hand_proof_in_scope",
-      "scope": "Primitive Euler bricks for atom and 5-support structure; perfect cuboids for D-divisibility, product-only coordinates, N, and q_A/q_C cross-triangle conclusions.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
-      "source_files": [
+        "verify_e1_gcd_factor_split.py",
         "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
         "cross_gcd_trident_census.py",
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md",
         "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
         "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
         "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
@@ -763,20 +736,30 @@
         "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
       ],
       "source_ids": [
-        "SRC-PES-FIBERS",
         "SRC-PES-E1",
-        "SRC-ROBERTS",
+        "SRC-PES-FIBERS",
+        "SRC-PLICK",
         "SRC-YACHI",
+        "SRC-ROBERTS",
         "SRC-KANTHARR",
         "SRC-SOLOVYOV-DIVISOR",
-        "SRC-PLICK",
         "SRC-AMRAL-B46"
       ],
       "gaps": [
-        "The one-partial-coordinate rule does not eliminate a complete case",
-        "support alone does not recover torsion signs."
+        "No complete product-only case is eliminated.",
+        "The support data alone do not determine torsion sign or E1 residual square parity.",
+        "Different component clauses have different scopes; see archived component records."
       ],
       "legacy_component_ids": [
+        "M-55",
+        "M-56"
+      ],
+      "component_claim_ids": [
+        "M-01",
+        "M-02",
+        "M-03",
+        "M-04",
+        "M-05",
         "M-06",
         "M-07",
         "M-08",
@@ -787,11 +770,11 @@
       ]
     },
     {
-      "id": "M-57",
-      "statement": "The three derived right triangles have exact atom gcds K_A,K_B,K_C and the quarter-character orientation is determined by the 2-adic ordering of the even edges. Their half-angle parameters satisfy [t_1t_2t_3]=[N]. In the all-three-odd rank-two T branch, the remaining product(1-t_i)-square condition has the recorded physical and Euclid-parameter reformulations; the opposite-edge squareclass quotient recovers the three paired atom classes using the total atom class. The yachi three-class theorem remains externally source-inspected, not locally rebuilt.",
+      "id": "M-68",
+      "statement": "The three derived right triangles have exact atom gcds K_A,K_B,K_C and quarter-character orientation determined by the 2-adic ordering of the even edges. Their half-angle parameters satisfy [t_1t_2t_3]=[N]. In the all-three-odd rank-two T branch, the remaining product(1-t_i)-square condition has the recorded physical and Euclid-parameter reformulations. The opposite-edge squareclass quotient recovers the three paired atom classes once the total atom class is supplied.",
       "status": "hand_proof_in_scope",
-      "scope": "Hypothetical primitive positive perfect cuboid; T-target identities only in the all-three-odd rank-two Kummer-T branch; external yachi formalization not rebuilt locally.",
-      "evidence": "Component evidence is mixed and explicitly separated: M-12/M-13/M-15/M-17/M-20 are repository hand proofs in their stated scopes; M-10 is an external yachi Lean result that was source-inspected but not rebuilt. The legacy component records preserve each exact evidence label.",
+      "scope": "Hypothetical primitive positive perfect cuboid; T-target identities only in the all-three-odd rank-two Kummer-T branch.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
         "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
@@ -813,11 +796,14 @@
         "SRC-PES-E1"
       ],
       "gaps": [
-        "The product(1-t_i) condition is an equivalent reformulation",
-        "no cuboid is excluded",
-        "rank-three remains open."
+        "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
+        "The external yachi three-class formalization component was source-inspected but not locally rebuilt.",
+        "No cuboid is excluded; rank-three remains open."
       ],
       "legacy_component_ids": [
+        "M-57"
+      ],
+      "component_claim_ids": [
         "M-10",
         "M-12",
         "M-13",
@@ -827,11 +813,11 @@
       ]
     },
     {
-      "id": "M-58",
-      "statement": "The physical incidence, product-only selectors, and opposite-edge pairings form an F2 observation system on the six atom parities. The derived-triangle character rows add no physical row-space rank; the joint observation matrix has rank six, and an explicit six-observation decoder is dimension-minimal. The opposite-edge quotient's common twist is recovered by the total six-atom class.",
+      "id": "M-69",
+      "statement": "The physical incidence, product-only selectors, and opposite-edge pairings form an F2 observation system on the six atom parities. Derived-triangle character rows add no rank beyond physical incidence; the joint system has rank six and an explicit six-observation decoder, minimal by dimension. The opposite-edge quotient's common twist is recovered by the total six-atom class.",
       "status": "hand_proof_in_scope",
-      "scope": "Formal six-bit parity/squareclass model, applicable prime-by-prime to parity data, not full valuations.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Formal six-bit parity/squareclass model, prime-by-prime; not full valuation data.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
         "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
@@ -846,10 +832,13 @@
       ],
       "source_ids": [],
       "gaps": [
-        "Does not prove all formal states are realizable",
-        "does not recover valuation magnitudes, torsion signs, or E1 solvability."
+        "Does not prove every formal bit vector is realized by a cuboid.",
+        "Does not recover valuation magnitudes, torsion signs, or E1 solvability."
       ],
       "legacy_component_ids": [
+        "M-58"
+      ],
+      "component_claim_ids": [
         "M-16",
         "M-19",
         "M-21",
@@ -857,11 +846,11 @@
       ]
     },
     {
-      "id": "M-59",
-      "statement": "For odd p|N in the all-odd rank-two Kummer-T branch, the physical support stratum selects the unique nonunit torsion parameter t_i, and the endpoint valuation data give its exact magnitude (gap, sum, or singleton valuation). Its sign is determined by the normalized residue character rho_i. Explicit Q_5-local and master-parameter involution examples show that both signs can occur, so support and magnitude alone do not force the sign.",
+      "id": "M-70",
+      "statement": "For odd p|N in the all-odd rank-two Kummer-T branch, the physical support stratum selects the unique nonunit t_i; endpoint valuations determine its exact magnitude, and a normalized residue character determines its sign. The same support state maps to at most one of the six genus-five pair-sum parity edges. The four elliptic quotient half-points observe that edge on its two incident faces; their full Kummer map has rank five with common all-six-edge twist kernel, but is injective on the admissible seven-state image (zero or one edge). Local Q5/master involutions show both torsion signs can occur, so support and magnitude do not force sign.",
       "status": "hand_proof_in_scope",
-      "scope": "Odd primes; index/magnitude/sign classification and exact-one allocation only in all-odd rank-two Kummer-T; Q5 examples are local.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Odd p|N and all support-to-index/magnitude/sign and sparse Kummer claims only in the all-odd rank-two Kummer-T branch; Q5 examples are local.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
         "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
@@ -876,38 +865,9 @@
         "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
         "qA_signed_gcd_torsion_character_audit.py",
         "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
-        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md"
-      ],
-      "source_ids": [
-        "SRC-PES-FIBERS",
-        "SRC-PES-E1"
-      ],
-      "gaps": [
-        "No extension to O-target/rank three",
-        "local sign flexibility is not a global cuboid",
-        "global sign distribution remains open."
-      ],
-      "legacy_component_ids": [
-        "M-23",
-        "M-24",
-        "M-25",
-        "M-32",
-        "M-35",
-        "M-36",
-        "M-37",
-        "M-38"
-      ]
-    },
-    {
-      "id": "M-60",
-      "statement": "The four genus-five elliptic quotient half-points are encoded by pairwise products of six physical pair-sum classes on a K4. The full four-face Kummer map has rank five and common all-six-edge twist kernel. In the all-odd rank-two T branch, the admissible local sum-parity image is zero or one edge; the map is injective on those seven states, and a nonzero edge identifies its physical support stratum and exactly two incident quotient faces.",
-      "status": "hand_proof_in_scope",
-      "scope": "Odd p|N in all-odd rank-two Kummer-T for local sparsity/support; half-point identities in the stated genus-five model.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
-      "source_files": [
+        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
         "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
         "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-        "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
         "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
         "genus_five_half_kummer_sum_matrix_audit.py",
         "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
@@ -922,30 +882,44 @@
         "local_kummer_sparse_image_audit.py"
       ],
       "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1",
         "SRC-CIP"
       ],
       "gaps": [
-        "Kummer vector may vanish",
-        "no Selmer contradiction",
-        "fourth quotient completes geometry but adds no row-space rank."
+        "No extension to O-target or generated rank three.",
+        "A nonzero Kummer image is not forced; no Selmer contradiction follows.",
+        "The local sign flexibility models are not global positive integer cuboids."
       ],
       "legacy_component_ids": [
+        "M-59",
+        "M-60"
+      ],
+      "component_claim_ids": [
+        "M-23",
+        "M-24",
+        "M-25",
         "M-26",
         "M-27",
         "M-28",
         "M-29",
         "M-30",
         "M-31",
+        "M-32",
         "M-34",
+        "M-35",
+        "M-36",
+        "M-37",
+        "M-38",
         "M-46"
       ]
     },
     {
-      "id": "M-61",
-      "statement": "The master and E1 Gaussian normalizations are exactly primitive physical triangle Gaussian integers after division by their atom gcds. The nested norm identity yields a primitive Pythagorean/Gaussian-square condition, and the six physical atoms are the leg-gcd normalizers of the six face/body right triangles. Their common sides give an exact Gaussian triangle side-gluing network, not yet shown insoluble.",
+      "id": "M-71",
+      "statement": "The master and E1 Gaussian normalizations are exactly primitive physical triangle Gaussian integers after division by their atom gcds. The nested norm identity yields a primitive Pythagorean/Gaussian-square condition. The six physical atoms are the leg-gcd normalizers of the six face/body right triangles, whose common sides form an exact Gaussian triangle side-gluing network.",
       "status": "hand_proof_in_scope",
-      "scope": "Hypothetical primitive perfect cuboid in standard master-tuple orientation; Gaussian-square statements are necessary conditions.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Hypothetical primitive perfect cuboid in standard master-tuple orientation; Gaussian-square conditions are necessary.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
         "master_e1_nested_gaussian_square_audit.py",
@@ -960,21 +934,24 @@
         "SRC-PES-FIBERS"
       ],
       "gaps": [
-        "Side-gluing equations have not been shown insoluble",
-        "no global E1 or cuboid obstruction follows."
+        "The side-gluing equations have not been shown insoluble.",
+        "No global E1 or perfect-cuboid obstruction follows."
       ],
       "legacy_component_ids": [
+        "M-61"
+      ],
+      "component_claim_ids": [
         "M-39",
         "M-40",
         "M-50"
       ]
     },
     {
-      "id": "M-62",
-      "statement": "The four signed master gcd channels factor the Gaussian gcds as G_+=d_{+-}d_{-+} and G_-=d_{++}d_{--}. For q_A-supported primes, the torsion sign selects exactly one Gaussian channel and the corresponding E1 square-extraction side. The full physical support stratification separates q_A/g channel primes, q_B/q_C common-content primes, and remaining supports.",
+      "id": "M-72",
+      "statement": "The signed master gcd channels factor G_+=d_{+-}d_{-+} and G_-=d_{++}d_{--}; on q_A primes the torsion sign selects one channel and its E1 square-extraction side. The E1 norm factors f_1=RL with exact common content H=gcd(R,L)=q_Bq_C, so E1 is equivalent to both coprime factors R/H and L/H being squares, equivalently to the coprime product-and-sum system H(r^2+s^2)=W_1W_2 and Hrs=2abmn. q_B/q_C primes lie in common content, not G_±; their Gaussian composition allocation is known, while their residual leading-unit selector remains an independent unresolved datum. The explicit local compatibility and 13-adic countermodels show no forced orientation.",
       "status": "hand_proof_in_scope",
-      "scope": "Standard primitive opposite-parity master-tuple domain; torsion index/sign refinements use the all-odd rank-two Kummer-T branch.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Standard primitive opposite-parity master-tuple domain for E1 factorization and Gaussian channels; odd-prime q_A/q_B/q_C refinements in their stated support strata; local 13-adic countermodels are local only.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
         "gaussian_gcd_signed_channel_audit.py",
@@ -987,88 +964,53 @@
         "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
         "FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md",
         "full_physical_atom_e1_support_audit.py",
-        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
-      ],
-      "source_ids": [
-        "SRC-PES-FIBERS",
-        "SRC-PES-E1"
-      ],
-      "gaps": [
-        "Square extraction gives divisibility, not even total residual exponents",
-        "both q_A signs remain possible."
-      ],
-      "legacy_component_ids": [
-        "M-41",
-        "M-42",
-        "M-47",
-        "M-49"
-      ]
-    },
-    {
-      "id": "M-63",
-      "statement": "For the E1 norm f_1=RL, the exact common content is H=gcd(R,L)=q_Bq_C. Thus E1 is equivalent to the two coprime factors R/H and L/H each being squares, equivalently to the coprime product-and-sum system H(r^2+s^2)=W_1W_2 and Hrs=2abmn with r,s of opposite parity. q_B/q_C primes are common-content primes; the translated Gaussian composition theorem allocates their coordinate content but does not resolve residual cancellation.",
-      "status": "hand_proof_in_scope",
-      "scope": "Standard primitive opposite-parity master-tuple domain; exact algebraic equivalences, not proof E1 is impossible.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
-      "source_files": [
-        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
         "brahmagupta_e1_gcd_square_split_audit.py",
-        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
-        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
         "E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md",
         "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
         "support_stratified_e1_common_content_audit.py",
-        "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
         "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
         "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
         "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
-        "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md"
-      ],
-      "source_ids": [
-        "SRC-PES-FIBERS",
-        "SRC-PES-E1"
-      ],
-      "gaps": [
-        "Descent stalls without master-hit quartic coupling",
-        "q_B/q_C residual cancellation remains unresolved."
-      ],
-      "legacy_component_ids": [
-        "M-44",
-        "M-45",
-        "M-48",
-        "M-53"
-      ]
-    },
-    {
-      "id": "M-64",
-      "statement": "On equal-valuation q_B/q_C strata, the residual E1 leading-unit selector is an explicit torsion/Gaussian orientation product and also equals the normalized physical ratio (EF/p^h)/(BC/p^h). Its square differs from 1 by a square modulo p. Exact 13-adic countermodels show that the six local Gaussian-square conditions do not force this selector to 1.",
-      "status": "hand_proof_in_scope",
-      "scope": "Odd primes on equal-valuation q_B/q_C support strata; 13-adic countermodels are local.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
-      "source_files": [
-        "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
-        "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+        "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
         "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
         "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
         "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1"
+      ],
       "gaps": [
-        "No theorem selects R versus L residual cancellation",
-        "local compatibility is not a global obstruction."
+        "Neither the two coprime square conditions nor the product-and-sum reformulation has been shown insoluble with the Master-Hit quartic.",
+        "q_A channel selection does not control the remaining conjugate Gaussian-prime contribution.",
+        "q_B/q_C composition does not determine residual R-versus-L cancellation; the 13-adic examples block a local rigidity shortcut."
       ],
       "legacy_component_ids": [
+        "M-62",
+        "M-63",
+        "M-64"
+      ],
+      "component_claim_ids": [
+        "M-41",
+        "M-42",
+        "M-44",
+        "M-45",
+        "M-47",
+        "M-48",
+        "M-49",
         "M-51",
         "M-52",
+        "M-53",
         "M-54"
       ]
     },
     {
-      "id": "M-65",
+      "id": "M-73",
       "statement": "The inspected yachi Lean project reports that every perfect-cuboid edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors; the third Pythagorean triangle through the space diagonal is essential.",
       "status": "external_formalization_source_inspected_not_built",
-      "scope": "All perfect cuboids, as stated in the external yachi Lean source.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "All perfect cuboids, as stated in the external Lean source.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "LITERATURE_SWEEP_2026-12-09.md"
       ],
@@ -1076,19 +1018,21 @@
         "SRC-YACHI"
       ],
       "gaps": [
-        "External Lean project was not rebuilt",
-        "assumptions and primitive normalization have not been independently replayed."
+        "External Lean project was not rebuilt; assumptions and primitive normalization have not been independently replayed."
       ],
       "legacy_component_ids": [
+        "M-65"
+      ],
+      "component_claim_ids": [
         "M-11"
       ]
     },
     {
-      "id": "M-66",
+      "id": "M-74",
       "statement": "An explicit determinant-one integral change of basis identifies the standard Gaussian Picard Hermitian form with Sato's reported base form. Conditional on Sato's reported level-four index, the resulting orbifold Euler characteristic matches the independently reported value.",
       "status": "conditional",
-      "scope": "Conditional lattice identification and reported volume data only; unrelated to physical gcd/torsion/E1 chain.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "scope": "Conditional lattice identification and reported volume data only; unrelated to the physical gcd/torsion/E1 chain.",
+      "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
       "source_files": [
         "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
         "picard_lattice_volume_crosscheck.py"
@@ -1099,99 +1043,137 @@
         "SRC-KNS89"
       ],
       "gaps": [
-        "Does not prove Sato's index, ball uniformization, or curve classification",
-        "source manuscript remains unverified."
+        "Does not prove Sato's index, ball uniformization, or curve classification; source manuscript remains unverified."
       ],
       "legacy_component_ids": [
+        "M-66"
+      ],
+      "component_claim_ids": [
         "M-33"
       ]
     }
   ],
   "consolidation": {
-    "active_M_claims": "M-55 through M-66",
-    "active_M_count": 12,
-    "legacy_M_claims": "M-01 through M-54",
-    "legacy_claim_archive": "archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json",
+    "active_M_claims": "M-67 through M-74",
+    "active_M_count": 8,
+    "prior_family_archive": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
+    "original_component_archive": "archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json",
     "consolidation_note": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
     "mapping": {
-      "M-55": [
-        "M-01",
-        "M-02",
-        "M-03",
-        "M-04",
-        "M-05"
-      ],
-      "M-56": [
-        "M-06",
-        "M-07",
-        "M-08",
-        "M-09",
-        "M-14",
-        "M-18",
-        "M-43"
-      ],
-      "M-57": [
-        "M-10",
-        "M-12",
-        "M-13",
-        "M-15",
-        "M-17",
-        "M-20"
-      ],
-      "M-58": [
-        "M-16",
-        "M-19",
-        "M-21",
-        "M-22"
-      ],
-      "M-59": [
-        "M-23",
-        "M-24",
-        "M-25",
-        "M-32",
-        "M-35",
-        "M-36",
-        "M-37",
-        "M-38"
-      ],
-      "M-60": [
-        "M-26",
-        "M-27",
-        "M-28",
-        "M-29",
-        "M-30",
-        "M-31",
-        "M-34",
-        "M-46"
-      ],
-      "M-61": [
-        "M-39",
-        "M-40",
-        "M-50"
-      ],
-      "M-62": [
-        "M-41",
-        "M-42",
-        "M-47",
-        "M-49"
-      ],
-      "M-63": [
-        "M-44",
-        "M-45",
-        "M-48",
-        "M-53"
-      ],
-      "M-64": [
-        "M-51",
-        "M-52",
-        "M-54"
-      ],
-      "M-65": [
-        "M-11"
-      ],
-      "M-66": [
-        "M-33"
-      ]
+      "M-67": {
+        "prior_families": [
+          "M-55",
+          "M-56"
+        ],
+        "original_component_ids": [
+          "M-01",
+          "M-02",
+          "M-03",
+          "M-04",
+          "M-05",
+          "M-06",
+          "M-07",
+          "M-08",
+          "M-09",
+          "M-14",
+          "M-18",
+          "M-43"
+        ]
+      },
+      "M-68": {
+        "prior_families": [
+          "M-57"
+        ],
+        "original_component_ids": [
+          "M-10",
+          "M-12",
+          "M-13",
+          "M-15",
+          "M-17",
+          "M-20"
+        ]
+      },
+      "M-69": {
+        "prior_families": [
+          "M-58"
+        ],
+        "original_component_ids": [
+          "M-16",
+          "M-19",
+          "M-21",
+          "M-22"
+        ]
+      },
+      "M-70": {
+        "prior_families": [
+          "M-59",
+          "M-60"
+        ],
+        "original_component_ids": [
+          "M-23",
+          "M-24",
+          "M-25",
+          "M-26",
+          "M-27",
+          "M-28",
+          "M-29",
+          "M-30",
+          "M-31",
+          "M-32",
+          "M-34",
+          "M-35",
+          "M-36",
+          "M-37",
+          "M-38",
+          "M-46"
+        ]
+      },
+      "M-71": {
+        "prior_families": [
+          "M-61"
+        ],
+        "original_component_ids": [
+          "M-39",
+          "M-40",
+          "M-50"
+        ]
+      },
+      "M-72": {
+        "prior_families": [
+          "M-62",
+          "M-63",
+          "M-64"
+        ],
+        "original_component_ids": [
+          "M-41",
+          "M-42",
+          "M-44",
+          "M-45",
+          "M-47",
+          "M-48",
+          "M-49",
+          "M-51",
+          "M-52",
+          "M-53",
+          "M-54"
+        ]
+      },
+      "M-73": {
+        "prior_families": [
+          "M-65"
+        ],
+        "original_component_ids": [
+          "M-11"
+        ]
+      },
+      "M-74": {
+        "prior_families": [
+          "M-66"
+        ],
+        "original_component_ids": [
+          "M-33"
+        ]
+      }
     }
   }
 }
