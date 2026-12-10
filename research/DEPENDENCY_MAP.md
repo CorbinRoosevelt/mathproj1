@@ -8,6 +8,18 @@ The six pairwise-coprime gcd atoms form the common support layer for the master 
 
 The next cross-program bridge is recorded in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md`: all-odd and two-odd Kummer-T cases allocate each prime of (N) to one half-angle coordinate; its valuation sign selects a signed pair factor \\(\\Delta_i^\\pm\\). The same note combines the all-odd T denominator identity with M-15 to express ([N]) through three complementary Euclid factors. The physical six-atom to signed-pair-factor incidence table remains open; equal numbers of objects do not establish a bijection.
 
+### 0.1 Product-only visibility refinement (M-19)
+
+The physical incidence matrix M has rank 3. The derived-triangle character matrix T is already in row(M). The product-only partial-coordinate selector
+\[
+P=\begin{pmatrix}0&1&0&0&0&0\\1&0&0&0&0&0\\0&0&0&1&0&0\end{pmatrix}
+\]
+records x<-v, y<-u, z<-q_A. Exact F2 elimination gives rank([M;P])=5 and
+\[
+\ker([M;P])=\langle(0,0,1,0,1,1)\rangle=\langle[e q_B q_C]\rangle.
+\]
+Thus product-only information detects two of the three old incidence-kernel directions, leaving exactly the even-edge common atom times the two even-edge E1 cross-gcds as the blind formal class. This is a linear-algebra statement only: it does not determine actual valuations, the half-angle index, or a signed Delta factor. See `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19.
+
 ## 1. Direct master-tuple obstruction
 
 ```text
