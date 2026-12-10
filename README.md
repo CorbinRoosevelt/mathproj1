@@ -47,3 +47,6 @@ This repository is a research database, not a single linear proof. Its notes con
 
 
 [ K4 graph / cycle-cut synthesis](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md) — explains the six gcd atoms as edges of (K_4), the matrix kernel as its cycle space, product-only visibility as the star at (A), and E1 completion as observing an edge of the opposite triangle.
+
+
+- [Opposite-edge square-class quotient](OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md) — compresses the six K4 gcd atoms into three opposite-edge products X,Y,Z; the Beauville/derived-triangle character plane is their pairwise-product quotient, with one common square-class twist invisible.
