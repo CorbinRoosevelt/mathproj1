@@ -136,3 +136,10 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 | M-23 | Rationalized torsion identities; a nonunit t_i forces p to divide its physical endpoint pair (A,D), (B,D), or (C,D) | Hand proof from Pythagorean identities | Proved for all integer cuboid data; index interpretation is branch-limited | Sum/difference valuation split still needed to identify index/sign from atom data |
 
 | M-24 | For p|N in u,v,e, the endpoint with larger p-adic valuation selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3) | Hand proof by exact valuation comparison and cyclic symmetry | Proved for odd primes in ordinary-edge atoms; unique-index use is all-odd rank-two Kummer-T | q-atoms, D-only primes, exact valuation magnitude and signed Δ selection remain open |
+
+
+## M-25 — diagonal atom completion
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-25 | For odd \(p\mid N\) in the all-odd rank-two T branch, \(q_A,q_B,q_C\) force the unique nonunit \(t_1,t_2,t_3\), respectively; a D-only prime is impossible. Together with M-23/M-24 this completes support-to-index classification for all six atoms and singleton A,B,C. | Hand proof from product-difference identities and K-02 exact-one allocation | Proved in stated branch and prime-support scope | Sign of \(v_p(t_i)\) still depends on sum/difference valuation; no global obstruction |
