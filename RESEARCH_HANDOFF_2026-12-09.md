@@ -1953,3 +1953,22 @@ The trident was then cross-walked against the four signed gcd factors. Since \(p
 \gcd(q_A,d_{--})=1,\qquad q_A\mid d_{++}d_{+-}d_{-+}.
 \]
 For a \(q_A\)-prime, z is the partial coordinate; the prime is either z-only, paired with a full x, or paired with a full y. This is registered as M-08 and is now part of the primary E1 priority.
+
+
+## Six-gcd orthogonality and Beauville character bridge (2026-12-09)
+
+Set \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), \(e=\gcd(B,C)\), and retain \(q_A,q_B,q_C\). The six atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime. They satisfy
+\[
+uvq_A\mid A,\quad veq_B\mid B,\quad ueq_C\mid C,\quad q_Aq_Bq_C\mid D.
+\]
+This gives a four-length incidence matrix and makes the Beauville gcd invariant a product of six disjoint prime supports.
+
+The current yachi Lean main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 formally proves:
+- \(uveq_Aq_Bq_C\) is never \(2^k m^2\);
+- each of \(uvq_Bq_C,\ ueq_Aq_B,\ veq_Aq_C\) is never \(2^k m^2\), giving three pairwise-distinct Beauville square classes;
+- the corresponding three diagonal-sum products are congruent numbers with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\);
+- every edge has at least three distinct prime factors.
+
+These are external formalized results, source-inspected but not rebuilt in this run. The six-factor pairwise-coprime structure makes each four-factor character product a disjoint union of gcd-atom supports. At least two distinct atoms must have nontrivial odd squarefree part; if exactly two, they must lie in different pair-intersection classes \(\{u,q_B\},\{v,q_C\},\{e,q_A\}\).
+
+The key next mathematical target is now clear: map the three distinct Beauville/congruent-number square classes into the local rank-two Kummer parity table, and see whether a primitive relation forces two of them to coincide or forces a forbidden local class. This is an open bridge, not yet a contradiction.
