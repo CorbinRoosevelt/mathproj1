@@ -348,8 +348,8 @@ The exact factorization of r is
 \]
 Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected square-divisor statement
 \[
-\boxed{\frac{g}{\gcd(s,d_{++})}\mid r,\qquad
-\left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid\frac{m}{h}.}
+\boxed{\frac{g}{\gcd(s,g_-)}=\frac{g}{\gcd(s,d_{++})}\mid r,\qquad
+\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid\frac{m}{h}.}
 \]
 This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \(d_0=d_{--}g_+\) with \(g_+=d_{+-}d_{-+}\), it also gives
 \[
