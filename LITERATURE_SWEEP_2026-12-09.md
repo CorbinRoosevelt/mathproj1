@@ -236,7 +236,7 @@ Peschmann/Cipollini, AMRAL's \(448:1073\) slice and Ando's Prym family all show 
 
 Peschmann's blocker is a split prime \(p\equiv1\pmod4\) at which the two conjugate Gaussian valuations are unequal. yachi's support theorem constrains which of the seven cuboid lengths a prime may divide, and its edge theorem gives at least three distinct prime factors. The product-only work has a stronger exact support split, including a unitary divisor \(s\mid g\) and \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
 
-**Action:** pull every E1 blocker prime back through the master tuple and the physical cuboid lengths. Classify whether it is (i) a prime in \(g_0\), (ii) a prime supported on a pairwise gcd of the product-only triple, or (iii) a genuinely new split prime invisible to the current gcd factors. Peschmann's data says many higher-power factors are not visible in the three simple gcds; that residual population may be where a global argument is needed.
+**Action:** pull every E1 blocker prime back through the master tuple and the physical cuboid lengths. Use the new exact split \(g_0=\delta c\): a prime can lie in (i) \(\delta=\gcd(U_1,U_2)\), (ii) \(c=\gcd(W_1,V_2)\), or (iii) neither common-gcd factor and only appear in the residual primitive norm. Every prime of \(c\) is \(1\bmod4\), divides \(mn\), and is coprime to the product-only support factor \(s\mid\delta\). Then classify whether the prime is also supported on a pairwise gcd of the product-only triple. Peschmann's data says many higher-power factors are not visible in the three simple gcds; that residual population may be where a global argument is needed.
 
 ### Pattern F: Plick's \(5\)-adic condition is a missing global support constraint
 
