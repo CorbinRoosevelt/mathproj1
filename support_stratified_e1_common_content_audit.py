@@ -61,6 +61,7 @@ def audit(bound: int = 28) -> int:
                     for p in prime_divisors(H):
                         q_common_prime_cases += 1
                         assert Pp % p and Qp % p and Pm % p and Qm % p
+                        assert p % 4 == 1
                         assert Gp % p and Gm % p
 
                         h = vp(H, p)
