@@ -167,3 +167,8 @@ No perfect cuboid, global E1 obstruction, or universal sign selection is proved.
 - M-41/M-42: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md
 - M-44/M-45: BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md and E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md
 - M-46: LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md
+
+
+## M-48 support-stratification crosslink
+
+The q_A-exclusive channel must be distinguished from q_B/q_C common content: M-48 proves every odd q_B/q_C prime divides neither G_+ nor G_- and instead lies in H=gcd(R,L)=q_Bq_C. E1 tests the residual exponents after removing H on both normalized sides; rho_2 and rho_3 are explicit but not yet shown to select a residual side. See SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.
