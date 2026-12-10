@@ -31,6 +31,7 @@ There is **no local formalization of the perfect-cuboid reductions or theorems**
 | `torsion_t_branch_galois_action.py` | Galois-action consistency | Internal audit only |
 | `torsion_t_branch_real_component_audit.py` | Real-component check | Internal audit only |
 | `torsion_t_branch_rational_integral_sections.py` | Rational/integral section search | Search/check only |
+| `verify_e1_gcd_factor_split.py` | Exact finite regression for \\(g_0=\\gcd(U_1,U_2)\\gcd(W_1,V_2)\\), coprimality, primitive E1 coordinates and split-prime support | Run in analysis: PASS on 1,442,000 admissible tuples; the universal proof is in `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md` |
 | `verify_p2q_discriminant_obstructions.py` | Exact raw discriminant map for all 22 frontier representatives plus the 14 closure/conjugate checks, quartic-to-elliptic birational identity, and finite-field point counts | Latest run PASS: 14 closure/conjugate checks, all 22 frontier representatives, quartic identity, and point counts. These are symbolic/finite checks only; the written 2-isogeny descent in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` carries the rank-zero proof |
 | `verify_split_line_curves.py` | Exact SymPy check of six split lines | Regression check; classification scope is only the tested line arrangements |
 | `verify_rational_line_pencil_branch_count.py` | Exact SymPy branch-count check for one pencil | Symbolic regression; fixed slope only |
