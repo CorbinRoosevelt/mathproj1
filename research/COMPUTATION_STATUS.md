@@ -65,3 +65,5 @@ There are also four Magma `.m` inputs and five `.txt` transcripts/reports in the
 ## Reproducibility rule
 
 For every future computational claim, preserve: exact source input, software/version, deterministic seed, complete output, verifier script, expected result, and an explicit statement of what mathematical proposition the computation certifies. If any of these is absent, label the computation provisional or partial.
+
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — hand derivation only; no computation or local Lean formalization. The algebraic identities are exact consequences of the cited primitive-triangle and gcd formulas; no script was run for this note.
