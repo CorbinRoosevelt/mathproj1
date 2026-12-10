@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c253e8017345420770c8468f22d17b8bc3299fb5",
-  "count": 169,
+  "snapshot_commit": "39196587060f392376d3f88fb94abb395421365d",
+  "count": 171,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "f878c293790d50ba48d8c29d871ce2d30194e2c4",
-      "size_bytes": 12711,
+      "blob_sha": "1e6ba662f363285c5df58ba9c98d9a941c0d2b27",
+      "size_bytes": 13023,
       "category": "structured_data"
     },
     {
@@ -115,6 +115,18 @@
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
       "blob_sha": "aaab418706e5dc2a27f49727a15c995d0dd5e991",
       "size_bytes": 11161,
+      "category": "research_note"
+    },
+    {
+      "path": "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+      "blob_sha": "63113bcdd35eeccf4115bf94549e7690032a3532",
+      "size_bytes": 5512,
+      "category": "research_note"
+    },
+    {
+      "path": "brahmagupta_e1_gcd_square_split_audit.py",
+      "blob_sha": "c2fb75f03b158bda21bfaf3cd34b48bae4dc10f7",
+      "size_bytes": 1648,
       "category": "research_note"
     },
     {
@@ -149,8 +161,8 @@
     },
     {
       "path": "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
-      "blob_sha": "45ea0f58536f0a79c7b24656e6f60746b5eaae99",
-      "size_bytes": 5945,
+      "blob_sha": "80a7b1f5601bf4aecd78ef2228c1f1d3dd965ae6",
+      "size_bytes": 6323,
       "category": "research_note"
     },
     {
@@ -251,8 +263,8 @@
     },
     {
       "path": "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
-      "blob_sha": "320870bda13a3013fc128354662880306d849651",
-      "size_bytes": 6711,
+      "blob_sha": "25acbab177047e9abd789e441a157ed2e6dacfcc",
+      "size_bytes": 7204,
       "category": "research_note"
     },
     {
@@ -263,8 +275,8 @@
     },
     {
       "path": "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
-      "blob_sha": "cce172ec408a6b23aefb9ab072a7614bf290d54e",
-      "size_bytes": 7682,
+      "blob_sha": "7711be552a4cad9bfea206f26219b691c025a78c",
+      "size_bytes": 8152,
       "category": "research_note"
     },
     {
@@ -491,8 +503,8 @@
     },
     {
       "path": "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
-      "blob_sha": "8b29c62418c2659ed7fc8c869ec97e9754f5fc51",
-      "size_bytes": 6893,
+      "blob_sha": "054f11c7408a4f8c2eb63978abd8f3420c8f0688",
+      "size_bytes": 7240,
       "category": "research_note"
     },
     {
@@ -683,8 +695,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c03f9563f0dfbeb7912295d803f5008427c48882",
-      "size_bytes": 18578,
+      "blob_sha": "5f9f48667bf628f6a60ff98215af44c0f2b27dac",
+      "size_bytes": 19146,
       "category": "governance"
     },
     {
@@ -725,14 +737,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c253e8017345420770c8468f22d17b8bc3299fb5",
-      "size_bytes": 37890,
+      "blob_sha": "39196587060f392376d3f88fb94abb395421365d",
+      "size_bytes": 38401,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "c8539914e8bd5f75854bc5ba855118c5f66f6175",
-      "size_bytes": 83438,
+      "blob_sha": "ad8b14d4577aa5aa2feaf0fc80440e2cb66bcabd",
+      "size_bytes": 84657,
       "category": "structured_data"
     },
     {
@@ -749,8 +761,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5f59b0cf5097a15550b67cd769cb8141dd142b3b",
-      "size_bytes": 28862,
+      "blob_sha": "27ca94406e7817fe08e0984b9cd41b1199bae50f",
+      "size_bytes": 29239,
       "category": "research_note"
     },
     {
@@ -761,8 +773,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "99d14c5012a4b1d983f1ace1f2a4e0cefa8a94d1",
-      "size_bytes": 49541,
+      "blob_sha": "4a96a89a916d7cbc68af6fe3ad29507f223712cf",
+      "size_bytes": 50300,
       "category": "research_note"
     },
     {
@@ -845,8 +857,8 @@
     },
     {
       "path": "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
-      "blob_sha": "539f14998bbec097d7fabf53754a363699870841",
-      "size_bytes": 7234,
+      "blob_sha": "d1810205432c3b73329bfbb3c833a243e553e733",
+      "size_bytes": 7614,
       "category": "research_note"
     },
     {
