@@ -5,6 +5,8 @@
 This repository is a research database, not a single linear proof. Its notes contain results with different scopes and evidence levels. Start with the canonical knowledge base below rather than the chronological handoff.
 
 ## Canonical navigation
+- [Joint incidence–opposite-pair reconstruction](JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md) — combines physical, product-only, and opposite-edge matrices to recover all six atom parities over F2.
+
 
 [Repository architecture and preservation protocol](RESEARCH_ARCHITECTURE.md) — stable map of mathematical objects, cross-cutting interfaces, evidence labels, and data-preservation rules.
 [Literature supplement: congruent characters and rational cuboids](LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md) — Paulsen–West, Tou, MacLeod, Sawyer–Reiter, Sokolowsky et al., and strict model-scope comparisons.
