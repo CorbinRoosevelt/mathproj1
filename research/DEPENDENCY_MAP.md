@@ -8,7 +8,19 @@ The six pairwise-coprime gcd atoms form the common support layer for the master 
 
 The next cross-program bridge is recorded in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md`: all-odd and two-odd Kummer-T cases allocate each prime of (N) to one half-angle coordinate; its valuation sign selects a signed pair factor \\(\\Delta_i^\\pm\\). The same note combines the all-odd T denominator identity with M-15 to express ([N]) through three complementary Euclid factors. The physical six-atom to signed-pair-factor incidence table remains open; equal numbers of objects do not establish a bijection.
 
-### 0.1 Product-only visibility refinement (M-19)
+#
+
+## 0.2 Crossed visibility: physical support versus Kummer and E1 observation
+
+The note `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md` composes the current M-22/M-25/M-28–M-32/M-34/M-41–M-50 results into one prime-stratum dictionary. The key distinction is three different visibility systems:
+
+- M-22/M-77 decodes the six physical gcd-atom parities; it does not see the master-internal versus external split of u,v without the extra g-membership data.
+- M-46/M-78 decodes the sparse second-K4 sum-edge parity. It can see singleton B and the qB/qC/e/v strata, while u and singleton A/C have zero sum-edge state.
+- M-47–M-49/M-79 divide the E1 primes into exclusive (qA, u_in, v_in, singleton A), common-content (qB,qC), and invisible (e,u_out,v_out,singleton B,C) layers.
+
+In particular, v_in and v_out share the potential BE Kummer edge but occupy different E1 layers; singleton B is Kummer-visible but absent from R,L; singleton A and u_in are E1-exclusive but Kummer-zero. These are exact compositions under the stated all-odd rank-two T-branch hypotheses, not a single invertible matrix. The remaining global target is simultaneous compatibility of the three primitive Gaussian representations of the common norm, especially the qB/qC residual selector and the signed orientation data.
+
+## 0.1 Product-only visibility refinement (M-19)
 
 The physical incidence matrix M has rank 3. The derived-triangle character matrix T is already in row(M). The product-only partial-coordinate selector
 \[
