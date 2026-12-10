@@ -197,3 +197,8 @@ The three repository parameters \(t_1,t_2,t_3\) are exactly the first coordinate
 ## 2026-12-10 literature update: Cipollini genus-five Kummer crosswalk (M-26)
 
 Added GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md. The standard master tuple maps exactly to the direct genus-five curve in Cipollini's arXiv:2609.14526 by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). Its four split elliptic quotient points have explicit correlated halves, so all four 2-Kummer images are trivial. M-25's \(N_i\)-partition translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). This is a cross-coordinate identity, not an obstruction. Cipollini and Peschmann report exclusion of all 2,040 admissible fibers with \(m\le100\); no result for larger \(m\). The all-order p-adic height-tail proof is in Cipollini's companion package and has not been independently audited or replayed here. The new priority is to pull back the six atom divisors to the four elliptic halves and investigate their local denominators.
+
+
+## New cross-coordinate result (2026-12-10)
+
+- **M-27:** the explicit halves on the three pairwise elliptic quotients of the genus-five curve have Kummer coordinates given by pairwise products of ([t+y_i]), ([t+y_j]), and ([y_i+y_j]). Under the physical master-tuple map, the six linear forms are (B+E,B+G,B+D,E+G,E+D,G+D), forming a second K4 incidence pattern. This reuses the opposite-edge pairwise-product matrix but does not identify the two underlying class systems. The next open bridge is valuation incidence from these six sums to the original six gcd atoms and the M-25 torsion index.
