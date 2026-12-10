@@ -195,3 +195,8 @@ Peschmann's primary text, arXiv:2605.00573, Lemma 4.13 uses exactly the same \(g
 ## M-34 downstream crosslink
 The M-14 5-atom/E1 normalization signature now has a common comparison table with the all-odd rank-two T-branch torsion and genus-five half-Kummer data. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`; the E1 factor support is an additional coordinate, not yet proved incompatible with the Kummer fingerprint.
 
+
+
+## M-37 signed-torsion crosslink (2026-12-10)
+
+The q_A 5-adic sign ambiguity persists on the local master-parameter fiber: x=a/b↦−1/x preserves U_1/V_1 and reverses W_1/V_1, leaving both M and f_1 square conditions invariant. Thus the master/E1 square equations alone do not determine rho_1. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`. Exact positive-integer gcd and signed-blocker constraints remain open.
