@@ -192,4 +192,4 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 - [q_B/q_C residual Gaussian orientation factorization](QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md) — M-51 factors the common-content residual selector into the torsion character, the body-triangle Gaussian orientation, and the shared master factor; identifies exactly what the face triangle contributes and what remains open.
 
-- [13-adic q_B orientation countermodel](QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md) — M-52 constructs exact q_B and q_C local six-triangle solutions with full Z_13 Euclid/master lifts; the relevant torsion sign is 1 and theta_i(K/T)=6 mod 13, ruling out the naive first-order identity as a local consequence.
+- [13-adic q_B orientation countermodel](QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md) — M-52 constructs exact q_B and q_C local six-triangle solutions with full Z_13 Euclid/master lifts and all six normalized Gaussian squares locally; the relevant torsion sign is 1 and theta_i(K/T)=6 mod 13, ruling out the naive first-order identity as a local consequence.
