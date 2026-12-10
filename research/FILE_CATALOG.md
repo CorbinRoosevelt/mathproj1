@@ -423,3 +423,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Genus-five character/divisor layer
 - `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md` — M-89; exact divisors of the six Kummer half-functions at the eight infinity points, 8-by-8 Hadamard character table, second-K4 edge labels, and triple-character genus-two quotient.
 - `genus_five_infinity_character_matrix_audit.py` — exact Hadamard orthogonality, divisor-sign, and second-K4 character-label audit.
+
+
+## Fifth elliptic quotient
+- `GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md` — M-90; explicit rational half on the complementary E_B factor, its pairwise-product Kummer vector, and weighted-sum difference identities.
+- `genus_five_fifth_elliptic_half_audit.py` — symbolic duplication-formula and weighted-sum identity audit.
