@@ -113,3 +113,8 @@ These identities are in the corrected support-split note.
 ## Standing conditional hypotheses
 
 The user has authorized assuming **both abc and Vojta's conjecture** for this research. They are standing conditional working hypotheses, not claims of unconditional proof. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) for exact baseline formulations and restrictions. Any result using them must be labelled conditional, and Vojta applications must handle the exceptional Zariski-closed set explicitly. The first intended use is a height/finiteness attack on the product-only square-radicand family.
+
+
+## Conditional abc/Vojta applications
+
+The user has authorized assuming both abc over Q and full Vojta for algebraic points over number fields. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) for scope and use rules, and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md) for two exact abc inequalities and the Vojta geometry target. The abc inequalities are conditional necessary bounds, not an elimination. The naive weighted-projective Vojta model has a degenerate surface component and must be saturated before adjunction or height arguments.
