@@ -545,7 +545,7 @@
       "url": "https://doi.org/10.4153/CMB-1974-102-6",
       "type": "peer_reviewed_article",
       "status": "derived_family_local_divisibility",
-      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations.\n\nFull primary PDF read 2026-12-10. Defines the derived cuboid by pairwise products of an Euler brick's three edges, then reduction. For the derived Eulerian family, factors the body-diagonal square as F1F2F3F4, derives pairwise gcd restrictions (e.g. gcd(F1,F2)=gcd(F3,F4)=1), and shows the remaining square case forces a generator divisibility condition 705180. It is a family-specific exclusion with an exceptional case, not a global theorem."
+      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations.\n\nFull primary PDF read 2026-12-10. Defines the derived cuboid by pairwise products of an Euler brick's three edges, then reduction. For the derived Eulerian family, factors the body-diagonal square as F1F2F3F4, derives pairwise gcd restrictions (e.g. gcd(F1,F2)=gcd(F3,F4)=1), and shows the remaining square case forces a generator divisibility condition 705180. It is a family-specific exclusion with an exceptional case, not a global theorem.\n\nDetailed 2026-12-10 primary-source review: the derived Eulerian body-diagonal square factors into four quartic forms F1...F4 in Euclid parameters m,n. Their pairwise gcds are 1 except for controlled common factors 5 in cases 5|(m+n), 5|(m−n), 5|m, or 5|n. Mod-8 square incompatibility excludes generic cases; exceptional cases force 705180|m or 705180|n, with congruence computation over primes below 1000. This is not a completed exclusion by Spohn alone; Chein 1977 and Lagrange 1979 close the family-specific gap."
     },
     {
       "id": "SRC-CHEIN-DERIVED",
@@ -555,7 +555,7 @@
       "url": "https://doi.org/10.4153/CMB-1977-076-8",
       "type": "peer_reviewed_article",
       "status": "derived_eulerian_family_exclusion",
-      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids.\n\nFull primary PDF read 2026-12-10. Closes Spohn's exceptional-generator case for the derived Eulerian triple: for a primitive Pythagorean generator (a,b,c), the derived triple's sum of squares is never a square. The proof rewrites the expression as a sum of two coprime squares and uses the primitive Pythagorean parametrization to obtain a contradiction. Scope is exactly the derived Eulerian family, not all Euler bricks or all perfect cuboids."
+      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids.\n\nFull primary PDF read 2026-12-10. Closes Spohn's exceptional-generator case for the derived Eulerian triple: for a primitive Pythagorean generator (a,b,c), the derived triple's sum of squares is never a square. The proof rewrites the expression as a sum of two coprime squares and uses the primitive Pythagorean parametrization to obtain a contradiction. Scope is exactly the derived Eulerian family, not all Euler bricks or all perfect cuboids.\n\nDetailed 2026-12-10 primary-source review: closes Spohn's exceptional 705180-divisibility case. The sum of squares of the derived Eulerian triple is rewritten as a sum of two coprime squares; primitive Pythagorean parametrization yields the quartic s^4+18s²t²+t^4=r², excluded using Pocklington. Scope remains exactly the derived Eulerian family."
     },
     {
       "id": "SRC-LAGRANGE-DERIVED",
@@ -565,7 +565,7 @@
       "url": "https://doi.org/10.4153/CMB-1979-031-7",
       "type": "peer_reviewed_article",
       "status": "derived_cuboid_family_exclusion",
-      "notes": "French-language treatment proving the derived cuboid of an Eulerian cuboid is never perfect and extending the family-specific argument. Explicitly notes Spohn's earlier proof was incomplete in an exceptional case."
+      "notes": "French-language treatment proving the derived cuboid of an Eulerian cuboid is never perfect and extending the family-specific argument. Explicitly notes Spohn's earlier proof was incomplete in an exceptional case.\n\nDetailed 2026-12-10 primary-source review: proves that for prime p≡5 mod 8 with no prime divisor of p−1 congruent to 1 mod 4, (x²−py²)²+4x²y²=z² has only trivial xy=0 solutions, by infinite descent. Taking p=5 closes the derived-Eulerian case. This is a family-specific theorem, not a global cuboid obstruction."
     },
     {
       "id": "SRC-LAGRANGE-ENTIER",
@@ -705,7 +705,7 @@
       "url": "https://books.google.com/books?id=3r0-JuJ2M8AC",
       "type": "peer_reviewed_article",
       "status": "classical_diophantine_antecedent",
-      "notes": "Cited by Chein, Lagrange and later cuboid literature in the derived-cuboid lineage. The precise lemma used by those authors should be traced in the original before applying it to the current support arguments."
+      "notes": "Cited by Chein, Lagrange and later cuboid literature in the derived-cuboid lineage. The precise lemma used by those authors should be traced in the original before applying it to the current support arguments.\n\n2026-12-10 cross-check: Chein 1977 and Lagrange 1979 use the quartic x^4+18x²y²+y^4=z² in the derived-Eulerian exclusion. Korec 1992 independently invokes this special case but notes an error in Pocklington's wider coefficient list and gives a separate reduction for the needed case. Treat the specific quartic lemma as the cited antecedent; do not assume the full tabulation is error-free."
     },
     {
       "id": "SRC-BREMBNER-GUY",
