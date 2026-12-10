@@ -433,3 +433,11 @@ Its output is a six-position leg-incidence vector: exactly one leg in each primi
 ## Valuation-leader star cross-family consequence
 
 `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` composes the six-atom pairwise-coprime support theorem with the three matching-triangle normalizers. For odd p|N, support size is one or two and the positive valuations have a unique leader; subtracting the three matching minima leaves exactly the three K4 edges incident to that leader. This geometric implication is independent of the Kummer rank/target. Only the final label of the center by t1/t2/t3 depends on the all-odd rank-two T branch. The star vectors form the four vertex rows of the K4 cut code. This does not imply any global contradiction.
+
+## Weighted star valuation decoder (M-83)
+
+The dependency chain is
+
+`six pairwise-coprime physical gcd atoms + three exact matching-triangle normalizers -> valuation-leader star (VALUATION_LEADER_STAR_THEOREM_2026-12-10.md) -> weighted profile`.
+
+For an atom-supported prime with endpoint valuations r,s, the three positive star-leg valuations are (r+s, |r-s|, |r-s|); the sum occurs on the normalized leg corresponding to the supporting atom. Hence the weighted star itself recovers the physical atom and the unordered endpoint valuations. For singleton support it gives (r,r,r). Composing with M-32 in the all-odd rank-two T branch gives an independent torsion-magnitude check: gap for ordinary atoms, sum for diagonal atoms. This is M-83, a local reconstruction theorem, not a global obstruction. The sign still requires the Gaussian orientation character.
