@@ -265,3 +265,8 @@ The M-36 q_A local sign ambiguity persists after passing to standard Euclid mast
 ## Signed q_A channel and E1 blocker test (M-38; 2026-12-10)
 
 The q_A torsion sign is exactly the character of the signed gcd channel carrying p: d_{++},d_{--} give +1; d_{+-},d_{-+} give −1. The perfect-cuboid product-only gcd lemma excludes d_{--} but leaves both signs. Two positive integer Master-Hits exhibit opposite signs with q_A=5 and the same E1 valuation signature (2,1,1); both also satisfy the observed exponent-one blocker condition against the full 29-entry canonical list. Their f_1 values are nonsquares, so this does not lift to a perfect cuboid or address the additional f_1-square condition. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
+
+
+## Nested master/E1 Gaussian-square reduction (M-39; 2026-12-10)
+
+The master and E1 square conditions are now coupled by the identity f1=M+(U1U2)^2. If both norms are squares, (T,U1U2,S) is a Pythagorean triple, primitive after dividing by h=gcd(T,U1U2). In Gaussian form (T+iU1U2)/h is a square up to a unit. The primitive master and E1 Gaussian integers are also squares up to units, and their shared imaginary coordinate imposes the ratio d/g0. This sharpens the remaining task to compatibility of two linked Gaussian-square parameterizations with the signed gcd channels. No contradiction has yet been derived. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
