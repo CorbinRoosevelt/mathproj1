@@ -16,15 +16,15 @@ This repository is a research database, not a single linear proof. Its notes con
 3. [Torsion-T / six-atom / Euclid crosswalk](TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md) — prime allocation, signed pair factors, six physical gcd atoms, and complementary Euclid-factor squareclass.
 4. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
 5. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID; machine-readable [claims.json](research/claims.json).
-5. [Dependency map](research/DEPENDENCY_MAP.md) — which results would imply what, and where the proof chains stop.
-6. [Computation and formalization status](research/COMPUTATION_STATUS.md) — what code and formalization actually exist, what has been run, and evidence gaps.
-7. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
-8. [Literature source registry](research/sources.json) — machine-readable bibliography with evidence-quality labels.
-9. [Expanded literature bibliography](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) — historical and modern literature, surface/elliptic methods, number-field variants, formalization repositories, and research crosswalks.
-10. [Second-wave literature sweep](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md) — newly recovered primary sources on derived cuboids, classical tables, Gaussian-integer cuboids, Luca's square-triangle equivalence, and the modular box surface.
-11. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
-12. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
-13. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
+6. [Dependency map](research/DEPENDENCY_MAP.md) — which results would imply what, and where the proof chains stop.
+7. [Computation and formalization status](research/COMPUTATION_STATUS.md) — what code and formalization actually exist, what has been run, and evidence gaps.
+8. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
+9. [Literature source registry](research/sources.json) — machine-readable bibliography with evidence-quality labels.
+10. [Expanded literature bibliography](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) — historical and modern literature, surface/elliptic methods, number-field variants, formalization repositories, and research crosswalks.
+11. [Second-wave literature sweep](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md) — newly recovered primary sources on derived cuboids, classical tables, Gaussian-integer cuboids, Luca's square-triangle equivalence, and the modular box surface.
+12. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
+13. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
+14. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
 
 ## Main mathematical routes
 
