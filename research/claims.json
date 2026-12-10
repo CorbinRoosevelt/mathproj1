@@ -1193,6 +1193,35 @@
           "General-type surface geometry, 48-node resolution, K3 quotient and rank-20 Néron–Severi analysis are prior art; do not attribute the face-cuboid K3 Picard rank to the full perfect-cuboid surface."
         ]
       }
+    },
+    {
+      "id": "M-83",
+      "statement": "For every odd prime p|N in a hypothetical primitive perfect cuboid, the three normalized legs incident to the valuation-leading vertex have valuations (r+s, |r-s|, |r-s|) on a two-vertex physical gcd-atom support, with the unique sum on the leg corresponding to that atom; singleton support gives (r,r,r). Thus the weighted star identifies the supporting physical atom and recovers both endpoint valuations.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes dividing N in any hypothetical primitive perfect cuboid with integral body diagonal. The geometric weighted profile is branch-independent. Its composition with M-32's torsion magnitude statement requires the all-odd rank-two Kummer-T branch.",
+      "evidence": "Exact support-by-support substitution into the three matching-triangle normalized-leg valuation formulas; bounded exhaustive audit over 480 singleton/two-vertex valuation patterns through endpoint bound 12.",
+      "source_files": [
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "weighted_valuation_star_audit.py",
+        "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+        "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not determine the sign of v_p(t_i), the E1 side allocation, or the genus-five half-Kummer classes.",
+        "Does not imply a Selmer obstruction, height bound, or global nonexistence.",
+        "External literature priority has not been exhaustively searched."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_synthesis_external_priority_unchecked",
+        "prior_art": "The three matching-triangle normalizers and the unweighted valuation-leader star are already in the repository; M-32 supplies exact torsion magnitudes in the T branch. M-83 adds the exact weighted leg profile and local endpoint reconstruction. No claim of absolute novelty is made.",
+        "connection": "The weighted star is a valuation-level decoder complementary to M-22's F2 atom-parity decoder and to M-34/M-46's sparse genus-five sum-Kummer fingerprint.",
+        "confidence": "high",
+        "caveats": [
+          "The finite audit is corroboration; the universal result rests on the explicit support-by-support proof.",
+          "Keep the geometric theorem separate from the T-branch torsion interpretation."
+        ]
+      }
     }
   ],
   "consolidation": {
