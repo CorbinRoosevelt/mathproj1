@@ -347,4 +347,4 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md` — direct source-by-source novelty audit of M-75 (Plick/yachi), M-78 (Cipollini/Korec), and M-79 (Peschmann/Wongpradit–Sangwisut); distinguishes established components from the remaining six-atom, Kummer, and E1 cross-coordinate refinements.
 
-- M-55 crosslink in `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`: exact Korec 1992 k_i=0 slope identities, Theorem 3.2 quadratic compatibility in Q_i form, and composition with M-54's lambda=theta_B theta_C; the final elimination remains open.
+- M-55 crosslink in `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`: corrected Korec 1992 k_i=0 slope identities and the finding that Theorem 3.2 is exactly the pre-existing face equation B²+C²=G², not an independent residual-selector constraint.
