@@ -253,3 +253,8 @@ the alternative square test gives
 which is a square. Thus the relevant Korec parameter congruences through Theorem 3.3 do not eliminate the M-52 local residual value.
 
 This is a residue-level witness, not a global integer parameter tuple: it does not assert the exact integer parity conditions (a_i) odd, (b_i) even, nor a common integer n. It shows that the mod-13 consequences of Korec's allocation/compatibility theorems do not force the residual selector to be ±1. The full ℤ_13 master lift and the six local Gaussian-square conditions are established in Sections 5 and 7 above.
+
+
+## Product-diagonal consistency crosslink
+
+The 13-adic value lambda_13=6 is compatible with the product-diagonal primitive-triangle law: lambda_13^2-1=9=3^2 mod 13. The new exact integer normalizer uvq_Bq_C is recorded in PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md; it does not remove the local freedom exhibited here.
