@@ -185,3 +185,6 @@ The two nonzero coordinates in each \(\phi(e)\) are the two \(E_B\) 2-torsion Ku
 - GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md — M-28 sparse one-edge local image.
 - LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md — M-46 injectivity on the seven admissible local states.
 - CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md and WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md — M-85/M-86 Euclid factor locations.
+
+
+The physical six sums differ from \(L_i,S_{ij}\) by the common scale \(U/A\). Its valuation contributes the all-six vector \(111111\), which lies in \(\ker\phi\). Therefore the displayed \(\phi(s_p)\) is independent of that common normalization and applies directly to M-28's physical sum-parity vector.
