@@ -1445,3 +1445,25 @@ Full proof and corrected master-tuple scope: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTI
 
 **Next primary task:** analyze the one-coordinate \(h_1\) contribution using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\), and do not restore the residual \(q_0^2\mid z\) claim without a new prime-by-prime proof.
 
+
+
+## §65. One-coordinate h_1 placement in the master tuple
+
+A further prime-by-prime comparison of the direct formulas
+\[
+x=v(a-b)^2,\quad y=u(m_0-n)^2,\quad A=guv=rs
+\]
+with the corrected one-coordinate valuation table proves
+\[
+h_1=h_{1,x}h_{1,y}h_{1,z},\quad
+h_{1,x}=\gcd(h_1,v),\quad
+h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid g,
+\]
+with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only primes \(v_p(h_1)=v_p(u)\); at z-only primes \(v_p(h_1)\le v_p(g)\). Consequently
+\[
+\boxed{h_1\mid guv,\qquad r s_0=\frac{guv}{h_1}.}
+\]
+The full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §6.
+
+The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
+
