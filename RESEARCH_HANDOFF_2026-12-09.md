@@ -1618,3 +1618,18 @@ For $f=mS/(m-\kappa)$, direct parametrization of each component gives a rational
 None of these lines meets the cuboid open: $x=y$ and $x=-y$ contradict $x>y>0$, while the other four are not defined over $\mathbb Q$ and cannot contain a rational point with nonzero coordinates. Thus this complete split-line calculation removes one natural family of candidate exceptional curves, but does not classify nonsplit lines, higher-degree rational curves, or elliptic curves on the K3 base.
 
 Regression script: [verify_split_line_curves.py](verify_split_line_curves.py). It was executed with exact SymPy algebra and returned: `exact split-line checks passed`, 15 perfect matchings, six collinear matchings, six split lines, and $b(D)=4$. The first draft of the script failed because of a sign-normalization expectation and then a denominator-sign mismatch; both were corrected, and the corrected script was rerun successfully. This is a regression check, not formal proof assistant verification or an independent review.
+
+
+## §71. Rational coordinate-node pencil has residual branch count eight
+
+For a cuboid, set $c=y/x\in\mathbb Q$ and $t=z/x$. Since $x>y>z>0$, $0<c<1$. The point $[x:y:z]$ lies on the rational line $y=cx$ through $P_z=[0:0:1]$. Its normalization on the K3 double plane is the genus-one curve
+```
+E_c: kappa^2 = (1+c^2)(1-t^2)(c^2-t^2).
+```
+On it, $m=ct$, $S=1+c^2-t^2$, $Q=(1+c^2)t^2-c^2$, and $m^2-kappa^2=SQ$.
+
+The restricted function $f=mS/(m-kappa)$ has exactly eight odd places: two simple zeros over $t=0$; one odd place over each of the two roots of $S=0$; one odd place over each of the two roots of $Q=0$; and two simple poles over $t=\infty$. The complementary factors are nonzero because $c^4+c^2+1>0$ for real $c$. At the four first-cover branch points $t=\pm1,\pm c$, $f$ is a unit. The infinity chart $u=1/t$, $kappa=lambda/u^2$, gives $lambda^2=(1+c^2)(u^2-1)(c^2u^2-1)$ and a simple pole at each of the two points at infinity.
+
+Thus $b(E_c)=8$ and the second-cover lift has genus $2\cdot1-1+8/2=5$. This proves that every fixed rational-slope fiber through $P_z$ lifts to a genus-five curve. Faltings gives finitely many rational points on each fixed fiber, but the slope $c$ varies through infinitely many rationals, so this is not global finiteness. It also does not classify horizontal exceptional curves. Full derivation: [RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md](RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md); regression: [verify_rational_line_pencil_branch_count.py](verify_rational_line_pencil_branch_count.py).
+
+The exact SymPy regression was run after correcting three overly strict structural-expression comparisons to algebraic simplification checks; it returned `exact rational-pencil branch-count identities passed`. This remains an algebraic regression check, not formal proof-assistant verification.
