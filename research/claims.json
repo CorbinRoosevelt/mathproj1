@@ -1500,6 +1500,29 @@
         "No simultaneous local Selmer incompatibility, height bound, or global perfect-cuboid obstruction is proved."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-36",
+      "statement": "At p=5 in the q_A support stratum, both signs of the unique nonunit t_1 occur on Q_5-points satisfying all four coupled Pythagorean square equations and the unique-nonunit T-index valuation condition. The explicit local data A=25,B=1,C=32 give E^2=626,F^2=1649,G^2=1025,D^2=1650; choosing the E square-root branch E≡±1 mod 5 while F≡2 mod 5 gives rho_1=±1 and v_5(t_1)=±3, while t_2,t_3 remain units.",
+      "status": "hand_proof_in_scope",
+      "scope": "Q_5-local q_A support stratum; all four Pythagorean square equations; unique-nonunit T-index valuations",
+      "evidence": "Hensel lifting: the four unit square classes are 1,4,1,1 modulo 5; changing E to its other 5-adic square root preserves all squared equations and valuation data while reversing rho_1. Finite precision audit through 5^8.",
+      "depends_on": [
+        "M-14",
+        "M-25",
+        "M-32",
+        "M-35"
+      ],
+      "source_files": [
+        "Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md",
+        "qA_5adic_torsion_sign_local_audit.py"
+      ],
+      "gaps": [
+        "The local branches are not shown to lift to positive integer solutions of the four square equations.",
+        "No global perfect-cuboid solution or Euler-brick with integer space diagonal is constructed.",
+        "Additional master-tuple, E1, height, or global elliptic-quotient constraints may still distinguish the branches."
+      ],
+      "source_ids": []
     }
   ]
 }
