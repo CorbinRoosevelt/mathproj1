@@ -330,3 +330,8 @@ The torsion-T layer has an exact interface to physical endpoint support: t1=(EFâ
 
 
 | Genus-five curve / correlated Kummer halves | Peschmann master tuple + Cipollini curve | Exact coordinate map \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\); four explicit doubled quotient points; M-25 edge partition becomes Euclid-factor support | Pullback of six atom divisors to the four halves; audit all-order height tail proof | GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md |
+
+
+## M-28: physical atoms to genus-five half-Kummer sums
+
+M-25 gives the prime support and unique torsion index; M-27 factors the half-point Kummer coordinates into six sum classes; M-28 gives their local parity fingerprints using the five square-product identities and the exceptional `A^2-C^2` identity. The stacked half-Kummer map has rank 5 and common-twist kernel. The fourth elliptic quotient `E_Sigma` remains to be incorporated into a complete simultaneous local image analysis. See `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`.
