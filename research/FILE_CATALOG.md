@@ -6,6 +6,9 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
+## Atom-visibility synthesis
+- `ATOM_VISIBILITY_MATRIX_2026-12-09.md` — adds the product-only partial-coordinate selector to the six-atom F2 incidence matrix; exact rank 5 and residual kernel class [e q_B q_C].
+
 ## Deep literature connection map
 - `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md` — bibliography-mined crosswalk of Stoll–Testa's Picard lattice, Galois action, K3 quotients and fibrations; symmetric-differential/Vojta curve bounds; Freitag–Salvati Manni level-8 modular interpretation; Top–Yui congruent-number/Kummer literature; Bremner and Colman parameterizations; and prioritized atom/torsion/curve crosswalks.
 
