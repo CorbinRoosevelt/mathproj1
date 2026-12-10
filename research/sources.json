@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-09",
+  "sources": [
+    {
+      "id": "SRC-PES-QUARTIC",
+      "author": "René Peschmann",
+      "title": "Quartic reductions and elliptic obstructions for perfect Euler bricks",
+      "identifier": "arXiv:2604.09328",
+      "url": "https://arxiv.org/abs/2604.09328",
+      "type": "preprint",
+      "status": "external_method_source",
+      "notes": "Genus-three quartic, Klein-four elliptic quotients, Kummer character, 2-descent; residual classes remain."
+    },
+    {
+      "id": "SRC-PES-FIBERS",
+      "author": "René Peschmann",
+      "title": "A torsion-intersection proof of perfect-cuboid nonexistence on 1,072 explicit master-tuple fibers",
+      "identifier": "arXiv:2604.28072",
+      "url": "https://arxiv.org/abs/2604.28072",
+      "type": "preprint",
+      "status": "external_bounded_theorem_claim",
+      "notes": "Theorem 2.4 master tuple for every primitive Euler brick; Theorem 4.5 bounded 1,072 fibers max(m,n)<=100."
+    },
+    {
+      "id": "SRC-PES-E1",
+      "author": "René Peschmann",
+      "title": "Exponent-one blockers and a Mordell-Weil construction of Euler bricks",
+      "identifier": "arXiv:2605.00573",
+      "url": "https://arxiv.org/abs/2605.00573",
+      "type": "preprint",
+      "status": "conjecture_and_method",
+      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only."
+    },
+    {
+      "id": "SRC-CIP",
+      "author": "Ricky Cipollini",
+      "title": "Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem",
+      "identifier": "arXiv:2609.14526",
+      "url": "https://arxiv.org/abs/2609.14526",
+      "type": "preprint",
+      "status": "external_bounded_theorem_claim",
+      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; p-adic height-tail proof not independently audited here."
+    },
+    {
+      "id": "SRC-ASI-RANK",
+      "author": "Valery Asiryan",
+      "title": "On the Rank Condition for Perfect Cuboids",
+      "identifier": "arXiv:2610.10643",
+      "url": "https://arxiv.org/abs/2610.10643",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Three cuboid-associated points generate rank at least two."
+    },
+    {
+      "id": "SRC-ASI-FINITE",
+      "author": "Valery Asiryan",
+      "title": "Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids",
+      "identifier": "arXiv:2609.38650",
+      "url": "https://arxiv.org/abs/2609.38650",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Finiteness for every fixed squarefree invariant N; not global finiteness/nonexistence."
+    },
+    {
+      "id": "SRC-ASI-POLY1",
+      "author": "Valery Asiryan",
+      "title": "Irreducibility of the first Sharipov cuboid polynomial",
+      "identifier": "arXiv:2510.11768",
+      "url": "https://arxiv.org/abs/2510.11768",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Rank-zero elliptic curve method."
+    },
+    {
+      "id": "SRC-ASI-POLY2",
+      "author": "Valery Asiryan",
+      "title": "Irreducibility of the second Sharipov cuboid polynomial",
+      "identifier": "arXiv:2610.25319",
+      "url": "https://arxiv.org/abs/2610.25319",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Rank-one Chabauty-Coleman on fixed genus-two curve; not independently replayed here."
+    },
+    {
+      "id": "SRC-ASI-POLY3",
+      "author": "Valery Asiryan",
+      "title": "Factorization patterns for the third Sharipov cuboid polynomial",
+      "identifier": "arXiv:2611.01009",
+      "url": "https://arxiv.org/abs/2611.01009",
+      "type": "preprint",
+      "status": "external_partial_theorem",
+      "notes": "Excludes 54 of 76 nontrivial degree-partition patterns; 22 remain."
+    },
+    {
+      "id": "SRC-ST",
+      "author": "Michael Stoll and Damiano Testa",
+      "title": "Curves on the surface of cuboids",
+      "identifier": "DOI:10.1090/mcom/4238",
+      "url": "https://doi.org/10.1090/mcom/4238",
+      "type": "peer_reviewed_article",
+      "status": "published_theorem",
+      "notes": "Full Picard group/Galois action and classification of integral curves degree <=6."
+    },
+    {
+      "id": "SRC-RS",
+      "author": "John Ramsden and Ruslan Sharipov",
+      "title": "Two and three descent for elliptic curves associated with perfect cuboids",
+      "identifier": "arXiv:1303.0765",
+      "url": "https://arxiv.org/abs/1303.0765",
+      "type": "preprint",
+      "status": "prior_art",
+      "notes": "Earlier 2- and 3-descent on cuboid elliptic families."
+    },
+    {
+      "id": "SRC-TY",
+      "author": "Florian Top and Noriko Yui",
+      "title": "Congruent number problems and their variants",
+      "identifier": "MSRI Publications 44 (2008)",
+      "url": "https://www.ams.org/books/conm/044/",
+      "type": "survey",
+      "status": "background",
+      "notes": "Congruent-number curves, rational cuboids, K3/Kummer and modular surfaces."
+    },
+    {
+      "id": "SRC-KANTHARR",
+      "author": "Kantharr",
+      "title": "PerfectCuboidResearch Lean project",
+      "url": "https://github.com/Kantharr/PerfectCuboidResearch",
+      "type": "external_formalization",
+      "status": "source_inspected_not_built_locally",
+      "notes": "Three-parameter product-only normal form and converse with no-bad-prime condition."
+    },
+    {
+      "id": "SRC-YACHI",
+      "author": "yachi",
+      "title": "lean-playground",
+      "url": "https://github.com/yachi/lean-playground",
+      "type": "external_formalization",
+      "status": "source_inspected_not_built_locally",
+      "notes": "Kummer descent, 91 finite fiber certificates and related arithmetic restrictions."
+    },
+    {
+      "id": "SRC-RFISH",
+      "author": "Rfishmio",
+      "title": "perfect-cuboid-p2q-p3q",
+      "url": "https://github.com/Rfishmio/perfect-cuboid-p2q-p3q",
+      "type": "external_formalization",
+      "status": "formal_build_report_inspected_not_replayed",
+      "notes": "Partial body-diagonal factorization exclusions; compare exact theorem scope."
+    },
+    {
+      "id": "SRC-AMRAL",
+      "author": "AMRAL/PITC contributors",
+      "title": "Perfect-cuboid formal and computational packages",
+      "url": "https://github.com/",
+      "type": "grey_literature_archive",
+      "status": "unverified",
+      "notes": "Some packages explicitly uncompiled/unreviewed; do not count as verified theorems."
+    },
+    {
+      "id": "SRC-YELLE",
+      "author": "Yelle",
+      "title": "Exploratory perfect-cuboid obstruction",
+      "identifier": "arXiv:2602.00239",
+      "url": "https://arxiv.org/abs/2602.00239",
+      "type": "exploratory_preprint",
+      "status": "exploratory",
+      "notes": "Restricted cyclic-gluing ideas; no global proof claim."
+    },
+    {
+      "id": "SRC-YIYU",
+      "author": "Yi Yu",
+      "title": "A Prime-Cofactor Bound on Edges",
+      "identifier": "aiXiv:2612.00398 / Zenodo 24702719",
+      "url": "https://zenodo.org/records/24702719",
+      "type": "AI_assisted_preprint",
+      "status": "unverified",
+      "notes": "AI-assisted, not human peer-reviewed; no independent proof audit."
+    },
+    {
+      "id": "SRC-SATO",
+      "author": "Shuma Sato",
+      "title": "Curves of Genus at Most One on the Perfect Cuboid Surface",
+      "identifier": "Hexagon PDF 2612.00964v1",
+      "url": "https://hexagonmath.org/pdf/2612.00964v1",
+      "type": "repository_manuscript",
+      "status": "unverified_future_dated",
+      "notes": "Dated 2026-12-10 in metadata; not an arXiv ID; not peer-reviewed; proof audit incomplete."
+    }
+  ]
+}
