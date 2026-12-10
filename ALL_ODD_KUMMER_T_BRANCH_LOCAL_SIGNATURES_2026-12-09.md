@@ -162,7 +162,7 @@ Using \(t_jt_k=1-t_i(t_j+t_k)\), this can also be written
 \rho_i^2=\frac{1-t_i^2}{1-s t_i+t_i^2},
 \qquad s=t_1+t_2+t_3.
 \]
-These three simultaneous square conditions are additional to the two symmetric product squares and the rational cubic splitting. They are likely the most direct algebraic constraints to combine with the prime-support partition.
+These three simultaneous square conditions are a coordinatewise restatement of the original elliptic-curve equations once ([q]=[N]) is imposed; they are not independent extra restrictions. Their value is to display the three equations in a form that can be combined with the transformed cubic and the prime-support partition.
 
 
 ## 8. A Markov-Hurwitz-type transform of the residual system
@@ -220,3 +220,26 @@ X^3-\bigl(1+Nr^2(W^2+1)\bigr)X^2
 where \(W,Z,r\in\mathbb Q_{>0}\), \(Z^2-W^2=1\).
 
 This is an exact reformulation of the all-odd T residual problem. The Markov-Hurwitz equation and the square-product condition \(\prod v_i=W^2\) alone are not enough: rational examples exist for those weaker conditions. The extra hyperbola condition \(W^2+1=Z^2\), the squareclass \(q=Nr^2\), and especially the three coordinatewise square conditions from §7 must all be retained. No Vieta-jumping descent or impossibility theorem has yet been obtained from (3).
+
+
+## 9. Independence audit of the coordinatewise square conditions
+
+The identities in §7 must not be overcounted as new independent conditions. Indeed
+\[
+\frac{1-t_i^2}{t_jt_k}
+=\frac{N\eta_i^2/t_i}{q/t_i}
+=\frac{\eta_i^2}{r^2}
+\]
+when \(q=Nr^2\). Thus \(\rho_i=\eta_i/r\); the square condition is exactly the original curve equation after using the product squareclass. It is a useful reformulation, not an extra descent.
+
+In the \(v_i=(1+t_i)/(1-t_i)\) coordinates, the same condition is
+\[
+Nw_i^2=\frac{v_i(v_i-1)}{v_i+1},
+\qquad
+w_i=\frac{r\rho_i(v_i+1)}{2}.
+\]
+Setting \(x_i=Nv_i\) and \(y_i=N^2w_i(v_i+1)\) gives
+\[
+y_i^2=x_i^3-N^2x_i.
+\]
+So the three rational roots \(v_i>1\) of the Markov-Hurwitz cubic are precisely three positive-region points on the same congruent-number curve, as expected. The remaining content is their simultaneous cubic compatibility and the all-odd Kummer relation; the coordinatewise identities do not independently solve that problem.
