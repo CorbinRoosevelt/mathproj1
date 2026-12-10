@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2849bfa3446d9ee5f4829c5e77d9859032073bf9",
+  "snapshot_commit": "92d98b1019bc84e8e5efb5e78cdaa39162201534",
   "count": 121,
   "entries": [
     {
@@ -473,8 +473,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "8785a3f867212e6ee3d910c2e829f171bb843f87",
-      "size_bytes": 31716,
+      "blob_sha": "03b13ec3693a110e7f79da35ece19639239062e8",
+      "size_bytes": 32174,
       "category": "research_note"
     },
     {
@@ -491,14 +491,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "04ed450bcca533b14f024bf7c9ce033d0783edf0",
-      "size_bytes": 19881,
+      "blob_sha": "7aa40f0cc3e2910798f9d5179ceb112ff08ce7cb",
+      "size_bytes": 20327,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4e1c6af6874681ce7e3fa4f8704f4fbb802627f5",
-      "size_bytes": 46325,
+      "blob_sha": "45ac840f958bd6895c5d9eefff8320ea64768bec",
+      "size_bytes": 47603,
       "category": "structured_data"
     },
     {
@@ -527,8 +527,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "5e0bc51da99101ea41f015253eee005d3fe7d951",
-      "size_bytes": 19162,
+      "blob_sha": "4c4b62eb5670d5f0f4575e6bd484af9a6d0cfc1b",
+      "size_bytes": 19382,
       "category": "research_note"
     },
     {
@@ -599,8 +599,8 @@
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "52255dd293ea12fd207e6a407225d9c7015edbad",
-      "size_bytes": 12486,
+      "blob_sha": "fc4bcccadedfb45c893594f61de494de674eef84",
+      "size_bytes": 13001,
       "category": "research_note"
     },
     {
