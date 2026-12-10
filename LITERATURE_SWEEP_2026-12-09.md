@@ -441,4 +441,4 @@ The expanded, bibliography-mined survey is now maintained in [EXPANDED_LITERATUR
 
 ## Second-wave primary-source sweep
 
-A further primary-source pass is recorded in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It materially expands the historical derived-cuboid chain and the modular/K3 geometry bibliography, and corrects the novelty map: pairwise-product derived-cuboid transformations and the Eulerian derived-family exclusions are prior art. The structured source registry now contains 85 distinct records.
+A further primary-source pass is recorded in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It materially expands the historical derived-cuboid chain and the modular/K3 geometry bibliography, and corrects the novelty map: pairwise-product derived-cuboid transformations and the Eulerian derived-family exclusions are prior art. The structured source registry now contains 87 distinct records.
