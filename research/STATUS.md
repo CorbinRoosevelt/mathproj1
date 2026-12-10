@@ -451,3 +451,8 @@ The diagonal-atom asymmetry is now recorded explicitly: q_A gives the GD Kummer 
 ## Product-diagonal primitive-triangle bridge (2026-12-10)
 
 Added PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md. The product identity (EF)^2=(BC)^2+(AD)^2 gives a seventh Pythagorean triangle attached multiplicatively to the six additive face/body triangles. In the hypothetical primitive perfect-cuboid domain, its exact common gcd is uvq_Bq_C=uvH, where H=q_Bq_C is the E1 Brahmagupta common content. Therefore the q_B/q_C residual selector from M-54 is the same local hypotenuse/leg slope in the primitive normalization of this product triangle. This is a hand-proved cross-family corollary, not a new obstruction; it does not extend to arbitrary Euler bricks because D must be integral. The 13-adic countermodel remains consistent.
+
+
+## M-82 — q_B/q_C common-content parity is automatic (2026-12-10)
+
+A new hand proof closes the q_B/q_C part of the E1 local square-parity test. For p|H=q_Bq_C, the normalized residual valuations are exactly {0, 2(v_p(D)-v_p(q_i))}; if the two Brahmagupta summands have unequal valuations, both residuals are zero. Hence q_B/q_C primes can never be odd-exponent blockers in R/H or L/H. The side selected by the residual unit ratio remains open, as does E1 at primes outside H. This is a component corollary within M-79, not a new overarching theorem family. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
