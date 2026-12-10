@@ -38,7 +38,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | V-01 | The constructed double-cover resolution is general type | Algebraic-geometric derivation plus SymPy checks | Candidate proof; needs independent AG review | Resolution, SNC branch, canonical class |
 | V-02 | Assuming Vojta, rational points on that surface are not Zariski dense | Conditional consequence | Conditional | Does not identify exceptional curves |
 | V-03 | Only rational base curves with 0/2/4 odd branch points or elliptic base curves with 0 odd branch points can lift to genus 0/1 | Riemann–Hurwitz derivation | Exact curve-genus filter | Does not classify all such curves |
-| V-04 | The six explicitly split plane lines are the only low-genus curves on the K3 base | Not established | False as a global claim; only six split lines were classified in that restricted line search | Other rational/elliptic curves remain |
+| V-04 | The six explicitly split plane lines exhaust all low-genus curves on the K3 base | Not established | The computation classifies only split lines in the tested six-line arrangement; it is not a classification of all curves | Other rational/elliptic curves remain |
 | A-01 | The two abc triples produce radical inequalities | Conditional hand derivation | Conditional inequalities proved in note | Radical upper bounds are missing |
 | A-02 | abc/Vojta imply perfect-cuboid nonexistence | False / not established | No such implication obtained | Must handle exceptional curves and isolated points |
 
