@@ -328,6 +328,25 @@ The divisor parameterization itself is not new:
 - Peschmann's master-tuple paper already supplies \(A=guv\), the coprimality of \(u,v\), and the split \(g=g_+g_-\).
 - Roberts' classical argument already proves that every prime divisor of \(D\) is \(1\bmod4\).
 
+A further literature check of yachi's current Lean project (main commit \`fa9f1abf44db835b54667120a3c545a7eb2c30e7\`) found a highly relevant new formalized layer:
+- \`BeauvilleLambda.lean\` proves that \(uveq_Aq_Bq_C\) is never \(2^k m^2\).
+- \`BeauvilleCharacters.lean\` proves that each of
+  \[
+  uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C
+  \]
+  is never \(2^k m^2\). These are the three pairwise products of the Beauville square classes \(\mu_1,\mu_2,\mu_3\), so the \(\mu_i\) are pairwise distinct.
+- \`CongruentCharacters.lean\` realizes the corresponding three square classes as congruent numbers and proves local exclusions for classes \(p\,m^2\) with \(p\equiv3\bmod8\), and \(2p\,m^2\) with \(p\equiv5\bmod8\).
+- \`EdgeTwoPrimes.lean\` proves that every edge of a perfect cuboid has at least three distinct prime factors.
+
+The six gcd atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime, so each of the three four-factor products above is a disjoint union of prime supports. Since each product is not \(2^k\) times a square, each of the three subsets
+\[
+\{u,v,q_B,q_C\},\quad \{u,e,q_A,q_B\},\quad
+\{v,e,q_A,q_C\}
+\]
+must contain at least one atom with nontrivial odd squarefree part. Every atom occurs in exactly two subsets; therefore at least two distinct gcd atoms must have nontrivial odd squarefree part. If exactly two do, they cannot both come from the same pair-intersection \(\{u,q_B\}\), \(\{v,q_C\}\), or \(\{e,q_A\}\).
+
+This gives a concrete bridge from the cross-gcd trident to the Beauville character classes and to the congruent-number route. The formal Lean source was inspected at the stated commit; I did not run its full Lake build, so the external formalization is recorded as source-inspected, not independently rebuilt.
+
 I found no statement of the complementary-gcd trident, the \(q_A\mid g\), \(q_B,q_C\perp g\) allocation, or the resulting one-partial-coordinate principle in those sources or in the repository's prior canonical notes. This is a new synthesis of their structures; it is not a claim that the elementary lemma has been independently certified as globally novel.
 
 The Solovyov manuscript also contains a separate algebraic proof gap. Its line 159 asserts
