@@ -46,9 +46,9 @@ Let \(S_X\) denote the three coordinates incident to the unique largest vertex \
 | ordinary atom \(AB\), leader \(A\) or \(B\) | leader | one value \(a+b\), two values \(|a-b|\); the sum occurs on \(AB/K_C\) |
 | ordinary atom \(AC\), leader \(A\) or \(C\) | leader | one value \(a+c\), two values \(|a-c|\); the sum occurs on \(AC/K_B\) |
 | ordinary atom \(BC\), leader \(B\) or \(C\) | leader | one value \(b+c\), two values \(|b-c|\); the sum occurs on \(BC/K_A\) |
-| diagonal atom \(AD\), either leader | leader | \((|a-d|,|a-d|,|a-d|)\) |
-| diagonal atom \(BD\), either leader | leader | \((|b-d|,|b-d|,|b-d|)\) |
-| diagonal atom \(CD\), either leader | leader | \((|c-d|,|c-d|,|c-d|)\) |
+| diagonal atom \(AD\), either leader | leader | one value \(a+d\) on \(AD/K_A\), two values \(|a-d|\) on the other two star edges |
+| diagonal atom \(BD\), either leader | leader | one value \(b+d\) on \(BD/K_B\), two values \(|b-d|\) on the other two star edges |
+| diagonal atom \(CD\), either leader | leader | one value \(c+d\) on \(CD/K_C\), two values \(|c-d|\) on the other two star edges |
 
 Here an ordinary-atom row lists the values on the three star edges; the two repeated gap values occupy the other two edges incident to the leader. The order of those three values is geometrically determined, not an arbitrary multiset.
 
@@ -79,7 +79,7 @@ Under the additional all-odd rank-two Kummer-\(T\) hypotheses, M-32 gives the ma
 Thus the weighted star alone reconstructs the support atom and the two positive endpoint valuations, unordered, in every two-vertex case: the unique sum-leg identifies the supporting physical edge, while the repeated gap and sum recover the endpoints. M-32 then supplies an independent torsion-magnitude cross-check in the T branch:
 
 - **ordinary atom:** the unique sum-leg value \(s=r_1+r_2\), together with the repeated gap \(g=|r_1-r_2|\), gives \(\{r_1,r_2\}=\{(s+g)/2,(s-g)/2\}\);
-- **diagonal atom:** the common star value \(g=|r_X-r_D|\), together with \(\tau=|v_p(t_i)|=r_X+r_D\), gives \(\{r_X,r_D\}=\{(\tau+g)/2,(\tau-g)/2\}\);
+- **diagonal atom:** the sum-leg value \(s=r_X+r_D\) and repeated gap \(g=|r_X-r_D|\) recover \(\{r_X,r_D\}=\{(s+g)/2,(s-g)/2\}\). M-32 predicts \(|v_p(t_i)|=s\) on a diagonal atom;
 - **singleton:** the common star value is \(r_X\), already the M-32 torsion magnitude.
 
 The center identifies the larger endpoint in the two-vertex cases. In the ordinary case the sum-leg coordinate also identifies which physical ordinary atom is supporting \(p\). In the diagonal case the star center and the fact that the second endpoint is \(D\) identify the diagonal atom.
