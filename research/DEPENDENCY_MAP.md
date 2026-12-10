@@ -2,7 +2,7 @@
 
 This is a logical map, not a list of interesting topics. Arrows mean "would imply" under the stated hypotheses.
 
-## 1. Direct master-tuple obstruction
+## 0. Cross-program incidence structure\n\nThe six pairwise-coprime gcd atoms form the common support layer for the master tuple, product-only coordinates, and derived-triangle Kummer data. The exact incidence matrix and its \u211d? no: its rank is computed over \\(\\mathbb F_2\\) in `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md`. The derived-triangle character rows are exactly the edge-incidence rows plus the space-diagonal row; the combined row rank remains 3. Thus the Beauville/quarter-character results add arithmetic constraints beyond the incidence skeleton, rather than independent incidence equations. The same atlas gives the joint cross-program research agenda.\n\n## 1. Direct master-tuple obstruction
 
 ```text
 hypothetical perfect cuboid
