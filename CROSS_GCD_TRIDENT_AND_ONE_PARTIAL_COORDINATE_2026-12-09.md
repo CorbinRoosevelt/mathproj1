@@ -407,3 +407,8 @@ This is the new structural constraint established here. It does not prove E1 or 
 ## Cross-program links (second-generation)
 
 Cross-program links: read with ATOM_VISIBILITY_MATRIX_2026-12-09.md for the F2 selector completion; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md for the unique-5-atom pullback; DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md for the three K_i characters; and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md for the corrected x,y,z support. The still-open map to TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md is atom -> half-angle index/sign, not merely a count of six objects.
+
+
+## M-38 torsion-sign character crosslink
+
+For odd p|q_A, the unique signed gcd factor among d_{++},d_{--},d_{+-},d_{-+} containing p determines rho_1: signs are (+,+,−,−) in that order. The perfect-cuboid exclusion of d_{--} still leaves both signs. Two positive Master-Hits verify both surviving channels with identical h valuation (2,1,1). See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
