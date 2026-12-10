@@ -529,3 +529,8 @@ A new exact crosswalk identifies the genus-five master-fiber curve as the B-star
 
 
 M-88 is registered as a component crosslink inside the existing genus-five/Kummer and K4/Gaussian families, not as an eighth overarching theorem family. The claims registry and ledger record its scope and explicit non-results.
+
+
+## Genus-five infinity character matrix (M-89)
+
+The six half-Kummer functions (\tau+y_i) and (y_i+y_j) have divisors supported at the eight rational infinity points, with coefficient vectors the six weight-one/weight-two characters of (G=(\mathbb Z/2)^3). The missing weight-three character is the triple-product genus-two quotient, whose Jacobian supplies the last two elliptic factors. The 8-by-8 Hadamard matrix is audited; the displayed divisors are principal, so this is a geometric organization result, not a new Selmer obstruction. See `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md`.
