@@ -176,6 +176,36 @@ The finite-range Theorem A (\(r=2,\ldots,500\)) is logically separate from both 
 - Richard Cespedes, “A Layered Obstruction-Prime Sieve for Primitive Euler Bricks” (Academia listing only in this sweep): reported dataset of 3,852 primitive Euler bricks, with layered obstruction primes covering 95.35% and 179 escapes. This is a lead for residue-pattern mining, not a source-quality theorem; the full manuscript/data and reproducibility were not obtained.
 - Jonathan Reed's Hexagon manuscript claims a global nonexistence proof. It is primarily AI-generated/unreviewed, and no mathematical reliance is placed on it. Any future examination should begin with the rank-zero and rational-point steps, not the conclusion.
 
+### 1.12 Solovyov: common-odd-leg divisor equation (AX-136694)
+
+Sh. V. Solovyov, *A Fundamental Diophantine Equation for the Perfect Cuboid and Arithmetic Restrictions on Its Solutions*, repository manuscript AX-136694, dated 17 November 2026:
+https://arxivorg.ru/mathematics/fundamentalnoe-diofantovo-uravnenie-sovershennogo-kuboida-i-arifmeticheskie-ogra/
+
+This is not an arXiv identifier or a peer-reviewed publication. The hosting repository explicitly disclaims peer review. The useful part is the common-odd-leg divisor parametrization: for a fixed odd edge \(A\), each right triangle with even leg \(X_i\) and hypotenuse \(Z_i\) gives
+\[
+f_i=Z_i-X_i,\qquad f_i(A^2/f_i)=A^2,\qquad
+X_i=(A^2-f_i^2)/(2f_i).
+\]
+Under our physical labeling these three \(f_i\) are exactly the product-only variables \(x=E-B\), \(y=F-C\), \(z=D-G\). The paper's bounds \(f_1>1\), \(f_2/f_1<\sqrt2\), its exclusion \(f_2^2=f_1f_3\), and its 2-adic parity condition therefore overlap the product-only constraints already in the repository: \(z>1\), \(y^2<2z^2\), \(y^2\ne xz\), and \(R=\kappa^2\). In particular, the ratio bound follows immediately from \(Q>0\) and \(x>y>z\):
+\[
+Q=z^2(x^2+y^2)-x^2y^2>0
+\Longrightarrow x^2(y^2-z^2)<y^2z^2
+\Longrightarrow y^2<2z^2.
+\]
+The divisor viewpoint is useful as a bridge, but these inequalities are not new obstructions for our current normal form.
+
+**Proof audit.** Lines 157–164 claim the denominator
+\[
+Z=f_1^2f_2^2+f_1^2f_3^2-f_2^2f_3^2
+\]
+is always negative. Line 159 uses
+\[
+f_2^2(f_2^2-f_1^2)>f_1^2f_2^2,
+\]
+which is equivalent to \(f_2^2>2f_1^2\), contradicting the paper's own earlier bound \(f_2/f_1<\sqrt2\). The sign assertion is false: \((f_1,f_2,f_3)=(81,99,121)\) has an exact-square radicand and \(Z=16{,}867{,}521>0\). Thus the paper has not justified discarding one quadratic root or its claimed single-root invariant formula. The original quadratic equation before root selection remains valid. The geometric-progression exclusion may be repairable by proving its denominator nonzero directly, independently of the false sign claim.
+
+The new repository note CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md develops the part not present in this manuscript: the gcds of each divisor parameter with its complementary divisor, their pairwise-coprime structure, and the resulting one-partial-coordinate valuation principle.
+
 ## 2. Cross-literature patterns that may matter
 
 ### Pattern A: three Gaussian norm formulations may be the same obstruction in different coordinates
