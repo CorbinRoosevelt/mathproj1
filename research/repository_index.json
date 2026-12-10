@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "6714f30abec967036decf0120c3a289ff4ff0ef6",
-  "count": 164,
+  "count": 165,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -365,8 +365,14 @@
     },
     {
       "path": "LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md",
-      "blob_sha": "f5c63827ab3d080e7dbcefd8dcf3e2f5c8dcf472",
-      "size_bytes": 9962,
+      "blob_sha": "4dc57ace2a1b6e4971133172dad7b72b132c42eb",
+      "size_bytes": 10883,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md",
+      "blob_sha": "50505226c1c3444b187a08cc18e7c8e1ba66c0b8",
+      "size_bytes": 8058,
       "category": "research_note"
     },
     {
@@ -653,8 +659,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "2b8423fc906192f645d31048af40303cf1385833",
-      "size_bytes": 16330,
+      "blob_sha": "71e219a52a98782b770a290da9e6914e38536035",
+      "size_bytes": 16875,
       "category": "governance"
     },
     {
@@ -719,20 +725,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "bc172baeef995b084bdc6acdf8c88ddf08d55367",
-      "size_bytes": 27536,
+      "blob_sha": "ff40f7f86bd15b0d4de1e9a75950ef9222846617",
+      "size_bytes": 27880,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "72d2c8aa5182fbc882fe19c76ce5559d516a4778",
-      "size_bytes": 87884,
+      "blob_sha": "ce98d7903b38375981c4adc91a71964a63a86ce4",
+      "size_bytes": 88762,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b737e2bfdcdf847ecec5be9e6d0f412c2ea22da7",
-      "size_bytes": 46324,
+      "blob_sha": "a34fd26598e41dda2c6b4b28341a146507456a36",
+      "size_bytes": 47237,
       "category": "research_note"
     },
     {
