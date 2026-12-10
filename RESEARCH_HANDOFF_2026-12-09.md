@@ -1359,21 +1359,23 @@ d_{--}^2\mid\gcd(x,y),\qquad d_{+-}^2\mid y,\qquad d_{-+}^2\mid x
 \]
 remain valid. The old claims \(s\mid g\), \(s\mid d_{++}\), and \(s\mid g_-\) are withdrawn; replace \(s\) by \(\sigma\) only for the outside-\(m\) part.
 
-## §60. Residual master-gcd factor: corrected partial bound
+## §60. Residual master-gcd factor: corrected partial bounds
 
 Write \(d_{++}=\sigma q_0\), where \(q_0\) is supported on primes dividing \(m\). The old proof of \(q_0^2\mid z\) used \(\gcd(s,m)=1\), which is false in the one-coordinate equality case. That stronger conclusion is withdrawn.
 
 A corrected prime-by-prime analysis gives
 \[
-\boxed{q_0^2\mid z s^2.}
+\boxed{q_0\mid z s_0,\qquad q_0^2\mid z s^2.}
 \]
 Together with \(d_0^2\mid xy\), where \(d_0=d_{--}d_{+-}d_{-+}\), this yields
 \[
 \boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
 \]
-The proof splits \(p^e\Vert q_0\) according to whether \(p\mid z\), with the one-coordinate valuation table handling the complementary case. Full details are in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. Do not strengthen this to \(q_0^2\mid z\) or \((g/\sigma)^2\mid m\) without a new argument.
+For \(p^e\Vert q_0\), put \(\alpha=v_p(a+b)\), \(\gamma=v_p(m_0+n)\), \(e=\min(\alpha,\gamma)\), \(M=\max(\alpha,\gamma)\), and \(d=|\alpha-\gamma|\). If \(d>0\), either \(p\mid z\) with \(v_p(z)=2M\), or \(p\nmid z\) with \(v_p(\kappa)=v_p(m)=d\), \(v_p(s)=M\), and \(v_p(s_0)=e\). If \(d=0\), then \(p\mid z\) only; the three cases \(b=v_p(\kappa)<,>,=c=v_p(z)\) give the exact allocations recorded in the correction note.
 
-**Next target:** exploit the corrected \(q_0^2\mid z s^2\) bound together with the exact one-coordinate valuation pattern to control the residual \(q_0\)-part.
+Full proof and local table: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. Do not strengthen this to \(q_0^2\mid z\) or \((g/\sigma)^2\mid m\) without a new argument.
+
+**Next target:** exploit the exact local allocation of \(q_0\)-primes, especially the \(d>0,p\nmid z\) case where the entire \(p^e\) contribution moves into \(s_0\).
 
 ## §61. Parallel line: all-odd Kummer-T prime allocation
 
