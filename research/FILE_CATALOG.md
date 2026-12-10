@@ -361,3 +361,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md — M-82 component corollary of M-79; proves q_B/q_C residual valuations after removing H are always 0 or twice the excess valuation of D, hence even. Closes the common-content local E1 parity test but not the residual-side selector or global E1.
 
 - qb_qc_residual_parity_audit.py — finite regression audit for M-82; checks the primitive Pythagorean valuation pair over 33,332 scaled-triangle/odd-prime incidences. This is computational corroboration, not the universal proof.
+
+
+- THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md — K4 perfect-matching organization of the three derived-triangle normalizers; exact pairwise gcds, square product, F2 row-space identities, and crosslinks to Kummer/E1 visibility.
+- three_matching_normalizer_matrix_audit.py — exact F2 rank/row audit and 729 pairwise-coprime prime-power checks for the three normalizers; does not prove the cuboid gcd identities.
