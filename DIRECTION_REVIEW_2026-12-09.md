@@ -1,3 +1,5 @@
+> **HISTORICAL STRATEGY MEMO — PRIORITY SUPERSEDED.** Its original recommendation for the E_N^3 compatibility surface was later superseded, and the subsequent product-only priority has now been integrated with the master-tuple E1 target. Use [research/STATUS.md](research/STATUS.md) for the current arbitration.
+
 # Literature audit and strategic review — 2026-12-09
 
 > **Priority supersession (2026-12-09):** The strategic recommendation in this literature review to prioritize the global \(E_N^3\) compatibility surface is retained as a useful parallel line, but it is superseded as the project's primary priority by RESEARCH_PROTOCOL.md v1.1. The primary line is the product-only three-parameter normal form and its valuation/support analysis. The congruent-number rank-two/Kummer work is supporting research and must not displace that primary target.
