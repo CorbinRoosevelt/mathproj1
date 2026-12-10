@@ -140,3 +140,21 @@ together with the exact signed-channel allocation of q_A primes and the M-40 sid
 - GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 missing signed coordinate.
 - CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md — M-43 split-prime support.
 - MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md — master/E1 gcd normalizations.
+
+
+## 4A. Valuation-parity form and the two M-38 controls
+
+The coprime-square criterion is equivalently the prime-by-prime condition
+\[
+v_p(R)\equiv v_p(L)\equiv v_p(H)\pmod2,qquad H=q_Bq_C.
+\]
+Thus the E1 square condition asks the two Brahmagupta factors to have the same valuation parity at every prime, with that parity prescribed by their exact common physical content. This is a sharper target than asking only that the total product have even valuation.
+
+For the two M-38 Master-Hits, H=1 and the q_A prime 5 is placed on the side predicted by its torsion sign:
+
+| Master-Hit | q_A torsion sign | 5-channel | R factorization | L factorization |
+|---|---:|---|---|---|
+| (13,2,32,13) | +1 | G_- on L | 421·593 | 3²·5⁴·29 |
+| (72,23,94,39) | −1 | G_+ on R | 5⁶·7²·109 | 19²·41·2357 |
+
+In each case the q_A prime is square-extracted on the side selected by the sign, while the opposite side still contains odd-exponent factors. This illustrates exactly what remains to be proved: the sign allocation is consistent, but the two residual coprime factors are not both squares on these Master-Hits.
