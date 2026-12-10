@@ -12,7 +12,7 @@ This repository is a research database, not a single linear proof. Its notes con
 [Deep modular/Picard/K3 literature crosswalk](DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md) — new primary-source connections to level-8 modular curves, Picard/Galois structure, K3 quotients, low-genus curve bounds, and congruent-number surfaces.
 
 1. [Repository-wide connection atlas](REPOSITORY_CONNECTION_ATLAS_2026-12-09.md) — cross-program dependency map, six-gcd incidence structure, exact F2 matrix calculation, metadata audit, and new research questions.
-2. [Atom-visibility matrix](ATOM_VISIBILITY_MATRIX_2026-12-09.md) — combines physical incidence and product-only partial-coordinate data; the remaining formal blind class is [e q_B q_C].
+2. [Atom-visibility matrix](ATOM_VISIBILITY_MATRIX_2026-12-09.md) — combines physical incidence and product-only partial-coordinate data; identifies the residual class [e q_B q_C] and shows either even-edge E1 selector completes the matrix.
 3. [Torsion-T / six-atom / Euclid crosswalk](TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md) — prime allocation, signed pair factors, six physical gcd atoms, and complementary Euclid-factor squareclass.
 4. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
 5. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID; machine-readable [claims.json](research/claims.json).
