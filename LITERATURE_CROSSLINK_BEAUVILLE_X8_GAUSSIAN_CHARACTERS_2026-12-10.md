@@ -97,6 +97,10 @@ In \(\mathbb F_2\) atom-parity coordinates ordered \((u,v,e,q_A,q_B,q_C)\), the 
 \]
 Their sum is zero, so their rank is two. The exact atom identities and pairwise-distinct character theorem imply that these are the three nonzero elements of their two-dimensional square-class plane. This is a compact, independent summary of the Beauville/derived-triangle information: it detects a two-dimensional quotient of the six atom parities, not all six coordinates. The M-22 six-observation decoder recovers the full atom vector from its six independent observations; the Beauville rows are derived observables and add no rank to that reconstruction.
 
+### A coefficient-2 twist worth tracking
+
+Beauville's explicit genus-five curve uses \(u^2=xy\), whereas Stoll–Testa's modular \(X(8)\) equation uses \(u^2=2xy\), with \(v^2=x^2-y^2\) and \(w^2=x^2+y^2\) in both. They are identified by \(u\mapsto\sqrt2u\) over \(\mathbb Q(i,\sqrt2)\), but the factor 2 is not a square in \(\mathbb Q(i)\). This gives a concrete arithmetic twist distinction that should be preserved in the source database. It may be relevant to the exact factor-2 corrections in the yachi QuarterCharacters identities, but no map between those two uses of 2 has been proved.
+
 ### Further formalized exclusions
 
 - `BeauvilleLambda.lean` proves the odd squarefree part \(\lambda\) of the product of six gcds from the six Pythagorean triples is not 1. This product is a separate six-triangle gcd invariant; do not identify it with a single physical atom or with \(N=\operatorname{sf}(ABCD/2)\).
