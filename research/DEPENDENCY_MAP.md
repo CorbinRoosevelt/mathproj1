@@ -360,3 +360,8 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-30 dependency: sum-edge bit to two elliptic faces
 
 `M-28 -> M-29 -> M-30`: the physical atom determines at most one odd sum-edge bit; the four quotient maps assign that bit to the two triangular faces containing the edge. This gives an exact two-face local Kummer support pattern. It does not determine whether the bit is nonzero for a given prime, nor does it imply local Selmer incompatibility or G-01.
+
+
+## M-31 dual-graph packaging
+
+`M-28 -> M-29 -> M-30 -> M-31`: the local sum parity selects a sum-K4 edge; its two incident faces are the nontrivial quotient halves; the dual K4 turns that pair into one dual edge. The physical support strata `v,e,q_A,q_B,q_C` and singleton `B` label the six dual edges bijectively when their bit is nonzero. M-31 adds no new arithmetic beyond the preceding claims.
