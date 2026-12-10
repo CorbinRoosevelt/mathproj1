@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "685a2b91a1447c12bd72d43593f1915bbfb652a7",
+  "snapshot_commit": "0fc83a4aef56aa18dc09b83fa223ba738fe7ab9a",
   "count": 115,
   "entries": [
     {
@@ -251,8 +251,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "f0ea5c4a7c84232312cd56f6fe4129f0d172a194",
-      "size_bytes": 42369,
+      "blob_sha": "4e9ddd9984e240dd721d72f5c1a8a38a2a127e47",
+      "size_bytes": 44560,
       "category": "research_note"
     },
     {
@@ -497,20 +497,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "9845cfb44c0f6f9b796a7c294a1f8c496328b8e1",
-      "size_bytes": 13530,
+      "blob_sha": "73a5a66b44f260ec70c073ab945da55f90c0f6e4",
+      "size_bytes": 13772,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "a900cfaf6fa134dc104f2603ea2e76ee3b249545",
-      "size_bytes": 22287,
+      "blob_sha": "9c53f80b8c6325fbb57a5f45bda3eb30bf850460",
+      "size_bytes": 25330,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "17c8cf79a6a4b56c24e863768a7657cc1e8f9157",
-      "size_bytes": 13233,
+      "blob_sha": "a788ec598921dd5cfba0ca52abb5c70e03855431",
+      "size_bytes": 14340,
       "category": "research_note"
     },
     {
