@@ -185,8 +185,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "8cc2a185bb5b7fad7b422040130c43facab02ab9",
-      "size_bytes": 20597,
+      "blob_sha": "b463ab639605e20f75e3135e575d241d0a943c8e",
+      "size_bytes": 20608,
       "category": "research_note"
     },
     {
@@ -263,7 +263,7 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "fda9de855cb02a0a5a52e9a07d7da9cdfb6e3d86",
+      "blob_sha": "aed8b79d0486fd5ae34701a7317e19385ae1a2de",
       "size_bytes": 48796,
       "category": "research_note"
     },
@@ -509,20 +509,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "013c6518d461d6db0529d860c3720d2ac486b644",
+      "blob_sha": "5a4d30fc5d36f6aa11828d615ededb8a71c5b8ef",
       "size_bytes": 15349,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "905f88cc1deedc95ba9bab4009658caadf788212",
-      "size_bytes": 56453,
+      "blob_sha": "2718d01c4e5260175b31770b55e4381bb0f5d197",
+      "size_bytes": 58417,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7191d7e66cb869ece33851454e645950a3fd9ace",
-      "size_bytes": 17774,
+      "blob_sha": "f1a62a1a43837ce6846689f4df5269330ff77dee",
+      "size_bytes": 17840,
       "category": "research_note"
     },
     {
@@ -551,8 +551,8 @@
     },
     {
       "path": "SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "d0adc95a86a7189411e5225a6b14802f1cb1fd77",
-      "size_bytes": 18996,
+      "blob_sha": "190ad3d09bc77203c6cb52a8551316e97802c082",
+      "size_bytes": 19797,
       "category": "research_note"
     },
     {
