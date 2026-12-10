@@ -557,14 +557,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "223c91e1e90b1abbab0966e7d60eda570af83003",
-      "size_bytes": 23837,
+      "blob_sha": "545df242027bd6c9e9cf2ad54f9526b89603cce9",
+      "size_bytes": 24092,
       "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "768819e9a96e141e12189674f019ce4a744194df",
-      "size_bytes": 56792,
+      "blob_sha": "ba2685b31fd65fe6fd2fd5593aa592e50974dc23",
+      "size_bytes": 56843,
       "category": "structured_data"
     },
     {
