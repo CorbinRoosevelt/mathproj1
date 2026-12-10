@@ -207,3 +207,8 @@ M-89 refines the genus-five/Kummer family by computing the divisors of the six h
 ## Component crosslink M-90 (2026-12-10)
 
 M-90 completes the five-factor genus-five geometry at the level of rational points: the complementary elliptic factor E_B has an induced point with trivial Kummer image and an explicit half Q_B. The new Kummer input is a triple of weighted sums and again uses H3. This is a component result inside the existing genus-five family, not a reconstruction of the full-five descent or a full Jacobian Selmer computation. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
+
+
+## Component crosslink M-91 (2026-12-10)
+
+M-91 derives the affine gluing relation for the fifth elliptic factor's Kummer vector in terms of the other four quotient vectors and a fixed Euclid-triple offset. The combined 15-by-6 observation matrix remains rank 5 with the common all-six twist in its kernel. The fifth factor therefore does not resolve M-29's ambiguity, but supplies a concrete compatibility condition for any genuine five-factor descent. See FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
