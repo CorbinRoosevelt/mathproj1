@@ -308,3 +308,12 @@ Define R=W1W2+V1V2=(am+bn)^2+(an+bm)^2 and L=W1W2−V1V2=(am−bn)^2+(an−bm)^2
 
 
 M-44's equivalent valuation formulation is v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2 for every prime p. On the two M-38 controls with H=1, the q_A prime 5 is square-extracted on L for the positive torsion sign and on R for the negative sign, exactly as predicted by M-41/M-42; the other side still has odd-exponent factors. The factor-by-factor decompositions are recorded in the M-44 note.
+
+
+## Latest E1 descent attempt (2026-12-10)
+
+M-45 rewrites the M-44 simultaneous square condition as an equivalent coprime parameter system
+\[
+H(r^2+s^2)=W_1W_2,\qquad Hrs=2abmn,
+\]
+where (H=q_Bq_C), (gcd(r,s)=1), and (r,s) have opposite parity. The even member is forced to have (2)-adic valuation (1+v_2(abmn)), hence at least (3). This is a sharper exact parameterization of E1, but the elementary prime-allocation descent stalls after the cross-gcd (H) removes the obvious common prime support. The unresolved step is to combine this system with the Master-Hit quartic; no E1 or global nonexistence proof is claimed. See `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` and Peschmann's still-open E1 Conjecture 4.14 (source `SRC-PES-E1`).
