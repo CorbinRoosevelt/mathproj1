@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "cf9da90ef6ed175d3384bc55854b7f778ad21369",
-  "count": 179,
+  "count": 181,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "258f51938c9d70b8b04265d2c0f8840852cf0aae",
-      "size_bytes": 13423,
+      "blob_sha": "4da0bb150312e3b03678719e5f4a82757e8ea84f",
+      "size_bytes": 13617,
       "category": "structured_data"
     },
     {
@@ -737,8 +737,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "0d1416c9e5821584f3cd63857cda41a7db6ff558",
-      "size_bytes": 21450,
+      "blob_sha": "e96cefcbe98942c784b5352e8ffe071d6dd373e4",
+      "size_bytes": 21713,
       "category": "research_note"
     },
     {
@@ -779,14 +779,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "cf301107cc59a24ef12c42bebdb80930933b4867",
-      "size_bytes": 40577,
+      "blob_sha": "b9e1dbcb5996bcec7a24403967ae05d34057d13a",
+      "size_bytes": 40785,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "8a5acf7f0473d046a1e0f51ef93152f7daf37921",
-      "size_bytes": 89010,
+      "blob_sha": "5db322c5e2bc72aebc2018aa475bf41d5af94dce",
+      "size_bytes": 90630,
       "category": "structured_data"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "90ededc990c380ab04caf05ac90827dbf066ed5a",
-      "size_bytes": 31865,
+      "blob_sha": "b6bc368a1f4236ca4dc241dd9fce7f75025909c8",
+      "size_bytes": 32034,
       "category": "research_note"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "6bc19a72fef107543aab212d86b2d6f74617261b",
-      "size_bytes": 56019,
+      "blob_sha": "0448c0a23c278429cb8ed5b54685fa13443ccbef",
+      "size_bytes": 56210,
       "category": "research_note"
     },
     {
@@ -863,8 +863,8 @@
     },
     {
       "path": "SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
-      "blob_sha": "e461f4d25745addf172114a7462227aa89e0d4da",
-      "size_bytes": 10748,
+      "blob_sha": "25f236d7da4ab8fd750cd47ebce1bc491e9bc1bd",
+      "size_bytes": 11197,
       "category": "research_note"
     },
     {
@@ -878,6 +878,18 @@
       "blob_sha": "671eeb0cdae6de2380b38426ca7c79282b50d4b1",
       "size_bytes": 4168,
       "category": "research_note"
+    },
+    {
+      "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+      "blob_sha": "0dc4875b578bacd0a5d006d6b980b913739c5cb7",
+      "size_bytes": 9713,
+      "category": "research_note"
+    },
+    {
+      "path": "support_stratified_e1_common_content_audit.py",
+      "blob_sha": "5e6a8ff32d8aea462779f7de336404aa08c6bbc5",
+      "size_bytes": 3143,
+      "category": "computational_script"
     },
     {
       "path": "test_local_2selmer_experiment.py",
