@@ -773,13 +773,14 @@
       ],
       "literature_assessment": {
         "novelty": "partly_known; potentially_new_crosswalk",
-        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work.",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments.",
         "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
         "confidence": "medium",
         "caveats": [
           "Elementary gcd identities alone are not a substantial novelty claim.",
           "Plick's theorem and unique-5-atom localization are related but not identical.",
-          "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct."
+          "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct.",
+          "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback."
         ]
       }
     },
