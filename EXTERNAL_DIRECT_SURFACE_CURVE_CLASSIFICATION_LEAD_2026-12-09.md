@@ -99,3 +99,27 @@ The tagged repository README says `run_all.sh` reproduces finite-group, cusp, mi
 - The main remaining proof risks are the global area identity/toroidal analysis, the explicit lattice uniformization, and the arithmetic/stabilizer classification used in Section 5.
 - The exact plane-arrangement counting in Proposition 5.3 remains internally consistent on the algebraic arithmetic already checked, but is downstream of those unverified geometric inputs.
 - Do not upgrade the theorem's status based on this audit. Even if the theorem is correct, its Vojta/Bombieri–Lang consequence is conditional finiteness, not nonexistence.
+
+
+## §74. Further normalization audit of Lemma 3.7 (2026-12-09)
+
+A closer dimensional/coordinate check found a **harmless but real normalization inconsistency** in the displayed cusp formulas of Lemma 3.7. The paper defines
+`u=exp(2 pi x_e/sigma)`, while the Siegel coordinate is `rho=-2 Re(x_e)-|x_g|^2`. These definitions imply
+[
+|dx_e|=rac{sigma}{2pi}|u|^{-1}|du|,
+qquad
+ho=-rac{sigma}{pi}log|u|-|v|^{2/m}.
+]
+The displayed equations instead give `|dx_e|=(2/pi)|u|^{-1}|du|` and `rho=-(pi/2)log|u|-|v|^{2/m}`. Those constants are not mutually compatible with the stated general `sigma`; in particular, the first would require `sigma=4`, while the second would require `sigma=pi^2/2`. The cusp center generator `N(0,i sigma)` varies with the finite-index subgroup, so these cannot both be universal normalizations as written.
+
+This does **not** presently invalidate Lemma 3.7's conclusion: replacing the coefficient of `-log|u|` by any positive constant leaves the needed asymptotic `rho ~ c |log r|`, hence `r partial_r(-3 log rho)=O(1/|log r|)`, unchanged. The boundary term in Stokes still tends to zero. It is a correction needed for a rigorous presentation, not a counterexample to the area formula.
+
+The more important global dependency remains the asserted existence and smoothness of the toroidal compactification with the specified cusp charts, plus the explicit lattice identification. No fatal gap has been established in Lemma 3.7 or Proposition 4.1 in this pass. The audit must not be described as a complete independent proof.
+
+### Consequence for the cuboid problem
+
+Even granting Theorems 1 and 2, and granting the user's Vojta hypothesis in a form implying Bombieri–Lang non-density, the logical output is only:
+[
+#{	ext{nondegenerate rational points on }ar S}<infty.
+]
+The argument leaves a finite set of isolated rational points untouched. A rational perfect cuboid would be one such point. Neither ordinary abc nor the qualitative non-density conclusion of Vojta supplies an effective height bound or proves that this finite set is empty. To finish nonexistence one needs a genuinely new input: e.g. an effective height bound plus a certified finite check, or an arithmetic argument ruling out isolated nondegenerate rational points. This is the present obstruction, not a missing large search.
