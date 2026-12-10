@@ -1134,6 +1134,29 @@
         "The E1 completion uses the exact ratios h_B/g=q_B or h_C/g=q_C, but no implication from the numerical E1 square condition to a half-angle signed Delta obstruction is proved.",
         "External Beauville non-square formalizations were inspected but not rebuilt locally."
       ]
+    },
+    {
+      "id": "M-20",
+      "statement": "Define opposite-edge square classes X=[u q_B], Y=[v q_C], Z=[e q_A] from the three opposite-edge pairs of K4. The derived-triangle gcd classes satisfy [K_A]=XY, [K_B]=YZ, [K_C]=XZ. The F2 map (x,y,z)->(x+y,y+z,x+z) has rank 2 and kernel <(1,1,1)>, so the Beauville character plane records the opposite-edge classes only modulo a common square-class twist.",
+      "status": "hand_proof_in_scope",
+      "scope": "square-class compression of the six physical gcd atoms and the three derived-triangle gcd/Beauville characters",
+      "evidence": "direct substitution from the six-atom formulas and exact 3x3 F2 matrix calculation; no new computation or external formalization claimed",
+      "depends_on": [
+        "M-06",
+        "M-09",
+        "M-19"
+      ],
+      "source_files": [
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+        "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+        "ATOM_VISIBILITY_MATRIX_2026-12-09.md"
+      ],
+      "gaps": [
+        "The common twist is not identified by the derived-triangle characters alone.",
+        "No map from opposite-edge valuation data to the Kummer-T half-angle index i(p) or sign of v_p(t_i) is proved.",
+        "This is a structural reformulation and does not prove E1 or eliminate any cuboid case."
+      ]
     }
   ]
 }
