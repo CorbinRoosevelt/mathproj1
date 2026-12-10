@@ -122,7 +122,7 @@ There is a direct physical-length reformulation of this remaining condition. For
 \[
 1-\frac{U}{H+V}=\frac{2V}{H+U+V}.
 \]
-Applying this to the three derived triangles gives
+Indeed, \((H+V-U)(H+V+U)=2V(H+V)\) follows by expanding and using \(H^2=U^2+V^2\). Applying this to the three derived triangles gives
 \[
 \prod_{i=1}^3(1-t_i)
 =\frac{8A^2B^2C^2}{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
@@ -131,7 +131,7 @@ Hence the all-three-odd T-target condition is equivalent to
 \[
 \boxed{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2}
 \]
-for some integer \(s\): the product on the left is an integer and a rational square integer is an integer square.
+for some integer \(s\): each factor \(H_i+U_i+V_i\) is even for an integer Pythagorean triple, so the product divided by 2 is an integer; an integer that is a rational square is an integer square.
 
 Equivalently, choose primitive Euclid parameters \((m_i,n_i)\) for each derived triangle after dividing by \(K_i\), ordering the legs so the odd leg is \(m_i^2-n_i^2\) and the even leg is \(2m_in_i\). In either orientation,
 \[
