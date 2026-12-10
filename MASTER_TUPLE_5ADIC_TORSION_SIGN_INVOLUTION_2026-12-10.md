@@ -106,7 +106,24 @@ For the M-36 ratios, (B:C=1:32), so these last two square conditions are precise
 
 Therefore both signs occur on the same (\mathbb Q_5)-local master-parameter fiber while retaining the master square and the E1 square condition. Since the physical ratios and all four squared lengths are unchanged, the M-36 valuation pattern (v_5(A)=2), (v_5(G)=v_5(D)=1), and (B,C,E,F\in\mathbb Z_5^\times) is unchanged; so are (v_5(t_1)=\pm3) and (v_5(t_2)=v_5(t_3)=0).
 
-## 4. E1 gcd data: what is and is not settled
+
+## 4. Positive Euclid pairs do not select the orientation by themselves
+
+The local involution need not preserve the positive-real domain, but even positivity, coprimality, opposite parity, and the valuation condition on one Euclid pair do not determine its orientation residue. Two elementary examples are
+\[
+(a,b)=(26,1):\quad (U_1,V_1,W_1)=(675,52,677),
+\]
+\[
+(a,b)=(24,1):\quad (U_1,V_1,W_1)=(575,48,577).
+\]
+Both pairs are positive, coprime, and of opposite parity; in both, \(v_5(U_1)=2\) and \(v_5(V_1)=0\). Yet
+\[
+\overline{W_1/V_1}=+1\quad\text{for }(26,1),\qquad
+\overline{W_1/V_1}=-1\quad\text{for }(24,1).
+\]
+This is only a one-pair witness. It does not show that either pair can be completed by a second positive Euclid pair satisfying both the master and E1 square conditions, nor that the exact integer gcd normalization agrees with M-36. It does show that the sign is not excluded by the positivity/coprimality/valuation conditions on the first Euclid pair alone.
+
+## 5. E1 gcd data: what is and is not settled
 
 The master/E1 square *equations* do not distinguish the two branches. This is stronger than the M-36 observation that changing the local square root (E\mapsto-E) preserves the four square equations: M-37 identifies that sign change with the explicit local Euclid-parameter involution (a/b\mapsto-b/a).
 
