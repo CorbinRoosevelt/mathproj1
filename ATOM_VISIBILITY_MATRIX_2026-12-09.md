@@ -194,3 +194,8 @@ The residual B-C-D triangle is killed by a single opposite-edge parity O_1=u+q_B
 ## New downstream support filter (M-23)
 
 Once six-atom support is reconstructed, the rationalized torsion identities give an index filter: a prime in u=(A,C) cannot make t2 nonunit; in v=(A,B) it cannot make t3 nonunit; in e=(B,C) it cannot make t1 nonunit. A q-atom is incident to D, which occurs in all three rationalized numerators, so this coarse filter leaves all three indices possible. This is more information than the previous statement that the atom-to-index map was wholly open, but it does not determine the index. Weighted sum/difference valuations remain necessary. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
+
+
+## Weighted torsion-index crosslink (M-24)
+
+The F2 visibility/reconstruction matrices recover atom *parities*, not valuation magnitudes. M-24 adds a separate weighted layer on the ordinary-edge atoms: for p|N in u,v,e, the sign of the difference of the two endpoint valuations selects the torsion index (the endpoint with larger valuation selects t1,t2,t3 according to A,B,C). Thus the matrix decoder can identify the atom, while the integer valuation comparison resolves the index. This does not lift the F2 inverse to a full valuation decoder; q-atoms and D-only primes remain unresolved. See ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md.
