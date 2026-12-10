@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "4728aaf7aea528e1ab8596f03fd6a0b221b248c3",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 66,
+  "count": 67,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -61,6 +61,13 @@
       "kind": "python_source"
     },
     {
+      "path": "brahmagupta_e1_gcd_square_split_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact audit for M-44: f1=R*L, gcd(R,L)=q_B*q_C, and the two normalized square tests.",
+      "blob_sha": "c2fb75f03b158bda21bfaf3cd34b48bae4dc10f7",
+      "size_bytes": 1648
+    },
+    {
       "path": "certify_lvalues_ball.py",
       "blob_sha": "6bbe22f8572402fc193fbaaa83cc5302cf0a6cf7",
       "size_bytes": 4851,
@@ -107,6 +114,13 @@
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "kind": "python_source"
+    },
+    {
+      "path": "gaussian_gcd_signed_channel_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization.",
+      "blob_sha": "200d218550c77fc28bf2c5d6eb2ccffd466ee30a",
+      "size_bytes": 1321
     },
     {
       "path": "genus_five_fourth_quotient_kummer_audit.py",
@@ -395,13 +409,6 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
-    },
-    {
-      "path": "gaussian_gcd_signed_channel_audit.py",
-      "kind": "verification_script",
-      "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization.",
-      "blob_sha": "200d218550c77fc28bf2c5d6eb2ccffd466ee30a",
-      "size_bytes": 1321
     }
   ]
 }
