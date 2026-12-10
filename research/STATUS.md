@@ -542,3 +542,8 @@ The complementary elliptic quotient E_B of the triple-product genus-two curve no
 
 
 M-90's exceptional weighted-sum factor has a further local restriction: if an odd prime p divides V^2-U^2, then (2/p)=1, so p is 1 or 7 mod 8. Thus the exceptional fifth-half channel splits into a split-Q(i) part (1 mod 8) and an inert-Q(i) part (7 mod 8). No relation p|N or global realization is established.
+
+
+## Five-factor affine Kummer gluing (M-91)
+
+The weighted E_B input classes satisfy an exact squareclass identity in terms of the six unweighted half-functions. The fifth Kummer vector is therefore an affine function of the first three pairwise quotient vectors and the Sigma quotient vector, with a fixed offset depending only on U,V,W. The combined 15x6 map still has rank 5 and the common all-six twist remains in its kernel. This is a useful gluing relation for the full-five audit, but it does not resolve the common twist or compute the Jacobian Selmer group. See `FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md`.
