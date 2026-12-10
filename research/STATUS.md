@@ -129,3 +129,8 @@ Added `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19. The existing physic
 
 
 The residual class has exact local fingerprints: at 3 it is divisible by 3 iff 3|e; at 5 it has odd valuation iff the unique 5-atom is e,q_B,or q_C. Combined with the E1 signature, this separates the e orientation from u,v even when the three E1 gcd valuations are equal. These facts focus the unresolved atom-to-half-angle map on p=3 and p=5, but do not determine the half-angle index.
+
+
+## Second-generation crosslink pass (2026-12-09)
+
+Added SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md and appended explicit cross-program links to the core six-atom, congruent-parameter, E1/5-adic, product-only, Kummer-T, rank-two, K3/Vojta, AMRAL p^2q, and Sharipov finite-sieve notes. The new matrix separates exact identities, theorem inputs, necessary conditions, audits, and speculative targets. It maps the full indexed file inventory into topic clusters and pairs major scripts/data with their evidence targets. No new mathematical claim ID was added: this pass is repository synthesis and cross-referencing, not a newly proved obstruction. The central open bridge remains physical atom -> half-angle index/sign -> signed Euclid factor. The perfect-cuboid problem remains open.
