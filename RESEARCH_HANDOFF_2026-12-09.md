@@ -1603,3 +1603,18 @@ Thus non-boundary rational/elliptic curves on \(\widetilde X\) can only lie over
 \text{or elliptic }D\text{ with }b(D)=0.}
 \]
 Every other lifted curve has genus at least two and hence finitely many rational points by Faltings. The twelve unbranched exceptional curves of \(\widetilde Y\) are over the singular boundary of the original \(Y\), which cuboid points avoid; ramification curves are also avoided by the cuboid inequalities. The next task is to classify these low-odd-intersection curves on the specific K3 surface. Full statement is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §9.
+
+
+## §70. Exact audit of the six split plane lines on the K3 base
+
+Let the six branch lines of (Y\to\mathbb P^2) be (x\pm iy=0), (x\pm z=0), (y\pm z=0). A plane line not equal to a branch line splits in the first double cover exactly when its six intersections with these lines pair at three nodes. There are 15 perfect matchings of six labels; exact determinant checking leaves exactly six collinear triples, giving the six split lines
+[
+x-y=0,\quad x+y=0,\quad y-iz=0,\quad y+iz=0,\quad x-iz=0,\quad x+iz=0.
+]
+Each has two rational components on (Y_{\overline{\mathbb Q}}).
+
+For (f=mS/(m-\kappa)), direct parametrization of each component gives a rational function on \(\mathbb P^1\) with exactly four odd places after cancellation: two simple zeros, one finite simple pole, and a simple pole at infinity. Hence (b(D)=4) for each component, and the second double cover has genus one. The exact formulas and six parameterizations are in [SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md](SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md).
+
+None of these lines meets the cuboid open: (x=y) and (x=-y) contradict (x>y>0), while the other four are not defined over \(\mathbb Q\) and cannot contain a rational point with nonzero coordinates. Thus this complete split-line calculation removes one natural family of candidate exceptional curves, but does not classify nonsplit lines, higher-degree rational curves, or elliptic curves on the K3 base.
+
+Regression script: [verify_split_line_curves.py](verify_split_line_curves.py). It was executed with exact SymPy algebra and returned: `exact split-line checks passed`, 15 perfect matchings, six collinear matchings, six split lines, and (b(D)=4). The first draft of the script failed because of a sign-normalization expectation and then a denominator-sign mismatch; both were corrected, and the corrected script was rerun successfully. This is a regression check, not formal proof assistant verification or an independent review.
