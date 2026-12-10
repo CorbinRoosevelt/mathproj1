@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c239540bc027a45129d5c42bae46bfa6e72866d3",
+  "snapshot_commit": "8084c6e2d22f9cb0634491c0c701fece28ae948f",
   "count": 157,
   "entries": [
     {
@@ -407,8 +407,8 @@
     },
     {
       "path": "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md",
-      "blob_sha": "7df728bb56723aae771cc50c27855fdafbc71435",
-      "size_bytes": 5352,
+      "blob_sha": "4aed795fb22a987033becd02e9eb14ae542b7171",
+      "size_bytes": 6333,
       "category": "research_note"
     },
     {
