@@ -4,7 +4,7 @@ This is a logical map, not a list of interesting topics. Arrows mean "would impl
 
 ## 1. Direct master-tuple obstruction
 
-\`\`\`text
+```text
 hypothetical perfect cuboid
     -> primitive Euler brick
     -> Peschmann standard master tuple (external Thm 2.4)
@@ -14,13 +14,13 @@ hypothetical perfect cuboid
 E1 universal conjecture: xi^2 + eta^2 is never a square
     -> contradiction
     -> no perfect cuboid
-\`\`\`
+```
 
 The final implication is valid only if E1 is proved for every master tuple in the theorem's range. Current work proves neither E1 nor a weaker universal blocker. The \(g,d,e\) gcd split is a refinement of the pair, not an additional contradiction.
 
 ## 2. Product-only normal form
 
-\`\`\`text
+```text
 hypothetical primitive perfect cuboid
     -> Kantharr exhaustive normal form (external Lean source)
     -> either y^2 = xz branch (reported excluded by source)
@@ -30,13 +30,13 @@ hypothetical primitive perfect cuboid
     -> m1 / support split / h1,h0,s0 constraints
     -> corrected master-tuple crosswalk
     -> [OPEN: contradiction or descent]
-\`\`\`
+```
 
 The converse no-bad-prime condition is part of the external reduction and cannot be dropped when reconstructing a cuboid. The initial support split is valid; the later "all R factors are units" inference is false. See W-01/W-02.
 
 ## 3. Congruent-number elliptic curve route
 
-\`\`\`text
+```text
 hypothetical positive cuboid
     -> three rational points on E_N: y^2 = x^3 - N^2 x
     -> compatibility surface in E_N^3
@@ -49,13 +49,13 @@ hypothetical positive cuboid
     -> fixed-N finiteness (Asiryan external theorem)
        -> finite set for each N
        -> [OPEN: show every fixed-N set empty or bound N globally]
-\`\`\`
+```
 
 The fixed-\(N\) theorem applies regardless of rank; the Kummer parity table is only a rank-exactly-two method. Do not conflate them.
 
 ## 4. Conditional abc/Vojta route
 
-\`\`\`text
+```text
 product-only cuboid equations
     -> two primitive coprime abc triples
     -> abc (assumed) gives radical inequalities
@@ -68,13 +68,13 @@ product-only cuboid equations
           -> six split plane lines checked and cuboid-open excluded
           -> [OPEN: classify all exceptional low-genus curves]
           -> [OPEN: exclude isolated rational points]
-\`\`\`
+```
 
 Qualitative Vojta does not give an effective height bound or an empty exceptional set. No nonexistence conclusion follows yet.
 
 ## 5. Sharipov polynomial reformulation
 
-\`\`\`text
+```text
 perfect cuboid
     <-> positive integer parameters and rational root of P_{a,b,u}(T)
     -> third degree-12 polynomial irreducibility / factor-pattern problem
@@ -82,7 +82,7 @@ perfect cuboid
     -> PCP-compatible 12-pattern subset identified
     -> 17-prime linear-root sieve gives necessary filter only
     -> [OPEN: eliminate all PCP-compatible patterns]
-\`\`\`
+```
 
 The first and second Sharipov conjectures concern separate polynomials and do not themselves close the third-polynomial rational-root criterion.
 
