@@ -1282,6 +1282,24 @@
         "Cipollini's 2,040-fiber result is bounded to m<=100; its p-adic height-tail proof and package have not been independently audited here.",
         "No global perfect-cuboid obstruction."
       ]
+    },
+    {
+      "id": "M-27",
+      "statement": "For each of the three pairwise elliptic quotients of the genus-five curve, the explicit half-point has Kummer coordinates equal to the three pairwise products of the classes [t+y_i], [t+y_j], and [y_i+y_j]; in physical coordinates these are products of the six sums B+E, B+G, B+D, E+G, E+D, G+D.",
+      "status": "hand_proof_in_scope",
+      "scope": "positive genus-five chart; three pairwise elliptic quotients E_UV, E_UW, E_VW",
+      "evidence": "direct factorization of the explicit halves and exact substitution of the master-tuple/genus-five physical coordinate map; symbolic audit script",
+      "source_files": [
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "genus_five_half_kummer_sum_matrix_audit.py"
+      ],
+      "gaps": [
+        "No atom-to-six-sum valuation theorem; no new local obstruction or global cuboid exclusion.",
+        "Absolute novelty outside the inspected repository/literature has not been established."
+      ],
+      "source_ids": [
+        "SRC-CIP"
+      ]
     }
   ]
 }
