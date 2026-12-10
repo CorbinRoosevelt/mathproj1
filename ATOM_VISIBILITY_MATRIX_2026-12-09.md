@@ -209,3 +209,8 @@ For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_
 ## A second K4 incidence layer from genus-five halves (M-27)
 
 The original six-atom K4 is now paired with a second K4 on ({B,E,G,D}): its six edge labels are the positive sums (B+E,B+G,B+D,E+G,E+D,G+D). The three pairwise elliptic half-point Kummer vectors are the three triangle pair-products in this second graph. No incidence map between the two K4 edge sets is known yet. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
+
+
+## Half-Kummer local visibility (M-28)
+
+The six genus-five sum classes form a second K4 coordinate system. M-28 shows their local parity vector is constrained by the physical atom stratum; the stacked three-quotient Kummer map has a one-dimensional common-twist kernel. This adds a downstream observation layer to M-22/M-25, but it does not lift the original atom parity decoder to valuation magnitudes.
