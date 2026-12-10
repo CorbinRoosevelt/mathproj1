@@ -75,3 +75,27 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - Original coordinate formulas in `RANK_TWO_PARITY_AUDIT_2026-12-09.md`; corrected by `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md`.
 - Early three-nonzero all-odd T local possibility; superseded by full-N exact-one allocation.
 - Chronological handoff sections before their correction/supersession sections; use `CLAIM_LEDGER.md`.
+
+
+## Redundancy, supersession, and canonical precedence
+
+The initial tree scan found no byte-identical Git blobs among the original 97 tracked files. The redundancy is primarily semantic: multiple dated notes revisit the same theorem or route, and the handoff repeats their conclusions chronologically.
+
+| Topic | Canonical current record | Older / overlapping records and treatment |
+|---|---|---|
+| Global status and priorities | research/STATUS.md | README is the landing page; protocol enforces it; handoff and strategy memos are historical |
+| Claims and proof scope | research/CLAIM_LEDGER.md, research/claims.json | Repeated status paragraphs in literature notes are not authoritative |
+| External literature | research/sources.json, LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md | LITERATURE_AUDIT, DIRECTION_REVIEW, INTERNET_RESEARCH_UPDATE, LITERATURE_WATCH, and GITHUB_LANDSCAPE_AUDIT are dated discovery/audit archives; do not treat their old priority queues as current |
+| Product-only support split | PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md | PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md contains an invalid continuation; retain only its initial lemma as explicitly qualified by the correction |
+| Product-only square conditions | PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md | Its companion Python scan is a bounded consistency check, not a proof |
+| Master tuple / E1 | LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md | Master-tuple material repeated in handoff §§58–60 and §81 is historical duplication; E1 remains conjectural |
+| Congruent-number coordinate map | RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md | RANK_TWO_PARITY_AUDIT_2026-12-09.md preserves a withdrawn wrong coordinate conversion; its correction banner is authoritative |
+| Rank-two parity branches | RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md | RANK_TWO_KUMMER_RESEARCH, RANK_TWO_KUMMER_REDUCTION_CORRECTED, and RANK_TWO_PARITY_AUDIT preserve development/correction history; all-odd O and T have dedicated detailed notes |
+| All-odd T local allocation | TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md and ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md | Early handoff §75 is superseded by §76; do not retain the three-nonzero alternative |
+| Asiryan fixed-N finiteness | ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md | ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md is a focused supplementary audit, not a separate theorem |
+| Vojta/K3 geometry | ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md | Handoff §§66–71 and split-line/pencil notes are detailed appendices; Sato is an unverified separate surface model |
+| Sharipov third polynomial | THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md plus FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md | Internet-update and handoff §§35–44 contain older sieve priorities; fixed finite primes cannot finish |
+| Isolated fibers | PROOF.txt, METHOD.json, and selected root transcripts | Original nested evidence tree is absent; preserve as partial historical evidence only |
+| Common hypotenuse | UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md | Paused due prior-art overlap; do not duplicate the AMRAL Gaussian-state work |
+
+No research note has been deleted in this cleanup. This preserves provenance and established links while moving current navigation and claim status into a small canonical layer. A later physical move of old notes should only happen together with a systematic rewrite and validation of all cross-links and script references.
