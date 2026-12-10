@@ -339,3 +339,22 @@ Every product-only cuboid gives a rational point on \(\widetilde X\): its \((x:y
 **Conditional conclusion (assuming Vojta):** rational points on the smooth projective general-type surface \(\widetilde X\) are not Zariski dense. Hence all hypothetical product-only cuboids lie in a proper algebraic subset of \(\widetilde X\), a finite union of curves and points. This is a substantial global reduction, but not nonexistence: the curves in the Vojta exceptional locus still have to be classified, and rational points on any genus-zero or genus-one component remain possible until separately excluded.
 
 The companion script verify_vojta_k3_double_cover.py was executed with SymPy and passed: it checked all 20 triple-line determinants, all 15 pairwise branch nodes (including the three coordinate nodes), the identity \(m^2-R=SQ\), the two quartic discriminants and gcd, and the distinct local tangent directions. This is an audited computational cross-check of the written algebra, not a formal proof. The divisor-theoretic and canonical-class calculations should still receive independent algebraic-geometry review.
+
+
+## 9. Exact reduction of the Vojta exceptional-curve problem
+
+Let \(D\subset\widetilde Y\) be an irreducible curve not contained in \(B'\), and let \(\bar D\) be its normalization. Define \(b(D)\) to be the number of points of \(\bar D\) at which the pullback of \(B'\) has odd multiplicity. Equivalently, these are the branch points of the induced double cover of \(\bar D\). The number \(b(D)\) is even.
+
+Every irreducible curve on \(\widetilde X\) not contained in the ramification divisor maps to such a \(D\). If the induced double cover is connected and \(b(D)>0\), Riemann–Hurwitz gives
+\[
+\boxed{g(\bar C)=2g(\bar D)-1+\frac{b(D)}2.}
+\]
+If \(b(D)=0\), the cover is étale: over \(\mathbb P^1\) it splits into two copies of \(\mathbb P^1\); over a genus-one curve it is either a split pair or a connected genus-one étale cover.
+
+Consequently, every non-boundary curve on \(\widetilde X\) of genus zero or one must lie over one of the following:
+- a rational curve \(D\) on \(\widetilde Y\) with \(b(D)\in\{0,2,4\}\);
+- an elliptic curve \(D\) on \(\widetilde Y\) with \(b(D)=0\).
+
+All other lifts have genus at least two, so Faltings gives only finitely many rational points on each such curve. The twelve exceptional curves of \(\widetilde Y\) not included in \(B'\) have \(b(D)=0\), but they lie over the singular boundary points of the original \(Y\); cuboid points have \(R=\kappa^2>0\) and cannot map there. The ramification curves are also excluded by \(mS Q(m-\kappa)\ne0\) for cuboids.
+
+Thus the remaining geometric bottleneck is precise: classify rational curves with at most four odd intersections with \(B'\), and elliptic curves disjoint from \(B'\), on this particular K3 surface. The Vojta exceptional set is not known effectively, so one cannot assume it is contained in the branch divisor or in the candidate genus-three conductor curve.
