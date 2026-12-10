@@ -186,6 +186,16 @@
       "type": "repository_manuscript",
       "status": "unverified_future_dated",
       "notes": "Dated 2026-12-10 in metadata; not an arXiv ID; not peer-reviewed; proof audit incomplete."
+    },
+    {
+      "id": "SRC-AMRAL-P2Q-ORBIT",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of p²q",
+      "identifier": "AMRAL preprint v0.1, 2026-11-08; evidence branch agent/perfect-cuboid-verification-xuanheng at ca8c7407d83bc384ebd6dc7fc81da6dbea2cb8ee",
+      "url": "https://amral.evemisslab.com/zh/perfect-cuboid/papers/body-diagonal-factorization/files/body-diagonal-factorization-v0.1.md",
+      "type": "independent_recomputation_preprint",
+      "status": "external_frontier_source_unreviewed",
+      "notes": "Used for the seven-state p²q parametrization, conjugation action, and list of 22 open orbit representatives only. It explicitly leaves those orbits unmeasured. The repository's new note derives seven additional orbit closures independently; this does not make all p²q diagonals impossible."
     }
   ]
 }
