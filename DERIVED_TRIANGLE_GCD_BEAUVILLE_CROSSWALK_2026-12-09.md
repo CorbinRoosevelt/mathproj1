@@ -137,3 +137,8 @@ The next useful step is to pull the three \(W_i\) factors back into the master-t
 gq_A,\quad gq_B,\quad gq_C
 \]
 (the three E1 normalization gcds), and with the four signed factors \(d_{++},d_{--},d_{+-},d_{-+}\). The immediate target is not another congruence sieve: it is a prime-by-prime compatibility theorem linking the three derived-triangle gcd classes to the E1 Gaussian blocker valuations. Until that is proved, this crosswalk remains structural rather than eliminative.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md uses the product K_A K_B K_C square to identify [t_1t_2t_3]=[N]; ATOM_VISIBILITY_MATRIX_2026-12-09.md explains why the character rows add no rank beyond physical incidence; QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md records prime-local refinements. The Beauville/level-8 bridge to DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md still requires explicit divisor/Galois-coordinate maps.
