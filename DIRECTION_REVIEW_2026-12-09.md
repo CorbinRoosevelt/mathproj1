@@ -1,5 +1,7 @@
 # Literature audit and strategic review — 2026-12-09
 
+> **Priority supersession (2026-12-09):** The strategic recommendation in this literature review to prioritize the global \(E_N^3\) compatibility surface is retained as a useful parallel line, but it is superseded as the project's primary priority by RESEARCH_PROTOCOL.md v1.1. The primary line is the product-only three-parameter normal form and its valuation/support analysis. The congruent-number rank-two/Kummer work is supporting research and must not displace that primary target.
+
 This review expands the earlier literature audit and makes an explicit recommendation about research direction. It is based on primary arXiv text and the accepted journal manuscript where available. It does not claim that any cited work solves the perfect-cuboid problem.
 
 ## 1. Major new result: fixed-invariant finiteness and weighted zero density
