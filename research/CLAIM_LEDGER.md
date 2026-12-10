@@ -294,3 +294,7 @@ For odd p|q_A in the all-odd rank-two Kummer-T branch, M-25/M-32 fix t_1 and |v_
 **M-48 audit:** bounded regression passed for 23,104 admissible parameter quadruples and 6,542 common-content prime incidences; see support_stratified_e1_common_content_audit.py. This is corroborative only.
 
 M-48 also completes the split-prime support of the diagonal trident: every odd prime in q_A,q_B,q_C is 1 mod 4, although q_B/q_C primes lie in neither G_+ nor G_-.
+
+## M-49 — full physical-atom to E1 support stratification (2026-12-10)
+
+M-49 extends the signed rho_1/G_± channel from q_A to every odd prime in g=gcd(U_1,U_2). Such primes are in exactly one signed d-channel, have t_1 as their unique nonunit, and the sign selects the exclusive R_0 or L_0 factor. The six physical atoms split into three E1 roles: q_A and the g-internal parts of u,v are exclusive-side primes; q_B/q_C are common H=gcd(R,L) primes; e and the g-external parts of u,v are absent from R,L. The bounded regression passed on 23,104 master-pair tuples. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
