@@ -17,6 +17,10 @@ The active machine-readable registry now contains **7 overarching M-theorem fami
 
 The detailed M-01–M-54 entries later in this ledger are retained as historical component-level statements. Cite M-75–M-81 for current overarching claims and use the old IDs to identify exact sublemmas and audits.
 
+### Cross-family corollary: Kummer–E1 parity synchronization
+
+The q_B common-content prime stratum is simultaneously the BD edge of the genus-five sum-K4 and the conjugate Gaussian composition channel Z_B; q_C is the ED edge and direct composition channel Z_C. In each case the Kummer edge bit equals v_p(H) mod 2, where H=q_Bq_C. If R/H and L/H are squares, both v_p(R) and v_p(L) have that same parity. Without the square condition, the two residual exponents give the exact defect bits. This is a corollary inside M-78/M-79, not a new active claim family or an obstruction. See `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
+
 ### Literature novelty status (2026-12-10)
 
 See [NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md](../NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md) for the family-by-family prior-art map and primary-source comparisons. The active claims now carry machine-readable literature_assessment fields and expanded source_ids.
