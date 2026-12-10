@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-10  
 **Claim:** M-28  
-**Status:** exact local valuation-parity theorem in the all-odd rank-two Kummer-\(T\) branch, derived from the physical Pythagorean identities and M-25's prime-support classification. This is a cross-coordinate refinement of M-27, not a cuboid obstruction. The theorem is a parity statement; it does not determine full valuations or a global Selmer contradiction.
+**Status:** exact local valuation-parity theorem in the all-odd rank-two Kummer-\(T\) branch, derived from the physical Pythagorean identities and M-25's prime-support classification. It refines M-27. It is not a cuboid obstruction and does not determine full valuations.
 
 ## 1. The second \(K_4\): six sums and six difference companions
 
@@ -13,7 +13,7 @@ S_{EG}=E+G,\ S_{ED}=E+D,\ S_{GD}=G+D.
 \]
 They are the six edges of a second \(K_4\), on vertices \(B,E,G,D\).
 
-The corresponding difference identities are
+Their exact difference identities are
 \[
 \begin{array}{c|c|c}
 \text{sum}&\text{difference}&\text{product}\\ \hline
@@ -27,23 +27,13 @@ G+D&D-G&A^2
 \]
 where \(E^2=A^2+B^2\), \(G^2=B^2+C^2\), \(F^2=A^2+C^2\), and \(D^2=A^2+B^2+C^2\).
 
-Five edges therefore have a square norm product. The exceptional edge \(EG\) has product \(A^2-C^2=(A-C)(A+C)\). This exception is structurally important: its local behavior can remain nontrivial when a prime divides only \(B\).
+Five edges therefore have a square norm product. The exceptional edge \(EG\) has product \(A^2-C^2=(A-C)(A+C)\). This exception matters: its local behavior can remain nontrivial when a prime divides only \(B\).
 
-For every odd prime \(p\), the five square-product identities imply
-\[
-v_p(B+E)\equiv v_p(E-B),\quad
-v_p(B+G)\equiv v_p(G-B),\quad
-v_p(B+D)\equiv v_p(D-B),
-\]
-\[
-v_p(E+D)\equiv v_p(D-E),\quad
-v_p(G+D)\equiv v_p(D-G)\pmod2.
-\]
-The sixth relation is
+For every odd prime \(p\), the five square-product identities imply parity equality between the sum and its difference companion. For the exceptional edge,
 \[
 v_p(E+G)+v_p(E-G)\equiv v_p(A^2-C^2)\pmod2.
 \]
-These are exact parity identities, not assumptions about coprimality of the sums.
+These are exact parity identities; no pairwise-coprimality assumption on the six sums is made.
 
 ## 2. Local atom-to-sum theorem
 
@@ -53,22 +43,23 @@ Assume the all-odd rank-two Kummer-\(T\) branch, and let \(p\mid N\) be odd. By 
 \big(v_p(B+E),v_p(B+G),v_p(B+D),v_p(E+G),v_p(E+D),v_p(G+D)\big)\bmod2.
 \]
 
-Then the exact parity pattern is:
-
-| Support of \(p\) | Unique T-index | \(\mathbf{s}_p\) |
-|---|---|---|
-| \(u=(A,C)\) | \(t_1\) or \(t_3\), chosen by the larger of \(v_p(A),v_p(C)\) | \(000000\) |
-| \(v=(A,B)\) | \(t_1\) or \(t_2\), chosen by the larger of \(v_p(A),v_p(B)\) | \((\epsilon_v,0,0,0,0,0)\) |
-| \(e=(B,C)\) | \(t_2\) or \(t_3\), chosen by the larger of \(v_p(B),v_p(C)\) | \((0,\epsilon_e,0,0,0,0)\) |
-| \(q_A=(A,D)\) | \(t_1\) | \(000000\) |
-| \(q_B=(B,D)\) | \(t_2\) | \((0,0,\epsilon_{q_B},0,0,0)\) |
-| \(q_C=(C,D)\) | \(t_3\) | \((0,0,0,0,\epsilon_{q_C},0)\) |
-| only \(A\) | \(t_1\) | \(000000\) |
-| only \(B\) | \(t_2\) | \((0,0,0,\eta_B,0,0)\) |
-| only \(C\) | \(t_3\) | \(000000\) |
-| only \(D\) | impossible | — |
-
-Here
+Then:
+\[
+\begin{array}{c|c|c}
+\text{support}&\text{unique T-index}&\mathbf{s}_p\\ \hline
+u=(A,C)&t_1\text{ or }t_3\text{, selected by larger endpoint valuation}&000000\\
+v=(A,B)&t_1\text{ or }t_2\text{, selected by larger endpoint valuation}&(\epsilon_v,0,0,0,0,0)\\
+e=(B,C)&t_2\text{ or }t_3\text{, selected by larger endpoint valuation}&(0,\epsilon_e,0,0,0,0)\\
+q_A=(A,D)&t_1&000000\\
+q_B=(B,D)&t_2&(0,0,\epsilon_{q_B},0,0,0)\\
+q_C=(C,D)&t_3&(0,0,0,0,\epsilon_{q_C},0)\\
+\text{only }A&t_1&000000\\
+\text{only }B&t_2&(0,0,0,\eta_B,0,0)\\
+\text{only }C&t_3&000000\\
+\text{only }D&\text{impossible}&-
+\end{array}
+\]
+where
 \[
 \epsilon_v=\min(v_p(A),v_p(B))\bmod2,\quad
 \epsilon_e=\min(v_p(B),v_p(C))\bmod2,
@@ -81,43 +72,50 @@ and \(\eta_B=v_p(E+G)\bmod2\) is not determined by the support label alone. The 
 
 ### Proof
 
-For an odd prime, if \(p\) divides neither member of a sum \(X+Y\), then the sum is a unit unless both are units and \(X+Y\) itself has positive valuation. In the latter situation, when \((X+Y)(Y-X)\) has even valuation, exactly one of the two factors is divisible by \(p\), so the sum valuation is even. If \(p\mid X,Y\) and \(v_p(X)\ne v_p(Y)\), then
+If \(p\nmid X Y\), then \(X+Y\) is a unit unless both summands are units and their sum is divisible. In the latter case, when \((X+Y)(Y-X)\) has even valuation, exactly one of the two factors is divisible by the odd prime, and the sum valuation is even. If \(p\mid X,Y\) and \(v_p(X)\ne v_p(Y)\), then
 \[
 v_p(X+Y)=v_p(Y-X)=\min(v_p(X),v_p(Y)).
 \]
-M-25 gives the unequal-valuation condition on the ordinary-edge atoms \(u,v,e\), and its odd-\(N\) support criterion gives the corresponding unequal exponents on \(q_B,q_C\).
 
-- On \(u=(A,C)\), write \(a=v_p(A)\), \(c=v_p(C)\). Since \(a+c\) is odd, \(a\ne c\). The five square products have valuations \(2a,2c,2\min(a,c),2c,2a\), all even; \(v_p(A^2-C^2)=2\min(a,c)\) is also even. The relevant \(B,E,G,D\) are units. Thus all six sum valuations are even.
-- On \(v=(A,B)\), \(a+b\) is odd and \(E^2=A^2+B^2\), so \(v_p(E)=\min(a,b)\). Both \(B,E\) are divisible, with unequal valuations; hence \(v_p(B+E)=\min(a,b)\). The other five sums are units: in particular \(G,D\) are units, and \(A^2-C^2\) is a unit because \(A,C\) are units and \(p\mid A^2+B^2\) forces \(A^2\not\equiv C^2\pmod p\) only if? More directly, if \(A^2\equiv C^2\) and \(A^2+B^2\equiv0\), then \(B^2\equiv-C^2\), which is not excluded for general odd \(p\). Therefore the \(E+G\) entry is not universally a unit from these congruences alone; the table's zero in that position requires a separate argument or must be weakened.
-- The \(e,q_A,q_B,q_C\) and singleton cases follow cyclically from the five square-product identities and the exceptional \(A^2-C^2\) edge, with the same caveat whenever both \(E,G\) are units.
+The atom cases now follow from the six product identities and the physical square equations.
 
-This proof boundary is deliberate: before asserting any zeros in the exceptional \(EG\) coordinate, the congruence \(A^2\equiv C^2\pmod p\) must be checked in each support stratum. The audit script checks the exact identities and Kummer matrix only; it does not prove the valuation table. A fully unconditional table requires resolving these exceptional congruence subcases.
+- **\(u=(A,C)\):** put \(a=v_p(A)\), \(c=v_p(C)\). M-18 gives \(a+c\) odd, so \(a\ne c\). The other two lengths \(B,D\) are units, as are \(E,G\). The five square products have valuations \(2a,2c,2\min(a,c),2c,2a\); the exceptional product has valuation \(v_p(A^2-C^2)=2\min(a,c)\). All six are even, so each corresponding sum valuation is even.
+- **\(v=(A,B)\):** \(a+b\) is odd, and \(E^2=A^2+B^2\) gives \(v_p(E)=\min(a,b)\). Thus \(B,E\) are divisible with unequal valuations and \(v_p(B+E)=\min(a,b)\). The other four of \(B,G,D,E+G,E+D,G+D\) are units: \(C,G,D\) are units, \(E\) is nonunit, and \(E+G,E+D\) are therefore units; \(G+D\) is a sum of units whose product with its difference is \(A^2\), so its valuation is even. Also \(B+G,B+D\) are units.
+- **\(e=(B,C)\):** cyclically, \(G^2=B^2+C^2\) gives \(v_p(G)=\min(v_p(B),v_p(C))\), so \(v_p(B+G)=\epsilon_e\); all other sums have even valuation. Here \(A,E,D\) are units, and the remaining unit-pair sums have square-product companions.
+- **\(q_A=(A,D)\):** \(B,C,E,G\) are units. The five square products have even valuation, and \(A^2-C^2\) is a unit because \(C\) is a unit. Hence all six sum valuations are even.
+- **\(q_B=(B,D)\):** \(A,C,E,G\) are units and \(A^2+C^2=F^2\) is divisible by \(p\), so \(A^2-C^2\equiv2A^2\not\equiv0\pmod p\). Thus \(E+G\) is a unit. Since \(v_p(B)+v_p(D)\) is odd, the two exponents differ and \(v_p(B+D)=\min(v_p(B),v_p(D))\); all other sums are units.
+- **\(q_C=(C,D)\):** \(A,B,G\) are units while \(E\) is nonunit, since \(E^2=A^2+B^2\equiv0\pmod p\). The sum \(E+D\) has valuation \(\min(v_p(C),v_p(D))\), using \(D^2-E^2=C^2\) and the unequal exponents. The other sums are units or have even valuation by the square-product identities.
+- **Singleton \(A\):** \(B,C,D,E,G\) are units. Every product companion has even valuation; \(A^2-C^2\) is a unit. Thus all six sum valuations are even.
+- **Singleton \(B\):** \(A,C,D,E,G\) are units. The five square-product identities make the five nonexceptional sum valuations even (in fact zero except where a square product has positive even valuation); only \(E+G\) can have odd valuation, governed by \(A^2-C^2\). Its parity is the free bit \(\eta_B\).
+- **Singleton \(C\):** \(A,B,D,E,G\) are units. The exceptional product \(A^2-C^2\) is a unit, and the other five product valuations are even. Hence all six sum valuations are even.
 
-## 3. The Kummer matrix acting on the six local bits
+The T-index column is M-24/M-25. The valuation-parity column is the additional sum-graph calculation. \(\square\)
 
-Order the six sum classes as
-\[
-(BE,BG,BD,EG,ED,GD).
-\]
-The three half-point Kummer vectors are obtained by
+## 3. The Kummer matrix on the six sum classes
+
+Order the six sum classes as \((BE,BG,BD,EG,ED,GD)\). In additive \(\mathbb F_2\)-notation, M-27 gives
 \[
 \begin{aligned}
 \delta(Q_{UV})&=(BE+BG,\ BE+EG,\ BG+EG),\\
 \delta(Q_{UW})&=(BE+BD,\ BE+ED,\ BD+ED),\\
-\delta(Q_{VW})&=(BG+BD,\ BG+GD,\ BD+GD),
+\delta(Q_{VW})&=(BG+BD,\ BG+GD,\ BD+GD).
 \end{aligned}
 \]
-where addition denotes square-class addition in \(\mathbb F_2\). This is a \(9\times6\) incidence map. It is the concrete linear operator that should be applied to any *proved* local sum-parity vector.
+Stacking these gives a \(9\times6\) matrix of rank **5**, not 6. Its kernel is generated by
+\[
+(1,1,1,1,1,1).
+\]
+Indeed, each elliptic half sees only pairwise sums of the three edge classes on its triangle; the overlapping triangles force a common shift of all six edge classes to be invisible. Thus the three pairwise elliptic Kummer images recover the six sum classes only up to a common square-class twist.
 
-The matrix is not the original physical \(K_4\) incidence matrix and not the \(3\times3\) opposite-pair quotient \(H\), although each pairwise quotient uses the same pairwise-product construction. Its input coordinates are six sum classes on \(\{B,E,G,D\}\), while its output coordinates are the three split-cubic Kummer images.
+This is a second occurrence of the same *type* of gauge ambiguity seen in M-20, but it is not the same quotient: M-20 acts on three opposite-edge classes of the physical gcd \(K_4\), while this \(9\times6\) map acts on six sum classes of the genus-five \(K_4\).
 
 ## 4. What this adds—and what it does not
 
-- M-27's six factors now have exact difference companions, five with square products and one with \(A^2-C^2\).
-- The local valuation problem is reduced to a finite list of atom strata and one exceptional \(EG\) congruence analysis.
-- The selected T-index from M-25 and the Kummer half-point vector from M-27 are now placed in one explicit calculation.
+- M-27's six factors have exact difference companions, five with square products and one with \(A^2-C^2\).
+- In the all-odd rank-two T branch, every odd \(p\mid N\) has the local sum-parity pattern in §2.
+- The half-point Kummer matrix has a one-dimensional common-twist kernel. It cannot by itself recover all six sum square classes.
+- The exceptional singleton-\(B\) bit and the four \(\epsilon\)-bits show why support labels alone do not determine the full half-Kummer image.
 - No claim is made that the six sums are pairwise coprime.
-- No Kummer class is asserted to be nontrivial merely because its associated atom is present.
 - No global Selmer contradiction, height bound, or perfect-cuboid obstruction follows yet.
 
-The immediate next task is to resolve the \(EG\) exceptional congruence in every support stratum, then determine whether the resulting Kummer vectors violate any of the simultaneous local conditions on Cipollini's four elliptic quotients. The fourth quotient \(E_\Sigma\) must be included before claiming a genus-five obstruction.
+The next task is to combine the \(9\times6\) half-Kummer map with the fourth quotient \(E_\Sigma\), then compare the resulting local Kummer conditions with the M-25 prime-index partition. Any obstruction must be proved on the simultaneous four-quotient image; treating the quotients independently loses the genus-five correlation.
