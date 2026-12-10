@@ -224,3 +224,6 @@ The Claude branch shares broad tools with this project—Kummer theory, characte
 ## Infinity character/divisor matrix crosslink (M-89)
 
 The six Kummer linear forms (L_U,L_V,L_W,S_{UV},S_{UW},S_{VW}) have divisors supported at the eight infinity points, with coefficient vectors (-chi_U,-chi_V,-chi_W,-chi_{UV},-chi_{UW},-chi_{VW}). The missing triple character (chi_{UVW}) is the genus-two quotient whose Jacobian supplies the final two elliptic factors. The full 8-by-8 Hadamard table and audit are in GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
+
+
+The follow-on M-90/M-91 chain completes the complementary fifth elliptic half and then proves its Kummer vector is affinely determined by the four earlier quotient vectors, with the common all-six twist surviving. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md and FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
