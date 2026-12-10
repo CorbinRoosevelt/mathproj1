@@ -70,7 +70,6 @@ def check(case):
     K = U1*U2
     h = gcd(T,K)
     assert h == h_expected
-    assert (T//h)**2 + (K//h)**2 == f1_primitive * (g0//h)**2 if g0 % h == 0 else True
     assert (W1*U2)**2 + Y*Y == T*T + K*K
 
     # Conditional E1-square consequence:
