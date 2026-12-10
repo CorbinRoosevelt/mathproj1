@@ -26,6 +26,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` — primary literature synthesis, gcd split, crossed Pythagorean triples, 2-adic gap.
 - `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md` — exact factorization (g_0=\gcd(U_1,U_2)\gcd(W_1,V_2)), coprime factors, and (1\bmod4) support of the cross-factor.
 - `CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md` — six pairwise-coprime gcd atoms, three E1 normalization gcds, one-partial-coordinate valuation principle, signed-gcd allocation, and Beauville/congruent-number square-class bridge.
+- `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md` — exact formulas for the gcds of the three derived-triangle leg pairs in terms of the six gcd atoms; imports yachi's Gaussian quarter-character theorem and derives its 2-adic orientation rule.
 - `cross_gcd_trident_census.py` — exact enumeration of primitive Euler bricks with odd edge at most 100,000; verifies the trident and complementary-gcd identities.
 - `verify_e1_gcd_factor_split.py` — 1,442,000-case exact regression for the E1 gcd factorization.
 - `plick_mod125_residue_crosswalk.py` — exhaustive mod-125 squared-edge residue census and 5-adic pattern table for all three E1 pair orientations.
