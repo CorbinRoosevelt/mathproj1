@@ -77,7 +77,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
 |---|---|---|---|---|
-| H-01 | In the AMRAL seven-state (p^2q) body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions | Hand proof, including 2-isogeny descent; exact SymPy identity and finite-field checks | Proved in the stated rational-slope model; 15 orbits remain | Depends on the stated seven-state parametrization and (t,sinmathbb Qcap(0,1)); does not exclude other body-diagonal factorizations or solve the cuboid problem |
+| H-01 | In the AMRAL seven-state (p^2q) body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions | Hand proof, including 2-isogeny descent; exact SymPy identity and finite-field checks | Proved in the stated rational-slope model; 15 orbits remain | Depends on the stated seven-state parametrization and rational parameters t,s strictly between 0 and 1; does not exclude other body-diagonal factorizations or solve the cuboid problem |
 
 ## How to update this ledger
 
