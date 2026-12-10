@@ -1351,6 +1351,31 @@
       "source_ids": [
         "SRC-CIP"
       ]
+    },
+    {
+      "id": "M-30",
+      "statement": "For odd p|N in the all-odd rank-two Kummer-T branch, M-28's local sum-parity vector has at most one nonzero edge coordinate. If that bit is nonzero, the four genus-five elliptic-half Kummer vectors are nontrivial on exactly the two quotient faces containing that sum edge, with each nontrivial vector having Hamming weight two. The physical support-to-edge map is v→BE, e→BG, q_A→GD, q_B→BD, q_C→ED, and singleton B→EG.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p|N in the all-odd rank-two Kummer-T branch; local Kummer support across all four genus-five elliptic halves",
+      "evidence": "M-28 atom-to-six-sum valuation parity table; M-29 full four-quotient 12x6 F2 incidence matrix; six one-edge basis-state checks",
+      "depends_on": [
+        "M-28",
+        "M-29"
+      ],
+      "source_files": [
+        "GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md",
+        "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
+        "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
+        "genus_five_fourth_quotient_kummer_audit.py"
+      ],
+      "gaps": [
+        "The potentially nonzero parity bit may vanish; the result is a support pattern, not a forced nontrivial Kummer class.",
+        "No full valuation magnitudes, signed torsion valuation, or simultaneous local Selmer contradiction is derived.",
+        "No global perfect-cuboid obstruction; absolute novelty outside inspected literature is not established."
+      ],
+      "source_ids": [
+        "SRC-CIP"
+      ]
     }
   ]
 }
