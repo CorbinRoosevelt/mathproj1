@@ -866,6 +866,75 @@
       "type": "unverified_claimed_proof_and_code",
       "status": "not_accepted_as_proof_unreviewed",
       "notes": "Public repository and manuscript claim a formal nonexistence proof. The surfaced repository description does not provide a credible independently checked derivation of the global rank/minimal-polynomial claims; numerical 'rank zero' inference from nonzero residues is not a rank proof. Treat as an unverified claimed proof, not established literature. Any further audit must inspect the exact Lean axioms, theorem dependencies, and code; no claim from this item is imported into the project's theorem ledger."
+    },
+    {
+      "id": "SRC-BTVA22",
+      "author": "Nils Bruin, Jordan Thomas, Anthony Várilly-Alvarado",
+      "title": "Explicit computation of symmetric differentials and its application to quasi-hyperbolicity",
+      "identifier": "DOI:10.2140/ant.2022.16.1377; arXiv:1912.08908",
+      "url": "https://arxiv.org/abs/1912.08908",
+      "type": "peer_reviewed_article",
+      "status": "published_theorem",
+      "notes": "For the full perfect-cuboid surface, rational curves apart from known ones must pass through at least seven nodes spanning the ambient P6; genus-one curves pass through at least two nodes. A direct geometric filter for proposed low-genus curves."
+    },
+    {
+      "id": "SRC-GFU20",
+      "author": "Natalia García-Fritz and Giancarlo Urzúa",
+      "title": "Families of explicit quasi-hyperbolic and hyperbolic surfaces",
+      "identifier": "DOI:10.1007/s00209-019-02439-x; arXiv:1804.07671",
+      "url": "https://arxiv.org/abs/1804.07671",
+      "type": "peer_reviewed_article",
+      "status": "published_theorem",
+      "notes": "Explicit Vojta/symmetric-differential method for singular surfaces including the full cuboid surface; genus-at-most-one curves must contain at least two singularities, with stronger rational-curve multiplicity bounds."
+    },
+    {
+      "id": "SRC-BREMNER88",
+      "author": "Andrew Bremner",
+      "title": "The rational cuboid and a quartic surface",
+      "identifier": "Rocky Mountain J. Math. 18 (1988), 105–122; DOI:10.1216/RMJ-1988-18-1-105",
+      "url": "https://doi.org/10.1216/RMJ-1988-18-1-105",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_surface_method",
+      "notes": "Studies a quartic surface for a relaxed cuboid problem and elliptic pencils from plane sections; useful birational/fibration methodology, not a full perfect-cuboid solution."
+    },
+    {
+      "id": "SRC-COLMAN88",
+      "author": "W. J. A. Colman",
+      "title": "Some Observations on the Classical Cuboid and Its Parametric Solutions",
+      "identifier": "Fibonacci Quarterly 26 (1988), 338–343",
+      "url": "https://www.fq.math.ca/Scanned/26-4/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "parameterization_prior_art",
+      "notes": "Iterated two-parameter constructions for Euler bricks; remaining square condition becomes a quartic hyperelliptic/elliptic problem. Explicitly warns generated parameter families may not be independent."
+    },
+    {
+      "id": "SRC-COLMAN-SEMI88",
+      "author": "W. J. A. Colman",
+      "title": "On Certain Semi-Perfect Cuboids",
+      "identifier": "Fibonacci Quarterly 26 (1988), 54–57",
+      "url": "https://www.fq.math.ca/Scanned/26-1/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "family_specific_exclusion",
+      "notes": "Two-parameter family for a semi-perfect category and family-specific exclusion from becoming perfect; not a global result."
+    },
+    {
+      "id": "SRC-BEUKERS-VANGEEMEN95",
+      "author": "F. Beukers and B. van Geemen",
+      "title": "Rational cuboids",
+      "identifier": "Unpublished preprint, Universiteit Utrecht (1995)",
+      "type": "unpublished_preprint",
+      "status": "historical_method_source",
+      "notes": "Important antecedent for semi-perfect/Kummer surface constructions; cited by Top–Yui and later literature. Unpublished source should be retrieved before relying on detailed statements."
+    },
+    {
+      "id": "SRC-VANLUIJK-THESIS",
+      "author": "Ronald van Luijk",
+      "title": "On perfect cuboids",
+      "identifier": "Undergraduate thesis, Universiteit Utrecht (2000)",
+      "url": "https://pub.math.leidenuniv.nl/~luijkrmvan/papers.html",
+      "type": "thesis",
+      "status": "foundational_geometry_and_literature",
+      "notes": "Foundational geometric treatment and literature summary for the full cuboid surface; antecedent to Stoll–Testa."
     }
   ]
 }
