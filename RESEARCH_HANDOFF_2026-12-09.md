@@ -1700,3 +1700,24 @@ If all three valuations are nonzero, sort \(e_1\le e_2\le e_3\). The unique-mini
 At \(p=2\), the equal three-nonzero case is impossible: three odd unit products sum to an odd number, so after factoring \(2^{2e}\) the left side has valuation \(2e\ne0\), not the valuation of 1. Thus only the one-nonzero and strict two-level patterns remain at 2.
 
 Full derivation and caveats are in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This is a new exact local filter, not an elimination of the T-target. The next step is to combine the local signatures at all \(p\mid N\) with the second Kummer squareclass condition and the three curve equations. No global contradiction has been obtained.
+
+
+## §76. Correction and strengthening: the all-odd T-branch has exactly one nonzero valuation (2026-12-09)
+
+This supersedes the weaker §75 statement that one or three nonzero valuations might remain. The second Kummer square condition eliminates the three case at every prime, including 2.
+
+For \(p\mid N\), let \(e_i=v_p(t_i)\). The curve equation implies every nonzero \(e_i\) is odd; the compatibility equation excludes exactly two nonzero valuations. The Kummer target \(T\) gives \(\sum e_i\) odd, so initially one or three are possible. If all three are nonzero, the pair-sum valuation comparison leaves only \(e_1<e_2=e_3\) or \(e_1=e_2=e_3\). Compatibility then forces an odd number of the \(e_i\) to be negative: either one or three. But \(v_p(1-t_i)=e_i\) for negative \(e_i\), and is zero for positive \(e_i\). Hence \(v_p(\prod_i(1-t_i))\) is odd, contradicting the T-target condition \(\prod_i(1-t_i)\in\mathbb Q^{\times2}\).
+
+Therefore
+\[
+\boxed{\#\{i:v_p(t_i)\ne0\}=1\quad\text{for every }p\mid N.}
+\]
+The primes of squarefree \(N\) are partitioned into three disjoint sets according to which \(t_i\) has the odd valuation. For odd p, if the nonzero valuation is positive, the other two \(t_j\) reduce to the same sign modulo p; if it is negative, they reduce to opposite signs, with \(v_p(t_j+t_k)\ge -v_p(t_i)\).
+
+A further symmetric consequence: multiplying the three elliptic curve equations and using \([t_1t_2t_3]=[N]\) gives \(\prod_i(1-t_i^2)\) a squareclass of 1. Since the second Kummer condition already makes \(\prod_i(1-t_i)\) a square, \(\prod_i(1+t_i)\) is also a square. Writing \(s=t_1+t_2+t_3\), \(q=t_1t_2t_3\), and the pairwise sum as 1, we obtain positive rationals \(A,B\) such that
+\[
+A^2=2-s-q,\quad B^2=2+s+q,\quad A^2+B^2=4.
+\]
+The three \(t_i\) are rational roots of \(X^3-sX^2+X-q\), and \([q]=[N]\). This is an exact symmetric reformulation, not yet a contradiction.
+
+The complete derivation and the supersession of the earlier weaker local statement are recorded in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This still does not eliminate the all-odd T-target: exactly-one-nonzero local valuations remain possible, and a global argument coupling the three disjoint prime supports is needed.
