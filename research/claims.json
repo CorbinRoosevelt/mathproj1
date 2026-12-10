@@ -1198,6 +1198,23 @@
         "Novelty outside this repository has not been checked."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-23",
+      "statement": "The rationalized torsion parameters satisfy t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD); hence a nonzero v_p(t_i) forces p to divide the corresponding physical endpoint pair (A,D), (B,D), or (C,D).",
+      "status": "hand_proof_in_scope",
+      "scope": "all integer cuboid data; exact-one index interpretation is restricted to rank-two Kummer-T branches",
+      "evidence": "Exact product-difference identities and nonnegative p-adic valuations; proof in TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
+      "source_files": [
+        "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
+        "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md"
+      ],
+      "gaps": [
+        "Does not determine the half-angle index from the atom label when p divides multiple endpoint pairs.",
+        "Does not determine the sign or magnitude without valuations of the sum/difference factors.",
+        "No global perfect-cuboid obstruction."
+      ],
+      "source_ids": []
     }
   ]
 }
