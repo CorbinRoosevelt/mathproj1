@@ -214,3 +214,8 @@ Thus the full diagonal-atom trident is supported on primes split in \(\mathbb Z[
 ## M-50 six-triangle network crosslink
 
 M-50 shows that q_A,q_B,q_C normalize the three body-diagonal Gaussian representations of the same E1 norm, while u,v,e normalize the three face triangles. The q_B body-triangle representation is the missing companion in the earlier display. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
+
+
+## M-51 crosslink: residual orientation factorization
+
+On the equal-valuation q_B/q_C strata, the residual selector is not simply the torsion sign. M-51 proves the exact decompositions \(\lambda_p=\rho_2\theta_B(K/T)\) and \(\lambda_p=\rho_3\theta_C(K/T)\), with \(\theta_B=F/B\), \(\theta_C=E/C\) interpreted after normalization. The face Gaussian square contributes the \(G/C\) and \(G/B\) face-orientation factors to the torsion characters, but the remaining body/master factor is open. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
