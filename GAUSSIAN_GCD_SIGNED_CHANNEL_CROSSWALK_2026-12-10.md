@@ -163,3 +163,8 @@ M-42 composes this channel factorization with M-35–M-37. The Gaussian channel 
 ## M-44: channel placement in the two coprime E1 factors
 
 Peschmann's refined divisibilities G_+^2|R and G_-^2|L combine with the exact gcd(R,L)=q_Bq_C. Since q_A is coprime to q_Bq_C, a q_A prime selected by rho=-1 is square-extracted on the normalized R-side, while rho=+1 is square-extracted on the normalized L-side. M-44 proves E1 is equivalent to both normalized factors being squares independently. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
+
+
+## M-49 extension: the signed channel on all of g
+
+The exact residue table in Section 3 is not restricted to q_A once the M-35 torsion index is known to be t_1. Every odd p|g=gcd(U_1,U_2) lies in exactly one signed d-channel; the same ratios W_1/V_1 and W_2/V_2 give rho_1=+1 on d_{++},d_{--} and rho_1=-1 on d_{+-},d_{-+}. M-24/M-25 show that all such p have t_1 as the unique nonunit. Thus rho_1 selects G_- or G_+ for all g-primes, including the g-internal parts of u and v, not only q_A. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
