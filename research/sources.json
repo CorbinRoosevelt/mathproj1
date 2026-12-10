@@ -874,8 +874,8 @@
       "identifier": "DOI:10.2140/ant.2022.16.1377; arXiv:1912.08908",
       "url": "https://arxiv.org/abs/1912.08908",
       "type": "peer_reviewed_article",
-      "status": "published_theorem",
-      "notes": "Primary paper read. For the full projective cuboid surface, symmetric differentials show any rational curve other than the known conics passes through at least seven singularities, and genus-one curves pass through at least two. This is a geometric filter, not a rational-point classification or cuboid nonexistence theorem. Stoll–Testa later improve the genus-one intersection bound to four exceptional curves."
+      "status": "primary_text_read",
+      "notes": "Primary 29-page manuscript read (arXiv:1912.08908; published Algebra & Number Theory 16 (2022), 1377–1405). Theorem 1.2 for the perfect-cuboid surface: every rational curve meets at least six distinct nodes; except for van Luijk's 32 plane conics, every rational curve meets at least seven nodes spanning P^6; every genus-one curve meets at least two nodes and satisfies the stated linear-span restriction (component of a hyperplane section or passes through at least six nodes spanning a hyperplane). It computes symmetric differentials explicitly, classifies low-genus curves contained in node-spanned hyperplanes, and provides Magma/Macaulay2 computational transcripts in the ancillary repository BTVA21. Stronger rational-curve bounds than García-Fritz–Urzúa; genus-one lower bound remains two. This is geometric quasi-hyperbolicity, not a complete genus≤1 classification or perfect-cuboid nonexistence theorem."
     },
     {
       "id": "SRC-GFU20",
@@ -884,8 +884,8 @@
       "identifier": "DOI:10.1007/s00209-019-02439-x; arXiv:1804.07671",
       "url": "https://arxiv.org/abs/1804.07671",
       "type": "peer_reviewed_article",
-      "status": "published_theorem",
-      "notes": "Peer-reviewed symmetric-differential/Vojta method for singular surfaces, including the full cuboid surface. As summarized and compared in Stoll–Testa and Bruin–Thomas–Várilly-Alvarado, genus-at-most-one curves meet at least two singularities, with stronger multiplicity bounds for rational curves. Geometric constraints only; Stoll–Testa later improve the genus-one exceptional-divisor intersection lower bound to four."
+      "status": "primary_text_read",
+      "notes": "Primary 22-page arXiv manuscript read (arXiv:1804.07671; published Math. Z. 296 (2020), 573–593). Theorem 1.2 for the perfect-cuboid surface: every genus-0 or genus-1 curve meets at least two of the 48 A1 nodes; a curve smooth at the nodes has degree ≤4g+44; and for a rational curve on the minimal resolution that is neither exceptional nor contained in x0x1x2x3=0, its intersection with the exceptional divisor E is at least 8. It realizes the cuboid surface as a composition of cyclic covers of P1×P1 and applies Vojta-style symmetric differentials to singular surfaces. Bruin–Thomas–Várilly-Alvarado later strengthen the rational-curve node bound to six/seven, while retaining the genus-one bound of two. Geometric constraints only, not a rational-point classification."
     },
     {
       "id": "SRC-BREMNER88",
