@@ -325,3 +325,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## E1 residual selector / product-diagonal identity
 - E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md — M-54; unifies the q_B and q_C residual formulas as the normalized product ratio EF/BC and derives the local quadratic-residue law lambda_p^2-1 square from (EF)^2=(BC)^2+(AD)^2.
+
+
+## Expanded classical and computational literature sweep (2026-12-10)
+- `LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md` — keyword-diversified literature supplement covering plinth/picture-frame and bi-perfect-cuboid algorithms, elliptic rank-zero aspect-ratio exclusions, Korec's Gaussian body-diagonal arithmetic, Plick's modulo-125 constraint, Top–Yui's cuboid/surface/K3 context, Bremner's number-field constructions, and carefully labeled bibliographic leads.
