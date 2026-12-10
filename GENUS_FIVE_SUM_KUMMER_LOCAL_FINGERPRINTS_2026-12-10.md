@@ -62,7 +62,8 @@ q_C=(C,D)&t_3&(0,0,0,0,\epsilon_{q_C},0)\\
 where
 \[
 \epsilon_v=\min(v_p(A),v_p(B))\bmod2,\quad
-\epsilon_e=\min(v_p(B),v_p(C))\bmod2,
+\epsilon_e=\min(v_p(B),v_p(C))\bmod2,\quad
+\epsilon_{q_A}=\min(v_p(A),v_p(D))\bmod2,
 \]
 \[
 \epsilon_{q_B}=\min(v_p(B),v_p(D))\bmod2,\quad
