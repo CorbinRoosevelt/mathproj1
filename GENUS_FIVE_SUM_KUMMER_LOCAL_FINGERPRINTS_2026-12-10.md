@@ -140,3 +140,8 @@ The M-28 sum-edge parity row is now joined to the physical support-to-T-index an
 
 ## M-46 sparse-image corollary
 The common all-one kernel of the full four-quotient Kummer matrix is not an ambiguity on the M-28 local image: that image has Hamming weight at most one, so the Kummer map is injective on its seven admissible states. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
+
+
+## Crosslink to E1 common-content parity
+
+For q_B support, the only possible sum-edge bit is BD and it equals v_p(q_B) mod 2. For q_C support, the only possible bit is ED and it equals v_p(q_C) mod 2. M-44/M-48 identify these exact atom valuations with v_p(H), where H=gcd(R,L)=q_Bq_C. Therefore the E1 square condition R/H,L/H square forces both Brahmagupta norm valuations v_p(R),v_p(L) to have the same parity as the corresponding Kummer edge bit. The defect form without the square condition is recorded in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`. This does not determine the edge bit to be 1 and does not resolve the q_B/q_C residual unit selector.
