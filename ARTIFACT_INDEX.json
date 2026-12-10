@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
+  "snapshot_commit": "9e53b3b776cb93bcb021cfa4fa6367376ca41fff",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 110,
+  "count": 112,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -181,6 +181,20 @@
       "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
       "size_bytes": 2001,
       "kind": "python_source"
+    },
+    {
+      "path": "genus_five_star_k4_crosslink_audit.py",
+      "blob_sha": "e0a735f96e64f5d70918a525e217023b8bc0a7be",
+      "size_bytes": 1555,
+      "kind": "verification_script",
+      "description": "Symbolic audit of the B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated three-bit pairwise-sum operator."
+    },
+    {
+      "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+      "blob_sha": "419abf63328c58cd4bb715e38b3241e1f39b3393",
+      "size_bytes": 11121,
+      "kind": "research_note",
+      "description": "Exact cross-branch identification of the genus-five curve as the physical B-star cover; links the atom K4, second Kummer-sum K4, and affine torsion-orientation matrix."
     },
     {
       "path": "genus_five_sum_kummer_local_fingerprints_audit.py",
