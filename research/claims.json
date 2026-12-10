@@ -967,7 +967,8 @@
       "gaps": [
         "The identity is a necessary structural condition, not a cuboid exclusion.",
         "Novelty is supported relative to the inspected corpus, not asserted as absolute priority.",
-        "The all-three-odd T-target branch still requires prod(1-t_i) to be a square; other parity branches and rank three remain open."
+        "The all-three-odd T-target branch still requires the physical product (EF+AD+BC)(EG+BD+AC)(FG+CD+AB) to be twice a square, equivalently the product of three Euclid factors m_i(m_i+n_i) to be square; cross-triangle gcds are unknown.",
+        "Other parity branches and rank three remain open."
       ],
       "source_ids": [
         "SRC-ASI-FINITE",
