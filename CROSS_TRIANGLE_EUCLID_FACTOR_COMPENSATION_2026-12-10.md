@@ -115,7 +115,7 @@ For q_B and q_C, M-25 selects i=2 and i=3 respectively, so (4) gives the analogo
 
 The coupled Gaussian generator (G) records the six pi/bar-pi exponent choices, while the shared-side equations (S) retain coordinate-unit and cancellation data. The present theorem supplies one global parity condition on the three matching-triangle Euclid factors for every odd p|N. On q_A it is linked to Gaussian orientation through G+/G-; on q_B/q_C it sits alongside the known conjugate/direct composition choice.
 
-The theorem does not constrain the six Gaussian orientation bits individually, and it does not determine the M-53 composition bit from the torsion sign. The next target is to identify the C_j factor carrying p with the p-divisible leg in the weighted K4 star, then combine that leg-level identification with Gaussian coordinate gluing rather than only with norm exponents.
+The theorem does not constrain the six Gaussian orientation bits individually, and it does not determine the M-53 composition bit from the torsion sign. The leg-to-factor identification has now been completed in M-86: the weighted K4 star determines the p-divisible leg in each matching triangle, and the sign/residue of t_j determines whether p lands in m_j, n_j, m_j-n_j, or m_j+n_j. The remaining target is global simultaneous compatibility of these prime-by-prime choices with the six Gaussian coordinate gluing equations and the two E1 coprime-square conditions. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
 
 ## 7. Scope and non-results
 
