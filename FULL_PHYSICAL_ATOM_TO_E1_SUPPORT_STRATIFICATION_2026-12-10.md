@@ -209,3 +209,8 @@ No global E1 obstruction, perfect-cuboid nonexistence result, or absolute novelt
 - M-44/M-48: BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md and SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.
 - Physical/master trident: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md.
 - M-46: LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
+
+
+## 8. Bounded regression audit
+
+The companion script full_physical_atom_e1_support_audit.py checks the g-channel/sign table, the common-content placement of q_B/q_C, and the E1 invisibility of e and the g-external parts of u,v over all primitive opposite-parity master-pair quadruples with parameters below 28. It passed on 23,104 tuples. The prime-incidence counts were: g 12,334; u_out 36,002; v_out 36,002; e 34,570; q_B 3,271; q_C 3,271. Counts are repeated incidences across tuples, not distinct primes. This is a bounded regression, not a proof; the universal arguments are in Sections 2–5.
