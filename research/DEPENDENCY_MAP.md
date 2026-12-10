@@ -18,6 +18,18 @@ E1 universal conjecture: xi^2 + eta^2 is never a square
 
 The final implication is valid only if E1 is proved for every admissible Master-Hit (master square condition satisfied) in the theorem's range. Current work proves neither E1 nor a weaker universal blocker. The \(g,d,e\) gcd split is a refinement of the pair, not an additional contradiction.
 
+### E1 normalization gcd refinement
+
+For the standard master tuple, let \(\delta=\gcd(U_1,U_2)\) and \(c=\gcd(W_1,V_2)=\gcd(a^2+b^2,mn)\). Then
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=\delta c,\qquad \gcd(\delta,c)=1,
+\]
+and every prime of \(c\) is \(1\bmod4\). Thus the primitive E1 pair factors as
+\[
+(\xi,\eta)=((W_1/c)(U_2/\delta),(U_1/\delta)(V_2/c)).
+\]
+This is proved in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and regression-tested on 1,442,000 tuples. It makes the E1 gcd support explicit but does **not** prove E1. The open task is to combine \(c\)'s support with the four signed gcd factors and product-only support split.
+
 ## 2. Product-only normal form
 
 ```text
