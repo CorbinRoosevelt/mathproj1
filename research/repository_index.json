@@ -1,8 +1,8 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "0a78c0884c8713f67ac768a7f6a0b77952aaa8c4",
-  "tree_sha": "26dfb83da48bc6a8ea8fc024cffcd7e642359b3a",
+  "snapshot_commit": "67047c17508c35d945cfeaadb2b9e50bd47d5f57",
+  "tree_sha": "54e5ac9d291e16f56ba731a1f04c45fd138b97df",
   "file_count": 105,
   "description": "Complete inventory of all tracked files at snapshot_commit. This file excludes itself; artifact-specific inventory is ARTIFACT_INDEX.json.",
   "entries": [
@@ -56,8 +56,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "fc84ae5e61cb732bb911401ca9709bde2c47f3bd",
-      "size_bytes": 9266,
+      "blob_sha": "33554e4844a52238b2dcfc756763a86e6ea27c40",
+      "size_bytes": 9082,
       "category": "computational_artifact_index"
     },
     {
@@ -506,38 +506,38 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "8c5408edb18a514036a00ede32eba6f594ae1ea3",
-      "size_bytes": 8942,
+      "blob_sha": "c325ba4e479d282bc38d05062c16b0c4e73b0dcf",
+      "size_bytes": 9015,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "1cc13f2fe3eccc6924d1937468dcdb9e4fd7e798",
-      "size_bytes": 5252,
+      "blob_sha": "ee6c13b4f4831392d84d6e5b9b4c239cf31056d2",
+      "size_bytes": 5170,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "5ca2e3e1fc01cdeda6a0f519a2415ed202d00c6a",
-      "size_bytes": 4575,
+      "blob_sha": "fb2faa53892869fd762e42a1eb273eb82df2f328",
+      "size_bytes": 4590,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "bcb4569d7dda6b338f9f38ba1637b709417bd704",
-      "size_bytes": 7572,
+      "blob_sha": "f6e70d539dd645179beefafbaf7f7f02af7a936a",
+      "size_bytes": 7423,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b8817bc73246d3ad3a01337d8cce0df1cc5fa644",
-      "size_bytes": 7683,
+      "blob_sha": "19203ead748d979770b478991f5d0e43f66f550b",
+      "size_bytes": 7810,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "13625e77b34e3106188de5f504bf990fd6f9e793",
-      "size_bytes": 14507,
+      "blob_sha": "5f34899928ac16d4c8705c0bc095161b39d7f352",
+      "size_bytes": 15940,
       "category": "canonical_knowledge_base"
     },
     {
