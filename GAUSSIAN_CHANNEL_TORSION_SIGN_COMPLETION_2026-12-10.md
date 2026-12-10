@@ -121,3 +121,8 @@ This gives a useful design rule for future searches: do not try to infer the tor
 - UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md — M-34 support, weight, and half-Kummer matrix.
 - GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md — M-28 six-sum parity matrix.
 - NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md — M-39 global square-condition target.
+
+
+## M-43 root-of-minus-one interpretation
+
+For every odd p|q_A, M-43 shows p≡1 mod 4 and identifies E/C and B/C as roots of -1 modulo p. The orientation bit E/B records their relative choice; combined with F/C it is precisely the torsion/Gaussian-channel sign in M-42. Thus M-42's signed Gaussian channel has a concrete primitive-triangle root interpretation, while both signs remain possible. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
