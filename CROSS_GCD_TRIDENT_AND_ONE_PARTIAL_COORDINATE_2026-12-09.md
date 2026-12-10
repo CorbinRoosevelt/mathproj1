@@ -139,6 +139,33 @@ with every prime in this product congruent to \(1\bmod4\).
 
 This is a three-orientation refinement of the familiar fact that every prime factor of the space diagonal is \(1\bmod4\). It also sharpens the Plick crosswalk: if \(5\mid D\), exactly one of \(q_A,q_B,q_C\) contains the prime \(5\), not merely at least one.
 
+### 4.3 Six-gcd orthogonality
+
+Add the three edge-edge gcds
+\[
+u=\gcd(A,C),\qquad v=\gcd(A,B),\qquad e=\gcd(B,C).
+\]
+Then the six gcd atoms
+\[
+\boxed{u,\ v,\ e,\ q_A,\ q_B,\ q_C}
+\]
+are pairwise coprime.
+
+The three edge-edge gcds are pairwise coprime by \(\gcd(A,B,C)=1\), and the three \(q\)'s are pairwise coprime by §4.1. For the nine mixed pairs, a common prime would force all three edges to be divisible by that prime. For example:
+- \(p\mid v,q_A\) gives \(p\mid A,B,G\), hence \(p\mid C\) from \(G^2=B^2+C^2\);
+- \(p\mid v,q_B\) gives \(p\mid A,F\), hence \(p\mid C\) from \(F^2=A^2+C^2\);
+- \(p\mid u,q_C\) gives \(p\mid A,E\), hence \(p\mid B\) from \(E^2=A^2+B^2\);
+- \(p\mid e,q_B\) gives \(p\mid C,F\), hence \(p\mid A\) from \(F^2=A^2+C^2\).
+The other five mixed pairs are the same argument or already contain \(A,B,C\) directly.
+
+In the master tuple, \(e=\gcd(B,C)=\gcd(V_1,V_2)\). Indeed \(B=vV_1,C=uV_2\), with \(\gcd(u,v)=\gcd(u,V_1)=\gcd(v,V_2)=1\), so a common prime of \(B,C\) cannot divide \(u\) or \(v\), and must divide both \(V_1,V_2\).
+
+This six-atom partition is exactly the gcd product in the Beauville invariant:
+\[
+\lambda=\operatorname{sf}_{\rm odd}(u v e q_A q_B q_C).
+\]
+The factors have disjoint prime support, so the odd squarefree support of the invariant is the disjoint union of the odd squarefree supports of the six atoms.
+
 ## 5. Translation into Peschmann's master tuple
 
 Use the repository's master-tuple notation:
