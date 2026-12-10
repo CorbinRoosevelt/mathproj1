@@ -144,3 +144,7 @@ For ordinary atoms the exact magnitude is the endpoint valuation gap; for diagon
 ## M-34 combined prime fingerprint
 The exact magnitude table here is now combined with the M-28 sum-edge parity table and M-30/M-31 quotient-face support in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This makes the distinction explicit: the torsion valuation can be nonzero and completely weighted even when the genus-five half-Kummer parity image is zero (notably on `u`, singleton `A`, and singleton `C`). The sign remains the missing variable.
 
+
+
+## M-35 signed residue-character refinement
+The sign is now expressed by the normalized leading-unit ratio of the equal-valuation factors in the selected product-difference identity. Its two possible values give the two signs of v_p(t_i) exactly; each ratio factors into two local orientation signs. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md. The physical support and M-34 parity data do not yet determine these signs.
