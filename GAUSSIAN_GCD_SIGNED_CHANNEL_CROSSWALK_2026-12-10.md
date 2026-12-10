@@ -24,7 +24,7 @@ These four factors are pairwise coprime and
 g=\gcd(U_1,U_2)=d_{++}d_{--}d_{+-}d_{-+}.
 \]
 
-Peschmann's Gaussian-factor discussion introduces the two integer gcds
+Peschmann's earlier master-tuple paper already defines these as g_+=gcd(A,B) and g_-=gcd(|C|,|D|), and Theorem 2.1 proves g_+g_-=g, gcd(g_+,g_-)=1, and g_±²|f1 (arXiv:2604.28072, §2.1). His later E1 paper independently records their disjoint supports as Proposition 4.21 and uses them as square-extracting gcds in Remark 4.20 (arXiv:2605.00573, §4.5). The repository-level addition here is the explicit four-channel resolution and its exact identification with the M-38 torsion residue, not the underlying disjointness or product theorem. The two integer gcds are
 \[
 G_+=\gcd(am+bn,an+bm),\qquad
 G_- =\gcd(am-bn,an-bm).
@@ -149,6 +149,7 @@ nor does it show that the E1 norm is nonsquare. The Gaussian gcd channels are sq
 - M-38: `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
 - M-04: `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md`.
 - E1 primary-source audit: `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md`.
-- Peschmann, arXiv:2605.00573, §§4.5, especially Remarks 4.20 and Proposition 4.21: <https://arxiv.org/html/2605.00573>.
+- Peschmann, arXiv:2604.28072, Theorem 2.1 and Corollary 2.3 (g_+g_-=g, disjointness, and square divisibility): <https://arxiv.org/pdf/2604.28072>.
+- Peschmann, arXiv:2605.00573, §4.5, especially Remarks 4.20 and Proposition 4.21: <https://arxiv.org/html/2605.00573>.
 
 The algebraic identities are proved above; the script is a regression check only. No universal E1 obstruction, sign selection, or perfect-cuboid nonexistence theorem is claimed.
