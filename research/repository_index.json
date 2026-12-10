@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bb6db6f2ee92d511dd731710a216533ff4593414",
+  "snapshot_commit": "431f1bee1bce0f38a656105d6841abd7611086ea",
   "count": 197,
   "entries": [
     {
@@ -875,8 +875,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "8dd83521fbf2563b4c797cfd76c84480414367f6",
-      "size_bytes": 57188,
+      "blob_sha": "802c658cfca9167852f17f7332732b775518ac8f",
+      "size_bytes": 57819,
       "category": "structured_data"
     },
     {
