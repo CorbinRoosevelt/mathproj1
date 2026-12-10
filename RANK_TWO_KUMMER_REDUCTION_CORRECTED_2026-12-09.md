@@ -141,3 +141,8 @@ The pair conditions must still be combined with \(N\eta_k^2=t_k(1-t_k^2)\); this
 **Not established:** that any of those six alternatives is impossible; any bound on the odd coefficients \(r_i\); a height bound; or a contradiction in generated rank two. The calculation does not address generated rank three.
 
 This is a corrected normalization of the rank-two problem, not a new nonexistence theorem. The fixed-\(N\) finiteness theorem in arXiv:2609.38650 proves finiteness, not emptiness, and the perfect-cuboid existence question remains open.
+
+
+## Cross-program links (second-generation)
+
+CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md gives the physical total square class [t_1t_2t_3]=[N], which can be substituted into the parity table here; ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md details the surviving T-target local patterns; RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md is the explicit split-cubic/elliptic continuation. These are branch dependencies, not independent global proofs.
