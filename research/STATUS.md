@@ -501,3 +501,8 @@ Added S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md and s4_atom_represen
 ## General Pythagorean-group prior art (2026-12-10)
 
 Added SRC-ZANARDO-ZANNIER-1991 after reading the full eight-page paper. It identifies primitive Pythagorean triples over a number field with the norm-one torus in (K(i)), and describes the free part through split prime ideals and class-group corrections. In the Gaussian rational case, the PID property removes the class-group obstruction and leaves the split-prime generator picture. This predates Wongpradit–Sangwisut's 2023 specialized Gaussian treatment. The repository's local Gaussian orientation character remains distinct from the global unit torsion (\{\pm1,\pm i\}).
+
+
+## Coupled six-triangle Gaussian generator (2026-12-10)
+
+Added COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md and coupled_six_gaussian_generator_audit.py. For each odd split prime, the six normalized hypotenuse valuations map through a 6x10 incidence matrix to the six norm exponents, and a parameterized 12-coordinate matrix assigns each exponent wholly to pi or bar-pi. The exact physical gluing equations are recorded separately because coordinate valuations involve cancellation and are not linear in Gaussian prime exponents. On q_A/q_B/q_C support, the three torsion signs are the pairwise products of the two always-active non-own body-triangle orientation characters; the resulting 3x3 F2 matrix has rank two and common-conjugation kernel <111>. This is an exact cross-family orientation identity within M-78/M-79. M-53 composition and the E1 residual selector remain distinct unresolved data; no global obstruction follows.
