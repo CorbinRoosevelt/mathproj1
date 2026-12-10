@@ -170,7 +170,7 @@ This is stronger than merely observing that \(q_Bq_C\) occurs in the residual cl
 A direct reconstruction is now available. The \(P\)-rows identify \(u,v,q_A\); one even-edge E1 ratio identifies \(q_B\) or \(q_C\); the physical length-incidence equations then recover the remaining atoms. Equivalently, the displayed augmented matrix has trivial kernel. This gives a precise target for any attempt to transfer the E1 arithmetic into the Kummer or modular coordinates.
 
 
-### 5.1 Prime-local fingerprints of the residual class
+## 8. Prime-local fingerprints of the residual class
 
 The residual class also has useful exact local fingerprints.
 
