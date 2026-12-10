@@ -8,9 +8,9 @@ This file is the current status authority. The chronological `RESEARCH_HANDOFF_2
 
 ## M-theorem consolidation (2026-12-10)
 
-The active M-claim database has been reduced from 54 component claims to 12 overarching theorem families, M-55–M-66. This is lossless consolidation: old IDs M-01–M-54 are assigned exactly once as legacy component aliases, and their original full records are archived in `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`. No supporting note or audit script was deleted or renamed. Read [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the unified prime-local architecture, theorem statements, scopes, non-results, and next questions.
+The active M-claim database has been reduced from 54 original component claims to 7 overarching theorem families, M-75–M-81. This is lossless consolidation: old IDs M-01–M-54 are assigned exactly once through two archived intermediate family layers; all original and intermediate registries are preserved in dated archive JSON files. No supporting note or audit script was deleted or renamed. Read [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the unified prime-local architecture, theorem statements, scopes, non-results, and next questions.
 
-**Central structural chain:** physical six-atom support → torsion index/valuation/sign → sparse genus-five Kummer state → signed master Gaussian channels → E1 common content and two coprime square conditions. The F2 results form one observation/decoder system; the Gaussian triangle network glues physical and master coordinates. This consolidation does not prove E1 or solve the perfect-cuboid problem. The q_A channel selection is understood, while q_B/q_C residual square orientation remains open.
+**Central structural chain:** physical atom/master-tuple support → torsion index/magnitude/sign and sparse genus-five Kummer state → Gaussian triangle network and signed channels → E1 common content and residual square conditions. The F2 results form one observation/decoder system; the Gaussian triangle network glues physical and master coordinates. This consolidation does not prove E1 or solve the perfect-cuboid problem. The q_A channel selection is understood, while q_B/q_C residual square orientation remains open.
 
 ## Latest literature and organization update (2026-12-09)
 
