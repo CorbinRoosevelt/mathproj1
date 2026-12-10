@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "17d3d7b50544e1246293fe94abb4515b553075d3",
+  "snapshot_commit": "6abf4eaec91b949b55cfa740b23ec80cb8916dbf",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 96,
   "artifacts": [
@@ -540,14 +540,14 @@
     },
     {
       "path": "valuation_leader_star_audit.py",
-      "blob_sha": "9506e7edb525173cd6af4fb00ccf3528fdf8029e",
-      "size_bytes": 1562,
+      "blob_sha": "8615f8638a64337dd66b1c5d3f6edf7bac9a589d",
+      "size_bytes": 1711,
       "kind": "python_source"
     },
     {
       "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
-      "blob_sha": "2d813e07872a2cc8bb1f18ebc112ff70636c70f1",
-      "size_bytes": 7803,
+      "blob_sha": "bc3ad55b0b2d49df722ce5107c55cd3c210e3545",
+      "size_bytes": 8795,
       "kind": "transcript_or_notes"
     },
     {
