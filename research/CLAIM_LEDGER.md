@@ -405,3 +405,8 @@ For every odd prime p|N in a hypothetical primitive perfect cuboid, the three no
 ### M-84 — S4 action on the K4 atom module in M-22 coordinates
 
 The four square-coordinate labels on the cuboid surface, (A^2,B^2,C^2,-D^2), sum to zero. Their six pair-sum forms are indexed by the six K4 edges and are exactly the face-diagonal squares up to sign. This matches the six physical gcd-atom labels. Stoll–Testa's geometric S4 permutation of the four square labels therefore induces the natural edge permutation on the atom module. Transporting that action through M-22's observation matrix gives (T_\sigma=MP_\sigma M^{-1}) over F2. Projection onto the first three star-incidence observations is S4-equivariant, so they form an invariant quotient block. The action is geometric and need not preserve positive-real or integral cuboids; no global obstruction follows. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md and s4_atom_representation_audit.py.
+
+
+### M-85 — cross-triangle Euclid-factor compensation
+
+CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md proves that, for every odd p|N in the all-odd rank-two Kummer-T branch, if i is the unique nonunit t-index and C_j=m_j(m_j+n_j) are the three matching-triangle Euclid factors, then v_p(C_i) mod 2 is 1 exactly when v_p(t_i)<0, while the two other C-factor parities sum to the same bit. A negative selected valuation therefore puts p to odd valuation in exactly two C_j factors; a positive selected valuation puts it in zero or two. On q_A, M-42 turns this into 1_{p|G_+}=v_p(C_2C_3) mod 2. This is a cross-triangle global compatibility law, not an obstruction; the q_B/q_C composition bit remains distinct.
