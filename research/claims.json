@@ -664,6 +664,23 @@
       "source_ids": [
         "SRC-PLICK"
       ]
+    },
+    {
+      "id": "L-09",
+      "statement": "A perfect cuboid exists iff there are positive rationals r1,r2,r3>1 with r1²+r1^-2+r2²+r2^-2-r3²-r3^-2=2; equivalently a positive rational Pythagorean triple x1²+x2²=x3² with each xi²+4 a rational square.",
+      "status": "external_formalization_source_inspected_not_built",
+      "scope": "global perfect-cuboid equivalence",
+      "evidence": "yachi Lean DivisorForm.lean source; algebraic transformation x_i=r_i-r_i^-1 and y_i=r_i+r_i^-1",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Lean project not built locally in this environment.",
+        "Equivalent formulation only; no obstruction or nonexistence result follows."
+      ],
+      "source_ids": [
+        "SRC-YACHI"
+      ]
     }
   ]
 }
