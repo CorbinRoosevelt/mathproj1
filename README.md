@@ -6,6 +6,9 @@ This repository is a research database, not a single linear proof. Its notes con
 
 ## Canonical navigation
 
+[Repository architecture and preservation protocol](RESEARCH_ARCHITECTURE.md) — stable map of mathematical objects, cross-cutting interfaces, evidence labels, and data-preservation rules.
+[Literature supplement: congruent characters and rational cuboids](LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md) — Paulsen–West, Tou, MacLeod, Sawyer–Reiter, Sokolowsky et al., and strict model-scope comparisons.
+
 [Deep modular/Picard/K3 literature crosswalk](DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md) — new primary-source connections to level-8 modular curves, Picard/Galois structure, K3 quotients, low-genus curve bounds, and congruent-number surfaces.
 
 1. [Repository-wide connection atlas](REPOSITORY_CONNECTION_ATLAS_2026-12-09.md) — cross-program dependency map, six-gcd incidence structure, exact F2 matrix calculation, metadata audit, and new research questions.\n2. [Torsion-T / six-atom / Euclid crosswalk](TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md) — prime allocation, signed pair factors, six physical gcd atoms, and complementary Euclid-factor squareclass.\n3. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
