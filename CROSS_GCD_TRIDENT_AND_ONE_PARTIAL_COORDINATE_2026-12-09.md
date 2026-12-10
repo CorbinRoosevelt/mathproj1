@@ -345,6 +345,20 @@ The six gcd atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime, so each of the thr
 \]
 must contain at least one atom with nontrivial odd squarefree part. Every atom occurs in exactly two subsets; therefore at least two distinct gcd atoms must have nontrivial odd squarefree part. If exactly two do, they cannot both come from the same pair-intersection \(\{u,q_B\}\), \(\{v,q_C\}\), or \(\{e,q_A\}\).
 
+In square-class notation, put
+\[
+\nu_1=[uvq_Bq_C],\qquad
+\nu_2=[ueq_Aq_B],\qquad
+\nu_3=[veq_Aq_C]\quad\in\mathbb Q^\*/\mathbb Q^{\*2}.
+\]
+Their product is the identity class:
+\[
+\nu_1\nu_2\nu_3=[(uveq_Aq_Bq_C)^2]=1.
+\]
+The external Lean theorems prove that each \(\nu_i\) is nontrivial and that they are pairwise distinct. Hence they are exactly the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace of \(\mathbb Q^\*/\mathbb Q^{\*2}\). All three are congruent-number classes and obey the cited local exclusions. This is a particularly clean "triangle of congruent-number twists" attached to a hypothetical cuboid.
+
+The separate edge-prime theorem says \(\omega(A),\omega(B),\omega(C)\ge3\), where \(\omega\) counts distinct prime divisors. The incidence products \(uvq_A\mid A\), \(veq_B\mid B\), \(ueq_C\mid C\) identify three pairwise-coprime gcd atoms already sitting in each edge. If one of these three atoms is trivial, the residual edge factor must supply enough additional prime support to reach three distinct primes.
+
 This gives a concrete bridge from the cross-gcd trident to the Beauville character classes and to the congruent-number route. The formal Lean source was inspected at the stated commit; I did not run its full Lake build, so the external formalization is recorded as source-inspected, not independently rebuilt.
 
 I found no statement of the complementary-gcd trident, the \(q_A\mid g\), \(q_B,q_C\perp g\) allocation, or the resulting one-partial-coordinate principle in those sources or in the repository's prior canonical notes. This is a new synthesis of their structures; it is not a claim that the elementary lemma has been independently certified as globally novel.
