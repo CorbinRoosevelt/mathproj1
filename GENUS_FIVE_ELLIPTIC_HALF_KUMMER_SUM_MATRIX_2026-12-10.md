@@ -118,3 +118,8 @@ The half-points (Q_{UV},Q_{UW},Q_{VW}) are correlated because they arise from th
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md`: signed half-angle factors and Euclid coordinates.
 - `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md`: common congruent-number invariant and residual T condition.
 - `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and `MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md`: original physical atom incidence and minimal parity decoder.
+
+
+## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
+
+`GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
