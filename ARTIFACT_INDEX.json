@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "f3cf4c9cb7fc9c51f47113f4c6bcb4f8b63ebca3",
+  "snapshot_commit": "a4546be802e2f8d0eebe3bab5429148b6b715586",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 61,
   "artifacts": [
@@ -368,7 +368,9 @@
     },
     {
       "path": "torsion_sign_residue_character_audit.py",
-      "kind": "python_source"
+      "kind": "python_source",
+      "blob_sha": "e4189eca8359197b83be0ff756949b134e39ff96",
+      "size_bytes": 1778
     }
   ]
 }
