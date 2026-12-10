@@ -120,3 +120,8 @@ This is an exact arithmetic bridge, not yet a new obstruction. No uniqueness of 
 ## M-82 valuation refinement
 
 For p|q_Bq_C, the p-exponent of the product-triangle normalizer K_A=uvq_Bq_C is h=v_p(q_i). The q_B/q_C residual E1 exponents are {0,2v_p(AD/K_A)}={0,2(v_p(D)-h)} on equal-valuation strata, and both vanish on unequal strata. Thus the primitive product-triangle leg AD/K_A controls the *magnitude* of the only possible common-content residual, while its parity is automatically even. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+
+## Three-triangle star-code crosslink
+
+The product-diagonal triangle is the first row of the three-matching star code. The other two normalized matching triangles separate t2 from t3: t2 gives the B-star (BC,BD,AB), while t3 gives the C-star (BC,AC,CD). For t1, the q_A valuation leader distinguishes the A-star from the D-star. See `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`.
