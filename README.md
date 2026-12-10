@@ -230,3 +230,5 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 - [M-55 Korec-to-residual-slope crosswalk](KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md) — Corrected indexing: (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), (x_3,y_3)=(A,G). Theorem 3.2 is exactly the existing face equation B²+C²=G², so it adds no lambda constraint. Theorem 3.1 still gives parameter formulas for the three body-diagonal slopes.
 
 Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md).
+
+- [Product-diagonal primitive triangle / exact atom gcd](PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md) — proves gcd(BC,AD,EF)=uvq_Bq_C=uvH and identifies the q_B/q_C residual selector as a slope in one canonical primitive Pythagorean triangle.
