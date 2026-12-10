@@ -206,3 +206,16 @@ Cross-branch bounded-fiber audit:
 ## 10. Next research task
 
 Construct the B-star local divisor/valuation map on an integral model of \(C_{U,V,W}\): pull back the divisors of \(A,B,C,E,F,G,D\), \(v,e,q_B\), and the six linear forms \(B+E,B+G,B+D,E+G,E+D,G+D\). Compare this exact divisor map with the M-22 atom decoder, M-28 six-sum parity table, M-83 weighted star, and the Gaussian exponent generator. Stop if the map is already implicit in the imported package or if it only recovers the known local parity fingerprints; the desired delta is a genuinely new divisor-class or local Selmer restriction.
+
+
+## 11. Branch scope map and the separate cyclotomic line
+
+The branch contents are complementary research records, not a linear supersession chain:
+
+- main contains the later master-tuple/E1 synthesis and Korec/Wongpradit crosswalks.
+- research/internet-update-2026-12-09 contains the expanded M-claim, local Kummer, six-Gaussian, and prime-local fingerprint development.
+- 968-fibers-(Cipollini) contains the reorganized 968-row bounded-fiber package and its proof-audit notes.
+- ccr-92cf07cd-v02ct4 contains the working audit/handoff history for the Cipollini package.
+- claude/hopeful-mayer-mvn5fv is a separate Fermat/cyclotomic line, including the cyclosplit identity, small-order 3,4,6 analysis, generalized Bernoulli values, and minus class-number bounds.
+
+The Claude branch shares broad tools with this project—Kummer theory, character decompositions, local congruences, and class-group information—but the arithmetic objects differ. Its cyclotomic class-number argument has not been mapped to the cuboid's Gaussian prime-orientation system, and the cuboid's F2 pairwise-product matrix is not a substitute for the cyclotomic eigenspace argument. No exact theorem transfer or common geometric object is currently established. Preserve that branch as a valid independent research stream; do not force a crosslink beyond this methodological comparison.
