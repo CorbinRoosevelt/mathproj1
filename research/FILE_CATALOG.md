@@ -205,3 +205,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 corollary: a nonzero local sum-edge parity bit produces nontrivial Kummer vectors on exactly the two incident elliptic faces.
 
 - `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 exact corollary: a nonzero local sum-edge parity bit produces nontrivial half-Kummer vectors on exactly the two incident elliptic faces.
+
+- `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` — M-31 dual-graph reformulation: the six support strata that can produce a nonzero local bit label the six edges of the dual K4 on the four elliptic quotient halves.
