@@ -531,3 +531,8 @@ The genus-five pairwise elliptic halves give a second (K_4) on the four labels (
 ## M-28 second-layer incidence map
 
 The original physical gcd K4 and the genus-five sum K4 are now linked locally for odd `p|N` in the all-odd rank-two T branch. M-28 gives a finite atom-to-six-sum parity table and the rank-5 `9×6` map from sum classes to the three elliptic-half Kummer images. Its kernel is the common six-edge twist. The exceptional singleton-B support can contribute only through `E+G`; the other atom strata have at most one explicitly identified potentially odd sum coordinate. No full valuation lift or global obstruction is claimed.
+
+
+## M-29: four elliptic quotients complete the second K4
+
+M-29 factors the fourth Cipollini half `Q_Sigma` into pairwise products of `(E+G,E+D,G+D)`, the missing face of the sum K4. All four quotient halves together give a `12×6` Kummer incidence map, still rank 5 with the common all-six-edge twist as kernel. The fourth quotient is therefore a consistency face, not an independent linear observation. This completes the square-class incidence architecture but not the local Selmer analysis.
