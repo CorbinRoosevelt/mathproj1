@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a803db81ebaaa375f3fa178a6659ca96ed49e1b2",
-  "count": 110,
+  "snapshot_commit": "56e678764c0270827421fe9c762be7fb6bbbeb03",
+  "count": 111,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -59,8 +59,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "ffd28b0f935637d9ac33da181ba4adb586591c49",
-      "size_bytes": 9454,
+      "blob_sha": "95edd710f8597381e8e1fa23dd2802fd8e786daa",
+      "size_bytes": 9642,
       "category": "structured_data"
     },
     {
@@ -155,8 +155,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "72451d6adeb1aeff3e0cc720a9ad575cc9b1b643",
-      "size_bytes": 26363,
+      "blob_sha": "b81dbf905be5ac3ab1d3b42596cbf6244a14244f",
+      "size_bytes": 31456,
       "category": "research_note"
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "1862342a044dd850cf646770bc0341227c3e2909",
-      "size_bytes": 3965,
+      "blob_sha": "b40660fd41e8604a904ccf3241ca085804a84f8c",
+      "size_bytes": 6505,
       "category": "research_note"
     },
     {
@@ -299,14 +299,14 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "22c9495a17e51cca2b30aaf16a2bdef287384f0e",
+      "blob_sha": "b06ba85bdfc85f2c82d95ae85007bc01e1bf63c3",
       "size_bytes": 3567,
       "category": "governance"
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "6bb924f8b3ab953cea70833551474ab23d7f38b4",
-      "size_bytes": 149543,
+      "blob_sha": "042dfc2b1a39a232cd7189d09816eb8f726debb5",
+      "size_bytes": 150223,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -478,6 +478,12 @@
       "category": "research_note"
     },
     {
+      "path": "plick_mod125_residue_crosswalk.py",
+      "blob_sha": "660b8344513329dec250664e2b68d8a4fb0ff2cb",
+      "size_bytes": 2763,
+      "category": "computational_script"
+    },
+    {
       "path": "positive3_rankzero_80_33_audit.json",
       "blob_sha": "cb11e35a63e69cfda0fc8dc3791f4caf09e738f9",
       "size_bytes": 3437,
@@ -521,44 +527,44 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "ebfe4564a188df6392212cc0167a16dae8920a15",
-      "size_bytes": 12028,
+      "blob_sha": "f0f7ee1856f0dabe98743aed654d49a542697696",
+      "size_bytes": 13806,
       "category": "research_note"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "2f6b813515b66edb45d792fe4f50b985c3b9e3b3",
-      "size_bytes": 6900,
+      "blob_sha": "84cc47ccbc171ebe138aaa9a39ac302b3cc31c44",
+      "size_bytes": 7190,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "08498827ce8ded7119d154a96a0b844bf6dcd40e",
-      "size_bytes": 7220,
+      "blob_sha": "f561131387115e127a2cc77b37fe6d7439c99801",
+      "size_bytes": 7771,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "daf172436cfa6a40109d848a7686a456b19faf1b",
-      "size_bytes": 12590,
+      "blob_sha": "274f7be9ef4cada233bce547fc88ca7e43eec5bc",
+      "size_bytes": 12863,
       "category": "research_note"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "f6e04274ab2eb6b62b67772fc574ca76163581d4",
-      "size_bytes": 9137,
+      "blob_sha": "32c1ad479dd00076337f2185a773740e0a506d89",
+      "size_bytes": 9763,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "5c554102048387cdf4b450f87577a0442a3f12f3",
-      "size_bytes": 23213,
+      "blob_sha": "6481e1668105d86430508be4c76ad4e0aa501e0e",
+      "size_bytes": 28128,
       "category": "structured_data"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "9c83e19d11eb660a6e2ff4531c645b6aff779fa8",
-      "size_bytes": 16899,
+      "blob_sha": "a497c5f6dceeee69d4e1b4e771f193cc6943c387",
+      "size_bytes": 19852,
       "category": "structured_data"
     },
     {
