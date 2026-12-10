@@ -177,3 +177,8 @@ which are exactly the \(t_1,t_2,t_3\) used here. Thus M-25 is not merely an anal
 ## Genus-five half-point target (M-27)
 
 The completed physical atom-to-T-index map now has a candidate downstream interface: the three elliptic half-points have Kummer coordinates built from the six sums (B+E,B+G,B+D,E+G,E+D,G+D). Determining how the M-25 selected signed factor controls valuations of these sums is the next open bridge; M-27 supplies the exact Kummer factorization, not the valuation theorem. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
+
+
+## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
+
+`GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
