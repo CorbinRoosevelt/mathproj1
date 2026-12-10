@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "f6c50d6ed87ec938a65e2def5956caa7ba01c3ca",
+  "snapshot_commit": "17d3d7b50544e1246293fe94abb4515b553075d3",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 93,
+  "count": 96,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -88,8 +88,8 @@
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
-      "blob_sha": "ae3db1102ce1c2cc24d0847512aefd18fb7b739d",
-      "size_bytes": 16749,
+      "blob_sha": "a40ed5ace3ff1860db1c765b6ff4209019d19273",
+      "size_bytes": 17864,
       "kind": "research_note",
       "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
     },
@@ -357,8 +357,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "3d5f16d48cdf00c5bf22b9fa6d822100fbac5d85",
-      "size_bytes": 29421
+      "blob_sha": "476ed7a0684932960d0958f1b7622d3906c14ab0",
+      "size_bytes": 30052
     },
     {
       "path": "replay_input_20260908.m",
@@ -379,10 +379,22 @@
       "size_bytes": 82034
     },
     {
+      "path": "research/COMPUTATION_STATUS.md",
+      "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
+      "size_bytes": 11438,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "research/DEPENDENCY_MAP.md",
+      "blob_sha": "71f62e2252e31c1b47257dd4966e645f81077e23",
+      "size_bytes": 34388,
+      "kind": "transcript_or_notes"
+    },
+    {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "0c13292fc1ff2f5697e616f30a9b54ee4f09362f",
-      "size_bytes": 40108
+      "blob_sha": "8591eb53409964c9d9f68dbc2ea3bd6d9ab90227",
+      "size_bytes": 40851
     },
     {
       "path": "research/sources.json",
@@ -393,8 +405,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "970ce003bea3c8c25f7141371286df1a046f209d",
-      "size_bytes": 77191
+      "blob_sha": "3baf6ec016389f6711c4b5e9013be8f103eddbed",
+      "size_bytes": 79476
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -440,8 +452,8 @@
     },
     {
       "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
-      "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
-      "size_bytes": 9143,
+      "blob_sha": "994f8373d4010a0e43596edcc664108f0b644513",
+      "size_bytes": 9753,
       "kind": "research_note",
       "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
     },
@@ -467,8 +479,8 @@
     },
     {
       "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
-      "blob_sha": "d8d7fcde39d87c840ce0ff533ad8b119e6208c68",
-      "size_bytes": 8386,
+      "blob_sha": "f379a18004075c5bd2e33b1d0240a8cda47305a4",
+      "size_bytes": 9094,
       "kind": "research_note",
       "description": "Prime-local star-code theorem: the unique torsion index selects one normalized leg in each of the three primitive matching triangles; the selected legs form a physical K4 vertex-star."
     },
@@ -531,6 +543,12 @@
       "blob_sha": "9506e7edb525173cd6af4fb00ccf3528fdf8029e",
       "size_bytes": 1562,
       "kind": "python_source"
+    },
+    {
+      "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+      "blob_sha": "2d813e07872a2cc8bb1f18ebc112ff70636c70f1",
+      "size_bytes": 7803,
+      "kind": "transcript_or_notes"
     },
     {
       "path": "verify_e1_gcd_factor_split.py",
