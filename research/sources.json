@@ -1125,6 +1125,86 @@
       "type": "grey_literature_package",
       "status": "unverified_external_method_lead",
       "notes": "Package page reports effective nonsquare bounds for three gates in stated parameter ranges and nonsquare certificates for 127 nonempty products of seven Gaussian source classes, plus finite-prefix scans and independent C++ replay. Explicitly does not prove arbitrary Gaussian-source squareclass independence, enumerate all parent rational exceptions, or solve perfect cuboid. Site says it has not rerun/reviewed package; not peer review/kernel proof. Compare its seven squareclasses to repository six physical atoms, opposite-edge quotient, Beauville character plane, and genus-five Kummer sum matrix only after constructing a common valuation pullback matrix."
+    },
+    {
+      "id": "SRC-GAUSS-PPT-2023",
+      "author": "Attawut Wongpradit and Ekkasit Sangwisut",
+      "title": "The group of primitive Pythagorean triples over Gaussian integers",
+      "identifier": "DOI:10.1016/j.heliyon.2023.e16747",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10279819/",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. Heliyon 9(6) (2023), e16747. Defines the Gaussian PPT group with operation [a,b,c]⊗[d,e,f]=[ad−be,ae+bd,cf]; Theorem 9 proves abelian group structure and Theorem 12 proves free abelian structure with basis the prime-Gaussian-hypotenuse triples, with pairwise independent signs. Example c=5=(1+2i)(1−2i) gives eight classes in the paper's equivalence convention. The paper restricts to odd Gaussian hypotenuse under its parity convention and leaves even hypotenuse open. This is individual-triangle factorization prior art; it does not prove six-triangle shared-edge compatibility or identify the q_B/q_C torsion characters."
+    },
+    {
+      "id": "SRC-GAUSS-PPT-2012",
+      "author": "Cheranoot Somboonkulavudi and Ajchara Harnchoowong",
+      "title": "Pythagorean Triples Over Gaussian Integers",
+      "identifier": "DOI:10.5176/2251-1911_CMCGS24",
+      "url": "https://www.m-hikari.com/ija/ija-2012/ija-1-4-2012/somboonIJA1-4-2012.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. International Journal of Algebra 6(2) (2012), 55–64. Applies Kubota's UFD parameterization to Z[i], develops the δ=1+i parity framework, proves unique factorization of primitive Gaussian Pythagorean triples into irreducible triple factors (Proposition 2.16), and identifies an equivalence-class group with Q(i)^× by [a,b,c]↦(b+c)/a (Proposition 3.4). Also proves the Eckert-type and alternate triple operations are isomorphic (Proposition 3.6). Important ramified-prime/parity caveats; not a six-triangle cuboid gluing theorem."
+    },
+    {
+      "id": "SRC-ZANARDO-ZANNIER-1991",
+      "author": "P. Zanardo and U. Zannier",
+      "title": "The Group of Pythagorean Triples in Number Fields",
+      "identifier": "DOI:10.1007/BF01766294",
+      "url": "https://link.springer.com/content/pdf/10.1007/BF01766294.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Primary PDF read 2026-12-10. Annali di Matematica Pura ed Applicata (IV) 159 (1991), 81–88. For a number field K with i∉K and S the integers of K(i), identifies primitive triple classes with the norm-one subgroup {z∈K(i)^×:N_{K(i)/K}(z)=1}; describes the free part using units, prime ideals and the class group. In the UFD case gives prime-element generators; separates torsion/unit data from free prime-ideal data. No direct map to repository rho_2/rho_3 has been established."
+    },
+    {
+      "id": "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
+      "author": "W. J. A. Colman",
+      "title": "A Perfect Cuboid in Gaussian Integers",
+      "identifier": "DOI:10.1080/00150517.1994.12429225",
+      "url": "https://www.fq.math.ca/Scanned/32-3/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full 3-page primary scan read 2026-12-10. Fibonacci Quarterly 32(3) (1994), 266–268. Gives a parameterized cuboid system and a Gaussian-integer specialization x=4,y=3,z=5i with face diagonals 5,3i,4i and space-diagonal square zero. Hence it is a zero-space-diagonal degenerate Gaussian cuboid, not a positive-real perfect cuboid; the paper asks whether all seven quantities can be nonzero."
+    },
+    {
+      "id": "SRC-CROSS-GAUSSIAN-PPT-1986",
+      "author": "James T. Cross",
+      "title": "Primitive Pythagorean Triples of Gaussian Integers",
+      "identifier": "Mathematics Magazine 59 (1986), 106–110",
+      "url": "https://doi.org/10.1080/0025570X.1986.11977224",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "Identified through the full reference list of Somboonkulavudi–Harnchoowong (2012), which credits Cross with a method for generating all Gaussian-integer Pythagorean triples and the δ=1+i parity lemma. Publisher/metadata and citation verified; full article not retrieved in this pass. Do not attribute more detailed theorem statements without reading it."
+    },
+    {
+      "id": "SRC-KUBOTA-UFD-PPT-1972",
+      "author": "K. K. Kubota",
+      "title": "Pythagorean Triples in Unique Factorization Domains",
+      "identifier": "DOI:10.1080/00029890.1972.11993074",
+      "url": "https://doi.org/10.1080/00029890.1972.11993074",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_theorem_used_secondhand",
+      "notes": "American Mathematical Monthly 79 (1972), 503–505. Publisher metadata verified; full article not retrieved. The 2012 Somboonkulavudi–Harnchoowong paper states and applies Kubota's UFD parameterization, retaining the divisor-of-2 denominator conditions. Treat as foundational prior art; consult the original before importing any stronger formulation."
+    },
+    {
+      "id": "SRC-SEXAUER-GAUSSIAN-DOMAINS-1966",
+      "author": "N. E. Sexauer",
+      "title": "Pythagorean Triples over Gaussian Domains",
+      "identifier": "American Mathematical Monthly 73 (1966), 829–834",
+      "url": "https://www.jstor.org/stable/2314175",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "JSTOR issue table of contents verifies title, author, volume and pages. Cited by the 2012 Gaussian-triple paper as an earlier UFD/Gaussian-domain treatment. Full article not retrieved in this pass."
+    },
+    {
+      "id": "SRC-ECKERT-GROUP-PPT-1984",
+      "author": "Ernest J. Eckert",
+      "title": "The Group of Primitive Pythagorean Triangles",
+      "identifier": "DOI:10.1080/0025570X.1984.11977070",
+      "url": "https://doi.org/10.1080/0025570X.1984.11977070",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "Mathematics Magazine 57 (1984), 22–27. Publisher metadata verified. The 2012 and 2023 Gaussian-triple papers cite Eckert's multiplication law (a,b,c)⊗(d,e,f)=(ad−be,ae+bd,cf) as the starting point for the primitive-triple group structure. Full article not retrieved in this pass."
     }
   ]
 }
