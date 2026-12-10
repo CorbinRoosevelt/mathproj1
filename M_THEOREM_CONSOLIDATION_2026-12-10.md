@@ -145,3 +145,8 @@ Run `python audit_m_theorem_consolidation.py` from the repository root. It check
 - preservation of all legacy supporting-file references.
 
 This is a metadata/losslessness audit, not a mathematical proof checker.
+
+
+## Cross-family corollary: Kummer–E1 common-content parity synchronization (2026-12-10)
+
+A new exact corollary composes M-28/M-30–M-31 with M-44/M-48 and M-53. For p|q_B, the genus-five BD edge bit is v_p(q_B) mod 2; for p|q_C, the ED edge bit is v_p(q_C) mod 2. Since H=gcd(R,L)=q_Bq_C, these are exactly v_p(H) mod 2. Under the E1 square condition R/H,L/H squares, both v_p(R) and v_p(L) have that same parity. Without imposing the square condition, the two residual parity defects v_p(R/H), v_p(L/H) measure the discrepancy. This supplies a three-way dictionary q_B: conjugate Gaussian product Z_B ↔ BD Kummer edge ↔ common-content parity, and q_C: direct product Z_C ↔ ED edge ↔ common-content parity. Full proof and scope limits: `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`. This is a corollary within M-78/M-79, not a new family or obstruction.
