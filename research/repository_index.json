@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3e63b62f5f6e088217a0c75692b7cf2927143dbe",
+  "snapshot_commit": "11300900764d5125fffa0ebe34ec74f0cc1a6a96",
   "count": 207,
   "entries": [
     {
@@ -173,8 +173,8 @@
     },
     {
       "path": "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
-      "blob_sha": "d2da84be6b9b791cca0266f852807af0a987c5d9",
-      "size_bytes": 10858,
+      "blob_sha": "66c6958a9ce9ebbde28b2a7530fbf04f0c9c12a2",
+      "size_bytes": 11552,
       "category": "research_note"
     },
     {
@@ -209,8 +209,8 @@
     },
     {
       "path": "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
-      "blob_sha": "0900d8639612963e807d1b7a1687db5c68712f81",
-      "size_bytes": 9082,
+      "blob_sha": "6253fc257e01edccb6b99358a8ef9e4f10f8e076",
+      "size_bytes": 9595,
       "category": "research_note"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
-      "blob_sha": "4df143864cc9e1965bc9c54f0c1ab1f6e6bd97a3",
-      "size_bytes": 8329,
+      "blob_sha": "649cb460d9482bbde57310717af66832c636d28c",
+      "size_bytes": 8856,
       "category": "research_note"
     },
     {
