@@ -180,3 +180,8 @@ Therefore M-38 does not show that either sign occurs on a perfect cuboid, and it
 ## M-39 E1-square refinement
 
 The remaining possible discriminator is now expressed as a nested Gaussian-square condition: f1−M=(U1U2)^2, so simultaneous square conditions force (T,U1U2,S) to be a Pythagorean triple, and both normalized master/E1 Gaussian integers must be squares up to units. This condition is independent of the signed q_A character formula and has not yet been combined with the signed-channel allocation. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## M-40 triangle-gluing interpretation
+
+The E1 gcd (g_0) is (gq_C), while the master gcd is (ge) and the difference-triangle gcd is (gq_A). Thus the nested Gaussian-square equations are the three primitive cuboid triangles with physical gcd atoms (e,q_C,q_A). The exact shared-side parameter equations are in `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`; they have not yet yielded a contradiction.
