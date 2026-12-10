@@ -1463,24 +1463,25 @@ with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only p
 \[
 \boxed{h_1\mid guv,\qquad r s_0=\frac{guv}{h_1}.}
 \]
-Let \(\tau\) be the m-supported part of \(s_0\), and write \(g=\sigma g_m\), where \(\sigma\) is the outside-m part of \(s\). Then \(g_m=d_0q_0\) and
+Let \(\tau\) be the m-supported part of \(s_0\), and put
 \[
-\boxed{r\tau=d_0\left(\frac{q_0}{h_{1,z}}\right)
-\left(\frac{u}{h_{1,y}}\right)
-\left(\frac{v}{h_{1,x}}\right).}
+s^\sharp=s_0h_{1,z}=\frac{s}{h_{1,x}h_{1,y}}.
 \]
-All quotients are integral; no pairwise-coprimality among these factors is asserted. A further local allocation proves \(\tau h_{1,z}\mid q_0\). Thus, with \(q_1=q_0/(\tau h_{1,z})\),
+Then
+\[
+\boxed{s^\sharp=\gcd(s,d_{++}),\qquad q_1=\frac{d_{++}}{s^\sharp}\text{ satisfies }q_1^2\mid z.}
+\]
+Since \(g=d_0d_{++}\), the exact r-factorization becomes
 \[
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
 \]
-In particular \(q_1^2\mid z\), and
+In particular
 \[
-\boxed{\frac{g h_{1,x}h_{1,y}}{s}
-=\frac{g}{s_0h_{1,z}}=d_0q_1,\qquad
-(d_0q_1)^2\mid m/h=r^2.}
+\boxed{\frac{g}{\gcd(s,d_{++})}=d_0q_1\mid r,\qquad
+\left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid m/h.}
 \]
-Thus \(d_0q_1\mid r\). This is the corrected trimmed residual-square statement; it does not imply \((g/s)^2\mid m\). Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
+This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) claim. Full prime-by-prime proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
 
