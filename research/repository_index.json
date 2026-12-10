@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a0bf3e65b8f35a0f884a2cc4eea866a0e00b7645",
-  "count": 206,
+  "snapshot_commit": "6d3fc8a93a67679c185df1c1f87c3938c49656b9",
+  "count": 207,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -263,8 +263,8 @@
     },
     {
       "path": "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
-      "blob_sha": "18432e57074ade805d98f3e53ff3c352dbfb67d7",
-      "size_bytes": 5297,
+      "blob_sha": "d56f1502606a3d8286a07c0db283c20b785b03b1",
+      "size_bytes": 5809,
       "category": "research_note"
     },
     {
@@ -599,8 +599,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "0d3800e6648efef1d02501e064304ba01492896d",
-      "size_bytes": 12763,
+      "blob_sha": "fbd5ce22c0ffe7cea9f1568f4bb250f3be2f866f",
+      "size_bytes": 13270,
       "category": "research_note"
     },
     {
@@ -731,8 +731,8 @@
     },
     {
       "path": "PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md",
-      "blob_sha": "c60bdaf92284821b8e6d49c789c6f4e4b913552d",
-      "size_bytes": 6275,
+      "blob_sha": "aef02d49b26473f806ddae915287e5cb3e24953c",
+      "size_bytes": 6720,
       "category": "research_note"
     },
     {
@@ -799,6 +799,12 @@
       "path": "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
       "blob_sha": "1f6077889ab555371a402ac2c388d7fdb7df83de",
       "size_bytes": 10976,
+      "category": "research_note"
+    },
+    {
+      "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
+      "blob_sha": "ab1e73a573bc9b547d0eb4e0ecbdd6311fea26ae",
+      "size_bytes": 7112,
       "category": "research_note"
     },
     {
@@ -881,8 +887,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6d6e50a016921ff3a3dd9e969837ea2c2e33266e",
-      "size_bytes": 28833,
+      "blob_sha": "be9a4436a25cd260103e1fb7f6f505b2ca8f1aaf",
+      "size_bytes": 28939,
       "category": "research_note"
     },
     {
@@ -923,14 +929,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "006a3e193ee9fb3a26eafaeec87b1255a9871282",
-      "size_bytes": 49567,
+      "blob_sha": "5d0080e948a46b9614fe9c19d197c74276328609",
+      "size_bytes": 50275,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "8adc39cd158a5d7dba6d0076be7bde8f27ee879f",
-      "size_bytes": 80608,
+      "blob_sha": "36852b79ade6871387aa6e94fa47ab3a2c82650a",
+      "size_bytes": 81049,
       "category": "structured_data"
     },
     {
@@ -947,8 +953,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6fb90cae7061697faa8bb1ab43f44bf64fa3ba77",
-      "size_bytes": 39118,
+      "blob_sha": "76b4d66fcd6e5b457d16e51d0480d764fb7bdcfb",
+      "size_bytes": 39062,
       "category": "research_note"
     },
     {
@@ -959,8 +965,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "c9110e5aebce9486f81a242076a18011b3b0ce6f",
-      "size_bytes": 75015,
+      "blob_sha": "30f13f8a26179f2a63d2cf217233640b55fdb3fd",
+      "size_bytes": 75353,
       "category": "research_note"
     },
     {
@@ -1031,8 +1037,8 @@
     },
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
-      "blob_sha": "fcdfe1b8b20fbf0d3f9340e4a215aa912f2babca",
-      "size_bytes": 12447,
+      "blob_sha": "9bffea3fe3d45f46108a9fb12336b30330bb47a3",
+      "size_bytes": 12954,
       "category": "research_note"
     },
     {
@@ -1239,5 +1245,6 @@
       "size_bytes": 3564,
       "category": "computational_script"
     }
-  ]
+  ],
+  "snapshot_branch": "research/internet-update-2026-12-09"
 }
