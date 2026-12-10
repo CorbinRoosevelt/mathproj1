@@ -250,3 +250,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 - `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md` — primary arXiv HTML audit of Peschmann's odd-exponent/E1 blocker paper; corrects title/scope, derives the equal-valuation cancellation criterion for odd blockers, and crosslinks M-04/M-32/M-38–M-40 without conflating physical atom primes and parameter-coprime blockers.
+
+
+## Gaussian gcd / signed-channel crosswalk
+- GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md — M-41 exact factorization of Peschmann's two Gaussian gcd channels into the four signed master-gcd channels; identifies the q_A torsion sign and the E1 blocker exclusion for q_A primes.
+- gaussian_gcd_signed_channel_audit.py — bounded exact regression for the two gcd identities and the M-38 example tuples.
