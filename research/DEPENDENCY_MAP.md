@@ -241,3 +241,8 @@ If \((m_i,n_i)\) are the primitive Euclid parameters of the three derived triang
 \prod_i m_i(m_i+n_i)\ \text{is a square},
 \]
 because each \(H_i+U_i+V_i=2K_i m_i(m_i+n_i)\) and \(K_AK_BK_C\) is square. The cross-triangle gcd pattern among the six factors \(m_i,m_i+n_i\) is now the concrete open target; no cross-triangle coprimality is assumed. See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+
+## E1 5-adic normalization signature (2026-12-09)
+
+Known Euler-brick divisibility by 5 plus the pairwise-coprime six-atom trident forces exactly one of u,v,e,q_A,q_B,q_C to contain 5. Pulling this through h_A=gq_A, h_B=gq_B, h_C=gq_C, with q_A|g and q_B,q_C coprime to g, yields only supports 000, 010, 001, 111 and the exact valuation forms in E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md. This is a global necessary condition on the E1 normalization data; it eliminates no cuboid branch by itself.
