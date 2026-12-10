@@ -150,3 +150,8 @@ Related:
 - THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md — broader literature synthesis.
 
 No global cuboid obstruction or external novelty claim is made.
+
+
+## Genus-five star-cover crosslink
+
+The genus-five master-fiber curve is the B-star cover supported on the three K4 edges (v,e,q_B), i.e. the triangles (A,B,E), (B,C,G), and (B,F,D). The four formal star supports are A:{v,u,q_A}, B:{v,e,q_B}, C:{u,e,q_C}, D:{q_A,q_B,q_C}; the D-star is common-hypotenuse rather than positive common-leg. The exact physical-coordinate derivation, Gaussian-normalizer interface, and second-K4 Kummer interpretation are in `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md`.
