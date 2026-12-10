@@ -12,9 +12,10 @@ This repository is a research database, not a single linear proof. Its notes con
 [Deep modular/Picard/K3 literature crosswalk](DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md) — new primary-source connections to level-8 modular curves, Picard/Galois structure, K3 quotients, low-genus curve bounds, and congruent-number surfaces.
 
 1. [Repository-wide connection atlas](REPOSITORY_CONNECTION_ATLAS_2026-12-09.md) — cross-program dependency map, six-gcd incidence structure, exact F2 matrix calculation, metadata audit, and new research questions.
-2. [Torsion-T / six-atom / Euclid crosswalk](TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md) — prime allocation, signed pair factors, six physical gcd atoms, and complementary Euclid-factor squareclass.
-3. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
-4. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID; machine-readable [claims.json](research/claims.json).
+2. [Atom-visibility matrix](ATOM_VISIBILITY_MATRIX_2026-12-09.md) — combines physical incidence and product-only partial-coordinate data; the remaining formal blind class is [e q_B q_C].
+3. [Torsion-T / six-atom / Euclid crosswalk](TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md) — prime allocation, signed pair factors, six physical gcd atoms, and complementary Euclid-factor squareclass.
+4. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
+5. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID; machine-readable [claims.json](research/claims.json).
 5. [Dependency map](research/DEPENDENCY_MAP.md) — which results would imply what, and where the proof chains stop.
 6. [Computation and formalization status](research/COMPUTATION_STATUS.md) — what code and formalization actually exist, what has been run, and evidence gaps.
 7. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
