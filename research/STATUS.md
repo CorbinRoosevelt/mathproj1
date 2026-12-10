@@ -172,3 +172,8 @@ A new exact weighted refinement resolves the torsion index for every odd p|N in 
 ## 2026-12-10 update: M-25 diagonal-atom completion
 
 Added DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. In the all-odd rank-two Kummer-T branch, q_A,q_B,q_C force t_1,t_2,t_3 respectively; a prime supported only on D is impossible because all three torsion parameters would be nonunits. Combined with M-23 and M-24, the unique nonunit T-index is now determined for every odd p|N support stratum: all six atoms and singleton A/B/C. The sign of v_p(t_i), hence the signed Delta factor, still depends on the corresponding sum/difference factor. No global cuboid obstruction is claimed.
+
+
+### M-25 refinement: edge-supported prime partition
+
+The support-to-index classification gives pairwise-coprime squarefree factors \(N_1,N_2,N_3\) with \(N_{\rm odd}=N_1N_2N_3\) and \(N_1\mid A,N_2\mid B,N_3\mid C\). In the K4 graph, ordinary edges orient toward the higher-valuation endpoint; diagonal edges orient toward their A/B/C endpoint; D-only support is impossible. The matrix decoder identifies support, while the valuation leader supplies the orientation on the ordinary triangle.
