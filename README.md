@@ -245,3 +245,7 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 ## Weighted valuation-leader star reconstruction (M-83)
 
 [WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md](WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md) refines the valuation-leader star theorem: the unique sum-leg identifies the supporting physical gcd atom, while its sum and the repeated endpoint gap recover both endpoint valuations. Singleton support yields three equal star-leg valuations. In the all-odd rank-two T branch, M-32 supplies an independent torsion-magnitude check. The bounded audit is weighted_valuation_star_audit.py (480 patterns through bound 12).
+
+## Third-wave literature: Gaussian common hypotenuses and the p²q frontier
+
+[THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md](THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md) integrates Wongpradit–Sangwisut's free-abelian Gaussian Pythagorean group, Korec's simultaneous three-body-triangle allocations, and the AMRAL common-hypotenuse/2-adic literature. The main new research target is a coupled six-triangle Gaussian generator matrix. The AMRAL (p^2q) case still has 22 open orbits; its fixed-slice and bounded-search results do not imply global nonexistence.
