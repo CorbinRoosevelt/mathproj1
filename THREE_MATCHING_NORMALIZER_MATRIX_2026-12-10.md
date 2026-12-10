@@ -184,3 +184,7 @@ Thus the normalizer system does not distinguish the two edges in any one of the 
 This table is the most useful new cross-system reading of the K4 matching organization. The normalizer layer sees only the three matching classes; the sparse Kummer layer and the Gaussian/E1 layer resolve different distinctions inside those classes. In particular, \(u\) and \(q_B\) have the same normalizer signature but different Kummer images; \(e\) and \(q_A\) have the same normalizer signature but different E1 roles. The combined observation systems are therefore strictly richer than the three normalizer bits.
 
 The table is a composition of M-31, M-49/M-50, M-53, and M-79. It does not say that both atoms in a matching divide a given normalizer prime-by-prime at once; it records the formal atom-coordinate incidence signatures.
+
+## Three-triangle torsion star-code crosslink
+
+`THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` extends the first-triangle M-82 leg/index dictionary to all three primitive matching triangles. For p|N in the all-odd rank-two T branch, the unique nonunit t_i determines one p-divisible leg in each triangle; the three positions form the A-, B-, C-, or D-star of the physical K4. The t2 and t3 patterns are fixed B/C stars; t1 splits into A/D stars according to the q_A valuation leader. The q_B/q_C rows rely on M-82's exact equality d=v_p(q_i). This is a cross-family corollary, not an additional obstruction.
