@@ -127,3 +127,25 @@ No assumption about the sign of (v_p(t_2)) or (v_p(t_3)) is used. The result is 
 - M-79: `BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md`, `SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md`, `E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md`.
 - Combined support atlas: `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md`.
 - Residual selector: `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md` and `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md`.
+
+## 6. The q_A contrast: a three-diagonal-atom trichotomy
+
+The common-content synchronization is deliberately specific to q_B and q_C. The third diagonal atom has a different E1 role:
+
+- M-28 gives the q_A sum-edge bit (s_{GD}(p)=v_p(q_A)pmod2).
+- M-41/M-49 place every q_A prime in exactly one of the disjoint signed Gaussian gcd channels (G_+) or (G_-), with the torsion sign (ho_1) selecting which one.
+- q_A is outside (H=q_Bq_C). The selected channel contributes a square (G_+^2mid R) or (G_-^2mid L); the E1 square condition then requires the remaining exponent on that selected normalized side to be even.
+
+This is not the same parity identity as q_B/q_C. For q_A, the Kummer edge bit records the physical atom exponent, while the Gaussian sign selects an exclusive E1 side. We do **not** assert that (v_p(G_pm)=v_p(q_A)), nor that the Kummer edge bit determines (ho_1). The Kummer and sign coordinates remain independent, as demonstrated by the opposite-sign local examples in M-36/M-37.
+
+The diagonal-atom picture is therefore:
+[
+oxed{
+egin{array}{c|c|c|c}
+	ext{atom}&	ext{sum-}K_4	ext{ edge}&	ext{Gaussian/E1 role}&	ext{extra datum}\
+q_A&GD&	ext{exclusive }G_+	ext{ or }G_-	ext{ side}&ho_1\
+q_B&BD&	ext{common content; conjugate }Z_B&alpha_p,eta_p\
+q_C&ED&	ext{common content; direct }Z_C&alpha_p,eta_p
+end{array}}
+]
+For q_B/q_C, (alpha_p,eta_p) are the residual parity defects defined above. For q_A, the residual exponent is measured after removing the selected Gaussian square factor. This trichotomy is a useful organizational synthesis, not a new obstruction.
