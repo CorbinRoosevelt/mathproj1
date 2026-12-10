@@ -344,3 +344,8 @@ The q_A local fingerprint now has an exact endpoint in the global E1 factorizati
 M-48's bounded regression audit passed on 23,104 admissible master-tuple quadruples and 6,542 common-content prime incidences. The audit does not replace the hand proof or extend its scope.
 
 M-48 also completes the split-prime support of the diagonal trident: every odd prime in q_A,q_B,q_C is 1 mod 4, although q_B/q_C primes lie in neither G_+ nor G_-.
+
+
+## Full atom-to-E1 support stratification (M-49, 2026-12-10)
+
+The q_A-only signed Gaussian bridge has been extended to every odd prime in g=gcd(U_1,U_2). The same rho_1 character chooses G_- / L_0 for positive sign and G_+ / R_0 for negative sign; this includes the g-internal parts of ordinary atoms u and v. The remaining six-atom architecture is now explicit: q_B/q_C form the common E1 content H, while e and the g-external parts of u,v are invisible to the first R,L factorization. This identifies exactly why the first E1 orientation cannot control every physical atom. The other two E1 norm orientations are the next target. The bounded M-49 audit passed on 23,104 tuples; no global obstruction follows.
