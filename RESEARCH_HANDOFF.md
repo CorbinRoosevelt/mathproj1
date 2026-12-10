@@ -125,3 +125,8 @@ The status remains unresolved: the paper asserts a full descent for all 968 fibe
 ## Cross-branch B-star/K4 crosswalk
 
 The genus-five master-fiber curve is the B-star cover of the physical cuboid K4, built from the three triangles (A,B,E), (B,C,G), and (B,F,D), with gcd atoms (v,e,q_B). Its six elliptic-half linear forms form a second K4. The exact crosswalk and F2 audit are recorded in the master-tuple research branch: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This is a geometric crosslink, not a reconstruction of Cipollini's full-five descent or a change to the bounded m<=100 scope.
+
+
+## Genus-five infinity character matrix
+
+The six half-Kummer functions have divisors at the eight rational infinity points given by six weight-one/weight-two characters of the (Z/2)^3 deck group. The omitted triple character defines the genus-two quotient contributing the final two elliptic factors. Exact divisor orders and the Hadamard audit are recorded here: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md. The divisors are principal; no new arithmetic obstruction or full-five descent is claimed.
