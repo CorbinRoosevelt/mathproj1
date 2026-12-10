@@ -103,11 +103,44 @@ This is a local model satisfying all six right-triangle equations with a shared 
 3. The q_B residual selector can be a third residue-field value, not merely \(+1\) or \(-1\). Thus the common-content layer is not naturally a binary side-choice at every prime.
 4. Any global theorem identifying \(\lambda_p\) with \(\rho_2\) must use more than the six Pythagorean equations modulo p: it would need higher global arithmetic, the integral master parametrization, or simultaneous constraints from the other Gaussian factorizations.
 
-This does **not** rule out a stronger theorem for actual integer master tuples. The model is 13-adic and local; it is not asserted to arise from global integer parameters \((a,b,m,n)\).
+This does **not** rule out a stronger theorem for actual integer master tuples. The example does, however, lift to the full Euclid/master parametrization over \(\mathbb Z_{13}\), not just to the six physical equations. It is still only a local point: it does not assert that \(a,b,m,n\) are ordinary integers satisfying the global primitive/opposite-parity conditions.
 
-## 5. Next discriminating question
+## 5. Explicit lift to the Euclid/master coordinates
 
-The next useful test is not to keep trying to prove \(\theta_B(K/T)=1\). Instead, derive the q_B and q_C normalized Gaussian-square parameters and ask whether the *three body representations of the same D* impose a relation on their residue classes that is absent from the six raw Pythagorean equations. In particular, the local model should be lifted to the full master-coordinate equations and checked against the Euclid-parameter square conditions.
+The local model has a full Euclid-parameter realization. Put
+\[
+t_1=\frac{2}{E+1},\quad a=1,\quad b=\frac{13}{E+1},
+\qquad
+t_2=\frac{2}{53},\quad m=1,\quad n=\frac{C}{53}.
+\]
+All four parameters are in \(\mathbb Z_{13}\), since the denominators are 13-adic units. Direct calculation using \(E^2=170\), \(C^2=2703=52^2-1\) gives
+\[
+(a^2-b^2,2ab,a^2+b^2)=t_1(1,13,E),
+\]
+\[
+(m^2-n^2,2mn,m^2+n^2)=t_2(1,C,52).
+\]
+Thus take
+\[
+(U_1,V_1,W_1)=t_1(1,13,E),\quad
+(U_2,V_2,W_2)=t_2(1,C,52),\quad g=t_1t_2.
+\]
+The master dictionary then gives
+\[
+A=1,\ B=13,\ C=C,\ E=E,\ F=52,
+\]
+and
+\[
+T^2=(13)^2+C^2=G^2,\qquad G=T/g.
+\]
+Also
+\[
+\frac{W_1W_2}{V_1V_2}
+=\frac{4E}{C}\equiv 6\pmod {13},
+\]
+so the residual selector is computed directly from the master Brahmagupta summands and agrees with the M-51 factorization.
+
+This closes the local master-coordinate gap. The remaining gap is global: the local parameters do not establish ordinary integer parameters with the required parity, gcd, positivity, and simultaneous global square conditions. The next discriminating question is whether the *integral* Euclid parameter conditions and all three body-Gaussian square representations constrain this local freedom globally.
 
 No global obstruction, construction, or absolute novelty claim is made.
 
