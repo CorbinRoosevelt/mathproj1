@@ -109,7 +109,7 @@ These equations are the simultaneous shared-side/shared-hypotenuse system. They 
 
 ## 4. A concrete orientation-character matrix on the diagonal-atom strata
 
-The torsion signs from M-35 have a clean expression in the body-triangle Gaussian orientations. Fix a square root \(\iota_p\in\mathbb F_p\) of \(-1\). Whenever \(p\mid H_j\), define the slope character
+Assume the all-odd rank-two Kummer-T branch, and let p be an odd prime of N supported on one of q_A,q_B,q_C. M-25 identifies the unique nonunit t_i from that atom, so the corresponding M-35 torsion character is defined. The following local identities are restricted to these branch-specific strata; the exponent generator (G) itself is branch-independent. The torsion signs have a clean expression in the body-triangle Gaussian orientations. Fix a square root \(\iota_p\in\mathbb F_p\) of \(-1\). Whenever \(p\mid H_j\), define the slope character
 \[
 \sigma_j(p)=\frac{x_j/y_j}{\iota_p}\in\{+1,-1\},
 \]
