@@ -428,3 +428,8 @@ The star-code corollary `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` has the
 `M-76 (three primitive matching triangles and common area) + M-78 (complete atom-to-t_i support/index map) + M-82 (q_B/q_C equality v_p(D)=v_p(q_i) on p|N) -> three-triangle star code`.
 
 Its output is a six-position leg-incidence vector: exactly one leg in each primitive triangle is p-divisible, and the three positions form the star centered at B for t2, C for t3, or A/D for t1. The q_B/q_C input is essential; without M-82 their normalized-leg positions are not fixed by the earlier support theorem alone. This is a corollary, not a new obstruction.
+
+
+## Valuation-leader star cross-family consequence
+
+`VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` composes the six-atom pairwise-coprime support theorem with the three matching-triangle normalizers. For odd p|N, support size is one or two and the positive valuations have a unique leader; subtracting the three matching minima leaves exactly the three K4 edges incident to that leader. This geometric implication is independent of the Kummer rank/target. Only the final label of the center by t1/t2/t3 depends on the all-odd rank-two T branch. The star vectors form the four vertex rows of the K4 cut code. This does not imply any global contradiction.
