@@ -455,3 +455,7 @@ The repository adds the physical six-atom normalization, M-41/M-42 signed torsio
 ## Genus-five 2-cover descent: method lead, not a current dependency
 
 Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 2-coverings of genus-two curves and proves their Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its explicit divisor pullback formulas offer a route to valuation-incidence matrices. Before applying it to the cuboid program, one must construct a suitable genus-two quotient and a rational map to the master fibre; the current Cipollini genus-five curve is not identified with Hast's covering curve. This remains a method lead, not an arrow in the active theorem dependency graph.
+
+## M-84: geometric S4 action on the K4 atom module
+
+The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six pair sums indexed by K4 edges. Those six edges are the physical atom labels (u,v,e,q_A,q_B,q_C). Stoll–Testa's geometric S4 action therefore induces a natural edge-permutation module. M-22 transports this action through its six-observation basis using (T_\sigma=MP_\sigma M^{-1}); M-83's star is the weighted decoration of the same K4 incidence geometry. This is a literature/representation crosslink, not an arithmetic symmetry on positive integer cuboids. Full note: S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
