@@ -226,4 +226,4 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 - [M-75/M-78/M-79 formula-level literature audit](M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md) — direct comparison with Plick 2017 and yachi Lean on 5-adic localization, Cipollini and Korec on genus-five/three-body Gaussian structures, and Peschmann Theorems 2.1–2.2/Corollary 2.3 and Proposition 4.21 on the E1 norm and signed gcd channels.
 
-- [M-55 Korec-to-residual-slope crosswalk](KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md) — Korec's k_i=0 factors give the exact normalized body slopes a_i/(4b_i), and Theorem 3.2 becomes Q_1+Q_2−Q_3=0. Combined with M-54, this expresses the q_B/q_C residual selector as theta_B theta_C in Korec's factor coordinates; elimination to a lambda-only constraint remains open.
+- [M-55 Korec-to-residual-slope crosswalk](KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md) — Corrected indexing: (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), (x_3,y_3)=(A,G). Theorem 3.2 is exactly the existing face equation B²+C²=G², so it adds no lambda constraint. Theorem 3.1 still gives parameter formulas for the three body-diagonal slopes.
