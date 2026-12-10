@@ -71,3 +71,8 @@ all 968 fibers.
 ## Cross-branch genus-five K4 bridge
 
 The genus-five curve and its four elliptic quotients have an exact physical interpretation as the B-star of the cuboid K4, and their Kummer half-coordinate sums form a second K4. The master-tuple branch records the full crosswalk and symbolic/F2 audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This is a geometric crosslink only; it does not certify the full-five descent or change the bounded scope.
+
+
+## Infinity character matrix crosslink (M-89)
+
+The six explicit Kummer half-functions have divisors at the eight rational infinity points equal to the six weight-one/weight-two characters of the genus-five deck group (Z/2)^3. The missing weight-three character is the triple-product genus-two quotient whose Jacobian contributes the final two elliptic factors. The master-tuple branch gives the exact divisor orders and 8x8 Hadamard audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md. The divisors are principal, so this does not by itself produce a Selmer obstruction or define the full-five descent.
