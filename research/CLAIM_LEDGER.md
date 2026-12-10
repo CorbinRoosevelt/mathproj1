@@ -129,3 +129,6 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 
 | M-21 | The joint stack of physical incidence M, product-only selector P, and opposite-edge pairing O has rank 6 over F2 (trivial kernel); M+O alone has rank 4, while M+P leaves the B-C-D triangle kernel. The first two rows of O already complete rank six when added to M+P. | Exact Gaussian elimination over F2 and exhaustive 64-vector injectivity audit | Proved finite-dimensional support-parity reconstruction; no cuboid obstruction | Does not recover valuation magnitudes, Kummer-T index/sign, or prove E1; novelty outside repository unverified |
+
+
+| M-22 | The six observations (physical A,B,C incidence; product-only u and v selectors; opposite-edge parity u+q_B) determine all six atom parities. Explicit inverse: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. Six observations are dimension-minimal. | Explicit inverse and exact F2 audit over all 64 vectors | Proved finite-dimensional reconstruction in scope; no absolute novelty claim | Does not lift parity to full valuations or identify Kummer-T index/sign; no cuboid obstruction |
