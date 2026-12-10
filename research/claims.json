@@ -1905,6 +1905,29 @@
         "They rule out only a local first-order consequence, not a stronger global or higher-order compatibility theorem.",
         "No simultaneous global Gaussian-prime orientation theorem is supplied."
       ]
+    },
+    {
+      "id": "M-53",
+      "statement": "For every odd prime p in q_B or q_C, the prime-power extension of Wongpradit–Sangwisut Lemma 10 applied to (P_+,Q_+) and (P_-,Q_-) selects exactly one of the two Gaussian compositions of the E1 norm: q_B primes divide both coordinates of Z_B=U_1W_2+iV_1U_2, while q_C primes divide both coordinates of Z_C=W_1U_2+iU_1V_2, to their full common-content exponent h=v_p(q_Bq_C). This translates the literature's conjugate/direct composition dichotomy into the q_B/q_C allocation, but does not select the residual R-versus-L cancellation or determine lambda_p.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes p dividing q_B or q_C in the standard primitive opposite-parity master-tuple domain; h=v_p(H), H=gcd(R,L)=q_Bq_C. The prime-power lemma is applied in Z[i] at a Gaussian prime over p; rational-coordinate divisibilities then descend to p^h.",
+      "evidence": "Prime-power generalization proved from the same two sum-of-squares identities as Wongpradit–Sangwisut Lemma 10. Exact substitution x=P_+, y=Q_+, z=P_-, w=Q_- gives cross terms U_1W_2, V_1U_2, W_1U_2, U_1V_2. Primitive Euclid support proves all four P/Q coordinates are p-units. The q_B/q_C unit channels make exactly one alternative possible, with the other impossible. M-52 mod-13 values verify the q_B branch while lambda_13 remains 6.",
+      "depends_on": [
+        "M-44",
+        "M-50",
+        "M-52"
+      ],
+      "source_files": [
+        "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+        "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md"
+      ],
+      "gaps": [
+        "This identifies the q_B/q_C common-content allocation between two Gaussian representations of f_1, not which of R or L receives extra p-adic cancellation.",
+        "No relation determining lambda_p or rho_2/rho_3 from the selected composition is proved.",
+        "No global perfect-cuboid obstruction follows."
+      ]
     }
   ]
 }
