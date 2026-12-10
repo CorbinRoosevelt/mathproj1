@@ -410,3 +410,8 @@ The four square-coordinate labels on the cuboid surface, (A^2,B^2,C^2,-D^2), sum
 ### M-85 — cross-triangle Euclid-factor compensation
 
 CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md proves that, for every odd p|N in the all-odd rank-two Kummer-T branch, if i is the unique nonunit t-index and C_j=m_j(m_j+n_j) are the three matching-triangle Euclid factors, then v_p(C_i) mod 2 is 1 exactly when v_p(t_i)<0, while the two other C-factor parities sum to the same bit. A negative selected valuation therefore puts p to odd valuation in exactly two C_j factors; a positive selected valuation puts it in zero or two. On q_A, M-42 turns this into 1_{p|G_+}=v_p(C_2C_3) mod 2. This is a cross-triangle global compatibility law, not an obstruction; the q_B/q_C composition bit remains distinct.
+
+
+### M-86 — weighted-star to Euclid-factor incidence
+
+For odd p|N in the all-odd rank-two Kummer-T branch, M-83 gives exactly one p-divisible leg in each matching triangle, and M-25 identifies the unique selected t_i triangle. M-86 resolves the p-divisible leg into its exact Euclid factor: on triangles 1,2, selected t_i has p in m_i-n_i for positive valuation and m_i+n_i for negative valuation; a unit t_j has p in n_j for residue +1 and m_j for residue -1. On triangle 3, selected t_3 has p in n_3 or m_3 according to positive/negative valuation; a unit t_3 has p in m_3-n_3 or m_3+n_3 according to residue +1/-1. Thus the full local leg-to-factor incidence is known. This is a local compatibility dictionary, not global simultaneous realizability. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md and weighted_star_euclid_factor_incidence_audit.py.
