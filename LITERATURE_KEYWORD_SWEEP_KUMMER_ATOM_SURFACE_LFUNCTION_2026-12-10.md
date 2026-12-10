@@ -79,3 +79,13 @@ A negative search result is deliberately stated narrowly: the exact strings “s
 ## Primary-source E1 re-audit (2026-12-10)
 
 A direct read of the arXiv HTML for 2605.00573 refines the earlier crosswalk. The HTML title is **“Odd-exponent blockers and a Mordell–Weil construction of Euler bricks”**; the universal exponent-one blocker is explicitly Conjecture 4.1, verified only on 151,575 fully factored Master-Hits. The normalized sum-of-two-squares statement (Conjecture E1 / 4.14) is also open. Proposition 4.10 gives a useful local criterion: if \(v_p(W_1U_2)\ne v_p(U_1V_2)\), then \(v_p(f_1)\) is even, so an odd blocker can only occur in the equal-valuation cancellation case. The reported absence of \(v_5(f_1)=1\) is finite-dataset evidence only. See `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md` for the detailed atom/signed-channel crosswalk and the explicit scope caution that this paper does not itself claim every primitive body cuboid arises from a Master-Hit.
+
+
+## New exact Gaussian-channel pullback (M-41)
+
+The primary-source Proposition 4.21 disjointness is sharpened by an exact identity in the repository's four signed gcd coordinates:
+\[
+G_+:=\gcd(am+bn,an+bm)=d_{+-}d_{-+},\qquad
+G_-:=\gcd(am-bn,an-bm)=d_{++}d_{--}.
+\]
+Combining with M-38 shows that, for p|q_A, the torsion residue rho_1 is +1 precisely on G_- and −1 precisely on G_+. Peschmann Remark 4.20 says G_+^2 and G_-^2 divide f1, so q_A primes are square-extracted to order at least two and cannot be exponent-one or outside-parameter blockers. This is a new exact channel-level crosswalk, not a global E1 obstruction. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
