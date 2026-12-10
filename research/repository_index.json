@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "25a4249b424d471b52f787ece802efc97b1f8045",
+  "snapshot_commit": "41faf319025c1e85309dd07e91bf302a7251e71e",
   "count": 187,
   "entries": [
     {
@@ -155,8 +155,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "8b429a3b2f4fa4a88926a86f6407003965134565",
-      "size_bytes": 36829,
+      "blob_sha": "cdcf44ec61b66df25b7fd8ce58d04f3ca68c8ea6",
+      "size_bytes": 37535,
       "category": "research_note"
     },
     {
@@ -305,8 +305,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
-      "blob_sha": "e556b1067f3a9969bebbd3d0d79fed03ae0ec925",
-      "size_bytes": 18277,
+      "blob_sha": "718358f856caacf82d6db775b161bc4b349a9a16",
+      "size_bytes": 20130,
       "category": "research_note"
     },
     {
@@ -563,8 +563,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b7aed99ee69283d518cf30a7bdb922b329435c25",
-      "size_bytes": 23513,
+      "blob_sha": "40046b52920b5f07d70479459aef8f9b0c21b7c6",
+      "size_bytes": 23549,
       "category": "research_note"
     },
     {
@@ -977,8 +977,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "32b88dd190b566c0e8c2951a20915ba23ac1ef8e",
-      "size_bytes": 60577,
+      "blob_sha": "21a30ec7bfab4a54e116f1eab0621278401292bf",
+      "size_bytes": 60620,
       "category": "research_note"
     },
     {
@@ -989,8 +989,8 @@
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "ac90c57a4cb370332b65a9c59f44f1cc3878acb9",
-      "size_bytes": 106009,
+      "blob_sha": "c4385623e583eb7958c107eeec6f8c96ea3c368e",
+      "size_bytes": 107164,
       "category": "research_note"
     },
     {
