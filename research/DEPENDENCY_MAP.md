@@ -224,3 +224,20 @@ Asiryan's parameters are respectively \(AD/(EF+BC)\), \(BD/(EG+AC)\), and \(CD/(
 See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
 
 This rewrites every Kummer subset-product condition by complement. In particular, the all-three-odd O target forces \(N=1\), impossible because \(E_1\) has rank zero whereas a positive cuboid configuration generates rank at least two. In the all-three-odd T target, the product-\(t_i\) condition is automatic; only \(\prod(1-t_i)\) being a square remains. This is a structural simplification of the rank-two case analysis, not an exclusion of the T branch or rank-three configurations.
+
+
+The remaining all-three-odd T-target condition has a useful physical/Euclid form. For the three derived triangles,
+\[
+\prod_i(1-t_i)=
+\frac{8A^2B^2C^2}
+{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
+\]
+It is square iff
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2.
+\]
+If \((m_i,n_i)\) are the primitive Euclid parameters of the three derived triangles after dividing by \(K_i\), the same condition is
+\[
+\prod_i m_i(m_i+n_i)\ \text{is a square},
+\]
+because each \(H_i+U_i+V_i=2K_i m_i(m_i+n_i)\) and \(K_AK_BK_C\) is square. The cross-triangle gcd pattern among the six factors \(m_i,m_i+n_i\) is now the concrete open target; no cross-triangle coprimality is assumed. See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
