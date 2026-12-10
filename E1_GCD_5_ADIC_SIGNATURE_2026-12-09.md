@@ -152,3 +152,7 @@ The F2 decoder identifies the six-atom support; M-24 uses the valuation leader o
 ## M-28 5-adic crosslink
 
 If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the unique T-index from the unique 5-divisible physical atom. M-28 then gives the local parity vector of the six genus-five half-point sums in that atom stratum. The `v,e,q_A,q_B,q_C` cases may carry one parity bit determined by the minimum endpoint valuation; the `u` case has all six sum valuations even. The singleton-B case retains the exceptional `E+G` bit. This does not yet contradict the E1 normalization signature.
+
+## M-34: five-adic fingerprint composition
+For a hypothetical `5|N` in the all-odd rank-two Kummer-T branch, M-14's unique physical 5-atom can be read through the unified table: it determines the unique torsion index and exact magnitude, and it determines a possible second-K4 sum edge and its two quotient faces (the bit may vanish). This places the E1 5-adic support signature, physical atom, torsion weight, and genus-five quotient-face support in one local record. No incompatibility has yet been proved; see `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` (M-34).
+
