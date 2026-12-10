@@ -41,6 +41,36 @@ STAR = {
     "C": {(0, 1), (1, 1), (2, 0)},  # BC, AC, CD
 }
 
+def gf2_rank(rows):
+    rows = [sum((bit & 1) << j for j, bit in enumerate(row)) for row in rows]
+    rank = 0
+    for col in range(6):
+        pivot = next((i for i in range(rank, len(rows)) if (rows[i] >> col) & 1), None)
+        if pivot is None:
+            continue
+        rows[rank], rows[pivot] = rows[pivot], rows[rank]
+        for i in range(len(rows)):
+            if i != rank and ((rows[i] >> col) & 1):
+                rows[i] ^= rows[rank]
+        rank += 1
+    return rank
+
+star_rows = (
+    (1, 0, 0, 1, 0, 1),  # A: AD, AC, AB
+    (0, 1, 1, 0, 0, 1),  # B: BC, BD, AB
+    (0, 1, 0, 1, 1, 0),  # C: BC, AC, CD
+    (1, 0, 1, 0, 1, 0),  # D: AD, BD, CD
+)
+cycle_rows = (
+    (0, 1, 0, 1, 0, 1),  # triangle ABC
+    (1, 0, 1, 0, 0, 1),  # triangle ABD
+    (1, 0, 0, 1, 1, 0),  # triangle ACD
+)
+assert gf2_rank(star_rows) == 3
+assert gf2_rank(cycle_rows) == 3
+assert all(sum(x * y for x, y in zip(s, c)) % 2 == 0
+           for s in star_rows for c in cycle_rows)
+
 for a, b, c, d in product(range(LIMIT + 1), repeat=4):
     state = classify(a, b, c, d)
     if state is None:
@@ -65,3 +95,4 @@ for a, b, c, d in product(range(LIMIT + 1), repeat=4):
 assert checked > 0
 print(f"PASS: {checked} permitted valuation patterns checked (limit={LIMIT})")
 print("patterns by star center:", by_center)
+print("PASS: four K4 stars span the rank-3 cut space and are orthogonal to a rank-3 cycle basis")
