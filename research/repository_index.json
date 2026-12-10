@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8748b9b6ad1c1ecc51178d63f32ede63d8e60914",
-  "count": 212,
+  "snapshot_commit": "e9ec77585954e830d7b72b97b7a1952687813adb",
+  "count": 214,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "8c40b0120dbe3ae1b6234e04cf1fb9c684b042c4",
-      "size_bytes": 19063,
+      "blob_sha": "c6b18d729d1bd54c00df1b326fde6a1629dc2bbe",
+      "size_bytes": 19242,
       "category": "structured_data"
     },
     {
@@ -197,8 +197,8 @@
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
-      "blob_sha": "2bc832af39e77c91fcb0272b333dc59f39fa2335",
-      "size_bytes": 17303,
+      "blob_sha": "a40ed5ace3ff1860db1c765b6ff4209019d19273",
+      "size_bytes": 17864,
       "category": "research_note"
     },
     {
@@ -893,8 +893,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "229a5e0ac6696434ff77431b9db650c46ef60b4c",
-      "size_bytes": 29750,
+      "blob_sha": "476ed7a0684932960d0958f1b7622d3906c14ab0",
+      "size_bytes": 30052,
       "category": "research_note"
     },
     {
@@ -947,20 +947,20 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "7c76a884e9f4d4c2ebb84bc783681ba7209df49d",
-      "size_bytes": 10942,
+      "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
+      "size_bytes": 11438,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "f3640c94f6d55de60fe7a04f40336563cda08086",
-      "size_bytes": 33734,
+      "blob_sha": "71f62e2252e31c1b47257dd4966e645f81077e23",
+      "size_bytes": 34388,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "58f50e0a66b8dc0413a6fd9c677bfc71ff2b90ce",
-      "size_bytes": 40451,
+      "blob_sha": "8591eb53409964c9d9f68dbc2ea3bd6d9ab90227",
+      "size_bytes": 40851,
       "category": "research_note"
     },
     {
@@ -971,8 +971,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b0831b70ada45a0232447799ae33a787185e405f",
-      "size_bytes": 78597,
+      "blob_sha": "3baf6ec016389f6711c4b5e9013be8f103eddbed",
+      "size_bytes": 79476,
       "category": "research_note"
     },
     {
@@ -1109,8 +1109,8 @@
     },
     {
       "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
-      "blob_sha": "d8d7fcde39d87c840ce0ff533ad8b119e6208c68",
-      "size_bytes": 8386,
+      "blob_sha": "f379a18004075c5bd2e33b1d0240a8cda47305a4",
+      "size_bytes": 9094,
       "category": "research_note"
     },
     {
@@ -1231,6 +1231,18 @@
       "path": "UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md",
       "blob_sha": "4822bbb7ed0a32a2e94847a6b160d2f5e119bf2f",
       "size_bytes": 32685,
+      "category": "research_note"
+    },
+    {
+      "path": "valuation_leader_star_audit.py",
+      "blob_sha": "9506e7edb525173cd6af4fb00ccf3528fdf8029e",
+      "size_bytes": 1562,
+      "category": "computational_script"
+    },
+    {
+      "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+      "blob_sha": "2d813e07872a2cc8bb1f18ebc112ff70636c70f1",
+      "size_bytes": 7803,
       "category": "research_note"
     },
     {
