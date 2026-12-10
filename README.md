@@ -42,3 +42,5 @@ This repository is a research database, not a single linear proof. Its notes con
 - The previous 25-entry [artifact manifest](archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json) pointed entirely to absent paths. [The reconciled artifact index](ARTIFACT_INDEX.json) lists files actually present in this branch.
 - Selected isolated-fiber transcripts exist, but the full historical evidence directory is not present. See the computation status page.
 - Never modify \`main\`; work only on \`research/internet-update-2026-12-09\`.
+
+- [Second-generation crosslink matrix](SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md) — maps the physical six-atom layer into product-only, E1/master-tuple, Kummer-T, congruent-number, K3/Vojta, polynomial, bounded-fiber, and computational evidence clusters.
