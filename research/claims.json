@@ -1523,6 +1523,32 @@
         "Additional master-tuple, E1, height, or global elliptic-quotient constraints may still distinguish the branches."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-37",
+      "statement": "On the Q_5-local master-parameter fiber above the M-36 q_A support point, the Euclid involution a/b -> -b/a preserves U_1/V_1 and the master and E1 square conditions while reversing W_1/V_1, hence reverses rho_1 and the sign of v_5(t_1).",
+      "status": "hand_proof_in_scope",
+      "scope": "Q_5-local q_A master-parameter fiber at p=5; standard Euclid ratios, master square M, and E1 square f_1",
+      "evidence": "Exact identities for x -> -1/x on (x^2-1)/(2x) and (x^2+1)/(2x), together with the M-36 local point A:B:C=25:1:32 and its Hensel square roots.",
+      "depends_on": [
+        "M-35",
+        "M-36",
+        "G-02",
+        "G-03"
+      ],
+      "source_files": [
+        "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md"
+      ],
+      "gaps": [
+        "The involution is on the Q_5-local projective Euclid-parameter line and need not preserve positive-real Euclid parameters.",
+        "No positive coprime integer (a,b,m,n) lift of both branches is established.",
+        "Exact integer gcd normalization and all signed E1 gcd/blocker conditions are not shown invariant.",
+        "No global perfect-cuboid solution or unrestricted obstruction follows."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
