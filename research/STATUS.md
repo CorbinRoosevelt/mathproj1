@@ -245,3 +245,8 @@ Added `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md`. The sweep 
 
 
 **Latest internal crosslink:** M-34 unifies physical atom support, torsion index/magnitude, and genus-five half-Kummer quotient-face support in a single local fingerprint table. The F2 incidence audit passes: support-state map rank 6, face-edge map rank 3, full Kummer map rank 5, and all 64 parity vectors respect the common twist. This remains branch-specific and is not a cuboid obstruction.
+
+
+## Signed torsion valuation update (2026-12-10; M-35)
+
+The sign ambiguity in M-32 is now isolated as an exact residue character. For the selected t_i, the normalized leading-unit ratio of the two equal-valuation factors in its product-difference identity is rho_i in {+1,-1}; the sign of v_p(t_i) is positive for rho_i=+1 and negative for rho_i=-1. Each rho_i splits into two local orientation signs of hypotenuse/leg pairs. This is more precise than the earlier statement that the sign depends on which sum/difference factor is highly divisible: it identifies the exact residue bit and the pairs controlling it. The current physical-atom and genus-five F2 matrices still do not determine that bit. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md and its local valuation audit. No global obstruction is claimed.
