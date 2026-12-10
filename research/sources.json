@@ -1235,6 +1235,26 @@
       "type": "peer_reviewed_article",
       "status": "primary_text_read",
       "notes": "Full primary text read 2026-12-10. Open Mathematics 15 (2017), 1323–1331. Studies matrix-induced commutative monoid operations on all integer Pythagorean triples; recovers the Eckert complex-multiplication operation and other operations, then parametrizes a family of induced operations by products on conics x^2+2βxy−(1−2γ)y^2=z. Theorem 5.4 gives a group of Pythagorean triples for the conic group, with an explicit inverse. Relevant as alternative group/parameter coordinates, but it does not classify Gaussian split-prime orientations or prove the six-triangle cuboid compatibility."
+    },
+    {
+      "id": "SRC-ECKERT-VESTERGAARD-INTEGRAL-TRIANGLES-1989",
+      "author": "Ernest J. Eckert and Preben Dahl Vestergaard",
+      "title": "Groups of Integral Triangles",
+      "identifier": "The Fibonacci Quarterly 27(5) (1989), 457–464",
+      "url": "https://www.fq.math.ca/Scanned/27-5/eckert.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary scan read 2026-12-10. Defines H_gamma for integral triangles with fixed angle, with group inverse (a,b,c) to (b,a,c); for gamma=pi/2 the group of primitive Pythagorean triangles is free abelian with prime-hypotenuse generators p congruent 1 mod 4. The ordered-leg swap is the group inverse, so labeled legs must retain the complementary orientation. Also gives explicit transformations from right-triangle parameterizations to rational-angle Heronian triangles; adjacent generalization, not itself a six-triangle cuboid result."
+    },
+    {
+      "id": "SRC-SOMBOONKULAVUDI-HARNCHOOWONG-QUADRATIC-2014",
+      "author": "C. Somboonkulavudi and A. Harnchoowong",
+      "title": "A Ring of Pythagorean Triples over Quadratic Fields",
+      "identifier": "Ukrainian Mathematical Journal 66(1) (2014), 135–143",
+      "url": "https://umj.imath.kiev.ua/index.php/umj/article/download/2117/1236/4913",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. For quadratic UFD rings, partitions Pythagorean triples by eta=gamma-beta, gives explicit parameterizations and constructs ring structures; treats ramified/split/inert behaviour of 2 and the prime delta above 2 when ramified. Relevant as a parity-at-2 generalization; does not add a direct integer cuboid obstruction."
     }
   ]
 }
