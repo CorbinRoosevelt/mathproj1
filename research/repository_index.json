@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "738aaade9f95f2200b05db76f02060853733c0a7",
+  "snapshot_commit": "f9fad7a6a75779dfea713426dbb73d62676add4c",
   "count": 187,
   "entries": [
     {
@@ -425,8 +425,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
-      "blob_sha": "c0f20e635971df746c690d40adb718a384a2bae4",
-      "size_bytes": 24413,
+      "blob_sha": "957e57ca958c4742a857d10917724899001de337",
+      "size_bytes": 26632,
       "category": "research_note"
     },
     {
@@ -845,8 +845,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "65aed555f3e48ddd44b7149e3c4df1477eab5274",
-      "size_bytes": 60899,
+      "blob_sha": "b48c4685b744db140ddbff2a55176c7fc1f27d30",
+      "size_bytes": 61272,
       "category": "research_note"
     },
     {
