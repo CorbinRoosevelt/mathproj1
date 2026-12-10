@@ -163,3 +163,24 @@ Related:
 - `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md` — prime-stratum Kummer/E1 visibility.
 - `QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md` — M-82 on the (K_A) product triangle and E1 common content.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — active family M-75–M-81.
+
+
+## 4A. The normalizer matrix forgets exactly the matching-pair distinction
+
+The three-bit membership signature of an atom—whether it occurs in \(K_A,K_B,K_C\)—is constant on each perfect matching:
+\[
+u,q_B\mapsto(1,0,1),\quad
+v,q_C\mapsto(1,1,0),\quad
+e,q_A\mapsto(0,1,1).
+\]
+Thus the normalizer system does not distinguish the two edges in any one of the three physical perfect matchings. The other local systems split these pairs:
+
+| Matching pair | Shared normalizer signature | Genus-five sum-edge image | E1/Gaussian role |
+|---|---|---|---|
+| \((u,q_B)\) | \((1,0,1)\) | \(u\mapsto0,\ q_B\mapsto BD\) | \(u\) splits into master-internal/external support; \(q_B\) is common content \(H\) and selects the conjugate Gaussian composition |
+| \((v,q_C)\) | \((1,1,0)\) | \(v\mapsto BE,\ q_C\mapsto ED\) | \(v\) splits into master-internal/external support; \(q_C\) is common content \(H\) and selects the direct Gaussian composition |
+| \((e,q_A)\) | \((0,1,1)\) | \(e\mapsto BG,\ q_A\mapsto GD\) | \(e\) is E1-invisible; \(q_A\) is E1-exclusive and its torsion sign selects \(G_+\) or \(G_-\) |
+
+This table is the most useful new cross-system reading of the K4 matching organization. The normalizer layer sees only the three matching classes; the sparse Kummer layer and the Gaussian/E1 layer resolve different distinctions inside those classes. In particular, \(u\) and \(q_B\) have the same normalizer signature but different Kummer images; \(e\) and \(q_A\) have the same normalizer signature but different E1 roles. The combined observation systems are therefore strictly richer than the three normalizer bits.
+
+The table is a composition of M-31, M-49/M-50, M-53, and M-79. It does not say that both atoms in a matching divide a given normalizer prime-by-prime at once; it records the formal atom-coordinate incidence signatures.
