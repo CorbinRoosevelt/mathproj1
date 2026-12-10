@@ -1,0 +1,139 @@
+# Derived-triangle gcds, Beauville characters, and the quarter-character identity
+
+**Status:** exact hand-derived gcd identities; exact consequence of the externally formalized quarter-character theorem; structural synthesis, not a cuboid exclusion. Novelty of the combined presentation is provisional.
+
+## 1. Setup
+
+Let a primitive perfect cuboid have odd edge \(A\), even edges \(B,C\), face diagonals
+\[
+E^2=A^2+B^2,\qquad F^2=A^2+C^2,\qquad G^2=B^2+C^2,
+\]
+and space diagonal
+\[
+D^2=A^2+B^2+C^2.
+\]
+Use the six pairwise-coprime gcd atoms from the cross-gcd trident:
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),
+\]
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+The three q's are pairwise coprime, every prime dividing them is \(1\bmod4\), and all six atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime.
+
+There are three derived right triangles:
+\[
+(AD,BC,EF),\qquad (BD,AC,EG),\qquad (CD,AB,FG).
+\]
+For example,
+\[
+(AD)^2+(BC)^2=(A^2+B^2)(A^2+C^2)=(EF)^2.
+\]
+
+## 2. Exact gcd decomposition
+
+Define
+\[
+K_A=\gcd(AD,BC),\quad K_B=\gcd(BD,AC),\quad K_C=\gcd(CD,AB).
+\]
+Then
+\[
+\boxed{K_A=uvq_Bq_C,\qquad
+K_B=veq_Aq_C,\qquad
+K_C=ueq_Aq_B.}
+\]
+
+**Proof of the first identity (prime-by-prime).** Fix a prime \(p\). Since \(\gcd(A,B,C)=1\), at most two of the three edges are divisible by \(p\).
+
+- If \(p\mid A,B\), then \(p\nmid C\), and \(D^2=A^2+B^2+C^2\) gives \(p\nmid D\). Thus the p-valuation in \(\gcd(AD,BC)\) is \(\min(v_p(A),v_p(B))=v_p(v)\).
+- If \(p\mid A,C\), the contribution is exactly \(v_p(u)\), by symmetry.
+- If \(p\mid B\) but \(p\nmid A,C\), then \(p\nmid A\), and \(D^2=B^2+F^2\) shows \(p\mid D\) exactly when \(p\mid F\). The contribution to \(\gcd(AD,BC)\) is therefore \(\min(v_p(D),v_p(B))=v_p(q_B)\).
+- If \(p\mid C\) but \(p\nmid A,B\), the contribution is exactly \(v_p(q_C)\), using \(D^2=C^2+E^2\).
+- If \(p\mid B,C\) but \(p\nmid A\), then \(D^2\equiv A^2\not\equiv0\pmod p\), so the contribution is zero.
+- All other cases contribute zero.
+
+The pairwise-coprimality of the six atoms prevents overlap between these contributions. This proves \(K_A=uvq_Bq_C\). Cyclic permutation gives the other two identities.
+
+Equivalently, the three gcds of the derived-triangle legs are exactly the three four-atom products already appearing as the Beauville character classes:
+\[
+[K_A]=[uvq_Bq_C],\quad [K_B]=[veq_Aq_C],\quad [K_C]=[ueq_Aq_B]
+\quad\text{in }\mathbb Q^\*/\mathbb Q^{\*2}.
+\]
+Their product is a square:
+\[
+K_AK_BK_C=(uveq_Aq_Bq_C)^2.
+\]
+The three classes are therefore the same three nonzero classes in the two-dimensional square-class plane recorded in the cross-gcd trident note.
+
+## 3. Pulling in the quarter-character theorem
+
+The external Lean project yachi/lean-playground, file LeanPlayground/PerfectCuboid/QuarterCharacters.lean, proves the following for a body cuboid with one chosen edge \(a\), the other edges \(b,c\), corresponding face diagonals \(d,e\), and space diagonal \(g\). With
+\[
+k=\gcd(ag,bc),\qquad
+W=(e+a)(g+e)(d+a)(g+d),
+\]
+it proves that \(kW\) is a square when \(ag/k\) is odd, and \(2kW\) is a square when \(ag/k\) is even. It derives this from a Gaussian-integer identity and Euclid's parametrization of the primitive derived triangle. The result is formalized externally; the source was inspected, not rebuilt in this repository.
+
+Apply it in the three orientations. Put
+\[
+W_A=(A+F)(D+F)(A+E)(D+E),
+\]
+\[
+W_B=(B+G)(D+G)(B+E)(D+E),
+\]
+\[
+W_C=(C+G)(D+G)(C+F)(D+F).
+\]
+Then each \(K_iW_i\) or \(2K_iW_i\) is a square, with the choice determined by the parity of the corresponding quotient (edge times \(D\))/\(K_i\).
+
+For the odd edge \(A\), both \(A\) and \(D\) are odd, and \(K_A\mid AD\); hence \(AD/K_A\) is odd. Therefore
+\[
+\boxed{K_AW_A\in\mathbb Z^2.}
+\]
+In particular \([W_A]=[K_A]=[uvq_Bq_C]\). This identifies the odd-edge Beauville character simultaneously as (i) the gcd class of the derived triangle \((AD,BC,EF)\), and (ii) the square class of the four shifted sums in \(W_A\).
+
+## 4. A 2-adic orientation refinement
+
+Because \(A,D,E,F\) are odd, \(u,v,q_A,q_B,q_C\) are odd. The only even atom among the six is \(e=\gcd(B,C)\). Write
+\[
+\beta=v_2(B),\qquad \gamma=v_2(C).
+\]
+The gcd decompositions give
+\[
+v_2(K_B)=v_2(e)=\min(\beta,\gamma),\qquad
+v_2(K_C)=v_2(e)=\min(\beta,\gamma).
+\]
+Since \(D\) is odd,
+\[
+v_2(BD/K_B)=\beta-\min(\beta,\gamma),\qquad
+v_2(CD/K_C)=\gamma-\min(\beta,\gamma).
+\]
+Consequently the external quarter-character theorem specializes to the exact orientation rule:
+- \(K_BW_B\) is a square if \(\beta\le\gamma\), and \(2K_BW_B\) is a square if \(\beta>\gamma\);
+- \(K_CW_C\) is a square if \(\gamma\le\beta\), and \(2K_CW_C\) is a square if \(\gamma>\beta\).
+
+Thus:
+- if \(v_2(B)=v_2(C)\), all three \(K_iW_i\) are squares;
+- if \(v_2(B)\ne v_2(C)\), exactly two of the three \(K_iW_i\) are squares and the one attached to the even edge with larger 2-adic valuation is twice a square.
+
+This is a precise synchronization of the 2-adic branch in the Gaussian quarter-character identity with the unique even atom \(e\) in the six-gcd incidence pattern.
+
+## 5. Literature and novelty assessment
+
+The ingredients are not new:
+- the six gcd atoms and their Beauville character products are recorded in this repository's cross-gcd trident note;
+- the three nontrivial/pairwise-distinct Beauville character classes and their congruent-number interpretation are in yachi's BeauvilleCharacters.lean and CongruentCharacters.lean;
+- the identity \(kW\) or \(2kW\) square is in yachi's QuarterCharacters.lean;
+- the modular \(X(8)\)/Beauville framework and the quotient of \(X(8)\times X(8)\) underlying these characters are in Stoll–Testa, The surface parametrizing cuboids, §4.
+
+The crosswalk \(K_A=uvq_Bq_C\), etc., and the resulting explicit allocation of the quarter-character parity branch by \(v_2(B)-v_2(C)\) were not stated in the inspected repository notes or in the source summaries. Exact phrase searches did not locate the combined statement. This supports a **provisional new synthesis**, not a claim of priority or a new nonexistence theorem. The result is a necessary structural identity and does not eliminate any cuboid branch.
+
+The external source also proves a useful methodological limitation: for every modulus \(m>0\), \((m,3,4)\) satisfies all four cuboid equations modulo \(m\), because it reduces to the degenerate box \((0,3,4)\). Thus no single-modulus congruence obstruction can prove nonexistence. This explains why the repository's modulo-125 census is a consistency/crosswalk tool, not a route to a contradiction by itself.
+
+## 6. Next mathematical test
+
+The next useful step is to pull the three \(W_i\) factors back into the master-tuple coordinates and compare their prime valuations with:
+\[
+gq_A,\quad gq_B,\quad gq_C
+\]
+(the three E1 normalization gcds), and with the four signed factors \(d_{++},d_{--},d_{+-},d_{-+}\). The immediate target is not another congruence sieve: it is a prime-by-prime compatibility theorem linking the three derived-triangle gcd classes to the E1 Gaussian blocker valuations. Until that is proved, this crosswalk remains structural rather than eliminative.
