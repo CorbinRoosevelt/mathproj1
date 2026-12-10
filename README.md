@@ -132,3 +132,6 @@ M-38 now resolves the signed-gcd part of the q_A sign question: the torsion resi
 
 
 M-39 sharpens the E1 target: because f1−M=(U1U2)^2, simultaneous master and E1 squares force a second primitive Pythagorean triple and two linked Gaussian-square parameterizations. The shared coordinate is controlled by d/g0. This is a new necessary-condition package, not yet a contradiction. See [M-39](NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md).
+
+
+M-40 identifies the nested Gaussian normalizations with the three physical cuboid triangles: (d=ge), (g_0=gq_C), (h=gq_A). It gives the exact side-gluing equations for their three primitive Pythagorean parameter pairs. This is a coordinate bridge, not yet an obstruction. See [M-40](THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md).
