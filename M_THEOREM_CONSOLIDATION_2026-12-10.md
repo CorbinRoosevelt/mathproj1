@@ -192,3 +192,8 @@ The all-odd rank-two Kummer-T branch now has a prime-local Euclid-factor code: f
 ## M-86: local weighted-star to Euclid-factor completion
 
 The weighted physical star and the all-odd T half-angle signs now determine, for each odd p|N, the exact Euclid half-factor carrying p in each of the three matching triangles. Triangles 1,2 use the odd-leg factors m-n or m+n when selected and even-leg factors n or m when unit; triangle 3 uses the complementary even/odd roles. This completes local factor incidence but not global simultaneous realization with the Gaussian gluing and E1 square conditions. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
+
+
+## Component crosslink M-88 (2026-12-10)
+
+M-88 is a cross-branch corollary inside the existing genus-five/Kummer and K4/Gaussian theorem families, not an eighth overarching family. It identifies the genus-five point as the B-star (v,e,q_B) cover, its six half-Kummer forms as a second K4, and the repeated rank-two three-bit pairwise-sum operator shared abstractly with O2. It does not identify the arithmetic inputs, define the full-five descent, or give a global obstruction. Full statement and audit: GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md.
