@@ -72,15 +72,12 @@ and \(\eta_B=v_p(E+G)\bmod2\) is not determined by the support label alone. The 
 
 ### Proof
 
-If \(p\nmid X Y\), then \(X+Y\) is a unit unless both summands are units and their sum is divisible. In the latter case, when \((X+Y)(Y-X)\) has even valuation, exactly one of the two factors is divisible by the odd prime, and the sum valuation is even. If \(p\mid X,Y\) and \(v_p(X)\ne v_p(Y)\), then
-\[
-v_p(X+Y)=v_p(Y-X)=\min(v_p(X),v_p(Y)).
-\]
+If \(p\nmid X Y\), then \(X+Y\) is a unit unless both summands are units and their sum is divisible. In the latter case, when \((X+Y)(Y-X)\) has even valuation, exactly one of the two factors is divisible by the odd prime, and the sum valuation is even. If \(p\mid X,Y\) and the two valuations differ, then both sum and difference have valuation equal to their minimum. If the two valuations are equal to (m), while the product ((X+Y)(Y-X)) has valuation (2r>2m), oddness of (p) forces one normalized sum/difference to be a unit and the other to have valuation (2(r-m)). Thus in either case the parity of (v_p(X+Y)) is (m\bmod2).
 
 The atom cases now follow from the six product identities and the physical square equations.
 
 - **\(u=(A,C)\):** put \(a=v_p(A)\), \(c=v_p(C)\). M-18 gives \(a+c\) odd, so \(a\ne c\). The other two lengths \(B,D\) are units, as are \(E,G\). The five square products have valuations \(2a,2c,2\min(a,c),2c,2a\); the exceptional product has valuation \(v_p(A^2-C^2)=2\min(a,c)\). All six are even, so each corresponding sum valuation is even.
-- **\(v=(A,B)\):** \(a+b\) is odd, and \(E^2=A^2+B^2\) gives \(v_p(E)=\min(a,b)\). Thus \(B,E\) are divisible with unequal valuations and \(v_p(B+E)=\min(a,b)\). The other four of \(B,G,D,E+G,E+D,G+D\) are units: \(C,G,D\) are units, \(E\) is nonunit, and \(E+G,E+D\) are therefore units; \(G+D\) is a sum of units whose product with its difference is \(A^2\), so its valuation is even. Also \(B+G,B+D\) are units.
+- **\(v=(A,B)\):** \(a+b\) is odd, and \(E^2=A^2+B^2\) gives \(v_p(E)=\min(a,b)\). Thus (v_p(B+E)\equiv\min(a,b)\pmod2): if (a<b), the valuations of (B,E) differ and the sum has valuation (a); if (a>b), both have valuation (b), and the product identity with valuation (2a) forces the sum/difference valuations to be (b) and (2a-b) in some order, both congruent to (b) modulo 2. The other four of \(B,G,D,E+G,E+D,G+D\) are units: \(C,G,D\) are units, \(E\) is nonunit, and \(E+G,E+D\) are therefore units; \(G+D\) is a sum of units whose product with its difference is \(A^2\), so its valuation is even. Also \(B+G,B+D\) are units.
 - **\(e=(B,C)\):** cyclically, \(G^2=B^2+C^2\) gives \(v_p(G)=\min(v_p(B),v_p(C))\), so \(v_p(B+G)=\epsilon_e\); all other sums have even valuation. Here \(A,E,D\) are units, and the remaining unit-pair sums have square-product companions.
 - **\(q_A=(A,D)\):** \(B,C,E,G\) are units. The five square products have even valuation, and \(A^2-C^2\) is a unit because \(C\) is a unit. Hence all six sum valuations are even.
 - **\(q_B=(B,D)\):** \(A,C,E,G\) are units and \(A^2+C^2=F^2\) is divisible by \(p\), so \(A^2-C^2\equiv2A^2\not\equiv0\pmod p\). Thus \(E+G\) is a unit. Since \(v_p(B)+v_p(D)\) is odd, the two exponents differ and \(v_p(B+D)=\min(v_p(B),v_p(D))\); all other sums are units.
