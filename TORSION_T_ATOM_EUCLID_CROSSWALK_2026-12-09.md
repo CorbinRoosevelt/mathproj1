@@ -277,3 +277,8 @@ The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\
 ## Exact magnitude/sign correction (M-32)
 
 The earlier M-24 proof's assertion that the selected ordinary-edge torsion valuation is always positive was too strong: cancellation in the selected sum can make its valuation the larger member of the pair. The corrected statement is that its absolute value is exactly the endpoint valuation gap, while its sign is selected by the sum-versus-difference factor. M-32 extends the exact-magnitude rule to diagonal atoms and singleton A/B/C supports. This correction does not alter the unique-index table or the sign-to-Delta rule in Sections 2–3.
+
+
+## M-85 cross-triangle Euclid-factor compensation
+
+For odd p|N in the all-odd rank-two T branch, let i be the unique nonunit t-index and C_j=m_j(m_j+n_j) the three matching-triangle Euclid factors. The global square C_1C_2C_3=W^2 gives v_p(C_i) mod 2=1_{v_p(t_i)<0} and the two other C-factor parities sum to that same bit. Thus a negative selected valuation has exactly one compensating unit triangle whose C-factor has odd p-valuation; a positive selected valuation has zero or two such unit triangles. On q_A, the M-42 channel gives 1_{p|G_+}=v_p(C_2C_3) mod 2. Full proof: CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
