@@ -219,3 +219,8 @@ The six genus-five sum classes form a second K4 coordinate system. M-28 shows th
 ## M-29 fourth-quotient visibility
 
 The fourth elliptic half supplies the remaining sum-K4 face `(EG,ED,GD)`, but its Kummer rows are already in the span of the first three quotient maps. The full four-quotient map remains rank 5 with common-twist kernel; it does not increase the original atom-visibility rank.
+
+
+## M-34 downstream visibility
+
+M-22 reconstructs physical atom parity; M-23–M-25 and M-32 attach the unique torsion index and exact valuation magnitude; M-28–M-31 send the same prime support to a possible single edge and its two quotient faces in the genus-five sum K4. M-34 collects these as a unified local fingerprint. The map is not lossless: the half-Kummer edge bit may vanish, and the sign of the torsion valuation remains hidden. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`.
