@@ -195,3 +195,8 @@ The original K4 has vertices `(A,B,C,D)` and gcd-atom edges. The genus-five half
 ## M-29 fourth-face completion
 
 The genus-five sum K4 is now fully accounted for: the first three elliptic quotients see the three faces containing `B`, while `E_Sigma` sees the remaining face `(EG,ED,GD)`. M-29 proves that this fourth face adds no F2 rank to the existing rank-5 map. This is a second K4 layer, not the original physical gcd graph.
+
+
+## M-30: incidence between the two K4 layers
+
+M-30 links the physical gcd K4 to the genus-five sum K4 at each odd prime in the all-odd rank-two T branch. A physical atom can select one sum edge; if its parity bit is nonzero, precisely the two triangular faces containing that sum edge carry nontrivial half-Kummer vectors. In particular the three diagonal atoms map to `q_A→GD`, `q_B→BD`, `q_C→ED`. This is a local incidence map, not an isomorphism of the two graphs.
