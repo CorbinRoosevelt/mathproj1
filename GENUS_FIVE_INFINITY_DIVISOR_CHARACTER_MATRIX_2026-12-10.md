@@ -125,9 +125,9 @@ This explains the count \(3+2=5\) in the five-factor Jacobian decomposition: thr
 
 For a fixed pair \(i,j\), the half-point Kummer map is the pairwise-product map on \((L_i,L_j,S_{ij})\), with matrix
 \[
-H_3=
+H_K=
 \begin{pmatrix}
-0&1&1\\1&0&1\\1&1&0
+1&1&0\\1&0&1\\0&1&1
 \end{pmatrix}.
 \]
 It has rank two and common-flip kernel. M-88 identifies the same rank-two pairwise-sum operator as the linear part of the affine torsion-orientation matrix O2, up to output-row permutation. The present 8-point character table explains the natural source of the six linear forms and the missing triple character, but it still does not identify Kummer squareclass inputs with Gaussian orientation inputs.
