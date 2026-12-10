@@ -1,0 +1,149 @@
+# Automatic E1 residual parity on the q_B/q_C common-content layer
+
+**Date:** 2026-12-10  
+**Status:** hand-proved local corollary of M-44, M-48, M-54 and the product-diagonal triangle gcd. This closes the q_B/q_C *parity* part of the E1 square test, but not the residual orientation itself and not E1 globally.
+
+## 1. Statement
+
+Use the standard primitive opposite-parity master-tuple domain and a hypothetical primitive perfect cuboid. Set
+[
+X=W_1W_2,qquad Y=V_1V_2,qquad R=X+Y,qquad L=X-Y,
+]
+[
+H=gcd(R,L)=q_Bq_C,qquad R_0=R/H,quad L_0=L/H.
+]
+For every odd prime (pmid q_Bq_C), write (h=v_p(H)). Then
+[
+oxed{
+{v_p(R_0),v_p(L_0)}
+={0, 2(v_p(D)-h)}.
+}
+	ag{1}
+]
+In particular, **both normalized E1 factors have even p-adic valuation at every q_B- or q_C-prime**. Thus q_B/q_C primes never obstruct the two coprime-square conditions (R_0,L_0inmathbb Z^2).
+
+More precisely:
+- if (v_p(X)
+e v_p(Y)), then (v_p(R_0)=v_p(L_0)=0);
+- if (v_p(X)=v_p(Y)=h), exactly one of (R_0,L_0) can have positive p-valuation, and that valuation is (2(v_p(D)-h));
+- in the equal-valuation case, (lambda_p=+1) selects the L-side and (lambda_p=-1) selects the R-side when (v_p(D)>h). If (v_p(D)=h), then (lambda_p
+otin{pm1}) and both residual valuations vanish.
+
+This sharpens M-48: its two q_B/q_C residual-parity requirements are automatic consequences of the physical product-diagonal Pythagorean identity.
+
+## 2. Exact physical rescaling
+
+The master dictionary gives
+[
+A=gu_0v_0,quad B=v_0V_1,quad C=u_0V_2,quad
+E=v_0W_1,quad F=u_0W_2,
+]
+where (u_0=U_1/g, v_0=U_2/g). Therefore
+[
+EF=u_0v_0X,qquad BC=u_0v_0Y.
+	ag{2}
+]
+For (pmid q_Bq_C), the six-atom support theorem gives (p
+mid u_0v_0). Hence multiplication by (u_0v_0) does not change p-adic valuations:
+[
+v_p(R)=v_p(EF+BC),qquad
+v_p(L)=v_p(EF-BC).
+	ag{3}
+]
+Also (v_p(H)=h), and (p^hmid D). The last divisibility is the diagonal-atom trident: (q_Bmid D) and (q_Cmid D).
+
+The physical identity from M-54 is
+[
+(EF)^2-(BC)^2=(AD)^2,
+]
+so
+[
+(EF-BC)(EF+BC)=(AD)^2.
+	ag{4}
+]
+Since (p
+mid A), put (d=v_p(D)=v_p(AD)ge h).
+
+## 3. Valuation proof
+
+First suppose (v_p(EF)
+e v_p(BC)). By (2), this is (v_p(X)
+e v_p(Y)). For odd p,
+[
+v_p(EF+BC)=v_p(EF-BC)=min(v_p(EF),v_p(BC)).
+]
+The minimum is exactly (h=v_p(H)), since (H=gcd(R,L)) and (3) holds. Thus both residual valuations are zero.
+
+Now suppose (v_p(EF)=v_p(BC)=h). Because p is odd,
+[
+min{v_p(EF+BC),v_p(EF-BC)}=h.
+	ag{5}
+]
+Indeed, if both valuations exceeded h, then their sum and difference would imply that both (2EF) and (2BC) have valuation greater than h, a contradiction.
+
+Equation (4) gives
+[
+v_p(EF+BC)+v_p(EF-BC)=2d.
+	ag{6}
+]
+Combining (5) and (6), the unordered pair of valuations is exactly
+[
+{h,2d-h}.
+]
+Subtracting (h=v_p(H)), and using (3), proves (1).
+
+For the side label, M-54 gives
+[
+lambda_p=overline{(EF/p^h)/(BC/p^h)}.
+]
+If (lambda_p=+1), then (EF-BC) has extra p-adic cancellation, so L is the factor with residual valuation (2(d-h)). If (lambda_p=-1), then (EF+BC) has the extra cancellation, so R is the factor with residual valuation (2(d-h)). If (d=h), (4)–(6) show that neither factor has extra valuation, and the square-residue identity (lambda_p^2-1=delta_p^2), with (delta_p) a unit, gives (lambda_p
+otin{pm1}).
+
+This proves the theorem. (square)
+
+## 4. Interpretation across M-48, M-51–M-54, and M-79
+
+The q_B/q_C layer has three separate pieces of information, which should not be conflated:
+
+1. **Common content (M-44/M-48):** q_Bq_C is exactly (gcd(R,L)). These primes are in both unnormalized Brahmagupta factors and in neither signed gcd channel (G_+,G_-).
+2. **Gaussian composition (M-53):** q_B chooses the conjugate product (Z_B), while q_C chooses the direct product (Z_C). This determines which Gaussian representation absorbs the common content, not which of R or L has extra cancellation.
+3. **Residual orientation and parity (M-51/M-54 plus this result):** on equal-valuation strata, both q_B and q_C read the same physical ratio (EF/BC). The product-diagonal identity forces the extra valuation, if present, to be exactly twice the excess valuation of D over the atom exponent. Hence the E1 parity test is automatic even though the side and the value of (lambda_p) are not fixed.
+
+The M-52 13-adic example has (lambda_{13}=6) and (delta_{13}=pm3), so (lambda_{13}^2-1=9pmod{13}). In the present classification this is the (d=h) case: neither normalized E1 factor has an extra 13-adic valuation. Thus the countermodel is not merely compatible with M-54; it lies in the zero-residual branch of (1).
+
+The result also refines the seven-triangle/product-diagonal crosswalk. The primitive product triangle has exact normalizer
+[
+K_A=gcd(BC,AD,EF)=uvq_Bq_C=uvH.
+]
+For p dividing q_B or q_C, (v_p(K_A)=h), so the extra D-valuation (d-h) is precisely the p-valuation of the primitive product-triangle leg (AD/K_A). Formula (1) can therefore be read as:
+[
+	ext{positive E1 residual exponent}
+=2v_p(AD/K_A).
+]
+The residual parity is automatic because it is twice a primitive product-triangle leg valuation.
+
+## 5. What this closes—and what remains open
+
+**Closed:** every odd q_B/q_C prime automatically satisfies the local square-parity conditions on both (R_0) and (L_0). The q_B/q_C common-content layer cannot contain an odd-exponent E1 blocker.
+
+**Not closed:**
+- the residual side ((R_0) versus (L_0)) is still selected by an undetermined (lambda_p);
+- E1 may still fail at primes outside H, including primes in the exclusive master-gcd layer and generic factors of R or L;
+- the simultaneous conditions (R_0=X_0^2), (L_0=Y_0^2) have not been shown insoluble on the Master-Hit quartic;
+- nothing here extends to primes where the stated physical support or primitive-cuboid hypotheses fail.
+
+The strategic implication is important: do not spend further effort trying to obtain a q_B/q_C *odd residual valuation* obstruction. That avenue is closed by (4). The remaining E1 obstruction search should focus on primes outside H, while retaining q_B/q_C only for the Gaussian-composition and side-orientation data.
+
+No absolute novelty claim is made and no perfect-cuboid nonexistence result follows.
+
+## 6. Crosslinks
+
+- `BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md` (M-44): (H=gcd(R,L)=q_Bq_C), E1 as two coprime squares.
+- `SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md` (M-48): q_B/q_C common-content support and residual-parity test.
+- `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md` (M-51): torsion/body/master factorization of (lambda_p).
+- `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md` (M-52): local non-rigidity control.
+- `E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md` (M-53): conjugate/direct Gaussian composition.
+- `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md` (M-54): common physical ratio and square-residue law.
+- `PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md`: exact normalizer (uvH).
+- `FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md` (M-49): exclusive/common/invisible support layers.
+- `M_THEOREM_CONSOLIDATION_2026-12-10.md` (M-79): overarching Gaussian/E1 family.
