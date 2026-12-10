@@ -127,3 +127,8 @@ The fourth elliptic half `Q_Sigma` has Kummer coordinates on the remaining trian
 ## M-30 two-face corollary
 
 Applying the four-quotient matrix to M-28's at-most-one-nonzero sum-parity vector shows that any nonzero local bit produces nontrivial Kummer vectors on exactly the two elliptic faces incident to that sum edge. In particular the corrected `q_A` row is the `G+D` edge. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+
+## M-32 torsion valuation magnitude crosslink
+
+The M-28 table gives the local sum-K4 parity fingerprint, while M-32 independently supplies the exact magnitude of the unique torsion valuation selected by the same physical support: endpoint gap on u,v,e, endpoint sum on q_A,q_B,q_C, and lone valuation on singleton A/B/C. The missing sign is still the factor-choice variable that must be coupled to these sum-edge parities.
