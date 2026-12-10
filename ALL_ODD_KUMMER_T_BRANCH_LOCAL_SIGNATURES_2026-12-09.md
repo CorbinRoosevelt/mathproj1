@@ -43,11 +43,21 @@ Consequently, for every prime \(p\mid N\),
 e_1+e_2+e_3\equiv1\pmod2.
 \tag{2}
 \]
-Every nonzero \(e_i\) is odd by (1), so (2) says that the number of nonzero valuations is odd. Combining this with the exclusion of exactly two nonzero valuations gives the sharp alternative
+Every nonzero \(e_i\) is odd by (1), so (2) says that the number of nonzero valuations is odd. Combining this with the exclusion of exactly two nonzero valuations initially leaves one or three. The second Kummer condition eliminates the three case, as follows.
+
+Assume all three \(e_i\ne0\), and sort them as \(e_1\le e_2\le e_3\). The compatibility equation's unique-minimum argument leaves only \(e_1<e_2=e_3\) or \(e_1=e_2=e_3\). In the strict pattern, if \(e_2>0\), then all three pair products have positive valuation, impossible; hence either exactly one of the \(e_i\) is negative (when \(e_1<0<e_2=e_3\)) or all three are negative (when \(e_1<e_2=e_3<0\)). In the equal pattern, positivity of the compatibility equation forces \(e_1=e_2=e_3<0\). Thus the number of negative \(e_i\) is odd in every possible three-nonzero pattern.
+
+But if \(e_i<0\), then \(v_p(1-t_i)=e_i\), while if \(e_i>0\), then \(v_p(1-t_i)=0\). Hence
 \[
-\boxed{\#\{i:e_i\ne0\}\in\{1,3\}\quad\text{for every }p\mid N.}
+v_p\!\left(\prod_i(1-t_i)\right)=\sum_{e_i<0}e_i
 \]
-In particular, unlike the O-target, the T-target cannot force all three \(t_i\) to be \(p\)-adic units. Every prime dividing N must occur in exactly one or in all three of the t_i-valuations.
+is odd. This contradicts the second Kummer condition \(\prod_i(1-t_i)\in\mathbb Q^{\times2}\), whose valuation at every prime must be even. Therefore the three-nonzero case is impossible.
+
+We conclude the stronger statement
+\[
+\boxed{\#\{i:e_i\ne0\}=1\quad\text{for every }p\mid N.}
+\]
+Every prime dividing N occurs with odd valuation in exactly one of the three parameters and with valuation zero in the other two.
 
 ## 3. Refined shape of the one-nonzero case
 
@@ -106,11 +116,9 @@ This leaves, at p=2, only the one-nonzero pattern or the strict two-level patter
 
 ## 6. What remains
 
-For every p dividing N, the all-odd T-branch now has only:
-1. exactly one nonzero e_i, with the residue-sign constraints above for odd p; or
-2. all three nonzero with e_1<e_2=e_3, with a cancellation constraint; and at odd p possibly also the equal pattern e_1=e_2=e_3<0.
+For every p dividing N, exactly one e_i is nonzero. Thus the primes dividing N are partitioned into three pairwise-coprime squarefree factors N_1,N_2,N_3, where p|N_i precisely when v_p(t_i) is odd and the other two valuations vanish. The one-nonzero residue-sign restrictions above remain as local compatibility conditions.
 
-No case has been eliminated globally. In particular, it would be incorrect to infer that the T-branch is impossible from the parity count: unlike the O-branch, the odd valuation sum permits one or three nonzero entries.
+This is a substantial local reduction, but it does not yet eliminate the T-branch: the surviving pattern is compatible with the local valuation and residue conditions. The global problem is now to use the disjoint prime partition of N, together with the rational squareclass conditions, to rule out the one-nonzero pattern or derive a contradiction.
 
 The next meaningful target is to combine these valuation signatures at all primes dividing N with the second Kummer condition for target T,
 \[
@@ -121,3 +129,40 @@ and with the exact Euclidean square conditions \(N\eta_i^2=t_i(1-t_i)(1+t_i)\). 
 ## Audit note
 
 The one-nonzero residue signs and the three-nonzero pair-sum ordering have been derived directly from the nonarchimedean triangle inequality. The special p=2 equal-pattern exclusion uses only oddness of the three unit parts. No finite prime scan is being substituted for the missing global argument.
+
+
+## 7. A further symmetric-square consequence
+
+The three curve equations and the Kummer class \([t_1t_2t_3]=[N]\) imply
+\[
+\prod_{i=1}^3(1-t_i^2)\in\mathbb Q^{\times2}.
+\]
+Indeed, multiplying \(N\eta_i^2=t_i(1-t_i^2)\) over \(i\) gives
+\[
+[N]^3=[t_1t_2t_3]\left[\prod_i(1-t_i^2)\right]
+\]
+in \(\mathbb Q^\times/\mathbb Q^{\times2}\). Since \([N]^3=[N]=[t_1t_2t_3]\), the remaining product has trivial squareclass. The second Kummer condition already says \(\prod_i(1-t_i)\) is a square, so it follows that
+\[
+\prod_i(1+t_i)\in\mathbb Q^{\times2}
+\]
+as well.
+
+Let \(s=t_1+t_2+t_3\) and \(q=t_1t_2t_3\). The compatibility relation says \(t_1t_2+t_1t_3+t_2t_3=1\), whence
+\[
+\prod_i(1-t_i)=2-s-q,\qquad
+\prod_i(1+t_i)=2+s+q.
+\]
+Consequently there are positive rationals \(A,B\) with
+\[
+A^2=2-s-q,\qquad B^2=2+s+q,
+\]
+and therefore
+\[
+\boxed{A^2+B^2=4.}
+\]
+Thus the all-odd T-branch forces a rational Pythagorean point on the circle of radius 2, simultaneously with \(q=N r^2\) for some rational \(r\ne0\), and with \(t_1,t_2,t_3\) the three rational roots of
+\[
+X^3-sX^2+X-q.
+\]
+This is an exact symmetric reformulation. The circle has rational points, so it is not itself a contradiction; the hard condition is the simultaneous rational splitting of this cubic with \(q\) in squareclass \(N\) and all three roots in \((0,1)\).
+
