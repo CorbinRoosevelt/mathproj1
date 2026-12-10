@@ -160,3 +160,8 @@ This is an exact explanatory synthesis of existing identities. It is not claimed
 ## Opposite-edge compression
 
 The six edges also form three opposite-edge pairs: (u,q_B), (v,q_C), (e,q_A). Their product square classes X,Y,Z satisfy K_A=XY, K_B=YZ, K_C=XZ. The derived-character map is the rank-two matrix H with kernel <(1,1,1)>, so it loses the common twist. This quotient kernel is not the K4 cycle-space kernel described above. See OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md for the exact factorization T=HO and the remaining p-adic question.
+
+
+## Joint-view refinement
+
+The residual M-19 cycle is the triangle B-C-D. The opposite-edge matrix O observes pairings (u,q_B), (v,q_C), (e,q_A). Appending O to M+P kills the residual cycle and in fact makes the six-column map injective. This gives a direct graph explanation of M-21: the odd-root star and two opposite-edge pairing parities distinguish all six edge labels. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md. This remains a parity-level statement, not a weighted prime-to-Kummer theorem.
