@@ -1,0 +1,221 @@
+# Literature sweep: perfect cuboids, elliptic curves, Gaussian arithmetic, and computational reductions
+
+**Date:** 2026-12-09  
+**Branch:** \`research/internet-update-2026-12-09\`  
+**Purpose:** a literature-first map of methods and leads that could plausibly expose a new obstruction. This is not a claim that every listed preprint is correct or peer reviewed.
+
+## Executive assessment
+
+The literature points to five serious mathematical interfaces, not one isolated trick:
+
+1. **The master-tuple E1 interface** is still the cleanest direct global target. A hypothetical perfect cuboid is reduced to a Master-Hit, and the remaining condition is that a coprime explicit pair \((\xi,\eta)\) must not be Pythagorean. E1 remains conjectural.
+2. **The congruent-number configuration interface** turns a cuboid into three positive points on \(E_N:y^2=x^3-N^2x\), with rank at least two. Asiryan proves fixed-\(N\) finiteness without assuming rank two; yachi formalizes a rank-one Kummer/quarter-triangle reduction. Rank two and rank three remain.
+3. **The Gaussian norm interface** appears independently in Peschmann's \(f_1=N(\zeta)\), the product-only normal form, and Weilun Da's criterion involving \(N(t),N(t^2-1),N(t^2+1)\). These should be cross-walked, not pursued as separate unrelated formulations.
+4. **The local factorization interface** is developed by Sharipov and Asiryan. The third degree-12 polynomial now has a strong \(2\)-adic factorization normal form: 54 of 76 nontrivial factor-degree patterns are excluded, 22 remain. This is a necessary-condition route, not a full cuboid exclusion.
+5. **Fixed-fiber arithmetic geometry** has become quite sophisticated: genus-3/5 covers, elliptic quotients, 2-descent, Mordell–Weil sieves, local heights, Chabauty and quadratic Chabauty. It is effective on selected fibers but does not by itself control the free parameter uniformly.
+
+The strongest next step is not to open a sixth parametrization. It is to build a common arithmetic dictionary between (i) E1's primitive Gaussian pair, (ii) the product-only \(h,r,s,t\) normal form, (iii) the master-tuple gcd/support factors, and (iv) the congruent-curve Kummer classes. That is where independent constraints may collide.
+
+## 1. High-value sources and what they contribute
+
+### 1.1 Peschmann: complete master-tuple reduction and E1
+
+- René Peschmann, [Quartic reductions and elliptic obstructions for perfect Euler bricks](https://arxiv.org/abs/2604.09328), arXiv:2604.09328.
+- René Peschmann, [A torsion-intersection proof on 1,072 explicit master-tuple fibers](https://arxiv.org/abs/2604.28072), arXiv:2604.28072.
+- René Peschmann, [Exponent-one blockers and a Mordell–Weil construction of Euler bricks](https://arxiv.org/abs/2605.00573), arXiv:2605.00573.
+
+The first paper reduces the simultaneous square conditions to the genus-three curve
+\[
+C_A:\quad w^2=\lambda^8+A\lambda^4+1
+\]
+with three elliptic quotients from a Klein-four action, Kani–Rosen Jacobian decomposition, Kummer characters and explicit 2-descent.
+
+The second paper's structural theorem identifies every primitive Euler brick with a unique standard master tuple (up to its stated labeling convention), so the master-tuple reduction is not merely a broad experimental subfamily. It excludes 1,072 explicit fibers with \(\max(m,n)\le100\). Cipollini later treats the remaining 968 fibers in the same bounded rectangle; neither bounded package supplies a uniform all-fiber theorem.
+
+The third paper isolates the sharp residual obstruction. With
+\[
+f_1=(W_1U_2)^2+(U_1V_2)^2=N_{\mathbb Z[i]}(W_1U_2+iU_1V_2),
+\]
+a Master-Hit is a perfect cuboid exactly when \(f_1\) is a square. Removing the common gcd gives
+\[
+f_1=g_0^2(\xi^2+\eta^2),\quad
+g_0=\gcd(W_1U_2,U_1V_2),\quad \gcd(\xi,\eta)=1.
+\]
+E1 says \(\xi^2+\eta^2\) is never a square for any Master-Hit. This is equivalent to saying the primitive pair \((\xi,\eta)\) is never the legs of a Pythagorean triple. E1 implies the weaker blocker conjecture and would exclude every perfect cuboid through the complete master-tuple parametrization.
+
+**Crucial evidence distinction:** the universal exponent-one blocker is a conjecture, not a theorem. It is checked on 151,575 fully factored Master-Hits; the basis/odd-blocker version is checked on another 506 partially factored hits; 1,284,670 generated Master-Hits were screened for \(x^2+y^2+z^2\) not square. Those are large and useful data, not a universal proof. The paper itself identifies the bottleneck: combine \(M=\square\) with hypothetical Pythagoreity of \((\xi,\eta)\), then contradict parameter coprimalities. It suggests a height/discriminant estimate on its elliptic fiber, but does not supply it.
+
+### 1.2 Cipollini: finite-fiber methods
+
+Ricky Cipollini, [Elimination of René Peschmann's 968 Remaining Hard Fibers](https://arxiv.org/abs/2609.14526), arXiv:2609.14526.
+
+Together with Peschmann's 1,072 fibers, the bounded rectangle \(\max(m,n)\le100\) is covered by 2,040 exclusions. The method menu includes genus-five curves, 2-descent, Kummer parity, rank-zero elliptic quotients, quadratic Chabauty, and p-adic height sieves. The p-adic tail estimate is deferred to a companion package and has not been independently reconstructed here.
+
+**Borrow:** the strategy of finding a quotient with rank zero or a low-rank genus-two quotient, then using a finite Mordell–Weil sieve to force the rational points into degenerate torsion classes. Do not spend effort rebuilding the 968 package unless a specific gap or transferable lemma is identified.
+
+### 1.3 Asiryan and Paulsen–West: congruent-number curves
+
+- William Paulsen and Graham West, [On perfect cuboids and CN-elliptic curves](https://www.math.uh.edu/~hjm/Vol48-2.html), Houston J. Math. 48 (2022), 227–240.
+- Valery Asiryan, [On the Rank Condition for Perfect Cuboids](https://arxiv.org/abs/2610.10643), arXiv:2610.10643.
+- Valery Asiryan, [Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids](https://arxiv.org/abs/2609.38650), arXiv:2609.38650.
+
+Paulsen–West encode a hypothetical cuboid as three compatible positive rational points on a congruent-number curve. Asiryan identifies a gap in the earlier rank-one argument and proves that the three configuration points generate a subgroup of rank at least two, even if the ambient curve has larger rank.
+
+The fixed-squareclass paper proves that for each fixed squarefree invariant \(N\), the number of rational cuboid similarity classes is finite, with an explicit (very large) bound depending on \(\operatorname{rank}E_N(\mathbb Q)\). The geometric core is valuable: the positive compatibility surface contains no positive-dimensional real abelian coset. Mordell–Lang then gives finitely many cosets, and each contributes at most one positive rational configuration. This is **finiteness of each fiber**, not emptiness, total finiteness over \(N\), or a global height bound.
+
+**Borrow:** use the no-positive-coset lemma as a geometric template; seek an additional arithmetic argument that makes each finite fiber empty or bounds \(N\) uniformly. The user's working assumptions abc and Vojta may be useful only after an explicit height inequality or exceptional-locus classification is supplied.
+
+### 1.4 yachi/lean-playground: the most useful formalized arithmetic library
+
+Repository: [yachi/lean-playground](https://github.com/yachi/lean-playground), current inspected cuboid commit dated 2026-11-07.
+
+The README and source modules report a large Lean 4/Mathlib library. Especially relevant:
+
+- \`KummerDescent.lean\`, \`KummerAddition.lean\`, \`RankOneReduction.lean\`: Asiryan's rank-one pattern, Kummer classes and a 2-descent reduction.
+- \`QuarterTriangle.lean\`: a quarter triangle has \(m,m-n,m+n\) all squares; the Kummer condition on the third point is equivalent to this integer square pattern. It proves several sign cases impossible and proves a quarter triangle cannot have square hypotenuse.
+- \`TwistRigidity.lean\`: the square-class condition in the positive configuration is automatic; a positive configuration already gives a rational perfect cuboid.
+- \`FiberDescent.lean\), \`FiberDescentCert.lean\), \`FiberList.lean\`: 91 finite master-tuple fibers excluded by replayable descent certificates.
+- \`PrimeSupport.lean\), \`EdgeTwoPrimes.lean\), \`DiagonalPrimePower.lean\`: every edge has at least three distinct prime factors; no face diagonal is a prime power; detailed prime-support shapes.
+- \`Bridges.lean\`, \`QuarterCharacters.lean\`, \`GaussianQuartic.lean\`: Gaussian norm identities and square-class constraints for derived triangles.
+- \`ThirdConjecture*.lean\`: kernel-checked irreducibility certificates for the third cuboid polynomial on large residue classes.
+
+The project README distinguishes theorem, partial result, data certificate and infrastructure. We inspected the source but did not clone or build it locally. Treat the Lean declarations as strong formalization leads, not as locally reproduced builds.
+
+**Potentially new crosswalk:** its quarter-triangle obstruction is an alternate elementary target for the rank-one Kummer branch. Our current Kummer audit has not eliminated rank two or rank three. The Gaussian quarter-character identities for \((ag,bc,de)\) should be compared against E1's \((\xi,\eta)\), not merely catalogued beside them.
+
+### 1.5 Sharipov–Asiryan: polynomial irreducibility and the \(2\)-adic normal form
+
+- Ruslan Sharipov, [Perfect cuboids and irreducible polynomials](https://arxiv.org/abs/1108.5348), arXiv:1108.5348 / Ufa Math. J. (2012).
+- Valery Asiryan, [Irreducibility of the first Sharipov cuboid polynomial](https://arxiv.org/abs/2510.11768), arXiv:2510.11768.
+- Valery Asiryan, [Irreducibility of the second Sharipov cuboid polynomial](https://arxiv.org/abs/2610.25319), arXiv:2610.25319.
+- Valery Asiryan, [Excluding 54 of the 76 Nontrivial Factorization Patterns of the Cuboid Polynomial](https://arxiv.org/abs/2611.10012), arXiv:2611.10012.
+
+The first polynomial route uses a rank-zero elliptic curve. The second uses a fixed genus-two curve and rank-one Chabauty–Coleman. The third is especially relevant as a reusable local method: it writes the even degree-12 polynomial as \(F(t^2)\), uses the involution \(t\mapsto-t\), Newton polygons and Hensel lifting over \(\mathbb Q_2\), a norm obstruction from \(\mathbb Q_2(i)\), and signed-square restrictions on factor constants. It reduces the 76 nontrivial degree partitions to 22 necessary patterns; 37 exclusions follow from evenness and 17 from the additional arithmetic restrictions. It does **not** rule out rational roots or prove full irreducibility.
+
+**Borrow:** adapt the uniform \(\mathbb Q_2\) factor-shape and norm-obstruction method to the residual E1 or master-condition quartics, where the relevant expressions are already Gaussian norms. The current repository's third-polynomial track records 22 residual partitions; this source is now correctly registered as arXiv:2611.10012 (the previous registry identifier 2611.01009 was wrong).
+
+### 1.6 Stoll–Testa and the surface geometry
+
+Michael Stoll and Damiano Testa, [Curves on the surface of cuboids](https://doi.org/10.1090/mcom/4238), *Mathematics of Computation* (2026).
+
+This is peer-reviewed and supplies the strongest established surface-geometric base: the full Picard group/Galois action of the desingularized cuboid surface and complete classification of integral curves of degree at most six. Their earlier low-genus curve inventory includes the known 32 conics and 60 genus-one curves on the singular surface, plus 48 exceptional curves on the resolution.
+
+The Hexagon-hosted manuscript by Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, claims a complete geometric-genus-\(\le1\) classification and a Bombieri–Lang conditional finiteness consequence. However, its metadata date is **2026-12-10**, one day after this research snapshot, it is not an arXiv paper (the arXiv number 2612.00964 belongs to an unrelated paper), and Hexagon says deposits are not peer reviewed. It remains a watchlist lead, not evidence. Even if its classification and Bombieri–Lang argument are correct, the conclusion is finiteness up to scale, not nonexistence.
+
+### 1.7 Weilun Da: a Gaussian criterion and four empirical loci
+
+Weilun Da, [Perfect parallelepipeds and the perfect cuboid: two conjectures, four special loci, and a Gaussian criterion](https://zenodo.org/records/21885730), Zenodo, 2026-08-11.
+
+The abstract reports: four cuboid-free loci \(F,W,D,L\) covering all 382 primitive examples with common perpendicular edge at most 9,000,000; a proof that a known two-parameter family of perfect parallelepipeds is cuboid-free; and the criterion that a perfect cuboid exists iff there is a nondegenerate Gaussian rational \(t\) for which
+\[
+N(t),\quad N(t^2-1),\quad N(t^2+1)
+\]
+are all rational squares. It also computes degree-24 rational functions for associated modular \(j\)-invariants.
+
+This is a preprint and the PDF/scripts were not independently audited here. The Gaussian criterion is a particularly promising bridge to Stoll–Testa's Beauville coordinates and Peschmann's \(f_1=N(\zeta)\). The four-locus census is exploratory evidence only; finite coverage of known examples is not a classification theorem.
+
+### 1.8 AMRAL crystallization: bounded search and one closed rational slice
+
+The AMRAL line has three distinct useful items; its own scope statements are unusually explicit.
+
+- [Overview and independent recomputation](https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/), 2026-11-08.
+- [No perfect cuboid with body diagonal below \(10^{12}\)](https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/), 2026-11-02.
+- [No perfect cuboid with an edge/body-diagonal ratio \(448:1073\)](https://amral.evemisslab.com/en/perfect-cuboid/papers/fixed-slice/), 2026-11-08.
+- The [\(p^2q\) frontier](https://amral.evemisslab.com/zh/perfect-cuboid/papers/) is registered separately as \`SRC-AMRAL-P2Q-ORBIT\`.
+
+The \(g\le10^{12}\) search is an independently drilled bounded search inside Matson's older odd-edge bound \(2.5\times10^{13}\), not an extension of the known global bound. Its value is reproducible search architecture, a Gaussian-prime construction of admissible body diagonals, and a measured cost curve.
+
+The \(448:1073\) slice is more mathematically interesting. It maps any cuboid in that fixed ratio to a genus-two curve
+\[
+Y^2=(2-r^2)(M^2r^4-2M^2r^2+L^2),
+\quad M=975^2,\quad L=1352033,
+\]
+then claims its rational points are exactly four known degenerate points. The proof uses two rank-one elliptic quotients, a Mordell–Weil sieve, local-height subdivision at nine bad primes and quadratic Chabauty at 11. The paper reports that the earlier programme's QC series had a height-normalization error and a missing division-polynomial factor. Its proof-side reviewer checked many identities/ranks/sieve targets, but explicitly did **not** recompute the \(p\)-adic function series or the subdivision itself; the authors' code is therefore central. This is a valuable method template for fixed master-tuple or product-only fibers, not a global theorem.
+
+### 1.9 Daiki Ando: a Prym/Chabauty fixed-parameter route
+
+[Daiki Ando, perfect-cuboid Chabauty repository](https://github.com/nkc-daiki/perfect-cuboid-chabauty), paper and Magma/PARI/Python scripts.
+
+The repository claims that no cuboid occurs for integer Saunderson parameter \(r=2,\ldots,500\), using a genus-five fiber mapped to a genus-two Prym curve, 2-Selmer rank-zero computations and a uniform two-differential Coleman bound. This is potentially useful because it illustrates a genus-five-to-genus-two projection and a uniform Coleman bound when the Prym Jacobian has rank zero.
+
+**Preliminary audit warning:** the manuscript's arguments that the generic Jacobian rank is zero because 30 or 499 specializations have rank zero are invalid as written: a finite exceptional set in Silverman's specialization theorem may contain all those sample parameters. This does not automatically refute the separately claimed finite range \(r=2,\ldots,500\), which may stand on individual 2-Selmer certificates and Coleman bounds. The full Magma run and the finite range were not reproduced in this sweep. The broader no-section claim should not be relied on until repaired. Its claimed \(15\mid Q\) local argument also needs a careful denominator/valuation audit.
+
+### 1.10 Additional parameterization and search references
+
+- Erik R. Tou, [Parameterizations for Rational Cuboids and Pyramids](https://doi.org/10.1080/0025570X.2025.2540251), *Mathematics Magazine* (2025): a useful synthesis of Saunderson and elliptic-curve parametrizations, extended to Euler pyramids.
+- Robert D. Matson, [Results of computer search for a perfect cuboid](https://unsolvedproblems.org/S58.pdf) (2015): odd-edge lower bound \(2.5\times10^{13}\), minimum edge lower bound \(5\times10^{11}\).
+- Randall L. Rathbun, [The Integer Cuboid Table](https://arxiv.org/abs/1705.05929): Pythagorean-group enumeration and a large bounded Euler-brick data set.
+- William Paulsen and Graham West (above): congruent-number encoding.
+- Allan J. MacLeod, [Computation of perfect “almost-cuboids”](https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf): elliptic/descent methods for parallelepipeds with four rectangular faces.
+- Tim S. Roberts, [Some constraints on the existence of a perfect cuboid](https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf): elementary divisibility by 7 and 19 and the \(1\bmod4\) prime restriction on the space diagonal.
+- Korec's classical restrictions and Leech's divisibility table are formalized in the yachi Lean project and remain foundational constraints.
+
+### 1.11 Low-confidence leads
+
+- Yi Yu, [A Prime-Cofactor Bound on Edges](https://zenodo.org/records/24702719), AI-assisted preprint, 2026-12-01. It claims \(p\le m^2\) whenever an edge parameter \(N\) factors as \(p^k m\), \((p,m)=1\), and excludes edges \(4p^k\) for \(p\ge5\). It is explicitly not human peer-reviewed or formalized. The yachi Lean result that every edge has at least three distinct prime factors appears stronger in the immediate two-prime-edge direction, so first compare exact hypotheses before borrowing.
+- Richard Cespedes, “A Layered Obstruction-Prime Sieve for Primitive Euler Bricks” (Academia listing only in this sweep): reported dataset of 3,852 primitive Euler bricks, with layered obstruction primes covering 95.35% and 179 escapes. This is a lead for residue-pattern mining, not a source-quality theorem; the full manuscript/data and reproducibility were not obtained.
+- Jonathan Reed's Hexagon manuscript claims a global nonexistence proof. It is primarily AI-generated/unreviewed, and no mathematical reliance is placed on it. Any future examination should begin with the rank-zero and rational-point steps, not the conclusion.
+
+## 2. Cross-literature patterns that may matter
+
+### Pattern A: three Gaussian norm formulations may be the same obstruction in different coordinates
+
+Peschmann has
+\[
+f_1=N(W_1U_2+iU_1V_2),\qquad
+f_1=g_0^2(\xi^2+\eta^2).
+\]
+Da's criterion asks for three simultaneous square norms \(N(t),N(t^2-1),N(t^2+1)\). The project has the product-only Gaussian state and Stoll–Testa Beauville coordinates. These are all built from Gaussian norms and squareclasses.
+
+**Action:** derive explicit birational/rational maps between these Gaussian variables, or prove they are distinct. In particular, track the Gaussian gcd, split-prime valuation asymmetry and the exact square factors. A useful target is to show that the primitive pair \((\xi,\eta)\) inherits a norm-square condition from one of the product-only support identities, or conversely that E1 forces one of the three Da norms to have an odd split-prime valuation.
+
+### Pattern B: the quarter-triangle branch may be a concrete Kummer face of E1
+
+The yachi Kummer reduction makes the rank-one configuration's third point a quarter point. The quarter condition translates to two explicit squares in the derived triangle:
+\[
+cg(ef+ab)\in\mathbb Q^2,\qquad
+2(ef+ab)(ef+ab+cg)\in\mathbb Q^2.
+\]
+The integer theory says a primitive Pythagorean pair has all of \(m,m-n,m+n\) square. This is a strong Diophantine condition, not merely a generic Kummer class.
+
+**Action:** compare the quarter-triangle parametrization with E1's coprime \((\xi,\eta)\) and the master-tuple factors \(d_{++},d_{--},d_{+-},d_{-+}\). Determine whether a rank-one Kummer branch forces a special E1 factorization, and whether the E1 gcd-support theorem excludes it. Do not infer that this solves rank two or three.
+
+### Pattern C: local \(2\)-adic normal forms could reduce E1's residual square condition
+
+Asiryan's third-polynomial work shows how a global factorization question can be constrained by a uniform \(\mathbb Q_2\) normal form, Hensel lifting, Newton polygons and norm obstructions in \(\mathbb Q_2(i)\). E1 is itself a Gaussian norm-square question with explicit parity and coprimality.
+
+**Action:** compute the exact 2-adic valuations of \(\xi+i\eta\) and the two master-condition Gaussian expressions under \(\gcd(a,b)=\gcd(m,n)=1\), \(a-b,m-n\) odd. The target is a finite list of local squareclass branches; then compare each with the global gcd support split. This is a more concrete next step than a generic modular sieve.
+
+### Pattern D: fixed-fiber Chabauty can be repurposed, but uniformity is the real obstacle
+
+Peschmann/Cipollini, AMRAL's \(448:1073\) slice and Ando's Prym family all show that a fixed parameter can produce a genus-two or genus-five curve with manageable quotients. The barrier is that the parameter itself varies and ranks can jump.
+
+**Action:** choose a parameterization where the fibre's genus-two quotient and its rank can be bounded uniformly, or show that the exceptional rank-jump locus is itself a curve/surface whose rational points are tractable. Never infer a generic-rank statement from finitely many good specializations.
+
+### Pattern E: prime-support restrictions and the E1 blocker should be unified
+
+Peschmann's blocker is a split prime \(p\equiv1\pmod4\) at which the two conjugate Gaussian valuations are unequal. yachi's support theorem constrains which of the seven cuboid lengths a prime may divide, and its edge theorem gives at least three distinct prime factors. The product-only work has a stronger exact support split, including a unitary divisor \(s\mid g\) and \(\operatorname{rad}(g_+)\mid\operatorname{rad}(xy)\).
+
+**Action:** pull every E1 blocker prime back through the master tuple and the physical cuboid lengths. Classify whether it is (i) a prime in \(g_0\), (ii) a prime supported on a pairwise gcd of the product-only triple, or (iii) a genuinely new split prime invisible to the current gcd factors. Peschmann's data says many higher-power factors are not visible in the three simple gcds; that residual population may be where a global argument is needed.
+
+## 3. What not to do
+
+- Do not treat any of the finite searches (\(g\le10^{12}\), odd edge \(\le10^9\), 499 integer Saunderson parameters, 91 or 2,040 master fibers) as a global theorem.
+- Do not treat the universal exponent-one blocker or E1 as proved.
+- Do not use finite good specializations to conclude generic rank zero.
+- Do not merge the original cuboid surface, the product-only K3 double cover, and the genus-three master-tuple curve; they are different varieties.
+- Do not rely on the Sato manuscript until its date/provenance discrepancy and proof are independently resolved.
+- Do not treat AI-assisted/unreviewed preprints or database correlations as theorem-level evidence.
+- Do not revisit the bounded 968-fiber package without a named mathematical gap or reusable technique.
+
+## 4. Recommended order of work
+
+1. **Primary:** explicit coordinate crosswalk between E1's \((\xi,\eta)\), the product-only support normal form and the master-tuple four-gcd decomposition.
+2. **Parallel local attack:** derive the \(\mathbb Q_2(i)\) factorization/valuation normal form for the E1 pair and master-condition Gaussian integers, inspired by Asiryan's third-polynomial paper.
+3. **Kummer branch:** compare the quarter-triangle square system with E1 and see whether the product-only gcd bridge excludes the rank-one pattern by an elementary argument.
+4. **Residual polynomial branch:** use the 22 remaining third-polynomial factor partitions as a target list, not as 22 independent brute-force searches; look for one additional local condition that collapses several partitions.
+5. **Fixed-slice methods:** borrow the genus-two quotient/Mordell–Weil sieve/QC workflow only for a specific fiber with an exact map and a certified rank/height computation.
+
+## 5. Source registry and evidence discipline
+
+All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 31 records. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
