@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1695a230cd9c6009d46b9540862c98dbdc348da8",
-  "count": 216,
+  "snapshot_commit": "e532d323c99692aad08d32fa4b9f332bba91bc7a",
+  "count": 217,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -281,8 +281,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "cf25eb2703faa4ef82c56c119341181e188cd5bc",
-      "size_bytes": 38522,
+      "blob_sha": "92a8e2f413ce42d99612c9d6a76a54c1ab7cee7c",
+      "size_bytes": 39939,
       "category": "research_note"
     },
     {
@@ -329,8 +329,8 @@
     },
     {
       "path": "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
-      "blob_sha": "25acbab177047e9abd789e441a157ed2e6dacfcc",
-      "size_bytes": 7204,
+      "blob_sha": "7ec13fc9485cbf11dcd8deeb96cf20688507d49e",
+      "size_bytes": 7915,
       "category": "research_note"
     },
     {
@@ -425,8 +425,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "9839d0c925c1d99ca84df3ba207e841729a13cec",
-      "size_bytes": 12477,
+      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
+      "size_bytes": 13089,
       "category": "research_note"
     },
     {
@@ -461,8 +461,8 @@
     },
     {
       "path": "LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md",
-      "blob_sha": "40f1f959d7c85923f3036cd76d174c9b11b9447c",
-      "size_bytes": 22786,
+      "blob_sha": "72835e1fdd09002db37e4343bac8655899401e4a",
+      "size_bytes": 23485,
       "category": "research_note"
     },
     {
@@ -485,8 +485,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
-      "blob_sha": "fdd7025fe459fc0548024de0c445ed345509f51f",
-      "size_bytes": 27735,
+      "blob_sha": "fb0394bde45f37edff45c8261647552ff035839a",
+      "size_bytes": 28396,
       "category": "research_note"
     },
     {
@@ -893,8 +893,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "52dfd68078c77740b947448f56c2348372d69a5e",
-      "size_bytes": 30651,
+      "blob_sha": "bddcddc15cb43596bb0fa460ab9e25e187d53926",
+      "size_bytes": 31255,
       "category": "research_note"
     },
     {
@@ -953,14 +953,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "21862e39052b686d695ae6ed85c219c4680836a4",
-      "size_bytes": 35249,
+      "blob_sha": "d9cec3d14b19ba5598a9d5573ffeba879eac3ec8",
+      "size_bytes": 36514,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5a184c2c290439237f94fa03975d5b465b48d72e",
-      "size_bytes": 41394,
+      "blob_sha": "c8a9c9aa39de61b91efc002accc80534cb8b0214",
+      "size_bytes": 41849,
       "category": "research_note"
     },
     {
@@ -971,8 +971,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "1dd92752cea1cdbadacb4523326b505774d156e0",
-      "size_bytes": 80345,
+      "blob_sha": "06032c53a7ac0d8683cb0b045e44af8590075ba8",
+      "size_bytes": 81323,
       "category": "research_note"
     },
     {
@@ -1070,6 +1070,12 @@
       "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
       "size_bytes": 2900,
       "category": "computational_script"
+    },
+    {
+      "path": "THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md",
+      "blob_sha": "df8578de31f617496d8a7c63386a4523732b44e2",
+      "size_bytes": 18170,
+      "category": "literature_synthesis"
     },
     {
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
@@ -1289,8 +1295,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "97dc98cd244959da1457d2122eba4f7abece4c55",
-      "size_bytes": 9703,
+      "blob_sha": "cfc4226ccdfb5dcc9e8c154afc3e1e2bc0c9923e",
+      "size_bytes": 10338,
       "category": "research_note"
     },
     {
