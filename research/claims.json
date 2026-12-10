@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -1181,6 +1181,23 @@
         "No map from the reconstructed atom state to the Kummer-T half-angle index or signed Euclid factor is proved.",
         "This does not prove E1 or exclude a perfect cuboid; novelty relative to external literature is unverified."
       ]
+    },
+    {
+      "id": "M-22",
+      "statement": "For the six physical gcd-atom parity coordinates ordered (u,v,e,q_A,q_B,q_C), the six observations consisting of the physical A,B,C incidence parities, the product-only selectors u and v, and the opposite-edge parity u+q_B determine all six atom parities. The explicit inverse is u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. Six observations are minimal by dimension.",
+      "status": "hand_proof_in_scope",
+      "scope": "F2 parity reconstruction of formal six-atom coordinates; prime-by-prime square-class coordinates",
+      "evidence": "Explicit triangular inverse; exact 6x6 linear map; companion exhaustive 64-vector audit",
+      "source_files": [
+        "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+        "minimal_atom_reconstruction_audit.py"
+      ],
+      "gaps": [
+        "Does not reconstruct valuation magnitudes or determine the Kummer-T half-angle index/sign.",
+        "Does not show every formal parity vector is realized by a cuboid.",
+        "Novelty outside this repository has not been checked."
+      ],
+      "source_ids": []
     }
   ]
 }
