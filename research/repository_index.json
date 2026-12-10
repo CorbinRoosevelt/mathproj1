@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "39196587060f392376d3f88fb94abb395421365d",
+  "snapshot_commit": "39932660a1ddfc6719cc12db497ad559ba6bd105",
   "count": 171,
   "entries": [
     {
@@ -119,8 +119,8 @@
     },
     {
       "path": "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
-      "blob_sha": "63113bcdd35eeccf4115bf94549e7690032a3532",
-      "size_bytes": 5512,
+      "blob_sha": "34b7e2722069a6760ddb39bd3775ea098b86585b",
+      "size_bytes": 6625,
       "category": "research_note"
     },
     {
@@ -695,8 +695,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "5f9f48667bf628f6a60ff98215af44c0f2b27dac",
-      "size_bytes": 19146,
+      "blob_sha": "39932660a1ddfc6719cc12db497ad559ba6bd105",
+      "size_bytes": 19368,
       "category": "governance"
     },
     {
@@ -761,8 +761,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "27ca94406e7817fe08e0984b9cd41b1199bae50f",
-      "size_bytes": 29239,
+      "blob_sha": "79638aa4e6d7205c54d56aefe0d56ee7cef666b3",
+      "size_bytes": 29240,
       "category": "research_note"
     },
     {
@@ -773,8 +773,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4a96a89a916d7cbc68af6fe3ad29507f223712cf",
-      "size_bytes": 50300,
+      "blob_sha": "4d8d53c4f7fd62184e10de70f5087b80aca4a836",
+      "size_bytes": 50687,
       "category": "research_note"
     },
     {
