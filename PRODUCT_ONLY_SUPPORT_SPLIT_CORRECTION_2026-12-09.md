@@ -362,6 +362,7 @@ Equivalently, the primewise allocation can be written
 \boxed{d_{++}=\gcd(s,d_{++})\,\gcd(r,d_{++}),\qquad
 \gcd(r,g)=\frac{g}{\gcd(s,g_-)}.}
 \]
+The two gcd factors in the product for \(d_{++}\) are not asserted to be coprime; at a prime with \(b<c\), both can carry positive valuation.
 Here \(g_+\mid r\), \(d_{--}\mid r\), and \(g_-=d_{--}d_{++}\); the identity \(\gcd(s,g_-)=\gcd(s,d_{++})\) uses \(\gcd(s,d_{--})=1\). In particular,
 \[
 \boxed{g_-=\gcd(s,g_-)\,\gcd(r,g_-),\qquad
