@@ -57,7 +57,7 @@ The paper also records that no fully factored database example has (v_5(f_1)=1) 
 | (g_0=\gcd(W_1U_2,U_1V_2)) | M-04 master-tuple gcd split | Exact identity (g_0=\delta c), with coprime factors; already proved internally. |
 | Primitive E1 pair ((\xi,\eta)) | M-39/M-40 nested Gaussian normalizations | Same normalized E1 coordinates; M-39 adds the simultaneous master-square relation and M-40 glues the three primitive triangles. |
 | ((\alpha_p,\beta_p)) equality/cancellation test | M-32 atom valuation magnitudes and M-34 unified local fingerprint | The literature supplies a necessary local filter for odd blockers; repository data records atom/endpoint valuations. No general formula yet equates ((\alpha_p,\beta_p)) with the M-32 support coordinates in every branch. |
-| Gaussian conjugate parity imbalance | M-38 signed-gcd torsion residue character | Both distinguish signed factor channels. The exact map from the paper's two Gaussian gcd channels to all four repository signed channels has not been established. |
+| Gaussian conjugate parity imbalance | M-38 signed-gcd torsion residue character | Both distinguish signed factor channels. M-41 now proves the exact map: gcd(am+bn,an+bm)=d_{+-}d_{-+} and gcd(am-bn,an-bm)=d_{++}d_{--}; for p|q_A this is exactly the M-38 rho_1 sign split. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. |
 | 29-parameter-coprime blocker | M-25 physical (N_i) prime allocation; M-32 atom-supported primes | Distinct prime populations: a blocker is required to avoid every canonical master expression; a physical (N_i)-prime is deliberately supported on a physical edge. Never identify them. |
 | (v_5(f_1)\ne1) on the finite data | M-22/M-32/M-36–M-38 five-adic results | Compatible but logically independent. The unique physical 5-atom theorem does not imply an E1 valuation statement. |
 
@@ -92,3 +92,8 @@ Related repository files:
 - `LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md`
 
 **Status:** literature crosswalk and primary-source correction only. No claim-ledger entry is added, and no global obstruction is proved.
+
+
+## M-41 exact channel identification
+
+The previous open item is resolved: the Gaussian gcd channels are complementary two-channel bundles of the four signed master gcds. Their exact identities, proof, 543,169-tuple regression, and q_A blocker consequence are recorded in GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. The residual symmetric Gaussian-prime part remains unclassified.
