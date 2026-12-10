@@ -154,6 +154,31 @@ In F2 sign bits \(r_i=1_{\{\rho_i=-1\}}\) and \(s_A,s_B,s_C=1_{\{\sigma_A,\sigma
 \]
 The matrix has rank two and formal kernel \(\langle(1,1,1)\rangle\). This is a stacked incidence matrix across the three different atom-support strata, not a simultaneous local map at one prime: pairwise coprimality of q_A,q_B,q_C means a fixed p lies in at most one of these three rows. In each actual local stratum, only the indicated pair of body orientations and its one torsion sign are observed. The common-flip kernel describes the global bookkeeping ambiguity under simultaneous conjugation of the three oriented body Gaussian representations; it must not be read as a same-prime three-sign relation.
 
+### First-order residue test: no extra sign constraint
+
+The six Pythagorean equations impose no additional relation among the three active orientation signs at the first residue level. For any split prime p and any choice of \(\iota_p^2=-1\), the following residue templates satisfy all six equations modulo p, with the indicated signs independently arbitrary in \(\{\pm1\}\):
+
+- On q_A support:
+  \[
+  (A,B,C,D,E,F,G)\equiv
+  (0,\epsilon_e\iota_p,1,0,\epsilon_C\iota_p,-\epsilon_B\epsilon_e,0).
+  \]
+  The active orientations are \((\sigma_e,\sigma_B,\sigma_C)=(\epsilon_e,\epsilon_B,\epsilon_C)\).
+- On q_B support:
+  \[
+  (A,B,C,D,E,F,G)\equiv
+  (1,0,\epsilon_u\iota_p,0,-\epsilon_C\epsilon_u,0,\epsilon_A\iota_p).
+  \]
+  The active orientations are \((\sigma_u,\sigma_A,\sigma_C)=(\epsilon_u,\epsilon_A,\epsilon_C)\).
+- On q_C support:
+  \[
+  (A,B,C,D,E,F,G)\equiv
+  (1,\epsilon_v\iota_p,0,0,0,-\epsilon_B\epsilon_v,\epsilon_A\iota_p).
+  \]
+  The active orientations are \((\sigma_v,\sigma_A,\sigma_B)=(\epsilon_v,\epsilon_A,\epsilon_B)\).
+
+Substitution uses only \(\iota_p^2=-1\). Hence all \(2^3\) sign assignments occur in the mod-p solution set on each diagonal-atom stratum. The torsion character is the stated product of the two body signs; the face sign is free at this first order and cancels from that product. This is a finite-field compatibility statement, not a Hensel lift or an integral/global realization theorem. It shows that no obstruction can come solely from the first residue layer of the six Pythagorean equations.
+
 The face-triangle orientation bits \(s_v,s_u,s_e\) do not occur in (O2). They remain in (G),(S) and may be coupled to body orientations by the shared-side equations, but M-35's torsion products cancel them. The full six-triangle generator therefore has six orientation coordinates; the three torsion signs see only a rank-two quotient of the three body coordinates.
 
 ## 5. Relation to M-42, M-53, M-83, M-22, and genus-five Kummer
