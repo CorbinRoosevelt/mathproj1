@@ -127,3 +127,8 @@ The companion script torsion_t_branch_3adic_asymmetry_audit.py checks these exac
 ## 4. Scope
 
 The theorem gives a rigid local pattern at the prime 3, but it does not bound the rational heights, eliminate \(3\mid N\), or produce a global contradiction. In particular, it should not be promoted to a perfect-cuboid nonexistence result. Its possible value is as an input to a future global denominator or descent argument.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md supplies the complete local one-nonzero framework; TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md gives the global N allocation; ATOM_VISIBILITY_MATRIX_2026-12-09.md shows 3|e q_Bq_C iff 3|e. The missing result is a theorem linking this physical e-atom orientation to the T-branch coordinate/sign.
