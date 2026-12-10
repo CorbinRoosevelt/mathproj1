@@ -303,4 +303,4 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 ## 13-adic q_B orientation countermodel
-- QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md — M-52; exact Hensel-lifted local solution to all six cuboid Pythagorean equations with an explicit Z_13 Euclid/master parameter lift, showing the q_B residual orientation factor is not forced to 1 locally.
+- QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md — M-52; exact Hensel-lifted q_B and q_C local solutions to all six cuboid Pythagorean equations with explicit Z_13 Euclid/master parameter lifts, showing the residual orientation factor is not forced to 1 locally.
