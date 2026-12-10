@@ -190,3 +190,8 @@ The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\
 ## A second K4 from genus-five half-points (M-27/M-28)
 
 The original K4 has vertices `(A,B,C,D)` and gcd-atom edges. The genus-five half-point K4 has vertices `(B,E,G,D)` and sum edges `(B+E,B+G,B+D,E+G,E+D,G+D)`. Five sum/difference products are squares and the `EG` product is `A^2-C^2`. M-28 computes local sum-parity fingerprints from the original atom strata and the rank-5 half-Kummer incidence map. This is a two-layer graph comparison, not an isomorphism or an atom-divisor equality.
+
+
+## M-29 fourth-face completion
+
+The genus-five sum K4 is now fully accounted for: the first three elliptic quotients see the three faces containing `B`, while `E_Sigma` sees the remaining face `(EG,ED,GD)`. M-29 proves that this fourth face adds no F2 rank to the existing rank-5 map. This is a second K4 layer, not the original physical gcd graph.
