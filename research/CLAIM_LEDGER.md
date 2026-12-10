@@ -16,6 +16,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | G-08 | Every fixed squarefree invariant \(N\) has finitely many cuboid similarity classes | External theorem (Asiryan, arXiv:2609.38650) | Reported unconditional theorem | Does not give a uniform bound over \(N\) or prove emptiness |
 | G-09 | The three cuboid-associated points generate rank at least two | External theorem (Asiryan, arXiv:2610.10643) | Reported unconditional necessary condition | Does not eliminate rank-two or rank-three cases |
 | M-04 | E1 common gcd factors as \\(g_0=\\gcd(U_1,U_2)\\gcd(W_1,V_2)\\), with coprime factors; primes in the second factor are \\(1\\bmod4\\) | Hand proof + exact 1,442,000-case regression | Proved elementary master-tuple identity | No E1 contradiction yet; combine with four signed gcd factors and product-only support |
+| M-05 | (5\mid D) iff one of the three edge/opposite-face-diagonal E1 cross-gcds is divisible by 5 | Hand proof modulo 5 | Proved support-location lemma | No E1 exclusion; combine with Plick's modulo-125 distribution and the (p=5) cases |
 
 ## Branch-specific mathematical claims
 
