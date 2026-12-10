@@ -130,3 +130,8 @@ For q_A support, append the Gaussian channel bit gamma_1=1_{p|G_+} to the M-34 f
 
 ## M-46 sparse-image reconstruction
 M-28's Hamming-weight-at-most-one local sum-parity theorem removes the common-twist ambiguity of the rank-five four-quotient Kummer map: its restriction to the seven admissible local states is injective. Thus nonzero four-quotient Kummer data identify the unique sum edge and the corresponding physical support stratum. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
+
+
+## Three-triangle star-code refinement
+
+The support/index/magnitude rows in this fingerprint admit a geometric lift across all three primitive matching triangles. See `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`: the unique t_i is encoded by one p-divisible normalized leg in each triangle, with the three legs forming a physical K4 star. This lift retains the distinction between valuation magnitude and torsion sign; the Gaussian orientation character is still required for the sign.
