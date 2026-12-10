@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "a0bb0ae6de974a5f32b12886f540b839ff5e04e0",
+  "snapshot_commit": "4c6a86c022bd56246d4f39fb6c657a8edbea077f",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 62,
   "artifacts": [
@@ -374,7 +374,9 @@
     },
     {
       "path": "qA_5adic_torsion_sign_local_audit.py",
-      "kind": "python_source"
+      "kind": "python_source",
+      "blob_sha": "ab13d6d1c22848648148347d252542b95f694d10",
+      "size_bytes": 3349
     }
   ]
 }
