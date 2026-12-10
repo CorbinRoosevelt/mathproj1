@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "45b2a7d8abe2037e8126003c12358e518f072fb8",
-  "count": 201,
+  "snapshot_commit": "084502f05156be4a278e2bda2dcceced0a3deaeb",
+  "count": 202,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "365476c07467fa99116b693a67afb55b4dba1d50",
-      "size_bytes": 15310,
+      "blob_sha": "0f05e29b6b0a53399aec75b02da00d9970c91baf",
+      "size_bytes": 15517,
       "category": "structured_data"
     },
     {
@@ -415,6 +415,12 @@
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
       "blob_sha": "dfc4fb09b626a47d0a8c12ce99a5f124a9f45557",
       "size_bytes": 14042,
+      "category": "research_note"
+    },
+    {
+      "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+      "blob_sha": "1594fd251852d65fd5fb4176ec9bb7a946cb0546",
+      "size_bytes": 11596,
       "category": "research_note"
     },
     {
@@ -851,8 +857,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b0c53c926a9525a3336d6e8d404b88fcd215394b",
-      "size_bytes": 27029,
+      "blob_sha": "f6145a1060ef594117cdda01668ef37c45ca7319",
+      "size_bytes": 27491,
       "category": "research_note"
     },
     {
@@ -899,8 +905,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4369a350562a0ce1ca9897a87d4b059a9e353aad",
-      "size_bytes": 75055,
+      "blob_sha": "80da349e3251ddb1f99849129bc01353291e2b80",
+      "size_bytes": 77396,
       "category": "structured_data"
     },
     {
@@ -917,20 +923,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "d881464f12c6f751d428c59ac9a655a34040d550",
-      "size_bytes": 37376,
+      "blob_sha": "38d1d15b04a43fe6fb602c87a75fe6e56782d65f",
+      "size_bytes": 37705,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "0df6f036657c23cb39e68272c3e1b87ed9e06c6b",
-      "size_bytes": 143577,
+      "blob_sha": "1f4564e7878f8ca9cc69ac1ff30fc4ef5d072a38",
+      "size_bytes": 144620,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "9e09c487b2ebeaece808c1ea52a6fd6dac2679b0",
-      "size_bytes": 70145,
+      "blob_sha": "f3b5789991e59696670d08b0bc9d7ffc8ad2ef85",
+      "size_bytes": 70980,
       "category": "research_note"
     },
     {
