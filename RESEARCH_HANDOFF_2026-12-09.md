@@ -1443,7 +1443,7 @@ The primitive difference-of-three-squares variables are \(U=xz/h_0,V=yz/h_0,W=xy
 
 Full proof and corrected master-tuple scope: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. The original support-split note now has a warning and its invalid continuation has been removed.
 
-**Next primary task:** combine the exact (h_1)-placement in §65 with the local (q_0)-allocation in §60 to obtain a global divisibility or contradiction. Do not assume (h_1=1), and do not restore the residual (q_0^2mid z) claim.
+****Next primary task:** combine the exact \(h_1\)-placement in §65 with the local \(q_0\)-allocation in §60 to obtain a global divisibility or contradiction. Do not assume \(h_1=1\), and do not restore the residual \(q_0^2\mid z\) claim.
 
 
 
