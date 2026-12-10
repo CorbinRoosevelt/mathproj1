@@ -413,8 +413,8 @@
     },
     {
       "path": "LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md",
-      "blob_sha": "43cecdeab289555cbf6d793bd64205e40de0a694",
-      "size_bytes": 11569,
+      "blob_sha": "77517b4f41ef666369263caa3609011d1c0ee0bb",
+      "size_bytes": 11894,
       "category": "research_note"
     },
     {
@@ -707,8 +707,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "f546ffec7a410fe5b850a3022280ef531869c40e",
-      "size_bytes": 19766,
+      "blob_sha": "9f992f4084854ffc73d01106e5923aef9b92edac",
+      "size_bytes": 20036,
       "category": "governance"
     },
     {
@@ -773,20 +773,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b66900f4cd7913ee55ddc00b4dc06506809e2bd9",
-      "size_bytes": 29586,
+      "blob_sha": "64bc153251c1439913a7e0e02cf8dc7084afb8d6",
+      "size_bytes": 29860,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "ce98d7903b38375981c4adc91a71964a63a86ce4",
-      "size_bytes": 88762,
+      "blob_sha": "1fa4f8838be428a53ddd874cfe5f94c6fc79b063",
+      "size_bytes": 89509,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "de1c55aaeb1d5670de74dd8421c2646f5c2ccd2a",
-      "size_bytes": 51424,
+      "blob_sha": "c328c233cda4b997794921101c4aa72d49f5bec0",
+      "size_bytes": 52056,
       "category": "research_note"
     },
     {
