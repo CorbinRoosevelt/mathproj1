@@ -21,7 +21,7 @@ assert sp.factor(S_at_Q-(c**4+c**2+1)/(1+c**2)) == 0
 
 # The four first-cover branch points are distinct for 0<c<1.
 # The S=0 and Q=0 loci are disjoint because c^4+c^2+1 > 0.
-assert sp.factor((1+c**2) - c**2/(1+c**2)) == (c**4+c**2+1)/(1+c**2)
+assert sp.simplify((1+c**2) - c**2/(1+c**2) - (c**4+c**2+1)/(1+c**2)) == 0
 assert sp.factor(R.subs(t,0)) == c**2*(1+c**2)
 
 # Infinity chart: t=1/u, kappa=lambda/u^2.
@@ -34,8 +34,8 @@ f_infty = c*((1+c**2)*u**2-1)/(u*(c*u-lam))
 assert sp.simplify((u*f_infty).subs(u,0)-c/lam) == 0
 
 # The S=0 and Q=0 special points have the stated nonzero complementary factors.
-assert sp.factor(Q_at_S) == c**4+c**2+1
-assert sp.factor(S_at_Q) == (c**4+c**2+1)/(1+c**2)
+assert sp.simplify(Q_at_S-(c**4+c**2+1)) == 0
+assert sp.simplify(S_at_Q-(c**4+c**2+1)/(1+c**2)) == 0
 
 print("exact rational-pencil branch-count identities passed")
 print("for every real 0<c<1: genus(E_c)=1, b(E_c)=8, genus(lift)=5")
