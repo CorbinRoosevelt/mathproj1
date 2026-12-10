@@ -187,3 +187,8 @@ Added LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It mines
 ## 2026-12-10 literature and matrix update
 
 The literature synthesis adds an (S_3)-equivariant refinement of M-22: all six permuted minimal observation matrices have rank six, with exhaustive checks over all 384 permutation/vector cases. See `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` and `s3_equivariant_atom_decoder_audit.py`.
+
+
+## 2026-12-10: Asiryan exact point identification
+
+The three repository parameters \(t_1,t_2,t_3\) are exactly the first coordinates of Asiryan's three positive rational points on \(D_N:N\eta^2=t-t^3\), with \(N=\operatorname{sf}(ABCD/2)\). M-25 therefore refines the local prime support of those three points: for odd \(p\mid N\) in the all-odd rank-two T branch, exactly one \(t_i\) is nonunit and \(p\mid N_i\mid\) its corresponding physical edge. Asiryan's unconditional rank theorem says these three points generate a subgroup of rank at least two; his paper also corrects a parity gap in the original Paulsen–West proof. Fixed-\(N\) finiteness from arXiv:2609.38650 does not imply total finiteness or nonexistence.
