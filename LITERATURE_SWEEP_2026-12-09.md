@@ -442,3 +442,8 @@ The expanded, bibliography-mined survey is now maintained in [EXPANDED_LITERATUR
 ## Second-wave primary-source sweep
 
 A further primary-source pass is recorded in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It materially expands the historical derived-cuboid chain and the modular/K3 geometry bibliography, and corrects the novelty map: pairwise-product derived-cuboid transformations and the Eulerian derived-family exclusions are prior art. The structured source registry now contains 87 distinct records.
+
+
+## Cipollini 2026: genus-five curve and correlated Kummer halves
+
+Cipollini's arXiv:2609.14526 closes the 968 fibers complementary to Peschmann's 1,072, for all 2,040 admissible \((m,n)\) pairs with \(m\le100\). It remains bounded. Its direct genus-five curve \(y_U^2=\tau^2+U^2,\ y_V^2=\tau^2+V^2,\ y_W^2=\tau^2+W^2\) maps to three pairwise split elliptic quotients and a fourth three-factor quotient; the associated four points have explicit, correlated halves and trivial 2-Kummer images. The exact physical-coordinate crosswalk is \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). M-25 then translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md. The paper's p-adic height completeness relies on an all-order tail bound in a companion package; our repository has not independently audited that proof or replayed the package.
