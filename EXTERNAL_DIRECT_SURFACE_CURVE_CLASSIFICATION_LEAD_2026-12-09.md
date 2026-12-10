@@ -1,0 +1,69 @@
+# External direct-surface curve-classification lead: critical status note
+
+Date checked: 2026-12-09  
+Working branch: `research/internet-update-2026-12-09`
+
+## Why this matters
+
+A web search surfaced Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, manuscript identifier 2612.00964v1:
+
+- PDF: https://hexagonmath.org/pdf/2612.00964v1
+- Source repository named by the manuscript: https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0
+- Repository tag commit: `7270ef1` (tag object resolves to commit metadata; see repository tag).
+
+**Date warning:** the manuscript itself is dated **December 10, 2026**, one day after the current project date (December 9, 2026). It is therefore recorded here as a newly surfaced, future-dated external lead, not as an established result available as of the project date. The main theorem has not been independently verified in this project.
+
+## Claimed theorem
+
+The manuscript studies the original seven-coordinate cuboid surface
+[
+ar Ssubsetmathbb P^6,
+]
+with edge coordinates (a_1,a_2,a_3), face-diagonal coordinates (b_1,b_2,b_3), and space-diagonal coordinate (c), satisfying
+[
+a_2^2+a_3^2=b_1^2,quad
+a_1^2+a_3^2=b_2^2,quad
+a_1^2+a_2^2=b_3^2,quad
+a_1^2+a_2^2+a_3^2=c^2.
+]
+It claims a complete classification over (mathbb C) of all irreducible curves of geometric genus at most one on (ar S): exactly 92 curves:
+- 32 known conics in (a_1a_2a_3c=0);
+- 12 genus-one degree-four curves in (b_k=0);
+- 48 genus-one degree-four curves in (a_j=pm a_k) or (a_j=pm ic).
+
+The proof architecture is a Picard-ball quotient uniformization of the minimal resolution, a Gauss–Bonnet inequality excluding rational curves outside the boundary, and a classification of totally geodesic genus-one curves by their images in the seven-line plane quotient. The manuscript gives a detailed argument in §§2–6 and computational appendices. See the abstract and Theorem 2, especially PDF lines 6–8 and 44–53; Proposition 4.1 and Proposition 5.3; and the proof of Corollary 3 at lines 1035–1038.
+
+## Exact conditional consequence if the claimed theorem is correct
+
+The manuscript's Corollary 3 argues that Bombieri–Lang for the minimal resolution (S) implies finitely many nondegenerate (K)-points whenever (sqrt2
+otin K) and (i
+otin K). For (K=mathbb Q), its exclusion of the 140 curves on (S) is:
+- exceptional curves map to nodes;
+- the 32 conics have one of (a_1,a_2,a_3,c) zero;
+- the 12 curves (b_k=0) have a face diagonal zero;
+- on (a_j=pm a_l) for edge coordinates, a nondegenerate point forces (b_m^2=2a_j^2), hence (sqrt2in K);
+- on (a_j=pm ic), a nondegenerate point forces (iin K).
+
+The remaining logic is: Bombieri–Lang makes the rational points non-Zariski-dense; if infinitely many remained, a curve component of their Zariski closure would be defined over (K), have infinitely many (K)-points, and hence have geometric genus at most one by Faltings. The claimed curve classification then excludes every such nondegenerate (K)-curve. Therefore the set is finite.
+
+The user's standing authorization to assume the full standard Vojta conjecture would, in its usual general-type consequence, supply the Bombieri–Lang non-density input. Thus, **if Sato's curve-classification theorem is correct**, it would upgrade the current conditional non-density reduction to **conditional finiteness of perfect cuboids up to scaling over (mathbb Q)**.
+
+It would still **not prove nonexistence**. Finiteness does not rule out a finite nonempty set.
+
+## Distinction from the project's K3 model
+
+Do not identify the two plane quotients:
+- Sato's quotient is the sign-change quotient of the original seven-coordinate surface, with plane coordinates ((a_1^2:a_2^2:a_3^2)) and seven branch lines (x=0,y=0,z=0,x+y+z=0,y+z=0,x+z=0,x+y=0).
+- The project's K3 model (\kappa^2=(x^2+y^2)(x^2-z^2)(y^2-z^2)) uses the product-only variables (x=E-B,y=F-C,z=D-G) and a different six-line arrangement.
+
+The external theorem is potentially more direct for the original rational cuboid points. It does not retroactively prove the project's separate K3 branch calculations.
+
+## Audit priorities before relying on it
+
+1. Independently verify the uniformization ((S\setminus E,\frac12L)\cong\mathbb B^2/\Lambda), including the precise congruence subgroup and cusp compactification.
+2. Audit the area identity in Lemma 3.7 and all four local contributions in Proposition 4.1; this is the crucial genus lower bound.
+3. Independently verify the classification of stabilizers/mirrors and the arithmetic fact that the normal vector of every genus-one geodesic is defined over \(\mathbb Q(i)\).
+4. Re-derive the plane-image degree and intersection count in Proposition 5.3, including the exclusion of conics.
+5. Reproduce every appendix computation from the exact tagged repository, not merely the reported output. The paper says `run_all.sh` reproduces the checks in about 24 minutes.
+
+Until these audits are completed and the date/status issue is resolved, treat the result as a promising external claim, not as a theorem adopted into the project's proven-results ledger.
