@@ -11,6 +11,13 @@ The tracked Lean files are:
 
 There is **no local formalization of the perfect-cuboid reductions or theorems** in these Lean files. The substantial Lean results discussed in the notes belong to external projects and have only the specific source/build-log audit level recorded in those notes.
 
+## External computations and formalizations inspected but not replayed
+
+- `yachi/lean-playground`: source-inspected, not cloned/built locally; includes 91 finite fiber certificates, quarter-triangle Kummer work, prime-support theorems, and third-polynomial certificates.
+- `nkc-daiki/perfect-cuboid-chabauty`: repository and paper/scripts inspected; full Magma 2-Selmer/Chabauty run not reproduced. Its finite (r=2..500) claim remains an external bounded claim; generic-rank inference from finitely many specializations is invalid as written.
+- AMRAL `fixed-slice` and `search-to-1e12`: published evidence pages inspected; no code archive cloned or run here. The 448:1073 p-adic series/subdivision and (10^{12}) exhaustive search were not independently reproduced in this repository.
+- Weilun Da Gaussian criterion and Yi Yu prime-cofactor bound: abstracts/metadata inspected; proof scripts not audited. The latter is AI-assisted and unreviewed.
+
 ## Python and symbolic checks
 
 | Script | Purpose | Evidence status |
