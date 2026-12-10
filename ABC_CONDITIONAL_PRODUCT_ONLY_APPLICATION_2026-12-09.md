@@ -254,9 +254,9 @@ K_{X'}=\rho^*(K_Y+L)=\rho^*(H+Q_+),
 \]
 which is big.
 
-**What remains to make this a theorem:** the divisor identities are on the singular K3 model in Weil-divisor notation. Resolve the fifteen \(A_1\) points, track the exceptional corrections to \(Q_+\) and \(B\), and verify that the resolved branch divisor is simple normal crossings (or compute the singularities of the normalized double cover and prove they are canonical). Only then is the bigness of the canonical divisor on a smooth projective resolution established. The expected outcome is a surface of general type birational to the residual cuboid branch.
+**The required resolution and branch-singularity audit is carried out in §8: it identifies the three exceptional branch components, verifies the SNC crossings in local coordinates, and obtains a big canonical divisor on the smooth double-cover resolution. The remaining caveat is independent review of that algebraic-geometric derivation and the subsequent classification of the Vojta exceptional curves.
 
-If this canonical-bigness step is completed, Vojta predicts that the rational points on this residual surface are not Zariski dense. Every hypothetical cuboid gives a rational point on it, so the cuboid points would lie in a proper algebraic curve (or a finite union of curves and points). This is a genuine global reduction, but **not yet a contradiction**: the exceptional curves must be classified and their rational points handled. The candidate conductor curve from §5 is genus three and has finitely many rational points by Faltings; other curves remain to be analyzed.
+With the canonical-bigness step established in §8, Vojta predicts that the rational points on this residual surface are not Zariski dense. Every hypothetical cuboid gives a rational point on it, so the cuboid points would lie in a proper algebraic curve (or a finite union of curves and points). This is a genuine global reduction, but **not yet a contradiction**: the exceptional curves must be classified and their rational points handled. The candidate conductor curve from §5 is genus three and has finitely many rational points by Faltings; other curves remain to be analyzed.
 
 
 ## 8. Resolution audit of the K3 double cover and conditional Vojta consequence
