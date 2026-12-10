@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Audit the affine fifth-factor Kummer gluing relation and common twist."""
+import sympy as sp
 HK = [[1, 1, 0], [1, 0, 1], [0, 1, 1]]
 labels = ["lU", "lV", "lW", "sUV", "sUW", "sVW"]
 def rank_f2(matrix):
@@ -25,6 +26,17 @@ HO = [[0, 1, 1], [1, 0, 1], [1, 1, 0]]
 assert rank_f2(HK) == rank_f2(HO) == 2
 assert sorted(map(tuple, HK)) == sorted(map(tuple, HO))
 
+
+# Symbolic squareclass identity for one pair.
+di, dj, tau, yi, yj = sp.symbols("di dj tau yi yj", nonzero=True)
+Li, Lj = tau+yi, tau+yj
+lhs = (yi+yj)*(yi/(di*tau)+yj/(dj*tau))
+rhs = (di+dj)*(Li*Lj+di*dj)**2/(2*di*dj*tau*Li*Lj)
+num = sp.together(lhs-rhs).as_numer_denom()[0]
+G = sp.groebner([yi**2-tau**2-di**2, yj**2-tau**2-dj**2],
+                yi, yj, di, dj, tau, order="lex")
+assert G.reduce(num)[1] == 0
+
 # Four old blocks.
 blocks = [["lU","lV","sUV"],["lU","lW","sUW"],
           ["lV","lW","sVW"],["sUV","sUW","sVW"]]
@@ -37,7 +49,7 @@ for block in blocks:
 R = [[1,1,0,1,0,0],[1,0,1,0,1,0],[0,1,1,0,0,1]]
 for row in HK:
     M.append([sum(row[j]*R[j][k] for j in range(3)) % 2 for k in range(6)])
-assert len(M) == 15 and rank_f2(M) == 5
+assert len(M) == 15 and rank_f2(M[:12]) == 5 and rank_f2(M) == 5
 ones = [1]*6
 assert all(sum(row[j]*ones[j] for j in range(6)) % 2 == 0 for row in M)
 
