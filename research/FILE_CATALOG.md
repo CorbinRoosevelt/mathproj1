@@ -181,3 +181,9 @@ No research note has been deleted in this cleanup. This preserves provenance and
 ## Literature crosslink: descent and symmetry
 
 See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the detailed primary-source crosswalk. In particular, Peschmann's delta_1,delta_2,delta_3 2-descent support rule is a candidate new incidence layer over the six physical gcd atoms; Sharipov's S3-multisymmetric equations motivate constructing all six permuted versions of the M-22 decoder. Both are research tasks, not established equivalences.
+
+
+## 2026-12-10: S3 decoder audit
+
+- `s3_equivariant_atom_decoder_audit.py` — exhaustive rank/injectivity check for all six (S_3)-translates of the M-22 minimal six-observation matrix (384 cases).
+- `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` — primary-source literature analysis and cross-program research plan.
