@@ -202,9 +202,9 @@ Next research questions:
 The companion script support_stratified_e1_common_content_audit.py checks the exact gcd identity, the modular exclusion from both G_±, and the leading-unit cancellation cases for every admissible primitive opposite-parity pair of Euclid parameters with all four parameters below 28. It passed on 23,104 admissible parameter quadruples and 6,542 common-content prime incidences. This is a finite regression check only; the proofs above are the universal arguments.
 
 
-### Corollary: all three diagonal atoms are Gaussian-split
+### Crosslink: all three diagonal atoms are Gaussian-split (prior repository result)
 
-M-43 proves every odd prime in q_A or q_C is 1 modulo 4. The missing diagonal atom q_B has the same property by either of two short arguments. Physically, p|q_B means p|F and p∤A C, because the six gcd atoms are pairwise coprime; from F^2=A^2+C^2 we get (A/C)^2≡-1 mod p. In master coordinates, q_B=gcd(W_2,V_1), so p|W_2=m^2+n^2 and gcd(m,n)=1, giving the same conclusion. Hence
+The earlier CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md already proves that every odd prime in all three q-atoms is 1 modulo 4 and that q_Aq_Bq_C divides D. M-43 independently records the q_A/q_C cases from crossed triangle gluing. The q_B proof below is included to put the entire diagonal trident into the same master-coordinate frame as M-48, not to claim a new split-prime theorem. Physically, p|q_B means p|F and p∤A C, because the six gcd atoms are pairwise coprime; from F^2=A^2+C^2 we get (A/C)^2≡-1 mod p. In master coordinates, q_B=gcd(W_2,V_1), so p|W_2=m^2+n^2 and gcd(m,n)=1, giving the same conclusion. Hence
 \[
 p\mid q_Aq_Bq_C,\ p\text{ odd}\quad\Longrightarrow\quad p\equiv1\pmod4.
 \]
