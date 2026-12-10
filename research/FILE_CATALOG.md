@@ -352,3 +352,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md` — direct source-by-source novelty audit of M-75 (Plick/yachi), M-78 (Cipollini/Korec), and M-79 (Peschmann/Wongpradit–Sangwisut); distinguishes established components from the remaining six-atom, Kummer, and E1 cross-coordinate refinements.
 
 - M-55 crosslink in `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`: corrected Korec 1992 k_i=0 slope identities and the finding that Theorem 3.2 is exactly the pre-existing face equation B²+C²=G², not an independent residual-selector constraint.
+
+## Product-diagonal / Gaussian gluing
+- PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md — hand proof that (BC,AD,EF) is a seventh Pythagorean triangle with exact common gcd uvq_Bq_C=uvH; identifies the q_B/q_C E1 residual selector as its primitive hypotenuse/leg slope.
