@@ -176,5 +176,5 @@ shows that, when \(m(m-\kappa)\ne0\), the equations \(F_1=F_2=0\) are equivalent
 
 - **Proved conditional consequences:** the two displayed abc inequalities, from pairwise-coprime triples.
 - **Not proved:** a radical upper bound strong enough to contradict either inequality.
-- **Vojta:** a weighted-projective complete intersection with \\(\omega_X=\mathcal O_X(4)\\) is identified by a regular-sequence and adjunction calculation. The scheme is reducible and contains a degenerate surface component; the residual component's normalization/conductor and log-canonical bigness remain to be proved before applying Vojta.
+- **Vojta:** a weighted-projective complete intersection with \(\omega_X=\mathcal O_X(4)\) is identified by a regular-sequence and adjunction calculation. The scheme is reducible and contains a degenerate surface component; the residual component's normalization/conductor and log-canonical bigness remain to be proved before applying Vojta.
 - **Global coverage:** all statements are necessary conditions on the hypothetical product-only cuboid branch; none eliminates it.
