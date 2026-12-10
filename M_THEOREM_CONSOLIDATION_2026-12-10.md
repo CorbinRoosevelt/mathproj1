@@ -187,3 +187,8 @@ The six primitive Gaussian triangles now have a common split-prime exponent gene
 ## M-85: cross-triangle factor parity layer
 
 The all-odd rank-two Kummer-T branch now has a prime-local Euclid-factor code: for p|N, the unique nonunit t_i has v_p(C_i)=max(0,-v_p(t_i)), C_i=m_i(m_i+n_i), and the other two factors have odd valuation precisely at unit coordinates t_j=-1 mod p. Since C_1C_2C_3 is square, the two other parities sum to 1 exactly when t_i has negative valuation. On q_A, this reads the M-42 G_+/G_- channel from C_2C_3. It does not yet determine the individual six Gaussian orientations or q_B/q_C composition selectors. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
+
+
+## M-86: local weighted-star to Euclid-factor completion
+
+The weighted physical star and the all-odd T half-angle signs now determine, for each odd p|N, the exact Euclid half-factor carrying p in each of the three matching triangles. Triangles 1,2 use the odd-leg factors m-n or m+n when selected and even-leg factors n or m when unit; triangle 3 uses the complementary even/odd roles. This completes local factor incidence but not global simultaneous realization with the Gaussian gluing and E1 square conditions. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
