@@ -210,6 +210,28 @@ not \(X^3-X\). The fixed curve \(E_1\) would require \(u^2=1\), but \(x_1,x_2>1\
 
 The new repository note CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md develops the part not present in this manuscript: the gcds of each divisor parameter with its complementary divisor, their pairwise-coprime structure, and the resulting one-partial-coordinate valuation principle.
 
+### 1.13 yachi's new Beauville characters, congruent numbers, and edge-prime theorem
+
+The current main branch of yachi's Lean project, commit fa9f1abf44db835b54667120a3c545a7eb2c30e7, adds four directly relevant files:
+- BeauvilleLambda.lean: for a perfect cuboid, the product of the six gcds
+  \[
+  u v e q_Aq_Bq_C
+  \]
+  is never \(2^k m^2\).
+- BeauvilleCharacters.lean: each of
+  \[
+  uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C
+  \]
+  is never \(2^k m^2\). These are the three pairwise products of the Beauville square classes \(\mu_1,\mu_2,\mu_3\), proving those classes pairwise distinct.
+- CongruentCharacters.lean: the three corresponding diagonal-sum products are congruent numbers. Their square classes avoid \(p\,m^2\) for \(p\equiv3\bmod8\) and \(2p\,m^2\) for \(p\equiv5\bmod8\).
+- EdgeTwoPrimes.lean: every edge of a perfect cuboid has at least three distinct prime factors; the third Pythagorean triangle through the space diagonal is essential.
+
+Here \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), \(e=\gcd(B,C)\), and \(q_A,q_B,q_C\) are the three opposite-edge/face-diagonal gcds. Our new six-gcd orthogonality lemma shows these six factors are pairwise coprime. Therefore the three four-factor products are disjoint unions of prime supports. Each subset must contain an atom with nontrivial odd squarefree part; because each atom occurs in exactly two of the three subsets, at least two distinct gcd atoms must have nontrivial odd squarefree part. If exactly two do, they cannot belong to the same pair-intersection \(\{u,q_B\}\), \(\{v,q_C\}\), or \(\{e,q_A\}\).
+
+This is the clearest new bridge from the master-tuple cross-gcd trident to the Beauville character classes and the congruent-number/Kummer route. The next question is whether the three distinct congruent-number square classes can be inserted into the local rank-two Kummer parity table to force a contradiction or an impossible local square class.
+
+The Lean source was inspected at the stated commit, including the theorem statements and proof terms. I did not run the full Lake build, so record these as external formalization source-inspected, not independently rebuilt. The geometric input is Stoll–Testa, *Curves on the surface of cuboids*, especially its \(X(8)\) and genus-two curve analysis in §4 ([arXiv:1009.0388](https://arxiv.org/abs/1009.0388)).
+
 ## 2. Cross-literature patterns that may matter
 
 ### Pattern A: three Gaussian norm formulations may be the same obstruction in different coordinates
