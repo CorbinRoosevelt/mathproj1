@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8cdfa0fe0b21c803b257aae04d580fc5f8b21e91",
-  "count": 120,
+  "snapshot_commit": "2849bfa3446d9ee5f4829c5e77d9859032073bf9",
+  "count": 121,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -455,8 +455,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ce398ee800aba6c04eb432d454b7dbd57c35ccd3",
-      "size_bytes": 5165,
+      "blob_sha": "908a2bc78b0c61fa99993ace34bb4ceebf8d5d08",
+      "size_bytes": 5371,
       "category": "research_note"
     },
     {
@@ -473,8 +473,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "7570b877eefe9feb0cb2d6438aac5ce4c96365ee",
-      "size_bytes": 29850,
+      "blob_sha": "8785a3f867212e6ee3d910c2e829f171bb843f87",
+      "size_bytes": 31716,
       "category": "research_note"
     },
     {
@@ -491,14 +491,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "5125ecc172bc588fc69aaa7862ef0ef900ebfe38",
-      "size_bytes": 19421,
+      "blob_sha": "04ed450bcca533b14f024bf7c9ce033d0783edf0",
+      "size_bytes": 19881,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "52202fd00eb6080a325dbbc7330f12e1dfaf8a8f",
-      "size_bytes": 45156,
+      "blob_sha": "4e1c6af6874681ce7e3fa4f8704f4fbb802627f5",
+      "size_bytes": 46325,
       "category": "structured_data"
     },
     {
@@ -509,14 +509,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "9f52ee541bf287e6c75f6548a36d7b52eeb262ff",
-      "size_bytes": 16226,
+      "blob_sha": "8bb1558502bce0592c3a96856f1c8f7417fa474a",
+      "size_bytes": 16660,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "c08911f5e7540ffda08ea5665b83cf922d3bcf1b",
-      "size_bytes": 15673,
+      "blob_sha": "ccf9a151af693401b818f990c95933dd59e23a2d",
+      "size_bytes": 15911,
       "category": "research_note"
     },
     {
@@ -527,8 +527,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "9af1fe6c522a6bcc18324ff913a1ebbaab61cc45",
-      "size_bytes": 18639,
+      "blob_sha": "5e0bc51da99101ea41f015253eee005d3fe7d951",
+      "size_bytes": 19162,
       "category": "research_note"
     },
     {
@@ -595,6 +595,12 @@
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
       "blob_sha": "833a4766cebaa6a16d165c8d110318bbcd994cc1",
       "size_bytes": 8657,
+      "category": "research_note"
+    },
+    {
+      "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+      "blob_sha": "52255dd293ea12fd207e6a407225d9c7015edbad",
+      "size_bytes": 12486,
       "category": "research_note"
     },
     {
