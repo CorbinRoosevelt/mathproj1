@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "4728aaf7aea528e1ab8596f03fd6a0b221b248c3",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 70,
+  "count": 71,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -113,6 +113,12 @@
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
+      "kind": "python_source"
+    },
+    {
+      "path": "full_physical_atom_e1_support_audit.py",
+      "blob_sha": "ef8098545a4e13af76b03c8a1cdb029eb34bc97d",
+      "size_bytes": 4008,
       "kind": "python_source"
     },
     {
