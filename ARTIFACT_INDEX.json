@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "dd1c5981850990177b3479198fc23e6da430244f",
+  "snapshot_commit": "8c0a290b21edbb4d4de54a3974013a05dfa91ce4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 112,
   "artifacts": [
@@ -89,8 +89,8 @@
     },
     {
       "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
-      "blob_sha": "e8388864d3931d40cb3f59e9f1f00cf16ca64f5c",
-      "size_bytes": 13054,
+      "blob_sha": "331724759f6ed7889712bda2ee8f4e5c371343fd",
+      "size_bytes": 13563,
       "kind": "research_note",
       "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
     },
@@ -420,8 +420,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "51a85f367078286cc86d89d7b9f3b410af812096",
-      "size_bytes": 35175
+      "blob_sha": "57fb994d8ed64a54f8f7d06f92cca1acfc7ea10f",
+      "size_bytes": 35801
     },
     {
       "path": "replay_input_20260908.m",
@@ -438,8 +438,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "8d376e08e04d4bd91303f4633ab3657b12a968fa",
-      "size_bytes": 94442
+      "blob_sha": "2c900369558c9d50e65e6979ffd52b4a7e0eccb8",
+      "size_bytes": 97524
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -456,8 +456,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "c585dcd7c11c13fc79bf8a27256cb14cad72dae9",
-      "size_bytes": 44417
+      "blob_sha": "0404408e5be4d73fa091399f93abde85b159a741",
+      "size_bytes": 45095
     },
     {
       "path": "research/sources.json",
@@ -468,8 +468,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "e79b839bfcd6da3061dc07971e5203f91e37d94e",
-      "size_bytes": 86624
+      "blob_sha": "42de4319f5af70461e72a09f28a747d9d76e3a75",
+      "size_bytes": 87640
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -504,8 +504,8 @@
     },
     {
       "path": "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
-      "blob_sha": "3baf1a2b1199452c48d28e730128bbf81a11d8c2",
-      "size_bytes": 7533,
+      "blob_sha": "108ff5c06978db8ef59ae2dbb78637507f0224ba",
+      "size_bytes": 8042,
       "kind": "research_note",
       "description": "M-84: S4 action on the cuboid surface's four square vertices induces the K4 edge action on the six gcd atoms; transported to M-22 coordinates."
     },
