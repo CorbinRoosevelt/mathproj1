@@ -90,6 +90,16 @@ The local allocation theorem immediately gives a stronger denominator-height bou
 \boxed{N\mid\prod_{i=1}^3a_ib_i
 =H a_1a_2a_3=qH^2.}
 \]
+In fact the squareclass condition \(q/N\in\mathbb Q^{*2}\) upgrades this divisibility to an exact square identity. If \(q/N=c^2\) with c positive rational, then
+\[
+\frac{qH^2}{N}=(cH)^2\in\mathbb Z.
+\]
+A rational number whose square is an integer is an integer, so \(\ell:=cH\in\mathbb Z_{>0}\), and
+\[
+\boxed{H a_1a_2a_3=qH^2=N\ell^2.}
+\]
+Thus the square root of \(qH^2/N\) is not merely rational: it is integral.
+
 Moreover, the compatibility equation implies
 \[
 \boxed{H^2>3\sqrt3\,N.}
