@@ -367,3 +367,8 @@ The common-odd-leg divisor chart in Solovyov's archive manuscript remains distin
 The archive sweep adds a proposed Gaussian two-channel layer to the existing master-tuple/E1 matrix. Peschmann's Proposition 4.21 proves that the prime supports of \(\gcd(am+bn,an+bm)\) and \(\gcd(am-bn,an-bm)\) are disjoint; M-04 already decomposes \(g_0=\gcd(W_1U_2,U_1V_2)\) into coprime \(\delta c\). The exact incidence of these Gaussian channels with \(\delta,c\), the six physical K4 atoms, and the residual exponent-two primes is not yet derived. Keep a separate residual column for exponent-two primes invisible to all three gcd channels.
 
 The same sweep distinguishes the common-odd-leg divisor chart in Solovyov's archive manuscript from the six-atom K4 coordinates (no map established), and distinguishes Sato's global cuboid surface from Cipollini's genus-five master-tuple fibre (no rational correspondence established). See LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
+
+
+## M-34: unified prime-local fingerprint
+
+M-34 combines M-23–M-25 and M-28–M-32 into one prime-indexed row: physical support → unique torsion index and exact valuation magnitude → potentially odd edge of the second genus-five K4 → the two incident quotient faces when its parity bit is nonzero. The six nonzero-capable physical strata map bijectively to the six second-K4 edges; the full four-face Kummer matrix retains its common-twist kernel. Crucially, (u), singleton (A), and singleton (C) can have a fully determined torsion contribution but zero half-Kummer parity image. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` and its exact F2 audit.
