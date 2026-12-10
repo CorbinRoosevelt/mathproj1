@@ -156,3 +156,7 @@ If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the un
 ## M-34: five-adic fingerprint composition
 For a hypothetical `5|N` in the all-odd rank-two Kummer-T branch, M-14's unique physical 5-atom can be read through the unified table: it determines the unique torsion index and exact magnitude, and it determines a possible second-K4 sum edge and its two quotient faces (the bit may vanish). This places the E1 5-adic support signature, physical atom, torsion weight, and genus-five quotient-face support in one local record. No incompatibility has yet been proved; see `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` (M-34).
 
+
+
+## M-36 coupled 5-adic sign test
+The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
