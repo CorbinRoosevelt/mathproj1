@@ -67,6 +67,47 @@ in additive (mathbb F_2)-notation, since every one of the six atoms occurs exact
 
 The quarter-character theorem further allocates which derived triangle's gcd class is a square versus twice a square according to the 2-adic ordering of the even edges. This connects a global (mathbb F_2) character relation to a local 2-adic orientation. The arithmetic identity is recorded in `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md`; the quarter-character input is external source inspection, not a locally rebuilt Lean theorem.
 
+### 2.1.1 Exact \(\mathbb F_2\) incidence-matrix calculation
+
+Order the six atoms as \((u,v,e,q_A,q_B,q_C)\). The edge/diagonal incidence matrix is
+\[
+M=\begin{pmatrix}
+1&1&0&1&0&0\\
+0&1&1&0&1&0\\
+1&0&1&0&0&1\\
+0&0&0&1&1&1
+\end{pmatrix},
+\]
+with rows \(A,B,C,D\). Its rank over \(\mathbb F_2\) is exactly 3. The derived-triangle character matrix is
+\[
+T=\begin{pmatrix}
+1&1&0&0&1&1\\
+0&1&1&1&0&1\\
+1&0&1&1&1&0
+\end{pmatrix}.
+\]
+A direct row calculation gives
+\[
+T_A=M_A+M_D,\quad T_B=M_B+M_D,\quad T_C=M_C+M_D.
+\]
+Thus the derived-triangle character rows add **no new row-space dimension** beyond the physical edge/diagonal incidence matrix. The rank of \(T\) is 2, because \(T_A+T_B+T_C=0\), and the stacked matrix \(\binom MT\) still has rank 3.
+
+The kernel of \(M\) has dimension 3, with basis
+\[
+(1,0,0,1,0,1),\quad(0,1,0,1,1,0),\quad(0,0,1,0,1,1).
+\]
+In atom language, these are the three square-class relations
+\[
+[uq_Aq_C],\quad[vq_Aq_B],\quad[eq_Bq_C]
+\]
+that are invisible to all four length-incidence parities. This calculation separates what is forced by the incidence skeleton from what comes from extra arithmetic: pairwise coprimality, the \(1\bmod4\) support of q-primes, the quarter-character theorem, and the Beauville non-\(2^k\)-square statements are additional information, not consequences of matrix rank alone.
+
+An immediate consequence is a useful interpretation of the derived-triangle gcds:
+\[
+[K_A]=[AD],\quad[K_B]=[BD],\quad[K_C]=[CD]
+\]
+in \(\mathbb Q^*/\mathbb Q^{*2}\), because \(K_A=uvq_Bq_C\) and \(AD\) has the same squarefree atom support; similarly for the other two orientations. This is a concise square-class crosswalk between physical lengths and derived-triangle leg-pair gcds.
+
 ### 2.2 The half-angle product is the same invariant viewed through elliptic curves
 
 The three derived triangles have common area (ABCD/2). Their half-angle parameters (t_1,t_2,t_3) satisfy
