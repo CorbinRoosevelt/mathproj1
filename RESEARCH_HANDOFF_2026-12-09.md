@@ -1388,3 +1388,50 @@ In the all-odd Kummer-T branch, with \(H=b_1b_2b_3\) and \(q=t_1t_2t_3\), the lo
 \]
 This is only a denominator-height lower bound in the parallel congruent-number branch. It does not replace or advance the primary product-only target. Full derivation is in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md.
 
+
+
+## §64. Critical one-coordinate support correction and next primary target
+
+A direct audit of PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md found that its later claim “one-coordinate p implies p divides none of the factors of R” is false. A prime dividing exactly one coordinate can divide the sum/difference of squares of the other two unit coordinates. Diagnostic witness:
+\[
+(x,y,z;p)=(355,331,325;13),\quad
+v_{13}(x^2+y^2)=2,\quad v_{13}(\kappa)=v_{13}(m)=1.
+\]
+This witness satisfies the odd/ordered/primitive, \(R\)-square, \(Q>0\), and \(m>\kappa\) candidate conditions, but its branch value \(A^2=mS/(m-\kappa)\) is not a rational square; it is a counterexample to the factor-unit inference, not a cuboid.
+
+The fetched product-only audit script was executed in Python through \(x\le1500\); it passed its assertions and returned:
+- 20 \(R\)-square, \(Q>0\) candidates;
+- 51 one-coordinate cases with \(v_p(\kappa)<v_p(m)\);
+- 4 one-coordinate cases with \(v_p(\kappa)\ge v_p(m)\);
+- 13 two-coordinate unequal cases;
+- 13 two-coordinate equal-good cases;
+- 1 two-coordinate equal-bad case;
+- 82 prime instances total.
+
+The original support-split lemma remains valid. Its correct consequence is
+\[
+h_1=\text{the one-coordinate prime-power part of }h,\quad
+h_0=h/h_1,\quad s_0=s/h_1,
+\]
+\[
+\gcd(h,s)=\gcd(s,m)=h_1,\qquad \gcd(h_0,s_0)=1.
+\]
+The normalized equations are
+\[
+m=h_1h_0r^2,\quad \kappa=h_1h_0k,\quad
+S=(r^2-k)h_1^2s_0^2,\quad
+h_0^2(r^2+k)=s_0^2Q.
+\]
+Thus \(t=(r^2+k)/s_0^2\) is an integer and \(Q=th_0^2\), with \(\gcd(t,m)=1\). Do **not** infer \(\gcd(s_0,m)=1\); the one-coordinate equal-valuation case can leave extra p-adic valuation in \(s_0\).
+
+The correct pairwise-gcd and LCM identities are
+\[
+h_0=\gcd(x,y)\gcd(x,z)\gcd(y,z),\qquad
+\operatorname{lcm}(x,y,z)=h_1r^2.
+\]
+The primitive difference-of-three-squares variables are \(U=xz/h_0,V=yz/h_0,W=xy/h_0\), giving \(t=U^2+V^2-W^2\). The old claims \(h_1=1\), \(\gcd(s,m)=1\), \(\operatorname{rad}(m)\mid r\), \(h^2\mid m\), \(Q=th^2\), and the old \(q^2\mid z\) master-tuple conclusion are withdrawn.
+
+Full proof and corrected master-tuple scope: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. The original support-split note now has a warning and its invalid continuation has been removed.
+
+**Next primary task:** analyze the one-coordinate \(h_1\) contribution using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\), and do not restore the residual \(q_0^2\mid z\) claim without a new prime-by-prime proof.
+
