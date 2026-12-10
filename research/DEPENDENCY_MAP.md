@@ -30,6 +30,25 @@ and every prime of \(c\) is \(1\bmod4\). Thus the primitive E1 pair factors as
 \]
 This is proved in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and regression-tested on 1,442,000 tuples. It makes the E1 gcd support explicit but does **not** prove E1. The open task is to combine \(c\)'s support with the four signed gcd factors and product-only support split.
 
+### Three-orientation cross-gcd trident and product-only valuation allocation
+
+For a primitive Euler brick, let
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+These three opposite-edge/face-diagonal gcds are pairwise coprime and supported only on primes \(1\bmod4\). If the space diagonal \(D\) is integral, then
+\[
+q_Aq_Bq_C\mid D.
+\]
+In the Peschmann master tuple, \(q_A\mid g\), while \(q_B,q_C\) are coprime to \(g\). The three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), and every pair has gcd exactly \(g\). See CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md.
+
+For the product-only coordinates \(x=E-B,y=F-C,z=D-G\),
+\[
+\gcd(x,A^2/x)=v,\quad \gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A,
+\]
+where \(u,v,q_A\) are pairwise coprime. Thus for each \(p\mid A\), at most one of \(x,y,z\) can have an intermediate valuation between \(0\) and \(2v_p(A)\). This is a new refinement of the existing support split, not a contradiction.
+
 ## 2. Product-only normal form
 
 ```text
@@ -100,7 +119,8 @@ Plick's modulo-125 theorem
     -> one of seven segment lengths has v_5 >= 2
     -> among the other six: another v_5 >= 2, or at least two v_5 >= 1
     -> 5^4 divides the product of all seven lengths
-    -> [OPEN: translate the full 5-adic alternatives into E1, product-only and p^2q coordinates]
+    -> 5|D iff one of q_A,q_B,q_C contains 5; pairwise coprimality makes the orientation unique
+    -> [OPEN: use the unique 5-adic orientation in the p^2q and E1 cases]
 ```
 
 The first line is a factorization-shape theorem, not rational-root exclusion. The second and third are fixed-parameter claims. The Ando manuscript's generic-rank inference from finitely many specializations is not valid as written. The Gaussian criterion is an unreviewed preprint lead, not an independently checked theorem here.
