@@ -33,7 +33,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 ### Common-hypotenuse (p^2q) orbit refinement
 - `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` — seven of the 22 externally listed open conjugation-orbits excluded by exact rational discriminants; 15 remain.
 - `verify_p2q_discriminant_obstructions.py` — SymPy exact identities, quartic birational map, and finite-field point-count checks.
-- `research/sources.json` record `SRC-AMRAL-P2Q-ORBIT` — source for the external seven-state model and 22-orbit list; preprint/frontier source, not an established theorem.
+- `research/sources.json` records `SRC-AMRAL-P2Q-ORBIT` (external seven-state model and 22-orbit frontier; preprint, not an established theorem) and `SRC-DIXIT-MURTY-PATHAK-2DESC` (standard 2-isogeny rank formula used in the quartic proof).
 
 ## Congruent-number / elliptic-curve route
 - `ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md` — reconstruction of the fixed-\(N\) finiteness architecture.
