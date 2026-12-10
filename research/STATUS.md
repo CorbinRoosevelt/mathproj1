@@ -497,3 +497,7 @@ Read Daniel R. Hast, arXiv:2009.10313v4, through the twisted Kummer surface cons
 ## S4/K4 atom representation crosslink (M-84)
 
 Added S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md and s4_atom_representation_audit.py. The four square-coordinate labels (A^2,B^2,C^2,-D^2) sum to zero; their six pair-sum forms are the six K4 edges and match the six physical gcd atoms. Stoll–Testa's geometric S4 action therefore induces an edge-permutation representation, transported to M-22 observation coordinates by (T_\sigma=MP_\sigma M^{-1}). Projection onto the first three star observations is S4-equivariant, so they form an invariant quotient block. The audit checks all 24 permutations and the group law. This is geometric/representation-theoretic only; it does not preserve or constrain the positive integer locus by itself.
+
+## General Pythagorean-group prior art (2026-12-10)
+
+Added SRC-ZANARDO-ZANNIER-1991 after reading the full eight-page paper. It identifies primitive Pythagorean triples over a number field with the norm-one torus in (K(i)), and describes the free part through split prime ideals and class-group corrections. In the Gaussian rational case, the PID property removes the class-group obstruction and leaves the split-prime generator picture. This predates Wongpradit–Sangwisut's 2023 specialized Gaussian treatment. The repository's local Gaussian orientation character remains distinct from the global unit torsion (\{\pm1,\pm i\}).
