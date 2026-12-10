@@ -372,3 +372,13 @@ The same sweep distinguishes the common-odd-leg divisor chart in Solovyov's arch
 ## M-34: unified prime-local fingerprint
 
 M-34 combines M-23–M-25 and M-28–M-32 into one prime-indexed row: physical support → unique torsion index and exact valuation magnitude → potentially odd edge of the second genus-five K4 → the two incident quotient faces when its parity bit is nonzero. The six nonzero-capable physical strata map bijectively to the six second-K4 edges; the full four-face Kummer matrix retains its common-twist kernel. Crucially, (u), singleton (A), and singleton (C) can have a fully determined torsion contribution but zero half-Kummer parity image. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` and its exact F2 audit.
+
+
+## M-41 Gaussian gcd / signed-channel crosslink (2026-12-10)
+
+The two Gaussian gcds in Peschmann's §4.5 are exactly the complementary pairings of the four signed master-gcd channels:
+\[
+\gcd(am+bn,an+bm)=d_{+-}d_{-+},\qquad
+\gcd(am-bn,an-bm)=d_{++}d_{--}.
+\]
+For p|q_A, this means the M-38 torsion residue is +1 exactly on the second Gaussian gcd channel and −1 on the first. In the perfect-cuboid setting d_{--} is excluded, but d_{++} and d_{+-}/d_{-+} still realize opposite signs. Since Peschmann's Remark 4.20 says the square of either Gaussian gcd divides f1, every q_A prime has v_p(f1)>=2 and cannot be an exponent-one blocker; it also divides canonical entries U1,U2, so it cannot be an outside-parameter blocker. This does not exclude exponent 3 or higher. Exact proof and bounded audit: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py (M-41).
