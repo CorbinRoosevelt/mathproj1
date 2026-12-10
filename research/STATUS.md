@@ -464,3 +464,6 @@ M-82 also gives a complete support-level map for the first derived/congruent-num
 ## Three-matching normalizer crosslink (2026-12-10)
 
 The three derived-triangle gcd normalizers \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\) are now organized as the complementary four-cycles of the physical K4 on \(A,B,C,D\). Their pairwise gcds are the three perfect matchings \(vq_C,uq_B,eq_A\), and their product is the square of the total six-atom product. At the parity level, \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\); the three normalizer rows have rank two and add no information beyond physical A/B/C incidence. This crosslinks M-76/M-77 to the M-31 dual Kummer K4 and M-79/M-82 E1 visibility layers. It is an organizational synthesis of existing gcd identities, not a new obstruction. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+The finer matching-pair table shows why the normalizer matrix is only a coarse quotient: each of its three signatures identifies one perfect matching but cannot distinguish the two atoms in that matching. The Kummer and E1/Gaussian maps split those pairs differently (notably \(u/q_B\), \(v/q_C\), and \(e/q_A\)). This is a cross-system composition, not a new local obstruction; see THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
