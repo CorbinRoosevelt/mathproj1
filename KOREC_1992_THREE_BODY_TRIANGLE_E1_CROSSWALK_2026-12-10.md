@@ -83,7 +83,7 @@ M-50's six Gaussian integers are
 \]
 The first three are the face triangles; the last three are the body-diagonal triangles.
 
-Korec's Theorems 3.1–3.3 directly anticipate the **simultaneous prime-by-prime factorization and compatibility of the last three**. Therefore M-50 must not present the idea of coordinating three body-diagonal Gaussian representations, or the existence of a shared compatibility relation among their local Gaussian allocations, as new.
+Korec's Theorem 3.1 directly anticipates the **simultaneous Gaussian parameterization of the last three body-diagonal triangles** using a shared n,q and three allocation labels. Theorem 3.2 does not add an independent compatibility condition: it is the existing face equation B²+C²=G² written in those parameters. Therefore M-50 must not present simultaneous body-triangle Gaussian parameterization as new, but it may still study the exact six-atom normalization and cross-triangle/E1 interfaces.
 
 What Korec does not provide in the form used by M-50:
 1. the six pairwise-coprime physical normalizers (u,v,e,q_A,q_B,q_C) as one K4 incidence system across all six face/body triangles;
