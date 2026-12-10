@@ -231,3 +231,8 @@ The synthesis highlights that the torsion index and magnitude can be fully deter
 ## M-36 — coupled 5-adic sign flexibility in the q_A stratum
 
 **Status:** exact local theorem. At p=5 take A=25, B=1, C=32. Then E^2=626, F^2=1649, G^2=1025=25·41, D^2=1650=25·66; all four have roots in Q_5 by Hensel's lemma because their unit parts are quadratic residues modulo 5. The valuations are v_5(A)=2, v_5(D)=v_5(G)=1, and B,C,E,F are units, giving the unique q_A atom. Choosing the E-root branch E≡+1 or −1 mod 5 while F≡2 mod 5 reverses rho_1=overline(EF/BC), so v_5(t_1)=+3 or −3. Meanwhile v_5(t_2)=v_5(t_3)=0. Thus the full four-square local system, the q_A support, the unique-nonunit T-index condition, and the Plick 5^4 valuation budget do not select the sign. This is a Q_5-local countermodel only; no global positive-integer cuboid is produced. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md (M-36).
+
+
+## M-37 — master-tuple 5-adic sign involution (2026-12-10)
+
+On the M-36 q_A local fiber, write x=a/b. The exact involution x↦−1/x preserves U_1/V_1=(x²−1)/(2x) and reverses W_1/V_1=(x²+1)/(2x). Thus A/B and all squared master/E1 conditions are preserved, while rho_1=(W_1/V_1)(W_2/V_2) changes sign. For A/B=25 and A/C=25/32, the two x-roots are 25±√626; choosing √626≡1 (mod 5) gives opposite residues, while the second pair can be held on its + branch. Both signs therefore occur on the same Q_5-local master-parameter fiber with M and f_1 square. This is a local theorem only: positivity, integer coprimality, exact gcd normalization, and the global E1 blocker data are not established. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
