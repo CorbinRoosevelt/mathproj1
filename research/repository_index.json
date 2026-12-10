@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "64cd222e494c9f367574b1a9771042f5d621866a",
-  "count": 130,
+  "count": 132,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "29bac25a6f5fe5ec0f4a1ce01e394afab6edbbd0",
-      "size_bytes": 10036,
+      "blob_sha": "365c73da8c2226487d1299c4d91eb477aa04049c",
+      "size_bytes": 10331,
       "category": "structured_data"
     },
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "63d81600e8b4f6c8ad0eafcec2e8853b3bac27fe",
-      "size_bytes": 6939,
+      "blob_sha": "a5814b1a20cdc437a204f94d409ebbf9849b42f2",
+      "size_bytes": 7398,
       "category": "research_note"
     },
     {
@@ -251,14 +251,14 @@
     },
     {
       "path": "JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md",
-      "blob_sha": "d59f7f94321d1a23cd57c6ddf8bed2678cecabd0",
-      "size_bytes": 5458,
+      "blob_sha": "f30eed267efdae3db17ad46115e0ec5ea7ca145e",
+      "size_bytes": 5970,
       "category": "research_note"
     },
     {
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "44673e4098784ca0b50c61b98bba9adaa633613d",
-      "size_bytes": 9539,
+      "blob_sha": "2db94739fe4433622cd7d29185591b2e5891dc32",
+      "size_bytes": 10070,
       "category": "research_note"
     },
     {
@@ -350,6 +350,18 @@
       "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
       "size_bytes": 785,
       "category": "structured_data"
+    },
+    {
+      "path": "minimal_atom_reconstruction_audit.py",
+      "blob_sha": "463e4dea35e5699740ee2cbdc0dd9938830cf96e",
+      "size_bytes": 943,
+      "category": "verification_script"
+    },
+    {
+      "path": "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+      "blob_sha": "0b9f854e85992e7bb7c1a7d590f61041a81a3203",
+      "size_bytes": 5354,
+      "category": "research_note"
     },
     {
       "path": "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
@@ -497,8 +509,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "9a35ef0497a7a78a6e067b3d523be3e3c9b7c7d9",
-      "size_bytes": 7360,
+      "blob_sha": "5bfa0579b5434374b6888a59d6666f555baac652",
+      "size_bytes": 7614,
       "category": "governance"
     },
     {
@@ -515,8 +527,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "2c61c4393f55143bfc87832a4cfd6fe0e40d12a1",
-      "size_bytes": 38840,
+      "blob_sha": "94d7bc1fab80cae8ad08f2ba556e3dfbb2322b4c",
+      "size_bytes": 39480,
       "category": "research_note"
     },
     {
@@ -539,14 +551,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "9c8d6ac5e92ca3d4ea3624d02746f5b0478f535b",
-      "size_bytes": 21990,
-      "category": "research_note"
+      "blob_sha": "f076f09e52f8eb69b30b8e239cad07f71009d135",
+      "size_bytes": 22490,
+      "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "d70aef9ea10b0a627a7f045135c261ee64877be9",
-      "size_bytes": 51923,
+      "blob_sha": "b5ff7c28942cfe9ca41c6f41042f3a0510bb92a4",
+      "size_bytes": 53058,
       "category": "structured_data"
     },
     {
@@ -563,9 +575,9 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b3a7a0e37ab27adc9a7eae565155e3fd5ffc92e7",
-      "size_bytes": 18726,
-      "category": "research_note"
+      "blob_sha": "9b68b4ad949da04bb27fc3cd724260cd297cd1b5",
+      "size_bytes": 19020,
+      "category": "governance"
     },
     {
       "path": "research/sources.json",
@@ -575,9 +587,9 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "a5eb579a82b2e8c3b412ca2274af7d6a889ac8f8",
-      "size_bytes": 26082,
-      "category": "research_note"
+      "blob_sha": "3ef03f89bfcfda763d5c9483b45456b709174c1c",
+      "size_bytes": 26747,
+      "category": "governance"
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -599,8 +611,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "9fdcf93863163f8086e48719224335eb8ff6ec78",
-      "size_bytes": 29520,
+      "blob_sha": "cdb1a022b9afda0f2c1b5be5f6c9f48853f5ec98",
+      "size_bytes": 30171,
       "category": "research_note"
     },
     {
