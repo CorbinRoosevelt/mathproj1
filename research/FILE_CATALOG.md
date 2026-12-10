@@ -289,3 +289,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md — M-47; composes the physical atom/torsion weight, sparse Kummer reconstruction, q_A Gaussian orientation, and exact E1 R/L square split. Derives the selected-side residual-exponent parity condition.
 
 - support_stratified_e1_common_content_audit.py — bounded regression for M-48's common-content gcd and signed-channel exclusion; proof remains in the companion note.
+
+## Full physical atom / E1 support stratification
+- FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md — M-49; extends the signed Gaussian channel to all primes in g and classifies all six physical gcd atoms relative to R,L,H,G_±.
+- full_physical_atom_e1_support_audit.py — bounded regression for M-49's g-channel sign table and six-atom support placement.
