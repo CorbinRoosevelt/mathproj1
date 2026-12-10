@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ccd84ac4852541f2b29f5ebe58d427696c37ee82",
+  "snapshot_commit": "982e2fe90fb0895e32546bdd2b21fb818b8a715c",
   "count": 138,
   "entries": [
     {
@@ -587,8 +587,8 @@
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "5899d09b828232d6fa9445a4ae34f10b482eca0e",
-      "size_bytes": 71350,
+      "blob_sha": "51b9156954390d3c3deda4a325dc4769704d20f6",
+      "size_bytes": 71474,
       "category": "structured_data"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md",
-      "blob_sha": "327773932a7f9be5fbe6e3e19c1ee0c0531bbbdd",
-      "size_bytes": 29169,
+      "blob_sha": "e2a08fdd55707312521f36658c56c889a925947b",
+      "size_bytes": 32012,
       "category": "research_note"
     },
     {
