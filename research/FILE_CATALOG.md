@@ -174,7 +174,7 @@ No research note has been deleted in this cleanup. This preserves provenance and
 
 
 ## Ordinary-edge torsion-index bridge (2026-12-10)
-- `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md` — valuation-leader rule resolving the unique torsion index for odd primes in u,v,e (M-24); q-atoms and D-only cases remain open.
+- `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md` — valuation-leader rule resolving the unique torsion index for odd primes in u,v,e (M-24); exact valuation magnitude is the endpoint gap, while sign depends on the sum/difference factor.
 
 
 ## 2026-12-10: diagonal atom torsion-index completion
@@ -207,3 +207,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 exact corollary: a nonzero local sum-edge parity bit produces nontrivial half-Kummer vectors on exactly the two incident elliptic faces.
 
 - `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` — M-31 dual-graph reformulation: the six support strata that can produce a nonzero local bit label the six edges of the dual K4 on the four elliptic quotient halves.
+
+- `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md` — M-32 exact magnitude theorem for the unique odd-prime torsion valuation across all allowed physical support strata; sign remains unresolved.
