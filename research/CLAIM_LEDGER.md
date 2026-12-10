@@ -331,3 +331,21 @@ Z_B=(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2,
 Z_C=(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2.
 \]
 Every q_B prime selects the conjugate product Z_B; every q_C prime selects the direct product Z_C, to its full common-content exponent. The prime-power extension is proved directly from the two sum-of-squares identities; the published lemma is the h=2 instance. This is an exact literature-to-master-coordinate translation, but it does not select R versus L or determine the residual lambda_p. M-52's lambda_13=6 model satisfies the q_B composition branch. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+
+
+## M-54 — residual E1 selector is the product-diagonal ratio (2026-12-10)
+
+On either equal-valuation support stratum q_B or q_C, the M-51 torsion/body/master factorization simplifies to the same physical ratio
+\[
+\lambda_p=\overline{(EF/p^h)/(BC/p^h)}.
+\]
+The six cuboid equations give the exact additional Pythagorean identity
+\[
+(EF)^2=(BC)^2+(AD)^2.
+\]
+Since p^h divides D, BC, and EF on either stratum, this yields
+\[
+\lambda_p^2-1=\delta_p^2\quad (\bmod p),\qquad
+\delta_p=\overline{(AD/p^h)/(BC/p^h)}.
+\]
+Thus lambda_p squared minus one is a quadratic residue. M-52's lambda_13=6 passes (6^2-1=9 mod 13), so this is a real compatibility restriction but not a side selector or obstruction. See E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md.
