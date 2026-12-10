@@ -166,3 +166,8 @@ The space-diagonal classes occur 1,050 times with \(v_5(D)=0\), 606 times with \
 ## Cross-program links (second-generation)
 
 Cross-program links: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md gives q_A|g and q_B,q_C coprime to g; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md classifies the 5-adic valuations of h_A,h_B,h_C; ATOM_VISIBILITY_MATRIX_2026-12-09.md proves that either even-edge ratio h_B/g or h_C/g completes the six-atom F2 support reconstruction. No identification of c with a physical q-atom is asserted.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
