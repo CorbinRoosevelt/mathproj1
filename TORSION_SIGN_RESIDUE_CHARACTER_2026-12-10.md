@@ -57,20 +57,27 @@ For a selected t_1 row, epsilon_E,B is visible through B+E, but epsilon_F,C belo
 
 Consequently the M-28/M-34 parity matrices cannot determine the torsion sign: they forget whether an even valuation is zero or positive, and they omit some relevant hypotenuse/leg pairs entirely. The rank-five Kummer matrix and its common-twist kernel do not restore this lost residue information.
 
-## 4. Weighted extension suggested by the formula
+
+## 5. Both signs in positive integer models of the product identity
+
+The product-difference identity by itself does not force one sign, even if X and Y are required to be positive. For q=p^k, set u=1 and choose v=1+q for the positive-sign model or v=q-1 for the negative-sign model. Put X=u^2+v^2, Y=2uv, H=|u^2-v^2|. Then X>Y>0 and X^2-Y^2=H^2. In the first model, X/Y is 1 modulo p and v_p((X-Y)/H)=+k; in the second, X/Y is -1 modulo p and v_p((X-Y)/H)=-k. Multiplying X,Y,H by p^m gives arbitrary common valuation m and alpha=m+k. The companion audit checks 120 such exact integer cases for p=3,5,7,11,13.
+
+This is a sharp demonstration that positivity plus the single product-difference identity does not settle the sign. It is **not** a perfect-cuboid example: it does not impose the additional factorization X=EF, Y=BC together with all six Pythagorean equations. Those coupled constraints are precisely where a further sign rule, if one exists, would have to come from.
+
+## 6. Weighted extension suggested by the formula
 
 The next matrix should not be another binary incidence matrix. For each prime and selected index i, record the support atom and i(p), m_i and alpha_i, the two orientation signs in rho_i, and the valuations of both members of each corresponding sum/difference pair.
 
 For t_1, the omitted pair is (F-C,F+C); for t_2, the pairs are (E-A,E+A) and (G-C,G+C); for t_3, the omitted pair is (F-A,F+A). This augmented data can be compared with the E1 signed gcd channels and with the four elliptic-half local coordinates.
 
-## 5. Scope and proof boundary
+## 7. Scope and proof boundary
 
 - M-35 is an exact local consequence of the three product-difference identities, valid for odd p in the all-odd rank-two Kummer-T branch whenever t_i is the unique nonunit.
 - It recovers the sign from a residue character, but does not determine that character from the physical atom alone.
 - The formula does not show both signs are realized by global perfect-cuboid candidates. It proves that the existing support, magnitude, and F2 parity data do not include the residue character.
 - No Selmer contradiction, height bound, or unrestricted nonexistence theorem follows.
 
-## 6. Crosslinks
+## 8. Crosslinks
 
 - M-24/M-25: ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md and DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md
 - M-32: EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md
