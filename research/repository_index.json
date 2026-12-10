@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b78f8b1780955c0cc3e0fe065302cd1963700a33",
-  "count": 187,
+  "snapshot_commit": "d461beeec311af6c74dd8cb466e87f501327d690",
+  "count": 188,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
-      "blob_sha": "34b7e2722069a6760ddb39bd3775ea098b86585b",
-      "size_bytes": 6625,
+      "blob_sha": "a351420fc0da1814d3f1fb57a7fc1877e1222264",
+      "size_bytes": 7515,
       "category": "research_note"
     },
     {
@@ -223,6 +223,12 @@
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
       "blob_sha": "78d0afb46346e99d9f508f0100daec9eb2632307",
       "size_bytes": 12616,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
+      "blob_sha": "0316ae9fabc0dfb4e88eb947960fd214852556fc",
+      "size_bytes": 7539,
       "category": "research_note"
     },
     {
@@ -425,8 +431,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
-      "blob_sha": "957e57ca958c4742a857d10917724899001de337",
-      "size_bytes": 26632,
+      "blob_sha": "fdd7025fe459fc0548024de0c445ed345509f51f",
+      "size_bytes": 27735,
       "category": "research_note"
     },
     {
@@ -689,8 +695,8 @@
     },
     {
       "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
-      "blob_sha": "9925c9600df98bf19d3f2041312d205040c3d4fe",
-      "size_bytes": 7402,
+      "blob_sha": "331da09a818649aa4bed19efe03156f158e845b1",
+      "size_bytes": 8283,
       "category": "research_note"
     },
     {
@@ -767,8 +773,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "40046b52920b5f07d70479459aef8f9b0c21b7c6",
-      "size_bytes": 23549,
+      "blob_sha": "e0d400f395dee7d02b1b373dd9657d28bef1b7ae",
+      "size_bytes": 23904,
       "category": "research_note"
     },
     {
@@ -809,14 +815,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "ffaacf475ecd92f2f955ae74ea23219c1c063c77",
-      "size_bytes": 43527,
+      "blob_sha": "a45d2efc79548b636b8ad6b20947bd9a0c285db7",
+      "size_bytes": 44525,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "27f9d74e6a5ec453ed4c4512c93cab17a7e34a82",
-      "size_bytes": 98442,
+      "blob_sha": "877195cfc4821f7051cc4909fb3e24d5c6632239",
+      "size_bytes": 100560,
       "category": "structured_data"
     },
     {
@@ -833,8 +839,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "10b3061b1165e62e5df0a6ddba4260eb365d37cb",
-      "size_bytes": 33737,
+      "blob_sha": "6f4ce91df17e7d3f499f14865de280be23cb0839",
+      "size_bytes": 34093,
       "category": "research_note"
     },
     {
@@ -845,8 +851,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b48c4685b744db140ddbff2a55176c7fc1f27d30",
-      "size_bytes": 61272,
+      "blob_sha": "73065892bb3879e11c5e33f16130104b54dc5b5f",
+      "size_bytes": 62334,
       "category": "research_note"
     },
     {
