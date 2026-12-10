@@ -195,3 +195,8 @@ With \(K_0=uveq_Aq_Bq_C\) and primitive Euclid parameters for the three derived 
 \qquad 2K_0\mid ABCZ.
 \]
 This is not an additional independent Kummer condition: it is the physical/integral form of the same \(\prod_i(1-t_i)\)-square condition. The complete derivation is in THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md gives the all-N prime allocation; ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md gives the one-nonzero valuation pattern and symmetric-square consequences; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md and ATOM_VISIBILITY_MATRIX_2026-12-09.md give physical atom fingerprints. The product class is an identity, not a new independent descent condition.
