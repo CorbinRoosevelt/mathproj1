@@ -72,6 +72,19 @@ Repository: [yachi/lean-playground](https://github.com/yachi/lean-playground), c
 The README and source modules report a large Lean 4/Mathlib library. Especially relevant:
 
 - \`KummerDescent.lean\`, \`KummerAddition.lean\`, \`RankOneReduction.lean\`: Asiryan's rank-one pattern, Kummer classes and a 2-descent reduction.
+
+- \`DivisorForm.lean\`: an exact equivalence with a positive rational surface
+  \[
+  r_1^2+r_1^{-2}+r_2^2+r_2^{-2}-r_3^2-r_3^{-2}=2,\quad r_i>1.
+  \]
+  Setting \(x_i=r_i-r_i^{-1}>0\) turns this into
+  \[
+  x_1^2+x_2^2=x_3^2,\qquad x_i^2+4\in\mathbb Q^{2}\ (i=1,2,3).
+  \]
+  Conversely, from rational \(x_i>0\) with these four conditions, choose \(y_i^2=x_i^2+4\) and \(r_i=(y_i+x_i)/2>1\). This is a compact alternative global model: a rational Pythagorean triple whose three entries each have \(x_i^2+4\) square.
+- \`PrimeSupport.lean\`: exact 17 support shapes for a prime dividing the seven physical lengths; only seven shapes for \(p\equiv3\bmod4\); three shapes for \(p=2\). In particular, a prime dividing two edges divides exactly those edges and their common face diagonal; a prime dividing two face diagonals divides no edge or the space diagonal; a prime dividing the space diagonal divides at most one edge.
+- \`DiagonalTwoPrimes.lean\`, \`FaceDiagonalF2.lean\`: partial classification of an even face diagonal \(2^s p^k\). The F1 branch is empty by a reusable divisibility-versus-size lemma; F2 reduces to types II/III, with further subfamilies excluded, but the full family remains open.
+- \`EulerSecondFamily.lean\`: Euler's two-parameter Euler-brick family is shown to be Saunderson's family for a Euclidean triple, and is never perfect by Pocklington's quartic theorem.
 - \`QuarterTriangle.lean\`: a quarter triangle has \(m,m-n,m+n\) all squares; the Kummer condition on the third point is equivalent to this integer square pattern. It proves several sign cases impossible and proves a quarter triangle cannot have square hypotenuse.
 - \`TwistRigidity.lean\`: the square-class condition in the positive configuration is automatic; a positive configuration already gives a rational perfect cuboid.
 - \`FiberDescent.lean\), \`FiberDescentCert.lean\), \`FiberList.lean\`: 91 finite master-tuple fibers excluded by replayable descent certificates.
@@ -212,6 +225,20 @@ Asiryan's third-polynomial work shows how a global factorization question can be
 Peschmann/Cipollini, AMRAL's \(448:1073\) slice and Ando's Prym family all show that a fixed parameter can produce a genus-two or genus-five curve with manageable quotients. The barrier is that the parameter itself varies and ranks can jump.
 
 **Action:** choose a parameterization where the fibre's genus-two quotient and its rank can be bounded uniformly, or show that the exceptional rank-jump locus is itself a curve/surface whose rational points are tractable. Never infer a generic-rank statement from finitely many good specializations.
+
+### Pattern G: the divisor-form surface may be a useful independent global model
+
+The yachi Lean theorem is an exact equivalence, not a heuristic parametrization. In the variables
+\[
+x_i=r_i-r_i^{-1},\qquad y_i=r_i+r_i^{-1},
+\]
+the equation is simply
+\[
+x_1^2+x_2^2=x_3^2,\qquad y_i^2-x_i^2=4,\quad x_i,y_i\in\mathbb Q_{>0}.
+\]
+Equivalently, a perfect cuboid exists iff there is a positive rational Pythagorean triple \((x_1,x_2,x_3)\) for which all three \(x_i^2+4\) are rational squares. This packages the six cuboid square conditions into a single Pythagorean triple plus three conic-square conditions.
+
+**Action:** compare this model with the E1 primitive pair and the congruent-number curve. The \(x_i\) are rational differences \(r_i-r_i^{-1}\), not the E1 pair \((\xi,\eta)\) without an additional map. The product surface is a potentially useful target for \(2\)-adic/5-adic local analysis and for a conditional height argument, but the equivalence itself is not an obstruction.
 
 ### Pattern F: Plick's \(5\)-adic condition is a missing global support constraint
 
