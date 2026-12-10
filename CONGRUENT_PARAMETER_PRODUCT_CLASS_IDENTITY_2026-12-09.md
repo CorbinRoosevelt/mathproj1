@@ -200,3 +200,10 @@ This is not an additional independent Kummer condition: it is the physical/integ
 ## Cross-program links (second-generation)
 
 Cross-program links: TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md gives the all-N prime allocation; ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md gives the one-nonzero valuation pattern and symmetric-square consequences; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md and ATOM_VISIBILITY_MATRIX_2026-12-09.md give physical atom fingerprints. The product class is an identity, not a new independent descent condition.
+
+
+## 5. Asiryan's corrected rank theorem and fixed-squareclass finiteness
+
+Asiryan's *On the Rank Condition for Perfect Cuboids* (arXiv:2610.10643) identifies the three positive points on \(D_N:N\eta^2=t-t^3\) with first coordinates exactly \(t_1,t_2,t_3\) from §1 above. It proves that they generate a subgroup of rank at least two, repairing a parity gap in the original Paulsen–West sequence-swap proof: translation by 2-torsion swaps the two sequences only at odd indices, not even indices. The missing case is completed using division polynomials, Ingram's primitive-divisor theorem and a positivity lemma.
+
+Asiryan's *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids* (arXiv:2609.38650) proves finiteness of the number \(M(N)\) of positive rational cuboid similarity classes for each fixed squarefree \(N\), with a rank-dependent bound, and a weighted zero-density theorem as \(N\) varies. This is not total finiteness and does not prove \(M(N)=0\). The exact relation between the three \(t_i\) and M-25's \(N_i\) is developed in LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md.
