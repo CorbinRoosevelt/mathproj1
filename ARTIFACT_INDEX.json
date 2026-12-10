@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "8c0a290b21edbb4d4de54a3974013a05dfa91ce4",
+  "snapshot_commit": "e5a8619056133e4fdce6cf812768a3b63027bc85",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 112,
   "artifacts": [
@@ -184,8 +184,8 @@
     },
     {
       "path": "genus_five_star_k4_crosslink_audit.py",
-      "blob_sha": "e0a735f96e64f5d70918a525e217023b8bc0a7be",
-      "size_bytes": 1555,
+      "blob_sha": "6fe59a26b8b03c663cd1b888be3baf16294112ce",
+      "size_bytes": 2003,
       "kind": "verification_script",
       "description": "Symbolic audit of the B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated three-bit pairwise-sum operator."
     },
