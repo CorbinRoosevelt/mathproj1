@@ -6,6 +6,10 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
+## Latest literature and organization update (2026-12-09)
+
+Added a stable architecture/preservation protocol (`RESEARCH_ARCHITECTURE.md`) without moving existing files. Added a literature supplement on Paulsen–West's three-Heron-angle congruent-number condition, Tou's elliptic parameterization of rational cuboids, and adjacent parallelepiped work by MacLeod, Sawyer–Reiter, and Sokolowsky et al. Five source records were added. Key next bridge: identify whether the Paulsen–West common congruent number equals our N and translate their rank-one exclusion into the three Beauville character classes. Keep rational cuboids, perfect cuboids, semi-perfect variants, and parallelepipeds separate.
+
 ## Latest literature-driven geometry update (2026-12-09)\n\nA new bibliography-mining pass added the Stoll–Testa Picard/Galois/K3/fibration results, the Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa low-genus curve bounds, the level-8 modular interpretation, and the Bremner/Colman/Narumiya–Shiga antecedents. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. The most actionable new geometric target is to compare our branch-count covers and rational pencils against Stoll–Testa's 11 genus-5 fibrations, 15 elliptic fibrations on the Euler-brick K3 quotient, and exceptional-divisor intersection bounds. The new sources are literature records, not new theorem claims.\n\n## Executive summary
 
 There are several independent reductions, but none currently closes the global problem.
