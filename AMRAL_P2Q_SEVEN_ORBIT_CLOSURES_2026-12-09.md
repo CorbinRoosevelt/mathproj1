@@ -65,6 +65,8 @@ G&=\frac{(2\xi-(1-\xi^2)\eta)^2}{(1+\xi^2)^2(1+\eta^2)}.
 \end{aligned}
 \tag{2.2}
 \]
+From this point on, \(A,\ldots,G\) denote the normalized **squared** state lengths in (2.2), not the unsquared leg lengths \(g|\sin\theta_J|\). Thus the paper's orbit label \(A+C=F\) means the squared Pythagorean relation \(\sin^2\theta_A+\sin^2\theta_C=\sin^2\theta_F\); the common factor \(g^2\) has been divided out.
+
 Every one of the 22 relations is at most quadratic in \(\eta\) after removing factors known to be nonzero on the nondegenerate \(p\ne q\) domain: \(\xi,\eta>0\) and \(\xi\ne\eta\), so \(\xi,\eta,\xi+\eta,\xi-\eta\) are nonzero. A rational solution therefore forces its quadratic discriminant to be a rational square. This is the key compression: a two-parameter orbit equation yields a one-variable necessary condition in \(\xi\).
 
 ## 3. The rank-zero quartic
