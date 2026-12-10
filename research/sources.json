@@ -50,7 +50,7 @@
       "url": "https://arxiv.org/abs/2610.10643",
       "type": "preprint",
       "status": "external_theorem_reported",
-      "notes": "Three cuboid-associated points generate rank at least two."
+      "notes": "Three cuboid-associated points generate rank at least two. Primary-source full-text audit (arXiv:2610.10643v1): corrects a gap in Paulsen–West's rank-one argument (the 2-torsion translation swaps the two point sequences only at odd indices), supplies the missing even-index parity case using Ingram primitive divisors and a positivity lemma, and proves the three points of every positive cuboid configuration generate a subgroup of rank at least two. It explicitly identifies N=sf(abcg/2), Q1=(ag/(de+bc),2s/(de+bc)) and cyclic Q2,Q3 on D_N:N eta^2=t-t^3. With our A,B,C,D / E,F,G labels, the x-coordinates are exactly the repository's t_1,t_2,t_3."
     },
     {
       "id": "SRC-ASI-FINITE",
@@ -60,7 +60,7 @@
       "url": "https://arxiv.org/abs/2609.38650",
       "type": "preprint",
       "status": "external_theorem_reported",
-      "notes": "Finiteness for every fixed squarefree invariant N; not global finiteness/nonexistence."
+      "notes": "Finiteness for every fixed squarefree invariant N; not global finiteness/nonexistence. Abstract and scope rechecked: for each fixed positive squarefree N, number M(N) of positive rational perfect cuboid similarity classes is finite, with M(N)<=C^(1+r_N); weighted zero density of M(N)^q over N for each fixed q>0. Does not imply total finiteness or nonexistence. Its compatibility surface lives in E_N^3 and uses quantitative Mordell-Lang."
     },
     {
       "id": "SRC-ASI-POLY1",
@@ -70,7 +70,7 @@
       "url": "https://arxiv.org/abs/2510.11768",
       "type": "preprint",
       "status": "external_theorem_reported",
-      "notes": "Rank-zero elliptic curve method."
+      "notes": "Rank-zero elliptic curve method. Version 4 (2026-11-04) states irreducibility of the first Sharipov degree-8 cuboid polynomial for all nonzero integer parameters u^2 != a^2. Over Q(sqrt2) it factors into conjugate quartics; reducibility would yield a rational point on a genus-one quartic whose Jacobian is E:Y^2=X(X-8)(X-9), conductor 48, rank zero. The proof enumerates rational points and descends back. Distinguish this first-polynomial irreducibility result from the full perfect-cuboid problem."
     },
     {
       "id": "SRC-ASI-POLY2",
@@ -80,7 +80,7 @@
       "url": "https://arxiv.org/abs/2610.25319",
       "type": "preprint",
       "status": "external_theorem_reported",
-      "notes": "Rank-one Chabauty-Coleman on fixed genus-two curve; not independently replayed here."
+      "notes": "Rank-one Chabauty-Coleman on fixed genus-two curve; not independently replayed here. Updated source audit: second Sharipov degree-10 polynomial Q_{p,q}(t) is proved irreducible for coprime positive p!=q by reducing linear/quadratic factors to rational points and horizontal conjugate pairs on a fixed genus-two curve; a certified rank bound and rank-one Chabauty–Coleman differential at p=3 supply the point exclusion. This is polynomial irreducibility, not itself cuboid nonexistence."
     },
     {
       "id": "SRC-ASI-POLY3",
@@ -90,7 +90,7 @@
       "url": "https://arxiv.org/abs/2611.10012",
       "type": "preprint",
       "status": "external_partial_theorem",
-      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility."
+      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility. Abstract checked: a uniform Q_2 normal form, Newton polygons, Hensel lifting and Q_2(i)-norm obstruction exclude 54 of 76 nontrivial complete degree partitions of the third degree-12 Sharipov polynomial. Exactly 22 necessary patterns remain; their realizability is not claimed and full irreducibility remains open."
     },
     {
       "id": "SRC-ST",
