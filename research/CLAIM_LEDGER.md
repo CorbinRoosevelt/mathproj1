@@ -271,3 +271,10 @@ For a hypothetical perfect cuboid, M-40's crossed hypotenuse equations imply q_A
 ## M-44 — exact coprime Brahmagupta factor split of E1
 
 With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)=q_Bq_C. Thus E1 is equivalent to R/(q_Bq_C) and L/(q_Bq_C) each being squares. Peschmann's G_+^2|R and G_-^2|L, combined with M-41/M-42, place q_A primes on the R-side for negative torsion sign and the L-side for positive sign. Hand proof plus exact bounded audit (543,169 tuples); no contradiction claimed. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
+
+
+## E1 coprime-parameter descent
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-45 | E1 is equivalent to (H(r^2+s^2)=W_1W_2, Hrs=2abmn) for positive coprime opposite-parity (r,s); the even parameter has valuation (1+v_2(abmn)). | Hand proof in the standard primitive opposite-parity master-tuple domain | Exact reformulation and 2-adic necessary condition | Does not show the system has no solutions on the Master-Hit quartic; elementary local descent stops after removal of (H=q_Bq_C). |
