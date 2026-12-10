@@ -201,12 +201,12 @@ This is a useful candidate for the conductor/intersection curve, but the equalit
 **Vojta target:** isolate the residual component(s) of \(X\) by saturation with \(m-\kappa\), compute their normalizations and conductor divisors, and resolve the remaining boundary. Determine whether the resulting log-canonical divisor is big. Then apply Vojta to the smooth projective resolutions and analyze every exceptional curve. Vojta does not automatically give finiteness if all relevant points lie on an exceptional curve.
 ## 6. Research status
 
-- **Proved conditional consequences:** the two displayed abc inequalities, from pairwise-coprime triples.
-- **Not proved:** a radical upper bound strong enough to contradict either inequality.
-- **Vojta:** a weighted-projective complete intersection with \(\omega_X=\mathcal O_X(4)\) is identified by a regular-sequence and adjunction calculation. The scheme is reducible and contains a degenerate surface component; the residual component's normalization/conductor and log-canonical bigness remain to be proved before applying Vojta.
-- **Global coverage:** all statements are necessary conditions on the hypothetical product-only cuboid branch; none eliminates it.
-
-
+- **Proved conditional consequences from abc:** the two displayed inequalities from pairwise-coprime triples. No radical upper bound strong enough to contradict them is known.
+- **Derived Vojta geometry:** the product-only branch is birational to a double cover of the resolved K3 surface \(\widetilde Y\), with SNC branch divisor \(B'\sim2(H+\widetilde Q_+)\). The line bundle \(H+\widetilde Q_+\) is big; the double cover has only \(A_1\) singularities and its smooth resolution is of general type.
+- **Conditional Vojta consequence:** rational points on that smooth projective general-type surface are not Zariski dense. Thus hypothetical product-only cuboids lie on a proper algebraic subset, a finite union of curves and points.
+- **Not proved:** that the exceptional curves contain no cuboid points. The candidate conductor curve from §5 is genus three and has finitely many rational points, but every other possible exceptional curve remains to be analyzed.
+- **Evidence level:** exact algebraic and local-coordinate derivation, not formally verified and not yet independently reviewed by an algebraic geometer. The branch SNC and canonical-singularity checks are written explicitly in §8.
+- **Global status:** this is a substantial conditional reduction to curves, not a perfect-cuboid nonexistence proof.
 ## 7. Residual branch as a double cover of a K3 surface: stronger Vojta candidate
 
 There is a more intrinsic model for the residual branch. Let
