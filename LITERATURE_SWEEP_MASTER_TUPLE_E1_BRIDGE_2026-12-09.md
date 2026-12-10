@@ -166,3 +166,42 @@ An exact integer regression over 10,000 random admissible parameter pairs verifi
 3. Check whether Asiryan's rank-one Chabauty method for a fixed genus-two curve can be transported to any residual symmetric-square or covering curve in the master-tuple setting.
 4. Keep the rank-two Kummer valuation branches as a complementary independent filter; they do not supersede the global master-tuple and fixed-N methods.
 5. Do not use the exponent-one blocker as a theorem. Its proof, or even the weaker E1 statement, is precisely the unresolved bottleneck.
+
+
+### Sharpening: one shared integer q and a 2-adic separation theorem
+
+Set
+\[
+\alpha=W_1/d,\qquad \beta=V_1/e,\qquad q=uV_2/(de).
+\]
+All three are integers because d|W_1, e|V_1, and de|V_2. The two primitive pairs above become
+\[
+(\xi,\eta)=(\alpha v,e q),\qquad
+(\mu,\nu)=(\beta v,d q).
+\]
+The original first Euclid triple is
+\[
+(gu)^2+(e\beta)^2=(d\alpha)^2.
+\]
+If the master condition and the perfect-cuboid condition both hold, we therefore have three primitive Pythagorean triples:
+\[
+(gu,e\beta,d\alpha),\qquad
+(\beta v,dq,M_0),\qquad
+(\alpha v,eq,D_0).
+\]
+The second is the third-face triple; the third is the space-diagonal triple. This is a compact crossed-Pythagorean system with the same v and q in both latter triples.
+
+It also gives a clean proof of the two-adic separation claimed in the AMRAL/PITC R26 grey-literature note, without relying on that uncompiled package. Since the primitive triples (U_1,V_1,W_1) and (U_2,V_2,W_2) have odd U_i and even V_i, their even legs V_1,V_2 are divisible by 4. Let r_i=v_2(V_i). Since e=gcd(V_1,V_2),
+\[
+v_2(\mu)=r_1-\min(r_1,r_2),\qquad
+v_2(\nu)=r_2-\min(r_1,r_2),
+\]
+because u,v are odd. If M is a square, the coprime pair (\mu,\nu) is a primitive Pythagorean pair. Exactly one leg is even, and that even leg is divisible by 4. Hence
+\[
+\boxed{|v_2(V_1)-v_2(V_2)|\ge2.}
+\]
+The normalized primitive edges satisfy Y=vV_1 and Z=uV_2 with u,v odd, so
+\[
+\boxed{|v_2(Y)-v_2(Z)|\ge2,\quad 4\mid Y,\quad 4\mid Z.}
+\]
+Thus at least one of the two even edges is divisible by 16. This is an elementary consequence of the standard primitive Pythagorean parametrization and the master condition, not an independent new theorem from the R26 package. It is also consistent with the package's own disclaimer that it does not prove cuboid nonexistence.
