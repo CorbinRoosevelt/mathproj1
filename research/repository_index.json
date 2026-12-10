@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "685f9fcb5e40c547b6c31e3d860e9ba94387cda0",
-  "count": 174,
+  "snapshot_commit": "9339963517a584434cf4d8ec6e70b89562505261",
+  "count": 175,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -400,6 +400,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_CROSSLINK_ATOM_GAUSSIAN_RAY_KUMMER_2026-12-10.md",
+      "blob_sha": "6012247e37558b6482c99490b59c163b53e1016d",
+      "size_bytes": 13944,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
       "blob_sha": "564d7fb3eebcda1285166ab136b96564266210d5",
       "size_bytes": 28065,
@@ -713,9 +719,9 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d7584ef078b16d2a98c6d7d3ecfc857fafc0d1a3",
-      "size_bytes": 20495,
-      "category": "governance"
+      "blob_sha": "804b6f305991c4ef0cf74e2f63239fecdde37f75",
+      "size_bytes": 20765,
+      "category": "research_note"
     },
     {
       "path": "replay_input_20260908.m",
@@ -779,15 +785,15 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5c5764a3976a32b23b0fe9fa346e3a06747d29fa",
-      "size_bytes": 30123,
+      "blob_sha": "692071a395532bdacbab6282c74bd7af0b1d5a0b",
+      "size_bytes": 30422,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "7eb2013d061a6bb79420813c5e94057f2de8a8d7",
-      "size_bytes": 91596,
-      "category": "structured_data"
+      "blob_sha": "a9c0d86f073520b3e166783a9c79369bf2713781",
+      "size_bytes": 95051,
+      "category": "research_database"
     },
     {
       "path": "research/STATUS.md",
