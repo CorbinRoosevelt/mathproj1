@@ -346,3 +346,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md` — detailed primary-source comparison of Korec 1992 Lemma 2.2 and Theorems 3.1–3.3 with M-50/M-51; includes the three (k_i) allocation states, common quadratic compatibility equation, physical (q_A,q_B,q_C) interpretation, and precise remaining translation task.
 
 - `M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md` — direct source-by-source novelty audit of M-75 (Plick/yachi), M-78 (Cipollini/Korec), and M-79 (Peschmann/Wongpradit–Sangwisut); distinguishes established components from the remaining six-atom, Kummer, and E1 cross-coordinate refinements.
+
+- M-55 crosslink in `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`: exact Korec 1992 k_i=0 slope identities, Theorem 3.2 quadratic compatibility in Q_i form, and composition with M-54's lambda=theta_B theta_C; the final elimination remains open.
