@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 99,
+  "count": 100,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -159,6 +159,13 @@
       "blob_sha": "64c8e9506a0ccba6892f26685b9bee4404f0c71b",
       "size_bytes": 2705,
       "kind": "python_source"
+    },
+    {
+      "path": "GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9c902f740b77d1b6762803d706c7296a317ca839",
+      "size_bytes": 7935,
+      "kind": "literature_synthesis",
+      "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
     },
     {
       "path": "joint_incidence_opposite_pair_audit.py",
@@ -357,8 +364,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "bddcddc15cb43596bb0fa460ab9e25e187d53926",
-      "size_bytes": 31255
+      "blob_sha": "ec33351086a624b46ec0e78b13e0b7469bbcd57e",
+      "size_bytes": 31745
     },
     {
       "path": "replay_input_20260908.m",
@@ -386,27 +393,27 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d9cec3d14b19ba5598a9d5573ffeba879eac3ec8",
-      "size_bytes": 36514,
+      "blob_sha": "e74d0d73086a57b5e666f3a0f8b679ece4a651a4",
+      "size_bytes": 37171,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "c8a9c9aa39de61b91efc002accc80534cb8b0214",
-      "size_bytes": 41849
+      "blob_sha": "9e39e6972adf0c7b0a3eda7d039e7c9aacce78d9",
+      "size_bytes": 42177
     },
     {
       "path": "research/sources.json",
       "kind": "research_note",
-      "blob_sha": "6b23f40478d03f7e89129b7908267e6ada5ab819",
-      "size_bytes": 147100
+      "blob_sha": "a7c5dbc519578b843cb79b96442513543b7a660b",
+      "size_bytes": 149710
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "06032c53a7ac0d8683cb0b045e44af8590075ba8",
-      "size_bytes": 81323
+      "blob_sha": "ed707ca7324e424d3e537f7592991caa16415883",
+      "size_bytes": 82075
     },
     {
       "path": "root_80_33_adjudication.json",
