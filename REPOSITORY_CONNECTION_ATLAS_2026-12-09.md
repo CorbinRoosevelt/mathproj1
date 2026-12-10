@@ -406,23 +406,28 @@ External literature status is not upgraded by this atlas. The global perfect-cub
 
 ## 10. Second-pass connection: torsion-T primes, physical atoms, and Euclid factors
 
-The new note `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` joins three previously separate records:
-- the all-odd and two-odd Kummer-T exact-one prime allocation for (pmid N);
+The note TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md joins three previously separate records:
+- the all-odd and two-odd Kummer-T exact-one prime allocation for \(p\mid N\);
 - the six physical gcd atoms and the four-pattern 5-adic E1 trident;
-- the all-odd T identity (prod_i m_i(m_i+n_i)=w^2).
+- the all-odd T identity \(\prod_i m_i(m_i+n_i)=w^2\).
 
-For each odd (pmid N), the unique nonunit half-angle coordinate (t_i) and the sign of its valuation select a labelled factor
-[
-Delta_i^-=b_jb_k-a_ja_kquad	ext{or}quad
-Delta_i^+=b_jb_k+a_ja_k.
-]
-The physical six-atom decomposition determines the parity of the total valuation of (ABCD), but the atom exponent records only a minimum, not the residual excess parity. The missing incidence theorem is an explicit (p)-adic map from atom label and residual exponents to the half-angle index and sign. The apparent six-to-six match between physical atoms and signed pair factors is only a research prompt, not a bijection theorem.
+For each odd \(p\mid N\), the unique nonunit half-angle coordinate \(t_i\) and the sign of its valuation select a labelled factor
+\[
+\Delta_i^-=b_jb_k-a_ja_k\quad\text{or}\quad
+\Delta_i^+=b_jb_k+a_ja_k.
+\]
+The physical six-atom decomposition determines the parity of the total valuation of \(ABCD\), but the atom exponent records only a minimum, not the residual excess parity. The missing incidence theorem is an explicit \(p\)-adic map from atom label and residual exponents to the half-angle index and sign. The apparent six-to-six match between physical atoms and signed pair factors is only a research prompt, not a bijection theorem.
 
-In the all-odd T case, label the unique even numerator-leg triangle by (k=3). The two odd-numerator half-angle fractions are ((m_i-n_i)/(m_i+n_i)), while the even-numerator fraction is (n_3/m_3). Combining the exact denominator identity (H a_1a_2a_3=Nell^2) with M-15's Euclid-factor square gives
-[
+A useful refinement is now proved in the new crosswalk: the six atoms are exactly the six pairwise gcds of \(A,B,C,D\). If \(p\) belongs to \(\lambda=\gcd(L_r,L_s)\), then
+\[
+v_p(ABCD)=2v_p(\lambda)+|v_p(L_r)-v_p(L_s)|,
+\]
+so \(p\mid N\) precisely when the two physical valuations differ in parity. If \(p\) belongs to no atom, it divides at most one of the four lengths, and its single valuation decides membership in \(N\).
+
+In the all-odd T case, label the unique even numerator-leg triangle by \(k=3\). The two odd-numerator half-angle fractions are \((m_i-n_i)/(m_i+n_i)\), while the even-numerator fraction is \(n_3/m_3\). Combining the exact denominator identity \(H a_1a_2a_3=N\ell^2\) with M-15's Euclid-factor square gives
+\[
 [N]=[m_1(m_1-n_1)m_2(m_2-n_2)n_3(m_3+n_3)].
-]
+\]
 This is an equivalent coordinate expression, not a new obstruction. It identifies the complementary factors whose cross-triangle gcds should be compared with the six physical atoms.
 
-The prime 3 supplies a model local refinement: if (3mid N), the two unit half-angle coordinates have positive odd valuations of (1-t_j^2), exactly one equal to the absolute valuation of the exceptional coordinate and the other strictly larger. The note records the atom-to-index and 5-adic versions as open bridge questions.
-
+The prime 3 supplies a model local refinement: if \(3\mid N\), the two unit half-angle coordinates have positive odd valuations of \(1-t_j^2\), exactly one equal to the absolute valuation of the exceptional coordinate and the other strictly larger. The note records the atom-to-index and 5-adic versions as open bridge questions.
