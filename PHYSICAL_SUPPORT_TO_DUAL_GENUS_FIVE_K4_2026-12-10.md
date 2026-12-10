@@ -70,3 +70,6 @@ M-31 records the support-to-dual-edge map only when the corresponding sum-parity
 ## M-34 combined prime fingerprint
 The dual-edge map is now displayed together with the torsion index and exact valuation magnitude in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. The six potentially nonzero support strata form a permutation onto the six sum edges, while `u` and singleton `A/C` have no sum-edge state despite their nontrivial torsion valuation.
 
+## Divisor-pullback method from explicit 2-cover descent
+
+Hast's genus-two 2-cover descent paper (arXiv:2009.10313v4) gives explicit divisor pullbacks on genus-five Kummer hyperplane sections, e.g. pullbacks of Weierstrass divisors as divisors of evaluation functions divided by a coordinate function. This suggests a geometric way to construct the physical-atom-to-Kummer incidence matrix: first produce a rational map from a suitable genus-two quotient to the cuboid master fibre, then pull back the six atom/sum functions and compute their divisor orders. No such genus-two map has been established, so this is a concrete method lead rather than an existing dependency.
