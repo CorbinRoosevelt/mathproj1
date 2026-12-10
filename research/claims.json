@@ -629,6 +629,25 @@
         "SRC-YIYU",
         "SRC-YACHI"
       ]
+    },
+    {
+      "id": "M-01",
+      "statement": "The E1 common gcd factors as gcd(W1 U2,U1 V2)=gcd(U1,U2)·gcd(W1,V2), with coprime factors; every prime dividing gcd(W1,V2)=gcd(a²+b²,mn) is 1 mod 4.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard master-tuple parameters with coprime opposite-parity pairs (a,b) and (m,n)",
+      "evidence": "elementary gcd proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md; 1,442,000-case exact regression",
+      "source_files": [
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+        "verify_e1_gcd_factor_split.py"
+      ],
+      "gaps": [
+        "This refines the normalization gcd but does not contradict E1 or prove ξ²+η² nonsquare.",
+        "Need combine the cross-factor c with the four signed gcd factors and product-only support split."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
+      ]
     }
   ]
 }
