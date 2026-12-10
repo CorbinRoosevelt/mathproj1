@@ -1888,10 +1888,10 @@
     },
     {
       "id": "M-52",
-      "statement": "There is an exact 13-adic master-coordinate solution of all six cuboid Pythagorean equations with v_13(B)=v_13(F)=v_13(D)=1 and A,C,E,G 13-adic units for which rho_2=1 but theta_B(K/T)=6 mod 13. Thus neither the shared-D six-triangle equations nor their local Euclid/master parametrization force the proposed first-order identity theta_B(K/T)=1 or lambda_13=rho_2.",
+      "statement": "There are exact 13-adic master-coordinate solutions of all six cuboid Pythagorean equations on both q_B and q_C support strata for which the corresponding torsion sign is 1 but the residual orientation factor theta_i(K/T) is 6 mod 13. Thus neither shared-D geometry nor its local Euclid/master parametrization forces the proposed first-order identity theta_i(K/T)=1 or lambda_13=rho_i.",
       "status": "hand_proof_in_scope",
       "scope": "Local solution over Z_13 to the six Pythagorean equations, with q_B-type prime support; not a global integer cuboid or a global master-tuple point.",
-      "evidence": "Explicit Hensel roots C^2=2703, E^2=170, G^2=2872, D^2=2873; exact local Euclid parameters a=1,b=13/(E+1),m=1,n=C/53 with scales t1=2/(E+1),t2=2/53; direct verification of all six equations and master dictionary; direct Brahmagupta ratio W1W2/(V1V2)=4E/C=6 mod 13.",
+      "evidence": "Hensel roots C^2=2703, E^2=170, G^2=2872, D^2=2873; explicit q_B Euclid parameters a=1,b=13/(E+1),m=1,n=C/53 with scales t1=2/(E+1),t2=2/53; symmetric q_C example by exchanging the two Euclid pairs; direct verification of six equations and Brahmagupta ratio 4E/C=6 mod 13.",
       "depends_on": [
         "M-50",
         "M-51"
@@ -1901,9 +1901,9 @@
         "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md"
       ],
       "gaps": [
-        "The local point is not shown to lift to ordinary integer master parameters satisfying global positivity, parity, gcd, and integrality conditions.",
-        "It rules out only a local first-order consequence, not a stronger global or higher-order compatibility theorem.",
-        "No q_C symmetric local model or simultaneous global Gaussian-prime orientation theorem is supplied."
+        "The local points are not shown to lift to ordinary integer master parameters satisfying global positivity, parity, gcd, and integrality conditions.",
+        "They rule out only a local first-order consequence, not a stronger global or higher-order compatibility theorem.",
+        "No simultaneous global Gaussian-prime orientation theorem is supplied."
       ]
     }
   ]
