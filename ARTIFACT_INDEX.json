@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "e91fd914f1888f85d641e4e47901ecaa6bb792b0",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 90,
+  "count": 92,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -439,10 +439,38 @@
       "kind": "python_source"
     },
     {
+      "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
+      "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
+      "size_bytes": 9143,
+      "kind": "research_note",
+      "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
+    },
+    {
+      "path": "three_matching_normalizer_matrix_audit.py",
+      "blob_sha": "29341aff4b632ace7c3b49ff4bb8598313c8e8ce",
+      "size_bytes": 2206,
+      "kind": "verification_script",
+      "description": "Exact F2 row/rank audit and 729 pairwise-coprime prime-power checks for the three normalizers."
+    },
+    {
       "path": "three_triangle_gaussian_gluing_audit.py",
       "blob_sha": "675074b16ce57b11ab5d26af40d7588d8bd258d1",
       "size_bytes": 1999,
       "kind": "python_source"
+    },
+    {
+      "path": "three_triangle_torsion_star_audit.py",
+      "blob_sha": "8e23ce93c9fe9341117eead25db1d39d79914713",
+      "size_bytes": 2294,
+      "kind": "verification_script",
+      "description": "Finite valuation-pattern audit for the three-triangle torsion-index star code, including the M-82 q_B/q_C valuation hypotheses."
+    },
+    {
+      "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
+      "blob_sha": "64721e42751420e7c35c893a19a83851b9e30b42",
+      "size_bytes": 7203,
+      "kind": "research_note",
+      "description": "Prime-local star-code theorem: the unique torsion index selects one normalized leg in each of the three primitive matching triangles; the selected legs form a physical K4 vertex-star."
     },
     {
       "path": "torsion_sign_residue_character_audit.py",
@@ -539,20 +567,6 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
-    },
-    {
-      "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
-      "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
-      "size_bytes": 9143,
-      "kind": "research_note",
-      "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
-    },
-    {
-      "path": "three_matching_normalizer_matrix_audit.py",
-      "blob_sha": "29341aff4b632ace7c3b49ff4bb8598313c8e8ce",
-      "size_bytes": 2206,
-      "kind": "verification_script",
-      "description": "Exact F2 row/rank audit and 729 pairwise-coprime prime-power checks for the three normalizers."
     }
   ]
 }
