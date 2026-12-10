@@ -44,7 +44,7 @@
     },
     {
       "id": "G-03",
-      "statement": "E1: the primitive space-diagonal pair in every master tuple never has square sum.",
+      "statement": "E1: on every admissible Master-Hit satisfying the master square condition, the primitive pair for the additional space-diagonal square condition never has square sum.",
       "status": "conjecture",
       "scope": "all master tuples",
       "evidence": "Peschmann arXiv:2605.00573, Conjecture 4.14",
