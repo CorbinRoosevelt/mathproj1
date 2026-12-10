@@ -212,3 +212,8 @@ Asiryan's *Finiteness in Square Classes and Weighted Zero Density of Perfect Cub
 ## M-82 product-triangle valuation crosslink
 
 The q_B/q_C residual selector M-54 is the normalized hypotenuse-to-leg ratio in the first derived triangle (AD,BC,EF). M-82 proves that at p|q_Bq_C the E1 residual valuation pair is {0,2v_p(AD/K_A)} on equal-valuation strata, and both vanish on unequal strata, where K_A=uvq_Bq_C is the exact gcd of this derived triangle. In the all-odd rank-two T branch, p|N∩q_Bq_C forces v_p(D)=v_p(q_i), so p divides the primitive BC leg (not AD) and both E1 residual valuations are zero. This connects the congruent-number triangle, the q_B/q_C torsion-index theorem, and the E1 common-content layer. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+
+## M-82 full support map onto the first derived triangle
+
+M-82 combines the primitive normalization K_A=uvq_Bq_C with the M-23–M-25 torsion-index table. In the all-odd rank-two T branch, every odd p|N divides exactly one of AD/K_A and BC/K_A: the former exactly for t_1, the latter for t_2 or t_3. The q_B/q_C rows require the new M-82 consequence v_p(D)=v_p(q_i). Thus the first derived triangle carries the congruent-number prime support on one of its two legs, and the selected torsion index identifies the leg. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
