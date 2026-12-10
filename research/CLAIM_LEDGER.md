@@ -447,3 +447,6 @@ For \(R_{ij}=y_i/(d_i\tau)+y_j/(d_j\tau)\), the exact squareclass identity
 [R_{ij}]=\left[\frac{d_i+d_j}{2d_id_j\tau}\right]+[L_i]+[L_j]+[S_{ij}]
 \]
 expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer functions plus fixed classes. Substituting into the E_B half's Kummer vector yields an affine formula in the first three pairwise quotient vectors and the \(\Sigma\)-quotient vector, with offset depending only on \(U,V,W\). The stacked 15-by-6 five-factor matrix still has rank 5 and common all-six kernel. Thus the fifth factor supplies an explicit gluing relation but does not remove M-29's common twist. See FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md and its exhaustive audit.
+
+
+**M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.
