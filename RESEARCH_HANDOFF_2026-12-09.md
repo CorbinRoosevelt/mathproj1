@@ -1478,8 +1478,8 @@ Since \(g=d_0d_{++}\), the exact r-factorization becomes
 \]
 In particular
 \[
-\boxed{\frac{g}{\gcd(s,d_{++})}=d_0q_1\mid r,\qquad
-\left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid m/h.}
+\boxed{\frac{g}{\gcd(s,g_-)}=d_0q_1\mid r,\qquad
+\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.}
 \]
 Since \(d_0=d_{--}g_+\) and \(g_+=d_{+-}d_{-+}\), this also gives
 \[
