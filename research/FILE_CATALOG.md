@@ -389,3 +389,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — M-84; identifies the cuboid surface's geometric S4 action on four square-coordinate labels with the six K4 physical atom edges, and transports the action through M-22.
 - s4_atom_representation_audit.py — exact F2 audit of all 24 S4 permutations, the M-22 basis change, and group relations.
+
+- THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md also includes the full Zanardo–Zannier (1991) norm-one torus and split-prime/class-group framework, which predates the specialized 2023 Gaussian Pythagorean group paper.
