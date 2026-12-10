@@ -825,7 +825,7 @@
       ],
       "literature_assessment": {
         "novelty": "mostly_known; branch_refinements_potentially_new",
-        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment.",
+        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements.",
         "connection": "The broad congruent-number connection and rank condition are prior art. The atom-resolved gcd classes, quarter-character orientation, opposite-edge squareclass quotient, and translation into the all-odd rank-two Kummer-T branch are more specific interfaces; possible novelty only at this refinement level.",
         "confidence": "high for prior art; medium for refined interface",
         "caveats": [
