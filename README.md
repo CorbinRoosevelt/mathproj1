@@ -19,6 +19,7 @@ This repository is a research database, not a single linear proof. Its notes con
 ## Main mathematical routes
 
 - **Master tuple / E1:** [literature synthesis and gcd bridge](LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md) and [new exact E1 gcd factor split](MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md). E1 is a conjecture; the gcd split is proved but is not yet a contradiction.
+- **Cross-gcd trident / product-only valuations:** [three-orientation gcd structure and one-partial-coordinate theorem](CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md), with [exact Euler-brick census](cross_gcd_trident_census.py). This is a structural refinement, not an E1 proof.
 - **Product-only normal form:** [corrected support split](PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md) and [valuation synthesis](PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md). The correction note supersedes invalid claims in the earlier support-split note.
 - **Common-hypotenuse (p^2q) slice:** [seven exact orbit closures](AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md) reduce the external 22-orbit frontier to 15; this is a bounded factorization subcase, not a global result.
 - **Congruent-number curves:** [corrected Kummer reduction](RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md), [all-parity local audit](RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md), and [Asiryan fixed-N method audit](ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md).
