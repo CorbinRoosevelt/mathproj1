@@ -105,4 +105,4 @@ hypothetical cuboid with primitive body diagonal g=p^2 q
     -> [OPEN: 15 remaining orbits]
 ```
 
-The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` and checked by `verify_p2q_discriminant_obstructions.py`. This is only a (p^2q) factorization subcase; it neither proves all (p^2q) diagonals impossible nor excludes other body-diagonal factorizations. The immediate continuation is to analyze the 15 remaining discriminant classes, not to restart the already-closed 35-orbit census.
+The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` and checked by `verify_p2q_discriminant_obstructions.py`. This is only a p²q factorization subcase; it neither proves all (p^2q) diagonals impossible nor excludes other body-diagonal factorizations. The immediate continuation is to analyze the 15 remaining discriminant classes, not to restart the already-closed 35-orbit census.
