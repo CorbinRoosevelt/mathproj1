@@ -15,6 +15,7 @@ There are several independent reductions, but none currently closes the global p
 3. **Congruent-number route — powerful global finiteness and rank constraints.** Asiryan proves rank at least two for the three points attached to a cuboid and finiteness for every fixed squarefree invariant \(N\). This does not bound \(N\), prove any fixed-\(N\) fiber empty, or settle rank three by the rank-two Kummer method.
 4. **Conditional abc/Vojta route.** The user-authorized conjectures yield conditional inequalities and a Vojta non-density reduction to curves on a K3-related double cover. The exceptional curves are not classified, so this is not a finiteness or nonexistence proof.
 5. **Sharipov polynomial route.** The first two intermediate irreducibility conjectures have substantial proofs; the third remains open with many factorization patterns excluded. This is complementary, not yet a complete cuboid exclusion.
+6. **Common-hypotenuse (p^2q) slice — new bounded refinement.** The AMRAL seven-state reduction lists 22 open conjugation-orbits for body diagonal (g=p^2q). A new exact discriminant argument in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` closes seven, leaving 15. This is a genuine subcase reduction, not a proof that all (p^2q) diagonals are impossible.
 
 ## Recommended priority
 
@@ -46,6 +47,7 @@ There are several independent reductions, but none currently closes the global p
 | Vojta double-cover application | Conditional geometric reduction | Low-genus exceptional curves remain |
 | Two isolated fibers (80,33), (94,93) | Proof notes and computational transcripts in repo | No global exhaustion; evidence tree is incomplete |
 | Sharipov third-polynomial sieve | Exact finite computation | Necessary filter only; no global root exclusion |
+| AMRAL (p^2q) seven-state frontier | New hand proof + exact SymPy checks | Seven of 22 open orbits closed; 15 remain; only this factorization slice |
 
 ## Critical corrections and supersessions
 
