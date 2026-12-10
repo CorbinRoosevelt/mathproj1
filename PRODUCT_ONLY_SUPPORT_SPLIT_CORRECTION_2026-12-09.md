@@ -259,18 +259,32 @@ x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad A=guv,
 \]
 with \(u=U_1/g\), \(v=U_2/g\), \(\gcd(u,v)=1\), and \(A=rs\).
 
-The one-coordinate part \(h_1\) has a more precise placement in \(guv\):
+The one-coordinate part \(h_1\) has the precise placement
 \[
 \boxed{h_1=h_{1,x}h_{1,y}h_{1,z},\quad
 h_{1,x}=\gcd(h_1,v),\quad h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid g.}
 \]
-The three factors are pairwise coprime. For a prime p dividing exactly x, the valuation comparison with \(A=guv\) and \(x=v(a-b)^2\) gives \(v_p(h_1)=v_p(v)\); symmetrically, for a prime dividing exactly y, \(v_p(h_1)=v_p(u)\). For a prime dividing exactly z, \(p\nmid u v\), so \(p\mid g\); moreover the p-adic valuations of \(a+b\) and \(m_0+n\) are equal, and \(v_p(h_1)\le v_p(g)\). This proves the displayed placement.
+The three factors are pairwise coprime. Here \(h_{1,x}\) is supported on primes dividing x only, \(h_{1,y}\) on primes dividing y only, and \(h_{1,z}\) on primes dividing z only.
 
-Consequently \(h_1\mid guv\), and the identity \(A=rs=guv\), together with \(s=h_1s_0\), gives the corrected exact relation
+**For p dividing x only.** Since \(x(E+B)=A^2\), p divides A. Since p does not divide y, it does not divide u or \(m_0-n\).
+- If \(p\nmid v\), then \(p\mid a-b\). As \(p\nmid u\), it follows that \(p\mid g\); and since \(p\nmid m_0-n\), one has \(p\mid m_0+n\). The valuations of \(a-b\) and \(m_0+n\) must then be equal (because \(p\nmid v\)), say \(\alpha\). Thus \(v_p(x)=2\alpha\), \(v_p(A)=\alpha\). The one-coordinate valuation table forces \(v_p(\kappa)=0\), so \(v_p(h_1)=0=v_p(v)\).
+- If \(p\mid v\) but \(p\nmid g\), then \(p\nmid U_1\), \(p\mid m_0+n\), and \(v_p(x)=v_p(A)=v_p(v)\). The one-coordinate table gives \(v_p(h_1)=v_p(m)=v_p(v)\).
+- If \(p\mid v\) and \(p\mid g\), then p divides \(U_1,U_2\), while \(p\nmid m_0-n\). If p divides \(a-b\), put \(\alpha=v_p(a-b)\), \(\gamma=v_p(m_0+n)\). The unit condition on u gives \(\alpha\le\gamma\), and
+  \[
+  v_p(x)=\alpha+\gamma,\quad v_p(A)=\gamma,\quad v_p(v)=\gamma-\alpha.
+  \]
+  The one-coordinate table forces \(v_p(\kappa)=\gamma-\alpha\), hence \(v_p(h_1)=v_p(v)\). If p divides \(a+b\) instead, the same calculation gives \(v_p(x)=\gamma-\alpha\), \(v_p(A)=\gamma\), and the table forces \(v_p(h_1)=\gamma-\alpha=v_p(v)\).
+Thus \(v_p(h_1)=v_p(v)\) at every x-only prime.
+
+**For p dividing y only.** The symmetric argument, using \(y(F+C)=A^2\) and \(y=u(m_0-n)^2\), gives \(v_p(h_1)=v_p(u)\).
+
+**For p dividing z only.** Since \(z(D+G)=A^2\), p divides A. As p divides neither x nor y, it divides neither u nor v, so it must divide g. It divides U1 and U2 but neither a-b nor \(m_0-n\), hence it divides a+b and \(m_0+n\). The valuations of these two sums are equal to \(v_p(g)\). The one-coordinate valuation table then gives \(v_p(h_1)\le v_p(g)\).
+
+This proves the displayed factorization and, in particular, \(h_1\mid guv\). Since \(A=rs=guv\) and \(s=h_1s_0\), we obtain the corrected exact relation
 \[
 \boxed{r s_0=\frac{guv}{h_1}.}
 \]
-This is the appropriate replacement for the old relation \(r=(g/s)uv\), which relied on the invalid assumption \(h_1=1\).
+This replaces the old relation \(r=(g/s)uv\), which relied on the invalid assumption \(h_1=1\).
 
 ## 7. Research status
 
