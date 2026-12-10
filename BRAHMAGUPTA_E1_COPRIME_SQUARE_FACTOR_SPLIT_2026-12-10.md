@@ -158,3 +158,14 @@ For the two M-38 Master-Hits, H=1 and the q_A prime 5 is placed on the side pred
 | (72,23,94,39) | −1 | G_+ on R | 5⁶·7²·109 | 19²·41·2357 |
 
 In each case the q_A prime is square-extracted on the side selected by the sign, while the opposite side still contains odd-exponent factors. This illustrates exactly what remains to be proved: the sign allocation is consistent, but the two residual coprime factors are not both squares on these Master-Hits.
+
+
+## 7. M-53: Gaussian composition interpretation of q_B/q_C
+
+Take the two input coordinate pairs in Wongpradit–Sangwisut Lemma 10 to be (P_+,Q_+) and (P_-,Q_-), whose sum-of-squares norms are R and L. The prime-power extension gives the two cross-coordinate alternatives
+\[
+(U_1W_2,V_1U_2)\quad\text{or}\quad(W_1U_2,U_1V_2)
+\]
+modulo p^h, where h=v_p(q_Bq_C). q_B primes select the first pair, q_C primes the second. These are the coordinate pairs of the two Gaussian compositions Z_B=(P_++iQ_+)(P_--iQ_-) and Z_C=(P_++iQ_+)(P_-+iQ_-), both of norm f_1=RL.
+
+This identifies the literature's conjugate/direct composition bit with the exact q_B/q_C allocation between the two E1-norm Gaussian representations. It does not imply extra cancellation in either R or L; the residual leading-unit ratio lambda_p remains separate. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
