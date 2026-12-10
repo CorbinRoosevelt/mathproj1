@@ -275,8 +275,8 @@
     },
     {
       "path": "FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md",
-      "blob_sha": "110213daaa9d9cc1447d80a4282780508ea69904",
-      "size_bytes": 10918,
+      "blob_sha": "ee8fd90726f3762ad233b46c04d79460f6d6477c",
+      "size_bytes": 11148,
       "category": "research_note"
     },
     {
@@ -797,8 +797,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "3f5b0cfe592e885d4e5e5db7cdcd21580c9949e5",
-      "size_bytes": 94851,
+      "blob_sha": "ee1d596d8fdc2944478942800d12b15d8ddf6630",
+      "size_bytes": 95045,
       "category": "structured_data"
     },
     {
