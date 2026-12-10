@@ -357,6 +357,27 @@ Because the six atoms are pairwise coprime, these are disjoint support unions. T
 
 **Action:** compute the squarefree kernels of the six atoms in the local master-tuple normal form, then translate the three character products into the odd-index Kummer table. Test whether any primitive rank-two relation forces a forbidden equality among these three classes.
 
+### Pattern J: the derived-triangle gcds are the Beauville character products
+
+For a primitive cuboid with odd edge \(A\), even edges \(B,C\), face diagonals \(E,F,G\), and space diagonal \(D\), let
+\[
+u=(A,C),\ v=(A,B),\ e=(B,C),\quad
+q_A=(A,G),\ q_B=(B,F),\ q_C=(C,E).
+\]
+The exact gcds of the three derived-triangle leg pairs are
+\[
+\gcd(AD,BC)=uvq_Bq_C,\quad
+\gcd(BD,AC)=veq_Aq_C,\quad
+\gcd(CD,AB)=ueq_Aq_B.
+\]
+Thus the three gcd classes in yachi's Beauville-character results are not merely abstract four-atom products: they are exactly the gcds of the leg pairs in the derived right triangles \((AD,BC,EF)\), \((BD,AC,EG)\), \((CD,AB,FG)\). This is proved prime-by-prime in DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md.
+
+The same yachi project proves in QuarterCharacters.lean that for each derived triangle, its leg gcd \(K\) times a four-factor shifted-sum product \(W\), or twice that product, is a square. For the odd-edge orientation \(K_AW_A\) is necessarily a square. In the two even-edge orientations the 2-adic branch is determined exactly by comparing \(v_2(B)\) and \(v_2(C)\): the orientation with smaller/equal 2-adic edge valuation gives \(K_iW_i\) square; the orientation with larger valuation gives \(2K_iW_i\) square. If the two valuations tie, all three products are squares.
+
+This is a useful synchronization of the master-trident and Stoll–Testa/Beauville/Gaussian descriptions. It is not a new nonexistence obstruction. The component results already exist in yachi's formalization; the novelty claim is limited to the explicit gcd crosswalk and 2-adic branch allocation, and remains provisional pending a wider search.
+
+A second important borrowed result is yachi's Contradiction.lean: for every modulus \(m>0\), the positive triple \((m,3,4)\) satisfies all four cuboid equations modulo \(m\), because it reduces to the degenerate box \((0,3,4)\). Therefore no single-modulus congruence obstruction can prove nonexistence. The repository's modulo-125 crosswalk is still useful for organizing Plick's alternatives, but it cannot by itself close a branch.
+
 ## 3. What not to do
 
 - Do not treat any of the finite searches (\(g\le10^{12}\), odd edge \(\le10^9\), 499 integer Saunderson parameters, 91 or 2,040 master fibers) as a global theorem.
@@ -377,4 +398,4 @@ Because the six atoms are pairwise coprime, these are disjoint support unions. T
 
 ## 5. Source registry and evidence discipline
 
-All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 36 records and the claim database has 52 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
+All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 36 records and the claim database has 53 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
