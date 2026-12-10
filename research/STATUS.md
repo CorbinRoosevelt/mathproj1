@@ -511,3 +511,8 @@ Added COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md and coupled_six_
 ## M-85: cross-triangle Euclid-factor compensation (2026-12-10)
 
 The all-odd rank-two Kummer-T exact-one allocation is now combined factor-by-factor with the global diagonal-sum square C_1C_2C_3=W^2. For p|N with unique nonunit t_i, v_p(C_i)=max(0,-v_p(t_i)); for each unit t_j, v_p(C_j) is zero when t_j=+1 mod p and is the positive odd value v_p(1+t_j) when t_j=-1 mod p. Hence the two other C-factor parities sum to 1 exactly when the selected t_i has negative valuation. On q_A, M-42 identifies this parity with p|G_+. The result adds a global cross-triangle factor location, but does not constrain all six Gaussian orientations or eliminate the T branch. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
+
+
+## M-86: weighted-star to Euclid-factor incidence (2026-12-10)
+
+The local factor-identification step left open by M-85 is now complete. For every odd p|N in the all-odd rank-two T branch, M-83 gives the unique p-divisible leg in each matching triangle; M-25 identifies the selected t_i triangle; and the sign of the selected valuation or residue sign of a unit t_j identifies the exact Euclid factor m_i, n_i, m_i-n_i, or m_i+n_i carrying p. This closes the local leg-to-factor dictionary. The remaining global problem is simultaneous compatibility across all primes with the six Gaussian coordinate equations and both E1 coprime-square conditions. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
