@@ -94,3 +94,8 @@ For every theorem-like claim record: exact statement; object/model; hypotheses; 
 ## 8. Migration policy
 
 Do not physically reorganize the flat root yet. First build and audit a complete path-to-category manifest, add redirect/stub files for old paths if moves become necessary, and test every Markdown link. The conceptual structure above already improves discoverability without risking data loss.
+
+
+## 9. Graph layer for the six-atom incidence model
+
+The physical lengths (A,B,C,D) form the vertices of (K_4); the six pairwise gcd atoms form its edges. Use the graph language consistently: (M) is the binary vertex-edge incidence matrix, (ker M) is the cycle space, (operatorname{row}(M)) is the cut space, the derived-triangle character rows are cuts, the product-only selector is the star at (A), and the E1 (q_B/q_C) selectors observe edges of the residual triangle (BCD). For each prime, retain both its edge/vertex support and its valuation weights; (N)-membership is the parity of the weight gap across an atom edge. The proposed map from this weighted graph state to the Kummer-T exceptional coordinate/sign remains an open research problem.
