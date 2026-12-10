@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "e079f558efda9b4e2468e3875c76ae18776ffd0a",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 54,
+  "count": 55,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -329,6 +329,12 @@
       "size_bytes": 943,
       "kind": "verification_script",
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "s3_equivariant_atom_decoder_audit.py",
+      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
+      "size_bytes": 2827,
+      "kind": "python_source"
     }
   ]
 }
