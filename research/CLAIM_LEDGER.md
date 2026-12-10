@@ -435,3 +435,6 @@ On the smooth genus-five curve \(y_i^2=\tau^2+d_i^2\) with distinct nonzero \(d_
 ### M-90 — explicit half on the complementary fifth elliptic factor
 
 The triple-product genus-two quotient has a complementary elliptic quotient \(\mathcal E_B\). The genus-five point induces \(P_B=(\tau^{-2},y_Uy_Vy_W/\tau^3)\), whose three split-cubic Kummer factors are squares. Applying the generic split-cubic halving formula gives an explicit rational half \(Q_B\). Its Kummer coordinates are pairwise products of the weighted sums \(r_U+r_V,r_U+r_W,r_V+r_W\), and the corresponding physical weighted sums satisfy two square-product difference identities and one exceptional \((V^2-U^2)B^2\) product. This gives a correlated five-point/five-half package, not a definition or proof of the paper's full-five descent. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md and its audit.
+
+
+**M-90 local corollary.** For odd p dividing V^2-U^2, gcd(U,V)=1 and W^2=U^2+V^2 imply W^2≡2U^2 (mod p), so (2/p)=1 and p≡1 or 7 (mod 8). The 1 mod 8 channel splits in Q(i); the 7 mod 8 channel is inert in Q(i). This is a parameter-prime restriction, not a claim that p|N.
