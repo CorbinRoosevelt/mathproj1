@@ -176,3 +176,8 @@ See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNT
 ## All-odd T physical-prime support crosslink (M-25)
 
 M-25 shows that every odd prime \(p\mid N\) must divide at least one of \(A,B,C\), since a prime supported only on the space diagonal \(D\) would make all three torsion parameters nonunits. Thus \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). The master-tuple/E1 translation of this physical support condition is an open cross-program task; no formula in the master variables is asserted here.
+
+
+## T-branch prime partition crosslink (M-25)
+
+In the all-odd rank-two T branch, the odd squarefree invariant splits into pairwise-coprime factors \(N_1N_2N_3=N_{\rm odd}\), with \(N_1\mid A,N_2\mid B,N_3\mid C\), where \(p\mid N_i\) exactly when \(t_i\) is the unique nonunit at \(p\). Translating this edge-supported prime partition into the master-tuple and E1 variables is a new concrete target; no such parameter formula is claimed here.
