@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "70131a23308d9d47825892727b5c812195181f0a",
-  "count": 124,
+  "snapshot_commit": "80f6c91eff2109f97c896cb8f859bec4be99a801",
+  "count": 125,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -109,6 +109,12 @@
       "path": "ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md",
       "blob_sha": "52a9139dbe78ed99e5921177268cf54f23639e3c",
       "size_bytes": 4516,
+      "category": "research_note"
+    },
+    {
+      "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
+      "blob_sha": "13ae14e638b162dcce15748c30c75fa37fed47de",
+      "size_bytes": 7555,
       "category": "research_note"
     },
     {
@@ -467,8 +473,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "f8198082db9fd75f3dbc1b2af36cc8dd6f53abd3",
-      "size_bytes": 6054,
+      "blob_sha": "3e1b97d76d48fe2f14042423011c89159ddf7e80",
+      "size_bytes": 6243,
       "category": "governance"
     },
     {
@@ -485,8 +491,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "b28bf3d7d24635468cc6fedf1aea1510a0e99c78",
-      "size_bytes": 32223,
+      "blob_sha": "f7c7d4678a633c2912c35a8e5c730c8eddab24e3",
+      "size_bytes": 33827,
       "category": "research_note"
     },
     {
@@ -509,14 +515,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "7aa40f0cc3e2910798f9d5179ceb112ff08ce7cb",
-      "size_bytes": 20327,
+      "blob_sha": "020f22cb1c63a70ed163e5d7110cdc5bb1c52746",
+      "size_bytes": 20836,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "45ac840f958bd6895c5d9eefff8320ea64768bec",
-      "size_bytes": 47603,
+      "blob_sha": "9f37521e5a1b07caf21df67ee3465fe6aa254c1c",
+      "size_bytes": 48954,
       "category": "structured_data"
     },
     {
@@ -527,14 +533,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "37d77bc762be0eaf9793a0474cb48f45492a9e24",
-      "size_bytes": 19166,
+      "blob_sha": "7799f3ae37ca8d116342b9122751dd6d54ba1813",
+      "size_bytes": 19973,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "664feb4b3f81bef41e95b9701f61c47ac3e3ed24",
-      "size_bytes": 16926,
+      "blob_sha": "06fa140b6aa094de7aa5d7369c07648105c47fbe",
+      "size_bytes": 17140,
       "category": "governance"
     },
     {
@@ -545,8 +551,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "951030e28c28b5501527ddf4ac29c80c188c294f",
-      "size_bytes": 20782,
+      "blob_sha": "fe886b54afab0621adb96b630ab0f08cb0ab5ea3",
+      "size_bytes": 21646,
       "category": "governance"
     },
     {
