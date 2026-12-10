@@ -162,3 +162,8 @@ M-22 sharpens M-21: all six atom parities can be recovered from a minimal six-sc
 ## New exact torsion/atom bridge (2026-12-10)
 
 Added `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` (M-23). The identities (EF+BC)(EF−BC)=A²D² and cyclic analogues give rationalized formulas for t_i, exact sum/difference valuation balances, and the necessary implication v_p(t_i)≠0 ⇒ p divides the corresponding endpoint pair (A,D), (B,D), or (C,D). For rank-two Kummer-T branches, this narrows the possible index from the physical atom: u excludes index 2, v excludes 3, e excludes 1; q-atoms do not distinguish indices. This is not a complete atom-to-index map or a global obstruction. Next: resolve valuations of the sum/difference factors in each atom stratum, especially at p=3 and p=5.
+
+
+## Ordinary-edge atom to torsion-index theorem (M-24)
+
+A new exact weighted refinement resolves the torsion index for every odd p|N in the three atoms u=(A,C), v=(A,B), e=(B,C): compare the two endpoint valuations; the larger endpoint selects t1, t2, or t3 according as it is A, B, or C. The proof handles possible cancellation in the denominator of the selected parameter, and cyclic symmetry gives all three atoms. In the all-odd rank-two Kummer-T branch, the existing exact-one allocation theorem then identifies this as the unique nonunit coordinate. The three diagonal atoms q_A,q_B,q_C and D-only/no-atom primes remain unresolved. See `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md`; this is not a global obstruction.
