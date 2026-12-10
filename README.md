@@ -29,6 +29,8 @@ This repository is a research database, not a single linear proof. Its notes con
 13. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
 14. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
 
+- [Genus-five elliptic-half Kummer sum matrix](GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md) — exact Kummer images of the three pairwise elliptic halves, exposing a second K4 on six physical sums.
+
 ## Main mathematical routes
 
 - **Master tuple / E1:** [literature synthesis and gcd bridge](LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md) and [new exact E1 gcd factor split](MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md). E1 is a conjecture; the gcd split is proved but is not yet a contradiction.
