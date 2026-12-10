@@ -34,7 +34,7 @@ The earlier support and torsion theorems give:
 3. **Second-K4 parity (M-28/M-34):** in edge order (BE,BG,BD,EG,ED,GD),
    \[
    s_p=(0,0,0,0,0,\epsilon),\qquad
-   \epsilon=\min(a,d)\bmod2.
+   \epsilon=\min(\alpha,\delta)\bmod2.
    \]
    The four-quotient Kummer observations are K(s_p). By M-46, they recover s_p uniquely among the seven admissible states. If epsilon=0 the Kummer output is zero; if epsilon=1 it is the unique GD one-edge state.
 4. **Signed orientation (M-35):**
@@ -44,7 +44,7 @@ The earlier support and torsion theorems give:
    v_p(t_1)=
    \begin{cases}
    +(\alpha+\delta),&\rho_1=+1,\\
-   -(a+d),&\rho_1=-1.
+   -(\alpha+\delta),&\rho_1=-1.
    \end{cases}
    \]
 5. **Gaussian channel (M-41/M-42):**
