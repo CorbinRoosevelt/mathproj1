@@ -83,6 +83,30 @@ Then D_i,S_i are positive integers and
 D_iS_i=(b_jb_k)^2-(a_ja_k)^2<(b_jb_k)^2.
 \]
 
+The local allocation theorem immediately gives a stronger denominator-height bound than the D_iS_i divisibility alone.
+
+**Theorem.**
+\[
+\boxed{N\mid\prod_{i=1}^3a_ib_i
+=H a_1a_2a_3=qH^2.}
+\]
+Moreover, the compatibility equation implies
+\[
+\boxed{H^2>3\sqrt3\,N.}
+\]
+
+**Proof.** For each prime p dividing N, exactly one valuation v_p(t_i) is nonzero. If it is positive, p divides the reduced numerator a_i; if it is negative, p divides the reduced denominator b_i. Thus every prime dividing the squarefree integer N divides the integer product \(\prod_i a_ib_i\), proving the divisibility.
+
+Since \(H=b_1b_2b_3\) and \(q=t_1t_2t_3\), this product is \(H a_1a_2a_3=qH^2\). Put \(u=t_1t_2\), \(v=t_1t_3\), and \(w=t_2t_3\). Then u+v+w=1 and uvw=q^2. AM-GM gives
+\[
+q^2=uvw\le\frac1{27}.
+\]
+Equality would force u=v=w=1/3 and hence t_1=t_2=t_3=1/\sqrt3, impossible for rational t_i. Therefore \(q<1/(3\sqrt3)\). As N is a positive divisor of qH^2, we have
+\[
+N\le qH^2<\frac{H^2}{3\sqrt3},
+\]
+which is equivalent to \(H^2>3\sqrt3 N\). \(\square\)
+
 **Theorem.** In the all-odd Kummer-T branch,
 \[
 N\mid\prod_{i=1}^3D_iS_i
