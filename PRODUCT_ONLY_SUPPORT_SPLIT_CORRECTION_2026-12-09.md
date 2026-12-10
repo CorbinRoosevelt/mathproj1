@@ -402,3 +402,8 @@ This is not a contradiction to the existence of a perfect cuboid. The next prima
 ## 8. Local exponent regression
 
 A deterministic companion script, product_only_support_split_local_regression.py, checks the one-coordinate table, the \(d_{--},d_{+-},d_{-+},d_{++}\) local exponent cases, and the \(q_1=\gcd(r,d_{++})\) complementary-gcd exponent identity over small positive exponent ranges. The same assertions were executed in Python and passed. This is a regression guard against transcription or case-splitting errors, not a proof; the prime-by-prime arguments above are the proof.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md is the subsequent valuation consequence; CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md supplies physical gcd meanings of partial coordinates; ATOM_VISIBILITY_MATRIX_2026-12-09.md identifies the exact F2 information carried by those selectors. Preserve the explicit withdrawals here; do not revive claims from PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md that this correction supersedes.
