@@ -414,3 +414,8 @@ The note PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves, for a hyp
 (EF)^2=(BC)^2+(AD)^2,\qquad \gcd(BC,AD,EF)=uvq_Bq_C=uvH,
 \]
 where H=gcd(R,L)=q_Bq_C is the M-79 E1 common content. Dividing by uvH gives a primitive Pythagorean triple. This makes precise a previously distributed distinction: ordinary-edge atoms u,v normalize the product triangle but are absent from H; diagonal atoms q_B,q_C occur in both normalizers. On either equal-valuation q_B/q_C stratum, M-54's lambda_p is the same primitive-triangle slope EF/BC and obeys lambda_p^2-1=delta_p^2. This is a cross-family corollary; it does not determine lambda or imply E1.
+
+
+## 0.3 Three perfect matchings and the derived-triangle normalizer matrix
+
+The six atoms are the six edges of the physical K4. The three derived triangles use the three perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\) as their leg pairs; their gcd normalizers are the complementary four-cycles \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\). Their pairwise gcds recover the omitted third matchings: \(\gcd(K_A,K_B)=vq_C\), \(\gcd(K_A,K_C)=uq_B\), \(\gcd(K_B,K_C)=eq_A\). At parity level the rows are \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\), so they add zero rank to the physical incidence system. This gives a compact incidence bridge from M-76/M-77 to the dual genus-five Kummer K4 (M-31) and the E1 visibility layers (M-79/M-82); it is not an extra arithmetic obstruction. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
