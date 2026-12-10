@@ -110,3 +110,8 @@ No absolute novelty or priority claim is made. The split-prime implication is el
 - GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 missing signed coordinate.
 - MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md — M-22 six-atom reconstruction.
 - E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md — unique 5-adic atom support.
+
+
+## M-44 E1 square-side completion
+
+M-43's split-prime support is compatible with M-44's exact E1 decomposition: q_A primes split in Z[i] and the torsion/Gaussian sign assigns their square-extracted gcd channel to R or L; q_Bq_C is the exact common content of those two factors. The full coprime square criterion is in BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
