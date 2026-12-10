@@ -311,4 +311,4 @@ On the equal-valuation q_B and q_C strata, the residual Brahmagupta leading-unit
 
 ## M-52 — 13-adic q_B orientation countermodel (2026-12-10)
 
-An exact \(\mathbb Z_{13}\)-solution of all six Pythagorean equations lifts to the full local Euclid/master parametrization and has q_B-type support, \(\rho_2=1\), and \(\theta_B(K/T)=6\pmod {13}\). Thus neither shared-D geometry nor its local master parametrization forces the proposed first-order identity. This is not a global integer cuboid or a counterexample to a stronger global theorem. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
+Exact \(\mathbb Z_{13}\)-solutions of all six Pythagorean equations lift to the local Euclid/master parametrization on both q_B and q_C support strata. In each case the corresponding torsion sign is 1 while the residual factor is 6 mod 13. Thus neither shared-D geometry nor its local master parametrization forces the proposed first-order identity. These are not global integer cuboids. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
