@@ -97,3 +97,6 @@ See correction note §6 and handoff §65. This is the corrected replacement for 
 
 
 The trimmed residual denominator has the clean form \(s^\sharp=\gcd(s,g_-)=\gcd(s,d_{++})\). The quotient \(g/\gcd(s,g_-)\) divides \(r\), and its square divides \(m/h\); in particular \(g_+\mid r\). Full proof is in correction note §6 and handoff §65.
+
+
+The split is sharper: \(g_+\mid r\) and \(g_-/\gcd(s,g_-)\mid r/g_+\). Thus the residual part of Peschmann's \(g_-\) after removing its overlap with s is forced into the remaining r-factor.
