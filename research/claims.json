@@ -1222,6 +1222,37 @@
           "Keep the geometric theorem separate from the T-branch torsion interpretation."
         ]
       }
+    },
+    {
+      "id": "M-84",
+      "statement": "The four square-coordinate labels (A²,B²,C²,-D²) on the cuboid surface have six pair-sum forms indexed by the six edges of K4, matching the six physical gcd-atom labels (u,v,e,q_A,q_B,q_C). The S4 permutation action on the four square-vertices therefore induces the natural six-edge permutation representation. In M-22 observation coordinates y=Mx, this action is T_sigma=M P_sigma M^{-1} over F2; the first three star-incidence observation coordinates form an invariant block.",
+      "status": "hand_proof_in_scope",
+      "scope": "Formal K4 edge-label and F2 representation crosswalk between the cuboid surface's geometric S4 action and the M-22 six-atom observation coordinates. No claim that geometric automorphisms preserve positive integer cuboids.",
+      "evidence": "Exact pair-sum identities from the cuboid equations; explicit M-22 change-of-basis matrix; exhaustive audit of all 24 S4 permutations and representation law in s4_atom_representation_audit.py.",
+      "source_files": [
+        "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
+        "s4_atom_representation_audit.py",
+        "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+        "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md"
+      ],
+      "source_ids": [
+        "SRC-ST"
+      ],
+      "gaps": [
+        "The geometric S4 action need not preserve the positive-real locus, integral lattice, or primitive cuboid normalization.",
+        "No divisor-class map from physical gcd atoms to the Picard lattice has been constructed.",
+        "No global cuboid obstruction or external novelty claim follows."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_coordinate_synthesis_external_priority_unchecked",
+        "prior_art": "Stoll-Testa determine the cuboid surface's geometric automorphism group with quotient S4 acting on four square-coordinate labels. The repository already has a K4 atom graph and the M-22 observation matrix. M-84 identifies the six pair-sum forms with K4 edges and transports the S4 action into the M-22 basis.",
+        "connection": "The cut/star observations in M-22 and the weighted star in M-83 are the vertex-incidence part of the same K4 edge representation; the remaining M-22 selectors complete a basis.",
+        "confidence": "high",
+        "caveats": [
+          "Only the formal geometric edge-label action is used; do not infer an arithmetic symmetry on positive integer cuboids.",
+          "The script is a finite audit of the 24-element group action; the universal identity is the change-of-basis formula."
+        ]
+      }
     }
   ],
   "consolidation": {
