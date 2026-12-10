@@ -1,104 +1,143 @@
-# M-theorem consolidation and lossless argument map
+# M-theorem consolidation: seven overarching theorem families
 
 **Date:** 2026-12-10  
-**Branch:** `research/internet-update-2026-12-09`
+**Branch:** `research/internet-update-2026-12-09`  
+**Active M-claims:** 7 (M-75–M-81)  
+**Preservation:** all 54 original component claims and both intermediate family layers are archived.
 
-## Result
+## Executive result
 
-The active M-claim registry is consolidated from **54 component claims to 12 theorem-family claims** (M-55–M-66). This is a logical packaging and dependency clarification, not twelve new independent discoveries. The old M-01–M-54 records are preserved verbatim in `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`. Every old ID is assigned exactly once below; all source notes and audit scripts remain untouched.
+A three-stage consolidation has reduced the active M-claim count from **54 to 7** (an 87% reduction), without deleting any original claim record, proof note, or audit script.
 
-## 1. Exact legacy-to-family map
+- Original component claims M-01–M-54: verbatim archive at `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`.
+- First-pass theorem families M-55–M-66: verbatim registry snapshot at `archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json`.
+- Second-pass theorem families M-67–M-74: verbatim registry snapshot at `archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json`.
+- The active registry is `research/claims.json`; every old ID is mapped transitively to exactly one active family below.
 
-| Active ID | Consolidated family | Legacy component IDs |
-|---|---|---|
-| M-55 | Master-tuple gcd, 2-adic, and cross-normalization structure | M-01, M-02, M-03, M-04, M-05 |
-| M-56 | Six-atom physical support and squarefree-invariant theorem | M-06, M-07, M-08, M-09, M-14, M-18, M-43 |
-| M-57 | Three derived triangles and congruent-number squareclass package | M-10, M-12, M-13, M-15, M-17, M-20 |
-| M-58 | F2 incidence, observability, and minimal atom reconstruction theorem | M-16, M-19, M-21, M-22 |
-| M-59 | Odd-prime torsion support, index, magnitude, and sign theorem | M-23, M-24, M-25, M-32, M-35, M-36, M-37, M-38 |
-| M-60 | Genus-five four-quotient Kummer graph theorem | M-26, M-27, M-28, M-29, M-30, M-31, M-34, M-46 |
-| M-61 | Three/six Gaussian triangle normalization and side-gluing theorem | M-39, M-40, M-50 |
-| M-62 | Signed Gaussian channels and physical-atom-to-E1 allocation theorem | M-41, M-42, M-47, M-49 |
-| M-63 | E1 Brahmagupta common-content and coprime-square descent theorem | M-44, M-45, M-48, M-53 |
-| M-64 | q_B/q_C residual orientation and local compatibility theorem | M-51, M-52, M-54 |
-| M-65 | External edge prime-factor lower bound | M-11 |
-| M-66 | Gaussian Picard lattice and orbifold-volume consistency check | M-33 |
+This is consolidation of logical structure and evidence, not a claim that seven new independent theorems have been proved.
 
-Coverage audit: 54 legacy IDs assigned; 0 missing; 0 duplicate assignments. The archive retains each original statement, status, scope, evidence, dependencies, source files, and gaps.
+## 1. Active theorem families and transitive component map
 
-## 2. The common structure discovered
+| Active ID | Overarching theorem family | Intermediate family IDs | Original component IDs |
+|---|---|---|---|
+| M-75 | Physical atom / master-tuple support and normalization | M-67 | M-01–M-09, M-14, M-18, M-43 |
+| M-76 | Derived-triangle congruent-number and squareclass theorem | M-68 | M-10, M-12, M-13, M-15, M-17, M-20 |
+| M-77 | F2 incidence and minimal six-observation decoder | M-69 | M-16, M-19, M-21, M-22 |
+| M-78 | Unified odd-prime torsion / genus-five Kummer local fingerprint | M-70 | M-23–M-32, M-34–M-38, M-46 |
+| M-79 | Gaussian triangle network and E1 square-factor architecture | M-71, M-72 | M-39–M-42, M-44–M-45, M-47–M-54 |
+| M-80 | External edge prime-factor lower bound | M-73 | M-11 |
+| M-81 | Gaussian Picard lattice / orbifold-volume consistency check | M-74 | M-33 |
 
-The strongest shared structure is a chain of coordinate descriptions of the same odd-prime local data:
+The active family aliases M-67–M-74 are archived. The original component claims M-01–M-54 are assigned exactly once in the transitive map. The metadata audit script checks the two archive layers and source-file coverage.
+
+## 2. The unifying structure
+
+The core discovery is that many lemmas are not independent arithmetic restrictions. They are successive coordinate projections of one prime-local physical state, with a Gaussian-integer global layer:
 
 [
-	ext{physical gcd atoms}
-	o 	ext{torsion index, valuation magnitude and sign}
-	o 	ext{genus-five Kummer support}
-	o 	ext{master Gaussian channels}
-	o 	ext{E1 common content and two coprime square tests}.
+oxed{
+	ext{physical atom support}
+	o
+	ext{torsion index, magnitude, sign}
+	o
+	ext{genus-five Kummer edge state}
+	o
+	ext{Gaussian channel/content}
+	o
+	ext{E1 residual square condition}.
+}
 ]
 
-The six-atom F2 matrices are the projection/decoder layer across this chain. The primitive Gaussian triangle network is the geometric glue between physical coordinates and master-tuple coordinates.
+The F2 matrix results form the finite-dimensional observation/decoder layer over the physical atoms. The Gaussian triangle network is the geometric bridge from the physical lengths to the master-tuple E1 norm.
 
-### Layer A — physical support (M-56)
+### M-75 — Physical atoms and master-tuple normalization
 
-The six pairwise-coprime atoms (u,v,e,q_A,q_B,q_C) encode the six pairwise gcds of (A,B,C,D). Their incidence describes divisibility of the four lengths. Product-only complementary gcds impose the one-partial-coordinate rule. For odd p, the valuation gap in an atom determines whether p enters (N=\operatorname{sf}(ABCD/2)); a singleton prime is controlled by its lone valuation. The 5-adic theorem says exactly one atom contains 5 and gives its E1 normalization signature. These are support and valuation constraints, not a global exclusion.
+For primitive Euler bricks, the six pairwise-coprime atoms (u,v,e,q_A,q_B,q_C) are exactly the six pairwise gcds of (A,B,C,D), with the four length-incidence relations. The master-tuple gcd splits and the strict 2-adic gap are compatible normalizations of this same physical data. The one-atom 5-divisibility law and its E1 pullback, the one-partial-coordinate product-only rule, and the odd-prime valuation-gap formula for (N=\operatorname{sf}(ABCD/2)) are additional support projections.
 
-### Layer B — torsion coordinates (M-59)
+**Important scope distinction:** the atom/trident theorem is for primitive Euler bricks; the product-only and (N) statements require a hypothetical perfect cuboid; the master gcd and 2-adic statements require the standard primitive opposite-parity master tuple. These hypotheses are not silently merged.
 
-In the all-odd rank-two Kummer-T branch, the physical support stratum selects the unique nonunit (t_i). Ordinary-edge atoms select the endpoint with larger valuation; diagonal atoms (q_A,q_B,q_C) select (t_1,t_2,t_3); singleton (A,B,C) support selects its corresponding index; D-only support is impossible. The exact magnitude is an endpoint gap, endpoint sum, or singleton valuation. The residue character (ho_i) determines the sign. The Q5 and master-parameter involution examples show both signs occur locally: support and magnitude do not determine sign.
+### M-76 — Derived triangles and congruent-number squareclasses
 
-### Layer C — genus-five Kummer observations (M-60)
-
-The six pair sums form the edge set of a K4. The four elliptic quotient half-points observe pairwise products on its faces. The full 12-by-6 F2 map has rank five and common all-six-edge twist kernel. The physical local image is sparse (zero or one nonzero edge), so the map becomes injective on its seven allowed states. A nonzero edge affects exactly its two incident faces. This is a local encoding theorem, not a Selmer contradiction.
-
-### Layer D — master Gaussian channels (M-62)
-
-The four signed master gcd channels factor (G_+=d_{+-}d_{-+}) and (G_-=d_{++}d_{--}). For q_A primes, the torsion sign selects one of these Gaussian gcd channels and hence the E1 side receiving its square-extracted factor. The full support table separates q_A/g signed-channel primes, q_B/q_C common-content primes, and the remaining physical supports. Square extraction gives divisibility by a square, not even residual exponent parity.
-
-### Layer E — E1 norm and residual orientation (M-63/M-64)
-
-With
+The three derived right triangles have gcds (K_A,K_B,K_C) given by the six-atom products and quarter-character orientation determined by the 2-adic ordering of the even edges. The three half-angle parameters satisfy
 [
-R=(am+bn)^2+(an+bm)^2,quad L=(am-bn)^2+(an-bm)^2,
+[t_1t_2t_3]=[N]quad	ext{in }mathbb Q^*/mathbb Q^{*2}.
 ]
-one has (f_1=RL) and exact common content (H=\gcd(R,L)=q_Bq_C). Hence E1 is equivalent to (R/H) and (L/H) each being squares. Equivalently,
+In the all-three-odd rank-two T branch, the remaining (prod(1-t_i))-square condition has exact physical and primitive-Euclid reformulations. The opposite-edge squareclass quotient loses one common twist, recovered by the total six-atom class. The external yachi three-class result remains source-inspected, not locally rebuilt.
+
+### M-77 — One F2 observation/decoder theorem
+
+The physical incidence rows, product-only selectors, opposite-edge pairings, and derived-triangle character rows observe the same six atom parity bits. The derived-triangle rows add no rank beyond physical incidence. The joint system has rank six; an explicit six-observation decoder is dimension-minimal. The opposite-edge quotient's common twist is fixed by the total atom class.
+
+This is a reconstruction theorem for formal parity/squareclass data, not a proof that all formal states are realized by cuboids, and not a lift to valuation magnitudes or torsion signs.
+
+### M-78 — Unified torsion and genus-five local fingerprint
+
+For odd (pmid N) in the all-odd rank-two Kummer-T branch, the physical support stratum determines the unique nonunit (t_i), its exact valuation magnitude, and—through the normalized residue character—its sign. The same support state determines at most one of six genus-five pair-sum parity edges. The four elliptic quotient half-points observe that edge on its two incident faces. The unrestricted 12-by-6 Kummer map has rank five and common all-six-edge twist kernel, but is injective on the admissible seven-state local image (zero or one edge).
+
+The Q5 and master-involution examples show both torsion signs occur locally. Thus the support and magnitude data do not determine the sign. A nonzero Kummer image is not forced, so this is not a local Selmer contradiction. None of these branch-specific statements is extended to O-targets or generated rank three.
+
+### M-79 — Gaussian triangle network and E1 factorization
+
+The normalized master/E1 Gaussian integers are physical primitive triangle representations after division by their exact atom gcds. The six atoms normalize the six face/body right triangles; their shared sides form a Gaussian gluing network.
+
+The four signed master gcd channels factor
 [
-H(r^2+s^2)=W_1W_2,qquad Hrs=2abmn,
+G_+=d_{+-}d_{-+},qquad G_-=d_{++}d_{--}.
 ]
-with coprime opposite-parity (r,s); the even member has exact valuation (1+v_2(abmn)). q_B/q_C primes are common-content primes, not (G_\pm) primes. Their Gaussian composition allocation is known, but the residual leading-unit selector remains separate. The 13-adic countermodels show no local orientation rigidity; the physical ratio only gives the compatibility (lambda_p^2-1) square mod p.
+For q_A primes, the torsion sign selects the Gaussian channel and corresponding E1 square-extraction side. Independently, the E1 norm has the exact Brahmagupta factorization
+[
+f_1=RL,qquad H=\gcd(R,L)=q_Bq_C.
+]
+Consequently E1 is equivalent to the two coprime square conditions (R/H=X^2), (L/H=Y^2), or equivalently to
+[
+H(r^2+s^2)=W_1W_2,qquad Hrs=2abmn
+]
+for coprime opposite-parity (r,s). The even member has the exact 2-adic valuation recorded in the component proof.
 
-## 3. The F2 results are one reconstruction problem (M-58)
+q_B/q_C primes occupy common content, not the (G_\pm) channels. Their Gaussian composition allocation is known, but their residual leading-unit selector remains unresolved. The 13-adic countermodels show that the local six-Gaussian-square conditions do not force a preferred orientation. The side-gluing equations and the two coprime E1 square conditions have not been shown insoluble.
 
-The physical incidence rows, product-only selectors, opposite-edge pairings, and derived-triangle character rows observe the same six atom bits. The derived-triangle character rows lie in the physical incidence row space. The opposite-edge quotient loses a common twist, recovered by the total atom class. The explicit six-observation decoder is dimension-minimal. Thus M-16/M-19/M-21/M-22 should not be counted as four independent arithmetic restrictions; they are row-space, kernel, and decoder theorems for one binary observation system.
+### M-80 — External edge prime-factor lower bound
 
-## 4. Gaussian triangle glue (M-61)
+The inspected yachi Lean project reports the three distinct-prime-factor lower bounds for edges and the odd edge. This remains an external source-inspected theorem, not locally rebuilt.
 
-The normalized master and E1 Gaussian integers are physical primitive triangle representations after division by their exact atom gcds. The nested norm identity yields a primitive Pythagorean triple and a Gaussian-square condition. The six physical atoms are the leg-gcd normalizers of the six face/body right triangles. Their shared sides produce exact gluing equations. No incompatibility among those equations has been proved.
+### M-81 — Independent conditional Picard-lattice check
 
-## 5. What the consolidation does NOT assert
+The determinant-one integral change of basis and conditional orbifold-volume consistency check are unrelated to the cuboid prime-local/E1 chain. The underlying Sato index and uniformization remain unverified.
 
-- It does not prove E1 universally or exclude a perfect cuboid.
-- It does not extend the all-odd rank-two T conclusions to O-targets or generated rank three.
-- Local Q5/Q13 models are not global positive integer cuboids.
-- The q_A sign chooses a Gaussian channel but both signs occur.
-- q_B/q_C common-content allocation does not determine residual R-versus-L cancellation.
-- The unrestricted genus-five Kummer map has a genuine common-twist kernel; injectivity is only on the proved sparse seven-state image.
-- The external yachi Lean results remain source-inspected/not rebuilt.
-- M-66 is an unrelated conditional Picard-lattice consistency check.
+## 3. The central unresolved arithmetic bottleneck
 
-## 6. New research questions exposed by the merged structure
+The consolidation isolates the remaining E1 question more cleanly than the component list did:
 
-1. **Weighted atom-to-genus-five map:** Can endpoint valuation gaps/sums and torsion signs be lifted from the six physical atoms to full valuations of the six genus-five pair sums, rather than just parity?
-2. **q_B/q_C residual square selector:** Can the physical ratio (lambda_p=(EF/p^h)/(BC/p^h)), satisfying (lambda_p^2-1) square mod p, be coupled to the Master-Hit quartic to force residual exponent parity on (R/H) or (L/H)?
-3. **q_A Gaussian residual parity:** After the torsion sign selects (G_+) or (G_-), can the remaining conjugate Gaussian-prime contribution be controlled so both normalized Brahmagupta factors are impossible squares?
-4. **Gaussian triangle network:** Can the six primitive Gaussian triangle representations and their shared-side gluing equations be combined with the signed channel table into a single compatibility identity?
-5. **Unified 2-adic closure:** Can the master 2-adic gap and the exact even-member valuation in the E1 coprime descent be expressed in one Euclid coordinate system without discarding the Master-Hit quartic?
-6. **Rank extension:** Which atom-to-torsion statements survive beyond rank-two T, and what new state variables are needed for generated rank three?
+- q_A primes: support, torsion sign, signed Gaussian channel, and the side receiving a square-extracted factor are known.
+- q_B/q_C primes: exact common content (H=q_Bq_C) and Gaussian composition allocation are known.
+- What is not known: whether the *residual* exponents in both coprime factors (R/H) and (L/H) can simultaneously be even under the Master-Hit quartic and the physical Gaussian triangle gluing equations.
 
-## 7. Lossless preservation
+The attempted coprime descent is exact but stalls without that coupling. The local q_B/q_C countermodels prevent assuming a universal local orientation sign. The next proof must therefore be global: it must use the master-hit quartic and the shared physical triangle geometry, not only atom support, local residue conditions, or separate factor congruences.
 
-- Original registry snapshot: `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`.
-- Every old ID appears in exactly one `legacy_component_ids` array in `research/claims.json`.
-- Each consolidated claim unions the component source-file and source-ID lists.
-- Original research notes, scripts, transcripts, and audit artifacts are neither deleted nor renamed.
+## 4. Research questions after consolidation
+
+1. **Weighted atom-to-genus-five map:** Can endpoint valuation gaps/sums and torsion signs be lifted to full valuations of the six genus-five pair sums, not just parity?
+2. **q_B/q_C residual square selector:** Can the normalized physical ratio (lambda_p=(EF/p^h)/(BC/p^h)), with (lambda_p^2-1) a square mod p, be coupled to the Master-Hit quartic to force residual exponent parity on (R/H) or (L/H)?
+3. **q_A Gaussian residual parity:** Once the torsion sign selects (G_+) or (G_-), can the remaining conjugate Gaussian-prime contribution be controlled strongly enough to contradict simultaneous squareness?
+4. **Gaussian triangle gluing:** Can the six primitive Gaussian triangle representations and shared-side equations be combined with the signed channel table into one compatibility identity?
+5. **Unified 2-adic closure:** Can the master 2-adic gap and the E1 coprime-descent even-member valuation be expressed in the same Euclid coordinates without discarding the Master-Hit quartic?
+6. **Rank extension:** Which parts of M-78 survive beyond rank-two T, and what new state variables are required for generated rank three?
+
+## 5. Evidence and non-results
+
+- Hand proofs, external source-inspected claims, exact finite audits, local p-adic countermodels, and conditional geometry remain explicitly distinguished in `research/claims.json` and the archives.
+- External yachi Lean claims are not locally rebuilt.
+- Q5/Q13 examples are local points, not global positive integer cuboids.
+- No family proves E1 universally or excludes a perfect cuboid.
+- No all-odd rank-two T theorem is silently extended to O-target or rank-three cases.
+- The original source notes and scripts are unchanged.
+
+## 6. Reproducibility
+
+Run `python audit_m_theorem_consolidation.py` from the repository root. It checks:
+- seven active family claims;
+- complete one-to-one coverage of M-67–M-74 in the second-pass archive;
+- complete one-to-one coverage of M-01–M-54 in the original archive;
+- preservation of all legacy supporting-file references.
+
+This is a metadata/losslessness audit, not a mathematical proof checker.
