@@ -921,6 +921,30 @@
       "source_ids": [
         "SRC-YACHI"
       ]
+    },
+    {
+      "id": "M-12",
+      "statement": "For the three derived right triangles (AD,BC,EF), (BD,AC,EG), (CD,AB,FG), the gcds of the leg pairs are K_A=uvq_Bq_C, K_B=veq_Aq_C, K_C=ueq_Aq_B. The quarter-character square/twice-square branch is determined by the 2-adic ordering of the two even edges.",
+      "status": "hand_proof_in_scope",
+      "scope": "primitive perfect cuboids",
+      "evidence": "Prime-by-prime hand proof for the gcd identities; the 2-adic square/twice-square refinement imports yachi/lean-playground QuarterCharacters.lean, source inspected but not locally rebuilt.",
+      "depends_on": [
+        "M-06",
+        "M-09"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md"
+      ],
+      "gaps": [
+        "Structural identity only; it excludes no cuboid branch.",
+        "The external Lean source was not rebuilt locally.",
+        "Novelty is provisional: the ingredients are in the external formalization, although this exact crosswalk was not found stated there."
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-ST"
+      ]
     }
   ]
 }
