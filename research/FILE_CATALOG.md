@@ -411,3 +411,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## q_A Gaussian common half-angle twist
 - QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md — M-87 common local sign lifting the q_A Gaussian orientation pair to the two unit half-angle residues and exact Euclid-factor locations.
 - qa_gaussian_common_half_angle_twist_audit.py — exhaustive F2 audit of the rank-two common-twist map and its simultaneous-flip kernel.
+
+
+## Cross-branch genus-five / K4 structure
+- `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` — exact identification of the genus-five master-fiber curve as the physical B-star cover; links the six atom K4, M-22 star decoder, six-Gaussian generator, six-sum Kummer K4, affine torsion-orientation map, and the bounded 968-fiber full-five audit.
+- `genus_five_star_k4_crosslink_audit.py` — symbolic verification of the three B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated 3-bit operator.
