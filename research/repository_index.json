@@ -749,8 +749,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c609c90caeff73f4c0adc375541ad63fb41dc8ad",
-      "size_bytes": 22873,
+      "blob_sha": "3c498a3d92845af20cefe414cd48488644a285e7",
+      "size_bytes": 22899,
       "category": "research_note"
     },
     {
@@ -791,14 +791,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "b3381208126361745051ce7dd68bd532d0570dca",
-      "size_bytes": 43419,
+      "blob_sha": "b62883fa9d77e2e8b12f8ee088d0bad6aad63fb5",
+      "size_bytes": 43492,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "2db7d7507b57b28cbd45a60f63778a87c59c6f63",
-      "size_bytes": 98158,
+      "blob_sha": "e75babf74665f55ca082712f426026e7e77dd25f",
+      "size_bytes": 98314,
       "category": "structured_data"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e49ff56abf574b8bad2316ebba9c721de8ee61b4",
-      "size_bytes": 33280,
+      "blob_sha": "71de4cc9b3e16c1528dd5ce8fa79aa81719f81a1",
+      "size_bytes": 33313,
       "category": "research_note"
     },
     {
@@ -827,7 +827,7 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "acdfa28b75f0d62b9db78b8c0381129c813528c0",
+      "blob_sha": "d197006b24cdff0bd590556c6a9760f9dc2ca5b6",
       "size_bytes": 58551,
       "category": "research_note"
     },
@@ -1115,8 +1115,8 @@
     },
     {
       "path": "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
-      "blob_sha": "c38b45de7f183546011a5b7175d0eba371a6e7cb",
-      "size_bytes": 4531,
+      "blob_sha": "9491877d45e427e8a7bd797b2423834d37c3654e",
+      "size_bytes": 5486,
       "category": "research_note"
     }
   ],
