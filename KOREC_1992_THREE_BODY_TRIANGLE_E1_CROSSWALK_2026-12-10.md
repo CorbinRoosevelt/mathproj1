@@ -125,13 +125,40 @@ M-54 shows both residual selectors equal the same physical ratio \(\overline{EF/
 
 The factors \(\theta_B,\theta_C\) are precisely normalized leg-orientation data from the body-diagonal Gaussian integers \((F+iB)/q_B\) and \((E+iC)/q_C\). Korec's (a_i,b_i) parameters in Theorem 3.1 encode the complementary (n)-parts of these three body-triangle Gaussian factorizations, while (k_i) records the selected (q^2)-allocation. His Theorem 3.2's relation is therefore a plausible source of a nontrivial compatibility among the three body-triangle orientations, and should be translated into the M-51 variables before declaring the residual λ problem wholly open.
 
-However, no direct identity between Korec's ((a_i,b_i,k_i,u,v)) and the repository's \((\rho_2,\rho_3,\theta_B,\theta_C,K/T)\) has yet been proved. In particular:
-- the (k_i=1,2) labels are not automatically equal to \(\rho_i\);
-- the (a_i,b_i) are Gaussian factor coordinates, not automatically the normalized residues \(\theta_B,\theta_C\);
-- the common Korec relation has to be transformed through the exact physical/master substitutions, including the three distinct normalizers;
-- the theorem is stated for a prime factor (q\) of (D), while M-51's (p\mid q_Bq_C) is the common-content stratum and may require tracking valuations of (D/q_i) as well as the atom exponent.
+There is an exact identification on the selected q_i stratum. Match Korec's even-first, odd-second leg convention with
+\[
+(x_1,y_1)=(G,A),\quad(x_2,y_2)=(B,F),\quad(x_3,y_3)=(C,E).
+\]
+If p=q divides both legs of the i-th triangle, choose the rational q-block, so k_i=0 and
+\[
+x_i+i y_i=q(a_i+4b_i i).
+\]
+If p divides the corresponding physical atom to exponent h, the n-part can retain the remaining common p^{h-1}; after removing that common valuation, its coordinate ratio is unchanged. Therefore the repository's normalized body-triangle slopes are exactly
+\[
+\boxed{
+\theta_A=\overline{A/G}=\overline{4b_1/a_1},\quad
+\theta_B=\overline{F/B}=\overline{4b_2/a_2},\quad
+\theta_C=\overline{E/C}=\overline{4b_3/a_3}.
+}
+\]
+Here each ratio is interpreted after removing the common p-adic valuation. In particular, on the equal-valuation strata of M-51,
+\[
+\lambda_p=\rho_2(p)\,\overline{4b_2/a_2}\,\overline{K/T}
+\quad(p\mid q_B),
+\]
+\[
+\lambda_p=\rho_3(p)\,\overline{4b_3/a_3}\,\overline{K/T}
+\quad(p\mid q_C).
+\]
+Since M-51 also has K/T=A/G, the q_B and q_C residual selectors are now expressed using Korec's n-part coordinates, the two face-orientation characters, and the common body-diagonal factor. This is an exact substitution, not an analogy.
 
-This is now a sharply formulated translation task, rather than a vague search for “more Gaussian compatibility.”
+The remaining issue is that Korec's Theorem 3.2 couples all three pairs (a_i,b_i) and the three k_i through
+\[
+\alpha u^2+2\beta uv+\gamma v^2=0,
+\]
+where the coefficients depend on the k_i and a_i,b_i. The theorem therefore supplies a concrete equation involving the body-triangle slopes, but it does not by itself state a formula for the face character rho_2 or rho_3. The next step is to substitute the explicit Theorem 3.1 formulas for the other two triangles into this relation and combine it with the face-triangle identities that define rho_2,rho_3. The k_i=1,2 labels are still not equal to the torsion signs; the common quadratic relation must be transformed, not relabelled.
+
+This is now a formula-level translation task: express Korec's Theorem 3.2 in the variables (theta_A,theta_B,theta_C,rho_2,rho_3,K/T), then test whether it strengthens M-54's product-diagonal relation for lambda_p.
 
 ## 5. Other Korec antecedents relevant to M-75/M-79
 
