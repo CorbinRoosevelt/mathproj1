@@ -68,9 +68,11 @@ The new M-32 magnitude table complements, but does not replace, the four-quotien
 
 ## 4. Sato: curves of genus at most one on the cuboid surface
 
-**Shuma Sato, "Curves of Genus at Most One on the Perfect Cuboid Surface", Hexagon 2612.00964v1.** The Hexagon record and the available PDF text/pages were inspected. The manuscript describes the cuboid surface as a complete intersection of four quadrics with 48 nodes, and claims a classification of its irreducible curves of geometric genus at most one: 32 conics and 60 genus-one curves. It identifies a level-4 congruence subgroup of index 1536 in a Picard modular group and uses a ball-quotient/branch-line/Gauss–Bonnet argument. It derives only a **Bombieri–Lang-conditional** finiteness statement for perfect cuboids up to scaling.
+**Shuma Sato, "Curves of Genus at Most One on the Perfect Cuboid Surface", Hexagon 2612.00964v1.** The full accessible PDF text was checked. Theorem 2 lists **92** irreducible curves of geometric genus at most one on the singular surface \(\\bar S\): 32 conics, 12 genus-one curves in \(b_k=0\), and 48 genus-one curves in \(a_j=\\pm a_k\) or \(a_j=\\pm ic\). Thus the genus-one count is \(12+48=60\), and \(32+60=92\). Adding the 48 exceptional curves on the resolution \(S\) gives the 140 curves in \(\\mathcal G\). **There is no count inconsistency**; the previous version of this note confused the 92 curves on \(\\bar S\) with the 140 on \(S\). The PDF does contain a bibliography.
 
-Evidence cautions: the record labels the text "primarily AI-generated" and says no parts have been understood by a human; it has no bibliography entries in the record. The extracted PDF text also appears internally inconsistent in its curve count: the stated classification lists 92 curves (32+12+48), while a later corollary passage refers to 140 curves in \(\mathcal G\). This needs resolution against the source files before relying on the theorem. Its status remains unverified; it is a lead, not an adopted theorem.
+The manuscript identifies a level-4 congruence subgroup of index 1536 in a Picard modular group and uses a ball-quotient/branch-line/Gauss–Bonnet argument. It derives only a **Bombieri–Lang-conditional** finiteness statement for perfect cuboids up to scaling.
+
+Evidence cautions: the Hexagon record labels the text "primarily AI-generated" and says no parts have been understood by a human; it is not peer-reviewed and the proof has not been independently audited. Keep it unverified, as a research lead rather than an adopted theorem. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md for the detailed correction and its comparison with Stoll–Testa.
 
 Connection to the repository: this is the global projective cuboid surface/ball-quotient track, related to the existing theta-function, Picard/K3, and Stoll–Testa notes. It is not the same object as Cipollini's genus-five master-tuple fibre. The two geometries should not be identified merely because both are associated with perfect cuboids. The conditional finiteness claim is also logically distinct from Asiryan's unconditional finiteness for each fixed squarefree invariant \(N\): fixed-\(N\) finiteness plus zero density does not imply finiteness of the union over all \(N\).
 
@@ -125,3 +127,23 @@ Potential translation if independently verified: for a fixed physical edge, its 
 - Yi Yu prime-cofactor bound: abstract-level AI-assisted lead; primary proof not audited.
 
 No item in this sweep establishes global nonexistence of perfect cuboids.
+
+
+## 10. Beauville / X(8) / Gaussian character literature crosswalk
+
+The new repository keywords Beauville, X(8), theta functions, Gaussian twist classes, and derived-triangle gcd lead to a coherent global-surface literature cluster:
+
+- **Stoll–Testa, “Curves on the surface of cuboids” (Math. Comp. 2026; DOI 10.1090/mcom/4238).** The accepted primary manuscript was read. Section 4 gives the genus-five modular curve
+  \[
+  X(8):\quad u^2=2xy,\quad v^2=x^2-y^2,\quad w^2=x^2+y^2,
+  \]
+  and the quotient \((X(8)\times X(8))/G_0\cong\\bar S\) over \(\\mathbb Q(i)\), with diagonal \(G_0\cong(\\mathbb Z/2)^3\) sign action. This is a global surface construction, not Cipollini's genus-five fibre.
+- **Freitag–Salvati Manni, “Parametrization of the box variety by theta functions” (Michigan Math. J. 2016; arXiv:1303.6495).** Primary text read. Theta constants give the box variety as a modular quotient of two level-eight modular curves by a diagonal level-four subgroup; the parametrization is over \(\\mathbb Q(i)\). They also describe a Kummer quotient and the level-4/8 moduli problem.
+- **Beauville, “A tale of two surfaces” (arXiv:1303.1910).** Primary text read. The surface with \(q=4,p_g=7\) mapping 2-to-1 to the cuboid surface is \((C\\times C')/(\\mathbb Z/2)^2\), with two genus-five curves and a free even-sign action; the curves are étale \((\\mathbb Z/2)^2\)-covers of genus-two curves controlled by Lagrangian 2-torsion. In the cuboid example the genus-five curve is the same modular \(X(8)\) model.
+- **yachi Lean source, commit fa9f1abf44db835b54667120a3c545a7eb2c30e7.** The BeauvilleLambda, BeauvilleCharacters, CongruentCharacters, QuarterCharacters, and OctahedralJ source files were read; the Lake build was not reproduced. The three modular twist classes are represented by \(2\\xi\), \(\\xi^2-1\), and \(\\xi^2+1\), with \(\\xi=(a+g)/(b-ic)\). Their pairwise products are the twists of three \(j=1728\) elliptic factors. The three derived-triangle gcds are exactly \(uvq_Bq_C\), \(veq_Aq_C\), and \(ueq_Aq_B\), hence give a rank-two \(\\mathbb F_2\) character projection of the six physical atoms.
+- **Bruin–Thomas–Várilly-Alvarado (2022), arXiv:1912.08908.** Primary text read. Rational curves outside the known conics must pass through at least seven nodes; genus-one curves through at least two.
+- **García-Fritz–Urzúa (2020), arXiv:1804.07671.** Its cuboid-surface low-genus bounds were checked against the cited primary literature. This is an earlier symmetric-differential/Vojta geometric filter; Stoll–Testa later improve the genus-one intersection bound.
+- **Ramsden–Sharipov (2013), arXiv:1303.0765.** Full 37-page primary text read. It studies two parameter-dependent Mordell-curve families and 2-/3-descent. Its parameter N0 is not the repository's squarefree N, and no exact map to the current master-tuple or six-atom coordinates is known.
+
+Full formula-level comparison, the six-atom matrix, model distinctions, source-quality boundaries, and next pullback questions are recorded in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+
