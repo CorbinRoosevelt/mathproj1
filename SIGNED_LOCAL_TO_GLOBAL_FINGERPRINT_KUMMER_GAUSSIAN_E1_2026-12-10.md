@@ -120,6 +120,17 @@ E1 requires R_0 to be a square, so its p-adic valuation is even; the first term 
 
 The condition is local and necessary (and locally sufficient at this p); it is not sufficient for E1 globally, since every prime in both R_0 and L_0 must have even valuation.
 
+### The two M-38 Master-Hits as controls
+
+The two positive-integer Master-Hits from M-38 test both sign branches at p=5. In both examples H=q_Bq_C=1.
+
+| Master-Hit | rho_1(5) | Selected channel | Selected factor | v_5(selected factor) | 2v_5(G_selected) | residual kappa_5 |
+|---|---:|---|---|---:|---:|---:|
+| (13,2,32,13) | +1 | G_-=15 | L | 4 | 2 | 2 |
+| (72,23,94,39) | -1 | G_+=35 | R | 6 | 2 | 4 |
+
+Both residual exponents are even, as the local E1 test requires. Neither Master-Hit satisfies E1: the other prime factors of the two normalized factors prevent both from being squares. Thus these controls confirm the side-allocation formula without suggesting that the q_A-prime condition alone decides E1.
+
 ## 4. Why this is a real consolidation, not one giant matrix
 
 | Layer | Object | What it reconstructs or records | Information it does not contain |
