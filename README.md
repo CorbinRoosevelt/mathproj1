@@ -65,3 +65,8 @@ The diagonal gcd atoms \(q_A,q_B,q_C\) force the unique nonunit all-odd T parame
 
 
 The all-odd rank-two T branch now has a complete physical support-to-index classification (M-23–M-25): its odd invariant factors as \(N_{\rm odd}=N_1N_2N_3\) with pairwise-coprime \(N_i\) and \(N_1\mid A,N_2\mid B,N_3\mid C\). The K4 support graph is oriented toward the selected physical edge endpoint. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## Deep literature synthesis (2026-12-10)
+
+LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md records primary-source analysis of Peschmann's genus-three/Kummer descent, master-tuple fibers, exponent-one blocker conjecture and Mordell–Weil generator; Sharipov's S3-multisymmetric factor equations; Top–Yui's two distinct semi-perfect Kummer models; Tou's rational-cuboid/elliptic parameterization; and Ramsden–Sharipov's earlier 2-/3-descent. It maps each method to the six-atom matrix, M-22, M-25 and E1, with explicit non-equivalence warnings and a prioritized divisor-incidence research plan.
