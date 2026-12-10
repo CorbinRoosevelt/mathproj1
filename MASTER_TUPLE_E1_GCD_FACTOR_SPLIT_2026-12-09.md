@@ -113,7 +113,11 @@ Thus the E1 primitive pair is the crossed product
 \[
 \left((W_1/c)(U_2/\delta),\ (U_1/\delta)(V_2/c)\right).
 \]
-This makes the prime support of the E1 normalization explicit and separates the common factors arising from the two Euclid pairs from the cross-common factors. It should be compared with the four signed gcd factors \(d_{++},d_{--},d_{+-},d_{-+}\) and with the product-only \(h,r,s,t\) support split.
+This makes the prime support of the E1 normalization explicit and separates the common factors arising from the two Euclid pairs from the cross-common factors. In the previously established product-only/master-tuple bridge, the support factor (s) is a divisor of (delta) and is coprime to (abmn). Since (c\mid mn), it follows that (c) is coprime to (s), and hence
+\[
+\frac{g_0}{s}=\frac{\delta}{s}\,c
+\]
+is a product of coprime factors, with all primes in the second factor (1\bmod4). This should be compared with the four signed gcd factors \(d_{++},d_{--},d_{+-},d_{-+}\) and with the product-only \(h,r,s,t\) support split.
 
 It is **not** yet a contradiction: \(c\) may be nontrivial, and knowing its primes are \(1\bmod4\) does not prevent \(\xi^2+\eta^2\) from being square. The next question is whether the master square condition \(M=\square\), together with the four signed gcd factors, forces a forbidden valuation or Euclid-parameter allocation in this crossed pair.
 
