@@ -158,3 +158,8 @@ The algebraic identities are proved above; the script is a regression check only
 ## M-42: the Gaussian channel is the signed torsion coordinate
 
 M-42 composes this channel factorization with M-35–M-37. The Gaussian channel indicator 1_{p|G_+} is precisely the torsion-sign bit and equals the sum of the two normalized orientation bits (E/B) and (F/C). The 5-adic involution changes this channel without changing the M-28/M-34 sum-parity fingerprint. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-44: channel placement in the two coprime E1 factors
+
+Peschmann's refined divisibilities G_+^2|R and G_-^2|L combine with the exact gcd(R,L)=q_Bq_C. Since q_A is coprime to q_Bq_C, a q_A prime selected by rho=-1 is square-extracted on the normalized R-side, while rho=+1 is square-extracted on the normalized L-side. M-44 proves E1 is equivalent to both normalized factors being squares independently. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
