@@ -230,6 +230,14 @@ The same case split gives the sharper support statement
 \]
 Indeed, for \(d>0\), either \(p\mid z\) with \(v_p(z)=2M\), or \(p\nmid z\) with \(v_p(s_0)=e\). For \(d=0\), the three cases above give respectively \(v_p(z)=2e-b>e\), \(v_p(z)=e\), or \(v_p(z)+v_p(s_0)=e\).
 
+The same calculation records the local allocation more precisely:
+- If \(d>0\) and \(p\mid z\), then \(v_p(z)=2M\), \(v_p(s)=0\), and \(v_p(h_1)=0\).
+- If \(d>0\) and \(p\nmid z\), then \(v_p(\kappa)=v_p(m)=d\), \(v_p(h_1)=d\), \(v_p(s)=M\), and \(v_p(s_0)=e\).
+- If \(d=0\), put \(c=v_p(z)\), \(b=v_p(\kappa)\). Then:
+  - \(b<c\): \(c+b=2e\), \(v_p(h_1)=v_p(s)=b\), \(v_p(s_0)=0\);
+  - \(b>c\): \(c=e\), \(v_p(h_1)=v_p(s)=e\), \(v_p(s_0)=0\);
+  - \(b=c\): \(v_p(s)=e\), \(v_p(h_1)=c\), \(v_p(s_0)=e-c\), with \(c\le e\).
+
 Thus \(p^{2e}\mid z s^2\) for every p-power in q0, proving \(q_0^2\mid z s^2\). Combining with \(d_0^2\mid xy\) gives the corrected divisibility
 \[
 \boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
