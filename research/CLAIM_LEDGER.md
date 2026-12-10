@@ -438,3 +438,12 @@ The triple-product genus-two quotient has a complementary elliptic quotient \(\m
 
 
 **M-90 local corollary.** For odd p dividing V^2-U^2, gcd(U,V)=1 and W^2=U^2+V^2 imply W^2≡2U^2 (mod p), so (2/p)=1 and p≡1 or 7 (mod 8). The 1 mod 8 channel splits in Q(i); the 7 mod 8 channel is inert in Q(i). This is a parameter-prime restriction, not a claim that p|N.
+
+
+### M-91 — affine fifth-factor Kummer gluing and persistence of the common twist
+
+For \(R_{ij}=y_i/(d_i\tau)+y_j/(d_j\tau)\), the exact squareclass identity
+\[
+[R_{ij}]=\left[\frac{d_i+d_j}{2d_id_j\tau}\right]+[L_i]+[L_j]+[S_{ij}]
+\]
+expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer functions plus fixed classes. Substituting into the E_B half's Kummer vector yields an affine formula in the first three pairwise quotient vectors and the \(\Sigma\)-quotient vector, with offset depending only on \(U,V,W\). The stacked 15-by-6 five-factor matrix still has rank 5 and common all-six kernel. Thus the fifth factor supplies an explicit gluing relation but does not remove M-29's common twist. See FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md and its exhaustive audit.
