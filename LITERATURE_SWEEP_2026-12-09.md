@@ -378,6 +378,19 @@ This is a useful synchronization of the master-trident and Stoll–Testa/Beauvil
 
 A second important borrowed result is yachi's Contradiction.lean: for every modulus \(m>0\), the positive triple \((m,3,4)\) satisfies all four cuboid equations modulo \(m\), because it reduces to the degenerate box \((0,3,4)\). Therefore no single-modulus congruence obstruction can prove nonexistence. The repository's modulo-125 crosswalk is still useful for organizing Plick's alternatives, but it cannot by itself close a branch.
 
+### Pattern K: the 5-adic signature of the E1 normalization gcds
+
+The six pairwise-coprime trident atoms \(u,v,e,q_A,q_B,q_C\) contain 5 in exactly one place for every primitive Euler brick. The existence argument is elementary: if no edge is divisible by 5, its three nonzero square residues would have to be pairwise opposite in \(\{1,4\}\), impossible; if two edges are divisible by 5, their common face diagonal is; if exactly one edge is, the opposite face diagonal is. Pairwise coprimality gives uniqueness. The edge/face selection is known prior art (Roberts/yachi and the two-case AMRAL B46 five-adic bridge); it is not claimed as new.
+
+The master-tuple identities \(h_A=gq_A,\ h_B=gq_B,\ h_C=gq_C\), \(q_A\mid g\), and \(\gcd(g,q_Bq_C)=1\) convert that single-atom fact into an exact valuation signature:
+\[
+(v_5(h_A),v_5(h_B),v_5(h_C))=
+(r+a,r,r),\ (0,b,0),\ (0,0,c),\ \text{or }(r,r,r),
+\]
+according as the unique 5-atom is \(q_A,q_B,q_C,q_B\), or one of \(u,v,e\), with the obvious correction that the \(q_B\) case is \((0,b,0)\) and the \(q_C\) case is \((0,0,c)\). Here \(a,b,c>0\), \(r\ge a\) in the \(q_A\) case, and \(r\ge0\) in the edge-edge case. The only support patterns are therefore \(000,010,001,111\): exactly two normalization gcds can never be 5-divisible, and \(h_A\) can never be the only one.
+
+The 120-brick exact census regression gives support counts \(000:53,\ 111:36,\ 010:17,\ 001:14\), with no forbidden pattern. The exact proof and the full valuation table are in E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md. The component results are known; the provisional novelty claim is only the pullback to the three E1 normalization gcds. It is a global necessary condition, not a cuboid exclusion.
+
 ## 3. What not to do
 
 - Do not treat any of the finite searches (\(g\le10^{12}\), odd edge \(\le10^9\), 499 integer Saunderson parameters, 91 or 2,040 master fibers) as a global theorem.
@@ -398,7 +411,7 @@ A second important borrowed result is yachi's Contradiction.lean: for every modu
 
 ## 5. Source registry and evidence discipline
 
-All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 39 records and the claim database has 54 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
+All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 44 records and the claim database has 54 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
 
 
 ## 6. Additional AMRAL PITC package comparison (R23–R26)
