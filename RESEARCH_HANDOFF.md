@@ -135,3 +135,8 @@ The six half-Kummer functions have divisors at the eight rational infinity point
 ## Fifth elliptic factor half (M-90)
 
 The genus-five point also maps to the complementary E_B quotient of the triple-product genus-two curve. Its split-cubic Kummer factors are squares, and a generic tangent formula gives an explicit rational half. The new Kummer factors are weighted sums VE+UG, WE+UD, WG+VD. Derivation and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This is not a reconstruction of the paper's full-five descent.
+
+
+## Five-factor affine Kummer gluing (M-91)
+
+The E_B Kummer vector is an affine function of the other four quotient vectors plus a constant depending only on U,V,W. The combined 15x6 matrix has rank 5 and the common all-six twist remains. This is a concrete compatibility relation, not the full-five descent. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
