@@ -1225,7 +1225,7 @@
     },
     {
       "id": "M-84",
-      "statement": "The four square-coordinate labels (A²,B²,C²,-D²) on the cuboid surface have six pair-sum forms indexed by the six edges of K4, matching the six physical gcd-atom labels (u,v,e,q_A,q_B,q_C). The S4 permutation action on the four square-vertices therefore induces the natural six-edge permutation representation. In M-22 observation coordinates y=Mx, this action is T_sigma=M P_sigma M^{-1} over F2; the first three star-incidence observation coordinates form an invariant block.",
+      "statement": "The four square-coordinate labels (A²,B²,C²,-D²) on the cuboid surface have six pair-sum forms indexed by the six edges of K4, matching the six physical gcd-atom labels (u,v,e,q_A,q_B,q_C). The S4 permutation action on the four square-vertices therefore induces the natural six-edge permutation representation. In M-22 observation coordinates y=Mx, this action is T_sigma=M P_sigma M^{-1} over F2; projection onto the first three star-incidence observation coordinates is S4-equivariant, so they form an invariant quotient block.",
       "status": "hand_proof_in_scope",
       "scope": "Formal K4 edge-label and F2 representation crosswalk between the cuboid surface's geometric S4 action and the M-22 six-atom observation coordinates. No claim that geometric automorphisms preserve positive integer cuboids.",
       "evidence": "Exact pair-sum identities from the cuboid equations; explicit M-22 change-of-basis matrix; exhaustive audit of all 24 S4 permutations and representation law in s4_atom_representation_audit.py.",
