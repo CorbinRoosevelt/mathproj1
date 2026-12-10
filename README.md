@@ -114,3 +114,6 @@ The M-22–M-32 chain now connects the six-atom F2 reconstruction, the all-odd r
 ## Literature archive sweep (2026-12-10)
 
 A new keyword-guided literature map follows the repository's six-atom/K4, genus-five Kummer, E1/Gaussian, 2-adic, divisor, and global-surface vocabulary into primary sources and archives. It records the exact M-04/Peschmann Lemma 4.13 correspondence, the distinction between physical M-32 primes and E1 blocker primes, the four-quotient genus-five connection, the new common-odd-leg divisor chart, and the evidence limits of recent manuscripts. See [LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md](LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md).
+
+
+Latest matrix synthesis: [M-34 unified prime-local fingerprint](UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md), with [exact F2 audit](unified_prime_fingerprint_audit.py). It joins the physical gcd atoms to torsion valuation weights and the genus-five two-face Kummer pattern without identifying the underlying graphs or claiming a global obstruction.
