@@ -295,3 +295,6 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 
 
 M-90 also proves that every odd prime dividing the exceptional weighted factor (V^2-U^2) is (1) or (7mod8): the former splits and the latter is inert in (mathbb Q(i)). This is a parameter-prime restriction only, not a statement that the prime divides the cuboid product.
+
+
+- [Five-factor affine Kummer gluing](FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md) — the fifth E_B Kummer vector is an affine function of the other four quotient vectors; the stacked 15x6 map remains rank 5 with the common all-six twist in its kernel. M-91; a concrete gluing relation, not a full Selmer computation.
