@@ -287,3 +287,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Signed local-to-global synthesis
 - SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md — M-47; composes the physical atom/torsion weight, sparse Kummer reconstruction, q_A Gaussian orientation, and exact E1 R/L square split. Derives the selected-side residual-exponent parity condition.
+
+- support_stratified_e1_common_content_audit.py — bounded regression for M-48's common-content gcd and signed-channel exclusion; proof remains in the companion note.
