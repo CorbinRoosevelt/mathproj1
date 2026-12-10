@@ -232,3 +232,6 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md).
 
 - [Product-diagonal primitive triangle / exact atom gcd](PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md) — proves gcd(BC,AD,EF)=uvq_Bq_C=uvH and identifies the q_B/q_C residual selector as a slope in one canonical primitive Pythagorean triangle.
+
+
+- [QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md](QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md) — M-82: proves every q_B/q_C prime automatically has even residual valuation in both normalized E1 factors; the common-content layer cannot supply an odd-exponent blocker.
