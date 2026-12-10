@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "44ce8f938e109809ce621922008d26d08688bff8",
-  "count": 125,
+  "snapshot_commit": "2455a3598a230c69c7396005b3e5d49d1760bed7",
+  "count": 126,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -35,8 +35,8 @@
     },
     {
       "path": "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
-      "blob_sha": "7781b23230750eb32f0253614675d652b071ed91",
-      "size_bytes": 19823,
+      "blob_sha": "50ba47515dd3d6420c560a2ebcd94911ef3ea1f6",
+      "size_bytes": 20380,
       "category": "research_note"
     },
     {
@@ -71,20 +71,20 @@
     },
     {
       "path": "ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md",
-      "blob_sha": "f9e37421bd5d7f271b88eceff6b891538829da49",
-      "size_bytes": 6034,
+      "blob_sha": "aa9e1b993235d1c4aacd73fc796038f87931ed69",
+      "size_bytes": 6397,
       "category": "research_note"
     },
     {
       "path": "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md",
-      "blob_sha": "12deded23e3edf30e8628eb97d847f1bbe18d390",
-      "size_bytes": 13483,
+      "blob_sha": "706edbccf040a9db36e9a994107ef073437d9889",
+      "size_bytes": 13975,
       "category": "research_note"
     },
     {
       "path": "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
-      "blob_sha": "1651fcdd39740ffa52cc005483a30eb4b857ad28",
-      "size_bytes": 12816,
+      "blob_sha": "9385d1d0a1cf06a4cf989b8f7ddbb400d52a8b93",
+      "size_bytes": 13233,
       "category": "research_note"
     },
     {
@@ -131,14 +131,14 @@
     },
     {
       "path": "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
-      "blob_sha": "e2864fbf13cc50e1684ffe72eaa915e8b9d6a079",
-      "size_bytes": 9249,
+      "blob_sha": "f3a3c852941b76a047fa534b146f62f3a075ccb9",
+      "size_bytes": 9728,
       "category": "research_note"
     },
     {
       "path": "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
-      "blob_sha": "f6e8b90802ce693e6db8cbfc0fa50cbb25bc7911",
-      "size_bytes": 19103,
+      "blob_sha": "7870f1b49c4fe7ce18cbf1c94b9301c7c84343d5",
+      "size_bytes": 19630,
       "category": "research_note"
     },
     {
@@ -155,8 +155,8 @@
     },
     {
       "path": "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
-      "blob_sha": "5904cf40e28e4d648bd33c82e3053a19dd09ae5b",
-      "size_bytes": 7384,
+      "blob_sha": "071dc0fb6a9ec49378a6a7b1d9b37c07cd3f5531",
+      "size_bytes": 7913,
       "category": "research_note"
     },
     {
@@ -191,8 +191,8 @@
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
-      "blob_sha": "4bf64a063a0159f6e352e9db0620295320d3f158",
-      "size_bytes": 7330,
+      "blob_sha": "21e983f496d476d56bd37ebcfcb87cb476f5a646",
+      "size_bytes": 7767,
       "category": "research_note"
     },
     {
@@ -221,8 +221,8 @@
     },
     {
       "path": "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md",
-      "blob_sha": "bd9a413f6c063e2df8a6cf52c6c12633187b75c9",
-      "size_bytes": 5312,
+      "blob_sha": "727d9722f1f0416b0ee04c88344faf28a3186a9b",
+      "size_bytes": 5694,
       "category": "research_note"
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "395db0b959055b07d329d5d6177c1b1b5530e240",
-      "size_bytes": 6832,
+      "blob_sha": "25bc75bc786ad59f1a899d73fc5d1a06bf7b403c",
+      "size_bytes": 7279,
       "category": "research_note"
     },
     {
@@ -371,8 +371,8 @@
     },
     {
       "path": "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "20c56352aaee80b67f0d31f257ca727a462a0ef2",
-      "size_bytes": 5631,
+      "blob_sha": "6543d41d38efc964bcd9824d24947a537ea70e85",
+      "size_bytes": 6081,
       "category": "research_note"
     },
     {
@@ -383,8 +383,8 @@
     },
     {
       "path": "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
-      "blob_sha": "55c3dbb362606aaf36c3c7a12139ee63d6780a23",
-      "size_bytes": 18902,
+      "blob_sha": "4e7d0f58f27c7411ba7d69485093c2f696809f5f",
+      "size_bytes": 19426,
       "category": "research_note"
     },
     {
@@ -413,8 +413,8 @@
     },
     {
       "path": "RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md",
-      "blob_sha": "ad3efc04fb1f64925bfa495b346164e9e3423d0c",
-      "size_bytes": 18511,
+      "blob_sha": "38b795729ab7a88102db3ed2d88b3ef13d8d6aa4",
+      "size_bytes": 18992,
       "category": "research_note"
     },
     {
@@ -437,8 +437,8 @@
     },
     {
       "path": "RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md",
-      "blob_sha": "6f941b2c357383604b55313a2783a7cfc50428c3",
-      "size_bytes": 4977,
+      "blob_sha": "bf79d7ab5fa39ec12e79c8f8025163deefdd0b88",
+      "size_bytes": 5461,
       "category": "research_note"
     },
     {
@@ -467,14 +467,14 @@
     },
     {
       "path": "RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md",
-      "blob_sha": "e048767e66832f71b8ac7daf225e3949cf9f9876",
-      "size_bytes": 3203,
+      "blob_sha": "16f7a720b50680282042a1213c229fb00f2ef86e",
+      "size_bytes": 3650,
       "category": "research_note"
     },
     {
       "path": "README.md",
-      "blob_sha": "b467cdb92e55f2cec037aa8ffcb27c9bcc9ec5ed",
-      "size_bytes": 6298,
+      "blob_sha": "5eab5b1fbb06bbb275b93500f35dc126c79de894",
+      "size_bytes": 6563,
       "category": "governance"
     },
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "d8a371f1d32985ae97fa03f60bd88d5b082eb8ec",
-      "size_bytes": 34844,
+      "blob_sha": "2455a3598a230c69c7396005b3e5d49d1760bed7",
+      "size_bytes": 35513,
       "category": "research_note"
     },
     {
@@ -533,14 +533,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "0026949585011bd9f0b85b2c02666906cf3c6e92",
-      "size_bytes": 20674,
+      "blob_sha": "327d5470a82137d27ce8347b4ab002eee559dd7d",
+      "size_bytes": 21348,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "d020413bba1c0cb500060a20bc8a7601ce6bacee",
-      "size_bytes": 17211,
+      "blob_sha": "ceceffcfaec88814206b848fa3efaa8545f19de2",
+      "size_bytes": 17476,
       "category": "governance"
     },
     {
@@ -551,8 +551,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b8f7ccc9e18574fe44ba4025913b1d7ebe85c068",
-      "size_bytes": 22394,
+      "blob_sha": "c4a15b94ab15ac4a7009323ef9864bd610bf7969",
+      "size_bytes": 23184,
       "category": "governance"
     },
     {
@@ -574,6 +574,12 @@
       "category": "structured_data"
     },
     {
+      "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
+      "blob_sha": "cbaf1f34d8fcbd416f4e345c62904b44aa30d620",
+      "size_bytes": 27066,
+      "category": "research_note"
+    },
+    {
       "path": "SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md",
       "blob_sha": "9bbc9e1ea68ebe2cb6c4bfe10366a0fa4d970e34",
       "size_bytes": 5089,
@@ -587,8 +593,8 @@
     },
     {
       "path": "SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md",
-      "blob_sha": "3cb5af2b0ba06c4a501153e5fc7fdff8fbb5c181",
-      "size_bytes": 5034,
+      "blob_sha": "fc65d3428a524229e5d5c996884b5ef3520cba7b",
+      "size_bytes": 5490,
       "category": "research_note"
     },
     {
@@ -605,8 +611,8 @@
     },
     {
       "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md",
-      "blob_sha": "8f69ade137bd2dd59940fab14fe1c4ee15e7e82c",
-      "size_bytes": 10898,
+      "blob_sha": "c1cbcfa23afde875f9a979ca219cf885f0fd6322",
+      "size_bytes": 11307,
       "category": "research_note"
     },
     {
@@ -629,8 +635,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md",
-      "blob_sha": "7d63730faba26d8cf8df4094303f434bca4f3317",
-      "size_bytes": 4777,
+      "blob_sha": "516d47527ca025c2a59d2d1b0703ced1369405c9",
+      "size_bytes": 5211,
       "category": "research_note"
     },
     {
@@ -659,8 +665,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
-      "blob_sha": "b410ce07db5fe35eb4e0c968f77864e48a2d5203",
-      "size_bytes": 7948,
+      "blob_sha": "14b1db1393d4523c624da38bb00aaddf22e1cff5",
+      "size_bytes": 8394,
       "category": "research_note"
     },
     {
