@@ -77,3 +77,8 @@ For every future computational claim, preserve: exact source input, software/ver
 ## M-28 reproducibility
 
 `genus_five_sum_kummer_local_fingerprints_audit.py` checks the six sum–difference identities symbolically and the `9×6` Kummer incidence matrix over `F_2`; it confirms rank 5, kernel `{000000,111111}`, and all 64 input vectors. The script was executed in the current analysis session and passed. It does not verify the hand proof of the atom-stratum valuation table, full valuation magnitudes, or a global obstruction.
+
+
+## M-29 reproducibility
+
+`genus_five_fourth_quotient_kummer_audit.py` checks the three algebraic factorizations of the fourth half's Kummer coordinates, the full `12×6` matrix rank/kernel, the row-span expressions for the fourth face, and all 64 input vectors. It was executed in the current analysis session and passed. It does not reprove Cipollini's imported doubling formula or establish a local Selmer obstruction.
