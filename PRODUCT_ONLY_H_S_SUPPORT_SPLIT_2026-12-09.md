@@ -4,6 +4,10 @@
 **Status:** proved conditional local valuation lemma; no branch elimination and no novelty claim.  
 **Scope:** a hypothetical cuboid in the product-only normal form, after the square conditions from the valuation synthesis.
 
+
+> **CRITICAL CORRECTION (2026-12-09):** The initial support-split lemma and its proof through the exact identity \(\gcd(h,s)=h_1\) are retained. The later section beginning “Stronger observation from the defining product for R” contains a false inference: two coordinates being p-adic units does not imply their sum/difference of squares is a p-adic unit. Consequently the claims \(h_1=1\), \(\gcd(h,s)=1\), \(\gcd(s,m)=1\), the unnormalized quotient \(t=(r^2+k)/s^2\), and the downstream LCM/master-tuple conclusions in the remainder of this file are **withdrawn**. Do not use them. The corrected normalization with \(h_1,h_0,s_0\), including the valid quotient \(t=(r^2+k)/s_0^2\), is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
+
+
 Let
 \[
 m=xyz=hr^2,\qquad \kappa=hk,\qquad
@@ -106,7 +110,7 @@ D_z^2\mid x^2+y^2.}
 This packages the one-coordinate part of the h-divisibility into three simultaneous divisibilities among the face-form expressions. It may be useful alongside the squarefree-kernel factorization of (R), but no contradiction follows from these divisibilities alone.
 
 
-## Stronger observation from the defining product for R
+## WITHDRAWN: invalid “stronger observation” from the defining product for R
 
 There is a simpler fact that collapses the remaining one-coordinate support. If (p) divides exactly one of (x,y,z), then it divides none of
 [
