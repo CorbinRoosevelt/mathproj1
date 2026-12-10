@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4b28f540af60aa3ef4b79a5e330fa24ffa4445a6",
+  "snapshot_commit": "7133589bd151055e2ff8a5207854dea0a0db899f",
   "count": 222,
   "entries": [
     {
@@ -119,7 +119,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "4e67228fc989648a4151cafcc8e7e90e451ca441",
+      "blob_sha": "d32f4c2321b4668582674178638256caa80a57d1",
       "size_bytes": 22487,
       "category": "structured_data"
     },
@@ -179,14 +179,14 @@
     },
     {
       "path": "coupled_six_gaussian_generator_audit.py",
-      "blob_sha": "fc7a43a2e738b258f660adea4f9efa2794b12b1b",
-      "size_bytes": 2332,
+      "blob_sha": "cd02d1f78aad9aab64b46ca7176c18690859e810",
+      "size_bytes": 3740,
       "category": "computational_script"
     },
     {
       "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
-      "blob_sha": "4ab4c32963109513bd2c917ce1e46d37e9419ba4",
-      "size_bytes": 11512,
+      "blob_sha": "e8388864d3931d40cb3f59e9f1f00cf16ca64f5c",
+      "size_bytes": 13054,
       "category": "research_note"
     },
     {
