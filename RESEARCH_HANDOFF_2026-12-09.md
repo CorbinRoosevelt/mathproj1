@@ -1646,3 +1646,22 @@ If correct, the manuscript's Corollary 3 gives a much more direct route than the
 Important model distinction: Sato's quotient coordinates are \((a_1^2:a_2^2:a_3^2)\) on the original seven-coordinate cuboid surface, with four weight-four lines and three weight-two diagonals. The project's K3 model \(\kappa^2=(x^2+y^2)(x^2-z^2)(y^2-z^2)\) uses product-only variables \(x=E-B,y=F-C,z=D-G\) and a different six-line arrangement. Do not conflate the two.
 
 The manuscript names an exact computational repository and tag. Its README says `sh run_all.sh` reproduces Appendix A using Python 3 standard library, with A.5 computations serving as consistency checks rather than proof inputs. We have inspected the README, runner, `prop32/checks.py`, and `prop32/mirrors.py`; **we have not run the full script suite**. The critical independent audit tasks are: uniformization/congruence subgroup; Lemma 3.7 area identity; all local terms in Proposition 4.1; the arithmeticity of geodesic normal vectors; and the Proposition 5.3 intersection count. Full status and exact citations are in [EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md](EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md).
+
+
+## §73. Sato manuscript provenance correction and local Gauss–Bonnet audit (2026-12-09)
+
+**Identifier correction:** the cuboid PDF filename contains `2612.00964v1`, but this is not its arXiv identifier. The real arXiv:2612.00964 is Nathan Vander Werf's unrelated quantum-algebra paper *Generators and relations for (O_n^circ(V))*. Exact-title searches in this pass found the Sato cuboid manuscript only on Hexagon, where it is dated December 10, 2026. Treat it as a future-dated, unverified external manuscript, not an arXiv preprint or established theorem. The source repository named in it is useful for reproducibility but does not independently establish publication status.
+
+**Independent Proposition 4.1 local-term audit:** the global constants check: Lemma 3.7 gives ((2pi)^{-1}int
+u^*omega=3N), and (h=(2/3)
+u^*omega) therefore has area (4pi N), so ((2pi)^{-1}int h=2N). Gauss–Bonnet and (K(h)leq-1) give (2Nleq2g-2+sumho_q). The four local estimates are:
+- interior ramification: (ho_q=-kleq0);
+- on (Lsetminus E): (ho_q=max(1-m,1-b_q/2)leq b_q/2), equality only for (b_q=1);
+- on (Esetminus L): (ho_q=1leq a_q), equality only for (a_q=1);
+- on (Ecap L): (ho_q=1leq a_q+b_q/2), strictly, since (a_q,b_qgeq1).
+
+Summing gives (sumho_qleq(E+L/2)cdot C=2N), hence (ggeq1). The equality case forces the stated transversality, avoidance of (Ecap L), immersion away from the boundary, and total geodesy. I found no arithmetic/sign inconsistency in these local estimates. This is not a proof of the global analytic area lemma or of the ball-quotient uniformization on which it relies.
+
+The external tagged repository README lists finite computations for the group and stabilizer data; it explicitly describes the A.5 sweeps as consistency checks not used in the proofs. There is no `prop41/` script suite. I have not run the complete `run_all.sh` in this pass.
+
+**Current status:** local Proposition 4.1 calculation: internally audited, no error found. Uniformization, cusp/toroidal area identity, and arithmetic stabilizer classification: still not independently verified. If the claimed classification is true, the user's standing Vojta hypothesis would imply conditional finiteness of rational perfect cuboids up to scaling, not nonexistence. See `EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md` for the complete audit and provenance references.
