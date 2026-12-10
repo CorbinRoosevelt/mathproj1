@@ -217,3 +217,8 @@ Within each triangle, \(\gcd(m_i,m_i+n_i)=1\). No pairwise-coprimality claim bet
 ## K4 perfect-matching crosslink
 
 The leg pairs \((AD,BC)\), \((BD,AC)\), \((CD,AB)\) are the three perfect matchings of the physical K4; each \(K_i\) is the complementary four-cycle product. The pairwise gcds of the normalizers are the omitted matchings, and the three F2 normalizer rows are pairwise sums of the physical edge-incidence rows. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Torsion-index star code across all three matching triangles
+
+See `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`: the three primitive matching triangles jointly encode each odd T-branch prime as one of four vertex-stars, with t2/t3 giving B/C and t1 giving A/D according to the q_A valuation leader. This refines the first-triangle area/index dictionary without adding a fourth congruent-number curve.
