@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "982e2fe90fb0895e32546bdd2b21fb818b8a715c",
-  "count": 138,
+  "snapshot_commit": "3278a0182d35fe340a79ddac1fce796d497f052e",
+  "count": 140,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "d664ed4fa8f3bfc040b1b8c372a36a4ea8ca9006",
-      "size_bytes": 10516,
+      "blob_sha": "7d074071d83b9a21f7d239b0ad7f0359d8e341e9",
+      "size_bytes": 10707,
       "category": "structured_data"
     },
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "465ea5c4a4dc43c5dd97c5b080e8e9c7f4f88c38",
-      "size_bytes": 9504,
+      "blob_sha": "b6e285afd072d88b6e8ac258f74eb8de160a8c24",
+      "size_bytes": 9944,
       "category": "research_note"
     },
     {
@@ -157,6 +157,12 @@
       "path": "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
       "blob_sha": "45049b262e4bf622e097bba55fc48b7781cd4923",
       "size_bytes": 8349,
+      "category": "research_note"
+    },
+    {
+      "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
+      "blob_sha": "ebb4eadfba40626271090d61c9266367978c4f39",
+      "size_bytes": 10911,
       "category": "research_note"
     },
     {
@@ -230,6 +236,24 @@
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+      "blob_sha": "6d8fab820e36f43adb826fb5c29a7b6fcc30490c",
+      "size_bytes": 6429,
+      "category": "research_note"
+    },
+    {
+      "path": "genus_five_half_kummer_sum_matrix_audit.py",
+      "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
+      "size_bytes": 2001,
+      "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+      "blob_sha": "434bfd4970dc72a061e831f1164053e950c318e2",
+      "size_bytes": 11941,
+      "category": "research_note"
     },
     {
       "path": "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
@@ -310,6 +334,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md",
+      "blob_sha": "e2a08fdd55707312521f36658c56c889a925947b",
+      "size_bytes": 32012,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_WATCH_2026-12-09.md",
       "blob_sha": "b939a07e012a11b886ed15b06d07c742820b8a8d",
       "size_bytes": 3229,
@@ -366,8 +396,8 @@
     {
       "path": "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
       "category": "research_note",
-      "blob_sha": "4d2c597158988d41ab557f64bf9613365fa03477",
-      "size_bytes": 9016
+      "blob_sha": "684627899b0978697285768233557665cae88b4c",
+      "size_bytes": 9515
     },
     {
       "path": "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
@@ -515,8 +545,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "7bb0f8a0de84a1dd4f59b96b726d0ca11b996ade",
-      "size_bytes": 9897,
+      "blob_sha": "053b1f897af78b2162a64e45ca2b3add570a7840",
+      "size_bytes": 10109,
       "category": "governance"
     },
     {
@@ -557,14 +587,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "9e4277da5424ff4a4f83feddf2684a6eb4c14c90",
-      "size_bytes": 24991,
+      "blob_sha": "f45e7a2f8f375ac630368b8303b1a3947c25e27b",
+      "size_bytes": 25390,
       "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "e658e5312e58d3ff20677ba0a0e771d19f6619a8",
-      "size_bytes": 58349,
+      "blob_sha": "4a27384a53a0524cbdcd61d7144051a7da949588",
+      "size_bytes": 59427,
       "category": "structured_data"
     },
     {
@@ -581,8 +611,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "3631ea464b40a30baf90caaad5c1a903816e46dd",
-      "size_bytes": 20979,
+      "blob_sha": "b091ed5938dc860fdd8275cb2a4c1983f0740958",
+      "size_bytes": 21372,
       "category": "governance"
     },
     {
@@ -593,8 +623,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "adfbf0dd71065ad338293b80ec9240858f133eb8",
-      "size_bytes": 32036,
+      "blob_sha": "ecd8274b3b4a3dd1598afd8360f3c5c7ffddc322",
+      "size_bytes": 32633,
       "category": "governance"
     },
     {
@@ -614,6 +644,12 @@
       "blob_sha": "95927d78ca92cd907dfe563437e616752b592044",
       "size_bytes": 4412,
       "category": "structured_data"
+    },
+    {
+      "path": "s3_equivariant_atom_decoder_audit.py",
+      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
+      "size_bytes": 2827,
+      "category": "computational_script"
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
@@ -683,8 +719,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md",
-      "blob_sha": "3ff1a38ed8adf22afa45fb553d328ff8355016ab",
-      "size_bytes": 7136,
+      "blob_sha": "dad14adefbbcbb16387eca9aac1fc130f73dcf8e",
+      "size_bytes": 7582,
       "category": "research_note"
     },
     {
@@ -806,30 +842,6 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "category": "computational_script"
-    },
-    {
-      "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
-      "blob_sha": "2df8cbb841f14d4a393a2f398c15d436ee87ae3f",
-      "size_bytes": 10436,
-      "category": "research_note"
-    },
-    {
-      "path": "LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md",
-      "blob_sha": "e2a08fdd55707312521f36658c56c889a925947b",
-      "size_bytes": 32012,
-      "category": "research_note"
-    },
-    {
-      "path": "s3_equivariant_atom_decoder_audit.py",
-      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
-      "size_bytes": 2827,
-      "category": "computational_script"
-    },
-    {
-      "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
-      "blob_sha": "b772b842debd0ba6be6cec046fad81cf910d5a55",
-      "size_bytes": 11433,
-      "category": "research_note"
     }
   ]
 }
