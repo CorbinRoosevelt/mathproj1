@@ -353,7 +353,9 @@ Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected squ
 \]
 This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \(d_0=d_{--}g_+\) with \(g_+=d_{+-}d_{-+}\), it also gives
 \[
-\boxed{d_{--}g_+q_1\mid r,\qquad\text{in particular }g_+\mid r.}
+\boxed{d_{--}g_+q_1\mid r,\qquad
+g_+\mid r,\qquad
+\frac{g_-}{\gcd(s,g_-)}=d_{--}q_1\mid\frac{r}{g_+}.}
 \]
 ## 7. Research status
 
