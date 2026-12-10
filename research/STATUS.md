@@ -471,3 +471,8 @@ The finer matching-pair table shows why the normalizer matrix is only a coarse q
 ## Three-triangle torsion star code (2026-12-10)
 
 Added `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. For every odd p|N in the all-odd rank-two T branch, the selected torsion index determines exactly one p-divisible leg in each of the three primitive matching-derived Pythagorean triangles. The three selected legs form a star in the physical K4: t2 is the B-star, t3 is the C-star, and t1 is the A- or D-star according to whether v_p(A) or v_p(D) is larger. The qB/qC cases use M-82's v_p(D)=v_p(q_i) refinement. The note is a scoped corollary of M-76/M-78/M-82, not a new active theorem family or a global obstruction. A finite valuation-pattern regression is in `three_triangle_torsion_star_audit.py`.
+
+
+## K4 cut-space interpretation of the torsion star code (2026-12-10)
+
+The six normalized-leg positions across the three matching triangles are ordered as the six edges of the physical K4. For odd p|N in the all-odd rank-two T branch, the prime-divisible leg vector is exactly one of the four vertex-star rows of the K4 incidence matrix. Those rows have rank 3 and span the cut space, orthogonal to the cycle space in `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. This is a different six-bit object from the physical gcd-atom support vector, despite sharing the edge labels. Details and finite audit: `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`, `three_triangle_torsion_star_audit.py`.
