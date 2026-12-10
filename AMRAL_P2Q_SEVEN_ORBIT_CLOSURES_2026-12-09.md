@@ -260,3 +260,8 @@ The proof assumes the seven-state model and the parameter domain \(t,s\in\mathbb
 ## 8. Consequence for repository priorities
 
 The common-hypotenuse route should no longer be described as wholly paused due to overlap. Its broad framework overlaps prior work, but this is a specific new rational-discriminant refinement of the 22-orbit frontier. The immediate next target is the 15 remaining discriminant classes in §6, especially the two sextic families and the two quartic products. The master-tuple E1 route remains the strongest direct global target; this \(p^2q\) result is a bounded factorization subproblem, not a replacement.
+
+
+## Cross-program links (second-generation)
+
+UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md supplies the seven-state setup; verify_p2q_discriminant_obstructions.py is the exact algebraic regression; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md and ATOM_VISIBILITY_MATRIX_2026-12-09.md suggest possible 5-adic annotations on the 15 remaining orbits, but the map from orbit labels to physical gcd atoms is not known.
