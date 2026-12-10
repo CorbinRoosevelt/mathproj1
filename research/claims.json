@@ -884,10 +884,10 @@
     },
     {
       "id": "M-15",
-      "statement": "In the all-three-odd T-target Kummer branch, the remaining condition product(1-t_i) square is equivalent to P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABC Z)^2, where Z^2=1+product_i((1+t_i)/(1-t_i)); hence ABC Z is an integer. For primitive Euclid parameters of the three derived triangles, product_i m_i(m_i+n_i)=(ABC Z/(2K_0))^2 with K_0=uveq_Aq_Bq_C, so 2K_0 divides ABC Z.",
+      "statement": "In the all-three-odd T-target Kummer branch, the remaining condition product(1-t_i) square is equivalent to P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABC Z)^2, where Z^2=1+product_i((1+t_i)/(1-t_i)); hence ABC Z is an integer. For primitive Euclid parameters of the three derived triangles, product_i m_i(m_i+n_i)=(ABC Z/(2K_0))^2 with K_0=uveq_Aq_Bq_C, so 2K_0 divides ABC Z. The square product also forces, for each prime p, an even sum of the three triangle-wise valuations; their parity vector is 000, 110, 101, or 011, and the sum of v2(m_i) is even.",
       "status": "hand_proof_in_scope",
       "scope": "hypothetical primitive cuboid; all-three-odd rank-two Kummer T-target only",
-      "evidence": "Exact half-angle identity on each derived right triangle, the existing hyperbola parametrization of the all-odd T branch, the exact leg-gcd product K_A K_B K_C=K_0^2, and primitive Euclid parametrization.",
+      "evidence": "Exact half-angle identity on each derived right triangle, the existing hyperbola parametrization of the all-odd T branch, the exact leg-gcd product K_A K_B K_C=K_0^2, and primitive Euclid parametrization. The prime-parity pattern follows immediately from the explicit square product and gcd(m_i,m_i+n_i)=1 within each primitive Euclid pair.",
       "depends_on": [
         "M-12",
         "M-13",
