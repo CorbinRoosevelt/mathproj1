@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 100,
+  "count": 102,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -364,8 +364,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "ec33351086a624b46ec0e78b13e0b7469bbcd57e",
-      "size_bytes": 31745
+      "blob_sha": "d2bdd61b8efed402667eeaf16599faef21b108d1",
+      "size_bytes": 32313
     },
     {
       "path": "replay_input_20260908.m",
@@ -382,8 +382,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "5ea69d1e0b2a42b78c0bfdd9b0ab36a7ef581967",
-      "size_bytes": 84494
+      "blob_sha": "8329963bc06f81f98e932c7bc576563bf7b04d0c",
+      "size_bytes": 87153
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -393,27 +393,27 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "e74d0d73086a57b5e666f3a0f8b679ece4a651a4",
-      "size_bytes": 37171,
+      "blob_sha": "cf42bb9f416b2fe87cdb4d84ed92f525d3a06784",
+      "size_bytes": 37829,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "9e39e6972adf0c7b0a3eda7d039e7c9aacce78d9",
-      "size_bytes": 42177
+      "blob_sha": "5a0b654299731401c1d66ebbe4bbf681de8e09d0",
+      "size_bytes": 42560
     },
     {
       "path": "research/sources.json",
       "kind": "research_note",
-      "blob_sha": "a7c5dbc519578b843cb79b96442513543b7a660b",
-      "size_bytes": 149710
+      "blob_sha": "f6383f011086fe367b611962dcc86bc7cb490e90",
+      "size_bytes": 150135
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "ed707ca7324e424d3e537f7592991caa16415883",
-      "size_bytes": 82075
+      "blob_sha": "abab18636e2d72f5b4f0186e6cc727661a0f7189",
+      "size_bytes": 82772
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -438,6 +438,20 @@
       "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
       "size_bytes": 2827,
       "kind": "python_source"
+    },
+    {
+      "path": "s4_atom_representation_audit.py",
+      "blob_sha": "85d83f11fe9c6c91e7d94208293e7a887dd65f3a",
+      "size_bytes": 2598,
+      "kind": "verification_script",
+      "description": "Exact F2 audit of all 24 S4 permutations in the M-22 observation basis."
+    },
+    {
+      "path": "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
+      "blob_sha": "3baf1a2b1199452c48d28e730128bbf81a11d8c2",
+      "size_bytes": 7533,
+      "kind": "research_note",
+      "description": "M-84: S4 action on the cuboid surface's four square vertices induces the K4 edge action on the six gcd atoms; transported to M-22 coordinates."
     },
     {
       "path": "support_stratified_e1_common_content_audit.py",
@@ -608,8 +622,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "cfc4226ccdfb5dcc9e8c154afc3e1e2bc0c9923e",
-      "size_bytes": 10338,
+      "blob_sha": "bc73290df7c3520fc1cf377aceeb9bada116c66e",
+      "size_bytes": 10869,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
