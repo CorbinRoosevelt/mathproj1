@@ -17,6 +17,10 @@ There are several independent reductions, but none currently closes the global p
 5. **Sharipov polynomial route.** The first two intermediate irreducibility conjectures have substantial proofs; the third remains open with many factorization patterns excluded. This is complementary, not yet a complete cuboid exclusion.
 6. **Common-hypotenuse (p^2q) slice — new bounded refinement.** The AMRAL seven-state reduction lists 22 open conjugation-orbits for body diagonal g=p^2q. A new exact discriminant argument in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` closes seven, leaving 15. This is a genuine subcase reduction, not a proof that all p^2q diagonals are impossible.
 
+## Literature update — 2026-12-09
+
+The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sources.json` (31 records). Most important additions: Asiryan's Q2 factorization normal form for the degree-12 polynomial (54/76 patterns excluded, 22 remain); Weilun Da's Gaussian norm criterion (unreviewed preprint); AMRAL's closed 448:1073 rational slice and bounded (g\le10^{12}) search; Daiki Ando's Prym/Chabauty fixed-parameter method (with a preliminary warning about its generic-rank argument); and the yachi quarter-triangle Kummer formalization. The source registry corrects the third-polynomial identifier to arXiv:2611.10012. These leads are now represented in the claim ledger; none changes the global open status.
+
 ## Recommended priority
 
 **Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to test whether the crossed-Pythagorean system in `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` plus the known master gcd factorization forces an impossible primitive parametrization. The result is not assumed true.
