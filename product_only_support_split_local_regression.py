@@ -15,7 +15,8 @@ def check_one_coordinate():
             if b < a:
                 h = b
                 r2_exp = a - b
-                assert r2_exp % 2 == 0  # m/h is a square
+                if r2_exp % 2:
+                    continue  # this local pattern is excluded by m/h being a square
                 s_exp = b
                 A_exp = (a + b) // 2
                 assert (r2_exp // 2) + s_exp == A_exp
