@@ -30,7 +30,7 @@
       "url": "https://arxiv.org/abs/2605.00573",
       "type": "preprint",
       "status": "conjecture_and_method",
-      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only. Primary-source reading: fixed (m,n) master-hit quartic H_mn:s^2=V2^2 t^4+(4U2^2-2V2^2)t^2+V2^2, elliptic curve E_mn and rational function tau(P)=t^2; MW point enumeration yields Master-Hits. Universal exponent-one blocker is explicitly Conjecture 4.1, empirically verified on 151,575 fully factored hits; blocker prime must be coprime to 29 canonical expressions. The paper gives counterexamples to largest-prime and weaker variants. Gaussian split-prime valuation interpretation is key."
+      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only. Primary-source reading: fixed (m,n) master-hit quartic H_mn:s^2=V2^2 t^4+(4U2^2-2V2^2)t^2+V2^2, elliptic curve E_mn and rational function tau(P)=t^2; MW point enumeration yields Master-Hits. Universal exponent-one blocker is explicitly Conjecture 4.1, empirically verified on 151,575 fully factored hits; blocker prime must be coprime to 29 canonical expressions. The paper gives counterexamples to largest-prime and weaker variants. Gaussian split-prime valuation interpretation is key. Full primary HTML text §§2–5 read in the 2026-12-10 archive sweep. Repository M-04 is an exact refinement of Lemma 4.13: g0=delta*c with coprime delta=gcd(U1,U2), c=gcd(W1,V2). The two Gaussian gcd channels in Proposition 4.21 have disjoint prime support; residual exponent-two factors remain not visible in these gcds. Do not conflate blocker primes (coprime to the canonical parameter list) with physical primes p|N in M-32."
     },
     {
       "id": "SRC-CIP",
@@ -40,7 +40,7 @@
       "url": "https://arxiv.org/abs/2609.14526",
       "type": "preprint",
       "status": "external_bounded_theorem_claim",
-      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; direct genus-five curve C_{U,V,W}, four split elliptic quotients and explicit correlated halves; Kummer parity lemma, rank-zero/torsion/lift-count methods, genus-two/bielliptic QC, Gaussian/CRT and p-adic height/Kummer sieve. Exact repository coordinate crosswalk: (tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A), with M-25 N_i support translated to U_1U/g, V_1U/g, U_1V/g. Bounded theorem claim only. All-order p-adic height-tail derivation is in companion package proof file and has not been independently audited/replayed by this repository."
+      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; direct genus-five curve C_{U,V,W}, four split elliptic quotients and explicit correlated halves; Kummer parity lemma, rank-zero/torsion/lift-count methods, genus-two/bielliptic QC, Gaussian/CRT and p-adic height/Kummer sieve. Exact repository coordinate crosswalk: (tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A), with M-25 N_i support translated to U_1U/g, V_1U/g, U_1V/g. Bounded theorem claim only. All-order p-adic height-tail derivation is in companion package proof file and has not been independently audited/replayed by this repository. 2026-12-10 archive sweep rechecked that the four-quotient genus-five/Kummer method is a separate fibre geometry from the global projective cuboid surface in SRC-SATO; M-32 supplies local physical valuation magnitudes complementary to, not identical with, the quotient-face Kummer support."
     },
     {
       "id": "SRC-ASI-RANK",
@@ -90,7 +90,7 @@
       "url": "https://arxiv.org/abs/2611.10012",
       "type": "preprint",
       "status": "external_partial_theorem",
-      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility. Abstract checked: a uniform Q_2 normal form, Newton polygons, Hensel lifting and Q_2(i)-norm obstruction exclude 54 of 76 nontrivial complete degree partitions of the third degree-12 Sharipov polynomial. Exactly 22 necessary patterns remain; their realizability is not claimed and full irreducibility remains open."
+      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility. Abstract checked: a uniform Q_2 normal form, Newton polygons, Hensel lifting and Q_2(i)-norm obstruction exclude 54 of 76 nontrivial complete degree partitions of the third degree-12 Sharipov polynomial. Exactly 22 necessary patterns remain; their realizability is not claimed and full irreducibility remains open. 2026-12-10 archive search followed the repository's Q_2(i), Newton-polygon, and Sharipov-polynomial keywords. The 54/76 exclusion is partial factorization-pattern control only; the remaining 22 patterns are not claimed realized, and no full irreducibility/nonexistence conclusion follows."
     },
     {
       "id": "SRC-ST",
@@ -175,7 +175,7 @@
       "url": "https://zenodo.org/records/24702719",
       "type": "AI_assisted_preprint",
       "status": "unverified",
-      "notes": "AI-assisted, not human peer-reviewed; no independent proof audit."
+      "notes": "AI-assisted, not human peer-reviewed; no independent proof audit. 2026-12-10 sweep: only the aiXiv metadata/abstract was accessible; primary proof not audited. Its edge variable R=a (odd) or a/2 (even) is distinct from repository N=sf(ABCD/2). Possible atom-valuation translation is exploratory only."
     },
     {
       "id": "SRC-SATO",
@@ -185,7 +185,7 @@
       "url": "https://hexagonmath.org/pdf/2612.00964v1",
       "type": "repository_manuscript",
       "status": "unverified_future_dated",
-      "notes": "Dated 2026-12-10 in metadata; not an arXiv ID; not peer-reviewed; proof audit incomplete."
+      "notes": "Dated 2026-12-10 in metadata; not an arXiv ID; not peer-reviewed; proof audit incomplete. Archive sweep inspected the Hexagon record and available PDF text. The manuscript claims 32 conics + 60 genus-one curves and a Bombieri-Lang-conditional finiteness consequence; it is labelled primarily AI-generated with no human understanding recorded and no bibliography entries. The extracted text has an unresolved count inconsistency (92 listed curves versus a later reference to 140 curves). Keep unverified; not a source for an adopted theorem yet."
     },
     {
       "id": "SRC-AMRAL-P2Q-ORBIT",
@@ -355,7 +355,7 @@
       "url": "https://arxivorg.ru/mathematics/fundamentalnoe-diofantovo-uravnenie-sovershennogo-kuboida-i-arifmeticheskie-ogra/",
       "type": "unreviewed_repository_preprint",
       "status": "useful_divisor_reformulation_with_proof_gap",
-      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Two direct proof gaps: (i) lines 157-164 use an invalid inequality to claim the quadratic denominator Z is always negative, so the selected single-root formula is not established; (ii) the claimed map in lines 203-205 to E_1: Y^2=X^3-X actually gives Y^2=X^3-u^2 X with u=x_1 x_2>1, so the fixed E_1 contradiction does not follow. Archive explicitly states it does not peer-review submissions. Useful divisor viewpoint, but do not rely on its two claimed eliminations as written."
+      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Two direct proof gaps: (i) lines 157-164 use an invalid inequality to claim the quadratic denominator Z is always negative, so the selected single-root formula is not established; (ii) the claimed map in lines 203-205 to E_1: Y^2=X^3-X actually gives Y^2=X^3-u^2 X with u=x_1 x_2>1, so the fixed E_1 contradiction does not follow. Archive explicitly states it does not peer-review submissions. Useful divisor viewpoint, but do not rely on its two claimed eliminations as written. 2026-12-10 archive sweep read the extracted full text. The common-odd-leg divisor parametrization X_i=(h^2-f_i^2)/(2f_i), Z_i=(h^2+f_i^2)/(2f_i) is useful as an alternate coordinate chart; no exact map to the six physical gcd atoms is known. Existing proof-gap cautions remain."
     },
     {
       "id": "SRC-AMRAL-R23",
