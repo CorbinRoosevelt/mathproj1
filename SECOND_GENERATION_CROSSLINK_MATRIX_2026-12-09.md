@@ -382,3 +382,8 @@ The two Gaussian gcds in Peschmann's §4.5 are exactly the complementary pairing
 \gcd(am-bn,an-bm)=d_{++}d_{--}.
 \]
 For p|q_A, this means the M-38 torsion residue is +1 exactly on the second Gaussian gcd channel and −1 on the first. In the perfect-cuboid setting d_{--} is excluded, but d_{++} and d_{+-}/d_{-+} still realize opposite signs. Since Peschmann's Remark 4.20 says the square of either Gaussian gcd divides f1, every q_A prime has v_p(f1)>=2 and cannot be an exponent-one blocker; it also divides canonical entries U1,U2, so it cannot be an outside-parameter blocker. This does not exclude exponent 3 or higher. Exact proof and bounded audit: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py (M-41).
+
+
+## Three-matching normalizer / dual-Kummer crosslink
+
+The derived-triangle normalizers are the complementary four-cycles of the physical K4, and their pairwise gcds are the three omitted perfect matchings. Their parity rows are \(b+c,a+c,a+b\), so they add no rank to M-22/M-77. Under M-31, the three omitted matchings map to the Kummer support pairs \(\{BG,GD\}\), \(\{0,BD\}\), and \(\{BE,ED\}\), respectively. This is a support-label crosswalk, not simultaneous nonzero Kummer data. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
