@@ -112,7 +112,7 @@ for one \(\lambda\in\mathbb F_2\), then every old Kummer vector is unchanged. Ea
 \[
 \lambda+\lambda+\lambda=\lambda,
 \]
-so all three \(\rho\)-bits flip together; \(H_3\) kills that common flip. Therefore the fifth elliptic factor does **not** remove M-29's common all-six twist.
+so all three \(\rho\)-bits flip together; \(H_K\) kills that common flip. Therefore the fifth elliptic factor does **not** remove M-29's common all-six twist.
 
 This is a precise negative result: adding the fifth distinguished elliptic Kummer vector does not resolve the old common-twist ambiguity. It is nevertheless useful, because it gives the exact affine gluing relation that five independent elliptic classes would have to satisfy in order to come from the same genus-five point.
 
@@ -124,9 +124,9 @@ The result does **not** show that the full-five descent is this five-factor cons
 
 ## 5. Matrix and graph interpretation
 
-There are now three appearances of the same operator \(H_3\):
-1. pairwise products on each of the five elliptic halves;
-2. the affine Gaussian torsion-orientation map O2;
+There are now three appearances of the same rank-two pairwise-sum operator (with row permutations determined by output ordering):
+1. pairwise products on each of the five elliptic halves, in Kummer order \((xy,xz,yz)\);
+2. the affine Gaussian torsion-orientation map O2, whose displayed rows are a permutation of the Kummer rows;
 3. the character/divisor incidence of the genus-five infinity table.
 
 M-89 identifies the six unweighted sum forms with six weight-one/weight-two characters. M-90 adds the complementary elliptic factor and its weighted sums. M-91 shows that these weighted sums are not independent: their Kummer vector is an affine recombination of the four earlier quotient vectors. The common-flip kernel is therefore a genuine shared gauge direction across the five-factor distinguished-point system.
