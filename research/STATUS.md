@@ -144,3 +144,6 @@ Added `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. The six pairwise gcd ato
 ## Fourth-generation matrix synthesis: opposite-edge quotient (2026-12-09)
 
 Added OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The six K4 atoms pair into the three opposite-edge products X=[u q_B], Y=[v q_C], Z=[e q_A]. The derived-triangle gcd/Beauville classes are exactly XY, YZ, XZ. Their 3x3 F2 map has rank 2 and diagonal kernel <(1,1,1)>: the character plane forgets one common square-class twist. This is a precise compression and a new repository-level synthesis relative to the inspected K4/visibility notes, not an absolute priority claim. M-20 records the identity. No cuboid case is eliminated. The next task is to determine whether signed p-adic gaps on opposite pairs and the common twist control the Kummer-T index/sign; this requires valuation analysis of the actual half-angle formulas, including cancellation.
+
+
+**M-20 refinement:** the common twist in the opposite-edge quotient is fixed by the physical six-atom product L=[uve q_Aq_Bq_C]=XYZ. Since K_AK_BK_C=L^2, the three derived-triangle classes plus L recover X=L[K_B], Y=L[K_C], Z=L[K_A]. This does not yet recover the Kummer-T index/sign.
