@@ -130,3 +130,8 @@ The genus-five master-fiber curve is the B-star cover of the physical cuboid K4,
 ## Genus-five infinity character matrix
 
 The six half-Kummer functions have divisors at the eight rational infinity points given by six weight-one/weight-two characters of the (Z/2)^3 deck group. The omitted triple character defines the genus-two quotient contributing the final two elliptic factors. Exact divisor orders and the Hadamard audit are recorded here: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md. The divisors are principal; no new arithmetic obstruction or full-five descent is claimed.
+
+
+## Fifth elliptic factor half (M-90)
+
+The genus-five point also maps to the complementary E_B quotient of the triple-product genus-two curve. Its split-cubic Kummer factors are squares, and a generic tangent formula gives an explicit rational half. The new Kummer factors are weighted sums VE+UG, WE+UD, WG+VD. Derivation and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-10/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This is not a reconstruction of the paper's full-five descent.
