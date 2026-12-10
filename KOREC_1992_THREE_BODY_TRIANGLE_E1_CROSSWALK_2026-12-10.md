@@ -106,44 +106,33 @@ What Korec does not provide in the form used by M-50:
 
 Thus the correct novelty boundary is not “three Gaussian representations” but the **exact six-atom/master/E1 normalization dictionary and its coupling to the Kummer and torsion data**.
 
-## 4. Comparison with M-51: Korec's compatibility equation is a candidate tool for the missing residual relation
+## 4. Comparison with M-51: exact parameterization, no extra lambda constraint
 
-For (p\mid q_B), M-51 gives
+On the equal-valuation q_B and q_C strata, M-51 gives
 \[
-\lambda_p=\rho_2(p)\,\theta_B(p)\,\overline{K/T},
-\qquad
-\theta_B=\overline{(F/p^h)/(B/p^h)}.
+\lambda_p=\rho_2\theta_B(K/T),\qquad
+\lambda_p=\rho_3\theta_C(K/T),
 \]
-For (p\mid q_C),
+while M-54 gives the common physical identity
 \[
-\lambda_p=\rho_3(p)\,\theta_C(p)\,\overline{K/T},
-\qquad
-\theta_C=\overline{(E/p^h)/(C/p^h)}.
+\lambda_p=\theta_B\theta_C=\overline{EF/BC}.
 \]
-M-54 shows both residual selectors equal the same physical ratio \(\overline{EF/BC}\) on their equal-valuation strata. M-52 supplies a 13-adic countermodel to the tempting but false shortcut \(\lambda_p=\rho_i\).
+The physical body-triangle slopes are
+\[
+\theta_B=F/B,\quad\theta_C=E/C,\quad\theta_A=G/A.
+\]
 
-The factors \(\theta_B,\theta_C\) are precisely normalized leg-orientation data from the body-diagonal Gaussian integers \((F+iB)/q_B\) and \((E+iC)/q_C\). Korec's (a_i,b_i) parameters in Theorem 3.1 encode the complementary (n)-parts of these three body-triangle Gaussian factorizations, while (k_i) records the selected (q^2)-allocation. His Theorem 3.2 is not a new source of compatibility: it is exactly the face equation B²+C²=G². Only Theorem 3.1's simultaneous Gaussian parameterization remains potentially useful for a finer parameter-level analysis.
-
-The exact physical indexing is
+Korec's correct indexed correspondence is
 \[
 (x_1,y_1)=(B,F),\quad(x_2,y_2)=(C,E),\quad(x_3,y_3)=(A,G),
 \]
-because Korec's defining equations are
+where x_i^2+y_i^2=D^2. The q_B, q_C, q_A rational common-leg states are k_1=0,k_2=0,k_3=0, respectively. In those selected states, Theorem 3.1 gives
 \[
-x_1^2+x_2^2=y_3^2,\quad
-x_1^2+x_3^2=y_2^2,\quad
-x_2^2+x_3^2=y_1^2,\quad
-x_i^2+y_i^2=z^2.
+\theta_B=a_1/(4b_1),\quad
+\theta_C=a_2/(4b_2),\quad
+\theta_A=G/A=4b_3/a_3.
 \]
-Thus k_1=0 corresponds to q_B, k_2=0 to q_C, and k_3=0 to q_A. On a selected rational q-block, Theorem 3.1 gives
-\[
-\boxed{
-\theta_B=F/B=a_1/(4b_1)\ (k_1=0),\qquad
-\theta_C=E/C=a_2/(4b_2)\ (k_2=0),\qquad
-\theta_A=G/A=4b_3/a_3\ (k_3=0),
-}
-\]
-with common p-adic valuations removed before reduction. For the nonselected i=1,2 coordinates, the exact slopes are
+For i=1,2 and k_i=1,2, the other slope formulae are
 \[
 \frac{y_i}{x_i}=
 \begin{cases}
@@ -151,7 +140,7 @@ with common p-adic valuations removed before reduction. For the nonselected i=1,
 \dfrac{|a_i u-16b_i v|}{4|b_i u+a_i v|},&k_i=2.
 \end{cases}
 \]
-For i=3 the orientation is reversed in the displayed theorem formulas:
+The i=3 formula is reversed because Korec writes y_3/4 and x_3 in the opposite positions:
 \[
 \frac{y_3}{x_3}=
 \begin{cases}
@@ -160,43 +149,36 @@ For i=3 the orientation is reversed in the displayed theorem formulas:
 \end{cases}
 \]
 
-### What Theorem 3.2 actually says
+This makes the q_B/q_C residual selector explicit in Korec's parameters:
+\[
+\lambda_p=\frac{a_1}{4b_1}\,
+\frac{|a_2u\pm16b_2v|}{4|b_2u\mp a_2v|}
+\quad (k_1=0,\ k_2\in\{1,2\}),
+\]
+with the signs paired according to k_2, and the symmetric expression when k_2=0. This is a parameter expression for the already-known physical ratio, not a new restriction.
 
-Theorem 3.2 defines
+The decisive point is Theorem 3.2. It defines
 \[
 Q_i=
 \begin{cases}
 b_i^2(u^2+16v^2),&k_i=0,\\
 (b_i u-a_i v)^2,&k_i=1,\\
-(b_i u+a_i v)^2,&k_i=2.
+(b_i u+a_i v)^2,&k_i=2,
 \end{cases}
 \]
-But by the explicit formulas of Theorem 3.1, these are not three independent body-slope constraints:
+and Theorem 3.1 gives
 \[
-Q_1=(x_1/4)^2,\qquad Q_2=(x_2/4)^2,\qquad Q_3=(y_3/4)^2.
+Q_1=(x_1/4)^2,\quad Q_2=(x_2/4)^2,\quad Q_3=(y_3/4)^2.
 \]
-Therefore its equation
+Therefore Q_1+Q_2−Q_3=0 is exactly
 \[
-Q_1+Q_2-Q_3=0
-\]
-is exactly
-\[
-x_1^2+x_2^2=y_3^2,
-\]
-which under the physical identification is simply
-\[
+x_1^2+x_2^2=y_3^2
+\quad\Longleftrightarrow\quad
 \boxed{B^2+C^2=G^2.}
 \]
-That is already one of the cuboid's defining face-diagonal equations. The proof on p. 570 of Korec's paper explicitly starts from this equation (3.2.5) and obtains the parameter form by substitution. Thus Theorem 3.2 supplies no additional independent restriction on the residual selector \(\lambda_p\).
+Korec's proof explicitly starts from this face equation as (3.2.5) and derives the parameter identity by substitution. It is not a new three-body compatibility law. Consequently Theorem 3.2 cannot eliminate the Korec factor coordinates to yield an independent lambda-only congruence or side-selection rule.
 
-For q_B and q_C, M-54 remains
-\[
-\lambda_p=\theta_B\theta_C.
-\]
-Korec's Theorem 3.1 expresses the selected factor as a_i/(4b_i) and the other slope by the formulas above, but Theorem 3.2 merely restates the face triangle B²+C²=G². It does not eliminate the factor coordinates to give a new lambda-only congruence or sign rule. The earlier proposed elimination target based on Theorem 3.2 is therefore closed: it is a reformulation of an existing cuboid identity, not a new obstruction.
-
-This does not invalidate the usefulness of Korec's Theorem 3.1 as a parameterization of the three body-diagonal Gaussian factorizations. It does invalidate the claim that Theorem 3.2 contributes a new three-body compatibility law beyond the original cuboid equations.
-
+Theorem 3.1 remains relevant prior art for simultaneous Gaussian parameterization of all three body-diagonal triangles with common n,q. But its parameters are simply coordinates for the existing six Pythagorean equations. M-52's 13-adic model already shows that those six local equations do not force lambda_p=rho_i or lambda_p in {+1,-1}. Any global strengthening must use integral positivity, gcd, parity, or height information not captured by the local face equation.
 ## 5. Other Korec antecedents relevant to M-75/M-79
 
 - Lemma 2.1: every prime divisor of the primitive body diagonal is (1\bmod4). This is direct prior art for split-prime support of (D), but does not classify the six physical atoms.
