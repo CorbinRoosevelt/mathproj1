@@ -54,7 +54,7 @@ Equivalently, the primitive Gaussian integer
 \]
 is a Gaussian square up to a unit:
 \[
-\boxed{\frac{T+iK}{h}=i(r+is)^2}
+\boxed{\frac{T+iK}{h}=i(r-is)^2}
 \]
 after choosing the signs of \(r,s\) consistently. The unit \(i\) occurs because \(T/h\) is even and \(K/h\) is odd.
 
