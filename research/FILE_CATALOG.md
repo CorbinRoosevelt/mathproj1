@@ -278,3 +278,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Literature crosslink: torsion characters and local factorization (2026-12-10)
 - LITERATURE_CROSSLINK_KUMMER_TRANSLATION_AND_LOCAL_FACTORIZATION_2026-12-10.md — primary-source crosswalk of Peschmann's Kummer translation character and 2-descent support, Asiryan's all-prime root-valuation/Q2 factorization theorem for the degree-12 polynomial, and the degree-10 3-adic Chabauty proof. Explicitly distinguishes these auxiliary-curve/polynomial objects from the repository's physical six atoms and half-angle torsion coordinates; lists the missing descent pullback and weighted-local-signature research tasks.
+
+
+## Sparse local Kummer image (M-46)
+- LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md — proves injectivity of the four-quotient Kummer observation map on the seven-state Hamming-weight-at-most-one local image from M-28, despite the common-twist kernel on all of F2^6. Nonzero output identifies one sum edge and the corresponding physical support stratum through M-34.
+- local_kummer_sparse_image_audit.py — exhaustive F2 audit of rank, kernel, seven sparse images, and two-face/weight-two signatures.
