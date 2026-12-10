@@ -312,3 +312,6 @@ MacLeod's almost-cuboids and the Sawyer–Reiter/Sokolowsky–VanHooft–Volkert
 
 
 The E1 normalization gives a sharp completion of M-19: h_A/g=q_A, h_B/g=q_B, h_C/g=q_C, with q_A|g and q_B,q_C coprime to g. Either q_B or q_C as an added selector kills the sole kernel [e q_B q_C] and raises the combined incidence rank to 6; q_A alone does not. This is the exact algebraic role of the two even-edge E1 orientations. See §7 of `ATOM_VISIBILITY_MATRIX_2026-12-09.md`.
+
+
+For the M-19 residual class, the q-atom support gives 3|e q_B q_C iff 3|e. At 5, the unique-atom theorem gives odd residual valuation exactly for the e,q_B,q_C orientations; in the equal E1 signatures this distinguishes e from u,v. These are exact local fingerprints, not a signed-half-angle allocation theorem.
