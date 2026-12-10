@@ -261,3 +261,8 @@ The M-39 normalizations are exactly physical triangle gcds: with (g=gcd(U_1,U_2)
 ## M-42 — Gaussian channel is the missing torsion-sign coordinate
 
 For odd primes p|q_A in the all-odd rank-two Kummer-T branch, the signed torsion bit is exactly 1_{p|G_+}, where G_+=d_{+-}d_{-+}; the opposite sign is detected by G_-=d_{++}d_{--}. Equivalently, it is the sum of the two normalized hypotenuse/leg orientation bits. The M-36/M-37 local involution reverses this sign while preserving the complete existing support, valuation-magnitude, and half-Kummer parity data over Q_5. Evidence: exact M-35/M-41 identities and the M-36/M-37 local countermodel. Scope is local q_A/all-odd rank-two T only; no global cuboid obstruction or integer lift is proved. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-43 — crossed triangle split-prime support on q_A and q_C
+
+For a hypothetical perfect cuboid, M-40's crossed hypotenuse equations imply q_A|r^2+s^2 and q_C|R^2+S^2 for coprime primitive Pythagorean parameter pairs. Thus every odd prime dividing q_A or q_C is 1 mod 4. For p|q_A, E/C and B/C are roots of -1 modulo p; E/B is their relative orientation and contributes to the M-35/M-42 torsion sign. This is a hand proof in the three-triangle gluing scope, not a global sign obstruction. No analogous e split-prime conclusion follows. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
