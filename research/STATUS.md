@@ -295,3 +295,8 @@ The four signed master gcd factors now have an exact Gaussian interpretation. Pe
 ## M-42 — Gaussian channel as the missing torsion-sign coordinate (2026-12-10)
 
 Composed M-35, M-36, M-37, and M-41. For odd p|q_A, the torsion sign bit equals the indicator of Peschmann's G_+ Gaussian gcd channel; equivalently it is the sum of the two hypotenuse/leg orientation bits. The M-36/M-37 local involution flips this bit while preserving the physical support, endpoint valuations, master/E1 square conditions over Q_5, and the complete M-28/M-34 half-Kummer parity fingerprint. This is an exact local identifiability result, not a global sign obstruction. The practical implication is to augment the parity matrices by the signed Gaussian channel rather than adding more unweighted F2 rows. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-43 — crossed triangle split-prime support (2026-12-10)
+
+From M-40, D=q_C(r^2+s^2)=q_A(R^2+S^2), with gcd(q_A,q_C)=1. Therefore q_A divides r^2+s^2 and q_C divides R^2+S^2. Primitive parameter coprimality forces every odd prime dividing either q_A or q_C to be 1 mod 4. The same reduction identifies E/C (and B/C) as square roots of -1 modulo q_A primes; the relative root orientation is E/B, one factor of the M-35/M-42 torsion sign. This is a necessary condition and local orientation interpretation, not a sign obstruction. No restriction on e modulo 4 follows from the same argument. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
