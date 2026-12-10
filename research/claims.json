@@ -744,7 +744,10 @@
         "SRC-KANTHARR",
         "SRC-SOLOVYOV-DIVISOR",
         "SRC-AMRAL-B46",
-        "SRC-KOREC-92"
+        "SRC-KOREC-92",
+        "SRC-COLMAN-OBSERVATIONS",
+        "SRC-SPOHN-DERIVED",
+        "SRC-CHEIN-DERIVED"
       ],
       "gaps": [
         "No complete product-only case is eliminated.",
@@ -1241,11 +1244,13 @@
       {
         "date": "2026-12-10",
         "note": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
-        "scope": "Keyword-diversified search and primary-text reading of de Grey–Gibbs–Helm (2024), Korec (1992), Plick (2017), Top–Yui (2008), and Bremner (2018); abstract/bibliographic-only treatment explicitly marked for MacLeod, Leech, Bremner (1988), and van Luijk (2000).",
+        "scope": "Keyword-diversified search and primary-text reading of de Grey–Gibbs–Helm (2024), Korec (1992), Plick (2017), Roberts (2010), Colman (1988), Spohn (1974), Chein (1977), MacLeod (2013), Top–Yui (2008), and Bremner (2018); abstract/bibliographic-only treatment explicitly marked for Dragan (2014), Sharipov (2015), Leech, Bremner (1988), van Luijk (2000), and Korec (1984).",
         "findings": [
           "de Grey–Gibbs–Helm supply prior art for perfect-plinth/picture-frame reductions, square-free-part grouping, elliptic rank-zero aspect-ratio exclusions, and edge-cuboid parameter families; no physical six-atom/K4 decoder found.",
-          "Korec proves body-diagonal prime divisors are 1 mod 4, develops Gaussian factor allocation, and proves the diagonal is neither a prime power nor a product of two primes; numerical lower bounds are computational.",
+          "Korec proves body-diagonal prime divisors are 1 mod 4, develops Gaussian factor allocation, and proves the diagonal is neither a prime power nor a product of two primes; numerical lower bounds are computational. Roberts independently proves edge divisibility by 7 and 19 and the same 1 mod 4 body-diagonal prime restriction.",
           "Plick proves the modulo-125 5-adic seven-segment constraint; this is related to but not identical with the repository's unique physical gcd-atom localization.",
+          "Colman gives iterative Euler-brick parameterizations; Spohn and Chein analyze and exclude a specific derived-Eulerian family using explicit gcd/factor arguments. These are family-specific and do not prove global nonexistence.",
+          "MacLeod's elliptic/descent computation concerns non-rectangular parallelepipeds with four rectangular faces (almost-cuboids), not rectangular boxes.",
           "Top–Yui formulate the full cuboid problem on a projective surface and survey semi-perfect K3/Kummer variants; relaxed semi-perfect examples are not full cuboids.",
           "Bremner constructs perfect cuboids over number fields of all degrees at least two, not over Q; its genus-three and genus-five curves are distinct from the repository's curves."
         ],
