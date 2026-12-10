@@ -907,7 +907,7 @@
     },
     {
       "id": "M-11",
-      "statement": "Every edge of a perfect cuboid has at least three distinct prime factors; the third Pythagorean triangle through the space diagonal is essential in the proof.",
+      "statement": "The yachi Lean project proves every edge of a perfect cuboid has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors; the third Pythagorean triangle through the space diagonal is essential.",
       "status": "external_formalization_source_inspected_not_built",
       "scope": "all perfect cuboids",
       "evidence": "source inspection at yachi Lean commit fa9f1abf44db835b54667120a3c545a7eb2c30e7, EdgeTwoPrimes.lean",
