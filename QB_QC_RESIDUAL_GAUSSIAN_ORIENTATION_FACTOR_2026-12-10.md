@@ -154,3 +154,14 @@ and the face/body Gaussian-square parameters. Then determine whether the shared-
 ## M-52 local test crosslink
 
 The proposed simplification lambda_p=rho_2 is not a consequence of the six Pythagorean equations alone: M-52 gives an exact 13-adic q_B-support solution with rho_2=1 but theta_B(K/T)=6 mod 13. The integral master-tuple/global compatibility question remains open. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
+
+
+## M-53: literature composition selector is not the residual side selector
+
+The exact Wongpradit–Sangwisut translation identifies the q_B/q_C common-content allocation between the two Gaussian representations
+\[
+Z_B=U_1W_2+iV_1U_2,\qquad Z_C=W_1U_2+iU_1V_2
+\]
+of f_1=RL. q_B primes divide both coordinates of Z_B; q_C primes divide both coordinates of Z_C, to their full common-content exponent. This is the conjugate/direct composition choice of the two Brahmagupta Gaussian factors P_++iQ_+ and P_-+iQ_-.
+
+It does not constrain the ratio lambda_p=(X/p^h)/(Y/p^h) beyond the common-content divisibility. In particular the M-52 value lambda_13=6 is compatible with the q_B composition branch. Thus the literature tool is translated exactly, but the M-51 torsion/body/master residual factor problem remains open. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
