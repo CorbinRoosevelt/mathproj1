@@ -1154,7 +1154,7 @@
       "url": "https://link.springer.com/content/pdf/10.1007/BF01766294.pdf",
       "type": "peer_reviewed_article",
       "status": "primary_text_read",
-      "notes": "Primary PDF read 2026-12-10. Annali di Matematica Pura ed Applicata (IV) 159 (1991), 81–88. For a number field K with i∉K and S the integers of K(i), identifies primitive triple classes with the norm-one subgroup {z∈K(i)^×:N_{K(i)/K}(z)=1}; describes the free part using units, prime ideals and the class group. In the UFD case gives prime-element generators; separates torsion/unit data from free prime-ideal data. No direct map to repository rho_2/rho_3 has been established."
+      "notes": "Full eight-page primary PDF read 2026-12-10. Annali di Matematica Pura ed Applicata (IV) 159 (1991), 81–88. For a number field K with i not in K and S the integers of K(i), identifies primitive Pythagorean triple classes with the norm-one subgroup {z in K(i)^*: N_{K(i)/K}(z)=1} via (a,b,c) -> a/c+i b/c; hence the group law is multiplication in the norm-one torus. Theorem 3 constructs the free part from conjugate split prime ideals with an ideal-class-group correction modulo ambiguous ideals. If S is a UFD, the class-group obstruction vanishes and a prime-element generator basis exists (Proposition 4). If S=R[i], global torsion is {±1,±i} (Proposition 6). For K=Q, Z[i] is a PID, so the free part is indexed by split rational primes p≡1 mod 4 plus global unit torsion. Distinguish this global C4 unit torsion from the repository's local conjugate-prime orientation bits rho_i. General individual-triangle framework; no six-triangle cuboid coupling or direct map to rho_2/rho_3."
     },
     {
       "id": "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
