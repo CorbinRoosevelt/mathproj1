@@ -459,3 +459,8 @@ A new hand proof closes the q_B/q_C part of the E1 local square-parity test. For
 
 
 M-82 also gives a complete support-level map for the first derived/congruent-number triangle: in the all-odd rank-two T branch, p|N divides exactly one primitive leg, AD/K_A or BC/K_A; the first occurs exactly for selected t_1, the second for t_2 or t_3. This joins the physical atom support, torsion index, and congruent-number triangle without adding a new obstruction.
+
+
+## Three-matching normalizer crosslink (2026-12-10)
+
+The three derived-triangle gcd normalizers \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\) are now organized as the complementary four-cycles of the physical K4 on \(A,B,C,D\). Their pairwise gcds are the three perfect matchings \(vq_C,uq_B,eq_A\), and their product is the square of the total six-atom product. At the parity level, \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\); the three normalizer rows have rank two and add no information beyond physical A/B/C incidence. This crosslinks M-76/M-77 to the M-31 dual Kummer K4 and M-79/M-82 E1 visibility layers. It is an organizational synthesis of existing gcd identities, not a new obstruction. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
