@@ -166,3 +166,7 @@ s_{BD}(p)equiv v_p(R)equiv v_p(L)pmod2quad(p|q_B),
 s_{ED}(p)equiv v_p(R)equiv v_p(L)pmod2quad(p|q_C).
 ]
 Without the square condition, the two residual parities v_p(R/H),v_p(L/H) are exactly the defects from this synchronized baseline. M-53 adds the third label: q_B selects the conjugate product Z_B, q_C the direct product Z_C. Thus q_B/q_C are simultaneously a Gaussian-composition selector, a single-edge Kummer support label, and the parity of the common E1 content. This is a cross-family corollary, not an obstruction; full proof and hypotheses are in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
+
+### Diagonal-atom asymmetry: q_A versus q_B/q_C
+
+The three diagonal atoms all occupy one possible sum-(K_4) edge, but their E1 roles are not symmetric. q_A maps to GD and lies in the exclusive master-g layer; its torsion sign selects one signed Gaussian channel (G_+) or (G_-) and hence one E1 side. q_B maps to BD and q_C to ED; both lie in the common content H, and their Gaussian composition labels are respectively conjugate (Z_B) and direct (Z_C). Only q_B/q_C have the common-content parity synchronization above. For q_A, the independent Kummer edge bit is (v_p(q_A)mod2), while the independent sign (ho_1) selects the exclusive side; the Kummer bit does not determine the sign. See Section 6 of `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
