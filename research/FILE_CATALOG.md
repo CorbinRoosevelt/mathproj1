@@ -3,8 +3,11 @@
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
 ## Theorem consolidation
-- `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 component M-claims into 12 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
-- `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json` — verbatim snapshot of the full pre-consolidation claim registry, including all M-01–M-54 records and metadata.
+- `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
+- `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json` — verbatim snapshot of the original M-01–M-54 claim registry.
+- `archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json` — first-pass 12-family registry snapshot.
+- `archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json` — second-pass 8-family registry snapshot.
+- `archive/M_THEOREM_CONSOLIDATION_FIRST_PASS_2026-12-10.md` — preserved first-pass theorem map.
 - `audit_m_theorem_consolidation.py` — reproducible metadata audit for exact legacy-ID coverage and source-reference preservation.
 
 ## Repository-wide synthesis
