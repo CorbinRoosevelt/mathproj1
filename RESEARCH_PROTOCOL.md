@@ -157,3 +157,15 @@ Before stopping, record:
 - the next single bottleneck.
 
 The project remains open unless a complete proof covers every possible cuboid.
+
+
+## 11. User-authorized conditional assumptions: abc and Vojta
+
+The user has explicitly authorized assuming that both the standard abc conjecture over Q and the full standard Vojta conjecture for algebraic points over number fields are true. These are standing working hypotheses for future sessions. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) for the precise baseline formulations and use policy.
+
+- Use either conjecture when it genuinely advances a proof; do not ignore this authorization.
+- Label every dependent result as conditional on abc, Vojta, or both.
+- For Vojta applications, specify the number field, variety, divisor, big divisor, degree bound, height normalization, and exceptional Zariski-closed set. Prove the cuboid points are not all hidden in the exceptional set, or analyze those components separately.
+- Do not silently strengthen rational abc to uniform abc over number fields, or qualitative Vojta to an effective/computable bound.
+- This authorization changes the allowed hypotheses, not the evidence status of the conjectures and not the project's global-coverage or proof-audit standards.
+- First target: construct an explicit projective model and boundary divisor for the product-only square conditions, then test whether Vojta's height inequality gives a genuine height bound or finiteness after the exceptional locus is handled.
