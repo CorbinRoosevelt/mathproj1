@@ -390,3 +390,5 @@ For every odd prime p dividing H=q_Bq_C, the two normalized E1 Brahmagupta facto
 \{v_p(R/H),v_p(L/H)\}=\{0,2(v_p(D)-v_p(q_i))\},
 \]
 where q_i is q_B or q_C according to the support stratum. If the master coordinates X=W_1W_2 and Y=V_1V_2 have unequal p-valuations, both residual valuations are zero; on the equal-valuation stratum, this follows from (EF-BC)(EF+BC)=(AD)^2 and p-adic odd-prime valuation. Thus both residual exponents are always even. The q_B/q_C common-content primes cannot be odd-exponent E1 blockers. Their residual side remains undetermined, but the local square-parity test is automatic. This is a component corollary inside active family M-79, not an eighth overarching family and not a global E1 obstruction. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+The same M-82 note also proves that in the all-odd rank-two T branch, the unique torsion index determines which leg of the primitive product/congruent-number triangle carries p: t_1 corresponds to AD/K_A, while t_2 or t_3 corresponds to BC/K_A. The primitive hypotenuse EF/K_A is p-adic unit. This is a support crosswalk, not a Selmer contradiction.
