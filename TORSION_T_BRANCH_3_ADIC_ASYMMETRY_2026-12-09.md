@@ -157,3 +157,8 @@ The F2 decoder identifies the six-atom support; M-24 uses the valuation leader o
 ## New half-point Kummer interface (M-27)
 
 For any odd prime in the all-odd T branch, M-25 identifies its unique torsion index and signed sum/difference factor. M-27 expresses the Kummer images of the genus-five elliptic halves using six physical sums (B+E,B+G,B+D,E+G,E+D,G+D). A prime-local comparison of the selected (Delta_i^pm) with these six sums is a new target; the present 3-adic asymmetry theorem does not yet supply that comparison.
+
+
+## M-28 3-adic crosslink
+
+When `3|N` in the all-odd rank-two T branch, M-25 assigns the prime to its unique physical atom and T-index. M-28 supplies the corresponding local parity vector on the six genus-five half-point sums. This is separate from the existing unequal-defect-order theorem for the two unit torsion coordinates; no implication between those defect orders and the half-Kummer sum bits has been proved.
