@@ -202,3 +202,8 @@ M-88 is a cross-branch corollary inside the existing genus-five/Kummer and K4/Ga
 ## Component crosslink M-89 (2026-12-10)
 
 M-89 refines the genus-five/Kummer family by computing the divisors of the six half-Kummer linear forms at the eight rational infinity points. The resulting six weight-one/weight-two character columns are part of the 8-by-8 Hadamard table; the missing weight-three character is the triple-product genus-two quotient and accounts for the last two elliptic factors. The divisors are principal, so this is a geometric organization result rather than a new arithmetic obstruction. See GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
+
+
+## Component crosslink M-90 (2026-12-10)
+
+M-90 completes the five-factor genus-five geometry at the level of rational points: the complementary elliptic factor E_B has an induced point with trivial Kummer image and an explicit half Q_B. The new Kummer input is a triple of weighted sums and again uses H3. This is a component result inside the existing genus-five family, not a reconstruction of the full-five descent or a full Jacobian Selmer computation. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
