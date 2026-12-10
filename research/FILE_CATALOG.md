@@ -283,3 +283,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Sparse local Kummer image (M-46)
 - LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md — proves injectivity of the four-quotient Kummer observation map on the seven-state Hamming-weight-at-most-one local image from M-28, despite the common-twist kernel on all of F2^6. Nonzero output identifies one sum edge and the corresponding physical support stratum through M-34.
 - local_kummer_sparse_image_audit.py — exhaustive F2 audit of rank, kernel, seven sparse images, and two-face/weight-two signatures.
+
+
+## Signed local-to-global synthesis
+- SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md — M-47; composes the physical atom/torsion weight, sparse Kummer reconstruction, q_A Gaussian orientation, and exact E1 R/L square split. Derives the selected-side residual-exponent parity condition.
