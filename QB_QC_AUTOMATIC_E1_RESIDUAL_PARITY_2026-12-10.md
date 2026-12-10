@@ -137,6 +137,46 @@ Therefore, for every odd p|N supported on q_B or q_C,
 \]
 Here q_i is q_B or q_C according to the support stratum. Thus every q_B/q_C prime that actually appears in N has *zero* E1 residual valuation, not merely even residual valuation. Positive q_B/q_C residual exponents can occur only at primes outside N; by (1) they are still even. This is a direct interface between the M-25 unique torsion-index theorem and the M-82 E1 common-content valuation formula. Moreover, since p|N means v_p(ABCD/2) is odd and p∤A, a q_B prime has v_p(B)+h odd, hence v_p(B/q_B)=v_p(B)-h is odd; a q_C prime similarly has v_p(C/q_C) odd. In the primitive product triangle (BC/K_A,AD/K_A,EF/K_A), with K_A=uvq_Bq_C, such a p therefore occurs in the BC leg and not in the AD leg (nor the hypotenuse). So the T-branch support of N on q_B/q_C is geometrically carried by the first leg of this congruent-number triangle, while its E1 residual valuations vanish. This is an explicit M-76/M-78/M-79 crosslink.
 
+
+## 4B. Full torsion-index map onto the primitive product-triangle legs
+
+There is a second cross-family consequence. Let
+\[
+K_A=uvq_Bq_C=\gcd(AD,BC,EF),\qquad
+P=AD/K_A,\quad Q=BC/K_A,\quad H_0=EF/K_A.
+\]
+Then (P,Q,H_0) is the primitive product-diagonal Pythagorean triangle. For every odd p|N in the all-odd rank-two T branch, exactly one of P,Q is divisible by p, and
+\[
+\boxed{p\mid P\iff t_1\text{ is the unique nonunit};\qquad
+p\mid Q\iff t_2\text{ or }t_3\text{ is the unique nonunit}.}
+\]
+In particular p never divides H_0.
+
+Here is the complete support check. Write a=v_p(A), b=v_p(B), c=v_p(C), d=v_p(D); omitted valuations are zero in each row. The exponent pair shown is (v_p(P),v_p(Q)):
+
+| Physical support | Selected parameter | (v_p(P),v_p(Q)) |
+|---|---|---:|
+| u=(A,C), a>c | t_1 | (a-c,0) |
+| u=(A,C), c>a | t_3 | (0,c-a) |
+| v=(A,B), a>b | t_1 | (a-b,0) |
+| v=(A,B), b>a | t_2 | (0,b-a) |
+| e=(B,C) | t_2 if b>c; t_3 if c>b | (0,b+c) |
+| q_A=(A,D) | t_1 | (a+d,0) |
+| q_B=(B,D) | t_2 | (0,b-h), h=v_p(q_B)=d |
+| q_C=(C,D) | t_3 | (0,c-h), h=v_p(q_C)=d |
+| singleton A | t_1 | (a,0) |
+| singleton B | t_2 | (0,b) |
+| singleton C | t_3 | (0,c) |
+| singleton D | impossible in this branch | — |
+
+For u,v,e, the strict valuation inequalities follow from p|N, which makes the sum of the two positive endpoint valuations odd. For q_B/q_C, the equality d=h is the M-82/M-25 refinement above; p|N then forces b>h or c>h, respectively. The q_A and singleton rows are immediate from K_A's support. These are exactly the M-23–M-25 support strata.
+
+This identifies the selected torsion index with the leg of the primitive product triangle carrying p. The area of that primitive triangle is
+\[
+\frac{PQ}{2}=\frac{ABCD}{2K_A^2},
+\]
+so its squarefree area is N. Thus the congruent-number invariant is represented by a primitive Pythagorean triangle whose p-support is split between its two legs according to the torsion index: t_1 corresponds to AD/K_A, while t_2,t_3 correspond to BC/K_A (the physical atom/valuation leader distinguishes t_2 from t_3). This is a support-level crosswalk, not an extra rank or Selmer obstruction.
+
 ## 5. What this closes—and what remains open
 
 **Closed:** every odd q_B/q_C prime automatically satisfies the local square-parity conditions on both (R_0) and (L_0). The q_B/q_C common-content layer cannot contain an odd-exponent E1 blocker.
