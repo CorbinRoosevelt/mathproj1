@@ -187,3 +187,7 @@ The completed physical atom-to-T-index map now has a candidate downstream interf
 ## M-32 exact magnitude crosslink
 
 The diagonal-atom proof already gives |v_p(t_1)|=v_p(A)+v_p(D) on q_A, with cyclic analogues for q_B and q_C. M-32 places this alongside the ordinary-edge gap law and singleton-support law, and emphasizes that the sign is not determined by the support atom. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
+
+
+## M-36 coupled 5-adic sign test
+The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
