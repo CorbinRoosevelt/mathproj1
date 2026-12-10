@@ -312,4 +312,4 @@ Equivalently, a perfect cuboid exists iff there is a positive rational Pythagore
 
 ## 5. Source registry and evidence discipline
 
-All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 35 records and the claim database has 44 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
+All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 36 records and the claim database has 47 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
