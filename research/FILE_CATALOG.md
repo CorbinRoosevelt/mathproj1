@@ -329,3 +329,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Expanded classical and computational literature sweep (2026-12-10)
 - `LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md` — keyword-diversified literature supplement covering plinth/picture-frame and bi-perfect-cuboid algorithms, elliptic rank-zero aspect-ratio exclusions, Korec's Gaussian body-diagonal arithmetic, Plick's modulo-125 constraint, Top–Yui's cuboid/surface/K3 context, Bremner's number-field constructions, and carefully labeled bibliographic leads.
+
+
+## Deep classical literature review (2026-12-10)
+- `LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md` — detailed source review of Leech 1977/erratum, Bremner 1988, van Luijk 2000, Korec 1983, and Korec 1984; includes exact scope distinctions, p-adic prior art, the 1984 formula-error warning, and revised M-75–M-81 novelty boundaries.
