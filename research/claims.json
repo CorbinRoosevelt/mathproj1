@@ -1862,6 +1862,29 @@
         "It assumes a perfect cuboid/E1 square; it does not construct one.",
         "The simultaneous Gaussian-square side-gluing has not been shown insoluble or sufficient."
       ]
+    },
+    {
+      "id": "M-51",
+      "statement": "On the q_B and q_C common-content strata, when the two Brahmagupta summands have equal p-adic valuation, the residual leading-unit selector factors exactly as lambda_p=rho_2 theta_B (K/T) or lambda_p=rho_3 theta_C (K/T), where theta_B and theta_C are the normalized body-triangle Gaussian coordinate ratios. The face triangle (B,C,G) supplies one of the two face-orientation signs in rho_2 and rho_3, but no theorem yet forces the remaining body/master factor to be 1 or selects an E1 side.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes p dividing q_B or q_C in the standard primitive opposite-parity Master-Hit setting, with equal valuations of the two Brahmagupta summands for the residual-selector statements.",
+      "evidence": "Exact substitution of master-coordinate formulas for rho_2/rho_3, the q_B/q_C body-triangle ratios, and K/T into lambda_p; local reductions of the three physical Pythagorean equations.",
+      "depends_on": [
+        "M-35",
+        "M-44",
+        "M-48",
+        "M-50"
+      ],
+      "source_files": [
+        "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+        "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+        "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md"
+      ],
+      "gaps": [
+        "No relation between theta_B, theta_C and K/T is proved from the six Gaussian-square gluing equations.",
+        "When v_p(W_2) differs from v_p(V_1), or v_p(W_1) differs from v_p(V_2), the first-level residual selector has no side sign and requires separate treatment.",
+        "No global E1 obstruction or perfect-cuboid contradiction follows."
+      ]
     }
   ]
 }
