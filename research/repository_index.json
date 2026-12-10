@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "18cafc392713f6ee29ae6aa409cf1de289f4a8d1",
-  "count": 192,
+  "snapshot_commit": "87e3a4f318c2dadabf09ab665d01775ec4d51e81",
+  "count": 195,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -100,8 +100,26 @@
       "category": "structured_data"
     },
     {
+      "path": "archive/M_THEOREM_CONSOLIDATION_FIRST_PASS_2026-12-10.md",
+      "blob_sha": "c23d4b7996113bf51e309401947f0ea7b85d983a",
+      "size_bytes": 8888,
+      "category": "research_note"
+    },
+    {
+      "path": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
+      "blob_sha": "6647f5f8edeeb6e4aea68cf81df9d1109a35e99c",
+      "size_bytes": 53146,
+      "category": "structured_data"
+    },
+    {
+      "path": "archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json",
+      "blob_sha": "0eeeaf1ec3b3ef8fba235b057853fcacea61fa4f",
+      "size_bytes": 50697,
+      "category": "structured_data"
+    },
+    {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "7ff4bf7b2e9f9116f01551e3840ac0ed86a91656",
+      "blob_sha": "fe831f10e95bb9c0b53c538a65f37b56c7ae708f",
       "size_bytes": 14165,
       "category": "structured_data"
     },
@@ -125,8 +143,8 @@
     },
     {
       "path": "audit_m_theorem_consolidation.py",
-      "blob_sha": "953848405275c0b604931b7906e80171579b0d0f",
-      "size_bytes": 2810,
+      "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
+      "size_bytes": 3952,
       "category": "computational_script"
     },
     {
@@ -533,8 +551,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "c23d4b7996113bf51e309401947f0ea7b85d983a",
-      "size_bytes": 8888,
+      "blob_sha": "885adad90d021774f1e9ffc1c4f176586e80e32a",
+      "size_bytes": 10774,
       "category": "research_note"
     },
     {
@@ -797,8 +815,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "2a729ffbbe7c9146cf3a9800b00973efc809d6f1",
-      "size_bytes": 24573,
+      "blob_sha": "53884465dc3c01cc9e8913aa1a4f962f61b86889",
+      "size_bytes": 24608,
       "category": "research_note"
     },
     {
@@ -839,14 +857,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "d71aca4abb20d3de5c7d1933bd21624e5826c5af",
-      "size_bytes": 47121,
+      "blob_sha": "eb90434420036c4770122ee7ca5b94ea025893da",
+      "size_bytes": 47001,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "ed6f2c48fa8f7d0d41238e3ec96793adedbecf16",
-      "size_bytes": 50436,
+      "blob_sha": "fd04a06e9613f9e27c8970c33fb1187911086d19",
+      "size_bytes": 46097,
       "category": "structured_data"
     },
     {
@@ -857,14 +875,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "a3cd577eba97d82cfa13373158f505dd517ded24",
-      "size_bytes": 30133,
+      "blob_sha": "761b8bde24818bf3aa09b7189f0be3b1aae72327",
+      "size_bytes": 30123,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5716f5a41d79d7e7a1c494cd10bbaf33a81607d9",
-      "size_bytes": 34958,
+      "blob_sha": "19079413691d844b76fa5c0f3ed67f00ab5825e5",
+      "size_bytes": 35244,
       "category": "research_note"
     },
     {
@@ -875,8 +893,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4a7422f4fe50fe6802eb306b25f71bdfd8cc9ec5",
-      "size_bytes": 64223,
+      "blob_sha": "5ce8847441cd0da6073d9d42fcd12f78c84574c5",
+      "size_bytes": 64254,
       "category": "research_note"
     },
     {
