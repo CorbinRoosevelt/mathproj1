@@ -12,6 +12,10 @@ The active M-claim database has been reduced from 54 original component claims t
 
 **Central structural chain:** physical atom/master-tuple support → torsion index/magnitude/sign and sparse genus-five Kummer state → Gaussian triangle network and signed channels → E1 common content and residual square conditions. The F2 results form one observation/decoder system; the Gaussian triangle network glues physical and master coordinates. This consolidation does not prove E1 or solve the perfect-cuboid problem. The q_A channel selection is understood, while q_B/q_C residual square orientation remains open.
 
+## Literature and novelty audit (2026-12-10)
+
+A primary-source literature comparison has been added in NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md. It distinguishes known ingredients from candidate-new cross-coordinate connections. Important prior art: Paulsen–West and Asiryan for the congruent-number/derived-triangle route; Peschmann for master tuples, f1/E1, Gaussian gcd channels; Cipollini for the genus-five master-fibre curve, four elliptic quotients, correlated halves and Kummer parity; Wongpradit–Sangwisut for Gaussian Pythagorean composition; Stoll–Testa and Horie–Yamauchi for global cuboid-surface/Picard geometry. The physical atom-to-master/E1 and atom-to-Cipollini local Kummer maps remain candidate novelty, not established priority. The literature search was targeted, not exhaustive.
+
 ## Latest literature and organization update (2026-12-09)
 
 Added a stable architecture/preservation protocol (`RESEARCH_ARCHITECTURE.md`) without moving existing files. Added a literature supplement on Paulsen–West's three-Heron-angle congruent-number condition, Tou's elliptic parameterization of rational cuboids, and adjacent parallelepiped work by MacLeod, Sawyer–Reiter, and Sokolowsky et al. Five source records were added. Key next bridge: identify whether the Paulsen–West common congruent number equals our N and translate their rank-one exclusion into the three Beauville character classes. Keep rational cuboids, perfect cuboids, semi-perfect variants, and parallelepipeds separate.
