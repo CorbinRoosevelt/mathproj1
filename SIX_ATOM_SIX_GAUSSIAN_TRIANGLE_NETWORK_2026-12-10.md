@@ -182,3 +182,8 @@ No absolute novelty claim is made; the contribution is the repository-wide cross
 ## M-51 local orientation crosslink
 
 The q_B/q_C residual E1 selector decomposes into the corresponding torsion sign, the q_B/q_C body-diagonal Gaussian coordinate ratio, and the common master factor K/T. The face triangle supplies one of the two local signs in each torsion character, but not the remaining body/master compatibility. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
+
+
+## M-52 local orientation test
+
+The six shared-D Pythagorean equations do not force the q_B residual factor theta_B(K/T) to equal 1 at first local order: an exact 13-adic model gives 6 mod 13 while rho_2=1. This is local only, not a global cuboid obstruction. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
