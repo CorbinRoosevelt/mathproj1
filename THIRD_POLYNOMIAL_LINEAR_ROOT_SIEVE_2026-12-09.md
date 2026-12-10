@@ -193,3 +193,8 @@ theorem one_mem_lookupSums_of_int_root
 The proof is conceptually one line after the factor theorem: the divisor X-C(t) is monic and has natural degree one. Applying the existing degree-subset-sum lemma forces 1 into the lookup list.
 
 For the 17-prime list, package the property as a Boolean conjunction over certTables: every table's lookupSums must contain 1. A rational root forces this conjunction to be true. The contrapositive is the useful exclusion theorem: if any one prime table omits 1, then the third polynomial has no rational root. The existing certTables_ok theorem supplies all table-validity hypotheses. This is a substantially smaller formal target than the existing full irreducibility theorem.
+
+
+## Cross-program links (second-generation)
+
+FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md proves the fixed-finite-prime root criterion cannot alone yield a contradiction; ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md is a different polynomial/elliptic rank-zero route; LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md gives global arithmetic data that a stronger polynomial argument might need.
