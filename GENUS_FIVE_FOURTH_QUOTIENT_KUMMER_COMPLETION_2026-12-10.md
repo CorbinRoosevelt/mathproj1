@@ -149,3 +149,8 @@ Hast's explicit two-cover descent for genus-two curves constructs genus-five cur
 ## Triple-character quotient crosslink (M-89)
 
 The four explicit elliptic quotients account for three weight-two characters and one elliptic factor of the triple-character genus-two quotient. The second elliptic factor of that genus-two quotient is the fifth factor in the full Jacobian decomposition. The 8-by-8 infinity character table makes this 3+2 split explicit; see GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
+
+
+## Fifth elliptic factor completion (M-90)
+
+The genus-two triple-product quotient has a complementary elliptic factor E_B. Its induced point has trivial Kummer image and an explicit half Q_B, with a new weighted-sum Kummer input triple. This completes the correlated five-point/five-half package without identifying it with the paper's full-five descent. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
