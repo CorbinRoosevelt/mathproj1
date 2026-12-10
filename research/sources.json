@@ -726,6 +726,146 @@
       "type": "research_reference",
       "status": "modular_geometry_method",
       "notes": "Author publication page confirms the peer-reviewed box-variety theta parametrization and modular-surface interpretation; retained as a companion bibliographic pointer, not a distinct theorem from SRC-FREITAG-SALVATI-MANNI."
+    },
+    {
+      "id": "SRC-AHLGREN-ONO-PENNISTON",
+      "author": "Scott Ahlgren; Ken Ono; David Penniston",
+      "title": "Zeta Functions of an Infinite Family of K3 Surfaces",
+      "identifier": "American Journal of Mathematics 124(2) (2002), 353–368",
+      "url": "https://www.jstor.org/action/doBasicSearch?Query=Zeta+functions+of+an+infinite+family+of+K3+surfaces",
+      "type": "peer_reviewed_method_paper",
+      "status": "k3_zeta_function_method",
+      "notes": "Cited by Top–Yui in the arithmetic study of the congruent-number Kummer K3 surface. Relevant to point-counting, zeta functions and modularity on K3 families; not a direct cuboid theorem."
+    },
+    {
+      "id": "SRC-BEUKERS-GENERALIZED-FERMAT",
+      "author": "Frits Beukers",
+      "title": "The Diophantine Equation Ax^p + By^q = Cz^r",
+      "identifier": "Duke Mathematical Journal 91(1) (1998), 61–88",
+      "url": "https://doi.org/10.1215/S0012-7094-98-09103-2",
+      "type": "peer_reviewed_method_paper",
+      "status": "generalized_fermat_method",
+      "notes": "Generalized Fermat equation methods relevant if cuboid reductions yield fixed-exponent superelliptic equations. Apply only after proving the exact reduction and coprimality hypotheses."
+    },
+    {
+      "id": "SRC-DARMON-GRANVILLE",
+      "author": "Henri Darmon; Andrew Granville",
+      "title": "On the Equations z^m = F(x,y) and Ax^p + By^q = Cz^r",
+      "identifier": "Bulletin of the London Mathematical Society 27(6) (1995), 513–543",
+      "url": "https://doi.org/10.1112/blms/27.6.513",
+      "type": "peer_reviewed_method_paper",
+      "status": "generalized_fermat_finiteness",
+      "notes": "Foundational finiteness methods for generalized Fermat equations under hyperbolicity conditions. Potentially relevant to fixed-exponent reductions of cuboid parametrizations; does not itself imply cuboid nonexistence."
+    },
+    {
+      "id": "SRC-BRUIN-1999",
+      "author": "Nils Bruin",
+      "title": "The Diophantine Equations x^2 ± y^4 = ±z^6 and x^2 + y^8 = z^3",
+      "identifier": "Compositio Mathematica 118(3) (1999), 305–321",
+      "url": "https://www.numdam.org/item/CM_1999__118_3_305_0/",
+      "type": "peer_reviewed_method_paper",
+      "status": "explicit_superelliptic_chabauty_methods",
+      "notes": "Explicit methods for higher-genus Diophantine equations, including descent/Chabauty-style techniques; relevant as a model for handling genus-three and higher covers arising in cuboid reductions."
+    },
+    {
+      "id": "SRC-KUWATA-WANG",
+      "author": "Masato Kuwata; Li Wang",
+      "title": "Topology of Rational Points on Isotrivial Elliptic Surfaces",
+      "identifier": "International Mathematics Research Notices 1993(4) (1993), 113–123",
+      "url": "https://doi.org/10.1155/S1073792893000142",
+      "type": "peer_reviewed_method_paper",
+      "status": "kummer_rational_points_method",
+      "notes": "Cited by Top–Yui for rational points on Kummer surfaces of products of elliptic curves. Directly relevant to the semi-perfect cuboid Kummer models, but distinguish those models from the full box surface."
+    },
+    {
+      "id": "SRC-KEUM-KONDO",
+      "author": "JongHae Keum; Shigeyuki Kondō",
+      "title": "The Automorphism Groups of Kummer Surfaces Associated with the Product of Two Elliptic Curves",
+      "identifier": "Transactions of the American Mathematical Society 353(4) (2001), 1469–1487",
+      "url": "https://doi.org/10.1090/S0002-9947-00-02636-5",
+      "type": "peer_reviewed_method_paper",
+      "status": "kummer_automorphism_method",
+      "notes": "Studies automorphism groups of product-type Kummer surfaces, cited by Top–Yui. Useful when analyzing symmetries, quotient maps and exceptional curves in related cuboid surfaces."
+    },
+    {
+      "id": "SRC-SHIODA-INOSE",
+      "author": "Tetsuji Shioda; Hiroshi Inose",
+      "title": "On Singular K3 Surfaces",
+      "identifier": "Complex Analysis and Algebraic Geometry (1977), 119–136",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4615-6998-5_11",
+      "type": "peer_reviewed_method_paper",
+      "status": "singular_k3_classification",
+      "notes": "Foundational singular-K3/Shioda–Inose theory used in Top–Yui's description of the congruent-number Kummer surface. Relevant to lattice and modularity calculations, not a cuboid result."
+    },
+    {
+      "id": "SRC-SHIODA-MW",
+      "author": "Tetsuji Shioda",
+      "title": "On the Mordell–Weil Lattices",
+      "identifier": "Commentarii Mathematici Universitatis Sancti Pauli 39(2) (1990), 211–240",
+      "url": "https://www.jstage.jst.go.jp/article/kyushujm/39/2/39_2_211/_article",
+      "type": "peer_reviewed_method_paper",
+      "status": "elliptic_surface_mordell_weil",
+      "notes": "Standard height-pairing/Mordell–Weil lattice methods for elliptic surfaces, used in Top–Yui's semi-perfect cuboid analysis. Useful for computing sections and ranks in elliptic fibrations."
+    },
+    {
+      "id": "SRC-OGUISO-SHIODA",
+      "author": "Keiji Oguiso; Tetsuji Shioda",
+      "title": "The Mordell–Weil Lattice of a Rational Elliptic Surface",
+      "identifier": "Commentarii Mathematici Universitatis Sancti Pauli 40(1) (1991), 83–99",
+      "url": "https://www.jstage.jst.go.jp/article/kyushujm/40/1/40_1_83/_article",
+      "type": "peer_reviewed_method_paper",
+      "status": "rational_elliptic_surface_mw_lattice",
+      "notes": "Reference classification of Mordell–Weil lattices of rational elliptic surfaces; Top–Yui use its table to identify a generator in a semi-perfect cuboid elliptic surface. Useful for section height calculations."
+    },
+    {
+      "id": "SRC-PINCH-SD",
+      "author": "R. G. E. Pinch; H. P. F. Swinnerton-Dyer",
+      "title": "Arithmetic of Diagonal Quartic Surfaces, I",
+      "identifier": "L-functions and Arithmetic (Durham, 1989), LMS Lecture Note Series 153 (1991), 317–338",
+      "url": "https://www.cambridge.org/core/books/lfunctions-and-arithmetic/",
+      "type": "peer_reviewed_method_paper",
+      "status": "diagonal_quartic_surface_arithmetic",
+      "notes": "Arithmetic of diagonal quartic surfaces, cited by Top–Yui in the birational/Kummer discussion for a semi-perfect cuboid surface. Useful for explicit rational-point and surface arithmetic methods."
+    },
+    {
+      "id": "SRC-MORRISON-K3",
+      "author": "David R. Morrison",
+      "title": "On K3 Surfaces with Large Picard Number",
+      "identifier": "Inventiones Mathematicae 75 (1984), 105–121",
+      "url": "https://doi.org/10.1007/BF01388628",
+      "type": "peer_reviewed_method_paper",
+      "status": "k3_picard_lattice_method",
+      "notes": "General K3 lattice/Picard-rank methods cited in the K3 classification background. Relevant to Picard group and Néron–Severi computations on cuboid-related surfaces."
+    },
+    {
+      "id": "SRC-VINBERG-K3",
+      "author": "E. B. Vinberg",
+      "title": "The Two Most Algebraic K3 Surfaces",
+      "identifier": "Mathematische Annalen 265 (1983), 1–21",
+      "url": "https://doi.org/10.1007/BF01457074",
+      "type": "peer_reviewed_method_paper",
+      "status": "singular_k3_arithmetic",
+      "notes": "Studies highly algebraic K3 surfaces and their lattices; cited by Top–Yui for the product-elliptic Kummer surface. Useful geometric background for arithmetic K3 methods."
+    },
+    {
+      "id": "SRC-KOREC-SMALL",
+      "author": "Ivan Korec",
+      "title": "Nonexistence of a Small Perfect Rational Cuboid",
+      "identifier": "Acta Mathematica Universitatis Comenianae 42/43 (1983), 73–86",
+      "url": "https://www.fpv.umb.sk/korec/",
+      "type": "peer_reviewed_article",
+      "status": "bounded_smallest_edge_exclusion",
+      "notes": "Earlier companion to Korec's 1984 sequel; small-cuboid exclusion. Top–Yui summarizes the later bound as shortest side ≤10^6. Confirm exact scope and any corrections against original paper before quoting."
+    },
+    {
+      "id": "SRC-LUCA-BOOK",
+      "author": "Florian Luca",
+      "title": "Perfect Cuboids and Perfect Square Triangles",
+      "identifier": "Mathematics Magazine 73(5) (2000), 400–401; DOI:10.1080/0025570X.2000.11996886",
+      "url": "https://doi.org/10.1080/0025570X.2000.11996886",
+      "type": "bibliographic_duplicate_pointer",
+      "status": "duplicate_of_SRC_LUCA_SQUARE_TRIANGLES",
+      "notes": "Duplicate bibliographic pointer to SRC-LUCA-SQUARE-TRIANGLES; retained only as an alias for search cross-reference, not a distinct work."
     }
   ]
 }
