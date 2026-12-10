@@ -222,3 +222,8 @@ Combining M-28's physical atom-to-sum parity table with M-29's four-face Kummer 
 ## Dual quotient K4 interpretation (2026-12-10; M-31)
 
 The M-30 two-face law can be rephrased on the dual K4 whose vertices are the four genus-five elliptic quotient halves. For a nonzero local bit, the physical supports `v,e,q_A,q_B,q_C` and singleton `B` map bijectively to the six dual edges. The `u`, singleton-A, and singleton-C strata give zero; singleton-D is impossible in the T branch. This is a combinatorial packaging of M-28–M-30, not additional arithmetic or an obstruction. See `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md`.
+
+
+## Exact torsion-valuation magnitude update (2026-12-10; M-32)
+
+A re-audit of the M-24 ordinary-edge proof found that its index conclusion was correct but its claim that the selected valuation is always positive was too strong. For equal-valuation summands in the selected denominator, the sum and difference valuations are `{m, 2r-m}`; either factor may carry the high valuation. The corrected result is that the selected torsion valuation has exact absolute value equal to the endpoint valuation gap on ordinary-edge atoms. Combining this with the already-proved diagonal-atom and singleton-support cases yields M-32: the exact magnitude is the endpoint gap on `u,v,e`, the endpoint sum on `q_A,q_B,q_C`, and the lone valuation on singleton `A,B,C`. The sign remains unresolved and determines the signed `Delta_i` factor. The atom-to-index classification is unchanged. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`; M-24 and the torsion/atom crosswalk were corrected accordingly. This is local arithmetic progress, not a global cuboid obstruction.
