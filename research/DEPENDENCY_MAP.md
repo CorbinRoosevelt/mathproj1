@@ -69,7 +69,7 @@ uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C
 \]
 are each not \(2^k m^2\). These are the pairwise products of three distinct Beauville character classes and are realized as three congruent numbers, with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\). Source inspected, not rebuilt locally. The natural next step is to express these three classes in the rank-two Kummer variables and determine whether the Kummer parity table forces a forbidden equality or local square class.
 
-The same external Lean project proves every cuboid edge has at least three distinct prime factors. The incidence products above show which three pairwise-coprime gcd atoms are already forced into each edge; combine the theorem with the residual edge quotients. The three character square classes multiply to the identity and are pairwise distinct/nontrivial, so they are the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace. Their non-\(2^k\)-square products force at least two distinct gcd atoms to have nontrivial odd squarefree part.
+The same external Lean project proves every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors. The incidence products above show which three pairwise-coprime gcd atoms are already forced into each edge; combine the theorem with the residual edge quotients. The three character square classes multiply to the identity and are pairwise distinct/nontrivial, so they are the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace. Their non-\(2^k\)-square products force at least two distinct gcd atoms to have nontrivial odd squarefree part.
 
 ## 2. Product-only normal form
 
