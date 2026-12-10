@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "4728aaf7aea528e1ab8596f03fd6a0b221b248c3",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 67,
+  "count": 69,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -409,6 +409,18 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
+    },
+    {
+      "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+      "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
+      "size_bytes": 6171,
+      "kind": "research_note"
+    },
+    {
+      "path": "local_kummer_sparse_image_audit.py",
+      "blob_sha": "acffbf1f95ff22b8420a6487c12ddd77b465e99d",
+      "size_bytes": 1771,
+      "kind": "computational_script"
     }
   ]
 }
