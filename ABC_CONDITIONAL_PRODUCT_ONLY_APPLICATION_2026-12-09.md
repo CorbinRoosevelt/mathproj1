@@ -289,6 +289,16 @@ At the other twelve \(A_1\) points, \(m,S,m-\kappa\) are all units, so the excep
 +E_{[0:0:1]}+E_{[0:1:0]}+E_{[1:0:0]}.}
 \]
 
+The components themselves become smooth on \(\widetilde Y\). For \(x=0\), the restricted double cover is
+\[
+\kappa^2=-y^2z^2(y^2-z^2),
+\]
+so after removing the square factor \(y^2z^2\), its normalization is a double cover of \(\mathbb P^1\) branched at \(y=\pm z\), hence rational; the \(y=0\) and \(z=0\) cases are analogous. The conic \(S=0\) is smooth. The quartic \(Q=0\) has exactly three ordinary nodes, at \([0:0:1],[0:1:0],[1:0:0]\): its partial derivatives are
+\[
+2x(z^2-y^2),\quad 2y(z^2-x^2),\quad 2z(x^2+y^2),
+\]
+and solving these together with \(Q=0\) gives precisely those three points. Its normalization is therefore genus zero (arithmetic genus three minus three nodes). Resolving the corresponding A1 points of \(Y\) separates these branches.
+
 The SNC check is local and explicit. At \([0:0:1]\), the exceptional conic \(w^2=x^2+y^2\) is met by the strict transforms of the two local branches of \(D_x\) in directions
 \([0:1:\pm1]\), of \(D_y\) in directions \([1:0:\pm1]\), and of \(Q_+\) in directions \([1:\pm i:0]\); these six points are distinct. At \([0:1:0]\), the corresponding directions are
 \[
@@ -328,4 +338,4 @@ Every product-only cuboid gives a rational point on \(\widetilde X\): its \((x:y
 
 **Conditional conclusion (assuming Vojta):** rational points on the smooth projective general-type surface \(\widetilde X\) are not Zariski dense. Hence all hypothetical product-only cuboids lie in a proper algebraic subset of \(\widetilde X\), a finite union of curves and points. This is a substantial global reduction, but not nonexistence: the curves in the Vojta exceptional locus still have to be classified, and rational points on any genus-zero or genus-one component remain possible until separately excluded.
 
-The exact branch-divisor, local-resolution, and canonical-class calculations above are the current proposed proof of the general-type step. They should receive an independent algebraic-geometry review before being promoted beyond a derived conditional reduction.
+The companion script verify_vojta_k3_double_cover.py was executed with SymPy and passed: it checked all 20 triple-line determinants, all 15 pairwise branch nodes (including the three coordinate nodes), the identity \(m^2-R=SQ\), the two quartic discriminants and gcd, and the distinct local tangent directions. This is an audited computational cross-check of the written algebra, not a formal proof. The divisor-theoretic and canonical-class calculations should still receive independent algebraic-geometry review.
