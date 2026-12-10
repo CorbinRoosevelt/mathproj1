@@ -368,7 +368,7 @@ Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B
 
 ## Gaussian Pythagorean group literature integration (2026-12-10)
 
-Added LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md after reading the primary texts of Wongpradit–Sangwisut (2023), Somboonkulavudi–Harnchoowong (2012), Zanardo–Zannier (1991), Murru–Abrate–Barbero–Cerruti (2017), Busenhart–Halbeisen–Hungerbühler–Riesen (2021), Yekutieli (2023), and Colman (1994). The source registry now has 124 records, including explicit "primary text read" versus "bibliographic lead only" statuses for the older Cross/Kubota/Sexauer/Eckert references.
+Extended LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md after further primary-source reading of Eckert–Vestergaard (1989) and Somboonkulavudi–Harnchoowong (2014), and a theorem-level recheck of Zanardo–Zannier (1991). The source registry now has 126 records. The new reading makes the ordered-leg involution explicit: swapping the two legs is the group inverse, so the complementary Gaussian orientation must be retained whenever the cuboid labels its legs. It also isolates the non-UFD class-group correction in Zanardo–Zannier; this correction is trivial over Z[i], so it is not a missing obstruction in our present setting. The 1966 Sexauer, 1972 Kubota, 1986 Cross, and 1984 Eckert originals remain explicitly marked as bibliographic leads, not full-text reads.
 
 The important correction to the research target is that **single-triangle Gaussian orientation is already classified**. For a primitive integer hypotenuse \(h=\prod_{j=1}^{k}p_j^{e_j}\), all \(p_j\equiv1\pmod4\), and
 \[
