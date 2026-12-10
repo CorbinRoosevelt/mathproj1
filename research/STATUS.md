@@ -418,3 +418,7 @@ See `LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md`. New primary-te
 
 Novelty boundary changes: S3 factor equations/inverse reconstruction, SFP stratification, elliptic rank filters, torsion-organized BPC families, Gaussian-prime conjugation/orientation and generic 2-adic gates are prior art (the AMRAL items are provisional). M-77 needs an explicit comparison to Sharipov/Ramsden; M-79 must isolate only the physical atom-to-E1 orientation map. M-78's candidate remains the map to Cipollini's specific genus-five Kummer halves.
 
+
+## Additional classical arithmetic and elliptic-curve literature (2026-12-10)
+
+The supplementary review [Korec–MacLeod–Lagrange](../LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md) adds a full primary-source comparison of Korec (1992) and MacLeod (2015), plus MacLeod (2013), Sawyer–Reiter (2011), and Lagrange (1983). Korec's (p\equiv1\pmod4) body-diagonal support theorem and Gaussian factor allocation are prior art; MacLeod's elliptic parameterization of classical rational cuboids and common square-difference constructions are prior art. MacLeod proves the face-diagonal square-difference extension for every classical rational cuboid, while his failed search for the edge square-difference extension is computational only. The candidate novelty boundaries in M-75/M-79 are narrowed accordingly: only the exact physical-atom-to-master/E1 and torsion-sign interfaces remain candidates, not generic Gaussian allocation or elliptic square-difference machinery.
