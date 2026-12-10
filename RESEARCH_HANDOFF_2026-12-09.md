@@ -1481,9 +1481,10 @@ In particular
 \boxed{\frac{g}{\gcd(s,g_-)}=d_0q_1\mid r,\qquad
 \left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.}
 \]
-Since \(d_0=d_{--}g_+\) and \(g_+=d_{+-}d_{-+}\), this also gives
+Since \(d_0=d_{--}g_+\), \(g_+=d_{+-}d_{-+}\), and \(g_-=d_{--}d_{++}\), this also gives
 \[
-\boxed{d_{--}g_+q_1\mid r,\qquad g_+\mid r.}
+\boxed{g_+\mid r,\qquad
+\frac{g_-}{\gcd(s,g_-)}=d_{--}q_1\mid\frac{r}{g_+}.}
 \]
 This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) claim. Full prime-by-prime proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
