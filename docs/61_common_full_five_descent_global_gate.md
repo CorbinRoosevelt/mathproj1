@@ -206,3 +206,6 @@ The triple-product genus-two quotient has a complementary elliptic quotient E_B.
 ## Five-factor Kummer gluing relation (M-91)
 
 The complementary E_B Kummer vector is now expressed affinely in terms of the first three pairwise quotient Kummer vectors and the Sigma quotient vector, with a fixed Euclid-triple offset. The combined 15x6 map remains rank 5 and retains the common all-six twist. This supplies a concrete candidate gluing condition for the full-five audit, but does not compute the full Selmer group or identify the descent object. Derivation and exhaustive F2 audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+
+
+M-91 also composes this affine gluing with M-28's sparse local image: the fifth-factor map identifies opposite sum-K4 edges in three pairs, while the full four-quotient map remains injective on the seven admissible local states. This is a coarser fingerprint, not additional local discrimination. Details: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
