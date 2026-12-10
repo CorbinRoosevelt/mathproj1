@@ -6,72 +6,72 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `research/repository_index.json` — exact path/blob/size/category index for every tracked file in the indexed snapshot.
 - `research/sources.json` — structured literature and external-project registry.
 - `research/claims.json` — machine-readable claim ledger.
-- \`README.md\` — landing page.
-- \`RESEARCH_PROTOCOL.md\` — mandatory workflow.
-- \`research/STATUS.md\` — current state and priority authority.
-- \`research/CLAIM_LEDGER.md\` — claim status and evidence classes.
-- \`research/DEPENDENCY_MAP.md\` — implication/dependency graph.
-- \`research/COMPUTATION_STATUS.md\` — scripts, formalization, and reproducibility.
-- \`research/FILE_CATALOG.md\` — this catalog.
-- \`RESEARCH_HANDOFF_2026-12-09.md\` — chronological history; not the current status authority.
+- `README.md` — landing page.
+- `RESEARCH_PROTOCOL.md` — mandatory workflow.
+- `research/STATUS.md` — current state and priority authority.
+- `research/CLAIM_LEDGER.md` — claim status and evidence classes.
+- `research/DEPENDENCY_MAP.md` — implication/dependency graph.
+- `research/COMPUTATION_STATUS.md` — scripts, formalization, and reproducibility.
+- `research/FILE_CATALOG.md` — this catalog.
+- `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
 
 ## Primary global arithmetic routes
 
 ### Master tuple / E1
-- \`LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md\` — primary literature synthesis, gcd split, crossed Pythagorean triples, 2-adic gap.
-- \`EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md\` — external 91-fiber and fifth elliptic quotient audit.
-- \`PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md\` — scope and integrity audit of external bounded-fiber package.
-- \`GITHUB_LANDSCAPE_AUDIT_2026-12-09.md\` — external Lean/repository landscape; source-level only.
+- `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` — primary literature synthesis, gcd split, crossed Pythagorean triples, 2-adic gap.
+- `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md` — external 91-fiber and fifth elliptic quotient audit.
+- `PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md` — scope and integrity audit of external bounded-fiber package.
+- `GITHUB_LANDSCAPE_AUDIT_2026-12-09.md` — external Lean/repository landscape; source-level only.
 
 ### Product-only normal form
-- \`PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md\` — necessary square/valuation synthesis.
-- \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\` — **authoritative corrected support normalization**.
-- \`PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md\` — contains a valid initial lemma plus a withdrawn continuation; read only with correction note.
-- \`QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md\` — conditional/branch-specific prime-support filter.
-- \`UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md\` — exact alternative equivalence; paused because of prior-art overlap.
+- `PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md` — necessary square/valuation synthesis.
+- `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md` — **authoritative corrected support normalization**.
+- `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md` — contains a valid initial lemma plus a withdrawn continuation; read only with correction note.
+- `QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md` — conditional/branch-specific prime-support filter.
+- `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` — exact alternative equivalence; paused because of prior-art overlap.
 
 ## Congruent-number / elliptic-curve route
-- \`ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md\` — reconstruction of the fixed-\(N\) finiteness architecture.
-- \`ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md\` — focused real-coset proof audit.
-- \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\` — corrected positive-coordinate Kummer reduction.
-- \`RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md\` — current all-parity local table.
-- \`RANK_TWO_KUMMER_NOVELTY_AUDIT_2026-12-09.md\` — novelty/status caution.
-- \`ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md\` — branch exclusion.
-- \`TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md\` — exact-one allocation for all-odd T branch.
-- \`ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md\` — expanded local signatures and symmetric reformulations.
-- \`RANK_TWO_PARITY_AUDIT_2026-12-09.md\` — historical file with a prominent correction at the top; do not use its withdrawn original coordinates.
-- \`RANK_TWO_KUMMER_RESEARCH_2026-12-09.md\`, \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\` — exploratory and corrected reduction history.
-- \`TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md\`, \`TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md\`, \`TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md\`, \`TORSION_T_BRANCH_RATIONAL_INTEGRAL_SECTIONS_2026-12-09.md\`, \`TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md\`, \`SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md\` — supporting local and section investigations.
-- \`RANK_TWO_ALL_ODD_CONIC_OBSTRUCTION_2026-12-09.md\`, \`RANK_TWO_SINGLE_POINT_BRANCH_WITNESSES_2026-12-09.md\`, \`RANK_TWO_UNIT_COEFFICIENT_RELATION_EXCLUSION_2026-12-09.md\`, \`RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md\`, \`STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md\` — narrower supporting results/audits.
+- `ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md` — reconstruction of the fixed-\(N\) finiteness architecture.
+- `ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md` — focused real-coset proof audit.
+- `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` — corrected positive-coordinate Kummer reduction.
+- `RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md` — current all-parity local table.
+- `RANK_TWO_KUMMER_NOVELTY_AUDIT_2026-12-09.md` — novelty/status caution.
+- `ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md` — branch exclusion.
+- `TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md` — exact-one allocation for all-odd T branch.
+- `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — expanded local signatures and symmetric reformulations.
+- `RANK_TWO_PARITY_AUDIT_2026-12-09.md` — historical file with a prominent correction at the top; do not use its withdrawn original coordinates.
+- `RANK_TWO_KUMMER_RESEARCH_2026-12-09.md`, `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` — exploratory and corrected reduction history.
+- `TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md`, `TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md`, `TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md`, `TORSION_T_BRANCH_RATIONAL_INTEGRAL_SECTIONS_2026-12-09.md`, `TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md`, `SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md` — supporting local and section investigations.
+- `RANK_TWO_ALL_ODD_CONIC_OBSTRUCTION_2026-12-09.md`, `RANK_TWO_SINGLE_POINT_BRANCH_WITNESSES_2026-12-09.md`, `RANK_TWO_UNIT_COEFFICIENT_RELATION_EXCLUSION_2026-12-09.md`, `RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md`, `STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md` — narrower supporting results/audits.
 
 ## Conditional abc/Vojta geometry
-- \`CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md\` — exact standing assumptions and policy.
-- \`ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md\` — abc inequalities, K3 double cover, Vojta reduction.
-- \`SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md\` — restricted six-line calculation only.
-- \`RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md\` — fixed rational-slope pencil; genus-five lift.
-- \`EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md\` — unverified/future-dated Sato lead; not adopted theorem.
+- `CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md` — exact standing assumptions and policy.
+- `ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md` — abc inequalities, K3 double cover, Vojta reduction.
+- `SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md` — restricted six-line calculation only.
+- `RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md` — fixed rational-slope pencil; genus-five lift.
+- `EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md` — unverified/future-dated Sato lead; not adopted theorem.
 
 ## Sharipov polynomial route
-- \`THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md\` and \`THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py\` — finite residue sieve.
-- \`FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md\` and \`verify_finite_prime_root_sieve_limitation.py\` — exact obstruction to any fixed finite-prime-only completion.
-- \`LITERATURE_AUDIT_2026-12-09.md\`, \`INTERNET_RESEARCH_UPDATE_2026-12-09.md\`, \`LITERATURE_WATCH_2026-12-09.md\` — source and literature records; overlap consolidated in the claim ledger.
+- `THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md` and `THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py` — finite residue sieve.
+- `FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md` and `verify_finite_prime_root_sieve_limitation.py` — exact obstruction to any fixed finite-prime-only completion.
+- `LITERATURE_AUDIT_2026-12-09.md`, `INTERNET_RESEARCH_UPDATE_2026-12-09.md`, `LITERATURE_WATCH_2026-12-09.md` — source and literature records; overlap consolidated in the claim ledger.
 
 ## Historical, bounded, and isolated-fiber evidence
-- \`PROOF.txt\`, \`METHOD.json\`, \`80_33_primary_verbose2_frozen.txt\`, \`E_Z94_93.m\`, \`E_Z94_93.txt\`, \`E_Z94_93_adversary_setseed20260908.m\`, \`E_Z94_93_adversary_setseed20260908.txt\` — selected two-fiber proof/transcript material; the full old artifact tree is absent.
-- \`root_80_33_adjudication.json\`, \`root_94_93_adjudication.json\`, \`root_uw23_adjudication.json\`, \`positive3_rankzero_80_33_audit.json\`, \`positive3_rankzero_80_33_audit.py\`, \`positive3_rankzero_parameterized_audit.py\`, \`adjudicate_80_33.py\`, \`adjudicate_94_93.py\`, \`certify_lvalues_ball.py\`, \`verify_uw23_adjudication.py\`, \`lvalue_rankzero_all23.jsonl\` — bounded proof artifacts; read with computation-status cautions.
-- \`PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md\` — historical 968-fiber package manifest mismatch; package inactive by standing instruction.
-- \`fibers.csv\` — tiny residual list; inspect before interpreting.
+- `PROOF.txt`, `METHOD.json`, `80_33_primary_verbose2_frozen.txt`, `E_Z94_93.m`, `E_Z94_93.txt`, `E_Z94_93_adversary_setseed20260908.m`, `E_Z94_93_adversary_setseed20260908.txt` — selected two-fiber proof/transcript material; the full old artifact tree is absent.
+- `root_80_33_adjudication.json`, `root_94_93_adjudication.json`, `root_uw23_adjudication.json`, `positive3_rankzero_80_33_audit.json`, `positive3_rankzero_80_33_audit.py`, `positive3_rankzero_parameterized_audit.py`, `adjudicate_80_33.py`, `adjudicate_94_93.py`, `certify_lvalues_ball.py`, `verify_uw23_adjudication.py`, `lvalue_rankzero_all23.jsonl` — bounded proof artifacts; read with computation-status cautions.
+- `PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md` — historical 968-fiber package manifest mismatch; package inactive by standing instruction.
+- `fibers.csv` — exactly two isolated parameter pairs, (80,33) and (94,93); not a global fiber list.
 
 ## Code and formalization
-- \`product_only_m1_valuation_audit.py\`, \`product_only_support_split_local_regression.py\` — product-only local regressions.
-- \`all_odd_kummer_O_branch_audit.py\`, \`torsion_t_branch_*.py\` — Kummer/T-branch checks.
-- \`verify_*.py\`, \`forced_edge_divisors_modular_scan.py\`, \`local_2selmer_experiment.py\`, \`test_local_2selmer_experiment.py\` — checks and prototypes; statuses in \`COMPUTATION_STATUS.md\`.
-- \`Mathproj.lean\`, \`Mathproj/Basic.lean\`, \`lakefile.toml\`, \`lake-manifest.json\`, \`lean-toolchain\` — local Lean starter only.
-- \`.github/workflows/*.yml\` — CI/release workflows.
-- \`.gitignore\` — repository ignore rules.
+- `product_only_m1_valuation_audit.py`, `product_only_support_split_local_regression.py` — product-only local regressions.
+- `all_odd_kummer_O_branch_audit.py`, `torsion_t_branch_*.py` — Kummer/T-branch checks.
+- `verify_*.py`, `forced_edge_divisors_modular_scan.py`, `local_2selmer_experiment.py`, `test_local_2selmer_experiment.py` — checks and prototypes; statuses in `COMPUTATION_STATUS.md`.
+- `Mathproj.lean`, `Mathproj/Basic.lean`, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` — local Lean starter only.
+- `.github/workflows/*.yml` — CI/release workflows.
+- `.gitignore` — repository ignore rules.
 
 ## Superseded/withdrawn content to avoid
-- The old continuation in \`PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md\`; corrected by \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\`.
-- Original coordinate formulas in \`RANK_TWO_PARITY_AUDIT_2026-12-09.md\`; corrected by \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\`.
+- The old continuation in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`; corrected by `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`.
+- Original coordinate formulas in `RANK_TWO_PARITY_AUDIT_2026-12-09.md`; corrected by `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md`.
 - Early three-nonzero all-odd T local possibility; superseded by full-N exact-one allocation.
-- Chronological handoff sections before their correction/supersession sections; use \`CLAIM_LEDGER.md\`.
+- Chronological handoff sections before their correction/supersession sections; use `CLAIM_LEDGER.md`.
