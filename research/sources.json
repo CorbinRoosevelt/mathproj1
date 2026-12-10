@@ -138,7 +138,7 @@
       "url": "https://github.com/yachi/lean-playground",
       "type": "external_formalization",
       "status": "source_inspected_not_built_locally",
-      "notes": "Source-inspected, not locally built. Large Lean 4/Mathlib library: Kummer rank-one reduction and quarter-triangle condition, 91 unconditional Peschmann-fiber descent certificates, no face diagonal prime power, every edge has at least three distinct prime factors, prime-support classification, twist rigidity, Gaussian bridges, polynomial-cuboid constraints, and 54/76 third-polynomial factor-pattern results (latest inspected commit 94081f85, 2026-11-07)."
+      "notes": "Source-inspected, not locally built. Lean 4/Mathlib library includes exact divisor-form equivalence r1^2+r1^-2+r2^2+r2^-2-r3^2-r3^-2=2 with r_i>1; quarter-triangle Kummer reduction; 91 finite master-tuple fiber certificates; prime-support shapes; no edge prime power/two-prime edge and at least three distinct prime factors per edge; no face diagonal prime power; partial 2^s p^k face-diagonal families; Euler's second brick family excluded by Pocklington's quartic; Gaussian bridges and third-polynomial certificates (inspected commit 94081f85, 2026-11-07)."
     },
     {
       "id": "SRC-RFISH",
