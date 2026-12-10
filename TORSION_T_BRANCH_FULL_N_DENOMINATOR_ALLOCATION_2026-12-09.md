@@ -176,3 +176,8 @@ No novelty or priority claim is made. The result is a direct valuation refinemen
 ## Cross-program links (second-generation)
 
 Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md identifies the total product class with [N] and the Euclid-factor square; ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md gives the valuation-sign rules; TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md specializes at 3; TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md records the open atom-to-signed-Delta incidence.
+
+
+## Atom-to-index completion crosslink (M-25)
+
+The full exact-one allocation theorem K-02 is now combined with the physical atom decomposition: M-24 resolves \(u,v,e\) by the larger endpoint valuation; M-25 resolves \(q_A,q_B,q_C\) by the shared endpoint \(A,B,C\), respectively, and excludes the D-only support. Consequently every odd prime \(p\mid N\) divides at least one of \(A,B,C\), i.e. \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
