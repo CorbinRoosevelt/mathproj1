@@ -327,6 +327,12 @@ Define
 \[
 q_1=\frac{d_{++}}{s^\sharp}=\frac{q_0}{\tau h_{1,z}}.
 \]
+The local table identifies this quotient exactly:
+\[
+\boxed{q_1=\gcd(r,d_{++}).}
+\]
+For \(d>0,p\mid z\), \(v_p(r)=M\ge e\); for \(d>0,p\nmid z\), \(v_p(r)=0\); for \(d=0\), the cases \(b<c,b>c,b=c\) give \(v_p(r)=e-b,0,0\), respectively. These are exactly the exponents of \(q_1\). Outside m, both \(q_1\) and \(\gcd(r,d_{++})\) are p-units.
+
 The same local table proves
 \[
 \boxed{q_1^2\mid z.}
@@ -351,6 +357,13 @@ Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected squ
 \boxed{\frac{g}{\gcd(s,g_-)}=\frac{g}{\gcd(s,d_{++})}\mid r,\qquad
 \left(\frac{g}{\gcd(s,g_-)}\right)^2\mid\frac{m}{h}.}
 \]
+Equivalently, the primewise allocation can be written
+\[
+\boxed{d_{++}=\gcd(s,d_{++})\,\gcd(r,d_{++}),\qquad
+\gcd(r,g)=\frac{g}{\gcd(s,g_-)}.}
+\]
+Here \(g_+\mid r\), \(d_{--}\mid r\), and \(g_-\) is the product \(d_{--}d_{++}\); the identity \(\gcd(s,g_-)=\gcd(s,d_{++})\) uses \(\gcd(s,d_{--})=1\).
+
 This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \(d_0=d_{--}g_+\) with \(g_+=d_{+-}d_{-+}\), it also gives
 \[
 \boxed{d_{--}g_+q_1\mid r,\qquad
