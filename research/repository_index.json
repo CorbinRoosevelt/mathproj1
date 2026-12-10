@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "64cd222e494c9f367574b1a9771042f5d621866a",
-  "count": 134,
+  "count": 135,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -806,6 +806,12 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "category": "computational_script"
+    },
+    {
+      "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
+      "blob_sha": "21e55695619727a18826fa4954e483f176184dc5",
+      "size_bytes": 7925,
+      "category": "research_note"
     }
   ]
 }
