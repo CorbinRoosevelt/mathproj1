@@ -226,3 +226,8 @@ The synthesis highlights that the torsion index and magnitude can be fully deter
 ## M-35 — signed torsion residue character
 
 **Status:** exact local valuation-sign theorem in the odd-prime all-odd rank-two Kummer-T branch. For the selected index i, put (X_i,Y_i,H_i)=(EF,BC,AD),(EG,AC,BD),(FG,AB,CD), m_i=v_p(X_i)=v_p(Y_i), and alpha_i=v_p(H_i)>m_i. The normalized residue rho_i=overline((X_i/p^{m_i})/(Y_i/p^{m_i})) lies in {+1,-1}; rho_i=+1 gives v_p(t_i)=+(alpha_i-m_i), while rho_i=-1 gives v_p(t_i)=-(alpha_i-m_i). Each rho_i factors into two local orientations of the associated hypotenuse/leg pairs. This identifies the missing sign bit, but does not derive it from the atom label or the existing F2 Kummer matrices. The companion script checks the valuation lemma on local integer models, not global cuboids. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md (M-35).
+
+
+## M-36 — coupled 5-adic sign flexibility in the q_A stratum
+
+**Status:** exact local theorem. At p=5 take A=25, B=1, C=32. Then E^2=626, F^2=1649, G^2=1025=25·41, D^2=1650=25·66; all four have roots in Q_5 by Hensel's lemma because their unit parts are quadratic residues modulo 5. The valuations are v_5(A)=2, v_5(D)=v_5(G)=1, and B,C,E,F are units, giving the unique q_A atom. Choosing the E-root branch E≡+1 or −1 mod 5 while F≡2 mod 5 reverses rho_1=overline(EF/BC), so v_5(t_1)=+3 or −3. Meanwhile v_5(t_2)=v_5(t_3)=0. Thus the full four-square local system, the q_A support, the unique-nonunit T-index condition, and the Plick 5^4 valuation budget do not select the sign. This is a Q_5-local countermodel only; no global positive-integer cuboid is produced. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md (M-36).
