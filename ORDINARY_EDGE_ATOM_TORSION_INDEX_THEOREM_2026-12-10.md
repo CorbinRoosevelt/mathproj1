@@ -111,3 +111,8 @@ For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_
 ## Diagonal-atom/index completion (M-25, 2026-12-10)
 
 For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
+
+
+## M-28 crosslink — valuation fingerprints on the second K4
+
+M-24 supplies the unequal endpoint valuations that control the `BE` and `BG` sum parities for ordinary-edge atoms `v` and `e`. M-28 extends this to all six physical atom strata and maps the resulting six sum bits into the three genus-five half-point Kummer vectors. See `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`.
