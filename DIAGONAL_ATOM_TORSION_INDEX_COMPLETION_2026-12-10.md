@@ -163,3 +163,12 @@ The complete support table shows that \(p\mid A\) whenever \(i(p)=1\), \(p\mid B
 N_1\mid A,\ N_2\mid B,\ N_3\mid C.}
 \]
 In particular \(N_{\mathrm{odd}}\mid\operatorname{rad}(ABC)\mid ABC\). This is a global necessary divisibility condition in the all-odd rank-two T branch, not a bound on \(N\), since \(A,B,C\) vary with the cuboid.
+
+
+## Exact congruent-curve identification (Asiryan rank theorem)
+
+Asiryan's \(D_N:N\eta^2=t-t^3\) has three positive rational points with first coordinates
+\[
+\frac{AD}{EF+BC},\quad \frac{BD}{EG+AC},\quad \frac{CD}{FG+AB},
+\]
+which are exactly the \(t_1,t_2,t_3\) used here. Thus M-25 is not merely an analogous allocation: it says that, in the all-odd rank-two T branch, each odd prime \(p\mid N\) is nonunit in exactly one of Asiryan's three point coordinates, and the index selects \(N_i\mid A,B,C\). Asiryan's corrected rank theorem proves that these three points generate a subgroup of rank at least two. The same paper repairs a parity gap in the original Paulsen–West rank-one proof; cite Asiryan for the corrected result. See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md.
