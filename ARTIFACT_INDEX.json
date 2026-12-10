@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 108,
+  "count": 110,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -102,8 +102,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "20aea26f30de21a8a1b4f46fe6d30ac3c6315121",
-      "size_bytes": 7801,
+      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
+      "size_bytes": 8251,
       "kind": "research_note",
       "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
     },
@@ -366,6 +366,20 @@
       "size_bytes": 3349
     },
     {
+      "path": "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
+      "blob_sha": "d5fe9ebf01bfb49e71d90620db6a9982c3614964",
+      "size_bytes": 5323,
+      "kind": "research_note",
+      "description": "M-87 q_A Gaussian orientation pair and common half-angle residue twist; exact Euclid-factor recovery up to one local sign."
+    },
+    {
+      "path": "qa_gaussian_common_half_angle_twist_audit.py",
+      "blob_sha": "1fbfe03cd5a02f4706b28334d461f0fd2e04b1f5",
+      "size_bytes": 876,
+      "kind": "verification_script",
+      "description": "F2 audit of the M-87 common-twist map and simultaneous-flip kernel."
+    },
+    {
       "path": "qA_signed_gcd_torsion_character_audit.py",
       "blob_sha": "56f31e2820fa7f6f4d5dfdc48574656a862e0868",
       "size_bytes": 5328,
@@ -392,8 +406,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "feb068e8b2bba7104779beab46c05fc031d7d3c8",
-      "size_bytes": 34680
+      "blob_sha": "51a85f367078286cc86d89d7b9f3b410af812096",
+      "size_bytes": 35175
     },
     {
       "path": "replay_input_20260908.m",
@@ -410,8 +424,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "c9a3266f479b753b36ca28dce6aecd2884f92e0d",
-      "size_bytes": 92147
+      "blob_sha": "8d376e08e04d4bd91303f4633ab3657b12a968fa",
+      "size_bytes": 94442
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -428,8 +442,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "6ce67801f64660c8ab76a07439fff2b715e3a98c",
-      "size_bytes": 44045
+      "blob_sha": "c585dcd7c11c13fc79bf8a27256cb14cad72dae9",
+      "size_bytes": 44417
     },
     {
       "path": "research/sources.json",
@@ -440,8 +454,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "52fc671389eb1a97e1a40c3207c76e79699a06c4",
-      "size_bytes": 85940
+      "blob_sha": "e79b839bfcd6da3061dc07971e5203f91e37d94e",
+      "size_bytes": 86624
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -650,8 +664,8 @@
     },
     {
       "path": "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
-      "blob_sha": "0cfd2c734fe05f8588dcf277db40c9e90e8f5229",
-      "size_bytes": 6159,
+      "blob_sha": "2732b858eedc7cfe9e9aef541006dd62d7e013d1",
+      "size_bytes": 6549,
       "kind": "research_note",
       "description": "M-86 exact local map from weighted K4 star legs to Euclid half-factors in the three matching triangles."
     },
