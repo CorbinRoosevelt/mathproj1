@@ -437,3 +437,8 @@ For R27–R30 only the package pages and README-level summaries were inspected i
 ## Expanded bibliography cross-reference
 
 The expanded, bibliography-mined survey is now maintained in [EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md). It adds classical parameterization and divisibility literature, Top–Yui's full historical/geometric reference map, semi-perfect cuboid and K3/Kummer antecedents, number-field constructions, modern search algorithms, and general Chabauty/Mordell–Weil/K3 method references. The canonical registry contains 53 deduplicated source records. This note remains the cross-paper mathematical synthesis; the expanded bibliography is the broad source catalogue.
+
+
+## Second-wave primary-source sweep
+
+A further primary-source pass is recorded in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It materially expands the historical derived-cuboid chain and the modular/K3 geometry bibliography, and corrects the novelty map: pairwise-product derived-cuboid transformations and the Eulerian derived-family exclusions are prior art. The structured source registry now contains 85 distinct records.
