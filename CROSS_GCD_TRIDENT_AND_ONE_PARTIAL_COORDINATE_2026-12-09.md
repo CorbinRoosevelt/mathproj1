@@ -160,6 +160,23 @@ The other five mixed pairs are the same argument or already contain \(A,B,C\) di
 
 In the master tuple, \(e=\gcd(B,C)=\gcd(V_1,V_2)\). Indeed \(B=vV_1,C=uV_2\), with \(\gcd(u,v)=\gcd(u,V_1)=\gcd(v,V_2)=1\), so a common prime of \(B,C\) cannot divide \(u\) or \(v\), and must divide both \(V_1,V_2\).
 
+The six factors also give an incidence pattern across the four principal lengths:
+\[
+\boxed{uvq_A\mid A,\qquad veq_B\mid B,\qquad
+ueq_C\mid C,\qquad q_Aq_Bq_C\mid D.}
+\]
+Each product is a product of pairwise-coprime factors. Thus the six gcd atoms occupy the following edge/space-diagonal pattern:
+\[
+\begin{array}{c|cccccc}
+ &u&v&e&q_A&q_B&q_C\\ \hline
+A&1&1&0&1&0&0\\
+B&0&1&1&0&1&0\\
+C&1&0&1&0&0&1\\
+D&0&0&0&1&1&1
+\end{array}
+\]
+Here a \(1\) means that the corresponding atom divides that length. This is the prime-support skeleton underlying the three E1 orientations.
+
 This six-atom partition is exactly the gcd product in the Beauville invariant:
 \[
 \lambda=\operatorname{sf}_{\rm odd}(u v e q_A q_B q_C).
