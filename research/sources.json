@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sources": [
     {
       "id": "SRC-PES-QUARTIC",
@@ -10,7 +10,7 @@
       "url": "https://arxiv.org/abs/2604.09328",
       "type": "preprint",
       "status": "external_method_source",
-      "notes": "Genus-three quartic, Klein-four elliptic quotients, Kummer character, 2-descent; residual classes remain."
+      "notes": "Genus-three quartic, Klein-four elliptic quotients, Kummer character, 2-descent; residual classes remain. Primary-source reading: genus-three C_A:w^2=lambda^8+A lambda^4+1; Klein-four action with three elliptic quotients and Jacobian isogeny decomposition; Kummer function f=2y/((x-2)(x+2)), divisor (T1)-(T2)-(T3)+(O), nontrivial torsion character; 2-descent classes delta_i with delta_3=1 => f has class 2, and p|delta_3 => p|delta_1 or p|delta_2. Residual descent classes remain."
     },
     {
       "id": "SRC-PES-FIBERS",
@@ -20,7 +20,7 @@
       "url": "https://arxiv.org/abs/2604.28072",
       "type": "preprint",
       "status": "external_bounded_theorem_claim",
-      "notes": "Theorem 2.4 master tuple for every primitive Euler brick; Theorem 4.5 bounded 1,072 fibers max(m,n)<=100."
+      "notes": "Theorem 2.4 master tuple for every primitive Euler brick; Theorem 4.5 bounded 1,072 fibers max(m,n)<=100. Primary-source reading: master tuple is complete for primitive Euler bricks up to declared edge/partner labeling; final body-diagonal condition is f1 square; genus-three fiber H_mn and two elliptic quotients E_uV,E_3; rank-zero plus explicit eight-point lift count eliminates a fiber. Reports 1,072 fibers max(m,n)<=100; Cipollini later reports the remaining 968. Bounded scope only; not global."
     },
     {
       "id": "SRC-PES-E1",
@@ -30,7 +30,7 @@
       "url": "https://arxiv.org/abs/2605.00573",
       "type": "preprint",
       "status": "conjecture_and_method",
-      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only."
+      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only. Primary-source reading: fixed (m,n) master-hit quartic H_mn:s^2=V2^2 t^4+(4U2^2-2V2^2)t^2+V2^2, elliptic curve E_mn and rational function tau(P)=t^2; MW point enumeration yields Master-Hits. Universal exponent-one blocker is explicitly Conjecture 4.1, empirically verified on 151,575 fully factored hits; blocker prime must be coprime to 29 canonical expressions. The paper gives counterexamples to largest-prime and weaker variants. Gaussian split-prime valuation interpretation is key."
     },
     {
       "id": "SRC-CIP",
@@ -110,7 +110,7 @@
       "url": "https://arxiv.org/abs/1303.0765",
       "type": "preprint",
       "status": "prior_art",
-      "notes": "Earlier 2- and 3-descent on cuboid elliptic families."
+      "notes": "Earlier 2- and 3-descent on cuboid elliptic families. Prior-art detail: two parameter families of elliptic curves associated with rational perfect cuboids; paper discusses both 2- and 3-descent/rank calculations. New descent claims must be distinguished from this earlier work."
     },
     {
       "id": "SRC-TY",
@@ -120,7 +120,7 @@
       "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
       "type": "survey",
       "status": "core_historical_and_geometric_survey",
-      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, van Luijk's general-type result, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source."
+      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, van Luijk's general-type result, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source. Detailed reading: §6–8 distinguish full seven-coordinate box surface from two different six-coordinate semi-perfect variants. First semi-perfect model birational to u^2=(s^2t^2+1)(s^2+t^2), then Kummer of 2-isogenous elliptic curves. Second has elliptic fibration y^2=x(x+4t^2)(x+(1-t^2)^2), Kummer description over Q(sqrt2), and rank-two section. Always label which coordinate is relaxed."
     },
     {
       "id": "SRC-KANTHARR",
@@ -305,7 +305,7 @@
       "url": "https://arxiv.org/abs/1108.5348",
       "type": "peer_reviewed_article_and_preprint",
       "status": "foundational_reduction",
-      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks."
+      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication."
     },
     {
       "id": "SRC-KOREC-92",
@@ -954,7 +954,7 @@
       "url": "https://doi.org/10.1080/0025570X.2025.2540251",
       "type": "peer_reviewed_article",
       "status": "rational_cuboid_parameterization",
-      "notes": "Combines classical rational-cuboid parameterizations with elliptic-curve methods and extends to Euler pyramids. Rational cuboid here requires rational edges and face diagonals, not the body diagonal; compare with master-tuple/Euler-brick layer only."
+      "notes": "Combines classical rational-cuboid parameterizations with elliptic-curve methods and extends to Euler pyramids. Rational cuboid here requires rational edges and face diagonals, not the body diagonal; compare with master-tuple/Euler-brick layer only. Publisher page confirms peer-reviewed article published online 2025-09-29. Surveys Saunderson and other rational-cuboid parameterizations, synthesizes an elliptic-curve approach, generalizes to Euler pyramids. Rational cuboid means edges and face diagonals rational; body diagonal is not required. Formula-level map to master-hit H_mn remains open."
     },
     {
       "id": "SRC-MACLEOD-ALMOST13",
