@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1f2f56df87f3a75534c9940da70edf97ffed2a8a",
-  "count": 236,
+  "snapshot_commit": "0ef84eeaee49a1a528a6cd88460d6162627ffce3",
+  "count": 237,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "14fda69b0a556fc6309f184d6cde71c1c7754f6d",
-      "size_bytes": 27084,
+      "blob_sha": "97b734a939ca321accf787695cf5ff9a92545d30",
+      "size_bytes": 27351,
       "category": "structured_data"
     },
     {
@@ -157,6 +157,12 @@
       "path": "brahmagupta_e1_gcd_square_split_audit.py",
       "blob_sha": "c2fb75f03b158bda21bfaf3cd34b48bae4dc10f7",
       "size_bytes": 1648,
+      "category": "research_note"
+    },
+    {
+      "path": "BRANCH_REFRESH_AUDIT_2026-12-10.md",
+      "blob_sha": "c612765aeb1a4f0872b34665f2d50f9f89f7c56f",
+      "size_bytes": 5981,
       "category": "research_note"
     },
     {
@@ -983,8 +989,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "80685015c86c94c1ffc9853931bbd4f9b921673c",
-      "size_bytes": 37429,
+      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
+      "size_bytes": 37640,
       "category": "research_note"
     },
     {
@@ -1049,8 +1055,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "1f06a4e1721d4e4f94f466b54f064bb6c42808ca",
-      "size_bytes": 46533,
+      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
+      "size_bytes": 46684,
       "category": "research_note"
     },
     {
@@ -1061,8 +1067,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "8fe0ec98f9963815fcc5de9a8810ff95501a847c",
-      "size_bytes": 90017,
+      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
+      "size_bytes": 90241,
       "category": "research_note"
     },
     {
