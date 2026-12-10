@@ -365,3 +365,8 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-31 dual-graph packaging
 
 `M-28 -> M-29 -> M-30 -> M-31`: the local sum parity selects a sum-K4 edge; its two incident faces are the nontrivial quotient halves; the dual K4 turns that pair into one dual edge. The physical support strata `v,e,q_A,q_B,q_C` and singleton `B` label the six dual edges bijectively when their bit is nonzero. M-31 adds no new arithmetic beyond the preceding claims.
+
+
+## M-32 dependency: exact magnitude of the selected torsion valuation
+
+`M-18 + K-02 + M-23–M-25 -> M-32`: M-18 supplies the odd endpoint-sum/gap parity in each physical support stratum; K-02 supplies the exact-one nonunit allocation in the all-odd rank-two T branch; M-23–M-25 identify the selected index. The odd-prime valuation-pair lemma then gives exact magnitude: endpoint gap on ordinary atoms, endpoint sum on diagonal atoms, and lone valuation on singleton A/B/C supports. The sign remains the sum-versus-difference choice. M-32 is a local refinement and has no arrow to global nonexistence claim G-01.
