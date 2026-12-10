@@ -155,3 +155,7 @@ The companion `s3_equivariant_atom_decoder_audit.py` transports the six M-22 row
 ## M-43 arithmetic filter on reconstructed atoms
 
 The six-observation decoder reconstructs the atom coordinates, while M-43 supplies an arithmetic admissibility filter on two of them: every odd prime in q_A or q_C must be 1 mod 4. This filter is independent of the F2 decoder and should be applied after atom support reconstruction; it does not impose the same restriction on e. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+## Valuation-level complement (M-83)
+
+M-22 is a minimal F2 decoder for the six atom-parity coordinates. It does not recover valuation magnitudes or distinguish the endpoint valuations inside a supported atom. M-83 supplies a complementary p-adic decoder: the weighted star across the three matching triangles identifies the atom via its unique sum-leg and recovers both endpoint valuations from the sum and repeated gap. The two decoders operate on different observation spaces. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
