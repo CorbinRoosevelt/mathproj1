@@ -534,3 +534,8 @@ M-88 is registered as a component crosslink inside the existing genus-five/Kumme
 ## Genus-five infinity character matrix (M-89)
 
 The six half-Kummer functions (\tau+y_i) and (y_i+y_j) have divisors supported at the eight rational infinity points, with coefficient vectors the six weight-one/weight-two characters of (G=(\mathbb Z/2)^3). The missing weight-three character is the triple-product genus-two quotient, whose Jacobian supplies the last two elliptic factors. The 8-by-8 Hadamard matrix is audited; the displayed divisors are principal, so this is a geometric organization result, not a new Selmer obstruction. See `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md`.
+
+
+## Fifth elliptic factor (M-90)
+
+The complementary elliptic quotient E_B of the triple-product genus-two curve now has an explicit induced point P_B with trivial split-cubic Kummer image and an explicit half Q_B. Its Kummer map uses the same H3 pairwise-product matrix on three new weighted sums; those sums have two square-product difference identities and one exceptional (V^2-U^2)B^2 product. This extends the correlated five-point/five-half package but does not define the paper's full-five descent. See `GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md`.
