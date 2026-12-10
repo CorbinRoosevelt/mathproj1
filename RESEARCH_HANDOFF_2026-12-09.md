@@ -1359,13 +1359,21 @@ d_{--}^2\mid\gcd(x,y),\qquad d_{+-}^2\mid y,\qquad d_{-+}^2\mid x
 \]
 remain valid. The old claims \(s\mid g\), \(s\mid d_{++}\), and \(s\mid g_-\) are withdrawn; replace \(s\) by \(\sigma\) only for the outside-\(m\) part.
 
-## §60. Residual master-gcd factor: open after correction
+## §60. Residual master-gcd factor: corrected partial bound
 
-Write \(d_{++}=\sigma q_0\), where \(q_0\) is supported on primes dividing \(m\). The previous proof of \(q_0^2\mid z\) used \(\gcd(s,m)=1\), which is false in the one-coordinate equality case. Therefore
+Write \(d_{++}=\sigma q_0\), where \(q_0\) is supported on primes dividing \(m\). The old proof of \(q_0^2\mid z\) used \(\gcd(s,m)=1\), which is false in the one-coordinate equality case. That stronger conclusion is withdrawn.
+
+A corrected prime-by-prime analysis gives
 \[
-q_0^2\mid z,\qquad (g/s)^2\mid m
+\boxed{q_0^2\mid z s^2.}
 \]
-are **withdrawn**, not established. The next task is to classify the one-coordinate \(p\)-adic alternatives for \(p\mid q_0\) using \(A=rs\), the exact valuations of \(x,y\), and the support-split lemma. Do not reuse the old residual-square conclusion without a new proof.
+Together with \(d_0^2\mid xy\), where \(d_0=d_{--}d_{+-}d_{-+}\), this yields
+\[
+\boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
+\]
+The proof splits \(p^e\Vert q_0\) according to whether \(p\mid z\), with the one-coordinate valuation table handling the complementary case. Full details are in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. Do not strengthen this to \(q_0^2\mid z\) or \((g/\sigma)^2\mid m\) without a new argument.
+
+**Next target:** exploit the corrected \(q_0^2\mid z s^2\) bound together with the exact one-coordinate valuation pattern to control the residual \(q_0\)-part.
 
 ## §61. Parallel line: all-odd Kummer-T prime allocation
 
