@@ -159,3 +159,7 @@ The six-observation decoder reconstructs the atom coordinates, while M-43 suppli
 ## Valuation-level complement (M-83)
 
 M-22 is a minimal F2 decoder for the six atom-parity coordinates. It does not recover valuation magnitudes or distinguish the endpoint valuations inside a supported atom. M-83 supplies a complementary p-adic decoder: the weighted star across the three matching triangles identifies the atom via its unique sum-leg and recovers both endpoint valuations from the sum and repeated gap. The two decoders operate on different observation spaces. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
+
+## S4 action in the six-observation basis (M-84)
+
+The six-observation decoder is a basis of the K4 edge-parity module. Stoll–Testa's geometric S4 action on the four square-coordinate labels induces a permutation of the six physical atom edges; in M-22 coordinates its matrices are (T_\sigma=MP_\sigma M^{-1}). The first three star observations form an invariant block, while the chosen selector coordinates pick up star-dependent terms. Thus the M-22 decoder is minimal but not a canonical S4-equivariant coordinate choice. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
