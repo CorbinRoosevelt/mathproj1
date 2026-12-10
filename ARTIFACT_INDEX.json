@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "5e2d9a399631d12e1ea2c65f40a0eb47d46fd04d",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 75,
+  "count": 76,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -186,6 +186,12 @@
       "path": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
       "blob_sha": "b3531ad8115a29ab84002b222c3be59ddd5b7a84",
       "size_bytes": 23156,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
+      "blob_sha": "5cadc18e2f6f719423b24ea83d14db812dfe326e",
+      "size_bytes": 10792,
       "kind": "research_note"
     },
     {
