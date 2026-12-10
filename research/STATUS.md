@@ -15,7 +15,7 @@ There are several independent reductions, but none currently closes the global p
 3. **Congruent-number route — powerful global finiteness and rank constraints.** Asiryan proves rank at least two for the three points attached to a cuboid and finiteness for every fixed squarefree invariant \(N\). This does not bound \(N\), prove any fixed-\(N\) fiber empty, or settle rank three by the rank-two Kummer method.
 4. **Conditional abc/Vojta route.** The user-authorized conjectures yield conditional inequalities and a Vojta non-density reduction to curves on a K3-related double cover. The exceptional curves are not classified, so this is not a finiteness or nonexistence proof.
 5. **Sharipov polynomial route.** The first two intermediate irreducibility conjectures have substantial proofs; the third remains open with many factorization patterns excluded. This is complementary, not yet a complete cuboid exclusion.
-6. **Common-hypotenuse (p^2q) slice — new bounded refinement.** The AMRAL seven-state reduction lists 22 open conjugation-orbits for body diagonal (g=p^2q). A new exact discriminant argument in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` closes seven, leaving 15. This is a genuine subcase reduction, not a proof that all (p^2q) diagonals are impossible.
+6. **Common-hypotenuse (p^2q) slice — new bounded refinement.** The AMRAL seven-state reduction lists 22 open conjugation-orbits for body diagonal g=p^2q. A new exact discriminant argument in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` closes seven, leaving 15. This is a genuine subcase reduction, not a proof that all p^2q diagonals are impossible.
 
 ## Recommended priority
 
@@ -28,7 +28,7 @@ There are several independent reductions, but none currently closes the global p
 - Vojta: classify low-odd-branch-intersection curves, without assuming effectiveness of the exceptional set;
 - Sharipov degree-12 polynomial: only PCP-compatible rational-root patterns matter;
 - fixed-fiber computations: retain the two isolated fiber results and do not restart the completed \(m,n\le100\) census;
-- common-hypotenuse/Gaussian-state: paused due prior-art overlap; resume only for a named uncovered orbit or genuinely uniform theorem.
+- common-hypotenuse/Gaussian-state: active only on the 15 remaining (p^2q) discriminant classes; do not re-derive the external seven-state setup.
 
 ## What is actually established, by evidence class
 
@@ -56,7 +56,7 @@ There are several independent reductions, but none currently closes the global p
 - **All-odd T branch:** the three-nonzero local pattern in early §75 is superseded by §76 and the full-N denominator-allocation note. The exact-one law applies only to that rank-two parity/target branch, not all cuboids.
 - **Coordinatewise T squareclasses:** the identities in §77 are dependent consequences of the curve equations and \(q=Nr^2\), not independent descent conditions.
 - **Sato manuscript:** future-dated, Hexagon-hosted, and not peer-reviewed; treat as an unverified lead only.
-- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in `archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json`; the root index is being reconciled to actual files.
+- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in `archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json`; the root index has been reconciled to actual files.
 
 ## Standing hypotheses
 
