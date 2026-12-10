@@ -143,3 +143,11 @@ A potentially more direct external route was surfaced on 2026-12-09: Shuma Sato,
 
 
 **All-odd Kummer-T refinement (2026-12-09):** combining the three curve equations, compatibility, and the second Kummer squareclass now proves that for every prime (pmid N), exactly one of (t_1,t_2,t_3) has nonzero (p)-adic valuation (necessarily odd); the previously possible three-nonzero pattern is eliminated. The primes of (N) therefore split into three disjoint supports. Also both (prod(1-t_i)) and (prod(1+t_i)) are squares, giving (A^2+B^2=4) for (A^2=2-s-q), (B^2=2+s+q), (s=sum t_i), (q=prod t_i). This is a local/global structural refinement, not yet an exclusion of the remaining one-nonzero pattern. Full derivation: [ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md](ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md); handoff §76.
+
+
+The residual all-odd T system also has a Markov-Hurwitz form under (v_i=(1+t_i)/(1-t_i)):
+[
+v_1v_2v_3+1=sum_{i<j}v_iv_j+sum_i v_i,quad
+prod v_i=W^2,quad W^2+1=Z^2.
+]
+The three (v_i>1) must split an explicit cubic with (q=Nr^2); the coordinatewise squareclasses remain additional constraints. See §8 of [ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md](ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md). This is a reformulation, not a descent or exclusion.
