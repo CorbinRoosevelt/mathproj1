@@ -52,3 +52,7 @@ This repository is a research database, not a single linear proof. Its notes con
 
 
 - [Opposite-edge square-class quotient](OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md) — compresses the six K4 gcd atoms into three opposite-edge products X,Y,Z; the Beauville/derived-triangle character plane is their pairwise-product quotient, with one common square-class twist invisible.
+
+
+### New matrix result (2026-12-10)
+- [Minimal six-observation atom reconstruction](MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md) — M-22 explicit inverse and minimal information basis; accompanied by minimal_atom_reconstruction_audit.py.
