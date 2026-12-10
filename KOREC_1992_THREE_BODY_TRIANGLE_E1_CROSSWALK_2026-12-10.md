@@ -37,46 +37,39 @@ Theorem 3.3 extracts congruence and valuation restrictions from this relation. T
 
 **Important qualification:** Korec's (k_i) are allocation labels for the selected (q^2)-factor in a Gaussian factorization. They are not, without a further normalization argument, the repository's torsion signs \(\rho_i\), E1 residual selector \(\lambda_p\), or the signs of the six half-Kummer coordinates.
 
-## 2. Identification of Korec's three triangles with the physical (q_A,q_B,q_C) triangles
+## 2. Correct physical indexing of Korec's three triangles
 
-The three body-diagonal triangles in the repository are
+The cuboid equations in the repository are
 \[
-(G,A,D),\qquad(F,B,D),\qquad(E,C,D),
+A^2+B^2=E^2,\quad A^2+C^2=F^2,\quad B^2+C^2=G^2,
 \]
-with hypotenuse (D). Their leg gcds are exactly
 \[
-q_A=\gcd(G,A),\quad q_B=\gcd(F,B),\quad q_C=\gcd(E,C).
+B^2+F^2=D^2,\quad C^2+E^2=D^2,\quad A^2+G^2=D^2.
 \]
-These are the three physical atoms incident to the space-diagonal vertex in the original K4.
-
-For a fixed prime (q\mid D), the rational Gaussian factor (q+0i) can be extracted from the Gaussian integer of a body-diagonal triangle exactly when (q) divides both of that triangle's legs. Indeed,
+Korec writes
 \[
-q\mid x,\ q\mid y
-\quad\Longleftrightarrow\quad
-q\mid(x+iy)
-\quad\Longleftrightarrow\quad
-x+iy=q\,\beta\quad(\beta\in\mathbb Z[i]).
+x_1^2+x_2^2=y_3^2,\quad
+x_1^2+x_3^2=y_2^2,\quad
+x_2^2+x_3^2=y_1^2,quad
+x_i^2+y_i^2=z^2,
 \]
-In Korec's factorization this is precisely the trivial (q^2=q^2+0^2) allocation, (k_i=0). If (q) does not divide both legs, the (q)-factor cannot be rational and the selected (q^2)-block is one of the two conjugate nontrivial allocations (k_i=1,2).
-
-Korec's indexed pairs are (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), and (x_3,y_3)=(A,G), each satisfying x_i^2+y_i^2=D^2. Therefore the exact atom interpretation is
+with x_1,x_2 even, x_3 odd, y_1,y_2 odd, and y_3 even. The correct identification is
 \[
 \boxed{
-q\mid q_B\iff k_1=0,\qquad
-q\mid q_C\iff k_2=0,\qquad
-q\mid q_A\iff k_3=0,
+(x_1,y_1)=(B,F),\quad
+(x_2,y_2)=(C,E),\quad
+(x_3,y_3)=(A,G),\quad z=D.
 }
 \]
-where k_i=0 denotes the rational q-block in the corresponding Gaussian factorization. The other two k_j labels are 1 or 2 when the selected q-factor is allocated to one of the conjugate Gaussian factors rather than as a rational common divisor.
+Thus Korec's three hypotenuse-z triangles are exactly the physical q_B, q_C, q_A triangles, in that order. The rational q-block k_i=0 corresponds respectively to
+\[
+\boxed{k_1=0\leftrightarrow q_B,\quad
+k_2=0\leftrightarrow q_C,\quad
+k_3=0\leftrightarrow q_A.}
+\]
+The repository's Gaussian coordinates may be written (F+iB)/q_B, (E+iC)/q_C, (G+iA)/q_A; these differ from Korec's even-first x_i+i y_i by multiplication by i and conjugation, so the prime support is the same but the orientation must be tracked.
 
-The six-atom theorem adds facts not supplied by this local allocation alone:
-- (q_A,q_B,q_C) are pairwise coprime;
-- every prime in any (q_i) is (1\bmod4);
-- the three (q_i) are exact normalizers of the three primitive body-diagonal Gaussian integers;
-- (q_Aq_Bq_C\mid D).
-
-In the all-odd rank-two Kummer-T branch, M-25 further says that a prime (p\mid N\) supported on (D) cannot be D-only. Hence, if (p\mid D\) in that branch, it lies in one of (q_A,q_B,q_C), and M-25 identifies the unique nonunit (t_i) by that atom. This makes the selected (q_i) and the selected torsion index agree. It is a branch-specific strengthening of the support classification, not a theorem of Korec.
-
+For a prime q dividing D, q divides both legs of the i-th Korec triangle precisely when the q Gaussian factor can be extracted as a rational factor q+0i. This is k_i=0. The other two states k_i=1,2 are the two conjugate q² allocations.
 ## 3. Comparison with M-50: what is prior art and what remains distinct
 
 M-50's six Gaussian integers are
