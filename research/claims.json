@@ -1157,6 +1157,30 @@
         "No map from recovered opposite-edge valuation data to the Kummer-T half-angle index i(p) or sign of v_p(t_i) is proved.",
         "This is a structural reformulation and does not prove E1 or eliminate any cuboid case."
       ]
+    },
+    {
+      "id": "M-21",
+      "statement": "For the six-atom parity vector ordered (u,v,e,q_A,q_B,q_C), the stacked physical incidence matrix M, product-only partial-coordinate selector P, and opposite-edge pairing matrix O has trivial kernel over F_2 and rank 6. In fact M+P+the first two rows of O already has rank 6. By comparison rank(M+O)=4 and its kernel has dimension 2; the M+P residual kernel is the B-C-D triangle [e q_B q_C].",
+      "status": "hand_proof_in_scope",
+      "scope": "formal F2 reconstruction of six gcd-atom parities from physical, product-only, and opposite-edge projections",
+      "evidence": "explicit matrices and exact Gaussian elimination over F2; independent Python audit exhaustively checks all 64 parity vectors",
+      "depends_on": [
+        "M-16",
+        "M-19",
+        "M-20"
+      ],
+      "source_files": [
+        "JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md",
+        "joint_incidence_opposite_pair_audit.py",
+        "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+        "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md"
+      ],
+      "gaps": [
+        "Parity reconstruction does not recover valuation magnitudes or signed p-adic gaps.",
+        "No map from the reconstructed atom state to the Kummer-T half-angle index or signed Euclid factor is proved.",
+        "This does not prove E1 or exclude a perfect cuboid; novelty relative to external literature is unverified."
+      ]
     }
   ]
 }
