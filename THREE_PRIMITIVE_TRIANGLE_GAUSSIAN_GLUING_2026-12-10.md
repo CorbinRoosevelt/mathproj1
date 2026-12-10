@@ -191,3 +191,8 @@ The 5-adic one-atom theorem remains compatible with this description: exactly on
 - 5-adic E1 signatures: `E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md`.
 
 The script checks the three gcd identities and primitive normalization identities on the two M-38 Master-Hits. Their E1 and space-diagonal norms are intentionally left nonsquare; only the first triangle is asserted to have an integer hypotenuse on those examples.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
