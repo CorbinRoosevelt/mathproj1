@@ -117,3 +117,8 @@ I searched the inspected Peschmann, yachi, Plick, and AMRAL material for the res
 ## 6. Consequence for the next search
 
 The 5-adic part of an E1 search should not treat the three normalization gcds independently. It can discard any candidate normalization with support pattern \(100,110,101,\) or \(011\). In the all-three case it should further distinguish equal valuations from the strict \(h_A>h_B=h_C\) case. The next step is to propagate these signatures into the four signed gcd factors and the remaining \(p^2q\) diagonal orbits, rather than running another unstructured modulo-125 census.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: ATOM_VISIBILITY_MATRIX_2026-12-09.md shows the residual class [e q_B q_C] splits the equal 5-adic signature by distinguishing e from u,v; MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md supplies the h_i=gq_i and g_0=delta c factorizations; AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md is a possible orbit-label application, but no map to its seven states is established.
