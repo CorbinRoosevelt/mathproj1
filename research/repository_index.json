@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d148fd32370814a9da75fac066447921d67e0f2f",
+  "snapshot_commit": "ba29536ccebcf4f1e1830259357ae34ce458f95f",
   "count": 113,
   "entries": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "993e385fe30c5dfda15ba2baf2e5c419cd8c3ddf",
+      "blob_sha": "a44ac2c80939c8b2f708895ba94a225d5b751436",
       "size_bytes": 9824,
       "category": "structured_data"
     },
@@ -83,8 +83,8 @@
     },
     {
       "path": "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
-      "blob_sha": "ae436d100398ff324cd8b5df81600e8b5b1d5b5a",
-      "size_bytes": 14162,
+      "blob_sha": "19d5722020834c383403bd0978f0fdb93a776392",
+      "size_bytes": 18897,
       "category": "research_note"
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "987cb8f8c0b400c31e9b47755e256f210bc52dac",
-      "size_bytes": 36243,
+      "blob_sha": "cb3e62eac42aa1a985025c8457dee22af43775f6",
+      "size_bytes": 40068,
       "category": "research_note"
     },
     {
@@ -305,14 +305,14 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "4fc2cfde5cc369d5ff2e5973e6963ef3116ab4c1",
-      "size_bytes": 3860,
+      "blob_sha": "253b09eab715d7de0b4db1a55d379a2b7299a861",
+      "size_bytes": 3894,
       "category": "governance"
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "45f9bf4b62da1d3b7c8ea7eea9bf1796a322d919",
-      "size_bytes": 154226,
+      "blob_sha": "8217e76078b5e7f8d4b9708314081da04df643a2",
+      "size_bytes": 156093,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -443,8 +443,8 @@
     },
     {
       "path": "cross_gcd_trident_census.py",
-      "blob_sha": "2e1b0b947e3498ec27c38723b22ccd47a61749b2",
-      "size_bytes": 4246,
+      "blob_sha": "5c9df1132ad76ed0fd3ef96b9601db5003d69121",
+      "size_bytes": 4534,
       "category": "computational_script"
     },
     {
@@ -539,44 +539,44 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "2018c8c20f6d66d9f6ca53fe44541b2964bac1b2",
-      "size_bytes": 15383,
+      "blob_sha": "fdf2c69e1e937abedb5150c75645979c757a52c0",
+      "size_bytes": 16450,
       "category": "research_note"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "dcf3e534aaacf114bf95645ec817decf2a85bdd2",
-      "size_bytes": 7558,
+      "blob_sha": "0acfb18c94e92fa2217c1ab34f6c79a0f4879c65",
+      "size_bytes": 7623,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "85107a30b925a489e13879f35192fcebde81d675",
-      "size_bytes": 9094,
+      "blob_sha": "4c1a387b3c6879a2564f174e2a82ed5d83f4f7a7",
+      "size_bytes": 10621,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "02fff5ea4e033f5b8ccec6cabed262659cdc9658",
-      "size_bytes": 13228,
+      "blob_sha": "f8ae99aea98b198e35f639ffcdedd44151a2d941",
+      "size_bytes": 13276,
       "category": "research_note"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "ea995635c61e7b8958b39afc4c9769f9dbdb7fe2",
-      "size_bytes": 11537,
+      "blob_sha": "61c7da56970d67a48c70bc8f9a3e1bb408f52875",
+      "size_bytes": 12326,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4ee7ea12fc0662fe684dbd5fd23eeccfd0c5a8d8",
-      "size_bytes": 33683,
+      "blob_sha": "ced2dbcf66f902bcb39ad411fce9fb0938caa42e",
+      "size_bytes": 36739,
       "category": "structured_data"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "5718208f7e9aa331abaa5163df3a4fe6c30f58aa",
-      "size_bytes": 21083,
+      "blob_sha": "14a0be7cfa41988a946fd388245db757c635a22b",
+      "size_bytes": 21785,
       "category": "structured_data"
     },
     {
