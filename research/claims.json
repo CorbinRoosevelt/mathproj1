@@ -631,7 +631,7 @@
       ]
     },
     {
-      "id": "M-01",
+      "id": "M-04",
       "statement": "The E1 common gcd factors as gcd(W1 U2,U1 V2)=gcd(U1,U2)·gcd(W1,V2), with coprime factors; every prime dividing gcd(W1,V2)=gcd(a²+b²,mn) is 1 mod 4.",
       "status": "hand_proof_in_scope",
       "scope": "standard master-tuple parameters with coprime opposite-parity pairs (a,b) and (m,n)",
