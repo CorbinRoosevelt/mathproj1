@@ -8,6 +8,7 @@ This repository is a research database, not a single linear proof. Its notes con
 - [M-theorem consolidation map](M_THEOREM_CONSOLIDATION_2026-12-10.md) — consolidates 54 original component M-claims into 7 active theorem families (M-75–M-81), with lossless archives of all original claims and intermediate family layers, plus the unified prime-local/Gaussian structure.
 
 ## Canonical navigation
+- [Literature novelty assessment for M-75–M-81](NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md) — prior-art comparison, exact scope distinctions, and provisional novelty assessment for each active family.
 - [Torsion sum–difference / atom-support bridge](TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md) — rationalizes each half-angle parameter and gives a necessary endpoint-incidence restriction on its prime support.
 - [Joint incidence–opposite-pair reconstruction](JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md) — combines physical, product-only, and opposite-edge matrices to recover all six atom parities over F2.
 
