@@ -1928,6 +1928,29 @@
         "No relation determining lambda_p or rho_2/rho_3 from the selected composition is proved.",
         "No global perfect-cuboid obstruction follows."
       ]
+    },
+    {
+      "id": "M-54",
+      "statement": "On either equal-valuation q_B or q_C support stratum, the M-51 residual selector simplifies to the same normalized physical ratio lambda_p = (EF/p^h)/(BC/p^h) mod p. The cuboid equations give (EF)^2=(BC)^2+(AD)^2, so lambda_p^2-1 is a square modulo p. This is an exact local compatibility condition, not a fixed side selector or global obstruction.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p on the equal-valuation q_B or q_C strata of a hypothetical primitive perfect cuboid; h=v_p(q_B) on q_B and h=v_p(q_C) on q_C. No assertion for unequal-valuation strata.",
+      "evidence": "Substitute M-51 formulas rho_2=(E/A)(G/C), theta_B=F/B, K/T=A/G on q_B and rho_3=(F/A)(G/B), theta_C=E/C, K/T=A/G on q_C; both simplify to EF/BC after p-adic normalization. Direct expansion of E^2=A^2+B^2, F^2=A^2+C^2, and D^2=A^2+B^2+C^2 proves (EF)^2=(BC)^2+(AD)^2. Since p^h divides D, BC, EF on either stratum, division by p^{2h} gives lambda_p^2-1=delta_p^2 mod p. M-52's lambda_13=6 satisfies 6^2-1=9 mod 13.",
+      "depends_on": [
+        "M--51",
+        "M-50",
+        "M-52"
+      ],
+      "source_files": [
+        "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
+        "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+        "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+        "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md"
+      ],
+      "gaps": [
+        "The quadratic-residue condition does not determine lambda_p and is compatible with the M-52 local countermodel.",
+        "No proof that the additional product Pythagorean triple yields a global obstruction beyond the cuboid equations.",
+        "Unequal-valuation q_B/q_C primes are outside the claim."
+      ]
     }
   ]
 }
