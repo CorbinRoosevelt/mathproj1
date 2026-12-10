@@ -6,7 +6,7 @@
 
 ## 1. Result
 
-The AMRAL crystallization paper lists 22 open orbits under conjugation of the \(q\)-Gaussian prime. A relation and its conjugate are distinct conditions; both must be excluded to close an orbit.
+The AMRAL crystallization preprint, [Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of \(p^2q\)](https://amral.evemisslab.com/zh/perfect-cuboid/papers/body-diagonal-factorization/files/body-diagonal-factorization-v0.1.md), lists 22 open orbits under conjugation of the \(q\)-Gaussian prime. It is used here as the source of the seven-state parametrization and frontier list, not as a peer-reviewed theorem. A relation and its conjugate are distinct conditions; both must be excluded to close an orbit.
 
 A new discriminant argument closes **seven** of those 22 orbits:
 
