@@ -101,6 +101,6 @@ The initial tree scan found no byte-identical Git blobs among the original 97 tr
 | Vojta/K3 geometry | ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md | Handoff §§66–71 and split-line/pencil notes are detailed appendices; Sato is an unverified separate surface model |
 | Sharipov third polynomial | THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md plus FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md | Internet-update and handoff §§35–44 contain older sieve priorities; fixed finite primes cannot finish |
 | Isolated fibers | PROOF.txt, METHOD.json, and selected root transcripts | Original nested evidence tree is absent; preserve as partial historical evidence only |
-| Common hypotenuse | UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md | Paused due prior-art overlap; do not duplicate the AMRAL Gaussian-state work |
+| Common hypotenuse | UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md | Broad framework overlaps prior art; targeted p²q discriminant refinement is active, with 15 orbit classes remaining |
 
 No research note has been deleted in this cleanup. This preserves provenance and established links while moving current navigation and claim status into a small canonical layer. A later physical move of old notes should only happen together with a systematic rewrite and validation of all cross-links and script references.
