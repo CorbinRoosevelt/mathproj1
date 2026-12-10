@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1bd7afe333442a9bd4c86c4f64a0bc50a86aab17",
-  "count": 147,
+  "snapshot_commit": "1f710f8a07db493eb85f381017f32b0f172c623f",
+  "count": 148,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -346,6 +346,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md",
+      "blob_sha": "bc48525e149c8fb1a770ec100b956ed0bf500679",
+      "size_bytes": 15008,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_AUDIT_2026-12-09.md",
       "blob_sha": "f651a21ba78681c5e200165ae457c4b044c37d4f",
       "size_bytes": 4620,
@@ -395,8 +401,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "250d98da2b3f6797341815b18e064ce39e8795a9",
-      "size_bytes": 9170,
+      "blob_sha": "d46383f57cbc08ddcef208e0158723d47ae0401e",
+      "size_bytes": 9940,
       "category": "research_note"
     },
     {
@@ -587,8 +593,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a58e63339dc4d4f0b33e7a68eb3cf4d243cc273d",
-      "size_bytes": 12215,
+      "blob_sha": "959f7765a92cf018cc5fa9b4f665bdf8373f1370",
+      "size_bytes": 12834,
       "category": "governance"
     },
     {
@@ -605,8 +611,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "3cda1ea678a05c1b9b7c880b3f08ff1176c982ce",
-      "size_bytes": 46615,
+      "blob_sha": "99430490658bf5c97214fa9cc7d262357d9ecfe5",
+      "size_bytes": 47650,
       "category": "research_note"
     },
     {
@@ -647,26 +653,26 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1ec0c7d1895ade40e8edebd8be017e5d84be0bf4",
-      "size_bytes": 27497,
+      "blob_sha": "4f2af56326d07d4a121fc61f2e8a5098cb0f720e",
+      "size_bytes": 28863,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "69f46aa2bdfe62e5b9c0116028bce755b7d2cc51",
-      "size_bytes": 23041,
+      "blob_sha": "9ae7a8d498cd980296d8dcd32501cafacce7f5bd",
+      "size_bytes": 23339,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "51b9156954390d3c3deda4a325dc4769704d20f6",
-      "size_bytes": 71474,
+      "blob_sha": "9542d78f6456c22a596579a33d6a9d4ff51477c7",
+      "size_bytes": 73451,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "415914897e829df3080eac670da75b88f20901fd",
-      "size_bytes": 36391,
+      "blob_sha": "bdc5d4a92103463011b908f60da93e81f4e291a8",
+      "size_bytes": 37493,
       "category": "research_note"
     },
     {
@@ -695,8 +701,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "ef34ad69db309586ef224cfb375c8efe3963773d",
-      "size_bytes": 33364,
+      "blob_sha": "265fa531f1a0a4cc7e0afc945b663de20ab26153",
+      "size_bytes": 34314,
       "category": "research_note"
     },
     {
