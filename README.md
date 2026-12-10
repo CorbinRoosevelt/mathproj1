@@ -105,3 +105,8 @@ The M-28/M-29 incidence calculation now identifies the local support pattern acr
 ## Latest local valuation crosswalk (2026-12-10)
 
 The M-22–M-32 chain now connects the six-atom F2 reconstruction, the all-odd rank-two Kummer-T prime-to-index map, exact torsion valuation magnitudes, and the genus-five dual-K4 half-Kummer support patterns. M-32 proves that the unique nonunit torsion valuation has magnitude equal to the endpoint valuation gap on ordinary-edge atoms, the endpoint valuation sum on diagonal atoms, and the lone valuation on singleton A/B/C supports. Its sign remains controlled by the sum/difference factor; the earlier M-24 positivity assertion has been corrected. See [EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md](EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md). This is a local theorem, not a global perfect-cuboid obstruction.
+
+
+## Literature archive sweep (2026-12-10)
+
+A new keyword-guided literature map follows the repository's six-atom/K4, genus-five Kummer, E1/Gaussian, 2-adic, divisor, and global-surface vocabulary into primary sources and archives. It records the exact M-04/Peschmann Lemma 4.13 correspondence, the distinction between physical M-32 primes and E1 blocker primes, the four-quotient genus-five connection, the new common-odd-leg divisor chart, and the evidence limits of recent manuscripts. See [LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md](LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md).
