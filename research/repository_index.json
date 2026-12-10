@@ -533,8 +533,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "827f6457f27bbc3f5b6e2938d4f779feefff37be",
-      "size_bytes": 50411,
+      "blob_sha": "22de5df26a9ffb801a276da310b744536297dd80",
+      "size_bytes": 50412,
       "category": "structured_data"
     },
     {
@@ -545,8 +545,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "f2f7edc6cfba21557da733ff8ab3480b5ab1655d",
-      "size_bytes": 22931,
+      "blob_sha": "3ecdffcf266faadd2a64a99be6f054367ac854d9",
+      "size_bytes": 23327,
       "category": "research_note"
     },
     {
@@ -563,8 +563,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "46b24b7cdd79902cdd4496ff30e7f05684b64c22",
-      "size_bytes": 24857,
+      "blob_sha": "0397db15f3e59290019521a8b71bd582378d8a19",
+      "size_bytes": 25144,
       "category": "governance"
     },
     {
