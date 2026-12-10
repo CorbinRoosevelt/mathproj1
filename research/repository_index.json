@@ -258,7 +258,7 @@
     {
       "path": "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
       "blob_sha": "cce172ec408a6b23aefb9ab072a7614bf290d54e",
-      "size_bytes": 7673,
+      "size_bytes": 7682,
       "category": "research_note"
     },
     {
@@ -444,7 +444,7 @@
     {
       "path": "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md",
       "blob_sha": "23509a49b8605be6aaed07d5fcb86183f5980a25",
-      "size_bytes": 7321,
+      "size_bytes": 7323,
       "category": "research_note"
     },
     {
@@ -678,7 +678,7 @@
     {
       "path": "README.md",
       "blob_sha": "c4c62d75dd56b4b7802f5e1e55feef37fd0e3e21",
-      "size_bytes": 17895,
+      "size_bytes": 17975,
       "category": "governance"
     },
     {
@@ -720,13 +720,13 @@
     {
       "path": "research/CLAIM_LEDGER.md",
       "blob_sha": "4aa95602fc24a56ee0e17d7ac9ca4ab3c6548c8a",
-      "size_bytes": 37161,
+      "size_bytes": 37287,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
       "blob_sha": "e77f36c60fc16729113732e753a8bf2f19d574fa",
-      "size_bytes": 82296,
+      "size_bytes": 82384,
       "category": "structured_data"
     },
     {
@@ -744,7 +744,7 @@
     {
       "path": "research/FILE_CATALOG.md",
       "blob_sha": "81c6b02d01fdab425754202f1c67f592bf8e46f1",
-      "size_bytes": 28300,
+      "size_bytes": 28594,
       "category": "research_note"
     },
     {
@@ -756,7 +756,7 @@
     {
       "path": "research/STATUS.md",
       "blob_sha": "f3d497ca0d214651faa459ed5e82bb7ab0383bae",
-      "size_bytes": 48702,
+      "size_bytes": 48883,
       "category": "research_note"
     },
     {
@@ -852,7 +852,7 @@
     {
       "path": "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
       "blob_sha": "946667fc0e9a0106549b63043c9c70c49fe75421",
-      "size_bytes": 7860,
+      "size_bytes": 7872,
       "category": "research_note"
     },
     {
@@ -960,7 +960,7 @@
     {
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
       "blob_sha": "22e7c5e22dc3cd77b7a9f3da784277cfbc201b20",
-      "size_bytes": 9409,
+      "size_bytes": 9436,
       "category": "research_note"
     },
     {
