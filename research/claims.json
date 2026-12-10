@@ -1253,6 +1253,37 @@
           "The script is a finite audit of the 24-element group action; the universal identity is the change-of-basis formula."
         ]
       }
+    },
+    {
+      "id": "M-85",
+      "statement": "For every odd p|N in the all-odd rank-two Kummer-T branch, if i is the unique nonunit t-index and C_j=m_j(m_j+n_j) are the three matching-triangle Euclid factors, then v_p(C_i) mod 2 is 1 exactly when v_p(t_i)<0, while the two other C-factor parities sum to the same bit. A negative selected valuation puts p to odd valuation in exactly two C_j factors; a positive selected valuation puts it in zero or two. On q_A, the M-42 Gaussian channel satisfies 1_{p|G_+}=v_p(C_2C_3) mod 2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p|N in the all-odd rank-two Kummer-T branch with the standard three matching-triangle Euclid parametrization and unique even-numerator triangle; q_A Gaussian-channel corollary only on q_A support.",
+      "evidence": "Exact valuation formulas for the selected and two unit-triangle Euclid factors, combined with the global square C_1 C_2 C_3=W^2; exhaustive F2 audit of all 12 index/sign/unit-residue states.",
+      "source_files": [
+        "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
+        "cross_triangle_euclid_factor_compensation_audit.py",
+        "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not constrain all six Gaussian orientation bits individually.",
+        "Does not identify the q_B/q_C conjugate/direct composition bit with the torsion sign.",
+        "Does not prove global realization of any parity vector or eliminate the Kummer-T branch.",
+        "Does not cover p=2, rank three, or other Kummer targets."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_synthesis_external_priority_unchecked",
+        "prior_art": "The exact-one prime allocation, the diagonal-sum square, the matching-triangle Euclid parametrization, and the q_A Gaussian sign channel are established separately in the repository. M-85 combines them into a factor-by-factor cross-triangle parity law.",
+        "connection": "The selected t_i sign determines whether its own C_i factor contains p; the global square forces the parity compensation to occur in the other two matching triangles. On q_A this translates the G_+/G_- channel into the parity of C_2C_3.",
+        "confidence": "high",
+        "caveats": [
+          "This is a necessary compatibility law, not an obstruction.",
+          "The finite script audits only the F2 truth table; the valuation proof is in the note.",
+          "Do not conflate the q_B/q_C composition selector with the Euclid compensation bit."
+        ]
+      }
     }
   ],
   "consolidation": {
