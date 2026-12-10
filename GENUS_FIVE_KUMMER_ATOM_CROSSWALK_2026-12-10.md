@@ -229,3 +229,6 @@ Combining the M-28 physical atom-to-sum parity table with M-29's four-quotient m
 ## M-34: full local dictionary
 The physical support → torsion index/magnitude → second sum-K4 edge → two quotient faces chain is assembled in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This is the combined local dictionary for M-23–M-32. It retains the key caveat that the parity bit can vanish and that the torsion sign/common twist are not determined by support alone.
 
+## Genus-five 2-cover descent method comparison
+
+Daniel R. Hast's Explicit Two-Cover Descent for Genus 2 Curves (arXiv:2009.10313v4) constructs a different genus-five curve as a quotient of a 16-cover and a hyperplane section of a twisted Kummer surface. Its Jacobian is isogenous to a restriction of scalars of a genus-one Jacobian over a degree-five étale algebra; the divisor pullback formula in Remark 4.2 gives a concrete route from squareclass functions to valuation data. This is a useful methodological comparison for the present Kummer/atom matrices, but Hast's curve is not Cipollini's master-fibre curve. A genus-two quotient and explicit morphism are prerequisites before importing this descent. See GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md.
