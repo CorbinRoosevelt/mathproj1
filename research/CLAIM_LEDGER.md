@@ -42,7 +42,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | K-03 | Two-odd T branch has exactly-one allocation, with index in odd set | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
 | K-04 | One-odd T selected valuation is positive, with two local patterns | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
 | K-05 | One-/two-odd O branches have residual local alternatives | Hand audit | Not eliminated | Need global denominator/support coupling |
-| K-06 | Rank-three configurations are covered by the rank-two primitive-relation Kummer table | False | Explicitly not covered | Rank three requires separate method |
+| K-06 | Withdrawn: generated rank-three configurations are covered by the primitive rank-two Kummer table | Withdrawn false assertion | Superseded by K-07 | The primitive-relation analysis only treats generated rank two |
 
 ## Conditional geometry and conjectural assumptions
 
@@ -116,3 +116,7 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 | L-13 | Solovyov AX-136694's proof that its denominator (Z) is always negative uses an invalid inequality; the single-root formula is not established as written | Direct algebra audit | Do not rely on the selected-root invariant formula without repair | The original quadratic equation remains valid; a separate full-equation sign argument would be needed |
 | L-14 | Solovyov's claimed reduction to (Y^2=X^3-X) actually gives (Y^2=X^3-u^2X) with (u=x_1x_2>1) | Direct algebra audit | Do not rely on Theorem 4's fixed-curve contradiction as written | A different branch-exclusion argument may exist; not supplied |
 
+
+| K-07 | The current primitive-relation Kummer analysis covers generated rank-two configurations only; generated rank-three configurations require a separate argument | Scope limitation, hand-audited | Correct statement of method scope | A separate rank-three method is not yet available |
+
+| M-15 | In the all-three-odd T branch, the residual square condition is equivalent to an explicit physical diagonal-sum identity and the denominator bound ABC·Z ∈ Z; the Euclid-factor product has an explicit square root | Hand proof from M-12/M-13 and the all-odd T hyperbola | Equivalent form of the existing Kummer condition, not an independent obstruction | Cross-triangle gcds remain unknown; no branch is eliminated |
