@@ -121,10 +121,10 @@ This is not limited to q_A. It applies equally to primes in the internal-g parts
 
 Because \(\gcd(g,H)=1\) (q_A divides g, while q_B and q_C are coprime to g), every p|g is outside the common E1 content. Therefore the sign selects exactly one normalized square side:
 \[
-\rho_1=-1\Longrightarrow p\mid G_+\mid R_0,\quad p\nmid L_0,
+\rho_1=-1\Longrightarrow p\mid G_+,\quad p\mid R_0,\quad p\nmid L_0,
 \]
 \[
-\rho_1=+1\Longrightarrow p\mid G_-\mid L_0,\quad p\nmid R_0.
+\rho_1=+1\Longrightarrow p\mid G_-,\quad p\mid L_0,\quad p\nmid R_0.
 \]
 If E1 holds, the residual exponent on that side must be even:
 \[
