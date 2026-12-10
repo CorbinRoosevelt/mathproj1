@@ -232,3 +232,8 @@ on q_B support, and
 v_p(H)=v_p(q_C)=min(v_p(C),v_p(D))equiv s_{ED}(p)pmod2
 ]
 on q_C support. Thus the E1 requirement that both R/H and L/H be squares synchronizes the parities of R and L with the corresponding genus-five Kummer edge. See `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md` for the defect form and full crosswalk. The Gaussian composition orientation remains a separate coordinate: q_B selects Z_B and q_C selects Z_C, but neither selects the residual R-versus-L unit.
+
+
+## M-82 closure of the q_B/q_C residual-parity test
+
+The residual-parity requirement in Section 3 is automatic. For p|q_Bq_C, (EF-BC)(EF+BC)=(AD)^2 and the exact master rescaling EF=u_0v_0X, BC=u_0v_0Y imply {v_p(R/H),v_p(L/H)}={0,2(v_p(D)-v_p(q_i))} on equal-valuation strata; on unequal strata both valuations are zero. Hence neither q_B nor q_C can be an odd-exponent E1 blocker. The side remains selected by lambda_p and is not determined by rho_2/rho_3. Full proof: QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
