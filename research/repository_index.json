@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "64cd222e494c9f367574b1a9771042f5d621866a",
-  "count": 126,
+  "count": 127,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -244,6 +244,12 @@
       "category": "transcript_or_legacy_note"
     },
     {
+      "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
+      "blob_sha": "76ebc9ab5e6ce832e2fae4bc14017a02dcc7ac8e",
+      "size_bytes": 8547,
+      "category": "research_note"
+    },
+    {
       "path": "lake-manifest.json",
       "blob_sha": "dbc838eee1b66b3a3f69fd8f0e24ff7fc5e284ed",
       "size_bytes": 3122,
@@ -473,8 +479,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "5eab5b1fbb06bbb275b93500f35dc126c79de894",
-      "size_bytes": 6563,
+      "blob_sha": "4070f419143b143dd9493e53d1bd89214a74608f",
+      "size_bytes": 6844,
       "category": "governance"
     },
     {
@@ -491,14 +497,14 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "4e53344c50bde529d6e2a8e17a49022980efda20",
-      "size_bytes": 35720,
+      "blob_sha": "7dd0c45a2bb2cbcf11cc9a2e0f25ae752331309c",
+      "size_bytes": 37098,
       "category": "research_note"
     },
     {
       "path": "RESEARCH_ARCHITECTURE.md",
-      "blob_sha": "7de0cba793110b0104f36bd8595cbcb6621c1168",
-      "size_bytes": 6802,
+      "blob_sha": "9d92b619af88f8fbe9143394111d26aa9949b4e6",
+      "size_bytes": 7554,
       "category": "governance"
     },
     {
@@ -533,14 +539,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "327d5470a82137d27ce8347b4ab002eee559dd7d",
-      "size_bytes": 21348,
+      "blob_sha": "529158f428142b4369cea524eca7b6d9a8ca68b0",
+      "size_bytes": 22157,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ceceffcfaec88814206b848fa3efaa8545f19de2",
-      "size_bytes": 17476,
+      "blob_sha": "b1c7d680391850c753ee227edef0c68b2443a28f",
+      "size_bytes": 17860,
       "category": "governance"
     },
     {
@@ -551,8 +557,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "c4a15b94ab15ac4a7009323ef9864bd610bf7969",
-      "size_bytes": 23184,
+      "blob_sha": "8fb76adee792309db888f4211044ec4f990ae6e2",
+      "size_bytes": 24021,
       "category": "governance"
     },
     {
@@ -575,8 +581,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "4c1bd0f36c8867f6ef0a0ebde50be71ef0d4790c",
-      "size_bytes": 27066,
+      "blob_sha": "82cd68ca826b8e2d7b8b3ce03d371b3224148064",
+      "size_bytes": 28287,
       "category": "research_note"
     },
     {
