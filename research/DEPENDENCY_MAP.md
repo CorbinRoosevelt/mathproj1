@@ -315,3 +315,8 @@ The E1 normalization gives a sharp completion of M-19: h_A/g=q_A, h_B/g=q_B, h_C
 
 
 For the M-19 residual class, the q-atom support gives 3|e q_B q_C iff 3|e. At 5, the unique-atom theorem gives odd residual valuation exactly for the e,q_B,q_C orientations; in the equal E1 signatures this distinguishes e from u,v. These are exact local fingerprints, not a signed-half-angle allocation theorem.
+
+
+## 0.2 Repository-wide crosslink matrix
+
+SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md is the expanded navigation layer linking the physical six-atom decomposition to the derived-triangle/Beauville character plane, product-only support and m_1 square theorem, master-tuple E1 gcd trident, Kummer-T prime allocation, fixed-N congruent-number fibers, p^2q orbit closures, Sharipov polynomial sieves, and auxiliary K3/Vojta geometry. It also pairs computational artifacts with their evidence targets and records where geometric models must not be conflated. Its main unresolved arrow is atom(p) -> half-angle index/sign -> Delta_i^±; the matrix does not assert this map.
