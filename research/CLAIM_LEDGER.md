@@ -430,3 +430,8 @@ The genus-five point induced by a positive perfect cuboid is the common scaling 
 ### M-89 — genus-five infinity divisor/character Hadamard matrix
 
 On the smooth genus-five curve \(y_i^2=\tau^2+d_i^2\) with distinct nonzero \(d_i^2\), the six Kummer half-functions \(L_i=\tau+y_i\) and \(S_{ij}=y_i+y_j\) have divisors supported at the eight rational infinity points. Their orders are \(-\epsilon_i\) and \(-\epsilon_i\epsilon_j\), respectively. Thus their divisor vectors are the six weight-one/weight-two characters of the deck group \((\mathbb Z/2)^3\), i.e. six columns of the 8-by-8 Hadamard table. The omitted weight-three character defines the triple-product genus-two quotient, whose Jacobian supplies the final two elliptic factors in the five-factor decomposition. The displayed divisors are principal and give no new arithmetic obstruction. See GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md and its audit.
+
+
+### M-90 — explicit half on the complementary fifth elliptic factor
+
+The triple-product genus-two quotient has a complementary elliptic quotient \(\mathcal E_B\). The genus-five point induces \(P_B=(\tau^{-2},y_Uy_Vy_W/\tau^3)\), whose three split-cubic Kummer factors are squares. Applying the generic split-cubic halving formula gives an explicit rational half \(Q_B\). Its Kummer coordinates are pairwise products of the weighted sums \(r_U+r_V,r_U+r_W,r_V+r_W\), and the corresponding physical weighted sums satisfy two square-product difference identities and one exceptional \((V^2-U^2)B^2\) product. This gives a correlated five-point/five-half package, not a definition or proof of the paper's full-five descent. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md and its audit.
