@@ -1469,7 +1469,12 @@ Let \(\tau\) be the m-supported part of \(s_0\), and write \(g=\sigma g_m\), whe
 \left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
 \]
-All quotients are integral; no pairwise-coprimality among these factors is asserted. Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §6.
+All quotients are integral; no pairwise-coprimality among these factors is asserted. A further local allocation proves \(\tau h_{1,z}\mid q_0\). Thus, with \(q_1=q_0/(\tau h_{1,z})\),
+\[
+\boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
+\]
+In particular each displayed factor divides r, so \(d_0^2\mid m/h=r^2\). Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
 
