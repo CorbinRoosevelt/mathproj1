@@ -143,3 +143,23 @@ X^3-sX^2+X-q.
 \]
 This is an exact symmetric reformulation. The circle has rational points, so it is not itself a contradiction; the hard condition is the simultaneous rational splitting of this cubic with \(q\) in squareclass \(N\) and all three roots in \((0,1)\).
 
+
+
+The individual curve equations also give a stronger coordinatewise squareclass identity. Since
+\[
+[t_i(1-t_i^2)]=[N]=[q],
+\]
+we may divide by \([t_i]\) and obtain, for each permutation \(\{i,j,k\}=\{1,2,3\}\),
+\[
+\boxed{[1-t_i^2]=[t_jt_k].}
+\]
+Equivalently, there are positive rationals \(\rho_i\) such that
+\[
+1-t_i^2=\rho_i^2t_jt_k.
+\]
+Using \(t_jt_k=1-t_i(t_j+t_k)\), this can also be written
+\[
+\rho_i^2=\frac{1-t_i^2}{1-s t_i+t_i^2},
+\qquad s=t_1+t_2+t_3.
+\]
+These three simultaneous square conditions are additional to the two symmetric product squares and the rational cubic splitting. They are likely the most direct algebraic constraints to combine with the prime-support partition.
