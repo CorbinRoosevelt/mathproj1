@@ -90,3 +90,8 @@ A successful continuation must add information not captured by this finite root 
 
 - R. A. Sharipov, [*Perfect cuboids and irreducible polynomials*](https://arxiv.org/abs/1108.5348), especially Theorem 4.1 and equations (4.7), (5.1).
 - The current exact local root computation is documented in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
+
+
+## Cross-program links (second-generation)
+
+THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md and THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py contain the finite sieve being limited; the result proves that no fixed finite set of root-mod-p tests alone suffices. Any stronger route must import height, global curve, master-tuple, or Kummer/E1 information rather than merely append primes.
