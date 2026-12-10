@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 104,
+  "count": 106,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -81,10 +81,38 @@
       "kind": "python_source"
     },
     {
+      "path": "coupled_six_gaussian_generator_audit.py",
+      "blob_sha": "cd02d1f78aad9aab64b46ca7176c18690859e810",
+      "size_bytes": 3740,
+      "kind": "verification_script",
+      "description": "Algebraic audit for the six-triangle Gaussian exponent generator and rank-two torsion-orientation character matrix."
+    },
+    {
+      "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
+      "blob_sha": "e8388864d3931d40cb3f59e9f1f00cf16ca64f5c",
+      "size_bytes": 13054,
+      "kind": "research_note",
+      "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
+    },
+    {
       "path": "cross_gcd_trident_census.py",
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
       "kind": "verification_script"
+    },
+    {
+      "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
+      "blob_sha": "197ec8598f4814d072a32bd440d2aa7b2b014130",
+      "size_bytes": 7185,
+      "kind": "research_note",
+      "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
+    },
+    {
+      "path": "cross_triangle_euclid_factor_compensation_audit.py",
+      "blob_sha": "7b6477d5e184d31d8e42c788746e769b4e4b47ed",
+      "size_bytes": 1370,
+      "kind": "verification_script",
+      "description": "Exhaustive 12-state F2 audit of the M-85 cross-triangle parity code."
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
@@ -364,8 +392,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "b33ed937f5cf927970f68158339199a73f8689fe",
-      "size_bytes": 33555
+      "blob_sha": "a781e586c47437a47087cbd7dfe335439c7e8104",
+      "size_bytes": 34195
     },
     {
       "path": "replay_input_20260908.m",
@@ -382,8 +410,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "0a71c3d4a9ee448189a7686a4fcb8cfa5c7f2969",
-      "size_bytes": 87205
+      "blob_sha": "06c05af67d148b5e05113f615f791a1756a7f431",
+      "size_bytes": 89870
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -400,8 +428,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "ba5546fd617b5f2945a12a2064a01227db2a4cb1",
-      "size_bytes": 43337
+      "blob_sha": "c717fe4d7cddee216e4397caf4eece71f4254b8d",
+      "size_bytes": 43713
     },
     {
       "path": "research/sources.json",
@@ -412,8 +440,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "09f7351ea344f99608d143be8d233306a53236fb",
-      "size_bytes": 84509
+      "blob_sha": "7167cbf05c2774056ab4d92c0efc893a58203a55",
+      "size_bytes": 85232
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -622,8 +650,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "bc73290df7c3520fc1cf377aceeb9bada116c66e",
-      "size_bytes": 10869,
+      "blob_sha": "0eec667f88154f508e390b04b04afe571e2c0aaa",
+      "size_bytes": 11452,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
@@ -633,20 +661,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
-      "blob_sha": "e8388864d3931d40cb3f59e9f1f00cf16ca64f5c",
-      "size_bytes": 13054,
-      "kind": "research_note",
-      "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
-    },
-    {
-      "path": "coupled_six_gaussian_generator_audit.py",
-      "blob_sha": "cd02d1f78aad9aab64b46ca7176c18690859e810",
-      "size_bytes": 3740,
-      "kind": "verification_script",
-      "description": "Algebraic audit for the six-triangle Gaussian exponent generator and rank-two torsion-orientation character matrix."
     }
   ]
 }
