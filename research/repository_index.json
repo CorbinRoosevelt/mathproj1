@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "84f36b407b1c1c550d27041ce9b5fd474c6e0080",
+  "snapshot_commit": "60a9d33e56ac92dbb32d4f8c44c5b27ff4980252",
   "count": 212,
   "entries": [
     {
@@ -731,8 +731,8 @@
     },
     {
       "path": "PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md",
-      "blob_sha": "aef02d49b26473f806ddae915287e5cb3e24953c",
-      "size_bytes": 6744,
+      "blob_sha": "27ab5605ae4fccd262c1c19296c5eb52b8ee3852",
+      "size_bytes": 7129,
       "category": "research_note"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
-      "blob_sha": "030de9f9f0fd992dcb0f5cb20e0496f4e0f5a00f",
-      "size_bytes": 12049,
+      "blob_sha": "b986eea3faf2beb6d6543c4286f9bdef542ed548",
+      "size_bytes": 12460,
       "category": "research_note"
     },
     {
@@ -947,14 +947,14 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "c85eabdd87cdbd18acc173977ac5f093247a2bf0",
-      "size_bytes": 10415,
+      "blob_sha": "7c76a884e9f4d4c2ebb84bc783681ba7209df49d",
+      "size_bytes": 10942,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "21cdce0f5af009d4bbfba844a32c620235c824c9",
-      "size_bytes": 33025,
+      "blob_sha": "f3640c94f6d55de60fe7a04f40336563cda08086",
+      "size_bytes": 33734,
       "category": "research_note"
     },
     {
@@ -1223,8 +1223,8 @@
     },
     {
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
-      "blob_sha": "27e1883e803618dcc4842e1bc76ef7e5ee82d8f9",
-      "size_bytes": 9861,
+      "blob_sha": "697008e94ae6a5fed2959a516abcc1e9fe2e6dc2",
+      "size_bytes": 10353,
       "category": "research_note"
     },
     {
