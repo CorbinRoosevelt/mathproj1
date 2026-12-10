@@ -289,3 +289,6 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 
 
 - [Genus-five infinity divisor/character matrix](GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md) — exact orders of the six Kummer half-functions at the eight infinity points; the six weight-one/weight-two characters form six columns of the Hadamard table, and the missing triple character is the genus-two quotient contributing the last two elliptic factors. M-89; principal divisors, no new obstruction.
+
+
+- [Fifth elliptic factor explicit half](GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md) — derives a rational half on the complementary E_B quotient, completing the correlated five-point/five-half package; its new Kummer input is a weighted-sum triple. M-90; not a full-five descent proof.
