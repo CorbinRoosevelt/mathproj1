@@ -547,3 +547,5 @@ M-90's exceptional weighted-sum factor has a further local restriction: if an od
 ## Five-factor affine Kummer gluing (M-91)
 
 The weighted E_B input classes satisfy an exact squareclass identity in terms of the six unweighted half-functions. The fifth Kummer vector is therefore an affine function of the first three pairwise quotient vectors and the Sigma quotient vector, with a fixed offset depending only on U,V,W. The combined 15x6 map still has rank 5 and the common all-six twist remains in its kernel. This is a useful gluing relation for the full-five audit, but it does not resolve the common twist or compute the Jacobian Selmer group. See `FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md`.
+
+M-91's composition with M-28's sparse local image has rank two and identifies opposite sum-K4 edges in pairs (BE/GD, BG/ED, BD/EG). This is a deterministic coarsening; M-46's four-quotient map still distinguishes all seven admissible local states.
