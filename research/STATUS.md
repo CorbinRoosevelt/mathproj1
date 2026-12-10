@@ -23,7 +23,7 @@ The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sourc
 
 ## Recommended priority
 
-**Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to combine the new exact split (g_0=\delta c), (c=\gcd(a^2+b^2,mn)) (all (c)-primes are (1\bmod4)), with the four signed gcd factors and product-only support split; then test whether the crossed-Pythagorean system forces an impossible primitive parametrization. The result is not assumed true.
+**Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to combine the new exact split (g_0=\delta c), (c=\gcd(a^2+b^2,mn)) (all (c)-primes are (1\bmod4)), with the four signed gcd factors, product-only support split, and Plick's modulo-125 (5)-adic alternatives. In particular, if (5\nmid D), all three physical E1 cross-gcds are 5-units; if (5\mid D), at least one contains 5. Then test whether the crossed-Pythagorean system forces an impossible primitive parametrization. The result is not assumed true.
 
 **Parallel independent target: continue the product-only normal form.** Use the corrected normalization in `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
 
@@ -32,7 +32,8 @@ The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sourc
 - Vojta: classify low-odd-branch-intersection curves, without assuming effectiveness of the exceptional set;
 - Sharipov degree-12 polynomial: only PCP-compatible rational-root patterns matter;
 - fixed-fiber computations: retain the two isolated fiber results and do not restart the completed \(m,n\le100\) census;
-- common-hypotenuse/Gaussian-state: active only on the 15 remaining (p^2q) discriminant classes; do not re-derive the external seven-state setup.
+- common-hypotenuse/Gaussian-state: active only on the 15 remaining (p^2q) discriminant classes; cross-check the (5)-adic alternatives, but do not re-derive the external seven-state setup;
+- divisor-form model: test the exact rational Pythagorean triple (x_1^2+x_2^2=x_3^2) with all (x_i^2+4) square for local or height obstructions.
 
 ## What is actually established, by evidence class
 
