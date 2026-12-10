@@ -95,3 +95,10 @@ where \(Z^2=1+\prod_i((1+t_i)/(1-t_i))\). Integrality forces \(ABCZ\in\mathbb Z\
 ## Literature database update (2026-12-09)
 
 The literature registry has been expanded to 53 source records. The companion [expanded bibliography](../EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) now includes classical parameterizations and divisibility results, the Top–Yui survey and its semi-perfect/K3 antecedents, modern search algorithms, number-field cuboids, the Stoll–Testa surface classification, and current elliptic/master-tuple/fiber methods. Peer-reviewed results, preprints, formalization repositories, bounded computations, and unverified leads remain separately labelled. The sweep corrected the Top–Yui author metadata to Jaap Top and added direct cross-program priorities. This expands the literature database; it does not change the global mathematical status: the unrestricted rational perfect-cuboid problem remains open.
+
+
+## Second-wave literature update (2026-12-09)
+
+The source registry now contains **85 distinct records** after a second pass through the full Top–Yui bibliography and primary-source chains from Leech, Spohn, Chein, and Lagrange. The new [second-wave literature sweep](../SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md) adds the classical derived-cuboid exclusion chain, historical cuboid tables, Colman's iterative parametrizations and Gaussian-integer example, Luca's perfect-square-triangle equivalence, Freitag–Salvati Manni's theta-function parametrization of the full box surface, Hartshorne–van Luijk's adjacent K3 problem, and method references for generalized Fermat curves, Kummer surfaces, K3 lattices, and elliptic-surface Mordell–Weil groups.
+
+Important correction to the novelty map: the pairwise-product derived-cuboid operation and its Eulerian-family exclusions are classical (Spohn; Chein; Lagrange). Current novelty claims remain restricted to the project's exact gcd-atom, square-class, and Kummer refinements. The global rational perfect-cuboid problem remains open.
