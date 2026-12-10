@@ -127,3 +127,10 @@ The K3 double-cover model is developed in §§7–8 of the conditional applicati
 
 
 The Vojta exceptional-curve bottleneck is sharpened in §9 of the application note: by Riemann–Hurwitz, only rational curves on the K3 base with 0, 2, or 4 odd branch intersections, or elliptic curves with 0 odd branch intersections, can lift to genus 0 or 1. All other lifts have genus at least two and finitely many rational points by Faltings. Classifying those low-intersection curves is the next task.
+
+
+## Conditional ABC–Vojta branch and K3 curve audit
+
+The conditional ABC/Vojta assumptions and the product-only application are documented in [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md). The general-type double-cover reduction gives conditional non-density, not nonexistence. Its remaining geometric bottleneck is the classification of rational curves on the K3 base with at most four odd intersections with the residual branch divisor, and elliptic curves with zero odd intersections.
+
+A new restricted classification is in [SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md](SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md): exactly six plane lines split in the first double-plane K3 cover; each rational component has residual branch count four, hence genus-one lift to the second cover. All six line families are excluded from the rational cuboid open locus. Run `python3 verify_split_line_curves.py` for exact SymPy regression checks. This is not a classification of all low-genus curves and does not close the Vojta exceptional-set gap.
