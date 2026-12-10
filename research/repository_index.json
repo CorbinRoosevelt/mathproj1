@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "685f9fcb5e40c547b6c31e3d860e9ba94387cda0",
-  "count": 173,
+  "count": 174,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -535,6 +535,12 @@
       "path": "PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md",
       "blob_sha": "55238d5db8a34f883fbe49c1588ca386407a3143",
       "size_bytes": 9246,
+      "category": "research_note"
+    },
+    {
+      "path": "PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md",
+      "blob_sha": "9daf2dfb7d1a529989cfbe81b1b3a4e081887874",
+      "size_bytes": 22055,
       "category": "research_note"
     },
     {
