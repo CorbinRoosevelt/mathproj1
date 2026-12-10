@@ -512,3 +512,12 @@ The new primary-source synthesis is in LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT
 ## 2026-12-10: S3 orbit of M-22 decoder
 
 Added `s3_equivariant_atom_decoder_audit.py`. The six permutations of (A,B,C) transport the M-22 six-row observation basis to six full-rank bases; exhaustive verification checks all 384 permutation/vector pairs. This borrows Sharipov's S3 viewpoint and removes the apparent dependence on the A-star coordinate choice at the level of linear reconstruction.
+
+
+## Genus-five / correlated Kummer crosslink (M-26)
+
+Cipollini's direct genus-five curve is now tied exactly to the physical and master-tuple coordinates:
+\[
+(\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A).
+\]
+Its four elliptic quotient points are explicit doubles with correlated halves, hence have trivial 2-Kummer classes simultaneously. M-25 translates into \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The unresolved bridge is the pullback of the six physical atom divisors to the genus-five curve and their valuations on the four halves. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
