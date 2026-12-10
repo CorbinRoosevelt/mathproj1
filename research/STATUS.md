@@ -147,3 +147,8 @@ Added OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The six K4 atoms pair in
 
 
 **M-20 refinement:** the common twist in the opposite-edge quotient is fixed by the physical six-atom product L=[uve q_Aq_Bq_C]=XYZ. Since K_AK_BK_C=L^2, the three derived-triangle classes plus L recover X=L[K_B], Y=L[K_C], Z=L[K_A]. This does not yet recover the Kummer-T index/sign.
+
+
+## Fifth-generation matrix synthesis: joint six-atom reconstruction (2026-12-09)
+
+Added JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md and joint_incidence_opposite_pair_audit.py. The earlier M-19 physical-plus-product matrix left the B-C-D triangle class [e q_B q_C]; M-20 compressed the six atoms into opposite-edge pair products. The new joint calculation stacks M (physical K4 incidence), P (product-only partial-coordinate selector), and O (opposite-edge pairing). Over F2 the combined rank is 6 with trivial kernel; even the first two rows of O complete rank six after M and P. The script exhaustively checks injectivity on all 64 parity vectors. This is a new repository-level synthesis, not a global cuboid restriction and not an external novelty claim. It does not recover valuation magnitudes or the Kummer-T index/sign. Next: lift to weighted p-adic data and analyze cancellation in the exact half-angle formulas.
