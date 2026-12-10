@@ -225,3 +225,7 @@ The explicit `Q_Sigma` half has Kummer factors `(E+G)(E+D)`, `(E+G)(G+D)`, `(E+D
 ## M-30 two-face support law
 
 Combining the M-28 physical atom-to-sum parity table with M-29's four-quotient matrix shows that a nonzero local sum-edge bit is visible on exactly the two elliptic quotient faces containing that edge. The diagonal atoms map `q_A→GD`, `q_B→BD`, `q_C→ED`; the ordinary atoms `v,e` map to `BE,BG`. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+## M-34: full local dictionary
+The physical support → torsion index/magnitude → second sum-K4 edge → two quotient faces chain is assembled in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This is the combined local dictionary for M-23–M-32. It retains the key caveat that the parity bit can vanish and that the torsion sign/common twist are not determined by support alone.
+
