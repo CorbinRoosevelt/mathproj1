@@ -123,3 +123,6 @@ Latest torsion-sign refinement: [M-35 signed torsion residue character](TORSION_
 
 
 The q_A five-adic sign test is now explicit: [M-36 coupled 5-adic local fiber](Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md) satisfies all four Pythagorean square equations and the unique-nonunit T-index condition with either sign of v_5(t_1). This is a local result, not a global cuboid.
+
+
+The next master-coordinate test is recorded in [M-37: the 5-adic master-tuple sign involution](MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md). It shows that both torsion signs persist on the Q_5-local master-parameter fiber even after imposing the master square and E1 square. The remaining possible discriminator is global positive/coprime Euclid normalization and exact integer gcd/blocker data.
