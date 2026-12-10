@@ -147,3 +147,13 @@ In the master-tuple coordinates, the corresponding \(c=\gcd(W_1,V_2)\) is exactl
 
 Plick's peer-reviewed modulo-\(125\) theorem adds the stronger seven-length condition: one length has \(v_5\ge2\), and among the other six either another has \(v_5\ge2\) or at least two have \(v_5\ge1\). The exhaustive residue crosswalk in \`plick_mod125_residue_crosswalk.py\` enumerates 53 square residues and 2,113 admissible ordered triples \((X^2,Y^2,Z^2)\bmod125\). It verifies the Plick alternative and records the 5-adic classes of all three E1 pair orientations. It is a local census, not a proof beyond the stated modulus.
 
+The pair-class labels are \(0\) (5-adic unit), \(1\) (length valuation exactly one), and \(2\) (length valuation at least two). Across the \(3\cdot2113=6339\) E1 pair orientations, the exact counts are:
+\[
+\begin{array}{c|rrrrrr}
+\text{sorted pair classes}&(0,0)&(0,1)&(0,2)&(1,1)&(1,2)&(2,2)\\
+\hline
+\text{count}&2100&1800&1350&312&618&159
+\end{array}
+\]
+The space-diagonal classes occur 1,050 times with \(v_5(D)=0\), 606 times with \(v_5(D)=1\), and 457 times with \(v_5(D)\ge2\). The modulo-5 equivalence above is visible in the table: the 1,050 \(5\)-unit space-diagonal cases have all three cross-gcds 5-adic units; every case with \(5\mid D\) has at least one cross-gcd divisible by 5.
+
