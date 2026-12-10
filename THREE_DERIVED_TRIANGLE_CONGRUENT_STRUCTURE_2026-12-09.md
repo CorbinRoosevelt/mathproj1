@@ -176,6 +176,24 @@ The left side is an integer, so the rational square root is an integer:
 \[
 \boxed{2K_0\mid ABC\,\mathcal Z.}
 \]
+
+This also gives a prime-by-prime cross-triangle parity law. Put
+\[
+e_i(p)=v_p(m_i)+v_p(m_i+n_i).
+\]
+The square identity forces
+\[
+e_1(p)+e_2(p)+e_3(p)\equiv0\pmod2.
+\]
+Thus the parity vector \((e_1,e_2,e_3)\bmod2\) is one of
+\[
+(0,0,0),\quad(1,1,0),\quad(1,0,1),\quad(0,1,1).
+\]
+Since \(\gcd(m_i,m_i+n_i)=1\), a prime can divide at most one of the two Euclid factors within each individual triangle. In particular, an odd valuation contribution from one triangle must be matched by an odd contribution from exactly one of the other two triangles. For \(p=2\), every \(m_i+n_i\) is odd, so the condition specializes to
+\[
+v_2(m_1)+v_2(m_2)+v_2(m_3)\equiv0\pmod2.
+\]
+This is the precise parity content currently available; it does not assert cross-triangle coprimality.
 This refines the bare assertion that the six Euclid factors have square product: it gives the square root explicitly in terms of the physical edges, the rational hyperbola coordinate, and the six gcd atoms.
 
 Within each triangle, \(\gcd(m_i,m_i+n_i)=1\). No pairwise-coprimality claim between different triangles is known. The next arithmetic target is to determine the cross-triangle prime support of the six factors and compare it with the six atoms \(u,v,e,q_A,q_B,q_C\).
