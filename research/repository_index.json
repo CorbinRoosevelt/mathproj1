@@ -95,7 +95,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "4da0bb150312e3b03678719e5f4a82757e8ea84f",
+      "blob_sha": "9ca31abae1099d3de157c4ee94c8df4bd7bf5ff6",
       "size_bytes": 13617,
       "category": "structured_data"
     },
@@ -161,8 +161,8 @@
     },
     {
       "path": "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
-      "blob_sha": "80a7b1f5601bf4aecd78ef2228c1f1d3dd965ae6",
-      "size_bytes": 6323,
+      "blob_sha": "999592cdd4e1dce95812ebad3afe6d482259e933",
+      "size_bytes": 6857,
       "category": "research_note"
     },
     {
@@ -779,14 +779,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "b9e1dbcb5996bcec7a24403967ae05d34057d13a",
-      "size_bytes": 40785,
+      "blob_sha": "b1e0b5a41bb3e4721729c362d823c7222ec03e94",
+      "size_bytes": 40950,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "5db322c5e2bc72aebc2018aa475bf41d5af94dce",
-      "size_bytes": 90630,
+      "blob_sha": "fa351e6efa52bb5c2e12296418c59d753b82769b",
+      "size_bytes": 90934,
       "category": "structured_data"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "0448c0a23c278429cb8ed5b54685fa13443ccbef",
-      "size_bytes": 56210,
+      "blob_sha": "9196bfc5247467b35b9b9cf001181059b1d8b2d0",
+      "size_bytes": 56375,
       "category": "research_note"
     },
     {
@@ -881,14 +881,14 @@
     },
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
-      "blob_sha": "0dc4875b578bacd0a5d006d6b980b913739c5cb7",
-      "size_bytes": 9713,
+      "blob_sha": "8f66bfd9f3858d217c0a59037e851a0fb9e27346",
+      "size_bytes": 10549,
       "category": "research_note"
     },
     {
       "path": "support_stratified_e1_common_content_audit.py",
-      "blob_sha": "5e6a8ff32d8aea462779f7de336404aa08c6bbc5",
-      "size_bytes": 3143,
+      "blob_sha": "84f758f85ccf834770e538a9c9535ab67a9a8dcf",
+      "size_bytes": 3185,
       "category": "computational_script"
     },
     {
