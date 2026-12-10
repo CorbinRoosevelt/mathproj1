@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9339963517a584434cf4d8ec6e70b89562505261",
-  "count": 178,
+  "snapshot_commit": "881e6dcd2e2efbc37acbbfd772f7002f0c076f67",
+  "count": 179,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -737,8 +737,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "3a18e2a23b0e1797fd4dd863519cc016eb98e390",
-      "size_bytes": 21141,
+      "blob_sha": "0d1416c9e5821584f3cd63857cda41a7db6ff558",
+      "size_bytes": 21450,
       "category": "research_note"
     },
     {
@@ -779,14 +779,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "77a198783316719e86660d057db591636e3de1aa",
-      "size_bytes": 39731,
+      "blob_sha": "cf301107cc59a24ef12c42bebdb80930933b4867",
+      "size_bytes": 40577,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "a70920bb48e9e5ac3fcbb91d741f02640ccd988c",
-      "size_bytes": 87532,
+      "blob_sha": "8a5acf7f0473d046a1e0f51ef93152f7daf37921",
+      "size_bytes": 89010,
       "category": "structured_data"
     },
     {
@@ -803,8 +803,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "35899e61ce7a15a26023f9f28cf3a3defaea8a5e",
-      "size_bytes": 31555,
+      "blob_sha": "90ededc990c380ab04caf05ac90827dbf066ed5a",
+      "size_bytes": 31865,
       "category": "research_note"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "2ffd21f07ad5187a9eda24d7f5d5dfcb441f5a09",
-      "size_bytes": 55117,
+      "blob_sha": "6bc19a72fef107543aab212d86b2d6f74617261b",
+      "size_bytes": 56019,
       "category": "research_note"
     },
     {
@@ -859,6 +859,12 @@
       "path": "SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md",
       "blob_sha": "d0ee1807becb1b5f18b7336f07c54f694bccfbcb",
       "size_bytes": 20236,
+      "category": "research_note"
+    },
+    {
+      "path": "SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
+      "blob_sha": "359645700f92f9d71300fdf87cd8b05cd98e121a",
+      "size_bytes": 9183,
       "category": "research_note"
     },
     {
