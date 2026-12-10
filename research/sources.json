@@ -346,6 +346,16 @@
       "type": "peer_reviewed_article",
       "status": "related_elliptic_curve_method",
       "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints."
+    },
+    {
+      "id": "SRC-SOLOVYOV-DIVISOR",
+      "author": "V. G. Solovyov",
+      "title": "A Fundamental Diophantine Equation for the Perfect Cuboid and Arithmetic Constraints on Its Parameters",
+      "identifier": "arXivorg.ru archive AX-136694; uploaded 2026-11-17 (not an arXiv identifier)",
+      "url": "https://arxivorg.ru/mathematics/fundamentalnoe-diofantovo-uravnenie-sovershennogo-kuboida-i-arifmeticheskie-ogra/",
+      "type": "unreviewed_repository_preprint",
+      "status": "useful_divisor_reformulation_with_proof_gap",
+      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Direct audit: lines 157-164 contain an invalid inequality in the proof that Z<0; the asserted single-root formula is therefore not established. Archive explicitly states it does not peer-review submissions. Useful source for the divisor viewpoint, not an established global theorem."
     }
   ]
 }
