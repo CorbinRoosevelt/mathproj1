@@ -266,3 +266,8 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 ## Coupled six-triangle Gaussian generator (2026-12-10)
 
 [COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md](COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md) builds the 12-coordinate split-prime exponent generator for all six normalized Gaussian triangles, writes the exact shared-side gluing equations, and derives the rank-two orientation-character matrix relating the three body-triangle Gaussian orientations to the three torsion signs. It identifies the common-conjugation kernel and crosslinks M-22, M-42, M-53, M-83, and the genus-five Kummer map. The audit script is coupled_six_gaussian_generator_audit.py. The gluing remains nonlinear in Gaussian exponents; no global obstruction is claimed.
+
+
+## Cross-triangle Euclid-factor compensation (2026-12-10)
+
+[CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md](CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md) records M-85: in the all-odd rank-two Kummer-T branch, each odd prime of N has a unique nonunit half-angle parameter, and its sign determines the parity pattern of the three matching-triangle factors m_i(m_i+n_i). On q_A this identifies the G_+/G_- Gaussian channel with the parity of the other two triangle factors. The companion audit is cross_triangle_euclid_factor_compensation_audit.py. This is a necessary global compatibility law, not a nonexistence proof.
