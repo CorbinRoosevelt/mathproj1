@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "25b021ed101816f3b6fe0bb66789740563e5a1fc",
+  "snapshot_commit": "44a3acc791f4801227df1b1baf2e5ce515c67e97",
   "count": 125,
   "entries": [
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "54a2bb8619d1356d8043d610ba30df448db6b940",
-      "size_bytes": 9397,
+      "blob_sha": "6d25fa5485e9904cfed0727dc0bf6e3e3fed89ca",
+      "size_bytes": 11079,
       "category": "research_note"
     },
     {
@@ -473,8 +473,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "72bdf3f19277c2319532de5110d00c0f55032a15",
-      "size_bytes": 6244,
+      "blob_sha": "b467cdb92e55f2cec037aa8ffcb27c9bcc9ec5ed",
+      "size_bytes": 6298,
       "category": "governance"
     },
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "9e06442943e3729cb94317a1e861027956725e7b",
-      "size_bytes": 34449,
+      "blob_sha": "d8a371f1d32985ae97fa03f60bd88d5b082eb8ec",
+      "size_bytes": 34844,
       "category": "research_note"
     },
     {
@@ -533,14 +533,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d906b00bcc942f68d2c20c73944d2442ff1b5c1e",
-      "size_bytes": 20360,
+      "blob_sha": "0026949585011bd9f0b85b2c02666906cf3c6e92",
+      "size_bytes": 20674,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "06fa140b6aa094de7aa5d7369c07648105c47fbe",
-      "size_bytes": 17140,
+      "blob_sha": "d020413bba1c0cb500060a20bc8a7601ce6bacee",
+      "size_bytes": 17211,
       "category": "governance"
     },
     {
@@ -551,8 +551,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "f89640c6d65898bffc983d4ce005f51c394c0731",
-      "size_bytes": 22005,
+      "blob_sha": "b8f7ccc9e18574fe44ba4025913b1d7ebe85c068",
+      "size_bytes": 22394,
       "category": "governance"
     },
     {
