@@ -312,3 +312,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## E1 Gaussian composition selector
 - E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-53; prime-power translation of Wongpradit–Sangwisut Lemma 10. Identifies q_B with the conjugate composition Z_B and q_C with the direct composition Z_C of the two Brahmagupta Gaussian factors; explicitly does not resolve the residual R/L selector.
+
+
+## E1 residual selector / product-diagonal identity
+- E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md — M-54; unifies the q_B and q_C residual formulas as the normalized product ratio EF/BC and derives the local quadratic-residue law lambda_p^2-1 square from (EF)^2=(BC)^2+(AD)^2.
