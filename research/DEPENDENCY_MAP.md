@@ -40,7 +40,11 @@ These three opposite-edge/face-diagonal gcds are pairwise coprime and supported 
 \[
 q_Aq_Bq_C\mid D.
 \]
-In the Peschmann master tuple, \(q_A\mid g\), while \(q_B,q_C\) are coprime to \(g\). The three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), and every pair has gcd exactly \(g\). See CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md.
+In the Peschmann master tuple, \(q_A\mid g\), while \(q_B,q_C\) are coprime to \(g\). The three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), and every pair has gcd exactly \(g\). See CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md. The third factor also avoids the \(d_{--}=\gcd(a-b,m_0-n)\) class:
+\[
+\gcd(q_A,d_{--})=1,\qquad q_A\mid d_{++}d_{+-}d_{-+}.
+\]
+A \(q_A\)-prime is therefore \(z\)-partial and either z-only, paired with a full \(x\), or paired with a full \(y\); it cannot divide both \(x\) and \(y\).
 
 For the product-only coordinates \(x=E-B,y=F-C,z=D-G\),
 \[
