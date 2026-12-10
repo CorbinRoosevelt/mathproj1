@@ -305,6 +305,21 @@ There is a useful fully integral form. Let \(\tau\) be the part of \(s_0\) suppo
 \]
 Every quotient on the right is an integer by the h1 placement just proved. This is an exact factorization; no pairwise-coprimality among its four displayed factors is asserted.
 
+In fact the local table proves the stronger divisibility
+\[
+\boxed{\tau h_{1,z}\mid q_0.}
+\]
+For support, if \(p\mid\tau\), then p is a one-coordinate prime with \(v_p(\kappa)=v_p(m)\). In the x-only case, the case analysis in §6 forces p into \(d_{++}\): the \(p\nmid v\), \(p\mid v,\ p\nmid g\), and \(p\mid a-b\) subcases would force \(v_p(\kappa)\ne v_p(m)\); the remaining \(p\mid a+b,m_0+n\) subcase is \(d_{++}\). The y-only case is symmetric, and a z-only prime is already in \(d_{++}\). Thus \(\tau\) is supported on q0.
+
+For exponents at \(p^e\Vert q_0\), the local table above gives \(v_p(\tau)+v_p(h_{1,z})\le e\): if \(d>0,p\nmid z\), then \(v_p(\tau)=e\) and \(h_{1,z}\) is p-unit; if \(d>0,p\mid z\), both are p-units; if \(d=0\), the three cases \(b<c,b>c,b=c\) give respectively \(0+b\le e\), \(0+e=e\), and \((e-c)+c=e\). Hence \(\tau h_{1,z}\mid q_0\).
+
+Set \(q_1=q_0/(\tau h_{1,z})\). The factorization becomes
+\[
+\boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
+\]
+This is an exact positive-integer factorization of the square-root parameter r.
+
 ## 7. Research status
 
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
