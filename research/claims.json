@@ -1410,10 +1410,10 @@
     },
     {
       "id": "M-90",
-      "statement": "For the complementary elliptic quotient E_B of the triple-product genus-two curve z^2=(tau^2+U^2)(tau^2+V^2)(tau^2+W^2), the genus-five point induces P_B=(tau^-2,y_U y_V y_W/tau^3), whose three split-cubic Kummer factors are squares. The standard split-cubic halving formula gives an explicit rational Q_B with 2Q_B=P_B. Its Kummer coordinates are pairwise products of the new weighted sums r_U+r_V, r_U+r_W, r_V+r_W, where r_i=y_i/(d_i tau); the weighted sums satisfy two square-product difference identities and one exceptional product (V^2-U^2)B^2 in the physical cuboid coordinates.",
+      "statement": "For the complementary elliptic quotient E_B of the triple-product genus-two curve z^2=(tau^2+U^2)(tau^2+V^2)(tau^2+W^2), the genus-five point induces P_B=(tau^-2,y_U y_V y_W/tau^3), whose three split-cubic Kummer factors are squares. The standard split-cubic halving formula gives an explicit rational Q_B with 2Q_B=P_B. Its Kummer coordinates are pairwise products of the new weighted sums r_U+r_V, r_U+r_W, r_V+r_W, where r_i=y_i/(d_i tau); the weighted sums satisfy two square-product difference identities and one exceptional product (V^2-U^2)B^2 in the physical cuboid coordinates. Moreover, any odd prime dividing the exceptional factor V^2-U^2 must satisfy (2/p)=1, hence p=1 or 7 mod 8; the 1 mod 8 part is split in Q(i), while the 7 mod 8 part is inert in Q(i).",
       "status": "hand_proof_in_scope",
       "scope": "Positive rational points on the genus-five master-fiber curve with nonzero pairwise distinct U,V,W and tau nonzero; exact fifth elliptic quotient point/half and weighted-sum identities.",
-      "evidence": "Exact quotient map from the genus-two triple-product curve; split-cubic Kummer factorization; generic tangent/duplication formula; symbolic audit of the half-point and three weighted-sum difference identities.",
+      "evidence": "Exact quotient map from the genus-two triple-product curve; split-cubic Kummer factorization; generic tangent/duplication formula; symbolic audit of the half-point and three weighted-sum difference identities. Finite factorization audit over primitive Euclid pairs corroborates the p=1,7 mod 8 split; the universal restriction follows from W^2=U^2+V^2 modulo p.",
       "source_files": [
         "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
         "genus_five_fifth_elliptic_half_audit.py",
@@ -1426,12 +1426,13 @@
         "Does not compute the Jacobian's full Selmer group or the isogeny-kernel/gluing conditions.",
         "The weighted-sum local valuation image has not been combined with M-28's six unweighted sum-edge image.",
         "No global perfect-cuboid obstruction follows; the construction starts from a hypothetical genus-five rational point.",
-        "External literature priority for the explicit fifth half has not been exhaustively checked."
+        "External literature priority for the explicit fifth half has not been exhaustively checked.",
+        "The split/inert partition does not show that any such prime divides N or is realized by a cuboid."
       ],
       "literature_assessment": {
         "novelty": "repository_level_fifth_factor_half_crosslink_external_priority_unchecked",
         "prior_art": "The genus-two triple-product quotient, its complementary elliptic factor E_B, and the five-factor Jacobian decomposition are reconstructed in the 968-fiber branch. The four simpler elliptic halves are in Cipollini's construction. M-90 derives the E_B point's trivial Kummer image and an explicit rational half using the standard split-cubic duplication formula.",
-        "connection": "The fifth half adds a new weighted-sum triple to the same rank-two pairwise-product matrix H3 that appears in the other elliptic halves and the Gaussian torsion-orientation map.",
+        "connection": "The fifth half adds a new weighted-sum triple to the same rank-two pairwise-product matrix H3 that appears in the other elliptic halves and the Gaussian torsion-orientation map. The exceptional weighted-sum discrepancy is supported only at primes splitting in Q(sqrt(2)); this separates the split-Q(i) and inert-Q(i) channels.",
         "confidence": "high",
         "caveats": [
           "The explicit half is a consequence of the split cubic and the induced rational point; it is not evidence that the paper's full-five descent is a product of five elliptic descents.",
