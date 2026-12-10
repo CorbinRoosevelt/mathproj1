@@ -144,7 +144,7 @@ is not determined by that composition branch. M-54 rewrites it as the physical r
 - The exact common-content identity H=gcd(R,L)=q_Bq_C, its physical six-atom placement, and the q_B/q_C body-triangle normalizers are the candidate refinement.
 - The exact M-41/M-42/M-49 map from q_A/g torsion-sign characters to Peschmann's G_± channels is a separate cross-coordinate refinement.
 - The q_B/q_C residual leading-unit ratio lambda_p remains unresolved; neither Peschmann's composition selector nor Korec's abstract k_i labels may be substituted for it without an explicit formula.
-- Korec's Theorem 3.2 is now the best concrete external lead for a compatibility equation involving the three body-diagonal orientations; translate it into M-51 before deciding whether the residual selector can be constrained.
+- Korec's Theorem 3.2 has now been translated to the exact body slopes theta_A, theta_B, theta_C: its relation is Q_1+Q_2−Q_3=0, and M-54 gives lambda=theta_B theta_C. The remaining step is eliminating Korec's factor coordinates a_i,b_i,u,v to obtain a lambda-only restriction, if one exists.
 
 ## 4. Consolidated status
 
