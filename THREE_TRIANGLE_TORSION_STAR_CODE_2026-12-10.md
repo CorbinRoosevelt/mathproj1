@@ -54,6 +54,26 @@ where coordinates are ordered (T_A^1,T_A^2,T_B^1,T_B^2,T_C^1,T_C^2).
 
 Thus the torsion index has a geometric interpretation across all three matching triangles: t_2 and t_3 identify the B- and C-stars, while t_1 identifies the A- or D-star according to the valuation leader on q_A.
 
+## 2A. The star code is the cut space of the physical K4
+
+The six normalized-leg positions are exactly the six physical K4 edges in the order
+\[
+(AD,BC,BD,AC,CD,AB).
+\]
+In this edge order, the four star vectors are the rows of the vertex-edge incidence matrix over \(\mathbb F_2\):
+\[
+B_{K_4}=
+\begin{pmatrix}
+1&0&0&1&0&1\\
+0&1&1&0&0&1\\
+0&1&0&1&1&0\\
+1&0&1&0&1&0
+\end{pmatrix},
+\]
+with rows A,B,C,D. Its rank is 3; the four rows sum to zero because every edge has two endpoints. Hence their span is precisely the three-dimensional cut space of K4. Its orthogonal complement is the three-dimensional cycle space, the same graph-theoretic space that appears in the repository's gcd-atom cycle/cut synthesis.
+
+This is a useful exact bridge, but the two six-bit vectors must not be conflated: the old atom vector records which pairwise gcd atom contains p, while the new star vector records which normalized legs contain p after the three matching normalizations. The new theorem says the latter vector is always one of the four weight-three vertex cuts in the stated T branch. In this sense, the torsion index selects a prime-local cut, not merely a row in an unrelated lookup table.
+
 ## 3. Proof by support strata
 
 For any prime p, the valuations of the six unnormalized legs are
