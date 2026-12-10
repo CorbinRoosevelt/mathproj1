@@ -154,3 +154,11 @@ The three (v_i>1) must split an explicit cubic with (q=Nr^2); the coordinatewise
 
 
 **Scope correction and literature expansion (2026-12-09):** the all-odd Kummer-T exact-one valuation law is a rank-two parity/target result, not a restriction on every cuboid; it was already established in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. The new [all-parity local audit](RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md) extends the exact-one allocation to the two-odd T branch and sharpens the one-odd T alternatives, while the O branches and rank three remain open. Separately, Asiryan arXiv:2609.38650 already proves **finiteness for every fixed squarefree invariant N across all cuboids**, and relative density zero for admissible N; this does not prove nonexistence or total finiteness over unbounded N. Its real angle/no-abelian-coset argument has been independently reconstructed in [ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md](ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md). The next target is emptiness of those finite fibers or a global bound on N/height, not reproving fixed-N finiteness.
+
+
+**Literature-first master-tuple update (2026-12-09):** the literature sweep identifies Peschmann's complete primitive master-tuple reduction, the 2,040 bounded fibers eliminated by Peschmann+Cipollini, the still-conjectural universal E1 primitive sum-of-two-squares obstruction, and Asiryan's rank-one Chabauty method on a fixed genus-two curve. A new exact gcd split writes Peschmann's two primitive square-condition pairs as
+\[
+(\xi,\eta)=(W_1v/d,uV_2/d),\qquad
+(\mu,\nu)=(V_1v/e,uV_2/e),
+\]
+with d=gcd(W_1,V_2), e=gcd(V_1,V_2), and g,d,e pairwise coprime. The resulting crossed-Pythagorean system also gives the two-adic gap |v_2(Y)-v_2(Z)|≥2 directly from the master condition. This is an exact reduction, not a global contradiction. See [LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md](LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md) and handoff §81.
