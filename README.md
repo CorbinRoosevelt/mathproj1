@@ -249,3 +249,7 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 ## Third-wave literature: Gaussian common hypotenuses and the p²q frontier
 
 [THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md](THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md) integrates Wongpradit–Sangwisut's free-abelian Gaussian Pythagorean group, Korec's simultaneous three-body-triangle allocations, and the AMRAL common-hypotenuse/2-adic literature. The main new research target is a coupled six-triangle Gaussian generator matrix. The AMRAL (p^2q) case still has 22 open orbits; its fixed-slice and bounded-search results do not imply global nonexistence.
+
+## Genus-five two-cover descent literature
+
+[GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md](GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md) reviews Hast's explicit genus-two 2-cover descent, genus-five Kummer hyperplane sections, restriction-of-scalars Jacobian isogeny, and divisor-pullback formulas. It is a method source only: Hast's genus-five curve is distinct from Cipollini's cuboid master-fibre curve, and no map between them is currently known.
