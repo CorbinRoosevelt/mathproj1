@@ -1,9 +1,10 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "171d2c1fa05b68b324bff006a5ec34f9d1793cdf",
-  "tree_sha": "42c156f16a6180706e13115881f6aa0e69aee6b7",
-  "file_count": 104,
+  "snapshot_commit": "0a78c0884c8713f67ac768a7f6a0b77952aaa8c4",
+  "tree_sha": "26dfb83da48bc6a8ea8fc024cffcd7e642359b3a",
+  "file_count": 105,
+  "description": "Complete inventory of all tracked files at snapshot_commit. This file excludes itself; artifact-specific inventory is ARTIFACT_INDEX.json.",
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -55,8 +56,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "a9e836201f7d8ea4e882f16d2231ea616d427ca4",
-      "size_bytes": 9327,
+      "blob_sha": "fc84ae5e61cb732bb911401ca9709bde2c47f3bd",
+      "size_bytes": 9266,
       "category": "computational_artifact_index"
     },
     {
@@ -283,20 +284,20 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "872a79685669c0e03138e9c789058a180bb2fad2",
-      "size_bytes": 2927,
+      "blob_sha": "f2eb11a0fb7f149b2c70baa3b41ea94e63f32eaf",
+      "size_bytes": 3100,
       "category": "governance"
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "abba3eda7dd7a2c3b86cba737827af33ee860d73",
-      "size_bytes": 144740,
+      "blob_sha": "b72f1a2c9cc4d6829e0e47b675aee7958e402b9b",
+      "size_bytes": 144339,
       "category": "governance"
     },
     {
       "path": "RESEARCH_PROTOCOL.md",
-      "blob_sha": "0c8db6b14d96fda861b9b665eae8436c6734761a",
-      "size_bytes": 12399,
+      "blob_sha": "4410792bc3cc8242ed9e83cd4cf86fb74992ca06",
+      "size_bytes": 12706,
       "category": "governance"
     },
     {
@@ -505,8 +506,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "8ae2e308810f55977835ea1e27f09bd71b0de5d0",
-      "size_bytes": 8915,
+      "blob_sha": "8c5408edb18a514036a00ede32eba6f594ae1ea3",
+      "size_bytes": 8942,
       "category": "canonical_knowledge_base"
     },
     {
@@ -523,20 +524,26 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "7c97c6f569f5615027a292d7fd6cc415d6b46e32",
-      "size_bytes": 7182,
+      "blob_sha": "bcb4569d7dda6b338f9f38ba1637b709417bd704",
+      "size_bytes": 7572,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "a6cb6316c24f4345b06df82bf76bb2f281d1cd49",
-      "size_bytes": 7690,
+      "blob_sha": "b8817bc73246d3ad3a01337d8cce0df1cc5fa644",
+      "size_bytes": 7683,
       "category": "canonical_knowledge_base"
     },
     {
       "path": "research/claims.json",
       "blob_sha": "13625e77b34e3106188de5f504bf990fd6f9e793",
       "size_bytes": 14507,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/sources.json",
+      "blob_sha": "909328d2963c0abfb00c24e1903d9faac7893401",
+      "size_bytes": 7645,
       "category": "canonical_knowledge_base"
     },
     {
