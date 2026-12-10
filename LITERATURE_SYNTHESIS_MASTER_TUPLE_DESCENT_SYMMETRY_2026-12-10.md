@@ -250,3 +250,42 @@ This prevents us from describing descent on cuboid-associated elliptic curves as
 ## 8. S3 orbit of the minimal decoder
 
 Sharipov's (S_3)-symmetry suggests transporting the M-22 observation basis through every permutation of (A,B,C). This is now checked exactly in `s3_equivariant_atom_decoder_audit.py`: all six transported (6\times6) matrices have rank six, and all (6\cdot64=384) atom-vector cases are exhaustively injective. Thus the minimal reconstruction is not tied to the A-star choice; it has a six-element (S_3)-orbit of valid bases. This is an equivariance/robustness result about the linear decoder, not a new cuboid obstruction. See `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md`.
+
+
+## 8. Asiryan: exact identification of the three points and rank obstruction
+
+Sources:
+- Valery Asiryan, *On the Rank Condition for Perfect Cuboids*, arXiv:2610.10643.
+- Valery Asiryan, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, arXiv:2609.38650.
+
+### 8.1 The three points are exactly our half-angle parameters
+
+Asiryan defines \(D_N:N\eta^2=t-t^3\), \(E_N:Y^2=X^3-N^2X\), with \(N=\operatorname{sf}(abcg/2)\). For a positive cuboid with edges \(a,b,c\), face diagonals \(d,e,f\), and body diagonal \(g\), the three points have first coordinates
+\[
+Q_1:\ t=\frac{ag}{de+bc},\quad
+Q_2:\ t=\frac{bg}{df+ac},\quad
+Q_3:\ t=\frac{cg}{ef+ab}.
+\]
+Under the repository's labels \(a=A,b=B,c=C,d=E,e=F,f=G,g=D\), these are exactly
+\[
+t_1=\frac{AD}{EF+BC},\quad
+t_2=\frac{BD}{EG+AC},\quad
+t_3=\frac{CD}{FG+AB}.
+\]
+This is an exact identification, not merely a similarity of formulas. It means M-23–M-25 are local prime-by-prime restrictions on the three rational points in Asiryan's positive cuboid configuration on \(D_N\).
+
+In particular, in the all-odd rank-two T branch, for every odd \(p\mid N\), exactly one of the three x-coordinates \(t_i\) is a \(p\)-adic nonunit, and its index agrees with the physical edge factor \(N_i\): \(p\mid N_i\Rightarrow p\mid\) the corresponding one of \(A,B,C\). The rank theorem gives an additional global constraint on the same three points: they generate a subgroup of rank at least two. The M-25 result does not replace this rank theorem; it refines the local support of the three points at each odd prime.
+
+### 8.2 A correction to Paulsen–West matters
+
+Asiryan identifies a gap in Paulsen–West's original rank-one proof: translation by a rational 2-torsion point interchanges the two point sequences only at odd indices, not at even indices. Asiryan supplies the missing parity case using division polynomials, Ingram's primitive-divisor theorem and a positivity lemma. The final rank-at-least-two theorem is unconditional. Therefore cite Asiryan's corrected theorem, not the incomplete intermediate sequence-swap argument in Paulsen–West.
+
+### 8.3 Fixed-squareclass finiteness
+
+Asiryan's second paper proves that for each fixed positive squarefree \(N\), the number \(M(N)\) of positive rational perfect-cuboid similarity classes with that invariant is finite, with a bound exponential in the rank of \(E_N\). It also proves a weighted zero-density statement over squarefree \(N\). This is substantial global distribution information, but it does not bound \(N\), prove that \(M(N)=0\) for every \(N\), or prove that the total number of cuboids across all \(N\) is finite.
+
+**New synthesis with M-25.** Our edge-supported partition \(N_{\rm odd}=N_1N_2N_3\), with \(N_1\mid A,N_2\mid B,N_3\mid C\), is a factorization of the prime support of Asiryan's fixed squareclass invariant, organized by which of the three points \(Q_i\) has nonunit x-coordinate. This makes the atom matrix a local support coordinate system for the positive \(D_N\)-configuration. The exact relation is:
+\[
+p\mid N_i\quad\Longleftrightarrow\quad v_p(t_i)\ne0
+\]
+within the all-odd rank-two T branch and for odd \(p\mid N\). The forward edge divisibility is M-25; uniqueness of the nonunit is K-02/M-23–M-25. No statement is made at \(p=2\) or outside that branch.
