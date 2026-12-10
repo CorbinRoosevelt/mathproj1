@@ -1,3 +1,5 @@
+> **HISTORICAL LITERATURE/ARCHIVE SWEEP.** This long memo contains multiple dated priority recommendations and is retained for provenance. Current literature status and priorities are consolidated in [research/STATUS.md](research/STATUS.md), [research/CLAIM_LEDGER.md](research/CLAIM_LEDGER.md), and [LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md](LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md).
+
 # Internet research update — perfect cuboid project
 
 **Date:** 2026-12-09  
