@@ -205,3 +205,22 @@ The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` 
 ## Derived-triangle / Beauville bridge (2026-12-09)
 
 The cross-gcd trident gives six pairwise-coprime atoms. The new crosswalk proves that the gcds of the three derived-triangle leg pairs are exactly the three four-atom Beauville character products. The external Gaussian quarter-character theorem then gives the square/twice-square identities for the corresponding shifted-sum products, with the even-edge branch determined by the 2-adic ordering of the two even edges. This bridge feeds the master-tuple E1 valuation comparison but presently implies no branch exclusion. See `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md`.
+
+
+### New congruent-parameter product square class (M-13)
+
+For the three derived triangles
+\[
+(AD,BC,EF),\quad(BD,AC,EG),\quad(CD,AB,FG),
+\]
+let \(K_A,K_B,K_C\) be the gcds of their leg pairs. The cross-gcd theorem gives
+\[
+K_AK_BK_C=(uveq_Aq_Bq_C)^2.
+\]
+Asiryan's parameters are respectively \(AD/(EF+BC)\), \(BD/(EG+AC)\), and \(CD/(FG+AB)\). After dividing each triangle by its leg gcd, primitive Euclid parametrization shows that each parameter has square class equal to its numerator leg, except that an even numerator leg contributes an extra factor \(1/2\). The odd numerator \(AD/K_A\) contributes no factor 2; because \(v_2(B)\ne v_2(C)\), exactly one of \(BD/K_B,CD/K_C\) is even. Therefore
+\[
+[t_1t_2t_3]=[ABCD^3/(2K_AK_BK_C)]=[ABCD/2]=[N].
+\]
+See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+This rewrites every Kummer subset-product condition by complement. In particular, the all-three-odd O target forces \(N=1\), impossible because \(E_1\) has rank zero whereas a positive cuboid configuration generates rank at least two. In the all-three-odd T target, the product-\(t_i\) condition is automatic; only \(\prod(1-t_i)\) being a square remains. This is a structural simplification of the rank-two case analysis, not an exclusion of the T branch or rank-three configurations.
