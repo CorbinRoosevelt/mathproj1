@@ -245,3 +245,10 @@ See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNT
 ## Sum–difference valuation crosslink (M-23)
 
 The formulas t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD) imply that a nonzero p-adic valuation of t_i requires p to divide the corresponding physical endpoint pair. Thus an atom u,v,e excludes respectively T indices 2,3,1; q-atoms do not distinguish indices. The exact sum/difference balance identifies the weighted datum still missing for signed Δ_i selection. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
+
+
+## Ordinary-edge valuation leader theorem (M-24)
+
+For an odd prime p in one of u=(A,C), v=(A,B), e=(B,C), the endpoint valuations are unequal whenever p|N. The larger-valuation endpoint among A,B,C determines the unique nonunit torsion parameter: A↦t1, B↦t2, C↦t3. The proof treats cancellation in the equal-valuation denominator explicitly; cancellation only increases the valuation of the already selected parameter. See [ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md](ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md) (M-24).
+
+This completes the atom-to-index lookup on the three ordinary-edge atoms, but not on q_A,q_B,q_C or the D-only/no-atom stratum. It is valid as an all-three-odd rank-two Kummer-T index statement; the local valuation inequalities themselves are elementary cuboid identities.
