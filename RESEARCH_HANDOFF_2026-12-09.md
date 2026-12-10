@@ -1678,3 +1678,25 @@ qquad
 The paper instead prints (2/pi) and (pi/2), respectively. Those printed constants are incompatible with the stated variable (sigma). This appears harmless for the Stokes argument: only (hoasymp|log|u||) is used to obtain (rpartial_rPhi=O(1/|log r|)), so the boundary term still vanishes. Record as a normalization correction, **not** as a fatal counterexample.
 
 Even if the external Theorems 1 and 2 are fully correct, Vojta/Bombieri–Lang yields only finitely many nondegenerate rational points on the cuboid surface. It does not rule out isolated rational points. Standard qualitative abc/Vojta as assumed here does not automatically give an effective height bound or show that this finite set is empty. The remaining decisive target is therefore an arithmetic exclusion of isolated nondegenerate rational points (or an effective height bound plus certified exhaustive check), not another unrestricted search. No fatal gap in Lemma 3.7 or Proposition 4.1 has been established in this pass. See the external lead note for the derivation.
+
+
+## §75. Remaining all-odd Kummer T-branch valuation filter (2026-12-09)
+
+The corrected rank-two Kummer reduction leaves an all-three-odd coefficient relation with torsion target \(T=(N,0)\), characterized in part by
+\[
+[t_1t_2t_3]=[N],\qquad \prod_i(1-t_i)\in\mathbb Q^{\times2}.
+\]
+The all-odd \(O\)-target was eliminated in ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md; do not confuse it with this remaining \(T\)-target.
+
+For \(p\mid N\), let \(e_i=v_p(t_i)\). The curve equations \(N\eta_i^2=t_i(1-t_i^2)\) show every nonzero \(e_i\) is odd. The compatibility equation \(t_1t_2+t_1t_3+t_2t_3=1\) rules out exactly two nonzero \(e_i\), since then the three summands have a unique least valuation (or all positive valuation). The Kummer condition \([t_1t_2t_3]=[N]\) says \(\sum e_i\) is odd. Therefore the exact local count is
+\[
+\#\{i:e_i\ne0\}\in\{1,3\}.
+\]
+
+If exactly one valuation is nonzero, say \(e_1\), then for odd \(p\) the unit parameters \(t_2,t_3\) reduce to signs. If \(e_1>0\), the compatibility equation forces the signs equal. If \(e_1<0\), it forces them opposite and the stronger condition \(v_p(t_2+t_3)\ge-e_1\).
+
+If all three valuations are nonzero, sort \(e_1\le e_2\le e_3\). The unique-minimum argument leaves only \(e_1<e_2=e_3\) or \(e_1=e_2=e_3\). In the strict two-level case put \(a=e_1+v_p(t_2+t_3)\), \(b=2e_2\); the equation \(t_1(t_2+t_3)+t_2t_3=1\) forces either \(a=0<b\), \(a=b=0\) with noncancelling unit residues, or \(a=b<0\) with cancellation to valuation zero. The equal case requires \(e<0\) and a sum of three unit products divisible by \(p\).
+
+At \(p=2\), the equal three-nonzero case is impossible: three odd unit products sum to an odd number, so after factoring \(2^{2e}\) the left side has valuation \(2e\ne0\), not the valuation of 1. Thus only the one-nonzero and strict two-level patterns remain at 2.
+
+Full derivation and caveats are in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This is a new exact local filter, not an elimination of the T-target. The next step is to combine the local signatures at all \(p\mid N\) with the second Kummer squareclass condition and the three curve equations. No global contradiction has been obtained.
