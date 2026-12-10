@@ -7,12 +7,13 @@ This repository is a research database, not a single linear proof. Its notes con
 ## Canonical navigation
 
 1. [Current research status](research/STATUS.md) — current priorities, what is known, and the next bottlenecks.
-2. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID.
+2. [Claim ledger](research/CLAIM_LEDGER.md) — theorem/conjecture/conditional/computational/open status by stable claim ID; machine-readable [claims.json](research/claims.json).
 3. [Dependency map](research/DEPENDENCY_MAP.md) — which results would imply what, and where the proof chains stop.
 4. [Computation and formalization status](research/COMPUTATION_STATUS.md) — what code and formalization actually exist, what has been run, and evidence gaps.
 5. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
-6. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
-7. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
+6. [Literature source registry](research/sources.json) — machine-readable bibliography with evidence-quality labels.
+7. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
+8. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
 
 ## Main mathematical routes
 
