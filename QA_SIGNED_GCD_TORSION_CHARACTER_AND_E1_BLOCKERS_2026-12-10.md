@@ -185,3 +185,13 @@ The remaining possible discriminator is now expressed as a nested Gaussian-squar
 ## M-40 triangle-gluing interpretation
 
 The E1 gcd (g_0) is (gq_C), while the master gcd is (ge) and the difference-triangle gcd is (gq_A). Thus the nested Gaussian-square equations are the three primitive cuboid triangles with physical gcd atoms (e,q_C,q_A). The exact shared-side parameter equations are in `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`; they have not yet yielded a contradiction.
+
+
+## M-41 Gaussian gcd / signed-channel crosslink (2026-12-10)
+
+The two Gaussian gcds in Peschmann's §4.5 are exactly the complementary pairings of the four signed master-gcd channels:
+\[
+\gcd(am+bn,an+bm)=d_{+-}d_{-+},\qquad
+\gcd(am-bn,an-bm)=d_{++}d_{--}.
+\]
+For p|q_A, this means the M-38 torsion residue is +1 exactly on the second Gaussian gcd channel and −1 on the first. In the perfect-cuboid setting d_{--} is excluded, but d_{++} and d_{+-}/d_{-+} still realize opposite signs. Since Peschmann's Remark 4.20 says the square of either Gaussian gcd divides f1, every q_A prime has v_p(f1)>=2 and cannot be an exponent-one blocker; it also divides canonical entries U1,U2, so it cannot be an outside-parameter blocker. This does not exclude exponent 3 or higher. Exact proof and bounded audit: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py (M-41).
