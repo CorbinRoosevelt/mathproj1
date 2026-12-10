@@ -255,3 +255,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Gaussian gcd / signed-channel crosswalk
 - GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md — M-41 exact factorization of Peschmann's two Gaussian gcd channels into the four signed master-gcd channels; identifies the q_A torsion sign and the E1 blocker exclusion for q_A primes.
 - gaussian_gcd_signed_channel_audit.py — bounded exact regression for the two gcd identities and the M-38 example tuples.
+
+
+- GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 composition of the q_A torsion-sign residue, local Euclid involution, genus-five half-Kummer parity blindness, and Peschmann's two Gaussian gcd channels; identifies the missing signed coordinate without claiming a global obstruction.
