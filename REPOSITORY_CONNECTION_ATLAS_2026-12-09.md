@@ -536,3 +536,8 @@ The original physical gcd K4 and the genus-five sum K4 are now linked locally fo
 ## M-29: four elliptic quotients complete the second K4
 
 M-29 factors the fourth Cipollini half `Q_Sigma` into pairwise products of `(E+G,E+D,G+D)`, the missing face of the sum K4. All four quotient halves together give a `12×6` Kummer incidence map, still rank 5 with the common all-six-edge twist as kernel. The fourth quotient is therefore a consistency face, not an independent linear observation. This completes the square-class incidence architecture but not the local Selmer analysis.
+
+
+## M-30 two-face local support
+
+For every odd `p|N` in the all-odd rank-two T branch, M-28 gives at most one odd sum-edge parity bit. If nonzero, M-29's four-quotient map places nontrivial half-Kummer vectors on exactly the two triangular faces incident to that edge. The atom-to-edge map is `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, singleton `B→EG`; `u` and singleton `A,C` give zero. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
