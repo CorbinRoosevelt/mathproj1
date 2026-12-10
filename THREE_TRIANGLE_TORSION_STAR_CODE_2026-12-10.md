@@ -151,3 +151,8 @@ Run `python three_triangle_torsion_star_audit.py`. The audit enumerates all posi
 - `QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md` — M-82 equality on q_B/q_C primes in N.
 - `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md` — complementary Kummer/E1 visibility table.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — M-76/M-78/M-79 family map.
+
+
+## Generalization: valuation-leader theorem without the T-branch hypothesis
+
+The geometric star statement above now has a stronger, branch-independent form. For every odd p|N in any hypothetical primitive perfect cuboid, the three matching-triangle normalized legs divisible by p form the star at the unique vertex maximizing v_p among A,B,C,D. This follows from pairwise coprimality of the six physical gcd atoms and the oddness of v_p(ABCD/2); the T-branch assumptions are used only to label the star center by t1,t2,t3. See `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` for the full statement, proof, singleton-D case, and finite audit. The original T-branch table remains the torsion-index refinement.
