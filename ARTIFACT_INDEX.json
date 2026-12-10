@@ -439,7 +439,7 @@
       "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
       "size_bytes": 3952,
       "kind": "verification_script",
-      "description": "Metadata audit that verifies all 54 legacy M claims map exactly once to 12 active theorem families and that supporting-file references are preserved."
+      "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
     }
   ]
 }
