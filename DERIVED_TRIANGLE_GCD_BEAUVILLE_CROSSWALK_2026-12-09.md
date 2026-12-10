@@ -47,7 +47,7 @@ K_C=ueq_Aq_B.}
 
 - If \(p\mid A,B\), then \(p\nmid C\), and \(D^2=A^2+B^2+C^2\) gives \(p\nmid D\). Thus the p-valuation in \(\gcd(AD,BC)\) is \(\min(v_p(A),v_p(B))=v_p(v)\).
 - If \(p\mid A,C\), the contribution is exactly \(v_p(u)\), by symmetry.
-- If \(p\mid B\) but \(p\nmid A,C\), then \(p\nmid A\), and \(D^2=B^2+F^2\) shows \(p\mid D\) exactly when \(p\mid F\). The contribution to \(\gcd(AD,BC)\) is therefore \(\min(v_p(D),v_p(B))=v_p(q_B)\).
+- If \(p\mid B\) but \(p\nmid A,C\), then \(p\nmid A\), and \(D^2=B^2+F^2\) shows \(p\mid D\) exactly when \(p\mid F\). The contribution to \(\gcd(AD,BC)\) is \(\min(v_p(D),v_p(B))=\min(v_p(F),v_p(B))=v_p(q_B)\). The valuation equality follows from \(D^2=B^2+F^2\): if the two summand valuations differ, the valuation of \(D\) is their minimum; if they tie at \(t\), then \(v_p(D)\ge t\), so taking the minimum with \(v_p(B)=t\) still gives \(t\).
 - If \(p\mid C\) but \(p\nmid A,B\), the contribution is exactly \(v_p(q_C)\), using \(D^2=C^2+E^2\).
 - If \(p\mid B,C\) but \(p\nmid A\), then \(D^2\equiv A^2\not\equiv0\pmod p\), so the contribution is zero.
 - All other cases contribute zero.
