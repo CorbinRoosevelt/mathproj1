@@ -292,6 +292,23 @@ Equivalently, a perfect cuboid exists iff there is a positive rational Pythagore
 
 **Action:** compare this model with the E1 primitive pair and the congruent-number curve. The \(x_i\) are rational differences \(r_i-r_i^{-1}\), not the E1 pair \((\xi,\eta)\) without an additional map. The product surface is a potentially useful target for \(2\)-adic/5-adic local analysis and for a conditional height argument, but the equivalence itself is not an obstruction.
 
+### Pattern H: the three E1 orientations have a common gcd base and a one-coordinate valuation allocation
+
+Let \(q_A=\gcd(A,G)\), \(q_B=\gcd(B,F)\), \(q_C=\gcd(C,E)\), where \(A\) is the odd edge and \(E,F,G\) are the face diagonals. These three gcds are pairwise coprime and every prime dividing them is \(1\bmod4\). In a Peschmann master tuple,
+\[
+q_A\mid g,\qquad \gcd(q_B,g)=\gcd(q_C,g)=1,
+\]
+and the three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), whose pairwise gcds are all exactly \(g\).
+
+The same gcds appear as complementary-divisor gcds in the product-only coordinates:
+\[
+\gcd(x,A^2/x)=v,\quad \gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A.
+\]
+Since \(u,v,q_A\) are pairwise coprime, at each prime \(p\mid A\) at most one of \(x,y,z\) can have a valuation strictly between \(0\) and \(2v_p(A)\). This sharpens the existing support split by assigning the exceptional coordinate to \(v,u\), or a divisor of \(g\).
+
+**Action:** carry this trident through the four signed gcd factors and the \(h_0,h_1,r,s\) support split. It may reduce the prime-by-prime case tree before any new descent is attempted. Full proof and a 120-brick exact regression are documented in the cross-gcd trident note and its census script.
+
 ## 3. What not to do
 
 - Do not treat any of the finite searches (\(g\le10^{12}\), odd edge \(\le10^9\), 499 integer Saunderson parameters, 91 or 2,040 master fibers) as a global theorem.
