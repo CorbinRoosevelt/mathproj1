@@ -317,3 +317,8 @@ M-45 rewrites the M-44 simultaneous square condition as an equivalent coprime pa
 H(r^2+s^2)=W_1W_2,\qquad Hrs=2abmn,
 \]
 where H=q_Bq_C, gcd(r,s)=1, and (r,s) have opposite parity. The even member is forced to have 2-adic valuation 1+v_2(abmn), hence at least 3. This is a sharper exact parameterization of E1, but the elementary prime-allocation descent stalls after the cross-gcd (H) removes the obvious common prime support. The unresolved step is to combine this system with the Master-Hit quartic; no E1 or global nonexistence proof is claimed. See `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` and Peschmann's still-open E1 Conjecture 4.14 (source `SRC-PES-E1`).
+
+
+## Literature follow-up (2026-12-10)
+
+A further targeted search using the new M-22/dual-K4/half-Kummer vocabulary found no exact prior cuboid-literature match for the six-atom decoder, but did re-read Cipollini's arXiv:2609.14526 primary PDF. It records the precise 2-primary-only scope of the odd-index Kummer projection and corrects the genus-three fiber resultant in Peschmann's earlier paper to 16 U^8 (the typo does not affect smoothness or genus). The all-order p-adic height tail derivation remains a package-level audit task. No new theorem claim was added. See `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md`.
