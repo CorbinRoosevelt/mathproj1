@@ -100,7 +100,7 @@
       "url": "https://doi.org/10.1090/mcom/4238",
       "type": "peer_reviewed_article",
       "status": "published_theorem",
-      "notes": "Full Picard group/Galois action and classification of integral curves degree <=6. The new yachi Lean character results use the X(8)/Beauville framework and the arithmetic of its twists; source files inspected at yachi/lean-playground commit fa9f1abf44db835b54667120a3c545a7eb2c30e7. The formalization was not rebuilt locally."
+      "notes": "Primary accepted manuscript read from Warwick WRAP; peer-reviewed, official publication date 2026-08-10. Full cuboid surface: 48 A1 nodes; Aut(S)=Aut(Sbar) has order 1536; geometric Picard rank 64, discriminant -2^28, Picard/Galois structure and algebraic Brauer group computed; classifies integral curves of degree <=6. Section 4 gives the exact genus-five X(8) model u^2=2xy, v^2=x^2-y^2, w^2=x^2+y^2 and identifies Sbar over Q(i) as (X(8)xX(8))/G0 for diagonal G0=(Z/2)^3 sign action; X/G0=X(4)=P1. Its moduli interpretation involves level-4 bases and conjugation-compatible 8-torsion isomorphisms. The yachi Lean Beauville character files use this framework; source-inspected at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7, not rebuilt locally. Keep this global surface modular curve distinct from Cipollini's genus-five master-tuple fibre curve."
     },
     {
       "id": "SRC-RS",
@@ -110,7 +110,7 @@
       "url": "https://arxiv.org/abs/1303.0765",
       "type": "preprint",
       "status": "prior_art",
-      "notes": "Earlier 2- and 3-descent on cuboid elliptic families. Prior-art detail: two parameter families of elliptic curves associated with rational perfect cuboids; paper discusses both 2- and 3-descent/rank calculations. New descent claims must be distinguished from this earlier work."
+      "notes": "Primary 37-page arXiv text read. Starts from two parameter-dependent elliptic families 2(w^2-1)=P_i(b,c) alpha^3, transforms them to Mordell curves y^2=x^3+16 R^4 N_0^2 (paper's N_0 is not repository squarefree N), and develops 2-isogeny descent in the rational-2-torsion cases and 3-descent in the remaining cases. In the special case 4R^2N_0 is an exact cube, obtains a finite rational-point group/rank result by 2-descent; for the other case it gives 3-descent formulae as groundwork for a later numerical algorithm, not a global exclusion. This is a distinct older elliptic descent track; no exact map to the current master-tuple t_i, N_i, or six physical atoms is established."
     },
     {
       "id": "SRC-TY",
@@ -138,7 +138,7 @@
       "url": "https://github.com/yachi/lean-playground",
       "type": "external_formalization",
       "status": "source_inspected_not_built_locally",
-      "notes": "Source-inspected, not locally built. Lean 4/Mathlib library includes exact divisor-form equivalence r1^2+r1^-2+r2^2+r2^-2-r3^2-r3^-2=2 with r_i>1; quarter-triangle Kummer reduction; 91 finite master-tuple fiber certificates; prime-support shapes; no edge prime power/two-prime edge and at least three distinct prime factors per edge; no face diagonal prime power; partial 2^s p^k face-diagonal families; Euler's second brick family excluded by Pocklington's quartic; Gaussian bridges and third-polynomial certificates (inspected commit 94081f85, 2026-11-07). Latest inspected main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 adds Lean files BeauvilleLambda.lean, BeauvilleCharacters.lean, CongruentCharacters.lean and EdgeTwoPrimes.lean. These formalize the six-gcd Beauville obstruction, three pairwise-distinct character square classes / congruent numbers with local exclusions, and the theorem that every cuboid edge has at least three distinct prime factors. Source inspected; full Lake build not reproduced. The inspected main snapshot also includes Contradiction.lean (a formal proof that no fixed-modulus congruence obstruction can exist, via (m,3,4) reducing to the flat box (0,3,4)); QuarterCharacters.lean (Gaussian identity and gcd-class square/twice-square theorem for each derived triangle); and OctahedralJ.lean (the associated Legendre j-invariant is non-real for a perfect cuboid). The README further documents later function-field cuboid results. These sources were inspected, not rebuilt locally. Its PerfectCuboid README explicitly lists IsEulerBrick.five_dvd among the unconditional divisibility theorems for every Euler brick (some edge divisible by 5), as distinct from the perfect-cuboid-only 7 and 19 results. This is the known input for the six-atom 5-placement argument."
+      "notes": "Source-inspected, not locally built. Lean 4/Mathlib library includes exact divisor-form equivalence r1^2+r1^-2+r2^2+r2^-2-r3^2-r3^-2=2 with r_i>1; quarter-triangle Kummer reduction; 91 finite master-tuple fiber certificates; prime-support shapes; no edge prime power/two-prime edge and at least three distinct prime factors per edge; no face diagonal prime power; partial 2^s p^k face-diagonal families; Euler's second brick family excluded by Pocklington's quartic; Gaussian bridges and third-polynomial certificates. Latest inspected main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 includes BeauvilleLambda.lean, BeauvilleCharacters.lean, CongruentCharacters.lean, QuarterCharacters.lean and OctahedralJ.lean. BeauvilleLambda proves the odd squarefree part of the six-triangle-gcd product is not 1; BeauvilleCharacters proves three X(8) twist square classes are pairwise distinct; CongruentCharacters identifies three congruent-number classes and local exclusions; QuarterCharacters proves the derived-triangle gcd class/quarter-square identity including the exact 2-adic branch; OctahedralJ proves the associated Legendre j-invariant is non-real for positive boxes with distinct edges and the diagonal hypotheses. The repository's DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK identifies the three derived-triangle gcds with uvq_Bq_C, veq_Aq_C, ueq_Aq_B in the six physical atoms. Source files read; full Lake build not reproduced. The inspected snapshot also includes Contradiction.lean (no fixed-modulus congruence obstruction, via the degenerate box (0,3,4)), and the README documents further function-field cuboid results. Its PerfectCuboid README lists IsEulerBrick.five_dvd as an unconditional divisibility theorem for every Euler brick, distinct from perfect-cuboid-only 7 and 19 results."
     },
     {
       "id": "SRC-RFISH",
@@ -184,8 +184,8 @@
       "identifier": "Hexagon PDF 2612.00964v1",
       "url": "https://hexagonmath.org/pdf/2612.00964v1",
       "type": "repository_manuscript",
-      "status": "unverified_future_dated",
-      "notes": "Dated 2026-12-10 in metadata; not an arXiv ID; not peer-reviewed; proof audit incomplete. Archive sweep inspected the Hexagon record and available PDF text. The manuscript claims 32 conics + 60 genus-one curves and a Bombieri-Lang-conditional finiteness consequence; it is labelled primarily AI-generated with no human understanding recorded and no bibliography entries. The extracted text has an unresolved count inconsistency (92 listed curves versus a later reference to 140 curves). Keep unverified; not a source for an adopted theorem yet."
+      "status": "unverified_ai_derived_manuscript",
+      "notes": "Hexagon manuscript 2612.00964v1, dated 2026-12-10, not an arXiv ID and not peer-reviewed. Full accessible PDF text was checked. Theorem 2 lists 92 curves on Sbar: 32 conics + 12 genus-one curves in b_k=0 + 48 genus-one curves in a_j=±a_k or a_j=±ic; hence 32+60=92. Adding 48 exceptional curves on the resolution S gives the 140 curves in G. There is no count inconsistency; the prior repository note confused the 92 curves on Sbar with 140 on S. The PDF does contain a bibliography, contrary to the earlier note. It is explicitly labelled primarily AI-generated and no parts understood by a human; the proof has not been independently audited. Keep all theorem and Bombieri–Lang-conditional finiteness claims unverified, not adopted."
     },
     {
       "id": "SRC-AMRAL-P2Q-ORBIT",
@@ -695,7 +695,7 @@
       "url": "https://arxiv.org/abs/1303.6495",
       "type": "peer_reviewed_article_and_preprint",
       "status": "modular_parametrization_of_cuboid_surface",
-      "notes": "Parametrizes the projective box/cuboid surface by theta functions and identifies it as a modular surface, with a model over Q(i). This is directly about the full seven-coordinate surface; a key bridge between Stoll–Testa's geometry and modular/automorphic methods."
+      "notes": "Primary arXiv manuscript read. Gives a theta-function parametrization of the full projective box/cuboid surface, identifying it over Q(i) with a modular surface: quotient of a product of two level-8 modular curves by a diagonal level-4 subgroup of order 8. Also describes a Kummer quotient and a moduli interpretation using pairs of elliptic curves with level-4 structures and compatible isomorphisms of 8-torsion. Complements Stoll–Testa's explicit X(8) product quotient and Picard/Galois analysis; this is global surface geometry, not a master-tuple fibre theorem."
     },
     {
       "id": "SRC-POCKLINGTON",
@@ -875,7 +875,7 @@
       "url": "https://arxiv.org/abs/1912.08908",
       "type": "peer_reviewed_article",
       "status": "published_theorem",
-      "notes": "For the full perfect-cuboid surface, rational curves apart from known ones must pass through at least seven nodes spanning the ambient P6; genus-one curves pass through at least two nodes. A direct geometric filter for proposed low-genus curves."
+      "notes": "Primary paper read. For the full projective cuboid surface, symmetric differentials show any rational curve other than the known conics passes through at least seven singularities, and genus-one curves pass through at least two. This is a geometric filter, not a rational-point classification or cuboid nonexistence theorem. Stoll–Testa later improve the genus-one intersection bound to four exceptional curves."
     },
     {
       "id": "SRC-GFU20",
@@ -885,7 +885,7 @@
       "url": "https://arxiv.org/abs/1804.07671",
       "type": "peer_reviewed_article",
       "status": "published_theorem",
-      "notes": "Explicit Vojta/symmetric-differential method for singular surfaces including the full cuboid surface; genus-at-most-one curves must contain at least two singularities, with stronger rational-curve multiplicity bounds."
+      "notes": "Peer-reviewed symmetric-differential/Vojta method for singular surfaces, including the full cuboid surface. As summarized and compared in Stoll–Testa and Bruin–Thomas–Várilly-Alvarado, genus-at-most-one curves meet at least two singularities, with stronger multiplicity bounds for rational curves. Geometric constraints only; Stoll–Testa later improve the genus-one exceptional-divisor intersection lower bound to four."
     },
     {
       "id": "SRC-BREMNER88",
@@ -995,6 +995,16 @@
       "type": "preprint",
       "status": "exact_symmetric_factor_identities",
       "notes": "Primary-source reading: S3 acts by permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants yield exact factor equations, including two quadratic relations and a cubic relation. Motivates S3-equivariant orbit of the M-22 six-observation atom decoder. Does not itself imply M-25 or E1."
+    },
+    {
+      "id": "SRC-BEAUVILLE17",
+      "author": "Arnaud Beauville",
+      "title": "A tale of two surfaces",
+      "identifier": "arXiv:1303.1910 (2013)",
+      "url": "https://arxiv.org/abs/1303.1910",
+      "type": "preprint",
+      "status": "geometric_modular_and_schoen_surface_connection",
+      "notes": "Primary arXiv text read. Relates the cuboid surface to the Schoen surface via a surface X with q=4, p_g=7 whose canonical map is 2-to-1 onto the four-quadric surface with 48 nodes. For the cuboid example X=(C×C')/(Z/2)^2, where C,C' are genus-five curves with free (Z/2)^2 actions; each genus-five curve is an étale (Z/2)^2 cover of a genus-two curve determined by a Lagrangian subgroup of its Jacobian's 2-torsion. The cuboid genus-five curve is the same modular X(8) model used by Stoll–Testa. This is geometric prior art, not an arithmetic exclusion."
     }
   ]
 }
