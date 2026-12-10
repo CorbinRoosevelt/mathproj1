@@ -118,6 +118,31 @@ The new identity has two precise effects.
 1. **All-three-odd, \(O\)-target:** the first Kummer condition forces \([N]=1\). Since \(N\) is positive squarefree, \(N=1\). But \(E_1:y^2=x^3-x\) has rank zero (equivalently, 1 is not a congruent number), contradicting the rank-at-least-two theorem for a positive cuboid configuration. This is an independent, shorter geometric explanation of the already-recorded all-odd \(O\)-branch exclusion; it does not extend that exclusion to other parity patterns.
 2. **All-three-odd, \(T\)-target:** the first Kummer condition is automatic for every hypothetical cuboid. The only nontrivial Kummer square-class condition in this branch is that \(\prod_i(1-t_i)\) be a square. This prevents us from treating the product-\(t_i\) condition as an additional independent descent obstruction.
 
+There is a direct physical-length reformulation of this remaining condition. For any right triangle \(U^2+V^2=H^2\),
+\[
+1-\frac{U}{H+V}=\frac{2V}{H+U+V}.
+\]
+Applying this to the three derived triangles gives
+\[
+\prod_{i=1}^3(1-t_i)
+=\frac{8A^2B^2C^2}{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
+\]
+Hence the all-three-odd T-target condition is equivalent to
+\[
+\boxed{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2}
+\]
+for some integer \(s\): the product on the left is an integer and a rational square integer is an integer square.
+
+Equivalently, choose primitive Euclid parameters \((m_i,n_i)\) for each derived triangle after dividing by \(K_i\), ordering the legs so the odd leg is \(m_i^2-n_i^2\) and the even leg is \(2m_in_i\). In either orientation,
+\[
+H_i+U_i+V_i=2m_i(m_i+n_i)K_i.
+\]
+Thus the denominator product above is \(8K_AK_BK_C\prod_i m_i(m_i+n_i)\). Since \(K_AK_BK_C\) is a square, the remaining Kummer condition is equivalently
+\[
+\boxed{\prod_{i=1}^3m_i(m_i+n_i)\text{ is a square}.}
+\]
+This is a sharper target for the next gcd-support analysis: determine the cross-triangle gcds among the six Euclid factors \(m_i,m_i+n_i\). No pairwise-coprimality claim across different triangles is made here.
+
 More generally, because the total product has class \([N]\), any Kummer condition on a selected subset \(I\) can be rewritten as a condition on its complementary subset:
 \[
 \left[\prod_{i\in I}t_i\right]=1
