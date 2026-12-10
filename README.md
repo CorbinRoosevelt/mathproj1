@@ -142,3 +142,8 @@ M-40 identifies the nested Gaussian normalizations with the three physical cuboi
 ### Primary-source E1/Gaussian valuation audit (2026-12-10)
 
 The direct arXiv HTML re-read corrects the Peschmann E1 record: the universal exponent-one blocker and normalized E1 statements remain conjectural; every odd blocker must lie in the equal-valuation cancellation case for the two real coordinates of the Gaussian norm. The audit crosslinks this with M-04, M-32, M-38–M-40 and separates physical atom primes from parameter-coprime blockers. See [primary-source audit](LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md).
+
+
+### Gaussian gcd / signed master-channel crosswalk (M-41)
+
+Exact Gaussian gcd channel factorization: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. Peschmann's two disjoint Gaussian gcds are precisely (d_{+-}d_{-+}) and (d_{++}d_{--}); this identifies the q_A torsion sign with the Gaussian channel and shows q_A primes cannot be exponent-one/outside-parameter blockers. The bounded exact audit is gaussian_gcd_signed_channel_audit.py.
