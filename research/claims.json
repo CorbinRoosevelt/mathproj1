@@ -733,7 +733,8 @@
         "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
         "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
         "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
-        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+        "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-PES-E1",
@@ -781,7 +782,7 @@
       ],
       "literature_assessment": {
         "novelty": "partly_known; potentially_new_crosswalk",
-        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques. Sharipov's 2012 four-parameter degree-12 characteristic equation and first/second/third irreducibility conjectures are further parameter-reduction prior art (the auxiliary parameters are not physical lengths, and the irreducibility statements remain conjectural). de Grey–Gibbs–Helm (2024) classify near-cuboids by the squarefree parts of the seven squared distances; SFP stratification is therefore prior art. AMRAL's 2026 self-hosted preprint uses Gaussian prime representations of g² and even-leg state support; its status is provisional and it does not show the six physical gcd atoms.",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques. Sharipov's 2012 four-parameter degree-12 characteristic equation and first/second/third irreducibility conjectures are further parameter-reduction prior art (the auxiliary parameters are not physical lengths, and the irreducibility statements remain conjectural). de Grey–Gibbs–Helm (2024) classify near-cuboids by the squarefree parts of the seven squared distances; SFP stratification is therefore prior art. AMRAL's 2026 self-hosted preprint uses Gaussian prime representations of g² and even-leg state support; its status is provisional and it does not show the six physical gcd atoms. Korec (1992) additionally proves every prime divisor of the primitive body diagonal is 1 mod 4, gives Gaussian-integer factor allocation for the face hypotenuse representations, and proves the body diagonal is neither a prime power nor a product of two primes. Therefore split-prime support and Gaussian allocation are expressly prior art; only the finer six-physical-atom support and exact coordinate pullback remain candidate refinements.",
         "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
         "confidence": "medium",
         "caveats": [
@@ -790,7 +791,8 @@
           "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct.",
           "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback.",
           "Do not claim Euclid-pair parameterization, derived pairwise-product cuboids, generic p-adic valuation casework, or modular sign selection as new; Korec's variables are auxiliary least-edge parameters, not the six physical gcd atoms.",
-          "Do not claim squarefree-part stratification, S3 parameter reduction, or generic Gaussian factor support as new; only the exact physical atom-local support refinement may remain candidate-new."
+          "Do not claim squarefree-part stratification, S3 parameter reduction, or generic Gaussian factor support as new; only the exact physical atom-local support refinement may remain candidate-new.",
+          "Korec 1992 establishes Gaussian prime allocation and body-diagonal split-prime support; these broad mechanisms are not novel."
         ]
       }
     },
@@ -811,7 +813,8 @@
         "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
         "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
         "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-        "ATOM_VISIBILITY_MATRIX_2026-12-09.md"
+        "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
+        "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-YACHI",
@@ -848,7 +851,7 @@
       ],
       "literature_assessment": {
         "novelty": "mostly_known; branch_refinements_potentially_new",
-        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements. Korec 1983 develops a detailed local p-adic sieve on auxiliary parameters (a,b,c,d,v), including valuation restrictions for primes 3 mod 4 and congruence lifting/sign alternatives; van Luijk 2000 also studies an elliptic fibration and Mordell–Weil group on the face-cuboid K3 quotient. These predate the repository's branch-specific valuation and elliptic-geometric packaging. de Grey–Gibbs–Helm (2024) give elliptic curves EF1–EF4/EI1–EI4 whose rank-zero conditions exclude specified Pythagorean face and internal-rectangle aspect ratios, and explain torsion-induced transformations between cousin F-BPCs. AMRAL's 2026 self-hosted preprint reports Gaussian conjugate-state orbits and a 2-adic valuation gate in the g=p²q body-diagonal case (22 orbits remain open; internal recomputation, not peer-reviewed).",
+        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements. Korec 1983 develops a detailed local p-adic sieve on auxiliary parameters (a,b,c,d,v), including valuation restrictions for primes 3 mod 4 and congruence lifting/sign alternatives; van Luijk 2000 also studies an elliptic fibration and Mordell–Weil group on the face-cuboid K3 quotient. These predate the repository's branch-specific valuation and elliptic-geometric packaging. de Grey–Gibbs–Helm (2024) give elliptic curves EF1–EF4/EI1–EI4 whose rank-zero conditions exclude specified Pythagorean face and internal-rectangle aspect ratios, and explain torsion-induced transformations between cousin F-BPCs. AMRAL's 2026 self-hosted preprint reports Gaussian conjugate-state orbits and a 2-adic valuation gate in the g=p²q body-diagonal case (22 orbits remain open; internal recomputation, not peer-reviewed). MacLeod (2015) constructs classical rational cuboids from three Euclid parameters via an elliptic curve and studies common square-difference extensions via a second elliptic curve. These generic elliptic constructions are prior art, but they do not establish the atom-indexed rank-two Kummer-T branch.",
         "connection": "The broad congruent-number connection and rank condition are prior art. The atom-resolved gcd classes, quarter-character orientation, opposite-edge squareclass quotient, and translation into the all-odd rank-two Kummer-T branch are more specific interfaces; possible novelty only at this refinement level.",
         "confidence": "high for prior art; medium for refined interface",
         "caveats": [
@@ -856,7 +859,8 @@
           "Product(1-t_i) square is an equivalent reformulation, not an independent obstruction.",
           "No result beyond the stated rank-two T branch.",
           "The novelty cannot be generic use of p-adic valuations, local sign congruences, elliptic fibrations, or Mordell–Weil groups; it would have to be the exact physical-atom-to-torsion-T branch correspondence.",
-          "Elliptic rank filters, torsion-organized near-cuboid families, and Gaussian conjugation/2-adic gates are prior art in nearby settings; the possible new step is the exact physical-atom-indexed torsion-T branch correspondence."
+          "Elliptic rank filters, torsion-organized near-cuboid families, and Gaussian conjugation/2-adic gates are prior art in nearby settings; the possible new step is the exact physical-atom-indexed torsion-T branch correspondence.",
+          "Do not claim elliptic-curve parameterization of rational cuboids or common square-difference conditions as new; MacLeod 2015 supplies explicit constructions."
         ]
       }
     },
@@ -876,7 +880,8 @@
         "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
         "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
         "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
-        "minimal_atom_reconstruction_audit.py"
+        "minimal_atom_reconstruction_audit.py",
+        "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-YACHI",
@@ -1036,7 +1041,8 @@
         "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
         "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
         "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
-        "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md"
+        "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
+        "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-PES-E1",
@@ -1078,14 +1084,15 @@
       ],
       "literature_assessment": {
         "novelty": "core_E1_known; atom_to_E1_orientation_crosswalk_candidate_new",
-        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification. Leech's Euclid-pair framework and Korec's local valuation/sign-residue sieve are further classical antecedents for the cuboid parameter and local arithmetic layers, but do not give the Peschmann Gaussian E1 gcd decomposition or the physical q_A/q_B/q_C orientation map. AMRAL's 2026 self-hosted body-diagonal preprint (provisional, not externally peer-reviewed) explicitly uses Gaussian-prime conjugation to exchange two pairs of even-leg states in the g=p²q case, organizes 105 relations into 57 conjugation orbits, and reports a 2-adic valuation gate closing 20 additional orbits. This is prior art for broad Gaussian orientation/conjugation and local 2-adic gating in cuboid hypotenuse representations, though it does not supply the physical q_A/q_B/q_C-to-E1 map.",
+        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification. Leech's Euclid-pair framework and Korec's local valuation/sign-residue sieve are further classical antecedents for the cuboid parameter and local arithmetic layers, but do not give the Peschmann Gaussian E1 gcd decomposition or the physical q_A/q_B/q_C orientation map. AMRAL's 2026 self-hosted body-diagonal preprint (provisional, not externally peer-reviewed) explicitly uses Gaussian-prime conjugation to exchange two pairs of even-leg states in the g=p²q case, organizes 105 relations into 57 conjugation orbits, and reports a 2-adic valuation gate closing 20 additional orbits. This is prior art for broad Gaussian orientation/conjugation and local 2-adic gating in cuboid hypotenuse representations, though it does not supply the physical q_A/q_B/q_C-to-E1 map. Korec 1992 is explicit prior art for Gaussian factor allocation, conjugate-prime partitioning, and cross-face compatibility of representations; MacLeod 2015 supplies separate elliptic curves for the classical cuboid and common square-difference problem. The novelty boundary must be limited to the exact physical q_A/q_B/q_C and master-coordinate pullback into the already-known E1 common-content/residual factors.",
         "connection": "The candidate new step is H=gcd(R,L)=q_Bq_C, the q_B/q_C prime-power composition orientation via Lemma 10, and the q_A/ordinary g-prime torsion-sign selector for the exclusive R0/L0 side. This physical-atom/torsion-to-E1 interface was not found in the primary sources read. Residual R-versus-L cancellation remains open.",
         "confidence": "medium",
         "caveats": [
           "Do not claim f1, g0 extraction, signed channels, or E1 as new.",
           "Credit Wongpradit–Sangwisut for the selector lemma; repository work is the prime-power/cuboid substitution.",
           "Do not turn Peschmann's finite checks into a universal theorem.",
-          "Do not claim Gaussian-prime conjugation/orientation or a generic 2-adic valuation gate as new. AMRAL's result is a self-hosted version-0.1 preprint with internal AI-assisted recomputation and 22 open orbits; treat it as provisional."
+          "Do not claim Gaussian-prime conjugation/orientation or a generic 2-adic valuation gate as new. AMRAL's result is a self-hosted version-0.1 preprint with internal AI-assisted recomputation and 22 open orbits; treat it as provisional.",
+          "Gaussian prime allocation/orientation and elliptic common-square-difference constructions are not new in general; Korec 1992 and MacLeod 2015 predate the proposed physical-atom-to-E1 map."
         ]
       }
     },
