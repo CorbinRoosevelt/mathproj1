@@ -188,3 +188,7 @@ The table is a composition of M-31, M-49/M-50, M-53, and M-79. It does not say t
 ## Three-triangle torsion star-code crosslink
 
 `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` extends the first-triangle M-82 leg/index dictionary to all three primitive matching triangles. For p|N in the all-odd rank-two T branch, the unique nonunit t_i determines one p-divisible leg in each triangle; the three positions form the A-, B-, C-, or D-star of the physical K4. The t2 and t3 patterns are fixed B/C stars; t1 splits into A/D stars according to the q_A valuation leader. The q_B/q_C rows rely on M-82's exact equality d=v_p(q_i). This is a cross-family corollary, not an additional obstruction.
+
+## Weighted valuation decoder crosslink (M-83)
+
+The matching normalizers yield not just a binary incidence matrix but exact p-adic leg weights. On a two-vertex support edge, the unique sum-leg among the three legs incident to the valuation leader identifies that physical matching edge; the two remaining weights are the endpoint gap. The weighted star therefore refines the rank-two normalizer parity system without adding a new binary row. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
