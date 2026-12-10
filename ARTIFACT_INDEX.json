@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "4728aaf7aea528e1ab8596f03fd6a0b221b248c3",
+  "snapshot_commit": "57a5fb5ea5c37f41ee653ecba1b77d1745dbe8ee",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 72,
+  "count": 74,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -59,6 +59,13 @@
       "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
       "size_bytes": 2680,
       "kind": "python_source"
+    },
+    {
+      "path": "audit_m_theorem_consolidation.py",
+      "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
+      "size_bytes": 3952,
+      "kind": "verification_script",
+      "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
     },
     {
       "path": "brahmagupta_e1_gcd_square_split_audit.py",
@@ -162,6 +169,18 @@
       "blob_sha": "f74ebf957425c2c079d413293f1e39a38cc8878a",
       "size_bytes": 379,
       "kind": "build_config"
+    },
+    {
+      "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
+      "blob_sha": "97391ab5a8a24bda8e8d230191176795a17444c0",
+      "size_bytes": 18220,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
+      "blob_sha": "a971cbd2bb763c3d4c6453de7d07876280df7704",
+      "size_bytes": 22723,
+      "kind": "research_note"
     },
     {
       "path": "local_2selmer_experiment.py",
@@ -433,13 +452,6 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
-    },
-    {
-      "path": "audit_m_theorem_consolidation.py",
-      "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
-      "size_bytes": 3952,
-      "kind": "verification_script",
-      "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
     }
   ]
 }
