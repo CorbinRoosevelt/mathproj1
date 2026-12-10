@@ -435,3 +435,5 @@ M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Right
 ## Five-factor Kummer gluing
 - `FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md` — M-91; exact affine relation of the fifth E_B Kummer vector to the four earlier quotient vectors and persistence of the common all-six twist.
 - `five_factor_kummer_glue_audit.py` — 15x6 rank/kernel audit and exhaustive 512-input affine identity check.
+
+M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum-edge states; the full four-quotient map remains injective on those states.
