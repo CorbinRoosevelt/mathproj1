@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "be5da206c058a8de9bd78bb30e7298c454cde52a",
+  "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 119,
   "artifacts": [
@@ -78,8 +78,8 @@
       "path": "BRANCH_REFRESH_AUDIT_2026-12-10.md",
       "kind": "research_note",
       "description": "Five-branch scope, snapshot, integrity and crosslink audit.",
-      "blob_sha": "b76e21a303a7c5e951d3be5dfb1b4710e2a7652f",
-      "size_bytes": 6849
+      "blob_sha": "75baf1516ad73f8de1ffc54ffbad49c192b6663d",
+      "size_bytes": 6895
     },
     {
       "path": "certify_lvalues_ball.py",
