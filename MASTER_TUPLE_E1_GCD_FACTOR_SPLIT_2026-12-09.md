@@ -210,3 +210,13 @@ If the master norm and f1 are both squares, the normalized master Gaussian integ
 ## M-40 physical meaning of the E1 cross-factor
 
 In the physical master-tuple coordinates (E=W_1U_2/g), (C=U_1V_2/g), the cross-gcd (c=gcd(W_1,V_2)) is exactly (q_C=gcd(E,C)). Equivalently (g_0=gcd(W_1U_2,U_1V_2)=gq_C). See `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
+
+
+## Gaussian gcd channel completion (M-41)
+
+The signed factors of g split exactly into Peschmann's two Gaussian gcds:
+\[
+\gcd(am+bn,an+bm)=d_{+-}d_{-+},\qquad
+\gcd(am-bn,an-bm)=d_{++}d_{--}.
+\]
+The proof and q_A torsion-character consequence are recorded in GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. This refines the prior disjoint-support comparison: the two Gaussian gcds are complementary two-channel bundles, and their label is exactly the M-38 q_A sign character.
