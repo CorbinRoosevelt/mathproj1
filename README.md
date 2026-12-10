@@ -214,3 +214,6 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 ## Deep classical literature review (2026-12-10)
 - [Deep review: Leech, Bremner, van Luijk, Korec](LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md) — Leech's Euclid-pair and derived-cuboid framework; Bremner's quartic Euler-brick surface and elliptic pencils; van Luijk's full perfect-cuboid surface and separate face-cuboid K3 quotient; Korec's p-adic least-edge sieve and the 1984 sequel's formula-error caveat.
+
+## Further literature review (2026-12-10)
+- [Sharipov–Ramsden, de Grey–Gibbs–Helm, and AMRAL follow-up review](LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md) — S3/multisymmetric factor equations and inverse reconstruction; squarefree-part/BPC and elliptic-rank aspect-ratio methods; provisional 2026 Gaussian body-diagonal orbit work and its 22 open (p^2q) orbits.
