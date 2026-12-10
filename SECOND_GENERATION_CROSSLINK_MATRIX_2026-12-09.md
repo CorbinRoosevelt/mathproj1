@@ -247,7 +247,7 @@ research/claims.json is the claim authority; research/CLAIM_LEDGER.md is its hum
 
 ## 11. File-by-file topic routing for the indexed snapshot
 
-This routing list makes the 125-path inventory navigable. Files are grouped by the mathematical question they serve; scripts and data are colocated with their theorem/audit target.
+This routing list makes the 126-path inventory navigable. Files are grouped by the mathematical question they serve; scripts and data are colocated with their theorem/audit target.
 
 ### Governance, provenance, and ledgers
 README.md, RESEARCH_ARCHITECTURE.md, RESEARCH_PROTOCOL.md, RESEARCH_HANDOFF_2026-12-09.md, DIRECTION_REVIEW_2026-12-09.md;
