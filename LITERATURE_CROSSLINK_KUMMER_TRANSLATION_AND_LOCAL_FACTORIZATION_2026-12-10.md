@@ -44,7 +44,7 @@ The divisor identity is
 where T_1=(-A,0), T_2=(2,0), T_3=(-2,0) are the rational 2-torsion points. Translation defines a square-class character
 \[
 \chi_f(T)=\left[\frac{f(\,\cdot+T\,)}{f(\cdot)}\right]
-\in \mathbb Q(A)(E_A)^*/\mathbb Q(A)(E_A)^{*2}.
+\in \mathbb Q(s)(E_A)^*/\mathbb Q(s)(E_A)^{*2}.
 \]
 Peschmann proves
 \[
