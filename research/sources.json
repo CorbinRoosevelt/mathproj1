@@ -1385,6 +1385,16 @@
       "type": "peer_reviewed_article",
       "status": "adjacent_general_square_sum_construction",
       "notes": "Full primary PDF inspected 2026-12-10. Gives systematic constructive methods and tables for positive integer solutions where n squares have the property that every n−1 sum is a square, for n≤8. The n=3 setting includes Euler-brick-type pairwise square sums, but does not impose the additional body-diagonal square condition of a perfect cuboid. Treat as adjacent general square-sum construction, not a perfect-cuboid obstruction."
+    },
+    {
+      "id": "SRC-HAST-2COVER-2022",
+      "author": "Daniel R. Hast",
+      "title": "Explicit Two-Cover Descent for Genus 2 Curves",
+      "identifier": "arXiv:2009.10313v4 (2022)",
+      "url": "https://arxiv.org/abs/2009.10313",
+      "type": "primary_method_preprint",
+      "status": "primary_text_read",
+      "notes": "Full primary PDF read 2026-12-10 through the twisted Kummer construction, genus-five quotient, divisor pullback, genus-one map, Jacobian isogeny, and computational results. For a genus-two sextic with a rational Weierstrass point, constructs genus-five curves Z_delta as hyperplane sections of twisted desingularized Kummer surfaces, arising from quotients of 16-covers. Theorem 4.4 proves Jac(Z_delta) is isogenous to a restriction of scalars of a genus-one Jacobian over the degree-five etale algebra. Remark 4.2 gives explicit divisor pullbacks of Weierstrass divisors as div(ev_beta^2/phi_z). Elliptic Chabauty applies when the genus-one rank over the degree-five field is below its degree. Dataset success is 1,045/7,692; computational conclusions depend on GRH for MW computations in general and the paper notes p-adic precision caveats. This is a method source, not a cuboid result. Its genus-five curves are distinct from Cipollini's master-fibre curve and Stoll-Testa's X(8) curve; no map to the repository's physical atom or Kummer coordinates is established."
     }
   ]
 }
