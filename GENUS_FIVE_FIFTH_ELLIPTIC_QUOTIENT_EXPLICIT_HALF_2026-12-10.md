@@ -256,3 +256,11 @@ The two residue classes separate the quadratic fields:
 - \(p\equiv7\pmod8\): \(p\) splits in \(\mathbb Q(\sqrt2)\) but is inert in \(\mathbb Q(i)\).
 
 This gives a precise boundary for coupling the exceptional fifth-half parity to the six-Gaussian split-prime generator: only the \(1\bmod8\) part is in its split-Gaussian domain. The \(7\bmod8\) part is a genuine inert-Gaussian channel and cannot be assigned a \(\pi/\bar\pi\) orientation bit. No claim is made that such a prime divides \(N\), or that it is globally realized by a cuboid. The statement is only about primes dividing the exceptional parameter \(V^2-U^2\).
+
+
+## 9. Crosslinks to the local-prime and Gaussian layers
+
+- M-28's six unweighted sum/difference identities provide the comparison channel; the new weighted triple has two square-product pairs and the exceptional \(V^2-U^2\) pair.
+- M-85/M-86 locate the exact Euclid factors \(m_i,n_i,m_i\pm n_i\) on the three matching triangles. The new exceptional factor \(V^2-U^2=(V-U)(V+U)\) is a different parameter layer and must not be conflated with those half-angle factors.
+- The six-Gaussian generator and M-87 torsion-orientation note apply only to split primes in \(\mathbb Q(i)\). The \(7\bmod8\) part of the exceptional channel is inert in \(\mathbb Q(i)\), so it requires a separate local treatment.
+- M-89's Hadamard table isolates the triple-character genus-two quotient from the six weight-one/weight-two Kummer sums; M-90 supplies the missing complementary elliptic half and its weighted Kummer input.
