@@ -134,3 +134,8 @@ No research note has been deleted in this cleanup. This preserves provenance and
 - `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — local valuation analysis and Markov-Hurwitz/hyperbola form; §10 adds the physical denominator and Euclid-factor identity.
 
 - `SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md` — primary-source second pass covering Spohn–Chein–Lagrange derived-cuboid results, classical tables, Colman/Luca parameterizations, the modular box surface, and K3/Kummer/elliptic method references.
+
+
+## Repository architecture and preservation
+- `RESEARCH_ARCHITECTURE.md` — canonical conceptual map of mathematical objects and cross-cutting interfaces; defines the four databases (sources, claims, artifacts, files), evidence labels, preservation protocol, and safe migration policy. Existing root files are deliberately not moved.
+- `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` — additional literature on Paulsen–West congruent-number/Heron-angle condition, Tou rational-cuboid parameterizations, and adjacent parallelepiped/almost-cuboid literature.
