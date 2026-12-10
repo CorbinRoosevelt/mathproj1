@@ -30,7 +30,6 @@ def check(a,b,m,n):
     G = T//g
     assert T % g == 0
     D2 = E*E+C*C
-    D = isqrt(D2)
     f1 = (W1*U2)**2+(U1*V2)**2
     assert f1 == g*g*D2
 
@@ -47,16 +46,18 @@ def check(a,b,m,n):
     assert gcd(B//e,C//e) == 1
     assert (B//e)**2+(C//e)**2 == (G//e)**2
     assert gcd(E//qC,C//qC) == 1
-    assert (E//qC)**2+(C//qC)**2 == (D//qC)**2
+    e1_norm = (E//qC)**2+(C//qC)**2
+    assert e1_norm == D2//(qC*qC) and D2 % (qC*qC) == 0
     assert gcd(A//qA,G//qA) == 1
-    assert (A//qA)**2+(G//qA)**2 == (D//qA)**2
+    third_norm = (A//qA)**2+(G//qA)**2
+    assert third_norm == D2//(qA*qA) and D2 % (qA*qA) == 0
     assert gcd(e,qC) == gcd(e,qA) == gcd(qC,qA) == 1
 
     print(f"({a},{b};{m},{n}): g={g}, (A,B,C,E,G)={(A,B,C,E,G)}")
     print(f"  D^2={D2}; e,qC,qA={(e,qC,qA)}")
     print(f"  d,g0,h={(d,g0,h)} = g*(e,qC,qA)")
-    print(f"  primitive triples: {(B//e,C//e,G//e)}, "
-          f"{(E//qC,C//qC,D//qC)}, {(A//qA,G//qA,D//qA)}")
+    print(f"  primitive triangle norms: {(B//e)**2+(C//e)**2}, "
+          f"{e1_norm}, {third_norm}; first is square by M=□")
 
 
 def main():
