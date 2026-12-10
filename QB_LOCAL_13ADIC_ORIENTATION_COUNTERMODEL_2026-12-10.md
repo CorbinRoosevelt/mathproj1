@@ -144,7 +144,36 @@ This closes the local master-coordinate gap. The remaining gap is global: the lo
 
 No global obstruction, construction, or absolute novelty claim is made.
 
-## 6. Crosslinks
+## 6. Symmetric q_C model
+
+Interchange the two Euclid pairs, equivalently exchange the physical labels
+\[
+B\longleftrightarrow C,\qquad E\longleftrightarrow F,
+\]
+while fixing \(A,G,D\). The resulting exact \(\mathbb Z_{13}\)-point has
+\[
+A=1,\quad C=13,\quad B=C_0,\quad E=52,\quad F=E_0,
+\]
+where \(C_0^2=2703,\ C_0\equiv5\pmod {13}\), and
+\(E_0^2=170,\ E_0\equiv1\pmod {13}\); \(G,D\) are the same Hensel roots as above. It has q_C-type support:
+\[
+v_{13}(C)=v_{13}(E)=v_{13}(D)=1,
+\]
+and \(A,B,F,G\) are units. Its torsion sign is
+\[
+\rho_3=(F/A)(G/B)\equiv1,
+\]
+while
+\[
+\theta_C=(E/13)/(C/13)\equiv4,\qquad K/T=A/G\equiv8.
+\]
+Hence
+\[
+\lambda_{13}=\rho_3\theta_C(K/T)\equiv6\pmod {13}.
+\]
+The master lift is obtained by exchanging \((a,b,t_1)\) and \((m,n,t_2)\) in Section 5. Thus the same local separation occurs on both common-content atoms q_B and q_C.
+
+## 7. Crosslinks
 
 - M-51: QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md.
 - M-50: SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
