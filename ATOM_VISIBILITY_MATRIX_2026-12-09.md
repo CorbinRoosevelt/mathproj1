@@ -204,3 +204,8 @@ The F2 visibility/reconstruction matrices recover atom *parities*, not valuation
 ## Diagonal-atom/index completion (M-25, 2026-12-10)
 
 For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
+
+
+## A second K4 incidence layer from genus-five halves (M-27)
+
+The original six-atom K4 is now paired with a second K4 on ({B,E,G,D}): its six edge labels are the positive sums (B+E,B+G,B+D,E+G,E+D,G+D). The three pairwise elliptic half-point Kummer vectors are the three triangle pair-products in this second graph. No incidence map between the two K4 edge sets is known yet. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
