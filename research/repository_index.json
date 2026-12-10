@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2455a3598a230c69c7396005b3e5d49d1760bed7",
+  "snapshot_commit": "21e7491ff009103faabb27cb3abf21614afa84c8",
   "count": 126,
   "entries": [
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "2455a3598a230c69c7396005b3e5d49d1760bed7",
-      "size_bytes": 35513,
+      "blob_sha": "4e53344c50bde529d6e2a8e17a49022980efda20",
+      "size_bytes": 35720,
       "category": "research_note"
     },
     {
@@ -575,7 +575,7 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "cbaf1f34d8fcbd416f4e345c62904b44aa30d620",
+      "blob_sha": "4c1bd0f36c8867f6ef0a0ebde50be71ef0d4790c",
       "size_bytes": 27066,
       "category": "research_note"
     },
