@@ -38,7 +38,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 101 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+- `research/sources.json` — 106 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
 
 ## Primary global arithmetic routes
 
@@ -216,4 +216,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Literature refresh (2026-12-10)
 - `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — newly added detailed literature crosswalk and source-quality audit.
+- New source records in `research/sources.json`: Uludağ (2004), Holzapfel–Petkova (2013), Bakker–Tsimerman (2018), Kani (2014 conference abstract), and the Sato computational companion repository. Primary-source status and reproduction limits are recorded per source.
 - `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — corrected Sato 92/140 count reconciliation and added the modular/Beauville literature cluster.
