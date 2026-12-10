@@ -80,7 +80,25 @@ Then \(s_0\) is an integer and
 \[
 \boxed{\gcd(h_0,s_0)=1.}
 \]
-Do **not** infer \(\gcd(s_0,m)=1\): in the one-coordinate equal-valuation case \(v_p(\kappa)=v_p(m)\), the equation permits \(v_p(s)>v_p(h)\).
+
+There is a useful exact refinement at a one-coordinate prime. Let \(a=v_p(m)>0\), \(b=v_p(\kappa)\). Since \(Q\) is a p-adic unit,
+\[
+v_p(s)=
+\begin{cases}
+b,&b<a,\\
+a,&b>a,\\
+a+\frac12v_p(r^2+k),&b=a.
+\end{cases}
+\]
+In the last case \(r,k\) are p-adic units and \(h^2(r^2+k)=s^2Q\) forces \(v_p(r^2+k)\) to be even. Thus
+\[
+v_p(s_0)=
+\begin{cases}
+0,&b\ne a,\\
+\frac12v_p(r^2+k),&b=a.
+\end{cases}
+\]
+This identifies exactly where \(s_0\) can still have support on \(m\): only at one-coordinate primes with equal valuations \(v_p(\kappa)=v_p(m)\). Do not infer \(\gcd(s_0,m)=1\).
 
 The correct normalized system is
 \[
