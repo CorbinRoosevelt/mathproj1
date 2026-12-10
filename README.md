@@ -210,3 +210,7 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 ## Expanded classical and computational literature sweep (2026-12-10)
 - [Expanded literature keyword sweep](LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md) — primary-text review of de Grey–Gibbs–Helm (plinths, BPCs, SFP and elliptic rank-zero aspect-ratio exclusions), Korec and Roberts (Gaussian factor allocation, split-prime diagonal restrictions, and edge divisibility), Plick (modulo-125 constraint), Colman/Spohn/Chein (Euler-brick and derived-family parametrizations), MacLeod (almost-cuboid elliptic descent), Top–Yui (cuboid surface and semi-perfect K3/Kummer variants), and Bremner (perfect cuboids over number fields). Also records bibliographic-only leads and explicit novelty limits.
+
+
+## Deep classical literature review (2026-12-10)
+- [Deep review: Leech, Bremner, van Luijk, Korec](LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md) — Leech's Euclid-pair and derived-cuboid framework; Bremner's quartic Euler-brick surface and elliptic pencils; van Luijk's full perfect-cuboid surface and separate face-cuboid K3 quotient; Korec's p-adic least-edge sieve and the 1984 sequel's formula-error caveat.
