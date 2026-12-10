@@ -306,6 +306,46 @@
       "type": "peer_reviewed_article_and_preprint",
       "status": "foundational_reduction",
       "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks."
+    },
+    {
+      "id": "SRC-KOREC-92",
+      "author": "Ivan Korec",
+      "title": "Lower bounds for perfect rational cuboids",
+      "identifier": "Mathematica Slovaca 42 (1992), 565–582",
+      "url": "https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf",
+      "type": "peer_reviewed_article",
+      "status": "classical_theorem_and_computation",
+      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations."
+    },
+    {
+      "id": "SRC-PLICK",
+      "author": "Thomas A. Plick",
+      "title": "A New Constraint on Perfect Cuboids",
+      "identifier": "INTEGERS 17 (2017), Article A3",
+      "url": "https://math.colgate.edu/~integers/r3/r3.pdf",
+      "type": "peer_reviewed_article",
+      "status": "proved_5_adic_constraint",
+      "notes": "Modulo-125 argument: one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or two are divisible by 5. Hence 5^4 divides the product of all seven lengths, improving the previous 5^3 divisibility."
+    },
+    {
+      "id": "SRC-ROBERTS",
+      "author": "Tim S. Roberts",
+      "title": "Some constraints on the existence of a perfect cuboid",
+      "identifier": "Australian Mathematical Society Gazette 37 (2010), 29–31",
+      "url": "https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf",
+      "type": "peer_reviewed_article",
+      "status": "proved_divisibility_constraints",
+      "notes": "Elementary proofs that a primitive perfect cuboid has an edge divisible by 7 and one divisible by 19, and every prime factor of the space diagonal is 1 mod 4."
+    },
+    {
+      "id": "SRC-MACLEOD",
+      "author": "Allan J. MacLeod",
+      "title": "Computation of perfect almost-cuboids",
+      "identifier": "Glasnik Matematički 48(68) (2013)",
+      "url": "https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf",
+      "type": "peer_reviewed_article",
+      "status": "related_elliptic_curve_method",
+      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints."
     }
   ]
 }
