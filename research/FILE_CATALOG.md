@@ -304,3 +304,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## 13-adic q_B orientation countermodel
 - QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md — M-52; exact Hensel-lifted q_B and q_C local solutions to all six cuboid Pythagorean equations with explicit Z_13 Euclid/master lifts and all six local Gaussian-square conditions, showing the residual orientation factor is not forced to 1 locally.
+
+
+## Gaussian Pythagorean group and prime-orientation literature
+- LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md — primary-source synthesis of Gaussian Pythagorean triple groups and the integer fixed-hypotenuse classification; includes exact split-prime orientation variables, scope distinctions, and the remaining six-triangle shared-side compatibility problem.
