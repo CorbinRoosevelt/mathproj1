@@ -300,3 +300,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## q_B/q_C residual Gaussian orientation
 - QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md — M-51; exact factorization of the q_B/q_C residual Brahmagupta selector into torsion sign, body-triangle Gaussian orientation, and the shared master factor K/T. Records the face-triangle contribution and the unresolved gluing factor.
+
+
+## 13-adic q_B orientation countermodel
+- QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md — M-52; exact Hensel-lifted local solution to all six cuboid Pythagorean equations showing the q_B residual orientation factor is not forced to 1 by shared-D geometry alone.
