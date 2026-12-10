@@ -286,3 +286,8 @@ The left side is an integer, so the rational square root is an integer:
 No pairwise-coprimality assertion between Euclid factors belonging to different triangles is implied. The unresolved task is to determine their cross-triangle prime support and compare it with the six gcd atoms.
 
 This is a translation and sharpening of the already-existing T-target condition \(\prod_i(1-t_i)\in\mathbb Q^{\times2}\); it is not a second independent descent obstruction. Full derivation and literature comparison are in THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md shows [t_1t_2t_3]=[N] is automatic for a cuboid; TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md records the full prime allocation; TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md isolates the special 3-adic pattern; ATOM_VISIBILITY_MATRIX_2026-12-09.md identifies the physical residual atom class but does not yet determine i(p) or the sign of v_p(t_i).
