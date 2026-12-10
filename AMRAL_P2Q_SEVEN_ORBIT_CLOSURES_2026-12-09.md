@@ -115,7 +115,7 @@ give \(5,-1,-5\), respectively. Hence \(|\alpha(E)|=4\).
 
 For \(E'\), \(b'=16\), so the only possible classes are \(\{\pm1\}\). Every real point of \(E'\) has \(X\ge0\), because \(X^2-12X+16>0\) for \(X<0\), making \(X(X^2-12X+16)<0\). Thus the negative class cannot occur and \(|\alpha(E')|=1\).
 
-The standard 2-isogeny rank formula gives (see Dixit–Murty–Pathak, [A Function Related to the Mordell-Weil Rank of Elliptic Curves, §2](https://www.imsc.res.in/~anupdixit/rankproblem.pdf), which states (2^{r+2}=|\operatorname{Im}(\alpha_E)|\,|\operatorname{Im}(\alpha_{E'})|)).
+The standard rank identity for a rational 2-isogeny is \(2^{r+2}=|\operatorname{Im}(\alpha_E)|\,|\operatorname{Im}(\alpha_{E'})|\); see Dixit–Murty–Pathak, [A Function Related to the Mordell-Weil Rank of Elliptic Curves, §2](https://www.imsc.res.in/~anupdixit/rankproblem.pdf). It gives
 \[
 2^{\operatorname{rank}E(\mathbb Q)}
 =\frac{|\alpha(E)|\,|\alpha(E')|}{4}
