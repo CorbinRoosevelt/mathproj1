@@ -207,3 +207,8 @@ The repository-specific result here is the simultaneous six-row exponent generat
 - VALUATION_LEADER_STAR_THEOREM_2026-12-10.md and WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md (M-83)
 - CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md
 - M_THEOREM_CONSOLIDATION_2026-12-10.md
+
+
+## Genus-five B-star crosslink
+
+The genus-five curve uses exactly the three Gaussian rows indexed by v,e,q_B: its square roots are (U/A)(v H_v,e H_e,q_B H_B), with H_v=E/v, H_e=G/e, H_B=D/q_B. Its six Kummer linear forms are the second K4 on {B,E,G,D}. The repeated 3-bit matrix H_3 in the pairwise Kummer map is exactly the linear part of the affine torsion-orientation map O2; both have the common-flip kernel, but their inputs are not identified. See `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md`.
