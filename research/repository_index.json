@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "f88e479d48035e14ebeee34ff7751126247f38e1",
-  "count": 118,
+  "count": 119,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -185,8 +185,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "2ff4966a9fefadece255fe5adc462baad8bfca0a",
-      "size_bytes": 20029,
+      "blob_sha": "8cc2a185bb5b7fad7b422040130c43facab02ab9",
+      "size_bytes": 20597,
       "category": "research_note"
     },
     {
@@ -263,8 +263,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "b2decb2a9d704780b817430f5582437bd0af28c3",
-      "size_bytes": 48321,
+      "blob_sha": "fda9de855cb02a0a5a52e9a07d7da9cdfb6e3d86",
+      "size_bytes": 48796,
       "category": "research_note"
     },
     {
@@ -455,8 +455,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "f54647576f83079420901f12b49a8b803affacd6",
-      "size_bytes": 4702,
+      "blob_sha": "7b0c77d63fa4fb46bee2aaceab32f5f804209aaf",
+      "size_bytes": 4946,
       "category": "research_note"
     },
     {
@@ -509,20 +509,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "140035fc1a6b302508b631fd84f131d3f69bcaa4",
-      "size_bytes": 15096,
+      "blob_sha": "013c6518d461d6db0529d860c3720d2ac486b644",
+      "size_bytes": 15349,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "12a7a65bb88c90514627d00adb502cf02f48c55e",
-      "size_bytes": 36830,
+      "blob_sha": "905f88cc1deedc95ba9bab4009658caadf788212",
+      "size_bytes": 56453,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "89979f6936e4d72e42e23af32e6ff82077b6830b",
-      "size_bytes": 16682,
+      "blob_sha": "7191d7e66cb869ece33851454e645950a3fd9ace",
+      "size_bytes": 17774,
       "category": "research_note"
     },
     {
@@ -547,6 +547,12 @@
       "path": "SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md",
       "blob_sha": "9bbc9e1ea68ebe2cb6c4bfe10366a0fa4d970e34",
       "size_bytes": 5089,
+      "category": "research_note"
+    },
+    {
+      "path": "SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md",
+      "blob_sha": "d0adc95a86a7189411e5225a6b14802f1cb1fd77",
+      "size_bytes": 18996,
       "category": "research_note"
     },
     {
