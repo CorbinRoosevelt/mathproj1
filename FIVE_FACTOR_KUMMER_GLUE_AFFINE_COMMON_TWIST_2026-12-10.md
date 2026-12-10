@@ -40,20 +40,20 @@ This is the exact bridge from the new weighted-sum inputs of \(Q_B\) to the six 
 
 Let \(H_3\) be the pairwise-sum matrix
 \[
-H_3=\begin{pmatrix}0&1&1\\1&0&1\\1&1&0\end{pmatrix}.
+H_K=\begin{pmatrix}1&1&0\\1&0&1\\0&1&1\end{pmatrix},
 \]
 The three pairwise quotient Kummer vectors and the \(\Sigma\)-quotient vector are
 \[
 \begin{aligned}
-\delta_{UV}&=H_3(l_U,l_V,s_{UV})^T,\\
-\delta_{UW}&=H_3(l_U,l_W,s_{UW})^T,\\
-\delta_{VW}&=H_3(l_V,l_W,s_{VW})^T,\\
-\delta_\Sigma&=H_3(s_{UV},s_{UW},s_{VW})^T.
+\delta_{UV}&=H_K(l_U,l_V,s_{UV})^T,\\
+\delta_{UW}&=H_K(l_U,l_W,s_{UW})^T,\\
+\delta_{VW}&=H_K(l_V,l_W,s_{VW})^T,\\
+\delta_\Sigma&=H_K(s_{UV},s_{UW},s_{VW})^T.
 \end{aligned}
 \]
 The fifth quotient has
 \[
-\delta_B=H_3(\rho_{UV},\rho_{UW},\rho_{VW})^T.
+\delta_B=H_K(\rho_{UV},\rho_{UW},\rho_{VW})^T.
 \]
 Substitute the squareclass identity from §1. In the Kummer coordinate order of M-27/M-29 this gives
 \[
