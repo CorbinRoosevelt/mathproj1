@@ -16,7 +16,7 @@ E1 universal conjecture: xi^2 + eta^2 is never a square
     -> no perfect cuboid
 ```
 
-The final implication is valid only if E1 is proved for every master tuple in the theorem's range. Current work proves neither E1 nor a weaker universal blocker. The \(g,d,e\) gcd split is a refinement of the pair, not an additional contradiction.
+The final implication is valid only if E1 is proved for every admissible Master-Hit (master square condition satisfied) in the theorem's range. Current work proves neither E1 nor a weaker universal blocker. The \(g,d,e\) gcd split is a refinement of the pair, not an additional contradiction.
 
 ## 2. Product-only normal form
 
