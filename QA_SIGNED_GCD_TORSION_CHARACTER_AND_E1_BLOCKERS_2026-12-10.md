@@ -175,3 +175,8 @@ Therefore M-38 does not show that either sign occurs on a perfect cuboid, and it
 - Repository: `E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md` (the (2,1,1) q_A normalization signature).
 - Repository: `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md` (Q_5-local involution; no claim of rational lifting).
 - Audit: `qA_signed_gcd_torsion_character_audit.py`.
+
+
+## M-39 E1-square refinement
+
+The remaining possible discriminator is now expressed as a nested Gaussian-square condition: f1−M=(U1U2)^2, so simultaneous square conditions force (T,U1U2,S) to be a Pythagorean triple, and both normalized master/E1 Gaussian integers must be squares up to units. This condition is independent of the signed q_A character formula and has not yet been combined with the signed-channel allocation. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
