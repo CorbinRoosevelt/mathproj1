@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6d3fc8a93a67679c185df1c1f87c3938c49656b9",
+  "snapshot_commit": "1e73e47a1db261fc758db2b9e386e4b8195208f8",
   "count": 207,
   "entries": [
     {
@@ -600,7 +600,7 @@
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
       "blob_sha": "fbd5ce22c0ffe7cea9f1568f4bb250f3be2f866f",
-      "size_bytes": 13270,
+      "size_bytes": 13330,
       "category": "research_note"
     },
     {
@@ -732,7 +732,7 @@
     {
       "path": "PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md",
       "blob_sha": "aef02d49b26473f806ddae915287e5cb3e24953c",
-      "size_bytes": 6720,
+      "size_bytes": 6744,
       "category": "research_note"
     },
     {
@@ -804,7 +804,7 @@
     {
       "path": "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
       "blob_sha": "ab1e73a573bc9b547d0eb4e0ecbdd6311fea26ae",
-      "size_bytes": 7112,
+      "size_bytes": 7118,
       "category": "research_note"
     },
     {
@@ -888,7 +888,7 @@
     {
       "path": "README.md",
       "blob_sha": "be9a4436a25cd260103e1fb7f6f505b2ca8f1aaf",
-      "size_bytes": 28939,
+      "size_bytes": 29112,
       "category": "research_note"
     },
     {
@@ -930,13 +930,13 @@
     {
       "path": "research/CLAIM_LEDGER.md",
       "blob_sha": "5d0080e948a46b9614fe9c19d197c74276328609",
-      "size_bytes": 50275,
+      "size_bytes": 50448,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
       "blob_sha": "36852b79ade6871387aa6e94fa47ab3a2c82650a",
-      "size_bytes": 81049,
+      "size_bytes": 81188,
       "category": "structured_data"
     },
     {
@@ -954,7 +954,7 @@
     {
       "path": "research/FILE_CATALOG.md",
       "blob_sha": "76b4d66fcd6e5b457d16e51d0480d764fb7bdcfb",
-      "size_bytes": 39062,
+      "size_bytes": 39458,
       "category": "research_note"
     },
     {
@@ -966,7 +966,7 @@
     {
       "path": "research/STATUS.md",
       "blob_sha": "30f13f8a26179f2a63d2cf217233640b55fdb3fd",
-      "size_bytes": 75353,
+      "size_bytes": 75630,
       "category": "research_note"
     },
     {
@@ -1038,7 +1038,7 @@
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
       "blob_sha": "9bffea3fe3d45f46108a9fb12336b30330bb47a3",
-      "size_bytes": 12954,
+      "size_bytes": 12970,
       "category": "research_note"
     },
     {
