@@ -122,3 +122,8 @@ The next task is to combine the \(9\times6\) half-Kummer map with the fourth quo
 ## M-29 crosslink — fourth quotient completes the face system
 
 The fourth elliptic half `Q_Sigma` has Kummer coordinates on the remaining triangle `(E+G,E+D,G+D)`. M-29 proves these three rows lie in the span of the first nine pairwise-quotient rows, so the full four-quotient map remains rank 5 with the same common-twist kernel. The four elliptic quotients correspond to all four faces of the sum K4. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+
+## M-30 two-face corollary
+
+Applying the four-quotient matrix to M-28's at-most-one-nonzero sum-parity vector shows that any nonzero local bit produces nontrivial Kummer vectors on exactly the two elliptic faces incident to that sum edge. In particular the corrected `q_A` row is the `G+D` edge. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
