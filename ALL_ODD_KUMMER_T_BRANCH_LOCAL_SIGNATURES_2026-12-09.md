@@ -291,3 +291,8 @@ This is a translation and sharpening of the already-existing T-target condition 
 ## Cross-program links (second-generation)
 
 Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md shows [t_1t_2t_3]=[N] is automatic for a cuboid; TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md records the full prime allocation; TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md isolates the special 3-adic pattern; ATOM_VISIBILITY_MATRIX_2026-12-09.md identifies the physical residual atom class but does not yet determine i(p) or the sign of v_p(t_i).
+
+
+## Physical support completion (M-25)
+
+The exact-one theorem in this note is now combined with the six physical gcd atoms. M-24 determines the index for \(u,v,e\); M-25 proves \(q_A,q_B,q_C\) force \(t_1,t_2,t_3\) and rules out a prime supported only on \(D\). Thus every odd prime of \(N\) divides at least one of \(A,B,C\), and \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
