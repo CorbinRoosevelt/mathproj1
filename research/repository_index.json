@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5995bf85e45e9a6664aad9a6715090ba35ea953d",
+  "snapshot_commit": "5507e163813ac9a75b998483e08921806a036a76",
   "count": 167,
   "entries": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "3baf31bb5097afea6068ac07cf7bb5b7c8e83e38",
+      "blob_sha": "68b47813d83bfe4b93c7e363930db486a97f4d10",
       "size_bytes": 12711,
       "category": "structured_data"
     },
@@ -185,8 +185,8 @@
     },
     {
       "path": "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
-      "blob_sha": "8825cdbc9d395018156c1f77191c1f0567b13a5a",
-      "size_bytes": 6606,
+      "blob_sha": "e4c3d787cb34f8773f0d06ee8d74d3ff7330391c",
+      "size_bytes": 7249,
       "category": "research_note"
     },
     {
@@ -275,8 +275,8 @@
     },
     {
       "path": "LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md",
-      "blob_sha": "fe0b6e6d19e58ca0ef1637cfe19317a733b3c275",
-      "size_bytes": 8533,
+      "blob_sha": "9f2213e117862c16b275443593b39b0a9e98a700",
+      "size_bytes": 8783,
       "category": "research_note"
     },
     {
@@ -839,8 +839,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "6447fb8dfab9db46450a520ce6ae8bcdcdea7053",
-      "size_bytes": 36257,
+      "blob_sha": "745b911c5a36b3d00fe40653a5454beed9501f51",
+      "size_bytes": 36559,
       "category": "research_note"
     },
     {
@@ -869,8 +869,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "22f998649f03f7f4df768dbf4cac7b58993d5264",
-      "size_bytes": 80885,
+      "blob_sha": "f9b5218c7f657e6dc339bcba6275b8be2dd00380",
+      "size_bytes": 80947,
       "category": "structured_data"
     },
     {
