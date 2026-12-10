@@ -237,3 +237,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` — M-38 exact signed-channel formula for the q_A torsion residue, plus two positive integer Master-Hits with opposite signs, identical E1 5-adic signature, and explicit 29-canonical-expression blocker checks.
 - `qA_signed_gcd_torsion_character_audit.py` — exact arithmetic certificate for the two M-38 examples, their master norms, gcd atoms, signed channels, 29 canonical values, and f1 factorizations.
+
+
+- `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md` — M-39 exact identity linking master and E1 squares; derives a primitive Pythagorean/Gaussian-square condition and the shared-coordinate coupling of the two normalized Gaussian integers.
+- `master_e1_nested_gaussian_square_audit.py` — exact audit of the M-38 master Gaussian squares, E1 primitive pairs, gcd normalizations, and the difference identity.
