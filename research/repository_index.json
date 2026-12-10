@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a0e22d0a44d59b2b29e863e3a2a0cd07b9a4ff01",
-  "count": 191,
+  "snapshot_commit": "18cafc392713f6ee29ae6aa409cf1de289f4a8d1",
+  "count": 192,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -101,8 +101,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "288c64f44efa4e6e819f1cd630f36d2bd5af9de4",
-      "size_bytes": 13804,
+      "blob_sha": "7ff4bf7b2e9f9116f01551e3840ac0ed86a91656",
+      "size_bytes": 14165,
       "category": "structured_data"
     },
     {
@@ -122,6 +122,12 @@
       "blob_sha": "aaab418706e5dc2a27f49727a15c995d0dd5e991",
       "size_bytes": 11161,
       "category": "research_note"
+    },
+    {
+      "path": "audit_m_theorem_consolidation.py",
+      "blob_sha": "953848405275c0b604931b7906e80171579b0d0f",
+      "size_bytes": 2810,
+      "category": "computational_script"
     },
     {
       "path": "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
@@ -839,8 +845,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "73498088a2badb7d489d141fcc425a576ffdaaba",
-      "size_bytes": 50382,
+      "blob_sha": "ed6f2c48fa8f7d0d41238e3ec96793adedbecf16",
+      "size_bytes": 50436,
       "category": "structured_data"
     },
     {
@@ -857,8 +863,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b4d9a9714d17de66cd6a63b9bb309808aee4d426",
-      "size_bytes": 34825,
+      "blob_sha": "5716f5a41d79d7e7a1c494cd10bbaf33a81607d9",
+      "size_bytes": 34958,
       "category": "research_note"
     },
     {
