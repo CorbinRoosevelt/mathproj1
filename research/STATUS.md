@@ -182,3 +182,8 @@ The support-to-index classification gives pairwise-coprime squarefree factors \(
 ## 2026-12-10 literature-driven update
 
 Added LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It mines the exact Peschmann genus-three curve, Kummer character and 2-descent support rules; the master-tuple fiber theorem and its bounded m,n<=100 frontier; the explicitly conjectural exponent-one Gaussian blocker; Sharipov's S3-multisymmetric factor equations; Top–Yui's two separate semi-perfect Kummer surfaces; Tou's 2025 rational-cuboid elliptic parameterization; and Ramsden–Sharipov's earlier 2-/3-descent. Main new cross-program target: pull back the three Peschmann descent functions to the six physical atom divisors and compare their valuation-incidence matrix with M-22/M-25. No new global obstruction is claimed.
+
+
+## 2026-12-10 literature and matrix update
+
+The literature synthesis adds an (S_3)-equivariant refinement of M-22: all six permuted minimal observation matrices have rank six, with exhaustive checks over all 384 permutation/vector cases. See `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` and `s3_equivariant_atom_decoder_audit.py`.
