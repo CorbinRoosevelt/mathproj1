@@ -337,3 +337,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Further literature review (2026-12-10)
 - `LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md` — S3/multisymmetric factor equations, Sharipov's polynomial conjectures, BPC squarefree-part/elliptic rank methods, and provisional AMRAL Gaussian-orbit/search/fixed-slice preprints; includes revised novelty boundaries for M-75–M-81.
 
+
+## Additional literature supplement
+- `LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md` — full-source review of Korec 1992 Gaussian body-diagonal arithmetic, MacLeod 2015 elliptic constructions and square-difference theorem, MacLeod 2013 almost-cuboids, Sawyer–Reiter parallelepipeds, and Lagrange's (n)-square constructions; includes claim-by-claim novelty consequences.
