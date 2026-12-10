@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Exact algebraic/matrix audit for M-28.
 
-This checks the six sum-difference identities and the linear map from the
-six sum square classes to the three pairwise elliptic-half Kummer vectors.
-It does NOT prove the atom-stratum valuation table or any cuboid obstruction.
+Checks the six sum-difference identities and the linear map from the six
+sum square classes to the three pairwise elliptic-half Kummer vectors.
+It does NOT prove the atom-stratum valuation table or a cuboid obstruction.
 """
 from itertools import product
 import sympy as sp
@@ -44,9 +44,10 @@ M = [
 def mat_vec(bits):
     return tuple(sum(row[j] * bits[j] for j in range(6)) % 2 for row in M)
 
-def rank_f2(rows):
+def rref_f2(rows):
     rows = [list(map(int, r)) for r in rows]
     r = 0
+    pivots = []
     for c in range(len(rows[0])):
         pivot = next((i for i in range(r, len(rows)) if rows[i][c]), None)
         if pivot is None:
@@ -55,10 +56,18 @@ def rank_f2(rows):
         for i in range(len(rows)):
             if i != r and rows[i][c]:
                 rows[i] = [x ^ y for x, y in zip(rows[i], rows[r])]
+        pivots.append(c)
         r += 1
-    return r
+    return r, pivots, rows
 
-assert rank_f2(M) == 6
+rank, pivots, _ = rref_f2(M)
+assert rank == 5
+assert mat_vec((1, 1, 1, 1, 1, 1)) == (0,) * 9
+
+# The kernel has exactly two elements: zero and the common all-one twist.
+kernel = [bits for bits in product((0, 1), repeat=6) if mat_vec(bits) == (0,) * 9]
+assert kernel == [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]
+
 for bits in product((0, 1), repeat=6):
     out = mat_vec(bits)
     uv, uw, vw = out[:3], out[3:6], out[6:]
@@ -66,12 +75,8 @@ for bits in product((0, 1), repeat=6):
     assert uw == (bits[0] ^ bits[2], bits[0] ^ bits[4], bits[2] ^ bits[4])
     assert vw == (bits[1] ^ bits[2], bits[1] ^ bits[5], bits[2] ^ bits[5])
 
-# Unit-vector fingerprints, with the four nonexceptional edge positions.
-for j in (0, 1, 2, 4):
-    bits = tuple(1 if k == j else 0 for k in range(6))
-    assert sum(mat_vec(bits)) == 4 if j in (0, 1, 2) else sum(mat_vec(bits)) == 2
-
-print("M-28 algebraic identities: PASS")
-print("M-28 Kummer incidence matrix rank over F2: 6")
+print("M-28 sum-difference identities: PASS")
+print("M-28 Kummer incidence matrix rank over F2: 5")
+print("M-28 kernel: {000000, 111111}")
 print("M-28 exhaustive six-bit matrix audit: PASS (64 inputs)")
-print("Scope: identities and linear map only; valuation-stratum table not certified by this script.")
+print("Scope: identities and linear map only; valuation-stratum proof is by hand.")
