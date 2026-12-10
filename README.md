@@ -176,3 +176,7 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 ### Peschmann's three-paper programme
 
 [Peschmann complete works synthesis and code audit](PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md) — the genus-three/Kummer paper, the 1,072 fixed-fiber theorem, and the Master-Hit/Mordell–Weil/E1 paper, with precise scope labels, companion-code checks, and crosslinks to M-41–M-45. Important: E1 and the universal exponent-one blocker remain conjectures; the 1,072 fiber theorem is not global.
+
+
+### New local Kummer reconstruction result
+- M-46: the four genus-five quotient Kummer observations uniquely recover the six sum-edge valuation parities on the seven-state sparse local image from M-28, even though the ambient linear map has the common all-one kernel. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md and local_kummer_sparse_image_audit.py.
