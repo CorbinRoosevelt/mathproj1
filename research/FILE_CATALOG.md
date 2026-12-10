@@ -24,6 +24,8 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ### Master tuple / E1
 - `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` — primary literature synthesis, gcd split, crossed Pythagorean triples, 2-adic gap.
+- `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md` — exact factorization (g_0=\gcd(U_1,U_2)\gcd(W_1,V_2)), coprime factors, and (1\bmod4) support of the cross-factor.
+- `verify_e1_gcd_factor_split.py` — 1,442,000-case exact regression for the E1 gcd factorization.
 - `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md` — external 91-fiber and fifth elliptic quotient audit.
 - `PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md` — scope and integrity audit of external bounded-fiber package.
 - `GITHUB_LANDSCAPE_AUDIT_2026-12-09.md` — external Lean/repository landscape; source-level only.
