@@ -387,3 +387,8 @@ Full reading notes and source caveats: LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DI
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## Consolidated M-theorem architecture (2026-12-10)
+
+See [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the lossless component map. The principal chain is M-56 (physical atom support) → M-59 (branch-specific torsion index/magnitude/sign) → M-60 (sparse genus-five Kummer observations) → M-62 (signed Gaussian channel and E1 allocation) → M-63/M-64 (common-content square tests and unresolved residual orientation). M-55 supplies master-tuple gcd/2-adic normalization; M-58 is the binary observation/decoder layer; M-61 supplies Gaussian triangle gluing. M-65 is an external unbuilt formalization result and M-66 is an unrelated conditional lattice check.
