@@ -90,6 +90,12 @@ Weilun Da Gaussian criterion
     -> hypothetical cuboid iff N(t), N(t^2-1), N(t^2+1) are squares
     -> [OPEN: use gcd/split-prime arithmetic to make the three norms incompatible]
 
+yachi divisor-form equivalence
+    -> positive rationals r_i > 1
+    -> x_i = r_i - r_i^{-1}
+    -> x_1^2 + x_2^2 = x_3^2 and each x_i^2 + 4 is a rational square
+    -> [OPEN: rational Pythagorean triple with three simultaneous conic-square conditions]
+
 Plick's modulo-125 theorem
     -> one of seven segment lengths has v_5 >= 2
     -> among the other six: another v_5 >= 2, or at least two v_5 >= 1
