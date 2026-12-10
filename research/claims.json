@@ -747,7 +747,11 @@
         "SRC-KOREC-92",
         "SRC-COLMAN-OBSERVATIONS",
         "SRC-SPOHN-DERIVED",
-        "SRC-CHEIN-DERIVED"
+        "SRC-CHEIN-DERIVED",
+        "SRC-LEECH-1977",
+        "SRC-LEECH-REMARK",
+        "SRC-KOREC-SMALL",
+        "SRC-KOREC-SMALL-84"
       ],
       "gaps": [
         "No complete product-only case is eliminated.",
@@ -773,14 +777,15 @@
       ],
       "literature_assessment": {
         "novelty": "partly_known; potentially_new_crosswalk",
-        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments.",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques.",
         "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
         "confidence": "medium",
         "caveats": [
           "Elementary gcd identities alone are not a substantial novelty claim.",
           "Plick's theorem and unique-5-atom localization are related but not identical.",
           "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct.",
-          "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback."
+          "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback.",
+          "Do not claim Euclid-pair parameterization, derived pairwise-product cuboids, generic p-adic valuation casework, or modular sign selection as new; Korec's variables are auxiliary least-edge parameters, not the six physical gcd atoms."
         ]
       }
     },
@@ -811,7 +816,10 @@
         "SRC-PES-E1",
         "SRC-PW-CONCRANK",
         "SRC-TY",
-        "SRC-DEGREY-GIBBS-HELM"
+        "SRC-DEGREY-GIBBS-HELM",
+        "SRC-KOREC-SMALL",
+        "SRC-KOREC-SMALL-84",
+        "SRC-VANLUIJK-THESIS"
       ],
       "gaps": [
         "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
@@ -831,13 +839,14 @@
       ],
       "literature_assessment": {
         "novelty": "mostly_known; branch_refinements_potentially_new",
-        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements.",
+        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements. Korec 1983 develops a detailed local p-adic sieve on auxiliary parameters (a,b,c,d,v), including valuation restrictions for primes 3 mod 4 and congruence lifting/sign alternatives; van Luijk 2000 also studies an elliptic fibration and Mordell–Weil group on the face-cuboid K3 quotient. These predate the repository's branch-specific valuation and elliptic-geometric packaging.",
         "connection": "The broad congruent-number connection and rank condition are prior art. The atom-resolved gcd classes, quarter-character orientation, opposite-edge squareclass quotient, and translation into the all-odd rank-two Kummer-T branch are more specific interfaces; possible novelty only at this refinement level.",
         "confidence": "high for prior art; medium for refined interface",
         "caveats": [
           "Do not claim the common congruent number or half-angle construction as new.",
           "Product(1-t_i) square is an equivalent reformulation, not an independent obstruction.",
-          "No result beyond the stated rank-two T branch."
+          "No result beyond the stated rank-two T branch.",
+          "The novelty cannot be generic use of p-adic valuations, local sign congruences, elliptic fibrations, or Mordell–Weil groups; it would have to be the exact physical-atom-to-torsion-T branch correspondence."
         ]
       }
     },
@@ -862,7 +871,9 @@
       "source_ids": [
         "SRC-YACHI",
         "SRC-ST",
-        "SRC-PES-FIBERS"
+        "SRC-PES-FIBERS",
+        "SRC-LEECH-1977",
+        "SRC-BREBNER-1988"
       ],
       "gaps": [
         "Does not prove every formal bit vector is realized by a cuboid.",
@@ -879,13 +890,14 @@
       ],
       "literature_assessment": {
         "novelty": "exact_internal_formulation_not_found; abstract_novelty_limited",
-        "prior_art": "No exact six-observation decoder with this atom ordering and observation rows was found in the inspected cuboid literature or yachi Lean sources. The result itself is finite-dimensional linear algebra over F2.",
+        "prior_art": "No exact six-observation decoder with this atom ordering and observation rows was found in the inspected cuboid literature or yachi Lean sources. The result itself is finite-dimensional linear algebra over F2. Leech's three Euclid-pair parameterization and Bremner's birational quartic model of the Euler-brick variety are classical parameter-space antecedents. The latter is for the three-face-diagonal variety, not the fourth/body-diagonal square condition.",
         "connection": "The cuboid-specific combination of physical incidence, product-only selectors, and opposite-edge pairings may be new as an application-level encoding. The abstract rank-six/minimal-decoder fact is routine linear algebra.",
         "confidence": "medium-low",
         "caveats": [
           "No exhaustive MathSciNet/Zentralblatt search.",
           "Formal bit vectors need not all be geometrically realized.",
-          "No valuation magnitude or torsion-sign lift."
+          "No valuation magnitude or torsion-sign lift.",
+          "The six-observation F2 decoder is not novel as abstract linear algebra or as a generic Euclid-parameter reconstruction; retain only its exact physical-atom observation dictionary as an application-specific packaging."
         ]
       }
     },
@@ -930,7 +942,9 @@
         "SRC-PES-E1",
         "SRC-CIP",
         "SRC-PES-QUARTIC",
-        "SRC-ST"
+        "SRC-ST",
+        "SRC-BREBNER-1988",
+        "SRC-VANLUIJK-THESIS"
       ],
       "gaps": [
         "No extension to O-target or generated rank three.",
@@ -960,13 +974,14 @@
       ],
       "literature_assessment": {
         "novelty": "base_geometry_known; physical_local_crosswalk_candidate_new",
-        "prior_art": "Cipollini 2609.14526 already gives the exact genus-five master-tuple curve y_U^2=T^2+U^2, y_V^2=T^2+V^2, y_W^2=T^2+W^2, its four elliptic quotients, explicit correlated halves, and Kummer parity lemma. Peschmann 2604.09328 has a different genus-five cover; Stoll–Testa's global surface uses the distinct modular curve X(8).",
+        "prior_art": "Cipollini 2609.14526 already gives the exact genus-five master-tuple curve y_U^2=T^2+U^2, y_V^2=T^2+V^2, y_W^2=T^2+W^2, its four elliptic quotients, explicit correlated halves, and Kummer parity lemma. Peschmann 2604.09328 has a different genus-five cover; Stoll–Testa's global surface uses the distinct modular curve X(8). Bremner 1988 studies the three-face Euler-brick variety as an intersection of three quadrics in P5, birational to a quartic W in P3 with elliptic pencils and rational curves. Van Luijk 2000 separately studies the full perfect-cuboid surface Υ in P6, with 48 ordinary double points and a general-type resolution. Neither supplies the atom-indexed Kummer map; these are distinct ambient varieties from Cipollini's master-tuple genus-five curve.",
         "connection": "The physical six-atom support/torsion index-magnitude-sign map to the six-sum K4 and sparse Kummer edge state was not found in the papers read. This is the strongest candidate new cuboid-specific connection. The curve, quotients, and halves are not new.",
         "confidence": "medium",
         "caveats": [
           "Three different genus-five curves must not be conflated.",
           "Only odd p|N in the all-odd rank-two Kummer-T branch.",
-          "No nonzero Kummer image or Selmer contradiction is forced."
+          "No nonzero Kummer image or Selmer contradiction is forced.",
+          "Do not confuse Bremner's quartic Euler-brick surface, van Luijk's full cuboid surface, its face-cuboid K3 quotient, Cipollini's genus-five fibre, Peschmann's torsion cover, or modular X(8)."
         ]
       }
     },
@@ -1012,7 +1027,9 @@
         "SRC-GAUSS-PPT-2023",
         "SRC-GAUSS-PPT-2012",
         "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
-        "SRC-KOREC-92"
+        "SRC-KOREC-92",
+        "SRC-LEECH-1977",
+        "SRC-KOREC-SMALL"
       ],
       "gaps": [
         "The Gaussian triangle side-gluing equations have not been shown insoluble.",
@@ -1041,7 +1058,7 @@
       ],
       "literature_assessment": {
         "novelty": "core_E1_known; atom_to_E1_orientation_crosswalk_candidate_new",
-        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification.",
+        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification. Leech's Euclid-pair framework and Korec's local valuation/sign-residue sieve are further classical antecedents for the cuboid parameter and local arithmetic layers, but do not give the Peschmann Gaussian E1 gcd decomposition or the physical q_A/q_B/q_C orientation map.",
         "connection": "The candidate new step is H=gcd(R,L)=q_Bq_C, the q_B/q_C prime-power composition orientation via Lemma 10, and the q_A/ordinary g-prime torsion-sign selector for the exclusive R0/L0 side. This physical-atom/torsion-to-E1 interface was not found in the primary sources read. Residual R-versus-L cancellation remains open.",
         "confidence": "medium",
         "caveats": [
@@ -1098,7 +1115,10 @@
         "SRC-KNS89",
         "SRC-ST",
         "SRC-HORIE-YAMAUCHI-L",
-        "SRC-FREITAG-SALVATI-MANNI"
+        "SRC-FREITAG-SALVATI-MANNI",
+        "SRC-VANLUIJK-2000",
+        "SRC-VANLUIJK-THESIS",
+        "SRC-BREBNER-1988"
       ],
       "gaps": [
         "Does not prove Sato's index, ball uniformization, or curve classification; source manuscript remains unverified."
@@ -1111,13 +1131,14 @@
       ],
       "literature_assessment": {
         "novelty": "not_new_as_cuboid_connection; conditional_check_only",
-        "prior_art": "Stoll–Testa (peer-reviewed, 2026) establish the global cuboid surface Picard/modular geometry and automorphism group order 1536. Horie–Yamauchi 2512.22520 determine the L-function and Picard Galois module. Sato's Hexagon manuscript claims a level-four index-1536 subgroup and curve classification, but metadata labels it primarily AI-generated with no human understanding; unrefereed/unverified.",
+        "prior_art": "Stoll–Testa (peer-reviewed, 2026) establish the global cuboid surface Picard/modular geometry and automorphism group order 1536. Horie–Yamauchi 2512.22520 determine the L-function and Picard Galois module. Sato's Hexagon manuscript claims a level-four index-1536 subgroup and curve classification, but metadata labels it primarily AI-generated with no human understanding; unrefereed/unverified. Van Luijk's 2000 thesis already proves the full perfect-cuboid surface Υ is of general type, resolves its 48 ordinary double points, computes K²=16 and topological Euler characteristic 80, and studies a separate face-cuboid K3 quotient with Néron–Severi rank 20. Bremner 1988 supplies earlier birational quartic geometry and elliptic pencils for the three-face Euler-brick variety, a different surface.",
         "connection": "The repository's determinant-one basis and orbifold-volume comparison is only a conditional consistency check, not a new bridge from physical atoms/torsion/E1 to Picard geometry.",
         "confidence": "high",
         "caveats": [
           "Do not rely on Sato's classification/uniformization without independent proof audit.",
           "The automorphism order 1536 is already in Stoll–Testa.",
-          "Keep separate from the core arithmetic chain."
+          "Keep separate from the core arithmetic chain.",
+          "General-type surface geometry, 48-node resolution, K3 quotient and rank-20 Néron–Severi analysis are prior art; do not attribute the face-cuboid K3 Picard rank to the full perfect-cuboid surface."
         ]
       }
     }
@@ -1260,6 +1281,24 @@
           "Not an exhaustive MathSciNet/zbMATH/dissertation or multilingual search.",
           "Leech (1977) plus erratum, Bremner (1988), van Luijk (2000), and Korec (1984) remain high-priority full-text leads.",
           "No active M family is declared wholly new."
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "note": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
+        "scope": "Deep review of Leech 1977/1978 (detailed secondary-text review via van Luijk thesis; erratum checked), Bremner 1988 (full primary text), van Luijk 2000 (full thesis relevant sections), Korec 1983 (full primary text), and Korec 1984 (detailed secondary review; original full text not obtained).",
+        "findings": [
+          "Leech supplies Euclid-pair parameterization, the rational cuboid generator compatibility relation, 3:4 edge-ratio exclusion, and pairwise-product derived-cuboid operation; excludes Euler and derived Euler families from perfection. Erratum corrects three formulas/numbers.",
+          "Bremner's quartic W is birational to the three-face Euler-brick variety, with elliptic pencils, rational curves and derived-point symmetry; it does not impose the body-diagonal square condition.",
+          "Van Luijk proves the full perfect-cuboid surface Υ is of general type, has 48 ordinary double points, K²=16 and e_top=80; separately its face-cuboid K3 quotient has NS rank 20. He also constructs infinitely many cuboids perfect over Q(√2,√3), not Q.",
+          "Korec 1983 gives a complete least-edge auxiliary-parameter system, p-adic valuation restrictions and signed congruences, and a bounded CDC computation excluding least edge ≤10000.",
+          "Korec 1984 is reported by van Luijk to extend the least-edge computation to 10^6, but van Luijk flags an error in the formula for a(x,b,c) and cannot verify whether the program shared the error."
+        ],
+        "novelty_effect": "M-75/M-76 generic p-adic, Euclid-pair, derived-product and signed-residue techniques are prior art; M-77 abstract reconstruction/parameterization is routine prior art; M-78 must distinguish Euler-brick, full cuboid and fibre curves; M-81 global surface geometry is prior art. The physical six-atom/master/E1/torsion/Kummer crosswalk remains only a provisional candidate new interface.",
+        "limitations": [
+          "Leech 1977 full original PDF not accessed; detailed account is through van Luijk's thesis; erratum and Leech 1981 note checked.",
+          "Korec 1984 full original text not obtained; formula-error caveat affects confidence in the claimed 10^6 bound.",
+          "No exhaustive priority search."
         ]
       }
     ]
