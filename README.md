@@ -126,3 +126,6 @@ The q_A five-adic sign test is now explicit: [M-36 coupled 5-adic local fiber](Q
 
 
 The next master-coordinate test is recorded in [M-37: the 5-adic master-tuple sign involution](MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md). It shows that both torsion signs persist on the Q_5-local master-parameter fiber even after imposing the master square and E1 square. The remaining possible discriminator is global positive/coprime Euclid normalization and exact integer gcd/blocker data.
+
+
+M-38 now resolves the signed-gcd part of the q_A sign question: the torsion residue is the character of the signed gcd channel containing the prime. Excluding d_{--} for a perfect cuboid still leaves both signs, and two positive Master-Hits realize both signs with the same E1 5-adic signature and exponent-one blockers. The remaining possible discriminator is the additional space-diagonal square condition itself. See [M-38](QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md).
