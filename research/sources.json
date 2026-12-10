@@ -1095,6 +1095,36 @@
       "type": "preprint",
       "status": "primary_text_read_preprint",
       "notes": "Primary arXiv text read. Computes the L-function of the smooth projective cuboid surface and explicitly determines Pic(S_barQ) as a Galois module. Theorem 1.1 gives the H^2 L-function decomposition into weight-3 newforms of levels 8,16,32 and Tate/quadratic-character factors; Picard group is free of rank 64 with 34 irreducible divisors over Q, 26 strictly over Q(i), one over Q(sqrt(-2)), and three over Q(sqrt(2)). Uses the X(8)×X(8) diagonal quotient description. This refines the global surface representation-theoretic layer but does not itself prove rational-point nonexistence or identify its Galois characters with the six physical gcd-atom coordinates. Keep distinct from Cipollini's genus-five master-tuple fiber curve."
+    },
+    {
+      "id": "SRC-XDG15",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Bielliptic Genus-Two Quotients, a Gaussian Double-Angle Lift to Genus Five, and a New Mod-17/Mod-3 Infinite-Fiber Exclusion",
+      "identifier": "FDRS-XDG-15, 2026-11-23; package SHA-256 37feb2126b6fcb9dea861a5a1279fa5601e8e365f811082fe341b4fb8bb44c37",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_15_Bielliptic_Gaussian_Lift_Mod17_20261123/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports genus-two even-sextic curves K4/K5/K6 with elliptic quotients, Gaussian double-angle pullbacks to genus-five covers, and mod-17/mod-3 prime-fiber exclusions conditional on parent source-completeness/descent. Page explicitly says no Lean/SREG kernel audit and that the site has not rerun/reviewed packages. Do not import as established cuboid theorem. Compare equations/function fields/branch loci with repository half-Kummer and genus-five curves; no identity established."
+    },
+    {
+      "id": "SRC-XDG16",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Gaussian Ray-Class Congruence, K6 Primitive 2-Adic Obstruction, and Local-Saturation Theorems",
+      "identifier": "FDRS-XDG-16, 2026-11-23; package SHA-256 6064b19308b72d9bfbcb5fcc6664f3c2c85211f0f26c1882b1bf5e03348ae6ef",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_16_Gaussian_Ray_Class_Adic_Gates_Local_Saturation_20261123/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports a K6 2-adic valuation gate, Gaussian ray-class congruence obstructions, ray-class prime infinitude input, and finite-field squareclass saturation with Python/C++ replay. Global g=p^2q transfer is conditional on XDG-13/14 source completeness and elliptic descent. Explicit caveat: zero finite-field values need not certify nonzero rational/ell-adic squares. Site has not rerun/reviewed package; no Lean/kernel audit stated. High-priority comparison target for repository M-41/M-42/M-43 signed Gaussian channel and q_A/q_C split-prime orientation."
+    },
+    {
+      "id": "SRC-XDG21",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Effective Height Locks, 127 Squareclass Products, and Four Complete Source Fibers",
+      "identifier": "FDRS-XDG-21, 2026-11-24; package SHA-256 a4b1cce828b1281ad09f12fd7f80ef527f86ec4e2d4b333e5f785f973efef8ca",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_21_Effective_Height_Locks_127_Squareclasses_20261124/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports effective nonsquare bounds for three gates in stated parameter ranges and nonsquare certificates for 127 nonempty products of seven Gaussian source classes, plus finite-prefix scans and independent C++ replay. Explicitly does not prove arbitrary Gaussian-source squareclass independence, enumerate all parent rational exceptions, or solve perfect cuboid. Site says it has not rerun/reviewed package; not peer review/kernel proof. Compare its seven squareclasses to repository six physical atoms, opposite-edge quotient, Beauville character plane, and genus-five Kummer sum matrix only after constructing a common valuation pullback matrix."
     }
   ]
 }
