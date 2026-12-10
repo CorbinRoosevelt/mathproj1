@@ -264,3 +264,5 @@ This gives a precise boundary for coupling the exceptional fifth-half parity to 
 - M-85/M-86 locate the exact Euclid factors \(m_i,n_i,m_i\pm n_i\) on the three matching triangles. The new exceptional factor \(V^2-U^2=(V-U)(V+U)\) is a different parameter layer and must not be conflated with those half-angle factors.
 - The six-Gaussian generator and M-87 torsion-orientation note apply only to split primes in \(\mathbb Q(i)\). The \(7\bmod8\) part of the exceptional channel is inert in \(\mathbb Q(i)\), so it requires a separate local treatment.
 - M-89's Hadamard table isolates the triple-character genus-two quotient from the six weight-one/weight-two Kummer sums; M-90 supplies the missing complementary elliptic half and its weighted Kummer input.
+
+- FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md — exact affine dependence of the fifth-factor Kummer vector on the other four (M-91).
