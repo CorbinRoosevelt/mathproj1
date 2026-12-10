@@ -191,3 +191,7 @@ The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\
 ## Archive sweep crosslink (2026-12-10)
 
 Peschmann's primary text, arXiv:2605.00573, Lemma 4.13 uses exactly the same \(g_0=\gcd(W_1U_2,U_1V_2)\) normalization and \(f_1=g_0^2(\xi^2+\eta^2)\). The repository's M-04 theorem is a refinement of that lemma, proving \(g_0=\delta c\) with \(\delta=\gcd(U_1,U_2)\), \(c=\gcd(W_1,V_2)\), and \(\gcd(\delta,c)=1\). Peschmann's Proposition 4.21 additionally proves disjointness of the two Gaussian gcd channels \(\gcd(am+bn,an+bm)\) and \(\gcd(am-bn,an-bm)\). The literature sweep proposes to add those channels to the existing gcd-incidence matrix and isolate the residual exponent-two primes they do not see. This is a research target, not yet a new theorem. See LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
+
+## M-34 downstream crosslink
+The M-14 5-atom/E1 normalization signature now has a common comparison table with the all-odd rank-two T-branch torsion and genus-five half-Kummer data. See `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`; the E1 factor support is an additional coordinate, not yet proved incompatible with the Kummer fingerprint.
+
