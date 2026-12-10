@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "a5814b1a20cdc437a204f94d409ebbf9849b42f2",
-      "size_bytes": 7398,
+      "blob_sha": "e641d08f1030069aa3882fa4fcbf9f01161abe43",
+      "size_bytes": 8042,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "db529196a846e7406a3c74dd18784adb2c826a0a",
-      "size_bytes": 6857,
+      "blob_sha": "b9dd94adbb6850edd63ea55ba121de20174e7336",
+      "size_bytes": 7344,
       "category": "research_note"
     },
     {
@@ -509,8 +509,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "5bfa0579b5434374b6888a59d6666f555baac652",
-      "size_bytes": 7614,
+      "blob_sha": "734bf54c99abff189d377b5fc82a0177f0227485",
+      "size_bytes": 7841,
       "category": "governance"
     },
     {
@@ -527,8 +527,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "94d7bc1fab80cae8ad08f2ba556e3dfbb2322b4c",
-      "size_bytes": 39480,
+      "blob_sha": "3df77cdb46daab09bd1bc5b7f16e953ecf192ac2",
+      "size_bytes": 40286,
       "category": "research_note"
     },
     {
@@ -551,14 +551,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "f076f09e52f8eb69b30b8e239cad07f71009d135",
-      "size_bytes": 22490,
+      "blob_sha": "99eb2fe6f018485ef2d6ca522dcd8a7c2c9504c6",
+      "size_bytes": 22820,
       "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "b5ff7c28942cfe9ca41c6f41042f3a0510bb92a4",
-      "size_bytes": 53058,
+      "blob_sha": "bdd4d3208af2b460c872f0bee689e0cab8abaf3a",
+      "size_bytes": 54104,
       "category": "structured_data"
     },
     {
@@ -575,8 +575,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "9b68b4ad949da04bb27fc3cd724260cd297cd1b5",
-      "size_bytes": 19020,
+      "blob_sha": "2176f26557b67a236dace8f35ee3612a9c255ae4",
+      "size_bytes": 19237,
       "category": "governance"
     },
     {
@@ -587,8 +587,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "3ef03f89bfcfda763d5c9483b45456b709174c1c",
-      "size_bytes": 26747,
+      "blob_sha": "ea8afd93ed00532a5c44bd22d589e71e5fdf9ef7",
+      "size_bytes": 27461,
       "category": "governance"
     },
     {
@@ -611,8 +611,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "cdb1a022b9afda0f2c1b5be5f6c9f48853f5ec98",
-      "size_bytes": 30171,
+      "blob_sha": "d1edf21bb302800d0d83c36c15deebcd018d1611",
+      "size_bytes": 30861,
       "category": "research_note"
     },
     {
@@ -671,8 +671,8 @@
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "21f996a07e339693323701682333d95b0cfeb3fb",
-      "size_bytes": 13437,
+      "blob_sha": "8c2cf9587c6aba9192f19e19586f3f71d7c49127",
+      "size_bytes": 13924,
       "category": "research_note"
     },
     {
