@@ -5,6 +5,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 ## Theorem consolidation
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 component M-claims into 12 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
 - `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json` — verbatim snapshot of the full pre-consolidation claim registry, including all M-01–M-54 records and metadata.
+- `audit_m_theorem_consolidation.py` — reproducible metadata audit for exact legacy-ID coverage and source-reference preservation.
 
 ## Repository-wide synthesis
 - `LITERATURE_CROSSLINK_ATOM_GAUSSIAN_RAY_KUMMER_2026-12-10.md` — targeted search using six-atom/K4, opposite-edge squareclass, S3 decoder, Gaussian ray-class, double-angle, and Kummer valuation terms; maps Sharipov, X(8)/theta/Picard literature, and unverified XDG-15/16/21 leads to M-22–M-43.
