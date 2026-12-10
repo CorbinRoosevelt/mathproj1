@@ -354,3 +354,8 @@ The q_A-only signed Gaussian bridge has been extended to every odd prime in g=gc
 ## Six-triangle Gaussian network (M-50, 2026-12-10)
 
 All six physical gcd atoms now have a single geometric interpretation: each is the exact gcd normalizer of one of the three face or three body-diagonal right triangles. Their normalized Gaussian integers are primitive and have square norm. The three body-diagonal Gaussian representations have different normalizers gq_A,gq_B,gq_C but the same integer norm g²D²; the q_B representation is now explicitly crosslinked. This organizes the atom decoder, master square, and E1 square without adding a new obstruction.
+
+
+## q_B/q_C residual Gaussian orientation (M-51, 2026-12-10)
+
+The common-content residual selector has been decomposed exactly on the equal-valuation strata: lambda = rho_2 times the q_B body-Gaussian ratio times K/T, and symmetrically lambda = rho_3 times the q_C body-Gaussian ratio times K/T. The face triangle contributes one of the two face-orientation signs in rho_2/rho_3. The remaining body/master compatibility is open; no q_B/q_C side-selection theorem or global obstruction is claimed.
