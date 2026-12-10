@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e532d323c99692aad08d32fa4b9f332bba91bc7a",
-  "count": 217,
+  "snapshot_commit": "927c146135307ea163bd8770245dca5c804cf8d6",
+  "count": 218,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -281,8 +281,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "92a8e2f413ce42d99612c9d6a76a54c1ab7cee7c",
-      "size_bytes": 39939,
+      "blob_sha": "4e897e523e3e77e8188f04b7b65c02d78bb37328",
+      "size_bytes": 40895,
       "category": "research_note"
     },
     {
@@ -347,8 +347,8 @@
     },
     {
       "path": "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
-      "blob_sha": "dcf37139e34eb9f72f538d5f33d2e325266cf096",
-      "size_bytes": 7476,
+      "blob_sha": "110298124d415b302ef5b0ef76c7a955dd56f585",
+      "size_bytes": 8101,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
-      "blob_sha": "f3122b81c27eb81206f4af850d39b5c27c2b82bc",
-      "size_bytes": 5547,
+      "blob_sha": "57a5f8af084d899a16643453475587310e396021",
+      "size_bytes": 6152,
       "category": "research_note"
     },
     {
@@ -371,8 +371,8 @@
     },
     {
       "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
-      "blob_sha": "36737301edb3cb7609ba7afc6b650050dd13b3a5",
-      "size_bytes": 13848,
+      "blob_sha": "8d298f46706e0c581a59edc18179e0bafc14acc1",
+      "size_bytes": 14626,
       "category": "research_note"
     },
     {
@@ -386,6 +386,12 @@
       "blob_sha": "64c8e9506a0ccba6892f26685b9bee4404f0c71b",
       "size_bytes": 2705,
       "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9c902f740b77d1b6762803d706c7296a317ca839",
+      "size_bytes": 7935,
+      "category": "research_note"
     },
     {
       "path": "GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md",
@@ -461,8 +467,8 @@
     },
     {
       "path": "LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md",
-      "blob_sha": "72835e1fdd09002db37e4343bac8655899401e4a",
-      "size_bytes": 23485,
+      "blob_sha": "86d53ab90efac107322d7f3aa0dfd47fdbf659b8",
+      "size_bytes": 24168,
       "category": "research_note"
     },
     {
@@ -695,8 +701,8 @@
     },
     {
       "path": "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
-      "blob_sha": "25c566971e82b34630927c2ffaa434803778c8bb",
-      "size_bytes": 3807,
+      "blob_sha": "882cdf2871dfc271b0bd2c81927475ea69606304",
+      "size_bytes": 4480,
       "category": "research_note"
     },
     {
@@ -893,8 +899,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bddcddc15cb43596bb0fa460ab9e25e187d53926",
-      "size_bytes": 31255,
+      "blob_sha": "ec33351086a624b46ec0e78b13e0b7469bbcd57e",
+      "size_bytes": 31745,
       "category": "research_note"
     },
     {
@@ -953,26 +959,26 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d9cec3d14b19ba5598a9d5573ffeba879eac3ec8",
-      "size_bytes": 36514,
+      "blob_sha": "e74d0d73086a57b5e666f3a0f8b679ece4a651a4",
+      "size_bytes": 37171,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "c8a9c9aa39de61b91efc002accc80534cb8b0214",
-      "size_bytes": 41849,
+      "blob_sha": "9e39e6972adf0c7b0a3eda7d039e7c9aacce78d9",
+      "size_bytes": 42177,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "6b23f40478d03f7e89129b7908267e6ada5ab819",
-      "size_bytes": 147100,
+      "blob_sha": "a7c5dbc519578b843cb79b96442513543b7a660b",
+      "size_bytes": 149710,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "06032c53a7ac0d8683cb0b045e44af8590075ba8",
-      "size_bytes": 81323,
+      "blob_sha": "ed707ca7324e424d3e537f7592991caa16415883",
+      "size_bytes": 82075,
       "category": "research_note"
     },
     {
