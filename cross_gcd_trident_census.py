@@ -88,10 +88,16 @@ def main():
 
         # Peschmann's master-tuple edge gcds:
         # u = gcd(A,C), v = gcd(A,B), A = g*u*v.
-        u, v = gcd(A, C), gcd(A, B)
+        u, v, e = gcd(A, C), gcd(A, B), gcd(B, C)
         assert gcd(u, v) == 1
         assert A % (u * v) == 0
         g = A // (u * v)
+
+        # The six Beauville gcd atoms are pairwise coprime.
+        atoms = (u, v, e, qx, qy, qz)
+        assert all(gcd(atoms[i], atoms[j]) == 1
+                   for i in range(len(atoms)) for j in range(i + 1, len(atoms)))
+        assert gcd(e, g) == 1
 
         # Exact trident assertions.
         assert gcd(qx, qy) == gcd(qx, qz) == gcd(qy, qz) == 1
@@ -124,8 +130,8 @@ def main():
     print("first examples by orientation:")
     for name in ("qX", "qY", "qZ"):
         print(f"  {name}: {examples.get(name)}")
-    print("PASS: pairwise coprimality, prime classes, qX|g, qY,qZ coprime to g,")
-    print("      and the two product-only complementary-gcd identities.")
+    print("PASS: six-factor pairwise coprimality, trident prime classes, qX|g,")
+    print("      qY,qZ coprime to g, and both product-only complementary-gcd identities.")
 
 
 if __name__ == "__main__":
