@@ -85,12 +85,12 @@
     {
       "id": "SRC-ASI-POLY3",
       "author": "Valery Asiryan",
-      "title": "Factorization patterns for the third Sharipov cuboid polynomial",
-      "identifier": "arXiv:2611.01009",
-      "url": "https://arxiv.org/abs/2611.01009",
+      "title": "Excluding 54 of the 76 Nontrivial Factorization Patterns of the Cuboid Polynomial P_{a,b,u}(t)",
+      "identifier": "arXiv:2611.10012",
+      "url": "https://arxiv.org/abs/2611.10012",
       "type": "preprint",
       "status": "external_partial_theorem",
-      "notes": "Excludes 54 of 76 nontrivial degree-partition patterns; 22 remain."
+      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility."
     },
     {
       "id": "SRC-ST",
@@ -138,7 +138,7 @@
       "url": "https://github.com/yachi/lean-playground",
       "type": "external_formalization",
       "status": "source_inspected_not_built_locally",
-      "notes": "Kummer descent, 91 finite fiber certificates and related arithmetic restrictions."
+      "notes": "Source-inspected, not locally built. Large Lean 4/Mathlib library: Kummer rank-one reduction and quarter-triangle condition, 91 unconditional Peschmann-fiber descent certificates, no face diagonal prime power, every edge has at least three distinct prime factors, prime-support classification, twist rigidity, Gaussian bridges, polynomial-cuboid constraints, and 54/76 third-polynomial factor-pattern results (latest inspected commit 94081f85, 2026-11-07)."
     },
     {
       "id": "SRC-RFISH",
@@ -155,7 +155,7 @@
       "title": "Perfect-cuboid formal and computational packages",
       "type": "grey_literature_archive",
       "status": "unverified",
-      "notes": "Some packages explicitly uncompiled/unreviewed; do not count as verified theorems."
+      "notes": "Large machine-assisted grey-literature programme. Its own landing pages explicitly distinguish bounded search, partial computations, unexecuted Chabauty specifications and open global problem. See separate records for the 2026-11-08 independent recomputation papers. Do not treat every package claim as a theorem; inspect per-claim evidence and corrections."
     },
     {
       "id": "SRC-YELLE",
@@ -206,6 +206,106 @@
       "type": "method_reference",
       "status": "standard_method_exposition",
       "notes": "States the descent maps for y^2=x^3+ax^2+bx and the rank identity 2^(r+2)=|Im(alpha_E)||Im(alpha_E')|. Used as a method reference for the rank-zero quartic in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md."
+    },
+    {
+      "id": "SRC-ANDO-CHABAUTY",
+      "author": "Daiki Ando",
+      "title": "Chabauty–Coleman on fibres of the perfect cuboid surface",
+      "identifier": "GitHub research repository; paper and scripts, revised 2026-03-08",
+      "url": "https://github.com/nkc-daiki/perfect-cuboid-chabauty",
+      "type": "computational_preprint_and_code",
+      "status": "bounded_claim_requires_audit",
+      "notes": "Claims exclusion for integer Saunderson parameter r=2,...,500 using genus-5 to genus-2 Prym map, 2-Selmer rank-zero computations and two-differential Coleman bounds. Useful fibre method. Preliminary audit: the manuscript's generic-rank arguments from finitely many specializations are invalid (finite exceptional sets may contain those samples); this does not by itself refute its separately computed finite list. Its broader no-section and 15|Q statements need independent audit. The full Magma run has not been reproduced here."
+    },
+    {
+      "id": "SRC-WEILUN-DA",
+      "author": "Weilun Da",
+      "title": "Perfect parallelepipeds and the perfect cuboid: two conjectures, four special loci, and a Gaussian criterion",
+      "identifier": "Zenodo DOI:10.5281/zenodo.21885730, 2026-08-11",
+      "url": "https://zenodo.org/records/21885730",
+      "type": "preprint",
+      "status": "unreviewed_research_lead",
+      "notes": "Reports four cuboid-free loci covering 382 primitive examples up to common perpendicular edge 9,000,000; proves a two-parameter near-parallelepiped family cuboid-free and gives an iff Gaussian criterion: a nondegenerate t in Q(i) with N(t), N(t^2-1), N(t^2+1) all rational squares. Full PDF/scripts not independently audited in this sweep."
+    },
+    {
+      "id": "SRC-AMRAL-OVERVIEW",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "The perfect cuboid at measured strength: a research programme of machine-assisted search and reduction, recomputed",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-08",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/",
+      "type": "independent_recomputation_preprint",
+      "status": "bounded_recomputation_and_audit",
+      "notes": "Overview of 123-file programme and 22 independent recomputation runs. Explicitly says the global problem remains open. Summarizes corrected fixed-slice closure, p^2q frontier, and bounded searches. Its own scope says some computations were not independently reproduced by its proof-side reviewer."
+    },
+    {
+      "id": "SRC-AMRAL-FIXED",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "No perfect cuboid has an edge and a space diagonal in the ratio 448:1073",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-08",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/fixed-slice/",
+      "type": "computational_preprint",
+      "status": "single_slice_claim_unreviewed_externally",
+      "notes": "Closes one rational slice via a genus-2 curve with two rank-one elliptic quotients, Mordell-Weil sieve, local-height subdivision and quadratic Chabauty at 11. The paper reports errors in the precursor QC series (normalization and missing division-polynomial factor). Reviewer did not independently recompute the p-adic function series or subdivision; use as a method lead, not a global result."
+    },
+    {
+      "id": "SRC-AMRAL-1E12",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "No perfect cuboid with body diagonal below 10^12: a Gaussian common-hypotenuse search",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-02",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/",
+      "type": "bounded_computation_preprint",
+      "status": "bounded_recomputation_inside_existing_bounds",
+      "notes": "Reports exact exhaustive search g<=10^12 and odd edge<=10^9, with planted-near-miss drills. Explicitly states it lies inside Matson's older odd-edge bound 2.5e13 and adds no global mathematical exclusion. Useful code/search architecture and cross-variable containment."
+    },
+    {
+      "id": "SRC-PW-CONCRANK",
+      "author": "William Paulsen; Graham West",
+      "title": "On perfect cuboids and CN-elliptic curves",
+      "identifier": "Houston Journal of Mathematics 48 (2022), 227–240",
+      "url": "https://www.math.uh.edu/~hjm/Vol48-2.html",
+      "type": "peer_reviewed_article",
+      "status": "foundational_method",
+      "notes": "Encodes hypothetical perfect cuboids as positive configurations on congruent-number elliptic curves; rank-one obstruction was later repaired/proved by Asiryan (2610.10643)."
+    },
+    {
+      "id": "SRC-TOU-PARAM",
+      "author": "Erik R. Tou",
+      "title": "Parameterizations for Rational Cuboids and Pyramids",
+      "identifier": "Mathematics Magazine, DOI:10.1080/0025570X.2025.2540251",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "peer_reviewed_article",
+      "status": "survey_and_parameterization_background",
+      "notes": "Modern elliptic-curve synthesis of rational cuboid parametrizations, extending to Euler pyramids. Useful to map parameterization families and avoid duplicating older constructions."
+    },
+    {
+      "id": "SRC-MATSON",
+      "author": "Robert D. Matson",
+      "title": "Results of computer search for a perfect cuboid",
+      "identifier": "2015; odd edge lower bound 2.5e13",
+      "url": "https://unsolvedproblems.org/S58.pdf",
+      "type": "computational_article",
+      "status": "bounded_search",
+      "notes": "Optimized search excludes odd edge below 2.5e13 and minimum edge below 5e11; AMRAL 1e12 search explicitly lies within this older bound."
+    },
+    {
+      "id": "SRC-RATHBUN",
+      "author": "Randall L. Rathbun",
+      "title": "The Integer Cuboid Table",
+      "identifier": "arXiv:1705.05929",
+      "url": "https://arxiv.org/abs/1705.05929",
+      "type": "computational_preprint",
+      "status": "bounded_dataset_and_algorithm",
+      "notes": "Pythagorean-group search; 167,043 integer cuboids over a stated smallest-edge range. Useful Euler-brick database/search method, not a global cuboid result."
+    },
+    {
+      "id": "SRC-SHARIPOV",
+      "author": "Ruslan Sharipov",
+      "title": "Perfect cuboids and irreducible polynomials",
+      "identifier": "arXiv:1108.5348; Ufa Mathematical Journal 4 (2012)",
+      "url": "https://arxiv.org/abs/1108.5348",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "foundational_reduction",
+      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks."
     }
   ]
 }
