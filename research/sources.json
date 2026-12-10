@@ -935,6 +935,56 @@
       "type": "thesis",
       "status": "foundational_geometry_and_literature",
       "notes": "Foundational geometric treatment and literature summary for the full cuboid surface; antecedent to Stoll–Testa."
+    },
+    {
+      "id": "SRC-PAULSEN-WEST22",
+      "author": "William Paulsen and Graham West",
+      "title": "On perfect cuboids and CN-elliptic curves",
+      "identifier": "Houston J. Math. 48(2) (2022), 227–240",
+      "url": "https://www.math.uh.edu/~hjm/Vol48-2.html",
+      "type": "peer_reviewed_article",
+      "status": "necessary_condition_and_bounded_search",
+      "notes": "A perfect cuboid would induce a congruent number shared by all three Heron angles of its derived cuboid; excludes rank-one congruent-number case and reports tests through 7500. Exact formula-level comparison with repository N and Beauville characters remains open."
+    },
+    {
+      "id": "SRC-TOU25",
+      "author": "Erik R. Tou",
+      "title": "Parameterizations for Rational Cuboids and Pyramids",
+      "identifier": "Mathematics Magazine (online 2025-09-29), DOI:10.1080/0025570X.2025.2540251",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "peer_reviewed_article",
+      "status": "rational_cuboid_parameterization",
+      "notes": "Combines classical rational-cuboid parameterizations with elliptic-curve methods and extends to Euler pyramids. Rational cuboid here requires rational edges and face diagonals, not the body diagonal; compare with master-tuple/Euler-brick layer only."
+    },
+    {
+      "id": "SRC-MACLEOD-ALMOST13",
+      "author": "Allan J. MacLeod",
+      "title": "Computation of Perfect “Almost-Cuboids”",
+      "identifier": "Glasnik Matematicki 48(1) (2013), 23–29; DOI:10.3336/gm.48.1.02",
+      "url": "https://doi.org/10.3336/gm.48.1.02",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_parallelepiped_elliptic_descent",
+      "notes": "Parallelepipeds with four rectangular faces, rational lengths and face/space diagonals; uses elliptic curves and descent. Adjacent geometry, not the orthogonal cuboid system."
+    },
+    {
+      "id": "SRC-SAWYER-REITER11",
+      "author": "Jorge F. Sawyer and Clifford A. Reiter",
+      "title": "Perfect parallelepipeds exist",
+      "identifier": "Math. Comp. 80 (2011), 1037–1040; DOI:10.1090/S0025-5718-2010-02400-7; arXiv:0907.0220",
+      "url": "https://doi.org/10.1090/S0025-5718-2010-02400-7",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_geometry_existence",
+      "notes": "Constructs integer parallelepipeds with all edges, face diagonals and body diagonals integral. These are generally non-rectangular and do not solve the perfect cuboid problem."
+    },
+    {
+      "id": "SRC-SOKOLOWSKY14",
+      "author": "Benjamin D. Sokolowsky, Amy G. VanHooft, Rachel M. Volkert, and Clifford A. Reiter",
+      "title": "An infinite family of perfect parallelepipeds",
+      "identifier": "Math. Comp. 83 (2014), 2441–2454; DOI:10.1090/S0025-5718-2013-02791-3",
+      "url": "https://doi.org/10.1090/S0025-5718-2013-02791-3",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_geometry_infinite_family",
+      "notes": "Proves an infinite family of perfect parallelepipeds with two nonparallel rectangular faces and develops two conjectures whose truth would imply no perfect cuboid. Orthogonality remains the missing specialization."
     }
   ]
 }
