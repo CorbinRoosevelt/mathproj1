@@ -132,3 +132,8 @@ The fourth half `Q_Sigma` contributes the Kummer vector `([(E+G)(E+D)],[(E+G)(G+
 ## External 2-cover descent comparison
 
 Hast (arXiv:2009.10313v4) realizes 2-descent on genus-two curves through genus-five Kummer hyperplane sections and an isogeny of the genus-five Jacobian to a restriction of scalars of a genus-one Jacobian. The Cassels squareclass map (J(k)/2J(k)\to L^*/L^{*2}k^*) is a useful analogue for thinking about our six-sum Kummer parity matrix. It is not the same Jacobian or curve: the repository's genus-five master fibre is not shown to be a 2-cover quotient of a genus-two curve. A concrete bridge would require an explicit genus-two quotient and pullback of the six atom/sum functions.
+
+
+## Infinity character-table crosslink (M-89)
+
+The six physical Kummer sum functions (B+E,B+G,B+D,E+G,E+D,G+D), after common scaling, have divisor coefficient vectors at the eight rational infinity points equal to the six weight-one/weight-two characters of ((\mathbb Z/2)^3). They are the six edges of the character-space K4; the missing weight-three character is the triple-product genus-two quotient. See GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
