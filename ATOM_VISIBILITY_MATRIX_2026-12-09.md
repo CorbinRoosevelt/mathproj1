@@ -1,195 +1,181 @@
-# The atom-visibility matrix: a one-dimensional blind square-class direction
+# The atom-visibility matrix: the residual square-class direction
 
 **Date:** 2026-12-09  
-**Status:** exact finite-dimensional linear-algebra theorem on the six-atom incidence model. This is a new synthesis of the existing incidence and product-only crosswalks, not a cuboid obstruction and not an absolute novelty/priority claim.
+**Status:** exact finite-dimensional linear-algebra synthesis over \(\mathbb F_2\). This combines the physical six-atom incidence, product-only partial-coordinate support, and master-tuple E1 gcd selectors. It is not a cuboid obstruction and makes no absolute novelty claim.
 
-## 1. Why another matrix is useful
+## 1. Setup and the three matrices
 
-The repository already has the physical edge/diagonal incidence matrix (M) and the derived-triangle character matrix (T). It established that (T) adds no row-space dimension to (M). The product-only analysis supplies a different kind of information: for a prime dividing the odd edge, the atom (v), (u), or (q_A) identifies the only coordinate (x), (y), or (z) that can carry an intermediate valuation.
-
-The new calculation puts these two descriptions into one linear map. It answers a precise question:
-
-> After recording (i) which physical lengths contain each gcd atom and (ii) which product-only coordinate can be partial, how much of the six-atom square-class data remains invisible?
-
-Exactly one independent direction remains.
-
-## 2. The three matrices
-
-Order the six formal atom coordinates as
-[
-(u,v,e,q_A,q_B,q_C).
-]
-All matrices below are over (mathbb F_2), so a vector records the parity of the exponent of each atom in a formal square class.
-
-The physical length-incidence matrix, with rows (A,B,C,D), is
-[
+Order the six pairwise-coprime physical gcd atoms as
+\[
+(u,v,e,q_A,q_B,q_C),
+\]
+where
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),
+\]
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+The physical length-incidence matrix, with rows \(A,B,C,D\), is
+\[
 M=
-egin{pmatrix}
-1&1&0&1&0&0\
-0&1&1&0&1&0\
-1&0&1&0&0&1\
+\begin{pmatrix}
+1&1&0&1&0&0\\
+0&1&1&0&1&0\\
+1&0&1&0&0&1\\
 0&0&0&1&1&1
-end{pmatrix}.
-]
-The three derived-triangle gcd-character rows are
-[
+\end{pmatrix}.
+\]
+The derived-triangle character matrix is
+\[
 T=
-egin{pmatrix}
-1&1&0&0&1&1\
-0&1&1&1&0&1\
+\begin{pmatrix}
+1&1&0&0&1&1\\
+0&1&1&1&0&1\\
 1&0&1&1&1&0
-end{pmatrix}.
-]
-As already proved in the connection atlas,
-[
-T_A=M_A+M_D,quad T_B=M_B+M_D,quad T_C=M_C+M_D.
-]
-Thus (T) is redundant once (M) is known.
+\end{pmatrix}.
+\]
+Its rows satisfy
+\[
+T_A=M_A+M_D,\quad T_B=M_B+M_D,\quad T_C=M_C+M_D.
+\]
+Thus \(T\) adds no row-space dimension to \(M\).
 
-Now encode the product-only *partial-coordinate selector*. The rows are ordered (x,y,z), and record respectively the atom (v,u,q_A):
-[
+The product-only normal form has \(x=E-B,\ y=F-C,\ z=D-G\), and the one-partial-coordinate theorem gives
+\[
+\gcd(x,A^2/x)=v,\quad
+\gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A.
+\]
+Encode only the possible partial-coordinate selector—not the actual valuation—by
+\[
 P=
-egin{pmatrix}
-0&1&0&0&0&0\
-1&0&0&0&0&0\
+\begin{pmatrix}
+0&1&0&0&0&0\\
+1&0&0&0&0&0\\
 0&0&0&1&0&0
-end{pmatrix}.
-]
-This is deliberately a selector, not a claim that every prime in the selected atom actually has intermediate valuation. The theorem says only that these are the unique atoms which *can* support a partial valuation in the corresponding coordinate.
+\end{pmatrix}.
+\]
 
-## 3. Exact rank and kernel calculation
+## 2. Exact rank and kernel
 
-The ranks are
-[
-operatorname{rank}(M)=3,quad
-operatorname{rank}(T)=2,quad
-operatorname{rank}inom MT=3,
-]
-and, crucially,
-[
-oxed{operatorname{rank}egin{pmatrix}M\Pend{pmatrix}=5.}
-]
-Equivalently, adding the product-only selector contributes exactly two new independent binary constraints beyond the physical incidence matrix. Since there are six atom coordinates, the combined kernel is one-dimensional:
-[
-oxed{
-keregin{pmatrix}M\Pend{pmatrix}
-=langle(0,0,1,0,1,1)angle.
-}
-]
-The sole residual formal square-class direction is therefore
-[
-oxed{[e q_B q_C].}
-]
-
-For comparison, a basis of (ker M) is
-[
-k_1=(1,0,0,1,0,1),quad
-k_2=(0,1,0,1,1,0),quad
+All calculations are over \(\mathbb F_2\). Direct elimination gives
+\[
+\operatorname{rank}(M)=3,\quad
+\operatorname{rank}(T)=2,\quad
+\operatorname{rank}\binom MT=3,
+\]
+and
+\[
+\boxed{\operatorname{rank}\begin{pmatrix}M\\P\end{pmatrix}=5.}
+\]
+A basis of \(\ker(M)\) is
+\[
+k_1=(1,0,0,1,0,1),\quad
+k_2=(0,1,0,1,1,0),\quad
 k_3=(0,0,1,0,1,1).
-]
+\]
 The selector acts by
-[
-P k_1=(0,1,1),quad P k_2=(1,0,1),quad P k_3=(0,0,0).
-]
-Thus it detects two of the three old incidence-kernel directions and leaves exactly (k_3). Since every row of (T) lies in the row space of (M), the Beauville/derived-triangle character rows also annihilate all three vectors (k_i); they do not remove this residual direction by linear incidence alone.
+\[
+Pk_1=(0,1,1),\quad Pk_2=(1,0,1),\quad Pk_3=(0,0,0).
+\]
+Therefore
+\[
+\boxed{
+\ker\begin{pmatrix}M\\P\end{pmatrix}
+=\langle(0,0,1,0,1,1)\rangle
+=\langle[e q_Bq_C]\rangle.
+}
+\]
+The residual direction has a meaningful physical interpretation: it is the common factor of the two even edges multiplied by the two E1 cross-gcds attached to the even edges.
 
-This is the useful refinement of the earlier matrix calculation: the product-only valuation geometry raises the observable rank from 3 to 5, but it does not make the six-atom system injective.
+The derived-triangle character rows do not remove this direction, because they already lie in the row space of \(M\). Their non-\(2^k\)-square and quarter-character properties are additional arithmetic input, not extra incidence rows.
 
-## 4. Arithmetic meaning of the remaining direction
+## 3. E1 completion: one even-edge orientation is enough
 
-The residual class
-[
-[e q_B q_C]
-]
-has a particularly meaningful shape:
-- (e=gcd(B,C)) is the common factor of the two even edges;
-- (q_B=gcd(B,F)) and (q_C=gcd(C,E)) are the two E1 cross-gcds *not* attached to the odd edge;
-- every prime in (q_Bq_C) is (1mod4);
-- the three classes ([u q_A q_C]), ([v q_A q_B]), and ([e q_B q_C]) are the three nonzero Beauville/kernel classes in the inspected formalization, with the external formal source inspected but not rebuilt locally.
-
-So the unique direction missed by the physical-incidence plus product-only-selector matrix is not an arbitrary combination: it is exactly the even-edge common atom times the two even-edge E1 cross-gcds.
-
-The derived-triangle gcd characters
-[
-K_A=uvq_Bq_C,quad K_B=veq_Aq_C,quad K_C=ueq_Aq_B
-]
-do not add linear detection of this kernel direction, because they are already (M)-row combinations. Their non-(2^k)-square properties and quarter-character refinements are genuinely arithmetic input, not more rows of the same incidence matrix.
-
-## 5. Cross-program consequences and a targeted research problem
-
-This isolates a concrete missing bridge rather than saying vaguely that the atom-to-half-angle map is unknown.
-
-1. **E1 route.** The residual class contains (q_Bq_C), while the master-tuple E1 normalizations are (gq_A,gq_B,gq_C), with (q_Amid g) and (q_B,q_Cperp g). The E1 primitive-pair factorization (g_0=delta c), (c=gcd(a^2+b^2,mn)), is supported on Gaussian split primes. A prime-by-prime comparison of (e q_Bq_C) with (c) and the four signed factors (d_{++},d_{--},d_{+-},d_{-+}) is now a sharply specified target.
-2. **Kummer-T route.** For odd (pmid N), the T-branch allocation chooses one half-angle coordinate (t_i), and the sign of its valuation chooses (Delta_i^-) or (Delta_i^+). The physical valuation formula determines whether (p) lies in an atom and the parity of its pair-valuation gap. The missing theorem can now be phrased as: determine whether the residual class (e q_Bq_C) controls a forced parity or signed-(Delta) pattern for the primes whose atom is (e,q_B,) or (q_C). No such map is proved here.
-3. **Prime 5.** The unique-5-atom theorem says exactly one of the six atoms contains 5. If that atom is (e,q_B,) or (q_C), the residual class has odd 5-adic exponent; if it is (u,v,) or (q_A), the residual class is a 5-adic unit. This converts the four-pattern E1 5-adic signature into a direct test of the one-dimensional blind direction. It is a necessary-condition crosswalk, not an obstruction.
-4. **Modular/Picard route.** The level-8 and Beauville data must contribute information not expressible by (M), (T), and (P). The residual class is a natural candidate for the character on which a Galois, theta, or divisor-theoretic refinement should be tested.
-
-A useful next experiment is therefore not another unstructured residue search. For each prime (p), build a table with columns:
-[
-	ext{atom}(p),quad
-(v_p(L_r),v_p(L_s))mod2,quad
-	ext{partial coordinate},quad
-iota(p),quad
-operatorname{sgn}v_p(t_{iota(p)}),quad
-Delta_{iota(p)}^pm,quad
-v_p(gq_A,gq_B,gq_C).
-]
-Start with the three residual atoms (e,q_B,q_C), especially (p=3,5). The desired output is a theorem or a counterexample to a proposed incidence rule, not a pattern promoted from a finite sample.
-
-## 6. Scope and verification
-
-The matrix ranks and kernels are exact finite-dimensional calculations over (mathbb F_2). They use the established six-atom incidence and one-partial-coordinate theorem. No new cuboid, Euler brick, or rational point is constructed; no E1, Kummer, abc, or Vojta obstruction is proved. In particular, this calculation does not settle the perfect-cuboid problem.
-
-**Novelty boundary:** the ingredients and the earlier (M,T) calculation were already recorded. The new synthesis is the addition of the product-only selector (P), the exact rank-five result, and the identification of its one-dimensional kernel with ([e q_Bq_C]). This is new relative to the repository's prior atlas; absolute priority is not claimed.
-
-
-## 7. E1 completion: one even-edge orientation kills the blind direction
-
-The master-tuple cross-gcd identities give the three E1 normalization gcds
+For the master tuple, the three E1 normalization gcds satisfy
 \[
 h_A=gq_A,\qquad h_B=gq_B,\qquad h_C=gq_C,
 \]
-with \(q_A\mid g\) and \(\gcd(g,q_B)=\gcd(g,q_C)=1\). At the level of atom square classes, the ratios \(h_i/g\) record \(q_i\). In particular, either even-edge orientation \(h_B/g=q_B\) or \(h_C/g=q_C\) supplies one of the missing coordinates.
+with \(q_A\mid g\) and \(\gcd(g,q_B)=\gcd(g,q_C)=1\). Thus the normalized ratios \(h_i/g\) record the corresponding \(q_i\).
 
 Let
 \[
-Q_B=(0,0,0,0,1,0),\qquad Q_C=(0,0,0,0,0,1)
+Q_A=(0,0,0,1,0,0),\quad
+Q_B=(0,0,0,0,1,0),\quad
+Q_C=(0,0,0,0,0,1).
 \]
-be the corresponding selector rows. Then
+Because the residual kernel vector has nonzero \(q_B\) and \(q_C\) coordinates but zero \(q_A\) coordinate,
 \[
-\boxed{\operatorname{rank}\begin{pmatrix}M\\P\\Q_B\end{pmatrix}
-=\operatorname{rank}\begin{pmatrix}M\\P\\Q_C\end{pmatrix}=6.}
+\boxed{
+\operatorname{rank}\begin{pmatrix}M\\P\\Q_B\end{pmatrix}
+=\operatorname{rank}\begin{pmatrix}M\\P\\Q_C\end{pmatrix}=6,
+}
 \]
-By contrast, adding only \(Q_A=(0,0,0,1,0,0)\) leaves rank 5, because \(Q_A\) annihilates \((0,0,1,0,1,1)\). Thus the asymmetry already proved in the master tuple has an exact linear-algebra interpretation:
+whereas
+\[
+\operatorname{rank}\begin{pmatrix}M\\P\\Q_A\end{pmatrix}=5.
+\]
+Hence either even-edge E1 orientation completes the six-atom formal support reconstruction; the odd-edge E1 orientation alone does not.
 
-- the odd-edge E1 orientation \(q_A\) does **not** see the residual class;
-- either even-edge E1 orientation \(q_B\) or \(q_C\) sees it and makes the six-atom formal square-class vector recoverable.
+This is a precise linear-algebra interpretation of the asymmetry in the master-tuple gcd split. It does **not** show that the numerical E1 square condition is impossible, that the recovered class has a forbidden value, or that the E1 conjecture holds.
 
-This is stronger than merely observing that \(q_Bq_C\) occurs in the residual class. It says that one appropriately normalized even-edge E1 gcd is sufficient to complete the incidence system. The result is still only a support/square-class reconstruction: it does not show that the numerical E1 square condition is impossible or that the recovered class has a forbidden value.
+## 4. Prime-local fingerprints
 
-A direct reconstruction is now available. The \(P\)-rows identify \(u,v,q_A\); one even-edge E1 ratio identifies \(q_B\) or \(q_C\); the physical length-incidence equations then recover the remaining atoms. Equivalently, the displayed augmented matrix has trivial kernel. This gives a precise target for any attempt to transfer the E1 arithmetic into the Kummer or modular coordinates.
+### Prime 3
 
+Every prime divisor of any \(q\)-atom is \(1\bmod4\). Therefore
+\[
+3\nmid q_Aq_Bq_C,\qquad
+3\mid e q_Bq_C\iff3\mid e.
+\]
+So the residual class detects the \(e\)-orientation at 3. It does not yet determine which half-angle parameter receives 3.
 
-## 8. Prime-local fingerprints of the residual class
+### Prime 5
 
-The residual class also has useful exact local fingerprints.
+Exactly one of the six atoms contains 5. The residual class has odd 5-adic valuation exactly when that atom is \(e,q_B,\) or \(q_C\). The E1 signature theorem gives the following refinement:
+| Unique 5-atom | E1 signature \((v_5(h_A),v_5(h_B),v_5(h_C))\) | Residual valuation parity |
+|---|---|---:|
+| \(u\) or \(v\) | \((r,r,r)\) | 0 |
+| \(e\) | \((r,r,r)\) | 1 |
+| \(q_A\) | \((r+a,r,r)\), \(a\ge1\) | 0 |
+| \(q_B\) | \((0,b,0)\), \(b\ge1\) | 1 |
+| \(q_C\) | \((0,0,c)\), \(c\ge1\) | 1 |
 
-- **At \(p=3\):** every prime in \(q_A,q_B,q_C\) is \(1\bmod4\), so \(3\nmid q_Aq_Bq_C\). Therefore
-  \[
-  3\mid e q_Bq_C\quad\Longleftrightarrow\quad 3\mid e.
-  \]
-  If \(3\mid N\) in a Kummer-T branch, the physical valuation theorem places 3 either in one of \(u,v,e\) or in no atom; the residual class distinguishes the \(e\)-orientation from the \(u,v\), and no-atom cases. This does not yet tell us which \(t_i\) receives 3.
+Here \(r\ge0\). The residual class separates \(e\) from \(u,v\), which can have the same E1 valuation signature.
 
-- **At \(p=5\):** exactly one of the six atoms contains 5. The residual class has odd 5-adic exponent precisely when that atom is \(e,q_B,\) or \(q_C\). Combining this with the E1 signature theorem gives:
-  
-  | Unique 5-atom | E1 signature \((v_5(h_A),v_5(h_B),v_5(h_C))\) | \(v_5(e q_Bq_C)\bmod2\) |
-  |---|---|---:|
-  | \(u\) or \(v\) | \((r,r,r)\) | 0 |
-  | \(e\) | \((r,r,r)\) | 1 |
-  | \(q_A\) | \((r+a,r,r)\), \(a\ge1\) | 0 |
-  | \(q_B\) | \((0,b,0)\), \(b\ge1\) | 1 |
-  | \(q_C\) | \((0,0,c)\), \(c\ge1\) | 1 |
+## 5. Cross-program interpretation and next theorem target
 
-  Here \(r\ge0\), and the \(u,v,e\) rows have support \(000\) if \(r=0\) and \(111\) if \(r>0\). In the \(q_A\) row the support is \(111\), with the first valuation strictly larger. Thus the residual class refines the E1 5-adic support signature exactly where the \(u,v,e\) alternatives remain grouped together: it separates \(e\) from \(u,v\).
+The six atoms have three distinct roles:
+1. \(M\) records physical support in \(A,B,C,D\).
+2. \(P\) records which product-only coordinate can have an intermediate valuation.
+3. \(Q_B\) or \(Q_C\) records one even-edge E1 cross-gcd and completes the support data.
 
-These are prime-local consequences of the already-proved atom and E1 valuation lemmas. They are not new congruence obstructions. Their value is diagnostic: \(p=3\) and \(p=5\) are the first primes at which to test the missing physical-atom-to-half-angle-index map.
+The remaining unresolved map is
+\[
+\text{atom}(p)\longrightarrow
+(v_p(L_r),v_p(L_s))\longrightarrow
+i(p)\longrightarrow
+\operatorname{sgn}v_p(t_{i(p)})\longrightarrow
+\Delta_{i(p)}^\pm.
+\]
+M-18 determines whether an odd prime enters \(N=\operatorname{sf}(ABCD/2)\) from physical valuation gaps. The Kummer-T local theorem says exactly one half-angle parameter has nonzero valuation for each odd \(p\mid N\), and its sign chooses a signed pair factor. M-19 identifies the residual physical atom direction but does not yet join these two allocations.
+
+The first tests should be \(p=3,5\):
+- at 3, distinguish \(e\) from \(u,v\) and from no-atom support;
+- at 5, combine the unique-atom theorem with the four allowed E1 signatures;
+- then compare the result with \(d_{++},d_{--},d_{+-},d_{-+}\) and the signed \(\Delta_i^\pm\).
+
+This is a theorem target, not a finite-sample conjecture promoted to proof.
+
+## 6. Scope and dependencies
+
+- Physical six-atom identities and valuation support: M-16, M-18.
+- Derived-triangle gcd characters: DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md.
+- Product-only partial-coordinate support: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md.
+- Master-tuple E1 gcd split: MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md.
+- Unique 5-atom and E1 valuation signatures: E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md.
+- Kummer-T allocation and signed factors: TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md and TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md.
+- Repository-wide graph: SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md.
+
+The matrix ranks and kernels are exact finite-dimensional calculations. The product-only selector records possible partial-coordinate support, not actual valuations. External Beauville formalizations were inspected but not rebuilt locally. No perfect cuboid is constructed or excluded.
