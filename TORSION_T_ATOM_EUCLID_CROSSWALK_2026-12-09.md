@@ -235,3 +235,8 @@ Existing inputs:
 - E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md: four E1 normalization support patterns and Plick crosswalk.
 
 The complementary-factor identity is registered as M-17. The physical six-atom to signed-factor incidence table remains open. The perfect-cuboid problem remains open.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
