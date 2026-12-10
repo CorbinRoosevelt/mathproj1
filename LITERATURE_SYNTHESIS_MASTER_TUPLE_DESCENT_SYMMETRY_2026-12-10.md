@@ -302,3 +302,37 @@ The repository already records three successive polynomial papers; their scopes 
 **Connection to our local matrix.** The degree-12 argument is particularly relevant methodologically: it converts polynomial factorization into a finite local support/degree-pattern problem, using \(2\)-adic valuations and a Gaussian norm obstruction. Our six-atom decoder likewise converts physical gcd data into a finite \(\mathbb F_2\) support vector, while M-24/M-25 lift support to \(p\)-adic valuations. A plausible crosswalk is to express the three Sharipov polynomial factor constants in terms of the six atoms and compare their \(\mathbb Q_2\)- and \(\mathbb Q_2(i)\)-square classes with the M-22 observation rows. This remains a proposed calculation; the polynomial factorization normal form is not a direct theorem about the M-25 \(N_i\).
 
 The first and second polynomial results use low-genus arithmetic (rank zero on a genus-one quotient; rank-one Chabauty on genus two), while Peschmann's final square condition leads to a genus-three curve and three elliptic quotients. This suggests an efficient strategy: use the lower-genus polynomial models to eliminate parameter subfamilies before invoking the more expensive genus-three/Mordell–Weil fiber machinery. The exact parameter maps and exceptional loci must be checked before combining these methods.
+
+
+## 10. Cipollini's genus-five curve and correlated Kummer halves
+
+Source: Ricky Cipollini, *Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem*, arXiv:2609.14526v1. The paper closes the 968 fibers complementary to Peschmann's 1,072, giving a reported complete exclusion of the 2,040 admissible fibers with \(m\le100\). It remains a bounded-fiber theorem; the variable Euclid pair \((a,b)\) is unbounded even on a fixed \((m,n)\)-fiber.
+
+The most portable borrowed construction is the genus-five curve
+\[
+C_{U,V,W}:\quad y_U^2=\tau^2+U^2,\quad y_V^2=\tau^2+V^2,\quad y_W^2=\tau^2+W^2,
+\]
+together with four split elliptic quotients \(E_{UV},E_{UW},E_{VW},E_\Sigma\). A positive point gives explicit halves \(Q_{ij}\) and \(Q_\Sigma\) of the corresponding elliptic points. Consequently all four points have trivial 2-Kummer images, but their halves are correlated through the same \((\tau,y_U,y_V,y_W)\). This is stronger than treating four elliptic quotient rank calculations independently.
+
+### Exact physical-coordinate crosswalk (M-26)
+
+For the repository's master tuple,
+\[
+A=U_1U/g,\quad B=V_1U/g,\quad C=U_1V/g,\quad
+E=W_1U/g,\quad G=\sqrt M/g,\quad D=\sqrt{F_{\rm master}}/g,
+\]
+Cipollini's coordinates are exactly
+\[
+(\tau,y_U,y_V,y_W)=\left(\frac{UB}{A},\frac{UE}{A},\frac{UG}{A},\frac{UD}{A}\right).
+\]
+This is checked by direct substitution and the face-diagonal equations. It identifies the genus-five point with physical ratios in our notation. M-25's partition \(N_{\rm odd}=N_1N_2N_3\), \(N_1\mid A,N_2\mid B,N_3\mid C\), therefore becomes
+\[
+N_1\mid U_1U/g,\quad N_2\mid V_1U/g,\quad N_3\mid U_1V/g.
+\]
+The prime-to-index information is now in the same coordinate system as Cipollini's curve, but no pullback theorem from the six atom divisors to the elliptic halves has been proved.
+
+See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md for the exact formulas, all four doubling points and halves, the Kummer interpretation, fiber-method breakdown, reproducibility caveat, and next calculations.
+
+### What is not imported as a theorem here
+
+The \(m\le100\) fiber census is recorded as an external preprint theorem claim, not a global result and not independently rerun by this repository. The paper's p-adic height sieve relies on an all-order coefficient bound whose derivation is assigned to a companion-package proof file. The package's zip artifact and its all-order proof have not yet been independently inspected or replayed here. Preserve this audit gap; do not overstate the fiber theorem or its computational verification.
