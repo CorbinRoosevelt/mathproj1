@@ -1886,7 +1886,7 @@ The exact identities, quartic birational map, and finite-field counts are checke
 
 ### §83 literature sweep and E1 gcd normalization update
 
-A fresh literature-first sweep is recorded in \`LITERATURE_SWEEP_2026-12-09.md\`. The source registry now has 35 records and the claim database has 44 entries. New entries include:
+A fresh literature-first sweep is recorded in \`LITERATURE_SWEEP_2026-12-09.md\`. The source registry now has 36 records and the claim database has 47 entries. New entries include:
 - Asiryan's third-polynomial paper, correctly identified as arXiv:2611.10012 (the former registry ID 2611.01009 was wrong); its \(2\)-adic factorization normal form excludes 54/76 nontrivial complete-factorization degree patterns, leaving 22, but does not exclude rational roots.
 - Weilun Da's unreviewed Gaussian criterion \(N(t),N(t^2-1),N(t^2+1)\in\mathbb Q^2\), a potential coordinate bridge to E1 and the product-only Gaussian formulation.
 - AMRAL's 448:1073 fixed-ratio genus-two/Mordell–Weil sieve/quadratic-Chabauty claim and its bounded \(g\le10^{12}\) search; both are explicitly limited in scope. The fixed-slice proof's p-adic series/subdivision were not independently recomputed by its proof-side reviewer.
