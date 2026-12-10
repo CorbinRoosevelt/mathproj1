@@ -273,6 +273,18 @@ Z=f_1^2f_2^2+f_1^2f_3^2-f_2^2f_3^2=16{,}867{,}521>0.
 \]
 The original quadratic equation (before discarding one sign) remains valid. The manuscript's separate geometric-progression exclusion can be repaired by proving its denominator nonzero directly; it does not need the false sign assertion.
 
+A second proof gap affects its claimed complete-splitting branch exclusion. With the manuscript's own substitution
+\[
+X=z^2,\qquad Y=z(x_2^2-x_1^2)/2,\qquad
+u=x_1x_2,\qquad x_1^2+x_2^2=2z^2,
+\]
+direct expansion gives
+\[
+Y^2=X^3-u^2X,
+\]
+not \(X^3-X\). The fixed curve \(E_1:y^2=X^3-X\) would require \(u^2=1\), but the manuscript has \(x_1,x_2>1\), hence \(u>1\). Its "complete splitting" conditions do not imply \(u=1\). The correct curve is the variable congruent-number curve \(E_u:y^2=X^3-u^2X\), whose rational points are not excluded by the cited rank-zero fact for \(E_1\). Thus Theorem 4's stated elliptic-curve contradiction is not established as written.
+
+
 The bounds \(f_1>1\) and \(f_2/f_1<\sqrt2\) are already consequences of the product-only inequalities in the repository: \(z>1\) and \(y^2<2z^2\) follow from \(Q>0\) and \(x>y>z\). Its geometric-progression exclusion \(f_2^2\ne f_1f_3\) is the existing \(y^2\ne xz\) condition. The manuscript's 2-adic parity condition is likewise the valuation of the existing square identity \(R=\kappa^2\).
 
 ## 9. Research consequence
