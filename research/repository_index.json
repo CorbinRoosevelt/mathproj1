@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d6c46f80e329385184d4d746c8583bc2047d2c90",
+  "snapshot_commit": "1695a230cd9c6009d46b9540862c98dbdc348da8",
   "count": 216,
   "entries": [
     {
@@ -1289,7 +1289,7 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "a57aeb8f9da5ede196b51b33f97910db30d4a018",
+      "blob_sha": "97dc98cd244959da1457d2122eba4f7abece4c55",
       "size_bytes": 9703,
       "category": "research_note"
     },
