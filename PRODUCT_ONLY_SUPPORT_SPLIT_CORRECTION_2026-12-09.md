@@ -362,7 +362,11 @@ Equivalently, the primewise allocation can be written
 \boxed{d_{++}=\gcd(s,d_{++})\,\gcd(r,d_{++}),\qquad
 \gcd(r,g)=\frac{g}{\gcd(s,g_-)}.}
 \]
-Here \(g_+\mid r\), \(d_{--}\mid r\), and \(g_-\) is the product \(d_{--}d_{++}\); the identity \(\gcd(s,g_-)=\gcd(s,d_{++})\) uses \(\gcd(s,d_{--})=1\).
+Here \(g_+\mid r\), \(d_{--}\mid r\), and \(g_-=d_{--}d_{++}\); the identity \(\gcd(s,g_-)=\gcd(s,d_{++})\) uses \(\gcd(s,d_{--})=1\). In particular,
+\[
+\boxed{g_-=\gcd(s,g_-)\,\gcd(r,g_-),\qquad
+\gcd(r,g)=g_+\gcd(r,g_-).}
+\]
 
 This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \(d_0=d_{--}g_+\) with \(g_+=d_{+-}d_{-+}\), it also gives
 \[
