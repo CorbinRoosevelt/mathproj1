@@ -1838,3 +1838,22 @@ and subtraction gives the third Pythagorean equation
 This is an exact three-right-triangle chain, not a contradiction. The elementary proof and a 10,000-case exact integer regression are in the literature-sweep note.
 
 Priority is now to attack E1 using this g,d,e split, the known g=g_+g_- decomposition, and the simultaneous primitive Pythagorean parametrizations. Do not promote the exponent-one blocker from conjecture to theorem. The rank-two Kummer work remains a complementary filter, not a replacement for the master-tuple route.
+
+
+### §81 continuation: crossed Pythagorean triples and the two-adic gap
+
+With the same d,e as above, put α=W_1/d, β=V_1/e, q=uV_2/(de). Then
+\[
+(\xi,\eta)=(\alpha v,eq),\qquad(\mu,\nu)=(\beta v,dq),
+\]
+and the original first Euclid triple is (gu,eβ,dα). If both square conditions hold, the three primitive Pythagorean triples are
+\[
+(gu,e\beta,d\alpha),\quad(\beta v,dq,M_0),\quad(\alpha v,eq,D_0).
+\]
+This is the crossed-Pythagorean system recorded in the literature-sweep note.
+
+The same gcd bridge gives an elementary derivation of the R26 two-adic separation: V_1,V_2 are both divisible by 4, and e=gcd(V_1,V_2). Since (μ,ν) is a primitive Pythagorean pair under the master condition, exactly one of μ,ν is even and its 2-adic valuation is at least 2. Since u,v are odd,
+\[
+|v_2(V_1)-v_2(V_2)|\ge2.
+\]
+As Y=vV_1 and Z=uV_2, this gives 4|Y, 4|Z and |v_2(Y)-v_2(Z)|≥2; in particular at least one even edge is divisible by 16. The result is a direct elementary consequence of the master condition and primitive Pythagorean triples, not a reliance on the AMRAL package (whose Lean files are uncompiled and whose own README says it is not a nonexistence proof).
