@@ -148,3 +148,8 @@ The exact magnitude table here is now combined with the M-28 sum-edge parity tab
 
 ## M-35 signed residue-character refinement
 The sign is now expressed by the normalized leading-unit ratio of the equal-valuation factors in the selected product-difference identity. Its two possible values give the two signs of v_p(t_i) exactly; each ratio factors into two local orientation signs. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md. The physical support and M-34 parity data do not yet determine these signs.
+
+
+## Three-triangle star-code crosslink
+
+M-32 supplies the endpoint gaps/sums that feed the three matching normalizers. Composing those weights with M-76/M-78/M-82 yields the exact star code in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`: the selected torsion index determines one p-divisible normalized leg in each matching triangle, and the three legs share a physical vertex. This geometric encoding does not determine the sign of v_p(t_i), which remains the Gaussian-channel coordinate.
