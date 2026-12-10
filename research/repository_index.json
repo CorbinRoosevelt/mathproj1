@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "881e6dcd2e2efbc37acbbfd772f7002f0c076f67",
+  "snapshot_commit": "7c04b585039283a2fe05ae42d96fbeb1bbd05147",
   "count": 179,
   "entries": [
     {
@@ -863,8 +863,8 @@
     },
     {
       "path": "SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
-      "blob_sha": "359645700f92f9d71300fdf87cd8b05cd98e121a",
-      "size_bytes": 9183,
+      "blob_sha": "699b44b139cccb505188c6ce76ff41f1b73eb454",
+      "size_bytes": 9367,
       "category": "research_note"
     },
     {
