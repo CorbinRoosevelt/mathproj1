@@ -261,3 +261,8 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 ## Earlier Gaussian Pythagorean group prior art
 
 The third-wave literature synthesis now includes Zanardo–Zannier (1991), which identifies primitive Pythagorean triples over number fields with a norm-one torus and explains the split-prime/class-group structure. This is the general prior art behind the later Gaussian group law; it also distinguishes global unit torsion from the repository's local conjugate-prime orientation channel. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
+
+
+## Coupled six-triangle Gaussian generator (2026-12-10)
+
+[COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md](COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md) builds the 12-coordinate split-prime exponent generator for all six normalized Gaussian triangles, writes the exact shared-side gluing equations, and derives the rank-two orientation-character matrix relating the three body-triangle Gaussian orientations to the three torsion signs. It identifies the common-conjugation kernel and crosslinks M-22, M-42, M-53, M-83, and the genus-five Kummer map. The audit script is coupled_six_gaussian_generator_audit.py. The gluing remains nonlinear in Gaussian exponents; no global obstruction is claimed.
