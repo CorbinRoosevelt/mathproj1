@@ -1721,3 +1721,24 @@ A^2=2-s-q,\quad B^2=2+s+q,\quad A^2+B^2=4.
 The three \(t_i\) are rational roots of \(X^3-sX^2+X-q\), and \([q]=[N]\). This is an exact symmetric reformulation, not yet a contradiction.
 
 The complete derivation and the supersession of the earlier weaker local statement are recorded in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This still does not eliminate the all-odd T-target: exactly-one-nonzero local valuations remain possible, and a global argument coupling the three disjoint prime supports is needed.
+
+
+## §77. Coordinatewise squareclasses in the all-odd T-target (2026-12-09)
+
+A further consequence of the all-odd T-target is
+\[
+[t_i(1-t_i^2)]=[N]=[t_1t_2t_3].
+\]
+Dividing by \([t_i]\) gives the three simultaneous identities
+\[
+\boxed{[1-t_i^2]=[t_jt_k]\quad(\{i,j,k\}=\{1,2,3\}).}
+\]
+Thus there are positive rationals \(\rho_i\) such that
+\[
+1-t_i^2=\rho_i^2t_jt_k.
+\]
+Using \(t_jt_k=1-t_i(t_j+t_k)\), this is
+\[
+\rho_i^2=\frac{1-t_i^2}{1-s t_i+t_i^2},\quad s=t_1+t_2+t_3.
+\]
+These coordinatewise square conditions, the prime partition \(N=N_1N_2N_3\), and the symmetric rational-circle condition \(A^2+B^2=4\) are now the exact residual arithmetic package for the all-odd T-target. No contradiction has yet been extracted from their simultaneous rational solvability. See ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
