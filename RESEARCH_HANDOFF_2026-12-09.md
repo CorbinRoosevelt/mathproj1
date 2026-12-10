@@ -1972,3 +1972,19 @@ The current yachi Lean main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 form
 These are external formalized results, source-inspected but not rebuilt in this run. The six-factor pairwise-coprime structure makes each four-factor character product a disjoint union of gcd-atom supports. At least two distinct atoms must have nontrivial odd squarefree part; if exactly two, they must lie in different pair-intersection classes \(\{u,q_B\},\{v,q_C\},\{e,q_A\}\).
 
 The key next mathematical target is now clear: map the three distinct Beauville/congruent-number square classes into the local rank-two Kummer parity table, and see whether a primitive relation forces two of them to coincide or forces a forbidden local class. This is an open bridge, not yet a contradiction. In square-class notation their product is trivial, so they are the three nonzero elements of a two-dimensional F2-subspace of Q*/Q*²; because each atom appears in exactly two of the three four-atom subsets, at least two distinct gcd atoms must carry nontrivial odd squarefree parts.
+
+
+## New crosswalk: total half-angle product square class (M-13)
+
+A fresh synthesis of Asiryan's positive-coordinate model with the six-gcd derived-triangle decomposition proves
+\[
+[t_1t_2t_3]=[N],\qquad N=\operatorname{sf}(ABCD/2).
+\]
+For each of the three derived triangles, divide its legs by the corresponding gcd \(K_A,K_B,K_C\). The product \(K_AK_BK_C\) is the square \((uveq_Aq_Bq_C)^2\). In the first triangle the numerator \(AD/K_A\) is odd. Since the two even edges have distinct 2-adic valuations, exactly one of \(BD/K_B\), \(CD/K_C\) is even. Euclid's primitive Pythagorean parametrization says \(r/(h+s)\) has square class \([r]\) for odd numerator leg and \([r/2]\) for even numerator leg. Multiplying the three classes gives \([ABCD^3/(2K_AK_BK_C)]=[ABCD/2]\).
+
+Consequences for rank-two Kummer bookkeeping:
+- all-three-odd O target forces \(N=1\), ruled out by rank \(E_1=0\) and Asiryan's rank-at-least-two theorem; this independently recovers the already-recorded branch exclusion;
+- all-three-odd T target has its product-\(t_i\) condition automatically satisfied, so only \(\prod_i(1-t_i)\) being a square remains;
+- every subset product condition can be rewritten as the complementary-subset condition using total class \([N]\).
+
+Literature comparison: Asiryan arXiv:2609.38650 §2 gives \(t_i,N\), yachi's QuarterCharacters/Beauville/CongruentCharacters files give the derived-triangle and gcd-squareclass inputs, and Peschmann/Stoll–Testa give the master/Beauville context. I searched the full Asiryan paper for \(t_1t_2t_3\) and inspected the relevant yachi files; the explicit product square-class statement and complement reformulation were not found stated there. This is a new explicit synthesis relative to those inspected sources, not an absolute-priority claim and not a cuboid exclusion. Full proof and limitations: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
