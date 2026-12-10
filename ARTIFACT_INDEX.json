@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-09",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "aaf60ee378c250f30ffaa91b6a6e644f657af321",
+  "snapshot_commit": "82960697b2313878c2f433aaadb0f8c5c466e1e2",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 51,
+  "count": 52,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -310,6 +310,12 @@
       "path": "plick_mod125_residue_crosswalk.py",
       "blob_sha": "660b8344513329dec250664e2b68d8a4fb0ff2cb",
       "size_bytes": 2763,
+      "kind": "verification_script"
+    },
+    {
+      "path": "cross_gcd_trident_census.py",
+      "blob_sha": "2e1b0b947e3498ec27c38723b22ccd47a61749b2",
+      "size_bytes": 4246,
       "kind": "verification_script"
     }
   ]
