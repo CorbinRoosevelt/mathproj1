@@ -283,3 +283,7 @@ The prime-power extension of Lemma 10 therefore selects exactly one of the q_B a
 q_B primes select the conjugate product Z_B, and q_C primes select the direct product Z_C, to their full common-content exponent h=v_p(q_Bq_C). The proof, including the arbitrary-prime-power extension and the unit checks, is recorded in E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
 
 This exact translation does not identify the M-51 residual selector lambda_p with either torsion sign and does not decide whether R or L has extra cancellation. The M-52 value lambda_13=6 remains compatible with the q_B composition alternative.
+
+## Third-wave common-hypotenuse integration
+
+The new synthesis THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md places the Gaussian PPT group and the AMRAL common-hypotenuse (p^2q) work alongside the existing M-41–M-53 channels. Wongpradit–Sangwisut's Theorem 12 gives a free-abelian prime-Gaussian-hypotenuse factorization for each primitive Gaussian triple; it does not solve the six-triangle gluing problem. AMRAL's 2-adic seven-state lemma is a separate valuation layer and leaves 22 (p^2q) orbits open. The key next construction is a six-triangle Gaussian generator matrix with conjugate-prime exponents and shared-side constraints.
