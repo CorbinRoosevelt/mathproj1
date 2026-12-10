@@ -167,3 +167,7 @@ No research note has been deleted in this cleanup. This preserves provenance and
 ## Minimal atom reconstruction (2026-12-10)
 - MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md — explicit minimal six-observation inverse for all six physical gcd-atom parities (M-22).
 - minimal_atom_reconstruction_audit.py — exhaustive 64-vector F2 verification of the inverse.
+
+
+## Ordinary-edge torsion-index bridge (2026-12-10)
+- `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md` — valuation-leader rule resolving the unique torsion index for odd primes in u,v,e (M-24); q-atoms and D-only cases remain open.
