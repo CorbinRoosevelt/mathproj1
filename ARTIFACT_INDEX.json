@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "aa67b84fc721b3c3c6ca3881118698cf8cd294f1",
+  "snapshot_commit": "9ad269231a156b4256465e6763e6e5c2fb769ac8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 114,
+  "count": 116,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -171,6 +171,20 @@
       "size_bytes": 1321
     },
     {
+      "path": "genus_five_fifth_elliptic_half_audit.py",
+      "kind": "verification_script",
+      "description": "Symbolic audit of the generic split-cubic halving formula and weighted-sum difference identities.",
+      "blob_sha": "0dd1c73c180dab3a980843de12210c9d5a329e39",
+      "size_bytes": 1435
+    },
+    {
+      "path": "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Explicit rational half on the complementary E_B factor, its weighted-sum Kummer vector, and square-product difference identities.",
+      "blob_sha": "dfda450a92570afb9f93e70145a7195f3105f990",
+      "size_bytes": 8455
+    },
+    {
       "path": "genus_five_fourth_quotient_kummer_audit.py",
       "blob_sha": "c7907acef10d70e50638251828a92eec6ffbe0bd",
       "size_bytes": 2768,
@@ -193,8 +207,8 @@
       "path": "GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md",
       "kind": "research_note",
       "description": "Exact divisor orders of six genus-five Kummer half-functions at eight infinity points and the missing triple-character genus-two quotient.",
-      "blob_sha": "9397eac0ca2145473843e3b9763e1f68523b8a52",
-      "size_bytes": 7839
+      "blob_sha": "1ea6f5d555a60d1a79926100643619d8d078fad4",
+      "size_bytes": 8286
     },
     {
       "path": "genus_five_star_k4_crosslink_audit.py",
@@ -434,8 +448,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "f0c91bf9e1a31ba2734100a1aa548f4ad8644eec",
-      "size_bytes": 36222
+      "blob_sha": "7c91f1388f203d19fb471431718cdf967ddb2ff1",
+      "size_bytes": 36531
     },
     {
       "path": "replay_input_20260908.m",
@@ -452,8 +466,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "a103cfe5363b94a87e37855470a41ceb2176e966",
-      "size_bytes": 100508
+      "blob_sha": "1f86e383cac39b518b8903520711edd15a307131",
+      "size_bytes": 103643
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -470,8 +484,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "92ea9b645ec0c529a1a63c3f23066760a675b7ef",
-      "size_bytes": 45518
+      "blob_sha": "d57b727567f0f11829f70b72c655879a9c5d5240",
+      "size_bytes": 45866
     },
     {
       "path": "research/sources.json",
@@ -482,8 +496,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "c3a7892685edf7f0c75938e34eebc6c860e9cb80",
-      "size_bytes": 88247
+      "blob_sha": "084ccbe3260eaf65a8f2dfa115817ba737b769c5",
+      "size_bytes": 88823
     },
     {
       "path": "root_80_33_adjudication.json",
