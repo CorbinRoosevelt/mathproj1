@@ -235,3 +235,6 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 
 
 - [QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md](QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md) — M-82: proves every q_B/q_C prime automatically has even residual valuation in both normalized E1 factors; the common-content layer cannot supply an odd-exponent blocker.
+
+
+- [THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md](THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md) — organizes the three derived-triangle gcd normalizers as complementary four-cycles of the physical K4; their pairwise gcds recover the three omitted perfect matchings. Includes an exact 729-pattern audit.
