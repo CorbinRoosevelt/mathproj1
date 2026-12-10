@@ -132,3 +132,7 @@ Applying the four-quotient matrix to M-28's at-most-one-nonzero sum-parity vecto
 ## M-32 torsion valuation magnitude crosslink
 
 The M-28 table gives the local sum-K4 parity fingerprint, while M-32 independently supplies the exact magnitude of the unique torsion valuation selected by the same physical support: endpoint gap on u,v,e, endpoint sum on q_A,q_B,q_C, and lone valuation on singleton A/B/C. The missing sign is still the factor-choice variable that must be coupled to these sum-edge parities.
+
+## M-34 combined prime fingerprint
+The M-28 sum-edge parity row is now joined to the physical support-to-T-index and exact valuation-magnitude data in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. In particular, a zero sum-edge state does not mean the prime has no torsion contribution: `u` and singleton `A/C` still select a unique nonunit `t_i` with the M-32 magnitude.
+
