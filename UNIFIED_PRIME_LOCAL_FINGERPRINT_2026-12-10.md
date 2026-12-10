@@ -135,3 +135,7 @@ M-28's Hamming-weight-at-most-one local sum-parity theorem removes the common-tw
 ## Three-triangle star-code refinement
 
 The support/index/magnitude rows in this fingerprint admit a geometric lift across all three primitive matching triangles. See `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`: the unique t_i is encoded by one p-divisible normalized leg in each triangle, with the three legs forming a physical K4 star. This lift retains the distinction between valuation magnitude and torsion sign; the Gaussian orientation character is still required for the sign.
+
+## Weighted star augmentation (M-83)
+
+Append the three matching-triangle normalized-leg valuations to the prime-local fingerprint. Their star support is the valuation-leader cut, and their weights identify the physical atom and recover its endpoint valuations: one sum and two equal gaps on atom support, or three equal values on singleton support. M-32 then predicts whether the torsion magnitude equals the gap (ordinary atom) or sum (diagonal atom) in the T branch. The sign remains independent and Gaussian-oriented. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
