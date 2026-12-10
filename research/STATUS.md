@@ -139,3 +139,8 @@ Added SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md and appended explicit cro
 ## Third-generation synthesis: K4 graph model (2026-12-09)
 
 Added `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. The six pairwise gcd atoms are the six edges of (K_4) on (A,B,C,D). The physical incidence matrix is the binary vertex-edge incidence matrix; its kernel is the cycle space. Derived-triangle characters are cuts, the product-only selectors are the star at odd vertex (A), and the residual class (eq_Bq_C) is the opposite triangle (BCD). Either even-edge E1 selector detects an edge of that triangle and completes the support matrix. This explains the existing rank calculations without claiming a new cuboid obstruction. New priority: derive (or disprove) a signed weighted-edge-to-half-angle map using actual (p)-adic valuations of (t_i) and (EF\pm BC,EG\pm AC,FG\pm AB). See the new note for exact scope and questions.
+
+
+## Fourth-generation matrix synthesis: opposite-edge quotient (2026-12-09)
+
+Added OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The six K4 atoms pair into the three opposite-edge products X=[u q_B], Y=[v q_C], Z=[e q_A]. The derived-triangle gcd/Beauville classes are exactly XY, YZ, XZ. Their 3x3 F2 map has rank 2 and diagonal kernel <(1,1,1)>: the character plane forgets one common square-class twist. This is a precise compression and a new repository-level synthesis relative to the inspected K4/visibility notes, not an absolute priority claim. M-20 records the identity. No cuboid case is eliminated. The next task is to determine whether signed p-adic gaps on opposite pairs and the common twist control the Kummer-T index/sign; this requires valuation analysis of the actual half-angle formulas, including cancellation.
