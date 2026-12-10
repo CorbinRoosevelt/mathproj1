@@ -124,3 +124,7 @@ Related:
 ## External 2-adic comparison and boundary
 
 The AMRAL (g=p^2q) common-hypotenuse analysis gives a separate 2-adic valuation profile for seven Gaussian even-leg states, with exceptional cancellation when the two Gaussian parameter products have matching 2-adic order. This is a useful model for a possible 2-adic companion to M-83, but it is not the same object: M-83 concerns odd (p\mid N), physical gcd-atom support, and six matching-normalized legs; the AMRAL states concern representations of a fixed body-diagonal square and use Gaussian angle labels. The exact translation to (q_A,q_B,q_C) primitive body triangles remains open.
+
+## Geometric S4 context (M-84)
+
+The K4 vertex-star in M-83 is the same edge-incidence geometry underlying the S4 action on the cuboid surface's four square-coordinate labels. M-84 identifies the six gcd atoms with the six K4 pair-sum edge labels and transports S4 into the M-22 observation basis. The weighted star adds endpoint sum/gap data to this incidence representation; the geometric S4 action itself does not guarantee preservation of the positive integral locus. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
