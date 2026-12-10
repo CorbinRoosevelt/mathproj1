@@ -1472,7 +1472,7 @@ Then
 \boxed{s^\sharp=\gcd(s,d_{++})=\gcd(s,g_-),\qquad
 q_1=\frac{d_{++}}{s^\sharp}=\gcd(r,d_{++}),\quad q_1^2\mid z.}
 \]
-Equivalently \(g_-=\gcd(s,g_-)\gcd(r,g_-)\), and \(\gcd(r,g)=g_+\gcd(r,g_-)\).
+Equivalently \(g_-=\gcd(s,g_-)\gcd(r,g_-)\), and \(\gcd(r,g)=g_+\gcd(r,g_-)\). The two gcd factors multiplying to \(g_-\) need not be coprime.
 Since \(g=d_0d_{++}\), the exact r-factorization becomes
 \[
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
