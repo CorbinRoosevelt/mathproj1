@@ -69,7 +69,7 @@ It does **not** give:
 
 The repository's M-25/M-28/M-30/M-31 results compose the physical support classification with the genus-five six-sum graph and four elliptic-half Kummer maps. In the stated all-odd rank-two T branch, a physical atom/singleton support determines the unique nonunit t_i, its exact valuation magnitude, and a sparse local sum-Kummer support vector; the full half-Kummer map has a common all-six-edge twist kernel and is injective on the admissible zero-or-one-edge image.
 
-Korec's common quadratic relation means the *idea* of a three-body-triangle prime-compatibility law is old. The repository's candidate contribution is the exact map from physical atom and valuation data into Cipollini's specific genus-five half-Kummer coordinates, not the existence of a three-triangle Gaussian compatibility relation in isolation.
+Korec 1992 Theorem 3.1 simultaneously parameterizes the three body-diagonal Gaussian factorizations, which is prior art for that parameterization. A direct page-image check of Theorem 3.2 shows its Q_1+Q_2−Q_3=0 is exactly the existing face equation B^2+C^2=G^2, not an independent three-body compatibility law. The corrected physical indexing is (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), (x_3,y_3)=(A,G), so k_i=0 correspond to q_B,q_C,q_A. The repository's candidate contribution remains the atom-indexed map into Cipollini's specific genus-five half-Kummer coordinates, not a new Gaussian compatibility law.
 
 No local Kummer contradiction follows: the common-twist kernel and zero-vector cases remain, and the theorem is branch-specific.
 
