@@ -340,3 +340,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Additional literature supplement
 - `LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md` — full-source review of Korec 1992 Gaussian body-diagonal arithmetic, MacLeod 2015 elliptic constructions and square-difference theorem, MacLeod 2013 almost-cuboids, Sawyer–Reiter parallelepipeds, and Lagrange's (n)-square constructions; includes claim-by-claim novelty consequences.
+
+- `LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md` — full primary-source review of Spohn 1974, Chein 1977, and Lagrange 1979; exact derived-Eulerian pairwise-product family, four quartic factors, gcd-5 exceptions, 705180 generator restriction, Pocklington quartic, and scope boundaries.
