@@ -201,3 +201,8 @@ The six explicit Kummer half-functions have divisors at the eight rational infin
 ## Complementary fifth elliptic factor (M-90)
 
 The triple-product genus-two quotient has a complementary elliptic quotient E_B. The genus-five point induces a rational point P_B on E_B with trivial split-cubic Kummer image; a standard tangent formula gives an explicit half Q_B. The new Kummer input consists of three weighted sums, and their difference products have two square factors and one exceptional (V^2-U^2)B^2 factor. Full derivation and symbolic audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This extends the five-point/five-half geometry but does not identify the paper's full-five descent or resolve its isogeny gluing gate.
+
+
+## Five-factor Kummer gluing relation (M-91)
+
+The complementary E_B Kummer vector is now expressed affinely in terms of the first three pairwise quotient Kummer vectors and the Sigma quotient vector, with a fixed Euclid-triple offset. The combined 15x6 map remains rank 5 and retains the common all-six twist. This supplies a concrete candidate gluing condition for the full-five audit, but does not compute the full Selmer group or identify the descent object. Derivation and exhaustive F2 audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
