@@ -1,10 +1,10 @@
 # Research status — canonical snapshot
 
-**Snapshot branch:** \`research/internet-update-2026-12-09\`  
-**Snapshot commit:** see the branch head recorded in `research/repository_index.json`.
+**Snapshot branch:** `research/internet-update-2026-12-09`  
+**Indexed snapshot commit:** recorded in `research/repository_index.json` (the index excludes itself).
 **Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
 
-This file is the current status authority. The chronological \`RESEARCH_HANDOFF_2026-12-09.md\`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and \`RESEARCH_PROTOCOL.md\`.
+This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
 ## Executive summary
 
@@ -18,9 +18,9 @@ There are several independent reductions, but none currently closes the global p
 
 ## Recommended priority
 
-**Primary target: prove or refute E1 in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to test whether the crossed-Pythagorean system in \`LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md\` plus the known master gcd factorization forces an impossible primitive parametrization. The result is not assumed true.
+**Primary target: prove or refute E1 in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to test whether the crossed-Pythagorean system in `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` plus the known master gcd factorization forces an impossible primitive parametrization. The result is not assumed true.
 
-**Parallel independent target: continue the product-only normal form.** Use the corrected normalization in \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
+**Parallel independent target: continue the product-only normal form.** Use the corrected normalization in `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
 
 **Supporting tracks only:**
 - rank-two Kummer: local necessary conditions; O branches and rank-three remain open;
@@ -49,12 +49,12 @@ There are several independent reductions, but none currently closes the global p
 
 ## Critical corrections and supersessions
 
-- **Product-only support:** \`PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md\` is authoritative. The earlier \`PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md\` contains a valid initial lemma but also a withdrawn false inference. Do not use its withdrawn continuation.
-- **Rank-two coordinates:** \`RANK_TWO_PARITY_AUDIT_2026-12-09.md\` begins with a correction. Its old \(X_i=-Nt_i\) formulas and downstream tables are invalid. Use \`RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md\` and \`RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md\`.
+- **Product-only support:** `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md` is authoritative. The earlier `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md` contains a valid initial lemma but also a withdrawn false inference. Do not use its withdrawn continuation.
+- **Rank-two coordinates:** `RANK_TWO_PARITY_AUDIT_2026-12-09.md` begins with a correction. Its old \(X_i=-Nt_i\) formulas and downstream tables are invalid. Use `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` and `RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md`.
 - **All-odd T branch:** the three-nonzero local pattern in early §75 is superseded by §76 and the full-N denominator-allocation note. The exact-one law applies only to that rank-two parity/target branch, not all cuboids.
 - **Coordinatewise T squareclasses:** the identities in §77 are dependent consequences of the curve equations and \(q=Nr^2\), not independent descent conditions.
 - **Sato manuscript:** future-dated, Hexagon-hosted, and not peer-reviewed; treat as an unverified lead only.
-- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in \`archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json\`; the root index is being reconciled to actual files.
+- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in `archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json`; the root index is being reconciled to actual files.
 
 ## Standing hypotheses
 
@@ -62,10 +62,10 @@ The user has authorized assuming standard abc over \(\mathbb Q\) and full standa
 
 ## Start here
 
-1. \`RESEARCH_PROTOCOL.md\` — workflow and evidence standards.
+1. `RESEARCH_PROTOCOL.md` — workflow and evidence standards.
 2. This file — current state and priorities.
-3. \`research/CLAIM_LEDGER.md\` — claim-by-claim status.
-4. \`research/DEPENDENCY_MAP.md\` — what would imply what.
-5. \`research/FILE_CATALOG.md\` — where supporting material lives.
-6. \`research/COMPUTATION_STATUS.md\` — what was actually run and what remains provisional.
-7. \`RESEARCH_HANDOFF_2026-12-09.md\` — chronological archive only; do not treat every historical "next task" as current.
+3. `research/CLAIM_LEDGER.md` — claim-by-claim status.
+4. `research/DEPENDENCY_MAP.md` — what would imply what.
+5. `research/FILE_CATALOG.md` — where supporting material lives.
+6. `research/COMPUTATION_STATUS.md` — what was actually run and what remains provisional.
+7. `RESEARCH_HANDOFF_2026-12-09.md` — chronological archive only; do not treat every historical "next task" as current.
