@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "d276ddf31f02a9391bf8c3e5ad2680e35487663e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 56,
+  "count": 57,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -67,6 +67,12 @@
       "kind": "python_source"
     },
     {
+      "path": "cross_gcd_trident_census.py",
+      "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
+      "size_bytes": 6530,
+      "kind": "verification_script"
+    },
+    {
       "path": "E_Z94_93_adversary_setseed20260908.m",
       "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
       "size_bytes": 707,
@@ -101,6 +107,23 @@
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "kind": "python_source"
+    },
+    {
+      "path": "genus_five_half_kummer_sum_matrix_audit.py",
+      "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
+      "size_bytes": 2001,
+      "kind": "python_source"
+    },
+    {
+      "path": "genus_five_sum_kummer_local_fingerprints_audit.py",
+      "blob_sha": "64c8e9506a0ccba6892f26685b9bee4404f0c71b",
+      "size_bytes": 2705,
+      "kind": "python_source"
+    },
+    {
+      "path": "joint_incidence_opposite_pair_audit.py",
+      "kind": "verification_script",
+      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO."
     },
     {
       "path": "lake-manifest.json",
@@ -143,6 +166,19 @@
       "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
       "size_bytes": 785,
       "kind": "data_or_metadata"
+    },
+    {
+      "path": "minimal_atom_reconstruction_audit.py",
+      "blob_sha": "463e4dea35e5699740ee2cbdc0dd9938830cf96e",
+      "size_bytes": 943,
+      "kind": "verification_script",
+      "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "plick_mod125_residue_crosswalk.py",
+      "blob_sha": "660b8344513329dec250664e2b68d8a4fb0ff2cb",
+      "size_bytes": 2763,
+      "kind": "verification_script"
     },
     {
       "path": "positive3_rankzero_80_33_audit.json",
@@ -211,6 +247,12 @@
       "kind": "data_or_metadata"
     },
     {
+      "path": "s3_equivariant_atom_decoder_audit.py",
+      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
+      "size_bytes": 2827,
+      "kind": "python_source"
+    },
+    {
       "path": "test_local_2selmer_experiment.py",
       "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
       "size_bytes": 3433,
@@ -265,6 +307,12 @@
       "kind": "python_source"
     },
     {
+      "path": "verify_e1_gcd_factor_split.py",
+      "blob_sha": "d17809e8437504f2b8a4bf88495913fb8f356ed4",
+      "size_bytes": 1818,
+      "kind": "verification_script"
+    },
+    {
       "path": "verify_finite_prime_root_sieve_limitation.py",
       "blob_sha": "802d5c0e423caa953c30cc9e28ccc5e0cc35ab1a",
       "size_bytes": 3286,
@@ -298,48 +346,6 @@
       "path": "verify_vojta_k3_double_cover.py",
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
-      "kind": "python_source"
-    },
-    {
-      "path": "verify_e1_gcd_factor_split.py",
-      "blob_sha": "d17809e8437504f2b8a4bf88495913fb8f356ed4",
-      "size_bytes": 1818,
-      "kind": "verification_script"
-    },
-    {
-      "path": "plick_mod125_residue_crosswalk.py",
-      "blob_sha": "660b8344513329dec250664e2b68d8a4fb0ff2cb",
-      "size_bytes": 2763,
-      "kind": "verification_script"
-    },
-    {
-      "path": "cross_gcd_trident_census.py",
-      "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
-      "size_bytes": 6530,
-      "kind": "verification_script"
-    },
-    {
-      "path": "joint_incidence_opposite_pair_audit.py",
-      "kind": "verification_script",
-      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO."
-    },
-    {
-      "path": "minimal_atom_reconstruction_audit.py",
-      "blob_sha": "463e4dea35e5699740ee2cbdc0dd9938830cf96e",
-      "size_bytes": 943,
-      "kind": "verification_script",
-      "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
-    },
-    {
-      "path": "s3_equivariant_atom_decoder_audit.py",
-      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
-      "size_bytes": 2827,
-      "kind": "python_source"
-    },
-    {
-      "path": "genus_five_half_kummer_sum_matrix_audit.py",
-      "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
-      "size_bytes": 2001,
       "kind": "python_source"
     }
   ]
