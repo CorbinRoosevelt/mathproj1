@@ -1426,6 +1426,27 @@
         "Does not give simultaneous local Selmer incompatibility or a global height bound.",
         "Restricted to odd p|N in the all-odd rank-two Kummer-T branch; no extension to O-targets or rank three."
       ]
+    },
+    {
+      "id": "M-33",
+      "statement": "Stover's standard Gaussian Picard Hermitian form H_s=[[0,0,1],[0,1,0],[1,0,0]] is integrally equivalent to Sato's H_0=diag(1,1,-1) via P=[[0,1,1],[1,-1,-1],[1,0,-1]] with det(P)=1 and P*H_sP=H_0. Thus Stover's χ(Γ_1\\B²)=1/32 applies to Sato's base lattice. Conditional on Sato's reported [Γ_1:Λ]=1536, the quotient has orbifold Euler–Poincaré characteristic 48, matching Sato's independently reported value.",
+      "status": "conditional",
+      "scope": "Gaussian Picard base lattice and Sato's level-four Picard modular quotient; consistency check only",
+      "evidence": "Exact integral Hermitian-form change-of-basis matrix; Stover 2011 §5.3 volume/Euler characteristic; Sato 2026 reported index 1536 and orbifold Euler number 48",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md"
+      ],
+      "gaps": [
+        "The identity P*H_sP=H_0 verifies the base-lattice conjugacy, but does not independently prove Sato's level-four index or ball uniformization.",
+        "The Euler-characteristic match is conditional on Sato's reported [Γ_1:Λ]=1536.",
+        "Does not verify Sato's genus-at-most-one curve classification or yield a perfect-cuboid obstruction."
+      ],
+      "source_ids": [
+        "SRC-STOVER11",
+        "SRC-SATO",
+        "SRC-KNS89"
+      ]
     }
   ]
 }
