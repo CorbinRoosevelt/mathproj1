@@ -34,4 +34,20 @@ assert sp.factor(expr1.subs({E**2:A**2+B**2,G**2:G2,C**2:C2})) == 0
 assert sp.factor(expr2.subs({E**2:A**2+B**2,D**2:D2,W**2:W2})) == 0
 assert sp.factor(expr3.subs({G**2:G2,D**2:D2,W**2:W2,C**2:C2,F**2:F2})) == 0
 
+from math import gcd
+
+# Finite corroboration of the exceptional-prime splitting lemma.
+for m in range(2, 40):
+    for n in range(1, m):
+        if gcd(m, n) != 1 or (m + n) % 2 == 0:
+            continue
+        U0, V0, W0 = m*m-n*n, 2*m*n, m*m+n*n
+        delta = abs(V0*V0-U0*U0)
+        for p in sp.factorint(delta):
+            if p == 2:
+                continue
+            assert pow(2, (p-1)//2, p) == 1
+            assert p % 8 in (1, 7)
+            assert (p % 8 == 1) == (p % 4 == 1)
+
 print("PASS: generic split-cubic half formula; pairwise-product Kummer coordinates; three weighted-sum difference identities.")
