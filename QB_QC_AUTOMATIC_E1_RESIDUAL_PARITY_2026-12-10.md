@@ -162,3 +162,7 @@ No absolute novelty claim is made and no perfect-cuboid nonexistence result foll
 - `PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md`: exact normalizer (uvH).
 - `FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md` (M-49): exclusive/common/invisible support layers.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` (M-79): overarching Gaussian/E1 family.
+
+## 7. Finite regression audit
+
+The companion `qb_qc_residual_parity_audit.py` enumerates primitive Euclid triples with parameters up to 79, scales 1 through 29, and odd primes 3 through 31. It checks the generic valuation identity for 33,332 scaled-triangle/prime incidences. This is a finite regression check of the Pythagorean valuation mechanism, not a proof of the cuboid gcd identifications or of M-82's universal statement.
