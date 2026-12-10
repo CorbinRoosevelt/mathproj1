@@ -456,3 +456,8 @@ The E1 normalization identities \(h_i=gq_i\), together with \(q_A\mid g\) and \(
 
 
 The residual class has two useful local fingerprints: since all q-primes are 1 mod 4, its 3-adic exponent is nonzero exactly when 3|e; and by the unique-5-atom theorem its 5-adic exponent is odd exactly for the atom orientations e,q_B,q_C. In particular, it separates e from u,v within the equal E1 signatures (000 or equal-valuation 111). See §5.1 of `ATOM_VISIBILITY_MATRIX_2026-12-09.md`.
+
+
+## 11. Second-generation crosslink expansion
+
+The expanded cross-program navigation and file routing are now maintained in SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md. It adds explicit edges among the product-only m_1 square theorem, the Kummer-T symmetric-square and denominator identities, the master-tuple E1 gcd factorization, the unique-5-atom signature, rank-two split-cubic/Mordell-Weil work, the p^2q orbit frontier, finite-prime sieve limitation, and auxiliary K3 low-genus curve audits. It also records the script/data evidence boundary for each cluster. The central unsolved edge remains physical atom -> half-angle index/sign -> signed Delta factor.
