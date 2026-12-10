@@ -231,3 +231,28 @@ It may be useful in reconstructing the common descent used in the 968-fiber proo
 - 968-fibers-(Cipollini)/docs/61_common_full_five_descent_global_gate.md — full-five audit gate.
 
 Next target: derive the fifth half's weighted-sum valuation vector from M-23–M-25 and compare it with the six unweighted sum-edge vector of M-28. If the three weighted sums are controlled by the same B-star atom support, build the combined Kummer observation matrix and test whether it kills the common all-six twist without using any unproved global assumption.
+
+
+## 8. Prime-splitting restriction on the exceptional weighted-sum factor
+
+For every odd prime \(p\), the first difference identity gives
+\[
+v_p(K_{UV})+v_p(K_{UV}^-)
+\equiv v_p(V^2-U^2)\pmod2,
+\qquad K_{UV}^-=VE-UG.
+\]
+The two other weighted sum/difference pairs have equal valuation parity because their products are squares. Thus the only possible odd parity discrepancy in the fifth-half input triple is carried by \(V^2-U^2\).
+
+If \(p\mid V^2-U^2\), then \(p\nmid UV\), since \(\gcd(U,V)=1\). Modulo \(p\), \(V^2\equiv U^2\), and the Euclid identity \(W^2=U^2+V^2\) gives
+\[
+W^2\equiv 2U^2\pmod p.
+\]
+Hence \(2\) is a quadratic residue modulo \(p\), so
+\[
+\boxed{p\equiv 1\text{ or }7\pmod8.}
+\]
+The two residue classes separate the quadratic fields:
+- \(p\equiv1\pmod8\): \(p\) splits in both \(\mathbb Q(i)\) and \(\mathbb Q(\sqrt2)\);
+- \(p\equiv7\pmod8\): \(p\) splits in \(\mathbb Q(\sqrt2)\) but is inert in \(\mathbb Q(i)\).
+
+This gives a precise boundary for coupling the exceptional fifth-half parity to the six-Gaussian split-prime generator: only the \(1\bmod8\) part is in its split-Gaussian domain. The \(7\bmod8\) part is a genuine inert-Gaussian channel and cannot be assigned a \(\pi/\bar\pi\) orientation bit. No claim is made that such a prime divides \(N\), or that it is globally realized by a cuboid. The statement is only about primes dividing the exceptional parameter \(V^2-U^2\).
