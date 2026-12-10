@@ -275,3 +275,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md` — focused search using M-22/dual-K4/Kummer vocabulary; primary PDF audit of Cipollini's 968-fiber paper, 2-primary saturation caveat, genus-three resultant correction, and next atom-to-sum valuation questions.
 
 - `PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md` — one-run synthesis of all three Peschmann perfect-cuboid papers, master tuple/genus-three/E1/Mordell–Weil/fiber theorem crosswalk, companion code audit, and prioritized unresolved bridges.
+
+## Literature crosslink: torsion characters and local factorization (2026-12-10)
+- LITERATURE_CROSSLINK_KUMMER_TRANSLATION_AND_LOCAL_FACTORIZATION_2026-12-10.md — primary-source crosswalk of Peschmann's Kummer translation character and 2-descent support, Asiryan's all-prime root-valuation/Q2 factorization theorem for the degree-12 polynomial, and the degree-10 3-adic Chabauty proof. Explicitly distinguishes these auxiliary-curve/polynomial objects from the repository's physical six atoms and half-angle torsion coordinates; lists the missing descent pullback and weighted-local-signature research tasks.
