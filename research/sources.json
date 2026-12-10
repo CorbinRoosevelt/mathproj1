@@ -185,7 +185,7 @@
       "url": "https://hexagonmath.org/pdf/2612.00964v1",
       "type": "repository_manuscript",
       "status": "unverified_ai_derived_manuscript",
-      "notes": "Hexagon manuscript 2612.00964v1, dated 2026-12-10, not an arXiv ID and not peer-reviewed. Full accessible PDF text was checked. Theorem 2 lists 92 curves on Sbar: 32 conics + 12 genus-one curves in b_k=0 + 48 genus-one curves in a_j=±a_k or a_j=±ic; hence 32+60=92. Adding 48 exceptional curves on the resolution S gives the 140 curves in G. There is no count inconsistency; the prior repository note confused the 92 curves on Sbar with 140 on S. The PDF does contain a bibliography, contrary to the earlier note. It is explicitly labelled primarily AI-generated and no parts understood by a human; the proof has not been independently audited. Keep all theorem and Bombieri–Lang-conditional finiteness claims unverified, not adopted."
+      "notes": "Hexagon manuscript 2612.00964v1, submitted 2026-12-09, 22-page PDF read. Theorem 2 answers Stoll–Testa Question 7.5: exactly 92 curves on Sbar_C (32 conics + 12 genus-one curves in b_k=0 + 48 genus-one curves in a_j=±a_k or a_j=±ic); the 48 exceptional curves on the resolution bring the set G to 140. The counts are consistent. The Hexagon metadata has an empty structured References field, but the PDF itself contains 17 conventional bibliography entries. Metadata explicitly labels text 'Primarily AI-generated' and 'Human understanding: no parts'; not peer-reviewed, proof unverified. Corollary 3 is Bombieri–Lang-conditional and not a new finiteness consequence beyond Stoll–Testa's observation. The paper identifies the cuboid surface as a level-4 Picard modular ball quotient with lattice Λ of index 1536 in PU(1,2;Z[i]); Γ_P=π_2^{-1}(Z(G_2)) is index 24 and matches Holzapfel–Petkova's Uludağ subgroup Γ'=⟨Γ(2),σ_0⟩. Γ_P/Λ ≅ (Z/2)^6 is the sign deck group, and Γ_1/Λ fits 1→(Z/2)^6→Aut(Sbar)→S4→1, matching Stoll–Testa's full automorphism group. This is a strong structural crosscheck but does not independently verify the uniformization/classification proof. The paper's appendix code is at https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0 (commit 7270ef1); scripts source-inspected but not run here. Appendix A.5 finite sweeps are consistency checks only: small Gaussian-coordinate bounds, index cap 192, and a noncanonical representative key; proofs do not rely on them."
     },
     {
       "id": "SRC-AMRAL-P2Q-ORBIT",
@@ -1005,6 +1005,56 @@
       "type": "preprint",
       "status": "geometric_modular_and_schoen_surface_connection",
       "notes": "Primary arXiv text read. Relates the cuboid surface to the Schoen surface via a surface X with q=4, p_g=7 whose canonical map is 2-to-1 onto the four-quadric surface with 48 nodes. For the cuboid example X=(C×C')/(Z/2)^2, where C,C' are genus-five curves with free (Z/2)^2 actions; each genus-five curve is an étale (Z/2)^2 cover of a genus-two curve determined by a Lagrangian subgroup of its Jacobian's 2-torsion. The cuboid genus-five curve is the same modular X(8) model used by Stoll–Testa. This is geometric prior art, not an arithmetic exclusion."
+    },
+    {
+      "id": "SRC-ULUDAG04",
+      "author": "A. Muhammed Uludağ",
+      "title": "Covering Relations Between Ball-Quotient Orbifolds",
+      "identifier": "Mathematische Annalen 328 (2004), 503–523; arXiv:math/0304412",
+      "url": "https://arxiv.org/abs/math/0304412",
+      "type": "peer_reviewed_article",
+      "status": "primary_manuscript_read",
+      "notes": "Primary manuscript read. Develops finite orbifold covering towers on P^2 and K3 surfaces uniformized by the complex 2-ball, using orbifold Chern-number equality c1^2=3e. The cuboid-surface branch-plane arrangement is the specific four-line/three-diagonal orbifold in this tower, later identified as the Uludağ surface by Holzapfel–Petkova and used as the intermediate quotient by Sato. General ball-quotient method, not itself a perfect-cuboid theorem."
+    },
+    {
+      "id": "SRC-HOLZAPFEL-PETKOVA13",
+      "author": "Rolf-Peter Holzapfel and Maria Petkova",
+      "title": "An Octahedral Galois-Reflection Tower of Picard Modular Congruence Subgroups",
+      "identifier": "Progress in Mathematics 304 (2013), 377–401",
+      "url": "https://doi.org/10.1007/978-3-0348-0487-5_11",
+      "type": "peer_reviewed_book_chapter",
+      "status": "primary_pdf_read",
+      "notes": "Primary PDF read. For the Picard modular group over Gaussian integers, constructs the congruence tower Γ(2)◁Γ'◁Γ(1−i)◁Γ with Γ/Γ(2)≅Z/2×S4, Γ'/Γ(2) the central Z/2, and Γ/Γ'≅S4. The index-24 subgroup Γ'=⟨Γ(2),σ0⟩ is the Uludağ ball-orbifold surface group. It describes the harmonic/Apollonius line arrangements, degree-four covering and the Kummer construction from E×E with E=C/Z[i]. Under the common SU/PU Gaussian group identification, Sato's Γ_P=π_2^{-1}(Z(G_2)) is this same Γ'. Sato's deeper Λ has Γ_P/Λ≅(Z/2)^6, matching the sign deck group; the full extension matches Stoll–Testa's automorphism sequence. This is a cross-paper group identification; Sato's level-four uniformization remains unverified."
+    },
+    {
+      "id": "SRC-BT18",
+      "author": "Benjamin Bakker and Jacob Tsimerman",
+      "title": "The Kodaira dimension of complex hyperbolic manifolds with cusps",
+      "identifier": "Compositio Mathematica 154 (2018), 549–564; DOI 10.1112/S0010437X1700762X",
+      "url": "https://doi.org/10.1112/S0010437X1700762X",
+      "type": "peer_reviewed_article",
+      "status": "primary_pdf_read",
+      "notes": "Primary paper read. Proves volume/multiplicity bounds near cusps in complex ball quotients, positivity of K+(1−λ)D for toroidal compactifications, and general-type/ample-canonical results in dimensions n≥4/n≥6 under hypotheses. Sato cites the curve inequalities as a methodological analogue; dimension hypotheses do not directly imply the cuboid surface's genus≤1 classification."
+    },
+    {
+      "id": "SRC-KANI14",
+      "author": "Ernst Kani",
+      "title": "Perfect Cuboids and the Box Variety",
+      "identifier": "CMS Conference, Section in Arithmetic Geometry, McMaster University, December 2014 (conference abstract)",
+      "url": "https://www2.cms.math.ca/Reunions/hiver14/res/pdf/aag-ek.pdf",
+      "type": "conference_abstract",
+      "status": "abstract_only",
+      "notes": "One-page abstract read. Concise orientation to the projective box variety, the open existence and finiteness questions, and the then-recent geometric work of Beauville, Freitag–Salvati Manni, Stoll and Testa. Not a technical theorem source."
+    },
+    {
+      "id": "SRC-SATO-CODE",
+      "author": "aomussi (GitHub repository)",
+      "title": "Computations for Curves of Genus at Most One on the Perfect Cuboid Surface",
+      "identifier": "GitHub tag v1.0.0, commit 7270ef1",
+      "url": "https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0",
+      "type": "computational_artifact",
+      "status": "source_inspected_not_run",
+      "notes": "README and scripts g4.py, prop32/checks.py, prop32/cusp.py, prop32/detcheck2.py, prop32/mirrors.py, sweep_fixed.py, crossing_test.py, run_all.sh source-inspected. Uses Python standard library and claims to reproduce Appendix A. The finite group enumeration and analytical upper bound support the modular group calculations; Appendix A.5 geodesic tables/sweeps are consistency checks only. The small-vector sweep bounds Gaussian coordinates by 2, caps index at 192, and uses a key explicitly not a full symmetry normal form; it is not exhaustive. The scripts were not executed in this repository."
     }
   ]
 }
