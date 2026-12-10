@@ -96,4 +96,4 @@ Related repository files:
 
 ## M-41 exact channel identification
 
-The previous open item is resolved: the Gaussian gcd channels are complementary two-channel bundles of the four signed master gcds. Their exact identities, proof, 543,169-tuple regression, and q_A blocker consequence are recorded in GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. The residual symmetric Gaussian-prime part remains unclassified.
+The previous open item is resolved. Peschmann's 2604.28072 Theorem 2.1 already proves that the Gaussian gcd channels are disjoint and multiply to g; M-41 makes their exact signed-channel decomposition explicit as complementary two-channel bundles of the four signed master gcds. Their exact identities, proof, 543,169-tuple regression, and q_A blocker consequence are recorded in GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. The residual symmetric Gaussian-prime part remains unclassified. This is a repository cross-coordinate refinement, not a claim that the g_+g_- structure itself is new.
