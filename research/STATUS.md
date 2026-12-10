@@ -300,3 +300,8 @@ Composed M-35, M-36, M-37, and M-41. For odd p|q_A, the torsion sign bit equals 
 ## M-43 — crossed triangle split-prime support (2026-12-10)
 
 From M-40, D=q_C(r^2+s^2)=q_A(R^2+S^2), with gcd(q_A,q_C)=1. Therefore q_A divides r^2+s^2 and q_C divides R^2+S^2. Primitive parameter coprimality forces every odd prime dividing either q_A or q_C to be 1 mod 4. The same reduction identifies E/C (and B/C) as square roots of -1 modulo q_A primes; the relative root orientation is E/B, one factor of the M-35/M-42 torsion sign. This is a necessary condition and local orientation interpretation, not a sign obstruction. No restriction on e modulo 4 follows from the same argument. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44 — exact coprime Brahmagupta split of E1 (2026-12-10)
+
+Define R=W1W2+V1V2=(am+bn)^2+(an+bm)^2 and L=W1W2−V1V2=(am−bn)^2+(an−bm)^2. Then f1=RL. The exact identities q_B=gcd(W2,V1), q_C=gcd(W1,V2), and gcd(R,L)=q_Bq_C show that E1 is equivalent to both R/(q_Bq_C) and L/(q_Bq_C) being squares, separately and coprimely. Combining M-41/M-42 with Peschmann's G_+^2|R and G_-^2|L, the q_A torsion sign specifies which normalized square side contains its channel. This is a sharper necessary-condition package, not an obstruction. The bounded regression tested 543,169 admissible primitive opposite-parity tuples plus the two M-38 controls. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md and brahmagupta_e1_gcd_square_split_audit.py.
