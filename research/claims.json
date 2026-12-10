@@ -1549,6 +1549,35 @@
         "SRC-PES-FIBERS",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-38",
+      "statement": "For every odd p|q_A, rho_1 is the sign character of the unique signed gcd channel d_{++}, d_{--}, d_{+-}, or d_{-+} containing p: the signs are +,+,-,- respectively. Excluding d_{--} for a perfect cuboid still leaves both signs. Two exact positive integer Master-Hits with q_A=5 and identical E1 valuation signature (2,1,1) realize d_{++}/rho=+1 and d_{+-}/rho=-1; both have exponent-one f1 blockers coprime to all 29 canonical expressions.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes p dividing q_A in the master-tuple q_A orientation; explicit positive integer Master-Hit examples at p=5",
+      "evidence": "Exact modular identities for W_i/V_i in the four signed gcd channels, plus exact arithmetic examples (13,2,32,13) and (72,23,94,39), including complete f1 factorizations and checks against the 29 canonical expressions.",
+      "depends_on": [
+        "M-14",
+        "M-35",
+        "M-36",
+        "M-37"
+      ],
+      "source_files": [
+        "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
+        "qA_signed_gcd_torsion_character_audit.py",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md"
+      ],
+      "gaps": [
+        "Both examples are Euler bricks, not perfect cuboids; their f1 values are nonsquares.",
+        "The perfect-cuboid exclusion of d_{--} leaves both d_{++} and d_{+-}/d_{-+}, so it does not select the sign.",
+        "Peschmann's universal exponent-one blocker statement is Conjecture 4.1, empirically verified on a finite database, not a theorem.",
+        "No obstruction using the additional f1-square condition has been proved."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
+      ]
     }
   ]
 }
