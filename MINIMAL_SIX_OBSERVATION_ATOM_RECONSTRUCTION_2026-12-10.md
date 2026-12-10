@@ -120,3 +120,8 @@ The minimal decoder is particularly useful when combined with the already-proved
 - **At p=3:** the local torsion-T theorem gives a unique nonunit t_i when 3 divides N and a strict asymmetry between the two unit coordinates. The atom-visibility crosslink records that 3 cannot occur in q_A,q_B,q_C; if 3 occurs in a physical gcd atom, it must therefore occur among u,v,e. The case where 3 divides N through a lone vertex valuation (rather than an atom) must remain separate. The missing theorem is still the physical-edge/vertex-to-t_i signed allocation.
 
 These two primes provide complementary probes: 5 has a unique physical atom in every primitive Euler brick, while 3 has a uniquely allocated half-angle coordinate in the specified torsion-T branch. Identifying a deterministic map between these two kinds of uniqueness would be a real advance; no such map is claimed here.
+
+
+## M-23 downstream use: support-to-index filter
+
+M-22 recovers atom support; M-23 then narrows T-index possibilities. For an atom u, v, or e, respectively, one of t2, t3, or t1 is forced to be a p-adic unit. This follows from t1=(EF−BC)/(AD) and cyclic analogues. At q-atoms no index is excluded by endpoint support alone. This is not a valuation-weighted lift of the decoder; it is the first rigorous downstream filter. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
