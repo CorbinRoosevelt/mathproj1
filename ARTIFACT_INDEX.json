@@ -364,8 +364,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "d2bdd61b8efed402667eeaf16599faef21b108d1",
-      "size_bytes": 32313
+      "blob_sha": "c0744a05a9e3212a1119adc4d794102a01bf9023",
+      "size_bytes": 32322
     },
     {
       "path": "replay_input_20260908.m",
@@ -382,8 +382,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "8329963bc06f81f98e932c7bc576563bf7b04d0c",
-      "size_bytes": 87153
+      "blob_sha": "0a71c3d4a9ee448189a7686a4fcb8cfa5c7f2969",
+      "size_bytes": 87205
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -412,8 +412,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "abab18636e2d72f5b4f0186e6cc727661a0f7189",
-      "size_bytes": 82772
+      "blob_sha": "70a1e81550ca39aaa3e4fe2bdbe6d0a06751a6cc",
+      "size_bytes": 82824
     },
     {
       "path": "root_80_33_adjudication.json",
