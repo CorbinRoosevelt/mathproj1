@@ -699,6 +699,24 @@
         "SRC-YACHI",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "L-10",
+      "statement": "Exhaustive enumeration of all squared-edge residue triples modulo 125 yields 2,113 admissible ordered triples and verifies Plick's 5-adic alternative; it records the three E1 pair 5-adic patterns.",
+      "status": "exact_finite_computation",
+      "scope": "modulo-125 residue classes for the four perfect-cuboid square equations",
+      "evidence": "plick_mod125_residue_crosswalk.py; exact enumeration of 53 square residues and 53^3 candidates",
+      "source_files": [
+        "plick_mod125_residue_crosswalk.py",
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
+      ],
+      "gaps": [
+        "Only a finite local residue census; no global nonexistence result.",
+        "The census is a crosswalk for possible 5-adic placement, not an independent proof of Plick's theorem."
+      ],
+      "source_ids": [
+        "SRC-PLICK"
+      ]
     }
   ]
 }
