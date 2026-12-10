@@ -285,3 +285,8 @@ With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
 |---|---|---|---|---|
 | M-46 | The four-quotient genus-five Kummer map, although rank 5 with common all-one kernel on F2^6, is injective on the M-28 seven-state local image of Hamming weight at most one. Thus its observations reconstruct the six local sum-edge parities in the odd-prime all-odd rank-two T branch. | Hand proof from M-28/M-29 plus exhaustive F2 audit | Exact sparse-image reconstruction theorem; nonzero output also identifies the support edge through M-34 | Zero output leaves physical-support ambiguity; no signed channel, Selmer contradiction, or global obstruction. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md |
+
+
+## M-47 — signed local-to-global Kummer/Gaussian/E1 fingerprint (2026-12-10)
+
+For odd p|q_A in the all-odd rank-two Kummer-T branch, M-25/M-32 fix t_1 and |v_p(t_1)|=v_p(A)+v_p(D); M-28/M-46 recover the admissible second-K4 sum-parity vector, while M-35/M-41/M-42 supply the independent signed Gaussian bit. M-44 then places p in exactly one normalized E1 factor: rho_1=-1 selects R_0=R/(q_Bq_C) through G_+, and rho_1=+1 selects L_0=L/(q_Bq_C) through G_-. The new residual-exponent condition is v_p(R)-2v_p(G_+) even on the negative-sign side, or v_p(L)-2v_p(G_-) even on the positive-sign side. This is a local necessary condition for E1 (locally sufficient at that prime), not a global obstruction. Analogous Gaussian channels for other physical atoms remain open. See SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md.
