@@ -16,6 +16,10 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `LITERATURE_SWEEP_2026-12-09.md` — comprehensive literature update, cross-paper patterns, evidence cautions, and next research order.
 - `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
 
+## Literature and external method maps
+- `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
+- `research/sources.json` — 31 source records, including the corrected Asiryan third-polynomial identifier arXiv:2611.10012.
+
 ## Primary global arithmetic routes
 
 ### Master tuple / E1
