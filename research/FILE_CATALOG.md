@@ -266,3 +266,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md — M-44 exact identity gcd(R,L)=q_Bq_C and equivalence of E1 to two coprime square conditions; connects the q_A torsion sign to the R/L Gaussian square-extraction sides.
 - brahmagupta_e1_gcd_square_split_audit.py — exact bounded regression for M-44 across 543,169 admissible master tuples and both M-38 controls.
 
+
+
+## E1 coprime-parameter descent
+- `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` — M-45 exact equivalence between E1 and a coprime product-and-sum system (H(r^2+s^2)=W_1W_2, Hrs=2abmn), with a forced (2)-adic valuation (v_2(	ext{even member})=1+v_2(abmn)); records the failed local descent and the remaining global Master-Hit coupling.
