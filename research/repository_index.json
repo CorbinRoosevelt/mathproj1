@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "20e10b56aebd5b3f07a1f8ef71b5514e81867485",
-  "count": 163,
+  "snapshot_commit": "6714f30abec967036decf0120c3a289ff4ff0ef6",
+  "count": 164,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -209,8 +209,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "c169113a22552f73f7a7a525081f34685fb48b8b",
-      "size_bytes": 31670,
+      "blob_sha": "810d45f6140d90bfceb177c7e74334d364050635",
+      "size_bytes": 32488,
       "category": "research_note"
     },
     {
@@ -361,6 +361,12 @@
       "path": "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
       "blob_sha": "564d7fb3eebcda1285166ab136b96564266210d5",
       "size_bytes": 28065,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md",
+      "blob_sha": "f5c63827ab3d080e7dbcefd8dcf3e2f5c8dcf472",
+      "size_bytes": 9962,
       "category": "research_note"
     },
     {
@@ -647,8 +653,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c6648f1a0e0f6525e6068578dcf6d653ef505adb",
-      "size_bytes": 15970,
+      "blob_sha": "2b8423fc906192f645d31048af40303cf1385833",
+      "size_bytes": 16330,
       "category": "governance"
     },
     {
@@ -713,20 +719,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "80eba3aa0af7ecffca334f18500a92d53b7f324c",
-      "size_bytes": 27228,
+      "blob_sha": "bc172baeef995b084bdc6acdf8c88ddf08d55367",
+      "size_bytes": 27536,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "b048e449751e8991e96355bd88d49054d7213842",
-      "size_bytes": 86803,
+      "blob_sha": "72d2c8aa5182fbc882fe19c76ce5559d516a4778",
+      "size_bytes": 87884,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "208d28f70f7d6e54a7829bac8de54aeb81105382",
-      "size_bytes": 45444,
+      "blob_sha": "b737e2bfdcdf847ecec5be9e6d0f412c2ea22da7",
+      "size_bytes": 46324,
       "category": "research_note"
     },
     {
