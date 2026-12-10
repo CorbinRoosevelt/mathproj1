@@ -53,7 +53,35 @@ hypothetical positive cuboid
 
 The fixed-\(N\) theorem applies regardless of rank; the Kummer parity table is only a rank-exactly-two method. Do not conflate them.
 
-## 4. Conditional abc/Vojta route
+## 4. Literature-derived branches and their exact logical scope
+
+```text
+Sharipov degree-12 polynomial
+    -> Asiryan Q2 factorization normal form
+    -> 54/76 nontrivial degree partitions excluded
+    -> 22 necessary partitions remain
+    -> [OPEN: PCP-compatible rational-root patterns]
+
+fixed ratio edge/body diagonal = 448/1073
+    -> genus-2 curve
+    -> rank-one elliptic quotients + Mordell-Weil sieve + QC at 11
+    -> [reported: only the four degenerate rational points]
+    -> excludes that one ratio slice only
+
+Ando integer Saunderson parameter r=2,...,500
+    -> genus-5 fibre -> genus-2 Prym
+    -> 2-Selmer rank-zero + Coleman bound
+    -> [reported finite slice exclusion; full replay pending]
+    -> no global conclusion
+
+Weilun Da Gaussian criterion
+    -> hypothetical cuboid iff N(t), N(t^2-1), N(t^2+1) are squares
+    -> [OPEN: use gcd/split-prime arithmetic to make the three norms incompatible]
+```
+
+The first line is a factorization-shape theorem, not rational-root exclusion. The second and third are fixed-parameter claims. The Ando manuscript's generic-rank inference from finitely many specializations is not valid as written. The Gaussian criterion is an unreviewed preprint lead, not an independently checked theorem here.
+
+## 5. Conditional abc/Vojta route
 
 ```text
 product-only cuboid equations
