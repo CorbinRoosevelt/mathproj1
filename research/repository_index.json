@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7f5623a7da1b4dfaac93ead60c51bff1d061491a",
+  "snapshot_commit": "4e47d34eaa21c584d94d02db68a728f2b41acb61",
   "count": 147,
   "entries": [
     {
@@ -617,8 +617,8 @@
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "33ea82fd70607b9bef95b80347df2f3477da1cd8",
-      "size_bytes": 158929,
+      "blob_sha": "86c88887c743ebbd864949cab998ad24ea8f9876",
+      "size_bytes": 159557,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -647,8 +647,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "0f861d8b9086d500f1b80084114804c5b85594d2",
-      "size_bytes": 26880,
+      "blob_sha": "1ec0c7d1895ade40e8edebd8be017e5d84be0bf4",
+      "size_bytes": 27497,
       "category": "research_note"
     },
     {
