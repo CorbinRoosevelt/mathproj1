@@ -1476,6 +1476,30 @@
         "The theorem is restricted to odd p|N in the all-odd rank-two Kummer-T branch."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-35",
+      "statement": "For every odd p|N in the all-odd rank-two Kummer-T branch, if t_i is the unique nonunit, its valuation sign is determined exactly by the residue character rho_i=(X_i/p^m_i)/(Y_i/p^m_i) mod p, where (X_i,Y_i,H_i)=(EF,BC,AD),(EG,AC,BD),(FG,AB,CD); rho_i=+1 gives positive valuation and rho_i=-1 gives negative valuation. Each rho_i factors into two local hypotenuse/leg orientation signs.",
+      "status": "hand_proof_in_scope",
+      "scope": "odd p|N; all-odd rank-two Kummer-T branch; selected unique nonunit t_i",
+      "evidence": "Exact valuation argument from (X_i+Y_i)(X_i-Y_i)=H_i^2; companion local integer audit exercises both residue signs but does not model global cuboids.",
+      "depends_on": [
+        "K-02",
+        "M-23",
+        "M-24",
+        "M-25",
+        "M-32"
+      ],
+      "source_files": [
+        "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+        "torsion_sign_residue_character_audit.py"
+      ],
+      "gaps": [
+        "The residue character rho_i is not determined by the physical atom label or the existing F2 support/Kummer matrices.",
+        "The local audit is not a search over globally realizable perfect-cuboid candidates; it does not prove both signs occur globally.",
+        "No simultaneous local Selmer incompatibility, height bound, or global perfect-cuboid obstruction is proved."
+      ],
+      "source_ids": []
     }
   ]
 }
