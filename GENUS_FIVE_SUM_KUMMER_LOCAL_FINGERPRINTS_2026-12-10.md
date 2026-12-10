@@ -136,3 +136,7 @@ The M-28 table gives the local sum-K4 parity fingerprint, while M-32 independent
 ## M-34 combined prime fingerprint
 The M-28 sum-edge parity row is now joined to the physical support-to-T-index and exact valuation-magnitude data in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. In particular, a zero sum-edge state does not mean the prime has no torsion contribution: `u` and singleton `A/C` still select a unique nonunit `t_i` with the M-32 magnitude.
 
+
+
+## M-46 sparse-image corollary
+The common all-one kernel of the full four-quotient Kummer matrix is not an ambiguity on the M-28 local image: that image has Hamming weight at most one, so the Kummer map is injective on its seven admissible states. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
