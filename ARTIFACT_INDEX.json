@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "updated": "2026-12-09",
-  "branch": "research/internet-update-2026-12-09",
-  "tree_commit": "3ea3bb4e1a862cd3c14626fb377618e9dfbe587f",
-  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Markdown research notes are catalogued in research/FILE_CATALOG.md.",
-  "count": 50,
+  "snapshot_branch": "research/internet-update-2026-12-09",
+  "snapshot_commit": "4de1fd6e2410280395de23c0097b385906e31dcd",
+  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. This index intentionally excludes itself and the knowledge-base JSON registries; see research/repository_index.json for all tracked paths.",
+  "count": 49,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -29,12 +29,6 @@
       "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
       "size_bytes": 8258,
       "kind": "transcript_or_notes"
-    },
-    {
-      "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "9fa8d335678e9665c0f34dd507feba341e99f8b5",
-      "size_bytes": 10260,
-      "kind": "data_or_metadata"
     },
     {
       "path": "E_Z94_93.m",
@@ -62,8 +56,8 @@
     },
     {
       "path": "METHOD.json",
-      "blob_sha": "0d790c99075abcd628843714b05597365cf7499d",
-      "size_bytes": 639,
+      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
+      "size_bytes": 785,
       "kind": "data_or_metadata"
     },
     {
@@ -125,6 +119,12 @@
       "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
       "size_bytes": 2680,
       "kind": "python_source"
+    },
+    {
+      "path": "archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json",
+      "blob_sha": "9028398b20bf3ff11baf56ce24f17ab18888d3bd",
+      "size_bytes": 10963,
+      "kind": "data_or_metadata"
     },
     {
       "path": "certify_lvalues_ball.py",
@@ -209,12 +209,6 @@
       "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
       "size_bytes": 4674,
       "kind": "transcript_or_notes"
-    },
-    {
-      "path": "research/claims.json",
-      "blob_sha": "13625e77b34e3106188de5f504bf990fd6f9e793",
-      "size_bytes": 14507,
-      "kind": "data_or_metadata"
     },
     {
       "path": "root_80_33_adjudication.json",
