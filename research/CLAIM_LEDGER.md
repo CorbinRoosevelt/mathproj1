@@ -312,3 +312,22 @@ On the equal-valuation q_B and q_C strata, the residual Brahmagupta leading-unit
 ## M-52 — 13-adic q_B orientation countermodel (2026-12-10)
 
 Exact \(\mathbb Z_{13}\)-solutions on both q_B and q_C support strata lift to the local Euclid/master parametrization; all six normalized Gaussian integers are squares up to units in \(\mathbb Z_{13}[i]\). In each case the corresponding torsion sign is 1 while the residual factor is 6 mod 13. Thus even the local six-Gaussian-square package does not force the proposed first-order identity. These are not global integer cuboids. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
+
+
+## M-53 — exact translation of the Gaussian composition selector (2026-12-10)
+
+The prime-power extension of Wongpradit–Sangwisut Lemma 10, applied to the two Brahmagupta Gaussian factors \(P_++iQ_+\) and \(P_-+iQ_-\), gives exactly one of
+\[
+p^h\mid U_1W_2,\ V_1U_2
+\quad\text{or}\quad
+p^h\mid W_1U_2,\ U_1V_2,
+\qquad h=v_p(q_Bq_C).
+\]
+The corresponding Gaussian products are
+\[
+Z_B=(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2,
+\]
+\[
+Z_C=(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2.
+\]
+Every q_B prime selects the conjugate product Z_B; every q_C prime selects the direct product Z_C, to its full common-content exponent. The prime-power extension is proved directly from the two sum-of-squares identities; the published lemma is the h=2 instance. This is an exact literature-to-master-coordinate translation, but it does not select R versus L or determine the residual lambda_p. M-52's lambda_13=6 model satisfies the q_B composition branch. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
