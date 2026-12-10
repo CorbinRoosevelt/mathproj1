@@ -507,3 +507,8 @@ For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_
 ## 2026-12-10 literature synthesis crosslink
 
 The new primary-source synthesis is in LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It connects Peschmann's genus-three Kummer character and 2-descent to our atom valuation matrix; the bounded master-tuple fiber theorem to the existing E1 parameterization; the conjectural exponent-one Gaussian blocker to the M-25 prime partition; and Sharipov's S3 action to the M-22 decoder. Top–Yui's semi-perfect surfaces and Tou's rational-cuboid parameterizations are explicitly kept separate from the full perfect-cuboid surface.
+
+
+## 2026-12-10: S3 orbit of M-22 decoder
+
+Added `s3_equivariant_atom_decoder_audit.py`. The six permutations of (A,B,C) transport the M-22 six-row observation basis to six full-rank bases; exhaustive verification checks all 384 permutation/vector pairs. This borrows Sharipov's S3 viewpoint and removes the apparent dependence on the A-star coordinate choice at the level of linear reconstruction.
