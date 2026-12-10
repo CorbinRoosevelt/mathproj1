@@ -160,3 +160,8 @@ For a hypothetical `5|N` in the all-odd rank-two Kummer-T branch, M-14's unique 
 
 ## M-36 coupled 5-adic sign test
 The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
+
+
+## M-38 signed-channel refinement
+
+The q_A signature (v_5(h_A),v_5(h_B),v_5(h_C))=(2,1,1) does not determine rho_1. M-38 exhibits two positive Master-Hits with this exact valuation signature, one with 5 in d_{++} and rho_1=+1, the other with 5 in d_{+-} and rho_1=−1; both have explicit exponent-one blockers outside the 29 canonical expressions. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
