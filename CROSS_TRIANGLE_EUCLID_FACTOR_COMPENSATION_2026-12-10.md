@@ -139,3 +139,8 @@ The theorem does not constrain the six Gaussian orientation bits individually, a
 ## M-86 crosslink: completed weighted-star factor incidence
 
 M-86 resolves the local factor choice left open by M-85: each p-divisible matching-triangle leg from M-83 is assigned to its exact Euclid factor using the selected t_i valuation sign or unit-coordinate residue sign. The full eight-case table is in WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
+
+
+## M-87: q_A common twist
+
+For q_A primes, the Gaussian orientation pair (epsilon_EB,epsilon_FC) and the two unit half-angle residues (t_2,t_3) have the same product rho_1. The unique common twist tau_p therefore lifts the product sign to both residues. This determines which Euclid factors in matching triangles 2 and 3 contain p, via M-86, but does not yet give a cross-prime law for tau_p. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
