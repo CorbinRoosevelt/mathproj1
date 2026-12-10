@@ -521,3 +521,8 @@ Cipollini's direct genus-five curve is now tied exactly to the physical and mast
 (\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A).
 \]
 Its four elliptic quotient points are explicit doubles with correlated halves, hence have trivial 2-Kummer classes simultaneously. M-25 translates into \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The unresolved bridge is the pullback of the six physical atom divisors to the genus-five curve and their valuations on the four halves. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
+
+
+## M-27: second K4 and repeated pairwise-product quotient
+
+The genus-five pairwise elliptic halves give a second (K_4) on the four labels (B,E,G,D), with edge forms (B+E,B+G,B+D,E+G,E+D,G+D). Each quotient half's Kummer vector is the pairwise-product image of three forms, using the same rank-two (H)-matrix and diagonal kernel as the opposite-edge squareclass quotient. The two (K_4) structures are not identified: the first records gcd atoms on ({A,B,C,D}), the second records linear sums on ({B,E,G,D}). M-25 supplies the physical prime-to-T-index map; the missing edge is a valuation-incidence map from original gcd atoms/signed (Δ_i^±) to the six sum forms. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
