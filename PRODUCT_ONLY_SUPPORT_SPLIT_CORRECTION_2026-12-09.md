@@ -360,3 +360,8 @@ This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
 
 The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
+
+
+## 8. Local exponent regression
+
+A deterministic companion script, product_only_support_split_local_regression.py, checks the one-coordinate table and the \(d_{--},d_{+-},d_{-+},d_{++}\) local exponent cases over small positive exponent ranges. The same assertions were executed in Python and passed. This is a regression guard against transcription or case-splitting errors, not a proof; the prime-by-prime arguments above are the proof.
