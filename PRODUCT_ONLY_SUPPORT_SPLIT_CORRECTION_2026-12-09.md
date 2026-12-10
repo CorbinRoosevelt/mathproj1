@@ -98,7 +98,14 @@ v_p(s_0)=
 \frac12v_p(r^2+k),&b=a.
 \end{cases}
 \]
-This identifies exactly where \(s_0\) can still have support on \(m\): only at one-coordinate primes with equal valuations \(v_p(\kappa)=v_p(m)\). Do not infer \(\gcd(s_0,m)=1\).
+This identifies exactly where \(s_0\) can still have support on \(m\): only at one-coordinate primes with equal valuations \(v_p(\kappa)=v_p(m)\). More precisely,
+\[
+\gcd(s_0,m)=
+\prod_{\substack{p\mid m,\ p\text{ divides exactly one of }x,y,z\\
+v_p(\kappa)=v_p(m)}}
+p^{\min\left(v_p(m),\,\frac12v_p(r^2+k)\right)}.
+\]
+Do not infer \(\gcd(s_0,m)=1\).
 
 The correct normalized system is
 \[
