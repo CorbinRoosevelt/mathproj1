@@ -57,7 +57,7 @@ because \(r^2\equiv-s^2\pmod p\). Hence
 \]
 The other body triangle yields, for \(p\mid q_C\),
 \[
-\boxed{(A/G)^2\equiv-1\pmod p,\qquad A/G\equiv -R/S\pmod p}
+\boxed{(A/G)^2\equiv-1\pmod p,\qquad A/G\equiv R/S\pmod p}
 \]
 with the displayed convention following from \(A/q_A=R^2-S^2\), \(G/q_A=2RS\), and \(R^2+S^2\equiv0\pmod p\).
 
