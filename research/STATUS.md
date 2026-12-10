@@ -445,3 +445,5 @@ See [M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md](../M75_M78_M79_FO
 ### M-55: Korec's three-body compatibility translated to M-51
 
 The corrected primary-source reading gives (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), (x_3,y_3)=(A,G); k_1=0,k_2=0,k_3=0 correspond to q_B,q_C,q_A. Theorem 3.1 gives theta_B=a_1/(4b_1), theta_C=a_2/(4b_2), theta_A=G/A=4b_3/a_3 on those respective rational q-blocks. Theorem 3.2 is Q_1+Q_2−Q_3=0, which is exactly B²+C²=G², an existing face equation. It supplies no independent lambda constraint. See the corrected Korec crosswalk and M-55 correction in QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md.
+
+The diagonal-atom asymmetry is now recorded explicitly: q_A gives the GD Kummer edge and an exclusive signed Gaussian channel, while q_B/q_C give BD/ED edges inside the common E1 content and select conjugate/direct Gaussian composition. The q_B/q_C parity synchronization is not copied to q_A; its Kummer bit and torsion sign are independent. See Section 6 of the synchronization note.
