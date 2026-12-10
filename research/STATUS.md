@@ -322,3 +322,8 @@ where H=q_Bq_C, gcd(r,s)=1, and (r,s) have opposite parity. The even member is f
 ## Literature follow-up (2026-12-10)
 
 A further targeted search using the new M-22/dual-K4/half-Kummer vocabulary found no exact prior cuboid-literature match for the six-atom decoder, but did re-read Cipollini's arXiv:2609.14526 primary PDF. It records the precise 2-primary-only scope of the odd-index Kummer projection and corrects the genus-three fiber resultant in Peschmann's earlier paper to 16 U^8 (the typo does not affect smoothness or genus). The all-order p-adic height tail derivation remains a package-level audit task. No new theorem claim was added. See `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md`.
+
+
+## Peschmann programme one-run synthesis (2026-12-10)
+
+Added `PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md`. The three listed Peschmann papers form distinct layers: (1) genus-three/Kummer reduction with residual descent classes; (3) complete master-tuple coverage plus 1,072 unconditional fixed-fiber exclusions; (2) Master-Hit Mordell–Weil generation plus conjectural universal exponent-one blocker and E1. Key source correction: Paper 2's blocker statement is Conjecture 4.1, not a theorem; `theorem_check.py` checks only currently fully factored database records. Paper 3's 1,072/2,040 result is bounded to max(m,n)<=100; Cipollini completes the other 968 bounded fibers. The note crosslinks the Peschmann g+/g- and R/L factorization with M-41–M-45, identifies the ~45% symmetric Gaussian-prime square-factor residual, and records code/README reproducibility caveats. No new mathematical claim is added.
