@@ -432,3 +432,8 @@ The same package series continues through R27–R30:
 - **R30:** contains another no-equal-legs Lean candidate but reports pre-step CI runner failures and no kernel pass.
 
 For R27–R30 only the package pages and README-level summaries were inspected in this pass; their complete mathematical papers and code were not independently replayed. The series repeatedly distinguishes paper claims, Python certificates, and uncompiled Lean candidates. These four sources are registered as SRC-AMRAL-R27 through SRC-AMRAL-R30.
+
+
+## Expanded bibliography cross-reference
+
+The expanded, bibliography-mined survey is now maintained in [EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md). It adds classical parameterization and divisibility literature, Top–Yui's full historical/geometric reference map, semi-perfect cuboid and K3/Kummer antecedents, number-field constructions, modern search algorithms, and general Chabauty/Mordell–Weil/K3 method references. The canonical registry contains 53 deduplicated source records. This note remains the cross-paper mathematical synthesis; the expanded bibliography is the broad source catalogue.
