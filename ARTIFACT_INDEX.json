@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "e91fd914f1888f85d641e4e47901ecaa6bb792b0",
+  "snapshot_commit": "f6c50d6ed87ec938a65e2def5956caa7ba01c3ca",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 92,
+  "count": 93,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -524,6 +524,12 @@
       "path": "unified_prime_fingerprint_audit.py",
       "blob_sha": "68bb73e2e648da93c60dd6e76451298e429445bf",
       "size_bytes": 3060,
+      "kind": "python_source"
+    },
+    {
+      "path": "valuation_leader_star_audit.py",
+      "blob_sha": "9506e7edb525173cd6af4fb00ccf3528fdf8029e",
+      "size_bytes": 1562,
       "kind": "python_source"
     },
     {
