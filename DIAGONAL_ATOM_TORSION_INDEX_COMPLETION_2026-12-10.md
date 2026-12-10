@@ -120,6 +120,8 @@ M-22 reconstructs the six atom parities from six observations:
 \]
 For a prime \(p\mid N\) that lies in one of the six atoms, this identifies its support edge. M-24/M-25 then turn that edge into the unique T-index, using the valuation leader only on \(u,v,e\). The decoder remains an \(\mathbb F_2\) support decoder; it does not recover the endpoint valuation magnitudes needed for M-24 or the sign needed for \(\Delta_i^\pm\).
 
+The K4 graph now carries a natural prime-dependent orientation: orient each ordinary edge \(AB,AC,BC\) toward the endpoint with larger \(p\)-adic valuation, and orient each diagonal edge \(AD,BD,CD\) toward \(A,B,C\), respectively. The D-only vertex support is forbidden. The selected endpoint is exactly the torsion index \(1,2,3\). Thus the physical support graph plus one edge-weight comparison on the ordinary triangle gives the prime's T-index. This is a weighted orientation, not something recoverable from the F2 parity matrix alone.
+
 The resulting layered map is:
 \[
 \text{six parity observations}
@@ -148,10 +150,16 @@ The last arrow still requires the sum-versus-difference valuation choice.
 The arithmetic identities used here are exact. The matrix-to-index composition is a cross-program synthesis; it does not turn the parity decoder into a valuation decoder or solve the perfect-cuboid problem.
 
 
-### Corollary: every odd prime of N divides an ordinary edge
+### Corollary: the odd part of N splits across the three physical edges
 
-Every odd prime \(p\mid N\) lies either in one of the six pair atoms or on a single physical vertex. The six atom types all contain at least one of \(A,B,C\); singleton \(A,B,C\) supports also do. The only remaining possibility, singleton \(D\), was just excluded. Hence
+For each odd prime \(p\mid N\), let \(i(p)\in\{1,2,3\}\) be the unique index of the nonunit torsion parameter. Define the pairwise-coprime squarefree factors
 \[
-\boxed{N_{\mathrm{odd}}\mid\operatorname{rad}(ABC)\mid ABC,}
+N_i:=\prod_{\substack{p\mid N,\ p\text{ odd}\\ i(p)=i}}p.
 \]
-where \(N_{\mathrm{odd}}\) is the odd part of the squarefree integer \(N\). This is a global necessary divisibility condition in the all-odd rank-two T branch. It is not a bound on \(N\), since \(A,B,C\) vary with the cuboid.
+The complete support table shows that \(p\mid A\) whenever \(i(p)=1\), \(p\mid B\) whenever \(i(p)=2\), and \(p\mid C\) whenever \(i(p)=3\). Indeed, this is immediate for \(q_A,q_B,q_C\) and singleton \(A,B,C\); for \(u,v,e\) it follows because M-24 selects the endpoint with larger valuation; singleton \(D\) is impossible. Consequently
+\[
+\boxed{N_{\mathrm{odd}}=N_1N_2N_3,\qquad
+\gcd(N_i,N_j)=1\ (i\ne j),\qquad
+N_1\mid A,\ N_2\mid B,\ N_3\mid C.}
+\]
+In particular \(N_{\mathrm{odd}}\mid\operatorname{rad}(ABC)\mid ABC\). This is a global necessary divisibility condition in the all-odd rank-two T branch, not a bound on \(N\), since \(A,B,C\) vary with the cuboid.
