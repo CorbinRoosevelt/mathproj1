@@ -19,6 +19,7 @@ This repository is a research database, not a single linear proof. Its notes con
 
 - **Master tuple / E1:** [literature synthesis and gcd bridge](LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md). E1 is a conjecture; a proof would be decisive.
 - **Product-only normal form:** [corrected support split](PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md) and [valuation synthesis](PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md). The correction note supersedes invalid claims in the earlier support-split note.
+- **Common-hypotenuse (p^2q) slice:** [seven exact orbit closures](AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md) reduce the external 22-orbit frontier to 15; this is a bounded factorization subcase, not a global result.
 - **Congruent-number curves:** [corrected Kummer reduction](RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md), [all-parity local audit](RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md), and [Asiryan fixed-N method audit](ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md).
 - **Conditional abc/Vojta:** [conditional application](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md); conditional non-density is not nonexistence.
 - **Sharipov polynomial:** [third-polynomial linear-root sieve](THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md); finite-prime sieve alone cannot finish the problem.
