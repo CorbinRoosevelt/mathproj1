@@ -233,3 +233,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 - `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md` — M-37 exact Q_5 master-parameter involution preserving the master and E1 square conditions while reversing the q_A torsion sign; global positive-integer and gcd-lift caveats are explicit.
+
+
+- `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` — M-38 exact signed-channel formula for the q_A torsion residue, plus two positive integer Master-Hits with opposite signs, identical E1 5-adic signature, and explicit 29-canonical-expression blocker checks.
+- `qA_signed_gcd_torsion_character_audit.py` — exact arithmetic certificate for the two M-38 examples, their master norms, gcd atoms, signed channels, 29 canonical values, and f1 factorizations.
