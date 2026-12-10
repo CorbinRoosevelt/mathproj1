@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "904287947d57e2708537c632c2ac9ad5dd4397e3",
+  "snapshot_commit": "23d7bd90f588c0ef1858bae888e757342199b284",
   "count": 152,
   "entries": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "3fb70809cd4e88823f15b2b2b9414b0eace2c5cc",
+      "blob_sha": "2010237db76893851cb151ff0f6b12b5a39e1fd4",
       "size_bytes": 11463,
       "category": "structured_data"
     },
@@ -197,14 +197,14 @@
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
-      "blob_sha": "dbc7f25501f261550a9c957c65338833986671f9",
-      "size_bytes": 10622,
+      "blob_sha": "ed753e3e79baf3e1548849cb4e6efb99c7707b06",
+      "size_bytes": 11193,
       "category": "research_note"
     },
     {
       "path": "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
-      "blob_sha": "3c86417c99c728c6263b6bd7089c2ad3456d57d5",
-      "size_bytes": 6329,
+      "blob_sha": "560702b1589d532d63eb90f1f0f9cad19ed3e923",
+      "size_bytes": 6784,
       "category": "research_note"
     },
     {
@@ -269,14 +269,14 @@
     },
     {
       "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
-      "blob_sha": "7e60b8ba83825d01e064277f1c612b24a7068efc",
-      "size_bytes": 13461,
+      "blob_sha": "36737301edb3cb7609ba7afc6b650050dd13b3a5",
+      "size_bytes": 13848,
       "category": "research_note"
     },
     {
       "path": "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
-      "blob_sha": "76e90d4ec8a3197d7316c820bdd59006e108dcac",
-      "size_bytes": 10005,
+      "blob_sha": "ed234f93704397367973a99761cbaaf3f075c7a0",
+      "size_bytes": 10382,
       "category": "research_note"
     },
     {
@@ -407,8 +407,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "d46383f57cbc08ddcef208e0158723d47ae0401e",
-      "size_bytes": 9940,
+      "blob_sha": "91bcbe74396e05df2c7ee6a5445cd61ef8d4e1d3",
+      "size_bytes": 10285,
       "category": "research_note"
     },
     {
@@ -461,8 +461,8 @@
     },
     {
       "path": "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
-      "blob_sha": "fce2d026b531e3c45fa08e2965ea7b14c07e0ab2",
-      "size_bytes": 3438,
+      "blob_sha": "25c566971e82b34630927c2ffaa434803778c8bb",
+      "size_bytes": 3807,
       "category": "research_note"
     },
     {
