@@ -365,3 +365,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md — K4 perfect-matching organization of the three derived-triangle normalizers; exact pairwise gcds, square product, F2 row-space identities, and crosslinks to Kummer/E1 visibility.
 - three_matching_normalizer_matrix_audit.py — exact F2 rank/row audit and 729 pairwise-coprime prime-power checks for the three normalizers; does not prove the cuboid gcd identities.
+
+## Three-triangle torsion star code
+- `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` — prime-local star-code theorem linking the unique torsion index to the three normalized legs across the three primitive matching triangles.
+- `three_triangle_torsion_star_audit.py` — finite valuation-pattern regression audit for the star-code table.
