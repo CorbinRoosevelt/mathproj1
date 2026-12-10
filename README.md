@@ -47,3 +47,6 @@ The expanded audit now includes the separate AMRAL PC–NTC line (64 rounds), As
 ## Cross-branch genus-five / K4 synthesis
 
 The master-tuple branch now records the exact identification of Cipollini's genus-five curve as the physical B-star cover, the (v,e,q_B) Gaussian-triangle interface, the second K4 of six Kummer sums, and the repeated rank-two three-bit matrix in Kummer and torsion-orientation maps: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. The crosswalk is a structural synthesis only; the bounded 968-fiber claim and the unrestricted perfect-cuboid conjecture retain their separate scopes.
+
+
+The genus-five branch now also has an exact infinity-divisor character table: six Kummer half-functions realize the weight-one/weight-two characters, and the missing triple character is the genus-two quotient supplying the last two elliptic factors. Full note and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
