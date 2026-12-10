@@ -1,6 +1,6 @@
 # Research protocol for the perfect-cuboid project
 
-**Version:** 1.2  
+**Version:** 1.3  
 **Date:** 2026-12-09  
 **Working branch:** `research/internet-update-2026-12-09`  
 **Purpose:** prevent narrow-result drift, repeated dead ends, overclaiming, and unverified mathematics.
@@ -11,11 +11,12 @@ This protocol governs future research sessions. It supplements, and where priori
 
 At the beginning of every substantial session:
 
-1. Read this file and the repository `README.md`.
-2. Read the beginning and the latest dated sections of `RESEARCH_HANDOFF_2026-12-09.md`; do not rely on an old summary or an earlier assistant message.
-3. Check the current branch and the latest commits. Work only on `research/internet-update-2026-12-09`; never modify `main`.
-4. Read the current active mathematical note and its companion code before extending it.
-5. Record the user's standing constraints. In particular, do not spend time on the 968-fiber package unless explicitly requested.
+1. Read `README.md`, this protocol, `research/STATUS.md`, `research/CLAIM_LEDGER.md`, and `research/DEPENDENCY_MAP.md`.
+2. Read `research/COMPUTATION_STATUS.md` before relying on any script or formalization claim.
+3. Treat `RESEARCH_HANDOFF_2026-12-09.md` as a chronological archive; consult only the sections linked by the current status/claim ledger and check their supersession notes.
+4. Check the current branch and latest commits. Work only on `research/internet-update-2026-12-09`; never modify `main`.
+5. Read the active mathematical note and companion code before extending it. Search the literature and relevant repositories for existing theorems/tools before deriving a result.
+6. Record standing constraints, including the instruction not to work on the 968-fiber package unless explicitly requested.
 
 If README, handoff, and dated notes disagree, do not silently choose one. Identify the conflict, compare dates and mathematical scope, and reconcile the active priority in both README and handoff before substantial new work.
 
@@ -32,7 +33,7 @@ Maintain separate coverage for:
 
 A rank-two relation cannot address generated rank three. A fixed-parameter or bounded-fiber result cannot be presented as a global argument without a proved exhaustive reduction. A local condition is not a branch elimination unless it actually contradicts the branch.
 
-**Priority rule:** choose the global line only after reconciling coverage, the latest handoff, and prior-art overlap. An exhaustive reduction can be a global route even if its residual branch is narrower, provided the bridge from every cuboid is proved. Do not treat a mathematically valid reformulation as the primary line when its main mechanism duplicates a developed external programme. The current priority is the three-parameter product-only reduction in §9; the common-hypotenuse/Gaussian-state formulation is paused as supporting work.
+**Priority rule:** use `research/STATUS.md` as the sole current priority authority. The current primary target is the universal master-tuple E1 obstruction because, if proved, it rules out every perfect cuboid through the complete primitive Euler-brick parametrization. The product-only three-parameter reduction is the main independent global cross-check and should be integrated with the master-tuple gcd/support analysis, not treated as an unrelated competing project. The common-hypotenuse/Gaussian-state formulation is paused because of prior-art overlap. Kummer, Vojta, polynomial, and bounded-fiber work are supporting tracks with explicit scope limits.
 
 ## 3. Define a mathematical target before calculating
 
@@ -131,17 +132,18 @@ Avoid spending a long session refining a narrow branch while a more global branc
 
 ## 9. Current priority arbitration
 
-Do not choose the next line by reading one headline or by continuing the most recent conversation thread. Reconcile the README, latest handoff sections, active mathematical notes, and prior-art audit. An exact unrestricted reformulation is not automatically the best research target if the same mechanism is already developed elsewhere.
+The current status and priority decision are maintained in [research/STATUS.md](research/STATUS.md). The single primary target is the universal master-tuple E1 obstruction: prove or refute that the primitive pair arising from the additional space-diagonal square condition can never have square sum. Peschmann's master-tuple theorem supplies the global bridge from primitive Euler bricks; E1 itself remains a conjecture.
 
-**Current primary line: the three-parameter product-only reduction** in `Kantharr/PerfectCuboidResearch`, as audited in `GITHUB_LANDSCAPE_AUDIT_2026-12-09.md` §§2–2.4 and `RESEARCH_HANDOFF_2026-12-09.md` §27. The Lean source gives a normal form and exact converse: after the proved quartic exclusion of (y^2=xz), every hypothetical cuboid lies in the product-only branch (x>y>z>0), odd primitive, (R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2), (Q>0), with the branch equation and the explicit no-bad-prime condition. This is an exhaustive global reduction if the source theorems are correct; our audit is source-level and has not independently built the external Lean project. The bottleneck is the remaining product-only square-radicand family, especially the simultaneous square conditions arising from (m_1=m/\gcd(m,\kappa)) and (e=S/(m_1-\kappa/\gcd(m,\kappa))), together with no-bad-prime.
+The product-only three-parameter reduction is the principal independent global normal form. Its corrected h1,h0,s0 support analysis should be cross-walked with the master-tuple gcd split. Do not revive the withdrawn h1=1 or gcd(s,m)=1 claims.
 
-**Paused supporting line: unrestricted common-hypotenuse/Gaussian-state reduction.** It is a valid unrestricted equivalence and retains nonprimitive face triples, but the direct literature audit in `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` §§16–17 finds substantial prior-art overlap with the AMRAL (p^2q) orbit programme. Do not extend its general Gaussian-state or basic 2-adic machinery. Resume only to resolve a named open orbit or prove a factorization-uniform theorem not already in that programme.
+Supporting lines:
+- congruent-number/Kummer: rank exactly two only; rank three remains separate;
+- abc/Vojta: conditional, with exceptional curves and radical upper bounds unresolved;
+- Sharipov polynomial: third degree-12 rational-root patterns remain;
+- fixed-fiber calculations: bounded/isolated only; do not work on the 968-fiber package unless explicitly requested;
+- common-hypotenuse/Gaussian state: paused due prior-art overlap.
 
-**Parallel line: congruent-number compatibility surface.** Keep generated rank two and rank three separate. Rank-two Kummer work must cover all seven nonzero parity patterns and both allowed targets; it cannot silently assume rank exactly two. The rank-three intersection problem remains open.
-
-The third-polynomial fixed-prime sieve is a necessary filter only; handoff §43 proves that no preselected finite set of root-mod-prime tests can finish it. The quarter-triangle route is conditional. The fixed-fiber/Selmer work is supporting, not a global substitute. Do not work on the 968-fiber package unless explicitly requested.
-
-This priority is a working choice based on global coverage, a concrete residual arithmetic target, and prior-art overlap—not a theorem that this route is easiest or will succeed. Reassess it when an audited result changes the balance.
+This arbitration is based on global coverage and the sharpness of the E1 target, not a claim that E1 is easy or true. Reassess only when a source audit or mathematical result changes the dependency picture.
 
 ## 10. Session-end checklist
 
@@ -161,11 +163,12 @@ The project remains open unless a complete proof covers every possible cuboid.
 
 ## 11. User-authorized conditional assumptions: abc and Vojta
 
-The user has explicitly authorized assuming that both the standard abc conjecture over Q and the full standard Vojta conjecture for algebraic points over number fields are true. These are standing working hypotheses for future sessions. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) for the precise baseline formulations and use policy.
+The user has explicitly authorized assuming standard abc over Q and full standard Vojta for algebraic points over number fields as working hypotheses. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md).
 
-- Use either conjecture when it genuinely advances a proof; do not ignore this authorization.
-- Label every dependent result as conditional on abc, Vojta, or both.
-- For Vojta applications, specify the number field, variety, divisor, big divisor, degree bound, height normalization, and exceptional Zariski-closed set. Prove the cuboid points are not all hidden in the exceptional set, or analyze those components separately.
-- Do not silently strengthen rational abc to uniform abc over number fields, or qualitative Vojta to an effective/computable bound.
-- This authorization changes the allowed hypotheses, not the evidence status of the conjectures and not the project's global-coverage or proof-audit standards.
-- Current next target: classify curves \(D\) on the K3 surface \(\widetilde Y\) with at most four odd intersections with \(B'\), and elliptic \(D\) with zero odd intersections. By §9 of ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, these are the only base curves whose lifts can have genus zero or one and therefore carry infinitely many rational points. Do not assume Vojta's exceptional set is effective or contained in the known boundary. In parallel, seek radical upper bounds for the two primitive abc triples. Obtain independent algebraic-geometry review of the double-cover construction.
+- Use either conjecture when it genuinely advances a proof; label every dependent statement conditional.
+- Do not silently strengthen rational abc to uniform number-field abc, or qualitative Vojta to an effective/computable bound.
+- For Vojta, specify the variety, divisor, height setup, number field, and exceptional closed set; analyze the exceptional components rather than assuming them away.
+- The current Vojta application is a supporting conditional branch. Its general-type double-cover model and Riemann-Hurwitz filter reduce the issue to low-genus exceptional curves, but those curves are not classified and isolated rational points remain a separate obstacle.
+- The current abc applications yield inequalities but lack the needed radical upper bounds.
+- These hypotheses do not alter the global-coverage and independent-proof standards.
+
