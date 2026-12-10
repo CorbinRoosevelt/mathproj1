@@ -1760,6 +1760,31 @@
       "source_ids": [
         "SRC-CIP"
       ]
+    },
+    {
+      "id": "M-47",
+      "statement": "For every odd p|q_A in the all-odd rank-two Kummer-T branch, the M-35 torsion sign selects exactly one normalized E1 Brahmagupta factor: rho_1=-1 places p in R_0=R/(q_Bq_C) through G_+, while rho_1=+1 places p in L_0=L/(q_Bq_C) through G_-. E1 then requires the residual exponent v_p(R)-2v_p(G_+) or v_p(L)-2v_p(G_-) on the selected side to be even.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes p|q_A in the all-odd rank-two Kummer-T branch and standard primitive opposite-parity master-tuple domain.",
+      "evidence": "Exact composition of M-25/M-32/M-35/M-41/M-42/M-44; p is coprime to H=q_Bq_C, gcd(R/H,L/H)=1, and Peschmann's G_+^2|R and G_-^2|L give the selected-side and residual-parity statements.",
+      "depends_on": [
+        "M-25",
+        "M-32",
+        "M-35",
+        "M-41",
+        "M-42",
+        "M-44"
+      ],
+      "source_files": [
+        "SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
+      ],
+      "gaps": [
+        "Only the q_A Gaussian channel is identified; analogous maps for q_B,q_C,u,v,e are open.",
+        "Even residual parity at q_A primes does not ensure both normalized E1 factors are squares at all primes.",
+        "No global E1 obstruction or perfect-cuboid nonexistence theorem follows."
+      ]
     }
   ]
 }
