@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-09",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "785386ff799f2ac6a2610e7ae7b21bdb6db2c19a",
+  "snapshot_commit": "b31bab8bb34b38fdb848f8aed26e8e0a0b131d39",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 48,
+  "count": 49,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -29,66 +29,6 @@
       "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
       "size_bytes": 8258,
       "kind": "transcript_or_notes"
-    },
-    {
-      "path": "E_Z94_93.m",
-      "blob_sha": "bf60bbe520d8c9373c1c71540c4851fb68395178",
-      "size_bytes": 434,
-      "kind": "magma_input"
-    },
-    {
-      "path": "E_Z94_93.txt",
-      "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
-      "size_bytes": 6950,
-      "kind": "transcript_or_notes"
-    },
-    {
-      "path": "E_Z94_93_adversary_setseed20260908.m",
-      "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
-      "size_bytes": 707,
-      "kind": "magma_input"
-    },
-    {
-      "path": "E_Z94_93_adversary_setseed20260908.txt",
-      "blob_sha": "e84151aa4b4d4f02298586af5b805879026b6544",
-      "size_bytes": 4681,
-      "kind": "transcript_or_notes"
-    },
-    {
-      "path": "METHOD.json",
-      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
-      "size_bytes": 785,
-      "kind": "data_or_metadata"
-    },
-    {
-      "path": "Mathproj.lean",
-      "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
-      "size_bytes": 22,
-      "kind": "lean_source"
-    },
-    {
-      "path": "Mathproj/Basic.lean",
-      "blob_sha": "928d02c5d166553223c2f854b6652643b78d9f03",
-      "size_bytes": 345,
-      "kind": "lean_source"
-    },
-    {
-      "path": "PROOF.txt",
-      "blob_sha": "6bf63aa52951b45df1032e8c012358d93944727f",
-      "size_bytes": 8193,
-      "kind": "transcript_or_notes"
-    },
-    {
-      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
-      "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
-      "size_bytes": 2900,
-      "kind": "python_source"
-    },
-    {
-      "path": "TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m",
-      "blob_sha": "a14d8d7124c8290d0a738bb26304e8d02bcfd43b",
-      "size_bytes": 1724,
-      "kind": "magma_input"
     },
     {
       "path": "adjudicate_80_33.py",
@@ -127,6 +67,30 @@
       "kind": "python_source"
     },
     {
+      "path": "E_Z94_93_adversary_setseed20260908.m",
+      "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
+      "size_bytes": 707,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.txt",
+      "blob_sha": "e84151aa4b4d4f02298586af5b805879026b6544",
+      "size_bytes": 4681,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "E_Z94_93.m",
+      "blob_sha": "bf60bbe520d8c9373c1c71540c4851fb68395178",
+      "size_bytes": 434,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93.txt",
+      "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
+      "size_bytes": 6950,
+      "kind": "transcript_or_notes"
+    },
+    {
       "path": "fibers.csv",
       "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
       "size_bytes": 19,
@@ -163,6 +127,24 @@
       "kind": "structured_output"
     },
     {
+      "path": "Mathproj.lean",
+      "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
+      "size_bytes": 22,
+      "kind": "lean_source"
+    },
+    {
+      "path": "Mathproj/Basic.lean",
+      "blob_sha": "928d02c5d166553223c2f854b6652643b78d9f03",
+      "size_bytes": 345,
+      "kind": "lean_source"
+    },
+    {
+      "path": "METHOD.json",
+      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
+      "size_bytes": 785,
+      "kind": "data_or_metadata"
+    },
+    {
       "path": "positive3_rankzero_80_33_audit.json",
       "blob_sha": "cb11e35a63e69cfda0fc8dc3791f4caf09e738f9",
       "size_bytes": 3437,
@@ -191,6 +173,12 @@
       "blob_sha": "17977af2ec60ebe7790ec4542bd3d96d975aa076",
       "size_bytes": 5203,
       "kind": "python_source"
+    },
+    {
+      "path": "PROOF.txt",
+      "blob_sha": "6bf63aa52951b45df1032e8c012358d93944727f",
+      "size_bytes": 8193,
+      "kind": "transcript_or_notes"
     },
     {
       "path": "replay_input_20260908.m",
@@ -229,10 +217,22 @@
       "kind": "python_source"
     },
     {
+      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
+      "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
+      "size_bytes": 2900,
+      "kind": "python_source"
+    },
+    {
       "path": "torsion_t_branch_3adic_asymmetry_audit.py",
       "blob_sha": "76255aa0623d6e15d05333381e27db1b46dd5bac",
       "size_bytes": 1444,
       "kind": "python_source"
+    },
+    {
+      "path": "TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m",
+      "blob_sha": "a14d8d7124c8290d0a738bb26304e8d02bcfd43b",
+      "size_bytes": 1724,
+      "kind": "magma_input"
     },
     {
       "path": "torsion_t_branch_denominator_divisibility_audit.py",
@@ -268,6 +268,12 @@
       "path": "verify_finite_prime_root_sieve_limitation.py",
       "blob_sha": "802d5c0e423caa953c30cc9e28ccc5e0cc35ab1a",
       "size_bytes": 3286,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_p2q_discriminant_obstructions.py",
+      "blob_sha": "64b5507a86b1426548697218b30a8ebdc99ea728",
+      "size_bytes": 2769,
       "kind": "python_source"
     },
     {
