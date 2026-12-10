@@ -95,3 +95,8 @@ Next:
 4. Audit M-75 against Plick's modulo-125 proof and yachi's five-divisibility theorem.
 5. Keep M-81 out of the core novelty narrative absent an explicit Picard-character-to-atom map.
 
+
+
+## M-82 literature/novelty boundary
+
+M-82 is an internal exact valuation corollary of the already recorded product-diagonal identity and M-25's unique-nonunit theorem. It should not be advertised as a new independent cuboid obstruction or as a new Gaussian factorization. Its precise gain is to close the q_B/q_C common-content *parity* test: the residual exponents are 0 or twice the excess valuation of D, and for q_B/q_C primes in N in the all-odd T branch they are both zero. The residual side remains undetermined. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
