@@ -150,3 +150,7 @@ No research note has been deleted in this cleanup. This preserves provenance and
 
 ## Third-generation graph synthesis
 - `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md` — interprets the six physical gcd atoms as the six edges of (K_4); explains the incidence rank/kernel via cycle and cut spaces, the product-only selector as the star at (A), E1 completion via an edge of the opposite triangle, and formulates the weighted prime-to-half-angle colouring problem.
+
+
+## Fourth-generation opposite-edge matrix synthesis
+- OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md — pairs the six K4 gcd atoms into three opposite-edge products; factors the derived-triangle/Beauville character map through a 3x3 rank-two matrix and identifies the common square-class twist lost by that map. Includes the exact matrix factorization T=HO and the remaining prime-local bridge.
