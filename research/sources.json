@@ -985,6 +985,16 @@
       "type": "peer_reviewed_article",
       "status": "adjacent_geometry_infinite_family",
       "notes": "Proves an infinite family of perfect parallelepipeds with two nonparallel rectangular faces and develops two conjectures whose truth would imply no perfect cuboid. Orthogonality remains the missing specialization."
+    },
+    {
+      "id": "SRC-SHARIPOV-MULTISYM",
+      "author": "Ruslan Sharipov",
+      "title": "Perfect Cuboids and Multisymmetric Polynomials",
+      "identifier": "arXiv:1205.3135v2 (2012-06-18)",
+      "url": "https://arxiv.org/abs/1205.3135",
+      "type": "preprint",
+      "status": "exact_symmetric_factor_identities",
+      "notes": "Primary-source reading: S3 acts by permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants yield exact factor equations, including two quadratic relations and a cubic relation. Motivates S3-equivariant orbit of the M-22 six-observation atom decoder. Does not itself imply M-25 or E1."
     }
   ]
 }
