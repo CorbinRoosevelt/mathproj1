@@ -251,7 +251,7 @@ The conjugate of a representative is obtained by \(D\leftrightarrow E\), \(F\lef
 Run:
     python verify_p2q_discriminant_obstructions.py
 
-The script uses SymPy exact rational functions to verify the discriminants for all relations used in the seven closures, the birational identity (3.2), and the finite-field point counts. It does not prove the 2-isogeny rank formula; that argument is written in §3.2.
+The script uses SymPy exact rational functions to verify the raw discriminant map for all 22 frontier representatives, the 14 representative/conjugate discriminants used in the seven closures, the birational identity (3.2), and the finite-field point counts. It does not prove the 2-isogeny rank formula; that argument is written in §3.2.
 
 The proof assumes the seven-state model and the parameter domain \(t,s\in\mathbb Q\cap(0,1)\) exactly as stated in the external paper. It does not assume that every prime pair in the scan is represented, nor does it use the paper's bounded search as proof.
 
