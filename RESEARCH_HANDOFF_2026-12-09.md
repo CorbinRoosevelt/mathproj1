@@ -1469,8 +1469,10 @@ s^\sharp=s_0h_{1,z}=\frac{s}{h_{1,x}h_{1,y}}.
 \]
 Then
 \[
-\boxed{s^\sharp=\gcd(s,d_{++})=\gcd(s,g_-),\qquad q_1=\frac{d_{++}}{s^\sharp}\text{ satisfies }q_1^2\mid z.}
+\boxed{s^\sharp=\gcd(s,d_{++})=\gcd(s,g_-),\qquad
+q_1=\frac{d_{++}}{s^\sharp}=\gcd(r,d_{++}),\quad q_1^2\mid z.}
 \]
+Equivalently \(g_-=\gcd(s,g_-)\gcd(r,g_-)\), and \(\gcd(r,g)=g_+\gcd(r,g_-)\).
 Since \(g=d_0d_{++}\), the exact r-factorization becomes
 \[
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
