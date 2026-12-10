@@ -46,17 +46,13 @@ def check_one(support, values):
 
     r, s = values
     gap, total = abs(r - s), r + s
-    if "D" in support:
-        assert observed == [gap, gap, gap]
-        assert (total + gap) % 2 == 0 and (total - gap) % 2 == 0
-        assert sorted(((total + gap) // 2, (total - gap) // 2)) == sorted(values)
-    else:
-        assert observed == sorted((total, gap, gap))
-        sum_edges = [edge for edge, value in star if value == total]
-        assert len(sum_edges) == 1
-        assert tuple(sorted(sum_edges[0])) == tuple(sorted(support))
-        assert (total + gap) % 2 == 0 and (total - gap) % 2 == 0
-        assert sorted(((total + gap) // 2, (total - gap) // 2)) == sorted(values)
+    assert observed == sorted((total, gap, gap))
+    # The unique sum leg identifies every physical atom edge, ordinary or diagonal.
+    sum_edges = [edge for edge, value in star if value == total]
+    assert len(sum_edges) == 1
+    assert tuple(sorted(sum_edges[0])) == tuple(sorted(support))
+    assert (total + gap) % 2 == 0 and (total - gap) % 2 == 0
+    assert sorted(((total + gap) // 2, (total - gap) // 2)) == sorted(values)
     return True
 
 
@@ -74,7 +70,7 @@ def main():
                 checked += 1
     print(f"PASS: {checked} support/valuation patterns through {bound}")
     print("Checks: unique leader, exact star support, weighted profiles,")
-    print("ordinary sum-edge identification, and endpoint reconstruction.")
+    print("atom sum-edge identification, and endpoint reconstruction.")
 
 
 if __name__ == "__main__":
