@@ -1,4 +1,3 @@
-| M-24 | For p|N in u,v,e, the larger-valuation endpoint selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3), whose valuation magnitude is exactly the endpoint gap |r_X-r_Y| | Hand proof from the odd-prime sum/difference valuation-pair lemma and cyclic symmetry | Proved for odd primes in ordinary-edge atoms; unique-index use is all-odd rank-two Kummer-T | The sign of v_p(t_i), and therefore the signed Delta_i factor, depends on which sum/difference factor carries the high valuation |
 
 This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
 
@@ -135,7 +134,6 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 | M-23 | Rationalized torsion identities; a nonunit t_i forces p to divide its physical endpoint pair (A,D), (B,D), or (C,D) | Hand proof from Pythagorean identities | Proved for all integer cuboid data; index interpretation is branch-limited | Sum/difference valuation split still needed to identify index/sign from atom data |
 
-| M-24 | For p|N in u,v,e, the endpoint with larger p-adic valuation selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3) | Hand proof by exact valuation comparison and cyclic symmetry | Proved for odd primes in ordinary-edge atoms; unique-index use is all-odd rank-two Kummer-T | q-atoms, D-only primes, exact valuation magnitude and signed Δ selection remain open |
 
 
 ## M-25 — diagonal atom completion
