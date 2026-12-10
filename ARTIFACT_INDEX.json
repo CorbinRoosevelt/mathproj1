@@ -1,202 +1,310 @@
-[
-  {
-    "bytes": 984,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.json",
-    "role": "restored_secondary",
-    "sha256": "1818a08d4a85f650f8f490ef70c9268244fb0b37d310e23fcf4538e79cb62a82",
-    "source_path": "evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.json"
-  },
-  {
-    "bytes": 5593,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.py",
-    "role": "restored_secondary",
-    "sha256": "0908c682dc6f9564ffa97a58692baea5cb7e7da4a92fc5f1cbf0e966ce4f04ba",
-    "source_path": "evidence/work/v1/agents/magma_adversary/adversarial_checks_pure.py"
-  },
-  {
-    "bytes": 698,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/replay_input_20260908.m",
-    "role": "restored_secondary",
-    "sha256": "74ea3472e8ee04b85717e8ea25c8b505ccf214af0a64a3090e87c21649b35be9",
-    "source_path": "evidence/work/v1/agents/magma_adversary/replay_input_20260908.m"
-  },
-  {
-    "bytes": 4674,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_adversary/replay_output_20260908.txt",
-    "role": "restored_secondary",
-    "sha256": "f788015752d2215cc3e007bb6191f7c5125163829f3337e2311d7abdc146515c",
-    "source_path": "evidence/work/v1/agents/magma_adversary/replay_output_20260908.txt"
-  },
-  {
-    "bytes": 434,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93.m",
-    "role": "manual_primary",
-    "sha256": "abf6d399d16006137150f79ab6ab6bf432b0cfb6fe5c4f41f30de766995836dc",
-    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93.m"
-  },
-  {
-    "bytes": 6950,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93.txt",
-    "role": "manual_primary",
-    "sha256": "f57d0eda57fb37ed92654dad34429f5e2372a68c3273ca3561632419e792ed02",
-    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93.txt"
-  },
-  {
-    "bytes": 707,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.m",
-    "role": "restored_secondary",
-    "sha256": "c73a63680b20647c059193e6e6da599ab7381cd7788e91e9fa51e0689ab37134",
-    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.m"
-  },
-  {
-    "bytes": 4681,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.txt",
-    "role": "restored_secondary",
-    "sha256": "ce98ff451a35396b17e943a03d893062c8f8629624ada4a9bbb44b9e85288e8c",
-    "source_path": "evidence/work/v1/agents/magma_higher_descent/E_Z94_93_adversary_setseed20260908.txt"
-  },
-  {
-    "bytes": 46697,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/magma_higher_descent/MAGMA_ONLINE_REPORT.md",
-    "role": "restored_secondary",
-    "sha256": "ed6e9b34ca2be718b8ab0610bcc49ae6f42a9b1659595f77648fd03018594792",
-    "source_path": "evidence/work/v1/agents/magma_higher_descent/MAGMA_ONLINE_REPORT.md"
-  },
-  {
-    "bytes": 3437,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.json",
-    "role": "manual_primary",
-    "sha256": "ca588f91bd5e4d30b23c775befd2409f974e3dae39b5e329e43e4fdc2a67f698",
-    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.json"
-  },
-  {
-    "bytes": 7208,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.py",
-    "role": "manual_primary",
-    "sha256": "2afa39dfe945ff8a56de808c6704be6149a43a0bff0688201531e894f9857fca",
-    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_80_33_audit.py"
-  },
-  {
-    "bytes": 8226,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/positive3_rankzero_parameterized_audit.py",
-    "role": "manual_primary",
-    "sha256": "b9b207a411f96589bbe8c831ae5ecc1860be7bfd8d0af8ef9e9b20cc8c35ce33",
-    "source_path": "evidence/work/v1/agents/model_paper/positive3_rankzero_parameterized_audit.py"
-  },
-  {
-    "bytes": 5807,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/agents/model_paper/source_extract.md",
-    "role": "restored_secondary",
-    "sha256": "321bad7a5d20a0cee31f9ab2c509e3abaf4a7180404f8995a549156c53486a33",
-    "source_path": "evidence/work/v1/agents/model_paper/source_extract.md"
-  },
-  {
-    "bytes": 8258,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/80_33_primary_verbose2_frozen.md",
-    "role": "restored_secondary",
-    "sha256": "6fc6a56ec03fc454d6e7517525dff8ab4a962e2dbcfb77b6f44776d9129d1f83",
-    "source_path": "evidence/work/v1/audit/80_33_primary_verbose2_frozen.md"
-  },
-  {
-    "bytes": 8258,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/80_33_primary_verbose2_frozen.txt",
-    "role": "manual_primary",
-    "sha256": "6fc6a56ec03fc454d6e7517525dff8ab4a962e2dbcfb77b6f44776d9129d1f83",
-    "source_path": "evidence/work/v1/audit/80_33_primary_verbose2_frozen.md"
-  },
-  {
-    "bytes": 4763,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/PROOF_80_33_UNCONDITIONAL.md",
-    "role": "restored_secondary",
-    "sha256": "cdd6420b6fe6b5f3dc4d867b1adbed99677c9429a757dfc06752f5b82bde23f3",
-    "source_path": "evidence/work/v1/audit/PROOF_80_33_UNCONDITIONAL.md"
-  },
-  {
-    "bytes": 3283,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/PROOF_94_93_UNCONDITIONAL.md",
-    "role": "restored_secondary",
-    "sha256": "18414c03f4f66864068cca6a4ddc22c664c155db9de4aa793bed01dd0e7fd13a",
-    "source_path": "evidence/work/v1/audit/PROOF_94_93_UNCONDITIONAL.md"
-  },
-  {
-    "bytes": 45299,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/lvalue_rankzero_all23.jsonl",
-    "role": "manual_primary",
-    "sha256": "d0edb17e67c4f884b1ce1a9a688d5888b11ba03442e04431e2fa637d4a9828e3",
-    "source_path": "evidence/work/v1/audit/lvalue_rankzero_all23.jsonl"
-  },
-  {
-    "bytes": 1553,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_80_33_adjudication.json",
-    "role": "manual_primary",
-    "sha256": "3de924d6aed6edac1fd3a4a089057e5130771cd97ad01c660ddb321db52e426a",
-    "source_path": "evidence/work/v1/audit/root_80_33_adjudication.json"
-  },
-  {
-    "bytes": 1613,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_94_93_adjudication.json",
-    "role": "manual_primary",
-    "sha256": "08b6b09f5cd37735758ec013f0987037b99095dabb95f71a5168014ca32667d6",
-    "source_path": "evidence/work/v1/audit/root_94_93_adjudication.json"
-  },
-  {
-    "bytes": 4412,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/audit/root_uw23_adjudication.json",
-    "role": "manual_primary",
-    "sha256": "f565439bc6ec30273f6112542e30bfe9b9d9b735c81410784ec29b3fc0a348aa",
-    "source_path": "evidence/work/v1/audit/root_uw23_adjudication.json"
-  },
-  {
-    "bytes": 4032,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/adjudicate_80_33.py",
-    "role": "restored_secondary",
-    "sha256": "22f61efa2776c8856687eee2e2295ef8b015fbbf048e253371c268b9fd222328",
-    "source_path": "evidence/work/v1/scripts/adjudicate_80_33.py"
-  },
-  {
-    "bytes": 3519,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/adjudicate_94_93.py",
-    "role": "restored_secondary",
-    "sha256": "bd8a40b137536ec0a316186b88a851ec2a5f7c89757167fa545fe83d34097dc2",
-    "source_path": "evidence/work/v1/scripts/adjudicate_94_93.py"
-  },
-  {
-    "bytes": 4851,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/certify_lvalues_ball.py",
-    "role": "manual_primary",
-    "sha256": "d0c8e6384a37bf0ba2c89f1cbb3825084da6e186392109719533b8a2c4751d7b",
-    "source_path": "evidence/work/v1/scripts/certify_lvalues_ball.py"
-  },
-  {
-    "bytes": 2138,
-    "method": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
-    "path": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/manual_primary/evidence/work/v1/scripts/verify_uw23_adjudication.py",
-    "role": "manual_primary",
-    "sha256": "bf7fa1e9cc273c9ba7423f8935596c173f88a66b033cc9b5e7a0611b016cd534",
-    "source_path": "evidence/work/v1/scripts/verify_uw23_adjudication.py"
-  }
-]
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-09",
+  "branch": "research/internet-update-2026-12-09",
+  "tree_commit": "3ea3bb4e1a862cd3c14626fb377618e9dfbe587f",
+  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Markdown research notes are catalogued in research/FILE_CATALOG.md.",
+  "count": 50,
+  "artifacts": [
+    {
+      "path": ".github/workflows/create-release.yml",
+      "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
+      "size_bytes": 427,
+      "kind": "workflow"
+    },
+    {
+      "path": ".github/workflows/lean_action_ci.yml",
+      "blob_sha": "ed60ee495401d34b1f83ada1dae3f00bf14c01c1",
+      "size_bytes": 487,
+      "kind": "workflow"
+    },
+    {
+      "path": ".github/workflows/update.yml",
+      "blob_sha": "96b7622a72a1c6d92e3927a2f494656c0797fc00",
+      "size_bytes": 1950,
+      "kind": "workflow"
+    },
+    {
+      "path": "80_33_primary_verbose2_frozen.txt",
+      "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
+      "size_bytes": 8258,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "ARTIFACT_INDEX.json",
+      "blob_sha": "9fa8d335678e9665c0f34dd507feba341e99f8b5",
+      "size_bytes": 10260,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "E_Z94_93.m",
+      "blob_sha": "bf60bbe520d8c9373c1c71540c4851fb68395178",
+      "size_bytes": 434,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93.txt",
+      "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
+      "size_bytes": 6950,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.m",
+      "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
+      "size_bytes": 707,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.txt",
+      "blob_sha": "e84151aa4b4d4f02298586af5b805879026b6544",
+      "size_bytes": 4681,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "METHOD.json",
+      "blob_sha": "0d790c99075abcd628843714b05597365cf7499d",
+      "size_bytes": 639,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "Mathproj.lean",
+      "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
+      "size_bytes": 22,
+      "kind": "lean_source"
+    },
+    {
+      "path": "Mathproj/Basic.lean",
+      "blob_sha": "928d02c5d166553223c2f854b6652643b78d9f03",
+      "size_bytes": 345,
+      "kind": "lean_source"
+    },
+    {
+      "path": "PROOF.txt",
+      "blob_sha": "6bf63aa52951b45df1032e8c012358d93944727f",
+      "size_bytes": 8193,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
+      "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
+      "size_bytes": 2900,
+      "kind": "python_source"
+    },
+    {
+      "path": "TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m",
+      "blob_sha": "a14d8d7124c8290d0a738bb26304e8d02bcfd43b",
+      "size_bytes": 1724,
+      "kind": "magma_input"
+    },
+    {
+      "path": "adjudicate_80_33.py",
+      "blob_sha": "ebdca82d1e167c36c8ddeba875420eabea2826b8",
+      "size_bytes": 4032,
+      "kind": "python_source"
+    },
+    {
+      "path": "adjudicate_94_93.py",
+      "blob_sha": "eae6fc32e9fd76b0a837cf1bf47d18f856bfb5b1",
+      "size_bytes": 3519,
+      "kind": "python_source"
+    },
+    {
+      "path": "adversarial_checks_pure.json",
+      "blob_sha": "974db59dbdce2503470de578ce3b347359ac0226",
+      "size_bytes": 984,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "adversarial_checks_pure.py",
+      "blob_sha": "f99a235e147e9956caa019bb4d09254707943243",
+      "size_bytes": 5593,
+      "kind": "python_source"
+    },
+    {
+      "path": "all_odd_kummer_O_branch_audit.py",
+      "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
+      "size_bytes": 2680,
+      "kind": "python_source"
+    },
+    {
+      "path": "certify_lvalues_ball.py",
+      "blob_sha": "6bbe22f8572402fc193fbaaa83cc5302cf0a6cf7",
+      "size_bytes": 4851,
+      "kind": "python_source"
+    },
+    {
+      "path": "fibers.csv",
+      "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
+      "size_bytes": 19,
+      "kind": "data"
+    },
+    {
+      "path": "forced_edge_divisors_modular_scan.py",
+      "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
+      "size_bytes": 2671,
+      "kind": "python_source"
+    },
+    {
+      "path": "lake-manifest.json",
+      "blob_sha": "dbc838eee1b66b3a3f69fd8f0e24ff7fc5e284ed",
+      "size_bytes": 3122,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "lakefile.toml",
+      "blob_sha": "f74ebf957425c2c079d413293f1e39a38cc8878a",
+      "size_bytes": 379,
+      "kind": "build_config"
+    },
+    {
+      "path": "local_2selmer_experiment.py",
+      "blob_sha": "df1cbcff260f51b80246038c5618902dafe1b979",
+      "size_bytes": 10716,
+      "kind": "python_source"
+    },
+    {
+      "path": "lvalue_rankzero_all23.jsonl",
+      "blob_sha": "5d3a644112790ad705411dec9f9b0b64864f73e8",
+      "size_bytes": 45299,
+      "kind": "structured_output"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.json",
+      "blob_sha": "cb11e35a63e69cfda0fc8dc3791f4caf09e738f9",
+      "size_bytes": 3437,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.py",
+      "blob_sha": "1057ee22b2d71294bef27f5effa337b80b38ec81",
+      "size_bytes": 7208,
+      "kind": "python_source"
+    },
+    {
+      "path": "positive3_rankzero_parameterized_audit.py",
+      "blob_sha": "8d812deab2a65d08a4f1abc1d06561b68b230a4d",
+      "size_bytes": 8226,
+      "kind": "python_source"
+    },
+    {
+      "path": "product_only_m1_valuation_audit.py",
+      "blob_sha": "bdcee221158ce2b5599e7fcdf78e4013da0fde7f",
+      "size_bytes": 4454,
+      "kind": "python_source"
+    },
+    {
+      "path": "product_only_support_split_local_regression.py",
+      "blob_sha": "17977af2ec60ebe7790ec4542bd3d96d975aa076",
+      "size_bytes": 5203,
+      "kind": "python_source"
+    },
+    {
+      "path": "replay_input_20260908.m",
+      "blob_sha": "66386155c2651bd53fd61c4fa967ab9c2d97e8fb",
+      "size_bytes": 698,
+      "kind": "magma_input"
+    },
+    {
+      "path": "replay_output_20260908.txt",
+      "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
+      "size_bytes": 4674,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "research/claims.json",
+      "blob_sha": "13625e77b34e3106188de5f504bf990fd6f9e793",
+      "size_bytes": 14507,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "root_80_33_adjudication.json",
+      "blob_sha": "63ba255d4203f49bbf9c7ea7bd35f8e5ca2e06b7",
+      "size_bytes": 1553,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "root_94_93_adjudication.json",
+      "blob_sha": "a9a44e93ae70dc767836e7a5129af70e82e09aa7",
+      "size_bytes": 1613,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "root_uw23_adjudication.json",
+      "blob_sha": "95927d78ca92cd907dfe563437e616752b592044",
+      "size_bytes": 4412,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "test_local_2selmer_experiment.py",
+      "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
+      "size_bytes": 3433,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_3adic_asymmetry_audit.py",
+      "blob_sha": "76255aa0623d6e15d05333381e27db1b46dd5bac",
+      "size_bytes": 1444,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_denominator_divisibility_audit.py",
+      "blob_sha": "f6f8c6d9d2f74317ddc0ab953ad2aeb2fcdb5126",
+      "size_bytes": 1897,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_galois_action.py",
+      "blob_sha": "04827a71af600f6f5f30580822d48c505cfc4722",
+      "size_bytes": 2202,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_local_valuation_audit.py",
+      "blob_sha": "33fb2391486a091c7a3d223137f4ff7ff521391c",
+      "size_bytes": 2592,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_rational_integral_sections.py",
+      "blob_sha": "b332cf24c9304eaefbdcfa6853abc29055df32c0",
+      "size_bytes": 2334,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_real_component_audit.py",
+      "blob_sha": "d9eda44a71b4276194311277af0a56bc0a4cffc5",
+      "size_bytes": 2308,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_finite_prime_root_sieve_limitation.py",
+      "blob_sha": "802d5c0e423caa953c30cc9e28ccc5e0cc35ab1a",
+      "size_bytes": 3286,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_rational_line_pencil_branch_count.py",
+      "blob_sha": "01464c53cec8118c8e30b7e8d2199037d82e86fb",
+      "size_bytes": 1583,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_split_line_curves.py",
+      "blob_sha": "6443960f56b99dff8a8e329abbb385520db81904",
+      "size_bytes": 3026,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_uw23_adjudication.py",
+      "blob_sha": "0c3ba277b7a98d6f2f8d21218509479699971f0b",
+      "size_bytes": 2138,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_vojta_k3_double_cover.py",
+      "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
+      "size_bytes": 3564,
+      "kind": "python_source"
+    }
+  ]
+}
