@@ -276,3 +276,8 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 ## Weighted-star Euclid-factor incidence (2026-12-10)
 
 [WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md](WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md) records M-86, completing the local map from the weighted K4 star to the exact Euclid factor carrying each odd p|N in the all-odd rank-two Kummer-T branch. The companion audit is weighted_star_euclid_factor_incidence_audit.py. The remaining challenge is global simultaneous compatibility, not local factor identification.
+
+
+## q_A Gaussian common half-angle twist (2026-12-10)
+
+[QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md](QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md) records M-87: the two q_A Gaussian orientation signs determine the two unit half-angle residues up to a single common local twist. Together with M-86 this selects the exact Euclid factors in matching triangles 2 and 3. The companion audit is qa_gaussian_common_half_angle_twist_audit.py. The twist is not yet constrained across primes.
