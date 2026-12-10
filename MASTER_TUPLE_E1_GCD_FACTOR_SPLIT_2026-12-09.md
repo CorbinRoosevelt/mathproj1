@@ -171,3 +171,8 @@ Cross-program links: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md 
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## All-odd T physical-prime support crosslink (M-25)
+
+M-25 shows that every odd prime \(p\mid N\) must divide at least one of \(A,B,C\), since a prime supported only on the space diagonal \(D\) would make all three torsion parameters nonunits. Thus \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). The master-tuple/E1 translation of this physical support condition is an open cross-program task; no formula in the master variables is asserted here.
