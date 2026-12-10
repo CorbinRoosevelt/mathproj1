@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "80f6c91eff2109f97c896cb8f859bec4be99a801",
+  "snapshot_commit": "870f21a05ddaedc2f90d1a36b3212e2abefa7cb4",
   "count": 125,
   "entries": [
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "13ae14e638b162dcce15748c30c75fa37fed47de",
-      "size_bytes": 7555,
+      "blob_sha": "c31527b2c7a73454117753fc202c09598aaaa04c",
+      "size_bytes": 9344,
       "category": "research_note"
     },
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "f7c7d4678a633c2912c35a8e5c730c8eddab24e3",
-      "size_bytes": 33827,
+      "blob_sha": "613a8f8f29d40770245463c9981f83dfbc8d89ff",
+      "size_bytes": 34408,
       "category": "research_note"
     },
     {
@@ -515,14 +515,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "020f22cb1c63a70ed163e5d7110cdc5bb1c52746",
-      "size_bytes": 20836,
+      "blob_sha": "215c22601a7d705072f56d0be2926b738e2453a1",
+      "size_bytes": 20850,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "9f37521e5a1b07caf21df67ee3465fe6aa254c1c",
-      "size_bytes": 48954,
+      "blob_sha": "3336f80db1ef3631803e72f85ce98232e7634cd6",
+      "size_bytes": 49002,
       "category": "structured_data"
     },
     {
@@ -533,8 +533,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "7799f3ae37ca8d116342b9122751dd6d54ba1813",
-      "size_bytes": 19973,
+      "blob_sha": "d906b00bcc942f68d2c20c73944d2442ff1b5c1e",
+      "size_bytes": 20360,
       "category": "research_note"
     },
     {
@@ -551,8 +551,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "fe886b54afab0621adb96b630ab0f08cb0ab5ea3",
-      "size_bytes": 21646,
+      "blob_sha": "f89640c6d65898bffc983d4ce005f51c394c0731",
+      "size_bytes": 22005,
       "category": "governance"
     },
     {
