@@ -84,3 +84,8 @@ Top–Yui also gives a useful classical Chabauty reminder: for a genus-(g) curve
 - Tou is a peer-reviewed Mathematics Magazine article; the accessible publisher abstract supports the parameterization/elliptic-curve scope. Full parameter formulas and reference list need direct extraction.
 - MacLeod and Sawyer–Reiter are peer-reviewed adjacent-geometry papers.
 - No new global nonexistence claim follows from these sources.
+
+
+## Primary-source literature synthesis (2026-12-10)
+
+The detailed note LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md reads Peschmann's genus-three descent, bounded master-tuple fibers and exponent-one blocker paper; Sharipov's multisymmetric S3 identities; Top–Yui's semi-perfect K3/Kummer models; Tou's elliptic rational-cuboid parameterizations; and Ramsden–Sharipov's 2-/3-descent. It identifies the new task of pulling back the three elliptic 2-descent functions to the six gcd-atom divisors, and an S3-equivariant version of the minimal F2 decoder.
