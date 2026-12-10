@@ -73,6 +73,12 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | W-07 | AMRAL/PITC packages as compiled formal proofs | Not accepted; source disclaimers say uncompiled/unreviewed portions |
 | W-08 | Current local Lean project proves cuboid theorems | False; it is a starter project with only elementary examples |
 
+## Common-hypotenuse / p²q orbit frontier
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| H-01 | In the AMRAL seven-state (p^2q) body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions | Hand proof, including 2-isogeny descent; exact SymPy identity and finite-field checks | Proved in the stated rational-slope model; 15 orbits remain | Depends on the stated seven-state parametrization and (t,sinmathbb Qcap(0,1)); does not exclude other body-diagonal factorizations or solve the cuboid problem |
+
 ## How to update this ledger
 
 Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update `research/claims.json` in the same change.
