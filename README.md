@@ -66,3 +66,8 @@ inside restored certificates are provenance metadata, not required user folders.
 `REPAIR_REPORT.json` records the minimal changes and validation; fiber statuses
 and the method partition are unchanged. These repairs are not a new reproof of
 all 968 fibers.
+
+
+## Cross-branch genus-five K4 bridge
+
+The genus-five curve and its four elliptic quotients have an exact physical interpretation as the B-star of the cuboid K4, and their Kummer half-coordinate sums form a second K4. The master-tuple branch records the full crosswalk and symbolic/F2 audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This is a geometric crosslink only; it does not certify the full-five descent or change the bounded scope.
