@@ -578,3 +578,8 @@ mod-7 obstruction after specializing at \(k=1\). This isolates the
 remaining rational parameters to specializations where 2-torsion or
 a half of \(Q\) appears, or the rank jumps. It does not eliminate
 those specializations.
+
+
+## Cross-program links (second-generation)
+
+RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md supplies the branch coordinates; CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md fixes the total product class; TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md and torsion_t_branch_real_component_audit.py are the real-component theorem/audit pair; RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md records the related Mordell-Weil lattice viewpoint.
