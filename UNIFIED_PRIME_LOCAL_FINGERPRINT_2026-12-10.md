@@ -126,3 +126,7 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## M-42 signed-coordinate augmentation
 
 For q_A support, append the Gaussian channel bit gamma_1=1_{p|G_+} to the M-34 fingerprint. M-42 proves gamma_1 is exactly the torsion-sign bit, while M-36/M-37 show it is not a function of the existing support, valuation magnitude, or half-Kummer parity coordinates. The full local fingerprint is therefore augmented by a genuinely signed Gaussian coordinate; see GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-46 sparse-image reconstruction
+M-28's Hamming-weight-at-most-one local sum-parity theorem removes the common-twist ambiguity of the rank-five four-quotient Kummer map: its restriction to the seven admissible local states is injective. Thus nonzero four-quotient Kummer data identify the unique sum edge and the corresponding physical support stratum. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
