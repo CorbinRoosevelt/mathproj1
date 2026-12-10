@@ -209,3 +209,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` — M-31 dual-graph reformulation: the six support strata that can produce a nonzero local bit label the six edges of the dual K4 on the four elliptic quotient halves.
 
 - `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md` — M-32 exact magnitude theorem for the unique odd-prime torsion valuation across all allowed physical support strata; sign remains unresolved.
+
+- `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — keyword-guided archive sweep following the six-atom/K4, Kummer, genus-five, E1/Gaussian, 2-adic, divisor, and cuboid-surface vocabulary; records primary-text reading, proof gaps, bounded scopes, and new cross-program questions.
