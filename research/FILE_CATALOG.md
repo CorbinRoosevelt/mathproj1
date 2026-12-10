@@ -171,3 +171,8 @@ No research note has been deleted in this cleanup. This preserves provenance and
 
 ## Ordinary-edge torsion-index bridge (2026-12-10)
 - `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md` — valuation-leader rule resolving the unique torsion index for odd primes in u,v,e (M-24); q-atoms and D-only cases remain open.
+
+
+## 2026-12-10: diagonal atom torsion-index completion
+
+- DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md — M-25; exact q_A/q_B/q_C-to-t_1/t_2/t_3 assignment, exclusion of the D-only prime-support stratum in the all-odd rank-two T branch, and complete support-to-index table when combined with M-23/M-24.
