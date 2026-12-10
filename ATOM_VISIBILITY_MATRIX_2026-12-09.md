@@ -179,3 +179,8 @@ This is a theorem target, not a finite-sample conjecture promoted to proof.
 - Repository-wide graph: SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md.
 
 The matrix ranks and kernels are exact finite-dimensional calculations. The product-only selector records possible partial-coordinate support, not actual valuations. External Beauville formalizations were inspected but not rebuilt locally. No perfect cuboid is constructed or excluded.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
