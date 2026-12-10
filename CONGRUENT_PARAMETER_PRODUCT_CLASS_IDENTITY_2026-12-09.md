@@ -175,3 +175,23 @@ I searched the full Asiryan paper text for the product \(t_1t_2t_3\), inspected 
 - This theorem applies only to a hypothetical perfect cuboid, not to arbitrary body cuboids lacking the third face diagonal or the space diagonal.
 
 No perfect-cuboid nonexistence claim follows.
+
+
+### Denominator refinement from the all-odd T hyperbola
+
+The separate all-odd T-branch reduction uses
+\[
+v_i=\frac{1+t_i}{1-t_i},\quad W^2=\prod_i v_i,\quad Z^2=1+W^2,
+\]
+and proves \(\prod_i(1-t_i)=4/Z^2\). Comparing with the physical formula above gives
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABCZ)^2.
+\]
+The left side divided by 2 is an integer, so \(ABCZ\) must itself be an integer. Thus the reduced denominator of \(Z\) divides \(ABC\).
+
+With \(K_0=uveq_Aq_Bq_C\) and primitive Euclid parameters for the three derived triangles, the exact relation is
+\[
+\prod_i m_i(m_i+n_i)=\left(\frac{ABCZ}{2K_0}\right)^2,
+\qquad 2K_0\mid ABCZ.
+\]
+This is not an additional independent Kummer condition: it is the physical/integral form of the same \(\prod_i(1-t_i)\)-square condition. The complete derivation is in THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
