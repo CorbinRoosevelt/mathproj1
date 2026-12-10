@@ -1,0 +1,633 @@
+{
+  "schema_version": "1.0",
+  "snapshot_branch": "research/internet-update-2026-12-09",
+  "snapshot_commit": "171d2c1fa05b68b324bff006a5ec34f9d1793cdf",
+  "tree_sha": "42c156f16a6180706e13115881f6aa0e69aee6b7",
+  "file_count": 104,
+  "entries": [
+    {
+      "path": ".github/workflows/create-release.yml",
+      "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
+      "size_bytes": 427,
+      "category": "automation"
+    },
+    {
+      "path": ".github/workflows/lean_action_ci.yml",
+      "blob_sha": "ed60ee495401d34b1f83ada1dae3f00bf14c01c1",
+      "size_bytes": 487,
+      "category": "automation"
+    },
+    {
+      "path": ".github/workflows/update.yml",
+      "blob_sha": "96b7622a72a1c6d92e3927a2f494656c0797fc00",
+      "size_bytes": 1950,
+      "category": "automation"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c",
+      "size_bytes": 7,
+      "category": "configuration"
+    },
+    {
+      "path": "80_33_primary_verbose2_frozen.txt",
+      "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
+      "size_bytes": 8258,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
+      "blob_sha": "7781b23230750eb32f0253614675d652b071ed91",
+      "size_bytes": 19823,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md",
+      "blob_sha": "f9e37421bd5d7f271b88eceff6b891538829da49",
+      "size_bytes": 6034,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md",
+      "blob_sha": "6389ac15cbaaec1eb7f30e0c05e47560321cf997",
+      "size_bytes": 11705,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "ARTIFACT_INDEX.json",
+      "blob_sha": "a9e836201f7d8ea4e882f16d2231ea616d427ca4",
+      "size_bytes": 9327,
+      "category": "computational_artifact_index"
+    },
+    {
+      "path": "ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md",
+      "blob_sha": "44949a5627b2e488aaeaf3661ef1e7c111813cb0",
+      "size_bytes": 7536,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md",
+      "blob_sha": "52a9139dbe78ed99e5921177268cf54f23639e3c",
+      "size_bytes": 4516,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md",
+      "blob_sha": "485ffb2ad624ca18312132ea7204e6732fc6726e",
+      "size_bytes": 5688,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "DIRECTION_REVIEW_2026-12-09.md",
+      "blob_sha": "f3440b7c10373eaaaecc666f034151adfeb304c2",
+      "size_bytes": 9384,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md",
+      "blob_sha": "fe0a74386440e52cee75cace5e0ac6bf3f99bb03",
+      "size_bytes": 11405,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md",
+      "blob_sha": "e6a014149d27f73a00da51e316b8c65975d5136b",
+      "size_bytes": 8576,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "E_Z94_93.m",
+      "blob_sha": "bf60bbe520d8c9373c1c71540c4851fb68395178",
+      "size_bytes": 434,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "E_Z94_93.txt",
+      "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
+      "size_bytes": 6950,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.m",
+      "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
+      "size_bytes": 707,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.txt",
+      "blob_sha": "e84151aa4b4d4f02298586af5b805879026b6544",
+      "size_bytes": 4681,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md",
+      "blob_sha": "bd9a413f6c063e2df8a6cf52c6c12633187b75c9",
+      "size_bytes": 5312,
+      "category": "sharipov_polynomial"
+    },
+    {
+      "path": "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
+      "blob_sha": "e5c91bb5107185d726723666e5b769c053211fb9",
+      "size_bytes": 45820,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
+      "blob_sha": "c691bd03aa14c68e823f740545230c9734dbe598",
+      "size_bytes": 45139,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "LEAN_TABLE_COUNT_AUDIT_2026-12-09.md",
+      "blob_sha": "6b7ec715de4aa815911fa23fef563da3c2365bfb",
+      "size_bytes": 2939,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_AUDIT_2026-12-09.md",
+      "blob_sha": "f651a21ba78681c5e200165ae457c4b044c37d4f",
+      "size_bytes": 4620,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md",
+      "blob_sha": "cfb2badcbf0a2d89721cd8eae318b38d49008e08",
+      "size_bytes": 14707,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "LITERATURE_WATCH_2026-12-09.md",
+      "blob_sha": "b939a07e012a11b886ed15b06d07c742820b8a8d",
+      "size_bytes": 3229,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "METHOD.json",
+      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
+      "size_bytes": 785,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "Mathproj.lean",
+      "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
+      "size_bytes": 22,
+      "category": "local_lean_starter"
+    },
+    {
+      "path": "Mathproj/Basic.lean",
+      "blob_sha": "928d02c5d166553223c2f854b6652643b78d9f03",
+      "size_bytes": 345,
+      "category": "local_lean_starter"
+    },
+    {
+      "path": "PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md",
+      "blob_sha": "55238d5db8a34f883fbe49c1588ca386407a3143",
+      "size_bytes": 9246,
+      "category": "research_note"
+    },
+    {
+      "path": "PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md",
+      "blob_sha": "d041b1fecadee7f7875088c14b3af577d8ded845",
+      "size_bytes": 6914,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
+      "blob_sha": "20c56352aaee80b67f0d31f257ca727a462a0ef2",
+      "size_bytes": 5631,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+      "blob_sha": "55c3dbb362606aaf36c3c7a12139ee63d6780a23",
+      "size_bytes": 18902,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "PROOF.txt",
+      "blob_sha": "6bf63aa52951b45df1032e8c012358d93944727f",
+      "size_bytes": 8193,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md",
+      "blob_sha": "aa0f73b18b2d2eeee88d386388bf47b547fe43b2",
+      "size_bytes": 3570,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "RANK_TWO_ALL_ODD_CONIC_OBSTRUCTION_2026-12-09.md",
+      "blob_sha": "9fab2dfdfedae523da1807f64e34e461bdbadf85",
+      "size_bytes": 5208,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md",
+      "blob_sha": "ad3efc04fb1f64925bfa495b346164e9e3423d0c",
+      "size_bytes": 18511,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md",
+      "blob_sha": "848138c0920245e3d86a34bbcf62265c9d9f1dd7",
+      "size_bytes": 4502,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md",
+      "blob_sha": "5cf4c3c345f9652907d4fbe0acf2b232c96154a9",
+      "size_bytes": 6855,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_KUMMER_NOVELTY_AUDIT_2026-12-09.md",
+      "blob_sha": "6a8ab886bb39d02ace83ab749e72e4c1083c7edd",
+      "size_bytes": 3839,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md",
+      "blob_sha": "6f941b2c357383604b55313a2783a7cfc50428c3",
+      "size_bytes": 4977,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_KUMMER_RESEARCH_2026-12-09.md",
+      "blob_sha": "766348817f8f7e9aac874b318135726e7d386303",
+      "size_bytes": 9143,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_PARITY_AUDIT_2026-12-09.md",
+      "blob_sha": "5d0d33fa0d47620fa4851834c1a38100a85da2ef",
+      "size_bytes": 20854,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_SINGLE_POINT_BRANCH_WITNESSES_2026-12-09.md",
+      "blob_sha": "638d3298694590ab5d2dc4c8d00eeec1fc687947",
+      "size_bytes": 2482,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RANK_TWO_UNIT_COEFFICIENT_RELATION_EXCLUSION_2026-12-09.md",
+      "blob_sha": "1b8db327d36a9e4462befcee6335d132edaa83da",
+      "size_bytes": 5464,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md",
+      "blob_sha": "e048767e66832f71b8ac7daf225e3949cf9f9876",
+      "size_bytes": 3203,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "872a79685669c0e03138e9c789058a180bb2fad2",
+      "size_bytes": 2927,
+      "category": "governance"
+    },
+    {
+      "path": "RESEARCH_HANDOFF_2026-12-09.md",
+      "blob_sha": "abba3eda7dd7a2c3b86cba737827af33ee860d73",
+      "size_bytes": 144740,
+      "category": "governance"
+    },
+    {
+      "path": "RESEARCH_PROTOCOL.md",
+      "blob_sha": "0c8db6b14d96fda861b9b665eae8436c6734761a",
+      "size_bytes": 12399,
+      "category": "governance"
+    },
+    {
+      "path": "SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md",
+      "blob_sha": "9bbc9e1ea68ebe2cb6c4bfe10366a0fa4d970e34",
+      "size_bytes": 5089,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md",
+      "blob_sha": "3cb5af2b0ba06c4a501153e5fc7fdff8fbb5c181",
+      "size_bytes": 5034,
+      "category": "product_only_and_conditional_geometry"
+    },
+    {
+      "path": "STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md",
+      "blob_sha": "671eeb0cdae6de2380b38426ca7c79282b50d4b1",
+      "size_bytes": 4168,
+      "category": "literature_and_external_audits"
+    },
+    {
+      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
+      "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
+      "size_bytes": 2900,
+      "category": "sharipov_polynomial"
+    },
+    {
+      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md",
+      "blob_sha": "8f69ade137bd2dd59940fab14fe1c4ee15e7e82c",
+      "size_bytes": 10898,
+      "category": "sharipov_polynomial"
+    },
+    {
+      "path": "TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md",
+      "blob_sha": "7d63730faba26d8cf8df4094303f434bca4f3317",
+      "size_bytes": 4777,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md",
+      "blob_sha": "71c591953ae12defc18ae9d9cacf45fcc4a03d09",
+      "size_bytes": 4830,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m",
+      "blob_sha": "a14d8d7124c8290d0a738bb26304e8d02bcfd43b",
+      "size_bytes": 1724,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
+      "blob_sha": "b410ce07db5fe35eb4e0c968f77864e48a2d5203",
+      "size_bytes": 7948,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md",
+      "blob_sha": "e25e32baecaff923cb32f6d42741504d3d4bcb55",
+      "size_bytes": 12234,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_RATIONAL_INTEGRAL_SECTIONS_2026-12-09.md",
+      "blob_sha": "29a9008113fa5dfee82b9dcb3ae08784846e9205",
+      "size_bytes": 4480,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md",
+      "blob_sha": "9eb65231db9723e7c5ed44ef02cbe1df4c4adaf9",
+      "size_bytes": 8386,
+      "category": "congruent_number_and_kummer"
+    },
+    {
+      "path": "UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md",
+      "blob_sha": "4822bbb7ed0a32a2e94847a6b160d2f5e119bf2f",
+      "size_bytes": 32685,
+      "category": "paused_common_hypotenuse"
+    },
+    {
+      "path": "adjudicate_80_33.py",
+      "blob_sha": "ebdca82d1e167c36c8ddeba875420eabea2826b8",
+      "size_bytes": 4032,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "adjudicate_94_93.py",
+      "blob_sha": "eae6fc32e9fd76b0a837cf1bf47d18f856bfb5b1",
+      "size_bytes": 3519,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "adversarial_checks_pure.json",
+      "blob_sha": "974db59dbdce2503470de578ce3b347359ac0226",
+      "size_bytes": 984,
+      "category": "structured_data"
+    },
+    {
+      "path": "adversarial_checks_pure.py",
+      "blob_sha": "f99a235e147e9956caa019bb4d09254707943243",
+      "size_bytes": 5593,
+      "category": "computational_script"
+    },
+    {
+      "path": "all_odd_kummer_O_branch_audit.py",
+      "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
+      "size_bytes": 2680,
+      "category": "computational_script"
+    },
+    {
+      "path": "archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json",
+      "blob_sha": "9028398b20bf3ff11baf56ce24f17ab18888d3bd",
+      "size_bytes": 10963,
+      "category": "archived_metadata"
+    },
+    {
+      "path": "certify_lvalues_ball.py",
+      "blob_sha": "6bbe22f8572402fc193fbaaa83cc5302cf0a6cf7",
+      "size_bytes": 4851,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "fibers.csv",
+      "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
+      "size_bytes": 19,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "forced_edge_divisors_modular_scan.py",
+      "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
+      "size_bytes": 2671,
+      "category": "computational_script"
+    },
+    {
+      "path": "lake-manifest.json",
+      "blob_sha": "dbc838eee1b66b3a3f69fd8f0e24ff7fc5e284ed",
+      "size_bytes": 3122,
+      "category": "local_lean_starter"
+    },
+    {
+      "path": "lakefile.toml",
+      "blob_sha": "f74ebf957425c2c079d413293f1e39a38cc8878a",
+      "size_bytes": 379,
+      "category": "local_lean_starter"
+    },
+    {
+      "path": "lean-toolchain",
+      "blob_sha": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+      "size_bytes": 25,
+      "category": "local_lean_starter"
+    },
+    {
+      "path": "local_2selmer_experiment.py",
+      "blob_sha": "df1cbcff260f51b80246038c5618902dafe1b979",
+      "size_bytes": 10716,
+      "category": "computational_script"
+    },
+    {
+      "path": "lvalue_rankzero_all23.jsonl",
+      "blob_sha": "5d3a644112790ad705411dec9f9b0b64864f73e8",
+      "size_bytes": 45299,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.json",
+      "blob_sha": "cb11e35a63e69cfda0fc8dc3791f4caf09e738f9",
+      "size_bytes": 3437,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.py",
+      "blob_sha": "1057ee22b2d71294bef27f5effa337b80b38ec81",
+      "size_bytes": 7208,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "positive3_rankzero_parameterized_audit.py",
+      "blob_sha": "8d812deab2a65d08a4f1abc1d06561b68b230a4d",
+      "size_bytes": 8226,
+      "category": "computational_script"
+    },
+    {
+      "path": "product_only_m1_valuation_audit.py",
+      "blob_sha": "bdcee221158ce2b5599e7fcdf78e4013da0fde7f",
+      "size_bytes": 4454,
+      "category": "computational_script"
+    },
+    {
+      "path": "product_only_support_split_local_regression.py",
+      "blob_sha": "17977af2ec60ebe7790ec4542bd3d96d975aa076",
+      "size_bytes": 5203,
+      "category": "computational_script"
+    },
+    {
+      "path": "replay_input_20260908.m",
+      "blob_sha": "66386155c2651bd53fd61c4fa967ab9c2d97e8fb",
+      "size_bytes": 698,
+      "category": "magma_input"
+    },
+    {
+      "path": "replay_output_20260908.txt",
+      "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
+      "size_bytes": 4674,
+      "category": "transcript_or_legacy_note"
+    },
+    {
+      "path": "research/CLAIM_LEDGER.md",
+      "blob_sha": "8ae2e308810f55977835ea1e27f09bd71b0de5d0",
+      "size_bytes": 8915,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/COMPUTATION_STATUS.md",
+      "blob_sha": "1cc13f2fe3eccc6924d1937468dcdb9e4fd7e798",
+      "size_bytes": 5252,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/DEPENDENCY_MAP.md",
+      "blob_sha": "5ca2e3e1fc01cdeda6a0f519a2415ed202d00c6a",
+      "size_bytes": 4575,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/FILE_CATALOG.md",
+      "blob_sha": "7c97c6f569f5615027a292d7fd6cc415d6b46e32",
+      "size_bytes": 7182,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/STATUS.md",
+      "blob_sha": "a6cb6316c24f4345b06df82bf76bb2f281d1cd49",
+      "size_bytes": 7690,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "research/claims.json",
+      "blob_sha": "13625e77b34e3106188de5f504bf990fd6f9e793",
+      "size_bytes": 14507,
+      "category": "canonical_knowledge_base"
+    },
+    {
+      "path": "root_80_33_adjudication.json",
+      "blob_sha": "63ba255d4203f49bbf9c7ea7bd35f8e5ca2e06b7",
+      "size_bytes": 1553,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "root_94_93_adjudication.json",
+      "blob_sha": "a9a44e93ae70dc767836e7a5129af70e82e09aa7",
+      "size_bytes": 1613,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "root_uw23_adjudication.json",
+      "blob_sha": "95927d78ca92cd907dfe563437e616752b592044",
+      "size_bytes": 4412,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "test_local_2selmer_experiment.py",
+      "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
+      "size_bytes": 3433,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_3adic_asymmetry_audit.py",
+      "blob_sha": "76255aa0623d6e15d05333381e27db1b46dd5bac",
+      "size_bytes": 1444,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_denominator_divisibility_audit.py",
+      "blob_sha": "f6f8c6d9d2f74317ddc0ab953ad2aeb2fcdb5126",
+      "size_bytes": 1897,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_galois_action.py",
+      "blob_sha": "04827a71af600f6f5f30580822d48c505cfc4722",
+      "size_bytes": 2202,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_local_valuation_audit.py",
+      "blob_sha": "33fb2391486a091c7a3d223137f4ff7ff521391c",
+      "size_bytes": 2592,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_rational_integral_sections.py",
+      "blob_sha": "b332cf24c9304eaefbdcfa6853abc29055df32c0",
+      "size_bytes": 2334,
+      "category": "computational_script"
+    },
+    {
+      "path": "torsion_t_branch_real_component_audit.py",
+      "blob_sha": "d9eda44a71b4276194311277af0a56bc0a4cffc5",
+      "size_bytes": 2308,
+      "category": "computational_script"
+    },
+    {
+      "path": "verify_finite_prime_root_sieve_limitation.py",
+      "blob_sha": "802d5c0e423caa953c30cc9e28ccc5e0cc35ab1a",
+      "size_bytes": 3286,
+      "category": "computational_script"
+    },
+    {
+      "path": "verify_rational_line_pencil_branch_count.py",
+      "blob_sha": "01464c53cec8118c8e30b7e8d2199037d82e86fb",
+      "size_bytes": 1583,
+      "category": "computational_script"
+    },
+    {
+      "path": "verify_split_line_curves.py",
+      "blob_sha": "6443960f56b99dff8a8e329abbb385520db81904",
+      "size_bytes": 3026,
+      "category": "computational_script"
+    },
+    {
+      "path": "verify_uw23_adjudication.py",
+      "blob_sha": "0c3ba277b7a98d6f2f8d21218509479699971f0b",
+      "size_bytes": 2138,
+      "category": "isolated_fiber_evidence"
+    },
+    {
+      "path": "verify_vojta_k3_double_cover.py",
+      "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
+      "size_bytes": 3564,
+      "category": "computational_script"
+    }
+  ]
+}
