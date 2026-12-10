@@ -127,3 +127,12 @@ The rank-six result tells us that the *support labels* are not inherently underd
 A small independent script, `joint_incidence_opposite_pair_audit.py`, performs Gaussian elimination over (mathbb F_2), checks all displayed ranks and kernels, and verifies (T=HO). The result is a finite matrix identity and can be checked without conjectures or numerical searches.
 
 No claim is made that this proves E1, excludes a Kummer branch, identifies a prime-to-half-angle bijection, or solves the perfect-cuboid problem. Novelty relative to the external literature remains unverified. The next mathematical step is the valuation-level lift described in §5.
+
+
+## 7. Minimal six-row basis and explicit decoder (M-22)
+
+The rank-six stack can be reduced to six observations: M_A,M_B,M_C,P_v,P_u,O_1. Writing these as (a,b,c,U,V,X), the atom parity vector is recovered by
+\[
+(u,v,e,q_A,q_B,q_C)=(U,V,b+V+X+U,a+U+V,X+U,c+b+V+X).
+\]
+This is a minimal basis because six independent binary coordinates require at least six scalar observations. The companion audit tests all 64 parity vectors. This does not lift the decoder to integer valuations or the Kummer-T allocation map.
