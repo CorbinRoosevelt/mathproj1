@@ -171,3 +171,8 @@ This is still not a global obstruction: the reduced denominators b_i may grow. I
 The public yachi/lean-playground files PrimeSupport.lean, CongruentCharacters.lean, and BeauvilleCharacters.lean were also checked. They contain prime-support classifications for physical cuboid lengths and several congruent-number squareclass obstructions, but no exact match for this valuation allocation in the positive t_i coordinates was found in those files. This is only a limited source comparison, not a novelty or priority claim.
 
 No novelty or priority claim is made. The result is a direct valuation refinement of the existing Kummer-T and positive-coordinate identities.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md identifies the total product class with [N] and the Euclid-factor square; ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md gives the valuation-sign rules; TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md specializes at 3; TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md records the open atom-to-signed-Delta incidence.
