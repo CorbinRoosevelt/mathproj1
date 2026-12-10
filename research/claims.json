@@ -766,7 +766,18 @@
         "M-14",
         "M-18",
         "M-43"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "partly_known; potentially_new_crosswalk",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work.",
+        "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
+        "confidence": "medium",
+        "caveats": [
+          "Elementary gcd identities alone are not a substantial novelty claim.",
+          "Plick's theorem and unique-5-atom localization are related but not identical.",
+          "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct."
+        ]
+      }
     },
     {
       "id": "M-76",
@@ -792,7 +803,9 @@
         "SRC-ST",
         "SRC-ASI-FINITE",
         "SRC-ASI-RANK",
-        "SRC-PES-E1"
+        "SRC-PES-E1",
+        "SRC-PW-CONCRANK",
+        "SRC-TY"
       ],
       "gaps": [
         "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
@@ -809,7 +822,18 @@
         "M-15",
         "M-17",
         "M-20"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "mostly_known; branch_refinements_potentially_new",
+        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment.",
+        "connection": "The broad congruent-number connection and rank condition are prior art. The atom-resolved gcd classes, quarter-character orientation, opposite-edge squareclass quotient, and translation into the all-odd rank-two Kummer-T branch are more specific interfaces; possible novelty only at this refinement level.",
+        "confidence": "high for prior art; medium for refined interface",
+        "caveats": [
+          "Do not claim the common congruent number or half-angle construction as new.",
+          "Product(1-t_i) square is an equivalent reformulation, not an independent obstruction.",
+          "No result beyond the stated rank-two T branch."
+        ]
+      }
     },
     {
       "id": "M-77",
@@ -829,7 +853,11 @@
         "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
         "minimal_atom_reconstruction_audit.py"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-ST",
+        "SRC-PES-FIBERS"
+      ],
       "gaps": [
         "Does not prove every formal bit vector is realized by a cuboid.",
         "Does not recover valuation magnitudes, torsion signs, or E1 solvability."
@@ -842,7 +870,18 @@
         "M-19",
         "M-21",
         "M-22"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "exact_internal_formulation_not_found; abstract_novelty_limited",
+        "prior_art": "No exact six-observation decoder with this atom ordering and observation rows was found in the inspected cuboid literature or yachi Lean sources. The result itself is finite-dimensional linear algebra over F2.",
+        "connection": "The cuboid-specific combination of physical incidence, product-only selectors, and opposite-edge pairings may be new as an application-level encoding. The abstract rank-six/minimal-decoder fact is routine linear algebra.",
+        "confidence": "medium-low",
+        "caveats": [
+          "No exhaustive MathSciNet/Zentralblatt search.",
+          "Formal bit vectors need not all be geometrically realized.",
+          "No valuation magnitude or torsion-sign lift."
+        ]
+      }
     },
     {
       "id": "M-78",
@@ -883,7 +922,9 @@
       "source_ids": [
         "SRC-PES-FIBERS",
         "SRC-PES-E1",
-        "SRC-CIP"
+        "SRC-CIP",
+        "SRC-PES-QUARTIC",
+        "SRC-ST"
       ],
       "gaps": [
         "No extension to O-target or generated rank three.",
@@ -910,7 +951,18 @@
         "M-37",
         "M-38",
         "M-46"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "base_geometry_known; physical_local_crosswalk_candidate_new",
+        "prior_art": "Cipollini 2609.14526 already gives the exact genus-five master-tuple curve y_U^2=T^2+U^2, y_V^2=T^2+V^2, y_W^2=T^2+W^2, its four elliptic quotients, explicit correlated halves, and Kummer parity lemma. Peschmann 2604.09328 has a different genus-five cover; Stoll–Testa's global surface uses the distinct modular curve X(8).",
+        "connection": "The physical six-atom support/torsion index-magnitude-sign map to the six-sum K4 and sparse Kummer edge state was not found in the papers read. This is the strongest candidate new cuboid-specific connection. The curve, quotients, and halves are not new.",
+        "confidence": "medium",
+        "caveats": [
+          "Three different genus-five curves must not be conflated.",
+          "Only odd p|N in the all-odd rank-two Kummer-T branch.",
+          "No nonzero Kummer image or Selmer contradiction is forced."
+        ]
+      }
     },
     {
       "id": "M-79",
@@ -950,7 +1002,10 @@
       ],
       "source_ids": [
         "SRC-PES-E1",
-        "SRC-PES-FIBERS"
+        "SRC-PES-FIBERS",
+        "SRC-GAUSS-PPT-2023",
+        "SRC-GAUSS-PPT-2012",
+        "SRC-COLMAN-GAUSSIAN-CUBOID-1994"
       ],
       "gaps": [
         "The Gaussian triangle side-gluing equations have not been shown insoluble.",
@@ -976,7 +1031,18 @@
         "M-52",
         "M-53",
         "M-54"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "core_E1_known; atom_to_E1_orientation_crosswalk_candidate_new",
+        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification.",
+        "connection": "The candidate new step is H=gcd(R,L)=q_Bq_C, the q_B/q_C prime-power composition orientation via Lemma 10, and the q_A/ordinary g-prime torsion-sign selector for the exclusive R0/L0 side. This physical-atom/torsion-to-E1 interface was not found in the primary sources read. Residual R-versus-L cancellation remains open.",
+        "confidence": "medium",
+        "caveats": [
+          "Do not claim f1, g0 extraction, signed channels, or E1 as new.",
+          "Credit Wongpradit–Sangwisut for the selector lemma; repository work is the prime-power/cuboid substitution.",
+          "Do not turn Peschmann's finite checks into a universal theorem."
+        ]
+      }
     },
     {
       "id": "M-80",
@@ -998,7 +1064,16 @@
       ],
       "component_claim_ids": [
         "M-11"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "not_new_external_formalization",
+        "prior_art": "The edge prime-factor lower bounds are already reported in the inspected yachi Lean project.",
+        "connection": "No new connection claimed; imported external necessary condition, source inspected but not locally rebuilt.",
+        "confidence": "high",
+        "caveats": [
+          "Build and assumptions not independently replayed."
+        ]
+      }
     },
     {
       "id": "M-81",
@@ -1013,7 +1088,10 @@
       "source_ids": [
         "SRC-STOVER11",
         "SRC-SATO",
-        "SRC-KNS89"
+        "SRC-KNS89",
+        "SRC-ST",
+        "SRC-HORIE-YAMAUCHI-L",
+        "SRC-FREITAG-SALVATI-MANNI"
       ],
       "gaps": [
         "Does not prove Sato's index, ball uniformization, or curve classification; source manuscript remains unverified."
@@ -1023,7 +1101,18 @@
       ],
       "component_claim_ids": [
         "M-33"
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "not_new_as_cuboid_connection; conditional_check_only",
+        "prior_art": "Stoll–Testa (peer-reviewed, 2026) establish the global cuboid surface Picard/modular geometry and automorphism group order 1536. Horie–Yamauchi 2512.22520 determine the L-function and Picard Galois module. Sato's Hexagon manuscript claims a level-four index-1536 subgroup and curve classification, but metadata labels it primarily AI-generated with no human understanding; unrefereed/unverified.",
+        "connection": "The repository's determinant-one basis and orbifold-volume comparison is only a conditional consistency check, not a new bridge from physical atoms/torsion/E1 to Picard geometry.",
+        "confidence": "high",
+        "caveats": [
+          "Do not rely on Sato's classification/uniformization without independent proof audit.",
+          "The automorphism order 1536 is already in Stoll–Testa.",
+          "Keep separate from the core arithmetic chain."
+        ]
+      }
     }
   ],
   "consolidation": {
@@ -1139,5 +1228,11 @@
         ]
       }
     }
+  },
+  "literature_review": {
+    "date": "2026-12-10",
+    "note": "NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md",
+    "scope": "Targeted search and primary-source reading; not a systematic MathSciNet/Zentralblatt priority search.",
+    "bottom_line": "No active family is wholly new as a bundle of mathematical objects. Candidate new problem-specific connections are the physical six-atom/master/E1 support crosswalk (M-75/M-79), refined branch-local congruent/Kummer crosswalks (M-76), physical atom-to-Cipollini genus-five sum-graph fingerprint (M-78), and cuboid-specific six-observation decoder (M-77). Provisional only."
   }
 }
