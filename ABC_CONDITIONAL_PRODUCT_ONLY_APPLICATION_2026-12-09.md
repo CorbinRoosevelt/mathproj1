@@ -358,3 +358,8 @@ Consequently, every non-boundary curve on \(\widetilde X\) of genus zero or one 
 All other lifts have genus at least two, so Faltings gives only finitely many rational points on each such curve. The twelve exceptional curves of \(\widetilde Y\) not included in \(B'\) have \(b(D)=0\), but they lie over the singular boundary points of the original \(Y\); cuboid points have \(R=\kappa^2>0\) and cannot map there. The ramification curves are also excluded by \(mS Q(m-\kappa)\ne0\) for cuboids.
 
 Thus the remaining geometric bottleneck is precise: classify rational curves with at most four odd intersections with \(B'\), and elliptic curves disjoint from \(B'\), on this particular K3 surface. The Vojta exceptional set is not known effectively, so one cannot assume it is contained in the branch divisor or in the candidate genus-three conductor curve.
+
+
+## Cross-program links (second-generation)
+
+PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md provide the corrected arithmetic input; RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md and SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md classify two distinct low-genus curve families on the auxiliary K3; DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md supplies full-box-surface context. Do not transfer Picard bounds between models without an explicit map and branch-divisor pullback.
