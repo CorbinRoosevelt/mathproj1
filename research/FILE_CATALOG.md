@@ -258,3 +258,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 - GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 composition of the q_A torsion-sign residue, local Euclid involution, genus-five half-Kummer parity blindness, and Peschmann's two Gaussian gcd channels; identifies the missing signed coordinate without claiming a global obstruction.
+
+
+- CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md — M-43 proof that q_A and q_C have only prime factors 1 mod 4, derived from the crossed primitive-triangle hypotenuse equations; identifies the q_A Gaussian root orientation with the torsion-sign factors.
