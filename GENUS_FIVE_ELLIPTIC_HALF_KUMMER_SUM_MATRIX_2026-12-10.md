@@ -123,3 +123,8 @@ The half-points (Q_{UV},Q_{UW},Q_{VW}) are correlated because they arise from th
 ## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
 
 `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
+
+
+## M-29 fourth-quotient completion
+
+The fourth half `Q_Sigma` contributes the Kummer vector `([(E+G)(E+D)],[(E+G)(G+D)],[(E+D)(G+D)])`, i.e. the remaining `EG,ED,GD` triangle of the sum K4. These rows are already in the span of the first three quotient maps; the full `12×6` matrix has rank 5 and common-twist kernel. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
