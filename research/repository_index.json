@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c424fbbaf5c5faa924778a93d9ab0403bd415678",
-  "count": 196,
+  "snapshot_commit": "aeae0748e5af5e91d69088e89d87d2c7c425dedd",
+  "count": 197,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -481,6 +481,12 @@
       "path": "LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md",
       "blob_sha": "aff2fc10eb55498f5a1372609d724e0ba9f7a388",
       "size_bytes": 9199,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
+      "blob_sha": "1e7a0d502f27d16e90240a7c91adbb52d87b3ec7",
+      "size_bytes": 17067,
       "category": "research_note"
     },
     {
