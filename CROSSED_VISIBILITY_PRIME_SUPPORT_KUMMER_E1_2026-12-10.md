@@ -175,3 +175,8 @@ The three diagonal atoms all occupy one possible sum-(K_4) edge, but their E1 ro
 ## Product-diagonal normalization crosslink
 
 The E1 common-content layer H=q_Bq_C is the diagonal part of the exact product-diagonal triangle normalizer: gcd(BC,AD,EF)=uvH. Thus u_in/u_out and v_in/v_out are invisible to R,L but still contribute to the primitive normalization of (BC,AD,EF); q_B/q_C contribute to both. This gives a further bridge between the crossed visibility table and M-54's residual selector. See PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md.
+
+
+## Three-matching normalizer crosslink
+
+The Kummer/E1 support table can be read against the three physical perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\). The complementary triangle normalizers are \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\); their parity rows are redundant combinations of physical A/B/C incidence. Under the dual Kummer K4, the three matching pairs map to \(\{BG,GD\}\), \(\{0,BD\}\), \(\{BE,ED\}\). See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
