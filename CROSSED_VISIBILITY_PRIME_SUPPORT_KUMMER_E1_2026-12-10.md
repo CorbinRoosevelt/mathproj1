@@ -146,3 +146,23 @@ This suggests the next genuine arithmetic question: can simultaneous factorizati
 - FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md, SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md, and SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md — M-47–M-49.
 - SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md and E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-50/M-53.
 - E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md — M-54.
+
+
+## 5. q_B/q_C parity synchronization across all three coordinate systems
+
+The q_B and q_C rows admit a sharper statement than the support labels alone. For p|q_B, M-28's BD sum-edge bit is
+[
+s_{BD}(p)=v_p(q_B)pmod2=v_p(H)pmod2,
+]
+and for p|q_C, M-28's ED bit is
+[
+s_{ED}(p)=v_p(q_C)pmod2=v_p(H)pmod2.
+]
+Here H=q_Bq_C and the physical atoms q_B,q_C are coprime. The M-48 E1 square condition says v_p(R/H) and v_p(L/H) are both even. Hence, conditional on that square condition,
+[
+s_{BD}(p)equiv v_p(R)equiv v_p(L)pmod2quad(p|q_B),
+]
+[
+s_{ED}(p)equiv v_p(R)equiv v_p(L)pmod2quad(p|q_C).
+]
+Without the square condition, the two residual parities v_p(R/H),v_p(L/H) are exactly the defects from this synchronized baseline. M-53 adds the third label: q_B selects the conjugate product Z_B, q_C the direct product Z_C. Thus q_B/q_C are simultaneously a Gaussian-composition selector, a single-edge Kummer support label, and the parity of the common E1 content. This is a cross-family corollary, not an obstruction; full proof and hypotheses are in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
