@@ -171,3 +171,8 @@ Primary-source checks in this pass:
 - Peschmann 2604.28072: Theorems 2.1–2.2 and Corollary 2.3.
 - Peschmann 2605.00573: Proposition 4.10, Lemma 4.13, Conjecture 4.14, Proposition 4.21.
 - yachi: repository theorem index for IsEulerBrick.five_dvd and IsPerfectCuboid.prime_dvd_space_diagonal; the underlying Lean source was not independently rebuilt in this review.
+
+
+## M-82 update to the M-79 boundary
+
+The q_B/q_C residual *orientation* remains open, but the parity part is no longer open: the residual exponents after removing H are 0 or twice the excess p-valuation of D. In the all-odd rank-two T branch they are zero for p|N. The remaining global E1 blocker search should therefore focus on primes outside H. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
