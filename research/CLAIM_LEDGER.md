@@ -381,3 +381,12 @@ The q_A/q_B/q_C diagonal-atom trichotomy is recorded in `KUMMER_E1_COMMON_CONTEN
 ### Cross-family corollary: product-diagonal primitive triangle
 
 PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves in the hypothetical primitive perfect-cuboid domain that (EF)^2=(BC)^2+(AD)^2 and gcd(BC,AD,EF)=uvq_Bq_C=uvH, with H=q_Bq_C the E1 common content. The primitive normalized triple gives a geometric interpretation of the M-54 q_B/q_C residual ratio. This is a hand-proved corollary inside M-75/M-79, not a new active theorem family or a global obstruction. The integer-D hypothesis is essential.
+
+
+## M-82 — automatic q_B/q_C E1 residual parity (component corollary of M-79)
+
+For every odd prime p dividing H=q_Bq_C, the two normalized E1 Brahmagupta factors satisfy
+\[
+\{v_p(R/H),v_p(L/H)\}=\{0,2(v_p(D)-v_p(q_i))\},
+\]
+where q_i is q_B or q_C according to the support stratum. If the master coordinates X=W_1W_2 and Y=V_1V_2 have unequal p-valuations, both residual valuations are zero; on the equal-valuation stratum, this follows from (EF-BC)(EF+BC)=(AD)^2 and p-adic odd-prime valuation. Thus both residual exponents are always even. The q_B/q_C common-content primes cannot be odd-exponent E1 blockers. Their residual side remains undetermined, but the local square-parity test is automatic. This is a component corollary inside active family M-79, not an eighth overarching family and not a global E1 obstruction. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
