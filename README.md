@@ -183,3 +183,5 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 
 - [Signed local-to-global Kummer/Gaussian/E1 fingerprint](SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md) — M-47 combines the sparse Kummer decoder, q_A torsion orientation, Gaussian gcd channel, and coprime E1 square factors; derives the selected-side residual-exponent parity test.
+
+- [Support-stratified E1 common content and signed channels](SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md) — M-48 separates q_A's exclusive Gaussian channel from q_B/q_C's common E1 content and states the exact residual-parity tests.
