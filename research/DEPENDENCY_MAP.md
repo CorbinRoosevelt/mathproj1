@@ -451,3 +451,7 @@ The literature chain now has a clear three-part structure:
 - AMRAL 2026: common-hypotenuse Gaussian enumeration, a 2-adic seven-state gate for (g=p^2q), and a 22-orbit unresolved frontier.
 
 The repository adds the physical six-atom normalization, M-41/M-42 signed torsion/Gaussian channel, M-53 q_B/q_C E1 composition translation, and M-83 odd-prime weighted star decoder. The unbuilt bridge is a coupled six-triangle Gaussian generator matrix, followed by an exact translation of the AMRAL 2-adic state valuations to the three primitive (q_A,q_B,q_C) body triangles. Keep the odd-prime atom layer and 2-adic common-hypotenuse layer as separate blocks until a proof relates them. Full reading note: THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
+
+## Genus-five 2-cover descent: method lead, not a current dependency
+
+Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 2-coverings of genus-two curves and proves their Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its explicit divisor pullback formulas offer a route to valuation-incidence matrices. Before applying it to the cuboid program, one must construct a suitable genus-two quotient and a rational map to the master fibre; the current Cipollini genus-five curve is not identified with Hast's covering curve. This remains a method lead, not an arrow in the active theorem dependency graph.
