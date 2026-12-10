@@ -47,6 +47,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `research/sources.json` records `SRC-AMRAL-P2Q-ORBIT` (external seven-state model and 22-orbit frontier; preprint, not an established theorem) and `SRC-DIXIT-MURTY-PATHAK-2DESC` (standard 2-isogeny rank formula used in the quartic proof).
 
 ## Congruent-number / elliptic-curve route
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — proves the total half-angle product square class is exactly the invariant \([N]\); gives complementary-subset Kummer normalization and clarifies the all-three-odd O/T branches.
 - `ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md` — reconstruction of the fixed-\(N\) finiteness architecture.
 - `ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md` — focused real-coset proof audit.
 - `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` — corrected positive-coordinate Kummer reduction.
