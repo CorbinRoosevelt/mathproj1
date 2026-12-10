@@ -184,3 +184,10 @@ Reconstruct the descent from the four-square model itself. Start by writing the 
 The four elliptic quotients and explicit halves are relevant because a point on \(C\) maps to correlated 2-divisible points on all four quotients. But those four images alone do not prove the full Selmer survivor claim; the missing global compatibility and completeness argument still needs to be located.
 
 **Updated status:** the prior claim “the common descent is plausibly through the five elliptic factors” is downgraded to a secondary hypothesis. The main route is now the actual four-square covering model, with the genus-five Jacobian decomposition retained as independent structural information.
+
+
+## Cross-branch B-star/K4 interpretation (2026-12-10)
+
+The genus-five curve in this audit is now identified, via the exact physical-coordinate map recorded in the master-tuple branch, as the B-star cover of the cuboid K4: the scaled triangles (A,B,E), (B,C,G), and (B,F,D), with atom normalizers (v,e,q_B). Their six half-Kummer linear forms form a second K4 on {B,E,G,D}. The crosswalk also identifies the repeated rank-two three-bit pairwise-sum matrix in the Kummer and Gaussian torsion-orientation layers, without identifying their arithmetic inputs. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md and the audit script in that branch.
+
+This geometry may help organize a future reconstruction of the common full-five descent, but it does not identify the descent object or its isogeny-kernel/gluing conditions. The global proof gate in this note remains open; the 968-fiber theorem is still bounded to m<=100.
