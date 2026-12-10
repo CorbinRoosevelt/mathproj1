@@ -180,3 +180,8 @@ For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_
 ## Weighted K4 orientation induced by the all-odd T branch (M-25)
 
 For each odd \(p\mid N\), the unique torsion index selects a vertex of the ordinary triangle \(A,B,C\). On an ordinary atom edge \(AB,AC,BC\), M-24 orients the edge toward the endpoint with larger \(p\)-adic valuation. On a diagonal atom edge \(AD,BD,CD\), M-25 orients it toward \(A,B,C\), respectively. A prime supported only at \(D\) is impossible. Thus the all-odd T branch gives a prime-dependent orientation of the K4 support graph, and the selected vertex is precisely the index of the unique nonunit \(t_i\). The six-observation F2 decoder recovers the edge support, while valuation magnitudes orient the ordinary triangle; parity data alone do not orient it. This yields the pairwise-coprime factorization \(N_{\rm odd}=N_1N_2N_3\) with \(N_1\mid A,N_2\mid B,N_3\mid C\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## Genus-five Kummer crosslink (M-26)
+
+The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). The three pairwise split elliptic quotients and the fourth three-factor quotient carry four explicit points that are all doubles; their Kummer images are trivial and their halves are correlated. M-25's \(N_i\)-partition becomes \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The atom-divisor pullback to the four elliptic halves remains open. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
