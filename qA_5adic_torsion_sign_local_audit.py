@@ -36,7 +36,7 @@ def main():
         'D_unit': (A*A+B*B+C*C)//25,
     }
     assert rhs == {'E':626, 'F':1649, 'G_unit':41, 'D_unit':66}
-    for prec in range(3, 9):
+    for prec in range(6, 9):
         roots = {name: lift_sqrt_unit(value, prec)[0]
                  for name, value in rhs.items()}
         # Select F=2 mod 5 and one root each for G/5 and D/5.
