@@ -251,7 +251,33 @@ Thus \(p^{2e}\mid z s^2\) for every p-power in q0, proving \(q_0^2\mid z s^2\). 
 \]
 This does not imply \((g/\sigma)^2\mid m\). The old conclusion \(q_0^2\mid z\) and \((g/s)^2\mid m\) remain withdrawn.
 
-## 6. Research status
+## 6. One-coordinate h_1 transfer through the master tuple
+
+The direct master-tuple identities are
+\[
+x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad A=guv,
+\]
+with \(u=U_1/g\), \(v=U_2/g\), \(\gcd(u,v)=1\), and \(A=rs\).
+
+The one-coordinate part \(h_1\) has a more precise placement in \(guv\):
+\[
+\boxed{h_1=h_{1,x}h_{1,y}h_{1,z},\quad
+h_{1,x}=\gcd(h_1,v),\quad h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid g.}
+\]
+The three factors are pairwise coprime. For a prime p dividing exactly x, the valuation comparison with \(A=guv\) and \(x=v(a-b)^2\) gives \(v_p(h_1)=v_p(v)\); symmetrically, for a prime dividing exactly y, \(v_p(h_1)=v_p(u)\). For a prime dividing exactly z, \(p\nmid u v\), so \(p\mid g\); moreover the p-adic valuations of \(a+b\) and \(m_0+n\) are equal, and \(v_p(h_1)\le v_p(g)\). This proves the displayed placement.
+
+Consequently \(h_1\mid guv\), and the identity \(A=rs=guv\), together with \(s=h_1s_0\), gives the corrected exact relation
+\[
+\boxed{r s_0=\frac{guv}{h_1}.}
+\]
+This is the appropriate replacement for the old relation \(r=(g/s)uv\), which relied on the invalid assumption \(h_1=1\).
+
+## 7. Research status
+
+The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
+
+The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
+
 
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
 
