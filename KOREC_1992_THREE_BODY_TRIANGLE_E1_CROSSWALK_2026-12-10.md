@@ -187,18 +187,28 @@ Theorem 3.1 remains relevant prior art for simultaneous Gaussian parameterizatio
 - Theorem 5.1: (D) is neither a prime power nor a product of two primes. This is a global restriction on the prime-factor count of (D), but not a local q-atom normalizer theorem.
 - Korec 1983's auxiliary-variable p-adic sieve is separate: do not merge its variables with the six atoms or with the 1992 Gaussian (n,q) decomposition.
 
-## 6. Precise next proof target
+## 6. Result of the attempted elimination and the next genuine target
 
-Theorem 3.2 is now fully translated and found tautological relative to the cuboid equations. The remaining possible use of Korec is to compare Theorem 3.1's explicit Gaussian factor parameters with M-51, without treating Theorem 3.2 as an extra constraint:
+The proposed elimination using Theorem 3.2 is complete and yields no new condition:
+[
+Q_1+Q_2-Q_3=0
+iff B^2+C^2=G^2.
+]
+It is therefore closed as a source of an independent residual-selector restriction.
 
-1. Fix an odd prime (p\mid D), write (D=np), and apply Korec's three Gaussian factorizations to ((G+iA),(F+iB),(E+iC)).
-2. Identify the rational (p)-allocation (k_i=0) with the corresponding physical (q_i)-content, and retain the two conjugate states (k_j\in\{1,2\}) on the other body triangles.
-3. Express the (n)-parts (a_i+4b_i i) in terms of the primitive normalized body-triangle Gaussian integers and the residual (p)-adic unit data.
-4. Substitute the master tuple and the exact gcds (gq_A,gq_B,gq_C).
-5. Rewrite Korec's quadratic compatibility equation in terms of the M-51 factors \(\theta_B,\theta_C,K/T\), and determine whether it implies a relation on \(\lambda_p=EF/BC\) stronger than M-54's \(\lambda_p^2-1=\delta_p^2\).
+The remaining possible use of Korec is Theorem 3.1's simultaneous parameterization itself. To get beyond the local cuboid equations, one would need to use the fact that the three parameter pairs share the same integer n and the selected prime q, together with the global conditions:
+1. (a_i) odd and (b_i) even, with (a_i^2+16b_i^2=n^2);
+2. (u^2+16v^2=q^2), with q prime and u,v from the unique representation of q;
+3. all three body-triangle formulas in Theorem 3.1 simultaneously, not just their reductions modulo q;
+4. the primitive gcd and positivity constraints on the physical edges and their six atom normalizers.
 
-The first obstacle is bookkeeping: Korec's (n)-part is not simply the primitive body-triangle Gaussian integer when (p)-adic common content is present. The prime-power allocation and normalization must be tracked before any residue comparison. A successful translation would be a genuine new synthesis; a failed translation would still establish exactly why Korec's local compatibility does not settle M-51.
+A useful next question is whether those integral conditions, when combined with M-51/M-54, can constrain the *valuation lifts* of (	heta_B,	heta_C) or the exponent split in (R,L). This is a global integral problem. The local residue equation (Q_1+Q_2-Q_3=0) itself has already been accounted for by the face triangle and should not be counted as additional evidence.
 
+A particularly concrete route is to compare the three Gaussian factors from Theorem 3.1 with the normalized master Gaussian integers
+[
+(B+iF)/q_B,quad(C+iE)/q_C,quad(A+iG)/q_A
+]
+using the correct leg order and exact q_i powers. Track the n-part at every prime dividing n, not just the selected q. The target is a prime-by-prime identity for the normalized conjugate valuations that can be combined with (H=gcd(R,L)=q_Bq_C). No such identity or contradiction has yet been proved.
 ## 7. Primary-source access and limitations
 
 The primary PDF was read at the relevant portions:
