@@ -82,3 +82,8 @@ For every future computational claim, preserve: exact source input, software/ver
 ## M-29 reproducibility
 
 `genus_five_fourth_quotient_kummer_audit.py` checks the three algebraic factorizations of the fourth half's Kummer coordinates, the full `12×6` matrix rank/kernel, the row-span expressions for the fourth face, and all 64 input vectors. It was executed in the current analysis session and passed. It does not reprove Cipollini's imported doubling formula or establish a local Selmer obstruction.
+
+
+## M-30 reproducibility
+
+The updated `genus_five_fourth_quotient_kummer_audit.py` also checks all six one-edge basis states: each has exactly two nonzero quotient Kummer vectors, each of Hamming weight two. This passed in the current analysis session. The check certifies the F2 incidence consequence only; it does not validate M-28's hand valuation proof.
