@@ -707,8 +707,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "9f992f4084854ffc73d01106e5923aef9b92edac",
-      "size_bytes": 20036,
+      "blob_sha": "d7584ef078b16d2a98c6d7d3ecfc857fafc0d1a3",
+      "size_bytes": 20495,
       "category": "governance"
     },
     {
@@ -773,20 +773,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "64bc153251c1439913a7e0e02cf8dc7084afb8d6",
-      "size_bytes": 29860,
+      "blob_sha": "5c5764a3976a32b23b0fe9fa346e3a06747d29fa",
+      "size_bytes": 30123,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "1fa4f8838be428a53ddd874cfe5f94c6fc79b063",
-      "size_bytes": 89509,
+      "blob_sha": "7eb2013d061a6bb79420813c5e94057f2de8a8d7",
+      "size_bytes": 91596,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "c328c233cda4b997794921101c4aa72d49f5bec0",
-      "size_bytes": 52056,
+      "blob_sha": "d1ae73e2f9e55bdda61b3e4ef37f9ea4325a65fd",
+      "size_bytes": 52988,
       "category": "research_note"
     },
     {
