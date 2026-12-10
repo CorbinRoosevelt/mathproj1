@@ -11,6 +11,9 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `archive/M_THEOREM_CONSOLIDATION_FIRST_PASS_2026-12-10.md` — preserved first-pass theorem map.
 - `audit_m_theorem_consolidation.py` — reproducible metadata audit for exact legacy-ID coverage and source-reference preservation.
 
+## Cross-coordinate prime visibility
+- CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md — full prime-stratum crosswalk joining physical atoms, master g-internal/external support, torsion index and magnitude, sparse genus-five Kummer edges, and the exclusive/common/invisible E1 layers.
+
 ## Repository-wide synthesis
 - `LITERATURE_CROSSLINK_ATOM_GAUSSIAN_RAY_KUMMER_2026-12-10.md` — targeted search using six-atom/K4, opposite-edge squareclass, S3 decoder, Gaussian ray-class, double-angle, and Kummer valuation terms; maps Sharipov, X(8)/theta/Picard literature, and unverified XDG-15/16/21 leads to M-22–M-43.
 - `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — primary-source crosswalk of the modular X(8) curve, Stoll–Testa quotient, Freitag–Salvati Manni theta parametrization, Beauville product quotient, yachi's Gaussian twist characters, exact six-atom derived-triangle matrix, low-genus curve bounds, Ramsden–Sharipov descent, and corrected Sato curve count.
