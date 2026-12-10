@@ -391,3 +391,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - s4_atom_representation_audit.py — exact F2 audit of all 24 S4 permutations, the M-22 basis change, and group relations.
 
 - THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md also includes the full Zanardo–Zannier (1991) norm-one torus and split-prime/class-group framework, which predates the specialized 2023 Gaussian Pythagorean group paper.
+
+
+## Coupled six-triangle Gaussian prime generator
+- COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md — 12-coordinate split-prime exponent generator for all six normalized Gaussian triangles, exact nonlinear shared-side gluing equations, and the rank-two body-orientation/torsion-character matrix on q_A/q_B/q_C support.
+- coupled_six_gaussian_generator_audit.py — exhaustive algebraic audit of the six orientation masks, exponent-pair constraints, and the 3x3 F2 character matrix; does not audit shared-side realization.
