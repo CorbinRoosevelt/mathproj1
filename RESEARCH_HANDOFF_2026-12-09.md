@@ -1946,3 +1946,10 @@ The canonical database now has 36 source records and 47 claims. The new trident 
 
 
 A second independent Solovyov gap is now registered as L-14. The claimed map from the complete-splitting branch to \(E_1:y^2=X^3-X\) is incorrect: with the manuscript's own variables \(X=z^2\), \(Y=z(x_2^2-x_1^2)/2\), and \(u=x_1x_2\), the identity is \(Y^2=X^3-u^2X\), not \(X^3-X\). Since \(x_1,x_2>1\), \(u>1\); the fixed \(E_1\) rank-zero argument does not apply. The variable curve \(E_u\) is a congruent-number curve and requires separate analysis.
+
+
+The trident was then cross-walked against the four signed gcd factors. Since \(p\mid d_{--}=\gcd(a-b,m_0-n)\) forces \(p\mid x,y\), while \(p\mid q_A\) forces \(p\mid z\), the primitive condition \(\gcd(x,y,z)=1\) gives
+\[
+\gcd(q_A,d_{--})=1,\qquad q_A\mid d_{++}d_{+-}d_{-+}.
+\]
+For a \(q_A\)-prime, z is the partial coordinate; the prime is either z-only, paired with a full x, or paired with a full y. This is registered as M-08 and is now part of the primary E1 priority.
