@@ -94,7 +94,7 @@ Peschmann's 1,072 plus Cipollini's 968 fiber exclusions cover only the admissibl
 
 The unrestricted common-hypotenuse construction is an equivalence with three possibly nonprimitive face triples. It is not a reduction to primitive triples without the three scaling factors. Its broad Gaussian-state framework overlaps existing AMRAL work, so do not re-derive that setup.
 
-A specific new refinement now exists for the (g=p^2q) slice:
+A specific new refinement now exists for the g=p²q slice:
 ```text
 hypothetical cuboid with primitive body diagonal g=p^2 q
     -> AMRAL seven-state rational-slope model
