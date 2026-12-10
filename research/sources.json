@@ -196,6 +196,16 @@
       "type": "independent_recomputation_preprint",
       "status": "external_frontier_source_unreviewed",
       "notes": "Used for the seven-state p²q parametrization, conjugation action, and list of 22 open orbit representatives only. It explicitly leaves those orbits unmeasured. The repository's new note derives seven additional orbit closures independently; this does not make all p²q diagonals impossible."
+    },
+    {
+      "id": "SRC-DIXIT-MURTY-PATHAK-2DESC",
+      "author": "Anup B. Dixit; M. Ram Murty; Siddhi S. Pathak",
+      "title": "A Function Related to the Mordell-Weil Rank of Elliptic Curves",
+      "identifier": "Section 2, two descent via a 2-isogeny; Tate rank formula",
+      "url": "https://www.imsc.res.in/~anupdixit/rankproblem.pdf",
+      "type": "method_reference",
+      "status": "standard_method_exposition",
+      "notes": "States the descent maps for y^2=x^3+ax^2+bx and the rank identity 2^(r+2)=|Im(alpha_E)||Im(alpha_E')|. Used as a method reference for the rank-zero quartic in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md."
     }
   ]
 }
