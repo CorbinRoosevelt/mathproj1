@@ -311,6 +311,8 @@ The same gcds appear as complementary-divisor gcds in the product-only coordinat
 \]
 Since \(u,v,q_A\) are pairwise coprime, at each prime \(p\mid A\) at most one of \(x,y,z\) can have a valuation strictly between \(0\) and \(2v_p(A)\). This sharpens the existing support split by assigning the exceptional coordinate to \(v,u\), or a divisor of \(g\).
 
+A further signed-gcd restriction is \(q_A\perp d_{--}\), hence \(q_A\mid d_{++}d_{+-}d_{-+}\). A \(q_A\)-prime is z-partial and can be paired only with a full \(x\), a full \(y\), or neither; it can never divide both \(x\) and \(y\).
+
 **Action:** carry this trident through the four signed gcd factors and the \(h_0,h_1,r,s\) support split. It may reduce the prime-by-prime case tree before any new descent is attempted. Full proof and a 120-brick exact regression are documented in the cross-gcd trident note and its census script.
 
 ## 3. What not to do
