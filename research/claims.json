@@ -1694,6 +1694,26 @@
         "Does not select either q_A torsion sign.",
         "Requires the perfect-cuboid three-triangle gluing hypotheses; it is not a claim about arbitrary Euler bricks."
       ]
+    },
+    {
+      "id": "M-44",
+      "statement": "In the primitive opposite-parity master-tuple domain, f1=R L with gcd(R,L)=q_B q_C; therefore E1 is equivalent to R/(q_Bq_C) and L/(q_Bq_C) each being squares. The q_A torsion sign determines which Peschmann Gaussian gcd channel is square-extracted on which factor.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard primitive opposite-parity master tuples; exact algebraic factorization and E1 square criterion",
+      "evidence": "prime-by-prime gcd identities q_B=gcd(W2,V1), q_C=gcd(W1,V2), gcd(R,L)=q_Bq_C; exact expansion f1=RL; M-41/M-42 channel allocation; bounded exact regression",
+      "source_files": [
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "brahmagupta_e1_gcd_square_split_audit.py",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not prove the two normalized Brahmagupta factors cannot both be squares.",
+        "The channel allocation is a necessary-condition refinement, not a global torsion-sign obstruction."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS"
+      ]
     }
   ]
 }
