@@ -103,7 +103,7 @@ Top–Yui also cites Chabauty, Coleman, Faltings, Gross–Zagier, Kolyvagin, Tun
 
 ## 7. Registry additions and evidence labels
 
-This pass added 34 source records to the existing database and removed two duplicate alias records, leaving 87 distinct records. New entries cover:
+This pass added 34 net source records to the existing database, after removing two duplicate alias entries; the registry now has 87 distinct records. New entries cover:
 - Spohn, Chein, Lagrange, and Leech's derived-cuboid chain;
 - classical cuboid tables and generator records;
 - Colman's parameterization and Gaussian-integer papers;
