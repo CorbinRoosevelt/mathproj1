@@ -481,6 +481,26 @@
       "source_ids": [
         "SRC-SATO"
       ]
+    },
+    {
+      "id": "H-01",
+      "statement": "In the AMRAL seven-state p^2q body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions; 15 remain.",
+      "status": "hand_proof_in_scope",
+      "scope": "primitive body diagonal g=p^2q; seven-state rational slope domain t,s in Q intersect (0,1)",
+      "evidence": "hand proof using exact quadratic discriminants, the impossibility of 3 as a sum of two rational squares, and a rank-zero genus-one quartic; exact SymPy identity and finite-field checks",
+      "depends_on": [],
+      "source_files": [
+        "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
+        "verify_p2q_discriminant_obstructions.py"
+      ],
+      "gaps": [
+        "15 of the 22 orbit representatives remain open.",
+        "The result is conditional on the stated seven-state parametrization and does not exclude body diagonals outside the p^2q factorization case.",
+        "The 2-isogeny rank formula is proved in the note; the script checks identities and point counts only."
+      ],
+      "source_ids": [
+        "SRC-AMRAL-P2Q-ORBIT"
+      ]
     }
   ]
 }
