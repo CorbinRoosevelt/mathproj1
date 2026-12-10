@@ -371,3 +371,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Three-triangle torsion star code
 - `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` — prime-local star-code theorem linking the unique torsion index to the three normalized legs across the three primitive matching triangles.
 - `three_triangle_torsion_star_audit.py` — finite valuation-pattern regression audit for the star-code table.
+
+## Weighted valuation-leader star reconstruction
+
+- WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md — M-83; exact valuation profile of the three normalized legs in the valuation-leader star. The unique sum-leg identifies the supporting physical gcd atom, and the sum/gap recover the two endpoint valuations; singleton support gives three equal valuations.
+- weighted_valuation_star_audit.py — exhaustive bounded regression over all singleton and two-vertex support strata, checking 480 patterns through endpoint valuation 12.
