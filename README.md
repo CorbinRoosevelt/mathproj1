@@ -94,3 +94,6 @@ The residual d++ factor can be trimmed further: with \(\tau\) the m-supported pa
 (d_0q_1)^2\mid m/h.
 \]
 See correction note §6 and handoff §65. This is the corrected replacement for the withdrawn \((g/s)^2\mid m\).
+
+
+The trimmed residual denominator has the clean form \(s^\sharp=\gcd(s,g_-)=\gcd(s,d_{++})\). The quotient \(g/\gcd(s,g_-)\) divides \(r\), and its square divides \(m/h\); in particular \(g_+\mid r\). Full proof is in correction note §6 and handoff §65.
