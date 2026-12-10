@@ -275,3 +275,8 @@ The master and E1 square conditions are now coupled by the identity f1=M+(U1U2)^
 ## Three-triangle Gaussian gluing (M-40; 2026-12-10)
 
 The three M-39 normalization gcds have been identified exactly with physical gcd atoms: (d=ge), (g_0=gq_C), and (h=gq_A). The normalized Gaussian integers are the primitive cuboid triangles ((B,C,G)), ((E,C,D)), and ((A,G,D)). The common sides yield a compact side-gluing system for their three Euclid parameter pairs. This clarifies M-39's geometric content but does not itself create an obstruction. See `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
+
+
+## Targeted literature keyword sweep (2026-12-10)
+
+Added `LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md`. The targeted search rechecked the Peschmann genus-three/Kummer, master-tuple and E1 papers; Cipollini's 968-fiber genus-five/four-quotient descent; Asiryan's rank and fixed-squareclass finiteness papers; and Stoll–Testa's global cuboid surface. It also recovered and read Horie–Yamauchi, arXiv:2512.22520, computing the cuboid-surface (L)-function and the rank-64 Picard Galois module. Added source record `SRC-HORIE-YAMAUCHI-L` to `research/sources.json` and bibliography. Key boundary: the global Picard/modular representation layer is not yet identified with physical gcd-atom support or Kummer-half valuation characters. No mathematical claim was added or promoted; the new atom-to-Frobenius and atom-divisor pullback questions remain open.
