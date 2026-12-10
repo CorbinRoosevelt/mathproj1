@@ -1,6 +1,27 @@
 
 This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
 
+## Active consolidated M-theorem families (2026-12-10)
+
+The active machine-readable M-claim registry now contains **12 theorem families, M-55–M-66**. The former M-01–M-54 are retained as component-claim aliases, not separate active theorem counts. Their complete original records are archived losslessly in `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`; the derivation and family logic are in [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md).
+
+| Active ID | Consolidated theorem family | Legacy component IDs |
+|---|---|---|
+| M-55 | Master-tuple gcd, 2-adic, and cross-normalization structure | M-01–M-05 |
+| M-56 | Six-atom physical support and squarefree-invariant theorem | M-06–M-09, M-14, M-18, M-43 |
+| M-57 | Three derived triangles and congruent-number squareclass package | M-10, M-12, M-13, M-15, M-17, M-20 |
+| M-58 | F2 incidence, observability, and minimal atom reconstruction | M-16, M-19, M-21, M-22 |
+| M-59 | Odd-prime torsion support, index, magnitude, and sign | M-23–M-25, M-32, M-35–M-38 |
+| M-60 | Genus-five four-quotient Kummer graph | M-26–M-31, M-34, M-46 |
+| M-61 | Gaussian triangle normalization and side-gluing | M-39, M-40, M-50 |
+| M-62 | Signed Gaussian channels and physical-atom-to-E1 allocation | M-41, M-42, M-47, M-49 |
+| M-63 | E1 Brahmagupta common-content and coprime-square descent | M-44, M-45, M-48, M-53 |
+| M-64 | q_B/q_C residual orientation and local compatibility | M-51, M-52, M-54 |
+| M-65 | External edge prime-factor lower bound | M-11 |
+| M-66 | Gaussian Picard lattice / orbifold-volume consistency | M-33 |
+
+The legacy entries below are retained as historical component-level detail. Cite the active family ID for current theorem-level statements and the legacy ID when pointing to a specific sublemma, proof, or audit.
+
 ## Global problem and major reductions
 
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
