@@ -1566,4 +1566,24 @@ B=D_m+S_-+Q_+\sim2(H+Q_+).
 \]
 The candidate double-cover line bundle \(L=H+Q_+\) is big, since \(H\) is ample on the finite double-cover model and \(Q_+\) is effective. With \(K_Y=0\), the canonical formula predicts \(K_{X'}=\rho^*(H+Q_+)\), hence a surface of general type.
 
-This is **not yet a completed Vojta application**: the divisor calculation is on the singular K3 model in Weil-divisor notation. We must resolve the fifteen \(A_1\) points, track exceptional corrections, verify the branch divisor is SNC or prove the normalized double-cover singularities canonical, and then establish bigness on a smooth projective resolution. If completed, Vojta would force rational points on the residual surface into a proper algebraic curve; it would not by itself eliminate them. The candidate conductor curve in §66 has a genus-three model and therefore finitely many rational points by Faltings, but all other possible exceptional curves remain open. Full derivation is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §7.
+The full resolution audit is now recorded in §68 and ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §8. It identifies the three exceptional branch curves, verifies the branch divisor is SNC by local tangent directions, and proves the canonical divisor on the double-cover resolution is big. The resulting Vojta non-density conclusion is conditional and leaves exceptional-curve analysis open. If completed, Vojta would force rational points on the residual surface into a proper algebraic curve; it would not by itself eliminate them. The candidate conductor curve in §66 has a genus-three model and therefore finitely many rational points by Faltings, but all other possible exceptional curves remain open. Full derivation is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §7.
+
+
+## §68. Conditional Vojta non-density reduction on a general-type surface
+
+The branch-resolution audit is complete at the level of explicit algebraic derivation. On the minimal K3 resolution \(\widetilde Y\), the branch divisor for \(A^2=mS/(m-\kappa)\) is
+\[
+B'=\widetilde D_m+\widetilde S_-+\widetilde Q_+
++E_{[0:0:1]}+E_{[0:1:0]}+E_{[1:0:0]}.
+\]
+At the three coordinate A1 points the exceptional valuation of \(f=mS/(m-\kappa)\) is one; at the other twelve it is zero. The local tangent directions at each coordinate exceptional curve are pairwise distinct, and the remaining six branch intersections \((x=0,y=\pm z),(y=0,x=\pm z),(z=0,x=\pm iy)\) are transverse. Thus \(B'\) is SNC. The divisor calculation gives
+\[
+B'\sim2(H+\widetilde Q_+),
+\]
+where \(H^2=2\) is nef and big and \(\widetilde Q_+\) is effective. The double-cover line bundle is big, the cover has only A1 singularities, and its smooth projective resolution is a surface of general type.
+
+**Assuming Vojta**, rational points on this surface are not Zariski dense. Every hypothetical product-only cuboid gives a rational point on its smooth open, so all such cuboids lie in a proper algebraic subset, a finite union of curves and points. This is a substantial conditional reduction, not nonexistence.
+
+The exact local checks were executed in SymPy using verify_vojta_k3_double_cover.py; output: exact K3 branch-geometry checks passed; branch nodes: 15; coordinate nodes: 3. This is an audited computational cross-check, not formal verification or independent expert review.
+
+**Next bottleneck:** classify curves on the general-type surface that could contain rational cuboid points. The candidate conductor curve from §66 has genus three and hence finitely many rational points by Faltings. The other possible curves, especially rational and elliptic curves meeting the cuboid open, are not yet controlled. The Vojta exceptional set is not effective, so do not assume it consists only of the known boundary curves.
