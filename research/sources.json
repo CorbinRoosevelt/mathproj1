@@ -1085,6 +1085,16 @@
       "type": "peer_reviewed_article",
       "status": "full_text_read",
       "notes": "Full 14-page primary paper read. In §5.3, the standard Gaussian Picard modular group Γ1=PU(2,1;Z[i]) is maximal and its orbifold Euler–Poincaré characteristic is 1/32. Its Hermitian form Hs=[[0,0,1],[0,1,0],[1,0,0]] is integrally equivalent to Sato's H0=diag(1,1,-1) via P=[[0,1,1],[1,-1,-1],[1,0,-1]], det(P)=1, P*HsP=H0. Thus the same base lattice has χ=1/32; combining with Sato's reported index [Γ1:Λ]=1536 gives χ(B²/Λ)=48, matching Sato's orbifold Euler number. This is an exact consistency check conditional on Sato's index/uniformization, not an independent proof of them."
+    },
+    {
+      "id": "SRC-HORIE-YAMAUCHI-L",
+      "author": "Madoka Horie and Takuya Yamauchi",
+      "title": "The L-function of the surface parametrizing cuboids",
+      "identifier": "arXiv:2512.22520",
+      "url": "https://arxiv.org/abs/2512.22520",
+      "type": "preprint",
+      "status": "primary_text_read_preprint",
+      "notes": "Primary arXiv text read. Computes the L-function of the smooth projective cuboid surface and explicitly determines Pic(S_barQ) as a Galois module. Theorem 1.1 gives the H^2 L-function decomposition into weight-3 newforms of levels 8,16,32 and Tate/quadratic-character factors; Picard group is free of rank 64 with 34 irreducible divisors over Q, 26 strictly over Q(i), one over Q(sqrt(-2)), and three over Q(sqrt(2)). Uses the X(8)×X(8) diagonal quotient description. This refines the global surface representation-theoretic layer but does not itself prove rational-point nonexistence or identify its Galois characters with the six physical gcd-atom coordinates. Keep distinct from Cipollini's genus-five master-tuple fiber curve."
     }
   ]
 }
