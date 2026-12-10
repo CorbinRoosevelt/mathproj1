@@ -230,3 +230,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` — M-36 explicit Q_5-local q_A model satisfying all four coupled square equations with both signs of v_5(t_1), while t_2,t_3 remain units.
 - `qA_5adic_torsion_sign_local_audit.py` — Hensel-lifting congruence audit of the two sign branches through precision 5^8.
+
+
+- `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md` — M-37 exact Q_5 master-parameter involution preserving the master and E1 square conditions while reversing the q_A torsion sign; global positive-integer and gcd-lift caveats are explicit.
