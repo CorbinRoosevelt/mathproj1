@@ -288,3 +288,12 @@ The Euclid-factor square yields an exact local parity condition. For every prime
 The full box surface has a level-8 modular description over the Gaussian field (Freitag–Salvati Manni), a rank-64 geometric Picard lattice with discriminant −2^28 and explicit Galois/automorphism action (Stoll–Testa), and eleven genus-5 fibrations with lower-genus quotients. Its Euler-brick K3 quotient has fifteen elliptic fibrations. The symmetric-differential literature gives node-intersection constraints for low-genus curves; Stoll–Testa sharpen these to exceptional-divisor intersection at least 8 for non-conic rational curves and at least 4 for genus-one curves.
 
 These results do not automatically apply to the repository's six-line auxiliary K3, product-only K3, or semi-perfect Kummer surfaces. The required connecting arrows are explicit rational maps/function-field inclusions and branch-divisor comparisons. The next geometric dependency is: identify our rational pencils and double covers among (or prove distinct from) the Stoll–Testa fibrations/quotients; then use the Picard lattice and exceptional-divisor bounds to constrain their arithmetic loci. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`.
+
+
+## 9. New congruent-number / rational-cuboid interface
+
+Paulsen–West (2022) gives a necessary condition involving a common congruent number for the three Heron angles of the derived cuboid and excludes the rank-one case. This may be a direct external counterpart of our common-area (N) and three Beauville character classes, but equality of the invariants has not been established. Required dependency chain: recover their formulas → express them in (t_1,t_2,t_3) → identify the square class → compare local Selmer conditions → determine whether rank-one exclusion follows from or strengthens our existing rank arguments.
+
+Tou (2025) parameterizes rational cuboids (edges plus face diagonals only) using elliptic-curve methods. This belongs to the Euler-brick layer; the final body-diagonal condition is an additional lift/cover. Compare Tou's elliptic curve and exceptional parameters with Colman's quartic and the Peschmann master tuple before importing anything.
+
+MacLeod's almost-cuboids and the Sawyer–Reiter/Sokolowsky–VanHooft–Volkert–Reiter perfect parallelepipeds change the metric geometry. They are technique sources and contrast models, not instances of the orthogonal cuboid surface. An orthogonality specialization map would be required for transfer.
