@@ -50,7 +50,7 @@ Then:
 u=(A,C)&t_1\text{ or }t_3\text{, selected by larger endpoint valuation}&000000\\
 v=(A,B)&t_1\text{ or }t_2\text{, selected by larger endpoint valuation}&(\epsilon_v,0,0,0,0,0)\\
 e=(B,C)&t_2\text{ or }t_3\text{, selected by larger endpoint valuation}&(0,\epsilon_e,0,0,0,0)\\
-q_A=(A,D)&t_1&000000\\
+q_A=(A,D)&t_1&(0,0,0,0,0,\epsilon_{q_A})\\
 q_B=(B,D)&t_2&(0,0,\epsilon_{q_B},0,0,0)\\
 q_C=(C,D)&t_3&(0,0,0,0,\epsilon_{q_C},0)\\
 \text{only }A&t_1&000000\\
@@ -79,7 +79,7 @@ The atom cases now follow from the six product identities and the physical squar
 - **\(u=(A,C)\):** put \(a=v_p(A)\), \(c=v_p(C)\). M-18 gives \(a+c\) odd, so \(a\ne c\). The other two lengths \(B,D\) are units, as are \(E,G\). The five square products have valuations \(2a,2c,2\min(a,c),2c,2a\); the exceptional product has valuation \(v_p(A^2-C^2)=2\min(a,c)\). All six are even, so each corresponding sum valuation is even.
 - **\(v=(A,B)\):** \(a+b\) is odd, and \(E^2=A^2+B^2\) gives \(v_p(E)=\min(a,b)\). Thus (v_p(B+E)\equiv\min(a,b)\pmod2): if (a<b), the valuations of (B,E) differ and the sum has valuation (a); if (a>b), both have valuation (b), and the product identity with valuation (2a) forces the sum/difference valuations to be (b) and (2a-b) in some order, both congruent to (b) modulo 2. Among the other five sums, \(B+G,B+D,E+G,E+D\) are units. The remaining sum \(G+D\) is a sum of units whose product with its difference is \(A^2\), so its valuation is even.
 - **\(e=(B,C)\):** cyclically, \(G^2=B^2+C^2\) gives \(v_p(G)=\min(v_p(B),v_p(C))\), so \(v_p(B+G)\equiv\min(v_p(B),v_p(C))\pmod2\) by the equal/unequal valuation lemma above; all other sums have even valuation. Here \(A,E,D\) are units, and the remaining unit-pair sums have square-product companions.
-- **\(q_A=(A,D)\):** \(B,C,E,G\) are units. The five square products have even valuation, and \(A^2-C^2\) is a unit because \(C\) is a unit. Hence all six sum valuations are even.
+- **\(q_A=(A,D)\):** Here (pmid A,D,G), since (D^2-G^2=A^2); (B,C,E) are units. Put (a=v_p(A)), (d=v_p(D)). M-18 gives (a+d) odd, so (a\ne d), and (v_p(G)=\min(a,d)). The sum (G+D) therefore has parity \(\min(a,d)\bmod2\) by the equal/unequal valuation lemma. The other five sums are units or have even valuation by the square-product identities.
 - **\(q_B=(B,D)\):** \(A,C,E,G\) are units and \(A^2+C^2=F^2\) is divisible by \(p\), so \(A^2-C^2\equiv2A^2\not\equiv0\pmod p\). Thus \(E+G\) is a unit. Since \(v_p(B)+v_p(D)\) is odd, the two exponents differ and \(v_p(B+D)=\min(v_p(B),v_p(D))\); all other sums are units.
 - **\(q_C=(C,D)\):** \(A,B,G\) are units while \(E\) is nonunit, since \(E^2=A^2+B^2\equiv0\pmod p\). The sum \(E+D\) has parity \(\min(v_p(C),v_p(D))\bmod2\), using \(D^2-E^2=C^2\). If (c<d), then (v_p(E)=c<d) and the sum has valuation (c); if (c>d), then (v_p(E)=v_p(D)=d), and the sum/difference valuations are (d) and (2c-d) in some order, both congruent to (d) modulo 2. The other sums are units or have even valuation by the square-product identities.
 - **Singleton \(A\):** \(B,C,D,E,G\) are units. Every product companion has even valuation; \(A^2-C^2\) is a unit. Thus all six sum valuations are even.
@@ -111,7 +111,7 @@ This is a second occurrence of the same *type* of gauge ambiguity seen in M-20, 
 - M-27's six factors have exact difference companions, five with square products and one with \(A^2-C^2\).
 - In the all-odd rank-two T branch, every odd \(p\mid N\) has the local sum-parity pattern in §2.
 - The half-point Kummer matrix has a one-dimensional common-twist kernel. It cannot by itself recover all six sum square classes.
-- The exceptional singleton-\(B\) bit and the four \(\epsilon\)-bits show why support labels alone do not determine the full half-Kummer image.
+- The exceptional singleton-\(B\) bit and the five \(\epsilon\)-bits show why support labels alone do not determine the full half-Kummer image.
 - No claim is made that the six sums are pairwise coprime.
 - No global Selmer contradiction, height bound, or perfect-cuboid obstruction follows yet.
 
