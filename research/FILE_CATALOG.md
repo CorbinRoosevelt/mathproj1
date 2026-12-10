@@ -28,7 +28,12 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md` — **authoritative corrected support normalization**.
 - `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md` — contains a valid initial lemma plus a withdrawn continuation; read only with correction note.
 - `QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md` — conditional/branch-specific prime-support filter.
-- `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` — exact alternative equivalence; paused because of prior-art overlap.
+- `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` — exact alternative equivalence; broad framework overlaps prior art, but a targeted (p^2q) orbit refinement is now active.
+
+### Common-hypotenuse (p^2q) orbit refinement
+- `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` — seven of the 22 externally listed open conjugation-orbits excluded by exact rational discriminants; 15 remain.
+- `verify_p2q_discriminant_obstructions.py` — SymPy exact identities, quartic birational map, and finite-field point-count checks.
+- `research/sources.json` record `SRC-AMRAL-P2Q-ORBIT` — source for the external seven-state model and 22-orbit list; preprint/frontier source, not an established theorem.
 
 ## Congruent-number / elliptic-curve route
 - `ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md` — reconstruction of the fixed-\(N\) finiteness architecture.
