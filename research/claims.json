@@ -1342,6 +1342,40 @@
           "The F2 script audits the matrix, while the equality of the two products is proved in the note."
         ]
       }
+    },
+    {
+      "id": "M-88",
+      "statement": "The genus-five master-fiber point induced by a positive perfect-cuboid specialization is exactly the common scaling U/A of the B-star triangles (A,B,E), (B,C,G), and (B,F,D), whose gcd atoms are (v,e,q_B). Their three normalized Gaussian hypotenuses give the corresponding genus-five square roots after multiplication by the common scale and atom normalizers. The six elliptic-half linear forms form a second K4 on (B,E,G,D). The 3x3 pairwise-sum operator in the half-Kummer map is exactly the linear part of the affine Gaussian torsion-orientation map O2, with the same common-flip kernel; the arithmetic inputs are not identified.",
+      "status": "hand_proof_in_scope",
+      "scope": "Positive perfect-cuboid specializations in the standard primitive master-tuple orientation; exact coordinate crosswalk and F2 operator identity only.",
+      "evidence": "Direct substitution of the master-tuple/physical-coordinate formulas; symbolic audit of the three genus-five equations; exhaustive eight-input F2 check of rank, kernel, and image.",
+      "source_files": [
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "genus_five_star_k4_crosslink_audit.py",
+        "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
+        "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+        "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
+        "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not identify the Kummer squareclass inputs with Gaussian orientation characters.",
+        "Does not prove a Hensel lift or global realization of the local orientation patterns.",
+        "Does not reconstruct or certify Cipollini's full-five descent or its 968 fiber exclusions.",
+        "Does not give a new Selmer obstruction or unrestricted perfect-cuboid nonexistence.",
+        "External priority search for this exact cross-branch synthesis is not exhaustive."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_cross_branch_synthesis_external_priority_unchecked",
+        "prior_art": "The physical-coordinate genus-five map, Kummer halves, six-atom K4, six Gaussian triangles, and O2 orientation map are already recorded separately. M-88 composes them into the B-star interpretation and identifies the repeated abstract F2 operator.",
+        "connection": "The B-star uses exactly the (v,e,q_B) rows of the six-Gaussian network; its half-Kummer sum graph is a second K4; the same rank-two K3 pairwise-sum operator occurs in the Gaussian torsion-orientation map.",
+        "confidence": "high",
+        "caveats": [
+          "The common-flip kernel is an abstract operator kernel, not an arithmetic identification of the input characters.",
+          "The three O2 rows refer to mutually exclusive atom-support strata, not simultaneous same-prime torsion signs."
+        ]
+      }
     }
   ],
   "consolidation": {
