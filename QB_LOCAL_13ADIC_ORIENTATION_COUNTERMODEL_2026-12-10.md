@@ -206,3 +206,50 @@ This is the sharper local conclusion: even imposing the six Gaussian-square cond
 - M-50: SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
 - M-40: THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md.
 - M-48/M-49: support-stratified E1 content and complete physical-atom support.
+
+
+## 9. Korec 1992 parameter residue witness at the same prime
+
+The corrected Korec indexing is (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), (x_3,y_3)=(A,G). The q_B local model has the following residue-level realization of Theorem 3.1 at q=p=13. Use the unique prime representation
+\[
+13^2=5^2+16\cdot3^2,
+\qquad (u,v)=(5,3),
+\]
+and take
+\[
+(k_1,k_2,k_3)=(0,2,2),\qquad
+(a_1,b_1)=(4,10),\quad
+(a_2,b_2)=(1,12),\quad
+(a_3,b_3)=(1,12)
+\quad\text{in }\mathbb F_{13}.
+\]
+The common n-part norm is
+\[
+a_i^2+16b_i^2\equiv4\pmod{13}
+\quad(i=1,2,3).
+\]
+Theorem 3.1's formulas check directly:
+- i=1, k_1=0: x_1/(4q)=b_1=10 and y_1/q=a_1=4, matching B/52=1/4=10 and F/13=4;
+- i=2, k_2=2: x_2/4=b_2u+a_2v=63=11, matching C/4=5/4=11; y_2=a_2u-16b_2v=1, matching E=1;
+- i=3, k_3=2: y_3/4=b_3u+a_3v=63=11, matching G/4=5/4=11; x_3=a_3u-16b_3v=1, matching A=1.
+
+The corresponding Theorem 3.2 terms are
+\[
+Q_1=0,\qquad Q_2=4,\qquad Q_3=4\pmod{13},
+\]
+so Q_1+Q_2−Q_3=0 exactly as required. This is simply B²+C²=G² modulo 13. The residual selector remains
+\[
+\lambda_{13}=\theta_B\theta_C=4\cdot8=6\pmod{13},
+\]
+not ±1. Theorem 3.3's odd-prime discriminant test also passes: with
+\[
+(\alpha,\beta,\gamma)=(9,0,1),\qquad
+\beta^2-\alpha\gamma=4=2^2\pmod{13},
+\]
+the alternative square test gives
+\[
+(4\alpha)^2+(\beta\pm2)^2=0\pmod{13},
+\]
+which is a square. Thus the relevant Korec parameter congruences through Theorem 3.3 do not eliminate the M-52 local residual value.
+
+This is a residue-level witness, not a global integer parameter tuple: it does not assert the exact integer parity conditions (a_i) odd, (b_i) even, nor a common integer n. It shows that the mod-13 consequences of Korec's allocation/compatibility theorems do not force the residual selector to be ±1. The full ℤ_13 master lift and the six local Gaussian-square conditions are established in Sections 5 and 7 above.
