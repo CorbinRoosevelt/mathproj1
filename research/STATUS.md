@@ -290,3 +290,8 @@ Re-read arXiv:2605.00573 directly in HTML. Its HTML title is “Odd-exponent blo
 ## Latest exact E1 / signed-channel connection (M-41, 2026-12-10)
 
 The four signed master gcd factors now have an exact Gaussian interpretation. Peschmann's two Gaussian gcds factor as G_+=d_{+-}d_{-+} and G_-=d_{++}d_{--}. For every odd p|q_A, the M-38 torsion residue rho_1 is −1 exactly on G_+ and +1 exactly on G_-. This identifies the q_A torsion-sign bit with the choice of Gaussian gcd channel. Since the squares G_+^2 and G_-^2 divide f1 by Peschmann Remark 4.20, every q_A prime has f1-valuation at least two and is a parameter-coincidental prime; it cannot be an exponent-one or outside-parameter blocker. Exponents 3,5,... remain possible, and the result does not prove E1. Exact proof and audit: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py. The exact identity passed 543,169 admissible tuples in the bounded audit.
+
+
+## M-42 — Gaussian channel as the missing torsion-sign coordinate (2026-12-10)
+
+Composed M-35, M-36, M-37, and M-41. For odd p|q_A, the torsion sign bit equals the indicator of Peschmann's G_+ Gaussian gcd channel; equivalently it is the sum of the two hypotenuse/leg orientation bits. The M-36/M-37 local involution flips this bit while preserving the physical support, endpoint valuations, master/E1 square conditions over Q_5, and the complete M-28/M-34 half-Kummer parity fingerprint. This is an exact local identifiability result, not a global sign obstruction. The practical implication is to augment the parity matrices by the signed Gaussian channel rather than adding more unweighted F2 rows. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
