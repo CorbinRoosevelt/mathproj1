@@ -26,7 +26,6 @@ checks = [
 ]
 assert checks == [0, 0, 0, 0, 0], checks
 
-H3 = [[0, 1, 1], [1, 0, 1], [1, 1, 0]]
 def rank_f2(matrix):
     a = [row[:] for row in matrix]
     m, n = len(a), len(a[0])
@@ -42,6 +41,18 @@ def rank_f2(matrix):
         r += 1
     return r
 
+# Four K4 vertex stars, columns (v,u,e,q_A,q_B,q_C).
+S = [
+    [1, 1, 0, 1, 0, 0],
+    [1, 0, 1, 0, 1, 0],
+    [0, 1, 1, 0, 0, 1],
+    [0, 0, 0, 1, 1, 1],
+]
+assert rank_f2(S) == 3
+assert [sum(row[i] for row in S) % 2 for i in range(6)] == [0] * 6
+
+# Pairwise-product / K3 coboundary matrix; also the linear part of O2.
+H3 = [[0, 1, 1], [1, 0, 1], [1, 1, 0]]
 assert rank_f2(H3) == 2
 for x in range(8):
     v = [(x >> i) & 1 for i in range(3)]
@@ -50,4 +61,7 @@ for x in range(8):
         assert out == [0, 0, 0]
     else:
         assert sum(out) % 2 == 0
-print("PASS: B-star identities; H3 rank 2, kernel <111>, even-weight image.")
+    affine = [z ^ 1 for z in out]
+    assert sum(affine) % 2 == 1
+
+print("PASS: B-star genus-five identities; K4 star matrix rank 3; H3 rank 2, kernel <111>, even-weight image; O2 affine image odd-weight.")
