@@ -52,7 +52,7 @@ Since v_p(AD)=a,
 \[
 v_p(t_1)\in\{a-c,c-a\},\qquad |v_p(t_1)|=a-c.
 \]
-Thus t1 is the only nonunit, with exact magnitude a-c. The sign depends on whether EF+BC or EF-BC is the high-valuation factor.Thus \(t_1\) is the only nonunit. Notice that possible cancellation in EF+BC can only increase this positive valuation; it cannot change the index.
+Thus t1 is the only nonunit, with exact magnitude a-c. The sign depends on whether EF+BC or EF-BC is the high-valuation factor.
 
 If \(c>a\), then \(v_p(F)=a\). Now EF has valuation a and BC has valuation c, so \(v_p(EF+BC)=a\), making \(t_1\) a unit. The denominator of \(t_2\) is again a unit. For t3, FG and AB both have valuation a. The sum and difference have minimum valuation a, while their product has valuation 2c. Hence
 \[
@@ -62,7 +62,7 @@ Since v_p(CD)=c,
 \[
 v_p(t_3)\in\{c-a,a-c\},\qquad |v_p(t_3)|=c-a.
 \]
-Thus t3 is the only nonunit, with exact magnitude c-a. Again, the sign depends on which sum/difference factor has the high valuation.Thus \(t_3\) is the only nonunit. Again, cancellation only strengthens the strict inequality.
+Thus t3 is the only nonunit, with exact magnitude c-a. Again, the sign depends on which sum/difference factor has the high valuation.
 
 This proof explicitly handles the potentially troublesome equal-valuation sums: they occur in the denominator of the parameter that is forced nonunit, and cancellation cannot move the nonunit status to another coordinate.
 
