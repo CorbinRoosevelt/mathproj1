@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "203023e898b8188da1e9eae7b0bc997cee22b32c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 79,
+  "count": 80,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -160,8 +160,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "1594fd251852d65fd5fb4176ec9bb7a946cb0546",
-      "size_bytes": 11596,
+      "blob_sha": "10ba1903c32b661a96b023ba7f2b68ff438dbf88",
+      "size_bytes": 12953,
       "kind": "research_note"
     },
     {
@@ -233,8 +233,8 @@
     {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "c8fae78aa08374e36ba55bae7da476e0213ac72f",
-      "size_bytes": 11170
+      "blob_sha": "13d6bfb7356d1a0c4a62f52392362714115af6da",
+      "size_bytes": 11238
     },
     {
       "path": "master_e1_nested_gaussian_square_audit.py",
@@ -326,6 +326,12 @@
       "blob_sha": "56f31e2820fa7f6f4d5dfdc48574656a862e0868",
       "size_bytes": 5328,
       "kind": "python_source"
+    },
+    {
+      "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "8d4e94852dd1308e86c3d29e577a354e86a503ad",
+      "size_bytes": 10230
     },
     {
       "path": "replay_input_20260908.m",
