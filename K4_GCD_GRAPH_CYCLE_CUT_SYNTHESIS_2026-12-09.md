@@ -205,3 +205,8 @@ M-30 links the physical gcd K4 to the genus-five sum K4 at each odd prime in the
 ## M-31 dual quotient K4
 
 M-31 identifies a dual K4 whose vertices are the four genus-five elliptic quotient halves. A physical prime support in `v,e,q_A,q_B,q_C` or singleton `B` selects exactly one dual edge when its M-28 sum-parity bit is nonzero. The remaining support strata give the zero state. This dual K4 is distinct from the physical gcd K4 and the sum K4.
+
+
+## Prime-local torsion star code as the K4 cut space
+
+`THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` identifies the six normalized-leg divisibility positions across the three matching triangles with the six edges of the physical K4. For every odd p|N in the all-odd rank-two T branch, the selected positions are exactly one vertex-star, i.e. one of the four weight-three rows of the K4 vertex-edge incidence matrix. These rows span the rank-three cut space and are orthogonal to the rank-three cycle space discussed above. Do not identify this new normalized-leg bit vector with the original atom-support vector: they share the K4 edge labels but encode different arithmetic data.
