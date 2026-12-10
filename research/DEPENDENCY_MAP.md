@@ -350,3 +350,8 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-28 dependency: physical prime support to genus-five half-Kummer data
 
 `M-25 -> M-27 -> M-28`: M-25 classifies the unique T-index from the physical atom; M-27 gives the six linear sum factors in the three elliptic halves; M-28 uses the exact sum–difference products to compute local parity vectors and the stacked rank-5 Kummer map. M-28's audit certifies identities and the F2 map only. Next dependency: add the fourth quotient `E_Sigma` and derive the simultaneous four-quotient local image. No arrow to G-01 is established.
+
+
+## M-29 dependency: fourth quotient and complete sum-K4 face system
+
+`M-26 -> M-27 -> M-29`, with the local valuation input from `M-28`: the imported Cipollini half `Q_Sigma` factors into pairwise products of `(E+G,E+D,G+D)`. This is the fourth triangular face of the sum K4. Its three rows are already in the span of the first three quotient maps, so the full `12×6` map has rank 5 and common-twist kernel. Next task: local Kummer-image compatibility at each prime, not further F2 rank growth. No implication to G-01 is established.
