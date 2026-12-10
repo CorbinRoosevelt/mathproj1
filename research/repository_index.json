@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b33e670deafa3924eb84d0334252d587049bbc35",
-  "count": 135,
+  "snapshot_commit": "baca9db439a9f060cfd83855190aa6afc8af9e49",
+  "count": 137,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "365c73da8c2226487d1299c4d91eb477aa04049c",
-      "size_bytes": 10331,
+      "blob_sha": "d2cc84abd376f069d7d9eb29ed0aea4daed81baf",
+      "size_bytes": 10516,
       "category": "structured_data"
     },
     {
@@ -131,8 +131,8 @@
     },
     {
       "path": "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
-      "blob_sha": "f3a3c852941b76a047fa534b146f62f3a075ccb9",
-      "size_bytes": 9728,
+      "blob_sha": "d2da84be6b9b791cca0266f852807af0a987c5d9",
+      "size_bytes": 10858,
       "category": "research_note"
     },
     {
@@ -293,8 +293,8 @@
     },
     {
       "path": "LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md",
-      "blob_sha": "ab14b0685093d4e454c436bc2f622f3b2990601d",
-      "size_bytes": 7685,
+      "blob_sha": "04e50e201d880da662d37e8db7d281b1f6ccb494",
+      "size_bytes": 8264,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "a1d281a814d8cb50363c41dfa9c46b27244077de",
-      "size_bytes": 9539,
+      "blob_sha": "9b7d85280626a18446c04453bec070e1ae57bf04",
+      "size_bytes": 10072,
       "category": "research_note"
     },
     {
@@ -515,8 +515,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "86c6eadbe5921367b8f425b77e9ddc9e0ca2c5a7",
-      "size_bytes": 8758,
+      "blob_sha": "22954efb0f119ba45775d4f021506c383c3607d0",
+      "size_bytes": 9636,
       "category": "governance"
     },
     {
@@ -533,8 +533,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "2ae2c1d610ebde03ede3f79ff0255f47a7f02a0a",
-      "size_bytes": 41970,
+      "blob_sha": "6d0b7e9ea1367a1a591dbbd64e8fa79b008aad3c",
+      "size_bytes": 42961,
       "category": "research_note"
     },
     {
@@ -581,20 +581,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "51f8d4ae9717d751b0a04134b397b042103f5c4a",
-      "size_bytes": 19793,
+      "blob_sha": "ea57c0d9177f8a421ca8e7015cab96ed3241d4b5",
+      "size_bytes": 20599,
       "category": "governance"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "46422e00ecff8bf58be9c532be01bd3c3692d22d",
-      "size_bytes": 65516,
+      "blob_sha": "4ca130ae198ed9d346ca61be514b7a41117781ce",
+      "size_bytes": 70870,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "310a1584c067b8877e7f2a812ab3e337ce0e7ec1",
-      "size_bytes": 29284,
+      "blob_sha": "e4ec15fe073ff56f4619e46332c8478823b560fa",
+      "size_bytes": 31111,
       "category": "governance"
     },
     {
@@ -629,8 +629,8 @@
     },
     {
       "path": "SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "190ad3d09bc77203c6cb52a8551316e97802c082",
-      "size_bytes": 19797,
+      "blob_sha": "d0ee1807becb1b5f18b7336f07c54f694bccfbcb",
+      "size_bytes": 20236,
       "category": "research_note"
     },
     {
@@ -809,9 +809,21 @@
     },
     {
       "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
-      "blob_sha": "9bd2fa46dead2baf4220aa9546980ec4e4ca137d",
-      "size_bytes": 9634,
+      "blob_sha": "2df8cbb841f14d4a393a2f398c15d436ee87ae3f",
+      "size_bytes": 10436,
       "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md",
+      "blob_sha": "a1ddd5539ace3d882df1c4621cf27204dbb8a35e",
+      "size_bytes": 26582,
+      "category": "research_note"
+    },
+    {
+      "path": "s3_equivariant_atom_decoder_audit.py",
+      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
+      "size_bytes": 2827,
+      "category": "computational_script"
     }
   ]
 }
