@@ -154,3 +154,8 @@ This is a genuine necessary-condition package, but not an obstruction. The remai
 - Master/E1 gcd split: `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md`.
 - Signed q_A channels and opposite-sign Master-Hits: `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
 - E1 universal obstruction remains Peschmann's Conjecture 4.14 / G-03 in the repository; it is not assumed proved.
+
+
+## M-40 geometric identification
+
+The normalizations introduced here have exact physical meanings: (d=ge), (g_0=gq_C), and (h=gq_A), where (e=gcd(B,C)), (q_C=gcd(E,C)), (q_A=gcd(A,G)). Consequently the three Gaussian integers are exactly the normalized cuboid triangles ((B+iC)/e), ((E+iC)/q_C), and ((G+iA)/q_A). This shows M-39 is a master-coordinate repackaging of the three standard right triangles, not an additional obstruction. The full side-gluing system is recorded in `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
