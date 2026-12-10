@@ -144,3 +144,8 @@ M-28's local image has Hamming weight at most one. Therefore the common-twist ke
 ## Literature comparison: genus-five Kummer two-coverings
 
 Hast's explicit two-cover descent for genus-two curves constructs genus-five curves as hyperplane sections of twisted Kummer surfaces and proves their Jacobians are isogenous to restrictions of scalars of elliptic curves. This supplies an independent, explicit example of genus-five/Kummer/elliptic decomposition technology. It is a distinct construction from the present fourth quotient and Cipollini's master-fibre curve; no birational or isogeny identification is claimed. See GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md.
+
+
+## Triple-character quotient crosslink (M-89)
+
+The four explicit elliptic quotients account for three weight-two characters and one elliptic factor of the triple-character genus-two quotient. The second elliptic factor of that genus-two quotient is the fifth factor in the full Jacobian decomposition. The 8-by-8 infinity character table makes this 3+2 split explicit; see GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
