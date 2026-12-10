@@ -260,3 +260,26 @@ L=(am-bn)^2+(an-bm)^2.
 M-51 asks which of R or L receives the extra common-content cancellation at q_B/q_C primes. Lemma 10 has exactly the same broad ingredients—two primitive square norms, four cross-coordinate combinations, and a conjugate-pair choice detected at p^2. However, the current note has not identified a substitution that makes its hypotheses and selected pairs exactly equal to the M-44 R/L expressions. It must therefore be treated as a candidate local tool to translate, not as a proof of the missing E1 selector.
 
 The immediate algebra task is to find (or rule out) a sign/unit/coordinate permutation of the two master Gaussian factors that sends the Lemma 10 cross-pairs to the four linear forms underlying R and L, while preserving the actual q_B/q_C valuation hypotheses. The M-52 13-adic model is a useful falsification test: any proposed translation must allow its observed lambda_13=6 unless it adds a genuinely stronger hypothesis than local six-square solvability.
+
+
+## 13. Exact translation of Lemma 10 into the E1 composition network (M-53)
+
+The previous subsection's statement that no exact substitution had yet been identified is superseded by the following calculation. Take
+\[
+(x,y)=(P_+,Q_+),\qquad(z,w)=(P_-,Q_-).
+\]
+Then
+\[
+xz+yw=U_1W_2,\quad yz-xw=V_1U_2,\quad
+xz-yw=W_1U_2,\quad yz+xw=U_1V_2.
+\]
+The prime-power extension of Lemma 10 therefore selects exactly one of the q_B and q_C channels. In Gaussian product form,
+\[
+(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2=Z_B,
+\]
+\[
+(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2=Z_C.
+\]
+q_B primes select the conjugate product Z_B, and q_C primes select the direct product Z_C, to their full common-content exponent h=v_p(q_Bq_C). The proof, including the arbitrary-prime-power extension and the unit checks, is recorded in E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+
+This exact translation does not identify the M-51 residual selector lambda_p with either torsion sign and does not decide whether R or L has extra cancellation. The M-52 value lambda_13=6 remains compatible with the q_B composition alternative.
