@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 98,
+  "count": 99,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -169,8 +169,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "9839d0c925c1d99ca84df3ba207e841729a13cec",
-      "size_bytes": 12477,
+      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
+      "size_bytes": 13089,
       "kind": "research_note"
     },
     {
@@ -357,8 +357,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "52dfd68078c77740b947448f56c2348372d69a5e",
-      "size_bytes": 30651
+      "blob_sha": "bddcddc15cb43596bb0fa460ab9e25e187d53926",
+      "size_bytes": 31255
     },
     {
       "path": "replay_input_20260908.m",
@@ -386,15 +386,15 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "21862e39052b686d695ae6ed85c219c4680836a4",
-      "size_bytes": 35249,
+      "blob_sha": "d9cec3d14b19ba5598a9d5573ffeba879eac3ec8",
+      "size_bytes": 36514,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "5a184c2c290439237f94fa03975d5b465b48d72e",
-      "size_bytes": 41394
+      "blob_sha": "c8a9c9aa39de61b91efc002accc80534cb8b0214",
+      "size_bytes": 41849
     },
     {
       "path": "research/sources.json",
@@ -405,8 +405,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "1dd92752cea1cdbadacb4523326b505774d156e0",
-      "size_bytes": 80345
+      "blob_sha": "06032c53a7ac0d8683cb0b045e44af8590075ba8",
+      "size_bytes": 81323
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -449,6 +449,13 @@
       "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
       "size_bytes": 2900,
       "kind": "python_source"
+    },
+    {
+      "path": "THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md",
+      "blob_sha": "df8578de31f617496d8a7c63386a4523732b44e2",
+      "size_bytes": 18170,
+      "kind": "literature_synthesis",
+      "description": "Third-wave primary-source synthesis: Gaussian Pythagorean group, Korec common-hypotenuse allocations, AMRAL p2q/2-adic frontier and fixed-slice results."
     },
     {
       "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
@@ -594,8 +601,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "97dc98cd244959da1457d2122eba4f7abece4c55",
-      "size_bytes": 9703,
+      "blob_sha": "cfc4226ccdfb5dcc9e8c154afc3e1e2bc0c9923e",
+      "size_bytes": 10338,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
