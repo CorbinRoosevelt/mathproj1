@@ -132,3 +132,5 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 
 | M-22 | The six observations (physical A,B,C incidence; product-only u and v selectors; opposite-edge parity u+q_B) determine all six atom parities. Explicit inverse: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. Six observations are dimension-minimal. | Explicit inverse and exact F2 audit over all 64 vectors | Proved finite-dimensional reconstruction in scope; no absolute novelty claim | Does not lift parity to full valuations or identify Kummer-T index/sign; no cuboid obstruction |
+
+| M-23 | Rationalized torsion identities; a nonunit t_i forces p to divide its physical endpoint pair (A,D), (B,D), or (C,D) | Hand proof from Pythagorean identities | Proved for all integer cuboid data; index interpretation is branch-limited | Sum/difference valuation split still needed to identify index/sign from atom data |
