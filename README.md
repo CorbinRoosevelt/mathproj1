@@ -281,3 +281,8 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 ## q_A Gaussian common half-angle twist (2026-12-10)
 
 [QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md](QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md) records M-87: the two q_A Gaussian orientation signs determine the two unit half-angle residues up to a single common local twist. Together with M-86 this selects the exact Euclid factors in matching triangles 2 and 3. The companion audit is qa_gaussian_common_half_angle_twist_audit.py. The twist is not yet constrained across primes.
+
+
+## Cross-branch genus-five / K4 synthesis
+- [Genus-five B-star / physical K4 crosswalk](GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md) — identifies Cipollini's genus-five point as the common scaling of the three physical triangles at vertex B; links the (v,e,q_B) Gaussian rows, M-22 star-incidence channel, the second K4 of six Kummer sums, and the repeated rank-two three-bit operator in Kummer and torsion-orientation maps. The bounded 968-fiber branch and its full-five audit remain separately scoped.
+- [B-star exact audit](genus_five_star_k4_crosslink_audit.py) — symbolic identities and F2 rank/kernel check.
