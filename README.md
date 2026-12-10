@@ -6,6 +6,7 @@ This repository is a research database, not a single linear proof. Its notes con
 
 ## Current theorem consolidation (2026-12-10)
 - [M-theorem consolidation map](M_THEOREM_CONSOLIDATION_2026-12-10.md) — consolidates 54 original component M-claims into 7 active theorem families (M-75–M-81), with lossless archives of all original claims and intermediate family layers, plus the unified prime-local/Gaussian structure.
+- [Crossed prime-support visibility map](CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md) — one table joining physical atom strata, torsion index/weight, genus-five Kummer edges, and the exclusive/common/invisible E1 layers.
 
 ## Canonical navigation
 - [Literature novelty assessment for M-75–M-81](NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md) — prior-art comparison, exact scope distinctions, and provisional novelty assessment for each active family.
