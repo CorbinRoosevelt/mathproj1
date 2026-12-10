@@ -219,3 +219,16 @@ M-50 shows that q_A,q_B,q_C normalize the three body-diagonal Gaussian represent
 ## M-51 crosslink: residual orientation factorization
 
 On the equal-valuation q_B/q_C strata, the residual selector is not simply the torsion sign. M-51 proves the exact decompositions \(\lambda_p=\rho_2\theta_B(K/T)\) and \(\lambda_p=\rho_3\theta_C(K/T)\), with \(\theta_B=F/B\), \(\theta_C=E/C\) interpreted after normalization. The face Gaussian square contributes the \(G/C\) and \(G/B\) face-orientation factors to the torsion characters, but the remaining body/master factor is open. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
+
+
+## Crosslink to the genus-five sum-K4
+
+The common-content exponents on q_B and q_C are exactly the parity coordinates on the BD and ED edges, respectively:
+[
+v_p(H)=v_p(q_B)=min(v_p(B),v_p(D))equiv s_{BD}(p)pmod2
+]
+on q_B support, and
+[
+v_p(H)=v_p(q_C)=min(v_p(C),v_p(D))equiv s_{ED}(p)pmod2
+]
+on q_C support. Thus the E1 requirement that both R/H and L/H be squares synchronizes the parities of R and L with the corresponding genus-five Kummer edge. See `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md` for the defect form and full crosswalk. The Gaussian composition orientation remains a separate coordinate: q_B selects Z_B and q_C selects Z_C, but neither selects the residual R-versus-L unit.
