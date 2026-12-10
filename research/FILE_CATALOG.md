@@ -241,3 +241,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md` — M-39 exact identity linking master and E1 squares; derives a primitive Pythagorean/Gaussian-square condition and the shared-coordinate coupling of the two normalized Gaussian integers.
 - `master_e1_nested_gaussian_square_audit.py` — exact audit of the M-38 master Gaussian squares, E1 primitive pairs, gcd normalizations, and the difference identity.
+
+
+- `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md` — M-40 exact identification of the master/E1 gcd normalizations with physical triangle gcds, plus the three-triangle Euclid side-gluing equations.
+- `three_triangle_gaussian_gluing_audit.py` — exact M-40 audit on the two opposite-sign M-38 Master-Hits; leaves E1/space-diagonal square assertions conditional.
