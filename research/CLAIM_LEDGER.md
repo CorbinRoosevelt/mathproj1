@@ -19,6 +19,7 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 | M-05 | (5\mid D) iff one of the three edge/opposite-face-diagonal E1 cross-gcds is divisible by 5 | Hand proof modulo 5 | Proved support-location lemma | No E1 exclusion; combine with Plick's modulo-125 distribution and the (p=5) cases |
 | M-06 | The three opposite-edge/face-diagonal gcds (q_A,q_B,q_C) are pairwise coprime, supported on primes (1\bmod4); in a master tuple (q_A\mid g), (q_B,q_C\perp g), and the three E1 normalization gcds have pairwise gcd (g) | Hand proof + exact 120-brick census | Proved structural trident in scope | Does not prove E1; formalization and global use remain open |
 | M-07 | The complementary gcds of product-only (x,y,z) are pairwise coprime (v,u,q_A); at most one coordinate has an intermediate (p)-adic valuation for each (p\mid A) | Hand proof from divisor factorizations | Proved one-partial-coordinate principle | Propagate through the existing (h_0,h_1,r,s) support split |
+| M-08 | (q_A) is coprime to (d_{--}), hence supported only on (d_{++},d_{+-},d_{-+}); its prime has (z) as the unique possible partial coordinate | Hand proof from signed gcds and (gcd(x,y,z)=1) | Proved support refinement | Not yet used to eliminate an E1 or product-only case |
 
 
 ## Branch-specific mathematical claims
