@@ -526,3 +526,8 @@ Its four elliptic quotient points are explicit doubles with correlated halves, h
 ## M-27: second K4 and repeated pairwise-product quotient
 
 The genus-five pairwise elliptic halves give a second (K_4) on the four labels (B,E,G,D), with edge forms (B+E,B+G,B+D,E+G,E+D,G+D). Each quotient half's Kummer vector is the pairwise-product image of three forms, using the same rank-two (H)-matrix and diagonal kernel as the opposite-edge squareclass quotient. The two (K_4) structures are not identified: the first records gcd atoms on ({A,B,C,D}), the second records linear sums on ({B,E,G,D}). M-25 supplies the physical prime-to-T-index map; the missing edge is a valuation-incidence map from original gcd atoms/signed (Δ_i^±) to the six sum forms. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
+
+
+## M-28 second-layer incidence map
+
+The original physical gcd K4 and the genus-five sum K4 are now linked locally for odd `p|N` in the all-odd rank-two T branch. M-28 gives a finite atom-to-six-sum parity table and the rank-5 `9×6` map from sum classes to the three elliptic-half Kummer images. Its kernel is the common six-edge twist. The exceptional singleton-B support can contribute only through `E+G`; the other atom strata have at most one explicitly identified potentially odd sum coordinate. No full valuation lift or global obstruction is claimed.
