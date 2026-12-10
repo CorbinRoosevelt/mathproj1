@@ -153,3 +153,8 @@ nor does it show that the E1 norm is nonsquare. The Gaussian gcd channels are sq
 - Peschmann, arXiv:2605.00573, §4.5, especially Remarks 4.20 and Proposition 4.21: <https://arxiv.org/html/2605.00573>.
 
 The algebraic identities are proved above; the script is a regression check only. No universal E1 obstruction, sign selection, or perfect-cuboid nonexistence theorem is claimed.
+
+
+## M-42: the Gaussian channel is the signed torsion coordinate
+
+M-42 composes this channel factorization with M-35–M-37. The Gaussian channel indicator 1_{p|G_+} is precisely the torsion-sign bit and equals the sum of the two normalized orientation bits (E/B) and (F/C). The 5-adic involution changes this channel without changing the M-28/M-34 sum-parity fingerprint. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
