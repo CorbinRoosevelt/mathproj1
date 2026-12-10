@@ -125,9 +125,9 @@ Therefore
 \]
 In the output order (xy,xz,yz), this is the same \(3\times3\) pairwise-product matrix
 \[
-H_3=
+H_K=
 \begin{pmatrix}
-0&1&1\\1&0&1\\1&1&0
+1&1&0\\1&0&1\\0&1&1
 \end{pmatrix}
 \]
 that appears in the other elliptic halves. The O2 torsion-orientation matrix is a row permutation of this Kummer matrix.
