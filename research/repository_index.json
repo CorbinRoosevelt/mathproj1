@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cd5deabb1c478a960f2b5445511b502b3553fa7d",
-  "count": 226,
+  "snapshot_commit": "ceda873a2d328c5687be8ddc9ea472c1f8c67126",
+  "count": 228,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "08b2e2e03fd51eddd28cd6be7e59b0749ef54fcf",
-      "size_bytes": 23743,
+      "blob_sha": "a226e2125a9a7ad4e7f68ab5d6dc7f14b6d82218",
+      "size_bytes": 24378,
       "category": "structured_data"
     },
     {
@@ -203,8 +203,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "20aea26f30de21a8a1b4f46fe6d30ac3c6315121",
-      "size_bytes": 7801,
+      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
+      "size_bytes": 8251,
       "category": "research_note"
     },
     {
@@ -353,8 +353,8 @@
     },
     {
       "path": "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
-      "blob_sha": "86d89b6798bea791fe03f029e287910fc1d36d9d",
-      "size_bytes": 8473,
+      "blob_sha": "dbbf125216e240f3e9dda3e33dca459038c8daa8",
+      "size_bytes": 9041,
       "category": "research_note"
     },
     {
@@ -814,6 +814,18 @@
       "category": "research_note"
     },
     {
+      "path": "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
+      "blob_sha": "d5fe9ebf01bfb49e71d90620db6a9982c3614964",
+      "size_bytes": 5323,
+      "category": "research_note"
+    },
+    {
+      "path": "qa_gaussian_common_half_angle_twist_audit.py",
+      "blob_sha": "1fbfe03cd5a02f4706b28334d461f0fd2e04b1f5",
+      "size_bytes": 876,
+      "category": "computational_script"
+    },
+    {
       "path": "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
       "blob_sha": "78d047126e2dbb81a95d6874afcafc532653ce94",
       "size_bytes": 8673,
@@ -923,8 +935,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "feb068e8b2bba7104779beab46c05fc031d7d3c8",
-      "size_bytes": 34680,
+      "blob_sha": "51a85f367078286cc86d89d7b9f3b410af812096",
+      "size_bytes": 35175,
       "category": "research_note"
     },
     {
@@ -965,14 +977,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "d086aa82bc86ba0f9c8ab240da9455681eb4f2eb",
-      "size_bytes": 54727,
+      "blob_sha": "5feb59dc8d71a4d004d32fae7a82e369f18c5419",
+      "size_bytes": 55540,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "c9a3266f479b753b36ca28dce6aecd2884f92e0d",
-      "size_bytes": 92147,
+      "blob_sha": "8d376e08e04d4bd91303f4633ab3657b12a968fa",
+      "size_bytes": 94442,
       "category": "structured_data"
     },
     {
@@ -989,8 +1001,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6ce67801f64660c8ab76a07439fff2b715e3a98c",
-      "size_bytes": 44045,
+      "blob_sha": "c585dcd7c11c13fc79bf8a27256cb14cad72dae9",
+      "size_bytes": 44417,
       "category": "research_note"
     },
     {
@@ -1001,8 +1013,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "52fc671389eb1a97e1a40c3207c76e79699a06c4",
-      "size_bytes": 85940,
+      "blob_sha": "e79b839bfcd6da3061dc07971e5203f91e37d94e",
+      "size_bytes": 86624,
       "category": "research_note"
     },
     {
@@ -1337,8 +1349,8 @@
     },
     {
       "path": "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
-      "blob_sha": "0cfd2c734fe05f8588dcf277db40c9e90e8f5229",
-      "size_bytes": 6159,
+      "blob_sha": "2732b858eedc7cfe9e9aef541006dd62d7e013d1",
+      "size_bytes": 6549,
       "category": "research_note"
     },
     {
