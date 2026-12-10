@@ -100,3 +100,11 @@ The trimmed residual denominator has the clean form \(s^\sharp=\gcd(s,g_-)=\gcd(
 
 
 The split is sharper: \(g_+\mid r\) and \(g_-/\gcd(s,g_-)\mid r/g_+\). Thus the residual part of Peschmann's \(g_-\) after removing its overlap with s is forced into the remaining r-factor.
+
+
+The local allocation further identifies \(q_1=\gcd(r,d_{++})\) and \(d_{++}=\gcd(s,d_{++})\gcd(r,d_{++})\). Equivalently,
+\[
+g_-=\gcd(s,g_-)\gcd(r,g_-),\qquad
+\gcd(r,g)=g_+\gcd(r,g_-).
+\]
+These identities are in the corrected support-split note.
