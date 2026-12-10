@@ -147,3 +147,8 @@ N_{\rm odd}=N_1N_2N_3,\qquad \gcd(N_i,N_j)=1,\qquad
 N_1\mid A,\quad N_2\mid B,\quad N_3\mid C.
 \]
 The F2 decoder identifies the six-atom support; M-24 uses the valuation leader on \(u,v,e\), and M-25 fixes the diagonal atoms \(q_A,q_B,q_C\) and excludes D-only support. The parity matrix itself does not encode the valuation leader. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## M-28 5-adic crosslink
+
+If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the unique T-index from the unique 5-divisible physical atom. M-28 then gives the local parity vector of the six genus-five half-point sums in that atom stratum. The `v,e,q_B,q_C` cases may carry one parity bit determined by the minimum endpoint valuation; the other six-atom cases have even sum valuations. This does not yet contradict the E1 normalization signature.
