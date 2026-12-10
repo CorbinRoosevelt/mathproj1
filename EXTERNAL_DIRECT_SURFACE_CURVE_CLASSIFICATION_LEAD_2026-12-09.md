@@ -67,3 +67,35 @@ The external theorem is potentially more direct for the original rational cuboid
 5. Reproduce every appendix computation from the exact tagged repository, not merely the reported output. The paper says `run_all.sh` reproduces the checks in about 24 minutes.
 
 Until these audits are completed and the date/status issue is resolved, treat the result as a promising external claim, not as a theorem adopted into the project's proven-results ledger.
+
+
+## Provenance correction and independent local audit (2026-12-09)
+
+A second search pass found an identifier collision that must be recorded explicitly. The string `2612.00964` is a real arXiv identifier, but arXiv:2612.00964 is **Nathan Vander Werf, “Generators and relations for \\(O_n^\\circ(V)\\)”**, in quantum algebra—not Shuma Sato's cuboid paper. Therefore the cuboid PDF's filename `2612.00964v1` must not be represented as an arXiv identifier or cited as an arXiv preprint. Searches for the exact cuboid title and author returned the Hexagon-hosted PDF, but no independent arXiv record or other independent publication record was located in this pass. The PDF itself says “Shuma Sato” and “December 10, 2026”. Status remains **unverified, future-dated relative to the project date**. The GitHub repository named in the manuscript is a separate source artifact, not proof of authorship or publication.
+
+Primary provenance references:
+- Cuboid PDF: https://hexagonmath.org/pdf/2612.00964v1
+- The actual unrelated arXiv identifier: https://arxiv.org/abs/2612.00964
+- Tagged computational repository: https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0
+
+### Independent audit: Proposition 4.1 local inequality
+
+I re-derived the bookkeeping in Proposition 4.1 from the displayed local models. The global chain is internally consistent:
+
+1. Lemma 3.7 gives
+   \\(\\frac{1}{2\\pi}\\int\\nu^*\\omega=(K_S+E+\\tfrac12L)\\cdot C=3K_S\\cdot C=3N.\\)
+   Since the induced curve metric is (h=\\tfrac23\\nu^*\\omega), its area is (4\\pi N), so \\(\\frac1{2\\pi}\\int h=2N\\).
+2. The Gauss equation gives (K(h)\\leq-1), and the punctured-surface Gauss–Bonnet formula yields (2N\\leq2g-2+\\sum_q\\rho_q).
+3. At an interior ramification point, \\(\\rho_q=-k\\leq0\\). At (L\\setminus E), the orbifold coordinate (s^2=v) gives \\(\\rho_q=\\max(1-m,1-b_q/2)\\leq b_q/2\\), with equality only for (b_q=1). At (E\\setminus L), the cusp asymptotic gives \\(\\rho_q=1\\leq a_q\\), with equality only for (a_q=1). At (E\\cap L), the same cusp estimate gives \\(\\rho_q=1\\leq a_q+b_q/2\\), and this is strict because both local intersection multiplicities are positive.
+4. Summing the local upper bounds gives \\(\\sum_q\\rho_q\\leq(E+L/2)\\cdot C=2N\\), hence (g\\geq1). Equality for (g=1) forces all local bounds to be equalities, excludes (E\\cap L), forces transverse smooth branches at (E) and (L), and forces the second fundamental form to vanish away from the boundary.
+
+I found **no arithmetic or sign error** in this local-term summation on this pass. This is an internal derivation audit, not an independent proof of Lemma 3.7's global analytic extension, the ball-quotient uniformization, or the stabilizer hypotheses. In particular, the cusp metric asymptotics and the use of the toroidal compactification still depend on Theorem 1 and Lemma 3.7.
+
+The tagged repository README says `run_all.sh` reproduces finite-group, cusp, mirror, and geodesic consistency computations, and explicitly says the Appendix A.5 sweeps are consistency checks not used in the proofs. The repository has no `prop41/` computation directory; Proposition 4.1 is an analytic proof, not something certified by those scripts. The full `run_all.sh` suite has **not** been run in this audit.
+
+### Current verdict
+
+- The local Gauss–Bonnet inequality appears coherent after direct checking of its four local cases.
+- The main remaining proof risks are the global area identity/toroidal analysis, the explicit lattice uniformization, and the arithmetic/stabilizer classification used in Section 5.
+- The exact plane-arrangement counting in Proposition 5.3 remains internally consistent on the algebraic arithmetic already checked, but is downstream of those unverified geometric inputs.
+- Do not upgrade the theorem's status based on this audit. Even if the theorem is correct, its Vojta/Bombieri–Lang consequence is conditional finiteness, not nonexistence.
