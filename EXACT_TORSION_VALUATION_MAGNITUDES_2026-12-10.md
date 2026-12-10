@@ -153,3 +153,7 @@ The sign is now expressed by the normalized leading-unit ratio of the equal-valu
 ## Three-triangle star-code crosslink
 
 M-32 supplies the endpoint gaps/sums that feed the three matching normalizers. Composing those weights with M-76/M-78/M-82 yields the exact star code in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`: the selected torsion index determines one p-divisible normalized leg in each matching triangle, and the three legs share a physical vertex. This geometric encoding does not determine the sign of v_p(t_i), which remains the Gaussian-channel coordinate.
+
+## Weighted three-triangle star crosslink (M-83)
+
+M-32's torsion magnitudes now have a direct geometric companion across all three matching triangles. The unique sum-leg and repeated gap recover the endpoint valuations on every atom support. M-32 then distinguishes ordinary and diagonal supports by whether the selected torsion magnitude is the gap or the sum. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
