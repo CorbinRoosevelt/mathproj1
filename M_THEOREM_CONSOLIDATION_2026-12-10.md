@@ -50,6 +50,10 @@ The core discovery is that many lemmas are not independent arithmetic restrictio
 
 The F2 matrix results form the finite-dimensional observation/decoder layer over the physical atoms. The Gaussian triangle network is the geometric bridge from the physical lengths to the master-tuple E1 norm.
 
+### Crossed visibility synthesis (M-75–M-79 component composition)
+
+The separate physical, genus-five Kummer, and E1/Gaussian maps have now been composed in `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md`. The resulting table distinguishes Kummer-visible/E1-invisible states from E1-exclusive/Kummer-zero states, and splits the ordinary atoms u and v by prime support inside or outside the master gcd g. This is a crosslink among the consolidated theorem families, not an eighth independent theorem family. The qB/qC residual orientation and simultaneous three-Gaussian-representation compatibility remain open.
+
 ### M-75 — Physical atoms and master-tuple normalization
 
 For primitive Euler bricks, the six pairwise-coprime atoms (u,v,e,q_A,q_B,q_C) are exactly the six pairwise gcds of (A,B,C,D), with the four length-incidence relations. The master-tuple gcd splits and the strict 2-adic gap are compatible normalizations of this same physical data. The one-atom 5-divisibility law and its E1 pullback, the one-partial-coordinate product-only rule, and the odd-prime valuation-gap formula for (N=\operatorname{sf}(ABCD/2)) are additional support projections.
