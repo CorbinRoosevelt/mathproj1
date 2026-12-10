@@ -150,3 +150,8 @@ The F2 decoder identifies the six-atom support; M-24 uses the valuation leader o
 ## S3-equivariant M-22 audit (2026-12-10)
 
 The companion `s3_equivariant_atom_decoder_audit.py` transports the six M-22 rows under all six permutations of (A,B,C) (fixing (D)). All six matrices have rank six; the script exhaustively checks all 64 atom vectors for each permutation (384 cases). The minimal decoder therefore has a full (S_3)-orbit of valid bases, as suggested by Sharipov's multisymmetric treatment. This does not make the chosen coordinates canonical and does not add arithmetic constraints on realizable cuboids.
+
+
+## M-43 arithmetic filter on reconstructed atoms
+
+The six-observation decoder reconstructs the atom coordinates, while M-43 supplies an arithmetic admissibility filter on two of them: every odd prime in q_A or q_C must be 1 mod 4. This filter is independent of the F2 decoder and should be applied after atom support reconstruction; it does not impose the same restriction on e. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
