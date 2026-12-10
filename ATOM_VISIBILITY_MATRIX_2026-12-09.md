@@ -146,25 +146,25 @@ The matrix ranks and kernels are exact finite-dimensional calculations over (mat
 ## 7. E1 completion: one even-edge orientation kills the blind direction
 
 The master-tuple cross-gcd identities give the three E1 normalization gcds
-[
-h_A=gq_A,qquad h_B=gq_B,qquad h_C=gq_C,
-]
-with (q_Amid g) and (gcd(g,q_B)=gcd(g,q_C)=1). At the level of atom square classes, the ratios (h_i/g) record (q_i). In particular, either even-edge orientation (h_B/g=q_B) or (h_C/g=q_C) supplies one of the missing coordinates.
+\[
+h_A=gq_A,\qquad h_B=gq_B,\qquad h_C=gq_C,
+\]
+with \(q_A\mid g\) and \(\gcd(g,q_B)=\gcd(g,q_C)=1\). At the level of atom square classes, the ratios \(h_i/g\) record \(q_i\). In particular, either even-edge orientation \(h_B/g=q_B\) or \(h_C/g=q_C\) supplies one of the missing coordinates.
 
 Let
-[
-Q_B=(0,0,0,0,1,0),qquad Q_C=(0,0,0,0,0,1)
-]
+\[
+Q_B=(0,0,0,0,1,0),\qquad Q_C=(0,0,0,0,0,1)
+\]
 be the corresponding selector rows. Then
-[
-oxed{operatorname{rank}egin{pmatrix}M\\P\\Q_Bend{pmatrix}
-=operatorname{rank}egin{pmatrix}M\\P\\Q_Cend{pmatrix}=6.}
-]
-By contrast, adding only (Q_A=(0,0,0,1,0,0)) leaves rank 5, because (Q_A) annihilates ((0,0,1,0,1,1)). Thus the asymmetry already proved in the master tuple has an exact linear-algebra interpretation:
+\[
+\boxed{\operatorname{rank}\begin{pmatrix}M\\P\\Q_B\end{pmatrix}
+=\operatorname{rank}\begin{pmatrix}M\\P\\Q_C\end{pmatrix}=6.}
+\]
+By contrast, adding only \(Q_A=(0,0,0,1,0,0)\) leaves rank 5, because \(Q_A\) annihilates \((0,0,1,0,1,1)\). Thus the asymmetry already proved in the master tuple has an exact linear-algebra interpretation:
 
-- the odd-edge E1 orientation (q_A) does **not** see the residual class;
-- either even-edge E1 orientation (q_B) or (q_C) sees it and makes the six-atom formal square-class vector recoverable.
+- the odd-edge E1 orientation \(q_A\) does **not** see the residual class;
+- either even-edge E1 orientation \(q_B\) or \(q_C\) sees it and makes the six-atom formal square-class vector recoverable.
 
-This is stronger than merely observing that (q_Bq_C) occurs in the residual class. It says that one appropriately normalized even-edge E1 gcd is sufficient to complete the incidence system. The result is still only a support/square-class reconstruction: it does not show that the numerical E1 square condition is impossible or that the recovered class has a forbidden value.
+This is stronger than merely observing that \(q_Bq_C\) occurs in the residual class. It says that one appropriately normalized even-edge E1 gcd is sufficient to complete the incidence system. The result is still only a support/square-class reconstruction: it does not show that the numerical E1 square condition is impossible or that the recovered class has a forbidden value.
 
-A direct reconstruction is now available. The (P)-rows identify (u,v,q_A); one even-edge E1 ratio identifies (q_B) or (q_C); the physical length-incidence equations then recover the remaining atoms. Equivalently, the displayed augmented matrix has trivial kernel. This gives a precise target for any attempt to transfer the E1 arithmetic into the Kummer or modular coordinates.
+A direct reconstruction is now available. The \(P\)-rows identify \(u,v,q_A\); one even-edge E1 ratio identifies \(q_B\) or \(q_C\); the physical length-incidence equations then recover the remaining atoms. Equivalently, the displayed augmented matrix has trivial kernel. This gives a precise target for any attempt to transfer the E1 arithmetic into the Kummer or modular coordinates.
