@@ -561,3 +561,8 @@ The physical gcd-atom support, torsion valuation weight, and second sum-K4 Kumme
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## New K4 cut-space bridge from torsion indices
+
+The star-code note `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` adds a second prime-local K4 vector to the repository atlas. The original six-bit atom vector records the gcd edge supporting p; the new six-bit vector records the normalized leg positions occupied by p across the three primitive matching triangles. In the all-odd rank-two T branch, this second vector is always one of the four vertex-star cut vectors. Its span is the K4 cut space, orthogonal to the cycle space already present in the atom-graph analysis. This is a distinct encoding, not an identification of atom support with leg support.
