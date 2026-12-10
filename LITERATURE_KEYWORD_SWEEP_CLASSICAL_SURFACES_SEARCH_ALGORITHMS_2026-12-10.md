@@ -96,11 +96,55 @@ For odd degrees, the first three equations are parametrized by three Pythagorean
 
 ### MacLeod (2013), “Computation of perfect ‘almost-cuboids’”
 
-Source: *Glasnik Matematički* 48(1) (2013), 23–29; the journal page and abstract were inspected; the PDF endpoint was not accessible in this pass.
+Source: *Glasnik Matematički* 48(1) (2013), 23–29; the full six-page PDF was read.
 
-The paper concerns parallelepipeds with four rectangular faces and rational edges, face diagonals, and space diagonals. This is not a rectangular box: the parallelepiped geometry is different. The abstract and cited references identify elliptic curves and descent as tools, with Bremner, Leech, van Luijk, and Sawyer–Reiter among the references.
+The paper concerns parallelepipeds with four rectangular faces and rational edges, face diagonals, and space diagonals. This is not a rectangular box: the parallelepiped geometry is different. The full paper derives a quartic model birational to the elliptic curve V^2=U(U+a^2)(U+q^2), uses rank/descent to generate ten rational almost-cuboid examples, and records two explicit conjectures about the special torsion subfamily. It is about a non-rectangular parallelepiped (four rectangular faces), not the rectangular cuboid. Its conclusions cannot be transferred to the full perfect-cuboid problem.
 
 **Relevance:** adjacent geometry only. Do not import its conclusions as perfect-cuboid results.
+
+
+
+### Tim S. Roberts (2010), “Some constraints on the existence of a perfect cuboid”
+
+Source: *Australian Mathematical Society Gazette* 37 (2010), 29–31; [full issue PDF](https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf).
+
+For primitive perfect cuboids, Roberts proves that at least one edge is divisible by 7 and at least one edge is divisible by 19, using direct enumeration of quadratic residues in the four cuboid equations. He also proves that every prime factor of the space diagonal is (1\bmod4): apply the three derived right-triangle equations (a^2+d_{bc}^2=d_s^2), etc.; a prime (3\bmod4) dividing the hypotenuse forces a common divisor of all three edges. This last result is also independently proved by Korec (1992), by a different local/Gaussian route.
+
+**Relevance:** direct prior art for small-prime divisibility of edges and the split-prime support of the space diagonal. It does not prove the repository's atom-specific valuation assignments. Any M-family statement about prime divisors of the body diagonal or edge divisibility by 7/19 must cite Roberts/Korec.
+
+### W. J. A. Colman (1988), “Some Observations on the Classical Cuboid and Its Parametric Solutions”
+
+Source: *Fibonacci Quarterly* 26(4) (1988), 338–343; [full PDF](https://www.fq.math.ca/Scanned/26-4/colman.pdf).
+
+Colman studies the classical Euler-brick system of three pairwise Pythagorean equations. A four-parameter construction reduces the final edge square condition to a quartic equation
+(w^4+2Aw^3+2w^2-2Aw+1=t^2), where (A=D+D^{-1}). Starting from a known rational solution, a quadratic-square ansatz produces a rational transformation generating further solutions. Iterating gives infinitely many two-parameter families of increasing degree and complexity. The paper also constructs further families from an elliptic curve in a parameter (m), with rational points propagated by an involution.
+
+**Relevance:** prior art for iterated Euler-brick parametrizations and the fact that distinct generated formulas need not be independent. This is relevant context for master-tuple and parameterization claims, but Colman does not give the complete primitive Euler-brick master tuple proved in the 2026 Peschmann/Cipollini papers, nor the six physical gcd-atom crosswalk.
+
+### Spohn (1974) and Chein (1977), derived-cuboid families
+
+Sources: Spohn, *Canadian Mathematical Bulletin* 17(4) (1974), 575–577, [DOI](https://doi.org/10.4153/CMB-1974-102-6); Chein, *Canadian Mathematical Bulletin* 20(4) (1977), 509–510, [DOI](https://doi.org/10.4153/CMB-1977-076-8).
+
+Spohn studies the Eulerian family (x=a(4b^2-c^2), y=b(4a^2-c^2), z=4abc), with ((a,b,c)) a primitive Pythagorean triple, and its derived cuboid obtained by multiplying pairwise coordinates and reducing. He factors the derived body-diagonal square into four quartic factors (F_1F_2F_3F_4), proves several pairwise gcd relations, and leaves a possible exceptional generator-divisibility case involving 705180. Chein proves that the derived Eulerian triple is never perfect, closing that exceptional case for this particular family. Lagrange (1979) gives a broader French-language derived-cuboid treatment.
+
+**Relevance:** these are family-specific nonexistence results and detailed gcd/factorization precedents. They are not a global nonexistence theorem. Their gcd arguments should be checked before asserting novelty for any generic derived-triangle or pairwise-factor gcd pattern.
+
+### Sharipov (2015), “Asymptotic approach to the perfect cuboid problem”
+
+Source: *Ufa Mathematical Journal* 7(3) (2015), 95–107; [MathNet record and PDF links](https://www.mathnet.ru/eng/ufa292).
+
+The abstract states that the perfect-cuboid equations can be reduced to high-degree characteristic Diophantine equations with inequalities; the paper applies asymptotic methods to one such characteristic equation under the “second cuboid conjecture,” shrinking its integer parameter domain to improve a computer search. The record identifies the original paper language as Russian and provides an English-version PDF. The detailed PDF was not fully audited in this pass.
+
+**Relevance:** a search-reduction method with a conditional/conjectural setup; do not treat it as a proof of unrestricted nonexistence or as a result on the repository's master-tuple fibers.
+
+### Dragan (2014), “Notes on a Particular Class of Perfect Cuboids”
+
+Source: *WSEAS Transactions on Mathematics* 13 (2014), 811–819; [journal record](https://wseas.com/journals/articles.php?id=4926).
+
+The abstract concerns the subclass with exactly two even edges, using Euclidean parametrizations of the face Pythagorean triples and a computerized algebraic solver. It explicitly notes the generating parameter pairs are not assumed coprime, so the resulting triangles need not be primitive, and says further generalization is needed to cover a broader class. Only the abstract/metadata was inspected here; no theorem-level result is imported.
+
+**Relevance:** weak, restricted-class lead only. It does not establish a general perfect-cuboid constraint and should not be used as a priority obstacle without a full proof audit.
+
 
 ## Bibliographic leads not fully read in this pass
 
