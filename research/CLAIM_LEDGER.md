@@ -415,3 +415,8 @@ CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md proves that, for every o
 ### M-86 — weighted-star to Euclid-factor incidence
 
 For odd p|N in the all-odd rank-two Kummer-T branch, M-83 gives exactly one p-divisible leg in each matching triangle, and M-25 identifies the unique selected t_i triangle. M-86 resolves the p-divisible leg into its exact Euclid factor: on triangles 1,2, selected t_i has p in m_i-n_i for positive valuation and m_i+n_i for negative valuation; a unit t_j has p in n_j for residue +1 and m_j for residue -1. On triangle 3, selected t_3 has p in n_3 or m_3 according to positive/negative valuation; a unit t_3 has p in m_3-n_3 or m_3+n_3 according to residue +1/-1. Thus the full local leg-to-factor incidence is known. This is a local compatibility dictionary, not global simultaneous realizability. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md and weighted_star_euclid_factor_incidence_audit.py.
+
+
+### M-87 — q_A Gaussian common half-angle twist
+
+For odd p|q_A∩N in the all-odd rank-two T branch, let epsilon_EB=E/B and epsilon_FC=F/C as p-adic unit signs, and let r_2,r_3 be the residues of the two unit half-angle parameters t_2,t_3. The local sign law gives r_2 r_3=rho_1=epsilon_EB epsilon_FC. Hence there is a unique common twist tau_p with r_2=tau_p epsilon_EB and r_3=tau_p epsilon_FC. In F2 this is the rank-two map (g_2,g_3,tau)->(g_2+tau,g_3+tau), with common-flip kernel <111>. M-86 then identifies the exact Euclid factors in triangles 2 and 3. The signed Gaussian channel fixes the product, while tau_p determines which triangle is the compensator. No cross-prime law for tau_p is known. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md and qa_gaussian_common_half_angle_twist_audit.py.
