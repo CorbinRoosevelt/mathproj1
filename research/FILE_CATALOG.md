@@ -219,3 +219,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - New source records in `research/sources.json`: Uludağ (2004), Holzapfel (2004), Holzapfel–Petkova (2013), Bakker–Tsimerman (2018), Kani (2014 conference abstract), KNS (1989), Stover (2011), and the Sato computational companion repository. Holzapfel 2004's binary-octahedral quotient claim is flagged against the later Z/2×S4 computations. Primary-source status and reproduction limits are recorded per source.
 - `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — corrected Sato 92/140 count reconciliation and added the modular/Beauville literature cluster.
 - `picard_lattice_volume_crosscheck.py` — exact-integer audit of the Hermitian-form change of basis and the Stover/Sato Euler-characteristic identity; supports conditional claim M-33 only.
+
+- `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` — M-34 combined prime-local table linking physical atom, torsion index/magnitude, second-K4 sum edge, and genus-five quotient faces.
+- `unified_prime_fingerprint_audit.py` — exact (mathbb F_2) audit of the M-34 support permutation, face incidence, common-twist kernel, and all six one-edge states.
