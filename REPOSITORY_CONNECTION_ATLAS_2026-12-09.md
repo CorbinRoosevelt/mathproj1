@@ -1,0 +1,363 @@
+# Repository connection atlas and cross-program research agenda
+
+**Snapshot reviewed:** `research/internet-update-2026-12-09`, commit `f106b84c835bb51a1c5285ddf9020c8cd764a3ba`  
+**Purpose:** connect the repository's mathematical data, claims, scripts, literature and proof dependencies. This is a synthesis and question-generation document, not a new proof of perfect-cuboid nonexistence.
+
+## 1. Scope and evidence discipline
+
+The indexed snapshot contains 119 tracked files: 76 research notes, 28 computational scripts, 11 structured-data files, 3 transcript/legacy files, and 1 governance file. The machine-readable registries contain 87 unique source records and 57 claims. The claim statuses include 24 hand proofs in scope, 5 externally reported theorems, 4 externally inspected formalizations not built locally, 4 identified proof gaps, and several conditional, conjectural, computational, bounded, withdrawn, or unverified claims.
+
+The inventory and the claim registry were parsed and cross-checked:
+- all 57 claims' listed `source_files` exist in the 119-entry repository index;
+- all 87 source IDs are unique;
+- the index's 119-entry count agrees with its actual entry list;
+- the index's recorded snapshot commit is `f88e479d48035e14ebeee34ff7751126247f38e1`, while the branch head inspected is `f106b84c835bb51a1c5285ddf9020c8cd764a3ba`. The latter commit finalized updates to the index and selected metadata files; do not mistake the index's snapshot marker for the branch head.
+
+A metadata drift was found: the literature-update paragraph in `research/STATUS.md` says the source registry has 44 records, whereas `research/sources.json`, `research/FILE_CATALOG.md`, and the parsed registry all show 87. The 44-record statement is stale and should be corrected. The global status remains open.
+
+Evidence rules for this atlas:
+1. An identity proved in a note is not promoted merely because several scripts reproduce it.
+2. A bounded computation is not a universal theorem.
+3. External Lean source inspection is not a local kernel-checked result.
+4. A conditional abc/Vojta consequence remains conditional.
+5. Different geometric models (full box surface, K3 quotient, product-only K3 double cover, semi-perfect surfaces) are not interchangeable without explicit maps and hypotheses.
+6. The derived-cuboid operation is classical prior art; only precise new gcd, valuation, or square-class refinements can be claimed as new.
+
+## 2. The common arithmetic substrate: six gcd atoms
+
+For a primitive cuboid with odd edge (A), even edges (B,C), face diagonals (E,F,G), and space diagonal (D), set
+[
+u=gcd(A,C),quad v=gcd(A,B),quad e=gcd(B,C),
+]
+[
+q_A=gcd(A,G),quad q_B=gcd(B,F),quad q_C=gcd(C,E).
+]
+The repository proves that these six integers are pairwise coprime. The incidence pattern is
+
+| Length | Gcd atoms forced to divide it |
+|---|---|
+| (A) | (u,v,q_A) |
+| (B) | (v,e,q_B) |
+| (C) | (u,e,q_C) |
+| (D) | (q_A,q_B,q_C) |
+
+Equivalently,
+[
+uvq_Amid A,quad veq_Bmid B,quad ueq_Cmid C,quad q_Aq_Bq_Cmid D.
+]
+Every prime in any (q)-atom is (1mod4). Pairwise coprimality makes the six atoms a disjoint prime-support decomposition, not just six unrelated gcds.
+
+### 2.1 The derived-triangle gcds are the complementary four-atom characters
+
+The three derived right triangles are
+[
+(AD,BC,EF),quad (BD,AC,EG),quad (CD,AB,FG).
+]
+Their leg-pair gcds are
+[
+K_A=uvq_Bq_C,quad K_B=veq_Aq_C,quad K_C=ueq_Aq_B.
+]
+Thus each (K_i) is a four-atom character, complementary to the edge/diagonal incidence in a very specific way.
+
+In the square-class group ( mathbb Q^*/mathbb Q^{*2}), write (k_i=[K_i]). Then
+[
+k_A+k_B+k_C=0
+]
+in additive (mathbb F_2)-notation, since every one of the six atoms occurs exactly twice in (K_AK_BK_C). The three classes are pairwise distinct and nonzero under the externally source-inspected yachi/Beauville results; hence they are exactly the three nonzero elements of a two-dimensional (mathbb F_2)-subspace. This is the precise algebraic meaning of the “three-character” pattern in the repository.
+
+The quarter-character theorem further allocates which derived triangle's gcd class is a square versus twice a square according to the 2-adic ordering of the even edges. This connects a global (mathbb F_2) character relation to a local 2-adic orientation. The arithmetic identity is recorded in `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md`; the quarter-character input is external source inspection, not a locally rebuilt Lean theorem.
+
+### 2.2 The half-angle product is the same invariant viewed through elliptic curves
+
+The three derived triangles have common area (ABCD/2). Their half-angle parameters (t_1,t_2,t_3) satisfy
+[
+Neta_i^2=t_i(1-t_i^2),qquad
+t_1t_2+t_1t_3+t_2t_3=1,
+]
+and the repository proves
+[
+[t_1t_2t_3]=[ABCD/2]=[N].
+]
+This square-class identity is the bridge from the six-atom arithmetic to Asiryan's congruent-number invariant. It immediately clarifies one Kummer branch: the all-three-odd O-target product-square condition forces (N=1), which is then excluded by rank zero of (E_1:y^2=x^3-x). The all-three-odd T-target product condition is automatic and therefore cannot be advertised as an obstruction.
+
+The key connection is not merely that “cuboids give three congruent-number points.” It is that the product of the three positive half-angle coordinates has a *known square class*, fixed by the physical volume/diagonal invariant. Any future Kummer argument should normalize every subset-product condition using this identity before doing a parity case split.
+
+### 2.3 The cross-gcd trident is the master-tuple realization of the same six atoms
+
+In the Peschmann master tuple,
+[
+U_1=a^2-b^2, V_1=2ab, W_1=a^2+b^2,
+]
+[
+U_2=m_0^2-n^2, V_2=2m_0n, W_2=m_0^2+n^2,
+]
+[
+g=gcd(U_1,U_2),quad A=guv,quad B=vV_1,quad C=uV_2.
+]
+The three E1 normalization gcds are
+[
+gq_A,quad gq_B,quad gq_C.
+]
+Since the (q)'s are pairwise coprime, every pair of these three normalization gcds has gcd exactly (g). Further,
+[
+q_Amid g,qquad gcd(q_B,g)=gcd(q_C,g)=1.
+]
+The first orientation is internal to the master gcd; the other two are external cross-factors. This asymmetry is a useful invariant to track when comparing the three E1 equations.
+
+The separate master-tuple factorization
+[
+g_0=delta c,quad
+delta=gcd(U_1,U_2),quad c=gcd(W_1,V_2)
+]
+has (gcd(delta,c)=1) and every prime dividing (c) is (1mod4). It gives an explicit Gaussian-split component of the E1 normalization. The open issue is to connect (c) to the signed gcd factors and the physical (q_A,q_B,q_C) orientation strongly enough to force an impossible square or valuation.
+
+### 2.4 Product-only variables are a valuation shadow of the same incidence matrix
+
+Set (x=E-B, y=F-C, z=D-G), with complements (ar x=E+B,ar y=F+C,ar z=D+G). Then
+[
+xar x=yar y=zar z=A^2,
+]
+and
+[
+gcd(x,ar x)=v,quad
+gcd(y,ar y)=u,quad
+gcd(z,ar z)=q_A.
+]
+Because (u,v,q_A) are pairwise coprime, for every prime (pmid A), at most one of (v_p(x),v_p(y),v_p(z)) is strictly between (0) and (2v_p(A)). The atom carrying the prime identifies which coordinate can be partial: (v) for (x), (u) for (y), and (q_A) for (z).
+
+The six signed master gcd factors (d_{++},d_{--},d_{+-},d_{-+}) refine this further. In particular (q_A) is coprime to (d_{--}), because that signed class would force the prime into both (x) and (y), contradicting (gcd(x,y,z)=1). Thus a (q_A)-prime can only occupy (d_{++},d_{+-},d_{-+}), with the (z)-coordinate the unique possible partial coordinate. This is a concrete three-way bridge among physical gcds, master-tuple signs, and product-only valuations.
+
+## 3. The key cross-program dependency graph
+
+The following graph records the actual implication structure. A solid arrow means the target follows if the source theorem and its hypotheses are established; a dotted/open arrow is a research gap.
+
+```mermaid
+flowchart TD
+  A[Primitive perfect cuboid] --> B[Primitive Euler brick]
+  B --> C[Peschmann master tuple]
+  C --> D[Master square condition]
+  D --> E[Additional space-diagonal square condition]
+  E --> F[E1 primitive pair has square sum]
+  G[Universal E1 blocker] -. would contradict .-> F
+  C --> H[Six gcd atoms and signed gcd split]
+  H --> I[Three E1 normalization gcds g q_A, g q_B, g q_C]
+  H --> J[Product-only one-partial-coordinate rule]
+  H --> K[Three derived-triangle Kummer characters]
+  K --> L[Half-angle product square class = N]
+  L --> M[Rank-two Kummer branches]
+  J --> N[Corrected h_1,h_0,s_0 normalization]
+  N --> O[ABC radical inequalities]
+  O -. missing radical bounds .-> P[Potential contradiction]
+  Q[Full box surface] --> R[K3 quotient / Picard-Galois data]
+  R -. explicit arithmetic map missing .-> J
+  S[Sharipov degree-12 polynomial] --> T[Q_2 factorization and linear-root sieve]
+  T -. arithmetic bridge missing .-> C
+```
+
+Important distinctions:
+- The master-tuple E1 route is a direct global route, conditional only on proving its universal blocker after the external parametrization theorem.
+- The product-only route is an independent exhaustive normal form, but the converse's no-bad-prime condition must remain attached.
+- Asiryan's fixed-(N) finiteness theorem is not a rank-two-only theorem. The Kummer parity table is rank-exactly-two; rank three is a separate unresolved branch.
+- The Sharipov polynomial route targets a rational root, not full irreducibility. The local root sieve has positive CRT survivor density, so finitely many local tests alone cannot finish it.
+- The K3/Vojta route currently yields conditional non-density, not nonexistence; all relevant low-genus curves have not been classified.
+
+## 4. Prime-local information that should be fused
+
+### 4.1 The prime 5 is an orientation label, not just a divisibility fact
+
+The repository's exact mod-5 lemma says
+[
+5mid Diff 5mid q_A	ext{ or }5mid q_B	ext{ or }5mid q_C.
+]
+Since the (q)'s are pairwise coprime, the orientation is unique. The six atoms plus the known Euler-brick theorem that some segment length is divisible by 5 imply exactly one of the six atoms contains 5. Consequently the three E1 normalization gcds have only the support patterns
+[
+000,quad010,quad001,quad111
+]
+in the recorded ordering. Plick's modulo-125 result imposes a stronger seven-length valuation distribution, and the local census confirms the stated alternatives for 2,113 admissible squared-edge triples modulo 125.
+
+New question: can the (5^4)-divisibility of the product of all seven lengths, combined with the unique atom location and the E1 gcd valuations, force a restriction on the *exponents* in the signed factors (d_{pmpm}), rather than merely on which orientation contains 5? The current four support patterns are only zero/nonzero data. An exponent-level refinement could interact with the 15 remaining (p^2q) body-diagonal orbits.
+
+### 4.2 The (1mod4) support and the (1mod3) support may form a useful local intersection
+
+Every (q_A,q_B,q_C) prime and every prime in the master cross-factor (c) is (1mod4). Separately, a prime dividing (gcd(s_0,t)) in the corrected product-only normalization must be (1mod3), and must satisfy ((-k/p)=1). A prime in both kinds of support is therefore (1mod12) (for odd primes).
+
+New question: is there a proved containment of any nontrivial part of (gcd(s_0,t)) in (q_Aq_Bq_Cc), or do these supports remain disjoint in the actual cuboid configuration? If a containment exists, the (1mod12) restriction may be useful. Do not infer this containment from the existing notes; it is precisely the missing statement to investigate.
+
+### 4.3 The 2-adic orientation should be treated as a global label in every model
+
+The odd edge is unique, the two even edges have unequal 2-adic valuations, and the quarter-character theorem assigns the square/twice-square status of the derived-triangle gcd classes according to which even edge has the larger valuation. The M-13 half-angle product identity fixes the total square class. The rank-two Kummer table then allocates prime valuations among the three parameters.
+
+New question: can the three-way quarter-character orientation be translated into an explicit parity condition on the three Kummer coordinates (eta_i) or on their denominator square classes? A successful translation could remove redundant parity cases or expose a rank-two contradiction. It must be derived, not inferred from matching labels.
+
+## 5. Crosswalk to other independent programs
+
+### 5.1 Sharipov polynomial and Peschmann master tuple
+
+Sharipov's third polynomial gives an equivalent rational-root problem in positive coprime parameters ((a,b,u)); its even degree-12 polynomial is monic, so a rational root is an integer. The repository's modular linear-root sieve gives necessary local residue conditions and a positive, very small CRT survivor density. Peschmann's master tuple instead expresses the primitive Euler brick through two Euclid triples and asks for two simultaneous square conditions.
+
+Questions:
+1. Can the Sharipov ((a,b,u,t)) be expressed rationally in terms of ((a,b,m_0,n)), or vice versa, on the common dense open locus?
+2. If not birational, is there a finite correspondence or common invariant (e.g. a ratio of edge products, a discriminant, or a square class)?
+3. Does the Sharipov linear-root condition imply a local condition on (q_A,q_B,q_C), the master gcd (g), or the cross-factor (c)?
+4. Can the finite local sieve be strengthened using the *cuboid-specific* gcd incidence data, rather than more primes alone? This is the plausible way around the positive CRT survivor density.
+
+Do not claim a map exists until explicit formulae and inverse/hypothesis checks are written.
+
+### 5.2 Full box surface, theta parametrization, K3 quotient, and product-only K3
+
+The full rational box surface records all seven lengths (three edges, three face diagonals, space diagonal). Stoll–Testa determine its Picard group/Galois action and classify integral curves of degree at most six. Freitag–Salvati Manni give a theta-function parametrization of the box variety. The repository's product-only K3 is a double cover of a plane branched over six lines; the conditional Vojta construction is a further double cover of that K3-related model.
+
+These are not the same surface. The important missing bridge is an explicit rational map from the full box surface (or its theta model) to the product-only ((x,y,z,kappa)) model, including:
+- exceptional divisors and boundary components;
+- degree and generic fibre;
+- behaviour at the 48 singular points of the full box surface;
+- action of the relevant automorphism and Galois groups;
+- images/preimages of the six split lines and rational pencils already studied;
+- whether the map preserves the positive real cuboid region.
+
+Questions:
+1. Does the pairwise-difference map ((E-B,F-C,D-G)) extend to a morphism after resolving the full box surface?
+2. Which Picard classes map to the six branch lines of the product-only K3?
+3. Can Stoll–Testa's low-degree curve classification exclude any of the Vojta exceptional curves after pullback/pushforward?
+4. Does the theta parametrization make the master-tuple square conditions into modular forms or theta constants with a usable vanishing theorem?
+
+This is a high-value bridge because it could turn the repository's limited line-pencil analysis into a curve classification inherited from a surface with known Picard data.
+
+### 5.3 Fixed-(N) finiteness, rank obstruction, and the half-angle product identity
+
+Asiryan's fixed-(N) theorem gives finitely many similarity classes for each squarefree (N), with a rank-dependent quantitative bound; the separate rank theorem forces the three cuboid points to generate rank at least two. The half-angle identity ([t_1t_2t_3]=[N]) refines the Kummer bookkeeping but does not bound (N).
+
+Questions:
+1. Can the six-atom character subspace force (N) into a restricted family of square classes or congruence classes?
+2. Can the three points' rank-two subgroup be shown to have a special saturation index or height pairing forced by the common-area identity?
+3. Can the compatibility surface's positive region yield a lower bound on canonical height that conflicts with the quantitative Mordell–Lang upper bound for some (N)?
+4. Does the density-zero theorem combine with an independent lower bound on the number of candidate (N)'s to prove an effective finite range? At present no such lower bound is in the repository.
+
+Do not confuse density zero with emptiness, or fixed-(N) finiteness with global finiteness.
+
+### 5.4 abc/Vojta and the corrected support split
+
+The corrected normalization is
+[
+m=h_1h_0r^2,quad kappa=h_1h_0k,quad
+S=(r^2-k)h_1^2s_0^2,quad h_0^2(r^2+k)=s_0^2Q,
+]
+with (h_0=gcd(x,y)gcd(x,z)gcd(y,z)), (gcd(h_0,s_0)=1), and (t=(r^2+k)/s_0^2). It gives (gcd(t,m)=gcd(t,r)=gcd(t,k)=gcd(t,r^2-k)=1), (tequiv1mod8), and the conditional abc triples already recorded.
+
+The one-partial-coordinate theorem suggests a more precise radical decomposition than the current global (operatorname{rad}(m)) bounds: partition primes into one-coordinate and two-coordinate supports, then distinguish the unique partial coordinate. The three pairwise gcds in (h_0) are pairwise coprime, so their radicals are disjoint.
+
+Questions:
+1. Can the radical of (m), (r^2-k), or (r^2+k) be expressed as a disjoint product of atom-labelled pieces with controlled exponents?
+2. Can the abc triples be chosen separately on the three coordinate supports, giving a product of inequalities rather than one coarse inequality?
+3. Does the exact (q_0mid z s_0) correction imply a useful radical bound after taking squarefree parts?
+4. Which exceptional curves from the Vojta step can be shown to avoid the positive real region, not merely to be finite in number?
+
+All uses of abc and Vojta remain conditional. No uniform number-field abc or effective Vojta statement is assumed.
+
+### 5.5 Common-hypotenuse (p^2q) orbits and the 5-adic trident
+
+The existing exact discriminant argument closes seven of the 22 externally listed conjugation orbits and leaves 15. The unique 5-atom orientation is a natural additional invariant on this finite frontier.
+
+Question: for each of the 15 representatives, does the associated physical orientation force a 5-adic signature incompatible with Plick's modulo-125 alternatives or with the E1 normalization gcds? This should be a small exact table, not a fresh broad search. First verify that the orbit parametrization retains enough information to identify (q_A,q_B,q_C); if it forgets orientation, refine the orbit action accordingly.
+
+### 5.6 Derived-cuboid prior art and exact novelty boundary
+
+The pairwise-product transform ((A,B,C)mapsto(BC,CA,AB)) and the derived Eulerian-cuboid literature are classical. The repository's possible new contribution is not that transform. The defensible new content lies in:
+- exact pairwise-coprime six-atom decomposition;
+- three E1 normalization gcds with common gcd exactly (g);
+- the one-partial-coordinate theorem and its signed-gcd refinement;
+- the derived-triangle four-atom character formulas;
+- the total half-angle product square class ([N]);
+- the exact 5-adic support signatures.
+
+Each should be stated with its hypotheses and proof status, and novelty claims should be checked against Spohn, Chein, Lagrange, Leech, Paulsen–West, Asiryan, and Stoll–Testa.
+
+## 6. New research questions generated by the combined data
+
+The following are deliberately exploratory. They are questions, not claims of novelty or results.
+
+### Q1. Is there a finite-state local automaton for each prime?
+
+For each prime (p), record:
+- its six-atom location (at most one atom, by pairwise coprimality);
+- its four signed-gcd location;
+- its E1 normalization pattern;
+- its valuations in (x,y,z,ar x,ar y,ar z);
+- its valuations in (m,kappa,h_0,h_1,s_0,t);
+- its derived-triangle Kummer character;
+- its local residue class modulo 8, 12, 16, 5, 25, or 125 when relevant.
+
+The existing notes give many pairwise projections of this state. The new task is to enumerate the *joint* state space symbolically and identify forbidden combinations. A finite-state classification may expose an inconsistency invisible in any single projection. Start with (p=2,3,5), then split primes (pequiv1mod4), inert primes (pequiv3mod4), and primes (pmidgcd(s_0,t)).
+
+### Q2. Is the six-atom incidence matrix a complete invariant of the square-class part?
+
+The (4	imes6) edge/diagonal incidence matrix and the (3	imes6) derived-triangle character matrix are both over (mathbb F_2). Compute their ranks, kernels, row spaces, and orthogonal complements. Determine exactly which square-class relations are forced by geometry alone and which require the quarter-character theorem, positivity, or the master tuple. This prevents accidental use of a relation that is only true after importing an external theorem.
+
+### Q3. Can the E1 three-orientation system be reduced to two independent equations plus a norm condition?
+
+The three normalization gcds share exactly (g), while (q_Amid g) and (q_B,q_Cperp g). The three physical E1 right triangles are coupled by the same (A,B,C,D). Seek an exact relation among their primitive legs after removing (g) and the (q_i). The target is a two-equation system whose third equation follows from a norm identity—or, alternatively, a proof that no such reduction is possible.
+
+### Q4. Does the (1mod4) support admit a Gaussian ideal factorization compatible across all three orientations?
+
+Each (q_i)-prime splits in (mathbb Z[i]). The same prime is represented by a ratio of the other two edges modulo (p), but the three ratios are cyclically coupled by (B^2+C^2=G^2), (A^2+C^2=F^2), (A^2+B^2=E^2). Can these three Gaussian factorizations be multiplied to give a unit or norm equation whose only solutions violate positivity or primitivity? The master cross-factor (c) is a natural first test.
+
+### Q5. Can the prime 5 be upgraded from an orientation marker to a descent prime?
+
+Plick gives a valuation budget across seven lengths; the trident gives a unique atom. Ask whether the unique 5-atom must be in a particular one of the four signed gcd classes, or whether each class forces a different residue of the Euclid parameters modulo (5^k). A descent would require showing that every admissible case forces a strictly stronger 5-adic divisibility on a smaller parameter tuple.
+
+### Q6. Is there a universal height inequality from the product-only (tequiv1mod8) condition?
+
+The corrected normalization gives (t=U^2+V^2-W^2), (gcd(t,UVW)=1), and (tequiv1mod8). The shared-prime condition (pmidgcd(s_0,t)Rightarrow pequiv1mod3) adds a split-prime filter. Can the simultaneous conditions force a lower bound on the radical of (t) relative to (U,V,W), suitable for abc? Avoid assuming that (s_0) is coprime to (m); that stronger claim is withdrawn.
+
+### Q7. Can the rank-three case be attacked using the three nonzero Beauville characters?
+
+The current Kummer method only treats generated rank two. The three character classes span a two-dimensional (mathbb F_2)-space, independent of Mordell–Weil rank. Can they define a canonical 2-descent pairing or a subgroup of the Kummer image whose dimension bounds the rank-three configuration? The aim is not to force rank exactly two, but to derive an obstruction valid when the three points generate rank three.
+
+### Q8. Does the full box surface's Picard lattice control the product-only K3 branch arrangement?
+
+Use Stoll–Testa's Picard/Galois data and Freitag–Salvati Manni's theta parametrization to identify the images of the six branch lines and the coordinate-node pencils. A lattice calculation might show that every rational low-genus curve meeting the positive region belongs to a finite automorphism orbit. That would be a major step toward making the Vojta exceptional set explicit.
+
+### Q9. Can the Sharipov local-root sieve be conditioned on six-atom support?
+
+The modular sieve currently treats arbitrary parameter residues. A perfect cuboid parameter tuple is not arbitrary: it satisfies coprimality, parity, two Pythagorean parametrizations, and the six-atom incidence restrictions. Build the joint local density on the constrained parameter variety, not on all (mathbb F_p^3). It may happen that a prime has a nonempty root-allowing set in the ambient parameter space but an empty intersection with the cuboid locus.
+
+### Q10. Is there a canonical common quotient of the master-tuple, product-only, and theta parametrizations?
+
+Instead of trying to find direct inverse formulae, search for a common invariant variety: perhaps the moduli of the three pairwise right triangles with shared area, together with their square-class character. Construct maps from each parameter space to this moduli object and compare fibres. This could reveal that apparently separate reductions are different covers of one lower-dimensional arithmetic surface.
+
+## 7. Priority order for actual work
+
+1. **Build the prime-local joint-state table** for (p=2,3,5), then symbolic odd-prime classes. This is the fastest path to finding a genuine contradiction or a clean proof of compatibility.
+2. **Compute the (mathbb F_2) linear algebra** of the incidence and character matrices, then add only the extra relations supplied by quarter-character and M-13. This will clarify exactly what is geometry versus imported arithmetic.
+3. **Crosswalk the 15 (p^2q) orbits with the unique 5-atom orientation**; the search frontier is already finite.
+4. **Find an explicit map from the full box surface/theta model to product-only coordinates** and track Picard classes and branch curves.
+5. **Attempt the constrained local density for Sharipov's polynomial** using the cuboid-specific parameter equations.
+6. **Translate the three quarter-character orientations into Kummer denominator parity**, then reopen the rank-two cases and separately formulate a rank-three descent.
+7. **Refine abc radicals by the one-partial-coordinate support decomposition**; do not spend effort on a global inequality before proving the necessary support partition.
+
+## 8. Immediate repository corrections and safeguards
+
+- Correct the stale 44-source count in `research/STATUS.md` to 87.
+- Keep `research/repository_index.json` as an exact tracked-file inventory; update its entry count, hashes, sizes, and snapshot marker whenever the indexed files change.
+- Add no claim to `research/claims.json` merely for an exploratory question. Add a claim only when it has a precise truth value, scope, evidence, dependencies, and gap.
+- Keep all new hypotheses and possible discoveries in this atlas until a proof note exists.
+- Retain the correction warning in `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`: the old `smid g), (gcd(s,m)=1), (q_0^2mid z), and ((g/s)^2mid m) claims are withdrawn. Use only the corrected (sigma,s_0) statements.
+- Never merge the research branch into `main` without explicit authorization.
+
+## 9. Sources anchoring the crosswalk
+
+Core primary and method references already registered in `research/sources.json`:
+- Spohn (1974), Chein (1977), Lagrange (1979), Leech (1981): derived-cuboid prior art.
+- Paulsen–West (2022): common-area derived triangles and congruent-number elliptic curves.
+- Peschmann (2026): standard master tuple, genus-three quartic reductions, E1 conjecture, bounded fibers.
+- Cipollini (2026): remaining bounded master-tuple fibers; the p-adic tail package still needs independent audit.
+- Asiryan (2026): rank-at-least-two theorem and fixed-(N) finiteness/zero-density results.
+- Stoll–Testa (2026): full box surface Picard/Galois structure and low-degree integral curves.
+- Freitag–Salvati Manni (2016): theta-function parametrization of the box variety.
+- Top–Yui (2008): congruent-number/cuboid survey and historical geometric crosswalk.
+- Sharipov (2011): degree-12 polynomial equivalence.
+- Plick: modulo-125 divisibility theorem.
+- yachi Lean project: Beauville characters and quarter-character theorem, source-inspected but not rebuilt locally.
+- Kantharr Lean project: product-only normal form, source-inspected but not rebuilt locally.
+
+External literature status is not upgraded by this atlas. The global perfect-cuboid problem remains open.
