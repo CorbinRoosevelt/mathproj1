@@ -14,6 +14,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `research/COMPUTATION_STATUS.md` — scripts, formalization, and reproducibility.
 - `research/FILE_CATALOG.md` — this catalog.
 - `LITERATURE_SWEEP_2026-12-09.md` — comprehensive literature update, cross-paper patterns, evidence cautions, and next research order.
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — common area, exact gcd-product square, total half-angle square class, and the physical/Euclid/hyperbola forms of the residual all-odd T condition.
 - `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
 
 ## Literature and external method maps
@@ -117,3 +118,9 @@ The initial tree scan found no byte-identical Git blobs among the original 97 tr
 | Common hypotenuse | UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md | Broad framework overlaps prior art; targeted p²q discriminant refinement is active, with 15 orbit classes remaining |
 
 No research note has been deleted in this cleanup. This preserves provenance and established links while moving current navigation and claim status into a small canonical layer. A later physical move of old notes should only happen together with a systematic rewrite and validation of all cross-links and script references.
+
+
+## Three-triangle congruent-number crosswalk
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — canonical synthesis linking the six gcd atoms, the three derived-triangle leg gcds, Asiryan's half-angle parameters, the total product square class, and the residual T-target denominator condition.
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — detailed M-13 proof and literature novelty boundary; includes the physical denominator refinement.
+- `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — local valuation analysis and Markov-Hurwitz/hyperbola form; §10 adds the physical denominator and Euclid-factor identity.
