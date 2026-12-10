@@ -135,7 +135,7 @@ Therefore, for every odd p|N supported on q_B or q_C,
 \[
 \boxed{v_p(D)=v_p(q_i)=h,\qquad v_p(R_0)=v_p(L_0)=0.}
 \]
-Here q_i is q_B or q_C according to the support stratum. Thus every q_B/q_C prime that actually appears in N has *zero* E1 residual valuation, not merely even residual valuation. Positive q_B/q_C residual exponents can occur only at primes outside N; by (1) they are still even. This is a direct interface between the M-25 unique torsion-index theorem and the M-82 E1 common-content valuation formula.
+Here q_i is q_B or q_C according to the support stratum. Thus every q_B/q_C prime that actually appears in N has *zero* E1 residual valuation, not merely even residual valuation. Positive q_B/q_C residual exponents can occur only at primes outside N; by (1) they are still even. This is a direct interface between the M-25 unique torsion-index theorem and the M-82 E1 common-content valuation formula. Moreover, since p|N means v_p(ABCD/2) is odd and p∤A, a q_B prime has v_p(B)+h odd, hence v_p(B/q_B)=v_p(B)-h is odd; a q_C prime similarly has v_p(C/q_C) odd. In the primitive product triangle (BC/K_A,AD/K_A,EF/K_A), with K_A=uvq_Bq_C, such a p therefore occurs in the BC leg and not in the AD leg (nor the hypotenuse). So the T-branch support of N on q_B/q_C is geometrically carried by the first leg of this congruent-number triangle, while its E1 residual valuations vanish. This is an explicit M-76/M-78/M-79 crosslink.
 
 ## 5. What this closes—and what remains open
 
