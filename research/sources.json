@@ -526,6 +526,206 @@
       "type": "thesis",
       "status": "surface_general_type_and_semi_perfect_geometry",
       "notes": "Top–Yui reports that the perfect-cuboid surface is of general type and cites this thesis for semi-perfect cuboid geometry and rational-point/K3 methods. Important bridge to modern Stoll–Testa surface work; obtain and inspect thesis before importing detailed arguments."
+    },
+    {
+      "id": "SRC-SPOHN-INTEGRAL",
+      "author": "W. G. Spohn",
+      "title": "On the Integral Cuboid",
+      "identifier": "American Mathematical Monthly 79 (1972), 57–59",
+      "url": "https://www.tandfonline.com/toc/uamm20/79/1",
+      "type": "peer_reviewed_article",
+      "status": "classical_eulerian_family_exclusion",
+      "notes": "Shows the classical Eulerian rational-cuboid family cannot be perfect. Directly relevant as a family-specific exclusion, not a general nonexistence theorem."
+    },
+    {
+      "id": "SRC-SPOHN-DERIVED",
+      "author": "W. G. Spohn",
+      "title": "On the Derived Cuboid",
+      "identifier": "Canadian Mathematical Bulletin 17(4) (1974), 575–577; DOI:10.4153/CMB-1974-102-6",
+      "url": "https://doi.org/10.4153/CMB-1974-102-6",
+      "type": "peer_reviewed_article",
+      "status": "derived_family_local_divisibility",
+      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations."
+    },
+    {
+      "id": "SRC-CHEIN-DERIVED",
+      "author": "E. Z. Chein",
+      "title": "On the Derived Cuboid of an Eulerian Triple",
+      "identifier": "Canadian Mathematical Bulletin 20(4) (1977), 509–510; DOI:10.4153/CMB-1977-076-8",
+      "url": "https://doi.org/10.4153/CMB-1977-076-8",
+      "type": "peer_reviewed_article",
+      "status": "derived_eulerian_family_exclusion",
+      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids."
+    },
+    {
+      "id": "SRC-LAGRANGE-DERIVED",
+      "author": "Jean Lagrange",
+      "title": "Sur le dérivé du cuboïde eulérien",
+      "identifier": "Canadian Mathematical Bulletin 22(2) (1979), 239–241; DOI:10.4153/CMB-1979-031-7",
+      "url": "https://doi.org/10.4153/CMB-1979-031-7",
+      "type": "peer_reviewed_article",
+      "status": "derived_cuboid_family_exclusion",
+      "notes": "French-language treatment proving the derived cuboid of an Eulerian cuboid is never perfect and extending the family-specific argument. Explicitly notes Spohn's earlier proof was incomplete in an exceptional case."
+    },
+    {
+      "id": "SRC-LAGRANGE-ENTIER",
+      "author": "Jean Lagrange",
+      "title": "Sur le cuboïde entier",
+      "identifier": "Séminaire Delange–Pisot–Poitou 17 (1975–1976), Exposé G1, 5 pp.; MR0453630",
+      "url": "https://www.numdam.org/item/SDPP_1975-1976__17_2_A8_0/",
+      "type": "seminar_preprint",
+      "status": "early_systematic_classification_and_tables",
+      "notes": "Early systematic study of the full integral cuboid equations and the three relaxed subproblems; gives numerical and parametric solution tables. Useful historical taxonomy and source mining."
+    },
+    {
+      "id": "SRC-LEECH-REMARK",
+      "author": "John Leech",
+      "title": "A Remark on Rational Cuboids",
+      "identifier": "Canadian Mathematical Bulletin 24(3) (1981), 377–378; DOI:10.4153/CMB-1981-058-1",
+      "url": "https://doi.org/10.4153/CMB-1981-058-1",
+      "type": "peer_reviewed_note",
+      "status": "derived_cuboid_and_historical_correction",
+      "notes": "Short note on rational cuboids and derived constructions; references Chein, Lagrange, Saunderson and Spohn. Relevant for correcting the historical derived-cuboid chain."
+    },
+    {
+      "id": "SRC-CHEIN-LEECH-TABLES",
+      "author": "John Leech",
+      "title": "Five Tables Relating to Rational Cuboids",
+      "identifier": "Mathematics of Computation 32(142) (1978), 657–659",
+      "url": "https://www.ams.org/journals/mcom/1978-32-142/S0025-5718-1978-0491434-3/",
+      "type": "computational_table",
+      "status": "historical_rational_cuboid_data",
+      "notes": "Numerical tables related to rational cuboids; relevant to reproducibility and historical search bounds. Verify exact AMS URL and table conventions before relying on entries."
+    },
+    {
+      "id": "SRC-SPOHN-TABLE",
+      "author": "W. G. Spohn",
+      "title": "Table of Integral Cuboids and Their Generators",
+      "identifier": "Mathematics of Computation 33(145) (1979), 428–429; DOI:10.2307/2006059",
+      "url": "https://doi.org/10.2307/2006059",
+      "type": "computational_table",
+      "status": "historical_euler_brick_data",
+      "notes": "Tabulates integral cuboids and their generators; useful for checking parameter conventions and search data."
+    },
+    {
+      "id": "SRC-RATHBUN-GRANLUND-1994",
+      "author": "Randall L. Rathbun; Torbjörn Granlund",
+      "title": "The Integer Cuboid Table, with Body, Edge, and Face Type of Solutions",
+      "identifier": "Mathematics of Computation 62(205) (1994), 441–442; DOI:10.2307/2153430",
+      "url": "https://doi.org/10.2307/2153430",
+      "type": "computational_table",
+      "status": "integer_cuboid_database",
+      "notes": "Short data/table publication classifying integer cuboids by body, edge and face type; useful as an independent historical benchmark for Euler-brick searches."
+    },
+    {
+      "id": "SRC-RATHBUN-KRAITCHIK",
+      "author": "Randall L. Rathbun; Torbjörn Granlund",
+      "title": "The Classical Rational Cuboid Table of Maurice Kraitchik",
+      "identifier": "Mathematics of Computation 62(205) (1994), 442–443; DOI:10.2307/2153431",
+      "url": "https://doi.org/10.2307/2153431",
+      "type": "computational_table",
+      "status": "historical_rational_cuboid_database",
+      "notes": "Revisits Kraitchik's classical rational-cuboid table. Useful for reconciling historical parameterizations and tabulations."
+    },
+    {
+      "id": "SRC-COLMAN-OBSERVATIONS",
+      "author": "W. J. A. Colman",
+      "title": "Some Observations on the Classical Cuboid and Its Parametric Solutions",
+      "identifier": "Fibonacci Quarterly 26(4) (1988), 338–343",
+      "url": "https://www.fq.math.ca/Scanned/26-4/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "iterated_parameterizations_and_quartic",
+      "notes": "Develops two-parameter rational-cuboid families from quartic conditions and iterates parameterizations. Particularly relevant to the repository's product-only normal form and to avoiding mistaken claims that generated parameterizations are independent."
+    },
+    {
+      "id": "SRC-COLMAN-GAUSSIAN",
+      "author": "W. J. A. Colman",
+      "title": "A Perfect Cuboid in Gaussian Integers",
+      "identifier": "Fibonacci Quarterly 32(3) (1994), 266–268",
+      "url": "https://www.fq.math.ca/Scanned/32-3/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "gaussian_integer_variant",
+      "notes": "Constructs a nontrivial perfect cuboid over Gaussian integers. Not a counterexample over positive rational/integer lengths; highly relevant to Gaussian factorization and field-of-definition distinctions."
+    },
+    {
+      "id": "SRC-LUCA-SQUARE-TRIANGLES",
+      "author": "Florian Luca",
+      "title": "Perfect Cuboids and Perfect Square Triangles",
+      "identifier": "Mathematics Magazine 73(5) (2000), 400–401; DOI:10.1080/0025570X.2000.11996886",
+      "url": "https://doi.org/10.1080/0025570X.2000.11996886",
+      "type": "peer_reviewed_note",
+      "status": "equivalent_diophantine_reformulation",
+      "notes": "Establishes an equivalence between the perfect-cuboid question and a perfect-square-triangle problem over rationals. Worth cross-walking with the three-derived-triangle congruent-number invariant."
+    },
+    {
+      "id": "SRC-PETERSON-JORDAN",
+      "author": "B. E. Peterson; J. H. Jordan",
+      "title": "Integer Hexahedra Equivalent to Perfect Boxes",
+      "identifier": "American Mathematical Monthly 102(1) (1995), 41–45",
+      "url": "https://www.jstor.org/stable/2974854",
+      "type": "peer_reviewed_article",
+      "status": "equivalent_geometric_diophantine_formulation",
+      "notes": "Studies integer hexahedra equivalent to perfect boxes; a reformulation that may expose different arithmetic invariants. Verify exact theorem statements and stable identifier before importing claims."
+    },
+    {
+      "id": "SRC-MACLEOD-2015",
+      "author": "Allan MacLeod",
+      "title": "On Two of John Leech's Unsolved Problems Concerning Rational Cuboids",
+      "identifier": "Glasnik Matematički 50(70) (2015), 269–277; DOI:10.3336/gm.50.2.02",
+      "url": "https://doi.org/10.3336/gm.50.2.02",
+      "type": "peer_reviewed_article",
+      "status": "related_rational_square_distance_problems",
+      "notes": "Studies two related square-difference problems for a rational cuboid, proving one always solvable and reporting extensive failure to find solutions to the other. Adjacent rather than a direct perfect-cuboid theorem."
+    },
+    {
+      "id": "SRC-HARTSHORNE-VANLUIJK",
+      "author": "Robin Hartshorne; Ronald van Luijk",
+      "title": "Non-Euclidean Pythagorean Triples, a Problem of Euler, and Rational Points on K3 Surfaces",
+      "identifier": "The Mathematical Intelligencer 30(4) (2008); arXiv:math/0606700",
+      "url": "https://arxiv.org/abs/math/0606700",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "adjacent_k3_and_euler_problem_methods",
+      "notes": "Connects Euler's problem of three integers with pairwise square differences to rational points on K3 surfaces. Not the full perfect-cuboid surface, but a useful geometric analogue for the product-only and derived-square-difference branches."
+    },
+    {
+      "id": "SRC-FREITAG-SALVATI-MANNI",
+      "author": "Eberhard Freitag; Riccardo Salvati Manni",
+      "title": "Parametrization of the Box Variety by Theta Functions",
+      "identifier": "Michigan Mathematical Journal 65(4) (2016), 675–691; arXiv:1303.6495",
+      "url": "https://arxiv.org/abs/1303.6495",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "modular_parametrization_of_cuboid_surface",
+      "notes": "Parametrizes the projective box/cuboid surface by theta functions and identifies it as a modular surface, with a model over Q(i). This is directly about the full seven-coordinate surface; a key bridge between Stoll–Testa's geometry and modular/automorphic methods."
+    },
+    {
+      "id": "SRC-POCKLINGTON",
+      "author": "H. C. Pocklington",
+      "title": "Some Diophantine Impossibilities",
+      "identifier": "Proceedings of the Cambridge Philosophical Society 17 (1914), 110–118",
+      "url": "https://books.google.com/books?id=3r0-JuJ2M8AC",
+      "type": "peer_reviewed_article",
+      "status": "classical_diophantine_antecedent",
+      "notes": "Cited by Chein, Lagrange and later cuboid literature in the derived-cuboid lineage. The precise lemma used by those authors should be traced in the original before applying it to the current support arguments."
+    },
+    {
+      "id": "SRC-BREMBNER-GUY",
+      "author": "Andrew Bremner; Richard K. Guy",
+      "title": "A Dozen Difficult Diophantine Dilemmas",
+      "identifier": "American Mathematical Monthly 95(1) (1988), 31–36; DOI:10.1080/00029890.1988.11971961",
+      "url": "https://doi.org/10.1080/00029890.1988.11971961",
+      "type": "peer_reviewed_problem_survey",
+      "status": "diophantine_problem_context",
+      "notes": "Problem-survey discussion includes classical difficult Diophantine questions; check its cuboid-related item and references for historical context, not as a theorem source."
+    },
+    {
+      "id": "SRC-FREITAG-BOX-THETA",
+      "author": "Eberhard Freitag; Riccardo Salvati Manni",
+      "title": "Box variety modularity and theta-function structure",
+      "identifier": "Related exposition to arXiv:1303.6495; Michigan Math. J. 65(4) (2016)",
+      "url": "https://www.mathi.uni-heidelberg.de/~freitag/papers.html",
+      "type": "research_reference",
+      "status": "modular_geometry_method",
+      "notes": "Author publication page confirms the peer-reviewed box-variety theta parametrization and modular-surface interpretation; retained as a companion bibliographic pointer, not a distinct theorem from SRC-FREITAG-SALVATI-MANNI."
     }
   ]
 }
