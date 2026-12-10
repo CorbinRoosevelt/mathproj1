@@ -380,3 +380,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Third-wave literature synthesis
 
 - THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md — primary-source synthesis of Wongpradit–Sangwisut's Gaussian PPT group, Korec's three-body Gaussian allocations, and the AMRAL 2026 common-hypotenuse, p²q, 2-adic, bounded-search, and fixed-slice papers. Identifies the coupled six-triangle Gaussian generator matrix as the next unbuilt bridge; explicitly preserves the 22-orbit open frontier.
+
+## Genus-five two-cover descent literature
+
+- GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md — full-source method crosswalk to Hast's explicit genus-two 2-cover descent; distinguishes its Kummer hyperplane-section genus-five curve from Cipollini's master-fibre curve and records the divisor-pullback method.
