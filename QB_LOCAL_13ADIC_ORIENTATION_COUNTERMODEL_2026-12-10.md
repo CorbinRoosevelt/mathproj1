@@ -173,7 +173,34 @@ Hence
 \]
 The master lift is obtained by exchanging \((a,b,t_1)\) and \((m,n,t_2)\) in Section 5. Thus the same local separation occurs on both common-content atoms q_B and q_C.
 
-## 7. Crosslinks
+## 7. The six normalized Gaussian squares also exist locally
+
+This local point does not merely have six Pythagorean equations. All six normalized Gaussian integers are squares up to a Gaussian unit in \(\mathbb Z_{13}[i]\).
+
+Since \(-1\) is a square modulo 13, choose \(j\in\mathbb Z_{13}\) with \(j^2=-1\) and \(j\equiv5\pmod {13}\). The split map
+\[
+\mathbb Z_{13}[i]\longrightarrow\mathbb Z_{13}\times\mathbb Z_{13},
+\qquad z(i)\longmapsto (z(j),z(-j))
+\]
+reduces square testing to the two components. The six normalized Gaussian integers are
+\[
+1+13i,\quad 1+iC,\quad 13+iC,\quad
+G+i,\quad 4+i,\quad E+iC,
+\]
+corresponding respectively to \(\alpha_v,\alpha_u,\alpha_e,\alpha_{q_A},\alpha_{q_B},\alpha_{q_C}\).
+
+For \(1+13i\), both components are units congruent to 1, hence squares. For \(13+iC\), the two components are units congruent to 12 and 1, both quadratic residues. For \(4+i\), the components are congruent to 9 and 12, both quadratic residues.
+
+The remaining three have one component of valuation 2 and one unit component. Their norms are respectively \(F^2,G^2,D^2\), so the unit part of the valuation-2 component is determined by dividing the corresponding norm square by the other component. The resulting residue classes are:
+- \(1+iC\): unit residues \(8\) (valuation-2 component after division by \(13^2\)) and \(2\) (unit component). Multiplication by \(i\), whose components are \(5,-5\), changes these to \(1,3\), both squares.
+- \(G+i\): the unit component is \(10\), and the valuation-2 component has unit residue \(3\). Both are squares without changing the Gaussian unit.
+- \(E+iC\): the unit residues are \(2\) and \(2\) (one is the valuation-2 component's unit after division by \(13^2\)); multiplication by \(i\) changes them to \(10,3\), both squares.
+
+All listed residues are nonzero quadratic residues modulo 13. Hensel's lemma therefore supplies square roots in both split components. Hence each of the six Gaussian integers is a square up to a Gaussian unit in the local split algebra.
+
+This is the sharper local conclusion: even imposing the six Gaussian-square conditions in addition to the shared-D equations and the local Euclid/master parametrization does not force \(\theta_B(K/T)=1\) or its q_C analogue. The obstruction, if one exists, must use genuinely global integral constraints or a subtler simultaneous prime-orientation condition than local squarehood at the common prime.
+
+## 8. Crosslinks
 
 - M-51: QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md.
 - M-50: SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
