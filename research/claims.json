@@ -1677,6 +1677,23 @@
         "SRC-PES-FIBERS",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-43",
+      "statement": "For a hypothetical perfect cuboid, every odd prime dividing q_A=gcd(A,G) or q_C=gcd(E,C) is congruent to 1 modulo 4; moreover, for p|q_A the residues E/C and B/C are square roots of -1 and E/B records their relative sign.",
+      "status": "hand_proof_in_scope",
+      "scope": "primitive three-triangle gluing and odd primes in q_A or q_C",
+      "evidence": "M-40 crossed hypotenuse identities q_A|(r^2+s^2), q_C|(R^2+S^2), with coprime Euclid parameter pairs; direct modular calculation of E/C and B/C",
+      "source_files": [
+        "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
+        "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not restrict prime support of e by this argument.",
+        "Does not select either q_A torsion sign.",
+        "Requires the perfect-cuboid three-triangle gluing hypotheses; it is not a claim about arbitrary Euler bricks."
+      ]
     }
   ]
 }
