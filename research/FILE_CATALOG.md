@@ -7,7 +7,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
 ## Atom-visibility synthesis
-- `ATOM_VISIBILITY_MATRIX_2026-12-09.md` — adds the product-only partial-coordinate selector to the six-atom F2 incidence matrix; exact rank 5 and residual kernel class [e q_B q_C].
+- `ATOM_VISIBILITY_MATRIX_2026-12-09.md` — adds the product-only partial-coordinate selector to the six-atom F2 incidence matrix; exact rank 5 and residual kernel [e q_B q_C], killed by either even-edge E1 selector; includes 3-adic/5-adic fingerprints.
 
 ## Deep literature connection map
 - `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md` — bibliography-mined crosswalk of Stoll–Testa's Picard lattice, Galois action, K3 quotients and fibrations; symmetric-differential/Vojta curve bounds; Freitag–Salvati Manni level-8 modular interpretation; Top–Yui congruent-number/Kummer literature; Bremner and Colman parameterizations; and prioritized atom/torsion/curve crosswalks.
