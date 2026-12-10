@@ -1,0 +1,78 @@
+# Claim ledger
+
+This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
+
+## Global problem and major reductions
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| G-01 | No perfect cuboid exists | Open problem | Not proved | Every candidate branch must be excluded |
+| G-02 | Every primitive Euler brick has a standard master tuple | External theorem (Peschmann, arXiv:2604.28072, Thm. 2.4) | Strong global parametrization result | We have not independently re-proved the theorem |
+| G-03 | Every perfect cuboid satisfies the master square condition and the additional space-diagonal square condition | Algebraic consequence of master tuple parametrization | Accepted as the reduction in Peschmann's papers | Check exact hypotheses when transporting |
+| G-04 | E1: the primitive pair for the additional square condition never has square sum | Conjecture (Peschmann, arXiv:2605.00573, Conj. 4.14) | Unproved; central direct target | Universal proof would exclude all perfect cuboids via G-02 |
+| G-05 | Peschmann and Cipollini eliminate all 2,040 admissible fibers with \(\max(m,n)\le100\) | External bounded-fiber papers | Reported theorem claims | Not global; Cipollini p-adic tail argument has not been independently audited |
+| G-06 | Kantharr's three-parameter product-only reduction is exhaustive | External Lean source-level audit | Strong candidate reduction | Not built/replayed locally; no-bad-prime converse must be retained |
+| G-07 | Product-only residual equations and valuation conditions hold | Hand derivations in repo | Necessary conditions in the stated normal form | No contradiction; use corrected support split |
+| G-08 | Every fixed squarefree invariant \(N\) has finitely many cuboid similarity classes | External theorem (Asiryan, arXiv:2609.38650) | Reported unconditional theorem | Does not give a uniform bound over \(N\) or prove emptiness |
+| G-09 | The three cuboid-associated points generate rank at least two | External theorem (Asiryan, arXiv:2610.10643) | Reported unconditional necessary condition | Does not eliminate rank-two or rank-three cases |
+
+## Branch-specific mathematical claims
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| P-01 | Product-only valuation synthesis forces the normalized \(m_1\) and related quantities to be squares | Hand proof + bounded exact regression | Proved as a necessary condition in the stated branch | No branch elimination |
+| P-02 | Initial support-split lemma gives \(\gcd(h,s)=h_1\) and \(\gcd(s,m)=h_1\) | Hand proof | Proved locally under the stated normal form | Do not extend to false claim \(h_1=1\) |
+| P-03 | Corrected \(h_1,h_0,s_0\) normalization and downstream gcd/LCM refinements | Hand proof in correction note | Current accepted normalization | The older unnormalized quotient claims are withdrawn |
+| P-04 | Master-tuple gcd split with \(g,d,e\), and crossed Pythagorean triples | Hand proof + exact integer regression | Exact algebraic reformulation | Not a contradiction; check all parameter coprimality assumptions |
+| K-01 | All-odd rank-two Kummer-O branch is impossible | Hand proof in dedicated note | Branch exclusion under stated rank-two relation and positive-coordinate hypotheses | Does not cover T-target or other parity patterns |
+| K-02 | All-odd rank-two Kummer-T forces exactly one \(p\)-adic nonzero \(t_i\) for each \(p\mid N\) | Hand proof in full-N note | Local prime allocation theorem | Does not eliminate the branch globally |
+| K-03 | Two-odd T branch has exactly-one allocation, with index in odd set | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
+| K-04 | One-odd T selected valuation is positive, with two local patterns | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
+| K-05 | One-/two-odd O branches have residual local alternatives | Hand audit | Not eliminated | Need global denominator/support coupling |
+| K-06 | Rank-three configurations are covered by the rank-two primitive-relation Kummer table | False | Explicitly not covered | Rank three requires separate method |
+
+## Conditional geometry and conjectural assumptions
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| V-01 | The constructed double-cover resolution is general type | Algebraic-geometric derivation plus SymPy checks | Candidate proof; needs independent AG review | Resolution, SNC branch, canonical class |
+| V-02 | Assuming Vojta, rational points on that surface are not Zariski dense | Conditional consequence | Conditional | Does not identify exceptional curves |
+| V-03 | Only rational base curves with 0/2/4 odd branch points or elliptic base curves with 0 odd branch points can lift to genus 0/1 | Riemann–Hurwitz derivation | Exact curve-genus filter | Does not classify all such curves |
+| V-04 | The six explicitly split plane lines are the only low-genus curves on the K3 base | Not established | False as a global claim; only six split lines were classified in that restricted line search | Other rational/elliptic curves remain |
+| A-01 | The two abc triples produce radical inequalities | Conditional hand derivation | Conditional inequalities proved in note | Radical upper bounds are missing |
+| A-02 | abc/Vojta imply perfect-cuboid nonexistence | False / not established | No such implication obtained | Must handle exceptional curves and isolated points |
+
+## Intermediate polynomial route
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| S-01 | Sharipov's first polynomial irreducibility conjecture | External Lean theorem | Reported formally proved | External repository; cite exact theorem |
+| S-02 | Second degree-10 polynomial irreducibility | External preprint theorem | Reported proof via rank-one Chabauty | Not independently replayed here |
+| S-03 | Third degree-12 polynomial has 54/76 nontrivial factor patterns excluded | External preprint result | Reported partial theorem | 22 patterns remain |
+| S-04 | Fixed 17-prime sieve excludes all PCP rational roots | False | Finite-prime sieve is only necessary; counterexample construction shows any fixed finite prime set can be evaded by a noninteger rational root | Need height/global arithmetic input |
+
+## Isolated computations and proof artifacts
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| C-01 | Fibers (80,33) and (94,93) are excluded | Proof notes + Magma/Sage transcripts | Two isolated fiber claims; not global | Current snapshot lacks the full original artifact tree; see computation audit |
+| C-02 | Exploratory full-2-Selmer script computes the true global Selmer group | Not established | Provisional prototype only | Local Kummer bases need independent Magma/Sage/hand verification |
+| C-03 | 10,000 random master tuples verify the gcd bridge | Bounded regression | Consistency evidence only | Hand proof is primary; regression is not proof |
+| C-04 | Product-only finite scans prove universal valuation laws | False | Scans are diagnostic only | Universal statements require written prime-adic proof |
+
+## Withdrawn, superseded, or non-independent claims
+
+| ID | Claim / text | Disposition |
+|---|---|---|
+| W-01 | Product-only one-coordinate primes make all three \(R\)-factors units; hence \(h_1=1\) | Withdrawn; explicit counterexample in correction note |
+| W-02 | Old \(\gcd(s,m)=1\), old \(t=(r^2+k)/s^2\), old \(Q=th^2\), old LCM/primitive \(U,V,W\) conclusions | Withdrawn in old form; use corrected \(h_1,h_0,s_0\) note only |
+| W-03 | Kummer coordinate \(X_i=-Nt_i\) and derived parity table in old parity audit | Withdrawn; use corrected positive-coordinate map |
+| W-04 | Three-nonzero local valuation possibility in early all-odd T analysis | Superseded by exact-one theorem in §76 / full-N note |
+| W-05 | Coordinatewise squareclass identities as an independent extra descent | Withdrawn as independent conditions; they restate curve equations |
+| W-06 | Sato manuscript's claimed genus-\(\le1\) classification as established literature | Not adopted; provenance and proof remain unverified |
+| W-07 | AMRAL/PITC packages as compiled formal proofs | Not accepted; source disclaimers say uncompiled/unreviewed portions |
+| W-08 | Current local Lean project proves cuboid theorems | False; it is a starter project with only elementary examples |
+
+## How to update this ledger
+
+Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update \`research/claims.json\` in the same change.
