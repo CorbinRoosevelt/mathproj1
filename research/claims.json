@@ -1654,6 +1654,29 @@
         "SRC-PES-FIBERS",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-42",
+      "statement": "For odd p|q_A in the all-odd rank-two Kummer-T branch, the torsion-sign bit equals the indicator p|G_+, the Peschmann Gaussian gcd channel; the complete existing physical-support, valuation-magnitude, and half-Kummer parity fingerprint does not determine this bit.",
+      "status": "hand_proof_in_scope",
+      "scope": "odd primes supported on q_A=(A,D), all-odd rank-two Kummer-T branch; local signed-coordinate identification and Q_5 non-identifiability example",
+      "evidence": "exact composition of M-35 orientation character and M-41 signed Gaussian gcd factorization; M-36/M-37 local involution preserves all existing parity/valuation observations while reversing the sign",
+      "source_files": [
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+        "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md",
+        "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not prove either sign is realized by a positive integer perfect cuboid.",
+        "Does not yield a global E1 or perfect-cuboid obstruction.",
+        "The local Q_5 involution need not preserve the positive-real integer Euclid domain."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
