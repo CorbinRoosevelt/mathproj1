@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "1b531e0263db46a8a24a087239c712774f6404a5",
+  "snapshot_commit": "cc3ca00fc4a321264eb3acf5fe65a5e2accfa775",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 118,
   "artifacts": [
@@ -155,15 +155,15 @@
       "path": "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
       "kind": "research_note",
       "description": "Affine fifth-factor Kummer gluing relation and persistence of the common all-six twist.",
-      "blob_sha": "44ea274a34f8e469d83df6e819731e1ea8ff281b",
-      "size_bytes": 6634
+      "blob_sha": "dc6f5645ceb20e2c2b693b1167e96b704c7176b8",
+      "size_bytes": 8451
     },
     {
       "path": "five_factor_kummer_glue_audit.py",
       "kind": "verification_script",
       "description": "15x6 rank/kernel audit and exhaustive affine identity check over 512 F2 input assignments.",
-      "blob_sha": "18d3c59dacb15066b8d61038320bb1bd861b0d45",
-      "size_bytes": 2512
+      "blob_sha": "ae79cd7398d6afe5e89edb33ffd42d3949d7089b",
+      "size_bytes": 3610
     },
     {
       "path": "forced_edge_divisors_modular_scan.py",
@@ -462,8 +462,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "59f002f88e8fbef8e84d8d8f2c40c418fe761234",
-      "size_bytes": 37139
+      "blob_sha": "80685015c86c94c1ffc9853931bbd4f9b921673c",
+      "size_bytes": 37429
     },
     {
       "path": "replay_input_20260908.m",
@@ -480,8 +480,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "7df8ccf534d78ef00428db29ed55324458724f12",
-      "size_bytes": 107356
+      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
+      "size_bytes": 107828
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -498,8 +498,8 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "a837c2ef0b44006eda50ad149a18cb3883857c27",
-      "size_bytes": 46376
+      "blob_sha": "1f06a4e1721d4e4f94f466b54f064bb6c42808ca",
+      "size_bytes": 46533
     },
     {
       "path": "research/sources.json",
@@ -510,8 +510,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "302c87eeecc044ed0111ff2da90fddfc10b90044",
-      "size_bytes": 89768
+      "blob_sha": "8fe0ec98f9963815fcc5de9a8810ff95501a847c",
+      "size_bytes": 90017
     },
     {
       "path": "root_80_33_adjudication.json",
