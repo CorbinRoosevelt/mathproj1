@@ -206,3 +206,8 @@ The crossed hypotenuse equations in this note immediately imply q_A|r^2+s^2 and 
 ## M-44 E1 Brahmagupta factor gcd
 
 The two Peschmann Brahmagupta factors R and L satisfy gcd(R,L)=q_Bq_C, where q_B=gcd(F,B) and q_C=gcd(E,C). Thus the cross-atoms q_B,q_C are exactly the common content of the two factors of f1=RL. After dividing by q_Bq_C, the factors are coprime; E1 requires each to be a square. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
+
+
+## M-50 completion: the q_B body-diagonal triangle
+
+The third body-diagonal primitive Gaussian integer is alpha_qB=(F+iB)/q_B=(U_1W_2+iU_2V_1)/(gq_B), with norm (D/q_B)^2. It is the missing symmetric companion to the q_A and q_C representations displayed above. All three body-diagonal Gaussian integers have the same unnormalized norm g^2D^2 and coordinate gcds gq_A,gq_B,gq_C. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
