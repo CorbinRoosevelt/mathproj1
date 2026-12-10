@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "cf9da90ef6ed175d3384bc55854b7f778ad21369",
-  "count": 184,
+  "count": 185,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -749,8 +749,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "8dd936825312c7441355de1e3312ef9fc43fe1e1",
-      "size_bytes": 22261,
+      "blob_sha": "bb02720a561b89d3c7521d80012f65e6c37324ac",
+      "size_bytes": 22605,
       "category": "research_note"
     },
     {
@@ -791,14 +791,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "8332d8f80a98a655707c4c5ebc0e8c4c41177c21",
-      "size_bytes": 42316,
+      "blob_sha": "d7d20d5b17d082c72b0c79c52832336cca0c6415",
+      "size_bytes": 42970,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "ee1d596d8fdc2944478942800d12b15d8ddf6630",
-      "size_bytes": 95045,
+      "blob_sha": "04a705d70b88113bb31d6ecebe337817c4e44fd9",
+      "size_bytes": 96761,
       "category": "structured_data"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b09fdc09abd27114591032cb2c7e6445be777c25",
-      "size_bytes": 32666,
+      "blob_sha": "5e476a29036cc149bb7a19930d7e3fa473f370d0",
+      "size_bytes": 33005,
       "category": "research_note"
     },
     {
@@ -827,8 +827,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "f888062759e18886b9f08fe03bbe75c8e99272f7",
-      "size_bytes": 57658,
+      "blob_sha": "a31b6d43dffde2de5de9287f87dd7fb7ca34f8a1",
+      "size_bytes": 58156,
       "category": "research_note"
     },
     {
@@ -881,8 +881,8 @@
     },
     {
       "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
-      "blob_sha": "37d0ed91b9a182551e12bd55bb963b257821ac2e",
-      "size_bytes": 7922,
+      "blob_sha": "4ab1422e14b1645bbfad2ecb8d51398009bec6df",
+      "size_bytes": 8323,
       "category": "research_note"
     },
     {
@@ -899,8 +899,8 @@
     },
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
-      "blob_sha": "8ca288ecd753e7adc9f0fd67d974534ce963ce00",
-      "size_bytes": 11175,
+      "blob_sha": "35e78f8efb12e002c14620d9b17fdd4e4f7e0fdc",
+      "size_bytes": 11731,
       "category": "research_note"
     },
     {
@@ -1106,6 +1106,12 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "category": "computational_script"
+    },
+    {
+      "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+      "blob_sha": "1d01cad4a5da23cfb273640838d087e5fcebd9ac",
+      "size_bytes": 7045,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "research/internet-update-2026-12-09"
