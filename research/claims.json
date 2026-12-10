@@ -1629,6 +1629,30 @@
         "SRC-PES-FIBERS",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-41",
+      "statement": "The two Gaussian gcds G_+=gcd(am+bn,an+bm) and G_-=gcd(am-bn,an-bm) factor exactly as d_{+-}d_{-+} and d_{++}d_{--}; for p|q_A, the M-38 torsion residue rho_1 is -1 on G_+ and +1 on G_-. Since G_+^2 and G_-^2 divide f1, q_A primes have f1 valuation at least two and cannot be exponent-one or outside-parameter blockers.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard primitive opposite-parity master tuples; q_A prime support and the E1 Gaussian gcd factors",
+      "evidence": "exact sum/difference gcd valuation proof; M-38 signed-residue table; Peschmann arXiv:2605.00573 Remark 4.20; bounded regression over 543,169 admissible tuples",
+      "depends_on": [
+        "M-38",
+        "M-04"
+      ],
+      "source_files": [
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "gaussian_gcd_signed_channel_audit.py",
+        "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not classify the remaining symmetric Gaussian-prime contributions to f1.",
+        "Does not rule out q_A primes with f1 valuation 3 or higher.",
+        "Does not prove E1 or exclude a perfect cuboid."
+      ],
+      "source_ids": [
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
