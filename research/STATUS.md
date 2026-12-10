@@ -1,0 +1,347 @@
+# Research status — canonical snapshot
+
+**Snapshot branch:** `research/internet-update-2026-12-09`  
+**Indexed snapshot commit:** recorded in `research/repository_index.json` (the index excludes itself).
+**Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
+
+This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
+
+## Latest literature and organization update (2026-12-09)
+
+Added a stable architecture/preservation protocol (`RESEARCH_ARCHITECTURE.md`) without moving existing files. Added a literature supplement on Paulsen–West's three-Heron-angle congruent-number condition, Tou's elliptic parameterization of rational cuboids, and adjacent parallelepiped work by MacLeod, Sawyer–Reiter, and Sokolowsky et al. Five source records were added. Key next bridge: identify whether the Paulsen–West common congruent number equals our N and translate their rank-one exclusion into the three Beauville character classes. Keep rational cuboids, perfect cuboids, semi-perfect variants, and parallelepipeds separate.
+
+## Latest literature-driven geometry update (2026-12-09)
+
+A new bibliography-mining pass added the Stoll–Testa Picard/Galois/K3/fibration results, the Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa low-genus curve bounds, the level-8 modular interpretation, and the Bremner/Colman/Narumiya–Shiga antecedents. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. The most actionable new geometric target is to compare our branch-count covers and rational pencils against Stoll–Testa's 11 genus-5 fibrations, 15 elliptic fibrations on the Euler-brick K3 quotient, and exceptional-divisor intersection bounds. The new sources are literature records, not new theorem claims.
+
+## Latest literature integration (2026-12-10)
+
+Added a primary-source crosswalk for the Beauville/X(8)/Gaussian-character keywords. Read the Stoll–Testa accepted manuscript (including §4's explicit X(8) quotient), Freitag–Salvati Manni's theta-function paper, Beauville's product-quotient note, the full Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa symmetric-differential papers, and Ramsden–Sharipov's 2-/3-descent manuscript. Inspected the relevant yachi Lean files at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7; not locally rebuilt. Integrated these into research/sources.json (now 109 records), the expanded bibliography, the literature archive matrix, README, and file catalog. Detailed synthesis: LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+
+The central exact connection is that Stoll–Testa's global cuboid surface is a quotient of X(8)×X(8) over Q(i), while the yachi Gaussian identities give three twist square classes 2ξ, ξ²−1, ξ²+1. The repository's derived-triangle gcds are uvq_Bq_C, veq_Aq_C, ueq_Aq_B in the six physical atom coordinates; their F2 character matrix has rank two and sum zero. This is a two-dimensional projection of the six-atom vector, not a replacement for the M-22 six-observation decoder. Cipollini's genus-five master-tuple fibre remains a distinct curve; no map to X(8) is known.
+
+Followed the Picard-modular references to Uludağ (2004), Holzapfel–Petkova (2013), and Bakker–Tsimerman (2018); read their primary manuscripts. Sato's index-24 subgroup ΓP is the same Gaussian Picard subgroup as Holzapfel–Petkova's Uludağ subgroup Γ'. Its level-four subgroup Λ has quotient (Z/2)^6, matching the cuboid surface's sign deck group, and the full quotient gives the same exact extension by (Z/2)^6 and S4 as Stoll–Testa's automorphism group. Important discrepancy: Holzapfel 2004 §7 instead calls Γ/Γ(2) the binary octahedral group 2O, nonisomorphic to Z/2×S4. Sato explicitly flags the older description; the 2013 Holzapfel–Petkova computation agrees with Sato's 19-involution element-order distribution. Exact reduction-kernel conventions remain an audit item. Also read Kobayashi–Nakamura–Sakai (1989) and Stover (2011): an explicit integral Hermitian-form change of basis identifies Stover's Gaussian Picard lattice with Sato's base lattice, and Stover's χ=1/32 combined with Sato's reported index 1536 gives χ=48, matching Sato's orbifold Euler number. This conditional consistency check is recorded as M-33; it does not prove Sato's index or uniformization. The computational companion aomussi/perfect-cuboid-curves was source-inspected but not run. Detailed audit and the six-dimensional sign-character/atom-map question are in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md. The subgroup bridge is exact under the shared Gaussian Picard group identification; Sato's full uniformization and curve classification remain unverified.
+
+Corrected a previous Sato manuscript audit: 92 curves lie on the singular surface (32 conics + 60 genus-one curves); adding 48 exceptional curves on the resolution gives 140. The PDF has a bibliography. The manuscript remains unverified because it is explicitly AI-generated without human understanding and has not been peer-reviewed or independently audited.
+
+## Executive summary
+
+There are several independent reductions, but none currently closes the global problem.
+
+1. **Master-tuple route — strongest direct global obstruction target.** Peschmann's Theorem 2.4 is reported to parametrize every primitive Euler brick by a standard master tuple. The perfect-cuboid condition adds a second square condition. Peschmann's E1 assertion says that on every Master-Hit (i.e. when the master square condition already holds), the primitive sum of two squares for the additional space-diagonal condition can never be a square; it is explicitly a conjecture, not a theorem. Proving E1 for all master tuples would exclude every perfect cuboid. Our new gcd split makes the two square conditions more transparent but has not proved E1.
+2. **Product-only route — strongest independent explicit normal form.** The Kantharr Lean project gives an exhaustive three-parameter reduction, including exclusion of the \(y^2=xz\) branch and a residual square-radicand family. Our local valuation synthesis and corrected support split constrain that family. The external Lean project has been source-inspected, not independently built in this repository.
+3. **Congruent-number route — powerful global finiteness and rank constraints.** Asiryan proves rank at least two for the three points attached to a cuboid and finiteness for every fixed squarefree invariant \(N\). This does not bound \(N\), prove any fixed-\(N\) fiber empty, or settle rank three by the rank-two Kummer method.
+4. **Conditional abc/Vojta route.** The user-authorized conjectures yield conditional inequalities and a Vojta non-density reduction to curves on a K3-related double cover. The exceptional curves are not classified, so this is not a finiteness or nonexistence proof.
+5. **Sharipov polynomial route.** The first two intermediate irreducibility conjectures have substantial proofs; the third remains open with many factorization patterns excluded. This is complementary, not yet a complete cuboid exclusion.
+6. **Common-hypotenuse (p^2q) slice — new bounded refinement.** The AMRAL seven-state reduction lists 22 open conjugation-orbits for body diagonal g=p^2q. A new exact discriminant argument in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` closes seven, leaving 15. This is a genuine subcase reduction, not a proof that all p^2q diagonals are impossible.
+7. **Cross-gcd trident — new structural synthesis.** The three opposite-edge/face-diagonal gcds (q_A,q_B,q_C) are pairwise coprime and supported on primes (1\bmod4). In the master tuple, (q_A\mid g) while (q_B,q_C\perp g), so the three E1 normalization gcds have pairwise gcd exactly (g). The same result gives a one-partial-coordinate rule for (x,y,z): at each prime of the odd edge, at most one product-only coordinate can have an intermediate valuation. The six gcd atoms (u,v,e,q_A,q_B,q_C) are in fact pairwise coprime and form a four-length incidence pattern. yachi's current Lean project further proves three distinct Beauville/congruent-number square classes built from four-atom subsets of these six, and proves every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors. Their three square classes are the three nonzero elements of a two-dimensional F2-subspace of Q*/Q*², and force at least two of the six gcd atoms to have nontrivial odd squarefree part. These external Lean results were source-inspected but not rebuilt in this run. This is a structural refinement, not an E1 proof. The companion note `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md` proves that the gcds of the three derived-triangle leg pairs are exactly the three four-atom Beauville character products. Combining this with yachi's Gaussian quarter-character theorem gives a precise 2-adic orientation rule: the odd-edge product is square, and among the two even-edge products the one attached to the larger 2-adic edge valuation is twice a square (if the valuations tie, all three are squares). This is a structural crosswalk, not a branch elimination; the external Lean source was inspected but not rebuilt.
+
+8. **Congruent-parameter product class — new explicit crosswalk.** For the three Asiryan half-angle parameters, the exact square class is \([t_1t_2t_3]=[N]\), where \(N=\operatorname{sf}(ABCD/2)\). The proof combines the three derived Pythagorean triangles, the square product \(K_AK_BK_C=(uveq_Aq_Bq_C)^2\), and the unequal 2-adic valuations of the even edges. This makes the all-three-odd O-target Kummer product condition force \(N=1\) (then ruled out by rank zero of \(E_1\)), while the all-three-odd T-target product condition is automatic. It is a new explicit synthesis relative to the inspected Asiryan/yachi/Peschmann sources, not a global cuboid obstruction. See `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` (claim M-13).
+
+## Literature update — 2026-12-09
+
+The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sources.json` (87 unique source records; 60 machine-readable claims). Most important additions: Asiryan's Q2 factorization normal form for the degree-12 polynomial (54/76 patterns excluded, 22 remain); Weilun Da's Gaussian norm criterion (unreviewed preprint); AMRAL's closed 448:1073 rational slice and bounded (g\le10^{12}) search; Daiki Ando's Prym/Chabauty fixed-parameter method (finite (r=2..500) claim separate; generic-rank/no-sections and (15\mid Q) arguments have identified proof gaps); the yachi quarter-triangle Kummer formalization; Plick's peer-reviewed modulo-125 theorem forcing (5^4\mid abcdefg); and yachi's exact divisor-form equivalence, reducing the problem to a rational Pythagorean triple with (x_i^2+4) square for each entry. I also audited Solovyov's common-odd-leg divisor manuscript: its variables coincide with product-only x,y,z, but its denominator-sign inequality is reversed and its claimed fixed elliptic-curve reduction actually gives a variable curve E_u with u>1; neither the single-root formula nor the complete-splitting exclusion is established as written. The source registry corrects the third-polynomial identifier to arXiv:2611.10012. A further master-tuple synthesis is now recorded in `E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md`: the known 5-divisible-edge theorem and the six-atom trident force the three E1 normalization gcds to have only 000, 010, 001, or 111 as their 5-adic support. The edge/face placement of 5 is prior art (including AMRAL B46); the E1 gcd valuation signature is a provisional new cross-program consequence, not a nonexistence proof. These leads are now represented in the claim ledger; none changes the global open status.
+
+## Repository-wide connection atlas — 2026-12-09
+
+`REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` maps the 119-file snapshot across the six gcd atoms, master-tuple E1 normalizations, product-only valuations, derived-triangle Beauville characters, half-angle square class, Sharipov polynomial, full box surface/theta model, and conditional K3/Vojta route. It also records a direct F2 incidence-matrix calculation: the three derived-triangle character rows are the physical edge rows added to the space-diagonal row, so they add no new row-space dimension; the remaining Beauville and quarter-character information is genuinely extra arithmetic. The atlas lists new, explicitly unproved research questions and a prioritized programme. It is a synthesis, not a new global obstruction.
+
+## Second-pass database connection — torsion-T / six atoms / Euclid factors
+
+`TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` connects the exact-one prime allocation in the all-odd and two-odd Kummer-T branches to the six physical gcd atoms, the signed half-angle pair factors, and M-15's cross-triangle Euclid-factor square. It derives the complementary-factor identity registered as M-17. It also proves the exact physical criterion M-18: the six atoms are all six pairwise gcds of A,B,C,D, and an odd prime in an atom enters N exactly when the two corresponding length valuations differ in parity. These are cross-coordinate identities, not a global obstruction. The atom-to-half-angle-index/signed-factor incidence map remains open.
+
+## Recommended priority
+
+**Primary target: prove or refute E1 for all admissible Master-Hits in the complete master-tuple parametrization.** This is selected because it is a single arithmetic assertion whose truth would rule out every primitive Euler brick that could underlie a perfect cuboid. The first work item is to combine the new exact split (g_0=\delta c), (c=\gcd(a^2+b^2,mn)) (all (c)-primes are (1\bmod4)), with the four signed gcd factors, the new three-orientation cross-gcd trident, and the one-partial-coordinate rule. The three polynomial E1 normalization gcds are (gq_A,gq_B,gq_C), with pairwise gcd exactly (g), (q_A\mid g), and (q_B,q_C\perp g). Moreover, q_A is coprime to d_{--}=gcd(a-b,m_0-n), so q_A is supported only on d_{++}, d_{+-}, d_{-+}; each q_A-prime has z as its unique possible partial coordinate. For (p=5), Plick's result and pairwise coprimality imply that if (5\mid D), exactly one orientation contains 5. Then test whether the crossed-Pythagorean system forces an impossible primitive parametrization. In parallel, map the three yachi Beauville/congruent-number classes (uvq_Bq_C), (ueq_Aq_B), (veq_Aq_C) into the local rank-two Kummer table; they are pairwise distinct and each is non-(2^k)-square. Also compare the three shifted-sum products W_A,W_B,W_C from the Gaussian quarter-character theorem against the master-tuple four signed gcd factors, using the exact derived-triangle gcd crosswalk. The result is not assumed true.
+
+**Parallel independent target: continue the product-only normal form.** Use the corrected normalization in `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`; never resurrect the withdrawn \(h_1=1\), \(\gcd(s,m)=1\), or old quotient claims. Integrate its \(h_1,h_0,s_0\) factors with the master-tuple gcd split.
+
+**Supporting tracks only:**
+- rank-two Kummer: local necessary conditions; O branches and rank-three remain open;
+- Vojta: classify low-odd-branch-intersection curves, without assuming effectiveness of the exceptional set;
+- Sharipov degree-12 polynomial: only PCP-compatible rational-root patterns matter;
+- fixed-fiber computations: retain the two isolated fiber results and do not restart the completed \(m,n\le100\) census;
+- common-hypotenuse/Gaussian-state: active only on the 15 remaining (p^2q) discriminant classes; cross-check the (5)-adic alternatives, but do not re-derive the external seven-state setup;
+- divisor-form model: test the exact rational Pythagorean triple (x_1^2+x_2^2=x_3^2) with all (x_i^2+4) square for local or height obstructions.
+
+On the congruent-number side, use M-13 before doing any new rank-two case split: replace every subset product condition on \(t_i\) by its complementary-subset condition using \([t_1t_2t_3]=[N]\). The all-three-odd T-target branch has only the \(\prod(1-t_i)\)-square condition left; equivalently, \((EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2\), or the product of the three Euclid factors \(m_i(m_i+n_i)\) is square. The all-three-odd O-target branch is independently seen to force \(N=1\).
+
+## What is actually established, by evidence class
+
+| Item | Status | Scope / limitation |
+|---|---|---|
+| Peschmann master-tuple parametrization | External theorem reported in paper | Every primitive Euler brick; independent proof audit not completed here |
+| Peschmann E1 | Conjecture | Would exclude perfect cuboids if universal; not proved |
+| Peschmann + Cipollini bounded fibers | External papers report 2,040 exclusions | Only admissible fibers with \(\max(m,n)\le100\) |
+| Kantharr product-only reduction | External Lean source inspected | Exhaustive reduction claimed by source; not built locally |
+| Product-only valuation synthesis | Hand-derived necessary condition plus bounded regression | Does not eliminate residual branch |
+| Corrected product-only support split | Hand-derived local theorem plus regression | Supersedes invalid earlier continuation |
+| Asiryan rank \(\ge2\) | External theorem reported in paper | Necessary condition, not exclusion |
+| Asiryan fixed-\(N\) finiteness | External theorem reported in paper | Each fixed \(N\); no global bound on \(N\) |
+| Rank-two Kummer O/T results | Branch-specific hand derivations | Local necessary conditions and one branch exclusion; rank three untouched |
+| abc applications | Conditional derivations | Radical upper bounds still missing |
+| Vojta double-cover application | Conditional geometric reduction | Low-genus exceptional curves remain |
+| Two isolated fibers (80,33), (94,93) | Proof notes and computational transcripts in repo | No global exhaustion; evidence tree is incomplete |
+| Sharipov third-polynomial sieve | Exact finite computation | Necessary filter only; no global root exclusion |
+| AMRAL (p^2q) seven-state frontier | New hand proof + exact SymPy checks | Seven of 22 open orbits closed; 15 remain; only this factorization slice |
+| Cross-gcd trident and one-partial-coordinate principle | Hand proof + exact 120-brick census | Structural theorem for primitive Euler bricks / perfect-cuboid valuation consequence; not a contradiction |
+
+## Critical corrections and supersessions
+
+- **Product-only support:** `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md` is authoritative. The earlier `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md` contains a valid initial lemma but also a withdrawn false inference. Do not use its withdrawn continuation.
+- **Rank-two coordinates:** `RANK_TWO_PARITY_AUDIT_2026-12-09.md` begins with a correction. Its old \(X_i=-Nt_i\) formulas and downstream tables are invalid. Use `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` and `RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md`.
+- **All-odd T branch:** the three-nonzero local pattern in early §75 is superseded by §76 and the full-N denominator-allocation note. The exact-one law applies only to that rank-two parity/target branch, not all cuboids.
+- **Coordinatewise T squareclasses:** the identities in §77 are dependent consequences of the curve equations and \(q=Nr^2\), not independent descent conditions.
+- **Sato manuscript:** future-dated, Hexagon-hosted, and not peer-reviewed; treat as an unverified lead only.
+- **Solovyov divisor manuscript:** AX-136694 is hosted on an archive that disclaims peer review. Its common-odd-leg divisor variables coincide with product-only (x,y,z), but two proof gaps were found: the denominator-sign inequality is reversed, and its claimed fixed E1 reduction actually gives a variable curve Eu with u>1. Do not rely on the selected-root formula or complete-splitting exclusion as written.
+- **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in `archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json`; the root index has been reconciled to actual files.
+
+## Standing hypotheses
+
+The user has authorized assuming standard abc over \(\mathbb Q\) and full standard Vojta over number fields as working hypotheses. Every dependent conclusion must remain explicitly conditional. Do not infer uniform number-field abc or an effective Vojta bound.
+
+## Start here
+
+1. `RESEARCH_PROTOCOL.md` — workflow and evidence standards.
+2. This file — current state and priorities.
+3. `research/CLAIM_LEDGER.md` — claim-by-claim status.
+4. `research/DEPENDENCY_MAP.md` — what would imply what.
+5. `research/FILE_CATALOG.md` — where supporting material lives.
+6. `research/COMPUTATION_STATUS.md` — what was actually run and what remains provisional.
+7. `RESEARCH_HANDOFF_2026-12-09.md` — chronological archive only; do not treat every historical "next task" as current.
+
+
+9. **Three-derived-triangle congruent-number synthesis.** The three derived Pythagorean triangles have common area \(ABCD/2\), exact leg gcds \(K_A,K_B,K_C\), and square gcd product \(K_AK_BK_C=K_0^2\). Together with the strict 2-adic gap, this proves \([t_1t_2t_3]=[N]\). In the all-odd T branch, the remaining \(\prod(1-t_i)\)-square condition is equivalently
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABCZ)^2,
+\]
+where \(Z^2=1+\prod_i((1+t_i)/(1-t_i))\). Integrality forces \(ABCZ\in\mathbb Z\); in primitive Euclid parameters the six-factor product has the explicit square root \(ABCZ/(2K_0)\). Consequently, for each prime, the parity vector of the three triangle-wise Euclid-factor valuations is 000, 110, 101, or 011; in particular \(\sum_i v_2(m_i)\) is even. This is a denominator/support crosswalk for the existing Kummer condition, not an independent obstruction. See M-15 and THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+
+## Literature database update (2026-12-09)
+
+The first literature pass expanded the registry to 53 source records; the second-wave pass below subsequently increased it to 87. The companion [expanded bibliography](../EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) now includes classical parameterizations and divisibility results, the Top–Yui survey and its semi-perfect/K3 antecedents, modern search algorithms, number-field cuboids, the Stoll–Testa surface classification, and current elliptic/master-tuple/fiber methods. Peer-reviewed results, preprints, formalization repositories, bounded computations, and unverified leads remain separately labelled. The sweep corrected the Top–Yui author metadata to Jaap Top and added direct cross-program priorities. This expands the literature database; it does not change the global mathematical status: the unrestricted rational perfect-cuboid problem remains open.
+
+
+## Second-wave literature update (2026-12-09)
+
+The source registry now contains **87 distinct records** after a second pass through the full Top–Yui bibliography and primary-source chains from Leech, Spohn, Chein, and Lagrange. The new [second-wave literature sweep](../SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md) adds the classical derived-cuboid exclusion chain, historical cuboid tables, Colman's iterative parametrizations and Gaussian-integer example, Luca's perfect-square-triangle equivalence, Freitag–Salvati Manni's theta-function parametrization of the full box surface, Hartshorne–van Luijk's adjacent K3 problem, and method references for generalized Fermat curves, Kummer surfaces, K3 lattices, and elliptic-surface Mordell–Weil groups.
+
+Important correction to the novelty map: the pairwise-product derived-cuboid operation and its Eulerian-family exclusions are classical (Spohn; Chein; Lagrange). Current novelty claims remain restricted to the project's exact gcd-atom, square-class, and Kummer refinements. The global rational perfect-cuboid problem remains open.
+
+
+## New cross-program matrix result (2026-12-09)
+
+Added `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19. The existing physical incidence matrix M has rank 3; the derived-triangle character matrix T is redundant in its row space. The product-only partial-coordinate selector P contributes two new independent dimensions, so the combined matrix has rank 5 and one-dimensional kernel generated by (0,0,1,0,1,1), the formal class [e q_B q_C]. This identifies the unique atom combination invisible to the combined physical-incidence and product-only-selector data. It is a proved F2 linear-algebra synthesis, not a valuation theorem or a cuboid obstruction. The immediate next task is to determine whether the residual class controls a half-angle signed factor or an E1 normalization valuation, beginning with primes 3 and 5. The claim ledger now has 61 claims.
+
+
+**M-19 refinement:** the residual direction is killed by either even-edge E1 normalization ratio, since h_B/g=q_B or h_C/g=q_C. The odd-edge ratio q_A does not kill it. Thus [M;P;Q_B] and [M;P;Q_C] have full rank 6, while [M;P;Q_A] remains rank 5. This completes the formal incidence reconstruction but does not prove the numerical E1 condition impossible.
+
+
+The residual class has exact local fingerprints: at 3 it is divisible by 3 iff 3|e; at 5 it has odd valuation iff the unique 5-atom is e,q_B,or q_C. Combined with the E1 signature, this separates the e orientation from u,v even when the three E1 gcd valuations are equal. These facts focus the unresolved atom-to-half-angle map on p=3 and p=5, but do not determine the half-angle index.
+
+
+## Second-generation crosslink pass (2026-12-09)
+
+Added SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md and appended explicit cross-program links to the core six-atom, congruent-parameter, E1/5-adic, product-only, Kummer-T, rank-two, K3/Vojta, AMRAL p^2q, and Sharipov finite-sieve notes. The new matrix separates exact identities, theorem inputs, necessary conditions, audits, and speculative targets. It maps the full indexed file inventory into topic clusters and pairs major scripts/data with their evidence targets. No new mathematical claim ID was added: this pass is repository synthesis and cross-referencing, not a newly proved obstruction. The central open bridge remains physical atom -> half-angle index/sign -> signed Euclid factor. The perfect-cuboid problem remains open.
+
+
+## Third-generation synthesis: K4 graph model (2026-12-09)
+
+Added `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. The six pairwise gcd atoms are the six edges of (K_4) on (A,B,C,D). The physical incidence matrix is the binary vertex-edge incidence matrix; its kernel is the cycle space. Derived-triangle characters are cuts, the product-only selectors are the star at odd vertex (A), and the residual class (eq_Bq_C) is the opposite triangle (BCD). Either even-edge E1 selector detects an edge of that triangle and completes the support matrix. This explains the existing rank calculations without claiming a new cuboid obstruction. New priority: derive (or disprove) a signed weighted-edge-to-half-angle map using actual (p)-adic valuations of (t_i) and (EF\pm BC,EG\pm AC,FG\pm AB). See the new note for exact scope and questions.
+
+
+## Fourth-generation matrix synthesis: opposite-edge quotient (2026-12-09)
+
+Added OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md. The six K4 atoms pair into the three opposite-edge products X=[u q_B], Y=[v q_C], Z=[e q_A]. The derived-triangle gcd/Beauville classes are exactly XY, YZ, XZ. Their 3x3 F2 map has rank 2 and diagonal kernel <(1,1,1)>: the character plane forgets one common square-class twist. This is a precise compression and a new repository-level synthesis relative to the inspected K4/visibility notes, not an absolute priority claim. M-20 records the identity. No cuboid case is eliminated. The next task is to determine whether signed p-adic gaps on opposite pairs and the common twist control the Kummer-T index/sign; this requires valuation analysis of the actual half-angle formulas, including cancellation.
+
+
+**M-20 refinement:** the common twist in the opposite-edge quotient is fixed by the physical six-atom product L=[uve q_Aq_Bq_C]=XYZ. Since K_AK_BK_C=L^2, the three derived-triangle classes plus L recover X=L[K_B], Y=L[K_C], Z=L[K_A]. This does not yet recover the Kummer-T index/sign.
+
+
+## Fifth-generation matrix synthesis: joint six-atom reconstruction (2026-12-09)
+
+Added JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md and joint_incidence_opposite_pair_audit.py. The earlier M-19 physical-plus-product matrix left the B-C-D triangle class [e q_B q_C]; M-20 compressed the six atoms into opposite-edge pair products. The new joint calculation stacks M (physical K4 incidence), P (product-only partial-coordinate selector), and O (opposite-edge pairing). Over F2 the combined rank is 6 with trivial kernel; even the first two rows of O complete rank six after M and P. The script exhaustively checks injectivity on all 64 parity vectors. This is a new repository-level synthesis, not a global cuboid restriction and not an external novelty claim. It does not recover valuation magnitudes or the Kummer-T index/sign. Next: lift to weighted p-adic data and analyze cancellation in the exact half-angle formulas.
+
+
+## Matrix synthesis update (2026-12-10)
+
+M-22 sharpens M-21: all six atom parities can be recovered from a minimal six-scalar observation basis, namely the physical A,B,C incidence rows, product-only selectors u and v, and the opposite-edge class [u q_B]. The inverse is explicit: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. This is an exact F2 statement and has an exhaustive 64-state audit. It does not determine valuation magnitudes or the Kummer-T index/sign. Next target: derive exact p-adic expansions of the half-angle parameters by K4 atom stratum and identify cancellation orders. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
+
+
+## New exact torsion/atom bridge (2026-12-10)
+
+Added `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` (M-23). The identities (EF+BC)(EF−BC)=A²D² and cyclic analogues give rationalized formulas for t_i, exact sum/difference valuation balances, and the necessary implication v_p(t_i)≠0 ⇒ p divides the corresponding endpoint pair (A,D), (B,D), or (C,D). For rank-two Kummer-T branches, this narrows the possible index from the physical atom: u excludes index 2, v excludes 3, e excludes 1; q-atoms do not distinguish indices. This is not a complete atom-to-index map or a global obstruction. Next: resolve valuations of the sum/difference factors in each atom stratum, especially at p=3 and p=5.
+
+
+## Ordinary-edge atom to torsion-index theorem (M-24)
+
+A new exact weighted refinement resolves the torsion index for every odd p|N in the three atoms u=(A,C), v=(A,B), e=(B,C): compare the two endpoint valuations; the larger endpoint selects t1, t2, or t3 according as it is A, B, or C. The proof handles possible cancellation in the denominator of the selected parameter, and cyclic symmetry gives all three atoms. In the all-odd rank-two Kummer-T branch, the existing exact-one allocation theorem then identifies this as the unique nonunit coordinate. The three diagonal atoms q_A,q_B,q_C and D-only/no-atom primes remain unresolved. See `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md`; this is not a global obstruction.
+
+
+## 2026-12-10 update: M-25 diagonal-atom completion
+
+Added DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. In the all-odd rank-two Kummer-T branch, q_A,q_B,q_C force t_1,t_2,t_3 respectively; a prime supported only on D is impossible because all three torsion parameters would be nonunits. Combined with M-23 and M-24, the unique nonunit T-index is now determined for every odd p|N support stratum: all six atoms and singleton A/B/C. The sign of v_p(t_i), hence the signed Delta factor, still depends on the corresponding sum/difference factor. No global cuboid obstruction is claimed.
+
+
+### M-25 refinement: edge-supported prime partition
+
+The support-to-index classification gives pairwise-coprime squarefree factors \(N_1,N_2,N_3\) with \(N_{\rm odd}=N_1N_2N_3\) and \(N_1\mid A,N_2\mid B,N_3\mid C\). In the K4 graph, ordinary edges orient toward the higher-valuation endpoint; diagonal edges orient toward their A/B/C endpoint; D-only support is impossible. The matrix decoder identifies support, while the valuation leader supplies the orientation on the ordinary triangle.
+
+
+## 2026-12-10 literature-driven update
+
+Added LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It mines the exact Peschmann genus-three curve, Kummer character and 2-descent support rules; the master-tuple fiber theorem and its bounded m,n<=100 frontier; the explicitly conjectural exponent-one Gaussian blocker; Sharipov's S3-multisymmetric factor equations; Top–Yui's two separate semi-perfect Kummer surfaces; Tou's 2025 rational-cuboid elliptic parameterization; and Ramsden–Sharipov's earlier 2-/3-descent. Main new cross-program target: pull back the three Peschmann descent functions to the six physical atom divisors and compare their valuation-incidence matrix with M-22/M-25. No new global obstruction is claimed.
+
+
+## 2026-12-10 literature and matrix update
+
+The literature synthesis adds an (S_3)-equivariant refinement of M-22: all six permuted minimal observation matrices have rank six, with exhaustive checks over all 384 permutation/vector cases. See `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` and `s3_equivariant_atom_decoder_audit.py`.
+
+
+## 2026-12-10: Asiryan exact point identification
+
+The three repository parameters \(t_1,t_2,t_3\) are exactly the first coordinates of Asiryan's three positive rational points on \(D_N:N\eta^2=t-t^3\), with \(N=\operatorname{sf}(ABCD/2)\). M-25 therefore refines the local prime support of those three points: for odd \(p\mid N\) in the all-odd rank-two T branch, exactly one \(t_i\) is nonunit and \(p\mid N_i\mid\) its corresponding physical edge. Asiryan's unconditional rank theorem says these three points generate a subgroup of rank at least two; his paper also corrects a parity gap in the original Paulsen–West proof. Fixed-\(N\) finiteness from arXiv:2609.38650 does not imply total finiteness or nonexistence.
+
+
+## 2026-12-10 literature update: Cipollini genus-five Kummer crosswalk (M-26)
+
+Added GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md. The standard master tuple maps exactly to the direct genus-five curve in Cipollini's arXiv:2609.14526 by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). Its four split elliptic quotient points have explicit correlated halves, so all four 2-Kummer images are trivial. M-25's \(N_i\)-partition translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). This is a cross-coordinate identity, not an obstruction. Cipollini and Peschmann report exclusion of all 2,040 admissible fibers with \(m\le100\); no result for larger \(m\). The all-order p-adic height-tail proof is in Cipollini's companion package and has not been independently audited or replayed here. The new priority is to pull back the six atom divisors to the four elliptic halves and investigate their local denominators.
+
+
+## New cross-coordinate result (2026-12-10)
+
+- **M-27:** the explicit halves on the three pairwise elliptic quotients of the genus-five curve have Kummer coordinates given by pairwise products of ([t+y_i]), ([t+y_j]), and ([y_i+y_j]). Under the physical master-tuple map, the six linear forms are (B+E,B+G,B+D,E+G,E+D,G+D), forming a second K4 incidence pattern. This reuses the opposite-edge pairwise-product matrix but does not identify the two underlying class systems. The next open bridge is valuation incidence from these six sums to the original six gcd atoms and the M-25 torsion index.
+
+
+## New genus-five half-Kummer local crosslink (2026-12-10; M-28)
+
+The six half-point sum factors `(B+E,B+G,B+D,E+G,E+D,G+D)` have five square-product difference identities and one exceptional product `A^2-C^2`. In the all-odd rank-two Kummer-T branch, M-28 derives the local sum-valuation parity vector for every odd `p|N` support stratum using M-25. The three pairwise elliptic-half Kummer vectors form a `9×6` F2 map of rank 5, with kernel generated by the common six-edge twist. This is a new exact local cross-coordinate calculation relative to the inspected repository materials; absolute novelty is not established. It is not a global obstruction. The fourth quotient `E_Sigma` and simultaneous local-image compatibility remain open. Audit script: `genus_five_sum_kummer_local_fingerprints_audit.py` (identities and 64-state matrix only).
+
+
+## Fourth genus-five quotient completion (2026-12-10; M-29)
+
+The fourth elliptic quotient `E_Sigma` has now been incorporated. Its explicit half has Kummer coordinates equal to the pairwise products of `(E+G,E+D,G+D)`, the fourth face of the six-sum K4. The full four-quotient `12×6` map still has rank 5 and common-twist kernel `(1,1,1,1,1,1)`; the fourth quotient adds no independent F2 row. This is an exact algebraic completion of the incidence picture, not a new local obstruction. The next target is the actual simultaneous local Kummer image, not another parity-rank calculation. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+
+## Two-face local Kummer support (2026-12-10; M-30)
+
+Combining M-28's physical atom-to-sum parity table with M-29's four-face Kummer matrix gives a sharper local shape theorem: whenever the single potentially odd sum-edge bit is nonzero, exactly the two elliptic quotient faces incident to that sum edge have nontrivial half-point Kummer vectors, each with two nonzero coordinates. The physical support-to-edge map includes `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, and singleton `B→EG`. The `u`, singleton-A, and singleton-C strata give the zero vector. This remains a local necessary pattern, not a Selmer contradiction.
+
+
+## Dual quotient K4 interpretation (2026-12-10; M-31)
+
+The M-30 two-face law can be rephrased on the dual K4 whose vertices are the four genus-five elliptic quotient halves. For a nonzero local bit, the physical supports `v,e,q_A,q_B,q_C` and singleton `B` map bijectively to the six dual edges. The `u`, singleton-A, and singleton-C strata give zero; singleton-D is impossible in the T branch. This is a combinatorial packaging of M-28–M-30, not additional arithmetic or an obstruction. See `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md`.
+
+
+## Exact torsion-valuation magnitude update (2026-12-10; M-32)
+
+A re-audit of the M-24 ordinary-edge proof found that its index conclusion was correct but its claim that the selected valuation is always positive was too strong. For equal-valuation summands in the selected denominator, the sum and difference valuations are `{m, 2r-m}`; either factor may carry the high valuation. The corrected result is that the selected torsion valuation has exact absolute value equal to the endpoint valuation gap on ordinary-edge atoms. Combining this with the already-proved diagonal-atom and singleton-support cases yields M-32: the exact magnitude is the endpoint gap on `u,v,e`, the endpoint sum on `q_A,q_B,q_C`, and the lone valuation on singleton `A,B,C`. The sign remains unresolved and determines the signed `Delta_i` factor. The atom-to-index classification is unchanged. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`; M-24 and the torsion/atom crosswalk were corrected accordingly. This is local arithmetic progress, not a global cuboid obstruction.
+
+
+## Keyword-guided archive sweep (2026-12-10)
+
+Added `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md`. The sweep follows the repository's current concepts into Peschmann's primary E1 text, Cipollini's genus-five/four-quotient work, Sato's global cuboid-surface manuscript, Solovyov's common-odd-leg divisor coordinates, Asiryan's degree-12 Sharipov factorization, and the Asiryan rank/fixed-squareclass results; Yi Yu's prime-cofactor paper was accessible only at abstract/metadata level. Key exact crosslink: repository M-04 refines Peschmann Lemma 4.13 by splitting the same normalization gcd into two coprime factors. New questions include a Gaussian two-channel gcd layer, a signed torsion/Gaussian valuation bridge, and a divisor-to-six-atom map. Evidence cautions are explicit: E1 remains conjectural; Sato's AI-generated manuscript has a consistent count (92 curves on the singular surface; 140 after adding 48 exceptional curves), but its proof remains unaudited; Solovyov's divisor chart is useful but two proof gaps remain; Yi Yu's proof is unaudited; the Sharipov factorization result leaves 22 patterns. No new global cuboid obstruction is claimed.
+
+
+**Latest internal crosslink:** M-34 unifies physical atom support, torsion index/magnitude, and genus-five half-Kummer quotient-face support in a single local fingerprint table. The F2 incidence audit passes: support-state map rank 6, face-edge map rank 3, full Kummer map rank 5, and all 64 parity vectors respect the common twist. This remains branch-specific and is not a cuboid obstruction.
+
+
+## Signed torsion valuation update (2026-12-10; M-35)
+
+The sign ambiguity in M-32 is now isolated as an exact residue character. For the selected t_i, the normalized leading-unit ratio of the two equal-valuation factors in its product-difference identity is rho_i in {+1,-1}; the sign of v_p(t_i) is positive for rho_i=+1 and negative for rho_i=-1. Each rho_i splits into two local orientation signs of hypotenuse/leg pairs. This is more precise than the earlier statement that the sign depends on which sum/difference factor is highly divisible: it identifies the exact residue bit and the pairs controlling it. The current physical-atom and genus-five F2 matrices still do not determine that bit. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md and its local valuation audit. No global obstruction is claimed.
+
+
+## Coupled 5-adic torsion-sign test (M-36; 2026-12-10)
+
+The q_A branch at p=5 has now been tested against all four coupled Pythagorean equations, not just the EF±BC product identity. The local data A=25,B=1,C=32 give square values 626,1649,1025,1650, all squares in Q_5. The two E-root branches E≡±1 mod 5, with F≡2 mod 5, give opposite signs v_5(t_1)=±3 while t_2,t_3 stay units. The support remains q_A and the triple (A,G,D) has total 5-adic valuation 4, meeting the Plick budget. Thus the elementary coupled local system and the 5^4 budget do not fix the sign. This does not lift to a global integer cuboid and leaves master-tuple/global constraints as the next possible source. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md.
+
+
+## Master-tuple 5-adic sign involution (M-37; 2026-12-10)
+
+The M-36 q_A local sign ambiguity persists after passing to standard Euclid master parameters and imposing both square conditions. With x=a/b, x↦−1/x preserves U_1/V_1 and reverses W_1/V_1; the master norm M and E1 norm f_1 depend on these orientation factors only through squares. Thus rho_1 and v_5(t_1) reverse while the local physical ratios and square conditions remain fixed. This is a Q_5-local statement, not a positive coprime integer lift. Exact integer gcd normalization and Peschmann's global E1 blocker data remain untested as possible discriminants. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
+
+
+## Signed q_A channel and E1 blocker test (M-38; 2026-12-10)
+
+The q_A torsion sign is exactly the character of the signed gcd channel carrying p: d_{++},d_{--} give +1; d_{+-},d_{-+} give −1. The perfect-cuboid product-only gcd lemma excludes d_{--} but leaves both signs. Two positive integer Master-Hits exhibit opposite signs with q_A=5 and the same E1 valuation signature (2,1,1); both also satisfy the observed exponent-one blocker condition against the full 29-entry canonical list. Their f_1 values are nonsquares, so this does not lift to a perfect cuboid or address the additional f_1-square condition. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
+
+
+## Nested master/E1 Gaussian-square reduction (M-39; 2026-12-10)
+
+The master and E1 square conditions are now coupled by the identity f1=M+(U1U2)^2. If both norms are squares, (T,U1U2,S) is a Pythagorean triple, primitive after dividing by h=gcd(T,U1U2). In Gaussian form (T+iU1U2)/h is a square up to a unit. The primitive master and E1 Gaussian integers are also squares up to units, and their shared imaginary coordinate imposes the ratio d/g0. This sharpens the remaining task to compatibility of two linked Gaussian-square parameterizations with the signed gcd channels. No contradiction has yet been derived. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## Three-triangle Gaussian gluing (M-40; 2026-12-10)
+
+The three M-39 normalization gcds have been identified exactly with physical gcd atoms: (d=ge), (g_0=gq_C), and (h=gq_A). The normalized Gaussian integers are the primitive cuboid triangles ((B,C,G)), ((E,C,D)), and ((A,G,D)). The common sides yield a compact side-gluing system for their three Euclid parameter pairs. This clarifies M-39's geometric content but does not itself create an obstruction. See `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
+
+
+## Targeted literature keyword sweep (2026-12-10)
+
+Added `LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md`. The targeted search rechecked the Peschmann genus-three/Kummer, master-tuple and E1 papers; Cipollini's 968-fiber genus-five/four-quotient descent; Asiryan's rank and fixed-squareclass finiteness papers; and Stoll–Testa's global cuboid surface. It also recovered and read Horie–Yamauchi, arXiv:2512.22520, computing the cuboid-surface (L)-function and the rank-64 Picard Galois module. Added source record `SRC-HORIE-YAMAUCHI-L` to `research/sources.json` and bibliography. Key boundary: the global Picard/modular representation layer is not yet identified with physical gcd-atom support or Kummer-half valuation characters. No mathematical claim was added or promoted; the new atom-to-Frobenius and atom-divisor pullback questions remain open.
+
+
+## Primary-source E1 literature correction (2026-12-10)
+
+Re-read arXiv:2605.00573 directly in HTML. Its HTML title is “Odd-exponent blockers and a Mordell–Weil construction of Euler bricks”; the universal exponent-one blocker (Conjecture 4.1) and normalized E1 square obstruction (Conjecture 4.14) are explicitly open, with finite verification on 151,575 fully factored Master-Hits. Proposition 4.10 supplies a useful new local filter: unequal valuations of the two real coordinates (W_1U_2) and (U_1V_2) force an even valuation of (f_1), so an odd blocker requires equal-coordinate valuations and cancellation. The paper's Remark 2.3 also says it does not claim every primitive body cuboid is a Master-Hit; reconcile this scope with the companion 2604.28072 classification theorem before merging. See `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md`. No claim-ledger status was promoted.
+
+
+## Latest exact E1 / signed-channel connection (M-41, 2026-12-10)
+
+The four signed master gcd factors now have an exact Gaussian interpretation. Peschmann's two Gaussian gcds factor as G_+=d_{+-}d_{-+} and G_-=d_{++}d_{--}. For every odd p|q_A, the M-38 torsion residue rho_1 is −1 exactly on G_+ and +1 exactly on G_-. This identifies the q_A torsion-sign bit with the choice of Gaussian gcd channel. Since the squares G_+^2 and G_-^2 divide f1 by Peschmann Remark 4.20, every q_A prime has f1-valuation at least two and is a parameter-coincidental prime; it cannot be an exponent-one or outside-parameter blocker. Exponents 3,5,... remain possible, and the result does not prove E1. Exact proof and audit: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py. The exact identity passed 543,169 admissible tuples in the bounded audit.
+
+
+## M-42 — Gaussian channel as the missing torsion-sign coordinate (2026-12-10)
+
+Composed M-35, M-36, M-37, and M-41. For odd p|q_A, the torsion sign bit equals the indicator of Peschmann's G_+ Gaussian gcd channel; equivalently it is the sum of the two hypotenuse/leg orientation bits. The M-36/M-37 local involution flips this bit while preserving the physical support, endpoint valuations, master/E1 square conditions over Q_5, and the complete M-28/M-34 half-Kummer parity fingerprint. This is an exact local identifiability result, not a global sign obstruction. The practical implication is to augment the parity matrices by the signed Gaussian channel rather than adding more unweighted F2 rows. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-43 — crossed triangle split-prime support (2026-12-10)
+
+From M-40, D=q_C(r^2+s^2)=q_A(R^2+S^2), with gcd(q_A,q_C)=1. Therefore q_A divides r^2+s^2 and q_C divides R^2+S^2. Primitive parameter coprimality forces every odd prime dividing either q_A or q_C to be 1 mod 4. The same reduction identifies E/C (and B/C) as square roots of -1 modulo q_A primes; the relative root orientation is E/B, one factor of the M-35/M-42 torsion sign. This is a necessary condition and local orientation interpretation, not a sign obstruction. No restriction on e modulo 4 follows from the same argument. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44 — exact coprime Brahmagupta split of E1 (2026-12-10)
+
+Define R=W1W2+V1V2=(am+bn)^2+(an+bm)^2 and L=W1W2−V1V2=(am−bn)^2+(an−bm)^2. Then f1=RL. The exact identities q_B=gcd(W2,V1), q_C=gcd(W1,V2), and gcd(R,L)=q_Bq_C show that E1 is equivalent to both R/(q_Bq_C) and L/(q_Bq_C) being squares, separately and coprimely. Combining M-41/M-42 with Peschmann's G_+^2|R and G_-^2|L, the q_A torsion sign specifies which normalized square side contains its channel. This is a sharper necessary-condition package, not an obstruction. The bounded regression tested 543,169 admissible primitive opposite-parity tuples plus the two M-38 controls. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md and brahmagupta_e1_gcd_square_split_audit.py.
+
+
+M-44's equivalent valuation formulation is v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2 for every prime p. On the two M-38 controls with H=1, the q_A prime 5 is square-extracted on L for the positive torsion sign and on R for the negative sign, exactly as predicted by M-41/M-42; the other side still has odd-exponent factors. The factor-by-factor decompositions are recorded in the M-44 note.
+
+
+## Latest E1 descent attempt (2026-12-10)
+
+M-45 rewrites the M-44 simultaneous square condition as an equivalent coprime parameter system
+\[
+H(r^2+s^2)=W_1W_2,\qquad Hrs=2abmn,
+\]
+where H=q_Bq_C, gcd(r,s)=1, and (r,s) have opposite parity. The even member is forced to have 2-adic valuation 1+v_2(abmn), hence at least 3. This is a sharper exact parameterization of E1, but the elementary prime-allocation descent stalls after the cross-gcd (H) removes the obvious common prime support. The unresolved step is to combine this system with the Master-Hit quartic; no E1 or global nonexistence proof is claimed. See `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` and Peschmann's still-open E1 Conjecture 4.14 (source `SRC-PES-E1`).
+
+
+## Literature follow-up (2026-12-10)
+
+A further targeted search using the new M-22/dual-K4/half-Kummer vocabulary found no exact prior cuboid-literature match for the six-atom decoder, but did re-read Cipollini's arXiv:2609.14526 primary PDF. It records the precise 2-primary-only scope of the odd-index Kummer projection and corrects the genus-three fiber resultant in Peschmann's earlier paper to 16 U^8 (the typo does not affect smoothness or genus). The all-order p-adic height tail derivation remains a package-level audit task. No new theorem claim was added. See `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md`.
+
+
+## Peschmann programme one-run synthesis (2026-12-10)
+
+Added `PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md`. The three listed Peschmann papers form distinct layers: (1) genus-three/Kummer reduction with residual descent classes; (3) complete master-tuple coverage plus 1,072 unconditional fixed-fiber exclusions; (2) Master-Hit Mordell–Weil generation plus conjectural universal exponent-one blocker and E1. Key source correction: Paper 2's blocker statement is Conjecture 4.1, not a theorem; `theorem_check.py` checks only currently fully factored database records. Paper 3's 1,072/2,040 result is bounded to max(m,n)<=100; Cipollini completes the other 968 bounded fibers. The note crosslinks the Peschmann g+/g- and R/L factorization with M-41–M-45, identifies the ~45% symmetric Gaussian-prime square-factor residual, and records code/README reproducibility caveats. No new mathematical claim is added.
+
+
+## Literature crosslink: torsion translation and local factorization (2026-12-10)
+Added LITERATURE_CROSSLINK_KUMMER_TRANSLATION_AND_LOCAL_FACTORIZATION_2026-12-10.md after reading the primary texts of Peschmann arXiv:2604.09328 and Asiryan arXiv:2611.10012, 2610.25319, and 2510.11768. New synthesis: Peschmann's function-field translation character and 2-descent three-bit support are distinct from the repository's prime-local torsion-sign character; the missing atom-to-descent pullback is stated explicitly. M-43's q_A/q_C split-prime support is compatible with Peschmann's Gaussian norm filter, but the Gaussian integers/norms are not identified. Asiryan's degree-12 paper supplies an all-prime root-valuation lemma and a Q2 factor-degree alternative, excluding 54 of 76 complete factorization patterns but neither rational roots nor full irreducibility. Its 3|r local ramification case is not the repository's 3-adic torsion asymmetry. The degree-10 paper uses rank-one Chabauty at 3 on a fixed genus-two curve, not the physical 3-adic atom data. No new cuboid obstruction or absolute novelty claim is added.
+
+
+## M-46 — sparse local Kummer image (2026-12-10)
+A new exact synthesis combines M-28 and M-29. The full 12x6 four-quotient Kummer matrix has rank 5 and kernel the common all-one twist, but M-28 restricts each admissible odd-prime local sum-parity vector to Hamming weight at most one. Since differences of two such vectors have weight at most two, the common twist cannot identify two admissible states. Therefore the four-quotient Kummer data reconstruct all six local sum parities in the all-odd rank-two T branch. A nonzero output identifies one sum edge and hence one of six physical support strata via M-34; zero output retains ambiguity. Created LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md and local_kummer_sparse_image_audit.py. Exhaustive JS audit passed: rank 5, kernel {000000,111111}, seven distinct sparse images, and each nonzero state affects exactly two quotient faces with Kummer-vector weight two on each. This is not a global obstruction and inherits M-28's branch scope.
+
+
+## Signed local-to-global consolidation (M-47, 2026-12-10)
+
+The q_A local fingerprint now has an exact endpoint in the global E1 factorization. For odd p|q_A, the physical support and M-32 fix t_1 and its absolute valuation; M-46 recovers the second-K4 sum-parity state when nonzero; M-35/M-41/M-42 identify the independent torsion sign with G_+ versus G_-; and M-44's coprime factorization f_1=R_0L_0 with gcd(R_0,L_0)=1 makes that sign choose the unique E1 side containing p. New M-47 states that after removing the known Gaussian square G_+^2 or G_-^2, the residual exponent on that side must be even if E1 holds. This is a precise local-to-global compatibility condition, not an obstruction: both signs remain possible, other primes must also satisfy square parity, and analogous Gaussian channels outside q_A are unknown. See SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md.
+
+
+## Diagonal-atom E1 support stratification (M-48, 2026-12-10)
+
+The three diagonal atoms now have different proved roles in the Brahmagupta E1 split. q_A primes are outside H=q_Bq_C and M-41/M-47 assign them to exactly one signed Gaussian channel and one normalized E1 side. M-48 proves q_B/q_C primes are instead in the common content H and divide neither G_+ nor G_-; E1 requires the residual exponents after removing H to be even on both sides. The q_B/q_C torsion signs rho_2,rho_3 are explicit but not yet linked to the residual-side leading-unit selector. Ordinary atoms u,v,e remain unclassified by this particular E1 factorization. No global obstruction follows.
