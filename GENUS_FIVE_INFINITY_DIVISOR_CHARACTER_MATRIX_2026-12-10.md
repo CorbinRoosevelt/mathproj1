@@ -130,7 +130,7 @@ H_3=
 0&1&1\\1&0&1\\1&1&0
 \end{pmatrix}.
 \]
-It has rank two and common-flip kernel. M-88 identifies the same \(H_3\) as the linear part of the affine torsion-orientation matrix O2. The present 8-point character table explains the natural source of the six linear forms and the missing triple character, but it still does not identify Kummer squareclass inputs with Gaussian orientation inputs.
+It has rank two and common-flip kernel. M-88 identifies the same rank-two pairwise-sum operator as the linear part of the affine torsion-orientation matrix O2, up to output-row permutation. The present 8-point character table explains the natural source of the six linear forms and the missing triple character, but it still does not identify Kummer squareclass inputs with Gaussian orientation inputs.
 
 The divisor calculation also does not create a new arithmetic restriction by itself: each divisor displayed is principal, being the divisor of its named function. Its value is in organizing the functions by the deck-group character table and isolating the triple-character genus-two quotient.
 
