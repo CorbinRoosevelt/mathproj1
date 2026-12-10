@@ -152,3 +152,8 @@ Exact Gaussian gcd channel factorization: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_
 ### Gaussian channel completes the q_A torsion-sign coordinate (M-42)
 
 M-42 composes the M-35 orientation character with M-41's exact Gaussian gcd factorization: for odd p|q_A, the signed torsion bit is exactly the indicator p|G_+=d_{+-}d_{-+}, while the opposite sign is detected by G_-=d_{++}d_{--}. M-36/M-37 show that this bit flips while the physical support, valuation weight, coupled square equations, and all six half-Kummer sum-parity bits remain fixed locally. The Gaussian channel is therefore the missing signed coordinate; another unweighted F2 incidence matrix cannot recover it. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+### Crossed triangle gluing and split-prime atom support (M-43)
+
+The M-40 crossed hypotenuse equations imply q_A | r^2+s^2 and q_C | R^2+S^2 for the primitive parameter pairs of the two body-diagonal triangles. Hence every odd prime in q_A or q_C is 1 mod 4 and splits in Z[i]. For p|q_A, E/C and B/C are explicit roots of -1 modulo p; their relative sign is the E/B factor in the M-35/M-42 torsion character. This connects the global atom support, local Gaussian orientation, and signed gcd channel without selecting either torsion sign. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
