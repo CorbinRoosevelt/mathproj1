@@ -229,3 +229,8 @@ M-22 reconstructs physical atom parity; M-23–M-25 and M-32 attach the unique t
 ## Three derived-triangle normalizers in the observation row space
 
 The three derived-triangle gcd parities are \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\), where \(a,b,c\) are the physical A/B/C incidence rows. Their 3-by-6 atom matrix has rank two and lies entirely in the physical row space. Thus the K4 perfect-matching normalizer system is a redundant observation layer, consistent with M-77's minimal six-observation decoder. Exact K4 organization and pairwise normalizer gcds: THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Three-triangle cut-space crosslink
+
+The new `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` lifts the physical atom-to-index table into a second six-bit K4 incidence vector: the p-divisible normalized legs of the three matching-derived triangles. The vector is one of the four vertex stars, hence lies in the K4 cut space. The original atom vector and this leg vector use the same six physical edge labels but represent different things; the star map is a valuation-dependent transform and should not be treated as a coordinate identity.
