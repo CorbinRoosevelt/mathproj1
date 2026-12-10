@@ -1474,7 +1474,13 @@ All quotients are integral; no pairwise-coprimality among these factors is asser
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
 \]
-In particular each displayed factor divides r, so \(d_0^2\mid m/h=r^2\). Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
+In particular \(q_1^2\mid z\), and
+\[
+\boxed{\frac{g h_{1,x}h_{1,y}}{s}
+=\frac{g}{s_0h_{1,z}}=d_0q_1,\qquad
+(d_0q_1)^2\mid m/h=r^2.}
+\]
+Thus \(d_0q_1\mid r\). This is the corrected trimmed residual-square statement; it does not imply \((g/s)^2\mid m\). Full case proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
 
