@@ -177,3 +177,8 @@ The three derived-triangle gcd normalizers form the complementary four-cycles of
 ## Cross-family corollary: three-triangle torsion star code
 
 `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` composes M-76's three primitive matching triangles with M-78's complete atom-to-torsion-index table and M-82's q_B/q_C valuation equality. For every odd p|N in the all-odd rank-two T branch, exactly one leg in each primitive triangle is divisible by p, and the three selected legs form one vertex-star of the physical K4. The star center is B for t2, C for t3, and A or D for t1 according to the q_A valuation leader. This is a corollary inside the existing seven-family architecture, not an eighth family or a global obstruction.
+
+
+## Coupled six-Gaussian prime generator: orientation quotient (2026-12-10)
+
+The six primitive Gaussian triangles now have a common split-prime exponent generator (12 exponent coordinates from six normalized hypotenuse valuations and six orientation bits) together with exact physical shared-side equations. On q_A/q_B/q_C support, the M-35 torsion characters are the pairwise body-orientation products rho_1=-sigma_B sigma_C, rho_2=-sigma_A sigma_C, rho_3=-sigma_A sigma_B. The orientation map has rank two and the simultaneous-conjugation kernel <111>. This gives an explicit M-78/M-79 interface, while keeping the M-53 conjugate/direct composition bit and the residual EF/BC selector distinct. The shared-side equations remain nonlinear in Gaussian exponents. Full derivation and algebraic audit: COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md and coupled_six_gaussian_generator_audit.py.
