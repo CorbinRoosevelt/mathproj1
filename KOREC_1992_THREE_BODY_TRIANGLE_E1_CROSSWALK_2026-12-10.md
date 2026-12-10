@@ -216,3 +216,7 @@ The paper says its main lower bounds rely on computer computation and does not p
 ## M-82 residual-parity boundary
 
 Korec's Theorem 3.2 remains exactly the face equation B^2+C^2=G^2 and does not determine lambda_p. A separate physical product-diagonal valuation argument now proves that q_B/q_C residual E1 exponents are automatically even (and vanish for q_B/q_C primes in N in the all-odd T branch). This is M-82, not a consequence of Korec's k_i allocation. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+## Third-wave common-hypotenuse literature crosslink
+
+The AMRAL 2026 body-diagonal paper independently reworks the common-hypotenuse Gaussian allocation picture and extends its case analysis to (g=p^2q). This confirms that the 3-body Gaussian allocation and conjugate-state distinctions are established prior art; its 22 open orbits are a finite unresolved frontier, not an exclusion. Its 2-adic seven-state lemma may be translated into the repository's (q_A,q_B,q_C) primitive normalizations, but no such exact translation is yet proved. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
