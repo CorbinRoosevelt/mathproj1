@@ -336,7 +336,7 @@ A further literature check of yachi's current Lean project (main commit \`fa9f1a
   \]
   is never \(2^k m^2\). These are the three pairwise products of the Beauville square classes \(\mu_1,\mu_2,\mu_3\), so the \(\mu_i\) are pairwise distinct.
 - \`CongruentCharacters.lean\` realizes the corresponding three square classes as congruent numbers and proves local exclusions for classes \(p\,m^2\) with \(p\equiv3\bmod8\), and \(2p\,m^2\) with \(p\equiv5\bmod8\).
-- \`EdgeTwoPrimes.lean\` proves that every edge of a perfect cuboid has at least three distinct prime factors.
+- \`EdgeTwoPrimes.lean\` proves that every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors.
 
 The six gcd atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime, so each of the three four-factor products above is a disjoint union of prime supports. Since each product is not \(2^k\) times a square, each of the three subsets
 \[
