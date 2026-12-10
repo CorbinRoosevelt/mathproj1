@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "4c6a86c022bd56246d4f39fb6c657a8edbea077f",
+  "snapshot_commit": "76a12bc5628e29f17668627a257c34625c00c1e1",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 66,
   "artifacts": [
@@ -399,7 +399,9 @@
     {
       "path": "gaussian_gcd_signed_channel_audit.py",
       "kind": "verification_script",
-      "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization."
+      "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization.",
+      "blob_sha": "200d218550c77fc28bf2c5d6eb2ccffd466ee30a",
+      "size_bytes": 1321
     }
   ]
 }
