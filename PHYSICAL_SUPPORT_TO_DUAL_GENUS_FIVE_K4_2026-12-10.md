@@ -61,3 +61,8 @@ The dual graph is not the original physical gcd \(K_4\), nor is it the sum-\(K_4
 ## 4. Scope
 
 M-31 adds no arithmetic beyond M-28 through M-30. It does not force the local parity bit to be nonzero, determine the common square-class twist, or establish local Selmer incompatibility. Its value is organizational: it turns the physical support table into a six-edge labeling of the dual quotient graph, which is the natural object for the next simultaneous local-image analysis.
+
+
+## M-32 weighted refinement
+
+M-31 records the support-to-dual-edge map only when the corresponding sum-parity bit is nonzero. M-32 adds the independent torsion weight: the unique t-index is fixed by M-23–M-25 and its valuation magnitude is the physical endpoint gap, endpoint sum, or singleton valuation according to the support stratum. The sign remains unresolved.
