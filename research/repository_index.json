@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7133589bd151055e2ff8a5207854dea0a0db899f",
-  "count": 222,
+  "snapshot_commit": "81007235edf9bf06a1e7fd4e245a61e8fbed32fe",
+  "count": 224,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "d32f4c2321b4668582674178638256caa80a57d1",
-      "size_bytes": 22487,
+      "blob_sha": "9402831cd78c58f6ef353f85c6f9ceb291d56f24",
+      "size_bytes": 23111,
       "category": "structured_data"
     },
     {
@@ -199,6 +199,18 @@
       "path": "cross_gcd_trident_census.py",
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
+      "category": "computational_script"
+    },
+    {
+      "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
+      "blob_sha": "197ec8598f4814d072a32bd440d2aa7b2b014130",
+      "size_bytes": 7185,
+      "category": "research_note"
+    },
+    {
+      "path": "cross_triangle_euclid_factor_compensation_audit.py",
+      "blob_sha": "7b6477d5e184d31d8e42c788746e769b4e4b47ed",
+      "size_bytes": 1370,
       "category": "computational_script"
     },
     {
@@ -341,8 +353,8 @@
     },
     {
       "path": "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
-      "blob_sha": "7ec13fc9485cbf11dcd8deeb96cf20688507d49e",
-      "size_bytes": 7915,
+      "blob_sha": "86d89b6798bea791fe03f029e287910fc1d36d9d",
+      "size_bytes": 8473,
       "category": "research_note"
     },
     {
@@ -617,8 +629,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "feaaa9a440e60088f45713eb3a728511a9150673",
-      "size_bytes": 16853,
+      "blob_sha": "8e46f12c69bb4812586d8cdbd1a68a7a0febdf2a",
+      "size_bytes": 17468,
       "category": "research_note"
     },
     {
@@ -911,8 +923,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b33ed937f5cf927970f68158339199a73f8689fe",
-      "size_bytes": 33555,
+      "blob_sha": "a781e586c47437a47087cbd7dfe335439c7e8104",
+      "size_bytes": 34195,
       "category": "research_note"
     },
     {
@@ -953,14 +965,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "dcf2f98be1bec3535c9d069383b5a8c3a57147c1",
-      "size_bytes": 53143,
+      "blob_sha": "f16460dc1547f9c601c60a6877b720c94591d37f",
+      "size_bytes": 53863,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "0a71c3d4a9ee448189a7686a4fcb8cfa5c7f2969",
-      "size_bytes": 87205,
+      "blob_sha": "06c05af67d148b5e05113f615f791a1756a7f431",
+      "size_bytes": 89870,
       "category": "structured_data"
     },
     {
@@ -977,8 +989,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ba5546fd617b5f2945a12a2064a01227db2a4cb1",
-      "size_bytes": 43337,
+      "blob_sha": "c717fe4d7cddee216e4397caf4eece71f4254b8d",
+      "size_bytes": 43713,
       "category": "research_note"
     },
     {
@@ -989,8 +1001,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "09f7351ea344f99608d143be8d233306a53236fb",
-      "size_bytes": 84509,
+      "blob_sha": "7167cbf05c2774056ab4d92c0efc893a58203a55",
+      "size_bytes": 85232,
       "category": "research_note"
     },
     {
@@ -1169,8 +1181,8 @@
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "d16b732c3184322e7e1aefd2723d1731c17085e0",
-      "size_bytes": 17445,
+      "blob_sha": "f747ebbec906934f9aa10f1ec1ecb2044cf00dea",
+      "size_bytes": 18081,
       "category": "research_note"
     },
     {
@@ -1325,8 +1337,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "bc73290df7c3520fc1cf377aceeb9bada116c66e",
-      "size_bytes": 10869,
+      "blob_sha": "0eec667f88154f508e390b04b04afe571e2c0aaa",
+      "size_bytes": 11452,
       "category": "research_note"
     },
     {
