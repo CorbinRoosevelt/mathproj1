@@ -246,3 +246,8 @@ For odd p|q_A, q_A|g=d_{++}d_{--}d_{+-}d_{-+}, with the four factors pairwise co
 ## M-39 — nested master/E1 Gaussian-square condition (2026-12-10)
 
 The exact identity is f1−M=(U1U2)^2, where M=T² and f1=S². Thus a hypothetical perfect cuboid gives S²=T²+K² with K=U1U2 odd. For h=gcd(T,K), (T/h,K/h,S/h) is a primitive Pythagorean triple, so K/h=r²−s², T/h=2rs, S/h=r²+s². Equivalently (T+iK)/h=i(r−is)². Independently, the normalized master Gaussian integer (V1U2+iU1V2)/d is a Gaussian square up to a unit, and the E1 normalized Gaussian integer (W1U2+iU1V2)/g0 must also be one if f1 is square. Their shared imaginary coordinate couples the two parameterizations by the exact factor d/g0. This is a necessary-condition reduction only; no incompatibility is proved. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## M-40 — three primitive cuboid triangles and exact gcd gluing (2026-12-10)
+
+The M-39 normalizations are exactly physical triangle gcds: with (g=gcd(U_1,U_2)), (e=gcd(B,C)), (q_C=gcd(E,C)), and (q_A=gcd(A,G)), one has (d=ge), (g_0=gq_C), and (h=gcd(T,U_1U_2)=gq_A). Thus the three normalized Gaussian integers are ((B+iC)/e), ((E+iC)/q_C), and ((G+iA)/q_A), representing the three cuboid right triangles. Their shared sides give the exact three-parameter-pair gluing equations in the M-40 note. This is a precise coordinate bridge, not a new obstruction: the side-gluing system has not been shown insoluble.
