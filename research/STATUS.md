@@ -255,3 +255,8 @@ The sign ambiguity in M-32 is now isolated as an exact residue character. For th
 ## Coupled 5-adic torsion-sign test (M-36; 2026-12-10)
 
 The q_A branch at p=5 has now been tested against all four coupled Pythagorean equations, not just the EF±BC product identity. The local data A=25,B=1,C=32 give square values 626,1649,1025,1650, all squares in Q_5. The two E-root branches E≡±1 mod 5, with F≡2 mod 5, give opposite signs v_5(t_1)=±3 while t_2,t_3 stay units. The support remains q_A and the triple (A,G,D) has total 5-adic valuation 4, meeting the Plick budget. Thus the elementary coupled local system and the 5^4 budget do not fix the sign. This does not lift to a global integer cuboid and leaves master-tuple/global constraints as the next possible source. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md.
+
+
+## Master-tuple 5-adic sign involution (M-37; 2026-12-10)
+
+The M-36 q_A local sign ambiguity persists after passing to standard Euclid master parameters and imposing both square conditions. With x=a/b, x↦−1/x preserves U_1/V_1 and reverses W_1/V_1; the master norm M and E1 norm f_1 depend on these orientation factors only through squares. Thus rho_1 and v_5(t_1) reverse while the local physical ratios and square conditions remain fixed. This is a Q_5-local statement, not a positive coprime integer lift. Exact integer gcd normalization and Peschmann's global E1 blocker data remain untested as possible discriminants. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
