@@ -121,3 +121,8 @@ The sign is not selected even after imposing all four coupled Pythagorean square
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## M-42 signed-coordinate augmentation
+
+For q_A support, append the Gaussian channel bit gamma_1=1_{p|G_+} to the M-34 fingerprint. M-42 proves gamma_1 is exactly the torsion-sign bit, while M-36/M-37 show it is not a function of the existing support, valuation magnitude, or half-Kummer parity coordinates. The full local fingerprint is therefore augmented by a genuinely signed Gaussian coordinate; see GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
