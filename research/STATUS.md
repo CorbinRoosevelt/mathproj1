@@ -134,3 +134,8 @@ The residual class has exact local fingerprints: at 3 it is divisible by 3 iff 3
 ## Second-generation crosslink pass (2026-12-09)
 
 Added SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md and appended explicit cross-program links to the core six-atom, congruent-parameter, E1/5-adic, product-only, Kummer-T, rank-two, K3/Vojta, AMRAL p^2q, and Sharipov finite-sieve notes. The new matrix separates exact identities, theorem inputs, necessary conditions, audits, and speculative targets. It maps the full indexed file inventory into topic clusters and pairs major scripts/data with their evidence targets. No new mathematical claim ID was added: this pass is repository synthesis and cross-referencing, not a newly proved obstruction. The central open bridge remains physical atom -> half-angle index/sign -> signed Euclid factor. The perfect-cuboid problem remains open.
+
+
+## Third-generation synthesis: K4 graph model (2026-12-09)
+
+Added `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. The six pairwise gcd atoms are the six edges of (K_4) on (A,B,C,D). The physical incidence matrix is the binary vertex-edge incidence matrix; its kernel is the cycle space. Derived-triangle characters are cuts, the product-only selectors are the star at odd vertex (A), and the residual class (eq_Bq_C) is the opposite triangle (BCD). Either even-edge E1 selector detects an edge of that triangle and completes the support matrix. This explains the existing rank calculations without claiming a new cuboid obstruction. New priority: derive (or disprove) a signed weighted-edge-to-half-angle map using actual (p)-adic valuations of (t_i) and (EF\pm BC,EG\pm AC,FG\pm AB). See the new note for exact scope and questions.
