@@ -167,7 +167,17 @@ From \(r^2+k=ts_0^2\) and \(\gcd(r,k)=1\), it follows that
 \[
 \boxed{\gcd(t,k)=\gcd(t,r^2-k)=\gcd(s_0,k)=1.}
 \]
-For the last identity, a prime dividing \(s_0,k\) would divide \(r\), contradicting \(\gcd(r,k)=1\). Since \(r,s_0\) are odd and \(16\mid k\),
+For the last identity, a prime dividing \(s_0,k\) would divide \(r\), contradicting \(\gcd(r,k)=1\).
+
+Also
+\[
+\boxed{\gcd(r,s_0)=1.}
+\]
+Indeed, if \(p\mid s_0\) and \(p\nmid m\), then \(p\nmid r\) because \(r^2\mid m\). If \(p\mid s_0\) and \(p\mid m\), the exact one-coordinate formula above forces \(p\) to divide exactly one coordinate and \(v_p(\kappa)=v_p(m)\); hence \(v_p(h)=v_p(m)\) and \(v_p(r^2)=v_p(m)-v_p(h)=0\). Thus \(r,s_0,k\) are pairwise coprime:
+\[
+\boxed{\gcd(r,s_0)=\gcd(r,k)=\gcd(s_0,k)=1.}
+\]
+Since \(r,s_0\) are odd and \(16\mid k\),
 \[
 \boxed{t\equiv1\pmod8.}
 \]
