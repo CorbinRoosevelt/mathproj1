@@ -192,3 +192,8 @@ The six shared-D Pythagorean equations do not force the q_B residual factor thet
 ## Product-diagonal seventh-triangle crosslink
 
 The six additive Gaussian triangles have a multiplicative companion: (BC,AD,EF) is Pythagorean because (EF)^2=(BC)^2+(AD)^2. Its exact common gcd is uvq_Bq_C=uvH, with H the E1 common content. Thus the seven-triangle picture is six atom-normalized additive triangles plus one product-normalized triangle. Full proof and the primitive normalization are in PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md.
+
+
+## Coupled prime-generator completion (2026-12-10)
+
+The split-prime exponent pairs of all six normalized Gaussian integers are now assembled into the 12-coordinate generator matrix, with the physical shared-side equations written separately. On each diagonal-atom support, the corresponding M-35 torsion sign is the negative product of the two always-active other body-triangle slope orientations: rho_1=-sigma_B sigma_C, rho_2=-sigma_A sigma_C, rho_3=-sigma_A sigma_B. The 3x3 F2 character matrix has rank two and common-conjugation kernel. See COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md. The exponent matrix alone does not linearize shared-side cancellation, and the M-53 composition selector remains separate.
