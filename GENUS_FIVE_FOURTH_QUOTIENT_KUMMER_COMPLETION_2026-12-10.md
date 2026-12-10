@@ -136,3 +136,7 @@ The next useful calculation is not another rank count. It is to compute the loca
 ## M-30 local support corollary
 
 For each of the six one-edge basis states, the full four-quotient map has exactly two nonzero quotient Kummer vectors, one on each face incident to that edge; each such vector has Hamming weight two. M-28's physical prime table selects the edge, and M-30 records the resulting two-face support. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+
+## M-46 sparse-image corollary
+M-28's local image has Hamming weight at most one. Therefore the common-twist kernel in the full four-quotient Kummer map does not identify two admissible local states; see LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md.
