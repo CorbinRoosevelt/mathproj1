@@ -355,7 +355,7 @@
       "url": "https://arxivorg.ru/mathematics/fundamentalnoe-diofantovo-uravnenie-sovershennogo-kuboida-i-arifmeticheskie-ogra/",
       "type": "unreviewed_repository_preprint",
       "status": "useful_divisor_reformulation_with_proof_gap",
-      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Direct audit: lines 157-164 contain an invalid inequality in the proof that Z<0; the asserted single-root formula is therefore not established. Archive explicitly states it does not peer-review submissions. Useful source for the divisor viewpoint, not an established global theorem."
+      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Two direct proof gaps: (i) lines 157-164 use an invalid inequality to claim the quadratic denominator Z is always negative, so the selected single-root formula is not established; (ii) the claimed map in lines 203-205 to E_1: Y^2=X^3-X actually gives Y^2=X^3-u^2 X with u=x_1 x_2>1, so the fixed E_1 contradiction does not follow. Archive explicitly states it does not peer-review submissions. Useful divisor viewpoint, but do not rely on its two claimed eliminations as written."
     }
   ]
 }
