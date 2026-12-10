@@ -134,3 +134,8 @@ The theorem does not constrain the six Gaussian orientation bits individually, a
 - E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-53 q_B/q_C composition bit.
 - WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md — M-83 weighted matching-triangle leg support.
 - COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md — six-triangle Gaussian exponent generator and nonlinear gluing equations.
+
+
+## M-86 crosslink: completed weighted-star factor incidence
+
+M-86 resolves the local factor choice left open by M-85: each p-divisible matching-triangle leg from M-83 is assigned to its exact Euclid factor using the selected t_i valuation sign or unit-coordinate residue sign. The full eight-case table is in WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
