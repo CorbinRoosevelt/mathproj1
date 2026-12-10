@@ -460,15 +460,15 @@
     },
     {
       "path": "three_triangle_torsion_star_audit.py",
-      "blob_sha": "8e23ce93c9fe9341117eead25db1d39d79914713",
-      "size_bytes": 2294,
+      "blob_sha": "f1877458301f26f16a7284afadf726b2104f5cbf",
+      "size_bytes": 3369,
       "kind": "verification_script",
       "description": "Finite valuation-pattern audit for the three-triangle torsion-index star code, including the M-82 q_B/q_C valuation hypotheses."
     },
     {
       "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
-      "blob_sha": "64721e42751420e7c35c893a19a83851b9e30b42",
-      "size_bytes": 7203,
+      "blob_sha": "d8d7fcde39d87c840ce0ff533ad8b119e6208c68",
+      "size_bytes": 8386,
       "kind": "research_note",
       "description": "Prime-local star-code theorem: the unique torsion index selects one normalized leg in each of the three primitive matching triangles; the selected legs form a physical K4 vertex-star."
     },
