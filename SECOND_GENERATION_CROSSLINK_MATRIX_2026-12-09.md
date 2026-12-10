@@ -345,3 +345,8 @@ The fourth genus-five elliptic half `Q_Sigma` gives the missing triangle `(EG,ED
 ## M-30: the local two-face law
 
 M-28's atom-to-sum parity table and M-29's full four-quotient matrix imply that a nonzero local sum-edge bit is seen on exactly the two elliptic quotient faces containing that edge. This gives a compact physical-support-to-quotient-support law, including the diagonal-atom correspondence `q_A→GD`, `q_B→BD`, `q_C→ED`. The parity bit may vanish, and no local Selmer contradiction is claimed. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+
+## M-32 exact valuation-magnitude crosslink
+
+M-22 recovers the six atom support parities; M-23–M-25 identify the unique torsion index; M-32 now gives its exact valuation magnitude on every allowed odd-prime support stratum. Ordinary-edge atoms give the endpoint gap, diagonal atoms the endpoint sum, and singleton A/B/C supports the lone valuation. The sign remains a sum-versus-difference choice. This is complementary to M-28–M-31, which map the same physical support to the dual genus-five quotient K4. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
