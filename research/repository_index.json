@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "87e3a4f318c2dadabf09ab665d01775ec4d51e81",
+  "snapshot_commit": "c424fbbaf5c5faa924778a93d9ab0403bd415678",
   "count": 195,
   "entries": [
     {
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "fe831f10e95bb9c0b53c538a65f37b56c7ae708f",
-      "size_bytes": 14165,
+      "blob_sha": "c665db08871f05b8757d5d664adfc94c78a7aa3e",
+      "size_bytes": 14247,
       "category": "structured_data"
     },
     {
