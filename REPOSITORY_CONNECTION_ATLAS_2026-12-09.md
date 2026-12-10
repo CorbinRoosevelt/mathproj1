@@ -556,3 +556,8 @@ The 2026-12-10 keyword-guided sweep found three useful structural directions. Fi
 ### M-34: prime-local bridge from physical K4 to genus-five quotient faces
 
 The physical gcd-atom support, torsion valuation weight, and second sum-K4 Kummer face support are now combined in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This is a branch-specific local dictionary, not an identification of the two K4 graphs. The key separation: torsion index/magnitude may be nontrivial while the genus-five half-Kummer parity image is zero. The unresolved variable is the sign/sum-versus-difference factor.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
