@@ -142,3 +142,7 @@ No research note has been deleted in this cleanup. This preserves provenance and
 ## Repository architecture and preservation
 - `RESEARCH_ARCHITECTURE.md` — canonical conceptual map of mathematical objects and cross-cutting interfaces; defines the four databases (sources, claims, artifacts, files), evidence labels, preservation protocol, and safe migration policy. Existing root files are deliberately not moved.
 - `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` — additional literature on Paulsen–West congruent-number/Heron-angle condition, Tou rational-cuboid parameterizations, and adjacent parallelepiped/almost-cuboid literature.
+
+
+## Repository-wide second-generation crosslinks
+- SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md — cross-program graph, local-prime fingerprints, mathematical dependencies, script/data evidence edges, file-by-file topic routing, and prioritized open bridges.
