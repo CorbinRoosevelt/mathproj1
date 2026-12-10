@@ -539,3 +539,6 @@ The six half-Kummer functions (\tau+y_i) and (y_i+y_j) have divisors supported a
 ## Fifth elliptic factor (M-90)
 
 The complementary elliptic quotient E_B of the triple-product genus-two curve now has an explicit induced point P_B with trivial split-cubic Kummer image and an explicit half Q_B. Its Kummer map uses the same H3 pairwise-product matrix on three new weighted sums; those sums have two square-product difference identities and one exceptional (V^2-U^2)B^2 product. This extends the correlated five-point/five-half package but does not define the paper's full-five descent. See `GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md`.
+
+
+M-90's exceptional weighted-sum factor has a further local restriction: if an odd prime p divides V^2-U^2, then (2/p)=1, so p is 1 or 7 mod 8. Thus the exceptional fifth-half channel splits into a split-Q(i) part (1 mod 8) and an inert-Q(i) part (7 mod 8). No relation p|N or global realization is established.
