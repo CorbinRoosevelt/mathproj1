@@ -345,3 +345,8 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-27 genus-five half-Kummer interface
 
 `GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md` (M-27) depends on the genus-five coordinate/elliptic-half formulas in `GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md` and the standard split-cubic Kummer map. It reuses the pairwise-product quotient matrix from `OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md`. It is downstream of, but does not prove more than, M-25's atom-to-T-index support classification in `DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md`. The unresolved dependency is a valuation theorem connecting the six sum forms (B+E,B+G,B+D,E+G,E+D,G+D) to the six original gcd atoms and selected signed factors. No implication to G-01 is present.
+
+
+## M-28 dependency: physical prime support to genus-five half-Kummer data
+
+`M-25 -> M-27 -> M-28`: M-25 classifies the unique T-index from the physical atom; M-27 gives the six linear sum factors in the three elliptic halves; M-28 uses the exact sum–difference products to compute local parity vectors and the stacked rank-5 Kummer map. M-28's audit certifies identities and the F2 map only. Next dependency: add the fourth quotient `E_Sigma` and derive the simultaneous four-quotient local image. No arrow to G-01 is established.
