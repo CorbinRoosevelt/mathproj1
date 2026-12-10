@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "721abada029cd2dbb24bb084101179a16e85cb82",
+  "snapshot_commit": "adc81373f189ef7d40e9dff52f5ca38859889a28",
   "count": 205,
   "entries": [
     {
@@ -197,8 +197,8 @@
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
-      "blob_sha": "7201fbcc87109d173f850672d60e0ec8508cc851",
-      "size_bytes": 15011,
+      "blob_sha": "adfaf0aa3af70b2a0a9930befd4597d3cf75325a",
+      "size_bytes": 15782,
       "category": "research_note"
     },
     {
@@ -431,8 +431,8 @@
     },
     {
       "path": "KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md",
-      "blob_sha": "fa1196d9bec2548b211e39e317a539afd49e66c7",
-      "size_bytes": 5596,
+      "blob_sha": "6d4e87e89f93c4a3eab4404ae77c6435a4eaa9c7",
+      "size_bytes": 7179,
       "category": "research_note"
     },
     {
@@ -599,8 +599,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "b1c296c06b8aba84f3a599f629773d2dc19e86db",
-      "size_bytes": 12285,
+      "blob_sha": "0d3800e6648efef1d02501e064304ba01492896d",
+      "size_bytes": 12763,
       "category": "research_note"
     },
     {
@@ -917,14 +917,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "55c987fcb80574bee5e1e9b094494305da14ed2c",
-      "size_bytes": 48756,
+      "blob_sha": "42a3e1378d19d8534238191e4352930956da3e53",
+      "size_bytes": 49046,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "59c305a5c15491e14fc362c06fa091c2e1794908",
-      "size_bytes": 80366,
+      "blob_sha": "8adc39cd158a5d7dba6d0076be7bde8f27ee879f",
+      "size_bytes": 80608,
       "category": "structured_data"
     },
     {
@@ -953,8 +953,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "77c3d71acb8ae6b7ba32e89b9215d6de61a84694",
-      "size_bytes": 73883,
+      "blob_sha": "eb2c30e3c9d82bc15977efa82515729494f8acdc",
+      "size_bytes": 74270,
       "category": "research_note"
     },
     {
