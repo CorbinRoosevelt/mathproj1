@@ -24,7 +24,7 @@ There is **no local formalization of the perfect-cuboid reductions or theorems**
 | `torsion_t_branch_galois_action.py` | Galois-action consistency | Internal audit only |
 | `torsion_t_branch_real_component_audit.py` | Real-component check | Internal audit only |
 | `torsion_t_branch_rational_integral_sections.py` | Rational/integral section search | Search/check only |
-| `verify_p2q_discriminant_obstructions.py` | Exact raw discriminant map for all 22 frontier representatives plus the 14 closure/conjugate checks, quartic-to-elliptic birational identity, and finite-field point counts | Symbolic/finite checks only; the written 2-isogeny descent in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` carries the rank-zero proof |
+| `verify_p2q_discriminant_obstructions.py` | Exact raw discriminant map for all 22 frontier representatives plus the 14 closure/conjugate checks, quartic-to-elliptic birational identity, and finite-field point counts | Latest run PASS: 14 closure/conjugate checks, all 22 frontier representatives, quartic identity, and point counts. These are symbolic/finite checks only; the written 2-isogeny descent in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` carries the rank-zero proof |
 | `verify_split_line_curves.py` | Exact SymPy check of six split lines | Regression check; classification scope is only the tested line arrangements |
 | `verify_rational_line_pencil_branch_count.py` | Exact SymPy branch-count check for one pencil | Symbolic regression; fixed slope only |
 | `verify_vojta_k3_double_cover.py` | Checks branch nodes, identities, tangents in double-cover model | Symbolic regression; not independent AG proof |
