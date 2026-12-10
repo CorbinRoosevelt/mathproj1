@@ -355,3 +355,8 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-29 dependency: fourth quotient and complete sum-K4 face system
 
 `M-26 -> M-27 -> M-29`, with the local valuation input from `M-28`: the imported Cipollini half `Q_Sigma` factors into pairwise products of `(E+G,E+D,G+D)`. This is the fourth triangular face of the sum K4. Its three rows are already in the span of the first three quotient maps, so the full `12×6` map has rank 5 and common-twist kernel. Next task: local Kummer-image compatibility at each prime, not further F2 rank growth. No implication to G-01 is established.
+
+
+## M-30 dependency: sum-edge bit to two elliptic faces
+
+`M-28 -> M-29 -> M-30`: the physical atom determines at most one odd sum-edge bit; the four quotient maps assign that bit to the two triangular faces containing the edge. This gives an exact two-face local Kummer support pattern. It does not determine whether the bit is nonzero for a given prime, nor does it imply local Selmer incompatibility or G-01.
