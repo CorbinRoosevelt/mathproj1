@@ -521,3 +521,8 @@ The local factor-identification step left open by M-85 is now complete. For ever
 ## M-87: q_A Gaussian common half-angle twist (2026-12-10)
 
 For odd p|q_A∩N in the all-odd rank-two T branch, the Gaussian orientation signs epsilon_EB=E/B and epsilon_FC=F/C have product rho_1, while the two unit half-angle residues t_2,t_3 also have product rho_1. Therefore there is one common sign tau_p with t_2 residue=tau_p epsilon_EB and t_3 residue=tau_p epsilon_FC. This lifts the q_A product character to the two individual residues up to one bit; M-86 then locates p in the exact Euclid factors of triangles 2 and 3. The common twist is the remaining local degree of freedom; no relation across primes is proved. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
+
+
+## Cross-branch genus-five/K4 bridge (2026-12-10)
+
+A new exact crosswalk identifies the genus-five master-fiber curve as the B-star cover of the physical cuboid K4: it is the common scaling of (A,B,E), (B,C,G), and (B,F,D), with atom normalizers (v,e,q_B). Its six elliptic-half linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum matrix appears in the half-Kummer map and as the linear part of the affine torsion-orientation map O2; the inputs remain distinct and the three O2 rows are mutually exclusive support strata. See `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` and its audit. This is an exact crosslink, not a new Selmer obstruction. It does not define Cipollini's full-five descent; the unresolved audit gate in the 968-fiber branch remains open.
