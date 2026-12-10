@@ -448,3 +448,8 @@ A basis of ker(M) is k_1=(1,0,0,1,0,1), k_2=(0,1,0,1,1,0), k_3=(0,0,1,0,1,1). Th
 This gives a sharper formulation of the remaining incidence gap: after physical length support and product-only partial-coordinate labels are both recorded, the only undetected formal atom direction is the even-edge common atom multiplied by the two even-edge E1 cross-gcds. The E1 gcds, Kummer signed factors, 5-adic signature, and modular/Picard data are natural sources of additional information capable of detecting this direction, but no such implication is proved yet.
 
 The current indexed snapshot had 124 files before this addition; the index will be refreshed to include the new note and all updated metadata. The earlier 119-file counts above are historical snapshot counts, not current inventory claims.
+
+
+### E1 completion of the atom-visibility matrix
+
+The E1 normalization identities (h_i=gq_i), together with (q_A\mid g) and (q_B,q_C\perp g), show that the remaining formal kernel direction ([e q_B q_C]) is detected by either even-edge ratio (h_B/g=q_B) or (h_C/g=q_C). Over F2, adding the q_B or q_C selector to [M;P] raises rank 5 to 6; adding q_A does not. Thus one even-edge E1 orientation is enough to complete the six-atom support reconstruction. This is a precise cross-program visibility theorem, not an E1 obstruction: the square-sum condition itself remains unresolved.
