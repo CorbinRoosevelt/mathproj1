@@ -430,3 +430,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `genus_five_fifth_elliptic_half_audit.py` — symbolic duplication-formula and weighted-sum identity audit.
 
 M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Rightarrow p\equiv1,7\pmod8), with the split/inert distinction in \(\mathbb Q(i)\).
+
+
+## Five-factor Kummer gluing
+- `FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md` — M-91; exact affine relation of the fifth E_B Kummer vector to the four earlier quotient vectors and persistence of the common all-six twist.
+- `five_factor_kummer_glue_audit.py` — 15x6 rank/kernel audit and exhaustive 512-input affine identity check.
