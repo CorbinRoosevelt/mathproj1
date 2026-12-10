@@ -164,3 +164,7 @@ The M-40 crossed hypotenuse equations imply q_A | r^2+s^2 and q_C | R^2+S^2 for 
 The E1 norm factors as f1=R L, where R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2. An exact gcd computation gives gcd(R,L)=q_B q_C, so E1 is equivalent to the two separate coprime square conditions R/(q_Bq_C)=square and L/(q_Bq_C)=square. The q_A torsion sign chooses which side contains the Peschmann square-extracted channel: rho=-1 puts q_A primes in G_+^2|R, while rho=+1 puts them in G_-^2|L. Exact bounded audit: brahmagupta_e1_gcd_square_split_audit.py. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
 
 M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two M-38 controls place the q_A prime 5 on the R/L side selected by the torsion sign, while the other coprime factor retains the E1 obstruction.
+
+
+## E1 coprime-parameter descent attempt
+- [E1 coprime-parameter descent attempt](E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md) (M-45) — rewrites the M-44 pair of normalized square conditions as a single coprime product-and-sum system, extracts a forced 2-adic valuation on its even parameter, and records exactly where the elementary descent stalls. This is a reduction, not an E1 proof.
