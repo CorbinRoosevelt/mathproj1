@@ -210,3 +210,8 @@ For \(p\ge11\), retaining degrees \(0,\ldots,22\) of a degree-24 expansion and a
 ## Explicit half-point Kummer crosslink (M-27)
 
 The three pairwise elliptic halves have Kummer images that factor as pairwise products of ([t+y_i]), ([t+y_j]), and ([y_i+y_j]). In physical coordinates the six forms are (B+E,B+G,B+D,E+G,E+D,G+D), forming a second K4 on four labels. This is a concrete expression for the previously open half-coordinate/atom-divisor bridge, but its valuation relation to the original six gcd atoms remains open. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
+
+
+## M-28 crosslink — local valuation fingerprints of the half-Kummer sum graph
+
+`GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` derives the six sum–difference identities for the second K4 on `(B,E,G,D)`, gives the atom-stratum parity vectors for odd `p|N` in the all-odd rank-two T branch, and computes the stacked `9×6` half-Kummer map. Its rank is 5 with common-twist kernel `(1,1,1,1,1,1)`. The local vectors depend on minimum endpoint valuations in `v,e,q_B,q_C`; singleton `B` retains the exceptional `E+G` bit. The companion audit checks identities and all 64 matrix inputs, not the hand valuation proof. This is not a cuboid obstruction.
