@@ -5,6 +5,7 @@
 This repository is a research database, not a single linear proof. Its notes contain results with different scopes and evidence levels. Start with the canonical knowledge base below rather than the chronological handoff.
 
 ## Current theorem consolidation (2026-12-10)
+- [Valuation-leader star theorem](VALUATION_LEADER_STAR_THEOREM_2026-12-10.md) — branch-independent geometric theorem: the three matching-triangle legs divisible by an odd prime of N form the star at the unique largest p-adic vertex; in the all-odd rank-two T branch this recovers the torsion index.
 - [M-theorem consolidation map](M_THEOREM_CONSOLIDATION_2026-12-10.md) — consolidates 54 original component M-claims into 7 active theorem families (M-75–M-81), with lossless archives of all original claims and intermediate family layers, plus the unified prime-local/Gaussian structure.
 - [Crossed prime-support visibility map](CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md) — one table joining physical atom strata, torsion index/weight, genus-five Kummer edges, and the exclusive/common/invisible E1 layers.
 
