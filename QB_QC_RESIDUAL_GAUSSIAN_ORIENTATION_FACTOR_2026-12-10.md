@@ -149,3 +149,8 @@ E/A,\quad F/A,\quad G/B,\quad G/C,\quad
 F/B,\quad E/C,\quad K/T
 \]
 and the face/body Gaussian-square parameters. Then determine whether the shared-D Pythagorean parameter equations force a relation among the three remaining factors.
+
+
+## M-52 local test crosslink
+
+The proposed simplification lambda_p=rho_2 is not a consequence of the six Pythagorean equations alone: M-52 gives an exact 13-adic q_B-support solution with rho_2=1 but theta_B(K/T)=6 mod 13. The integral master-tuple/global compatibility question remains open. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
