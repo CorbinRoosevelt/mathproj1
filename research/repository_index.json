@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "35102cfd657f3822bfbf467cfeaaa6d0979b5810",
+  "snapshot_commit": "1e36f01e9ab446b64c786ffb2827adf0263046bf",
   "count": 179,
   "entries": [
     {
@@ -737,8 +737,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "0d1416c9e5821584f3cd63857cda41a7db6ff558",
-      "size_bytes": 21450,
+      "blob_sha": "52fecb28a7884d526f55b0a5f9eedc1b55f3dd52",
+      "size_bytes": 5009,
       "category": "research_note"
     },
     {
@@ -767,8 +767,8 @@
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "86c88887c743ebbd864949cab998ad24ea8f9876",
-      "size_bytes": 159557,
+      "blob_sha": "7ebf38f954a72e1f9fc0b34a20d407abb68d6d4d",
+      "size_bytes": 65732,
       "category": "transcript_or_legacy_note"
     },
     {
