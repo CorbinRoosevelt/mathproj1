@@ -402,3 +402,8 @@ q_A\mid g,\quad q_Bq_C\perp g,\quad
 through the signed \(g_+g_-\) split and the product-only support factors. At each prime dividing the odd edge, the one-partial-coordinate rule determines which of \(x,y,z\) can carry a non-extremal valuation.
 
 This is the new structural constraint established here. It does not prove E1 or nonexistence, but it replaces several independent-looking gcd and valuation cases with one coordinated prime-support architecture.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: read with ATOM_VISIBILITY_MATRIX_2026-12-09.md for the F2 selector completion; E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md for the unique-5-atom pullback; DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md for the three K_i characters; and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md for the corrected x,y,z support. The still-open map to TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md is atom -> half-angle index/sign, not merely a count of six objects.
