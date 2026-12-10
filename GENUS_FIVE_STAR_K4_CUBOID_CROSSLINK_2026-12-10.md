@@ -137,17 +137,17 @@ This matrix has rank \(2\), kernel \(\langle(1,1,1)\rangle\), and image the even
 
 ## 5. A repeated three-bit operator: Kummer pair-products and torsion orientations
 
-The same \(H_3\) occurs in the diagonal-atom Gaussian orientation map (O2) of the coupled six-Gaussian generator note. There, with \(s_A,s_B,s_C\) the body-triangle orientation bits and \(r_i=1_{\{\rho_i=-1\}}\), the stacked formula is
+The O2 matrix is a row permutation of the Kummer pairwise-sum matrix; both have rank two, common-flip kernel, and even-weight image. In the O2 row order used by the coupled six-Gaussian generator, write it as H3. There, with \(s_A,s_B,s_C\) the body-triangle orientation bits and \(r_i=1_{\{\rho_i=-1\}}\), the stacked formula is
 \[
 (r_1,r_2,r_3)^T
 =H_3(s_A,s_B,s_C)^T+(1,1,1)^T.
 \]
 Thus:
-- the genus-five half-Kummer pair-product map is the linear K3 coboundary/pairwise-sum operator \(H_3\);
+- the genus-five half-Kummer pair-product map is the pairwise-sum operator in Kummer output order (xy,xz,yz);
 - the torsion-orientation map is its affine translate by \((1,1,1)\);
 - both have the same common-flip kernel.
 
-This is an exact equality of binary linear operators, not an identification of their inputs or arithmetic meanings. In particular, the three rows of O2 refer to the mutually exclusive \(q_A,q_B,q_C\) support strata; they are not three simultaneous torsion signs at one fixed prime. The shared kernel is a common-twist ambiguity in the abstract three-factor pairwise map, not a new prime-local relation among \(\rho_1,\rho_2,\rho_3\).
+The matrices differ only by an output-row permutation; this is an equality of the underlying pairwise-sum operator, not an identification of their inputs or arithmetic meanings. In particular, the three rows of O2 refer to the mutually exclusive \(q_A,q_B,q_C\) support strata; they are not three simultaneous torsion signs at one fixed prime. The shared kernel is a common-twist ambiguity in the abstract three-factor pairwise map, not a new prime-local relation among \(\rho_1,\rho_2,\rho_3\).
 
 ## 6. What this adds to the cross-branch research map
 
@@ -180,7 +180,7 @@ Do not infer that the paper's phrase full-five 2-descent means five independent 
 ## 8. Prior-art and scope labels
 
 - **Imported / already in the repository:** the physical-coordinate map to the genus-five curve (GENUS_FIVE_KUMMER_ATOM_CROSSWALK, M-26); the six-atom K4 and M-22 decoder; the six Gaussian triangle network (M-50); the 12-coordinate generator and O2 (coupled six-Gaussian matrix); the four elliptic-half Kummer maps (M-27/M-29); the five-factor Jacobian reconstruction and the full-five audit warning (968-fiber docs/61).
-- **New crosslink in this note:** the explicit interpretation of that genus-five curve as the B-star \((v,e,q_B)\) cover; the expression of its three square roots in terms of the corresponding normalized Gaussian hypotenuses and atom normalizers; and the exact repeated \(H_3\) operator linking pairwise Kummer products to the affine torsion-orientation map.
+- **New crosslink in this note:** the explicit interpretation of that genus-five curve as the B-star \((v,e,q_B)\) cover; the expression of its three square roots in terms of the corresponding normalized Gaussian hypotenuses and atom normalizers; and the repeated rank-two pairwise-sum operator (up to output-row permutation) linking Kummer products to the affine torsion-orientation map.
 - **Not established:** a map identifying Kummer inputs with Gaussian orientation inputs; a Hensel/global realization of local orientation patterns; a new Selmer obstruction; a reconstruction of Cipollini's full-five algorithm; or unrestricted perfect-cuboid nonexistence.
 
 ## 9. Crosslinks
