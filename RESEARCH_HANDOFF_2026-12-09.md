@@ -1967,7 +1967,7 @@ The current yachi Lean main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 form
 - \(uveq_Aq_Bq_C\) is never \(2^k m^2\);
 - each of \(uvq_Bq_C,\ ueq_Aq_B,\ veq_Aq_C\) is never \(2^k m^2\), giving three pairwise-distinct Beauville square classes;
 - the corresponding three diagonal-sum products are congruent numbers with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\);
-- every edge has at least three distinct prime factors.
+- every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors.
 
 These are external formalized results, source-inspected but not rebuilt in this run. The six-factor pairwise-coprime structure makes each four-factor character product a disjoint union of gcd-atom supports. At least two distinct atoms must have nontrivial odd squarefree part; if exactly two, they must lie in different pair-intersection classes \(\{u,q_B\},\{v,q_C\},\{e,q_A\}\).
 
