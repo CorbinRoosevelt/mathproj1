@@ -195,3 +195,8 @@ Next research questions:
 - M-43: CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md
 - M-44: BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md
 - M-47: SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md
+
+
+## 8. Bounded regression audit
+
+The companion script support_stratified_e1_common_content_audit.py checks the exact gcd identity, the modular exclusion from both G_±, and the leading-unit cancellation cases for every admissible primitive opposite-parity pair of Euclid parameters with all four parameters below 28. It passed on 23,104 admissible parameter quadruples and 6,542 common-content prime incidences. This is a finite regression check only; the proofs above are the universal arguments.
