@@ -1742,3 +1742,23 @@ Using \(t_jt_k=1-t_i(t_j+t_k)\), this is
 \rho_i^2=\frac{1-t_i^2}{1-s t_i+t_i^2},\quad s=t_1+t_2+t_3.
 \]
 These coordinatewise square conditions, the prime partition \(N=N_1N_2N_3\), and the symmetric rational-circle condition \(A^2+B^2=4\) are now the exact residual arithmetic package for the all-odd T-target. No contradiction has yet been extracted from their simultaneous rational solvability. See ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
+
+
+## §78. Markov-Hurwitz reformulation of the all-odd T residual system (2026-12-09)
+
+Set \(v_i=(1+t_i)/(1-t_i)>1\). The compatibility equation becomes
+\[
+v_1v_2v_3+1=\sum_{i<j}v_iv_j+\sum_i v_i.
+\]
+The two Kummer product squares imply \(\prod v_i=W^2\) and \(W^2+1=Z^2\) for positive rationals \(W,Z\). Writing \(q=t_1t_2t_3=Nr^2\), the elementary symmetric sums of the \(v_i\) are
+\[
+\sigma_1=1+Nr^2(W^2+1),\quad
+\sigma_2=W^2-Nr^2(W^2+1),\quad
+\sigma_3=W^2.
+\]
+Thus the \(v_i>1\) must be the three rational roots of
+\[
+X^3-\bigl(1+Nr^2(W^2+1)\bigr)X^2
++\bigl(W^2-Nr^2(W^2+1)\bigr)X-W^2.
+\]
+This is an exact Markov-Hurwitz-type reformulation. The cubic surface and square product alone have rational examples; the extra hyperbola, q-squareclass, and coordinatewise square conditions are essential. No Vieta-jumping descent has been found. Full derivation in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md, §8.
