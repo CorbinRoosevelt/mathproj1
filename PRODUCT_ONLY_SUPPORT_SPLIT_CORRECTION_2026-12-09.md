@@ -296,6 +296,15 @@ This proves the displayed factorization and, in particular, \(h_1\mid guv\). Sin
 \]
 This replaces the old relation \(r=(g/s)uv\), which relied on the invalid assumption \(h_1=1\).
 
+There is a useful fully integral form. Let \(\tau\) be the part of \(s_0\) supported on primes dividing \(m\), so \(s_0=\sigma\tau\), and write \(g=\sigma g_m\). Since \(g=d_0d_{++}=d_0\sigma q_0\), one has \(g_m=d_0q_0\). Cancelling \(\sigma\) in \(r s_0=guv/h_1\) gives
+\[
+\boxed{r\tau=\frac{d_0q_0uv}{h_1}
+=d_0\left(\frac{q_0}{h_{1,z}}\right)
+\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
+\]
+Every quotient on the right is an integer by the h1 placement just proved. This is an exact factorization; no pairwise-coprimality among its four displayed factors is asserted.
+
 ## 7. Research status
 
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
