@@ -192,3 +192,8 @@ The literature synthesis adds an (S_3)-equivariant refinement of M-22: all six p
 ## 2026-12-10: Asiryan exact point identification
 
 The three repository parameters \(t_1,t_2,t_3\) are exactly the first coordinates of Asiryan's three positive rational points on \(D_N:N\eta^2=t-t^3\), with \(N=\operatorname{sf}(ABCD/2)\). M-25 therefore refines the local prime support of those three points: for odd \(p\mid N\) in the all-odd rank-two T branch, exactly one \(t_i\) is nonunit and \(p\mid N_i\mid\) its corresponding physical edge. Asiryan's unconditional rank theorem says these three points generate a subgroup of rank at least two; his paper also corrects a parity gap in the original Paulsen–West proof. Fixed-\(N\) finiteness from arXiv:2609.38650 does not imply total finiteness or nonexistence.
+
+
+## 2026-12-10 literature update: Cipollini genus-five Kummer crosswalk (M-26)
+
+Added GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md. The standard master tuple maps exactly to the direct genus-five curve in Cipollini's arXiv:2609.14526 by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). Its four split elliptic quotient points have explicit correlated halves, so all four 2-Kummer images are trivial. M-25's \(N_i\)-partition translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). This is a cross-coordinate identity, not an obstruction. Cipollini and Peschmann report exclusion of all 2,040 admissible fibers with \(m\le100\); no result for larger \(m\). The all-order p-adic height-tail proof is in Cipollini's companion package and has not been independently audited or replayed here. The new priority is to pull back the six atom divisors to the four elliptic halves and investigate their local denominators.
