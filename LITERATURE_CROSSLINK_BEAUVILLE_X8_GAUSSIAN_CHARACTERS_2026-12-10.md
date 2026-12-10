@@ -159,6 +159,14 @@ y^2=x^3+16R^4N_0^2
 - Ramsden–Sharipov: https://arxiv.org/abs/1303.0765
 - Sato manuscript: https://hexagonmath.org/2612.00964v1
 - yachi formalization: https://github.com/yachi/lean-playground
+- Uludağ (2004): https://arxiv.org/abs/math/0304412
+- Holzapfel (2004): https://www.math.hu-berlin.de/~zyska/Holzapfel/Articles/2004.pdf
+- Holzapfel–Petkova (2013): https://doi.org/10.1007/978-3-0348-0487-5_11
+- Kobayashi–Nakamura–Sakai (1989): https://doi.org/10.3792/pjaa.65.238
+- Stover (2011): https://arxiv.org/abs/1005.4436
+- Bakker–Tsimerman (2018): https://doi.org/10.1112/S0010437X1700762X
+- Kani (2014 conference abstract): https://www2.cms.math.ca/Reunions/hiver14/res/pdf/aag-ek.pdf
+- Sato computational companion: https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0
 
 
 ## 8. The Picard modular tower: an exact subgroup match across three papers
