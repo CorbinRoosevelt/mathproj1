@@ -287,3 +287,7 @@ This exact translation does not identify the M-51 residual selector lambda_p wit
 ## Third-wave common-hypotenuse integration
 
 The new synthesis THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md places the Gaussian PPT group and the AMRAL common-hypotenuse (p^2q) work alongside the existing M-41–M-53 channels. Wongpradit–Sangwisut's Theorem 12 gives a free-abelian prime-Gaussian-hypotenuse factorization for each primitive Gaussian triple; it does not solve the six-triangle gluing problem. AMRAL's 2-adic seven-state lemma is a separate valuation layer and leaves 22 (p^2q) orbits open. The key next construction is a six-triangle Gaussian generator matrix with conjugate-prime exponents and shared-side constraints.
+
+## Earlier general prior art: Zanardo–Zannier (1991)
+
+The group operation on primitive Pythagorean triples is already the multiplication law on the norm-one torus (N_{K(i)/K}(x)=1), under ((a,b,c)\mapsto a/c+i b/c), in Zanardo–Zannier (1991). Their Theorem 3 constructs the free part from split prime ideals with an ideal-class-group correction; for (K=\mathbb Q), (\mathbb Z[i]) is a PID and the correction vanishes. Their Proposition 6 identifies the global unit torsion as (\{\pm1,\pm i\}) when (S=R[i]). Thus the 2023 Gaussian group paper is a later explicit specialization, not the origin of the group law. Keep the local M-42 conjugate-prime orientation bit distinct from global unit torsion. Full reading and exact scope are recorded in THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
