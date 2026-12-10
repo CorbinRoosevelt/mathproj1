@@ -195,3 +195,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Genus-five / Kummer literature crosswalk
 - GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md — exact master-tuple-to-Cipollini genus-five coordinate map, four split elliptic quotient points and explicit correlated halves, Kummer-triviality, M-25 prime-partition translation, bounded 2,040-fiber literature frontier, and the unverified companion-package height-tail audit gap.
+
+- `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` — M-28 local valuation-parity table from physical gcd atoms to the six genus-five half-point sums; exact sum–difference identities and rank-5 Kummer incidence map with common-twist kernel.
+- `genus_five_sum_kummer_local_fingerprints_audit.py` — symbolic identity and exhaustive 64-state F2 matrix audit for M-28; not a proof of the valuation table.
