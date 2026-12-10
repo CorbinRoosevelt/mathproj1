@@ -236,3 +236,8 @@ The synthesis highlights that the torsion index and magnitude can be fully deter
 ## M-37 — master-tuple 5-adic sign involution (2026-12-10)
 
 On the M-36 q_A local fiber, write x=a/b. The exact involution x↦−1/x preserves U_1/V_1=(x²−1)/(2x) and reverses W_1/V_1=(x²+1)/(2x). Thus A/B and all squared master/E1 conditions are preserved, while rho_1=(W_1/V_1)(W_2/V_2) changes sign. For A/B=25 and A/C=25/32, the two x-roots are 25±√626; choosing √626≡1 (mod 5) gives opposite residues, while the second pair can be held on its + branch. Both signs therefore occur on the same Q_5-local master-parameter fiber with M and f_1 square. This is a local theorem only: positivity, integer coprimality, exact gcd normalization, and the global E1 blocker data are not established. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
+
+
+## M-38 — signed-gcd character and E1 blocker compatibility (2026-12-10)
+
+For odd p|q_A, q_A|g=d_{++}d_{--}d_{+-}d_{-+}, with the four factors pairwise coprime, so p lies in exactly one channel. Modulo p, W_1/V_1 is −1 on a+b and +1 on a−b; W_2/V_2 is −1 on m+n and +1 on m−n. Hence rho_1 has channel signs d_{++}: +1, d_{--}: +1, d_{+-}: −1, d_{-+}: −1. For a perfect cuboid the product-only gcd condition excludes d_{--}, but both signs remain among the other channels. Exact positive Master-Hit examples (13,2,32,13) and (72,23,94,39) realize opposite signs with q_A=5 and identical h valuation (2,1,1); both f_1 factorizations have exponent-one primes coprime to all 29 Peschmann canonical expressions. Neither example has f_1 square. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` and its audit script.
