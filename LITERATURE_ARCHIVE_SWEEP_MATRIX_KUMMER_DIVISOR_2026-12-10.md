@@ -163,4 +163,7 @@ The bibliography chain from Sato's manuscript has now been followed to the prima
 
 **Important conflicting prior claim.** Holzapfel's 2004 paper, Section 7, states that Γ/Γ(2) is the binary octahedral group 2O. This is incompatible with the later Holzapfel–Petkova 2013 and Sato 2026 computation Γ/Γ(2)≅Z/2×S4: both groups have order 48 but differ in involution count (one versus 19). Sato explicitly flags the 2004 description as incompatible with his lattice. The 2013 H–P quotient and Sato's computed element-order distribution agree; exact reduction-kernel conventions should still be compared. See SRC-HOLZAPFEL04 and the detailed crosswalk.
 
+**Independent numerical foundations.** Kobayashi–Nakamura–Sakai (1989), full note read, supplies the log-canonical orbifold Miyaoka–Yau inequality whose equality characterizes finite-volume complex 2-ball quotients. Stover (2011), full paper read, gives orbifold Euler–Poincaré characteristic 1/32 for the standard Gaussian Picard lattice. The explicit integral change-of-basis matrix P in the detailed crosswalk identifies Stover's Hermitian form with Sato's; 1536·(1/32)=48 matches Sato's reported orbifold Euler number. This conditional volume check is M-33 and does not verify Sato's index or uniformization.
+
+
 See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md for the detailed group comparison and the proposed six-dimensional sign-character / gcd-atom divisor map.
