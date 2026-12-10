@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "54042b9318e97e41dc67d0c216ede195a277dc57",
+  "snapshot_commit": "4afb759bd4ebf6a59943bfccedfeb471798947bf",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 59,
   "artifacts": [
