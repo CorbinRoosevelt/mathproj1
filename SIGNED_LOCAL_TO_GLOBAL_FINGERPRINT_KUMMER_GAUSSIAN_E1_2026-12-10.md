@@ -90,6 +90,9 @@ Combining with M-42:
 
 The nondivisibility of the opposite factor follows from \(\gcd(R_0,L_0)=1\). Therefore the sign does more than label a Gaussian gcd: it uniquely chooses the one normalized E1 factor in which p occurs.
 
+This also explains why q_A is currently the distinguished atom in this interface. The two other diagonal atoms q_B and q_C are exactly the common content H=q_Bq_C removed from R and L. A prime on either of those atoms is, by definition, in the shared gcd layer before the coprime square split; it cannot be assigned to exactly one of R_0,L_0 by the same argument. Any extension of the torsion-sign/Gaussian map to q_B or q_C must therefore first describe how its contribution is distributed inside H and how the two unnormalized factors R,L retain that common prime-power content. It would be incorrect simply to copy the q_A side-selection statement to q_B or q_C.
+
+
 Define the nonnegative residual exponents
 \[
 \kappa_p^- = v_p(R)-2v_p(G_+)\quad(\rho_1=-1),
