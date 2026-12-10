@@ -205,3 +205,8 @@ The normalized primitive edges satisfy Y=vV_1 and Z=uV_2 with u,v odd, so
 \boxed{|v_2(Y)-v_2(Z)|\ge2,\quad 4\mid Y,\quad 4\mid Z.}
 \]
 Thus at least one of the two even edges is divisible by 16. This is an elementary consequence of the standard primitive Pythagorean parametrization and the master condition, not an independent new theorem from the R26 package. It is also consistent with the package's own disclaimer that it does not prove cuboid nonexistence.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
