@@ -377,3 +377,7 @@ Since p^h divides D, BC, and EF on either stratum, this yields
 Thus lambda_p squared minus one is a quadratic residue. M-52's lambda_13=6 passes (6^2-1=9 mod 13), so this is a real compatibility restriction but not a side selector or obstruction. See E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md.
 
 The q_A/q_B/q_C diagonal-atom trichotomy is recorded in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`: q_A is exclusive and sign-selected (GD edge); q_B/q_C are common-content and composition-selected (BD/ED edges). Do not infer the q_A sign from its Kummer edge parity.
+
+### Cross-family corollary: product-diagonal primitive triangle
+
+PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves in the hypothetical primitive perfect-cuboid domain that (EF)^2=(BC)^2+(AD)^2 and gcd(BC,AD,EF)=uvq_Bq_C=uvH, with H=q_Bq_C the E1 common content. The primitive normalized triple gives a geometric interpretation of the M-54 q_B/q_C residual ratio. This is a hand-proved corollary inside M-75/M-79, not a new active theorem family or a global obstruction. The integer-D hypothesis is essential.
