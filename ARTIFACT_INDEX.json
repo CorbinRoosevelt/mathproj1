@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-09",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "4e463cec2593e43e82bd90f3f4f945bf2440ee33",
+  "snapshot_commit": "6e353b071275a8daa33553a7c3365f0e436fefcc",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 52,
   "artifacts": [
@@ -314,8 +314,8 @@
     },
     {
       "path": "cross_gcd_trident_census.py",
-      "blob_sha": "5c9df1132ad76ed0fd3ef96b9601db5003d69121",
-      "size_bytes": 4534,
+      "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
+      "size_bytes": 6530,
       "kind": "verification_script"
     }
   ]
