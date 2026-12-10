@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Registry:** `research/sources.json` (106 source records as of 2026-12-10)
+**Registry:** `research/sources.json` (107 source records as of 2026-12-10)
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
@@ -147,4 +147,7 @@ The detailed crosswalk is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTE
 - **aomussi, perfect-cuboid-curves computational companion, tag v1.0.0 (commit 7270ef1).** Source-inspected README and scripts; not executed here. Appendix A.5 finite sweeps are consistency checks only and do not enter the proof. [Code](https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0).
 
 **Group-theoretic crosswalk.** Sato's index-24 subgroup \(\Gamma_P=\pi_2^{-1}(Z(G_2))\) is the same Gaussian Picard subgroup as Holzapfel–Petkova's \(\Gamma'=\langle\Gamma(2),\sigma_0\rangle\). Its index-64 level-four subgroup \(\Lambda\) has quotient \((\mathbb Z/2)^6\), matching the sign deck group of the cuboid surface. The full quotient of order 1536 has the same exact extension by \((\mathbb Z/2)^6\) and \(S_4\) as Stoll–Testa's full automorphism group. The detailed comparison and the caveat that Sato's uniformization remains unverified are in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+
+
+- **R.-P. Holzapfel, “Complex Hyperbolic Surfaces of Abelian Type,” Serdica Math. J. 30 (2004), 207–238.** Primary manuscript read, especially §7 on the Kummer surface of the rational-cuboid problem. It gives a Picard modular ball quotient model of the Gaussian Kummer surface, but its claim that Γ/Γ(2) is binary octahedral conflicts with Holzapfel–Petkova (2013) and Sato (2026), who compute Z/2×S4. These order-48 groups are nonisomorphic; the discrepancy is explicitly preserved for further audit. [PDF](https://www.math.hu-berlin.de/~zyska/Holzapfel/Articles/2004.pdf).
 
