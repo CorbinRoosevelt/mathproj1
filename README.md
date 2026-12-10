@@ -80,3 +80,8 @@ The minimal M-22 decoder has six transported versions under (S_3) acting on (A,B
 
 
 - [Genus-five Kummer / six-atom crosswalk](GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md) — exact master-tuple map to Cipollini's genus-five curve, four correlated elliptic halves, Kummer constraints, and the M-25 edge-prime partition in Euclid variables.
+
+
+### Genus-five half-Kummer local fingerprints (M-28)
+
+The second K4 on `(B,E,G,D)` is now connected locally to the original six gcd atoms: `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` gives the six sum–difference identities, the odd-prime atom-stratum parity table, and the rank-5 common-twist kernel of the stacked three-quotient Kummer map. The result is branch-specific and is not a perfect-cuboid obstruction.
