@@ -129,3 +129,8 @@ This is a bounded consistency check of the local valuation formulas, not a proof
 ## Cross-program links (second-generation)
 
 Cross-program links: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md is the corrected support foundation; CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md identifies the unique possible partial-coordinate atom; ATOM_VISIBILITY_MATRIX_2026-12-09.md packages that information as selector P. The next bridge is the translation of m_1 square valuations into master-tuple signed factors and E1.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
