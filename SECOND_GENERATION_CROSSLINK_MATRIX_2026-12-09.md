@@ -313,3 +313,12 @@ The six physical gcd atoms are paired by opposite K4 edges. With X=[u q_B], Y=[v
 ## 10. Joint reconstruction theorem (M-21)
 
 Stacking physical incidence M, product-only selector P, and opposite-edge pairing O gives rank 6 over F2. Only O's first two rows are needed once M and P are present. The M+P residual cycle is the B-C-D triangle; M+O alone has rank 4 and a two-dimensional kernel. The combined three views therefore reconstruct all six atom parity bits. This is not the same as the M-20 common-twist recovery: M-20 reconstructs three opposite-pair square classes from the Beauville classes plus L, while M-21 reconstructs the six underlying atom parity coordinates from three incidence projections. See the joint reconstruction note and audit script.
+
+
+## 12. Minimal basis refinement (M-22)
+
+M-21 used the full M,P,O stack. A sharper basis selects only six rows: the physical A,B,C incidence rows, the P rows selecting u and v, and O_1=u+q_B. If the observations are (a,b,c,U,V,X), then the inverse is
+\[
+u=U,\ v=V,\ q_B=X+U,\ q_A=a+U+V,\ e=b+V+X+U,\ q_C=c+b+V+X.
+\]
+This is dimension-minimal and gives a constructive decoder for all six atom parities. It removes the D incidence row, the q_A product-only selector, and two opposite-pair rows from the full stack. It remains a parity-only result. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md and minimal_atom_reconstruction_audit.py.
