@@ -18,6 +18,8 @@ Assume the all-odd rank-two Kummer relation has target T=(N,0). In the positive 
 \kappa(P_i)=
 ([N(1-t_i^2)],[2Nt_i(1-t_i)],[2N(1-t_i)]).
 \]
+For the 2-torsion point T, the second component uses the standard root-point convention in the full 2-descent map: at the root X=N it is represented by (N-0)(N-(-N))=2N^2, whose squareclass is [2]. It is not obtained by substituting X=N into the non-torsion formula [X-N].
+
 Multiplying the three coordinates and setting the result equal to
 \(\kappa(T)=([N],[2],[2N])\) gives
 \[
