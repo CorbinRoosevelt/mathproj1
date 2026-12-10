@@ -171,6 +171,33 @@ The polynomial identity
 \]
 shows that, when \(m(m-\kappa)\ne0\), the equations \(F_1=F_2=0\) are equivalent to \(F_2=F_3=0\). Their weighted degrees are \(5,6\). On \(F_3=0\), the \(A,\kappa\) Jacobian minor for \((F_2,F_3)\) is \(4Am\kappa\), also nonzero at every cuboid point. The scheme \(F_2=F_3=0\) has its own boundary components on \(m=0\), so this is an equation change on the open branch, not yet a clean projective compactification.
 
+The residual-component intersection with \(Y_0\) is constrained by \(F_3=0\), hence by
+\[
+S=0,\qquad \kappa=m,\qquad A^2Q=2m^2.
+\]
+On the chart \(z\ne0\), put \(u=x/z\), \(v=y/z\), \(a=A/z\). Then
+\[
+u^2+v^2=1,\qquad a^2(1-u^2v^2)=2u^2v^2.
+\]
+Parametrize the conic by
+\[
+u=\frac{2t}{1+t^2},\qquad v=\frac{1-t^2}{1+t^2}.
+\]
+After removing rational square factors, the resulting double cover is birational to
+\[
+\boxed{W^2=2f_+(t)f_-(t),}
+\]
+where
+\[
+f_+(t)=t^4-2t^3+2t^2+2t+1,\qquad
+f_-(t)=t^4+2t^3+2t^2-2t+1.
+\]
+The exact checks \(\gcd(f_+,f_-)=1\) and
+\(\operatorname{disc}(f_+)=\operatorname{disc}(f_-)=2304\)
+show that \(f_+f_-\) is squarefree of degree eight. The smooth projective model is therefore a genus-three hyperelliptic curve. By Faltings' theorem its rational points are finite.
+
+This is a useful candidate for the conductor/intersection curve, but the equality between this curve and the full conductor of the normalized residual component still has to be proved. It does show that the explicitly identified intersection locus contributes only finitely many rational points; it does not control other exceptional curves on the residual surface.
+
 **Vojta target:** isolate the residual component(s) of \(X\) by saturation with \(m-\kappa\), compute their normalizations and conductor divisors, and resolve the remaining boundary. Determine whether the resulting log-canonical divisor is big. Then apply Vojta to the smooth projective resolutions and analyze every exceptional curve. Vojta does not automatically give finiteness if all relevant points lie on an exceptional curve.
 ## 6. Research status
 
