@@ -1,0 +1,152 @@
+# The product square class of the three congruent-number parameters
+
+**Date:** 2026-12-09  
+**Status:** elementary hand theorem in the hypothetical-perfect-cuboid setting; literature comparison completed against the sources listed below. This is a new explicit crosswalk in the inspected corpus, not a claim that its ingredients are new or that it advances global nonexistence.
+
+## 1. Statement
+
+Let a hypothetical primitive perfect cuboid have odd edge \(A\), even edges \(B,C\), face diagonals
+\[
+E^2=A^2+B^2,\qquad F^2=A^2+C^2,\qquad G^2=B^2+C^2,
+\]
+and space diagonal \(D\). Put
+\[
+N=\operatorname{sf}(ABCD/2).
+\]
+Asiryan's positive half-angle parameters (with the above edge/diagonal labels) are
+\[
+t_1=\frac{AD}{EF+BC},\qquad
+t_2=\frac{BD}{EG+AC},\qquad
+t_3=\frac{CD}{FG+AB}.
+\]
+Then
+\[
+\boxed{[t_1t_2t_3]=[ABCD/2]=[N]\quad
+\text{in }\mathbb Q^\*/\mathbb Q^{\*2}.}
+\]
+
+In particular, the product square class is not a free parameter of the positive cuboid configuration: it is fixed by the cuboid's congruent-number invariant.
+
+## 2. Proof from the three derived Pythagorean triangles
+
+The three derived right triangles are
+\[
+(AD,BC,EF),\qquad (BD,AC,EG),\qquad (CD,AB,FG),
+\]
+since
+\[
+(AD)^2+(BC)^2=(EF)^2,\quad
+(BD)^2+(AC)^2=(EG)^2,\quad
+(CD)^2+(AB)^2=(FG)^2.
+\]
+Let their leg gcds be
+\[
+K_A=\gcd(AD,BC),\quad K_B=\gcd(BD,AC),\quad
+K_C=\gcd(CD,AB).
+\]
+The six-gcd crosswalk already established in CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md and DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md gives
+\[
+K_A=uvq_Bq_C,\quad K_B=veq_Aq_C,\quad K_C=ueq_Aq_B.
+\]
+Consequently
+\[
+\boxed{K_AK_BK_C=(uveq_Aq_Bq_C)^2.}\tag{2.1}
+\]
+
+For a primitive Pythagorean triple \((r,s,h)\), the Euclid parametrization gives:
+- if \(r\) is odd and \(s\) is even, then \(h+s\) is a square;
+- if \(r\) is even and \(s\) is odd, then \(h+s\) is twice a square.
+
+After dividing each derived triangle by its leg gcd, the three parameters become
+\[
+t_1=\frac{AD/K_A}{EF/K_A+BC/K_A},
+\]
+\[
+t_2=\frac{BD/K_B}{EG/K_B+AC/K_B},
+\qquad
+t_3=\frac{CD/K_C}{FG/K_C+AB/K_C}.
+\]
+This is exactly Asiryan's formula \(t_i=U_i/(H_i+V_i)\) for a rational right triangle of area \(ABCD/2\).
+
+Write \(\beta=v_2(B)\), \(\gamma=v_2(C)\). The master parity lemma (also independently recorded in AMRAL R26) gives
+\[
+\beta,\gamma\ge2,\qquad |\beta-\gamma|\ge2.
+\]
+The six gcd atoms show that \(K_A\) is odd and
+\[
+v_2(K_B)=v_2(K_C)=\min(\beta,\gamma).
+\]
+Thus \(AD/K_A\) is odd, while exactly one of \(BD/K_B\) and \(CD/K_C\) is even.
+
+If \(r\) is the numerator leg in \(r/(h+s)\), the primitive-triple facts above say
+\[
+\left[\frac r{h+s}\right]=
+\begin{cases}
+[r],&r\text{ odd},\\
+[r/2],&r\text{ even}.
+\end{cases}
+\]
+Therefore exactly one factor of \(2\) is removed from the product of the three numerator legs. More explicitly, if \(\beta<\gamma\), then
+\[
+[t_1]=[AD/K_A],\quad [t_2]=[BD/K_B],\quad
+[t_3]=[CD/(2K_C)];
+\]
+if \(\beta>\gamma\), the factor \(2\) occurs in \(t_2\) instead.
+
+Multiplying in either case,
+\[
+[t_1t_2t_3]
+=\left[\frac{A B C D^3}{2K_AK_BK_C}\right]
+=\left[\frac{ABCD}{2}\right],
+\]
+because \(D^2\) is a square and (2.1) says \(K_AK_BK_C\) is a square. This proves the claim. \(\square\)
+
+## 3. Consequences for the rank-two Kummer table
+
+The corrected rank-two Kummer reduction in RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md gives, for the all-three-odd index set \(I=\{1,2,3\}\):
+\[
+T_0=O:\quad [t_1t_2t_3]=1,\quad
+[\prod_i(1-t_i)]=[2N],
+\]
+\[
+T_0=T:\quad [t_1t_2t_3]=[N],\quad
+\prod_i(1-t_i)\text{ is a square}.
+\]
+
+The new identity has two precise effects.
+
+1. **All-three-odd, \(O\)-target:** the first Kummer condition forces \([N]=1\). Since \(N\) is positive squarefree, \(N=1\). But \(E_1:y^2=x^3-x\) has rank zero (equivalently, 1 is not a congruent number), contradicting the rank-at-least-two theorem for a positive cuboid configuration. This is an independent, shorter geometric explanation of the already-recorded all-odd \(O\)-branch exclusion; it does not extend that exclusion to other parity patterns.
+2. **All-three-odd, \(T\)-target:** the first Kummer condition is automatic for every hypothetical cuboid. The only nontrivial Kummer square-class condition in this branch is that \(\prod_i(1-t_i)\) be a square. This prevents us from treating the product-\(t_i\) condition as an additional independent descent obstruction.
+
+More generally, because the total product has class \([N]\), any Kummer condition on a selected subset \(I\) can be rewritten as a condition on its complementary subset:
+\[
+\left[\prod_{i\in I}t_i\right]=1
+\iff
+\left[\prod_{j\notin I}t_j\right]=[N],
+\]
+and
+\[
+\left[\prod_{i\in I}t_i\right]=[N]
+\iff
+\left[\prod_{j\notin I}t_j\right]=1.
+\]
+This is an exact normalization aid for the one-odd and two-odd rank-two cases. It does not settle their remaining \((1-t_i)\)-conditions.
+
+## 4. Literature comparison and novelty boundary
+
+The ingredients are prior art:
+- Paulsen–West (2022) introduced the congruent-number curve connection and the positive cuboid configuration.
+- Asiryan, Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids, arXiv:2609.38650, §2, equations (10)–(14), gives the parameters \(t_i\), the invariant \(N=\operatorname{sf}(ABCD/2)\), and the three-point compatibility surface.
+- yachi's QuarterCharacters.lean proves the Gaussian quarter-character identity for each derived triangle; BeauvilleCharacters.lean and CongruentCharacters.lean give the three gcd square classes and their congruent-number interpretations. These sources were inspected, not rebuilt locally.
+- The repository's M-06/M-09/M-12 results give the pairwise-coprime six-atom decomposition and the exact \(K_A,K_B,K_C\) factorizations.
+
+I searched the full Asiryan paper text for the product \(t_1t_2t_3\), inspected the cited parameter formulas and the relevant yachi Lean files, and checked the Peschmann master-tuple papers and the Stoll–Testa/Beauville crosswalk already recorded in the repository. I did not find the displayed square-class identity or its complementary-subset reformulation stated in those sources. The sources give all constituent facts, so the contribution is the explicit synthesis and its Kummer bookkeeping, not a new parametrization, a new elliptic-curve theorem, or a proof of nonexistence. Novelty is therefore **supported relative to the inspected corpus**, not asserted as absolute priority over all unpublished work.
+
+## 5. What remains open
+
+- The all-three-odd \(T\)-target branch now has one genuine Kummer condition left: \(\prod_i(1-t_i)\) square. No contradiction is known.
+- The one-odd and two-odd branches retain their complementary-product and \((1-t_i)\) constraints; the identity only rewrites one family of square classes.
+- Rank-three configurations remain outside the primitive rank-two relation method.
+- This theorem applies only to a hypothetical perfect cuboid, not to arbitrary body cuboids lacking the third face diagonal or the space diagonal.
+
+No perfect-cuboid nonexistence claim follows.
