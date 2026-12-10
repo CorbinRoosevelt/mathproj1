@@ -1,0 +1,288 @@
+# The cross-gcd trident and the one-partial-coordinate principle
+
+**Status:** hand proof in the stated scope; exact finite regression; not a nonexistence proof.
+
+This note connects three strands that had been treated separately:
+- the product-only variables \(x,y,z\);
+- the Peschmann master tuple and its normalization gcd \(g\);
+- the three E1 pairs obtained by pairing each edge with the opposite face diagonal.
+
+The central discovery is that the three E1 normalization gcds have a rigid common-factor pattern. The same structure controls the possible \(p\)-adic valuations of the product-only variables.
+
+## 1. Geometric setup and the three divisor coordinates
+
+Let a primitive cuboid have odd edge \(A\), even edges \(B,C\), face diagonals
+\[
+E^2=A^2+B^2,\qquad F^2=A^2+C^2,\qquad G^2=B^2+C^2,
+\]
+and space diagonal \(D\), so
+\[
+D^2=A^2+G^2=B^2+F^2=C^2+E^2.
+\]
+Primitivity means \(\gcd(A,B,C)=1\). The variables can be permuted to match the repository's order convention.
+
+The product-only variables are
+\[
+x=E-B,\qquad y=F-C,\qquad z=D-G.
+\]
+Introduce their complementary divisors
+\[
+\bar x=E+B,\qquad \bar y=F+C,\qquad \bar z=D+G.
+\]
+Then
+\[
+x\bar x=y\bar y=z\bar z=A^2.
+\]
+Thus the three product-only variables are exactly the three odd divisor parameters obtained by fixing the common odd edge and taking hypotenuse-minus-even-leg in the three right triangles based on that edge.
+
+This identifies the divisor parameters \(f_i=Z_i-X_i\) in Solovyov's common-odd-leg formulation with the product-only variables \(x,y,z\), up to their ordering.
+
+## 2. Complementary gcds
+
+For any integer right triangle \(r^2+s^2=t^2\),
+\[
+\gcd(t,s)=\gcd(r,s).
+\]
+Indeed, if \(d\mid t,s\), then \(d^2\mid t^2-s^2=r^2\), hence \(d\mid r\); conversely, if \(d\mid r,s\), then \(d^2\mid t^2\), hence \(d\mid t\). Also, when \(t\) is odd and \(s\) even, \(t-s,t+s\) are odd and
+\[
+\gcd(t-s,t+s)=\gcd(t,s).
+\]
+
+Applying these identities to the three right triangles gives
+\[
+\boxed{\gcd(x,\bar x)=\gcd(A,B)=:v,}
+\]
+\[
+\boxed{\gcd(y,\bar y)=\gcd(A,C)=:u,}
+\]
+\[
+\boxed{\gcd(z,\bar z)=\gcd(D,G)=\gcd(A,G)=:w.}
+\]
+For the last equality, compare \(D^2=A^2+G^2\) prime by prime: for every prime \(p\),
+\[
+\min(v_p(D),v_p(G))=\min(v_p(A),v_p(G)).
+\]
+
+The three numbers \(u,v,w\) are pairwise coprime:
+- \(\gcd(u,v)=1\) follows from \(\gcd(A,B,C)=1\);
+- if \(p\mid v,w\), then \(p\mid A,B,G\), and \(G^2-B^2=C^2\) forces \(p\mid C\), contradiction;
+- the \(u,w\) case is symmetric.
+
+So the three complementary-divisor gcds are not arbitrary: they form a pairwise-coprime triple of divisors of the odd edge.
+
+## 3. One-partial-coordinate theorem
+
+Let \(p\mid A\) and put \(e=v_p(A)\). From
+\[
+x\bar x=y\bar y=z\bar z=A^2
+\]
+we have
+\[
+v_p(x)+v_p(\bar x)
+=v_p(y)+v_p(\bar y)
+=v_p(z)+v_p(\bar z)=2e.
+\]
+
+If \(p\nmid\gcd(x,\bar x)=v\), then \(x,\bar x\) cannot both be divisible by \(p\). Consequently
+\[
+v_p(x)\in\{0,2e\}.
+\]
+The analogous statements hold for \(y\) unless \(p\mid u\), and for \(z\) unless \(p\mid w\).
+
+Since \(u,v,w\) are pairwise coprime, a prime \(p\) divides at most one of them. Therefore:
+
+> **One-partial-coordinate principle.** For every prime \(p\mid A\), at least two of \(v_p(x),v_p(y),v_p(z)\) are extremal, meaning either \(0\) or \(2v_p(A)\). At most one of the three product-only coordinates can have a strictly intermediate valuation.
+
+More precisely:
+- if \(p\mid v=\gcd(A,B)\), only \(x\) can have an intermediate valuation;
+- if \(p\mid u=\gcd(A,C)\), only \(y\) can have an intermediate valuation;
+- if \(p\mid w=\gcd(A,G)\), only \(z\) can have an intermediate valuation;
+- if \(p\nmid uvw\), all three valuations are in \(\{0,2v_p(A)\}\).
+
+This refines the product-only support split. For a prime dividing exactly two of \(x,y,z\), the larger valuation must be the full \(2v_p(A)\); if the two valuations are equal, both must be full. An unequal pair has exactly one partial coordinate, and that coordinate identifies which one of \(u,v,w\) contains the prime.
+
+## 4. The three cross-gcds
+
+Define the three opposite-edge/face-diagonal gcds
+\[
+q_A=\gcd(A,G),\qquad
+q_B=\gcd(B,F),\qquad
+q_C=\gcd(C,E).
+\]
+These are the gcds removed from the three E1 pairs.
+
+They satisfy two strong properties.
+
+### 4.1 Pairwise coprimality
+
+The three \(q\)'s are pairwise coprime.
+
+For example, if \(p\mid q_A,q_B\), then \(p\mid A,G,B,F\). Since \(p\mid A,F\) and \(F^2=A^2+C^2\), we get \(p\mid C\), contradicting \(\gcd(A,B,C)=1\). The other two intersections are identical after permuting the coordinates.
+
+### 4.2 Every prime divisor is \(1\bmod4\)
+
+If \(p\mid q_A\), then \(p\mid A,G\). It cannot divide \(B\) or \(C\), since \(G^2=B^2+C^2\) would then force it to divide all three edges. Thus \(B,C\) are units modulo \(p\) and
+\[
+(B/C)^2\equiv-1\pmod p.
+\]
+Hence \(p\equiv1\pmod4\). The \(q_B,q_C\) cases follow from \(F^2=A^2+C^2\) and \(E^2=A^2+B^2\).
+
+For a perfect cuboid, each \(q\) divides \(D\), because each is a common divisor of the two legs in one of
+\[
+D^2=A^2+G^2=B^2+F^2=C^2+E^2.
+\]
+Pairwise coprimality therefore gives
+\[
+\boxed{q_Aq_Bq_C\mid D,}
+\]
+with every prime in this product congruent to \(1\bmod4\).
+
+This is a three-orientation refinement of the familiar fact that every prime factor of the space diagonal is \(1\bmod4\). It also sharpens the Plick crosswalk: if \(5\mid D\), exactly one of \(q_A,q_B,q_C\) contains the prime \(5\), not merely at least one.
+
+## 5. Translation into Peschmann's master tuple
+
+Use the repository's master-tuple notation:
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\]
+\[
+U_2=m_0^2-n^2,\quad V_2=2m_0n,\quad W_2=m_0^2+n^2,
+\]
+\[
+g=\gcd(U_1,U_2),\qquad u=U_1/g,\quad v=U_2/g.
+\]
+The physical edges and face diagonals are
+\[
+A=guv,\quad B=vV_1,\quad C=uV_2,\quad
+E=vW_1,\quad F=uW_2,\quad G=M/g,
+\]
+where \(M^2=(V_1U_2)^2+(U_1V_2)^2\) is the master square condition.
+
+The complementary gcds from §2 become
+\[
+\gcd(x,A^2/x)=v,\qquad
+\gcd(y,A^2/y)=u,\qquad
+\gcd(z,A^2/z)=q_A.
+\]
+The pairwise-coprime result implies
+\[
+\gcd(q_A,uv)=1,\qquad q_A\mid A=guv,
+\]
+so
+\[
+\boxed{q_A\mid g.}
+\]
+Equivalently \(q_A=\gcd(g,G)\). Thus the only possible partial-valuation supports of the product-only coordinates are now identified directly in master-tuple data: \(v\) controls \(x\), \(u\) controls \(y\), and a divisor of \(g\) controls \(z\).
+
+The other two cross-gcds have explicit Euclid-factor forms:
+\[
+q_B=\gcd(B,F)=\gcd(V_1,W_2),\qquad
+q_C=\gcd(C,E)=\gcd(V_2,W_1).
+\]
+Both are coprime to \(g\): \(g\mid U_1,U_2\), while
+\[
+\gcd(V_1,U_1)=\gcd(W_2,U_2)=
+\gcd(V_2,U_2)=\gcd(W_1,U_1)=1.
+\]
+
+Consequently the three polynomial E1 normalization gcds are exactly
+\[
+\boxed{\gcd(M,U_1U_2)=gq_A,}
+\]
+\[
+\boxed{\gcd(W_2U_1,U_2V_1)=gq_B,}
+\]
+\[
+\boxed{\gcd(W_1U_2,U_1V_2)=gq_C.}
+\]
+The last identity is the gcd split already studied in the repository; the first two give its symmetric companions.
+
+Since \(q_A,q_B,q_C\) are pairwise coprime, these three normalization gcds have the striking property
+\[
+\boxed{
+\gcd(gq_A,gq_B)=
+\gcd(gq_A,gq_C)=
+\gcd(gq_B,gq_C)=g.
+}
+\]
+Moreover \(q_A\mid g\), whereas \(q_B,q_C\) are both coprime to \(g\). In Peschmann's further split \(g=g_+g_-\), with \(\gcd(g_+,g_-)=1\), the entire \(q_A\)-part lies inside the signed gcd factors \(g_+,g_-\), while \(q_B,q_C\) are external split-prime factors.
+
+This is the cross-gcd trident: three E1 orientations, pairwise-coprime extra factors, and a common polynomial normalization base \(g\).
+
+## 6. What this adds to the existing product-only valuation analysis
+
+The current support-split note allows:
+- one-coordinate prime support with a possibly nontrivial support factor;
+- two-coordinate support with unequal valuations;
+- the equal-valuation good-pair case, while excluding the bad-pair case.
+
+The new theorem does not replace that analysis. It sharpens it by tying the valuations to the physical gcds:
+- a two-coordinate unequal pair has one full exponent \(2v_p(A)\) and one partial exponent; the partial coordinate tells whether \(p\mid u,v\), or \(q_A\);
+- a two-coordinate equal pair has both valuations equal to the full exponent \(2v_p(A)\);
+- no prime can be partial in two coordinates at once.
+
+This is a useful bridge between the valuation variables \(h_0,h_1,r,s\) and the master-tuple factors \(u,v,g_+,g_-\). It should be used before attempting another unconstrained prime-by-prime case split.
+
+## 7. Exact finite regression
+
+The companion script cross_gcd_trident_census.py enumerates all primitive Euler bricks with odd edge \(A\le100{,}000\), with no bound on either even edge. It constructs every Pythagorean triangle on \(A\) from the factorization
+\[
+A=d(m^2-n^2)=d(m-n)(m+n),
+\]
+then pairs the triangles and tests the third face.
+
+The exact census found 120 primitive Euler bricks. All 120 passed:
+- pairwise coprimality of \(q_A,q_B,q_C\);
+- every prime factor of each \(q\) is \(1\bmod4\);
+- \(q_A\mid g\);
+- \(\gcd(q_B,g)=\gcd(q_C,g)=1\);
+- the two product-only complementary-gcd identities for \(x,y\).
+
+Among these 120 bricks, \(q_A,q_B,q_C\) were nontrivial in 17, 20, and 24 cases respectively; 58 bricks had at least one nontrivial \(q\). The first examples in each orientation are:
+\[
+\begin{array}{c|c|c|c|c}
+(A,B,C)&q_A&q_B&q_C&g\\ \hline
+(195,748,6336)&5&1&1&65\\
+(187,1020,1584)&1&5&1&1\\
+(117,44,240)&1&1&5&39
+\end{array}
+\]
+These are Euler bricks, not perfect cuboids. The census is a regression of the gcd structure, not evidence that any has an integer space diagonal.
+
+## 8. Literature and novelty audit
+
+The divisor parameterization itself is not new:
+- Solovyov's 17 November 2026 manuscript AX-136694 writes each common-odd-leg triangle using \(f_i=Z_i-X_i\), with \(f_i\mid A^2\). Under the product-only definitions, these are exactly \(x,y,z\).
+- yachi's external Lean file DivisorForm.lean already records the three factorizations \(A^2=(E-B)(E+B)=(F-C)(F+C)=(D-G)(D+G)\).
+- Peschmann's master-tuple paper already supplies \(A=guv\), the coprimality of \(u,v\), and the split \(g=g_+g_-\).
+- Roberts' classical argument already proves that every prime divisor of \(D\) is \(1\bmod4\).
+
+I found no statement of the complementary-gcd trident, the \(q_A\mid g\), \(q_B,q_C\perp g\) allocation, or the resulting one-partial-coordinate principle in those sources or in the repository's prior canonical notes. This is a new synthesis of their structures; it is not a claim that the elementary lemma has been independently certified as globally novel.
+
+The Solovyov manuscript also contains a separate algebraic proof gap. Its line 159 asserts
+\[
+f_2^2(f_2^2-f_1^2)>f_1^2f_2^2,
+\]
+which is equivalent to \(f_2^2>2f_1^2\), the opposite of its own previously proved bound \(f_2/f_1<\sqrt2\). Thus its claimed universal sign \(Z<0\), and the resulting selection of only the minus quadratic root, are not established. For example
+\[
+(f_1,f_2,f_3)=(81,99,121)
+\]
+has \(f_1<f_2<f_3\), \(f_2/f_1<\sqrt2\), and a square radicand, but
+\[
+Z=f_1^2f_2^2+f_1^2f_3^2-f_2^2f_3^2=16{,}867{,}521>0.
+\]
+The original quadratic equation (before discarding one sign) remains valid. The manuscript's separate geometric-progression exclusion can be repaired by proving its denominator nonzero directly; it does not need the false sign assertion.
+
+The bounds \(f_1>1\) and \(f_2/f_1<\sqrt2\) are already consequences of the product-only inequalities in the repository: \(z>1\) and \(y^2<2z^2\) follow from \(Q>0\) and \(x>y>z\). Its geometric-progression exclusion \(f_2^2\ne f_1f_3\) is the existing \(y^2\ne xz\) condition. The manuscript's 2-adic parity condition is likewise the valuation of the existing square identity \(R=\kappa^2\).
+
+## 9. Research consequence
+
+The next E1 analysis should not treat the three primitive E1 pairs as unrelated. It should carry the trident
+\[
+(q_A,q_B,q_C),\qquad
+q_A\mid g,\quad q_Bq_C\perp g,\quad
+\gcd(q_i,q_j)=1
+\]
+through the signed \(g_+g_-\) split and the product-only support factors. At each prime dividing the odd edge, the one-partial-coordinate rule determines which of \(x,y,z\) can carry a non-extremal valuation.
+
+This is the new structural constraint established here. It does not prove E1 or nonexistence, but it replaces several independent-looking gcd and valuation cases with one coordinated prime-support architecture.
