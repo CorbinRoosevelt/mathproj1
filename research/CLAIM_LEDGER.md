@@ -82,3 +82,17 @@ This ledger separates mathematical truth claims from their evidence provenance. 
 ## How to update this ledger
 
 Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update `research/claims.json` in the same change.
+
+
+## Literature sweep claims and external leads
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| L-01 | Asiryan's third-polynomial analysis excludes 54 of 76 nontrivial complete-factorization degree partitions | External partial theorem (arXiv:2611.10012) | Useful local \(2\)-adic factor-shape theorem | 22 partitions remain; does not exclude rational roots or prove full irreducibility |
+| L-02 | No cuboid has edge/body-diagonal ratio \(448:1073\) | External fixed-slice claim (AMRAL 2026-11-08) | Genus-two/MW-sieve/QC method lead | Producing programme's proof; reviewer did not independently recompute p-adic function series or subdivision; only one ratio |
+| L-03 | No cuboid has \(g\le10^{12}\) or odd edge \(\le10^9\) | External bounded search (AMRAL) | Recomputed finite search; useful Gaussian-prime search architecture | Inside Matson's older odd-edge bound \(2.5\times10^{13}\); no global conclusion |
+| L-04 | No cuboid has integer Saunderson parameter \(r=2,\ldots,500\) | External bounded claim (Ando repository) | Potentially valuable genus-five-to-genus-two Prym/Coleman method | Full Magma run not reproduced. Generic-rank argument from finitely many specializations is invalid as written; finite-list certificates need separate audit |
+| L-05 | Gaussian-rational criterion using \(N(t),N(t^2-1),N(t^2+1)\) | External preprint criterion (Weilun Da) | High-value coordinate crosswalk target | PDF/scripts not independently audited; compare against E1 and product-only Gaussian variables |
+| L-06 | yachi Lean library formalizes quarter-triangle Kummer reduction, 91 fiber exclusions and strong prime-support lemmas | External formalization, source inspected | Strong method and arithmetic library | Not built locally; finite fibers only; rank two/three remain |
+| L-07 | Prime-cofactor edge bound \(p\le m^2\) | AI-assisted unreviewed preprint (Yi Yu) | Low-confidence lead | Likely weaker than yachi's at-least-three-distinct-prime-factors theorem; exact scope comparison pending |
+
