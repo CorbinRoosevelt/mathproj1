@@ -143,3 +143,6 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
 |---|---|---|---|---|
 | M-25 | For odd \(p\mid N\) in the all-odd rank-two T branch, \(q_A,q_B,q_C\) force the unique nonunit \(t_1,t_2,t_3\), respectively; a D-only prime is impossible. Together with M-23/M-24 this completes support-to-index classification for all six atoms and singleton A,B,C. | Hand proof from product-difference identities and K-02 exact-one allocation | Proved in stated branch and prime-support scope | Sign of \(v_p(t_i)\) still depends on sum/difference valuation; no global obstruction |
+
+
+**M-25 corollary.** Every odd prime \(p\mid N\) in the all-odd rank-two T branch divides at least one of \(A,B,C\); equivalently \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). The D-only support is impossible by the product-difference identities and K-02.
