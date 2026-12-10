@@ -159,3 +159,8 @@ The cuboid-to-\(D_N\) correspondence and the rank-at-least-two theorem are due t
 A targeted search did not locate this Kummer-target elimination in the cited rank-condition paper or the searched cuboid literature. The novelty claim is limited to this branch-specific argument and is provisional; it is not a claim that the underlying valuation techniques are new.
 
 **Remaining case:** the all-odd Kummer target \(T=(N,0)\) is not addressed by this theorem. The result does not eliminate rank-two relations with a different odd-index set or prove perfect-cuboid nonexistence.
+
+
+## Cross-program links (second-generation)
+
+THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md concerns a separate Sharipov polynomial and must not be conflated with this rank-zero branch; FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md limits a different local-root sieve; RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md provides the broader parity taxonomy.
