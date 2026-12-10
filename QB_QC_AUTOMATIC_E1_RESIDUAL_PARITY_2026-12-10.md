@@ -125,21 +125,17 @@ The residual parity is automatic because it is twice a primitive product-triangl
 
 ## 4A. Rank-two T-branch refinement on primes dividing N
 
-Assume additionally the all-odd rank-two Kummer-T branch and p|N. If p|q_B, M-25 says t_2 is the unique nonunit. If d=v_p(D)>h, the equal-valuation case of the product-diagonal identity gives
+Assume additionally the all-odd rank-two Kummer-T branch and p|N. If p|q_B, M-25 says t_2 is the unique nonunit. Put d=v_p(D) and h=v_p(q_B). Since p|q_B implies p|B,D and p∤A,C,E,G, we have v_p(AD)=d and d\ge h. If v_p(EF)\ne v_p(BC), then v_p(EF+BC)=h, so v_p(t_1)=d-h. If the two valuations are equal, M-54 and the product identity give
 \[
 \{v_p(EF+BC),v_p(EF-BC)\}=\{h,2d-h\},
 \]
-so
-\[
-v_p(t_1)=d-v_p(EF+BC)\in\{d-h,h-d\}
-\]
-is nonzero. This would make both t_1 and t_2 nonunits, contrary to the exact-one theorem. Hence d=h. The q_C case is cyclic: M-25 makes t_3 the unique nonunit, while d>h would make t_1 nonunit, so again d=h.
+so v_p(t_1) is either d-h or h-d. In either case d>h would make t_1 nonunit, contradicting the fact that t_2 is the unique nonunit. Hence d=h. The q_C case is cyclic: M-25 makes t_3 the unique nonunit, and d>h would again make t_1 nonunit, so d=h.
 
-Therefore, in this branch,
+Therefore, for every odd p|N supported on q_B or q_C,
 \[
-\boxed{p\mid Nq_Bq_C\quad\Longrightarrow\quad v_p(D)=v_p(q_i)=h,\quad v_p(R_0)=v_p(L_0)=0.}
+\boxed{v_p(D)=v_p(q_i)=h,\qquad v_p(R_0)=v_p(L_0)=0.}
 \]
-Here p is understood to divide q_i (q_B or q_C). Thus every q_B/q_C prime that actually appears in N has *zero* E1 residual valuation, not merely even residual valuation. Positive q_B/q_C residual exponents can occur only at primes outside N; by (1) they are still even. This is a new direct interface between the M-25 unique torsion-index theorem and the M-82 E1 common-content valuation formula.
+Here q_i is q_B or q_C according to the support stratum. Thus every q_B/q_C prime that actually appears in N has *zero* E1 residual valuation, not merely even residual valuation. Positive q_B/q_C residual exponents can occur only at primes outside N; by (1) they are still even. This is a direct interface between the M-25 unique torsion-index theorem and the M-82 E1 common-content valuation formula.
 
 ## 5. What this closes—and what remains open
 
