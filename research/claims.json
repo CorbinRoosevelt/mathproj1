@@ -861,6 +861,66 @@
         "SRC-PES-FIBERS",
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-09",
+      "statement": "The six gcd atoms u=gcd(A,C), v=gcd(A,B), e=gcd(B,C), q_A=gcd(A,G), q_B=gcd(B,F), q_C=gcd(C,E) are pairwise coprime. Their incidence gives uvq_A|A, veq_B|B, ueq_C|C, and q_Aq_Bq_C|D for a perfect cuboid.",
+      "status": "hand_proof_in_scope",
+      "scope": "all primitive Euler bricks for pairwise coprimality; perfect cuboids for the D divisibility",
+      "evidence": "direct nine mixed-pair gcd argument in CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md; exact 120-brick regression",
+      "depends_on": [
+        "M-06"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "cross_gcd_trident_census.py"
+      ],
+      "gaps": [
+        "The six-atom partition is structural; its square-class constraints still need to be pushed into the E1 and Kummer arguments."
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-PES-FIBERS",
+        "SRC-ROBERTS"
+      ]
+    },
+    {
+      "id": "M-10",
+      "statement": "The yachi Lean project formally proves that the six-gcd product uveq_Aq_Bq_C is never 2^k m^2; the three products uvq_Bq_C, ueq_Aq_B, veq_Aq_C are each non-2^k-squares, define pairwise-distinct Beauville character square classes, and correspond to three congruent numbers with local p mod 8 exclusions.",
+      "status": "external_formalization_source_inspected_not_built",
+      "scope": "perfect cuboids; formalized in external yachi Lean project",
+      "evidence": "source inspection at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7: BeauvilleLambda.lean, BeauvilleCharacters.lean, CongruentCharacters.lean",
+      "depends_on": [
+        "M-09"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "The external Lean project was not rebuilt in this run; map these three square classes into the local rank-two Kummer table.",
+        "The precise link to Asiryan's fixed invariant N remains open."
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-ST"
+      ]
+    },
+    {
+      "id": "M-11",
+      "statement": "Every edge of a perfect cuboid has at least three distinct prime factors; the third Pythagorean triangle through the space diagonal is essential in the proof.",
+      "status": "external_formalization_source_inspected_not_built",
+      "scope": "all perfect cuboids",
+      "evidence": "source inspection at yachi Lean commit fa9f1abf44db835b54667120a3c545a7eb2c30e7, EdgeTwoPrimes.lean",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "The external Lean project was not rebuilt in this run; cross-check the theorem's assumptions against the exact primitive normalization before using it in local deductions."
+      ],
+      "source_ids": [
+        "SRC-YACHI"
+      ]
     }
   ]
 }
