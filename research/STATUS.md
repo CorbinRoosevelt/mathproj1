@@ -384,3 +384,8 @@ Consequently, the unresolved issue is the **coupled six-triangle problem**: whic
 Wongpradit–Sangwisut Lemma 10 has been translated by substituting the two Brahmagupta coordinate pairs (P_+,Q_+) and (P_-,Q_-). A prime-power extension of the lemma proves that q_B primes select the conjugate Gaussian product Z_B=U_1W_2+iV_1U_2, while q_C primes select the direct product Z_C=W_1U_2+iU_1V_2, to the full common-content exponent. The proof and exact identities are in E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
 
 This is the exact literature-to-master-coordinate translation, but it resolves the q_B/q_C common-content allocation between two Gaussian representations of f_1=RL—not the residual R-versus-L cancellation. M-52's lambda_13=6 local model satisfies the q_B composition branch, so the torsion/body/master residual selector remains open.
+
+
+## Latest E1 Gaussian-orientation refinement (2026-12-10): M-54
+
+The M-53 composition products are exactly the q_B and q_C body-triangle Gaussian integers multiplied by g: Z_B=g(F+iB), Z_C=g(E+iC). Substituting the M-51 torsion/body/master factorizations on either equal-valuation support stratum collapses the residual selector to the same physical ratio lambda_p=(EF/p^h)/(BC/p^h) mod p. The six cuboid equations give the exact product-diagonal Pythagorean identity (EF)^2=(BC)^2+(AD)^2, hence lambda_p^2-1 is a square modulo p. M-52's lambda_13=6 survives since 35=9 mod 13. This is a sharper local compatibility condition, not a fixed side selector or a global obstruction. Full proof: E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md (M-54).
