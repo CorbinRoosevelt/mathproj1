@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "17ecc582af2b5dad4ae413ae8c4471ca280958ca",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 55,
+  "count": 56,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -334,6 +334,12 @@
       "path": "s3_equivariant_atom_decoder_audit.py",
       "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
       "size_bytes": 2827,
+      "kind": "python_source"
+    },
+    {
+      "path": "genus_five_half_kummer_sum_matrix_audit.py",
+      "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
+      "size_bytes": 2001,
       "kind": "python_source"
     }
   ]
