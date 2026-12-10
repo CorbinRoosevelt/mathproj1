@@ -196,3 +196,6 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 
 - [Gaussian Pythagorean groups and prime orientations](LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md) — primary-source crosswalk of the 1966–2023 Gaussian/Pythagorean-triple literature plus the 2017 conic-group framework; imports the exact fixed-hypotenuse orientation classification (Busenhart et al. 2021; Yekutieli 2023), the Gaussian-triple free-abelian group results, and Colman's zero-space-diagonal Gaussian cuboid caveat. Sharpens the open target to simultaneous six-triangle shared-side compatibility, not individual-triangle orientation.
+
+
+- [E1 Gaussian composition translation](E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md) — M-53 translates Wongpradit–Sangwisut Lemma 10 exactly into the two E1-norm Gaussian compositions: q_B selects the conjugate product and q_C the direct product, to full common-content exponent. It does not determine the residual R/L cancellation.
