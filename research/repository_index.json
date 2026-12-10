@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bbab3e57fbe86279c35c1dd0922cf5e1c2486a4c",
+  "snapshot_commit": "d148fd32370814a9da75fac066447921d67e0f2f",
   "count": 113,
   "entries": [
     {
@@ -83,8 +83,8 @@
     },
     {
       "path": "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
-      "blob_sha": "0005e04e132d1dadf5b61efdf6f7005bab996a70",
-      "size_bytes": 12887,
+      "blob_sha": "ae436d100398ff324cd8b5df81600e8b5b1d5b5a",
+      "size_bytes": 14162,
       "category": "research_note"
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "437173fd59f386a3a9b583e15a66fd2d0afd9178",
-      "size_bytes": 36008,
+      "blob_sha": "987cb8f8c0b400c31e9b47755e256f210bc52dac",
+      "size_bytes": 36243,
       "category": "research_note"
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "ed710ac7be9ac1ea042c3f08a7e13bea06e114a0",
-      "size_bytes": 153291,
+      "blob_sha": "45f9bf4b62da1d3b7c8ea7eea9bf1796a322d919",
+      "size_bytes": 154226,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -539,8 +539,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "d87c3c7f6a1cb117b6b09dcc66f6de2f53fc98ed",
-      "size_bytes": 15102,
+      "blob_sha": "2018c8c20f6d66d9f6ca53fe44541b2964bac1b2",
+      "size_bytes": 15383,
       "category": "research_note"
     },
     {
@@ -551,8 +551,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "6a5e991dad5a2db30802e4660bd63884cc079d4a",
-      "size_bytes": 8811,
+      "blob_sha": "85107a30b925a489e13879f35192fcebde81d675",
+      "size_bytes": 9094,
       "category": "research_note"
     },
     {
@@ -563,14 +563,14 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "89a70c2b3dde4853a89942b9da3d23ad9c30e737",
-      "size_bytes": 11251,
+      "blob_sha": "ea995635c61e7b8958b39afc4c9769f9dbdb7fe2",
+      "size_bytes": 11537,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "c00f3f1122ad93d0677726bb4fa97e053f1d00ce",
-      "size_bytes": 32519,
+      "blob_sha": "4ee7ea12fc0662fe684dbd5fd23eeccfd0c5a8d8",
+      "size_bytes": 33683,
       "category": "structured_data"
     },
     {
