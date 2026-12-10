@@ -159,3 +159,8 @@ This is a genuine necessary-condition package, but not an obstruction. The remai
 ## M-40 geometric identification
 
 The normalizations introduced here have exact physical meanings: (d=ge), (g_0=gq_C), and (h=gq_A), where (e=gcd(B,C)), (q_C=gcd(E,C)), (q_A=gcd(A,G)). Consequently the three Gaussian integers are exactly the normalized cuboid triangles ((B+iC)/e), ((E+iC)/q_C), and ((G+iA)/q_A). This shows M-39 is a master-coordinate repackaging of the three standard right triangles, not an additional obstruction. The full side-gluing system is recorded in `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
