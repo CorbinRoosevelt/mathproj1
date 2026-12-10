@@ -59,8 +59,8 @@ Pairwise coprimality of the six physical gcd atoms implies that the support of \
 The displayed six formulas follow by subtracting the relevant normalizer minimum from the two unnormalized legs in each matching triangle. If the support is a singleton \(X\), substitution gives valuation \(r\) on each edge incident to \(X\) and zero elsewhere. If the support is an ordinary edge, for example \(AB\), with \(a>b>0\), substitution gives
 \[
 v_p(AD/K_A)=a-b,\quad
-v_p(AC/K_B)=a+b,\quad
-v_p(AB/K_C)=a-b.
+v_p(AC/K_B)=a-b,\quad
+v_p(AB/K_C)=a+b.
 \]
 The case \(b>a\) is the same with center \(B\). The \(AC\) and \(BC\) cases follow by the corresponding explicit vertex permutations. If the support is a diagonal edge, for example \(AD\), with \(a>d>0\), substitution gives
 \[
