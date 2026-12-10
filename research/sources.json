@@ -356,6 +356,36 @@
       "type": "unreviewed_repository_preprint",
       "status": "useful_divisor_reformulation_with_proof_gap",
       "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Two direct proof gaps: (i) lines 157-164 use an invalid inequality to claim the quadratic denominator Z is always negative, so the selected single-root formula is not established; (ii) the claimed map in lines 203-205 to E_1: Y^2=X^3-X actually gives Y^2=X^3-u^2 X with u=x_1 x_2>1, so the fixed E_1 contradiction does not follow. Archive explicitly states it does not peer-review submissions. Useful divisor viewpoint, but do not rely on its two claimed eliminations as written."
+    },
+    {
+      "id": "SRC-AMRAL-R23",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R23: Gaussian Source Completeness, Exact GCD Profiles, Zero-Index Valuation Exceptions, and the Three-Even-Leg Bridge",
+      "identifier": "AMRAL Perfect Cuboid × PITC R23, 2026-11-21; package SHA-256 10d8f1b46cc44566500b7efb07eb2c645d6ea1e53598fc1c26092d520d909960",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R23_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "source_coverage_and_gcd_profile_lead_lean_unverified",
+      "notes": "Package page/manifest/README inspected; full paper and source code not independently audited in this pass. Covers Gaussian source completeness and exact gcd profiles for the g=p^2 q^2 slice; claims 179-class exclusion remains a proof candidate. Python replay is claimed by package, Lean kernel is not verified."
+    },
+    {
+      "id": "SRC-AMRAL-R25",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R25: Dual Gaussian–Euclid Source Certificates, GCD-Stratified Coverage, and a Corrected Lean Normalization Interface",
+      "identifier": "AMRAL Perfect Cuboid × PITC R25, 2026-11-21; package SHA-256 45ee091bd9fe00cec6e17f238a8c5388d97421d58e084b65414f04a1b399b884",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R25_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "dual_source_coverage_and_gcd_stratification_lead_lean_uncompiled",
+      "notes": "Package page/manifest/README inspected; full paper/code not independently audited in this pass. Reports two independent Gaussian/Euclid source enumerators, 30 ordered prime pairs and 384 parity residues; explicitly corrects an earlier overstrong fixed-odd-edge normalization interface. Lean modules are authored but uncompiled; the 179-class exclusion remains a proof candidate."
+    },
+    {
+      "id": "SRC-AMRAL-R26",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R26: Parity Normalization, Two-Adic Separation, and Auditable Lean Interfaces",
+      "identifier": "AMRAL Perfect Cuboid × PITC R26, 2026-11-21; package SHA-256 59c9f521d8d6582314e0c2977eb2d07c03f3254901792b7de66b32820caba5bf",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R26_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "elementary_2_adic_normalization_paper_claim_lean_uncompiled",
+      "notes": "Paper text inspected via AMRAL's visible Chinese page/search extract. Proves for an odd space diagonal: unique odd edge; the other two edges are divisible by 4; their 2-adic valuations differ by at least 2; at least one is divisible by 16. Also supplies a 4096-residue mod-16 audit. This is the same elementary 2-adic gap already used in repository M-03, so not a novel result here. Lean source is explicitly not compiled; package site says it has not rerun packages."
     }
   ]
 }
