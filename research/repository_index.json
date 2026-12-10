@@ -191,8 +191,8 @@
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
-      "blob_sha": "f3a6c463628858adc67f88e7296a6e790f377353",
-      "size_bytes": 8710,
+      "blob_sha": "f0eef8c75141548a065be89a06a86f19922d1d37",
+      "size_bytes": 9519,
       "category": "research_note"
     },
     {
@@ -515,8 +515,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "734bf54c99abff189d377b5fc82a0177f0227485",
-      "size_bytes": 7841,
+      "blob_sha": "1067900b6f8fdb0ebd958a6f83293142c34f4e54",
+      "size_bytes": 8392,
       "category": "governance"
     },
     {
@@ -557,14 +557,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "b010a623c9152b28f477488163fcd8e882f77eb4",
-      "size_bytes": 23208,
+      "blob_sha": "223c91e1e90b1abbab0966e7d60eda570af83003",
+      "size_bytes": 23837,
       "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "0df8b8383bb677f7f60d643706f1c31347a95b43",
-      "size_bytes": 55450,
+      "blob_sha": "768819e9a96e141e12189674f019ce4a744194df",
+      "size_bytes": 56792,
       "category": "structured_data"
     },
     {
@@ -581,8 +581,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f8e3e00531d3102cf58a72386b5a98b2a9bdca33",
-      "size_bytes": 19480,
+      "blob_sha": "51f8d4ae9717d751b0a04134b397b042103f5c4a",
+      "size_bytes": 19793,
       "category": "governance"
     },
     {
@@ -593,8 +593,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7d386db86cc97f76eb13b0c330f2786a821961bd",
-      "size_bytes": 28196,
+      "blob_sha": "f05c3e60011617b9f9d88e1ab59d4d065c03e0b4",
+      "size_bytes": 28790,
       "category": "governance"
     },
     {
@@ -683,8 +683,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md",
-      "blob_sha": "46ff665869e83a9474c5bf9c378e6f9e19044fd0",
-      "size_bytes": 5750,
+      "blob_sha": "fe0d2f0f994656e7231200573ed4e878fa6ba8ef",
+      "size_bytes": 6559,
       "category": "research_note"
     },
     {
