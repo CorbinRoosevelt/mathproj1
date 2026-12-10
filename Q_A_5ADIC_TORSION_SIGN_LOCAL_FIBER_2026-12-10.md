@@ -97,3 +97,7 @@ The obstruction search must therefore move beyond the bare Pythagorean square eq
 - M-32 exact valuation magnitudes: `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`
 - M-14 unique 5-atom and Plick budget: `E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md`
 - M-34 unified local fingerprint: `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`
+
+## M-37 master-parameter crosslink
+
+The two M-36 branches are also visible directly in the local Euclid parameters: for A/B=25, x=a/b solves x²−50x−1=0, with roots 25±√626. The involution x↦−1/x preserves A/B but reverses E/B, and it preserves both master and E1 square conditions. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`. This remains local; no positive coprime integer parameter lift is asserted.
