@@ -172,3 +172,8 @@ In the all-odd rank-two T branch, M-82 composes the exact torsion-index table wi
 ## Three-matching normalizer matrix (cross-family organization)
 
 The three derived-triangle gcd normalizers form the complementary four-cycles of the physical K4; their pairwise gcds recover the three perfect matchings. At F2 level their rows are \(b+c,a+c,a+b\), so they add no rank to M-77. The first normalizer \(K_A=uvq_Bq_C=uvH\) is the one used in M-82's E1 residual-parity theorem; the cyclic normalizers \(K_B,K_C\) are not thereby covered by that E1 valuation statement. This is a structural completion of M-76/M-77/M-79, not an eighth theorem family. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Cross-family corollary: three-triangle torsion star code
+
+`THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` composes M-76's three primitive matching triangles with M-78's complete atom-to-torsion-index table and M-82's q_B/q_C valuation equality. For every odd p|N in the all-odd rank-two T branch, exactly one leg in each primitive triangle is divisible by p, and the three selected legs form one vertex-star of the physical K4. The star center is B for t2, C for t3, and A or D for t1 according to the q_A valuation leader. This is a corollary inside the existing seven-family architecture, not an eighth family or a global obstruction.
