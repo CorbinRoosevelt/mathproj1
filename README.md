@@ -100,3 +100,8 @@ The M-28/M-29 incidence calculation now identifies the local support pattern acr
 ### Dual quotient K4 (M-31)
 
 `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` packages the local physical-support-to-Kummer pattern as a single edge of the dual K4 on the four elliptic quotient halves.
+
+
+## Latest local valuation crosswalk (2026-12-10)
+
+The M-22–M-32 chain now connects the six-atom F2 reconstruction, the all-odd rank-two Kummer-T prime-to-index map, exact torsion valuation magnitudes, and the genus-five dual-K4 half-Kummer support patterns. M-32 proves that the unique nonunit torsion valuation has magnitude equal to the endpoint valuation gap on ordinary-edge atoms, the endpoint valuation sum on diagonal atoms, and the lone valuation on singleton A/B/C supports. Its sign remains controlled by the sum/difference factor; the earlier M-24 positivity assertion has been corrected. See [EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md](EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md). This is a local theorem, not a global perfect-cuboid obstruction.
