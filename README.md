@@ -253,3 +253,7 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 ## Genus-five two-cover descent literature
 
 [GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md](GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md) reviews Hast's explicit genus-two 2-cover descent, genus-five Kummer hyperplane sections, restriction-of-scalars Jacobian isogeny, and divisor-pullback formulas. It is a method source only: Hast's genus-five curve is distinct from Cipollini's cuboid master-fibre curve, and no map between them is currently known.
+
+## S4/K4 atom representation (M-84)
+
+[S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md](S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md) identifies the six physical gcd atoms with the six pair-sum edges on the four square-coordinate vertices of the cuboid surface. Stoll–Testa's geometric S4 action becomes an explicit 6-dimensional F2 representation in the M-22 observation basis; its first three star observations form an invariant block. The result is geometric only, not an arithmetic symmetry or obstruction. Audit: s4_atom_representation_audit.py.
