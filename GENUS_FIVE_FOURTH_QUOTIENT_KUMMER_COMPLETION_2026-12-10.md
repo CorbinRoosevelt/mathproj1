@@ -131,3 +131,8 @@ The first arrow is branch-specific and records only valuations modulo two. The s
 - No full valuation data, height bound, simultaneous local Selmer obstruction, or global perfect-cuboid nonexistence theorem is established.
 
 The next useful calculation is not another rank count. It is to compute the local Kummer images of all four elliptic curves at each \(p\mid N\), including the actual valuation signs and the common twist, and compare that constrained tuple with the genus-five rational-point image.
+
+
+## M-30 local support corollary
+
+For each of the six one-edge basis states, the full four-quotient map has exactly two nonzero quotient Kummer vectors, one on each face incident to that edge; each such vector has Hamming weight two. M-28's physical prime table selects the edge, and M-30 records the resulting two-face support. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
