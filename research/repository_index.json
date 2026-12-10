@@ -77,8 +77,8 @@
     },
     {
       "path": "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md",
-      "blob_sha": "706edbccf040a9db36e9a994107ef073437d9889",
-      "size_bytes": 13975,
+      "blob_sha": "58d862c28e5e822c7ee05d2db5ebeafd0a6751d8",
+      "size_bytes": 14409,
       "category": "research_note"
     },
     {
@@ -329,8 +329,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "1080f826a6c3885a1a5f9b813cd34467f02d7cb3",
-      "size_bytes": 7715,
+      "blob_sha": "5d63cc705d3a61f46513135f41db9a519b6cc00a",
+      "size_bytes": 8161,
       "category": "research_note"
     },
     {
@@ -713,8 +713,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
-      "blob_sha": "14b1db1393d4523c624da38bb00aaddf22e1cff5",
-      "size_bytes": 8394,
+      "blob_sha": "af3c0038f84078d21c22c0caccc25d7643fd97ac",
+      "size_bytes": 8891,
       "category": "research_note"
     },
     {
@@ -725,8 +725,8 @@
     },
     {
       "path": "TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md",
-      "blob_sha": "e25e32baecaff923cb32f6d42741504d3d4bcb55",
-      "size_bytes": 12234,
+      "blob_sha": "ba420644fb8b98a9f859e639c395830bd7b810d2",
+      "size_bytes": 12747,
       "category": "research_note"
     },
     {
@@ -809,8 +809,8 @@
     },
     {
       "path": "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
-      "blob_sha": "21e55695619727a18826fa4954e483f176184dc5",
-      "size_bytes": 7925,
+      "blob_sha": "a44dc40e6d67e897065913cfc112c0e8c6aeb756",
+      "size_bytes": 8553,
       "category": "research_note"
     }
   ]
