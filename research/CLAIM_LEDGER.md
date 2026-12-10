@@ -266,3 +266,8 @@ For odd primes p|q_A in the all-odd rank-two Kummer-T branch, the signed torsion
 ## M-43 — crossed triangle split-prime support on q_A and q_C
 
 For a hypothetical perfect cuboid, M-40's crossed hypotenuse equations imply q_A|r^2+s^2 and q_C|R^2+S^2 for coprime primitive Pythagorean parameter pairs. Thus every odd prime dividing q_A or q_C is 1 mod 4. For p|q_A, E/C and B/C are roots of -1 modulo p; E/B is their relative orientation and contributes to the M-35/M-42 torsion sign. This is a hand proof in the three-triangle gluing scope, not a global sign obstruction. No analogous e split-prime conclusion follows. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44 — exact coprime Brahmagupta factor split of E1
+
+With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)=q_Bq_C. Thus E1 is equivalent to R/(q_Bq_C) and L/(q_Bq_C) each being squares. Peschmann's G_+^2|R and G_-^2|L, combined with M-41/M-42, place q_A primes on the R-side for negative torsion sign and the L-side for positive sign. Hand proof plus exact bounded audit (543,169 tuples); no contradiction claimed. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
