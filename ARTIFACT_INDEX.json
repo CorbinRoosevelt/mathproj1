@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "9a5cb9181c14bcc04f83eafd30aebcdd366cfe8c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 102,
+  "count": 104,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -633,6 +633,20 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
+      "blob_sha": "e91f55b80020804db53e368974ce1d618f492582",
+      "size_bytes": 10743,
+      "kind": "research_note",
+      "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
+    },
+    {
+      "path": "coupled_six_gaussian_generator_audit.py",
+      "blob_sha": "fc7a43a2e738b258f660adea4f9efa2794b12b1b",
+      "size_bytes": 2332,
+      "kind": "verification_script",
+      "description": "Algebraic audit for the six-triangle Gaussian exponent generator and rank-two torsion-orientation character matrix."
     }
   ]
 }
