@@ -1732,6 +1732,34 @@
       "source_ids": [
         "SRC-PES-E1"
       ]
+    },
+    {
+      "id": "M-46",
+      "statement": "For every odd p|N in the all-odd rank-two Kummer-T branch, the six sum-edge valuation-parity vector has Hamming weight at most one (M-28), while the four genus-five elliptic-half Kummer map has kernel exactly the common all-one twist (M-29). Therefore the Kummer map is injective on the seven-state admissible local image {0,e_BE,e_BG,e_BD,e_EG,e_ED,e_GD}; its twelve observations uniquely reconstruct the full six-bit local sum-parity vector. A nonzero output identifies its unique sum edge and, via M-34, the corresponding one of six physical support strata.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes p|N in the all-odd rank-two Kummer-T branch; six sum-factor valuation parities and four genus-five elliptic-half Kummer observations.",
+      "evidence": "M-28 Hamming-weight-at-most-one local valuation theorem; M-29 exact rank-five matrix and common-twist kernel; difference-set injectivity proof; exhaustive F2 audit of all 64 ambient vectors and seven admissible states.",
+      "depends_on": [
+        "M-28",
+        "M-29",
+        "M-30",
+        "M-31",
+        "M-34"
+      ],
+      "source_files": [
+        "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+        "local_kummer_sparse_image_audit.py"
+      ],
+      "gaps": [
+        "The theorem inherits M-28's branch and odd-prime scope; it is not extended to Kummer-O or rank-three branches.",
+        "A zero Kummer output does not identify physical support; several strata and vanishing parity cases remain possible.",
+        "No signed Gaussian channel, full valuation sign, Selmer contradiction, height bound, or global cuboid obstruction follows.",
+        "The script verifies finite-field linear algebra, not the p-adic proof of M-28.",
+        "Absolute novelty outside the repository and literature checked so far is not established."
+      ],
+      "source_ids": [
+        "SRC-CIP"
+      ]
     }
   ]
 }
