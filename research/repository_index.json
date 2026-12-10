@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2042541cfe8e9ce72da31d8bb154b6bb1b09ad9d",
+  "snapshot_commit": "344ed28ff1b34537ce4575e182fa029126bb9a74",
   "count": 154,
   "entries": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "fe80995c94a3249f14d2908dda0ba1517fd52779",
+      "blob_sha": "3323651affc2baac8df7b815fafc91a2636cf21c",
       "size_bytes": 11651,
       "category": "structured_data"
     },
@@ -767,14 +767,14 @@
     },
     {
       "path": "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
-      "blob_sha": "61b2c629e1fdd6dd1e647068288161115a9eeab5",
-      "size_bytes": 5135,
+      "blob_sha": "bbe979a1f73eac8a5b2f2213714f46eb68301b52",
+      "size_bytes": 6115,
       "category": "research_note"
     },
     {
       "path": "torsion_sign_residue_character_audit.py",
-      "blob_sha": "89f290be7633d9731e37ffa924db3021b9864bdc",
-      "size_bytes": 1648,
+      "blob_sha": "c9120695b015ae7f86282e54cd4d83882dd52462",
+      "size_bytes": 1774,
       "category": "research_note"
     },
     {
