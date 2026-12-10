@@ -4,7 +4,12 @@ Last updated: 2026-12-09
 
 This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
 
-**Current primary direction (RESEARCH_PROTOCOL v1.1; 2026-12-09):** continue the three-parameter product-only normal form and its exact valuation/support analysis. The active bottleneck is to control the one-coordinate contribution h_1 in the support split, and to use the full branch equation together with the master-tuple identities without assuming h_1=1. Read RESEARCH_PROTOCOL.md and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md before extending this line. The earlier strategic recommendation in DIRECTION_REVIEW_2026-12-09.md to prioritize the global E_N^3 compatibility surface is superseded as a priority decision; that congruent-number/Kummer work remains a parallel supporting line.
+**Current primary direction (RESEARCH_PROTOCOL v1.1; 2026-12-09):** continue the three-parameter product-only normal form and its corrected \(h_1,h_0,s_0\) support analysis. The one-coordinate contribution is now placed exactly in the Peschmann master tuple, and the key crosswalk is
+\[
+\gcd(r,g)=\frac{g}{\gcd(s,g_-)},\qquad
+\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.
+\]
+The next bottleneck is to combine this with \(t=U^2+V^2-W^2\) and the pairwise-coprime master gcd factors to obtain a global obstruction or a sharper descent. Read RESEARCH_PROTOCOL.md and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md before extending this line. The earlier strategic recommendation in DIRECTION_REVIEW_2026-12-09.md to prioritize the global \(E_N^3\) compatibility surface is superseded as a priority decision; that congruent-number/Kummer work remains a parallel supporting line.
 
 The public yachi/lean-playground formalization and the rank-two Kummer relation remain useful parallel work, especially for understanding the congruent-number obstruction. See RANK_TWO_KUMMER_RESEARCH_2026-12-09.md for formulas and caveats. Do not let that branch displace the product-only primary target. The fixed-fiber descent remains a supporting computational branch.
 
