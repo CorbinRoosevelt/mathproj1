@@ -307,3 +307,8 @@ The six physical gcd atoms are exactly the six leg-gcd normalizers of the three 
 ## M-51 — q_B/q_C residual Gaussian orientation factorization (2026-12-10)
 
 On the equal-valuation q_B and q_C strata, the residual Brahmagupta leading-unit selector factors exactly as \(\lambda_p=\rho_2\theta_B(K/T)\) or \(\lambda_p=\rho_3\theta_C(K/T)\), where \(\theta_B=F/B\) and \(\theta_C=E/C\) are normalized body-triangle Gaussian coordinate ratios. The face triangle \((B,C,G)\) supplies the \(G/C\) or \(G/B\) orientation factor inside \(\rho_2,\rho_3\). This isolates the still-unproved body/master compatibility factor; it does not establish a side selector or obstruction. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
+
+
+## M-52 — 13-adic q_B orientation countermodel (2026-12-10)
+
+An exact \(\mathbb Z_{13}\)-solution of all six Pythagorean equations with q_B-type support has \(\rho_2=1\) but \(\theta_B(K/T)=6\pmod {13}\). Thus shared-D six-triangle equations do not force \(\theta_B(K/T)=1\) at first local order. This is not a global integer cuboid or a counterexample to a stronger global theorem. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
