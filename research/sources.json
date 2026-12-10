@@ -386,6 +386,46 @@
       "type": "unreviewed_research_package",
       "status": "elementary_2_adic_normalization_paper_claim_lean_uncompiled",
       "notes": "Paper text inspected via AMRAL's visible Chinese page/search extract. Proves for an odd space diagonal: unique odd edge; the other two edges are divisible by 4; their 2-adic valuations differ by at least 2; at least one is divisible by 16. Also supplies a 4096-residue mod-16 audit. This is the same elementary 2-adic gap already used in repository M-03, so not a novel result here. Lean source is explicitly not compiled; package site says it has not rerun packages."
+    },
+    {
+      "id": "SRC-AMRAL-R27",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R27: An Exact Modulo-16 Equivalence and a Natural-Number Parity-Lift Interface for Lean",
+      "identifier": "AMRAL Perfect Cuboid × PITC R27, 2026-11-21; package SHA-256 7b06a3a10104edef65606edbb1a8262063d3d08da5e0c5c4bf9e1d971ba63e10",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R27_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "finite_mod16_iff_and_uncompiled_lean_bridge",
+      "notes": "Page/README inspected. Reports an exact iff: the four mod-16 square-residue conditions with odd body square hold iff exactly one edge is odd and the other two are divisible by 4; 384 survivors among 4096 residues. Lean proof candidates are explicitly uncompiled. This strengthens the finite residue characterization but not the global cuboid obstruction."
+    },
+    {
+      "id": "SRC-AMRAL-R28",
+      "author": "EveMissLab / AMRAL",
+      "title": "PC–PITC R28: Unconditional No-Equal-Legs Descent, Congruence Pseudowitnesses, and a Lean Formalization Interface",
+      "identifier": "AMRAL Perfect Cuboid × PITC R28, 2026-11-21; package SHA-256 59b728ed248b…",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R28_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "elementary_no_equal_legs_paper_proof_lean_unverified",
+      "notes": "README/page inspected. Gives two elementary proofs that equal positive Pythagorean legs are impossible and records finite-modulus pseudowitnesses: congruence modulo 2^k does not lift to an exact equality. The no-equal-legs result is already implied by the stronger 2-adic valuation-gap lemma used in repository M-03; the pseudowitnesses reinforce the warning that finite modular screens do not prove global impossibility. Lean source is not reported kernel-verified."
+    },
+    {
+      "id": "SRC-AMRAL-R29",
+      "author": "EveMissLab / AMRAL",
+      "title": "PC–PITC R29: Binary Canonical Descent for Pythagorean Triples, Formalization Boundaries, and a Lean CI Acceptance Contract",
+      "identifier": "AMRAL Perfect Cuboid × PITC R29, 2026-11-21; package SHA-256 a5860b6865e78188fb43f62941e9b706304e6e41ea261cd49dba1a1c06b27b46",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R29_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "binary_canonical_pythagorean_normalization_paper_claim_lean_uncompiled",
+      "notes": "Page/README inspected. Reports a unique binary canonical normalization of every positive Pythagorean triple and the general 2-adic valuation gap. Exact Python audit is claimed; Lean kernel not run. Potentially useful as a unique normalization layer for the three derived triangles and their six Euclid factors; full paper/code comparison remains open."
+    },
+    {
+      "id": "SRC-AMRAL-R30",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R30: A First Live Lean CI Attempt, Pre-Step Runner Failures, and an Independent No-Equal-Legs Kernel Candidate",
+      "identifier": "AMRAL Perfect Cuboid × PITC R30, 2026-11-21; package SHA-256 836889d5312602782efeedc1c67087b3866405cb2fe4efa4d2974f5dd70d2127",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R30_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "no_equal_legs_lean_candidate_ci_not_passed",
+      "notes": "Page/README inspected. Contains an independent no-equal-legs Lean candidate and reports CI pre-step runner failures; Lean not compiled/kernel-verified. No new mathematical obstruction beyond the 2-adic gap is established by the available summary."
     }
   ]
 }
