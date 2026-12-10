@@ -376,3 +376,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 - WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md — M-83; exact valuation profile of the three normalized legs in the valuation-leader star. The unique sum-leg identifies the supporting physical gcd atom, and the sum/gap recover the two endpoint valuations; singleton support gives three equal valuations.
 - weighted_valuation_star_audit.py — exhaustive bounded regression over all singleton and two-vertex support strata, checking 480 patterns through endpoint valuation 12.
+
+## Third-wave literature synthesis
+
+- THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md — primary-source synthesis of Wongpradit–Sangwisut's Gaussian PPT group, Korec's three-body Gaussian allocations, and the AMRAL 2026 common-hypotenuse, p²q, 2-adic, bounded-search, and fixed-slice papers. Identifies the coupled six-triangle Gaussian generator matrix as the next unbuilt bridge; explicitly preserves the 22-orbit open frontier.
