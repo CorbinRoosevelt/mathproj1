@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "64f780028b003f372e36826f8ba862a70cc2a341",
+  "snapshot_commit": "73cea791cba35e6a2b9f42faa38b02a7e1c2c452",
   "count": 230,
   "entries": [
     {
@@ -119,7 +119,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "f5f8e9b54c8f672569c29dbb0e3d5187633e17cf",
+      "blob_sha": "eefb74f0ce41c84df45d5b3caa34e9828f75b735",
       "size_bytes": 25128,
       "category": "structured_data"
     },
@@ -407,8 +407,8 @@
     },
     {
       "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
-      "blob_sha": "419abf63328c58cd4bb715e38b3241e1f39b3393",
-      "size_bytes": 11121,
+      "blob_sha": "04751de5626f45f158b4dda1da48a7ccfa032829",
+      "size_bytes": 12484,
       "category": "research_note"
     },
     {
