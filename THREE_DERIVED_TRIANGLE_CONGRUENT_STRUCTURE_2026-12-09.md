@@ -212,3 +212,8 @@ Within each triangle, \(\gcd(m_i,m_i+n_i)=1\). No pairwise-coprimality claim bet
 - Valery Asiryan, “Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids,” arXiv:2609.38650, especially §2, equations (10)–(14): https://arxiv.org/abs/2609.38650
 - Valery Asiryan, “On the Rank Condition for Perfect Cuboids,” arXiv:2610.10643: https://arxiv.org/abs/2610.10643
 - yachi/lean-playground, QuarterCharacters.lean, BeauvilleCharacters.lean, and CongruentCharacters.lean (external source inspected; not locally rebuilt).
+
+
+## K4 perfect-matching crosslink
+
+The leg pairs \((AD,BC)\), \((BD,AC)\), \((CD,AB)\) are the three perfect matchings of the physical K4; each \(K_i\) is the complementary four-cycle product. The pairwise gcds of the normalizers are the omitted matchings, and the three F2 normalizer rows are pairwise sums of the physical edge-incidence rows. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
