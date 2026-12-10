@@ -63,7 +63,7 @@ The new sweep is indexed in `LITERATURE_SWEEP_2026-12-09.md` and `research/sourc
 - **All-odd T branch:** the three-nonzero local pattern in early §75 is superseded by §76 and the full-N denominator-allocation note. The exact-one law applies only to that rank-two parity/target branch, not all cuboids.
 - **Coordinatewise T squareclasses:** the identities in §77 are dependent consequences of the curve equations and \(q=Nr^2\), not independent descent conditions.
 - **Sato manuscript:** future-dated, Hexagon-hosted, and not peer-reviewed; treat as an unverified lead only.
-- **Solovyov divisor manuscript:** AX-136694 is hosted on an archive that disclaims peer review. Its common-odd-leg divisor variables are useful and coincide with product-only (x,y,z), but its denominator-sign proof has a specific inequality error; do not use the selected-root formula without repair.
+- **Solovyov divisor manuscript:** AX-136694 is hosted on an archive that disclaims peer review. Its common-odd-leg divisor variables coincide with product-only (x,y,z), but two proof gaps were found: the denominator-sign inequality is reversed, and its claimed fixed E1 reduction actually gives a variable curve Eu with u>1. Do not rely on the selected-root formula or complete-splitting exclusion as written.
 - **Artifact manifest:** the former 25-entry artifact index referenced paths absent from this branch. The old manifest is preserved in `archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json`; the root index has been reconciled to actual files.
 
 ## Standing hypotheses
