@@ -1604,6 +1604,31 @@
         "SRC-PES-E1",
         "SRC-PES-FIBERS"
       ]
+    },
+    {
+      "id": "M-40",
+      "statement": "In standard master coordinates, the three normalization gcds d=gcd(V1U2,U1V2), g0=gcd(W1U2,U1V2), and h=gcd(T,U1U2) are exactly g*e, g*q_C, and g*q_A, respectively, where g=gcd(U1,U2), e=gcd(B,C), q_C=gcd(E,C), q_A=gcd(A,G) are the physical gcds of the three right triangles. Thus the M-39 Gaussian integers are exactly the three normalized cuboid triangles (B+iC)/e, (E+iC)/q_C, (G+iA)/q_A. Their common sides give the exact side-gluing parameter equations.",
+      "status": "hand_proof_in_scope",
+      "scope": "Standard master parametrization on Master-Hits; the E1 and space-diagonal Gaussian-square statements are conditional on the respective diagonal being integral",
+      "evidence": "Direct substitution of master coordinates into physical lengths and gcds; gcd identity for a right triangle; primitive Pythagorean parametrization.",
+      "depends_on": [
+        "G-02",
+        "M-39"
+      ],
+      "source_files": [
+        "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+        "three_triangle_gaussian_gluing_audit.py",
+        "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md"
+      ],
+      "gaps": [
+        "The side-gluing system is a reformulation of the three linked right triangles and has not been shown insoluble.",
+        "No additional obstruction beyond the existing perfect-cuboid equations is established.",
+        "The audit examples are Master-Hits, not E1-square examples; only their master triangle has integer hypotenuse."
+      ],
+      "source_ids": [
+        "SRC-PES-FIBERS",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
