@@ -80,4 +80,25 @@ for mask in range(1 << 9):
     assert h3([lV^1,lW^1,sVW^1]) == dVW
     assert h3([sUV^1,sUW^1,sVW^1]) == dSigma
 
+
+# The fifth-factor linear map on M-28's six sum-edge bits.
+phi = [[0,1,1,1,1,0],[1,0,1,1,0,1],[1,1,0,0,1,1]]
+assert rank_f2(phi) == 2
+def phi_vec(v):
+    return [sum(row[j]*v[j] for j in range(6)) % 2 for row in phi]
+assert phi_vec([0,0,0,0,0,0]) == [0,0,0]
+expected_sparse = [
+    ([1,0,0,0,0,0],[0,1,1]),
+    ([0,1,0,0,0,0],[1,0,1]),
+    ([0,0,1,0,0,0],[1,1,0]),
+    ([0,0,0,1,0,0],[1,1,0]),
+    ([0,0,0,0,1,0],[1,0,1]),
+    ([0,0,0,0,0,1],[0,1,1]),
+]
+for state, output in expected_sparse:
+    assert phi_vec(state) == output
+for mask in range(64):
+    state = [(mask >> i) & 1 for i in range(6)]
+    assert sum(phi_vec(state)) % 2 == 0
+
 print("PASS: 15x6 rank 5, common all-six kernel, and exhaustive affine fifth-factor gluing identity.")
