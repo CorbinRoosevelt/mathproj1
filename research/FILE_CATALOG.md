@@ -6,6 +6,10 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
+## Genus-five elliptic-half Kummer bridge
+- `GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md` — exact Kummer images of the three pairwise elliptic halves; the same rank-two pairwise-product matrix as the opposite-edge quotient appears on a second (K_4) of six physical sums.
+- `genus_five_half_kummer_sum_matrix_audit.py` — symbolic factorization and matrix-rank audit for M-27.
+
 ## Torsion sum–difference bridge
 - `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` — exact rationalized half-angle identities, full valuation balance, and physical endpoint-support restriction (M-23).
 
