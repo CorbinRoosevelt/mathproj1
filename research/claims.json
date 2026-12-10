@@ -743,7 +743,8 @@
         "SRC-ROBERTS",
         "SRC-KANTHARR",
         "SRC-SOLOVYOV-DIVISOR",
-        "SRC-AMRAL-B46"
+        "SRC-AMRAL-B46",
+        "SRC-KOREC-92"
       ],
       "gaps": [
         "No complete product-only case is eliminated.",
@@ -805,7 +806,8 @@
         "SRC-ASI-RANK",
         "SRC-PES-E1",
         "SRC-PW-CONCRANK",
-        "SRC-TY"
+        "SRC-TY",
+        "SRC-DEGREY-GIBBS-HELM"
       ],
       "gaps": [
         "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
@@ -1005,7 +1007,8 @@
         "SRC-PES-FIBERS",
         "SRC-GAUSS-PPT-2023",
         "SRC-GAUSS-PPT-2012",
-        "SRC-COLMAN-GAUSSIAN-CUBOID-1994"
+        "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
+        "SRC-KOREC-92"
       ],
       "gaps": [
         "The Gaussian triangle side-gluing equations have not been shown insoluble.",
@@ -1233,6 +1236,26 @@
     "date": "2026-12-10",
     "note": "NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md",
     "scope": "Targeted search and primary-source reading; not a systematic MathSciNet/Zentralblatt priority search.",
-    "bottom_line": "No active family is wholly new as a bundle of mathematical objects. Candidate new problem-specific connections are the physical six-atom/master/E1 support crosswalk (M-75/M-79), refined branch-local congruent/Kummer crosswalks (M-76), physical atom-to-Cipollini genus-five sum-graph fingerprint (M-78), and cuboid-specific six-observation decoder (M-77). Provisional only."
+    "bottom_line": "No active family is wholly new as a bundle of mathematical objects. Candidate new problem-specific connections are the physical six-atom/master/E1 support crosswalk (M-75/M-79), refined branch-local congruent/Kummer crosswalks (M-76), physical atom-to-Cipollini genus-five sum-graph fingerprint (M-78), and cuboid-specific six-observation decoder (M-77). Provisional only.",
+    "supplementary_sweeps": [
+      {
+        "date": "2026-12-10",
+        "note": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
+        "scope": "Keyword-diversified search and primary-text reading of de Grey–Gibbs–Helm (2024), Korec (1992), Plick (2017), Top–Yui (2008), and Bremner (2018); abstract/bibliographic-only treatment explicitly marked for MacLeod, Leech, Bremner (1988), and van Luijk (2000).",
+        "findings": [
+          "de Grey–Gibbs–Helm supply prior art for perfect-plinth/picture-frame reductions, square-free-part grouping, elliptic rank-zero aspect-ratio exclusions, and edge-cuboid parameter families; no physical six-atom/K4 decoder found.",
+          "Korec proves body-diagonal prime divisors are 1 mod 4, develops Gaussian factor allocation, and proves the diagonal is neither a prime power nor a product of two primes; numerical lower bounds are computational.",
+          "Plick proves the modulo-125 5-adic seven-segment constraint; this is related to but not identical with the repository's unique physical gcd-atom localization.",
+          "Top–Yui formulate the full cuboid problem on a projective surface and survey semi-perfect K3/Kummer variants; relaxed semi-perfect examples are not full cuboids.",
+          "Bremner constructs perfect cuboids over number fields of all degrees at least two, not over Q; its genus-three and genus-five curves are distinct from the repository's curves."
+        ],
+        "novelty_effect": "No change to the provisional M-75–M-81 novelty verdict. Broad congruent-number, elliptic-rank, Gaussian factorization, surface/K3, and 5-adic segment results are prior art. The physical six-atom/master/E1/torsion/Kummer crosswalk remains a candidate new connection, subject to further priority search.",
+        "limitations": [
+          "Not an exhaustive MathSciNet/zbMATH/dissertation or multilingual search.",
+          "Leech (1977) plus erratum, Bremner (1988), van Luijk (2000), and Korec (1984) remain high-priority full-text leads.",
+          "No active M family is declared wholly new."
+        ]
+      }
+    ]
   }
 }
