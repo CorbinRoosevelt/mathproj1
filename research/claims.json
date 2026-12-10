@@ -1070,6 +1070,28 @@
         "This is linear algebra on the established six-atom identities; it does not supply the extra Beauville non-square, quarter-character, positivity, or global E1 obstruction."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-17",
+      "statement": "In the all-three-odd Kummer-T branch, after labeling the unique even numerator-leg derived triangle by k=3, the exact denominator identity and M-15 Euclid-factor square imply [N]=[m1(m1-n1)m2(m2-n2)n3(m3+n3)] in Q*/Q*².",
+      "status": "hand_proof_in_scope",
+      "scope": "all-three-odd rank-two Kummer-T branch for a hypothetical primitive positive perfect cuboid",
+      "evidence": "substitute t1=(m1-n1)/(m1+n1), t2=(m2-n2)/(m2+n2), t3=n3/m3 into H a1 a2 a3=N ell² and multiply by the established square product ∏m_i(m_i+n_i)",
+      "depends_on": [
+        "M-13",
+        "M-15",
+        "K-02"
+      ],
+      "source_files": [
+        "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+        "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
+        "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md"
+      ],
+      "gaps": [
+        "This is an equivalent squareclass reformulation, not an independent obstruction.",
+        "The physical six-atom to signed half-angle pair-factor incidence table and cross-triangle gcd constraints remain open."
+      ],
+      "source_ids": []
     }
   ]
 }
