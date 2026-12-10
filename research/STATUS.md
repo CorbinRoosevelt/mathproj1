@@ -90,3 +90,8 @@ The user has authorized assuming standard abc over \(\mathbb Q\) and full standa
 (EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABCZ)^2,
 \]
 where \(Z^2=1+\prod_i((1+t_i)/(1-t_i))\). Integrality forces \(ABCZ\in\mathbb Z\); in primitive Euclid parameters the six-factor product has the explicit square root \(ABCZ/(2K_0)\). Consequently, for each prime, the parity vector of the three triangle-wise Euclid-factor valuations is 000, 110, 101, or 011; in particular \(\sum_i v_2(m_i)\) is even. This is a denominator/support crosswalk for the existing Kummer condition, not an independent obstruction. See M-15 and THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+
+## Literature database update (2026-12-09)
+
+The literature registry has been expanded to 53 source records. The companion [expanded bibliography](../EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) now includes classical parameterizations and divisibility results, the Top–Yui survey and its semi-perfect/K3 antecedents, modern search algorithms, number-field cuboids, the Stoll–Testa surface classification, and current elliptic/master-tuple/fiber methods. Peer-reviewed results, preprints, formalization repositories, bounded computations, and unverified leads remain separately labelled. The sweep corrected the Top–Yui author metadata to Jaap Top and added direct cross-program priorities. This expands the literature database; it does not change the global mathematical status: the unrestricted rational perfect-cuboid problem remains open.
