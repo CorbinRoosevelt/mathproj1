@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a5b3eeb22e2ae9515f2481966f39872922c88778",
+  "snapshot_commit": "2f711969e311cefced84d57831cd74ccd600242c",
   "count": 210,
   "entries": [
     {
@@ -1085,8 +1085,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "72b5579fc13753f688408be98b1b1ec8066ea6b8",
-      "size_bytes": 50799,
+      "blob_sha": "05a52f36ac3deebdd55d64d796065a5c3a3d8388",
+      "size_bytes": 51381,
       "category": "research_note"
     },
     {
