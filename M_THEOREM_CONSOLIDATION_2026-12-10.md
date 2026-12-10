@@ -182,3 +182,8 @@ The three derived-triangle gcd normalizers form the complementary four-cycles of
 ## Coupled six-Gaussian prime generator: orientation quotient (2026-12-10)
 
 The six primitive Gaussian triangles now have a common split-prime exponent generator (12 exponent coordinates from six normalized hypotenuse valuations and six orientation bits) together with exact physical shared-side equations. On q_A/q_B/q_C support, the M-35 torsion characters are the pairwise body-orientation products rho_1=-sigma_B sigma_C, rho_2=-sigma_A sigma_C, rho_3=-sigma_A sigma_B. The stacked orientation-incidence matrix has rank two and formal common-flip kernel <111>; its rows apply on three mutually exclusive atom-support strata, not simultaneously at one prime. This gives an explicit M-78/M-79 interface, while keeping the M-53 conjugate/direct composition bit and the residual EF/BC selector distinct. The shared-side equations remain nonlinear in Gaussian exponents. Full derivation and algebraic audit: COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md and coupled_six_gaussian_generator_audit.py.
+
+
+## M-85: cross-triangle factor parity layer
+
+The all-odd rank-two Kummer-T branch now has a prime-local Euclid-factor code: for p|N, the unique nonunit t_i has v_p(C_i)=max(0,-v_p(t_i)), C_i=m_i(m_i+n_i), and the other two factors have odd valuation precisely at unit coordinates t_j=-1 mod p. Since C_1C_2C_3 is square, the two other parities sum to 1 exactly when t_i has negative valuation. On q_A, this reads the M-42 G_+/G_- channel from C_2C_3. It does not yet determine the individual six Gaussian orientations or q_B/q_C composition selectors. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
