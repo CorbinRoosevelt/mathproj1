@@ -261,3 +261,7 @@ There are two different six-dimensional \(\mathbb F_2\)-objects now visible:
 - the six physical gcd-atom parity coordinates \((u,v,e,q_A,q_B,q_C)\).
 
 The matching dimension is suggestive, but no canonical isomorphism has been established. A concrete next step is to compute the divisor/valuation pullback matrix from the seven projective coordinate divisors (modulo the global sign) to the six pairwise-gcd atom supports, then compare its row space with the M-22 observation matrix and the rank-two derived-triangle character matrix. Until that matrix is derived from actual divisor identities, the two \(\mathbb F_2^6\) spaces must remain separate.
+
+## K4 atom module and M-22 representation (M-84)
+
+Stoll–Testa's geometric S4 quotient acts on the four square-coordinate labels of the cuboid surface. Their six pair-sum forms are naturally the six K4 edges, which match the repository's six physical gcd atoms. M-84 transports this S4 action into the M-22 observation basis and identifies the star-incidence block. This is a formal geometric representation comparison only, not an arithmetic symmetry of the positive integer locus. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
