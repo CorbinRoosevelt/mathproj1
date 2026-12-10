@@ -196,3 +196,8 @@ This geometry may help organize a future reconstruction of the common full-five 
 ## Infinity character matrix crosslink (M-89)
 
 The six explicit Kummer half-functions have divisors at the eight rational infinity points equal to the six weight-one/weight-two characters of the genus-five deck group (Z/2)^3. The missing weight-three character is the triple-product genus-two quotient whose Jacobian contributes the final two elliptic factors. The master-tuple branch gives the exact divisor orders and 8x8 Hadamard audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md. The divisors are principal, so this does not by itself produce a Selmer obstruction or define the full-five descent.
+
+
+## Complementary fifth elliptic factor (M-90)
+
+The triple-product genus-two quotient has a complementary elliptic quotient E_B. The genus-five point induces a rational point P_B on E_B with trivial split-cubic Kummer image; a standard tangent formula gives an explicit half Q_B. The new Kummer input consists of three weighted sums, and their difference products have two square factors and one exceptional (V^2-U^2)B^2 factor. Full derivation and symbolic audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-10/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This extends the five-point/five-half geometry but does not identify the paper's full-five descent or resolve its isogeny gluing gate.
