@@ -63,3 +63,15 @@ The crosslinks are structural and arithmetic comparisons, not a claim that all b
 - the fifth-factor local map is a coarser opposite-edge fingerprint, while M-46's four-quotient map remains injective on M-28's seven admissible local states;
 - no unrestricted perfect-cuboid nonexistence result has been established by this work;
 - no result on the Fermat/cyclotomic branch is imported as an axiom or theorem for the cuboid branch.
+
+
+## 6. Final heads after crosslink updates
+
+After the crosslinks and index refreshes, the branch heads were:
+- main: 029d9070a4668f0c863bcdd6d540770883322aa2 (56 tracked blobs);
+- research/internet-update-2026-12-09: f895c094ca384637c1310b91314343dc84035228 (238 tracked blobs; 237 repository-index entries excluding the index itself; 119 artifact-index entries);
+- 968-fibers-(Cipollini): d12f21498b7f7b325077aac98bba9e9cc1ca8d9a (493 tracked blobs);
+- ccr-92cf07cd-v02ct4: 0149f819f917110cb97f69278ce91628ad7bac65 (161 tracked blobs);
+- claude/hopeful-mayer-mvn5fv: 23599f60e075a571b4fc1b0b87290bfd9ea940af (71 tracked blobs).
+
+These are final branch heads for this refresh, not merge targets. The research-branch indexes were regenerated after the last content edits; main and 968 branch indexes/manifests were updated only for the files edited on those branches.
