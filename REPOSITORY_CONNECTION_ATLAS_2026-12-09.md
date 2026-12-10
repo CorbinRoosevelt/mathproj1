@@ -453,3 +453,6 @@ The current indexed snapshot had 124 files before this addition; the index will 
 ### E1 completion of the atom-visibility matrix
 
 The E1 normalization identities \(h_i=gq_i\), together with \(q_A\mid g\) and \(q_B,q_C\perp g\), show that the remaining formal kernel direction \([e q_B q_C]\) is detected by either even-edge ratio \(h_B/g=q_B\) or \(h_C/g=q_C\). Over \(\mathbb F_2\), adding the \(q_B\) or \(q_C\) selector to \([M;P]\) raises rank 5 to 6; adding \(q_A\) does not. Thus one even-edge E1 orientation is enough to complete the six-atom support reconstruction. This is a precise cross-program visibility theorem, not an E1 obstruction: the square-sum condition itself remains unresolved.
+
+
+The residual class has two useful local fingerprints: since all q-primes are 1 mod 4, its 3-adic exponent is nonzero exactly when 3|e; and by the unique-5-atom theorem its 5-adic exponent is odd exactly for the atom orientations e,q_B,q_C. In particular, it separates e from u,v within the equal E1 signatures (000 or equal-valuation 111). See §5.1 of `ATOM_VISIBILITY_MATRIX_2026-12-09.md`.
