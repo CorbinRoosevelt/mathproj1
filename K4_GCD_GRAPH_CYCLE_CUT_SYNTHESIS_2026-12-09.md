@@ -170,3 +170,8 @@ The residual M-19 cycle is the triangle B-C-D. The opposite-edge matrix O observ
 ## Minimal rooted-star decoder (M-22)
 
 The product-only data reveal two edges of the A-star, u=AC and v=AB. The A-incidence parity then reveals AD=q_A. One opposite-edge parity u+q_B reveals BD. The B-incidence parity then reveals BC=e, and C-incidence reveals CD=q_C. Thus the minimal decoder is a rooted propagation around K4: two known star edges plus A,B,C vertex incidences and one opposite-edge pair suffice. Exact inverse: see MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md. This is an F2 support decoder only.
+
+
+## Diagonal-atom/index completion (M-25, 2026-12-10)
+
+For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
