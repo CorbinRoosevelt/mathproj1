@@ -72,3 +72,8 @@ For every future computational claim, preserve: exact source input, software/ver
 ## M-27 reproducibility
 
 `genus_five_half_kummer_sum_matrix_audit.py` symbolically verifies the three physical-coordinate Kummer factor triples and computes the pairwise-product matrix rank over ℔_2 by explicit row reduction. The audit was executed successfully in this session; it verifies identities only, not cuboid existence or a valuation obstruction.
+
+
+## M-28 reproducibility
+
+`genus_five_sum_kummer_local_fingerprints_audit.py` checks the six sum–difference identities symbolically and the `9×6` Kummer incidence matrix over `F_2`; it confirms rank 5, kernel `{000000,111111}`, and all 64 input vectors. The script was executed in the current analysis session and passed. It does not verify the hand proof of the atom-stratum valuation table, full valuation magnitudes, or a global obstruction.
