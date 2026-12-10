@@ -502,6 +502,133 @@
         "SRC-AMRAL-P2Q-ORBIT",
         "SRC-DIXIT-MURTY-PATHAK-2DESC"
       ]
+    },
+    {
+      "id": "L-01",
+      "statement": "Asiryan's third-polynomial analysis excludes 54 of the 76 nontrivial degree partitions for complete factorization of Sharipov's degree-12 polynomial.",
+      "status": "external_partial_theorem_reported",
+      "scope": "complete factorization degree patterns for positive pairwise distinct rational parameters",
+      "evidence": "arXiv:2611.10012; Q2 Newton polygons, Hensel lifting, Q2(i)-norm obstruction and exact partition enumeration",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "22 degree partitions remain.",
+        "The result does not exclude rational roots and does not prove full irreducibility."
+      ],
+      "source_ids": [
+        "SRC-ASI-POLY3"
+      ]
+    },
+    {
+      "id": "L-02",
+      "statement": "No perfect cuboid has an edge/body-diagonal ratio 448:1073.",
+      "status": "external_fixed_slice_claim_unreviewed",
+      "scope": "single rational ratio slice",
+      "evidence": "AMRAL genus-two curve, rank-one elliptic quotients, Mordell-Weil sieve, local-height subdivision and quadratic Chabauty at 11",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Unreviewed outside the producing programme.",
+        "The proof-side reviewer did not independently recompute the p-adic function series or the subdivision.",
+        "No implication for other ratios."
+      ],
+      "source_ids": [
+        "SRC-AMRAL-FIXED",
+        "SRC-AMRAL-OVERVIEW"
+      ]
+    },
+    {
+      "id": "L-03",
+      "statement": "No perfect cuboid has body diagonal g<=10^12 or odd edge<=10^9.",
+      "status": "external_bounded_search_reported",
+      "scope": "finite height ranges",
+      "evidence": "AMRAL independently drilled exhaustive searches with Gaussian-prime construction and near-miss controls",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "This lies within Matson's older odd-edge bound 2.5e13.",
+        "Finite search gives no global nonexistence result."
+      ],
+      "source_ids": [
+        "SRC-AMRAL-1E12",
+        "SRC-MATSON"
+      ]
+    },
+    {
+      "id": "L-04",
+      "statement": "No perfect cuboid has integer Saunderson parameter r=2,...,500.",
+      "status": "external_bounded_claim_requires_reproduction",
+      "scope": "499 integer parameter fibers",
+      "evidence": "Daiki Ando repository claims genus-five to genus-two Prym projection, 2-Selmer rank-zero certificates and Coleman bounds",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Full Magma/PARI run not reproduced.",
+        "Manuscript's generic-rank arguments from finitely many specializations are invalid as written; finite-range claim may be independent but needs certificate audit."
+      ],
+      "source_ids": [
+        "SRC-ANDO-CHABAUTY"
+      ]
+    },
+    {
+      "id": "L-05",
+      "statement": "A perfect cuboid exists iff a nondegenerate Gaussian rational t has N(t), N(t^2-1), N(t^2+1) all rational squares.",
+      "status": "external_preprint_criterion_unverified",
+      "scope": "Gaussian rational parameterization of the cuboid surface",
+      "evidence": "Weilun Da Zenodo preprint abstract",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Full proof and supplementary scripts not independently audited.",
+        "Need explicit crosswalk with Peschmann E1 and product-only Gaussian coordinates."
+      ],
+      "source_ids": [
+        "SRC-WEILUN-DA",
+        "SRC-ST"
+      ]
+    },
+    {
+      "id": "L-06",
+      "statement": "The yachi Lean library formalizes a quarter-triangle Kummer reduction and 91 finite master-tuple fiber exclusions, together with strong prime-support restrictions.",
+      "status": "external_formalization_source_inspected_not_built",
+      "scope": "rank-one Kummer branch, 91 named fibers, elementary divisibility/support lemmas",
+      "evidence": "Lean 4/Mathlib source and README inspection",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
+        "EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md"
+      ],
+      "gaps": [
+        "Repository not built locally in this environment.",
+        "91 fibers are finite; rank-two and rank-three branches remain."
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-ASI-RANK"
+      ]
+    },
+    {
+      "id": "L-07",
+      "statement": "For an edge factorization N=p^k m with (p,m)=1, p<=m^2; in particular no edge 4p^k for p>=5.",
+      "status": "AI_assisted_preprint_unverified",
+      "scope": "prime-cofactor constraints on primitive cuboid edges",
+      "evidence": "Yi Yu Zenodo/aiXiv preprint abstract",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "No human peer review or formalization.",
+        "Potentially subsumed by the yachi theorem that every edge has at least three distinct prime factors; exact scope comparison pending."
+      ],
+      "source_ids": [
+        "SRC-YIYU",
+        "SRC-YACHI"
+      ]
     }
   ]
 }
