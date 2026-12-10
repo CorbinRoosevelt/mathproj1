@@ -333,9 +333,13 @@ The same local table proves
 \]
 For \(d>0,p\mid z\), \(v_p(q_1)=e\) and \(v_p(z)=2M\ge2e\); for \(d>0,p\nmid z\), \(q_1\) is p-unit; for \(d=0\), the only nontrivial case is \(b<c\), where \(v_p(q_1)=e-b\) and \(v_p(z)=2e-b\ge2(e-b)\).
 
-Since \(g=d_0d_{++}\),
+Since every prime dividing \(d_{--}\) divides exactly x and y, the support-split lemma gives \(\gcd(s,d_{--})=1\). With \(g_-=d_{--}d_{++}\), this shows
 \[
-\frac{g}{s^\sharp}=d_0q_1.
+\boxed{s^\sharp=\gcd(s,d_{++})=\gcd(s,g_-).}
+\]
+Since \(g=d_0d_{++}=g_+d_{--}d_{++}\),
+\[
+\frac{g}{s^\sharp}=d_0q_1=g_+d_{--}q_1.
 \]
 The exact factorization of r is
 \[
