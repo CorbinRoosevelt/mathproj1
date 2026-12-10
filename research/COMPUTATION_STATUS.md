@@ -13,7 +13,7 @@ There is **no local formalization of the perfect-cuboid reductions or theorems**
 
 ## External computations and formalizations inspected but not replayed
 
-- `yachi/lean-playground`: source-inspected, not cloned/built locally; includes 91 finite fiber certificates, quarter-triangle Kummer work, prime-support theorems, and third-polynomial certificates.
+- `yachi/lean-playground`: source-inspected, not cloned/built locally. In addition to the 91 finite fiber certificates, quarter-triangle Kummer work, prime-support theorems and third-polynomial certificates, the inspected main snapshot includes QuarterCharacters.lean (Gaussian gcd-class square/twice-square identity for derived triangles), OctahedralJ.lean (non-real Legendre j-invariant), and Contradiction.lean (no fixed-modulus congruence obstruction via the flat cuboid (0,3,4)). The local Lake build was not run; record all these as external source inspection only.
 - `nkc-daiki/perfect-cuboid-chabauty`: repository and paper/scripts inspected; full Magma 2-Selmer/Chabauty run not reproduced. Its finite (r=2..500) claim remains an external bounded claim; generic-rank inference from finitely many specializations is invalid as written.
 - AMRAL `fixed-slice` and `search-to-1e12`: published evidence pages inspected; no code archive cloned or run here. The 448:1073 p-adic series/subdivision and (10^{12}) exhaustive search were not independently reproduced in this repository.
 - Weilun Da Gaussian criterion and Yi Yu prime-cofactor bound: abstracts/metadata inspected; proof scripts not audited. The latter is AI-assisted and unreviewed.
