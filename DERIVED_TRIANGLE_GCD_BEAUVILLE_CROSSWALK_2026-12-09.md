@@ -161,3 +161,8 @@ For p|q_Bq_C, M-82 proves that the E1 residual valuations after removing H=q_Bq_
 ## M-82 torsion-index support on the first derived triangle
 
 For p|N in the all-odd rank-two T branch, the M-82 table shows that exactly one of the primitive first-derived-triangle legs AD/K_A and BC/K_A is divisible by p. It is AD/K_A precisely when t_1 is selected; it is BC/K_A when t_2 or t_3 is selected. This sharpens the gcd identity K_A=uvq_Bq_C by attaching the genus-five/Kummer torsion index to a specific leg of the congruent-number triangle. The p|q_B/q_C case uses v_p(D)=v_p(q_i), forced by M-25 plus M-82. No rank or Selmer contradiction follows.
+
+
+## Perfect-matching organization of the three normalizers
+
+The three gcd formulas \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\) are the complements of the three leg perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\) in the physical K4. Their pairwise gcds are exactly the third matching, and their F2 rows are \(b+c,a+c,a+b\). This makes the existing square-product identity \(K_AK_BK_C=(uveq_Aq_Bq_C)^2\) a K4 incidence identity. Full matrix and Kummer/E1 crosswalk: THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
