@@ -187,3 +187,8 @@ The q_B/q_C residual E1 selector decomposes into the corresponding torsion sign,
 ## M-52 local orientation test
 
 The six shared-D Pythagorean equations do not force the q_B residual factor theta_B(K/T) to equal 1 at first local order: an exact 13-adic model gives 6 mod 13 while rho_2=1. This is local only, not a global cuboid obstruction. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
+
+
+## Product-diagonal seventh-triangle crosslink
+
+The six additive Gaussian triangles have a multiplicative companion: (BC,AD,EF) is Pythagorean because (EF)^2=(BC)^2+(AD)^2. Its exact common gcd is uvq_Bq_C=uvH, with H the E1 common content. Thus the seven-triangle picture is six atom-normalized additive triangles plus one product-normalized triangle. Full proof and the primitive normalization are in PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md.
