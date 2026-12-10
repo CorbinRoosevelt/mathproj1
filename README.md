@@ -286,3 +286,6 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 ## Cross-branch genus-five / K4 synthesis
 - [Genus-five B-star / physical K4 crosswalk](GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md) — identifies Cipollini's genus-five point as the common scaling of the three physical triangles at vertex B; links the (v,e,q_B) Gaussian rows, M-22 star-incidence channel, the second K4 of six Kummer sums, and the repeated rank-two three-bit operator in Kummer and torsion-orientation maps. The bounded 968-fiber branch and its full-five audit remain separately scoped.
 - [B-star exact audit](genus_five_star_k4_crosslink_audit.py) — symbolic identities and F2 rank/kernel check.
+
+
+- [Genus-five infinity divisor/character matrix](GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md) — exact orders of the six Kummer half-functions at the eight infinity points; the six weight-one/weight-two characters form six columns of the Hadamard table, and the missing triple character is the genus-two quotient contributing the last two elliptic factors. M-89; principal divisors, no new obstruction.
