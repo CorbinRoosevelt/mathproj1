@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6936ed2e96a730a5f9f01c1e54fae8755e50d6ae",
-  "count": 204,
+  "snapshot_commit": "721abada029cd2dbb24bb084101179a16e85cb82",
+  "count": 205,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -197,8 +197,8 @@
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
-      "blob_sha": "06bb16257b937c78a2d10a5aff8fb3cd04ea1c03",
-      "size_bytes": 13903,
+      "blob_sha": "7201fbcc87109d173f850672d60e0ec8508cc851",
+      "size_bytes": 15011,
       "category": "research_note"
     },
     {
@@ -377,8 +377,8 @@
     },
     {
       "path": "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
-      "blob_sha": "e60c4a384c74b10fd5d91bf565dbeb2288de1c0c",
-      "size_bytes": 10699,
+      "blob_sha": "d6656ea7603f186737bcde915aee4e2f2e2a0d36",
+      "size_bytes": 11379,
       "category": "research_note"
     },
     {
@@ -427,6 +427,12 @@
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
       "blob_sha": "e99fdcb3de4f670832318396fbdeaf49eefee5f4",
       "size_bytes": 12042,
+      "category": "research_note"
+    },
+    {
+      "path": "KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md",
+      "blob_sha": "fa1196d9bec2548b211e39e317a539afd49e66c7",
+      "size_bytes": 5596,
       "category": "research_note"
     },
     {
@@ -593,8 +599,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "04c0178d96fb082f4b186eed5b25d7c006aed02a",
-      "size_bytes": 11400,
+      "blob_sha": "b1c296c06b8aba84f3a599f629773d2dc19e86db",
+      "size_bytes": 12285,
       "category": "research_note"
     },
     {
@@ -869,8 +875,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "041b50bf9af942df401a3fe022b61bc2a59b7edd",
-      "size_bytes": 28440,
+      "blob_sha": "2b7c69ba6c4725d4642fa110770287bd02d422ff",
+      "size_bytes": 28577,
       "category": "research_note"
     },
     {
@@ -911,14 +917,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "bfa8d4f2d8814b5cb36c1eeddfda5749cf9e431c",
-      "size_bytes": 48107,
+      "blob_sha": "55c987fcb80574bee5e1e9b094494305da14ed2c",
+      "size_bytes": 48756,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "236002c98f1e9cf9e22af55b2520be54e1a21a14",
-      "size_bytes": 80096,
+      "blob_sha": "59c305a5c15491e14fc362c06fa091c2e1794908",
+      "size_bytes": 80366,
       "category": "structured_data"
     },
     {
@@ -935,8 +941,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "9c3c5a82dc7966afd8392c87d1f56f6ee5835601",
-      "size_bytes": 38571,
+      "blob_sha": "97bd74320857e802dd08fda90f4c3d619bdc30cf",
+      "size_bytes": 38839,
       "category": "research_note"
     },
     {
@@ -947,8 +953,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d50e41c6b9c5029ff92621e50f978adb37da3de5",
-      "size_bytes": 73124,
+      "blob_sha": "77c3d71acb8ae6b7ba32e89b9215d6de61a84694",
+      "size_bytes": 73883,
       "category": "research_note"
     },
     {
@@ -1019,8 +1025,8 @@
     },
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
-      "blob_sha": "35e78f8efb12e002c14620d9b17fdd4e4f7e0fdc",
-      "size_bytes": 11731,
+      "blob_sha": "fcdfe1b8b20fbf0d3f9340e4a215aa912f2babca",
+      "size_bytes": 12447,
       "category": "research_note"
     },
     {
