@@ -151,3 +151,8 @@ The detailed literature audit is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_C
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## M-82 E1 residual parity crosslink
+
+For p|q_Bq_C, M-82 proves that the E1 residual valuations after removing H=q_Bq_C are {0,2v_p(AD/K_A)} on equal-valuation strata and {0,0} otherwise, with K_A=uvq_Bq_C. Thus the q_B/q_C local square-parity condition is automatic. In the all-odd rank-two T branch, if p|N as well, the exact-one torsion-index theorem forces v_p(D)=v_p(q_i), so the residual pair is zero and p lies in the primitive BC leg of (AD,BC,EF). See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
