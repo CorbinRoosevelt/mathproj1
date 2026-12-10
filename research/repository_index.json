@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "685f9fcb5e40c547b6c31e3d860e9ba94387cda0",
-  "count": 172,
+  "count": 173,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -403,6 +403,12 @@
       "path": "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
       "blob_sha": "564d7fb3eebcda1285166ab136b96564266210d5",
       "size_bytes": 28065,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md",
+      "blob_sha": "aff2fc10eb55498f5a1372609d724e0ba9f7a388",
+      "size_bytes": 9199,
       "category": "research_note"
     },
     {
@@ -1035,5 +1041,6 @@
       "size_bytes": 3564,
       "category": "computational_script"
     }
-  ]
+  ],
+  "snapshot_branch": "research/internet-update-2026-12-09"
 }
