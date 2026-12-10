@@ -1943,3 +1943,6 @@ The exact script enumerates all primitive Euler bricks with odd edge A<=100,000,
 The new literature audit also checked Solovyov's AX-136694 common-odd-leg divisor manuscript. Its f_i variables are exactly x,y,z, and its bounds overlap existing product-only consequences. Its line 159 inequality used to force the denominator Z negative is reversed: it requires f2^2>2f1^2, contrary to the paper's own f2/f1<sqrt(2). Thus its selected single-root formula is not established as written. The source is an archive preprint that explicitly disclaims peer review. This audit is recorded as L-13.
 
 The canonical database now has 36 source records and 47 claims. The new trident and valuation results are claims M-06 and M-07.
+
+
+A second independent Solovyov gap is now registered as L-14. The claimed map from the complete-splitting branch to \(E_1:y^2=X^3-X\) is incorrect: with the manuscript's own variables \(X=z^2\), \(Y=z(x_2^2-x_1^2)/2\), and \(u=x_1x_2\), the identity is \(Y^2=X^3-u^2X\), not \(X^3-X\). Since \(x_1,x_2>1\), \(u>1\); the fixed \(E_1\) rank-zero argument does not apply. The variable curve \(E_u\) is a congruent-number curve and requires separate analysis.
