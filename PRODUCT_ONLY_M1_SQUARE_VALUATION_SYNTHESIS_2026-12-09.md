@@ -124,3 +124,8 @@ The companion audit script was executed through \(x\le1500\). All assertions pas
 - 82 prime instances total.
 
 This is a bounded consistency check of the local valuation formulas, not a proof. The scan does not filter candidates by requiring \(A^2=mS/(m-\kappa)\) to be a rational square. Its four one-coordinate \(v_p(\kappa)\ge v_p(m)\) instances are therefore diagnostics of the invalid “all three R-factors are units” inference, not counterexamples to the full cuboid branch. The exact witness and corrected support normalization are documented in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md is the corrected support foundation; CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md identifies the unique possible partial-coordinate atom; ATOM_VISIBILITY_MATRIX_2026-12-09.md packages that information as selector P. The next bridge is the translation of m_1 square valuations into master-tuple signed factors and E1.
