@@ -177,3 +177,8 @@ Added DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. In the all-odd rank-
 ### M-25 refinement: edge-supported prime partition
 
 The support-to-index classification gives pairwise-coprime squarefree factors \(N_1,N_2,N_3\) with \(N_{\rm odd}=N_1N_2N_3\) and \(N_1\mid A,N_2\mid B,N_3\mid C\). In the K4 graph, ordinary edges orient toward the higher-valuation endpoint; diagonal edges orient toward their A/B/C endpoint; D-only support is impossible. The matrix decoder identifies support, while the valuation leader supplies the orientation on the ordinary triangle.
+
+
+## 2026-12-10 literature-driven update
+
+Added LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It mines the exact Peschmann genus-three curve, Kummer character and 2-descent support rules; the master-tuple fiber theorem and its bounded m,n<=100 frontier; the explicitly conjectural exponent-one Gaussian blocker; Sharipov's S3-multisymmetric factor equations; Top–Yui's two separate semi-perfect Kummer surfaces; Tou's 2025 rational-cuboid elliptic parameterization; and Ramsden–Sharipov's earlier 2-/3-descent. Main new cross-program target: pull back the three Peschmann descent functions to the six physical atom divisors and compare their valuation-incidence matrix with M-22/M-25. No new global obstruction is claimed.
