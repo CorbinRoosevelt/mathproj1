@@ -364,3 +364,16 @@ The common-content residual selector has been decomposed exactly on the equal-va
 ## 13-adic q_B orientation test (M-52, 2026-12-10)
 
 Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B and q_C support strata, and all six normalized Gaussian integers are squares up to units in Z_13[i]. The corresponding torsion sign is 1 and the residual factor is 6 mod 13. Thus even local six-square compatibility does not force the proposed first-order identity. Global integer parity/gcd/positivity and simultaneous orientation compatibility remain open.
+
+
+## Gaussian Pythagorean group literature integration (2026-12-10)
+
+Added LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md after reading the primary texts of Wongpradit–Sangwisut (2023), Somboonkulavudi–Harnchoowong (2012), Zanardo–Zannier (1991), Busenhart–Halbeisen–Hungerbühler–Riesen (2021), Yekutieli (2023), and Colman (1994). The source registry now has 123 records, including explicit "primary text read" versus "bibliographic lead only" statuses for the older Cross/Kubota/Sexauer/Eckert references.
+
+The important correction to the research target is that **single-triangle Gaussian orientation is already classified**. For a primitive integer hypotenuse \(h=\prod_{j=1}^{k}p_j^{e_j}\), all \(p_j\equiv1\pmod4\), and
+\[
+h^2=\prod_j p_j^{2e_j},
+\]
+each split prime contributes one choice between \(\pi_j^{2e_j}\) and \(\bar\pi_j^{2e_j}\) in the Gaussian leg. Choices are independent prime by prime; global conjugation identifies complementary choices, giving \(2^{k-1}\) normalized positive primitive triangles. This is explicit in Busenhart et al. (2021), Theorem 4/Proposition 5, and Yekutieli (2023), Theorem 19/Corollary 20. Wongpradit–Sangwisut (2023) gives the Gaussian-coordinate free-abelian group formulation with prime-hypotenuse generators.
+
+Consequently, the unresolved issue is the **coupled six-triangle problem**: which six individually admissible orientation vectors can coexist when the six M-50 triangles share \(A,B,C,E,F,G,D\), and what additional restrictions do the q_B/q_C torsion signs impose? None of the papers read proves that six-object gluing theorem. Colman's 1994 Gaussian cuboid has space diagonal zero and is not a positive-real perfect cuboid. No new global obstruction is claimed.
