@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "cc3ca00fc4a321264eb3acf5fe65a5e2accfa775",
+  "snapshot_commit": "85f75112ec5d10fd056984784442f302c6680ca7",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 118,
   "artifacts": [
@@ -155,8 +155,8 @@
       "path": "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
       "kind": "research_note",
       "description": "Affine fifth-factor Kummer gluing relation and persistence of the common all-six twist.",
-      "blob_sha": "dc6f5645ceb20e2c2b693b1167e96b704c7176b8",
-      "size_bytes": 8451
+      "blob_sha": "cc97f274752557bc268e54c26a3521f80b5930a1",
+      "size_bytes": 9129
     },
     {
       "path": "five_factor_kummer_glue_audit.py",
@@ -195,8 +195,8 @@
       "path": "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
       "kind": "research_note",
       "description": "Explicit rational half on the complementary E_B factor, its weighted-sum Kummer vector, and square-product difference identities.",
-      "blob_sha": "4be054d8a970cc5afa885fd214f7790eba3435bc",
-      "size_bytes": 10783
+      "blob_sha": "6e9ac401aa672daf825a04d3a2ed66dcb5a43ce2",
+      "size_bytes": 10932
     },
     {
       "path": "genus_five_fourth_quotient_kummer_audit.py",
@@ -233,8 +233,8 @@
     },
     {
       "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
-      "blob_sha": "3e488e8c01559f00feae90d860816290f08ceab1",
-      "size_bytes": 13159,
+      "blob_sha": "24941dc1e0d395123a64a03ad2f8a24c85d7d231",
+      "size_bytes": 13505,
       "kind": "research_note",
       "description": "Exact cross-branch identification of the genus-five curve as the physical B-star cover; links the atom K4, second Kummer-sum K4, and affine torsion-orientation matrix."
     },
