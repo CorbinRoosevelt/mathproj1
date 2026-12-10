@@ -159,3 +159,8 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 
 | M-27 | The three pairwise elliptic half-points have explicit Kummer images given by pairwise products of three linear-form classes; in physical coordinates these form a second K4 on six pair sums | Exact factorization + symbolic audit | New repository cross-coordinate identity; not a cuboid obstruction | Relate valuations of the six sums to the physical gcd atoms and M-25's selected T-index |
+
+
+## M-28 — local valuation fingerprints of the genus-five half-Kummer sum graph
+
+**Status:** hand proof in stated scope. For odd `p|N` in the all-odd rank-two Kummer-T branch, the six sum valuations `(B+E,B+G,B+D,E+G,E+D,G+D)` have the atom-stratum parity patterns in `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`. The stacked map from the six sum square classes to the three pairwise elliptic-half Kummer vectors has rank 5 and common-twist kernel `(1,1,1,1,1,1)`. This is not a global cuboid obstruction. The fourth quotient `E_Sigma` and simultaneous local image remain open.
