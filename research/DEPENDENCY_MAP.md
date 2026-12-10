@@ -53,6 +53,24 @@ For the product-only coordinates \(x=E-B,y=F-C,z=D-G\),
 \]
 where \(u,v,q_A\) are pairwise coprime. Thus for each \(p\mid A\), at most one of \(x,y,z\) can have an intermediate valuation between \(0\) and \(2v_p(A)\). This is a new refinement of the existing support split, not a contradiction.
 
+### Six-gcd orthogonality and Beauville/Kummer bridge
+
+Add \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), and \(e=\gcd(B,C)\). The six atoms
+\[
+u,v,e,q_A,q_B,q_C
+\]
+are pairwise coprime and satisfy
+\[
+uvq_A\mid A,\quad veq_B\mid B,\quad ueq_C\mid C,\quad q_Aq_Bq_C\mid D.
+\]
+The external yachi Lean formalization at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 proves the six-atom Beauville product \(uveq_Aq_Bq_C\) is not \(2^k m^2\), and proves the three four-atom products
+\[
+uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C
+\]
+are each not \(2^k m^2\). These are the pairwise products of three distinct Beauville character classes and are realized as three congruent numbers, with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\). Source inspected, not rebuilt locally. The natural next step is to express these three classes in the rank-two Kummer variables and determine whether the Kummer parity table forces a forbidden equality or local square class.
+
+The same external Lean project proves every cuboid edge has at least three distinct prime factors. The incidence products above show which three pairwise-coprime gcd atoms are already forced into each edge; combine the theorem with the residual edge quotients.
+
 ## 2. Product-only normal form
 
 ```text
