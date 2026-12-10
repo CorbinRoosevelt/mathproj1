@@ -158,8 +158,16 @@ The earlier note TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md gav
 N_{\rm ns}\mid\prod_iD_iS_i,\qquad
 N_{\rm ns}=\prod_{\substack{p\mid N\\p=2\text{ or }p\equiv3\pmod4}}p.
 \]
-The new argument uses the square condition A=product(1+t_i) to rule out the remaining three-nonzero-valuation pattern at primes p congruent to 1 modulo 4 as well. The divisibility therefore holds for all of N, not just N_ns.
+The new argument uses the square condition A=product(1+t_i) to rule out the remaining three-nonzero-valuation pattern at primes p congruent to 1 modulo 4 as well. Thus exactly-one allocation holds for every p dividing N, and the sign-sensitive divisibility N divides the full product of the D_iS_i.
 
-This is a genuine strengthening of the branch-specific denominator restriction. It is still not a global obstruction: the denominators b_i may grow, and H>N^{1/4} supplies no absolute upper bound on N. It does not eliminate the all-odd Kummer-T branch, the other rank-two parity patterns, or the rank-three case.
+A sharper denominator-height consequence is
+\[
+H^2>3\sqrt3\,N.
+\]
+It follows from N dividing qH^2, the squareclass q/N, and the AM-GM bound q<1/(3\sqrt3) forced by compatibility. The coarser H>N^{1/4} bound obtained from the D_iS_i product is retained only as an auxiliary consequence of that second divisibility.
+
+This is still not a global obstruction: the reduced denominators b_i may grow. It does not eliminate the all-odd Kummer-T branch, the other rank-two parity patterns, or the rank-three case.
+
+The public yachi/lean-playground files PrimeSupport.lean, CongruentCharacters.lean, and BeauvilleCharacters.lean were also checked. They contain prime-support classifications for physical cuboid lengths and several congruent-number squareclass obstructions, but no exact match for this valuation allocation in the positive t_i coordinates was found in those files. This is only a limited source comparison, not a novelty or priority claim.
 
 No novelty or priority claim is made. The result is a direct valuation refinement of the existing Kummer-T and positive-coordinate identities.
