@@ -1463,7 +1463,7 @@ with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only p
 \[
 \boxed{h_1\mid guv,\qquad r s_0=\frac{guv}{h_1}.}
 \]
-Let \(\tau\) be the m-supported part of \(s_0\), and put
+Put
 \[
 s^\sharp=s_0h_{1,z}=\frac{s}{h_{1,x}h_{1,y}}.
 \]
@@ -1483,5 +1483,5 @@ In particular
 \]
 This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) claim. Full prime-by-prime proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
-The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The immediate target is to combine the exact \(h_1\)-placement with the local \(q_0\)-allocation and the four pairwise-coprime Peschmann factors, without reintroducing the withdrawn \(s\)-coprimality assumption.
+The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The next target is to exploit the trimmed square divisor \(g/\gcd(s,d_{++})\mid r\) together with the primitive representation (t=U^2+V^2-W^2) and the pairwise-coprime Peschmann factors, to obtain a global obstruction or a sharper divisibility.
 
