@@ -153,3 +153,8 @@ Next useful target: pull the triple-character genus-two quotient and the six pri
 - COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md — Gaussian orientation matrix O2.
 - S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — original physical K4 and M-22 star incidence (M-84).
 - 968-fibers-(Cipollini)/docs/61_common_full_five_descent_global_gate.md — separate proof-audit gate for the full-five descent.
+
+
+## Fifth elliptic factor completion (M-90)
+
+The omitted triple character is now followed through to both elliptic quotients of its genus-two curve. The complementary factor E_B has a rational point with trivial Kummer image and an explicit half Q_B; its Kummer coordinates again use H3, but on the weighted sums (VE+UG,WE+UD,WG+VD). See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This does not define the full-five descent.
