@@ -648,6 +648,22 @@
         "SRC-PES-E1",
         "SRC-PES-FIBERS"
       ]
+    },
+    {
+      "id": "L-08",
+      "statement": "In any perfect cuboid one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or at least two are divisible by 5; hence 5^4 divides the product of all seven lengths.",
+      "status": "external_peer_reviewed_theorem_reported",
+      "scope": "all perfect cuboids",
+      "evidence": "Thomas A. Plick, INTEGERS 17 (2017), Article A3; explicit modulo-125 proof",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Translate the full 5-adic alternatives into the master-tuple, product-only and p^2q state coordinates."
+      ],
+      "source_ids": [
+        "SRC-PLICK"
+      ]
     }
   ]
 }
