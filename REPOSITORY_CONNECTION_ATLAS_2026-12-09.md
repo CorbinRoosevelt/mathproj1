@@ -45,7 +45,7 @@ Equivalently,
 [
 uvq_Amid A,quad veq_Bmid B,quad ueq_Cmid C,quad q_Aq_Bq_Cmid D.
 ]
-Every prime in any (q)-atom is (1mod4). Pairwise coprimality makes the six atoms a disjoint prime-support decomposition, not just six unrelated gcds.
+Every prime in any (q)-atom is (1\bmod4). Pairwise coprimality makes the six atoms a disjoint prime-support decomposition, not just six unrelated gcds.
 
 ### 2.1 The derived-triangle gcds are the complementary four-atom characters
 
@@ -150,19 +150,19 @@ The separate master-tuple factorization
 g_0=delta c,quad
 delta=gcd(U_1,U_2),quad c=gcd(W_1,V_2)
 ]
-has (gcd(delta,c)=1) and every prime dividing (c) is (1mod4). It gives an explicit Gaussian-split component of the E1 normalization. The open issue is to connect (c) to the signed gcd factors and the physical (q_A,q_B,q_C) orientation strongly enough to force an impossible square or valuation.
+has (gcd(delta,c)=1) and every prime dividing (c) is (1\bmod4). It gives an explicit Gaussian-split component of the E1 normalization. The open issue is to connect (c) to the signed gcd factors and the physical (q_A,q_B,q_C) orientation strongly enough to force an impossible square or valuation.
 
 ### 2.4 Product-only variables are a valuation shadow of the same incidence matrix
 
-Set (x=E-B, y=F-C, z=D-G), with complements (ar x=E+B,ar y=F+C,ar z=D+G). Then
+Set (x=E-B, y=F-C, z=D-G), with complements (\bar x=E+B,\bar y=F+C,\bar z=D+G). Then
 [
-xar x=yar y=zar z=A^2,
+x\bar x=y\bar y=z\bar z=A^2,
 ]
 and
 [
-gcd(x,ar x)=v,quad
-gcd(y,ar y)=u,quad
-gcd(z,ar z)=q_A.
+gcd(x,\bar x)=v,quad
+gcd(y,\bar y)=u,quad
+gcd(z,\bar z)=q_A.
 ]
 Because (u,v,q_A) are pairwise coprime, for every prime (pmid A), at most one of (v_p(x),v_p(y),v_p(z)) is strictly between (0) and (2v_p(A)). The atom carrying the prime identifies which coordinate can be partial: (v) for (x), (u) for (y), and (q_A) for (z).
 
@@ -208,7 +208,7 @@ Important distinctions:
 
 The repository's exact mod-5 lemma says
 [
-5mid Diff 5mid q_A	ext{ or }5mid q_B	ext{ or }5mid q_C.
+\\(5\\mid D\\iff 5\\mid q_A\\text{ or }5\\mid q_B\\text{ or }5\\mid q_C\\).
 ]
 Since the (q)'s are pairwise coprime, the orientation is unique. The six atoms plus the known Euler-brick theorem that some segment length is divisible by 5 imply exactly one of the six atoms contains 5. Consequently the three E1 normalization gcds have only the support patterns
 [
@@ -218,11 +218,11 @@ in the recorded ordering. Plick's modulo-125 result imposes a stronger seven-len
 
 New question: can the (5^4)-divisibility of the product of all seven lengths, combined with the unique atom location and the E1 gcd valuations, force a restriction on the *exponents* in the signed factors (d_{pmpm}), rather than merely on which orientation contains 5? The current four support patterns are only zero/nonzero data. An exponent-level refinement could interact with the 15 remaining (p^2q) body-diagonal orbits.
 
-### 4.2 The (1mod4) support and the (1mod3) support may form a useful local intersection
+### 4.2 The (1\bmod4) support and the (1\bmod3) support may form a useful local intersection
 
-Every (q_A,q_B,q_C) prime and every prime in the master cross-factor (c) is (1mod4). Separately, a prime dividing (gcd(s_0,t)) in the corrected product-only normalization must be (1mod3), and must satisfy ((-k/p)=1). A prime in both kinds of support is therefore (1mod12) (for odd primes).
+Every (q_A,q_B,q_C) prime and every prime in the master cross-factor (c) is (1\bmod4). Separately, a prime dividing (gcd(s_0,t)) in the corrected product-only normalization must be (1\bmod3), and must satisfy ((-k/p)=1). A prime in both kinds of support is therefore (1\bmod12) (for odd primes).
 
-New question: is there a proved containment of any nontrivial part of (gcd(s_0,t)) in (q_Aq_Bq_Cc), or do these supports remain disjoint in the actual cuboid configuration? If a containment exists, the (1mod12) restriction may be useful. Do not infer this containment from the existing notes; it is precisely the missing statement to investigate.
+New question: is there a proved containment of any nontrivial part of (gcd(s_0,t)) in (q_Aq_Bq_Cc), or do these supports remain disjoint in the actual cuboid configuration? If a containment exists, the (1\bmod12) restriction may be useful. Do not infer this containment from the existing notes; it is precisely the missing statement to investigate.
 
 ### 4.3 The 2-adic orientation should be treated as a global label in every model
 
@@ -283,7 +283,7 @@ The corrected normalization is
 m=h_1h_0r^2,quad kappa=h_1h_0k,quad
 S=(r^2-k)h_1^2s_0^2,quad h_0^2(r^2+k)=s_0^2Q,
 ]
-with (h_0=gcd(x,y)gcd(x,z)gcd(y,z)), (gcd(h_0,s_0)=1), and (t=(r^2+k)/s_0^2). It gives (gcd(t,m)=gcd(t,r)=gcd(t,k)=gcd(t,r^2-k)=1), (tequiv1mod8), and the conditional abc triples already recorded.
+with (h_0=gcd(x,y)gcd(x,z)gcd(y,z)), (gcd(h_0,s_0)=1), and (t=(r^2+k)/s_0^2). It gives (gcd(t,m)=gcd(t,r)=gcd(t,k)=gcd(t,r^2-k)=1), (tequiv1\bmod8), and the conditional abc triples already recorded.
 
 The one-partial-coordinate theorem suggests a more precise radical decomposition than the current global (operatorname{rad}(m)) bounds: partition primes into one-coordinate and two-coordinate supports, then distinguish the unique partial coordinate. The three pairwise gcds in (h_0) are pairwise coprime, so their radicals are disjoint.
 
@@ -323,22 +323,22 @@ For each prime (p), record:
 - its six-atom location (at most one atom, by pairwise coprimality);
 - its four signed-gcd location;
 - its E1 normalization pattern;
-- its valuations in (x,y,z,ar x,ar y,ar z);
+- its valuations in (x,y,z,\bar x,\bar y,\bar z);
 - its valuations in (m,kappa,h_0,h_1,s_0,t);
 - its derived-triangle Kummer character;
 - its local residue class modulo 8, 12, 16, 5, 25, or 125 when relevant.
 
-The existing notes give many pairwise projections of this state. The new task is to enumerate the *joint* state space symbolically and identify forbidden combinations. A finite-state classification may expose an inconsistency invisible in any single projection. Start with (p=2,3,5), then split primes (pequiv1mod4), inert primes (pequiv3mod4), and primes (pmidgcd(s_0,t)).
+The existing notes give many pairwise projections of this state. The new task is to enumerate the *joint* state space symbolically and identify forbidden combinations. A finite-state classification may expose an inconsistency invisible in any single projection. Start with (p=2,3,5), then split primes (pequiv1\bmod4), inert primes (pequiv3\bmod4), and primes (pmidgcd(s_0,t)).
 
 ### Q2. Is the six-atom incidence matrix a complete invariant of the square-class part?
 
-The (4	imes6) edge/diagonal incidence matrix and the (3	imes6) derived-triangle character matrix are both over (mathbb F_2). Compute their ranks, kernels, row spaces, and orthogonal complements. Determine exactly which square-class relations are forced by geometry alone and which require the quarter-character theorem, positivity, or the master tuple. This prevents accidental use of a relation that is only true after importing an external theorem.
+The (4\times6) edge/diagonal incidence matrix and the (3\times6) derived-triangle character matrix are both over (mathbb F_2). Compute their ranks, kernels, row spaces, and orthogonal complements. Determine exactly which square-class relations are forced by geometry alone and which require the quarter-character theorem, positivity, or the master tuple. This prevents accidental use of a relation that is only true after importing an external theorem.
 
 ### Q3. Can the E1 three-orientation system be reduced to two independent equations plus a norm condition?
 
 The three normalization gcds share exactly (g), while (q_Amid g) and (q_B,q_Cperp g). The three physical E1 right triangles are coupled by the same (A,B,C,D). Seek an exact relation among their primitive legs after removing (g) and the (q_i). The target is a two-equation system whose third equation follows from a norm identity—or, alternatively, a proof that no such reduction is possible.
 
-### Q4. Does the (1mod4) support admit a Gaussian ideal factorization compatible across all three orientations?
+### Q4. Does the (1\bmod4) support admit a Gaussian ideal factorization compatible across all three orientations?
 
 Each (q_i)-prime splits in (mathbb Z[i]). The same prime is represented by a ratio of the other two edges modulo (p), but the three ratios are cyclically coupled by (B^2+C^2=G^2), (A^2+C^2=F^2), (A^2+B^2=E^2). Can these three Gaussian factorizations be multiplied to give a unit or norm equation whose only solutions violate positivity or primitivity? The master cross-factor (c) is a natural first test.
 
@@ -346,9 +346,9 @@ Each (q_i)-prime splits in (mathbb Z[i]). The same prime is represented by a rat
 
 Plick gives a valuation budget across seven lengths; the trident gives a unique atom. Ask whether the unique 5-atom must be in a particular one of the four signed gcd classes, or whether each class forces a different residue of the Euclid parameters modulo (5^k). A descent would require showing that every admissible case forces a strictly stronger 5-adic divisibility on a smaller parameter tuple.
 
-### Q6. Is there a universal height inequality from the product-only (tequiv1mod8) condition?
+### Q6. Is there a universal height inequality from the product-only (tequiv1\bmod8) condition?
 
-The corrected normalization gives (t=U^2+V^2-W^2), (gcd(t,UVW)=1), and (tequiv1mod8). The shared-prime condition (pmidgcd(s_0,t)Rightarrow pequiv1mod3) adds a split-prime filter. Can the simultaneous conditions force a lower bound on the radical of (t) relative to (U,V,W), suitable for abc? Avoid assuming that (s_0) is coprime to (m); that stronger claim is withdrawn.
+The corrected normalization gives (t=U^2+V^2-W^2), (gcd(t,UVW)=1), and (tequiv1\bmod8). The shared-prime condition (pmidgcd(s_0,t)Rightarrow pequiv1\bmod3) adds a split-prime filter. Can the simultaneous conditions force a lower bound on the radical of (t) relative to (U,V,W), suitable for abc? Avoid assuming that (s_0) is coprime to (m); that stronger claim is withdrawn.
 
 ### Q7. Can the rank-three case be attacked using the three nonzero Beauville characters?
 
