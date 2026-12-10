@@ -205,3 +205,8 @@ For \(p\ge11\), retaining degrees \(0,\ldots,22\) of a degree-24 expansion and a
 - The explicit elliptic halves and the 2-Kummer interpretation are prior literature, not new discoveries.
 - The pullback of the six atom divisors to the genus-five curve, and any resulting new local obstruction, remain open.
 - The combined \(m\le100\) result is a bounded-fiber theorem claim, not a proof of unrestricted perfect-cuboid nonexistence.
+
+
+## Explicit half-point Kummer crosslink (M-27)
+
+The three pairwise elliptic halves have Kummer images that factor as pairwise products of ([t+y_i]), ([t+y_j]), and ([y_i+y_j]). In physical coordinates the six forms are (B+E,B+G,B+D,E+G,E+D,G+D), forming a second K4 on four labels. This is a concrete expression for the previously open half-coordinate/atom-divisor bridge, but its valuation relation to the original six gcd atoms remains open. See GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md.
