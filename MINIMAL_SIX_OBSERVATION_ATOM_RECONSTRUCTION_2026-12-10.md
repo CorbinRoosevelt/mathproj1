@@ -1,0 +1,112 @@
+# Minimal six-observation reconstruction of the physical gcd atoms
+
+**Date:** 2026-12-10  
+**Status:** exact linear-algebra theorem over \(\mathbb F_2\), derived from M-18 through M-21. This is a sharpened repository synthesis, not a new cuboid obstruction or an absolute novelty claim.
+
+## 1. The question
+
+M-21 proves that the full observation stack \((M,P,O)\) reconstructs all six atom parities. But the stack contains ten rows, many redundant. The useful next question is: **what is the smallest transparent subset of observations that still reconstructs all six atom coordinates, and can we write the inverse explicitly?**
+
+Order the six pairwise-coprime gcd atoms as
+\[
+\omega=(u,v,e,q_A,q_B,q_C)^T\in\mathbb F_2^6.
+\]
+All coordinates in this note mean prime-by-prime valuation parity, or equivalently a fixed square-class coordinate.
+
+## 2. Six observations suffice, with an explicit inverse
+
+Use only:
+- the parity of the three physical lengths \(A,B,C\);
+- the product-only selectors \(u\) and \(v\) (the partial-coordinate selectors \(y\leftarrow u\) and \(x\leftarrow v\));
+- the opposite-edge product parity \(u+q_B\), i.e. the class \([u q_B]\).
+
+The six observations are
+\[
+\begin{aligned}
+a&=u+v+q_A,\\
+b&=v+e+q_B,\\
+c&=u+e+q_C,\\
+U&=u,\qquad V=v,\qquad X=u+q_B.
+\end{aligned}
+\]
+Here \(a,b,c\) are the first three rows of the physical incidence matrix \(M\), while \(U,V\) are two rows of \(P\), and \(X\) is the first row of the opposite-edge matrix \(O\).
+
+Solving gives the explicit inverse:
+\[
+\boxed{
+\begin{aligned}
+u&=U,\qquad v=V,\\
+q_B&=X+U,\\
+q_A&=a+U+V,\\
+e&=b+V+X+U,\\
+q_C&=c+b+V+X.
+\end{aligned}}
+\]
+Thus every atom parity is a linear form in the six observations.
+
+Equivalently, if \(y=(a,b,c,U,V,X)^T\), then
+\[
+\omega=
+\begin{pmatrix}
+U\\
+V\\
+b+V+X+U\\
+a+U+V\\
+X+U\\
+c+b+V+X
+\end{pmatrix}.
+\]
+
+## 3. Why this is a minimal observation set
+
+There are six unknown binary coordinates. Any linear observation map that is injective on all \(2^6\) possible atom-parity vectors must have rank six and therefore at least six scalar observations. The displayed six observations have an explicit inverse, so they attain this lower bound.
+
+This is stronger and more informative than merely saying \(\operatorname{rank}[M;P;O]=6\): it identifies one minimal basis and tells us exactly how to recover each hidden atom.
+
+The result is basis-dependent, not a canonical uniqueness statement. Other six-row bases may exist. It is also a reconstruction theorem for formal atom-parity coordinates, not evidence that arbitrary vectors in \(\mathbb F_2^6\) are realized by cuboids.
+
+## 4. Mathematical interpretation
+
+The selected rows expose a particularly economical sequence:
+1. Product-only coordinates reveal the two odd-root star edges \(u=AC\) and \(v=AB\).
+2. The physical length \(A\) then reveals \(q_A=AD\).
+3. The opposite-edge class \(u q_B=AC\cdot BD\), together with \(u\), reveals \(q_B=BD\).
+4. Physical length \(B\) reveals \(e=BC\).
+5. Physical length \(C\) reveals \(q_C=CD\).
+
+Thus one opposite-edge pairing breaks the residual \(BCD\)-triangle ambiguity left by the odd-root star, while the three physical length rows propagate the reconstruction around the remaining triangle.
+
+The minimal set does **not** need:
+- the space-diagonal row \(D\), since the four physical incidence rows sum to zero over \(\mathbb F_2\);
+- the third product-only selector \(q_A\), since it is recovered from \(A,u,v\);
+- the other two opposite-edge pairings, since one pairing is enough once \(u,v\) are known;
+- the derived-triangle character rows \(T\), since \(T=HO\) and \(T\subseteq\operatorname{row}(M)\).
+
+## 5. The next arithmetic lift
+
+For each odd prime \(p\), this gives an exact way to reconstruct
+\[
+(v_p(u),v_p(v),v_p(e),v_p(q_A),v_p(q_B),v_p(q_C))\pmod2
+\]
+from six scalar parity observations. M-18 separately says that the squarefree invariant \(N\) records valuation-gap parity on the unique K4 edge carrying \(p\), or the lone vertex valuation if \(p\) is on no atom edge.
+
+The missing theorem remains the weighted lift:
+\[
+(\text{edge identity},\text{full endpoint valuations},\text{gap parity})
+\longrightarrow
+(i(p),\operatorname{sgn}v_p(t_i),\Delta_i^\pm).
+\]
+M-21 and this note solve the **support reconstruction** problem, not the Kummer allocation problem. To proceed, substitute the exact rational formulas for \(t_i\) and expand numerator/denominator valuations by the six atom strata. Cancellation in \(EF+BC\), \(EG+AC\), and \(FG+AB\) must be treated explicitly.
+
+## 6. Verification and scope
+
+The companion script minimal_atom_reconstruction_audit.py checks the inverse identities over \(\mathbb F_2\), verifies rank six, and exhaustively tests all 64 input vectors. The check is finite linear algebra and is fully decisive for this matrix statement; it is not a search over cuboids.
+
+Related:
+- ATOM_VISIBILITY_MATRIX_2026-12-09.md — M-19 residual visibility direction.
+- K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md — star/cycle/cut interpretation.
+- OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md — common-twist quotient.
+- JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md — M-21 full reconstruction.
+- TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md — unresolved prime-to-half-angle map.
+
+No global perfect-cuboid restriction beyond the previously established identities is claimed.
