@@ -224,6 +224,12 @@ If \(d=0\), x and y are p-units and p divides z only. Put \(c=v_p(z)\), \(b=v_p(
 - if \(b=c\), then \(v_p(s)=e\) and \(c\le e\).
 In every case \(c+2v_p(s)\ge2e\).
 
+The same case split gives the sharper support statement
+\[
+\boxed{q_0\mid z s_0.}
+\]
+Indeed, for \(d>0\), either \(p\mid z\) with \(v_p(z)=2M\), or \(p\nmid z\) with \(v_p(s_0)=e\). For \(d=0\), the three cases above give respectively \(v_p(z)=2e-b>e\), \(v_p(z)=e\), or \(v_p(z)+v_p(s_0)=e\).
+
 Thus \(p^{2e}\mid z s^2\) for every p-power in q0, proving \(q_0^2\mid z s^2\). Combining with \(d_0^2\mid xy\) gives the corrected divisibility
 \[
 \boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
