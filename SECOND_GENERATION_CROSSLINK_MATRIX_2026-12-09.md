@@ -335,3 +335,8 @@ The torsion-T layer has an exact interface to physical endpoint support: t1=(EFâ
 ## M-28: physical atoms to genus-five half-Kummer sums
 
 M-25 gives the prime support and unique torsion index; M-27 factors the half-point Kummer coordinates into six sum classes; M-28 gives their local parity fingerprints using the five square-product identities and the exceptional `A^2-C^2` identity. The stacked half-Kummer map has rank 5 and common-twist kernel. The fourth elliptic quotient `E_Sigma` remains to be incorporated into a complete simultaneous local image analysis. See `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`.
+
+
+## M-29: fourth quotient completes, but does not enlarge, the Kummer map
+
+The fourth genus-five elliptic half `Q_Sigma` gives the missing triangle `(EG,ED,GD)` on the six-sum K4. Its three Kummer rows are explicit linear combinations of the first nine rows, so the full four-quotient `12Ã—6` map remains rank 5 with common-twist kernel. This closes the face-incidence bookkeeping while leaving the arithmetic local-image comparison open. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
