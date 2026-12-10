@@ -1050,6 +1050,26 @@
       "source_ids": [
         "SRC-SATO"
       ]
+    },
+    {
+      "id": "M-16",
+      "statement": "Over F_2, the three derived-triangle gcd-character rows are exactly the three physical edge-incidence rows added to the space-diagonal row; the edge/diagonal incidence matrix has rank 3, the character matrix rank 2, and stacking them leaves rank 3.",
+      "status": "hand_proof_in_scope",
+      "scope": "six-atom prime-support incidence and derived-triangle gcd square classes",
+      "evidence": "explicit 4x6 and 3x6 binary matrices; exact row identities and Gaussian elimination over F_2",
+      "depends_on": [
+        "M-09",
+        "M-12"
+      ],
+      "source_files": [
+        "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "This is linear algebra on the established six-atom identities; it does not supply the extra Beauville non-square, quarter-character, positivity, or global E1 obstruction."
+      ],
+      "source_ids": []
     }
   ]
 }
