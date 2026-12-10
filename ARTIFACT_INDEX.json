@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "b61cc806a6f881c3b48295a17f47cdfaadf8d53a",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 59,
+  "count": 60,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -358,6 +358,12 @@
       "path": "picard_lattice_volume_crosscheck.py",
       "blob_sha": "5b3709f10475e1755aaf9d3341faeb31b0730c2a",
       "size_bytes": 1954,
+      "kind": "python_source"
+    },
+    {
+      "path": "unified_prime_fingerprint_audit.py",
+      "blob_sha": "68bb73e2e648da93c60dd6e76451298e429445bf",
+      "size_bytes": 3060,
       "kind": "python_source"
     }
   ]
