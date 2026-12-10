@@ -296,3 +296,10 @@ This note is additive. It does not move, delete, or overwrite any earlier resear
 - research/STATUS.md — current global status.
 
 The perfect-cuboid problem remains open. External Lean source inspection is not a local build; finite regressions are not universal proofs; abc/Vojta consequences remain conditional; rational cuboids, Euler bricks, perfect cuboids, semi-perfect surfaces, and non-orthogonal parallelepipeds remain distinct.
+
+
+## 14. Third-generation crosslink: graph structure behind the matrices
+
+The six-atom incidence structure is the edge set of (K_4) on physical vertices (A,B,C,D). The physical matrix (M) is the binary vertex-edge incidence matrix; its rank 3 is (4-1), and its kernel is the 3-dimensional cycle space. The three old kernel generators are triangles (ACD,ABD,BCD). The derived-triangle characters are the three 4-edge cuts (delta(AD),\delta(BD),\delta(CD)), hence are already in the cut space/row space of (M). The product-only selector is exactly the star of (A), leaving the opposite triangle (BCD); either E1 selector (q_B=BD) or (q_C=CD) observes an edge of that triangle and completes rank six. The (q_A=AD) selector is already in the observed star.
+
+This is an exact graph interpretation of the existing algebra, documented in `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. It yields a clean next target: a weighted, prime-by-prime (K_4) model in which vertex weights are valuations, atom labels are edges, (N)-membership is valuation-gap parity, and Kummer-T supplies a still-unknown signed 3-colouring of the edge/vertex states by the exceptional half-angle coordinate. No such colouring theorem is claimed yet.
