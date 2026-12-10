@@ -140,6 +140,7 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
 |---|---|---|---|---|
+| M-24 | For odd primes dividing N in u,v,e, the larger-valuation endpoint selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3), with exact valuation magnitude equal to the endpoint gap | Hand proof from the odd-prime sum/difference valuation-pair lemma and cyclic symmetry | Proved for ordinary-edge atoms in the all-odd rank-two Kummer-T branch | Sign of v_p(t_i), and hence the signed Delta_i factor, depends on which sum/difference factor carries the high valuation |
 | M-25 | For odd \(p\mid N\) in the all-odd rank-two T branch, \(q_A,q_B,q_C\) force the unique nonunit \(t_1,t_2,t_3\), respectively; a D-only prime is impossible. Together with M-23/M-24 this completes support-to-index classification for all six atoms and singleton A,B,C. | Hand proof from product-difference identities and K-02 exact-one allocation | Proved in stated branch and prime-support scope | Sign of \(v_p(t_i)\) still depends on sum/difference valuation; no global obstruction |
 
 
