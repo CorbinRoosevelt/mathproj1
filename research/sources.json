@@ -40,7 +40,7 @@
       "url": "https://arxiv.org/abs/2609.14526",
       "type": "preprint",
       "status": "external_bounded_theorem_claim",
-      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; p-adic height-tail proof not independently audited here."
+      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; direct genus-five curve C_{U,V,W}, four split elliptic quotients and explicit correlated halves; Kummer parity lemma, rank-zero/torsion/lift-count methods, genus-two/bielliptic QC, Gaussian/CRT and p-adic height/Kummer sieve. Exact repository coordinate crosswalk: (tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A), with M-25 N_i support translated to U_1U/g, V_1U/g, U_1V/g. Bounded theorem claim only. All-order p-adic height-tail derivation is in companion package proof file and has not been independently audited/replayed by this repository."
     },
     {
       "id": "SRC-ASI-RANK",
