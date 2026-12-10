@@ -2,7 +2,13 @@
 
 This is a logical map, not a list of interesting topics. Arrows mean "would imply" under the stated hypotheses.
 
-## 0. Cross-program incidence structure\n\nThe six pairwise-coprime gcd atoms form the common support layer for the master tuple, product-only coordinates, and derived-triangle Kummer data. The exact incidence matrix and its \u211d? no: its rank is computed over \\(\\mathbb F_2\\) in `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md`. The derived-triangle character rows are exactly the edge-incidence rows plus the space-diagonal row; the combined row rank remains 3. Thus the Beauville/quarter-character results add arithmetic constraints beyond the incidence skeleton, rather than independent incidence equations. The same atlas gives the joint cross-program research agenda.\n\n## 1. Direct master-tuple obstruction
+## 0. Cross-program incidence structure
+
+The six pairwise-coprime gcd atoms form the common support layer for the master tuple, product-only coordinates, and derived-triangle Kummer data. The exact incidence matrix and its rank over \\(\\mathbb F_2\\) are computed in `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md`. The derived-triangle character rows are exactly the edge-incidence rows plus the space-diagonal row; the combined row rank remains 3. Thus the Beauville/quarter-character results add arithmetic constraints beyond the incidence skeleton, rather than independent incidence equations.
+
+The next cross-program bridge is recorded in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md`: all-odd and two-odd Kummer-T cases allocate each prime of (N) to one half-angle coordinate; its valuation sign selects a signed pair factor \\(\\Delta_i^\\pm\\). The same note combines the all-odd T denominator identity with M-15 to express ([N]) through three complementary Euclid factors. The physical six-atom to signed-pair-factor incidence table remains open; equal numbers of objects do not establish a bijection.
+
+## 1. Direct master-tuple obstruction
 
 ```text
 hypothetical perfect cuboid
