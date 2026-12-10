@@ -497,3 +497,8 @@ The exact identities (EF+BC)(EF−BC)=A²D², (EG+AC)(EG−AC)=B²D², and (FG+A
 The M-23 endpoint-support filter is now sharpened on the three ordinary-edge atoms. If p|N lies in u=(A,C), v=(A,B), or e=(B,C), the two endpoint valuations have opposite parity by M-18 and are therefore unequal. The endpoint with larger p-adic valuation selects the unique nonunit t-coordinate: A selects t1, B selects t2, C selects t3. This is proved by comparing valuations in EF+BC, EG+AC, FG+AB, with possible cancellation controlled in the denominator of the selected coordinate. See ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md (M-24).
 
 This is the first deterministic part of the six-atom-to-index map. The diagonal atoms q_A,q_B,q_C and primes supported only on D remain open; M-23 alone gives only coarse support there. Do not extrapolate the M-24 rule to q-atoms, O-targets, or rank-three branches.
+
+
+## Diagonal-atom/index completion (M-25, 2026-12-10)
+
+For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
