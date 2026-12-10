@@ -201,3 +201,8 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## M-43 split-prime consequence
 
 The crossed hypotenuse equations in this note immediately imply q_A|r^2+s^2 and q_C|R^2+S^2. Since both parameter pairs are primitive, every odd prime dividing q_A or q_C must be 1 mod 4. For p|q_A, E/C≡r/s is a square root of -1 mod p; the face triangle also gives (B/C)^2≡-1, and E/B is their relative sign. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44 E1 Brahmagupta factor gcd
+
+The two Peschmann Brahmagupta factors R and L satisfy gcd(R,L)=q_Bq_C, where q_B=gcd(F,B) and q_C=gcd(E,C). Thus the cross-atoms q_B,q_C are exactly the common content of the two factors of f1=RL. After dividing by q_Bq_C, the factors are coprime; E1 requires each to be a square. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
