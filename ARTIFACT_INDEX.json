@@ -317,6 +317,11 @@
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
       "kind": "verification_script"
+    },
+    {
+      "path": "joint_incidence_opposite_pair_audit.py",
+      "kind": "verification_script",
+      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO."
     }
   ]
 }
