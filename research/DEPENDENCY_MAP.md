@@ -272,3 +272,6 @@ Thus \(2K_0\mid ABCZ\). This is the same remaining T-target square condition in 
 ### Rank-three scope correction
 
 K-06 is withdrawn: the claim that the rank-two primitive-relation Kummer table covers generated rank three was false. K-07 records the actual scope. No rank-three reduction is established in this repository.
+
+
+The Euclid-factor square yields an exact local parity condition. For every prime \(p\), if \(e_i(p)=v_p(m_i)+v_p(m_i+n_i)\), then \(e_1+e_2+e_3\) is even. Thus the three parity bits are 000, 110, 101, or 011. Since \(\gcd(m_i,m_i+n_i)=1\), a prime divides at most one factor within each triangle; for \(p=2\), all \(m_i+n_i\) are odd and \(\sum_i v_2(m_i)\) is even. This does not imply cross-triangle coprimality. See §6 of THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
