@@ -1313,6 +1313,35 @@
           "This is local incidence, not global arithmetic obstruction."
         ]
       }
+    },
+    {
+      "id": "M-87",
+      "statement": "For odd p|q_A and p|N in the all-odd rank-two Kummer-T branch, the two Gaussian orientation signs epsilon_EB=E/B and epsilon_FC=F/C have product rho_1, and the two unit half-angle residues t_2,t_3 also have product rho_1. Therefore there is a unique common sign tau_p with t_2 residue=tau_p epsilon_EB and t_3 residue=tau_p epsilon_FC. This rank-two map has simultaneous-flip kernel <111> and, together with M-86, determines the exact Euclid factors in matching triangles 2 and 3.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p|q_A∩N in the all-odd rank-two Kummer-T branch; common twist is a local sign only.",
+      "evidence": "M-35/M-42 Gaussian torsion character, K-02/M-25 unique nonunit allocation and unit-coordinate residue signs, exact definition of tau_p, and exhaustive F2 matrix audit.",
+      "source_files": [
+        "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
+        "qa_gaussian_common_half_angle_twist_audit.py",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+        "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No cross-prime relation or global restriction on tau_p has been proved.",
+        "The result applies only to q_A support in the all-odd rank-two T branch.",
+        "Does not constrain q_B/q_C composition selectors or prove a global cuboid obstruction."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_synthesis_external_priority_unchecked",
+        "prior_art": "The q_A Gaussian orientation product and local half-angle sign relation are established separately. M-87 identifies the unique common twist that lifts the product character to the two individual unit residues and composes it with M-86's Euclid-factor table.",
+        "connection": "The Gaussian pair, the two unit half-angle residues, and the exact Euclid factors form a rank-two local character system with one common-flip kernel.",
+        "confidence": "high",
+        "caveats": [
+          "The common twist is a local variable, not a globally constrained character.",
+          "The F2 script audits the matrix, while the equality of the two products is proved in the note."
+        ]
+      }
     }
   ],
   "consolidation": {
