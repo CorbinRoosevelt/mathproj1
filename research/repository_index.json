@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "64cd222e494c9f367574b1a9771042f5d621866a",
-  "count": 132,
+  "count": 133,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -661,6 +661,12 @@
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
       "blob_sha": "833a4766cebaa6a16d165c8d110318bbcd994cc1",
       "size_bytes": 8657,
+      "category": "research_note"
+    },
+    {
+      "path": "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
+      "blob_sha": "e57f2b132dce82204b93b994c459cfc94aaaf31e",
+      "size_bytes": 6105,
       "category": "research_note"
     },
     {
