@@ -57,10 +57,11 @@ Suppose \(e_1\ne0\) and \(e_2=e_3=0\). Since \(t_2,t_3\) are p-adic units and \(
   \[
   \epsilon_2\epsilon_3=1,\qquad \epsilon_2=\epsilon_3.
   \]
-- If \(e_1<0\), the two terms \(t_1t_2,t_1t_3\) have the common least valuation \(e_1\), while \(t_2t_3\) has valuation zero. Their leading terms must cancel, so
+- If \(e_1<0\), the two terms \(t_1t_2,t_1t_3\) initially have valuation \(e_1\), while \(t_2t_3\) has valuation zero. They must cancel enough that
   \[
-  \epsilon_2+\epsilon_3=0,\qquad \epsilon_2=-\epsilon_3.
+  v_p(t_2+t_3)\ge -e_1.
   \]
+  In particular \(\epsilon_2+\epsilon_3=0\), so \(\epsilon_2=-\epsilon_3\). If equality holds in the valuation bound, the resulting unit from \(t_1(t_2+t_3)\) must add to the unit \(t_2t_3\) to give 1 modulo \(p\); if the inequality is strict, then \(t_2t_3\equiv1\pmod p\).
 
 These are exact residue restrictions, not contradictions. For p=2, the residue signs coalesce; the compatibility equation instead gives the corresponding valuation condition on \(t_2+t_3\).
 
@@ -82,7 +83,7 @@ In the \(e_1<e_2=e_3\) case, write \(t_j=p^{e_j}u_j\) with p-adic units \(u_j\).
 \[
 t_1t_2+t_1t_3=t_1(t_2+t_3),\qquad v_p(t_2t_3)=2e_2.
 \]
-For the sum to have valuation zero, the first term must either have valuation zero while the second has positive valuation, or the two terms must have the same nonpositive valuation and cancel to a unit. This forces a further high-order cancellation in \(u_2+u_3\) whenever \(e_1+e_2<0\). If \(e_1+e_2>0\), all terms have positive valuation and the equation is impossible.
+Put \(a=e_1+v_p(t_2+t_3)\) and \(b=2e_2\). Since \(v_p(t_1(t_2+t_3)+t_2t_3)=0\), the exact alternatives are: (i) \(a=0<b\); (ii) \(a=b=0\) and the two unit residues do not sum to zero; or (iii) \(a=b<0\) and cancellation raises the valuation of their sum to zero. The case \(b<a\) is impossible because then the second summand is the unique least-valuation term; likewise \(a<b\) with \(a<0\) is impossible. In particular, if \(e_2>0\), then \(b>0\) and necessarily \(a=0\). If \(e_2<0\), then \(b<0\) and necessarily \(a=b<0\), with cancellation. If \(e_1+e_2>0\), the original pair products all have positive valuation and the equation is impossible; if \(e_1+e_2=0\), then the first two terms are units and their sum with the positive-valuation third term must be 1 modulo \(p\).
 
 In the equal case \(e_1=e_2=e_3=e\), all three pair products have valuation \(2e\). If \(e>0\), their sum cannot equal 1. Thus \(e<0\), and the unit parts must satisfy
 \[
