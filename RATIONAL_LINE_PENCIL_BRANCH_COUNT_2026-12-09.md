@@ -75,3 +75,8 @@ Every hypothetical cuboid point lies on one of these rational-slope fibers, and 
 This is not a global finiteness proof: the slope `c=y/x` varies over infinitely many rational values. A countable union of finite sets need not be finite. Nor does this classify horizontal rational or elliptic curves in the Vojta exceptional set. The result does show that the natural pencil through P_z contributes no low-genus lifted fibers for cuboid slopes; its rational-slope fibers lift to genus five.
 
 The exact symbolic identities and noncollision conditions are checked by `verify_rational_line_pencil_branch_count.py`. This is a reproducible algebraic audit, not formal proof-assistant verification.
+
+
+## Cross-program links (second-generation)
+
+SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md concerns a different family of split-line curves; ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md uses the genus-5 lift in the Vojta exceptional-curve reduction. Both belong to the auxiliary product-only K3/double-cover setting and must not be identified with Stoll-Testa fibrations without an explicit birational map and branch-divisor comparison.
