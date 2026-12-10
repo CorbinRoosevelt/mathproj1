@@ -79,3 +79,10 @@ The corrected master-tuple residual estimate is now (q_0^2mid z s^2), hence ((g/
 
 
 The corrected product-only/master-tuple bridge now places the one-coordinate factor as \(h_1=h_{1,x}h_{1,y}h_{1,z}\), with \(h_{1,x}=\gcd(h_1,v)\), \(h_{1,y}=\gcd(h_1,u)\), and \(h_{1,z}\mid d_{++}\); hence \(h_1\mid guv\) and \(rs_0=guv/h_1\). See correction note §6 and handoff §65.
+
+
+A further corrected factorization is recorded in handoff §65: if \(\tau\) is the m-supported part of \(s_0\), then \(\tau h_{1,z}\mid q_0\), and
+\[
+r=d_0\frac{q_0}{\tau h_{1,z}}\frac{u}{h_{1,y}}\frac{v}{h_{1,x}},
+\]
+so \(d_0^2\mid m/h\). No pairwise-coprimality of the displayed factors is claimed.
