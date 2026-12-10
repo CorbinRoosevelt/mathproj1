@@ -8,12 +8,7 @@ Last updated: 2026-12-09
 
 This is the chronological continuation record for the research. It preserves derivations, literature checks, corrections, and historical next tasks. It is not the current status authority and is not a proof of the perfect-cuboid conjecture.
 
-**Current primary direction (RESEARCH_PROTOCOL v1.2; 2026-12-09):** continue the three-parameter product-only normal form and its corrected \(h_1,h_0,s_0\) support analysis. The one-coordinate contribution is now placed exactly in the Peschmann master tuple, and the key crosswalk is
-\[
-\gcd(r,g)=\frac{g}{\gcd(s,g_-)},\qquad
-\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.
-\]
-The next bottleneck is to combine this with \(t=U^2+V^2-W^2\) and the pairwise-coprime master gcd factors to obtain a global obstruction or a sharper descent. Read RESEARCH_PROTOCOL.md and PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md before extending this line. The earlier strategic recommendation in DIRECTION_REVIEW_2026-12-09.md to prioritize the global \(E_N^3\) compatibility surface is superseded as a priority decision; that congruent-number/Kummer work remains a parallel supporting line.
+**Historical priority at the time of protocol v1.2 (superseded):** continue the three-parameter product-only normal form and its corrected \\(h_1,h_0,s_0\\) support analysis. The current priority integrates the master-tuple E1 target with the product-only normal form; see [research/STATUS.md](research/STATUS.md). The old crosswalk and its corrected hypotheses remain recorded below for provenance, but should not be treated as the current research queue.
 
 The public yachi/lean-playground formalization and the rank-two Kummer relation remain useful parallel work, especially for understanding the congruent-number obstruction. See RANK_TWO_KUMMER_RESEARCH_2026-12-09.md for formulas and caveats. Do not let that branch displace the product-only primary target. The fixed-fiber descent remains a supporting computational branch.
 
