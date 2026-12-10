@@ -419,3 +419,12 @@ where H=gcd(R,L)=q_Bq_C is the M-79 E1 common content. Dividing by uvH gives a p
 ## 0.3 Three perfect matchings and the derived-triangle normalizer matrix
 
 The six atoms are the six edges of the physical K4. The three derived triangles use the three perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\) as their leg pairs; their gcd normalizers are the complementary four-cycles \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\). Their pairwise gcds recover the omitted third matchings: \(\gcd(K_A,K_B)=vq_C\), \(\gcd(K_A,K_C)=uq_B\), \(\gcd(K_B,K_C)=eq_A\). At parity level the rows are \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\), so they add zero rank to the physical incidence system. This gives a compact incidence bridge from M-76/M-77 to the dual genus-five Kummer K4 (M-31) and the E1 visibility layers (M-79/M-82); it is not an extra arithmetic obstruction. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Three-triangle torsion star-code dependency
+
+The star-code corollary `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` has the exact dependency chain
+
+`M-76 (three primitive matching triangles and common area) + M-78 (complete atom-to-t_i support/index map) + M-82 (q_B/q_C equality v_p(D)=v_p(q_i) on p|N) -> three-triangle star code`.
+
+Its output is a six-position leg-incidence vector: exactly one leg in each primitive triangle is p-divisible, and the three positions form the star centered at B for t2, C for t3, or A/D for t1. The q_B/q_C input is essential; without M-82 their normalized-leg positions are not fixed by the earlier support theorem alone. This is a corollary, not a new obstruction.
