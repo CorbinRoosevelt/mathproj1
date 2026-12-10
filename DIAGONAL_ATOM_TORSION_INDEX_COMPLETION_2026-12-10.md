@@ -65,7 +65,7 @@ This proof does not need to resolve cancellation in \(EF\pm BC\): the product id
 
 ## 3. The D-only stratum is impossible in this branch
 
-Suppose \(p\mid D\) but \(p\nmid ABC\). Write \(d=v_p(D)>0\). For each \(i\), the corresponding two factors in the product-difference identity have product valuation \(2d\), and both summands in the sum/difference pair are \(p\)-units. As above, exactly one factor has valuation zero and the other has valuation \(2d\). Thus
+Suppose \(p\mid D\) but \(p\nmid ABC\). Write \(d=v_p(D)>0\). For each \(i\), the corresponding two factors in the product-difference identity have product valuation \(2d\). For example, \(BC\) is a \(p\)-unit; if \(EF\) were divisible by \(p\), then \((EF+BC)(EF-BC)\equiv-(BC)^2\not\equiv0\pmod p\), a contradiction. Thus \(EF\) is a unit, and the same argument shows \(EG\) and \(FG\) are units. Since \(p\) is odd, exactly one factor in each sum/difference pair has valuation zero and the other has valuation \(2d\). Thus
 \[
 v_p(t_1),\ v_p(t_2),\ v_p(t_3)\in\{-d,+d\}.
 \]
