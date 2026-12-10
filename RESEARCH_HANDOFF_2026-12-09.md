@@ -917,3 +917,8 @@ Cipollini arXiv:2609.14526 claims to eliminate all 968 fibers complementary to P
 The companion repository is mrricky22/968-fibers and contains a 90,276,716-byte ZIP. The paper defers its all-order p-adic height-series tail estimate to proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. A Pith AI review flags this as a potentially load-bearing gap affecting 52 fibers, but the review did not independently verify its objection. Treat it as the first file to audit, not as a proven error. We have not extracted the ZIP.
 
 Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤100. The counts appear to match the same finite set; verify exact conventions and raw lists before claiming identity. See audit §22.
+
+
+## Cross-branch genus-five / K4 bridge (2026-12-10)
+
+The exact physical-coordinate map to the genus-five curve is now interpreted as the B-star of the physical K4: the common scaling of (A,B,E), (B,C,G), and (B,F,D). The three star atom normalizers are (v,e,q_B); the six half-Kummer linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum operator occurs in the Kummer-half map and the affine torsion-orientation matrix, but their inputs are not identified. Full synthesis and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This does not establish a new global obstruction or define the 968-fiber full-five descent.
