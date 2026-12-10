@@ -1396,3 +1396,17 @@ The full proof and scope limitations are recorded in TORSION_T_BRANCH_FULL_N_DEN
 The v2 primary text of Asiryan arXiv:2609.38650 was checked directly. The apparent gap in the three-nonconstant-projection case of Lemma 2 is not present. With (A_i) the inverse image of (T_+=(N,0)) and (Z_i) the inverse image of (O), the angle identity gives (A_isubseteq Z_jcap Z_k); the (A_i) are pairwise disjoint. Thus, for fixed (j), the two disjoint subsets (A_i,A_ksubset Z_j) give (n_jge n_i+n_k), cyclically, an impossibility. The constant-projection case and the descent from geometric cosets to rational torsion differences were also checked.
 
 Audit note: ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md. This resolves that specific third-party review concern in favor of the paper's proof. It does not independently reprove the cited quantitative Mordell–Lang theorem or the weighted rank-statistics inputs. The fixed-N conclusion remains finiteness, not emptiness.
+
+
+## §63. Sharpened denominator height in the all-odd Kummer-T branch
+
+The all-prime allocation theorem immediately gives
+[
+Nmidprod_i a_i b_i=H a_1a_2a_3=qH^2,
+quad t_i=a_i/b_i,quad H=b_1b_2b_3,quad q=t_1t_2t_3.
+]
+Because (u=t_1t_2), (v=t_1t_3), (w=t_2t_3) are positive and (u+v+w=1), AM-GM gives (q^2=uvwle1/27), with equality impossible for rational (t_i). Hence (q<1/(3sqrt3)), and
+[
+oxed{H^2>3sqrt3,N.}
+]
+This is sharper than the auxiliary (Nmidprod_iD_iS_i) estimate (N<H^4). Both divisibilities are recorded in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. The bound is still only a denominator-height lower bound and does not bound N absolutely.
