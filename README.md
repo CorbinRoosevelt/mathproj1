@@ -257,3 +257,7 @@ Research synthesis: [Kummer–E1 common-content parity synchronization](KUMMER_E
 ## S4/K4 atom representation (M-84)
 
 [S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md](S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md) identifies the six physical gcd atoms with the six pair-sum edges on the four square-coordinate vertices of the cuboid surface. Stoll–Testa's geometric S4 action becomes an explicit 6-dimensional F2 representation in the M-22 observation basis; its first three star observations form an invariant quotient block. The result is geometric only, not an arithmetic symmetry or obstruction. Audit: s4_atom_representation_audit.py.
+
+## Earlier Gaussian Pythagorean group prior art
+
+The third-wave literature synthesis now includes Zanardo–Zannier (1991), which identifies primitive Pythagorean triples over number fields with a norm-one torus and explains the split-prime/class-group structure. This is the general prior art behind the later Gaussian group law; it also distinguishes global unit torsion from the repository's local conjugate-prime orientation channel. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
