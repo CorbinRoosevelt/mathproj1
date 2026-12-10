@@ -211,3 +211,8 @@ The primary PDF was read at the relevant portions:
 - p. 579: Theorem 5.1, exclusion of prime-power and two-prime body diagonals.
 
 The paper says its main lower bounds rely on computer computation and does not provide the full program source in the article. The structural lemmas and Theorems 3.1–3.3 are mathematical theorems, distinct from the finite computations proving numerical lower bounds. The theorem's parameter labels should be treated as existential factorization data; do not claim a canonical unique (k_i)-vector without proving uniqueness under the relevant prime-power hypotheses.
+
+
+## M-82 residual-parity boundary
+
+Korec's Theorem 3.2 remains exactly the face equation B^2+C^2=G^2 and does not determine lambda_p. A separate physical product-diagonal valuation argument now proves that q_B/q_C residual E1 exponents are automatically even (and vanish for q_B/q_C primes in N in the all-odd T branch). This is M-82, not a consequence of Korec's k_i allocation. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
