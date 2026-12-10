@@ -214,3 +214,8 @@ The original six-atom K4 is now paired with a second K4 on ({B,E,G,D}): its six 
 ## Half-Kummer local visibility (M-28)
 
 The six genus-five sum classes form a second K4 coordinate system. M-28 shows their local parity vector is constrained by the physical atom stratum; the stacked three-quotient Kummer map has a one-dimensional common-twist kernel. This adds a downstream observation layer to M-22/M-25, but it does not lift the original atom parity decoder to valuation magnitudes.
+
+
+## M-29 fourth-quotient visibility
+
+The fourth elliptic half supplies the remaining sum-K4 face `(EG,ED,GD)`, but its Kummer rows are already in the span of the first three quotient maps. The full four-quotient map remains rank 5 with common-twist kernel; it does not increase the original atom-visibility rank.
