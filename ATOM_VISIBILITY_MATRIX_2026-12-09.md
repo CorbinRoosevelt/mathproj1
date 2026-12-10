@@ -184,3 +184,8 @@ The matrix ranks and kernels are exact finite-dimensional calculations. The prod
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## 7. Minimal reconstruction basis (M-22)
+
+The residual B-C-D triangle is killed by a single opposite-edge parity O_1=u+q_B once u and v are already visible. Together with the three physical A,B,C incidence rows, the six observations form an invertible 6x6 matrix. The explicit inverse and audit are in MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md. This sharpens the full-stack rank statement without changing the valuation-level open problem.
