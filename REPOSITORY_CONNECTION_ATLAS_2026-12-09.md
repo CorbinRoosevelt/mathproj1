@@ -551,3 +551,8 @@ M-23–M-25 identify the unique torsion index from the physical prime-support st
 ## Literature archive sweep: Gaussian channels, divisor chart, and global surface
 
 The 2026-12-10 keyword-guided sweep found three useful structural directions. First, Peschmann's E1 paper's Lemma 4.13 is the exact source for the canonical \(g_0\) squareful/squarefree split; repository M-04 refines it into two coprime gcd factors. His Proposition 4.21 supplies two disjoint Gaussian gcd channels that could augment the master-tuple incidence matrix, while leaving residual exponent-two primes not visible to those gcds. Second, Solovyov's archive manuscript supplies a common-odd-leg divisor chart \(X_i=(h^2-f_i^2)/(2f_i)\), but its two proof gaps prevent importing its claimed exclusions; the exact divisor-to-atom map is open. Third, Sato's global cuboid-surface manuscript is geometrically distinct from Cipollini's genus-five master-tuple fibre and remains unverified (AI-generated record and a 92-versus-140 curve-count discrepancy). Details and evidence grades: LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
+
+
+### M-34: prime-local bridge from physical K4 to genus-five quotient faces
+
+The physical gcd-atom support, torsion valuation weight, and second sum-K4 Kummer face support are now combined in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This is a branch-specific local dictionary, not an identification of the two K4 graphs. The key separation: torsion index/magnitude may be nontrivial while the genus-five half-Kummer parity image is zero. The unresolved variable is the sign/sum-versus-difference factor.
