@@ -305,3 +305,6 @@ From M-40, D=q_C(r^2+s^2)=q_A(R^2+S^2), with gcd(q_A,q_C)=1. Therefore q_A divid
 ## M-44 — exact coprime Brahmagupta split of E1 (2026-12-10)
 
 Define R=W1W2+V1V2=(am+bn)^2+(an+bm)^2 and L=W1W2−V1V2=(am−bn)^2+(an−bm)^2. Then f1=RL. The exact identities q_B=gcd(W2,V1), q_C=gcd(W1,V2), and gcd(R,L)=q_Bq_C show that E1 is equivalent to both R/(q_Bq_C) and L/(q_Bq_C) being squares, separately and coprimely. Combining M-41/M-42 with Peschmann's G_+^2|R and G_-^2|L, the q_A torsion sign specifies which normalized square side contains its channel. This is a sharper necessary-condition package, not an obstruction. The bounded regression tested 543,169 admissible primitive opposite-parity tuples plus the two M-38 controls. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md and brahmagupta_e1_gcd_square_split_audit.py.
+
+
+M-44's equivalent valuation formulation is v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2 for every prime p. On the two M-38 controls with H=1, the q_A prime 5 is square-extracted on L for the positive torsion sign and on R for the negative sign, exactly as predicted by M-41/M-42; the other side still has odd-exponent factors. The factor-by-factor decompositions are recorded in the M-44 note.
