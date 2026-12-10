@@ -60,11 +60,19 @@ def main():
             # The product identity fixes the exact valuations:
             # v5(AD)=3, v5(A^2 D^2)=6, X,Y are units.
             assert valuation_mod_power(A*D, limit=10) == 3
-            assert valuation_mod_power((e*f-B*C), limit=10) >= 6 if rho == 1 else valuation_mod_power((e*f+B*C), limit=10) >= 6
+            if rho == 1:
+                assert valuation_mod_power(e*f-B*C, limit=10) >= 6
+                assert valuation_mod_power(e*f+B*C, limit=10) == 0
+            else:
+                assert valuation_mod_power(e*f+B*C, limit=10) >= 6
+                assert valuation_mod_power(e*f-B*C, limit=10) == 0
+            assert valuation_mod_power(e*f-B*C, limit=10)-3 == expected_t1
             # t2 and t3 are units: v(EG)=v(FG)=1,
             # v(AC)=v(AB)=2, and v(BD)=v(CD)=1.
             assert valuation_mod_power(e*G-A*C, limit=10) == 1
             assert valuation_mod_power(f*G-A*B, limit=10) == 1
+            assert valuation_mod_power(B*D, limit=10) == 1
+            assert valuation_mod_power(C*D, limit=10) == 1
         
     print('M-36: both rho_1=+1 and rho_1=-1 lift through precision 5^8.')
     print('The four coupled square equations and unique-nonunit T-index valuations are compatible with both signs.')
