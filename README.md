@@ -12,6 +12,8 @@ This repository is a research database, not a single linear proof. Its notes con
 [Repository architecture and preservation protocol](RESEARCH_ARCHITECTURE.md) — stable map of mathematical objects, cross-cutting interfaces, evidence labels, and data-preservation rules.
 [Literature supplement: congruent characters and rational cuboids](LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md) — Paulsen–West, Tou, MacLeod, Sawyer–Reiter, Sokolowsky et al., and strict model-scope comparisons.
 
+- [Targeted atom / Gaussian ray / Kummer literature crosswalk](LITERATURE_CROSSLINK_ATOM_GAUSSIAN_RAY_KUMMER_2026-12-10.md) — new keyword sweep; distinguishes S3/X(8) prior art from the repository's atom decoder and records XDG-15/16/21 as unverified external leads.
+
 [Exact Picard lattice / volume audit](picard_lattice_volume_crosscheck.py) (M-33)
 
 [Beauville / X(8) / Gaussian character literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md) — primary sources read, modular quotient and twist classes matched to the six-atom matrix, Picard modular subgroup tower crosslinked to the full automorphism group, Sato curve counts reconciled, the Holzapfel 2004/2013 group discrepancy flagged, and the Stover volume check recorded as M-33.
