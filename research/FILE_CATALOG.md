@@ -3,6 +3,7 @@
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
 ## Repository-wide synthesis
+- `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — primary-source crosswalk of the modular X(8) curve, Stoll–Testa quotient, Freitag–Salvati Manni theta parametrization, Beauville product quotient, yachi's Gaussian twist characters, exact six-atom derived-triangle matrix, low-genus curve bounds, Ramsden–Sharipov descent, and corrected Sato curve count.
 - `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
@@ -37,7 +38,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 94 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+- `research/sources.json` — 101 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
 
 ## Primary global arithmetic routes
 
@@ -211,3 +212,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md` — M-32 exact magnitude theorem for the unique odd-prime torsion valuation across all allowed physical support strata; sign remains unresolved.
 
 - `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — keyword-guided archive sweep following the six-atom/K4, Kummer, genus-five, E1/Gaussian, 2-adic, divisor, and cuboid-surface vocabulary; records primary-text reading, proof gaps, bounded scopes, and new cross-program questions.
+
+
+## Literature refresh (2026-12-10)
+- `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — newly added detailed literature crosswalk and source-quality audit.
+- `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — corrected Sato 92/140 count reconciliation and added the modular/Beauville literature cluster.
