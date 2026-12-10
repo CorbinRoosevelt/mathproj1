@@ -1,18 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3459b11bdbdad5e13ec401109a4e985e823818dd",
-  "count": 154,
+  "snapshot_commit": "5d0629f4e5e5739f56161d73b68669429b59cabd",
+  "count": 149,
   "entries": [
-    {
-      "path": ".github",
-      "blob_sha": "af001476386cdb88d829549bec12f9dc53e1136d",
-      "category": "research_note"
-    },
-    {
-      "path": ".github/workflows",
-      "blob_sha": "770f384b29aa9ae213e2e5cf6bd9b30ba72cace3",
-      "category": "research_note"
-    },
     {
       "path": ".github/workflows/create-release.yml",
       "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
@@ -95,11 +85,6 @@
       "path": "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
       "blob_sha": "9385d1d0a1cf06a4cf989b8f7ddbb400d52a8b93",
       "size_bytes": 13233,
-      "category": "research_note"
-    },
-    {
-      "path": "archive",
-      "blob_sha": "0b0003783e656fda516d6bee65e0aaafe2726b2e",
       "category": "research_note"
     },
     {
@@ -427,11 +412,6 @@
       "category": "research_note"
     },
     {
-      "path": "Mathproj",
-      "blob_sha": "4fb79f774093700a7d5455e7d5c785777682d6b1",
-      "category": "research_note"
-    },
-    {
       "path": "Mathproj.lean",
       "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
       "size_bytes": 22,
@@ -639,11 +619,6 @@
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
       "blob_sha": "99430490658bf5c97214fa9cc7d262357d9ecfe5",
       "size_bytes": 47650,
-      "category": "research_note"
-    },
-    {
-      "path": "research",
-      "blob_sha": "1ad49940890e4f6bc443bc1fb2b3daaa6405665c",
       "category": "research_note"
     },
     {
