@@ -165,3 +165,8 @@ The sign is not selected even after imposing all four coupled Pythagorean square
 ## M-38 signed-channel refinement
 
 The q_A signature (v_5(h_A),v_5(h_B),v_5(h_C))=(2,1,1) does not determine rho_1. M-38 exhibits two positive Master-Hits with this exact valuation signature, one with 5 in d_{++} and rho_1=+1, the other with 5 in d_{+-} and rho_1=−1; both have explicit exponent-one blockers outside the 29 canonical expressions. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
