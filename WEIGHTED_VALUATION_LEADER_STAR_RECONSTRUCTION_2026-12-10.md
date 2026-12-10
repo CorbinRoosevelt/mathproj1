@@ -133,3 +133,8 @@ The K4 vertex-star in M-83 is the same edge-incidence geometry underlying the S4
 ## M-85 crosslink: star legs and Euclid compensation factors
 
 M-83 identifies the unique p-divisible leg in each matching-triangle star from the weighted K4 valuation profile. M-85 adds the complementary Euclid-factor orientation: C_i=m_i(m_i+n_i) has odd p-valuation exactly when the selected t_i is negative, while for unit triangles C_j has odd valuation exactly when t_j=-1 mod p. The remaining task is to identify, in each star row, whether the p-divisible leg contributes the m_j, m_j+n_j, n_j, or m_j-n_j factor. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
+
+
+## M-86: exact Euclid factor on each weighted-star leg
+
+M-86 completes the local factor identification: for every odd p|N in the all-odd rank-two T branch, each matching triangle has one p-divisible leg from the M-83 star; M-25 selects the unique nonunit t_i triangle; and the sign/residue of t_j identifies which of m_j,n_j,m_j-n_j,m_j+n_j contains p. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md. The remaining task is global simultaneous compatibility across all primes.
