@@ -90,3 +90,8 @@ The second K4 on `(B,E,G,D)` is now connected locally to the original six gcd at
 ### Fourth genus-five half-Kummer quotient (M-29)
 
 `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md` factors the fourth elliptic half and shows that all four quotient halves correspond to the four faces of the six-sum K4. The full Kummer incidence matrix still has rank 5 with a common-twist kernel; the fourth quotient adds no independent parity observation.
+
+
+### Two-face local Kummer support (M-30)
+
+The M-28/M-29 incidence calculation now identifies the local support pattern across all four genus-five elliptic halves: a nonzero sum-edge bit is visible on exactly the two quotient faces containing that edge. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
