@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f5c17193c4823df1d353cf0baae37592866f47aa",
-  "count": 107,
+  "snapshot_commit": "a803db81ebaaa375f3fa178a6659ca96ed49e1b2",
+  "count": 110,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -59,8 +59,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "fc6bd24c7ba09aa5aa7224ff5fd4544b37469bc0",
-      "size_bytes": 9270,
+      "blob_sha": "ffd28b0f935637d9ac33da181ba4adb586591c49",
+      "size_bytes": 9454,
       "category": "structured_data"
     },
     {
@@ -154,6 +154,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_SWEEP_2026-12-09.md",
+      "blob_sha": "72451d6adeb1aeff3e0cc720a9ad575cc9b1b643",
+      "size_bytes": 26363,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md",
       "blob_sha": "cfb2badcbf0a2d89721cd8eae318b38d49008e08",
       "size_bytes": 14707,
@@ -163,6 +169,12 @@
       "path": "LITERATURE_WATCH_2026-12-09.md",
       "blob_sha": "b939a07e012a11b886ed15b06d07c742820b8a8d",
       "size_bytes": 3229,
+      "category": "research_note"
+    },
+    {
+      "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+      "blob_sha": "1862342a044dd850cf646770bc0341227c3e2909",
+      "size_bytes": 3965,
       "category": "research_note"
     },
     {
@@ -287,14 +299,14 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "22f9f2e5a615158ab20fd14ae3abc3d03b0ccd09",
-      "size_bytes": 3320,
+      "blob_sha": "22c9495a17e51cca2b30aaf16a2bdef287384f0e",
+      "size_bytes": 3567,
       "category": "governance"
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "d16249eb9c5aaf1e2c0342fef057f505efe3ed26",
-      "size_bytes": 147088,
+      "blob_sha": "6bb924f8b3ab953cea70833551474ab23d7f38b4",
+      "size_bytes": 149543,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -509,44 +521,44 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c55c27b2b099d335ce83ea8e9f69061bdac07d11",
-      "size_bytes": 9654,
+      "blob_sha": "ebfe4564a188df6392212cc0167a16dae8920a15",
+      "size_bytes": 12028,
       "category": "research_note"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "eb3178b0248ae3b28cfdbb92136d9075fc877864",
-      "size_bytes": 5654,
+      "blob_sha": "2f6b813515b66edb45d792fe4f50b985c3b9e3b3",
+      "size_bytes": 6900,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "ac8ca17d4118b05c64414fc3ad21aa90ec82ba9b",
-      "size_bytes": 5332,
+      "blob_sha": "08498827ce8ded7119d154a96a0b844bf6dcd40e",
+      "size_bytes": 7220,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "d27720dcdf61c4841165fd0b8cfb81e5c9cd1030",
-      "size_bytes": 11693,
+      "blob_sha": "daf172436cfa6a40109d848a7686a456b19faf1b",
+      "size_bytes": 12590,
       "category": "research_note"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "003225b0d8fe2904fa77057dfbc4bcbf06fd00e6",
-      "size_bytes": 8327,
+      "blob_sha": "f6e04274ab2eb6b62b67772fc574ca76163581d4",
+      "size_bytes": 9137,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "a8708e6ef2859e82675051ed60782faed1be7628",
-      "size_bytes": 17121,
+      "blob_sha": "5c554102048387cdf4b450f87577a0442a3f12f3",
+      "size_bytes": 23213,
       "category": "structured_data"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "c3e9211664013c23764a050aa51ea7af25ed839d",
-      "size_bytes": 9244,
+      "blob_sha": "9c83e19d11eb660a6e2ff4531c645b6aff779fa8",
+      "size_bytes": 16899,
       "category": "structured_data"
     },
     {
@@ -607,6 +619,12 @@
       "path": "torsion_t_branch_real_component_audit.py",
       "blob_sha": "d9eda44a71b4276194311277af0a56bc0a4cffc5",
       "size_bytes": 2308,
+      "category": "computational_script"
+    },
+    {
+      "path": "verify_e1_gcd_factor_split.py",
+      "blob_sha": "d17809e8437504f2b8a4bf88495913fb8f356ed4",
+      "size_bytes": 1818,
       "category": "computational_script"
     },
     {
