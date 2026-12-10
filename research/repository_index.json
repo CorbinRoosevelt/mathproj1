@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f0820edd2c9ca8dabfef7b60c743c5aae0cc38ff",
-  "count": 145,
+  "snapshot_commit": "981899d231c0d4d29bb222c682a386cf214e8cb2",
+  "count": 146,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -281,8 +281,8 @@
     },
     {
       "path": "GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md",
-      "blob_sha": "98895ea8046689f00205606cb504b424740df232",
-      "size_bytes": 3753,
+      "blob_sha": "058890a0608466ebe812c4b688a43c5d6050f88c",
+      "size_bytes": 4070,
       "category": "research_note"
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "a48e7030f5aba20b7e8b88f97bcdcdde61213c98",
-      "size_bytes": 13673,
+      "blob_sha": "dfc4fb09b626a47d0a8c12ce99a5f124a9f45557",
+      "size_bytes": 14042,
       "category": "research_note"
     },
     {
@@ -439,6 +439,12 @@
       "path": "PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md",
       "blob_sha": "55238d5db8a34f883fbe49c1588ca386407a3143",
       "size_bytes": 9246,
+      "category": "research_note"
+    },
+    {
+      "path": "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
+      "blob_sha": "41a7a60e61bd6d44ccf4d9b262d443661840c2fe",
+      "size_bytes": 3067,
       "category": "research_note"
     },
     {
@@ -575,8 +581,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "4c2b374196bdb02e2ad1de5c19fffaa3decdbbe4",
-      "size_bytes": 11229,
+      "blob_sha": "2548129726362b7c6072512bff7036d7efc4e436",
+      "size_bytes": 11439,
       "category": "governance"
     },
     {
@@ -617,14 +623,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "304b45bd8054ef3b971633c7bc2dbe46b6f4d9b2",
-      "size_bytes": 26939,
+      "blob_sha": "bcaf8ebfd4a8f7b2474cacffe6e96cbbe37189d1",
+      "size_bytes": 27338,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "bd4c5b1ef3f19d5668641c4803e9b337262b5b01",
-      "size_bytes": 63996,
+      "blob_sha": "c5a5d9a293bbb2bfd79de2a009909b412ee56051",
+      "size_bytes": 65317,
       "category": "structured_data"
     },
     {
@@ -635,14 +641,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "e80d986433dfd23804443e69a587b813c267381c",
-      "size_bytes": 26480,
+      "blob_sha": "0f861d8b9086d500f1b80084114804c5b85594d2",
+      "size_bytes": 26880,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b5841b353c49fbd050f49b46e2b5f1c3bed44696",
-      "size_bytes": 22558,
+      "blob_sha": "854ed80da39dda8597b54175241ef398ffab95be",
+      "size_bytes": 22784,
       "category": "research_note"
     },
     {
@@ -653,8 +659,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7746e019aa014da83edcbcedcb505aec22b15e08",
-      "size_bytes": 34778,
+      "blob_sha": "567e33c6d47b3ddc6f65334c33f740875b64db46",
+      "size_bytes": 35330,
       "category": "research_note"
     },
     {
