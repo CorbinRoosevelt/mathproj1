@@ -178,3 +178,6 @@ Thus the fifth-factor Kummer vector at p is \(c_p+\phi(s_p)\), where \(c_p\) is 
 BE\sim GD,\qquad BG\sim ED,\qquad BD\sim EG.
 \]
 This does not lose information from the full four-quotient system: M-46 already proves that the four-quotient map is injective on M-28's seven admissible local states. It does show that the fifth factor alone is a coarser local fingerprint, and that its local value is completely predicted by the old sparse edge vector plus c_p.
+
+
+The two nonzero coordinates in each \(\phi(e)\) are the two \(E_B\) 2-torsion Kummer slots activated by that edge; the zero coordinate is the omitted slot. Thus the linear part is the quotient map from the six edges of the sum \(K_4\) to the three edges of the \(U,V,W\) coordinate triangle, identifying opposite edges. This is distinct from M-30's two-face map to the four elliptic quotient faces; the two maps should be compared, not conflated.
