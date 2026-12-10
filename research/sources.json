@@ -1024,7 +1024,7 @@
       "url": "https://doi.org/10.1007/978-3-0348-0487-5_11",
       "type": "peer_reviewed_book_chapter",
       "status": "primary_pdf_read",
-      "notes": "Primary PDF read. For the Picard modular group over Gaussian integers, constructs the congruence tower Γ(2)◁Γ'◁Γ(1−i)◁Γ with Γ/Γ(2)≅Z/2×S4, Γ'/Γ(2) the central Z/2, and Γ/Γ'≅S4. The index-24 subgroup Γ'=⟨Γ(2),σ0⟩ is the Uludağ ball-orbifold surface group. It describes the harmonic/Apollonius line arrangements, degree-four covering and the Kummer construction from E×E with E=C/Z[i]. Under the common SU/PU Gaussian group identification, Sato's Γ_P=π_2^{-1}(Z(G_2)) is this same Γ'. Sato's deeper Λ has Γ_P/Λ≅(Z/2)^6, matching the sign deck group; the full extension matches Stoll–Testa's automorphism sequence. This is a cross-paper group identification; Sato's level-four uniformization remains unverified."
+      "notes": "Primary PDF read. For the Picard modular group over Gaussian integers, constructs the congruence tower Γ(2)◁Γ'◁Γ(1−i)◁Γ with Γ/Γ(2)≅Z/2×S4, Γ'/Γ(2) the central Z/2, and Γ/Γ'≅S4. The index-24 subgroup Γ'=⟨Γ(2),σ0⟩ is the Uludağ ball-orbifold surface group. It describes the harmonic/Apollonius line arrangements, degree-four covering and the Kummer construction from E×E with E=C/Z[i]. Under the common SU/PU Gaussian group identification, Sato's Γ_P=π_2^{-1}(Z(G_2)) is this same Γ'. Sato's deeper Λ has Γ_P/Λ≅(Z/2)^6, matching the sign deck group; the full extension matches Stoll–Testa's automorphism sequence. This is a cross-paper group identification; Sato's level-four uniformization remains unverified. Important discrepancy: Holzapfel 2004, Section 7, states Γ/Γ(2) is the binary octahedral group 2O, which is not isomorphic to Z/2×S4 (same order 48, but 2O has one involution and Z/2×S4 has 19). Sato 2026 explicitly flags and rejects the 2004 description; his independently computed G2 element-order distribution matches Z/2×S4. The 2013 H–P result is compatible with Sato, but the conflicting older reference is preserved as an explicit literature issue; compare the exact reduction kernels before attributing the difference to convention."
     },
     {
       "id": "SRC-BT18",
@@ -1055,6 +1055,16 @@
       "type": "computational_artifact",
       "status": "source_inspected_not_run",
       "notes": "README and scripts g4.py, prop32/checks.py, prop32/cusp.py, prop32/detcheck2.py, prop32/mirrors.py, sweep_fixed.py, crossing_test.py, run_all.sh source-inspected. Uses Python standard library and claims to reproduce Appendix A. The finite group enumeration and analytical upper bound support the modular group calculations; Appendix A.5 geodesic tables/sweeps are consistency checks only. The small-vector sweep bounds Gaussian coordinates by 2, caps index at 192, and uses a key explicitly not a full symmetry normal form; it is not exhaustive. The scripts were not executed in this repository. The geodesic setup routine additionally searches isotropic vectors with Gaussian coordinates bounded by 4 and tests saturation using denominators up to 64; the published sweep log records 12 setup failures where no isotropic pair was found in that finite box."
+    },
+    {
+      "id": "SRC-HOLZAPFEL04",
+      "author": "Rolf-Peter Holzapfel",
+      "title": "Complex Hyperbolic Surfaces of Abelian Type",
+      "identifier": "Serdica Mathematical Journal 30 (2004), 207–238",
+      "url": "https://www.math.hu-berlin.de/~zyska/Holzapfel/Articles/2004.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read_key_section_7",
+      "notes": "Primary 28-page manuscript read, especially Section 7 on the Kummer surface of the rational cuboid problem. Constructs Picard-modular ball quotient models from the Gaussian CM elliptic curve E=C/Z[i] and the Kummer surface (E×E)/⟨−1⟩; gives congruence subgroup chains and identifies the Kummer surface as a compactified ball quotient. Its Section 7 states Γ/Γ(2) is the binary octahedral group 2O of order 48. This conflicts with Holzapfel–Petkova (2013) and Sato (2026), who compute Z/2×S4; these groups are nonisomorphic (one versus 19 involutions). Sato explicitly flags the 2004 description as incompatible with his lattice and does not use it. The discrepancy is unresolved at the level of exact kernel conventions and must be preserved, not silently reconciled."
     }
   ]
 }
