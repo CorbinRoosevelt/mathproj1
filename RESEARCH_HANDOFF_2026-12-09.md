@@ -1482,6 +1482,13 @@ Since \(g=d_0d_{++}\), the exact r-factorization becomes
 \[
 \boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
 \left(\frac{v}{h_{1,x}}\right).}
+Equivalently,
+\[
+\boxed{\frac{r}{\gcd(r,g)}
+=\frac{u}{h_{1,y}}\frac{v}{h_{1,x}},\qquad
+\gcd\!\left(\frac{u}{h_{1,y}},\frac{v}{h_{1,x}}\right)=1.}
+\]
+The two factors divide y and x respectively.
 \]
 In particular
 \[
