@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "9468ac23d6d7c07d12a35882cb7ab55b2d26bf18",
+  "snapshot_commit": "e91fd914f1888f85d641e4e47901ecaa6bb792b0",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 90,
   "artifacts": [
@@ -88,8 +88,8 @@
     },
     {
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
-      "blob_sha": "06bb16257b937c78a2d10a5aff8fb3cd04ea1c03",
-      "size_bytes": 13903,
+      "blob_sha": "ae3db1102ce1c2cc24d0847512aefd18fb7b739d",
+      "size_bytes": 16749,
       "kind": "research_note",
       "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
     },
@@ -163,12 +163,14 @@
     {
       "path": "joint_incidence_opposite_pair_audit.py",
       "kind": "verification_script",
-      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO."
+      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO.",
+      "blob_sha": "804d96bc221289376b975821e0d193ffec4a141d",
+      "size_bytes": 1939
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "e99fdcb3de4f670832318396fbdeaf49eefee5f4",
-      "size_bytes": 12042,
+      "blob_sha": "9839d0c925c1d99ca84df3ba207e841729a13cec",
+      "size_bytes": 12477,
       "kind": "research_note"
     },
     {
@@ -228,7 +230,7 @@
     {
       "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
       "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
-      "size_bytes": 6171,
+      "size_bytes": 6175,
       "kind": "research_note"
     },
     {
@@ -240,8 +242,8 @@
     {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "e8c68ef67b2c8126fabd6176db63fa33d782dfa0",
-      "size_bytes": 11568
+      "blob_sha": "6d39a68b6728249915b71ecb4dbfbf9e60879862",
+      "size_bytes": 11972
     },
     {
       "path": "master_e1_nested_gaussian_square_audit.py",
@@ -277,7 +279,7 @@
     {
       "path": "picard_lattice_volume_crosscheck.py",
       "blob_sha": "5b3709f10475e1755aaf9d3341faeb31b0730c2a",
-      "size_bytes": 1954,
+      "size_bytes": 1955,
       "kind": "python_source"
     },
     {
@@ -337,14 +339,14 @@
     {
       "path": "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "3b01d7514cfec23d2c594436a3135989c6f7bc0a",
-      "size_bytes": 10644
+      "blob_sha": "1f6077889ab555371a402ac2c388d7fdb7df83de",
+      "size_bytes": 10976
     },
     {
       "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "1924b2209529d0c7d564f4e5f26936094ce8036d",
-      "size_bytes": 10462
+      "blob_sha": "4750db95fd5260b7f59907e35fc0d7a861195026",
+      "size_bytes": 10838
     },
     {
       "path": "qb_qc_residual_parity_audit.py",
@@ -355,8 +357,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "984c2d9a657bb9d78066ea47bd51ed0d337408a0",
-      "size_bytes": 28204
+      "blob_sha": "3d5f16d48cdf00c5bf22b9fa6d822100fbac5d85",
+      "size_bytes": 29421
     },
     {
       "path": "replay_input_20260908.m",
@@ -373,14 +375,14 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "236002c98f1e9cf9e22af55b2520be54e1a21a14",
-      "size_bytes": 80096
+      "blob_sha": "5b9420dc494110b1e8d4fca1432a9eb2db718ceb",
+      "size_bytes": 82034
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "fadf10e0afdd259e4c164391895c0750f846bcfc",
-      "size_bytes": 38274
+      "blob_sha": "0c13292fc1ff2f5697e616f30a9b54ee4f09362f",
+      "size_bytes": 40108
     },
     {
       "path": "research/sources.json",
@@ -391,8 +393,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "d31338baf42a970c3f6f303b9679ee409962874e",
-      "size_bytes": 72300
+      "blob_sha": "970ce003bea3c8c25f7141371286df1a046f209d",
+      "size_bytes": 77191
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -541,7 +543,7 @@
     {
       "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
       "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
-      "size_bytes": 9121,
+      "size_bytes": 9143,
       "kind": "research_note",
       "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
     },
