@@ -132,3 +132,8 @@ This is a much deeper second pass through the classical and geometric citation c
 
 - The public [AMRAL Perfect Cuboid × PITC catalogue](https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/) indexes R01–R53 and related packages. Its own descriptions flag numerous Lean candidates as uncompiled or not kernel-passed, and report duplicated package files. It is a useful certificate/archive index, not a verified global proof.
 - A public Zenodo/Hexagon item attributed to Jonathan Reed claims a nonexistence proof. It is now recorded as an **unverified claimed proof**, not accepted as a theorem. In particular, numerical rank indications or nonzero residues do not by themselves certify Mordell–Weil rank zero. Any future audit must inspect the exact Lean axiom boundary and proof dependencies.
+
+
+## 2026-12-10: literature method synthesis
+
+See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. This note reads primary papers and records exact methods and boundaries rather than adding another bibliography list. Highest-priority bridges: (i) Peschmann 2-descent divisor valuations versus the six physical gcd atoms, (ii) S3-equivariant M-22 decoder, and (iii) E1 Gaussian blocker versus the M-25 N_i prime partition.
