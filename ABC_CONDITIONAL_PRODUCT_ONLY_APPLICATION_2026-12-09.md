@@ -205,3 +205,55 @@ This is a useful candidate for the conductor/intersection curve, but the equalit
 - **Not proved:** a radical upper bound strong enough to contradict either inequality.
 - **Vojta:** a weighted-projective complete intersection with \(\omega_X=\mathcal O_X(4)\) is identified by a regular-sequence and adjunction calculation. The scheme is reducible and contains a degenerate surface component; the residual component's normalization/conductor and log-canonical bigness remain to be proved before applying Vojta.
 - **Global coverage:** all statements are necessary conditions on the hypothetical product-only cuboid branch; none eliminates it.
+
+
+## 7. Residual branch as a double cover of a K3 surface: stronger Vojta candidate
+
+There is a more intrinsic model for the residual branch. Let
+\[
+Y:\quad \kappa^2=R
+\]
+in \(\mathbb P(1,1,1,3)\), with projection \(\pi:Y\to\mathbb P^2\) and \(H=\pi^*\mathcal O_{\mathbb P^2}(1)\). The branch sextic \(R=0\) factors over \(\overline{\mathbb Q}\) as six lines
+\[
+x+iy=0,\quad x-iy=0,\quad x-z=0,\quad x+z=0,\quad y-z=0,\quad y+z=0.
+\]
+No three are concurrent. Thus the branch arrangement has fifteen ordinary nodes, \(Y\) has fifteen \(A_1\) singularities, and its minimal resolution is a K3 surface (the degree-six double cover has trivial canonical class, and the \(A_1\) resolutions are crepant).
+
+On \(Y\), the identity
+\[
+(m-\kappa)(m+\kappa)=m^2-\kappa^2=SQ
+\]
+splits the divisors of \(S,Q,m-\kappa,m+\kappa\). Write \(S_\pm\) for the two components of \(S=0\) distinguished by \(\kappa=\pm m\), and \(Q_\pm\) similarly for \(Q=0\). In Weil-divisor notation on the normal K3 model,
+\[
+\operatorname{div}(S)=S_++S_-,\quad
+\operatorname{div}(Q)=Q_++Q_-,
+\]
+\[
+\operatorname{div}(m-\kappa)=S_++Q_+,\quad
+\operatorname{div}(m+\kappa)=S_-+Q_-.
+\]
+Let \(D_m=\operatorname{div}(m)\), the sum of the three coordinate-line preimages. Since \(m,S,m-\kappa\) have weighted degrees \(3,2,3\), the rational section
+\[
+f=\frac{mS}{m-\kappa}
+\]
+has degree \(2\), and
+\[
+\boxed{\operatorname{div}(f)=D_m+S_--Q_+\sim 2H.}
+\]
+The double-cover extension defining the cuboid root \(A\) is \(A^2=f\). Its reduced odd branch divisor is therefore
+\[
+B=D_m+S_-+Q_+.
+\]
+Since \(B-\operatorname{div}(f)=2Q_+\), one obtains
+\[
+\boxed{B\sim 2(H+Q_+).}
+\]
+Thus the associated double-cover line bundle is \(L=H+Q_+\), which is big: \(H\) is ample on the finite double-cover model \(Y\), and \(Q_+\) is effective. Since \(K_Y=0\), the standard double-cover canonical formula predicts
+\[
+K_{X'}=\rho^*(K_Y+L)=\rho^*(H+Q_+),
+\]
+which is big.
+
+**What remains to make this a theorem:** the divisor identities are on the singular K3 model in Weil-divisor notation. Resolve the fifteen \(A_1\) points, track the exceptional corrections to \(Q_+\) and \(B\), and verify that the resolved branch divisor is simple normal crossings (or compute the singularities of the normalized double cover and prove they are canonical). Only then is the bigness of the canonical divisor on a smooth projective resolution established. The expected outcome is a surface of general type birational to the residual cuboid branch.
+
+If this canonical-bigness step is completed, Vojta predicts that the rational points on this residual surface are not Zariski dense. Every hypothetical cuboid gives a rational point on it, so the cuboid points would lie in a proper algebraic curve (or a finite union of curves and points). This is a genuine global reduction, but **not yet a contradiction**: the exceptional curves must be classified and their rational points handled. The candidate conductor curve from §5 is genus three and has finitely many rational points by Faltings; other curves remain to be analyzed.
