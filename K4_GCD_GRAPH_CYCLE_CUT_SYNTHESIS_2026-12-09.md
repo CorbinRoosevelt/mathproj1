@@ -210,3 +210,7 @@ M-31 identifies a dual K4 whose vertices are the four genus-five elliptic quotie
 ## Prime-local torsion star code as the K4 cut space
 
 `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` identifies the six normalized-leg divisibility positions across the three matching triangles with the six edges of the physical K4. For every odd p|N in the all-odd rank-two T branch, the selected positions are exactly one vertex-star, i.e. one of the four weight-three rows of the K4 vertex-edge incidence matrix. These rows span the rank-three cut space and are orthogonal to the rank-three cycle space discussed above. Do not identify this new normalized-leg bit vector with the original atom-support vector: they share the K4 edge labels but encode different arithmetic data.
+
+## Weighted cut-code refinement (M-83)
+
+The valuation-leader star selects one of the four vertex cuts, but its three positive edge coordinates have exact weights: for an atom-supported edge XY they are (r_X+r_Y, |r_X-r_Y|, |r_X-r_Y|), with the sum on XY; for singleton support they are (r,r,r). This is a weighted lift of the cut-code word and a valuation-level complement to the F2 atom decoder. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
