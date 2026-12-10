@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1701eac61a5d0b6fc3c089ff9a9401286965756d",
-  "count": 137,
+  "snapshot_commit": "ccd84ac4852541f2b29f5ebe58d427696c37ee82",
+  "count": 138,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -257,8 +257,8 @@
     },
     {
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "946d8d47c9653c30f54643477010e27dddb7a0e8",
-      "size_bytes": 11787,
+      "blob_sha": "68f17cd91f7624145ea44b2d6d7e21dd14f56b5b",
+      "size_bytes": 12352,
       "category": "research_note"
     },
     {
@@ -299,8 +299,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "aed8b79d0486fd5ae34701a7317e19385ae1a2de",
-      "size_bytes": 48796,
+      "blob_sha": "7e21cf0a55bd7dcf77c7a1538a6e7342c679f9e6",
+      "size_bytes": 49687,
       "category": "research_note"
     },
     {
@@ -329,8 +329,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "0d9b7e83d9713f3eda5a9d8fc269defb3e6367f3",
-      "size_bytes": 8605,
+      "blob_sha": "250d98da2b3f6797341815b18e064ce39e8795a9",
+      "size_bytes": 9170,
       "category": "research_note"
     },
     {
@@ -515,8 +515,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "22954efb0f119ba45775d4f021506c383c3607d0",
-      "size_bytes": 9636,
+      "blob_sha": "7bb0f8a0de84a1dd4f59b96b726d0ca11b996ade",
+      "size_bytes": 9897,
       "category": "governance"
     },
     {
@@ -533,8 +533,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "6d0b7e9ea1367a1a591dbbd64e8fa79b008aad3c",
-      "size_bytes": 42961,
+      "blob_sha": "f7544152c87891b16556dd864f3ecdbdf5c2682c",
+      "size_bytes": 43560,
       "category": "research_note"
     },
     {
@@ -557,14 +557,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "914186afab183b14e70eae3ed687931a1daf74b5",
-      "size_bytes": 24432,
+      "blob_sha": "9e4277da5424ff4a4f83feddf2684a6eb4c14c90",
+      "size_bytes": 24991,
       "category": "governance"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "db7ef6bb0dcff5b611318bace242843b0e1dd79f",
-      "size_bytes": 56958,
+      "blob_sha": "e658e5312e58d3ff20677ba0a0e771d19f6619a8",
+      "size_bytes": 58349,
       "category": "structured_data"
     },
     {
@@ -581,20 +581,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ea57c0d9177f8a421ca8e7015cab96ed3241d4b5",
-      "size_bytes": 20599,
+      "blob_sha": "3631ea464b40a30baf90caaad5c1a903816e46dd",
+      "size_bytes": 20979,
       "category": "governance"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "4ca130ae198ed9d346ca61be514b7a41117781ce",
-      "size_bytes": 70870,
+      "blob_sha": "5899d09b828232d6fa9445a4ae34f10b482eca0e",
+      "size_bytes": 71350,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "e4ec15fe073ff56f4619e46332c8478823b560fa",
-      "size_bytes": 31111,
+      "blob_sha": "adfbf0dd71065ad338293b80ec9240858f133eb8",
+      "size_bytes": 32036,
       "category": "governance"
     },
     {
@@ -617,8 +617,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "d1edf21bb302800d0d83c36c15deebcd018d1611",
-      "size_bytes": 30861,
+      "blob_sha": "9648f12d8a44bc9460d2c5cd028b3cafbc20dd12",
+      "size_bytes": 31247,
       "category": "research_note"
     },
     {
@@ -677,8 +677,8 @@
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "e2121ceefe309997629095247c4f3da604f173a4",
-      "size_bytes": 16136,
+      "blob_sha": "81d65065c2e620e3eb55a822cd2f995e41067b6b",
+      "size_bytes": 16701,
       "category": "research_note"
     },
     {
@@ -815,8 +815,8 @@
     },
     {
       "path": "LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md",
-      "blob_sha": "a1ddd5539ace3d882df1c4621cf27204dbb8a35e",
-      "size_bytes": 26582,
+      "blob_sha": "327773932a7f9be5fbe6e3e19c1ee0c0531bbbdd",
+      "size_bytes": 29169,
       "category": "research_note"
     },
     {
@@ -824,6 +824,12 @@
       "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
       "size_bytes": 2827,
       "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+      "blob_sha": "b772b842debd0ba6be6cec046fad81cf910d5a55",
+      "size_bytes": 11433,
+      "category": "research_note"
     }
   ]
 }
