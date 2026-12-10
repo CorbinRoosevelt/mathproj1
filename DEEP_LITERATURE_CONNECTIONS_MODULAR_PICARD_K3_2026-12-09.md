@@ -150,6 +150,14 @@ Machiel van Frankenhuysen, **“The ABC Conjecture Implies Vojta's Height Inequa
 7. **Colman quartics → E1.** Derive an exact birational or finite-cover map from Colman's quartic to a master-tuple curve; determine whether iteration corresponds to an elliptic group law.
 8. **Low-genus exceptional set.** Apply the Stoll–Testa intersection bounds to every proposed curve in our K3 and product-only constructions. Any candidate not meeting the bounds is ruled out geometrically; candidates meeting them require explicit arithmetic analysis.
 
+## 8A. New modular and Picard-tower crosslinks (2026-12-10)
+
+The primary-source sweep is recorded in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md. Stoll–Testa's §4 identifies the global cuboid surface as (X(8)×X(8))/G0 over Q(i); Freitag–Salvati Manni provide the theta-function modular quotient; Beauville gives the genus-five product quotient and genus-two Lagrangian 2-torsion interpretation. Keep these global modular curves distinct from Cipollini's genus-five master-fibre curve.
+
+A second exact bridge comes from Uludağ and Holzapfel–Petkova: Sato's index-24 ΓP is the same Gaussian Picard subgroup as the Uludağ group Γ', and Sato's level-four kernel (Z/2)^6 matches the cuboid coordinate sign group. The resulting 1536-element extension by S4 matches Stoll–Testa's full automorphism group. Sato's level-four uniformization and genus≤1 classification remain unverified; see the detailed source-quality audit.
+
+The yachi Gaussian twist identities give an exact square-class interface to the repository's three derived-triangle gcds. The remaining open map is from the master-tuple fibre coordinates to the modular X(8) divisors, not the twist-class identity itself. The six-dimensional sign deck-character space and six physical gcd-atom parity space have equal dimension but no canonical isomorphism has been established.
+
 ## 8. Evidence and source notes
 
 - Stoll–Testa's Picard, automorphism, fibration, K3 quotient, and low-degree curve statements above are peer-reviewed results. Their Magma scripts are linked from the paper's cited Stoll repository; they are not locally run in this project.
