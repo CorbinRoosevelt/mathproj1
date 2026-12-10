@@ -57,3 +57,8 @@ This repository is a research database, not a single linear proof. Its notes con
 
 ### New matrix result (2026-12-10)
 - [Minimal six-observation atom reconstruction](MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md) — M-22 explicit inverse and minimal information basis; accompanied by minimal_atom_reconstruction_audit.py.
+
+
+## New atom-to-torsion-index completion (M-25)
+
+The diagonal gcd atoms \(q_A,q_B,q_C\) force the unique nonunit all-odd T parameters \(t_1,t_2,t_3\), respectively. A prime supported only on \(D\) is incompatible with the exact-one T allocation. Together with M-23/M-24 this completes the support-to-index classification for odd primes in \(N\) in the all-odd rank-two T branch. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. This is not a global obstruction; signed \(\Delta_i^\pm\) selection still requires the sum/difference valuation.
