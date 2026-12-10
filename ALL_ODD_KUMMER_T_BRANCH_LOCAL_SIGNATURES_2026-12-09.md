@@ -243,3 +243,46 @@ Setting \(x_i=Nv_i\) and \(y_i=N^2w_i(v_i+1)\) gives
 y_i^2=x_i^3-N^2x_i.
 \]
 So the three rational roots \(v_i>1\) of the Markov-Hurwitz cubic are precisely three positive-region points on the same congruent-number curve, as expected. The remaining content is their simultaneous cubic compatibility and the all-odd Kummer relation; the coordinatewise identities do not independently solve that problem.
+
+
+## 10. Physical denominator and Euclid-factor divisibility crosswalk
+
+The hyperbola coordinate in §8 is \(W^2=\prod_i v_i\), where \(v_i=(1+t_i)/(1-t_i)\), and \(Z^2=1+W^2\). The identities already proved there give
+\[
+\prod_i(1-t_i)=\frac4{Z^2}.
+\]
+For the three derived cuboid triangles, the independent half-angle identity gives
+\[
+\prod_i(1-t_i)=
+\frac{8A^2B^2C^2}
+{P},\qquad
+P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB).
+\]
+Equating these expressions yields
+\[
+\boxed{P=2(ABC\,Z)^2.}
+\]
+Each factor of \(P\) is even, so \(P/2\in\mathbb Z\). Since \(ABC\,Z\) is rational and its square is the integer \(P/2\), it follows that
+\[
+\boxed{ABC\,Z\in\mathbb Z.}
+\]
+Thus the denominator of \(Z\) in lowest terms divides the physical edge product \(ABC\). This is an arithmetic denominator restriction on the existing hyperbola \(Z^2-W^2=1\), not a new independent Kummer condition.
+
+For the three primitive derived triangles, let \((m_i,n_i)\) be Euclid parameters and let \(K_0=uveq_Aq_Bq_C\), so \(K_AK_BK_C=K_0^2\). Then
+\[
+P=8K_0^2\prod_i m_i(m_i+n_i).
+\]
+Combining with \(P=2(ABC\,Z)^2\) gives the exact identity
+\[
+\boxed{
+\prod_i m_i(m_i+n_i)
+=\left(\frac{ABC\,Z}{2K_0}\right)^2.
+}
+\]
+The left side is an integer, so the rational square root is an integer:
+\[
+\boxed{2K_0\mid ABC\,Z.}
+\]
+No pairwise-coprimality assertion between Euclid factors belonging to different triangles is implied. The unresolved task is to determine their cross-triangle prime support and compare it with the six gcd atoms.
+
+This is a translation and sharpening of the already-existing T-target condition \(\prod_i(1-t_i)\in\mathbb Q^{\times2}\); it is not a second independent descent obstruction. Full derivation and literature comparison are in THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
