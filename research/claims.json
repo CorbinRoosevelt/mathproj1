@@ -1578,6 +1578,32 @@
         "SRC-PES-E1",
         "SRC-PES-FIBERS"
       ]
+    },
+    {
+      "id": "M-39",
+      "statement": "If both the master norm M=(V1 U2)^2+(U1 V2)^2=T^2 and the E1 norm f1=(W1 U2)^2+(U1 V2)^2=S^2 are squares, then S^2=T^2+(U1 U2)^2. With h=gcd(T,U1 U2), the normalized triple (T/h,U1U2/h,S/h) is primitive Pythagorean, so (T+iU1U2)/h is a Gaussian square up to a unit. Independently, the normalized master and E1 Gaussian integers are both squares up to units; their shared imaginary coordinate imposes the exact ratio d/g0, where d=gcd(V1U2,U1V2) and g0=gcd(W1U2,U1V2).",
+      "status": "hand_proof_in_scope",
+      "scope": "All standard primitive opposite-parity Euclid master tuples satisfying both master-square and E1-square conditions",
+      "evidence": "Identity W1^2−V1^2=U1^2, primitive Pythagorean parametrization, unique factorization in Z[i], and exact M-38 arithmetic crosschecks.",
+      "depends_on": [
+        "G-02",
+        "G-03"
+      ],
+      "source_files": [
+        "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
+        "master_e1_nested_gaussian_square_audit.py",
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
+      ],
+      "gaps": [
+        "The coupled Gaussian-square parameterizations have not been shown incompatible with positive coprime Euclid parameters.",
+        "The relation has not been combined with the signed gcd channel decomposition to yield a contradiction.",
+        "No E1-square example is produced; the two audit examples are Master-Hits with nonsquare f1.",
+        "This is a necessary-condition reduction, not a proof of perfect-cuboid nonexistence."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
+      ]
     }
   ]
 }
