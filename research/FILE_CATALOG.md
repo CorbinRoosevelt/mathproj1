@@ -401,3 +401,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Cross-triangle Euclid-factor compensation
 - CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md — M-85 signed prime-by-prime parity law for the three matching-triangle Euclid factors, with q_A Gaussian G_+/G_- consequence.
 - cross_triangle_euclid_factor_compensation_audit.py — exhaustive 12-state F2 audit of the M-85 parity code; not a global realization test.
+
+
+## Weighted-star Euclid-factor incidence
+- WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md — M-86 exact local map from weighted K4 star legs to Euclid half-factors in all three matching triangles.
+- weighted_star_euclid_factor_incidence_audit.py — eight-case audit of the selected/unit and odd/even triangle factor table.
