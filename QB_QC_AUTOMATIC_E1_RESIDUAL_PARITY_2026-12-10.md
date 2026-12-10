@@ -211,3 +211,8 @@ The companion `qb_qc_residual_parity_audit.py` enumerates primitive Euclid tripl
 ## Three-matching completion
 
 M-82's primitive product triangle is the first member \(T_A=(AD,BC,EF)\) of the three perfect-matching derived-triangle system. Its normalizer \(K_A=uvq_Bq_C=uvH\) is the complementary four-cycle to the leg matching \((e,q_A)\). The two cyclic companions have normalizers \(K_B=veq_Aq_C\) and \(K_C=ueq_Aq_B\); all three normalizers have square product and rank-two parity matrix. This does not extend M-82's E1 residual valuation formula to the other two triangles, because the E1 factorization \(R,L\) is specifically attached to \(K_A\). See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Three-matching star-code crosslink
+
+The q_B/q_C equality d=h proved here is exactly the extra input needed to extend the first-triangle leg/index relation to all three matching triangles. Under that equality, q_B primes give the B-star and q_C primes give the C-star in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. This is a geometric consequence of M-82, not an additional residual-parity condition.
