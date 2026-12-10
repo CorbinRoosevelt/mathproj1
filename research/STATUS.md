@@ -270,3 +270,8 @@ The q_A torsion sign is exactly the character of the signed gcd channel carrying
 ## Nested master/E1 Gaussian-square reduction (M-39; 2026-12-10)
 
 The master and E1 square conditions are now coupled by the identity f1=M+(U1U2)^2. If both norms are squares, (T,U1U2,S) is a Pythagorean triple, primitive after dividing by h=gcd(T,U1U2). In Gaussian form (T+iU1U2)/h is a square up to a unit. The primitive master and E1 Gaussian integers are also squares up to units, and their shared imaginary coordinate imposes the ratio d/g0. This sharpens the remaining task to compatibility of two linked Gaussian-square parameterizations with the signed gcd channels. No contradiction has yet been derived. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## Three-triangle Gaussian gluing (M-40; 2026-12-10)
+
+The three M-39 normalization gcds have been identified exactly with physical gcd atoms: (d=ge), (g_0=gq_C), and (h=gq_A). The normalized Gaussian integers are the primitive cuboid triangles ((B,C,G)), ((E,C,D)), and ((A,G,D)). The common sides yield a compact side-gluing system for their three Euclid parameter pairs. This clarifies M-39's geometric content but does not itself create an obstruction. See `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
