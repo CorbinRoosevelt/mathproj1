@@ -485,3 +485,8 @@ This is the strongest matrix-level reconstruction presently in the repository. I
 ## 12. Minimal six-observation decoder (M-22)
 
 The full M-21 observation stack admits a six-row basis with an explicit inverse: physical incidence of A,B,C; product-only selectors u,v; and the opposite-edge class u q_B. The decoder recovers q_B from (u q_B)/u, then q_A from A, e from B, and q_C from C. This is a useful data-compression result: it identifies the minimal information needed to reconstruct the formal atom-parity vector. It does not show that the decoded parity pattern controls the Kummer-T allocation. The weighted p-adic lift remains the principal bridge. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
+
+
+## New bridge: atom support constrains the torsion index (M-23, 2026-12-10)
+
+The exact identities (EF+BC)(EF−BC)=A²D², (EG+AC)(EG−AC)=B²D², and (FG+AB)(FG−AB)=C²D² give t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), and t3=(FG−AB)/(CD). For every prime p, a nonzero valuation of t_i therefore forces p to divide the corresponding endpoint pair. Thus atom u=(A,C) forces t2 to be a p-unit; v=(A,B) forces t3 a unit; e=(B,C) forces t1 a unit. The q-atoms, all incident to D, do not distinguish the three indices by this coarse support test. This is a necessary incidence filter, not a deterministic atom-to-index map. The full valuation balance shows that the remaining information is the imbalance between the sum and difference factors. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
