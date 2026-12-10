@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "06803d898db1fd91cf990b12d32caa53a5154734",
-  "count": 220,
+  "snapshot_commit": "30fb6e4e53f26fb17be8a36778b323cda1ee2fe3",
+  "count": 222,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "b1d7a05abbc16fd77e9a2f4f284495ca6f0210d8",
-      "size_bytes": 19808,
+      "blob_sha": "29ad8fd461fade1cea793ee526023783f95d9654",
+      "size_bytes": 22487,
       "category": "structured_data"
     },
     {
@@ -175,6 +175,18 @@
       "path": "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
       "blob_sha": "dd9183b0a1717cd252df11f41e63050b303f44e6",
       "size_bytes": 12125,
+      "category": "research_note"
+    },
+    {
+      "path": "coupled_six_gaussian_generator_audit.py",
+      "blob_sha": "fc7a43a2e738b258f660adea4f9efa2794b12b1b",
+      "size_bytes": 2332,
+      "category": "computational_script"
+    },
+    {
+      "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
+      "blob_sha": "e91f55b80020804db53e368974ce1d618f492582",
+      "size_bytes": 10743,
       "category": "research_note"
     },
     {
@@ -899,8 +911,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "28d2a75e5e7beb9aea72d5be391c43d825e52b69",
-      "size_bytes": 32833,
+      "blob_sha": "b33ed937f5cf927970f68158339199a73f8689fe",
+      "size_bytes": 33555,
       "category": "research_note"
     },
     {
@@ -965,8 +977,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6d7dedd680df8d465c89b099e6bff1122500a22b",
-      "size_bytes": 42802,
+      "blob_sha": "ba5546fd617b5f2945a12a2064a01227db2a4cb1",
+      "size_bytes": 43337,
       "category": "research_note"
     },
     {
@@ -977,8 +989,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "8d24ef09c670db8b688b32e97365448f6c87ec2c",
-      "size_bytes": 83457,
+      "blob_sha": "02fa18fc09178c709ac11d012703445469c3fb42",
+      "size_bytes": 84403,
       "category": "research_note"
     },
     {
