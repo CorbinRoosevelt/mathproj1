@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "203023e898b8188da1e9eae7b0bc997cee22b32c",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 78,
+  "count": 79,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -229,6 +229,12 @@
       "blob_sha": "5d3a644112790ad705411dec9f9b0b64864f73e8",
       "size_bytes": 45299,
       "kind": "structured_output"
+    },
+    {
+      "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "c8fae78aa08374e36ba55bae7da476e0213ac72f",
+      "size_bytes": 11170
     },
     {
       "path": "master_e1_nested_gaussian_square_audit.py",
