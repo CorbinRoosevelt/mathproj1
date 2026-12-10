@@ -257,3 +257,75 @@ which is big.
 **What remains to make this a theorem:** the divisor identities are on the singular K3 model in Weil-divisor notation. Resolve the fifteen \(A_1\) points, track the exceptional corrections to \(Q_+\) and \(B\), and verify that the resolved branch divisor is simple normal crossings (or compute the singularities of the normalized double cover and prove they are canonical). Only then is the bigness of the canonical divisor on a smooth projective resolution established. The expected outcome is a surface of general type birational to the residual cuboid branch.
 
 If this canonical-bigness step is completed, Vojta predicts that the rational points on this residual surface are not Zariski dense. Every hypothetical cuboid gives a rational point on it, so the cuboid points would lie in a proper algebraic curve (or a finite union of curves and points). This is a genuine global reduction, but **not yet a contradiction**: the exceptional curves must be classified and their rational points handled. The candidate conductor curve from §5 is genus three and has finitely many rational points by Faltings; other curves remain to be analyzed.
+
+
+## 8. Resolution audit of the K3 double cover and conditional Vojta consequence
+
+The branch-resolution check can be made explicit.
+
+The six lines in the branch sextic of \(Y\) have no triple point: the three same-family intersections are
+\[
+[0:0:1],\quad [0:1:0],\quad [1:0:0],
+\]
+and the twelve cross-family intersections are all distinct from these and from one another. Thus the only singularities of \(Y\) are the fifteen \(A_1\) points. Let \(\mu:\widetilde Y\to Y\) be their minimal resolution, with exceptional curves \(E_p\). Then \(\widetilde Y\) is a smooth K3 surface.
+
+At the three coordinate nodes, use the following local models (units have been absorbed into the local coordinate \(w\)):
+\[
+\begin{array}{c|c|c|c}
+p & \text{local equation of }Y & m & S\\ \hline
+[0:0:1] & w^2=x^2+y^2 & xy & \text{unit}\\
+[0:1:0] & w^2=x^2-z^2 & xz & \text{unit}\\
+[1:0:0] & w^2=y^2-z^2 & yz & \text{unit}
+\end{array}
+\]
+At each point \(m-\kappa\) has leading term \(-w\), so
+\[
+\operatorname{ord}_{E_p}(f)=
+\operatorname{ord}_{E_p}\!\left(\frac{mS}{m-\kappa}\right)=1.
+\]
+At the other twelve \(A_1\) points, \(m,S,m-\kappa\) are all units, so the exceptional valuation of \(f\) is zero. Consequently the branch divisor on \(\widetilde Y\) is
+\[
+\boxed{B'=\widetilde D_m+\widetilde S_-+\widetilde Q_+
++E_{[0:0:1]}+E_{[0:1:0]}+E_{[1:0:0]}.}
+\]
+
+The SNC check is local and explicit. At \([0:0:1]\), the exceptional conic \(w^2=x^2+y^2\) is met by the strict transforms of the two local branches of \(D_x\) in directions
+\([0:1:\pm1]\), of \(D_y\) in directions \([1:0:\pm1]\), and of \(Q_+\) in directions \([1:\pm i:0]\); these six points are distinct. At \([0:1:0]\), the corresponding directions are
+\[
+D_x:\ [0:1:\pm i],\quad
+D_z:\ [1:0:\pm1],\quad
+Q_+:\ [1:\pm1:0],
+\]
+again six distinct points. The \([1:0:0]\) case is symmetric. Thus the strict transforms meet each exceptional branch component transversely at distinct points. Away from these three nodes, the only intersections among the branch components are the six points
+\[
+x=0,\ y=\pm z;\qquad
+y=0,\ x=\pm z;\qquad
+z=0,\ x=\pm iy,
+\]
+where \(\widetilde S_-\) and the corresponding component of \(\widetilde D_m\) meet transversely. The curve \(\widetilde Q_+\) is smooth after resolving its three nodes at the coordinate points, and \(\widetilde S_-\) is smooth. Hence \(B'\) is a reduced simple-normal-crossings divisor.
+
+Pulling back the divisor of \(f\) gives
+\[
+\operatorname{div}_{\widetilde Y}(f)
+=\widetilde D_m+\widetilde S_--\widetilde Q_+
++E_{[0:0:1]}+E_{[0:1:0]}+E_{[1:0:0]}.
+\]
+Since \(f\) is a rational section of \(\mathcal O_{\widetilde Y}(2H)\), this divisor is linearly equivalent to \(2H\). Therefore
+\[
+B'-\operatorname{div}_{\widetilde Y}(f)=2\widetilde Q_+,
+\qquad
+\boxed{B'\sim2(H+\widetilde Q_+).}
+\]
+The double-cover line bundle is \(L=H+\widetilde Q_+\). The divisor \(H\) is nef and big (\(H^2=2\)), and \(\widetilde Q_+\) is effective, so \(L\) is big.
+
+Let \(\rho:X'\to\widetilde Y\) be the double cover branched along \(B'\). Since \(B'\) is SNC, \(X'\) has only \(A_1\) singularities at branch crossings; these are canonical and their resolutions are crepant. The double-cover formula gives
+\[
+K_{X'}=\rho^*(K_{\widetilde Y}+L)=\rho^*L,
+\]
+which is big. Thus a smooth projective resolution \(\widetilde X\) is a surface of general type.
+
+Every product-only cuboid gives a rational point on \(\widetilde X\): its \((x:y:z:\kappa)\) gives a rational point on \(Y\), and \(A^2=f\) gives the rational lift. The cuboid inequalities \(m>\kappa>0\), \(S>0\), \(Q>0\), and \(xyz\ne0\) put it away from the branch divisor, so the lift lies in the smooth open and is unaffected by the resolution.
+
+**Conditional conclusion (assuming Vojta):** rational points on the smooth projective general-type surface \(\widetilde X\) are not Zariski dense. Hence all hypothetical product-only cuboids lie in a proper algebraic subset of \(\widetilde X\), a finite union of curves and points. This is a substantial global reduction, but not nonexistence: the curves in the Vojta exceptional locus still have to be classified, and rational points on any genus-zero or genus-one component remain possible until separately excluded.
+
+The exact branch-divisor, local-resolution, and canonical-class calculations above are the current proposed proof of the general-type step. They should receive an independent algebraic-geometry review before being promoted beyond a derived conditional reduction.
