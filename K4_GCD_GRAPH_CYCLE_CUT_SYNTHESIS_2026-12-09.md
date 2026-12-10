@@ -200,3 +200,8 @@ The genus-five sum K4 is now fully accounted for: the first three elliptic quoti
 ## M-30: incidence between the two K4 layers
 
 M-30 links the physical gcd K4 to the genus-five sum K4 at each odd prime in the all-odd rank-two T branch. A physical atom can select one sum edge; if its parity bit is nonzero, precisely the two triangular faces containing that sum edge carry nontrivial half-Kummer vectors. In particular the three diagonal atoms map to `q_A→GD`, `q_B→BD`, `q_C→ED`. This is a local incidence map, not an isomorphism of the two graphs.
+
+
+## M-31 dual quotient K4
+
+M-31 identifies a dual K4 whose vertices are the four genus-five elliptic quotient halves. A physical prime support in `v,e,q_A,q_B,q_C` or singleton `B` selects exactly one dual edge when its M-28 sum-parity bit is nonzero. The remaining support strata give the zero state. This dual K4 is distinct from the physical gcd K4 and the sum K4.
