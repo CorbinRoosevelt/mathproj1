@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "44a3acc791f4801227df1b1baf2e5ce515c67e97",
+  "snapshot_commit": "44ce8f938e109809ce621922008d26d08688bff8",
   "count": 125,
   "entries": [
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "6d25fa5485e9904cfed0727dc0bf6e3e3fed89ca",
-      "size_bytes": 11079,
+      "blob_sha": "8d5b566cbcc957f72b59cccce1db6a1cd69d05e3",
+      "size_bytes": 11077,
       "category": "research_note"
     },
     {
