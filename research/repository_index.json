@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "70131a23308d9d47825892727b5c812195181f0a",
-  "count": 122,
+  "count": 124,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -191,8 +191,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "f710858a8d7d8e20ebf53fcadc8402354b4c97fd",
-      "size_bytes": 23384,
+      "blob_sha": "052630fac55f2cb59dd400696f233b5c5839911d",
+      "size_bytes": 25236,
       "category": "research_note"
     },
     {
@@ -265,6 +265,12 @@
       "path": "LITERATURE_AUDIT_2026-12-09.md",
       "blob_sha": "f651a21ba78681c5e200165ae457c4b044c37d4f",
       "size_bytes": 4620,
+      "category": "research_note"
+    },
+    {
+      "path": "LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md",
+      "blob_sha": "ab14b0685093d4e454c436bc2f622f3b2990601d",
+      "size_bytes": 7685,
       "category": "research_note"
     },
     {
@@ -461,8 +467,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "0e5aaea94ed49e915ac0daa2f5d7b773ddd035bb",
-      "size_bytes": 5635,
+      "blob_sha": "55868572b97f65004cfd90b9308cae70f454b66e",
+      "size_bytes": 6056,
       "category": "governance"
     },
     {
@@ -482,6 +488,12 @@
       "blob_sha": "b28bf3d7d24635468cc6fedf1aea1510a0e99c78",
       "size_bytes": 32223,
       "category": "research_note"
+    },
+    {
+      "path": "RESEARCH_ARCHITECTURE.md",
+      "blob_sha": "7de0cba793110b0104f36bd8595cbcb6621c1168",
+      "size_bytes": 6802,
+      "category": "governance"
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
@@ -515,26 +527,26 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "e9e3916e1b6758a7687f0dcf13090bba219a6517",
-      "size_bytes": 17881,
+      "blob_sha": "37d77bc762be0eaf9793a0474cb48f45492a9e24",
+      "size_bytes": 19166,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "8d63eff959aa7766470d5b556a5143a0c9a9f8b2",
-      "size_bytes": 16352,
+      "blob_sha": "664feb4b3f81bef41e95b9701f61c47ac3e3ed24",
+      "size_bytes": 16926,
       "category": "governance"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "6a3371e0127feb97418758aeef28e10eb78ee40e",
-      "size_bytes": 62319,
+      "blob_sha": "46422e00ecff8bf58be9c532be01bd3c3692d22d",
+      "size_bytes": 65516,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "90fb98aff29d6376f321aec48d616065f30e32a5",
-      "size_bytes": 20093,
+      "blob_sha": "b73bd1e90549358c9361f51fd474de7c883c8112",
+      "size_bytes": 20794,
       "category": "governance"
     },
     {
