@@ -197,3 +197,8 @@ The weighted physical star and the all-odd T half-angle signs now determine, for
 ## Component crosslink M-88 (2026-12-10)
 
 M-88 is a cross-branch corollary inside the existing genus-five/Kummer and K4/Gaussian theorem families, not an eighth overarching family. It identifies the genus-five point as the B-star (v,e,q_B) cover, its six half-Kummer forms as a second K4, and the repeated rank-two three-bit pairwise-sum operator shared abstractly with O2. It does not identify the arithmetic inputs, define the full-five descent, or give a global obstruction. Full statement and audit: GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md.
+
+
+## Component crosslink M-89 (2026-12-10)
+
+M-89 refines the genus-five/Kummer family by computing the divisors of the six half-Kummer linear forms at the eight rational infinity points. The resulting six weight-one/weight-two character columns are part of the 8-by-8 Hadamard table; the missing weight-three character is the triple-product genus-two quotient and accounts for the last two elliptic factors. The divisors are principal, so this is a geometric organization result rather than a new arithmetic obstruction. See GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
