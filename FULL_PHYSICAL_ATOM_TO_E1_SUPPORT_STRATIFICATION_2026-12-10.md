@@ -83,8 +83,8 @@ v_p(B)=r_2-k,\quad
 v_p(C)=r_1-k.
 \]
 Thus:
-- if \(r_1>r_2\), p lies in the physical atom u=(A,C), with \(v_p(A)>v_p(C)\);
-- if \(r_2>r_1\), p lies in v=(A,B), with \(v_p(A)>v_p(B)\);
+- if \(r_1>r_2\), p lies in the physical atom u=(A,C), with \(v_p(A)>v_p(C)\). Also \(v_p(T)=r_2\), since the two summands defining \(T^2\) have unequal valuations; hence \(G=T/g\) is a p-unit and \(D\) is a p-unit, so the support is exactly u.
+- if \(r_2>r_1\), p lies in v=(A,B), with \(v_p(A)>v_p(B)\); symmetrically \(G,D\) are p-units, so the support is exactly v.
 - if \(r_1=r_2\), p divides A but neither B nor C; it is supported on A alone or on q_A according as p does not or does divide D.
 
 In every case the unique nonunit torsion parameter is \(t_1\): this is M-24 for the two ordinary-edge cases and M-23/M-25 for singleton-A/q_A support. In particular, every odd p|g has a well-defined M-35 sign \(\rho_1(p)\).
