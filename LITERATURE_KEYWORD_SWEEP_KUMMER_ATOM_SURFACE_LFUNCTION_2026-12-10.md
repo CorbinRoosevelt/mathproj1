@@ -89,3 +89,8 @@ G_+:=\gcd(am+bn,an+bm)=d_{+-}d_{-+},\qquad
 G_-:=\gcd(am-bn,an-bm)=d_{++}d_{--}.
 \]
 Combining with M-38 shows that, for p|q_A, the torsion residue rho_1 is +1 precisely on G_- and −1 precisely on G_+. Peschmann Remark 4.20 says G_+^2 and G_-^2 divide f1, so q_A primes are square-extracted to order at least two and cannot be exponent-one or outside-parameter blockers. This is a new exact channel-level crosswalk, not a global E1 obstruction. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## Follow-up primary-source check
+
+See `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md` for the extended keyword pass, direct read of Cipollini's 968-fiber PDF, its explicit resultant correction to Peschmann's genus-three model, the 2-primary-only saturation caveat, and the still-open atom-to-sum valuation map.
