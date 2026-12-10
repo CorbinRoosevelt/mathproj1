@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "57a5fb5ea5c37f41ee653ecba1b77d1745dbe8ee",
+  "snapshot_commit": "07f539c28a20861fc2eefb1850dd4c1150447e73",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 74,
   "artifacts": [
@@ -172,8 +172,8 @@
     },
     {
       "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
-      "blob_sha": "97391ab5a8a24bda8e8d230191176795a17444c0",
-      "size_bytes": 18220,
+      "blob_sha": "01571ca4139ed045a346cf55434ac9857392c422",
+      "size_bytes": 18148,
       "kind": "research_note"
     },
     {
