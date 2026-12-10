@@ -168,3 +168,28 @@ By contrast, adding only \(Q_A=(0,0,0,1,0,0)\) leaves rank 5, because \(Q_A\) an
 This is stronger than merely observing that \(q_Bq_C\) occurs in the residual class. It says that one appropriately normalized even-edge E1 gcd is sufficient to complete the incidence system. The result is still only a support/square-class reconstruction: it does not show that the numerical E1 square condition is impossible or that the recovered class has a forbidden value.
 
 A direct reconstruction is now available. The \(P\)-rows identify \(u,v,q_A\); one even-edge E1 ratio identifies \(q_B\) or \(q_C\); the physical length-incidence equations then recover the remaining atoms. Equivalently, the displayed augmented matrix has trivial kernel. This gives a precise target for any attempt to transfer the E1 arithmetic into the Kummer or modular coordinates.
+
+
+### 5.1 Prime-local fingerprints of the residual class
+
+The residual class also has useful exact local fingerprints.
+
+- **At \(p=3\):** every prime in \(q_A,q_B,q_C\) is \(1\bmod4\), so \(3\nmid q_Aq_Bq_C\). Therefore
+  \[
+  3\mid e q_Bq_C\quad\Longleftrightarrow\quad 3\mid e.
+  \]
+  If \(3\mid N\) in a Kummer-T branch, the physical valuation theorem places 3 either in one of \(u,v,e\) or in no atom; the residual class distinguishes the \(e\)-orientation from the \(u,v\), and no-atom cases. This does not yet tell us which \(t_i\) receives 3.
+
+- **At \(p=5\):** exactly one of the six atoms contains 5. The residual class has odd 5-adic exponent precisely when that atom is \(e,q_B,\) or \(q_C\). Combining this with the E1 signature theorem gives:
+  
+  | Unique 5-atom | E1 signature \((v_5(h_A),v_5(h_B),v_5(h_C))\) | \(v_5(e q_Bq_C)\bmod2\) |
+  |---|---|---:|
+  | \(u\) or \(v\) | \((r,r,r)\) | 0 |
+  | \(e\) | \((r,r,r)\) | 1 |
+  | \(q_A\) | \((r+a,r,r)\), \(a\ge1\) | 0 |
+  | \(q_B\) | \((0,b,0)\), \(b\ge1\) | 1 |
+  | \(q_C\) | \((0,0,c)\), \(c\ge1\) | 1 |
+
+  Here \(r\ge0\), and the \(u,v,e\) rows have support \(000\) if \(r=0\) and \(111\) if \(r>0\). In the \(q_A\) row the support is \(111\), with the first valuation strictly larger. Thus the residual class refines the E1 5-adic support signature exactly where the \(u,v,e\) alternatives remain grouped together: it separates \(e\) from \(u,v\).
+
+These are prime-local consequences of the already-proved atom and E1 valuation lemmas. They are not new congruence obstructions. Their value is diagnostic: \(p=3\) and \(p=5\) are the first primes at which to test the missing physical-atom-to-half-angle-index map.
