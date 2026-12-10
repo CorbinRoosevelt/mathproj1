@@ -157,3 +157,8 @@ Added JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md and joint_incid
 ## Matrix synthesis update (2026-12-10)
 
 M-22 sharpens M-21: all six atom parities can be recovered from a minimal six-scalar observation basis, namely the physical A,B,C incidence rows, product-only selectors u and v, and the opposite-edge class [u q_B]. The inverse is explicit: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. This is an exact F2 statement and has an exhaustive 64-state audit. It does not determine valuation magnitudes or the Kummer-T index/sign. Next target: derive exact p-adic expansions of the half-angle parameters by K4 atom stratum and identify cancellation orders. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
+
+
+## New exact torsion/atom bridge (2026-12-10)
+
+Added `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` (M-23). The identities (EF+BC)(EF−BC)=A²D² and cyclic analogues give rationalized formulas for t_i, exact sum/difference valuation balances, and the necessary implication v_p(t_i)≠0 ⇒ p divides the corresponding endpoint pair (A,D), (B,D), or (C,D). For rank-two Kummer-T branches, this narrows the possible index from the physical atom: u excludes index 2, v excludes 3, e excludes 1; q-atoms do not distinguish indices. This is not a complete atom-to-index map or a global obstruction. Next: resolve valuations of the sum/difference factors in each atom stratum, especially at p=3 and p=5.
