@@ -131,7 +131,7 @@ However, a (\mathbb Q_5)-parameter pair does not carry the global conditions (a,
 
 **Conclusion:** no sign rule follows from the local master parametrization, the master square, and the E1 square alone. The unresolved question is whether the positive rational/integer Euclid domain plus its coprimality and exact gcd normalization can eliminate one of the local branches. No global perfect-cuboid obstruction or counterexample is obtained.
 
-## 5. Reproducibility and links
+## 6. Reproducibility and links
 
 This is an exact algebraic involution; the radical residues are checked by (626\equiv1\) and (1649\equiv4\pmod5), both nonzero squares in (\mathbb F_5), with the selected roots (1) and (2). It composes with the M-36 Hensel audit.
 
