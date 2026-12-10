@@ -241,3 +241,8 @@ On the M-36 q_A local fiber, write x=a/b. The exact involution x↦−1/x preser
 ## M-38 — signed-gcd character and E1 blocker compatibility (2026-12-10)
 
 For odd p|q_A, q_A|g=d_{++}d_{--}d_{+-}d_{-+}, with the four factors pairwise coprime, so p lies in exactly one channel. Modulo p, W_1/V_1 is −1 on a+b and +1 on a−b; W_2/V_2 is −1 on m+n and +1 on m−n. Hence rho_1 has channel signs d_{++}: +1, d_{--}: +1, d_{+-}: −1, d_{-+}: −1. For a perfect cuboid the product-only gcd condition excludes d_{--}, but both signs remain among the other channels. Exact positive Master-Hit examples (13,2,32,13) and (72,23,94,39) realize opposite signs with q_A=5 and identical h valuation (2,1,1); both f_1 factorizations have exponent-one primes coprime to all 29 Peschmann canonical expressions. Neither example has f_1 square. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` and its audit script.
+
+
+## M-39 — nested master/E1 Gaussian-square condition (2026-12-10)
+
+The exact identity is f1−M=(U1U2)^2, where M=T² and f1=S². Thus a hypothetical perfect cuboid gives S²=T²+K² with K=U1U2 odd. For h=gcd(T,K), (T/h,K/h,S/h) is a primitive Pythagorean triple, so K/h=r²−s², T/h=2rs, S/h=r²+s². Equivalently (T+iK)/h=i(r−is)². Independently, the normalized master Gaussian integer (V1U2+iU1V2)/d is a Gaussian square up to a unit, and the E1 normalized Gaussian integer (W1U2+iU1V2)/g0 must also be one if f1 is square. Their shared imaginary coordinate couples the two parameterizations by the exact factor d/g0. This is a necessary-condition reduction only; no incompatibility is proved. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
