@@ -49,7 +49,7 @@ def main() -> None:
         pairs = (
             tuple(sorted((v5_class(AB), v5_class(C)))),
             tuple(sorted((v5_class(AC), v5_class(B)))),
-            tuple(sorted((v5_class(BC), v5_class(A))),
+            tuple(sorted((v5_class(BC), v5_class(A)))),
         )
         for pair in pairs:
             pair_patterns[pair] += 1
