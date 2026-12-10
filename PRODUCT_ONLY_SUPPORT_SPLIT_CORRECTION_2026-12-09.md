@@ -197,9 +197,38 @@ be the part of \(s\) supported outside \(m\). Since \(r^2\mid m\), \(u\mid y\), 
 \boxed{\sigma\mid d_{++}:=\gcd(a+b,m_0+n),\qquad
 \sigma\mid g_-,\qquad \sigma^2\mid L.}
 \]
-The direct cross-factor divisibilities \(d_{--}^2\mid\gcd(x,y)\), \(d_{+-}^2\mid y\), and \(d_{-+}^2\mid x\) remain valid.
+The direct cross-factor divisibilities
+\[
+d_{--}^2\mid\gcd(x,y),\qquad d_{+-}^2\mid y,\qquad d_{-+}^2\mid x
+\]
+remain valid. Put \(d_0=d_{--}d_{+-}d_{-+}\), so \(g/\sigma=d_0q_0\) and \(d_0,q_0\) are coprime. Then \(d_0^2\mid xy\).
 
-The residual assertion \(q^2\mid z\), and therefore \((g/s)^2\mid m\), is **not established** by the old proof: it assumed \(s\) had no prime support in \(m\). Re-prove this from the corrected valuation cases before using it.
+The old stronger assertion \(q_0^2\mid z\) is not validly proved by the old argument. A corrected local estimate is
+\[
+\boxed{q_0^2\mid z s^2.}
+\]
+To see this, fix \(p^e\Vert q_0\), and write
+\[
+\alpha=v_p(a+b),\quad \gamma=v_p(m_0+n),\quad
+e=\min(\alpha,\gamma),\quad M=\max(\alpha,\gamma),\quad d=|\alpha-\gamma|.
+\]
+The master tuple formulas give \(v_p(A)=M\), \(v_p(x)=\gamma-e\), and \(v_p(y)=\alpha-e\).
+
+If \(d>0\) and \(p\mid z\), then exactly two coordinates are divisible by p, with valuations \(d,c=v_p(z)\). The equal-valuation case is either excluded as bad or gives \(v_p(A)=d/2<M\), impossible. In the unequal case the support-split lemma gives \(v_p(s)=0\), while \(m/h=r^2\) and \(A=rs\) give \(\max(d,c)/2=M\). Since \(d<M\), this forces \(c=2M\), so \(2e\le c\).
+
+If \(d>0\) and \(p\nmid z\), exactly one of x,y is divisible by p, to exponent d. The one-coordinate valuation table and \(v_p(A)=M>d\) force \(v_p(\kappa)=d=v_p(m)\) and \(v_p(s)=M\). Hence \(2e\le2v_p(s)\).
+
+If \(d=0\), x and y are p-units and p divides z only. Put \(c=v_p(z)\), \(b=v_p(\kappa)\). The one-coordinate valuation table, together with \(v_p(A)=e\), gives:
+- if \(b<c\), then \(c+b=2e\) and \(c+2v_p(s)=2e+b\);
+- if \(b>c\), then \(c=e\) and \(v_p(s)=c\);
+- if \(b=c\), then \(v_p(s)=e\) and \(c\le e\).
+In every case \(c+2v_p(s)\ge2e\).
+
+Thus \(p^{2e}\mid z s^2\) for every p-power in q0, proving \(q_0^2\mid z s^2\). Combining with \(d_0^2\mid xy\) gives the corrected divisibility
+\[
+\boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
+\]
+This does not imply \((g/\sigma)^2\mid m\). The old conclusion \(q_0^2\mid z\) and \((g/s)^2\mid m\) remain withdrawn.
 
 ## 6. Research status
 
