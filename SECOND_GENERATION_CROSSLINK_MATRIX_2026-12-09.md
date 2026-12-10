@@ -327,3 +327,6 @@ This is dimension-minimal and gives a constructive decoder for all six atom pari
 ## Sum–difference valuation interface (M-23)
 
 The torsion-T layer has an exact interface to physical endpoint support: t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD). A nonunit t_i requires p on the associated endpoint pair. For atom supports this excludes one index for u,v,e respectively, while q_A,q_B,q_C leave all three possible. The valuation sign is the difference between the two factors' valuations around their common midpoint v_p(L_iD); it is not encoded by the F2 matrices. This connects the six-observation decoder (M-22) to T allocation without conflating support and weighted valuation. Full derivation: TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
+
+
+| Genus-five curve / correlated Kummer halves | Peschmann master tuple + Cipollini curve | Exact coordinate map \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\); four explicit doubled quotient points; M-25 edge partition becomes Euclid-factor support | Pullback of six atom divisors to the four halves; audit all-order height tail proof | GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md |
