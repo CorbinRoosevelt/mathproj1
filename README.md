@@ -147,3 +147,8 @@ The direct arXiv HTML re-read corrects the Peschmann E1 record: the universal ex
 ### Gaussian gcd / signed master-channel crosswalk (M-41)
 
 Exact Gaussian gcd channel factorization: GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md. Peschmann's two disjoint Gaussian gcds are precisely (d_{+-}d_{-+}) and (d_{++}d_{--}); this identifies the q_A torsion sign with the Gaussian channel and shows q_A primes cannot be exponent-one/outside-parameter blockers. The bounded exact audit is gaussian_gcd_signed_channel_audit.py.
+
+
+### Gaussian channel completes the q_A torsion-sign coordinate (M-42)
+
+M-42 composes the M-35 orientation character with M-41's exact Gaussian gcd factorization: for odd p|q_A, the signed torsion bit is exactly the indicator p|G_+=d_{+-}d_{-+}, while the opposite sign is detected by G_-=d_{++}d_{--}. M-36/M-37 show that this bit flips while the physical support, valuation weight, coupled square equations, and all six half-Kummer sum-parity bits remain fixed locally. The Gaussian channel is therefore the missing signed coordinate; another unweighted F2 incidence matrix cannot recover it. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
