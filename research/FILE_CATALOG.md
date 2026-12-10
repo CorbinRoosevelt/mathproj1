@@ -6,6 +6,9 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
 - `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
 
+## Torsion sum–difference bridge
+- `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` — exact rationalized half-angle identities, full valuation balance, and physical endpoint-support restriction (M-23).
+
 ## Atom-visibility synthesis
 - `ATOM_VISIBILITY_MATRIX_2026-12-09.md` — adds the product-only partial-coordinate selector to the six-atom F2 incidence matrix; exact rank 5 and residual kernel [e q_B q_C], killed by either even-edge E1 selector; includes 3-adic/5-adic fingerprints.
 
