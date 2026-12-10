@@ -214,6 +214,27 @@ Stoll–Testa identify the \(S_4\) quotient as permutations of \(a_1^2,a_2^2,a_3
 
 Benjamin Bakker and Jacob Tsimerman, “The Kodaira dimension of complex hyperbolic manifolds with cusps,” Compositio Math. 154 (2018), 549–564. The primary paper was read. It proves cusp-volume/multiplicity bounds and positivity results for toroidal compactifications of complex hyperbolic manifolds; in particular, general-type/ample-canonical conclusions in dimensions at least four/six under their hypotheses. Sato cites their curve inequalities as an analogue. Their dimension hypotheses do not directly give the two-dimensional cuboid-surface classification; Sato's own orbifold Gauss–Bonnet argument is specialized to the cuboid surface.
 
+### Kobayashi–Nakamura–Sakai (1989): the ball-quotient equality criterion
+
+**“A Numerical Characterization of Ball Quotients for Normal Surfaces with Branch Loci,” Proceedings of the Japan Academy, Series A 65 (1989), 238–241.** The full four-page note was read. For log-canonical normal surface pairs with branch divisors, they construct the complete negative Kähler–Einstein orbifold metric and prove a Miyaoka–Yau-type inequality. Equality holds exactly when the orbifold is a finite-volume complex 2-ball quotient. This is the foundational criterion behind Sato's orbifold uniformization argument; it does not by itself verify that the particular cuboid pair satisfies all hypotheses or the equality.
+
+### Stover (2011): independent volume normalization for the Gaussian lattice
+
+**“Volumes of Picard Modular Surfaces,” Proceedings of the American Mathematical Society 139 (2011), 3045–3056; arXiv:1005.4436.** The full 14-page paper was read. In §5.3 Stover gives the standard Gaussian Picard modular group \(\Gamma_1=PU(2,1;\mathbb Z[i])\) orbifold Euler–Poincaré characteristic \(1/32\). Its Hermitian form is
+\[
+H_s=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}.
+\]
+Sato uses \(H_0=\operatorname{diag}(1,1,-1)\). These are integrally equivalent: with
+\[
+P=\begin{pmatrix}0&1&1\\1&-1&-1\\1&0&-1\end{pmatrix},
+\quad \det P=1,\quad P^*H_sP=H_0.
+\]
+Thus the base lattices are conjugate over \(\mathrm{GL}_3(\mathbb Z[i])\). Conditional on Sato's reported index \([\Gamma_1:\Lambda]=1536\), Stover's independent base volume gives
+\[
+\chi_{\rm orb}(\mathbb B^2/\Lambda)=1536/32=48,
+\]
+exactly Sato's reported orbifold Euler number. This is recorded as claim M-33: a strong independent consistency check, but not a proof of Sato's level-four index, ball uniformization, or genus-at-most-one classification.
+
 ### Kani (2014): lecture abstract
 
 Ernst Kani, “Perfect Cuboids and the Box Variety,” CMS 2014 conference abstract. Only the one-page abstract was available/read. It gives a concise historical and geometric orientation to the box variety and cites Beauville, Freitag–Salvati Manni, Stoll, and Testa. It is a pointer, not a technical source for a theorem.
