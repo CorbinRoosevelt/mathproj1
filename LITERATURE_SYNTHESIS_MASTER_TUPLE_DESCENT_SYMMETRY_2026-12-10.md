@@ -245,3 +245,8 @@ This prevents us from describing descent on cuboid-associated elliptic curves as
 - Tou is peer-reviewed, but the full formula-level crosswalk is still open here.
 - Ramsden–Sharipov is prior art for elliptic 2-/3-descent.
 - No new claim of global perfect-cuboid nonexistence is made.
+
+
+## 8. S3 orbit of the minimal decoder
+
+Sharipov's (S_3)-symmetry suggests transporting the M-22 observation basis through every permutation of (A,B,C). This is now checked exactly in `s3_equivariant_atom_decoder_audit.py`: all six transported (6\times6) matrices have rank six, and all (6\cdot64=384) atom-vector cases are exhaustively injective. Thus the minimal reconstruction is not tied to the A-star choice; it has a six-element (S_3)-orbit of valid bases. This is an equivariance/robustness result about the linear decoder, not a new cuboid obstruction. See `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md`.
