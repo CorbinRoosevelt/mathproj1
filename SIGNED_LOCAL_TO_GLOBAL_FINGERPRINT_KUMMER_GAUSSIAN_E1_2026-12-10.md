@@ -6,7 +6,7 @@
 
 ## 1. The consolidation question
 
-Several repository results appear to describe different features of the same prime:
+Several repository results describe different features of the same prime:
 
 - M-22 reconstructs the six physical gcd-atom parity coordinates from six independent observations.
 - M-24/M-25 select the unique nonunit torsion index from the physical support.
@@ -21,108 +21,106 @@ These are not all the same map: M-22 is a physical-atom decoder; M-46 is a spars
 ## 2. The q_A prime fingerprint
 
 Assume the standard primitive opposite-parity master-tuple domain and the all-odd rank-two Kummer-T branch. Let p be an odd prime dividing q_A=(A,D). Write
-[
-a=v_p(A),quad d=v_p(D),quad m=v_p(E)=v_p(B),quad n=v_p(F)=v_p(C).
-]
+\[
+a=v_p(A),\quad d=v_p(D),\quad \mu=v_p(E)=v_p(B),\quad \nu=v_p(F)=v_p(C).
+\]
 The earlier support and torsion theorems give:
 
 1. **Physical support and torsion index (M-25):** p lies in the q_A atom and the unique nonunit is t_1.
 2. **Torsion weight (M-32):**
-   [
+   \[
    |v_p(t_1)|=a+d.
-   ]
+   \]
 3. **Second-K4 parity (M-28/M-34):** in edge order (BE,BG,BD,EG,ED,GD),
-   [
-   s_p=(0,0,0,0,0,epsilon),qquad
-   epsilon=min(a,d)mod2.
-   ]
+   \[
+   s_p=(0,0,0,0,0,\epsilon),\qquad
+   \epsilon=\min(a,d)\bmod2.
+   \]
    The four-quotient Kummer observations are K(s_p). By M-46, they recover s_p uniquely among the seven admissible states. If epsilon=0 the Kummer output is zero; if epsilon=1 it is the unique GD one-edge state.
 4. **Signed orientation (M-35):**
-   [
-   ho_1(p)=overline{E/B},overline{F/C}in{+1,-1},
-   quad
+   \[
+   \rho_1(p)=\overline{E/B}\,\overline{F/C}\in\{+1,-1\},
+   \quad
    v_p(t_1)=
-   egin{cases}
-   +(a+d),&ho_1=+1,\
-   -(a+d),&ho_1=-1.
-   end{cases}
-   ]
+   \begin{cases}
+   +(a+d),&\rho_1=+1,\\
+   -(a+d),&\rho_1=-1.
+   \end{cases}
+   \]
 5. **Gaussian channel (M-41/M-42):**
-   [
-   ho_1=+1iff pmid G_-,
-   qquad
-   ho_1=-1iff pmid G_+,
-   ]
+   \[
+   \rho_1=+1\iff p\mid G_-,
+   \qquad
+   \rho_1=-1\iff p\mid G_+,
+   \]
    where
-   [
-   G_+=gcd(am+bn,an+bm),quad
-   G_-=gcd(am-bn,an-bm).
-   ]
-   In sign-bit notation, (sigma_1=1_{{pmid G_+}}), so (sigma_1=0) for positive torsion sign and 1 for negative torsion sign.
+   \[
+   G_+=\gcd(am+bn,an+bm),\quad
+   G_-=\gcd(am-bn,an-bm)
+   \]
+   with a,b,m,n now denoting the master-tuple parameters (not the local valuations above). In sign-bit notation, \(\sigma_1=1_{\{p\mid G_+\}}\), so \(\sigma_1=0\) for positive torsion sign and 1 for negative torsion sign.
 
 This is the combined local fingerprint:
-[
-oxed{(q_A, t_1, a+d, K(s_p), sigma_1).}
-]
-The Kummer coordinate and signed Gaussian coordinate are genuinely complementary: M-36/M-37 give local branches with identical physical valuations and Kummer parity observations but opposite (sigma_1).
+\[
+\boxed{(q_A,\ t_1,\ a+d,\ K(s_p),\ \sigma_1).}
+\]
+The Kummer coordinate and signed Gaussian coordinate are genuinely complementary: M-36/M-37 give local branches with identical physical valuations and Kummer parity observations but opposite \(\sigma_1\).
 
 ## 3. New exact consequence: the sign selects the E1 square side
 
 Use M-44:
-[
-f_1=RL,quad
-R=(am+bn)^2+(an+bm)^2,quad
+\[
+f_1=RL,\quad
+R=(am+bn)^2+(an+bm)^2,\quad
 L=(am-bn)^2+(an-bm)^2,
-]
+\]
 and
-[
-H=gcd(R,L)=q_Bq_C,qquad R_0=R/H,quad L_0=L/H.
-]
-Then (gcd(R_0,L_0)=1), and E1 is equivalent to both R_0 and L_0 being squares.
+\[
+H=\gcd(R,L)=q_Bq_C,\qquad R_0=R/H,\quad L_0=L/H.
+\]
+Then \(\gcd(R_0,L_0)=1\), and E1 is equivalent to both R_0 and L_0 being squares.
 
 The physical atoms q_A,q_B,q_C are pairwise coprime, so p|q_A implies p∤H. M-41 gives G_+ and G_- coprime, and Peschmann's square-extraction divisibilities give
-[
-G_+^2mid R,qquad G_-^2mid L.
-]
+\[
+G_+^2\mid R,\qquad G_-^2\mid L.
+\]
 Combining with M-42:
-- If (ho_1=-1), then p|G_+; hence p|R_0 and p∤L_0.
-- If (ho_1=+1), then p|G_-; hence p|L_0 and p∤R_0.
+- If \(\rho_1=-1\), then p|G_+; hence p|R_0 and p∤L_0.
+- If \(\rho_1=+1\), then p|G_-; hence p|L_0 and p∤R_0.
 
-The nondivisibility of the opposite factor follows from (gcd(R_0,L_0)=1). Therefore the sign does more than label a Gaussian gcd: it uniquely chooses the one normalized E1 factor in which p occurs.
+The nondivisibility of the opposite factor follows from \(\gcd(R_0,L_0)=1\). Therefore the sign does more than label a Gaussian gcd: it uniquely chooses the one normalized E1 factor in which p occurs.
 
 Define the nonnegative residual exponents
-[
-kappa_p^- = v_p(R)-2v_p(G_+)quad(ho_1=-1),
-]
-[
-kappa_p^+ = v_p(L)-2v_p(G_-)quad(ho_1=+1).
-]
-They are nonnegative because of Peschmann's square-extraction divisibilities. Since p∤H, the same exponents are v_p(R_0)-2v_p(G_+) and v_p(L_0)-2v_p(G_-), respectively.
+\[
+\kappa_p^- = v_p(R)-2v_p(G_+)\quad(\rho_1=-1),
+\]
+\[
+\kappa_p^+ = v_p(L)-2v_p(G_-)\quad(\rho_1=+1).
+\]
+They are nonnegative because of Peschmann's square-extraction divisibilities. Since p∤H, these are also the residual exponents after the common factor H is removed.
 
 **M-47 (signed E1-side and residual-parity theorem).** For every odd p|q_A in the stated branch:
-[
-egin{array}{c|c|c|c}
-ho_1 & 	ext{Gaussian channel} & 	ext{normalized E1 side containing }p & 	ext{E1 requirement}\
-hline
--1 & G_+ & R_0 & kappa_p^-equiv0pmod2\
-+1 & G_- & L_0 & kappa_p^+equiv0pmod2
-end{array}
-]
+\[
+\begin{array}{c|c|c|c}
+\rho_1 & \text{Gaussian channel} & \text{normalized E1 side containing }p & \text{E1 requirement}\\
+\hline
+-1 & G_+ & R_0 & \kappa_p^-\equiv0\pmod2\\
++1 & G_- & L_0 & \kappa_p^+\equiv0\pmod2
+\end{array}
+\]
 In particular, the signed torsion character determines the side, while E1 imposes even parity on the *unexplained residual exponent* after the known Gaussian square has been removed.
 
 ### Proof
 
-All statements up to the side selection are the cited exact identities above. If (ho_1=-1), M-42 gives p|G_+, hence p|R; because p∤H, p|R_0. Coprimality of R_0,L_0 then gives p∤L_0. Write
-[
-v_p(R_0)=2v_p(G_+)+kappa_p^-.
-]
-E1 requires R_0 to be a square, so its p-adic valuation is even; the first term on the right is even, hence (kappa_p^-) is even. Conversely, this is exactly the local p-adic square condition on the selected factor. The (ho_1=+1) case is identical with L_0 and G_-. This proves the theorem. (square)
+If \(\rho_1=-1\), M-42 gives p|G_+, hence p|R; because p∤H, p|R_0. Coprimality of R_0,L_0 then gives p∤L_0. Write
+\[
+v_p(R_0)=2v_p(G_+)+\kappa_p^-.
+\]
+E1 requires R_0 to be a square, so its p-adic valuation is even; the first term on the right is even, hence \(\kappa_p^-\) is even. The \(\rho_1=+1\) case is identical with L_0 and G_-. Conversely, even residual parity is exactly the local p-adic square condition on the selected factor at this p. This proves the theorem. \(\square\)
 
 The condition is local and necessary (and locally sufficient at this p); it is not sufficient for E1 globally, since every prime in both R_0 and L_0 must have even valuation.
 
 ## 4. Why this is a real consolidation, not one giant matrix
-
-The architecture is now clear:
 
 | Layer | Object | What it reconstructs or records | Information it does not contain |
 |---|---|---|---|
