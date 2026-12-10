@@ -75,3 +75,6 @@ LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md records primary
 ## S3 decoder crosslink
 
 The minimal M-22 decoder has six transported versions under (S_3) acting on (A,B,C) and fixing (D). Each has rank six; see `s3_equivariant_atom_decoder_audit.py` and `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md`.
+
+
+- [Genus-five Kummer / six-atom crosswalk](GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md) — exact master-tuple map to Cipollini's genus-five curve, four correlated elliptic halves, Kummer constraints, and the M-25 edge-prime partition in Euclid variables.
