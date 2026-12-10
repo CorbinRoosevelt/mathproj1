@@ -1541,3 +1541,29 @@ W^2=2(t^4-2t^3+2t^2+2t+1)(t^4+2t^3+2t^2-2t+1).
 The quartic factors are coprime and each has discriminant \(2304\), so the degree-eight polynomial is squarefree. Faltings therefore gives finitely many rational points on this candidate intersection curve. Equality with the full conductor remains to be checked; other exceptional curves on the residual surface are uncontrolled.
 
 **Next target:** saturate \((F_1,F_2)\) by \(m-\kappa\) (and the other cuboid-open factors as needed), identify the residual projective component(s), compute their normalization and conductor, resolve the boundary, and determine whether the resulting log-canonical divisor is big. Then apply Vojta and analyze every exceptional curve. In parallel, seek radical upper bounds for the two abc inequalities from the four master-tuple gcd factors. Full derivation and caveats are in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md.
+
+
+## §67. K3 double-cover model for the Vojta application
+
+The product-only branch has a second, more intrinsic geometric model. The surface \(Y:\kappa^2=R\) in \(\mathbb P(1,1,1,3)\) is a double cover of \(\mathbb P^2\) branched along six lines over \(\overline{\mathbb Q}\):
+\[
+x\pm iy=0,\quad x\pm z=0,\quad y\pm z=0.
+\]
+The six lines have no triple intersection, so the fifteen pairwise intersections give fifteen \(A_1\) singularities. The minimal resolution of \(Y\) is a K3 surface.
+
+On \(Y\), write \(S_\pm,Q_\pm\) for the components of \(S=0,Q=0\) distinguished by \(\kappa=\pm m\). The identity \((m-\kappa)(m+\kappa)=SQ\) gives
+\[
+\operatorname{div}(m-\kappa)=S_++Q_+,\quad
+\operatorname{div}(m+\kappa)=S_-+Q_-.
+\]
+For \(f=mS/(m-\kappa)\), the divisor is
+\[
+\operatorname{div}(f)=D_m+S_--Q_+\sim2H,
+\]
+where \(D_m=\operatorname{div}(xyz)\) and \(H\) is the pullback of a line. Thus the odd branch divisor of the double cover \(A^2=f\) is
+\[
+B=D_m+S_-+Q_+\sim2(H+Q_+).
+\]
+The candidate double-cover line bundle \(L=H+Q_+\) is big, since \(H\) is ample on the finite double-cover model and \(Q_+\) is effective. With \(K_Y=0\), the canonical formula predicts \(K_{X'}=\rho^*(H+Q_+)\), hence a surface of general type.
+
+This is **not yet a completed Vojta application**: the divisor calculation is on the singular K3 model in Weil-divisor notation. We must resolve the fifteen \(A_1\) points, track exceptional corrections, verify the branch divisor is SNC or prove the normalized double-cover singularities canonical, and then establish bigness on a smooth projective resolution. If completed, Vojta would force rational points on the residual surface into a proper algebraic curve; it would not by itself eliminate them. The candidate conductor curve in §66 has a genus-three model and therefore finitely many rational points by Faltings, but all other possible exceptional curves remain open. Full derivation is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §7.
