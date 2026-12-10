@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d42548c4c104516aaedc9280cacfbc859336485e",
+  "snapshot_commit": "9aac8353df7920e3a23c017ce187b8b23dd98948",
   "count": 220,
   "entries": [
     {
@@ -281,8 +281,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "4e897e523e3e77e8188f04b7b65c02d78bb37328",
-      "size_bytes": 40895,
+      "blob_sha": "fbbc9c04ae6f4fb9bc64784215af2cc62bcfc22c",
+      "size_bytes": 41574,
       "category": "research_note"
     },
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
-      "blob_sha": "fb0394bde45f37edff45c8261647552ff035839a",
-      "size_bytes": 28396,
+      "blob_sha": "b247e789c406d478277c5b8a414f4f1a784698b8",
+      "size_bytes": 29213,
       "category": "research_note"
     },
     {
@@ -899,8 +899,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c0744a05a9e3212a1119adc4d794102a01bf9023",
-      "size_bytes": 32322,
+      "blob_sha": "28d2a75e5e7beb9aea72d5be391c43d825e52b69",
+      "size_bytes": 32833,
       "category": "research_note"
     },
     {
@@ -965,20 +965,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5a0b654299731401c1d66ebbe4bbf681de8e09d0",
-      "size_bytes": 42560,
+      "blob_sha": "6d7dedd680df8d465c89b099e6bff1122500a22b",
+      "size_bytes": 42802,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "f6383f011086fe367b611962dcc86bc7cb490e90",
+      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
       "size_bytes": 150135,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "70a1e81550ca39aaa3e4fe2bdbe6d0a06751a6cc",
-      "size_bytes": 82824,
+      "blob_sha": "8d24ef09c670db8b688b32e97365448f6c87ec2c",
+      "size_bytes": 83457,
       "category": "research_note"
     },
     {
@@ -1091,8 +1091,8 @@
     },
     {
       "path": "THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md",
-      "blob_sha": "df8578de31f617496d8a7c63386a4523732b44e2",
-      "size_bytes": 18170,
+      "blob_sha": "f640c57b7e3702a122a4bb6178aaf59422bb0a6b",
+      "size_bytes": 21524,
       "category": "literature_synthesis"
     },
     {
