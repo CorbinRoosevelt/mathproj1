@@ -168,7 +168,3 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 
 ## E1 coprime-parameter descent attempt
 - [E1 coprime-parameter descent attempt](E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md) (M-45) — rewrites the M-44 pair of normalized square conditions as a single coprime product-and-sum system, extracts a forced 2-adic valuation on its even parameter, and records exactly where the elementary descent stalls. This is a reduction, not an E1 proof.
-
-
-## E1 coprime-parameter descent attempt
-- [E1 coprime-parameter descent attempt](E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md) (M-45) — rewrites the M-44 pair of normalized square conditions as a single coprime product-and-sum system, extracts a forced 2-adic valuation on its even parameter, and records exactly where the elementary descent stalls. This is a reduction, not an E1 proof.
