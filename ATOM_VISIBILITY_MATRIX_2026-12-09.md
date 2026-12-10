@@ -189,3 +189,8 @@ See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNT
 ## 7. Minimal reconstruction basis (M-22)
 
 The residual B-C-D triangle is killed by a single opposite-edge parity O_1=u+q_B once u and v are already visible. Together with the three physical A,B,C incidence rows, the six observations form an invertible 6x6 matrix. The explicit inverse and audit are in MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md. This sharpens the full-stack rank statement without changing the valuation-level open problem.
+
+
+## New downstream support filter (M-23)
+
+Once six-atom support is reconstructed, the rationalized torsion identities give an index filter: a prime in u=(A,C) cannot make t2 nonunit; in v=(A,B) it cannot make t3 nonunit; in e=(B,C) it cannot make t1 nonunit. A q-atom is incident to D, which occurs in all three rationalized numerators, so this coarse filter leaves all three indices possible. This is more information than the previous statement that the atom-to-index map was wholly open, but it does not determine the index. Weighted sum/difference valuations remain necessary. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
