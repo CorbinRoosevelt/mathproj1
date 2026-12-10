@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f9f9cba89c5e30ee1506caa482f3a5dda913a3b3",
+  "snapshot_commit": "55a9312d6bf2adeb2f66cadb89b6549a11fb912f",
   "count": 144,
   "entries": [
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "aa0b16b5e2d67d9b3fc9686896fe1f16cce6d979",
+      "blob_sha": "2fb777da2230db30df8558f219fde865a0a8f503",
       "size_bytes": 11096,
       "category": "structured_data"
     },
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "3464125932dd20a294c0060b49aaf217657c5304",
-      "size_bytes": 10350,
+      "blob_sha": "1f7cd941020a582fb52b711126094dd3987b8921",
+      "size_bytes": 10664,
       "category": "research_note"
     },
     {
@@ -305,8 +305,8 @@
     },
     {
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "46730bcb62f63e5fe4555f29a2ae702c6e652ba1",
-      "size_bytes": 12846,
+      "blob_sha": "93f0fd5a7c3966fce2c787a24d92b0bef94ab159",
+      "size_bytes": 13197,
       "category": "research_note"
     },
     {
