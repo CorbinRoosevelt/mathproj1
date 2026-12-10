@@ -5,15 +5,15 @@
 
 ## 1. Scope and evidence discipline
 
-The indexed snapshot contains 119 tracked files: 76 research notes, 28 computational scripts, 11 structured-data files, 3 transcript/legacy files, and 1 governance file. The machine-readable registries contain 87 unique source records and 57 claims. The claim statuses include 24 hand proofs in scope, 5 externally reported theorems, 4 externally inspected formalizations not built locally, 4 identified proof gaps, and several conditional, conjectural, computational, bounded, withdrawn, or unverified claims.
+The current indexed snapshot contains 126 tracked files: 79 research notes, 28 computational scripts, 11 structured-data files, 3 transcript/legacy files, and 5 governance files. The machine-readable registries contain 99 unique source records and 61 claims. Claim statuses include 28 hand proofs in scope, 5 externally reported theorems, 4 external formalization sources inspected but not built locally, 4 identified proof gaps, and conditional, conjectural, computational, bounded, withdrawn, and unverified claims. The original 119-file/87-source/57-claim figures below are historical and are retained only in prior snapshot discussion.
 
 The inventory and the claim registry were parsed and cross-checked:
-- all 57 claims' listed `source_files` exist in the 119-entry repository index;
-- all 87 source IDs are unique;
-- the index's 119-entry count agrees with its actual entry list;
+- all 61 claims' listed `source_files` exist in the 126-entry repository index;
+- all 99 source IDs are unique;
+- the index's 126-entry count agrees with its actual entry list;
 - the index's recorded snapshot commit is `f88e479d48035e14ebeee34ff7751126247f38e1`, while the branch head inspected is `f106b84c835bb51a1c5285ddf9020c8cd764a3ba`. The latter commit finalized updates to the index and selected metadata files; do not mistake the index's snapshot marker for the branch head.
 
-A metadata drift was found: the literature-update paragraph in `research/STATUS.md` says the source registry has 44 records, whereas `research/sources.json`, `research/FILE_CATALOG.md`, and the parsed registry all show 87. The 44-record statement is stale and should be corrected. The global status remains open.
+A metadata drift was found: the literature-update paragraph in `research/STATUS.md` says the source registry has 44 records, whereas `research/sources.json`, `research/FILE_CATALOG.md`, and the parsed registry all show 87. The 44-record statement was stale in the earlier snapshot and should be read as historical; the current source registry has 99 records. The global status remains open.
 
 Evidence rules for this atlas:
 1. An identity proved in a note is not promoted merely because several scripts reproduce it.
