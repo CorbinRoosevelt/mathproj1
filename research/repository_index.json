@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "9339963517a584434cf4d8ec6e70b89562505261",
-  "count": 176,
+  "count": 178,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "1e6ba662f363285c5df58ba9c98d9a941c0d2b27",
-      "size_bytes": 13023,
+      "blob_sha": "258f51938c9d70b8b04265d2c0f8840852cf0aae",
+      "size_bytes": 13423,
       "category": "structured_data"
     },
     {
@@ -299,8 +299,8 @@
     },
     {
       "path": "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
-      "blob_sha": "9cbb91c6bb2e0263a554f3b892fc37a223146398",
-      "size_bytes": 5278,
+      "blob_sha": "f3122b81c27eb81206f4af850d39b5c27c2b82bc",
+      "size_bytes": 5547,
       "category": "research_note"
     },
     {
@@ -317,8 +317,8 @@
     },
     {
       "path": "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
-      "blob_sha": "ed234f93704397367973a99761cbaaf3f075c7a0",
-      "size_bytes": 10382,
+      "blob_sha": "e60c4a384c74b10fd5d91bf565dbeb2288de1c0c",
+      "size_bytes": 10699,
       "category": "research_note"
     },
     {
@@ -470,6 +470,18 @@
       "blob_sha": "df1cbcff260f51b80246038c5618902dafe1b979",
       "size_bytes": 10716,
       "category": "computational_script"
+    },
+    {
+      "path": "local_kummer_sparse_image_audit.py",
+      "blob_sha": "acffbf1f95ff22b8420a6487c12ddd77b465e99d",
+      "size_bytes": 1771,
+      "category": "computational_script"
+    },
+    {
+      "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+      "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
+      "size_bytes": 6175,
+      "category": "research_note"
     },
     {
       "path": "lvalue_rankzero_all23.jsonl",
@@ -725,8 +737,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "804b6f305991c4ef0cf74e2f63239fecdde37f75",
-      "size_bytes": 20765,
+      "blob_sha": "3a18e2a23b0e1797fd4dd863519cc016eb98e390",
+      "size_bytes": 21141,
       "category": "research_note"
     },
     {
@@ -767,14 +779,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "f06c0a47444a156e9b8bd41fa77edd61f042713a",
-      "size_bytes": 38945,
+      "blob_sha": "77a198783316719e86660d057db591636e3de1aa",
+      "size_bytes": 39731,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "05318784c5ea4bfa066d64f2f07e8fd71a1ba6d5",
-      "size_bytes": 85567,
+      "blob_sha": "a70920bb48e9e5ac3fcbb91d741f02640ccd988c",
+      "size_bytes": 87532,
       "category": "structured_data"
     },
     {
@@ -791,8 +803,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "a14c9bccc509d0b390bacd4fa67a53f65e164903",
-      "size_bytes": 31034,
+      "blob_sha": "35899e61ce7a15a26023f9f28cf3a3defaea8a5e",
+      "size_bytes": 31555,
       "category": "research_note"
     },
     {
@@ -803,8 +815,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "5486ba16ca0e4cd2ca68e533eb31d95090259ffc",
-      "size_bytes": 54105,
+      "blob_sha": "2ffd21f07ad5187a9eda24d7f5d5dfcb441f5a09",
+      "size_bytes": 55117,
       "category": "research_note"
     },
     {
@@ -1007,8 +1019,8 @@
     },
     {
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
-      "blob_sha": "22e7c5e22dc3cd77b7a9f3da784277cfbc201b20",
-      "size_bytes": 9436,
+      "blob_sha": "27e1883e803618dcc4842e1bc76ef7e5ee82d8f9",
+      "size_bytes": 9834,
       "category": "research_note"
     },
     {
