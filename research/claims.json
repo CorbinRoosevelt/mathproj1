@@ -818,6 +818,24 @@
       "source_ids": [
         "SRC-SOLOVYOV-DIVISOR"
       ]
+    },
+    {
+      "id": "L-14",
+      "statement": "Solovyov's claimed reduction of the complete-splitting branch to E_1: Y^2=X^3-X is algebraically incorrect: the displayed substitution gives E_u: Y^2=X^3-u^2 X with u=x_1 x_2>1. The fixed-curve contradiction does not follow.",
+      "status": "proof_gap_identified",
+      "scope": "Solovyov AX-136694 lines 203-205 / Theorem 4",
+      "evidence": "direct symbolic identity: with X=z^2, Y=z(x_2^2-x_1^2)/2 and x_1^2+x_2^2=2z^2, one gets Y^2=X^3-(x_1x_2)^2 X",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "A different argument might still exclude the branch; this only invalidates the stated E_1 reduction."
+      ],
+      "source_ids": [
+        "SRC-SOLOVYOV-DIVISOR"
+      ]
     }
   ]
 }
