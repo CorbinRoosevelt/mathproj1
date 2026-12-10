@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "a0bb0ae6de974a5f32b12886f540b839ff5e04e0",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 61,
+  "count": 62,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -371,6 +371,10 @@
       "kind": "python_source",
       "blob_sha": "c9120695b015ae7f86282e54cd4d83882dd52462",
       "size_bytes": 1774
+    },
+    {
+      "path": "qA_5adic_torsion_sign_local_audit.py",
+      "kind": "python_source"
     }
   ]
 }
