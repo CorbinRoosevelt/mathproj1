@@ -137,3 +137,8 @@ M-39 sharpens the E1 target: because f1−M=(U1U2)^2, simultaneous master and E1
 M-40 identifies the nested Gaussian normalizations with the three physical cuboid triangles: (d=ge), (g_0=gq_C), (h=gq_A). It gives the exact side-gluing equations for their three primitive Pythagorean parameter pairs. This is a coordinate bridge, not yet an obstruction. See [M-40](THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md).
 
 - [Targeted Kummer/atom and surface (L)-function literature sweep](LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md) — literature searched using the new six-atom, Kummer-half, master-tuple valuation, and (X(8))/Picard vocabulary; adds Horie–Yamauchi's global surface (L)-function and isolates the missing atom-to-Galois-character map.
+
+
+### Primary-source E1/Gaussian valuation audit (2026-12-10)
+
+The direct arXiv HTML re-read corrects the Peschmann E1 record: the universal exponent-one blocker and normalized E1 statements remain conjectural; every odd blocker must lie in the equal-valuation cancellation case for the two real coordinates of the Gaussian norm. The audit crosslinks this with M-04, M-32, M-38–M-40 and separates physical atom primes from parameter-coprime blockers. See [primary-source audit](LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md).
