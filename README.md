@@ -150,4 +150,4 @@ The residual all-odd T system also has a Markov-Hurwitz form under (v_i=(1+t_i)/
 v_1v_2v_3+1=sum_{i<j}v_iv_j+sum_i v_i,quad
 prod v_i=W^2,quad W^2+1=Z^2.
 ]
-The three (v_i>1) must split an explicit cubic with (q=Nr^2); the coordinatewise squareclasses remain additional constraints. See §8 of [ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md](ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md). This is a reformulation, not a descent or exclusion.
+The three (v_i>1) must split an explicit cubic with (q=Nr^2); the coordinatewise squareclasses are a restatement of the original elliptic-curve equations, not independent extra conditions. See §8 of [ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md](ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md). This is a reformulation, not a descent or exclusion.
