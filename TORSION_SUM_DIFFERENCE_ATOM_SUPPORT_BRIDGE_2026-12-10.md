@@ -126,3 +126,8 @@ The proof uses only the Pythagorean identities and nonnegativity of valuations o
 - an obstruction for any prime or any perfect cuboid.
 
 The main next target is now sharply weighted: in each atom stratum, compute the valuations of \(EF\pm BC\), \(EG\pm AC\), and \(FG\pm AB\), including the cancellation cases. The p=3 and p=5 branches are the first test cases. In particular, an atom label gives the support restriction above, while the valuation *imbalance* \(r_i-s_i\) controls the T sign and the selected signed pair factor.
+
+
+## Diagonal-atom/index completion (M-25, 2026-12-10)
+
+For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
