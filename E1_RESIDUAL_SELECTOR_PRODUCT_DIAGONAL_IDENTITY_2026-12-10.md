@@ -106,3 +106,8 @@ No absolute novelty claim is made for (1), which is a direct consequence of the 
 ## Exact primitive-normalizer crosslink
 
 The common gcd of the product-diagonal triple (BC,AD,EF) is not merely divisible by H=q_Bq_C: it is exactly uvH. The ordinary-edge atoms u,v contribute the additional common normalization, while q_B,q_C are precisely the E1 common-content component. Hence the lambda_p ratio on q_B/q_C is the slope EF/BC in the primitive normalized product triangle. See PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md for the prime-by-prime proof and scope.
+
+
+## M-82: the square-residue law forces automatic residual parity
+
+Combining the product-diagonal identity with the exact common-content valuation gives a stronger statement than (2): for p|q_Bq_C, the residual valuation pair is exactly {0,2(v_p(D)-h)} on equal-valuation strata and {0,0} on unequal-valuation strata. Thus the q_B/q_C local E1 square-parity test is automatic; only the side and residual magnitude's allocation remain orientation-dependent. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
