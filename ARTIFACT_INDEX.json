@@ -364,8 +364,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "28d2a75e5e7beb9aea72d5be391c43d825e52b69",
-      "size_bytes": 32833
+      "blob_sha": "b33ed937f5cf927970f68158339199a73f8689fe",
+      "size_bytes": 33555
     },
     {
       "path": "replay_input_20260908.m",
@@ -393,27 +393,27 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "cf42bb9f416b2fe87cdb4d84ed92f525d3a06784",
-      "size_bytes": 37829,
+      "blob_sha": "d38fae92762f182b05218a0c9a0c356a8a81432d",
+      "size_bytes": 38703,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "6d7dedd680df8d465c89b099e6bff1122500a22b",
-      "size_bytes": 42802
+      "blob_sha": "ba5546fd617b5f2945a12a2064a01227db2a4cb1",
+      "size_bytes": 43337
     },
     {
       "path": "research/sources.json",
       "kind": "research_note",
       "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
-      "size_bytes": 150135
+      "size_bytes": 150641
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "8d24ef09c670db8b688b32e97365448f6c87ec2c",
-      "size_bytes": 83457
+      "blob_sha": "02fa18fc09178c709ac11d012703445469c3fb42",
+      "size_bytes": 84403
     },
     {
       "path": "root_80_33_adjudication.json",
