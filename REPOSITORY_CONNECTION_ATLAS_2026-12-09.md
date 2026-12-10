@@ -541,3 +541,8 @@ M-29 factors the fourth Cipollini half `Q_Sigma` into pairwise products of `(E+G
 ## M-30 two-face local support
 
 For every odd `p|N` in the all-odd rank-two T branch, M-28 gives at most one odd sum-edge parity bit. If nonzero, M-29's four-quotient map places nontrivial half-Kummer vectors on exactly the two triangular faces incident to that edge. The atom-to-edge map is `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, singleton `B→EG`; `u` and singleton `A,C` give zero. See `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md`.
+
+
+## M-32 — exact valuation magnitudes and sign ambiguity
+
+M-23–M-25 identify the unique torsion index from the physical prime-support stratum. M-32 completes the weighted valuation layer: for ordinary-edge atoms the selected |v_p(t_i)| is the endpoint valuation gap; for diagonal atoms it is the endpoint valuation sum; for singleton A/B/C support it is the lone vertex valuation. The sign is not fixed by support or by the valuation leader; it is determined by whether the sum or difference factor carries the high valuation. This corrects the earlier positivity overclaim in the M-24 proof without changing its index classification. The result composes with M-22's atom decoder and M-28–M-31's dual-genus-five-K4 local Kummer support map. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
