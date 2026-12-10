@@ -107,3 +107,8 @@ No contradiction is claimed. The local table is necessary, and the global simult
 - GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 q_A signed channel.
 - E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-53 q_B/q_C composition.
 - QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md — M-82 common-content residual parity.
+
+
+## M-87 q_A common-twist crosslink
+
+On q_A primes, M-87 shows that the two body Gaussian orientation signs determine the two unit half-angle residues up to a common local twist tau_p. M-86 then converts those residues to the exact factors m_2 or n_2 and m_3+n_3 or m_3-n_3. The common twist is the remaining local degree of freedom. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
