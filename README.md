@@ -85,3 +85,8 @@ The minimal M-22 decoder has six transported versions under (S_3) acting on (A,B
 ### Genus-five half-Kummer local fingerprints (M-28)
 
 The second K4 on `(B,E,G,D)` is now connected locally to the original six gcd atoms: `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` gives the six sum–difference identities, the odd-prime atom-stratum parity table, and the rank-5 common-twist kernel of the stacked three-quotient Kummer map. The result is branch-specific and is not a perfect-cuboid obstruction.
+
+
+### Fourth genus-five half-Kummer quotient (M-29)
+
+`GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md` factors the fourth elliptic half and shows that all four quotient halves correspond to the four faces of the six-sum K4. The full Kummer incidence matrix still has rank 5 with a common-twist kernel; the fourth quotient adds no independent parity observation.
