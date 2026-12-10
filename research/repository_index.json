@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "30fb6e4e53f26fb17be8a36778b323cda1ee2fe3",
+  "snapshot_commit": "0a43d87116b8f6a3124058ecdbeaadcfa76acda4",
   "count": 222,
   "entries": [
     {
@@ -617,8 +617,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "dcf5c3ac6fa1b912f0be12f8ae45f19c3c0f0f2e",
-      "size_bytes": 15841,
+      "blob_sha": "b50dfb9c9e0dafcb3ec0caec4a7c5e5ebbc9bdaf",
+      "size_bytes": 16745,
       "category": "research_note"
     },
     {
@@ -1055,8 +1055,8 @@
     },
     {
       "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
-      "blob_sha": "3dc089af9da14a27a0c46f5cac5ad34b9f574233",
-      "size_bytes": 9107,
+      "blob_sha": "fe36339981386b3c8146f6e97485f5b1f03e548f",
+      "size_bytes": 9837,
       "category": "research_note"
     },
     {
