@@ -59,3 +59,6 @@ The fifth elliptic factor's Kummer vector is now linked affinely to the other fo
 
 
 M-91 also composes this affine gluing with M-28's sparse local image: the fifth-factor map identifies opposite sum-K4 edges in three pairs, while the full four-quotient map remains injective on the seven admissible local states. This is a coarser fingerprint, not additional local discrimination. Details: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+
+
+Cross-branch scope and index caveats are documented in https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/BRANCH_REFRESH_AUDIT_2026-12-10.md.
