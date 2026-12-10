@@ -1,3 +1,5 @@
+> **ARCHIVAL NOTICE (2026-12-09):** This file is a chronological, append-only research record, not the current status authority. It contains superseded priorities, corrected derivations, and historical claims. Start with [research/STATUS.md](research/STATUS.md), then use [research/CLAIM_LEDGER.md](research/CLAIM_LEDGER.md) and [research/DEPENDENCY_MAP.md](research/DEPENDENCY_MAP.md). Do not infer current priority from the latest numbered section alone.
+
 # Research handoff — perfect cuboid project
 
 **Standing conditional assumptions (added 2026-12-09):** the user authorizes assuming both the standard abc conjecture over Q and full Vojta for algebraic points over number fields. These are working hypotheses, not unconditional theorems. Every dependent result must be labelled conditional; Vojta's exceptional set and the exact height setup must be handled. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md).
