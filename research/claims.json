@@ -14,6 +14,67 @@
   ],
   "claims": [
     {
+      "id": "A-01",
+      "statement": "The product-only branch yields two abc triples with conditional radical inequalities.",
+      "status": "conditional",
+      "scope": "product-only normal form; assuming abc over Q",
+      "evidence": "explicit coprime triple construction",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+      ],
+      "gaps": [
+        "Required radical upper bounds missing."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "C-01",
+      "statement": "The individual fibers (80,33) and (94,93) are excluded.",
+      "status": "not_independently_verified",
+      "scope": "two isolated parameter fibers",
+      "evidence": "proof notes and selected Magma/Sage transcripts",
+      "source_files": [
+        "PROOF.txt",
+        "METHOD.json",
+        "80_33_primary_verbose2_frozen.txt",
+        "E_Z94_93.m",
+        "E_Z94_93.txt"
+      ],
+      "gaps": [
+        "Full historical artifact tree missing; clean independent replay not performed in this cleanup."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "C-02",
+      "statement": "The local 2-Selmer prototype computes certified global Selmer dimensions.",
+      "status": "computational_only",
+      "scope": "fixed-fiber prototype",
+      "evidence": "Python implementation and internal unit tests",
+      "source_files": [
+        "local_2selmer_experiment.py",
+        "test_local_2selmer_experiment.py"
+      ],
+      "gaps": [
+        "Local Kummer images not independently certified."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "C-03",
+      "statement": "The 10,000-case E1 gcd regression proves the gcd identities universally.",
+      "status": "computational_only",
+      "scope": "bounded random test",
+      "evidence": "reported exact integer regression",
+      "source_files": [
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "Regression is corroborative only; written proof carries theorem."
+      ],
+      "source_ids": []
+    },
+    {
       "id": "G-01",
       "statement": "No perfect cuboid exists.",
       "status": "open",
@@ -129,99 +190,25 @@
       ]
     },
     {
-      "id": "P-01",
-      "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
+      "id": "H-01",
+      "statement": "In the AMRAL seven-state p^2q body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions; 15 remain.",
       "status": "hand_proof_in_scope",
-      "scope": "product-only normal form",
-      "evidence": "written prime-adic derivation plus bounded exact audit",
+      "scope": "primitive body diagonal g=p^2q; seven-state rational slope domain t,s in Q intersect (0,1)",
+      "evidence": "hand proof using exact quadratic discriminants, the impossibility of 3 as a sum of two rational squares, and a rank-zero genus-one quartic; exact SymPy identity and finite-field checks",
+      "depends_on": [],
       "source_files": [
-        "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
-        "product_only_m1_valuation_audit.py"
+        "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
+        "verify_p2q_discriminant_obstructions.py"
       ],
       "gaps": [
-        "No branch elimination."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "P-02",
-      "statement": "Corrected support split gives gcd(h,s)=h1 and gcd(s,m)=h1, with corrected h1,h0,s0 normalization.",
-      "status": "hand_proof_in_scope",
-      "scope": "product-only normal form",
-      "evidence": "written valuation proof and local regression",
-      "source_files": [
-        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
-        "product_only_support_split_local_regression.py"
-      ],
-      "gaps": [
-        "Does not imply h1=1 or gcd(s,m)=1."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "P-03",
-      "statement": "The earlier inference that all three R-factors are p-adic units at a one-coordinate prime is false.",
-      "status": "hand_proof_in_scope",
-      "scope": "product-only candidate family",
-      "evidence": "explicit witness (355,331,325), p=13",
-      "source_files": [
-        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
-      ],
-      "gaps": [],
-      "source_ids": []
-    },
-    {
-      "id": "M-01",
-      "statement": "The master-tuple gcd split gives gcd(W1 U2,U1 V2)=g d and gcd(V1 U2,U1 V2)=g e, with pairwise-coprime g,d,e.",
-      "status": "hand_proof_in_scope",
-      "scope": "standard primitive opposite-parity Euclid parameter pairs",
-      "evidence": "elementary gcd/valuation proof; 10,000-case regression reported",
-      "source_files": [
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "gaps": [
-        "Recheck parameter hypotheses when importing to any variant parametrization."
+        "15 of the 22 orbit representatives remain open.",
+        "The result is conditional on the stated seven-state parametrization and does not exclude body diagonals outside the p^2q factorization case.",
+        "The 2-isogeny rank formula is proved in the note; the script checks identities and point counts only."
       ],
       "source_ids": [
-        "SRC-PES-E1",
-        "SRC-PES-FIBERS"
+        "SRC-AMRAL-P2Q-ORBIT",
+        "SRC-DIXIT-MURTY-PATHAK-2DESC"
       ]
-    },
-    {
-      "id": "M-02",
-      "statement": "If both master and space-diagonal square conditions hold, the three crossed primitive Pythagorean triples in the E1 bridge exist.",
-      "status": "hand_proof_in_scope",
-      "scope": "master tuple satisfying both square conditions",
-      "evidence": "exact algebraic reformulation",
-      "source_files": [
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "depends_on": [
-        "M-01"
-      ],
-      "gaps": [
-        "No contradiction extracted."
-      ],
-      "source_ids": [
-        "SRC-PES-E1"
-      ]
-    },
-    {
-      "id": "M-03",
-      "statement": "The master square condition forces |v2(Y)-v2(Z)|>=2 and at least one even edge divisible by 16.",
-      "status": "hand_proof_in_scope",
-      "scope": "standard master tuple",
-      "evidence": "primitive Pythagorean parity argument",
-      "source_files": [
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "depends_on": [
-        "M-01"
-      ],
-      "gaps": [
-        "Necessary local restriction only."
-      ],
-      "source_ids": []
     },
     {
       "id": "K-01",
@@ -309,7 +296,7 @@
     },
     {
       "id": "K-06",
-      "statement": "Rank-three configurations are covered by primitive rank-two Kummer relations.",
+      "statement": "Withdrawn false assertion: generated rank-three configurations are covered by the primitive rank-two Kummer relation table.",
       "status": "withdrawn",
       "scope": "rank >=3",
       "evidence": "method does not apply",
@@ -317,191 +304,28 @@
         "STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md"
       ],
       "gaps": [
-        "Separate rank-three method needed."
+        "The rank-two table assumes a rank-two primitive relation; it supplies no reduction of generated rank three. See K-07."
       ],
-      "source_ids": []
-    },
-    {
-      "id": "A-01",
-      "statement": "The product-only branch yields two abc triples with conditional radical inequalities.",
-      "status": "conditional",
-      "scope": "product-only normal form; assuming abc over Q",
-      "evidence": "explicit coprime triple construction",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
-      ],
-      "gaps": [
-        "Required radical upper bounds missing."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "V-01",
-      "statement": "The constructed K3-related double-cover resolution is of general type.",
-      "status": "not_independently_verified",
-      "scope": "specified product-only surface model",
-      "evidence": "divisor calculations plus SymPy regression",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
-        "verify_vojta_k3_double_cover.py"
-      ],
-      "gaps": [
-        "Needs independent algebraic-geometry review."
-      ],
-      "source_ids": [
-        "SRC-ST"
+      "source_ids": [],
+      "superseded_by": [
+        "K-07"
       ]
     },
     {
-      "id": "V-02",
-      "statement": "Assuming Vojta, rational points on that general-type surface are not Zariski dense.",
-      "status": "conditional",
-      "scope": "specified smooth projective resolution",
-      "evidence": "Vojta non-density implication",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
-      ],
-      "depends_on": [
-        "V-01"
-      ],
-      "gaps": [
-        "Exceptional curves/points not classified; no effective height bound."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "V-03",
-      "statement": "Only rational base curves with 0,2,4 odd branch intersections or elliptic base curves with 0 odd intersections can lift to genus <=1.",
+      "id": "K-07",
+      "statement": "The primitive-relation Kummer analysis recorded in this repository covers generated rank-two configurations only; generated rank-three configurations require a separate argument.",
       "status": "hand_proof_in_scope",
-      "scope": "specified double cover and connected lifts",
-      "evidence": "Riemann-Hurwitz",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
-      ],
-      "depends_on": [
-        "V-01"
-      ],
-      "gaps": [
-        "All such curves on base remain to be classified."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "S-01",
-      "statement": "Sharipov's first and second polynomial irreducibility conjectures have substantial proofs; the third retains 22 of 76 patterns.",
-      "status": "external_theorem_reported",
-      "scope": "three separate polynomial formulations",
-      "evidence": "Lean formalization and Asiryan preprint",
-      "source_files": [
-        "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "gaps": [
-        "Third polynomial PCP-compatible patterns not eliminated."
-      ],
-      "source_ids": [
-        "SRC-ASI-POLY1",
-        "SRC-ASI-POLY2",
-        "SRC-ASI-POLY3"
-      ]
-    },
-    {
-      "id": "S-02",
-      "statement": "A fixed finite set of prime root tests cannot rule out all rational roots of the third polynomial.",
-      "status": "hand_proof_in_scope",
-      "scope": "fixed finite-prime sieve method",
-      "evidence": "exact algebraic construction",
-      "source_files": [
-        "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md"
-      ],
-      "gaps": [
-        "Does not rule out adaptive/infinite/local-global methods."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "C-01",
-      "statement": "The individual fibers (80,33) and (94,93) are excluded.",
-      "status": "not_independently_verified",
-      "scope": "two isolated parameter fibers",
-      "evidence": "proof notes and selected Magma/Sage transcripts",
-      "source_files": [
-        "PROOF.txt",
-        "METHOD.json",
-        "80_33_primary_verbose2_frozen.txt",
-        "E_Z94_93.m",
-        "E_Z94_93.txt"
-      ],
-      "gaps": [
-        "Full historical artifact tree missing; clean independent replay not performed in this cleanup."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "C-02",
-      "statement": "The local 2-Selmer prototype computes certified global Selmer dimensions.",
-      "status": "computational_only",
-      "scope": "fixed-fiber prototype",
-      "evidence": "Python implementation and internal unit tests",
-      "source_files": [
-        "local_2selmer_experiment.py",
-        "test_local_2selmer_experiment.py"
-      ],
-      "gaps": [
-        "Local Kummer images not independently certified."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "C-03",
-      "statement": "The 10,000-case E1 gcd regression proves the gcd identities universally.",
-      "status": "computational_only",
-      "scope": "bounded random test",
-      "evidence": "reported exact integer regression",
-      "source_files": [
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "gaps": [
-        "Regression is corroborative only; written proof carries theorem."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "X-01",
-      "statement": "Sato's future-dated manuscript proves a complete genus<=1 curve classification.",
-      "status": "not_independently_verified",
-      "scope": "original cuboid surface",
-      "evidence": "Hexagon-hosted manuscript, date 2026-12-10",
-      "source_files": [
-        "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md"
-      ],
-      "gaps": [
-        "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
-      ],
-      "source_ids": [
-        "SRC-SATO"
-      ]
-    },
-    {
-      "id": "H-01",
-      "statement": "In the AMRAL seven-state p^2q body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions; 15 remain.",
-      "status": "hand_proof_in_scope",
-      "scope": "primitive body diagonal g=p^2q; seven-state rational slope domain t,s in Q intersect (0,1)",
-      "evidence": "hand proof using exact quadratic discriminants, the impossibility of 3 as a sum of two rational squares, and a rank-zero genus-one quartic; exact SymPy identity and finite-field checks",
+      "scope": "scope limitation of current Kummer method",
+      "evidence": "The parity table is derived from a primitive integer relation among the three points in a rank-two subgroup. No rank-three reduction or theorem is established in the repository.",
       "depends_on": [],
       "source_files": [
-        "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
-        "verify_p2q_discriminant_obstructions.py"
+        "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md",
+        "STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md"
       ],
       "gaps": [
-        "15 of the 22 orbit representatives remain open.",
-        "The result is conditional on the stated seven-state parametrization and does not exclude body diagonals outside the p^2q factorization case.",
-        "The 2-isogeny rank formula is proved in the note; the script checks identities and point counts only."
+        "A separate rank-three method is not yet available."
       ],
-      "source_ids": [
-        "SRC-AMRAL-P2Q-ORBIT",
-        "SRC-DIXIT-MURTY-PATHAK-2DESC"
-      ]
+      "source_ids": []
     },
     {
       "id": "L-01",
@@ -631,25 +455,6 @@
       ]
     },
     {
-      "id": "M-04",
-      "statement": "The E1 common gcd factors as gcd(W1 U2,U1 V2)=gcd(U1,U2)·gcd(W1,V2), with coprime factors; every prime dividing gcd(W1,V2)=gcd(a²+b²,mn) is 1 mod 4.",
-      "status": "hand_proof_in_scope",
-      "scope": "standard master-tuple parameters with coprime opposite-parity pairs (a,b) and (m,n)",
-      "evidence": "elementary gcd proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md; 1,442,000-case exact regression",
-      "source_files": [
-        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-        "verify_e1_gcd_factor_split.py"
-      ],
-      "gaps": [
-        "This refines the normalization gcd but does not contradict E1 or prove ξ²+η² nonsquare.",
-        "Need combine the cross-factor c with the four signed gcd factors and product-only support split."
-      ],
-      "source_ids": [
-        "SRC-PES-E1",
-        "SRC-PES-FIBERS"
-      ]
-    },
-    {
       "id": "L-08",
       "statement": "In any perfect cuboid one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or at least two are divisible by 5; hence 5^4 divides the product of all seven lengths.",
       "status": "external_peer_reviewed_theorem_reported",
@@ -680,24 +485,6 @@
       ],
       "source_ids": [
         "SRC-YACHI"
-      ]
-    },
-    {
-      "id": "M-05",
-      "statement": "For a physical cuboid, 5 divides the space diagonal iff at least one of the three gcds between an edge and its opposite face diagonal is divisible by 5; equivalently, if 5 does not divide the space diagonal, all three E1 cross-gcds are 5-adic units.",
-      "status": "hand_proof_in_scope",
-      "scope": "three physical edge/opposite-face-diagonal pairs of a perfect cuboid",
-      "evidence": "elementary modulo-5 proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "source_files": [
-        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
-      ],
-      "gaps": [
-        "This is a support-location lemma, not an E1 exclusion; combine with Plick's modulo-125 distribution and the p^2q cases p=5 or q=5."
-      ],
-      "source_ids": [
-        "SRC-PLICK",
-        "SRC-YACHI",
-        "SRC-PES-E1"
       ]
     },
     {
@@ -751,6 +538,132 @@
       ]
     },
     {
+      "id": "L-13",
+      "statement": "Solovyov's AX-136694 proof that Z=f1^2 f2^2+f1^2 f3^2-f2^2 f3^2 is always negative uses an invalid inequality: it asserts f2^2(f2^2-f1^2)>f1^2 f2^2, equivalent to f2^2>2f1^2, while its own bound gives f2^2<2f1^2. The claimed single-positive-root formula is not established as written.",
+      "status": "proof_gap_identified",
+      "scope": "Solovyov AX-136694 lines 157-164",
+      "evidence": "direct algebra audit; (81,99,121) gives an ordered odd triple with square radicand and Z=16867521>0",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "The gap invalidates the stated sign argument; an additional argument from the full cuboid equation might conceivably recover a sign restriction, but the manuscript does not provide it."
+      ],
+      "source_ids": [
+        "SRC-SOLOVYOV-DIVISOR"
+      ]
+    },
+    {
+      "id": "L-14",
+      "statement": "Solovyov's claimed reduction of the complete-splitting branch to E_1: Y^2=X^3-X is algebraically incorrect: the displayed substitution gives E_u: Y^2=X^3-u^2 X with u=x_1 x_2>1. The fixed-curve contradiction does not follow.",
+      "status": "proof_gap_identified",
+      "scope": "Solovyov AX-136694 lines 203-205 / Theorem 4",
+      "evidence": "direct symbolic identity: with X=z^2, Y=z(x_2^2-x_1^2)/2 and x_1^2+x_2^2=2z^2, one gets Y^2=X^3-(x_1x_2)^2 X",
+      "depends_on": [],
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "gaps": [
+        "A different argument might still exclude the branch; this only invalidates the stated E_1 reduction."
+      ],
+      "source_ids": [
+        "SRC-SOLOVYOV-DIVISOR"
+      ]
+    },
+    {
+      "id": "M-01",
+      "statement": "The master-tuple gcd split gives gcd(W1 U2,U1 V2)=g d and gcd(V1 U2,U1 V2)=g e, with pairwise-coprime g,d,e.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard primitive opposite-parity Euclid parameter pairs",
+      "evidence": "elementary gcd/valuation proof; 10,000-case regression reported",
+      "source_files": [
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "Recheck parameter hypotheses when importing to any variant parametrization."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
+      ]
+    },
+    {
+      "id": "M-02",
+      "statement": "If both master and space-diagonal square conditions hold, the three crossed primitive Pythagorean triples in the E1 bridge exist.",
+      "status": "hand_proof_in_scope",
+      "scope": "master tuple satisfying both square conditions",
+      "evidence": "exact algebraic reformulation",
+      "source_files": [
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "depends_on": [
+        "M-01"
+      ],
+      "gaps": [
+        "No contradiction extracted."
+      ],
+      "source_ids": [
+        "SRC-PES-E1"
+      ]
+    },
+    {
+      "id": "M-03",
+      "statement": "The master square condition forces |v2(Y)-v2(Z)|>=2 and at least one even edge divisible by 16.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard master tuple",
+      "evidence": "primitive Pythagorean parity argument",
+      "source_files": [
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "depends_on": [
+        "M-01"
+      ],
+      "gaps": [
+        "Necessary local restriction only."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "M-04",
+      "statement": "The E1 common gcd factors as gcd(W1 U2,U1 V2)=gcd(U1,U2)·gcd(W1,V2), with coprime factors; every prime dividing gcd(W1,V2)=gcd(a²+b²,mn) is 1 mod 4.",
+      "status": "hand_proof_in_scope",
+      "scope": "standard master-tuple parameters with coprime opposite-parity pairs (a,b) and (m,n)",
+      "evidence": "elementary gcd proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md; 1,442,000-case exact regression",
+      "source_files": [
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+        "verify_e1_gcd_factor_split.py"
+      ],
+      "gaps": [
+        "This refines the normalization gcd but does not contradict E1 or prove ξ²+η² nonsquare.",
+        "Need combine the cross-factor c with the four signed gcd factors and product-only support split."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-PES-FIBERS"
+      ]
+    },
+    {
+      "id": "M-05",
+      "statement": "For a physical cuboid, 5 divides the space diagonal iff at least one of the three gcds between an edge and its opposite face diagonal is divisible by 5; equivalently, if 5 does not divide the space diagonal, all three E1 cross-gcds are 5-adic units.",
+      "status": "hand_proof_in_scope",
+      "scope": "three physical edge/opposite-face-diagonal pairs of a perfect cuboid",
+      "evidence": "elementary modulo-5 proof in MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+      "source_files": [
+        "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
+      ],
+      "gaps": [
+        "This is a support-location lemma, not an E1 exclusion; combine with Plick's modulo-125 distribution and the p^2q cases p=5 or q=5."
+      ],
+      "source_ids": [
+        "SRC-PLICK",
+        "SRC-YACHI",
+        "SRC-PES-E1"
+      ]
+    },
+    {
       "id": "M-06",
       "statement": "For a primitive Euler brick, the three opposite-edge/face-diagonal gcds q_A=gcd(A,G), q_B=gcd(B,F), q_C=gcd(C,E) are pairwise coprime and every prime dividing them is 1 mod 4. In a Peschmann master tuple q_A divides g while q_B and q_C are coprime to g; the three polynomial E1 normalization gcds are gq_A, gq_B, gq_C and have pairwise gcd exactly g. For a perfect cuboid q_A q_B q_C divides D.",
       "status": "hand_proof_in_scope",
@@ -799,42 +712,6 @@
         "SRC-YACHI",
         "SRC-SOLOVYOV-DIVISOR",
         "SRC-PES-FIBERS"
-      ]
-    },
-    {
-      "id": "L-13",
-      "statement": "Solovyov's AX-136694 proof that Z=f1^2 f2^2+f1^2 f3^2-f2^2 f3^2 is always negative uses an invalid inequality: it asserts f2^2(f2^2-f1^2)>f1^2 f2^2, equivalent to f2^2>2f1^2, while its own bound gives f2^2<2f1^2. The claimed single-positive-root formula is not established as written.",
-      "status": "proof_gap_identified",
-      "scope": "Solovyov AX-136694 lines 157-164",
-      "evidence": "direct algebra audit; (81,99,121) gives an ordered odd triple with square radicand and Z=16867521>0",
-      "depends_on": [],
-      "source_files": [
-        "LITERATURE_SWEEP_2026-12-09.md",
-        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
-      ],
-      "gaps": [
-        "The gap invalidates the stated sign argument; an additional argument from the full cuboid equation might conceivably recover a sign restriction, but the manuscript does not provide it."
-      ],
-      "source_ids": [
-        "SRC-SOLOVYOV-DIVISOR"
-      ]
-    },
-    {
-      "id": "L-14",
-      "statement": "Solovyov's claimed reduction of the complete-splitting branch to E_1: Y^2=X^3-X is algebraically incorrect: the displayed substitution gives E_u: Y^2=X^3-u^2 X with u=x_1 x_2>1. The fixed-curve contradiction does not follow.",
-      "status": "proof_gap_identified",
-      "scope": "Solovyov AX-136694 lines 203-205 / Theorem 4",
-      "evidence": "direct symbolic identity: with X=z^2, Y=z(x_2^2-x_1^2)/2 and x_1^2+x_2^2=2z^2, one gets Y^2=X^3-(x_1x_2)^2 X",
-      "depends_on": [],
-      "source_files": [
-        "LITERATURE_SWEEP_2026-12-09.md",
-        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
-      ],
-      "gaps": [
-        "A different argument might still exclude the branch; this only invalidates the stated E_1 reduction."
-      ],
-      "source_ids": [
-        "SRC-SOLOVYOV-DIVISOR"
       ]
     },
     {
@@ -953,11 +830,10 @@
       "scope": "all hypothetical positive rational perfect cuboids",
       "evidence": "Hand proof from the three derived primitive Pythagorean triangles: the leg gcd product K_A*K_B*K_C is a square, and exactly one of the second and third numerator legs is even after primitive normalization, contributing exactly one factor 2. Literature comparison found no statement of this square-class identity in the inspected Asiryan, yachi, Peschmann, or Stoll-Testa sources.",
       "depends_on": [
+        "M-03",
         "M-06",
         "M-09",
-        "M-12",
-        "G-07",
-        "G-09"
+        "M-12"
       ],
       "source_files": [
         "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
@@ -967,8 +843,8 @@
       "gaps": [
         "The identity is a necessary structural condition, not a cuboid exclusion.",
         "Novelty is supported relative to the inspected corpus, not asserted as absolute priority.",
-        "The all-three-odd T-target branch still requires the physical product (EF+AD+BC)(EG+BD+AC)(FG+CD+AB) to be twice a square, equivalently the product of three Euclid factors m_i(m_i+n_i) to be square; cross-triangle gcds are unknown.",
-        "Other parity branches and rank three remain open."
+        "The all-three-odd T-target branch still requires the physical product (EF+AD+BC)(EG+BD+AC)(FG+CD+AB) to be twice a square; its equivalent hyperbola/Euclid forms are not independent extra conditions.",
+        "Other parity branches and generated rank-three configurations remain open."
       ],
       "source_ids": [
         "SRC-ASI-FINITE",
@@ -1004,6 +880,175 @@
         "SRC-PLICK",
         "SRC-AMRAL-B46",
         "SRC-PES-E1"
+      ]
+    },
+    {
+      "id": "M-15",
+      "statement": "In the all-three-odd T-target Kummer branch, the remaining condition product(1-t_i) square is equivalent to P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2(ABC Z)^2, where Z^2=1+product_i((1+t_i)/(1-t_i)); hence ABC Z is an integer. For primitive Euclid parameters of the three derived triangles, product_i m_i(m_i+n_i)=(ABC Z/(2K_0))^2 with K_0=uveq_Aq_Bq_C, so 2K_0 divides ABC Z.",
+      "status": "hand_proof_in_scope",
+      "scope": "hypothetical primitive cuboid; all-three-odd rank-two Kummer T-target only",
+      "evidence": "Exact half-angle identity on each derived right triangle, the existing hyperbola parametrization of the all-odd T branch, the exact leg-gcd product K_A K_B K_C=K_0^2, and primitive Euclid parametrization.",
+      "depends_on": [
+        "M-12",
+        "M-13",
+        "K-02"
+      ],
+      "source_files": [
+        "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
+        "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
+        "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md"
+      ],
+      "gaps": [
+        "This is an equivalent arithmetic presentation of the existing product(1-t_i)-square Kummer condition, not an independent obstruction.",
+        "No contradiction is obtained; the cross-triangle gcd pattern of the six Euclid factors remains unknown.",
+        "The result does not cover other parity branches or generated rank three."
+      ],
+      "source_ids": [
+        "SRC-ASI-FINITE",
+        "SRC-ASI-RANK",
+        "SRC-YACHI"
+      ]
+    },
+    {
+      "id": "P-01",
+      "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only normal form",
+      "evidence": "written prime-adic derivation plus bounded exact audit",
+      "source_files": [
+        "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
+        "product_only_m1_valuation_audit.py"
+      ],
+      "gaps": [
+        "No branch elimination."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "P-02",
+      "statement": "Corrected support split gives gcd(h,s)=h1 and gcd(s,m)=h1, with corrected h1,h0,s0 normalization.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only normal form",
+      "evidence": "written valuation proof and local regression",
+      "source_files": [
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "product_only_support_split_local_regression.py"
+      ],
+      "gaps": [
+        "Does not imply h1=1 or gcd(s,m)=1."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "P-03",
+      "statement": "The earlier inference that all three R-factors are p-adic units at a one-coordinate prime is false.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only candidate family",
+      "evidence": "explicit witness (355,331,325), p=13",
+      "source_files": [
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
+      ],
+      "gaps": [],
+      "source_ids": []
+    },
+    {
+      "id": "S-01",
+      "statement": "Sharipov's first and second polynomial irreducibility conjectures have substantial proofs; the third retains 22 of 76 patterns.",
+      "status": "external_theorem_reported",
+      "scope": "three separate polynomial formulations",
+      "evidence": "Lean formalization and Asiryan preprint",
+      "source_files": [
+        "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "Third polynomial PCP-compatible patterns not eliminated."
+      ],
+      "source_ids": [
+        "SRC-ASI-POLY1",
+        "SRC-ASI-POLY2",
+        "SRC-ASI-POLY3"
+      ]
+    },
+    {
+      "id": "S-02",
+      "statement": "A fixed finite set of prime root tests cannot rule out all rational roots of the third polynomial.",
+      "status": "hand_proof_in_scope",
+      "scope": "fixed finite-prime sieve method",
+      "evidence": "exact algebraic construction",
+      "source_files": [
+        "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md"
+      ],
+      "gaps": [
+        "Does not rule out adaptive/infinite/local-global methods."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "V-01",
+      "statement": "The constructed K3-related double-cover resolution is of general type.",
+      "status": "not_independently_verified",
+      "scope": "specified product-only surface model",
+      "evidence": "divisor calculations plus SymPy regression",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
+        "verify_vojta_k3_double_cover.py"
+      ],
+      "gaps": [
+        "Needs independent algebraic-geometry review."
+      ],
+      "source_ids": [
+        "SRC-ST"
+      ]
+    },
+    {
+      "id": "V-02",
+      "statement": "Assuming Vojta, rational points on that general-type surface are not Zariski dense.",
+      "status": "conditional",
+      "scope": "specified smooth projective resolution",
+      "evidence": "Vojta non-density implication",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+      ],
+      "depends_on": [
+        "V-01"
+      ],
+      "gaps": [
+        "Exceptional curves/points not classified; no effective height bound."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "V-03",
+      "statement": "Only rational base curves with 0,2,4 odd branch intersections or elliptic base curves with 0 odd intersections can lift to genus <=1.",
+      "status": "hand_proof_in_scope",
+      "scope": "specified double cover and connected lifts",
+      "evidence": "Riemann-Hurwitz",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+      ],
+      "depends_on": [
+        "V-01"
+      ],
+      "gaps": [
+        "All such curves on base remain to be classified."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "X-01",
+      "statement": "Sato's future-dated manuscript proves a complete genus<=1 curve classification.",
+      "status": "not_independently_verified",
+      "scope": "original cuboid surface",
+      "evidence": "Hexagon-hosted manuscript, date 2026-12-10",
+      "source_files": [
+        "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md"
+      ],
+      "gaps": [
+        "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
+      ],
+      "source_ids": [
+        "SRC-SATO"
       ]
     }
   ]
