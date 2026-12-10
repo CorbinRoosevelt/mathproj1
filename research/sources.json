@@ -436,6 +436,96 @@
       "type": "unreviewed_research_package",
       "status": "five_adic_triple_selection_prior_art_lean_uncompiled",
       "notes": "The visible package listing and indexed paper extract were inspected. Its perfect-cuboid section gives the same exhaustive two-case 5-selection: if at least two edges are 5-divisible, their common face diagonal is; if exactly one edge is, the opposite face diagonal and space diagonal are. This is prior art for selecting one of the six 5-divisible Pythagorean triples, not for the E1-normalization valuation signature in M-13. The package labels itself 'says it is not a proof'; Lean is uncompiled and the site says packages have not been rerun. Treat as a grey-literature lead, not kernel-verified evidence."
+    },
+    {
+      "id": "SRC-BREBNER-K",
+      "author": "Andrew Bremner",
+      "title": "On perfect K-rational cuboids",
+      "identifier": "Bull. Aust. Math. Soc. 97 (2018), 26–32; DOI:10.1017/S0004972717000697",
+      "url": "https://doi.org/10.1017/S0004972717000697",
+      "type": "peer_reviewed_article",
+      "status": "number_field_existence_theorem",
+      "notes": "Constructs perfect K-rational cuboids over infinitely many cubic fields and over some number field of every degree n>=2. Does not settle the rational-Q problem; useful for understanding field-of-definition dependence and Riemann–Roch constructions."
+    },
+    {
+      "id": "SRC-DEGREY-GIBBS-HELM",
+      "author": "Aubrey de Grey; Philip Gibbs; Louie Helm",
+      "title": "Novel required properties of, and efficient algorithms to seek, perfect cuboids",
+      "identifier": "arXiv:2401.06784; Geombinatorics Quarterly 33(3) (2024), 107",
+      "url": "https://arxiv.org/abs/2401.06784",
+      "type": "computational_article_and_preprint",
+      "status": "search_algorithm_and_aspect_ratio_constraints",
+      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof."
+    },
+    {
+      "id": "SRC-LEECH-1977",
+      "author": "John Leech",
+      "title": "The Rational Cuboid Revisited",
+      "identifier": "American Mathematical Monthly 84 (1977), 518–533; DOI:10.1080/00029890.1977.11994405",
+      "url": "https://doi.org/10.1080/00029890.1977.11994405",
+      "type": "peer_reviewed_article",
+      "status": "classical_foundational_reference",
+      "notes": "Foundational systematic treatment of rational/integer cuboids and divisibility constraints; erratum in American Mathematical Monthly 85 (1978), 472. Revisit exact hypotheses and erratum before importing individual lemmas."
+    },
+    {
+      "id": "SRC-BREBNER-1988",
+      "author": "Andrew Bremner",
+      "title": "The rational cuboid and a quartic surface",
+      "identifier": "Rocky Mountain Journal of Mathematics 18(1) (1988), 105–121",
+      "url": "https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-18/issue-1",
+      "type": "peer_reviewed_article",
+      "status": "surface_geometry_prior_art",
+      "notes": "Classical quartic-surface approach to the rational cuboid problem, cited in Top–Yui (2008). Relevant antecedent to later K3 and surface methods; exact article text should be consulted before using detailed claims."
+    },
+    {
+      "id": "SRC-TOP-YUI-2008",
+      "author": "Jaap Top; Noriko Yui",
+      "title": "Congruent number problems and their variants",
+      "identifier": "MSRI Publications 44 (2008), 613–640; DOI:10.1017/9781139049801.020",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "survey",
+      "status": "core_historical_and_geometric_survey",
+      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, general-type result of van Luijk, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source."
+    },
+    {
+      "id": "SRC-NARUMIYA-SHIGA",
+      "author": "Noboru Narumiya; Hiroshi Shiga",
+      "title": "On certain rational cuboid problems",
+      "identifier": "Nihonkai Mathematical Journal 12(1) (2001), 75–88",
+      "url": "https://www.jstage.jst.go.jp/article/nmj/12/1/12_1_75/_article",
+      "type": "peer_reviewed_article",
+      "status": "semi_perfect_cuboid_and_k3_prior_art",
+      "notes": "Studies semi-perfect rational cuboid problems via algebraic surfaces; cited by Top–Yui and related to Beukers–van Geemen and van Luijk K3/Kummer methods. Not a direct solution of the full perfect-cuboid problem."
+    },
+    {
+      "id": "SRC-COLMAN-1988",
+      "author": "Robert Colman",
+      "title": "[Rational cuboid-related article cited by Top–Yui]",
+      "identifier": "Nihonkai Mathematical Journal (1988), bibliographic details to verify",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "historical_reference_lead",
+      "status": "bibliographic_lead_unverified",
+      "notes": "Top–Yui §6/§7 cites Colman (1988) among work on semi-perfect rational cuboids. The exact title, journal metadata, and full text have not yet been independently verified; retained as a bibliography-mining lead, not a usable theorem citation."
+    },
+    {
+      "id": "SRC-TOU-2025",
+      "author": "Erik R. Tou",
+      "title": "Parameterizations for Rational Cuboids and Pyramids",
+      "identifier": "Mathematics Magazine; DOI:10.1080/0025570X.2025.2540251",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "peer_reviewed_article",
+      "status": "parameterization_survey_and_elliptic_synthesis",
+      "notes": "Surveys early rational-cuboid parameterizations beginning with Saunderson (1740), synthesizes them with a modern elliptic-curve approach, and extends the framework to Euler pyramids. Useful for identifying equivalences among parametrizations and avoiding rediscovery."
+    },
+    {
+      "id": "SRC-HALCKE-SAUNDERSON",
+      "author": "Johann Halcke; Nicholas Saunderson",
+      "title": "Historical constructions of Euler bricks and rational cuboids",
+      "identifier": "Halcke (1719); Saunderson (1740), as discussed in Tou (2025) and yachi/lean-playground",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "historical_primary_source_lead",
+      "status": "historical_prior_art",
+      "notes": "Early sources for Euler-brick and rational-cuboid parameterizations. Modern sources attribute an early brick construction to Halcke and the first rational-cuboid parametrization to Saunderson (1740). Original texts should be consulted for precise attribution and formula conventions."
     }
   ]
 }
