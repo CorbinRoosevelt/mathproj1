@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Exact census of the cross-gcd trident for primitive Euler bricks.
+
+Enumerates every primitive Euler brick with odd edge A <= MAX_ODD_EDGE.
+There is no bound on the even edges: all Pythagorean triples with odd leg A
+are generated from the factorization A = d (m^2 - n^2).
+"""
+from math import gcd, isqrt
+
+MAX_ODD_EDGE = 100_000
+
+
+def divisors(n):
+    out = []
+    for d in range(1, isqrt(n) + 1):
+        if n % d == 0:
+            out.append(d)
+            if d * d != n:
+                out.append(n // d)
+    return sorted(out)
+
+
+def triples_on_odd_leg(A):
+    """Return all (even_leg, hypotenuse) pairs for right triangles on odd leg A."""
+    out = set()
+    for scale in divisors(A):
+        odd_primitive_leg = A // scale
+        # m^2 - n^2 = (m-n)(m+n) = odd_primitive_leg.
+        for r in divisors(odd_primitive_leg):
+            s = odd_primitive_leg // r
+            if r >= s:
+                continue
+            m, n = (r + s) // 2, (s - r) // 2
+            if m <= n or gcd(m, n) != 1:
+                continue
+            even_leg = scale * 2 * m * n
+            hypotenuse = scale * (m * m + n * n)
+            out.add((even_leg, hypotenuse))
+    return sorted(out)
+
+
+def prime_factors(n):
+    """Distinct prime factors, by exact trial division."""
+    factors = set()
+    d = 2
+    while d * d <= n:
+        if n % d == 0:
+            factors.add(d)
+            while n % d == 0:
+                n //= d
+        d += 1 if d == 2 else 2
+    if n > 1:
+        factors.add(n)
+    return factors
+
+
+def enumerate_primitive_euler_bricks(max_odd_edge):
+    bricks = set()
+    for A in range(3, max_odd_edge + 1, 2):
+        choices = triples_on_odd_leg(A)
+        for i, (B, E) in enumerate(choices):
+            for C, F in choices[i + 1:]:
+                if B == C or gcd(A, gcd(B, C)) != 1:
+                    continue
+                G2 = B * B + C * C
+                G = isqrt(G2)
+                if G * G != G2:
+                    continue
+                if B < C:
+                    bricks.add((A, B, C, E, F, G))
+                else:
+                    bricks.add((A, C, B, F, E, G))
+    return sorted(bricks)
+
+
+def main():
+    bricks = enumerate_primitive_euler_bricks(MAX_ODD_EDGE)
+    qx_nontrivial = qy_nontrivial = qz_nontrivial = 0
+    any_nontrivial = 0
+    max_q = 1
+    examples = {}
+
+    for A, B, C, E, F, G in bricks:
+        # The three opposite-edge/face-diagonal cross-gcds.
+        qx = gcd(A, G)
+        qy = gcd(B, F)
+        qz = gcd(C, E)
+
+        # Peschmann's master-tuple edge gcds:
+        # u = gcd(A,C), v = gcd(A,B), A = g*u*v.
+        u, v = gcd(A, C), gcd(A, B)
+        assert gcd(u, v) == 1
+        assert A % (u * v) == 0
+        g = A // (u * v)
+
+        # Exact trident assertions.
+        assert gcd(qx, qy) == gcd(qx, qz) == gcd(qy, qz) == 1
+        assert g % qx == 0
+        assert gcd(g, qy) == gcd(g, qz) == 1
+        for p in prime_factors(qx) | prime_factors(qy) | prime_factors(qz):
+            assert p % 4 == 1
+
+        # Product-only complementary-divisor identities for the two known faces.
+        x, y = E - B, F - C
+        assert A * A % x == 0 and A * A % y == 0
+        assert gcd(x, (A * A) // x) == v
+        assert gcd(y, (A * A) // y) == u
+
+        qx_nontrivial += qx > 1
+        qy_nontrivial += qy > 1
+        qz_nontrivial += qz > 1
+        any_nontrivial += max(qx, qy, qz) > 1
+        max_q = max(max_q, qx, qy, qz)
+
+        for name, q in (("qX", qx), ("qY", qy), ("qZ", qz)):
+            if q > 1 and name not in examples:
+                examples[name] = (A, B, C, q, g)
+
+    print(f"primitive Euler bricks enumerated: {len(bricks)}")
+    print(f"odd edge bound: A <= {MAX_ODD_EDGE}; even edges unbounded")
+    print(f"nontrivial qX/qY/qZ: {qx_nontrivial}/{qy_nontrivial}/{qz_nontrivial}")
+    print(f"bricks with at least one nontrivial q: {any_nontrivial}")
+    print(f"largest q observed: {max_q}")
+    print("first examples by orientation:")
+    for name in ("qX", "qY", "qZ"):
+        print(f"  {name}: {examples.get(name)}")
+    print("PASS: pairwise coprimality, prime classes, qX|g, qY,qZ coprime to g,")
+    print("      and the two product-only complementary-gcd identities.")
+
+
+if __name__ == "__main__":
+    main()
