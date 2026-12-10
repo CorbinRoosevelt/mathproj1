@@ -1422,7 +1422,7 @@ m=h_1h_0r^2,\quad \kappa=h_1h_0k,\quad
 S=(r^2-k)h_1^2s_0^2,\quad
 h_0^2(r^2+k)=s_0^2Q.
 \]
-Thus \(t=(r^2+k)/s_0^2\) is an integer and \(Q=th_0^2\), with \(\gcd(t,m)=1\). Do **not** infer \(\gcd(s_0,m)=1\); the one-coordinate equal-valuation case can leave extra p-adic valuation in \(s_0\).
+Thus \(t=(r^2+k)/s_0^2\) is an integer and \(Q=th_0^2\), with \(\gcd(t,m)=1\). Do **not** infer \(\gcd(s_0,m)=1\); at a one-coordinate prime with (a=v_p(m)), (b=v_p(kappa)), one has (v_p(s_0)=0) if (b\ne a), while for (b=a), (v_p(s_0)=\tfrac12v_p(r^2+k)), which can be positive.
 
 The correct pairwise-gcd and LCM identities are
 \[
