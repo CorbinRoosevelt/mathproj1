@@ -717,6 +717,38 @@
       "source_ids": [
         "SRC-PLICK"
       ]
+    },
+    {
+      "id": "L-11",
+      "statement": "Ando's claimed local obstruction 15|Q is not proved by the stated mod-3/mod-5 argument: a root of f modulo 5 is incorrectly treated as an exact rational root/degenerate point.",
+      "status": "proof_gap_identified",
+      "scope": "Theorem C in Daiki Ando's PROOF_FINAL.md",
+      "evidence": "direct audit of §§6.1–6.3; f(u)≡0 mod5 only implies positive 5-adic valuation, not f(u)=0",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "A corrected valuation argument might still establish some 3- or 5-adic restriction, but none is supplied by this proof."
+      ],
+      "source_ids": [
+        "SRC-ANDO-CHABAUTY"
+      ]
+    },
+    {
+      "id": "L-12",
+      "statement": "Ando's generic-rank/no-sections claim is unsupported: finite rank-zero specializations cannot prove generic rank zero under Silverman's specialization theorem, and the manuscript contradicts itself on this point.",
+      "status": "proof_gap_identified",
+      "scope": "Propositions 4.1–4.2 and Theorem B in Daiki Ando's PROOF_FINAL.md",
+      "evidence": "direct audit of §§4.1–4.2 and §16; §4.2 explicitly states the specialization direction but the summary table still labels generic rank zero proven",
+      "source_files": [
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "The separate finite range r=2,...,500 may stand if individual Selmer/Chabauty certificates are correct; not independently reproduced."
+      ],
+      "source_ids": [
+        "SRC-ANDO-CHABAUTY"
+      ]
     }
   ]
 }
