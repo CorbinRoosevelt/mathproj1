@@ -12,7 +12,7 @@ This repository is a research database, not a single linear proof. Its notes con
 [Repository architecture and preservation protocol](RESEARCH_ARCHITECTURE.md) — stable map of mathematical objects, cross-cutting interfaces, evidence labels, and data-preservation rules.
 [Literature supplement: congruent characters and rational cuboids](LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md) — Paulsen–West, Tou, MacLeod, Sawyer–Reiter, Sokolowsky et al., and strict model-scope comparisons.
 
-[Beauville / X(8) / Gaussian character literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md) — primary sources read, modular quotient and twist classes matched to the six-atom matrix, and the Sato curve-count discrepancy corrected.
+[Beauville / X(8) / Gaussian character literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md) — primary sources read, modular quotient and twist classes matched to the six-atom matrix, Picard modular subgroup tower crosslinked to the full automorphism group, and Sato curve counts reconciled.
 
 [Deep modular/Picard/K3 literature crosswalk](DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md) — new primary-source connections to level-8 modular curves, Picard/Galois structure, K3 quotients, low-genus curve bounds, and congruent-number surfaces.
 
