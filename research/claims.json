@@ -1376,6 +1376,37 @@
           "The three O2 rows refer to mutually exclusive atom-support strata, not simultaneous same-prime torsion signs."
         ]
       }
+    },
+    {
+      "id": "M-89",
+      "statement": "On the smooth genus-five curve y_i^2=tau^2+d_i^2 with distinct nonzero d_i^2, the six half-Kummer functions L_i=tau+y_i and S_ij=y_i+y_j have divisors supported at the eight rational infinity points P_epsilon, with orders ord(L_i)=-epsilon_i and ord(S_ij)=-epsilon_i epsilon_j. Their divisor coefficient vectors are the six weight-one and weight-two characters of G=(Z/2)^3, forming six columns of the 8x8 Hadamard character table. The omitted weight-three character is the triple-product genus-two quotient, whose Jacobian supplies the two remaining elliptic factors in the five-factor decomposition.",
+      "status": "hand_proof_in_scope",
+      "scope": "Smooth genus-five master-fiber curve with pairwise distinct nonzero U^2,V^2,W^2; exact divisor and character decomposition.",
+      "evidence": "Local expansions at each of the eight infinity points; exact character table; exhaustive orthogonality audit of the 8x8 Hadamard matrix and second-K4 edge labels.",
+      "source_files": [
+        "GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md",
+        "genus_five_infinity_character_matrix_audit.py",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md"
+      ],
+      "gaps": [
+        "The six displayed divisors are principal; the divisor table alone gives no new Selmer or local arithmetic restriction.",
+        "No identification of the Kummer squareclass inputs with Gaussian orientation characters is proved.",
+        "The two elliptic factors in the triple-character genus-two quotient are imported geometry; this does not reconstruct Cipollini's full-five descent algorithm.",
+        "No unrestricted perfect-cuboid obstruction follows.",
+        "External novelty search for the explicit divisor table is not exhaustive."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_explicit_divisor_character_crosswalk_external_priority_unchecked",
+        "prior_art": "The genus-five curve, its G=(Z/2)^3 deck group, explicit elliptic halves, and five-factor Jacobian decomposition are imported. The sign-character table is standard finite-group Fourier analysis. This claim derives the divisor orders of the six Kummer half-functions at the eight infinity points and matches the six-sum K4 edges to six of the seven nontrivial characters.",
+        "connection": "The six half-Kummer linear forms correspond to weight-one and weight-two characters; the unique missing weight-three character is the triple-product genus-two quotient, whose Jacobian splits into the final two elliptic factors.",
+        "confidence": "high",
+        "caveats": [
+          "The divisor vectors are principal divisors, not nontrivial divisor classes.",
+          "The matrix organizes the geometry but is not a descent obstruction."
+        ]
+      }
     }
   ],
   "consolidation": {
