@@ -260,3 +260,8 @@ The q_A branch at p=5 has now been tested against all four coupled Pythagorean e
 ## Master-tuple 5-adic sign involution (M-37; 2026-12-10)
 
 The M-36 q_A local sign ambiguity persists after passing to standard Euclid master parameters and imposing both square conditions. With x=a/b, x↦−1/x preserves U_1/V_1 and reverses W_1/V_1; the master norm M and E1 norm f_1 depend on these orientation factors only through squares. Thus rho_1 and v_5(t_1) reverse while the local physical ratios and square conditions remain fixed. This is a Q_5-local statement, not a positive coprime integer lift. Exact integer gcd normalization and Peschmann's global E1 blocker data remain untested as possible discriminants. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
+
+
+## Signed q_A channel and E1 blocker test (M-38; 2026-12-10)
+
+The q_A torsion sign is exactly the character of the signed gcd channel carrying p: d_{++},d_{--} give +1; d_{+-},d_{-+} give −1. The perfect-cuboid product-only gcd lemma excludes d_{--} but leaves both signs. Two positive integer Master-Hits exhibit opposite signs with q_A=5 and the same E1 valuation signature (2,1,1); both also satisfy the observed exponent-one blocker condition against the full 29-entry canonical list. Their f_1 values are nonsquares, so this does not lift to a perfect cuboid or address the additional f_1-square condition. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
