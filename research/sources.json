@@ -489,13 +489,13 @@
     },
     {
       "id": "SRC-COLMAN-1988",
-      "author": "Robert Colman",
-      "title": "[Rational cuboid-related article cited by Top–Yui]",
-      "identifier": "Nihonkai Mathematical Journal (1988), bibliographic details to verify",
+      "author": "W. J. A. Colman",
+      "title": "On certain semiperfect cuboids",
+      "identifier": "Fibonacci Quarterly 26(1) (1988), 54–57",
       "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
-      "type": "historical_reference_lead",
-      "status": "bibliographic_lead_unverified",
-      "notes": "Top–Yui §6/§7 cites Colman (1988) among work on semi-perfect rational cuboids. The exact title, journal metadata, and full text have not yet been independently verified; retained as a bibliography-mining lead, not a usable theorem citation."
+      "type": "peer_reviewed_article",
+      "status": "semi_perfect_cuboid_prior_art",
+      "notes": "Bibliographic details verified in Top–Yui (2008), p. 637. Concerns semi-perfect cuboids, not the full perfect-cuboid problem; useful for rational parametrizations and nearby surfaces."
     },
     {
       "id": "SRC-HALCKE-SAUNDERSON",
@@ -506,6 +506,26 @@
       "type": "historical_primary_source_lead",
       "status": "historical_prior_art",
       "notes": "Early sources for Euler-brick and rational-cuboid parameterizations. Modern sources attribute an early brick construction to Halcke and the first rational-cuboid parametrization to Saunderson (1740). Original texts should be consulted for precise attribution and formula conventions."
+    },
+    {
+      "id": "SRC-BEUKERS-VANGEEMEN",
+      "author": "Frits Beukers; Bert van Geemen",
+      "title": "Rational cuboids",
+      "identifier": "Utrecht preprint (1995), cited by Top–Yui (2008)",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "unpublished_preprint_reference",
+      "status": "historical_surface_method_lead",
+      "notes": "Unpublished preprint cited by Top–Yui for semi-perfect rational cuboid/K3 methods. Not independently located as a standalone public text in this sweep; follow references through Top–Yui and van Luijk. Do not cite detailed results without obtaining the manuscript."
+    },
+    {
+      "id": "SRC-VANLUIJK-2000",
+      "author": "Ronald van Luijk",
+      "title": "On perfect cuboids",
+      "identifier": "Doctoraalscriptie, Universiteit Utrecht (2000)",
+      "url": "https://www.math.leidenuniv.nl/reports/2001-12.shtml",
+      "type": "thesis",
+      "status": "surface_general_type_and_semi_perfect_geometry",
+      "notes": "Top–Yui reports that the perfect-cuboid surface is of general type and cites this thesis for semi-perfect cuboid geometry and rational-point/K3 methods. Important bridge to modern Stoll–Testa surface work; obtain and inspect thesis before importing detailed arguments."
     }
   ]
 }
