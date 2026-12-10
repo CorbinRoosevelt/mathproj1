@@ -846,6 +846,26 @@
       "type": "peer_reviewed_article",
       "status": "bounded_smallest_edge_exclusion",
       "notes": "Earlier companion to Korec's 1984 sequel; small-cuboid exclusion. Top–Yui summarizes the later bound as shortest side ≤10^6. Confirm exact scope and any corrections against original paper before quoting."
+    },
+    {
+      "id": "SRC-AMRAL-PITC-CATALOG",
+      "author": "AMRAL / EveMissLab",
+      "title": "Perfect Cuboid × PITC research-package catalogue (R01–R53 and related package index)",
+      "identifier": "Public research-package catalogue, November 2026; 54 package entries",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/",
+      "type": "research_package_catalogue",
+      "status": "uncompiled_candidate_archive",
+      "notes": "Catalogues modular obstructions, Gaussian/Euclid source certificates, gcd-stratified coverage, and Lean candidates. The catalogue explicitly says several Lean candidates were not compiled/kernel-passed; some package files are byte-for-byte duplicates. Useful as a source-discovery and finite-certificate archive, not a verified proof. Inspect each package's exact status and evidence before importing any theorem."
+    },
+    {
+      "id": "SRC-REED-CLAIMED-PROOF",
+      "author": "Jonathan Reed (attributed on Zenodo/Hexagon listing)",
+      "title": "Proof of the Non-existence of Perfect Cuboids via Mordell–Weil Rank Exhaustion and Minimal Polynomial Irreducibility of the Perfect Cuboid Surface",
+      "identifier": "Zenodo DOI:10.5281/zenodo.18948631; Hexagon listing 2610.00137; 2026",
+      "url": "https://doi.org/10.5281/zenodo.18948631",
+      "type": "unverified_claimed_proof_and_code",
+      "status": "not_accepted_as_proof_unreviewed",
+      "notes": "Public repository and manuscript claim a formal nonexistence proof. The surfaced repository description does not provide a credible independently checked derivation of the global rank/minimal-polynomial claims; numerical 'rank zero' inference from nonzero residues is not a rank proof. Treat as an unverified claimed proof, not established literature. Any further audit must inspect the exact Lean axioms, theorem dependencies, and code; no claim from this item is imported into the project's theorem ledger."
     }
   ]
 }
