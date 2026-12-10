@@ -209,3 +209,8 @@ The earlier CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md already p
 p\mid q_Aq_Bq_C,\ p\text{ odd}\quad\Longrightarrow\quad p\equiv1\pmod4.
 \]
 Thus the full diagonal-atom trident is supported on primes split in \(\mathbb Z[i]\), even though only q_A is assigned to one of the two particular Peschmann gcd channels G_±. Splitting in \(\mathbb Z[i]\) is therefore strictly weaker than membership in G_+G_-: q_B/q_C primes split but lie in neither channel.
+
+
+## M-50 six-triangle network crosslink
+
+M-50 shows that q_A,q_B,q_C normalize the three body-diagonal Gaussian representations of the same E1 norm, while u,v,e normalize the three face triangles. The q_B body-triangle representation is the missing companion in the earlier display. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
