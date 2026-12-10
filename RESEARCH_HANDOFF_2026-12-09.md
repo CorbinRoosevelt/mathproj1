@@ -1457,7 +1457,7 @@ with the corrected one-coordinate valuation table proves
 \[
 h_1=h_{1,x}h_{1,y}h_{1,z},\quad
 h_{1,x}=\gcd(h_1,v),\quad
-h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid g,
+h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid d_{++},
 \]
 with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only primes \(v_p(h_1)=v_p(u)\); at z-only primes \(v_p(h_1)\le v_p(g)\). Consequently
 \[
