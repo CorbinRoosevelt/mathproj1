@@ -120,3 +120,7 @@ Related:
 - CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md — physical atom/master/E1/Kummer crosswalk.
 - MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md — binary atom reconstruction.
 - K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md — physical atom cut/cycle spaces.
+
+## External 2-adic comparison and boundary
+
+The AMRAL (g=p^2q) common-hypotenuse analysis gives a separate 2-adic valuation profile for seven Gaussian even-leg states, with exceptional cancellation when the two Gaussian parameter products have matching 2-adic order. This is a useful model for a possible 2-adic companion to M-83, but it is not the same object: M-83 concerns odd (p\mid N), physical gcd-atom support, and six matching-normalized legs; the AMRAL states concern representations of a fixed body-diagonal square and use Gaussian angle labels. The exact translation to (q_A,q_B,q_C) primitive body triangles remains open.
