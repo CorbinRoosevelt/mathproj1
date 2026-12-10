@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "updated": "2026-12-09",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "4de1fd6e2410280395de23c0097b385906e31dcd",
-  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. This index intentionally excludes itself and the knowledge-base JSON registries; see research/repository_index.json for all tracked paths.",
-  "count": 49,
+  "snapshot_commit": "785386ff799f2ac6a2610e7ae7b21bdb6db2c19a",
+  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
+  "count": 48,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,12 +119,6 @@
       "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
       "size_bytes": 2680,
       "kind": "python_source"
-    },
-    {
-      "path": "archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json",
-      "blob_sha": "9028398b20bf3ff11baf56ce24f17ab18888d3bd",
-      "size_bytes": 10963,
-      "kind": "data_or_metadata"
     },
     {
       "path": "certify_lvalues_ball.py",
