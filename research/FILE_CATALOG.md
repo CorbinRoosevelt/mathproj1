@@ -355,3 +355,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Product-diagonal / Gaussian gluing
 - PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md — hand proof that (BC,AD,EF) is a seventh Pythagorean triangle with exact common gcd uvq_Bq_C=uvH; identifies the q_B/q_C E1 residual selector as its primitive hypotenuse/leg slope.
+
+
+## Automatic q_B/q_C E1 residual parity
+- QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md — M-82 component corollary of M-79; proves q_B/q_C residual valuations after removing H are always 0 or twice the excess valuation of D, hence even. Closes the common-content local E1 parity test but not the residual-side selector or global E1.
