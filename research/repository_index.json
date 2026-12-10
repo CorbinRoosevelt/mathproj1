@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "cf9da90ef6ed175d3384bc55854b7f778ad21369",
-  "count": 181,
+  "count": 184,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "9ca31abae1099d3de157c4ee94c8df4bd7bf5ff6",
-      "size_bytes": 13617,
+      "blob_sha": "288c64f44efa4e6e819f1cd630f36d2bd5af9de4",
+      "size_bytes": 13804,
       "category": "structured_data"
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
-      "blob_sha": "999592cdd4e1dce95812ebad3afe6d482259e933",
-      "size_bytes": 6857,
+      "blob_sha": "2b7f4c39507f7791811779bf8dd87050945615a4",
+      "size_bytes": 7019,
       "category": "research_note"
     },
     {
@@ -266,6 +266,18 @@
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "category": "computational_script"
+    },
+    {
+      "path": "full_physical_atom_e1_support_audit.py",
+      "blob_sha": "ef8098545a4e13af76b03c8a1cdb029eb34bc97d",
+      "size_bytes": 4008,
+      "category": "computational_script"
+    },
+    {
+      "path": "FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md",
+      "blob_sha": "110213daaa9d9cc1447d80a4282780508ea69904",
+      "size_bytes": 10918,
+      "category": "research_note"
     },
     {
       "path": "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
@@ -737,8 +749,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "e96cefcbe98942c784b5352e8ffe071d6dd373e4",
-      "size_bytes": 21713,
+      "blob_sha": "8dd936825312c7441355de1e3312ef9fc43fe1e1",
+      "size_bytes": 22261,
       "category": "research_note"
     },
     {
@@ -779,14 +791,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "b1e0b5a41bb3e4721729c362d823c7222ec03e94",
-      "size_bytes": 40950,
+      "blob_sha": "8332d8f80a98a655707c4c5ebc0e8c4c41177c21",
+      "size_bytes": 42316,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "fa351e6efa52bb5c2e12296418c59d753b82769b",
-      "size_bytes": 90934,
+      "blob_sha": "3f5b0cfe592e885d4e5e5db7cdcd21580c9949e5",
+      "size_bytes": 94851,
       "category": "structured_data"
     },
     {
@@ -803,8 +815,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b6bc368a1f4236ca4dc241dd9fce7f75025909c8",
-      "size_bytes": 32034,
+      "blob_sha": "b09fdc09abd27114591032cb2c7e6445be777c25",
+      "size_bytes": 32666,
       "category": "research_note"
     },
     {
@@ -815,8 +827,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "9196bfc5247467b35b9b9cf001181059b1d8b2d0",
-      "size_bytes": 56375,
+      "blob_sha": "f888062759e18886b9f08fe03bbe75c8e99272f7",
+      "size_bytes": 57658,
       "category": "research_note"
     },
     {
@@ -868,6 +880,12 @@
       "category": "research_note"
     },
     {
+      "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+      "blob_sha": "37d0ed91b9a182551e12bd55bb963b257821ac2e",
+      "size_bytes": 7922,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md",
       "blob_sha": "fc65d3428a524229e5d5c996884b5ef3520cba7b",
       "size_bytes": 5490,
@@ -881,8 +899,8 @@
     },
     {
       "path": "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
-      "blob_sha": "8f66bfd9f3858d217c0a59037e851a0fb9e27346",
-      "size_bytes": 10549,
+      "blob_sha": "8ca288ecd753e7adc9f0fd67d974534ce963ce00",
+      "size_bytes": 11175,
       "category": "research_note"
     },
     {
@@ -917,8 +935,8 @@
     },
     {
       "path": "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
-      "blob_sha": "d1810205432c3b73329bfbb3c833a243e553e733",
-      "size_bytes": 7614,
+      "blob_sha": "bd410a71002b4bd41f3a0906b62cca5c9f8d7d88",
+      "size_bytes": 8053,
       "category": "research_note"
     },
     {
