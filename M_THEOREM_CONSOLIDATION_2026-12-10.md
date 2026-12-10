@@ -167,3 +167,8 @@ The diagonal support-to-torsion index theorem (M-78's component M-25) and the E1
 ### M-78/M-79 product-triangle support map
 
 In the all-odd rank-two T branch, M-82 composes the exact torsion-index table with the primitive product triangle (AD/K_A,BC/K_A,EF/K_A), K_A=uvq_Bq_C. Every odd p|N divides exactly one of its two legs: AD/K_A precisely when t_1 is selected, and BC/K_A precisely when t_2 or t_3 is selected. For q_B/q_C support this uses v_p(D)=v_p(q_i), forced by M-25 exact-one torsion and M-82's product-diagonal valuation. The primitive hypotenuse is p-unit. This is a support dictionary within M-76/M-78/M-79, not an additional rank obstruction; see QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+
+## Three-matching normalizer matrix (cross-family organization)
+
+The three derived-triangle gcd normalizers form the complementary four-cycles of the physical K4; their pairwise gcds recover the three perfect matchings. At F2 level their rows are \(b+c,a+c,a+b\), so they add no rank to M-77. The first normalizer \(K_A=uvq_Bq_C=uvH\) is the one used in M-82's E1 residual-parity theorem; the cyclic normalizers \(K_B,K_C\) are not thereby covered by that E1 valuation statement. This is a structural completion of M-76/M-77/M-79, not an eighth theorem family. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
