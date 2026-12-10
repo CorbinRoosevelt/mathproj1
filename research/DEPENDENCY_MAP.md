@@ -246,3 +246,29 @@ because each \(H_i+U_i+V_i=2K_i m_i(m_i+n_i)\) and \(K_AK_BK_C\) is square. The 
 ## E1 5-adic normalization signature (2026-12-09)
 
 Known Euler-brick divisibility by 5 plus the pairwise-coprime six-atom trident forces exactly one of u,v,e,q_A,q_B,q_C to contain 5. Pulling this through h_A=gq_A, h_B=gq_B, h_C=gq_C, with q_A|g and q_B,q_C coprime to g, yields only supports 000, 010, 001, 111 and the exact valuation forms in E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md. This is a global necessary condition on the E1 normalization data; it eliminates no cuboid branch by itself.
+
+
+### Residual all-odd T branch: physical denominator and Euclid-factor identity (M-15)
+
+Write \(v_i=(1+t_i)/(1-t_i)\), \(W^2=\prod_i v_i\), and \(Z^2=1+W^2\). The all-odd T reduction already gives \(\prod_i(1-t_i)=4/Z^2\). The derived-triangle identity
+\[
+\prod_i(1-t_i)=\frac{8A^2B^2C^2}{P},\quad
+P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)
+\]
+therefore yields
+\[
+P=2(ABCZ)^2.
+\]
+Since \(P/2\) is an integer, \(ABCZ\in\mathbb Z\); the reduced denominator of \(Z\) divides \(ABC\).
+
+For primitive Euclid parameters \((m_i,n_i)\) on the three derived triangles, and \(K_0=uveq_Aq_Bq_C\),
+\[
+P=8K_0^2\prod_i m_i(m_i+n_i),
+\quad
+\prod_i m_i(m_i+n_i)=\left(\frac{ABCZ}{2K_0}\right)^2.
+\]
+Thus \(2K_0\mid ABCZ\). This is the same remaining T-target square condition in physical coordinates, not an independent descent. Cross-triangle prime support among the six Euclid factors remains open. Full proof: THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+### Rank-three scope correction
+
+K-06 is withdrawn: the claim that the rank-two primitive-relation Kummer table covers generated rank three was false. K-07 records the actual scope. No rank-three reduction is established in this repository.
