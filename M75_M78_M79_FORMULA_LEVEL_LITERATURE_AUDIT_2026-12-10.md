@@ -128,7 +128,7 @@ q_B=\gcd(W_2,V_1),\quad q_C=\gcd(W_1,V_2).
 \]
 The cited Peschmann theorems state f_1=RL, the g_± divisibilities, and disjointness of the signed channels; they do not state this physical identity gcd(R,L)=q_Bq_C. It is a genuine extra physical/master-coordinate gcd crosswalk, albeit an elementary one once the six-atom dictionary is known.
 
-The repository further proves that the two coprime quotients R/H,L/H are both squares exactly when E1 holds. The q_B/q_C primes are common-content primes, absent from the exclusive G_± channels. They are therefore categorically different from the q_A and g-internal primes, whose torsion sign selects one exclusive E1 side.
+The repository further proves that the two coprime quotients R/H,L/H are both squares exactly when the perfect-cuboid condition f_1 is a square. This is the square condition whose failure Peschmann's Conjecture E1 predicts; do not confuse the name of that conjecture with the positive square condition. The q_B/q_C primes are common-content primes, absent from the exclusive G_± channels. They are therefore categorically different from the q_A and g-internal primes, whose torsion sign selects one exclusive E1 side.
 
 ### 3.4 The q_B/q_C composition selector is not the residual-side selector
 
@@ -136,7 +136,7 @@ Wongpradit–Sangwisut's Gaussian composition theorem is prior art for the conju
 \[
 \lambda_p=\overline{(W_1W_2/p^h)/(V_1V_2/p^h)}
 \]
-is not determined by that composition branch. M-54 rewrites it as the physical ratio overline(EF/BC) on the equal-valuation strata; M-52 gives a 13-adic local countermodel to the tempting equality lambda_p=rho_i.
+is not determined by that composition branch. M-54 rewrites it as the physical ratio (EF/BC) reduced after common p-adic normalization on the equal-valuation strata; M-52 gives a 13-adic local countermodel to the tempting equality lambda_p=rho_i.
 
 ### 3.5 Correct novelty boundary
 
