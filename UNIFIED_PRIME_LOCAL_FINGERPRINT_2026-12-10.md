@@ -108,3 +108,7 @@ The next genuine arithmetic target is to couple the **sign** of \(v_p(t_i)\) wit
 - M-27–M-31: genus-five Kummer matrix, local fingerprints, fourth quotient, two-face support, and dual-\(K_4\) notes
 - M-32: `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`
 - M-34 audit: `unified_prime_fingerprint_audit.py`
+
+
+## M-35 signed residue-character refinement
+The remaining sign variable is now an explicit local residue rho_i, the normalized leading-unit ratio of the two equal-valuation factors in the selected product-difference identity. rho_i factors into two hypotenuse/leg orientation signs; the six-edge genus-five parity matrix sees at most some of these through sum-edge divisibility and loses the full residue data. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md. This identifies the next weighted local-data target but does not give a global obstruction.
