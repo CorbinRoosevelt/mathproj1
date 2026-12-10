@@ -55,7 +55,7 @@ The first correction is a numerical/table correction; the latter two are typogra
 
 ## 2. Andrew Bremner (1988), “The Rational Cuboid and a Quartic Surface”
 
-**Bibliography:** *Rocky Mountain Journal of Mathematics* 18(1) (1988), 105–122 (the PDF's opening pages and some bibliographic records list 105–121), DOI 10.1216/RMJ-1988-18-1-105. Full primary PDF read.
+**Bibliography:** *Rocky Mountain Journal of Mathematics* 18(1) (1988), 105–121, DOI 10.1216/RMJ-1988-18-1-105. Full primary PDF read.
 
 ### The exact object studied
 
