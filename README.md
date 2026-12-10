@@ -120,3 +120,6 @@ Latest matrix synthesis: [M-34 unified prime-local fingerprint](UNIFIED_PRIME_LO
 
 
 Latest torsion-sign refinement: [M-35 signed torsion residue character](TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md) gives an exact residue formula for the sign of the selected nonunit t_i and identifies the missing local orientation bits; the [local audit](torsion_sign_residue_character_audit.py) checks the valuation identity, not global cuboid realizability.
+
+
+The q_A five-adic sign test is now explicit: [M-36 coupled 5-adic local fiber](Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md) satisfies all four Pythagorean square equations and the unique-nonunit T-index condition with either sign of v_5(t_1). This is a local result, not a global cuboid.
