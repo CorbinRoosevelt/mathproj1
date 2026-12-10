@@ -212,3 +212,8 @@ The six half-point sum factors `(B+E,B+G,B+D,E+G,E+D,G+D)` have five square-prod
 ## Fourth genus-five quotient completion (2026-12-10; M-29)
 
 The fourth elliptic quotient `E_Sigma` has now been incorporated. Its explicit half has Kummer coordinates equal to the pairwise products of `(E+G,E+D,G+D)`, the fourth face of the six-sum K4. The full four-quotient `12×6` map still has rank 5 and common-twist kernel `(1,1,1,1,1,1)`; the fourth quotient adds no independent F2 row. This is an exact algebraic completion of the incidence picture, not a new local obstruction. The next target is the actual simultaneous local Kummer image, not another parity-rank calculation. See `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md`.
+
+
+## Two-face local Kummer support (2026-12-10; M-30)
+
+Combining M-28's physical atom-to-sum parity table with M-29's four-face Kummer matrix gives a sharper local shape theorem: whenever the single potentially odd sum-edge bit is nonzero, exactly the two elliptic quotient faces incident to that sum edge have nontrivial half-point Kummer vectors, each with two nonzero coordinates. The physical support-to-edge map includes `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, and singleton `B→EG`. The `u`, singleton-A, and singleton-C strata give the zero vector. This remains a local necessary pattern, not a Selmer contradiction.
