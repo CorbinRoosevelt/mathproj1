@@ -352,6 +352,16 @@ M-28's atom-to-sum parity table and M-29's full four-quotient matrix imply that 
 M-22 recovers the six atom support parities; M-23–M-25 identify the unique torsion index; M-32 now gives its exact valuation magnitude on every allowed odd-prime support stratum. Ordinary-edge atoms give the endpoint gap, diagonal atoms the endpoint sum, and singleton A/B/C supports the lone valuation. The sign remains a sum-versus-difference choice. This is complementary to M-28–M-31, which map the same physical support to the dual genus-five quotient K4. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`.
 
 
+## Literature sweep augmentation: X(8), Gaussian twists, and Picard tower
+
+The Beauville/X(8) literature is now crosslinked to the six-atom matrix. Stoll–Testa's global surface is a quotient of X(8)×X(8); yachi's exact Gaussian identities yield the three twist classes and pairwise elliptic twists, and the derived-triangle gcd classes are a rank-two projection of the six physical atoms. The detailed formula-level source audit is LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+
+Following Sato's bibliography to Uludağ and Holzapfel–Petkova identifies the index-24 intermediate Picard subgroup with the Uludağ surface group. The index-64 level-four kernel is (Z/2)^6 and matches the coordinate sign deck group; the full quotient's order-1536 extension by S4 matches Stoll–Testa's automorphism group. Sato's proof remains unaudited; this is a cross-paper consistency check, not a new theorem adopted by the repository.
+
+The Sato curve count is reconciled: 92 curves on the singular surface (32 conics + 60 genus-one curves), plus 48 exceptional curves on the resolution, gives 140. The PDF has a bibliography; its metadata's structured reference field is empty. The paper is AI-generated and not peer-reviewed. Its companion scripts were inspected but not run, and the finite Appendix A.5 sweeps are not proof inputs.
+
+The common-odd-leg divisor chart in Solovyov's archive manuscript remains distinct from the six-atom K4 coordinates (no map established). The exact incidence of the Gaussian E1 channels with δ,c, the six physical atoms, and residual exponent-two primes is also still open.
+
 ## Literature sweep augmentation (2026-12-10)
 
 The archive sweep adds a proposed Gaussian two-channel layer to the existing master-tuple/E1 matrix. Peschmann's Proposition 4.21 proves that the prime supports of \(\gcd(am+bn,an+bm)\) and \(\gcd(am-bn,an-bm)\) are disjoint; M-04 already decomposes \(g_0=\gcd(W_1U_2,U_1V_2)\) into coprime \(\delta c\). The exact incidence of these Gaussian channels with \(\delta,c\), the six physical K4 atoms, and the residual exponent-two primes is not yet derived. Keep a separate residual column for exponent-two primes invisible to all three gcd channels.
