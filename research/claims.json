@@ -1448,6 +1448,34 @@
         "SRC-SATO",
         "SRC-KNS89"
       ]
+    },
+    {
+      "id": "M-34",
+      "statement": "In the odd-prime all-odd rank-two Kummer-T branch, the six physical support strata v,e,q_A,q_B,q_C and singleton B that can yield a nonzero genus-five half-Kummer parity state map bijectively to the six edges BE,BG,BD,EG,ED,GD of the second K4. The unique torsion index and exact valuation magnitude are simultaneously determined by the physical support and endpoint valuations (M-23–M-25, M-32); a nonzero sum-edge bit affects exactly its two incident elliptic quotient faces (M-28–M-31). The composed F2 incidence matrices have ranks 6 for the support-state permutation, 3 for face-edge incidence, and 5 for the full four-face Kummer map, whose kernel is the common six-edge twist.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd p|N in the all-odd rank-two Kummer-T branch; synthesis of physical support, torsion valuation weight, and genus-five half-Kummer face incidence",
+      "evidence": "Exact synthesis of M-23–M-25, M-28–M-32; explicit incidence matrices; companion F2 audit exhaustively checks all 64 edge-parity vectors and six one-edge states",
+      "depends_on": [
+        "M-23",
+        "M-24",
+        "M-25",
+        "M-28",
+        "M-29",
+        "M-30",
+        "M-31",
+        "M-32"
+      ],
+      "source_files": [
+        "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
+        "unified_prime_fingerprint_audit.py"
+      ],
+      "gaps": [
+        "The potentially odd sum-edge parity bit may vanish; support does not force a nontrivial Kummer image.",
+        "The sign of v_p(t_i), equivalently the selected sum/difference factor, is not determined by the incidence matrices.",
+        "No simultaneous local Selmer incompatibility, height bound, or global perfect-cuboid obstruction is proved.",
+        "The theorem is restricted to odd p|N in the all-odd rank-two Kummer-T branch."
+      ],
+      "source_ids": []
     }
   ]
 }
