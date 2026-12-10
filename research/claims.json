@@ -791,7 +791,7 @@
       "statement": "The three derived right triangles have exact atom gcds K_A,K_B,K_C and the quarter-character orientation is determined by the 2-adic ordering of the even edges. Their half-angle parameters satisfy [t_1t_2t_3]=[N]. In the all-three-odd rank-two T branch, the remaining product(1-t_i)-square condition has the recorded physical and Euclid-parameter reformulations; the opposite-edge squareclass quotient recovers the three paired atom classes using the total atom class. The yachi three-class theorem remains externally source-inspected, not locally rebuilt.",
       "status": "hand_proof_in_scope",
       "scope": "Hypothetical primitive positive perfect cuboid; T-target identities only in the all-three-odd rank-two Kummer-T branch; external yachi formalization not rebuilt locally.",
-      "evidence": "Consolidated theorem-family claim; all component statements, arguments, evidence, dependencies, source lists, and caveats are preserved in the pre-consolidation archive and mapped in M_THEOREM_CONSOLIDATION_2026-12-10.md.",
+      "evidence": "Component evidence is mixed and explicitly separated: M-12/M-13/M-15/M-17/M-20 are repository hand proofs in their stated scopes; M-10 is an external yachi Lean result that was source-inspected but not rebuilt. The legacy component records preserve each exact evidence label.",
       "source_files": [
         "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
         "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
