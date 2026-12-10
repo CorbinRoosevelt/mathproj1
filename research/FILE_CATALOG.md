@@ -384,3 +384,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Genus-five two-cover descent literature
 
 - GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md — full-source method crosswalk to Hast's explicit genus-two 2-cover descent; distinguishes its Kummer hyperplane-section genus-five curve from Cipollini's master-fibre curve and records the divisor-pullback method.
+
+## S4/K4 atom representation
+
+- S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — M-84; identifies the cuboid surface's geometric S4 action on four square-coordinate labels with the six K4 physical atom edges, and transports the action through M-22.
+- s4_atom_representation_audit.py — exact F2 audit of all 24 S4 permutations, the M-22 basis change, and group relations.
