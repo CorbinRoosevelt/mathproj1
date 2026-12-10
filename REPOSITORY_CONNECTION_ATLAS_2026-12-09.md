@@ -502,3 +502,8 @@ This is the first deterministic part of the six-atom-to-index map. The diagonal 
 ## Diagonal-atom/index completion (M-25, 2026-12-10)
 
 For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
+
+
+## 2026-12-10 literature synthesis crosslink
+
+The new primary-source synthesis is in LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md. It connects Peschmann's genus-three Kummer character and 2-descent to our atom valuation matrix; the bounded master-tuple fiber theorem to the existing E1 parameterization; the conjectural exponent-one Gaussian blocker to the M-25 prime partition; and Sharipov's S3 action to the M-22 decoder. Top–Yui's semi-perfect surfaces and Tou's rational-cuboid parameterizations are explicitly kept separate from the full perfect-cuboid surface.
