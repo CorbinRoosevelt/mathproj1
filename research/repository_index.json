@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d461beeec311af6c74dd8cb466e87f501327d690",
-  "count": 188,
+  "snapshot_commit": "0e6d78e957921f875e91cc4a01a035e456cbbda6",
+  "count": 189,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -226,9 +226,15 @@
       "category": "research_note"
     },
     {
+      "path": "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
+      "blob_sha": "c584d162409cb181bb50cbfcc997522bd74fe9b6",
+      "size_bytes": 4805,
+      "category": "research_note"
+    },
+    {
       "path": "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
-      "blob_sha": "0316ae9fabc0dfb4e88eb947960fd214852556fc",
-      "size_bytes": 7539,
+      "blob_sha": "7b0a3b2ab2f9a1e3e0bc20b39d590a38b6cc6a07",
+      "size_bytes": 7708,
       "category": "research_note"
     },
     {
@@ -695,8 +701,8 @@
     },
     {
       "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
-      "blob_sha": "331da09a818649aa4bed19efe03156f158e845b1",
-      "size_bytes": 8283,
+      "blob_sha": "6fb0277d25639cd84750b65d04acfa2fa7dd2d9e",
+      "size_bytes": 9023,
       "category": "research_note"
     },
     {
@@ -773,8 +779,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "e0d400f395dee7d02b1b373dd9657d28bef1b7ae",
-      "size_bytes": 23904,
+      "blob_sha": "aaa48d1c8e84a7cb54340bc17f199d2afe15ca3a",
+      "size_bytes": 24269,
       "category": "research_note"
     },
     {
@@ -815,14 +821,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "a45d2efc79548b636b8ad6b20947bd9a0c285db7",
-      "size_bytes": 44525,
+      "blob_sha": "97466e5e78a11f53ec317e95bac0131807fa18dd",
+      "size_bytes": 45290,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "877195cfc4821f7051cc4909fb3e24d5c6632239",
-      "size_bytes": 100560,
+      "blob_sha": "e4f16e7da056414bae115cb0bb1a1f92e7efc85b",
+      "size_bytes": 102349,
       "category": "structured_data"
     },
     {
@@ -839,8 +845,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6f4ce91df17e7d3f499f14865de280be23cb0839",
-      "size_bytes": 34093,
+      "blob_sha": "b25b0739275c789e18db2b23f32a77e06ad56526",
+      "size_bytes": 34391,
       "category": "research_note"
     },
     {
@@ -851,8 +857,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "73065892bb3879e11c5e33f16130104b54dc5b5f",
-      "size_bytes": 62334,
+      "blob_sha": "c774cd85f6fa4c14a2924bfc9516d52f40775939",
+      "size_bytes": 63095,
       "category": "research_note"
     },
     {
@@ -1131,6 +1137,5 @@
       "size_bytes": 3564,
       "category": "computational_script"
     }
-  ],
-  "snapshot_branch": "research/internet-update-2026-12-09"
+  ]
 }
