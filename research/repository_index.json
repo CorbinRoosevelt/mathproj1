@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "90d616f57e44e24afca1b60ec61cff83b2505241",
-  "count": 150,
+  "snapshot_commit": "5e4e49c0a29f95c194f88e1b9fd19505ef09418d",
+  "count": 152,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "88f0ccae5e5841e0688dd90f3b4f61baa7770305",
-      "size_bytes": 11280,
+      "blob_sha": "aa20fa86001c2091da9be6002e83f2bdfd8ecdf9",
+      "size_bytes": 11463,
       "category": "structured_data"
     },
     {
@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "1f7cd941020a582fb52b711126094dd3987b8921",
-      "size_bytes": 10664,
+      "blob_sha": "aaab418706e5dc2a27f49727a15c995d0dd5e991",
+      "size_bytes": 11161,
       "category": "research_note"
     },
     {
@@ -605,8 +605,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6a1d1cb5faf322161e02997b38c265e23575592d",
-      "size_bytes": 13342,
+      "blob_sha": "ec531fdc0ba41182569958dfd152dbee5b8714c9",
+      "size_bytes": 13695,
       "category": "governance"
     },
     {
@@ -623,8 +623,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "99430490658bf5c97214fa9cc7d262357d9ecfe5",
-      "size_bytes": 47650,
+      "blob_sha": "e1ad067a3d60ab9cb35fd56b644eeb2cf7e425ee",
+      "size_bytes": 48163,
       "category": "research_note"
     },
     {
@@ -647,14 +647,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "200291fd5738a72ef77b40d32c9d0556b318b099",
-      "size_bytes": 29287,
+      "blob_sha": "ce56e35317d3202d33d9269a6b4075e8e2f9fbb0",
+      "size_bytes": 30818,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "d01839afc48e2e9223bd05cd236b20a1f6feddf1",
-      "size_bytes": 68334,
+      "blob_sha": "e07191db4f3373fbdedd645eef4201cc23b13a79",
+      "size_bytes": 70255,
       "category": "structured_data"
     },
     {
@@ -671,8 +671,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "883d58f67a8e40f9a199b6d9066b6db1113355a4",
-      "size_bytes": 24694,
+      "blob_sha": "ab3240368b38e7e86fcf1c5176631ca76c53dda7",
+      "size_bytes": 25047,
       "category": "research_note"
     },
     {
@@ -683,8 +683,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "45f769d98677f884a1aae6bed80284da899fc4b5",
-      "size_bytes": 40907,
+      "blob_sha": "e19662d71f1a50b78e2c2b7da4380887fa55533e",
+      "size_bytes": 41304,
       "category": "research_note"
     },
     {
@@ -713,8 +713,8 @@
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
-      "blob_sha": "7950bae2be6c7a867f151fe4993428ead5b0365d",
-      "size_bytes": 36326,
+      "blob_sha": "fc73ac0925bd341e7a95e387a8649fd4123b1e81",
+      "size_bytes": 36992,
       "category": "research_note"
     },
     {
@@ -853,6 +853,18 @@
       "path": "TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md",
       "blob_sha": "9eb65231db9723e7c5ed44ef02cbe1df4c4adaf9",
       "size_bytes": 8386,
+      "category": "research_note"
+    },
+    {
+      "path": "unified_prime_fingerprint_audit.py",
+      "blob_sha": "68bb73e2e648da93c60dd6e76451298e429445bf",
+      "size_bytes": 3060,
+      "category": "computational_script"
+    },
+    {
+      "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
+      "blob_sha": "d4d6ae72b3f708a0cd8e4db294600427743eb548",
+      "size_bytes": 7415,
       "category": "research_note"
     },
     {
