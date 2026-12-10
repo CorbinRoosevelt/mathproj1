@@ -113,8 +113,8 @@
     },
     {
       "path": "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
-      "blob_sha": "da328d018bb920b7e720c1e6a72dd96c8800af36",
-      "size_bytes": 8695,
+      "blob_sha": "465ea5c4a4dc43c5dd97c5b080e8e9c7f4f88c38",
+      "size_bytes": 9504,
       "category": "research_note"
     },
     {
@@ -257,8 +257,8 @@
     },
     {
       "path": "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
-      "blob_sha": "2db94739fe4433622cd7d29185591b2e5891dc32",
-      "size_bytes": 10070,
+      "blob_sha": "a4b2cca18d3996af8e3cbc1c87398606b99fda38",
+      "size_bytes": 10879,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "b9dd94adbb6850edd63ea55ba121de20174e7336",
-      "size_bytes": 7344,
+      "blob_sha": "200adeeacf3f5aa3c813a6e6f258d322a2de4ac6",
+      "size_bytes": 8962,
       "category": "research_note"
     },
     {
@@ -371,8 +371,8 @@
     },
     {
       "path": "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
-      "blob_sha": "dae0fcb0aedbbcde5126f2b31fd832190227671f",
-      "size_bytes": 5654,
+      "blob_sha": "bde7f1c15f0b4b73982220a925256be2475fddc1",
+      "size_bytes": 7272,
       "category": "research_note"
     },
     {
@@ -533,8 +533,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "1f0b9b20e839fb79eb103633c141cab5c6f22570",
-      "size_bytes": 41161,
+      "blob_sha": "2ae2c1d610ebde03ede3f79ff0255f47a7f02a0a",
+      "size_bytes": 41970,
       "category": "research_note"
     },
     {
@@ -671,14 +671,14 @@
     },
     {
       "path": "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
-      "blob_sha": "e57f2b132dce82204b93b994c459cfc94aaaf31e",
-      "size_bytes": 6105,
+      "blob_sha": "0559f09fd6dd743b64b32ae64a825a89a1731f54",
+      "size_bytes": 7723,
       "category": "research_note"
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "055260ab53a1fad1425be6899ef6e4688bbba545",
-      "size_bytes": 14750,
+      "blob_sha": "9ed8ff4ada5b63a4ae587840332183a2d41ec18c",
+      "size_bytes": 15559,
       "category": "research_note"
     },
     {
