@@ -240,3 +240,8 @@ The complementary-factor identity is registered as M-17. The physical six-atom t
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## Sum–difference valuation crosslink (M-23)
+
+The formulas t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD) imply that a nonzero p-adic valuation of t_i requires p to divide the corresponding physical endpoint pair. Thus an atom u,v,e excludes respectively T indices 2,3,1; q-atoms do not distinguish indices. The exact sum/difference balance identifies the weighted datum still missing for signed Δ_i selection. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
