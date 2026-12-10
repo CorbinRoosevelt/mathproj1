@@ -53,3 +53,6 @@ The genus-five branch now also has an exact infinity-divisor character table: si
 
 
 The genus-five work now includes an explicit half on the complementary fifth elliptic factor E_B, adding a weighted-sum Kummer channel while preserving the separate full-five descent audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
+
+
+The fifth elliptic factor's Kummer vector is now linked affinely to the other four quotient vectors; the five-factor observation matrix still has rank 5 and retains the common all-six twist. Full derivation: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
