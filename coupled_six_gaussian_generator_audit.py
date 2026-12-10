@@ -2,8 +2,8 @@
 """Algebraic audit for the coupled six-triangle Gaussian generator matrix.
 
 Checks exponent-pair construction, torsion-orientation character rows,
-and the claimed F2 rank/kernel. It is not a proof checker for cuboid
-hypotheses or shared-side gluing.
+the stacked F2 orientation-incidence matrix, and first-order residue templates.
+It is not a proof checker for p-adic lifting or global shared-side gluing.
 """
 from itertools import product
 
@@ -43,6 +43,34 @@ def torsion_bits(body_bits):
     a, b, c = body_bits
     return (1 ^ b ^ c, 1 ^ a ^ c, 1 ^ a ^ b)
 
+
+def check_local_templates(p):
+    iota = next(x for x in range(p) if (x*x) % p == p-1)
+    for se, sb, sc in product((1,-1), repeat=3):
+        A,B,C,D,E,F,G = (0, se*iota, 1, 0, sc*iota, -sb*se, 0)
+        assert E*E % p == (A*A+B*B) % p
+        assert F*F % p == (A*A+C*C) % p
+        assert G*G % p == (B*B+C*C) % p
+        assert D*D % p == (A*A+G*G) % p
+        assert D*D % p == (B*B+F*F) % p
+        assert D*D % p == (C*C+E*E) % p
+    for su, sa, sc in product((1,-1), repeat=3):
+        A,B,C,D,E,F,G = (1, 0, su*iota, 0, -sc*su, 0, sa*iota)
+        assert E*E % p == (A*A+B*B) % p
+        assert F*F % p == (A*A+C*C) % p
+        assert G*G % p == (B*B+C*C) % p
+        assert D*D % p == (A*A+G*G) % p
+        assert D*D % p == (B*B+F*F) % p
+        assert D*D % p == (C*C+E*E) % p
+    for sv, sa, sb in product((1,-1), repeat=3):
+        A,B,C,D,E,F,G = (1, sv*iota, 0, 0, 0, -sb*sv, sa*iota)
+        assert E*E % p == (A*A+B*B) % p
+        assert F*F % p == (A*A+C*C) % p
+        assert G*G % p == (B*B+C*C) % p
+        assert D*D % p == (A*A+G*G) % p
+        assert D*D % p == (B*B+F*F) % p
+        assert D*D % p == (C*C+E*E) % p
+
 def main():
     assert rank_f2(O) == 2
     for x in product((0,1), repeat=3):
@@ -60,10 +88,13 @@ def main():
                 assert ep == 0 or eb == 0
                 if n == 0:
                     assert (ep, eb) == (0,0)
-    print("PASS: orientation character matrix has rank 2 and kernel <111>.")
+    for p in (5, 13):
+        check_local_templates(p)
+    print("PASS: stacked orientation-incidence matrix has rank 2 and formal kernel <111>.")
     print("PASS: all 64 six-triangle orientation masks satisfy exponent constraints.")
     print("PASS: each Gaussian norm exponent is twice the normalized hypotenuse valuation.")
-    print("LIMIT: shared-side gluing and global prime realization are not audited.")
+    print("PASS: all 24 support/sign templates (three strata x eight signs) satisfy all six equations mod 5 and mod 13.")
+    print("LIMIT: these are residue solutions only; no Hensel lift or global realization is asserted.")
 
 if __name__ == "__main__":
     main()
