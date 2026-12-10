@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "e079f558efda9b4e2468e3875c76ae18776ffd0a",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 52,
+  "count": 54,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -322,6 +322,13 @@
       "path": "joint_incidence_opposite_pair_audit.py",
       "kind": "verification_script",
       "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO."
+    },
+    {
+      "path": "minimal_atom_reconstruction_audit.py",
+      "blob_sha": "463e4dea35e5699740ee2cbdc0dd9938830cf96e",
+      "size_bytes": 943,
+      "kind": "verification_script",
+      "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
     }
   ]
 }
