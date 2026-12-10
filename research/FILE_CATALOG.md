@@ -203,3 +203,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `genus_five_fourth_quotient_kummer_audit.py` — symbolic fourth-half factorization and exhaustive 64-state audit of the full four-quotient `12×6` F2 map.
 
 - `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 corollary: a nonzero local sum-edge parity bit produces nontrivial Kummer vectors on exactly the two incident elliptic faces.
+
+- `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 exact corollary: a nonzero local sum-edge parity bit produces nontrivial half-Kummer vectors on exactly the two incident elliptic faces.
