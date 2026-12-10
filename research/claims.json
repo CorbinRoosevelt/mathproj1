@@ -1781,8 +1781,9 @@
         "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
       ],
       "gaps": [
-        "Only the q_A Gaussian channel is identified; analogous maps for q_B,q_C,u,v,e are open.",
-        "Even residual parity at q_A primes does not ensure both normalized E1 factors are squares at all primes.",
+        "M-49 extends the same rho_1/G_± side selector to every odd prime in g, including the g-internal parts of u and v; q_B/q_C and the g-external/invisible atoms have different roles.",
+        "For q_B/q_C, rho_2/rho_3 are explicit but not yet linked to a residual-side selector.",
+        "Even residual parity at g-primes does not ensure both normalized E1 factors are squares at all primes.",
         "No global E1 obstruction or perfect-cuboid nonexistence theorem follows."
       ]
     },
@@ -1806,8 +1807,8 @@
       ],
       "gaps": [
         "No identity is proved relating rho_2 or rho_3 to the residual-side leading-unit selector lambda_p.",
-        "The ordinary atoms u,v,e have not been mapped into R,L,H and G_± by this claim.",
-        "This is a local necessary condition for E1, not a global obstruction or perfect-cuboid nonexistence result."
+        "The common-content parity test is a local restatement of the coprime E1 square condition and is not itself a contradiction.",
+        "This is not a global obstruction or perfect-cuboid nonexistence result."
       ]
     },
     {
