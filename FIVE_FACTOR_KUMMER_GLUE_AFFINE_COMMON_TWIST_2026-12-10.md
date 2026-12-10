@@ -181,3 +181,7 @@ This does not lose information from the full four-quotient system: M-46 already 
 
 
 The two nonzero coordinates in each \(\phi(e)\) are the two \(E_B\) 2-torsion Kummer slots activated by that edge; the zero coordinate is the omitted slot. Thus the linear part is the quotient map from the six edges of the sum \(K_4\) to the three edges of the \(U,V,W\) coordinate triangle, identifying opposite edges. This is distinct from M-30's two-face map to the four elliptic quotient faces; the two maps should be compared, not conflated.
+
+- GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md — M-28 sparse one-edge local image.
+- LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md — M-46 injectivity on the seven admissible local states.
+- CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md and WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md — M-85/M-86 Euclid factor locations.
