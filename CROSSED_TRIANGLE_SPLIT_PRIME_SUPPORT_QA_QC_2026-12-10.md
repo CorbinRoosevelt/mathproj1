@@ -115,3 +115,8 @@ No absolute novelty or priority claim is made. The split-prime implication is el
 ## M-44 E1 square-side completion
 
 M-43's split-prime support is compatible with M-44's exact E1 decomposition: q_A primes split in Z[i] and the torsion/Gaussian sign assigns their square-extracted gcd channel to R or L; q_Bq_C is the exact common content of those two factors. The full coprime square criterion is in BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
+
+
+## M-48 completion: the remaining diagonal atom q_B
+
+M-48 adds the missing split-prime case: if p|q_B=(B,F), pairwise coprimality gives p∤A C, and F²=A²+C² implies (A/C)²≡−1 mod p. Equivalently, q_B=gcd(W₂,V₁) and p|W₂=m²+n². Thus every odd prime in all three diagonal atoms q_A,q_B,q_C is 1 mod 4. The distinction remains that q_A primes occupy one of G_±, whereas q_B/q_C primes are common-content primes dividing neither G_+ nor G_-. See SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.
