@@ -191,8 +191,8 @@
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
-      "blob_sha": "f0eef8c75141548a065be89a06a86f19922d1d37",
-      "size_bytes": 9519,
+      "blob_sha": "37ea73308e34ce11179609320a73b4ac62417759",
+      "size_bytes": 10096,
       "category": "research_note"
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "path": "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "200adeeacf3f5aa3c813a6e6f258d322a2de4ac6",
-      "size_bytes": 8962,
+      "blob_sha": "a1d281a814d8cb50363c41dfa9c46b27244077de",
+      "size_bytes": 9539,
       "category": "research_note"
     },
     {
@@ -677,14 +677,14 @@
     },
     {
       "path": "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
-      "blob_sha": "9ed8ff4ada5b63a4ae587840332183a2d41ec18c",
-      "size_bytes": 15559,
+      "blob_sha": "e2121ceefe309997629095247c4f3da604f173a4",
+      "size_bytes": 16136,
       "category": "research_note"
     },
     {
       "path": "TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md",
-      "blob_sha": "fe0d2f0f994656e7231200573ed4e878fa6ba8ef",
-      "size_bytes": 6559,
+      "blob_sha": "3ff1a38ed8adf22afa45fb553d328ff8355016ab",
+      "size_bytes": 7136,
       "category": "research_note"
     },
     {
