@@ -159,3 +159,8 @@ No research note has been deleted in this cleanup. This preserves provenance and
 ## Fifth-generation joint matrix reconstruction
 - `JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md` — stacks physical K4 incidence M, product-only selector P, and opposite-edge pairing O; proves rank six/trivial kernel over F2, with exact comparison ranks and the residual B-C-D triangle interpretation.
 - `joint_incidence_opposite_pair_audit.py` — self-contained F2 Gaussian-elimination and exhaustive 64-state injectivity audit; also checks T=HO.
+
+
+## Minimal atom reconstruction (2026-12-10)
+- MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md — explicit minimal six-observation inverse for all six physical gcd-atom parities (M-22).
+- minimal_atom_reconstruction_audit.py — exhaustive 64-vector F2 verification of the inverse.
