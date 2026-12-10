@@ -137,7 +137,8 @@ Each factor in \(P\) is even, so \(P/2\) is an integer; a rational square which 
 
 There is a sharper link to the existing hyperbola form of the all-odd T branch. In ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md, put
 \[
-\mathcal W^2=\prod_i(1+t_i),\qquad
+v_i=\frac{1+t_i}{1-t_i},\qquad
+\mathcal W^2=\prod_i v_i,\qquad
 \mathcal Z^2=1+\mathcal W^2.
 \]
 The compatibility equation gives
