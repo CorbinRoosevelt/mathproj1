@@ -167,3 +167,6 @@ The abstract concerns the subclass with exactly two even edges, using Euclidean 
 ## Search limitations and next coverage
 
 This is a keyword-guided web/archive sweep, not an exhaustive priority search. It does not replace MathSciNet, zbMATH, ProQuest dissertation search, national-library catalogues, or systematic citation chasing in all languages. The next high-value sources to obtain in full are Leech (1977) plus erratum, Bremner (1988), van Luijk (2000), and the 1984 Korec paper. Then compare their exact parametrizations and local congruences against the repository's master tuple and six-atom definitions. Until that work is complete, all novelty language must remain provisional.
+
+
+A further sweep and detailed review has now been completed in `LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md`, covering Sharipov–Ramsden's S3 factor equations and inverse reconstruction, de Grey–Gibbs–Helm's BPC/SFP/elliptic-rank framework, and provisional AMRAL 2026 Gaussian-orbit and fixed-slice preprints. The newer report narrows M-77 and M-79 novelty boundaries and records all source-quality limitations.
