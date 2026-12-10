@@ -13,6 +13,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `research/DEPENDENCY_MAP.md` — implication/dependency graph.
 - `research/COMPUTATION_STATUS.md` — scripts, formalization, and reproducibility.
 - `research/FILE_CATALOG.md` — this catalog.
+- `LITERATURE_SWEEP_2026-12-09.md` — comprehensive literature update, cross-paper patterns, evidence cautions, and next research order.
 - `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
 
 ## Primary global arithmetic routes
