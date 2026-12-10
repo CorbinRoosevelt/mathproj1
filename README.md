@@ -187,3 +187,5 @@ M-44 also gives the primewise form v_p(R)≡v_p(L)≡v_p(q_Bq_C) mod 2; the two 
 - [Support-stratified E1 common content and signed channels](SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md) — M-48 separates q_A's exclusive Gaussian channel from q_B/q_C's common E1 content and states the exact residual-parity tests.
 
 - [Full physical atom to E1 support stratification](FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md) — M-49 extends the signed Gaussian selector to all primes in g and classifies the six physical atoms into exclusive, common-content, and E1-invisible layers.
+
+- [Six-atom / six-Gaussian-triangle network](SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md) — M-50 identifies each physical gcd atom as the normalizer of one of the six primitive Pythagorean triangles and completes the q_B body-diagonal Gaussian representation.
