@@ -1587,3 +1587,19 @@ where \(H^2=2\) is nef and big and \(\widetilde Q_+\) is effective. The double-c
 The exact local checks were executed in SymPy using verify_vojta_k3_double_cover.py; output: exact K3 branch-geometry checks passed; branch nodes: 15; coordinate nodes: 3. This is an audited computational cross-check, not formal verification or independent expert review.
 
 **Next bottleneck:** classify curves on the general-type surface that could contain rational cuboid points. The candidate conductor curve from §66 has genus three and hence finitely many rational points by Faltings. The other possible curves, especially rational and elliptic curves meeting the cuboid open, are not yet controlled. The Vojta exceptional set is not effective, so do not assume it consists only of the known boundary curves.
+
+
+## §69. Riemann–Hurwitz filter for Vojta exceptional curves
+
+For an irreducible curve \(D\subset\widetilde Y\) not contained in \(B'\), let \(b(D)\) count the points on its normalization where the branch divisor has odd intersection multiplicity. The induced double cover of the normalization has, when connected and branched,
+\[
+g(\bar C)=2g(\bar D)-1+\frac{b(D)}2.
+\]
+If \(b(D)=0\), it is étale: over \(\mathbb P^1\) it splits, and over genus one it is split or genus-one étale.
+
+Thus non-boundary rational/elliptic curves on \(\widetilde X\) can only lie over:
+\[
+\boxed{\text{rational }D\text{ with }b(D)=0,2,4,\quad
+\text{or elliptic }D\text{ with }b(D)=0.}
+\]
+Every other lifted curve has genus at least two and hence finitely many rational points by Faltings. The twelve unbranched exceptional curves of \(\widetilde Y\) are over the singular boundary of the original \(Y\), which cuboid points avoid; ramification curves are also avoided by the cuboid inequalities. The next task is to classify these low-odd-intersection curves on the specific K3 surface. Full statement is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §9.
