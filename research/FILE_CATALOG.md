@@ -20,7 +20,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 53 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+- `research/sources.json` — 85 source records, including classical references, the Top–Yui survey, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
 
 ## Primary global arithmetic routes
 
@@ -125,3 +125,5 @@ No research note has been deleted in this cleanup. This preserves provenance and
 - `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — canonical synthesis linking the six gcd atoms, the three derived-triangle leg gcds, Asiryan's half-angle parameters, the total product square class, and the residual T-target denominator condition.
 - `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — detailed M-13 proof and literature novelty boundary; includes the physical denominator refinement.
 - `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — local valuation analysis and Markov-Hurwitz/hyperbola form; §10 adds the physical denominator and Euclid-factor identity.
+
+- `SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md` — primary-source second pass covering Spohn–Chein–Lagrange derived-cuboid results, classical tables, Colman/Luca parameterizations, the modular box surface, and K3/Kummer/elliptic method references.
