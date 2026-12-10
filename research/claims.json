@@ -886,7 +886,7 @@
     },
     {
       "id": "M-10",
-      "statement": "The yachi Lean project formally proves that the six-gcd product uveq_Aq_Bq_C is never 2^k m^2; the three products uvq_Bq_C, ueq_Aq_B, veq_Aq_C are each non-2^k-squares, define pairwise-distinct Beauville character square classes, and correspond to three congruent numbers with local p mod 8 exclusions.",
+      "statement": "The yachi Lean project formally proves that the six-gcd product uveq_Aq_Bq_C is never 2^k m^2; the three products uvq_Bq_C, ueq_Aq_B, veq_Aq_C are each non-2^k-squares and define pairwise-distinct congruent-number square classes. Their product is a square, so they are the three nonzero elements of a two-dimensional F_2-subspace; combined with six-atom pairwise coprimality, at least two distinct gcd atoms have nontrivial odd squarefree part.",
       "status": "external_formalization_source_inspected_not_built",
       "scope": "perfect cuboids; formalized in external yachi Lean project",
       "evidence": "source inspection at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7: BeauvilleLambda.lean, BeauvilleCharacters.lean, CongruentCharacters.lean",
