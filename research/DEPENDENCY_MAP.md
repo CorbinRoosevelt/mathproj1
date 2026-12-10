@@ -200,3 +200,8 @@ hypothetical cuboid with primitive body diagonal g=p^2 q
 ```
 
 The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` and checked by `verify_p2q_discriminant_obstructions.py`. This is only a p²q factorization subcase; it neither proves all (p^2q) diagonals impossible nor excludes other body-diagonal factorizations. The immediate continuation is to analyze the 15 remaining discriminant classes, not to restart the already-closed 35-orbit census.
+
+
+## Derived-triangle / Beauville bridge (2026-12-09)
+
+The cross-gcd trident gives six pairwise-coprime atoms. The new crosswalk proves that the gcds of the three derived-triangle leg pairs are exactly the three four-atom Beauville character products. The external Gaussian quarter-character theorem then gives the square/twice-square identities for the corresponding shifted-sum products, with the even-edge branch determined by the 2-adic ordering of the two even edges. This bridge feeds the master-tuple E1 valuation comparison but presently implies no branch exclusion. See `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md`.
