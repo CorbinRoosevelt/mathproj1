@@ -167,6 +167,26 @@ f_1=g_0^2(\xi^2+\eta^2).
 \]
 Da's criterion asks for three simultaneous square norms \(N(t),N(t^2-1),N(t^2+1)\). The project has the product-only Gaussian state and Stoll–Testa Beauville coordinates. These are all built from Gaussian norms and squareclasses.
 
+There is also an exact physical-coordinate interpretation of E1. Write the primitive cuboid edges as
+\[
+X=U_1U_2/\delta,\quad Y=V_1U_2/\delta,\quad Z=U_1V_2/\delta,\quad
+d_{XY}=W_1U_2/\delta,\quad \delta=\gcd(U_1,U_2),
+\]
+and let \(D\) be the space diagonal. Then
+\[
+W_1U_2=\delta d_{XY},\qquad U_1V_2=\delta Z,
+\]
+so
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=\delta q,\quad
+q=\gcd(d_{XY},Z),\quad
+(\xi,\eta)=(d_{XY}/q,Z/q).
+\]
+Thus E1's primitive pair is exactly the primitive pair of legs in the right triangle
+\((d_{XY},Z,D)\). The condition \(\xi^2+\eta^2\) square is the remaining space-diagonal condition in physical coordinates, after removing the gcd. This is a coordinate identity, not a new obstruction; its value is that it lets the product-only and prime-support gcd restrictions be translated directly onto the E1 pair.
+
+The quarter-triangle condition in the yachi Kummer work is **not** the same condition: it concerns a derived triangle such as \((XD,YZ,d_{XY}d_{XZ})\) and a Kummer 2-divisibility class. An explicit map between that derived triangle's Euclid parameters and \((\xi,\eta)\) is still needed.
+
 **Action:** derive explicit birational/rational maps between these Gaussian variables, or prove they are distinct. In particular, track the Gaussian gcd, split-prime valuation asymmetry and the exact square factors. A useful target is to show that the primitive pair \((\xi,\eta)\) inherits a norm-square condition from one of the product-only support identities, or conversely that E1 forces one of the three Da norms to have an odd split-prime valuation.
 
 ### Pattern B: the quarter-triangle branch may be a concrete Kummer face of E1
