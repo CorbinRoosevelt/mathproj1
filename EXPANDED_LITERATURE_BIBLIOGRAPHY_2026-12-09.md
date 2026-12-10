@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Registry:** `research/sources.json` (107 source records as of 2026-12-10)
+**Registry:** `research/sources.json` (109 source records as of 2026-12-10)
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
@@ -151,3 +151,6 @@ The detailed crosswalk is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTE
 
 - **R.-P. Holzapfel, “Complex Hyperbolic Surfaces of Abelian Type,” Serdica Math. J. 30 (2004), 207–238.** Primary manuscript read, especially §7 on the Kummer surface of the rational-cuboid problem. It gives a Picard modular ball quotient model of the Gaussian Kummer surface, but its claim that Γ/Γ(2) is binary octahedral conflicts with Holzapfel–Petkova (2013) and Sato (2026), who compute Z/2×S4. These order-48 groups are nonisomorphic; the discrepancy is explicitly preserved for further audit. [PDF](https://www.math.hu-berlin.de/~zyska/Holzapfel/Articles/2004.pdf).
 
+
+- **Ryoichi Kobayashi, Shu Nakamura, and Fumio Sakai, “A Numerical Characterization of Ball Quotients for Normal Surfaces with Branch Loci,” Proc. Japan Acad. Ser. A 65 (1989), 238–241.** Full text read. The log-canonical orbifold Miyaoka–Yau inequality has equality exactly for finite-volume complex 2-ball quotients; this is the foundational criterion used in Sato's argument. [DOI](https://doi.org/10.3792/pjaa.65.238).
+- **Matthew Stover, “Volumes of Picard Modular Surfaces,” Proc. Amer. Math. Soc. 139 (2011), 3045–3056; arXiv:1005.4436.** Full text read. Gives orbifold Euler–Poincaré characteristic 1/32 for the standard Gaussian Picard group. An explicit integral Hermitian-form change of basis identifies Stover's lattice with Sato's base lattice; combined with Sato's reported index 1536 this gives Euler number 48. See M-33 and the detailed literature crosswalk. [arXiv](https://arxiv.org/abs/1005.4436).
