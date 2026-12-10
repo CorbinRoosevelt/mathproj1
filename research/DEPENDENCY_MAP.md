@@ -441,3 +441,13 @@ The dependency chain is
 `six pairwise-coprime physical gcd atoms + three exact matching-triangle normalizers -> valuation-leader star (VALUATION_LEADER_STAR_THEOREM_2026-12-10.md) -> weighted profile`.
 
 For an atom-supported prime with endpoint valuations r,s, the three positive star-leg valuations are (r+s, |r-s|, |r-s|); the sum occurs on the normalized leg corresponding to the supporting atom. Hence the weighted star itself recovers the physical atom and the unordered endpoint valuations. For singleton support it gives (r,r,r). Composing with M-32 in the all-odd rank-two T branch gives an independent torsion-magnitude check: gap for ordinary atoms, sum for diagonal atoms. This is M-83, a local reconstruction theorem, not a global obstruction. The sign still requires the Gaussian orientation character.
+
+## Third-wave Gaussian/common-hypotenuse literature dependencies
+
+The literature chain now has a clear three-part structure:
+
+- Wongpradit–Sangwisut 2023: primitive Gaussian Pythagorean triples factor freely into prime-Gaussian-hypotenuse generators; Lemma 10 gives an exclusive local conjugate/direct composition selector.
+- Korec 1992: simultaneous Gaussian allocations for the three body-diagonal triangles and a common quadratic compatibility equation; its Theorem 3.2 is exactly the face equation (B^2+C^2=G^2), not an additional cuboid constraint.
+- AMRAL 2026: common-hypotenuse Gaussian enumeration, a 2-adic seven-state gate for (g=p^2q), and a 22-orbit unresolved frontier.
+
+The repository adds the physical six-atom normalization, M-41/M-42 signed torsion/Gaussian channel, M-53 q_B/q_C E1 composition translation, and M-83 odd-prime weighted star decoder. The unbuilt bridge is a coupled six-triangle Gaussian generator matrix, followed by an exact translation of the AMRAL 2-adic state valuations to the three primitive (q_A,q_B,q_C) body triangles. Keep the odd-prime atom layer and 2-adic common-hypotenuse layer as separate blocks until a proof relates them. Full reading note: THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
