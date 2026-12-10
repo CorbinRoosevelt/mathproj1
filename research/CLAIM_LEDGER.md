@@ -278,3 +278,10 @@ With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
 |---|---|---|---|---|
 | M-45 | E1 is equivalent to (H(r^2+s^2)=W_1W_2, Hrs=2abmn) for positive coprime opposite-parity (r,s); the even parameter has valuation (1+v_2(abmn)). | Hand proof in the standard primitive opposite-parity master-tuple domain | Exact reformulation and 2-adic necessary condition | Does not show the system has no solutions on the Master-Hit quartic; elementary local descent stops after removal of (H=q_Bq_C). |
+
+
+## Sparse local Kummer image and common-twist recovery
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-46 | The four-quotient genus-five Kummer map, although rank 5 with common all-one kernel on F2^6, is injective on the M-28 seven-state local image of Hamming weight at most one. Thus its observations reconstruct the six local sum-edge parities in the odd-prime all-odd rank-two T branch. | Hand proof from M-28/M-29 plus exhaustive F2 audit | Exact sparse-image reconstruction theorem; nonzero output also identifies the support edge through M-34 | Zero output leaves physical-support ambiguity; no signed channel, Selmer contradiction, or global obstruction. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md |
