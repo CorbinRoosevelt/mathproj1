@@ -1,6 +1,6 @@
 # Research protocol for the perfect-cuboid project
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Date:** 2026-12-09  
 **Working branch:** `research/internet-update-2026-12-09`  
 **Purpose:** prevent narrow-result drift, repeated dead ends, overclaiming, and unverified mathematics.
