@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "c7f9d7d63514b687548cba604b6db0b6895a7c10",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 87,
+  "count": 88,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -345,6 +345,12 @@
       "kind": "research_note",
       "blob_sha": "1924b2209529d0c7d564f4e5f26936094ce8036d",
       "size_bytes": 10462
+    },
+    {
+      "path": "qb_qc_residual_parity_audit.py",
+      "blob_sha": "b30e7091950cf811b319f63442b57f1c984d83d2",
+      "size_bytes": 1719,
+      "kind": "python_source"
     },
     {
       "path": "README.md",
