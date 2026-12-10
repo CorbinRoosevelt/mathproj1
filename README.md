@@ -124,3 +124,6 @@ The K3 double-cover model is developed in §§7–8 of the conditional applicati
 
 
 **Conditional Vojta result:** the K3 double-cover branch-resolution audit is now in §8 of the conditional application note. It gives an SNC branch divisor \(B'\sim2(H+\widetilde Q_+)\) with big line bundle, so the smooth double-cover resolution is of general type. Assuming Vojta, rational points on it are not Zariski dense; hypothetical cuboids are confined to a proper union of curves and points. The exceptional curves remain unclassified, so this is not nonexistence. The exact SymPy regression script is [verify_vojta_k3_double_cover.py](verify_vojta_k3_double_cover.py); it was executed and passed.
+
+
+The Vojta exceptional-curve bottleneck is sharpened in §9 of the application note: by Riemann–Hurwitz, only rational curves on the K3 base with 0, 2, or 4 odd branch intersections, or elliptic curves with 0 odd branch intersections, can lift to genus 0 or 1. All other lifts have genus at least two and finitely many rational points by Faltings. Classifying those low-intersection curves is the next task.
