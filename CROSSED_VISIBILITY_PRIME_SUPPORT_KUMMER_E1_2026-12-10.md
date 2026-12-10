@@ -189,3 +189,7 @@ The prime-stratum table in this note can now be read geometrically across all th
 ## Geometric star-code crosslink
 
 The physical support/valuation data in this table also determine a branch-independent six-bit code across the three matching derived triangles: the p-divisible normalized legs are the three edges incident to the unique largest-valuation vertex of the physical K4. In the all-odd rank-two T branch, this center maps to the unique nonunit torsion index. This is a different six-bit space from the sum-K4 Kummer parity vector and should be kept as a separate coordinate layer. See `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
+
+## Weighted-star augmentation (M-83)
+
+The crossed atom/Kummer/E1 table can now be augmented by a valuation-level physical support decoder: the three normalized legs incident to the valuation leader have one sum-weight on the supporting atom and two equal gap-weights. This recovers the physical atom and endpoint valuations, but does not by itself recover the E1 side or Gaussian torsion sign. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
