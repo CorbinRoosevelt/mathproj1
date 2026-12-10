@@ -117,3 +117,6 @@ A new keyword-guided literature map follows the repository's six-atom/K4, genus-
 
 
 Latest matrix synthesis: [M-34 unified prime-local fingerprint](UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md), with [exact F2 audit](unified_prime_fingerprint_audit.py). It joins the physical gcd atoms to torsion valuation weights and the genus-five two-face Kummer pattern without identifying the underlying graphs or claiming a global obstruction.
+
+
+Latest torsion-sign refinement: [M-35 signed torsion residue character](TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md) gives an exact residue formula for the sign of the selected nonunit t_i and identifies the missing local orientation bits; the [local audit](torsion_sign_residue_character_audit.py) checks the valuation identity, not global cuboid realizability.
