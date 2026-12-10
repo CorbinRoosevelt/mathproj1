@@ -183,3 +183,30 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 ## M-32 — exact torsion-valuation magnitudes
 
 **Status:** hand proof in scope. For odd p|N in the all-odd rank-two Kummer-T branch, the unique nonunit t_i has exact magnitude equal to the endpoint valuation gap on ordinary-edge atoms u,v,e; the endpoint valuation sum on diagonal atoms q_A,q_B,q_C; and the lone valuation on singleton A,B,C supports. D-only support is impossible. The sign remains dependent on which sum/difference factor has the high valuation. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`. This is a local magnitude theorem, not a global obstruction.
+
+
+## M-33 — Gaussian Picard lattice and orbifold-volume consistency
+
+**Status:** conditional consistency check, not an independently proved ball-uniformization theorem.
+
+Stover's standard Gaussian Hermitian form
+\[
+H_s=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}
+\]
+is integrally equivalent to Sato's
+\[
+H_0=\operatorname{diag}(1,1,-1)
+\]
+through
+\[
+P=\begin{pmatrix}0&1&1\\1&-1&-1\\1&0&-1\end{pmatrix},
+\qquad \det P=1,\qquad P^*H_sP=H_0.
+\]
+Thus the base Gaussian Picard lattices are conjugate over \(\mathrm{GL}_3(\mathbb Z[i])\). Stover 2011, §5.3, gives orbifold Euler–Poincaré characteristic \(1/32\) for this maximal Gaussian Picard group. If Sato's reported level-four index \([\Gamma_1:\Lambda]=1536\) is correct, then
+\[
+\chi_{\mathrm{orb}}(\mathbb B^2/\Lambda)
+=1536\cdot\frac1{32}=48,
+\]
+exactly matching Sato's reported orbifold Euler number.
+
+This is an independent volume consistency check on the reported lattice index and ball quotient. It does not prove the index, the uniformization, or Sato's genus-at-most-one classification. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md; sources SRC-STOVER11, SRC-KNS89, and SRC-SATO.
