@@ -251,3 +251,8 @@ The exact identity is f1−M=(U1U2)^2, where M=T² and f1=S². Thus a hypothetic
 ## M-40 — three primitive cuboid triangles and exact gcd gluing (2026-12-10)
 
 The M-39 normalizations are exactly physical triangle gcds: with (g=gcd(U_1,U_2)), (e=gcd(B,C)), (q_C=gcd(E,C)), and (q_A=gcd(A,G)), one has (d=ge), (g_0=gq_C), and (h=gcd(T,U_1U_2)=gq_A). Thus the three normalized Gaussian integers are ((B+iC)/e), ((E+iC)/q_C), and ((G+iA)/q_A), representing the three cuboid right triangles. Their shared sides give the exact three-parameter-pair gluing equations in the M-40 note. This is a precise coordinate bridge, not a new obstruction: the side-gluing system has not been shown insoluble.
+
+
+## M-41 — Gaussian gcd channels are complementary signed-master bundles (2026-12-10)
+
+**Status:** exact hand proof in the standard primitive opposite-parity master-tuple domain. With the four pairwise-coprime signed gcd factors, Peschmann's Gaussian gcds satisfy G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+} and G_-=gcd(am-bn,an-bm)=d_{++}d_{--}. For p|q_A, M-38's residue rho_1 is −1 exactly when p|G_+ and +1 exactly when p|G_-. Peschmann Remark 4.20 gives G_+²|f1 and G_-²|f1, so q_A primes have f1 valuation at least two and cannot be exponent-one or outside-parameter blockers. The result refines Proposition 4.21's disjointness, but does not constrain the symmetric Gaussian-prime part or prove E1. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py.
