@@ -1,7 +1,8 @@
 # The fifth elliptic factor has an explicit doubled point and half
 
 **Date:** 2026-12-10  
-**Status:** exact construction on the fifth elliptic quotient of the genus-two product quotient. This extends the four explicit elliptic halves in Cipollini's presentation, but does not identify the paper's undefined full-five descent.
+**Claim:** M-90  
+**Status:** exact construction on the complementary elliptic quotient of the triple-product genus-two curve. It extends the four explicit elliptic halves in Cipollini's presentation, but does not identify the paper's undefined full-five descent.
 
 ## 1. The genus-two product quotient and its second elliptic quotient
 
@@ -74,7 +75,7 @@ For a split cubic
 \[
 E:\quad y^2=(x-e_1)(x-e_2)(x-e_3),
 \]
-if \(P=(x_0,y_0)\) and \(r_i^2=x_0-e_i\), \(r_1r_2r_3=y_0\), the standard tangent formula gives
+if \(P=(x_0,y_0)\) and \(r_i^2=x_0-e_i\), \(r_1r_2r_3=y_0\), the tangent formula gives
 \[
 Q=\left(
 x_0+r_1r_2+r_1r_3+r_2r_3,\,
@@ -126,9 +127,7 @@ This is exactly the same \(3\times3\) pairwise-product matrix
 \[
 H_3=
 \begin{pmatrix}
-0&1&1\\
-1&0&1\\
-1&1&0
+0&1&1\\1&0&1\\1&1&0
 \end{pmatrix}
 \]
 that appears in the three pairwise elliptic halves, in \(Q_\Sigma\), and as the linear part of the Gaussian torsion-orientation map O2.
@@ -160,7 +159,50 @@ For comparison, the fourth simple quotient has
 \]
 Thus the two elliptic factors of the genus-two quotient carry correlated pairwise-product Kummer images, with input triples \((y_U+y_V,y_U+y_W,y_V+y_W)\) and \((r_U+r_V,r_U+r_W,r_V+r_W)\).
 
-## 4. What this adds to the five-factor geometry
+## 4. The weighted-sum difference identities
+
+Put
+\[
+K_{UV}=VE+UG,\quad K_{UW}=WE+UD,\quad K_{VW}=WG+VD,
+\]
+and define the corresponding difference forms by changing the middle plus signs to minus signs. Using
+\[
+C/A=V/U,\quad W^2=U^2+V^2,\quad
+E^2=A^2+B^2,\quad G^2=B^2+C^2,\quad D^2=B^2+F^2,
+\]
+one obtains the exact identities
+\[
+\boxed{
+\begin{aligned}
+(VE+UG)(VE-UG)&=(V^2-U^2)B^2,\\
+(WE+UD)(WE-UD)&=V^2B^2,\\
+(WG+VD)(WG-VD)&=U^2B^2.
+\end{aligned}
+}
+\]
+The last two products are squares. The first is the exceptional pair and is controlled by \(V^2-U^2=(V-U)(V+U)\). This mirrors the one-exception pattern in the six unweighted sum/difference identities of M-28, but now the exceptional pair is the pair of legs \(U,V\) of the second Euclid triangle.
+
+The three weighted Kummer inputs can also be written
+\[
+r_U+r_V=\frac{VE+UG}{UVB},\quad
+r_U+r_W=\frac{WE+UD}{UWB},\quad
+r_V+r_W=\frac{WG+VD}{VWB}.
+\]
+Consequently the three Kummer coordinates of \(Q_B\), modulo squares, are
+\[
+\left[
+\frac{K_{UV}K_{UW}}{VW}
+\right],\quad
+\left[
+\frac{K_{UV}K_{VW}}{UW}
+\right],\quad
+\left[
+\frac{K_{UW}K_{VW}}{UV}
+\right].
+\]
+This is the exact bridge from the fifth elliptic factor to the Euclid-leg arithmetic. It is a new local-data channel, not yet a new restriction.
+
+## 5. What this adds to the five-factor geometry
 
 The five elliptic factors now all have a distinguished rational point that is explicitly twice a rational point:
 - three pair-character factors \(E_{UV},E_{UW},E_{VW}\);
@@ -171,7 +213,7 @@ This is stronger than merely knowing the Jacobian is isogenous to five elliptic 
 
 It may be useful in reconstructing the common descent used in the 968-fiber proof, but it is **not** that descent. A product of five elliptic Kummer maps does not automatically equal the Jacobian's full 2-Selmer map: the isogeny kernel, 2-primary gluing, and local conditions must be included. The source's phrase full-five remains undefined until its companion package supplies those data.
 
-## 5. Prior-art and scope boundary
+## 6. Prior-art and scope boundary
 
 - The genus-two quotient, its two elliptic quotients, and the five-factor Jacobian isogeny are already reconstructed in the 968-fiber branch's docs/61.
 - Cipollini explicitly gives halves on the three pairwise elliptic quotients and on \(\mathcal E_\Sigma\).
@@ -179,7 +221,7 @@ It may be useful in reconstructing the common descent used in the 968-fiber proo
 - No claim is made that this is the intended meaning of full-five, or that it proves the 968-fiber theorem independently.
 - No global cuboid obstruction follows; the point is induced by an already hypothetical genus-five rational point.
 
-## 6. Crosslinks and next target
+## 7. Crosslinks and next target
 
 - GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md — physical point on the genus-five curve (M-26).
 - GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md — first three explicit halves and six-sum K4 (M-27).
