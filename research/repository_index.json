@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "23d7bd90f588c0ef1858bae888e757342199b284",
-  "count": 152,
+  "snapshot_commit": "72c3f27993879476beda957b060fdc4052bf9d40",
+  "count": 154,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "2010237db76893851cb151ff0f6b12b5a39e1fd4",
-      "size_bytes": 11463,
+      "blob_sha": "f263481c2818633535c9e342fa044bcb989a288d",
+      "size_bytes": 11651,
       "category": "structured_data"
     },
     {
@@ -203,8 +203,8 @@
     },
     {
       "path": "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
-      "blob_sha": "560702b1589d532d63eb90f1f0f9cad19ed3e923",
-      "size_bytes": 6784,
+      "blob_sha": "e9234d5d23978be6b5d3b4ecc2fc0a2165e9339c",
+      "size_bytes": 7212,
       "category": "research_note"
     },
     {
@@ -605,8 +605,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ec531fdc0ba41182569958dfd152dbee5b8714c9",
-      "size_bytes": 13695,
+      "blob_sha": "8289cd3c3288adbb3d4166966ada551e6a2aa822",
+      "size_bytes": 14061,
       "category": "governance"
     },
     {
@@ -647,14 +647,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "ce56e35317d3202d33d9269a6b4075e8e2f9fbb0",
-      "size_bytes": 30818,
+      "blob_sha": "18ea9aaec0bbdc4bdada57deebf4bcca65dab4d5",
+      "size_bytes": 31615,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "e07191db4f3373fbdedd645eef4201cc23b13a79",
-      "size_bytes": 70255,
+      "blob_sha": "4d67240ce4a86753c07a0afd9cf369009590ce8d",
+      "size_bytes": 71679,
       "category": "structured_data"
     },
     {
@@ -671,8 +671,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ab3240368b38e7e86fcf1c5176631ca76c53dda7",
-      "size_bytes": 25047,
+      "blob_sha": "954662682ca8f2501a7eb645bd8ee2164518b051",
+      "size_bytes": 25385,
       "category": "research_note"
     },
     {
@@ -683,8 +683,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "e19662d71f1a50b78e2c2b7da4380887fa55533e",
-      "size_bytes": 41304,
+      "blob_sha": "77976df8258dac16024ca4ccbe5f3d09faa742c3",
+      "size_bytes": 42119,
       "category": "research_note"
     },
     {
@@ -763,6 +763,18 @@
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
       "blob_sha": "833a4766cebaa6a16d165c8d110318bbcd994cc1",
       "size_bytes": 8657,
+      "category": "research_note"
+    },
+    {
+      "path": "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+      "blob_sha": "61b2c629e1fdd6dd1e647068288161115a9eeab5",
+      "size_bytes": 5135,
+      "category": "research_note"
+    },
+    {
+      "path": "torsion_sign_residue_character_audit.py",
+      "blob_sha": "e4189eca8359197b83be0ff756949b134e39ff96",
+      "size_bytes": 1778,
       "category": "research_note"
     },
     {
@@ -863,8 +875,8 @@
     },
     {
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
-      "blob_sha": "d4d6ae72b3f708a0cd8e4db294600427743eb548",
-      "size_bytes": 7415,
+      "blob_sha": "745d69542ca4a3bbb1b6b5101c6fba541f739600",
+      "size_bytes": 7970,
       "category": "research_note"
     },
     {
