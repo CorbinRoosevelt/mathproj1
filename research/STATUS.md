@@ -340,3 +340,5 @@ A new exact synthesis combines M-28 and M-29. The full 12x6 four-quotient Kummer
 ## Signed local-to-global consolidation (M-47, 2026-12-10)
 
 The q_A local fingerprint now has an exact endpoint in the global E1 factorization. For odd p|q_A, the physical support and M-32 fix t_1 and its absolute valuation; M-46 recovers the second-K4 sum-parity state when nonzero; M-35/M-41/M-42 identify the independent torsion sign with G_+ versus G_-; and M-44's coprime factorization f_1=R_0L_0 with gcd(R_0,L_0)=1 makes that sign choose the unique E1 side containing p. New M-47 states that after removing the known Gaussian square G_+^2 or G_-^2, the residual exponent on that side must be even if E1 holds. This is a precise local-to-global compatibility condition, not an obstruction: both signs remain possible, other primes must also satisfy square parity, and analogous Gaussian channels outside q_A are unknown. See SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md.
+
+M-48's bounded regression audit passed on 23,104 admissible master-tuple quadruples and 6,542 common-content prime incidences. The audit does not replace the hand proof or extend its scope.
