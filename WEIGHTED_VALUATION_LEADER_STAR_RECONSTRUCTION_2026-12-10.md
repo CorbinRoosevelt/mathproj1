@@ -64,7 +64,7 @@ v_p(AB/K_C)=a-b.
 \]
 The case \(b>a\) is the same with center \(B\). The \(AC\) and \(BC\) cases follow by the corresponding explicit vertex permutations. If the support is a diagonal edge, for example \(AD\), with \(a>d>0\), substitution gives
 \[
-v_p(AD/K_A)=v_p(AC/K_B)=v_p(AB/K_C)=a-d.
+v_p(AD/K_A)=a+d,\quad v_p(AC/K_B)=v_p(AB/K_C)=a-d.
 \]
 The reverse leader and the other two diagonal edges are symmetric. This proves every row.
 
@@ -76,7 +76,7 @@ Under the additional all-odd rank-two Kummer-\(T\) hypotheses, M-32 gives the ma
 - diagonal atom \(AD,BD,CD\): \(|v_p(t_i)|\) is the endpoint sum;
 - singleton \(A,B,C\): \(|v_p(t_i)|\) is the lone vertex valuation.
 
-Thus the weighted star and M-32 together reconstruct the two positive endpoint valuations, unordered, in every atom-supported case:
+Thus the weighted star alone reconstructs the support atom and the two positive endpoint valuations, unordered, in every two-vertex case: the unique sum-leg identifies the supporting physical edge, while the repeated gap and sum recover the endpoints. M-32 then supplies an independent torsion-magnitude cross-check in the T branch:
 
 - **ordinary atom:** the unique sum-leg value \(s=r_1+r_2\), together with the repeated gap \(g=|r_1-r_2|\), gives \(\{r_1,r_2\}=\{(s+g)/2,(s-g)/2\}\);
 - **diagonal atom:** the common star value \(g=|r_X-r_D|\), together with \(\tau=|v_p(t_i)|=r_X+r_D\), gives \(\{r_X,r_D\}=\{(\tau+g)/2,(\tau-g)/2\}\);
@@ -88,10 +88,7 @@ This is a local reconstruction theorem: in the T branch, the three normalized-tr
 
 ## 4. Why this adds information beyond the unweighted star
 
-The unweighted star vector only says which three normalized legs are divisible by \(p\). The weighted profile distinguishes:
-- ordinary-edge support, where one incident normalized leg carries the endpoint **sum** and the other two carry the **gap**;
-- diagonal-edge support, where all three incident legs carry the **gap**;
-- singleton support, where all three carry the lone valuation.
+The unweighted star vector only says which three normalized legs are divisible by \(p\). The weighted profile distinguishes singleton support from every two-vertex atom support. For every atom edge—ordinary or diagonal—one incident normalized leg, exactly the leg corresponding to the supporting physical edge, carries the endpoint **sum**; the other two carry the **gap**. M-32 then distinguishes the two edge types by whether the torsion magnitude is the gap (ordinary edge) or the sum (diagonal edge).
 
 This provides a second, valuation-level decoder complementary to M-22's parity decoder of the six physical gcd atoms. M-22 identifies atom parity from six binary observations; the weighted star reads the endpoint valuation geometry after the three matching normalizations. Their coordinates are not the same and should not be conflated.
 
