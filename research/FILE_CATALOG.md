@@ -296,3 +296,7 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## Six-triangle Gaussian network
 - SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md — M-50; maps all six physical gcd atoms to the six primitive Pythagorean/Gaussian triangles and completes the three body-diagonal representations of the same E1 norm.
+
+
+## q_B/q_C residual Gaussian orientation
+- QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md — M-51; exact factorization of the q_B/q_C residual Brahmagupta selector into torsion sign, body-triangle Gaussian orientation, and the shared master factor K/T. Records the face-triangle contribution and the unresolved gluing factor.
