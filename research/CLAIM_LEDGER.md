@@ -302,3 +302,8 @@ M-49 extends the signed rho_1/G_± channel from q_A to every odd prime in g=gcd(
 ## M-50 — six physical atoms / six Gaussian triangle network (2026-12-10)
 
 The six physical gcd atoms are exactly the six leg-gcd normalizers of the three face and three body-diagonal Pythagorean triangles. Each normalized Gaussian integer is primitive with square norm. In master coordinates, the two odd-edge face triangles are the Euclid squares, the B,C,G face triangle is the master square, and the three body-diagonal representations have coordinate gcds gq_A,gq_B,gq_C but all represent the same E1 norm g²D². The q_B body-triangle representation omitted from the earlier M-40 display is now explicit. This is a structural reformulation, not a new obstruction. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
+
+
+## M-51 — q_B/q_C residual Gaussian orientation factorization (2026-12-10)
+
+On the equal-valuation q_B and q_C strata, the residual Brahmagupta leading-unit selector factors exactly as \(\lambda_p=\rho_2\theta_B(K/T)\) or \(\lambda_p=\rho_3\theta_C(K/T)\), where \(\theta_B=F/B\) and \(\theta_C=E/C\) are normalized body-triangle Gaussian coordinate ratios. The face triangle \((B,C,G)\) supplies the \(G/C\) or \(G/B\) orientation factor inside \(\rho_2,\rho_3\). This isolates the still-unproved body/master compatibility factor; it does not establish a side selector or obstruction. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
