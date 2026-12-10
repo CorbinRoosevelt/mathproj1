@@ -1376,6 +1376,31 @@
       "source_ids": [
         "SRC-CIP"
       ]
+    },
+    {
+      "id": "M-31",
+      "statement": "The M-30 two-face local Kummer support pattern is a single-edge state in the dual K4 on the four genus-five elliptic quotient halves. For odd p|N in the all-odd rank-two T branch, the five atom strata v,e,q_A,q_B,q_C and singleton-B support map bijectively to the six dual edges when their local parity bit is nonzero; u and singleton-A/C give zero, and singleton-D is impossible.",
+      "status": "hand_proof_in_scope",
+      "scope": "Combinatorial reformulation of M-28 through M-30; odd p|N in the all-odd rank-two Kummer-T branch",
+      "evidence": "Explicit face/edge incidence table for the sum K4 and the M-30 physical support-to-edge table",
+      "depends_on": [
+        "M-28",
+        "M-29",
+        "M-30"
+      ],
+      "source_files": [
+        "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
+        "GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md"
+      ],
+      "gaps": [
+        "Adds no new arithmetic beyond M-28 through M-30.",
+        "The local parity bit may vanish; no nontriviality is forced.",
+        "No local Selmer contradiction or global perfect-cuboid obstruction.",
+        "Absolute novelty outside the inspected repository/literature is not established."
+      ],
+      "source_ids": [
+        "SRC-CIP"
+      ]
     }
   ]
 }
