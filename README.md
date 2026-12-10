@@ -129,3 +129,6 @@ The next master-coordinate test is recorded in [M-37: the 5-adic master-tuple si
 
 
 M-38 now resolves the signed-gcd part of the q_A sign question: the torsion residue is the character of the signed gcd channel containing the prime. Excluding d_{--} for a perfect cuboid still leaves both signs, and two positive Master-Hits realize both signs with the same E1 5-adic signature and exponent-one blockers. The remaining possible discriminator is the additional space-diagonal square condition itself. See [M-38](QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md).
+
+
+M-39 sharpens the E1 target: because f1−M=(U1U2)^2, simultaneous master and E1 squares force a second primitive Pythagorean triple and two linked Gaussian-square parameterizations. The shared coordinate is controlled by d/g0. This is a new necessary-condition package, not yet a contradiction. See [M-39](NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md).
