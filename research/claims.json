@@ -1809,6 +1809,34 @@
         "The ordinary atoms u,v,e have not been mapped into R,L,H and G_± by this claim.",
         "This is a local necessary condition for E1, not a global obstruction or perfect-cuboid nonexistence result."
       ]
+    },
+    {
+      "id": "M-49",
+      "statement": "Every odd p|g=gcd(U_1,U_2) lies in exactly one signed d-channel and exactly one of G_+,G_-. Its physical support is u=(A,C) with A>C if v_p(U_1)>v_p(U_2), v=(A,B) with A>B if the reverse inequality holds, or singleton A/q_A if the valuations are equal; in every case t_1 is the unique nonunit. The M-35 sign rho_1=(E/B)(F/C) extends to all such p and selects G_- (positive sign) or G_+ (negative sign), hence the corresponding exclusive E1 factor R_0 or L_0. For the full six atoms, q_B/q_C are common H-content primes, while e and the g-external parts of u,v are absent from R,L.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes in g and in the six physical gcd atoms, standard primitive opposite-parity master tuple; torsion-index statements in the all-odd rank-two Kummer-T branch.",
+      "evidence": "Exact master-coordinate dictionary; g=d_{++}d_{--}d_{+-}d_{-+}; direct residue calculation of rho_1 on the four signed channels; M-44 gcd(R,L)=q_Bq_C and square-extraction divisibilities; direct divisibility tests for e and g-external u,v.",
+      "depends_on": [
+        "M-23",
+        "M-24",
+        "M-25",
+        "M-35",
+        "M-41",
+        "M-44",
+        "M-48"
+      ],
+      "source_files": [
+        "FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md",
+        "full_physical_atom_e1_support_audit.py",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md"
+      ],
+      "gaps": [
+        "This classifies primes for the first E1 Brahmagupta factorization only; the other two E1 norm orientations and their own factor gcds remain to be derived.",
+        "For q_B/q_C, rho_2/rho_3 are not yet linked to a residual-side selector.",
+        "The invisible layer e and g-external u/v must be controlled by the other E1 orientations, master Gaussian square, or congruent-curve/Kummer constraints.",
+        "No global E1 obstruction or perfect-cuboid nonexistence theorem follows."
+      ]
     }
   ]
 }
