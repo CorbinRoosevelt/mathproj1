@@ -101,3 +101,16 @@ This is deliberately a **living bibliography**, not a claim of exhaustive covera
 ## Second-wave source supplement
 
 The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The canonical registry now contains 87 distinct source records.
+
+
+## 8. Deep modular, Picard-lattice, and low-genus curve literature (new)
+
+- **Michael Stoll and Damiano Testa, “Curves on the surface of cuboids,” Math. Comp. (2026), DOI 10.1090/mcom/4238.** Full Picard group of rank 64 and discriminant −2^28, Galois/automorphism saturation, algebraic Brauer group, 11 genus-5 fibrations and their genus-1/2/3 quotients, 15 elliptic fibrations on the Euler-brick K3 quotient, and complete classification of integral curves of degree at most 6. [Open manuscript](https://wrap.warwick.ac.uk/id/eprint/48790/2/WRAP-Curves-surface-cuboids-26.pdf).
+- **Nils Bruin, Jordan Thomas, Anthony Várilly-Alvarado, “Explicit computation of symmetric differentials and its application to quasi-hyperbolicity,” Algebra & Number Theory 16 (2022), 1377–1405, DOI 10.2140/ant.2022.16.1377; arXiv:1912.08908.** On the full cuboid surface, nonexceptional rational curves must pass through at least seven nodes; genus-one curves at least two.
+- **Natalia García-Fritz and Giancarlo Urzúa, “Families of explicit quasi-hyperbolic and hyperbolic surfaces,” Math. Z. 296 (2020), 573–593, DOI 10.1007/s00209-019-02439-x; arXiv:1804.07671.** Explicit Vojta/symmetric-differential method for the singular cuboid surface and related general-type surfaces.
+- **Andrew Bremner, “The rational cuboid and a quartic surface,” Rocky Mountain J. Math. 18 (1988), 105–122, DOI 10.1216/RMJ-1988-18-1-105.** Elliptic pencils on a quartic surface arising from a relaxed cuboid system.
+- **W. J. A. Colman, “Some Observations on the Classical Cuboid and Its Parametric Solutions,” Fibonacci Quarterly 26 (1988), 338–343.** Iterated two-parameter Euler-brick parametrizations and a residual quartic square condition; parameter families may overlap.
+- **W. J. A. Colman, “On Certain Semi-Perfect Cuboids,” Fibonacci Quarterly 26 (1988), 54–57.** Family-specific exclusion for a semi-perfect category.
+- **Narumiya–Shiga (2001), “On certain rational cuboid problems,” Nihonkai Math. J. 12, 75–88; Beukers–van Geemen (1995), unpublished “Rational cuboids”; Ronald van Luijk (2000), *On perfect cuboids*, thesis.** Important antecedents for semi-perfect K3/Kummer constructions and the full-surface geometry. Read the primary texts before relying on detailed statements.
+
+**Crosswalk note.** These references now connect the repository's curve-lift/branch-count work to the full box surface's exceptional-divisor intersection bounds, and connect torsion-intersection to the level-8 modular interpretation. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. Do not conflate the Stoll–Testa K3 quotients, the six-line auxiliary K3, the product-only K3, and semi-perfect Kummer surfaces without explicit maps.
