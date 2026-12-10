@@ -1373,3 +1373,26 @@ With \(d_{++}=\gcd(a+b,m_0+n)\), the square factor \(s\) is the full part of \(d
 \boxed{(g/s)^2=(d_0q)^2\mid xyz=m.}
 \]
 The full prime-by-prime proof is appended to PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md. This is a necessary compatibility condition, not a contradiction.
+
+
+## §61. All-odd Kummer-T prime allocation sharpened to every prime of N (2026-12-09)
+
+In the all-odd Kummer target (T=(N,0)) branch, the corrected Kummer conditions give
+[
+[q]=[N],qquad A=prod_i(1+t_i)inmathbb Q^{*2},qquad
+B=prod_i(1-t_i)inmathbb Q^{*2}.
+]
+Using the square condition on (A), a valuation argument now proves that for **every** prime (pmid N), exactly one of (v_p(t_1),v_p(t_2),v_p(t_3)) is nonzero, and that valuation is odd. This improves the earlier local denominator-allocation note, which obtained the exactly-one conclusion only for (p=2) or (pequiv3pmod4). The missing case of three nonzero valuations is ruled out: all-positive is incompatible with the compatibility sum; two-negative has a unique least-valuation pair product; one-negative/two-positive gives (v_p(A)) equal to the negative odd valuation; all-negative gives (v_p(A)) equal to the odd sum of three valuations.
+
+For reduced fractions (t_i=a_i/b_i), define (D_i=b_jb_k-a_ja_k) and (S_i=b_jb_k+a_ja_k). The unique nonzero valuation and the compatibility equation show that each (pmid N) divides one of (D_i,S_i). Hence the stronger global divisibility and denominator bound are
+[
+oxed{Nmidprod_iD_iS_i,qquad
+N<(b_1b_2b_3)^4.}
+]
+The full proof and scope limitations are recorded in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. This is a genuine branch-specific strengthening, not a contradiction: denominators may grow, so it does not bound (N) absolutely or eliminate the branch.
+
+## §62. Audit of Asiryan's fixed-N real-coset lemma (2026-12-09)
+
+The v2 primary text of Asiryan arXiv:2609.38650 was checked directly. The apparent gap in the three-nonconstant-projection case of Lemma 2 is not present. With (A_i) the inverse image of (T_+=(N,0)) and (Z_i) the inverse image of (O), the angle identity gives (A_isubseteq Z_jcap Z_k); the (A_i) are pairwise disjoint. Thus, for fixed (j), the two disjoint subsets (A_i,A_ksubset Z_j) give (n_jge n_i+n_k), cyclically, an impossibility. The constant-projection case and the descent from geometric cosets to rational torsion differences were also checked.
+
+Audit note: ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md. This resolves that specific third-party review concern in favor of the paper's proof. It does not independently reprove the cited quantitative Mordell–Lang theorem or the weighted rank-statistics inputs. The fixed-N conclusion remains finiteness, not emptiness.
