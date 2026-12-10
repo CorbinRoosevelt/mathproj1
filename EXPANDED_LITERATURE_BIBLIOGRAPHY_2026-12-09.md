@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-09  
 **Branch:** `research/internet-update-2026-12-09`  
-**Registry:** `research/sources.json` (99 source records after the rational-cuboid and CN literature expansion)
+**Registry:** `research/sources.json` (101 source records as of 2026-12-10)
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
@@ -100,7 +100,7 @@ This is deliberately a **living bibliography**, not a claim of exhaustive covera
 
 ## Second-wave source supplement
 
-The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The canonical registry now contains 87 distinct source records.
+The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md](SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md). It recovers the Spohn–Chein–Lagrange derived-cuboid chain, Colman's iterative and Gaussian-integer papers, Luca's square-triangle equivalence, Freitag–Salvati Manni's theta-function model of the full box variety, Hartshorne–van Luijk's related K3 surface, and further K3/Kummer/elliptic-surface method references. The historical section counts above describe earlier snapshots. The canonical registry now contains 101 distinct source records as of 2026-12-10.
 
 
 ## 8. Deep modular, Picard-lattice, and low-genus curve literature (new)
@@ -125,3 +125,14 @@ The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_
 - **Benjamin D. Sokolowsky, Amy G. VanHooft, Rachel M. Volkert, and Clifford A. Reiter, “An infinite family of perfect parallelepipeds,” Math. Comp. 83 (2014), 2441–2454, DOI 10.1090/S0025-5718-2013-02791-3.** Infinite family with two nonparallel rectangular faces; the paper develops conjectures whose truth would imply no perfect cuboid.
 
 See `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` for the exact proposed crosswalks and scope cautions.
+
+
+## 10. Beauville, level-8 modular curves, and Gaussian character literature (2026-12-10)
+
+- **Arnaud Beauville, “A tale of two surfaces,” arXiv:1303.1910 (2013).** The cuboid surface is the canonical quotient of a product of two genus-five curves by a free diagonal \((\mathbb Z/2)^2\)-action; the genus-five curves are étale covers of genus-two curves determined by Lagrangian 2-torsion. It also connects this surface to a double étale cover of the Schoen surface. [arXiv](https://arxiv.org/abs/1303.1910).
+- **Stoll–Testa, “Curves on the surface of cuboids,” Math. Comp. (2026), DOI 10.1090/mcom/4238, §4.** The explicit genus-five curve is the modular curve \(X(8)\), and the full cuboid surface is \((X(8)\times X(8))/G_0\) over \(\mathbb Q(i)\), with \(G_0\cong(\mathbb Z/2)^3\) acting diagonally by sign changes. [Accepted manuscript](https://wrap.warwick.ac.uk/id/eprint/48790/2/WRAP-Curves-surface-cuboids-26.pdf).
+- **Freitag–Salvati Manni, “Parametrization of the box variety by theta functions,” Michigan Math. J. 65 (2016), 675–691; arXiv:1303.6495.** Gives theta-function coordinates and the modular quotient of two level-eight modular curves by a diagonal level-four subgroup; also identifies a Kummer quotient and a level-4/8 elliptic moduli problem. [arXiv](https://arxiv.org/abs/1303.6495).
+- **John Ramsden and Ruslan Sharipov, “Two and three descent for elliptic curves associated with perfect cuboids,” arXiv:1303.0765 (2013).** Primary 37-page manuscript read. Studies two parameter-dependent Mordell-curve families with 2-isogeny descent in the rational-2-torsion case and 3-descent otherwise. Its parameter \(N_0\) is unrelated notation to the repository's squarefree invariant \(N\); no exact master-tuple coordinate map is known. [arXiv](https://arxiv.org/abs/1303.0765).
+
+The detailed crosswalk is in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md. It records the three Gaussian twist classes \(2\\xi,\\xi^2-1,\\xi^2+1\), their pairwise elliptic twists, the exact derived-triangle gcd products in the six physical atom coordinates, and the rank-two \(\\mathbb F_2\) character matrix. The global \(X(8)\) curve must not be conflated with Cipollini's genus-five master-tuple fibre curve.
+
