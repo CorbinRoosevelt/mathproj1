@@ -5,7 +5,7 @@
 This repository is a research database, not a single linear proof. Its notes contain results with different scopes and evidence levels. Start with the canonical knowledge base below rather than the chronological handoff.
 
 ## Current theorem consolidation (2026-12-10)
-- [M-theorem consolidation map](M_THEOREM_CONSOLIDATION_2026-12-10.md) — consolidates 54 component M-claims into 12 active theorem families (M-55–M-66), with a lossless archive of every original claim and explicit cross-coordinate dependency structure.
+- [M-theorem consolidation map](M_THEOREM_CONSOLIDATION_2026-12-10.md) — consolidates 54 original component M-claims into 7 active theorem families (M-75–M-81), with lossless archives of all original claims and intermediate family layers, plus the unified prime-local/Gaussian structure.
 
 ## Canonical navigation
 - [Torsion sum–difference / atom-support bridge](TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md) — rationalizes each half-angle parameter and gives a necessary endpoint-incidence restriction on its prime support.
