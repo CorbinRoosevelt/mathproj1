@@ -127,3 +127,8 @@ Cross-program links: ATOM_VISIBILITY_MATRIX_2026-12-09.md shows the residual cla
 ## Graph-theoretic crosslink
 
 See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## Minimal-decoder crosslink (M-22)
+
+The unique-5-atom theorem makes the six-atom parity vector one-hot at p=5. The M-22 minimal decoder therefore identifies the unique atom containing 5 from the six observations (physical A,B,C parities; product-only u,v; opposite-edge class u q_B). The E1 normalization signature is a second local encoding of this same prime. The map from the identified atom to a Kummer-T half-angle index is still open. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
