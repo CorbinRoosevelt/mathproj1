@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "07f539c28a20861fc2eefb1850dd4c1150447e73",
+  "snapshot_commit": "5e2d9a399631d12e1ea2c65f40a0eb47d46fd04d",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 74,
+  "count": 75,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -177,9 +177,15 @@
       "kind": "research_note"
     },
     {
+      "path": "LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md",
+      "blob_sha": "e47236d5af844cc8f0fc811c663aa7c1a6c2535b",
+      "size_bytes": 18920,
+      "kind": "research_note"
+    },
+    {
       "path": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
-      "blob_sha": "a971cbd2bb763c3d4c6453de7d07876280df7704",
-      "size_bytes": 22723,
+      "blob_sha": "b3531ad8115a29ab84002b222c3be59ddd5b7a84",
+      "size_bytes": 23156,
       "kind": "research_note"
     },
     {
