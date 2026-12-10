@@ -146,3 +146,6 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 
 **M-25 corollary.** Every odd prime \(p\mid N\) in the all-odd rank-two T branch divides at least one of \(A,B,C\); equivalently \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). The D-only support is impossible by the product-difference identities and K-02.
+
+
+**M-25 edge-factor corollary.** Let \(N_i\) be the product of odd primes \(p\mid N\) whose unique nonunit is \(t_i\). Then \(N_{\rm odd}=N_1N_2N_3\), the \(N_i\) are pairwise coprime, and \(N_1\mid A,\ N_2\mid B,\ N_3\mid C\). This follows from the complete support-to-index table in DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
