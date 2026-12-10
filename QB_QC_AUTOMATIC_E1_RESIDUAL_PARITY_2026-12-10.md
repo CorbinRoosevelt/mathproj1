@@ -206,3 +206,8 @@ No absolute novelty claim is made and no perfect-cuboid nonexistence result foll
 ## 7. Finite regression audit
 
 The companion `qb_qc_residual_parity_audit.py` enumerates primitive Euclid triples with parameters up to 79, scales 1 through 29, and odd primes 3 through 31. It checks the generic valuation identity for 33,332 scaled-triangle/prime incidences. This is a finite regression check of the Pythagorean valuation mechanism, not a proof of the cuboid gcd identifications or of M-82's universal statement.
+
+
+## Three-matching completion
+
+M-82's primitive product triangle is the first member \(T_A=(AD,BC,EF)\) of the three perfect-matching derived-triangle system. Its normalizer \(K_A=uvq_Bq_C=uvH\) is the complementary four-cycle to the leg matching \((e,q_A)\). The two cyclic companions have normalizers \(K_B=veq_Aq_C\) and \(K_C=ueq_Aq_B\); all three normalizers have square product and rank-two parity matrix. This does not extend M-82's E1 residual valuation formula to the other two triangles, because the E1 factorization \(R,L\) is specifically attached to \(K_A\). See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
