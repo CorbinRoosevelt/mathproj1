@@ -396,3 +396,8 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 ## Coupled six-triangle Gaussian prime generator
 - COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md — 12-coordinate split-prime exponent generator for all six normalized Gaussian triangles, exact nonlinear shared-side gluing equations, and the rank-two body-orientation/torsion-character matrix on q_A/q_B/q_C support.
 - coupled_six_gaussian_generator_audit.py — exhaustive algebraic audit of the six orientation masks, exponent-pair constraints, and the 3x3 F2 character matrix; does not audit shared-side realization.
+
+
+## Cross-triangle Euclid-factor compensation
+- CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md — M-85 signed prime-by-prime parity law for the three matching-triangle Euclid factors, with q_A Gaussian G_+/G_- consequence.
+- cross_triangle_euclid_factor_compensation_audit.py — exhaustive 12-state F2 audit of the M-85 parity code; not a global realization test.
