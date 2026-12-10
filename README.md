@@ -78,4 +78,4 @@ The separate branch 968-fibers-(Cipollini) contains a 968-row method index, but 
 The corrected master-tuple residual estimate is now (q_0^2mid z s^2), hence ((g/sigma)^2mid m s^2); the stronger (q_0^2mid z) and ((g/sigma)^2mid m) remain unproved. See §5 of PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and handoff §60.
 
 
-The corrected product-only/master-tuple bridge now places the one-coordinate factor as \(h_1=h_{1,x}h_{1,y}h_{1,z}\), with \(h_{1,x}=\gcd(h_1,v)\), \(h_{1,y}=\gcd(h_1,u)\), and \(h_{1,z}\mid g\); hence \(h_1\mid guv\) and \(rs_0=guv/h_1\). See correction note §6 and handoff §65.
+The corrected product-only/master-tuple bridge now places the one-coordinate factor as \(h_1=h_{1,x}h_{1,y}h_{1,z}\), with \(h_{1,x}=\gcd(h_1,v)\), \(h_{1,y}=\gcd(h_1,u)\), and \(h_{1,z}\mid d_{++}\); hence \(h_1\mid guv\) and \(rs_0=guv/h_1\). See correction note §6 and handoff §65.
