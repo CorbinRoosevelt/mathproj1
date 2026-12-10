@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b8cdf27a3e8c3dfd57c8a4d769d599a36e80c12c",
+  "snapshot_commit": "a1cce4d869c32e6a97dd78ae2b8f24a58cee01dd",
   "count": 107,
   "entries": [
     {
@@ -53,13 +53,13 @@
     },
     {
       "path": "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
-      "blob_sha": "ff598d564a4d3cb23cf9e3fb549098c48433df07",
-      "size_bytes": 11701,
+      "blob_sha": "8369f225be60b49d4b4348ce75123eb0da2e7ed0",
+      "size_bytes": 12495,
       "category": "research_note"
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "ca8f71b49c42ce9e4f4f47cdf5e63bc06e679a9b",
+      "blob_sha": "c07cc98577dc3b010de0ffb9ec929a79818a3639",
       "size_bytes": 9270,
       "category": "structured_data"
     },
@@ -293,8 +293,8 @@
     },
     {
       "path": "RESEARCH_HANDOFF_2026-12-09.md",
-      "blob_sha": "adf7af06d9c8c6f875930576db4df9e0c6021ebc",
-      "size_bytes": 147025,
+      "blob_sha": "d16249eb9c5aaf1e2c0342fef057f505efe3ed26",
+      "size_bytes": 147088,
       "category": "transcript_or_legacy_note"
     },
     {
@@ -515,8 +515,8 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "52f9a5bc771b1d63ad8771bcc4a2ffe2cd26a4bc",
-      "size_bytes": 5484,
+      "blob_sha": "0b2ed5819096afa1a0cd94ff74cc9d24d5aa468c",
+      "size_bytes": 5529,
       "category": "research_note"
     },
     {
@@ -527,8 +527,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e89f1f1852572fc012c68df56c938d89adee862d",
-      "size_bytes": 11626,
+      "blob_sha": "d27720dcdf61c4841165fd0b8cfb81e5c9cd1030",
+      "size_bytes": 11693,
       "category": "research_note"
     },
     {
@@ -539,14 +539,14 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4a7c958683386aff05a8c0723c5d75d32faff378",
-      "size_bytes": 17081,
+      "blob_sha": "a8708e6ef2859e82675051ed60782faed1be7628",
+      "size_bytes": 17121,
       "category": "structured_data"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "ecefb4f85a6ebaf9cfcc759b31a1193a6eceb282",
-      "size_bytes": 8591,
+      "blob_sha": "c3e9211664013c23764a050aa51ea7af25ed839d",
+      "size_bytes": 9244,
       "category": "structured_data"
     },
     {
@@ -617,8 +617,8 @@
     },
     {
       "path": "verify_p2q_discriminant_obstructions.py",
-      "blob_sha": "64b5507a86b1426548697218b30a8ebdc99ea728",
-      "size_bytes": 2769,
+      "blob_sha": "8f56bf303aad28921c2c900a517cfb176e2978ea",
+      "size_bytes": 4206,
       "category": "computational_script"
     },
     {
