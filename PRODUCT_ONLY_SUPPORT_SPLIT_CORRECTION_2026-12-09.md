@@ -1,0 +1,190 @@
+# Critical correction: product-only support split and normalized quotient
+
+**Date:** 2026-12-09  
+**Branch:** research/internet-update-2026-12-09  
+**Status:** correction of an invalid support inference; corrected valuation structure proved below. No cuboid nonexistence result.
+
+## 1. The error and a concrete diagnostic witness
+
+The note PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md correctly proves the initial support-split lemma:
+- for a prime dividing exactly one coordinate, \(v_p(s)\ge v_p(h)\);
+- for a prime dividing exactly two coordinates, \(v_p(s)=0\);
+- the equal-valuation bad-pair case is excluded.
+
+A later section in that note incorrectly asserted that if \(p\) divides exactly one of \(x,y,z\), then all three factors of
+\[
+R=(x^2+y^2)(x^2-z^2)(y^2-z^2)
+\]
+are \(p\)-adic units. This is false: the other two coordinates can be units while their sum or difference of squares is divisible by \(p\).
+
+For example,
+\[
+(x,y,z)=(355,331,325),\qquad p=13.
+\]
+The triple is odd, ordered, primitive, has \(y^2\ne xz\), has \(R=\kappa^2\) with \(\kappa=4\,349\,280\), and has \(Q>0\). The prime 13 divides \(z\) only, but
+\[
+v_{13}(x^2+y^2)=2,\qquad
+v_{13}(x^2-z^2)=v_{13}(y^2-z^2)=0,
+\]
+so \(v_{13}(\kappa)=1=v_{13}(m)\), and \(13\mid h=\gcd(m,\kappa)\).
+This is a counterexample to the factor-unit inference in the \(R\)-square candidate family, **not** a perfect cuboid: its branch value \(A^2=mS/(m-\kappa)\) is not a rational square.
+
+The fetched finite audit script also found four one-coordinate instances with \(v_p(\kappa)\ge v_p(m)\) among its \(R\)-square, \(Q>0\) candidates up to \(x\le1500\):
+\[
+(355,331,325;13),\ (1081,589,551;29),\
+(1273,1139,1039;17),\ (1447,1437,1307;3).
+\]
+This finite check is diagnostic only; the logical error is already established by the first witness.
+
+## 2. Claims withdrawn
+
+The invalid factor-unit inference was used to assert \(h_1=1\), then \(\gcd(h,s)=1\), \(\gcd(s,m)=1\), and the unnormalized common quotient
+\[
+t=(r^2+k)/s^2,\qquad Q=th^2.
+\]
+It was also used to claim
+\[
+h=\gcd(x,y)\gcd(x,z)\gcd(y,z),\quad
+\operatorname{lcm}(x,y,z)=r^2,\quad
+\operatorname{rad}(m)\mid r,\quad h^2\mid m,\quad
+\gcd(Q,m)=h^2,
+\]
+and to define \(U=xz/h,V=yz/h,W=xy/h\).
+
+**All of these claims are withdrawn in their old form.** In particular, do not use the old \(t\), the old \(Q=th^2\), or any downstream argument that assumes \(s\) is coprime to \(m\). The master-tuple conclusions \(q^2\mid z\) and \((g/s)^2\mid m\) are also withdrawn pending a new proof.
+
+## 3. Correct support-split normalization
+
+Keep the established product-only equations
+\[
+m=hr^2,\quad \kappa=hk,\quad
+S=(r^2-k)s^2,\quad h^2(r^2+k)=s^2Q,
+\]
+with \(h=\gcd(m,\kappa)\), \(r^2=m/h\), \(0<k<r^2\), and \(\gcd(r,k)=1\).
+
+Let \(h_1\) be the full prime-power part of \(h\) supported on primes dividing exactly one of \(x,y,z\), and put
+\[
+h_0=h/h_1.
+\]
+The initial support-split lemma gives
+\[
+\boxed{\gcd(h,s)=h_1,\qquad \gcd(s,m)=h_1.}
+\]
+The second equality follows prime by prime: at a one-coordinate prime, \(v_p(s)\ge v_p(h)\) and \(v_p(m)\ge v_p(h)\), so the gcd exponent is \(v_p(h)\); at a two-coordinate prime, \(v_p(s)=0\).
+
+Set
+\[
+s_0=s/h_1.
+\]
+Then \(s_0\) is an integer and
+\[
+\boxed{\gcd(h_0,s_0)=1.}
+\]
+Do **not** infer \(\gcd(s_0,m)=1\): in the one-coordinate equal-valuation case \(v_p(\kappa)=v_p(m)\), the equation permits \(v_p(s)>v_p(h)\).
+
+The correct normalized system is
+\[
+\boxed{
+m=h_1h_0r^2,\quad
+\kappa=h_1h_0k,\quad
+S=(r^2-k)h_1^2s_0^2,\quad
+h_0^2(r^2+k)=s_0^2Q.
+}
+\]
+Since \(\gcd(h_0,s_0)=1\), we obtain \(s_0^2\mid r^2+k\). Define
+\[
+t=\frac{r^2+k}{s_0^2}\in\mathbb Z_{>0}.
+\]
+Then
+\[
+\boxed{r^2+k=ts_0^2,\qquad Q=th_0^2.}
+\]
+
+## 4. Further corrected consequences
+
+### 4.1 The pairwise-gcd factor and LCM
+
+The factor \(h_0\) is exactly
+\[
+\boxed{h_0=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
+\]
+Indeed, a prime dividing exactly one coordinate contributes only to \(h_1\); a prime dividing exactly two coordinates with valuations \(a,b\) contributes \(\min(a,b)\) to \(h_0\), exactly its valuation in the unique pairwise gcd containing it. The three pairwise gcds are pairwise coprime.
+
+Consequently
+\[
+\boxed{\operatorname{lcm}(x,y,z)=m/h_0=h_1r^2.}
+\]
+Also \(h_0^2\mid m\) and \(h_0\mid r^2\). The old identities with \(h\) in place of \(h_0\) are not justified.
+
+### 4.2 Primitive difference-of-three-squares representation
+
+Define
+\[
+U=xz/h_0,\qquad V=yz/h_0,\qquad W=xy/h_0.
+\]
+These are positive odd integers. The pairwise-gcd factorization shows they are integers and \(\gcd(U,V,W)=1\). Since \(Q=th_0^2\),
+\[
+\boxed{t=U^2+V^2-W^2,\qquad \gcd(t,UVW)=1.}
+\]
+Here \(\gcd(t,UVW)=1\) follows from \(\gcd(t,m)=1\), proved next, and the fact that the prime support of \(UVW\) is contained in that of \(m\).
+
+### 4.3 Coprimality of the normalized quotient
+
+For every prime \(p\mid m\), the support-split cases give:
+- if \(p\) divides exactly one coordinate, then \(p\nmid Q\) and \(p\nmid h_0\);
+- if \(p\) divides exactly two coordinates, then \(v_p(Q)=2v_p(h_0)\).
+
+As \(Q=th_0^2\), both cases imply \(p\nmid t\). Hence
+\[
+\boxed{\gcd(t,m)=\gcd(t,r)=1.}
+\]
+From \(r^2+k=ts_0^2\) and \(\gcd(r,k)=1\), it follows that
+\[
+\boxed{\gcd(t,k)=\gcd(t,r^2-k)=\gcd(s_0,k)=1.}
+\]
+For the last identity, a prime dividing \(s_0,k\) would divide \(r\), contradicting \(\gcd(r,k)=1\). Since \(r,s_0\) are odd and \(16\mid k\),
+\[
+\boxed{t\equiv1\pmod8.}
+\]
+
+### 4.4 Shared-prime refinement
+
+If \(p\mid\gcd(s_0,t)\), then \(p\nmid m\), \(p\) is odd, \(p^3\mid r^2+k\), and \(p\nmid rkh_0h_1\). Since \(p\mid s=h_1s_0\), the normalized equations give \(p\mid S,Q\). Modulo \(p\),
+\[
+z^2=x^2+y^2,\qquad (z^2-xy)(z^2+xy)=0.
+\]
+The resulting roots of \(u^2\pm u+1=0\) imply
+\[
+\boxed{p\mid\gcd(s_0,t)\Longrightarrow
+p\equiv1\pmod3,\qquad \left(\frac{-k}{p}\right)=1.}
+\]
+Do not strengthen this to \(p\equiv1\pmod{12}\), or replace \((-k/p)=1\) by \((k/p)=1\) without an additional argument.
+
+## 5. Corrected master-tuple crosswalk status
+
+The direct Peschmann master-tuple formulas
+\[
+x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad A=guv
+\]
+and the product-only identity \(A=rs\) remain valid, so
+\[
+rs=guv.
+\]
+However, the old inference \(s\mid g\) is not justified. Let
+\[
+\sigma=\prod_{p\nmid m}p^{v_p(s)}
+\]
+be the part of \(s\) supported outside \(m\). Since \(r^2\mid m\), \(u\mid y\), and \(v\mid x\), the identity \(rs=guv\) shows that \(\sigma\) is exactly the part of \(g\) supported outside \(m\). For \(p\mid\sigma\), one has \(p\nmid uv(a-b)(m_0-n)\) and \(p\mid U_1,U_2\), hence \(p\mid a+b,m_0+n\). Thus
+\[
+\boxed{\sigma\mid d_{++}:=\gcd(a+b,m_0+n),\qquad
+\sigma\mid g_-,\qquad \sigma^2\mid L.}
+\]
+The direct cross-factor divisibilities \(d_{--}^2\mid\gcd(x,y)\), \(d_{+-}^2\mid y\), and \(d_{-+}^2\mid x\) remain valid.
+
+The residual assertion \(q^2\mid z\), and therefore \((g/s)^2\mid m\), is **not established** by the old proof: it assumed \(s\) had no prime support in \(m\). Re-prove this from the corrected valuation cases before using it.
+
+## 6. Research status
+
+The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
+
+The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
