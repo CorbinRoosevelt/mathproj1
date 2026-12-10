@@ -718,16 +718,6 @@
       "notes": "Problem-survey discussion includes classical difficult Diophantine questions; check its cuboid-related item and references for historical context, not as a theorem source."
     },
     {
-      "id": "SRC-FREITAG-BOX-THETA",
-      "author": "Eberhard Freitag; Riccardo Salvati Manni",
-      "title": "Box variety modularity and theta-function structure",
-      "identifier": "Related exposition to arXiv:1303.6495; Michigan Math. J. 65(4) (2016)",
-      "url": "https://www.mathi.uni-heidelberg.de/~freitag/papers.html",
-      "type": "research_reference",
-      "status": "modular_geometry_method",
-      "notes": "Author publication page confirms the peer-reviewed box-variety theta parametrization and modular-surface interpretation; retained as a companion bibliographic pointer, not a distinct theorem from SRC-FREITAG-SALVATI-MANNI."
-    },
-    {
       "id": "SRC-AHLGREN-ONO-PENNISTON",
       "author": "Scott Ahlgren; Ken Ono; David Penniston",
       "title": "Zeta Functions of an Infinite Family of K3 Surfaces",
@@ -856,16 +846,6 @@
       "type": "peer_reviewed_article",
       "status": "bounded_smallest_edge_exclusion",
       "notes": "Earlier companion to Korec's 1984 sequel; small-cuboid exclusion. Top–Yui summarizes the later bound as shortest side ≤10^6. Confirm exact scope and any corrections against original paper before quoting."
-    },
-    {
-      "id": "SRC-LUCA-BOOK",
-      "author": "Florian Luca",
-      "title": "Perfect Cuboids and Perfect Square Triangles",
-      "identifier": "Mathematics Magazine 73(5) (2000), 400–401; DOI:10.1080/0025570X.2000.11996886",
-      "url": "https://doi.org/10.1080/0025570X.2000.11996886",
-      "type": "bibliographic_duplicate_pointer",
-      "status": "duplicate_of_SRC_LUCA_SQUARE_TRIANGLES",
-      "notes": "Duplicate bibliographic pointer to SRC-LUCA-SQUARE-TRIANGLES; retained only as an alias for search cross-reference, not a distinct work."
     }
   ]
 }
