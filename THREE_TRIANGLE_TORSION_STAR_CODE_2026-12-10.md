@@ -156,3 +156,7 @@ Run `python three_triangle_torsion_star_audit.py`. The audit enumerates all posi
 ## Generalization: valuation-leader theorem without the T-branch hypothesis
 
 The geometric star statement above now has a stronger, branch-independent form. For every odd p|N in any hypothetical primitive perfect cuboid, the three matching-triangle normalized legs divisible by p form the star at the unique vertex maximizing v_p among A,B,C,D. This follows from pairwise coprimality of the six physical gcd atoms and the oddness of v_p(ABCD/2); the T-branch assumptions are used only to label the star center by t1,t2,t3. See `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` for the full statement, proof, singleton-D case, and finite audit. The original T-branch table remains the torsion-index refinement.
+
+## Weighted star crosslink (M-83)
+
+The star code is not only binary. The three positive normalized-leg valuations carry the profile (r+s, |r-s|, |r-s|) on a two-vertex atom support, with the sum on the supporting physical edge, and (r,r,r) on singleton support. This recovers the support atom and endpoint valuations before invoking the T-branch torsion label. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
