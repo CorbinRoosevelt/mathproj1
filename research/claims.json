@@ -1788,10 +1788,10 @@
     },
     {
       "id": "M-48",
-      "statement": "In the standard primitive opposite-parity master-tuple domain, every odd p|q_Bq_C divides neither Gaussian gcd G_+=gcd(am+bn,an+bm) nor G_-=gcd(am-bn,an-bm). Instead q_Bq_C is exactly H=gcd(R,L), the common content of the two E1 Brahmagupta factors. E1 requires the two residual exponents v_p(R)-v_p(H) and v_p(L)-v_p(H) to be even. The q_B and q_C torsion signs rho_2,rho_3 are explicit but are not yet proved to select either residual side.",
+      "statement": "In the standard primitive opposite-parity master-tuple domain, every odd p|q_Bq_C divides neither Gaussian gcd G_+=gcd(am+bn,an+bm) nor G_-=gcd(am-bn,an-bm). Instead q_Bq_C is exactly H=gcd(R,L), the common content of the two E1 Brahmagupta factors. E1 requires the two residual exponents v_p(R)-v_p(H) and v_p(L)-v_p(H) to be even. The q_B and q_C torsion signs rho_2,rho_3 are explicit but are not yet proved to select either residual side. The same support formulas also complete the split-prime result: every odd prime in q_A,q_B,q_C is 1 mod 4, although q_B/q_C primes are absent from G_±.",
       "status": "hand_proof_in_scope",
       "scope": "Odd primes in q_B or q_C; standard primitive opposite-parity master tuple; E1 factorization R,L and Gaussian gcds G_±.",
-      "evidence": "M-44 exact identities q_B=gcd(W_2,V_1), q_C=gcd(W_1,V_2), gcd(R,L)=q_Bq_C; direct modular case split proves p divides none of P_+,Q_+,P_-,Q_-; coprime residual square criterion gives exact parity condition.",
+      "evidence": "M-44 exact identities q_B=gcd(W_2,V_1), q_C=gcd(W_1,V_2), gcd(R,L)=q_Bq_C; direct modular case split proves p divides none of P_+,Q_+,P_-,Q_-; coprime residual square criterion gives exact parity condition. The q_B split-prime corollary follows from p|F and F^2=A^2+C^2 (or p|W_2=m^2+n^2).",
       "depends_on": [
         "M-35",
         "M-41",
@@ -1801,7 +1801,8 @@
         "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
         "support_stratified_e1_common_content_audit.py",
         "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
-        "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md"
+        "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+        "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md"
       ],
       "gaps": [
         "No identity is proved relating rho_2 or rho_3 to the residual-side leading-unit selector lambda_p.",
