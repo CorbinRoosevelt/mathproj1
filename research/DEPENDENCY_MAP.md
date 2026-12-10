@@ -370,3 +370,15 @@ This is a parity-level theorem only. It does not provide valuation magnitudes, t
 ## M-32 dependency: exact magnitude of the selected torsion valuation
 
 `M-18 + K-02 + M-23–M-25 -> M-32`: M-18 supplies the odd endpoint-sum/gap parity in each physical support stratum; K-02 supplies the exact-one nonunit allocation in the all-odd rank-two T branch; M-23–M-25 identify the selected index. The odd-prime valuation-pair lemma then gives exact magnitude: endpoint gap on ordinary atoms, endpoint sum on diagonal atoms, and lone valuation on singleton A/B/C supports. The sign remains the sum-versus-difference choice. M-32 is a local refinement and has no arrow to global nonexistence claim G-01.
+
+
+## Literature-derived branches (2026-12-10)
+
+- M-04 ↔ Peschmann Lemma 4.13: same canonical \(g_0\) normalization; M-04 refines it by the coprime split \(\delta c\). Peschmann Proposition 4.21 adds two disjoint Gaussian gcd channels, but no formula yet maps them to physical K4 atoms.
+- M-32 ↔ Peschmann Proposition 4.10: both require odd-prime valuation analysis of a sum of two terms, with cancellation when valuations tie. The identities differ; this is a methodological analogy, not a direct implication.
+- M-28–M-32 ↔ Cipollini's four genus-five elliptic quotients: local support and valuation magnitude are complementary; the signed factor/half-Kummer bridge remains open.
+- Solovyov's common-odd-leg divisor chart has no established arrow to the six-atom matrix. The map \(f_i\mapsto\) atom subset is an open problem; its 2-adic split is separate from odd-p M-32.
+- Sato's projective cuboid surface and Cipollini's genus-five master-tuple fibre are different varieties. No rational correspondence is currently established.
+- Yi Yu's prime-cofactor bound is abstract-only and unaudited; if proved, it may translate into weighted constraints on incident atom valuations of an edge. No dependency arrow is recorded until the primary proof is checked.
+
+Full reading notes and source caveats: LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
