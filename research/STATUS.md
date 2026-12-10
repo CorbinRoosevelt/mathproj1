@@ -476,3 +476,8 @@ Added `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. For every odd p|N in the
 ## K4 cut-space interpretation of the torsion star code (2026-12-10)
 
 The six normalized-leg positions across the three matching triangles are ordered as the six edges of the physical K4. For odd p|N in the all-odd rank-two T branch, the prime-divisible leg vector is exactly one of the four vertex-star rows of the K4 incidence matrix. Those rows have rank 3 and span the cut space, orthogonal to the cycle space in `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md`. This is a different six-bit object from the physical gcd-atom support vector, despite sharing the edge labels. Details and finite audit: `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`, `three_triangle_torsion_star_audit.py`.
+
+
+## Valuation-leader star theorem (2026-12-10)
+
+Added `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`. It removes the all-odd rank-two Kummer-T hypothesis from the *geometric* part of the three-triangle star code: for every odd prime dividing N in any hypothetical primitive perfect cuboid, the three matching-triangle normalized legs divisible by p form the three-edge star centered at the unique vertex with largest p-adic valuation. The T-branch hypothesis is needed only to identify that center with the unique nonunit half-angle index (A/D ↔ t1, B ↔ t2, C ↔ t3). Singleton-D support is geometrically allowed and gives the D-star; its exclusion remains T-branch-specific. A finite regression checks 208 valuation vectors through bound 8; the proof is the symbolic support/normalizer calculation in the note. This is a structural corollary, not a new global obstruction.
