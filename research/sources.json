@@ -1390,11 +1390,21 @@
       "id": "SRC-HAST-2COVER-2022",
       "author": "Daniel R. Hast",
       "title": "Explicit Two-Cover Descent for Genus 2 Curves",
-      "identifier": "arXiv:2009.10313v4 (2022)",
-      "url": "https://arxiv.org/abs/2009.10313",
-      "type": "primary_method_preprint",
+      "identifier": "Research in Number Theory 8 (2022), no. 67; DOI:10.1007/s40993-022-00375-0; arXiv:2009.10313v4",
+      "url": "https://doi.org/10.1007/s40993-022-00375-0",
+      "type": "peer_reviewed_article",
       "status": "primary_text_read",
-      "notes": "Full primary PDF read 2026-12-10 through the twisted Kummer construction, genus-five quotient, divisor pullback, genus-one map, Jacobian isogeny, and computational results. For a genus-two sextic with a rational Weierstrass point, constructs genus-five curves Z_delta as hyperplane sections of twisted desingularized Kummer surfaces, arising from quotients of 16-covers. Theorem 4.4 proves Jac(Z_delta) is isogenous to a restriction of scalars of a genus-one Jacobian over the degree-five etale algebra. Remark 4.2 gives explicit divisor pullbacks of Weierstrass divisors as div(ev_beta^2/phi_z). Elliptic Chabauty applies when the genus-one rank over the degree-five field is below its degree. Dataset success is 1,045/7,692; computational conclusions depend on GRH for MW computations in general and the paper notes p-adic precision caveats. This is a method source, not a cuboid result. Its genus-five curves are distinct from Cipollini's master-fibre curve and Stoll-Testa's X(8) curve; no map to the repository's physical atom or Kummer coordinates is established."
+      "notes": "Full primary PDF read 2026-12-10 through the twisted Kummer construction, genus-five quotient, divisor pullback, genus-one map, Jacobian isogeny, and computational results. For a genus-two sextic with a rational Weierstrass point, constructs genus-five curves Z_delta as hyperplane sections of twisted desingularized Kummer surfaces, arising from quotients of 16-covers. Theorem 4.4 proves Jac(Z_delta) is isogenous to a restriction of scalars of a genus-one Jacobian over the degree-five etale algebra. Remark 4.2 gives explicit divisor pullbacks of Weierstrass divisors as div(ev_beta^2/phi_z). Elliptic Chabauty applies when the genus-one rank over the degree-five field is below its degree. Dataset success is 1,045/7,692; computational conclusions depend on GRH for MW computations in general and the paper notes p-adic precision caveats. This is a method source, not a cuboid result. Its genus-five curves are distinct from Cipollini's master-fibre curve and Stoll-Testa's X(8) curve; no map to the repository's physical atom or Kummer coordinates is established. Published peer-reviewed version confirmed on the author's research page; the full arXiv v4 primary text was the version read."
+    },
+    {
+      "id": "SRC-FTVL-2COVER-2012",
+      "author": "E. Victor Flynn, Damiano Testa, and Ronald van Luijk",
+      "title": "Two-coverings of Jacobians of curves of genus 2",
+      "identifier": "Proceedings of the London Mathematical Society 104(2) (2012), 387–429; DOI:10.1112/plms/pdr012",
+      "url": "https://doi.org/10.1112/plms/pdr012",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_abstract_and_citation_checked",
+      "notes": "Abstract and bibliographic record checked; not read in full in this pass. Establishes explicit projective models for broad classes of two-coverings of genus-two Jacobians as intersections of 72 quadrics in P^15, including the Selmer group over global fields, and gives explicit Jacobian/Kummer surface models and a map from the quartic Kummer to its desingularization. This is foundational prior art underlying Hast's explicit genus-five two-cover descent; distinguish it from the cuboid master-fibre genus-five curve."
     }
   ]
 }
