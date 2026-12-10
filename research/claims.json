@@ -751,7 +751,11 @@
         "SRC-LEECH-1977",
         "SRC-LEECH-REMARK",
         "SRC-KOREC-SMALL",
-        "SRC-KOREC-SMALL-84"
+        "SRC-KOREC-SMALL-84",
+        "SRC-SHARIPOV",
+        "SRC-SHARIPOV-MULTISYM",
+        "SRC-DEGREY-GIBBS-HELM",
+        "SRC-AMRAL-DIAGONAL-2026"
       ],
       "gaps": [
         "No complete product-only case is eliminated.",
@@ -777,7 +781,7 @@
       ],
       "literature_assessment": {
         "novelty": "partly_known; potentially_new_crosswalk",
-        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques.",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques. Sharipov's 2012 four-parameter degree-12 characteristic equation and first/second/third irreducibility conjectures are further parameter-reduction prior art (the auxiliary parameters are not physical lengths, and the irreducibility statements remain conjectural). de Grey–Gibbs–Helm (2024) classify near-cuboids by the squarefree parts of the seven squared distances; SFP stratification is therefore prior art. AMRAL's 2026 self-hosted preprint uses Gaussian prime representations of g² and even-leg state support; its status is provisional and it does not show the six physical gcd atoms.",
         "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
         "confidence": "medium",
         "caveats": [
@@ -785,7 +789,8 @@
           "Plick's theorem and unique-5-atom localization are related but not identical.",
           "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct.",
           "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback.",
-          "Do not claim Euclid-pair parameterization, derived pairwise-product cuboids, generic p-adic valuation casework, or modular sign selection as new; Korec's variables are auxiliary least-edge parameters, not the six physical gcd atoms."
+          "Do not claim Euclid-pair parameterization, derived pairwise-product cuboids, generic p-adic valuation casework, or modular sign selection as new; Korec's variables are auxiliary least-edge parameters, not the six physical gcd atoms.",
+          "Do not claim squarefree-part stratification, S3 parameter reduction, or generic Gaussian factor support as new; only the exact physical atom-local support refinement may remain candidate-new."
         ]
       }
     },
@@ -819,7 +824,11 @@
         "SRC-DEGREY-GIBBS-HELM",
         "SRC-KOREC-SMALL",
         "SRC-KOREC-SMALL-84",
-        "SRC-VANLUIJK-THESIS"
+        "SRC-VANLUIJK-THESIS",
+        "SRC-SHARIPOV",
+        "SRC-SHARIPOV-SECOND-CUBOID",
+        "SRC-AMRAL-DIAGONAL-2026",
+        "SRC-AMRAL-OVERVIEW-2026"
       ],
       "gaps": [
         "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
@@ -839,14 +848,15 @@
       ],
       "literature_assessment": {
         "novelty": "mostly_known; branch_refinements_potentially_new",
-        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements. Korec 1983 develops a detailed local p-adic sieve on auxiliary parameters (a,b,c,d,v), including valuation restrictions for primes 3 mod 4 and congruence lifting/sign alternatives; van Luijk 2000 also studies an elliptic fibration and Mordell–Weil group on the face-cuboid K3 quotient. These predate the repository's branch-specific valuation and elliptic-geometric packaging.",
+        "prior_art": "Paulsen–West (2022) explicitly connect the three derived Heron angles to one common congruent number. Asiryan 2610.10643 proves the three points generate rank at least two and uses N=sf(abcg/2) and half-angle coordinates t_i=tan(alpha_i/2), matching the repository invariant after notation alignment. Asiryan 2609.38650 further proves finiteness for each fixed squarefree N and weighted zero-density estimates for the number of rational perfect-cuboid classes; this uses the same invariant N but does not identify the repository's atom-local refinements. Korec 1983 develops a detailed local p-adic sieve on auxiliary parameters (a,b,c,d,v), including valuation restrictions for primes 3 mod 4 and congruence lifting/sign alternatives; van Luijk 2000 also studies an elliptic fibration and Mordell–Weil group on the face-cuboid K3 quotient. These predate the repository's branch-specific valuation and elliptic-geometric packaging. de Grey–Gibbs–Helm (2024) give elliptic curves EF1–EF4/EI1–EI4 whose rank-zero conditions exclude specified Pythagorean face and internal-rectangle aspect ratios, and explain torsion-induced transformations between cousin F-BPCs. AMRAL's 2026 self-hosted preprint reports Gaussian conjugate-state orbits and a 2-adic valuation gate in the g=p²q body-diagonal case (22 orbits remain open; internal recomputation, not peer-reviewed).",
         "connection": "The broad congruent-number connection and rank condition are prior art. The atom-resolved gcd classes, quarter-character orientation, opposite-edge squareclass quotient, and translation into the all-odd rank-two Kummer-T branch are more specific interfaces; possible novelty only at this refinement level.",
         "confidence": "high for prior art; medium for refined interface",
         "caveats": [
           "Do not claim the common congruent number or half-angle construction as new.",
           "Product(1-t_i) square is an equivalent reformulation, not an independent obstruction.",
           "No result beyond the stated rank-two T branch.",
-          "The novelty cannot be generic use of p-adic valuations, local sign congruences, elliptic fibrations, or Mordell–Weil groups; it would have to be the exact physical-atom-to-torsion-T branch correspondence."
+          "The novelty cannot be generic use of p-adic valuations, local sign congruences, elliptic fibrations, or Mordell–Weil groups; it would have to be the exact physical-atom-to-torsion-T branch correspondence.",
+          "Elliptic rank filters, torsion-organized near-cuboid families, and Gaussian conjugation/2-adic gates are prior art in nearby settings; the possible new step is the exact physical-atom-indexed torsion-T branch correspondence."
         ]
       }
     },
@@ -873,7 +883,10 @@
         "SRC-ST",
         "SRC-PES-FIBERS",
         "SRC-LEECH-1977",
-        "SRC-BREBNER-1988"
+        "SRC-BREBNER-1988",
+        "SRC-SHARIPOV-MULTISYM",
+        "SRC-RAMSDEN-SHARIPOV-INVERSE",
+        "SRC-SHARIPOV-SYMMETRY-2021"
       ],
       "gaps": [
         "Does not prove every formal bit vector is realized by a cuboid.",
@@ -890,14 +903,15 @@
       ],
       "literature_assessment": {
         "novelty": "exact_internal_formulation_not_found; abstract_novelty_limited",
-        "prior_art": "No exact six-observation decoder with this atom ordering and observation rows was found in the inspected cuboid literature or yachi Lean sources. The result itself is finite-dimensional linear algebra over F2. Leech's three Euclid-pair parameterization and Bremner's birational quartic model of the Euler-brick variety are classical parameter-space antecedents. The latter is for the three-face-diagonal variety, not the fourth/body-diagonal square condition.",
+        "prior_art": "No exact six-observation decoder with this atom ordering and observation rows was found in the inspected cuboid literature or yachi Lean sources. The result itself is finite-dimensional linear algebra over F2. Leech's three Euclid-pair parameterization and Bremner's birational quartic model of the Euler-brick variety are classical parameter-space antecedents. The latter is for the three-face-diagonal variety, not the fourth/body-diagonal square condition. Sharipov (2012) explicitly derives S3-multisymmetric factor equations for the perfect-cuboid system; Ramsden–Sharipov (2012) prove a positive-coordinate converse and formulate inverse polynomial reconstruction from the eight factor equations. Thus S3 orbit reduction, factor equations, and inverse reconstruction are prior art.",
         "connection": "The cuboid-specific combination of physical incidence, product-only selectors, and opposite-edge pairings may be new as an application-level encoding. The abstract rank-six/minimal-decoder fact is routine linear algebra.",
         "confidence": "medium-low",
         "caveats": [
           "No exhaustive MathSciNet/Zentralblatt search.",
           "Formal bit vectors need not all be geometrically realized.",
           "No valuation magnitude or torsion-sign lift.",
-          "The six-observation F2 decoder is not novel as abstract linear algebra or as a generic Euclid-parameter reconstruction; retain only its exact physical-atom observation dictionary as an application-specific packaging."
+          "The six-observation F2 decoder is not novel as abstract linear algebra or as a generic Euclid-parameter reconstruction; retain only its exact physical-atom observation dictionary as an application-specific packaging.",
+          "A novelty claim requires showing that the physical six-atom observations add information not already encoded in the eight S3 factor equations; prove the decoder's S3-equivariance before asserting a new invariant."
         ]
       }
     },
@@ -944,7 +958,9 @@
         "SRC-PES-QUARTIC",
         "SRC-ST",
         "SRC-BREBNER-1988",
-        "SRC-VANLUIJK-THESIS"
+        "SRC-VANLUIJK-THESIS",
+        "SRC-DEGREY-GIBBS-HELM",
+        "SRC-BREBNER-K-RATIONAL-2018"
       ],
       "gaps": [
         "No extension to O-target or generated rank three.",
@@ -974,14 +990,15 @@
       ],
       "literature_assessment": {
         "novelty": "base_geometry_known; physical_local_crosswalk_candidate_new",
-        "prior_art": "Cipollini 2609.14526 already gives the exact genus-five master-tuple curve y_U^2=T^2+U^2, y_V^2=T^2+V^2, y_W^2=T^2+W^2, its four elliptic quotients, explicit correlated halves, and Kummer parity lemma. Peschmann 2604.09328 has a different genus-five cover; Stoll–Testa's global surface uses the distinct modular curve X(8). Bremner 1988 studies the three-face Euler-brick variety as an intersection of three quadrics in P5, birational to a quartic W in P3 with elliptic pencils and rational curves. Van Luijk 2000 separately studies the full perfect-cuboid surface Υ in P6, with 48 ordinary double points and a general-type resolution. Neither supplies the atom-indexed Kummer map; these are distinct ambient varieties from Cipollini's master-tuple genus-five curve.",
+        "prior_art": "Cipollini 2609.14526 already gives the exact genus-five master-tuple curve y_U^2=T^2+U^2, y_V^2=T^2+V^2, y_W^2=T^2+W^2, its four elliptic quotients, explicit correlated halves, and Kummer parity lemma. Peschmann 2604.09328 has a different genus-five cover; Stoll–Testa's global surface uses the distinct modular curve X(8). Bremner 1988 studies the three-face Euler-brick variety as an intersection of three quadrics in P5, birational to a quartic W in P3 with elliptic pencils and rational curves. Van Luijk 2000 separately studies the full perfect-cuboid surface Υ in P6, with 48 ordinary double points and a general-type resolution. Neither supplies the atom-indexed Kummer map; these are distinct ambient varieties from Cipollini's master-tuple genus-five curve. de Grey–Gibbs–Helm (2024) use elliptic torsion to explain cousin transformations among face-BPCs, so torsion selectors/relations organizing near-cuboid families are prior art. Bremner (2018) also constructs perfect cuboids over number fields of every degree n≥2 using genus-3/genus-5 curves and Riemann–Roch; this is distinct from rational perfect cuboids and from Cipollini's master-fibre genus-five curve.",
         "connection": "The physical six-atom support/torsion index-magnitude-sign map to the six-sum K4 and sparse Kummer edge state was not found in the papers read. This is the strongest candidate new cuboid-specific connection. The curve, quotients, and halves are not new.",
         "confidence": "medium",
         "caveats": [
           "Three different genus-five curves must not be conflated.",
           "Only odd p|N in the all-odd rank-two Kummer-T branch.",
           "No nonzero Kummer image or Selmer contradiction is forced.",
-          "Do not confuse Bremner's quartic Euler-brick surface, van Luijk's full cuboid surface, its face-cuboid K3 quotient, Cipollini's genus-five fibre, Peschmann's torsion cover, or modular X(8)."
+          "Do not confuse Bremner's quartic Euler-brick surface, van Luijk's full cuboid surface, its face-cuboid K3 quotient, Cipollini's genus-five fibre, Peschmann's torsion cover, or modular X(8).",
+          "Do not claim the general idea of elliptic torsion organizing near-cuboid families as new; isolate the map to Cipollini's specific genus-five Kummer halves."
         ]
       }
     },
@@ -1029,7 +1046,10 @@
         "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
         "SRC-KOREC-92",
         "SRC-LEECH-1977",
-        "SRC-KOREC-SMALL"
+        "SRC-KOREC-SMALL",
+        "SRC-DEGREY-GIBBS-HELM",
+        "SRC-AMRAL-DIAGONAL-2026",
+        "SRC-AMRAL-OVERVIEW-2026"
       ],
       "gaps": [
         "The Gaussian triangle side-gluing equations have not been shown insoluble.",
@@ -1058,13 +1078,14 @@
       ],
       "literature_assessment": {
         "novelty": "core_E1_known; atom_to_E1_orientation_crosswalk_candidate_new",
-        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification. Leech's Euclid-pair framework and Korec's local valuation/sign-residue sieve are further classical antecedents for the cuboid parameter and local arithmetic layers, but do not give the Peschmann Gaussian E1 gcd decomposition or the physical q_A/q_B/q_C orientation map.",
+        "prior_art": "Peschmann 2605.00573 already has the same f1 Gaussian norm, canonical gcd extraction f1=g0^2(xi^2+eta^2), E1 conjecture, disjoint signed Gaussian gcd channels, and same two Euclid pairs. Wongpradit–Sangwisut 2023 Lemma 10 already gives the Gaussian conjugate/direct composition dichotomy. Peschmann's universal blocker and E1 remain conjectures, despite finite verification. Leech's Euclid-pair framework and Korec's local valuation/sign-residue sieve are further classical antecedents for the cuboid parameter and local arithmetic layers, but do not give the Peschmann Gaussian E1 gcd decomposition or the physical q_A/q_B/q_C orientation map. AMRAL's 2026 self-hosted body-diagonal preprint (provisional, not externally peer-reviewed) explicitly uses Gaussian-prime conjugation to exchange two pairs of even-leg states in the g=p²q case, organizes 105 relations into 57 conjugation orbits, and reports a 2-adic valuation gate closing 20 additional orbits. This is prior art for broad Gaussian orientation/conjugation and local 2-adic gating in cuboid hypotenuse representations, though it does not supply the physical q_A/q_B/q_C-to-E1 map.",
         "connection": "The candidate new step is H=gcd(R,L)=q_Bq_C, the q_B/q_C prime-power composition orientation via Lemma 10, and the q_A/ordinary g-prime torsion-sign selector for the exclusive R0/L0 side. This physical-atom/torsion-to-E1 interface was not found in the primary sources read. Residual R-versus-L cancellation remains open.",
         "confidence": "medium",
         "caveats": [
           "Do not claim f1, g0 extraction, signed channels, or E1 as new.",
           "Credit Wongpradit–Sangwisut for the selector lemma; repository work is the prime-power/cuboid substitution.",
-          "Do not turn Peschmann's finite checks into a universal theorem."
+          "Do not turn Peschmann's finite checks into a universal theorem.",
+          "Do not claim Gaussian-prime conjugation/orientation or a generic 2-adic valuation gate as new. AMRAL's result is a self-hosted version-0.1 preprint with internal AI-assisted recomputation and 22 open orbits; treat it as provisional."
         ]
       }
     },
@@ -1118,7 +1139,9 @@
         "SRC-FREITAG-SALVATI-MANNI",
         "SRC-VANLUIJK-2000",
         "SRC-VANLUIJK-THESIS",
-        "SRC-BREBNER-1988"
+        "SRC-BREBNER-1988",
+        "SRC-SHARIPOV-SYMMETRY-2021",
+        "SRC-BREBNER-K-RATIONAL-2018"
       ],
       "gaps": [
         "Does not prove Sato's index, ball uniformization, or curve classification; source manuscript remains unverified."
@@ -1131,7 +1154,7 @@
       ],
       "literature_assessment": {
         "novelty": "not_new_as_cuboid_connection; conditional_check_only",
-        "prior_art": "Stoll–Testa (peer-reviewed, 2026) establish the global cuboid surface Picard/modular geometry and automorphism group order 1536. Horie–Yamauchi 2512.22520 determine the L-function and Picard Galois module. Sato's Hexagon manuscript claims a level-four index-1536 subgroup and curve classification, but metadata labels it primarily AI-generated with no human understanding; unrefereed/unverified. Van Luijk's 2000 thesis already proves the full perfect-cuboid surface Υ is of general type, resolves its 48 ordinary double points, computes K²=16 and topological Euler characteristic 80, and studies a separate face-cuboid K3 quotient with Néron–Severi rank 20. Bremner 1988 supplies earlier birational quartic geometry and elliptic pencils for the three-face Euler-brick variety, a different surface.",
+        "prior_art": "Stoll–Testa (peer-reviewed, 2026) establish the global cuboid surface Picard/modular geometry and automorphism group order 1536. Horie–Yamauchi 2512.22520 determine the L-function and Picard Galois module. Sato's Hexagon manuscript claims a level-four index-1536 subgroup and curve classification, but metadata labels it primarily AI-generated with no human understanding; unrefereed/unverified. Van Luijk's 2000 thesis already proves the full perfect-cuboid surface Υ is of general type, resolves its 48 ordinary double points, computes K²=16 and topological Euler characteristic 80, and studies a separate face-cuboid K3 quotient with Néron–Severi rank 20. Bremner 1988 supplies earlier birational quartic geometry and elliptic pencils for the three-face Euler-brick variety, a different surface. Sharipov's 2021 S3 article is a survey of the established symmetry-based reduction programme, not a new global geometric theorem. Bremner 2018 establishes perfect cuboids over number fields of every degree, but does not alter the rational surface/Picard novelty boundary.",
         "connection": "The repository's determinant-one basis and orbifold-volume comparison is only a conditional consistency check, not a new bridge from physical atoms/torsion/E1 to Picard geometry.",
         "confidence": "high",
         "caveats": [
@@ -1299,6 +1322,24 @@
           "Leech 1977 full original PDF not accessed; detailed account is through van Luijk's thesis; erratum and Leech 1981 note checked.",
           "Korec 1984 full original text not obtained; formula-error caveat affects confidence in the claimed 10^6 bound.",
           "No exhaustive priority search."
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "note": "LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md",
+        "scope": "Full primary review of Sharipov 1205.3135, Ramsden–Sharipov 1207.6764, Sharipov 1201.1229 and 1108.5348; review of de Grey–Gibbs–Helm 2401.06784; provisional audit of AMRAL 2026 preprints on diagonal factorization, bounded search and the 448:1073 slice.",
+        "findings": [
+          "Sharipov/Ramsden establish S3 multisymmetric factor equations and inverse reconstruction; this is prior art for symmetry-based polynomial reduction, not physical gcd-atom decoding.",
+          "Sharipov's four-parameter degree-12 equation and degree-8/10/12 irreducibility conjectures are auxiliary parameter reductions; conjectures and finite numerical checks are not global theorems.",
+          "de Grey–Gibbs–Helm define BPCs by squarefree-part classes, derive elliptic curves EF1–EF4 and EI1–EI4 for rank-zero aspect-ratio exclusions, identify torsion-organized cousin F-BPCs, and report bounded searches.",
+          "AMRAL's self-hosted 2026 v0.1 preprint extends Korec's Gaussian common-hypotenuse framework to g=p²q: seven states, 105 relations, 57 conjugation orbits, 35 claimed closed, 22 open; its 2-adic gate and Gaussian conjugation are provisional nearby prior art.",
+          "AMRAL's g≤10^12 search is explicitly inside Matson's older odd-edge bound 2.5×10^13; it is a claimed independent recomputation, not a stronger lower bound. A separate 448:1073 fixed-slice genus-2 exclusion is claimed but not externally reviewed."
+        ],
+        "novelty_effect": "M-75/M-76 must distinguish physical atom localization from SFP classes, elliptic rank filters, Gaussian support and generic valuation gates. M-77's S3 factor equations/inverse reconstruction are prior art; show added information beyond Sharipov/Ramsden. M-78 torsion-organized BPC relations are prior art, but no map to Cipollini's particular genus-five Kummer halves was found. M-79 broad Gaussian conjugation/orientation and 2-adic gating are prior art at least in a provisional self-hosted preprint; only the exact physical q_A/q_B/q_C-to-E1 map remains candidate-new. M-81 unaffected.",
+        "limitations": [
+          "Sharipov 2015 asymptotic article was not fully audited; 2021 symmetry article checked as a survey record.",
+          "AMRAL 2026 papers are self-hosted v0.1 preprints with AI-assisted programme and internal recomputation; no external peer review; treat as provisional.",
+          "No exhaustive MathSciNet/zbMATH or multilingual thesis priority search."
         ]
       }
     ]
