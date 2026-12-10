@@ -516,3 +516,8 @@ The all-odd rank-two Kummer-T exact-one allocation is now combined factor-by-fac
 ## M-86: weighted-star to Euclid-factor incidence (2026-12-10)
 
 The local factor-identification step left open by M-85 is now complete. For every odd p|N in the all-odd rank-two T branch, M-83 gives the unique p-divisible leg in each matching triangle; M-25 identifies the selected t_i triangle; and the sign of the selected valuation or residue sign of a unit t_j identifies the exact Euclid factor m_i, n_i, m_i-n_i, or m_i+n_i carrying p. This closes the local leg-to-factor dictionary. The remaining global problem is simultaneous compatibility across all primes with the six Gaussian coordinate equations and both E1 coprime-square conditions. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
+
+
+## M-87: q_A Gaussian common half-angle twist (2026-12-10)
+
+For odd p|q_A∩N in the all-odd rank-two T branch, the Gaussian orientation signs epsilon_EB=E/B and epsilon_FC=F/C have product rho_1, while the two unit half-angle residues t_2,t_3 also have product rho_1. Therefore there is one common sign tau_p with t_2 residue=tau_p epsilon_EB and t_3 residue=tau_p epsilon_FC. This lifts the q_A product character to the two individual residues up to one bit; M-86 then locates p in the exact Euclid factors of triangles 2 and 3. The common twist is the remaining local degree of freedom; no relation across primes is proved. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
