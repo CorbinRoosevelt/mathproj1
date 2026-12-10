@@ -1004,7 +1004,7 @@
       "url": "https://arxiv.org/abs/1303.1910",
       "type": "preprint",
       "status": "geometric_modular_and_schoen_surface_connection",
-      "notes": "Primary arXiv text read. Relates the cuboid surface to the Schoen surface via a surface X with q=4, p_g=7 whose canonical map is 2-to-1 onto the four-quadric surface with 48 nodes. For the cuboid example X=(C×C')/(Z/2)^2, where C,C' are genus-five curves with free (Z/2)^2 actions; each genus-five curve is an étale (Z/2)^2 cover of a genus-two curve determined by a Lagrangian subgroup of its Jacobian's 2-torsion. The cuboid genus-five curve is the same modular X(8) model used by Stoll–Testa. This is geometric prior art, not an arithmetic exclusion."
+      "notes": "Primary arXiv text read. Relates the cuboid surface to the Schoen surface via a surface X with q=4, p_g=7 whose canonical map is 2-to-1 onto the four-quadric surface with 48 nodes. For the cuboid example X=(C×C')/(Z/2)^2, where C,C' are genus-five curves with free (Z/2)^2 actions; each genus-five curve is an étale (Z/2)^2 cover of a genus-two curve determined by a Lagrangian subgroup of its Jacobian's 2-torsion. Beauville's explicit cuboid curve has u^2=xy, v^2=x^2-y^2, w^2=x^2+y^2; Stoll–Testa's X(8) model has u^2=2xy with the same other equations. They are isomorphic after adjoining √2, so their displayed arithmetic models differ by a coefficient-2 quadratic twist. Preserve this twist; it may relate to the factor-2 branch in QuarterCharacters, but no map has been proved. This is geometric prior art, not an arithmetic exclusion."
     },
     {
       "id": "SRC-ULUDAG04",
