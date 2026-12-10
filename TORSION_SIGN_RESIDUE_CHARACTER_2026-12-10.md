@@ -102,3 +102,8 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## M-42 Gaussian-channel completion
 
 The q_A sign bit rho_1=-1 is exactly the indicator that p divides Peschmann's G_+=d_{+-}d_{-+}; rho_1=+1 is detected by G_-=d_{++}d_{--}. M-42 composes this with the local involution and proves that the complete M-28/M-34 half-Kummer parity data can stay fixed while rho_1 changes. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-49 master-gcd extension
+
+For every odd p|g=gcd(U_1,U_2), the physical support table forces t_1 to be the unique nonunit, including the g-internal parts of the ordinary atoms u and v. The residue ρ_1=(E/B)(F/C) then equals (W_1/V_1)(W_2/V_2), and the four signed d-channels show that it is exactly the G_-/G_+ channel bit. This extends the q_A-only E1 crosswalk of M-41/M-42 to all g-primes. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
