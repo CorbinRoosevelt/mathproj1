@@ -142,3 +142,8 @@ Wongpradit–Sangwisut (2023) proves that primitive Gaussian Pythagorean triples
 For odd p|q_A cap N in the all-odd rank-two T branch, the q_A index is t_1. M-85 proves that the Gaussian sign bit is the parity of the other two matching-triangle factors:
 1_{p|G_+}=v_p(m_2(m_2+n_2)m_3(m_3+n_3)) mod 2.
 Thus G_+ corresponds to exactly one of C_2,C_3 carrying odd p-valuation; G_- corresponds to both or neither. This is a cross-triangle factorization of the already-known sign, not an independent sign selector. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
+
+
+## M-87: common twist resolves the two unit half-angle residues
+
+On q_A support in the all-odd T branch, the two Gaussian orientation signs epsilon_EB and epsilon_FC have product rho_1, and the two unit half-angle residues t_2,t_3 also have product rho_1. Hence t_2=tau_p epsilon_EB and t_3=tau_p epsilon_FC for a common local sign tau_p. This common twist, together with the two Gaussian orientations, determines the exact Euclid factors in triangles 2 and 3 via M-86. It is not yet constrained across primes. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
