@@ -132,3 +132,8 @@ The theorem gives a rigid local pattern at the prime 3, but it does not bound th
 ## Cross-program links (second-generation)
 
 Cross-program links: ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md supplies the complete local one-nonzero framework; TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md gives the global N allocation; ATOM_VISIBILITY_MATRIX_2026-12-09.md shows 3|e q_Bq_C iff 3|e. The missing result is a theorem linking this physical e-atom orientation to the T-branch coordinate/sign.
+
+
+## Minimal-decoder crosslink (M-22)
+
+When 3|N in the all-odd torsion-T branch, exactly one t_i is nonunit and the two unit coordinates have unequal 3-adic defect orders. The atom-visibility result separately says 3 cannot divide q_A,q_B,q_C, so any physical atom carrying 3 must be among u,v,e; a lone-vertex contribution to N is a distinct case. The M-22 six-observation decoder recovers the full six-atom parity vector, but does not identify i or the signed Delta factor. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
