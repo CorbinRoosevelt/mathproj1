@@ -120,3 +120,30 @@ It is **not** yet a contradiction: \(c\) may be nontrivial, and knowing its prim
 ## Verification
 
 \`verify_e1_gcd_factor_split.py\` checks the identities on 1,442,000 admissible parameter quadruples and factors \(c\) in each case. The proof above is universal; the regression is only an error check.
+
+
+## The \(5\)-adic placement of the three E1 cross-gcds
+
+For a physical cuboid with edges \(X,Y,Z\), write
+\[
+d_{XY}^2=X^2+Y^2,\quad d_{XZ}^2=X^2+Z^2,\quad
+d_{YZ}^2=Y^2+Z^2,\quad D^2=X^2+Y^2+Z^2.
+\]
+The three E1 pairs are \((d_{XY},Z)\), \((d_{XZ},Y)\), \((d_{YZ},X)\), with cross-gcds
+\[
+q_Z=\gcd(d_{XY},Z),\quad q_Y=\gcd(d_{XZ},Y),\quad q_X=\gcd(d_{YZ},X).
+\]
+Then
+\[
+\boxed{5\mid D\iff 5\mid q_X\ \text{or}\ 5\mid q_Y\ \text{or}\ 5\mid q_Z.}
+\]
+For the forward implication, if \(5\mid D\), then \(X^2+Y^2+Z^2\equiv0\pmod5\). The nonzero square residues are \(1,4\), and no sum of three elements of \(\{1,4\}\) is \(0\bmod5\); hence one edge, say \(X\), is divisible by \(5\). Then \(d_{YZ}^2=D^2-X^2\equiv0\pmod5\), so \(5\mid d_{YZ}\) and \(5\mid q_X\). Conversely, \(5\mid X,d_{YZ}\) implies \(5\mid D\) from \(D^2=X^2+d_{YZ}^2\).
+
+Therefore, at the prime \(5\):
+- if \(5\nmid D\), all three E1 cross-gcds \(q_X,q_Y,q_Z\) are 5-adic units;
+- if \(5\mid D\), at least one of the three cross-gcds contains a factor \(5\).
+
+In the master-tuple coordinates, the corresponding \(c=\gcd(W_1,V_2)\) is exactly the physical cross-gcd for that orientation. Thus the \(p=5\) case in a \(g=p^2q\) body-diagonal split is not arbitrary: if \(5\mid g\), one of the three E1 normalizations must acquire a factor \(5\).
+
+Plick's peer-reviewed modulo-\(125\) theorem adds the stronger seven-length condition: one length has \(v_5\ge2\), and among the other six either another has \(v_5\ge2\) or at least two have \(v_5\ge1\). The exhaustive residue crosswalk in \`plick_mod125_residue_crosswalk.py\` enumerates 53 square residues and 2,113 admissible ordered triples \((X^2,Y^2,Z^2)\bmod125\). It verifies the Plick alternative and records the 5-adic classes of all three E1 pair orientations. It is a local census, not a proof beyond the stated modulus.
+
