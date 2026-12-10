@@ -122,3 +122,8 @@ The 5-adic part of an E1 search should not treat the three normalization gcds in
 ## Cross-program links (second-generation)
 
 Cross-program links: ATOM_VISIBILITY_MATRIX_2026-12-09.md shows the residual class [e q_B q_C] splits the equal 5-adic signature by distinguishing e from u,v; MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md supplies the h_i=gq_i and g_0=delta c factorizations; AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md is a possible orbit-label application, but no map to its seven states is established.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
