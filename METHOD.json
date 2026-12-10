@@ -7,7 +7,7 @@
     "PARI 2.17.3",
     "Magma 2.29-10"
   ],
-  "layout": "artifacts/ preserves the decisive source/output trees used by this method; PROOF.txt consolidates human proof notes when the paper delegates details to the package.",
+  "layout": "The current snapshot stores selected source files and transcripts at repository root; the historical nested artifacts/ tree referenced by the old manifest is absent. See archive/ARTIFACT_INDEX_ORPHANED_2026-12-09.json and research/COMPUTATION_STATUS.md. Do not assume full historical replay inputs are present.",
   "method_id": "10_POSITIVE_THREE_SQUARE_ALGEBRAIC",
   "paper_method_name": "Positive-three-square algebraic rank-zero target",
   "shared_dependencies": [
