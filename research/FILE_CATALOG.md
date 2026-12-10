@@ -12,6 +12,8 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `audit_m_theorem_consolidation.py` — reproducible metadata audit for exact legacy-ID coverage and source-reference preservation.
 
 ## Cross-coordinate prime visibility
+- `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` — branch-independent valuation-leader theorem: the three matching-triangle normalized legs divisible by an odd prime of N form the K4 star at the unique largest-valuation vertex; its T-branch corollary recovers the torsion index.
+- `valuation_leader_star_audit.py` — bounded regression of the six normalized-leg valuations and four star codewords.
 - `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md` — exact corollary synchronizing q_B/q_C genus-five sum-edge parity with the common content H=gcd(R,L), the E1 residual parity defects, and the q_B/q_C conjugate/direct Gaussian composition selectors.
 - CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md — full prime-stratum crosswalk joining physical atoms, master g-internal/external support, torsion index and magnitude, sparse genus-five Kummer edges, and the exclusive/common/invisible E1 layers.
 
