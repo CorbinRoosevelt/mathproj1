@@ -1854,3 +1854,31 @@ The same gcd bridge gives an elementary derivation of the R26 two-adic separatio
 |v_2(V_1)-v_2(V_2)|\ge2.
 \]
 As Y=vV_1 and Z=uV_2, this gives 4|Y, 4|Z and |v_2(Y)-v_2(Z)|≥2; in particular at least one even edge is divisible by 16. The result is a direct elementary consequence of the master condition and primitive Pythagorean triples, not a reliance on the AMRAL package (whose Lean files are uncompiled and whose own README says it is not a nonexistence proof).
+
+
+### §82 literature-first \(p^2q\) orbit discriminant refinement
+
+Reviewed the AMRAL 2026-11-08 seven-state paper, “Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of \(p^2q\).” Its \(p^2q\) section lists 22 open conjugation-orbits. The paper is an external preprint/frontier source, not treated as a peer-reviewed theorem. The source is registered as SRC-AMRAL-P2Q-ORBIT.
+
+A new independent reduction closes seven of those 22 orbits. Put \(t=m/n,s=u/v\in\mathbb Q\cap(0,1)\), \(\alpha=2\arctan t,\beta=2\arctan s\), \(\xi=\tan\alpha=2t/(1-t^2)\), \(\eta=\tan\beta=2s/(1-s^2)\). Then \(\xi,\eta\in\mathbb Q_{>0}\) and \(1+\xi^2=\sec^2\alpha\) is a rational square. Every seven-state Pythagorean relation is quadratic in \(\eta\); its rationality forces the discriminant to be a square.
+
+The key genus-one curve is
+\[
+V^2=T^4-3T^2+1.
+\]
+It is birational over \(\mathbb Q\) to
+\[
+E:\ Y^2=X(X+1)(X+5)=X^3+6X^2+5X.
+\]
+The rational 2-isogenous curve is \(E':Y^2=X^3-12X^2+16X\). The 2-isogeny descent images have sizes \(|\alpha(E)|=4\), \(|\alpha(E')|=1\), so rank \(E(\mathbb Q)=0\). Since \(E\) has full rational 2-torsion and \(\#E(\mathbb F_3)=\#E(\mathbb F_7)=4\), its rational group has exactly four points. The quartic therefore has only its two affine points at \(T=0\) and its two points at infinity; no finite nonzero rational \(T\) occurs.
+
+The other obstruction is \(3\notin\mathbb Q^2+\mathbb Q^2\). Since \(1+\xi^2\) is a square, a square discriminant containing \((3-\xi^2)(1+\xi^2)\) or \((3\xi^2-1)(1+\xi^2)\) would force \(3\) to be a sum of two rational squares.
+
+The seven closed orbit representatives are:
+- \(A+C=F\), \(A+F=C\), \(B+F=G\), via the rank-zero quartic;
+- \(D+F=E\), \(C+D=G\), via \(3-\xi^2\) and, where applicable, the strict inequality \(D>E\);
+- \(D+G=C\), \(D+G=E\), via \(3\xi^2-1\) and, where applicable, \(D>E\).
+
+Both orientations under \(D\leftrightarrow E,\ F\leftrightarrow G\) have been checked. Thus 15 of the 22 remain. This is only the \(g=p^2q\) factorization slice and does not prove all \(p^2q\) body diagonals impossible.
+
+The exact identities, quartic birational map, and finite-field counts are checked by verify_p2q_discriminant_obstructions.py; it passes 14 discriminant checks. The hand 2-isogeny descent is in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md. Repository status, claim ledger, dependency map, computation status, source registry, and indexes were updated. Next target: the 15 remaining discriminant classes, especially the two sextic families and the remaining quartic products. Keep the Peschmann E1 master-tuple route as the primary global target.
