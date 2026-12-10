@@ -347,7 +347,10 @@ Thus \(d_0q_1\mid r\), and \(d_0^2\mid xy,\ q_1^2\mid z\) give the corrected squ
 \boxed{\frac{g}{\gcd(s,d_{++})}\mid r,\qquad
 \left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid\frac{m}{h}.}
 \]
-This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim.
+This is the clean replacement for the withdrawn \((g/s)^2\mid m\) claim. Since \(d_0=d_{--}g_+\) with \(g_+=d_{+-}d_{-+}\), it also gives
+\[
+\boxed{d_{--}g_+q_1\mid r,\qquad\text{in particular }g_+\mid r.}
+\]
 ## 7. Research status
 
 The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
