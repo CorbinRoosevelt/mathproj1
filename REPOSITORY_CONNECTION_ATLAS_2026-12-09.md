@@ -473,3 +473,10 @@ The graph model also sharpens the prime-local question: each prime is either att
 ## 10. Opposite-edge quotient of the derived-triangle character plane (M-20)
 
 The six K4 atoms form three opposite-edge pairs: (u,q_B), (v,q_C), (e,q_A). Set X=[u q_B], Y=[v q_C], Z=[e q_A]. Then K_A=XY, K_B=YZ, K_C=XZ. The 3x3 map H=[[1,1,0],[0,1,1],[1,0,1]] has rank 2 and kernel <(1,1,1)>, so the derived-triangle character plane is the quotient of the three opposite-pair classes by a common twist. This is distinct from the K4 cycle-space kernel and from the M-19 residual class [e q_B q_C]. Full derivation and prime-local target: OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md.
+
+
+## 11. Joint reconstruction from physical, product-only, and opposite-edge views (M-21)
+
+The six atom coordinates have three complementary projections: physical K4 vertex-edge incidence M, product-only partial-coordinate selector P, and opposite-edge pairing O. The exact joint matrix has rank six and trivial kernel over F2. In fact, only two of the three O rows are needed after M and P. The earlier M+P kernel is precisely the B-C-D triangle, while M+O alone has a two-dimensional kernel. Thus these projections are complementary: neither the opposite-pair quotient nor the product-only selector alone reconstructs all six atom parities, but together with physical incidence they do.
+
+This is the strongest matrix-level reconstruction presently in the repository. It is still only a parity statement. The next step is a weighted lift: retain the full v_p exponents on K4 edges and vertex weights, then derive the valuation of each t_i from the exact rational half-angle formulas. The required cancellation analysis is not done. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md, joint_incidence_opposite_pair_audit.py, and claim M-21.
