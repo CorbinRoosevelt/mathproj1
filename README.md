@@ -121,3 +121,6 @@ The user has authorized assuming both abc over Q and full Vojta for algebraic po
 
 
 A promising Vojta model is now recorded in §7 of the conditional application note: the \(\kappa^2=R\) base is a K3 double cover, and the residual \(A^2=mS/(m-\kappa)\) extension has candidate branch divisor \(B=D_m+S_-+Q_+\sim2(H+Q_+)\), with \(H+Q_+\) big. The exceptional-resolution and SNC/canonical-singularity checks are still required before claiming the residual surface is of general type or invoking Vojta to obtain non-density.
+
+
+**Conditional Vojta result:** the K3 double-cover branch-resolution audit is now in §8 of the conditional application note. It gives an SNC branch divisor \(B'\sim2(H+\widetilde Q_+)\) with big line bundle, so the smooth double-cover resolution is of general type. Assuming Vojta, rational points on it are not Zariski dense; hypothetical cuboids are confined to a proper union of curves and points. The exceptional curves remain unclassified, so this is not nonexistence. The exact SymPy regression script is [verify_vojta_k3_double_cover.py](verify_vojta_k3_double_cover.py); it was executed and passed.
