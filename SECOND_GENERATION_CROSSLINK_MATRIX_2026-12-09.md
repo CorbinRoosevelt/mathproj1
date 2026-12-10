@@ -322,3 +322,8 @@ M-21 used the full M,P,O stack. A sharper basis selects only six rows: the physi
 u=U,\ v=V,\ q_B=X+U,\ q_A=a+U+V,\ e=b+V+X+U,\ q_C=c+b+V+X.
 \]
 This is dimension-minimal and gives a constructive decoder for all six atom parities. It removes the D incidence row, the q_A product-only selector, and two opposite-pair rows from the full stack. It remains a parity-only result. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md and minimal_atom_reconstruction_audit.py.
+
+
+## Sum–difference valuation interface (M-23)
+
+The torsion-T layer has an exact interface to physical endpoint support: t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), t3=(FG−AB)/(CD). A nonunit t_i requires p on the associated endpoint pair. For atom supports this excludes one index for u,v,e respectively, while q_A,q_B,q_C leave all three possible. The valuation sign is the difference between the two factors' valuations around their common midpoint v_p(L_iD); it is not encoded by the F2 matrices. This connects the six-observation decoder (M-22) to T allocation without conflating support and weighted valuation. Full derivation: TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
