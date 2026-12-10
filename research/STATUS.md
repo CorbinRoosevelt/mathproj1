@@ -363,4 +363,4 @@ The common-content residual selector has been decomposed exactly on the equal-va
 
 ## 13-adic q_B orientation test (M-52, 2026-12-10)
 
-Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B and q_C support strata; the corresponding torsion sign is 1 and the residual factor is 6 mod 13. Therefore the shared-D equations and local master parametrization do not force the proposed first-order identity. Global integer parity/gcd/positivity and simultaneous orientation compatibility remain open.
+Exact Z_13 local solutions lift to the Euclid/master parametrization on both q_B and q_C support strata, and all six normalized Gaussian integers are squares up to units in Z_13[i]. The corresponding torsion sign is 1 and the residual factor is 6 mod 13. Thus even local six-square compatibility does not force the proposed first-order identity. Global integer parity/gcd/positivity and simultaneous orientation compatibility remain open.
