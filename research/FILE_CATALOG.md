@@ -270,3 +270,5 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## E1 coprime-parameter descent
 - `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` — M-45 exact equivalence between E1 and a coprime product-and-sum system (H(r^2+s^2)=W_1W_2, Hrs=2abmn), with a forced (2)-adic valuation (v_2(	ext{even member})=1+v_2(abmn)); records the failed local descent and the remaining global Master-Hit coupling.
+
+- `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md` — focused search using M-22/dual-K4/Kummer vocabulary; primary PDF audit of Cipollini's 968-fiber paper, 2-primary saturation caveat, genus-three resultant correction, and next atom-to-sum valuation questions.
