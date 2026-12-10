@@ -176,3 +176,35 @@ The two M-51 formulas now collapse to one physical ratio on both equal-valuation
 Indeed, on q_B, multiply \(\rho_2=(E/A)(G/C)\), \(\theta_B=F/B\), and \(K/T=A/G\); on q_C, multiply \(\rho_3=(F/A)(G/B)\), \(\theta_C=E/C\), and \(K/T=A/G\). Both give EF/BC.
 
 The six cuboid equations also imply \((EF)^2=(BC)^2+(AD)^2\). After dividing by \(p^{2h}\), this yields \(\lambda_p^2-1=\delta_p^2\pmod p\), where \(\delta_p=\overline{(AD/p^h)/(BC/p^h)}\). This is a local quadratic-residue restriction, not a side selector; M-52's value 6 mod 13 satisfies it. Full proof and scope: `E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md`.
+
+
+## M-55: Korec's three-body compatibility translated to the residual slopes
+
+Korec 1992, Theorem 3.1, uses the even-first body triangles
+\[
+(x_1,y_1)=(B,F),\quad(x_2,y_2)=(C,E),\quad(x_3,y_3)=(G,A),
+\]
+corresponding to q_B,q_C,q_A. On the rational q-block k_i=0, his exact formulas give
+\[
+\theta_B=F/B=a_1/(4b_1),\quad
+\theta_C=E/C=a_2/(4b_2),\quad
+\theta_A=A/G=a_3/(4b_3),
+\]
+after removing the common p-adic valuation. For k_i=1,2, the other body slopes are the explicit formulas in KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md.
+
+Korec Theorem 3.2 is exactly
+\[
+Q_1+Q_2-Q_3=0,
+\quad
+Q_i=
+\begin{cases}
+b_i^2(u^2+16v^2),&k_i=0,\\
+(b_i u-a_i v)^2,&k_i=1,\\
+(b_i u+a_i v)^2,&k_i=2.
+\end{cases}
+\]
+Combining with M-54, the q_B/q_C residual selector is
+\[
+\lambda_p=\theta_B\theta_C.
+\]
+Thus on q_B, k_1=0 and theta_B is a_1/(4b_1); on q_C, k_2=0 and theta_C is a_2/(4b_2). The common quadratic relation now gives an exact equation to eliminate the remaining Korec factor coordinates against the M-51/M-54 variables. It does not yet yield a lambda-only constraint, and k_i=1,2 are not torsion signs. Full derivation and caveats are in KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md.
