@@ -148,6 +148,7 @@ The repository claims that no cuboid occurs for integer Saunderson parameter \(r
 - William Paulsen and Graham West (above): congruent-number encoding.
 - Allan J. MacLeod, [Computation of perfect “almost-cuboids”](https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf): elliptic/descent methods for parallelepipeds with four rectangular faces.
 - Tim S. Roberts, [Some constraints on the existence of a perfect cuboid](https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf): elementary divisibility by 7 and 19 and the \(1\bmod4\) prime restriction on the space diagonal.
+- Thomas A. Plick, [A New Constraint on Perfect Cuboids](https://math.colgate.edu/~integers/r3/r3.pdf), *INTEGERS* 17 (2017), A3: a modulo-125 theorem forces one of the seven segment lengths divisible by 25 and, among the other six, either another divisible by 25 or two divisible by 5. In particular, (5^4) divides the product of all seven lengths, improving the previous (5^3) condition.
 - Korec's classical restrictions and Leech's divisibility table are formalized in the yachi Lean project and remain foundational constraints.
 
 ### 1.11 Low-confidence leads
@@ -211,6 +212,16 @@ Asiryan's third-polynomial work shows how a global factorization question can be
 Peschmann/Cipollini, AMRAL's \(448:1073\) slice and Ando's Prym family all show that a fixed parameter can produce a genus-two or genus-five curve with manageable quotients. The barrier is that the parameter itself varies and ranks can jump.
 
 **Action:** choose a parameterization where the fibre's genus-two quotient and its rank can be bounded uniformly, or show that the exceptional rank-jump locus is itself a curve/surface whose rational points are tractable. Never infer a generic-rank statement from finitely many good specializations.
+
+### Pattern F: Plick's \(5\)-adic condition is a missing global support constraint
+
+Plick's theorem is stronger than merely saying that some length is divisible by \(5\): at least one of the seven lengths has \(v_5\ge2\), and among the other six either another has \(v_5\ge2\) or at least two have \(v_5\ge1\). Thus
+\[
+v_5(abcdefg)\ge4.
+\]
+The proof is a short but nontrivial classification modulo \(125\), applied to the four square equations. The external yachi README still lists the older Leech product divisibility with \(5^3\), so this sharper theorem does not appear to be formalized in that library snapshot.
+
+**Action:** translate the complete Plick residue alternatives into (i) the product-only \(h,r,s,t\) valuation system, (ii) the master-tuple \(d_{\pm\pm}\) and E1 factors, and (iii) the common-hypotenuse state variables. In the \(p^2q\) branch, split \(5\mid g\) from \(5\nmid g\); if \(5\nmid g\), the 5-adic valuations of the six integer legs can be read from their normalized rational states. This is a potential local gate on the 15 remaining orbits, but no orbit is closed by Plick's theorem alone.
 
 ### Pattern E: prime-support restrictions and the E1 blocker should be unified
 
