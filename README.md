@@ -86,3 +86,11 @@ A further corrected factorization is recorded in handoff §65: if \(\tau\) is th
 r=d_0\frac{q_0}{\tau h_{1,z}}\frac{u}{h_{1,y}}\frac{v}{h_{1,x}},
 \]
 so \(d_0^2\mid m/h\). No pairwise-coprimality of the displayed factors is claimed.
+
+
+The residual d++ factor can be trimmed further: with \(\tau\) the m-supported part of \(s_0\), \(q_1=q_0/(\tau h_{1,z})\) is integral and \(q_1^2\mid z\). Moreover
+\[
+\frac{g h_{1,x}h_{1,y}}{s}=d_0q_1\mid r,\qquad
+(d_0q_1)^2\mid m/h.
+\]
+See correction note §6 and handoff §65. This is the corrected replacement for the withdrawn \((g/s)^2\mid m\).
