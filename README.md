@@ -12,9 +12,10 @@ This repository is a research database, not a single linear proof. Its notes con
 4. [Computation and formalization status](research/COMPUTATION_STATUS.md) — what code and formalization actually exist, what has been run, and evidence gaps.
 5. [File catalog](research/FILE_CATALOG.md) — topic-based index of the existing research notes and artifacts.
 6. [Literature source registry](research/sources.json) — machine-readable bibliography with evidence-quality labels.
-7. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
-8. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
-9. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
+7. [Expanded literature bibliography](EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md) — historical and modern literature, surface/elliptic methods, number-field variants, formalization repositories, and research crosswalks.
+8. [December 9 literature sweep](LITERATURE_SWEEP_2026-12-09.md) — cross-paper method map, evidence audit, and prioritized bridges.
+9. [Research protocol](RESEARCH_PROTOCOL.md) — mandatory workflow and evidence standards.
+10. [Chronological handoff](RESEARCH_HANDOFF_2026-12-09.md) — historical record only; earlier priorities and claims may be superseded.
 
 ## Main mathematical routes
 
