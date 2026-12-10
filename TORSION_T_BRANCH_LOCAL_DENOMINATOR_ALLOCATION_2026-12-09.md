@@ -254,3 +254,8 @@ Korec's 1992 Lemma 3.5(i) gives related pairwise-coprimality restrictions in a d
 The result is compatible with the known open status of the perfect-cuboid problem.
 
 
+
+
+## Later all-prime T-branch refinement (M-25)
+
+The older nonsquare-\(-1\) denominator allocation is a weaker precursor to K-02. For the all-odd rank-two T branch, the full exact-one theorem applies to every prime of \(N\). M-25 then excludes the D-only physical support and assigns the q-atoms to their matching T-indices. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. The older local theorem remains valid in its stated scope but should not be mistaken for the strongest current allocation result.
