@@ -205,3 +205,8 @@ The q_A 5-adic sign ambiguity persists on the local master-parameter fiber: x=a/
 ## M-39 nested Gaussian-square crosslink
 
 If the master norm and f1 are both squares, the normalized master Gaussian integer and the E1 Gaussian integer normalized by g0=δc must both be Gaussian squares up to units. Their common imaginary numerator U1V2 yields the exact ratio d/g0, where d=gcd(V1U2,U1V2). In addition f1−M=(U1U2)^2 yields a primitive Pythagorean triple after dividing by gcd(T,U1U2). See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## M-40 physical meaning of the E1 cross-factor
+
+In the physical master-tuple coordinates (E=W_1U_2/g), (C=U_1V_2/g), the cross-gcd (c=gcd(W_1,V_2)) is exactly (q_C=gcd(E,C)). Equivalently (g_0=gcd(W_1U_2,U_1V_2)=gq_C). See `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md`.
