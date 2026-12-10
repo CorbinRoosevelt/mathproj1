@@ -977,6 +977,34 @@
         "SRC-PES-E1",
         "SRC-ST"
       ]
+    },
+    {
+      "id": "M-14",
+      "statement": "For every primitive Euler brick, exactly one of the six pairwise-coprime gcd atoms u,v,e,q_A,q_B,q_C contains 5. Pulling this through the master-tuple E1 normalization gcds h_A=gq_A, h_B=gq_B, h_C=gq_C gives only the 5-adic support patterns 000, 010, 001, 111, with valuation refinements (r+a,r,r), (0,b,0), (0,0,c), or (r,r,r).",
+      "status": "hand_proof_in_scope",
+      "scope": "primitive Euler bricks; therefore all hypothetical primitive perfect cuboids",
+      "evidence": "Exact mod-5 case proof plus pairwise coprimality of the six atoms; master-tuple identities q_A|g and gcd(g,q_B q_C)=1; independent Python reproduction of the 120-brick census with all valuation-signature assertions.",
+      "depends_on": [
+        "M-06",
+        "M-09"
+      ],
+      "source_files": [
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
+        "cross_gcd_trident_census.py"
+      ],
+      "gaps": [
+        "The edge/face placement of 5 is known; the novelty claim is only the exact pullback to the three E1 normalization gcds.",
+        "The combined E1 signature was not found in inspected sources, but priority is provisional.",
+        "This is a necessary condition and does not prove nonexistence."
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-ROBERTS",
+        "SRC-PLICK",
+        "SRC-AMRAL-B46",
+        "SRC-PES-E1"
+      ]
     }
   ]
 }
