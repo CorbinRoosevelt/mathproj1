@@ -376,11 +376,21 @@ g_+\mid r,\qquad
 \]
 ## 7. Research status
 
-The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), but the old LCM, pairwise-gcd, and master-tuple consequences must be replaced by the \(h_1,h_0,s_0\) versions above.
+The primary product-only valuation synthesis \(m/h=r^2\) and the initial support-split lemma remain intact. The corrected normalized quotient \(t\) is integral and coprime to \(m\), and \(r,s_0,k\) are pairwise coprime.
 
-The next primary target is to determine whether the one-coordinate \(h_1\) contribution can be eliminated or tightly controlled using the full branch equation and the master-tuple identities. Do not assume \(h_1=1\). The congruent-number rank-two/Kummer work is a parallel supporting line, not the primary direction.
+The one-coordinate contribution is now placed in the master tuple by
+\[
+h_1=h_{1,x}h_{1,y}h_{1,z},\quad
+h_{1,x}=\gcd(h_1,v),\quad h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid d_{++}.
+\]
+The corrected residual gcd identity is
+\[
+\gcd(r,g)=\frac{g}{\gcd(s,g_-)},\qquad
+\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.
+\]
+In particular \(g_+\mid r\), and \(q_1=\gcd(r,d_{++})\) satisfies \(q_1^2\mid z\).
 
-
+This is not a contradiction to the existence of a perfect cuboid. The next primary target is to exploit these exact divisibilities together with the primitive representation \(t=U^2+V^2-W^2\) and the pairwise-coprime Peschmann factors. Do not restore any withdrawn claim such as \(h_1=1\), \(\gcd(s,m)=1\), or \((g/s)^2\mid m\).
 ## 8. Local exponent regression
 
 A deterministic companion script, product_only_support_split_local_regression.py, checks the one-coordinate table and the \(d_{--},d_{+-},d_{-+},d_{++}\) local exponent cases over small positive exponent ranges. The same assertions were executed in Python and passed. This is a regression guard against transcription or case-splitting errors, not a proof; the prime-by-prime arguments above are the proof.
