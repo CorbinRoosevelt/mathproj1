@@ -1,0 +1,54 @@
+# Computation and formalization status
+
+This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
+
+## Local Lean project
+
+The tracked Lean files are:
+- \`Mathproj.lean\`: imports \`Mathproj.Basic\`;
+- \`Mathproj/Basic.lean\`: two elementary Mathlib examples and a small inequality;
+- \`lakefile.toml\`, \`lean-toolchain\`, \`lake-manifest.json\`.
+
+There is **no local formalization of the perfect-cuboid reductions or theorems** in these Lean files. The substantial Lean results discussed in the notes belong to external projects and have only the specific source/build-log audit level recorded in those notes.
+
+## Python and symbolic checks
+
+| Script | Purpose | Evidence status |
+|---|---|---|
+| \`product_only_m1_valuation_audit.py\` | Bounded exact consistency scan for product-only valuation formulas | Run reported in note; diagnostic only |
+| \`product_only_support_split_local_regression.py\` | Local exponent regression for corrected support split | Bounded consistency check; not a proof |
+| \`all_odd_kummer_O_branch_audit.py\` | Check branch-specific algebraic identities | Internal audit only |
+| \`torsion_t_branch_local_valuation_audit.py\` | Local valuation calculations in T branch | Internal audit only |
+| \`torsion_t_branch_denominator_divisibility_audit.py\` | Denominator divisibility checks | Internal audit only |
+| \`torsion_t_branch_3adic_asymmetry_audit.py\` | 3-adic asymmetry check | Internal audit only |
+| \`torsion_t_branch_galois_action.py\` | Galois-action consistency | Internal audit only |
+| \`torsion_t_branch_real_component_audit.py\` | Real-component check | Internal audit only |
+| \`torsion_t_branch_rational_integral_sections.py\` | Rational/integral section search | Search/check only |
+| \`verify_split_line_curves.py\` | Exact SymPy check of six split lines | Regression check; classification scope is only the tested line arrangements |
+| \`verify_rational_line_pencil_branch_count.py\` | Exact SymPy branch-count check for one pencil | Symbolic regression; fixed slope only |
+| \`verify_vojta_k3_double_cover.py\` | Checks branch nodes, identities, tangents in double-cover model | Symbolic regression; not independent AG proof |
+| \`verify_finite_prime_root_sieve_limitation.py\` | Checks construction evading a fixed finite prime sieve | Algebraic example check |
+| \`forced_edge_divisors_modular_scan.py\` | Bounded modular scan for forced edge divisors | Finite scan; cannot establish global absence |
+| \`THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py\` | Finite residue computation for degree-12 polynomial | Necessary sieve only |
+| \`local_2selmer_experiment.py\` | Prototype global 2-Selmer dimension from proposed local bases | Provisional; local bases not independently certified |
+| \`test_local_2selmer_experiment.py\` | Unit tests for prototype | Internal consistency only, not external validation |
+| \`positive3_rankzero_80_33_audit.py\` | Sage audit for isolated fiber (80,33) | Replay script; requires Sage and external transcript |
+| \`positive3_rankzero_parameterized_audit.py\` | Sage audit for parameterized rank-zero fiber work | Requires Sage; scope in associated note |
+| \`adjudicate_80_33.py\`, \`adjudicate_94_93.py\` | Exact point/torsion adjudication for two fibers | Requires Sage; do not call independently run unless output is preserved |
+| \`certify_lvalues_ball.py\` | Certified L-value interval helper | Supporting computation; not by itself a rank proof |
+| \`verify_uw23_adjudication.py\` | Verify stored root adjudication | Replay check; inspect JSON inputs first |
+
+There are also four Magma \`.m\` inputs and five \`.txt\` transcripts/reports in the root. See \`research/FILE_CATALOG.md\` for the complete list.
+
+## Important evidence gaps
+
+1. The former 25-entry \`ARTIFACT_INDEX.json\` referred to nested \`10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/...\` paths that are all absent from the current tree. It is preserved in \`archive/\`; do not cite those missing paths as present evidence.
+2. \`METHOD.json\` previously claimed the full \`artifacts/\` tree was present. That statement is being corrected.
+3. \`PROOF.txt\` describes replay files under \`agents/\`, \`audit/\`, and \`scripts/\` subdirectories that are not present in this snapshot. Some selected transcripts and scripts exist at the repository root, but the original evidence layout is incomplete.
+4. The isolated fiber proof notes are not a global parameter exhaustion. A full independent replay of both cases from clean Sage/Magma sessions has not been established by this repository cleanup.
+5. The 2-Selmer prototype and its unit tests validate internal consistency, not the proposed local Kummer bases.
+6. No local Lean cuboid theorem is present; external Lean repositories are not imported as local proof dependencies.
+
+## Reproducibility rule
+
+For every future computational claim, preserve: exact source input, software/version, deterministic seed, complete output, verifier script, expected result, and an explicit statement of what mathematical proposition the computation certifies. If any of these is absent, label the computation provisional or partial.
