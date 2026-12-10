@@ -1787,3 +1787,54 @@ A full-text audit of Valery Asiryan, arXiv:2609.38650, *Finiteness in Square Cla
 The method applies to all positive cuboids at fixed N, not just rank two: embed their three positive points in the compatibility surface S_N⊂E_N^3; use the real angle identity θ_1+θ_2+θ_3=π to exclude positive-dimensional real abelian cosets; then use Mordell–Lang and the fact each geometric coset contains at most one positive rational point. The quantitative version uses David–Nakamaye–Philippon; the weighted density step additionally uses Smith's twist-family rank statistics.
 
 The angle identity and the two cases of the no-coset proof were independently reconstructed in ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md. This is a proof-architecture audit and a borrowing of established literature, not a new theorem. Future work should target emptiness of the finite fibers or a global height/parameter bound, not reprove fixed-N finiteness.
+
+
+## §81. Literature sweep and the Peschmann E1 gcd bridge (2026-12-09)
+
+A new literature-first sweep is recorded in LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md. Key reusable results:
+- Peschmann arXiv:2604.28072, Theorem 2.4, proves every primitive Euler brick comes from a unique standard master tuple. Theorem 4.5 eliminates 1,072 fibers with max(m,n)≤100.
+- Cipollini arXiv:2609.14526 eliminates the other 968 admissible fibers in that same bounded range; all 2,040 fibers with max(m,n)≤100 are therefore covered.
+- Peschmann arXiv:2604.09328 gives the genus-three curve, its Klein-four elliptic quotient decomposition, Kummer-character obstruction, and 2-descent exclusions.
+- Peschmann arXiv:2605.00573 formulates the universal exponent-one blocker as Conjecture 4.1 and the equivalent primitive sum-of-two-squares obstruction E1 as Conjecture 4.14. It is verified on 151,575 fully factored Master-Hits, not proved universally. Because the April reduction theorem covers all primitive Euler bricks, E1 for all Master-Hits would settle the full problem.
+- Asiryan arXiv:2610.25319 supplies a reusable rank-one Chabauty–Coleman method on a fixed genus-two curve, including horizontal conjugate-pair handling; arXiv:2510.11768 proves the first Sharipov polynomial irreducibility conjecture; arXiv:2611.01009 excludes 54/76 factorization patterns for the third polynomial but leaves 22.
+- Stoll–Testa (Math. Comp. 2026, DOI 10.1090/mcom/4238) determine the full Picard group and classify integral curves of degree at most six on the cuboid surface.
+- AMRAL/PITC packages, Yelle's exploratory preprint, and the AI-assisted prime-cofactor note are catalogued as unverified/exploratory, not treated as established theorems.
+
+New exact gcd bridge in the master tuple notation:
+\[
+U_1=a^2-b^2,\ V_1=2ab,\ W_1=a^2+b^2,\quad
+U_2=m^2-n^2,\ V_2=2mn,\ W_2=m^2+n^2,
+\]
+\[
+g=\gcd(U_1,U_2),\quad u=U_1/g,\quad v=U_2/g,
+\]
+\[
+d=\gcd(W_1,V_2),\qquad e=\gcd(V_1,V_2)=2\gcd(ab,mn).
+\]
+Then
+\[
+\gcd(W_1U_2,U_1V_2)=gd,\qquad
+\gcd(V_1U_2,U_1V_2)=ge.
+\]
+Moreover g,d,e are pairwise coprime; d is odd, d|mn, and every prime p|d satisfies p≡1 mod 4; e is even; and de|V_2.
+
+Consequently the primitive pair for Peschmann's E1 condition is
+\[
+\xi=W_1v/d,\qquad \eta=uV_2/d,
+\]
+while the primitive pair for the master condition is
+\[
+\mu=V_1v/e,\qquad \nu=uV_2/e.
+\]
+Thus the master square is μ²+ν² square, while the perfect-cuboid square is ξ²+η² square. If both hold, then
+\[
+(V_1v)^2+(uV_2)^2=(eM_0)^2,\quad
+(W_1v)^2+(uV_2)^2=(dD_0)^2,
+\]
+and subtraction gives the third Pythagorean equation
+\[
+(eM_0)^2+(U_1v)^2=(dD_0)^2.
+\]
+This is an exact three-right-triangle chain, not a contradiction. The elementary proof and a 10,000-case exact integer regression are in the literature-sweep note.
+
+Priority is now to attack E1 using this g,d,e split, the known g=g_+g_- decomposition, and the simultaneous primitive Pythagorean parametrizations. Do not promote the exponent-one blocker from conjecture to theorem. The rank-two Kummer work remains a complementary filter, not a replacement for the master-tuple route.
