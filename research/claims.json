@@ -1885,6 +1885,26 @@
         "When v_p(W_2) differs from v_p(V_1), or v_p(W_1) differs from v_p(V_2), the first-level residual selector has no side sign and requires separate treatment.",
         "No global E1 obstruction or perfect-cuboid contradiction follows."
       ]
+    },
+    {
+      "id": "M-52",
+      "statement": "There is an exact 13-adic solution of all six cuboid Pythagorean equations with v_13(B)=v_13(F)=v_13(D)=1 and A,C,E,G 13-adic units for which rho_2=1 but theta_B(K/T)=6 mod 13. Thus the shared-D six-triangle equations alone do not force the proposed first-order identity theta_B(K/T)=1 or lambda_13=rho_2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Local solution over Z_13 to the six Pythagorean equations, with q_B-type prime support; not a global integer cuboid or a global master-tuple point.",
+      "evidence": "Explicit values A=1,B=13,F=52; Hensel lifts C^2=2703, E^2=170, G^2=2872, D^2=2873 with specified residues; direct verification of all six equations and residue calculation rho_2=1, theta_B=4, K/T=A/G=8, product=6 mod 13.",
+      "depends_on": [
+        "M-50",
+        "M-51"
+      ],
+      "source_files": [
+        "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
+        "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md"
+      ],
+      "gaps": [
+        "The local point is not shown to lift to a global integer master tuple or perfect cuboid.",
+        "It rules out only a first-order consequence of the six triangle equations, not a stronger global or higher-order compatibility theorem.",
+        "No q_C symmetric model or full local master-coordinate lifting is yet supplied."
+      ]
     }
   ]
 }
