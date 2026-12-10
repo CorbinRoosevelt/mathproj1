@@ -233,3 +233,30 @@ This is a useful conceptual separation, not a hidden constraint in the current Q
 ### 12.4 Reading-status boundary for older foundations
 
 The 1966 Sexauer, 1972 Kubota, and 1986 Cross papers remain bibliographic leads whose publisher records and use by later primary papers have been checked, but their original full texts were not retrieved in this pass. We therefore rely only on the exact formulations quoted and applied in the fully read Somboonkulavudi–Harnchoowong (2012) paper, and do not promote stronger claims directly to those earlier authors. The 1984 Eckert paper is likewise recorded as a bibliographic lead; the ordered-leg group statements above are independently visible in Eckert–Vestergaard (1989), and the 2023 Yekutieli paper.
+
+
+## 13. Wongpradit–Sangwisut Lemma 10: a local conjugate-composition selector
+
+A further close reading of the 2023 paper identifies a particularly relevant local lemma, not just its global free-abelian group theorem. Let a,b,d,e be Gaussian integers and let p be an odd Gaussian prime such that
+- abde is a unit modulo p^2;
+- a^2+b^2 and d^2+e^2 are both 0 modulo p^2.
+
+Then exactly one of the following alternatives holds:
+\[
+\begin{aligned}
+&ad+be\equiv bd-ae\equiv0\pmod{p^2},\\
+\text{or }&ad-be\equiv bd+ae\equiv0\pmod{p^2}.
+\end{aligned}
+\]
+The proof first shows that p^2 divides (ad+be)(ad-be), but cannot divide both factors because that would force p^2 | 4abde. The second congruence in the selected pair follows by applying the product-of-two-squares identity modulo p^4.
+
+In the Gaussian composition law, the two alternatives are the two conjugate choices for the second factor: they select which real/imaginary cross-coordinate pair acquires the p^2 divisibility. This is a precise local orientation-selection mechanism behind the prime-generator factorization in Theorem 12.
+
+**Potential E1 connection, not yet a theorem transfer.** M-44 writes the two coprime E1 factors as
+\[
+R=(am+bn)^2+(an+bm)^2,\qquad
+L=(am-bn)^2+(an-bm)^2.
+\]
+M-51 asks which of R or L receives the extra common-content cancellation at q_B/q_C primes. Lemma 10 has exactly the same broad ingredients—two primitive square norms, four cross-coordinate combinations, and a conjugate-pair choice detected at p^2. However, the current note has not identified a substitution that makes its hypotheses and selected pairs exactly equal to the M-44 R/L expressions. It must therefore be treated as a candidate local tool to translate, not as a proof of the missing E1 selector.
+
+The immediate algebra task is to find (or rule out) a sign/unit/coordinate permutation of the two master Gaussian factors that sends the Lemma 10 cross-pairs to the four linear forms underlying R and L, while preserving the actual q_B/q_C valuation hypotheses. The M-52 13-adic model is a useful falsification test: any proposed translation must allow its observed lambda_13=6 unless it adds a genuinely stronger hypothesis than local six-square solvability.
