@@ -147,3 +147,18 @@ The new repository keywords Beauville, X(8), theta functions, Gaussian twist cla
 
 Full formula-level comparison, the six-atom matrix, model distinctions, source-quality boundaries, and next pullback questions are recorded in LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
 
+
+
+## 11. Picard modular tower and computational companion
+
+The bibliography chain from Sato's manuscript has now been followed to the primary sources:
+
+- **Uludağ (2004), “Covering Relations Between Ball-Quotient Orbifolds,” Math. Ann. 328, 503–523, arXiv:math/0304412.** The primary manuscript is read. It constructs towers of ball-quotient orbifolds on P² and K3 surfaces. The four-line/three-diagonal orbifold later used for the cuboid surface is part of this covering tower.
+- **Holzapfel–Petkova (2013), “An Octahedral Galois-Reflection Tower of Picard Modular Congruence Subgroups,” Progress in Mathematics 304, 377–401.** The primary PDF is read. For the Gaussian Picard group they prove Γ/Γ(2) ≅ Z/2 × S4 and identify the central Z/2 preimage Γ'=⟨Γ(2),σ0⟩ as the index-24 Uludağ surface group. They describe its degree-four cover of the Apollonius orbifold and the Kummer model from E×E with E=C/Z[i].
+- **Bakker–Tsimerman (2018), “The Kodaira dimension of complex hyperbolic manifolds with cusps,” Compositio Math. 154, 549–564.** Primary PDF read. General cusp-volume and divisor-positivity results; methodological analogue cited by Sato, not a direct theorem on the dimension-two cuboid surface.
+- **Kani (2014), “Perfect Cuboids and the Box Variety.”** One-page conference abstract read; a pointer to the geometric literature, not a technical theorem source.
+- **aomussi/perfect-cuboid-curves, tag v1.0.0.** The computational companion README and scripts were source-inspected. They reproduce the appendix calculations using Python's standard library, but were not executed in this repository. The finite Appendix A.5 sweep has bounded Gaussian coordinates, a coset-index cap, and a key that is not a full symmetry normal form; the paper explicitly says these computations are consistency checks and are not used in the proofs.
+
+**Exact subgroup bridge.** Sato's index-24 subgroup ΓP=π2^{-1}(Z(G2)) is the same subgroup as Holzapfel–Petkova's Γ'. Sato's level-four subgroup Λ has ΓP/Λ ≅ (Z/2)^6, the sign deck group of the cuboid surface. The full quotient Γ1/Λ has the exact extension 1→(Z/2)^6→Γ1/Λ→S4→1 and order 1536, matching Stoll–Testa's full automorphism group extension. The full level-four uniformization and genus≤1 classification remain Sato's unverified manuscript claims; the independently established Stoll–Testa automorphism group is a strong consistency check, not a proof of Sato's ball quotient theorem.
+
+See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md for the detailed group comparison and the proposed six-dimensional sign-character / gcd-atom divisor map.
