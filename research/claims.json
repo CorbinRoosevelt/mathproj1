@@ -1092,6 +1092,27 @@
         "The physical six-atom to signed half-angle pair-factor incidence table and cross-triangle gcd constraints remain open."
       ],
       "source_ids": []
+    },
+    {
+      "id": "M-18",
+      "statement": "The six pairwise-coprime atoms u,v,e,q_A,q_B,q_C are exactly the six pairwise gcds of A,B,C,D. For an odd prime p in an atom lambda=gcd(L_r,L_s), the other two lengths are p-units and v_p(ABCD)=2v_p(lambda)+|v_p(L_r)-v_p(L_s)|; hence p divides N=sf(ABCD/2) exactly when the two valuations differ in parity. A prime in no atom divides at most one of A,B,C,D and enters N exactly when that lone valuation is odd.",
+      "status": "hand_proof_in_scope",
+      "scope": "physical six-atom support decomposition and odd-prime support of N",
+      "evidence": "six gcd identities, pairwise coprimality, right-triangle gcd identity, and valuation parity",
+      "depends_on": [
+        "M-06",
+        "M-09"
+      ],
+      "source_files": [
+        "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md"
+      ],
+      "gaps": [
+        "This identifies N-support from physical valuations but does not determine the half-angle index iota(p) or signed factor Delta_i^±.",
+        "The prime 2 is excluded from the statement because N is the squarefree part of ABCD/2."
+      ],
+      "source_ids": []
     }
   ]
 }
