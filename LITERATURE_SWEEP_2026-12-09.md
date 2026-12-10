@@ -387,7 +387,7 @@ The master-tuple identities \(h_A=gq_A,\ h_B=gq_B,\ h_C=gq_C\), \(q_A\mid g\), a
 (v_5(h_A),v_5(h_B),v_5(h_C))=
 (r+a,r,r),\ (0,b,0),\ (0,0,c),\ \text{or }(r,r,r),
 \]
-according as the unique 5-atom is \(q_A,q_B,q_C,q_B\), or one of \(u,v,e\), with the obvious correction that the \(q_B\) case is \((0,b,0)\) and the \(q_C\) case is \((0,0,c)\). Here \(a,b,c>0\), \(r\ge a\) in the \(q_A\) case, and \(r\ge0\) in the edge-edge case. The only support patterns are therefore \(000,010,001,111\): exactly two normalization gcds can never be 5-divisible, and \(h_A\) can never be the only one.
+according as the unique 5-atom is \(q_A\), \(q_B\), \(q_C\), or one of \(u,v,e\). Here \(a,b,c>0\), \(r\ge a\) in the \(q_A\) case, and \(r\ge0\) in the edge-edge case. The only support patterns are therefore \(000,010,001,111\): exactly two normalization gcds can never be 5-divisible, and \(h_A\) can never be the only one.
 
 The 120-brick exact census regression gives support counts \(000:53,\ 111:36,\ 010:17,\ 001:14\), with no forbidden pattern. The exact proof and the full valuation table are in E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md. The component results are known; the provisional novelty claim is only the pullback to the three E1 normalization gcds. It is a global necessary condition, not a cuboid exclusion.
 
