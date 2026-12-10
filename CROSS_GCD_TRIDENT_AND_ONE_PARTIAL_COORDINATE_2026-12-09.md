@@ -357,7 +357,7 @@ Their product is the identity class:
 \]
 The external Lean theorems prove that each \(\nu_i\) is nontrivial and that they are pairwise distinct. Hence they are exactly the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace of \(\mathbb Q^\*/\mathbb Q^{\*2}\). All three are congruent-number classes and obey the cited local exclusions. This is a particularly clean "triangle of congruent-number twists" attached to a hypothetical cuboid.
 
-The separate edge-prime theorem says \(\omega(A),\omega(B),\omega(C)\ge3\), where \(\omega\) counts distinct prime divisors. The incidence products \(uvq_A\mid A\), \(veq_B\mid B\), \(ueq_C\mid C\) identify three pairwise-coprime gcd atoms already sitting in each edge. If one of these three atoms is trivial, the residual edge factor must supply enough additional prime support to reach three distinct primes.
+The separate edge-prime theorem says \(\omega(A),\omega(B),\omega(C)\ge3\), every edge has at least two odd prime factors, and the odd edge (A) has at least three distinct odd prime factors, where \(\omega\) counts distinct prime divisors. The incidence products \(uvq_A\mid A\), \(veq_B\mid B\), \(ueq_C\mid C\) identify three pairwise-coprime gcd atoms already sitting in each edge. If one of these three atoms is trivial, the residual edge factor must supply enough additional prime support to reach three distinct primes.
 
 This gives a concrete bridge from the cross-gcd trident to the Beauville character classes and to the congruent-number route. The formal Lean source was inspected at the stated commit; I did not run its full Lake build, so the external formalization is recorded as source-inspected, not independently rebuilt.
 
