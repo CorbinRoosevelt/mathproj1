@@ -115,3 +115,8 @@ This is an exact arithmetic bridge, not yet a new obstruction. No uniqueness of 
 - KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md: q_B/q_C common-content parity.
 - CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md: physical/Kummer/E1 support dictionary.
 - CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md: six-atom pairwise-coprime support theorem.
+
+
+## M-82 valuation refinement
+
+For p|q_Bq_C, the p-exponent of the product-triangle normalizer K_A=uvq_Bq_C is h=v_p(q_i). The q_B/q_C residual E1 exponents are {0,2v_p(AD/K_A)}={0,2(v_p(D)-h)} on equal-valuation strata, and both vanish on unequal strata. Thus the primitive product-triangle leg AD/K_A controls the *magnitude* of the only possible common-content residual, while its parity is automatically even. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
