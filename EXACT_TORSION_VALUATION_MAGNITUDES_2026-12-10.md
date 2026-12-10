@@ -140,3 +140,7 @@ For ordinary atoms the exact magnitude is the endpoint valuation gap; for diagon
 - M-25: DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md
 - M-28–M-31: GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md, GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md, and PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md
 - M-27/M-29: GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md and GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md
+
+## M-34 combined prime fingerprint
+The exact magnitude table here is now combined with the M-28 sum-edge parity table and M-30/M-31 quotient-face support in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md`. This makes the distinction explicit: the torsion valuation can be nonzero and completely weighted even when the genus-five half-Kummer parity image is zero (notably on `u`, singleton `A`, and singleton `C`). The sign remains the missing variable.
+
