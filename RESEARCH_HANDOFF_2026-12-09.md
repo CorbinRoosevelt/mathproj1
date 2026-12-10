@@ -1905,3 +1905,10 @@ Every prime dividing \(c\) is \(1\bmod4\). Therefore
 The physical interpretation is \((\xi,\eta)=(d_{XY}/c,Z/c)\), the primitive legs of the space-diagonal triangle formed by one face diagonal and the opposite edge. This is a normalization/gcd refinement, not an E1 contradiction. The proof and 1,442,000-case exact regression are in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and \`verify_e1_gcd_factor_split.py\`.
 
 Canonical status, dependency map, claim ledger, computation status, file catalog, README, and source/claim JSON registries were updated. The global problem remains open; E1 remains conjectural. Next work is to combine \(c\)'s \(1\bmod4\) support with the four signed master gcd factors and the product-only support split, not to claim that the gcd identity itself closes E1.
+
+
+The Plick crosswalk was extended with an exact modulo-5 placement lemma: \(5\mid D\) iff at least one of the three gcds between an edge and its opposite face diagonal is divisible by 5. Thus if \(5\nmid D\), all three E1 cross-gcds are 5-units; if \(5\mid D\), at least one contains 5. The exhaustive mod-125 script checks 53 square residues and 2,113 admissible ordered squared-edge triples, and records all three E1 pair patterns. It is a local census only. The yachi Lean divisor-form equivalence was also added to the literature map:
+\[
+x_1^2+x_2^2=x_3^2,\qquad x_i^2+4\in\mathbb Q^2\quad(i=1,2,3).
+\]
+This is an exact alternative global formulation, not a new obstruction.
