@@ -2009,3 +2009,8 @@ For primitive Euclid parameters \((m_i,n_i)\) of the three derived triangles, ea
 \prod_i m_i(m_i+n_i)\text{ is a square}.
 \]
 This puts the remaining Kummer condition directly into the three-triangle Euclid parameter system. The next open question is the cross-triangle gcd pattern of the six factors \(m_i,m_i+n_i\); no pairwise coprimality across triangles is assumed.
+
+
+## Handoff addendum — M-32 exact torsion valuation magnitudes (2026-12-10)
+
+A re-audit corrected the positivity assertion in M-24. The endpoint-leader index assignment remains valid, but the selected valuation can have either sign. The exact magnitude is now proved: endpoint gap for u,v,e; endpoint sum for q_A,q_B,q_C; lone valuation for singleton A/B/C; D-only support is excluded in the all-odd rank-two T branch. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`. The signed Delta_i choice remains open and is the next local target. All affected claim, ledger, atlas, crosswalk, and index files have been updated.
