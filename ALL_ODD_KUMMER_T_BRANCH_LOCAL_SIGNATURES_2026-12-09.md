@@ -163,3 +163,60 @@ Using \(t_jt_k=1-t_i(t_j+t_k)\), this can also be written
 \qquad s=t_1+t_2+t_3.
 \]
 These three simultaneous square conditions are additional to the two symmetric product squares and the rational cubic splitting. They are likely the most direct algebraic constraints to combine with the prime-support partition.
+
+
+## 8. A Markov-Hurwitz-type transform of the residual system
+
+Set
+\[
+v_i=\frac{1+t_i}{1-t_i}>1.
+\]
+The compatibility equation is equivalent, after clearing the positive denominator \(\prod_i(v_i+1)\), to
+\[
+\boxed{v_1v_2v_3+1
+=v_1v_2+v_1v_3+v_2v_3+v_1+v_2+v_3.}
+\tag{3}
+\]
+This is a symmetric Markov-Hurwitz-type cubic surface.
+
+The two product-square conditions give
+\[
+\prod_i v_i
+=\frac{\prod_i(1+t_i)}{\prod_i(1-t_i)}
+\in\mathbb Q^{\times2}.
+\]
+Write \(\prod_i v_i=W^2\), with \(W>0\). Since
+\[
+\prod_i(v_i+1)=2\left(\prod_i v_i+1\right),
+\]
+and \(\prod_i(1-t_i)=8/\prod_i(v_i+1)\) is a rational square, we also obtain
+\[
+W^2+1=Z^2
+\]
+for some positive rational \(Z\). In fact
+\[
+A=\sqrt{\prod_i(1-t_i)}=\frac{2}{Z},\qquad
+B=\sqrt{\prod_i(1+t_i)}=\frac{2W}{Z}.
+\]
+
+Let \(\sigma_1=v_1+v_2+v_3\), \(\sigma_2=v_1v_2+v_1v_3+v_2v_3\), and \(\sigma_3=W^2\). Equation (3) says \(\sigma_1+\sigma_2=\sigma_3+1\). Also
+\[
+q=t_1t_2t_3
+=\frac{\prod_i(v_i-1)}{\prod_i(v_i+1)}
+=\frac{\sigma_1-1}{W^2+1}.
+\]
+Since \([q]=[N]\), write \(q=Nr^2\). Then
+\[
+\sigma_1=1+Nr^2(W^2+1),\qquad
+\sigma_2=W^2-Nr^2(W^2+1).
+\]
+Thus \(v_1,v_2,v_3\) must be the three rational roots \(>1\) of the explicit cubic
+\[
+\boxed{
+X^3-\bigl(1+Nr^2(W^2+1)\bigr)X^2
++\bigl(W^2-Nr^2(W^2+1)\bigr)X-W^2=0,
+}
+\]
+where \(W,Z,r\in\mathbb Q_{>0}\), \(Z^2-W^2=1\).
+
+This is an exact reformulation of the all-odd T residual problem. The Markov-Hurwitz equation and the square-product condition \(\prod v_i=W^2\) alone are not enough: rational examples exist for those weaker conditions. The extra hyperbola condition \(W^2+1=Z^2\), the squareclass \(q=Nr^2\), and especially the three coordinatewise square conditions from §7 must all be retained. No Vieta-jumping descent or impossibility theorem has yet been obtained from (3).
