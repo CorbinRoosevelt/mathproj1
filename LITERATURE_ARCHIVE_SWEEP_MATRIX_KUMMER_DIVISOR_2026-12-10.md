@@ -176,3 +176,7 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## Third-wave literature synthesis: Gaussian common hypotenuses and 2-adic orbit gates
 
 A further primary-text pass is recorded in THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md. It reads Wongpradit–Sangwisut (2023) through the free-abelian Gaussian PPT theorem and Lemma 10, rechecks Korec 1992's three simultaneous body-triangle Gaussian allocations, and reads the AMRAL 2026 common-hypotenuse search, (p^2q) orbit analysis, and fixed-slice genus-two Chabauty papers. The central synthesis is a proposed six-triangle Gaussian generator matrix, together with a distinct 2-adic valuation block. The (p^2q) frontier still has 22 open orbits; no new nonexistence claim follows.
+
+## Explicit genus-five two-cover descent method
+
+Daniel R. Hast, arXiv:2009.10313v4 (2022), was read through its twisted Kummer surfaces, genus-five quotient, explicit divisor pullback, genus-one maps, Jacobian isogeny, and rational-point computation. Theorem 4.4 identifies the genus-five Jacobian up to isogeny with a restriction of scalars of an elliptic Jacobian over a degree-five étale algebra. The paper is not about cuboids; its genus-five curves differ from both Cipollini's master-fibre curve and the Stoll–Testa modular curve. The useful transfer is its explicit Cassels squareclass/divisor method. See GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md.
