@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "51cbb40b16a2dc23e2c36d56684b4690e61ec133",
-  "count": 161,
+  "snapshot_commit": "20e10b56aebd5b3f07a1f8ef71b5514e81867485",
+  "count": 163,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "86c50f16ac2f18961b5ad3ccafdc0008108e9f90",
-      "size_bytes": 12215,
+      "blob_sha": "c0c1bfe78b6be6c42f1935a16ca7689bdb69b4dc",
+      "size_bytes": 12403,
       "category": "structured_data"
     },
     {
@@ -419,8 +419,8 @@
     },
     {
       "path": "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
-      "blob_sha": "0eaa4a69da6dd538c5682a47a874e9ad1a0b7883",
-      "size_bytes": 11189,
+      "blob_sha": "a3c31d81cfd50ad54488b51b9a4a09c9b6576086",
+      "size_bytes": 11473,
       "category": "research_note"
     },
     {
@@ -455,8 +455,8 @@
     },
     {
       "path": "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
-      "blob_sha": "20143fb4e995d3077e54dabd25e1368c8feabc1f",
-      "size_bytes": 5789,
+      "blob_sha": "156f0585b0d35eeb4e633ef84b969cb9771865cb",
+      "size_bytes": 6327,
       "category": "research_note"
     },
     {
@@ -563,8 +563,8 @@
     },
     {
       "path": "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
-      "blob_sha": "8e00579dcf895af6520cd6eaba0db0ecd07eca32",
-      "size_bytes": 7357,
+      "blob_sha": "da62c72956b35638ce4485ef85228e990e35b242",
+      "size_bytes": 7769,
       "category": "research_note"
     },
     {
@@ -647,8 +647,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d9ddaa45183586d5a4f5b7257abcf4f926002d42",
-      "size_bytes": 15628,
+      "blob_sha": "c6648f1a0e0f6525e6068578dcf6d653ef505adb",
+      "size_bytes": 15970,
       "category": "governance"
     },
     {
@@ -689,14 +689,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "959145b5f784693491e1f3c04acf9f3a4f04a697",
-      "size_bytes": 34844,
+      "blob_sha": "ee855daacbe4217a2b07dabf3950dd0627597a1f",
+      "size_bytes": 35457,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "129ef2e44ddc9ee0faad8c6419ebfb8bd6b5e34f",
-      "size_bytes": 77980,
+      "blob_sha": "d02a86494d9812cba95ec12fcf96c2bb6f8e60d1",
+      "size_bytes": 79602,
       "category": "structured_data"
     },
     {
@@ -713,8 +713,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "c158c1d802663bbb51bef27e670c837821fdb0b3",
-      "size_bytes": 26854,
+      "blob_sha": "80eba3aa0af7ecffca334f18500a92d53b7f324c",
+      "size_bytes": 27228,
       "category": "research_note"
     },
     {
@@ -725,8 +725,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "fa0a5ab41e7fc79a4921b154aaadf74fb4e66453",
-      "size_bytes": 44924,
+      "blob_sha": "208d28f70f7d6e54a7829bac8de54aeb81105382",
+      "size_bytes": 45444,
       "category": "research_note"
     },
     {
@@ -806,6 +806,18 @@
       "blob_sha": "833a4766cebaa6a16d165c8d110318bbcd994cc1",
       "size_bytes": 8657,
       "category": "research_note"
+    },
+    {
+      "path": "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+      "blob_sha": "976cac6d98e9d9509d762104bf3b69e8e565ee5d",
+      "size_bytes": 6257,
+      "category": "research_note"
+    },
+    {
+      "path": "three_triangle_gaussian_gluing_audit.py",
+      "blob_sha": "675074b16ce57b11ab5d26af40d7588d8bd258d1",
+      "size_bytes": 1999,
+      "category": "computational_script"
     },
     {
       "path": "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
