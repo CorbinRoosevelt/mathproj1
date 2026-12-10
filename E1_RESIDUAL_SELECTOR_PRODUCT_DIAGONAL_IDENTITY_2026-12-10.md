@@ -101,3 +101,8 @@ The next useful step is to combine (2) with the already established split-prime 
 - M-50 six-Gaussian network: `SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md`.
 
 No absolute novelty claim is made for (1), which is a direct consequence of the cuboid equations. The repository-level synthesis is its exact identification with the M-51 residual selector and the resulting local law (2).
+
+
+## Exact primitive-normalizer crosslink
+
+The common gcd of the product-diagonal triple (BC,AD,EF) is not merely divisible by H=q_Bq_C: it is exactly uvH. The ordinary-edge atoms u,v contribute the additional common normalization, while q_B,q_C are precisely the E1 common-content component. Hence the lambda_p ratio on q_B/q_C is the slope EF/BC in the primitive normalized product triangle. See PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md for the prime-by-prime proof and scope.
