@@ -70,3 +70,8 @@ The all-odd rank-two T branch now has a complete physical support-to-index class
 ## Deep literature synthesis (2026-12-10)
 
 LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md records primary-source analysis of Peschmann's genus-three/Kummer descent, master-tuple fibers, exponent-one blocker conjecture and Mordell–Weil generator; Sharipov's S3-multisymmetric factor equations; Top–Yui's two distinct semi-perfect Kummer models; Tou's rational-cuboid/elliptic parameterization; and Ramsden–Sharipov's earlier 2-/3-descent. It maps each method to the six-atom matrix, M-22, M-25 and E1, with explicit non-equivalence warnings and a prioritized divisor-incidence research plan.
+
+
+## S3 decoder crosslink
+
+The minimal M-22 decoder has six transported versions under (S_3) acting on (A,B,C) and fixing (D). Each has rank six; see `s3_equivariant_atom_decoder_audit.py` and `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md`.
