@@ -134,4 +134,4 @@ The six half-Kummer functions have divisors at the eight rational infinity point
 
 ## Fifth elliptic factor half (M-90)
 
-The genus-five point also maps to the complementary E_B quotient of the triple-product genus-two curve. Its split-cubic Kummer factors are squares, and a generic tangent formula gives an explicit rational half. The new Kummer factors are weighted sums VE+UG, WE+UD, WG+VD. Derivation and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-10/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This is not a reconstruction of the paper's full-five descent.
+The genus-five point also maps to the complementary E_B quotient of the triple-product genus-two curve. Its split-cubic Kummer factors are squares, and a generic tangent formula gives an explicit rational half. The new Kummer factors are weighted sums VE+UG, WE+UD, WG+VD. Derivation and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md. This is not a reconstruction of the paper's full-five descent.
