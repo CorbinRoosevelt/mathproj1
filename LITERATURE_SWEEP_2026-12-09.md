@@ -399,3 +399,14 @@ A second important borrowed result is yachi's Contradiction.lean: for every modu
 ## 5. Source registry and evidence discipline
 
 All named works above have been added to \`research/sources.json\` with explicit evidence labels. The incorrect previous identifier for Asiryan's third-polynomial paper has been corrected from 2611.01009 to **2611.10012**. The source registry now has 36 records and the claim database has 53 entries. Claims in this note that concern external results remain classified as reported/unverified unless the cited work is peer reviewed or the exact proof has been independently reconstructed in this repository.
+
+
+## 6. Additional AMRAL PITC package comparison (R23–R26)
+
+A targeted search of the AMRAL package collection found three relevant releases not yet fully represented in the source map:
+
+- **R23 (2026-11-21):** Gaussian source completeness, exact gcd profiles, zero-index valuation exceptions, and a three-even-leg bridge for the \(g=p^2q^2\) slice. The package page, manifest, and README were inspected; the full paper/code were not independently audited in this pass. Its own README says the 179-class exclusion is a proof candidate and Lean is not kernel-verified.
+- **R25 (2026-11-21):** two independent Gaussian/Euclid source-coverage routes, 30 ordered prime-pair checks, 384 parity residues, and a correction to an earlier overstrong fixed-odd-edge normalization interface. Page/manifest/README inspected; full paper/code not independently audited. Lean is authored but uncompiled; the 179-class exclusion remains a candidate.
+- **R26 (2026-11-21):** the visible Chinese paper text was read. It proves the elementary parity normalization for an odd space diagonal: exactly one odd edge; after relabelling, both even edges are divisible by 4; their 2-adic valuations differ by at least 2; one is divisible by 16. It also checks all 4096 mod-16 edge residue triples. This duplicates the mathematical content of our existing M-03 parity lemma, so it is **not a new repository theorem**. The package explicitly says its Lean code is uncompiled and that the package host has not independently rerun it.
+
+The useful lesson is methodological: R25's correction warns against fixing the odd edge before a valid permutation/canonicalization theorem is established. Our cross-gcd and derived-triangle notes use \(A\) as the unique odd edge only after the odd-space-diagonal parity lemma; they must retain that hypothesis and must not silently assume an arbitrary input ordering. R23's zero-index valuation exceptions and source-completeness certificates are promising comparison targets for the E1 Gaussian source allocations, but their full paper and code still need direct audit before borrowing a theorem. The three records are registered as SRC-AMRAL-R23, SRC-AMRAL-R25, and SRC-AMRAL-R26.
