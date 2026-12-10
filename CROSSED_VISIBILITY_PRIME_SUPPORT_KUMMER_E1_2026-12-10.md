@@ -170,3 +170,8 @@ Without the square condition, the two residual parities v_p(R/H),v_p(L/H) are ex
 ### Diagonal-atom asymmetry: q_A versus q_B/q_C
 
 The three diagonal atoms all occupy one possible sum-(K_4) edge, but their E1 roles are not symmetric. q_A maps to GD and lies in the exclusive master-g layer; its torsion sign selects one signed Gaussian channel (G_+) or (G_-) and hence one E1 side. q_B maps to BD and q_C to ED; both lie in the common content H, and their Gaussian composition labels are respectively conjugate (Z_B) and direct (Z_C). Only q_B/q_C have the common-content parity synchronization above. For q_A, the independent Kummer edge bit is (v_p(q_A)mod2), while the independent sign (ho_1) selects the exclusive side; the Kummer bit does not determine the sign. See Section 6 of `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
+
+
+## Product-diagonal normalization crosslink
+
+The E1 common-content layer H=q_Bq_C is the diagonal part of the exact product-diagonal triangle normalizer: gcd(BC,AD,EF)=uvH. Thus u_in/u_out and v_in/v_out are invisible to R,L but still contribute to the primitive normalization of (BC,AD,EF); q_B/q_C contribute to both. This gives a further bridge between the crossed visibility table and M-54's residual selector. See PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md.
