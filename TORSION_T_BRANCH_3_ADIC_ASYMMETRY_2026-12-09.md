@@ -152,3 +152,8 @@ N_{\rm odd}=N_1N_2N_3,\qquad \gcd(N_i,N_j)=1,\qquad
 N_1\mid A,\quad N_2\mid B,\quad N_3\mid C.
 \]
 The F2 decoder identifies the six-atom support; M-24 uses the valuation leader on \(u,v,e\), and M-25 fixes the diagonal atoms \(q_A,q_B,q_C\) and excludes D-only support. The parity matrix itself does not encode the valuation leader. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## New half-point Kummer interface (M-27)
+
+For any odd prime in the all-odd T branch, M-25 identifies its unique torsion index and signed sum/difference factor. M-27 expresses the Kummer images of the genus-five elliptic halves using six physical sums (B+E,B+G,B+D,E+G,E+D,G+D). A prime-local comparison of the selected (Delta_i^pm) with these six sums is a new target; the present 3-adic asymmetry theorem does not yet supply that comparison.
