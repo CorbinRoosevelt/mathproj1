@@ -92,3 +92,8 @@ The sign is not selected even after imposing all four coupled Pythagorean square
 ## M-37 master-tuple realization crosslink
 
 The residue character factors in master coordinates as rho_1=overline(W_1/V_1)·overline(W_2/V_2). The local involution a/b↦−b/a preserves U_1/V_1 and flips W_1/V_1, showing that the master and E1 square equations do not select the sign on the Q_5 q_A fiber. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
