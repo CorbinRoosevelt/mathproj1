@@ -247,3 +247,6 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - `three_triangle_gaussian_gluing_audit.py` — exact M-40 audit on the two opposite-sign M-38 Master-Hits; leaves E1/space-diagonal square assertions conditional.
 
 - `LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md` — targeted literature search using the new Kummer-half, six-atom, master-tuple valuation, and (X(8))/Picard keywords; adds Horie–Yamauchi's cuboid-surface (L)-function and records the unproved atom-to-Galois-character interfaces.
+
+
+- `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md` — primary arXiv HTML audit of Peschmann's odd-exponent/E1 blocker paper; corrects title/scope, derives the equal-valuation cancellation criterion for odd blockers, and crosslinks M-04/M-32/M-38–M-40 without conflating physical atom primes and parameter-coprime blockers.
