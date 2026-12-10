@@ -186,3 +186,8 @@ In the all-odd rank-two T branch, the odd squarefree invariant splits into pairw
 ## Genus-five Kummer crosslink (M-26)
 
 The master-tuple coordinates map exactly to Cipollini's genus-five curve by \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\). The three pairwise split elliptic quotients and the fourth three-factor quotient carry four explicit points that are all doubles; their Kummer images are trivial and their halves are correlated. M-25's \(N_i\)-partition becomes \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). The atom-divisor pullback to the four elliptic halves remains open. See GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md.
+
+
+## Archive sweep crosslink (2026-12-10)
+
+Peschmann's primary text, arXiv:2605.00573, Lemma 4.13 uses exactly the same \(g_0=\gcd(W_1U_2,U_1V_2)\) normalization and \(f_1=g_0^2(\xi^2+\eta^2)\). The repository's M-04 theorem is a refinement of that lemma, proving \(g_0=\delta c\) with \(\delta=\gcd(U_1,U_2)\), \(c=\gcd(W_1,V_2)\), and \(\gcd(\delta,c)=1\). Peschmann's Proposition 4.21 additionally proves disjointness of the two Gaussian gcd channels \(\gcd(am+bn,an+bm)\) and \(\gcd(am-bn,an-bm)\). The literature sweep proposes to add those channels to the existing gcd-incidence matrix and isolate the residual exponent-two primes they do not see. This is a research target, not yet a new theorem. See LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
