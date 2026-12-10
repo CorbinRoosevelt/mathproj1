@@ -493,3 +493,7 @@ Added THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md after r
 ## Genus-five 2-cover descent literature integration (2026-12-10)
 
 Read Daniel R. Hast, arXiv:2009.10313v4, through the twisted Kummer surface construction, genus-five quotient, divisor pullback formulas, genus-one maps, Jacobian isogeny, and computational results. Registered as SRC-HAST-2COVER-2022. The paper supplies a method for constructing genus-five Kummer hyperplane sections whose Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its curve is distinct from Cipollini's cuboid master-fibre curve and Stoll–Testa's modular curve. The actionable connection is to pull back Cassels squareclass functions and compute their divisors along physical atom divisors, but an explicit genus-two quotient/map is not yet known.
+
+## S4/K4 atom representation crosslink (M-84)
+
+Added S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md and s4_atom_representation_audit.py. The four square-coordinate labels (A^2,B^2,C^2,-D^2) sum to zero; their six pair-sum forms are the six K4 edges and match the six physical gcd atoms. Stoll–Testa's geometric S4 action therefore induces an edge-permutation representation, transported to M-22 observation coordinates by (T_\sigma=MP_\sigma M^{-1}). The first three star observations form an invariant block. The audit checks all 24 permutations and the group law. This is geometric/representation-theoretic only; it does not preserve or constrain the positive integer locus by itself.
