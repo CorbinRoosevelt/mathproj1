@@ -164,3 +164,8 @@ The normalizations introduced here have exact physical meanings: (d=ge), (g_0=gq
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## M-44 Brahmagupta coprime factor refinement
+
+The E1 norm also factors as f1=R L with R=W1W2+V1V2 and L=W1W2−V1V2. The exact gcd is q_Bq_C, so after removing that common content the two factors are coprime and E1 is equivalent to both normalized factors being squares separately. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
