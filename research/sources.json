@@ -305,7 +305,7 @@
       "url": "https://arxiv.org/abs/1108.5348",
       "type": "peer_reviewed_article_and_preprint",
       "status": "foundational_reduction",
-      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication.\n\nPrimary source distinction: arXiv:1108.5348/Ufa Math. J. 4 (2012) is the polynomial-irreducibility paper; the separate 2015 asymptotic paper is SRC-SHARIPOV-ASYMPTOTIC-2015. The 2012 paper's S3/multisymmetric reduction and its exact parameter-domain caveats remain relevant; do not conflate the later papers' polynomial families."
+      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication.\n\nPrimary source distinction: arXiv:1108.5348/Ufa Math. J. 4 (2012) is the polynomial-irreducibility paper; the separate 2015 asymptotic paper is SRC-SHARIPOV-ASYMPTOTIC-2015. The 2012 paper's S3/multisymmetric reduction and its exact parameter-domain caveats remain relevant; do not conflate the later papers' polynomial families.\n\nFull Russian journal PDF read 2026-12-10; English abstract/bibliographic record checked. Uses a homogeneous degree-12 equation in four auxiliary parameters a,b,c,u, with equivalence domain a,b,u<c and (a+c)(b+c)>2c²; these parameters are not cuboid edges/diagonals. The first/second/third cuboid conjectures are irreducibility conjectures for special polynomial families, not established global exclusions. Numerical verification on ~10,000 parameter combinations is finite evidence only. Distinguish this 2012 paper from Sharipov's 2015 asymptotic search-reduction paper and 2021 S3 survey."
     },
     {
       "id": "SRC-KOREC-92",
@@ -315,7 +315,7 @@
       "url": "https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf",
       "type": "peer_reviewed_article",
       "status": "classical_theorem_and_computation",
-      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations.\n\nFull primary PDF read 2026-12-10. Theorem 1: if q|z is prime and z=nq, then n>11*10^6; z>8*10^9; maximal edge>4*10^9, with first two bounds computational. Lemma 2.1 proves every prime divisor of the primitive cuboid body diagonal z is 1 mod 4. Lemmas 2.2–2.3 use Gaussian-integer factorization/allocation of representations as sums of squares and explicit prime-power formulas. Theorem 5.1 proves z is neither a prime power nor a product of two primes. This is prior art for Gaussian factor allocation and diagonal split-prime support; no exact map to the six physical gcd atoms or repository E1 signed channels is given.\n\nAdditional 2026-12-10 cross-check: Korec 1992 is a later, distinct body-diagonal factorization/computation paper. Its references identify the 1984 sequel as Acta Math. Univ. Comen. XLIV–XLV (1984), 39–48. Do not conflate the 1983 least-edge auxiliary-variable method with the 1992 Gaussian body-diagonal factorization method."
+      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations.\n\nFull primary PDF read 2026-12-10. Theorem 1: if q|z is prime and z=nq, then n>11*10^6; z>8*10^9; maximal edge>4*10^9, with first two bounds computational. Lemma 2.1 proves every prime divisor of the primitive cuboid body diagonal z is 1 mod 4. Lemmas 2.2–2.3 use Gaussian-integer factorization/allocation of representations as sums of squares and explicit prime-power formulas. Theorem 5.1 proves z is neither a prime power nor a product of two primes. This is prior art for Gaussian factor allocation and diagonal split-prime support; no exact map to the six physical gcd atoms or repository E1 signed channels is given.\n\nAdditional 2026-12-10 cross-check: Korec 1992 is a later, distinct body-diagonal factorization/computation paper. Its references identify the 1984 sequel as Acta Math. Univ. Comen. XLIV–XLV (1984), 39–48. Do not conflate the 1983 least-edge auxiliary-variable method with the 1992 Gaussian body-diagonal factorization method.\n\nAdditional comparison 2026-12-10: AMRAL's 2026 body-diagonal preprint explicitly uses Korec's Gaussian factorization/common-hypotenuse framework as the base for a p²q extension. The broad Gaussian prime conjugation/orientation and 2-adic valuation gate are now also present in that self-hosted provisional preprint; do not claim these broad mechanisms as new."
     },
     {
       "id": "SRC-PLICK",
@@ -455,7 +455,7 @@
       "url": "https://arxiv.org/abs/2401.06784",
       "type": "computational_article_and_preprint",
       "status": "search_algorithm_and_aspect_ratio_constraints",
-      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof.\n\nPrimary-text audit 2026-12-10, §§2–7: perfect-plinth scaling uses d^2-a^2=bc; perfect-picture-frame reduction gives shared-leg k and geometric-progression legs l,m,n with m^2=ln, and PC condition l^2-ln square. Defines bi-perfect cuboids by squarefree-part classes; classifies the 3-BPC cases into face and internal-rectangle types. SFP-keyed search over Euclidean Pythagorean pairs has ~99.8% unique keys for p<=10^4. Product of all seven PC squared distances is square; split elliptic curves EF1–EF4 and EI1–EI4 yield rank-zero exclusions for specified Pythagorean face/internal aspect ratios. Two-BPC subtypes lead to hyperelliptic curves; bounded search q<p<2^16 found no small examples. Theorem 5 gives two parametric families of edge cuboids. These are search/necessary-condition results, not global PC nonexistence. This source is prior art for SFP and elliptic rank-based aspect-ratio restrictions, but not for the repository's six physical gcd atoms/K4 decoder or atom-to-torsion/Kummer map."
+      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof.\n\nPrimary-text audit 2026-12-10, §§2–7: perfect-plinth scaling uses d^2-a^2=bc; perfect-picture-frame reduction gives shared-leg k and geometric-progression legs l,m,n with m^2=ln, and PC condition l^2-ln square. Defines bi-perfect cuboids by squarefree-part classes; classifies the 3-BPC cases into face and internal-rectangle types. SFP-keyed search over Euclidean Pythagorean pairs has ~99.8% unique keys for p<=10^4. Product of all seven PC squared distances is square; split elliptic curves EF1–EF4 and EI1–EI4 yield rank-zero exclusions for specified Pythagorean face/internal aspect ratios. Two-BPC subtypes lead to hyperelliptic curves; bounded search q<p<2^16 found no small examples. Theorem 5 gives two parametric families of edge cuboids. These are search/necessary-condition results, not global PC nonexistence. This source is prior art for SFP and elliptic rank-based aspect-ratio restrictions, but not for the repository's six physical gcd atoms/K4 decoder or atom-to-torsion/Kummer map.\n\nFull arXiv HTML text read 2026-12-10 through §§2–10. Adds perfect-plinth and perfect-picture-frame reductions; BPC classification by squarefree parts of the seven squared distances (0/1/2/3 non-square lengths); explicit elliptic curves EF1–EF4 for face aspect ratios and EI1–EI4 for internal-rectangle aspect ratios; rank-zero criteria excluding specified Pythagorean ratios; two parametric families of edge cuboids; F-BPC cousin pairs explained by an elliptic torsion point; relationship with Leech pentacycles. For p≤1000, reports 115,637 face ratios and 33,614 internal ratios excluded among 202,861 admissible Pythagorean pairs, plus 1,319 computed BPC examples. The 2-BPC nonexistence and positive-density speculations are open. Prior art for SFP stratification, torsion-organized near-cuboid families, elliptic rank filters and ratio exclusions; not for physical gcd atoms or their atom-to-Kummer mapping."
     },
     {
       "id": "SRC-LEECH-1977",
@@ -994,7 +994,7 @@
       "url": "https://arxiv.org/abs/1205.3135",
       "type": "preprint",
       "status": "exact_symmetric_factor_identities",
-      "notes": "Primary-source reading: S3 acts by permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants yield exact factor equations, including two quadratic relations and a cubic relation. Motivates S3-equivariant orbit of the M-22 six-observation atom decoder. Does not itself imply M-25 or E1."
+      "notes": "Primary-source reading: S3 acts by permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants yield exact factor equations, including two quadratic relations and a cubic relation. Motivates S3-equivariant orbit of the M-22 six-observation atom decoder. Does not itself imply M-25 or E1.\n\nFull primary arXiv PDF read 2026-12-10. Defines the S3 action permuting the three edge/face-diagonal coordinate pairs, fixes the body diagonal, and derives a multisymmetric invariant/factor-equation system from the six Pythagorean relations. Direct prior art for S3-invariant cuboid factorization and orbit-level algebra. Does not define physical pairwise gcd atoms, K4 incidence support, M-22's six parity observations, or atom-indexed Kummer maps. Candidate follow-up: prove the M-22 decoder's S3-equivariance and compare its information to Sharipov's factor equations."
     },
     {
       "id": "SRC-BEAUVILLE17",
@@ -1264,7 +1264,7 @@
       "url": "https://www.mathnet.ru/eng/ufa292",
       "type": "peer_reviewed_article",
       "status": "conditional_search_reduction",
-      "notes": "Abstract and bibliographic record inspected 2026-12-10; detailed PDF not fully audited. Applies asymptotic methods to a high-degree characteristic equation under the second cuboid conjecture, narrowing integer parameter ranges to improve computation. Treat as conditional/search reduction, not unrestricted nonexistence."
+      "notes": "Abstract and bibliographic record inspected 2026-12-10; detailed PDF not fully audited. Applies asymptotic methods to a high-degree characteristic equation under the second cuboid conjecture, narrowing integer parameter ranges to improve computation. Treat as conditional/search reduction, not unrestricted nonexistence.\n\nBibliographic record/abstract checked 2026-12-10; full text not fully audited. Applies asymptotic methods to a characteristic polynomial equation in the second-cuboid-conjecture branch, shrinking integer parameter ranges for more effective computation. It is a conditional search-domain reduction, not a global nonexistence theorem."
     },
     {
       "id": "SRC-DRAGAN-2014",
@@ -1285,6 +1285,96 @@
       "type": "peer_reviewed_article",
       "status": "secondary_review_formula_error_caveat_primary_text_unavailable",
       "notes": "Original full text not obtained in the 2026-12-10 review. Van Luijk's full 2000 thesis gives a detailed secondary account: sequel reportedly extends the least-edge exclusion to x≤10^6 using Korec's 1983 auxiliary a,b,c parameterization, enumerating possible c,b and testing whether the computed a is an integer divisor of x. The thesis explicitly identifies an error in the 1984 formula expressing a in terms of x,b,c and says it is impossible to verify whether the same error entered the program. Treat the million-edge bound as a published claimed computation with unresolved program impact, not as an independently verified certificate."
+    },
+    {
+      "id": "SRC-RAMSDEN-SHARIPOV-INVERSE",
+      "author": "John Ramsden; Ruslan Sharipov",
+      "title": "Inverse problems associated with perfect cuboids",
+      "identifier": "arXiv:1207.6764 (2012)",
+      "url": "https://arxiv.org/abs/1207.6764",
+      "type": "preprint",
+      "status": "full_text_read_s3_factor_equations_inverse_reconstruction",
+      "notes": "Full primary PDF read 2026-12-10. Presents eight S3-invariant multisymmetric factor equations for the perfect-cuboid system and proves a positive-coordinate converse: positive integer/rational solutions of the factor system recover solutions of the original cuboid equations. Transforms factor equations to E-form and formulates polynomial inverse problems. Prior art for symmetry-based factor systems and inverse reconstruction, not physical gcd-atom support or atom-to-Kummer allocation."
+    },
+    {
+      "id": "SRC-SHARIPOV-SECOND-CUBOID",
+      "author": "Ruslan Sharipov",
+      "title": "A note on the second cuboid conjecture. Part I",
+      "identifier": "arXiv:1201.1229 (2012)",
+      "url": "https://arxiv.org/abs/1201.1229",
+      "type": "preprint",
+      "status": "full_text_read_conditional_polynomial_conjecture",
+      "notes": "Full PDF read 2026-12-10. Studies a degree-10 polynomial Q_pq(t), even in t and with an inversion symmetry interchanging p,q and t↦p²q²/t. The second cuboid conjecture asserts irreducibility for coprime p≠q; the paper derives structural restrictions on hypothetical integer roots and proves selected parameter cases. The universal irreducibility conjecture remains conjectural; finite/selected cases are not global nonexistence."
+    },
+    {
+      "id": "SRC-SHARIPOV-THIRD-CUBOID",
+      "author": "Ruslan Sharipov",
+      "title": "A note on the third cuboid conjecture. Part I",
+      "identifier": "arXiv:1203.2567 (2012)",
+      "url": "https://arxiv.org/abs/1203.2567",
+      "type": "preprint",
+      "status": "bibliographic_abstract_review",
+      "notes": "Found in the keyword sweep. Studies the third (degree-12) cuboid polynomial conjecture and structural theorem for its solutions. Full text not audited in this pass; cross-reference with Sharipov's degree-12 auxiliary-parameter equation and irreducibility programme. Do not treat the conjecture as a theorem."
+    },
+    {
+      "id": "SRC-SHARIPOV-SYMMETRY-2021",
+      "author": "R. A. Sharipov",
+      "title": "Symmetry-Based Approach to the Problem of a Perfect Cuboid",
+      "identifier": "Journal of Mathematical Sciences 252(2) (2021), 266–282; DOI:10.1007/s10958-020-05159-4",
+      "url": "https://doi.org/10.1007/s10958-020-05159-4",
+      "type": "peer_reviewed_survey_article",
+      "status": "abstract_and_bibliographic_record_checked",
+      "notes": "Survey of Sharipov's and J. Ramsden's use of the natural S3 symmetry of edge/face-diagonal coordinate pairs to reduce and analyze perfect-cuboid Diophantine equations. Prior-art pointer for S3 symmetry, factor equations and parameter reductions; not a distinct new theorem in this review."
+    },
+    {
+      "id": "SRC-BREBNER-K-RATIONAL-2018",
+      "author": "Andrew Bremner",
+      "title": "On perfect K-rational cuboids",
+      "identifier": "Bulletin of the Australian Mathematical Society 97(1) (2018), 26–32; DOI:10.1017/S0004972717000697",
+      "url": "https://doi.org/10.1017/S0004972717000697",
+      "type": "peer_reviewed_article",
+      "status": "full_text_read",
+      "notes": "Full primary PDF read 2026-12-10. Proves that for every number-field degree n≥2 there exists a number field K of degree n containing a perfect K-rational cuboid; infinitely many cubic fields occur. Uses Saunderson's rational Euler-brick parametrization for even degree, a genus-3 hyperelliptic curve for the associated square condition, and genus-5 curve/divisor/Riemann–Roch constructions for odd degrees. This concerns cuboids over number fields, not rational/integer perfect cuboids; the genus-5 curve here is distinct from Cipollini's fibre curve and Peschmann's torsion cover."
+    },
+    {
+      "id": "SRC-AMRAL-OVERVIEW-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "The perfect cuboid at measured strength: a research programme of machine-assisted search and reduction, recomputed",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-08)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/",
+      "type": "self_hosted_preprint_research_audit",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Overview of a 123-file programme and its internal recomputation. Explicitly identifies ChatGPT models as contributors to the original programme and Claude models as contributors to recomputation; describes 22 runs, planted-fault drills and two exhaustive searches. States no perfect cuboid with g≤10^12 or odd edge≤10^9, Korec's g≠p^e,pq results, 22 open p²q orbits, and a fixed 448:1073 slice result. The overview itself says it does not resolve existence/nonexistence and lists work not recomputed. Self-hosted version-0.1 with internal/lab verification, not external peer review; provisional literature only."
+    },
+    {
+      "id": "SRC-AMRAL-DIAGONAL-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of p²q",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-08)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/",
+      "type": "self_hosted_preprint_research_audit",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Read overview and full Markdown preprint 2026-12-10. Re-derives Korec's exclusions g=p^e and g=pq and extends common-hypotenuse/Gaussian-prime representation analysis to g=p²q. Seven even-leg states, 105 relations, 57 conjugation orbits under q's Gaussian-prime conjugation; claims 35 orbits closed (15 elementary, 20 by a 2-adic valuation gate), 22 open. Reports scan p,q≤20,000, corrects one omitted near-hit and three one-conjugate-only arguments in the source programme. Explicitly states the 22 open orbits are unmeasured and no p²q impossibility theorem is proved. Important provisional prior art for Gaussian orientation and 2-adic gates, but no physical gcd-atom/E1 dictionary."
+    },
+    {
+      "id": "SRC-AMRAL-SEARCH-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "No perfect cuboid with body diagonal below 10^12: a Gaussian common-hypotenuse search, the bounded searches it contains, and the cost of going further",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-02)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/",
+      "type": "self_hosted_preprint_computational",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Reports exhaustive search excluding g≤10^12 and odd edge≤10^9, Gaussian prime construction of legs, parity gates and a measured search cost. Its own abstract and scope say these are inside Matson's published odd-edge bound 2.5×10^13, so this is claimed independent recomputation, not a stronger lower bound. Internal AI-assisted research/recomputation; not externally peer-reviewed."
+    },
+    {
+      "id": "SRC-AMRAL-FIXED-SLICE-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "No perfect cuboid has an edge and a space diagonal in the ratio 448:1073",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/fixed-slice/",
+      "type": "self_hosted_preprint_computational_diophantine",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Claims exclusion of the single edge/body-diagonal ratio 448:1073 by mapping the slice to a genus-2 curve, Mordell–Weil sieve and quadratic Chabauty at 11. Explicitly limits scope to that fixed slice and says the methods are established, not new. Overview reports errors in the earlier programme's quadratic-Chabauty series and a recomputation that corrected them; the fixed-slice paper says it has not been reviewed outside the lab. Treat as a provisional narrow claim pending external replication; it says nothing about other ratios or global nonexistence."
     }
   ]
 }
