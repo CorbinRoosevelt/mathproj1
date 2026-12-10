@@ -1481,6 +1481,10 @@ In particular
 \boxed{\frac{g}{\gcd(s,d_{++})}=d_0q_1\mid r,\qquad
 \left(\frac{g}{\gcd(s,d_{++})}\right)^2\mid m/h.}
 \]
+Since \(d_0=d_{--}g_+\) and \(g_+=d_{+-}d_{-+}\), this also gives
+\[
+\boxed{d_{--}g_+q_1\mid r,\qquad g_+\mid r.}
+\]
 This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) claim. Full prime-by-prime proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
 
 The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The next target is to exploit the trimmed square divisor \(g/\gcd(s,d_{++})\mid r\) together with the primitive representation \(t=U^2+V^2-W^2\) and the pairwise-coprime Peschmann factors, to obtain a global obstruction or a sharper divisibility.
