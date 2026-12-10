@@ -467,3 +467,7 @@ The three derived-triangle gcd normalizers \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \
 
 
 The finer matching-pair table shows why the normalizer matrix is only a coarse quotient: each of its three signatures identifies one perfect matching but cannot distinguish the two atoms in that matching. The Kummer and E1/Gaussian maps split those pairs differently (notably \(u/q_B\), \(v/q_C\), and \(e/q_A\)). This is a cross-system composition, not a new local obstruction; see THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+## Three-triangle torsion star code (2026-12-10)
+
+Added `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. For every odd p|N in the all-odd rank-two T branch, the selected torsion index determines exactly one p-divisible leg in each of the three primitive matching-derived Pythagorean triangles. The three selected legs form a star in the physical K4: t2 is the B-star, t3 is the C-star, and t1 is the A- or D-star according to whether v_p(A) or v_p(D) is larger. The qB/qC cases use M-82's v_p(D)=v_p(q_i) refinement. The note is a scoped corollary of M-76/M-78/M-82, not a new active theorem family or a global obstruction. A finite valuation-pattern regression is in `three_triangle_torsion_star_audit.py`.
