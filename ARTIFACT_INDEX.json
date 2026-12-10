@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "82fdc756e09a4c7e4dbb535704e3d833408cec8d",
+  "snapshot_commit": "9468ac23d6d7c07d12a35882cb7ab55b2d26bf18",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
   "count": 90,
   "artifacts": [
@@ -540,8 +540,8 @@
     },
     {
       "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
-      "blob_sha": "802052667db2cf089fe99d7ec447c89371f25f64",
-      "size_bytes": 7282,
+      "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
+      "size_bytes": 9121,
       "kind": "research_note",
       "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
     },
