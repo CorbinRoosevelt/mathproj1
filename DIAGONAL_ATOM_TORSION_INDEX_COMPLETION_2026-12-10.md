@@ -146,3 +146,12 @@ The last arrow still requires the sum-versus-difference valuation choice.
 - Local 3-adic refinement: TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md
 
 The arithmetic identities used here are exact. The matrix-to-index composition is a cross-program synthesis; it does not turn the parity decoder into a valuation decoder or solve the perfect-cuboid problem.
+
+
+### Corollary: every odd prime of N divides an ordinary edge
+
+Every odd prime \(p\mid N\) lies either in one of the six pair atoms or on a single physical vertex. The six atom types all contain at least one of \(A,B,C\); singleton \(A,B,C\) supports also do. The only remaining possibility, singleton \(D\), was just excluded. Hence
+\[
+\boxed{N_{\mathrm{odd}}\mid\operatorname{rad}(ABC)\mid ABC,}
+\]
+where \(N_{\mathrm{odd}}\) is the odd part of the squarefree integer \(N\). This is a global necessary divisibility condition in the all-odd rank-two T branch. It is not a bound on \(N\), since \(A,B,C\) vary with the cuboid.
