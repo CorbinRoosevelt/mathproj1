@@ -157,3 +157,8 @@ The diagonal atoms have a useful trichotomy inside M-78/M-79: q_A is the GD Kumm
 ### M-82 component corollary inside M-79: common-content parity closes
 
 For every odd p|H=q_Bq_C, the normalized residual valuations are exactly {0,2(v_p(D)-v_p(q_i))}; if the two summands have unequal valuations, both are zero. This follows from the product-diagonal identity (EF-BC)(EF+BC)=(AD)^2 and the exact physical/master rescaling. Thus q_B/q_C residual parity is automatic, even though the residual side and lambda_p remain undetermined. This is a refinement of M-79, not an eighth overarching family. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+
+### M-78/M-79 interface refinement from M-82
+
+The diagonal support-to-torsion index theorem (M-78's component M-25) and the E1 common-content theorem (M-79) now meet exactly at q_B/q_C. In the all-odd rank-two T branch, a q_B/q_C prime p|N has v_p(D)=v_p(q_i), so its normalized E1 residual valuations vanish. At any q_B/q_C prime, including p\nmid N, the general residual pair is {0,2(v_p(D)-v_p(q_i))}. Thus the common-content parity test is automatic, and the only unresolved q_B/q_C datum is which side carries a possibly positive even residual at primes outside N. This does not determine lambda_p or prove E1.
