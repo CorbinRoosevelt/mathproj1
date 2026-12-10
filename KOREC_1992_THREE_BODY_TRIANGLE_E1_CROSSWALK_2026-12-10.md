@@ -59,16 +59,15 @@ x+iy=q\,\beta\quad(\beta\in\mathbb Z[i]).
 \]
 In Korec's factorization this is precisely the trivial (q^2=q^2+0^2) allocation, (k_i=0). If (q) does not divide both legs, the (q)-factor cannot be rational and the selected (q^2)-block is one of the two conjugate nontrivial allocations (k_i=1,2).
 
-Consequently, after matching the order of Korec's three body triangles with ((G,A,D),(F,B,D),(E,C,D)), the repository's atoms give the exact interpretation:
+Korec's indexed pairs are (x_1,y_1)=(B,F), (x_2,y_2)=(C,E), and (x_3,y_3)=(A,G), each satisfying x_i^2+y_i^2=D^2. Therefore the exact atom interpretation is
 \[
 \boxed{
-\begin{aligned}
-q\mid q_A&\iff q\text{ is common to both legs of }(G,A,D),\
-q\mid q_B&\iff q\text{ is common to both legs of }(F,B,D),\
-q\mid q_C&\iff q\text{ is common to both legs of }(E,C,D).
-\end{aligned}}
+q\mid q_B\iff k_1=0,\qquad
+q\mid q_C\iff k_2=0,\qquad
+q\mid q_A\iff k_3=0,
+}
 \]
-Equivalently, the (k_i=0) state is the rational-prime allocation corresponding to the appropriate (q_i)-content; (k_i=1,2) are the two conjugate allocations after the common-leg content is absent. This identifies what the three physical diagonal atoms mean in Korec's three-way prime-allocation language.
+where k_i=0 denotes the rational q-block in the corresponding Gaussian factorization. The other two k_j labels are 1 or 2 when the selected q-factor is allocated to one of the conjugate Gaussian factors rather than as a rational common divisor.
 
 The six-atom theorem adds facts not supplied by this local allocation alone:
 - (q_A,q_B,q_C) are pairwise coprime;
