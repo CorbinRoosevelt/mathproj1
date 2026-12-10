@@ -114,3 +114,14 @@ The primary-source and method-reference expansion is in [SECOND_WAVE_LITERATURE_
 - **Narumiya–Shiga (2001), “On certain rational cuboid problems,” Nihonkai Math. J. 12, 75–88; Beukers–van Geemen (1995), unpublished “Rational cuboids”; Ronald van Luijk (2000), *On perfect cuboids*, thesis.** Important antecedents for semi-perfect K3/Kummer constructions and the full-surface geometry. Read the primary texts before relying on detailed statements.
 
 **Crosswalk note.** These references now connect the repository's curve-lift/branch-count work to the full box surface's exceptional-divisor intersection bounds, and connect torsion-intersection to the level-8 modular interpretation. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`. Do not conflate the Stoll–Testa K3 quotients, the six-line auxiliary K3, the product-only K3, and semi-perfect Kummer surfaces without explicit maps.
+
+
+## 9. Congruent-character and rational-cuboid parameterization literature (new)
+
+- **William Paulsen and Graham West, “On perfect cuboids and CN-elliptic curves,” Houston J. Math. 48(2) (2022), 227–240.** Necessary condition: all three Heron angles of the derived cuboid share a corresponding congruent number; rank-one case excluded; higher ranks tested through 7500. Formula-level crosswalk to our N and Beauville characters remains open. [Journal issue](https://www.math.uh.edu/~hjm/Vol48-2.html).
+- **Erik R. Tou, “Parameterizations for Rational Cuboids and Pyramids,” Mathematics Magazine (2025), DOI 10.1080/0025570X.2025.2540251.** Elliptic-curve synthesis of rational-cuboid parameterizations and generalization to Euler pyramids. Rational cuboid means edges and face diagonals rational; it does not require a rational body diagonal. [Publisher](https://doi.org/10.1080/0025570X.2025.2540251).
+- **Allan J. MacLeod, “Computation of Perfect ‘Almost-Cuboids’,” Glasnik Matematicki 48(1) (2013), 23–29, DOI 10.3336/gm.48.1.02.** Elliptic curves/descent for a neighboring parallelepiped geometry with four rectangular faces.
+- **Jorge F. Sawyer and Clifford A. Reiter, “Perfect parallelepipeds exist,” Math. Comp. 80 (2011), 1037–1040, DOI 10.1090/S0025-5718-2010-02400-7.** Explicit perfect parallelepipeds, generally non-rectangular; not perfect cuboids.
+- **Benjamin D. Sokolowsky, Amy G. VanHooft, Rachel M. Volkert, and Clifford A. Reiter, “An infinite family of perfect parallelepipeds,” Math. Comp. 83 (2014), 2441–2454, DOI 10.1090/S0025-5718-2013-02791-3.** Infinite family with two nonparallel rectangular faces; the paper develops conjectures whose truth would imply no perfect cuboid.
+
+See `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` for the exact proposed crosswalks and scope cautions.
