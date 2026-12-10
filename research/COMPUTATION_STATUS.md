@@ -87,3 +87,8 @@ For every future computational claim, preserve: exact source input, software/ver
 ## M-30 reproducibility
 
 The updated `genus_five_fourth_quotient_kummer_audit.py` also checks all six one-edge basis states: each has exactly two nonzero quotient Kummer vectors, each of Hamming weight two. This passed in the current analysis session. The check certifies the F2 incidence consequence only; it does not validate M-28's hand valuation proof.
+
+
+## Three-triangle torsion star audit (2026-12-10)
+
+Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regression for the star-code theorem. The corresponding hand theorem is in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. A direct execution of the same bounded enumeration at limit 12 checked 378 permitted valuation patterns: 114 each with A-, B-, and C-center and 36 with D-center, with no failures. This is a finite consistency audit, not proof of the universal theorem or cuboid realizability.
