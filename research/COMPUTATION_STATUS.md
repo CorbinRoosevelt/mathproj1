@@ -92,3 +92,8 @@ The updated `genus_five_fourth_quotient_kummer_audit.py` also checks all six one
 ## Three-triangle torsion star audit (2026-12-10)
 
 Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regression for the star-code theorem. The corresponding hand theorem is in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. A direct execution of the same bounded enumeration at limit 12 checked 378 permitted valuation patterns: 114 each with A-, B-, and C-center and 36 with D-center, with no failures. This is a finite consistency audit, not proof of the universal theorem or cuboid realizability.
+
+
+## Valuation-leader star regression
+
+- `valuation_leader_star_audit.py` — finite regression of the normalized-leg valuation formulas for every support-size-one or support-size-two valuation vector with odd total valuation and coordinates in [0,8]. The session's independent exhaustive run checked 208 vectors. This is a consistency check only; the universal valuation-leader star theorem is proved by the symbolic six-leg/minimum calculation in `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
