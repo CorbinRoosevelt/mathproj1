@@ -406,3 +406,11 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## Final consolidated M-theorem architecture (2026-12-10)
 
 The active registry contains seven families. The main coordinate chain is M-75 (physical atom and master normalization) → M-76 (derived-triangle congruent squareclasses) and M-78 (odd-prime torsion/genus-five fingerprint) → M-79 (Gaussian triangle network and E1 square-factor architecture). M-77 is the F2 observation/decoder layer over the same six atom bits. M-80 is an external unbuilt edge-prime theorem; M-81 is an unrelated conditional Picard-lattice check. Full transitive aliasing and the exact limits of every arrow are documented in [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md).
+
+## Product-diagonal triangle: physical atoms to E1 common content
+
+The note PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves, for a hypothetical primitive perfect cuboid,
+\[
+(EF)^2=(BC)^2+(AD)^2,\qquad \gcd(BC,AD,EF)=uvq_Bq_C=uvH,
+\]
+where H=gcd(R,L)=q_Bq_C is the M-79 E1 common content. Dividing by uvH gives a primitive Pythagorean triple. This makes precise a previously distributed distinction: ordinary-edge atoms u,v normalize the product triangle but are absent from H; diagonal atoms q_B,q_C occur in both normalizers. On either equal-valuation q_B/q_C stratum, M-54's lambda_p is the same primitive-triangle slope EF/BC and obeys lambda_p^2-1=delta_p^2. This is a cross-family corollary; it does not determine lambda or imply E1.
