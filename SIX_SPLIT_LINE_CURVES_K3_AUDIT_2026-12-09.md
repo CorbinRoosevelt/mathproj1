@@ -109,3 +109,8 @@ python3 verify_split_line_curves.py
 ```
 
 The script uses exact SymPy algebra. It checks the 15 perfect matchings, the six collinear triples, the six line equations, the square restrictions, and the four odd points in the reduced divisor. This is a symbolic regression check, not formal proof-assistant verification or independent expert review.
+
+
+## Cross-program links (second-generation)
+
+RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md is a separate rational-pencil calculation on the same auxiliary K3 framework; ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md explains why low-genus curves matter to the conditional Vojta route; DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md provides the distinct full-box K3/Picard comparison. Similar genera do not identify the fibrations.
