@@ -490,3 +490,10 @@ The full M-21 observation stack admits a six-row basis with an explicit inverse:
 ## New bridge: atom support constrains the torsion index (M-23, 2026-12-10)
 
 The exact identities (EF+BC)(EF−BC)=A²D², (EG+AC)(EG−AC)=B²D², and (FG+AB)(FG−AB)=C²D² give t1=(EF−BC)/(AD), t2=(EG−AC)/(BD), and t3=(FG−AB)/(CD). For every prime p, a nonzero valuation of t_i therefore forces p to divide the corresponding endpoint pair. Thus atom u=(A,C) forces t2 to be a p-unit; v=(A,B) forces t3 a unit; e=(B,C) forces t1 a unit. The q-atoms, all incident to D, do not distinguish the three indices by this coarse support test. This is a necessary incidence filter, not a deterministic atom-to-index map. The full valuation balance shows that the remaining information is the imbalance between the sum and difference factors. See TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md.
+
+
+## Weighted atom-to-torsion index refinement (M-24)
+
+The M-23 endpoint-support filter is now sharpened on the three ordinary-edge atoms. If p|N lies in u=(A,C), v=(A,B), or e=(B,C), the two endpoint valuations have opposite parity by M-18 and are therefore unequal. The endpoint with larger p-adic valuation selects the unique nonunit t-coordinate: A selects t1, B selects t2, C selects t3. This is proved by comparing valuations in EF+BC, EG+AC, FG+AB, with possible cancellation controlled in the denominator of the selected coordinate. See ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md (M-24).
+
+This is the first deterministic part of the six-atom-to-index map. The diagonal atoms q_A,q_B,q_C and primes supported only on D remain open; M-23 alone gives only coarse support there. Do not extrapolate the M-24 rule to q-atoms, O-targets, or rank-three branches.
