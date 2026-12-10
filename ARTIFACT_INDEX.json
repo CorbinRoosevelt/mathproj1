@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "3559c44cb755a73d36e829c0b8a4ca721eb84efb",
+  "snapshot_commit": "017304e5bcc8b945ddd56e0a36dde72461e5839e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 88,
+  "count": 90,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -537,6 +537,20 @@
       "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
       "size_bytes": 3564,
       "kind": "python_source"
+    },
+    {
+      "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
+      "blob_sha": "802052667db2cf089fe99d7ec447c89371f25f64",
+      "size_bytes": 7282,
+      "kind": "research_note",
+      "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
+    },
+    {
+      "path": "three_matching_normalizer_matrix_audit.py",
+      "blob_sha": "29341aff4b632ace7c3b49ff4bb8598313c8e8ce",
+      "size_bytes": 2206,
+      "kind": "verification_script",
+      "description": "Exact F2 row/rank audit and 729 pairwise-coprime prime-power checks for the three normalizers."
     }
   ]
 }
