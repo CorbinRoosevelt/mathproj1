@@ -200,3 +200,12 @@ Next research questions:
 ## 8. Bounded regression audit
 
 The companion script support_stratified_e1_common_content_audit.py checks the exact gcd identity, the modular exclusion from both G_±, and the leading-unit cancellation cases for every admissible primitive opposite-parity pair of Euclid parameters with all four parameters below 28. It passed on 23,104 admissible parameter quadruples and 6,542 common-content prime incidences. This is a finite regression check only; the proofs above are the universal arguments.
+
+
+### Corollary: all three diagonal atoms are Gaussian-split
+
+M-43 proves every odd prime in q_A or q_C is 1 modulo 4. The missing diagonal atom q_B has the same property by either of two short arguments. Physically, p|q_B means p|F and p∤A C, because the six gcd atoms are pairwise coprime; from F^2=A^2+C^2 we get (A/C)^2≡-1 mod p. In master coordinates, q_B=gcd(W_2,V_1), so p|W_2=m^2+n^2 and gcd(m,n)=1, giving the same conclusion. Hence
+\[
+p\mid q_Aq_Bq_C,\ p\text{ odd}\quad\Longrightarrow\quad p\equiv1\pmod4.
+\]
+Thus the full diagonal-atom trident is supported on primes split in \(\mathbb Z[i]\), even though only q_A is assigned to one of the two particular Peschmann gcd channels G_±. Splitting in \(\mathbb Z[i]\) is therefore strictly weaker than membership in G_+G_-: q_B/q_C primes split but lie in neither channel.
