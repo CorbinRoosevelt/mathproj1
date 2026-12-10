@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2f711969e311cefced84d57831cd74ccd600242c",
+  "snapshot_commit": "9468ac23d6d7c07d12a35882cb7ab55b2d26bf18",
   "count": 210,
   "entries": [
     {
@@ -749,8 +749,8 @@
     },
     {
       "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
-      "blob_sha": "802052667db2cf089fe99d7ec447c89371f25f64",
-      "size_bytes": 7300,
+      "blob_sha": "30be926014cfc52f0bd9e1f2f616d1796f0d2541",
+      "size_bytes": 9143,
       "category": "research_note"
     },
     {
@@ -1109,14 +1109,14 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "34680d9441b2898851424f96f40ae6bb29f0cd8d",
-      "size_bytes": 76758,
+      "blob_sha": "970ce003bea3c8c25f7141371286df1a046f209d",
+      "size_bytes": 77191,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "6559d0919f37b668c660d44f36cf5d41d71f9442",
-      "size_bytes": 81814,
+      "blob_sha": "5b9420dc494110b1e8d4fca1432a9eb2db718ceb",
+      "size_bytes": 82034,
       "category": "structured_data"
     },
     {
