@@ -1,0 +1,1184 @@
+{
+  "archive_version": 1,
+  "archived_on": "2026-12-10",
+  "purpose": "Lossless snapshot of the eight-family intermediate consolidation (M-67–M-74), preserved before the final seven-family synthesis.",
+  "registry": {
+    "schema_version": "1.0",
+    "updated": "2026-12-10",
+    "statuses": [
+      "external_theorem_reported",
+      "hand_proof_in_scope",
+      "conditional",
+      "conjecture",
+      "computational_only",
+      "open",
+      "withdrawn",
+      "superseded",
+      "not_independently_verified"
+    ],
+    "claims": [
+      {
+        "id": "A-01",
+        "statement": "The product-only branch yields two abc triples with conditional radical inequalities.",
+        "status": "conditional",
+        "scope": "product-only normal form; assuming abc over Q",
+        "evidence": "explicit coprime triple construction",
+        "source_files": [
+          "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+        ],
+        "gaps": [
+          "Required radical upper bounds missing."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "C-01",
+        "statement": "The individual fibers (80,33) and (94,93) are excluded.",
+        "status": "not_independently_verified",
+        "scope": "two isolated parameter fibers",
+        "evidence": "proof notes and selected Magma/Sage transcripts",
+        "source_files": [
+          "PROOF.txt",
+          "METHOD.json",
+          "80_33_primary_verbose2_frozen.txt",
+          "E_Z94_93.m",
+          "E_Z94_93.txt"
+        ],
+        "gaps": [
+          "Full historical artifact tree missing; clean independent replay not performed in this cleanup."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "C-02",
+        "statement": "The local 2-Selmer prototype computes certified global Selmer dimensions.",
+        "status": "computational_only",
+        "scope": "fixed-fiber prototype",
+        "evidence": "Python implementation and internal unit tests",
+        "source_files": [
+          "local_2selmer_experiment.py",
+          "test_local_2selmer_experiment.py"
+        ],
+        "gaps": [
+          "Local Kummer images not independently certified."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "C-03",
+        "statement": "The 10,000-case E1 gcd regression proves the gcd identities universally.",
+        "status": "computational_only",
+        "scope": "bounded random test",
+        "evidence": "reported exact integer regression",
+        "source_files": [
+          "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+        ],
+        "gaps": [
+          "Regression is corroborative only; written proof carries theorem."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "G-01",
+        "statement": "No perfect cuboid exists.",
+        "status": "open",
+        "scope": "unrestricted",
+        "evidence": "open problem",
+        "depends_on": [],
+        "source_files": [],
+        "gaps": [
+          "All possible primitive cuboids must be excluded."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "G-02",
+        "statement": "Every primitive Euler brick admits the standard Peschmann master-tuple parametrization.",
+        "status": "external_theorem_reported",
+        "scope": "all primitive Euler bricks",
+        "evidence": "Peschmann arXiv:2604.28072, Theorem 2.4",
+        "source_files": [
+          "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+        ],
+        "gaps": [
+          "Source theorem not independently reproved in this repository."
+        ],
+        "source_ids": [
+          "SRC-PES-FIBERS"
+        ]
+      },
+      {
+        "id": "G-03",
+        "statement": "E1: on every admissible Master-Hit satisfying the master square condition, the primitive pair for the additional space-diagonal square condition never has square sum.",
+        "status": "conjecture",
+        "scope": "all master tuples",
+        "evidence": "Peschmann arXiv:2605.00573, Conjecture 4.14",
+        "source_files": [
+          "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+        ],
+        "depends_on": [
+          "G-02"
+        ],
+        "gaps": [
+          "Universal proof absent; finite verification is not proof."
+        ],
+        "source_ids": [
+          "SRC-PES-E1"
+        ]
+      },
+      {
+        "id": "G-04",
+        "statement": "Peschmann and Cipollini report exclusion of all 2,040 admissible master-tuple fibers with max(m,n)<=100.",
+        "status": "external_theorem_reported",
+        "scope": "bounded fibers only",
+        "evidence": "arXiv:2604.28072 and arXiv:2609.14526",
+        "source_files": [
+          "LITERATURE_AUDIT_2026-12-09.md",
+          "PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "No coverage beyond bound; companion package p-adic tail proof not independently audited."
+        ],
+        "source_ids": [
+          "SRC-PES-FIBERS",
+          "SRC-CIP"
+        ]
+      },
+      {
+        "id": "G-05",
+        "statement": "Kantharr's three-parameter product-only reduction is exhaustive subject to its explicit converse/no-bad-prime condition.",
+        "status": "not_independently_verified",
+        "scope": "all cuboids as stated by external Lean source",
+        "evidence": "external Lean source inspected",
+        "source_files": [
+          "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
+          "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
+        ],
+        "gaps": [
+          "External project not built/replayed locally; preserve converse conditions."
+        ],
+        "source_ids": [
+          "SRC-KANTHARR"
+        ]
+      },
+      {
+        "id": "G-06",
+        "statement": "For every fixed squarefree invariant N, there are finitely many rational cuboid similarity classes.",
+        "status": "external_theorem_reported",
+        "scope": "fixed N; all ranks",
+        "evidence": "Asiryan arXiv:2609.38650",
+        "source_files": [
+          "ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "No uniform bound over N; no proof any fiber is empty."
+        ],
+        "source_ids": [
+          "SRC-ASI-FINITE"
+        ]
+      },
+      {
+        "id": "G-07",
+        "statement": "The three points attached to a positive cuboid generate a subgroup of rank at least two.",
+        "status": "external_theorem_reported",
+        "scope": "all positive cuboids",
+        "evidence": "Asiryan arXiv:2610.10643",
+        "source_files": [
+          "LITERATURE_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "Necessary condition only; rank 2 and rank >=3 remain."
+        ],
+        "source_ids": [
+          "SRC-ASI-RANK"
+        ]
+      },
+      {
+        "id": "H-01",
+        "statement": "In the AMRAL seven-state p^2q body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions; 15 remain.",
+        "status": "hand_proof_in_scope",
+        "scope": "primitive body diagonal g=p^2q; seven-state rational slope domain t,s in Q intersect (0,1)",
+        "evidence": "hand proof using exact quadratic discriminants, the impossibility of 3 as a sum of two rational squares, and a rank-zero genus-one quartic; exact SymPy identity and finite-field checks",
+        "depends_on": [],
+        "source_files": [
+          "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
+          "verify_p2q_discriminant_obstructions.py"
+        ],
+        "gaps": [
+          "15 of the 22 orbit representatives remain open.",
+          "The result is conditional on the stated seven-state parametrization and does not exclude body diagonals outside the p^2q factorization case.",
+          "The 2-isogeny rank formula is proved in the note; the script checks identities and point counts only."
+        ],
+        "source_ids": [
+          "SRC-AMRAL-P2Q-ORBIT",
+          "SRC-DIXIT-MURTY-PATHAK-2DESC"
+        ]
+      },
+      {
+        "id": "K-01",
+        "statement": "All-odd rank-two Kummer-O target is impossible.",
+        "status": "hand_proof_in_scope",
+        "scope": "rank exactly 2; odd-index set {1,2,3}; target O",
+        "evidence": "dedicated squareclass/valuation proof",
+        "source_files": [
+          "ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md"
+        ],
+        "gaps": [
+          "Does not cover T target or other parity sets."
+        ],
+        "source_ids": [
+          "SRC-ASI-RANK",
+          "SRC-ASI-FINITE",
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "K-02",
+        "statement": "All-odd rank-two Kummer-T target forces exactly one nonzero v_p(t_i) for every p|N.",
+        "status": "hand_proof_in_scope",
+        "scope": "rank exactly 2; odd-index set {1,2,3}; target T",
+        "evidence": "full-N denominator allocation proof",
+        "source_files": [
+          "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
+          "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md"
+        ],
+        "gaps": [
+          "Local allocation does not eliminate branch globally."
+        ],
+        "source_ids": [
+          "SRC-ASI-FINITE",
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "K-03",
+        "statement": "Two-odd T target forces exactly one nonzero valuation at each p|N, with index in the odd set.",
+        "status": "hand_proof_in_scope",
+        "scope": "rank exactly 2; two odd coefficients; target T",
+        "evidence": "all-parity local audit",
+        "source_files": [
+          "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "No global contradiction."
+        ],
+        "source_ids": [
+          "SRC-ASI-FINITE",
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "K-04",
+        "statement": "One-odd T target forces selected valuation positive, with two remaining local patterns.",
+        "status": "hand_proof_in_scope",
+        "scope": "rank exactly 2; one odd coefficient; target T",
+        "evidence": "all-parity local audit",
+        "source_files": [
+          "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "No global contradiction."
+        ],
+        "source_ids": [
+          "SRC-ASI-FINITE",
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "K-05",
+        "statement": "One- and two-odd O targets retain local alternatives.",
+        "status": "open",
+        "scope": "rank exactly 2; O target",
+        "evidence": "all-parity local audit",
+        "source_files": [
+          "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "Need global support/denominator coupling."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "K-06",
+        "statement": "Withdrawn false assertion: generated rank-three configurations are covered by the primitive rank-two Kummer relation table.",
+        "status": "withdrawn",
+        "scope": "rank >=3",
+        "evidence": "method does not apply",
+        "source_files": [
+          "STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md"
+        ],
+        "gaps": [
+          "The rank-two table assumes a rank-two primitive relation; it supplies no reduction of generated rank three. See K-07."
+        ],
+        "source_ids": [],
+        "superseded_by": [
+          "K-07"
+        ]
+      },
+      {
+        "id": "K-07",
+        "statement": "The primitive-relation Kummer analysis recorded in this repository covers generated rank-two configurations only; generated rank-three configurations require a separate argument.",
+        "status": "hand_proof_in_scope",
+        "scope": "scope limitation of current Kummer method",
+        "evidence": "The parity table is derived from a primitive integer relation among the three points in a rank-two subgroup. No rank-three reduction or theorem is established in the repository.",
+        "depends_on": [],
+        "source_files": [
+          "RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md",
+          "STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md"
+        ],
+        "gaps": [
+          "A separate rank-three method is not yet available."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "L-01",
+        "statement": "Asiryan's third-polynomial analysis excludes 54 of the 76 nontrivial degree partitions for complete factorization of Sharipov's degree-12 polynomial.",
+        "status": "external_partial_theorem_reported",
+        "scope": "complete factorization degree patterns for positive pairwise distinct rational parameters",
+        "evidence": "arXiv:2611.10012; Q2 Newton polygons, Hensel lifting, Q2(i)-norm obstruction and exact partition enumeration",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "22 degree partitions remain.",
+          "The result does not exclude rational roots and does not prove full irreducibility."
+        ],
+        "source_ids": [
+          "SRC-ASI-POLY3"
+        ]
+      },
+      {
+        "id": "L-02",
+        "statement": "No perfect cuboid has an edge/body-diagonal ratio 448:1073.",
+        "status": "external_fixed_slice_claim_unreviewed",
+        "scope": "single rational ratio slice",
+        "evidence": "AMRAL genus-two curve, rank-one elliptic quotients, Mordell-Weil sieve, local-height subdivision and quadratic Chabauty at 11",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "Unreviewed outside the producing programme.",
+          "The proof-side reviewer did not independently recompute the p-adic function series or the subdivision.",
+          "No implication for other ratios."
+        ],
+        "source_ids": [
+          "SRC-AMRAL-FIXED",
+          "SRC-AMRAL-OVERVIEW"
+        ]
+      },
+      {
+        "id": "L-03",
+        "statement": "No perfect cuboid has body diagonal g<=10^12 or odd edge<=10^9.",
+        "status": "external_bounded_search_reported",
+        "scope": "finite height ranges",
+        "evidence": "AMRAL independently drilled exhaustive searches with Gaussian-prime construction and near-miss controls",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "This lies within Matson's older odd-edge bound 2.5e13.",
+          "Finite search gives no global nonexistence result."
+        ],
+        "source_ids": [
+          "SRC-AMRAL-1E12",
+          "SRC-MATSON"
+        ]
+      },
+      {
+        "id": "L-04",
+        "statement": "No perfect cuboid has integer Saunderson parameter r=2,...,500.",
+        "status": "external_bounded_claim_requires_reproduction",
+        "scope": "499 integer parameter fibers",
+        "evidence": "Daiki Ando repository claims genus-five to genus-two Prym projection, 2-Selmer rank-zero certificates and Coleman bounds",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "Full Magma/PARI run not reproduced.",
+          "Manuscript's generic-rank arguments from finitely many specializations are invalid as written; finite-range claim may be independent but needs certificate audit."
+        ],
+        "source_ids": [
+          "SRC-ANDO-CHABAUTY"
+        ]
+      },
+      {
+        "id": "L-05",
+        "statement": "A perfect cuboid exists iff a nondegenerate Gaussian rational t has N(t), N(t^2-1), N(t^2+1) all rational squares.",
+        "status": "external_preprint_criterion_unverified",
+        "scope": "Gaussian rational parameterization of the cuboid surface",
+        "evidence": "Weilun Da Zenodo preprint abstract",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "Full proof and supplementary scripts not independently audited.",
+          "Need explicit crosswalk with Peschmann E1 and product-only Gaussian coordinates."
+        ],
+        "source_ids": [
+          "SRC-WEILUN-DA",
+          "SRC-ST"
+        ]
+      },
+      {
+        "id": "L-06",
+        "statement": "The yachi Lean library formalizes a quarter-triangle Kummer reduction and 91 finite master-tuple fiber exclusions, together with strong prime-support restrictions.",
+        "status": "external_formalization_source_inspected_not_built",
+        "scope": "rank-one Kummer branch, 91 named fibers, elementary divisibility/support lemmas",
+        "evidence": "Lean 4/Mathlib source and README inspection",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md",
+          "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
+          "EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "Repository not built locally in this environment.",
+          "91 fibers are finite; rank-two and rank-three branches remain."
+        ],
+        "source_ids": [
+          "SRC-YACHI",
+          "SRC-ASI-RANK"
+        ]
+      },
+      {
+        "id": "L-07",
+        "statement": "For an edge factorization N=p^k m with (p,m)=1, p<=m^2; in particular no edge 4p^k for p>=5.",
+        "status": "AI_assisted_preprint_unverified",
+        "scope": "prime-cofactor constraints on primitive cuboid edges",
+        "evidence": "Yi Yu Zenodo/aiXiv preprint abstract",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "No human peer review or formalization.",
+          "Potentially subsumed by the yachi theorem that every edge has at least three distinct prime factors; exact scope comparison pending."
+        ],
+        "source_ids": [
+          "SRC-YIYU",
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "L-08",
+        "statement": "In any perfect cuboid one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or at least two are divisible by 5; hence 5^4 divides the product of all seven lengths.",
+        "status": "external_peer_reviewed_theorem_reported",
+        "scope": "all perfect cuboids",
+        "evidence": "Thomas A. Plick, INTEGERS 17 (2017), Article A3; explicit modulo-125 proof",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "Translate the full 5-adic alternatives into the master-tuple, product-only and p^2q state coordinates."
+        ],
+        "source_ids": [
+          "SRC-PLICK"
+        ]
+      },
+      {
+        "id": "L-09",
+        "statement": "A perfect cuboid exists iff there are positive rationals r1,r2,r3>1 with r1²+r1^-2+r2²+r2^-2-r3²-r3^-2=2; equivalently a positive rational Pythagorean triple x1²+x2²=x3² with each xi²+4 a rational square.",
+        "status": "external_formalization_source_inspected_not_built",
+        "scope": "global perfect-cuboid equivalence",
+        "evidence": "yachi Lean DivisorForm.lean source; algebraic transformation x_i=r_i-r_i^-1 and y_i=r_i+r_i^-1",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "Lean project not built locally in this environment.",
+          "Equivalent formulation only; no obstruction or nonexistence result follows."
+        ],
+        "source_ids": [
+          "SRC-YACHI"
+        ]
+      },
+      {
+        "id": "L-10",
+        "statement": "Exhaustive enumeration of all squared-edge residue triples modulo 125 yields 2,113 admissible ordered triples and verifies Plick's 5-adic alternative; it records the three E1 pair 5-adic patterns.",
+        "status": "exact_finite_computation",
+        "scope": "modulo-125 residue classes for the four perfect-cuboid square equations",
+        "evidence": "plick_mod125_residue_crosswalk.py; exact enumeration of 53 square residues and 53^3 candidates",
+        "source_files": [
+          "plick_mod125_residue_crosswalk.py",
+          "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md"
+        ],
+        "gaps": [
+          "Only a finite local residue census; no global nonexistence result.",
+          "The census is a crosswalk for possible 5-adic placement, not an independent proof of Plick's theorem."
+        ],
+        "source_ids": [
+          "SRC-PLICK"
+        ]
+      },
+      {
+        "id": "L-11",
+        "statement": "Ando's claimed local obstruction 15|Q is not proved by the stated mod-3/mod-5 argument: a root of f modulo 5 is incorrectly treated as an exact rational root/degenerate point.",
+        "status": "proof_gap_identified",
+        "scope": "Theorem C in Daiki Ando's PROOF_FINAL.md",
+        "evidence": "direct audit of §§6.1–6.3; f(u)≡0 mod5 only implies positive 5-adic valuation, not f(u)=0",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "A corrected valuation argument might still establish some 3- or 5-adic restriction, but none is supplied by this proof."
+        ],
+        "source_ids": [
+          "SRC-ANDO-CHABAUTY"
+        ]
+      },
+      {
+        "id": "L-12",
+        "statement": "Ando's generic-rank/no-sections claim is unsupported: finite rank-zero specializations cannot prove generic rank zero under Silverman's specialization theorem, and the manuscript contradicts itself on this point.",
+        "status": "proof_gap_identified",
+        "scope": "Propositions 4.1–4.2 and Theorem B in Daiki Ando's PROOF_FINAL.md",
+        "evidence": "direct audit of §§4.1–4.2 and §16; §4.2 explicitly states the specialization direction but the summary table still labels generic rank zero proven",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "gaps": [
+          "The separate finite range r=2,...,500 may stand if individual Selmer/Chabauty certificates are correct; not independently reproduced."
+        ],
+        "source_ids": [
+          "SRC-ANDO-CHABAUTY"
+        ]
+      },
+      {
+        "id": "L-13",
+        "statement": "Solovyov's AX-136694 proof that Z=f1^2 f2^2+f1^2 f3^2-f2^2 f3^2 is always negative uses an invalid inequality: it asserts f2^2(f2^2-f1^2)>f1^2 f2^2, equivalent to f2^2>2f1^2, while its own bound gives f2^2<2f1^2. The claimed single-positive-root formula is not established as written.",
+        "status": "proof_gap_identified",
+        "scope": "Solovyov AX-136694 lines 157-164",
+        "evidence": "direct algebra audit; (81,99,121) gives an ordered odd triple with square radicand and Z=16867521>0",
+        "depends_on": [],
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+        ],
+        "gaps": [
+          "The gap invalidates the stated sign argument; an additional argument from the full cuboid equation might conceivably recover a sign restriction, but the manuscript does not provide it."
+        ],
+        "source_ids": [
+          "SRC-SOLOVYOV-DIVISOR"
+        ]
+      },
+      {
+        "id": "L-14",
+        "statement": "Solovyov's claimed reduction of the complete-splitting branch to E_1: Y^2=X^3-X is algebraically incorrect: the displayed substitution gives E_u: Y^2=X^3-u^2 X with u=x_1 x_2>1. The fixed-curve contradiction does not follow.",
+        "status": "proof_gap_identified",
+        "scope": "Solovyov AX-136694 lines 203-205 / Theorem 4",
+        "evidence": "direct symbolic identity: with X=z^2, Y=z(x_2^2-x_1^2)/2 and x_1^2+x_2^2=2z^2, one gets Y^2=X^3-(x_1x_2)^2 X",
+        "depends_on": [],
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+        ],
+        "gaps": [
+          "A different argument might still exclude the branch; this only invalidates the stated E_1 reduction."
+        ],
+        "source_ids": [
+          "SRC-SOLOVYOV-DIVISOR"
+        ]
+      },
+      {
+        "id": "P-01",
+        "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
+        "status": "hand_proof_in_scope",
+        "scope": "product-only normal form",
+        "evidence": "written prime-adic derivation plus bounded exact audit",
+        "source_files": [
+          "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
+          "product_only_m1_valuation_audit.py"
+        ],
+        "gaps": [
+          "No branch elimination."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "P-02",
+        "statement": "Corrected support split gives gcd(h,s)=h1 and gcd(s,m)=h1, with corrected h1,h0,s0 normalization.",
+        "status": "hand_proof_in_scope",
+        "scope": "product-only normal form",
+        "evidence": "written valuation proof and local regression",
+        "source_files": [
+          "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+          "product_only_support_split_local_regression.py"
+        ],
+        "gaps": [
+          "Does not imply h1=1 or gcd(s,m)=1."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "P-03",
+        "statement": "The earlier inference that all three R-factors are p-adic units at a one-coordinate prime is false.",
+        "status": "hand_proof_in_scope",
+        "scope": "product-only candidate family",
+        "evidence": "explicit witness (355,331,325), p=13",
+        "source_files": [
+          "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
+        ],
+        "gaps": [],
+        "source_ids": []
+      },
+      {
+        "id": "S-01",
+        "statement": "Sharipov's first and second polynomial irreducibility conjectures have substantial proofs; the third retains 22 of 76 patterns.",
+        "status": "external_theorem_reported",
+        "scope": "three separate polynomial formulations",
+        "evidence": "Lean formalization and Asiryan preprint",
+        "source_files": [
+          "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
+          "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+        ],
+        "gaps": [
+          "Third polynomial PCP-compatible patterns not eliminated."
+        ],
+        "source_ids": [
+          "SRC-ASI-POLY1",
+          "SRC-ASI-POLY2",
+          "SRC-ASI-POLY3"
+        ]
+      },
+      {
+        "id": "S-02",
+        "statement": "A fixed finite set of prime root tests cannot rule out all rational roots of the third polynomial.",
+        "status": "hand_proof_in_scope",
+        "scope": "fixed finite-prime sieve method",
+        "evidence": "exact algebraic construction",
+        "source_files": [
+          "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md"
+        ],
+        "gaps": [
+          "Does not rule out adaptive/infinite/local-global methods."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "V-01",
+        "statement": "The constructed K3-related double-cover resolution is of general type.",
+        "status": "not_independently_verified",
+        "scope": "specified product-only surface model",
+        "evidence": "divisor calculations plus SymPy regression",
+        "source_files": [
+          "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
+          "verify_vojta_k3_double_cover.py"
+        ],
+        "gaps": [
+          "Needs independent algebraic-geometry review."
+        ],
+        "source_ids": [
+          "SRC-ST"
+        ]
+      },
+      {
+        "id": "V-02",
+        "statement": "Assuming Vojta, rational points on that general-type surface are not Zariski dense.",
+        "status": "conditional",
+        "scope": "specified smooth projective resolution",
+        "evidence": "Vojta non-density implication",
+        "source_files": [
+          "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+        ],
+        "depends_on": [
+          "V-01"
+        ],
+        "gaps": [
+          "Exceptional curves/points not classified; no effective height bound."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "V-03",
+        "statement": "Only rational base curves with 0,2,4 odd branch intersections or elliptic base curves with 0 odd intersections can lift to genus <=1.",
+        "status": "hand_proof_in_scope",
+        "scope": "specified double cover and connected lifts",
+        "evidence": "Riemann-Hurwitz",
+        "source_files": [
+          "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+        ],
+        "depends_on": [
+          "V-01"
+        ],
+        "gaps": [
+          "All such curves on base remain to be classified."
+        ],
+        "source_ids": []
+      },
+      {
+        "id": "X-01",
+        "statement": "Sato's future-dated manuscript proves a complete genus<=1 curve classification.",
+        "status": "not_independently_verified",
+        "scope": "original cuboid surface",
+        "evidence": "Hexagon-hosted manuscript, date 2026-12-10",
+        "source_files": [
+          "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md"
+        ],
+        "gaps": [
+          "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
+        ],
+        "source_ids": [
+          "SRC-SATO"
+        ]
+      },
+      {
+        "id": "M-67",
+        "statement": "For primitive Euler bricks, the six pairwise-coprime gcd atoms u,v,e,q_A,q_B,q_C are exactly the six pairwise gcds of A,B,C,D and obey the physical length-incidence pattern. In the standard primitive opposite-parity master-tuple coordinates, the normalization gcds have the exact common-factor decompositions, the strict master 2-adic gap holds, and the physical 5-support criterion and one-atom 5-divisibility law give the recorded E1 signatures. Product-only complementary gcds impose the one-partial-coordinate rule; odd-prime valuation gaps determine support in N=sf(ABCD/2), and the stated q_A/q_C primes split in Z[i].",
+        "status": "hand_proof_in_scope",
+        "scope": "Primitive Euler bricks for atom and 5-support structure; standard master tuples for normalization and 2-adic statements; perfect cuboids for D-divisibility, product-only coordinates, and N.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md",
+          "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+          "verify_e1_gcd_factor_split.py",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+          "cross_gcd_trident_census.py",
+          "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+          "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
+          "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+          "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+          "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
+          "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+          "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+        ],
+        "source_ids": [
+          "SRC-PES-E1",
+          "SRC-PES-FIBERS",
+          "SRC-PLICK",
+          "SRC-YACHI",
+          "SRC-ROBERTS",
+          "SRC-KANTHARR",
+          "SRC-SOLOVYOV-DIVISOR",
+          "SRC-AMRAL-B46"
+        ],
+        "gaps": [
+          "No complete product-only case is eliminated.",
+          "The support data alone do not determine torsion sign or E1 residual square parity.",
+          "Different component clauses have different scopes; see archived component records."
+        ],
+        "legacy_component_ids": [
+          "M-55",
+          "M-56"
+        ],
+        "component_claim_ids": [
+          "M-01",
+          "M-02",
+          "M-03",
+          "M-04",
+          "M-05",
+          "M-06",
+          "M-07",
+          "M-08",
+          "M-09",
+          "M-14",
+          "M-18",
+          "M-43"
+        ]
+      },
+      {
+        "id": "M-68",
+        "statement": "The three derived right triangles have exact atom gcds K_A,K_B,K_C and quarter-character orientation determined by the 2-adic ordering of the even edges. Their half-angle parameters satisfy [t_1t_2t_3]=[N]. In the all-three-odd rank-two T branch, the remaining product(1-t_i)-square condition has the recorded physical and Euclid-parameter reformulations. The opposite-edge squareclass quotient recovers the three paired atom classes once the total atom class is supplied.",
+        "status": "hand_proof_in_scope",
+        "scope": "Hypothetical primitive positive perfect cuboid; T-target identities only in the all-three-odd rank-two Kummer-T branch.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+          "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+          "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
+          "RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md",
+          "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
+          "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md",
+          "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+          "TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md",
+          "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+          "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
+          "ATOM_VISIBILITY_MATRIX_2026-12-09.md"
+        ],
+        "source_ids": [
+          "SRC-YACHI",
+          "SRC-ST",
+          "SRC-ASI-FINITE",
+          "SRC-ASI-RANK",
+          "SRC-PES-E1"
+        ],
+        "gaps": [
+          "The product(1-t_i) condition is an equivalent reformulation, not an independent obstruction.",
+          "The external yachi three-class formalization component was source-inspected but not locally rebuilt.",
+          "No cuboid is excluded; rank-three remains open."
+        ],
+        "legacy_component_ids": [
+          "M-57"
+        ],
+        "component_claim_ids": [
+          "M-10",
+          "M-12",
+          "M-13",
+          "M-15",
+          "M-17",
+          "M-20"
+        ]
+      },
+      {
+        "id": "M-69",
+        "statement": "The physical incidence, product-only selectors, and opposite-edge pairings form an F2 observation system on the six atom parities. Derived-triangle character rows add no rank beyond physical incidence; the joint system has rank six and an explicit six-observation decoder, minimal by dimension. The opposite-edge quotient's common twist is recovered by the total six-atom class.",
+        "status": "hand_proof_in_scope",
+        "scope": "Formal six-bit parity/squareclass model, prime-by-prime; not full valuation data.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
+          "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+          "ATOM_VISIBILITY_MATRIX_2026-12-09.md",
+          "JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md",
+          "joint_incidence_opposite_pair_audit.py",
+          "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+          "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md",
+          "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+          "minimal_atom_reconstruction_audit.py"
+        ],
+        "source_ids": [],
+        "gaps": [
+          "Does not prove every formal bit vector is realized by a cuboid.",
+          "Does not recover valuation magnitudes, torsion signs, or E1 solvability."
+        ],
+        "legacy_component_ids": [
+          "M-58"
+        ],
+        "component_claim_ids": [
+          "M-16",
+          "M-19",
+          "M-21",
+          "M-22"
+        ]
+      },
+      {
+        "id": "M-70",
+        "statement": "For odd p|N in the all-odd rank-two Kummer-T branch, the physical support stratum selects the unique nonunit t_i; endpoint valuations determine its exact magnitude, and a normalized residue character determines its sign. The same support state maps to at most one of the six genus-five pair-sum parity edges. The four elliptic quotient half-points observe that edge on its two incident faces; their full Kummer map has rank five with common all-six-edge twist kernel, but is injective on the admissible seven-state image (zero or one edge). Local Q5/master involutions show both torsion signs can occur, so support and magnitude do not force sign.",
+        "status": "hand_proof_in_scope",
+        "scope": "Odd p|N and all support-to-index/magnitude/sign and sparse Kummer claims only in the all-odd rank-two Kummer-T branch; Q5 examples are local.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md",
+          "TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md",
+          "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
+          "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
+          "DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md",
+          "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+          "torsion_sign_residue_character_audit.py",
+          "Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md",
+          "qA_5adic_torsion_sign_local_audit.py",
+          "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md",
+          "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
+          "qA_signed_gcd_torsion_character_audit.py",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+          "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
+          "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+          "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+          "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+          "genus_five_half_kummer_sum_matrix_audit.py",
+          "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
+          "genus_five_sum_kummer_local_fingerprints_audit.py",
+          "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
+          "genus_five_fourth_quotient_kummer_audit.py",
+          "GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md",
+          "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
+          "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
+          "unified_prime_fingerprint_audit.py",
+          "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+          "local_kummer_sparse_image_audit.py"
+        ],
+        "source_ids": [
+          "SRC-PES-FIBERS",
+          "SRC-PES-E1",
+          "SRC-CIP"
+        ],
+        "gaps": [
+          "No extension to O-target or generated rank three.",
+          "A nonzero Kummer image is not forced; no Selmer contradiction follows.",
+          "The local sign flexibility models are not global positive integer cuboids."
+        ],
+        "legacy_component_ids": [
+          "M-59",
+          "M-60"
+        ],
+        "component_claim_ids": [
+          "M-23",
+          "M-24",
+          "M-25",
+          "M-26",
+          "M-27",
+          "M-28",
+          "M-29",
+          "M-30",
+          "M-31",
+          "M-32",
+          "M-34",
+          "M-35",
+          "M-36",
+          "M-37",
+          "M-38",
+          "M-46"
+        ]
+      },
+      {
+        "id": "M-71",
+        "statement": "The master and E1 Gaussian normalizations are exactly primitive physical triangle Gaussian integers after division by their atom gcds. The nested norm identity yields a primitive Pythagorean/Gaussian-square condition. The six physical atoms are the leg-gcd normalizers of the six face/body right triangles, whose common sides form an exact Gaussian triangle side-gluing network.",
+        "status": "hand_proof_in_scope",
+        "scope": "Hypothetical primitive perfect cuboid in standard master-tuple orientation; Gaussian-square conditions are necessary.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md",
+          "master_e1_nested_gaussian_square_audit.py",
+          "MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md",
+          "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+          "three_triangle_gaussian_gluing_audit.py",
+          "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+        ],
+        "source_ids": [
+          "SRC-PES-E1",
+          "SRC-PES-FIBERS"
+        ],
+        "gaps": [
+          "The side-gluing equations have not been shown insoluble.",
+          "No global E1 or perfect-cuboid obstruction follows."
+        ],
+        "legacy_component_ids": [
+          "M-61"
+        ],
+        "component_claim_ids": [
+          "M-39",
+          "M-40",
+          "M-50"
+        ]
+      },
+      {
+        "id": "M-72",
+        "statement": "The signed master gcd channels factor G_+=d_{+-}d_{-+} and G_-=d_{++}d_{--}; on q_A primes the torsion sign selects one channel and its E1 square-extraction side. The E1 norm factors f_1=RL with exact common content H=gcd(R,L)=q_Bq_C, so E1 is equivalent to both coprime factors R/H and L/H being squares, equivalently to the coprime product-and-sum system H(r^2+s^2)=W_1W_2 and Hrs=2abmn. q_B/q_C primes lie in common content, not G_±; their Gaussian composition allocation is known, while their residual leading-unit selector remains an independent unresolved datum. The explicit local compatibility and 13-adic countermodels show no forced orientation.",
+        "status": "hand_proof_in_scope",
+        "scope": "Standard primitive opposite-parity master-tuple domain for E1 factorization and Gaussian channels; odd-prime q_A/q_B/q_C refinements in their stated support strata; local 13-adic countermodels are local only.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+          "gaussian_gcd_signed_channel_audit.py",
+          "QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md",
+          "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+          "TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md",
+          "Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md",
+          "MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md",
+          "SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
+          "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+          "FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md",
+          "full_physical_atom_e1_support_audit.py",
+          "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+          "brahmagupta_e1_gcd_square_split_audit.py",
+          "E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md",
+          "SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+          "support_stratified_e1_common_content_audit.py",
+          "CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md",
+          "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
+          "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+          "LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
+          "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
+          "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
+          "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md"
+        ],
+        "source_ids": [
+          "SRC-PES-FIBERS",
+          "SRC-PES-E1"
+        ],
+        "gaps": [
+          "Neither the two coprime square conditions nor the product-and-sum reformulation has been shown insoluble with the Master-Hit quartic.",
+          "q_A channel selection does not control the remaining conjugate Gaussian-prime contribution.",
+          "q_B/q_C composition does not determine residual R-versus-L cancellation; the 13-adic examples block a local rigidity shortcut."
+        ],
+        "legacy_component_ids": [
+          "M-62",
+          "M-63",
+          "M-64"
+        ],
+        "component_claim_ids": [
+          "M-41",
+          "M-42",
+          "M-44",
+          "M-45",
+          "M-47",
+          "M-48",
+          "M-49",
+          "M-51",
+          "M-52",
+          "M-53",
+          "M-54"
+        ]
+      },
+      {
+        "id": "M-73",
+        "statement": "The inspected yachi Lean project reports that every perfect-cuboid edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors; the third Pythagorean triangle through the space diagonal is essential.",
+        "status": "external_formalization_source_inspected_not_built",
+        "scope": "All perfect cuboids, as stated in the external Lean source.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "LITERATURE_SWEEP_2026-12-09.md"
+        ],
+        "source_ids": [
+          "SRC-YACHI"
+        ],
+        "gaps": [
+          "External Lean project was not rebuilt; assumptions and primitive normalization have not been independently replayed."
+        ],
+        "legacy_component_ids": [
+          "M-65"
+        ],
+        "component_claim_ids": [
+          "M-11"
+        ]
+      },
+      {
+        "id": "M-74",
+        "statement": "An explicit determinant-one integral change of basis identifies the standard Gaussian Picard Hermitian form with Sato's reported base form. Conditional on Sato's reported level-four index, the resulting orbifold Euler characteristic matches the independently reported value.",
+        "status": "conditional",
+        "scope": "Conditional lattice identification and reported volume data only; unrelated to the physical gcd/torsion/E1 chain.",
+        "evidence": "Second-pass overarching theorem-family synthesis. Intermediate family records and all original component claims are preserved in the two dated archives; see M_THEOREM_CONSOLIDATION_2026-12-10.md for the complete transitive alias map and scope analysis.",
+        "source_files": [
+          "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md",
+          "picard_lattice_volume_crosscheck.py"
+        ],
+        "source_ids": [
+          "SRC-STOVER11",
+          "SRC-SATO",
+          "SRC-KNS89"
+        ],
+        "gaps": [
+          "Does not prove Sato's index, ball uniformization, or curve classification; source manuscript remains unverified."
+        ],
+        "legacy_component_ids": [
+          "M-66"
+        ],
+        "component_claim_ids": [
+          "M-33"
+        ]
+      }
+    ],
+    "consolidation": {
+      "active_M_claims": "M-67 through M-74",
+      "active_M_count": 8,
+      "prior_family_archive": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
+      "original_component_archive": "archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json",
+      "consolidation_note": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
+      "mapping": {
+        "M-67": {
+          "prior_families": [
+            "M-55",
+            "M-56"
+          ],
+          "original_component_ids": [
+            "M-01",
+            "M-02",
+            "M-03",
+            "M-04",
+            "M-05",
+            "M-06",
+            "M-07",
+            "M-08",
+            "M-09",
+            "M-14",
+            "M-18",
+            "M-43"
+          ]
+        },
+        "M-68": {
+          "prior_families": [
+            "M-57"
+          ],
+          "original_component_ids": [
+            "M-10",
+            "M-12",
+            "M-13",
+            "M-15",
+            "M-17",
+            "M-20"
+          ]
+        },
+        "M-69": {
+          "prior_families": [
+            "M-58"
+          ],
+          "original_component_ids": [
+            "M-16",
+            "M-19",
+            "M-21",
+            "M-22"
+          ]
+        },
+        "M-70": {
+          "prior_families": [
+            "M-59",
+            "M-60"
+          ],
+          "original_component_ids": [
+            "M-23",
+            "M-24",
+            "M-25",
+            "M-26",
+            "M-27",
+            "M-28",
+            "M-29",
+            "M-30",
+            "M-31",
+            "M-32",
+            "M-34",
+            "M-35",
+            "M-36",
+            "M-37",
+            "M-38",
+            "M-46"
+          ]
+        },
+        "M-71": {
+          "prior_families": [
+            "M-61"
+          ],
+          "original_component_ids": [
+            "M-39",
+            "M-40",
+            "M-50"
+          ]
+        },
+        "M-72": {
+          "prior_families": [
+            "M-62",
+            "M-63",
+            "M-64"
+          ],
+          "original_component_ids": [
+            "M-41",
+            "M-42",
+            "M-44",
+            "M-45",
+            "M-47",
+            "M-48",
+            "M-49",
+            "M-51",
+            "M-52",
+            "M-53",
+            "M-54"
+          ]
+        },
+        "M-73": {
+          "prior_families": [
+            "M-65"
+          ],
+          "original_component_ids": [
+            "M-11"
+          ]
+        },
+        "M-74": {
+          "prior_families": [
+            "M-66"
+          ],
+          "original_component_ids": [
+            "M-33"
+          ]
+        }
+      }
+    }
+  }
+}
