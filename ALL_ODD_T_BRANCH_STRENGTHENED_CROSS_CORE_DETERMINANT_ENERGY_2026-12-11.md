@@ -85,7 +85,7 @@ In particular, whenever both cross-network matrices are nonsingular in this bran
 \]
 The constant \(21504\) improves the \(18432\) supplied by direct substitution of \(J=1\) into M-130.
 
-The constant (21504) is sharp for the four-coordinate pairwise-coprime progression minimization in Case A: the indices (1,3,4,7) attain it. The (88320) bound in the no-unit face/body case uses the stronger fact that every prime divisor of every residual coordinate is (1\\bmod4), so the smallest eligible pair and triple are (5,13) and (5,13,17), not (5,9) and (5,9,13). No claim is made that any abstract extremal coordinate pattern is realized by a perfect cuboid.
+The constant (21504) is sharp for the four-coordinate pairwise-coprime progression minimization in Case A: the indices (1,3,4,7) attain it. The (88320) bound in the no-unit face/body case uses the stronger fact that every prime divisor of every residual coordinate is (1\bmod4), so the smallest eligible pair and triple are (5,13) and (5,13,17), not (5,9) and (5,9,13). No claim is made that any abstract extremal coordinate pattern is realized by a perfect cuboid.
 
 ## 3. Proof
 
@@ -97,12 +97,7 @@ By (2), the face/body residual triple is
 \[
 (1,q_B,q_C),
 \]
-with \(q_B,q_C>1\). It has exactly one unit coordinate. If the matching/face triple has no unit coordinate, M-127 gives
-\[
-\Phi(\lambda_A,q_B,q_C)\ge32,\qquad
-\Phi(\epsilon_E,\epsilon_F,\epsilon_G)\ge944,
-\]
-so their product is at least \(30208>21504\).
+with \(q_B,q_C>1\). It has exactly one unit coordinate. If the matching/face triple has no unit coordinate, the prime-factor restriction sharpens the separate M-127 bounds. The two nonunit face/body coordinates are pairwise coprime and have all prime factors (1\bmod4), so they are at least (5,13), giving \(\Phi(1,q_B,q_C)\ge48\). The three matching/face coordinates are pairwise coprime, have all prime factors (1\bmod4), and exceed (1), so in increasing order they are at least (5,13,17). Monotonicity of \(\Phi\) gives \(\Phi(\epsilon_E,\epsilon_F,\epsilon_G)\ge\Phi(5,13,17)=1840\). Their product is therefore at least \(48\cdot1840=88320\).
 
 It remains to consider the case where the matching/face triple also has exactly one unit coordinate. The four nonunit residual coordinates across the two triples are pairwise coprime and all are \(1\bmod4\), so they have the form
 \[
@@ -146,17 +141,13 @@ The abstract lower bound \(84\) is attained by the indices \(1,3,4,7\), giving t
 
 ### Case B: \(\lambda_A>1\)
 
-Now all three face/body residual coordinates \(\lambda_A,q_B,q_C\) exceed \(1\). M-127 gives
+Now all three face/body residual coordinates \(\lambda_A,q_B,q_C\) exceed \(1\). They are pairwise coprime and all their prime factors are (1\bmod4), so in increasing order they are at least (5,13,17). Monotonicity gives
 \[
-\Phi(\lambda_A,q_B,q_C)\ge944.
+\Phi(\lambda_A,q_B,q_C)\ge\Phi(5,13,17)=1840.
 \]
-Since \(C_{MF}\) is nonsingular, its residual triple has at most one coordinate equal to \(1\), and M-127 gives
+If the nonsingular matching/face triple has one unit coordinate, its other two coordinates are pairwise coprime with all prime factors (1\bmod4), hence at least (5,13), giving \(\Phi_{MF}\ge48\). If it has no unit coordinate, the same three-coordinate argument gives \(\Phi_{MF}\ge1840\), which is stronger. Therefore
 \[
-\Phi(\epsilon_E,\epsilon_F,\epsilon_G)\ge32.
-\]
-Thus
-\[
-\Phi_{FB}\Phi_{MF}\ge944\cdot32=30208.
+\Phi_{FB}\Phi_{MF}\ge1840\cdot48=88320.
 \]
 Multiplication by \(\Delta R^2=\Delta_A R^2\) proves the second line of (5).
 
