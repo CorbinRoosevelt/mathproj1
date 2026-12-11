@@ -7,6 +7,7 @@
   "count": 219,
   "artifacts": [
     {
+  "count": 130,
       "path": ".github/workflows/build-research-handoff-pdf.yml",
       "blob_sha": "a7a108208f358e7e9803bda1b20210f98986580b",
       "size_bytes": 2114,
@@ -121,8 +122,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
-      "size_bytes": 8251,
+      "blob_sha": "57091c15c197ebbbe9880ec823d4cb6d02ca1c72",
+      "size_bytes": 8810,
       "kind": "research_note",
       "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
     },
@@ -237,6 +238,20 @@
       "kind": "transcript_or_notes"
     },
     {
+      "path": "exceptional_weighted_sum_inert_prime_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact regression of M-96 primitive Pythagorean residue and inert-prime parity claims.",
+      "blob_sha": "78fd85ca9734fcac96a9a8d61c16204913738dc3",
+      "size_bytes": 1996
+    },
+    {
+      "path": "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+      "kind": "research_note",
+      "description": "M-96: orientation-sensitive inert-prime parity in the exceptional fifth elliptic-half weighted-sum pair.",
+      "blob_sha": "e47edfb89e1720158ea85828ed32ab1fd7b73cdf",
+      "size_bytes": 7688
+    },
+    {
       "path": "fibers.csv",
       "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
       "size_bytes": 19,
@@ -257,10 +272,35 @@
       "size_bytes": 3610
     },
     {
+      "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+      "blob_sha": "cd21c719adb59db4fdeafe34d94bd7d0ec4645de",
+      "size_bytes": 5021,
+      "kind": "research_note"
+    },
+    {
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "kind": "python_source"
+    },
+    {
+      "path": "four_odd_prime_global_bound_audit.py",
+      "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
+      "size_bytes": 1670,
+      "kind": "verification_script",
+      "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
+    },
+    {
+      "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+      "blob_sha": "62d41be427c106864118212f2463383d43e28ab0",
+      "size_bytes": 9133,
+      "kind": "research_note"
+    },
+    {
+      "path": "four_prime_equality_rigidity_audit.py",
+      "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
+      "size_bytes": 1945,
+      "kind": "verification_script"
     },
     {
       "path": "full_physical_atom_e1_support_audit.py",
@@ -357,6 +397,20 @@
       "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
     },
     {
+    {
+      "path": "global_star_divisor_audit.py",
+      "kind": "verification_script",
+      "blob_sha": "ba063fdbce9910600ff49f7658fdc6f68dcb2044",
+      "size_bytes": 2692,
+      "description": "Bounded exact regression for the global four-factor star-divisor identities and weighted valuation profiles."
+    },
+    {
+      "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "4382663e7379203dbda5d64fe73559cf6013477a",
+      "size_bytes": 7935,
+      "description": "Global squarefree four-factor decomposition of the odd part of N and six normalized-leg endpoint-product constraints, as a corollary of M-83."
+    },
       "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
       "kind": "research_note",
       "description": "M-106 global E1 prime-allocation constraint: exact q_B q_C common content, automatic even residual exponents, and branch-specific signed q_A allocation.",
@@ -372,8 +426,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
-      "size_bytes": 13089,
+      "blob_sha": "7b178cbe1312c337afcdc2950b9b663f8780e6c6",
+      "size_bytes": 14069,
       "kind": "research_note"
     },
     {
@@ -490,6 +544,13 @@
       "kind": "research_note"
     },
     {
+      "path": "LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md",
+      "blob_sha": "e47f23e864d755dad2a6fd1b0a3e436a2dd0a776",
+      "size_bytes": 8976,
+      "kind": "research_note",
+      "description": "Prior-art audit comparing the K4 global star-divisor identities with full-text readings of Roberts (2010) and Plick (2017), van Luijk, and Paulsen-West."
+    },
+    {
       "path": "LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md",
       "blob_sha": "2323d20da0f951192f20a457a8ad771ed07dbc03",
       "size_bytes": 6754,
@@ -497,8 +558,8 @@
     },
     {
       "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
-      "blob_sha": "487ab01fcf05beed03587a6f4551fd3756ffef1b",
-      "size_bytes": 11084,
+      "blob_sha": "38eccdff23c9b8bccc4c5ae7259f16fdbfbcc33a",
+      "size_bytes": 11722,
       "kind": "research_note"
     },
     {
@@ -563,6 +624,20 @@
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
     },
     {
+    {
+      "path": "odd_six_leg_product_parity_audit.py",
+      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
+      "size_bytes": 1909,
+      "kind": "verification_script",
+      "description": "Bounded audit of M-92 over singleton and two-vertex valuation supports."
+    },
+    {
+      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
+      "size_bytes": 5931,
+      "kind": "research_note",
+      "description": "M-92 global odd total valuation constraint for the product of six matching-triangle normalized legs."
+    },
       "path": "physical_genus_five_opposite_edge_intertwining_audit.py",
       "blob_sha": "fd7390f6c88c5663b7f8dac95bb7f205c8b2e1be",
       "size_bytes": 2405,
@@ -670,6 +745,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
+      "blob_sha": "dda72ecc778230acc861c38c2e724bb6434f55d2",
+      "size_bytes": 40627
       "blob_sha": "782441a350fccf0293e0fdeea34e0d0758f6138a",
       "size_bytes": 5440
     },
@@ -687,6 +764,8 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
+      "blob_sha": "0dfb961a04bee2096d80db8aa451a01608d3f46e",
+      "size_bytes": 117303
       "blob_sha": "aeb6aca63bfc9f5097aa992bd55c08ab4e1506e2",
       "size_bytes": 13059,
       "kind": "transcript_or_notes"
@@ -706,6 +785,12 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
+      "blob_sha": "4688490d3b0782e17b146cbaa1ca3c5966a9bfdb",
+      "size_bytes": 49240
+      "blob_sha": "45948a6e2960610c5de4e19ed6082369f0773fbf",
+      "size_bytes": 153239
+      "blob_sha": "2a49bc97dd7374f8deb9715fcc47f838bf255778",
+      "size_bytes": 94393
       "blob_sha": "d47df11ffc4128768e2c3b7f57a9d2d7b721a257",
       "size_bytes": 100453
     },
@@ -1358,8 +1443,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
-      "size_bytes": 11939,
+      "blob_sha": "c0547147f942bcae66482f7e5b26f3e51fdce3d3",
+      "size_bytes": 12496,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
