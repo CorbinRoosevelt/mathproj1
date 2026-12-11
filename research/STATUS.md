@@ -1,3 +1,7 @@
+## M-167 — nine-area / physical-support complement
+
+The nine primitive area product contains every prime of the physical odd squarefree support: gcd(N_odd, product(A_9))=N_odd. Combining this with M-163, the nine-hypotenuse product contains exactly the D-supported subset, while the nine-area product contains the whole support. The primewise area-product valuation is 6a on singleton-edge support; 6 max(r,s)+min(r,s) on an ordinary edge atom (the N_odd condition forces unequal endpoint valuations); 3d on singleton-D; and 6a-2d / a+3d on diagonal atom XD for a>d / d>a. This is an exact hand-proved cross-network support theorem, not an obstruction. The balanced ordinary-edge primes in M-153/M-154/M-164 have even physical valuation and are correctly outside N_odd. Full proof: NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md.
+
 ## Cross-theorem audit — M-75 / M-80 / M-110 six-atom odd-prime budget
 
 The M-80 edge factor-count theorem, pulled back through M-75's six pairwise-coprime gcd atoms, proves that at least four distinct odd primes occur among those atoms. The incidence bound is sharp as a formal count profile, not known to be cuboid-realizable. Since M-110 gives at least five odd primes in the full squarefree support, exactly four atom primes force at least one additional singleton-support prime; no singleton conclusion follows when there are at least five atom primes. Literature found the edge-factor input in yachi's Lean source but no direct six-atom corollary. Full proof and scope: SIX_ATOM_ODD_PRIME_BUDGET_CROSS_THEOREM_2026-12-11.md.
