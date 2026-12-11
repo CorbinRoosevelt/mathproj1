@@ -16,8 +16,8 @@
     {
       "id": "M-145",
       "statement": "Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, the four pairwise-coprime integers gcd(q_X,r_+), gcd(q_X,r_-) for X=B,C multiply atomwise to Delta_X and jointly to Delta_B Delta_C. This common E1-root overlap is recovered independently by the normalized face-area row F_BC and matching-area row M_A in the 9x9 area/hypotenuse gcd array; the body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.",
-      "status": "conditional",
-      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal that also satisfies the master-tuple E1 square condition.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; the perfect-cuboid square condition supplies the two coprime Brahmagupta roots. No assumption that Conjecture E1 is true.",
       "evidence": "Complete hand proof by composition of M-141 and corrected M-144; no new computation is required. The existing M-144 audit script was independently replayed on all 1,260 matching-support valuation profiles and already uses the corrected h_C column formula.",
       "depends_on": [
         "M-44",
@@ -31,7 +31,7 @@
         "nine_triangle_cross_gcd_row_column_audit.py"
       ],
       "gaps": [
-        "Conditional on E1; does not prove E1 or cuboid nonexistence.",
+        "This is a necessary condition for a hypothetical cuboid; it does not prove Conjecture E1 or cuboid nonexistence.",
         "Novelty is candidate-new relative to targeted inspection of Peschmann (arXiv:2604.28072 and 2605.00573), Dragan (2014), Plick (2017), and AMRAL 2026; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
       ]
     },
