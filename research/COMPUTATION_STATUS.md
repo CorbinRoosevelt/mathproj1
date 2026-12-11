@@ -97,3 +97,12 @@ Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regress
 ## Valuation-leader star regression
 
 - `valuation_leader_star_audit.py` — finite regression of the normalized-leg valuation formulas for every support-size-one or support-size-two valuation vector with odd total valuation and coordinates in [0,8]. The session's independent exhaustive run checked 208 vectors. This is a consistency check only; the universal valuation-leader star theorem is proved by the symbolic six-leg/minimum calculation in `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
+
+
+## M-94 matrix audit (2026-12-10)
+
+The exact GF(2) matrices for \(T=HO\) and \(\Phi=H\Pi\) were independently executed in the analysis session. Checks passed for the matrix products, ranks \((2,3,2,3,2)\) of \((H,O,T,\Pi,\Phi)\), the common kernel of \(H\), all six one-hot fifth-factor outputs, and all 64 six-edge input vectors. The committed script is \`physical_genus_five_opposite_edge_intertwining_audit.py\`. This is a finite linear-algebra verification of M-94, not a valuation theorem or cuboid obstruction.
+
+## M-95 Gaussian twist / atom audit (2026-12-10)
+
+The committed \`legacy_gaussian_twist_atom_crosswalk_audit.py\` routine was independently reproduced in the analysis session. With Euclid parameters \(m,n\le12\), it checked 1,702 compatible pairs of primitive Pythagorean triangles sharing the same \(G\), with \(\gcd(q_A,e)=1\): 851 cases in each parity orientation. The exact Gaussian-square identity passed in every case. This is a bounded consistency audit of the two-triangle algebra, not a search for perfect cuboids and not the proof of M-95; the universal proof is the hand derivation in the linked note.
