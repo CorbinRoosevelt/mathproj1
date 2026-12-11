@@ -1,3 +1,17 @@
+## Cross-theorem audit — eighteen-object product and area/hypotenuse ratio are the same character
+
+**Question.** Are M-172's eighteen-object product and the earlier nine-area/nine-hypotenuse ratio genuinely different squareclass invariants?
+
+**Answer.** No. With \(\Pi_A,\Pi_H\) the two nine-object products, the product and ratio differ by \(\Pi_H^2\), so
+\[
+[\Pi_A\Pi_H]=[\Pi_A/\Pi_H].
+\]
+M-116/M-139/M-142 evaluate both as \([2P]\), where \(P=uveq_Aq_Bq_C\) and \(EFG=PZ\). Thus the M-172 aggregate squareclass and the prior ratio crosswalk are the same global character. At odd \(p\mid N_{\rm odd}\), M-172's minimum-endpoint parity is the atom parity in \(P\); M-173's quotient parity is the complementary maximum-endpoint parity because the two endpoint valuations sum to an odd number. These are dual readouts, not independent bits.
+
+**Proof/evidence.** Exact algebraic identity; no computation or external theorem needed. Targeted literature searches found adjacent cuboid constraints (Leech 1981, Roberts 2010, Plick 2017) but no exact nine-object product formula. No novelty claim is made for the tautological squareclass equivalence; no E1 or nonexistence consequence.
+
+Primary note: [Eighteen-product / area-ratio redundancy audit](../EIGHTEEN_PRODUCT_AREA_RATIO_SQUARECLASS_REDUNDANCY_AUDIT_2026-12-11.md).
+
 ## M-173 — six-leg / eighteen-triangle valuation-leader quotient
 
 **Question.** Does the quotient of the six normalized matching-leg product by the eighteen primitive triangle area/hypotenuse product recover the valuation leader from the early weighted-star theorem?
