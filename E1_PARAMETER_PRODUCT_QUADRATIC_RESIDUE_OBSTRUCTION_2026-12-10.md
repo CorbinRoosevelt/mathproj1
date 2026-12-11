@@ -1,7 +1,7 @@
 # E1 parameter-product quadratic-residue obstruction
 
 **Date:** 2026-12-10  
-**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The simple universal obstruction via (N) modulo (M) is **false**. A separate fixed-prime screen on the normalized factors survives the bounded tests below, but remains unproved. No perfect-cuboid nonexistence result is claimed.
+**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The simple universal obstruction via (N) modulo (M) is **false**. A five-prime screen was disproved at parameter bound 300. A larger nine-prime screen survives the exact bounded tests through parameter bound 500, but remains unproved. No perfect-cuboid nonexistence result is claimed.
 
 ## 1. The parameter-product form
 
@@ -111,42 +111,69 @@ are both nonsquares. Thus even complete success of the local square-residue test
 
 The companion script e1_parameter_product_quadratic_residue_audit.py reproduces the bounded enumeration using exact integer arithmetic and trial-division factorization.
 
-## 4. A stronger fixed-prime screen: an empirical candidate
+## 4. Fixed-prime screens: the five-prime candidate fails, a larger screen survives bounded tests
 
-There is a second, more promising pattern. For each Master-Hit, inspect the two exact normalized factors
+For each Master-Hit, inspect
 \[
 R_0=(W_1W_2+V_1V_2)/H,\qquad
 L_0=(W_1W_2-V_1V_2)/H.
 \]
-If E1 holds, both are integer squares. Therefore either one being a quadratic nonresidue modulo any prime is an immediate obstruction.
+If E1 holds, both are integer squares. A nonzero quadratic nonresidue for either factor modulo any prime is therefore an immediate obstruction.
 
-In the exact bounded census, the five primes
+### 4.1 The original five-prime candidate is false
+
+The proposed set \(\{3,5,7,11,17\}\) covered every Master-Hit through parameter bound 250, but fails at bound 300. For
 \[
-\mathcal P=\{3,5,7,11,17\}
+(a,b,m,n)=(139,32,296,65),
 \]
-have the following covering property:
+the exact values are
+\[
+H=65,\quad R_0=34\,012\,665,\quad L_0=23\,479\,801.
+\]
+Their residues modulo the five primes are
+\[
+\begin{array}{c|cc}
+p&R_0\bmod p&L_0\bmod p\\\hline
+3&0&1\\
+5&0&1\\
+7&1&2\\
+11&5&4\\
+17&0&13
+\end{array}
+\]
+and every displayed residue is a square (zero is allowed). Both integers are nonsquares. The second survivor is
+\[
+(a,b,m,n)=(87,16,308,95),\quad
+H=5,\quad R_0=195\,170\,221,\quad L_0=130\,002\,349,
+\]
+which also passes all five tests while both factors are nonsquares. Thus the five-prime candidate lemma is disproved.
 
-| Parameter bound | Master-Hits | Hits blocked by at least one \(p\in\mathcal P\) | Survivors |
+### 4.2 A nine-prime empirical screen
+
+Expanding the fixed set to the first nine odd primes,
+\[
+\mathcal P_9=\{3,5,7,11,13,17,19,23,29\},
+\]
+gives the following exact bounded census:
+
+| Parameter bound | Master-Hits | Blocked by at least one prime in \(\mathcal P_9\) | Survivors |
 |---:|---:|---:|---:|
 | 100 | 270 | 270 | 0 |
 | 250 | 894 | 894 | 0 |
+| 300 | 1,104 | 1,104 | 0 |
+| 350 | 1,320 | 1,320 | 0 |
+| 400 | 1,522 | 1,522 | 0 |
+| 500 | 2,026 | 2,026 | 0 |
 
-Here “blocked” means that for at least one \(p\in\mathcal P\), either \(R_0\) or \(L_0\) is a nonzero quadratic nonresidue modulo \(p\). The per-prime block counts, which overlap, were:
+Here a hit is “blocked” if \(R_0\) or \(L_0\) is a nonzero quadratic nonresidue modulo at least one prime in \(\mathcal P_9\). The screen is not a proof of a universal statement. It is simply the next surviving finite pattern after the five-prime version was falsified.
 
-| Bound | \(p=3\) | \(p=5\) | \(p=7\) | \(p=11\) | \(p=17\) |
-|---:|---:|---:|---:|---:|---:|
-| 100 | 164 | 212 | 164 | 182 | 184 |
-| 250 | 538 | 660 | 536 | 610 | 590 |
+The optimized exact audit is e1_fixed_prime_screen.cpp (compile with c++ -O3 -std=c++17 e1_fixed_prime_screen.cpp -o e1_fixed_prime_screen; run, for example, ./e1_fixed_prime_screen 500). It checks the master-square condition with 128-bit integer arithmetic and reports every hit not blocked by the nine primes. The Python companion e1_parameter_product_quadratic_residue_audit.py --bound 100 checks the same screen at smaller bounds while also reporting the N mod M necessary conditions.
 
-This suggests the much stronger candidate lemma
+**Why this is not yet a lemma.** A local congruence argument cannot establish this finite-prime screen: modulo any odd prime p, the residue tuple
 \[
-\boxed{\text{For every Master-Hit, some }p\in\{3,5,7,11,17\}
-\text{ makes }R_0\text{ or }L_0\text{ a quadratic nonresidue.}}
-\tag{3}
+(a,b,m,n)\equiv(0,1,0,1)\pmod p
 \]
-If proved, (3) would rule out E1 directly. The companion audit script now tests this screen as well.
-
-**Important limitation.** This is only a bounded pattern, not a theorem. It is not a simple obstruction at any one of these primes: each prime separately admits local residue classes in which the master norm, \(R_0\), and \(L_0\) are all squares. For example, modulo \(3\), \((a,b,m,n)\equiv(0,1,0,1)\) gives master norm \(0\) and \(R_0=L_0=1\); modulo \(5\), \((0,1,1,2)\) gives master norm \(1\) and \(R_0=L_0=0\). The covering pattern therefore appears to use the global integral Master-Hit condition, not a one-prime congruence obstruction. No proof of (3), or a proof that it persists beyond the tested bounds, has been found.
+has H a p-unit, master norm 0, and \(R_0\equiv L_0\equiv1\pmod p\). The challenge is the exact integral Master-Hit equation, not the individual modular residue conditions. Moreover, any fixed finite-prime screen is vulnerable to new integral Master-Hits outside the tested range. No proof of the nine-prime statement or its persistence has been found.
 
 ## 5. What this says about the missing lemma
 
