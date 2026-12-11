@@ -96,3 +96,8 @@ Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audi
 - [M-114 bounded audit](four_star_product_valuation_audit.py) — checks all 800 admissible singleton/two-vertex local valuation states through endpoint valuation 16. This is a regression audit, not a cuboid search.
 
 - [M-115 five-prime common-core constraint](FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md) — conditional on M-110's external inputs, at least five distinct odd primes divide all four vertex-star products simultaneously.
+
+
+## Literature map for research methods
+
+See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md) for a repository-wide prior-art map of the methods and reusable tools developed here, including Gaussian Pythagorean groups, F2 atom decoders, Kummer/torsion methods, genus-three/genus-five curves, polynomial reductions, finite-fiber arithmetic geometry, search algorithms and Lean formalization. The source registry records which primary texts were read versus only inspected at abstract/metadata level.
