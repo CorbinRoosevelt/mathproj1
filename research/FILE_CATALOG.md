@@ -1,3 +1,6 @@
+## Six-atom odd-prime budget from edge factor counts
+- [Cross-theorem audit](../SIX_ATOM_ODD_PRIME_BUDGET_CROSS_THEOREM_2026-12-11.md) — pulls M-80's edge prime-factor lower bounds back through M-75's six pairwise-coprime atoms, proving at least four distinct odd primes occur in the atom system; if exactly four occur, M-110 forces a singleton-support prime outside the atoms. Incidence-level sharpness only; no cuboid construction or exclusion.
+
 ## Six-leg / nine-hypotenuse support intersection (M-163)
 - [M-163 theorem](../SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md) — the common support of the physical squarefree class and the nine primitive hypotenuses is exactly (operatorname{rad}(D)), while every odd support prime occurs in the six normalized matching legs. Derived from M-107/M-116/M-119/M-139.
 
