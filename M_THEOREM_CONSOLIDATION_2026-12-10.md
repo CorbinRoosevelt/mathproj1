@@ -252,3 +252,13 @@ The product is \([c_1c_2c_3]=[2^\epsilon XYZ]\), so after the known 2-adic corre
 
 
 The matrix \(H\) is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwise-product quotient \((X,Y,Z)\mapsto(XY,YZ,XZ)\), including its diagonal common-twist kernel. The common K3 interface is therefore the same operator as the opposite-edge squareclass quotient.
+
+
+## Component crosslink M-100 (2026-12-10)
+
+The quarter-character square/twice-square rules combine with M-97 to give
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),\qquad
+[W_AW_BW_C]=[2].
+\]
+The 2-adic branch cancels, leaving a fixed factor 2 in the middle coordinate. After removing it, the triple is exactly the M-20 \(K_3\) pairwise-product map; the total twist product fixes the common-twist ambiguity. See LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md.
