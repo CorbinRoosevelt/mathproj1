@@ -71,8 +71,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "0cc8a5a9186d50a02f2f58f13cb031d461dcc65b",
-      "size_bytes": 53302,
+      "blob_sha": "50e151eceb07d762d6454359c34b38d904551bf7",
+      "size_bytes": 53645,
       "category": "knowledge_base"
     },
     {
@@ -869,8 +869,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "02e935c83474508531f2eb25f0439cc4c6eb0a4a",
-      "size_bytes": 9716,
+      "blob_sha": "2688fe120330f1b7276173b61ec579b112d9e7ac",
+      "size_bytes": 9951,
       "category": "documentation"
     },
     {
@@ -2189,8 +2189,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "9ddfacce1331e0f8fd39e515a72e8726521d7494",
-      "size_bytes": 75222,
+      "blob_sha": "3861361a53eb21201caea9e6ec82092638d75c8c",
+      "size_bytes": 76246,
       "category": "knowledge_base"
     },
     {
@@ -2207,20 +2207,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "d2cad7f8dfcf49fb6af5912bddf14971efa4eb38",
-      "size_bytes": 69837,
+      "blob_sha": "ef09775e60cdd4d9040318d1131a791d6fc8a047",
+      "size_bytes": 70132,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d7b652cef03de015c09c5ece4178626805c73a18",
-      "size_bytes": 106373,
+      "blob_sha": "3128779c1aa6e57e73a667a4661ec9ce15a2f40e",
+      "size_bytes": 107079,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "b892f8b97e41e6b18c872e3dfc4daaf2458d3ba5",
-      "size_bytes": 144720,
+      "blob_sha": "948aaad845394e63ec78602e82a751d3d2f08fbb",
+      "size_bytes": 146443,
       "category": "knowledge_base"
     },
     {
