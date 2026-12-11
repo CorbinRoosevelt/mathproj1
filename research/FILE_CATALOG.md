@@ -1,3 +1,6 @@
+## Singular matching/face core to physical diagonal-atom residues
+- [M-137 singular matching/face core diagonal-atom mod-8 theorem](../SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md) — translates the singular residual-coordinate classification into exact mod-8 classes for q_A,q_B,q_C, determined by which even edge has valuation 2.
+
 ## Two-adic determinant-energy refinement
 - [M-136 two-adic strengthening of the all-odd T-branch determinant-energy bound](../TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md) — raises the M-132 constants on the δ₂≥3 nonsingular matching/face subbranch to 30,720 and 706,560.
 
