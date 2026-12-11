@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c744ab23b3946a0d9cb64c5ead8527ea66018a29",
+  "snapshot_commit": "0599c2d425c6ea9477d873fc0b1bc8c513596fc1",
   "count": 492,
   "entries": [
     {
@@ -473,8 +473,8 @@
     },
     {
       "path": "COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md",
-      "blob_sha": "ab7df976cf840919987cd9141c04878781a30f42",
-      "size_bytes": 7575,
+      "blob_sha": "ba03eb1ff5f70a7b700a0d32aa887734e4449a17",
+      "size_bytes": 7780,
       "category": "research_note"
     },
     {
