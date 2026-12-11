@@ -9,7 +9,7 @@ Under the E1 square condition, the signed Gaussian gcd channels then place q_A^{
 q_A=q_A^{++}q_A^{+-}q_A^{-+},\qquad
 q_A^{++}\mid r_-,\qquad q_A^{+-}q_A^{-+}\mid r_+.
 \]
-Because the roots are coprime, gcd(q_A,r_-)=h_{1,z} and gcd(q_A,r_+)=q_A^{+-}q_A^{-+}. Combining this with M-141 gives the full three-atom overlap gcd(Q,r_+r_-)=q_A Delta_B Delta_C. Also z_{++}=q_A^{++}r_{++}^2. This is a three-way exact prime-power bridge between product-only support, the physical q_A atom, and E1 Gaussian root allocation. Hand proof by the complete local valuation split; the companion audit passed 6,420 exact profiles. Candidate-new relative to the inspected Peschmann/Kantharr corpus only. It is confined to the product-only branch and does not prove E1 or cuboid nonexistence. Full proof: [M-147](../PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+Because the roots are coprime, gcd(q_A,r_-)=h_{1,z} and gcd(q_A,r_+)=q_A^{+-}q_A^{-+}. Combining this with M-141 gives the full three-atom overlap gcd(Q,r_+r_-)=q_A Delta_B Delta_C and exact root-by-root factorizations of gcd(Q,r_+) and gcd(Q,r_-). Also z_{++}=q_A^{++}r_{++}^2. This is a three-way exact prime-power bridge between product-only support, the physical q_A atom, and E1 Gaussian root allocation. Hand proof by the complete local valuation split; the companion audit passed 6,420 exact profiles. Candidate-new relative to the inspected Peschmann/Kantharr corpus only. It is confined to the product-only branch and does not prove E1 or cuboid nonexistence. Full proof: [M-147](../PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
 
 ## M-claim verification audit (2026-12-11)
 
