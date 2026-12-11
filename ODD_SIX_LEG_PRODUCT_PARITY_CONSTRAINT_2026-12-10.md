@@ -1,7 +1,7 @@
 # Odd total valuation of the six matching-triangle legs
 
 **Date:** 2026-12-10  
-**Claim:** M-92  
+**Claim:** M-107  
 **Status:** exact global necessary condition for every hypothetical primitive perfect cuboid with integral body diagonal. It is a scalar consequence of the branch-independent weighted valuation-leader star theorem (M-83), but is not merely its binary support statement. It gives a parity constraint on the *total multiplicity* of every prime dividing the odd squarefree area class.
 
 ## 1. Definitions
