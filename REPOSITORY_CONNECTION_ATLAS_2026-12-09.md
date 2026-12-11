@@ -662,3 +662,14 @@ M-97's full twist dictionary and the three derived-triangle quarter-character ru
 The branch-dependent 2-adic factors cancel, leaving a fixed factor 2 in the middle coordinate; the product is always \([2]\). Removing that middle factor recovers the same M-20 \(K_3\) pairwise-product operator. This is a new exact coordinate synthesis, not an obstruction.
 
 See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md), [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), and the [derived-triangle quarter-character crosswalk](DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md).
+
+
+## 18. Main-branch update: legacy Gaussian and modular \(X(8)\) parameters coincide (M-101)
+
+The exact cuboid identity
+\[
+\frac{B+iC}{D-A}=\frac{A+D}{B-iC}
+\]
+shows that the legacy Gaussian parameter is precisely the modular \(X(8)\) parameter \(\xi\). Their twist classes satisfy \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). In the modular chart, M-100's quarter-character triple is \((d_2d_3,d_1d_3,2d_1d_2)\). This is a squareclass-level bridge, not an equivalence of the covering curves.
+
+See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md), [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md), and [the X(8) literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md).
