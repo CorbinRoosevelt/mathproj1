@@ -1,3 +1,11 @@
+## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
+
+For every hypothetical primitive positive perfect cuboid, let A_1,...,A_9 be the nine primitive face/body/matching triangle areas and H_1,...,H_9 their hypotenuses. With Q=q_A q_B q_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X), the exact 81-term cross-energy is
+[
+prod_{i,j=1}^9 gcd(A_i,H_j)=D^9Omega^9Delta^4 Z^3R^4.
+]
+Moreover gcd(Omega,Delta)=gcd(Omega Delta,ZR)=1. The proof classifies singleton-D, diagonal-atom, and matching-square-root prime supports; the two diagonal orientations contribute the distinct exponents 9 and 4, while a Z-prime contributes 3v_p(Z)+4v_p(R). This is a complete hand proof. The targeted literature check inspected Dragan (2014), Plick (2017), and AMRAL's FTR–AREA R01 and PC–GSC line; no exact 81-gcd identity was located. Candidate-new relative to the inspected corpus only, not an absolute priority claim. This is a structural necessary identity, not an E1 proof or cuboid exclusion. **The universal E1 obstruction remains the sole primary research priority.** Full proof: [M-143](../NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md).
+
 ## M-142 — nine-triangle area content and reduced-product theorem
 
 For a hypothetical primitive positive perfect cuboid, let \(\mathcal A_1,\ldots,\mathcal A_9\) be the areas of the three primitive face, three primitive body-diagonal, and three primitive matching-derived Pythagorean triangles. With
