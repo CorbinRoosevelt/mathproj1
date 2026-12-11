@@ -692,3 +692,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Information-content and independence audit
 - [M-104 independence audit and next arithmetic target](../INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md) — separates coordinate redundancies from complementary arithmetic restrictions and identifies the valuation/sign-level bottleneck.
+
+
+## Exact E1/physical atom identification
+- [M-105 E1 cross-gcds equal physical K4 atoms](../E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md) — proves exact integer equality of the three E1 cross-gcds and body-diagonal K4 atoms.
