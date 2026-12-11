@@ -537,3 +537,16 @@ The common atom is therefore \(e\) alone. At \(p=5\), M-75 says exactly one atom
 \epsilon=\mathbf1_{v_2(B)<v_2(C)}.
 \]
 This is the common squareclass input layer linking the legacy \(Q(i)\)-twist package to the physical K4 opposite-edge quotient. Applying the existing \(K_A=XY,K_B=YZ,K_C=XZ\) map gives the derived-triangle character formulas in M-97. No edge is added from this coordinate dictionary to the genus-17 Selmer set or the genus-five full-five descent: those covering constructions remain distinct.
+
+
+## M-98: B-star transversal of the legacy twist matchings
+
+\[
+\begin{array}{c|c|c}
+\text{legacy twist}&\text{physical opposite pair}&\text{B-star representative}\\
+c_1&(e,q_A)&e\\
+c_2&(v,q_C)&v\\
+c_3&(u,q_B)&q_B
+\end{array}
+\]
+The M-92 weighted-sum support window is \(\{v,e,q_B\}\), so each legacy twist pair meets it in exactly one atom. This is the graph-theoretic reason the B-star is the natural shared support locus for the three twist coordinates.
