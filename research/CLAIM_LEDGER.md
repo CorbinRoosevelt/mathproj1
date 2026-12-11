@@ -518,3 +518,8 @@ follows from \((D-A)(D+A)=B^2+C^2\). Thus the legacy parameter \(s\) is exactly 
 =(2^{1+\epsilon}Z,X,Y).
 \]
 This identifies the three modular twist squareclasses with the three physical opposite-edge matchings, not just with an analogous pattern. It does not identify the covering curves or Selmer groups. See [M-101](../LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
+
+
+## M-102 — exceptional-prime support in modular \(X(8)\) coordinates
+
+M-101 gives modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(d_3\sim\{v,q_C\}\). If \(5\) divides a fifth-factor weighted sum, M-92 forces \(5\mid B\), and M-75 places the unique 5-atom in \(\{e,q_B,v\}\). It therefore selects \(d_1,d_2,d_3\), respectively; M-100 then gives the two-of-three \(W\)-support table. At 3, a common weighted-sum/twist divisor can only occur through \(d_1/e\) or \(d_3/v\); \(d_2/u\) is excluded. See [M-102](../LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
