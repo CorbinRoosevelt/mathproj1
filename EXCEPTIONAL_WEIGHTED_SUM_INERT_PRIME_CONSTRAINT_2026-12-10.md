@@ -125,3 +125,5 @@ This is not a claim that the prime divides \(N=\operatorname{sf}(ABCD/2)\), nor 
 - \`FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md\` — the fifth-factor affine Kummer relation and common-twist kernel.
 - \`LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md\` — prior-art context for Gaussian/Pythagorean prime channels.
 - \`exceptional_weighted_sum_inert_prime_audit.py\` — exact bounded regression of the primitive-triple residue and valuation-parity assertions.
+
+- `THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md` — M-97 multiplies all three facewise parity identities into the Vandermonde/2-adic global parity law.
