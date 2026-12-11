@@ -106,7 +106,11 @@ The M-39/M-40 identities state
 s^2=t^2+(U_1U_2)^2,\quad
 \gcd(s,U_1U_2)=\gcd(t,U_1U_2)=h.
 \]
-They imply \(\gcd(s,t)=h\) as well: \(h\) divides all three entries, while any common divisor of \(s,t\) divides \(U_1U_2\) by the difference-of-squares identity and hence divides \(\gcd(s,U_1U_2)=h\). Dividing by \(h\) therefore gives a primitive Pythagorean triple, so the standard Euclid parametrization gives (1).
+They imply \(\gcd(s,t)=h\) as well. Certainly \(h\) divides both \(s\) and \(t\). Conversely, for each prime \(q\), if \(e=\min\{v_q(s),v_q(t)\}\), then
+\[
+2e\le v_q(s^2-t^2)=2v_q(U_1U_2).
+\]
+Thus \(e\le v_q(U_1U_2)\), so prime by prime \(\gcd(s,t)\mid U_1U_2\). It follows that \(\gcd(s,t)\mid\gcd(s,U_1U_2)=h\), proving equality. Dividing by \(h\) therefore gives a primitive Pythagorean triple, so the standard Euclid parametrization gives (1).
 
 Because \(p\nmid hU_1\) and \(v_p(U_2)=u\),
 \[
