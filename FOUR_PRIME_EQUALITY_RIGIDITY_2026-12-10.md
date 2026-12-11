@@ -1,8 +1,8 @@
 # Four-prime equality rigidity for a hypothetical perfect cuboid
 
 **Date:** 2026-12-10  
-**Claim:** M-94  
-**Status:** conditional global necessary condition. The implication is a hand proof from M-80 (the externally source-inspected edge-prime theorem), primitive gcd-atom support, and the integral cuboid equation. It is not a nonexistence theorem and does not improve M-93's unconditional-in-scope lower bound without its imported hypothesis.
+**Claim:** M-109  
+**Status:** conditional global necessary condition. The implication is a hand proof from M-80 (the externally source-inspected edge-prime theorem), primitive gcd-atom support, and the integral cuboid equation. It is not a nonexistence theorem and does not improve M-108's unconditional-in-scope lower bound without its imported hypothesis.
 
 ## 1. Main statement
 
@@ -11,7 +11,7 @@ Let (A,B,C) be the three edges of a hypothetical primitive perfect cuboid, with 
 N_{m odd}=\operatorname{oddpart}(\operatorname{sf}(ABCD/2)).
 ]
 
-Assume M-80: (A) has at least three distinct odd prime divisors and each of (B,C) has at least two. Then M-93 gives (\omega(N_{\rm odd})\ge4). M-94 sharpens the equality case:
+Assume M-80: (A) has at least three distinct odd prime divisors and each of (B,C) has at least two. Then M-108 gives (\omega(N_{\rm odd})\ge4). M-109 sharpens the equality case:
 
 **Four-prime rigidity theorem.** If
 [
@@ -34,7 +34,7 @@ then all of the following hold.
 ]
 Here a repeated pair means two distinct primes with the same two-edge support. These are the complete equality patterns, not merely examples.
 
-Equivalently, the four-prime case forces the space diagonal to be a pure power of a single prime, and that prime must be carried by one and only one of the three diagonal gcd atoms. This is a substantial rigidity statement: the abstract four-prime incidence sharpness witness in M-93 cannot be realized with a vertex-singleton prime alone; the singleton among (A,B,C) must be the diagonal-spoke prime that accounts for every prime divisor of (D).
+Equivalently, the four-prime case forces the space diagonal to be a pure power of a single prime, and that prime must be carried by one and only one of the three diagonal gcd atoms. This is a substantial rigidity statement: the abstract four-prime incidence sharpness witness in M-108 cannot be realized with a vertex-singleton prime alone; the singleton among (A,B,C) must be the diagonal-spoke prime that accounts for every prime divisor of (D).
 
 ## 2. Proof
 
@@ -78,16 +78,16 @@ In each line, “one/two distinct prime divisors” means exactly that many dist
 
 ## 4. Crosslink to the weighted-star and matching-triangle constraints
 
-M-83/M-92 apply prime by prime to all four primes in this equality case. The three ordinary-pair primes have support on an ordinary edge of the physical (K_4); the diagonal prime (p_D) has support on the single diagonal atom (q_X). The weighted-star decoder therefore gives three occupied normalized-leg coordinates for each of these four primes, with the sum/gap profile identifying its supporting atom and leader.
+M-83/M-107 apply prime by prime to all four primes in this equality case. The three ordinary-pair primes have support on an ordinary edge of the physical (K_4); the diagonal prime (p_D) has support on the single diagonal atom (q_X). The weighted-star decoder therefore gives three occupied normalized-leg coordinates for each of these four primes, with the sum/gap profile identifying its supporting atom and leader.
 
-M-94 adds information not contained in M-92's scalar product parity: it restricts the *global prime support architecture* when the lower bound is attained. It also gives a sharp next target: prove that the three atom configurations in §3 are incompatible with the simultaneous E1 square split, the six-Gaussian shared-side equations, or the genus-five local image. No such incompatibility is claimed here.
+M-109 adds information not contained in M-107's scalar product parity: it restricts the *global prime support architecture* when the lower bound is attained. It also gives a sharp next target: prove that the three atom configurations in §3 are incompatible with the simultaneous E1 square split, the six-Gaussian shared-side equations, or the genus-five local image. No such incompatibility is claimed here.
 
 The (p_D\equiv1\pmod4) conclusion is consistent with the existing Gaussian split-prime framework and with the diagonal-atom support restrictions; it does not determine a Gaussian orientation sign or a Kummer half-angle sign.
 
 ## 5. Scope and limitations
 
 - Conditional on M-80's externally formalized edge-prime lower bounds. The external Lean project was source-inspected but not rebuilt here.
-- Applies only to the equality case (\omega(N_{\rm odd})=4); M-93 already gives the conditional lower bound (\omega(N_{\rm odd})\ge4).
+- Applies only to the equality case (\omega(N_{\rm odd})=4); M-108 already gives the conditional lower bound (\omega(N_{\rm odd})\ge4).
 - Does not prove that any of the three patterns is realized by a cuboid.
 - Does not prove (\omega(N_{\rm odd})\ge5); the four-prime case is reduced to the rigid prime-power-diagonal configurations above.
 - Does not contradict the cuboid equations, E1, or the genus-five Kummer conditions.
@@ -100,14 +100,14 @@ Run `four_prime_equality_rigidity_audit.py`. It enumerates every ordered assignm
 
 ## Crosslinks
 
-- `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-93 lower bound and incidence-count sharpness.
+- `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-108 lower bound and incidence-count sharpness.
 - `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` and `WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md` — M-83 prime-local star and weighted atom decoder.
-- `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` and `ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md` — M-83/M-92 global normalized-leg consequences.
+- `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` and `ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md` — M-83/M-107 global normalized-leg consequences.
 - `CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md` — six pairwise-coprime physical gcd atoms.
 - `THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md` and `COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md` — matching triangles and Gaussian shared-side constraints.
 - `BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md` — E1 square split to test against the three rigid atom cases.
 
 
-## Corollary via Korec (M-95)
+## Corollary via Korec (M-110)
 
-The prime-power diagonal forced by the equality case is impossible by Korec 1992, Theorem 5.1. Consequently M-94's three formal equality patterns are all eliminated for a perfect cuboid, once M-80 is assumed; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md for the resulting conditional lower bound omega(N_odd)>=5.
+The prime-power diagonal forced by the equality case is impossible by Korec 1992, Theorem 5.1. Consequently M-109's three formal equality patterns are all eliminated for a perfect cuboid, once M-80 is assumed; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md for the resulting conditional lower bound omega(N_odd)>=5.
