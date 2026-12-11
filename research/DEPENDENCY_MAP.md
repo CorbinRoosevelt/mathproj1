@@ -1,3 +1,11 @@
+## Cross-theorem: M-75 / M-80 / M-110 six-atom odd-prime budget
+
+Let A be the odd edge and B,C the even edges. M-75 gives pairwise-coprime atoms with A divisible by u v q_A, B by v e q_B, and C by u e q_C. M-80 gives odd-prime counts at least 3,2,2 on A,B,C. Adding the three incidence inequalities yields
+\[
+2\omega_o(uve)+\omega_o(q_Aq_Bq_C)\ge7,
+\]
+so the six atoms contain at least four distinct odd primes. The bound is sharp for the incidence inequalities, not known to be attained by a cuboid. Since M-110 gives \(\omega(N_{\rm odd})\ge5\), the boundary case of exactly four atom primes forces at least one N-odd prime outside all six atoms; M-75's support dichotomy makes it a singleton-support prime. This does not force a singleton when the atom support has at least five primes. Full proof and literature boundary: SIX_ATOM_ODD_PRIME_BUDGET_CROSS_THEOREM_2026-12-11.md.
+
 ## M-166: atom-to-sum Kummer map no-go
 
 M-27/M-29 define the six sum-form squareclasses and the rank-five four-quotient Kummer observation map. M-28's local table shows that a singleton-B prime has zero parity in all six physical gcd atoms, but the exceptional E+G sum parity is the unresolved bit eta_B. Therefore no uniform primewise F2-linear map from atom parity to sum parity can cover the full local table if eta_B=1 is admitted. The other nonzero rows also require endpoint-minimum valuation parity. This rules out an atom-only linear decoder at the level of the local data, not every possible global arithmetic correspondence; global realizability of eta_B=1 is not established. Full note: ATOM_TO_SUM_KUMMER_MAP_NO_GO_2026-12-11.md.
