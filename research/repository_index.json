@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d9c0fd406c1104519ba56474e0f690bb429e8030",
-  "count": 524,
+  "snapshot_commit": "30d9523f32460f6375dc13936567587cd51572e8",
+  "count": 526,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -916,6 +916,12 @@
       "category": "research_note"
     },
     {
+      "path": "PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md",
+      "blob_sha": "f7c0bc105f2bda664c89415573600ac2383690d1",
+      "size_bytes": 9327,
+      "category": "research_note"
+    },
+    {
       "path": "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
       "blob_sha": "ab453a76ea64ed311d041b7be66e5a772ab8495e",
       "size_bytes": 8273,
@@ -1073,8 +1079,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c9e3db485a54fc5122895c53b4deebf9694531cf",
-      "size_bytes": 23544,
+      "blob_sha": "ac28a27f07e86f735279244e39ebc3aa417a4f49",
+      "size_bytes": 24174,
       "category": "documentation"
     },
     {
@@ -2398,6 +2404,12 @@
       "category": "computational_script"
     },
     {
+      "path": "m150_product_only_triple_incidence_audit.py",
+      "blob_sha": "e03bc9d359350fed6bb15bd84b53503b603071af",
+      "size_bytes": 2832,
+      "category": "computational_script"
+    },
+    {
       "path": "master_e1_nested_gaussian_square_audit.py",
       "blob_sha": "4675c7ecdca08ce9f93d469a0c973907bd32ff3b",
       "size_bytes": 3063,
@@ -2513,32 +2525,32 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "817da7dae041a3c1f54600c09d793d950c9e8dd0",
-      "size_bytes": 116483,
+      "blob_sha": "c8032ef4162a14264e87b1662a691f775e2e2710",
+      "size_bytes": 118181,
       "category": "knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "e268fbb03d9588b88f1cff1cb4e1a46de4a3480b",
-      "size_bytes": 18000,
+      "blob_sha": "1b6af126ab858a9b1140656d9229e952c4905cf2",
+      "size_bytes": 18590,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "3353d126392b4783bf01c3b516e384bb6417883f",
-      "size_bytes": 84467,
+      "blob_sha": "6501be63fde4cafe726c1d977dab534afd893343",
+      "size_bytes": 85316,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ede6a736f5ba365198d709040f3d86a2687684f4",
-      "size_bytes": 86361,
+      "blob_sha": "b68bd0501c2b5fe9ab7bc89a40a696fbafc918b9",
+      "size_bytes": 86863,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "59a019f611c06a2682f1cd66f4c9743d75d00e5a",
-      "size_bytes": 150998,
+      "blob_sha": "7b3041ca7ea7ec709c2a263006ce6e7227a5c624",
+      "size_bytes": 151880,
       "category": "knowledge_base"
     },
     {
@@ -2549,7 +2561,7 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "0ed641ee66b004f6d9643862756783119c118a03",
+      "blob_sha": "90d371f669f0385b26495f0a35df5b567d1f16e7",
       "size_bytes": 104573,
       "category": "structured_data"
     },
