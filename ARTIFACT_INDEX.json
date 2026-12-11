@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 235,
+  "count": 236,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -292,6 +292,13 @@
       "description": "M-110: conditional five-prime lower bound using Korec 1992 Theorem 5.1."
     },
     {
+      "path": "FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "f43848b57208a590ab5be380dce36192f2f7dad6",
+      "size_bytes": 5314,
+      "kind": "research_note",
+      "description": "M-115 conditional composition of M-110 and M-114: at least five odd primes divide all four vertex-star products."
+    },
+    {
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
@@ -317,6 +324,20 @@
       "size_bytes": 1946,
       "kind": "verification_script",
       "description": "Exhaustive abstract support-pattern regression for M-109; no cuboid realization is tested."
+    },
+    {
+      "path": "four_star_product_valuation_audit.py",
+      "blob_sha": "546a703bbdcba8ded0e6f0b12679cc6cf760dc8f",
+      "size_bytes": 3242,
+      "kind": "verification_script",
+      "description": "Bounded exact regression of M-114 across 800 admissible local valuation states through endpoint valuation 16."
+    },
+    {
+      "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "ab6f8036692dac851bd3a9094197d556f43c002c",
+      "size_bytes": 8126,
+      "kind": "research_note",
+      "description": "M-114 exact four-star product valuation profile and inverse decoder for every odd prime of N_odd."
     },
     {
       "path": "full_physical_atom_e1_support_audit.py",
@@ -411,6 +432,13 @@
       "size_bytes": 7935,
       "kind": "literature_synthesis",
       "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
+    },
+    {
+      "path": "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md",
+      "blob_sha": "d24af8ecd6f0c440ad8895b3ff97d25f02e35dba",
+      "size_bytes": 12208,
+      "kind": "research_note",
+      "description": "Primary-source prior-art comparison of global perfect-cuboid constraints M-75, M-80, M-83, and M-106–M-115."
     },
     {
       "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
@@ -1460,27 +1488,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "ab6f8036692dac851bd3a9094197d556f43c002c",
-      "size_bytes": 8126,
-      "kind": "research_note",
-      "description": "M-114 exact four-star product valuation profile and inverse decoder for every odd prime of N_odd."
-    },
-    {
-      "path": "four_star_product_valuation_audit.py",
-      "blob_sha": "546a703bbdcba8ded0e6f0b12679cc6cf760dc8f",
-      "size_bytes": 3242,
-      "kind": "verification_script",
-      "description": "Bounded exact regression of M-114 across 800 admissible local valuation states through endpoint valuation 16."
-    },
-    {
-      "path": "FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "f43848b57208a590ab5be380dce36192f2f7dad6",
-      "size_bytes": 5314,
-      "kind": "research_note",
-      "description": "M-115 conditional composition of M-110 and M-114: at least five odd primes divide all four vertex-star products."
     }
   ]
 }
