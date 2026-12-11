@@ -1137,3 +1137,10 @@ Source: `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md`.
 The proof combines M-142 and M-161 to obtain [Pi_A L6/H9prod]=[NP], then uses M-160 to cancel P and Pi_A. This links the early quarter-character/K4 coordinate to the late matching-leg/nine-hypotenuse incidence coordinate. It is a derived necessary identity, not an independent obstruction or nonexistence result.
 
 Source: QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md.
+
+
+### M-174 — two-adic quarter-character / eighteen-network crosswalk
+
+**Status:** hand-proved exact cross-theorem identity for every hypothetical primitive positive perfect cuboid. With b=v2(B), c=v2(C), m=min(b,c), M=max(b,c), and epsilon=1_{b<c}, the M-173 quotient satisfies v2(L6/Pi18)=M-1 mod 2. M-100 gives v2(W_C)=epsilon+m mod 2 (and v2(W_B)=1+epsilon+m). Hence the individual quarter-character coordinate plus the eighteen-network quotient recovers both even-edge valuation parities once the ordering is known. The total quarter-character product [W_AW_BW_C]=[2] alone does not determine M parity. This is a real coordinate-level connection and a false positive if inferred from the total product alone. It is not an obstruction or E1 proof.
+
+Source: TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md.
