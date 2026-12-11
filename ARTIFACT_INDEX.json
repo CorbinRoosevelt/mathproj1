@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "dc1268ef07ec1f59a6994e02b6d1373ea3f5a1ab",
+  "snapshot_commit": "9c0252101cfa4335f59a7092200fa0dea400aeb6",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 209,
   "artifacts": [
@@ -636,8 +636,8 @@
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "d4b9d14d8d5a51e4caa6f368e3c268e137e82e1e",
-      "size_bytes": 95259
+      "blob_sha": "fbfc318427f816898928316e8b511ea4d7202545",
+      "size_bytes": 95895
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
