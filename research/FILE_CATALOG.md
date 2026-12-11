@@ -1,3 +1,6 @@
+## Full one-coordinate-content E1 root allocation (M-148)
+- [M-148 theorem](../PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — exact gcd allocation of the complete product-only one-coordinate support h1 to the two coprime E1 roots, including the x/y/z coordinate split and the outside-g part invisible to both roots. Hand proof; conditional on E1.
+
 ## Product-only signed-channel square transfer theorem (M-146)
 - [M-146 signed-channel square transfer theorem](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md) — the full d_{++}-supported part of z=D-G is exactly gcd(h_1,z) times the square of the d_{++}-supported part of r; also gcd(z,d_{++})=gcd(h_1,z)gcd(r,d_{++}) and gcd(z,g_-)gcd(s,g_-)=gcd(h_1,z)d_{++}.
 - [M-146 local exponent audit](../m146_signed_channel_square_transfer_audit.py) — exact regression of 2,385 local exponent cases; not a cuboid search or independent proof.
