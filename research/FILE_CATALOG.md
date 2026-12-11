@@ -655,3 +655,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [M-95 exact formula](../LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md) — identifies the old Gaussian twist class \(c_1=[s]\) with \(Z=[eq_A]\) up to the 2-adic unit correction.
 - [M-95 finite audit](../legacy_gaussian_twist_atom_crosswalk_audit.py) — 1,702 exact primitive-triangle-pair checks of the two parity orientations; not a cuboid search.
 - [Legacy twist model](../cuboid/model.py) and [historical support note](../docs/20_status.md) — original \(Q(i)\) parameter and support-only statement sharpened by M-95.
+
+
+## Exceptional-prime cross-system localization
+- [M-96 shared 3/5 support channel](../LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md) — intersection of M-75 unique 5-atom support, M-92 fifth-factor weighted-sum support, and M-95 legacy twist support; only the BC atom \(e\) can be common.
