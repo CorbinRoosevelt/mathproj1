@@ -70,7 +70,7 @@ def matching_column_formula(alpha, beta, gamma):
             alpha + r_ef + r_eg,
             0, 0, 0,
             alpha + beta + r_eg + r_fg,
-            alpha + gamma + r_ef + r_eg,
+            alpha + gamma + r_ef + r_fg,
             beta + gamma + r_ef + r_eg)
 
 
