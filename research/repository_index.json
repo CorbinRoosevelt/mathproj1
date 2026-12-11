@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "75ace4eea2d934e73933cdb51d67540f744ab206",
-  "count": 240,
+  "count": 242,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -1441,6 +1441,18 @@
       "path": "weighted_valuation_star_audit.py",
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
+      "category": "computational_script"
+    },
+    {
+      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
+      "size_bytes": 5931,
+      "category": "research_note"
+    },
+    {
+      "path": "odd_six_leg_product_parity_audit.py",
+      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
+      "size_bytes": 1909,
       "category": "computational_script"
     }
   ],
