@@ -141,3 +141,8 @@ Added nine_triangle_cross_gcd_row_column_audit.py. The exact committed source (G
 A fresh independent exact-integer replay of the matching-support valuation table checked all 1,260 triples (alpha,beta,gamma) in [0,20]^3 with at least one zero and at least one positive. All nine row sums and all nine column sums agree with the formulas in the committed audit script. This confirmed that the script's h_C column formula is h_C*r_EF*r_EG; the theorem prose had a transcription typo h_C*r_EF*r_FG, now corrected. The explicit profile (0,1,1) detects the typo: the correct h_C column valuation is 2, while the misprinted formula gives 3.
 
 M-145 is a hand proof obtained by substituting M-141's E1-root allocation into M-144's row/column identities. No separate numerical or formal verification is claimed.
+
+
+## M-claim verification audit (2026-12-11)
+
+See [M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). The formerly unresolved M-80 external Lean theorem is now verified by a successful core `lake build` at its theorem-introducing commit. Independent replays of the M-108 and M-109 finite support enumerations passed (258 and 48 admissible assignments respectively); the M-81 local matrix/volume arithmetic passed. M-108/M-109/M-110/M-113/M-115 are upgraded from conditional to hand-proof-in-scope. M-81 remains conditional on unverified external geometric claims.
