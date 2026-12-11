@@ -199,6 +199,7 @@ where \(c(p)\) is exactly one of the local profiles (2-adic), (S), (D0), (O), (Z
 This is an exact all-level spectrum. It is not merely an algorithmic restatement: the physical support theorem restricts all prime-local vectors to this short explicit list, and each vector is derived from the nine area formulas. The formula simultaneously includes:
 - unequal ordinary atoms, whose endpoint imbalance feeds M-142's \(\Gamma\);
 - balanced ordinary atoms, including M-171's extra overlap parameter \(\alpha\);
+- matching-square-root primes, including one-coordinate and two-coordinate overlap;
 - singleton edge and singleton body-diagonal support;
 - both orientations of diagonal-atom support.
 
