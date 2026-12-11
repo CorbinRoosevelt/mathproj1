@@ -1415,6 +1415,46 @@
       "type": "journal_article",
       "status": "external_method_source",
       "notes": "Abstract and bibliographic record reviewed in the sweeping research-tool audit. Gives polynomial parametrizations of Pythagorean n-tuples for n=4 and n=6, and an integer-valued polynomial parametrization for n=5. Relevant general antecedent for square-sum/product-only parameter tools; not itself a perfect-cuboid or E1 obstruction. Full primary text not read in this pass."
+    },
+    {
+      "id": "SRC-BRUIN-STOLL-MW-SIEVE-2010",
+      "author": "Nils Bruin and Michael Stoll",
+      "title": "The Mordell–Weil sieve: proving non-existence of rational points on curves",
+      "identifier": "LMS Journal of Computation and Mathematics 13 (2010), 272–306; DOI:10.1112/S1461157009000187; arXiv:0906.1934",
+      "url": "https://arxiv.org/abs/0906.1934",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Primary PDF read 2026-12-10. General finite-quotient sieve using J(Q)/NJ(Q) and local images. Sections 3.1–3.3 describe prime selection (often smooth Jacobian group orders), factor-by-factor modulus selection with best-first search, and incremental survivor-set computation. A finite-index Mordell–Weil subgroup suffices if its index is coprime to relevant modulus factors and this is checked locally. The method can apply to genus >=3 when rank and independent points are known, but the paper's full group-generation technology is genus-two centered. Termination is not guaranteed; if it terminates correctly, the output is rigorous. Includes bad/deep local information beyond good reduction. Prior art for our scripts/mw_sieve.py and cover_sieve.py algorithmic framework, not the cuboid-specific maps."
+    },
+    {
+      "id": "SRC-DUQUE-ROSERO-HASHIMOTO-SPELIER-GQC-2023",
+      "author": "Juanita Duque-Rosero, Sachi Hashimoto, and Pim Spelier",
+      "title": "Geometric quadratic Chabauty and p-adic heights",
+      "identifier": "Expositiones Mathematicae 41 (2023), no. 3, 631–674; DOI:10.1016/j.exmath.2023.05.003; arXiv:2207.10389",
+      "url": "https://arxiv.org/abs/2207.10389",
+      "type": "peer_reviewed_article",
+      "status": "abstract_and_Proposition_5_2_reviewed",
+      "notes": "Abstract and Proposition 5.2 statement inspected 2026-12-10; full publisher text not completely retrieved. Proposition 5.2 gives coefficient bound v_p([nu^n]h) >= n-1-2 floor(log_p n)+v for geometric quadratic Chabauty height coordinates, with explicit possibly negative constant v determined by filtration splitting and local geometric data. The paper notes a coordinate scaling by p relative to the Nekovar-height lemma. Highly relevant to repository p-adic height tail estimate: exact rho object, coordinate map, normalization and v must be checked before application; example v=0 is not universal."
+    },
+    {
+      "id": "SRC-CHAVARRI-DAHMEN-LEAN-CERT-2026",
+      "author": "Alain Chavarri Villarello and Sander R. Dahmen",
+      "title": "Formally certifying number field invariants",
+      "identifier": "arXiv:2607.26230 (2026)",
+      "url": "https://arxiv.org/abs/2607.26230",
+      "type": "preprint",
+      "status": "abstract_reviewed",
+      "notes": "Abstract reviewed 2026-12-10 only. Lean 4 framework certifies number-field signatures, unit groups modulo powers, discriminants, and class groups using reusable ideal-arithmetic representations and externally computed certificates; SageMath emits proof inputs checked in Lean. Not cuboid-specific and does not verify repository scripts, but is relevant prior art for certificate-producing computation followed by kernel-checked verification."
+    },
+    {
+      "id": "SRC-BRUIN-STOLL-SMALL-GENUS2-DATA",
+      "author": "Nils Bruin and Michael Stoll",
+      "title": "Solvability of small curves of genus 2: supporting data",
+      "identifier": "Research data and Magma scripts associated with Bruin–Stoll small-genus-2 project",
+      "url": "https://www.cecm.sfu.ca/~nbruin/smallgenus2curves/",
+      "type": "research_data_and_software",
+      "status": "catalogue_inspected",
+      "notes": "Project data page inspected 2026-12-10. Provides machine-readable Magma datasets for local obstructions, 2-cover descent obstructions, Mordell–Weil sieve certificates by rank, solvable curves and unresolved cases. Useful reusable certificate/data precedent; not itself a cuboid result."
     }
   ]
 }
