@@ -6,7 +6,7 @@
 
 ## 1. The nine primitive triangles
 
-Let \(A,B,C\) be the pairwise-coprime edges of a hypothetical primitive perfect cuboid, \(E,F,G\) its face diagonals, and \(D\) its integral body diagonal:
+Let \(A,B,C\) be the edges of a hypothetical primitive perfect cuboid, normalized by \(\gcd(A,B,C)=1, \(E,F,G\) its face diagonals, and \(D\) its integral body diagonal:
 \[
 E^2=A^2+B^2,\quad F^2=A^2+C^2,\quad G^2=B^2+C^2,\quad
 D^2=A^2+B^2+C^2.
