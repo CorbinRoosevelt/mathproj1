@@ -1,8 +1,19 @@
 # Research protocol for the perfect-cuboid project
 
+> [!IMPORTANT]
+> **MANDATORY REPOSITORY WRITE POLICY: `main` ONLY.**
+> Read the root `AGENTS.md` and `README.md` before every substantial session.
+> Inspect and edit the latest `main` state only. Every other branch is READ-ONLY:
+> do not create, switch to, write to, push, stage on, or merge from another branch.
+> Do not use pull requests or staging branches as a workaround. If a direct write to
+> `main` is unavailable, stop and report the blocker. Verify every write on `main`.
+> This rule overrides any conflicting branch instruction elsewhere in this document,
+> in older handoffs, or in generic agent conventions.
+
+
 **Version:** 1.3  
 **Date:** 2026-12-09  
-**Working branch:** `research/internet-update-2026-12-09`  
+**Canonical write target:** `main` (all other branches are read-only).  
 **Purpose:** prevent narrow-result drift, repeated dead ends, overclaiming, and unverified mathematics.
 
 This protocol governs future research sessions. It supplements, and where priorities conflict supersedes, informal conversational momentum. It does not claim a solution.
@@ -14,7 +25,7 @@ At the beginning of every substantial session:
 1. Read `README.md`, this protocol, `research/STATUS.md`, `research/CLAIM_LEDGER.md`, and `research/DEPENDENCY_MAP.md`.
 2. Read `research/COMPUTATION_STATUS.md` before relying on any script or formalization claim.
 3. Treat `RESEARCH_HANDOFF_2026-12-09.md` as a chronological archive; consult only the sections linked by the current status/claim ledger and check their supersession notes.
-4. Check the current branch and latest commits. Work only on `research/internet-update-2026-12-09`; never modify `main`.
+4. Read `AGENTS.md` and the README branch-policy notice. Inspect the latest `main` commit and work directly against `main` only. Treat every other branch, including `research/internet-update-2026-12-09` and the legacy `ccr` branch, as read-only. Never use a staging branch or merge from another branch.
 5. Read the active mathematical note and companion code before extending it. Search the literature and relevant repositories for existing theorems/tools before deriving a result.
 6. Record standing constraints, including the instruction not to work on the 968-fiber package unless explicitly requested.
 
