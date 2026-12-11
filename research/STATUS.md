@@ -565,3 +565,8 @@ M-91's composition with M-28's sparse local image has rank two and identifies op
 
 
 The five-branch scope and integrity snapshot is recorded in `BRANCH_REFRESH_AUDIT_2026-12-10.md`; it preserves the independent Claude cyclotomic line and distinguishes the package-level 968 manifest from a Git-tree index.
+
+
+## Six-leg product parity constraint (M-92)
+
+For every odd p|N, the product of all six normalized legs in the three matching-derived primitive triangles has odd p-adic valuation. The proof splits into singleton support (total 3r) and a two-vertex gcd-atom support (total 3r-s for leader valuation r>s). Equivalently, the gcd of N_odd with this six-leg product is exactly N_odd. This is a global integer constraint derived from M-83's weighted star, not a contradiction; no claim is made that the quotient by N_odd is a global square. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md.
