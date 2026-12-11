@@ -451,3 +451,18 @@ M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum
 
 - GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md — M-93: the omitted triple character pairs the six genus-five half-function characters into the three opposite-edge pairs of the second K4; its stabilizer acts as S4.
 - genus_five_character_k4_s4_audit.py — finite GL(3,2) stabilizer and S4 K4-edge action audit, including the exact M-88 labeling.
+
+
+## Main-branch second-generation crosslinks (2026-12-10)
+- \`PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md\` — M-94: exact factorization \(T=HO\) and \(\Phi=H\Pi\), identifying the same K3 incidence operator in the physical derived-triangle squareclass map and the genus-five fifth-factor Kummer map; explicitly records the missing arithmetic input map.
+- \`physical_genus_five_opposite_edge_intertwining_audit.py\` — pure-Python exhaustive GF(2) audit of M-94, including all 64 six-edge inputs, ranks, kernels, and one-hot opposite-edge collapse.
+- \`GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md\` — M-93, omitted triple character, opposite-edge pairing, and S4 stabilizer.
+- \`WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md\` — M-83, full weighted star profile, endpoint recovery, and torsion-magnitude cross-check.
+- \`WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md\` — M-86, exact selected-leg to Euclid-factor allocation.
+- \`THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md\` — four K4 cut-space star states and their matching-triangle incidence.
+- \`COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md\` and \`SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md\` — six primitive Gaussian-square triangles, split-prime exponent generator, and shared-side gluing equations.
+- \`QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md\` and \`QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md\` — exact q_B/q_C residual valuation magnitudes and the still-free leading-unit selector.
+- \`WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md\` — M-92, exceptional fifth-factor weighted-sum support and its B-star/5-adic localization.
+
+## Repository-wide inventory policy
+The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`research/internet-update\` snapshots plus byte-preserved conflict archives. Use \`research/repository_index.json\` for the current exact path/blob inventory and \`ARTIFACT_INDEX.json\` for the executable/data/configuration subset. Archived conflict copies are provenance records, not competing canonical research claims.
