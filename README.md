@@ -53,6 +53,7 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-109: four-prime equality rigidity](FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md) — conditional classification of the equality case, forcing a prime-power body diagonal.
 - [M-110: five-prime lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — conditional on M-80 and Korec 1992 Theorem 5.1, (\omega(N_{\rm odd})\ge5).
 - [M-111: inert-prime parity in the fifth elliptic half](EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md) — the (7\bmod8) valuation parity of the exceptional weighted pair records whether (C>A).
+- [M-112: cubic divisibility of the six normalized legs](CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md) — if \(N_1\) collects singleton-support primes and \(N_2\) atom-support primes, then \(N_1^3N_2^5\) divides the product of all six matching-triangle normalized legs.
 - [Global star-divisor constraint](GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md) and [prior-art audit](LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md) — packages M-83 into six simultaneous endpoint-divisor identities and records the literature comparison.
 
 Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audit.py`, `four_prime_equality_rigidity_audit.py`, `global_star_divisor_audit.py`, and `exceptional_weighted_sum_inert_prime_audit.py`. These are bounded regressions, not cuboid searches or nonexistence proofs.
