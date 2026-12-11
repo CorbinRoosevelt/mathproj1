@@ -38,13 +38,6 @@
         "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
         "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
       ],
-      "source_ids": [
-        "SRC-PESCHMANN-2604-09328",
-        "SRC-PESCHMANN-2604-28072",
-        "SRC-PESCHMANN-2605-00573",
-        "SRC-COLMAN-1992",
-        "SRC-WONGPRADIT-SANGWISUT-2023"
-      ],
       "gaps": [
         "No theorem proves that a genuine perfect cuboid realizes this balanced prime profile.",
         "M-154 is only a local p-adic compatibility result; it does not prove simultaneous global integer roots.",
