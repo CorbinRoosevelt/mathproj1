@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "75ace4eea2d934e73933cdb51d67540f744ab206",
-  "count": 244,
+  "count": 246,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -367,6 +367,18 @@
       "path": "four_odd_prime_global_bound_audit.py",
       "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
       "size_bytes": 1670,
+      "category": "computational_script"
+    },
+    {
+      "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+      "blob_sha": "fa866bd880bb6317363f493b3b1c5c7971bb1724",
+      "size_bytes": 8786,
+      "category": "research_note"
+    },
+    {
+      "path": "four_prime_equality_rigidity_audit.py",
+      "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
+      "size_bytes": 1945,
       "category": "computational_script"
     },
     {
