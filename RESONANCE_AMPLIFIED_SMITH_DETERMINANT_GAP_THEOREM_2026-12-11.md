@@ -54,7 +54,7 @@ The cross-network determinants are
 
 ## 2. Theorem (M-129)
 
-Assume \(J>1\). Let \(p\) be any odd prime dividing \(J\), set \(k=v_p(J)\), and put \(\mu=p^k\). Then:
+Assume \(J>1\), and put \(\mu=J\). Then:
 
 1. **Six-coordinate resonance progression.** Every one of the six residual coordinates satisfies
    \[
@@ -97,21 +97,15 @@ Assume \(J>1\). Let \(p\) be any odd prime dividing \(J\), set \(k=v_p(J)\), and
    \]
    If neither residual triple has a coordinate equal to \(1\), replace \(32\mu^2\) in the corresponding inequality by \(768\mu^3+176\mu^2\). M-128 also gives \(\mu\mid\Delta\) and \(\gcd(\mu,R)=1\), so in the nonsingular face/body case \(\det C_{FB}\ge32\mu^3\).
 
-This theorem strengthens the fixed \(32/944\) gap of M-127: the gap grows quadratically or cubically with the exact prime-power depth of the E1–dual-Smith resonance.
+This theorem strengthens the fixed \(32/944\) gap of M-127: the gap grows quadratically or cubically with the full size of the E1–dual-Smith resonance divisor.
 
 ## 3. Proof
 
-By M-128, \(p\mid H=q_Bq_C\). The physical diagonal atoms are supported only on primes congruent to \(1\bmod4\), so \(p\equiv1\bmod4\). By the definition of \(J\),
+By definition,
 \[
-p^k\mid\delta_{FB},\qquad p^k\mid\delta_{MF}.
+J\mid H,\qquad J\mid\delta_{FB},\qquad J\mid\delta_{MF}.
 \]
-Thus \(p^k\) divides each of
-\[
-\lambda_A-1,\lambda_B-1,\lambda_C-1,
-\quad
-\epsilon_E-1,\epsilon_F-1,\epsilon_G-1.
-\]
-M-127 gives that all six coordinates are \(1\bmod4\). Since \(\gcd(4,p^k)=1\), the Chinese remainder theorem gives (1). Pairwise coprimality of each triple is also part of M-126/M-127.
+The common content \(H=q_Bq_C\) is odd, so \(J\) is odd. Since \(\delta_{FB}\) divides each \(\lambda_X-1\), and \(\delta_{MF}\) divides each \(\epsilon_X-1\), all six residual coordinates are \(1\bmod J\). M-127 gives that all six are also \(1\bmod4\). As \(\gcd(4,J)=1\), the Chinese remainder theorem gives (1) with \(\mu=J\). Pairwise coprimality of each triple is part of M-126/M-127.
 
 It remains to prove (2) for any pairwise-coprime triple \(r,s,t\) of positive integers congruent to \(1\bmod4\mu\). Write
 \[
@@ -160,7 +154,7 @@ Finally substitute the two residual triples into the M-126 determinant factoriza
 
 ## 4. What is new, and what is not
 
-The Smith normal forms, the cubic \(\Phi\), the \(1\bmod4\) restriction, and the resonance divisor \(J\) are established in M-126–M-128. The new assertion here is the **sharp quantitative amplification**: a resonance prime-power \(p^k\) forces both residual triples into the progression \(1\bmod4p^k\), and pairwise coprimality then raises the determinant gap from the fixed M-127 constants to \(32p^{2k}\) or \(768p^{3k}+176p^{2k}\).
+The Smith normal forms, the cubic \(\Phi\), the \(1\bmod4\) restriction, and the resonance divisor \(J\) are established in M-126–M-128. The new assertion here is the **sharp quantitative amplification**: the full resonance divisor \(J\) forces both residual triples into the progression \(1\bmod4J\), and pairwise coprimality then raises the determinant gap from the fixed M-127 constants to \(32J^2\) or \(768J^3+176J^2\`.
 
 The extremal triples prove sharpness only in the abstract congruence class. They are not asserted to be realizable as the \(\lambda\)- or \(\epsilon\)-coordinates of a cuboid. The result does not force either determinant to be nonzero, does not show \(J>1\), and does not prove E1 or perfect-cuboid nonexistence. Its potential use is to constrain any hypothetical cuboid with a nontrivial E1–dual-Smith resonance, and to provide explicit size bounds for the two cross-network determinants.
 
