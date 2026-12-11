@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "03b786a0678e51416dce09d67615e62a14cf075c",
-  "count": 495,
+  "snapshot_commit": "9d708c28eff554e5e93f01c69469b7fa4affc609",
+  "count": 497,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1771,6 +1771,18 @@
       "path": "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
       "blob_sha": "4abc5e216696b33e1d1d602f0b4bedbd7b533160",
       "size_bytes": 11112,
+      "category": "research_note"
+    },
+    {
+      "path": "nine_triangle_cross_gcd_row_column_audit.py",
+      "blob_sha": "2bced6214885a532329195c2e1b0b4adeafa923d",
+      "size_bytes": 3429,
+      "category": "computational_script"
+    },
+    {
+      "path": "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
+      "blob_sha": "cff318721d008c8cdf2a5d0346c5ee4fa4efcf99",
+      "size_bytes": 12706,
       "category": "research_note"
     },
     {
