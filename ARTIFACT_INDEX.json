@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "a3af472fc505f1ccf7365dcceb66dced5d3cee1e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 239,
+  "count": 241,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -435,8 +435,8 @@
     },
     {
       "path": "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md",
-      "blob_sha": "c9db5b4e801a2d7a21fad618e7a64e0c0ec7e4ad",
-      "size_bytes": 12644,
+      "blob_sha": "bfcdb0ae830cb32250c3f5306a9c91765bb3a633",
+      "size_bytes": 14252,
       "kind": "research_note",
       "description": "Primary-source prior-art comparison of global perfect-cuboid constraints M-75, M-80, M-83, and M-106–M-115."
     },
@@ -789,8 +789,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "55c6c18796de00836c67e7b7683cfe1b56a7af41",
-      "size_bytes": 10812
+      "blob_sha": "d81ed985af8939cabccbc347ff93f9d72fae44f7",
+      "size_bytes": 11388
     },
     {
       "path": "replay_input_20260908.m",
@@ -833,22 +833,22 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "5710524754a9346a64cef069428d3e12a140ba2d",
-      "size_bytes": 48895,
+      "blob_sha": "c5ce1357174dac9b7fd39264eacdb6076c6f4db0",
+      "size_bytes": 51692,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "27b07de7ee57b691d09a0d2d0ad350a6084b4af8",
-      "size_bytes": 72422,
+      "blob_sha": "758238873042b0f7aa1a3fbaa10f1e4083b6c02e",
+      "size_bytes": 73347,
       "description": "Canonical catalog updated to include the second-pass research-tool literature comparisons."
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "6e6d7dcc6289baa9927cb1678ee0bc50a46e1e90",
-      "size_bytes": 111777,
+      "blob_sha": "40959cafb69057ec733f0ae865fdf0b6cd01a9c6",
+      "size_bytes": 114021,
       "description": "Research status updated with second-pass literature findings and implementation caveats."
     },
     {
@@ -1511,6 +1511,20 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1c22ad21e5ba5e67952978fd7a97ea3a003b5b0f",
+      "size_bytes": 7625,
+      "kind": "research_note",
+      "description": "Hand-proved E1 parameter-product gcd law: gcd(sqrt(f1),abmn)=q_B q_C; narrow literature comparison and proof-scope caveats."
+    },
+    {
+      "path": "e1_parameter_product_gcd_audit.py",
+      "blob_sha": "0d3dd1b986967bdeaf6c25bdcd5fd07fa492e737",
+      "size_bytes": 2261,
+      "kind": "verification_script",
+      "description": "Bounded exact regression audit of the complementary-difference identity and E1 parameter-product gcd law."
     }
   ]
 }
