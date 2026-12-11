@@ -283,3 +283,16 @@ The previous status note suggested that mixing Harvey's computational height wit
 
 
 A Sage source-code check strengthens the convention match: the implementation of padic_height_via_multiply returns \(-2\log_p(\text{sigma-value})/n^2\), with the source comment explicitly saying the minus sign was chosen to match the \(p\)-adic BSD normalization. This is consistent with Bianchi's local sigma sign/factor. The accessible source is Sage 10.10 and the API documentation spans 9.4/10.8; the package reports 10.9, and its actual call site is still hidden in the archive. Thus the convention appears compatible if that Sage routine is used, but we have not established that it is the routine used. See docs/34 §9.
+
+
+## 2026-12-10 cross-branch correction: exact \(c_1\) atom formula
+
+The historical support statement above is sharpened by M-95. With \(e=\gcd(B,C)\), \(q_A=\gcd(A,G)=\gcd(A,D)\), and \(s=(B+iC)/(D-A)\), the exact rational squareclass is
+\[
+[s]=
+\begin{cases}
+[2eq_A],&v_2(B)<v_2(C),\\
+[eq_A],&v_2(C)<v_2(B).
+\end{cases}
+\]
+Thus \(c_1=[s]\) is the physical opposite-edge class \(Z=[eq_A]\), with a factor of 2 determined by the parity orientation of the primitive triangle \((B/e,C/e,G/e)\). The derivation is in [LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md](../LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md). It identifies only \(c_1\), not \(c_2,c_3\), and does not identify the genus-17 twist-cover Selmer set with the newer genus-five Kummer system.
