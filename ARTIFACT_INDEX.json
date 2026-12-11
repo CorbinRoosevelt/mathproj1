@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 124,
+  "count": 125,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -787,6 +787,13 @@
       "size_bytes": 1909,
       "kind": "verification_script",
       "description": "Bounded audit of M-92 over singleton and two-vertex valuation supports."
+    },
+    {
+      "path": "four_odd_prime_global_bound_audit.py",
+      "blob_sha": "fec55067f5f288ba9cd7ec15bf8bca3d4a94d88f",
+      "size_bytes": 1720,
+      "kind": "verification_script",
+      "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
     }
   ]
 }
