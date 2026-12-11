@@ -45,3 +45,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-94: shared triangle-incidence operator](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md) — the physical derived-triangle and genus-five fifth-factor maps both factor through the same K3 incidence matrix; the arithmetic input map remains open.
 
 - [M-95: legacy Gaussian twist to physical atom class](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md) — exact (c_1=[s]) formula as (Z=[eq_A]) with a 2-adic unit correction.
+
+- [M-96: shared 3/5 support channel](LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md) — the BC atom is the only possible overlap of legacy (c_1) and fifth-factor weighted sums.
