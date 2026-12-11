@@ -1,4 +1,6 @@
 # Repository file catalog
+- FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md — M-116, exact inverse map from the four-star valuation decoder to the active subset and exact Gaussian exponents of the three body-triangle representations.
+
 
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
