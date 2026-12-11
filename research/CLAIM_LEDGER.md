@@ -1,3 +1,13 @@
+## Cross-theorem scan — K3 quotient does not determine the cross-gcd determinant bit
+
+**Question.** Does the early M-20/M-94/M-100 common-twist quotient determine the later M-126 normalized determinant parity?
+
+**Answer.** No. Writing the three odd residual coordinates as \(1+2a,1+2b,1+2c\), one has \(\Phi/4\equiv ab+ac+bc\pmod2\). This quadratic bit toggles under the common-flip kernel of H3, so it cannot factor through the pairwise-sum quotient. Adjoining \(a+b+c\) restores rank three and recovers it, but no arithmetic theorem identifies that normalizer with the M-100 total Gaussian twist.
+
+**Status.** Exact algebraic false-positive audit. Literature confirms established GCD-matrix determinant theory (Li 1990; Tan et al. 2010) but no exact cuboid crosswalk. No new M-number, E1 conclusion, or nonexistence result.
+
+Source: [K3 common-twist / cross-gcd determinant-bit audit](../K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md).
+
 ## Cross-theorem audit — eighteen-object product and area/hypotenuse ratio are the same character
 
 **Question.** Are M-172's eighteen-object product and the earlier nine-area/nine-hypotenuse ratio genuinely different squareclass invariants?
