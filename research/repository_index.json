@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "75ace4eea2d934e73933cdb51d67540f744ab206",
-  "count": 242,
+  "count": 244,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -355,6 +355,18 @@
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
+      "category": "computational_script"
+    },
+    {
+      "path": "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+      "blob_sha": "88fc80dc004922aa341be9214a35ca11096ea0b8",
+      "size_bytes": 5894,
+      "category": "research_note"
+    },
+    {
+      "path": "four_odd_prime_global_bound_audit.py",
+      "blob_sha": "fec55067f5f288ba9cd7ec15bf8bca3d4a94d88f",
+      "size_bytes": 1720,
       "category": "computational_script"
     },
     {
@@ -770,6 +782,18 @@
       "blob_sha": "4856857e2e7df8d483c1ea03e49e348f4a509cf5",
       "size_bytes": 11593,
       "category": "structured_data"
+    },
+    {
+      "path": "odd_six_leg_product_parity_audit.py",
+      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
+      "size_bytes": 1909,
+      "category": "computational_script"
+    },
+    {
+      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
+      "size_bytes": 5931,
+      "category": "research_note"
     },
     {
       "path": "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
@@ -1441,18 +1465,6 @@
       "path": "weighted_valuation_star_audit.py",
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
-      "category": "computational_script"
-    },
-    {
-      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
-      "size_bytes": 5931,
-      "category": "research_note"
-    },
-    {
-      "path": "odd_six_leg_product_parity_audit.py",
-      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
-      "size_bytes": 1909,
       "category": "computational_script"
     }
   ],
