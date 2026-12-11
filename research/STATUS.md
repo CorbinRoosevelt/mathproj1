@@ -552,3 +552,12 @@ M-91's composition with M-28's sparse local image has rank two and identifies op
 
 
 The five-branch scope and integrity snapshot is recorded in `BRANCH_REFRESH_AUDIT_2026-12-10.md`; it preserves the independent Claude cyclotomic line and distinguishes the package-level 968 manifest from a Git-tree index.
+
+
+## M-92 — fifth-factor weighted prime support meets the physical B-star (2026-12-10)
+
+The M-90 exceptional weighted pair satisfies
+\[
+(VE+UG)(VE-UG)=(V^2-U^2)B^2.
+\]
+For an odd prime p dividing either weighted form, either p divides the physical edge B or p divides V²−U². In the latter case W²=U²+V² and gcd(U,V)=1 imply (2/p)=1, hence p≡1 or 7 mod 8. Therefore every p≡3 or 5 mod 8 in either weighted form must divide B; in particular, 5 in the weighted pair is forced onto B. Combining with M-75's one-atom 5-support law, its physical atom must be one of v,e,q_B, precisely the B-star support of the genus-five curve in M-88. The exceptional 1/7 mod 8 primes split/inert in Q(i), respectively. This is a necessary support refinement only: it does not force 5 into the weighted pair, determine valuations/orientations, or solve E1. Full proof and bounded audit: WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md and weighted_sum_exceptional_prime_split_audit.py.
