@@ -1628,6 +1628,33 @@
         "No identity links the weighted-sum valuation to the selected Kummer-T index or torsion sign.",
         "No E1 or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-97",
+      "statement": "For the legacy Gaussian cuboid parameter s=(B+iC)/(D-A), the full rational twist triple satisfies (c1,c2,c3)=(2^epsilon Z,Y,X), where X=[u q_B], Y=[v q_C], Z=[e q_A] are the three physical opposite-edge squareclasses and epsilon=1 iff v2(B)<v2(C). Thus the old Q(i)-twist coordinates are exactly the modern physical K4 matching coordinates up to a single 2-adic unit correction in c1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid with all face and space diagonals integral; c2,c3 use E,F in their norm-square identities. Exact coordinate dictionary, not an obstruction.",
+      "evidence": "Hand proof of c1 via M-95; exact norm identities for z2=E^2+AD-iBC and z3=F^2+AD+iBC; prime-by-prime gcd valuations [g2]_odd=[v q_C], [g3]_odd=[u q_B]; 2-adic orientation shows both Gaussian primitive factors are squares up to sign. SymPy polynomial audit passed.",
+      "depends_on": [
+        "M-20",
+        "M-75",
+        "M-76",
+        "M-95"
+      ],
+      "source_files": [
+        "LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md",
+        "legacy_gaussian_full_twist_opposite_edge_audit.py",
+        "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
+        "cuboid/model.py",
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No isomorphism or birational map is established between the legacy genus-17 twist covers and the newer genus-five master-fiber curve.",
+        "No compatibility of the corresponding Selmer groups or local conditions is proved.",
+        "No E1 or perfect-cuboid nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
