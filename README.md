@@ -1,3 +1,5 @@
+- [M-131: all-odd T-branch face/body Smith anti-resonance](ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md) — on the all-odd rank-two Kummer-T branch, the E1 common-content layer H=qBqC is coprime to the residual body content T, and the face/body Smith middle invariant is coprime to H; hence the M-128 resonance divisor is J=1. This does not eliminate the branch or prove E1.
+
 - [M-130: dual Smith cross-core determinant-energy theorem](DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md) — when both cross-network gcd matrices are nonsingular, their determinant product is at least \(c_J\Delta R^2J^4\), where \(c_J=6144,18432,46080\) according as \(J\equiv0,1,2\pmod3\); the gain uses six-coordinate coprimality and the absence of prime \(3\) from primitive hypotenuses.
 
 - [M-129: resonance-amplified Smith determinant gap](RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md) — the full odd resonance divisor \(J\) forces all six residual coordinates to be \(1\bmod 4J\), sharpening the determinant gaps to \(32J^2\) or \(768J^3+176J^2\) (before their natural scale factors).
