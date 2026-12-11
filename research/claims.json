@@ -2643,6 +2643,35 @@
           "No systematic MathSciNet/zbMATH or multilingual priority search; no absolute priority claim."
         ]
       }
+    },
+    {
+      "id": "M-133",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, every prime dividing any pairwise overlap factor r_EF,r_EG,r_FG of the normalized face diagonals is 1 mod 8. Hence all three overlap factors are 1 mod 8; if epsilon_X=1 then the corresponding x_X is 1 mod 8. In the M-132 singular matching/face case, at least two x-coordinates are 1 mod 8.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid with integral body diagonal; no Kummer-branch or E1 assumption.",
+      "evidence": "Hand proof: a prime dividing two of E,F,G but not the third forces both 2 and -2 to be quadratic residues by the three face-diagonal identities, so p=1 mod 8. M-124 supplies the pairwise gcd decomposition; M-126 supplies the singularity criterion.",
+      "depends_on": [
+        "M-124",
+        "M-126"
+      ],
+      "source_files": [
+        "PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The resulting 1 mod 8 condition does not contradict the matching/face singularity criterion.",
+        "No E1 proof, T-square conclusion, branch elimination, or perfect-cuboid nonexistence follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_local_pairwise_face_diagonal_overlap_congruence",
+        "prior_art": "Primitive Pythagorean hypotenuse prime factors are classically 1 mod 4, and modular restrictions on cuboid segments are known. The exact 1 mod 8 restriction for a prime shared by two face diagonals was not located in the inspected sources.",
+        "connection": "Combines the exact M-124 pairwise-overlap decomposition with quadratic-residue consequences of the physical face-diagonal identities; it gives a necessary condition on the M-132 singular residual pattern.",
+        "confidence": "low_to_moderate",
+        "caveats": [
+          "Targeted literature review only; no absolute priority claim.",
+          "The theorem is a local necessary condition and does not eliminate the singular case."
+        ]
+      }
     }
   ],
   "consolidation": {
