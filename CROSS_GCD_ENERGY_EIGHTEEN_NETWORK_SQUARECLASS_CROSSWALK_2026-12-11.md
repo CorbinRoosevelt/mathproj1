@@ -10,7 +10,7 @@ The main branch has two different ways to aggregate the same nine-area / nine-hy
 
 - M-172 multiplies all nine primitive triangle areas by all nine primitive triangle hypotenuses. Its eighteen-object product has the exact form
 $$
-  \\Pi_{18}=2EFGZ\\,(D^2ZW)^2.
+  \Pi_{18}=2EFGZ\,(D^2ZW)^2.
 $$
 - M-125/M-140 aggregate pairwise gcd overlaps inside the nine-hypotenuse family, while M-143/M-171 aggregate the 81 gcds between the nine areas and nine hypotenuses. M-171 is important because it repairs the earlier formula by retaining balanced ordinary-edge primes in the correction factor \(\mathcal B\).
 
