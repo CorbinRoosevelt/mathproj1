@@ -1,3 +1,6 @@
+## Triple-incidence L-root squareclass support (M-152)
+- [M-152 theorem](../TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md) — the odd-prime support of M-150's 81-term incidence energy is confined to `h1,z=gcd(q_A,d_{++})=gcd(h1,r_-)`, and is coprime to the R-root.
+
 ## Area/triple-incidence energy compatibility (M-151)
 - [M-151 theorem](../PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md) — exact cleared compatibility identity between the M-149 nine-area energy and M-150 81-term triple-incidence energy, with two ordinary-edge corrections and a fifth-power diagonal residual term.
 
