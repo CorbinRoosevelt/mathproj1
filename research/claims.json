@@ -1727,6 +1727,29 @@
         "The quarter-character input is external formalized work inspected but not rebuilt here.",
         "No map of covering curves, Jacobians, or Selmer groups is constructed."
       ]
+    },
+    {
+      "id": "M-101",
+      "statement": "The legacy Gaussian parameter s=(B+iC)/(D-A) is exactly the modular X(8) parameter xi=(A+D)/(B-iC), by the cuboid equation. Hence the modular twist classes satisfy d1=2c1, d2=c3, d3=c2. Combining M-97 gives (d1,d2,d3)=(2^(1+epsilon)Z,X,Y), explicitly assigning the X(8) twists to the physical opposite-edge matching classes.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact parameter identity and squareclass dictionary in Q(i); does not identify legacy genus-17 covers with X(8), nor Jacobians or Selmer groups.",
+      "evidence": "(D-A)(D+A)=B^2+C^2=(B+iC)(B-iC), hence s=(D+A)/(B-iC)=xi; the d_i definitions immediately give the twist permutation and factor 2.",
+      "depends_on": [
+        "M-97",
+        "M-100"
+      ],
+      "source_files": [
+        "LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md",
+        "LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md",
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md",
+        "LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No map of covering curves or Jacobians is constructed.",
+        "The external X(8) twist input is source-inspected but not rebuilt in this repository.",
+        "No Selmer or nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
