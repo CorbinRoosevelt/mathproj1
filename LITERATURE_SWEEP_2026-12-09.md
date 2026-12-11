@@ -4,6 +4,12 @@
 **Branch:** \`research/internet-update-2026-12-09\`  
 **Purpose:** a literature-first map of methods and leads that could plausibly expose a new obstruction. This is not a claim that every listed preprint is correct or peer reviewed.
 
+
+
+## Targeted prior-art update: global K4 star-divisor identity (2026-12-10)
+A focused search of the prime-divisibility and modular-constraint literature found close ingredients but no exact match for `gcd(N_odd,L_XY)=N_XN_Y` across all six normalized matching-triangle legs. Roberts (2010) was read in full (mod-7/19 edge divisibility; 1 mod 4 prime factors of the space diagonal); Plick (2017) was read in full (mod-125 argument and a 5^4 product budget across seven standard segment lengths). Their results are important prior art for global divisibility restrictions, but use the standard edge/face/body-diagonal coordinates and do not state the unique p-adic leader-vertex K4 partition. van Luijk's thesis was previously reviewed geometrically; no exact match is identified in the notes. Paulsen–West's abstract was checked but its full PDF was inaccessible in this pass. Detailed comparison and novelty boundary: `LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md`. No novelty certification is claimed.
+
+
 ## Executive assessment
 
 The literature points to five serious mathematical interfaces, not one isolated trick:
