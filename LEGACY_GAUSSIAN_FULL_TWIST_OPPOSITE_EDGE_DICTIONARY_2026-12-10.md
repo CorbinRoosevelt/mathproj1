@@ -1,0 +1,219 @@
+# The full legacy Gaussian twist triple is the physical opposite-edge matching triple
+
+**Claim:** M-97  
+**Date:** 2026-12-10  
+**Status:** exact hand derivation from the cuboid equations, primitive Pythagorean factorization, and the six-atom support theorem. This completes M-95 from \(c_1\) to all three twist coordinates. It is a cross-coordinate identity, not a cuboid obstruction. External literature priority has not been exhaustively checked.
+
+## 1. Main result
+
+Use the standard primitive cuboid notation:
+- odd edge \(A\), even edges \(B,C\);
+- face diagonals \(E^2=A^2+B^2\), \(F^2=A^2+C^2\), \(G^2=B^2+C^2\);
+- space diagonal \(D^2=A^2+B^2+C^2\).
+
+The six pairwise-coprime atoms are
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),
+\]
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+Define the three physical opposite-edge classes
+\[
+X=[u q_B],\qquad Y=[v q_C],\qquad Z=[e q_A]
+\]
+in \(\mathbb Q^*/\mathbb Q^{*2}\).
+
+The legacy model in cuboid/model.py uses
+\[
+s=\frac{B+iC}{D-A},\qquad
+s=c_1\alpha^2,\quad s^2+1=c_2\beta^2,\quad s^2-1=c_3\gamma^2,
+\]
+with \(c_i\in\mathbb Q^*/\mathbb Q^{*2}\). Then the exact twist dictionary is
+\[
+\boxed{
+(c_1,c_2,c_3)=
+(2^\epsilon Z,\;Y,\;X),
+\qquad
+\epsilon=
+\begin{cases}
+1,&v_2(B)<v_2(C),\\
+0,&v_2(C)<v_2(B).
+\end{cases}}
+\tag{1}
+\]
+Thus the old three-coordinate Gaussian twist class is exactly the modern three-coordinate opposite-edge matching class, up to one 2-adic unit correction in \(c_1\). M-95 is the first coordinate of this theorem.
+
+Equivalently, the derived-triangle gcd characters satisfy
+\[
+[K_A]=c_3c_2,\qquad
+[K_B]=2^\epsilon c_2c_1,\qquad
+[K_C]=2^\epsilon c_3c_1.
+\tag{2}
+\]
+This follows from the existing \(K_A=XY,\ K_B=YZ,\ K_C=XZ\) factorization.
+
+## 2. The first coordinate \(c_1\)
+
+M-95 proves
+\[
+c_1=[s]=
+\begin{cases}
+[2e q_A],&v_2(B)<v_2(C),\\
+[e q_A],&v_2(C)<v_2(B).
+\end{cases}
+\]
+The key ingredients are
+\[
+\gcd(A,D)=\gcd(A,G)=q_A,\qquad
+D-A=2q_A r_-^2,
+\]
+and the two primitive Gaussian orientations
+\[
+B/e\text{ odd}:\quad B/e+iC/e=(m+ni)^2,
+\]
+\[
+B/e\text{ even}:\quad B/e+iC/e=i(m-ni)^2.
+\]
+Since \([i]=[2]\) in \(\mathbb Q(i)^*/\mathbb Q(i)^{*2}\), the unit \(i\) toggles the factor of 2.
+
+## 3. The other two coordinates: exact Gaussian norm identities
+
+Since
+\[
+(D-A)(D+A)=G^2=(B+iC)(B-iC),
+\]
+we may rewrite
+\[
+s=\frac{D+A}{B-iC}.
+\]
+Consequently
+\[
+s^2+1=\frac{2z_2}{(B-iC)^2},\qquad
+z_2=E^2+AD-iBC,
+\tag{3}
+\]
+and
+\[
+s^2-1=\frac{2z_3}{(B-iC)^2},\qquad
+z_3=F^2+AD+iBC.
+\tag{4}
+\]
+The cuboid equation gives the exact norm identities
+\[
+N(z_2)=(E^2+AD)^2+B^2C^2=E^2(D+A)^2,
+\tag{5}
+\]
+\[
+N(z_3)=(F^2+AD)^2+B^2C^2=F^2(D+A)^2.
+\tag{6}
+\]
+The companion polynomial audit verifies these identities modulo \(D^2-A^2-B^2-C^2\).
+
+Put
+\[
+g_2=\gcd(E^2+AD,BC),\qquad
+g_3=\gcd(F^2+AD,BC).
+\]
+Then \(z_2/g_2\) and \(z_3/g_3\) are primitive Gaussian integers of square norm, hence Gaussian squares up to a unit. The prime-by-prime atom calculation below shows
+\[
+[g_2]_{\text{odd}}=[v q_C],\qquad
+[g_3]_{\text{odd}}=[u q_B].
+\tag{7}
+\]
+
+### Odd-prime valuation calculation for \(g_2\)
+
+A prime dividing \(g_2\) must divide \(BC\), so by the physical atom incidence it lies in one of \(v,e,q_B,u,q_C\).
+
+- If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Writing \(r=v_p(v)\), \(v_p(E^2+AD)=r=v_p(BC)\), so \(v_p(g_2)=r\).
+- If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. If \(r=v_p(q_C)\), then \(v_p(E^2)\ge2r\), \(v_p(AD)=r\), and \(v_p(BC)=r\), so \(v_p(g_2)=r\).
+- If \(p\mid q_B\), then \(E^2+AD\equiv A^2\not\equiv0\pmod p\); if \(p\mid u\), the same expression is congruent to \(B^2\). Neither contributes.
+- If \(p\mid e\), put \(h=v_p(e)=\min(v_p(B),v_p(C))\). Primitivity of \((B/e,C/e,G/e)\) gives unequal endpoint valuations and \(v_p(G)=h\). Since \(p\nmid q_A\), exactly one of \(D-A,D+A\) has valuation \(2h\), the other zero. The identity
+  \[
+  (D-A)(E^2+AD)=DB^2+AC^2
+  \]
+  shows \(v_p(E^2+AD)\) is either \(0\) or \(2h\). Thus \(v_p(g_2)\) is even.
+
+Therefore the odd squareclass of \(g_2\) is exactly \(v q_C\).
+
+### Odd-prime valuation calculation for \(g_3\)
+
+The argument is symmetric with \(B,C\) exchanged:
+- \(p\mid u\) contributes exactly \(v_p(u)\);
+- \(p\mid q_B\) contributes exactly \(v_p(q_B)\);
+- \(p\mid v\) or \(q_C\) contributes nothing;
+- \(p\mid e\) contributes an even exponent, using
+  \[
+  (D-A)(F^2+AD)=DC^2+AB^2.
+  \]
+Hence the odd squareclass of \(g_3\) is exactly \(u q_B\).
+
+## 4. The 2-adic unit correction in \(c_2,c_3\)
+
+Let \(b=v_2(B)\), \(c=v_2(C)\), and \(\alpha=v_2(D+A)\). Since \(B/e,C/e\) are the opposite-parity legs of a primitive Pythagorean triple, \(b\ne c\) and
+\[
+v_2(G)=\min(b,c).
+\]
+Both \(D-A\) and \(D+A\) are even, and
+\[
+v_2(D-A)+v_2(D+A)=2\min(b,c).
+\]
+Thus
+\[
+\alpha<2\min(b,c)\le 2b,2c.
+\]
+Now
+\[
+E^2+AD=A(D+A)+B^2,\qquad
+F^2+AD=A(D+A)+C^2.
+\]
+The first summands have valuation \(\alpha\), while the second have valuations \(2b,2c>\alpha\). Therefore
+\[
+v_2(g_2)=v_2(g_3)=\alpha.
+\]
+By M-95, \(D+A=2q_A r_+^2\) with \(q_A\) odd, so \(\alpha\) is odd. Consequently \(z_2/g_2\) and \(z_3/g_3\) have odd real part and even imaginary part; their Gaussian unit is a square unit (\(\pm1\)), not \(i\). Hence
+\[
+[z_2]=[g_2],\qquad [z_3]=[g_3].
+\]
+Equations (3)–(7) now give
+\[
+c_2=[2g_2]=[v q_C]=Y,\qquad
+c_3=[2g_3]=[u q_B]=X,
+\]
+because \(v_2(g_2)=v_2(g_3)\) is odd and the leading factor 2 cancels it in the squareclass. This completes (1).
+
+## 5. Cross-check against the legacy relabeling code
+
+The formulas agree with the permutation behavior encoded in cuboid/model.py:
+- swapping \(B,C\) exchanges \(Y\) and \(X\), while \(c_1\) acquires the factor \([i]=[2]\);
+- choosing \(B\) or \(C\) as the distinguished odd coordinate in the same two-triangle derivation sends the first twist coordinate to \(u q_B=X\) or \(2v q_C=2Y\), matching the corresponding stored relabeling rules.
+
+This is a consistency cross-check, not an independent proof; the derivation above establishes the classes directly.
+
+## 6. The new global coordinate dictionary
+
+The older twist triple and the modern matching triple are now explicitly related:
+\[
+(c_1,c_2,c_3)\sim(Z,Y,X).
+\]
+Therefore the older \(Q(i)\)-twist descent is not using three unrelated squareclasses: its base twist coordinates are the three opposite-edge matching coordinates of the physical K4, with a single 2-adic quarter-character correction. This places the legacy genus-17 twist-cover program and the modern atom/derived-triangle program on a common squareclass input layer.
+
+It does **not** identify their covering curves, Selmer groups, or local conditions. The legacy genus-17 covers and the newer genus-five master-fiber curve remain different geometric objects.
+
+## 7. Scope and next target
+
+- The proof is conditional on the full cuboid square conditions \(E,F,G,D\in\mathbb Z\); the \(c_2,c_3\) norm-square steps use \(E,F\in\mathbb Z\).
+- It is a coordinate identity, not an obstruction to a perfect cuboid.
+- It does not identify the genus-17 Selmer set with the genus-five Kummer image or the full-five descent.
+- The next useful question is whether the common squareclass input dictionary can be lifted to compatible local Selmer conditions on the two different covering constructions. Stop if this requires an unproved isomorphism of curves or Jacobians.
+
+## 8. Crosslinks
+
+- cuboid/model.py — legacy \(s,c_1,c_2,c_3\) definition and relabeling code.
+- LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md — M-95 first-coordinate derivation.
+- OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md — physical matching classes \(X,Y,Z\).
+- DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md — \(K_A=XY,K_B=YZ,K_C=XZ\).
+- S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — physical K4 action.
+- PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md — shared \(K_3\) incidence operator.
+- research/claims.json — machine-readable claim M-97.
