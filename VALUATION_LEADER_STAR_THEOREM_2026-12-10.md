@@ -163,7 +163,7 @@ This is complementary to the genus-five sum-\(K_4\) Kummer fingerprint. That sec
 
 ## Global star-divisor corollary
 
-Grouping the odd primes of (N) by their unique leader vertex yields four pairwise-coprime squarefree factors (N_A,N_B,N_C,N_D). For every physical edge (XY), the corresponding normalized matching-triangle leg has exact (N)-supported part \(\gcd(N_{\\mathrm{odd}},L_{XY})=N_XN_Y\). Any two incident legs recover the factor of their common vertex; disjoint legs have coprime (N)-parts. The full statement and proof are in `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md`.
+Grouping the odd primes of `N` by their unique leader vertex yields four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D`. For every physical edge `XY`, the corresponding normalized matching-triangle leg has exact `N`-supported part `gcd(N_odd, L_XY) = N_X N_Y`. Any two incident legs recover the factor of their common vertex; disjoint legs have coprime `N`-parts. The full statement and proof are in `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md`.
 
 
 ## Weighted valuation refinement (M-83)
