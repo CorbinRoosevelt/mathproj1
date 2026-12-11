@@ -1,3 +1,7 @@
+## M-152 — triple-incidence squareclass confined to the L-root
+
+M-152 combines M-147, M-148, and M-150: for a hypothetical cuboid in the ordered M-146 branch satisfying E1, `sf(J(h1)) | h1,z = gcd(q_A,d_{++}) = gcd(h1,r_-)`, and `sf(J(h1))` is coprime to `r_+`. Thus every odd-exponent prime in the 81-term area–hypotenuse triple-incidence energy lies in the `d_{++}` signed Gaussian channel and the L-root; ordinary-edge and R-root contributions are invisible to this squareclass. Exact hand proof by combining the three stated formulas. Candidate-new relative to inspected sources only. This is a corollary, not an independent obstruction, E1 proof, or cuboid exclusion. Full proof: [M-152](../TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md).
+
 ## M-151 — area/triple-incidence energy compatibility
 
 M-151 eliminates the common factors in M-149 and M-150 and proves
