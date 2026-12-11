@@ -576,3 +576,12 @@ The matrix \(H\) is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwi
 [W_AW_BW_C]=[2].
 \]
 This is the M-20 pairwise-product operator after the fixed middle-coordinate correction by 2. M-97 supplies the legacy twist chart; the quarter-character theorem supplies the orientation branch; the total twist product fixes the diagonal kernel.
+
+
+## M-101 modular \(X(8)\) twist identification
+
+\[
+s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi,\qquad
+(d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y).
+\]
+This composes the legacy Gaussian parameter with the source-inspected modular \(X(8)\) twists and M-97's physical opposite-edge dictionary. The base squareclasses coincide; the covering curves and Selmer groups remain unidentified.
