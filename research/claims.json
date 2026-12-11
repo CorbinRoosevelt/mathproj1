@@ -2407,6 +2407,42 @@
           "No perfect-cuboid nonexistence consequence."
         ]
       }
+    },
+    {
+      "id": "M-126",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, the M-123 face/body cross-gcd matrix has determinant Δ Φ(λ_A,λ_B,λ_C), where Δ_X=gcd(q_X,T), Δ=Δ_AΔ_BΔ_C=gcd(Q,T), λ_X=q_X/Δ_X; and the M-124 matching/face cross-gcd matrix has determinant R² Φ(ε_E,ε_F,ε_G), where R=r_EF r_EG r_FG and ε_E=x_E/(r_EF r_EG), ε_F=x_F/(r_EF r_FG), ε_G=x_G/(r_EG r_FG). Here Φ(r,s,t)=1-rs-rt-st+2rst. Each residual triple is pairwise coprime and odd; Φ is nonnegative and even, vanishing iff at least two inputs equal 1. Thus the face/body matrix is singular iff at least two q_X divide T, and the matching/face matrix is singular iff at least two ε-coordinates are 1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; no E1 or computational assumptions.",
+      "evidence": "Direct determinant expansion of the exact M-123 and M-124 matrices. The positivity/singularity lemma follows by cases: if one input is 1, Φ=(other−1)(other−1); if all inputs are at least 2, Φ=rst(2−1/r−1/s−1/t)+1>0. Odd inputs give an even value.",
+      "depends_on": [
+        "M-123",
+        "M-124",
+        "M-125"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md",
+        "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The result is an exact determinant refinement, not a contradiction or nonexistence proof.",
+        "No assertion is made that either cross-network matrix must be nonsingular.",
+        "General gcd-matrix determinant theory is established prior art; novelty is restricted to these exact cuboid cross-network factorizations and singularity criteria.",
+        "Literature review is targeted rather than exhaustive."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_cuboid_cross_network_determinant_synthesis",
+        "prior_art": "Li (1990) and subsequent literature establish determinant formulae for gcd matrices on gcd-closed sets and divisor-chain structures. Those general results are not the same as these mixed cross-network matrices indexed by two distinct families of cuboid hypotenuses.",
+        "connection": "M-123 and M-124 supply two structured 3x3 cross-network gcd matrices. Their determinants factor through the same cubic Φ after removing the intrinsic gcd-content factors Δ and R².",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted search only; absolute priority is not claimed.",
+          "The determinant positivity is a consequence of an elementary cubic lemma and does not prove nonexistence.",
+          "No E1 conclusion follows."
+        ]
+      }
     }
   ],
   "consolidation": {
