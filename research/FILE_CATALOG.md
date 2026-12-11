@@ -1,3 +1,6 @@
+## M-87 local twist / early K3 gauge crosswalk
+- [Cross-era scan](../M87_K3_COMMON_TWIST_COMPLETION_CROSSWALK_2026-12-11.md) — M-42's q_A torsion product and M-87's two Gaussian/half-angle sign equations complete to the same K3 pairwise-sum matrix as M-20/M-94. The diagonal kernel is the same abstract gauge direction, but no arithmetic identification with M-91's global genus-five all-six twist is established. No new M-number.
+
 ## Balanced correction / secondary Euclid false-positive audit
 - `../BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md` — cross-era comparison of M-156 and M-171. The secondary factor records valuation c and a sign, while the 81-entry correction has squareclass parity min(2c, alpha) mod 2; fixed-c balanced primitive Euclid profiles show both parities. No forced bridge follows from the local theorems; global synchronization remains open.
 
