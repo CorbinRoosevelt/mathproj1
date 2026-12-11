@@ -2,7 +2,7 @@
 
 ## Latest face/body gcd-matrix theorem (M-123, 2026-12-11)
 
-Added NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. For primitive face hypotenuses F_X and primitive body hypotenuses H_Y, the exact 3x3 matrix is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]], where Q=q_Aq_Bq_C and T=D/Q. Thus every off-diagonal cross-gcd in row X is q_X, while the diagonal entry is gcd(q_X,T). The matrix product is Q^2 gcd(Q,T). Its p-adic row identifies singleton-D support versus diagonal-atom support, identifies the edge endpoint X, and distinguishes whether D or X is valuation-leading. This theorem requires only a hypothetical primitive perfect cuboid, not E1. It is a candidate novel cross-network gcd synthesis relative to targeted literature checks, not a nonexistence result.
+Added NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. For primitive face hypotenuses F_X and primitive body hypotenuses H_Y, the exact 3x3 matrix is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]], where Q=q_Aq_Bq_C and T=D/Q. Thus every off-diagonal cross-gcd in row X is q_X, while the diagonal entry is gcd(q_X,T). The matrix product is Q^2 gcd(Q,T). Its p-adic row identifies singleton-D support versus diagonal-atom support, identifies the edge endpoint X, and distinguishes whether D or X is valuation-leading. It also yields the aggregate identity gcd(F_AF_BF_C,H_AH_BH_C)=Q, so after removing Q the total face-hypotenuse product and total body-hypotenuse product are coprime. This theorem requires only a hypothetical primitive perfect cuboid, not E1. It is a candidate novel cross-network gcd synthesis relative to targeted literature checks, not a nonexistence result.
 
 
 ## Latest E1/face/body cross-network theorem (M-122, 2026-12-11)
