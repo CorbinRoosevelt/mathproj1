@@ -6,6 +6,10 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
+## New conditional global prime-count constraint (2026-12-10)
+
+Added M-93, the four-prime lower bound `omega(N_odd) >= 4` for a hypothetical primitive perfect cuboid, conditional on M-80's externally formalized edge-prime bounds. The proof counts at least seven odd-prime incidences across the three edges and uses primitivity to show each prime covers at most two edges. Composing with M-83, each of the three primitive matching triangles must distribute at least four N-primes across its two legs, one leg per prime. The four-prime incidence bound is sharp as an abstract support pattern, so this count alone cannot be improved to five. The external Lean source was inspected but not rebuilt here; M-93 is therefore marked conditional. See `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` and `four_odd_prime_global_bound_audit.py`.
+
 ## M-theorem consolidation (2026-12-10)
 
 The active M-claim database has been reduced from 54 original component claims to 7 overarching theorem families, M-75–M-81. This is lossless consolidation: old IDs M-01–M-54 are assigned exactly once through two archived intermediate family layers; all original and intermediate registries are preserved in dated archive JSON files. No supporting note or audit script was deleted or renamed. Read [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the unified prime-local architecture, theorem statements, scopes, non-results, and next questions.
