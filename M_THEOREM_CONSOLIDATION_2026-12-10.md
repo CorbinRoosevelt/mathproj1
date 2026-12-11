@@ -242,3 +242,8 @@ For \(p=3,5\), the legacy twist support window from M-95 is \(\{e,q_A\}\), while
 
 - **M-97 — full legacy twist dictionary.** The older Gaussian twist triple is \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), where \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), and \(\epsilon=1\) iff \(v_2(B)<v_2(C)\). The proof uses the two Gaussian norm-square identities for \(s^2\pm1\) and prime-by-prime gcd valuations. See LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md.
 - **M-98 — B-star transversal.** For (p=5), M-92 and M-75 give the B-star support ({v,e,q_B}); it intersects the three M-97 twist pairings ({e,q_A},{v,q_C},{u,q_B}) in ({e},{v},{q_B}), one atom per matching. At (p=3), the possible shared channels are (c_1/e) and (c_2/v), while (c_3) is excluded. See LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md.
+
+
+## Component crosslink M-99 (2026-12-10)
+
+M-94's physical derived-triangle map \(T=HO\) and genus-five fifth-factor map \(\Phi=H\Pi\) share the same \(K_3\) incidence operator \(H\). M-97 gives the legacy twist chart \((X,Y,Z)=(c_3,c_2,2^\epsilon c_1)\). Thus the old \(Q(i)\) twist triple is a third coordinate chart on the common matching-character interface; the precompressions and covering curves remain distinct. See LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md.
