@@ -634,14 +634,13 @@ See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), [
 
 ## 15. Main-branch update: the B-star is a transversal of the legacy twist matchings (M-98)
 
-M-97 identifies the legacy twist supports with the three physical opposite-edge pairs:
+M-97 identifies the legacy twist supports with the physical opposite-edge pairs:
 \[
 c_1\sim(e,q_A),\quad c_2\sim(v,q_C),\quad c_3\sim(u,q_B).
 \]
-For 5-adic support, M-92 and M-75 confine weighted-sum divisibility to the B-star \(\{v,e,q_B\}\). At 3, M-92 only forces divisibility of (B), and the only possible twist overlaps are (c_1/e) and (c_2/v). The B-star therefore selects exactly one atom from each twist pair: \(e\) for \(c_1\), \(v\) for \(c_2\), and \(q_B\) for \(c_3\). This is a precise three-channel support alignment; it does not prove any valuation equality or Kummer sign relation.
+For \(p=5\), M-92 and M-75 confine weighted-sum support to the B-star \(\{v,e,q_B\}\), which selects one atom from each pair: \(e\) for \(c_1\), \(v\) for \(c_2\), and \(q_B\) for \(c_3\). At \(p=3\), M-92 only forces \(3\mid B\); the possible overlaps are \(c_1/e\) and \(c_2/v\), with \(c_3\) excluded. This is a precise support alignment, not a valuation equality or Kummer-sign relation.
 
 See [M-98](LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md), [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), and [M-92](WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md).
-
 
 ## 16. Main-branch update: a three-way common K3 interface (M-99)
 
