@@ -1,3 +1,7 @@
+## M-162: congruent-number product versus six-leg / nine-hypotenuse quotient
+
+M-76 gives [t1 t2 t3]=[N]. M-161 gives [L6/prod(H9)]=[2NDZ]. Dividing yields [L6/(prod(H9)t1t2t3)]=[2DZ]. Since D and Z are odd, v2(2DZ)=1, so this class is nontrivial and the two compared squareclasses are always distinct. The odd component [DZ] is not shown constant. This is an exact early/late cross-family synthesis, not a cuboid obstruction. Full note: CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md.
+
 ## M-160: M-100 quarter-character class to M-159 nine-network class
 
 M-100 proves [W_AW_BW_C]=[2]. M-159 proves [P Pi_A G_3]=[2]. Dividing gives [Pi_A G_3/(W_AW_BW_C)]=[P], exactly synchronizing the early legacy Gaussian/quarter-character coordinates with the later nine-area / nine-hypotenuse incidence network. The external yachi/lean-playground theorem `gcd_prod_ne_two_pow_mul_sq` proves P is not 2^k times a square, so the quotient has nontrivial odd squarefree part. The ratio is a hand-proved composition; the nontriviality theorem is external source-inspected. Full note: QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md.
