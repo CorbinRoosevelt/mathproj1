@@ -1,3 +1,17 @@
+## M-159 — six-atom area / three-fold hypotenuse square product
+
+**Question.** Does the product of all nine primitive triangle areas, multiplied by the three-fold gcd energy of the nine primitive hypotenuses, have a squareclass controlled only by the six physical gcd atoms?
+
+**Answer.** Yes. Put P=uveQ, Z=EFG/P, and use M-140/M-142 notation W,R,Delta. Then
+\[
+\boxed{P\left(\prod_{U\in\mathcal A_9}U\right)\mathfrak G_3(\mathcal H_9)=2(DEFGWR^4\Delta)^2.}
+\]
+Hence the squarefree kernel is exactly 2, or equivalently \([\Pi_{\mathcal A}\mathfrak G_3]=[2P]\) in \(\mathbb Q^*/\mathbb Q^{*2}\). The proof is the exact cancellation of M-142's \(2DEFGW^2\), M-140's \(DZ R^8\Delta^2\), and M-139's \(PZ=EFG\).
+
+**Literature/evidence.** Targeted searches and inspection of Dragan (2014), Plick (2017), Colman (1994), and AMRAL common-hypotenuse work found adjacent Pythagorean, Gaussian, and segment-divisibility results but no equivalent combined nine-area / three-fold hypotenuse gcd-energy identity. Candidate-new relative to inspected corpus only. Exact hand derivation by substitution; no computation or formalization claimed.
+
+**Limit.** Direct cross-theorem corollary, not an independent obstruction. It does not force P square, prove E1, eliminate any support stratum, or prove nonexistence. No absolute priority claim. Full note: [M-159](../SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md).
+
 ## M-158 — failure of the nine-area cubic-LCM analogue
 
 **Question.** Does M-139's identity Σ_{K∈H9}v_p(K)=3 max v_p(K) extend to the nine primitive triangle areas?
