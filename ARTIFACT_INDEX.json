@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 234,
+  "count": 235,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1474,6 +1474,13 @@
       "size_bytes": 3242,
       "kind": "verification_script",
       "description": "Bounded exact regression of M-114 across 800 admissible local valuation states through endpoint valuation 16."
+    },
+    {
+      "path": "FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "f43848b57208a590ab5be380dce36192f2f7dad6",
+      "size_bytes": 5314,
+      "kind": "research_note",
+      "description": "M-115 conditional composition of M-110 and M-114: at least five odd primes divide all four vertex-star products."
     }
   ]
 }
