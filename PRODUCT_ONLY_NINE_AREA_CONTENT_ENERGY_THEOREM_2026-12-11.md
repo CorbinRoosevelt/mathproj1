@@ -59,7 +59,7 @@ In the M-146 ordered product-only normal form put
 \[
 x=E-B,\qquad y=F-C,\qquad z=D-G,
 \]
-so \(x(E+B)=y(F+C)=z(D+G)=A^2\). Let \(h_1\) be the full prime-power part of the product-only gcd supported on primes dividing exactly one of \(x,y,z\). Its coordinate factors are
+so \(x(E+B)=y(F+C)=z(D+G)=A^2\). Assume the M-146 ordered-branch conditions \(x>y>z>0\), \(\gcd(x,y,z)=1\), and \(y^2\ne xz\). Let \(h_1\) be the full prime-power part of the product-only gcd supported on primes dividing exactly one of \(x,y,z\). Its coordinate factors are
 \[
 h_1=h_{1,x}h_{1,y}h_{1,z},
 \]
