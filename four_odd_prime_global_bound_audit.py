@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite combinatorial audit for M-93.
+"""Finite combinatorial audit for M-108.
 
 The mathematical proof is the incidence count in
 FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md. This script verifies that:
