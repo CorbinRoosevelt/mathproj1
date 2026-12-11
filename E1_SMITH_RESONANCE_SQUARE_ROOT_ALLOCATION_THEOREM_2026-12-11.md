@@ -144,6 +144,8 @@ The theorem is not merely the observation that the E1 factors are squares. It id
 \]
 Thus the common E1 layer \(q_Bq_C\), the residual body content \(T\), and the face/body Smith overlap are tied together at the level of the two individual coprime square roots. M-128 had localized the resonance divisor inside \(\Delta_B\Delta_C\), but did not state where its prime powers sit in the two E1 roots. M-141 shows that each resonance prime, together with the entire corresponding atom prime power, is placed on exactly one square side.
 
+In M-140 notation, this identifies the (q_Bq_C)-part (Delta_BDelta_C) of the diagonal overlap (Delta=gcd(Q,T)), the same factor that enters the complete nine-hypotenuse gcd-energy spectrum. Thus the new identity resolves how that part of the nine-triangle energy is carried by the two E1 roots.
+
 The result gives a concrete target for the unresolved q_B/q_C orientation problem: a proof of E1 must control not only the local selector \(\lambda_p\), but the global distribution of the full \(\Delta_B\Delta_C\)-content between the two coprime roots \(r_+\) and \(r_-\). It does not determine that distribution globally or make either Smith matrix nonsingular.
 
 ## 5. Prior art and novelty assessment
