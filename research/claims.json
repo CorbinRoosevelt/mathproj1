@@ -2345,6 +2345,30 @@
           "No perfect-cuboid nonexistence consequence."
         ]
       }
+    },
+    {
+      "id": "M-124",
+      "statement": "For a hypothetical primitive perfect cuboid, set x_E=E/(v q_C), x_F=F/(u q_B), x_G=G/(e q_A), r_EF=gcd(x_E,x_F), r_EG=gcd(x_E,x_G), r_FG=gcd(x_F,x_G), Z=x_Ex_Fx_G. Then gcd(x_E,x_F,x_G)=1 and r_EF,r_EG,r_FG are pairwise coprime. The matching/face gcd matrix with rows h_A,h_B,h_C and columns F_A,F_B,F_C is [[r_EG*r_FG,x_F,x_E],[x_G,r_EF*r_FG,x_E],[x_G,x_F,r_EF*r_EG]]. Its diagonal product is (r_EF*r_EG*r_FG)^2 and its full nine-entry product is (Z*r_EF*r_EG*r_FG)^2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; no E1 assumption.",
+      "evidence": "M-116 gives h_A=x_Ex_F, h_B=x_Ex_G, h_C=x_Fx_G, Z integer and gcd(Z,D)=1. A common prime of all three x factors is odd and would divide E,F,G; the identities 2A^2=E^2+F^2-G^2 and cyclic analogues then contradict gcd(A,B,C)=1. Pairwise gcd decomposition follows primewise from the absence of a common prime.",
+      "depends_on": [
+        "M-105",
+        "M-116",
+        "M-117",
+        "M-123"
+      ],
+      "source_files": [
+        "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md",
+        "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No proof that any of r_EF,r_EG,r_FG is 1; pairwise overlaps may be nontrivial.",
+        "The theorem is a necessary structural identity and gives no nonexistence result.",
+        "Novelty assessment is targeted rather than an absolute priority certificate."
+      ]
     }
   ],
   "consolidation": {
