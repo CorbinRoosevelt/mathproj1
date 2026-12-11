@@ -3117,6 +3117,45 @@
           "No E1 or nonexistence conclusion follows."
         ]
       }
+    },
+    {
+      "id": "M-160",
+      "statement": "For every hypothetical primitive perfect cuboid, if Pi_A is the product of the nine primitive triangle areas, G_3 the three-fold gcd energy of the nine primitive hypotenuses, W_AW_BW_C the M-100 quarter-character product, and P=uveq_Aq_Bq_C the six-atom product, then [Pi_A*G_3/(W_AW_BW_C)]=[P] in Q*/Q*². Hence the ratio has the same nontrivial odd squarefree part as P.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral body diagonal; squareclass identity composes M-100 and M-159. Nontriviality imports the external yachi Lean theorem.",
+      "evidence": "Exact hand proof by dividing M-159's [P Pi_A G_3]=[2] by M-100's [W_AW_BW_C]=[2]. The external yachi/lean-playground source LeanPlayground/PerfectCuboid/BeauvilleLambda.lean proves P is not 2^k m^2, so its odd squarefree part is nontrivial. External source inspected, not rebuilt here.",
+      "depends_on": [
+        "M-75",
+        "M-83",
+        "M-97",
+        "M-100",
+        "M-139",
+        "M-140",
+        "M-142",
+        "M-159"
+      ],
+      "source_files": [
+        "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md",
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md",
+        "SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "The squareclass identity is a direct synthesis, not an independent obstruction.",
+        "The nontriviality refinement depends on an external Lean theorem source-inspected but not rebuilt in this repository during this task.",
+        "No E1 proof, support-stratum exclusion, or perfect-cuboid nonexistence conclusion follows.",
+        "Novelty is candidate-new relative to targeted inspection only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_branch_squareclass_synchronization_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "M-100 supplies the quarter-character product class [2]; M-159 supplies the area/three-fold hypotenuse product class [2] after weighting by P. The inspected yachi/lean-playground BeauvilleCharacters.lean theorem proves P is not 2^k times a square, but does not state the ratio between these two products. Colman (1994), Dragan (2014), and Plick (2017) supply adjacent Gaussian, Pythagorean, and divisibility results, not the exact synchronization.",
+        "connection": "The ratio of the late nine-network product to the early quarter-character product has squareclass P. The external Beauville invariant theorem proves this odd class is nontrivial, synchronizing M-100's K3/legacy Gaussian twist layer with M-159's nine-network incidence layer.",
+        "caveats": [
+          "Exact ratio is a composition of existing repository theorems.",
+          "External Lean source was inspected, not locally rebuilt.",
+          "No absolute priority claim."
+        ]
+      }
     }
   ],
   "consolidation": {
