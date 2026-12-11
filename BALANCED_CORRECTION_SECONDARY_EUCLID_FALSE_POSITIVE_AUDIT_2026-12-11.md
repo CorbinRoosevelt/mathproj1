@@ -91,7 +91,7 @@ The full cross-era comparison gives the following division of labor:
 - **M-171:** computes the 81-entry correction, whose squareclass depends on (1).
 - **M-172/M-173:** concern the eighteen-triangle aggregate and the six-leg/eighteen-network quotient on their stated support domains; they do not add a relation between (\alpha\) and the M-156 sign.
 
-The apparent bridge fails at a precise point: M-156 records which *signed factor* contains (p^c), whereas M-171 counts gcd overlap against the normalized face hypotenuse and so needs (\alpha). The secondary sign is not a substitute for that overlap magnitude.
+The apparent bridge fails at a precise point: M-156 records which *signed factor* contains (p^c), whereas M-171 counts gcd overlap against the normalized face hypotenuse and so needs (\alpha). The local secondary sign is not a substitute for that overlap magnitude. What remains open is whether positivity and global integrality of the two roots, together with the other body-Gaussian representations, impose an additional relation absent from the local theorem.
 
 This is also consistent with the early M-75–M-79 architecture: physical atom support, F2 squareclass observations, Kummer sum-edge observations, and Gaussian/E1 channels are distinct coordinate systems. The early decoder and Kummer maps do not by themselves lift support bits to all endpoint valuation magnitudes. The later balanced-prime results are a concrete instance of that limitation, not a contradiction to the early support theorems.
 
