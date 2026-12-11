@@ -945,3 +945,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Two-adic quarter-character / eighteen-network crosswalk (M-174)
 - `TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md` — exact 2-adic completion of M-173: the eighteen-network quotient records the larger even-edge valuation parity, while M-100's individual quarter-character records the smaller-edge parity after the ordering correction. The fixed total quarter-character product alone is a false positive.
+
+
+## Nine-area content / balanced cross-gcd coprimality audit
+- [Cross-era audit](../NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md) — proves the M-142 nine-area common content Γ is coprime to the M-171 balanced-overlap correction B. The disjointness is exactly the unequal-endpoint versus equal-endpoint split; no new M-number or cuboid obstruction.
