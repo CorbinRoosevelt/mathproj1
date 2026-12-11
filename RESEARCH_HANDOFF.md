@@ -1,3 +1,5 @@
+> **Canonical-branch update (2026-12-10):** This handoff was originally authored on \`ccr-92cf07cd-v02ct4\`. The \`main\` branch is now the canonical working branch after the three-parent consolidation of the former \`main\`, \`ccr\`, and \`research/internet-update\` snapshots. All new research updates belong on \`main\`. The branch name and commit SHAs in the historical header/body below describe the source snapshot and must not be followed as current branch instructions. See [the consolidation audit](BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md) and the live [repository index](research/repository_index.json).
+
 # Research handoff — Cipollini 968-fiber audit
 
 Last updated: 2026-12-08
