@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "384c468f4b55937afc2e3d602f21f92e1f9f2568",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 247,
+  "count": 248,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -80,6 +80,13 @@
       "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
     },
     {
+      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+      "blob_sha": "ad0bead650deca4a039aa09c1f7fa2f079e871f2",
+      "size_bytes": 8936,
+      "kind": "research_note",
+      "description": "M-164 balanced ordinary-edge prime visibility signature across the N_odd star, matching legs, nine hypotenuses, E1 roots, and secondary Euclid factors."
+    },
+    {
       "path": "brahmagupta_e1_gcd_square_split_audit.py",
       "kind": "verification_script",
       "description": "Bounded exact audit for M-44: f1=R*L, gcd(R,L)=q_B*q_C, and the two normalized square tests.",
@@ -118,6 +125,12 @@
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
       "kind": "verification_script"
+    },
+    {
+      "path": "CROSS_NETWORK_AREA_HYPOTENUSE_SQUARECLASS_AUDIT_2026-12-11.md",
+      "blob_sha": "22b23a2ad3d7d8336254966b65a736c779ab3fc1",
+      "size_bytes": 7976,
+      "kind": "research_note"
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
@@ -682,6 +695,13 @@
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
     },
     {
+      "path": "NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
+      "kind": "research_note",
+      "description": "M-167: every physical odd squarefree support prime occurs in the product of the nine primitive areas; exact support-type valuation formulas complement M-163's nine-hypotenuse visibility."
+    },
+    {
       "path": "nine_triangle_cross_gcd_row_column_audit.py",
       "blob_sha": "2bced6214885a532329195c2e1b0b4adeafa923d",
       "size_bytes": 3429,
@@ -813,6 +833,13 @@
       "blob_sha": "b30e7091950cf811b319f63442b57f1c984d83d2",
       "size_bytes": 1719,
       "kind": "python_source"
+    },
+    {
+      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
+      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
+      "size_bytes": 7528,
+      "kind": "research_note",
+      "description": "M-162 exact squareclass bridge between the K4 quarter-character product, six normalized matching legs, and nine-hypotenuse three-fold gcd energy; quotient class is sf(ABCD/2)."
     },
     {
       "path": "README.md",
@@ -1546,26 +1573,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
-      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
-      "size_bytes": 7528,
-      "kind": "research_note",
-      "description": "M-162 exact squareclass bridge between the K4 quarter-character product, six normalized matching legs, and nine-hypotenuse three-fold gcd energy; quotient class is sf(ABCD/2)."
-    },
-    {
-      "path": "CROSS_NETWORK_AREA_HYPOTENUSE_SQUARECLASS_AUDIT_2026-12-11.md",
-      "blob_sha": "22b23a2ad3d7d8336254966b65a736c779ab3fc1",
-      "size_bytes": 7976,
-      "kind": "research_note"
-    },
-    {
-      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
-      "blob_sha": "ad0bead650deca4a039aa09c1f7fa2f079e871f2",
-      "size_bytes": 8936,
-      "kind": "research_note",
-      "description": "M-164 balanced ordinary-edge prime visibility signature across the N_odd star, matching legs, nine hypotenuses, E1 roots, and secondary Euclid factors."
     }
   ]
 }
