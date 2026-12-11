@@ -696,3 +696,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Exact E1/physical atom identification
 - [M-105 E1 cross-gcds equal physical K4 atoms](../E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md) — proves exact integer equality of the three E1 cross-gcds and body-diagonal K4 atoms.
+
+
+- GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md — M-106 global E1 prime allocation: common-content primes, signed q_A channel, and remaining residual-exponent obstruction.
