@@ -33,7 +33,7 @@ The Lean/Mathlib scaffold is in `Mathproj/`, with project configuration at the r
 
 - A proved statement, conditional theorem, conjecture, finite computation, heuristic, and open question are not interchangeable. Use the claim ledger and each document's stated scope.
 - Preserve original research notes and scripts. Corrections should be additive and explicit; do not silently erase a failed route or superseded argument.
-- The former `main`, `ccr`, and `research/internet-update-2026-12-09` histories are retained as merge parents. Divergent versions of files with the same path are preserved under [`_branch_archive/`]( _branch_archive/ ).
+- The former `main`, `ccr`, and `research/internet-update-2026-12-09` histories are retained as merge parents. Divergent versions of files with the same path are preserved under [`_branch_archive/`](_branch_archive/).
 - The separate `968-fibers-(Cipollini)` branch is an external project snapshot and is intentionally not folded into this repository's canonical research tree.
 
 ## Branch consolidation record
