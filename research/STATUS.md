@@ -1,3 +1,11 @@
+## Cross-theorem audit — eighteen-object product / area-to-hypotenuse ratio redundancy
+
+The apparent two squareclass invariants are identical:
+\[
+[\Pi_A\Pi_H]=[\Pi_A/\Pi_H]=[2P],\qquad P=uveq_Aq_Bq_C.
+\]
+The expressions differ by the square \(\Pi_H^2\); M-116/M-139/M-142 evaluate the common class. Primewise, M-172's minimum-endpoint parity and the ratio's atom character are the same bit. M-173's maximum-endpoint parity is complementary on \(N_{\rm odd}\), because endpoint valuations sum to an odd number; it is not an independent second bit. This is a genuine consistency identity but a false positive as a new invariant or obstruction. No E1 or nonexistence conclusion. Full audit: EIGHTEEN_PRODUCT_AREA_RATIO_SQUARECLASS_REDUNDANCY_AUDIT_2026-12-11.md.
+
 ## M-173 — six-leg / eighteen-triangle valuation-leader quotient
 
 **Status: proved in scope; candidate-new cross-network synthesis relative to targeted literature inspection only.** M-161 gives the six-leg/nine-hypotenuse quotient squareclass [2NDZ], and M-142 gives the nine-area product 2DEFGW². Using EFG=PZ yields the exact identity [L6/Pi18]=[NP], where P is the product of the six physical gcd atoms and Pi18 is the product of all eighteen primitive triangle areas and hypotenuses. Primewise, for every odd p|N_odd, the quotient valuation parity is the parity of the unique largest endpoint valuation: on singleton support this is the odd singleton valuation; on a two-vertex atom it is 1+min(r,s)=max(r,s) mod 2 because r+s is odd. Thus the quotient recovers M-83's valuation-leader parity. It does not identify the leader vertex by itself, control primes outside N_odd, prove E1, or prove nonexistence. Targeted literature inspection found adjacent cuboid/Gaussian/congruence work but no equivalent six-leg/eighteen-triangle quotient or leader-parity law. Full proof: `SIX_LEG_EIGHTEEN_TRIANGLE_VALUATION_LEADER_QUOTIENT_THEOREM_2026-12-11.md`.
