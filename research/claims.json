@@ -1601,6 +1601,27 @@
           "The five-prime lower bound is a cross-source synthesis, not a new proof of Korec's theorem."
         ]
       }
+    },
+    {
+      "id": "M-96",
+      "statement": "For each normalized primitive face triangle, every odd prime dividing the signed difference of its squared legs is 1 or 7 mod 8, and the parity of the 7 mod 8 prime valuations in its absolute value records whether the odd leg is shorter. On the A-C face, the fifth-half exceptional weighted pair (VE+UG, VE-UG) inherits the exact inert-prime parity 1_{C>A}.",
+      "status": "hand_proof_in_scope",
+      "scope": "All three normalized face triangles of every hypothetical primitive perfect cuboid with integral body diagonal; fifth elliptic-half weighted-sum interpretation in the standard genus-five/master coordinates.",
+      "evidence": "Hand proof from primitive Pythagorean triple parity, quadratic reciprocity, and M-90's exact weighted sum-difference product identity; bounded factorization regression through hypotenuse 5000.",
+      "depends_on": [
+        "M-90"
+      ],
+      "source_files": [
+        "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+        "exceptional_weighted_sum_inert_prime_audit.py",
+        "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not force the inert prime to divide N or a physical gcd atom.",
+        "Does not prove a global Selmer obstruction or exclude perfect cuboids.",
+        "External priority of the repository-specific cross-coordinate synthesis has not been established."
+      ]
     }
   ],
   "consolidation": {
