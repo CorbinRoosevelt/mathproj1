@@ -123,3 +123,8 @@ The quarter-character products satisfy
 ([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3).
 \]
 After dividing the middle coordinate by 2, they are exactly the same \(K_3\) pairwise-product map. The branch-dependent \(2^\epsilon\) cancels against the quarter-character square/twice-square choice. See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
+
+
+## 9. Modular \(X(8)\) chart (M-101)
+
+M-101 proves the legacy parameter \(s\) equals the modular parameter \(\xi\), and the modular twist triple is \((d_1,d_2,d_3)=(2c_1,c_3,c_2)\). Thus the common matching interface has a fourth explicit chart: physical opposite-edge classes \((X,Y,Z)\), legacy twists \((c_1,c_2,c_3)\), modular twists \((d_1,d_2,d_3)\), and the genus-five K3 incidence coordinates. The underlying curves remain distinct.
