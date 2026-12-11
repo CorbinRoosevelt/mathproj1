@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "115428798ae6499f9ad75b66f62188e4d0efbc20",
-  "count": 540,
+  "count": 541,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -445,6 +445,12 @@
       "path": "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
       "blob_sha": "a13c2252e9d4576f6f4cbfa954f4fa252a781123",
       "size_bytes": 6371,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+      "blob_sha": "ad0bead650deca4a039aa09c1f7fa2f079e871f2",
+      "size_bytes": 8936,
       "category": "research_note"
     },
     {
@@ -1864,6 +1870,12 @@
       "category": "research_note"
     },
     {
+      "path": "NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
       "blob_sha": "2285982ed6e00b5f5811db562b106874f7888f17",
       "size_bytes": 7438,
@@ -2180,6 +2192,12 @@
       "blob_sha": "b30e7091950cf811b319f63442b57f1c984d83d2",
       "size_bytes": 1719,
       "category": "computational_script"
+    },
+    {
+      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
+      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
+      "size_bytes": 7528,
+      "category": "research_note"
     },
     {
       "path": "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md",
@@ -2878,6 +2896,12 @@
       "category": "research_note"
     },
     {
+      "path": "SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md",
+      "blob_sha": "d3ae5260fd856686544feca3bcaf80a09546c941",
+      "size_bytes": 7598,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md",
       "blob_sha": "fc65d3428a524229e5d5c996884b5ef3520cba7b",
       "size_bytes": 5490,
@@ -3224,24 +3248,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
-      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
-      "size_bytes": 7528,
-      "category": "research_note"
-    },
-    {
-      "path": "SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md",
-      "blob_sha": "d3ae5260fd856686544feca3bcaf80a09546c941",
-      "size_bytes": 7598,
-      "category": "research_note"
-    },
-    {
-      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
-      "blob_sha": "ad0bead650deca4a039aa09c1f7fa2f079e871f2",
-      "size_bytes": 8936,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
