@@ -61,6 +61,15 @@ r=\frac{h+g}{2},\qquad s=\frac{h-g}{2},
 \]
 where \(h=v_p(Q_Y)\) and \(g=v_p(Q_Z)=v_p(Q_W)\). In the singleton case, \(r\) is the common value of the three non-leading coordinates. Thus the four star products alone recover, prime by prime, the support type, the supporting physical atom, the valuation leader, and all nonzero vertex valuations.
 
+### Global divisibility corollary
+
+Every one of the four valuations in (1) or (2) is a positive odd integer. Therefore every odd prime dividing \(N_{\rm odd}\) divides **each** of the four star products, not merely their total product:
+\[
+\boxed{N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D).}
+\tag{3}
+\]
+More precisely, for every \(p\mid N_{\rm odd}\), all four \(v_p(Q_X)\) are odd; their minimum is \(r\) in the singleton case and \(r-s\) in the two-vertex case. Thus the common divisor in (3) carries the full odd squarefree area class, while its four valuation exponents retain the decoder pattern above.
+
 ## 3. Proof
 
 The M-83 weighted star theorem says that the only normalized legs divisible by \(p\) are the three edges incident to the unique valuation-leading vertex. In singleton support at \(X\), each of these three legs has valuation \(r\); every other normalized leg is a \(p\)-unit. Therefore \(Q_X\), which contains all three incident legs, has valuation \(3r\). For each \(Y\ne X\), the product \(Q_Y\) contains exactly one of the three star legs, namely \(L_{XY}\), and its other two factors are units. Hence \(v_p(Q_Y)=r\). Since \(p\mid N_{\rm odd}\), \(r\) is odd.
