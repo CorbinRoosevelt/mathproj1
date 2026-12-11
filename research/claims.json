@@ -2190,8 +2190,7 @@
         "e1_parameter_product_gcd_audit.py"
       ],
       "depends_on": [
-        "G-02",
-        "G-03"
+        "G-02"
       ],
       "gaps": [
         "This is a derived necessary condition, not a contradiction or a proof of E1.",
