@@ -1,3 +1,12 @@
+## M-139 — nine-triangle valuation trichotomy and cube-LCM law
+
+For every hypothetical primitive perfect cuboid, the nine primitive face/body/matching hypotenuses have a complete primewise support classification. A prime dividing (D) occupies exactly 3 or 4 entries, with the diagonal-atom valuation rule of M-121. A prime dividing (Z=x_Ex_Fx_G) occupies exactly 3 or 5 entries: because (gcd(x_E,x_F,x_G)=1), it divides exactly one or two x-coordinates, and the face/matching valuation vector is forced. In every case the sum of the nine valuations is three times their maximum. Consequently
+[
+operatorname{lcm}(mathcal H_9)=DZ,qquad
+prod_{Kinmathcal H_9}K=operatorname{lcm}(mathcal H_9)^3.
+]
+M-121 already gave the product and D-prime allocation; M-139 completes the previously unclassified Z-prime allocation using M-124. Exact hand proof; candidate-new synthesis relative to targeted primary-source checks of Plick, Roberts, Korec, Colman, and AMRAL, not an absolute priority certificate. This is a strict structural theorem, not an E1 proof or cuboid nonexistence result. Full proof: [M-139](../NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md).
+
 ## M-138 — universal two-adic synchronization of the diagonal gcd atoms
 
 For every hypothetical primitive perfect cuboid, there is one σ∈{1,5} such that
