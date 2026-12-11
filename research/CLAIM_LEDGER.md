@@ -1,3 +1,11 @@
+## M-134 — singular matching/face core two-adic rigidity
+
+**Statement.** For a hypothetical primitive perfect cuboid, put δ₂=|v₂(B)-v₂(C)|. If the M-124 matching/face gcd matrix is singular, then δ₂=2 implies εE=εF=1 and εG≡5 (mod 8), while δ₂≥3 implies εE≡εF≡εG≡1 (mod 8). In the δ₂=2 case, εG>1 and has a prime divisor 5 (mod 8).
+
+**Evidence/status.** Complete hand proof in `SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md`. It composes M-126, M-127, M-133, and the primitive matching-triangle Euclid parametrization. Targeted literature review inspected Roberts (2010), Plick (2017), and AMRAL R26; no exact matching Smith-singularity/two-adic classification was found. Candidate novel synthesis only; not an absolute priority certificate.
+
+**Limit.** The theorem localizes the singular core but does not rule out either two-adic case, eliminate the all-odd T branch, prove E1, or prove perfect-cuboid nonexistence.
+
 ## M-132 — all-odd T-branch strengthened cross-core determinant energy
 
 Under the all-odd rank-two Kummer-T branch with q_B,q_C>1, M-131 forces C_FB nonsingular and J=1. If C_MF is nonsingular, then det(C_FB)det(C_MF) ≥ 21504 Δ_A R²; if additionally λ_A>1, the lower bound improves to 88320 Δ_A R². The proof sharpens M-130's four-index minimization using pairwise coprimality, excluding the formal index set {1,3,4,6} because the corresponding residual values 5 and 25 share a factor. The no-unit case uses the fact that residual coordinates have all prime factors 1 mod 4, giving minimal eligible pair/triple 5,13 and 5,13,17. Candidate novel branch-specific sharpening; no cuboid realizability of abstract extremal data is asserted. The C_MF-singular case is not eliminated. See [M-132](../ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md).
