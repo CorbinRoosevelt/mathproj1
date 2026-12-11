@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 130,
+  "count": 131,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -826,6 +826,12 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "three_face_inert_parity_audit.py",
+      "blob_sha": "d2a8522acba7508b8226c1117c1d5cd5605065c6",
+      "size_bytes": 1250,
+      "kind": "python_source"
     }
   ]
 }
