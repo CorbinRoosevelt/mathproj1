@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3bcf18a6a2d80f9d5bbb4ed6897043ba6bc80952",
+  "snapshot_commit": "9a980e7c27624b0466b45a0521fcfbf88c583be6",
   "count": 478,
   "entries": [
     {
@@ -395,7 +395,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "201a2a662a0f8e3d856daba5c731e15c313410e9",
+      "blob_sha": "6e264626aedf8f768af5880647ff328dabc9c439",
       "size_bytes": 56108,
       "category": "knowledge_base"
     },
@@ -1073,14 +1073,14 @@
     },
     {
       "path": "e1_parameter_product_gcd_audit.py",
-      "blob_sha": "0d3dd1b986967bdeaf6c25bdcd5fd07fa492e737",
-      "size_bytes": 2261,
+      "blob_sha": "759d52f6fc47259c8157e4a1798297e3ce1b01df",
+      "size_bytes": 2630,
       "category": "computational_script"
     },
     {
       "path": "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "1c22ad21e5ba5e67952978fd7a97ea3a003b5b0f",
-      "size_bytes": 7625,
+      "blob_sha": "5c00919ce00c0c01b22c88e6f07bdf3f2fbbd322",
+      "size_bytes": 8830,
       "category": "research_note"
     },
     {
