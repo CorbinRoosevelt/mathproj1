@@ -1,11 +1,17 @@
 {
   "schema_version": "1.2",
   "updated": "2026-12-10",
-  "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "625f160ab60b5a2f8b99ceed95312a8d2bb8869a",
-  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 123,
+  "snapshot_branch": "main",
+  "snapshot_commit": "96e62281bb77a903a3d7d8ed84deb52e976cb593",
+  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
+  "count": 206,
   "artifacts": [
+    {
+      "path": ".github/workflows/build-research-handoff-pdf.yml",
+      "blob_sha": "a7a108208f358e7e9803bda1b20210f98986580b",
+      "size_bytes": 2114,
+      "kind": "workflow"
+    },
     {
       "path": ".github/workflows/create-release.yml",
       "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
@@ -23,6 +29,12 @@
       "blob_sha": "96b7622a72a1c6d92e3927a2f494656c0797fc00",
       "size_bytes": 1950,
       "kind": "workflow"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "ca90dff5856c8a5c5e2f52dcbe22a0a6d97f0926",
+      "size_bytes": 231,
+      "kind": "build_config"
     },
     {
       "path": "80_33_primary_verbose2_frozen.txt",
@@ -129,6 +141,78 @@
       "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
     },
     {
+      "path": "cuboid/__init__.py",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/descent.py",
+      "blob_sha": "871dbb44b8951dc3c368fc9ca3fa17f969e91595",
+      "size_bytes": 1990,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/ec.py",
+      "blob_sha": "ea3dddb509c7244cf7bdd3a180ac1471846b8186",
+      "size_bytes": 2382,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/fermat.py",
+      "blob_sha": "e202f205f63c2cc014cf15802635bd3656a21c9a",
+      "size_bytes": 2324,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/gauss.py",
+      "blob_sha": "772c64fc66fd91a4ec1106ecab41f68c7423ef84",
+      "size_bytes": 8873,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/ksel.py",
+      "blob_sha": "8401a7f84f6d96c9f6f017fe372b8b5603ff0e9f",
+      "size_bytes": 2030,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/local.py",
+      "blob_sha": "f71bc511fc32ebc84b8d0cc9c8f84366d56df765",
+      "size_bytes": 3353,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/mirror.py",
+      "blob_sha": "93447fb5ef15fe47c68f71b8f431d8e95d7d126e",
+      "size_bytes": 10681,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/model.py",
+      "blob_sha": "32ac82c7424af040c1d22301f1be6b923ff7ed87",
+      "size_bytes": 2867,
+      "kind": "computational_script"
+    },
+    {
+      "path": "cuboid/qsqrt2.py",
+      "blob_sha": "66d48ad25c8aa7ae0436053039ffa37034925dda",
+      "size_bytes": 10446,
+      "kind": "computational_script"
+    },
+    {
+      "path": "data/peschmann_968_residual_fibers.csv",
+      "blob_sha": "3b29e108510ed10776335e54612e922ff6232d18",
+      "size_bytes": 24191,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "docs/research_handoff.pdf",
+      "blob_sha": "c7ad71201f38255f65bca0159090913c4a6d4b75",
+      "size_bytes": 105825,
+      "kind": "document_artifact"
+    },
+    {
       "path": "E_Z94_93_adversary_setseed20260908.m",
       "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
       "size_bytes": 707,
@@ -190,6 +274,20 @@
       "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization.",
       "blob_sha": "200d218550c77fc28bf2c5d6eb2ccffd466ee30a",
       "size_bytes": 1321
+    },
+    {
+      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
+      "size_bytes": 7488,
+      "kind": "research_note",
+      "description": "M-93: omitted triple-character pairing of six genus-five half-functions into opposite K4 edges; exact S4 stabilizer action."
+    },
+    {
+      "path": "genus_five_character_k4_s4_audit.py",
+      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
+      "size_bytes": 2092,
+      "kind": "verification_script",
+      "description": "Finite GL(3,2) stabilizer and S4 K4-edge action audit for M-93."
     },
     {
       "path": "genus_five_fifth_elliptic_half_audit.py",
@@ -284,6 +382,12 @@
       "kind": "build_config"
     },
     {
+      "path": "lean-toolchain",
+      "blob_sha": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+      "size_bytes": 25,
+      "kind": "build_config"
+    },
+    {
       "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
       "blob_sha": "01571ca4139ed045a346cf55434ac9857392c422",
       "size_bytes": 18148,
@@ -373,6 +477,12 @@
       "size_bytes": 943,
       "kind": "verification_script",
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "physical_genus_five_opposite_edge_intertwining_audit.py",
+      "blob_sha": "fd7390f6c88c5663b7f8dac95bb7f205c8b2e1be",
+      "size_bytes": 2405,
+      "kind": "computational_script"
     },
     {
       "path": "picard_lattice_volume_crosscheck.py",
@@ -469,8 +579,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
-      "size_bytes": 37640
+      "blob_sha": "7988f45fb444ef179f7c668045e237d92d130d2a",
+      "size_bytes": 3591
     },
     {
       "path": "replay_input_20260908.m",
@@ -485,12 +595,6 @@
       "kind": "transcript_or_notes"
     },
     {
-      "path": "research/claims.json",
-      "kind": "research_note",
-      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
-      "size_bytes": 107828
-    },
-    {
       "path": "research/COMPUTATION_STATUS.md",
       "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
       "size_bytes": 11438,
@@ -498,27 +602,45 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d38fae92762f182b05218a0c9a0c356a8a81432d",
-      "size_bytes": 38703,
+      "blob_sha": "8677a155d7a3c3ba2674c9e468b40833b6f38ce5",
+      "size_bytes": 42101,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
-      "size_bytes": 46684
-    },
-    {
-      "path": "research/sources.json",
-      "kind": "research_note",
-      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
-      "size_bytes": 150641
+      "blob_sha": "73ecb582e3cc2727eb854eb6119c711910dbc04c",
+      "size_bytes": 49738
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
-      "size_bytes": 90241
+      "blob_sha": "ba64107ca2605b489f45c7339970c0542cf765e2",
+      "size_bytes": 94239
+    },
+    {
+      "path": "results/funnel_shell_100_150.jsonl.gz",
+      "blob_sha": "cbaecd87e15ea0b0daafb1e5542d38907a5ebaca",
+      "size_bytes": 3688020,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "results/funnel_shell_150_200.jsonl.gz",
+      "blob_sha": "dfa5a01022702d44685c8369ff18317ca925b772",
+      "size_bytes": 7240195,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "results/funnel100.json",
+      "blob_sha": "f7442193909ffbed8cefb2e69c439fbe4105ac37",
+      "size_bytes": 1095961,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "results/funnel60.json",
+      "blob_sha": "6f72fd74b2301dc744ec7783784e222eca9ea669",
+      "size_bytes": 287357,
+      "kind": "data_or_metadata"
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -559,6 +681,384 @@
       "description": "M-84: S4 action on the cuboid surface's four square vertices induces the K4 edge action on the six gcd atoms; transported to M-22 coordinates."
     },
     {
+      "path": "scripts/case1_twist_rank_checks.py",
+      "blob_sha": "540266a4a81bf0b33d37b805fe55c5fcc1881d08",
+      "size_bytes": 1506,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/chabauty_budget.py",
+      "blob_sha": "5e6289e66cae587ce8d6cb018b9fd8b630b051d2",
+      "size_bytes": 3674,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/check_38_29_quotient_reductions.py",
+      "blob_sha": "e2a92d3b26c843739a26e6b69f14bfdc5d511ec7",
+      "size_bytes": 4575,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/close_point_orbits.py",
+      "blob_sha": "ab95c2e9e7394d04e1ed018a9c2bae90596e7943",
+      "size_bytes": 5876,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/cover_chabauty.py",
+      "blob_sha": "df6fabb54e4f1231e281ea194b7b77370290d6cd",
+      "size_bytes": 5488,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/cover_quotients.py",
+      "blob_sha": "dfd1bc4b03730854c88c1dda4c9a5693acf2b2de",
+      "size_bytes": 2033,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/cover_sieve.py",
+      "blob_sha": "f08aadc4452aaf9497894e4e2d68b76d3f2fe255",
+      "size_bytes": 7333,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/degree_one_curves.py",
+      "blob_sha": "579b22761c344c57f430426412dd9a4e52a951fa",
+      "size_bytes": 2132,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/diagnose_open.py",
+      "blob_sha": "0ce0673f09929faab205b1c879b83455c68b10a4",
+      "size_bytes": 1873,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bk_points.py",
+      "blob_sha": "8077c66283c6d3070cf8065d02b1d23072a6d0a2",
+      "size_bytes": 5372,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bodycub.py",
+      "blob_sha": "994cbbd139956bcc21f1dfc14bc6a492688f1689",
+      "size_bytes": 995,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bq_points.py",
+      "blob_sha": "c027b3eca68c8911e45408dfeb378a6679f736b8",
+      "size_bytes": 2147,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/brick_classgroups.py",
+      "blob_sha": "c30ab678ffd4dfc5dea62b1ecce38308538ad03a",
+      "size_bytes": 1511,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bricks.py",
+      "blob_sha": "7e576f4ed3dc0153fb7ed8799e0ec2afbe787c3d",
+      "size_bytes": 2023,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgecub_all.py",
+      "blob_sha": "10a8d72ec6f3dbd61f96730264e0c2602b0dde9b",
+      "size_bytes": 1035,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgecub.py",
+      "blob_sha": "a85bb0f12b073253499c84b4de6da5e1b84faaa0",
+      "size_bytes": 1092,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgeperm2.gp",
+      "blob_sha": "6516097bbcd77b130ddc92fa2483792727f173c0",
+      "size_bytes": 851,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/facecub_all.py",
+      "blob_sha": "eb4cf0e1ad3020f8c7f673de1bed21381295ea03",
+      "size_bytes": 949,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/gaussian_cuboid.c",
+      "blob_sha": "482d155cb15abcf897771a99dff69afcecc7211f",
+      "size_bytes": 2271,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_classgroups.py",
+      "blob_sha": "94495929ff35f1834997c381ae1f5be0a7054792",
+      "size_bytes": 881,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_depth.gp",
+      "blob_sha": "630834e009baf75f824391444bd9b8ec645b24f4",
+      "size_bytes": 1755,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_oddell.gp",
+      "blob_sha": "df7769ceded1e077592606fc64b286a770b3882f",
+      "size_bytes": 1471,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_sqfprimes.py",
+      "blob_sha": "1a5b2f19a8c1faffdc28eaad527564e63fb350d5",
+      "size_bytes": 1270,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/sqrt2cub.py",
+      "blob_sha": "5db2940dfb531e2ec161a0e6247b3d1e4f2a48ff",
+      "size_bytes": 1653,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/gaussian_box_pairs.py",
+      "blob_sha": "b8b17c6177df56c3c587dc7f42e19cc25316d64b",
+      "size_bytes": 2209,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/genus2_layer.py",
+      "blob_sha": "806a152bad5fbcad2263ef00c8afed81cb0501a6",
+      "size_bytes": 873,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/sp5_cartan_field.gp",
+      "blob_sha": "84126903d1ba7feda1bd33e92457929a2b6e233c",
+      "size_bytes": 489,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/sp5_search.gp",
+      "blob_sha": "3136c8b4eba3a8258ed421e247d1692b1b35c9bc",
+      "size_bytes": 520,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x049_points.gp",
+      "blob_sha": "0e2a1359b0d4ab41a6d941b694633b04d22faefb",
+      "size_bytes": 338,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x049_trace.gp",
+      "blob_sha": "f65d2f61de4ea69f6643339373a3c15646a79df9",
+      "size_bytes": 396,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_cm_check.gp",
+      "blob_sha": "e3cafdb6d70dd8cedbfc4eb447e91ba47bd2bb0c",
+      "size_bytes": 664,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_model.gp",
+      "blob_sha": "b62b46f8e81361f9a885ec440baeccdf0e5d7523",
+      "size_bytes": 630,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_param.gp",
+      "blob_sha": "4ba152110534a29313c966b25363e10a0d46db82",
+      "size_bytes": 720,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_quotient_points.gp",
+      "blob_sha": "ffc03f9736399c095dca7878e0009fcad00e701c",
+      "size_bytes": 265,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x09_norm.gp",
+      "blob_sha": "5b5e0107ef3af8d50054000cf0ffda4593dde0c2",
+      "size_bytes": 258,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/isogeny_mod3.py",
+      "blob_sha": "f8d85c766639e6b3009424901e49342dc15e3471",
+      "size_bytes": 2002,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/kummer8_symbolic.py",
+      "blob_sha": "514c7fcb591beff5de4ab52403af47e0a9d40d92",
+      "size_bytes": 1386,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/legendre_v4_twist_checks.py",
+      "blob_sha": "17e929052bafb308fd03d1cf1b0abf87d55918d0",
+      "size_bytes": 1765,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/level8_centralizer.py",
+      "blob_sha": "00241912ed79015179511061b7c8aac774f7123a",
+      "size_bytes": 5235,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/mirror_points.py",
+      "blob_sha": "10160abe6d13a27590dc7d4ebbaee892d4742051",
+      "size_bytes": 2097,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/mw_kummer_check.py",
+      "blob_sha": "b71fe92b289c4a4ca9fc4ad6088eb188ef8b964a",
+      "size_bytes": 2796,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/mw_sieve.py",
+      "blob_sha": "13a6b8e1394dd56db3fa7d7619987693db634991",
+      "size_bytes": 12313,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/quarter_triangle_rank1_search.py",
+      "blob_sha": "e0489ba36ab85659e6df0dc1b01d3254043c5fa1",
+      "size_bytes": 5405,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rank3_points.py",
+      "blob_sha": "66d528c495446046b49e40ea80c41e7c314308e9",
+      "size_bytes": 3253,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch_dc.py",
+      "blob_sha": "ce3903c55e6a813689a63191cc7a4f91352e766f",
+      "size_bytes": 3401,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch_Y.py",
+      "blob_sha": "c792424d4ba74c09057113bcd64dc083b518f737",
+      "size_bytes": 3428,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch.py",
+      "blob_sha": "ced621d8e10be06941a70561ba387b921dd92fbf",
+      "size_bytes": 3066,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/mob5.py",
+      "blob_sha": "8f5ceef44e933d98f5399eabca4aec60505f3fa4",
+      "size_bytes": 835,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/octahedral_preimages.gp",
+      "blob_sha": "f2da08a50d936d64e5243caaeefb8391cd7e3721",
+      "size_bytes": 880,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/recheck_mirror.py",
+      "blob_sha": "e189fc9e7a4971a2bc40069cbbb3056da65f7e1f",
+      "size_bytes": 1150,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/relaxed_congruences.py",
+      "blob_sha": "d3675f4fec61409b21d750b44eecab8305a3a8e8",
+      "size_bytes": 2837,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/run_funnel_shell.py",
+      "blob_sha": "bc50ee0414f8f3dcd0799d38e4a948bec6b1bc1a",
+      "size_bytes": 3834,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/run_funnel.py",
+      "blob_sha": "d8c068934787ad2e7a17c8c6765771741afde523",
+      "size_bytes": 2864,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/sieve_by_element.py",
+      "blob_sha": "9868516cf8482f6c80aa3f3fb42724e15202cf32",
+      "size_bytes": 2022,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/triangle238.gp",
+      "blob_sha": "44f3c0d6823dcd8dab24bff5e7a691b4f25fd478",
+      "size_bytes": 615,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/validate_mw_sieve.py",
+      "blob_sha": "569de9a2cbcb9e8123279c3509896e17e94e0e02",
+      "size_bytes": 1129,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_Eprime_50b.py",
+      "blob_sha": "4c5d96a307952ceb5ca456c5cf37b3d452a43136",
+      "size_bytes": 1837,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_kummer8.py",
+      "blob_sha": "fec31f3d59173f528d524b2e3930932159a4577d",
+      "size_bytes": 1813,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_l7_divisibility.py",
+      "blob_sha": "680ba740f58d7ea1a5a9fc1d25f239b362cc39be",
+      "size_bytes": 1776,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_lemma1.py",
+      "blob_sha": "763ce0f7bce0eca562f4024db03b7c96a0602506",
+      "size_bytes": 833,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_quotient_transfer.py",
+      "blob_sha": "1a23724c18e393a46d76404dd9bd4bd55185b085",
+      "size_bytes": 3199,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_theoremC_inputs.py",
+      "blob_sha": "f33ac52ae56dff4dc7bbada94f6e89a4e610bdf2",
+      "size_bytes": 2082,
+      "kind": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_theoremD.py",
+      "blob_sha": "a7bdb851467ab315d032fa9a521b9ec07a6f3592",
+      "size_bytes": 5077,
+      "kind": "computational_script"
+    },
+    {
       "path": "support_stratified_e1_common_content_audit.py",
       "blob_sha": "84f758f85ccf834770e538a9c9535ab67a9a8dcf",
       "size_bytes": 3185,
@@ -569,6 +1069,18 @@
       "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
       "size_bytes": 3433,
       "kind": "python_source"
+    },
+    {
+      "path": "tests/test_local.py",
+      "blob_sha": "48699c83318faa7c40ce10d0b0c1b7bb06dd70fa",
+      "size_bytes": 2704,
+      "kind": "computational_script"
+    },
+    {
+      "path": "tests/test_points_consistency.py",
+      "blob_sha": "9d0acb50a0748e92f4646015cbab5b00c68d2b1a",
+      "size_bytes": 3063,
+      "kind": "computational_script"
     },
     {
       "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
@@ -740,6 +1252,20 @@
       "description": "Eight-case audit of the M-86 selected/unit and odd/even triangle factor table."
     },
     {
+      "path": "weighted_sum_exceptional_prime_split_audit.py",
+      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
+      "size_bytes": 2017,
+      "kind": "verification_script",
+      "description": "Bounded primitive-Euclid audit of the M-92 exceptional prime-support dichotomy."
+    },
+    {
+      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+      "blob_sha": "d693abf3eb5e506ca10f973cdf8af83d3f4aacbd",
+      "size_bytes": 7060,
+      "kind": "research_note",
+      "description": "M-92: weighted-sum exceptional prime support; Gaussian split/inert classification and conditional physical B-star 5-adic localization."
+    },
+    {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
       "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
       "size_bytes": 11939,
@@ -752,34 +1278,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
-      "blob_sha": "d693abf3eb5e506ca10f973cdf8af83d3f4aacbd",
-      "size_bytes": 7042,
-      "kind": "research_note",
-      "description": "M-92: weighted-sum exceptional prime support; Gaussian split/inert classification and conditional physical B-star 5-adic localization."
-    },
-    {
-      "path": "weighted_sum_exceptional_prime_split_audit.py",
-      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
-      "size_bytes": 2017,
-      "kind": "verification_script",
-      "description": "Bounded primitive-Euclid audit of the M-92 exceptional prime-support dichotomy."
-    },
-    {
-      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
-      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
-      "size_bytes": 7459,
-      "kind": "research_note",
-      "description": "M-93: omitted triple-character pairing of six genus-five half-functions into opposite K4 edges; exact S4 stabilizer action."
-    },
-    {
-      "path": "genus_five_character_k4_s4_audit.py",
-      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
-      "size_bytes": 2092,
-      "kind": "verification_script",
-      "description": "Finite GL(3,2) stabilizer and S4 K4-edge action audit for M-93."
     }
   ]
 }
