@@ -1,3 +1,5 @@
+- [M-141: E1 square-root allocation of face/body overlap and Smith resonance](E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — the exact gcd of each common-content atom q_B,q_C with the two coprime E1 square roots is its face/body overlap Δ_B,Δ_C; every Smith-resonance prime, with its full atom prime power, is assigned wholly to one square root.
+
 - [M-140: complete higher gcd-energy spectrum of the nine primitive hypotenuses](NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact k-subset gcd products for k=1,...,9; the three-fold energy is DZ times a square, the four-/five-fold levels separate residual diagonal and matching overlap, and every six hypotenuses have gcd 1.
 
 - [M-139: nine-triangle valuation trichotomy and cube-LCM law](NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md) — completes the Z-prime side of M-121: every prime occupies 3, 4, or 5 of the nine primitive hypotenuses, with valuation sum three times the maximum; the nine-hypotenuse LCM is DZ and their product is its cube.
