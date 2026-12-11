@@ -1,3 +1,17 @@
+## M-149 — product-only nine-area content energy
+
+**Statement.** For a hypothetical primitive positive perfect cuboid in the product-only/master-tuple normalization, let h1=h1,x h1,y h1,z be its one-coordinate content, let A_9 be the nine primitive face/body/matching triangle areas, and let n|h1 with n_X=gcd(n,h1,X). Then
+\[
+\prod_{U\in\mathcal A_9}\gcd(n,U)=n_x^6n_y^6n_z^3\gcd(n_x,g_v)^3\gcd(n_y,g_u)^3\gcd(n_z,\Omega_A)^3\gcd(n_z,\Delta_A)^2.
+\]
+Here g_v=gcd(v,AB/v^2), g_u=gcd(u,AC/u^2), Omega_A=gcd(q_A,A/q_A), and Delta_A=gcd(q_A,T). In particular the h1 energy is h1,x^6 h1,y^6 h1,z^3 gcd(h1,Gamma)^3 gcd(h1,z,Omega_A)^3 gcd(h1,z,Delta_A)^2, with Gamma the common gcd of all nine primitive areas. Conditional on E1, M-148 splits h1 into its r_- root part, r_+ root part, and root-invisible part; the same formula applies separately to all three.
+
+**Status/evidence.** Complete hand proof by the three exhaustive one-coordinate support cases and the two strict diagonal valuation orientations. Exact local-profile regression passed 353,920 ordinary-edge and 176,960 diagonal cases through endpoint-valuation bound 80. This is a transcription regression, not an independent proof or cuboid search. No Lean formalization claimed.
+
+**Literature assessment.** Targeted inspection of Peschmann arXiv:2605.00573 §§2, 4.5–4.6, Dragan (2014), Plick (2017), and Colman (1992) did not locate the exact divisor-level nine-area energy or its E1-root refinement. Candidate-new relative to the inspected corpus only; no absolute priority claim or exhaustive MathSciNet/zbMATH, dissertation, or multilingual search.
+
+**Limit.** Necessary invariant in the product-only/master-tuple normalization. It does not eliminate a support stratum, prove E1, force T square, or prove perfect-cuboid nonexistence. Full proof: [M-149](../PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md).
+
 ## M-148 — full one-coordinate-content E1 root allocation
 
 **Statement.** For a hypothetical primitive perfect cuboid in the product-only/master-tuple normalization satisfying E1, with h1 the product-only one-coordinate content and r± the coprime roots R/(qBqC)=r+² and L/(qBqC)=r-²,
