@@ -975,3 +975,15 @@ Assuming the master-square and E1-square conditions, let \(S=gD\). If an odd pri
 For every hypothetical primitive perfect cuboid with integral body diagonal, every prime dividing one of the matching/face overlap factors \(r_{EF},r_{EG},r_{FG}\) is \(1\bmod8\). The proof uses the three face-diagonal identities: a prime dividing two face diagonals but not the third forces both \(2\) and \(-2\) to be quadratic residues. Hence all three overlap factors are \(1\bmod8\). If \(\epsilon_E=1\), then \(x_E\equiv1\pmod8\), and cyclically; thus M-132's singular matching/face case has at least two normalized face-diagonal quotients congruent to 1 mod 8. Also, the primitive matching triangles T_B,T_C have even legs with the same 2-adic valuation, giving x_E≡x_F mod 8 for every cuboid. Thus if the singular unit-epsilon pair includes ε_G, all three x-coordinates are 1 mod 8; the pair ε_E=ε_F=1 leaves x_G unrestricted by this argument. This adds a physical congruence restriction but does not eliminate the singular case.
 
 Primary note: `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md` (M-133).
+
+## M-162 — quarter-character / matching-leg / nine-hypotenuse squareclass bridge
+
+A full main-branch crosswalk from M-100 through M-161 yields the exact identity
+\[
+\left[\frac{(W_AW_BW_C)\,L6}
+{G3(H9)\,\prod_{K\in H9}K}\right]
+=\left[\operatorname{sf}(ABCD/2)\right].
+\]
+The six-atom class [P] cancels: M-142 and M-161 give the area/matching-leg quotient class [NP], while M-160 gives the area/three-fold-hypotenuse-energy quotient class [P]. This is an exact hand-proved synthesis. It uses no E1 assumption and does not prove that N is a square or that a perfect cuboid cannot exist. The targeted literature scan found adjacent congruent-number, Gaussian-cuboid, and rational-cuboid work but no equivalent quotient; priority is provisional, not exhaustive.
+
+Primary note: QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md (M-162).
