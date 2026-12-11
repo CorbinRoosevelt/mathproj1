@@ -130,3 +130,7 @@ Added `cubic_six_leg_divisibility_audit.py`. The bounded valuation-pattern check
 ## M-143 local valuation audit (2026-12-11)
 
 Added nine_triangle_area_hypotenuse_cross_gcd_audit.py. The committed script source was fetched from main and replayed verbatim in-session with exact integer arithmetic: 1,600 unequal diagonal-support pairs (edge and D valuations through 40), 1,260 admissible matching-support triples (x_E,x_F,x_G valuations through 20, at least one zero), and 40 singleton-D profiles all passed. This checks the finite local arithmetic table only; it is not a cuboid search, does not establish realizability of valuation profiles, and is not a substitute for the hand proof. The committed script was added to main; no local Lean formalization or independent second implementation is claimed.
+
+## M-144 local row/column valuation audit (2026-12-11)
+
+Added nine_triangle_cross_gcd_row_column_audit.py. The exact committed source (Git blob SHA 2bced6214885a532329195c2e1b0b4adeafa923d) was replayed and passed: 1,600 unequal diagonal-support profiles (edge and D valuations through 40), 1,260 matching-support profiles (x_E,x_F,x_G valuations through 20, at least one zero), and 40 singleton-D profiles. Every one of the nine row and nine column local sums agreed with its formula. This is bounded exact algebraic regression only; it is not a cuboid search, does not prove realizability of the valuation profiles, and does not replace the hand proof. No Lean formalization or independent CAS proof is claimed.
