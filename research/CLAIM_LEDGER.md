@@ -1,3 +1,17 @@
+## M-160 — quarter-character / nine-network squareclass synchronization
+
+**Question.** Is M-100's fixed quarter-character product class \([W_AW_BW_C]=[2]\) the same squareclass as M-159's weighted nine-area / three-fold hypotenuse product \([P\Pi_{\mathcal A}\mathfrak G_3]=[2]\)?
+
+**Answer.** Yes. Their quotient has exact class
+\[
+\boxed{\left[\frac{\Pi_{\mathcal A}\mathfrak G_3}{W_AW_BW_C}\right]=[P],\quad P=uveq_Aq_Bq_C.}
+\]
+The external yachi Lean theorem `IsPerfectCuboid.gcd_prod_ne_two_pow_mul_sq` proves this P is not \(2^k m^2\), so its odd squarefree part is greater than 1. Therefore the ratio has exactly the nontrivial odd Beauville squareclass.
+
+**Evidence/literature.** The ratio identity is a direct hand composition of M-100 and M-159. The external yachi/lean-playground `BeauvilleLambda.lean` and `BeauvilleCharacters.lean` sources supply the non-'2^k-square theorem; source-inspected, not rebuilt here. Targeted searches and inspection of Colman (1994), Dragan (2014), and Plick (2017) found no equivalent cross-branch ratio. Candidate-new relative to inspected sources only.
+
+**Limit.** This is a squareclass synchronization, not an independent obstruction. It does not prove E1, exclude any support stratum, or prove nonexistence. Full note: [M-160](../QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md).
+
 ## M-159 — six-atom area / three-fold hypotenuse square product
 
 **Question.** Does the product of all nine primitive triangle areas, multiplied by the three-fold gcd energy of the nine primitive hypotenuses, have a squareclass controlled only by the six physical gcd atoms?
