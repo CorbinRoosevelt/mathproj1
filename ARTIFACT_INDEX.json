@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 236,
+  "count": 237,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -789,8 +789,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "169321f48b7117a637280207247a9d2150757d0b",
-      "size_bytes": 7743
+      "blob_sha": "9bbe6260935075fdacbe4edd3dcbe723f0f17d6b",
+      "size_bytes": 10495
     },
     {
       "path": "replay_input_20260908.m",
@@ -803,6 +803,13 @@
       "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
       "size_bytes": 4674,
       "kind": "transcript_or_notes"
+    },
+    {
+      "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Repository-wide prior-art map for the developed mathematical methods, research software, Gaussian/Pythagorean tools, F2 atom decoders, Kummer/torsion, curves/surfaces, polynomial methods, fixed-fiber computations and formalization.",
+      "blob_sha": "81f61e04414a3b3181a5021909e66a779a5141eb",
+      "size_bytes": 24831
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -819,14 +826,14 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "b05ee652058ce5b475be4b388e0322d54f2f0861",
-      "size_bytes": 70421
+      "blob_sha": "3df90389dd5b255bcd892e5abe196334ee9674c9",
+      "size_bytes": 70939
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "b8c65334d3e1f330bf8b2bdde649581471945aba",
-      "size_bytes": 107846
+      "blob_sha": "f5e66d5b2676635b5a47d311e877a3d33d063299",
+      "size_bytes": 108700
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
