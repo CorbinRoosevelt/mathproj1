@@ -688,3 +688,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## E1 exceptional-prime signatures
 - [M-103 E1 normalization signatures](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md) — combines modular twist support and weighted-sum localization with the three E1 gcd normalization valuations.
+
+
+## Information-content and independence audit
+- [M-104 independence audit and next arithmetic target](../INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md) — separates coordinate redundancies from complementary arithmetic restrictions and identifies the valuation/sign-level bottleneck.
