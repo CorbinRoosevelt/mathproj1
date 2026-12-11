@@ -1,3 +1,6 @@
+## Universal two-adic diagonal-atom synchronization
+- [M-138 universal two-adic diagonal-atom synchronization theorem](../UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md) — one common sign synchronizes q_A,q_B,q_C modulo 8; the sign-free E1 content q_Bq_C is 5 mod 8 exactly when the smaller even-edge valuation is 2.
+
 ## Singular matching/face core to physical diagonal-atom residues
 - [M-137 singular matching/face core diagonal-atom mod-8 theorem](../SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md) — translates the singular residual-coordinate classification into exact mod-8 classes for q_A,q_B,q_C, determined by which even edge has valuation 2.
 
