@@ -1,0 +1,135 @@
+# E1 parameter-product quadratic-residue obstruction
+
+**Date:** 2026-12-10  
+**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The proposed universal local obstruction is **false**. No perfect-cuboid nonexistence result is claimed.
+
+## 1. The parameter-product form
+
+Use
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\qquad
+U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2.
+\]
+Let
+\[
+H=q_Bq_C=\gcd(W_1W_2,V_1V_2),
+\quad
+N=\frac{W_1W_2}{H},
+\quad
+M=\frac{2abmn}{H}=\frac{V_1V_2}{2H}.
+\]
+The exact M-44/M-45 reduction says that E1 is equivalent to the existence of coprime, opposite-parity positive integers \(r>s>0\) such that
+\[
+\boxed{r^2+s^2=N,\qquad rs=M.}\tag{1}
+\]
+In particular, \(\gcd(N,M)=1\).
+
+## 2. The local residue lemma
+
+**Lemma.** If (1) has a solution, then:
+
+1. \(N\equiv1\pmod8\);
+2. for every odd prime \(p\mid M\),
+   \[
+   \boxed{\left(\frac Np\right)=1.}\tag{2}
+   \]
+Equivalently, \(N\) is a square modulo \(M\).
+
+**Proof.** Since \(r,s\) are coprime and of opposite parity, exactly one is even. From
+\[
+v_2(M)=1+v_2(abmn)\ge3
+\]
+and \(rs=M\), the even one is divisible by \(8\). Hence \(r^2+s^2\equiv1\pmod8\).
+
+Now let \(p\) be an odd prime dividing \(M=rs\). Coprimality implies that \(p\) divides exactly one of \(r,s\). Reducing \(N=r^2+s^2\) modulo \(p\), the other parameter is a unit, so \(N\) is a nonzero square modulo \(p\). This proves (2).
+
+For odd prime powers, a unit is a square modulo \(p^e\) exactly when it is a quadratic residue modulo \(p\). For the 2-primary part, an odd integer is a square modulo \(2^e\), \(e\ge3\), exactly when it is \(1\bmod8\). Since \(\gcd(N,M)=1\), these conditions together are equivalent to \(N\) being a square modulo \(M\). \(\square\)
+
+This is a useful sieve: any odd \(p\mid M\) with \((N/p)=-1\), or \(N\not\equiv1\bmod8\), rules out E1 for that Master-Hit.
+
+## 3. Why the universal residue-obstruction lemma fails
+
+A tempting global strengthening would be:
+
+> Every admissible Master-Hit has either \(N\not\equiv1\pmod8\), or an odd prime \(p\mid M\) with \((N/p)=-1\).
+
+The bounded exact audit disproves this strengthening. With each Euclid parameter bounded by 100:
+
+- 2,040 primitive opposite-parity Euclid pairs were generated;
+- 270 ordered quadruples satisfied the master-square condition;
+- 116 of those passed \(N\equiv1\bmod8\);
+- 38 passed every odd-prime Legendre-symbol test;
+- 18 passed both local conditions.
+
+Thus the residue sieve removes 252 of the 270 Master-Hits, but it does not eliminate all of them. The remaining 18 are counterexamples to the **proposed universal local obstruction**, not counterexamples to E1 and not perfect cuboids.
+
+Two explicit survivors illustrate the distinction.
+
+### Survivor A: one normalized factor is already a square
+
+For
+\[
+(a,b,m,n)=(8,5,11,2),
+\]
+one obtains
+\[
+H=5,\quad N=2225,\quad M=352=2^5\cdot11.
+\]
+Here \(N\equiv1\bmod8\) and
+\[
+\left(\frac{2225}{11}\right)=1.
+\]
+But the two coprime Brahmagupta factors are
+\[
+R_0=\frac{W_1W_2+V_1V_2}{H}=2929,
+\qquad
+L_0=\frac{W_1W_2-V_1V_2}{H}=1521=39^2.
+\]
+The other factor \(2929\) is not a square, so E1 still fails.
+
+### Survivor B: both normalized factors are nonsquares
+
+For
+\[
+(a,b,m,n)=(11,8,32,13),
+\]
+one obtains
+\[
+H=1,\quad N=220705,\quad M=73216=2^9\cdot11\cdot13.
+\]
+Again \(N\equiv1\bmod8\), and
+\[
+\left(\frac{N}{11}\right)=
+\left(\frac{N}{13}\right)=1.
+\]
+Nevertheless,
+\[
+R_0=367137,\qquad L_0=74273
+\]
+are both nonsquares. Thus even complete success of the local square-residue tests does not imply the two global coprime square conditions.
+
+The companion script e1_parameter_product_quadratic_residue_audit.py reproduces the bounded enumeration using exact integer arithmetic and trial-division factorization.
+
+## 4. What this says about the missing lemma
+
+The local conditions are not the missing global fact. They only show that the hypothetical Euclid factors \(r,s\) are locally possible at every prime dividing their product. A successful global obstruction must use more than the square class of \(N\) modulo \(M\).
+
+The remaining exact target can be stated in either of two equivalent ways:
+
+- **Divisor form:** for every admissible Master-Hit, no divisor \(d\mid M\) with \(\gcd(d,M/d)=1\) and the required parity can satisfy
+  \[
+  d^2+(M/d)^2=N.
+  \]
+- **Coprime-factor form:** at least one of
+  \[
+  R_0=\frac{W_1W_2+V_1V_2}{H},\qquad
+  L_0=\frac{W_1W_2-V_1V_2}{H}
+  \]
+  is nonsquare.
+
+The second formulation is exactly the universal E1 obstruction already identified in the repository; it is not proved here. The useful advance is a rigorously proved local sieve and a finite, explicit diagnosis of its limitation. The next attempt should target a global constraint on the **actual complementary divisors** \(r,s\), using the master-square equation and six-triangle side-gluing, rather than trying to force a nonsquare residue at a prime dividing \(M\).
+
+## 5. Scope and literature boundary
+
+Peschmann's *Exponent-one blockers and a Mordell-Weil construction of Euler bricks* (arXiv:2605.00573) treats the universal E1 obstruction as a conjectural phenomenon supported by extensive factorization data. The local lemma above is elementary and is not claimed as a novel theorem in the literature. The finite audit does not establish a universal statement. See the repository's E1/M-44/M-45 notes for the exact factorization and gcd dependencies.
