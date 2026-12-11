@@ -3526,6 +3526,36 @@
           "This is a cross-family synthesis, not a new nonexistence result."
         ]
       }
+    },
+    {
+      "id": "M-172",
+      "statement": "For every hypothetical primitive positive perfect cuboid with integral face and body diagonals, the product Pi18 of all nine primitive triangle areas and all nine primitive triangle hypotenuses is exactly 2*E*F*G*Z*(D^2*Z*W)^2. For every odd p|N_odd, its valuation is 6t on singleton physical support of valuation t, and 6*max(r,s)+min(r,s) on a two-coordinate physical atom with endpoint valuations r,s; thus the atom contribution to its squareclass is min(r,s) mod 2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact global product and prime-local valuation identity for a hypothetical primitive positive perfect cuboid with integral face and body diagonals. This combines the nine-area and nine-hypotenuse networks. It does not show 2EFGZ is square, prove E1, construct a cuboid, or prove nonexistence.",
+      "evidence": "Hand proof. M-142 gives Pi_A=2DEFG W^2; M-121/M-139 give Pi_H=(DZ)^3; multiplying gives Pi18=2EFGZ(D^2ZW)^2. For p|N_odd, combine M-163's hypotenuse valuation (0 off D, 3v_p(D) on D) with M-167's four area-support profiles. The diagonal-atom cases reduce to (6a-2d)+3d=6a+d for a>d and (a+3d)+3d=a+6d for d>a. Singleton and ordinary-edge cases are immediate. No new computation or external formal verification is claimed.",
+      "depends_on": [
+        "M-75",
+        "M-107",
+        "M-112",
+        "M-121",
+        "M-139",
+        "M-142",
+        "M-163",
+        "M-167"
+      ],
+      "source_files": [
+        "EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
+        "SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md",
+        "NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Targeted literature search only; no absolute priority claim.",
+        "The factor 2EFGZ is not shown to be square.",
+        "No E1 proof, perfect-cuboid construction, or nonexistence conclusion."
+      ]
     }
   ],
   "consolidation": {
