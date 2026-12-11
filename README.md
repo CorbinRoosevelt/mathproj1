@@ -286,7 +286,7 @@ The third-wave literature synthesis now includes Zanardo–Zannier (1991), which
 
 
 ## Global star-divisor constraint
-- [Global star-divisor constraint](GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md) — packages the branch-independent weighted-star theorem into four pairwise-coprime squarefree factors (N_A,N_B,N_C,N_D), with \(\gcd(N_{\\mathrm{odd}},L_{XY})=N_XN_Y\) for all six normalized matching-triangle legs. Necessary global divisor pattern, not a nonexistence proof.
+- [Global star-divisor constraint](GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md) — packages the branch-independent weighted-star theorem into four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D`, with `gcd(N_odd, L_XY) = N_X N_Y` for all six normalized matching-triangle legs. Necessary global divisor pattern, not a nonexistence proof.
 - [Global star-divisor audit](global_star_divisor_audit.py) — bounded exact regression over singleton and two-vertex valuation supports.
 
 
