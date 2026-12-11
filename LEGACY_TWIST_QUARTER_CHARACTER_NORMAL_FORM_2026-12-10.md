@@ -149,3 +149,31 @@ The key new simplification is that the branch-dependent quarter-character theore
 - [M-99 common \(K_3\) matching interface](LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md).
 - [Derived-triangle quarter-character crosswalk](DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md).
 - [research/claims.json](research/claims.json), claim M-100.
+
+
+## 7. The three normalizer pairwise gcds are the twist coordinates
+
+The matching-normalizer matrix note proves the integer identities
+\[
+\gcd(K_A,K_B)=vq_C,\quad
+\gcd(K_A,K_C)=uq_B,\quad
+\gcd(K_B,K_C)=eq_A.
+\]
+Their squareclasses are therefore
+\[
+[\gcd(K_A,K_B)]=c_2,\quad
+[\gcd(K_A,K_C)]=c_3,\quad
+[\gcd(K_B,K_C)]=2^\epsilon c_1.
+\]
+So the legacy twist coordinates are not only opposite-edge atom pairings: they are exactly the three pairwise-intersection classes of the three derived-triangle normalizers, with the known factor \(2^\epsilon\) in the \(K_B,K_C\) intersection. This gives a second geometric reading of the M-97 dictionary.
+
+In these terms, the quarter-character normal form is
+\[
+[W_A]=[\gcd(K_A,K_B)\gcd(K_A,K_C)],
+\]
+\[
+[W_B]=2[\gcd(K_A,K_B)\gcd(K_B,K_C)],
+\qquad
+[W_C]=[\gcd(K_A,K_C)\gcd(K_B,K_C)]
+\]
+as squareclasses. The middle factor 2 is exactly the residual factor in (1).
