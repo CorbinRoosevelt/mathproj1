@@ -39,6 +39,11 @@ r_{EF}=\gcd(x_E,x_F),\quad
 r_{EG}=\gcd(x_E,x_G),\quad
 r_{FG}=\gcd(x_F,x_G).
 \]
+Put \(R=r_{EF}r_{EG}r_{FG}\). The proof below shows the intrinsic identity
+\[
+\boxed{R=\gcd(h_A,h_B,h_C).}
+\tag{0}
+\]
 
 ## 2. Theorem (M-124): exact matching/face gcd matrix
 
@@ -69,8 +74,18 @@ In particular, six entries are exact normalized face factors, while the three di
 The diagonal-entry product and the full nine-entry product are squares:
 \[
 \boxed{
+\gcd(h_A,h_B,h_C)=R,\qquad
+\gcd(h_A,F_A)=\frac{R}{r_{EF}},\quad
+\gcd(h_B,F_B)=\frac{R}{r_{EG}},\quad
+\gcd(h_C,F_C)=\frac{R}{r_{FG}}.
+}
+\tag{3a}
+\]
+In particular,
+\[
+\boxed{
 \prod_{X=A,B,C}\gcd(h_X,F_X)
-=(r_{EF}r_{EG}r_{FG})^2,
+=R^2.
 }
 \tag{3}
 \]
@@ -98,6 +113,7 @@ Hence \(p\mid A,B,C\), contradicting \(\gcd(A,B,C)=1\). Therefore
 \tag{5}
 \]
 It follows immediately that the three pairwise gcds \(r_{EF},r_{EG},r_{FG}\) are pairwise coprime, proving (1).
+Moreover, primewise a prime divides all three pair-products \(h_A=x_Ex_F,h_B=x_Ex_G,h_C=x_Fx_G\) exactly when it divides exactly two of \(x_E,x_F,x_G\). Its exponent in their common gcd is the minimum of its exponents in those two coordinates, exactly its exponent in the corresponding one of \(r_{EF},r_{EG},r_{FG}\). Since the three \(r\)-factors are pairwise coprime, this proves \(\gcd(h_A,h_B,h_C)=r_{EF}r_{EG}r_{FG}=R\).
 
 For the matrix, use
 \[
