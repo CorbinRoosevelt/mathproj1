@@ -1,3 +1,6 @@
+## Two-adic determinant-energy refinement
+- [M-136 two-adic strengthening of the all-odd T-branch determinant-energy bound](../TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md) — raises the M-132 constants on the δ₂≥3 nonsingular matching/face subbranch to 30,720 and 706,560.
+
 ## Complete two-adic residual-coordinate classification
 - [M-135 complete two-adic residual-coordinate dichotomy](../COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md) — the full cuboid class has exactly two possible residual-coordinate mod-8 patterns for each of the two-adic even-edge-gap cases; two complementary patterns force matching/face Smith nonsingularity.
 
