@@ -516,3 +516,14 @@ c_1=[s]=
 Z=[eq_A].
 \]
 Here \(e=BC\) and \(q_A=AD\) denote the corresponding physical gcd atoms (more precisely \(e=\gcd(B,C)\), \(q_A=\gcd(A,G)=\gcd(A,D)\)). The 2-factor is the Gaussian unit correction \([i]=[2]\), selected by the parity orientation of the primitive triangle \((B/e,C/e,G/e)\). This connects the older \(Q(i)\)-twist coordinate to the physical K4 matching class \(Z\) in M-20. It is a necessary squareclass identity, not a link from the genus-17 Selmer set to the genus-five Kummer system.
+
+
+## M-96 exceptional-prime support intersection
+
+For \(p=3,5\):
+\[
+\operatorname{Supp}(c_1)\subseteq\{e,q_A\},\qquad
+p\mid(VE\pm UG)\Longrightarrow p\mid B
+\Longrightarrow \operatorname{Supp}(VE\pm UG)\subseteq\{v,e,q_B\}.
+\]
+The common atom is therefore \(e\) alone. At \(p=5\), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at \(p=3\), q-atoms are units. This is a support-level intersection, not a valuation equality.
