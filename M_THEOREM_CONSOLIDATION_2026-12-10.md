@@ -246,3 +246,6 @@ For \(p=3,5\), the legacy twist support window from M-95 is \(\{e,q_A\}\), while
 ## Component crosslink M-99 (2026-12-10)
 
 M-94's physical derived-triangle map \(T=HO\) and genus-five fifth-factor map \(\Phi=H\Pi\) share the same \(K_3\) incidence operator \(H\). M-97 gives the legacy twist chart \((X,Y,Z)=(c_3,c_2,2^\epsilon c_1)\). Thus the old \(Q(i)\) twist triple is a third coordinate chart on the common matching-character interface; the precompressions and covering curves remain distinct. See LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md.
+
+
+The product is \([c_1c_2c_3]=[2^\epsilon XYZ]\), so after the known 2-adic correction the legacy twist triple also supplies the total-product normalizer for the diagonal common-twist kernel of the pairwise-product quotient.
