@@ -1859,6 +1859,28 @@
         "This identifies gcd atoms only; it does not identify the full E1 Gaussian factors with K4 edges.",
         "No additional valuation, torsion, Selmer, or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-106",
+      "statement": "For a hypothetical primitive perfect cuboid, the E1 norm factors as R L with exact gcd H=q_B q_C, and E1 is equivalent to the two coprime square conditions R/H=X^2 and L/H=Y^2; q_B/q_C residual exponents are automatically even, while in the all-odd rank-two T branch q_A primes are allocated by the signed Gaussian channel.",
+      "status": "hand_proof_in_scope",
+      "scope": "primitive opposite-parity master-tuple E1 factorization; q_A signed refinement only in the all-odd rank-two Kummer-T branch",
+      "evidence": "Exact Brahmagupta factorization and cross-gcd proof; product-diagonal q_B/q_C valuation theorem; signed Gaussian-channel theorem. This is a synthesis of component results, not a new overarching theorem family.",
+      "depends_on": [
+        "M-75",
+        "M-78",
+        "M-79"
+      ],
+      "source_files": [
+        "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not prove either normalized E1 factor is nonsquare; simultaneous master-hit quartic and six-Gaussian shared-side constraints remain unresolved.",
+        "The q_A signed statement does not extend beyond the stated all-odd rank-two T branch."
+      ]
     }
   ],
   "consolidation": {
