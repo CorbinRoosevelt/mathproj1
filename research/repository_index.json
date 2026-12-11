@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f47c2feae558f45eb8c681e1218a4b0edbc87cfc",
-  "count": 484,
+  "snapshot_commit": "fc8699c351fdf341539e6191dfa8a7103496d325",
+  "count": 485,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1985,8 +1985,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d67c957bd5d017d52f36e4c90ab27290aa1d6766",
-      "size_bytes": 13602,
+      "blob_sha": "0316d7e4c7d6b355d4e9f0365e74153b8ef376c4",
+      "size_bytes": 13887,
       "category": "documentation"
     },
     {
@@ -2069,14 +2069,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "cfdfbf4b321b29a8bb446947f72708595fbade23",
-      "size_bytes": 64014,
+      "blob_sha": "681aa629e9e5091efab48a2d0a7a8dfb21f13d35",
+      "size_bytes": 64780,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e9d05945a5d12a72f32a4b3bd0ae5d9cf9b7c75b",
-      "size_bytes": 77908,
+      "blob_sha": "bee6d9ae7325497708c88fb8ae7147cdb3c6eff5",
+      "size_bytes": 78122,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "364cab796dce9670b6365e5d80073c37bd88932d",
-      "size_bytes": 128106,
+      "blob_sha": "d12ea2d113524b889dee7325730156edad74aa3b",
+      "size_bytes": 129027,
       "category": "knowledge_base"
     },
     {
@@ -2905,6 +2905,12 @@
       "path": "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md",
       "blob_sha": "c4f573d97d1a60cf122486974c70d71361cc521a",
       "size_bytes": 10987,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
+      "blob_sha": "765cb45c62c31b78c1ca5a3d6a8a88be6e9619cf",
+      "size_bytes": 8931,
       "category": "research_note"
     }
   ],
