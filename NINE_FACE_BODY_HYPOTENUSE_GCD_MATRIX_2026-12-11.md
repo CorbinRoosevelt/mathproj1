@@ -75,6 +75,14 @@ and the product of all nine entries of the matrix is
 \tag{4}
 \]
 
+There is also an aggregate product identity:
+\[
+\boxed{\gcd(F_AF_BF_C,H_AH_BH_C)=Q,\qquad
+\gcd\!\left(\frac{F_AF_BF_C}{Q},\frac{H_AH_BH_C}{Q}\right)=1.}
+\tag{5}
+\]
+For a prime p on q_X, the face-product valuation is c=v_p(q_X), while the body-product valuation is 3d-c, which is at least c because c≤d. For primes outside Q, the face product is coprime to D and the body product divides D^3, so no other prime contributes to the gcd. The quotients are integral: each q_X divides F_X and also divides the two body hypotenuses H_Y with Y≠X.
+
 Thus the off-diagonal entries recover the full face atom \(q_X\), while the diagonal entry measures exactly the overlap between that absorbed face exponent and the residual triple-body content \(T\).
 
 ## 3. Proof
@@ -120,7 +128,7 @@ The physical support theorem gives exactly the following alternatives.
 
 1. **Singleton-\(D\) support.** Then \(p\nmid Q\), so every entry in (2) is a \(p\)-adic unit.
 2. **Diagonal-atom support \(XD\).** Put \(x=v_p(X)\). The endpoint valuations are unequal and \(v_p(q_X)=\min(x,d)\). Only row \(X\) of the matrix is nonunit:
-   - if \(x>d\), its valuation row is \((0,d,d)\), with the zero in the diagonal position;
+   - if \(x>d\), its diagonal entry has valuation 0 and each off-diagonal entry has valuation d;
    - if \(d>x\), its valuation row has diagonal entry \(\min(x,d-x)\) and both off-diagonal entries \(x\).
    
 All other rows are \(p\)-adic units.
