@@ -675,3 +675,12 @@ For every hypothetical primitive perfect cuboid, the product of the nine primiti
 ## M-122 — E1 gcd channels as face/body hypotenuse intersections
 
 Assume a hypothetical primitive perfect cuboid satisfies both the master-square and E1-square conditions, so S=gD. Then the normalized exclusive E1 gcd channel is exactly gcd(S,U1U2)/g=q_A=gcd(D,G/e), while the common parameter-product channel is gcd(S,abmn)=q_Bq_C=gcd(D,(F/u)(E/v)); individually gcd(D,G/e)=q_A, gcd(D,F/u)=q_B, and gcd(D,E/v)=q_C. For every odd p|q_X, the corresponding normalized E1 channel and face primitive hypotenuse have valuation min(v_p(X),v_p(D)); the own body hypotenuse D/q_X has the complementary valuation max(v_p(D)-v_p(X),0). Evidence: exact integer gcd proof in NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md. This is a candidate novel cross-network identification relative to the inspected literature, not a proof of E1 or nonexistence. The note also records the correction to M-120: q_A divides the master gcd g, so the raw q_A channel carries an additional v_p(g) term.
+
+
+## M-123 — face/body hypotenuse gcd matrix
+
+For every hypothetical primitive perfect cuboid, put Q=q_Aq_Bq_C and T=D/Q, and define F_A=G/e, F_B=F/u, F_C=E/v and H_X=D/q_X. Then
+\[
+(\gcd(F_X,H_Y))_{X,Y}=\begin{pmatrix}\gcd(q_A,T)&q_A&q_A\\q_B&\gcd(q_B,T)&q_B\\q_C&q_C&\gcd(q_C,T)\end{pmatrix}.
+\]
+The off-diagonal entries in row X equal q_X; the diagonal entry is gcd(q_X,T). Therefore the product of all nine entries is Q² gcd(Q,T). The p-adic matrix has a single nonunit row precisely for diagonal-atom support XD, identifies X and the valuation-leading endpoint, and is entirely a unit matrix for singleton-D support. Evidence: exact valuation proof in NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. The theorem does not require E1; the E1 interpretation is an optional link through M-122. Candidate novelty is the cross-network matrix and decoder relative to the inspected corpus; no absolute priority or nonexistence claim.
