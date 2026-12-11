@@ -1,3 +1,7 @@
+## Area-side three-block comparison — balanced-prime apparent defect cancels
+
+The area analogue of the nine-hypotenuse three-block law is exact. M-142's face/body/matching area products are respectively (A^2B^2C^2/(8u^2v^2e^2)), (ABCEFG/(8Q^2)), and ((ABCD)^3/(8P^4)). Compared with M-139's hypotenuse blocks (QZ,D^3/Q,Z^2), the quotient squareclasses are ([2QZ]), ([2ABCEFGDQ]), and ([2ABCD]). Their product is ([2P]), the aggregate area/hypotenuse ratio already implicit in M-159/M-160. At a balanced prime (pmid v,x_E), the block quotient parities are (alpha,c+alpha,0); the normalized-face exponent (alpha) cancels between face and body blocks, leaving the atom parity (c). Thus the block-local defect is real but not a new global character. Full proof and targeted literature boundary: [THREE_BLOCK_AREA_HYPOTENUSE_RATIO_CROSSWALK_2026-12-11.md](../THREE_BLOCK_AREA_HYPOTENUSE_RATIO_CROSSWALK_2026-12-11.md).
+
 ## Main-branch scan — the nine hypotenuses split into three exact product blocks
 
 Scanning the earlier matching-hypotenuse square law (M-116), body-hypotenuse gcd lattice (M-117), and the later nine-hypotenuse cube law (M-139) isolates the complementary face-block product:
