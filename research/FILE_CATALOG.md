@@ -439,3 +439,9 @@ M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Right
 M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum-edge states; the full four-quotient map remains injective on those states.
 
 - `BRANCH_REFRESH_AUDIT_2026-12-10.md` — branch-by-branch scope map, snapshot heads, index/manifest integrity caveats, and research-boundary notes.
+
+
+## Fifth-factor weighted-sum / physical B-star crosslink
+
+- WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md — M-92: Legendre-symbol support dichotomy for the fifth elliptic quotient's exceptional weighted pair; links 1/7 mod 8 primes to Gaussian split/inert behavior and localizes any 5-divisor to the physical B-star atoms v,e,q_B.
+- weighted_sum_exceptional_prime_split_audit.py — bounded primitive-Euclid parameter audit for the exceptional prime-support lemma.
