@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7e08b41daba33f066d905292f14b4fab4a9c318e",
+  "snapshot_commit": "a4509947841a4f449fa571edcb8bacc4656acdcb",
   "count": 530,
   "entries": [
     {
@@ -725,8 +725,8 @@
     },
     {
       "path": "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md",
-      "blob_sha": "2866bf225d86ee0cfaa36cf3ed79f9806f3b92f6",
-      "size_bytes": 7719,
+      "blob_sha": "829145f03c404a423588eab8a745aef338ccbd81",
+      "size_bytes": 8365,
       "category": "research_note"
     },
     {
@@ -2585,7 +2585,7 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "1ed6562e493696ff881f9f9fbed3d57bc1df4718",
+      "blob_sha": "594b6319d028b45a62eac9652752e31432538386",
       "size_bytes": 105889,
       "category": "structured_data"
     },
