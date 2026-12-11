@@ -1547,6 +1547,36 @@
           "The physical atom K4 and genus-five second K4 remain different labeled objects without a proven equivariant arithmetic map."
         ]
       }
+    },
+    {
+      "id": "M-94",
+      "statement": "The physical derived-triangle squareclass map and the genus-five fifth-elliptic Kummer map factor through opposite-pair compression followed by the same K3 vertex-edge incidence matrix H. Explicitly T=HO for the physical six atoms and Phi=H Pi for the six genus-five sum edges; the three outputs align after the stated bijection of the three perfect-matching classes. Both maps have the same common-twist kernel at the compressed three-coordinate level.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact F2 matrix identity on the physical atom K4 and genus-five sum K4; no arithmetic identification between their inputs and no perfect-cuboid obstruction.",
+      "evidence": "Direct matrix multiplication, exact ranks/kernels, one-hot edge table, and exhaustive 64-state GF(2) audit.",
+      "depends_on": [
+        "M-20",
+        "M-22",
+        "M-46",
+        "M-84",
+        "M-88",
+        "M-89",
+        "M-91",
+        "M-93"
+      ],
+      "source_files": [
+        "PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md",
+        "physical_genus_five_opposite_edge_intertwining_audit.py",
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md",
+        "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
+        "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No valuation-sensitive arithmetic map identifies the physical opposite-pair vector O x with the genus-five opposite-pair vector Pi s.",
+        "The chosen matching-set alignment is not canonical from the physical equations.",
+        "The result does not identify Kummer bits with Gaussian orientations or prove E1."
+      ]
     }
   ],
   "consolidation": {
