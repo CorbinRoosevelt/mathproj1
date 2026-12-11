@@ -198,6 +198,6 @@ Relevant primary-source starting points:
 - M-141: exact gcd of each q_B/q_C atom with the product and individual E1 roots.
 - M-144: all nine area-row and nine hypotenuse-column gcd-energy factorizations.
 
-The theorem is hand-proved from these exact inputs. It is conditional on the hypothetical perfect cuboid and E1 square condition. It is not a proof of E1 or of perfect-cuboid nonexistence.
+The theorem is hand-proved from these exact inputs. It is conditional only on the hypothetical perfect cuboid; it assumes no truth of Conjecture E1. Rather, the associated Master-Hit lies in the square case that E1 asserts never occurs. It is not a proof of E1 or of perfect-cuboid nonexistence.
 
 \(\square\)
