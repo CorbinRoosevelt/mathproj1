@@ -3249,9 +3249,9 @@
         "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
       ],
       "source_ids": [
-        "SRC-LEECH-1981",
-        "SRC-KOREC-1992",
-        "SRC-PESCHMANN-2026"
+        "SRC-LEECH-REMARK",
+        "SRC-KOREC-92",
+        "SRC-PES-E1"
       ],
       "gaps": [
         "The theorem is conditional on a hypothetical primitive perfect cuboid; it does not prove one exists or does not exist.",
