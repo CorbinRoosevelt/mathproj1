@@ -1,3 +1,7 @@
+## M-137: singular-core diagonal-atom mod-8 allocation
+
+M-134 gives \((\epsilon_E,\epsilon_F,\epsilon_G)\equiv(1,1,5)\) for gap 2 and \((1,1,1)\) for gap at least 3 on the singular matching/face stratum. M-133 gives all three overlap factors \(r_{EF},r_{EG},r_{FG}\equiv1\pmod8\), hence \(x_E,x_F\equiv1\pmod8\) and \(x_G\equiv5\) or \(1\) according to the gap. The primitive face hypotenuses \(G/e,F/u,E/v\) have residue 5 exactly when their normalized even leg has 2-adic valuation 2. Since these are \(q_Ax_G,q_Bx_F,q_Cx_E\), respectively, the q-atom residue allocation follows. Full proof: SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md.
+
 ## M-136: two-adic strengthening of the all-odd T-branch determinant energy
 
 M-135 restricts the matching/face residual triple to the all-1 or all-5 residue pattern modulo 8 when δ₂≥3. Nonsingularity allows at most one exact unit. The all-5 pattern gives Φ_MF≥Φ(5,13,29)=3184; the all-1 pattern gives Φ_MF≥384 when exactly one coordinate is 1 and ≥32704 when none is 1. If λ_A>1, the face/body factor is at least Φ(5,13,17)=1840, giving 706,560. If λ_A=1 and the matching triple has one unit, its two nonunit coordinates are 1 mod 8; together with q_B,q_C, the four nonunit coordinates are pairwise coprime and yield four indices n with n≠2 mod 3 and at least two even. Their product is at least 120, yielding 30,720. This improves M-132 in the δ₂≥3 nonsingular subbranch. Full proof: TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md.
