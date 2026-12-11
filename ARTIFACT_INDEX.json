@@ -1553,6 +1553,12 @@
       "size_bytes": 7528,
       "kind": "research_note",
       "description": "M-162 exact squareclass bridge between the K4 quarter-character product, six normalized matching legs, and nine-hypotenuse three-fold gcd energy; quotient class is sf(ABCD/2)."
+    },
+    {
+      "path": "CROSS_NETWORK_AREA_HYPOTENUSE_SQUARECLASS_AUDIT_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
+      "kind": "research_note"
     }
   ]
 }
