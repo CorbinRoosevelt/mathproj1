@@ -535,7 +535,7 @@ M-88 is registered as a component crosslink inside the existing genus-five/Kumme
 
 ## Global star-divisor constraint (2026-12-10)
 
-`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` packages the branch-independent M-83 weighted K4 star theorem into four pairwise-coprime squarefree factors (N_A,N_B,N_C,N_D) of the odd part of (N). For every physical edge (XY), the normalized matching-triangle leg satisfies \(\gcd(N_{\\mathrm{odd}},L_{XY})=N_XN_Y\); two incident legs recover the factor at their common vertex, while disjoint legs have no common (N)-prime. This is a global necessary condition, not a new M-family or a nonexistence proof. Its finite regression is `global_star_divisor_audit.py`.
+`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` packages the branch-independent M-83 weighted K4 star theorem into four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D` of `N_odd`. For every physical edge `XY`, the normalized matching-triangle leg satisfies `gcd(N_odd, L_XY) = N_X N_Y`; two incident legs recover the factor at their common vertex, while disjoint legs have no common `N_odd`-prime. This is a global necessary condition, not a new M-family or a nonexistence proof. Its finite regression is `global_star_divisor_audit.py`.
 
 
 ## Genus-five infinity character matrix (M-89)
