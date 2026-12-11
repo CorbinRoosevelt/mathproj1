@@ -737,3 +737,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Research-tool literature sweep supplement
 - `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md` — implementation-level comparison of repository tools with Gaussian-triple group theory, Pythagorean n-tuple parametrization, two-cover genus-five descent, Mordell–Weil sieve algorithms, geometric quadratic Chabauty coefficient bounds, and certificate-oriented Lean formalization.
+
+## Sweeping research-tool literature crosswalk
+- `RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md` — repository-wide tool-family map covering Gaussian triple groups and common-hypotenuse searches, master tuples/E1, F2 atom decoders, Kummer/two-cover descent, Mordell–Weil sieves, Chabauty/p-adic heights, cuboid surface geometry, polynomial factorization, bounded search and Lean certificates; includes reuse priorities and source-status cautions.
