@@ -1562,6 +1562,45 @@
           "The three formal support patterns are necessary configurations only; no realization is claimed."
         ]
       }
+    },
+    {
+      "id": "M-95",
+      "statement": "Assuming the M-80 edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid has at least five distinct odd prime divisors of N_odd=oddpart(sf(ABCD/2)). M-93 gives at least four; if equality held, M-94 would force the space diagonal to be a prime power, contradicting Korec.",
+      "status": "conditional",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; conditional on M-80's external edge-prime lower bounds and using Korec 1992 Theorem 5.1.",
+      "evidence": "Short hand proof by composition: M-80 -> M-93 incidence count -> M-94 equality rigidity -> Korec Theorem 5.1 prime-power diagonal exclusion.",
+      "depends_on": [
+        "M-80",
+        "M-93",
+        "M-94"
+      ],
+      "source_files": [
+        "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+        "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md"
+      ],
+      "source_ids": [
+        "SRC-YACHI",
+        "SRC-KOREC-92"
+      ],
+      "gaps": [
+        "Conditional on M-80, whose external Lean project was source-inspected but not rebuilt here.",
+        "Uses Korec 1992 Theorem 5.1 as established prior art; the result is not new in isolation.",
+        "Does not prove five-prime patterns are realizable or exclude perfect cuboids.",
+        "External priority for this exact cross-source synthesis has not been separately searched."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_conditional_cross_source_global_bound_external_priority_unchecked",
+        "prior_art": "Korec 1992 Theorem 5.1 already excludes prime-power body diagonals. M-80 supplies the external edge-prime incidence lower bounds. The repository contributes the six-atom equality classification M-94 that makes Korec's theorem apply to the four-prime boundary.",
+        "connection": "M-93 forces omega(N_odd)>=4. M-94 shows equality forces D=p^d. Korec excludes such a body diagonal, hence omega(N_odd)>=5.",
+        "confidence": "high",
+        "caveats": [
+          "This is conditional on the M-80 source claim and uses a published Korec theorem.",
+          "The five-prime lower bound is a cross-source synthesis, not a new proof of Korec's theorem."
+        ]
+      }
     }
   ],
   "consolidation": {
