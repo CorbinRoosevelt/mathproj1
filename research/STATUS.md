@@ -1041,3 +1041,8 @@ A full main-branch crosswalk from M-100 through M-161 yields the exact identity
 The six-atom class [P] cancels: M-142 and M-161 give the area/matching-leg quotient class [NP], while M-160 gives the area/three-fold-hypotenuse-energy quotient class [P]. This is an exact hand-proved synthesis. It uses no E1 assumption and does not prove that N is a square or that a perfect cuboid cannot exist. The targeted literature scan found adjacent congruent-number, Gaussian-cuboid, and rational-cuboid work but no equivalent quotient; priority is provisional, not exhaustive.
 
 Primary note: QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md (M-162).
+
+
+## M-174 — two-adic quarter-character / eighteen-network crosswalk (2026-12-11)
+
+For a hypothetical primitive perfect cuboid, put b=v2(B), c=v2(C), m=min(b,c), M=max(b,c), and epsilon=1 exactly when b<c. Since v2(N)=b+c-1 and v2(P)=m, M-173's quotient [L6/Pi18]=[NP] has 2-adic valuation parity M-1. M-100's individual quarter-character [W_C]=c1c3 has 2-adic valuation parity epsilon+m (and [W_B] differs by one). Thus these two coordinates, with the known edge ordering, recover the parities of both even-edge valuations. The fixed total product [W_AW_BW_C]=[2] alone does not determine the larger-edge parity; that tempting inference is a false positive. Hand proof; no E1 or nonexistence consequence. See [TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md](../TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md).
