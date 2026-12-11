@@ -1,3 +1,6 @@
+## All-odd Kummer-T / nine-triangle Smith interface
+- [M-131 all-odd T-branch face/body Smith anti-resonance](../ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md) — qBqC is coprime to residual body content T in the all-odd rank-two T branch; the face/body Smith middle invariant is coprime to qBqC and the M-128 resonance divisor collapses to 1.
+
 - DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md — M-130, joint lower bound for the product of the face/body and matching/face cross-network determinant cubics, using six-coordinate coprimality, primitive-hypotenuse prime support, and a three-way \(J\bmod3\) refinement.
 - RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md — M-129, full resonance-divisor progression 1 mod 4J for all six residual coordinates and sharp quadratic/cubic determinant-gap amplification.
 - E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md — M-128, common E1/dual-Smith resonance divisor; simultaneous determinant divisibility and localization to D-leading qB/qC atoms with doubled valuation threshold.
