@@ -58,7 +58,6 @@ int main(int argc, char** argv) {
     }
 
     i64 master_hits = 0;
-    i64 blocked_by_prefix = 0;
     std::vector<i64> per_prime(primes.size(), 0);
     std::vector<std::vector<std::array<i64, 4>>> first_block(primes.size() + 1);
 
@@ -95,9 +94,7 @@ int main(int argc, char** argv) {
     for (int i = 0; i < static_cast<int>(primes.size()); ++i)
         std::cout << "p=" << primes[i] << " blocks=" << per_prime[i] << "\n";
 
-    i64 uncovered = 0;
-    for (int i = static_cast<int>(primes.size()); i >= 0; --i)
-        uncovered += static_cast<i64>(first_block[i].size());
+    const i64 uncovered = static_cast<i64>(first_block.back().size());
     std::cout << "uncovered_by_all_nine=" << first_block.back().size() << "\n";
     for (int i = 0; i < static_cast<int>(primes.size()); ++i) {
         if (!first_block[i].empty()) {
