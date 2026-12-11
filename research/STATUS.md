@@ -1,6 +1,19 @@
 # Research status — canonical snapshot
 
 
+## M-126 — cross-network gcd-matrix determinant theorem
+
+The M-123 face/body matrix and M-124 matching/face matrix have exact determinant factorizations through the same cubic \(\Phi(r,s,t)=1-rs-rt-st+2rst\). For \(\Delta_X=\gcd(q_X,T)\), \(\Delta=\gcd(Q,T)\), and \(\lambda_X=q_X/\Delta_X\),
+\[
+\det C_{FB}=\Delta\Phi(\lambda_A,\lambda_B,\lambda_C).
+\]
+For \(r_{EF}=\gcd(x_E,x_F)\), etc., \(R=r_{EF}r_{EG}r_{FG}\), and residuals \(\epsilon_E=x_E/(r_{EF}r_{EG})\), \(\epsilon_F=x_F/(r_{EF}r_{FG})\), \(\epsilon_G=x_G/(r_{EG}r_{FG})\),
+\[
+\det C_{MF}=R^2\Phi(\epsilon_E,\epsilon_F,\epsilon_G).
+\]
+All six residual parameters in the two triples are positive odd integers; each triple is pairwise coprime. The cubic is nonnegative, even on odd inputs, and vanishes exactly when at least two inputs equal 1. Thus the face/body matrix is singular exactly when at least two \(q_X\mid T\); the matching/face matrix is singular exactly when at least two residual \(\epsilon\)-coordinates equal 1. Both determinants are nonnegative and divisible by their respective scale factor times 2. This is a hand-proved determinant refinement of M-123/M-124 and complements the M-125 all-36-pair gcd energy. General gcd-matrix determinant theory is prior art; novelty is only the exact simultaneous cuboid cross-network factorizations, provisional relative to inspected literature. No E1 or nonexistence result follows. Full proof and literature boundary: [NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md).
+
+
 ## M-125 — nine-triangle 36-pair gcd-energy identity (2026-12-11)
 
 For the nine primitive hypotenuses from the three face, three body, and three matching-derived Pythagorean networks, let \(\mathfrak G_9\) be the product of their 36 unordered pairwise gcds. The exact identity is
