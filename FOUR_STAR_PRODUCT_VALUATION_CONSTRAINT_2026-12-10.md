@@ -119,3 +119,8 @@ The theorem is a necessary condition on the four explicit integers \(Q_A,Q_B,Q_C
 ## 7. Reproducibility
 
 Run four_star_product_valuation_audit.py. It enumerates every singleton and two-vertex support with positive endpoint valuations up to the chosen bound and odd total valuation, computes the six normalized-leg valuations and four incident-star sums, and verifies the exact profiles and inverse decoder. The script is a finite regression audit; the proof above is universal.
+
+
+## M-115 five-prime common-core consequence
+
+M-110 proves \(\omega(N_{\rm odd})\ge5\) under its stated external hypotheses. Since this theorem proves \(N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D)\) for every hypothetical primitive cuboid, the same five-or-more odd primes divide each of the four star products. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md). The combined statement remains conditional on M-110's external input.
