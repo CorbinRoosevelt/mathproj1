@@ -1602,6 +1602,32 @@
         "No equivalence is established between the legacy genus-17 twist-cover Selmer set and the newer genus-five Kummer map.",
         "The finite audit is a consistency check; the universal statement rests on the hand proof."
       ]
+    },
+    {
+      "id": "M-96",
+      "statement": "For p=3 or 5, if p occurs in the legacy Gaussian twist squareclass c1=[s] and divides either fifth-factor weighted sum V E ± U G, then p must occur through the physical BC atom e=gcd(B,C). The c1 support window is {e,q_A} by M-95; M-92 forces p|B, whose physical atom window is {v,e,q_B}; the intersection is exactly {e}. For p=5, M-75's unique-atom theorem gives the six-state support table.",
+      "status": "hand_proof_in_scope",
+      "scope": "Support-intersection statement for p=3,5 only; does not force divisibility of either weighted sum when p|e and does not give a local obstruction.",
+      "evidence": "Exact set intersection of the M-95, M-92, and M-75 support statements; q_A,q_B,q_C are units at 3 by their 1 mod 4 prime support.",
+      "depends_on": [
+        "M-75",
+        "M-78",
+        "M-83",
+        "M-92",
+        "M-95"
+      ],
+      "source_files": [
+        "LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md",
+        "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
+        "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The atom e is only the possible shared support channel; actual odd valuations in c1 and the weighted sums are not forced.",
+        "No identity links the weighted-sum valuation to the selected Kummer-T index or torsion sign.",
+        "No E1 or nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
