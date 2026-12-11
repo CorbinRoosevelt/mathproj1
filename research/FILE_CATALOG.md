@@ -740,3 +740,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Sweeping research-tool literature crosswalk
 - `RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md` — repository-wide tool-family map covering Gaussian triple groups and common-hypotenuse searches, master tuples/E1, F2 atom decoders, Kummer/two-cover descent, Mordell–Weil sieves, Chabauty/p-adic heights, cuboid surface geometry, polynomial factorization, bounded search and Lean certificates; includes reuse priorities and source-status cautions.
+
+
+## Second-pass tool literature update
+- `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md` — extended with X(4), class-group/PARI certification, and Picard ball-quotient prior-art findings.
+- `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md` — Section 5 records the second-pass literature comparisons for the X(4) mod-3 tool, biquadratic class groups, Gaussian Picard modular uniformization and low-genus curves, genus-two/rank-three tools, and source-reading depth.
+- `RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md` — extended with direct tool-to-source rows and reuse boundaries for the second-pass families.
