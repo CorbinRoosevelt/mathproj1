@@ -1,3 +1,6 @@
+## Balanced ordinary-edge Z-support audit (M-153)
+- [M-153 audit](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md) — identifies the M-143 §3.4 support gap, records an exact Euler-brick overlap example, and isolates the still-open perfect-space-diagonal local question.
+
 ## Triple-incidence L-root squareclass support (M-152)
 - [M-152 theorem](../TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md) — the odd-prime support of M-150's 81-term incidence energy is confined to `h1,z=gcd(q_A,d_{++})=gcd(h1,r_-)`, and is coprime to the R-root.
 
