@@ -229,3 +229,8 @@ c_2:(v,q_C)\cap\mathcal S_B=\{v\},\quad
 c_3:(u,q_B)\cap\mathcal S_B=\{q_B\}.
 \]
 Thus the B-star selects one representative from each opposite-edge pair. This is the support-level transversal recorded as M-98; it does not equate valuations or Kummer signs.
+
+
+## Follow-on crosslink M-99
+
+M-99 composes this full twist dictionary with the shared \(K_3\) incidence factorization \(T=HO,\Phi=H\Pi\): the legacy twist vector is a third chart on the same matching-character interface, with only the \(p=2\) offset.
