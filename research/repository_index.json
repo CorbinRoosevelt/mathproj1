@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f20a87888b514efb6881095591931e09fcd589fe",
-  "count": 485,
+  "snapshot_commit": "dbb0a16acd3b4894d3714ab82d175d7e87948ca2",
+  "count": 486,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2911,6 +2911,12 @@
       "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
       "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
       "size_bytes": 8863,
+      "category": "research_note"
+    },
+    {
+      "path": "DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "ca4db50e0b591040ba2fe4b748304dedee01781c",
+      "size_bytes": 8660,
       "category": "research_note"
     }
   ],
