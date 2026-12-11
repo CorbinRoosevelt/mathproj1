@@ -1,3 +1,13 @@
+## M-152 — L-root support of the triple-incidence squareclass
+
+**Statement.** In the ordered M-146 product-only branch, conditional on E1, `sf(J(h1)) | h1,z = gcd(q_A,d_{++}) = gcd(h1,r_-)`, and `gcd(sf(J(h1)),r_+)=1`. Here `J` is M-150's 81-term product of capped gcds between the nine primitive areas and nine primitive hypotenuses.
+
+**Proof.** M-150 gives `[J(h1)]=[h1,z gcd(h1,z,Omega_A) gcd(h1,z,Delta_A)]`, so its squarefree kernel divides `h1,z`. M-147 identifies `h1,z=gcd(q_A,d_{++})`; M-148 gives `gcd(h1,z,r_-)=h1,z` and `gcd(h1,z,r_+)=1`.
+
+**Literature.** Targeted searches for area–hypotenuse triple-incidence squareclasses and signed Gaussian/E1 root allocation did not locate this statement. Peschmann (2026), Colman (1992), and the AMRAL body-diagonal work supply adjacent Gaussian or common-hypotenuse structure, not this 81-term support identity. Candidate-new relative to inspected corpus only.
+
+**Limit.** Exact corollary, not independent obstruction; no E1 proof or cuboid exclusion. Full proof: [M-152](../TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md).
+
 ## M-151 — exact area/triple-incidence compatibility
 
 **Statement.** In the ordered M-146 product-only branch, for every n|h1,
