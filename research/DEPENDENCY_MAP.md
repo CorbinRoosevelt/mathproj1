@@ -1,3 +1,7 @@
+## M-165: K3/K4 common-twist operator crosswalk
+
+M-20/M-100 use the three-bit pairwise-product operator H3, with diagonal kernel (1,1,1). M-78/M-29 stack the same facewise operator over the six edges of the second K4, giving rank five and the all-six diagonal kernel; the three-bit kernel is its restriction to a face. This is an exact F2 operator identity, not an identification of the arithmetic inputs. M-77's six-atom decoder has rank six and acts on different physical coordinates, so it cannot supply the missing M-78 Kummer bit. M-160's nontrivial six-atom squareclass is not identified with that Kummer kernel. Targeted literature search found no published cuboid-specific arithmetic comparison. Full audit: K3_K4_COMMON_TWIST_CROSSWALK_2026-12-11.md.
+
 ## M-163: exact six-leg / nine-hypotenuse support intersection
 
 M-107 gives (\gcd(N_{\rm odd},\mathcal L_6)=N_{\rm odd}). M-116/M-119 give (\gcd(N_{\rm odd},Z)=1), while (q_X\mid D). Hence if (p\mid N_{\rm odd}) but (p\nmid D), then (p) divides none of the face, body, or matching primitive hypotenuses. If (p\mid D), M-139 gives (prod\mathcal H_9=(DZ)^3) and (\gcd(D,Z)=1), so its valuation is exactly (3v_p(D)). Therefore (\gcd(N_{\rm odd},\prod\mathcal H_9)=\operatorname{rad}(D)). This is a direct cross-family support theorem; it does not add a cuboid obstruction. Full note: SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md.
