@@ -94,7 +94,7 @@ where (\lambda_p) is the unique largest endpoint valuation in the physical suppo
 At (p=2), all six physical atoms except (e=\gcd(B,C)) are odd, and (v_2(P)=\min(v_2(B),v_2(C))). But the cleanest full conclusion follows from (1):
 \[
 \boxed{v_2(\mathcal L_6)\equiv v_2(2N)
-\equiv v_2(B)+v_2(C)\equiv v_2(B)+v_2(C)\pmod2.}
+\equiv v_2(B)+v_2(C)\pmod2.}
 \]
 Since exactly one edge is odd and the other two are even, this is the parity of the sum of the two even-edge valuations. Equivalently, if (b=v_2(B)), (c=v_2(C)), then
 \[
