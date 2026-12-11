@@ -480,3 +480,12 @@ For each normalized primitive face triangle, the odd prime divisors of the signe
 \equiv 1_{\{C>A\}}\pmod2.
 \]
 This is an exact, branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides (N) or any physical gcd atom and is not a contradiction. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` and `exceptional_weighted_sum_inert_prime_audit.py`.
+
+
+### M-97 — three-face inert-prime parity law
+
+Let \(\Delta_{AC}=(A/u)^2-(C/u)^2\), \(\Delta_{AB}=(A/v)^2-(B/v)^2\), and let \(\Delta_{BC}\) be odd normalized leg squared minus even normalized leg squared in the \(B,C\) face triangle. If \(\Omega_7=\sum_{p\equiv7\ (8)}v_p(|\Delta_{AC}\Delta_{AB}\Delta_{BC}|)\) and \(\eta_{BC}=+1\) when \(v_2(B)<v_2(C)\), \(-1\) otherwise, then every hypothetical primitive perfect cuboid satisfies
+\[
+(-1)^{\Omega_7}=\eta_{BC}\,\operatorname{sgn}((A-B)(A-C)(B-C)).
+\]
+This multiplies the three M-96 facewise inert-prime parity identities into one global constraint coupling the size ordering of all three edges, the 2-adic ordering of the even edges, and the aggregate inert-prime squareclass. It is branch-independent and is not a nonexistence theorem. See THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md and its 12-case sign audit.
