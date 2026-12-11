@@ -121,6 +121,10 @@
 - `E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md` — exact comparison of the E1 q_Bq_C common-content/root-gcd channels with M-117's residual body-hypotenuse gcd T; identifies the unproved valuation-gap parity bridge.
 
 # Repository file catalog
+
+## Corrected nine-triangle area–hypotenuse cross-gcd energy (M-171)
+- [CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md](../CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md) — repairs M-143's missing balanced ordinary-edge/normalized-face-hypotenuse support by an explicit factor \(\mathcal B\); gives the corrected 81-gcd product, squareclass, and the M-144 row/column local corrections. Hand proof; no E1 or nonexistence conclusion.
+
 - SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md — M-118, exact product identity coupling the three matching-derived and three body-diagonal primitive hypotenuses; its residual squareclass is the common gcd of the body hypotenuses.
 
 - FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md — M-117, exact inverse map from the four-star valuation decoder to the active subset and exact Gaussian exponents of the three body-triangle representations; includes pairwise and triple gcd identities for the body hypotenuses.
