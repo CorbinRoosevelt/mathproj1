@@ -14,6 +14,46 @@
   ],
   "claims": [
     {
+      "id": "M-168",
+      "statement": "The symmetric permutation of the three genus-five parameters U,V,W agrees, on the three B-star triangle labels, with the S3 point stabilizer of a1^2 in the S4 quotient of the geometric automorphism group of the cuboid surface. Under B=a1, A=a2, C=a3, F=b1, G=b2, E=b3, D=c, the three B-star triangles are exactly the three rank-three Pythagorean quadrics incident to a1^2. The S3 permutes the star edges and complementary triangle edges in both the physical K4 and the genus-five sum K4; the rank-five four-quotient Kummer map is equivariant and its all-six kernel is the invariant diagonal line. This is an incidence/group-action crosswalk only, not an identification of varieties, Jacobians, or atom/sum squareclasses.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact incidence-level comparison of the genus-five U,V,W permutation with the point-stabilizer S3 in Stoll–Testa's S4 quotient, under the stated coordinate dictionary. Does not establish an embedding of the genus-five curve in the cuboid surface, a Jacobian/Picard correspondence, an arithmetic atom-to-sum map, or a cuboid obstruction.",
+      "evidence": "Stoll–Testa identify the quotient S4 acting on {a1^2,a2^2,a3^2,-c^2}; the stabilizer of a1^2 is S3 and permutes the three rank-three quadrics a1^2+b1^2=c^2, a1^2+a3^2=b2^2, a1^2+a2^2=b3^2. Under B=a1,A=a2,C=a3,F=b1,G=b2,E=b3,D=c these are (B,F,D),(B,C,G),(A,B,E), the B-star triangles. M-27 identifies the genus-five equations indexed by U,V,W with those same triangles, and M-27/M-29 give the second sum-K4 and rank-five Kummer map. The S3 permutes the three pair quotients and fixes the triple quotient, so the indexed Kummer observation map is equivariant; its all-six kernel is fixed.",
+      "depends_on": [
+        "M-27",
+        "M-29",
+        "M-75",
+        "M-84",
+        "M-78",
+        "M-166"
+      ],
+      "source_files": [
+        "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
+        "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md"
+      ],
+      "gaps": [
+        "No embedding/intertwining morphism between the genus-five master-fiber curve and the cuboid surface has been constructed.",
+        "No induced identification of Jacobian and Picard representations has been proved.",
+        "The incidence S3 action does not identify physical atom squareclasses with the six sum-form squareclasses; M-166 rules out a uniform atom-parity-only linear map on the full local table.",
+        "The literature search was targeted, not exhaustive; no absolute priority claim."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_incidence_level_group_action_crosswalk_relative_to_inspected_sources",
+        "confidence": "moderate",
+        "prior_art": "Stoll–Testa prove the cuboid surface automorphism group and its S4 quotient; Cipollini gives the symmetric genus-five master-fiber curve and four elliptic quotients. The inspected sources provide the two sides but do not state the explicit identification of the genus-five U,V,W permutation with the point-stabilizer S3 acting on the three B-star Pythagorean incidences.",
+        "connection": "M-84 supplies the physical K4 S4 action; M-27–M-30 supply the second K4 and Kummer map; M-78 gives the rank-five all-six kernel; M-166 shows that this symmetry does not supply the missing atom-to-sum parity map.",
+        "limitations": [
+          "Candidate novelty is relative to inspected sources and targeted searches only.",
+          "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+          "No E1 or perfect-cuboid nonexistence conclusion."
+        ]
+      }
+    },
+    {
       "id": "M-166",
       "statement": "In the M-28 all-odd rank-two Kummer-T local table, singleton-B support has zero parity in all six physical gcd atoms, but its six sum-form parity vector is (0,0,0,eta_B,0,0), where eta_B=v_p(E+G) mod 2 is not determined by support. Hence no uniform F2-linear map from six atom parities alone to six sum parities reproduces the full local table if eta_B=1 is admitted. Other nonzero atom-support rows also depend on endpoint-minimum valuation parity. The sum-to-four-quotient Kummer map has rank five and all-six common-twist kernel. This does not prove global realizability of eta_B=1 or rule out richer global correspondences.",
       "status": "hand_proof_in_scope",
