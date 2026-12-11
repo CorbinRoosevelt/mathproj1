@@ -15,38 +15,38 @@
   "claims": [
     {
       "id": "M-162",
-      "statement": "For every hypothetical primitive positive perfect cuboid, with P=uveq_Aq_Bq_C, N=sf(ABCD/2), Wcal=W_AW_BW_C the M-100 quarter-character product, L6 the product of the six normalized matching-triangle legs, G3 the three-fold gcd energy of the nine primitive hypotenuses, and H9 the product of those nine hypotenuses, one has [Wcal*L6/(G3*H9)]=[N] in Q_{>0}*/Q_{>0}^{*2}. The six-atom squareclass P cancels exactly.",
+      "statement": "For every hypothetical primitive positive perfect cuboid with integral face and body diagonals, the three derived-triangle half-angle parameters satisfy [t1 t2 t3]=[N] by M-76, while the quotient of the six normalized matching-leg product by the nine primitive-hypotenuse product has class [2NDZ] by M-161. Hence [L6/((prod H9)t1t2t3)]=[2DZ], which is nontrivial because D and Z are odd. Thus these early congruent-number and late normalized-triangle product squareclasses are always distinct.",
       "status": "hand_proof_in_scope",
-      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral body diagonal. Exact squareclass synthesis of M-100, M-139, M-142, M-159/M-160, and M-161; no E1, Kummer-rank, or Smith-rank hypothesis.",
-      "evidence": "Hand proof: M-142 and M-161 give [Pi_A*L6/H9]=[N*P]; M-160 gives [Pi_A*G3/Wcal]=[P]. Dividing the former by the latter cancels Pi_A and P and yields [Wcal*L6/(G3*H9)]=[N].",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face and body diagonals; exact squareclass comparison only.",
+      "evidence": "Direct composition in Q_{>0}*/Q_{>0}^{*2} of M-76's [t1t2t3]=[N] and M-161's [L6/prod(H9)]=[2NDZ]. M-116/M-139 give Z=x_E x_F x_G odd and gcd(D,Z)=1; D is odd in a primitive perfect cuboid. Thus v_2(2DZ)=1 and the quotient class is nontrivial.",
       "depends_on": [
-        "M-100",
+        "M-76",
+        "M-116",
         "M-139",
-        "M-142",
-        "M-159",
-        "M-160",
         "M-161"
       ],
       "source_files": [
-        "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
-        "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md",
+        "CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md",
+        "CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md",
         "SIX_LEG_NINE_HYPOTENUSE_PRODUCT_SQUARECLASS_BRIDGE_2026-12-11.md",
-        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
-        "SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md"
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [
+        "SRC-ASIRYAN-2609"
       ],
       "gaps": [
-        "This is a derived cross-theorem identity, not an independent obstruction; it does not determine whether N is a square.",
-        "No E1 proof, support-stratum exclusion, or perfect-cuboid nonexistence conclusion follows.",
-        "Novelty is candidate-new relative to the inspected literature only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+        "The odd part [DZ] of the separating class is not shown to be constant; only its nontrivial 2-primary coordinate is forced.",
+        "This does not determine whether either individual product squareclass is trivial, prove E1, or exclude a perfect cuboid.",
+        "The literature search was targeted, not exhaustive."
       ],
       "literature_assessment": {
-        "novelty": "candidate_new_cross_branch_squareclass_identity_relative_to_inspected_corpus",
+        "novelty": "candidate_new_cross_family_squareclass_separation_relative_to_inspected_sources",
         "confidence": "moderate",
-        "prior_art": "Top and Yui's congruent-number/rational-cuboid survey, Paulsen-West's CN-elliptic-curve treatment, and Colman's Gaussian-integer cuboid parametrization provide adjacent frameworks. The inspected sources do not state this quotient involving the six matching legs, nine hypotenuses, three-fold gcd energy, and quarter-character product.",
-        "connection": "The early K4/quarter-character coordinate and the late matching-leg/nine-hypotenuse incidence coordinate encode the same physical squarefree invariant N after the six-atom class P is eliminated.",
+        "prior_art": "Asiryan's congruent-number half-angle framework supplies t_i and N; Plick (2017), Roberts (2010), and Colman's Gaussian-integer cuboid work supply adjacent cuboid arithmetic, but no exact comparison with the normalized six-leg/nine-hypotenuse quotient was located.",
+        "connection": "M-76 identifies the half-angle product class with N; M-161 identifies the normalized product quotient with 2NDZ. Their quotient is the explicit nonsquare class 2DZ.",
         "caveats": [
-          "The identity is obtained by exact composition of existing repository theorems, not by a new independent prime-support classification.",
-          "Targeted literature search only; no absolute priority claim."
+          "Targeted literature search only; no absolute priority claim.",
+          "The result is an exact synthesis, not an independent Diophantine obstruction."
         ]
       }
     },
