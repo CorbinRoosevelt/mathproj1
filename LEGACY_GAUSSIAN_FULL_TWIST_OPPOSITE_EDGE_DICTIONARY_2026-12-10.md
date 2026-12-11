@@ -234,3 +234,16 @@ Thus the B-star selects one representative from each opposite-edge pair. This is
 ## Follow-on crosslink M-99
 
 M-99 composes this full twist dictionary with the shared \(K_3\) incidence factorization \(T=HO,\Phi=H\Pi\): the legacy twist vector is a third chart on the same matching-character interface, with only the \(p=2\) offset.
+
+
+## 10. Product class and the common-twist normalizer
+
+Multiplying the three formulas in (1) gives
+\[
+[c_1c_2c_3]=[2^\epsilon XYZ].
+\]
+M-20's pairwise-product map
+\[
+(X,Y,Z)\longmapsto(XY,YZ,XZ)
+\]
+has diagonal common-twist kernel \((t,t,t)\). Multiplication by \(t\) changes the total product \(XYZ\) by \(t^3=t\), so the total product fixes the representative in that common-twist fiber. Consequently the legacy twist product recovers the M-20 common-twist normalizer up to the explicit factor \(2^\epsilon\). This is an exact squareclass statement, not a Selmer equivalence.
