@@ -166,3 +166,14 @@ For p|N in the all-odd rank-two T branch, the M-82 table shows that exactly one 
 ## Perfect-matching organization of the three normalizers
 
 The three gcd formulas \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\) are the complements of the three leg perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\) in the physical K4. Their pairwise gcds are exactly the third matching, and their F2 rows are \(b+c,a+c,a+b\). This makes the existing square-product identity \(K_AK_BK_C=(uveq_Aq_Bq_C)^2\) a K4 incidence identity. Full matrix and Kummer/E1 crosswalk: THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## 2026-12-10 crosslink to the legacy Gaussian twist coordinates (M-97)
+
+Combining \(K_A=XY,\ K_B=YZ,\ K_C=XZ\) with M-97's \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\) gives the explicit legacy-coordinate formulas
+\[
+[K_A]=c_2c_3,\qquad
+[K_B]=2^\epsilon c_1c_2,\qquad
+[K_C]=2^\epsilon c_1c_3.
+\]
+This expresses the physical derived-triangle squareclasses directly in the old \(Q(i)\)-twist coordinates, without identifying the underlying covering curves. See [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
