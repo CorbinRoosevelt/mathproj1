@@ -141,7 +141,7 @@ Thus the D-side exponent is exactly that of \(D^9\Omega^9\Delta^4\). The strict 
 
 ### 3.4 Matching-square-root support p|Z
 
-Since \(\gcd(D,Z)=1\) and \(Q\mid D\), all physical atoms and \(D\) are p-units. Put
+Since \(\gcd(D,Z)=1\) and \(Q\mid D\), we have \(p\nmid DQ\). We also have \(p\nmid uve\): if, for example, \(p\mid u=(A,C)\), the support theorem gives \(p\nmid B\) and unequal positive valuations on \(A,C\); hence \(E,G\) are p-units and \(v_p(F)=v_p(u)\), so all three \(x_E,x_F,x_G\) are p-units, a contradiction. The cases \(v,e\) are cyclic. Singleton-edge support likewise makes all three x-coordinates p-units. Thus all six physical atoms are p-units on the Z-side. Put
 \[
 \alpha=v_p(x_E),\quad\beta=v_p(x_F),\quad\gamma=v_p(x_G),
 \quad z=\alpha+\beta+\gamma.
