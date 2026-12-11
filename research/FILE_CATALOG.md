@@ -1,3 +1,6 @@
+## Balanced-prime eighteen-triangle scan — false positive
+- [Duplicate-detection audit](../BALANCED_EIGHTEEN_TRIANGLE_GAP_FALSE_POSITIVE_AUDIT_2026-12-11.md) — the apparent extension \(v_p(\Pi_{18})=7c+4\alpha\) at balanced ordinary-atom primes is already proved in §4 of the existing [81-entry/eighteen-network crosswalk](../CROSS_GCD_ENERGY_EIGHTEEN_NETWORK_SQUARECLASS_CROSSWALK_2026-12-11.md). The mathematical pattern is real; the claim that it was unaccounted for is false. No new theorem.
+
 ## Balanced-prime extension of the eighteen-triangle valuation law
 - [Cross-theorem valuation audit](../BALANCED_SUPPORT_EXTENSION_EIGHTEEN_TRIANGLE_VALUATION_CROSSWALK_2026-12-11.md) — M-172's \(6\max+\min\) law is valid on its stated \(N_{\rm odd}\)-support, but balanced ordinary-atom primes lie outside that support. If such a prime also divides its normalized face hypotenuse to exponent \(\alpha\), the exact eighteen-object valuation is \(7c+4\alpha\), not \(7c\). This is a proved domain-extension/correction, not an E1 or nonexistence result.
 
