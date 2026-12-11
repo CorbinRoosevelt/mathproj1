@@ -1,3 +1,7 @@
+## M-172: eighteen-triangle aggregate valuation and squareclass
+
+M-142 gives the nine-area product `Pi_A=2DEFG W²`; M-121/M-139 give the nine-hypotenuse product `Pi_H=(DZ)³`. Multiplication yields `Pi_A Pi_H=2EFGZ(D²ZW)²`. For `p|N_odd`, combine M-167's area valuation with M-163's hypotenuse valuation: singleton edge gives `6t+0`, ordinary edge atom gives `6 max(r,s)+min(r,s)+0`, singleton D gives `3d+3d`, and diagonal atom XD gives `(6a-2d)+3d=6a+d` if `a>d`, or `(a+3d)+3d=a+6d` if `d>a`. Thus the uniform two-endpoint law is `6 max(r,s)+min(r,s)`, and its parity is `min(r,s)`. Singleton support has even aggregate valuation. This is an exact hand-proved cross-network synthesis, not an E1 or nonexistence result. Full proof/literature boundary: `EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md`.
+
 ## Cross-theorem: pairwise distinct orientation congruent-number classes
 
 The external Beauville classes (mu_1,mu_2,mu_3) are pairwise distinct. Their pairwise products are the odd squarefree parts of the M-76 normalizers:
