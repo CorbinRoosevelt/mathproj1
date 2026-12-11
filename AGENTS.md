@@ -1,0 +1,20 @@
+# Instructions for AI agents and LLMs
+
+## Mandatory branch policy
+
+**All updates MUST go directly to `main`. Every other branch is READ-ONLY.**
+
+- Read the repository's `README.md` branch-policy notice before doing work.
+- Inspect the latest `main` state before editing; base every read and write on current `main` contents.
+- Commit all repository changes to `main` only.
+- Do not create, switch to, push, or write to any non-`main` branch.
+- Do not use feature branches, staging branches, or pull requests as an alternate update path.
+- Existing non-`main` branches may be inspected for historical/reference purposes only. Never modify them or merge their changes into `main` without explicit user direction.
+- If the available GitHub integration or repository permissions do not allow a direct update to `main`, stop and explain the blocker. Do not choose another branch as a workaround.
+- After each write, verify that the resulting commit and file contents are on `main`.
+
+This policy governs automated agents, LLM coding assistants, scripts, and human contributors using agent workflows. It takes precedence over generic workflow conventions that recommend feature branches.
+
+## Research integrity
+
+Preserve the repository's evidence labels and proof standards. Distinguish proved results, conditional claims, computations, heuristics, and conjectures. Do not silently overwrite or erase prior research; make corrections explicit and maintain the relevant indexes and crosslinks.
