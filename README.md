@@ -322,3 +322,7 @@ M-91 also maps M-28's six one-hot local sum-edge states through the fifth factor
 
 - [Odd six-leg product parity constraint](ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md) — M-92: for every odd p|N, the total p-adic valuation across the six normalized legs of the three matching triangles is odd, so their product has gcd exactly N_odd with N_odd. This is a global weighted corollary of M-83, not a nonexistence result.
 - [M-92 bounded audit](odd_six_leg_product_parity_audit.py) — checks all singleton and two-vertex valuation supports up to the stated bound.
+
+
+- [Four-prime equality rigidity](FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md) — M-94: conditional on M-80, if the odd squarefree area class has exactly four prime divisors, the space diagonal must be a pure power of a unique diagonal-spoke prime p congruent to 1 mod 4, and the remaining three primes have one of exactly three K4 edge-support patterns. This rigidifies M-93's sharp incidence case; it does not prove a five-prime lower bound.
+- [M-94 support audit](four_prime_equality_rigidity_audit.py) — exhaustive enumeration of the equality-case incidence patterns.
