@@ -494,3 +494,13 @@ The product also satisfies \([c_1c_2c_3]=[2^\epsilon XYZ]\). Since the pairwise-
 
 
 The M-94 matrix \(H\) is literally the additive matrix of M-20's pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\), with the same diagonal kernel. Thus the common interface is the exact M-20 quotient operator, not merely an analogous \(K_3\) pattern.
+
+
+## M-100 — quarter-character products in legacy twist coordinates
+
+The derived-triangle quarter-character identities and M-97's full twist dictionary simplify to
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,\;2c_1c_2,\;c_1c_3),
+\qquad [W_AW_BW_C]=[2].
+\]
+The branch-dependent \(2^\epsilon\) in \(K_B,K_C\) cancels the branch-dependent square/twice-square rule, leaving a fixed factor of 2 in the middle coordinate. After dividing that coordinate by 2, this is exactly the M-20 \(K_3\) pairwise-product map; the total twist product fixes its common-twist kernel. See [M-100](../LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
