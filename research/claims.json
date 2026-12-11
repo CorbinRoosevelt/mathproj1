@@ -2582,6 +2582,36 @@
       ]
     },
     {
+      "id": "M-136",
+      "statement": "In the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and nonsingular matching/face matrix C_MF, det(C_FB)det(C_MF) ≥ 30,720 Δ_A R² if λ_A=1, and ≥706,560 Δ_A R² if λ_A>1. This strengthens M-132 by combining M-135's residual mod-8 dichotomy with six-coordinate coprimality and a refined four-index minimum.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid in the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and C_MF nonsingular.",
+      "evidence": "Exact hand proof in TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md. The matching residual cubic is at least 384 in the all-1 residue case and at least 3184 in the all-5 case. In the λ_A=1 one-unit case, two nonunit epsilon coordinates force two even progression indices among four pairwise-coprime nonunit residual coordinates; the minimum index product is 120, excluding the old formal minimum 84 because it yields 5 and 25 with gcd 5.",
+      "depends_on": [
+        "M-124",
+        "M-126",
+        "M-127",
+        "M-131",
+        "M-132",
+        "M-135"
+      ],
+      "source_files": [
+        "TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md"
+      ],
+      "gaps": [
+        "The result assumes C_MF nonsingular; the singular matching/face case remains possible.",
+        "The arithmetic minima are not claimed to be realized by a perfect cuboid.",
+        "Novelty is provisional after targeted review of Roberts (2010), Plick (2017), Peschmann (2026), and AMRAL R26; no absolute priority search."
+      ],
+      "source_ids": [
+        "SRC-ROBERTS",
+        "SRC-PLICK",
+        "SRC-PESCHMANN-QUARTIC",
+        "SRC-PESCHMANN-MW",
+        "SRC-AMRAL-R26"
+      ]
+    },
+    {
       "id": "P-01",
       "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
       "status": "hand_proof_in_scope",
