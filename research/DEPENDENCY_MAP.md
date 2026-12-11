@@ -1,3 +1,7 @@
+## M-159: six-atom / area / three-fold hypotenuse square product
+
+M-83 provides the physical K4 star interpretation of the six pairwise-coprime atoms. M-139 defines Z=EFG/P, where P=uveQ. M-140 proves the three-fold hypotenuse gcd energy G_3=DZ R^8 Delta^2=DZ(R^4 Delta)^2. M-142 proves the product of all nine primitive triangle areas Pi_A=2DEFG W^2. Multiplying the last two identities and using PZ=EFG gives P Pi_A G_3=2(DEFG W R^4 Delta)^2. Thus the area and hypotenuse networks jointly recover the six-atom squareclass, with fixed residual 2. This is an exact synthesis, not an independent obstruction or cuboid exclusion. Full note: SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md.
+
 ## M-158: the nine-area analogue of M-139's cubic-LCM law
 
 M-83's K4 valuation-leader star motivates the threefold incidence pattern; M-139 proves its nine-hypotenuse manifestation Σv_p=3 max. M-142 supplies the exact nine-area coordinates and global reduced-product squareclass. Substituting the M-142 area definitions on a D-leading diagonal atom AD gives the valuation vector (a,a,0,0,0,0,a+d,d-a,d-a), while M-139 gives the hypotenuse vector (a,0,0,d-a,d,d,0,0,0). Thus the hypotenuse threefold law survives, but the area sum is a+3d rather than 3(a+d), with exact defect 2a. M-142's product formula, not a cube-LCM law, is the area-side replacement. This is a conditional local contrast, not a proof that such a prime must occur. Full note: NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md.
