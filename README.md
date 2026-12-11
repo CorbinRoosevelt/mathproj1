@@ -1,4 +1,4 @@
-- [M-130: dual Smith cross-core determinant-energy theorem](DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md) — when both cross-network gcd matrices are nonsingular, their determinant product is at least (6144Delta R^2J^4), or (7680Delta R^2J^4) when (Jequiv2pmod3); the gain uses pairwise coprimality across all six residual coordinates.
+- [M-130: dual Smith cross-core determinant-energy theorem](DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md) — when both cross-network gcd matrices are nonsingular, their determinant product is at least \(6144\Delta R^2J^4\), or \(7680\Delta R^2J^4\) when \(J\equiv2\pmod3\); the gain uses pairwise coprimality across all six residual coordinates.
 
 - [M-129: resonance-amplified Smith determinant gap](RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md) — the full odd resonance divisor \(J\) forces all six residual coordinates to be \(1\bmod 4J\), sharpening the determinant gaps to \(32J^2\) or \(768J^3+176J^2\) (before their natural scale factors).
 
