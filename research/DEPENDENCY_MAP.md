@@ -266,7 +266,8 @@ let \(K_A,K_B,K_C\) be the gcds of their leg pairs. The cross-gcd theorem gives
 \[
 K_AK_BK_C=(uveq_Aq_Bq_C)^2.
 \]
-Asiryan's parameters are respectively \(AD/(EF+BC)\), \(BD/(EG+AC)\), and \(CD/(FG+AB)\). After dividing each triangle by its leg gcd, primitive Euclid parametrization shows that each parameter has square class equal to its numerator leg, except that an even numerator leg contributes an extra factor \(1/2\). The odd numerator \(AD/K_A\) contributes no factor 2; because \(v_2(B)\ne v_2(C)\), exactly one of \(BD/K_B,CD/K_C\) is even. Therefore
+Asiryan's parameters are respectively \(AD/(EF+BC)\), \(BD/(EG+AC)\), and \(CD/(FG+AB)\). After dividing each triangle by its leg gcd, primitive Euclid parametrization shows that each parameter has square class equal to its numerator leg, except that an even numerator leg contributes an extra factor \(1/2\). The odd numerator \(AD/K_A\) contributes no factor 2; because \(v_2(B)
+e v_2(C)\), exactly one of \(BD/K_B,CD/K_C\) is even. Therefore
 \[
 [t_1t_2t_3]=[ABCD^3/(2K_AK_BK_C)]=[ABCD/2]=[N].
 \]
@@ -650,7 +651,8 @@ M-111 comes from the primitive A-C face triangle and M-90's identity
 It forces the inert (7\bmod8) valuation parity of the exceptional fifth-half weighted pair to equal (1_{C>A}). This does not imply the prime divides (N) or a physical gcd atom and is not connected to M-108–M-110 without a new divisibility theorem.
 
 
-\n## M-112 cubic divisibility refinement of the six-leg product
+
+## M-112 cubic divisibility refinement of the six-leg product
 
 M-83's exact weighted star profile gives M-107's odd valuation parity, but retaining the actual exponents yields the stronger statement
 \[
@@ -661,7 +663,8 @@ where \(N_1\) is supported on singleton vertices and \(N_2\) on two-vertex physi
 
 ## Four-star aggregate valuation decoder (M-114)
 
-M-83's six normalized-leg valuations can be compressed into the four vertex-star products \(Q_X=\prod_{Y\ne X}L_{XY}\). For every odd \(p\mid N_{\rm odd}\), their valuation vector is \((3r,r,r,r)\) for singleton support, or \((3r-s,r+s,r-s,r-s)\) for edge support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the support vertices, and the three levels recover \(r,s\). All four valuations are positive odd, so N_odd divides gcd(Q_A,Q_B,Q_C,Q_D). This is an injective compression on all admissible local states; it does not add a contradiction edge to the global nonexistence problem. See M-114 and its audit.
+M-83's six normalized-leg valuations can be compressed into the four vertex-star products \(Q_X=\prod_{Y
+e X}L_{XY}\). For every odd \(p\mid N_{\rm odd}\), their valuation vector is \((3r,r,r,r)\) for singleton support, or \((3r-s,r+s,r-s,r-s)\) for edge support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the support vertices, and the three levels recover \(r,s\). All four valuations are positive odd, so N_odd divides gcd(Q_A,Q_B,Q_C,Q_D). This is an injective compression on all admissible local states; it does not add a contradiction edge to the global nonexistence problem. See M-114 and its audit.
 
 
 ## E1 parameter-product gcd constraint
@@ -680,4 +683,8 @@ This makes the E1 common-content atoms the exact, full prime-power intersection 
 ## M-116: matching-hypotenuse square product
 
 Compose the three exact matching-triangle normalizers with the six pairwise-coprime physical gcd atoms. The incidences give the positive integers \(x_E=E/(vq_C)\), \(x_F=F/(uq_B)\), \(x_G=G/(eq_A)\), and the three primitive matching hypotenuses factor as \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\). Hence their product is \((x_Ex_Fx_G)^2\). This is an exact pairwise-factorization law and primewise even-total-valuation constraint, with no outgoing contradiction edge yet. It connects the physical six-atom layer to the matching-triangle layer and includes the E1 common content \(H=q_Bq_C\) in \(K_A\). It has no outgoing contradiction edge yet. Full proof: THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
-\n\n## M-116 × M-83: coprime hypotenuse square root\n\nLet \(Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}\) be the integer square root from M-116 and \(N=\operatorname{sf}(ABCD/2)\). M-83 puts every odd \(p\mid N\) on one normalized leg in each matching triangle; primitive hypotenuses are coprime to their legs. Since \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\), such a prime divides none of the three \(x\)-factors. All three factors are odd, so \(\gcd(N,Z)=1\). This is a new cross-program necessary condition, not a contradiction. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.\n
+
+
+## M-116 × M-83: coprime hypotenuse square root
+
+Let \(Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}\) be the integer square root from M-116 and \(N=\operatorname{sf}(ABCD/2)\). M-83 puts every odd \(p\mid N\) on one normalized leg in each matching triangle; primitive hypotenuses are coprime to their legs. Since \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\), such a prime divides none of the three \(x\)-factors. All three factors are odd, so \(\gcd(N,Z)=1\). This is a new cross-program necessary condition, not a contradiction. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
