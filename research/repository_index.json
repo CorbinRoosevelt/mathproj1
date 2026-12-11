@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f552fb1f1945a35147df1c5f748226d1dc4d867d",
-  "count": 469,
+  "snapshot_commit": "48171d12cceb165f0a17f598d9884e7d645f3e96",
+  "count": 471,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -71,9 +71,9 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "73d5ec41361b30ce3b8bb24dc9fe0fb4a70cc779",
-      "size_bytes": 52654,
-      "category": "structured_data"
+      "blob_sha": "2377e2a48bbb7d7381c110616602df42b1fdab55",
+      "size_bytes": 53302,
+      "category": "knowledge_base"
     },
     {
       "path": "ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md",
@@ -659,8 +659,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "bf5c9c878e2199dbfc0094996932ae8090ea0583",
-      "size_bytes": 28633,
+      "blob_sha": "411edb712f2cfbcbd2d6389f5c5ed7fe7606d7f9",
+      "size_bytes": 29419,
       "category": "research_note"
     },
     {
@@ -869,9 +869,9 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "224604520316dce480116cab1f4b99cf77b7e9b7",
-      "size_bytes": 8992,
-      "category": "research_note"
+      "blob_sha": "9f00f425e0a49779d3f963aa67fea9510a4a3885",
+      "size_bytes": 9670,
+      "category": "documentation"
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
@@ -881,9 +881,9 @@
     },
     {
       "path": "RESEARCH_ARCHITECTURE.md",
-      "blob_sha": "9d92b619af88f8fbe9143394111d26aa9949b4e6",
-      "size_bytes": 7554,
-      "category": "governance"
+      "blob_sha": "c241e71532b88d7b27733520d0b16cbb0e9608fc",
+      "size_bytes": 7559,
+      "category": "documentation"
     },
     {
       "path": "RESEARCH_HANDOFF.md",
@@ -2189,9 +2189,9 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "f66638c3823818e273d544a2ac5e774ca07b835f",
-      "size_bytes": 73940,
-      "category": "research_note"
+      "blob_sha": "4e7e26d3e0132b6007653655c90185bea5cdd676",
+      "size_bytes": 75078,
+      "category": "knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -2201,27 +2201,27 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "81d4482e324811b01c4ea8e11952ec6472e3b412",
-      "size_bytes": 50287,
-      "category": "research_note"
+      "blob_sha": "bcb6e0b1016c148a9316b1c2028514a7ae9c7dd5",
+      "size_bytes": 50901,
+      "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6b3a2677b92aad38821203ea2a7c7723dee5d63d",
-      "size_bytes": 69375,
-      "category": "research_note"
+      "blob_sha": "d2cad7f8dfcf49fb6af5912bddf14971efa4eb38",
+      "size_bytes": 69837,
+      "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "20a9cbf91895865eeae98cb50c3c5189bbb7c6b8",
-      "size_bytes": 105267,
-      "category": "research_note"
+      "blob_sha": "35d3b5862f72de5b8c128adb012b568313a9e6cc",
+      "size_bytes": 106235,
+      "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "da27ba2e02b4f02d20ab6b4b33ec44158498d0e5",
-      "size_bytes": 142959,
-      "category": "structured_data"
+      "blob_sha": "771c1d6ca283c19b8e42c88ff345253c76ba8627",
+      "size_bytes": 144643,
+      "category": "knowledge_base"
     },
     {
       "path": "research/sources.json",
@@ -2815,6 +2815,18 @@
       "path": "weighted_valuation_star_audit.py",
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
+      "category": "computational_script"
+    },
+    {
+      "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "45c6ed7a8db4361d207a49027b914353283e3349",
+      "size_bytes": 7024,
+      "category": "research_note"
+    },
+    {
+      "path": "four_star_product_valuation_audit.py",
+      "blob_sha": "546a703bbdcba8ded0e6f0b12679cc6cf760dc8f",
+      "size_bytes": 3242,
       "category": "computational_script"
     }
   ],
