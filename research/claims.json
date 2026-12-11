@@ -2178,6 +2178,29 @@
           "Not a nonexistence result."
         ]
       }
+    },
+    {
+      "id": "G-08",
+      "statement": "For every hypothetical primitive perfect cuboid in the standard master-tuple normalization, if S^2=f1, then gcd(S,abmn)=q_B q_C.",
+      "status": "hand_proof_in_scope",
+      "scope": "hypothetical primitive perfect cuboids in the standard master-tuple normalization",
+      "evidence": "Hand proof from S^2+(V1 V2)^2=(W1 W2)^2 and gcd(W1 W2,V1 V2)=q_B q_C; exact regression audit of the algebraic identities.",
+      "source_files": [
+        "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
+        "e1_parameter_product_gcd_audit.py"
+      ],
+      "depends_on": [
+        "G-02",
+        "G-03"
+      ],
+      "gaps": [
+        "This is a derived necessary condition, not a contradiction or a proof of E1.",
+        "Literature novelty is provisional and limited to the reviewed primary sources."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-CIP"
+      ]
     }
   ],
   "consolidation": {
