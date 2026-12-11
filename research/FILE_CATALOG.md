@@ -649,3 +649,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [results/funnel60.json](../results/funnel60.json)
 - [results/funnel_shell_100_150.jsonl.gz](../results/funnel_shell_100_150.jsonl.gz)
 - [results/funnel_shell_150_200.jsonl.gz](../results/funnel_shell_150_200.jsonl.gz)
+
+
+## Legacy Gaussian twist / physical atom bridge
+- [M-95 exact formula](../LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md) — identifies the old Gaussian twist class \(c_1=[s]\) with \(Z=[eq_A]\) up to the 2-adic unit correction.
+- [M-95 finite audit](../legacy_gaussian_twist_atom_crosswalk_audit.py) — 1,702 exact primitive-triangle-pair checks of the two parity orientations; not a cuboid search.
+- [Legacy twist model](../cuboid/model.py) and [historical support note](../docs/20_status.md) — original \(Q(i)\) parameter and support-only statement sharpened by M-95.
