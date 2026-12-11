@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4d42ef553160dbe70aa54fd260171b6669ce5f2e",
-  "count": 463,
+  "snapshot_commit": "04d35f370985a4c60398fa16ab0f0641b839c407",
+  "count": 465,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1042,6 +1042,12 @@
       "category": "research_note"
     },
     {
+      "path": "E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md",
+      "blob_sha": "d9c6139fa3effb3584487a47ce4650b8ce77694d",
+      "size_bytes": 3653,
+      "category": "research_note"
+    },
+    {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
       "blob_sha": "2d009a3dc7805863293988ee7bc1d119bc1cb225",
       "size_bytes": 13175,
@@ -1309,6 +1315,12 @@
       "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
       "blob_sha": "c9d4a174f7a5d5b033ce3e13f2876643dd56d003",
       "size_bytes": 7948,
+      "category": "research_note"
+    },
+    {
+      "path": "INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md",
+      "blob_sha": "9a0823c3bf91054532c751cb3e36ca9f2e76d94b",
+      "size_bytes": 9303,
       "category": "research_note"
     },
     {
