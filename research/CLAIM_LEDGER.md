@@ -450,3 +450,8 @@ expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer
 
 
 **M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.
+
+
+### M-92 — odd total valuation of the six matching-triangle legs
+
+For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. In singleton support the total is 3r; on a two-vertex atom support with endpoint valuations r>s it is (r+s)+2(r-s)=3r-s, which is odd because r+s is odd. Consequently gcd(N_odd, product of the six normalized legs)=N_odd, and dividing the product by N_odd leaves even valuation at every prime of N. This is a scalar weighted corollary of M-83, not a nonexistence obstruction; primes outside N and p=2 are uncontrolled. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and its bounded audit.
