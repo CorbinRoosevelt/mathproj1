@@ -1168,3 +1168,18 @@ Source: QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026
 **Status:** hand-proved exact cross-theorem identity for every hypothetical primitive positive perfect cuboid. With b=v2(B), c=v2(C), m=min(b,c), M=max(b,c), and epsilon=1_{b<c}, the M-173 quotient satisfies v2(L6/Pi18)=M-1 mod 2. M-100 gives v2(W_C)=epsilon+m mod 2 (and v2(W_B)=1+epsilon+m). Hence the individual quarter-character coordinate plus the eighteen-network quotient recovers both even-edge valuation parities once the ordering is known. The total quarter-character product [W_AW_BW_C]=[2] alone does not determine M parity. This is a real coordinate-level connection and a false positive if inferred from the total product alone. It is not an obstruction or E1 proof.
 
 Source: TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md.
+
+
+## Cross-theorem scan — is the nine-area common content visible in the nine-hypotenuse network?
+
+**Question.** Can a prime dividing M-142's gcd \(\Gamma\) of all nine primitive triangle areas also divide any of the nine primitive hypotenuses in M-121/M-139?
+
+**Answer.** No:
+\[
+\gcd\!\left(\Gamma,\prod_{H\in\mathcal H_9}H\right)=\gcd(\Gamma,DZ)=1.
+\]
+For an odd \(p\mid\Gamma\) on (say) \(v=\gcd(A,B)\), M-142 gives \(v_p(\Gamma)=\min(\min(v_p(A),v_p(B)),|v_p(A)-v_p(B)|)>0\), so the endpoint valuations are unequal. Then \(v_p(E)=\min(v_p(A),v_p(B))=v_p(v)\), while \(F,G,D\) and all diagonal atoms are p-units; hence \(x_E=E/(vq_C),x_F,x_G\) and all nine hypotenuses are p-units. The prime 2 is absent from every primitive Pythagorean hypotenuse. M-171's balanced overlap primes instead have equal endpoint valuations, so \(p\nmid\Gamma\); in particular \(\gcd(\Gamma,\mathcal B)=1\).
+
+**Literature.** Targeted searches and inspection of Roberts (2010), Leech (1981), and AMRAL common-body-diagonal work found adjacent prime-support results but no equivalent common-content versus nine-hypotenuse statement. Negative search result only; not an exhaustive priority search. The proof is an exact synthesis of M-75/M-142 and M-116/M-121/M-139/M-171.
+
+**Disposition.** Exact hand-proved cross-network separation; no new M-number, E1 conclusion, or cuboid nonexistence result. Full note: [NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK](../NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK_2026-12-11.md).
