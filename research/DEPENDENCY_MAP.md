@@ -38,11 +38,11 @@ Conditional on M-110 (M-80 plus Korec 1992, Theorem 5.1), the four pairwise-copr
 \[
 \omega(N_A)+\omega(N_B)+\omega(N_C)+\omega(N_D)=\omega(N_{\rm odd})\ge5.
 \]
-Hence at least one vertex factor (N_X) has at least two distinct prime divisors. The global star-divisor theorem then gives, for every pair of distinct neighbors (Y,Z) of (X),
+Hence at least one vertex factor \(N_X\) has at least two distinct prime divisors. The global star-divisor theorem then gives, for every pair of distinct neighbors \(Y,Z\) of \(X\),
 \[
 \gcd(N_{\rm odd},L_{XY},L_{XZ})=N_X,
 \]
-and (N_X) is coprime to each leg on the complementary triangle. This is a conditional concentration corollary, not an additional independent prime lower bound. Full statement and proof: `FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md`.
+and \(N_X\) is coprime to each leg on the complementary triangle. This is a conditional concentration corollary, not an additional independent prime lower bound. Full statement and proof: `FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md`.
 
 ## 1. Direct master-tuple obstruction
 
