@@ -2030,7 +2030,7 @@
     },
     {
       "id": "M-114",
-      "statement": "For every odd prime p|N_odd of a hypothetical primitive perfect cuboid, the four products Q_X of the three normalized matching-triangle legs incident to each vertex have valuation profile (3r,r,r,r) for singleton support at X, or (3r-s,r+s,r-s,r-s) for two-vertex support {X,Y} with leader X and endpoint valuations r>s>0. The unique maximum identifies the leader; the second level identifies the other atom endpoint; the three levels recover all nonzero endpoint valuations.",
+      "statement": "For every odd prime p|N_odd of a hypothetical primitive perfect cuboid, the four products Q_X of the three normalized matching-triangle legs incident to each vertex have valuation profile (3r,r,r,r) for singleton support at X, or (3r-s,r+s,r-s,r-s) for two-vertex support {X,Y} with leader X and endpoint valuations r>s>0. All four valuations are positive odd, so N_odd divides gcd(Q_A,Q_B,Q_C,Q_D). The unique maximum identifies the leader; the second level identifies the other atom endpoint; the three levels recover all nonzero endpoint valuations.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, for every odd p dividing N_odd=oddpart(sf(ABCD/2)); no Kummer or torsion-branch hypothesis.",
       "evidence": "Universal prime-by-prime proof from the M-83 weighted valuation-leader star theorem. The companion audit exhausts all admissible singleton/two-vertex local valuation states through endpoint valuation 16 (800 states); computation is regression only.",
