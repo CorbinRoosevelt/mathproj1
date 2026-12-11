@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "51de69b942877317877934ed55bb537337527b85",
+  "snapshot_commit": "96ce323c698467cbbcb90ca7ec241c83f982b6a3",
   "count": 249,
   "entries": [
     {
@@ -317,8 +317,8 @@
     },
     {
       "path": "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "e47edfb89e1720158ea85828ed32ab1fd7b73cdf",
-      "size_bytes": 7688,
+      "blob_sha": "7c67a65abe1e6cb76c15072630c83058de15d7ec",
+      "size_bytes": 7738,
       "category": "research_note"
     },
     {
@@ -1115,8 +1115,8 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
-      "size_bytes": 11438,
+      "blob_sha": "af54132b9bc62569d8d5e5fd6c548ff7b961a96f",
+      "size_bytes": 12017,
       "category": "research_note"
     },
     {
