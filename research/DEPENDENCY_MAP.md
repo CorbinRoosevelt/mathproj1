@@ -460,7 +460,7 @@ Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 
 
 ## Global star-divisor corollary of M-83
 
-`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` is a downstream multiplicative packaging of the branch-independent weighted-star theorem. M-83 gives the local leader-star support at each odd prime of (N); grouping primes by leader gives (N=N_A N_B N_C N_D) on the odd part and the six endpoint identities \(\gcd(N_{\\mathrm{odd}},L_{XY})=N_XN_Y\). This is a necessary divisor constraint and introduces no new dependency into the E1 or Kummer obstruction chain.
+`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` is a downstream multiplicative packaging of the branch-independent weighted-star theorem. M-83 gives the local leader-star support at each odd prime of `N`; grouping primes by leader gives `N_odd = N_A N_B N_C N_D` and the six endpoint identities `gcd(N_odd, L_XY) = N_X N_Y`. This is a necessary divisor constraint and introduces no new dependency into the E1 or Kummer obstruction chain.
 
 
 ## M-84: geometric S4 action on the K4 atom module
