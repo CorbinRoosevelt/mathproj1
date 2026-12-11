@@ -634,3 +634,6 @@ See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_CO
 ## Global-constraint literature status (2026-12-10)
 
 See [GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md](../GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md). In brief: Korec's body-diagonal prime-power/product-of-two-primes theorem and Plick's modulo-125 (5^4) seven-segment theorem are known prior art; Peschmann's master-tuple/E1/Gaussian architecture is prior art. M-83's exact physical K4 weighted-star formula has no exact match in the reviewed sources, but M-107, M-112, and M-114 are derived consequences of it, while M-113 and M-115 are conditional pigeonhole/transport compositions. M-111's primitive-triangle residue parity is elementary prior arithmetic; its fifth-half coordinate placement is the candidate synthesis. Novelty is not certified by absence of a match in a bounded search.
+
+
+M-109's equality-case classification is now included in the literature audit: its combinatorial support-pattern classification is a repository result conditional on M-80, while Korec 1992 Theorem 5.1 is prior art for excluding the resulting prime-power diagonal. See `GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md`.
