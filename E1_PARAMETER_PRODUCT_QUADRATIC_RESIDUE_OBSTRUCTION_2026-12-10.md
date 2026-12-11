@@ -169,11 +169,26 @@ Here a hit is “blocked” if \(R_0\) or \(L_0\) is a nonzero quadratic nonresi
 
 The optimized exact audit is e1_fixed_prime_screen.cpp (compile with c++ -O3 -std=c++17 e1_fixed_prime_screen.cpp -o e1_fixed_prime_screen; run, for example, ./e1_fixed_prime_screen 500). It checks the master-square condition with 128-bit integer arithmetic and reports every hit not blocked by the nine primes. The Python companion e1_parameter_product_quadratic_residue_audit.py --bound 100 checks the same screen at smaller bounds while also reporting the N mod M necessary conditions.
 
-**Why this is not yet a lemma.** A local congruence argument cannot establish this finite-prime screen: modulo any odd prime p, the residue tuple
+**Why this is not yet a lemma.** In fact, no finite set of congruence moduli can by itself prove this screen. Let \(\mathcal P\) be any finite set of odd primes and put \(K=\prod_{p\in\mathcal P}p\). Choose the exact primitive opposite-parity Euclid parameters
 \[
-(a,b,m,n)\equiv(0,1,0,1)\pmod p
+(a,b,m,n)=(2K,1,2K,1).
 \]
-has H a p-unit, master norm 0, and \(R_0\equiv L_0\equiv1\pmod p\). The challenge is the exact integral Master-Hit equation, not the individual modular residue conditions. Moreover, any fixed finite-prime screen is vulnerable to new integral Master-Hits outside the tested range. No proof of the nine-prime statement or its persistence has been found.
+Then
+\[
+U_1=U_2=4K^2-1,\quad V_1=V_2=4K,\quad
+W_1=W_2=4K^2+1,
+\]
+and
+\[
+q_B=q_C=1,\quad H=1,\quad
+R_0=W_1^2+V_1^2,\quad L_0=W_1^2-V_1^2.
+\]
+For every \(p\in\mathcal P\), one has \(V_1\equiv0\), \(W_1\equiv1\pmod p\), so
+\[
+M_{\rm master}=(V_1U_2)^2+(U_1V_2)^2\equiv0\pmod p,\qquad
+R_0\equiv L_0\equiv1\pmod p.
+\]
+Thus the master norm is a square modulo every \(p\in\mathcal P\), and both normalized factors are nonzero squares modulo every such prime, simultaneously. (The master norm is \(2[V_1U_2]^2\), so this tuple is not itself a Master-Hit; it is a local-solubility witness, not a counterexample to the census.) The challenge is the exact *integral* Master-Hit equation. Any proof of a finite-prime screen must use global information beyond congruence conditions modulo that finite set. No proof of the nine-prime statement or its persistence has been found.
 
 ## 5. What this says about the missing lemma
 
