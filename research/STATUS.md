@@ -8,7 +8,7 @@ This file is the current status authority. The chronological `RESEARCH_HANDOFF_2
 
 ## Latest global constraint (2026-12-10)
 
-Added M-113, the five-prime star-concentration synthesis. Conditional on M-110 (hence on the external M-80 edge-prime theorem and Korec 1992, Theorem 5.1), at least one of the four valuation-leader factors \(N_X\) contains at least two distinct odd primes. The global star-divisor identities then identify that exact factor as \(\\gcd(N_{\\rm odd},L_{XY},L_{XZ})=N_X\) for every pair of distinct edges incident to \(X\), while it is coprime to all three normalized legs on the complementary triangle. This is a conditional pigeonhole corollary and cross-coordinate synthesis, not a nonexistence theorem or a claim of literature priority. See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
+Added M-113, the five-prime star-concentration synthesis. Conditional on M-110 (hence on the external M-80 edge-prime theorem and Korec 1992, Theorem 5.1), at least one of the four valuation-leader factors \(N_X\) contains at least two distinct odd primes. The global star-divisor identities then identify that exact factor as \(\gcd(N_{\rm odd},L_{XY},L_{XZ})=N_X\) for every pair of distinct edges incident to \(X\), while it is coprime to all three normalized legs on the complementary triangle. This is a conditional pigeonhole corollary and cross-coordinate synthesis, not a nonexistence theorem or a claim of literature priority. See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
 
 ## M-theorem consolidation (2026-12-10)
 
