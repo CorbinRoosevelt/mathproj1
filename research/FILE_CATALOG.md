@@ -788,3 +788,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Nine-triangle 36-pair gcd energy (M-125)
 - [NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md](../NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md) — exact product of all 36 pairwise gcds among the nine primitive face/body/matching hypotenuses; normalized factorization \(R^4\gcd(Q,T)\) and primewise form.
+
+
+## Nine-triangle cross-network gcd determinants (M-126)
+- [NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — exact determinant factorizations for face/body and matching/face cross-gcd matrices through the common nonnegative cubic \(\Phi(r,s,t)=1-rs-rt-st+2rst\), including singularity criteria.
