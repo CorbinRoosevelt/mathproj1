@@ -142,6 +142,30 @@ It follows that the odd primes congruent to \(3\bmod4\) in the residual squarecl
 
 The last condition is genuinely stronger than a simple parity observation: M-139 says \(DZ\) is the LCM of the nine primitive hypotenuses, while M-118/M-117 resolve its body-side content and M-124 its matching-side content. No theorem inspected so far identifies its full \(1\bmod4\) squarefree kernel with that of \(N\).
 
+### 4.3 Exact criterion for equality of the two squareclasses
+
+The preceding support facts give a necessary-and-sufficient criterion, not merely the necessary conditions stated above. Recall
+\[
+N=\operatorname{sf}(ABCD/2),\qquad
+\left[\frac{\mathcal L_6}{\prod\mathcal H_9}\right]=[2NDZ].
+\]
+We have
+\[
+D,Z\text{ odd},\quad \gcd(D,Z)=\gcd(N,Z)=1,
+\]
+and every prime divisor of \(DZ\) is congruent to \(1\pmod4\). Therefore
+\[
+[2NDZ]=1
+\quad\Longleftrightarrow\quad
+\boxed{Z\text{ is a square},\quad N\text{ is even},\quad
+\operatorname{sf}(D)=N/2.}
+\tag{4}
+\]
+
+Indeed, because \(Z\) is coprime to \(ND\), triviality of \([2NDZ]\) forces every prime valuation of \(Z\) to be even, so \(Z\) is a square. The remaining condition is \([D]=[2N]\). Since \(D\) is odd and \(N\) is squarefree, this is equivalent to \(N\) being even and the odd squarefree kernel of \(D\) being exactly \(N/2\). The converse follows by substitution. This proves (4).
+
+Thus equality of the two product squareclasses is an exceptionally rigid joint condition on the matching square-root \(Z\) and the body diagonal \(D\), relative to the physical squarefree kernel \(N\). The theorem network currently proves the coprimality and prime-support hypotheses used in this equivalence, but does not prove or disprove the three conditions in (4) for every hypothetical perfect cuboid. In particular, the equivalence is not a proof that the residual class is nontrivial.
+
 ## 4. Interpretation and exact boundary
 
 The residual class is \([ABC\,P\,EFG]\). The face-diagonal factor is essential: it comes from the denominator \((EFG)^3\) in (2). It must not be dropped when passing to squareclasses.
