@@ -211,6 +211,29 @@ p\mid q_Aq_Bq_C,\ p\text{ odd}\quad\Longrightarrow\quad p\equiv1\pmod4.
 Thus the full diagonal-atom trident is supported on primes split in \(\mathbb Z[i]\), even though only q_A is assigned to one of the two particular Peschmann gcd channels G_±. Splitting in \(\mathbb Z[i]\) is therefore strictly weaker than membership in G_+G_-: q_B/q_C primes split but lie in neither channel.
 
 
-## M-49 full six-atom crosslink
+## M-50 six-triangle network crosslink
 
-M-49 extends the q_A exclusive-channel result to all odd primes in g, including the g-internal parts of ordinary atoms u and v. It also identifies the g-external parts of u,v and the atom e as invisible to this R,L factorization, while q_B/q_C remain the common H layer. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
+M-50 shows that q_A,q_B,q_C normalize the three body-diagonal Gaussian representations of the same E1 norm, while u,v,e normalize the three face triangles. The q_B body-triangle representation is the missing companion in the earlier display. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
+
+
+## M-51 crosslink: residual orientation factorization
+
+On the equal-valuation q_B/q_C strata, the residual selector is not simply the torsion sign. M-51 proves the exact decompositions \(\lambda_p=\rho_2\theta_B(K/T)\) and \(\lambda_p=\rho_3\theta_C(K/T)\), with \(\theta_B=F/B\), \(\theta_C=E/C\) interpreted after normalization. The face Gaussian square contributes the \(G/C\) and \(G/B\) face-orientation factors to the torsion characters, but the remaining body/master factor is open. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
+
+
+## Crosslink to the genus-five sum-K4
+
+The common-content exponents on q_B and q_C are exactly the parity coordinates on the BD and ED edges, respectively:
+[
+v_p(H)=v_p(q_B)=min(v_p(B),v_p(D))equiv s_{BD}(p)pmod2
+]
+on q_B support, and
+[
+v_p(H)=v_p(q_C)=min(v_p(C),v_p(D))equiv s_{ED}(p)pmod2
+]
+on q_C support. Thus the E1 requirement that both R/H and L/H be squares synchronizes the parities of R and L with the corresponding genus-five Kummer edge. See `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md` for the defect form and full crosswalk. The Gaussian composition orientation remains a separate coordinate: q_B selects Z_B and q_C selects Z_C, but neither selects the residual R-versus-L unit.
+
+
+## M-82 closure of the q_B/q_C residual-parity test
+
+The residual-parity requirement in Section 3 is automatic. For p|q_Bq_C, (EF-BC)(EF+BC)=(AD)^2 and the exact master rescaling EF=u_0v_0X, BC=u_0v_0Y imply {v_p(R/H),v_p(L/H)}={0,2(v_p(D)-v_p(q_i))} on equal-valuation strata; on unequal strata both valuations are zero. Hence neither q_B nor q_C can be an odd-exponent E1 blocker. The side remains selected by lambda_p and is not determined by rho_2/rho_3. Full proof: QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.

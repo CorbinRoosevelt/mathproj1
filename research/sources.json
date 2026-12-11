@@ -1,0 +1,1410 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-10",
+  "sources": [
+    {
+      "id": "SRC-PES-QUARTIC",
+      "author": "René Peschmann",
+      "title": "Quartic reductions and elliptic obstructions for perfect Euler bricks",
+      "identifier": "arXiv:2604.09328",
+      "url": "https://arxiv.org/abs/2604.09328",
+      "type": "preprint",
+      "status": "external_method_source",
+      "notes": "Genus-three quartic, Klein-four elliptic quotients, Kummer character, 2-descent; residual classes remain. Primary-source reading: genus-three C_A:w^2=lambda^8+A lambda^4+1; Klein-four action with three elliptic quotients and Jacobian isogeny decomposition; Kummer function f=2y/((x-2)(x+2)), divisor (T1)-(T2)-(T3)+(O), nontrivial torsion character; 2-descent classes delta_i with delta_3=1 => f has class 2, and p|delta_3 => p|delta_1 or p|delta_2. Residual descent classes remain. Full 2026-12-10 synthesis: exact quartic pair f1,f2; genus-three C_A; three Klein-four elliptic quotients and Jacobian isogeny; Kummer function f=2y/((x-2)(x+2)) with divisor (T1)-(T2)-(T3)+(O); torsion character and delta_i descent. Residual descent classes remain. Companion scripts include finite product-square/modular searches and Kummer/rank checks; finite output is not universal. Primary-source crosswalk 2026-12-10: chi_f(T1)=chi_f(T2)=[-1], chi_f(T3)=[1], and chi_f is nontrivial on every rational 4-torsion point by the odd-coefficient translated-divisor argument. The 2-descent class delta=(delta1,delta2,delta3) has delta1*delta2*delta3 square; delta3=1 forces f(P) squareclass 2, while p|delta3 implies p|delta1 or p|delta2. The stronger simultaneous delta2,delta3 valuation parity is only computational in Remark 6.3. Gaussian norms make p=3 mod 4 automatic-even and p=1 mod 4 the possible obstruction class. Crosslinked to M-22–M-45, but no atom-to-delta or E_A-to-E_N map is known."
+    },
+    {
+      "id": "SRC-PES-FIBERS",
+      "author": "René Peschmann",
+      "title": "A torsion-intersection proof of perfect-cuboid nonexistence on 1,072 explicit master-tuple fibers",
+      "identifier": "arXiv:2604.28072",
+      "url": "https://arxiv.org/abs/2604.28072",
+      "type": "preprint",
+      "status": "external_bounded_theorem_claim",
+      "notes": "Theorem 2.4 master tuple for every primitive Euler brick; Theorem 4.5 bounded 1,072 fibers max(m,n)<=100. Primary-source reading: master tuple is complete for primitive Euler bricks up to declared edge/partner labeling; final body-diagonal condition is f1 square; genus-three fiber H_mn and two elliptic quotients E_uV,E_3; rank-zero plus explicit eight-point lift count eliminates a fiber. Reports 1,072 fibers max(m,n)<=100; Cipollini later reports the remaining 968. Bounded scope only; not global. Full 2026-12-10 synthesis: theorem 2.4 gives complete master-tuple parametrisation of every primitive Euler brick (up to designated odd edge and partner swap). Theorem 4.5 excludes 1,072 entire (m,n) fibers with max<=100: 827 via E3 rank 0/torsion 4 and 245 via EuV rank 0/torsion 8 plus exact lift count. Remaining 968 fibers are ambiguous-rank or hard (all three quotient ranks >=1); standard Chabauty applies only total rank <=2. Companion README is stale (117 fibers/M_MAX=50); manuscript and newer scripts/data give 1,072/M_MAX=100. Legacy cuboid_torsion_intersect.sage uses bounded rational enumeration and is not itself a completeness certificate. Prior art for M-75/M-78/M-79: complete master-tuple parametrization for primitive Euler bricks (Theorem 2.4) and 1,072 bounded complete fibres max(m,n)<=100. Distinguish its genus-three curve and elliptic quotients from Cipollini's genus-five fibre curve and from the global X(8) curve.\n\n2026-12-10 direct comparison with M-79: Theorem 2.1 gives g_+g_-=g and coprimality, with g_±²|f1; Theorem 2.2 explicitly proves f1=R L where R=(am+bn)²+(an+bm)² and L=(am−bn)²+(an−bm)²; Corollary 2.3 places g_+²|R and g_-²|L. It does not state the physical common-content identity gcd(R,L)=q_Bq_C. The latter is the repository's distinct atom-to-E1 refinement."
+    },
+    {
+      "id": "SRC-PES-E1",
+      "author": "René Peschmann",
+      "title": "Odd-exponent blockers and a Mordell-Weil construction of Euler bricks",
+      "identifier": "arXiv:2605.00573",
+      "url": "https://arxiv.org/abs/2605.00573",
+      "type": "preprint",
+      "status": "conjecture_and_method",
+      "notes": "Universal exponent-one blocker/E1 is conjectural; finite verification only. Primary-source reading: fixed (m,n) master-hit quartic H_mn:s^2=V2^2 t^4+(4U2^2-2V2^2)t^2+V2^2, elliptic curve E_mn and rational function tau(P)=t^2; MW point enumeration yields Master-Hits. Universal exponent-one blocker is explicitly Conjecture 4.1, empirically verified on 151,575 fully factored hits; blocker prime must be coprime to 29 canonical expressions. The paper gives counterexamples to largest-prime and weaker variants. Gaussian split-prime valuation interpretation is key. Full primary HTML text §§2–5 read in the 2026-12-10 archive sweep. Repository M-04 is an exact refinement of Lemma 4.13: g0=delta*c with coprime delta=gcd(U1,U2), c=gcd(W1,V2). The two Gaussian gcd channels in Proposition 4.21 have disjoint prime support; residual exponent-two factors remain not visible in these gcds. Do not conflate blocker primes (coprime to the canonical parameter list) with physical primes p|N in M-32. Primary HTML title verified as 'Odd-exponent blockers and a Mordell-Weil construction of Euler bricks' (arXiv HTML header, 2026-12-10), despite alternate abstract-mirror title wording. Primary §§4.1–4.2 explicitly state Conjecture 4.1 is unproved and verify it only on 151,575 fully factored Master-Hits; §4.5 Conjecture E1 is also open. Proposition 4.10 gives the sharp local fact: if alpha_p=v_p(W1U2) differs from beta_p=v_p(U1V2), then v_p(f1)=2 min(alpha,beta), so any odd blocker requires alpha=beta and cancellation. Remark 4.12 reports no v_5(f1)=1 in the finite dataset only. §2.3 explicitly says this paper does not claim the converse that every primitive body cuboid is a Master-Hit; reconcile with 2604.28072's separate classification theorem before merging scope statements. The 1,284,670 generated-hit non-square check is finite exact output, not universal. Full 2026-12-10 synthesis: Master-Hit quartic H_mn is genus one with MW generation; 1,284,670 hits total (61,829 classical + 1,222,841 MW-generated over 411 fibers), 151,575 fully factored. Universal exponent-one blocker Conjecture 4.1 and E1 Conjecture 4.14 remain open; finite blocker verification only. Proposition 4.10: odd valuation of f1 requires equal valuations of W1U2 and U1V2, i.e. cancellation. E1 is equivalent to nonsquareness of coprime xi^2+eta^2 after canonical gcd extraction. Signed Gaussian gcds have disjoint support and square-divide f1, but ~45% of exponent-two prime occurrences are empirically invisible to g0,g+,g-. Conjecture 6.2 (single blocker => strictly semi-scaled) is also empirical. Code audit: theorem_check.py calls the blocker claim a theorem although paper §4.1 labels it Conjecture 4.1; it only checks currently factored DB records. Paper1's product blocker and Paper2's exponent-one parameter-coprime blocker are distinct notions. Companion README and DB artifacts were inspected but not fully rebuilt. Prior art for core M-79: same master norm f1, Gaussian norm, canonical gcd extraction, E1 non-square conjecture, p-adic equal-valuation/cancellation condition, and disjoint signed Gaussian gcd channels. The universal blocker and E1 are explicitly conjectures; finite checks are not proofs. Candidate repository novelty is the physical q_A/q_B/q_C atom identification and its torsion-sign/composition orientation crosswalk, not E1 itself.\n\n2026-12-10 direct comparison with M-79: Proposition 4.21 proves disjoint support of G_+=gcd(am+bn,an+bm) and G_-=gcd(am−bn,an−bm); Lemma 4.13 is the canonical g0 extraction. Neither statement is the separate common-content gcd(R,L)=q_Bq_C. Peschmann's Conjecture E1 remains a nonsquare conjecture, not a proved positive square condition."
+    },
+    {
+      "id": "SRC-CIP",
+      "author": "Ricky Cipollini",
+      "title": "Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem",
+      "identifier": "arXiv:2609.14526",
+      "url": "https://arxiv.org/abs/2609.14526",
+      "type": "preprint",
+      "status": "external_bounded_theorem_claim",
+      "notes": "Completes the 2,040 max<=100 fiber list together with Peschmann; direct genus-five curve C_{U,V,W}, four split elliptic quotients and explicit correlated halves; Kummer parity lemma, rank-zero/torsion/lift-count methods, genus-two/bielliptic QC, Gaussian/CRT and p-adic height/Kummer sieve. Exact repository coordinate crosswalk: (tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A), with M-25 N_i support translated to U_1U/g, V_1U/g, U_1V/g. Bounded theorem claim only. All-order p-adic height-tail derivation is in companion package proof file and has not been independently audited/replayed by this repository. 2026-12-10 archive sweep rechecked that the four-quotient genus-five/Kummer method is a separate fibre geometry from the global projective cuboid surface in SRC-SATO; M-32 supplies local physical valuation magnitudes complementary to, not identical with, the quotient-face Kummer support. Primary PDF read directly on 2026-12-10: Proposition 1 states every primitive Euler brick has a unique master tuple; for each fixed (m,n), (a,b) remains unbounded. The paper explicitly corrects the resultant in Peschmann's genus-three fiber model to 16 U^8 (not the printed 256 U^4 V^4), noting no effect on smoothness/genus. Lemma 4 and the odd-index subgroup argument provide equality only of the 2-primary Kummer/component image; they do not imply odd-prime saturation. The p-adic height coefficient tail bound is stated in the paper but its all-order derivation is deferred to the companion package and has not been independently audited here. A surfaced machine-generated review is not a human referee report and is not evidence of an error. Primary PDF read 2026-12-10. Proposition 1 gives unique master tuple for every primitive Euler brick; Theorem 2 completes the 968 remaining fibers, making 2,040 fibers max(m,n)<=100 excluded with Peschmann. Exact genus-five C_{U,V,W}, four elliptic quotients, explicit correlated halves, and Kummer parity lemma are prior art. Repository M-78 candidate novelty is only the physical atom-support/torsion index/magnitude/sign to six-sum K4 local fingerprint. The paper corrects Peschmann's printed resultant to 16U^8 (not 256U^4V^4). p-adic height all-order tail proof remains deferred to package and unaudited locally."
+    },
+    {
+      "id": "SRC-ASI-RANK",
+      "author": "Valery Asiryan",
+      "title": "On the Rank Condition for Perfect Cuboids",
+      "identifier": "arXiv:2610.10643",
+      "url": "https://arxiv.org/abs/2610.10643",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Unconditional subgroup-rank theorem: the three points of every positive cuboid configuration generate a subgroup of rank at least two, even if ambient E_N has larger rank. Primary-source proof audited: Paulsen-West 2-torsion sequence swap is valid only at odd indices; Asiryan resolves the remaining parity pattern by a Riemann-Roch positivity lemma (no signed sum of the three points equals S), division-polynomial leading terms, and Ingram primitive denominator prime at the maximal index, forcing an additive relation among indices that contradicts positivity. Exact map identifies these points with repository t_1,t_2,t_3. This excludes generated rank one, not rank >=2; our rank-two Kummer analysis is a refinement only when the generated subgroup has rank exactly two. Direct prior art for M-76: proves the three cuboid points generate a subgroup of rank at least two, resolving the remaining parity issue in the Paulsen–West rank-one argument. Uses N=sf(abcg/2) and t_i=tan(alpha_i/2), which match repository coordinates after notation alignment. The repository's rank-two T-branch local refinements are narrower and should be presented as such."
+    },
+    {
+      "id": "SRC-ASI-FINITE",
+      "author": "Valery Asiryan",
+      "title": "Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids",
+      "identifier": "arXiv:2609.38650",
+      "url": "https://arxiv.org/abs/2609.38650",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Finiteness for every fixed squarefree invariant N; not global finiteness/nonexistence. Abstract and scope rechecked: for each fixed positive squarefree N, number M(N) of positive rational perfect cuboid similarity classes is finite, with M(N)<=C^(1+r_N); weighted zero density of M(N)^q over N for each fixed q>0. Does not imply total finiteness or nonexistence. Its compatibility surface lives in E_N^3 and uses quantitative Mordell-Lang."
+    },
+    {
+      "id": "SRC-ASI-POLY1",
+      "author": "Valery Asiryan",
+      "title": "Irreducibility of the first Sharipov cuboid polynomial",
+      "identifier": "arXiv:2510.11768",
+      "url": "https://arxiv.org/abs/2510.11768",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Rank-zero elliptic curve method. Version 4 (2026-11-04) states irreducibility of the first Sharipov degree-8 cuboid polynomial for all nonzero integer parameters u^2 != a^2. Over Q(sqrt2) it factors into conjugate quartics; reducibility would yield a rational point on a genus-one quartic whose Jacobian is E:Y^2=X(X-8)(X-9), conductor 48, rank zero. The proof enumerates rational points and descends back. Distinguish this first-polynomial irreducibility result from the full perfect-cuboid problem. Primary HTML v4 read 2026-12-10. The degree-8 first-polynomial irreducibility proof splits over Q(sqrt(2)) and reduces a further factorization to the genus-one quartic v^2=16y^4+136y^2+1, whose elliptic model Y^2=X(X-8)(X-9) has rank zero and torsion Z/2 x Z/4. Scope is this two-parameter polynomial only."
+    },
+    {
+      "id": "SRC-ASI-POLY2",
+      "author": "Valery Asiryan",
+      "title": "Irreducibility of the second Sharipov cuboid polynomial",
+      "identifier": "arXiv:2610.25319",
+      "url": "https://arxiv.org/abs/2610.25319",
+      "type": "preprint",
+      "status": "external_theorem_reported",
+      "notes": "Rank-one Chabauty-Coleman on fixed genus-two curve; not independently replayed here. Updated source audit: second Sharipov degree-10 polynomial Q_{p,q}(t) is proved irreducible for coprime positive p!=q by reducing linear/quadratic factors to rational points and horizontal conjugate pairs on a fixed genus-two curve; a certified rank bound and rank-one Chabauty–Coleman differential at p=3 supply the point exclusion. This is polynomial irreducibility, not itself cuboid nonexistence. Primary HTML read 2026-12-10 §§2–8. The degree-10 polynomial and normalized quintic are proved irreducible in the stated parameter domains by mapping linear factors and horizontal conjugate pairs to a fixed genus-two curve. A certified rank-one Jacobian differential at 3 plus six smooth residue disks gives the complete rational-point list; the 3-adic Chabauty prime is not the repository's prime-3 torsion allocation."
+    },
+    {
+      "id": "SRC-ASI-POLY3",
+      "author": "Valery Asiryan",
+      "title": "Excluding 54 of the 76 Nontrivial Factorization Patterns of the Cuboid Polynomial P_{a,b,u}(t)",
+      "identifier": "arXiv:2611.10012",
+      "url": "https://arxiv.org/abs/2611.10012",
+      "type": "preprint",
+      "status": "external_partial_theorem",
+      "notes": "Correct identifier verified. Uniform factorization normal form via Q2 Newton polygons, Hensel lifting and Q2(i)-norm obstruction; excludes 54 of 76 degree partitions, leaving 22 necessary patterns. Does not exclude rational roots or prove full irreducibility. Abstract checked: a uniform Q_2 normal form, Newton polygons, Hensel lifting and Q_2(i)-norm obstruction exclude 54 of 76 nontrivial complete degree partitions of the third degree-12 Sharipov polynomial. Exactly 22 necessary patterns remain; their realizability is not claimed and full irreducibility remains open. 2026-12-10 archive search followed the repository's Q_2(i), Newton-polygon, and Sharipov-polynomial keywords. The 54/76 exclusion is partial factorization-pattern control only; the remaining 22 patterns are not claimed realized, and no full irreducibility/nonexistence conclusion follows. Primary HTML read 2026-12-10 §§2–12. For every p-adic root theta of the auxiliary sextic F, v_p(theta) lies among 2v_p(a),2v_p(b),2v_p(u), so every monic rational divisor constant is a signed rational square. The Q2 local alternative is an even factor of degree 6 or 8, or an even quartic with square constant; its three parameter-valuation cases include the r=v2(a^2-u^2) split at 3|r. Global result excludes 54/76 complete factorization degree patterns only; 22 remain compatible, rational roots are not excluded, and full irreducibility is open. These are parameter-side polynomial valuations, not the repository's physical atom or t_i valuations."
+    },
+    {
+      "id": "SRC-ST",
+      "author": "Michael Stoll and Damiano Testa",
+      "title": "Curves on the surface of cuboids",
+      "identifier": "DOI:10.1090/mcom/4238",
+      "url": "https://doi.org/10.1090/mcom/4238",
+      "type": "peer_reviewed_article",
+      "status": "published_theorem",
+      "notes": "Primary accepted manuscript read from Warwick WRAP; peer-reviewed, official publication date 2026-08-10. Full cuboid surface: 48 A1 nodes; Aut(S)=Aut(Sbar) has order 1536; geometric Picard rank 64, discriminant -2^28, Picard/Galois structure and algebraic Brauer group computed; classifies integral curves of degree <=6. Section 4 gives the exact genus-five X(8) model u^2=2xy, v^2=x^2-y^2, w^2=x^2+y^2 and identifies Sbar over Q(i) as (X(8)xX(8))/G0 for diagonal G0=(Z/2)^3 sign action; X/G0=X(4)=P1. Its moduli interpretation involves level-4 bases and conjugation-compatible 8-torsion isomorphisms. The yachi Lean Beauville character files use this framework; source-inspected at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7, not rebuilt locally. Keep this global surface modular curve distinct from Cipollini's genus-five master-tuple fibre curve. Lemma 7.7: on the minimal resolution, any rational curve on Sbar that is not a conic has intersection C·E≥8 with the exceptional divisor, and any genus-one curve has C·E≥4. This improves the genus-one lower bound of two from earlier symmetric-differential work. Peer-reviewed 2026 article. Establishes the global cuboid surface's Picard/Galois geometry, automorphism group order 1536, and modular X(8) product-quotient model. This X(8) genus-five curve is distinct from Cipollini's master-tuple genus-five fibre curve and Peschmann's genus-five torsion cover. Prior art for M-81 background, not for physical atom/torsion/E1 connections. M-84 crosswalk: the geometric S4 quotient permutes the four square-coordinate labels (A^2,B^2,C^2,-D^2); their six pair sums are K4 edge forms, matching the repository's six physical gcd-atom labels. The induced S4 edge-permutation action is transported into the M-22 observation basis by T_sigma=M P_sigma M^{-1}. This is a geometric coordinate representation only, not an arithmetic symmetry of the positive integer locus."
+    },
+    {
+      "id": "SRC-RS",
+      "author": "John Ramsden and Ruslan Sharipov",
+      "title": "Two and three descent for elliptic curves associated with perfect cuboids",
+      "identifier": "arXiv:1303.0765",
+      "url": "https://arxiv.org/abs/1303.0765",
+      "type": "preprint",
+      "status": "prior_art",
+      "notes": "Primary 37-page arXiv text read. Starts from two parameter-dependent elliptic families 2(w^2-1)=P_i(b,c) alpha^3, transforms them to Mordell curves y^2=x^3+16 R^4 N_0^2 (paper's N_0 is not repository squarefree N), and develops 2-isogeny descent in the rational-2-torsion cases and 3-descent in the remaining cases. In the special case 4R^2N_0 is an exact cube, obtains a finite rational-point group/rank result by 2-descent; for the other case it gives 3-descent formulae as groundwork for a later numerical algorithm, not a global exclusion. This is a distinct older elliptic descent track; no exact map to the current master-tuple t_i, N_i, or six physical atoms is established."
+    },
+    {
+      "id": "SRC-TY",
+      "author": "Jaap Top; Noriko Yui",
+      "title": "Congruent number problems and their variants",
+      "identifier": "MSRI Publications 44 (2008), 613–640; DOI:10.1017/9781139049801.020",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "survey",
+      "status": "core_historical_and_geometric_survey",
+      "notes": "Sections 6–8 cover rational and semi-perfect rational cuboids, the projective cuboid surface, van Luijk's general-type result, K3/Kummer reformulations, Euler's parametrization, and extensive references. Author first name corrected to Jaap (not Florian). Key bibliography-mining source. Detailed reading: §6–8 distinguish full seven-coordinate box surface from two different six-coordinate semi-perfect variants. First semi-perfect model birational to u^2=(s^2t^2+1)(s^2+t^2), then Kummer of 2-isogenous elliptic curves. Second has elliptic fibration y^2=x(x+4t^2)(x+(1-t^2)^2), Kummer description over Q(sqrt2), and rank-two section. Always label which coordinate is relaxed.\n\nFull primary survey PDF read 2026-12-10, §§6–8. Defines the full perfect-rational-cuboid projective surface in P^6 by the four Pythagorean equations and reports van Luijk's result that it is of general type. Records Korec's 1984 small-cuboid bound and Butler's 2004 computational improvement. Separately studies semi-perfect variants obtained by dropping one of the seven rationality requirements. For one variant, affine model x^2+y^2=1, y^2+z^2=q^2, 1+z^2=w^2 is birational to u^2=(s^2t^2+1)(s^2+t^2); the survey connects these relaxed surfaces with K3/Kummer geometry and proves infinitely many rational solutions in the semi-perfect settings. These are not solutions of the full seven-distance problem. Prior art for the surface/rational-point and K3/Kummer context; not for physical atom-local refinements."
+    },
+    {
+      "id": "SRC-KANTHARR",
+      "author": "Kantharr",
+      "title": "PerfectCuboidResearch Lean project",
+      "url": "https://github.com/Kantharr/PerfectCuboidResearch",
+      "type": "external_formalization",
+      "status": "source_inspected_not_built_locally",
+      "notes": "Three-parameter product-only normal form and converse with no-bad-prime condition."
+    },
+    {
+      "id": "SRC-YACHI",
+      "author": "yachi",
+      "title": "lean-playground",
+      "url": "https://github.com/yachi/lean-playground",
+      "type": "external_formalization",
+      "status": "source_inspected_not_built_locally",
+      "notes": "Source-inspected, not locally built. Lean 4/Mathlib library includes exact divisor-form equivalence r1^2+r1^-2+r2^2+r2^-2-r3^2-r3^-2=2 with r_i>1; quarter-triangle Kummer reduction; 91 finite master-tuple fiber certificates; prime-support shapes; no edge prime power/two-prime edge and at least three distinct prime factors per edge; no face diagonal prime power; partial 2^s p^k face-diagonal families; Euler's second brick family excluded by Pocklington's quartic; Gaussian bridges and third-polynomial certificates. Latest inspected main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 includes BeauvilleLambda.lean, BeauvilleCharacters.lean, CongruentCharacters.lean, QuarterCharacters.lean and OctahedralJ.lean. BeauvilleLambda proves the odd squarefree part of the six-triangle-gcd product is not 1; BeauvilleCharacters proves three X(8) twist square classes are pairwise distinct; CongruentCharacters identifies three congruent-number classes and local exclusions; QuarterCharacters proves the derived-triangle gcd class/quarter-square identity including the exact 2-adic branch; OctahedralJ proves the associated Legendre j-invariant is non-real for positive boxes with distinct edges and the diagonal hypotheses. The repository's DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK identifies the three derived-triangle gcds with uvq_Bq_C, veq_Aq_C, ueq_Aq_B in the six physical atoms. Source files read; full Lake build not reproduced. The inspected snapshot also includes Contradiction.lean (no fixed-modulus congruence obstruction, via the degenerate box (0,3,4)), and the README documents further function-field cuboid results. Its PerfectCuboid README lists IsEulerBrick.five_dvd as an unconditional divisibility theorem for every Euler brick, distinct from perfect-cuboid-only 7 and 19 results. Source-inspected Lean project, not built locally. Contains master-tuple characterization and edge-prime-factor lower bounds, plus Beauville/X(8) character and congruent-number formalizations. Direct prior art for M-80; candidate M-77/M-76 overlap should be framed as exact physical-atom coordinate translation, not discovery of abstract character or Pythagorean facts.\n\nDirect 2026-12-10 comparison with M-75: the public theorem index explicitly lists IsEulerBrick.five_dvd, so existence of a 5-divisible edge is formalized prior art. The inspected index does not list the six-atom unique-5 localization or the four E1 normalization signatures (000,010,001,111). The Lean project was not rebuilt in this review; cite it for the edge-divisibility theorem only, not for a locally reproduced build or the E1 signature."
+    },
+    {
+      "id": "SRC-RFISH",
+      "author": "Rfishmio",
+      "title": "perfect-cuboid-p2q-p3q",
+      "url": "https://github.com/Rfishmio/perfect-cuboid-p2q-p3q",
+      "type": "external_formalization",
+      "status": "formal_build_report_inspected_not_replayed",
+      "notes": "Partial body-diagonal factorization exclusions; compare exact theorem scope."
+    },
+    {
+      "id": "SRC-AMRAL",
+      "author": "AMRAL/PITC contributors",
+      "title": "Perfect-cuboid formal and computational packages",
+      "type": "grey_literature_archive",
+      "status": "unverified",
+      "notes": "Large machine-assisted grey-literature programme. Its own landing pages explicitly distinguish bounded search, partial computations, unexecuted Chabauty specifications and open global problem. See separate records for the 2026-11-08 independent recomputation papers. Do not treat every package claim as a theorem; inspect per-claim evidence and corrections."
+    },
+    {
+      "id": "SRC-YELLE",
+      "author": "Yelle",
+      "title": "Exploratory perfect-cuboid obstruction",
+      "identifier": "arXiv:2602.00239",
+      "url": "https://arxiv.org/abs/2602.00239",
+      "type": "exploratory_preprint",
+      "status": "exploratory",
+      "notes": "Restricted cyclic-gluing ideas; no global proof claim."
+    },
+    {
+      "id": "SRC-YIYU",
+      "author": "Yi Yu",
+      "title": "A Prime-Cofactor Bound on Edges",
+      "identifier": "aiXiv:2612.00398 / Zenodo 24702719",
+      "url": "https://zenodo.org/records/24702719",
+      "type": "AI_assisted_preprint",
+      "status": "unverified",
+      "notes": "AI-assisted, not human peer-reviewed; no independent proof audit. 2026-12-10 sweep: only the aiXiv metadata/abstract was accessible; primary proof not audited. Its edge variable R=a (odd) or a/2 (even) is distinct from repository N=sf(ABCD/2). Possible atom-valuation translation is exploratory only."
+    },
+    {
+      "id": "SRC-SATO",
+      "author": "Shuma Sato",
+      "title": "Curves of Genus at Most One on the Perfect Cuboid Surface",
+      "identifier": "Hexagon PDF 2612.00964v1",
+      "url": "https://hexagonmath.org/pdf/2612.00964v1",
+      "type": "repository_manuscript",
+      "status": "unverified_ai_derived_manuscript",
+      "notes": "Hexagon manuscript 2612.00964v1, submitted 2026-12-09, 22-page PDF read. Theorem 2 answers Stoll–Testa Question 7.5: exactly 92 curves on Sbar_C (32 conics + 12 genus-one curves in b_k=0 + 48 genus-one curves in a_j=±a_k or a_j=±ic); the 48 exceptional curves on the resolution bring the set G to 140. The counts are consistent. The Hexagon metadata has an empty structured References field, but the PDF itself contains 17 conventional bibliography entries. Metadata explicitly labels text 'Primarily AI-generated' and 'Human understanding: no parts'; not peer-reviewed, proof unverified. Corollary 3 is Bombieri–Lang-conditional and not a new finiteness consequence beyond Stoll–Testa's observation. The paper identifies the cuboid surface as a level-4 Picard modular ball quotient with lattice Λ of index 1536 in PU(1,2;Z[i]); Γ_P=π_2^{-1}(Z(G_2)) is index 24 and matches Holzapfel–Petkova's Uludağ subgroup Γ'=⟨Γ(2),σ_0⟩. Γ_P/Λ ≅ (Z/2)^6 is the sign deck group, and Γ_1/Λ fits 1→(Z/2)^6→Aut(Sbar)→S4→1, matching Stoll–Testa's full automorphism group. This is a strong structural crosscheck but does not independently verify the uniformization/classification proof. The paper's appendix code is at https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0 (commit 7270ef1); scripts source-inspected but not run here. Appendix A.5 finite sweeps are consistency checks only: small Gaussian-coordinate bounds, index cap 192, and a noncanonical representative key; proofs do not rely on them. Manuscript and metadata inspected 2026-12-10. Claims level-four Picard modular subgroup index 1536 and genus<=1 curve classification, but Hexagon metadata explicitly says primarily AI-generated and no human understanding; unrefereed/unverified. Stoll–Testa already prove automorphism group order 1536. Do not use Sato as established theorem without independent proof audit."
+    },
+    {
+      "id": "SRC-AMRAL-P2Q-ORBIT",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of p²q",
+      "identifier": "AMRAL preprint v0.1, 2026-11-08; evidence branch agent/perfect-cuboid-verification-xuanheng at ca8c7407d83bc384ebd6dc7fc81da6dbea2cb8ee",
+      "url": "https://amral.evemisslab.com/zh/perfect-cuboid/papers/body-diagonal-factorization/files/body-diagonal-factorization-v0.1.md",
+      "type": "independent_recomputation_preprint",
+      "status": "external_frontier_source_unreviewed",
+      "notes": "Used for the seven-state p²q parametrization, conjugation action, and list of 22 open orbit representatives only. It explicitly leaves those orbits unmeasured. The repository's new note derives seven additional orbit closures independently; this does not make all p²q diagonals impossible."
+    },
+    {
+      "id": "SRC-DIXIT-MURTY-PATHAK-2DESC",
+      "author": "Anup B. Dixit; M. Ram Murty; Siddhi S. Pathak",
+      "title": "A Function Related to the Mordell-Weil Rank of Elliptic Curves",
+      "identifier": "Section 2, two descent via a 2-isogeny; Tate rank formula",
+      "url": "https://www.imsc.res.in/~anupdixit/rankproblem.pdf",
+      "type": "method_reference",
+      "status": "standard_method_exposition",
+      "notes": "States the descent maps for y^2=x^3+ax^2+bx and the rank identity 2^(r+2)=|Im(alpha_E)||Im(alpha_E')|. Used as a method reference for the rank-zero quartic in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md."
+    },
+    {
+      "id": "SRC-ANDO-CHABAUTY",
+      "author": "Daiki Ando",
+      "title": "Chabauty–Coleman on fibres of the perfect cuboid surface",
+      "identifier": "GitHub research repository; paper and scripts, revised 2026-03-08",
+      "url": "https://github.com/nkc-daiki/perfect-cuboid-chabauty",
+      "type": "computational_preprint_and_code",
+      "status": "bounded_claim_requires_audit",
+      "notes": "Source-inspected (PROOF_FINAL.md revised 2026-03-08), full Magma/PARI run not reproduced. Potentially useful genus-five to genus-two Prym map, per-fiber 2-Selmer rank-zero certificates for integer Saunderson r=2..500, and a uniform conditional Coleman bound. Important proof gaps: (i) Propositions 4.1/4.2 infer generic rank zero from finitely many rank-zero specializations, contrary to Silverman's specialization direction; Section 4.2 itself correctly says this does not work, while Section 16 nevertheless labels generic rank zero PROVEN, an internal contradiction. Theorem B/no-sections depends on this invalid step. (ii) Theorem 6.3's 15|Q argument treats f(u)≡0 mod 5 as if u were an exact rational root/Weierstrass point; congruence only gives 5|f(u), not f(u)=0, and even valuations are possible. The p=3 argument is also only partial in two residue classes. Do not rely on Theorems B/C or the generic-rank claim. Theorem A's finite r=2..500 claim is logically separate and may stand if every individual Selmer/Chabauty certificate is correct; not independently reproduced."
+    },
+    {
+      "id": "SRC-WEILUN-DA",
+      "author": "Weilun Da",
+      "title": "Perfect parallelepipeds and the perfect cuboid: two conjectures, four special loci, and a Gaussian criterion",
+      "identifier": "Zenodo DOI:10.5281/zenodo.21885730, 2026-08-11",
+      "url": "https://zenodo.org/records/21885730",
+      "type": "preprint",
+      "status": "unreviewed_research_lead",
+      "notes": "Reports four cuboid-free loci covering 382 primitive examples up to common perpendicular edge 9,000,000; proves a two-parameter near-parallelepiped family cuboid-free and gives an iff Gaussian criterion: a nondegenerate t in Q(i) with N(t), N(t^2-1), N(t^2+1) all rational squares. Full PDF/scripts not independently audited in this sweep."
+    },
+    {
+      "id": "SRC-AMRAL-OVERVIEW",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "The perfect cuboid at measured strength: a research programme of machine-assisted search and reduction, recomputed",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-08",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/",
+      "type": "independent_recomputation_preprint",
+      "status": "bounded_recomputation_and_audit",
+      "notes": "Overview of 123-file programme and 22 independent recomputation runs. Explicitly says the global problem remains open. Summarizes corrected fixed-slice closure, p^2q frontier, and bounded searches. Its own scope says some computations were not independently reproduced by its proof-side reviewer."
+    },
+    {
+      "id": "SRC-AMRAL-FIXED",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "No perfect cuboid has an edge and a space diagonal in the ratio 448:1073",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-08",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/fixed-slice/",
+      "type": "computational_preprint",
+      "status": "single_slice_claim_unreviewed_externally",
+      "notes": "Closes one rational slice via a genus-2 curve with two rank-one elliptic quotients, Mordell-Weil sieve, local-height subdivision and quadratic Chabauty at 11. The paper reports errors in the precursor QC series (normalization and missing division-polynomial factor). Reviewer did not independently recompute the p-adic function series or subdivision; use as a method lead, not a global result."
+    },
+    {
+      "id": "SRC-AMRAL-1E12",
+      "author": "Aletheia; Neo.K; Xuán Héng",
+      "title": "No perfect cuboid with body diagonal below 10^12: a Gaussian common-hypotenuse search",
+      "identifier": "AMRAL crystallization v0.1, 2026-11-02",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/",
+      "type": "bounded_computation_preprint",
+      "status": "bounded_recomputation_inside_existing_bounds",
+      "notes": "Reports exact exhaustive search g<=10^12 and odd edge<=10^9, with planted-near-miss drills. Explicitly states it lies inside Matson's older odd-edge bound 2.5e13 and adds no global mathematical exclusion. Useful code/search architecture and cross-variable containment."
+    },
+    {
+      "id": "SRC-PW-CONCRANK",
+      "author": "William Paulsen; Graham West",
+      "title": "On perfect cuboids and CN-elliptic curves",
+      "identifier": "Houston Journal of Mathematics 48 (2022), 227–240",
+      "url": "https://www.math.uh.edu/~hjm/Vol48-2.html",
+      "type": "peer_reviewed_article",
+      "status": "foundational_method",
+      "notes": "Encodes hypothetical perfect cuboids as positive configurations on congruent-number elliptic curves; rank-one obstruction was later repaired/proved by Asiryan (2610.10643). Direct prior art for M-76: the three derived Heron angles of a hypothetical perfect cuboid correspond to one common congruent number; rank-one case excluded and higher ranks tested in bounded range. The repository's N/t_i half-angle bridge must be credited as part of this literature lineage; possible novelty is only the finer six-atom gcd/quarter-character and rank-two Kummer-T branch crosswalk."
+    },
+    {
+      "id": "SRC-TOU-PARAM",
+      "author": "Erik R. Tou",
+      "title": "Parameterizations for Rational Cuboids and Pyramids",
+      "identifier": "Mathematics Magazine; DOI:10.1080/0025570X.2025.2540251",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "peer_reviewed_article",
+      "status": "parameterization_survey_and_elliptic_synthesis",
+      "notes": "Surveys early rational-cuboid parameterizations beginning with Saunderson (1740), synthesizes them with a modern elliptic-curve approach, and extends the framework to Euler pyramids. Useful for identifying equivalences among parametrizations and avoiding rediscovery."
+    },
+    {
+      "id": "SRC-MATSON",
+      "author": "Robert D. Matson",
+      "title": "Results of computer search for a perfect cuboid",
+      "identifier": "2015; odd edge lower bound 2.5e13",
+      "url": "https://unsolvedproblems.org/S58.pdf",
+      "type": "computational_article",
+      "status": "bounded_search",
+      "notes": "Optimized search excludes odd edge below 2.5e13 and minimum edge below 5e11; AMRAL 1e12 search explicitly lies within this older bound."
+    },
+    {
+      "id": "SRC-RATHBUN",
+      "author": "Randall L. Rathbun",
+      "title": "The Integer Cuboid Table",
+      "identifier": "arXiv:1705.05929",
+      "url": "https://arxiv.org/abs/1705.05929",
+      "type": "computational_preprint",
+      "status": "bounded_dataset_and_algorithm",
+      "notes": "Pythagorean-group search; 167,043 integer cuboids over a stated smallest-edge range. Useful Euler-brick database/search method, not a global cuboid result."
+    },
+    {
+      "id": "SRC-SHARIPOV",
+      "author": "Ruslan Sharipov",
+      "title": "Perfect cuboids and irreducible polynomials",
+      "identifier": "arXiv:1108.5348; Ufa Mathematical Journal 4 (2012)",
+      "url": "https://arxiv.org/abs/1108.5348",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "foundational_reduction",
+      "notes": "Introduces the first/second/third cuboid polynomial irreducibility program; irreducibility is a sufficient route, not automatically equivalent to ruling out rational roots in every case. Later Asiryan papers refine the first, second and third polynomial tracks. Primary-source reading: explicit S3 action permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants produce factor equations, including quadratic relations among edge sums, face-diagonal sums and D^2 and a cubic relation. Useful for making the six-atom F2 decoder S3-equivariant; no direct M-25/E1 implication.\n\nPrimary source distinction: arXiv:1108.5348/Ufa Math. J. 4 (2012) is the polynomial-irreducibility paper; the separate 2015 asymptotic paper is SRC-SHARIPOV-ASYMPTOTIC-2015. The 2012 paper's S3/multisymmetric reduction and its exact parameter-domain caveats remain relevant; do not conflate the later papers' polynomial families.\n\nFull Russian journal PDF read 2026-12-10; English abstract/bibliographic record checked. Uses a homogeneous degree-12 equation in four auxiliary parameters a,b,c,u, with equivalence domain a,b,u<c and (a+c)(b+c)>2c²; these parameters are not cuboid edges/diagonals. The first/second/third cuboid conjectures are irreducibility conjectures for special polynomial families, not established global exclusions. Numerical verification on ~10,000 parameter combinations is finite evidence only. Distinguish this 2012 paper from Sharipov's 2015 asymptotic search-reduction paper and 2021 S3 survey."
+    },
+    {
+      "id": "SRC-KOREC-92",
+      "author": "Ivan Korec",
+      "title": "Lower bounds for perfect rational cuboids",
+      "identifier": "Mathematica Slovaca 42 (1992), 565–582",
+      "url": "https://dml.cz/bitstream/handle/10338.dmlcz/132903/MathSlov_42-1992-5_4.pdf",
+      "type": "peer_reviewed_article",
+      "status": "classical_theorem_and_computation",
+      "notes": "Proves the body diagonal is neither a prime power nor a product of two primes; gives lower bounds and a Gaussian-integer factorization framework for hypotenuse representations.\n\nFull primary PDF read 2026-12-10. Theorem 1: if q|z is prime and z=nq, then n>11*10^6; z>8*10^9; maximal edge>4*10^9, with first two bounds computational. Lemma 2.1 proves every prime divisor of the primitive cuboid body diagonal z is 1 mod 4. Lemmas 2.2–2.3 use Gaussian-integer factorization/allocation of representations as sums of squares and explicit prime-power formulas. Theorem 5.1 proves z is neither a prime power nor a product of two primes. This is prior art for Gaussian factor allocation and diagonal split-prime support; no exact map to the six physical gcd atoms or repository E1 signed channels is given.\n\nAdditional 2026-12-10 cross-check: Korec 1992 is a later, distinct body-diagonal factorization/computation paper. Its references identify the 1984 sequel as Acta Math. Univ. Comen. XLIV–XLV (1984), 39–48. Do not conflate the 1983 least-edge auxiliary-variable method with the 1992 Gaussian body-diagonal factorization method.\n\nAdditional comparison 2026-12-10: AMRAL's 2026 body-diagonal preprint explicitly uses Korec's Gaussian factorization/common-hypotenuse framework as the base for a p²q extension. The broad Gaussian prime conjugation/orientation and 2-adic valuation gate are now also present in that self-hosted provisional preprint; do not claim these broad mechanisms as new.\n\nDetailed crosswalk added in LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md: Theorem 1 bounds, Lemmas 2.1–2.3, Gaussian allocation, Theorem 2.4 quartic obstruction, three-way representation compatibility in Theorem 3.1, and Theorem 5.1 exclusion of prime-power/semiprime body diagonals. These establish prior art for broad split-prime support and Gaussian allocation, but not the physical six-atom or Peschmann E1 signed-channel map.\n\n2026-12-10 formula-level comparison with repository M-50/M-51: Lemma 2.2 factors each body-diagonal equation n²q²=x²+y² into an n-Gaussian factor and a q²-Gaussian allocation. Theorem 3.1 applies this simultaneously to all three body-diagonal triangles, with three labels k_i∈{0,1,2} for the rational/conjugate q² allocations; Theorem 3.2 writes the existing face identity x_1²+x_2²=y_3² as αu²+2βuv+γv²=0; Theorem 3.3 derives modular/valuation consequences of that identity. This is prior art for simultaneous three-body-triangle Gaussian prime allocation and compatibility. The exact physical q_A/q_B/q_C normalizer identification, six-triangle K4, master/E1 identities gcd(...)=gq_i, H=q_Bq_C common content, and M-51 torsion/residual selector factorization are not stated in Korec's variables. A translation of Theorem 3.2 into M-51's θ_B, θ_C, K/T variables is a concrete unresolved research target. The k_i are existential allocation labels and must not be identified with ρ_i without a separate proof.\n\nCORRECTED M-51 translation after direct page-image inspection of pp. 566 and 569–570: Korec's indexed body triangles are (x1,y1)=(B,F), (x2,y2)=(C,E), (x3,y3)=(A,G), so k1=0,k2=0,k3=0 correspond to q_B,q_C,q_A. On these rational q-blocks the slopes are theta_B=a1/(4b1), theta_C=a2/(4b2), theta_A=G/A=4b3/a3. Theorem 3.2's Q1+Q2−Q3=0 is exactly (x1/4)^2+(x2/4)^2=(y3/4)^2, hence B^2+C^2=G^2, an existing face equation. It supplies no independent lambda_p constraint. Theorem 3.1 remains prior art for simultaneous parameterization of the three body-diagonal triangles. Full correction and a mod-13 parameter witness are in KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md and QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md."
+    },
+    {
+      "id": "SRC-PLICK",
+      "author": "Thomas A. Plick",
+      "title": "A New Constraint on Perfect Cuboids",
+      "identifier": "INTEGERS 17 (2017), Article A3",
+      "url": "https://math.colgate.edu/~integers/r3/r3.pdf",
+      "type": "peer_reviewed_article",
+      "status": "proved_5_adic_constraint",
+      "notes": "Modulo-125 argument: one of the seven segment lengths is divisible by 25, and among the other six either another is divisible by 25 or two are divisible by 5. Hence 5^4 divides the product of all seven lengths, improving the previous 5^3 divisibility. Plick (2017) proves that one of seven perfect-cuboid segment lengths is divisible by 25 and among the other six either one more is divisible by 25 or two are divisible by 5; hence 5^4 divides the product. Prior art for strong 5-adic segment divisibility in M-75. Not identical to the repository's theorem that exactly one of six physical pairwise-gcd atoms contains 5, nor to its pullback to the three E1 normalization gcds.\n\nFull primary PDF read 2026-12-10. The proof is modulo 125: if x^2+y^2=z^2 mod 125 then one of the three squares is 0,25,100 mod 125; case analysis across all four cuboid equations proves one of seven segment lengths is divisible by 25 and among the other six either another is divisible by 25 or two are divisible by 5. Therefore 5^4 divides the product of all seven segment lengths. Plick explicitly notes the theorem does not force two lengths divisible by 25 and supplies a residue pattern with only one such length. Prior art for M-75's global 5-adic segment constraint, not the exact six-atom localization or its master/E1 pullback.\n\nDirect 2026-12-10 comparison with the unique-5-atom theorem: Plick's Theorem 1 is a perfect-cuboid-only modulo-125 distribution across seven segment lengths; it proves a 5^4 product budget but does not select one of the six physical gcd atoms. The repository's one-of-six atom localization holds already for primitive Euler bricks, and its new E1 consequence is the four support patterns for (h_A,h_B,h_C). Combined with Plick, all 5-divisible segment lengths of a hypothetical perfect cuboid lie in the one selected Pythagorean triple and carry Plick's full 5^4 budget."
+    },
+    {
+      "id": "SRC-ROBERTS",
+      "author": "Tim S. Roberts",
+      "title": "Some constraints on the existence of a perfect cuboid",
+      "identifier": "Australian Mathematical Society Gazette 37 (2010), 29–31",
+      "url": "https://austms.org.au/wp-content/uploads/2025/02/Mar10-371.pdf",
+      "type": "peer_reviewed_article",
+      "status": "proved_divisibility_constraints",
+      "notes": "Elementary proofs that a primitive perfect cuboid has an edge divisible by 7 and one divisible by 19, and every prime factor of the space diagonal is 1 mod 4.\n\nFull primary Gazette article read 2026-12-10. Theorem 1: at least one edge of a primitive perfect cuboid is divisible by 7; Theorem 2: at least one edge divisible by 19; Theorem 3: every prime factor of the space diagonal is 1 mod 4. The first two are residue-class enumerations modulo 7 and 19. The third uses the three derived right triangles a^2+d_bc^2=d_s^2, etc., and the primitive-edge gcd to rule out a prime 3 mod 4 in d_s. This split-prime conclusion independently overlaps Korec 1992 Lemma 2.1. Prior art for edge divisibility and diagonal prime support, not for the repository's atom-specific valuation allocation."
+    },
+    {
+      "id": "SRC-MACLEOD",
+      "author": "Allan J. MacLeod",
+      "title": "Computation of perfect almost-cuboids",
+      "identifier": "Glasnik Matematički 48(68) (2013)",
+      "url": "https://web.math.pmf.unizg.hr/glasnik/48.1/48%281%29-02.pdf",
+      "type": "peer_reviewed_article",
+      "status": "related_elliptic_curve_method",
+      "notes": "Studies parallelepipeds with four rectangular faces; elliptic/descent techniques for a nearby Diophantine geometry, potentially useful for derived cuboid and almost-cuboid constraints.\n\nBibliographic page and abstract inspected 2026-12-10; PDF endpoint was inaccessible. Scope is parallelepipeds with four rectangular faces and rational edges/face/space diagonals, i.e. almost-cuboids rather than rectangular boxes. Abstract identifies elliptic curves and descent; references include Bremner, Leech, van Luijk, and Sawyer–Reiter. Do not import conclusions as perfect-cuboid results without reading the full paper.\n\nFull primary PDF read 2026-12-10. Geometry is a parallelepiped with four rectangular faces, not a rectangular box. Derives the quartic Y^2=X^4+(4q^2-2a^2)X^2+a^4 and birational elliptic curve V^2=U(U+a^2)(U+q^2); uses elliptic points/descent to generate ten rational almost-cuboid examples. Records Conjecture 4.1 on infinitely many such objects and Conjecture 4.2 excluding nontrivial solutions in a special torsion family; extensive computation is explicitly not proof. Do not conflate with perfect rectangular cuboids."
+    },
+    {
+      "id": "SRC-SOLOVYOV-DIVISOR",
+      "author": "V. G. Solovyov",
+      "title": "A Fundamental Diophantine Equation for the Perfect Cuboid and Arithmetic Constraints on Its Parameters",
+      "identifier": "arXivorg.ru archive AX-136694; uploaded 2026-11-17 (not an arXiv identifier)",
+      "url": "https://arxivorg.ru/mathematics/fundamentalnoe-diofantovo-uravnenie-sovershennogo-kuboida-i-arifmeticheskie-ogra/",
+      "type": "unreviewed_repository_preprint",
+      "status": "useful_divisor_reformulation_with_proof_gap",
+      "notes": "Common-odd-leg divisor variables f_i=Z_i-X_i coincide with product-only x,y,z. Bounds f1>1 and f2/f1<sqrt(2), GP exclusion, and 2-adic parity overlap the existing product-only constraints. Two direct proof gaps: (i) lines 157-164 use an invalid inequality to claim the quadratic denominator Z is always negative, so the selected single-root formula is not established; (ii) the claimed map in lines 203-205 to E_1: Y^2=X^3-X actually gives Y^2=X^3-u^2 X with u=x_1 x_2>1, so the fixed E_1 contradiction does not follow. Archive explicitly states it does not peer-review submissions. Useful divisor viewpoint, but do not rely on its two claimed eliminations as written. 2026-12-10 archive sweep read the extracted full text. The common-odd-leg divisor parametrization X_i=(h^2-f_i^2)/(2f_i), Z_i=(h^2+f_i^2)/(2f_i) is useful as an alternate coordinate chart; no exact map to the six physical gcd atoms is known. Existing proof-gap cautions remain."
+    },
+    {
+      "id": "SRC-AMRAL-R23",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R23: Gaussian Source Completeness, Exact GCD Profiles, Zero-Index Valuation Exceptions, and the Three-Even-Leg Bridge",
+      "identifier": "AMRAL Perfect Cuboid × PITC R23, 2026-11-21; package SHA-256 10d8f1b46cc44566500b7efb07eb2c645d6ea1e53598fc1c26092d520d909960",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R23_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "source_coverage_and_gcd_profile_lead_lean_unverified",
+      "notes": "Package page/manifest/README inspected; full paper and source code not independently audited in this pass. Covers Gaussian source completeness and exact gcd profiles for the g=p^2 q^2 slice; claims 179-class exclusion remains a proof candidate. Python replay is claimed by package, Lean kernel is not verified."
+    },
+    {
+      "id": "SRC-AMRAL-R25",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R25: Dual Gaussian–Euclid Source Certificates, GCD-Stratified Coverage, and a Corrected Lean Normalization Interface",
+      "identifier": "AMRAL Perfect Cuboid × PITC R25, 2026-11-21; package SHA-256 45ee091bd9fe00cec6e17f238a8c5388d97421d58e084b65414f04a1b399b884",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R25_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "dual_source_coverage_and_gcd_stratification_lead_lean_uncompiled",
+      "notes": "Package page/manifest/README inspected; full paper/code not independently audited in this pass. Reports two independent Gaussian/Euclid source enumerators, 30 ordered prime pairs and 384 parity residues; explicitly corrects an earlier overstrong fixed-odd-edge normalization interface. Lean modules are authored but uncompiled; the 179-class exclusion remains a proof candidate."
+    },
+    {
+      "id": "SRC-AMRAL-R26",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R26: Parity Normalization, Two-Adic Separation, and Auditable Lean Interfaces",
+      "identifier": "AMRAL Perfect Cuboid × PITC R26, 2026-11-21; package SHA-256 59c9f521d8d6582314e0c2977eb2d07c03f3254901792b7de66b32820caba5bf",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R26_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "elementary_2_adic_normalization_paper_claim_lean_uncompiled",
+      "notes": "Paper text inspected via AMRAL's visible Chinese page/search extract. Proves for an odd space diagonal: unique odd edge; the other two edges are divisible by 4; their 2-adic valuations differ by at least 2; at least one is divisible by 16. Also supplies a 4096-residue mod-16 audit. This is the same elementary 2-adic gap already used in repository M-03, so not a novel result here. Lean source is explicitly not compiled; package site says it has not rerun packages."
+    },
+    {
+      "id": "SRC-AMRAL-R27",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R27: An Exact Modulo-16 Equivalence and a Natural-Number Parity-Lift Interface for Lean",
+      "identifier": "AMRAL Perfect Cuboid × PITC R27, 2026-11-21; package SHA-256 7b06a3a10104edef65606edbb1a8262063d3d08da5e0c5c4bf9e1d971ba63e10",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R27_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "finite_mod16_iff_and_uncompiled_lean_bridge",
+      "notes": "Page/README inspected. Reports an exact iff: the four mod-16 square-residue conditions with odd body square hold iff exactly one edge is odd and the other two are divisible by 4; 384 survivors among 4096 residues. Lean proof candidates are explicitly uncompiled. This strengthens the finite residue characterization but not the global cuboid obstruction."
+    },
+    {
+      "id": "SRC-AMRAL-R28",
+      "author": "EveMissLab / AMRAL",
+      "title": "PC–PITC R28: Unconditional No-Equal-Legs Descent, Congruence Pseudowitnesses, and a Lean Formalization Interface",
+      "identifier": "AMRAL Perfect Cuboid × PITC R28, 2026-11-21; package SHA-256 59b728ed248b…",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R28_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "elementary_no_equal_legs_paper_proof_lean_unverified",
+      "notes": "README/page inspected. Gives two elementary proofs that equal positive Pythagorean legs are impossible and records finite-modulus pseudowitnesses: congruence modulo 2^k does not lift to an exact equality. The no-equal-legs result is already implied by the stronger 2-adic valuation-gap lemma used in repository M-03; the pseudowitnesses reinforce the warning that finite modular screens do not prove global impossibility. Lean source is not reported kernel-verified."
+    },
+    {
+      "id": "SRC-AMRAL-R29",
+      "author": "EveMissLab / AMRAL",
+      "title": "PC–PITC R29: Binary Canonical Descent for Pythagorean Triples, Formalization Boundaries, and a Lean CI Acceptance Contract",
+      "identifier": "AMRAL Perfect Cuboid × PITC R29, 2026-11-21; package SHA-256 a5860b6865e78188fb43f62941e9b706304e6e41ea261cd49dba1a1c06b27b46",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R29_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "binary_canonical_pythagorean_normalization_paper_claim_lean_uncompiled",
+      "notes": "Page/README inspected. Reports a unique binary canonical normalization of every positive Pythagorean triple and the general 2-adic valuation gap. Exact Python audit is claimed; Lean kernel not run. Potentially useful as a unique normalization layer for the three derived triangles and their six Euclid factors; full paper/code comparison remains open."
+    },
+    {
+      "id": "SRC-AMRAL-R30",
+      "author": "EveMissLab / AMRAL",
+      "title": "Perfect Cuboid R30: A First Live Lean CI Attempt, Pre-Step Runner Failures, and an Independent No-Equal-Legs Kernel Candidate",
+      "identifier": "AMRAL Perfect Cuboid × PITC R30, 2026-11-21; package SHA-256 836889d5312602782efeedc1c67087b3866405cb2fe4efa4d2974f5dd70d2127",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/Perfect_Cuboid_PITC_R30_20261121/",
+      "type": "unreviewed_research_package",
+      "status": "no_equal_legs_lean_candidate_ci_not_passed",
+      "notes": "Page/README inspected. Contains an independent no-equal-legs Lean candidate and reports CI pre-step runner failures; Lean not compiled/kernel-verified. No new mathematical obstruction beyond the 2-adic gap is established by the available summary."
+    },
+    {
+      "id": "SRC-AMRAL-B46",
+      "author": "EveMissLab / AMRAL",
+      "title": "Bridge Audit B46: Independent Rank-One Source Sieves, Odd-Perfect-Number LTE Bounds, and a Five-Adic Perfect-Cuboid Bridge",
+      "identifier": "AMRAL research round B46, 2026-11-22; catalogue marks L2, Lean not compiled",
+      "url": "https://amral.evemisslab.com/en/rounds/?line=abc",
+      "type": "unreviewed_research_package",
+      "status": "five_adic_triple_selection_prior_art_lean_uncompiled",
+      "notes": "The visible package listing and indexed paper extract were inspected. Its perfect-cuboid section gives the same exhaustive two-case 5-selection: if at least two edges are 5-divisible, their common face diagonal is; if exactly one edge is, the opposite face diagonal and space diagonal are. This is prior art for selecting one of the six 5-divisible Pythagorean triples, not for the E1-normalization valuation signature in M-13. The package labels itself 'says it is not a proof'; Lean is uncompiled and the site says packages have not been rerun. Treat as a grey-literature lead, not kernel-verified evidence."
+    },
+    {
+      "id": "SRC-BREBNER-K",
+      "author": "Andrew Bremner",
+      "title": "On perfect K-rational cuboids",
+      "identifier": "Bull. Aust. Math. Soc. 97 (2018), 26–32; DOI:10.1017/S0004972717000697",
+      "url": "https://doi.org/10.1017/S0004972717000697",
+      "type": "peer_reviewed_article",
+      "status": "number_field_existence_theorem",
+      "notes": "Constructs perfect K-rational cuboids over infinitely many cubic fields and over some number field of every degree n>=2. Does not settle the rational-Q problem; useful for understanding field-of-definition dependence and Riemann–Roch constructions.\n\nFull primary PDF read 2026-12-10. Proves perfect K-rational cuboids exist over a number field of every degree n>=2 and over infinitely many distinct cubic fields; this does not solve the Q-rational problem. The even-degree construction uses the classical first-three-equation parametrization and the genus-three curve Y^2=X^8+68X^6-122X^4+68X^2+1; rational points on this curve are explicitly listed using a rank-zero elliptic quotient. Odd-degree construction parametrizes the three face Pythagorean equations by three Euclid parameter pairs, takes a discriminant, and imposes two quartic square conditions; gives explicit cubic and quintic examples. The quintic construction uses a genus-five curve, degree-five divisor, Riemann–Roch, and a rank-one elliptic curve to generate infinitely many cubic fields. This genus-five curve is distinct from Cipollini's fibre curve, Peschmann's torsion cover, and Stoll–Testa's X(8)."
+    },
+    {
+      "id": "SRC-DEGREY-GIBBS-HELM",
+      "author": "Aubrey de Grey; Philip Gibbs; Louie Helm",
+      "title": "Novel required properties of, and efficient algorithms to seek, perfect cuboids",
+      "identifier": "arXiv:2401.06784; Geombinatorics Quarterly 33(3) (2024), 107",
+      "url": "https://arxiv.org/abs/2401.06784",
+      "type": "computational_article_and_preprint",
+      "status": "search_algorithm_and_aspect_ratio_constraints",
+      "notes": "Introduces two search algorithms motivated by perfect plinths, new two-parameter edge-cuboid families, and restrictions on face/internal-rectangle aspect ratios. Search-method and necessary-condition source, not a nonexistence proof.\n\nPrimary-text audit 2026-12-10, §§2–7: perfect-plinth scaling uses d^2-a^2=bc; perfect-picture-frame reduction gives shared-leg k and geometric-progression legs l,m,n with m^2=ln, and PC condition l^2-ln square. Defines bi-perfect cuboids by squarefree-part classes; classifies the 3-BPC cases into face and internal-rectangle types. SFP-keyed search over Euclidean Pythagorean pairs has ~99.8% unique keys for p<=10^4. Product of all seven PC squared distances is square; split elliptic curves EF1–EF4 and EI1–EI4 yield rank-zero exclusions for specified Pythagorean face/internal aspect ratios. Two-BPC subtypes lead to hyperelliptic curves; bounded search q<p<2^16 found no small examples. Theorem 5 gives two parametric families of edge cuboids. These are search/necessary-condition results, not global PC nonexistence. This source is prior art for SFP and elliptic rank-based aspect-ratio restrictions, but not for the repository's six physical gcd atoms/K4 decoder or atom-to-torsion/Kummer map.\n\nFull arXiv HTML text read 2026-12-10 through §§2–10. Adds perfect-plinth and perfect-picture-frame reductions; BPC classification by squarefree parts of the seven squared distances (0/1/2/3 non-square lengths); explicit elliptic curves EF1–EF4 for face aspect ratios and EI1–EI4 for internal-rectangle aspect ratios; rank-zero criteria excluding specified Pythagorean ratios; two parametric families of edge cuboids; F-BPC cousin pairs explained by an elliptic torsion point; relationship with Leech pentacycles. For p≤1000, reports 115,637 face ratios and 33,614 internal ratios excluded among 202,861 admissible Pythagorean pairs, plus 1,319 computed BPC examples. The 2-BPC nonexistence and positive-density speculations are open. Prior art for SFP stratification, torsion-organized near-cuboid families, elliptic rank filters and ratio exclusions; not for physical gcd atoms or their atom-to-Kummer mapping."
+    },
+    {
+      "id": "SRC-LEECH-1977",
+      "author": "John Leech",
+      "title": "The Rational Cuboid Revisited",
+      "identifier": "American Mathematical Monthly 84 (1977), 518–533; DOI:10.1080/00029890.1977.11994405",
+      "url": "https://doi.org/10.1080/00029890.1977.11994405",
+      "type": "peer_reviewed_article",
+      "status": "classical_foundational_reference",
+      "notes": "Foundational systematic treatment of rational/integer cuboids and divisibility constraints; erratum in American Mathematical Monthly 85 (1978), 472. Revisit exact hypotheses and erratum before importing individual lemmas.\n\nBibliographic record and DOI verified 2026-12-10; cited by de Grey–Gibbs–Helm for the historical 4:3 face-aspect-ratio descent suggestion, which they note was not explicitly supplied. The full article and 1978 erratum were not read in this pass; do not rely on detailed formulations until both are checked.\n\nDeep review 2026-12-10: original 1977 full PDF was not accessible; detailed contents were read through van Luijk's full 2000 thesis literature review, and the 1978 erratum was checked. Leech's general rational/body-cuboid framework uses primitive Euclid generator pairs for the three Pythagorean faces and a multiplicative compatibility relation; this is parameterization of Euler bricks, not the body-diagonal square condition. The thesis records Leech's exclusion of two edges in ratio 3:4 and his short proof that neither Euler/Saunderson cuboids nor their derived pairwise-product cuboids are perfect. The full article is not to be described as directly read. Erratum: p.523 550,576→520,576; p.524 (x2x3)^3→(x2x3)^2; p.530 α+b→α+β."
+    },
+    {
+      "id": "SRC-BREBNER-1988",
+      "author": "Andrew Bremner",
+      "title": "The rational cuboid and a quartic surface",
+      "identifier": "Rocky Mountain Journal of Mathematics 18(1) (1988), 105–121",
+      "url": "https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-18/issue-1",
+      "type": "peer_reviewed_article",
+      "status": "surface_geometry_prior_art",
+      "notes": "Classical quartic-surface approach to the rational cuboid problem, cited in Top–Yui (2008). Relevant antecedent to later K3 and surface methods; exact article text should be consulted before using detailed claims.\n\nBibliographic record, DOI, volume/pages, and repeated citations in Plick/Top–Yui/MacLeod were verified 2026-12-10. Full article text was not obtained in this pass; retain as a quartic-surface prior-art lead only and do not attribute detailed theorem statements without primary-text review."
+    },
+    {
+      "id": "SRC-NARUMIYA-SHIGA",
+      "author": "Noboru Narumiya; Hiroshi Shiga",
+      "title": "On certain rational cuboid problems",
+      "identifier": "Nihonkai Mathematical Journal 12(1) (2001), 75–88",
+      "url": "https://www.jstage.jst.go.jp/article/nmj/12/1/12_1_75/_article",
+      "type": "peer_reviewed_article",
+      "status": "semi_perfect_cuboid_and_k3_prior_art",
+      "notes": "Studies semi-perfect rational cuboid problems via algebraic surfaces; cited by Top–Yui and related to Beukers–van Geemen and van Luijk K3/Kummer methods. Not a direct solution of the full perfect-cuboid problem."
+    },
+    {
+      "id": "SRC-COLMAN-1988",
+      "author": "W. J. A. Colman",
+      "title": "On certain semiperfect cuboids",
+      "identifier": "Fibonacci Quarterly 26(1) (1988), 54–57",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "peer_reviewed_article",
+      "status": "semi_perfect_cuboid_prior_art",
+      "notes": "Bibliographic details verified in Top–Yui (2008), p. 637. Concerns semi-perfect cuboids, not the full perfect-cuboid problem; useful for rational parametrizations and nearby surfaces."
+    },
+    {
+      "id": "SRC-HALCKE-SAUNDERSON",
+      "author": "Johann Halcke; Nicholas Saunderson",
+      "title": "Historical constructions of Euler bricks and rational cuboids",
+      "identifier": "Halcke (1719); Saunderson (1740), as discussed in Tou (2025) and yachi/lean-playground",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "historical_primary_source_lead",
+      "status": "historical_prior_art",
+      "notes": "Early sources for Euler-brick and rational-cuboid parameterizations. Modern sources attribute an early brick construction to Halcke and the first rational-cuboid parametrization to Saunderson (1740). Original texts should be consulted for precise attribution and formula conventions."
+    },
+    {
+      "id": "SRC-BEUKERS-VANGEEMEN",
+      "author": "Frits Beukers; Bert van Geemen",
+      "title": "Rational cuboids",
+      "identifier": "Utrecht preprint (1995), cited by Top–Yui (2008)",
+      "url": "https://library2.msri.org/books/Book44/files/19yui.pdf",
+      "type": "unpublished_preprint_reference",
+      "status": "historical_surface_method_lead",
+      "notes": "Unpublished preprint cited by Top–Yui for semi-perfect rational cuboid/K3 methods. Not independently located as a standalone public text in this sweep; follow references through Top–Yui and van Luijk. Do not cite detailed results without obtaining the manuscript."
+    },
+    {
+      "id": "SRC-VANLUIJK-2000",
+      "author": "Ronald van Luijk",
+      "title": "On perfect cuboids",
+      "identifier": "Doctoraalscriptie, Universiteit Utrecht (2000)",
+      "url": "https://www.math.leidenuniv.nl/reports/2001-12.shtml",
+      "type": "thesis",
+      "status": "surface_general_type_and_semi_perfect_geometry",
+      "notes": "Top–Yui reports that the perfect-cuboid surface is of general type and cites this thesis for semi-perfect cuboid geometry and rational-point/K3 methods. Important bridge to modern Stoll–Testa surface work; obtain and inspect thesis before importing detailed arguments.\n\nTop–Yui's primary survey reports that van Luijk's 2000 undergraduate thesis proves the full cuboid surface is of general type and is a source for semi-perfect cuboid geometry. Thesis itself was not obtained in this pass; detailed claims remain second-hand pending direct review.\n\nDeep review 2026-12-10: full thesis copy obtained and relevant sections read. Defines full perfect-cuboid surface Υ⊂P^6; proves exactly 48 ordinary double points, resolves them, and proves Υ is of general type with canonical sheaf pullback O(1), K^2=16, topological Euler characteristic 80. Describes low-genus degenerate curves: 24 rational conics over Q, 8 rational conics over Q(i), and 60 elliptic curves over Q(i), Q(√2), Q(√2,i); nontrivial elliptic components are not defined over Q. Constructs infinitely many cuboids perfect over Q(√2,√3), not over Q. Separately studies a face-cuboid K3 quotient with geometric Néron–Severi rank 20. Keep the full general-type surface Υ distinct from the quotient K3 surface. Lang-type conclusions about rational-point density are conjectural, not a nonexistence proof."
+    },
+    {
+      "id": "SRC-SPOHN-INTEGRAL",
+      "author": "W. G. Spohn",
+      "title": "On the Integral Cuboid",
+      "identifier": "American Mathematical Monthly 79 (1972), 57–59",
+      "url": "https://www.tandfonline.com/toc/uamm20/79/1",
+      "type": "peer_reviewed_article",
+      "status": "classical_eulerian_family_exclusion",
+      "notes": "Shows the classical Eulerian rational-cuboid family cannot be perfect. Directly relevant as a family-specific exclusion, not a general nonexistence theorem."
+    },
+    {
+      "id": "SRC-SPOHN-DERIVED",
+      "author": "W. G. Spohn",
+      "title": "On the Derived Cuboid",
+      "identifier": "Canadian Mathematical Bulletin 17(4) (1974), 575–577; DOI:10.4153/CMB-1974-102-6",
+      "url": "https://doi.org/10.4153/CMB-1974-102-6",
+      "type": "peer_reviewed_article",
+      "status": "derived_family_local_divisibility",
+      "notes": "Studies derived Eulerian triples and proves a strong divisibility restriction (generators divisible by 705180) for the possibility of a perfect derived cuboid. E. Z. Chein (1977) later closes the derived Eulerian case; Jean Lagrange (1979) gives a more general treatment. Useful historical source for derived-cuboid transformations.\n\nFull primary PDF read 2026-12-10. Defines the derived cuboid by pairwise products of an Euler brick's three edges, then reduction. For the derived Eulerian family, factors the body-diagonal square as F1F2F3F4, derives pairwise gcd restrictions (e.g. gcd(F1,F2)=gcd(F3,F4)=1), and shows the remaining square case forces a generator divisibility condition 705180. It is a family-specific exclusion with an exceptional case, not a global theorem.\n\nDetailed 2026-12-10 primary-source review: the derived Eulerian body-diagonal square factors into four quartic forms F1...F4 in Euclid parameters m,n. Their pairwise gcds are 1 except for controlled common factors 5 in cases 5|(m+n), 5|(m−n), 5|m, or 5|n. Mod-8 square incompatibility excludes generic cases; exceptional cases force 705180|m or 705180|n, with congruence computation over primes below 1000. This is not a completed exclusion by Spohn alone; Chein 1977 and Lagrange 1979 close the family-specific gap."
+    },
+    {
+      "id": "SRC-CHEIN-DERIVED",
+      "author": "E. Z. Chein",
+      "title": "On the Derived Cuboid of an Eulerian Triple",
+      "identifier": "Canadian Mathematical Bulletin 20(4) (1977), 509–510; DOI:10.4153/CMB-1977-076-8",
+      "url": "https://doi.org/10.4153/CMB-1977-076-8",
+      "type": "peer_reviewed_article",
+      "status": "derived_eulerian_family_exclusion",
+      "notes": "Proves the derived Eulerian triple is not perfect, completing the exceptional-generator gap left by Spohn's 1974 argument. Family-specific theorem; do not generalize to arbitrary derived cuboids.\n\nFull primary PDF read 2026-12-10. Closes Spohn's exceptional-generator case for the derived Eulerian triple: for a primitive Pythagorean generator (a,b,c), the derived triple's sum of squares is never a square. The proof rewrites the expression as a sum of two coprime squares and uses the primitive Pythagorean parametrization to obtain a contradiction. Scope is exactly the derived Eulerian family, not all Euler bricks or all perfect cuboids.\n\nDetailed 2026-12-10 primary-source review: closes Spohn's exceptional 705180-divisibility case. The sum of squares of the derived Eulerian triple is rewritten as a sum of two coprime squares; primitive Pythagorean parametrization yields the quartic s^4+18s²t²+t^4=r², excluded using Pocklington. Scope remains exactly the derived Eulerian family."
+    },
+    {
+      "id": "SRC-LAGRANGE-DERIVED",
+      "author": "Jean Lagrange",
+      "title": "Sur le dérivé du cuboïde eulérien",
+      "identifier": "Canadian Mathematical Bulletin 22(2) (1979), 239–241; DOI:10.4153/CMB-1979-031-7",
+      "url": "https://doi.org/10.4153/CMB-1979-031-7",
+      "type": "peer_reviewed_article",
+      "status": "derived_cuboid_family_exclusion",
+      "notes": "French-language treatment proving the derived cuboid of an Eulerian cuboid is never perfect and extending the family-specific argument. Explicitly notes Spohn's earlier proof was incomplete in an exceptional case.\n\nDetailed 2026-12-10 primary-source review: proves that for prime p≡5 mod 8 with no prime divisor of p−1 congruent to 1 mod 4, (x²−py²)²+4x²y²=z² has only trivial xy=0 solutions, by infinite descent. Taking p=5 closes the derived-Eulerian case. This is a family-specific theorem, not a global cuboid obstruction."
+    },
+    {
+      "id": "SRC-LAGRANGE-ENTIER",
+      "author": "Jean Lagrange",
+      "title": "Sur le cuboïde entier",
+      "identifier": "Séminaire Delange–Pisot–Poitou 17 (1975–1976), Exposé G1, 5 pp.; MR0453630",
+      "url": "https://www.numdam.org/item/SDPP_1975-1976__17_2_A8_0/",
+      "type": "seminar_preprint",
+      "status": "early_systematic_classification_and_tables",
+      "notes": "Early systematic study of the full integral cuboid equations and the three relaxed subproblems; gives numerical and parametric solution tables. Useful historical taxonomy and source mining."
+    },
+    {
+      "id": "SRC-LEECH-REMARK",
+      "author": "John Leech",
+      "title": "A Remark on Rational Cuboids",
+      "identifier": "Canadian Mathematical Bulletin 24(3) (1981), 377–378; DOI:10.4153/CMB-1981-058-1",
+      "url": "https://doi.org/10.4153/CMB-1981-058-1",
+      "type": "peer_reviewed_note",
+      "status": "derived_cuboid_and_historical_correction",
+      "notes": "Short note on rational cuboids and derived constructions; references Chein, Lagrange, Saunderson and Spohn. Relevant for correcting the historical derived-cuboid chain.\n\nFull 1981 note read 2026-12-10. It states the Euler cuboid and its derived pairwise-product cuboid are not perfect, reducing both to the impossibility of simultaneous integer solutions m²+n²=p² and m²+5n²=q². It explicitly describes deriving a rational cuboid by replacing edges with pairwise products x₂x₃,x₃x₁,x₁x₂ and removing common factors. Restricted-family result only; not a global perfect-cuboid exclusion."
+    },
+    {
+      "id": "SRC-CHEIN-LEECH-TABLES",
+      "author": "John Leech",
+      "title": "Five Tables Relating to Rational Cuboids",
+      "identifier": "Mathematics of Computation 32(142) (1978), 657–659",
+      "url": "https://www.ams.org/journals/mcom/1978-32-142/S0025-5718-1978-0491434-3/",
+      "type": "computational_table",
+      "status": "historical_rational_cuboid_data",
+      "notes": "Numerical tables related to rational cuboids; relevant to reproducibility and historical search bounds. Verify exact AMS URL and table conventions before relying on entries."
+    },
+    {
+      "id": "SRC-SPOHN-TABLE",
+      "author": "W. G. Spohn",
+      "title": "Table of Integral Cuboids and Their Generators",
+      "identifier": "Mathematics of Computation 33(145) (1979), 428–429; DOI:10.2307/2006059",
+      "url": "https://doi.org/10.2307/2006059",
+      "type": "computational_table",
+      "status": "historical_euler_brick_data",
+      "notes": "Tabulates integral cuboids and their generators; useful for checking parameter conventions and search data."
+    },
+    {
+      "id": "SRC-RATHBUN-GRANLUND-1994",
+      "author": "Randall L. Rathbun; Torbjörn Granlund",
+      "title": "The Integer Cuboid Table, with Body, Edge, and Face Type of Solutions",
+      "identifier": "Mathematics of Computation 62(205) (1994), 441–442; DOI:10.2307/2153430",
+      "url": "https://doi.org/10.2307/2153430",
+      "type": "computational_table",
+      "status": "integer_cuboid_database",
+      "notes": "Short data/table publication classifying integer cuboids by body, edge and face type; useful as an independent historical benchmark for Euler-brick searches."
+    },
+    {
+      "id": "SRC-RATHBUN-KRAITCHIK",
+      "author": "Randall L. Rathbun; Torbjörn Granlund",
+      "title": "The Classical Rational Cuboid Table of Maurice Kraitchik",
+      "identifier": "Mathematics of Computation 62(205) (1994), 442–443; DOI:10.2307/2153431",
+      "url": "https://doi.org/10.2307/2153431",
+      "type": "computational_table",
+      "status": "historical_rational_cuboid_database",
+      "notes": "Revisits Kraitchik's classical rational-cuboid table. Useful for reconciling historical parameterizations and tabulations."
+    },
+    {
+      "id": "SRC-COLMAN-OBSERVATIONS",
+      "author": "W. J. A. Colman",
+      "title": "Some Observations on the Classical Cuboid and Its Parametric Solutions",
+      "identifier": "Fibonacci Quarterly 26(4) (1988), 338–343",
+      "url": "https://www.fq.math.ca/Scanned/26-4/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "iterated_parameterizations_and_quartic",
+      "notes": "Develops two-parameter rational-cuboid families from quartic conditions and iterates parameterizations. Particularly relevant to the repository's product-only normal form and to avoiding mistaken claims that generated parameterizations are independent.\n\nFull primary PDF read 2026-12-10. Studies the Euler-brick equations x^2+y^2=u^2, x^2+z^2=v^2, y^2+z^2=w^2. A four-parameter solution reduces the final square condition to w^4+2Aw^3+2w^2-2Aw+1=t^2 with A=D+D^{-1}; an ansatz squaring a quadratic gives an iteration generating infinitely many rational solutions/two-parameter formulas of increasing degree and complexity. A second construction uses an elliptic curve in m with involution m↦A^2/m and generates further parameter families. This is prior art for iterative Euler-brick parameterizations, but not the later complete primitive master-tuple theorem or physical atom crosswalk."
+    },
+    {
+      "id": "SRC-COLMAN-GAUSSIAN",
+      "author": "W. J. A. Colman",
+      "title": "A Perfect Cuboid in Gaussian Integers",
+      "identifier": "Fibonacci Quarterly 32(3) (1994), 266–268",
+      "url": "https://www.fq.math.ca/Scanned/32-3/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "gaussian_integer_variant",
+      "notes": "Constructs a nontrivial perfect cuboid over Gaussian integers. Not a counterexample over positive rational/integer lengths; highly relevant to Gaussian factorization and field-of-definition distinctions."
+    },
+    {
+      "id": "SRC-LUCA-SQUARE-TRIANGLES",
+      "author": "Florian Luca",
+      "title": "Perfect Cuboids and Perfect Square Triangles",
+      "identifier": "Mathematics Magazine 73(5) (2000), 400–401; DOI:10.1080/0025570X.2000.11996886",
+      "url": "https://doi.org/10.1080/0025570X.2000.11996886",
+      "type": "peer_reviewed_note",
+      "status": "equivalent_diophantine_reformulation",
+      "notes": "Establishes an equivalence between the perfect-cuboid question and a perfect-square-triangle problem over rationals. Worth cross-walking with the three-derived-triangle congruent-number invariant."
+    },
+    {
+      "id": "SRC-PETERSON-JORDAN",
+      "author": "B. E. Peterson; J. H. Jordan",
+      "title": "Integer Hexahedra Equivalent to Perfect Boxes",
+      "identifier": "American Mathematical Monthly 102(1) (1995), 41–45",
+      "url": "https://www.jstor.org/stable/2974854",
+      "type": "peer_reviewed_article",
+      "status": "equivalent_geometric_diophantine_formulation",
+      "notes": "Studies integer hexahedra equivalent to perfect boxes; a reformulation that may expose different arithmetic invariants. Verify exact theorem statements and stable identifier before importing claims."
+    },
+    {
+      "id": "SRC-MACLEOD-2015",
+      "author": "Allan MacLeod",
+      "title": "On Two of John Leech's Unsolved Problems Concerning Rational Cuboids",
+      "identifier": "Glasnik Matematički 50(70) (2015), 269–277; DOI:10.3336/gm.50.2.02",
+      "url": "https://doi.org/10.3336/gm.50.2.02",
+      "type": "peer_reviewed_article",
+      "status": "peer_reviewed_related_elliptic_theorems",
+      "notes": "Studies two related square-difference problems for a rational cuboid, proving one always solvable and reporting extensive failure to find solutions to the other. Adjacent rather than a direct perfect-cuboid theorem.\n\nFull primary PDF read 2026-12-10. The three Euclid parameters e,f,g yield d²=e²f⁴+(e⁴−4e²+1)f²+e², birational to E_e:v²=u(u+4e²)(u+(e²−1)²), with torsion Z/2×Z/4; e=5/2 gives Euler brick (240,252,275) from a rank-one point. For common T with T²−I² and T²−J² square, the second curve is w²=z(z−I²)(z−J²). Theorem 5.1 proves every classical rational cuboid has a rational T for which T²−A²,T²−B²,T²−C² are squares; this is not an obstruction to a perfect cuboid. For T²−X²,T²−Y²,T²−Z², only an extensive unsuccessful computation is reported, not a nonexistence theorem. The paper's elliptic parameterization and square-difference constructions are prior art, but do not provide physical six-atom/Kummer/E1 maps."
+    },
+    {
+      "id": "SRC-HARTSHORNE-VANLUIJK",
+      "author": "Robin Hartshorne; Ronald van Luijk",
+      "title": "Non-Euclidean Pythagorean Triples, a Problem of Euler, and Rational Points on K3 Surfaces",
+      "identifier": "The Mathematical Intelligencer 30(4) (2008); arXiv:math/0606700",
+      "url": "https://arxiv.org/abs/math/0606700",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "adjacent_k3_and_euler_problem_methods",
+      "notes": "Connects Euler's problem of three integers with pairwise square differences to rational points on K3 surfaces. Not the full perfect-cuboid surface, but a useful geometric analogue for the product-only and derived-square-difference branches."
+    },
+    {
+      "id": "SRC-FREITAG-SALVATI-MANNI",
+      "author": "Eberhard Freitag; Riccardo Salvati Manni",
+      "title": "Parametrization of the Box Variety by Theta Functions",
+      "identifier": "Michigan Mathematical Journal 65(4) (2016), 675–691; arXiv:1303.6495",
+      "url": "https://arxiv.org/abs/1303.6495",
+      "type": "peer_reviewed_article_and_preprint",
+      "status": "modular_parametrization_of_cuboid_surface",
+      "notes": "Primary arXiv manuscript read. Gives a theta-function parametrization of the full projective box/cuboid surface, identifying it over Q(i) with a modular surface: quotient of a product of two level-8 modular curves by a diagonal level-4 subgroup of order 8. Also describes a Kummer quotient and a moduli interpretation using pairs of elliptic curves with level-4 structures and compatible isomorphisms of 8-torsion. Complements Stoll–Testa's explicit X(8) product quotient and Picard/Galois analysis; this is global surface geometry, not a master-tuple fibre theorem."
+    },
+    {
+      "id": "SRC-POCKLINGTON",
+      "author": "H. C. Pocklington",
+      "title": "Some Diophantine Impossibilities",
+      "identifier": "Proceedings of the Cambridge Philosophical Society 17 (1914), 110–118",
+      "url": "https://books.google.com/books?id=3r0-JuJ2M8AC",
+      "type": "peer_reviewed_article",
+      "status": "classical_diophantine_antecedent",
+      "notes": "Cited by Chein, Lagrange and later cuboid literature in the derived-cuboid lineage. The precise lemma used by those authors should be traced in the original before applying it to the current support arguments.\n\n2026-12-10 cross-check: Chein 1977 and Lagrange 1979 use the quartic x^4+18x²y²+y^4=z² in the derived-Eulerian exclusion. Korec 1992 independently invokes this special case but notes an error in Pocklington's wider coefficient list and gives a separate reduction for the needed case. Treat the specific quartic lemma as the cited antecedent; do not assume the full tabulation is error-free."
+    },
+    {
+      "id": "SRC-BREMBNER-GUY",
+      "author": "Andrew Bremner; Richard K. Guy",
+      "title": "A Dozen Difficult Diophantine Dilemmas",
+      "identifier": "American Mathematical Monthly 95(1) (1988), 31–36; DOI:10.1080/00029890.1988.11971961",
+      "url": "https://doi.org/10.1080/00029890.1988.11971961",
+      "type": "peer_reviewed_problem_survey",
+      "status": "diophantine_problem_context",
+      "notes": "Problem-survey discussion includes classical difficult Diophantine questions; check its cuboid-related item and references for historical context, not as a theorem source."
+    },
+    {
+      "id": "SRC-AHLGREN-ONO-PENNISTON",
+      "author": "Scott Ahlgren; Ken Ono; David Penniston",
+      "title": "Zeta Functions of an Infinite Family of K3 Surfaces",
+      "identifier": "American Journal of Mathematics 124(2) (2002), 353–368",
+      "url": "https://www.jstor.org/action/doBasicSearch?Query=Zeta+functions+of+an+infinite+family+of+K3+surfaces",
+      "type": "peer_reviewed_method_paper",
+      "status": "k3_zeta_function_method",
+      "notes": "Cited by Top–Yui in the arithmetic study of the congruent-number Kummer K3 surface. Relevant to point-counting, zeta functions and modularity on K3 families; not a direct cuboid theorem."
+    },
+    {
+      "id": "SRC-BEUKERS-GENERALIZED-FERMAT",
+      "author": "Frits Beukers",
+      "title": "The Diophantine Equation Ax^p + By^q = Cz^r",
+      "identifier": "Duke Mathematical Journal 91(1) (1998), 61–88",
+      "url": "https://doi.org/10.1215/S0012-7094-98-09103-2",
+      "type": "peer_reviewed_method_paper",
+      "status": "generalized_fermat_method",
+      "notes": "Generalized Fermat equation methods relevant if cuboid reductions yield fixed-exponent superelliptic equations. Apply only after proving the exact reduction and coprimality hypotheses."
+    },
+    {
+      "id": "SRC-DARMON-GRANVILLE",
+      "author": "Henri Darmon; Andrew Granville",
+      "title": "On the Equations z^m = F(x,y) and Ax^p + By^q = Cz^r",
+      "identifier": "Bulletin of the London Mathematical Society 27(6) (1995), 513–543",
+      "url": "https://doi.org/10.1112/blms/27.6.513",
+      "type": "peer_reviewed_method_paper",
+      "status": "generalized_fermat_finiteness",
+      "notes": "Foundational finiteness methods for generalized Fermat equations under hyperbolicity conditions. Potentially relevant to fixed-exponent reductions of cuboid parametrizations; does not itself imply cuboid nonexistence."
+    },
+    {
+      "id": "SRC-BRUIN-1999",
+      "author": "Nils Bruin",
+      "title": "The Diophantine Equations x^2 ± y^4 = ±z^6 and x^2 + y^8 = z^3",
+      "identifier": "Compositio Mathematica 118(3) (1999), 305–321",
+      "url": "https://www.numdam.org/item/CM_1999__118_3_305_0/",
+      "type": "peer_reviewed_method_paper",
+      "status": "explicit_superelliptic_chabauty_methods",
+      "notes": "Explicit methods for higher-genus Diophantine equations, including descent/Chabauty-style techniques; relevant as a model for handling genus-three and higher covers arising in cuboid reductions."
+    },
+    {
+      "id": "SRC-KUWATA-WANG",
+      "author": "Masato Kuwata; Li Wang",
+      "title": "Topology of Rational Points on Isotrivial Elliptic Surfaces",
+      "identifier": "International Mathematics Research Notices 1993(4) (1993), 113–123",
+      "url": "https://doi.org/10.1155/S1073792893000142",
+      "type": "peer_reviewed_method_paper",
+      "status": "kummer_rational_points_method",
+      "notes": "Cited by Top–Yui for rational points on Kummer surfaces of products of elliptic curves. Directly relevant to the semi-perfect cuboid Kummer models, but distinguish those models from the full box surface."
+    },
+    {
+      "id": "SRC-KEUM-KONDO",
+      "author": "JongHae Keum; Shigeyuki Kondō",
+      "title": "The Automorphism Groups of Kummer Surfaces Associated with the Product of Two Elliptic Curves",
+      "identifier": "Transactions of the American Mathematical Society 353(4) (2001), 1469–1487",
+      "url": "https://doi.org/10.1090/S0002-9947-00-02636-5",
+      "type": "peer_reviewed_method_paper",
+      "status": "kummer_automorphism_method",
+      "notes": "Studies automorphism groups of product-type Kummer surfaces, cited by Top–Yui. Useful when analyzing symmetries, quotient maps and exceptional curves in related cuboid surfaces."
+    },
+    {
+      "id": "SRC-SHIODA-INOSE",
+      "author": "Tetsuji Shioda; Hiroshi Inose",
+      "title": "On Singular K3 Surfaces",
+      "identifier": "Complex Analysis and Algebraic Geometry (1977), 119–136",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4615-6998-5_11",
+      "type": "peer_reviewed_method_paper",
+      "status": "singular_k3_classification",
+      "notes": "Foundational singular-K3/Shioda–Inose theory used in Top–Yui's description of the congruent-number Kummer surface. Relevant to lattice and modularity calculations, not a cuboid result."
+    },
+    {
+      "id": "SRC-SHIODA-MW",
+      "author": "Tetsuji Shioda",
+      "title": "On the Mordell–Weil Lattices",
+      "identifier": "Commentarii Mathematici Universitatis Sancti Pauli 39(2) (1990), 211–240",
+      "url": "https://www.jstage.jst.go.jp/article/kyushujm/39/2/39_2_211/_article",
+      "type": "peer_reviewed_method_paper",
+      "status": "elliptic_surface_mordell_weil",
+      "notes": "Standard height-pairing/Mordell–Weil lattice methods for elliptic surfaces, used in Top–Yui's semi-perfect cuboid analysis. Useful for computing sections and ranks in elliptic fibrations."
+    },
+    {
+      "id": "SRC-OGUISO-SHIODA",
+      "author": "Keiji Oguiso; Tetsuji Shioda",
+      "title": "The Mordell–Weil Lattice of a Rational Elliptic Surface",
+      "identifier": "Commentarii Mathematici Universitatis Sancti Pauli 40(1) (1991), 83–99",
+      "url": "https://www.jstage.jst.go.jp/article/kyushujm/40/1/40_1_83/_article",
+      "type": "peer_reviewed_method_paper",
+      "status": "rational_elliptic_surface_mw_lattice",
+      "notes": "Reference classification of Mordell–Weil lattices of rational elliptic surfaces; Top–Yui use its table to identify a generator in a semi-perfect cuboid elliptic surface. Useful for section height calculations."
+    },
+    {
+      "id": "SRC-PINCH-SD",
+      "author": "R. G. E. Pinch; H. P. F. Swinnerton-Dyer",
+      "title": "Arithmetic of Diagonal Quartic Surfaces, I",
+      "identifier": "L-functions and Arithmetic (Durham, 1989), LMS Lecture Note Series 153 (1991), 317–338",
+      "url": "https://www.cambridge.org/core/books/lfunctions-and-arithmetic/",
+      "type": "peer_reviewed_method_paper",
+      "status": "diagonal_quartic_surface_arithmetic",
+      "notes": "Arithmetic of diagonal quartic surfaces, cited by Top–Yui in the birational/Kummer discussion for a semi-perfect cuboid surface. Useful for explicit rational-point and surface arithmetic methods."
+    },
+    {
+      "id": "SRC-MORRISON-K3",
+      "author": "David R. Morrison",
+      "title": "On K3 Surfaces with Large Picard Number",
+      "identifier": "Inventiones Mathematicae 75 (1984), 105–121",
+      "url": "https://doi.org/10.1007/BF01388628",
+      "type": "peer_reviewed_method_paper",
+      "status": "k3_picard_lattice_method",
+      "notes": "General K3 lattice/Picard-rank methods cited in the K3 classification background. Relevant to Picard group and Néron–Severi computations on cuboid-related surfaces."
+    },
+    {
+      "id": "SRC-VINBERG-K3",
+      "author": "E. B. Vinberg",
+      "title": "The Two Most Algebraic K3 Surfaces",
+      "identifier": "Mathematische Annalen 265 (1983), 1–21",
+      "url": "https://doi.org/10.1007/BF01457074",
+      "type": "peer_reviewed_method_paper",
+      "status": "singular_k3_arithmetic",
+      "notes": "Studies highly algebraic K3 surfaces and their lattices; cited by Top–Yui for the product-elliptic Kummer surface. Useful geometric background for arithmetic K3 methods."
+    },
+    {
+      "id": "SRC-KOREC-SMALL",
+      "author": "Ivan Korec",
+      "title": "Nonexistence of a Small Perfect Rational Cuboid",
+      "identifier": "Acta Mathematica Universitatis Comenianae 42/43 (1983), 73–86",
+      "url": "https://www.fpv.umb.sk/korec/",
+      "type": "peer_reviewed_article",
+      "status": "bounded_smallest_edge_exclusion",
+      "notes": "Earlier companion to Korec's 1984 sequel; small-cuboid exclusion. Top–Yui summarizes the later bound as shortest side ≤10^6. Confirm exact scope and any corrections against original paper before quoting.\n\nFull primary 1983 scan read 2026-12-10. Introduces a,b,c from the least edge x and the other edges/face diagonal, derives d²=(a²+b²)(a²−c²)(b²−c²), v²=abc(abc−d)(a²+b²−c²), weighted scaling (a,b,c,d,v)↦(ka,kb,kc,k³d,k⁴v), and normalizes gcd(a,b,c)=1. Derives bounds a<bc/√(b²−c²), b<c√2, x>(√2+√3)c. Proves strong p-adic congruence restrictions on a for fixed b,c; for p≡3 mod4, p|c, p²∤c one obtains a≡±c mod p³; a 2-adic case gives a≡±c mod 8. A CDC 3300 run excludes all c≤3200 in three hours, yielding no perfect cuboid with least edge≤10000. This is direct prior art for auxiliary-parameter p-adic valuation/casework and modular sign selection, not for the six physical gcd atoms or their master/E1/Kummer allocation."
+    },
+    {
+      "id": "SRC-AMRAL-PITC-CATALOG",
+      "author": "AMRAL / EveMissLab",
+      "title": "Perfect Cuboid × PITC research-package catalogue (R01–R53 and related package index)",
+      "identifier": "Public research-package catalogue, November 2026; 54 package entries",
+      "url": "https://amral.evemisslab.com/en/research-packages/perfect-cuboid-pitc/",
+      "type": "research_package_catalogue",
+      "status": "uncompiled_candidate_archive",
+      "notes": "Catalogues modular obstructions, Gaussian/Euclid source certificates, gcd-stratified coverage, and Lean candidates. The catalogue explicitly says several Lean candidates were not compiled/kernel-passed; some package files are byte-for-byte duplicates. Useful as a source-discovery and finite-certificate archive, not a verified proof. Inspect each package's exact status and evidence before importing any theorem."
+    },
+    {
+      "id": "SRC-REED-CLAIMED-PROOF",
+      "author": "Jonathan Reed (attributed on Zenodo/Hexagon listing)",
+      "title": "Proof of the Non-existence of Perfect Cuboids via Mordell–Weil Rank Exhaustion and Minimal Polynomial Irreducibility of the Perfect Cuboid Surface",
+      "identifier": "Zenodo DOI:10.5281/zenodo.18948631; Hexagon listing 2610.00137; 2026",
+      "url": "https://doi.org/10.5281/zenodo.18948631",
+      "type": "unverified_claimed_proof_and_code",
+      "status": "not_accepted_as_proof_unreviewed",
+      "notes": "Public repository and manuscript claim a formal nonexistence proof. The surfaced repository description does not provide a credible independently checked derivation of the global rank/minimal-polynomial claims; numerical 'rank zero' inference from nonzero residues is not a rank proof. Treat as an unverified claimed proof, not established literature. Any further audit must inspect the exact Lean axioms, theorem dependencies, and code; no claim from this item is imported into the project's theorem ledger."
+    },
+    {
+      "id": "SRC-BTVA22",
+      "author": "Nils Bruin, Jordan Thomas, Anthony Várilly-Alvarado",
+      "title": "Explicit computation of symmetric differentials and its application to quasi-hyperbolicity",
+      "identifier": "DOI:10.2140/ant.2022.16.1377; arXiv:1912.08908",
+      "url": "https://arxiv.org/abs/1912.08908",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Primary 29-page manuscript read (arXiv:1912.08908; published Algebra & Number Theory 16 (2022), 1377–1405). Theorem 1.2 for the perfect-cuboid surface: every rational curve meets at least six distinct nodes; except for van Luijk's 32 plane conics, every rational curve meets at least seven nodes spanning P^6; every genus-one curve meets at least two nodes and satisfies the stated linear-span restriction (component of a hyperplane section or passes through at least six nodes spanning a hyperplane). It computes symmetric differentials explicitly, classifies low-genus curves contained in node-spanned hyperplanes, and provides Magma/Macaulay2 computational transcripts in the ancillary repository BTVA21. Stronger rational-curve bounds than García-Fritz–Urzúa; genus-one lower bound remains two. This is geometric quasi-hyperbolicity, not a complete genus≤1 classification or perfect-cuboid nonexistence theorem."
+    },
+    {
+      "id": "SRC-GFU20",
+      "author": "Natalia García-Fritz and Giancarlo Urzúa",
+      "title": "Families of explicit quasi-hyperbolic and hyperbolic surfaces",
+      "identifier": "DOI:10.1007/s00209-019-02439-x; arXiv:1804.07671",
+      "url": "https://arxiv.org/abs/1804.07671",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Primary 22-page arXiv manuscript read (arXiv:1804.07671; published Math. Z. 296 (2020), 573–593). Theorem 1.2 for the perfect-cuboid surface: every genus-0 or genus-1 curve meets at least two of the 48 A1 nodes; a curve smooth at the nodes has degree ≤4g+44; and for a rational curve on the minimal resolution that is neither exceptional nor contained in x0x1x2x3=0, its intersection with the exceptional divisor E is at least 8. It realizes the cuboid surface as a composition of cyclic covers of P1×P1 and applies Vojta-style symmetric differentials to singular surfaces. Bruin–Thomas–Várilly-Alvarado later strengthen the rational-curve node bound to six/seven, while retaining the genus-one bound of two. Geometric constraints only, not a rational-point classification."
+    },
+    {
+      "id": "SRC-BREMNER88",
+      "author": "Andrew Bremner",
+      "title": "The rational cuboid and a quartic surface",
+      "identifier": "Rocky Mountain J. Math. 18 (1988), 105–122; DOI:10.1216/RMJ-1988-18-1-105",
+      "url": "https://doi.org/10.1216/RMJ-1988-18-1-105",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_surface_method",
+      "notes": "Studies a quartic surface for a relaxed cuboid problem and elliptic pencils from plane sections; useful birational/fibration methodology, not a full perfect-cuboid solution."
+    },
+    {
+      "id": "SRC-COLMAN88",
+      "author": "W. J. A. Colman",
+      "title": "Some Observations on the Classical Cuboid and Its Parametric Solutions",
+      "identifier": "Fibonacci Quarterly 26 (1988), 338–343",
+      "url": "https://www.fq.math.ca/Scanned/26-4/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "parameterization_prior_art",
+      "notes": "Iterated two-parameter constructions for Euler bricks; remaining square condition becomes a quartic hyperelliptic/elliptic problem. Explicitly warns generated parameter families may not be independent."
+    },
+    {
+      "id": "SRC-COLMAN-SEMI88",
+      "author": "W. J. A. Colman",
+      "title": "On Certain Semi-Perfect Cuboids",
+      "identifier": "Fibonacci Quarterly 26 (1988), 54–57",
+      "url": "https://www.fq.math.ca/Scanned/26-1/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "family_specific_exclusion",
+      "notes": "Two-parameter family for a semi-perfect category and family-specific exclusion from becoming perfect; not a global result."
+    },
+    {
+      "id": "SRC-BEUKERS-VANGEEMEN95",
+      "author": "F. Beukers and B. van Geemen",
+      "title": "Rational cuboids",
+      "identifier": "Unpublished preprint, Universiteit Utrecht (1995)",
+      "type": "unpublished_preprint",
+      "status": "historical_method_source",
+      "notes": "Important antecedent for semi-perfect/Kummer surface constructions; cited by Top–Yui and later literature. Unpublished source should be retrieved before relying on detailed statements."
+    },
+    {
+      "id": "SRC-VANLUIJK-THESIS",
+      "author": "Ronald van Luijk",
+      "title": "On perfect cuboids",
+      "identifier": "Undergraduate thesis, Universiteit Utrecht (2000)",
+      "url": "https://pub.math.leidenuniv.nl/~luijkrmvan/papers.html",
+      "type": "thesis",
+      "status": "foundational_geometry_and_literature",
+      "notes": "Foundational geometric treatment and literature summary for the full cuboid surface; antecedent to Stoll–Testa.\n\nFull 2000 thesis obtained and relevant sections read 2026-12-10. See detailed notes on full perfect-cuboid surface Υ, its 48 ordinary double points, general type, K^2=16, e_top=80, low-genus degenerate curves, extension-field perfect cuboids over Q(√2,√3), and the separate face-cuboid K3 quotient with NS rank 20. It also reviews Korec 1983/1984 and identifies a formula error in the latter's least-edge parameter expression; the impact on the computer run cannot be checked from the paper."
+    },
+    {
+      "id": "SRC-PAULSEN-WEST22",
+      "author": "William Paulsen and Graham West",
+      "title": "On perfect cuboids and CN-elliptic curves",
+      "identifier": "Houston J. Math. 48(2) (2022), 227–240",
+      "url": "https://www.math.uh.edu/~hjm/Vol48-2.html",
+      "type": "peer_reviewed_article",
+      "status": "necessary_condition_and_bounded_search",
+      "notes": "A perfect cuboid would induce a congruent number shared by all three Heron angles of its derived cuboid; excludes rank-one congruent-number case and reports tests through 7500. Exact formula-level comparison with repository N and Beauville characters remains open."
+    },
+    {
+      "id": "SRC-TOU25",
+      "author": "Erik R. Tou",
+      "title": "Parameterizations for Rational Cuboids and Pyramids",
+      "identifier": "Mathematics Magazine (online 2025-09-29), DOI:10.1080/0025570X.2025.2540251",
+      "url": "https://doi.org/10.1080/0025570X.2025.2540251",
+      "type": "peer_reviewed_article",
+      "status": "rational_cuboid_parameterization",
+      "notes": "Combines classical rational-cuboid parameterizations with elliptic-curve methods and extends to Euler pyramids. Rational cuboid here requires rational edges and face diagonals, not the body diagonal; compare with master-tuple/Euler-brick layer only. Publisher page confirms peer-reviewed article published online 2025-09-29. Surveys Saunderson and other rational-cuboid parameterizations, synthesizes an elliptic-curve approach, generalizes to Euler pyramids. Rational cuboid means edges and face diagonals rational; body diagonal is not required. Formula-level map to master-hit H_mn remains open."
+    },
+    {
+      "id": "SRC-MACLEOD-ALMOST13",
+      "author": "Allan J. MacLeod",
+      "title": "Computation of Perfect “Almost-Cuboids”",
+      "identifier": "Glasnik Matematicki 48(1) (2013), 23–29; DOI:10.3336/gm.48.1.02",
+      "url": "https://doi.org/10.3336/gm.48.1.02",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_parallelepiped_elliptic_descent",
+      "notes": "Parallelepipeds with four rectangular faces, rational lengths and face/space diagonals; uses elliptic curves and descent. Adjacent geometry, not the orthogonal cuboid system."
+    },
+    {
+      "id": "SRC-SAWYER-REITER11",
+      "author": "Jorge F. Sawyer and Clifford A. Reiter",
+      "title": "Perfect parallelepipeds exist",
+      "identifier": "Math. Comp. 80 (2011), 1037–1040; DOI:10.1090/S0025-5718-2010-02400-7; arXiv:0907.0220",
+      "url": "https://doi.org/10.1090/S0025-5718-2010-02400-7",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_geometry_existence",
+      "notes": "Constructs integer parallelepipeds with all edges, face diagonals and body diagonals integral. These are generally non-rectangular and do not solve the perfect cuboid problem."
+    },
+    {
+      "id": "SRC-SOKOLOWSKY14",
+      "author": "Benjamin D. Sokolowsky, Amy G. VanHooft, Rachel M. Volkert, and Clifford A. Reiter",
+      "title": "An infinite family of perfect parallelepipeds",
+      "identifier": "Math. Comp. 83 (2014), 2441–2454; DOI:10.1090/S0025-5718-2013-02791-3",
+      "url": "https://doi.org/10.1090/S0025-5718-2013-02791-3",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_geometry_infinite_family",
+      "notes": "Proves an infinite family of perfect parallelepipeds with two nonparallel rectangular faces and develops two conjectures whose truth would imply no perfect cuboid. Orthogonality remains the missing specialization."
+    },
+    {
+      "id": "SRC-SHARIPOV-MULTISYM",
+      "author": "Ruslan Sharipov",
+      "title": "Perfect Cuboids and Multisymmetric Polynomials",
+      "identifier": "arXiv:1205.3135v2 (2012-06-18)",
+      "url": "https://arxiv.org/abs/1205.3135",
+      "type": "preprint",
+      "status": "exact_symmetric_factor_identities",
+      "notes": "Primary-source reading: S3 acts by permuting the three edge/face-diagonal coordinate pairs; multisymmetric invariants yield exact factor equations, including two quadratic relations and a cubic relation. Motivates S3-equivariant orbit of the M-22 six-observation atom decoder. Does not itself imply M-25 or E1.\n\nFull primary arXiv PDF read 2026-12-10. Defines the S3 action permuting the three edge/face-diagonal coordinate pairs, fixes the body diagonal, and derives a multisymmetric invariant/factor-equation system from the six Pythagorean relations. Direct prior art for S3-invariant cuboid factorization and orbit-level algebra. Does not define physical pairwise gcd atoms, K4 incidence support, M-22's six parity observations, or atom-indexed Kummer maps. Candidate follow-up: prove the M-22 decoder's S3-equivariance and compare its information to Sharipov's factor equations."
+    },
+    {
+      "id": "SRC-BEAUVILLE17",
+      "author": "Arnaud Beauville",
+      "title": "A tale of two surfaces",
+      "identifier": "arXiv:1303.1910 (2013)",
+      "url": "https://arxiv.org/abs/1303.1910",
+      "type": "preprint",
+      "status": "geometric_modular_and_schoen_surface_connection",
+      "notes": "Primary arXiv text read. Relates the cuboid surface to the Schoen surface via a surface X with q=4, p_g=7 whose canonical map is 2-to-1 onto the four-quadric surface with 48 nodes. For the cuboid example X=(C×C')/(Z/2)^2, where C,C' are genus-five curves with free (Z/2)^2 actions; each genus-five curve is an étale (Z/2)^2 cover of a genus-two curve determined by a Lagrangian subgroup of its Jacobian's 2-torsion. Beauville's explicit cuboid curve has u^2=xy, v^2=x^2-y^2, w^2=x^2+y^2; Stoll–Testa's X(8) model has u^2=2xy with the same other equations. They are isomorphic after adjoining √2, so their displayed arithmetic models differ by a coefficient-2 quadratic twist. Preserve this twist; it may relate to the factor-2 branch in QuarterCharacters, but no map has been proved. This is geometric prior art, not an arithmetic exclusion."
+    },
+    {
+      "id": "SRC-ULUDAG04",
+      "author": "A. Muhammed Uludağ",
+      "title": "Covering Relations Between Ball-Quotient Orbifolds",
+      "identifier": "Mathematische Annalen 328 (2004), 503–523; arXiv:math/0304412",
+      "url": "https://arxiv.org/abs/math/0304412",
+      "type": "peer_reviewed_article",
+      "status": "primary_manuscript_read",
+      "notes": "Primary manuscript read. Develops finite orbifold covering towers on P^2 and K3 surfaces uniformized by the complex 2-ball, using orbifold Chern-number equality c1^2=3e. The cuboid-surface branch-plane arrangement is the specific four-line/three-diagonal orbifold in this tower, later identified as the Uludağ surface by Holzapfel–Petkova and used as the intermediate quotient by Sato. General ball-quotient method, not itself a perfect-cuboid theorem."
+    },
+    {
+      "id": "SRC-HOLZAPFEL-PETKOVA13",
+      "author": "Rolf-Peter Holzapfel and Maria Petkova",
+      "title": "An Octahedral Galois-Reflection Tower of Picard Modular Congruence Subgroups",
+      "identifier": "Progress in Mathematics 304 (2013), 377–401",
+      "url": "https://doi.org/10.1007/978-3-0348-0487-5_11",
+      "type": "peer_reviewed_book_chapter",
+      "status": "primary_pdf_read",
+      "notes": "Primary PDF read. For the Picard modular group over Gaussian integers, constructs the congruence tower Γ(2)◁Γ'◁Γ(1−i)◁Γ with Γ/Γ(2)≅Z/2×S4, Γ'/Γ(2) the central Z/2, and Γ/Γ'≅S4. The index-24 subgroup Γ'=⟨Γ(2),σ0⟩ is the Uludağ ball-orbifold surface group. It describes the harmonic/Apollonius line arrangements, degree-four covering and the Kummer construction from E×E with E=C/Z[i]. Under the common SU/PU Gaussian group identification, Sato's Γ_P=π_2^{-1}(Z(G_2)) is this same Γ'. Sato's deeper Λ has Γ_P/Λ≅(Z/2)^6, matching the sign deck group; the full extension matches Stoll–Testa's automorphism sequence. This is a cross-paper group identification; Sato's level-four uniformization remains unverified. Important discrepancy: Holzapfel 2004, Section 7, states Γ/Γ(2) is the binary octahedral group 2O, which is not isomorphic to Z/2×S4 (same order 48, but 2O has one involution and Z/2×S4 has 19). Sato 2026 explicitly flags and rejects the 2004 description; his independently computed G2 element-order distribution matches Z/2×S4. The 2013 H–P result is compatible with Sato, but the conflicting older reference is preserved as an explicit literature issue; compare the exact reduction kernels before attributing the difference to convention."
+    },
+    {
+      "id": "SRC-BT18",
+      "author": "Benjamin Bakker and Jacob Tsimerman",
+      "title": "The Kodaira dimension of complex hyperbolic manifolds with cusps",
+      "identifier": "Compositio Mathematica 154 (2018), 549–564; DOI 10.1112/S0010437X1700762X",
+      "url": "https://doi.org/10.1112/S0010437X1700762X",
+      "type": "peer_reviewed_article",
+      "status": "primary_pdf_read",
+      "notes": "Primary paper read. Proves volume/multiplicity bounds near cusps in complex ball quotients, positivity of K+(1−λ)D for toroidal compactifications, and general-type/ample-canonical results in dimensions n≥4/n≥6 under hypotheses. Sato cites the curve inequalities as a methodological analogue; dimension hypotheses do not directly imply the cuboid surface's genus≤1 classification."
+    },
+    {
+      "id": "SRC-KANI14",
+      "author": "Ernst Kani",
+      "title": "Perfect Cuboids and the Box Variety",
+      "identifier": "CMS Conference, Section in Arithmetic Geometry, McMaster University, December 2014 (conference abstract)",
+      "url": "https://www2.cms.math.ca/Reunions/hiver14/res/pdf/aag-ek.pdf",
+      "type": "conference_abstract",
+      "status": "abstract_only",
+      "notes": "One-page abstract read. Concise orientation to the projective box variety, the open existence and finiteness questions, and the then-recent geometric work of Beauville, Freitag–Salvati Manni, Stoll and Testa. Not a technical theorem source."
+    },
+    {
+      "id": "SRC-SATO-CODE",
+      "author": "aomussi (GitHub repository)",
+      "title": "Computations for Curves of Genus at Most One on the Perfect Cuboid Surface",
+      "identifier": "GitHub tag v1.0.0, commit 7270ef1",
+      "url": "https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0",
+      "type": "computational_artifact",
+      "status": "source_inspected_not_run",
+      "notes": "README and scripts g4.py, prop32/checks.py, prop32/cusp.py, prop32/detcheck2.py, prop32/mirrors.py, sweep_fixed.py, crossing_test.py, run_all.sh source-inspected. Uses Python standard library and claims to reproduce Appendix A. The finite group enumeration and analytical upper bound support the modular group calculations; Appendix A.5 geodesic tables/sweeps are consistency checks only. The small-vector sweep bounds Gaussian coordinates by 2, caps index at 192, and uses a key explicitly not a full symmetry normal form; it is not exhaustive. The scripts were not executed in this repository. The geodesic setup routine additionally searches isotropic vectors with Gaussian coordinates bounded by 4 and tests saturation using denominators up to 64; the published sweep log records 12 setup failures where no isotropic pair was found in that finite box."
+    },
+    {
+      "id": "SRC-HOLZAPFEL04",
+      "author": "Rolf-Peter Holzapfel",
+      "title": "Complex Hyperbolic Surfaces of Abelian Type",
+      "identifier": "Serdica Mathematical Journal 30 (2004), 207–238",
+      "url": "https://www.math.hu-berlin.de/~zyska/Holzapfel/Articles/2004.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read_key_section_7",
+      "notes": "Primary 28-page manuscript read, especially Section 7 on the Kummer surface of the rational cuboid problem. Constructs Picard-modular ball quotient models from the Gaussian CM elliptic curve E=C/Z[i] and the Kummer surface (E×E)/⟨−1⟩; gives congruence subgroup chains and identifies the Kummer surface as a compactified ball quotient. Its Section 7 states Γ/Γ(2) is the binary octahedral group 2O of order 48. This conflicts with Holzapfel–Petkova (2013) and Sato (2026), who compute Z/2×S4; these groups are nonisomorphic (one versus 19 involutions). Sato explicitly flags the 2004 description as incompatible with his lattice and does not use it. The discrepancy is unresolved at the level of exact kernel conventions and must be preserved, not silently reconciled."
+    },
+    {
+      "id": "SRC-KNS89",
+      "author": "Ryoichi Kobayashi, Shu Nakamura, and Fumio Sakai",
+      "title": "A Numerical Characterization of Ball Quotients for Normal Surfaces with Branch Loci",
+      "identifier": "Proceedings of the Japan Academy, Series A 65 (1989), 238–241; DOI 10.3792/pjaa.65.238",
+      "url": "https://doi.org/10.3792/pjaa.65.238",
+      "type": "peer_reviewed_note",
+      "status": "full_text_read",
+      "notes": "Full four-page primary note read. Develops log-canonical normal surface pairs with branch divisors, constructs complete negative Kähler–Einstein orbifold metrics, and proves a Miyaoka–Yau-type inequality; equality characterizes finite-volume complex 2-ball quotients. This is the foundational numerical criterion used in Sato's cuboid-surface uniformization argument, but it does not itself verify that Sato's specific pair satisfies the hypotheses or equality."
+    },
+    {
+      "id": "SRC-STOVER11",
+      "author": "Matthew Stover",
+      "title": "Volumes of Picard Modular Surfaces",
+      "identifier": "Proceedings of the American Mathematical Society 139 (2011), 3045–3056; arXiv:1005.4436; DOI 10.1090/S0002-9939-2011-10786-X",
+      "url": "https://arxiv.org/abs/1005.4436",
+      "type": "peer_reviewed_article",
+      "status": "full_text_read",
+      "notes": "Full 14-page primary paper read. In §5.3, the standard Gaussian Picard modular group Γ1=PU(2,1;Z[i]) is maximal and its orbifold Euler–Poincaré characteristic is 1/32. Its Hermitian form Hs=[[0,0,1],[0,1,0],[1,0,0]] is integrally equivalent to Sato's H0=diag(1,1,-1) via P=[[0,1,1],[1,-1,-1],[1,0,-1]], det(P)=1, P*HsP=H0. Thus the same base lattice has χ=1/32; combining with Sato's reported index [Γ1:Λ]=1536 gives χ(B²/Λ)=48, matching Sato's orbifold Euler number. This is an exact consistency check conditional on Sato's index/uniformization, not an independent proof of them. Prior art for Picard modular orbifold volume formulas. Repository M-81 is only a conditional volume consistency calculation against reported index/volume; it does not establish uniformization or a new cuboid Diophantine connection."
+    },
+    {
+      "id": "SRC-HORIE-YAMAUCHI-L",
+      "author": "Madoka Horie and Takuya Yamauchi",
+      "title": "The L-function of the surface parametrizing cuboids",
+      "identifier": "arXiv:2512.22520",
+      "url": "https://arxiv.org/abs/2512.22520",
+      "type": "preprint",
+      "status": "primary_text_read_preprint",
+      "notes": "Primary arXiv text read. Computes the L-function of the smooth projective cuboid surface and explicitly determines Pic(S_barQ) as a Galois module. Theorem 1.1 gives the H^2 L-function decomposition into weight-3 newforms of levels 8,16,32 and Tate/quadratic-character factors; Picard group is free of rank 64 with 34 irreducible divisors over Q, 26 strictly over Q(i), one over Q(sqrt(-2)), and three over Q(sqrt(2)). Uses the X(8)×X(8) diagonal quotient description. This refines the global surface representation-theoretic layer but does not itself prove rational-point nonexistence or identify its Galois characters with the six physical gcd-atom coordinates. Keep distinct from Cipollini's genus-five master-tuple fiber curve. Full 9-page primary PDF read 2026-12-10. Theorem 1.1 computes the cuboid surface L-function and Picard Galois module (rank 64; divisor field-of-definition split 34/26/1/3). Refines global surface geometry; no map to repository physical atoms, torsion signs, or E1 factors is established. Prior art for M-81 context only."
+    },
+    {
+      "id": "SRC-XDG15",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Bielliptic Genus-Two Quotients, a Gaussian Double-Angle Lift to Genus Five, and a New Mod-17/Mod-3 Infinite-Fiber Exclusion",
+      "identifier": "FDRS-XDG-15, 2026-11-23; package SHA-256 37feb2126b6fcb9dea861a5a1279fa5601e8e365f811082fe341b4fb8bb44c37",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_15_Bielliptic_Gaussian_Lift_Mod17_20261123/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports genus-two even-sextic curves K4/K5/K6 with elliptic quotients, Gaussian double-angle pullbacks to genus-five covers, and mod-17/mod-3 prime-fiber exclusions conditional on parent source-completeness/descent. Page explicitly says no Lean/SREG kernel audit and that the site has not rerun/reviewed packages. Do not import as established cuboid theorem. Compare equations/function fields/branch loci with repository half-Kummer and genus-five curves; no identity established."
+    },
+    {
+      "id": "SRC-XDG16",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Gaussian Ray-Class Congruence, K6 Primitive 2-Adic Obstruction, and Local-Saturation Theorems",
+      "identifier": "FDRS-XDG-16, 2026-11-23; package SHA-256 6064b19308b72d9bfbcb5fcc6664f3c2c85211f0f26c1882b1bf5e03348ae6ef",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_16_Gaussian_Ray_Class_Adic_Gates_Local_Saturation_20261123/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports a K6 2-adic valuation gate, Gaussian ray-class congruence obstructions, ray-class prime infinitude input, and finite-field squareclass saturation with Python/C++ replay. Global g=p^2q transfer is conditional on XDG-13/14 source completeness and elliptic descent. Explicit caveat: zero finite-field values need not certify nonzero rational/ell-adic squares. Site has not rerun/reviewed package; no Lean/kernel audit stated. High-priority comparison target for repository M-41/M-42/M-43 signed Gaussian channel and q_A/q_C split-prime orientation."
+    },
+    {
+      "id": "SRC-XDG21",
+      "author": "EveMissLab / AMRAL FDRS-XDG",
+      "title": "Effective Height Locks, 127 Squareclass Products, and Four Complete Source Fibers",
+      "identifier": "FDRS-XDG-21, 2026-11-24; package SHA-256 a4b1cce828b1281ad09f12fd7f80ef527f86ec4e2d4b333e5f785f973efef8ca",
+      "url": "https://amral.evemisslab.com/en/research-packages/fdrs-xdg/FDRS_XDG_21_Effective_Height_Locks_127_Squareclasses_20261124/",
+      "type": "grey_literature_package",
+      "status": "unverified_external_method_lead",
+      "notes": "Package page reports effective nonsquare bounds for three gates in stated parameter ranges and nonsquare certificates for 127 nonempty products of seven Gaussian source classes, plus finite-prefix scans and independent C++ replay. Explicitly does not prove arbitrary Gaussian-source squareclass independence, enumerate all parent rational exceptions, or solve perfect cuboid. Site says it has not rerun/reviewed package; not peer review/kernel proof. Compare its seven squareclasses to repository six physical atoms, opposite-edge quotient, Beauville character plane, and genus-five Kummer sum matrix only after constructing a common valuation pullback matrix."
+    },
+    {
+      "id": "SRC-GAUSS-PPT-2023",
+      "author": "Attawut Wongpradit and Ekkasit Sangwisut",
+      "title": "The group of primitive Pythagorean triples over Gaussian integers",
+      "identifier": "DOI:10.1016/j.heliyon.2023.e16747",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10279819/",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. Heliyon 9(6) (2023), e16747. Defines the Gaussian PPT group with operation [a,b,c]⊗[d,e,f]=[ad−be,ae+bd,cf]; Theorem 9 proves abelian group structure and Theorem 12 proves free abelian structure with basis the prime-Gaussian-hypotenuse triples, with pairwise independent signs. Example c=5=(1+2i)(1−2i) gives eight classes in the paper's equivalence convention. The paper restricts to odd Gaussian hypotenuse under its parity convention and leaves even hypotenuse open. This is individual-triangle factorization prior art; it does not prove six-triangle shared-edge compatibility or identify the q_B/q_C torsion characters. Lemma 10 gives an exact local p^2 selector: if two Gaussian square norms vanish modulo p^2 and the four coordinates are p-units, exactly one of the conjugate cross-coordinate pairs (ad+be,bd−ae) or (ad−be,bd+ae) vanishes modulo p^2. This is a candidate analogue for the M-44 R/L side selector, but no exact substitution to the E1 factors has been established. Full PMC primary article read 2026-12-10. Lemma 10 gives an exclusive conjugate/direct composition dichotomy modulo the square of an odd Gaussian prime; Theorem 12 proves the free abelian group structure of primitive Gaussian Pythagorean triples with independent Gaussian-prime orientations. Direct prior art for the local selector. Repository M-53 extends the lemma's elementary argument to prime powers and substitutes the two E1 Gaussian factors to identify q_B versus q_C composition orientation; this cuboid-specific dictionary is not in the paper."
+    },
+    {
+      "id": "SRC-GAUSS-PPT-2012",
+      "author": "Cheranoot Somboonkulavudi and Ajchara Harnchoowong",
+      "title": "Pythagorean Triples Over Gaussian Integers",
+      "identifier": "DOI:10.5176/2251-1911_CMCGS24",
+      "url": "https://www.m-hikari.com/ija/ija-2012/ija-1-4-2012/somboonIJA1-4-2012.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. International Journal of Algebra 6(2) (2012), 55–64. Applies Kubota's UFD parameterization to Z[i], develops the δ=1+i parity framework, proves unique factorization of primitive Gaussian Pythagorean triples into irreducible triple factors (Proposition 2.16), and identifies an equivalence-class group with Q(i)^× by [a,b,c]↦(b+c)/a (Proposition 3.4). Also proves the Eckert-type and alternate triple operations are isomorphic (Proposition 3.6). Important ramified-prime/parity caveats; not a six-triangle cuboid gluing theorem."
+    },
+    {
+      "id": "SRC-ZANARDO-ZANNIER-1991",
+      "author": "P. Zanardo and U. Zannier",
+      "title": "The Group of Pythagorean Triples in Number Fields",
+      "identifier": "DOI:10.1007/BF01766294",
+      "url": "https://link.springer.com/content/pdf/10.1007/BF01766294.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full eight-page primary PDF read 2026-12-10. Annali di Matematica Pura ed Applicata (IV) 159 (1991), 81–88. For a number field K with i not in K and S the integers of K(i), identifies primitive Pythagorean triple classes with the norm-one subgroup {z in K(i)^*: N_{K(i)/K}(z)=1} via (a,b,c) -> a/c+i b/c; hence the group law is multiplication in the norm-one torus. Theorem 3 constructs the free part from conjugate split prime ideals with an ideal-class-group correction modulo ambiguous ideals. If S is a UFD, the class-group obstruction vanishes and a prime-element generator basis exists (Proposition 4). If S=R[i], global torsion is {±1,±i} (Proposition 6). For K=Q, Z[i] is a PID, so the free part is indexed by split rational primes p≡1 mod 4 plus global unit torsion. Distinguish this global C4 unit torsion from the repository's local conjugate-prime orientation bits rho_i. General individual-triangle framework; no six-triangle cuboid coupling or direct map to rho_2/rho_3."
+    },
+    {
+      "id": "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
+      "author": "W. J. A. Colman",
+      "title": "A Perfect Cuboid in Gaussian Integers",
+      "identifier": "DOI:10.1080/00150517.1994.12429225",
+      "url": "https://www.fq.math.ca/Scanned/32-3/colman.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full 3-page primary scan read 2026-12-10. Fibonacci Quarterly 32(3) (1994), 266–268. Gives a parameterized cuboid system and a Gaussian-integer specialization x=4,y=3,z=5i with face diagonals 5,3i,4i and space-diagonal square zero. Hence it is a zero-space-diagonal degenerate Gaussian cuboid, not a positive-real perfect cuboid; the paper asks whether all seven quantities can be nonzero."
+    },
+    {
+      "id": "SRC-CROSS-GAUSSIAN-PPT-1986",
+      "author": "James T. Cross",
+      "title": "Primitive Pythagorean Triples of Gaussian Integers",
+      "identifier": "DOI:10.1080/0025570X.1986.11977231",
+      "url": "https://doi.org/10.1080/0025570X.1986.11977231",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "Identified through the full reference list of Somboonkulavudi–Harnchoowong (2012), which credits Cross with a method for generating all Gaussian-integer Pythagorean triples and the δ=1+i parity lemma. Publisher/metadata and citation verified; full article not retrieved in this pass. Do not attribute more detailed theorem statements without reading it."
+    },
+    {
+      "id": "SRC-KUBOTA-UFD-PPT-1972",
+      "author": "K. K. Kubota",
+      "title": "Pythagorean Triples in Unique Factorization Domains",
+      "identifier": "DOI:10.1080/00029890.1972.11993074",
+      "url": "https://doi.org/10.1080/00029890.1972.11993074",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_theorem_used_secondhand",
+      "notes": "American Mathematical Monthly 79 (1972), 503–505. Publisher metadata verified; full article not retrieved. The 2012 Somboonkulavudi–Harnchoowong paper states and applies Kubota's UFD parameterization, retaining the divisor-of-2 denominator conditions. Treat as foundational prior art; consult the original before importing any stronger formulation."
+    },
+    {
+      "id": "SRC-SEXAUER-GAUSSIAN-DOMAINS-1966",
+      "author": "N. E. Sexauer",
+      "title": "Pythagorean Triples over Gaussian Domains",
+      "identifier": "American Mathematical Monthly 73 (1966), 829–834",
+      "url": "https://www.jstor.org/stable/2314175",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "JSTOR issue table of contents verifies title, author, volume and pages. Cited by the 2012 Gaussian-triple paper as an earlier UFD/Gaussian-domain treatment. Full article not retrieved in this pass."
+    },
+    {
+      "id": "SRC-ECKERT-GROUP-PPT-1984",
+      "author": "Ernest J. Eckert",
+      "title": "The Group of Primitive Pythagorean Triangles",
+      "identifier": "DOI:10.1080/0025570X.1984.11977070",
+      "url": "https://doi.org/10.1080/0025570X.1984.11977070",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_lead_primary_text_not_retrieved",
+      "notes": "Mathematics Magazine 57 (1984), 22–27. Publisher metadata verified. The 2012 and 2023 Gaussian-triple papers cite Eckert's multiplication law (a,b,c)⊗(d,e,f)=(ad−be,ae+bd,cf) as the starting point for the primitive-triple group structure. Full article not retrieved in this pass."
+    },
+    {
+      "id": "SRC-BUSENHART-HALBEISEN-HUNGERBUEHLER-RIESEN-2021",
+      "author": "Chris Busenhart, Lorenz Halbeisen, Norbert Hungerbühler, and Oliver Riesen",
+      "title": "On primitive solutions of the Diophantine equation x^2+y^2=M",
+      "identifier": "DOI:10.1515/math-2021-0087",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/math-2021-0087/html",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. Open Mathematics 19(1) (2021), 863–868. Theorem 4 constructs a primitive solution for M=∏p_l^{k_l} by choosing for each split prime p_l=α_l\\bar α_l either α_l^{k_l} or its conjugate and multiplying in Z[i]. Proposition 5 proves there are exactly 2^{n−1} positive primitive unordered solutions when M has n distinct p≡1 mod 4 factors and v_2(M)≤1; otherwise none. This is an explicit prime-orientation/subset theorem directly applicable to the primitive hypotenuses of the six normalized integer triangles. The complementary subset/conjugation identifies the same unordered positive pair. Not a six-triangle shared-side theorem."
+    },
+    {
+      "id": "SRC-YEKUTIELI-PPT-UNIT-CIRCLE-2023",
+      "author": "Amnon Yekutieli",
+      "title": "Pythagorean Triples, Complex Numbers, Abelian Groups and Prime Numbers",
+      "identifier": "DOI:10.1080/00029890.2023.2176114",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00029890.2023.2176114",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Primary full-text HTML/PDF sections inspected 2026-12-10. American Mathematical Monthly 130(4) (2023), 321–334. Identifies normalized integer Pythagorean triples with rational points on the unit circle G(Q), whose group decomposes as four units times a free abelian group generated by one element for each rational prime p≡1 mod 4 (Theorem 17). Theorem 19 gives an explicit bijection for normalized triples with fixed hypotenuse c=∏p_i^{n_i}: fix the orientation sign at one prime and choose independent signs at the remaining k−1 primes; Corollary 20 gives exactly 2^{k−1} normalized triples, and no triple if any prime factor is 2 or 3 mod 4. The paper notes Corollary 20/Theorem 17 were known, while the explicit effective construction in Theorem 19 appears new. This is the closest exact integer-coordinate orientation result; it controls one triangle at a time, not the six-triangle cuboid gluing."
+    },
+    {
+      "id": "SRC-MURRU-ABRATE-BARBERO-CERRUTI-2017",
+      "author": "Nadir Murru, Marco Abrate, Stefano Barbero, and Umberto Cerruti",
+      "title": "Groups and monoids of Pythagorean triples connected to conics",
+      "identifier": "DOI:10.1515/math-2017-0111",
+      "url": "https://iris.unitn.it/retrieve/e3835196-d3d6-72ef-e053-3705fe0ad821/14%20-%20Groups%20and%20monoids%20of%20Pythagorean%20triples%20connected%20to%20conics%20%282017%29.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. Open Mathematics 15 (2017), 1323–1331. Studies matrix-induced commutative monoid operations on all integer Pythagorean triples; recovers the Eckert complex-multiplication operation and other operations, then parametrizes a family of induced operations by products on conics x^2+2βxy−(1−2γ)y^2=z. Theorem 5.4 gives a group of Pythagorean triples for the conic group, with an explicit inverse. Relevant as alternative group/parameter coordinates, but it does not classify Gaussian split-prime orientations or prove the six-triangle cuboid compatibility."
+    },
+    {
+      "id": "SRC-ECKERT-VESTERGAARD-INTEGRAL-TRIANGLES-1989",
+      "author": "Ernest J. Eckert and Preben Dahl Vestergaard",
+      "title": "Groups of Integral Triangles",
+      "identifier": "The Fibonacci Quarterly 27(5) (1989), 457–464",
+      "url": "https://www.fq.math.ca/Scanned/27-5/eckert.pdf",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary scan read 2026-12-10. Defines H_gamma for integral triangles with fixed angle, with group inverse (a,b,c) to (b,a,c); for gamma=pi/2 the group of primitive Pythagorean triangles is free abelian with prime-hypotenuse generators p congruent 1 mod 4. The ordered-leg swap is the group inverse, so labeled legs must retain the complementary orientation. Also gives explicit transformations from right-triangle parameterizations to rational-angle Heronian triangles; adjacent generalization, not itself a six-triangle cuboid result."
+    },
+    {
+      "id": "SRC-SOMBOONKULAVUDI-HARNCHOOWONG-QUADRATIC-2014",
+      "author": "C. Somboonkulavudi and A. Harnchoowong",
+      "title": "A Ring of Pythagorean Triples over Quadratic Fields",
+      "identifier": "Ukrainian Mathematical Journal 66(1) (2014), 135–143",
+      "url": "https://umj.imath.kiev.ua/index.php/umj/article/download/2117/1236/4913",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary text read 2026-12-10. For quadratic UFD rings, partitions Pythagorean triples by eta=gamma-beta, gives explicit parameterizations and constructs ring structures; treats ramified/split/inert behaviour of 2 and the prime delta above 2 when ramified. Relevant as a parity-at-2 generalization; does not add a direct integer cuboid obstruction."
+    },
+    {
+      "id": "SRC-SHARIPOV-ASYMPTOTIC-2015",
+      "author": "R. A. Sharipov",
+      "title": "Asymptotic approach to the perfect cuboid problem",
+      "identifier": "Ufa Mathematical Journal 7(3) (2015), 95–107; DOI:10.13108/2015-7-3-95",
+      "url": "https://www.mathnet.ru/eng/ufa292",
+      "type": "peer_reviewed_article",
+      "status": "conditional_search_reduction",
+      "notes": "Abstract and bibliographic record inspected 2026-12-10; detailed PDF not fully audited. Applies asymptotic methods to a high-degree characteristic equation under the second cuboid conjecture, narrowing integer parameter ranges to improve computation. Treat as conditional/search reduction, not unrestricted nonexistence.\n\nBibliographic record/abstract checked 2026-12-10; full text not fully audited. Applies asymptotic methods to a characteristic polynomial equation in the second-cuboid-conjecture branch, shrinking integer parameter ranges for more effective computation. It is a conditional search-domain reduction, not a global nonexistence theorem."
+    },
+    {
+      "id": "SRC-DRAGAN-2014",
+      "author": "Valeriu Dragan",
+      "title": "Notes on a Particular Class of Perfect Cuboids",
+      "identifier": "WSEAS Transactions on Mathematics 13 (2014), 811–819",
+      "url": "https://wseas.com/journals/articles.php?id=4926",
+      "type": "restricted_class_article",
+      "status": "abstract_only_low_confidence",
+      "notes": "Abstract/metadata inspected 2026-12-10 only. Treats the class with exactly two even edges via Euclid parametrizations; parameter pairs are not assumed coprime, so face triangles need not be primitive. Abstract says computer algebra and independent numerical comparisons were used and further generalization is needed. No theorem-level conclusion imported."
+    },
+    {
+      "id": "SRC-KOREC-SMALL-84",
+      "author": "Ivan Korec",
+      "title": "Nonexistence of a Small Perfect Rational Cuboid. II",
+      "identifier": "Acta Mathematica Universitatis Comenianae 44/45 (1984), 39–48; MR 0775004",
+      "url": "https://dml.cz/handle/10338.dmlcz/132903?show=full",
+      "type": "peer_reviewed_article",
+      "status": "secondary_review_formula_error_caveat_primary_text_unavailable",
+      "notes": "Original full text not obtained in the 2026-12-10 review. Van Luijk's full 2000 thesis gives a detailed secondary account: sequel reportedly extends the least-edge exclusion to x≤10^6 using Korec's 1983 auxiliary a,b,c parameterization, enumerating possible c,b and testing whether the computed a is an integer divisor of x. The thesis explicitly identifies an error in the 1984 formula expressing a in terms of x,b,c and says it is impossible to verify whether the same error entered the program. Treat the million-edge bound as a published claimed computation with unresolved program impact, not as an independently verified certificate."
+    },
+    {
+      "id": "SRC-RAMSDEN-SHARIPOV-INVERSE",
+      "author": "John Ramsden; Ruslan Sharipov",
+      "title": "Inverse problems associated with perfect cuboids",
+      "identifier": "arXiv:1207.6764 (2012)",
+      "url": "https://arxiv.org/abs/1207.6764",
+      "type": "preprint",
+      "status": "full_text_read_s3_factor_equations_inverse_reconstruction",
+      "notes": "Full primary PDF read 2026-12-10. Presents eight S3-invariant multisymmetric factor equations for the perfect-cuboid system and proves a positive-coordinate converse: positive integer/rational solutions of the factor system recover solutions of the original cuboid equations. Transforms factor equations to E-form and formulates polynomial inverse problems. Prior art for symmetry-based factor systems and inverse reconstruction, not physical gcd-atom support or atom-to-Kummer allocation."
+    },
+    {
+      "id": "SRC-SHARIPOV-SECOND-CUBOID",
+      "author": "Ruslan Sharipov",
+      "title": "A note on the second cuboid conjecture. Part I",
+      "identifier": "arXiv:1201.1229 (2012)",
+      "url": "https://arxiv.org/abs/1201.1229",
+      "type": "preprint",
+      "status": "full_text_read_conditional_polynomial_conjecture",
+      "notes": "Full PDF read 2026-12-10. Studies a degree-10 polynomial Q_pq(t), even in t and with an inversion symmetry interchanging p,q and t↦p²q²/t. The second cuboid conjecture asserts irreducibility for coprime p≠q; the paper derives structural restrictions on hypothetical integer roots and proves selected parameter cases. The universal irreducibility conjecture remains conjectural; finite/selected cases are not global nonexistence."
+    },
+    {
+      "id": "SRC-SHARIPOV-THIRD-CUBOID",
+      "author": "Ruslan Sharipov",
+      "title": "A note on the third cuboid conjecture. Part I",
+      "identifier": "arXiv:1203.2567 (2012)",
+      "url": "https://arxiv.org/abs/1203.2567",
+      "type": "preprint",
+      "status": "bibliographic_abstract_review",
+      "notes": "Found in the keyword sweep. Studies the third (degree-12) cuboid polynomial conjecture and structural theorem for its solutions. Full text not audited in this pass; cross-reference with Sharipov's degree-12 auxiliary-parameter equation and irreducibility programme. Do not treat the conjecture as a theorem."
+    },
+    {
+      "id": "SRC-SHARIPOV-SYMMETRY-2021",
+      "author": "R. A. Sharipov",
+      "title": "Symmetry-Based Approach to the Problem of a Perfect Cuboid",
+      "identifier": "Journal of Mathematical Sciences 252(2) (2021), 266–282; DOI:10.1007/s10958-020-05159-4",
+      "url": "https://doi.org/10.1007/s10958-020-05159-4",
+      "type": "peer_reviewed_survey_article",
+      "status": "abstract_and_bibliographic_record_checked",
+      "notes": "Survey of Sharipov's and J. Ramsden's use of the natural S3 symmetry of edge/face-diagonal coordinate pairs to reduce and analyze perfect-cuboid Diophantine equations. Prior-art pointer for S3 symmetry, factor equations and parameter reductions; not a distinct new theorem in this review."
+    },
+    {
+      "id": "SRC-BREBNER-K-RATIONAL-2018",
+      "author": "Andrew Bremner",
+      "title": "On perfect K-rational cuboids",
+      "identifier": "Bulletin of the Australian Mathematical Society 97(1) (2018), 26–32; DOI:10.1017/S0004972717000697",
+      "url": "https://doi.org/10.1017/S0004972717000697",
+      "type": "peer_reviewed_article",
+      "status": "full_text_read",
+      "notes": "Full primary PDF read 2026-12-10. Proves that for every number-field degree n≥2 there exists a number field K of degree n containing a perfect K-rational cuboid; infinitely many cubic fields occur. Uses Saunderson's rational Euler-brick parametrization for even degree, a genus-3 hyperelliptic curve for the associated square condition, and genus-5 curve/divisor/Riemann–Roch constructions for odd degrees. This concerns cuboids over number fields, not rational/integer perfect cuboids; the genus-5 curve here is distinct from Cipollini's fibre curve and Peschmann's torsion cover."
+    },
+    {
+      "id": "SRC-AMRAL-OVERVIEW-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "The perfect cuboid at measured strength: a research programme of machine-assisted search and reduction, recomputed",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-08)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/overview/",
+      "type": "self_hosted_preprint_research_audit",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Overview of a 123-file programme and its internal recomputation. Explicitly identifies ChatGPT models as contributors to the original programme and Claude models as contributors to recomputation; describes 22 runs, planted-fault drills and two exhaustive searches. States no perfect cuboid with g≤10^12 or odd edge≤10^9, Korec's g≠p^e,pq results, 22 open p²q orbits, and a fixed 448:1073 slice result. The overview itself says it does not resolve existence/nonexistence and lists work not recomputed. Self-hosted version-0.1 with internal/lab verification, not external peer review; provisional literature only."
+    },
+    {
+      "id": "SRC-AMRAL-DIAGONAL-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of p²q",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-08)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/body-diagonal-factorization/",
+      "type": "self_hosted_preprint_research_audit",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Read overview and full Markdown preprint 2026-12-10. Re-derives Korec's exclusions g=p^e and g=pq and extends common-hypotenuse/Gaussian-prime representation analysis to g=p²q. Seven even-leg states, 105 relations, 57 conjugation orbits under q's Gaussian-prime conjugation; claims 35 orbits closed (15 elementary, 20 by a 2-adic valuation gate), 22 open. Reports scan p,q≤20,000, corrects one omitted near-hit and three one-conjugate-only arguments in the source programme. Explicitly states the 22 open orbits are unmeasured and no p²q impossibility theorem is proved. Important provisional prior art for Gaussian orientation and 2-adic gates, but no physical gcd-atom/E1 dictionary."
+    },
+    {
+      "id": "SRC-AMRAL-SEARCH-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "No perfect cuboid with body diagonal below 10^12: a Gaussian common-hypotenuse search, the bounded searches it contains, and the cost of going further",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026-11-02)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/",
+      "type": "self_hosted_preprint_computational",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Reports exhaustive search excluding g≤10^12 and odd edge≤10^9, Gaussian prime construction of legs, parity gates and a measured search cost. Its own abstract and scope say these are inside Matson's published odd-edge bound 2.5×10^13, so this is claimed independent recomputation, not a stronger lower bound. Internal AI-assisted research/recomputation; not externally peer-reviewed."
+    },
+    {
+      "id": "SRC-AMRAL-FIXED-SLICE-2026",
+      "author": "Aletheia; Neo.K; Xuán Héng (AMRAL research line)",
+      "title": "No perfect cuboid has an edge and a space diagonal in the ratio 448:1073",
+      "identifier": "AMRAL self-hosted preprint v0.1 (2026)",
+      "url": "https://amral.evemisslab.com/en/perfect-cuboid/papers/fixed-slice/",
+      "type": "self_hosted_preprint_computational_diophantine",
+      "status": "read_provisional_not_peer_reviewed",
+      "notes": "Claims exclusion of the single edge/body-diagonal ratio 448:1073 by mapping the slice to a genus-2 curve, Mordell–Weil sieve and quadratic Chabauty at 11. Explicitly limits scope to that fixed slice and says the methods are established, not new. Overview reports errors in the earlier programme's quadratic-Chabauty series and a recomputation that corrected them; the fixed-slice paper says it has not been reviewed outside the lab. Treat as a provisional narrow claim pending external replication; it says nothing about other ratios or global nonexistence."
+    },
+    {
+      "id": "SRC-LAGRANGE-NSQUARES",
+      "author": "Jean Lagrange",
+      "title": "Sets of n Squares of Which Any n−1 Have Their Sum Square",
+      "identifier": "Mathematics of Computation 41(164) (1983), 675–681; DOI:10.2307/2007702",
+      "url": "https://doi.org/10.2307/2007702",
+      "type": "peer_reviewed_article",
+      "status": "adjacent_general_square_sum_construction",
+      "notes": "Full primary PDF inspected 2026-12-10. Gives systematic constructive methods and tables for positive integer solutions where n squares have the property that every n−1 sum is a square, for n≤8. The n=3 setting includes Euler-brick-type pairwise square sums, but does not impose the additional body-diagonal square condition of a perfect cuboid. Treat as adjacent general square-sum construction, not a perfect-cuboid obstruction."
+    },
+    {
+      "id": "SRC-HAST-2COVER-2022",
+      "author": "Daniel R. Hast",
+      "title": "Explicit Two-Cover Descent for Genus 2 Curves",
+      "identifier": "Research in Number Theory 8 (2022), no. 67; DOI:10.1007/s40993-022-00375-0; arXiv:2009.10313v4",
+      "url": "https://doi.org/10.1007/s40993-022-00375-0",
+      "type": "peer_reviewed_article",
+      "status": "primary_text_read",
+      "notes": "Full primary PDF read 2026-12-10 through the twisted Kummer construction, genus-five quotient, divisor pullback, genus-one map, Jacobian isogeny, and computational results. For a genus-two sextic with a rational Weierstrass point, constructs genus-five curves Z_delta as hyperplane sections of twisted desingularized Kummer surfaces, arising from quotients of 16-covers. Theorem 4.4 proves Jac(Z_delta) is isogenous to a restriction of scalars of a genus-one Jacobian over the degree-five etale algebra. Remark 4.2 gives explicit divisor pullbacks of Weierstrass divisors as div(ev_beta^2/phi_z). Elliptic Chabauty applies when the genus-one rank over the degree-five field is below its degree. Dataset success is 1,045/7,692; computational conclusions depend on GRH for MW computations in general and the paper notes p-adic precision caveats. This is a method source, not a cuboid result. Its genus-five curves are distinct from Cipollini's master-fibre curve and Stoll-Testa's X(8) curve; no map to the repository's physical atom or Kummer coordinates is established. Published peer-reviewed version confirmed on the author's research page; the full arXiv v4 primary text was the version read."
+    },
+    {
+      "id": "SRC-FTVL-2COVER-2012",
+      "author": "E. Victor Flynn, Damiano Testa, and Ronald van Luijk",
+      "title": "Two-coverings of Jacobians of curves of genus 2",
+      "identifier": "Proceedings of the London Mathematical Society 104(2) (2012), 387–429; DOI:10.1112/plms/pdr012",
+      "url": "https://doi.org/10.1112/plms/pdr012",
+      "type": "peer_reviewed_article",
+      "status": "bibliographic_abstract_and_citation_checked",
+      "notes": "Abstract and bibliographic record checked; not read in full in this pass. Establishes explicit projective models for broad classes of two-coverings of genus-two Jacobians as intersections of 72 quadrics in P^15, including the Selmer group over global fields, and gives explicit Jacobian/Kummer surface models and a map from the quartic Kummer to its desingularization. This is foundational prior art underlying Hast's explicit genus-five two-cover descent; distinguish it from the cuboid master-fibre genus-five curve."
+    }
+  ]
+}

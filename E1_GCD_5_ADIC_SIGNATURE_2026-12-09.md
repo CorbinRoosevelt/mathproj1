@@ -1,0 +1,172 @@
+# The 5-adic signature of the three E1 normalization gcds
+
+**Status:** exact global necessary condition for every primitive Euler brick; master-tuple corollary proved; finite census regression passed. The edge/face placement of 5 is known from earlier work. The new synthesis is the resulting restriction on the *three E1 normalization gcds*. It does not prove nonexistence.
+
+## 1. Six gcd atoms and the 5-divisible atom
+
+Use the notation of the cross-gcd trident. Let \(A\) be the unique odd edge, \(B,C\) the even edges, and \(E,F,G\) the three face diagonals. Set
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),
+\]
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+The six atoms are pairwise coprime.
+
+For every primitive Euler brick, **exactly one of these six atoms is divisible by 5**.
+
+Existence has a short proof. If none of \(A,B,C\) were divisible by 5, their squared residues would each be \(1\) or \(4\) modulo 5. Since every pairwise sum is a square, each pair would have to consist of one \(1\) and one \(4\), because \(1+1=2\) and \(4+4=3\) are nonsquares modulo 5. Three residues cannot be pairwise opposite, a contradiction. Thus some edge is divisible by 5.
+
+- If two edges are divisible by 5, they are the only two (primitivity), and their common face diagonal is divisible by 5. Thus one of \(u,v,e\) is divisible by 5.
+- If exactly one edge is divisible by 5, say \(A\), then \(B,C\) are 5-units. Since \(G^2=B^2+C^2\) is a square, the only possible sum of their nonzero square residues that is itself a square is \(1+4=0\pmod5\). Hence \(5\mid G\), so \(5\mid q_A\). The other edge orientations are symmetric.
+
+The six atoms are pairwise coprime, so at most one can contain 5. This proves uniqueness. This argument is valid already for primitive Euler bricks; it does not require the space diagonal to be integral.
+
+## 2. Pullback to the master tuple
+
+Write the three E1 normalization gcds as
+\[
+h_A=gq_A,\qquad h_B=gq_B,\qquad h_C=gq_C,
+\]
+where \(g=\gcd(U_1,U_2)\). The master-tuple/trident identities already proved in the repository give
+\[
+q_A\mid g,\qquad \gcd(g,q_B)=\gcd(g,q_C)=1.
+\]
+Let
+\[
+r=v_5(g),\quad a=v_5(q_A),\quad b=v_5(q_B),\quad c=v_5(q_C).
+\]
+The unique-5-atom theorem now gives a complete case split.
+
+| Unique atom containing 5 | \((v_5(h_A),v_5(h_B),v_5(h_C))\) | Support |
+|---|---:|---|
+| \(q_A\) | \((r+a,r,r)\), \(a\ge1,\ r\ge a\) | all three |
+| \(q_B\) | \((0,b,0)\), \(b\ge1\) | \(h_B\) only |
+| \(q_C\) | \((0,0,c)\), \(c\ge1\) | \(h_C\) only |
+| one of \(u,v,e\) | \((r,r,r)\), \(r\ge0\) | none if \(r=0\), all three if \(r>0\) |
+
+Therefore the only possible 5-adic support patterns of the three E1 normalization gcds are
+\[
+\boxed{000,\quad 010,\quad 001,\quad 111.}
+\]
+In particular:
+- exactly two of \(h_A,h_B,h_C\) can never be divisible by 5;
+- \(h_A\) can never be the only one divisible by 5;
+- if only one normalization gcd is divisible by 5, it must be \(h_B\) or \(h_C\);
+- if all three are divisible by 5, either their valuations are equal (the 5 is in \(u,v\), or \(e\)), or \(h_A\) has strictly larger valuation than the equal pair \(h_B,h_C\) (the 5 is in \(q_A\)).
+
+This is a global restriction on the E1 normalization data for every primitive Euler brick, hence for every hypothetical primitive perfect cuboid. It is stronger than simply saying that some edge is divisible by 5: it specifies the only four possible 5-adic signatures of the three pairwise E1 gcds.
+
+## 3. Connection with Plick's \(5^4\) theorem
+
+For a perfect cuboid, Plick proves that one of the seven segment lengths is divisible by 25 and, among the other six, either another is divisible by 25 or two are divisible by 5. In particular \(5^4\) divides the product of all seven lengths.
+
+The unique atom above identifies the associated 5-divisible Pythagorean triple:
+\[
+\begin{array}{c|c}
+\text{atom}&\text{exactly the three segment lengths divisible by }5\\
+\hline
+u&(A,C,F)\\
+v&(A,B,E)\\
+e&(B,C,G)\\
+q_A&(A,G,D)\\
+q_B&(B,F,D)\\
+q_C&(C,E,D)
+\end{array}
+\]
+Here \(D\) is the space diagonal. The other four segment lengths are 5-units. Thus Plick's theorem localizes its \(5^4\) divisibility entirely to the unique triple selected by the 5-divisible atom: that triple has total 5-adic valuation at least four, and one of its three members is divisible by 25.
+
+The localization of 5 to one of these six triples is already present in the two-case argument of AMRAL's B46 five-adic bridge and is closely related to the known Euler-brick theorem that some edge is divisible by 5. I do **not** claim that part as new. The new synthesis here is the pullback through \(h_i=gq_i\), yielding the four allowed E1 normalization signatures.
+
+## 4. Exact census regression
+
+The repository's enumerator exhausts every primitive Euler brick with odd edge \(A\le100{,}000\); the even edges are unbounded because all Pythagorean triples on the fixed odd leg are generated by divisor enumeration. The census contains 120 primitive Euler bricks.
+
+An independent Python reproduction of the enumerator and the added 5-adic assertions found:
+- exactly one of \(u,v,e,q_A,q_B,q_C\) is divisible by 5 in all 120 bricks;
+- unique-atom counts: \(u:32,\ v:28,\ e:15,\ q_A:14,\ q_B:17,\ q_C:14\);
+- E1 gcd support counts: \(000:53,\ 111:36,\ 010:17,\ 001:14\);
+- no forbidden support pattern occurred.
+
+The full valuation signatures and their counts were
+\[
+\begin{array}{c|r}
+(v_5(h_A),v_5(h_B),v_5(h_C))&\text{count}\\
+\hline
+(0,0,0)&53\\
+(1,1,1)&22\\
+(0,1,0)&17\\
+(0,0,1)&13\\
+(2,1,1)&11\\
+(3,2,2)&2\\
+(0,0,2)&1\\
+(4,2,2)&1
+\end{array}
+\]
+This finite census is a regression check, not the proof; the proof is the exact six-atom and master-tuple case split above. The script now asserts the unique-5-atom property and all four allowed E1 signatures.
+
+## 5. Literature and novelty audit
+
+- Roberts' elementary congruence work and yachi's formalized Euler-brick theorem establish the known fact that every Euler brick has an edge divisible by 5.
+- Plick, *A New Constraint on Perfect Cuboids*, INTEGERS 17 (2017), A3, proves the \(5^4\) product constraint by a modulo-125 argument.
+- AMRAL's B46 five-adic bridge presents the same exhaustive two-case selection of a 5-divisible Pythagorean triple; its package labels the Lean portion uncompiled and does not claim a completed proof.
+- Peschmann's master-tuple work supplies the parameterization; the E1 normalization gcd identities and six-atom trident are already in this repository.
+
+I searched the inspected Peschmann, yachi, Plick, and AMRAL material for the resulting four-pattern theorem on \((h_A,h_B,h_C)\), and did not find it stated there. This is a **provisional novelty assessment**, not a priority claim: the component results are known, and the new statement is their exact synthesis in the master-tuple E1 gcd coordinates.
+
+## 6. Consequence for the next search
+
+The 5-adic part of an E1 search should not treat the three normalization gcds independently. It can discard any candidate normalization with support pattern \(100,110,101,\) or \(011\). In the all-three case it should further distinguish equal valuations from the strict \(h_A>h_B=h_C\) case. The next step is to propagate these signatures into the four signed gcd factors and the remaining \(p^2q\) diagonal orbits, rather than running another unstructured modulo-125 census.
+
+
+## Cross-program links (second-generation)
+
+Cross-program links: ATOM_VISIBILITY_MATRIX_2026-12-09.md shows the residual class [e q_B q_C] splits the equal 5-adic signature by distinguishing e from u,v; MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md supplies the h_i=gq_i and g_0=delta c factorizations; AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md is a possible orbit-label application, but no map to its seven states is established.
+
+
+## Graph-theoretic crosslink
+
+See [K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md](K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md): the six gcd atoms are the edges of (K_4). This note's incidence/character/selector data can be read as cycle-space, cut-space, star-at-(A), or residual-triangle data as specified there. The graph interpretation is support-level and does not upgrade this note's result into a global cuboid obstruction.
+
+
+## Minimal-decoder crosslink (M-22)
+
+The unique-5-atom theorem makes the six-atom parity vector one-hot at p=5. The M-22 minimal decoder therefore identifies the unique atom containing 5 from the six observations (physical A,B,C parities; product-only u,v; opposite-edge class u q_B). The E1 normalization signature is a second local encoding of this same prime. The map from the identified atom to a Kummer-T half-angle index is still open. See MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md.
+
+
+## Diagonal-atom/index completion (M-25, 2026-12-10)
+
+For odd \(p\mid N\) in the all-odd rank-two Kummer-\(T\) branch, a prime in \(q_A=(A,D)\), \(q_B=(B,D)\), or \(q_C=(C,D)\) forces respectively \(t_1,t_2,t_3\) to be nonunit: the relevant product-difference identity has valuation \(2(v_p(L)+v_p(D))\), and oddness of \(p\) makes one sum/difference factor a unit and the other have that full valuation. A prime supported only on \(D\) would force all three \(t_i\) nonunit and is therefore impossible by K-02. Combined with M-23 and M-24, this completes the unique T-index classification for all six atom types and singleton \(A,B,C\) supports. The sign of the selected valuation still depends on which sum/difference factor carries \(p\). See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md (M-25).
+
+
+## Edge-supported prime partition (M-25)
+
+Let \(N_i\) be the product of odd primes \(p\mid N\) for which \(t_i\) is the unique nonunit. The completed support-to-index theorem gives
+\[
+N_{\rm odd}=N_1N_2N_3,\qquad \gcd(N_i,N_j)=1,\qquad
+N_1\mid A,\quad N_2\mid B,\quad N_3\mid C.
+\]
+The F2 decoder identifies the six-atom support; M-24 uses the valuation leader on \(u,v,e\), and M-25 fixes the diagonal atoms \(q_A,q_B,q_C\) and excludes D-only support. The parity matrix itself does not encode the valuation leader. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## M-28 5-adic crosslink
+
+If `5|N` and the all-odd rank-two T branch applies, M-25 first identifies the unique T-index from the unique 5-divisible physical atom. M-28 then gives the local parity vector of the six genus-five half-point sums in that atom stratum. The `v,e,q_A,q_B,q_C` cases may carry one parity bit determined by the minimum endpoint valuation; the `u` case has all six sum valuations even. The singleton-B case retains the exceptional `E+G` bit. This does not yet contradict the E1 normalization signature.
+
+## M-34: five-adic fingerprint composition
+For a hypothetical `5|N` in the all-odd rank-two Kummer-T branch, M-14's unique physical 5-atom can be read through the unified table: it determines the unique torsion index and exact magnitude, and it determines a possible second-K4 sum edge and its two quotient faces (the bit may vanish). This places the E1 5-adic support signature, physical atom, torsion weight, and genus-five quotient-face support in one local record. No incompatibility has yet been proved; see `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` (M-34).
+
+
+
+## M-36 coupled 5-adic sign test
+The sign is not selected even after imposing all four coupled Pythagorean square equations in the q_A stratum at p=5. The local example A=25,B=1,C=32 has E²=626,F²=1649,G²=1025,D²=1650, all square in Q_5; the two E-root branches reverse rho_1 and v_5(t_1)=±3 while t_2,t_3 remain units. See `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` (M-36). This does not establish a global integer lift.
+
+
+## M-38 signed-channel refinement
+
+The q_A signature (v_5(h_A),v_5(h_B),v_5(h_C))=(2,1,1) does not determine rho_1. M-38 exhibits two positive Master-Hits with this exact valuation signature, one with 5 in d_{++} and rho_1=+1, the other with 5 in d_{+-} and rho_1=−1; both have explicit exponent-one blockers outside the 29 canonical expressions. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md`.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.

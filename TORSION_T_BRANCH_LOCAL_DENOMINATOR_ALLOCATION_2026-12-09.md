@@ -178,7 +178,7 @@ a_ja_k\equiv-b_jb_k\pmod p,
 \]
 so \(p\mid S_i\).
 
-For \(p=2\), the unique nonzero valuation again leaves \(t_j,t_k\) odd 2-adic units. Compatibility modulo 2 gives \(t_jt_k\equiv1\pmod2\), so \(2\mid D_i\).
+For \(p=2\), the unique nonzero valuation again leaves \(t_j,t_k\) odd 2-adic units. Thus their reduced numerators and denominators are all odd, so \(D_i=b_jb_k-a_ja_k\) is even and \(2\mid D_i\). This argument works whether the nonzero valuation is positive or negative.
 
 Thus every prime dividing \(N_{\mathrm{ns}}\) divides at least one of the six integers \(D_i,S_i\). Since \(N\) is squarefree, these distinct primes together divide their product, proving the divisibility. Finally,
 \[
@@ -254,3 +254,8 @@ Korec's 1992 Lemma 3.5(i) gives related pairwise-coprimality restrictions in a d
 The result is compatible with the known open status of the perfect-cuboid problem.
 
 
+
+
+## Later all-prime T-branch refinement (M-25)
+
+The older nonsquare-\(-1\) denominator allocation is a weaker precursor to K-02. For the all-odd rank-two T branch, the full exact-one theorem applies to every prime of \(N\). M-25 then excludes the D-only physical support and assigns the q-atoms to their matching T-indices. See DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md. The older local theorem remains valid in its stated scope but should not be mistaken for the strongest current allocation result.

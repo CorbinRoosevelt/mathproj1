@@ -1,1 +1,10 @@
+# Lean build output
 /.lake
+
+# Python cache and crash artifacts from the legacy cuboid package
+__pycache__/
+*.pyc
+cysignals_crash_logs/
+
+# Generated research outputs (retain source inputs and committed certificates)
+results/*.jsonl

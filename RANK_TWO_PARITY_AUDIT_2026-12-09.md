@@ -1,3 +1,41 @@
+> **CORRECTION — 2026-12-09: the coordinate conversion in this file is wrong.**
+>
+> Sections 1, 3, and 6–8 below use (x_i=-Nt_i). That is not the Paulsen–West/Asiryan map to the Weierstrass model (E_N:y^2=X^3-N^2X). The actual abscissa is
+> [
+> X_i=N\frac{1+t_i}{1-t_i}>N,qquad 0<t_i<1.
+> ]
+> Consequently the sign filter in §3 is reversed, and the displayed (t_i)-squareclass translations and their downstream conclusions in §§3, 6, 7, and 8 are **not valid**. The abstract lattice statement in §2 and the exact divisibility observation in §9 remain valid, but their Kummer consequences must be recomputed. Do not cite the old branch classifications or quartic reduction as established.
+>
+> For the correct map, the Kummer coordinates (kappa(P_i)=(X_i,X_i-N,X_i+N)) are
+> [
+> kappa(P_i)=igl([N(1-t_i^2)],[2Nt_i(1-t_i)],[2N(1-t_i)]igr)
+> ]
+> in ((\mathbb Q^*/\mathbb Q^{*2})^3). All three entries are positive squareclasses. Thus in any primitive rank-two relation (sum r_iP_i=T_0), with odd-index set (I), the first coordinate forces (T_0in{O,(N,0)}), **regardless of whether (|I|) is one, two, or three**. The old assignment of one-/three-odd patterns to ((0,0)) or ((-N,0)), and of two-odd patterns to (O) or ((N,0)), is the opposite of the correct sign conclusion.
+>
+> More explicitly, writing (k=|I|), the corrected necessary conditions are:
+> - If (T_0=O), then each of
+> [
+> N^k\prod_{i\in I}(1-t_i^2),quad
+> (2N)^k\prod_{i\in I}t_i(1-t_i),quad
+> (2N)^k\prod_{i\in I}(1-t_i)
+> ]
+> is a rational square.
+> - If (T_0=(N,0)), their squareclasses are respectively ([N]), ([2]), and ([2N]).
+>
+> Multiplying the last two coordinates gives the additional compact consequence
+> [
+> \left[\prod_{i\in I}t_i\right]=
+> \begin{cases}
+> 1,&T_0=O,\\
+> [N],&T_0=(N,0).
+> \end{cases}
+> ]
+> These are necessary conditions only; no parity branch is thereby excluded. The conversion follows directly from (X=N(1+t)/(1-t)) and the standard Kummer map. See Asiryan, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, arXiv:2609.38650, §2, equations (10), (13)–(15): https://arxiv.org/abs/2609.38650.
+>
+> **Research status after correction:** the earlier pair-(O) quartic conclusion (1-t_i^2\in\mathbb Q^{*2}), (t_i/N\in\mathbb Q^{*2}) has not been established by this audit and must be withdrawn. A fresh derivation of all parity branches is required. This correction is an error repair, not a proof of nonexistence or a new obstruction.
+>
+> ---
+>
 # Rank-two Kummer parity audit — 2026-12-09
 
 ## Scope
@@ -242,3 +280,121 @@ so the product of the two left-hand expressions is
 which is square by (2D_1D_2D_3=g^2(af+be+cd)^2). Thus the all-odd case imposes one independent squareclass condition, not two.
 
 This edge-coordinate form may be easier to compare with the Gaussian/Beauville gcd-product restrictions in `BeauvilleCharacters.lean` and `QuarterCharacters.lean`. No implication from these conditions to a contradiction has been established.
+
+
+## 8. A sharper reduction of the two-odd, torsion-O branch
+
+There is a useful extra consequence in the pair-(O) case once one uses that all three points lie on the **same** curve \(D_N\). Fix the two odd-coefficient positions, say 1 and 2. The Kummer relation with torsion sum \(O\) gives
+\[
+[t_1t_2]=1,\qquad
+[(1+t_1)(1+t_2)]=1,\qquad
+[(1-t_1)(1-t_2)]=1
+\]
+in \(\mathbb Q^*/\mathbb Q^{*2}\). Write \(X_i=1-t_i^2\). Multiplying the last two conditions gives
+\[
+[X_1X_2]=1.
+\]
+On the other hand, because both points lie on \(D_N:N\eta_i^2=t_i(1-t_i^2)\),
+\[
+[t_iX_i]=[N]\quad(i=1,2).
+\]
+Dividing these two identities gives \([t_1/t_2][X_1/X_2]=1\). Since \([t_1t_2]=1\), the squareclass \([t_1/t_2]\) is also trivial, so
+\[
+[X_1/X_2]=1.
+\]
+Together, \([X_1X_2]=[X_1/X_2]=1\) imply
+\[
+\boxed{1-t_1^2\in\mathbb Q^{*2},\qquad
+1-t_2^2\in\mathbb Q^{*2}.}
+\]
+Substituting back into the common-curve equations then gives
+\[
+\boxed{t_1/N\in\mathbb Q^{*2},\qquad
+t_2/N\in\mathbb Q^{*2}.}
+\]
+Thus there are nonzero rationals \(u_1,u_2,v_1,v_2\) with
+\[
+t_i=Nu_i^2,\qquad v_i^2=1-N^2u_i^4
+\quad(i=1,2).
+\]
+
+In particular, each of the two selected points gives a rational point on the quartic
+\[
+C_N:\quad v^2=1-N^2u^4.
+\]
+For \(u\ne0\), the explicit map
+\[
+X=\frac{2(1+v)}{u^2},\qquad
+Y=\frac{4(1+v)}{u^3}
+\]
+sends \(C_N\) to
+\[
+E_N^+:\quad Y^2=X^3+4N^2X.
+\]
+Indeed, substituting \(v^2=1-N^2u^4\) gives \(Y^2=X^3+4N^2X\) identically. The point has \(X>0\) because \(0<t_i<1\) allows the positive choice \(v_i=\sqrt{1-t_i^2}>0\).
+
+This is a stronger necessary condition than the pair-(O) Kummer equations as previously listed: the same-curve condition forces each selected coordinate separately onto the quartic \(C_N\), rather than merely imposing products of squareclasses. It is not a contradiction. The quartic is a genus-one curve with its own rational-point problem, and the two points must still satisfy the original compatibility equation with the third point. No rank or torsion claim about \(E_N^+\) is made here.
+
+### Research value and limitations
+
+This reduction gives a concrete secondary elliptic curve attached to the pair-(O) parity branch. It suggests a targeted test: determine whether the two points on \(C_N\) can coexist with
+\[
+t_3=\frac{1-t_1t_2}{t_1+t_2}
+\]
+and the requirement that \(t_3(1-t_3^2)/N\) is a rational square. That combined condition is the actual remaining obstruction; merely proving that \(C_N\) has no rational points for some values of \(N\) would only eliminate those parameters.
+
+The pair-(T) branch does not yield the same individual-square conclusion by this argument. Its class equations instead give
+\[
+[t_1t_2]=[N],\qquad
+[(1-t_1^2)(1-t_2^2)]=[N],
+\]
+which are compatible with the two individual factors having nontrivial, different squareclasses. Keep the O and T branches separate.
+
+
+### 8.1 Novelty and strength audit of the quartic reformulation
+
+The quartic \(v^2=1-N^2u^4\) is not a new elliptic curve construction. Its birational model \(Y^2=X^3+4N^2X\) is the standard 2-isogenous curve associated with the congruent-number curve \(E_N:Y^2=X^3-N^2X\). Thus the existence of an individual nontrivial point on this quartic is not, by itself, a new obstruction under the hypothetical cuboid assumption: Asiryan's rank theorem already gives positive rank on \(E_N\), and isogenous curves have the same rank.
+
+The potentially meaningful content is not the existence of either quartic point separately. It is the *paired condition*: the two points arising from \(t_1,t_2\) have the same full Kummer class, and their parameters must also satisfy
+\[
+t_1t_2+t_3(t_1+t_2)=1
+\]
+with \(t_3\) lying on the same \(D_N\). The common squareclass of \(1+t_i\) (equivalently \(1-t_i\)) is the remaining information in the pair-O condition. A future argument must exploit this coupling; merely computing the rank of \(Y^2=X^3+4N^2X\) or finding its rational points would not address it.
+
+Accordingly, §8 should be regarded as an algebraic normalization of one parity branch, not a claimed new obstruction. If the paired quartic points do not lead to a descent or a contradiction after imposing the third point, this branch should be deprioritized.
+
+
+## 9. Exact Mordell–Weil relation versus its Kummer shadow
+
+A useful correction to a tempting shorthand: a two-odd parity pattern does **not** give an exact relation of the form
+\[
+Q_1+Q_2+2kQ_3=O.
+\]
+The primitive rank-two relation has arbitrary odd coefficients in the selected positions. For the pair-(O) pattern it is
+\[
+r_1Q_1+r_2Q_2+2kQ_3=O,
+\qquad r_1,r_2\text{ odd},
+\]
+after relabelling. Write \(r_1=2a+1\) and \(r_2=2b+1\). Then the exact relation gives
+\[
+Q_1+Q_2=-2(aQ_1+bQ_2+kQ_3).
+\]
+Thus \(Q_1+Q_2\in 2H\), where \(H=\langle Q_1,Q_2,Q_3\rangle\). It does **not** say that the half is a multiple of \(Q_3\).
+
+More generally, if \(S\subseteq\{1,2,3\}\) is the set of odd coefficients in a primitive relation
+\[
+\sum_i r_iQ_i=T_0,\qquad T_0\in E_N[2],
+\]
+then writing \(r_i=2a_i+1\) for \(i\in S\) and \(r_i=2a_i\) otherwise gives the exact lattice statement
+\[
+\boxed{\sum_{i\in S}Q_i-T_0\in 2H.}
+\]
+The Kummer calculation only records the weaker ambient-group condition that this element lies in \(2E_N(\mathbb Q)\). The rank-two relation upgrades it to divisibility inside the generated subgroup.
+
+### Novelty audit and decision
+
+This is a correct integral-lattice refinement, but not yet a new arithmetic obstruction: it is an immediate rewriting of the primitive relation and supplies no bound on the odd coefficients \(r_i\), no height inequality, and no contradiction with the positive configuration. The pair-(O) quartic in §8 does not identify the half as a multiple of the third point. Any attempt to use elliptic divisibility sequences must retain the arbitrary odd coefficients; importing a rank-one primitive-divisor argument without a new uniform estimate would simply revisit Asiryan's already-established rank-one result.
+
+The targeted literature search found Asiryan's rank theorem (arXiv:2610.10643), whose division-polynomial/primitive-divisor argument excludes generated rank one, and the fixed-\(N\) compatibility-surface/Mordell–Lang theorem (arXiv:2609.38650), which proves finiteness but not emptiness. It did not locate a published theorem eliminating the rank-two lattice patterns above. This is a search result, not a proof that no such work exists.
+
+**Decision:** do not promote this observation as a breakthrough or continue the pair-(O) line by merely restating divisibility. A genuine next step would have to control the odd relation coefficients or exploit the extra condition \(\sum_{i\in S}Q_i-T_0\in2H\) together with the positive compatibility surface in a way not already supplied by quantitative Mordell–Lang. Otherwise pivot away.

@@ -1,0 +1,296 @@
+
+This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
+
+## Global problem and major reductions
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| G-01 | No perfect cuboid exists | Open problem | Not proved | Every candidate branch must be excluded |
+| G-02 | Every primitive Euler brick has a standard master tuple | External theorem (Peschmann, arXiv:2604.28072, Thm. 2.4) | Strong global parametrization result | We have not independently re-proved the theorem |
+| G-03 | Every perfect cuboid satisfies the master square condition and the additional space-diagonal square condition | Algebraic consequence of master tuple parametrization | Accepted as the reduction in Peschmann's papers | Check exact hypotheses when transporting |
+| G-04 | E1: on every Master-Hit satisfying the master square condition, the primitive pair for the additional space-diagonal square condition never has square sum | Conjecture (Peschmann, arXiv:2605.00573, Conj. 4.14) | Unproved; central direct target | Universal proof would exclude all perfect cuboids via G-02 |
+| G-05 | Peschmann and Cipollini eliminate all 2,040 admissible fibers with \(\max(m,n)\le100\) | External bounded-fiber papers | Reported theorem claims | Not global; Cipollini p-adic tail argument has not been independently audited |
+| G-06 | Kantharr's three-parameter product-only reduction is exhaustive | External Lean source-level audit | Strong candidate reduction | Not built/replayed locally; no-bad-prime converse must be retained |
+| G-07 | Product-only residual equations and valuation conditions hold | Hand derivations in repo | Necessary conditions in the stated normal form | No contradiction; use corrected support split |
+| G-08 | Every fixed squarefree invariant \(N\) has finitely many cuboid similarity classes | External theorem (Asiryan, arXiv:2609.38650) | Reported unconditional theorem | Does not give a uniform bound over \(N\) or prove emptiness |
+| G-09 | The three cuboid-associated points generate rank at least two | External theorem (Asiryan, arXiv:2610.10643) | Reported unconditional necessary condition | Does not eliminate rank-two or rank-three cases |
+| M-04 | E1 common gcd factors as \\(g_0=\\gcd(U_1,U_2)\\gcd(W_1,V_2)\\), with coprime factors; primes in the second factor are \\(1\\bmod4\\) | Hand proof + exact 1,442,000-case regression | Proved elementary master-tuple identity | No E1 contradiction yet; combine with four signed gcd factors and product-only support |
+| M-05 | (5\mid D) iff one of the three edge/opposite-face-diagonal E1 cross-gcds is divisible by 5 | Hand proof modulo 5 | Proved support-location lemma | No E1 exclusion; combine with Plick's modulo-125 distribution and the (p=5) cases |
+| M-06 | The three opposite-edge/face-diagonal gcds (q_A,q_B,q_C) are pairwise coprime, supported on primes (1\bmod4); in a master tuple (q_A\mid g), (q_B,q_C\perp g), and the three E1 normalization gcds have pairwise gcd (g) | Hand proof + exact 120-brick census | Proved structural trident in scope | Does not prove E1; formalization and global use remain open |
+| M-07 | The complementary gcds of product-only (x,y,z) are pairwise coprime (v,u,q_A); at most one coordinate has an intermediate (p)-adic valuation for each (p\mid A) | Hand proof from divisor factorizations | Proved one-partial-coordinate principle | Propagate through the existing (h_0,h_1,r,s) support split |
+| M-08 | (q_A) is coprime to (d_{--}), hence supported only on (d_{++},d_{+-},d_{-+}); its prime has (z) as the unique possible partial coordinate | Hand proof from signed gcds and (gcd(x,y,z)=1) | Proved support refinement | Not yet used to eliminate an E1 or product-only case |
+| M-09 | The six gcd atoms (u,v,e,q_A,q_B,q_C) are pairwise coprime and form the edge/space-diagonal incidence pattern (uvq_A\mid A, veq_B\mid B, ueq_C\mid C, q_Aq_Bq_C\mid D) | Hand proof + exact 120-brick census | Proved structural partition in scope | Push the six disjoint squarefree supports into the E1 and Kummer arguments |
+| M-10 | yachi's Lean project proves the six-gcd Beauville product and three four-factor products are non-\(2^k\)-squares; the three character classes are the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace and force at least two distinct gcd atoms to have nontrivial odd squarefree part | External formalization source inspected, not rebuilt | Borrowed theorem lead | Map the three square classes into the local rank-two Kummer table |
+| M-11 | Every edge has at least three distinct prime factors and two odd prime factors; the odd edge has at least three distinct odd prime factors | External formalization source inspected, not rebuilt | Borrowed theorem lead | Cross-check assumptions and combine with the six-atom edge incidence |
+| M-12 | The three gcds of the derived-triangle leg pairs factor as (K_A,K_B,K_C)=(uvq_Bq_C, veq_Aq_C, ueq_Aq_B); the Gaussian quarter-character square/twice-square branch is allocated by the 2-adic ordering of the two even edges | Exact prime-valuation proof; quarter-character input from yachi Lean source inspected | Structural crosswalk; no cuboid branch eliminated | Pull the three shifted-sum products W_i into master-tuple coordinates and compare prime valuations with the E1 normalization gcds |
+| M-14 | Exactly one of the six pairwise-coprime gcd atoms u,v,e,q_A,q_B,q_C contains 5; the three E1 normalization gcds (gq_A,gq_B,gq_C) consequently have only 5-adic support patterns 000, 010, 001, 111, with exact valuation forms | Exact mod-5 proof, master-tuple gcd identities, and 120-brick census regression | New cross-program synthesis; edge/face 5-selection is known prior art; no cuboid branch eliminated | Propagate the four signatures into the signed gcd factors and the open p^2q diagonal orbits |
+| M-13 | Asiryan's three positive half-angle parameters satisfy [t_1 t_2 t_3]=[ABCD/2]=[N] for every hypothetical primitive perfect cuboid | Hand proof from the three derived primitive Pythagorean triangles, pairwise-coprime six-gcd factorization, and 2-adic edge-valuation separation | New explicit cross-literature square-class identity in the inspected corpus; simplifies rank-two Kummer bookkeeping | All-three-odd O-target forces N=1 and is ruled out by rank zero of E_1; all-three-odd T-target's product condition is automatic. Remaining Kummer branches and rank three are open |
+
+
+
+## Branch-specific mathematical claims
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| P-01 | Product-only valuation synthesis forces the normalized \(m_1\) and related quantities to be squares | Hand proof + bounded exact regression | Proved as a necessary condition in the stated branch | No branch elimination |
+| P-02 | Initial support-split lemma gives \(\gcd(h,s)=h_1\) and \(\gcd(s,m)=h_1\) | Hand proof | Proved locally under the stated normal form | Do not extend to false claim \(h_1=1\) |
+| P-03 | Corrected \(h_1,h_0,s_0\) normalization and downstream gcd/LCM refinements | Hand proof in correction note | Current accepted normalization | The older unnormalized quotient claims are withdrawn |
+| P-04 | Master-tuple gcd split with \(g,d,e\), and crossed Pythagorean triples | Hand proof + exact integer regression | Exact algebraic reformulation | Not a contradiction; check all parameter coprimality assumptions |
+| K-01 | All-odd rank-two Kummer-O branch is impossible | Hand proof in dedicated note | Branch exclusion under stated rank-two relation and positive-coordinate hypotheses | Does not cover T-target or other parity patterns |
+| K-02 | All-odd rank-two Kummer-T forces exactly one \(p\)-adic nonzero \(t_i\) for each \(p\mid N\) | Hand proof in full-N note | Local prime allocation theorem | Does not eliminate the branch globally |
+| K-03 | Two-odd T branch has exactly-one allocation, with index in odd set | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
+| K-04 | One-odd T selected valuation is positive, with two local patterns | Hand proof in all-parity audit | Local necessary condition | No global contradiction |
+| K-05 | One-/two-odd O branches have residual local alternatives | Hand audit | Not eliminated | Need global denominator/support coupling |
+| K-06 | Withdrawn: generated rank-three configurations are covered by the primitive rank-two Kummer table | Withdrawn false assertion | Superseded by K-07 | The primitive-relation analysis only treats generated rank two |
+
+## Conditional geometry and conjectural assumptions
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| V-01 | The constructed double-cover resolution is general type | Algebraic-geometric derivation plus SymPy checks | Candidate proof; needs independent AG review | Resolution, SNC branch, canonical class |
+| V-02 | Assuming Vojta, rational points on that surface are not Zariski dense | Conditional consequence | Conditional | Does not identify exceptional curves |
+| V-03 | Only rational base curves with 0/2/4 odd branch points or elliptic base curves with 0 odd branch points can lift to genus 0/1 | Riemann–Hurwitz derivation | Exact curve-genus filter | Does not classify all such curves |
+| V-04 | The six explicitly split plane lines exhaust all low-genus curves on the K3 base | Not established | The computation classifies only split lines in the tested six-line arrangement; it is not a classification of all curves | Other rational/elliptic curves remain |
+| A-01 | The two abc triples produce radical inequalities | Conditional hand derivation | Conditional inequalities proved in note | Radical upper bounds are missing |
+| A-02 | abc/Vojta imply perfect-cuboid nonexistence | False / not established | No such implication obtained | Must handle exceptional curves and isolated points |
+
+## Intermediate polynomial route
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| S-01 | Sharipov's first polynomial irreducibility conjecture | External Lean theorem | Reported formally proved | External repository; cite exact theorem |
+| S-02 | Second degree-10 polynomial irreducibility | External preprint theorem | Reported proof via rank-one Chabauty | Not independently replayed here |
+| S-03 | Third degree-12 polynomial has 54/76 nontrivial factor patterns excluded | External preprint result | Reported partial theorem | 22 patterns remain |
+| S-04 | Fixed 17-prime sieve excludes all PCP rational roots | False | Finite-prime sieve is only necessary; counterexample construction shows any fixed finite prime set can be evaded by a noninteger rational root | Need height/global arithmetic input |
+
+## Isolated computations and proof artifacts
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| C-01 | Fibers (80,33) and (94,93) are excluded | Proof notes + Magma/Sage transcripts | Two isolated fiber claims; not global | Current snapshot lacks the full original artifact tree; see computation audit |
+| C-02 | Exploratory full-2-Selmer script computes the true global Selmer group | Not established | Provisional prototype only | Local Kummer bases need independent Magma/Sage/hand verification |
+| C-03 | 10,000 random master tuples verify the gcd bridge | Bounded regression | Consistency evidence only | Hand proof is primary; regression is not proof |
+| C-04 | Product-only finite scans prove universal valuation laws | False | Scans are diagnostic only | Universal statements require written prime-adic proof |
+
+## Withdrawn, superseded, or non-independent claims
+
+| ID | Claim / text | Disposition |
+|---|---|---|
+| W-01 | Product-only one-coordinate primes make all three \(R\)-factors units; hence \(h_1=1\) | Withdrawn; explicit counterexample in correction note |
+| W-02 | Old \(\gcd(s,m)=1\), old \(t=(r^2+k)/s^2\), old \(Q=th^2\), old LCM/primitive \(U,V,W\) conclusions | Withdrawn in old form; use corrected \(h_1,h_0,s_0\) note only |
+| W-03 | Kummer coordinate \(X_i=-Nt_i\) and derived parity table in old parity audit | Withdrawn; use corrected positive-coordinate map |
+| W-04 | Three-nonzero local valuation possibility in early all-odd T analysis | Superseded by exact-one theorem in §76 / full-N note |
+| W-05 | Coordinatewise squareclass identities as an independent extra descent | Withdrawn as independent conditions; they restate curve equations |
+| W-06 | Sato manuscript's claimed genus-\(\le1\) classification as established literature | Not adopted; provenance and proof remain unverified |
+| W-07 | AMRAL/PITC packages as compiled formal proofs | Not accepted; source disclaimers say uncompiled/unreviewed portions |
+| W-08 | Current local Lean project proves cuboid theorems | False; it is a starter project with only elementary examples |
+
+## Common-hypotenuse / p²q orbit frontier
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| H-01 | In the AMRAL seven-state (p^2q) body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions | Hand proof, including 2-isogeny descent; exact SymPy identity and finite-field checks | Proved in the stated rational-slope model; 15 orbits remain | Depends on the stated seven-state parametrization and rational parameters t,s strictly between 0 and 1; does not exclude other body-diagonal factorizations or solve the cuboid problem |
+
+## How to update this ledger
+
+Every new result must get a stable ID, a scope, an evidence class, exact dependencies, and an explicit list of cases not covered. When a claim is corrected, do not erase the old record: mark it withdrawn/superseded and point to the replacement. Update `research/claims.json` in the same change.
+
+
+## Literature sweep claims and external leads
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| L-01 | Asiryan's third-polynomial analysis excludes 54 of 76 nontrivial complete-factorization degree partitions | External partial theorem (arXiv:2611.10012) | Useful local \(2\)-adic factor-shape theorem | 22 partitions remain; does not exclude rational roots or prove full irreducibility |
+| L-02 | No cuboid has edge/body-diagonal ratio \(448:1073\) | External fixed-slice claim (AMRAL 2026-11-08) | Genus-two/MW-sieve/QC method lead | Producing programme's proof; reviewer did not independently recompute p-adic function series or subdivision; only one ratio |
+| L-03 | No cuboid has \(g\le10^{12}\) or odd edge \(\le10^9\) | External bounded search (AMRAL) | Recomputed finite search; useful Gaussian-prime search architecture | Inside Matson's older odd-edge bound \(2.5\times10^{13}\); no global conclusion |
+| L-04 | No cuboid has integer Saunderson parameter \(r=2,\ldots,500\) | External bounded claim (Ando repository) | Potentially valuable genus-five-to-genus-two Prym/Coleman method | Full Magma run not reproduced. Generic-rank argument from finitely many specializations is invalid as written; finite-list certificates need separate audit |
+| L-05 | Gaussian-rational criterion using \(N(t),N(t^2-1),N(t^2+1)\) | External preprint criterion (Weilun Da) | High-value coordinate crosswalk target | PDF/scripts not independently audited; compare against E1 and product-only Gaussian variables |
+| L-06 | yachi Lean library formalizes quarter-triangle Kummer reduction, 91 fiber exclusions and strong prime-support lemmas | External formalization, source inspected | Strong method and arithmetic library | Not built locally; finite fibers only; rank two/three remain |
+| L-07 | Prime-cofactor edge bound \(p\le m^2\) | AI-assisted unreviewed preprint (Yi Yu) | Low-confidence lead | Likely weaker than yachi's at-least-three-distinct-prime-factors theorem; exact scope comparison pending |
+| L-08 | Plick's modulo-125 theorem forces a 25-divisible segment and, among the other six, either another 25-divisible segment or two 5-divisible segments; hence (5^4mid abcdefg) | Peer-reviewed theorem (INTEGERS 17 (2017), A3) | Proved for every perfect cuboid | Translate the complete residue alternatives into E1/product-only/(p^2q) coordinates |
+| L-09 | Perfect cuboid iff positive rationals (r_i>1) satisfy the divisor-form equation; equivalently (x_1^2+x_2^2=x_3^2) with each (x_i^2+4) square | External Lean equivalence (source inspected) | Exact alternative global model | Not built locally; equivalent formulation only, no obstruction |
+| L-10 | Exhaustive modulo-125 residue census: 53 square residues, 2,113 admissible edge-square triples, and complete 5-adic patterns for three E1 pairs | Exact finite computation | Reproducible local census; verifies Plick alternatives | Only modulo 125; no global conclusion |
+| L-11 | Ando's claimed (15\mid Q) obstruction has a root-mod-5 versus exact-root logical gap | Proof gap identified by direct audit | Do not rely on Theorem C as written | A corrected valuation argument may still exist, but is not supplied |
+| L-12 | Ando's generic-rank/no-sections proof uses finitely many good specializations to infer generic rank zero, contradicting Silverman's specialization direction and its own §4.2 warning | Proof gap / internal contradiction identified | Do not rely on Theorem B as written | Finite (r=2,ldots,500) Theorem A may stand on individual certificates; not reproduced |
+| L-13 | Solovyov AX-136694's proof that its denominator (Z) is always negative uses an invalid inequality; the single-root formula is not established as written | Direct algebra audit | Do not rely on the selected-root invariant formula without repair | The original quadratic equation remains valid; a separate full-equation sign argument would be needed |
+| L-14 | Solovyov's claimed reduction to (Y^2=X^3-X) actually gives (Y^2=X^3-u^2X) with (u=x_1x_2>1) | Direct algebra audit | Do not rely on Theorem 4's fixed-curve contradiction as written | A different branch-exclusion argument may exist; not supplied |
+
+
+| K-07 | The current primitive-relation Kummer analysis covers generated rank-two configurations only; generated rank-three configurations require a separate argument | Scope limitation, hand-audited | Correct statement of method scope | A separate rank-three method is not yet available |
+
+| M-16 | Over \\(\\mathbb F_2\\), the three derived-triangle gcd-character rows are exactly the three physical edge-incidence rows added to the space-diagonal row; the edge/diagonal matrix has rank 3 and stacking the character rows leaves rank 3 | Exact binary-matrix row identities and Gaussian elimination from M-09/M-12 | Proved linear-algebra crosswalk; no new independent arithmetic obstruction | Beauville non-square and quarter-character inputs remain additional arithmetic; no global E1 obstruction |\n| M-15 | In the all-three-odd T branch, the residual square condition is equivalent to an explicit physical diagonal-sum identity and the denominator bound ABC·Z ∈ Z; the Euclid-factor product has an explicit square root and an even triangle-wise valuation parity law at every prime | Hand proof from M-12/M-13 and the all-odd T hyperbola | Equivalent form of the existing Kummer condition, not an independent obstruction | Cross-triangle gcds remain unknown; no branch is eliminated |
+| M-17 | In the all-three-odd Kummer-T branch, the exact denominator identity plus M-15's Euclid-factor square gives \\([N]=[m_1(m_1-n_1)m_2(m_2-n_2)n_3(m_3+n_3)]\\) after labeling the unique even-numerator triangle 3 | Exact substitution and multiplication of the two established square identities | Proved equivalent squareclass reformulation | Not an independent obstruction; atom-to-signed-factor incidence and cross-triangle gcd constraints remain open |
+| M-18 | The six atoms are exactly the six pairwise gcds of A,B,C,D; if p lies in lambda=gcd(L_r,L_s), then v_p(ABCD)=2v_p(lambda)+|v_p(L_r)-v_p(L_s)|, so p|N iff the valuation gap is odd; primes in no atom divide at most one length | Six gcd identities, pairwise coprimality, and right-triangle gcd lemma | Proved physical support criterion for odd-prime N support | Does not identify the half-angle index or signed Delta factor; p=2 excluded |
+
+| M-19 | Adding the product-only selector raises the F2 incidence rank to 5 with residual kernel [e q_B q_C]; either even-edge E1 selector q_B or q_C raises it to 6, while q_A does not | Exact 6-column matrices, row-space identities, kernel calculation, and h_i/g=q_i master-tuple identities | Proved linear-algebra synthesis of physical, product-only, and E1 gcd-support data | Selectors record support/square-class information, not actual half-angle valuations; no signed-Delta obstruction or E1 contradiction follows |
+
+| M-20 | With opposite-edge pair classes X=[u q_B], Y=[v q_C], Z=[e q_A], the derived-triangle classes are XY,YZ,XZ; the map has rank 2 and diagonal kernel <(1,1,1)>. The physical six-atom class L=XYZ fixes the common twist and recovers X=L[K_B], Y=L[K_C], Z=L[K_A] | Direct substitution and exact 3x3 F2 matrix calculation | Proved structural square-class compression and recovery identity in scope; new repository-level synthesis, not an absolute novelty claim | The recovered opposite-edge data are not yet mapped to the Kummer-T half-angle index/sign; no cuboid branch eliminated |
+
+
+| M-21 | The joint stack of physical incidence M, product-only selector P, and opposite-edge pairing O has rank 6 over F2 (trivial kernel); M+O alone has rank 4, while M+P leaves the B-C-D triangle kernel. The first two rows of O already complete rank six when added to M+P. | Exact Gaussian elimination over F2 and exhaustive 64-vector injectivity audit | Proved finite-dimensional support-parity reconstruction; no cuboid obstruction | Does not recover valuation magnitudes, Kummer-T index/sign, or prove E1; novelty outside repository unverified |
+
+
+| M-22 | The six observations (physical A,B,C incidence; product-only u and v selectors; opposite-edge parity u+q_B) determine all six atom parities. Explicit inverse: u=U, v=V, q_B=X+U, q_A=a+U+V, e=b+V+X+U, q_C=c+b+V+X. Six observations are dimension-minimal. | Explicit inverse and exact F2 audit over all 64 vectors | Proved finite-dimensional reconstruction in scope; no absolute novelty claim | Does not lift parity to full valuations or identify Kummer-T index/sign; no cuboid obstruction |
+
+| M-23 | Rationalized torsion identities; a nonunit t_i forces p to divide its physical endpoint pair (A,D), (B,D), or (C,D) | Hand proof from Pythagorean identities | Proved for all integer cuboid data; index interpretation is branch-limited | Sum/difference valuation split still needed to identify index/sign from atom data |
+
+
+
+## M-25 — diagonal atom completion
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-24 | For odd primes dividing N in u,v,e, the larger-valuation endpoint selects the unique nonunit torsion coordinate (A→t1, B→t2, C→t3), with exact valuation magnitude equal to the endpoint gap | Hand proof from the odd-prime sum/difference valuation-pair lemma and cyclic symmetry | Proved for ordinary-edge atoms in the all-odd rank-two Kummer-T branch | Sign of v_p(t_i), and hence the signed Delta_i factor, depends on which sum/difference factor carries the high valuation |
+| M-25 | For odd \(p\mid N\) in the all-odd rank-two T branch, \(q_A,q_B,q_C\) force the unique nonunit \(t_1,t_2,t_3\), respectively; a D-only prime is impossible. Together with M-23/M-24 this completes support-to-index classification for all six atoms and singleton A,B,C. | Hand proof from product-difference identities and K-02 exact-one allocation | Proved in stated branch and prime-support scope | Sign of \(v_p(t_i)\) still depends on sum/difference valuation; no global obstruction |
+
+
+**M-25 corollary.** Every odd prime \(p\mid N\) in the all-odd rank-two T branch divides at least one of \(A,B,C\); equivalently \(N_{\rm odd}\mid\operatorname{rad}(ABC)\). The D-only support is impossible by the product-difference identities and K-02.
+
+
+**M-25 edge-factor corollary.** Let \(N_i\) be the product of odd primes \(p\mid N\) whose unique nonunit is \(t_i\). Then \(N_{\rm odd}=N_1N_2N_3\), the \(N_i\) are pairwise coprime, and \(N_1\mid A,\ N_2\mid B,\ N_3\mid C\). This follows from the complete support-to-index table in DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md.
+
+
+## M-26 — master-tuple/genus-five coordinate crosswalk
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-26 | Cipollini's genus-five coordinates are exactly \((\tau,y_U,y_V,y_W)=(UB/A,UE/A,UG/A,UD/A)\); M-25's prime partition translates to \(N_1\mid U_1U/g,\ N_2\mid V_1U/g,\ N_3\mid U_1V/g\). | Direct algebraic substitution in the standard master tuple | Proved coordinate identity in the master-tuple domain | Does not pull back atom divisors to the four elliptic halves; no new global obstruction |
+
+
+| M-27 | The three pairwise elliptic half-points have explicit Kummer images given by pairwise products of three linear-form classes; in physical coordinates these form a second K4 on six pair sums | Exact factorization + symbolic audit | New repository cross-coordinate identity; not a cuboid obstruction | Relate valuations of the six sums to the physical gcd atoms and M-25's selected T-index |
+
+
+## M-28 — local valuation fingerprints of the genus-five half-Kummer sum graph
+
+**Status:** hand proof in stated scope. For odd `p|N` in the all-odd rank-two Kummer-T branch, the six sum valuations `(B+E,B+G,B+D,E+G,E+D,G+D)` have the atom-stratum parity patterns in `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`. The stacked map from the six sum square classes to the three pairwise elliptic-half Kummer vectors has rank 5 and common-twist kernel `(1,1,1,1,1,1)`. This is not a global cuboid obstruction. The fourth quotient `E_Sigma` and simultaneous local image remain open.
+
+
+## M-29 — fourth genus-five elliptic quotient
+
+**Status:** hand proof in scope, using Cipollini's explicit half-point formula. The fourth quotient Kummer image is the pairwise-product vector of `(E+G,E+D,G+D)`, completing the fourth face of the sum K4. The full four-quotient `12×6` F2 map has rank 5 and kernel generated by `(1,1,1,1,1,1)`; the fourth quotient's rows lie in the span of the first nine. This is an incidence completion, not a cuboid obstruction.
+
+
+## M-30 — two-face local Kummer support
+
+**Status:** exact corollary of M-28 and M-29. For an odd prime in the all-odd rank-two T branch, if the single potentially odd sum-edge bit is nonzero, exactly the two elliptic quotient faces containing that edge have nontrivial Kummer vectors, each with two nonzero coordinates. Physical supports map as `v→BE`, `e→BG`, `q_A→GD`, `q_B→BD`, `q_C→ED`, singleton `B→EG`. The bit can vanish; this is not a local Selmer contradiction.
+
+
+## M-31 — physical support to dual genus-five K4
+
+**Status:** exact combinatorial reformulation of M-28 through M-30. The four quotient halves are vertices of a dual K4; a nonzero local sum-edge bit selects one dual edge. The five physical atom strata `v,e,q_A,q_B,q_C` and singleton-B support bijectively label its six edges. The bit may vanish, and M-31 adds no new arithmetic or obstruction.
+
+
+## M-32 — exact torsion-valuation magnitudes
+
+**Status:** hand proof in scope. For odd p|N in the all-odd rank-two Kummer-T branch, the unique nonunit t_i has exact magnitude equal to the endpoint valuation gap on ordinary-edge atoms u,v,e; the endpoint valuation sum on diagonal atoms q_A,q_B,q_C; and the lone valuation on singleton A,B,C supports. D-only support is impossible. The sign remains dependent on which sum/difference factor has the high valuation. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`. This is a local magnitude theorem, not a global obstruction.
+
+
+## M-33 — Gaussian Picard lattice and orbifold-volume consistency
+
+**Status:** conditional consistency check, not an independently proved ball-uniformization theorem.
+
+Stover's standard Gaussian Hermitian form
+\[
+H_s=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}
+\]
+is integrally equivalent to Sato's
+\[
+H_0=\operatorname{diag}(1,1,-1)
+\]
+through
+\[
+P=\begin{pmatrix}0&1&1\\1&-1&-1\\1&0&-1\end{pmatrix},
+\qquad \det P=1,\qquad P^*H_sP=H_0.
+\]
+Thus the base Gaussian Picard lattices are conjugate over \(\mathrm{GL}_3(\mathbb Z[i])\). Stover 2011, §5.3, gives orbifold Euler–Poincaré characteristic \(1/32\) for this maximal Gaussian Picard group. If Sato's reported level-four index \([\Gamma_1:\Lambda]=1536\) is correct, then
+\[
+\chi_{\mathrm{orb}}(\mathbb B^2/\Lambda)
+=1536\cdot\frac1{32}=48,
+\]
+exactly matching Sato's reported orbifold Euler number.
+
+This is an independent volume consistency check on the reported lattice index and ball quotient. The exact matrix and covering-degree identities are checked by picard_lattice_volume_crosscheck.py. It does not prove the index, the uniformization, or Sato's genus-at-most-one classification. See LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md; sources SRC-STOVER11, SRC-KNS89, and SRC-SATO.
+
+
+## M-34 — Unified physical-atom / torsion-weight / genus-five face fingerprint
+
+**Status:** exact synthesis of existing local theorems in the odd-prime all-odd rank-two Kummer-T branch; no global obstruction.
+
+The combined table in `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` places, on one row for each allowed physical prime-support stratum, (i) the unique nonunit torsion parameter, (ii) its exact valuation magnitude from M-32, (iii) the only potentially odd edge among the six genus-five sums `BE,BG,BD,EG,ED,GD`, and (iv) the two elliptic quotient faces affected if that parity bit is nonzero.
+
+For the six support strata capable of a nonzero sum-edge bit, ordered `(v,e,q_A,q_B,q_C,singleton-B)`, the map to sum edges ordered `(BE,BG,BD,EG,ED,GD)` is a permutation matrix. The face-edge incidence matrix has rank 3, and each sum edge belongs to exactly two quotient faces. The full four-face Kummer matrix has rank 5 and common all-six-edge twist kernel. The companion `unified_prime_fingerprint_audit.py` checks the matrix ranks, all six one-edge states, and all 64 parity vectors.
+
+The synthesis highlights that the torsion index and magnitude can be fully determined even when the half-Kummer parity vector is zero (the (u), singleton-(A), and singleton-(C) strata). A nonzero half-Kummer image is therefore additional information, not a restatement of torsion allocation. The selected torsion sign and the relevant sum/difference factor remain unresolved. See M-23–M-25, M-28–M-32, and M-34's detailed note.
+
+
+## M-35 — signed torsion residue character
+
+**Status:** exact local valuation-sign theorem in the odd-prime all-odd rank-two Kummer-T branch. For the selected index i, put (X_i,Y_i,H_i)=(EF,BC,AD),(EG,AC,BD),(FG,AB,CD), m_i=v_p(X_i)=v_p(Y_i), and alpha_i=v_p(H_i)>m_i. The normalized residue rho_i=overline((X_i/p^{m_i})/(Y_i/p^{m_i})) lies in {+1,-1}; rho_i=+1 gives v_p(t_i)=+(alpha_i-m_i), while rho_i=-1 gives v_p(t_i)=-(alpha_i-m_i). Each rho_i factors into two local orientations of the associated hypotenuse/leg pairs. This identifies the missing sign bit, but does not derive it from the atom label or the existing F2 Kummer matrices. The companion script checks the valuation lemma on local integer models, not global cuboids. See TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md (M-35).
+
+
+## M-36 — coupled 5-adic sign flexibility in the q_A stratum
+
+**Status:** exact local theorem. At p=5 take A=25, B=1, C=32. Then E^2=626, F^2=1649, G^2=1025=25·41, D^2=1650=25·66; all four have roots in Q_5 by Hensel's lemma because their unit parts are quadratic residues modulo 5. The valuations are v_5(A)=2, v_5(D)=v_5(G)=1, and B,C,E,F are units, giving the unique q_A atom. Choosing the E-root branch E≡+1 or −1 mod 5 while F≡2 mod 5 reverses rho_1=overline(EF/BC), so v_5(t_1)=+3 or −3. Meanwhile v_5(t_2)=v_5(t_3)=0. Thus the full four-square local system, the q_A support, the unique-nonunit T-index condition, and the Plick 5^4 valuation budget do not select the sign. This is a Q_5-local countermodel only; no global positive-integer cuboid is produced. See Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md (M-36).
+
+
+## M-37 — master-tuple 5-adic sign involution (2026-12-10)
+
+On the M-36 q_A local fiber, write x=a/b. The exact involution x↦−1/x preserves U_1/V_1=(x²−1)/(2x) and reverses W_1/V_1=(x²+1)/(2x). Thus A/B and all squared master/E1 conditions are preserved, while rho_1=(W_1/V_1)(W_2/V_2) changes sign. For A/B=25 and A/C=25/32, the two x-roots are 25±√626; choosing √626≡1 (mod 5) gives opposite residues, while the second pair can be held on its + branch. Both signs therefore occur on the same Q_5-local master-parameter fiber with M and f_1 square. This is a local theorem only: positivity, integer coprimality, exact gcd normalization, and the global E1 blocker data are not established. See `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md`.
+
+
+## M-38 — signed-gcd character and E1 blocker compatibility (2026-12-10)
+
+For odd p|q_A, q_A|g=d_{++}d_{--}d_{+-}d_{-+}, with the four factors pairwise coprime, so p lies in exactly one channel. Modulo p, W_1/V_1 is −1 on a+b and +1 on a−b; W_2/V_2 is −1 on m+n and +1 on m−n. Hence rho_1 has channel signs d_{++}: +1, d_{--}: +1, d_{+-}: −1, d_{-+}: −1. For a perfect cuboid the product-only gcd condition excludes d_{--}, but both signs remain among the other channels. Exact positive Master-Hit examples (13,2,32,13) and (72,23,94,39) realize opposite signs with q_A=5 and identical h valuation (2,1,1); both f_1 factorizations have exponent-one primes coprime to all 29 Peschmann canonical expressions. Neither example has f_1 square. See `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` and its audit script.
+
+
+## M-39 — nested master/E1 Gaussian-square condition (2026-12-10)
+
+The exact identity is f1−M=(U1U2)^2, where M=T² and f1=S². Thus a hypothetical perfect cuboid gives S²=T²+K² with K=U1U2 odd. For h=gcd(T,K), (T/h,K/h,S/h) is a primitive Pythagorean triple, so K/h=r²−s², T/h=2rs, S/h=r²+s². Equivalently (T+iK)/h=i(r−is)². Independently, the normalized master Gaussian integer (V1U2+iU1V2)/d is a Gaussian square up to a unit, and the E1 normalized Gaussian integer (W1U2+iU1V2)/g0 must also be one if f1 is square. Their shared imaginary coordinate couples the two parameterizations by the exact factor d/g0. This is a necessary-condition reduction only; no incompatibility is proved. See `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md`.
+
+
+## M-40 — three primitive cuboid triangles and exact gcd gluing (2026-12-10)
+
+The M-39 normalizations are exactly physical triangle gcds: with (g=gcd(U_1,U_2)), (e=gcd(B,C)), (q_C=gcd(E,C)), and (q_A=gcd(A,G)), one has (d=ge), (g_0=gq_C), and (h=gcd(T,U_1U_2)=gq_A). Thus the three normalized Gaussian integers are ((B+iC)/e), ((E+iC)/q_C), and ((G+iA)/q_A), representing the three cuboid right triangles. Their shared sides give the exact three-parameter-pair gluing equations in the M-40 note. This is a precise coordinate bridge, not a new obstruction: the side-gluing system has not been shown insoluble.
+
+
+## M-41 — Gaussian gcd channels are complementary signed-master bundles (2026-12-10)
+
+**Status:** exact hand proof in the standard primitive opposite-parity master-tuple domain. With the four pairwise-coprime signed gcd factors, Peschmann's Gaussian gcds satisfy G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+} and G_-=gcd(am-bn,an-bm)=d_{++}d_{--}. For p|q_A, M-38's residue rho_1 is −1 exactly when p|G_+ and +1 exactly when p|G_-. Peschmann Remark 4.20 gives G_+²|f1 and G_-²|f1, so q_A primes have f1 valuation at least two and cannot be exponent-one or outside-parameter blockers. Peschmann's arXiv:2604.28072 Theorem 2.1 already proves the g_+g_-=g disjoint decomposition, and Corollary 2.3 proves the square divisibility; M-41's repository-specific addition is the explicit four d-channel factorization and the M-38 rho_1 identification. Peschmann's later arXiv:2605.00573 Proposition 4.21 independently records disjointness. The result does not constrain the symmetric Gaussian-prime part or prove E1. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md and gaussian_gcd_signed_channel_audit.py.
+
+
+## M-42 — Gaussian channel is the missing torsion-sign coordinate
+
+For odd primes p|q_A in the all-odd rank-two Kummer-T branch, the signed torsion bit is exactly 1_{p|G_+}, where G_+=d_{+-}d_{-+}; the opposite sign is detected by G_-=d_{++}d_{--}. Equivalently, it is the sum of the two normalized hypotenuse/leg orientation bits. The M-36/M-37 local involution reverses this sign while preserving the complete existing support, valuation-magnitude, and half-Kummer parity data over Q_5. Evidence: exact M-35/M-41 identities and the M-36/M-37 local countermodel. Scope is local q_A/all-odd rank-two T only; no global cuboid obstruction or integer lift is proved. See GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md.
+
+
+## M-43 — crossed triangle split-prime support on q_A and q_C
+
+For a hypothetical perfect cuboid, M-40's crossed hypotenuse equations imply q_A|r^2+s^2 and q_C|R^2+S^2 for coprime primitive Pythagorean parameter pairs. Thus every odd prime dividing q_A or q_C is 1 mod 4. For p|q_A, E/C and B/C are roots of -1 modulo p; E/B is their relative orientation and contributes to the M-35/M-42 torsion sign. This is a hand proof in the three-triangle gluing scope, not a global sign obstruction. No analogous e split-prime conclusion follows. See CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md.
+
+
+## M-44 — exact coprime Brahmagupta factor split of E1
+
+With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)=q_Bq_C. Thus E1 is equivalent to R/(q_Bq_C) and L/(q_Bq_C) each being squares. Peschmann's G_+^2|R and G_-^2|L, combined with M-41/M-42, place q_A primes on the R-side for negative torsion sign and the L-side for positive sign. Hand proof plus exact bounded audit (543,169 tuples); no contradiction claimed. See BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md.
+
+
+## E1 coprime-parameter descent
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-45 | E1 is equivalent to (H(r^2+s^2)=W_1W_2, Hrs=2abmn) for positive coprime opposite-parity (r,s); the even parameter has valuation (1+v_2(abmn)). | Hand proof in the standard primitive opposite-parity master-tuple domain | Exact reformulation and 2-adic necessary condition | Does not show the system has no solutions on the Master-Hit quartic; elementary local descent stops after removal of (H=q_Bq_C). |
+
+
+## Sparse local Kummer image and common-twist recovery
+
+| ID | Claim | Evidence class | Current assessment | Dependencies / gap |
+|---|---|---|---|---|
+| M-46 | The four-quotient genus-five Kummer map, although rank 5 with common all-one kernel on F2^6, is injective on the M-28 seven-state local image of Hamming weight at most one. Thus its observations reconstruct the six local sum-edge parities in the odd-prime all-odd rank-two T branch. | Hand proof from M-28/M-29 plus exhaustive F2 audit | Exact sparse-image reconstruction theorem; nonzero output also identifies the support edge through M-34 | Zero output leaves physical-support ambiguity; no signed channel, Selmer contradiction, or global obstruction. See LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md |
+
+
+## M-47 — signed local-to-global Kummer/Gaussian/E1 fingerprint (2026-12-10)
+
+For odd p|q_A in the all-odd rank-two Kummer-T branch, M-25/M-32 fix t_1 and |v_p(t_1)|=v_p(A)+v_p(D); M-28/M-46 recover the admissible second-K4 sum-parity vector, while M-35/M-41/M-42 supply the independent signed Gaussian bit. M-44 then places p in exactly one normalized E1 factor: rho_1=-1 selects R_0=R/(q_Bq_C) through G_+, and rho_1=+1 selects L_0=L/(q_Bq_C) through G_-. The new residual-exponent condition is v_p(R)-2v_p(G_+) even on the negative-sign side, or v_p(L)-2v_p(G_-) even on the positive-sign side. This is a local necessary condition for E1 (locally sufficient at that prime), not a global obstruction. Analogous Gaussian channels for other physical atoms remain open. See SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md.
+
+## M-48 — diagonal-atom E1 common-content stratification (2026-12-10)
+
+For every odd prime p|q_Bq_C, the exact common-content identity H=gcd(R,L)=q_Bq_C places p in both unnormalized Brahmagupta factors. A modular case split using q_B=gcd(W_2,V_1) and q_C=gcd(W_1,V_2) proves p divides neither G_+ nor G_-. E1 therefore requires both excess valuations v_p(R)-v_p(H) and v_p(L)-v_p(H) to be even. The torsion signs rho_2,rho_3 are explicit, but no residual-side selector identity is proved. See SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.

@@ -1,0 +1,99 @@
+# Computation and formalization status
+
+This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
+
+## Local Lean project
+
+The tracked Lean files are:
+- `Mathproj.lean`: imports `Mathproj.Basic`;
+- `Mathproj/Basic.lean`: two elementary Mathlib examples and a small inequality;
+- `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`.
+
+There is **no local formalization of the perfect-cuboid reductions or theorems** in these Lean files. The substantial Lean results discussed in the notes belong to external projects and have only the specific source/build-log audit level recorded in those notes.
+
+## External computations and formalizations inspected but not replayed
+
+- `yachi/lean-playground`: source-inspected, not cloned/built locally. In addition to the 91 finite fiber certificates, quarter-triangle Kummer work, prime-support theorems and third-polynomial certificates, the inspected main snapshot includes QuarterCharacters.lean (Gaussian gcd-class square/twice-square identity for derived triangles), OctahedralJ.lean (non-real Legendre j-invariant), and Contradiction.lean (no fixed-modulus congruence obstruction via the flat cuboid (0,3,4)). The local Lake build was not run; record all these as external source inspection only.
+- `nkc-daiki/perfect-cuboid-chabauty`: repository and paper/scripts inspected; full Magma 2-Selmer/Chabauty run not reproduced. Its finite (r=2..500) claim remains an external bounded claim; generic-rank inference from finitely many specializations is invalid as written.
+- AMRAL `fixed-slice` and `search-to-1e12`: published evidence pages inspected; no code archive cloned or run here. The 448:1073 p-adic series/subdivision and (10^{12}) exhaustive search were not independently reproduced in this repository.
+- Weilun Da Gaussian criterion and Yi Yu prime-cofactor bound: abstracts/metadata inspected; proof scripts not audited. The latter is AI-assisted and unreviewed.
+
+## Python and symbolic checks
+
+| Script | Purpose | Evidence status |
+|---|---|---|
+| `product_only_m1_valuation_audit.py` | Bounded exact consistency scan for product-only valuation formulas | Run reported in note; diagnostic only |
+| `product_only_support_split_local_regression.py` | Local exponent regression for corrected support split | Bounded consistency check; not a proof |
+| `all_odd_kummer_O_branch_audit.py` | Check branch-specific algebraic identities | Internal audit only |
+| `torsion_t_branch_local_valuation_audit.py` | Local valuation calculations in T branch | Internal audit only |
+| `torsion_t_branch_denominator_divisibility_audit.py` | Denominator divisibility checks | Internal audit only |
+| `torsion_t_branch_3adic_asymmetry_audit.py` | 3-adic asymmetry check | Internal audit only |
+| `torsion_t_branch_galois_action.py` | Galois-action consistency | Internal audit only |
+| `torsion_t_branch_real_component_audit.py` | Real-component check | Internal audit only |
+| `torsion_t_branch_rational_integral_sections.py` | Rational/integral section search | Search/check only |
+| `plick_mod125_residue_crosswalk.py` | Exhaustive mod-125 enumeration of all admissible squared-edge triples and the three E1 pair 5-adic patterns | Run in analysis: PASS; 53 square residues, 2,113 admissible triples, all satisfy Plick's modulo-125 alternative. Finite local census only |
+| `cross_gcd_trident_census.py` | Exhaustive primitive Euler-brick enumeration for odd edge A<=100,000 (no bound on even edges); checks all six gcd atoms, trident support, master-tuple allocation, prime classes and product-only complementary gcds | Run in analysis: PASS; 120 primitive Euler bricks, all six gcd atoms pairwise coprime and all invariants passed; 17/20/24 nontrivial q_A/q_B/q_C respectively. Independent Python reproduction of the added 5-adic assertions also passed: exactly one atom contains 5 and the E1 gcd support counts are 000:53, 111:36, 010:17, 001:14. The script now carries matching assertions. Finite regression only |
+| `verify_e1_gcd_factor_split.py` | Exact finite regression for \\(g_0=\\gcd(U_1,U_2)\\gcd(W_1,V_2)\\), coprimality, primitive E1 coordinates and split-prime support | Run in analysis: PASS on 1,442,000 admissible tuples; the universal proof is in `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md` |
+| `verify_p2q_discriminant_obstructions.py` | Exact raw discriminant map for all 22 frontier representatives plus the 14 closure/conjugate checks, quartic-to-elliptic birational identity, and finite-field point counts | Latest run PASS: 14 closure/conjugate checks, all 22 frontier representatives, quartic identity, and point counts. These are symbolic/finite checks only; the written 2-isogeny descent in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` carries the rank-zero proof |
+| `verify_split_line_curves.py` | Exact SymPy check of six split lines | Regression check; classification scope is only the tested line arrangements |
+| `verify_rational_line_pencil_branch_count.py` | Exact SymPy branch-count check for one pencil | Symbolic regression; fixed slope only |
+| `verify_vojta_k3_double_cover.py` | Checks branch nodes, identities, tangents in double-cover model | Symbolic regression; not independent AG proof |
+| `verify_finite_prime_root_sieve_limitation.py` | Checks construction evading a fixed finite prime sieve | Algebraic example check |
+| `forced_edge_divisors_modular_scan.py` | Bounded modular scan for forced edge divisors | Finite scan; cannot establish global absence |
+| `THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py` | Finite residue computation for degree-12 polynomial | Necessary sieve only |
+| `local_2selmer_experiment.py` | Prototype global 2-Selmer dimension from proposed local bases | Provisional; local bases not independently certified |
+| `test_local_2selmer_experiment.py` | Unit tests for prototype | Internal consistency only, not external validation |
+| `positive3_rankzero_80_33_audit.py` | Sage audit for isolated fiber (80,33) | Replay script; requires Sage and external transcript |
+| `positive3_rankzero_parameterized_audit.py` | Sage audit for parameterized rank-zero fiber work | Requires Sage; scope in associated note |
+| `adjudicate_80_33.py`, `adjudicate_94_93.py` | Exact point/torsion adjudication for two fibers | Requires Sage; do not call independently run unless output is preserved |
+| `certify_lvalues_ball.py` | Certified L-value interval helper | Supporting computation; not by itself a rank proof |
+| `verify_uw23_adjudication.py` | Verify stored root adjudication | Replay check; inspect JSON inputs first |
+
+There are also four Magma `.m` inputs and five `.txt` transcripts/reports in the root. See `research/FILE_CATALOG.md` for the complete list.
+
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — hand proof only; no script is needed for the primitive-Pythagorean square-class argument. It has not been formalized in the local Lean starter project. The proof's only imported structural inputs are the six-gcd identities and the established 2-adic separation of the two even edges.
+
+## Important evidence gaps
+
+1. The former 25-entry `ARTIFACT_INDEX.json` referred to nested `10_POSITIVE_THREE_SQUARE_ALGEBRAIC/artifacts/...` paths that are all absent from the current tree. It is preserved in `archive/`; do not cite those missing paths as present evidence.
+2. `METHOD.json` previously claimed the full `artifacts/` tree was present. That statement is being corrected.
+3. `PROOF.txt` describes replay files under `agents/`, `audit/`, and `scripts/` subdirectories that are not present in this snapshot. Some selected transcripts and scripts exist at the repository root, but the original evidence layout is incomplete.
+4. The isolated fiber proof notes are not a global parameter exhaustion. A full independent replay of both cases from clean Sage/Magma sessions has not been established by this repository cleanup.
+5. The 2-Selmer prototype and its unit tests validate internal consistency, not the proposed local Kummer bases.
+6. No local Lean cuboid theorem is present; external Lean repositories are not imported as local proof dependencies.
+
+## Reproducibility rule
+
+For every future computational claim, preserve: exact source input, software/version, deterministic seed, complete output, verifier script, expected result, and an explicit statement of what mathematical proposition the computation certifies. If any of these is absent, label the computation provisional or partial.
+
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — hand derivation only; no computation or local Lean formalization. The algebraic identities are exact consequences of the cited primitive-triangle and gcd formulas; no script was run for this note.
+
+
+## M-27 reproducibility
+
+`genus_five_half_kummer_sum_matrix_audit.py` symbolically verifies the three physical-coordinate Kummer factor triples and computes the pairwise-product matrix rank over ℔_2 by explicit row reduction. The audit was executed successfully in this session; it verifies identities only, not cuboid existence or a valuation obstruction.
+
+
+## M-28 reproducibility
+
+`genus_five_sum_kummer_local_fingerprints_audit.py` checks the six sum–difference identities symbolically and the `9×6` Kummer incidence matrix over `F_2`; it confirms rank 5, kernel `{000000,111111}`, and all 64 input vectors. The script was executed in the current analysis session and passed. It does not verify the hand proof of the atom-stratum valuation table, full valuation magnitudes, or a global obstruction.
+
+
+## M-29 reproducibility
+
+`genus_five_fourth_quotient_kummer_audit.py` checks the three algebraic factorizations of the fourth half's Kummer coordinates, the full `12×6` matrix rank/kernel, the row-span expressions for the fourth face, and all 64 input vectors. It was executed in the current analysis session and passed. It does not reprove Cipollini's imported doubling formula or establish a local Selmer obstruction.
+
+
+## M-30 reproducibility
+
+The updated `genus_five_fourth_quotient_kummer_audit.py` also checks all six one-edge basis states: each has exactly two nonzero quotient Kummer vectors, each of Hamming weight two. This passed in the current analysis session. The check certifies the F2 incidence consequence only; it does not validate M-28's hand valuation proof.
+
+
+## Three-triangle torsion star audit (2026-12-10)
+
+Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regression for the star-code theorem. The corresponding hand theorem is in `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md`. A direct execution of the same bounded enumeration at limit 12 checked 378 permitted valuation patterns: 114 each with A-, B-, and C-center and 36 with D-center, with no failures. This is a finite consistency audit, not proof of the universal theorem or cuboid realizability.
+
+
+## Valuation-leader star regression
+
+- `valuation_leader_star_audit.py` — finite regression of the normalized-leg valuation formulas for every support-size-one or support-size-two valuation vector with odd total valuation and coordinates in [0,8]. The session's independent exhaustive run checked 208 vectors. This is a consistency check only; the universal valuation-leader star theorem is proved by the symbolic six-leg/minimum calculation in `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.

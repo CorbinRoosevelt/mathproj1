@@ -1,6 +1,32 @@
 
 This ledger separates mathematical truth claims from their evidence provenance. "Proved in scope" never means the full perfect-cuboid problem is solved.
 
+## Active consolidated M-theorem families (2026-12-10)
+
+The active machine-readable registry now contains **7 overarching M-theorem families, M-75–M-81**, down from 54 original component claims. The two intermediate family layers (12 and then 8 families) are archived as well. Original M-01–M-54 records are preserved verbatim in `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json`; intermediate snapshots are `archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json` and `archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json`. The full transitive map and proof-scope analysis are in [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md).
+
+| Active ID | Overarching theorem family | Prior family ID | Original component IDs |
+|---|---|---|---|
+| M-75 | Physical atom / master-tuple support and normalization | M-67 | M-01–M-09, M-14, M-18, M-43 |
+| M-76 | Derived-triangle congruent-number and squareclass theorem | M-68 | M-10, M-12, M-13, M-15, M-17, M-20 |
+| M-77 | F2 incidence and minimal six-observation decoder | M-69 | M-16, M-19, M-21, M-22 |
+| M-78 | Unified odd-prime torsion / genus-five Kummer fingerprint | M-70 | M-23–M-32, M-34–M-38, M-46 |
+| M-79 | Gaussian triangle network and E1 square-factor architecture | M-71, M-72 | M-39–M-42, M-44–M-45, M-47–M-54 |
+| M-80 | External edge prime-factor lower bound | M-73 | M-11 |
+| M-81 | Gaussian Picard lattice / orbifold-volume consistency check | M-74 | M-33 |
+
+The detailed M-01–M-54 entries later in this ledger are retained as historical component-level statements. Cite M-75–M-81 for current overarching claims and use the old IDs to identify exact sublemmas and audits.
+
+### Cross-family corollary: Kummer–E1 parity synchronization
+
+The q_B common-content prime stratum is simultaneously the BD edge of the genus-five sum-K4 and the conjugate Gaussian composition channel Z_B; q_C is the ED edge and direct composition channel Z_C. In each case the Kummer edge bit equals v_p(H) mod 2, where H=q_Bq_C. If R/H and L/H are squares, both v_p(R) and v_p(L) have that same parity. Without the square condition, the two residual exponents give the exact defect bits. This is a corollary inside M-78/M-79, not a new active claim family or an obstruction. See `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`.
+
+### Literature novelty status (2026-12-10)
+
+See [NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md](../NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md) for the family-by-family prior-art map and primary-source comparisons. The active claims now carry machine-readable literature_assessment fields and expanded source_ids.
+
+**Bottom line:** the master tuple, common congruent-number bridge, Cipollini genus-five curve/four quotients/Kummer halves, Peschmann E1 norm and signed Gaussian channels, Gaussian Pythagorean composition selector, and global cuboid-surface Picard geometry are all prior art. Candidate new interfaces are (i) the physical six-atom support crosswalk to master/E1 normalization (M-75/M-79), (ii) the branch-specific atom/gcd/quarter-character refinement of the congruent-number setup (M-76), (iii) the physical atom-to-Cipollini six-sum genus-five local fingerprint (M-78), and (iv) the cuboid-specific six-observation F2 decoder (M-77). These are provisional novelty candidates, not priority claims. M-80 is imported external Lean prior art; M-81 is conditional and not a new arithmetic connection.
+
 ## Global problem and major reductions
 
 | ID | Claim | Evidence class | Current assessment | Dependencies / gap |
@@ -291,6 +317,136 @@ With R=(am+bn)^2+(an+bm)^2 and L=(am-bn)^2+(an-bm)^2, one has f1=RL and gcd(R,L)
 
 For odd p|q_A in the all-odd rank-two Kummer-T branch, M-25/M-32 fix t_1 and |v_p(t_1)|=v_p(A)+v_p(D); M-28/M-46 recover the admissible second-K4 sum-parity vector, while M-35/M-41/M-42 supply the independent signed Gaussian bit. M-44 then places p in exactly one normalized E1 factor: rho_1=-1 selects R_0=R/(q_Bq_C) through G_+, and rho_1=+1 selects L_0=L/(q_Bq_C) through G_-. The new residual-exponent condition is v_p(R)-2v_p(G_+) even on the negative-sign side, or v_p(L)-2v_p(G_-) even on the positive-sign side. This is a local necessary condition for E1 (locally sufficient at that prime), not a global obstruction. Analogous Gaussian channels for other physical atoms remain open. See SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md.
 
-## M-48 — diagonal-atom E1 common-content stratification (2026-12-10)
+**M-48 audit:** bounded regression passed for 23,104 admissible parameter quadruples and 6,542 common-content prime incidences; see support_stratified_e1_common_content_audit.py. This is corroborative only.
 
-For every odd prime p|q_Bq_C, the exact common-content identity H=gcd(R,L)=q_Bq_C places p in both unnormalized Brahmagupta factors. A modular case split using q_B=gcd(W_2,V_1) and q_C=gcd(W_1,V_2) proves p divides neither G_+ nor G_-. E1 therefore requires both excess valuations v_p(R)-v_p(H) and v_p(L)-v_p(H) to be even. The torsion signs rho_2,rho_3 are explicit, but no residual-side selector identity is proved. See SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.
+M-48 also completes the split-prime support of the diagonal trident: every odd prime in q_A,q_B,q_C is 1 mod 4, although q_B/q_C primes lie in neither G_+ nor G_-.
+
+## M-49 — full physical-atom to E1 support stratification (2026-12-10)
+
+M-49 extends the signed rho_1/G_± channel from q_A to every odd prime in g=gcd(U_1,U_2). Such primes are in exactly one signed d-channel, have t_1 as their unique nonunit, and the sign selects the exclusive R_0 or L_0 factor. The six physical atoms split into three E1 roles: q_A and the g-internal parts of u,v are exclusive-side primes; q_B/q_C are common H=gcd(R,L) primes; e and the g-external parts of u,v are absent from R,L. The bounded regression passed on 23,104 master-pair tuples. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.
+
+## M-50 — six physical atoms / six Gaussian triangle network (2026-12-10)
+
+The six physical gcd atoms are exactly the six leg-gcd normalizers of the three face and three body-diagonal Pythagorean triangles. Each normalized Gaussian integer is primitive with square norm. In master coordinates, the two odd-edge face triangles are the Euclid squares, the B,C,G face triangle is the master square, and the three body-diagonal representations have coordinate gcds gq_A,gq_B,gq_C but all represent the same E1 norm g²D². The q_B body-triangle representation omitted from the earlier M-40 display is now explicit. This is a structural reformulation, not a new obstruction. See SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md.
+
+
+## M-51 — q_B/q_C residual Gaussian orientation factorization (2026-12-10)
+
+On the equal-valuation q_B and q_C strata, the residual Brahmagupta leading-unit selector factors exactly as \(\lambda_p=\rho_2\theta_B(K/T)\) or \(\lambda_p=\rho_3\theta_C(K/T)\), where \(\theta_B=F/B\) and \(\theta_C=E/C\) are normalized body-triangle Gaussian coordinate ratios. The face triangle \((B,C,G)\) supplies the \(G/C\) or \(G/B\) orientation factor inside \(\rho_2,\rho_3\). This isolates the still-unproved body/master compatibility factor; it does not establish a side selector or obstruction. See `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`.
+
+
+## M-52 — 13-adic q_B orientation countermodel (2026-12-10)
+
+Exact \(\mathbb Z_{13}\)-solutions on both q_B and q_C support strata lift to the local Euclid/master parametrization; all six normalized Gaussian integers are squares up to units in \(\mathbb Z_{13}[i]\). In each case the corresponding torsion sign is 1 while the residual factor is 6 mod 13. Thus even the local six-Gaussian-square package does not force the proposed first-order identity. These are not global integer cuboids. See `QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md`.
+
+
+## M-53 — exact translation of the Gaussian composition selector (2026-12-10)
+
+The prime-power extension of Wongpradit–Sangwisut Lemma 10, applied to the two Brahmagupta Gaussian factors \(P_++iQ_+\) and \(P_-+iQ_-\), gives exactly one of
+\[
+p^h\mid U_1W_2,\ V_1U_2
+\quad\text{or}\quad
+p^h\mid W_1U_2,\ U_1V_2,
+\qquad h=v_p(q_Bq_C).
+\]
+The corresponding Gaussian products are
+\[
+Z_B=(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2,
+\]
+\[
+Z_C=(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2.
+\]
+Every q_B prime selects the conjugate product Z_B; every q_C prime selects the direct product Z_C, to its full common-content exponent. The prime-power extension is proved directly from the two sum-of-squares identities; the published lemma is the h=2 instance. This is an exact literature-to-master-coordinate translation, but it does not select R versus L or determine the residual lambda_p. M-52's lambda_13=6 model satisfies the q_B composition branch. See E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+
+
+## M-54 — residual E1 selector is the product-diagonal ratio (2026-12-10)
+
+On either equal-valuation support stratum q_B or q_C, the M-51 torsion/body/master factorization simplifies to the same physical ratio
+\[
+\lambda_p=\overline{(EF/p^h)/(BC/p^h)}.
+\]
+The six cuboid equations give the exact additional Pythagorean identity
+\[
+(EF)^2=(BC)^2+(AD)^2.
+\]
+Since p^h divides D, BC, and EF on either stratum, this yields
+\[
+\lambda_p^2-1=\delta_p^2\quad (\bmod p),\qquad
+\delta_p=\overline{(AD/p^h)/(BC/p^h)}.
+\]
+Thus lambda_p squared minus one is a quadratic residue. M-52's lambda_13=6 passes (6^2-1=9 mod 13), so this is a real compatibility restriction but not a side selector or obstruction. See E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md.
+
+The q_A/q_B/q_C diagonal-atom trichotomy is recorded in `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md`: q_A is exclusive and sign-selected (GD edge); q_B/q_C are common-content and composition-selected (BD/ED edges). Do not infer the q_A sign from its Kummer edge parity.
+
+### Cross-family corollary: product-diagonal primitive triangle
+
+PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves in the hypothetical primitive perfect-cuboid domain that (EF)^2=(BC)^2+(AD)^2 and gcd(BC,AD,EF)=uvq_Bq_C=uvH, with H=q_Bq_C the E1 common content. The primitive normalized triple gives a geometric interpretation of the M-54 q_B/q_C residual ratio. This is a hand-proved corollary inside M-75/M-79, not a new active theorem family or a global obstruction. The integer-D hypothesis is essential.
+
+
+## M-82 — automatic q_B/q_C E1 residual parity (component corollary of M-79)
+
+For every odd prime p dividing H=q_Bq_C, the two normalized E1 Brahmagupta factors satisfy
+\[
+\{v_p(R/H),v_p(L/H)\}=\{0,2(v_p(D)-v_p(q_i))\},
+\]
+where q_i is q_B or q_C according to the support stratum. If the master coordinates X=W_1W_2 and Y=V_1V_2 have unequal p-valuations, both residual valuations are zero; on the equal-valuation stratum, this follows from (EF-BC)(EF+BC)=(AD)^2 and p-adic odd-prime valuation. Thus both residual exponents are always even. The q_B/q_C common-content primes cannot be odd-exponent E1 blockers. Their residual side remains undetermined, but the local square-parity test is automatic. This is a component corollary inside active family M-79, not an eighth overarching family and not a global E1 obstruction. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+The same M-82 note also proves that in the all-odd rank-two T branch, the unique torsion index determines which leg of the primitive product/congruent-number triangle carries p: t_1 corresponds to AD/K_A, while t_2 or t_3 corresponds to BC/K_A. The primitive hypotenuse EF/K_A is p-adic unit. This is a support crosswalk, not a Selmer contradiction.
+
+
+### Three-matching normalizer matrix crosslink
+
+THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md organizes the three already-known derived-triangle gcd normalizers as the complementary four-cycles of the physical K4. Their pairwise gcds are the three omitted perfect matchings; at parity level their rows are \(b+c,a+c,a+b\), hence rank two and redundant over physical incidence. The first normalizer \(K_A=uvq_Bq_C\) is the M-82 triangle; this does not extend M-82's E1 valuation formula to \(K_B,K_C\). This is a structural crosslink inside M-76/M-77/M-79, not a new obstruction.
+
+### M-83 — weighted valuation-leader star reconstruction
+
+For every odd prime p|N in a hypothetical primitive perfect cuboid, the three normalized legs incident to the valuation-leading vertex have valuations (r+s, |r-s|, |r-s|) when p is supported on a physical gcd atom with endpoint valuations r,s; the sum occurs on the leg corresponding to that atom. For singleton support they are (r,r,r). Thus the weighted star alone identifies the supporting atom and recovers both positive endpoint valuations. In the all-odd rank-two Kummer-T branch, M-32 supplies the independent check that |v_p(t_i)| is the gap on ordinary atoms and the sum on diagonal atoms. The sign remains a separate Gaussian orientation datum. This is a local reconstruction result, not a global obstruction. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md and weighted_valuation_star_audit.py.
+
+### M-84 — S4 action on the K4 atom module in M-22 coordinates
+
+The four square-coordinate labels on the cuboid surface, (A^2,B^2,C^2,-D^2), sum to zero. Their six pair-sum forms are indexed by the six K4 edges and are exactly the face-diagonal squares up to sign. This matches the six physical gcd-atom labels. Stoll–Testa's geometric S4 permutation of the four square labels therefore induces the natural edge permutation on the atom module. Transporting that action through M-22's observation matrix gives (T_\sigma=MP_\sigma M^{-1}) over F2. Projection onto the first three star-incidence observations is S4-equivariant, so they form an invariant quotient block. The action is geometric and need not preserve positive-real or integral cuboids; no global obstruction follows. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md and s4_atom_representation_audit.py.
+
+
+### M-85 — cross-triangle Euclid-factor compensation
+
+CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md proves that, for every odd p|N in the all-odd rank-two Kummer-T branch, if i is the unique nonunit t-index and C_j=m_j(m_j+n_j) are the three matching-triangle Euclid factors, then v_p(C_i) mod 2 is 1 exactly when v_p(t_i)<0, while the two other C-factor parities sum to the same bit. A negative selected valuation therefore puts p to odd valuation in exactly two C_j factors; a positive selected valuation puts it in zero or two. On q_A, M-42 turns this into 1_{p|G_+}=v_p(C_2C_3) mod 2. This is a cross-triangle global compatibility law, not an obstruction; the q_B/q_C composition bit remains distinct.
+
+
+### M-86 — weighted-star to Euclid-factor incidence
+
+For odd p|N in the all-odd rank-two Kummer-T branch, M-83 gives exactly one p-divisible leg in each matching triangle, and M-25 identifies the unique selected t_i triangle. M-86 resolves the p-divisible leg into its exact Euclid factor: on triangles 1,2, selected t_i has p in m_i-n_i for positive valuation and m_i+n_i for negative valuation; a unit t_j has p in n_j for residue +1 and m_j for residue -1. On triangle 3, selected t_3 has p in n_3 or m_3 according to positive/negative valuation; a unit t_3 has p in m_3-n_3 or m_3+n_3 according to residue +1/-1. Thus the full local leg-to-factor incidence is known. This is a local compatibility dictionary, not global simultaneous realizability. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md and weighted_star_euclid_factor_incidence_audit.py.
+
+
+### M-87 — q_A Gaussian common half-angle twist
+
+For odd p|q_A∩N in the all-odd rank-two T branch, let epsilon_EB=E/B and epsilon_FC=F/C as p-adic unit signs, and let r_2,r_3 be the residues of the two unit half-angle parameters t_2,t_3. The local sign law gives r_2 r_3=rho_1=epsilon_EB epsilon_FC. Hence there is a unique common twist tau_p with r_2=tau_p epsilon_EB and r_3=tau_p epsilon_FC. In F2 this is the rank-two map (g_2,g_3,tau)->(g_2+tau,g_3+tau), with common-flip kernel <111>. M-86 then identifies the exact Euclid factors in triangles 2 and 3. The signed Gaussian channel fixes the product, while tau_p determines which triangle is the compensator. No cross-prime law for tau_p is known. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md and qa_gaussian_common_half_angle_twist_audit.py.
+
+
+### M-88 — B-star genus-five/K4 crosswalk and repeated three-bit operator
+
+The genus-five point induced by a positive perfect cuboid is the common scaling \(U/A\) of the B-star triangles \((A,B,E),(B,C,G),(B,F,D)\), with gcd atoms \(v,e,q_B\). The three genus-five square roots are the corresponding normalized Gaussian hypotenuses multiplied by their atom normalizers and the common scale. The six elliptic-half linear forms form a second K4 on \(\{B,E,G,D\}\). The half-Kummer pairwise-product matrix is exactly the linear part of the affine Gaussian torsion-orientation matrix O2; both have rank two and common-flip kernel, but their arithmetic inputs are not identified. This is a cross-branch structural theorem/corollary inside the existing genus-five, six-atom, and Gaussian families, not a new overarching theorem family or a global obstruction. See GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md and its audit.
+
+
+### M-89 — genus-five infinity divisor/character Hadamard matrix
+
+On the smooth genus-five curve \(y_i^2=\tau^2+d_i^2\) with distinct nonzero \(d_i^2\), the six Kummer half-functions \(L_i=\tau+y_i\) and \(S_{ij}=y_i+y_j\) have divisors supported at the eight rational infinity points. Their orders are \(-\epsilon_i\) and \(-\epsilon_i\epsilon_j\), respectively. Thus their divisor vectors are the six weight-one/weight-two characters of the deck group \((\mathbb Z/2)^3\), i.e. six columns of the 8-by-8 Hadamard table. The omitted weight-three character defines the triple-product genus-two quotient, whose Jacobian supplies the final two elliptic factors in the five-factor decomposition. The displayed divisors are principal and give no new arithmetic obstruction. See GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md and its audit.
+
+
+### M-90 — explicit half on the complementary fifth elliptic factor
+
+The triple-product genus-two quotient has a complementary elliptic quotient \(\mathcal E_B\). The genus-five point induces \(P_B=(\tau^{-2},y_Uy_Vy_W/\tau^3)\), whose three split-cubic Kummer factors are squares. Applying the generic split-cubic halving formula gives an explicit rational half \(Q_B\). Its Kummer coordinates are pairwise products of the weighted sums \(r_U+r_V,r_U+r_W,r_V+r_W\), and the corresponding physical weighted sums satisfy two square-product difference identities and one exceptional \((V^2-U^2)B^2\) product. This gives a correlated five-point/five-half package, not a definition or proof of the paper's full-five descent. See GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md and its audit.
+
+
+**M-90 local corollary.** For odd p dividing V^2-U^2, gcd(U,V)=1 and W^2=U^2+V^2 imply W^2≡2U^2 (mod p), so (2/p)=1 and p≡1 or 7 (mod 8). The 1 mod 8 channel splits in Q(i); the 7 mod 8 channel is inert in Q(i). This is a parameter-prime restriction, not a claim that p|N.
+
+
+### M-91 — affine fifth-factor Kummer gluing and persistence of the common twist
+
+For \(R_{ij}=y_i/(d_i\tau)+y_j/(d_j\tau)\), the exact squareclass identity
+\[
+[R_{ij}]=\left[\frac{d_i+d_j}{2d_id_j\tau}\right]+[L_i]+[L_j]+[S_{ij}]
+\]
+expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer functions plus fixed classes. Substituting into the E_B half's Kummer vector yields an affine formula in the first three pairwise quotient vectors and the \(\Sigma\)-quotient vector, with offset depending only on \(U,V,W\). The stacked 15-by-6 five-factor matrix still has rank 5 and common all-six kernel. Thus the fifth factor supplies an explicit gluing relation but does not remove M-29's common twist. See FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md and its exhaustive audit.
+
+
+**M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.

@@ -1,12 +1,16 @@
+> **ARCHIVAL NOTICE (2026-12-09):** This file is a chronological, append-only research record, not the current status authority. It contains superseded priorities, corrected derivations, and historical claims. Start with [research/STATUS.md](research/STATUS.md), then use [research/CLAIM_LEDGER.md](research/CLAIM_LEDGER.md) and [research/DEPENDENCY_MAP.md](research/DEPENDENCY_MAP.md). Do not infer current priority from the latest numbered section alone.
+
 # Research handoff — perfect cuboid project
+
+**Standing conditional assumptions (added 2026-12-09):** the user authorizes assuming both the standard abc conjecture over Q and full Vojta for algebraic points over number fields. These are working hypotheses, not unconditional theorems. Every dependent result must be labelled conditional; Vojta's exceptional set and the exact height setup must be handled. See [CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md](CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md) and [ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md](ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md).
 
 Last updated: 2026-12-09
 
-This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
+This is the chronological continuation record for the research. It preserves derivations, literature checks, corrections, and historical next tasks. It is not the current status authority and is not a proof of the perfect-cuboid conjecture.
 
-**Current strategic direction (2026-12-09):** pivot the main line from isolated fixed-(m,n) master-hit 2-Selmer calculations to the global positive compatibility surface inside E_N^3, where N=sf(abcg/2). See [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md) for the primary-source audit and detailed task list. The new literature gives fixed-N finiteness and weighted zero density, but not emptiness for every N. Keep the fixed-fiber descent as a supporting computational branch.
+**Historical priority at the time of protocol v1.2 (superseded):** continue the three-parameter product-only normal form and its corrected \\(h_1,h_0,s_0\\) support analysis. The current priority integrates the master-tuple E1 target with the product-only normal form; see [research/STATUS.md](research/STATUS.md). The old crosswalk and its corrected hypotheses remain recorded below for provenance, but should not be treated as the current research queue.
 
-Refinement after locating the public Lean formalization yachi/lean-playground: the next concrete target is the rank-two Kummer relation among the three congruent-number points, not the already-excluded rank-one case. The external formalization records the rank-one pattern and the associated quarter-abscissa/quarter-triangle condition, but marks the corresponding quarter-free statement as unproved. See [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md) for the exact formulas, caveats, and seven parity-pattern plan. The same note records unverified technical audit leads concerning Asiryan's fixed-N finiteness proof; these are not treated as established errors.
+The public yachi/lean-playground formalization and the rank-two Kummer relation remain useful parallel work, especially for understanding the congruent-number obstruction. See RANK_TWO_KUMMER_RESEARCH_2026-12-09.md for formulas and caveats. Do not let that branch displace the product-only primary target. The fixed-fiber descent remains a supporting computational branch.
 
 Latest literature audit: see [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). In particular, Asiryan's October 2026 paper proves that the three congruent-number-curve points associated with any positive cuboid configuration generate a subgroup of rank at least two; this is a necessary condition, not a nonexistence proof. Yelle's January 2026 paper is explicitly exploratory and does not claim a definitive impossibility result. The new audit is based on the primary arXiv texts.
 
@@ -919,27 +923,1094 @@ The companion repository is mrricky22/968-fibers and contains a 90,276,716-byte 
 Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤100. The counts appear to match the same finite set; verify exact conventions and raw lists before claiming identity. See audit §22.
 
 
-## Cross-branch genus-five / K4 bridge (2026-12-10)
+## §40. Fresh internet research update (2026-12-09)
 
-The exact physical-coordinate map to the genus-five curve is now interpreted as the B-star of the physical K4: the common scaling of (A,B,E), (B,C,G), and (B,F,D). The three star atom normalizers are (v,e,q_B); the six half-Kummer linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum operator occurs in the Kummer-half map and the affine torsion-orientation matrix, but their inputs are not identified. Full synthesis and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This does not establish a new global obstruction or define the 968-fiber full-five descent.
+A further literature and archive sweep is recorded in [INTERNET_RESEARCH_UPDATE_2026-12-09.md](INTERNET_RESEARCH_UPDATE_2026-12-09.md). This memo adds:
+- Yi Yu's 2026-12-01 AI-assisted prime–cofactor edge bound (p\le m^2), and the special exclusion of edges (4p^k) for (p\ge5). The paper is not Lean-formalized or human peer-reviewed, and its PDF/proof was not independently checked; treat it as a lead only.
+- Yi Yu's 2026-11-30 AI-derived mod-77 irreducibility family for Sharipov's third polynomial. It is family-specific and not human peer-reviewed; audit before use.
+- A full-PDF check of Asiryan arXiv:2611.10012: the normal form excludes 54/76 nontrivial degree patterns but explicitly does not exclude rational roots. With the cuboid rational-root/square condition, the relevant retained target is the 12 patterns already listed in §§35–37.
+- A deeper AMRAL crystallization cross-check: for (g=p^2q), 105 relations fall into 57 Gaussian-conjugation orbits; 15 are closed elementarily, 20 via a 2-adic gate, and 22 remain open. Closure requires both conjugate relations. Three one-conjugate proof obligations were corrected in the recomputation. The paper explicitly does not close (p^2q).
+- XDG-12's claimed (q\le9p^8) necessary condition and nine fixed-prime subfamilies, marked as not independently rerun.
+- PITC's 54 packages, whose own index says some Lean candidates were not kernel-compiled, some files are withheld, and the archive did not rerun/review packages individually. Do not count those as verified theorems.
+- A conditional Lean framework `umpolungfish/perfect_cuboid` with three explicit descent axioms; not a proof.
 
+**Current priority refinement:** (1) make the 12-pattern rational-root matrix for the third cuboid polynomial; (2) independently audit the prime–cofactor paper before integrating it with the existing edge prime-support theorem; (3) crosswalk AMRAL's 22 open (p^2q) orbits against Rfishmio's formal (p^2q/p^3q) exclusions and XDG-12 without assuming the parameter spaces coincide; (4) continue rank-two Kummer patterns while preserving the separate rank-three case.
 
-## Genus-five infinity divisor matrix (M-89)
-
-At the eight infinity points of the genus-five master-fiber curve, the six Kummer half-functions have divisor orders given by the six weight-one/weight-two characters of (Z/2)^3. The missing triple character defines the genus-two quotient, whose Jacobian contributes the last two elliptic factors. This is a geometric organization result with principal divisors, not a new Selmer obstruction. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
-
-
-## Fifth elliptic factor half (M-90)
-
-The complementary E_B quotient of the triple-product genus-two curve has an induced point with trivial Kummer image and an explicit rational half. Its three weighted-sum Kummer inputs have two square-product difference identities and one exceptional (V^2-U^2)B^2 factor. This completes the correlated five-point/five-half geometry, but does not define the full-five descent or its isogeny gluing. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
-
-
-## Five-factor affine Kummer gluing (M-91)
-
-The fifth E_B Kummer vector is an affine function of the other four quotient Kummer vectors plus a fixed Euclid-triple offset. The 15x6 matrix has rank 5 and the common all-six twist survives. This is a candidate gluing relation for the full-five audit, not a full Selmer computation. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+The internet update was committed on the non-main branch `research/internet-update-2026-12-09`; no existing branch was overwritten.
 
 
-M-91 also composes this affine gluing with M-28's sparse local image: the fifth-factor map identifies opposite sum-K4 edges in three pairs, while the full four-quotient map remains injective on the seven admissible local states. This is a coarser fingerprint, not additional local discrimination. Details: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+Further cross-checks in the internet update: the AtomGit `perfect-cuboid-study` mirror explicitly leaves the O0 octic Jacobian rank (the universal 8-torsion obstruction) unresolved despite a 127,998-parameter torsion scan; this remains numerical evidence only. The separate PC–NTC archive has 64 rounds, was not rerun by its host, and is a lead index rather than an independently verified proof line. See §§9.1–9.2 of the internet update.
 
 
-Cross-branch scope and index integrity snapshot: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/BRANCH_REFRESH_AUDIT_2026-12-10.md.
+## §41. Final sweep: Sharipov frontier and claimed global proof audit
+
+The final internet sweep and source-level checks are in §§10.1–10.7 of [INTERNET_RESEARCH_UPDATE_2026-12-09.md](INTERNET_RESEARCH_UPDATE_2026-12-09.md). Key strategic update:
+
+- Sharipov's **first** degree-8 polynomial conjecture is formally proved in Lean 4 in Google DeepMind's `formal-conjectures` project (2026-08-20).
+- Asiryan's **second** degree-10 polynomial conjecture is claimed proved for all coprime positive (p\ne q) in arXiv:2610.25319 (2026-10-18), using a genus-2 rank-one Chabauty–Coleman argument. It is a substantial, certificate-backed preprint but was not independently replayed in this audit.
+- The **third** degree-12 conjecture remains open. The current yachi Lean source has a many-prime modular criterion with 4,880 kernel-checked table entries over 17 primes and approximately 94.7728% residue-class coverage. This is a new concrete target to intersect with the 12 rational-root-compatible patterns left by Asiryan's 54/76 normal-form theorem.
+
+A public Zenodo/GitHub claim of a Lean proof of global nonexistence was inspected at source level and rejected: its final theorem assumes the key torsion classification and a hand-defined perfection equation, while its parity lemma assumes a particular mod-8 residue pattern. The file does not define a cuboid structure or prove any bridge from the cuboid equations to those assumptions. Do not cite it as a proof. Yelle's January 2026 paper likewise explicitly says it does not claim to resolve the problem.
+
+**Updated top priority:** the PCP-relevant intersection of the third-polynomial 12-pattern list with the 94.7728% Lean modular sieve; then independent reproduction of Asiryan's second-conjecture Magma/3-adic certificates. Full global Kummer work remains important, including rank three. The unrestricted perfect-cuboid problem remains open.
+
+
+## §42. Rational-root-specific modular sieve for the third cuboid polynomial
+
+A new computation supersedes the immediate priority of crossing all 12 PCP-compatible factorization patterns with the irreducibility sieve. Sharipov's Theorem 4.1 (arXiv:1108.5348) says a perfect cuboid yields positive coprime parameters (a,b,u) and a rational root t of the monic integer polynomial P_{a,b,u}; hence t is an integer and the reduction has a linear factor modulo every prime. Here u is the third parameter c of cuboidThreePoly, not a cuboid edge.
+
+The new script THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py computes exactly, for each prime p≤127, the number of triples (a,b,u) mod p for which P has at least one root mod p. For 13≤p≤79 the counts match the degree-one possibility extracted from yachi's Lean-certified factorization tables; the script also reproduces the 94.7727673507% many-prime irreducibility coverage when full subset-sum sets are intersected. Direct exhaustive counts at 7,11,83,89,97,101,103,107,109,113,127 extend the root-only sieve but are not yet kernel-certified.
+
+CRT over all primes p≤127 leaves exactly the fraction
+249363848231057807818302960922816129435827070560709028268171008792869695887107962896293214079028125 / 319146931220379356409311612904875455466584771988968236005754779580884490194584013578152376734515840932067389
+(about 7.81345×10⁻¹⁰, or 0.0000000781345%) of parameter residue triples root-possible at every tested prime. The 17 Lean-table primes 13≤p≤79 alone leave about 2.92109×10⁻⁶. This is a necessary sieve only; each local allowed set is nonempty, so CRT leaves infinitely many integer parameter triples. A test triple (7,280,285) survives the 17-prime sieve and Sharipov's inequalities can be met at t=293, but it is not a root (all admissible integer t=286,...,293 were checked).
+
+Formalization target: if t is an integer root, use the monic divisor X-C(t) and natDegree_mem_lookupSums to prove 1 belongs to every prime's lookupSums. A missing 1 at any prime rules out rational roots. Then formalize the finite root tables, and combine the thin residue condition with Sharipov's inequalities and the global Diophantine constraints. Full details are in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
+
+Priority update: formalize this rational-root criterion first; only return to the 12-pattern intersection if it yields additional information beyond the linear-root sieve.
+
+
+Formal API check: the target Lean source has natDegree_mem_lookupSums; Mathlib has Polynomial.dvd_iff_isRoot, Polynomial.monic_X_sub_C, and Polynomial.exists_integer_of_is_root_of_monic. Thus the core local proof is to take X - C t as the monic degree-one divisor of a root and apply natDegree_mem_lookupSums. A rational root is first converted to an integer root by the integral-root theorem. A concrete uncompiled proof skeleton is in THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md.
+
+
+## §43. Why no fixed finite-prime root sieve can finish
+
+A further exact construction is documented in [FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md](FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md).
+
+For any finite set of primes S, choose N>4 divisible by every p in S and set
+(a,b,u,t)=(N,N+3,N+4,2N). Then gcd(a,b,u)=1; the parameters are positive, distinct and non-exceptional; t>a,b,u; and
+((a+t)(b+t)-2t²)=N²+9N>0. For each p in S, (a,b,u,t)≡(0,3,4,0) mod p, so P_{a,b,u}(t)≡P_{0,3,4}(0)=0 mod p. Yet exact expansion gives
+
+P_{N,N+3,N+4}(2N)=N⁴(5625N⁸+43500N⁷+152750N⁶+195980N⁵+207041N⁴+118992N³+299232N²+435456N+186624)>0.
+
+Thus even a *common integer candidate root* can satisfy every root-mod-p test in any preselected finite prime set, as well as Sharipov's elementary inequalities and gcd condition, without being an actual root. This is a precise obstruction to finishing by merely adding more fixed primes. It does not undermine the sieve's value as a necessary filter; it says the next step must use additional global arithmetic, such as the full parametrization identities, root-height constraints, or descent.
+
+
+## §44. Audit of the 17-prime Lean table entry count
+
+A source-level audit found a documentation mismatch in yachi/lean-playground. `ThirdConjectureMulti.lean` says the 17 imported tables contain 4,880 entries, but the generated headers and actual top-level entry counts in T13, T17, …, T79 sum to **3,861**:
+9, 17, 33, 41, 70, 85, 129, 141, 172, 193, 259, 332, 358, 439, 472, 525, 586.
+Independent SymPy factorization enumeration recovers the same per-prime counts. This is a documentation mismatch, not a theorem failure: the imported entries are still checked by `certTables_ok`. The reported many-prime irreducibility coverage is independently reproduced at 94.7727673507%. Full audit: [LEAN_TABLE_COUNT_AUDIT_2026-12-09.md](LEAN_TABLE_COUNT_AUDIT_2026-12-09.md).
+
+Research consequences:
+- Do not repeat 4,880 as the current count without qualification; use 3,861 entries present in the current imported table files and note the stale source comment.
+- The root-specific sieve counts for p=13,…,79 independently agree with the table-derived degree-one condition.
+- Continue toward global arithmetic/parametrization constraints; the fixed finite-prime root tests have the exact limitation in §43.
+
+
+## 8. Updated strategy after the October 2026 rank theorem and pair-O reduction
+
+The primary text of Valery Asiryan, *On the Rank Condition for Perfect Cuboids*, arXiv:2610.10643, has been read through its proof. It proves that the three points attached to any positive cuboid configuration generate a subgroup of rank at least two, not merely that the ambient curve has rank at least two. The proof repairs a parity gap in Paulsen–West using a geometric signed-sum lemma and Ingram primitive divisors. This is a necessary condition, not a nonexistence result. It fully closes rank zero and rank one, so no further research effort should be spent reproving those cases.
+
+The rank-two Kummer parity audit is the relevant next line. Its seven mod-2 patterns are already classified as necessary squareclass conditions, and the external Lean formalization covers the basic Kummer addition identities. A new consequence has now been added in §8 of RANK_TWO_PARITY_AUDIT_2026-12-09.md: in a two-odd, torsion-O pattern, using that both points lie on the same curve forces each of
+\[
+1-t_i^2\quad\text{and}\quad t_i/N
+\]
+to be rational squares. Hence each selected point gives a positive rational point on the genus-one quartic
+\[
+v^2=1-N^2u^4,
+\]
+birational to \(Y^2=X^3+4N^2X\). This is an exact strengthening of the pair-O branch, but not yet a contradiction; the third point and compatibility equation remain essential. The torsion-T pair branch is different and does not yield the same individual-square conclusion.
+
+### Research process rules
+
+1. **Literature before novelty claims.** Search for the exact reduction, not only broad keywords; inspect primary texts and state what is already established.
+2. **Partition the logical cases.** Keep generated rank two and generated rank three separate. The seven Kummer parity patterns cover rank two only.
+3. **One bottleneck at a time.** Derive a concrete lemma for a named parity branch, then test whether it actually excludes anything. Do not expand a sieve or parameter search without a mechanism that could prove a universal statement.
+4. **Independent verification.** Use symbolic algebra and exact rational calculations to catch sign/normalization errors, then prove the resulting identities on paper. External Lean results are references until independently built and audited.
+5. **A useful negative result must change the plan.** If a local condition is compatible or merely repackages known data, record that and stop repeating it.
+6. **No global overclaim.** Fixed-parameter finiteness, density zero, finite searches, and rank lower bounds are all compatible with the existence of an isolated perfect cuboid.
+
+### Current priority
+
+The best immediate target is the two-odd, torsion-O branch: combine its new quartic points with the formula
+\[
+t_3=\frac{1-t_1t_2}{t_1+t_2}
+\]
+and the same-curve condition \(N\eta_3^2=t_3(1-t_3^2)\). Determine whether this creates a genus-one or higher-genus covering with a tractable descent. In parallel, keep the torsion-T and all-odd branches open. The generated-rank-three case remains a separate global intersection problem on the compatibility surface in \(E_N^3\); no rank-two Kummer relation applies there.
+
+
+## §45. Rank-two relation correction and quarter-triangle valuation filter
+
+The pair-O quartic is a standard 2-isogenous reformulation, not a new obstruction; see §8.1 of RANK_TWO_PARITY_AUDIT_2026-12-09.md. The exact rank-two relation also has arbitrary odd coefficients in its odd positions. In particular, a pair-O pattern gives
+[
+r_1Q_1+r_2Q_2+2kQ_3=O,qquad r_1,r_2	ext{ odd},
+]
+not generally (Q_1+Q_2+2kQ_3=O). Writing (r_1=2u+1,r_2=2v+1) yields (Q_1+Q_2in2H), with (H=langle Q_1,Q_2,Q_3angle); it does not identify the half as a multiple of (Q_3). This correction and the general subset formula are in §9 of RANK_TWO_PARITY_AUDIT_2026-12-09.md. No useful bound on the odd coefficients has been found, so do not continue the EDS idea by treating them as 1.
+
+A separate, concrete conditional filter has been derived from the open quarter-triangle branch in the external yachi Lean project. If (T_1=(ag,bc,de)) is a quarter triangle and (k=gcd(ag,bc)), then (ag/k) is a square. For each prime (pmid a), with (A=v_p(a),B=v_p(b),C=v_p(c),G=v_p(g)), primitivity (gcd(a,b,c)=1) gives the exact necessary conditions:
+- if (pmid b), then (p
+mid c,g) and (A-min(A,B)) is even;
+- if (pmid c), then (p
+mid b,g) and (A-min(A,C)) is even;
+- if (p
+mid bc), then (A+G) is even; in particular, odd (A) forces (pmid g,f).
+
+The full derivation and limitations are in QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md. This is only a conditional valuation filter; it does not contradict known prime-support results or prove Theorem K. It must not be described as a new global obstruction.
+
+**Priority change:** deprioritize pair-O unless the paired quartic points and the third-point condition yield a descent beyond the standard 2-isogeny. For the quarter-triangle route, seek an independent global restriction on the indicated common prime support/valuation patterns, not another restatement of the quartic or Gaussian identities. Keep rank three separate and preserve the open status of the perfect-cuboid problem.
+
+
+## §46. Research-procedure audit and corrective protocol (2026-12-09)
+
+The continuation immediately preceding this section did **not** meet the project's own research-process rules. The failure is procedural, not a claim that the local mathematics is false:
+
+1. It pursued a narrow 3-adic refinement in the all-odd torsion-(T) rank-two branch without first reconciling the README's active unrestricted common-hypotenuse line with the later rank-two task notes.
+2. It did not first state the global coverage gap: generated rank three is untouched by rank-two Kummer relations, and most rank-two parity/target cases remain open.
+3. It added a local necessary condition and local examples, but did not perform a targeted prior-art search before recording it. Novelty is therefore unassessed.
+4. At the time this audit was first written, it had corrected a structural assertion in `torsion_t_branch_real_component_audit.py` but had **not yet** executed the repository script. The conversational statement that the polynomial identities and mod-7 audit had already been independently rechecked was too strong. This verification gap was subsequently closed by executing the fetched source contents, as recorded under "Verification status after the procedure correction" below; that execution is still not an independent Magma/Sage/Lean proof check.
+5. It treated persistence as a reason to keep extending the current branch rather than applying the handoff's stopping rule and asking whether the work changed the unrestricted problem.
+
+The 3-adic asymmetry note is retained as a **strict local necessary condition** with exact local examples. It is not a branch elimination, its novelty is not established, and it should not displace the unrestricted line.
+
+### Corrective action
+
+`RESEARCH_PROTOCOL.md` is now the governing procedure. The README links it. At the time §46 was first written, it selected the unrestricted common-hypotenuse system as the default target. That choice was premature: it did not reconcile the prior-art audit in §§16–17 of the common-hypotenuse note with the broader product-only reduction in handoff §27 and GITHUB_LANDSCAPE_AUDIT §§2–2.4. Section §47 supersedes that priority.
+
+### Verification status after the procedure correction
+
+The exact source contents of both `torsion_t_branch_3adic_asymmetry_audit.py` and the corrected `torsion_t_branch_real_component_audit.py` were executed in a fresh Python kernel after being fetched from this branch. Both passed:
+- the 3-adic examples satisfy exact rational compatibility, even valuations and square unit residues for the individual curve terms and the three product squareclasses;
+- the real-component audit's polynomial identities, halving quartic identity, mod-7 nonroot check, nonsingular specialization discriminant factorization, and endpoint inequality all passed.
+
+This is an execution of the fetched source contents, not an independent Magma/Sage/Lean verification of the mathematical proofs. The 3-adic asymmetry still has no targeted prior-art search, so no novelty claim is warranted. Do not continue this local branch unless it combines with global denominator/height information or eliminates a genuine case.
+
+No complete proof has been obtained. This section records a process correction, not mathematical progress toward nonexistence.
+
+
+## §47. Priority arbitration and first audit of the product-only branch (2026-12-09)
+
+### 47.1 Reconcile the contradictory priorities
+
+A fresh repository-wide read found a contradiction that the previous procedure correction had failed to resolve:
+- README and protocol §9 named the common-hypotenuse line as primary.
+- The common-hypotenuse note §§16–17 explicitly says its Gaussian-state, common-hypotenuse and basic 2-adic mechanisms substantially overlap the AMRAL (p^2q) orbit programme, and should be paused unless a named open orbit is resolved or a factorization-uniform theorem is obtained.
+- GITHUB_LANDSCAPE_AUDIT §§2–2.4 and handoff §27 identify the Kantharr three-parameter product-only reduction as the primary new global-facing line, with an exhaustive normal form and a concrete unresolved branch.
+- DIRECTION_REVIEW §6 recommends the congruent-number compatibility surface as a separate global line; its rank-two/rank-three distinction remains important, but it does not erase the later product-only reduction.
+
+The earlier §46 decision to make common-hypotenuse the default was therefore not adequately justified. The current primary line is now the **three-parameter product-only reduction**. The common-hypotenuse formulation is retained as a supporting equivalence but paused because its central mechanism is already developed in prior work. This is a priority choice based on coverage, specificity of the residual problem, and novelty leverage—not a theorem that the product-only route will succeed.
+
+### 47.2 Target card
+
+**Universal target:** prove that no primitive perfect cuboid exists.
+
+**Exhaustive reduction being audited:** the external Kantharr Lean source normalizes every cuboid to (x>y>z>0), (x,y,z) odd and primitive; proves the (y^2=xz) subfamily impossible by an elementary quartic descent; and reduces every remaining hypothetical cuboid to the product-only case (y^2\ne xz), with
+[
+R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2,\quad
+Q=x^2z^2+y^2z^2-x^2y^2>0,
+]
+and the branch equation
+[
+A^2(xyz-\kappa)=xyz(x^2+y^2-z^2).
+]
+Its `ConverseFull.lean` gives an exact no-bad-prime criterion for integrality. The source files `Master.lean`, `Quartic.lean`, `Converse.lean`, `Valuation.lean`, `ConverseFull.lean`, and `Kernels.lean` were inspected. This remains a source-level audit; the external Lean project has not been built independently here.
+
+**Remaining bottleneck:** exclude the product-only configurations satisfying the square-radicand, positive-branch, integer-square, and no-bad-prime conditions. The Route F code's relevant candidate variables are
+[
+h=\gcd(m,\kappa),\quad m_1=m/h,\quad k_1=\kappa/h,\quad d=m_1-k_1,\quad e=S/d.
+]
+A hypothetical cuboid forces (d\mid S), (A^2=m_1e), and the square conditions on (m_1,e). The unresolved task is to prove that no product-only triple satisfies all these constraints, not merely to find more local filters.
+
+**Falsifier:** any exact product-only triple with (R=\kappa^2), (Q>0), (d\mid S), both (m_1) and (e) squares, and no bad prime would refute the proposed exclusion. A local residue class alone is not a counterexample; it must satisfy the exact global integer conditions.
+
+### 47.3 Exact valuation synthesis: every hypothetical cuboid has (m_1) square
+
+Let (m=xyz), (S=x^2+y^2-z^2), (h=\gcd(m,\kappa)), and (m_1=m/h). The following is a hand-proved corollary of the external source's existing identities and valuation lemmas; novelty is **not established**.
+
+For a hypothetical cuboid, (A^2Q=m(m+\kappa)), (A^2(m-\kappa)=mS), and (\kappa^2=R).
+
+For a prime (p\mid m), primitivity means that (p) divides exactly one or exactly two of (x,y,z).
+
+- If (p\mid x) and (p\nmid yz), then (Q\equiv y^2z^2\not\equiv0\pmod p). Put (a=v_p(x)), (b=v_p(\kappa)). Then
+  [
+  v_p(m_1)=\max(a-b,0).
+  ]
+  If (b<a), the identity (A^2Q=m(m+\kappa)) gives (v_p(A^2)=a+b), which has the same parity as (a-b). If (b\ge a), (v_p(m_1)=0). Thus (v_p(m_1)) is even because (A^2) is a square. The cases where the unique variable is (y) or (z) follow from (Q\equiv x^2z^2) or (Q\equiv -x^2y^2\pmod p).
+
+- If (p\mid x,y) and (p\nmid z), then (S\not\equiv0\pmod p) and (U=(x^2-z^2)(y^2-z^2)\not\equiv0\pmod p). If (a=v_p(x)\ne b=v_p(y)), then (v_p(\kappa)=\min(a,b)); the branch equation gives (v_p(A^2)=\max(a,b)), which is also (v_p(m_1)). If (a=b=e_0), write (x=p^{e_0}x_0), (y=p^{e_0}y_0). If (p\mid x_0^2+y_0^2), the source's `pair_bad` lemma contradicts the cuboid divisibility (p^{e_0}\mid A^2). Otherwise (v_p(\kappa)=e_0) and (v_p(A^2)=v_p(m_1)=e_0). Hence this exponent is even. The pairs ((x,z)) and ((y,z)) use the same argument with the minus sign and the corresponding unit factor.
+
+Therefore every prime exponent in (m_1) is even:
+[
+\boxed{m_1\text{ is a perfect square}.}
+]
+Since (d=m_1-k_1), (gcd(m_1,k_1)=1), and (A^2d=m_1S), one gets (d\mid S) and (A^2=m_1e) with (e=S/d). Thus (e) is also a perfect square.
+
+This does **not** eliminate the product-only branch. It makes precise why both square tests are necessary. It also shows that an odd-exponent prime of (m_1) supported on two variables is not an automatic escape: unequal exponents give the exact maximum-exponent valuation; equal exponents are either the bad-prime exclusion or the good exact-valuation case.
+
+### 47.4 Exact computational audit
+
+The first execution attempt timed out because the script factored every coordinate inside the innermost cubic loop. That was a genuine audit-script performance defect; the script was corrected to factor coordinates only after the exact (R=\kappa^2), (Q>0) filters pass. The corrected fetched source was then executed in a fresh Python kernel. It passed for (x\le1500), with:
+- 20 product-only primitive (R)-square triples having (Q>0);
+- 82 prime-coordinate incidences checked;
+- 51 one-coordinate cases with (v_p(\kappa)<v_p(x_i));
+- 4 one-coordinate cases with (v_p(\kappa)\ge v_p(x_i));
+- 13 two-coordinate unequal-exponent cases;
+- 13 two-coordinate equal-exponent good cases;
+- 1 two-coordinate equal-exponent bad case.
+
+All exact rational valuation assertions and both branch identities passed. This is a finite consistency audit, not a proof and not an independent formal verification. The script's current SHA on the research branch is `bdcee221158ce2b5599e7fcdf78e4013da0fde7f`.
+
+### 47.5 Scope and next step
+
+The result above is a synthesis of the source's `A_sq_mul_Q`, `onevar`, `twovar_lt`, `twovar_eq_good`, and `twovar_eq_bad` mechanisms. It may overlap the unpublished Odom paper's Route F / Proposition 6.1 work; no novelty claim is made. The immediate research task is to derive a genuinely new global restriction on the simultaneous square conditions (m_1=r^2), (e=s^2), the squarefree kernels ((\alpha,\beta,\gamma)), and the no-bad-prime condition. Do not merely rerun a larger bounded scan or repeat the local valuation bookkeeping.
+
+A useful exact repackaging of this remaining system is obtained by writing (m_1=r^2), (e=s^2), (k_1=k), (d=r^2-k). Then
+[
+m=xyz=hr^2,quad \kappa=hk,quad S=(r^2-k)s^2,
+]
+and the identity (m^2-\kappa^2=SQ) gives
+[
+\boxed{h^2(r^2+k)=s^2Q.}
+]
+Here (0<k<r^2), (gcd(r,k)=1), (r,s) are odd, and (k) is divisible by (16) (since (v_2(R)\ge8), (h) is odd, and (kappa^2=R)). From the kernel decomposition (R=(\alpha\beta u_1^2)(\alpha\gamma u_2^2)(\beta\gamma u_3^2)), with (\gcd(\alpha\beta\gamma,m)=1), one has (\alpha\beta\gamma\mid k), because (h\mid u_1u_2u_3). This is a concrete coupled Diophantine system to attack; no contradiction has been derived from it yet.
+
+
+## §48. Prime-support split in the coupled square system (2026-12-09)
+
+A further hand deduction from the coupled system in §47.5 is recorded in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`.
+
+For every hypothetical product-only cuboid, with
+\[
+m=hr^2,\quad \kappa=hk,\quad S=(r^2-k)s^2,\quad
+h^2(r^2+k)=s^2Q,
+\]
+primes dividing exactly one coordinate satisfy (v_p(s)\ge v_p(h)); primes dividing exactly two coordinates with unequal coordinate valuations satisfy (v_p(s)=0); equal-valuation two-coordinate primes satisfy (v_p(Q)=2v_p(h)) and (v_p(r^2+k)=2v_p(s)) in the good-pair case. Thus the part (h_1) of (h) supported on one-coordinate primes divides (s).
+
+This is a genuine structural refinement of the square-system bookkeeping, but **not** a global obstruction: it neither bounds (h_1) nor eliminates equal-valuation two-coordinate support. No novelty claim is made. The exact note includes the proof and the remaining gap.
+
+A separate enumeration through (x\le1500) found 20 primitive product-only triples with (R) square and (Q>0), but none had (m/h) square. This is a bounded observation only; it is not used to establish §48 and must not be presented as a global result.
+
+**Next target:** turn (h_1\mid s) into a size/divisibility contradiction using the explicit coordinate expressions for (S) and (Q), or prove that the equal-valuation two-coordinate primes cannot supply the missing support. If neither yields a global inequality or descent, do not keep extending the local classification.
+
+
+The note also records a coordinate-difference corollary. If (h_1=H_xH_yH_z) groups the one-coordinate prime powers according to which coordinate they divide, then
+\[
+H_x^2\mid y^2-z^2,\qquad
+H_y^2\mid x^2-z^2,\qquad
+H_z^2\mid x^2+y^2.
+\]
+This follows from (h_1\mid s), hence (h_1^2\mid S), and subtracting the square of the coordinate divisible by the relevant prime power. It gives simultaneous divisibility constraints on the three factors of (R), but no contradiction has yet been extracted.
+
+
+### Notation clarification
+The factors previously denoted (H_x,H_y,H_z) in the coordinate-difference corollary are renamed (D_x,D_y,D_z). They are ordinary positive-integer prime-support factors, not generalized harmonic numbers. Accordingly, the divisibilities are (D_x^2\mid y^2-z^2), (D_y^2\mid x^2-z^2), and (D_z^2\mid x^2+y^2). The dedicated note has been corrected to use only (D_x,D_y,D_z).
+
+
+### §48 correction and strengthening (same date)
+A careful recheck of the equal-valuation two-coordinate case found and corrected a mistake in the first version of the support-split note. If (p^a) divides exactly two coordinates in the good-pair case, then (v_p(m)=2a), (v_p(h)=a), and (v_p(m_1)=a). Since (m_1=r^2), (a) is even and (v_p(r)=a/2>0); meanwhile (p\nmid k). Thus (r^2+k) is a p-adic unit, and the coupled equation forces (v_p(s)=0). The earlier statement that (r,k) were both units and that equal-support primes might divide (s) was wrong.
+
+The corrected exact support statement is therefore
+\[
+\boxed{\gcd(h,s)=h_1},
+\]
+where (h_1) is the part of (h) supported on primes dividing exactly one coordinate. Every two-coordinate prime is absent from (s), whether its coordinate valuations are unequal or equal (the bad equal case is impossible). The note was corrected and now uses (D_x,D_y,D_z), not (H_x,H_y,H_z), for the coordinate-support factors. This is a structural sharpening, still not a global contradiction.
+
+
+## §49. Full coprimality and common quotient (2026-12-09)
+
+A further recheck uses the actual defining product
+(R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2), not just the branch equation.
+
+If (p) divides exactly one coordinate, all three factors of (R) are p-adic units. Hence (p\nmid\kappa), (p\nmid h), and the square condition (m/h=r^2) gives (p\mid r). Also (Q) is a p-adic unit and (r^2+k) is a unit, so (h^2(r^2+k)=s^2Q) forces (p\nmid s). For primes dividing exactly two coordinates, the unequal-valuation case and the good equal-valuation case both force (p\nmid s); the bad equal case is impossible. Therefore
+[
+\boxed{\gcd(s,m)=1}.
+]
+In particular (gcd(s,h)=gcd(s,r)=1).
+
+It follows from (h^2(r^2+k)=s^2Q) and (gcd(s,h)=1) that (s^2\mid r^2+k). Defining (t=(r^2+k)/s^2), the same equation yields the common-quotient system
+[
+\boxed{r^2+k=t s^2,\qquad Q=t h^2,\qquad S=(r^2-k)s^2.}
+]
+Also (gcd(s,k)=1), since (gcd(s,r)=1) and the first equation precludes a prime dividing both (s,k).
+
+This supersedes the tentative nontrivial (h_1,D_x,D_y,D_z) line: the one-coordinate part of (h) is actually empty, so those factors are all 1. The corrected proof and common-quotient reformulation are in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`. Still no contradiction has been derived; the next question is whether (Q=t h^2) and (r^2+k=t s^2), with the coordinate definitions of (Q,S), force a global obstruction.
+
+
+## §50. The common quotient avoids every coordinate prime (2026-12-09)
+
+The common quotient in §49 satisfies the additional exact restriction
+\[
+\boxed{\gcd(t,xyz)=1.}
+\]
+For a prime dividing exactly one coordinate, all three factors of \(R\) and the value of \(Q\) are p-adic units, so \(p\nmid hQ\), and \(Q=t h^2\) gives \(p\nmid t\). If a prime divides exactly two coordinates with unequal valuations \(a\ne b\), the unique lowest-valuation term of \(Q\) has valuation \(2\min(a,b)\), while the factors of \(R\) give \(v_p(h)=\min(a,b)\). In the equal-valuation good-pair case, the normalized pair factor is a unit, giving the same equality \(v_p(Q)=2v_p(h)\); the equal bad-pair case is already excluded by the pair-bad lemma. Thus \(v_p(t)=0\) in every case.
+
+This proof is recorded in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md, now updated on the research branch. Together with §49:
+\[
+\gcd(s,m)=\gcd(t,m)=1,\quad
+r^2+k=t s^2,\quad Q=t h^2,\quad S=(r^2-k)s^2.
+\]
+This is a useful support separation, but not yet a global obstruction. Do not claim that it proves nonexistence or that the resulting system has no integer solutions without the remaining coordinate compatibility conditions.
+
+
+## §51. Coprimality among the reduced parameters (2026-12-09)
+
+From §50 and \(r^2+k=t s^2\), one also gets
+\[
+\gcd(t,k)=\gcd(t,r^2-k)=1.
+\]
+For the first identity, a common prime divisor of t and k would divide r², contradicting \(\gcd(t,r)=1\). For the second, a common prime divisor of t and r²−k also divides r²+k, hence 2r²; since t is odd and coprime to r, this is impossible. Thus t is coprime to \(r k(r^2-k)h\). This remains a necessary-condition package, not an obstruction; primes common to t and s remain possible.
+
+
+## §52. Quartic support for primes shared by s and t (2026-12-09)
+
+The residual overlap \(\gcd(s,t)\) has a stronger exact constraint. With
+\[
+r^2+k=ts^2,\quad Q=th^2,\quad S=(r^2-k)s^2,
+\]
+we have \(\gcd(t,r^2-k)=\gcd(t,h)=1\). The identity
+\[
+F(x,y):=x^4+x^2y^2+y^4=Q+S(x^2+y^2)
+\]
+therefore yields, prime by prime,
+\[
+\boxed{\gcd(s^2,t)\mid F(x,y).}
+\]
+Indeed, for \(p\mid\gcd(s^2,t)\), if \(a=v_p(s)\) and \(b=v_p(t)\), then \(v_p(S)=2a\), \(v_p(Q)=b\), and hence \(v_p(F)\geq\min(2a,b)\).
+
+The factorization
+\[
+F(x,y)=(x^2+xy+y^2)(x^2-xy+y^2)
+\]
+shows that each prime in this overlap is allocated to one of the two Eisenstein norm factors. From the preceding modular argument, every such prime is \(1\pmod3\), and it is coprime to \(xyz\); hence it cannot divide both factors, whose difference is \(2xy\).
+
+This sharpens the remaining overlap condition but does not prove \(\gcd(s,t)=1\). It is a divisor constraint, not a contradiction.
+
+
+## §53. Shared-prime refinement with the corrected quotient
+
+Use the corrected normalization
+\[
+h=h_1h_0,\qquad s=h_1s_0,\qquad
+r^2+k=ts_0^2,\qquad Q=th_0^2,
+\]
+where \(h_1\) is the part of \(h\) supported on one-coordinate primes, \(h_0\) is the product of the three pairwise coordinate gcds, and \(\gcd(h_0,s_0)=1\). If \(p\mid\gcd(s_0,t)\), then \(p\nmid m\), \(p\) is odd, \(p^3\mid r^2+k\), and \(p\mid S,Q\). The resulting roots of \(u^2\pm u+1=0\) give
+\[
+\boxed{p\equiv1\pmod3,\qquad \left(\frac{-k}{p}\right)=1.}
+\]
+Do not use the old \(p\equiv1\pmod{12}\) claim or the old unnormalized quotient \((r^2+k)/s^2\). Full proof: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
+
+## §54. Correct p-adic package at a shared prime
+
+For \(p\mid\gcd(s_0,t)\), put \(a=v_p(s_0)\), \(b=v_p(t)\). Then
+\[
+v_p(r^2+k)=b+2a,\quad p^{b+2a}\mid r^2+k,\quad
+p^{2a}\mid S,\quad p^b\mid Q.
+\]
+The valid residue conditions are \(p\equiv1\pmod3\) and \((-k/p)=1\). There is no unconditional conclusion \(p\equiv1\pmod{12}\) or \((k/p)=1\).
+
+## §55. Correct prime-support and gcd identities
+
+Let \(h_1\) be the one-coordinate prime-power part of \(h\), and \(h_0=h/h_1\). Then
+\[
+\boxed{\gcd(h,s)=\gcd(s,m)=h_1,\qquad
+h_0=\gcd(x,y)\gcd(x,z)\gcd(y,z).}
+\]
+Consequently
+\[
+\boxed{h_0^2\mid m,\quad h_0\mid r^2,\quad
+\operatorname{rad}(m)\mid r h_1,\quad
+\gcd(Q,m)=h_0^2.}
+\]
+The earlier claims \(\gcd(h,s)=1\), \(\gcd(s,m)=1\), \(\operatorname{rad}(m)\mid r\), \(h^2\mid m\), and \(\gcd(Q,m)=h^2\) are withdrawn. See the correction note for the one-coordinate equality case.
+
+## §56. Correct LCM formulation
+
+The pairwise gcd product is \(h_0\), not necessarily \(h\). Thus
+\[
+\boxed{\operatorname{lcm}(x,y,z)=m/h_0=h_1r^2.}
+\]
+The earlier formula \(\operatorname{lcm}(x,y,z)=r^2\) is withdrawn unless a separate proof establishes \(h_1=1\).
+
+## §57. Correct primitive difference-of-three-squares representation
+
+Define
+\[
+U=xz/h_0,\quad V=yz/h_0,\quad W=xy/h_0.
+\]
+Then
+\[
+\boxed{t=U^2+V^2-W^2,\quad
+\gcd(U,V,W)=\gcd(t,UVW)=1,\quad U,V,W\text{ odd}.}
+\]
+The old definitions with denominator \(h\) and the old quotient \(Q=th^2\) are withdrawn. The corrected proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md.
+
+## §58. Master-tuple literature crosswalk and correction (2026-12-09)
+
+Peschmann arXiv:2604.28072 §2.1–2.2 proves the master-tuple gcd splitting \(g_+g_- = \gcd(U_1,U_2)\), \(\gcd(g_+,g_-)=1\), where \(g_+=\gcd(am+bn,an+bm)\), \(g_- = \gcd(am-bn,an-bm)\), and factors the space-diagonal expression into the product of two sums of squares. This is strong methodological prior art for valuation splitting, though not the same literal formula as our \(h=\gcd(x,y)\gcd(x,z)\gcd(y,z)\). Peschmann Theorem 1.2 classifies every primitive Euler brick by a master tuple; our all-odd \(x,y,z\) are not the physical edges (which have exactly one odd member), and an explicit map from Kantharr's three-parameter normal form to Peschmann's \((a,b,m,n)\) remains to be derived. Full comparison and correction are in PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md.
+
+Correction: the earlier chat's claim \(p\equiv1\pmod{12}\) for \(p\mid\gcd(s,t)\) was overstated. The proof gives \(p\equiv1\pmod3\), with both classes 1 and 7 mod 12 possible. The valid additional condition is \((-k/p)=1\), from \(p^3\mid r^2+k\), not \((k/p)=1\) unconditionally. The p=3 case is excluded by \(S\not\equiv0\pmod3\).
+
+## §59. Corrected master-tuple crosswalk
+
+The direct Peschmann identities
+\[
+x=v(a-b)^2,\qquad y=u(m_0-n)^2,\qquad A=guv
+\]
+remain valid, as does the product-only identity \(A=rs\). Hence \(rs=guv\). However, the old inference \(s\mid g\) is not justified.
+
+Define \(\sigma\) to be the part of \(s\) supported on primes outside \(m=xyz\):
+\[
+\sigma=\prod_{p\nmid m}p^{v_p(s)}.
+\]
+Since \(r^2\mid m\), \(u\mid y\), and \(v\mid x\), the equation \(rs=guv\) shows that \(\sigma\) is exactly the part of \(g\) supported outside \(m\). For \(p\mid\sigma\), \(p\nmid uv(a-b)(m_0-n)\) and \(p\mid U_1,U_2\), hence \(p\mid a+b,m_0+n\). Therefore
+\[
+\boxed{\sigma\mid d_{++}:=\gcd(a+b,m_0+n),\quad
+\sigma\mid g_-,\quad \sigma^2\mid L.}
+\]
+Also the direct cross-factor divisibilities
+\[
+d_{--}^2\mid\gcd(x,y),\qquad d_{+-}^2\mid y,\qquad d_{-+}^2\mid x
+\]
+remain valid. The old claims \(s\mid g\), \(s\mid d_{++}\), and \(s\mid g_-\) are withdrawn; replace \(s\) by \(\sigma\) only for the outside-\(m\) part.
+
+## §60. Residual master-gcd factor: corrected partial bounds
+
+Write \(d_{++}=\sigma q_0\), where \(q_0\) is supported on primes dividing \(m\). The old proof of \(q_0^2\mid z\) used \(\gcd(s,m)=1\), which is false in the one-coordinate equality case. That stronger conclusion is withdrawn.
+
+A corrected prime-by-prime analysis gives
+\[
+\boxed{q_0\mid z s_0,\qquad q_0^2\mid z s^2.}
+\]
+Together with \(d_0^2\mid xy\), where \(d_0=d_{--}d_{+-}d_{-+}\), this yields
+\[
+\boxed{(g/\sigma)^2\mid xyz\,s^2=m s^2.}
+\]
+For \(p^e\Vert q_0\), put \(\alpha=v_p(a+b)\), \(\gamma=v_p(m_0+n)\), \(e=\min(\alpha,\gamma)\), \(M=\max(\alpha,\gamma)\), and \(d=|\alpha-\gamma|\). If \(d>0\), either \(p\mid z\) with \(v_p(z)=2M\), or \(p\nmid z\) with \(v_p(\kappa)=v_p(m)=d\), \(v_p(s)=M\), and \(v_p(s_0)=e\). If \(d=0\), then \(p\mid z\) only; the three cases \(b=v_p(\kappa)<,>,=c=v_p(z)\) give the exact allocations recorded in the correction note.
+
+Full proof and local table: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. Do not strengthen this to \(q_0^2\mid z\) or \((g/\sigma)^2\mid m\) without a new argument.
+
+**Next target:** exploit the exact local allocation of \(q_0\)-primes, especially the \(d>0,p\nmid z\) case where the entire \(p^e\) contribution moves into \(s_0\).
+
+## §61. Parallel line: all-odd Kummer-T prime allocation
+
+This is a supporting congruent-number/Kummer branch, not the primary product-only direction. In the all-odd Kummer target \(T=(N,0)\) case, the corrected Kummer conditions give
+\[
+[q]=[N],\qquad A_t=\prod_i(1+t_i)\in\mathbb Q^{*2},\qquad
+B_t=\prod_i(1-t_i)\in\mathbb Q^{*2}.
+\]
+For every prime \(p\mid N\), exactly one of \(v_p(t_1),v_p(t_2),v_p(t_3)\) is nonzero, and that valuation is odd. For reduced fractions \(t_i=a_i/b_i\), this gives \(N\mid\prod_iD_iS_i\), where \(D_i=b_jb_k-a_ja_k\), \(S_i=b_jb_k+a_ja_k\). Full proof: TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md. This is not a cuboid nonexistence result.
+
+## §62. Audit of Asiryan's fixed-N real-coset lemma
+
+The v2 primary text of Asiryan arXiv:2609.38650 was checked directly. The apparent gap in the three-nonconstant-projection case of Lemma 2 is not present: with \(A_i\) the inverse image of \(T_+=(N,0)\) and \(Z_i\) the inverse image of \(O\), the angle identity gives \(A_i\subseteq Z_j\cap Z_k\), and the \(A_i\) are pairwise disjoint. For fixed \(j\), \(A_i,A_k\subset Z_j\) therefore give \(n_j\ge n_i+n_k\), cyclically, an impossibility. The constant-projection case and rational-coset reduction were also checked. See ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md. This audit resolves that specific review concern; it does not independently reprove the cited quantitative Mordell–Lang theorem. The fixed-N conclusion remains finiteness, not emptiness.
+
+## §63. Parallel-line denominator-height corollary
+
+In the all-odd Kummer-T branch, with \(H=b_1b_2b_3\) and \(q=t_1t_2t_3\), the local allocation and \(q/N\) squareclass give \(N\mid qH^2\). Compatibility gives \(q<1/(3\sqrt3)\), hence
+\[
+\boxed{H^2>3\sqrt3\,N.}
+\]
+This is only a denominator-height lower bound in the parallel congruent-number branch. It does not replace or advance the primary product-only target. Full derivation is in TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md.
+
+
+
+## §64. Critical one-coordinate support correction and next primary target
+
+A direct audit of PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md found that its later claim “one-coordinate p implies p divides none of the factors of R” is false. A prime dividing exactly one coordinate can divide the sum/difference of squares of the other two unit coordinates. Diagnostic witness:
+\[
+(x,y,z;p)=(355,331,325;13),\quad
+v_{13}(x^2+y^2)=2,\quad v_{13}(\kappa)=v_{13}(m)=1.
+\]
+This witness satisfies the odd/ordered/primitive, \(R\)-square, \(Q>0\), and \(m>\kappa\) candidate conditions, but its branch value \(A^2=mS/(m-\kappa)\) is not a rational square; it is a counterexample to the factor-unit inference, not a cuboid.
+
+The fetched product-only audit script was executed in Python through \(x\le1500\); it passed its assertions and returned:
+- 20 \(R\)-square, \(Q>0\) candidates;
+- 51 one-coordinate cases with \(v_p(\kappa)<v_p(m)\);
+- 4 one-coordinate cases with \(v_p(\kappa)\ge v_p(m)\);
+- 13 two-coordinate unequal cases;
+- 13 two-coordinate equal-good cases;
+- 1 two-coordinate equal-bad case;
+- 82 prime instances total.
+
+The original support-split lemma remains valid. Its correct consequence is
+\[
+h_1=\text{the one-coordinate prime-power part of }h,\quad
+h_0=h/h_1,\quad s_0=s/h_1,
+\]
+\[
+\gcd(h,s)=\gcd(s,m)=h_1,\qquad \gcd(h_0,s_0)=1.
+\]
+The normalized equations are
+\[
+m=h_1h_0r^2,\quad \kappa=h_1h_0k,\quad
+S=(r^2-k)h_1^2s_0^2,\quad
+h_0^2(r^2+k)=s_0^2Q.
+\]
+Thus \(t=(r^2+k)/s_0^2\) is an integer and \(Q=th_0^2\), with \(\gcd(t,m)=1\). Do **not** infer \(\gcd(s_0,m)=1\); at a one-coordinate prime with \(a=v_p(m)\), \(b=v_p(\kappa)\), one has \(v_p(s_0)=0\) if \(b\ne a\), while for \(b=a\), \(v_p(s_0)=\tfrac12v_p(r^2+k)\), which can be positive.
+
+The correct pairwise-gcd and LCM identities are
+\[
+h_0=\gcd(x,y)\gcd(x,z)\gcd(y,z),\qquad
+\operatorname{lcm}(x,y,z)=h_1r^2.
+\]
+The primitive difference-of-three-squares variables are \(U=xz/h_0,V=yz/h_0,W=xy/h_0\), giving \(t=U^2+V^2-W^2\). The old claims \(h_1=1\), \(\gcd(s,m)=1\), \(\operatorname{rad}(m)\mid r\), \(h^2\mid m\), \(Q=th^2\), and the old \(q^2\mid z\) master-tuple conclusion are withdrawn.
+
+Full proof and corrected master-tuple scope: PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md. The original support-split note now has a warning and its invalid continuation has been removed.
+
+****Next primary task:** combine the exact \(h_1\)-placement in §65 with the local \(q_0\)-allocation in §60 to obtain a global divisibility or contradiction. Do not assume \(h_1=1\), and do not restore the residual \(q_0^2\mid z\) claim.
+
+
+
+## §65. One-coordinate h_1 placement in the master tuple
+
+A further prime-by-prime comparison of the direct formulas
+\[
+x=v(a-b)^2,\quad y=u(m_0-n)^2,\quad A=guv=rs
+\]
+with the corrected one-coordinate valuation table proves
+\[
+h_1=h_{1,x}h_{1,y}h_{1,z},\quad
+h_{1,x}=\gcd(h_1,v),\quad
+h_{1,y}=\gcd(h_1,u),\quad h_{1,z}\mid d_{++},
+\]
+with pairwise-coprime factors. At x-only primes \(v_p(h_1)=v_p(v)\); at y-only primes \(v_p(h_1)=v_p(u)\); at z-only primes \(v_p(h_1)\le v_p(g)\). Consequently
+\[
+\boxed{h_1\mid guv,\qquad r s_0=\frac{guv}{h_1}.}
+\]
+Put
+\[
+s^\sharp=s_0h_{1,z}=\frac{s}{h_{1,x}h_{1,y}}.
+\]
+Then
+\[
+\boxed{s^\sharp=\gcd(s,d_{++})=\gcd(s,g_-),\qquad
+q_1=\frac{d_{++}}{s^\sharp}=\gcd(r,d_{++}),\quad q_1^2\mid z.}
+\]
+Equivalently \(g_-=\gcd(s,g_-)\gcd(r,g_-)\), and \(\gcd(r,g)=g_+\gcd(r,g_-)\). The two gcd factors multiplying to \(g_-\) need not be coprime.
+Since \(g=d_0d_{++}\), the exact r-factorization becomes
+\[
+\boxed{r=d_0q_1\left(\frac{u}{h_{1,y}}\right)
+\left(\frac{v}{h_{1,x}}\right).}
+Equivalently,
+\[
+\boxed{\frac{r}{\gcd(r,g)}
+=\frac{u}{h_{1,y}}\frac{v}{h_{1,x}},\qquad
+\gcd\!\left(\frac{u}{h_{1,y}},\frac{v}{h_{1,x}}\right)=1.}
+\]
+The two factors divide y and x respectively.
+\]
+In particular
+\[
+\boxed{\frac{g}{\gcd(s,g_-)}=d_0q_1\mid r,\qquad
+\left(\frac{g}{\gcd(s,g_-)}\right)^2\mid m/h.}
+\]
+Since \(d_0=d_{--}g_+\), \(g_+=d_{+-}d_{-+}\), and \(g_-=d_{--}d_{++}\), this also gives
+\[
+\boxed{g_+\mid r,\qquad
+\frac{g_-}{\gcd(s,g_-)}=d_{--}q_1\mid\frac{r}{g_+}.}
+\]
+This is the clean corrected replacement for the withdrawn \((g/s)^2\mid m\) claim. Full prime-by-prime proof is in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md, §§5–6.
+
+The residual \(d_{++}\)-part has the corrected support bounds \(q_0\mid z s_0\) and \(q_0^2\mid z s^2\), not \(q_0^2\mid z\). The next target is to exploit the trimmed square divisor \(g/\gcd(s,d_{++})\mid r\) together with the primitive representation \(t=U^2+V^2-W^2\) and the pairwise-coprime Peschmann factors, to obtain a global obstruction or a sharper divisibility.
+
+
+
+## §66. User-authorized abc and Vojta assumptions; first conditional applications
+
+The user has explicitly authorized assuming both abc over \(\mathbb Q\) and full Vojta for algebraic points over number fields. These are standing conditional axioms for this project, not unconditional proof claims. The exact scope and restrictions are in CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md; the protocol is updated in §11.
+
+The corrected normalized equations give two primitive abc triples:
+\[
+(r^2-k)+k=r^2,
+\]
+\[
+(r^2-k)+2k=r^2+k=t s_0^2.
+\]
+Both are pairwise coprime under \(r\) odd, \(16\mid k\), \(\gcd(r,k)=1\), \(\gcd(r,s_0)=\gcd(k,s_0)=1\), and \(\gcd(t,m)=1\). Consequently, conditional on abc,
+\[
+r^2\le C_\epsilon\operatorname{rad}(r(r^2-k)k)^{1+\epsilon},
+\]
+\[
+r^2+k\le C_\epsilon\operatorname{rad}(2k(r^2-k)t s_0)^{1+\epsilon}.
+\]
+These are genuine conditional necessary inequalities, but no sufficiently strong upper bound on the radicals has been found. They do not eliminate the product-only branch.
+
+A Vojta model was also identified. In weighted projective coordinates \((x:y:z:A:\kappa)\) of weights \((1,1,1,1,3)\), the equations \(F_1=\kappa^2-R=0\), \(F_2=A^2(m-\kappa)-mS=0\) have degrees \(6,5\). The polynomial \(R\) is squarefree in \(\mathbb Q[x,y,z]\), so \(F_1\) is irreducible; \(F_2\) has degree one in \(\kappa\), hence the pair is a regular sequence. The weighted projective complete intersection avoids the ambient singular vertex and adjunction gives
+\[
+\omega_X=\mathcal O_X(6+5-7)=\mathcal O_X(4).
+\]
+This is a positive canonical-class calculation for the full scheme, but the scheme is reducible: it contains the two-dimensional degenerate component \(S=0,\kappa=m\), with \(A\) free, since \(R-m^2=S(x^2y^2-x^2z^2-y^2z^2)\). The cuboid branch lies on residual component(s) with \(m-\kappa\ne0\). To use Vojta, compute their normalization and conductor, then show the resulting log-canonical divisor is big. At every actual cuboid point, the Jacobian minor in the \(A,\kappa\) columns is \(-4A\kappa(m-\kappa)\ne0\), so the branch variety is smooth there.
+
+On the intersection with the degenerate component, the residual relation \(F_3=A^2Q-m(m+\kappa)=0\) gives \(S=0,\kappa=m,A^2Q=2m^2\). On \(z\ne0\), setting \(u=x/z,v=y/z,a=A/z\) gives \(u^2+v^2=1\), \(a^2(1-u^2v^2)=2u^2v^2\). The standard conic parameterization yields the genus-three hyperelliptic model
+\[
+W^2=2(t^4-2t^3+2t^2+2t+1)(t^4+2t^3+2t^2-2t+1).
+\]
+The quartic factors are coprime and each has discriminant \(2304\), so the degree-eight polynomial is squarefree. Faltings therefore gives finitely many rational points on this candidate intersection curve. Equality with the full conductor remains to be checked; other exceptional curves on the residual surface are uncontrolled.
+
+**Next target:** saturate \((F_1,F_2)\) by \(m-\kappa\) (and the other cuboid-open factors as needed), identify the residual projective component(s), compute their normalization and conductor, resolve the boundary, and determine whether the resulting log-canonical divisor is big. Then apply Vojta and analyze every exceptional curve. In parallel, seek radical upper bounds for the two abc inequalities from the four master-tuple gcd factors. Full derivation and caveats are in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md.
+
+
+## §67. K3 double-cover model for the Vojta application
+
+The product-only branch has a second, more intrinsic geometric model. The surface \(Y:\kappa^2=R\) in \(\mathbb P(1,1,1,3)\) is a double cover of \(\mathbb P^2\) branched along six lines over \(\overline{\mathbb Q}\):
+\[
+x\pm iy=0,\quad x\pm z=0,\quad y\pm z=0.
+\]
+The six lines have no triple intersection, so the fifteen pairwise intersections give fifteen \(A_1\) singularities. The minimal resolution of \(Y\) is a K3 surface.
+
+On \(Y\), write \(S_\pm,Q_\pm\) for the components of \(S=0,Q=0\) distinguished by \(\kappa=\pm m\). The identity \((m-\kappa)(m+\kappa)=SQ\) gives
+\[
+\operatorname{div}(m-\kappa)=S_++Q_+,\quad
+\operatorname{div}(m+\kappa)=S_-+Q_-.
+\]
+For \(f=mS/(m-\kappa)\), the divisor is
+\[
+\operatorname{div}(f)=D_m+S_--Q_+\sim2H,
+\]
+where \(D_m=\operatorname{div}(xyz)\) and \(H\) is the pullback of a line. Thus the odd branch divisor of the double cover \(A^2=f\) is
+\[
+B=D_m+S_-+Q_+\sim2(H+Q_+).
+\]
+The candidate double-cover line bundle \(L=H+Q_+\) is big, since \(H\) is ample on the finite double-cover model and \(Q_+\) is effective. With \(K_Y=0\), the canonical formula predicts \(K_{X'}=\rho^*(H+Q_+)\), hence a surface of general type.
+
+The full resolution audit is recorded in §68 and ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §8. It identifies the three exceptional branch curves, verifies the branch divisor is SNC by local tangent directions, and proves the canonical divisor on the double-cover resolution is big. Assuming Vojta, rational points on the residual surface are therefore not Zariski dense; hypothetical cuboids lie in a proper union of curves and points. This does not eliminate them. The genus-three candidate intersection curve in §66 has finitely many rational points by Faltings and lies on the excluded degenerate boundary \(m=\kappa\); all other possible exceptional curves remain open. Full derivation is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §§7–8.
+
+
+## §68. Conditional Vojta non-density reduction on a general-type surface
+
+The branch-resolution audit is complete at the level of explicit algebraic derivation. On the minimal K3 resolution \(\widetilde Y\), the branch divisor for \(A^2=mS/(m-\kappa)\) is
+\[
+B'=\widetilde D_m+\widetilde S_-+\widetilde Q_+
++E_{[0:0:1]}+E_{[0:1:0]}+E_{[1:0:0]}.
+\]
+At the three coordinate A1 points the exceptional valuation of \(f=mS/(m-\kappa)\) is one; at the other twelve it is zero. The local tangent directions at each coordinate exceptional curve are pairwise distinct, and the remaining six branch intersections \((x=0,y=\pm z),(y=0,x=\pm z),(z=0,x=\pm iy)\) are transverse. Thus \(B'\) is SNC. The divisor calculation gives
+\[
+B'\sim2(H+\widetilde Q_+),
+\]
+where \(H^2=2\) is nef and big and \(\widetilde Q_+\) is effective. The double-cover line bundle is big, the cover has only A1 singularities, and its smooth projective resolution is a surface of general type.
+
+**Assuming Vojta**, rational points on this surface are not Zariski dense. Every hypothetical product-only cuboid gives a rational point on its smooth open, so all such cuboids lie in a proper algebraic subset, a finite union of curves and points. This is a substantial conditional reduction, not nonexistence.
+
+The exact local checks were executed in SymPy using verify_vojta_k3_double_cover.py; output: exact K3 branch-geometry checks passed; branch nodes: 15; coordinate nodes: 3. This is an audited computational cross-check, not formal verification or independent expert review.
+
+**Next bottleneck:** classify curves on the general-type surface that could contain rational cuboid points. The candidate conductor curve from §66 has genus three and hence finitely many rational points by Faltings. The other possible curves, especially rational and elliptic curves meeting the cuboid open, are not yet controlled. The Vojta exceptional set is not effective, so do not assume it consists only of the known boundary curves.
+
+
+## §69. Riemann–Hurwitz filter for Vojta exceptional curves
+
+For an irreducible curve \(D\subset\widetilde Y\) not contained in \(B'\), let \(b(D)\) count the points on its normalization where the branch divisor has odd intersection multiplicity. The induced double cover of the normalization has, when connected and branched,
+\[
+g(\bar C)=2g(\bar D)-1+\frac{b(D)}2.
+\]
+If \(b(D)=0\), it is étale: over \(\mathbb P^1\) it splits, and over genus one it is split or genus-one étale.
+
+Thus non-boundary rational/elliptic curves on \(\widetilde X\) can only lie over:
+\[
+\boxed{\text{rational }D\text{ with }b(D)=0,2,4,\quad
+\text{or elliptic }D\text{ with }b(D)=0.}
+\]
+Every other lifted curve has genus at least two and hence finitely many rational points by Faltings. The twelve unbranched exceptional curves of \(\widetilde Y\) are over the singular boundary of the original \(Y\), which cuboid points avoid; ramification curves are also avoided by the cuboid inequalities. The next task is to classify these low-odd-intersection curves on the specific K3 surface. Full statement is in ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md, §9.
+
+
+## §70. Exact audit of the six split plane lines on the K3 base
+
+Let the six branch lines of $Y\to\mathbb P^2$ be $x\pm iy=0$, $x\pm z=0$, and $y\pm z=0$. A plane line not equal to a branch line splits in the first double cover exactly when its six intersections with these lines pair at three nodes. There are 15 perfect matchings of six labels; exact determinant checking leaves exactly six collinear triples, giving the six split lines
+$$
+x-y=0,\quad x+y=0,\quad y-iz=0,\quad y+iz=0,\quad x-iz=0,\quad x+iz=0.
+$$
+Each has two rational components on $Y_{\overline{\mathbb Q}}$.
+
+For $f=mS/(m-\kappa)$, direct parametrization of each component gives a rational function on $\mathbb P^1$ with exactly four odd places after cancellation: two simple zeros, one finite simple pole, and a simple pole at infinity. Hence $b(D)=4$ for each component, and the second double cover has genus one. The exact formulas and six parameterizations are in [SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md](SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md).
+
+None of these lines meets the cuboid open: $x=y$ and $x=-y$ contradict $x>y>0$, while the other four are not defined over $\mathbb Q$ and cannot contain a rational point with nonzero coordinates. Thus this complete split-line calculation removes one natural family of candidate exceptional curves, but does not classify nonsplit lines, higher-degree rational curves, or elliptic curves on the K3 base.
+
+Regression script: [verify_split_line_curves.py](verify_split_line_curves.py). It was executed with exact SymPy algebra and returned: `exact split-line checks passed`, 15 perfect matchings, six collinear matchings, six split lines, and $b(D)=4$. The first draft of the script failed because of a sign-normalization expectation and then a denominator-sign mismatch; both were corrected, and the corrected script was rerun successfully. This is a regression check, not formal proof assistant verification or an independent review.
+
+
+## §71. Rational coordinate-node pencil has residual branch count eight
+
+For a cuboid, set $c=y/x\in\mathbb Q$ and $t=z/x$. Since $x>y>z>0$, $0<c<1$. The point $[x:y:z]$ lies on the rational line $y=cx$ through $P_z=[0:0:1]$. Its normalization on the K3 double plane is the genus-one curve
+```
+E_c: kappa^2 = (1+c^2)(1-t^2)(c^2-t^2).
+```
+On it, $m=ct$, $S=1+c^2-t^2$, $Q=(1+c^2)t^2-c^2$, and $m^2-kappa^2=SQ$.
+
+The restricted function $f=mS/(m-kappa)$ has exactly eight odd places: two simple zeros over $t=0$; one odd place over each of the two roots of $S=0$; one odd place over each of the two roots of $Q=0$; and two simple poles over $t=\infty$. The complementary factors are nonzero because $c^4+c^2+1>0$ for real $c$. At the four first-cover branch points $t=\pm1,\pm c$, $f$ is a unit. The infinity chart $u=1/t$, $kappa=lambda/u^2$, gives $lambda^2=(1+c^2)(u^2-1)(c^2u^2-1)$ and a simple pole at each of the two points at infinity.
+
+Thus $b(E_c)=8$ and the second-cover lift has genus $2\cdot1-1+8/2=5$. This proves that every fixed rational-slope fiber through $P_z$ lifts to a genus-five curve. Faltings gives finitely many rational points on each fixed fiber, but the slope $c$ varies through infinitely many rationals, so this is not global finiteness. It also does not classify horizontal exceptional curves. Full derivation: [RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md](RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md); regression: [verify_rational_line_pencil_branch_count.py](verify_rational_line_pencil_branch_count.py).
+
+The exact SymPy regression was run after correcting three overly strict structural-expression comparisons to algebraic simplification checks; it returned `exact rational-pencil branch-count identities passed`. This remains an algebraic regression check, not formal proof-assistant verification.
+
+
+## §72. Direct cuboid-surface genus-≤1 classification lead (future-dated; not adopted)
+
+A web search surfaced Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, manuscript 2612.00964v1, PDF https://hexagonmath.org/pdf/2612.00964v1 and computation repository https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0. **The manuscript is dated 2026-12-10, one day after this handoff's project date, 2026-12-09.** Record it as a future-dated external lead; do not silently cite it as an established result or import its theorem into the proven ledger.
+
+It claims that all geometric-genus-at-most-one irreducible curves on the original cuboid surface \(\bar S\subset\mathbb P^6\) are exactly 92: 32 boundary conics, 12 degree-four genus-one curves in \(b_k=0\), and 48 degree-four genus-one curves in \(a_j=\pm a_k\) or \(a_j=\pm ic\). The proof uses a Picard-ball quotient, a Gauss–Bonnet genus inequality, and a classification of totally geodesic curves through the seven-line plane quotient. The theorem and its proof outline are in PDF Theorem 2 / §§4–6.
+
+If correct, the manuscript's Corollary 3 gives a much more direct route than the project's auxiliary K3: Bombieri–Lang implies nondegenerate rational points on \(\bar S\) are finite over \(\mathbb Q\). Under the standing full Vojta assumption, the standard general-type non-density consequence supplies the Bombieri–Lang input. The curve exclusion is elementary once the claimed classification is accepted: boundary conics and \(b_k=0\) are degenerate; a nondegenerate point on \(a_j=\pm a_l\) forces \(\sqrt2\in\mathbb Q\); a nondegenerate point on \(a_j=\pm ic\) forces \(i\in\mathbb Q\). This is **conditional finiteness, not nonexistence**.
+
+Important model distinction: Sato's quotient coordinates are \((a_1^2:a_2^2:a_3^2)\) on the original seven-coordinate cuboid surface, with four weight-four lines and three weight-two diagonals. The project's K3 model \(\kappa^2=(x^2+y^2)(x^2-z^2)(y^2-z^2)\) uses product-only variables \(x=E-B,y=F-C,z=D-G\) and a different six-line arrangement. Do not conflate the two.
+
+The manuscript names an exact computational repository and tag. Its README says `sh run_all.sh` reproduces Appendix A using Python 3 standard library, with A.5 computations serving as consistency checks rather than proof inputs. We have inspected the README, runner, `prop32/checks.py`, and `prop32/mirrors.py`; **we have not run the full script suite**. The critical independent audit tasks are: uniformization/congruence subgroup; Lemma 3.7 area identity; all local terms in Proposition 4.1; the arithmeticity of geodesic normal vectors; and the Proposition 5.3 intersection count. Full status and exact citations are in [EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md](EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md).
+
+
+## §73. Sato manuscript provenance correction and local Gauss–Bonnet audit (2026-12-09)
+
+**Identifier correction:** the cuboid PDF filename contains `2612.00964v1`, but this is not its arXiv identifier. The real arXiv:2612.00964 is Nathan Vander Werf's unrelated quantum-algebra paper *Generators and relations for (O_n^circ(V))*. Exact-title searches in this pass found the Sato cuboid manuscript only on Hexagon, where it is dated December 10, 2026. Treat it as a future-dated, unverified external manuscript, not an arXiv preprint or established theorem. The source repository named in it is useful for reproducibility but does not independently establish publication status.
+
+**Independent Proposition 4.1 local-term audit:** the global constants check: Lemma 3.7 gives ((2pi)^{-1}int
+u^*omega=3N), and (h=(2/3)
+u^*omega) therefore has area (4pi N), so ((2pi)^{-1}int h=2N). Gauss–Bonnet and (K(h)leq-1) give (2Nleq2g-2+sumho_q). The four local estimates are:
+- interior ramification: (ho_q=-kleq0);
+- on (Lsetminus E): (ho_q=max(1-m,1-b_q/2)leq b_q/2), equality only for (b_q=1);
+- on (Esetminus L): (ho_q=1leq a_q), equality only for (a_q=1);
+- on (Ecap L): (ho_q=1leq a_q+b_q/2), strictly, since (a_q,b_qgeq1).
+
+Summing gives (sumho_qleq(E+L/2)cdot C=2N), hence (ggeq1). The equality case forces the stated transversality, avoidance of (Ecap L), immersion away from the boundary, and total geodesy. I found no arithmetic/sign inconsistency in these local estimates. This is not a proof of the global analytic area lemma or of the ball-quotient uniformization on which it relies.
+
+The external tagged repository README lists finite computations for the group and stabilizer data; it explicitly describes the A.5 sweeps as consistency checks not used in the proofs. There is no `prop41/` script suite. I have not run the complete `run_all.sh` in this pass.
+
+**Current status:** local Proposition 4.1 calculation: internally audited, no error found. Uniformization, cusp/toroidal area identity, and arithmetic stabilizer classification: still not independently verified. If the claimed classification is true, the user's standing Vojta hypothesis would imply conditional finiteness of rational perfect cuboids up to scaling, not nonexistence. See `EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md` for the complete audit and provenance references.
+
+
+## §74. Cusp normalization check and remaining finiteness barrier (2026-12-09)
+
+A further check of Sato Lemma 3.7 found a mismatch in its displayed cusp constants. From (u=exp(2pi x_e/sigma)) and (ho=-2operatorname{Re}x_e-|x_g|^2), the formulas should read
+[
+|dx_e|=rac{sigma}{2pi}|u|^{-1}|du|,
+qquad
+ho=-rac{sigma}{pi}log|u|-|v|^{2/m}.
+]
+The paper instead prints (2/pi) and (pi/2), respectively. Those printed constants are incompatible with the stated variable (sigma). This appears harmless for the Stokes argument: only (hoasymp|log|u||) is used to obtain (rpartial_rPhi=O(1/|log r|)), so the boundary term still vanishes. Record as a normalization correction, **not** as a fatal counterexample.
+
+Even if the external Theorems 1 and 2 are fully correct, Vojta/Bombieri–Lang yields only finitely many nondegenerate rational points on the cuboid surface. It does not rule out isolated rational points. Standard qualitative abc/Vojta as assumed here does not automatically give an effective height bound or show that this finite set is empty. The remaining decisive target is therefore an arithmetic exclusion of isolated nondegenerate rational points (or an effective height bound plus certified exhaustive check), not another unrestricted search. No fatal gap in Lemma 3.7 or Proposition 4.1 has been established in this pass. See the external lead note for the derivation.
+
+
+## §75. Remaining all-odd Kummer T-branch valuation filter (2026-12-09)
+
+The corrected rank-two Kummer reduction leaves an all-three-odd coefficient relation with torsion target \(T=(N,0)\), characterized in part by
+\[
+[t_1t_2t_3]=[N],\qquad \prod_i(1-t_i)\in\mathbb Q^{\times2}.
+\]
+The all-odd \(O\)-target was eliminated in ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md; do not confuse it with this remaining \(T\)-target.
+
+For \(p\mid N\), let \(e_i=v_p(t_i)\). The curve equations \(N\eta_i^2=t_i(1-t_i^2)\) show every nonzero \(e_i\) is odd. The compatibility equation \(t_1t_2+t_1t_3+t_2t_3=1\) rules out exactly two nonzero \(e_i\), since then the three summands have a unique least valuation (or all positive valuation). The Kummer condition \([t_1t_2t_3]=[N]\) says \(\sum e_i\) is odd. Therefore the exact local count is
+\[
+\#\{i:e_i\ne0\}\in\{1,3\}.
+\]
+
+If exactly one valuation is nonzero, say \(e_1\), then for odd \(p\) the unit parameters \(t_2,t_3\) reduce to signs. If \(e_1>0\), the compatibility equation forces the signs equal. If \(e_1<0\), it forces them opposite and the stronger condition \(v_p(t_2+t_3)\ge-e_1\).
+
+If all three valuations are nonzero, sort \(e_1\le e_2\le e_3\). The unique-minimum argument leaves only \(e_1<e_2=e_3\) or \(e_1=e_2=e_3\). In the strict two-level case put \(a=e_1+v_p(t_2+t_3)\), \(b=2e_2\); the equation \(t_1(t_2+t_3)+t_2t_3=1\) forces either \(a=0<b\), \(a=b=0\) with noncancelling unit residues, or \(a=b<0\) with cancellation to valuation zero. The equal case requires \(e<0\) and a sum of three unit products divisible by \(p\).
+
+At \(p=2\), the equal three-nonzero case is impossible: three odd unit products sum to an odd number, so after factoring \(2^{2e}\) the left side has valuation \(2e\ne0\), not the valuation of 1. Thus only the one-nonzero and strict two-level patterns remain at 2.
+
+Full derivation and caveats are in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This is a new exact local filter, not an elimination of the T-target. The next step is to combine the local signatures at all \(p\mid N\) with the second Kummer squareclass condition and the three curve equations. No global contradiction has been obtained.
+
+
+## §76. Correction and strengthening: the all-odd T-branch has exactly one nonzero valuation (2026-12-09)
+
+This supersedes the weaker §75 statement that one or three nonzero valuations might remain. The second Kummer square condition eliminates the three case at every prime, including 2.
+
+For \(p\mid N\), let \(e_i=v_p(t_i)\). The curve equation implies every nonzero \(e_i\) is odd; the compatibility equation excludes exactly two nonzero valuations. The Kummer target \(T\) gives \(\sum e_i\) odd, so initially one or three are possible. If all three are nonzero, the pair-sum valuation comparison leaves only \(e_1<e_2=e_3\) or \(e_1=e_2=e_3\). Compatibility then forces an odd number of the \(e_i\) to be negative: either one or three. But \(v_p(1-t_i)=e_i\) for negative \(e_i\), and is zero for positive \(e_i\). Hence \(v_p(\prod_i(1-t_i))\) is odd, contradicting the T-target condition \(\prod_i(1-t_i)\in\mathbb Q^{\times2}\).
+
+Therefore
+\[
+\boxed{\#\{i:v_p(t_i)\ne0\}=1\quad\text{for every }p\mid N.}
+\]
+The primes of squarefree \(N\) are partitioned into three disjoint sets according to which \(t_i\) has the odd valuation. For odd p, if the nonzero valuation is positive, the other two \(t_j\) reduce to the same sign modulo p; if it is negative, they reduce to opposite signs, with \(v_p(t_j+t_k)\ge -v_p(t_i)\).
+
+A further symmetric consequence: multiplying the three elliptic curve equations and using \([t_1t_2t_3]=[N]\) gives \(\prod_i(1-t_i^2)\) a squareclass of 1. Since the second Kummer condition already makes \(\prod_i(1-t_i)\) a square, \(\prod_i(1+t_i)\) is also a square. Writing \(s=t_1+t_2+t_3\), \(q=t_1t_2t_3\), and the pairwise sum as 1, we obtain positive rationals \(A,B\) such that
+\[
+A^2=2-s-q,\quad B^2=2+s+q,\quad A^2+B^2=4.
+\]
+The three \(t_i\) are rational roots of \(X^3-sX^2+X-q\), and \([q]=[N]\). This is an exact symmetric reformulation, not yet a contradiction.
+
+The complete derivation and the supersession of the earlier weaker local statement are recorded in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md. This still does not eliminate the all-odd T-target: exactly-one-nonzero local valuations remain possible, and a global argument coupling the three disjoint prime supports is needed.
+
+
+## §77. Coordinatewise squareclasses in the all-odd T-target (2026-12-09)
+
+A further consequence of the all-odd T-target is
+\[
+[t_i(1-t_i^2)]=[N]=[t_1t_2t_3].
+\]
+Dividing by \([t_i]\) gives the three simultaneous identities
+\[
+\boxed{[1-t_i^2]=[t_jt_k]\quad(\{i,j,k\}=\{1,2,3\}).}
+\]
+Thus there are positive rationals \(\rho_i\) such that
+\[
+1-t_i^2=\rho_i^2t_jt_k.
+\]
+Using \(t_jt_k=1-t_i(t_j+t_k)\), this is
+\[
+\rho_i^2=\frac{1-t_i^2}{1-s t_i+t_i^2},\quad s=t_1+t_2+t_3.
+\]
+These coordinatewise square conditions, the prime partition \(N=N_1N_2N_3\), and the symmetric rational-circle condition \(A^2+B^2=4\) are now the exact residual arithmetic package for the all-odd T-target. No contradiction has yet been extracted from their simultaneous rational solvability. See ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
+
+
+## §78. Markov-Hurwitz reformulation of the all-odd T residual system (2026-12-09)
+
+Set \(v_i=(1+t_i)/(1-t_i)>1\). The compatibility equation becomes
+\[
+v_1v_2v_3+1=\sum_{i<j}v_iv_j+\sum_i v_i.
+\]
+The two Kummer product squares imply \(\prod v_i=W^2\) and \(W^2+1=Z^2\) for positive rationals \(W,Z\). Writing \(q=t_1t_2t_3=Nr^2\), the elementary symmetric sums of the \(v_i\) are
+\[
+\sigma_1=1+Nr^2(W^2+1),\quad
+\sigma_2=W^2-Nr^2(W^2+1),\quad
+\sigma_3=W^2.
+\]
+Thus the \(v_i>1\) must be the three rational roots of
+\[
+X^3-\bigl(1+Nr^2(W^2+1)\bigr)X^2
++\bigl(W^2-Nr^2(W^2+1)\bigr)X-W^2.
+\]
+This is an exact Markov-Hurwitz-type reformulation. The cubic surface and square product alone have rational examples; the extra hyperbola, q-squareclass, and coordinatewise square conditions are essential. No Vieta-jumping descent has been found. Full derivation in ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md, §8.
+
+
+**§77 clarification:** the coordinatewise identities \([1-t_i^2]=[t_jt_k]\) are not independent extra restrictions. Since \(q=Nr^2\), they follow directly from \(N\eta_i^2=t_i(1-t_i^2)\), with \((1-t_i^2)/(t_jt_k)=(\eta_i/r)^2\). In \(v_i=(1+t_i)/(1-t_i)\) coordinates they simply restate that \(x_i=Nv_i\) lies on \(E_N\). Retain them as a convenient form, not as an additional descent condition. The detailed audit is §9 of ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md.
+
+
+## §79. Scope correction and expansion across rank-two parity branches (2026-12-09)
+
+The all-odd T exact-one valuation conclusion is **not** a theorem about every cuboid. It applies to a specific primitive rank-two Kummer relation with odd-index set \(\{1,2,3\}\) and target \(T=(N,0)\). Correction to the immediately preceding user-facing wording: the all-odd T exact-one result was already established in the earlier repository file TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md; it was not newly discovered in the preceding turn.
+
+A new organized local audit across the rank-two parity cases is in RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md. In particular:
+- two-odd T also forces, for every p|N, exactly one nonzero valuation among all three t_i, and its index lies in the odd set;
+- one-odd T forces the selected t_i valuation positive; locally either it is the only nonzero valuation, or it equals a second positive valuation while the remaining coordinate has negative valuation;
+- one- and two-odd O cases retain local alternatives and are not eliminated here;
+- three-odd O was already excluded;
+- generated rank three is outside the primitive-relation/Kummer method.
+
+This expands the local method to more of the rank-two parity tree, but does not produce an all-cuboid valuation law.
+
+## §80. Asiryan's fixed-N theorem: borrowed method and independent geometry audit (2026-12-09)
+
+A full-text audit of Valery Asiryan, arXiv:2609.38650, *Finiteness in Square Classes and Weighted Zero Density of Perfect Cuboids*, confirms a much broader existing theorem: for every fixed squarefree cuboid invariant N, there are finitely many rational cuboid similarity classes with that N, with a theoretical bound exponential in rank. The set of N admitting any cuboid has relative density zero. Neither result proves nonexistence, finiteness of the total set over all N, or a global height bound.
+
+The method applies to all positive cuboids at fixed N, not just rank two: embed their three positive points in the compatibility surface S_N⊂E_N^3; use the real angle identity θ_1+θ_2+θ_3=π to exclude positive-dimensional real abelian cosets; then use Mordell–Lang and the fact each geometric coset contains at most one positive rational point. The quantitative version uses David–Nakamaye–Philippon; the weighted density step additionally uses Smith's twist-family rank statistics.
+
+The angle identity and the two cases of the no-coset proof were independently reconstructed in ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md. This is a proof-architecture audit and a borrowing of established literature, not a new theorem. Future work should target emptiness of the finite fibers or a global height/parameter bound, not reprove fixed-N finiteness.
+
+
+## §81. Literature sweep and the Peschmann E1 gcd bridge (2026-12-09)
+
+A new literature-first sweep is recorded in LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md. Key reusable results:
+- Peschmann arXiv:2604.28072, Theorem 2.4, proves every primitive Euler brick comes from a unique standard master tuple. Theorem 4.5 eliminates 1,072 fibers with max(m,n)≤100.
+- Cipollini arXiv:2609.14526 eliminates the other 968 admissible fibers in that same bounded range; all 2,040 fibers with max(m,n)≤100 are therefore covered.
+- Peschmann arXiv:2604.09328 gives the genus-three curve, its Klein-four elliptic quotient decomposition, Kummer-character obstruction, and 2-descent exclusions.
+- Peschmann arXiv:2605.00573 formulates the universal exponent-one blocker as Conjecture 4.1 and the equivalent primitive sum-of-two-squares obstruction E1 as Conjecture 4.14. It is verified on 151,575 fully factored Master-Hits, not proved universally. Because the April reduction theorem covers all primitive Euler bricks, E1 for all Master-Hits would settle the full problem.
+- Asiryan arXiv:2610.25319 supplies a reusable rank-one Chabauty–Coleman method on a fixed genus-two curve, including horizontal conjugate-pair handling; arXiv:2510.11768 proves the first Sharipov polynomial irreducibility conjecture; arXiv:2611.01009 excludes 54/76 factorization patterns for the third polynomial but leaves 22.
+- Stoll–Testa (Math. Comp. 2026, DOI 10.1090/mcom/4238) determine the full Picard group and classify integral curves of degree at most six on the cuboid surface.
+- AMRAL/PITC packages, Yelle's exploratory preprint, and the AI-assisted prime-cofactor note are catalogued as unverified/exploratory, not treated as established theorems.
+
+New exact gcd bridge in the master tuple notation:
+\[
+U_1=a^2-b^2,\ V_1=2ab,\ W_1=a^2+b^2,\quad
+U_2=m^2-n^2,\ V_2=2mn,\ W_2=m^2+n^2,
+\]
+\[
+g=\gcd(U_1,U_2),\quad u=U_1/g,\quad v=U_2/g,
+\]
+\[
+d=\gcd(W_1,V_2),\qquad e=\gcd(V_1,V_2)=2\gcd(ab,mn).
+\]
+Then
+\[
+\gcd(W_1U_2,U_1V_2)=gd,\qquad
+\gcd(V_1U_2,U_1V_2)=ge.
+\]
+Moreover g,d,e are pairwise coprime; d is odd, d|mn, and every prime p|d satisfies p≡1 mod 4; e is even; and de|V_2.
+
+Consequently the primitive pair for Peschmann's E1 condition is
+\[
+\xi=W_1v/d,\qquad \eta=uV_2/d,
+\]
+while the primitive pair for the master condition is
+\[
+\mu=V_1v/e,\qquad \nu=uV_2/e.
+\]
+Thus the master square is μ²+ν² square, while the perfect-cuboid square is ξ²+η² square. If both hold, then
+\[
+(V_1v)^2+(uV_2)^2=(eM_0)^2,\quad
+(W_1v)^2+(uV_2)^2=(dD_0)^2,
+\]
+and subtraction gives the third Pythagorean equation
+\[
+(eM_0)^2+(U_1v)^2=(dD_0)^2.
+\]
+This is an exact three-right-triangle chain, not a contradiction. The elementary proof and a 10,000-case exact integer regression are in the literature-sweep note.
+
+Priority is now to attack E1 using this g,d,e split, the known g=g_+g_- decomposition, and the simultaneous primitive Pythagorean parametrizations. Do not promote the exponent-one blocker from conjecture to theorem. The rank-two Kummer work remains a complementary filter, not a replacement for the master-tuple route.
+
+
+### §81 continuation: crossed Pythagorean triples and the two-adic gap
+
+With the same d,e as above, put α=W_1/d, β=V_1/e, q=uV_2/(de). Then
+\[
+(\xi,\eta)=(\alpha v,eq),\qquad(\mu,\nu)=(\beta v,dq),
+\]
+and the original first Euclid triple is (gu,eβ,dα). If both square conditions hold, the three primitive Pythagorean triples are
+\[
+(gu,e\beta,d\alpha),\quad(\beta v,dq,M_0),\quad(\alpha v,eq,D_0).
+\]
+This is the crossed-Pythagorean system recorded in the literature-sweep note.
+
+The same gcd bridge gives an elementary derivation of the R26 two-adic separation: V_1,V_2 are both divisible by 4, and e=gcd(V_1,V_2). Since (μ,ν) is a primitive Pythagorean pair under the master condition, exactly one of μ,ν is even and its 2-adic valuation is at least 2. Since u,v are odd,
+\[
+|v_2(V_1)-v_2(V_2)|\ge2.
+\]
+As Y=vV_1 and Z=uV_2, this gives 4|Y, 4|Z and |v_2(Y)-v_2(Z)|≥2; in particular at least one even edge is divisible by 16. The result is a direct elementary consequence of the master condition and primitive Pythagorean triples, not a reliance on the AMRAL package (whose Lean files are uncompiled and whose own README says it is not a nonexistence proof).
+
+
+### §82 literature-first \(p^2q\) orbit discriminant refinement
+
+Reviewed the AMRAL 2026-11-08 seven-state paper, “Which body diagonals a perfect cuboid can have: prime powers, products of two primes, and the 22 open orbits of \(p^2q\).” Its \(p^2q\) section lists 22 open conjugation-orbits. The paper is an external preprint/frontier source, not treated as a peer-reviewed theorem. The source is registered as SRC-AMRAL-P2Q-ORBIT.
+
+A new independent reduction closes seven of those 22 orbits. Put \(t=m/n,s=u/v\in\mathbb Q\cap(0,1)\), \(\alpha=2\arctan t,\beta=2\arctan s\), \(\xi=\tan\alpha=2t/(1-t^2)\), \(\eta=\tan\beta=2s/(1-s^2)\). Then \(\xi,\eta\in\mathbb Q_{>0}\) and \(1+\xi^2=\sec^2\alpha\) is a rational square. Every seven-state Pythagorean relation is quadratic in \(\eta\); its rationality forces the discriminant to be a square.
+
+The key genus-one curve is
+\[
+V^2=T^4-3T^2+1.
+\]
+It is birational over \(\mathbb Q\) to
+\[
+E:\ Y^2=X(X+1)(X+5)=X^3+6X^2+5X.
+\]
+The rational 2-isogenous curve is \(E':Y^2=X^3-12X^2+16X\). The 2-isogeny descent images have sizes \(|\alpha(E)|=4\), \(|\alpha(E')|=1\), so rank \(E(\mathbb Q)=0\). Since \(E\) has full rational 2-torsion and \(\#E(\mathbb F_3)=\#E(\mathbb F_7)=4\), its rational group has exactly four points. The quartic therefore has only its two affine points at \(T=0\) and its two points at infinity; no finite nonzero rational \(T\) occurs.
+
+The other obstruction is \(3\notin\mathbb Q^2+\mathbb Q^2\). Since \(1+\xi^2\) is a square, a square discriminant containing \((3-\xi^2)(1+\xi^2)\) or \((3\xi^2-1)(1+\xi^2)\) would force \(3\) to be a sum of two rational squares.
+
+The seven closed orbit representatives are:
+- \(A+C=F\), \(A+F=C\), \(B+F=G\), via the rank-zero quartic;
+- \(D+F=E\), \(C+D=G\), via \(3-\xi^2\) and, where applicable, the strict inequality \(D>E\);
+- \(D+G=C\), \(D+G=E\), via \(3\xi^2-1\) and, where applicable, \(D>E\).
+
+Both orientations under \(D\leftrightarrow E,\ F\leftrightarrow G\) have been checked. Thus 15 of the 22 remain. This is only the \(g=p^2q\) factorization slice and does not prove all \(p^2q\) body diagonals impossible.
+
+The exact identities, quartic birational map, and finite-field counts are checked by verify_p2q_discriminant_obstructions.py; it passes 14 closure/conjugate discriminant checks and verifies all 22 frontier representatives. The hand 2-isogeny descent is in AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md. Repository status, claim ledger, dependency map, computation status, source registry, and indexes were updated. Next target: the 15 remaining discriminant classes, especially the two sextic families and the remaining quartic products. Keep the Peschmann E1 master-tuple route as the primary global target.
+
+
+### §83 literature sweep and E1 gcd normalization update
+
+A fresh literature-first sweep is recorded in \`LITERATURE_SWEEP_2026-12-09.md\`. The source registry now has 36 records and the claim database has 52 entries. New entries include:
+- Asiryan's third-polynomial paper, correctly identified as arXiv:2611.10012 (the former registry ID 2611.01009 was wrong); its \(2\)-adic factorization normal form excludes 54/76 nontrivial complete-factorization degree patterns, leaving 22, but does not exclude rational roots.
+- Weilun Da's unreviewed Gaussian criterion \(N(t),N(t^2-1),N(t^2+1)\in\mathbb Q^2\), a potential coordinate bridge to E1 and the product-only Gaussian formulation.
+- AMRAL's 448:1073 fixed-ratio genus-two/Mordell–Weil sieve/quadratic-Chabauty claim and its bounded \(g\le10^{12}\) search; both are explicitly limited in scope. The fixed-slice proof's p-adic series/subdivision were not independently recomputed by its proof-side reviewer.
+- Daiki Ando's genus-five-to-genus-two Prym/Chabauty repository; its finite integer parameter range may be useful, but its generic-rank inference from finitely many specializations is invalid as written.
+- yachi's formalized quarter-triangle Kummer route, 91 finite fiber certificates, and prime-support results.
+- Tou's rational-cuboid parameterization survey, Paulsen–West, Matson and Rathbun search sources.
+
+A new elementary E1 normalization identity was derived and proved. With \(\delta=\gcd(U_1,U_2)\) and \(c=\gcd(W_1,V_2)=\gcd(W_1,2mn)=\gcd(a^2+b^2,mn)\),
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=\delta c,\qquad \gcd(\delta,c)=1.
+\]
+Every prime dividing \(c\) is \(1\bmod4\). Therefore
+\[
+(\xi,\eta)=((W_1/c)(U_2/\delta),(U_1/\delta)(V_2/c)).
+\]
+The physical interpretation is \((\xi,\eta)=(d_{XY}/c,Z/c)\), the primitive legs of the space-diagonal triangle formed by one face diagonal and the opposite edge. This is a normalization/gcd refinement, not an E1 contradiction. The proof and 1,442,000-case exact regression are in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and \`verify_e1_gcd_factor_split.py\`.
+
+Canonical status, dependency map, claim ledger, computation status, file catalog, README, and source/claim JSON registries were updated. The global problem remains open; E1 remains conjectural. Next work is to combine \(c\)'s \(1\bmod4\) support with the four signed master gcd factors and the product-only support split, not to claim that the gcd identity itself closes E1.
+
+
+The Plick crosswalk was extended with an exact modulo-5 placement lemma: \(5\mid D\) iff at least one of the three gcds between an edge and its opposite face diagonal is divisible by 5. Thus if \(5\nmid D\), all three E1 cross-gcds are 5-units; if \(5\mid D\), at least one contains 5. The exhaustive mod-125 script checks 53 square residues and 2,113 admissible ordered squared-edge triples, and records all three E1 pair patterns. It is a local census only. The yachi Lean divisor-form equivalence was also added to the literature map:
+\[
+x_1^2+x_2^2=x_3^2,\qquad x_i^2+4\in\mathbb Q^2\quad(i=1,2,3).
+\]
+This is an exact alternative global formulation, not a new obstruction.
+
+
+A deeper source-level audit of Ando's revised \`PROOF_FINAL.md\` found two explicit proof gaps, now recorded as claims L-11 and L-12. First, its §6.2 treats \(f(u)\equiv0\pmod5\) as if \(u\) were an exact rational root/Weierstrass point; this is only a valuation statement and does not exclude a square value. Its claimed \(15\mid Q\) Theorem C is therefore not proved as written. Second, §§4.1–4.2 use finitely many rank-zero specializations to infer generic rank zero, while §4.2 itself correctly warns that specialization gives only a lower bound; §16 nevertheless labels generic rank zero proven. The no-sections Theorem B depends on this invalid inference. The finite integer slice \(r=2,\ldots,500\) is logically separate and may still stand if its individual Selmer/Chabauty certificates are correct; we have not reproduced the Magma computations.
+
+
+## Cross-gcd trident and product-only valuation refinement (2026-12-09)
+
+New note: CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md; exact regression: cross_gcd_trident_census.py.
+
+For a primitive cuboid with odd edge A, even edges B,C, face diagonals E,F,G, and space diagonal D, define
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+These three opposite-edge/face-diagonal gcds are pairwise coprime and every prime divisor is 1 mod 4. For a perfect cuboid, \(q_Aq_Bq_C\mid D\). In the Peschmann master tuple,
+\[
+q_A\mid g,\qquad \gcd(q_B,g)=\gcd(q_C,g)=1,
+\]
+and the three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), whose pairwise gcds are all exactly g.
+
+The product-only variables \(x=E-B,y=F-C,z=D-G\) satisfy
+\[
+\gcd(x,A^2/x)=v,\quad \gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A,
+\]
+with \(u,v,q_A\) pairwise coprime. Hence for every p|A at most one of x,y,z can have an intermediate valuation strictly between 0 and \(2v_p(A)\). The partial coordinate, if any, is identified by p|v, p|u, or p|q_A. This is a new synthesis of the common-odd-leg divisor form, Kantharr's product-only support split, and Peschmann's master tuple.
+
+The exact script enumerates all primitive Euler bricks with odd edge A<=100,000, without bounding the even edges. It found 120; all passed the trident, prime-residue, q_A|g, q_B,q_C coprimality, and first two complementary-gcd tests. q_A,q_B,q_C were nontrivial in 17,20,24 cases respectively. This is a finite regression, not a proof of the theorem; the theorem is proved directly in the note.
+
+The new literature audit also checked Solovyov's AX-136694 common-odd-leg divisor manuscript. Its f_i variables are exactly x,y,z, and its bounds overlap existing product-only consequences. Its line 159 inequality used to force the denominator Z negative is reversed: it requires f2^2>2f1^2, contrary to the paper's own f2/f1<sqrt(2). Thus its selected single-root formula is not established as written. The source is an archive preprint that explicitly disclaims peer review. This audit is recorded as L-13.
+
+The canonical database now has 36 source records and 47 claims. The new trident and valuation results are claims M-06 and M-07.
+
+
+A second independent Solovyov gap is now registered as L-14. The claimed map from the complete-splitting branch to \(E_1:y^2=X^3-X\) is incorrect: with the manuscript's own variables \(X=z^2\), \(Y=z(x_2^2-x_1^2)/2\), and \(u=x_1x_2\), the identity is \(Y^2=X^3-u^2X\), not \(X^3-X\). Since \(x_1,x_2>1\), \(u>1\); the fixed \(E_1\) rank-zero argument does not apply. The variable curve \(E_u\) is a congruent-number curve and requires separate analysis.
+
+
+The trident was then cross-walked against the four signed gcd factors. Since \(p\mid d_{--}=\gcd(a-b,m_0-n)\) forces \(p\mid x,y\), while \(p\mid q_A\) forces \(p\mid z\), the primitive condition \(\gcd(x,y,z)=1\) gives
+\[
+\gcd(q_A,d_{--})=1,\qquad q_A\mid d_{++}d_{+-}d_{-+}.
+\]
+For a \(q_A\)-prime, z is the partial coordinate; the prime is either z-only, paired with a full x, or paired with a full y. This is registered as M-08 and is now part of the primary E1 priority.
+
+
+## Six-gcd orthogonality and Beauville character bridge (2026-12-09)
+
+Set \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), \(e=\gcd(B,C)\), and retain \(q_A,q_B,q_C\). The six atoms \(u,v,e,q_A,q_B,q_C\) are pairwise coprime. They satisfy
+\[
+uvq_A\mid A,\quad veq_B\mid B,\quad ueq_C\mid C,\quad q_Aq_Bq_C\mid D.
+\]
+This gives a four-length incidence matrix and makes the Beauville gcd invariant a product of six disjoint prime supports.
+
+The current yachi Lean main commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 formally proves:
+- \(uveq_Aq_Bq_C\) is never \(2^k m^2\);
+- each of \(uvq_Bq_C,\ ueq_Aq_B,\ veq_Aq_C\) is never \(2^k m^2\), giving three pairwise-distinct Beauville square classes;
+- the corresponding three diagonal-sum products are congruent numbers with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\);
+- every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors.
+
+These are external formalized results, source-inspected but not rebuilt in this run. The six-factor pairwise-coprime structure makes each four-factor character product a disjoint union of gcd-atom supports. At least two distinct atoms must have nontrivial odd squarefree part; if exactly two, they must lie in different pair-intersection classes \(\{u,q_B\},\{v,q_C\},\{e,q_A\}\).
+
+The key next mathematical target is now clear: map the three distinct Beauville/congruent-number square classes into the local rank-two Kummer parity table, and see whether a primitive relation forces two of them to coincide or forces a forbidden local class. This is an open bridge, not yet a contradiction. In square-class notation their product is trivial, so they are the three nonzero elements of a two-dimensional F2-subspace of Q*/Q*²; because each atom appears in exactly two of the three four-atom subsets, at least two distinct gcd atoms must carry nontrivial odd squarefree parts.
+
+
+## New crosswalk: total half-angle product square class (M-13)
+
+A fresh synthesis of Asiryan's positive-coordinate model with the six-gcd derived-triangle decomposition proves
+\[
+[t_1t_2t_3]=[N],\qquad N=\operatorname{sf}(ABCD/2).
+\]
+For each of the three derived triangles, divide its legs by the corresponding gcd \(K_A,K_B,K_C\). The product \(K_AK_BK_C\) is the square \((uveq_Aq_Bq_C)^2\). In the first triangle the numerator \(AD/K_A\) is odd. Since the two even edges have distinct 2-adic valuations, exactly one of \(BD/K_B\), \(CD/K_C\) is even. Euclid's primitive Pythagorean parametrization says \(r/(h+s)\) has square class \([r]\) for odd numerator leg and \([r/2]\) for even numerator leg. Multiplying the three classes gives \([ABCD^3/(2K_AK_BK_C)]=[ABCD/2]\).
+
+Consequences for rank-two Kummer bookkeeping:
+- all-three-odd O target forces \(N=1\), ruled out by rank \(E_1=0\) and Asiryan's rank-at-least-two theorem; this independently recovers the already-recorded branch exclusion;
+- all-three-odd T target has its product-\(t_i\) condition automatically satisfied, so only \(\prod_i(1-t_i)\) being a square remains;
+- every subset product condition can be rewritten as the complementary-subset condition using total class \([N]\).
+
+Literature comparison: Asiryan arXiv:2609.38650 §2 gives \(t_i,N\), yachi's QuarterCharacters/Beauville/CongruentCharacters files give the derived-triangle and gcd-squareclass inputs, and Peschmann/Stoll–Testa give the master/Beauville context. I searched the full Asiryan paper for \(t_1t_2t_3\) and inspected the relevant yachi files; the explicit product square-class statement and complement reformulation were not found stated there. This is a new explicit synthesis relative to those inspected sources, not an absolute-priority claim and not a cuboid exclusion. Full proof and limitations: CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+
+### Physical form of the remaining all-odd T Kummer condition
+
+The identity
+\[
+1-\frac{U}{H+V}=\frac{2V}{H+U+V}
+\]
+on each derived right triangle gives
+\[
+\prod_i(1-t_i)=\frac{8A^2B^2C^2}{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
+\]
+Thus the all-three-odd T-target Kummer condition is equivalent to
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2.
+\]
+For primitive Euclid parameters \((m_i,n_i)\) of the three derived triangles, each factor \(H_i+U_i+V_i\) equals \(2K_i m_i(m_i+n_i)\). Since \(K_AK_BK_C\) is square, this is equivalently
+\[
+\prod_i m_i(m_i+n_i)\text{ is a square}.
+\]
+This puts the remaining Kummer condition directly into the three-triangle Euclid parameter system. The next open question is the cross-triangle gcd pattern of the six factors \(m_i,m_i+n_i\); no pairwise coprimality across triangles is assumed.
+
+
+## Handoff addendum — M-32 exact torsion valuation magnitudes (2026-12-10)
+
+A re-audit corrected the positivity assertion in M-24. The endpoint-leader index assignment remains valid, but the selected valuation can have either sign. The exact magnitude is now proved: endpoint gap for u,v,e; endpoint sum for q_A,q_B,q_C; lone valuation for singleton A/B/C; D-only support is excluded in the all-odd rank-two T branch. See `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md`. The signed Delta_i choice remains open and is the next local target. All affected claim, ledger, atlas, crosswalk, and index files have been updated.

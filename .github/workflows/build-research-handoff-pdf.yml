@@ -1,0 +1,65 @@
+name: Build research handoff PDF
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - ccr-92cf07cd-v02ct4
+    paths:
+      - "docs/30_research_handoff.md"
+      - ".github/workflows/build-research-handoff-pdf.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-handoff-pdf-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Install Pandoc and XeLaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended poppler-utils
+
+      - name: Build PDF
+        run: |
+          set -euo pipefail
+          pandoc docs/30_research_handoff.md \
+            --from markdown+tex_math_dollars+pipe_tables \
+            --standalone \
+            --toc \
+            --number-sections \
+            --pdf-engine=xelatex \
+            -V geometry:margin=0.72in \
+            -V mainfont="DejaVu Sans" \
+            -V monofont="DejaVu Sans Mono" \
+            -V colorlinks=true \
+            -o docs/research_handoff.pdf
+          pdfinfo docs/research_handoff.pdf | grep -E '^(Pages|Page size|File size|PDF version):'
+          test -s docs/research_handoff.pdf
+          file docs/research_handoff.pdf
+          pdftotext docs/research_handoff.pdf - | grep -q 'A second, distinct genus-five curve'
+          pdftotext docs/research_handoff.pdf - | grep -q 'Status hierarchy, historical corrections'
+
+      - name: Commit generated PDF to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/research_handoff.pdf
+          if git diff --cached --quiet; then
+            echo "PDF is already up to date."
+            exit 0
+          fi
+          git commit -m "Build research continuity handoff PDF"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+# Trigger a fresh build after the handoff LaTeX correction.

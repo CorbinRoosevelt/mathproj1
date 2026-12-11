@@ -252,17 +252,42 @@ The proof first shows that p^2 divides (ad+be)(ad-be), but cannot divide both fa
 
 In the Gaussian composition law, the two alternatives are the two conjugate choices for the second factor: they select which real/imaginary cross-coordinate pair acquires the p^2 divisibility. This is a precise local orientation-selection mechanism behind the prime-generator factorization in Theorem 12.
 
-**Exact E1 translation (M-53).** Set \((x,y)=(P_+,Q_+)\) and \((z,w)=(P_-,Q_-)\) in Lemma 10. The cross terms become
+**Potential E1 connection, not yet a theorem transfer.** M-44 writes the two coprime E1 factors as
+\[
+R=(am+bn)^2+(an+bm)^2,\qquad
+L=(am-bn)^2+(an-bm)^2.
+\]
+M-51 asks which of R or L receives the extra common-content cancellation at q_B/q_C primes. Lemma 10 has exactly the same broad ingredients—two primitive square norms, four cross-coordinate combinations, and a conjugate-pair choice detected at p^2. However, the current note has not identified a substitution that makes its hypotheses and selected pairs exactly equal to the M-44 R/L expressions. It must therefore be treated as a candidate local tool to translate, not as a proof of the missing E1 selector.
+
+The immediate algebra task is to find (or rule out) a sign/unit/coordinate permutation of the two master Gaussian factors that sends the Lemma 10 cross-pairs to the four linear forms underlying R and L, while preserving the actual q_B/q_C valuation hypotheses. The M-52 13-adic model is a useful falsification test: any proposed translation must allow its observed lambda_13=6 unless it adds a genuinely stronger hypothesis than local six-square solvability.
+
+
+## 13. Exact translation of Lemma 10 into the E1 composition network (M-53)
+
+The previous subsection's statement that no exact substitution had yet been identified is superseded by the following calculation. Take
+\[
+(x,y)=(P_+,Q_+),\qquad(z,w)=(P_-,Q_-).
+\]
+Then
 \[
 xz+yw=U_1W_2,\quad yz-xw=V_1U_2,\quad
 xz-yw=W_1U_2,\quad yz+xw=U_1V_2.
 \]
-The two alternatives are therefore the q_B and q_C support channels, respectively. The prime-power version (proved by the same product and sum-of-squares identities) gives the full exponent \(h=v_p(q_Bq_C)\), including \(h=1\). Equivalently, q_B primes select
+The prime-power extension of Lemma 10 therefore selects exactly one of the q_B and q_C channels. In Gaussian product form,
 \[
-Z_B=(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2,
+(P_++iQ_+)(P_--iQ_-)=U_1W_2+iV_1U_2=Z_B,
 \]
-whereas q_C primes select
 \[
-Z_C=(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2.
+(P_++iQ_+)(P_-+iQ_-)=W_1U_2+iU_1V_2=Z_C.
 \]
-Both are Gaussian representations of \(f_1=RL\). This is a precise conjugate/direct composition selector for the two representations of the E1 norm. It does **not** decide whether R or L has extra cancellation, and it does not determine \(\lambda_p\); M-52's \(\lambda_{13}=6\) model satisfies the q_B branch. Full proof: E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+q_B primes select the conjugate product Z_B, and q_C primes select the direct product Z_C, to their full common-content exponent h=v_p(q_Bq_C). The proof, including the arbitrary-prime-power extension and the unit checks, is recorded in E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md.
+
+This exact translation does not identify the M-51 residual selector lambda_p with either torsion sign and does not decide whether R or L has extra cancellation. The M-52 value lambda_13=6 remains compatible with the q_B composition alternative.
+
+## Third-wave common-hypotenuse integration
+
+The new synthesis THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md places the Gaussian PPT group and the AMRAL common-hypotenuse (p^2q) work alongside the existing M-41–M-53 channels. Wongpradit–Sangwisut's Theorem 12 gives a free-abelian prime-Gaussian-hypotenuse factorization for each primitive Gaussian triple; it does not solve the six-triangle gluing problem. AMRAL's 2-adic seven-state lemma is a separate valuation layer and leaves 22 (p^2q) orbits open. The key next construction is a six-triangle Gaussian generator matrix with conjugate-prime exponents and shared-side constraints.
+
+## Earlier general prior art: Zanardo–Zannier (1991)
+
+The group operation on primitive Pythagorean triples is already the multiplication law on the norm-one torus (N_{K(i)/K}(x)=1), under ((a,b,c)\mapsto a/c+i b/c), in Zanardo–Zannier (1991). Their Theorem 3 constructs the free part from split prime ideals with an ideal-class-group correction; for (K=\mathbb Q), (\mathbb Z[i]) is a PID and the correction vanishes. Their Proposition 6 identifies the global unit torsion as (\{\pm1,\pm i\}) when (S=R[i]). Thus the 2023 Gaussian group paper is a later explicit specialization, not the origin of the group law. Keep the local M-42 conjugate-prime orientation bit distinct from global unit torsion. Full reading and exact scope are recorded in THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.

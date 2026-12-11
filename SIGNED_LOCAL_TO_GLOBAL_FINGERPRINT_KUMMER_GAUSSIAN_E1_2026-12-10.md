@@ -172,8 +172,3 @@ No perfect cuboid, global E1 obstruction, or universal sign selection is proved.
 ## M-48 support-stratification crosslink
 
 The q_A-exclusive channel must be distinguished from q_B/q_C common content: M-48 proves every odd q_B/q_C prime divides neither G_+ nor G_- and instead lies in H=gcd(R,L)=q_Bq_C. E1 tests the residual exponents after removing H on both normalized sides; rho_2 and rho_3 are explicit but not yet shown to select a residual side. See SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md.
-
-
-## M-49 extension: all primes in g, not just q_A
-
-M-49 proves that the M-35 rho_1/G_± correspondence extends from q_A to every odd prime p|g=gcd(U_1,U_2), because each such prime lies in exactly one signed d-channel and the same normalized ratio rho_1=(W_1/V_1)(W_2/V_2) gives the channel sign. Since g is coprime to H=q_Bq_C, the same E1 exclusive-side and residual-parity conclusion applies to all g-primes. In physical support these include q_A and the g-internal parts of u and v, plus singleton-A support. See FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md.

@@ -1,0 +1,441 @@
+# Repository file catalog
+
+The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
+
+## Theorem consolidation
+- NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md — primary-source prior-art and family-by-family novelty audit for M-75–M-81; records known ingredients, candidate new cross-coordinate connections, evidence limits, and follow-up comparisons.
+- `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
+- `archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json` — verbatim snapshot of the original M-01–M-54 claim registry.
+- `archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json` — first-pass 12-family registry snapshot.
+- `archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json` — second-pass 8-family registry snapshot.
+- `archive/M_THEOREM_CONSOLIDATION_FIRST_PASS_2026-12-10.md` — preserved first-pass theorem map.
+- `audit_m_theorem_consolidation.py` — reproducible metadata audit for exact legacy-ID coverage and source-reference preservation.
+
+## Cross-coordinate prime visibility
+- `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` — branch-independent valuation-leader theorem: the three matching-triangle normalized legs divisible by an odd prime of N form the K4 star at the unique largest-valuation vertex; its T-branch corollary recovers the torsion index.
+- `valuation_leader_star_audit.py` — bounded regression of the six normalized-leg valuations and four star codewords.
+- `KUMMER_E1_COMMON_CONTENT_PARITY_SYNCHRONIZATION_2026-12-10.md` — exact corollary synchronizing q_B/q_C genus-five sum-edge parity with the common content H=gcd(R,L), the E1 residual parity defects, and the q_B/q_C conjugate/direct Gaussian composition selectors.
+- CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md — full prime-stratum crosswalk joining physical atoms, master g-internal/external support, torsion index and magnitude, sparse genus-five Kummer edges, and the exclusive/common/invisible E1 layers.
+
+## Repository-wide synthesis
+- `LITERATURE_CROSSLINK_ATOM_GAUSSIAN_RAY_KUMMER_2026-12-10.md` — targeted search using six-atom/K4, opposite-edge squareclass, S3 decoder, Gaussian ray-class, double-angle, and Kummer valuation terms; maps Sharipov, X(8)/theta/Picard literature, and unverified XDG-15/16/21 leads to M-22–M-43.
+- `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — primary-source crosswalk of the modular X(8) curve, Stoll–Testa quotient, Freitag–Salvati Manni theta parametrization, Beauville product quotient, yachi's Gaussian twist characters, exact six-atom derived-triangle matrix, low-genus curve bounds, Ramsden–Sharipov descent, and corrected Sato curve count.
+- `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md` — cross-program connection atlas, six-gcd incidence matrix and exact F2 row-space/kernel calculation, dependency graph, metadata audit, and exploratory questions spanning E1, product-only, Kummer, Sharipov, theta/Picard, and abc/Vojta tracks.
+- `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md` — prime allocation in the all-odd/two-odd Kummer-T cases, signed half-angle pair factors, the physical six-atom incidence problem, and the complementary Euclid-factor expression for ([N]).
+
+## Genus-five elliptic-half Kummer bridge
+- `GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md` — exact Kummer images of the three pairwise elliptic halves; the same rank-two pairwise-product matrix as the opposite-edge quotient appears on a second (K_4) of six physical sums.
+- `genus_five_half_kummer_sum_matrix_audit.py` — symbolic factorization and matrix-rank audit for M-27.
+
+## Torsion sum–difference bridge
+- `TORSION_SUM_DIFFERENCE_ATOM_SUPPORT_BRIDGE_2026-12-10.md` — exact rationalized half-angle identities, full valuation balance, and physical endpoint-support restriction (M-23).
+
+## Atom-visibility synthesis
+- `ATOM_VISIBILITY_MATRIX_2026-12-09.md` — adds the product-only partial-coordinate selector to the six-atom F2 incidence matrix; exact rank 5 and residual kernel [e q_B q_C], killed by either even-edge E1 selector; includes 3-adic/5-adic fingerprints.
+
+## Deep literature connection map
+- `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md` — bibliography-mined crosswalk of Stoll–Testa's Picard lattice, Galois action, K3 quotients and fibrations; symmetric-differential/Vojta curve bounds; Freitag–Salvati Manni level-8 modular interpretation; Top–Yui congruent-number/Kummer literature; Bremner and Colman parameterizations; and prioritized atom/torsion/curve crosswalks.
+
+## Governance and navigation
+- `research/repository_index.json` — exact path/blob/size/category index for every tracked file in the indexed snapshot.
+- `research/sources.json` — structured literature and external-project registry.
+- `research/claims.json` — machine-readable claim ledger.
+- `README.md` — landing page.
+- `RESEARCH_PROTOCOL.md` — mandatory workflow.
+- `research/STATUS.md` — current state and priority authority.
+- `research/CLAIM_LEDGER.md` — claim status and evidence classes.
+- `research/DEPENDENCY_MAP.md` — implication/dependency graph.
+- `research/COMPUTATION_STATUS.md` — scripts, formalization, and reproducibility.
+- `research/FILE_CATALOG.md` — this catalog.
+- `LITERATURE_SWEEP_2026-12-09.md` — cross-paper synthesis, evidence cautions, and research priorities.
+- `EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md` — expanded historical, algorithmic, elliptic, K3/Kummer, number-field, and formalization bibliography; includes evidence tiers and cross-program targets.
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — common area, exact gcd-product square, total half-angle square class, and the physical/Euclid/hyperbola forms of the residual all-odd T condition.
+- `RESEARCH_HANDOFF_2026-12-09.md` — chronological history; not the current status authority.
+
+## Literature and external method maps
+- `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
+- `research/sources.json` — 109 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+
+## Primary global arithmetic routes
+
+### Master tuple / E1
+- `LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md` — primary literature synthesis, gcd split, crossed Pythagorean triples, 2-adic gap.
+- `MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md` — exact factorization (g_0=\gcd(U_1,U_2)\gcd(W_1,V_2)), coprime factors, and (1\bmod4) support of the cross-factor.
+- `CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md` — six pairwise-coprime gcd atoms, three E1 normalization gcds, one-partial-coordinate valuation principle, signed-gcd allocation, and Beauville/congruent-number square-class bridge.
+- `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md` — exact formulas for the gcds of the three derived-triangle leg pairs in terms of the six gcd atoms; imports yachi's Gaussian quarter-character theorem and derives its 2-adic orientation rule.
+- `E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md` — exact 5-adic valuation signatures of the three E1 normalization gcds, derived from the unique 5-divisible atom in a primitive Euler brick; includes the 120-brick regression.
+- `cross_gcd_trident_census.py` — exact enumeration of primitive Euler bricks with odd edge at most 100,000; verifies the trident and complementary-gcd identities.
+- `verify_e1_gcd_factor_split.py` — 1,442,000-case exact regression for the E1 gcd factorization.
+- `plick_mod125_residue_crosswalk.py` — exhaustive mod-125 squared-edge residue census and 5-adic pattern table for all three E1 pair orientations.
+- `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md` — external 91-fiber and fifth elliptic quotient audit.
+- `PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md` — scope and integrity audit of external bounded-fiber package.
+- `GITHUB_LANDSCAPE_AUDIT_2026-12-09.md` — external Lean/repository landscape; source-level only.
+
+### Product-only normal form
+- `PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md` — necessary square/valuation synthesis.
+- `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md` — **authoritative corrected support normalization**.
+- `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md` — contains a valid initial lemma plus a withdrawn continuation; read only with correction note.
+- `QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md` — conditional/branch-specific prime-support filter.
+- `UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md` — exact alternative equivalence; broad framework overlaps prior art, but a targeted (p^2q) orbit refinement is now active.
+
+### Common-hypotenuse (p^2q) orbit refinement
+- `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` — seven of the 22 externally listed open conjugation-orbits excluded by exact rational discriminants; 15 remain.
+- `verify_p2q_discriminant_obstructions.py` — SymPy exact identities, quartic birational map, and finite-field point-count checks.
+- `research/sources.json` records `SRC-AMRAL-P2Q-ORBIT` (external seven-state model and 22-orbit frontier; preprint, not an established theorem) and `SRC-DIXIT-MURTY-PATHAK-2DESC` (standard 2-isogeny rank formula used in the quartic proof).
+
+## Congruent-number / elliptic-curve route
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — proves the total half-angle product square class is exactly the invariant \([N]\); gives complementary-subset Kummer normalization and clarifies the all-three-odd O/T branches.
+- `ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md` — reconstruction of the fixed-\(N\) finiteness architecture.
+- `ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md` — focused real-coset proof audit.
+- `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` — corrected positive-coordinate Kummer reduction.
+- `RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md` — current all-parity local table.
+- `RANK_TWO_KUMMER_NOVELTY_AUDIT_2026-12-09.md` — novelty/status caution.
+- `ALL_ODD_KUMMER_O_BRANCH_ELIMINATION_2026-12-09.md` — branch exclusion.
+- `TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md` — exact-one allocation for all-odd T branch.
+- `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — expanded local signatures and symmetric reformulations.
+- `RANK_TWO_PARITY_AUDIT_2026-12-09.md` — historical file with a prominent correction at the top; do not use its withdrawn original coordinates.
+- `RANK_TWO_KUMMER_RESEARCH_2026-12-09.md`, `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md` — exploratory and corrected reduction history.
+- `TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md`, `TORSION_T_BRANCH_3_ADIC_ASYMMETRY_2026-12-09.md`, `TORSION_T_BRANCH_ARITHMETIC_RANK_2026-12-09.md`, `TORSION_T_BRANCH_RATIONAL_INTEGRAL_SECTIONS_2026-12-09.md`, `TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md`, `SECOND_RATIONAL_SECTION_TORSION_T_BRANCH_2026-12-09.md` — supporting local and section investigations.
+- `RANK_TWO_ALL_ODD_CONIC_OBSTRUCTION_2026-12-09.md`, `RANK_TWO_SINGLE_POINT_BRANCH_WITNESSES_2026-12-09.md`, `RANK_TWO_UNIT_COEFFICIENT_RELATION_EXCLUSION_2026-12-09.md`, `RANK_TWO_ELLIPTIC_SURFACE_MW_LATTICE_2026-12-09.md`, `STRATEGIC_AUDIT_RANK_TWO_RANK_THREE_2026-12-09.md` — narrower supporting results/audits.
+
+## Conditional abc/Vojta geometry
+- `CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md` — exact standing assumptions and policy.
+- `ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md` — abc inequalities, K3 double cover, Vojta reduction.
+- `SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md` — restricted six-line calculation only.
+- `RATIONAL_LINE_PENCIL_BRANCH_COUNT_2026-12-09.md` — fixed rational-slope pencil; genus-five lift.
+- `EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md` — unverified/future-dated Sato lead; not adopted theorem.
+
+## Sharipov polynomial route
+- `THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md` and `THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py` — finite residue sieve.
+- `FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md` and `verify_finite_prime_root_sieve_limitation.py` — exact obstruction to any fixed finite-prime-only completion.
+- `LITERATURE_AUDIT_2026-12-09.md`, `INTERNET_RESEARCH_UPDATE_2026-12-09.md`, `LITERATURE_WATCH_2026-12-09.md` — source and literature records; overlap consolidated in the claim ledger.
+
+## Historical, bounded, and isolated-fiber evidence
+- `PROOF.txt`, `METHOD.json`, `80_33_primary_verbose2_frozen.txt`, `E_Z94_93.m`, `E_Z94_93.txt`, `E_Z94_93_adversary_setseed20260908.m`, `E_Z94_93_adversary_setseed20260908.txt` — selected two-fiber proof/transcript material; the full old artifact tree is absent.
+- `root_80_33_adjudication.json`, `root_94_93_adjudication.json`, `root_uw23_adjudication.json`, `positive3_rankzero_80_33_audit.json`, `positive3_rankzero_80_33_audit.py`, `positive3_rankzero_parameterized_audit.py`, `adjudicate_80_33.py`, `adjudicate_94_93.py`, `certify_lvalues_ball.py`, `verify_uw23_adjudication.py`, `lvalue_rankzero_all23.jsonl` — bounded proof artifacts; read with computation-status cautions.
+- `PACKAGE_VERIFIER_SCOPE_AUDIT_2026-12-09.md` — historical 968-fiber package manifest mismatch; package inactive by standing instruction.
+- `fibers.csv` — exactly two isolated parameter pairs, (80,33) and (94,93); not a global fiber list.
+
+## Code and formalization
+- `product_only_m1_valuation_audit.py`, `product_only_support_split_local_regression.py` — product-only local regressions.
+- `all_odd_kummer_O_branch_audit.py`, `torsion_t_branch_*.py` — Kummer/T-branch checks.
+- `verify_*.py`, `forced_edge_divisors_modular_scan.py`, `local_2selmer_experiment.py`, `test_local_2selmer_experiment.py` — checks and prototypes; statuses in `COMPUTATION_STATUS.md`.
+- `Mathproj.lean`, `Mathproj/Basic.lean`, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` — local Lean starter only.
+- `.github/workflows/*.yml` — CI/release workflows.
+- `.gitignore` — repository ignore rules.
+
+## Superseded/withdrawn content to avoid
+- The old continuation in `PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md`; corrected by `PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md`.
+- Original coordinate formulas in `RANK_TWO_PARITY_AUDIT_2026-12-09.md`; corrected by `RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md`.
+- Early three-nonzero all-odd T local possibility; superseded by full-N exact-one allocation.
+- Chronological handoff sections before their correction/supersession sections; use `CLAIM_LEDGER.md`.
+
+
+## Redundancy, supersession, and canonical precedence
+
+The initial tree scan found no byte-identical Git blobs among the original 97 tracked files. The redundancy is primarily semantic: multiple dated notes revisit the same theorem or route, and the handoff repeats their conclusions chronologically.
+
+| Topic | Canonical current record | Older / overlapping records and treatment |
+|---|---|---|
+| Global status and priorities | research/STATUS.md | README is the landing page; protocol enforces it; handoff and strategy memos are historical |
+| Claims and proof scope | research/CLAIM_LEDGER.md, research/claims.json | Repeated status paragraphs in literature notes are not authoritative |
+| External literature | research/sources.json, LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md | LITERATURE_AUDIT, DIRECTION_REVIEW, INTERNET_RESEARCH_UPDATE, LITERATURE_WATCH, and GITHUB_LANDSCAPE_AUDIT are dated discovery/audit archives; do not treat their old priority queues as current |
+| Product-only support split | PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md | PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md contains an invalid continuation; retain only its initial lemma as explicitly qualified by the correction |
+| Product-only square conditions | PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md | Its companion Python scan is a bounded consistency check, not a proof |
+| Master tuple / E1 | LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md | Master-tuple material repeated in handoff §§58–60 and §81 is historical duplication; E1 remains conjectural |
+| Congruent-number coordinate map | RANK_TWO_KUMMER_REDUCTION_CORRECTED_2026-12-09.md | RANK_TWO_PARITY_AUDIT_2026-12-09.md preserves a withdrawn wrong coordinate conversion; its correction banner is authoritative |
+| Rank-two parity branches | RANK_TWO_KUMMER_ALL_PARITY_LOCAL_AUDIT_2026-12-09.md | RANK_TWO_KUMMER_RESEARCH, RANK_TWO_KUMMER_REDUCTION_CORRECTED, and RANK_TWO_PARITY_AUDIT preserve development/correction history; all-odd O and T have dedicated detailed notes |
+| All-odd T local allocation | TORSION_T_BRANCH_FULL_N_DENOMINATOR_ALLOCATION_2026-12-09.md and ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md | Early handoff §75 is superseded by §76; do not retain the three-nonzero alternative |
+| Asiryan fixed-N finiteness | ASIRYAN_FIXED_N_FINITE_FIBER_METHOD_AUDIT_2026-12-09.md | ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md is a focused supplementary audit, not a separate theorem |
+| Vojta/K3 geometry | ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md | Handoff §§66–71 and split-line/pencil notes are detailed appendices; Sato is an unverified separate surface model |
+| Sharipov third polynomial | THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE_2026-12-09.md plus FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md | Internet-update and handoff §§35–44 contain older sieve priorities; fixed finite primes cannot finish |
+| Isolated fibers | PROOF.txt, METHOD.json, and selected root transcripts | Original nested evidence tree is absent; preserve as partial historical evidence only |
+| Common hypotenuse | UNRESTRICTED_COMMON_HYPOTENUSE_REDUCTION_2026-12-09.md | Broad framework overlaps prior art; targeted p²q discriminant refinement is active, with 15 orbit classes remaining |
+
+No research note has been deleted in this cleanup. This preserves provenance and established links while moving current navigation and claim status into a small canonical layer. A later physical move of old notes should only happen together with a systematic rewrite and validation of all cross-links and script references.
+
+
+## Three-triangle congruent-number crosswalk
+- `THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md` — canonical synthesis linking the six gcd atoms, the three derived-triangle leg gcds, Asiryan's half-angle parameters, the total product square class, and the residual T-target denominator condition.
+- `CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md` — detailed M-13 proof and literature novelty boundary; includes the physical denominator refinement.
+- `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` — local valuation analysis and Markov-Hurwitz/hyperbola form; §10 adds the physical denominator and Euclid-factor identity.
+
+- `SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md` — primary-source second pass covering Spohn–Chein–Lagrange derived-cuboid results, classical tables, Colman/Luca parameterizations, the modular box surface, and K3/Kummer/elliptic method references.
+
+
+## Repository architecture and preservation
+- `RESEARCH_ARCHITECTURE.md` — canonical conceptual map of mathematical objects and cross-cutting interfaces; defines the four databases (sources, claims, artifacts, files), evidence labels, preservation protocol, and safe migration policy. Existing root files are deliberately not moved.
+- `LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md` — additional literature on Paulsen–West congruent-number/Heron-angle condition, Tou rational-cuboid parameterizations, and adjacent parallelepiped/almost-cuboid literature.
+
+
+## Repository-wide second-generation crosslinks
+- SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md — cross-program graph, local-prime fingerprints, mathematical dependencies, script/data evidence edges, file-by-file topic routing, and prioritized open bridges.
+
+
+## Third-generation graph synthesis
+- `K4_GCD_GRAPH_CYCLE_CUT_SYNTHESIS_2026-12-09.md` — interprets the six physical gcd atoms as the six edges of (K_4); explains the incidence rank/kernel via cycle and cut spaces, the product-only selector as the star at (A), E1 completion via an edge of the opposite triangle, and formulates the weighted prime-to-half-angle colouring problem.
+
+
+## Fourth-generation opposite-edge matrix synthesis
+- OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md — pairs the six K4 gcd atoms into three opposite-edge products; factors the derived-triangle/Beauville character map through a 3x3 rank-two matrix and identifies the common square-class twist lost by that map. Includes the exact matrix factorization T=HO and the remaining prime-local bridge.
+
+
+## Fifth-generation joint matrix reconstruction
+- `JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md` — stacks physical K4 incidence M, product-only selector P, and opposite-edge pairing O; proves rank six/trivial kernel over F2, with exact comparison ranks and the residual B-C-D triangle interpretation.
+- `joint_incidence_opposite_pair_audit.py` — self-contained F2 Gaussian-elimination and exhaustive 64-state injectivity audit; also checks T=HO.
+
+
+## Minimal atom reconstruction (2026-12-10)
+- MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md — explicit minimal six-observation inverse for all six physical gcd-atom parities (M-22).
+- minimal_atom_reconstruction_audit.py — exhaustive 64-vector F2 verification of the inverse.
+
+
+## Ordinary-edge torsion-index bridge (2026-12-10)
+- `ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md` — valuation-leader rule resolving the unique torsion index for odd primes in u,v,e (M-24); exact valuation magnitude is the endpoint gap, while sign depends on the sum/difference factor.
+
+
+## 2026-12-10: diagonal atom torsion-index completion
+
+- DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md — M-25; exact q_A/q_B/q_C-to-t_1/t_2/t_3 assignment, exclusion of the D-only prime-support stratum in the all-odd rank-two T branch, and complete support-to-index table when combined with M-23/M-24.
+
+
+## Literature crosslink: descent and symmetry
+
+See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the detailed primary-source crosswalk. In particular, Peschmann's delta_1,delta_2,delta_3 2-descent support rule is a candidate new incidence layer over the six physical gcd atoms; Sharipov's S3-multisymmetric equations motivate constructing all six permuted versions of the M-22 decoder. Both are research tasks, not established equivalences.
+
+
+## 2026-12-10: S3 decoder audit
+
+- `s3_equivariant_atom_decoder_audit.py` — exhaustive rank/injectivity check for all six (S_3)-translates of the M-22 minimal six-observation matrix (384 cases).
+- `LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md` — primary-source literature analysis and cross-program research plan.
+
+
+## Genus-five / Kummer literature crosswalk
+- GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md — exact master-tuple-to-Cipollini genus-five coordinate map, four split elliptic quotient points and explicit correlated halves, Kummer-triviality, M-25 prime-partition translation, bounded 2,040-fiber literature frontier, and the unverified companion-package height-tail audit gap.
+
+- `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md` — M-28 local valuation-parity table from physical gcd atoms to the six genus-five half-point sums; exact sum–difference identities and rank-5 Kummer incidence map with common-twist kernel.
+- `genus_five_sum_kummer_local_fingerprints_audit.py` — symbolic identity and exhaustive 64-state F2 matrix audit for M-28; not a proof of the valuation table.
+
+- `GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md` — M-29 factorization of the fourth elliptic half and proof that its Kummer rows complete the sum-K4 face system without increasing rank beyond 5.
+- `genus_five_fourth_quotient_kummer_audit.py` — symbolic fourth-half factorization and exhaustive 64-state audit of the full four-quotient `12×6` F2 map.
+
+- `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 corollary: a nonzero local sum-edge parity bit produces nontrivial Kummer vectors on exactly the two incident elliptic faces.
+
+- `GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md` — M-30 exact corollary: a nonzero local sum-edge parity bit produces nontrivial half-Kummer vectors on exactly the two incident elliptic faces.
+
+- `PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md` — M-31 dual-graph reformulation: the six support strata that can produce a nonzero local bit label the six edges of the dual K4 on the four elliptic quotient halves.
+
+- `EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md` — M-32 exact magnitude theorem for the unique odd-prime torsion valuation across all allowed physical support strata; sign remains unresolved.
+
+- `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — keyword-guided archive sweep following the six-atom/K4, Kummer, genus-five, E1/Gaussian, 2-adic, divisor, and cuboid-surface vocabulary; records primary-text reading, proof gaps, bounded scopes, and new cross-program questions.
+
+
+## Literature refresh (2026-12-10)
+- `LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md` — newly added detailed literature crosswalk and source-quality audit.
+- New source records in `research/sources.json`: Uludağ (2004), Holzapfel (2004), Holzapfel–Petkova (2013), Bakker–Tsimerman (2018), Kani (2014 conference abstract), KNS (1989), Stover (2011), and the Sato computational companion repository. Holzapfel 2004's binary-octahedral quotient claim is flagged against the later Z/2×S4 computations. Primary-source status and reproduction limits are recorded per source.
+- `LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md` — corrected Sato 92/140 count reconciliation and added the modular/Beauville literature cluster.
+- `picard_lattice_volume_crosscheck.py` — exact-integer audit of the Hermitian-form change of basis and the Stover/Sato Euler-characteristic identity; supports conditional claim M-33 only.
+
+- `UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md` — M-34 combined prime-local table linking physical atom, torsion index/magnitude, second-K4 sum edge, and genus-five quotient faces.
+- `unified_prime_fingerprint_audit.py` — exact (mathbb F_2) audit of the M-34 support permutation, face incidence, common-twist kernel, and all six one-edge states.
+
+
+- TORSION_SIGN_RESIDUE_CHARACTER_2026-12-10.md — M-35 exact residue-character formula for the sign of the unique nonunit torsion valuation; factors the sign into two local orientation signs.
+- torsion_sign_residue_character_audit.py — finite local integer audit of the valuation-sign formula, explicitly not a global cuboid search.
+
+
+- `Q_A_5ADIC_TORSION_SIGN_LOCAL_FIBER_2026-12-10.md` — M-36 explicit Q_5-local q_A model satisfying all four coupled square equations with both signs of v_5(t_1), while t_2,t_3 remain units.
+- `qA_5adic_torsion_sign_local_audit.py` — Hensel-lifting congruence audit of the two sign branches through precision 5^8.
+
+
+- `MASTER_TUPLE_5ADIC_TORSION_SIGN_INVOLUTION_2026-12-10.md` — M-37 exact Q_5 master-parameter involution preserving the master and E1 square conditions while reversing the q_A torsion sign; global positive-integer and gcd-lift caveats are explicit.
+
+
+- `QA_SIGNED_GCD_TORSION_CHARACTER_AND_E1_BLOCKERS_2026-12-10.md` — M-38 exact signed-channel formula for the q_A torsion residue, plus two positive integer Master-Hits with opposite signs, identical E1 5-adic signature, and explicit 29-canonical-expression blocker checks.
+- `qA_signed_gcd_torsion_character_audit.py` — exact arithmetic certificate for the two M-38 examples, their master norms, gcd atoms, signed channels, 29 canonical values, and f1 factorizations.
+
+
+- `NESTED_MASTER_E1_GAUSSIAN_SQUARE_CONDITION_2026-12-10.md` — M-39 exact identity linking master and E1 squares; derives a primitive Pythagorean/Gaussian-square condition and the shared-coordinate coupling of the two normalized Gaussian integers.
+- `master_e1_nested_gaussian_square_audit.py` — exact audit of the M-38 master Gaussian squares, E1 primitive pairs, gcd normalizations, and the difference identity.
+
+
+- `THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md` — M-40 exact identification of the master/E1 gcd normalizations with physical triangle gcds, plus the three-triangle Euclid side-gluing equations.
+- `three_triangle_gaussian_gluing_audit.py` — exact M-40 audit on the two opposite-sign M-38 Master-Hits; leaves E1/space-diagonal square assertions conditional.
+
+- `LITERATURE_KEYWORD_SWEEP_KUMMER_ATOM_SURFACE_LFUNCTION_2026-12-10.md` — targeted literature search using the new Kummer-half, six-atom, master-tuple valuation, and (X(8))/Picard keywords; adds Horie–Yamauchi's cuboid-surface (L)-function and records the unproved atom-to-Galois-character interfaces.
+
+
+- `LITERATURE_PRIMARY_SOURCE_AUDIT_E1_GAUSSIAN_ATOM_2026-12-10.md` — primary arXiv HTML audit of Peschmann's odd-exponent/E1 blocker paper; corrects title/scope, derives the equal-valuation cancellation criterion for odd blockers, and crosslinks M-04/M-32/M-38–M-40 without conflating physical atom primes and parameter-coprime blockers.
+
+
+## Gaussian gcd / signed-channel crosswalk
+- GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md — M-41 exact factorization of Peschmann's two Gaussian gcd channels into the four signed master-gcd channels; identifies the q_A torsion sign and the E1 blocker exclusion for q_A primes.
+- gaussian_gcd_signed_channel_audit.py — bounded exact regression for the two gcd identities and the M-38 example tuples.
+
+
+- GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md — M-42 composition of the q_A torsion-sign residue, local Euclid involution, genus-five half-Kummer parity blindness, and Peschmann's two Gaussian gcd channels; identifies the missing signed coordinate without claiming a global obstruction.
+
+
+- CROSSED_TRIANGLE_SPLIT_PRIME_SUPPORT_QA_QC_2026-12-10.md — M-43 proof that q_A and q_C have only prime factors 1 mod 4, derived from the crossed primitive-triangle hypotenuse equations; identifies the q_A Gaussian root orientation with the torsion-sign factors.
+
+
+- BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md — M-44 exact identity gcd(R,L)=q_Bq_C and equivalence of E1 to two coprime square conditions; connects the q_A torsion sign to the R/L Gaussian square-extraction sides.
+- brahmagupta_e1_gcd_square_split_audit.py — exact bounded regression for M-44 across 543,169 admissible master tuples and both M-38 controls.
+
+
+
+## E1 coprime-parameter descent
+- `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` — M-45 exact equivalence between E1 and a coprime product-and-sum system (H(r^2+s^2)=W_1W_2, Hrs=2abmn), with a forced (2)-adic valuation (v_2(	ext{even member})=1+v_2(abmn)); records the failed local descent and the remaining global Master-Hit coupling.
+
+- `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md` — focused search using M-22/dual-K4/Kummer vocabulary; primary PDF audit of Cipollini's 968-fiber paper, 2-primary saturation caveat, genus-three resultant correction, and next atom-to-sum valuation questions.
+
+- `PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md` — one-run synthesis of all three Peschmann perfect-cuboid papers, master tuple/genus-three/E1/Mordell–Weil/fiber theorem crosswalk, companion code audit, and prioritized unresolved bridges.
+
+## Literature crosslink: torsion characters and local factorization (2026-12-10)
+- LITERATURE_CROSSLINK_KUMMER_TRANSLATION_AND_LOCAL_FACTORIZATION_2026-12-10.md — primary-source crosswalk of Peschmann's Kummer translation character and 2-descent support, Asiryan's all-prime root-valuation/Q2 factorization theorem for the degree-12 polynomial, and the degree-10 3-adic Chabauty proof. Explicitly distinguishes these auxiliary-curve/polynomial objects from the repository's physical six atoms and half-angle torsion coordinates; lists the missing descent pullback and weighted-local-signature research tasks.
+
+
+## Sparse local Kummer image (M-46)
+- LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md — proves injectivity of the four-quotient Kummer observation map on the seven-state Hamming-weight-at-most-one local image from M-28, despite the common-twist kernel on all of F2^6. Nonzero output identifies one sum edge and the corresponding physical support stratum through M-34.
+- local_kummer_sparse_image_audit.py — exhaustive F2 audit of rank, kernel, seven sparse images, and two-face/weight-two signatures.
+
+
+## Signed local-to-global synthesis
+- SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md — M-47; composes the physical atom/torsion weight, sparse Kummer reconstruction, q_A Gaussian orientation, and exact E1 R/L square split. Derives the selected-side residual-exponent parity condition.
+
+- support_stratified_e1_common_content_audit.py — bounded regression for M-48's common-content gcd and signed-channel exclusion; proof remains in the companion note.
+
+## Full physical atom / E1 support stratification
+- FULL_PHYSICAL_ATOM_TO_E1_SUPPORT_STRATIFICATION_2026-12-10.md — M-49; extends the signed Gaussian channel to all primes in g and classifies all six physical gcd atoms relative to R,L,H,G_±.
+- full_physical_atom_e1_support_audit.py — bounded regression for M-49's g-channel sign table and six-atom support placement.
+
+## Six-triangle Gaussian network
+- SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md — M-50; maps all six physical gcd atoms to the six primitive Pythagorean/Gaussian triangles and completes the three body-diagonal representations of the same E1 norm.
+
+
+## q_B/q_C residual Gaussian orientation
+- QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md — M-51; exact factorization of the q_B/q_C residual Brahmagupta selector into torsion sign, body-triangle Gaussian orientation, and the shared master factor K/T. Records the face-triangle contribution and the unresolved gluing factor.
+
+
+## 13-adic q_B orientation countermodel
+- QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md — M-52; exact Hensel-lifted q_B and q_C local solutions to all six cuboid Pythagorean equations with explicit Z_13 Euclid/master lifts and all six local Gaussian-square conditions, showing the residual orientation factor is not forced to 1 locally.
+
+
+## Gaussian Pythagorean group and prime-orientation literature
+- LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md — primary-source synthesis of Gaussian Pythagorean triple groups and the integer fixed-hypotenuse classification; includes exact split-prime orientation variables, scope distinctions, and the remaining six-triangle shared-side compatibility problem.
+
+
+## E1 Gaussian composition selector
+- E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md — M-53; prime-power translation of Wongpradit–Sangwisut Lemma 10. Identifies q_B with the conjugate composition Z_B and q_C with the direct composition Z_C of the two Brahmagupta Gaussian factors; explicitly does not resolve the residual R/L selector.
+
+
+## E1 residual selector / product-diagonal identity
+- E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md — M-54; unifies the q_B and q_C residual formulas as the normalized product ratio EF/BC and derives the local quadratic-residue law lambda_p^2-1 square from (EF)^2=(BC)^2+(AD)^2.
+
+
+## Expanded classical and computational literature sweep (2026-12-10)
+- `LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md` — keyword-diversified literature supplement covering plinth/picture-frame and bi-perfect-cuboid algorithms, elliptic rank-zero aspect-ratio exclusions, Korec's Gaussian body-diagonal arithmetic, Plick's modulo-125 constraint, Top–Yui's cuboid/surface/K3 context, Bremner's number-field constructions, and carefully labeled bibliographic leads.
+
+
+## Deep classical literature review (2026-12-10)
+- `LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md` — detailed source review of Leech 1977/erratum, Bremner 1988, van Luijk 2000, Korec 1983, and Korec 1984; includes exact scope distinctions, p-adic prior art, the 1984 formula-error warning, and revised M-75–M-81 novelty boundaries.
+
+## Further literature review (2026-12-10)
+- `LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md` — S3/multisymmetric factor equations, Sharipov's polynomial conjectures, BPC squarefree-part/elliptic rank methods, and provisional AMRAL Gaussian-orbit/search/fixed-slice preprints; includes revised novelty boundaries for M-75–M-81.
+
+
+## Additional literature supplement
+- `LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md` — full-source review of Korec 1992 Gaussian body-diagonal arithmetic, MacLeod 2015 elliptic constructions and square-difference theorem, MacLeod 2013 almost-cuboids, Sawyer–Reiter parallelepipeds, and Lagrange's (n)-square constructions; includes claim-by-claim novelty consequences.
+
+- `LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md` — full primary-source review of Spohn 1974, Chein 1977, and Lagrange 1979; exact derived-Eulerian pairwise-product family, four quartic factors, gcd-5 exceptions, 705180 generator restriction, Pocklington quartic, and scope boundaries.
+
+- `KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md` — detailed primary-source comparison of Korec 1992 Lemma 2.2 and Theorems 3.1–3.3 with M-50/M-51; includes the three (k_i) allocation states, common quadratic compatibility equation, physical (q_A,q_B,q_C) interpretation, and precise remaining translation task.
+
+- `M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md` — direct source-by-source novelty audit of M-75 (Plick/yachi), M-78 (Cipollini/Korec), and M-79 (Peschmann/Wongpradit–Sangwisut); distinguishes established components from the remaining six-atom, Kummer, and E1 cross-coordinate refinements.
+
+- M-55 crosslink in `QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md`: corrected Korec 1992 k_i=0 slope identities and the finding that Theorem 3.2 is exactly the pre-existing face equation B²+C²=G², not an independent residual-selector constraint.
+
+## Product-diagonal / Gaussian gluing
+- PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md — hand proof that (BC,AD,EF) is a seventh Pythagorean triangle with exact common gcd uvq_Bq_C=uvH; identifies the q_B/q_C E1 residual selector as its primitive hypotenuse/leg slope.
+
+
+## Automatic q_B/q_C E1 residual parity
+- QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md — M-82 component corollary of M-79; proves q_B/q_C residual valuations after removing H are always 0 or twice the excess valuation of D, hence even. Closes the common-content local E1 parity test but not the residual-side selector or global E1.
+
+- qb_qc_residual_parity_audit.py — finite regression audit for M-82; checks the primitive Pythagorean valuation pair over 33,332 scaled-triangle/odd-prime incidences. This is computational corroboration, not the universal proof.
+
+
+- THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md — K4 perfect-matching organization of the three derived-triangle normalizers; exact pairwise gcds, square product, F2 row-space identities, and crosslinks to Kummer/E1 visibility.
+- three_matching_normalizer_matrix_audit.py — exact F2 rank/row audit and 729 pairwise-coprime prime-power checks for the three normalizers; does not prove the cuboid gcd identities.
+
+## Three-triangle torsion star code
+- `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` — prime-local star-code theorem linking the unique torsion index to the three normalized legs across the three primitive matching triangles.
+- `three_triangle_torsion_star_audit.py` — finite valuation-pattern regression audit for the star-code table.
+
+## Weighted valuation-leader star reconstruction
+
+- WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md — M-83; exact valuation profile of the three normalized legs in the valuation-leader star. The unique sum-leg identifies the supporting physical gcd atom, and the sum/gap recover the two endpoint valuations; singleton support gives three equal valuations.
+- weighted_valuation_star_audit.py — exhaustive bounded regression over all singleton and two-vertex support strata, checking 480 patterns through endpoint valuation 12.
+
+## Third-wave literature synthesis
+
+- THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md — primary-source synthesis of Wongpradit–Sangwisut's Gaussian PPT group, Korec's three-body Gaussian allocations, and the AMRAL 2026 common-hypotenuse, p²q, 2-adic, bounded-search, and fixed-slice papers. Identifies the coupled six-triangle Gaussian generator matrix as the next unbuilt bridge; explicitly preserves the 22-orbit open frontier.
+
+## Genus-five two-cover descent literature
+
+- GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md — full-source method crosswalk to Hast's explicit genus-two 2-cover descent; distinguishes its Kummer hyperplane-section genus-five curve from Cipollini's master-fibre curve and records the divisor-pullback method.
+
+## S4/K4 atom representation
+
+- S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — M-84; identifies the cuboid surface's geometric S4 action on four square-coordinate labels with the six K4 physical atom edges, and transports the action through M-22.
+- s4_atom_representation_audit.py — exact F2 audit of all 24 S4 permutations, the M-22 basis change, and group relations.
+
+- THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md also includes the full Zanardo–Zannier (1991) norm-one torus and split-prime/class-group framework, which predates the specialized 2023 Gaussian Pythagorean group paper.
+
+
+## Coupled six-triangle Gaussian prime generator
+- COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md — 12-coordinate split-prime exponent generator for all six normalized Gaussian triangles, exact nonlinear shared-side gluing equations, and the rank-two body-orientation/torsion-character matrix on q_A/q_B/q_C support.
+- coupled_six_gaussian_generator_audit.py — exhaustive algebraic audit of the six orientation masks, exponent-pair constraints, and the 3x3 F2 character matrix; does not audit shared-side realization.
+
+
+## Cross-triangle Euclid-factor compensation
+- CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md — M-85 signed prime-by-prime parity law for the three matching-triangle Euclid factors, with q_A Gaussian G_+/G_- consequence.
+- cross_triangle_euclid_factor_compensation_audit.py — exhaustive 12-state F2 audit of the M-85 parity code; not a global realization test.
+
+
+## Weighted-star Euclid-factor incidence
+- WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md — M-86 exact local map from weighted K4 star legs to Euclid half-factors in all three matching triangles.
+- weighted_star_euclid_factor_incidence_audit.py — eight-case audit of the selected/unit and odd/even triangle factor table.
+
+
+## q_A Gaussian common half-angle twist
+- QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md — M-87 common local sign lifting the q_A Gaussian orientation pair to the two unit half-angle residues and exact Euclid-factor locations.
+- qa_gaussian_common_half_angle_twist_audit.py — exhaustive F2 audit of the rank-two common-twist map and its simultaneous-flip kernel.
+
+
+## Cross-branch genus-five / K4 structure
+- `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` — exact identification of the genus-five master-fiber curve as the physical B-star cover; links the six atom K4, M-22 star decoder, six-Gaussian generator, six-sum Kummer K4, affine torsion-orientation map, and the bounded 968-fiber full-five audit.
+- `genus_five_star_k4_crosslink_audit.py` — symbolic verification of the three B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated 3-bit operator.
+
+- M-88 is registered in `research/claims.json` and `research/CLAIM_LEDGER.md` as a component crosslink, not a new overarching theorem family.
+
+
+## Genus-five character/divisor layer
+- `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md` — M-89; exact divisors of the six Kummer half-functions at the eight infinity points, 8-by-8 Hadamard character table, second-K4 edge labels, and triple-character genus-two quotient.
+- `genus_five_infinity_character_matrix_audit.py` — exact Hadamard orthogonality, divisor-sign, and second-K4 character-label audit.
+
+
+## Fifth elliptic quotient
+- `GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md` — M-90; explicit rational half on the complementary E_B factor, its pairwise-product Kummer vector, and weighted-sum difference identities.
+- `genus_five_fifth_elliptic_half_audit.py` — symbolic duplication-formula and weighted-sum identity audit.
+
+M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Rightarrow p\equiv1,7\pmod8), with the split/inert distinction in \(\mathbb Q(i)\).
+
+
+## Five-factor Kummer gluing
+- `FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md` — M-91; exact affine relation of the fifth E_B Kummer vector to the four earlier quotient vectors and persistence of the common all-six twist.
+- `five_factor_kummer_glue_audit.py` — 15x6 rank/kernel audit and exhaustive 512-input affine identity check.
+
+M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum-edge states; the full four-quotient map remains injective on those states.
+
+- `BRANCH_REFRESH_AUDIT_2026-12-10.md` — branch-by-branch scope map, snapshot heads, index/manifest integrity caveats, and research-boundary notes.

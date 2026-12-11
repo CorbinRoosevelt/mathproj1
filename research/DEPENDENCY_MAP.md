@@ -1,0 +1,465 @@
+# Dependency map: what would actually imply what
+
+This is a logical map, not a list of interesting topics. Arrows mean "would imply" under the stated hypotheses.
+
+## 0. Cross-program incidence structure
+
+The six pairwise-coprime gcd atoms form the common support layer for the master tuple, product-only coordinates, and derived-triangle Kummer data. The exact incidence matrix and its rank over \\(\\mathbb F_2\\) are computed in `REPOSITORY_CONNECTION_ATLAS_2026-12-09.md`. The derived-triangle character rows are exactly the edge-incidence rows plus the space-diagonal row; the combined row rank remains 3. Thus the Beauville/quarter-character results add arithmetic constraints beyond the incidence skeleton, rather than independent incidence equations.
+
+The next cross-program bridge is recorded in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md`: all-odd and two-odd Kummer-T cases allocate each prime of (N) to one half-angle coordinate; its valuation sign selects a signed pair factor \\(\\Delta_i^\\pm\\). The same note combines the all-odd T denominator identity with M-15 to express ([N]) through three complementary Euclid factors. The physical six-atom to signed-pair-factor incidence table remains open; equal numbers of objects do not establish a bijection.
+
+#
+
+## 0.2 Crossed visibility: physical support versus Kummer and E1 observation
+
+The note `CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md` composes the current M-22/M-25/M-28–M-32/M-34/M-41–M-50 results into one prime-stratum dictionary. The key distinction is three different visibility systems:
+
+- M-22/M-77 decodes the six physical gcd-atom parities; it does not see the master-internal versus external split of u,v without the extra g-membership data.
+- M-46/M-78 decodes the sparse second-K4 sum-edge parity. It can see singleton B and the qB/qC/e/v strata, while u and singleton A/C have zero sum-edge state.
+- M-47–M-49/M-79 divide the E1 primes into exclusive (qA, u_in, v_in, singleton A), common-content (qB,qC), and invisible (e,u_out,v_out,singleton B,C) layers.
+
+In particular, v_in and v_out share the potential BE Kummer edge but occupy different E1 layers; singleton B is Kummer-visible but absent from R,L; singleton A and u_in are E1-exclusive but Kummer-zero. These are exact compositions under the stated all-odd rank-two T-branch hypotheses, not a single invertible matrix. The remaining global target is simultaneous compatibility of the three primitive Gaussian representations of the common norm, especially the qB/qC residual selector and the signed orientation data.
+
+## 0.1 Product-only visibility refinement (M-19)
+
+The physical incidence matrix M has rank 3. The derived-triangle character matrix T is already in row(M). The product-only partial-coordinate selector
+\[
+P=\begin{pmatrix}0&1&0&0&0&0\\1&0&0&0&0&0\\0&0&0&1&0&0\end{pmatrix}
+\]
+records x<-v, y<-u, z<-q_A. Exact F2 elimination gives rank([M;P])=5 and
+\[
+\ker([M;P])=\langle(0,0,1,0,1,1)\rangle=\langle[e q_B q_C]\rangle.
+\]
+Thus product-only information detects two of the three old incidence-kernel directions, leaving exactly the even-edge common atom times the two even-edge E1 cross-gcds as the blind formal class. This is a linear-algebra statement only: it does not determine actual valuations, the half-angle index, or a signed Delta factor. See `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19.
+
+## 1. Direct master-tuple obstruction
+
+```text
+hypothetical perfect cuboid
+    -> primitive Euler brick
+    -> Peschmann standard master tuple (external Thm 2.4)
+    -> master square condition M is a square
+    -> additional space-diagonal square condition F is a square
+    -> primitive E1 pair (xi, eta) has square sum
+E1 universal conjecture: xi^2 + eta^2 is never a square
+    -> contradiction
+    -> no perfect cuboid
+```
+
+The final implication is valid only if E1 is proved for every admissible Master-Hit (master square condition satisfied) in the theorem's range. Current work proves neither E1 nor a weaker universal blocker. The \(g,d,e\) gcd split is a refinement of the pair, not an additional contradiction.
+
+### E1 normalization gcd refinement
+
+For the standard master tuple, let \(\delta=\gcd(U_1,U_2)\) and \(c=\gcd(W_1,V_2)=\gcd(a^2+b^2,mn)\). Then
+\[
+g_0=\gcd(W_1U_2,U_1V_2)=\delta c,\qquad \gcd(\delta,c)=1,
+\]
+and every prime of \(c\) is \(1\bmod4\). Thus the primitive E1 pair factors as
+\[
+(\xi,\eta)=((W_1/c)(U_2/\delta),(U_1/\delta)(V_2/c)).
+\]
+This is proved in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and regression-tested on 1,442,000 tuples. It makes the E1 gcd support explicit but does **not** prove E1. The open task is to combine \(c\)'s support with the four signed gcd factors and product-only support split.
+
+### Three-orientation cross-gcd trident and product-only valuation allocation
+
+For a primitive Euler brick, let
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E).
+\]
+These three opposite-edge/face-diagonal gcds are pairwise coprime and supported only on primes \(1\bmod4\). If the space diagonal \(D\) is integral, then
+\[
+q_Aq_Bq_C\mid D.
+\]
+In the Peschmann master tuple, \(q_A\mid g\), while \(q_B,q_C\) are coprime to \(g\). The three polynomial E1 normalization gcds are \(gq_A,gq_B,gq_C\), and every pair has gcd exactly \(g\). See CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md. The third factor also avoids the \(d_{--}=\gcd(a-b,m_0-n)\) class:
+\[
+\gcd(q_A,d_{--})=1,\qquad q_A\mid d_{++}d_{+-}d_{-+}.
+\]
+A \(q_A\)-prime is therefore \(z\)-partial and either z-only, paired with a full \(x\), or paired with a full \(y\); it cannot divide both \(x\) and \(y\).
+
+For the product-only coordinates \(x=E-B,y=F-C,z=D-G\),
+\[
+\gcd(x,A^2/x)=v,\quad \gcd(y,A^2/y)=u,\quad
+\gcd(z,A^2/z)=q_A,
+\]
+where \(u,v,q_A\) are pairwise coprime. Thus for each \(p\mid A\), at most one of \(x,y,z\) can have an intermediate valuation between \(0\) and \(2v_p(A)\). This is a new refinement of the existing support split, not a contradiction.
+
+### Six-gcd orthogonality and Beauville/Kummer bridge
+
+Add \(u=\gcd(A,C)\), \(v=\gcd(A,B)\), and \(e=\gcd(B,C)\). The six atoms
+\[
+u,v,e,q_A,q_B,q_C
+\]
+are pairwise coprime and satisfy
+\[
+uvq_A\mid A,\quad veq_B\mid B,\quad ueq_C\mid C,\quad q_Aq_Bq_C\mid D.
+\]
+The external yachi Lean formalization at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7 proves the six-atom Beauville product \(uveq_Aq_Bq_C\) is not \(2^k m^2\), and proves the three four-atom products
+\[
+uvq_Bq_C,\qquad ueq_Aq_B,\qquad veq_Aq_C
+\]
+are each not \(2^k m^2\). These are the pairwise products of three distinct Beauville character classes and are realized as three congruent numbers, with local exclusions for \(p\equiv3\bmod8\) and \(2p\) with \(p\equiv5\bmod8\). Source inspected, not rebuilt locally. The natural next step is to express these three classes in the rank-two Kummer variables and determine whether the Kummer parity table forces a forbidden equality or local square class.
+
+The same external Lean project proves every edge has at least three distinct prime factors, every edge has at least two odd prime factors, and the odd edge has at least three distinct odd prime factors. The incidence products above show which three pairwise-coprime gcd atoms are already forced into each edge; combine the theorem with the residual edge quotients. The three character square classes multiply to the identity and are pairwise distinct/nontrivial, so they are the three nonzero elements of a two-dimensional \(\mathbb F_2\)-subspace. Their non-\(2^k\)-square products force at least two distinct gcd atoms to have nontrivial odd squarefree part.
+
+## 2. Product-only normal form
+
+```text
+hypothetical primitive perfect cuboid
+    -> Kantharr exhaustive normal form (external Lean source)
+    -> either y^2 = xz branch (reported excluded by source)
+       or product-only branch y^2 != xz
+    -> R = (x^2+y^2)(x^2-z^2)(y^2-z^2) = kappa^2
+    -> coupled square equations and no-bad-prime condition
+    -> m1 / support split / h1,h0,s0 constraints
+    -> corrected master-tuple crosswalk
+    -> [OPEN: contradiction or descent]
+```
+
+The converse no-bad-prime condition is part of the external reduction and cannot be dropped when reconstructing a cuboid. The initial support split is valid; the later "all R factors are units" inference is false. See W-01/W-02.
+
+## 3. Congruent-number elliptic curve route
+
+```text
+hypothetical positive cuboid
+    -> three rational points on E_N: y^2 = x^3 - N^2 x
+    -> compatibility surface in E_N^3
+    -> rank >= 2 (Asiryan external theorem)
+       -> rank exactly 2: primitive relation + Kummer parity branches
+          -> all-odd O branch excluded
+          -> selected T branches have local valuation allocation
+          -> [OPEN: one/two-odd O, residual T, and global coupling]
+       -> rank >= 3: [OPEN; not covered by primitive rank-two relation]
+    -> fixed-N finiteness (Asiryan external theorem)
+       -> finite set for each N
+       -> [OPEN: show every fixed-N set empty or bound N globally]
+```
+
+The fixed-\(N\) theorem applies regardless of rank; the Kummer parity table is only a rank-exactly-two method. Do not conflate them.
+
+## 4. Literature-derived branches and their exact logical scope
+
+```text
+Sharipov degree-12 polynomial
+    -> Asiryan Q2 factorization normal form
+    -> 54/76 nontrivial degree partitions excluded
+    -> 22 necessary partitions remain
+    -> [OPEN: PCP-compatible rational-root patterns]
+
+fixed ratio edge/body diagonal = 448/1073
+    -> genus-2 curve
+    -> rank-one elliptic quotients + Mordell-Weil sieve + QC at 11
+    -> [reported: only the four degenerate rational points]
+    -> excludes that one ratio slice only
+
+Ando integer Saunderson parameter r=2,...,500
+    -> genus-5 fibre -> genus-2 Prym
+    -> 2-Selmer rank-zero + Coleman bound
+    -> [reported finite slice exclusion; full replay pending]
+    -> no global conclusion
+
+Weilun Da Gaussian criterion
+    -> hypothetical cuboid iff N(t), N(t^2-1), N(t^2+1) are squares
+    -> [OPEN: use gcd/split-prime arithmetic to make the three norms incompatible]
+
+yachi divisor-form equivalence
+    -> positive rationals r_i > 1
+    -> x_i = r_i - r_i^{-1}
+    -> x_1^2 + x_2^2 = x_3^2 and each x_i^2 + 4 is a rational square
+    -> [OPEN: rational Pythagorean triple with three simultaneous conic-square conditions]
+
+Plick's modulo-125 theorem
+    -> one of seven segment lengths has v_5 >= 2
+    -> among the other six: another v_5 >= 2, or at least two v_5 >= 1
+    -> 5^4 divides the product of all seven lengths
+    -> 5|D iff one of q_A,q_B,q_C contains 5; pairwise coprimality makes the orientation unique
+    -> [OPEN: use the unique 5-adic orientation in the p^2q and E1 cases]
+```
+
+The first line is a factorization-shape theorem, not rational-root exclusion. The second and third are fixed-parameter claims. The Ando manuscript's generic-rank inference from finitely many specializations is not valid as written. The Gaussian criterion is an unreviewed preprint lead, not an independently checked theorem here.
+
+## 5. Conditional abc/Vojta route
+
+```text
+product-only cuboid equations
+    -> two primitive coprime abc triples
+    -> abc (assumed) gives radical inequalities
+       -> [OPEN: radical upper bounds]
+    -> K3 double-cover construction
+       -> general-type resolution (AG proof audit still needed)
+       -> Vojta (assumed) gives non-density
+          -> cuboid points lie in proper exceptional curves/points
+          -> Riemann-Hurwitz limits possible low-genus lifts
+          -> six split plane lines checked and cuboid-open excluded
+          -> [OPEN: classify all exceptional low-genus curves]
+          -> [OPEN: exclude isolated rational points]
+```
+
+Qualitative Vojta does not give an effective height bound or an empty exceptional set. No nonexistence conclusion follows yet.
+
+## 5. Sharipov polynomial reformulation
+
+```text
+perfect cuboid
+    <-> positive integer parameters and rational root of P_{a,b,u}(T)
+    -> third degree-12 polynomial irreducibility / factor-pattern problem
+    -> 54/76 patterns excluded by external result
+    -> PCP-compatible 12-pattern subset identified
+    -> 17-prime linear-root sieve gives necessary filter only
+    -> [OPEN: eliminate all PCP-compatible patterns]
+```
+
+The first and second Sharipov conjectures concern separate polynomials and do not themselves close the third-polynomial rational-root criterion.
+
+## 6. Bounded fibers and local computational results
+
+Peschmann's 1,072 plus Cipollini's 968 fiber exclusions cover only the admissible \(\max(m,n)\le100\) list. The two local fibers (80,33), (94,93) are even narrower isolated exclusions in a separate fixed-fiber setup. These results are valuable test cases and method sources, but do not imply a global bound on \((m,n)\).
+
+## 7. Common-hypotenuse / Gaussian-state route
+
+The unrestricted common-hypotenuse construction is an equivalence with three possibly nonprimitive face triples. It is not a reduction to primitive triples without the three scaling factors. Its broad Gaussian-state framework overlaps existing AMRAL work, so do not re-derive that setup.
+
+A specific new refinement now exists for the g=p²q slice:
+```text
+hypothetical cuboid with primitive body diagonal g=p^2 q
+    -> AMRAL seven-state rational-slope model
+    -> 22 open conjugation-orbits
+    -> exact quadratic discriminants in eta=tan(beta)
+    -> rational-square conditions in xi=tan(alpha)
+    -> 7 orbits excluded (rank-zero quartic + 3-not-sum-of-two-squares)
+    -> [OPEN: 15 remaining orbits]
+```
+
+The seven closures are proved in `AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md` and checked by `verify_p2q_discriminant_obstructions.py`. This is only a p²q factorization subcase; it neither proves all (p^2q) diagonals impossible nor excludes other body-diagonal factorizations. The immediate continuation is to analyze the 15 remaining discriminant classes, not to restart the already-closed 35-orbit census.
+
+
+## Derived-triangle / Beauville bridge (2026-12-09)
+
+The cross-gcd trident gives six pairwise-coprime atoms. The new crosswalk proves that the gcds of the three derived-triangle leg pairs are exactly the three four-atom Beauville character products. The external Gaussian quarter-character theorem then gives the square/twice-square identities for the corresponding shifted-sum products, with the even-edge branch determined by the 2-adic ordering of the two even edges. This bridge feeds the master-tuple E1 valuation comparison but presently implies no branch exclusion. See `DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md`.
+
+
+### New congruent-parameter product square class (M-13)
+
+For the three derived triangles
+\[
+(AD,BC,EF),\quad(BD,AC,EG),\quad(CD,AB,FG),
+\]
+let \(K_A,K_B,K_C\) be the gcds of their leg pairs. The cross-gcd theorem gives
+\[
+K_AK_BK_C=(uveq_Aq_Bq_C)^2.
+\]
+Asiryan's parameters are respectively \(AD/(EF+BC)\), \(BD/(EG+AC)\), and \(CD/(FG+AB)\). After dividing each triangle by its leg gcd, primitive Euclid parametrization shows that each parameter has square class equal to its numerator leg, except that an even numerator leg contributes an extra factor \(1/2\). The odd numerator \(AD/K_A\) contributes no factor 2; because \(v_2(B)\ne v_2(C)\), exactly one of \(BD/K_B,CD/K_C\) is even. Therefore
+\[
+[t_1t_2t_3]=[ABCD^3/(2K_AK_BK_C)]=[ABCD/2]=[N].
+\]
+See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+This rewrites every Kummer subset-product condition by complement. In particular, the all-three-odd O target forces \(N=1\), impossible because \(E_1\) has rank zero whereas a positive cuboid configuration generates rank at least two. In the all-three-odd T target, the product-\(t_i\) condition is automatic; only \(\prod(1-t_i)\) being a square remains. This is a structural simplification of the rank-two case analysis, not an exclusion of the T branch or rank-three configurations.
+
+
+The remaining all-three-odd T-target condition has a useful physical/Euclid form. For the three derived triangles,
+\[
+\prod_i(1-t_i)=
+\frac{8A^2B^2C^2}
+{(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)}.
+\]
+It is square iff
+\[
+(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)=2s^2.
+\]
+If \((m_i,n_i)\) are the primitive Euclid parameters of the three derived triangles after dividing by \(K_i\), the same condition is
+\[
+\prod_i m_i(m_i+n_i)\ \text{is a square},
+\]
+because each \(H_i+U_i+V_i=2K_i m_i(m_i+n_i)\) and \(K_AK_BK_C\) is square. The cross-triangle gcd pattern among the six factors \(m_i,m_i+n_i\) is now the concrete open target; no cross-triangle coprimality is assumed. See CONGRUENT_PARAMETER_PRODUCT_CLASS_IDENTITY_2026-12-09.md.
+
+
+## E1 5-adic normalization signature (2026-12-09)
+
+Known Euler-brick divisibility by 5 plus the pairwise-coprime six-atom trident forces exactly one of u,v,e,q_A,q_B,q_C to contain 5. Pulling this through h_A=gq_A, h_B=gq_B, h_C=gq_C, with q_A|g and q_B,q_C coprime to g, yields only supports 000, 010, 001, 111 and the exact valuation forms in E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md. This is a global necessary condition on the E1 normalization data; it eliminates no cuboid branch by itself.
+
+
+### Residual all-odd T branch: physical denominator and Euclid-factor identity (M-15)
+
+Write \(v_i=(1+t_i)/(1-t_i)\), \(W^2=\prod_i v_i\), and \(Z^2=1+W^2\). The all-odd T reduction already gives \(\prod_i(1-t_i)=4/Z^2\). The derived-triangle identity
+\[
+\prod_i(1-t_i)=\frac{8A^2B^2C^2}{P},\quad
+P=(EF+AD+BC)(EG+BD+AC)(FG+CD+AB)
+\]
+therefore yields
+\[
+P=2(ABCZ)^2.
+\]
+Since \(P/2\) is an integer, \(ABCZ\in\mathbb Z\); the reduced denominator of \(Z\) divides \(ABC\).
+
+For primitive Euclid parameters \((m_i,n_i)\) on the three derived triangles, and \(K_0=uveq_Aq_Bq_C\),
+\[
+P=8K_0^2\prod_i m_i(m_i+n_i),
+\quad
+\prod_i m_i(m_i+n_i)=\left(\frac{ABCZ}{2K_0}\right)^2.
+\]
+Thus \(2K_0\mid ABCZ\). This is the same remaining T-target square condition in physical coordinates, not an independent descent. Cross-triangle prime support among the six Euclid factors remains open. Full proof: THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+### Rank-three scope correction
+
+K-06 is withdrawn: the claim that the rank-two primitive-relation Kummer table covers generated rank three was false. K-07 records the actual scope. No rank-three reduction is established in this repository.
+
+
+The Euclid-factor square yields an exact local parity condition. For every prime \(p\), if \(e_i(p)=v_p(m_i)+v_p(m_i+n_i)\), then \(e_1+e_2+e_3\) is even. Thus the three parity bits are 000, 110, 101, or 011. Since \(\gcd(m_i,m_i+n_i)=1\), a prime divides at most one factor within each triangle; for \(p=2\), all \(m_i+n_i\) are odd and \(\sum_i v_2(m_i)\) is even. This does not imply cross-triangle coprimality. See §6 of THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md.
+
+
+## 8. Full-surface geometry and modular crosswalk (literature-derived)
+
+The full box surface has a level-8 modular description over the Gaussian field (Freitag–Salvati Manni), a rank-64 geometric Picard lattice with discriminant −2^28 and explicit Galois/automorphism action (Stoll–Testa), and eleven genus-5 fibrations with lower-genus quotients. Its Euler-brick K3 quotient has fifteen elliptic fibrations. The symmetric-differential literature gives node-intersection constraints for low-genus curves; Stoll–Testa sharpen these to exceptional-divisor intersection at least 8 for non-conic rational curves and at least 4 for genus-one curves.
+
+These results do not automatically apply to the repository's six-line auxiliary K3, product-only K3, or semi-perfect Kummer surfaces. The required connecting arrows are explicit rational maps/function-field inclusions and branch-divisor comparisons. The next geometric dependency is: identify our rational pencils and double covers among (or prove distinct from) the Stoll–Testa fibrations/quotients; then use the Picard lattice and exceptional-divisor bounds to constrain their arithmetic loci. See `DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md`.
+
+
+## 9. New congruent-number / rational-cuboid interface
+
+Paulsen–West (2022) gives a necessary condition involving a common congruent number for the three Heron angles of the derived cuboid and excludes the rank-one case. This may be a direct external counterpart of our common-area (N) and three Beauville character classes, but equality of the invariants has not been established. Required dependency chain: recover their formulas → express them in (t_1,t_2,t_3) → identify the square class → compare local Selmer conditions → determine whether rank-one exclusion follows from or strengthens our existing rank arguments.
+
+Tou (2025) parameterizes rational cuboids (edges plus face diagonals only) using elliptic-curve methods. This belongs to the Euler-brick layer; the final body-diagonal condition is an additional lift/cover. Compare Tou's elliptic curve and exceptional parameters with Colman's quartic and the Peschmann master tuple before importing anything.
+
+MacLeod's almost-cuboids and the Sawyer–Reiter/Sokolowsky–VanHooft–Volkert–Reiter perfect parallelepipeds change the metric geometry. They are technique sources and contrast models, not instances of the orthogonal cuboid surface. An orthogonality specialization map would be required for transfer.
+
+
+The E1 normalization gives a sharp completion of M-19: h_A/g=q_A, h_B/g=q_B, h_C/g=q_C, with q_A|g and q_B,q_C coprime to g. Either q_B or q_C as an added selector kills the sole kernel [e q_B q_C] and raises the combined incidence rank to 6; q_A alone does not. This is the exact algebraic role of the two even-edge E1 orientations. See §7 of `ATOM_VISIBILITY_MATRIX_2026-12-09.md`.
+
+
+For the M-19 residual class, the q-atom support gives 3|e q_B q_C iff 3|e. At 5, the unique-atom theorem gives odd residual valuation exactly for the e,q_B,q_C orientations; in the equal E1 signatures this distinguishes e from u,v. These are exact local fingerprints, not a signed-half-angle allocation theorem.
+
+
+## 0.2 Repository-wide crosslink matrix
+
+SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md is the expanded navigation layer linking the physical six-atom decomposition to the derived-triangle/Beauville character plane, product-only support and m_1 square theorem, master-tuple E1 gcd trident, Kummer-T prime allocation, fixed-N congruent-number fibers, p^2q orbit closures, Sharipov polynomial sieves, and auxiliary K3/Vojta geometry. It also pairs computational artifacts with their evidence targets and records where geometric models must not be conflated. Its main unresolved arrow is atom(p) -> half-angle index/sign -> Delta_i^±; the matrix does not assert this map.
+
+
+## K4 graph interpretation of the incidence dependencies
+
+The six atoms are edges of (K_4) on (A,B,C,D). The physical incidence map is the binary vertex-edge incidence matrix, with cut space as row space and cycle space as kernel. The three derived-triangle characters are cuts and hence add no row rank. The product-only partial-coordinate selector observes the star at (A), leaving the opposite triangle (BCD) as the unique invisible cycle; either (q_B) or (q_C) observes an edge of that triangle and completes the matrix. The graph explanation is exact, but it is support-level only. To reach the Kummer-T branch, a further weighted prime-state map must identify the unique nonunit (t_i) and the sign-selected (Delta_i^\pm). The graph note records this as an open bridge, not an established implication.
+
+
+## Opposite-edge square-class quotient (M-20)
+
+Pair the six K4 gcd atoms into the three opposite-edge pairs (u,q_B), (v,q_C), (e,q_A), and set X=[u q_B], Y=[v q_C], Z=[e q_A]. Then the derived-triangle classes are [K_A]=XY, [K_B]=YZ, [K_C]=XZ. The matrix H=[[1,1,0],[0,1,1],[1,0,1]] has rank 2 and kernel generated by (1,1,1). Thus the Beauville character plane sees the three opposite-pair classes only modulo a common square-class twist. This is a compression of the K4 edge data, not the same kernel as the K4 cycle space or the M-19 residual class. The next unresolved bridge is whether signed p-adic valuation gaps on opposite pairs, plus the common twist, determine the Kummer-T half-angle index and Delta sign. See OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md.
+
+
+**M-20 refinement.** The lost common twist is exactly L=[uve q_Aq_Bq_C]=XYZ, whose square is K_AK_BK_C. Hence the three derived-triangle character classes together with L recover the opposite-edge pair classes: X=L[K_B], Y=L[K_C], Z=L[K_A]. The remaining missing map is now narrower: translate these recovered opposite-edge classes and their valuation gaps into the unique Kummer-T index/sign.
+
+
+## Joint incidence–opposite-pair reconstruction (M-21)
+
+The matrices from M-16/M-19 and M-20 can be stacked. With atom order (u,v,e,q_A,q_B,q_C), the physical K4 incidence M, product-only partial-coordinate selector P, and opposite-edge pairing O satisfy rank([M;P;O])=6 over F2. Indeed the first two rows of O suffice once M and P are present. By contrast rank([M;O])=4, and rank([M;P])=5 with residual kernel generated by the B-C-D triangle (e,q_B,q_C). The combined views therefore reconstruct every atom parity bit. See JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md and its exhaustive 64-state script.
+
+This is a parity-level theorem only. It does not provide valuation magnitudes, the signed edge-gap to half-angle map, or an E1 contradiction. The next dependency is to lift each parity coordinate to exact p-adic valuation data, then substitute the formulas for t_i and explicitly handle cancellation in EF+BC, EG+AC, FG+AB.
+
+
+## M-27 genus-five half-Kummer interface
+
+`GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md` (M-27) depends on the genus-five coordinate/elliptic-half formulas in `GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md` and the standard split-cubic Kummer map. It reuses the pairwise-product quotient matrix from `OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md`. It is downstream of, but does not prove more than, M-25's atom-to-T-index support classification in `DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md`. The unresolved dependency is a valuation theorem connecting the six sum forms (B+E,B+G,B+D,E+G,E+D,G+D) to the six original gcd atoms and selected signed factors. No implication to G-01 is present.
+
+
+## M-28 dependency: physical prime support to genus-five half-Kummer data
+
+`M-25 -> M-27 -> M-28`: M-25 classifies the unique T-index from the physical atom; M-27 gives the six linear sum factors in the three elliptic halves; M-28 uses the exact sum–difference products to compute local parity vectors and the stacked rank-5 Kummer map. M-28's audit certifies identities and the F2 map only. Next dependency: add the fourth quotient `E_Sigma` and derive the simultaneous four-quotient local image. No arrow to G-01 is established.
+
+
+## M-29 dependency: fourth quotient and complete sum-K4 face system
+
+`M-26 -> M-27 -> M-29`, with the local valuation input from `M-28`: the imported Cipollini half `Q_Sigma` factors into pairwise products of `(E+G,E+D,G+D)`. This is the fourth triangular face of the sum K4. Its three rows are already in the span of the first three quotient maps, so the full `12×6` map has rank 5 and common-twist kernel. Next task: local Kummer-image compatibility at each prime, not further F2 rank growth. No implication to G-01 is established.
+
+
+## M-30 dependency: sum-edge bit to two elliptic faces
+
+`M-28 -> M-29 -> M-30`: the physical atom determines at most one odd sum-edge bit; the four quotient maps assign that bit to the two triangular faces containing the edge. This gives an exact two-face local Kummer support pattern. It does not determine whether the bit is nonzero for a given prime, nor does it imply local Selmer incompatibility or G-01.
+
+
+## M-31 dual-graph packaging
+
+`M-28 -> M-29 -> M-30 -> M-31`: the local sum parity selects a sum-K4 edge; its two incident faces are the nontrivial quotient halves; the dual K4 turns that pair into one dual edge. The physical support strata `v,e,q_A,q_B,q_C` and singleton `B` label the six dual edges bijectively when their bit is nonzero. M-31 adds no new arithmetic beyond the preceding claims.
+
+
+## M-32 dependency: exact magnitude of the selected torsion valuation
+
+`M-18 + K-02 + M-23–M-25 -> M-32`: M-18 supplies the odd endpoint-sum/gap parity in each physical support stratum; K-02 supplies the exact-one nonunit allocation in the all-odd rank-two T branch; M-23–M-25 identify the selected index. The odd-prime valuation-pair lemma then gives exact magnitude: endpoint gap on ordinary atoms, endpoint sum on diagonal atoms, and lone valuation on singleton A/B/C supports. The sign remains the sum-versus-difference choice. M-32 is a local refinement and has no arrow to global nonexistence claim G-01.
+
+
+## Literature-derived branches (2026-12-10)
+
+- M-04 ↔ Peschmann Lemma 4.13: same canonical \(g_0\) normalization; M-04 refines it by the coprime split \(\delta c\). Peschmann Proposition 4.21 adds two disjoint Gaussian gcd channels, but no formula yet maps them to physical K4 atoms.
+- M-32 ↔ Peschmann Proposition 4.10: both require odd-prime valuation analysis of a sum of two terms, with cancellation when valuations tie. The identities differ; this is a methodological analogy, not a direct implication.
+- M-28–M-32 ↔ Cipollini's four genus-five elliptic quotients: local support and valuation magnitude are complementary; the signed factor/half-Kummer bridge remains open.
+- Solovyov's common-odd-leg divisor chart has no established arrow to the six-atom matrix. The map \(f_i\mapsto\) atom subset is an open problem; its 2-adic split is separate from odd-p M-32.
+- Sato's projective cuboid surface and Cipollini's genus-five master-tuple fibre are different varieties. No rational correspondence is currently established.
+- Yi Yu's prime-cofactor bound is abstract-only and unaudited; if proved, it may translate into weighted constraints on incident atom valuations of an edge. No dependency arrow is recorded until the primary proof is checked.
+
+Full reading notes and source caveats: LITERATURE_ARCHIVE_SWEEP_MATRIX_KUMMER_DIVISOR_2026-12-10.md.
+
+
+## M-41 Gaussian signed-channel crosslink (2026-12-10)
+
+The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+
+
+## Final consolidated M-theorem architecture (2026-12-10)
+
+The active registry contains seven families. The main coordinate chain is M-75 (physical atom and master normalization) → M-76 (derived-triangle congruent squareclasses) and M-78 (odd-prime torsion/genus-five fingerprint) → M-79 (Gaussian triangle network and E1 square-factor architecture). M-77 is the F2 observation/decoder layer over the same six atom bits. M-80 is an external unbuilt edge-prime theorem; M-81 is an unrelated conditional Picard-lattice check. Full transitive aliasing and the exact limits of every arrow are documented in [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md).
+
+## Product-diagonal triangle: physical atoms to E1 common content
+
+The note PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md proves, for a hypothetical primitive perfect cuboid,
+\[
+(EF)^2=(BC)^2+(AD)^2,\qquad \gcd(BC,AD,EF)=uvq_Bq_C=uvH,
+\]
+where H=gcd(R,L)=q_Bq_C is the M-79 E1 common content. Dividing by uvH gives a primitive Pythagorean triple. This makes precise a previously distributed distinction: ordinary-edge atoms u,v normalize the product triangle but are absent from H; diagonal atoms q_B,q_C occur in both normalizers. On either equal-valuation q_B/q_C stratum, M-54's lambda_p is the same primitive-triangle slope EF/BC and obeys lambda_p^2-1=delta_p^2. This is a cross-family corollary; it does not determine lambda or imply E1.
+
+
+## 0.3 Three perfect matchings and the derived-triangle normalizer matrix
+
+The six atoms are the six edges of the physical K4. The three derived triangles use the three perfect matchings \((e,q_A)\), \((u,q_B)\), \((v,q_C)\) as their leg pairs; their gcd normalizers are the complementary four-cycles \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), \(K_C=ueq_Aq_B\). Their pairwise gcds recover the omitted third matchings: \(\gcd(K_A,K_B)=vq_C\), \(\gcd(K_A,K_C)=uq_B\), \(\gcd(K_B,K_C)=eq_A\). At parity level the rows are \(k_A=b+c\), \(k_B=a+c\), \(k_C=a+b\), so they add zero rank to the physical incidence system. This gives a compact incidence bridge from M-76/M-77 to the dual genus-five Kummer K4 (M-31) and the E1 visibility layers (M-79/M-82); it is not an extra arithmetic obstruction. See THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md.
+
+
+## Three-triangle torsion star-code dependency
+
+The star-code corollary `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` has the exact dependency chain
+
+`M-76 (three primitive matching triangles and common area) + M-78 (complete atom-to-t_i support/index map) + M-82 (q_B/q_C equality v_p(D)=v_p(q_i) on p|N) -> three-triangle star code`.
+
+Its output is a six-position leg-incidence vector: exactly one leg in each primitive triangle is p-divisible, and the three positions form the star centered at B for t2, C for t3, or A/D for t1. The q_B/q_C input is essential; without M-82 their normalized-leg positions are not fixed by the earlier support theorem alone. This is a corollary, not a new obstruction.
+
+
+## Valuation-leader star cross-family consequence
+
+`VALUATION_LEADER_STAR_THEOREM_2026-12-10.md` composes the six-atom pairwise-coprime support theorem with the three matching-triangle normalizers. For odd p|N, support size is one or two and the positive valuations have a unique leader; subtracting the three matching minima leaves exactly the three K4 edges incident to that leader. This geometric implication is independent of the Kummer rank/target. Only the final label of the center by t1/t2/t3 depends on the all-odd rank-two T branch. The star vectors form the four vertex rows of the K4 cut code. This does not imply any global contradiction.
+
+## Weighted star valuation decoder (M-83)
+
+The dependency chain is
+
+`six pairwise-coprime physical gcd atoms + three exact matching-triangle normalizers -> valuation-leader star (VALUATION_LEADER_STAR_THEOREM_2026-12-10.md) -> weighted profile`.
+
+For an atom-supported prime with endpoint valuations r,s, the three positive star-leg valuations are (r+s, |r-s|, |r-s|); the sum occurs on the normalized leg corresponding to the supporting atom. Hence the weighted star itself recovers the physical atom and the unordered endpoint valuations. For singleton support it gives (r,r,r). Composing with M-32 in the all-odd rank-two T branch gives an independent torsion-magnitude check: gap for ordinary atoms, sum for diagonal atoms. This is M-83, a local reconstruction theorem, not a global obstruction. The sign still requires the Gaussian orientation character.
+
+## Third-wave Gaussian/common-hypotenuse literature dependencies
+
+The literature chain now has a clear three-part structure:
+
+- Wongpradit–Sangwisut 2023: primitive Gaussian Pythagorean triples factor freely into prime-Gaussian-hypotenuse generators; Lemma 10 gives an exclusive local conjugate/direct composition selector.
+- Korec 1992: simultaneous Gaussian allocations for the three body-diagonal triangles and a common quadratic compatibility equation; its Theorem 3.2 is exactly the face equation (B^2+C^2=G^2), not an additional cuboid constraint.
+- AMRAL 2026: common-hypotenuse Gaussian enumeration, a 2-adic seven-state gate for (g=p^2q), and a 22-orbit unresolved frontier.
+
+The repository adds the physical six-atom normalization, M-41/M-42 signed torsion/Gaussian channel, M-53 q_B/q_C E1 composition translation, and M-83 odd-prime weighted star decoder. The unbuilt bridge is a coupled six-triangle Gaussian generator matrix, followed by an exact translation of the AMRAL 2-adic state valuations to the three primitive (q_A,q_B,q_C) body triangles. Keep the odd-prime atom layer and 2-adic common-hypotenuse layer as separate blocks until a proof relates them. Full reading note: THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
+
+## Genus-five 2-cover descent: method lead, not a current dependency
+
+Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 2-coverings of genus-two curves and proves their Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its explicit divisor pullback formulas offer a route to valuation-incidence matrices. Before applying it to the cuboid program, one must construct a suitable genus-two quotient and a rational map to the master fibre; the current Cipollini genus-five curve is not identified with Hast's covering curve. This remains a method lead, not an arrow in the active theorem dependency graph.
+
+## M-84: geometric S4 action on the K4 atom module
+
+The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six pair sums indexed by K4 edges. Those six edges are the physical atom labels (u,v,e,q_A,q_B,q_C). Stoll–Testa's geometric S4 action therefore induces a natural edge-permutation module. M-22 transports this action through its six-observation basis using (T_\sigma=MP_\sigma M^{-1}); M-83's star is the weighted decoration of the same K4 incidence geometry. This is a literature/representation crosslink, not an arithmetic symmetry on positive integer cuboids. Full note: S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
+
+## Gaussian norm-one group prior art (Zanardo–Zannier 1991)
+
+The primitive Gaussian Pythagorean group is the norm-one torus (N_{mathbb Q(i)/mathbb Q}(z)=1) under (z=a/c+ib/c). Zanardo–Zannier's general number-field theorem decomposes its free part through conjugate split prime ideals, with a class-group correction; over (mathbb Z[i]), the PID property removes that correction and leaves split-prime generators. The global unit torsion (\{\pm1,\pm i\}) is separate from the local conjugate-prime orientation character (\rho_i) in M-42. The individual-triangle group law is established prior art; the repository's new dependency is the simultaneous six-triangle shared-side coupling and its M-53/E1 and M-42 torsion translations. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md and LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md.

@@ -1,0 +1,945 @@
+# Research handoff — perfect cuboid project
+
+Last updated: 2026-12-09
+
+This is the durable continuation point for the research. It records established algebra, literature checks, corrections to earlier exploratory claims, and next tasks. It is not a proof of the perfect-cuboid conjecture.
+
+**Current strategic direction (2026-12-09):** pivot the main line from isolated fixed-(m,n) master-hit 2-Selmer calculations to the global positive compatibility surface inside E_N^3, where N=sf(abcg/2). See [DIRECTION_REVIEW_2026-12-09.md](DIRECTION_REVIEW_2026-12-09.md) for the primary-source audit and detailed task list. The new literature gives fixed-N finiteness and weighted zero density, but not emptiness for every N. Keep the fixed-fiber descent as a supporting computational branch.
+
+Refinement after locating the public Lean formalization yachi/lean-playground: the next concrete target is the rank-two Kummer relation among the three congruent-number points, not the already-excluded rank-one case. The external formalization records the rank-one pattern and the associated quarter-abscissa/quarter-triangle condition, but marks the corresponding quarter-free statement as unproved. See [RANK_TWO_KUMMER_RESEARCH_2026-12-09.md](RANK_TWO_KUMMER_RESEARCH_2026-12-09.md) for the exact formulas, caveats, and seven parity-pattern plan. The same note records unverified technical audit leads concerning Asiryan's fixed-N finiteness proof; these are not treated as established errors.
+
+Latest literature audit: see [LITERATURE_AUDIT_2026-12-09.md](LITERATURE_AUDIT_2026-12-09.md). In particular, Asiryan's October 2026 paper proves that the three congruent-number-curve points associated with any positive cuboid configuration generate a subgroup of rank at least two; this is a necessary condition, not a nonexistence proof. Yelle's January 2026 paper is explicitly exploratory and does not claim a definitive impossibility result. The new audit is based on the primary arXiv texts.
+
+Editorial caution: the earlier section titled “CRITICAL AUDIT ERRATUM” contains a withdrawn false diagnosis of the Kummer-coordinate ordering. The correction later in this file is authoritative: the original class (-1,-d,d) is correct. Do not use the false erratum as a mathematical claim.
+
+## 0. Global status and scope
+
+The perfect-cuboid problem remains open. The repository's PROOF.txt documents unconditional exclusions of the two individual fibers (80,33) and (94,93); it does not establish exhaustion over all coprime opposite-parity (m,n). METHOD.json describes those two fibers. Do not describe these computations as a global proof.
+
+Recent literature:
+- René Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, arXiv:2604.09328 (2026): genus-three reduction and elliptic-quotient 2-descent; explicitly does not close the global problem.
+- René Peschmann, *Exponent-one blockers and a Mordell-Weil construction of Euler bricks*, arXiv:2605.00573 (2026): master-hit quartics, elliptic model and rational function recovering t^2; verifies a blocker phenomenon on a large finite collection.
+- René Peschmann, *A torsion-intersection proof ... on 1,072 explicit master-tuple fibers*, arXiv:2604.28072 (2026): claims unconditional exclusions on 1,072 explicit fibers, with max(m,n) <= 100.
+- Ricky Cipollini, *Elimination of René Peschmann's 968 Remaining Hard Fibers ...*, arXiv:2609.14526 (2026): claims elimination of the remaining fibers in the max(m,n) <= 100 range. This remains bounded-fiber work; its p-adic height-tail argument and companion proof require independent audit before relying on it.
+- John Ramsden and Ruslan Sharipov, *Two and three descent for elliptic curves associated with perfect cuboids*, arXiv:1303.0765 (2013): earlier descent methods on elliptic curves arising from cuboid equations. This is relevant prior art; read the full text before claiming novelty for an elliptic descent on the present family.
+
+Primary references:
+- https://arxiv.org/abs/2604.09328
+- https://arxiv.org/abs/2605.00573
+- https://arxiv.org/abs/2604.28072
+- https://arxiv.org/abs/2609.14526
+- https://arxiv.org/abs/1303.0765
+
+## 1. Standard master-hit notation
+
+For coprime opposite-parity Euclid parameters a>b>0 and m>n>0, write
+
+    U1 = a^2-b^2,  V1 = 2ab,  W1 = a^2+b^2
+    U2 = m^2-n^2,  V2 = 2mn,  W2 = m^2+n^2.
+
+The three body edges in the standard master-hit parametrisation are U1*U2, V1*U2, U1*V2. The two relevant square conditions are
+
+    M = (V1*U2)^2 + (U1*V2)^2 = Q^2       (master condition)
+    F = (W1*U2)^2 + (U1*V2)^2 = D^2       (space-diagonal condition).
+
+The exponent-one paper explicitly warns that its master-hit parametrisation is not, by itself, asserted to parametrise every body cuboid. The separate torsion-intersection paper claims a structural classification of primitive Euler bricks; keep those logical scopes distinct.
+
+## 2. GCD normalization identities
+
+Set
+
+    g = gcd(U1,U2),  h = gcd(W1,V2),  k = gcd(ab,mn).
+
+For the standard primitive opposite-parity Euclid pairs, the working identities are
+
+    gcd(W1*U2, U1*V2) = g*h
+    gcd(V1*U2, U1*V2) = 2*g*k.
+
+Also g,h,k are pairwise coprime; g,h are odd. These identities passed brute checks over small admissible parameter ranges, but finite checks are not proof. Write and retain the valuation proof.
+
+Thus the two primitive Pythagorean pairs (when their corresponding square conditions hold) are
+
+    (W1*U2/(g*h), U1*V2/(g*h))
+    (V1*U2/(2*g*k), U1*V2/(2*g*k)).
+
+Use these exact gcds when discussing local parity or primitive triples.
+
+### Necessary 2-adic master-hit restriction
+
+Put alpha=v2(ab), beta=v2(mn). Since U1,U2,g are odd, the two primitive master legs have 2-adic valuations
+
+    alpha-min(alpha,beta), beta-min(alpha,beta).
+
+A primitive Pythagorean pair cannot have both legs odd, and its even leg is divisible by 4. Therefore every master hit satisfies
+
+    |v2(ab)-v2(mn)| >= 2.
+
+This is a necessary elementary filter, not a contradiction and not a global obstruction.
+
+## 3. Fixed-(m,n) genus-one quartic and elliptic model
+
+For fixed coprime opposite-parity (m,n), put U=U2=m^2-n^2, V=V2=2mn. The master-hit fiber is
+
+    H_(m,n): s^2 = V^2*t^4 + (4*U^2-2*V^2)*t^2 + V^2.
+
+This quartic and elliptic fibration are already in Peschmann arXiv:2605.00573; do not claim the construction itself as new.
+
+Write B=4*U^2-2*V^2. On the nonexceptional locus the birational transformation
+
+    X = 2*V*(s+V)/t^2
+    Y = (X^2-4*V^4)*t/(2*V)
+
+gives
+
+    E_(m,n): Y^2 = (X^2-4*V^4)*(X+B).
+
+The inverse expression is
+
+    t^2 = 4*V^2*(X+B)/(X^2-4*V^4).
+
+A rational point of E_(m,n) is relevant to a master-hit lift only if this expression is a positive rational square, with exceptional points treated separately.
+
+The cubic roots are 2*V^2, -2*V^2, -B. Its discriminant and c4 are
+
+    Delta = 2^16 * U^4 * V^4 * (U^2-V^2)^2
+    c4    = 16 * (B^2+12*V^4).
+
+These formulas were re-derived directly from the displayed Weierstrass model.
+
+## 4. Discriminant factors and odd-prime reduction
+
+Factor
+
+    U^2-V^2 = P_-*P_+
+    P_- = m^2-2*m*n-n^2
+    P_+ = m^2+2*m*n-n^2.
+
+For admissible coprime (m,n):
+- gcd(P_-,P_+)=1;
+- P_- = Norm(m-n+n*sqrt(2)), P_+ = Norm(m+n+n*sqrt(2));
+- any odd prime dividing either is 1 or 7 mod 8;
+- these primes do not divide U*V.
+
+For an odd prime p dividing P_-*P_+, let e=v_p(P_-*P_+). Then p does not divide U*V, U^2 = V^2 mod p, and c4 is nonzero mod p. The displayed integral model is minimal at p, with multiplicative reduction I_(2e). The colliding roots are -2*V^2 and -B, since their difference is B-2*V^2=4*(U^2-V^2). The tangent cone at the node has coefficient -4*V^2. Hence the reduction is split for p=1 mod 8 and nonsplit for p=7 mod 8. The corresponding Tamagawa numbers are 2e and 2, respectively.
+
+At odd p dividing U, the quartic reduction is s^2=V^2*(t^2-1)^2; at odd p dividing V, it degenerates to s^2=4*U^2*t^2 in the affine chart. Treat the projective quartic and its points at infinity carefully if using these observations in a descent.
+
+These are local reduction facts, not yet a Selmer obstruction.
+
+## 5. Full local Kummer image: open task
+
+For the full-rational-2-torsion model
+
+    E: y^2=(x-e1)*(x-e2)*(x-e3)
+    (e1,e2,e3)=(2*V^2,-2*V^2,-B),
+
+the usual 2-descent Kummer map away from 2-torsion is represented by
+
+    P=(x,y) -> (x-e1,x-e2,x-e3)
+    in (Q_p^*/Q_p^{*2})^3,
+
+with product square. At p dividing P_-*P_+, the colliding roots are e2,e3; e1 remains distinct.
+
+For odd p, E(Q_p)/2E(Q_p) has dimension 2 when all three roots are rational. But the image of rational 2-torsion can have dimension only 1 here: T=(e1,0) is divisible by 2 over Q, because e1-e2=4*V^2 and e1-e3=4*U^2 are squares; the other two nonzero 2-torsion points have the same image since their sum is T. Thus one local Kummer direction is not accounted for by rational 2-torsion.
+
+**Do not replace the full local Kummer image by the rational 2-torsion image.** Determine the missing class explicitly, separately for split and nonsplit multiplicative reduction, and verify its dependence on the Tate parameter/unit squareclass. The split/nonsplit and Tamagawa computations above are only input data.
+
+Important correction to an earlier conversational claim: Peschmann arXiv:2604.09328, Proposition 6.4, concerns a different elliptic quotient E'_A of the genus-three curve. It says primes dividing its parameter c(s) do not enlarge that quotient's 2-Selmer group. It does **not** settle the local Kummer image for the present fixed-fiber curve E_(m,n). Although the polynomial factors are related, the elliptic curves are not interchangeable. Therefore the proposed local calculation for E_(m,n) remains open pending direct literature review.
+
+## 6. Corrections: discard the false common-gcd identity and its consequences
+
+An earlier exploratory message asserted
+
+    gcd(U1*U2,Q)=g,
+    Q^2=(V1*U2)^2+(U1*V2)^2.
+
+This is false. Counterexample:
+
+    (a,b,m,n) = (13,2,32,13)
+    (U1,V1,U2,V2) = (165,52,855,832)
+    Q = 144300
+    gcd(U1,U2) = 15
+    gcd(U1*U2,Q) = 75.
+
+The master condition is satisfied exactly. The proposed third-Pythagorean-triple descent and any equations deduced from that false gcd identity are withdrawn. Do not reuse them.
+
+The counterexample was checked with exact integer arithmetic:
+
+    Q^2 = (52*855)^2 + (165*832)^2 = 20,822,490,000.
+
+## 7. Literature cautions / novelty checks
+
+- Peschmann's E1 conjecture in arXiv:2605.00573 is the canonical-pair/exponent-one strengthening discussed in the earlier conversation; it is not a new conjecture from this project. The paper itself says its attempted proof reaches simultaneous Gaussian-square identities and then stalls at a height/discriminant estimate.
+- The Q(sqrt(2)) norm factorization of P_-,P_+ is already pointed to in Peschmann arXiv:2604.09328. Our split/nonsplit reduction refinement should not be advertised as a new use of that field without a stronger theorem.
+- The 2013 Ramsden-Sharipov paper already studies 2- and 3-descent on cuboid-associated elliptic curves. Read its full text and compare its families and local conditions before claiming novelty for a descent approach.
+- The Ando perfect-cuboid-chabauty repository's claimed Selmer calculations should not be relied on without auditing the local Kummer conditions. In particular, a rational 2-torsion-only local image is generally insufficient for a genus-2 Jacobian 2-descent.
+
+## 8. Next work plan (ordered)
+
+1. Read the full Ramsden-Sharipov 2013 paper and identify whether its elliptic families include E_(m,n) or a birationally equivalent curve. Make a comparison table of models, maps, and descent conditions.
+2. Derive the local Kummer image at p dividing P_-*P_+ for E_(m,n). Use split/nonsplit multiplicative classification and an explicit local parameter/Tate uniformization or direct Hensel analysis. Find a representative of the second local class and state the condition in terms of valuations and unit squareclasses.
+3. Do the same at p=2, where the model is nonminimal and root differences have large powers of 2. Minimize first and check all exceptional parameter parities.
+4. Assemble a genuine 2-Selmer computation for sample (m,n), compare against Magma/Sage, and test whether the extra local conditions ever constrain the t^2-square lifting condition.
+5. If local conditions are uniformly too flexible, stop pursuing this route and move to a global covering/height argument. Do not assume rank zero for every fiber; positive-rank fibers must be handled.
+6. Separately audit the repository's two existing unconditional fiber certificates and their replay dependencies before using them as a theorem beyond the stated fibers.
+
+## 9. Current proof-status vocabulary
+
+- **Proved algebraically:** displayed transformations, discriminant identities, norm factorization, reduction type, and the elementary 2-adic master-hit restriction, subject to writing/retaining the elementary gcd proofs.
+- **Experimentally checked only:** small-parameter brute checks of gcd identities.
+- **Literature result:** Peschmann's bounded-fiber results and cited descent propositions, within their exact hypotheses and curves.
+- **Open:** explicit full local Kummer image for E_(m,n), global Selmer consequence, and global exhaustion of all parameter pairs.
+- **Withdrawn:** the claimed identity gcd(U1*U2,Q)=g and all deductions from it.
+
+
+## 10. 2013 Ramsden–Sharipov prior-art comparison (full paper inspected)
+
+The full 37-page paper arXiv:1303.0765 has now been inspected. It studies two cuboid-associated parameter families of curves
+
+    2*(w^2-1) = P_i * alpha^3,  i=1,2,
+
+where P_i are rational functions of two parameters b,c (paper §1, pp. 1–2). After a change of variables these become
+
+    y^2 = x^3 + 16*R^4*N^2,
+
+a j=0 family (paper §2, p. 3). Its §6 develops a standard 2-isogeny descent for curves with one rational point of order 2, and later sections develop 3-descent for curves with rational 3-torsion. The paper's own conclusion describes rank computation as a first step toward rational-point searches.
+
+This is genuine prior art for descent on cuboid-related elliptic curves, but it is not the same fixed-(m,n) curve E_(m,n) above:
+- The Ramsden–Sharipov Weierstrass curves have j=0.
+- Our E_(m,n) has
+      j = 256*(U^4-U^2*V^2+V^4)^3 /
+          (U^4*V^4*(U^2-V^2)^2),
+  which is strictly positive for the admissible nonzero U,V with U^2 != V^2. In particular j != 0.
+- Their §6 descent is a 2-isogeny descent for a curve with one rational 2-torsion point; our E_(m,n) has full rational 2-torsion.
+
+Thus there is no direct Q-isomorphism between the generic models. This does not rule out a more indirect relation (for example, a relation between the underlying cuboid surfaces or an isogeny after specialization), but it means the 2013 paper does not already compute the full local Kummer image for E_(m,n). It should be cited as historical/methodological prior art, not as a solution of our local problem.
+
+Primary full text: https://arxiv.org/abs/1303.0765 and PDF https://pdfs.assets.alphaxiv.org/1303.0765v1.pdf.
+
+
+## 11. Explicit local Kummer image at every odd p dividing U^2-V^2
+
+This is a new family-specific calculation in the present work. It is a local statement only; it does not yet imply a global Selmer obstruction.
+
+Let p be an odd prime dividing d=U^2-V^2, put e=v_p(d), and let epsilon be any nonsquare unit class in Q_p^*/Q_p^{*2}. Since p divides P_-P_+, the established facts give p>=7, p does not divide U*V, and p is 1 or 7 mod 8. Write the Kummer map in coordinate order (e1,e2,e3)=(2V^2,-2V^2,-B):
+
+    delta(P) = (x-e1, x-e2, x-e3) mod squares.
+
+The local image has dimension 2 over F_2: E[2] is fully rational, and for p odd local Tate duality gives dim H^1(Q_p,E[2])=4 with the Kummer image a maximal isotropic subspace of dimension 2.
+
+Define
+
+    C = (1, epsilon, epsilon)
+    T = delta((-2*V^2,0)) = (-1, -d, d),
+
+where entries are squareclasses. The formula for T follows from
+e2-e1=-4*V^2, e2-e3=4*d.
+
+**Claim.** The full local Kummer image is:
+- span{T,C} if p=7 mod 8;
+- span{T,C} if p=1 mod 8 and e is odd;
+- span{C,D} if p=1 mod 8 and e is even, where D=(1,p,p).
+
+Here is a direct construction of C. Put c=4*V^2 mod p, a nonzero square. There exists z in F_p with z nonsquare and z-c nonzero square. Indeed, if chi is the quadratic character, the number of such z is
+
+    N = 1/4 * sum_{z notin {0,c}} (1-chi(z))*(1+chi(z-c))
+      = (p-chi(-1))/4 > 0.
+
+Choose an integer lift z0. Take x=e2+z0. Then x-e1=z0-4*V^2 is a square unit by Hensel, x-e2=z0 is a nonsquare unit, and
+
+    (x-e3)/(x-e2) = 1 + 4*d/z0
+
+is a square since it is 1 mod p. Hence the product (x-e1)(x-e2)(x-e3) is a square in Q_p, so this x gives a point P in E(Q_p) with delta(P)=C.
+
+For p=1 mod 8 and e even, construct D by taking x=e2+p. Since -1 is a square modulo p, x-e1=p-4*V^2 is a square unit by Hensel. Also
+
+    (x-e3)/(x-e2) = 1 + 4*d/p
+
+is a square because v_p(4*d/p)=e-1>=1. Thus delta(P)=D=(1,p,p).
+
+Independence:
+- If p=7 mod 8, the first coordinate of T is the nonsquare class [-1], while C has first coordinate 1.
+- If p=1 mod 8 and e is odd, T has odd valuation in its second and third coordinates, while C has only unit coordinates.
+- If p=1 mod 8 and e is even, C and D are independent because their second coordinates represent the independent unit-nonsquare and uniformizer classes epsilon and p.
+
+In each case we have two independent classes in the two-dimensional local Kummer image, so they span it. This gives the complete local condition at every odd prime dividing P_-P_+ for this E_(m,n) model.
+
+Caution: the statement uses the usual full 2-descent Kummer map and local Tate duality. A formal write-up should state the local-duality theorem being invoked and check the coordinate convention for the Kummer map at 2-torsion. The direct point constructions above establish membership of C and D without relying on a computer algebra system.
+
+### Consequence and limitation
+
+The missing local direction is now explicit:
+- at p=7 mod 8, and at p=1 mod 8 with e odd, it is represented by C alongside the 2-torsion class T;
+- at p=1 mod 8 with e even, C and D span the entire local image.
+
+This is not yet a global obstruction. The next step is to insert these local subspaces into a correct global full-2-Selmer computation, including all bad primes dividing 2*U*V*d and the real place, and test whether the resulting global squareclass restrictions interact with the lifting condition
+
+    t^2 = 4*V^2*(X+B)/(X^2-4*V^4).
+
+Do not infer that local conditions at p|d alone reduce the rank or exclude master-hit points.
+
+
+## 12. Explicit rational 4-torsion on E_(m,n)
+
+The divisibility of T1=(e1,0) by 2 is not merely an abstract square-difference criterion: an explicit rational half is
+
+    R4 = (2*V^2 + 4*U*V, 8*U*V*(U+V)).
+
+Indeed, set r=2*V and s=2*U. Then e1-e2=r^2 and e1-e3=s^2, and
+
+    R4 = (e1+r*s, r*s*(r+s)).
+
+For a curve y^2=(x-e1)(x-e2)(x-e3), direct use of the tangent slope gives 2*R4=(e1,0)=T1. Thus E_(m,n)(Q) contains a rational point of order 4 (provided the curve is nonsingular, as it is for admissible m,n with U,V nonzero and U^2 != V^2).
+
+Consequently the image of E(Q)[2] in E(Q_p)/2E(Q_p) is generated by at most the class of T2: T1 maps to zero and T3=T1-T2 has the same Kummer class as T2. This justifies the statement that the locally constructed second independent class is genuinely outside the image of rational 2-torsion. The local Kummer-image theorem in §11 itself does not depend on this observation.
+
+
+## 13. Extension: explicit local Kummer images at odd primes dividing U or V
+
+The same method handles the other odd bad primes of E_(m,n). Since gcd(U,V)=1 and gcd(d,U*V)=1, every odd prime dividing the discriminant lies in exactly one of U, V, d.
+
+### Primes p dividing U
+
+Let epsilon be a nonsquare unit class. Here e1 and e3 collide, because e1-e3=4*U^2, while e2 remains distinct. Define
+
+    C_U = (epsilon,1,epsilon)
+    D_U = (p,1,p)
+    T   = (-1,-d,d).
+
+If p=1 mod 4, then C_U exists by choosing z nonsquare with z+4*V^2 square modulo p. The number of such z is (p-1)/4. For an integer lift z0, take x=e1+z0. Then x-e1=z0 is nonsquare, x-e2=z0+4*V^2 is square, and (x-e3)/(x-e1)=1+4*U^2/z0 is square. Thus delta(P)=C_U.
+
+For every odd p dividing U, D_U is obtained by taking x=e1+p: x-e1=p, x-e2=p+4*V^2 is a square unit, and (x-e3)/(x-e1)=1+4*U^2/p is square because v_p(4*U^2/p)>=1.
+
+If p=3 mod 4, then d=U^2-V^2 is congruent to -V^2, so T=(-1,-d,d)=(epsilon,1,epsilon) in squareclasses. This is independent of D_U. If p=1 mod 4, C_U and D_U are independent. In either case these two classes span the two-dimensional local Kummer image.
+
+### Primes p dividing V
+
+Now e1 and e2 collide, because e1-e2=4*V^2, while e3 remains distinct. Define
+
+    C_V = (epsilon,epsilon,1)
+    D_V = (p,p,1).
+
+If p=1 mod 4, C_V exists by choosing z nonsquare with z+4*U^2 square modulo p; again the number of such z is (p-1)/4. For x=e1+z0, x-e1=z0 is nonsquare, (x-e2)/(x-e1)=1+4*V^2/z0 is square, and x-e3=z0+4*U^2 is square. Thus delta(P)=C_V.
+
+For every odd p dividing V, D_V is obtained from x=e1+p: x-e1=p, (x-e2)/(x-e1)=1+4*V^2/p is square, and x-e3=p+4*U^2 is a square unit.
+
+If p=3 mod 4, then d=U^2-V^2 is congruent to U^2, so T=(-1,-d,d)=(epsilon,epsilon,1). This is independent of D_V. If p=1 mod 4, C_V and D_V are independent. Again these span the full local Kummer image.
+
+### Reduction types at these primes
+
+At p dividing U, the discriminant valuation is 4*v_p(U), the colliding-root difference is 4*U^2, and the reduction is split multiplicative I_(4*v_p(U)); the Tamagawa number is 4*v_p(U).
+
+At p dividing V, the analogous statements hold with v_p(V): split multiplicative I_(4*v_p(V)) and Tamagawa number 4*v_p(V).
+
+Together with §11, this now gives an explicit basis for the full local Kummer image at **every odd prime dividing the discriminant** of E_(m,n). The prime 2 remains to be treated separately. These local bases do not, by themselves, yield a global Selmer bound.
+
+
+## 14. First 2-adic reduction of the fixed-fiber model (not yet the full local image)
+
+Shift x=e1+z, where e1=2*V^2. The curve becomes
+
+    y^2 = z*(z+4*V^2)*(z+4*U^2).
+
+For admissible (m,n), U is odd and V is even. Therefore
+
+    4*V^2 = 0 mod 8
+    4*U^2 = 4 mod 8.
+
+If z is odd, then
+
+    z*(z+4*V^2)*(z+4*U^2) = z^2*(z+4) mod 8.
+
+An odd 2-adic square is 1 mod 8, so every Q_2-point with odd z must satisfy
+
+    z = 5 mod 8.
+
+Conversely, if z is any odd integer congruent to 5 mod 8, the product is 1 mod 8 and hence is a square in Q_2, so this gives a Q_2-point. Its Kummer class is (5,5,1) in the shifted-root coordinate order (z,z+4*V^2,z+4*U^2).
+
+This is only one class and one necessary condition. The full local Kummer image at 2 has dimension 3 and still needs to be computed, with separate treatment of even z and the cases v_2(V)=1 versus v_2(V)>=2. Do not treat this preliminary congruence as a complete 2-adic descent.
+
+
+## 15. Complete explicit 2-adic Kummer image
+
+This completes the local Kummer calculation at the remaining bad prime 2.
+
+Let q=v_2(V)>=1, U odd, d=U^2-V^2. Translate x=e1+z, so
+
+    E: y^2 = z*(z+4*V^2)*(z+4*U^2).
+
+Use squareclass triples in the coordinate order (z,z+4*V^2,z+4*U^2), with odd 2-adic unit classes represented by residues 1,3,5,7 mod 8. The Kummer class of T2=(-2*V^2,0) is
+
+    T = (-1,d,d).
+
+Since U is odd:
+- if q=1, d=U^2-V^2 = 5 mod 8, so T=(7,5,5);
+- if q>=2, d=1 mod 8, so T=(7,1,1).
+
+Two further classes come from explicit local points.
+
+First, z=5 gives a Q_2-point, because
+
+    z = 5 mod 8,
+    z+4*V^2 = 5 mod 8,
+    z+4*U^2 = 1 mod 8.
+
+The product is an odd 2-adic unit congruent to 1 mod 8, hence a square. Its Kummer class is
+
+    C = (5,5,1).
+
+For the third class, distinguish the two possible valuation regimes.
+
+### Case q=1
+
+Take
+
+    z = 4*(20-U^2).
+
+Then
+
+    z = 4*(20-U^2),
+    z+4*V^2 = 4*(20-d),
+    z+4*U^2 = 80.
+
+The three squareclasses are respectively 3, 7, 5 modulo 8, so
+
+    D = (3,7,5).
+
+To verify that this is a point, the product is
+
+    z*(z+4*V^2)*(z+4*U^2)
+      = 64*20*(20-U^2)*(20-d).
+
+The odd unit factor has residue 5*3*7 = 105 = 1 mod 8, while 64*20 has even valuation. Thus the product is a square in Q_2.
+
+### Case q>=2
+
+Take
+
+    z = 4*(16-U^2).
+
+Then
+
+    z = 4*(16-U^2),
+    z+4*V^2 = 4*(16-d),
+    z+4*U^2 = 64,
+
+so the Kummer class is
+
+    D = (7,7,1).
+
+The product is
+
+    64*16*(16-U^2)*(16-d).
+The two odd factors are both 7 mod 8, so their product is 1 mod 8; the remaining factor 64*16 is a square. Hence this is a Q_2-point.
+
+### Completeness
+
+For q=1 the three classes are
+
+    T=(7,5,5), C=(5,5,1), D=(3,7,5).
+
+For q>=2 they are
+
+    T=(7,1,1), C=(5,5,1), D=(7,7,1).
+
+In either case they are independent in the product of the three Q_2 squareclass groups (direct multiplication gives eight distinct combinations).
+
+Since E[2] is constant over Q_2, H^1(Q_2,E[2]) has dimension 6 over F_2: each of the two independent coordinates is a class in Q_2^*/Q_2^{*2}, which has dimension 3. The local Tate pairing induced by the Weil pairing is nondegenerate, and the Kummer image E(Q_2)/2E(Q_2) is its own orthogonal complement. Therefore its dimension is 3. The three explicit independent classes above consequently form the **entire** local Kummer image.
+
+Thus, for every admissible coprime opposite-parity (m,n), the full local Kummer image is now explicitly determined at 2 as well as at every odd prime dividing the discriminant.
+
+Caution: this is only the local part of the global 2-descent. The global Selmer group still requires assembling compatible global squareclasses supported on the finite bad-prime set, and imposing the real local condition. It remains to compute that global group and test the t^2-square lifting condition. This result alone does not exclude any master-hit fiber.
+
+For the standard local-duality background, see Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, especially the discussion of Tate local duality and Selmer local conditions: https://math.mit.edu/~poonen/f01/weakmw.pdf.
+
+
+## 16. Erratum and corrected complete 2-adic Kummer basis
+
+**This section supersedes the incorrect 2-adic generator formula in §15.** The Kummer class of T2=(-2*V^2,0) is
+
+    T = (-1,-d,d),  d=U^2-V^2,
+
+not (-1,d,d). The sign in the second coordinate is essential.
+
+Let q=v_2(V)>=1. For the admissible coprime opposite-parity parameters (m,n), one of m,n is even, so V=2mn is divisible by 4 and in fact q>=2; the q=1 case below is included only to describe the slightly larger family with V merely even. The complete local Kummer image at 2 has the following three generators, in shifted coordinate order (z,z+4*V^2,z+4*U^2):
+
+- q=1:
+      T = (7,3,5),  C = (5,5,1),  D = (2,6,3).
+  The third class comes from z=8. Indeed
+      z*(z+4*V^2)*(z+4*U^2)
+        = 256*(1+2*(V/2)^2)*(U^2+2),
+  and the two odd factors are both 3 mod 8, so their product is 1 mod 8. The three coordinate squareclasses are 2, 6, 3.
+
+- q=2:
+      T = (7,7,1),  C = (5,5,1),  D = (1,5,5).
+  The third class comes from z=16. Since V=4w with w odd,
+      z+4*V^2 = 16*(1+4*w^2),
+      z+4*U^2 = 4*(4+U^2).
+  Both parenthesized odd units are 5 mod 8, so the product is a square. The coordinate classes are 1, 5, 5.
+
+- q>=3:
+      T = (7,7,1),  C = (5,5,1),  D = (2,2,1).
+  The third class comes from z=32. Here 4*V^2/32 has valuation at least 3, so (z+4*V^2)/z is a square unit; also z+4*U^2=4*(8+U^2) is a square because U^2+8 is 1 mod 8. Thus the coordinate classes are 2, 2, 1.
+
+In all three cases the displayed generators are independent and generate eight classes. Since E[2] is constant over Q_2, H^1(Q_2,E[2]) has dimension 6; the local Tate pairing makes the Kummer image a maximal isotropic subspace of dimension 3. Hence these three classes give the full local Kummer image.
+
+The common class C=(5,5,1) comes from z=5 in every case. The T formulas above use the standard special-point definition of the Kummer map at T2.
+
+## 17. First global full-2-Selmer prototype
+
+A standard full 2-descent for E_(m,n) has global squareclass triples (b1,b2,b3) with product square. Outside the primes dividing 2*U*V*d, the good-reduction local condition forces even valuations; hence each coordinate is represented by a squareclass supported on -1 and the finite bad-prime set. The local conditions at the bad primes are the explicit bases in §§11, 13, and 16. At the real place, since the cubic has three real roots, the local image has two classes: the identity and the class of T2. In sign coordinates this is (1,1,1) together with (-1,-1,1) when d>0, or (-1,1,-1) when d<0.
+
+The script local_2selmer_experiment.py has two implementations: exhaustive enumeration of the finite global squareclass space, and a separate F_2 linear-algebra computation using annihilators of the local Kummer subspaces. The rank-zero sample checks assert agreement between these two implementations. It uses only the Python standard library. Its current sample output is:
+
+    (m,n)   U    V    d       bad primes                 dim Sel_2
+    (3,2)    5    12   -119   2,3,5,7,17                 2
+    (4,1)    15   8    161    2,3,5,7,23                 2
+    (5,2)    21   20   41     2,3,5,7,41                 3
+    (5,4)    9    40   -1519  2,3,5,7,31                 2
+    (7,2)    45   28   1241   2,3,5,7,17,73              2
+    (7,4)    33   56   -2047  2,3,7,11,23,89             2
+
+These are exploratory computations, not certified Selmer outputs yet. The next verification is to independently reproduce them in Magma or Sage, checking every local basis and the real-place condition. In particular:
+- the script assumes the local basis theorems in §§11, 13, and 16;
+- the support restriction at good primes must be stated using the standard unramified Kummer condition;
+- an independent implementation should compare the actual 2-Selmer group, not merely rank estimates or a rational-point search.
+
+The dimensions are consistent with the unavoidable rational 2-torsion image: T1 is divisible by 2, while T2 and T3 have the same nonzero class in E(Q)/2E(Q). A Selmer dimension of 2 or 3 is not itself a rank determination, since nontrivial Sha[2] may contribute. No nonexistence conclusion follows from this table.
+
+Primary reference for the general Selmer/local-duality framework: Bjorn Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, https://math.mit.edu/~poonen/f01/weakmw.pdf.
+
+
+### Squareclass representatives for independent reimplementation
+
+The script's current global Selmer elements, represented by triples (b1,b2,b3) modulo coordinatewise rational squares, are:
+
+- (m,n)=(3,2), dimension 2:
+      (1,1,1), (-15,21,-315), (15,51,765), (-1,119,-119).
+- (m,n)=(4,1), dimension 2:
+      (1,1,1), (-30,-14,420), (30,46,1380), (-1,-161,161).
+- (m,n)=(5,2), dimension 3:
+      (1,1,1), (21,1,21), (-5,-5,25), (-105,-5,525),
+      (-1,-41,41), (-21,-41,861), (5,205,1025), (105,205,21525).
+- (m,n)=(5,4), dimension 2:
+      (1,1,1), (10,10,100), (-1,31,-31), (-10,310,-3100).
+
+These are finite squareclass representatives from the prototype, not claimed rational points. An independent Magma/Sage implementation should reproduce the same subspaces (up to changing representatives by squares) before we rely on the dimensions.
+
+
+## 18. Important correction: the quartic and elliptic curve are birational
+
+An earlier note in §3 incorrectly suggested that a rational point on E_(m,n) needs an extra squareclass test before it yields a rational point on the quartic. This is false: the square formula for t^2 is automatically the square of a rational expression involving Y.
+
+For t!=0 and away from the exceptional points, the inverse map is
+
+    t = 2*V*Y/(X^2-4*V^4)
+    s = X*t^2/(2*V)-V.
+
+Indeed, the Weierstrass equation gives
+
+    t^2 = 4*V^2*(X+B)/(X^2-4*V^4)
+        = (2*V*Y/(X^2-4*V^4))^2.
+
+Thus the quartic H_(m,n) and E_(m,n) are birational over Q. Every nonexceptional rational point on E gives a rational point (t,s) on the quartic; no additional square test is required. The exceptional points must be checked separately, as usual for a birational map.
+
+In the original Euclid parametrization t=a/b, so the relevant master-hit parameters satisfy t>1. This makes the torsion points particularly easy to handle.
+
+## 19. Rank-zero sample fibers from the Selmer prototype
+
+The Selmer dimensions 2 in the sample table have a strong interpretation that was not recorded correctly in §17.
+
+First, E_(m,n)(Q) contains a subgroup Z/4 x Z/2. The point
+
+    R = (2*V^2+4*U*V, 8*U*V*(U+V))
+
+has order 4, with 2R=T1=(2*V^2,0), and T2=(-2*V^2,0) is an independent point of order 2. Therefore
+
+    |E_(m,n)(Q)/2E_(m,n)(Q)| >= 4*2^rank(E_(m,n)(Q)).
+
+If the full 2-Selmer group has dimension 2 (order 4), then the injection
+E(Q)/2E(Q) -> Sel_2(E/Q) forces rank(E/Q)=0 and equality of these two groups.
+
+For the following three sample fibers, the prototype gives dimension 2 and the four global Selmer classes are exactly the classes generated by T2 and R:
+
+- (m,n)=(3,2): Selmer classes
+      (1,1,1), (-1,119,-119), (15,51,765), (-15,21,-315).
+  Here (U,V,d)=(5,12,-119).
+- (m,n)=(4,1): Selmer classes
+      (1,1,1), (-1,-161,161), (30,46,1380), (-30,-14,420).
+  Here (U,V,d)=(15,8,161).
+- (m,n)=(5,4): Selmer classes
+      (1,1,1), (-1,31,-31), (10,10,1), (-10,310,-3100).
+  Here (U,V,d)=(9,40,-1519).
+
+The class of R under the Kummer map is
+
+    delta(R) = (U*V, V*(U+V), U*(U+V))
+
+modulo coordinatewise squares. The T2 class is (-1,-d,d). The listed four classes are precisely 1, delta(T2), delta(R), and their product.
+
+To conclude that these fibers have no admissible t>1, we also need to show the rational torsion is exactly the visible subgroup of order 8. This follows from reduction at 11 and 13:
+
+    (m,n)       #E(F_11)   #E(F_13)   gcd
+    (3,2)           8          8       8
+    (4,1)           8         16       8
+    (5,4)           8         16       8
+
+Both primes are of good reduction in each case. The prime-to-p torsion injectivity theorem, applied at both distinct good primes, bounds the full rational torsion order by the gcd; since the subgroup Z/4 x Z/2 already has order 8, the torsion group is exactly that subgroup.
+
+The eight torsion points are O, T1, T2, T3, R, -R, T2+R, T2-R. Under the birational correspondence:
+- O and T3 are the two points above t=0;
+- T1 and T2 are the two points at t=infinity;
+- R and T2+R map to t=1;
+- -R and T2-R map to t=-1.
+
+For verification, T2+R has coordinates
+
+    (2*V*(V-2*U), 8*U*V*(U-V))
+
+and its inverse-map parameter is t=1; changing the sign of Y gives t=-1. The points R and -R likewise give t=1 and t=-1. None of these values satisfies t>1.
+
+**Conditional proof-status statement:** if the local Kummer bases and the resulting Selmer enumeration in local_2selmer_experiment.py are independently verified, the three fibers (3,2), (4,1), and (5,4) are unconditionally excluded from master hits by a rank-zero 2-descent plus the torsion calculation above. Until an independent Magma/Sage reproduction is recorded, treat this as a strong computationally supported result, not yet a certified theorem.
+
+The earlier sentence in §17 saying the dimension-2 cases merely leave rank at most 1 was wrong: it overlooked the rational point of order 4. Also, the earlier “extra square test” in §3 is withdrawn as explained in §18.
+
+
+## 20. The published tau-square filter is automatic on the Cassels model
+
+The corrected birational map also explains a subtle point in Peschmann's Section 3.1. The paper defines the same Cassels model
+
+    E: Y^2 = (X+B)(X-2*gamma^2)(X+2*gamma^2)
+         = (X+B)(X^2-4*gamma^4)
+
+and the rational function
+
+    tau(X) = 4*gamma^2*(X+B)/(X^2-4*gamma^4).
+
+With the correct Y-coordinate
+
+    Y = (X^2-4*gamma^4)*t/(2*gamma),
+
+the inverse is
+
+    t = 2*gamma*Y/(X^2-4*gamma^4),
+
+and therefore, on every rational point P=(X,Y) away from the two poles,
+
+    tau(P) = (2*gamma*Y/(X^2-4*gamma^4))^2.
+
+Thus tau(P) is automatically a rational square. It is positive whenever it is nonzero; tau(P)=0 occurs at the third 2-torsion point X=-B, which corresponds to t=0 and is not an admissible Euclid parameter. Consequently the paper's positive-square lifting filter is redundant for the displayed Cassels Weierstrass model once the correct Y-coordinate is used. The only exceptional points are the two poles X=±2*gamma^2 and the zero point X=-B, all corresponding to boundary values t=0 or t=infinity.
+
+This does not invalidate the master-hit construction: it simplifies it. It means every nonexceptional rational point of this E gives a rational quartic point, and the remaining Master-Hit conditions are the arithmetic conditions |t|>1, reduced numerator/denominator coprime (automatic in lowest terms), and opposite parity. The sign t -> -t does not matter for the Master-Hit.
+
+The arXiv paper states the Cassels curve, X-map and tau function, and formulates the positive-square test in Lemma 3.1: https://arxiv.org/abs/2605.00573 (see §3.1). A separate Lean formalization repository records the corrected Y-coordinate and an explicit counterexample to the paper-printed auxiliary Y-expression: https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2605.00573. We independently obtain the same corrected Y-coordinate from the inverse formula above.
+
+This observation is why the rank-zero argument in §19 applies directly to the quartic: there is no hidden squareclass obstruction left between E(Q) and H_(m,n)(Q), away from the listed boundary points.
+
+
+### Comparison with the two repository's existing hard fibers
+
+The linear-algebra implementation also gives preliminary dimensions for the two fibers already treated in PROOF.txt:
+
+- (80,33): dim Sel_2 = 3, hence rank upper bound 1 using the visible Z/4 x Z/2 subgroup.
+- (94,93): dim Sel_2 = 4, hence rank upper bound 2.
+
+These are only outputs of the current prototype and have not been independently checked in Magma/Sage. In any event, these bounds are not enough to replace the repository's existing higher 2-power isogeny descents for those fibers. This is consistent with the distinction between our new local full-2-descent setup and the stronger certificates already recorded there.
+
+
+# CRITICAL AUDIT ERRATUM — 2026-12-09 (supersedes §§15–20 and prior Selmer claims)
+
+The preceding exploratory 2-descent work contains a coordinate-order error and must not be used as a proof or as a source of numerical Selmer dimensions.
+
+For the ordered roots
+
+    e1 =  2*V^2,
+    e2 = -2*V^2,
+    e3 = -B,       B=4*U^2-2*V^2,
+
+the standard full-2-torsion Kummer map at the point T2=(e2,0) is
+
+    delta(T2) = ((e2-e1)*(e2-e3), e2-e1, e2-e3)
+              = (-d, -1, d),
+
+where d=U^2-V^2. It is NOT (-1,-d,d), which appeared throughout the earlier notes and in the initial Python prototype. The latter incorrectly swaps the first two coordinates.
+
+After translating X=e1+z, the three Kummer coordinates are ordered as
+
+    (z, z+4*V^2, z+4*U^2),
+
+so this ordering is exactly (e1,e2,e3), and the corrected torsion class remains (-d,-1,d).
+
+The script local_2selmer_experiment.py has therefore been quarantined: the Selmer functions now raise RuntimeError rather than emit misleading dimensions. Its prior output table, squareclass lists, and the purported rank-zero exclusions for (3,2), (4,1), and (5,4) are withdrawn. The finite-field point counts themselves are independent arithmetic counts, but they do not rescue the rank-zero claims without a valid Selmer calculation.
+
+The explicit 2-adic and odd-prime local bases in §§11, 13, 15, and 16 were derived using the incorrect torsion coordinate order in some cases and have not been independently rederived. They are also quarantined pending a fresh derivation from the standard Kummer map. In particular, do not use the previous assertion that the listed three classes are the full 2-adic image.
+
+The structural formulas that do not depend on this Kummer-coordinate error remain useful as separate algebraic statements, subject to their own proof checks:
+- the elliptic model E: Y^2=(X+B)(X^2-4V^4);
+- the birational inverse t=2*V*Y/(X^2-4*V^4), away from exceptional points;
+- the rational 2-torsion points at the three roots;
+- the order-four point R=(2*V^2+4*U*V, 8*U*V*(U+V)), whose double is (2*V^2,0), subject to direct group-law verification in each model.
+
+The standard Kummer formula and finite bad-prime support are given in Poonen, *The Selmer Group, the Shafarevich-Tate Group, and the Weak Mordell-Weil Theorem*, §10:
+https://math.mit.edu/~poonen/f01/weakmw.pdf
+In particular, §10 states that for y^2=(x-e1)(x-e2)(x-e3), a non-2-torsion point maps to (x-e1,x-e2,x-e3), and at a torsion point the missing coordinate is determined by the product-one condition and the two nonzero differences. This is the source to follow in rebuilding the local computations.
+
+Next work must start from scratch at the Kummer-map layer:
+1. Freeze the root order (e1,e2,e3) in code and in every derivation.
+2. Derive the special-point classes for all three rational 2-torsion points from the formula above.
+3. Re-derive each odd-prime local image, with explicit points and a dimension/completeness argument.
+4. Re-derive Q_2 images, including all valuation regimes that actually occur (for admissible m,n, v2(V)>=2).
+5. Only then rebuild the global Selmer matrix and independently compare it with Magma/Sage.
+
+No statement in the earlier Selmer sections that depended on the old bases should be promoted to PROOF.txt.
+
+
+# CORRECTION TO THE AUDIT ERRATUM ABOVE — 2026-12-09
+
+The preceding “CRITICAL AUDIT ERRATUM” incorrectly diagnosed a coordinate-order error. That diagnosis was itself wrong and is withdrawn.
+
+For the standard ordered Kummer triple
+
+    delta(P) = (x-e1, x-e2, x-e3)
+
+away from 2-torsion, the special-point rule at T_i=(e_i,0) is:
+- coordinate i is (e_i-e_j)(e_i-e_k);
+- coordinate j is e_i-e_j;
+- coordinate k is e_i-e_k.
+
+For T2=(e2,0), with roots e1=2V^2, e2=-2V^2, e3=-B, we have
+
+    e2-e1 = -4V^2  ~ -1,
+    e2-e3 =  4(U^2-V^2) ~ d,
+    (e2-e1)(e2-e3) ~ -d.
+
+Thus in coordinate order (e1,e2,e3),
+
+    delta(T2) = (-1,-d,d).
+
+The first coordinate is the difference e2-e1; the second coordinate (the i=2 coordinate) is the product. This is exactly the convention used by the original script. Similarly delta(T3)=(-1,-d,d), consistent with T2+T3=T1 and T1=2R.
+
+Therefore the claimed coordinate swap in the preceding erratum did not occur. The script has been restored to its original torsion triple and is no longer disabled. The prior Selmer dimensions are not withdrawn on account of that alleged coordinate error.
+
+However, the original caution still stands for a different reason: the local bases and the global computation have not yet been independently verified against Magma/Sage, and a separate line-by-line audit of every local generator and the real condition is still required. Treat all sample dimensions and rank-zero fiber claims as provisional until that work is completed. The preceding false erratum should be disregarded in full except for its sensible recommendation to audit the local calculations from the standard Kummer map.
+
+
+## 21. Post-audit sanity checks and current status
+
+After correcting the false coordinate-order audit in the preceding section, I reimplemented the finite squareclass intersection in a fresh Python notebook and checked it against the handoff's exhaustive enumeration and F_2-linear formulation. For these eight fibers, the dimensions agree:
+
+    (m,n)       dim Sel_2 (prototype)
+    (3,2)             2
+    (4,1)             2
+    (5,2)             3
+    (5,4)             2
+    (7,2)             2
+    (7,4)             2
+    (80,33)           3
+    (94,93)           4
+
+I also rechecked the explicit local generators in the following finite sample:
+- At 2, the three listed classes are independent (span size 8) for q=2,3,4,5 and have coordinatewise product square.
+- At odd primes, the listed bases span dimension 2 and have coordinatewise product square in sample cases p|U, p|V, and p|d.
+- The torsion class at T2 was checked directly from the special-point Kummer formula and is indeed (-1,-d,d) in the fixed coordinate order (e1,e2,e3).
+
+These checks catch elementary coding and coordinate mistakes, but they do **not** independently prove the local-basis classification for all primes or replace a CAS implementation of the global Selmer group. The local basis derivations in §§11, 13, and 16 are supported by explicit Hensel-point constructions and local-dimension arguments; a formal proof should still audit the finite-field character counts and all valuation cases carefully.
+
+A regression test file has been added:
+
+    python -m unittest test_local_2selmer_experiment.py
+
+It checks:
+- special-point Kummer coordinates from root differences;
+- independence and norm-one condition for the 2-adic generators;
+- dimensions and norm-one condition for representative odd-prime local bases;
+- agreement of brute-force and F_2-linear Selmer calculations on six small fibers and the two historical hard fibers;
+- the stated finite-field point counts at 11 and 13 for the three rank-zero candidates.
+
+The regression suite is not an independent implementation of the local mathematics: it tests internal consistency of the current prototype. The key remaining verification is an independent Magma/Sage computation of Sel_2 for (3,2), then (4,1) and (5,4), with exact local images or explicit covering curves. Until that is done, the three rank-zero exclusions remain conditional computational candidates and should not be promoted to PROOF.txt.
+
+The earlier quarantine was itself based on an incorrect reading of the special-point Kummer formula. The correct formula and restoration are documented in the correction immediately above. The prototype is active again, but its output status remains provisional.
+
+
+## 24. Full rank-two Kummer parity audit (2026-12-09)
+
+The seven-pattern argument in `RANK_TWO_KUMMER_RESEARCH_2026-12-09.md` has now been expanded and checked against the exact Kummer formulas in the external Lean project `yachi/lean-playground`. See [RANK_TWO_PARITY_AUDIT_2026-12-09.md](RANK_TWO_PARITY_AUDIT_2026-12-09.md).
+
+The first-coordinate torsion table (1,-1,N,-N) is correct: at (S=(0,0)), the first special Kummer coordinate is ((0-N)(0+N)=-N^2), hence class (-1). (An in-session attempted correction of this sign was itself incorrect and has been withdrawn.)
+
+For rank exactly two, the kernel of (mathbb Z^3	olangle Q_1,Q_2,Q_3angle/mathrm{tors}) is saturated of rank one, so it has a primitive generator and gives one of seven nonzero parity patterns. The sign filter leaves:
+- one odd coefficient: torsion sum (S) or (U);
+- two odd coefficients: (O) or (T);
+- all three odd: (S), using (-x_1x_2x_3) square and squarefree (N>1).
+
+The audit writes the full square conditions in both (x_i) and (t_i=-x_i/N) coordinates. In particular, the all-odd relation requires (prod(1+t_i)) and (prod(1-t_i)) both square; their product is already square from the configuration equations, so this is one remaining squareclass condition. No parity pattern has yet been excluded.
+
+A further literature/formalization audit of `yachi/lean-playground` shows the external project contains more relevant results than the quarter-point note alone: `KummerAddition.lean` proves a sharp rank-one dichotomy, `TwistClass.lean` proves the twist-class identity, and `GaussianQuartic.lean` / `BeauvilleCharacters.lean` give further squareclass restrictions. These are rank-one/global cuboid constraints, not a rank-two or rank-three exclusion. Source text has been inspected; we have not independently cloned or built the project.
+
+**Updated priority:** test the (S)-single, (O/T)-pair, and all-odd square systems against derived-triangle and Gaussian-character identities. Rank three remains separate and is not addressed by this relation method.
+
+
+## 25. External 91-fiber descent and fifth elliptic quotient (2026-12-09)
+
+A source audit of `yachi/lean-playground` found 91 unconditional master-tuple fiber exclusions in its `FiberList.lean`. The generic method uses all three pair curves for (U=m^2-n^2,V=2mn,W=m^2+n^2); a perfect cuboid on a fiber gives a solution for all three pairs, so one certified pair descent suffices. The finite descent certificates are replayed in Lean. The PARI/GP rank computations guide which pair to try but, according to `FiberDescent.lean`, are not hypotheses of those finite certificate proofs.
+
+This covers all three small rank-zero candidates from our `local_2selmer_experiment.py`: ((3,2),(4,1),(5,4)). Do not describe their exclusion as a new result of our Selmer prototype. The external list does not include our earlier ((80,33)) and ((94,93)) fibers.
+
+The same external project has a fifth elliptic quotient
+[
+E'':Y^2=(X+V^2W^2)(X+U^2W^2)(X+U^2V^2).
+]
+A cuboid gives a positive-(X) point in (2E''(mathbb Q)) with all four relevant square coordinates. The curve has visible torsion (mathbb Z/2	imesmathbb Z/8), and the project proves no positive-(X) torsion point is twice a rational point: the only positive torsion abscissas are (pm P_8), and (X(P_8)+U^2V^2=(2m(m+n))^2mn(m^2-n^2)), with the last factor nonsquare by Fermat's right-triangle theorem. Hence rank zero of (E'') conditionally excludes any fiber. The same curve and its 2-isogenous pair curve are used in additional unconditional certificate exclusions.
+
+See [EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md](EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md) for source links and scope distinctions. We inspected the external source but have not cloned or built it independently.
+
+**Revised practical priority:** for any new fiber, investigate all three pair curves and (E'') in parallel. Do not duplicate the 91 listed fibers. The global obstacle remains unchanged: no known uniform theorem covers every admissible ((m,n)).
+
+
+## 26. Clarification of external descent hypotheses
+
+The external `FiberList.lean` README contains the sentence that the descent can only work on a pair whose curve has rank zero and (Sha[2]=0). However, the actual generic theorem `Descent.not_isSol` assumes only the elementary pair data and a finite `Covered` certificate; it has no rank or (Sha) hypothesis. `FiberDescent.lean` likewise says PARI/GP ranks only motivate the search and are not proof dependencies. Therefore the 91 Lean fiber theorems are unconditional as stated, with kernel-replayed finite certificates. Rank/Sha calculations are selection heuristics, not theorem hypotheses. The external README wording is imprecise/inconsistent; see §5 of `EXTERNAL_FIBER_DESCENT_AUDIT_2026-12-09.md`.
+
+
+## 27. Broad GitHub project sweep (2026-12-09)
+
+See [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md) for a detailed source audit of `yachi/lean-playground`, `Kantharr/PerfectCuboidResearch`, `weiqi-kids/perfect-cuboid-problem`, Michael Stoll's Lean elliptic-curve library, and several computational/formal projects.
+
+The most important new direction is Kantharr/PerfectCuboidResearch's three-parameter reduction. In its formalized normal form, a hypothetical cuboid yields odd (x>y>z>0), (m=xyz), (S=x^2+y^2-z^2), (Q=x^2z^2+y^2z^2-x^2y^2), and
+[
+R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2,quad
+0<\kappa<m,quad A^2(m-\kappa)=mS,quad Q>0.
+]
+The subfamily (y^2=xz) is eliminated by an elementary infinite descent in its Lean source. The remaining product-only branch (y^2\ne xz) is searched via squarefree kernel decomposition and elliptic fibers, but remains open. The associated paper is described as not yet submitted and is not present in the repository; audit the formal source and converse theorem independently before relying on every paper-level claim.
+
+The yachi project contributes 91 finite fiber certificates, rank-one/Kummer and quarter-triangle formalizations, prime-power and prime-support restrictions, and the fifth elliptic quotient (E''). Our three small Selmer candidates are already among the 91. Michael Stoll's separate Lean library provides a potentially useful sorry-free formal foundation for general Mordell–Weil/2-descent/local Selmer theory.
+
+The weiqi-kids archive independently confirms two strategic warnings: its Pick 9 report finds rank-three fibers, so no uniform rank-(le2) assumption is tenable; its consolidated status retracts a false Pila–Zannier finiteness inference. Its 4-descent and height-bound notes also clearly label unresolved/conditional steps.
+
+**Revised priority:** reconstruct and audit the three-parameter product-only reduction and its exact converse, then seek uniform restrictions on the squarefree kernel triple ((\alpha,\beta,\gamma)) and the bad-prime conditions. Keep formalized fiber descents and the global Kummer route as supporting lines. No complete proof has been found.
+
+
+## 28. Further GitHub finds: base census and Peschmann's code archive (2026-12-09)
+
+The continuing sweep found [drew2apps/perfect-cuboid-census](https://github.com/drew2apps/perfect-cuboid-census), started in November 2026. It fixes each primitive Pythagorean base ((a,b,d)) and uses four elliptic curves (three pair curves plus a quartic/Jacobian) to exclude a base whenever one curve has rank zero and no torsion point with nonzero square abscissa. This is a valid fixed-base criterion. The project reports 1,629 of the 2,040 bases with (m\le100) closed by this criterion. Its additional Gaussian-norm two-step descent reports 274 more, but the README explicitly says the two programs have not been reviewed; treat those 274 as experimental until audited. The rank-one Mordell–Weil sieve on 369 bases only checks (|k|\le10^6), with no proven upper bound, and is explicitly not a closure.
+
+The census compares its data with Peschmann's 1,072-fiber list and reports 1,917 of 2,040 bases closed by one or the other, with 123 open in both. This is a finite comparison, not a global theorem.
+
+Also inspected [renpe/euler-brick-obstructions](https://github.com/renpe/euler-brick-obstructions), the public script archive for Peschmann's three papers. Paper 3's README describes 117 rank-zero/torsion-4 fibers at (M_{\max}=50), with additional inconclusive rank/torsion groups requiring further work. Its Sage/PARI scripts and CSV are useful for reproducibility and coverage comparisons; we have not rerun them.
+
+See §6–7 of [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md). The base-census route is a useful complementary fixed-base filter; the Gaussian two-step experiment is a potentially interesting new method but must be independently audited before use.
+
+
+## §29. Broad search expansion (2026-12-09)
+
+Expanded beyond repositories titled “perfect cuboid” to include Euler bricks, Pythagorean boxes, Sharipov's three cuboid polynomials, Chabauty, Selmer groups, Gaussian norms, prime-power congruences, and large research archives. The detailed inventory is in [GITHUB_LANDSCAPE_AUDIT_2026-12-09.md](GITHUB_LANDSCAPE_AUDIT_2026-12-09.md), §§9–14.
+
+The most important new formal candidate is Rfishmio/perfect-cuboid-p2q-p3q, whose Lean source claims to exclude space diagonals p^2 q and p^3 q. Its own build/replay logs report success and no project-specific axioms; we have not independently replayed it. Compare the seven/ten finite candidate classifications against AMRAL's p^2q/p^3q orbit tables before adopting it.
+
+A new modular local path is GrubGrubgit/cuboid-search: the general p^3 [0,0,1] valuation theorem says that when exactly one edge has p-adic valuation one and the other two are units, the total square condition is automatic unless the sum of the two unit-edge squares is divisible by p^2; in that exceptional case a simple ratio r+1 squareclass condition decides whether the lift is stuck. This may combine with global prime support and the Kantharr kernel factorisation.
+
+Other valuable but incomplete paths: EgbertRijke/ai-cuboids (genus-3 two-cover descent and exponent-one blocker conjecture), nkc-daiki/perfect-cuboid-chabauty (genus-2 Prym/Chabauty, fixed fibres through 500, uniform rank gap), and heya1234/perfect-cuboid-study (literature archive; do not trust its single-coordinate Kummer-to-rank argument without full 2-descent).
+
+The third Sharipov polynomial remains a direct global bridge. yachi/lean-playground's rational-root descent forces any nonzero root to be ± a square, but does not exclude the positive-square root that corresponds to a cuboid. The mod-77 irreducibility family and the 54/76 factor-pattern sieve are complementary partial restrictions only.
+
+## §30. New archive and formalisation leads
+
+- AnanasClassic/cuboid-2: complete Lean proof of Sharipov's second cuboid conjecture; overlaps Asiryan 2610.25319 and does not settle PCP.
+- fizawa460-bit/perfect-cuboid-game: huge staged archive; StageA2 closes a published Hilbert-cube subfamily, Stage34/35 contain Peschmann fibre work, Stage38 contains Cassels–Tate material. Every closure is explicitly family/fibre-scoped.
+- AMRAL archive: preserve GSC-02 p^2q and GSC-03 p^3q candidate classifications and their earlier open-orbit ledgers.
+- paulklemstine/Lean: Berggren-tree/Saunderson family obstruction, not a universal Euler-brick parametrisation.
+- profzivkovic/EulerBrickResearch and Sunrise689/math-cluster-verification: finite enumeration datasets useful for testing conjectured prime-support rules.
+- lefttosolve2/open-math-agents and calr3/tinycryptids: formal implications/search-machine equivalences, not nonexistence proofs.
+- JAgbanwa/Perfect-Cuboid-Lean-Proof: conditional theorem's extra valuation hypothesis appears impossible for a sum of two nonzero squares at a prime 3 mod 4; quarantine as vacuous pending a parameter audit.
+
+## §31. Literature and archive status
+
+The aiXiv perfect-cuboid index (https://aixiv.online/problems/perfect-cuboid-problem) continues to mark the global problem unresolved. Newly indexed partials include:
+- 2612.00398 prime–cofactor bound on edge factors (written, AI-reviewed, no Lean, no human peer review);
+- 2612.00435 mod-77 family for the third cuboid polynomial;
+- 2611.01009 excluding 54 of 76 factorisation degree patterns;
+- 2610.25319 Asiryan's rank-one Chabauty proof of the second cuboid conjecture.
+The original Paulsen–West proof's torsion-translation step is invalid, but Asiryan arXiv:2610.10643 repairs the argument and proves the rank≥2 obstruction by a different division-polynomial / primitive-divisor route. Retain the rank≥2 conclusion as a necessary condition; do not reuse the original proof.
+
+## §32. Immediate next tasks
+
+1. Independently compile and audit Rfishmio's p^2q/p^3q Lean theorem; compare its candidate classes to AMRAL.
+2. Derive an integer-level corollary from GrubGrub's p^3 ratio lemma and test its interaction with Kantharr's squarefree kernels.
+3. Audit the genus-3 distinguished cover in EgbertRijke's archive for uniformity and exceptional loci.
+4. Audit the nkc local 2-Selmer computation; find a true uniform rank argument rather than extrapolating from finite specialisations.
+5. Work on the positive-square root gap in Sharipov's third polynomial, not the already-handled negative-square/type-A branch.
+
+
+## §33. AMRAL PC–NTC archive and Sharipov third-polynomial target
+
+A second AMRAL line, PC–NTC, contains 64 rounds R01–R63 dated 2026-11-23 through 2026-12-06. The archive explicitly says it has not rerun them, most code is not public, and the status labels are inferred rather than reviewed. Preserve the title-level method index (Gaussian p^2q/p^3q, five elliptic quotients, 2-isogeny/Cassels pairings, quadratic-field descent, Chabauty, quotient projections, height rigidity, torsion translation, higher 2-adic descent) as leads only. See audit §15.
+
+Asiryan arXiv:2611.10012 gives a uniform normal form for the third degree-12 cuboid polynomial and excludes 54/76 nontrivial complete factorisation patterns, leaving 22 necessary patterns. This is now the most concrete finite target on the Sharipov third-conjecture route. See audit §16 and https://arxiv.org/abs/2611.10012.
+
+Correction to the earlier rank-condition note: Paulsen–West's original torsion-translation step has a gap, but Asiryan arXiv:2610.10643 proves the rank≥2 obstruction by a different argument using division polynomials and Ingram's primitive-divisor theorem. This remains a useful global necessary condition, not a nonexistence theorem. See audit §17 and https://arxiv.org/abs/2610.10643.
+
+## §34. Immediate third-polynomial work
+
+Map the 22 retained degree patterns from arXiv:2611.10012 against yachi's residue classes and the mod-77 family. For each retained pattern, identify which even factor or reflected pair would have to exist, then derive a genus-one/genus-two quotient or local obstruction. Do not spend more time on the 54 already-excluded patterns unless checking a dependency.
+
+
+## §35. PCP-specific target inside the third-conjecture factor patterns
+
+The third polynomial route can be narrowed further. A hypothetical perfect cuboid gives a positive rational root r of the third sextic. The yachi descent forces r to be a rational square, not a nonsquare. Hence the degree-12 polynomial has a reflected pair of rational linear factors (X-m)(X+m). This does not force the remaining degree-10 quotient to be irreducible: the PCP-relevant subset of Asiryan's 22 retained patterns consists of all retained patterns containing a paired degree-1 factor. The simplest case is 10+1+1, when the quotient is irreducible. In that case the normal-form sign equation forces the degree-10 even factor's constant term to be a **negative** rational square (H has degree 1), not a positive square.
+
+Prioritize 10+1+1, then the other retained patterns with a paired linear factor. Derive exact coefficient and signed-constant conditions and test them against the rational-root map, modular residue sieve, p^2q/p^3q restrictions, and the prime–cofactor edge bound. The negative-square/type-A branch is not the PCP-relevant branch.
+
+
+## §36. Correction: rational root means a linear-pair subfamily, not necessarily only 10+1+1
+
+The positive rational root forces a reflected linear pair, but the remaining degree-10 quotient may factor. Thus the PCP-relevant target is every retained degree pattern containing a paired degree-1 factor. The 10+1+1 pattern is only the simplest case. In that case H has degree one and the even degree-10 factor has negative square constant term by the sign equation. Do not use a positive-square constant for this case.
+
+
+## §37. Explicit 12-pattern PCP-relevant subset
+
+The 22 retained patterns from Asiryan's normal form reduce to 12 that contain a paired linear factor and hence can encode a rational root:
+10+1+1;
+8+2+1+1, 8+1^4;
+6+4+1+1, 6+2+2+1+1, 6+2+1^4, 6+1^6;
+4+4+2+1+1, 4+4+1^4, 4+2^2+1^4, 4+3^2+1^2, 4+1^8.
+The other ten retained patterns have no linear factor and cannot encode a rational root. Use the sign equation product(epsilon_j)=(-1)^m pattern-by-pattern; 10+1+1 has m=1 and a negative-square constant for its sole degree-10 even factor.
+
+
+## §38. Rfishmio p^2q/p^3q result: stronger verification status
+
+A source-level audit confirms the theorem is stated for all integral cuboids (the proof internally reduces to the standard primitive core). The Lean build log reports 2020 successful jobs, the fresh theorem replay exits 0, and the axiom audit lists only propext, Classical.choice, and Quot.sound for both forbidden-diagonal theorems. The cuboid structure includes all three face-diagonal equations and the body-diagonal equation, so its statement matches the standard PCP definition.
+
+This is a genuine formal partial exclusion if the public source and logs correspond. We have not independently rerun the pinned toolchain. Priority is now to understand/generalise its Gaussian even-leg classification and compare it against AMRAL's p^2q/p^3q orbit work, rather than treating the result as mere computational evidence.
+
+
+## §39. Cipollini 968-fiber package and finite-base cross-check
+
+Cipollini arXiv:2609.14526 claims to eliminate all 968 fibers complementary to Peschmann's 1,072, giving all 2,040 admissible fibers with m≤100. The paper counts 585 rank-zero/concordant/infinity-class closures, 263 further covering/trace/Chabauty/Gaussian/CRT closures, and 120 final higher-descent/height-sieve cases.
+
+The companion repository is mrricky22/968-fibers and contains a 90,276,716-byte ZIP. The paper defers its all-order p-adic height-series tail estimate to proofs/PROOF_UNIFORM_HEIGHT_UPGRADES.md. A Pith AI review flags this as a potentially load-bearing gap affecting 52 fibers, but the review did not independently verify its objection. Treat it as the first file to audit, not as a proven error. We have not extracted the ZIP.
+
+Compare the 2,040 parameter pairs with Drew Carlson's 2,040-base census for m≤100. The counts appear to match the same finite set; verify exact conventions and raw lists before claiming identity. See audit §22.
+
+
+## Cross-branch genus-five / K4 bridge (2026-12-10)
+
+The exact physical-coordinate map to the genus-five curve is now interpreted as the B-star of the physical K4: the common scaling of (A,B,E), (B,C,G), and (B,F,D). The three star atom normalizers are (v,e,q_B); the six half-Kummer linear forms form the second K4 on {B,E,G,D}. The same 3x3 pairwise-sum operator occurs in the Kummer-half map and the affine torsion-orientation matrix, but their inputs are not identified. Full synthesis and audit: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md. This does not establish a new global obstruction or define the 968-fiber full-five descent.
+
+
+## Genus-five infinity divisor matrix (M-89)
+
+At the eight infinity points of the genus-five master-fiber curve, the six Kummer half-functions have divisor orders given by the six weight-one/weight-two characters of (Z/2)^3. The missing triple character defines the genus-two quotient, whose Jacobian contributes the last two elliptic factors. This is a geometric organization result with principal divisors, not a new Selmer obstruction. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md.
+
+
+## Fifth elliptic factor half (M-90)
+
+The complementary E_B quotient of the triple-product genus-two curve has an induced point with trivial Kummer image and an explicit rational half. Its three weighted-sum Kummer inputs have two square-product difference identities and one exceptional (V^2-U^2)B^2 factor. This completes the correlated five-point/five-half geometry, but does not define the full-five descent or its isogeny gluing. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md.
+
+
+## Five-factor affine Kummer gluing (M-91)
+
+The fifth E_B Kummer vector is an affine function of the other four quotient Kummer vectors plus a fixed Euclid-triple offset. The 15x6 matrix has rank 5 and the common all-six twist survives. This is a candidate gluing relation for the full-five audit, not a full Selmer computation. See https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+
+
+M-91 also composes this affine gluing with M-28's sparse local image: the fifth-factor map identifies opposite sum-K4 edges in three pairs, while the full four-quotient map remains injective on the seven admissible local states. This is a coarser fingerprint, not additional local discrimination. Details: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md.
+
+
+Cross-branch scope and index integrity snapshot: https://github.com/CorbinRoosevelt/mathproj1/blob/research/internet-update-2026-12-09/BRANCH_REFRESH_AUDIT_2026-12-10.md.

@@ -1,0 +1,757 @@
+{
+  "schema_version": "1.2",
+  "updated": "2026-12-10",
+  "snapshot_branch": "research/internet-update-2026-12-09",
+  "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
+  "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
+  "count": 119,
+  "artifacts": [
+    {
+      "path": ".github/workflows/create-release.yml",
+      "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
+      "size_bytes": 427,
+      "kind": "workflow"
+    },
+    {
+      "path": ".github/workflows/lean_action_ci.yml",
+      "blob_sha": "ed60ee495401d34b1f83ada1dae3f00bf14c01c1",
+      "size_bytes": 487,
+      "kind": "workflow"
+    },
+    {
+      "path": ".github/workflows/update.yml",
+      "blob_sha": "96b7622a72a1c6d92e3927a2f494656c0797fc00",
+      "size_bytes": 1950,
+      "kind": "workflow"
+    },
+    {
+      "path": "80_33_primary_verbose2_frozen.txt",
+      "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
+      "size_bytes": 8258,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "adjudicate_80_33.py",
+      "blob_sha": "ebdca82d1e167c36c8ddeba875420eabea2826b8",
+      "size_bytes": 4032,
+      "kind": "python_source"
+    },
+    {
+      "path": "adjudicate_94_93.py",
+      "blob_sha": "eae6fc32e9fd76b0a837cf1bf47d18f856bfb5b1",
+      "size_bytes": 3519,
+      "kind": "python_source"
+    },
+    {
+      "path": "adversarial_checks_pure.json",
+      "blob_sha": "974db59dbdce2503470de578ce3b347359ac0226",
+      "size_bytes": 984,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "adversarial_checks_pure.py",
+      "blob_sha": "f99a235e147e9956caa019bb4d09254707943243",
+      "size_bytes": 5593,
+      "kind": "python_source"
+    },
+    {
+      "path": "all_odd_kummer_O_branch_audit.py",
+      "blob_sha": "f04bce5b3d305e7d109df924c0a72fb80bbbc1ab",
+      "size_bytes": 2680,
+      "kind": "python_source"
+    },
+    {
+      "path": "audit_m_theorem_consolidation.py",
+      "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
+      "size_bytes": 3952,
+      "kind": "verification_script",
+      "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
+    },
+    {
+      "path": "brahmagupta_e1_gcd_square_split_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact audit for M-44: f1=R*L, gcd(R,L)=q_B*q_C, and the two normalized square tests.",
+      "blob_sha": "c2fb75f03b158bda21bfaf3cd34b48bae4dc10f7",
+      "size_bytes": 1648
+    },
+    {
+      "path": "BRANCH_REFRESH_AUDIT_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Five-branch scope, snapshot, integrity and crosslink audit.",
+      "blob_sha": "75baf1516ad73f8de1ffc54ffbad49c192b6663d",
+      "size_bytes": 6895
+    },
+    {
+      "path": "certify_lvalues_ball.py",
+      "blob_sha": "6bbe22f8572402fc193fbaaa83cc5302cf0a6cf7",
+      "size_bytes": 4851,
+      "kind": "python_source"
+    },
+    {
+      "path": "coupled_six_gaussian_generator_audit.py",
+      "blob_sha": "cd02d1f78aad9aab64b46ca7176c18690859e810",
+      "size_bytes": 3740,
+      "kind": "verification_script",
+      "description": "Algebraic audit for the six-triangle Gaussian exponent generator and rank-two torsion-orientation character matrix."
+    },
+    {
+      "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
+      "blob_sha": "331724759f6ed7889712bda2ee8f4e5c371343fd",
+      "size_bytes": 13563,
+      "kind": "research_note",
+      "description": "Six-triangle split-prime exponent generator, shared-side gluing equations, and body-orientation/torsion character matrix."
+    },
+    {
+      "path": "cross_gcd_trident_census.py",
+      "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
+      "size_bytes": 6530,
+      "kind": "verification_script"
+    },
+    {
+      "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
+      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
+      "size_bytes": 8251,
+      "kind": "research_note",
+      "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
+    },
+    {
+      "path": "cross_triangle_euclid_factor_compensation_audit.py",
+      "blob_sha": "7b6477d5e184d31d8e42c788746e769b4e4b47ed",
+      "size_bytes": 1370,
+      "kind": "verification_script",
+      "description": "Exhaustive 12-state F2 audit of the M-85 cross-triangle parity code."
+    },
+    {
+      "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
+      "blob_sha": "251f6e56e68c99f1c8118b7b7707b65f75ba85ae",
+      "size_bytes": 18324,
+      "kind": "research_note",
+      "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.m",
+      "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
+      "size_bytes": 707,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93_adversary_setseed20260908.txt",
+      "blob_sha": "e84151aa4b4d4f02298586af5b805879026b6544",
+      "size_bytes": 4681,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "E_Z94_93.m",
+      "blob_sha": "bf60bbe520d8c9373c1c71540c4851fb68395178",
+      "size_bytes": 434,
+      "kind": "magma_input"
+    },
+    {
+      "path": "E_Z94_93.txt",
+      "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
+      "size_bytes": 6950,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "fibers.csv",
+      "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
+      "size_bytes": 19,
+      "kind": "data"
+    },
+    {
+      "path": "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Affine fifth-factor Kummer gluing relation and persistence of the common all-six twist.",
+      "blob_sha": "cc97f274752557bc268e54c26a3521f80b5930a1",
+      "size_bytes": 9129
+    },
+    {
+      "path": "five_factor_kummer_glue_audit.py",
+      "kind": "verification_script",
+      "description": "15x6 rank/kernel audit and exhaustive affine identity check over 512 F2 input assignments.",
+      "blob_sha": "ae79cd7398d6afe5e89edb33ffd42d3949d7089b",
+      "size_bytes": 3610
+    },
+    {
+      "path": "forced_edge_divisors_modular_scan.py",
+      "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
+      "size_bytes": 2671,
+      "kind": "python_source"
+    },
+    {
+      "path": "full_physical_atom_e1_support_audit.py",
+      "blob_sha": "ef8098545a4e13af76b03c8a1cdb029eb34bc97d",
+      "size_bytes": 4008,
+      "kind": "python_source"
+    },
+    {
+      "path": "gaussian_gcd_signed_channel_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact audit for M-41 Gaussian gcd identities and their signed-channel factorization.",
+      "blob_sha": "200d218550c77fc28bf2c5d6eb2ccffd466ee30a",
+      "size_bytes": 1321
+    },
+    {
+      "path": "genus_five_fifth_elliptic_half_audit.py",
+      "kind": "verification_script",
+      "description": "Symbolic audit of the generic split-cubic halving formula and weighted-sum difference identities.",
+      "blob_sha": "6b77ad2e29779bd23a554686b45fb005e2d99705",
+      "size_bytes": 1931
+    },
+    {
+      "path": "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Explicit rational half on the complementary E_B factor, its weighted-sum Kummer vector, and square-product difference identities.",
+      "blob_sha": "6e9ac401aa672daf825a04d3a2ed66dcb5a43ce2",
+      "size_bytes": 10932
+    },
+    {
+      "path": "genus_five_fourth_quotient_kummer_audit.py",
+      "blob_sha": "c7907acef10d70e50638251828a92eec6ffbe0bd",
+      "size_bytes": 2768,
+      "kind": "python_source"
+    },
+    {
+      "path": "genus_five_half_kummer_sum_matrix_audit.py",
+      "blob_sha": "07f98df6800c5c9516a7eb7abdabfa6ee0a803e4",
+      "size_bytes": 2001,
+      "kind": "python_source"
+    },
+    {
+      "path": "genus_five_infinity_character_matrix_audit.py",
+      "kind": "verification_script",
+      "description": "Hadamard character/divisor and second-K4 edge-label audit.",
+      "blob_sha": "11f325115a896e1be1103986e8cdae1085840520",
+      "size_bytes": 1378
+    },
+    {
+      "path": "GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md",
+      "kind": "research_note",
+      "description": "Exact divisor orders of six genus-five Kummer half-functions at eight infinity points and the missing triple-character genus-two quotient.",
+      "blob_sha": "087aa6e0eb0c90435a637e1e6fe3aca69ae36e13",
+      "size_bytes": 8339
+    },
+    {
+      "path": "genus_five_star_k4_crosslink_audit.py",
+      "blob_sha": "6fe59a26b8b03c663cd1b888be3baf16294112ce",
+      "size_bytes": 2003,
+      "kind": "verification_script",
+      "description": "Symbolic audit of the B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated three-bit pairwise-sum operator."
+    },
+    {
+      "path": "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+      "blob_sha": "24941dc1e0d395123a64a03ad2f8a24c85d7d231",
+      "size_bytes": 13505,
+      "kind": "research_note",
+      "description": "Exact cross-branch identification of the genus-five curve as the physical B-star cover; links the atom K4, second Kummer-sum K4, and affine torsion-orientation matrix."
+    },
+    {
+      "path": "genus_five_sum_kummer_local_fingerprints_audit.py",
+      "blob_sha": "64c8e9506a0ccba6892f26685b9bee4404f0c71b",
+      "size_bytes": 2705,
+      "kind": "python_source"
+    },
+    {
+      "path": "GENUS_FIVE_TWO_COVER_DESCENT_LITERATURE_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9c902f740b77d1b6762803d706c7296a317ca839",
+      "size_bytes": 7935,
+      "kind": "literature_synthesis",
+      "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
+    },
+    {
+      "path": "joint_incidence_opposite_pair_audit.py",
+      "kind": "verification_script",
+      "description": "Exact F2 rank/kernel and exhaustive 64-state injectivity audit for M,P,O and T=HO.",
+      "blob_sha": "804d96bc221289376b975821e0d193ffec4a141d",
+      "size_bytes": 1939
+    },
+    {
+      "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
+      "size_bytes": 13089,
+      "kind": "research_note"
+    },
+    {
+      "path": "lake-manifest.json",
+      "blob_sha": "dbc838eee1b66b3a3f69fd8f0e24ff7fc5e284ed",
+      "size_bytes": 3122,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "lakefile.toml",
+      "blob_sha": "f74ebf957425c2c079d413293f1e39a38cc8878a",
+      "size_bytes": 379,
+      "kind": "build_config"
+    },
+    {
+      "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
+      "blob_sha": "01571ca4139ed045a346cf55434ac9857392c422",
+      "size_bytes": 18148,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_DEEP_REVIEW_SHARIPOV_DEGREY_AMRAL_2026-12-10.md",
+      "blob_sha": "e47236d5af844cc8f0fc811c663aa7c1a6c2535b",
+      "size_bytes": 18920,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_KEYWORD_SWEEP_CLASSICAL_SURFACES_SEARCH_ALGORITHMS_2026-12-10.md",
+      "blob_sha": "b3531ad8115a29ab84002b222c3be59ddd5b7a84",
+      "size_bytes": 23156,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md",
+      "blob_sha": "2323d20da0f951192f20a457a8ad771ed07dbc03",
+      "size_bytes": 6754,
+      "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
+      "blob_sha": "487ab01fcf05beed03587a6f4551fd3756ffef1b",
+      "size_bytes": 11084,
+      "kind": "research_note"
+    },
+    {
+      "path": "local_2selmer_experiment.py",
+      "blob_sha": "df1cbcff260f51b80246038c5618902dafe1b979",
+      "size_bytes": 10716,
+      "kind": "python_source"
+    },
+    {
+      "path": "local_kummer_sparse_image_audit.py",
+      "blob_sha": "acffbf1f95ff22b8420a6487c12ddd77b465e99d",
+      "size_bytes": 1771,
+      "kind": "computational_script"
+    },
+    {
+      "path": "LOCAL_KUMMER_SPARSE_IMAGE_COMMON_TWIST_RECOVERY_2026-12-10.md",
+      "blob_sha": "5939e6a962c7c28de5c3918a9f758bc8cd165b65",
+      "size_bytes": 6175,
+      "kind": "research_note"
+    },
+    {
+      "path": "lvalue_rankzero_all23.jsonl",
+      "blob_sha": "5d3a644112790ad705411dec9f9b0b64864f73e8",
+      "size_bytes": 45299,
+      "kind": "structured_output"
+    },
+    {
+      "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "6d39a68b6728249915b71ecb4dbfbf9e60879862",
+      "size_bytes": 11972
+    },
+    {
+      "path": "master_e1_nested_gaussian_square_audit.py",
+      "blob_sha": "4675c7ecdca08ce9f93d469a0c973907bd32ff3b",
+      "size_bytes": 3063,
+      "kind": "python_source"
+    },
+    {
+      "path": "Mathproj.lean",
+      "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
+      "size_bytes": 22,
+      "kind": "lean_source"
+    },
+    {
+      "path": "Mathproj/Basic.lean",
+      "blob_sha": "928d02c5d166553223c2f854b6652643b78d9f03",
+      "size_bytes": 345,
+      "kind": "lean_source"
+    },
+    {
+      "path": "METHOD.json",
+      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
+      "size_bytes": 785,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "minimal_atom_reconstruction_audit.py",
+      "blob_sha": "463e4dea35e5699740ee2cbdc0dd9938830cf96e",
+      "size_bytes": 943,
+      "kind": "verification_script",
+      "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "picard_lattice_volume_crosscheck.py",
+      "blob_sha": "5b3709f10475e1755aaf9d3341faeb31b0730c2a",
+      "size_bytes": 1955,
+      "kind": "python_source"
+    },
+    {
+      "path": "plick_mod125_residue_crosswalk.py",
+      "blob_sha": "660b8344513329dec250664e2b68d8a4fb0ff2cb",
+      "size_bytes": 2763,
+      "kind": "verification_script"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.json",
+      "blob_sha": "cb11e35a63e69cfda0fc8dc3791f4caf09e738f9",
+      "size_bytes": 3437,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "positive3_rankzero_80_33_audit.py",
+      "blob_sha": "1057ee22b2d71294bef27f5effa337b80b38ec81",
+      "size_bytes": 7208,
+      "kind": "python_source"
+    },
+    {
+      "path": "positive3_rankzero_parameterized_audit.py",
+      "blob_sha": "8d812deab2a65d08a4f1abc1d06561b68b230a4d",
+      "size_bytes": 8226,
+      "kind": "python_source"
+    },
+    {
+      "path": "product_only_m1_valuation_audit.py",
+      "blob_sha": "bdcee221158ce2b5599e7fcdf78e4013da0fde7f",
+      "size_bytes": 4454,
+      "kind": "python_source"
+    },
+    {
+      "path": "product_only_support_split_local_regression.py",
+      "blob_sha": "17977af2ec60ebe7790ec4542bd3d96d975aa076",
+      "size_bytes": 5203,
+      "kind": "python_source"
+    },
+    {
+      "path": "PROOF.txt",
+      "blob_sha": "6bf63aa52951b45df1032e8c012358d93944727f",
+      "size_bytes": 8193,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "qA_5adic_torsion_sign_local_audit.py",
+      "kind": "python_source",
+      "blob_sha": "ab13d6d1c22848648148347d252542b95f694d10",
+      "size_bytes": 3349
+    },
+    {
+      "path": "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
+      "blob_sha": "d5fe9ebf01bfb49e71d90620db6a9982c3614964",
+      "size_bytes": 5323,
+      "kind": "research_note",
+      "description": "M-87 q_A Gaussian orientation pair and common half-angle residue twist; exact Euclid-factor recovery up to one local sign."
+    },
+    {
+      "path": "qa_gaussian_common_half_angle_twist_audit.py",
+      "blob_sha": "1fbfe03cd5a02f4706b28334d461f0fd2e04b1f5",
+      "size_bytes": 876,
+      "kind": "verification_script",
+      "description": "F2 audit of the M-87 common-twist map and simultaneous-flip kernel."
+    },
+    {
+      "path": "qA_signed_gcd_torsion_character_audit.py",
+      "blob_sha": "56f31e2820fa7f6f4d5dfdc48574656a862e0868",
+      "size_bytes": 5328,
+      "kind": "python_source"
+    },
+    {
+      "path": "QB_LOCAL_13ADIC_ORIENTATION_COUNTERMODEL_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "1f6077889ab555371a402ac2c388d7fdb7df83de",
+      "size_bytes": 10976
+    },
+    {
+      "path": "QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "4750db95fd5260b7f59907e35fc0d7a861195026",
+      "size_bytes": 10838
+    },
+    {
+      "path": "qb_qc_residual_parity_audit.py",
+      "blob_sha": "b30e7091950cf811b319f63442b57f1c984d83d2",
+      "size_bytes": 1719,
+      "kind": "python_source"
+    },
+    {
+      "path": "README.md",
+      "kind": "research_note",
+      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
+      "size_bytes": 37640
+    },
+    {
+      "path": "replay_input_20260908.m",
+      "blob_sha": "66386155c2651bd53fd61c4fa967ab9c2d97e8fb",
+      "size_bytes": 698,
+      "kind": "magma_input"
+    },
+    {
+      "path": "replay_output_20260908.txt",
+      "blob_sha": "8018befa617bdd3c9709e8d462f0088c1160475f",
+      "size_bytes": 4674,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "research/claims.json",
+      "kind": "research_note",
+      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
+      "size_bytes": 107828
+    },
+    {
+      "path": "research/COMPUTATION_STATUS.md",
+      "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
+      "size_bytes": 11438,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "research/DEPENDENCY_MAP.md",
+      "blob_sha": "d38fae92762f182b05218a0c9a0c356a8a81432d",
+      "size_bytes": 38703,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "research/FILE_CATALOG.md",
+      "kind": "research_note",
+      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
+      "size_bytes": 46684
+    },
+    {
+      "path": "research/sources.json",
+      "kind": "research_note",
+      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
+      "size_bytes": 150641
+    },
+    {
+      "path": "research/STATUS.md",
+      "kind": "research_note",
+      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
+      "size_bytes": 90241
+    },
+    {
+      "path": "root_80_33_adjudication.json",
+      "blob_sha": "63ba255d4203f49bbf9c7ea7bd35f8e5ca2e06b7",
+      "size_bytes": 1553,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "root_94_93_adjudication.json",
+      "blob_sha": "a9a44e93ae70dc767836e7a5129af70e82e09aa7",
+      "size_bytes": 1613,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "root_uw23_adjudication.json",
+      "blob_sha": "95927d78ca92cd907dfe563437e616752b592044",
+      "size_bytes": 4412,
+      "kind": "data_or_metadata"
+    },
+    {
+      "path": "s3_equivariant_atom_decoder_audit.py",
+      "blob_sha": "75dc6b8587c0f813567884df6185c02e29f42a11",
+      "size_bytes": 2827,
+      "kind": "python_source"
+    },
+    {
+      "path": "s4_atom_representation_audit.py",
+      "blob_sha": "85d83f11fe9c6c91e7d94208293e7a887dd65f3a",
+      "size_bytes": 2598,
+      "kind": "verification_script",
+      "description": "Exact F2 audit of all 24 S4 permutations in the M-22 observation basis."
+    },
+    {
+      "path": "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
+      "blob_sha": "108ff5c06978db8ef59ae2dbb78637507f0224ba",
+      "size_bytes": 8042,
+      "kind": "research_note",
+      "description": "M-84: S4 action on the cuboid surface's four square vertices induces the K4 edge action on the six gcd atoms; transported to M-22 coordinates."
+    },
+    {
+      "path": "support_stratified_e1_common_content_audit.py",
+      "blob_sha": "84f758f85ccf834770e538a9c9535ab67a9a8dcf",
+      "size_bytes": 3185,
+      "kind": "python_source"
+    },
+    {
+      "path": "test_local_2selmer_experiment.py",
+      "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
+      "size_bytes": 3433,
+      "kind": "python_source"
+    },
+    {
+      "path": "THIRD_POLYNOMIAL_LINEAR_ROOT_SIEVE.py",
+      "blob_sha": "ab50f224afad1b41faeb728352347f03e544768d",
+      "size_bytes": 2900,
+      "kind": "python_source"
+    },
+    {
+      "path": "THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md",
+      "blob_sha": "3dec0181ef03d7a8068a12228277a20fe3f179fd",
+      "size_bytes": 21742,
+      "kind": "literature_synthesis",
+      "description": "Third-wave primary-source synthesis: Gaussian Pythagorean group, Korec common-hypotenuse allocations, AMRAL p2q/2-adic frontier and fixed-slice results."
+    },
+    {
+      "path": "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
+      "blob_sha": "711e2bd08571b39ba6e09fae20b5808ce9e7a782",
+      "size_bytes": 10261,
+      "kind": "research_note",
+      "description": "K4 perfect-matching organization of the three derived-triangle normalizers, pairwise gcds, square product, F2 row-space identities, and Kummer/E1 crosslinks."
+    },
+    {
+      "path": "three_matching_normalizer_matrix_audit.py",
+      "blob_sha": "29341aff4b632ace7c3b49ff4bb8598313c8e8ce",
+      "size_bytes": 2206,
+      "kind": "verification_script",
+      "description": "Exact F2 row/rank audit and 729 pairwise-coprime prime-power checks for the three normalizers."
+    },
+    {
+      "path": "three_triangle_gaussian_gluing_audit.py",
+      "blob_sha": "675074b16ce57b11ab5d26af40d7588d8bd258d1",
+      "size_bytes": 1999,
+      "kind": "python_source"
+    },
+    {
+      "path": "three_triangle_torsion_star_audit.py",
+      "blob_sha": "f1877458301f26f16a7284afadf726b2104f5cbf",
+      "size_bytes": 3369,
+      "kind": "verification_script",
+      "description": "Finite valuation-pattern audit for the three-triangle torsion-index star code, including the M-82 q_B/q_C valuation hypotheses."
+    },
+    {
+      "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
+      "blob_sha": "72d6ace59249a049cbdf2d1e8a9036b71c4118c5",
+      "size_bytes": 9521,
+      "kind": "research_note",
+      "description": "Prime-local star-code theorem: the unique torsion index selects one normalized leg in each of the three primitive matching triangles; the selected legs form a physical K4 vertex-star."
+    },
+    {
+      "path": "torsion_sign_residue_character_audit.py",
+      "kind": "python_source",
+      "blob_sha": "c9120695b015ae7f86282e54cd4d83882dd52462",
+      "size_bytes": 1774
+    },
+    {
+      "path": "torsion_t_branch_3adic_asymmetry_audit.py",
+      "blob_sha": "76255aa0623d6e15d05333381e27db1b46dd5bac",
+      "size_bytes": 1444,
+      "kind": "python_source"
+    },
+    {
+      "path": "TORSION_T_BRANCH_BUTLER_ELSEHANS_RUN_2026-12-09.m",
+      "blob_sha": "a14d8d7124c8290d0a738bb26304e8d02bcfd43b",
+      "size_bytes": 1724,
+      "kind": "magma_input"
+    },
+    {
+      "path": "torsion_t_branch_denominator_divisibility_audit.py",
+      "blob_sha": "f6f8c6d9d2f74317ddc0ab953ad2aeb2fcdb5126",
+      "size_bytes": 1897,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_galois_action.py",
+      "blob_sha": "04827a71af600f6f5f30580822d48c505cfc4722",
+      "size_bytes": 2202,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_local_valuation_audit.py",
+      "blob_sha": "33fb2391486a091c7a3d223137f4ff7ff521391c",
+      "size_bytes": 2592,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_rational_integral_sections.py",
+      "blob_sha": "b332cf24c9304eaefbdcfa6853abc29055df32c0",
+      "size_bytes": 2334,
+      "kind": "python_source"
+    },
+    {
+      "path": "torsion_t_branch_real_component_audit.py",
+      "blob_sha": "d9eda44a71b4276194311277af0a56bc0a4cffc5",
+      "size_bytes": 2308,
+      "kind": "python_source"
+    },
+    {
+      "path": "unified_prime_fingerprint_audit.py",
+      "blob_sha": "68bb73e2e648da93c60dd6e76451298e429445bf",
+      "size_bytes": 3060,
+      "kind": "python_source"
+    },
+    {
+      "path": "valuation_leader_star_audit.py",
+      "blob_sha": "8615f8638a64337dd66b1c5d3f6edf7bac9a589d",
+      "size_bytes": 1711,
+      "kind": "python_source"
+    },
+    {
+      "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+      "blob_sha": "4e3135c6049b9d55b75aec06fe0e597d7db4e653",
+      "size_bytes": 9454,
+      "kind": "transcript_or_notes"
+    },
+    {
+      "path": "verify_e1_gcd_factor_split.py",
+      "blob_sha": "d17809e8437504f2b8a4bf88495913fb8f356ed4",
+      "size_bytes": 1818,
+      "kind": "verification_script"
+    },
+    {
+      "path": "verify_finite_prime_root_sieve_limitation.py",
+      "blob_sha": "802d5c0e423caa953c30cc9e28ccc5e0cc35ab1a",
+      "size_bytes": 3286,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_p2q_discriminant_obstructions.py",
+      "blob_sha": "8f56bf303aad28921c2c900a517cfb176e2978ea",
+      "size_bytes": 4206,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_rational_line_pencil_branch_count.py",
+      "blob_sha": "01464c53cec8118c8e30b7e8d2199037d82e86fb",
+      "size_bytes": 1583,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_split_line_curves.py",
+      "blob_sha": "6443960f56b99dff8a8e329abbb385520db81904",
+      "size_bytes": 3026,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_uw23_adjudication.py",
+      "blob_sha": "0c3ba277b7a98d6f2f8d21218509479699971f0b",
+      "size_bytes": 2138,
+      "kind": "python_source"
+    },
+    {
+      "path": "verify_vojta_k3_double_cover.py",
+      "blob_sha": "9e9cdcb1e1d69f8cad3eb9bc5e5d77c9febfff5b",
+      "size_bytes": 3564,
+      "kind": "python_source"
+    },
+    {
+      "path": "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
+      "blob_sha": "2732b858eedc7cfe9e9aef541006dd62d7e013d1",
+      "size_bytes": 6549,
+      "kind": "research_note",
+      "description": "M-86 exact local map from weighted K4 star legs to Euclid half-factors in the three matching triangles."
+    },
+    {
+      "path": "weighted_star_euclid_factor_incidence_audit.py",
+      "blob_sha": "8a5c7d34676932e9f5a2729df75328bce416cf31",
+      "size_bytes": 1166,
+      "kind": "verification_script",
+      "description": "Eight-case audit of the M-86 selected/unit and odd/even triangle factor table."
+    },
+    {
+      "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
+      "size_bytes": 11939,
+      "kind": "research_note",
+      "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
+    },
+    {
+      "path": "weighted_valuation_star_audit.py",
+      "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
+      "size_bytes": 2563,
+      "kind": "verification_script",
+      "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    }
+  ]
+}
