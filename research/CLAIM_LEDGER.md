@@ -1,3 +1,18 @@
+## M-148 — full one-coordinate-content E1 root allocation
+
+**Statement.** For a hypothetical primitive perfect cuboid in the product-only/master-tuple normalization satisfying E1, with h1 the product-only one-coordinate content and r± the coprime roots R/(qBqC)=r+² and L/(qBqC)=r-²,
+\[
+\gcd(h_1,r_-)=\gcd(h_1,d_{++}),\qquad
+\gcd(h_1,r_+)=\gcd(h_1,d_{+-}d_{-+}),
+\]
+so \(\gcd(h_1,r_+r_-)=\gcd(h_1,g)\). The d-- channel contains no h1 prime. The coordinate-resolved formulas are given in M-148, equation (6).
+
+**Status/evidence.** Complete hand proof by primewise support. It uses the product-only one-coordinate support decomposition, qA|g, the four signed d-channel factorization, Peschmann's G± square divisibilities, and the exact identity r+r-=gqAT. No computation, independent CAS verification, or Lean formalization is claimed.
+
+**Literature assessment.** Peschmann arXiv:2605.00573, Remark 4.20 and Proposition 4.21, supplies the signed Gaussian gcd square divisibilities and disjointness; Kantharr's PerfectCuboidResearch Lean source supplies the product-only local valuation mechanism. The inspected sources treat these ingredients separately and do not state the full h1-to-E1-root gcd formulas. Targeted exact-form searches found no match. Candidate-new relative to the inspected corpus only; no absolute priority claim or exhaustive bibliographic search.
+
+**Limit.** Necessary condition for a hypothetical primitive perfect cuboid in the stated product-only branch, conditional on E1. It does not prove E1, eliminate a support stratum, or prove nonexistence. Full proof: [M-148](../PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## M-147 — product-only one-coordinate content and E1 root allocation
 
 **Statement.** In the M-146 product-only branch, with \(q_A=\gcd(A,G)=\gcd(z,D+G)\) and \(d_{++}=\gcd(a+b,m+n)\), the exact local valuation table gives
