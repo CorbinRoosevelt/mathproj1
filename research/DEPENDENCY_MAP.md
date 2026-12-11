@@ -456,6 +456,13 @@ The repository adds the physical six-atom normalization, M-41/M-42 signed torsio
 
 Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 2-coverings of genus-two curves and proves their Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its explicit divisor pullback formulas offer a route to valuation-incidence matrices. Before applying it to the cuboid program, one must construct a suitable genus-two quotient and a rational map to the master fibre; the current Cipollini genus-five curve is not identified with Hast's covering curve. This remains a method lead, not an arrow in the active theorem dependency graph.
 
+
+
+## Global star-divisor corollary of M-83
+
+`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` is a downstream multiplicative packaging of the branch-independent weighted-star theorem. M-83 gives the local leader-star support at each odd prime of `N`; grouping primes by leader gives `N_odd = N_A N_B N_C N_D` and the six endpoint identities `gcd(N_odd, L_XY) = N_X N_Y`. This is a necessary divisor constraint and introduces no new dependency into the E1 or Kummer obstruction chain.
+
+
 ## M-84: geometric S4 action on the K4 atom module
 
 The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six pair sums indexed by K4 edges. Those six edges are the physical atom labels (u,v,e,q_A,q_B,q_C). Stoll–Testa's geometric S4 action therefore induces a natural edge-permutation module. M-22 transports this action through its six-observation basis using (T_\sigma=MP_\sigma M^{-1}); M-83's star is the weighted decoration of the same K4 incidence geometry. This is a literature/representation crosslink, not an arithmetic symmetry on positive integer cuboids. Full note: S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
@@ -463,6 +470,15 @@ The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six p
 ## Gaussian norm-one group prior art (Zanardo–Zannier 1991)
 
 The primitive Gaussian Pythagorean group is the norm-one torus (N_{mathbb Q(i)/mathbb Q}(z)=1) under (z=a/c+ib/c). Zanardo–Zannier's general number-field theorem decomposes its free part through conjugate split prime ideals, with a class-group correction; over (mathbb Z[i]), the PID property removes that correction and leaves split-prime generators. The global unit torsion (\{\pm1,\pm i\}) is separate from the local conjugate-prime orientation character (\rho_i) in M-42. The individual-triangle group law is established prior art; the repository's new dependency is the simultaneous six-triangle shared-side coupling and its M-53/E1 and M-42 torsion translations. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md and LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md.
+
+
+## 0.3 Fifth elliptic-half inert-prime parity (M-96)
+
+The three physical face triangles give a global residue restriction on their normalized leg-square differences: every odd prime divisor is (1) or (7\bmod8), and the parity of the (7\bmod8) valuations in the absolute value records the sign of odd-leg-square minus even-leg-square. In the genus-five coordinates (U=A/u), (V=C/u), M-90's exceptional identity
+[
+(VE+UG)(VE-UG)=(V^2-U^2)B^2
+]
+transports the A-C orientation bit to the fifth elliptic-half Kummer input. The inert (\mathbb Q(i)) parity of the exceptional weighted pair is (1_{C>A}); the other two weighted pairs have square products. This is a new cross-coordinate necessary condition, but it is not linked to (N)-prime support or a physical gcd atom and yields no contradiction. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md`.
 
 
 ## 0.4 Fifth-factor weighted support → Gaussian splitting → physical B-star (M-92)
