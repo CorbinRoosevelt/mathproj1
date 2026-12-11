@@ -302,7 +302,9 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 ## E1 coprime-parameter descent
 
-- `E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md` — exact necessary condition that N=W_1W_2/(q_Bq_C) be a square modulo M=2abmn/(q_Bq_C), plus a fixed-prime {3,5,7,11,17} normalized-factor obstruction candidate tested through parameter bound 250; explicitly separates bounded evidence from proof.
+- `E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md` — exact N-square-mod-M necessary condition; records the failure of the five-prime screen at bound 300 and a nine-prime {3,5,7,11,13,17,19,23,29} normalized-factor screen surviving the exact census through bound 500, without claiming a universal theorem.
+- `e1_fixed_prime_screen.cpp` — optimized 128-bit exact Master-Hit and fixed-prime normalized-factor audit; configurable parameter bound.
+- `e1_parameter_product_quadratic_residue_audit.py` — Python exact audit of the N-square-mod-M criterion and the nine-prime screen at modest bounds.
 - `e1_parameter_product_quadratic_residue_audit.py` — exact bounded enumeration and Legendre-symbol audit for the E1 parameter-product residue sieve.
 - `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` — M-45 exact equivalence between E1 and a coprime product-and-sum system (H(r^2+s^2)=W_1W_2, Hrs=2abmn), with a forced (2)-adic valuation (v_2(	ext{even member})=1+v_2(abmn)); records the failed local descent and the remaining global Master-Hit coupling.
 
