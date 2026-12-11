@@ -1,5 +1,35 @@
 # Perfect-cuboid research repository
 
+
+
+
+- [Odd six-leg product parity constraint](ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md) — M-92: for every odd p|N, the total p-adic valuation across the six normalized legs of the three matching triangles is odd, so their product has gcd exactly N_odd with N_odd. This is a global weighted corollary of M-83, not a nonexistence result.
+- [M-92 bounded audit](odd_six_leg_product_parity_audit.py) — checks all singleton and two-vertex valuation supports up to the stated bound.
+
+
+- [Four-prime equality rigidity](FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md) — M-94: conditional on M-80, if the odd squarefree area class has exactly four prime divisors, the space diagonal must be a pure power of a unique diagonal-spoke prime p congruent to 1 mod 4, and the remaining three primes have one of exactly three K4 edge-support patterns. This rigidifies M-93's sharp incidence case; it does not prove a five-prime lower bound.
+- [M-94 support audit](four_prime_equality_rigidity_audit.py) — exhaustive enumeration of the equality-case incidence patterns.
+
+
+- [Five-prime global lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — M-95: assuming M-80's external edge-prime bounds, Korec's published prime-power diagonal exclusion combines with M-93/M-94 to force at least five distinct odd primes in N_odd. This is a conditional global necessary condition, not a nonexistence result.
+
+
+- [Five-prime global lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — M-95: assuming M-80's external edge-prime bounds, Korec's published prime-power diagonal exclusion combines with M-93/M-94 to force at least five distinct odd primes in N_odd. This is a conditional global necessary condition, not a nonexistence result.
+
+
+
+## Prior-art review for the global star-divisor constraint
+- [Prior-art audit](LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md) — full reads of Roberts (2010) and Plick (2017), comparison with van Luijk's reviewed thesis, and a bounded novelty assessment. Known modular/prime-divisibility ingredients; no exact six-leg endpoint-product identity located. Not a novelty certificate.
+
+## Global star-divisor constraint
+- [Global star-divisor constraint](GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md) — packages the branch-independent weighted-star theorem into four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D`, with `gcd(N_odd, L_XY) = N_X N_Y` for all six normalized matching-triangle legs. Necessary global divisor pattern, not a nonexistence proof.
+- [Global star-divisor audit](global_star_divisor_audit.py) — bounded exact regression over singleton and two-vertex valuation supports.
+
+
+## New global constraints (2026-12-10)
+- [M-96: orientation-sensitive inert-prime parity in the fifth elliptic half](EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md) — odd prime divisors of each normalized face-leg-square difference are 1 or 7 mod 8; on the A-C face, the inert 7-mod-8 parity in the exceptional weighted Kummer pair is exactly the indicator of C>A.
+- [Four-prime lower bound for the odd squarefree area class](FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — conditional on the external M-80 edge-prime theorem: at least four distinct odd primes divide N=sf(ABCD/2); M-83 transports those same primes through all three matching-triangle stars.
+
 **Problem status:** the unrestricted perfect-cuboid problem remains open. This repository is a combined research archive, not a claim that every recorded argument is correct or that the conjecture has been resolved.
 
 ## Start here
