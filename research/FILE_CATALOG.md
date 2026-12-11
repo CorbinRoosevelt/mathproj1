@@ -746,3 +746,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md` — extended with X(4), class-group/PARI certification, and Picard ball-quotient prior-art findings.
 - `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md` — Section 5 records the second-pass literature comparisons for the X(4) mod-3 tool, biquadratic class groups, Gaussian Picard modular uniformization and low-genus curves, genus-two/rank-three tools, and source-reading depth.
 - `RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md` — extended with direct tool-to-source rows and reuse boundaries for the second-pass families.
+
+
+## Consolidated-main research-tool literature inventory
+
+- `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md`, Section 6 — reconciles all 154 executable/formalization source files on consolidated `main` with the 148-source bibliography; maps legacy and current tools to published prior art, reuse actions, and proof-scope boundaries.
+- `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md`, Section 8 — summary of the post-consolidation inventory and candidate project-specific coordinate maps.
