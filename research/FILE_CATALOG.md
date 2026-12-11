@@ -1,3 +1,6 @@
+## Nine-area / physical-support complement (M-167)
+- [M-167 theorem](../NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md) — the nine primitive areas recover the full physical odd squarefree support, including primes invisible in all nine primitive hypotenuses; gives exact valuation formulas for singleton-edge, ordinary-edge, singleton-D, and diagonal-atom support.
+
 ## Six-atom odd-prime budget from edge factor counts
 - [Cross-theorem audit](../SIX_ATOM_ODD_PRIME_BUDGET_CROSS_THEOREM_2026-12-11.md) — pulls M-80's edge prime-factor lower bounds back through M-75's six pairwise-coprime atoms, proving at least four distinct odd primes occur in the atom system; if exactly four occur, M-110 forces a singleton-support prime outside the atoms. Incidence-level sharpness only; no cuboid construction or exclusion.
 
