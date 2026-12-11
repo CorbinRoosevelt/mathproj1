@@ -653,18 +653,15 @@ For every hypothetical primitive perfect cuboid in the standard master-tuple nor
 Evidence: hand proof from the complementary Pythagorean identity (S^2+(V_1V_2)^2=(W_1W_2)^2) and the exact cross-gcd (q_Bq_C=gcd(W_1W_2,V_1V_2)). This is a strict necessary condition and an exact prime-allocation refinement of M-44/M-45. It does not prove E1 or exclude any unrestricted class of master tuples by itself. Literature comparison: Peschmann arXiv:2605.00573, Lemma 4.13/Conjecture 4.14, and Cipollini arXiv:2609.14526 were inspected; no exact parameter-product gcd statement was located. Novelty is provisional and scoped to the reviewed sources. Full proof: `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
 
 
-## M-116 — square product of the three primitive matching hypotenuses
+## M-116 — pairwise factorization of the three primitive matching hypotenuses
 
 For a hypothetical primitive perfect cuboid, let
 \[
 K_A=uvq_Bq_C,\quad K_B=veq_Aq_C,\quad K_C=ueq_Aq_B,
 \]
-and let
+and \(h_A=EF/K_A\), \(h_B=EG/K_B\), \(h_C=FG/K_C\). The stronger exact factorization is
 \[
-h_A=EF/K_A,\quad h_B=EG/K_B,\quad h_C=FG/K_C
+x_E=E/(vq_C),\quad x_F=F/(uq_B),\quad x_G=G/(eq_A),
+\qquad \boxed{h_A=x_Ex_F,\ h_B=x_Ex_G,\ h_C=x_Fx_G.}
 \]
-be the hypotenuses of the three primitive matching-derived Pythagorean triangles. Then
-\[
-\boxed{h_Ah_Bh_C=\left(\frac{EFG}{uveq_Aq_Bq_C}\right)^2},
-\]
-with the displayed square root an integer. The proof uses the pairwise-coprime six-atom decomposition, the divisibilities \(vq_C\mid E\), \(uq_B\mid F\), \(eq_A\mid G\), and \(K_AK_BK_C=(uveq_Aq_Bq_C)^2\). Thus every prime has even total valuation across the three primitive matching hypotenuses. This couples all three matching triangles; it does not imply each hypotenuse is square or prove nonexistence. Literature search did not locate this exact normalized-hypotenuse product law in the inspected corpus; novelty remains provisional relative to that corpus. Full proof: [THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md](../THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md).
+All three \(x\)-factors are positive integers. Hence \(h_Ah_Bh_C=(x_Ex_Fx_G)^2=(EFG/(uveq_Aq_Bq_C))^2\), so every prime has even total valuation across the three primitive matching hypotenuses. This couples all three matching triangles; it does not imply each hypotenuse is square or prove nonexistence. Literature search did not locate this exact factorization in the inspected corpus; novelty remains provisional. Full proof: [THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md](../THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md).
