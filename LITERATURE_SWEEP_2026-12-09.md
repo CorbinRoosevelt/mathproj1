@@ -98,7 +98,7 @@ The README and source modules report a large Lean 4/Mathlib library. Especially 
 - \`Bridges.lean\`, \`QuarterCharacters.lean\`, \`GaussianQuartic.lean\`: Gaussian norm identities and square-class constraints for derived triangles.
 - \`ThirdConjecture*.lean\`: kernel-checked irreducibility certificates for the third cuboid polynomial on large residue classes.
 
-The project README distinguishes theorem, partial result, data certificate and infrastructure. We inspected the source but did not clone or build it locally. Treat the Lean declarations as strong formalization leads, not as locally reproduced builds.
+The project README distinguishes theorem, partial result, data certificate and infrastructure. The exact edge-prime theorem was subsequently built successfully by the project's GitHub Actions core job at commit 95cb89a92ff74695c987e0c2c5db9268f9b89344. Other files in this broad library were source-inspected but not all independently rebuilt in this repository; do not generalize the CI result beyond the imported build target.
 
 **Potentially new crosswalk:** its quarter-triangle obstruction is an alternate elementary target for the rank-one Kummer branch. Our current Kummer audit has not eliminated rank two or rank three. The Gaussian quarter-character identities for \((ag,bc,de)\) should be compared against E1's \((\xi,\eta)\), not merely catalogued beside them.
 
