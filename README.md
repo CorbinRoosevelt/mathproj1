@@ -108,3 +108,6 @@ See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](RESEARCH_TOOL_LITERATURE_ATLA
 - [Research-tool literature atlas](RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md)
 - [Implementation-level literature supplement](RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md)
 - [Sweeping tool-literature reuse crosswalk](RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md)
+
+
+The implementation-level literature supplement has been reconciled against the full consolidated `main` code tree (154 source files, 148 registered sources). See Section 6 of [the supplement](RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md) for the complete tool-family inventory and reuse boundaries.
