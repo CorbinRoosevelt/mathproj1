@@ -1,3 +1,17 @@
+## M-142 — nine-triangle area content and reduced-product theorem
+
+For a hypothetical primitive positive perfect cuboid, let \(\mathcal A_1,\ldots,\mathcal A_9\) be the areas of the three primitive face, three primitive body-diagonal, and three primitive matching-derived Pythagorean triangles. With
+\[
+g_u=\gcd(u,AC/u^2),\quad g_v=\gcd(v,AB/v^2),\quad
+g_e=\gcd(e,BC/e^2),\quad \Gamma=g_ug_vg_e/2,
+\]
+the exact common gcd of all nine areas is \(\Gamma\). Writing \(P=uveq_Aq_Bq_C\) and \(W=A^3B^3C^3D/(32P^3)\), one has \(\Gamma^4\mid W\), \(\Gamma\mid2DEFG\), and
+\[
+\prod_{j=1}^9(\mathcal A_j/\Gamma)
+=\frac{2DEFG}{\Gamma}(W/\Gamma^4)^2.
+\]
+The proof is primewise: ordinary-edge support gives the residual overlap \(\min(h,|r-s|)\), diagonal/singleton support gives zero common area content, and the 2-adic valuation is \(\min(v_2(e),|v_2(B)-v_2(C)|)-1\). This is a complete hand proof and a candidate-new synthesis relative to the inspected literature. It complements the nine-hypotenuse gcd-energy spectrum by measuring common content on the area side. It does not eliminate a cuboid stratum, prove E1, or prove nonexistence. **The universal E1 obstruction remains the sole primary research priority.** Full proof: [M-142](../NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md).
+
 ## M-141 — E1 square-root allocation of face/body overlap and Smith resonance
 
 For a hypothetical primitive perfect cuboid, write \(R/H=r_+^2\), \(L/H=r_-^2\), \(H=q_Bq_C\), with \(\gcd(r_+,r_-)=1\), and \(\Delta_X=\gcd(q_X,T)\), \(T=D/(q_Aq_Bq_C)\). Then
