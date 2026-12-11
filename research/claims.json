@@ -3083,6 +3083,40 @@
         "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
         "SRC-AMRAL-R26"
       ]
+    },
+    {
+      "id": "M-159",
+      "statement": "For every hypothetical primitive perfect cuboid, let P=uveq_Aq_Bq_C be the product of the six pairwise-coprime physical gcd atoms, Pi_A the product of the nine primitive face/body/matching triangle areas, and G_3 the three-fold gcd energy of the nine primitive hypotenuses. Then P*Pi_A*G_3=2*(D*E*F*G*W*R^4*Delta)^2, where W=A^3B^3C^3D/(32P^3), R=gcd(h_A,h_B,h_C), and Delta=gcd(Q,D/Q), Q=q_Aq_Bq_C. Thus sf(P*Pi_A*G_3)=2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral body diagonal; no E1, Kummer-rank, or Smith-rank hypothesis.",
+      "evidence": "Exact hand proof by multiplying M-142's nine-area product Pi_A=2DEFG W^2 and M-140's three-fold hypotenuse gcd energy G_3=DZ R^8 Delta^2, then using M-139's normalization PZ=EFG. No new computation or formalization is needed; this is a cross-theorem identity, not an independent proof of its inputs.",
+      "depends_on": [
+        "M-83",
+        "M-139",
+        "M-140",
+        "M-142"
+      ],
+      "source_files": [
+        "SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Exact cross-theorem consequence only; it does not prove P square, E1, eliminate a prime-support stratum, or prove perfect-cuboid nonexistence.",
+        "Candidate novelty is relative to targeted searches and inspection of Dragan (2014), Plick (2017), Colman (1994), and AMRAL common-hypotenuse work; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_network_squareclass_identity_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "Dragan (2014) studies Euclid-generated face triangles in a restricted parity class and does not necessarily make them primitive; Plick (2017) gives modular divisibility constraints on the seven physical lengths; Colman (1994) gives a Gaussian-integer cuboid parametrization; AMRAL common-hypotenuse work studies body-diagonal prime support and bounded searches. No inspected source states the combined product of nine primitive areas and the three-fold gcd energy of nine primitive hypotenuses, weighted by the six physical gcd atoms, as twice a square.",
+        "connection": "M-83's physical K4 star supplies the six-atom support viewpoint; M-139 normalizes Z=EFG/P; M-140 gives the three-fold gcd energy DZ R^8 Delta^2; M-142 gives the area product 2DEFG W^2. The cancellation PZ=EFG leaves exactly 2 times a square.",
+        "caveats": [
+          "This is a direct synthesis of existing proved identities, not an independent obstruction.",
+          "Targeted literature inspection only; no absolute priority certificate.",
+          "No E1 or nonexistence conclusion follows."
+        ]
+      }
     }
   ],
   "consolidation": {
