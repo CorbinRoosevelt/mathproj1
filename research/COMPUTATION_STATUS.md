@@ -125,3 +125,8 @@ The committed \`legacy_gaussian_full_twist_opposite_edge_audit.py\` routine was 
 \n## M-112 cubic six-leg divisibility audit (2026-12-10)
 
 Added `cubic_six_leg_divisibility_audit.py`. The bounded valuation-pattern check through endpoint valuation 12 covers 456 admissible local patterns (24 singleton-support and 432 two-vertex-support patterns) and verifies the exact six normalized-leg valuations, total exponents \(3r\) and \(3r-s\), and the lower bounds 3 and 5. This is a local valuation regression, not a cuboid search and not a proof that any pattern is globally realizable. The universal proof is in `CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md`.
+
+
+## M-143 local valuation audit (2026-12-11)
+
+Added nine_triangle_area_hypotenuse_cross_gcd_audit.py. The local valuation formulas were independently reproduced in-session with exact integer arithmetic: 1,600 unequal diagonal-support pairs (edge and D valuations through 40), 1,260 admissible matching-support triples (x_E,x_F,x_G valuations through 20, at least one zero), and 40 singleton-D profiles all passed. This checks the finite local arithmetic table only; it is not a cuboid search, does not establish realizability of valuation profiles, and is not a substitute for the hand proof. The committed script was added to main; no local Lean formalization or independent second implementation is claimed.
