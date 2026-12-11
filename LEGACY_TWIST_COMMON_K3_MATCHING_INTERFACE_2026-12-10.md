@@ -1,0 +1,87 @@
+# The legacy twist triple is a third coordinate chart on the common K3 matching interface
+
+**Claim:** M-99  
+**Date:** 2026-12-10  
+**Status:** exact composition of M-94 and M-97 at the squareclass-parity level. This is a structural crosslink, not an identification of curves, Selmer groups, or arithmetic inputs.
+
+## 1. The three-coordinate matching interface
+
+M-94 identifies the physical derived-triangle character map and the genus-five fifth-factor Kummer map as
+\[
+T=HO,\qquad \Phi=H\Pi,
+\]
+where
+\[
+H=
+\begin{pmatrix}
+1&1&0\\
+0&1&1\\
+1&0&1
+\end{pmatrix}
+\]
+is the \(K_3\) vertex-edge incidence matrix over \(\mathbb F_2\). The maps \(O\) and \(\Pi\) are different compressions into the same three-coordinate opposite-edge/matching-character space. M-94 proves the shared factor \(H\), not equality of the inputs \(O\eta\) and \(\Pi\eta'\).
+
+Write that matching-character space as
+\[
+\xi=(X,Y,Z),\qquad
+X=[u q_B],\quad Y=[v q_C],\quad Z=[e q_A].
+\]
+
+## 2. The legacy Gaussian coordinates are another chart on this space
+
+M-97 proves the exact legacy twist dictionary
+\[
+(c_1,c_2,c_3)=(2^\epsilon Z,Y,X),
+\qquad
+\epsilon=\mathbf1_{v_2(B)<v_2(C)}.
+\]
+Thus
+\[
+\boxed{\xi=(c_3,c_2,2^\epsilon c_1).}
+\tag{1}
+\]
+At an odd prime, the factor \(2^\epsilon\) is a unit and the parity vector is simply the coordinate permutation \((c_3,c_2,c_1)\). At \(p=2\), the third matching coordinate has the explicit correction \(\epsilon\).
+
+In \(\mathbb F_2\) parity coordinates, let
+\[
+P=
+\begin{pmatrix}
+0&0&1\\
+0&1&0\\
+1&0&0
+\end{pmatrix}.
+\]
+Then (1) is
+\[
+\xi=P(c_1,c_2,c_3)^T+\epsilon(0,0,1)^T
+\]
+at \(p=2\), and \(\xi=P(c_1,c_2,c_3)^T\) at odd primes.
+
+## 3. The three-way structural connection
+
+The repository now has three distinct constructions meeting at the same three-dimensional matching-character interface:
+
+1. **Legacy \(Q(i)\) twist descent:** the three rational coefficients \((c_1,c_2,c_3)\), now identified by M-97 with a permutation and one 2-adic offset of \((X,Y,Z)\).
+2. **Physical derived-triangle characters:** the map \(T=HO\) from M-94.
+3. **Genus-five fifth-factor Kummer characters:** the map \(\Phi=H\Pi\) from M-94.
+
+This explains why the older twist package and the newer K4/genus-five framework repeatedly exhibit three-coordinate and \(K_3\)-incidence patterns: they share a natural squareclass interface, not necessarily the same covering curve.
+
+## 4. Strict limits
+
+- \(O\eta\) and \(\Pi\eta'\) are not proved equal; M-94 explicitly leaves the arithmetic inputs distinct.
+- The legacy genus-17 twist covers are not identified with the genus-five master-fiber curve.
+- No map between their Jacobians, Selmer groups, local conditions, or Chabauty sets is constructed.
+- The result does not strengthen E1 and does not imply perfect-cuboid nonexistence.
+
+The next legitimate step is to compare local conditions after transporting squareclass coordinates through (1), prime by prime, without assuming an isomorphism of the covering curves.
+
+## 5. Crosslinks
+
+- M-94 — common \(K_3\) incidence factorization \(T=HO,\Phi=H\Pi\).
+- M-97 — full legacy Gaussian twist dictionary.
+- M-98 — B-star transversal of the three opposite-edge pairings.
+- M-20 — opposite-edge quotient and matching classes.
+- PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md.
+- LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md.
+- research/claims.json — machine-readable claim M-99.
