@@ -1,3 +1,21 @@
+## M-173 — six-leg / eighteen-triangle valuation-leader quotient
+
+**Question.** Does the quotient of the six normalized matching-leg product by the eighteen primitive triangle area/hypotenuse product recover the valuation leader from the early weighted-star theorem?
+
+**Answer.** Yes. With L6 the six-leg product, Pi18 the product of all nine primitive areas and nine primitive hypotenuses, P=uveq_Aq_Bq_C, and N=sf(ABCD/2), the exact squareclass is
+\[
+\boxed{[L6/Pi18]=[NP].}
+\]
+For every odd p|N_odd, the quotient valuation parity is the parity of the unique largest physical endpoint valuation. On singleton support, p∤P and the singleton valuation is odd. On a two-coordinate atom with endpoint valuations r,s, v_p(P)=min(r,s), r+s is odd, and 1+min(r,s)≡max(r,s) mod 2. Thus the quotient recovers the M-83 leader parity primewise.
+
+**Proof/evidence.** M-161 gives [L6/Pi_H]=[2NDZ]; M-142 gives Pi_A=2DEFGW²; M-139 gives EFG=PZ. Dividing yields [L6/Pi18]=[NP]. The primewise interpretation follows from M-75's exhaustive singleton/atom support classification and the parity condition p|N. Independent direct check: M-107 gives v_p(L6)=3t or 3M-m, while M-172 gives v_p(Pi18)=6t or 6M+m; subtraction has parity t or M, respectively. Complete hand proof; no computation or formalization claimed.
+
+**Literature assessment.** Targeted searches and inspection of Leech (1981), Roberts (2010), Plick (2017), Colman (1992), and recent AMRAL common-hypotenuse work found adjacent cuboid, Gaussian, congruence, and search methods but no equivalent six-leg/eighteen-triangle quotient or valuation-leader parity law. Candidate-new synthesis relative to inspected sources only; no absolute priority claim or exhaustive bibliographic search.
+
+**Limit.** The quotient records only leader parity, not the leader vertex; primes outside N_odd remain uncontrolled. It does not force the quotient to be a square/nonsquare globally, prove E1, construct a perfect cuboid, or prove nonexistence.
+
+Primary note: [M-173](../SIX_LEG_EIGHTEEN_TRIANGLE_VALUATION_LEADER_QUOTIENT_THEOREM_2026-12-11.md).
+
 
 ## M-172 — eighteen-triangle aggregate squareclass and valuation law
 
