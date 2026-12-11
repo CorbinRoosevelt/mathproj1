@@ -81,7 +81,7 @@ There is also an aggregate product identity:
 \gcd\!\left(\frac{F_AF_BF_C}{Q},\frac{H_AH_BH_C}{Q}\right)=1.}
 \tag{5}
 \]
-For a prime p on q_X, the face-product valuation is c=v_p(q_X), while the body-product valuation is 3d-c, which is at least c because c≤d. For primes outside Q, the face product is coprime to D and the body product divides D^3, so no other prime contributes to the gcd. The quotients are integral: each q_X divides F_X and also divides the two body hypotenuses H_Y with Y≠X.
+For a prime p on q_X, write d=v_p(D) and x=v_p(X). The physical support theorem gives x≠d, and the corresponding face equation has the form F_X^2=D^2-X^2 (up to division by a p-unit physical atom). Since the two terms on the right have unequal p-adic valuations, v_p(F_X)=min(x,d)=v_p(q_X)=c. The body-product valuation is (d-c)+d+d=3d-c≥c. For primes p|D outside Q, (1) shows that every F_X is a p-unit, while the body product divides D^3; primes p∤D cannot divide the body product. Thus the gcd is exactly Q. The quotients are integral: each q_X divides F_X and also divides the two body hypotenuses H_Y with Y≠X.
 
 Thus the off-diagonal entries recover the full face atom \(q_X\), while the diagonal entry measures exactly the overlap between that absorbed face exponent and the residual triple-body content \(T\).
 
