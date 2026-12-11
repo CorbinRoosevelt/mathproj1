@@ -589,3 +589,12 @@ The four-prime equality case is now eliminated using established prior art. M-93
 ## Five-prime global lower bound (M-95)
 
 The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+## New global fifth-half prime-parity constraint (M-96; 2026-12-10)
+
+A scan across the physical face-triangle, genus-five fifth-quotient, and Gaussian-prime notes produced M-96. In each of the three normalized primitive face triangles, every odd prime dividing the signed odd-leg-square minus even-leg-square is (1) or (7\bmod8); the parity of the (7\bmod8) valuations in its absolute value records whether the odd leg is shorter. The A-C face is the exceptional pair in M-90: with (U=A/u), (V=C/u), the exact identity
+`(VE+UG)(VE-UG)=(V^2-U^2)B^2`
+transports that orientation parity to the fifth elliptic half:
+`sum_{p=7 mod 8}(v_p(VE+UG)+v_p(VE-UG)) = 1_{C>A} mod 2`.
+Thus the exceptional weighted Kummer pair is the only one of the three weighted pairs that can carry an odd inert-`Q(i)` parity, and it does so exactly when (C>A). The primitive-triple congruence is elementary; the repository-specific result is its localization in the fifth-half channel. The audit passes for 792 primitive triples with hypotenuse at most 5000. This does not identify the prime with an (N)-prime or a physical gcd atom, and it does not prove nonexistence. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md`.
