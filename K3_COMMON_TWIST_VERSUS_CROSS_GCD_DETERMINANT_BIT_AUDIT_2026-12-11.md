@@ -50,7 +50,7 @@ A minimal explicit collision is
 [
 (a,b,c)=(0,0,0),qquad (1,1,1).
 ]
-Both have (H_3=(0,0,0)), but their values of (ab+ac+bc) are respectively 0 and 1. Equivalently, the odd triples ((r,s,t)=(1,1,1)) and ((3,3,3)) have the same K3 quotient input-output class, while (Phi/4) is 0 and 8, respectively, hence has parity 0 and 1.
+Both have (H_3=(0,0,0)), but their values of (ab+ac+bc) are respectively 0 and 1. Equivalently, the odd triples ((r,s,t)=(1,1,1)) and ((3,3,3)) have the same K3 quotient input-output class, while (Phi/4) is 0 and 7, respectively, hence has parity 0 and 1.
 
 The missing bit is exactly a common-flip normalizer. The sum (a+b+c) changes under the common flip and, together with (H_3), determines ((a,b,c)): the stacked map
 [
