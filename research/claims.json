@@ -25,8 +25,6 @@
         "M-124",
         "M-139",
         "M-142",
-        "M-143",
-        "M-144",
         "M-153",
         "M-154"
       ],
@@ -437,9 +435,9 @@
     },
     {
       "id": "M-144",
-      "statement": "For the nine primitive face/body/matching triangle areas and nine corresponding primitive hypotenuses, all nine row products and all nine column products of the 9x9 gcd array have exact factorizations given in NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md, equations (1)-(2). Multiplying either set of nine identities gives D^9*Omega^9*Delta^4*Z^3*R^4.",
-      "status": "hand_proof_in_scope",
-      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; no E1 or Kummer-rank hypothesis.",
+      "statement": "The nine row and nine column products of the 9x9 area-hypotenuse gcd array have the displayed factorizations in M-144 only when no balanced ordinary-edge/normalized-face-hypotenuse prime occurs. M-171 gives the missing per-prime row/column corrections and the corrected universal aggregate product.",
+      "status": "open",
+      "scope": "Conditional row/column factorization in the no-balanced-overlap case; universal aggregate corrected in M-171. No E1 or nonexistence conclusion.",
       "evidence": "Complete hand proof by prime valuations. The exact committed audit passed 1,600 unequal diagonal profiles, 1,260 matching-support profiles, and 40 singleton-D profiles, checking all 18 local row/column sums. No Lean formalization or independent CAS proof is claimed.",
       "depends_on": [
         "M-75",
@@ -454,8 +452,9 @@
         "nine_triangle_cross_gcd_row_column_audit.py"
       ],
       "gaps": [
-        "This is a strict structural necessary theorem, not a contradiction; it does not eliminate any support stratum, prove E1, force T square, or prove nonexistence.",
-        "Novelty is candidate-new relative to targeted inspection of Dragan (2014), Plick (2017), and AMRAL 2026 common-hypotenuse work; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search."
+        "The Z-support row/column calculation omitted balanced primes p shared by (v,x_E), (u,x_F), or (e,x_G).",
+        "M-171 gives exact local corrections to the affected four rows and three columns.",
+        "No global theorem proves that the balanced primes are absent."
       ],
       "source_ids": [
         "SRC-DRAGAN-2014",
@@ -474,9 +473,9 @@
     },
     {
       "id": "M-143",
-      "statement": "For every hypothetical primitive positive perfect cuboid, the product of all 81 gcds between the nine primitive face/body/matching triangle areas and nine primitive hypotenuses is D^9*Omega^9*Delta^4*Z^3*R^4, where Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Moreover gcd(Omega,Delta)=1 and gcd(Omega*Delta,Z*R)=1.",
-      "status": "hand_proof_in_scope",
-      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; no E1 or Kummer-rank hypothesis.",
+      "statement": "Under the additional no-balanced-overlap condition B=1 (no prime divides one of (v,x_E), (u,x_F), (e,x_G)), the 81-entry product of gcds between the nine primitive areas and nine primitive hypotenuses is D^9*Omega^9*Delta^4*Z^3*R^4. Without that condition, M-171 gives the corrected universal formula with the explicit factor B. The earlier universal M-143 statement is therefore not established.",
+      "status": "open",
+      "scope": "Conditional no-balanced-overlap specialization; universal replacement is M-171. No E1 or nonexistence conclusion.",
       "evidence": "Complete hand proof by exact prime valuations. The companion local audit passed 1,600 unequal diagonal-support pairs, 1,260 matching-support triples, and 40 singleton-D profiles. This is a bounded regression, not a cuboid search or a formal proof.",
       "depends_on": [
         "M-75",
@@ -490,8 +489,9 @@
         "nine_triangle_area_hypotenuse_cross_gcd_audit.py"
       ],
       "gaps": [
-        "Structural necessary identity only; it does not prove E1, eliminate a cuboid stratum, or prove nonexistence.",
-        "Novelty is provisional relative to targeted inspection of Dragan (2014), Plick (2017), and AMRAL cross-network/body-diagonal work; no exhaustive bibliographic search."
+        "The original proof omitted balanced ordinary-edge/normalized-face-hypotenuse primes.",
+        "M-153 realizes the local overlap on an Euler brick; M-154 proves one-prime local square compatibility.",
+        "M-171 supplies the corrected aggregate identity, but does not show B=1 globally."
       ],
       "source_ids": [
         "SRC-DRAGAN-2014",
