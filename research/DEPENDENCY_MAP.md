@@ -675,3 +675,17 @@ Since (gcd(W_1W_2,V_1V_2)=q_Bq_C) and (V_1V_2=4abmn),
 \boxed{\gcd(S,abmn)=q_Bq_C.}
 \]
 This makes the E1 common-content atoms the exact, full prime-power intersection between the space-diagonal norm root and the four Euclid parameters. Combined with M-39/M-40's (gcd(S,U_1U_2)=gq_A), it gives the E1 root's two complementary gcd channels. It is a necessary condition and a useful prime-allocation filter; it does not contradict E1. Full proof and literature comparison: `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
+
+
+## M-116: matching-hypotenuse square product
+
+Compose the three exact matching-triangle normalizers with the six pairwise-coprime physical gcd atoms:
+\[
+K_AK_BK_C=(uveq_Aq_Bq_C)^2.
+\]
+The same atom incidences give \(vq_C\mid E\), \(uq_B\mid F\), and \(eq_A\mid G\), so the three primitive matching hypotenuses satisfy
+\[
+\left(\frac{EF}{K_A}\right)\left(\frac{EG}{K_B}\right)\left(\frac{FG}{K_C}\right)
+=\left(\frac{EFG}{uveq_Aq_Bq_C}\right)^2.
+\]
+This is an exact integer square-product theorem, with primewise even total valuation across the three matching hypotenuses. It connects the physical six-atom layer to the matching-triangle layer and includes the E1 common content \(H=q_Bq_C\) in \(K_A\). It has no outgoing contradiction edge yet. Full proof: THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
