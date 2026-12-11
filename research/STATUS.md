@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Latest face/body gcd-matrix theorem (M-123, 2026-12-11)
+
+Added NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. For primitive face hypotenuses F_X and primitive body hypotenuses H_Y, the exact 3x3 matrix is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]], where Q=q_Aq_Bq_C and T=D/Q. Thus every off-diagonal cross-gcd in row X is q_X, while the diagonal entry is gcd(q_X,T). The matrix product is Q^2 gcd(Q,T). Its p-adic row identifies singleton-D support versus diagonal-atom support, identifies the edge endpoint X, and distinguishes whether D or X is valuation-leading. This theorem requires only a hypothetical primitive perfect cuboid, not E1. It is a candidate novel cross-network gcd synthesis relative to targeted literature checks, not a nonexistence result.
+
+
 ## Latest E1/face/body cross-network theorem (M-122, 2026-12-11)
 
 Added NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md. Under the master-square and E1-square conditions, the normalized exclusive E1 gcd channel gcd(S,U1U2)/g is exactly q_A=gcd(D,G/e), while the common parameter-product channel gcd(S,abmn) is exactly q_Bq_C=gcd(D,(F/u)(E/v)). Primewise on q_X, the E1 channel and corresponding face primitive hypotenuse both carry min(v_p(X),v_p(D)); the own body hypotenuse carries the complementary max(v_p(D)-v_p(X),0). This is an exact geometric interpretation of the E1 gcd channels, not an E1 proof or nonexistence result. The theorem also corrects the q_A master-gcd oversight in the earlier M-120 draft.
