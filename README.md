@@ -1,5 +1,7 @@
 # Perfect-cuboid research repository
 
+- [M-126: cross-network gcd-matrix determinant theorem](NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — the two nontrivial cross-network gcd matrices have determinants equal to their natural gcd-content scale times the same nonnegative cubic, with exact singularity criteria.
+
 - [M-125: nine-triangle 36-pair gcd-energy theorem](NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md) — the product of all 36 pairwise gcds among the nine primitive face/body/matching hypotenuses is exactly \((DZ)^3R^4\gcd(Q,T)\); after normalizing by the nine-hypotenuse product, its squarefree kernel is \(\operatorname{sf}(\gcd(Q,T))\).
 
 **Problem status:** the unrestricted perfect-cuboid problem remains open. This repository is a combined research archive, not a claim that every recorded argument is correct or that the conjecture has been resolved.
