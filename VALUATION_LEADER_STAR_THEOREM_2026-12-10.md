@@ -159,6 +159,13 @@ This is complementary to the genus-five sum-\(K_4\) Kummer fingerprint. That sec
 - \`DIAGONAL_ATOM_TORSION_INDEX_COMPLETION_2026-12-10.md\` — T-branch diagonal-atom index classification.
 - \`QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md\` — q_B/q_C valuation equality used by the earlier T-branch star proof.
 
+
+
+## Global star-divisor corollary
+
+Grouping the odd primes of `N` by their unique leader vertex yields four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D`. For every physical edge `XY`, the corresponding normalized matching-triangle leg has exact `N`-supported part `gcd(N_odd, L_XY) = N_X N_Y`. Any two incident legs recover the factor of their common vertex; disjoint legs have coprime `N`-parts. The full statement and proof are in `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md`.
+
+
 ## Weighted valuation refinement (M-83)
 
 The six exact normalized-leg valuation formulas have a stronger weighted consequence: on every two-vertex atom support with endpoint valuations r,s, the three positive star-leg valuations are (r+s, |r-s|, |r-s|), and the unique sum is on the normalized leg corresponding to the supporting physical atom. Singleton support gives (r,r,r). Thus the weighted star identifies the atom and recovers both endpoint valuations. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md and its 480-pattern audit. M-32's T-branch torsion magnitude is an independent check: gap for ordinary atoms, sum for diagonal atoms.
