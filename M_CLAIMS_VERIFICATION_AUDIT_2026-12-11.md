@@ -1,5 +1,8 @@
 # M-claim verification audit — 2026-12-11
 
+> **Registry correction (M-171, 2026-12-11).** The claim registry has since grown beyond the 66-claim snapshot audited below. M-171 adds the balanced ordinary-edge correction to the 81-entry area–hypotenuse cross-gcd energy. The original universal M-143 and M-144 assertions are now marked open/conditional in `research/claims.json`: M-143 is recovered when the correction factor \(\mathcal B=1\), and M-144's row/column formulas require the local balanced-prime corrections in M-171 §6. M-171's corrected aggregate identity is recorded as a hand proof; it does not establish that \(\mathcal B\) is nontrivial or trivial for any genuine perfect cuboid.
+
+
 ## Scope and standard
 
 This audit covers all 66 M-claims currently present in `research/claims.json` on `main`. “Verified” here means the proof/evidence status is supported at the level stated in the claim record: a hand proof is checked as a proof, a Lean theorem is supported by a successful build of the importing project, and finite scripts are treated only as finite audits. It does **not** mean that every candidate novelty claim has received an exhaustive bibliographic priority search, nor that any result proves perfect-cuboid nonexistence.
