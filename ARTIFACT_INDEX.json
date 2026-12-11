@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 121,
+  "count": 122,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -314,6 +314,13 @@
       "blob_sha": "b3531ad8115a29ab84002b222c3be59ddd5b7a84",
       "size_bytes": 23156,
       "kind": "research_note"
+    },
+    {
+      "path": "LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md",
+      "blob_sha": "e47f23e864d755dad2a6fd1b0a3e436a2dd0a776",
+      "size_bytes": 8976,
+      "kind": "research_note",
+      "description": "Prior-art audit comparing the K4 global star-divisor identities with full-text readings of Roberts (2010) and Plick (2017), van Luijk, and Paulsen-West."
     },
     {
       "path": "LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md",
