@@ -693,3 +693,7 @@ Compose the three exact matching-triangle normalizers with the six pairwise-copr
 ## M-116 × M-83: coprime hypotenuse square root
 
 Let \(Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}\) be the integer square root from M-117 and \(N=\operatorname{sf}(ABCD/2)\). M-83 puts every odd \(p\mid N\) on one normalized leg in each matching triangle; primitive hypotenuses are coprime to their legs. Since \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\), such a prime divides none of the three \(x\)-factors. All three factors are odd, so \(\gcd(N,Z)=1\). This is a new cross-program necessary condition, not a contradiction. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
+
+## 1.3 Six-hypotenuse cross-network squareclass (M-118)
+
+M-116 gives the square product of the three primitive matching-derived hypotenuses, (h_Ah_Bh_C=Z^2). M-117 gives the three-body product (H_AH_BH_C=D^2T), where (T=gcd(H_A,H_B,H_C)=D/(q_Aq_Bq_C)). Therefore the product of all six primitive hypotenuses is ((DZ)^2T), and its squarefree class is exactly sf(T). M-116 also gives gcd(Z,D)=1, so the matching-network square root is coprime to the full body-diagonal hypotenuse system. This is a cross-network identity, not a contradiction.
