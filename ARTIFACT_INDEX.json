@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 127,
+  "count": 128,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -281,8 +281,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
-      "size_bytes": 13089,
+      "blob_sha": "7b178cbe1312c337afcdc2950b9b663f8780e6c6",
+      "size_bytes": 14069,
       "kind": "research_note"
     },
     {
@@ -330,8 +330,8 @@
     },
     {
       "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
-      "blob_sha": "487ab01fcf05beed03587a6f4551fd3756ffef1b",
-      "size_bytes": 11084,
+      "blob_sha": "38eccdff23c9b8bccc4c5ae7259f16fdbfbcc33a",
+      "size_bytes": 11722,
       "kind": "research_note"
     },
     {
@@ -490,8 +490,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
-      "size_bytes": 37640
+      "blob_sha": "dda72ecc778230acc861c38c2e724bb6434f55d2",
+      "size_bytes": 40627
     },
     {
       "path": "replay_input_20260908.m",
@@ -508,8 +508,8 @@
     {
       "path": "research/claims.json",
       "kind": "research_note",
-      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
-      "size_bytes": 107828
+      "blob_sha": "0dfb961a04bee2096d80db8aa451a01608d3f46e",
+      "size_bytes": 117303
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -526,20 +526,20 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
-      "size_bytes": 46684
+      "blob_sha": "4688490d3b0782e17b146cbaa1ca3c5966a9bfdb",
+      "size_bytes": 49240
     },
     {
       "path": "research/sources.json",
       "kind": "research_note",
-      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
-      "size_bytes": 150641
+      "blob_sha": "45948a6e2960610c5de4e19ed6082369f0773fbf",
+      "size_bytes": 153239
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
-      "size_bytes": 90241
+      "blob_sha": "2a49bc97dd7374f8deb9715fcc47f838bf255778",
+      "size_bytes": 94393
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -797,8 +797,8 @@
     },
     {
       "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
-      "blob_sha": "fa866bd880bb6317363f493b3b1c5c7971bb1724",
-      "size_bytes": 8786,
+      "blob_sha": "62d41be427c106864118212f2463383d43e28ab0",
+      "size_bytes": 9133,
       "kind": "research_note"
     },
     {
@@ -806,6 +806,12 @@
       "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
       "size_bytes": 1945,
       "kind": "verification_script"
+    },
+    {
+      "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+      "blob_sha": "cd21c719adb59db4fdeafe34d94bd7d0ec4645de",
+      "size_bytes": 5021,
+      "kind": "research_note"
     }
   ]
 }
