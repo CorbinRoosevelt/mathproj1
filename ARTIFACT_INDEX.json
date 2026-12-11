@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "snapshot_branch": "main",
   "snapshot_commit": "a3af472fc505f1ccf7365dcceb66dced5d3cee1e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 241,
+  "count": 242,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1525,6 +1525,13 @@
       "size_bytes": 2630,
       "kind": "verification_script",
       "description": "Bounded exact regression audit of the complementary-difference identity and E1 parameter-product gcd law."
+    },
+    {
+      "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
+      "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
+      "size_bytes": 8131,
+      "kind": "research_note",
+      "description": "M-134: hand-proved two-adic classification of the singular matching/face gcd core, with a targeted literature boundary."
     }
   ]
 }
