@@ -1,3 +1,6 @@
+## Nine-triangle three-block hypotenuse product crosswalk
+- [Cross-era scan result](../NINE_TRIANGLE_THREE_BLOCK_HYPOTENUSE_PRODUCT_CROSSWALK_2026-12-11.md) — completes the block decomposition latent in M-116/M-117/M-139: face product (F_AF_BF_C=QZ), body product (D^2T), matching product (Z^2), with pairwise coprimality (gcd(Q,Z)=1). Exact hand proof; no new M-number or obstruction; targeted literature search found no exact statement.
+
 ## M-87 global local-twist selector
 - [Two-factor selector theorem](../M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md) — the two normalized M-87 ratios define global integers \(C_+=\gcd(X_1,X_2)\), \(C_-=\gcd(Y_1,Y_2)\). Every odd q_A prime in M-87's Kummer-T scope divides exactly one, with \(\tau_p=+1\) on \(C_+\) and \(-1\) on \(C_-\); \(\gcd(C_+,C_-)\mid2\). This is a global support selector, not a quadratic character or E1 obstruction.
 
