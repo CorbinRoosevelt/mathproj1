@@ -1,3 +1,6 @@
+## Nine-area cubic-LCM false positive and squareclass law (M-158)
+- [M-158 cross-theorem note](../NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md) — asks whether M-139's nine-hypotenuse threefold valuation law extends to nine areas; proves the exact D-leading diagonal defect (2v_p(A)) and records M-142's area product squareclass as the correct counterpart.
+
 ## Valuation-leader star to nine-hypotenuse decoder (M-157)
 - [M-157 theorem](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026-12-11.md) — exact cross-network prime-local decoder from the weighted K4 star and physical diagonal atom to the full nine-hypotenuse valuation vector; explicitly records the singleton-D false-positive case.
 
