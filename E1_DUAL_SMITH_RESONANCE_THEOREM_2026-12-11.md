@@ -113,7 +113,7 @@ R_E=H U^2,\qquad L_E=H V^2,\qquad \gcd(U,V)=1.
 \]
 For every \(p\mid J\), with \(c=v_p(H)\),
 \[
-\boxed{v_p(R_E)=v_p(L_E)=c\pmod2.
+\boxed{v_p(R_E)\equiv v_p(L_E)\equiv c\pmod2.}
 \tag{10}
 \]
 More plainly, the exact valuations are
