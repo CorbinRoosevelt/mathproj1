@@ -72,3 +72,20 @@ Primary HTML was reviewed, especially §§4.1–4.5. Conjecture 4.1 (universal e
 ## Database integration
 
 The corresponding machine-readable literature assessments are attached to M-75, M-80, M-83, and M-106–M-115 in `research/claims.json`. Source provenance and primary-paper review notes are recorded in `research/sources.json`. The canonical file catalog and status page link to this audit.
+
+
+## E1 parameter-product gcd law (new exact cross-content constraint)
+
+The new note `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md` proves that any hypothetical perfect cuboid in the standard master-tuple coordinates, with (S^2=f_1), satisfies
+\[
+\boxed{\gcd(S,abmn)=q_Bq_C.}
+\]
+Equivalently, (q_Bq_C) is the full prime-power content shared by the space-diagonal norm root and the product of all four Euclid parameters. The proof uses the complementary identity
+\[
+f_1=(W_1W_2)^2-(V_1V_2)^2
+]
+to form the integer Pythagorean triple ((S,V_1V_2,W_1W_2)), together with the exact cross-gcd (gcd(W_1W_2,V_1V_2)=q_Bq_C).
+
+**Literature comparison:** Peschmann, arXiv:2605.00573, Lemma 4.13 and Conjecture 4.14, is direct prior art for (f_1), its canonical coprime sum-of-squares decomposition, and the E1 conjecture. Cipollini, arXiv:2609.14526, is prior art for the same master-tuple reduction and genus-five/Kummer bounded-fiber method. I inspected the relevant primary-text sections and searched for the exact (gcd(sqrt{f_1},abmn)) / (W_1W_2,V_1V_2) formulation; I did not find this parameter-product gcd identity stated there. The result is a narrow exact coordinate crosswalk derived from known ingredients, not an independent E1 obstruction or an absolute priority claim.
+
+It is important not to overstate the result: the identity is a corollary of the existing E1 product-and-sum reformulation (M-45) plus the exact common-content theorem (M-44). It sharpens their prime-power interpretation but does not prove E1 false. The universal E1 conjecture and unrestricted perfect-cuboid problem remain open.
