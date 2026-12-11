@@ -452,32 +452,6 @@ expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer
 **M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.
 
 
-### M-107 — odd total valuation of the six matching-triangle legs
-
-For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. In singleton support the total is 3r; on a two-vertex atom support with endpoint valuations r>s it is (r+s)+2(r-s)=3r-s, which is odd because r+s is odd. Consequently gcd(N_odd, product of the six normalized legs)=N_odd. This is a scalar weighted corollary of M-83, not a nonexistence obstruction; primes outside N and p=2 are uncontrolled. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and its bounded audit.
-
-### M-108 — conditional four-prime lower bound for the odd area class
-
-Assuming M-80's externally source-inspected edge-prime theorem, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=4. M-80 supplies at least seven odd-prime incidences across A,B,C; primitivity lets each prime account for at most two, giving at least four distinct odd primes. M-83 transports those same primes through the three matching-triangle valuation stars. The incidence bound is sharp as an abstract support count; this is conditional on M-80 and is not a nonexistence theorem. See FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md and its audit.
-
-### M-109 — four-prime equality rigidity
-
-Assume M-80 and omega(N_odd)=4. Then exactly one of the four primes is supported on a single one of A,B,C, and it must also divide D; the other three primes each divide exactly two of A,B,C. Hence D=p_D^d, exactly one diagonal gcd atom q_X=gcd(X,D)>1, and p_D=1 mod 4. Up to swapping the even edges, the three pair-support primes have patterns {AB,AC,BC}, {AB,AC,AC}, or {AB,AB,AC}. This is a conditional classification of the equality case, not an independent proof of the four-prime lower bound. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
-
-### M-110 — conditional five-prime lower bound for the odd area class
-
-Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=5. M-108 gives the four-prime lower bound; M-109 shows equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. Korec is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
-
-### M-111 — orientation-sensitive inert-prime parity in the fifth elliptic half
-
-For each normalized primitive face triangle, the odd prime divisors of the signed odd-leg-square minus even-leg-square are all 1 or 7 mod 8. The parity of the total 7-mod-8 exponent in the absolute value is 1 exactly when the odd leg is shorter. On the A-C face, the M-90 exceptional weighted pair (K_{UV}^{±}=VE±UG) inherits
-\[
-\sum_{p\equiv7\ (8)}\big(v_p(K_{UV}^+)+v_p(K_{UV}^-)\big)
-\equiv 1_{\{C>A\}}\pmod2.
-\]
-This is an exact branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides N or any physical gcd atom and is not a contradiction. See EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md and exceptional_weighted_sum_inert_prime_audit.py.
-
-
 ## M-94 — shared K3 incidence operator across the physical and genus-five K4s
 
 The physical opposite-edge compression \(O\) and the genus-five opposite-edge compression \(\Pi\) are followed by the **same** matrix
@@ -579,3 +553,30 @@ Thus the E1 \(q_A,q_B,q_C\) and physical K4 \(q_A,q_B,q_C\) are exactly the same
 ### M-106 — global E1 prime-allocation constraint
 
 **Status:** hand proof in scope (synthesis of established component theorems). **Scope:** primitive opposite-parity master-tuple E1 factorization; signed q_A refinement only in the all-odd rank-two Kummer-T branch. **Statement:** with H=q_Bq_C, gcd(R,L)=H and E1 is equivalent to R/H and L/H being coprime squares. At every p|H, the two residual valuations are even (indeed their unordered pair is {0, 2(v_p(D)-v_p(q_i))}); q_A primes in the stated T branch are allocated to R or L by the Gaussian torsion sign. **Limit:** no contradiction; the remaining global quartic/Gaussian gluing is open. See GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md.
+
+
+### M-107 — odd total valuation of the six matching-triangle legs
+
+For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. In singleton support the total is 3r; on a two-vertex atom support with endpoint valuations r>s it is (r+s)+2(r-s)=3r-s, which is odd because r+s is odd. Consequently gcd(N_odd, product of the six normalized legs)=N_odd. This is a scalar weighted corollary of M-83, not a nonexistence obstruction; primes outside N and p=2 are uncontrolled. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and its bounded audit.
+
+### M-108 — conditional four-prime lower bound for the odd area class
+
+Assuming M-80's externally source-inspected edge-prime theorem, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=4. M-80 supplies at least seven odd-prime incidences across A,B,C; primitivity lets each prime account for at most two, giving at least four distinct odd primes. M-83 transports those same primes through the three matching-triangle valuation stars. The incidence bound is sharp as an abstract support count; this is conditional on M-80 and is not a nonexistence theorem. See FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md and its audit.
+
+### M-109 — four-prime equality rigidity
+
+Assume M-80 and omega(N_odd)=4. Then exactly one of the four primes is supported on a single one of A,B,C, and it must also divide D; the other three primes each divide exactly two of A,B,C. Hence D=p_D^d, exactly one diagonal gcd atom q_X=gcd(X,D)>1, and p_D=1 mod 4. Up to swapping the even edges, the three pair-support primes have patterns {AB,AC,BC}, {AB,AC,AC}, or {AB,AB,AC}. This is a conditional classification of the equality case, not an independent proof of the four-prime lower bound. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
+
+### M-110 — conditional five-prime lower bound for the odd area class
+
+Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=5. M-108 gives the four-prime lower bound; M-109 shows equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. Korec is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+### M-111 — orientation-sensitive inert-prime parity in the fifth elliptic half
+
+For each normalized primitive face triangle, the odd prime divisors of the signed odd-leg-square minus even-leg-square are all 1 or 7 mod 8. The parity of the total 7-mod-8 exponent in the absolute value is 1 exactly when the odd leg is shorter. On the A-C face, the M-90 exceptional weighted pair (K_{UV}^{±}=VE±UG) inherits
+\[
+\sum_{p\equiv7\ (8)}\big(v_p(K_{UV}^+)+v_p(K_{UV}^-)\big)
+\equiv 1_{\{C>A\}}\pmod2.
+\]
+This is an exact branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides N or any physical gcd atom and is not a contradiction. See EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md and exceptional_weighted_sum_inert_prime_audit.py.
+
