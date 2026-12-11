@@ -733,3 +733,12 @@ The off-diagonal row-X entries are q_X; the diagonal entry measures the overlap 
 ## M-124: matching/face hypotenuse gcd matrix
 
 Set x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A). Then h_A=x_Ex_F, h_B=x_Ex_G, h_C=x_Fx_G and F_A=q_Ax_G, F_B=q_Bx_F, F_C=q_Cx_E. The proof gives gcd(x_E,x_F,x_G)=1, so the three pairwise gcds r_EF,r_EG,r_FG are pairwise coprime. With R=r_EF r_EG r_FG=gcd(h_A,h_B,h_C), the matching/face matrix is [[R/r_EF,x_F,x_E],[x_G,R/r_EG,x_E],[x_G,x_F,R/r_FG]]. Its diagonal product is R² and full entry product is (ZR)². Together with M-123 and the all-unit matching/body block, this completes the three cross-network gcd blocks. Full proof: MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md.
+
+
+## M-125: nine-triangle 36-pair gcd-energy identity
+
+Let \(\mathfrak G_9\) be the product of the 36 pairwise gcds among the nine primitive face, body, and matching hypotenuses. The three within-network products are respectively \(R\), \(ZR\), and \(D^3/Q^2\). The face/body cross-block contributes \(Q^2\gcd(Q,T)\) by M-123; the matching/face cross-block contributes \((ZR)^2\) by M-124; and the matching/body block contributes 1 because \(\gcd(D,Z)=1\). Hence
+\[
+\mathfrak G_9=(DZ)^3R^4\gcd(Q,T),\qquad R=\gcd(h_A,h_B,h_C),\quad \gcd(R,\gcd(Q,T))=1.
+\]
+After dividing by the M-121 product of all nine hypotenuses, the squarefree kernel of the normalized pairwise-gcd product is exactly \(\operatorname{sf}(\gcd(Q,T))\). This is a structural aggregate of M-121/M-123/M-124, not an obstruction. Full proof and literature boundary: NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md.
