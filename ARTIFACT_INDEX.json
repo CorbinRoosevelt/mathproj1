@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "9cdab5a61293ca3fcb9a3c4ccf50b6802c3af296",
+  "snapshot_commit": "a3af472fc505f1ccf7365dcceb66dced5d3cee1e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 239,
   "artifacts": [
@@ -808,21 +808,21 @@
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "kind": "research_note",
       "description": "Expanded research-tool literature atlas with second-pass X(4), class-group, Picard ball-quotient, and Sato-source crosswalk.",
-      "blob_sha": "d746928d5e80245fc99b7b053629df2cbf8b8994",
-      "size_bytes": 27251
+      "blob_sha": "04dc3e6efa668128918ce50478c8d8759663ae59",
+      "size_bytes": 27247
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
-      "blob_sha": "20e47cd536db09648e622c209e1633477a9a902a",
-      "size_bytes": 24549,
+      "blob_sha": "b1440f2809dada4b071ad3e53059d71690bf2e64",
+      "size_bytes": 24543,
       "kind": "research_note",
       "description": "Sweeping literature crosswalk extended with direct prior-art matches and reuse boundaries for additional current-main tool families."
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "112152feff436c78921c1f2fcbb235a4218c1c49",
-      "size_bytes": 26439,
+      "blob_sha": "ad440d0e729eb3fdfeaa3efe6197c266160a75b8",
+      "size_bytes": 26388,
       "description": "Implementation-level literature supplement extended with X(4), PARI class-group certification, Picard modular uniformization, Sato tagged code, and genus-two/rank-three tool audits."
     },
     {
