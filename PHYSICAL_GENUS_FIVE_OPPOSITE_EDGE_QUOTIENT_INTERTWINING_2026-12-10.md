@@ -188,3 +188,8 @@ M-99 identifies the legacy Gaussian twist triple as a third coordinate chart on 
 (X,Y,Z)=(c_3,c_2,2^\epsilon c_1).
 \]
 This does not identify the precompressions \(O,\Pi\) or their arithmetic inputs.
+
+
+## 2026-12-10 crosslink to M-20 and M-99
+
+The matrix \(H\) in this note is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwise-product quotient \((X,Y,Z)\mapsto(XY,YZ,XZ)\), not just an isomorphic incidence pattern. M-97 identifies the legacy twist chart \((X,Y,Z)=(c_3,c_2,2^\epsilon c_1)\); M-99 records the resulting three-way interface. The common diagonal kernel is the same in all three descriptions.
