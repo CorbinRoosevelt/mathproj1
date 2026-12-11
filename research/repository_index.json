@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a9b926a13c8ee54073e67eccc028878d5a1e5756",
-  "count": 535,
+  "snapshot_commit": "fda04c3c08a02ada5faa49e7ba04750c28d42051",
+  "count": 536,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1036,6 +1036,12 @@
       "category": "research_note"
     },
     {
+      "path": "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md",
+      "blob_sha": "d336c398c4501b1d9d2422340114621b31d1931f",
+      "size_bytes": 7044,
+      "category": "research_note"
+    },
+    {
       "path": "QUARTER_TRIANGLE_PRIME_SUPPORT_AUDIT_2026-12-09.md",
       "blob_sha": "aa0f73b18b2d2eeee88d386388bf47b547fe43b2",
       "size_bytes": 3570,
@@ -1115,8 +1121,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "06b8a4e8112b82b2197c83d838c4577f9b3b9a8c",
-      "size_bytes": 27462,
+      "blob_sha": "bb45f559818c78da2247677ec1f69318e7373605",
+      "size_bytes": 27827,
       "category": "documentation"
     },
     {
@@ -2579,8 +2585,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "1d5e43f9750f77dc6ff1177c40052952a43663e8",
-      "size_bytes": 130480,
+      "blob_sha": "88adae2af72dad896a4166ce8c374c668a3083a8",
+      "size_bytes": 131835,
       "category": "knowledge_base"
     },
     {
@@ -2591,32 +2597,32 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1bdffdbed3b001b5e9eb3829c9a20eb38dc21212",
-      "size_bytes": 92065,
+      "blob_sha": "02d42cb4578c6636066df9f59d904666cf37f05a",
+      "size_bytes": 92720,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "aa9c03cffc77caf3ace6a066f56de49fcd7da0f9",
-      "size_bytes": 89898,
+      "blob_sha": "a63dfd166fbd3753021725cfec15c72c373a88d7",
+      "size_bytes": 90257,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "a63ee334ba89efe4b9088e190d0b5afc374ae5e3",
-      "size_bytes": 160666,
+      "blob_sha": "a1076b1a2f154cf4958a370382fe96a2488b74c2",
+      "size_bytes": 161526,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "02a954975b018611b88ff444cee42580f6249240",
-      "size_bytes": 220602,
+      "blob_sha": "4a2bf4a2232f09ddddd31e026fceb39cd9bcd3e6",
+      "size_bytes": 223712,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "54624294164fb8b463b5184385bd765eee2b9e3c",
-      "size_bytes": 106753,
+      "blob_sha": "995bc2cbb4ae88d6fa1d1381079f54d531e92718",
+      "size_bytes": 106967,
       "category": "structured_data"
     },
     {
