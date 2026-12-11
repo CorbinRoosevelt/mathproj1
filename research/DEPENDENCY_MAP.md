@@ -567,3 +567,12 @@ The known \(2^\epsilon\) correction recovers the total matching product \(XYZ\),
 
 
 The matrix \(H\) is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwise-product quotient \((X,Y,Z)\mapsto(XY,YZ,XZ)\), including its diagonal common-twist kernel. The common K3 interface is therefore the same operator as the opposite-edge squareclass quotient.
+
+
+## M-100 quarter-character normal form
+
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),\qquad
+[W_AW_BW_C]=[2].
+\]
+This is the M-20 pairwise-product operator after the fixed middle-coordinate correction by 2. M-97 supplies the legacy twist chart; the quarter-character theorem supplies the orientation branch; the total twist product fixes the diagonal kernel.
