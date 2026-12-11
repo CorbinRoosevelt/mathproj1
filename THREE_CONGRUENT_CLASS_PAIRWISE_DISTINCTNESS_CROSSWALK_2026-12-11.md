@@ -103,16 +103,17 @@ Finally, \`CongruentCharacters.lean\` proves that each \(W_A,W_B,W_C\) is a cong
 
 ## 4. Literature answer and novelty boundary
 
-The targeted search looked for a published theorem that the three congruent numbers attached to the three body-cuboid orientations have pairwise-distinct squareclasses. The inspected sources give the ingredients but did not state this combined conclusion:
+The targeted search looked for a published statement that the three congruent numbers attached to the three body-cuboid orientations have pairwise-distinct squareclasses. No separate paper stating this exact corollary was located. However, the source-inspected yachi Lean project already contains both ingredients and explicitly labels the three congruent-number classes as \\(\mu_2\mu_3\\), \\(\mu_1\mu_3\\), and \\(\mu_1\mu_2\\) (the latter two up to the factor 2 that M-100 removes by its fixed orientation dictionary):
+- \`BeauvilleCharacters.lean\` states \\(\mu_1,\mu_2,\mu_3\\) are pairwise distinct and proves the three pairwise-product classes are nontrivial.
+- \`CongruentCharacters.lean\` states that the three orientation products are congruent numbers and identifies their squareclasses with those same pairwise products, up to the 2-twist.
+- \`QuarterCharacters.lean\` supplies the square/twice-square identities; M-100 in this repository gives the exact branch-free formulas.
 
-- The yachi Lean project documents the three nontrivial/pairwise-distinct Beauville classes and the three congruent-number constructions separately. Relevant source files:
-  - https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/BeauvilleCharacters.lean
-  - https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/CongruentCharacters.lean
-  - https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/QuarterCharacters.lean
-- The exact six-atom normalizer formulas and the branch-free quarter-character dictionary are recorded in this repository's M-76/M-77/M-100 chain and \`DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md\`.
-- Stoll–Testa's modular \(X(8)\) framework explains the three Beauville twist characters geometrically, but the pairwise-distinct congruent-number conclusion is the arithmetic composition above.
+Therefore the pairwise-distinct congruent-number conclusion is **already an immediate corollary of the external formalized source**, not a new literature discovery. The genuine value of this repository note is the explicit translation into the M-76 normalizers, the M-77 rank-two six-atom plane, and M-100's orientation-free correction. This is a real arithmetic pattern, but a **false positive as a novelty claim**. The external Lean project was source-inspected, not rebuilt here.
 
-This is a **candidate-new cross-theorem corollary relative to the inspected literature**, not an absolute priority claim. Its inputs are source-inspected external Lean theorems; they have not been rebuilt in this repository. The proof of the composition is elementary squareclass algebra once those inputs are accepted.
+Relevant sources:
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/BeauvilleCharacters.lean
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/CongruentCharacters.lean
+- https://github.com/yachi/lean-playground/blob/main/LeanPlayground/PerfectCuboid/QuarterCharacters.lean
 
 ## 5. What this does not prove
 
