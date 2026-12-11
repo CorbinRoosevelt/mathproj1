@@ -736,7 +736,8 @@
         "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
         "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
         "LITERATURE_SUPPLEMENT_DERIVED_CUBOID_LINEAGE_2026-12-10.md",
-        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md"
+        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-PES-E1",
@@ -783,22 +784,13 @@
         "M-43"
       ],
       "literature_assessment": {
-        "novelty": "partly_known; potentially_new_crosswalk",
-        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish the complete standard master-tuple parametrization for primitive Euler bricks. Roberts/yachi establish an edge divisible by 5; Plick (2017) proves the stronger 5^4 product constraint. The repository's own E1 5-adic note acknowledges that localization to one 5-divisible physical triple is known/closely related to earlier work. Roberts (2010) proves primitive-cuboid edge divisibility by 7 and 19 and that all body-diagonal prime factors are 1 mod 4; Korec (1992) independently proves the latter and supplies Gaussian prime-factor allocation, as well as the non-prime-power/non-semiprime diagonal theorem. Colman (1988) supplies iterated Euler-brick parameterizations, while Spohn (1974)/Chein (1977) give family-specific derived-cuboid gcd and factorization arguments. Leech's 1977 framework (as reviewed in van Luijk 2000) supplies the three Euclid-pair parameterization and the pairwise-product derived-cuboid operation; Leech excludes the Euler/Saunderson and derived Euler families from being perfect. Korec 1983 supplies auxiliary-parameter p-adic valuation restrictions and signed congruences a≡±c mod p^3 for p≡3 mod4 in a specified valuation case, plus a 2-adic mod-8 analogue. These are prior art for broad divisibility, valuation, and signed-residue techniques. Sharipov's 2012 four-parameter degree-12 characteristic equation and first/second/third irreducibility conjectures are further parameter-reduction prior art (the auxiliary parameters are not physical lengths, and the irreducibility statements remain conjectural). de Grey–Gibbs–Helm (2024) classify near-cuboids by the squarefree parts of the seven squared distances; SFP stratification is therefore prior art. AMRAL's 2026 self-hosted preprint uses Gaussian prime representations of g² and even-leg state support; its status is provisional and it does not show the six physical gcd atoms. Korec (1992) additionally proves every prime divisor of the primitive body diagonal is 1 mod 4, gives Gaussian-integer factor allocation for the face hypotenuse representations, and proves the body diagonal is neither a prime power nor a product of two primes. Therefore split-prime support and Gaussian allocation are expressly prior art; only the finer six-physical-atom support and exact coordinate pullback remain candidate refinements. Spohn (1974) explicitly studies the pairwise-product derived cuboid of the Eulerian family, factors its body-diagonal square into four quartics, and finds controlled gcd-5 exceptions and 705180 divisibility constraints; Chein (1977) and Lagrange (1979) complete the non-perfection proof for that derived Eulerian family. Thus derived-product transformations, four-factor gcd splitting, 5-content exceptional cases, and this family-specific exclusion are prior art. They are not the universal six-physical-atom 5-support theorem for arbitrary primitive Euler bricks. Korec (1992), Theorems 3.1–3.3, is stronger prior art for the body-diagonal part than generic Gaussian UFD theory: it factors a selected prime q of D simultaneously in all three body-diagonal right triangles, assigns three q² Gaussian allocation labels k_i∈{0,1,2}, and proves a common quadratic compatibility relation among the three allocations. Thus simultaneous three-body-triangle prime allocation/compatibility is not new. The candidate refinement is the exact six-atom normalizer K4 and its physical/master/E1 pullback, not the existence of three compatible Gaussian factorizations. Plick's 2017 Theorem 1 is specifically a modulo-125 seven-segment theorem: one length is divisible by 25 and among the other six either another is divisible by 25 or two are divisible by 5. It gives the 5^4 product budget but does not select one of the six physical gcd atoms or state the four E1 normalization signatures. The yachi Lean theorem IsEulerBrick.five_dvd formalizes existence of a 5-divisible edge; it does not, in the inspected theorem index, give the six-atom/E1 signature. The exact Korec 1992 comparison additionally shows that the three body-diagonal atom normalizers q_A,q_B,q_C are the physical common-leg content detected by the rational q² Gaussian allocation in his three-triangle theorem. The theorem does not classify the other three face-triangle atoms u,v,e or the complete six-atom K4.",
-        "connection": "No exact six-atom K4 packaging or complete physical pairwise-gcd support crosswalk through master/E1 normalization was found in the inspected cuboid literature. Peschmann's g+,g-,g0 are related parameter gcds, not these six physical atoms. The atom-to-master/E1 support interface is a candidate new problem-specific connection.",
+        "novelty": "partly_known_candidate_physical_coordinate_crosswalk",
+        "prior_art": "Peschmann 2604.28072 Thm 2.4 and Cipollini 2609.14526 Prop. 1 establish master tuples; Roberts 2010 and Plick 2017 establish prime divisibility constraints; Plick proves the seven-segment 5^4 budget; Korec 1992 Theorems 3.1–3.3 establish coordinated Gaussian allocations across the three body-diagonal triangles.",
+        "connection": "The six pairwise-coprime physical gcd atoms and exact pullback into master/E1 coordinates were not located in the reviewed sources; do not claim edge-5, 5^4, master tuple, or Gaussian allocation as new.",
         "confidence": "medium",
         "caveats": [
-          "Elementary gcd identities alone are not a substantial novelty claim.",
-          "Plick's theorem and unique-5-atom localization are related but not identical.",
-          "Keep Euler-brick, perfect-cuboid, and master-tuple hypotheses distinct.",
-          "The 7/19 edge divisibility and body-diagonal 1 mod 4 restrictions are not new; the possible new content is the finer six-atom support localization and its coordinate pullback.",
-          "Do not claim Euclid-pair parameterization, derived pairwise-product cuboids, generic p-adic valuation casework, or modular sign selection as new; Korec's variables are auxiliary least-edge parameters, not the six physical gcd atoms.",
-          "Do not claim squarefree-part stratification, S3 parameter reduction, or generic Gaussian factor support as new; only the exact physical atom-local support refinement may remain candidate-new.",
-          "Korec 1992 establishes Gaussian prime allocation and body-diagonal split-prime support; these broad mechanisms are not novel.",
-          "Spohn/Chein/Lagrange exclude the derived Eulerian family, not all primitive Euler bricks; their 5-content gcd pattern is related prior art but is not the six-atom universal support statement.",
-          "The Spohn–Chein–Lagrange derived-Eulerian exclusion is a strict subfamily theorem and must not be promoted to a universal perfect-cuboid obstruction.",
-          "Korec 1992 Theorems 3.1–3.3 already coordinate the three body-diagonal Gaussian prime allocations. Do not claim simultaneous three-triangle Gaussian allocation or a general compatibility relation as new.",
-          "Credit yachi's formalized five_dvd result and Plick's modulo-125 5^4 theorem; the remaining candidate refinement is the exact six-atom and E1-coordinate localization, not edge divisibility or 5^4."
+          "Plick's seven-segment product is not the six normalized-leg product.",
+          "Euler-brick, perfect-cuboid, and master-tuple scopes must remain separate."
         ]
       }
     },
@@ -1125,7 +1117,8 @@
       "scope": "All perfect cuboids, as stated in the external Lean source.",
       "evidence": "Overarching synthesis of the archived component-family proofs; the intermediate family statements and original component claims are preserved losslessly in the dated archives.",
       "source_files": [
-        "LITERATURE_SWEEP_2026-12-09.md"
+        "LITERATURE_SWEEP_2026-12-09.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [
         "SRC-YACHI"
@@ -1140,12 +1133,12 @@
         "M-11"
       ],
       "literature_assessment": {
-        "novelty": "not_new_external_formalization",
-        "prior_art": "The edge prime-factor lower bounds are already reported in the inspected yachi Lean project.",
-        "connection": "No new connection claimed; imported external necessary condition, source inspected but not locally rebuilt.",
+        "novelty": "known_external_formalization",
+        "prior_art": "The yachi Lean project is the direct source for the edge prime-factor lower bounds.",
+        "connection": "Imported external result; no repository novelty claim.",
         "confidence": "high",
         "caveats": [
-          "Build and assumptions not independently replayed."
+          "Source was inspected but not rebuilt locally."
         ]
       }
     },
@@ -1204,7 +1197,8 @@
         "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
         "weighted_valuation_star_audit.py",
         "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
-        "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md"
+        "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [],
       "gaps": [
@@ -1213,13 +1207,13 @@
         "External literature priority has not been exhaustively searched."
       ],
       "literature_assessment": {
-        "novelty": "repository_level_synthesis_external_priority_unchecked",
-        "prior_art": "The three matching-triangle normalizers and the unweighted valuation-leader star are already in the repository; M-32 supplies exact torsion magnitudes in the T branch. M-83 adds the exact weighted leg profile and local endpoint reconstruction. No claim of absolute novelty is made.",
-        "connection": "The weighted star is a valuation-level decoder complementary to M-22's F2 atom-parity decoder and to M-34/M-46's sparse genus-five sum-Kummer fingerprint.",
-        "confidence": "high",
+        "novelty": "no_exact_match_located_repository_synthesis",
+        "prior_art": "Korec 1992 gives body-diagonal split-prime support and simultaneous Gaussian allocation in three right triangles; Roberts 2010 uses the three derived triangles. The exact unique-maximum physical K4 star and weighted sum/gap profile were not located in these sources.",
+        "connection": "The exact valuation profile follows from the repository's matching normalizers and physical atom support; candidate new formulation, not independent prime arithmetic.",
+        "confidence": "medium",
         "caveats": [
-          "The finite audit is corroboration; the universal result rests on the explicit support-by-support proof.",
-          "Keep the geometric theorem separate from the T-branch torsion interpretation."
+          "Literature search is not exhaustive.",
+          "The T-branch torsion interpretation has narrower hypotheses than the geometric star theorem."
         ]
       }
     },
@@ -1875,12 +1869,23 @@
         "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
         "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
         "QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md",
-        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md"
+        "GAUSSIAN_CHANNEL_TORSION_SIGN_COMPLETION_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "Does not prove either normalized E1 factor is nonsquare; simultaneous master-hit quartic and six-Gaussian shared-side constraints remain unresolved.",
         "The q_A signed statement does not extend beyond the stated all-odd rank-two T branch."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "substantial_prior_art_exact_physical_content_refinement_candidate",
+        "prior_art": "Peschmann 2604.28072 gives the same master norm f1=RL and signed Gaussian gcd channels; Peschmann 2605.00573 gives canonical gcd extraction, disjoint Gaussian gcd supports, and E1 as an open conjecture.",
+        "connection": "The exact physical-coordinate identity gcd(R,L)=q_Bq_C and qB/qC residual valuation pair are the candidate distinct refinements.",
+        "confidence": "high",
+        "caveats": [
+          "Do not claim E1 itself, f1=RL, or signed Gaussian channel architecture as new.",
+          "qA signed refinement is only in the all-odd rank-two T branch."
+        ]
+      }
     },
     {
       "id": "M-107",
@@ -1893,13 +1898,23 @@
       ],
       "source_files": [
         "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
-        "odd_six_leg_product_parity_audit.py"
+        "odd_six_leg_product_parity_audit.py",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "No restriction at p=2 or primes outside N.",
         "Does not imply the six-leg product divided by N_odd is a global square.",
         "No nonexistence or simultaneous realization conclusion."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "derived_corollary_no_independent_novelty_claim",
+        "prior_art": "Scalar parity sum of the M-83 weighted star; literature contains related derived-triangle prime allocation but no exact six-normalized-leg formula located.",
+        "connection": "Repository-level scalar consequence of M-83.",
+        "confidence": "medium",
+        "caveats": [
+          "Not independent of M-83."
+        ]
+      }
     },
     {
       "id": "M-108",
@@ -1913,13 +1928,24 @@
       ],
       "source_files": [
         "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-        "four_odd_prime_global_bound_audit.py"
+        "four_odd_prime_global_bound_audit.py",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "M-80 is external and was source-inspected but not rebuilt locally.",
         "Incidence bound is sharp as an abstract support pattern.",
         "Not a nonexistence theorem."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "conditional_repository_composition",
+        "prior_art": "External edge-prime counts plus primitivity and incidence counting.",
+        "connection": "Conditional lower bound on omega(N_odd); no exact same squarefree-class statement located.",
+        "confidence": "medium",
+        "caveats": [
+          "Conditional on M-80 external source.",
+          "Incidence argument sharp at four as abstract support."
+        ]
+      }
     },
     {
       "id": "M-109",
@@ -1954,13 +1980,24 @@
       ],
       "source_files": [
         "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md"
+        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "M-80 remains external and not locally rebuilt.",
         "Korec's theorem is prior art.",
         "No nonexistence theorem; cases with five or more primes remain open."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "known_input_conditional_synthesis",
+        "prior_art": "Korec 1992 Theorem 5.1 proves body diagonal neither prime power nor product of two primes; M-108/M-109 provide the other inputs.",
+        "connection": "The omega(N_odd)>=5 consequence is a repository composition; Korec's diagonal theorem is prior art.",
+        "confidence": "high",
+        "caveats": [
+          "Conditional on M-80 and Korec.",
+          "Does not exclude five-or-more-prime cases."
+        ]
+      }
     },
     {
       "id": "M-111",
@@ -1975,13 +2012,24 @@
         "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
         "exceptional_weighted_sum_inert_prime_audit.py",
         "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
-        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md"
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "Does not force the inert prime to divide N or a physical gcd atom.",
         "Does not prove a global Selmer obstruction or exclude perfect cuboids.",
         "External priority of the cross-coordinate synthesis has not been established."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "elementary_prior_arithmetic_with_new_coordinate_synthesis",
+        "prior_art": "Primitive Pythagorean triple parity and quadratic reciprocity give the +/-1 mod 8 support and signed 7-mod-8 valuation parity.",
+        "connection": "The identification with the exceptional fifth elliptic-half weighted pair is the candidate cross-coordinate synthesis.",
+        "confidence": "medium",
+        "caveats": [
+          "No prime is forced into N or a physical atom.",
+          "No global Selmer obstruction follows."
+        ]
+      }
     },
     {
       "id": "M-112",
@@ -1997,14 +2045,25 @@
       "source_files": [
         "CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md",
         "cubic_six_leg_divisibility_audit.py",
-        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md"
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [],
       "gaps": [
         "No independent upper bound or exact global evaluation of the six-leg product P has been established, so the divisibility does not yield a contradiction.",
         "No claim that P/N_odd^3 is a global square; primes outside N_odd are uncontrolled.",
         "External priority for this precise exponent-refined packaging has not been exhaustively established."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "derived_valuation_corollary_exact_packaging_not_located",
+        "prior_art": "The exponents 3r and 3r-s are direct consequences of M-83's weighted star profile; Plick's 5^4 theorem concerns a different seven-segment product.",
+        "connection": "Exponent-refined divisibility of the six normalized-leg product is a useful derived packaging, not an independent local theorem.",
+        "confidence": "medium",
+        "caveats": [
+          "No independent upper bound on the product is known.",
+          "Do not conflate with Plick's seven-segment product."
+        ]
+      }
     },
     {
       "id": "M-113",
@@ -2019,14 +2078,25 @@
       "source_files": [
         "FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md",
         "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-        "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md"
+        "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [],
       "gaps": [
         "Conditional on the externally source-inspected M-80 edge-prime theorem and Korec 1992 Theorem 5.1 through M-110.",
         "No contradiction with the cuboid equations or proof of nonexistence follows.",
         "This is an elementary synthesis; external priority for the exact packaging has not been surveyed."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "elementary_conditional_pigeonhole_synthesis",
+        "prior_art": "Combines M-110 with the global star-divisor identity.",
+        "connection": "Conditional two-prime concentration and exact star gcd recovery; no independent novelty claim.",
+        "confidence": "high",
+        "caveats": [
+          "Conditional on M-80 and Korec through M-110.",
+          "No contradiction follows."
+        ]
+      }
     },
     {
       "id": "M-114",
@@ -2042,14 +2112,25 @@
         "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
         "four_star_product_valuation_audit.py",
         "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
-        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md"
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [],
       "gaps": [
         "This is a necessary-condition decoder, not a contradiction or nonexistence proof.",
         "No assertion is made about p=2 or primes outside N_odd.",
         "External literature priority for the exact four-star-product packaging has not been exhaustively established."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "derived_decoder_no_exact_prior_match_located",
+        "prior_art": "The four valuations are sums of M-83's three incident normalized-leg valuations.",
+        "connection": "A compact four-product decoder derived from M-83; not an independent local obstruction.",
+        "confidence": "medium",
+        "caveats": [
+          "No absolute priority claim.",
+          "No condition at p=2 or primes outside N_odd."
+        ]
+      }
     },
     {
       "id": "M-115",
@@ -2065,7 +2146,8 @@
       "source_files": [
         "FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md",
         "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-        "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md"
+        "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "source_ids": [],
       "gaps": [
@@ -2073,7 +2155,17 @@
         "This transports the existing five-prime bound to four aggregate products; it does not strengthen omega(N_odd)>=5.",
         "It is a necessary condition, not a contradiction or a nonexistence proof.",
         "No absolute literature-priority claim is made for this repository-level synthesis."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "conditional_composition_no_independent_novelty_claim",
+        "prior_art": "M-110 supplies omega(N_odd)>=5 and M-114 supplies N_odd|gcd(Q_A,Q_B,Q_C,Q_D).",
+        "connection": "Transport of an existing prime bound to four aggregate products; not a stronger prime-count theorem.",
+        "confidence": "high",
+        "caveats": [
+          "Conditional on M-80 and Korec through M-110.",
+          "Not a nonexistence result."
+        ]
+      }
     }
   ],
   "consolidation": {
