@@ -8,11 +8,11 @@ from itertools import product
 
 
 def row_sums(area, hyp):
-    return [sum(min(a, h) for h in hyp) for a in area]
+    return tuple(sum(min(a, h) for h in hyp) for a in area)
 
 
 def column_sums(area, hyp):
-    return [sum(min(a, h) for a in area) for h in hyp]
+    return tuple(sum(min(a, h) for a in area) for h in hyp)
 
 
 def diagonal_profiles(a, d):
