@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-143  
-**Status:** Exact hand-proved cross-network theorem for every hypothetical primitive positive perfect cuboid with integral face and body diagonals. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. No E1 or Kummer-rank hypothesis is used.
+**Status:** proposed exact cross-network identity; proof-audit pending (M-153). The current proof's Z-support case has an unclosed ordinary-atom overlap issue. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. No E1 or Kummer-rank hypothesis is used.
 
 ## 1. Setup
 
