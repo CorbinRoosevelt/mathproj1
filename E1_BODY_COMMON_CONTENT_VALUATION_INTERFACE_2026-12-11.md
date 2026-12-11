@@ -17,16 +17,9 @@ H_A=D/q_A,\ H_B=D/q_B,\ H_C=D/q_C,
 \]
 In the standard master-tuple normalization let
 \[
-R=(W_1U_2)^2+(U_1V_2)^2+2W_1U_2U_1V_2,
-\quad
-L=(W_1U_2)^2+(U_1V_2)^2-2W_1U_2U_1V_2,
+R=W_1W_2+V_1V_2,\qquad L=W_1W_2-V_1V_2.
 \]
-equivalently \(R=(W_1U_2+U_1V_2)^2\) and \(L=(W_1U_2-U_1V_2)^2\) only when written in the corresponding Brahmagupta factorization convention. More directly, retain the canonical E1 factors from M-44:
-\[
-R=(W_1W_2+V_1V_2),\qquad L=(W_1W_2-V_1V_2),
-\]
-so \(RL=f_1=S^2\) on a Master-Hit.
-
+The complementary-difference identity gives \(RL=f_1=S^2\) on a Master-Hit.
 ## 2. Exact E1 constraints
 
 The E1 common-content theorem gives
