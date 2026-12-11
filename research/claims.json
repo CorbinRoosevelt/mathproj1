@@ -3556,6 +3556,29 @@
         "The factor 2EFGZ is not shown to be square.",
         "No E1 proof, perfect-cuboid construction, or nonexistence conclusion."
       ]
+    },
+    {
+      "id": "M-174",
+      "statement": "Let b=v2(B), c=v2(C), m=min(b,c), M=max(b,c), and epsilon=1_{b<c}. For every hypothetical primitive positive perfect cuboid, M-173's exact quotient has v2(L6/Pi18)=M-1 mod 2. M-100's individual quarter-character coordinate has v2(W_C)=epsilon+m mod 2 (equivalently v2(W_B)=1+epsilon+m). Hence the pair (W_C, L6/Pi18), together with the known ordering epsilon, recovers the parities of both even-edge valuations: m=v2(W_C)+epsilon and M=v2(L6/Pi18)+1 modulo 2. The total quarter-character product [W_AW_BW_C]=[2] alone does not recover the M-173 2-adic bit; that inference is a false positive.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact two-adic cross-coordinate identity for every hypothetical primitive positive perfect cuboid with integral face and body diagonals. It completes the 2-adic component omitted from M-173's odd-prime interpretation and identifies the exact limit of the M-100 total-product comparison. No E1 or nonexistence conclusion.",
+      "evidence": "Since A,D,u,v,q_A,q_B,q_C are odd and e=gcd(B,C), v2(N)=b+c-1 mod 2 and v2(P)=min(b,c). Thus v2(NP)=M-1 mod 2, and M-173 gives [L6/Pi18]=[NP]. From M-100, [W_C]=c1c3 with c1=2^epsilon[e q_A] and c3=[u q_B], so v2(W_C)=epsilon+m; likewise v2(W_B)=1+epsilon+m. These identities recover m and M parity. The fixed product [W_AW_BW_C]=[2] does not determine M parity. M-138's mod-8 criterion distinguishes m=2 from m>=3 but does not supply the missing parity of M.",
+      "depends_on": [
+        "M-75",
+        "M-76",
+        "M-100",
+        "M-135",
+        "M-138",
+        "M-173"
+      ],
+      "source_files": [
+        "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md"
+      ],
+      "gaps": [
+        "The theorem is conditional on a hypothetical primitive perfect cuboid; no such cuboid is known.",
+        "The literature search was targeted, not exhaustive; the exact cross-coordinate identity was not located in the inspected sources.",
+        "The parity recovery is a necessary invariant, not an obstruction and not an E1 proof."
+      ]
     }
   ],
   "consolidation": {
