@@ -566,3 +566,16 @@ For an odd prime p dividing either weighted form, either p divides the physical 
 ## M-93 — the omitted triple character is the opposite-edge involution (2026-12-10)
 
 M-89's six half-function characters are all nonzero elements of \(\mathbb F_2^3\) except the triple character \(\chi_{UVW}\). Addition by this omitted character pairs \((\chi_U,\chi_{VW})\), \((\chi_V,\chi_{UW})\), and \((\chi_W,\chi_{UV})\). Under M-88's exact second-K4 labeling these are precisely \((BE,GD)\), \((BG,ED)\), and \((BD,EG)\), the opposite-edge pairs that M-91's fifth-factor Kummer map identifies on the sparse one-hot image. Moreover, the stabilizer of \(\chi_{UVW}\) in \(GL(3,2)\) is order 24 and acts on the six remaining characters exactly as \(S_4\) acts on the edges of \(K_4\). This explains the existing M-91 collapse by character theory. The physical atom K4 and genus-five second K4 have isomorphic abstract edge representations, but no equivariant arithmetic map between them is proved. See GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md and its finite-group audit.
+
+
+## Main-branch crosslink refresh and M-94 (2026-12-10)
+
+The canonical working tree is now \`main\`, following the three-parent consolidation recorded in \`BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md\`. Earlier snapshot labels in this file and in historical atlas headers refer to their original source snapshots, not the current canonical branch. The post-consolidation inventory/index refresh is tracked separately; do not rely on pre-merge counts or snapshot hashes.
+
+**M-94: a shared K3 incidence operator.** The physical opposite-edge compression \(O\) and the genus-five opposite-edge compression \(\Pi\) factor through the same \(3\times3\) matrix \(H\), the vertex-edge incidence matrix of a triangle:
+\[
+T=HO,\qquad \Phi=H\Pi.
+\]
+Here \(T\) is the physical derived-triangle character map and \(\Phi\) is the fifth elliptic quotient's Kummer linear map. The three outputs align after a stated bijection of the three perfect-matching classes. This reveals a common rank-two/even-weight code and a common diagonal twist kernel in two previously separate coordinate systems. It does **not** identify the physical atom inputs with genus-five sum-form inputs. The missing arithmetic bridge is a valuation-sensitive map \(Ox\leftrightarrow\Pi s\) that respects cancellations and the singleton-B exceptional state. Full derivation and a pure-Python exhaustive audit are in \`PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md\` and \`physical_genus_five_opposite_edge_intertwining_audit.py\`.
+
+**Current research frontier remains unchanged:** the global perfect-cuboid problem is open; E1 is unproved. The most important remaining arithmetic bottlenecks are (i) q_B/q_C residual-side orientation under the master-hit quartic and shared six-Gaussian gluing, (ii) q_A residual square parity beyond the known signed channel, (iii) the physical-atom to genus-five sum-form valuation map, and (iv) extension beyond the rank-two T branch. No local or matrix crosslink closes these global gaps.
