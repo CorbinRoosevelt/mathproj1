@@ -595,3 +595,10 @@ M-92 localizes 3/5 weighted-sum divisors to \(B\). M-75 gives a unique 5-atom; M
 ## M-103 E1 normalization signature refinement
 
 For 5 dividing a weighted sum, M-92/M-75 restrict the unique atom to \(e,q_B,v\), yielding E1 support \(000/111,010,000/111\), respectively. At 3, \(q_A,q_B,q_C\) are units, so the three E1 normalizers always have equal valuation.
+
+
+## M-104 information-content audit
+
+Coordinate-redundant family: M-20/M-94/M-99/M-100 (same \(K_3\) pairwise-product operator), M-97/M-101 (legacy and modular twist charts), and M-91 (fifth Kummer block is affine-dependent and adds no rank).
+
+Complementary arithmetic families: physical atom support (M-22/M-75), sparse sum-edge Kummer support (M-28/M-46), E1/Gaussian and Euclid-factor conditions (M-42–M-87), and weighted-sum prime support (M-90/M-92). Their conditional intersections are M-102/M-103. The unresolved edge is valuation/sign-level compatibility and global simultaneous realization.
