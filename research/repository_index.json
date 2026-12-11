@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "75ace4eea2d934e73933cdb51d67540f744ab206",
-  "count": 247,
+  "count": 249,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -307,6 +307,18 @@
       "path": "EXACT_TORSION_VALUATION_MAGNITUDES_2026-12-10.md",
       "blob_sha": "72ca71396cfbdda272028020e438a43c42d83d33",
       "size_bytes": 8136,
+      "category": "research_note"
+    },
+    {
+      "path": "exceptional_weighted_sum_inert_prime_audit.py",
+      "blob_sha": "78fd85ca9734fcac96a9a8d61c16204913738dc3",
+      "size_bytes": 1996,
+      "category": "computational_script"
+    },
+    {
+      "path": "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "e47edfb89e1720158ea85828ed32ab1fd7b73cdf",
+      "size_bytes": 7688,
       "category": "research_note"
     },
     {
