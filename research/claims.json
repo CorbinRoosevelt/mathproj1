@@ -1471,6 +1471,44 @@
           "The relation is proved only for the five distinguished points induced by a common genus-five point, not arbitrary independent points on the five elliptic curves."
         ]
       }
+    },
+    {
+      "id": "M-92",
+      "statement": "For the fifth elliptic quotient weighted sums K_UV^±=VE±UG, every odd prime p dividing either form satisfies p|B or p≡1,7 mod 8. Thus any p≡3,5 mod 8 in the weighted pair must divide the physical edge B; in particular, 5 in either weighted form is confined to the physical B-star atoms v,e,q_B. The exceptional factor V²−U² has only 1,7 mod 8 prime support, split/inert in Q(i) according as p≡1/7 mod 8.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd prime support of the M-90 weighted forms in the standard primitive Euclid/master setting; B-star localization conditional on a hypothetical primitive perfect cuboid and M-75's one-atom 5-support law.",
+      "evidence": "Exact M-90 product identity (VE+UG)(VE−UG)=(V²−U²)B² and Legendre-symbol argument from W²=U²+V²; bounded Euclid-parameter audit.",
+      "depends_on": [
+        "M-75",
+        "M-84",
+        "M-88",
+        "M-90",
+        "M-91"
+      ],
+      "source_files": [
+        "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+        "weighted_sum_exceptional_prime_split_audit.py",
+        "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not show that 5 divides either weighted form.",
+        "Does not determine valuations or Gaussian orientation bits of the weighted forms.",
+        "Does not identify the fifth-factor Kummer bit with the q_B composition selector.",
+        "Does not resolve the E1 residual square conditions or exclude a perfect cuboid."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_cross_coordinate_synthesis_external_priority_unchecked",
+        "prior_art": "The weighted-sum product identity and the primitive Euclid Pythagorean relation are recorded in M-90; the physical one-atom 5-support law and B-star genus-five interpretation are recorded in M-75 and M-88.",
+        "connection": "The Legendre-symbol support restriction transports the exceptional weighted-sum factor through the Gaussian split/inert partition and, for p=5, into the physical B-star gcd atoms.",
+        "confidence": "high",
+        "caveats": [
+          "This is a necessary support implication, not an occurrence theorem.",
+          "No exhaustive external priority search has been performed."
+        ]
+      }
     }
   ],
   "consolidation": {
