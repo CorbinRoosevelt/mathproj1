@@ -62,7 +62,7 @@ In particular, the two sign classes are disjoint:
 \boxed{\gcd(C_+,C_-)\mid2.}
 \tag{5}
 \]
-Thus the active odd prime support of \(q_A\) is contained in the odd prime support of \(C_+C_-\), with the sign read off by which factor contains the prime.
+Thus every odd (q_A)-prime covered by M-87 is contained in the odd prime support of (C_+C_-), with the sign read off by which factor contains the prime. No conclusion is asserted here for (q_A)-primes outside M-87's Kummer-(T) scope.
 
 **Proof.** Fix an M-87 prime \(p\). Equation (1) says that both ratios are \(p\)-adic units after cancellation and that their residues equal the same sign \(\tau_p\). In particular,
 \[
