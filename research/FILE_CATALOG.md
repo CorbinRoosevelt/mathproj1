@@ -2,6 +2,10 @@
 
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
+## Global prime-count constraint
+- `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-93: conditional four-prime lower bound for the odd squarefree area class, derived from the M-80 edge-prime theorem and composed with the M-83 matching-triangle star.
+- `four_odd_prime_global_bound_audit.py` — finite combinatorial audit of the incidence lower bound and its four-prime sharpness pattern; does not verify M-80.
+
 ## Theorem consolidation
 - NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md — primary-source prior-art and family-by-family novelty audit for M-75–M-81; records known ingredients, candidate new cross-coordinate connections, evidence limits, and follow-up comparisons.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
