@@ -1,3 +1,6 @@
+## K3 common-twist / cross-gcd determinant-bit scan
+- `../K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md` — compares early M-20/M-94/M-100 with M-126. The normalized determinant bit is a quadratic refinement that flips under H3's common kernel; H3 alone cannot recover it. Adding a common-sum normalizer resolves the abstract ambiguity, but no arithmetic identification with the legacy Gaussian total twist is proved. No new M-number.
+
 ## Balanced-prime eighteen-triangle scan — false positive
 - [Duplicate-detection audit](../BALANCED_EIGHTEEN_TRIANGLE_GAP_FALSE_POSITIVE_AUDIT_2026-12-11.md) — the apparent extension \(v_p(\Pi_{18})=7c+4\alpha\) at balanced ordinary-atom primes is already proved in §4 of the existing [81-entry/eighteen-network crosswalk](../CROSS_GCD_ENERGY_EIGHTEEN_NETWORK_SQUARECLASS_CROSSWALK_2026-12-11.md). The mathematical pattern is real; the claim that it was unaccounted for is false. No new theorem.
 
