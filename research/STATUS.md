@@ -1,3 +1,7 @@
+## M-174 parity redundancy audit — one bit, two channels
+
+The M-174 formulas are correct, but the two recovered endpoint parities are not independent. Since (B/e,C/e,G/e) is primitive, its even leg is divisible by 4; hence M-m is even and M≡m (mod 2). Therefore M-173 gives v₂(L₆/Π₁₈)≡m−1, while M-100 gives v₂(W_C)≡ε+m. Their sum is forced to ε+1 (mod 2). Either coordinate, with the known edge ordering, recovers the same common parity; the other is a consistency check. M-138's m=2 versus m≥3 residue distinction remains additional information. Full proof and literature boundary: [M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md](../M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md).
+
 ## Cross-theorem audit — eighteen-object product / area-to-hypotenuse ratio redundancy
 
 The apparent two squareclass invariants are identical:
