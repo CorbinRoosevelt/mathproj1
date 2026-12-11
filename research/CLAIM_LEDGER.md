@@ -1060,3 +1060,13 @@ For the M-123 face/body gcd matrix, define \(\Delta_X=\gcd(q_X,T)\), \(\Delta=\g
 **Status:** hand-proved, conditional only on a hypothetical primitive perfect cuboid with integral body diagonal. If a prime divides any pairwise gcd of the normalized face-diagonal quotients \(x_E,x_F,x_G\), then it divides two physical face diagonals but not the third. The face-diagonal identities force \((2/p)=(-2/p)=1\), hence \(p\equiv1\pmod8\). Therefore \(r_{EF},r_{EG},r_{FG}\equiv1\pmod8\). In particular, \(\epsilon_E=1\) forces \(x_E\equiv1\pmod8\), cyclically. For the M-132 singular core, at least two \(x\)-coordinates are 1 mod 8. This does not prove singularity impossible.
 
 Source: `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md`.
+
+### M-162 — quarter-character / matching-leg / nine-hypotenuse squareclass bridge
+
+**Status:** hand-proved exact cross-theorem identity for every hypothetical primitive positive perfect cuboid. Let P=uveq_Aq_Bq_C, N=sf(ABCD/2), Wcal=W_AW_BW_C, L6 be the six normalized matching-leg product, G3(H9) the three-fold gcd energy of the nine primitive hypotenuses, and H9prod their product. Then
+\[
+\left[\frac{Wcal\,L6}{G3(H9)\,H9prod}\right]=[N].
+\]
+The proof combines M-142 and M-161 to obtain [Pi_A L6/H9prod]=[NP], then uses M-160 to cancel P and Pi_A. This links the early quarter-character/K4 coordinate to the late matching-leg/nine-hypotenuse incidence coordinate. It is a derived necessary identity, not an independent obstruction or nonexistence result.
+
+Source: QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md.
