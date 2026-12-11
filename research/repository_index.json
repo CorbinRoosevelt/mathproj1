@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a4509947841a4f449fa571edcb8bacc4656acdcb",
-  "count": 530,
+  "snapshot_commit": "39922b3830c7407f4583801366755edefee12fc0",
+  "count": 531,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -79,6 +79,12 @@
       "path": "AMRAL_P2Q_SEVEN_ORBIT_CLOSURES_2026-12-09.md",
       "blob_sha": "9385d1d0a1cf06a4cf989b8f7ddbb400d52a8b93",
       "size_bytes": 13233,
+      "category": "research_note"
+    },
+    {
+      "path": "AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md",
+      "blob_sha": "4a500df8f99ad12bab94ec150418744417833454",
+      "size_bytes": 6030,
       "category": "research_note"
     },
     {
@@ -1097,8 +1103,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "e62b183336cd01da6e32706723f25309b076f3c0",
-      "size_bytes": 25662,
+      "blob_sha": "6f987276a4cd02462f9f08844402a567acde250c",
+      "size_bytes": 25968,
       "category": "documentation"
     },
     {
@@ -2549,8 +2555,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "0dba974bffc5d5fc77c2b6eabc07a16520124669",
-      "size_bytes": 123894,
+      "blob_sha": "a22d4ed3db8611689b9384f0ca0378e34ca9cac6",
+      "size_bytes": 124983,
       "category": "knowledge_base"
     },
     {
@@ -2561,20 +2567,20 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "bb60bd952d5d61d231e52eb264d90aa678a28341",
-      "size_bytes": 88117,
+      "blob_sha": "113651388fd3284d98000efa55ad238b34e28bc9",
+      "size_bytes": 88815,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "47dd5f1d9fad2b9e26a50ee45ac41feea99e3fe0",
-      "size_bytes": 88151,
+      "blob_sha": "7330b05d919523140c6adcfbe163c05281a0380a",
+      "size_bytes": 88482,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "5f3badc74e47a658c84947a008855c92ed3a79bf",
-      "size_bytes": 156072,
+      "blob_sha": "be05eb8dd31e940032d199c8c5ab4384ba591e0e",
+      "size_bytes": 156821,
       "category": "knowledge_base"
     },
     {
@@ -2585,7 +2591,7 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "594b6319d028b45a62eac9652752e31432538386",
+      "blob_sha": "fe49b1f2560796315727bf7b1a76c3f91bbf9866",
       "size_bytes": 105889,
       "category": "structured_data"
     },
