@@ -1,10 +1,14 @@
 # Research status — canonical snapshot
 
-**Snapshot branch:** `research/internet-update-2026-12-09`  
+**Snapshot branch:** `main`  
 **Indexed snapshot commit:** recorded in `research/repository_index.json` (the index excludes itself).
 **Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
+
+## Latest global constraint (2026-12-10)
+
+Added M-113, the five-prime star-concentration synthesis. Conditional on M-110 (hence on the external M-80 edge-prime theorem and Korec 1992, Theorem 5.1), at least one of the four valuation-leader factors \\(N_X\\) contains at least two distinct odd primes. The global star-divisor identities then identify that exact factor as \\(\\gcd(N_{\\rm odd},L_{XY},L_{XZ})=N_X\\) for every pair of distinct edges incident to \\(X\\), while it is coprime to all three normalized legs on the complementary triangle. This is a conditional pigeonhole corollary and cross-coordinate synthesis, not a nonexistence theorem or a claim of literature priority. See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
 
 ## M-theorem consolidation (2026-12-10)
 
