@@ -14,6 +14,45 @@
   ],
   "claims": [
     {
+      "id": "M-165",
+      "statement": "The pairwise-product F2 operator H3 in M-20/M-100 is the face restriction of the six-coordinate K4 facewise Kummer operator in M-29/M-78: H3 has rank 2 and diagonal kernel <111>, while the stacked K4 operator has rank 5 and kernel <111111>. This is a genuine operator-level pattern but does not identify the arithmetic squareclasses. The M-100 legacy twist inputs, M-78 second-K4 sum-form inputs, and M-77 physical atom parities are distinct coordinate systems; M-77's six-observation decoder is rank six and cannot recover the M-78 Kummer kernel. M-160's nontrivial atom product is not shown to equal that kernel.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact F2 operator comparison and negative logical conclusion about what follows from the existing coordinate maps. Does not assert an arithmetic map between the three squareclass systems, and proves no E1 or perfect-cuboid obstruction.",
+      "evidence": "M-100 identifies its normalized quarter-character triple with the M-20 H3 pairwise-product map. M-78/M-29 give the rank-five full Kummer map on six second-K4 sum forms with all-six kernel. Restricting the all-six vector to a triangular face gives the H3 all-three kernel. M-77's physical six-atom observation matrix has rank six. Since the inputs are defined in distinct coordinate systems and no homomorphism identifying them is supplied, equality of the abstract kernels does not imply equality of arithmetic squareclasses.",
+      "depends_on": [
+        "M-20",
+        "M-22",
+        "M-29",
+        "M-77",
+        "M-78",
+        "M-100",
+        "M-160"
+      ],
+      "source_files": [
+        "K3_K4_COMMON_TWIST_CROSSWALK_2026-12-11.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+        "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md"
+      ],
+      "gaps": [
+        "No explicit squareclass homomorphism has been proved from the six physical atom/legacy twist coordinates to the six second-K4 sum-form coordinates.",
+        "Targeted literature search only; no exhaustive MathSciNet/zbMATH or multilingual priority search.",
+        "No E1 proof or perfect-cuboid nonexistence conclusion."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_family_operator_crosswalk; arithmetic_identification_not_established",
+        "confidence": "moderate",
+        "prior_art": "The pairwise-product map and its diagonal kernel are elementary F2 linear algebra; genus-five Kummer and Gaussian-integer cuboid methods are established adjacent literature. The inspected Colman, Leech, and Peschmann sources do not state this specific comparison of the repository's M-100 and M-78 coordinate systems.",
+        "connection": "M-20/M-100 give the three-bit face operator; M-29/M-78 give the six-bit K4 operator; M-77 is a distinct injective decoder on physical atom parities; M-160 supplies a nontrivial atom squareclass without identifying it with the Kummer kernel.",
+        "limitations": [
+          "This is an exact repository-internal operator crosswalk and a false-positive audit, not a new Diophantine obstruction.",
+          "The literature search was targeted, not exhaustive."
+        ]
+      }
+    },
+    {
       "id": "M-164",
       "statement": "For an odd balanced master-tuple prime p|U2W1 with p∤U1V1V2, in any hypothetical primitive perfect cuboid the physical valuations satisfy v_p(A)=v_p(B)=u>0 and v_p(C)=v_p(D)=0, so p∤N_odd but p|v and p|x_E with v_p(x_E)=w. The six normalized matching-leg valuations are (0,0,0,0,0,2u), while exactly three of the nine primitive hypotenuses F_C,h_A,h_B are divisible by p, each to exponent w. Under the E1 square hypothesis p divides neither Brahmagupta root r_+,r_-, while M-156 assigns the full p^u to exactly one secondary Euclid factor r'−s' or r'+s'. The two simultaneous square conditions are locally soluble at p by M-154; no global exclusion or existence result follows.",
       "status": "hand_proof_in_scope",
