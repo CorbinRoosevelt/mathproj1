@@ -596,3 +596,18 @@ See:
 - [M-91 fifth-factor Kummer map](FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md)
 - [M-88 genus-five B-star](GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md)
 - [M-83 weighted star](WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md)
+
+
+## 12. Main-branch update: the legacy Gaussian twist is a physical matching class (M-95)
+
+The consolidated Python package's Gaussian parameter is \(s=(B+iC)/(D-A)\), with rational twist coordinate \(c_1=[s]\). The older docs/20 recorded only that its prime support is contained in the support of \(2\gcd(A,D)\gcd(B,C)\). The physical K4 model identifies \(e=\gcd(B,C)\) and \(q_A=\gcd(A,G)=\gcd(A,D)\). Using \(\gcd(D+A,D-A)=2q_A\), the coprime-square decomposition of \(D\pm A\), and the two Gaussian square orientations of the primitive triangle \((B/e,C/e,G/e)\), one obtains the exact formula
+\[
+c_1=
+\begin{cases}
+[2eq_A],&v_2(B)<v_2(C),\\
+[eq_A],&v_2(C)<v_2(B).
+\end{cases}
+\]
+So \(c_1\) is the physical opposite-edge class \(Z=[eq_A]\), with a 2-adic correction determined by which of \(B,C\) has smaller 2-adic valuation. This is a concrete bridge between the old \(Q(i)\)-twist project and the six-atom K4 framework. It does not yet identify \(c_2,c_3\), nor does it identify the old genus-17 Selmer descent with the newer genus-five Kummer system.
+
+See [M-95](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md), its [finite audit](legacy_gaussian_twist_atom_crosswalk_audit.py), and the source definitions in [cuboid/model.py](cuboid/model.py).
