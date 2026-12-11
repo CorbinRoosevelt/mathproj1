@@ -216,7 +216,7 @@ Primary references:
 
 ## 6. Evidence, limitations, and next target
 
-**Evidence:** the proof is a hand composition of the explicit primewise cases in the corrected support/master-tuple crosswalk. The companion script m146_signed_channel_square_transfer_audit.py passed 2,355 exact local exponent cases. The script is a regression of the transcribed cases; it is not an independent proof of the valuation table, not a cuboid search, and not a Lean build.
+**Evidence:** the proof is a hand composition of the explicit primewise cases in the corrected support/master-tuple crosswalk. The companion script m146_signed_channel_square_transfer_audit.py passed 2,385 exact local exponent cases. The script is a regression of the transcribed cases; it is not an independent proof of the valuation table, not a cuboid search, and not a Lean build.
 
 **Scope limitation:** this is a necessary theorem for the product-only branch under the stated crosswalk. The external Kantharr Lean project was source-inspected, not independently built here. The result does not by itself eliminate that branch or assert a global theorem outside the normal form.
 
