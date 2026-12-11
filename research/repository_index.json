@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0599c2d425c6ea9477d873fc0b1bc8c513596fc1",
-  "count": 492,
+  "snapshot_commit": "bf06a6c385218be7292decdf70cb3fb8e8ec2bbd",
+  "count": 493,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2063,8 +2063,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c3bb42bf9f4fd76606eaf87742e575d9c6cd85dd",
-      "size_bytes": 16871,
+      "blob_sha": "e118060ace3f1dfa0e51fb2799b6b1ad0e5055aa",
+      "size_bytes": 17184,
       "category": "documentation"
     },
     {
@@ -2129,14 +2129,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "1a0e30cf1ab604b4dfb29981a334ba0ede31f0cc",
-      "size_bytes": 92521,
+      "blob_sha": "7a00661a6656ecb1323ae3a34f8b676fc67d7593",
+      "size_bytes": 93419,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "92d341027e3c612c2150aca697e7e42a841f0862",
-      "size_bytes": 186133,
+      "blob_sha": "39d2c4146a72247742e62c1e60cd85cca3024eda",
+      "size_bytes": 187939,
       "category": "knowledge_base"
     },
     {
@@ -2147,14 +2147,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1d05e86ba83c3f9c1bc0409c85a56603c7bc49c7",
-      "size_bytes": 69733,
+      "blob_sha": "a82a46550c57efc472a38713fbbb4efe68f033ad",
+      "size_bytes": 70610,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "4b79cf24dda906fa702fce05288d27d3d73de919",
-      "size_bytes": 80367,
+      "blob_sha": "e69590114098438de1d5613767fb3a12b963a9b3",
+      "size_bytes": 80669,
       "category": "knowledge_base"
     },
     {
@@ -2165,8 +2165,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7573f3824416edd9f6e9d5669554a7ef2a04b060",
-      "size_bytes": 134626,
+      "blob_sha": "8b4a5cc36756e455e1a2e45eff4ad0ac58643b95",
+      "size_bytes": 135353,
       "category": "knowledge_base"
     },
     {
@@ -2845,6 +2845,12 @@
       "path": "TORSION_T_BRANCH_REAL_COMPONENT_SPECIALIZATION_OBSTRUCTION_2026-12-09.md",
       "blob_sha": "9eb65231db9723e7c5ed44ef02cbe1df4c4adaf9",
       "size_bytes": 8386,
+      "category": "research_note"
+    },
+    {
+      "path": "TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md",
+      "blob_sha": "b4e6ea4b36aa88cf0c55168fcaa03b7a274ee3e6",
+      "size_bytes": 10045,
       "category": "research_note"
     },
     {
