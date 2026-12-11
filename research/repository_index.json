@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "384c468f4b55937afc2e3d602f21f92e1f9f2568",
-  "count": 497,
+  "snapshot_commit": "869c4b77769080ed5986e901b21494d66f2734c0",
+  "count": 524,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1078,6 +1078,12 @@
       "category": "research_note"
     },
     {
+      "path": "E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md",
+      "blob_sha": "10d0624640256527e2ded779ce8bc94f06979307",
+      "size_bytes": 4569,
+      "category": "research_note"
+    },
+    {
       "path": "E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md",
       "blob_sha": "672c6c9089bdef412b1f19958dd0bb40639017c9",
       "size_bytes": 5639,
@@ -1094,6 +1100,12 @@
       "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
       "size_bytes": 8863,
       "category": "research_note"
+    },
+    {
+      "path": "e1_fixed_prime_screen.cpp",
+      "blob_sha": "4e8f2a0fee9e0f1ec2610d61c5dad368e0dc5c1b",
+      "size_bytes": 3974,
+      "category": "computational_script"
     },
     {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
@@ -1114,6 +1126,18 @@
       "category": "research_note"
     },
     {
+      "path": "e1_parameter_product_quadratic_residue_audit.py",
+      "blob_sha": "45d528286ae0760e1b5779938765beaf8cb63235",
+      "size_bytes": 4094,
+      "category": "computational_script"
+    },
+    {
+      "path": "E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md",
+      "blob_sha": "9d6bd9cd5bd179f19088ce2399a572dcbbcd7599",
+      "size_bytes": 9191,
+      "category": "research_note"
+    },
+    {
       "path": "E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md",
       "blob_sha": "f22fdccc9e0d6ac76fb0b2c3a2c5afa3515f165c",
       "size_bytes": 6044,
@@ -1123,6 +1147,18 @@
       "path": "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
       "blob_sha": "d56f1502606a3d8286a07c0db283c20b785b03b1",
       "size_bytes": 5809,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md",
+      "blob_sha": "f907e5db41fb0c16284b1b74faae98f10b61509e",
+      "size_bytes": 7996,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+      "blob_sha": "00fd4b8978072a10f44ce8dfb63910b9d4e1441e",
+      "size_bytes": 9936,
       "category": "research_note"
     },
     {
@@ -1238,6 +1274,12 @@
       "blob_sha": "e4db745dd4856cad85828a9f25e301a3e2642c97",
       "size_bytes": 1946,
       "category": "computational_script"
+    },
+    {
+      "path": "FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md",
+      "blob_sha": "16dbd9e69f44e23d0ae8e5de819ef8ff8cd0df58",
+      "size_bytes": 11750,
+      "category": "research_note"
     },
     {
       "path": "four_star_product_valuation_audit.py",
@@ -1690,10 +1732,34 @@
       "category": "research_note"
     },
     {
+      "path": "M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md",
+      "blob_sha": "f353dfa21bd45e1b736d7589a6ae1a680d311bd7",
+      "size_bytes": 6470,
+      "category": "research_note"
+    },
+    {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
       "blob_sha": "53846c1e8645d6eefe5b77d5eb174a1f940825b0",
       "size_bytes": 30279,
       "category": "research_note"
+    },
+    {
+      "path": "m146_signed_channel_square_transfer_audit.py",
+      "blob_sha": "34351a2d60774ad5bc7f48a24585f5254a5157c4",
+      "size_bytes": 2137,
+      "category": "computational_script"
+    },
+    {
+      "path": "m147_product_only_qA_root_allocation_audit.py",
+      "blob_sha": "afefb0f90d985d7c8a55882a61d0fc98de5e55d2",
+      "size_bytes": 2334,
+      "category": "computational_script"
+    },
+    {
+      "path": "m149_product_only_area_energy_audit.py",
+      "blob_sha": "af35ebe4f2f062ad68ea3bf42b82990f0e2f6592",
+      "size_bytes": 2510,
+      "category": "computational_script"
     },
     {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
@@ -1768,9 +1834,33 @@
       "category": "knowledge_base"
     },
     {
+      "path": "NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "bba48d3e59dcb4ac70991290da6e32b28ad2abae",
+      "size_bytes": 8952,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
       "blob_sha": "4abc5e216696b33e1d1d602f0b4bedbd7b533160",
       "size_bytes": 11112,
+      "category": "research_note"
+    },
+    {
+      "path": "nine_triangle_area_hypotenuse_cross_gcd_audit.py",
+      "blob_sha": "70b73e5844a88f3d92623cb4b0059a156049e9dd",
+      "size_bytes": 2394,
+      "category": "computational_script"
+    },
+    {
+      "path": "NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "20f5e2edc62b23d6713024552aacb764e955ca4e",
+      "size_bytes": 10658,
+      "category": "research_note"
+    },
+    {
+      "path": "NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md",
+      "blob_sha": "11192e0b2420c951520538358941521017fcf1c4",
+      "size_bytes": 6915,
       "category": "research_note"
     },
     {
@@ -1798,9 +1888,21 @@
       "category": "knowledge_base"
     },
     {
+      "path": "NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md",
+      "blob_sha": "0a2d581c9ea4707749644c47a7644bbb80cdcf6b",
+      "size_bytes": 11429,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md",
       "blob_sha": "c4f573d97d1a60cf122486974c70d71361cc521a",
       "size_bytes": 10987,
+      "category": "research_note"
+    },
+    {
+      "path": "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md",
+      "blob_sha": "0e020357dfff229eb6e64d7c7eed95579b578a86",
+      "size_bytes": 11391,
       "category": "research_note"
     },
     {
@@ -1912,6 +2014,12 @@
       "category": "research_note"
     },
     {
+      "path": "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+      "blob_sha": "ab453a76ea64ed311d041b7be66e5a772ab8495e",
+      "size_bytes": 8273,
+      "category": "research_note"
+    },
+    {
       "path": "PRODUCT_ONLY_H_S_SUPPORT_SPLIT_2026-12-09.md",
       "blob_sha": "d041b1fecadee7f7875088c14b3af577d8ded845",
       "size_bytes": 6914,
@@ -1928,6 +2036,24 @@
       "blob_sha": "bdcee221158ce2b5599e7fcdf78e4013da0fde7f",
       "size_bytes": 4454,
       "category": "computational_script"
+    },
+    {
+      "path": "PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "aa55d2c8af7462d1909a3271718cc6552097b42d",
+      "size_bytes": 13833,
+      "category": "research_note"
+    },
+    {
+      "path": "PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+      "blob_sha": "b957266b5d042f02baf00cfb49f30a7acb193239",
+      "size_bytes": 10413,
+      "category": "research_note"
+    },
+    {
+      "path": "PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md",
+      "blob_sha": "3045df6bfa3a1f7dbd180353ae72e80198391b7d",
+      "size_bytes": 9468,
+      "category": "research_note"
     },
     {
       "path": "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
@@ -2176,6 +2302,12 @@
       "category": "knowledge_base"
     },
     {
+      "path": "research/repository_index.json",
+      "blob_sha": "92bab1846c4a79f7ffbdc74dcc9cfc26b66a022c",
+      "size_bytes": 98901,
+      "category": "structured_data"
+    },
+    {
       "path": "research/sources.json",
       "blob_sha": "2cdcba66b57c70a4b0c1e064f0fba964384718a5",
       "size_bytes": 161785,
@@ -2186,6 +2318,12 @@
       "blob_sha": "8b4a5cc36756e455e1a2e45eff4ad0ac58643b95",
       "size_bytes": 135353,
       "category": "knowledge_base"
+    },
+    {
+      "path": "RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md",
+      "blob_sha": "f8bae976595f93287264cc939ccd3705ae1a22fc",
+      "size_bytes": 8763,
+      "category": "research_note"
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
@@ -2668,9 +2806,21 @@
       "category": "research_note"
     },
     {
+      "path": "SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md",
+      "blob_sha": "e6d5c8056f0e248231733d029f994a19abab778f",
+      "size_bytes": 5789,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_SPLIT_LINE_CURVES_K3_AUDIT_2026-12-09.md",
       "blob_sha": "fc65d3428a524229e5d5c996884b5ef3520cba7b",
       "size_bytes": 5490,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md",
+      "blob_sha": "cba8673b07228899658f35248e58b31f71c23013",
+      "size_bytes": 6014,
       "category": "research_note"
     },
     {
@@ -2731,6 +2881,12 @@
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
       "blob_sha": "c4e0575f6f7d1b3cf676af9cc74d6199acf11006",
       "size_bytes": 9463,
+      "category": "research_note"
+    },
+    {
+      "path": "THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md",
+      "blob_sha": "ca05a1df36f2a401719b365a6686c78a96ed639d",
+      "size_bytes": 6949,
       "category": "research_note"
     },
     {
@@ -2887,6 +3043,12 @@
       "path": "UNIFIED_PRIME_LOCAL_FINGERPRINT_2026-12-10.md",
       "blob_sha": "0a7de97f6ec650b6aa0e02ff6ebf7229d2482b27",
       "size_bytes": 10940,
+      "category": "research_note"
+    },
+    {
+      "path": "UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md",
+      "blob_sha": "326471657779903f32c340ef90a3ab0b4313364d",
+      "size_bytes": 9590,
       "category": "research_note"
     },
     {
