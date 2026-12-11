@@ -1,3 +1,13 @@
+## M-144 — row/column factorization of the nine-triangle area–hypotenuse gcd array
+
+**Statement.** For the nine primitive areas \(\mathcal A_9=(\mathcal F_{AB},\mathcal F_{AC},\mathcal F_{BC},\mathcal B_A,\mathcal B_B,\mathcal B_C,\mathcal M_A,\mathcal M_B,\mathcal M_C)\) and hypotenuses \(\mathcal H_9=(F_A,F_B,F_C,H_A,H_B,H_C,h_A,h_B,h_C)\), put \(\Omega_X=\gcd(q_X,X/q_X)\), \(\Delta_X=\gcd(q_X,T)\), and let \(r_{EF},r_{EG},r_{FG}\) be the pairwise-coprime gcds of \(x_E,x_F,x_G\). Then the nine row products \(\prod_{K\in\mathcal H_9}\gcd(U,K)\) and nine column products \(\prod_{U\in\mathcal A_9}\gcd(U,K)\) have the exact factorizations displayed in M-144, equations (1)–(2). In particular, multiplying either family recovers \(D^9\Omega^9\Delta^4Z^3R^4\).
+
+**Evidence/status.** Complete hand proof by prime valuations, using the exhaustive singleton-D, diagonal-atom, and matching-square-root support cases. The committed local audit was replayed exactly: 1,600 unequal diagonal profiles, 1,260 matching-support triples, and 40 singleton-D profiles passed for all nine row and nine column formulas. This is bounded algebraic regression, not a cuboid search or proof of realizability; no Lean or independent CAS proof is claimed.
+
+**Literature assessment.** Targeted web inspection of Dragan (2014), Plick (2017), and AMRAL's 2026 body-diagonal/common-hypotenuse work did not locate the individual incident-gcd row/column factorizations. Candidate-new cuboid-specific refinement relative to this inspected corpus only; no absolute priority claim or exhaustive MathSciNet/zbMATH, dissertation, or multilingual search.
+
+**Limits.** Structural necessary theorem only. It does not eliminate a support stratum, prove E1, force \(T\) square, or prove nonexistence. Full proof: [M-144](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md).
+
 ## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
 
 **Statement.** For the nine primitive face/body/matching triangle areas A_i and hypotenuses H_j of a hypothetical primitive positive perfect cuboid, define Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Then
