@@ -154,7 +154,11 @@ Finally, multiply (4) by the positive scale factor \(\Delta R^2\) in (1). Since 
 
 M-129 gives the same individual lower alternatives for each determinant cubic: zero, at least \(32J^2\), or at least \(768J^3+176J^2\). Multiplying those bounds independently would permit the formal lower product \(1024J^4\) when both triples have exactly one unit coordinate.
 
-That formal minimum cannot occur: equality in the individual \(32J^2\) bound forces the two nonunit coordinates in each triple to be \(1+4J\) and \(1+8J\). The two triples would then share nonunit residual coordinates, contradicting the cross-network coprimality (3). The four nonunit coordinates must instead occupy four distinct progression indices. The additional modulo-\(3\) obstruction when \(J\equiv2\pmod3\) excludes the four smallest indices altogether and raises the bound from \(6144J^4\) to \(7680J^4\).
+That formal minimum cannot occur: equality in the individual \(32J^2\) bound forces the two nonunit coordinates in each triple to be \(1+4J\) and \(1+8J\). The two triples would then share nonunit residual coordinates, contradicting the cross-network coprimality (3). The four nonunit coordinates occupy four distinct progression indices. The primitive-hypotenuse condition says that none of the six residual coordinates has a prime factor congruent to \(3\pmod4\), in particular none is divisible by \(3\). Thus the index \(n\) of a nonunit coordinate \(1+4Jn\) cannot satisfy \(1+4Jn\equiv0\pmod3\). This excludes \(n\equiv2\pmod3\) for \(J\equiv1\pmod3\), and \(n\equiv1\pmod3\) for \(J\equiv2\pmod3\). The four smallest permitted distinct indices are respectively
+\[
+\{1,2,3,4\},\qquad \{1,3,4,6\},\qquad \{2,3,5,6\}
+\]
+for \(J\equiv0,1,2\pmod3\). Their products are \(24,72,180\), giving the three constants in (4).
 
 Thus M-130 is not just the product of two separate determinant-gap statements: its improvement comes from the joint six-coordinate arithmetic, especially the coprimality between the face/body residual triple and the matching/face residual triple.
 
