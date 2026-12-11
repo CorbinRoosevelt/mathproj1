@@ -269,6 +269,40 @@ The column identities give the complementary allocation:
 
 In particular, the two orientations of a diagonal atom are separated within individual rows and columns, not just in the aggregate exponent \(9v_p(D)+9v_p(\Omega)+4v_p(\Delta)\). This is a refinement of M-143's 81-entry total, not a cuboid-existence contradiction.
 
+### Conditional E1 overlay from M-141
+
+Assume the E1 square split
+\[
+R_0/H_0=r_+^2,\qquad L_0/H_0=r_-^2,\qquad
+H_0=q_Bq_C,\qquad \gcd(r_+,r_-)=1.
+\]
+M-141 proves
+\[
+\gcd(q_B,r_+r_-)=\Delta_B,\qquad
+\gcd(q_C,r_+r_-)=\Delta_C,
+\]
+and therefore
+\[
+\gcd(H_0,r_+r_-)=\Delta_B\Delta_C.
+\]
+The M-144 row formulas now locate these E1 root-visible contents in individual area rows:
+\[
+\frac{\mathscr R(\mathcal F_{AB})}{(q_Aq_B)^3\Delta_A}
+=\Delta_B=\gcd(q_B,r_+r_-),
+\]
+\[
+\frac{\mathscr R(\mathcal F_{AC})}{(q_Aq_C)^3\Delta_A}
+=\Delta_C=\gcd(q_C,r_+r_-),
+\]
+and
+\[
+\frac{\mathscr R(\mathcal M_A)}
+{(q_AT)^3\Omega_B^3\Omega_C^3}
+=\Delta_B\Delta_C
+=\gcd(H_0,r_+r_-).
+\]
+Thus the q_B/q_C part of the E1 common content is visible separately in the two adjacent face-area rows and jointly in the A-matching-area row. This is a conditional compatibility corollary of M-141 and M-144, not an additional proof of E1; the q_A channel remains separate.
+
 ## 5. Literature boundary
 
 The search targeted the exact row and column products in (1)–(2), the nine primitive face/body/matching triangle areas, and their cross-gcd array. I did not locate these individual incident-gcd factorizations in the inspected literature.
