@@ -728,3 +728,8 @@ For Q=q_Aq_Bq_C and T=D/Q, let F_A=G/e, F_B=F/u, F_C=E/v and H_X=D/q_X. The exac
 (\gcd(F_X,H_Y))_{X,Y}=\begin{pmatrix}\gcd(q_A,T)&q_A&q_A\\q_B&\gcd(q_B,T)&q_B\\q_C&q_C&\gcd(q_C,T)\end{pmatrix}.
 \]
 The off-diagonal row-X entries are q_X; the diagonal entry measures the overlap of q_X with the residual triple-body content T. The product of all nine entries is Q^2 gcd(Q,T). Primewise, only the row of a diagonal-atom support XD can be nonunit; its off-diagonal valuation is min(v_p(X),v_p(D)), and its diagonal valuation is min(v_p(X),v_p(D)-v_p(X)) when D is valuation-leading, otherwise zero. Singleton-D primes give a unit matrix. Full proof: NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md.
+
+
+## M-124: matching/face hypotenuse gcd matrix
+
+Set x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A). Then h_A=x_Ex_F, h_B=x_Ex_G, h_C=x_Fx_G and F_A=q_Ax_G, F_B=q_Bx_F, F_C=q_Cx_E. The proof gives gcd(x_E,x_F,x_G)=1, so the three pairwise gcds r_EF,r_EG,r_FG are pairwise coprime. The matching/face matrix is [[r_EG r_FG,x_F,x_E],[x_G,r_EF r_FG,x_E],[x_G,x_F,r_EF r_EG]]. Its diagonal product and full entry product are squares. Together with M-123 and the all-unit matching/body block, this completes the three cross-network gcd blocks. Full proof: MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md.
