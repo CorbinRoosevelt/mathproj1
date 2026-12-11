@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cc3d3fe78952c10c04e214279458eef8117de4d8",
+  "snapshot_commit": "41c78c7e1e4cdf31ff1c3db1a9ce9293b4b2f09a",
   "count": 542,
   "entries": [
     {
@@ -3252,7 +3252,7 @@
     {
       "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
       "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
-      "size_bytes": 8216,
+      "size_bytes": 8241,
       "category": "research_note"
     }
   ],
