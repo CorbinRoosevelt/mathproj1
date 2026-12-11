@@ -1,5 +1,8 @@
 # M-144 — row/column factorization of the nine-triangle area–hypotenuse gcd array
 
+> **Correction notice (M-171, 2026-12-11).** The individual row/column formulas below omit balanced ordinary-edge primes shared by \((v,x_E)\), \((u,x_F)\), or \((e,x_G)\). At \(p\mid v,x_E\), with \(c=v_p(v)\), \(\alpha=v_p(x_E)\), the row exponents are \((0,3m,3m,3m,3m,3\alpha,0,0,3n)\), and the column exponents are \((0,0,4m+\alpha+n,0,0,0,4m+\alpha+n,4m+\alpha+n,0)\), where \(m=\min(c,\alpha)\), \(n=\min(2c,\alpha)\). The other two cases are cyclic. See [M-171](CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md) for the universal aggregate correction and proof.
+
+
 **Date:** 2026-12-11  
 **Claim:** M-144  
 **Status:** row/column identities with proof-audit pending (M-153) in the matching-square-root support case. Candidate-new refinement relative to the inspected literature; no absolute priority claim. It does not prove E1 or nonexistence.
