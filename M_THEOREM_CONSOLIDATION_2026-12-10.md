@@ -1,7 +1,7 @@
 # M-theorem consolidation: seven overarching theorem families
 
 **Date:** 2026-12-10  
-**Branch:** `research/internet-update-2026-12-09`  
+**Canonical snapshot:** `main` (all other branches read-only).  
 **Active M-claims:** 7 (M-75–M-81)  
 **Preservation:** all 54 original component claims and both intermediate family layers are archived.
 
@@ -293,3 +293,12 @@ If 5 divides a fifth-factor weighted sum, the unique atom lies in \(\{e,q_B,v\}\
 
 The exact statements, scope limits, and audits are in ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md, FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md, FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, and EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md. These do not establish nonexistence; M-108–M-110 remain conditional on external M-80.
 
+
+
+## M-114 component theorem crosslink
+
+M-114 compresses the six M-83 normalized-leg valuations into four incident-star products
+\[
+Q_X=\prod_{Y\ne X}L_{XY}.
+\]
+For each odd \(p\mid N_{\rm odd}\), their valuation profile is \((3r,r,r,r)\) for singleton support at leader \(X\), or \((3r-s,r+s,r-s,r-s)\) for atom support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the two support vertices; the levels recover the exact positive endpoint valuations. This is a four-coordinate injective decoder on the admissible local valuation states, not a new Kummer obstruction. See [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) and [its bounded audit](four_star_product_valuation_audit.py).
