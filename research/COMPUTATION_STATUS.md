@@ -134,3 +134,10 @@ Added nine_triangle_area_hypotenuse_cross_gcd_audit.py. The committed script sou
 ## M-144 local row/column valuation audit (2026-12-11)
 
 Added nine_triangle_cross_gcd_row_column_audit.py. The exact committed source (Git blob SHA 2bced6214885a532329195c2e1b0b4adeafa923d) was replayed and passed: 1,600 unequal diagonal-support profiles (edge and D valuations through 40), 1,260 matching-support profiles (x_E,x_F,x_G valuations through 20, at least one zero), and 40 singleton-D profiles. Every one of the nine row and nine column local sums agreed with its formula. This is bounded exact algebraic regression only; it is not a cuboid search, does not prove realizability of the valuation profiles, and does not replace the hand proof. No Lean formalization or independent CAS proof is claimed.
+
+
+## M-144 erratum and M-145 verification (2026-12-11)
+
+A fresh independent exact-integer replay of the matching-support valuation table checked all 1,260 triples (alpha,beta,gamma) in [0,20]^3 with at least one zero and at least one positive. All nine row sums and all nine column sums agree with the formulas in the committed audit script. This confirmed that the script's h_C column formula is h_C*r_EF*r_EG; the theorem prose had a transcription typo h_C*r_EF*r_FG, now corrected. The explicit profile (0,1,1) detects the typo: the correct h_C column valuation is 2, while the misprinted formula gives 3.
+
+M-145 is a hand proof obtained by substituting M-141's E1-root allocation into M-144's row/column identities. No separate numerical or formal verification is claimed.
