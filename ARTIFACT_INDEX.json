@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "384c468f4b55937afc2e3d602f21f92e1f9f2568",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 245,
+  "count": 247,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1559,6 +1559,13 @@
       "blob_sha": "22b23a2ad3d7d8336254966b65a736c779ab3fc1",
       "size_bytes": 7976,
       "kind": "research_note"
+    },
+    {
+      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
+      "kind": "research_note",
+      "description": "M-164 balanced ordinary-edge prime visibility signature across the N_odd star, matching legs, nine hypotenuses, E1 roots, and secondary Euclid factors."
     }
   ]
 }
