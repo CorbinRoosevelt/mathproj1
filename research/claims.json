@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -2234,6 +2234,42 @@
           "Elementary consequence of the six-atom normalizer formulas once those are established.",
           "Bounded literature search only; absolute priority is not claimed.",
           "No global nonexistence consequence yet."
+        ]
+      }
+    },
+    {
+      "id": "M-121",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, the product of the nine primitive hypotenuses from the three face, three body-diagonal, and three matching-derived Pythagorean triangles is exactly (D Z)^3, where Z=x_E x_F x_G is the M-116 matching square root and gcd(D,Z)=1. For every odd p|D, the matching block is p-unit. On singleton-D support, the three body hypotenuses each have p-valuation d and the face block is p-unit. On diagonal support XD, the unique associated face hypotenuse has valuation min(x,d), the X-body hypotenuse has valuation max(d-x,0), and the other two body hypotenuses each have valuation d. Thus the face and X-body contributions sum to d, the total valuation across all nine is 3d, and p divides exactly three or four of the nine primitive hypotenuses.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; primewise diagonal statement for every odd p|D, without Kummer-rank or E1 hypotheses.",
+      "evidence": "Complete hand proof: compose M-116's exact pairwise matching-hypotenuse factorization with the three face hypotenuse factors and M-117's body-hypotenuse gcd lattice. The local diagonal profile follows from the six-atom support theorem, strict endpoint valuation inequality, and v_p(G_X)=min(v_p(X),v_p(D)).",
+      "depends_on": [
+        "M-116",
+        "M-117",
+        "M-119"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+        "THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md",
+        "FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md",
+        "SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "This is a necessary arithmetic identity and prime-allocation theorem, not a contradiction or nonexistence proof.",
+        "It does not prove T is square or E1.",
+        "The novelty claim concerns the exact nine-triangle synthesis and local face/body compensation law; the underlying triangle identities and Gaussian/valuation tools are prior art.",
+        "Literature review is targeted, not an exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_cross_network_synthesis_relative_to_inspected_corpus",
+        "prior_art": "Korec (1992) treats the three body triangles sharing D and their prime restrictions; Colman (1992) treats Gaussian-integer cuboid parametrizations; standard references give the seven cuboid lengths. No exact nine-normalized-hypotenuse cube identity or diagonal-prime face/body compensation law was located in the inspected sources.",
+        "connection": "The three face primitive hypotenuses contribute QZ, the three matching-derived hypotenuses contribute Z^2, and the three body hypotenuses contribute D^3/Q. Their product is (DZ)^3. The diagonal support theorem refines this global cube law to a local 3-or-4 occupancy and complementary valuation profile.",
+        "confidence": "moderate",
+        "caveats": [
+          "The theorem is a synthesis of M-116/M-117 and the six-atom support theorem, not an independent Diophantine obstruction.",
+          "Targeted literature search only; no absolute priority claim.",
+          "No perfect-cuboid nonexistence consequence."
         ]
       }
     }
