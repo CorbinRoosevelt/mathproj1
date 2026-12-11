@@ -1,11 +1,7 @@
 ## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
 
 **Statement.** For the nine primitive face/body/matching triangle areas A_i and hypotenuses H_j of a hypothetical primitive positive perfect cuboid, define Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Then
-[
-prod_{i,j=1}^9gcd(A_i,H_j)=D^9Omega^9Delta^4Z^3R^4,
-qquad
-gcd(Omega,Delta)=gcd(OmegaDelta,ZR)=1.
-]
+Product_{i,j=1..9} gcd(A_i,H_j) = D^9 * Omega^9 * Delta^4 * Z^3 * R^4; gcd(Omega,Delta)=1 and gcd(Omega*Delta,Z*R)=1.
 
 **Evidence/status.** Complete hand proof by prime valuations. On singleton-D support the exponent is 9v_p(D). On diagonal support XD, with a=v_p(X), d=v_p(D), the exponent is 9d+9min(d,a-d) if a>d, and 9d+4min(a,d-a) if d>a. On Z-support, with alpha,beta,gamma the valuations of x_E,x_F,x_G and at least one zero, it is 3v_p(Z)+4v_p(R). The companion audit's local formulas were independently reproduced in-session: 1,600 unequal diagonal pairs, 1,260 matching-support triples, and 40 singleton-D profiles passed. This is a bounded algebraic regression, not a cuboid search or formal proof.
 
