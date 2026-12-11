@@ -1,3 +1,12 @@
+## M-141 — E1 square-root allocation of face/body overlap and Smith resonance
+
+For a hypothetical primitive perfect cuboid, write \(R/H=r_+^2\), \(L/H=r_-^2\), \(H=q_Bq_C\), with \(\gcd(r_+,r_-)=1\), and \(\Delta_X=\gcd(q_X,T)\), \(T=D/(q_Aq_Bq_C)\). Then
+\[
+\gcd(q_B,r_+r_-)=\Delta_B,\qquad
+\gcd(q_C,r_+r_-)=\Delta_C,
+\]
+so the q_B/q_C part \(\Delta_B\Delta_C\) of the nine-hypotenuse diagonal overlap is split coprimely between the two E1 square roots. For the M-128 resonance divisor \(J\), every \(p\mid J\) on \(q_X\) has \(v_p(D)\ge2v_p(q_X)\); hence the full \(p\)-power of \(q_X\) lies in exactly one of \(r_+,r_-\), with the side selected by the M-54 local orientation. Exact hand proof; targeted primary-source inspection of Peschmann Lemma 4.13/Conjecture E1 and Cipollini's \(f_1=RL\) factorization did not locate this atomwise square-root/Smith allocation. Candidate-new synthesis only. It does not prove E1 or nonexistence. Full proof: [M-141](../E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## M-140 — complete higher gcd-energy spectrum of the nine primitive hypotenuses
 
 For the nine indexed primitive face/body/matching hypotenuses, let \(\mathfrak G_k\) be the product of the gcds over all \(k\)-subsets of positions, \(R=\gcd(h_A,h_B,h_C)\), and \(\Delta=\gcd(Q,T)\). The exact spectrum is
