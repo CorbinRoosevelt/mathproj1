@@ -585,3 +585,8 @@ s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi,\qquad
 (d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y).
 \]
 This composes the legacy Gaussian parameter with the source-inspected modular \(X(8)\) twists and M-97's physical opposite-edge dictionary. The base squareclasses coincide; the covering curves and Selmer groups remain unidentified.
+
+
+## M-102 exceptional-prime support in the modular chart
+
+M-92 localizes 3/5 weighted-sum divisors to \(B\). M-75 gives a unique 5-atom; M-101 translates the three matching windows into \(d_1,d_2,d_3\); M-100 sends a single twist support to the two \(W\)-products containing it. At 3, q-atoms are units and pairwise coprimality leaves only \(d_1/e,d_3/v\) as possible overlaps.
