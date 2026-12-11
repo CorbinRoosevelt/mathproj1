@@ -479,3 +479,8 @@ With \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), the legacy \(Q(i)\)-twist classes
 \epsilon=1\iff v_2(B)<v_2(C).
 \]
 M-95 proves \(c_1\). For \(c_2,c_3\), the identities \(s^2+1=2(E^2+AD-iBC)/(B-iC)^2\) and \(s^2-1=2(F^2+AD+iBC)/(B-iC)^2\), together with the primitive Gaussian norm-square and atom-valuation arguments, give \(c_2=Y\), \(c_3=X\). The full derivation and symbolic polynomial audit are in [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md). This identifies squareclass input coordinates only; it does not identify the legacy and modern covering curves or Selmer conditions.
+
+
+## M-98 — the B-star is a transversal of the three legacy twist matchings
+
+M-97 gives twist support windows \(\{e,q_A\}\), \(\{v,q_C\}\), and \(\{u,q_B\}\). M-92 confines any 3/5 divisor of the fifth-factor weighted sums to the B-star \(\{v,e,q_B\}\). The three intersections are respectively \(\{e\},\{v\},\{q_B\}\): one selected atom from each opposite-edge matching. M-75 supplies the unique-5-atom table and the 3-adic q-atom exclusion. This is a support transversal, not a valuation equality; see [M-98](../LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md).
