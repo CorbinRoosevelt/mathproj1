@@ -6,6 +6,11 @@
 
 This is a literature map, not a claim that every listed source is correct or that every lead has been fully read. The global rational/integer perfect-cuboid problem remains open. A finite search, a fixed-parameter theorem, a theorem over a number field other than Q, or a theorem for a semi-perfect variant must not be described as a solution of the unrestricted problem.
 
+
+
+## Targeted prior-art audit: global star-divisor condition
+See `LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md`. Roberts (2010) and Plick (2017) have been read in full and establish modular divisibility restrictions (including the 7/19 edge and 5-adic 25/product-budget results). These are important prior art for prime-forcing on standard cuboid segments, but no exact four-factor K4 leader partition or six normalized-leg endpoint-product identity was located in those papers. This is a bounded search result, not a novelty certificate. Source records: `SRC-ROBERTS`, `SRC-PLICK`.
+
 ## 1. Core direct literature
 
 ### 1.1 Classical parameterizations and arithmetic restrictions
