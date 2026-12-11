@@ -107,11 +107,11 @@ Dividing the two identities proves (2). Since odd powers preserve squareclasses 
 \]
 This proves (3). QED.
 
-### 4.1 Reduction of the residual class to the atom-free edge quotient
+### 4.1 Reduction of the residual class after removing the ordinary edge gcds
 
 The expression in (3) admits a further cancellation which is important for the forced-squareclass question. Write
 \[
-A=uv,a,\qquad B=ve,b,\qquad C=ue,c,
+A=uv a,\qquad B=ve b,\qquad C=ue c,
 \]
 where \(a=A/(uv), b=B/(ve), c=C/(ue)\) are positive integers, and retain M-139's \(EFG=PZ\). Then
 \[
