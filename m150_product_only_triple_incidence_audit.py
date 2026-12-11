@@ -59,11 +59,17 @@ def main(bound=80):
     edge_cases = diagonal_cases = 0
     for alpha, beta in product(range(1, bound + 1), repeat=2):
         c = min(alpha, beta)
-        for rho in range(bound + 1):
+        if alpha != beta:
             for k in range(c + 1):
-                check_x_edge(alpha, beta, rho, k)
-                check_y_edge(alpha, beta, rho, k)
+                check_x_edge(alpha, beta, 0, k)
+                check_y_edge(alpha, beta, 0, k)
                 edge_cases += 2
+        else:
+            for rho in range(bound + 1):
+                for k in range(c + 1):
+                    check_x_edge(alpha, beta, rho, k)
+                    check_y_edge(alpha, beta, rho, k)
+                    edge_cases += 2
     for a, d in product(range(1, bound + 1), repeat=2):
         if a == d:
             continue
