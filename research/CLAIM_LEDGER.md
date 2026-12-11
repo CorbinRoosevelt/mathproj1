@@ -4,7 +4,7 @@
 
 **Proof/evidence.** Hensel's lemma at 1 proves local solubility; factorization of the three differences of squares proves the exact root congruences. Hand proof; no computation or formalization claimed.
 
-**Literature assessment.** Peschmann arXiv:2604.09328 gives the simultaneous-square reduction and Gaussian norm framework; arXiv:2605.00573 Proposition 1 gives the p-adic valuation dichotomy for f₁. Neither inspected source states this balanced-physical-atom compatibility lemma or excludes the overlap. Candidate-new cuboid-specific synthesis only; the Hensel argument is standard.
+**Literature assessment.** Peschmann arXiv:2604.09328 gives the simultaneous-square reduction and Gaussian norm framework; arXiv:2605.00573 Proposition 4.10 gives the p-adic valuation dichotomy for f₁. Neither inspected source states this balanced-physical-atom compatibility lemma or excludes the overlap. Candidate-new cuboid-specific synthesis only; the Hensel argument is standard.
 
 **Limit.** Answers M-153 negatively at the single-prime local level: the two square conditions do not exclude the balanced prime. It does not prove a global perfect cuboid, eliminate balanced primes globally, establish E1, or repair M-143/M-144. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
 
