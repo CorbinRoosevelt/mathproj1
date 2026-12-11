@@ -1,5 +1,9 @@
 ## Nine-area higher gcd-energy spectrum
 
+- [Complete local-profile spectrum](../NINE_TRIANGLE_AREA_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact all-k subset-gcd energies for the nine primitive areas, with exhaustive two-adic, singleton-edge, singleton-D, unequal/balanced ordinary-edge, matching-square-root, and diagonal-atom profiles. Includes M-171 balanced overlaps. Full spectrum exists from local data; compression to common content \(\Gamma\) alone is false. No E1/nonexistence consequence; candidate novelty only.
+
+## Nine-area higher gcd-energy spectrum
+
 - [Complete local-profile spectrum](../NINE_TRIANGLE_AREA_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact all-k subset-gcd energies for the nine primitive areas, with exhaustive local profiles for singleton-edge, singleton-D, unequal/balanced ordinary-edge, and diagonal-atom support. Includes M-171 balanced overlaps. Full spectrum exists from local data; compression to common content \(\Gamma\) alone is false. No E1/nonexistence consequence; candidate novelty only.
 
 ## Nine-area higher gcd-energy duality — false-positive audit
