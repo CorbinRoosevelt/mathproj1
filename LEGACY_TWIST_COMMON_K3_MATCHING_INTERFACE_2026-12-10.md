@@ -40,9 +40,12 @@ Thus
 \boxed{\xi=(c_3,c_2,2^\epsilon c_1).}
 \tag{1}
 \]
-At an odd prime, the factor \(2^\epsilon\) is a unit and the parity vector is simply the coordinate permutation \((c_3,c_2,c_1)\). At \(p=2\), the third matching coordinate has the explicit correction \(\epsilon\).
+There are two different local statements to keep separate:
 
-In \(\mathbb F_2\) parity coordinates, let
+- For the **valuation-parity vector** \((v_p(\cdot)\bmod2)\), the factor \(2^\epsilon\) contributes nothing at every odd prime because \(v_p(2)=0\). Thus the odd-prime valuation-parity coordinates are just the permutation \((c_3,c_2,c_1)\).
+- For the **full local squareclass in \(\mathbb Q_p^\*/\mathbb Q_p^{\*2}\)**, \(2^\epsilon\) must not be discarded at odd \(p\): it is a unit, but it can be a nonsquare unit (for example when \(p\equiv3,5\pmod8\)). Globally, \([2]\) is nontrivial as well. At \(p=2\), the factor changes the valuation parity by \(\epsilon\).
+
+In global squareclass notation, let
 \[
 P=
 \begin{pmatrix}
@@ -51,11 +54,11 @@ P=
 1&0&0
 \end{pmatrix}.
 \]
-Then (1) is
+Then (1) is exactly
 \[
-\xi=P(c_1,c_2,c_3)^T+\epsilon(0,0,1)^T
+\xi=P(c_1,c_2,c_3)^T+\epsilon[2](0,0,1)^T,
 \]
-at \(p=2\), and \(\xi=P(c_1,c_2,c_3)^T\) at odd primes.
+where the entries are elements of \(\mathbb Q^\*/\mathbb Q^{\*2}\). After taking \(p\)-adic valuation parity, the offset vanishes for odd \(p\) and remains \(\epsilon\) at \(p=2\).
 
 ## 3. The three-way structural connection
 
