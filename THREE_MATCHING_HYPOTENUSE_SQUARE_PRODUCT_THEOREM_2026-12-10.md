@@ -116,7 +116,7 @@ The equality is an integer identity under the cuboid hypotheses, not an extra E1
 
 ## 4. What the theorem does and does not say
 
-- It is stronger than merely noting \(K_AK_BK_C\) is a square: it identifies the *actual integer square root* of the product of the three primitive hypotenuses.
+- It is stronger than merely noting \(K_AK_BK_C\) is a square: it gives a pairwise-product factorization of each primitive hypotenuse and identifies the *actual integer square root* of their product.
 - It gives a primewise parity law coupling all three matching triangles. The law is not visible from any one triangle in isolation.
 - It does not imply that each \(h_i\) is a square, that two \(h_i\)'s are equal, or that the three hypotenuses are pairwise coprime.
 - It does not improve the known lower bound on the number of prime divisors of the space diagonal, and it does not prove E1 or perfect-cuboid nonexistence.
