@@ -14,6 +14,45 @@
   ],
   "claims": [
     {
+      "id": "M-169",
+      "statement": "The exact threefold valuation law for the nine primitive hypotenuses is not the weighted valuation sum of the M-83 physical K4 star. M-83 has support weight three, but on a two-endpoint atom its weighted profile is (r+s, |r-s|, |r-s|), whose sum is strictly less than three times its maximum. M-139's separate law follows on the Z-side because each x-coordinate valuation occurs in one face and two matching hypotenuses, and on the D-side from the exact profile (x,d-x,d,d) or (d,d,d). The nine-area analogue fails on a D-leading diagonal atom with exact defect 2v_p(X), as in M-158. This identifies the common physical support input but distinguishes the three valuation mechanisms.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact crosswalk among M-83/M-92 weighted matching-leg profiles, M-139/M-140 nine-hypotenuse valuation conservation, and M-158's area counter-profile. No new cuboid obstruction, E1 proof, or existence result.",
+      "evidence": "Substitute the M-83 weighted profiles: singleton (r,r,r), atom (r+s,|r-s|,|r-s|). For M-139, the Z-side profile counts each of alpha,beta,gamma three times; the D-side profiles are (d,d,d) or (x,d-x,d,d), each summing to 3d with maximum d. M-158's D-leading area profile sums to a+3d with maximum a+d, defect 2a. These are exact hand deductions from the cited component theorems.",
+      "depends_on": [
+        "M-75",
+        "M-83",
+        "M-92",
+        "M-139",
+        "M-140",
+        "M-142",
+        "M-158",
+        "M-159"
+      ],
+      "source_files": [
+        "THREEFOLD_HYPOTENUSE_LAW_VERSUS_WEIGHTED_STAR_CROSSWALK_2026-12-11.md",
+        "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md",
+        "NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md"
+      ],
+      "gaps": [
+        "No global realization or exclusion of any particular support stratum is proved here.",
+        "The literature search is targeted, not exhaustive; no absolute priority claim.",
+        "The threefold hypotenuse law is not shown to force E1 or perfect-cuboid nonexistence."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_explanatory_crosswalk_relative_to_inspected_sources",
+        "confidence": "moderate",
+        "prior_art": "Korec (1992), Roberts (2010), Plick (2017), and Colman (1992) provide body-diagonal prime restrictions, segment congruences, and Gaussian parametrization background. The inspected works do not state the nine-hypotenuse cube-LCM identity or its distinction from the M-83 weighted-star sum.",
+        "connection": "M-83 is the physical support/leader decoder; M-92 packages the weighted-star leg product parity; M-139/M-140 give the nine-hypotenuse valuation and gcd-energy laws; M-158 supplies the area-side negative control; M-159 gives the separate combined squareclass identity.",
+        "limitations": [
+          "Targeted searches and inspected sources only.",
+          "No exhaustive MathSciNet/zbMATH or multilingual priority search."
+        ]
+      }
+    },
+    {
       "id": "M-168",
       "statement": "The symmetric permutation of the three genus-five parameters U,V,W agrees, on the three B-star triangle labels, with the S3 point stabilizer of a1^2 in the S4 quotient of the geometric automorphism group of the cuboid surface. Under B=a1, A=a2, C=a3, F=b1, G=b2, E=b3, D=c, the three B-star triangles are exactly the three rank-three Pythagorean quadrics incident to a1^2. The S3 permutes the star edges and complementary triangle edges in both the physical K4 and the genus-five sum K4; the rank-five four-quotient Kummer map is equivariant and its all-six kernel is the invariant diagonal line. This is an incidence/group-action crosswalk only, not an identification of varieties, Jacobians, or atom/sum squareclasses.",
       "status": "hand_proof_in_scope",
