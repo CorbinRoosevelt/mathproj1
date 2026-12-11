@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "15d5caf0f332b4bf55eae3f8f2c40261d1c0720e",
+  "snapshot_commit": "c65f25a889fedadda57b618c9e2d34277c7fd7a2",
   "count": 441,
   "entries": [
     {
@@ -389,7 +389,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "97e015ec74a389fe5daeea52a547ee37c182e9c2",
+      "blob_sha": "0f973515f0cdd2d1ab6b0a8ff85c7ba8343d5c52",
       "size_bytes": 45144,
       "category": "structured_data"
     },
@@ -1463,8 +1463,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "daf785d4a90700bb46c6718ee1928f521952dc18",
-      "size_bytes": 20529,
+      "blob_sha": "1ea64e3298c7b0fc8507e21507b8893f366acb11",
+      "size_bytes": 23525,
       "category": "research_note"
     },
     {
@@ -1865,8 +1865,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d4b9d14d8d5a51e4caa6f368e3c268e137e82e1e",
-      "size_bytes": 95259,
+      "blob_sha": "fbfc318427f816898928316e8b511ea4d7202545",
+      "size_bytes": 95895,
       "category": "research_note"
     },
     {
