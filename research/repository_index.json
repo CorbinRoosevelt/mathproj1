@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3d4df9a808392dee8665324ebdf3f6af294e19f6",
+  "snapshot_commit": "2a44dc425929b26594e83f97f2b3ee581256d868",
   "count": 451,
   "entries": [
     {
@@ -389,8 +389,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "9dce140021ff94683efb5bc6d6d9e8fac8f412b5",
-      "size_bytes": 48115,
+      "blob_sha": "6658015288cf1767ce146ad89d4a5a091762cba6",
+      "size_bytes": 48492,
       "category": "structured_data"
     },
     {
@@ -1841,8 +1841,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "782441a350fccf0293e0fdeea34e0d0758f6138a",
-      "size_bytes": 5440,
+      "blob_sha": "8daf6e5162ac18639c364bc70048e1577b757a0b",
+      "size_bytes": 6180,
       "category": "research_note"
     },
     {
@@ -1889,14 +1889,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c07dc4a27d5081499e312396a4a2b6a0eb58cf44",
-      "size_bytes": 66818,
+      "blob_sha": "9ac4774d129f1daf63139a618be1e8a0c3d24ed7",
+      "size_bytes": 68729,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "5ac7c1da417bfa5002f7bbf50549518290e9a86c",
-      "size_bytes": 129553,
+      "blob_sha": "8f04fcdd861ec82458ec992750a75992577264bf",
+      "size_bytes": 134356,
       "category": "structured_data"
     },
     {
@@ -1913,8 +1913,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "addb4101b18f71321024fce00f77cf3346331aa6",
-      "size_bytes": 66617,
+      "blob_sha": "1fc8b56699261a145f6885aa9063d32937921589",
+      "size_bytes": 67341,
       "category": "research_note"
     },
     {
@@ -1925,8 +1925,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d47df11ffc4128768e2c3b7f57a9d2d7b721a257",
-      "size_bytes": 100453,
+      "blob_sha": "8e9b39b9c2c8886b7d41ff59ed671e6d30d6b994",
+      "size_bytes": 101888,
       "category": "research_note"
     },
     {
