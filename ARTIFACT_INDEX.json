@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ec3a198ed62146bdf0246a1447c175259d0d7cb8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 249,
+  "count": 250,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1580,6 +1580,13 @@
       "size_bytes": 8241,
       "kind": "research_note",
       "description": "M-168: incidence-level identification of the genus-five U,V,W S3 with the point-stabilizer S3 in the cuboid-surface S4; B-star and sum-K4 equivariance, with arithmetic non-identification caveat."
+    },
+    {
+      "path": "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md",
+      "blob_sha": "69db6f793076b7cbd4ae9be0d43a864648153ac4",
+      "size_bytes": 8037,
+      "kind": "research_note",
+      "description": "M-174: exact two-adic recovery of the smaller/larger even-edge valuation parities from M-100's individual quarter-character and M-173's eighteen-network quotient; distinguishes this from a false inference using only the total quarter-character product."
     }
   ]
 }
