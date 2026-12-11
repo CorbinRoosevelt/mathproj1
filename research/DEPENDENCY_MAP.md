@@ -1,3 +1,11 @@
+## M-140: complete higher gcd-energy spectrum of the nine primitive hypotenuses
+
+M-121/M-139 give the D- and Z-prime support profiles on the nine hypotenuses; M-123 identifies the diagonal face/body overlap as \(\Delta=\gcd(Q,T)\); M-124 gives \(\gcd(x_E,x_F,x_G)=1\) and \(R=\gcd(h_A,h_B,h_C)\); M-125 is the k=2 member. For p|D, the positive valuation profile is (d,d,d) or (x,d-x,d,d), with the latter's minimum c=v_p(Delta). Its k-subset minimum sums for k=1,...,4 are 3d, 3d+c, d+2c, c. For p|Z, the profile is (z,z,z) or (a,a,b,b,a+b), with a=v_p(R), z=a+b; the k-subset minimum sums are 3z, 3z+4a, z+8a, 5a, a for k=1,...,5. All k>=6 contributions vanish. Multiplying primewise yields
+\[
+(\mathfrak G_1,\ldots,\mathfrak G_9)=((DZ)^3,(DZ)^3R^4\Delta,DZ R^8\Delta^2,R^5\Delta,R,1,1,1,1).
+\]
+Thus the three-fold energy is DZ times a square, the four-fold energy is R Delta times a fourth power, and every six hypotenuses have gcd 1. Full proof: NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md.
+
 ## M-139: nine-triangle valuation trichotomy and cube-LCM law
 
 M-121 supplies the nine-hypotenuse product and the complete D-prime valuation allocation. M-124 supplies (gcd(x_E,x_F,x_G)=1), the face hypotenuses (q_Ax_G,q_Bx_F,q_Cx_E), and the matching hypotenuses (x_Ex_F,x_Ex_G,x_Fx_G). For a prime p|Z, its valuations ((alpha,eta,gamma)) on the x-coordinates have at least one zero. The face block has valuations ((gamma,eta,alpha)), the matching block ((alpha+eta,alpha+gamma,eta+gamma)), and the body block is p-unit. Exactly one positive coordinate gives three entries of exponent z; exactly two gives five entries with exponent vector ((alpha,eta,alpha+eta,alpha,eta)) up to permutation. In both cases the total is 3z and the maximum is z. Combining this Z-side classification with M-121's D-side law gives universal occupancy 3/4/5 and (sum v_p(K)=3max v_p(K)). Hence lcm of all nine hypotenuses is DZ and their product is its cube. Full proof: NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md.
