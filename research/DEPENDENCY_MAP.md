@@ -679,13 +679,4 @@ This makes the E1 common-content atoms the exact, full prime-power intersection 
 
 ## M-116: matching-hypotenuse square product
 
-Compose the three exact matching-triangle normalizers with the six pairwise-coprime physical gcd atoms:
-\[
-K_AK_BK_C=(uveq_Aq_Bq_C)^2.
-\]
-The same atom incidences give \(vq_C\mid E\), \(uq_B\mid F\), and \(eq_A\mid G\), so the three primitive matching hypotenuses satisfy
-\[
-\left(\frac{EF}{K_A}\right)\left(\frac{EG}{K_B}\right)\left(\frac{FG}{K_C}\right)
-=\left(\frac{EFG}{uveq_Aq_Bq_C}\right)^2.
-\]
-This is an exact integer square-product theorem, with primewise even total valuation across the three matching hypotenuses. It connects the physical six-atom layer to the matching-triangle layer and includes the E1 common content \(H=q_Bq_C\) in \(K_A\). It has no outgoing contradiction edge yet. Full proof: THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
+Compose the three exact matching-triangle normalizers with the six pairwise-coprime physical gcd atoms. The incidences give the positive integers \(x_E=E/(vq_C)\), \(x_F=F/(uq_B)\), \(x_G=G/(eq_A)\), and the three primitive matching hypotenuses factor as \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\). Hence their product is \((x_Ex_Fx_G)^2\). This is an exact pairwise-factorization law and primewise even-total-valuation constraint, with no outgoing contradiction edge yet. It connects the physical six-atom layer to the matching-triangle layer and includes the E1 common content \(H=q_Bq_C\) in \(K_A\). It has no outgoing contradiction edge yet. Full proof: THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
