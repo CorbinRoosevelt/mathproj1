@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-10",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -1981,6 +1981,29 @@
         "Does not force the inert prime to divide N or a physical gcd atom.",
         "Does not prove a global Selmer obstruction or exclude perfect cuboids.",
         "External priority of the cross-coordinate synthesis has not been established."
+      ]
+    },
+    {
+      "id": "M-112",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, if N_1 is the squarefree product of odd primes dividing exactly one of A,B,C,D and N_2 is the squarefree product of odd primes supported on one physical K4 gcd atom, then N_1^3 N_2^5 divides the product P of the six normalized legs in the three matching-derived primitive triangles. In particular N_odd^3 divides P and N_2^2 divides P/N_odd^3.",
+      "status": "hand_proof_in_scope",
+      "scope": "All odd primes dividing N_odd=oddpart(sf(ABCD/2)) for every hypothetical primitive perfect cuboid with integral body diagonal; no Kummer or torsion branch hypothesis.",
+      "evidence": "Universal prime-by-prime valuation proof from the exact six matching-normalizer formulas and weighted valuation-leader star. Bounded regression checks all admissible singleton/two-vertex support valuation patterns through endpoint valuation 12 (456 patterns).",
+      "depends_on": [
+        "M-75",
+        "M-83",
+        "M-107"
+      ],
+      "source_files": [
+        "CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md",
+        "cubic_six_leg_divisibility_audit.py",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No independent upper bound or exact global evaluation of the six-leg product P has been established, so the divisibility does not yield a contradiction.",
+        "No claim that P/N_odd^3 is a global square; primes outside N_odd are uncontrolled.",
+        "External priority for this precise exponent-refined packaging has not been exhaustively established."
       ]
     }
   ],
