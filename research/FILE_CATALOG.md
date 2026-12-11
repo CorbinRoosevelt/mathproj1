@@ -664,3 +664,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Full legacy Gaussian twist dictionary
 - [M-97 full twist-to-matching theorem](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md) — \(c_1,c_2,c_3\) are \(Z,Y,X\) up to the single 2-adic correction in \(c_1\).
 - [M-97 symbolic audit](../legacy_gaussian_full_twist_opposite_edge_audit.py) — exact polynomial norm/factor identities modulo the cuboid equation; does not verify the valuation proof.
+
+
+## Legacy twist / B-star transversal
+- [M-98 B-star transversal](../LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md) — the fifth-factor B-star intersects each legacy twist matching in one atom: \(e,v,q_B\).
