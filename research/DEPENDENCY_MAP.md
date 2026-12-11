@@ -527,3 +527,13 @@ p\mid(VE\pm UG)\Longrightarrow p\mid B
 \Longrightarrow \operatorname{Supp}_{\{3,5\}}(VE\pm UG)\subseteq\{v,e,q_B\}.
 \]
 The common atom is therefore \(e\) alone. At \(p=5\), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at \(p=3\), q-atoms are units. This is a support-level intersection, not a valuation equality.
+
+
+## M-97: legacy twist coordinates are the physical matching coordinates
+
+\[
+(c_1,c_2,c_3)=(2^\epsilon Z,Y,X),\qquad
+(X,Y,Z)=([uq_B],[vq_C],[eq_A]),\qquad
+\epsilon=\mathbf1_{v_2(B)<v_2(C)}.
+\]
+This is the common squareclass input layer linking the legacy \(Q(i)\)-twist package to the physical K4 opposite-edge quotient. Applying the existing \(K_A=XY,K_B=YZ,K_C=XZ\) map gives the derived-triangle character formulas in M-97. No edge is added from this coordinate dictionary to the genus-17 Selmer set or the genus-five full-five descent: those covering constructions remain distinct.
