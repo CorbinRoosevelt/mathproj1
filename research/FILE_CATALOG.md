@@ -659,3 +659,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Exceptional-prime cross-system localization
 - [M-96 shared 3/5 support channel](../LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md) — intersection of M-75 unique 5-atom support, M-92 fifth-factor weighted-sum support, and M-95 legacy twist support; only the BC atom \(e\) can be common.
+
+
+## Full legacy Gaussian twist dictionary
+- [M-97 full twist-to-matching theorem](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md) — \(c_1,c_2,c_3\) are \(Z,Y,X\) up to the single 2-adic correction in \(c_1\).
+- [M-97 symbolic audit](../legacy_gaussian_full_twist_opposite_edge_audit.py) — exact polynomial norm/factor identities modulo the cuboid equation; does not verify the valuation proof.
