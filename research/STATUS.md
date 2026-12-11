@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Latest E1/face/body cross-network theorem (M-122, 2026-12-11)
+
+Added NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md. Under the master-square and E1-square conditions, the normalized exclusive E1 gcd channel gcd(S,U1U2)/g is exactly q_A=gcd(D,G/e), while the common parameter-product channel gcd(S,abmn) is exactly q_Bq_C=gcd(D,(F/u)(E/v)). Primewise on q_X, the E1 channel and corresponding face primitive hypotenuse both carry min(v_p(X),v_p(D)); the own body hypotenuse carries the complementary max(v_p(D)-v_p(X),0). This is an exact geometric interpretation of the E1 gcd channels, not an E1 proof or nonexistence result. The theorem also corrects the q_A master-gcd oversight in the earlier M-120 draft.
+
+
 ## Latest nine-triangle synthesis (M-121, 2026-12-11)
 
 Added NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md. Across the three primitive face, three body-diagonal, and three matching-derived triangles, the product of all nine primitive hypotenuses is exactly (DZ)^3, where Z is the M-116 matching square root and gcd(D,Z)=1. Primewise, every odd p|D is absent from the matching block; on singleton-D support it occurs in all three body hypotenuses, while on a diagonal atom XD it occurs in exactly one face hypotenuse and two or three body hypotenuses. The face valuation min(v_p(X),v_p(D)) exactly complements the X-body valuation max(v_p(D)-v_p(X),0), giving total exponent 3v_p(D). This is a proved synthesis/valuation theorem, not a nonexistence result; the novelty assessment is provisional relative to a targeted literature review.
@@ -736,4 +741,4 @@ M-119 composes M-116, M-117, and M-83 into a prime-incidence theorem for all six
 
 ## M-120 — E1 residual body-overlap exponent gap (2026-12-11)
 
-Assuming the master-square and E1-square conditions, let \(S=gD\). If an odd prime \(p\mid T=D/(q_Aq_Bq_C)\) lies on a diagonal atom \(XD\), write \(d=v_p(D)>x=v_p(X)>0\). Then \(v_p(T)=d-x\). The E1 gcd channels determine the absorbed endpoint exponent exactly: on the \(q_A\) stratum, \(v_p(U_1U_2)=x\); on the \(q_B\) or \(q_C\) stratum, \(v_p(abmn)=x\). Thus the gcd fingerprints see \(x\), not the residual gap \(d-x\). This is an exact conditional valuation theorem and a warning against inferring parity of \(v_p(T)\) from gcd minima alone. It does not show the full E1 square equations are blind to that gap. See [E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md](../E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md).
+Assuming the master-square and E1-square conditions, let \(S=gD\). If an odd prime \(p\mid T=D/(q_Aq_Bq_C)\) lies on a diagonal atom \(XD\), write \(d=v_p(D)>x=v_p(X)>0\). Then \(v_p(T)=d-x\). The E1 gcd channels determine the absorbed endpoint exponent exactly: on the \(q_A\) stratum, \(v_p(U_1U_2)=v_p(g)+x\), so the normalized gcd \(\gcd(S,U_1U_2)/g\) has exponent \(x\); on the \(q_B\) or \(q_C\) stratum, \(v_p(abmn)=x\). Thus the normalized gcd fingerprints see \(x\), not the residual gap \(d-x\). This is an exact conditional valuation theorem and a warning against inferring parity of \(v_p(T)\) from gcd minima alone. It does not show the full E1 square equations are blind to that gap. See [E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md](../E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md).
