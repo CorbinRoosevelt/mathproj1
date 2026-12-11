@@ -188,3 +188,12 @@ The same (3\times3) matrix (H) occurs in the Kummer images of the three pairwise
 ## Second K4 comparison (M-28)
 
 The M-27 genus-five half-point construction produces a different six-edge K4 on `(B,E,G,D)`. Its stacked pairwise-product Kummer map has rank 5 and common all-six-edge twist kernel, as shown in `GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md`. This is analogous in form to M-20's gauge kernel, but the input edge sets and maps are distinct; do not identify the two kernels as the same arithmetic class.
+
+
+## 2026-12-10 crosslink to the legacy Gaussian twist product (M-97)
+
+M-97 identifies \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), hence
+\[
+[c_1c_2c_3]=[2^\epsilon XYZ].
+\]
+Because the pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\) has diagonal common-twist kernel, the total product \(XYZ\) selects the representative in that kernel fiber. The older \(Q(i)\)-twist product therefore supplies the same common-twist normalizer, up to the known 2-adic correction. See [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
