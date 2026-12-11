@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cf9218aac1e9f71eea5c94011c79a7f1218bd43a",
-  "count": 482,
+  "snapshot_commit": "4b55945f6b628ec08cf2a11bedd219d44fbfa74b",
+  "count": 483,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1985,8 +1985,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "677fa79300ca373c29bde76f48e36b7cdd45d94c",
-      "size_bytes": 12275,
+      "blob_sha": "a1741b46329e289e6134968189d3a0ffaff7b977",
+      "size_bytes": 12502,
       "category": "documentation"
     },
     {
@@ -2051,14 +2051,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "5f3e874996065f43c9561e0d81d80c7a03a70d81",
-      "size_bytes": 83272,
+      "blob_sha": "866920040f68fb64ea13622101ac9c879b0b56d9",
+      "size_bytes": 84038,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "c0bee7459200fc6d2c6086c52b718ecc3cd19fd4",
-      "size_bytes": 160792,
+      "blob_sha": "52ff68b8a138b3cca3a016168cd92b4ef50fad14",
+      "size_bytes": 162438,
       "category": "knowledge_base"
     },
     {
@@ -2069,14 +2069,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "28aab771b0fd9742fcfc37af3ceffa1049658cd8",
-      "size_bytes": 60605,
+      "blob_sha": "f4547a67c2f20e1dceebfcba4b0ec80bd5ad19e4",
+      "size_bytes": 61200,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "4cf44aa53850143069eedf821a458c26a541f7f7",
-      "size_bytes": 76695,
+      "blob_sha": "fba9154008ceccfe5f6075ebe25ccd833b9d20a9",
+      "size_bytes": 76908,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "e40dfc7ac62605675a9c1f9c83104e0d17b0bd4f",
-      "size_bytes": 123098,
+      "blob_sha": "7cdda2ae71cf008e9dbfd7a744d6e8bb83ca770e",
+      "size_bytes": 123965,
       "category": "knowledge_base"
     },
     {
@@ -2893,6 +2893,12 @@
       "path": "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
       "blob_sha": "2285982ed6e00b5f5811db562b106874f7888f17",
       "size_bytes": 7438,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+      "blob_sha": "e79da8daa45cba8b9f883cf3a3d4ff0808b2c975",
+      "size_bytes": 7050,
       "category": "knowledge_base"
     }
   ],
