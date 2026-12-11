@@ -709,4 +709,4 @@ The three primitive matching-derived hypotenuses factor pairwise through three p
 x_E=E/(vq_C),\quad x_F=F/(uq_B),\quad x_G=G/(eq_A),
 \qquad (h_A,h_B,h_C)=(x_Ex_F,x_Ex_G,x_Fx_G).
 \]
-Consequently their product is the explicit integer square \((x_Ex_Fx_G)^2\). This is a new cross-matching factorization/parity law relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
+Consequently their product is the explicit integer square \((x_Ex_Fx_G)^2\). This is a new cross-matching factorization/parity law relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. Composing with the branch-independent M-83 valuation-star theorem further gives \(\gcd(N,x_Ex_Fx_G)=1\) for \(N=\operatorname{sf}(ABCD/2)\). See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
