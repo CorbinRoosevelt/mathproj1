@@ -1,3 +1,7 @@
+## M-131: all-odd T-branch face/body Smith anti-resonance
+
+M-25 says each odd p|N has exactly one nonunit half-angle parameter in the all-odd Kummer-T branch. For p|q_B or q_C, M-82 combines that uniqueness with (EF-BC)(EF+BC)=(AD)^2 to force v_p(D)=v_p(q_X). Since every p|H=q_Bq_C divides D and hence N, this gives gcd(H,T)=1. Thus Δ_B=Δ_C=1 and λ_B=q_B, λ_C=q_C. Since p|q_X then p|λ_X but p∤λ_X-1, the face/body Smith middle invariant δ_FB is coprime to H; the M-128 resonance divisor J is therefore 1. This branch-specific theorem needs no E1 square condition. If q_B,q_C>1, M-126's singularity criterion also makes the face/body gcd matrix nonsingular. Full proof: ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md.
+
 ## M-130: dual Smith cross-core determinant-energy theorem
 
 Builds on M-116 and M-123–M-129. The six residual coordinates \((\lambda_A,\lambda_B,\lambda_C,\epsilon_E,\epsilon_F,\epsilon_G)\) are pairwise coprime across both triples because the \(\lambda\)'s divide \(D\), the \(\epsilon\)'s divide \(Z\), and \(\gcd(D,Z)=1\). Each also has only prime factors \(1\bmod4\). Combining these facts with the common \(1\bmod4J\) progression gives \(\Phi_{FB}\Phi_{MF}\ge c_JJ^4\), where \(c_J=6144,18432,46080\) for \(J\equiv0,1,2\pmod3\). After restoring the matrix scales, \(\det C_{FB}\det C_{MF}\ge c_J\Delta R^2J^4\ge c_JR^2J^5\). This holds only when both matrices are nonsingular; it does not prove nonsingularity or exclude a cuboid. Full proof: DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md.
