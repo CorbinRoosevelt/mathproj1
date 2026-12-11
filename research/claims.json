@@ -3579,6 +3579,45 @@
         "The literature search was targeted, not exhaustive; the exact cross-coordinate identity was not located in the inspected sources.",
         "The parity recovery is a necessary invariant, not an obstruction and not an E1 proof."
       ]
+    },
+    {
+      "id": "M-175",
+      "statement": "For every hypothetical primitive positive perfect cuboid with integral face and body diagonals, if L6 is the product of the six normalized matching-triangle legs, Pi_A the product of the nine primitive triangle areas, P=uveq_Aq_Bq_C, Z=EFG/P, and N=sf(ABCD/2), then [L6/Pi_A]=[NPDZ]. For odd p|N_odd, the quotient valuation parity is 1 on singleton-edge support, 0 on singleton-D support, max(r,s) on an ordinary edge atom with endpoint valuations r,s, 1 on an edge-leading diagonal atom XD (v_p(X)>v_p(D)), and 0 on a D-leading diagonal atom. At a balanced ordinary-edge prime p|v,x_E with c=v_p(v) and alpha=v_p(x_E), outside N_odd, the parity is c+alpha.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face and body diagonals. Exact global squareclass and local valuation interpretation, with no E1 or Kummer-branch hypothesis.",
+      "evidence": "M-161 gives L6=(ABCD)^3/P^4; M-142 gives Pi_A=2DEFG W^2; M-116 gives EFG=PZ. Direct reduction in Q_{>0}*/Q_{>0}^{*2} yields [L6/Pi_A]=[NPDZ]. The odd-support table follows by subtracting M-167's nine-area valuations from the sums of M-83's three positive matching-leg valuations. The balanced-prime formula follows by summing M-171's area vector and using M-164's six-leg valuation vector; it agrees with the global class since p divides P and Z to exponents c and alpha, respectively.",
+      "depends_on": [
+        "M-75",
+        "M-83",
+        "M-116",
+        "M-139",
+        "M-142",
+        "M-161",
+        "M-164",
+        "M-167",
+        "M-171",
+        "M-172",
+        "M-173"
+      ],
+      "source_files": [
+        "SIX_LEG_NINE_AREA_QUOTIENT_ORIENTATION_CROSSWALK_2026-12-11.md"
+      ],
+      "gaps": [
+        "The squareclass identity is a direct synthesis of existing product theorems, not an independent obstruction.",
+        "The literature search was targeted and is not an absolute priority certificate.",
+        "The quotient is not shown to be globally square or nonsquare; no E1 or perfect-cuboid nonexistence conclusion follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_network_squareclass_and_diagonal_orientation_character_relative_to_targeted_sources",
+        "confidence": "moderate",
+        "prior_art": "Leech (1981), Roberts (2010), Plick (2017), Colman (1992), and the AMRAL body-diagonal programme provide adjacent rational-cuboid, divisibility, Gaussian, and prime-support results; the exact normalized six-leg/nine-area quotient and its local orientation table were not located in the targeted search.",
+        "connection": "Composes the early M-83 weighted matching-leg star with M-142/M-167's nine-area product and M-161's six-leg product, then cross-checks balanced primes using M-164/M-171/M-172. It differs from M-173's six-leg/eighteen-object leader-parity quotient.",
+        "caveats": [
+          "The identity is an exact cross-theorem composition, not a new independent Diophantine obstruction.",
+          "No absolute priority claim; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search.",
+          "No perfect cuboid is known."
+        ]
+      }
     }
   ],
   "consolidation": {
