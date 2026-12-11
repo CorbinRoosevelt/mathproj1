@@ -1,3 +1,6 @@
+## Nine-area / nine-hypotenuse product-ratio crosswalk
+- [Product-ratio crosswalk](../NINE_AREA_NINE_HYPOTENUSE_PRODUCT_RATIO_CROSSWALK_2026-12-11.md) — exact identity [Pi_A/Pi_H]=[2P], derived from M-116/M-139/M-142 and already implicit in M-140/M-159. Recorded as a cross-network synthesis/novelty-control, not a new M-number or obstruction.
+
 ## Weighted K4 star versus nine-hypotenuse threefold law (M-169)
 - [M-169 crosswalk](../THREEFOLD_HYPOTENUSE_LAW_VERSUS_WEIGHTED_STAR_CROSSWALK_2026-12-11.md) — separates M-83's weight-three support star and sum/gap valuation profile from M-139's distinct exact threefold valuation conservation law on nine hypotenuses; M-158's area profile is the negative control. Targeted literature audit; no obstruction.
 
