@@ -571,3 +571,8 @@ The star-code note `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` adds a secon
 ## M-92 cross-program edge: fifth elliptic weighted sums and the B-star
 
 The fifth elliptic quotient's exceptional weighted pair has product (VE+UG)(VE−UG)=(V²−U²)B². Its odd prime support is now crosslinked to the physical K4: a prime p≡3 or 5 (mod 8) in either weighted form must divide the physical edge B, and in particular a 5-divisor must lie in one of the B-incident gcd atoms v,e,q_B by the one-atom 5-support law. These are exactly the three atoms defining the genus-five B-star cover. The exceptional factor's primes are 1 or 7 mod 8; the former split and the latter remain inert in Q(i). This does not force a 5-divisor to occur and does not add Kummer rank, since the fifth-factor map is affine-dependent by M-91. See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
+
+
+## M-93 character-theoretic explanation of the fifth-factor opposite-edge collapse
+
+M-89's six half-function divisor characters are the six nonzero vectors of \(\mathbb F_2^3\) other than \(\chi_{UVW}\). Adding the omitted character pairs them as \((\chi_U,\chi_{VW})\), \((\chi_V,\chi_{UW})\), \((\chi_W,\chi_{UV})\). By M-88's physical linear-form map these are exactly the opposite edges \(BE/GD\), \(BG/ED\), \(BD/EG\) of the second K4. M-91's fifth-factor Kummer map collapses exactly these pairs on the sparse one-hot local image. The stabilizer of the omitted character in \(GL(3,2)\) is \(S_4\), acting on the six retained characters as the K4 edge action. This is an exact finite-group crosslink, not an identification of the character data with the physical atom data. See GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
