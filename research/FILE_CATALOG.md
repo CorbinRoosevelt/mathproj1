@@ -1,3 +1,6 @@
+## Six-atom area / three-fold hypotenuse square law (M-159)
+- [M-159 theorem](../SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md) — exact identity P times the product of all nine primitive areas times the three-fold gcd energy of the nine primitive hypotenuses equals twice the square (DEFG W R^4 Delta)^2; joins M-83, M-139, M-140, and M-142.
+
 ## Nine-area cubic-LCM false positive and squareclass law (M-158)
 - [M-158 cross-theorem note](../NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md) — asks whether M-139's nine-hypotenuse threefold valuation law extends to nine areas; proves the exact D-leading diagonal defect (2v_p(A)) and records M-142's area product squareclass as the correct counterpart.
 
