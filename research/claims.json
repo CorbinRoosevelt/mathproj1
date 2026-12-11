@@ -14,6 +14,43 @@
   ],
   "claims": [
     {
+      "id": "M-147",
+      "statement": "In the M-146 product-only branch, the exact local valuation table gives h_{1,z}=gcd(q_A,d_{++})=:q_A^{++}, where q_A=gcd(A,G)=gcd(z,D+G). Under the E1 square condition, q_A=q_A^{++}q_A^{+-}q_A^{-+}, with q_A^{++}|r_- and q_A^{+-}q_A^{-+}|r_+, for the coprime roots R/(q_Bq_C)=r_+^2 and L/(q_Bq_C)=r_-^2. Consequently z_{++}=q_A^{++}r_{++}^2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid in the corrected product-only branch of M-146. The root allocation additionally uses the E1/perfect-space-diagonal square condition. Not asserted for arbitrary triples satisfying only the product-only radicand-square equation.",
+      "evidence": "Complete hand proof by comparing the strict-gap and three equal-gap local valuation cases for each odd p|d_{++}; the E1 root allocation follows from the exact signed Gaussian gcd identities and Peschmann's square divisibilities. The companion audit passed 6,420 local profiles checking the valuation transfer and gcd exponents. The audit is a transcription regression, not an independent proof of the source table or cuboid realizability.",
+      "depends_on": [
+        "P-02",
+        "M-41",
+        "M-44",
+        "M-146"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+        "m147_product_only_qA_root_allocation_audit.py",
+        "PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md",
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
+      ],
+      "gaps": [
+        "The theorem is confined to the corrected product-only branch and does not eliminate that branch, prove Conjecture E1, or prove perfect-cuboid nonexistence.",
+        "The external Kantharr Lean source was inspected but not independently built in this repository.",
+        "The local audit checks the transcribed valuation cases; it is not an independent proof of those source cases and does not establish realizability of every local profile.",
+        "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search has been completed."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_exact_cross_program_prime_power_bridge_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "Peschmann arXiv:2605.00573 supplies the E1 square normalization and disjoint signed Gaussian gcd channels; Kantharr's PerfectCuboidResearch Lean source supplies the product-only normal form and local valuation table. The inspected materials treat these ingredients separately and did not state h_{1,z}=gcd(q_A,d_{++}) or the allocation of that exact product-only content to the L-side E1 root.",
+        "limitations": [
+          "Candidate novelty is relative to the inspected sources and targeted exact-phrase searches only.",
+          "No absolute priority claim or exhaustive bibliographic search."
+        ]
+      }
+    },
+    {
       "id": "M-146",
       "statement": "In the product-only normal form, for d_{++}=gcd(a+b,m_0+n), write N_{++} for the full d_{++}-supported part of any positive integer N and h_{1,z}=gcd(h_1,z). Then z_{++}=h_{1,z}*r_{++}^2 and gcd(z,d_{++})=h_{1,z}*gcd(r,d_{++}), hence gcd(z,g_-)*gcd(s,g_-)=h_{1,z}*d_{++}. Equivalently, for every p|d_{++}, v_p(z)=v_p(h_{1,z})+2v_p(r) and v_p(gcd(z,d_{++}))=v_p(h_{1,z})+v_p(gcd(r,d_{++})); in particular gcd(r,d_{++})^2*gcd(h_1,z)|z.",
       "status": "hand_proof_in_scope",
