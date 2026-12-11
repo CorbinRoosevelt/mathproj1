@@ -548,3 +548,8 @@ gives
 \gcd(C,E)=\gcd(C,D).
 \]
 Thus the E1 \(q_A,q_B,q_C\) and physical K4 \(q_A,q_B,q_C\) are exactly the same integers. This validates the shared atom labels in M-97–M-103. See [M-105](../E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
+
+
+### M-106 — global E1 prime-allocation constraint
+
+**Status:** hand proof in scope (synthesis of established component theorems). **Scope:** primitive opposite-parity master-tuple E1 factorization; signed q_A refinement only in the all-odd rank-two Kummer-T branch. **Statement:** with H=q_Bq_C, gcd(R,L)=H and E1 is equivalent to R/H and L/H being coprime squares. At every p|H, the two residual valuations are even (indeed their unordered pair is {0, 2(v_p(D)-v_p(q_i))}); q_A primes in the stated T branch are allocated to R or L by the Gaussian torsion sign. **Limit:** no contradiction; the remaining global quartic/Gaussian gluing is open. See GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md.
