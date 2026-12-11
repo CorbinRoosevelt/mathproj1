@@ -139,7 +139,8 @@ Therefore the odd squareclass of \(g_2\) is exactly \(v q_C\).
 
 ### Odd-prime valuation calculation for \(g_3\)
 
-The argument is symmetric with \(B,C\) exchanged. The same congruence argument excludes primes dividing only one of \(B,C\) from \(g_3\): if \(p\mid B\) alone, \(D^2\equiv F^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-F^2/A\), hence \(F^2\equiv A^2\) and \(p\mid C\); if \(p\mid C\) alone, \(F^2\equiv A^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-A\), hence \(p\mid B\). So only the five shared-atom cases remain.- \(p\mid u\) contributes exactly \(v_p(u)\): if \(v_p(A)=v_p(u)\), then \(AD\) has that valuation and \(F^2\) has at least twice it; otherwise \(v_p(C)=v_p(u)\) and \(BC\) has that valuation.
+The argument is symmetric with \(B,C\) exchanged. The same congruence argument excludes primes dividing only one of \(B,C\) from \(g_3\): if \(p\mid B\) alone, \(D^2\equiv F^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-F^2/A\), hence \(F^2\equiv A^2\) and \(p\mid C\); if \(p\mid C\) alone, \(F^2\equiv A^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-A\), hence \(p\mid B\). So only the five shared-atom cases remain:
+- \(p\mid u\) contributes exactly \(v_p(u)\): if \(v_p(A)=v_p(u)\), then \(AD\) has that valuation and \(F^2\) has at least twice it; otherwise \(v_p(C)=v_p(u)\) and \(BC\) has that valuation.
 - \(p\mid q_B\) contributes exactly \(v_p(q_B)\): if \(v_p(B)>v_p(q_B)\), then \(v_p(F)=v_p(q_B)\) and \(D^2=F^2+B^2\) gives the same valuation for \(D\); otherwise \(BC\) has the \(q_B\)-valuation.
 - \(p\mid v\) or \(q_C\) contributes nothing because \(F^2+AD\) is a unit modulo \(p\).
 - \(p\mid e\) contributes an even exponent. If \(D\equiv A\pmod p\), then \(F^2+AD\equiv2A^2\not\equiv0\pmod p\). If \(D\equiv-A\pmod p\), then \(D-A\) is a unit and
@@ -147,7 +148,7 @@ The argument is symmetric with \(B,C\) exchanged. The same congruence argument e
   (D-A)(F^2+AD)=DC^2+AB^2.
   \]
   The right side is divisible by \(p^{2h}\). If the endpoint valuations differ, the lower term has valuation \(2h\); if both equal \(h\), then \(v_p(BC)=2h\) and \(v_p(F^2+AD)\ge2h\). In either case \(v_p(g_3)\) is even.
-Therefore the odd squareclass of \(g_3\) is exactly \(u q_B.
+Therefore the odd squareclass of \(g_3\) is exactly \(u q_B\).
 
 ## 4. The 2-adic unit correction in \(c_2,c_3\)
 
