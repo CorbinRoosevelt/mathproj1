@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 122,
+  "count": 124,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -773,6 +773,20 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
+      "size_bytes": 5931,
+      "kind": "research_note",
+      "description": "M-92 global odd total valuation constraint for the product of six matching-triangle normalized legs."
+    },
+    {
+      "path": "odd_six_leg_product_parity_audit.py",
+      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
+      "size_bytes": 1909,
+      "kind": "verification_script",
+      "description": "Bounded audit of M-92 over singleton and two-vertex valuation supports."
     }
   ]
 }
