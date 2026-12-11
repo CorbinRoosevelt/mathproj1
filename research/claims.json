@@ -14,6 +14,70 @@
   ],
   "claims": [
     {
+      "id": "M-144",
+      "statement": "For the nine primitive face/body/matching triangle areas and nine corresponding primitive hypotenuses, all nine row products and all nine column products of the 9x9 gcd array have exact factorizations given in NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md, equations (1)-(2). Multiplying either set of nine identities gives D^9*Omega^9*Delta^4*Z^3*R^4.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; no E1 or Kummer-rank hypothesis.",
+      "evidence": "Complete hand proof by prime valuations. The exact committed audit passed 1,600 unequal diagonal profiles, 1,260 matching-support profiles, and 40 singleton-D profiles, checking all 18 local row/column sums. No Lean formalization or independent CAS proof is claimed.",
+      "depends_on": [
+        "M-75",
+        "M-116",
+        "M-124",
+        "M-139",
+        "M-142",
+        "M-143"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
+        "nine_triangle_cross_gcd_row_column_audit.py"
+      ],
+      "gaps": [
+        "This is a strict structural necessary theorem, not a contradiction; it does not eliminate any support stratum, prove E1, force T square, or prove nonexistence.",
+        "Novelty is candidate-new relative to targeted inspection of Dragan (2014), Plick (2017), and AMRAL 2026 common-hypotenuse work; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search."
+      ],
+      "source_ids": [
+        "SRC-DRAGAN-2014",
+        "SRC-PLICK",
+        "SRC-AMRAL-DIAGONAL-2026"
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_refinement_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "The inspected sources treat face Pythagorean triangles, common-hypotenuse configurations, modular constraints on the seven physical lengths, and body-diagonal prime allocation; no exact 9x9 primitive-area/primitive-hypotenuse row/column gcd factorization was located.",
+        "limitations": [
+          "No exhaustive bibliographic search.",
+          "No E1 or nonexistence consequence."
+        ]
+      }
+    },
+    {
+      "id": "M-143",
+      "statement": "For every hypothetical primitive positive perfect cuboid, the product of all 81 gcds between the nine primitive face/body/matching triangle areas and nine primitive hypotenuses is D^9*Omega^9*Delta^4*Z^3*R^4, where Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Moreover gcd(Omega,Delta)=1 and gcd(Omega*Delta,Z*R)=1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; no E1 or Kummer-rank hypothesis.",
+      "evidence": "Complete hand proof by exact prime valuations. The companion local audit passed 1,600 unequal diagonal-support pairs, 1,260 matching-support triples, and 40 singleton-D profiles. This is a bounded regression, not a cuboid search or a formal proof.",
+      "depends_on": [
+        "M-75",
+        "M-116",
+        "M-124",
+        "M-139",
+        "M-142"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
+        "nine_triangle_area_hypotenuse_cross_gcd_audit.py"
+      ],
+      "gaps": [
+        "Structural necessary identity only; it does not prove E1, eliminate a cuboid stratum, or prove nonexistence.",
+        "Novelty is provisional relative to targeted inspection of Dragan (2014), Plick (2017), and AMRAL cross-network/body-diagonal work; no exhaustive bibliographic search."
+      ],
+      "source_ids": [
+        "SRC-DRAGAN-2014",
+        "SRC-PLICK",
+        "SRC-AMRAL-DIAGONAL-2026"
+      ]
+    },
+    {
       "id": "M-142",
       "statement": "For every hypothetical primitive positive perfect cuboid, the gcd of the nine primitive face/body/matching triangle areas is Gamma=(1/2)*gcd(u,AC/u^2)*gcd(v,AB/v^2)*gcd(e,BC/e^2). With P=uveq_Aq_Bq_C and W=A^3B^3C^3D/(32P^3), one has Gamma^4|W, Gamma|2DEFG, and the product of the nine areas after dividing each by Gamma is exactly (2DEFG/Gamma)*(W/Gamma^4)^2.",
       "status": "hand_proof_in_scope",
