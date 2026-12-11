@@ -206,7 +206,7 @@ Targeted inspection was made of:
 2. Kantharr/PerfectCuboidResearch, especially lean/PerfectCuboid/Master.lean and Valuation.lean, for the product-only radicand reduction and the two-coordinate valuation cases;
 3. the repository's corrected product-only support/master-tuple crosswalk and cross-gcd trident theorem, which supply the \(h_{1,z}\), \(r\), and \(d_{++}\) allocations.
 
-The inspected sources contain the ingredients separately: product-only radicand and local two-variable valuation lemmas; master-tuple signed gcd factors; and the product-only/master-tuple crosswalk. I did not locate the exact primewise identity (2), or the resulting \(d_{++}\)-supported square decomposition, in those sources or in targeted web searches. Accordingly, M-146 is recorded as a **candidate-new cross-program theorem relative to the inspected corpus**, not as an absolute priority claim. No exhaustive MathSciNet/zbMATH, dissertation, or multilingual search has been completed.
+The inspected sources contain the ingredients separately: product-only radicand and local two-variable valuation lemmas; master-tuple signed gcd factors; and the product-only/master-tuple crosswalk. I did not locate the exact primewise identities (2) and (3), the resulting d_{++}-supported square decomposition and gcd decomposition, or the signed-channel gcd-energy product (4), in those sources or in targeted web searches. Accordingly, M-146 is recorded as a **candidate-new cross-program theorem relative to the inspected corpus**, not as an absolute priority claim. No exhaustive MathSciNet/zbMATH, dissertation, or multilingual search has been completed.
 
 Primary references:
 - Peschmann: https://arxiv.org/abs/2605.00573
