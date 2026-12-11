@@ -655,3 +655,16 @@ where \(N_1\) is supported on singleton vertices and \(N_2\) on two-vertex physi
 ## Four-star aggregate valuation decoder (M-114)
 
 M-83's six normalized-leg valuations can be compressed into the four vertex-star products \(Q_X=\prod_{Y\ne X}L_{XY}\). For every odd \(p\mid N_{\rm odd}\), their valuation vector is \((3r,r,r,r)\) for singleton support, or \((3r-s,r+s,r-s,r-s)\) for edge support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the support vertices, and the three levels recover \(r,s\). All four valuations are positive odd, so N_odd divides gcd(Q_A,Q_B,Q_C,Q_D). This is an injective compression on all admissible local states; it does not add a contradiction edge to the global nonexistence problem. See M-114 and its audit.
+
+
+## E1 parameter-product gcd constraint
+
+Under the master-square and E1-square hypotheses, let (S=\sqrt{f_1}). The complementary-difference identity gives
+\[
+S^2+(V_1V_2)^2=(W_1W_2)^2.
+\]
+Since (gcd(W_1W_2,V_1V_2)=q_Bq_C) and (V_1V_2=4abmn),
+\[
+\boxed{\gcd(S,abmn)=q_Bq_C.}
+\]
+This makes the E1 common-content atoms the exact, full prime-power intersection between the space-diagonal norm root and the four Euclid parameters. Combined with M-39/M-40's (gcd(S,U_1U_2)=gq_A), it gives the E1 root's two complementary gcd channels. It is a necessary condition and a useful prime-allocation filter; it does not contradict E1. Full proof and literature comparison: `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
