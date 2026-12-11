@@ -172,8 +172,8 @@ In these terms, the quarter-character normal form is
 [W_A]=[\gcd(K_A,K_B)\gcd(K_A,K_C)],
 \]
 \[
-[W_B]=2[\gcd(K_A,K_B)\gcd(K_B,K_C)],
+[W_B]=2^{1+\epsilon}[\gcd(K_A,K_B)\gcd(K_B,K_C)],
 \qquad
-[W_C]=[\gcd(K_A,K_C)\gcd(K_B,K_C)]
+[W_C]=2^\epsilon[\gcd(K_A,K_C)\gcd(K_B,K_C)]
 \]
 as squareclasses. The middle factor 2 is exactly the residual factor in (1).
