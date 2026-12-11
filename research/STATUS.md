@@ -584,3 +584,8 @@ The M-93 incidence lower bound has now been sharpened at equality. Assuming M-80
 ## Five-prime global lower bound (M-95)
 
 The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+## Five-prime global lower bound (M-95)
+
+The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
