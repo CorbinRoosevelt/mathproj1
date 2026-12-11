@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-11",
   "snapshot_branch": "main",
-  "snapshot_commit": "a3af472fc505f1ccf7365dcceb66dced5d3cee1e",
+  "snapshot_commit": "9d708c28eff554e5e93f01c69469b7fa4affc609",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 242,
+  "count": 244,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -249,6 +249,20 @@
       "blob_sha": "b939d2d1db2e2b507e481d932349ffd23a906425",
       "size_bytes": 6950,
       "kind": "transcript_or_notes"
+    },
+    {
+      "path": "e1_parameter_product_gcd_audit.py",
+      "blob_sha": "759d52f6fc47259c8157e4a1798297e3ce1b01df",
+      "size_bytes": 2630,
+      "kind": "verification_script",
+      "description": "Bounded exact regression audit of the complementary-difference identity and E1 parameter-product gcd law."
+    },
+    {
+      "path": "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "5c00919ce00c0c01b22c88e6f07bdf3f2fbbd322",
+      "size_bytes": 8830,
+      "kind": "research_note",
+      "description": "Hand-proved E1 parameter-product gcd law: gcd(sqrt(f1),abmn)=q_B q_C; narrow literature comparison and proof-scope caveats."
     },
     {
       "path": "exceptional_weighted_sum_inert_prime_audit.py",
@@ -666,6 +680,20 @@
       "size_bytes": 943,
       "kind": "verification_script",
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "nine_triangle_cross_gcd_row_column_audit.py",
+      "blob_sha": "2bced6214885a532329195c2e1b0b4adeafa923d",
+      "size_bytes": 3429,
+      "kind": "verification_script",
+      "description": "Bounded exact regression for M-144's nine row and nine column valuation formulas."
+    },
+    {
+      "path": "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
+      "blob_sha": "cff318721d008c8cdf2a5d0346c5ee4fa4efcf99",
+      "size_bytes": 12706,
+      "kind": "research_note",
+      "description": "M-144: exact row and column factorizations of all 18 incident gcd products in the nine-triangle area–hypotenuse array."
     },
     {
       "path": "odd_six_leg_product_parity_audit.py",
@@ -1292,6 +1320,13 @@
       "kind": "computational_script"
     },
     {
+      "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
+      "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
+      "size_bytes": 8131,
+      "kind": "research_note",
+      "description": "M-134: hand-proved two-adic classification of the singular matching/face gcd core, with a targeted literature boundary."
+    },
+    {
       "path": "support_stratified_e1_common_content_audit.py",
       "blob_sha": "84f758f85ccf834770e538a9c9535ab67a9a8dcf",
       "size_bytes": 3185,
@@ -1511,27 +1546,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "5c00919ce00c0c01b22c88e6f07bdf3f2fbbd322",
-      "size_bytes": 8830,
-      "kind": "research_note",
-      "description": "Hand-proved E1 parameter-product gcd law: gcd(sqrt(f1),abmn)=q_B q_C; narrow literature comparison and proof-scope caveats."
-    },
-    {
-      "path": "e1_parameter_product_gcd_audit.py",
-      "blob_sha": "759d52f6fc47259c8157e4a1798297e3ce1b01df",
-      "size_bytes": 2630,
-      "kind": "verification_script",
-      "description": "Bounded exact regression audit of the complementary-difference identity and E1 parameter-product gcd law."
-    },
-    {
-      "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
-      "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
-      "size_bytes": 8131,
-      "kind": "research_note",
-      "description": "M-134: hand-proved two-adic classification of the singular matching/face gcd core, with a targeted literature boundary."
     }
   ]
 }
