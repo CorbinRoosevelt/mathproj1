@@ -79,3 +79,8 @@ This does **not** settle the remaining five-prime-and-higher cases. The next mea
 ## M-113 star-concentration consequence
 
 Since the four pairwise-coprime leader factors multiply to \(N_{\rm odd}\), the M-110 bound \(\omega(N_{\rm odd})\ge5\) forces \(\omega(N_X)\ge2\) for at least one of the four vertices. The exact global star-divisor theorem then says that any two normalized legs incident to this vertex have common \(N_{\rm odd}\)-part exactly \(N_X\), while the complementary triangle legs are coprime to \(N_X\). This is M-113; see [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md). It is a conditional structural corollary, not a further lower bound on \(\omega(N_{\rm odd})\).
+
+
+## M-115 common-core consequence
+
+Combining this conditional bound \(\omega(N_{\rm odd})\ge5\) with M-114's branch-independent divisibility \(N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D)\) shows that at least five distinct odd primes divide all four vertex-star products simultaneously. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md). This is a transport of the existing five-prime bound, not a stronger lower bound on \(\omega(N_{\rm odd})\).
