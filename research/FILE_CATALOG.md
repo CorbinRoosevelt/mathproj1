@@ -1,3 +1,7 @@
+## Nine-triangle row/column cross-gcd factorization (M-144)
+- [NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorization of each of the nine area rows and nine hypotenuse columns in the 9×9 cross-gcd array; row and column products independently recover M-143.
+- [nine_triangle_cross_gcd_row_column_audit.py](../nine_triangle_cross_gcd_row_column_audit.py) — bounded exact regression for all 18 local row/column valuation formulas.
+
 ## Nine-triangle area–hypotenuse cross-gcd energy (M-143)
 - [NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md](../NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md) — exact product of the 81 gcds between the nine primitive triangle areas and nine primitive triangle hypotenuses: D^9 Omega^9 Delta^4 Z^3 R^4, with pairwise-disjoint diagonal and matching overlap channels. Candidate-new synthesis; no E1 or nonexistence conclusion.
 - [nine_triangle_area_hypotenuse_cross_gcd_audit.py](../nine_triangle_area_hypotenuse_cross_gcd_audit.py) — bounded exact regression of the diagonal, matching, and singleton-D local valuation sums.
