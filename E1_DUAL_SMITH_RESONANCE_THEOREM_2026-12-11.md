@@ -113,8 +113,7 @@ R_E=H U^2,\qquad L_E=H V^2,\qquad \gcd(U,V)=1.
 \]
 For every \(p\mid J\), with \(c=v_p(H)\),
 \[
-\boxed{v_p(R_E)=v_p(L_E)=c\pmod2,\qquad
-v_p(UV)=0\ \text{at the }p\text{-adic valuation level only if }p\nmid UV.}
+\boxed{v_p(R_E)=v_p(L_E)=c\pmod2.
 \tag{10}
 \]
 More plainly, the exact valuations are
