@@ -1,3 +1,7 @@
+## Cross-theorem scan: M-87 local half-angle twist and the K3 diagonal kernel
+
+For (pmid q_A) in the M-87 branch, write (g_2,g_3,t) for the bits of the two Gaussian orientations and (	au_p), and (r_2,r_3) for the half-angle unit residues. M-87 gives (r_2=g_2+t, r_3=g_3+t); M-42 gives (ho_1=g_2+g_3). Hence ((ho_1,r_2,r_3)^T=H_3(g_2,g_3,t)^T), with the same rank-two K3 pairwise-sum matrix and diagonal kernel as M-20/M-94. This proves a local K3 coordinate completion, not equality of (	au_p) with M-91's global genus-five all-six twist. M-94's arithmetic-input caveat remains decisive: no map from the six genus-five sum-form squareclasses to the normalized p-adic ratios defining (	au_p) is known. Full scan: M87_K3_COMMON_TWIST_COMPLETION_CROSSWALK_2026-12-11.md.
+
 ## Cross-theorem scan: K3 common twist versus M-126 determinant bit
 
 There is no dependency arrow from the M-20 H3 quotient to the M-126 determinant parity: for \(r,s,t\) odd and \(r=1+2a,s=1+2b,t=1+2c\), the normalized determinant bit is \(ab+ac+bc\), which changes on H3's kernel vector \((1,1,1)\). The stacked map \((H_3;1,1,1)\) has rank three, so a normalizing sum bit would suffice abstractly. The repository does not identify that sum bit with M-97/M-100's arithmetic total-twist normalizer. Audit: `K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md`.
