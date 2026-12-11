@@ -72,6 +72,13 @@ and every prime of \(c\) is \(1\bmod4\). Thus the primitive E1 pair factors as
 \]
 This is proved in \`MASTER_TUPLE_E1_GCD_FACTOR_SPLIT_2026-12-09.md\` and regression-tested on 1,442,000 tuples. It makes the E1 gcd support explicit but does **not** prove E1. The open task is to combine \(c\)'s support with the four signed gcd factors and product-only support split.
 
+### E1 parameter-product local residue sieve
+
+Let \(H=q_Bq_C\), \(N=W_1W_2/H\), and \(M=2abmn/H\). M-45 gives E1 iff there are coprime opposite-parity \(r,s\) with \(r^2+s^2=N\), \(rs=M\). Hence E1 forces \(N\equiv1\pmod8\) and \((N/p)=1\) for every odd prime \(p\mid M\), equivalently \(N\) is a square modulo \(M\). The exact lemma and bounded audit are in E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md.
+
+This sieve removes 252/270 master hits at parameter bound 100, but 18 survive both local tests; explicit examples show the normalized Brahmagupta factors are still nonsquares. Thus the universal claim that every master hit has a local residue obstruction at a prime dividing \(M\) is false. The unresolved task is genuinely global: exclude the complementary-divisor equation \(d^2+(M/d)^2=N\), or equivalently show at least one of the coprime normalized factors \(R/H,L/H\) is nonsquare. The finite sieve is not a proof of that claim.
+
+
 ### Three-orientation cross-gcd trident and product-only valuation allocation
 
 For a primitive Euler brick, let
