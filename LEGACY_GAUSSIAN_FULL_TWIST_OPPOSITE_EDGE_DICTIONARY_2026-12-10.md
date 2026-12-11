@@ -221,7 +221,7 @@ It does **not** identify their covering curves, Selmer groups, or local conditio
 
 ## 9. B-star transversal corollary (M-98)
 
-M-92's exceptional weighted-sum support is \(\{v,e,q_B\}\). The three twist supports in (1) meet this B-star in exactly one atom each:
+For (p=5), M-92 together with M-75's unique-5-atom theorem puts any 5-divisor of a weighted sum in the B-star ({v,e,q_B}). The three twist supports in (1) meet this B-star in exactly one atom each:
 \[
 c_1:(e,q_A)\cap\mathcal S_B=\{e\},\quad
 c_2:(v,q_C)\cap\mathcal S_B=\{v\},\quad
