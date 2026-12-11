@@ -31,7 +31,6 @@ Current state: `docs/20_status.md` (read it first). Research method: `docs/27_re
 - **Budget.** When resources are scarce, consolidate before exploring. Bookkeeping must stay smaller than
   the mathematics.
 
-## Conventions
 ## Repository write policy
 
 **Mandatory: write directly to `main` only. Every other branch is READ-ONLY.**
@@ -44,5 +43,7 @@ Current state: `docs/20_status.md` (read it first). Research method: `docs/27_re
 - Verify every resulting commit and file on `main`.
 
 This policy overrides any older branch-specific instruction in this file or historical documentation.
+
+## Conventions
 - Report times in Idaho time (Boise, MST/MDT).
 - Results and negative results go in `docs/` (numbered files).
