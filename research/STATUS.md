@@ -593,3 +593,6 @@ After the crosslink updates, the canonical main tree contains 442 tracked blob f
 
 
 **M-97: the entire legacy twist triple is the physical opposite-edge matching triple.** The older \(Q(i)\) twist coordinates satisfy \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), where \(X=[u q_B]\), \(Y=[v q_C]\), \(Z=[e q_A]\), and \(\epsilon=1\) exactly when \(v_2(B)<v_2(C)\). M-95 supplies \(c_1\); the new norm identities and prime-by-prime gcd analysis give \(c_2=Y\) and \(c_3=X\). This is a full squareclass-coordinate bridge from the legacy twist model to the modern physical K4, not an identification of their covering curves or Selmer groups. See \`LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md\`.
+
+
+**M-98: the B-star selects one atom from each legacy twist matching.** M-97's three twist supports are \(\{e,q_A\},\{v,q_C\},\{u,q_B\}\); M-92's exceptional weighted-sum support is the B-star \(\{v,e,q_B\}\). Their intersections are \(\{e\},\{v\},\{q_B\}\), one per twist coordinate. This creates a clean three-channel target for future valuation comparisons, but does not force divisibility or determine a Kummer sign. See \`LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md\`.
