@@ -1,3 +1,18 @@
+## M-141 — E1 square-root allocation of face/body overlap and Smith resonance
+
+**Statement.** Let \(R/H=r_+^2\), \(L/H=r_-^2\), \(H=q_Bq_C\), \(\gcd(r_+,r_-)=1\), and \(\Delta_X=\gcd(q_X,T)\). For every hypothetical primitive perfect cuboid,
+\[
+\gcd(q_B,r_+r_-)=\Delta_B,\qquad
+\gcd(q_C,r_+r_-)=\Delta_C.
+\]
+Hence \(\gcd(H,r_+r_-)=\Delta_B\Delta_C\), and each \(\Delta_X\) splits as the product of two coprime factors \(\gcd(q_X,r_+)\gcd(q_X,r_-)\). If \(J=\gcd(H,\delta_{FB},\delta_{MF})\), then \(J\mid r_+r_-\); for every \(p\mid J\) on \(q_X\), the full \(p^{v_p(q_X)}\) lies in exactly one of \(r_+,r_-\), because \(v_p(D)\ge2v_p(q_X)\) and \(v_p(r_+r_-)=v_p(D)-v_p(q_X)\).
+
+**Evidence/status.** Exact hand proof. The identity \(S/H=r_+r_-\) follows from M-44's coprime Brahmagupta square split. For \(p\mid q_Bq_C\), \(p\nmid gq_{\text{other}}\), so \(v_p(S/H)=v_p(D)-v_p(q_X)=v_p(T)\); taking gcds with \(q_X\) proves the atomwise formula. M-128 gives the stronger \(D\)-leading inequality on resonance primes. M-54 supplies the local side selector. No computation or Lean formalization is claimed.
+
+**Literature assessment.** Direct inspection of Peschmann, arXiv:2605.00573, Lemma 4.13/Conjecture 4.14, found the canonical primitive sum-of-two-squares decomposition and E1 formulation, but not the physical \(q_B,q_C\)-to-\(T\) gcd of the two Brahmagupta square roots. Cipollini, arXiv:2609.14526, records \(f_1=RL\) and the Gaussian-gcd square divisibilities, but the inspected source did not state the atomwise identities or the Smith-resonance root allocation. Candidate-new cuboid-specific synthesis relative to these inspected sources, not an absolute priority certificate.
+
+**Limit.** Necessary condition for a hypothetical perfect cuboid. It does not prove E1, force either Smith matrix to be nonsingular, force \(T\) square, or prove nonexistence. Full proof: [M-141](../E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## M-140 — complete higher gcd-energy spectrum of the nine primitive hypotenuses
 
 **Statement.** For the nine indexed primitive face/body/matching hypotenuses, define \(\mathfrak G_k=\prod_{|I|=k}\gcd(H_i:i\in I)\), \(R=\gcd(h_A,h_B,h_C)\), and \(\Delta=\gcd(Q,T)\). Then
