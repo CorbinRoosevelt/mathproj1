@@ -1,6 +1,19 @@
+## M-147 — product-only one-coordinate content and E1 root allocation
+
+In the M-146 product-only branch, the exact local valuation cases identify the one-coordinate content of z=D-G with the d_{++}-part of the physical atom q_A=gcd(A,G):
+\[
+h_{1,z}=\gcd(q_A,d_{++})=:q_A^{++}.
+\]
+Under the E1 square condition, the signed Gaussian gcd channels then place q_A^{++} wholly in the L-side coprime E1 root r_-, while the remaining q_A components on d_{+-}d_{-+} lie wholly in the R-side root r_+:
+\[
+q_A=q_A^{++}q_A^{+-}q_A^{-+},\qquad
+q_A^{++}\mid r_-,\qquad q_A^{+-}q_A^{-+}\mid r_+.
+\]
+Consequently z_{++}=q_A^{++}r_{++}^2. This is a three-way exact prime-power bridge between product-only support, the physical q_A atom, and E1 Gaussian root allocation. Hand proof by the complete local valuation split; the companion audit passed 6,420 exact profiles. Candidate-new relative to the inspected Peschmann/Kantharr corpus only. It is confined to the product-only branch and does not prove E1 or cuboid nonexistence. Full proof: [M-147](../PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## M-claim verification audit (2026-12-11)
 
-All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-146 was added after that 66-claim audit snapshot and is not included in its count.
+All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-146 and M-147 were added after that 66-claim audit snapshot and are not included in its count.
 
 ## M-146 — product-only signed-channel square transfer theorem
 
