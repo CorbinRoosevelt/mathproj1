@@ -1,3 +1,20 @@
+## M-163 — exact support overlap of the six-leg and nine-hypotenuse networks
+
+**Question.** Which primes in the early physical squarefree support (N_{\rm odd}) survive in the later nine-hypotenuse network?
+
+**Answer.** Exactly the body-diagonal primes:
+\[
+\boxed{\gcd(N_{\rm odd},\prod\mathcal H_9)=\operatorname{rad}(D),\qquad
+\gcd(N_{\rm odd},\mathcal L_6)=N_{\rm odd}.}
+\]
+For (p\mid N_{\rm odd}), the nine-hypotenuse occupancy is zero if (p\nmid D), and three or four if (p\mid D); the product valuation in the latter case is (3v_p(D)).
+
+**Proof.** If (p\mid N_{\rm odd}) and (p\nmid D), then (p\nmid Z) by M-116/M-119 and (p\nmid q_X) because (q_X\mid D). Each face hypotenuse is (q_Xx_\bullet), each body hypotenuse divides (D), and each matching hypotenuse divides (Z); all nine are (p)-units. If (p\mid D), then (p\mid N_{\rm odd}) because (D) is odd, and M-139 gives (prod\mathcal H_9=(DZ)^3), with (p\nmid Z), so the product valuation is (3v_p(D)) and occupancy is three or four. This proves the gcd identity. M-107 gives the six-leg gcd identity.
+
+**Literature/evidence.** Targeted search and inspection of Leech (1981), Korec (1992), and Peschmann's master-tuple/E1 work found adjacent component results but no equivalent normalized-six-leg/nine-hypotenuse support intersection. Candidate-new cross-family packaging only; not an absolute priority claim.
+
+**Limit.** Conditional on a hypothetical primitive perfect cuboid; no existence or nonexistence conclusion. Full note: [M-163](../SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md).
+
 ## M-160 — quarter-character / nine-network squareclass synchronization
 
 **Question.** Is M-100's fixed quarter-character product class \([W_AW_BW_C]=[2]\) the same squareclass as M-159's weighted nine-area / three-fold hypotenuse product \([P\Pi_{\mathcal A}\mathfrak G_3]=[2]\)?
