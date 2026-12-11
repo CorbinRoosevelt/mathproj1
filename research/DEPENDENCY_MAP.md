@@ -1,11 +1,6 @@
 ## M-129: resonance-amplified Smith determinant gap
 
-Builds on M-126 determinant factorizations, M-127 pairwise-coprime (1\bmod4) residual triples, and M-128's (J\mid\Delta_B\Delta_C\mid\Delta), (\gcd(J,R)=1). If (p^k\mid J), then (p\equiv1\bmod4) and all six residual coordinates are (1\bmod4p^k). Pairwise coprimality yields the sharp progression-sensitive gap (0), (32p^{2k}), or (768p^{3k}+176p^{2k}), according as at least two, exactly one, or none of a residual triple equal 1. The two cross-network determinants inherit the bounds with scales (Delta) and (R^2). This is a quantitative refinement, not a branch elimination or E1 proof. Full proof: RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md.
-
-
-## M-128: E1–dual Smith resonance
-
-Uses M-44's exact \(\gcd(R_E,L_E)=H=q_Bq_C\) and coprime-square E1 form, M-123's \(\Delta_X=\gcd(q_X,T)\), M-124's \(R\mid Z\) and \(\gcd(D,Z)=1\), and M-127's Smith middle invariants \(\delta_{FB},\delta_{MF}\). The joint divisor \(J=\gcd(H,\delta_{FB},\delta_{MF})\) satisfies \(J\mid\Delta_B\Delta_C\mid T\), \(\gcd(J,R)=1\), \(J^2\) divides both normalized determinant cubics, and \(J^3\mid\det C_{FB}\), \(J^2\mid\det C_{MF}\). Each odd prime \(p\mid J\) is on exactly one qB/qC atom and forces \(v_p(D)\ge2v_p(X)\), with all six residual coordinates congruent to 1 modulo \(p^{v_p(J)}\). This is an exact bridge but not an E1 obstruction or nonexistence result. Full proof: E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md.
+Builds on M-126 determinant factorizations, M-127 pairwise-coprime \(1\bmod4\) residual triples, and M-128's \(J\mid\Delta_B\Delta_C\mid\Delta\), \(\gcd(J,R)=1\). If \(p^k\mid J\), then \(p\equiv1\bmod4\) and all six residual coordinates are \(1\bmod4p^k\). Pairwise coprimality yields the sharp progression-sensitive gap \(0\), \(32p^{2k}\), or \(768p^{3k}+176p^{2k}\), according as at least two, exactly one, or none of a residual triple equal 1. The two cross-network determinants inherit the bounds with scales \(\Delta\) and \(R^2\). This is a quantitative refinement, not a branch elimination or E1 proof. Full proof: RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md.
 
 
 # Dependency map: what would actually imply what
