@@ -88,8 +88,8 @@
     },
     {
       "path": "BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md",
-      "blob_sha": "57d00eb9abee3904d4d59ca05c6ceaa0a99aa7fb",
-      "size_bytes": 9554,
+      "blob_sha": "e95d13d23ccc8c364b52ec2507387c74f562aefa",
+      "size_bytes": 10423,
       "kind": "research_note",
       "description": "Cross-era false-positive audit comparing M-156 secondary Euclid factor valuation with M-171 balanced 81-entry cross-gcd correction parity."
     },
