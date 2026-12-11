@@ -180,6 +180,18 @@ g_-=d_{++}d_{--},\qquad g_+=d_{+-}d_{-+},
 \]
 the two disjoint signed Gaussian gcd channels. M-146 singles out the \(d_{++}\)-component of the product-only coordinate \(z\), and gives its exact squareclass in terms of the one-coordinate support factor \(h_1\).
 
+There is also an exact gcd-energy corollary. The corrected crosswalk gives
+\[
+d_{++}=\gcd(s,d_{++})q_1,
+\]
+while the local support classification gives \(\gcd(z,d_{--})=\gcd(s,d_{--})=1\). Combining these facts with M-146b yields
+\[
+\boxed{\displaystyle
+\gcd(z,g_- )\,\gcd(s,g_-)=h_{1,z}d_{++}.}
+\tag{4}
+\]
+Thus the product of the two common contents of the product-only coordinates \(z=D-G\) and \(s\) in the negative signed Gaussian channel is exactly the signed factor \(d_{++}\), weighted by the one-coordinate content \(h_{1,z}\). This is an additional compact form of the same primewise allocation, not a separate nonexistence argument.
+
 This is a more precise bridge than the previously recorded divisibility \(q_1^2\mid z\):
 - the \(d_{++}\)-supported part of \(z\) is not merely divisible by a square;
 - after removing the exact one-coordinate content \(h_{1,z}\), it is a square at every prime in that signed channel;
