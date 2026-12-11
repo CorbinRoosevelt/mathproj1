@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "115428798ae6499f9ad75b66f62188e4d0efbc20",
-  "count": 541,
+  "snapshot_commit": "cc3d3fe78952c10c04e214279458eef8117de4d8",
+  "count": 542,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3248,6 +3248,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
+      "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
+      "size_bytes": 8216,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
