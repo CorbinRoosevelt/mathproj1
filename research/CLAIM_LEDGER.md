@@ -504,3 +504,17 @@ The derived-triangle quarter-character identities and M-97's full twist dictiona
 \qquad [W_AW_BW_C]=[2].
 \]
 The branch-dependent \(2^\epsilon\) in \(K_B,K_C\) cancels the branch-dependent square/twice-square rule, leaving a fixed factor of 2 in the middle coordinate. After dividing that coordinate by 2, this is exactly the M-20 \(K_3\) pairwise-product map; the total twist product fixes its common-twist kernel. See [M-100](../LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
+
+
+## M-101 — the legacy Gaussian parameter is the modular \(X(8)\) parameter
+
+The identity
+\[
+\frac{B+iC}{D-A}=\frac{A+D}{B-iC}
+\]
+follows from \((D-A)(D+A)=B^2+C^2\). Thus the legacy parameter \(s\) is exactly the modular parameter \(\xi\) in the inspected \(X(8)\) crosswalk. The twist classes satisfy
+\[
+(d_1,d_2,d_3)=(2c_1,c_3,c_2)
+=(2^{1+\epsilon}Z,X,Y).
+\]
+This identifies the three modular twist squareclasses with the three physical opposite-edge matchings, not just with an analogous pattern. It does not identify the covering curves or Selmer groups. See [M-101](../LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
