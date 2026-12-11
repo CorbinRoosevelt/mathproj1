@@ -1841,6 +1841,24 @@
         "The full-five Jacobian/Selmer gluing is not identified.",
         "No E1 contradiction or perfect-cuboid nonexistence follows."
       ]
+    },
+    {
+      "id": "M-105",
+      "statement": "The E1 cross-gcds q_A=gcd(A,G), q_B=gcd(B,F), q_C=gcd(C,E) are exactly the physical K4 body-diagonal atoms gcd(A,D), gcd(B,D), gcd(C,D), respectively, because D²=A²+G²=B²+F²=C²+E² and gcd(x,y)=gcd(x,z) whenever z²=x²+y².",
+      "status": "proved_exact_integer_identity",
+      "scope": "Any integer cuboid satisfying the face/body Pythagorean identities; exact gcd equality, not just squareclass equality.",
+      "evidence": "For z²=x²+y², d|x,y iff d|x,z: the reverse direction follows from d² dividing y². Apply to (A,G,D), (B,F,D), and (C,E,D).",
+      "depends_on": [],
+      "source_files": [
+        "E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md",
+        "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "This identifies gcd atoms only; it does not identify the full E1 Gaussian factors with K4 edges.",
+        "No additional valuation, torsion, Selmer, or nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
