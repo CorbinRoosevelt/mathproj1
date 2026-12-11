@@ -33,7 +33,7 @@ There is a sharper signed statement for the A-C face. In the standard master coo
 \[
 U=A/u,\qquad V=C/u,\qquad W=F/u,
 \]
-so \(U\) is odd, \(V\) is even, and \(W^2=U^2+V^2\). The exceptional fifth-half parameter is
+so \(U\) is odd, \(V\) is even (indeed divisible by \(4\)), and \(W^2=U^2+V^2\). The exceptional fifth-half parameter is
 \[
 V^2-U^2=-\Delta_{AC}\equiv7\pmod8.
 \]
@@ -121,7 +121,7 @@ This is not a claim that the prime divides \(N=\operatorname{sf}(ABCD/2)\), nor 
 
 - \`GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md\` — M-90, the fifth elliptic half and the three weighted sum/difference identities.
 - \`GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md\` — identifies \(U=A/u\), \(V=C/u\), and the B-star physical triangles.
-- \`COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md\` — split-Gaussian orientation channel; the forced \(7\bmod8\) prime is inert in \(\mathbb Q(i)\).
+- \`COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md\` — split-Gaussian orientation channel; the orientation-sensitive \(7\bmod8\) prime parity is inert in \(\mathbb Q(i)\).
 - \`FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md\` — the fifth-factor affine Kummer relation and common-twist kernel.
 - \`LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md\` — prior-art context for Gaussian/Pythagorean prime channels.
 - \`exceptional_weighted_sum_inert_prime_audit.py\` — exact bounded regression of the primitive-triple residue and valuation-parity assertions.
