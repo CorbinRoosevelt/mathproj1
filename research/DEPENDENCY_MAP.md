@@ -702,3 +702,8 @@ M-116 gives the square product of the three primitive matching-derived hypotenus
 ## M-119 six-triangle diagonal-prime isolation
 
 For every odd \(p\mid D\), M-116/M-83 imply \(p\nmid h_Ah_Bh_C\), while M-117 implies that \(p\) divides at least two of \(H_A,H_B,H_C\). It divides all three exactly when \(p\mid T=\gcd(H_A,H_B,H_C)\). The two-occupancy case is precisely diagonal support \(XD\) with the physical edge endpoint valuation larger than the body-diagonal valuation; the missing body coordinate is \(H_X\). Thus the six primitive hypotenuses have a sharp prime occupancy split: body-diagonal primes occur only in the body-derived block, with occupancy 2 or 3, and the 3-overlap is exactly \(T\). This is a synthesis corollary, not an obstruction. Full proof and E1 layer interpretation: SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md.
+
+
+## M-120 E1 residual body-overlap exponent gap
+
+Assume master-square and E1-square, so \(S=gD\). If \(p\mid T\) lies on diagonal atom \(XD\), write \(d=v_p(D)>x=v_p(X)>0\). Then \(v_p(T)=d-x\). The exact E1 gcd laws imply \(v_p(U_1U_2)=x\) on the \(q_A\) stratum and \(v_p(abmn)=x\) on the \(q_B/q_C\) strata. Thus the gcd channels recover the absorbed endpoint exponent, not the residual triple-overlap exponent. No parity conclusion for \(d-x\) follows from these minima alone; higher-order square-factor valuations and Gaussian leading units remain necessary. Full proof: E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md.
