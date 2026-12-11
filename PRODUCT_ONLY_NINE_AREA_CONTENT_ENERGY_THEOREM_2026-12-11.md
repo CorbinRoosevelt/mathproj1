@@ -123,7 +123,17 @@ Here
 \gcd(h_1,\Gamma)
 =\gcd(h_{1,x},g_v)\gcd(h_{1,y},g_u);
 \]
-the factor \(1/2\) in \(\Gamma\) is immaterial because \(h_1\) is odd.
+the factor \(1/2\) in \(\Gamma\) is immaterial because \(h_1\) is odd. Taking squareclasses in (2) gives the compact parity signature
+\[
+\boxed{
+[\mathscr E_{\mathcal A}(h_1)]
+=
+[h_{1,z}\,\gcd(h_1,\Gamma)\,\gcd(h_{1,z},\Omega_A)]
+\quad\text{in }\mathbb Q^\*/\mathbb Q^{\*2}.
+}
+\tag{2a}
+\]
+The \(\Delta_A\)-factor disappears from this squareclass because it occurs to exponent \(2\).
 
 Formula (1) is an incidence-energy identity for the whole nine-area family. It distinguishes the ordinary-edge content carried by \(h_{1,x},h_{1,y}\) from the diagonal content carried by \(h_{1,z}\). In the diagonal term, the exponent \(3\) records the \(A\)-leading orientation and the exponent \(2\) records the body-diagonal-leading orientation.
 
