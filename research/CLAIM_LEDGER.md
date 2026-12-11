@@ -470,3 +470,13 @@ Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypoth
 ### M-95 — conditional five-prime lower bound for the odd area class
 
 Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies \\(\\omega(N_{\\rm odd})\\ge5\\). M-93 gives the four-prime lower bound; M-94 shows that equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. The Korec theorem is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+### M-96 — orientation-sensitive inert-prime parity in the fifth elliptic half
+
+For each normalized primitive face triangle, the odd prime divisors of the signed odd-leg-square minus even-leg-square are all (1) or (7mod8). The parity of the total (7mod8) exponent in the absolute value is (1) exactly when the odd leg is shorter. On the A-C face, the M-90 exceptional weighted pair (K_{UV}^{\pm}=VE\pm UG) inherits
+\[
+\sum_{p\equiv7\ (8)}\big(v_p(K_{UV}^+)+v_p(K_{UV}^-)\big)
+\equiv 1_{\{C>A\}}\pmod2.
+\]
+This is an exact, branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides (N) or any physical gcd atom and is not a contradiction. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` and `exceptional_weighted_sum_inert_prime_audit.py`.
