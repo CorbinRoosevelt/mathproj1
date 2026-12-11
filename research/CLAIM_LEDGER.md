@@ -5,7 +5,7 @@
 \gcd(q_B,r_+r_-)=\Delta_B,\qquad
 \gcd(q_C,r_+r_-)=\Delta_C.
 \]
-Hence \(\gcd(H,r_+r_-)=\Delta_B\Delta_C\), and each \(\Delta_X\) splits as the product of two coprime factors \(\gcd(q_X,r_+)\gcd(q_X,r_-)\). If \(J=\gcd(H,\delta_{FB},\delta_{MF})\), then \(J\mid r_+r_-\); for every \(p\mid J\) on \(q_X\), the full \(p^{v_p(q_X)}\) lies in exactly one of \(r_+,r_-\), because \(v_p(D)\ge2v_p(q_X)\) and \(v_p(r_+r_-)=v_p(D)-v_p(q_X)\).
+Hence \(\gcd(H,r_+r_-)=\Delta_B\Delta_C\), and each \(\Delta_X\) splits as the product of two coprime factors \(\gcd(q_X,r_+)\gcd(q_X,r_-)\). Combining with M-140 gives \(\Delta=\Delta_A\gcd(H,r_+r_-)\), so the q_B/q_C portion of the 2-, 3-, and 4-fold nine-hypotenuse gcd energies is exactly the divisor visible in the E1 roots. If \(J=\gcd(H,\delta_{FB},\delta_{MF})\), then \(J\mid r_+r_-\); for every \(p\mid J\) on \(q_X\), the full \(p^{v_p(q_X)}\) lies in exactly one of \(r_+,r_-\), because \(v_p(D)\ge2v_p(q_X)\) and \(v_p(r_+r_-)=v_p(D)-v_p(q_X)\).
 
 **Evidence/status.** Exact hand proof. The identity \(S/H=r_+r_-\) follows from M-44's coprime Brahmagupta square split. For \(p\mid q_Bq_C\), \(p\nmid gq_{\text{other}}\), so \(v_p(S/H)=v_p(D)-v_p(q_X)=v_p(T)\); taking gcds with \(q_X\) proves the atomwise formula. M-128 gives the stronger \(D\)-leading inequality on resonance primes. M-54 supplies the local side selector. No computation or Lean formalization is claimed.
 
