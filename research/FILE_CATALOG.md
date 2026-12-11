@@ -1,3 +1,6 @@
+## Nine-triangle valuation trichotomy and cube-LCM law
+- [M-139 nine-triangle valuation trichotomy and cube-LCM theorem](../NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md) — completes the Z-prime side of M-121: every prime occupies 3, 4, or 5 of the nine primitive hypotenuses, with valuation sum three times the maximum; the nine-hypotenuse LCM is DZ and their product is its cube.
+
 ## Universal two-adic diagonal-atom synchronization
 - [M-138 universal two-adic diagonal-atom synchronization theorem](../UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md) — one common sign synchronizes q_A,q_B,q_C modulo 8; the sign-free E1 content q_Bq_C is 5 mod 8 exactly when the smaller even-edge valuation is 2.
 
