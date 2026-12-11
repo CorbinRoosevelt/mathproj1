@@ -169,26 +169,25 @@ Here a hit is “blocked” if \(R_0\) or \(L_0\) is a nonzero quadratic nonresi
 
 The optimized exact audit is e1_fixed_prime_screen.cpp (compile with c++ -O3 -std=c++17 e1_fixed_prime_screen.cpp -o e1_fixed_prime_screen; run, for example, ./e1_fixed_prime_screen 500). It checks the master-square condition with 128-bit integer arithmetic and reports every hit not blocked by the nine primes. The Python companion e1_parameter_product_quadratic_residue_audit.py --bound 100 checks the same screen at smaller bounds while also reporting the N mod M necessary conditions.
 
-**Why this is not yet a lemma.** In fact, no finite set of congruence moduli can by itself prove this screen. Let \(\mathcal P\) be any finite set of odd primes and put \(K=\prod_{p\in\mathcal P}p\). Choose the exact primitive opposite-parity Euclid parameters
+**Why this is not yet a lemma.** More strongly, no finite collection of congruence conditions can by itself establish this screen. Let \(q\) be any positive modulus, write \(q=2^e q_{\rm odd}\), and choose \(K\) divisible by \(q_{\rm odd}\). Choose \(t\) sufficiently large and set
 \[
-(a,b,m,n)=(2K,1,2K,1).
+(a,b,m,n)=(2^tK,1,2^tK,1).
 \]
-Then
+These are primitive opposite-parity Euclid pairs. Writing
 \[
-U_1=U_2=4K^2-1,\quad V_1=V_2=4K,\quad
-W_1=W_2=4K^2+1,
+U=4^tK^2-1,\quad V=2^{t+1}K,\quad W=4^tK^2+1,
 \]
-and
+we have \(U_1=U_2=U\), \(V_1=V_2=V\), \(W_1=W_2=W\), and
 \[
-q_B=q_C=1,\quad H=1,\quad
-R_0=W_1^2+V_1^2,\quad L_0=W_1^2-V_1^2.
+q_B=q_C=1,\quad H=1,\quad R_0=W^2+V^2,\quad L_0=W^2-V^2.
 \]
-For every \(p\in\mathcal P\), one has \(V_1\equiv0\), \(W_1\equiv1\pmod p\), so
+By choosing \(K\) and \(t\) as above, \(V\equiv0\) and \(W\equiv1\pmod q\), while \(2(VU)^2\equiv0\pmod q\). Hence
 \[
-M_{\rm master}=(V_1U_2)^2+(U_1V_2)^2\equiv0\pmod p,\qquad
-R_0\equiv L_0\equiv1\pmod p.
+M_{\rm master}=(V_1U_2)^2+(U_1V_2)^2
+=2(VU)^2\equiv0\pmod q,\qquad
+R_0\equiv L_0\equiv1\pmod q.
 \]
-Thus the master norm is a square modulo every \(p\in\mathcal P\), and both normalized factors are nonzero squares modulo every such prime, simultaneously. (The master norm is \(2[V_1U_2]^2\), so this tuple is not itself a Master-Hit; it is a local-solubility witness, not a counterexample to the census.) The challenge is the exact *integral* Master-Hit equation. Any proof of a finite-prime screen must use global information beyond congruence conditions modulo that finite set. No proof of the nine-prime statement or its persistence has been found.
+So the master norm and both normalized factors are simultaneously quadratic residues modulo **any prescribed finite modulus**. (The master norm is exactly twice a square and therefore is not an integer square; this construction is a local-solubility witness, not a Master-Hit.) Consequently, no proof based solely on congruence obstructions modulo a fixed finite set of moduli can settle E1. The essential missing input must distinguish the exact global square equation from its local reductions.
 
 ## 5. What this says about the missing lemma
 
