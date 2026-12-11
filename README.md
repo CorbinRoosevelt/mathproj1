@@ -57,3 +57,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-100: quarter-character normal form](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md) — the three quarter-character products are fixed pairwise products of the legacy Gaussian twists, with a middle factor of 2.
 
 - [M-101: legacy Gaussian = modular X(8) parameter](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md) — exact parameter equality and explicit modular/physical twist-class dictionary.
+
+- [M-102: exceptional primes in modular X(8) coordinates](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md) — translates the 3/5 weighted-sum support restrictions into modular twists and quarter-character signatures.
