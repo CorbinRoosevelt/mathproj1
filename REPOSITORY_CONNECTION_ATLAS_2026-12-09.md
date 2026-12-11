@@ -641,3 +641,14 @@ c_1\sim(e,q_A),\quad c_2\sim(v,q_C),\quad c_3\sim(u,q_B).
 For 5-adic support, M-92 and M-75 confine weighted-sum divisibility to the B-star \(\{v,e,q_B\}\). At 3, M-92 only forces divisibility of (B), and the only possible twist overlaps are (c_1/e) and (c_2/v). The B-star therefore selects exactly one atom from each twist pair: \(e\) for \(c_1\), \(v\) for \(c_2\), and \(q_B\) for \(c_3\). This is a precise three-channel support alignment; it does not prove any valuation equality or Kummer sign relation.
 
 See [M-98](LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md), [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), and [M-92](WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md).
+
+
+## 16. Main-branch update: a three-way common K3 interface (M-99)
+
+M-94's physical derived-triangle map \(T=HO\) and genus-five fifth-factor map \(\Phi=H\Pi\) share the same \(K_3\) incidence operator \(H\). M-97 identifies the legacy Gaussian twist triple with the matching-character vector by
+\[
+(X,Y,Z)=(c_3,c_2,2^\epsilon c_1).
+\]
+The older \(Q(i)\) twist coordinates are therefore a third chart on the same three-coordinate squareclass interface. This does not identify the two M-94 precompressions or the underlying covering curves/Selmer groups.
+
+See [M-99](LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md), [M-94](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md), and [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
