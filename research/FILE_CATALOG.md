@@ -1,4 +1,7 @@
 ## All-odd Kummer-T / nine-triangle Smith interface
+- [M-132 strengthened all-odd T-branch cross-core determinant energy](../ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md) — improves the J=1 joint determinant-product coefficient from 18432 to 21504 when qB,qC>1; improves to 88320 if λA>1, provided both cores are nonsingular.
+
+## All-odd Kummer-T / nine-triangle Smith interface
 - [M-131 all-odd T-branch face/body Smith anti-resonance](../ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md) — qBqC is coprime to residual body content T in the all-odd rank-two T branch; the face/body Smith middle invariant is coprime to qBqC and the M-128 resonance divisor collapses to 1.
 
 - DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md — M-130, joint lower bound for the product of the face/body and matching/face cross-network determinant cubics, using six-coordinate coprimality, primitive-hypotenuse prime support, and a three-way \(J\bmod3\) refinement.
