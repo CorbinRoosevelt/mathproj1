@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "40732b792eb40306a88d2b8fbd9d0ed5f3477dc7",
-  "count": 475,
+  "count": 476,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -395,8 +395,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "325d690cc7bd6e31bda397c6f39efa145b00b33f",
-      "size_bytes": 54890,
+      "blob_sha": "d036936491391a963688aca5064e8ea3427fd4b8",
+      "size_bytes": 55422,
       "category": "knowledge_base"
     },
     {
@@ -1973,8 +1973,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "9bbe6260935075fdacbe4edd3dcbe723f0f17d6b",
-      "size_bytes": 10495,
+      "blob_sha": "55c6c18796de00836c67e7b7683cfe1b56a7af41",
+      "size_bytes": 10812,
       "category": "documentation"
     },
     {
@@ -2022,8 +2022,14 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "640463a6d5f7fa22bf9cecb036dbaf1f1d5893a9",
-      "size_bytes": 25587
+      "blob_sha": "c9eeb07967bafec7f22362493fe05365d6b8e064",
+      "size_bytes": 25769
+    },
+    {
+      "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
+      "category": "research_note",
+      "blob_sha": "664dcdc302a66b5d34ebc670baad9fcafed20ca1",
+      "size_bytes": 21841
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
@@ -2057,20 +2063,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "3b583ecf9dcf1f2db381022f9c8b4e51e4f85ec2",
-      "size_bytes": 71330,
+      "blob_sha": "f695905090a7e64c6a9d039c06db3b74c965a851",
+      "size_bytes": 71790,
       "category": "knowledge_base"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "1d0d77af2f43aa6d6b061345685129c00a0d2bed",
-      "size_bytes": 157957,
+      "blob_sha": "f127ecc7118c8b0fb8c937d26f1e2b36cc695d71",
+      "size_bytes": 158877,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "0abe1285662c397704a7fc48e6eeabb3ed6e04d1",
-      "size_bytes": 109649,
+      "blob_sha": "1369a627f602d3a06582d677cb7cc189b3225e40",
+      "size_bytes": 110810,
       "category": "knowledge_base"
     },
     {
