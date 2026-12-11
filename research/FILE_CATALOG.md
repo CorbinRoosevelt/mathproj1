@@ -1,3 +1,6 @@
+## Balanced-prime secondary Euclid sign transfer (M-156)
+- [M-156 theorem](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md) — identifies the M-154 local sign with the unique secondary Euclid factor r′±s′ carrying the full balanced-prime valuation; distinguishes this pair from the E1 roots.
+
 ## Area/triple-incidence parity closure (M-155)
 - [M-155 cross-theorem note](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md) — exact squareclass quotient of M-150's 81-term energy by M-149's area-only energy, checked independently against M-151 and placed in M-152's E1-root support context; no forced-square conclusion.
 
