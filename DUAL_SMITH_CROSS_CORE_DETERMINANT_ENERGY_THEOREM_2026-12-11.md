@@ -88,7 +88,7 @@ Consequently,
 \end{cases}}
 \tag{5}
 \]
-Equivalently, the product of the two cross-network Smith determinants has a resonance-controlled lower bound that is strictly stronger than multiplying the two separate M-129 lower bounds.
+Equivalently, the product of the two cross-network matrix determinants has a resonance-controlled lower bound. The improvement over multiplying the separate M-129 bounds occurs in the potentially minimizing case where each residual triple has exactly one unit coordinate.
 
 ## 3. Proof
 
