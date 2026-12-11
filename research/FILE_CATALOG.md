@@ -719,3 +719,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 \n\n## Global six-leg product valuation constraint
 - [M-112 cubic divisibility theorem](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md) — proves \(N_1^3N_2^5\mid\mathcal P\), strengthening M-107's parity-only product condition.
 - [M-112 bounded audit](../cubic_six_leg_divisibility_audit.py) — checks all admissible local support valuation patterns through endpoint valuation 12; not a cuboid search.
+
+
+## Four-star product valuation decoder (M-114)
+- [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](../FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) — exact four-coordinate aggregate valuation profile; recovers prime support, leader, and endpoint valuations.
+- [four_star_product_valuation_audit.py](../four_star_product_valuation_audit.py) — bounded regression of the M-114 decoder (800 admissible local states through endpoint valuation 16).
