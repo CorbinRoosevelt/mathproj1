@@ -215,3 +215,6 @@ The implementation-level literature supplement has been reconciled against the f
 - [M-124: matching/face hypotenuse gcd matrix](MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md) — the exact mixed gcd matrix, with three pairwise-coprime overlap factors and square products of its diagonal and all entries.
 
 - [Nine-area content / balanced cross-gcd coprimality audit](NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md) — main-branch scan across M-75/M-83/M-142 and M-153/M-164/M-171 proves gcd(Γ, B)=1: area common content requires unequal ordinary-edge endpoint valuations, while the corrected 81-gcd factor requires balanced endpoints. No E1 or nonexistence conclusion.
+
+
+- [M-175: six matching legs / nine primitive areas quotient orientation crosswalk](SIX_LEG_NINE_AREA_QUOTIENT_ORIENTATION_CROSSWALK_2026-12-11.md) — the exact squareclass \([L_6/\Pi_A]=[NPDZ]\); on odd physical-support primes it distinguishes edge-leading from D-leading diagonal atoms, and it gives the balanced-prime parity \(c+\alpha\) outside \(N_{\rm odd}\). Exact cross-theorem identity; no E1 or nonexistence conclusion.
