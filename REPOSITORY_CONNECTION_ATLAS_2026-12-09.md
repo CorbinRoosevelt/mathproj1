@@ -611,3 +611,10 @@ c_1=
 So \(c_1\) is the physical opposite-edge class \(Z=[eq_A]\), with a 2-adic correction determined by which of \(B,C\) has smaller 2-adic valuation. This is a concrete bridge between the old \(Q(i)\)-twist project and the six-atom K4 framework. It does not yet identify \(c_2,c_3\), nor does it identify the old genus-17 Selmer descent with the newer genus-five Kummer system.
 
 See [M-95](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md), its [finite audit](legacy_gaussian_twist_atom_crosswalk_audit.py), and the source definitions in [cuboid/model.py](cuboid/model.py).
+
+
+## 13. Main-branch update: the BC atom is the only shared 3/5 support channel (M-96)
+
+M-95 gives the legacy Gaussian twist support window \(\{e,q_A\}\). M-92 says a 3- or 5-divisor of the fifth-factor weighted sums \(VE\pm UG\) must divide the physical edge \(B\), whose atom support is \(\{v,e,q_B\}\). The two windows intersect only in \(e=\gcd(B,C)\). For 5, M-75's unique-atom theorem gives the full six-atom possibility table; for 3, the q-atoms are units. This is a precise local-support alignment, not a theorem that 3 or 5 actually divides the weighted sums when it occurs in \(e\).
+
+See [M-96](LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md), [M-95](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md), and [M-92](WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md).
