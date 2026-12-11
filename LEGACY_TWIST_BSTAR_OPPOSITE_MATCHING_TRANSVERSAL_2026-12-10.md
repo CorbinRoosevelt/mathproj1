@@ -2,7 +2,7 @@
 
 **Claim:** M-98  
 **Date:** 2026-12-10  
-**Status:** exact combinatorial support corollary of M-92 and M-97. It is a localization of possible prime overlap, not a valuation equality or obstruction.
+**Status:** exact combinatorial support corollary of M-75, M-92, and M-97. It is a localization of possible prime overlap, not a valuation equality or obstruction.
 
 ## 1. The three twist support windows
 
@@ -35,7 +35,7 @@ Intersecting each legacy twist window with the B-star gives
 \end{aligned}}
 \tag{1}
 \]
-The B-star is therefore a transversal of the three physical opposite-edge matchings: it selects exactly one atom from each matching, and that selected atom is the only possible overlap of the corresponding legacy twist coordinate with the fifth-factor weighted-sum support.
+The B-star is therefore a transversal of the three physical opposite-edge matchings: it selects exactly one atom from each matching, and that selected atom is the only possible 5-adic overlap of the corresponding legacy twist coordinate with the fifth-factor weighted-sum support. The separate 3-adic overlap is described in Section 3.
 
 ## 2. The 5-adic state table
 
