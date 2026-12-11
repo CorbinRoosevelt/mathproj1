@@ -840,15 +840,15 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "3b583ecf9dcf1f2db381022f9c8b4e51e4f85ec2",
-      "size_bytes": 71330,
+      "blob_sha": "f695905090a7e64c6a9d039c06db3b74c965a851",
+      "size_bytes": 71790,
       "description": "Canonical catalog updated to include research-tool literature supplement."
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "0abe1285662c397704a7fc48e6eeabb3ed6e04d1",
-      "size_bytes": 109649,
+      "blob_sha": "1369a627f602d3a06582d677cb7cc189b3225e40",
+      "size_bytes": 110810,
       "description": "Research status updated with sweeping tool literature findings."
     },
     {
