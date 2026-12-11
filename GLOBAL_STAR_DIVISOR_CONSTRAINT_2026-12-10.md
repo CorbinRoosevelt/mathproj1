@@ -123,6 +123,6 @@ Run `global_star_divisor_audit.py`. It exhausts all singleton and two-vertex val
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — overarching theorem-family architecture.
 
 
-## M-92 scalar product-parity corollary
+## M-107 scalar product-parity corollary
 
 Summing the three positive weighted-star leg valuations gives an odd integer at every odd p|N: 3r for singleton support, or 3r-s when the leader valuation is r and the other endpoint valuation is s. Therefore the product of all six normalized matching-triangle legs has odd p-adic valuation at every p|N, and its gcd with N_odd is exactly N_odd. This is a scalar consequence of the weighted profile, not a stronger local classification. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and odd_six_leg_product_parity_audit.py.
