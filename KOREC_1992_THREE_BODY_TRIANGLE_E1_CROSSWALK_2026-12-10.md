@@ -222,11 +222,6 @@ Korec's Theorem 3.2 remains exactly the face equation B^2+C^2=G^2 and does not d
 The AMRAL 2026 body-diagonal paper independently reworks the common-hypotenuse Gaussian allocation picture and extends its case analysis to (g=p^2q). This confirms that the 3-body Gaussian allocation and conjugate-state distinctions are established prior art; its 22 open orbits are a finite unresolved frontier, not an exclusion. Its 2-adic seven-state lemma may be translated into the repository's (q_A,q_B,q_C) primitive normalizations, but no such exact translation is yet proved. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md.
 
 
-## Korec Theorem 5.1 composed with the physical atom equality case (M-95)
+## Korec Theorem 5.1 composed with the physical atom equality case (M-110)
 
-Korec's Theorem 5.1 (p. 579) excludes a prime-power body diagonal. M-94 proves that the equality case omega(N_odd)=4 would force D=p_D^d. Thus Korec's prior-art theorem eliminates the entire four-prime boundary once M-80's edge-prime incidence input is assumed, giving M-95: omega(N_odd)>=5. This is a new repository cross-source deduction, not a new Korec theorem. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
-
-
-## Korec Theorem 5.1 composed with the physical atom equality case (M-95)
-
-Korec's Theorem 5.1 (p. 579) excludes a prime-power body diagonal. M-94 proves that the equality case omega(N_odd)=4 would force D=p_D^d. Thus Korec's prior-art theorem eliminates the entire four-prime boundary once M-80's edge-prime incidence input is assumed, giving M-95: omega(N_odd)>=5. This is a new repository cross-source deduction, not a new Korec theorem. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+Korec's Theorem 5.1 (p. 579) excludes a prime-power body diagonal. M-109 proves that the equality case omega(N_odd)=4 would force D=p_D^d. Thus Korec's prior-art theorem eliminates the entire four-prime boundary once M-80's edge-prime incidence input is assumed, giving M-110: omega(N_odd)>=5. This is a new repository cross-source deduction, not a new Korec theorem. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
