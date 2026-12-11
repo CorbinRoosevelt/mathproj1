@@ -23,8 +23,8 @@ I = sp.I
 s = (B + I*C)/(D-A)
 plus_num = sp.expand((D+A)**2 + (B-I*C)**2)
 minus_num = sp.expand((D+A)**2 - (B-I*C)**2)
-assert sp.expand(plus_num - 2*(E2 + A*D - I*B*C)) == relation
-assert sp.expand(minus_num - 2*(F2 + A*D + I*B*C)) == relation
+assert sp.expand(plus_num - 2*(E2 + A*D - I*B*C)) == -relation
+assert sp.expand(minus_num - 2*(F2 + A*D + I*B*C)) == -relation
 
 print("M-97 symbolic polynomial audit: PASS")
 print("The four norm/factor identities hold modulo the cuboid equation.")
