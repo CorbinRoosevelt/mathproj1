@@ -574,3 +574,8 @@ The five-branch scope and integrity snapshot is recorded in `BRANCH_REFRESH_AUDI
 ## Six-leg product parity constraint (M-92)
 
 For every odd p|N, the product of all six normalized legs in the three matching-derived primitive triangles has odd p-adic valuation. The proof splits into singleton support (total 3r) and a two-vertex gcd-atom support (total 3r-s for leader valuation r>s). Equivalently, the gcd of N_odd with this six-leg product is exactly N_odd. This is a global integer constraint derived from M-83's weighted star, not a contradiction; no claim is made that the quotient by N_odd is a global square. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md.
+
+
+## Four-prime equality rigidity (M-94)
+
+The M-93 incidence lower bound has now been sharpened at equality. Assuming M-80, if omega(N_odd)=4, the four primes are all present on A,B,C; exactly one is a singleton-support prime there, and D>1 forces that prime also to divide D. It is therefore the only prime of D, so D=p_D^d, the unique diagonal gcd atom is q_X, and reduction of the cuboid equation modulo p_D gives p_D congruent to 1 mod 4. The remaining three prime labels have exactly three possible pair-support multisets (up to swapping B,C): {AB,AC,BC}, {AB,AC,AC}, {AB,AB,AC}. This is conditional equality rigidity, not omega(N_odd)>=5. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md; the support enumeration is audited by four_prime_equality_rigidity_audit.py.
