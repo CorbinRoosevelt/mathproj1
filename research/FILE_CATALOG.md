@@ -54,7 +54,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 109 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+`research/sources.json` — 141 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, semi-perfect/K3 antecedents, and the 2026-12-10 star-divisor prior-art audit.
 
 ## Primary global arithmetic routes
 
