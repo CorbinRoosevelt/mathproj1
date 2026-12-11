@@ -2,6 +2,10 @@
 
 All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md).
 
+## M-146 — product-only signed-channel square transfer theorem
+
+In the product-only branch, let d_{++}=gcd(a+b,m_0+n), h_{1,z}=gcd(h_1,z), and let n_{++} denote the full d_{++}-supported part of n. The corrected local valuation table gives the exact identity z_{++}=h_{1,z}r_{++}^2, hence gcd(r,d_{++})^2 gcd(h_1,z) divides z. This links the one-coordinate support split to one signed Gaussian gcd channel. Hand proof by the complete local case split; companion regression passed 2,355 exact exponent cases. Candidate-new relative to inspected sources only. It is a necessary condition in the product-only branch, not a branch elimination, E1 proof, or nonexistence result. The universal master-tuple E1 obstruction remains the sole primary priority. Full proof: [M-146](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md).
+
 ## M-145 — E1-root-resolved nine-triangle incidence theorem
 
 For a hypothetical cuboid, define d_{X,+}=gcd(q_X,r_+) and d_{X,-}=gcd(q_X,r_-) for X=B,C, where R_E/H=r_+^2, L_E/H=r_-^2 and gcd(r_+,r_-)=1. The four d-factors are pairwise coprime, d_{X,+}d_{X,-}=Delta_X, and their product K_E=Delta_B Delta_C=gcd(q_Bq_C,r_+r_-). M-144's face-area row F_BC and matching-area row M_A, after their explicit baseline factors are removed, both equal K_E. Its body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. M-128/M-141 further place each resonance prime's full q_X-primary part on exactly one E1 root. This is a new candidate cross-network interface relative to the inspected corpus, not a proof of E1 or cuboid exclusion. Full proof: [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
