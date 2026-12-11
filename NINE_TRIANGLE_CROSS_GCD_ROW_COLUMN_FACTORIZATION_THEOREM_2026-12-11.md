@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-144  
-**Status:** exact hand-proved theorem for every hypothetical primitive positive perfect cuboid with integral face and space diagonals. Candidate-new refinement of M-143 relative to the inspected literature; no absolute priority claim. It does not prove E1 or nonexistence.
+**Status:** row/column identities with proof-audit pending (M-153) in the matching-square-root support case. Candidate-new refinement relative to the inspected literature; no absolute priority claim. It does not prove E1 or nonexistence.
 
 ## 1. Setup
 
