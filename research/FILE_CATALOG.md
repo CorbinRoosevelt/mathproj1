@@ -1,3 +1,6 @@
+## Eighteen-product / area-ratio squareclass redundancy audit
+- [Exact redundancy audit](../EIGHTEEN_PRODUCT_AREA_RATIO_SQUARECLASS_REDUNDANCY_AUDIT_2026-12-11.md) — proves \([\Pi_A\Pi_H]=[\Pi_A/\Pi_H]=[2P]\); the M-172 aggregate and the existing area/hypotenuse ratio are the same squareclass. Primewise, the minimum-endpoint bit and M-173's leader bit are complementary on \(N_{\rm odd}\), not independent invariants. No new M-number or obstruction.
+
 ## Six-leg / eighteen-network squareclass closure audit
 - [Exact closure and redundancy audit](../SIX_LEG_EIGHTEEN_NETWORK_SQUARECLASS_CLOSURE_AUDIT_2026-12-11.md) — M-172 and M-173 yield [L6]=[2N], with the atom class P cancelling. This is already implicit in M-161's direct product formula, so it is recorded as a cross-network consistency result rather than a new M-theorem. Targeted literature search found no exact external statement; no obstruction follows.
 
