@@ -185,3 +185,8 @@ Primary-source depth varies:
 - Search-engine absence is not a proof of novelty. Exact priority searches across all languages, books, theses, proceedings and unpublished work remain incomplete.
 
 For every tool family, the source registry should be treated as the canonical record of what was read, what was only abstract/metadata inspected, and what was not independently replayed. This atlas is a map to avoid redoing known work, not a novelty certificate.
+
+
+## 6. Implementation-level literature crosswalk
+
+A detailed tool-by-tool review of the actual Python modules, scripts, exact audits, and Lean files has been added in [RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md](RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md). It adds primary-source comparisons for Gaussian Pythagorean groups, two-cover genus-five descent, Mordell–Weil sieve implementation, geometric quadratic Chabauty coefficient bounds, and certificate-oriented Lean formalization. The main conclusions are that the general methods are established; the possible repository-specific content lies in exact cuboid coordinate maps, six-triangle compatibility, and independently checked certificates with clearly delimited scope.
