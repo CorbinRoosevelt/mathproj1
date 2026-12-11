@@ -728,3 +728,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Five-prime common-core constraint (M-115)
 - [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md) — conditional synthesis of M-110 and M-114: at least five odd primes divide all four vertex-star products simultaneously.
+
+## Global-constraint literature audit
+- `GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md` — primary-source comparison of M-75, M-80, M-83, and M-106–M-115; separates established prior art, derived corollaries, conditional compositions, and candidate cross-coordinate contributions.
