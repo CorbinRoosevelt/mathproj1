@@ -140,13 +140,13 @@ This is a genuine interface between the six-atom matching factorization (M-116),
 - It does not improve the known lower bound on the number of prime divisors of the space diagonal, and it does not prove E1 or perfect-cuboid nonexistence.
 - Its hypotheses include the integral space diagonal \(D\); it is not a theorem for arbitrary Euler bricks.
 
-## 5. Literature and novelty boundary
+## 6. Literature and novelty boundary
 
 The literature comparison searched for the exact normalized hypotenuses \(EF/K_A,EG/K_B,FG/K_C\), their product, and an explicit square root involving the six physical gcd atoms. The inspected sources include the derived-triangle/congruent-number construction of Asiryan, the common-hypotenuse framework of Korec and the recent AMRAL programme, and classical analyses of the Pythagorean triangles in a cuboid. They establish the constituent triangle identities, common-hypotenuse structures, and prime restrictions, but the exact square-product identity (1)–(4) was not located in the searched material. The repository search likewise found the square product of the three normalizers and the individual derived triangles, but not this hypotenuse-product theorem.
 
 This is therefore a **candidate novel synthesis relative to the inspected corpus**, not an absolute priority claim. The underlying algebra is elementary once the six-atom normalizers are known; the contribution is the exact integer square-root law coupling the three primitive matching hypotenuses. A broader MathSciNet/zbMATH and multilingual priority search remains outstanding.
 
-## 6. Dependencies and crosslinks
+## 7. Dependencies and crosslinks
 
 - PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md: first matching-derived triangle and its exact normalizer.
 - THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md: all three \(K_A,K_B,K_C\) normalizers.
