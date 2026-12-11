@@ -1,3 +1,7 @@
+## Cross-theorem scan: K3 common twist versus M-126 determinant bit
+
+There is no dependency arrow from the M-20 H3 quotient to the M-126 determinant parity: for \(r,s,t\) odd and \(r=1+2a,s=1+2b,t=1+2c\), the normalized determinant bit is \(ab+ac+bc\), which changes on H3's kernel vector \((1,1,1)\). The stacked map \((H_3;1,1,1)\) has rank three, so a normalizing sum bit would suffice abstractly. The repository does not identify that sum bit with M-97/M-100's arithmetic total-twist normalizer. Audit: `K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md`.
+
 ## Scan audit: balanced-prime extension already present
 
 The candidate local formula \(v_p(\Pi_{18})=7c+4\alpha\) at \(p\mid v,x_E\) (cyclically \(u,x_F\), \(e,x_G\)) is already derived in §4 of CROSS_GCD_ENERGY_EIGHTEEN_NETWORK_SQUARECLASS_CROSSWALK_2026-12-11.md from M-171's area and hypotenuse valuation vectors. This scan adds no dependency theorem; it records that the apparent gap is closed and that the M-172 domain is intentionally \(N_{\rm odd}\). Audit: BALANCED_EIGHTEEN_TRIANGLE_GAP_FALSE_POSITIVE_AUDIT_2026-12-11.md.
