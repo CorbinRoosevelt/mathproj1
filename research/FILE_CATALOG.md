@@ -791,4 +791,4 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 ## Nine-triangle cross-network gcd determinants (M-126)
-- [NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — exact determinant factorizations for face/body and matching/face cross-gcd matrices through the common nonnegative cubic \(\Phi(r,s,t)=1-rs-rt-st+2rst\), including singularity criteria.
+- [NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — exact determinant factorizations for face/body and matching/face cross-gcd matrices through the common nonnegative cubic \(\Phi(r,s,t)=1-rs-rt-st+2rst\), including singularity criteria and the sharper zero/8/140 determinant gap.
