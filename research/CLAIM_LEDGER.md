@@ -637,3 +637,8 @@ See [GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md](../GLOBAL_CONSTRAINTS_LI
 
 
 M-109's equality-case classification is now included in the literature audit: its combinatorial support-pattern classification is a repository result conditional on M-80, while Korec 1992 Theorem 5.1 is prior art for excluding the resulting prime-power diagonal. See `GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md`.
+
+
+## Research-tool literature audit (2026-12-10)
+
+The broad method-level prior-art map is in [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md). Key distinctions: Peschmann's master-tuple/E1/Gaussian gcd architecture is prior art; Gaussian prime orientations and free-abelian Pythagorean-triple groups are known for individual triangles; elliptic/Kummer/descent and fixed-fiber sieves are established tools. The candidate cuboid-specific contributions are the exact physical six-atom dictionary, F2 visibility matrices, six-triangle shared-side Gaussian gluing, and physical-atom to torsion/Kummer/E1 coordinate maps. Do not advertise the underlying general methods as new.
