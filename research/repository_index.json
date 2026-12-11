@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "75ace4eea2d934e73933cdb51d67540f744ab206",
-  "count": 246,
+  "count": 247,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -352,6 +352,12 @@
       "category": "computational_script"
     },
     {
+      "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+      "blob_sha": "cd21c719adb59db4fdeafe34d94bd7d0ec4645de",
+      "size_bytes": 5021,
+      "category": "research_note"
+    },
+    {
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
@@ -359,8 +365,8 @@
     },
     {
       "path": "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-      "blob_sha": "ae7806a2dca03ea850e02c589493f13131515f46",
-      "size_bytes": 6048,
+      "blob_sha": "aa82c6299aa4a88d4310deb333d2a3f779341f02",
+      "size_bytes": 6555,
       "category": "research_note"
     },
     {
@@ -371,8 +377,8 @@
     },
     {
       "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
-      "blob_sha": "fa866bd880bb6317363f493b3b1c5c7971bb1724",
-      "size_bytes": 8786,
+      "blob_sha": "62d41be427c106864118212f2463383d43e28ab0",
+      "size_bytes": 9133,
       "category": "research_note"
     },
     {
@@ -545,8 +551,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
-      "size_bytes": 13089,
+      "blob_sha": "7b178cbe1312c337afcdc2950b9b663f8780e6c6",
+      "size_bytes": 14069,
       "category": "research_note"
     },
     {
@@ -671,8 +677,8 @@
     },
     {
       "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
-      "blob_sha": "487ab01fcf05beed03587a6f4551fd3756ffef1b",
-      "size_bytes": 11084,
+      "blob_sha": "38eccdff23c9b8bccc4c5ae7259f16fdbfbcc33a",
+      "size_bytes": 11722,
       "category": "research_note"
     },
     {
@@ -725,8 +731,8 @@
     },
     {
       "path": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
-      "blob_sha": "daf785d4a90700bb46c6718ee1928f521952dc18",
-      "size_bytes": 20529,
+      "blob_sha": "bca51fc3b947e129b35cee085efe6885419e5c44",
+      "size_bytes": 22191,
       "category": "research_note"
     },
     {
@@ -1043,8 +1049,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a9c423769f98c25c88d8f48fc57ed44007359153",
-      "size_bytes": 39380,
+      "blob_sha": "dda72ecc778230acc861c38c2e724bb6434f55d2",
+      "size_bytes": 40627,
       "category": "research_note"
     },
     {
@@ -1085,14 +1091,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "30fc548650c6c6219b8278265167c9636baee6d6",
-      "size_bytes": 60161,
+      "blob_sha": "141dcaaa7bf22b66f6f3d629273481fc9c294efe",
+      "size_bytes": 62378,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "724ae984dbd47464efc49e044ecb5d2972191572",
-      "size_bytes": 112149,
+      "blob_sha": "0dfb961a04bee2096d80db8aa451a01608d3f46e",
+      "size_bytes": 117303,
       "category": "structured_data"
     },
     {
@@ -1109,20 +1115,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "99837231bf03fefb9c2ab77fb71e3b3d4756f8e1",
-      "size_bytes": 48339,
+      "blob_sha": "4688490d3b0782e17b146cbaa1ca3c5966a9bfdb",
+      "size_bytes": 49240,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "ad6cccc0e200e71e2e6a8bb79135d7e93f47fdc4",
-      "size_bytes": 152984,
+      "blob_sha": "45948a6e2960610c5de4e19ed6082369f0773fbf",
+      "size_bytes": 153239,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4278f9ddbbdbed7d4e6ca6e071bff4895cfc55b4",
-      "size_bytes": 92617,
+      "blob_sha": "2a49bc97dd7374f8deb9715fcc47f838bf255778",
+      "size_bytes": 94393,
       "category": "research_note"
     },
     {
