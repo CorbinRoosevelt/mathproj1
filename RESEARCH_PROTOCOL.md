@@ -121,8 +121,8 @@ Avoid spending a long session refining a narrow branch while a more global branc
 
 ## 8. Repository and communication discipline
 
-- Make changes only on `research/internet-update-2026-12-09`.
-- Never modify `main`.
+- Make new research changes on canonical `main` (the three-parent consolidation completed 2026-12-10). The older instruction to work only on `research/internet-update-2026-12-09` and never modify `main` is historical and superseded.
+- Preserve the `ccr-...` and `research/internet-update-...` branches as historical backups; do not rewrite or delete them. The external `968-fibers-(Cipollini)` snapshot remains separate.
 - Keep proofs, code, and status labels together; link every audit script from its note.
 - After a commit, fetch the committed files and inspect their content. For important changes, fetch the commit metadata too.
 - When priority or claim status changes, update research/STATUS.md, research/CLAIM_LEDGER.md, research/claims.json, research/DEPENDENCY_MAP.md, and README together. Do not append another competing priority to the chronological handoff; add only a concise archival correction when needed.
