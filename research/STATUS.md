@@ -714,3 +714,7 @@ x_E=E/(vq_C),\quad x_F=F/(uq_B),\quad x_G=G/(eq_A),
 \qquad (h_A,h_B,h_C)=(x_Ex_F,x_Ex_G,x_Fx_G).
 \]
 Consequently their product is the explicit integer square \((x_Ex_Fx_G)^2\). This is a new cross-matching factorization/parity law relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. Composing with the branch-independent M-83 valuation-star theorem further gives \(\gcd(N,x_Ex_Fx_G)=1\) for \(N=\operatorname{sf}(ABCD/2)\). See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
+
+## Cross-network theorem M-118 (2026-12-11)
+
+Added SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md. Combining M-116's matching-hypotenuse square product (h_Ah_Bh_C=Z^2) with M-117's body-hypotenuse gcd lattice gives (H_AH_BH_C=D^2T), (T=gcd(H_A,H_B,H_C)), and hence the exact six-hypotenuse identity (h_Ah_Bh_CH_AH_BH_C=(DZ)^2T). Thus the squarefree class of the product of all six primitive hypotenuses is precisely sf(T). Since M-116 gives gcd(Z,sf(ABCD/2))=1 and D is odd, gcd(Z,D)=1. This is an exact synthesis of the matching and body triangle networks, not a nonexistence result. The prior-art review is targeted, not exhaustive.
