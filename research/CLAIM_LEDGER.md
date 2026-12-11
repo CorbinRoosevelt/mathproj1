@@ -1,6 +1,6 @@
 ## M-149 — product-only nine-area content energy
 
-**Statement.** For a hypothetical primitive positive perfect cuboid in the ordered M-146 product-only/master-tuple branch, let h1=h1,x h1,y h1,z be its one-coordinate content, let A_9 be the nine primitive face/body/matching triangle areas, and let n|h1 with n_X=gcd(n,h1,X). Then
+**Statement.** For a hypothetical primitive positive perfect cuboid in the ordered M-146 product-only/master-tuple branch, let h1=h1,x h1,y h1,z be its one-coordinate content, let A_9 be the nine primitive face/body/matching triangle areas, and let n|h1 with n_x=gcd(n,h_{1,x}), n_y=gcd(n,h_{1,y}), and n_z=gcd(n,h_{1,z}). Then
 \[
 \prod_{U\in\mathcal A_9}\gcd(n,U)=n_x^6n_y^6n_z^3\gcd(n_x,g_v)^3\gcd(n_y,g_u)^3\gcd(n_z,\Omega_A)^3\gcd(n_z,\Delta_A)^2.
 \]
