@@ -215,3 +215,19 @@ M-91 derives the affine gluing relation for the fifth elliptic factor's Kummer v
 
 
 M-91 also composes the fifth-factor map with M-28's sparse local edge image: its rank-two linear part identifies opposite sum-K4 edges in pairs, while M-46's four-quotient map remains injective on the seven admissible local states. This is a deterministic coarsening, not new local discrimination.
+
+
+## Component crosslinks M-83–M-87 (2026-12-10)
+
+- **M-83 — weighted K4 star reconstruction.** For odd \(p\mid N\), the three normalized legs at the valuation-leading physical vertex have profile \((r+s,|r-s|,|r-s|)\) on a two-vertex atom support, or \((r,r,r)\) on singleton support. The star identifies the supporting atom and recovers both endpoint valuations. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
+- **M-84 — physical S4 edge representation.** The four square-coordinate labels induce the natural six-edge permutation representation of \(S_4\); the first three M-22 star observations form an invariant quotient block. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
+- **M-85 — Euclid-factor parity.** The selected Kummer-T valuation sign determines the parity of the selected matching-triangle Euclid factor; on q_A it also controls the M-42 Gaussian \(G_+\) channel. See WEIGHTED_STAR_EUCLID_FACTOR_PARITY_2026-12-10.md.
+- **M-86 — exact selected-leg allocation.** Each matching-derived primitive triangle has exactly one \(p\)-divisible leg; the weighted star and Kummer index/sign determine which Euclid factor carries \(p\). See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
+- **M-87 — q_A Gaussian orientation synchronization.** The two Gaussian orientation signs and the two unit half-angle residues have the same product; their common sign is determined up to simultaneous flip, completing the matching-triangle Euclid factors. See Q_A_GAUSSIAN_TORSION_ORIENTATION_SYNCHRONIZATION_2026-12-10.md.
+
+## Component crosslinks M-92–M-95 (2026-12-10)
+
+- **M-92 — fifth-factor weighted-sum prime support.** Every odd prime dividing either fifth-quotient weighted sum divides the physical B edge or is \(1,7\bmod8\); therefore primes \(3,5\bmod8\) in those sums are confined to the B-star support. See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
+- **M-93 — omitted-character opposite-edge pairing.** The six genus-five half-function characters are paired by addition of the omitted triple character; the stabilizer is \(S_4\), and its six-point action is the natural K4 edge action. See GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
+- **M-94 — shared triangle-incidence factorization.** The physical derived-triangle character map \(T\) and the genus-five fifth-factor map \(\Phi\) both factor through the same K3 vertex-edge incidence matrix \(H\): \(T=HO\), \(\Phi=H\Pi\). Their compressed common-twist kernels agree, but their arithmetic inputs are not identified. See PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md.
+- **M-95 — legacy Gaussian twist to physical matching class.** The old twist coordinate \(c_1=[(B+iC)/(D-A)]\) is exactly \([2eq_A]\) or \([eq_A]\), selected by the 2-adic ordering of \(B,C\); it is the physical opposite-edge class \(Z=[eq_A]\) with the Gaussian unit correction. See LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md.
