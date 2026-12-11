@@ -15,7 +15,7 @@
   "claims": [
     {
       "id": "M-141",
-      "statement": "For a hypothetical primitive perfect cuboid, with R/H=r_+^2, L/H=r_-^2, H=q_Bq_C and gcd(r_+,r_-)=1, one has gcd(q_B,r_+r_-)=Delta_B and gcd(q_C,r_+r_-)=Delta_C. Hence the q_B/q_C part Delta_B Delta_C of the nine-hypotenuse diagonal overlap splits coprimely between the two E1 square roots. Every M-128 resonance prime p on q_X has v_p(D)>=2v_p(q_X), so the full p-primary part of q_X lies in exactly one E1 square root.",
+      "statement": "For a hypothetical primitive perfect cuboid, with R/H=r_+^2, L/H=r_-^2, H=q_Bq_C and gcd(r_+,r_-)=1, one has gcd(q_B,r_+r_-)=Delta_B and gcd(q_C,r_+r_-)=Delta_C. Hence the q_B/q_C part Delta_B Delta_C of the nine-hypotenuse diagonal overlap splits coprimely between the two E1 square roots. Every M-128 resonance prime p on q_X has v_p(D)>=2v_p(q_X), so the full p-primary part of q_X lies in exactly one E1 square root. Consequently M-140's diagonal overlap factors as Delta=Delta_A*gcd(H,r_+r_-), expressing its 2-, 3-, and 4-fold gcd energies through the two E1 roots.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid in the standard primitive master-tuple normalization satisfying the perfect space-diagonal square condition; q_B/q_C common-content and Smith-resonance primes",
       "evidence": "Exact hand proof using M-44, M-54, M-117/M-120 and M-128. No computation or Lean formalization claimed.",
