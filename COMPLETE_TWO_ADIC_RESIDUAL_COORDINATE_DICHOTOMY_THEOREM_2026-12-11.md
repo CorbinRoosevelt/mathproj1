@@ -93,7 +93,17 @@ x_G\equiv\epsilon_G\pmod8.
 \tag{4}
 \]
 
-The matching-derived triples with hypotenuses \(h_B=x_Ex_G\) and \(h_C=x_Fx_G\) are primitive Pythagorean triples. Their even legs have exact 2-adic valuation \(\delta_2\): the common matching normalizers contain \(e\), whose 2-adic valuation is \(\min(v_2(B),v_2(C))\), while all their other normalizing factors and \(A,D\) are odd. A primitive Pythagorean triple has hypotenuse \(5\pmod8\) when its even leg has valuation exactly \(2\), and \(1\pmod8\) when that valuation is at least \(3\). Hence
+The two primitive matching triples in question are
+\[
+\left(\frac{BD}{veq_Aq_C},\frac{AC}{veq_Aq_C},h_B\right),
+\qquad
+\left(\frac{CD}{ueq_Aq_B},\frac{AB}{ueq_Aq_B},h_C\right).
+\]
+Their hypotenuses are \(h_B=x_Ex_G\) and \(h_C=x_Fx_G\). The only even factor in either normalizer is \(e\), and
+\[
+v_2(e)=\min(v_2(B),v_2(C)),
+\]
+while \(u,v,q_A,q_B,q_C,A,D\) are odd. Thus in each displayed triangle the two leg valuations at \(2\) are exactly \(0\) and \(\delta_2\). In particular, their even legs have exact 2-adic valuation \(\delta_2\). A primitive Pythagorean triple has hypotenuse \(5\pmod8\) when its even leg has valuation exactly \(2\), and \(1\pmod8\) when that valuation is at least \(3\). Hence
 \[
 h_B\equiv h_C\equiv
 \begin{cases}
