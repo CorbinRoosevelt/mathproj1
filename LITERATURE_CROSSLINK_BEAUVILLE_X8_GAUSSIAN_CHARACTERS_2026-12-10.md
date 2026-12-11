@@ -265,3 +265,12 @@ The matching dimension is suggestive, but no canonical isomorphism has been esta
 ## K4 atom module and M-22 representation (M-84)
 
 Stoll–Testa's geometric S4 quotient acts on the four square-coordinate labels of the cuboid surface. Their six pair-sum forms are naturally the six K4 edges, which match the repository's six physical gcd atoms. M-84 transports this S4 action into the M-22 observation basis and identifies the star-incidence block. This is a formal geometric representation comparison only, not an arithmetic symmetry of the positive integer locus. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
+
+
+## 7. Exact bridge to the legacy Gaussian parameter (M-101)
+
+The legacy parameter in M-97 is not merely analogous to the modular parameter used above:
+\[
+s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi.
+\]
+Therefore the source-inspected modular twist classes are exactly \((d_1,d_2,d_3)=(2c_1,c_3,c_2)\). Combining with the physical dictionary gives \((d_1,d_2,d_3)=(2^{1+\epsilon}Z,X,Y)\). The quarter-character products are consequently \((d_2d_3,d_1d_3,2d_1d_2)\). This is a direct squareclass identification; it does not identify the legacy genus-17 covers with \(X(8)\) as curves or identify their Selmer groups. See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
