@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "bf06a6c385218be7292decdf70cb3fb8e8ec2bbd",
-  "count": 493,
+  "count": 494,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2960,6 +2960,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md",
+      "blob_sha": "f42d60441544ea3830f721a7dee13fd29a593678",
+      "size_bytes": 6151,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
