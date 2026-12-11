@@ -564,3 +564,6 @@ The legacy twist product is the common-twist normalizer:
 [c_1c_2c_3]=[2^\epsilon XYZ].
 \]
 The known \(2^\epsilon\) correction recovers the total matching product \(XYZ\), which selects the representative in the diagonal kernel of the pairwise-product map.
+
+
+The matrix \(H\) is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwise-product quotient \((X,Y,Z)\mapsto(XY,YZ,XZ)\), including its diagonal common-twist kernel. The common K3 interface is therefore the same operator as the opposite-edge squareclass quotient.
