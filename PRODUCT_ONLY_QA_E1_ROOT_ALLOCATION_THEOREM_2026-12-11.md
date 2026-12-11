@@ -95,13 +95,13 @@ The corrected local valuation table used in M-146 and the support-split correcti
 
 The strict-gap rows give either
 \[
-c=0,\quad v_p(r)=v_p(s)=v_p(h_{1,z})=0,
+c=0,\quad v_p(r)=0,\quad v_p(s)=M,\quad v_p(h_{1,z})=0,
 \]
 or
 \[
 c=2M,\quad v_p(r)=M,\quad v_p(s)=v_p(h_{1,z})=0.
 \]
-Since \(A=rs\), in the first row \(v_p(A)=0\), and in the second row \(v_p(A)=M\). In either row,
+Since \(A=rs\), in both rows \(v_p(A)=M\). In either row,
 \[
 v_p(q_A)=v_p(\gcd(z,\bar z))
 =\min\{c,\,2v_p(A)-c\}=0
