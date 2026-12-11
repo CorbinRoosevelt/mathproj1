@@ -16,9 +16,6 @@ SUPPORTS = tuple(
     for k in (1, 2)
     for s in combinations(VERTICES, k)
 )
-TARGETS = tuple(sorted((3, 2, 2), reverse=True))
-
-
 def degree_vector(prime_supports):
     return tuple(
         sum(vertex in support for support in prime_supports)
@@ -29,6 +26,7 @@ def degree_vector(prime_supports):
 def meets_edge_prime_counts(degrees):
     ordered = tuple(sorted(degrees, reverse=True))
     return ordered[0] >= 3 and ordered[1] >= 2 and ordered[2] >= 2
+
 
 def run():
     checked = 0
