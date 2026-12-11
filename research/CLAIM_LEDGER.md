@@ -1,3 +1,18 @@
+
+## M-171 — corrected nine-triangle area–hypotenuse cross-gcd energy
+
+**Question.** What is the missing contribution to M-143's 81-entry area–hypotenuse gcd product when an odd prime divides an ordinary atom and its corresponding normalized face hypotenuse?
+
+**Answer.** Let \(\mathcal B=\prod_p p^{12\min(c_p,\alpha_p)+3\min(2c_p,\alpha_p)}\), where the product is over primes simultaneously dividing \((v,x_E)\), \((u,x_F)\), or \((e,x_G)\), and \(c_p,\alpha_p\) are their respective valuations. Then
+\[
+\boxed{\mathscr C=D^9\Omega^9\Delta^4Z^3R^4\mathcal B,\qquad
+\operatorname{sf}(\mathscr C)=\operatorname{sf}(D\Omega Z\mathcal B).}
+\]
+At such a prime the area valuation vector is \((0,c,c,c,c,c+\alpha,0,0,2c)\); exactly three hypotenuses have valuation \(\alpha\), giving the cross-energy exponent \(12\min(c,\alpha)+3\alpha+3\min(2c,\alpha)\). The old M-143 formula is the special case \(\mathcal B=1\). The corresponding individual row/column corrections to M-144 are listed in M-171 §6.
+
+**Evidence/status.** Complete primewise hand proof in [M-171](../CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md). M-153 supplies an Euler-brick example with \(c=\alpha=1\), for which the omitted exponent is 15; it is not a perfect cuboid. M-154 proves the simultaneous square conditions are locally soluble at such a prime, so the global balanced-prime exclusion remains open. Targeted inspection of Roberts (2010), Plick (2017), Colman (1992), and Leech (1981) found no equivalent cross-energy correction. Candidate-new relative to inspected sources only; no absolute priority claim. No E1 proof or cuboid nonexistence result.
+
+
 ## M-163 — exact support overlap of the six-leg and nine-hypotenuse networks
 
 **Question.** Which primes in the early physical squarefree support (N_{\rm odd}) survive in the later nine-hypotenuse network?
