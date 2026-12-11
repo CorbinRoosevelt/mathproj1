@@ -633,3 +633,11 @@ Added GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md. It composes the exact
 
 The global star-divisor note packages M-83 into (\gcd(N_{\rm odd},L_{XY})=N_XN_Y) for all six normalized matching-triangle legs. The prior-art note compares this formulation with Roberts (2010), Plick (2017), and van Luijk's reviewed thesis. All five results have explicit scope and dependency limits in the claim ledger; M-108–M-110 remain conditional on M-80. See the five theorem notes and bounded audit scripts catalogued in `research/FILE_CATALOG.md`.
 
+
+## M-112 — cubic divisibility of the six normalized legs (2026-12-10)
+
+The weighted valuation-leader star gives an exponent refinement of M-107. Partition \(N_{\rm odd}\) into \(N_1\) (singleton vertex support) and \(N_2\) (two-vertex physical gcd-atom support). For the product \(\mathcal P\) of all six normalized legs in the three matching triangles,
+\[
+\boxed{N_1^3N_2^5\mid\mathcal P.}
+\]
+At a singleton prime the exact exponent is \(3r\), with \(r\) odd; at an atom prime it is \(3r-s\ge5\), with \(r>s>0\) and \(r+s\) odd. Hence \(N_{\rm odd}^3\mid\mathcal P\), and \(N_2^2\mid\mathcal P/N_{\rm odd}^3\). The proof is branch-independent and universal under the primitive cuboid hypotheses; the companion audit checks 456 admissible local valuation patterns through bound 12. This is a stronger necessary divisibility condition, not a contradiction: no independent upper bound for \(\mathcal P\) is known. See [CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md).
