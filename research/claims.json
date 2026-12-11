@@ -2369,6 +2369,44 @@
         "The theorem is a necessary structural identity and gives no nonexistence result.",
         "Novelty assessment is targeted rather than an absolute priority certificate."
       ]
+    },
+    {
+      "id": "M-125",
+      "statement": "For every hypothetical primitive perfect cuboid, let the nine primitive hypotenuses be the three face, three body-diagonal, and three matching-derived hypotenuses. If 𝔊₉ is the product of their 36 unordered pairwise gcds, Q=q_Aq_Bq_C, T=D/Q, Z=x_Ex_Fx_G, and R=gcd(h_A,h_B,h_C), then 𝔊₉=(DZ)^3 R^4 gcd(Q,T). Thus after dividing by the product (DZ)^3 of all nine hypotenuses, the squarefree kernel of the pairwise-gcd product is exactly sf(gcd(Q,T)); R and gcd(Q,T) are coprime.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; no E1, Kummer-rank, or computational hypothesis.",
+      "evidence": "Complete hand proof partitions the 36 unordered pairs into the three within-network blocks and three cross-network blocks. The within-face, within-matching, and within-body products are R, ZR, and D^3/Q^2; M-123 gives the face/body cross-block Q^2 gcd(Q,T); M-124 gives the matching/face cross-block (ZR)^2; and the matching/body block is 1 by gcd(D,Z)=1.",
+      "depends_on": [
+        "M-116",
+        "M-121",
+        "M-123",
+        "M-124"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+        "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "This is an exact aggregate structural identity, not a contradiction or nonexistence proof.",
+        "It does not force R=1, gcd(Q,T)=1, or T to be a square, and it does not prove E1.",
+        "The candidate novelty is the all-36-pairs aggregate and its normalized squarefree-kernel formula; the component gcd matrices are prior repository results.",
+        "Literature review is targeted, not an exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_aggregate_cross_network_synthesis_relative_to_inspected_corpus",
+        "prior_art": "The inspected primary sources establish the cuboid's seven-length equations, S3 symmetry and multisymmetric reductions, the three body-diagonal Pythagorean triangles, and classical prime restrictions. No exact product over all 36 pairwise gcds of the nine primitive face/body/matching hypotenuses, nor the normalized R^4 gcd(Q,T) factorization, was located.",
+        "connection": "M-123 and M-124 provide the two nontrivial cross-network gcd matrices; M-121 supplies the nine-hypotenuse product (DZ)^3; the within-network gcd products and the all-unit matching/body block complete the 36-pair partition.",
+        "confidence": "moderate",
+        "caveats": [
+          "The theorem is a synthesis of established component identities, not an independent Diophantine obstruction.",
+          "Targeted primary-source review only; absolute priority is not claimed.",
+          "No perfect-cuboid nonexistence consequence."
+        ]
+      }
     }
   ],
   "consolidation": {
