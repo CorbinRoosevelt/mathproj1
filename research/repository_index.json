@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "40732b792eb40306a88d2b8fbd9d0ed5f3477dc7",
-  "count": 474,
+  "count": 475,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -395,8 +395,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "4e2e23dce3a5e86edd68dc5321c9954ca7966473",
-      "size_bytes": 54429,
+      "blob_sha": "325d690cc7bd6e31bda397c6f39efa145b00b33f",
+      "size_bytes": 54890,
       "category": "knowledge_base"
     },
     {
@@ -2022,8 +2022,14 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "81f61e04414a3b3181a5021909e66a779a5141eb",
-      "size_bytes": 24831
+      "blob_sha": "640463a6d5f7fa22bf9cecb036dbaf1f1d5893a9",
+      "size_bytes": 25587
+    },
+    {
+      "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
+      "category": "research_note",
+      "blob_sha": "10d00eea6c961594d6884d3dc906f7b5035c4dbf",
+      "size_bytes": 15435
     },
     {
       "path": "research/CLAIM_LEDGER.md",
@@ -2051,20 +2057,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "dbc05d44b65df5a7334b2fc973ad128807ec5662",
-      "size_bytes": 70939,
+      "blob_sha": "3b583ecf9dcf1f2db381022f9c8b4e51e4f85ec2",
+      "size_bytes": 71330,
       "category": "knowledge_base"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "4c286cb4c47fdc833316e17ea4ca587e4b24d968",
-      "size_bytes": 154012,
+      "blob_sha": "1d0d77af2f43aa6d6b061345685129c00a0d2bed",
+      "size_bytes": 157957,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "f5e66d5b2676635b5a47d311e877a3d33d063299",
-      "size_bytes": 108700,
+      "blob_sha": "0abe1285662c397704a7fc48e6eeabb3ed6e04d1",
+      "size_bytes": 109649,
       "category": "knowledge_base"
     },
     {
