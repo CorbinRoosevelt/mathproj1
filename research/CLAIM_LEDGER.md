@@ -2,6 +2,16 @@
 
 M-80's external Lean theorem now has a successful CI core build at its theorem-introducing commit. M-108/M-109/M-110/M-113/M-115 are no longer conditional on an unbuilt input; see [the complete M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-81 remains conditional on the unverified Sato geometric input.
 
+## M-146 — product-only signed-channel square transfer theorem
+
+**Statement.** In the product-only normal form, for the signed gcd factor d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then the exact primewise identity is v_p(z)=v_p(h_{1,z})+2v_p(r) for every p|d_{++}; equivalently z_{++}=h_{1,z}r_{++}^2. In particular gcd(r,d_{++})^2 gcd(h_1,z)|z.
+
+**Status/evidence.** Hand proof from the corrected product-only/master-tuple local valuation table. The companion regression passed 2,355 exact exponent cases; this is a transcription check, not an independent proof of the source table or a Lean build.
+
+**Literature assessment.** Peschmann's master-tuple paper supplies the signed Gaussian gcd channels, and Kantharr's Lean source supplies the product-only normal form and local two-coordinate valuation lemmas. Targeted inspection did not locate this exact cross-program square decomposition. Candidate-new relative to the inspected corpus only; no exhaustive priority search.
+
+**Limit.** Necessary condition in the product-only branch only. It does not eliminate a support stratum, prove E1, or prove cuboid nonexistence. See [M-146](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md).
+
 ## M-145 — E1-root-resolved nine-triangle incidence theorem
 
 **Statement.** Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, let d_{X,±}=gcd(q_X,r_±), X=B,C, for the coprime Brahmagupta square roots R_E/H=r_+² and L_E/H=r_-². The four d-factors are pairwise coprime and d_{X,+}d_{X,-}=Delta_X. Their product Delta_B Delta_C is measured by both normalized row energies R(F_BC)/(q_Bq_C)^3 and R(M_A)/((q_A T)^3 Omega_B^3 Omega_C^3); the H_B,H_C columns recover Delta_B² and Delta_C² separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.
