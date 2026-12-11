@@ -135,7 +135,7 @@ v_p(\mathscr E_{\mathcal A}(n))
 =\sum_{U\in\mathcal A_9}\min\{k,v_p(U)\}.
 \tag{3}
 \]
-Every prime dividing \(h_1\) divides exactly one of \(x,y,z\), and the product-only/master-tuple support crosswalk places these three cases on the physical atoms \(v,u,q_A\), respectively. The endpoint valuations on each such atom are unequal.
+Every prime dividing \(h_1\) divides exactly one of \(x,y,z\), and the product-only/master-tuple support crosswalk places these three cases on the physical atoms \(v,u,q_A\), respectively. The diagonal atom q_A has unequal endpoint valuations. On the ordinary atoms v and u, endpoint valuations are unequal for primes inside the master gcd g but can be equal for primes outside g; both cases are included below.
 
 ### 3.1. The \(x\)-only case: the ordinary \(AB\)-atom
 
@@ -144,18 +144,19 @@ Suppose \(p\mid h_{1,x}\). Then \(p\mid v=\gcd(A,B)\), \(p\nmid C\), and \(p\nmi
 \alpha=v_p(A),\qquad \beta=v_p(B),\qquad
 c=\min(\alpha,\beta),\qquad \delta=|\alpha-\beta|.
 \]
-The ordinary-edge support theorem gives \(\alpha\ne\beta\), and the product-only valuation identity gives
+The product-only valuation identity gives
 \[
 v_p(h_{1,x})=v_p(v)=c.
 \]
-The p-valuations of the nine areas, in the order fixed above, are
+If \(\alpha\ne\beta\), the nine area valuations are exactly
 \[
 (\delta,\alpha,\beta,\alpha,\beta,c,\delta,\delta,\alpha+\beta).
-\tag{4}
 \]
-Indeed, \(v_p(E)=c\) because \(E^2=A^2+B^2\) has two terms of unequal p-valuation; \(F,G,q_A,q_B,q_C,u,e\) are p-units. The displayed area valuations then follow directly from their definitions.
-
-Since \(\alpha,\beta,\alpha+\beta\ge c\), substituting (4) into (3) gives
+Here \(v_p(E)=c\), while \(F,G,q_A,q_B,q_C,u,e\) are p-units. If \(\alpha=\beta=c\), then \(v_p(E)\ge c\); the nine valuations are
+\[
+(0,c,c,c,c,\ge c,0,0,2c).
+\]
+The sixth entry is the valuation of \(\mathcal B_C=CE/(2q_C^2)\), and only its lower bound is needed because every content exponent satisfies \(k\le c\). In either case, substituting the nine valuations into (3) gives
 \[
 v_p(\mathscr E_{\mathcal A}(n))
 =6k+3\min(k,\delta).
@@ -173,7 +174,7 @@ n_x^6\gcd(n_x,g_v)^3.
 
 ### 3.2. The \(y\)-only case: the ordinary \(AC\)-atom
 
-If \(p\mid h_{1,y}\), the same argument applies with \(B,v,E\) replaced by \(C,u,F\). The nine-area valuation vector is the corresponding permutation of (4). If
+If \(p\mid h_{1,y}\), the same argument applies with \(B,v,E\) replaced by \(C,u,F\). When the endpoint valuations differ, the nine-area vector is the corresponding permutation of the unequal case above; when they tie at c, \(v_p(F)\ge c\), and the relevant body-area entry is at least c. In either case the same capped-valuation calculation gives the formula below. If
 \[
 \alpha=v_p(A),\quad \gamma=v_p(C),\quad
 c=\min(\alpha,\gamma),\quad\delta=|\alpha-\gamma|,
