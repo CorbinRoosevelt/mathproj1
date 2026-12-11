@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exhaustive finite audit of the M-94 four-prime equality patterns.
+"""Exhaustive finite audit of the M-109 four-prime equality patterns.
 
 This checks the combinatorial classification only, not the imported M-80
 edge-prime theorem or existence/nonexistence of a perfect cuboid.
