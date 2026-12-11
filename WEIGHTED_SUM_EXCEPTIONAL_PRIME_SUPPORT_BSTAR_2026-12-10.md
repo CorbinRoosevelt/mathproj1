@@ -50,7 +50,7 @@ The statement is deliberately about prime support of the rational integer weight
 
 ## 3. Gaussian splitting refinement
 
-The exceptional primes \(p\mid V^2-U^2\) divide \(2\) in the quadratic field \(\mathbb Q(\sqrt2)\), so their odd residue classes are exactly the two classes \(1,7\pmod8\). This separates them in the Gaussian integers:
+The exceptional primes \(p\mid V^2-U^2\) divide \(2\) in the quadratic field \(\mathbb Q(\sqrt2)\), so their odd residue classes are contained in the two classes \(1,7\pmod8\). This separates them in the Gaussian integers:
 - \(p\equiv1\pmod8\): split in \(\mathbb Z[i]\);
 - \(p\equiv7\pmod8\): inert in \(\mathbb Z[i]\).
 
