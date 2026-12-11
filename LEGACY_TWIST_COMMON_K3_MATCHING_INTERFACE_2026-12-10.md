@@ -85,3 +85,12 @@ The next legitimate step is to compare local conditions after transporting squar
 - PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md.
 - LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md.
 - research/claims.json — machine-readable claim M-99.
+
+
+## 6. Common-twist normalization
+
+The product relation from M-97 is
+\[
+[c_1c_2c_3]=[2^\epsilon XYZ].
+\]
+Since M-20's pairwise-product quotient has diagonal kernel, \(XYZ\) fixes the common-twist representative. Thus the legacy twist product is also a normalizer for the common K3 matching interface, up to the same 2-adic correction.
