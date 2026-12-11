@@ -106,6 +106,27 @@ then
 \]
 More strongly, the full \(q_Bq_C\)-content supported on primes of \(J\) splits into coprime divisors of \(r_+\) and \(r_-\).
 
+The nine-hypotenuse energy refinement is immediate. Let
+\[
+\mathcal R=\gcd(h_A,h_B,h_C)
+\]
+be M-140's matching-network common content, and let \(\mathfrak G_k\) be its \(k\)-fold gcd energies. Since
+\[
+\Delta=\gcd(Q,T)=\Delta_A\Delta_B\Delta_C
+=\Delta_A\,\gcd(H,r_+r_-),
+\]
+M-140 can be rewritten entirely through the two E1 square roots:
+\[
+\boxed{
+\begin{aligned}
+\mathfrak G_2&=(DZ)^3\mathcal R^4\Delta_A\gcd(H,r_+r_-),\\
+\mathfrak G_3&=DZ\bigl(\mathcal R^4\Delta_A\gcd(H,r_+r_-)\bigr)^2,\\
+\mathfrak G_4&=\mathcal R^5\Delta_A\gcd(H,r_+r_-).
+\end{aligned}}
+\tag{9}
+\]
+Thus the q_B/q_C portion of the complete nine-triangle gcd-energy spectrum is exactly the common-content divisor visible in the two coprime E1 square roots.
+
 With the M-54 local orientation convention, on a resonance prime \(p\mid q_X\) the side is determined by the normalized ratio \(\lambda_p\): \(\lambda_p=+1\) places the full \(p^{d-h}\) on \(r_-\) (the \(L\)-side), while \(\lambda_p=-1\) places it on \(r_+\) (the \(R\)-side).
 
 ## 3. Proof
