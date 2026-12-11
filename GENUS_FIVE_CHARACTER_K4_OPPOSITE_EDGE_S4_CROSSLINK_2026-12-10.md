@@ -33,28 +33,28 @@ M-89 identifies this omitted character with the triple-product genus-two quotien
 Addition by \(\chi_*\) pairs the six represented characters:
 \[
 \boxed{
-\{\chi_W,\chi_{UV}\},\quad
+\{\chi_U,\chi_{VW}\},\quad
 \{\chi_V,\chi_{UW}\},\quad
-\{\chi_{VW},\chi_U\}.
+\{\chi_W,\chi_{UV}\}.
 }
 \]
 Indeed,
 \[
-001+111=110,\quad
+100+111=011,\quad
 010+111=101,\quad
-011+111=100.
+001+111=110.
 \]
 
 M-88 identifies the six half-functions, up to the common scale \(U/A\), with the six edges of the second physical-coordinate K4 on \(\{B,E,G,D\}\):
 \[
 \begin{array}{c|c}
 \text{character}&\text{K4 edge / linear form}\\ \hline
-\chi_W&BE\quad(B+E)\\
+\chi_U&BE\quad(B+E)\\
 \chi_V&BG\quad(B+G)\\
-\chi_{VW}&BD\quad(B+D)\\
-\chi_U&EG\quad(E+G)\\
+\chi_W&BD\quad(B+D)\\
+\chi_{UV}&EG\quad(E+G)\\
 \chi_{UW}&ED\quad(E+D)\\
-\chi_{UV}&GD\quad(G+D)
+\chi_{VW}&GD\quad(G+D)
 \end{array}
 \]
 Consequently the three character pairs above are exactly the three opposite-edge pairs:
