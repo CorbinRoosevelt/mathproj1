@@ -15,10 +15,10 @@
   "claims": [
     {
       "id": "M-146",
-      "statement": "In the product-only normal form, for d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then z_{++}=h_{1,z}*r_{++}^2. Equivalently, for every p|d_{++}, v_p(z)=v_p(h_{1,z})+2v_p(r); in particular gcd(r,d_{++})^2*gcd(h_1,z)|z.",
+      "statement": "In the product-only normal form, for d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then z_{++}=h_{1,z}*r_{++}^2 and gcd(z,d_{++})=h_{1,z}*gcd(r,d_{++}). Equivalently, for every p|d_{++}, v_p(z)=v_p(h_{1,z})+2v_p(r) and v_p(gcd(z,d_{++}))=v_p(h_{1,z})+v_p(gcd(r,d_{++})); in particular gcd(r,d_{++})^2*gcd(h_1,z)|z.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid in the product-only branch under the corrected product-only support split and the established master-tuple signed-gcd crosswalk. Not asserted for arbitrary triples satisfying only R square.",
-      "evidence": "Complete hand proof by the primewise local valuation cases in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md. The committed companion regression passed 2,355 exact local exponent cases. The regression checks the transcribed case table; it is not an independent proof of that table, a cuboid search, or a Lean build.",
+      "evidence": "Complete hand proof by the primewise local valuation cases in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md. The committed companion regression passed 2,355 exact local exponent cases, checking both square transfer and exact gcd decomposition. The regression checks the transcribed case table; it is not an independent proof of that table, a cuboid search, or a Lean build.",
       "depends_on": [
         "P-02"
       ],
@@ -37,7 +37,7 @@
       "literature_assessment": {
         "novelty": "candidate_new_cross_program_squareclass_theorem_relative_to_inspected_corpus",
         "confidence": "moderate",
-        "prior_art": "Peschmann supplies the master-tuple signed Gaussian gcd channels and the E1 square normalization; Kantharr's Lean source supplies the product-only radicand normal form and local valuation lemmas. The inspected materials contain these ingredients separately but did not state the exact d_{++}-supported identity z_{++}=h_{1,z}r_{++}^2.",
+        "prior_art": "Peschmann supplies the master-tuple signed Gaussian gcd channels and E1 square normalization; Kantharr's Lean source supplies the product-only radicand normal form and local valuation lemmas. The inspected materials contain these ingredients separately but did not state either exact identity z_{++}=h_{1,z}r_{++}^2 or gcd(z,d_{++})=h_{1,z}gcd(r,d_{++}).",
         "limitations": [
           "No exhaustive bibliographic priority search.",
           "No E1 proof or product-only branch elimination."
@@ -3213,7 +3213,7 @@
           "Peschmann supplies the master-tuple canonical E1 normalization and disjoint signed Gaussian gcd channels g_+,g_-; the paper does not state the d_{++}-supported decomposition of the product-only coordinate z.",
           "Kantharr's Master.lean gives the product-only radicand reduction and Valuation.lean formalizes the one-/two-coordinate valuation cases for the cuboid reconstruction; the inspected files do not cross these cases with the d_{++} signed master-tuple factor.",
           "The repository's corrected crosswalk identifies h_{1,z}|d_{++}, q_1=gcd(r,d_{++}), and the local exponent cases. Their exact synthesis yields z_{++}=h_{1,z}r_{++}^2.",
-          "No exact match for this primewise identity was located in the inspected sources or targeted searches."
+          "No exact match for either primewise identity, or the resulting d_{++}-supported square decomposition and gcd decomposition, was located in the inspected sources or targeted searches."
         ],
         "novelty_effect": "M-146 is a candidate-new cross-program squareclass theorem relative to the inspected corpus only. It strengthens q_1^2|z by determining the entire d_{++}-supported part of z, but it is a necessary condition in the product-only branch and does not prove E1 or eliminate cuboids.",
         "limitations": [
