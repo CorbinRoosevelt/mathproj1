@@ -1,3 +1,11 @@
+## M-156 — balanced-prime secondary Euclid sign transfer
+
+**Statement.** For a hypothetical primitive perfect cuboid and an odd balanced prime p|U₂W₁, p∤U₁V₁V₂, put u=v_p(U₂), h=gq_A. M-39/M-40 give the primitive Pythagorean triple (s/h,t/h,U₁U₂/h)=(r′²+s′²,2r′s′,r′²−s′²). Then p∤h and exactly one of r′−s′, r′+s′ has valuation u. Its sign is selected by M-154: η=+1 iff p^u||r′−s′ iff v_p(s−t)=2u; η=−1 iff p^u||r′+s′ iff v_p(s+t)=2u; η=δε for the two local Gaussian signs.
+
+**Evidence/status.** Complete hand proof from M-39/M-40 and M-154. Candidate-new only as a cuboid-specific sign-transfer statement; classical primitive Pythagorean parametrization and factor identities are prior art. In the E1 case, M-148 places balanced one-coordinate primes outside g away from both E1 roots, so this secondary Euclid pair is a distinct channel. No congruence p≡1 mod 4 is claimed: p divides a leg, not the hypotenuse, of the primitive triple.
+
+**Limit.** Does not exclude balanced primes, prove E1, or repair M-143/M-144's proof-audit gap. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
+
 ## M-155 — area/triple-incidence parity closure
 
 **Statement.** In the ordered M-146 product-only branch,
