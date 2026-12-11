@@ -1,3 +1,5 @@
+- [M-136: two-adic strengthening of the all-odd T-branch determinant-energy bound](TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md) — for δ₂≥3 and nonsingular matching/face core, raises the M-132 determinant-product bounds to 30,720 or 706,560 times Δ_A R², according as λ_A=1 or >1.
+
 - [M-135: complete two-adic residual-coordinate dichotomy](COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md) — for every primitive perfect cuboid, the matching/face residual triple is congruent to (1,1,5) or (5,5,1) when the even-edge valuation gap is 2, and to (1,1,1) or (5,5,5) when the gap is at least 3. The two all-5-containing alternatives are automatically nonsingular; this extends M-134 beyond the singular stratum.
 
 - [M-134: singular matching/face core two-adic rigidity](SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md) — if the matching/face gcd matrix is singular, the two-adic gap between the even edges determines the residual-coordinate residues: for gap 2, εE=εF=1 and εG≡5 mod 8; for gap at least 3, all three ε-coordinates are 1 mod 8. This classifies the surviving singular stratum but does not eliminate it.
