@@ -689,3 +689,12 @@ The off-diagonal entries in row X equal q_X; the diagonal entry is gcd(q_X,T). T
 ## M-124 — matching/face hypotenuse gcd matrix
 
 Let x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A), r_EF=gcd(x_E,x_F), r_EG=gcd(x_E,x_G), r_FG=gcd(x_F,x_G). Then gcd(x_E,x_F,x_G)=1 and the three r-factors are pairwise coprime. With rows h_A,h_B,h_C and columns F_A,F_B,F_C, the exact gcd matrix is [[r_EG r_FG,x_F,x_E],[x_G,r_EF r_FG,x_E],[x_G,x_F,r_EF r_EG]]. Put R=r_EF r_EG r_FG; then R=gcd(h_A,h_B,h_C), the diagonal entries are R/r_EF,R/r_EG,R/r_FG, their product is R², and the product of all nine entries is (ZR)². Together with M-123 and gcd(h_X,H_Y)=1, this completes all 27 mixed gcds across the three triangle networks. Proof: MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. Candidate novelty is the exact matrix/overlap decomposition relative to targeted literature review; not a nonexistence theorem.
+
+
+## M-125 — nine-triangle 36-pair gcd-energy identity
+
+For the nine primitive face, body, and matching-derived hypotenuses of a hypothetical primitive perfect cuboid, let \(\mathfrak G_9\) be the product of all 36 unordered pairwise gcds. Then
+\[
+\mathfrak G_9=(DZ)^3R^4\gcd(Q,T),
+\]
+where \(Q=q_Aq_Bq_C\), \(T=D/Q\), \(Z=x_Ex_Fx_G\), and \(R=\gcd(h_A,h_B,h_C)\). Since M-121 gives the product of all nine hypotenuses as \((DZ)^3\), the normalized 36-pair overlap product is \(R^4\gcd(Q,T)\), with coprime factors; its squarefree kernel is exactly \(\operatorname{sf}(\gcd(Q,T))\). Evidence: complete hand proof by partitioning the 36 pairs into the three within-network and three cross-network blocks, using M-123 and M-124. This is a candidate novel aggregate synthesis relative to the inspected primary sources, not an independent obstruction, E1 proof, or nonexistence result. Absolute priority remains unverified. Full note: [NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md](../NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md).
