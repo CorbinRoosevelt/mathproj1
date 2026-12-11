@@ -179,3 +179,12 @@ The next arithmetic problem is now sharply stated: derive a prime-local, valuati
 - FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md — fifth-factor map and affine offset (M-91).
 - GENUS_FIVE_TWO_FACE_LOCAL_KUMMER_SUPPORT_2026-12-10.md — injectivity of the four-quotient map on sparse states (M-46).
 - research/claims.json — machine-readable claim M-94.
+
+
+## Follow-on crosslink M-99
+
+M-99 identifies the legacy Gaussian twist triple as a third coordinate chart on this note's common \(K_3\) matching-character interface:
+\[
+(X,Y,Z)=(c_3,c_2,2^\epsilon c_1).
+\]
+This does not identify the precompressions \(O,\Pi\) or their arithmetic inputs.
