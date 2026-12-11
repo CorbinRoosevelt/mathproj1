@@ -2804,6 +2804,34 @@
         "SRC-PLICK",
         "SRC-AMRAL-R26"
       ]
+    },
+    {
+      "id": "M-139",
+      "statement": "For the nine primitive face/body/matching hypotenuses of a hypothetical primitive perfect cuboid, every prime occupies exactly 3, 4, or 5 entries; the total p-adic valuation is three times the maximum. The exact LCM is DZ and the product of all nine is the cube of that LCM.",
+      "status": "hand_proof_in_scope",
+      "scope": "every hypothetical primitive perfect cuboid with integral body diagonal; no E1 or Kummer-branch assumption",
+      "evidence": "Exact hand proof. The D-prime allocation is M-121; the Z-prime allocation follows from M-124 gcd(x_E,x_F,x_G)=1 and the exact face/matching hypotenuse factorizations.",
+      "depends_on": [
+        "M-116",
+        "M-121",
+        "M-124",
+        "M-123"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Strict structural necessary condition only; no cuboid stratum is eliminated and neither E1 nor nonexistence is proved.",
+        "Literature assessment is provisional after targeted primary-source checks; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+        "No computational or Lean formalization is claimed."
+      ],
+      "source_ids": [
+        "SRC-PLICK",
+        "SRC-ROBERTS",
+        "SRC-KOREC-92",
+        "SRC-COLMAN-GAUSSIAN-CUBOID-1994",
+        "SRC-AMRAL-R26"
+      ]
     }
   ],
   "consolidation": {
@@ -2980,6 +3008,22 @@
           "Sharipov 2015 asymptotic article was not fully audited; 2021 symmetry article checked as a survey record.",
           "AMRAL 2026 papers are self-hosted v0.1 preprints with AI-assisted programme and internal recomputation; no external peer review; treat as provisional.",
           "No exhaustive MathSciNet/zbMATH or multilingual thesis priority search."
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "note": "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md",
+        "scope": "Targeted comparison of the nine-entry normalized primitive face/body/matching hypotenuse valuation trichotomy and cube-LCM identity with Plick (2017), Roberts (2010), Korec (1992), Colman (1994), and AMRAL 2026 common-hypotenuse papers.",
+        "findings": [
+          "Plick's primary paper treats the seven original segment lengths and modulo-125 divisibility, not the nine primitive normalized hypotenuses or the 3/4/5 prime-occupancy law.",
+          "Roberts and Korec give important body-diagonal prime restrictions and common-hypotenuse analysis; the exact nine-entry allocation was not located.",
+          "Colman's Gaussian-integer parametrization and the AMRAL common-hypotenuse papers are nearby prior art for Gaussian and body-diagonal representations; the matching/face/body nine-entry valuation law was not located.",
+          "M-121 already supplied the D-prime side; M-139's added arithmetic content is the Z-prime occupancy classification derived from M-124."
+        ],
+        "novelty_effect": "M-139 is a provisional candidate-new cuboid-specific synthesis: it completes the Z-prime allocation, proves the 3/4/5 occupancy law, and identifies the nine-hypotenuse LCM as DZ so their product is its cube. No absolute priority claim.",
+        "limitations": [
+          "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+          "The theorem is structural and does not eliminate a cuboid stratum, prove E1, or prove nonexistence."
         ]
       }
     ]
