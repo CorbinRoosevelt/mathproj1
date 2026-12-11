@@ -1,3 +1,17 @@
+## M-138 — universal two-adic synchronization of the diagonal gcd atoms
+
+**Statement.** For every hypothetical primitive perfect cuboid, with A odd and B,C even and b=v_2(B), c=v_2(C), there is a single \(\sigma\in\{1,5\}\) such that
+\[
+(q_A,q_B,q_C)\equiv(\sigma,\sigma\chi(c),\sigma\chi(b))\pmod8,
+\quad
+\chi(k)=\begin{cases}5,&k=2,\\1,&k\ge3.\end{cases}
+\]
+Consequently \(q_Bq_C\equiv5\pmod8\) iff \(\min(b,c)=2\), and otherwise \(q_Bq_C\equiv1\pmod8\). The E1 square condition then forces both normalized Brahmagupta factors to have this same residue modulo 8.
+
+**Evidence/status.** Exact hand proof: M-133 makes all pairwise face-overlap factors 1 mod 8; M-135 supplies the full residual-coordinate dichotomy; the three primitive face triangles transport these residues to q_A,q_B,q_C. The result recovers M-137 on the singular stratum and removes its singularity hypothesis. Primary-source checks inspected Korec (1992), Roberts (2010), Plick (2017), and AMRAL (2026); no exact simultaneous atom synchronization was located. Candidate novel cuboid-specific synthesis relative to the inspected corpus, not an absolute priority certificate.
+
+**Limit.** A strict necessary condition only. It does not eliminate a cuboid stratum, prove E1, force T square, or prove nonexistence. See [M-138](../UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md).
+
 ## M-137 — singular matching/face core diagonal-atom residues modulo 8
 
 **Statement.** For every hypothetical primitive perfect cuboid with singular matching/face gcd matrix, \(q_A\equiv1\pmod8\); \(q_C\equiv5\pmod8\) iff \(v_2(B)=2\), and \(q_B\equiv5\pmod8\) iff \(v_2(C)=2\). Hence \(q_B,q_C\) are never both 5 modulo 8.
