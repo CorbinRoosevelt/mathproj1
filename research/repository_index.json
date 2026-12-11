@@ -119,7 +119,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "5db6cebf5cb4b2a6a5b393730408478f924174fb",
+      "blob_sha": "cdb8ded22c62b0b3e7ef6fc64638af4d838e4070",
       "size_bytes": 29445,
       "category": "structured_data"
     },
@@ -359,14 +359,14 @@
     },
     {
       "path": "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-      "blob_sha": "88fc80dc004922aa341be9214a35ca11096ea0b8",
-      "size_bytes": 5894,
+      "blob_sha": "ae7806a2dca03ea850e02c589493f13131515f46",
+      "size_bytes": 6048,
       "category": "research_note"
     },
     {
       "path": "four_odd_prime_global_bound_audit.py",
-      "blob_sha": "fec55067f5f288ba9cd7ec15bf8bca3d4a94d88f",
-      "size_bytes": 1720,
+      "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
+      "size_bytes": 1670,
       "category": "computational_script"
     },
     {
