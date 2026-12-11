@@ -4,6 +4,7 @@
 //
 // This is a finite diagnostic, not a proof of a universal obstruction.
 #include <algorithm>
+#include <array>
 #include <cmath>
 #include <cstdint>
 #include <cstdlib>
