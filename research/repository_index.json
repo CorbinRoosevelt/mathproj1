@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "115428798ae6499f9ad75b66f62188e4d0efbc20",
-  "count": 539,
+  "count": 540,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3235,6 +3235,12 @@
       "path": "SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md",
       "blob_sha": "d3ae5260fd856686544feca3bcaf80a09546c941",
       "size_bytes": 7598,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
       "category": "research_note"
     }
   ],
