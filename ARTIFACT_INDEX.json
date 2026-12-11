@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 125,
+  "count": 127,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -794,6 +794,18 @@
       "size_bytes": 1670,
       "kind": "verification_script",
       "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
+    },
+    {
+      "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+      "blob_sha": "fa866bd880bb6317363f493b3b1c5c7971bb1724",
+      "size_bytes": 8786,
+      "kind": "research_note"
+    },
+    {
+      "path": "four_prime_equality_rigidity_audit.py",
+      "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
+      "size_bytes": 1945,
+      "kind": "verification_script"
     }
   ]
 }
