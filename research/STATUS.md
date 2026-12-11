@@ -1,6 +1,6 @@
-## M-174 parity redundancy audit — one bit, two channels
+## M-174 parity redundancy attempt — false positive
 
-The M-174 formulas are correct, but the two recovered endpoint parities are not independent. Since (B/e,C/e,G/e) is primitive, its even leg is divisible by 4; hence M-m is even and M≡m (mod 2). Therefore M-173 gives v₂(L₆/Π₁₈)≡m−1, while M-100 gives v₂(W_C)≡ε+m. Their sum is forced to ε+1 (mod 2). Either coordinate, with the known edge ordering, recovers the same common parity; the other is a consistency check. M-138's m=2 versus m≥3 residue distinction remains additional information. Full proof and literature boundary: [M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md](../M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md).
+A proposed simplification of M-174 was incorrect: a primitive Pythagorean triple's even leg is divisible by 4, but its 2-adic valuation is not necessarily even. The triples (3,4,5) and (7,24,25) give valuations 2 and 3. Hence M-m≥2 but M≡m is not forced by primitivity. M-100's individual quarter-character bit and M-173's eighteen-network quotient bit cannot be collapsed using this argument; their global compatibility in an actual perfect cuboid remains open. M-174's formulas stand. Full audit: [M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md](../M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md).
 
 ## Cross-theorem audit — eighteen-object product / area-to-hypotenuse ratio redundancy
 
