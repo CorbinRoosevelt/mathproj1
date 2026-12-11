@@ -14,6 +14,43 @@
   ],
   "claims": [
     {
+      "id": "M-162",
+      "statement": "For every hypothetical primitive positive perfect cuboid, with P=uveq_Aq_Bq_C, N=sf(ABCD/2), Wcal=W_AW_BW_C the M-100 quarter-character product, L6 the product of the six normalized matching-triangle legs, G3 the three-fold gcd energy of the nine primitive hypotenuses, and H9 the product of those nine hypotenuses, one has [Wcal*L6/(G3*H9)]=[N] in Q_{>0}*/Q_{>0}^{*2}. The six-atom squareclass P cancels exactly.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral body diagonal. Exact squareclass synthesis of M-100, M-139, M-142, M-159/M-160, and M-161; no E1, Kummer-rank, or Smith-rank hypothesis.",
+      "evidence": "Hand proof: M-142 and M-161 give [Pi_A*L6/H9]=[N*P]; M-160 gives [Pi_A*G3/Wcal]=[P]. Dividing the former by the latter cancels Pi_A and P and yields [Wcal*L6/(G3*H9)]=[N].",
+      "depends_on": [
+        "M-100",
+        "M-139",
+        "M-142",
+        "M-159",
+        "M-160",
+        "M-161"
+      ],
+      "source_files": [
+        "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
+        "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md",
+        "SIX_LEG_NINE_HYPOTENUSE_PRODUCT_SQUARECLASS_BRIDGE_2026-12-11.md",
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
+        "SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "This is a derived cross-theorem identity, not an independent obstruction; it does not determine whether N is a square.",
+        "No E1 proof, support-stratum exclusion, or perfect-cuboid nonexistence conclusion follows.",
+        "Novelty is candidate-new relative to the inspected literature only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_branch_squareclass_identity_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "Top and Yui's congruent-number/rational-cuboid survey, Paulsen-West's CN-elliptic-curve treatment, and Colman's Gaussian-integer cuboid parametrization provide adjacent frameworks. The inspected sources do not state this quotient involving the six matching legs, nine hypotenuses, three-fold gcd energy, and quarter-character product.",
+        "connection": "The early K4/quarter-character coordinate and the late matching-leg/nine-hypotenuse incidence coordinate encode the same physical squarefree invariant N after the six-atom class P is eliminated.",
+        "caveats": [
+          "The identity is obtained by exact composition of existing repository theorems, not by a new independent prime-support classification.",
+          "Targeted literature search only; no absolute priority claim."
+        ]
+      }
+    },
+    {
       "id": "M-148",
       "statement": "For a hypothetical primitive perfect cuboid in the product-only/master-tuple normalization satisfying E1, with h1 the full prime-power content supported on primes dividing exactly one of x,y,z and R/H=r_+^2, L/H=r_-^2, one has gcd(h1,r_-)=gcd(h1,d_{++}) and gcd(h1,r_+)=gcd(h1,d_{+-}d_{-+}); hence gcd(h1,r_+r_-)=gcd(h1,g). The d_{--} channel contains no h1 prime. Coordinate-resolved formulas assign h1,x to d++/d-+, h1,y to d++/d+-, and h1,z to d++.",
       "status": "hand_proof_in_scope",
