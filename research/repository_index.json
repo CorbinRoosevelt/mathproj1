@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ad9a197c23cd68b3f44d603bce3b65ad6f82965a",
+  "snapshot_commit": "7e08b41daba33f066d905292f14b4fab4a9c318e",
   "count": 530,
   "entries": [
     {
@@ -107,8 +107,8 @@
     },
     {
       "path": "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
-      "blob_sha": "f313beb43780f4e800d22e8be389c7081898e966",
-      "size_bytes": 6368,
+      "blob_sha": "a13c2252e9d4576f6f4cbfa954f4fa252a781123",
+      "size_bytes": 6371,
       "category": "research_note"
     },
     {
@@ -2549,8 +2549,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "6d0eb293ae0c44ce4cc32d6b52d2b9c6972e37fb",
-      "size_bytes": 123891,
+      "blob_sha": "0dba974bffc5d5fc77c2b6eabc07a16520124669",
+      "size_bytes": 123894,
       "category": "knowledge_base"
     },
     {
@@ -2585,8 +2585,8 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "20ab7d6096a175bf858d332b61d5f9ac9c52dfa6",
-      "size_bytes": 105652,
+      "blob_sha": "1ed6562e493696ff881f9f9fbed3d57bc1df4718",
+      "size_bytes": 105889,
       "category": "structured_data"
     },
     {
