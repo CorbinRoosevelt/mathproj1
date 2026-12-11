@@ -16,24 +16,13 @@ for a parity bit \(\epsilon\in\{0,1\}\). For odd primes, its support is containe
 \{e,q_A\}.
 \]
 
-M-92 proves that every odd prime \(p\) dividing either fifth-factor weighted sum
+M-92 proves that if \(p=3\) or \(5\) divides either fifth-factor weighted sum
 \[
-K_{UV}^{\pm}=VE\pm UG
+K_{UV}^{\pm}=VE\pm UG,
 \]
-satisfies \(p\mid B\) or \(p\equiv1,7\pmod8\). In particular, for \(p=3\) or \(5\), divisibility of either weighted sum forces \(p\mid B\). The physical atom incidence on \(B\) is
-\[
-B\supseteq v e q_B,
-\]
-so the possible atom support window is
-\[
-\{v,e,q_B\}.
-\]
+then \(p\mid B\). For \(p=5\), M-75's unique-5-atom theorem implies that the atom containing 5 must be one of the B-star atoms \(\{v,e,q_B\}\). For \(p=3\), there is no corresponding unique-atom statement for every divisor of \(B\), so do not treat \(\{v,e,q_B\}\) as an exhaustive support window for all 3-divisors.
 
-The two windows intersect in exactly one atom:
-\[
-\boxed{\{e,q_A\}\cap\{v,e,q_B\}=\{e\}.}
-\tag{1}
-\]
+For the \(c_1\) overlap, no exhaustive factorization of \(B\) is needed: if \(p\) occurs in \(c_1\), M-95 puts it in \(e\) or \(q_A\). If it also divides a weighted sum, then \(p\mid B\). The \(q_A\) alternative would make \(p\mid A\) and \(p\mid B\), hence \(p\mid v=\gcd(A,B)\), contradicting pairwise coprimality of \(q_A\) and \(v\). Thus only \(e\) remains.
 
 Therefore:
 
@@ -58,9 +47,7 @@ Thus \(e\) is the only one-atom 5-state that can feed both the legacy \(c_1\) co
 
 ## 3. The 3-adic refinement
 
-Every prime dividing \(q_A,q_B,q_C\) is \(1\bmod4\), so \(3\nmid q_Aq_Bq_C\). Consequently, if \(3\) occurs in \(c_1\), M-95 forces it to occur through \(e\). M-92 also forces any 3 dividing \(K_{UV}^{\pm}\) to divide \(B\), whose only possible 3-atoms are \(v,e\) because \(q_B\) is a unit at 3. Their intersection with the \(c_1\) support is again \(e\).
-
-Hence the same unique overlap atom \(e\) controls both exceptional primes \(3\) and \(5\), although their global support theorems are different.
+Every prime dividing \(q_A,q_B,q_C\) is \(1\bmod4\), so \(3\nmid q_Aq_Bq_C\). Consequently, if \(3\) occurs in \(c_1\), it must occur through \(e\). If this same 3 divides either weighted sum, M-92 forces \(3\mid B\), which is consistent with \(e\mid B\). This is the \(c_1\)-specific overlap; M-96 makes no claim that every 3-divisor of a weighted sum lies in a gcd atom.
 
 ## 4. Why this is useful and what it does not say
 
