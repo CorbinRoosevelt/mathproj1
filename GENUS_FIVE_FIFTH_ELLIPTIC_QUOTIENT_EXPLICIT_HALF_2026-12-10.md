@@ -268,7 +268,7 @@ This gives a precise boundary for coupling the exceptional fifth-half parity to 
 - FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md — exact affine dependence of the fifth-factor Kummer vector on the other four (M-91).
 
 
-## M-96 crosslink: orientation-sensitive inert-prime parity
+## M-111 crosslink: orientation-sensitive inert-prime parity
 
 The exceptional weighted pair (K_{UV}^{\pm}=VE\pm UG) has exact inert-prime parity
 [
