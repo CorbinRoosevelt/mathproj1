@@ -524,6 +524,6 @@ For \(p=3,5\):
 \[
 \operatorname{Supp}(c_1)\subseteq\{e,q_A\},\qquad
 p\mid(VE\pm UG)\Longrightarrow p\mid B
-\Longrightarrow \operatorname{Supp}(VE\pm UG)\subseteq\{v,e,q_B\}.
+\Longrightarrow \operatorname{Supp}_{\{3,5\}}(VE\pm UG)\subseteq\{v,e,q_B\}.
 \]
 The common atom is therefore \(e\) alone. At \(p=5\), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at \(p=3\), q-atoms are units. This is a support-level intersection, not a valuation equality.
