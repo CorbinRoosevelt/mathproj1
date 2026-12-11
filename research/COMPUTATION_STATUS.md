@@ -1,10 +1,10 @@
-## M-150 local triple-incidence regression
-
-The local valuation regression passed 891,760 ordinary-edge cases (including equal-endpoint excess hypotenuse valuations) and 176,960 strict diagonal cases through endpoint-valuation bound 80, for 1,068,720 cases total. It checks the 81-entry capped-gcd sum against the closed formula. The committed `m150_product_only_triple_incidence_audit.py` is the reproducible companion. This is a local arithmetic transcription regression only; it does not verify cuboid realizability, prove imported support theorems, or constitute an independent proof.
-
 # Computation and formalization status
 
 This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
+
+## M-150 local triple-incidence regression
+
+The local valuation regression passed 891,760 ordinary-edge cases (including equal-endpoint excess hypotenuse valuations) and 176,960 strict diagonal cases through endpoint-valuation bound 80, for 1,068,720 cases total. It checks the 81-entry capped-gcd sum against the closed formula. The committed `m150_product_only_triple_incidence_audit.py` is the reproducible companion. This is a local arithmetic transcription regression only; it does not verify cuboid realizability, prove imported support theorems, or constitute an independent proof.
 
 ## Local Lean project
 
