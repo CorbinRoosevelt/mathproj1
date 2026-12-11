@@ -1,3 +1,22 @@
+## M-147 — product-only one-coordinate content and E1 root allocation
+
+**Statement.** In the M-146 product-only branch, with \(q_A=\gcd(A,G)=\gcd(z,D+G)\) and \(d_{++}=\gcd(a+b,m+n)\), the exact local valuation table gives
+\[
+\boxed{h_{1,z}=\gcd(q_A,d_{++})=:q_A^{++}.}
+\]
+Under the E1 square condition, write \(R/(q_Bq_C)=r_+^2\), \(L/(q_Bq_C)=r_-^2\), with coprime roots. If \(q_A^{+-}=\gcd(q_A,d_{+-})\) and \(q_A^{-+}=\gcd(q_A,d_{-+})\), then
+\[
+q_A=q_A^{++}q_A^{+-}q_A^{-+},\qquad
+q_A^{++}\mid r_-,\qquad q_A^{+-}q_A^{-+}\mid r_+.
+\]
+Hence \(z_{++}=q_A^{++}r_{++}^2\). The one-coordinate product-only content is exactly the physical q_A component on d_{++}, and that component is allocated to the L-side E1 root.
+
+**Status/evidence.** Complete hand proof. For p|d_{++}, the strict-gap rows give q_A-valuation zero and h_{1,z}-valuation zero. In the equal-gap rows, the three cases beta<c, beta>c, beta=c give respectively v_p(q_A)=beta, e, c, exactly v_p(h_{1,z}). The E1 root allocation follows from q_A|g, q_A⊥d_{--}, the signed-channel identities G_-=d_{++}d_{--}, G_+=d_{+-}d_{-+}, Peschmann's G_-²|L and G_+²|R, and gcd(q_A,q_Bq_C)=1. The companion script passed 6,420 local valuation profiles; it checks the transcription of the local table, not cuboid realizability or the imported table itself.
+
+**Literature assessment.** Peschmann arXiv:2605.00573 §4.5 supplies the E1 normalization and the disjoint Gaussian gcd square-extraction channels; Kantharr's PerfectCuboidResearch Lean source supplies the product-only normal form and local valuation cases. The inspected sources treat these components separately and did not state h_{1,z}=gcd(q_A,d_{++}) or its exact allocation to the L-side E1 root. Targeted searches for the exact cross-program identities did not locate a match. Candidate-new relative to the inspected corpus only; no exhaustive priority search.
+
+**Limit.** This is a necessary condition in the product-only branch under the corrected M-146 crosswalk. It does not eliminate that branch, prove E1, or prove perfect-cuboid nonexistence. The external Lean project was source-inspected, not independently built here. See [M-147](../PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## Verification update (2026-12-11)
 
 M-80's external Lean theorem now has a successful CI core build at its theorem-introducing commit. M-108/M-109/M-110/M-113/M-115 are no longer conditional on an unbuilt input; see [the complete M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-81 remains conditional on the unverified Sato geometric input.
