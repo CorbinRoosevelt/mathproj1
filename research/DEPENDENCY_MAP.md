@@ -1,3 +1,7 @@
+## Cross-theorem: M-87 local twist has a global two-factor selector
+
+Set \(N_1=ED,M_1=EG+AC,N_2=FD,M_2=FG+AB\), \(g_j=\gcd(N_j,M_j)\), \(X_j=(N_j-M_j)/g_j\), \(Y_j=(N_j+M_j)/g_j\). For each odd p in M-87's q_A/Kummer-T scope, the two normalized ratios equal \(\tau_p=\pm1\). Hence \(\tau_p=+1\) exactly when p divides both \(X_1,X_2\), and \(\tau_p=-1\) exactly when p divides both \(Y_1,Y_2\). Thus \(C_+=\gcd(X_1,X_2)\) and \(C_-=\gcd(Y_1,Y_2)\) are fixed global selector factors, with \(\gcd(C_+,C_-)\mid2\). This gives a global gluing law for the local signs but not a single quadratic character. Full proof: M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md.
+
 ## Cross-theorem scan: M-87 local half-angle twist and the K3 diagonal kernel
 
 For (pmid q_A) in the M-87 branch, write (g_2,g_3,t) for the bits of the two Gaussian orientations and (	au_p), and (r_2,r_3) for the half-angle unit residues. M-87 gives (r_2=g_2+t, r_3=g_3+t); M-42 gives (ho_1=g_2+g_3). Hence ((ho_1,r_2,r_3)^T=H_3(g_2,g_3,t)^T), with the same rank-two K3 pairwise-sum matrix and diagonal kernel as M-20/M-94. This proves a local K3 coordinate completion, not equality of (	au_p) with M-91's global genus-five all-six twist. M-94's arithmetic-input caveat remains decisive: no map from the six genus-five sum-form squareclasses to the normalized p-adic ratios defining (	au_p) is known. Full scan: M87_K3_COMMON_TWIST_COMPLETION_CROSSWALK_2026-12-11.md.
