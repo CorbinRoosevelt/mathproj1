@@ -920,3 +920,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Quarter-character / matching-leg / nine-hypotenuse squareclass bridge (M-162)
 - QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md — exact squareclass identity eliminating the six-atom class between M-160 and M-161; the quotient recovers sf(ABCD/2).
+
+
+## Two-adic quarter-character / eighteen-network crosswalk (M-174)
+- `TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md` — exact 2-adic completion of M-173: the eighteen-network quotient records the larger even-edge valuation parity, while M-100's individual quarter-character records the smaller-edge parity after the ordering correction. The fixed total quarter-character product alone is a false positive.
