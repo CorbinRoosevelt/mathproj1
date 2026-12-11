@@ -415,6 +415,11 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 
+
+
+## Prior-art review of global star-divisor constraint
+- `LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md` — full-paper comparisons with Roberts (2010) and Plick (2017), plus van Luijk and abstract-level Paulsen–West scope; distinguishes known modular divisibility restrictions from the exact K4 leader-factor identities.
+
 ## Global star-divisor constraint
 - `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` — global four-factor squarefree partition of the odd part of (N); each normalized matching-triangle leg has N-supported part exactly (N_XN_Y), with incident-edge reconstruction and disjoint-edge coprimality consequences. Corollary of M-83, not a new obstruction.
 - `global_star_divisor_audit.py` — bounded exact regression for the six-leg endpoint-product identities and weighted star profiles.
