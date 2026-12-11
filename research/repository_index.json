@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "916316e6078b5e03e500d616267b424bf0d44466",
+  "snapshot_commit": "f20a87888b514efb6881095591931e09fcd589fe",
   "count": 485,
   "entries": [
     {
@@ -2909,8 +2909,8 @@
     },
     {
       "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
-      "blob_sha": "553510940c9f88ad11de18e6fc9d7b35da5ae987",
-      "size_bytes": 8850,
+      "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
+      "size_bytes": 8863,
       "category": "research_note"
     }
   ],
