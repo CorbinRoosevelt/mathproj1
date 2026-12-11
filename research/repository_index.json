@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fecbed5822679e80a04088e0cd669be178ed79e8",
+  "snapshot_commit": "f47c2feae558f45eb8c681e1218a4b0edbc87cfc",
   "count": 484,
   "entries": [
     {
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "b62ca7185672e6947656e3142c80cb8b42b95a6a",
-      "size_bytes": 61236,
+      "blob_sha": "cfdfbf4b321b29a8bb446947f72708595fbade23",
+      "size_bytes": 64014,
       "category": "knowledge_base"
     },
     {
