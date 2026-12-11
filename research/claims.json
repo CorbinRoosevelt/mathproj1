@@ -14,6 +14,49 @@
   ],
   "claims": [
     {
+      "id": "M-166",
+      "statement": "In the M-28 all-odd rank-two Kummer-T local table, singleton-B support has zero parity in all six physical gcd atoms, but its six sum-form parity vector is (0,0,0,eta_B,0,0), where eta_B=v_p(E+G) mod 2 is not determined by support. Hence no uniform F2-linear map from six atom parities alone to six sum parities reproduces the full local table if eta_B=1 is admitted. Other nonzero atom-support rows also depend on endpoint-minimum valuation parity. The sum-to-four-quotient Kummer map has rank five and all-six common-twist kernel. This does not prove global realizability of eta_B=1 or rule out richer global correspondences.",
+      "status": "hand_proof_in_scope",
+      "scope": "Conditional local-data no-go for a uniform primewise linear atom-parity decoder in the M-28 all-odd rank-two Kummer-T branch. Does not rule out a map using endpoint valuations, local unit/cancellation data, or a global point; does not prove a cuboid obstruction.",
+      "evidence": "M-28's singleton-B row gives atom parity vector 000000 and sum parity vector (0,0,0,eta_B,0,0), with eta_B unresolved. Any F2-linear map sends zero to zero. The same M-28 table gives nonzero rows depending on min endpoint valuations. M-27/M-29 give the reverse sum-to-Kummer map with rank five and all-six kernel.",
+      "depends_on": [
+        "M-18",
+        "M-22",
+        "M-27",
+        "M-28",
+        "M-29",
+        "M-77",
+        "M-100",
+        "M-160"
+      ],
+      "source_files": [
+        "ATOM_TO_SUM_KUMMER_MAP_NO_GO_2026-12-11.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_SUM_KUMMER_LOCAL_FINGERPRINTS_2026-12-10.md",
+        "GENUS_FIVE_FOURTH_QUOTIENT_KUMMER_COMPLETION_2026-12-10.md",
+        "MINIMAL_SIX_OBSERVATION_ATOM_RECONSTRUCTION_2026-12-10.md",
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md",
+        "QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md"
+      ],
+      "gaps": [
+        "The singleton-B eta_B=1 local state is allowed by the local parity table but has not been shown globally realizable on a hypothetical perfect cuboid.",
+        "No explicit map including endpoint valuation minima and unit/cancellation characters has been completed.",
+        "The targeted literature search is not exhaustive.",
+        "No E1, Selmer, or perfect-cuboid nonexistence result follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_negative_cross_coordinate_map_result_relative_to_inspected_repository",
+        "confidence": "moderate",
+        "prior_art": "Peschmann's genus-five master-fibre work and standard elliptic Kummer descent provide the Kummer framework; Colman's Gaussian-integer cuboid work provides adjacent arithmetic. No inspected source gives a primewise atom-parity to six-sum parity homomorphism or this singleton-B zero-input obstruction.",
+        "connection": "M-27/M-29 map six sum classes to four elliptic Kummer images; M-28 gives local sum-parity fingerprints from physical support and endpoint minima; M-77 decodes physical atoms but cannot reconstruct the singleton-B cancellation character.",
+        "limitations": [
+          "The no-go is for a uniform primewise F2-linear map on the full local table, not for every possible global map.",
+          "Global realizability of eta_B=1 is unproved.",
+          "Targeted literature search only."
+        ]
+      }
+    },
+    {
       "id": "M-165",
       "statement": "The pairwise-product F2 operator H3 in M-20/M-100 is the face restriction of the six-coordinate K4 facewise Kummer operator in M-29/M-78: H3 has rank 2 and diagonal kernel <111>, while the stacked K4 operator has rank 5 and kernel <111111>. This is a genuine operator-level pattern but does not identify the arithmetic squareclasses. The M-100 legacy twist inputs, M-78 second-K4 sum-form inputs, and M-77 physical atom parities are distinct coordinate systems; M-77's six-observation decoder is rank six and cannot recover the M-78 Kummer kernel. M-160's nontrivial atom product is not shown to equal that kernel.",
       "status": "hand_proof_in_scope",
