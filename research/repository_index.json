@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "9f6edc6b97c49d4127624d8b39064ae2a054e936",
-  "count": 239,
+  "count": 240,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "3e138afc0ef5fd4fe301cc904bf1b438f46cae5f",
-      "size_bytes": 28026,
+      "blob_sha": "8460f36723827f2221b2c763d9d829345f2d791e",
+      "size_bytes": 28406,
       "category": "structured_data"
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "path": "EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md",
-      "blob_sha": "fbbc9c04ae6f4fb9bc64784215af2cc62bcfc22c",
-      "size_bytes": 41574,
+      "blob_sha": "a5f63e08f5dec12b63d0fec667a8d0f08af54ded",
+      "size_bytes": 42168,
       "category": "research_note"
     },
     {
@@ -628,6 +628,12 @@
       "category": "research_note"
     },
     {
+      "path": "LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md",
+      "blob_sha": "e47f23e864d755dad2a6fd1b0a3e436a2dd0a776",
+      "size_bytes": 8976,
+      "category": "research_note"
+    },
+    {
       "path": "LITERATURE_SUPPLEMENT_CN_RATIONAL_CUBOIDS_2026-12-09.md",
       "blob_sha": "04e50e201d880da662d37e8db7d281b1f6ccb494",
       "size_bytes": 8264,
@@ -647,8 +653,8 @@
     },
     {
       "path": "LITERATURE_SWEEP_2026-12-09.md",
-      "blob_sha": "7e21cf0a55bd7dcf77c7a1538a6e7342c679f9e6",
-      "size_bytes": 49687,
+      "blob_sha": "543876d0c0997160945f7e3c0214cc9af091104e",
+      "size_bytes": 50705,
       "category": "research_note"
     },
     {
@@ -1001,8 +1007,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "68668a90175b389d9b9354eebce213649da2b5d5",
-      "size_bytes": 38165,
+      "blob_sha": "6f03d772b94fa22c88bbe5c3d40b7bb1de823772",
+      "size_bytes": 38558,
       "category": "research_note"
     },
     {
@@ -1067,20 +1073,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "1a78ebc7b2350a3fe5848e727975f4f5141b027d",
-      "size_bytes": 47170,
+      "blob_sha": "fb6ba71b9978d613752022a3f61f002c20f3f394",
+      "size_bytes": 47505,
       "category": "research_note"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "f3964a1e9376f0768a84390c425a077db5b78ecc",
-      "size_bytes": 150641,
+      "blob_sha": "ad6cccc0e200e71e2e6a8bb79135d7e93f47fdc4",
+      "size_bytes": 152984,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4c24b75a5b090e48d073c31e66fad99c1e3ccafb",
-      "size_bytes": 90838,
+      "blob_sha": "ee3c64bce40f8ea9385b0e997ec83938a0db8feb",
+      "size_bytes": 91718,
       "category": "research_note"
     },
     {
