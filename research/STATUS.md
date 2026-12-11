@@ -613,3 +613,6 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-104: independence audit.** The repeated \(K_3\) matrices and legacy/\(X(8)\) twist dictionaries are coordinate redundancies; the fifth Kummer block adds no rank. Physical atoms, sparse Kummer support, E1/Gaussian conditions, Euclid-factor placement, and weighted-sum support are complementary constraints. M-102/M-103 give conditional pruning, not an obstruction. The next arithmetic target is to derive valuations and leading-unit signs of the fifth weighted sums separately on \(v,e,q_B\). See \`INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md\`.
+
+
+**M-105: E1 and physical K4 body-diagonal gcd atoms are exactly equal.** The Pythagorean identities imply \(\gcd(A,G)=\gcd(A,D)\), \(\gcd(B,F)=\gcd(B,D)\), and \(\gcd(C,E)=\gcd(C,D)\). Thus the E1 cross-gcds used in the Gaussian twist dictionary are literally the physical K4 atoms, not merely analogous labels. See \`E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md\`.
