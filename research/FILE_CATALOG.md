@@ -1,3 +1,6 @@
+## Valuation-leader star to nine-hypotenuse decoder (M-157)
+- [M-157 theorem](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026-12-11.md) — exact cross-network prime-local decoder from the weighted K4 star and physical diagonal atom to the full nine-hypotenuse valuation vector; explicitly records the singleton-D false-positive case.
+
 ## Balanced-prime secondary Euclid sign transfer (M-156)
 - [M-156 theorem](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md) — identifies the M-154 local sign with the unique secondary Euclid factor r′±s′ carrying the full balanced-prime valuation; distinguishes this pair from the E1 roots.
 
