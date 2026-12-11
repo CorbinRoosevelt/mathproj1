@@ -763,3 +763,5 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md` — hand proof that (gcd(sqrt{f_1},abmn)=q_Bq_C) for every hypothetical perfect cuboid in master coordinates; exact prime-power allocation between E1 root and Euclid parameter product.
 - `e1_parameter_product_gcd_audit.py` — bounded exact regression audit for the complementary-difference identity and conditional gcd law.
+
+- `THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md` — M-116: exact pairwise factorization of the three primitive matching-derived hypotenuses through three atom-normalized face diagonals; their product is an explicit integer square. Candidate novelty relative to the inspected literature corpus; no nonexistence conclusion.
