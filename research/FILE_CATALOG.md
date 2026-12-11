@@ -889,3 +889,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md` — M-133: every prime shared by two normalized face diagonals is 1 mod 8; unit epsilon coordinates force the associated normalized face-diagonal quotient to be 1 mod 8. Relevant to the unresolved M-132 singular cross-core case.
+
+## Quarter-character / matching-leg / nine-hypotenuse squareclass bridge (M-162)
+- QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md — exact squareclass identity eliminating the six-atom class between M-160 and M-161; the quotient recovers sf(ABCD/2).
