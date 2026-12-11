@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "027ede9a9fe1ad8cb6548b5c801f23669f4fe359",
-  "count": 450,
+  "snapshot_commit": "3d4df9a808392dee8665324ebdf3f6af294e19f6",
+  "count": 451,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1249,6 +1249,12 @@
       "path": "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
       "blob_sha": "e5c91bb5107185d726723666e5b769c053211fb9",
       "size_bytes": 45820,
+      "category": "research_note"
+    },
+    {
+      "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "0bac0b9688d0c4e863553f0cd2edb0023d6f5830",
+      "size_bytes": 6099,
       "category": "research_note"
     },
     {
