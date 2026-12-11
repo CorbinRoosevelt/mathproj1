@@ -13,8 +13,7 @@ The early derived-triangle and modular-character results appear to encode the sa
   K_A=uvq_Bq_C,\qquad K_B=veq_Aq_C,\qquad K_C=ueq_Aq_B
   \]
   to the three derived right triangles \((AD,BC,EF)\), \((BD,AC,EG)\), and \((CD,AB,FG)\).
-- The external yachi Lean development proves that three odd squarefree gcd-product classes \(\mu_1,\mu_2,\mu_3\), arising from the three Beauville/X(8) orientations, are nontrivial and pairwise distinct.
-- The same external development proves that the three orientation products
+- The external yachi Lean development proves that three odd squarefree classes \\(\\mu_1,\\mu_2,\\mu_3\\), arising from the three Beauville/X(8) orientations, are pairwise distinct; their pairwise products are the three nontrivial normalizer classes.\n- The same external development proves that the three orientation products
   \[
   W_A=(A+F)(D+F)(A+E)(D+E),\
   W_B=(B+G)(D+G)(B+E)(D+E),\
@@ -85,7 +84,7 @@ These are exactly M-100's fixed twist-coordinate formulas after the legacy Gauss
 
 Now \([2]\) is not in the normalizer plane:
 - \(K_A\) is odd, so \([K_A]\ne[2]\);
-- \(K_B,K_C\) have the common positive 2-adic valuation \(v_2(e)\), but their odd squarefree parts are the nontrivial classes \(\mu_3,\mu_1\), respectively. Hence neither \([K_B]\) nor \([K_C]\) equals \([2]\).
+- \(K_B,K_C\) have the common positive 2-adic valuation \(v_2(e)\), but their odd squarefree parts are the nontrivial pairwise-product classes \\(\\mu_1\\mu_3,\\mu_1\\mu_2\\), respectively. Hence neither \([K_B]\) nor \([K_C]\) equals \([2]\).
 
 Since the plane consists of \(1,[K_A],[K_B],[K_C]\), this proves \([2]\) lies outside it. Equation (1) therefore says that two of the \([W_i]\) are two distinct nonzero elements of the normalizer plane, while the third is \([2]\) times the remaining nonzero element and lies outside the plane. Consequently
 \[
