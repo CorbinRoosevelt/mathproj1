@@ -784,3 +784,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## E1/body residual exponent interface
 - [M-120 residual body-overlap exponent gap](../E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md) — on diagonal-atom primes in \(T\), E1 gcd channels recover the absorbed endpoint exponent, while the residual exponent is the difference \(v_p(D)-v_p(X)\).
+
+
+## Nine-triangle 36-pair gcd energy (M-125)
+- [NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md](../NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md) — exact product of all 36 pairwise gcds among the nine primitive face/body/matching hypotenuses; normalized factorization \(R^4\gcd(Q,T)\) and primewise form.
