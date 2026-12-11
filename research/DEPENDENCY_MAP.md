@@ -697,3 +697,8 @@ Let \(Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}\) be the integer square root from M-117 and \
 ## 1.3 Six-hypotenuse cross-network squareclass (M-118)
 
 M-116 gives the square product of the three primitive matching-derived hypotenuses, (h_Ah_Bh_C=Z^2). M-117 gives the three-body product (H_AH_BH_C=D^2T), where (T=gcd(H_A,H_B,H_C)=D/(q_Aq_Bq_C)). Therefore the product of all six primitive hypotenuses is ((DZ)^2T), and its squarefree class is exactly sf(T). M-116 also gives gcd(Z,D)=1, so the matching-network square root is coprime to the full body-diagonal hypotenuse system. This is a cross-network identity, not a contradiction.
+
+
+## M-119 six-triangle diagonal-prime isolation
+
+For every odd \(p\mid D\), M-116/M-83 imply \(p\nmid h_Ah_Bh_C\), while M-117 implies that \(p\) divides at least two of \(H_A,H_B,H_C\). It divides all three exactly when \(p\mid T=\gcd(H_A,H_B,H_C)\). The two-occupancy case is precisely diagonal support \(XD\) with the physical edge endpoint valuation larger than the body-diagonal valuation; the missing body coordinate is \(H_X\). Thus the six primitive hypotenuses have a sharp prime occupancy split: body-diagonal primes occur only in the body-derived block, with occupancy 2 or 3, and the 3-overlap is exactly \(T\). This is a synthesis corollary, not an obstruction. Full proof and E1 layer interpretation: SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md.
