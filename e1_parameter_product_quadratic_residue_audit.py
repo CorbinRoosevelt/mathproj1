@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Exact bounded audit of the E1 parameter-product quadratic-residue sieve.
+"""Exact bounded audit of E1 parameter-product residue sieves.
 
-No third-party packages are required.  The script enumerates primitive,
-opposite-parity Euclid pairs with each larger parameter <= bound, tests the
-master-square condition exactly, and checks the necessary local conditions
-N is a square modulo M.
+No third-party packages are required. The script enumerates primitive,
+opposite-parity Euclid pairs with each larger parameter <= bound and tests
+the master-square condition exactly. It then checks:
+  (i) the necessary condition N is a square modulo M; and
+  (ii) a fixed-prime screen on the two normalized Brahmagupta factors.
 """
 from math import gcd, isqrt
+
+
+FIXED_PRIMES = (3, 5, 7, 11, 17)
 
 
 def euclid_pairs(bound):
@@ -19,7 +23,7 @@ def euclid_pairs(bound):
 
 
 def factorint(n):
-    """Trial-division factorization; sufficient for this bounded audit."""
+    """Trial-division factorization; sufficient for the bounded audit."""
     factors = []
     p = 2
     while p * p <= n:
@@ -48,7 +52,9 @@ def legendre_symbol(a, p):
 def audit(bound=100):
     pairs = euclid_pairs(bound)
     master_hits = mod8_pass = odd_residue_pass = combined_pass = 0
-    survivors = []
+    fixed_prime_block_counts = {p: 0 for p in FIXED_PRIMES}
+    fixed_prime_survivors = []
+
     for a, b, U1, V1, W1 in pairs:
         for m, n, U2, V2, W2 in pairs:
             master_norm = (V1 * U2) ** 2 + (U1 * V2) ** 2
@@ -71,40 +77,43 @@ def audit(bound=100):
             if pass_mod8:
                 mod8_pass += 1
 
-            local_symbols = []
             pass_odd_residues = True
             for p, exponent in factorint(M):
                 if p == 2:
                     continue
-                symbol = legendre_symbol(N, p)
-                local_symbols.append((p, symbol))
-                if symbol != 1:
+                if legendre_symbol(N, p) != 1:
                     pass_odd_residues = False
             if pass_odd_residues:
                 odd_residue_pass += 1
-
             if pass_mod8 and pass_odd_residues:
                 combined_pass += 1
-                if len(survivors) < 20:
-                    R0 = (W1 * W2 + V1 * V2) // H
-                    L0 = (W1 * W2 - V1 * V2) // H
-                    survivors.append({
-                        "tuple": (a, b, m, n),
-                        "H": H, "N": N, "M": M,
-                        "odd_symbols": local_symbols,
-                        "R0": R0, "L0": L0,
-                        "R0_square": isqrt(R0) ** 2 == R0,
-                        "L0_square": isqrt(L0) ** 2 == L0,
-                    })
+
+            R0 = (W1 * W2 + V1 * V2) // H
+            L0 = (W1 * W2 - V1 * V2) // H
+            blocked = False
+            for p in FIXED_PRIMES:
+                p_blocks = False
+                for value in (R0, L0):
+                    if value % p and pow(value % p, (p - 1) // 2, p) == p - 1:
+                        p_blocks = True
+                        break
+                if p_blocks:
+                    fixed_prime_block_counts[p] += 1
+                    blocked = True
+            if not blocked:
+                fixed_prime_survivors.append((a, b, m, n, H, R0, L0))
 
     print(f"bound={bound}")
     print(f"primitive opposite-parity Euclid pairs={len(pairs)}")
     print(f"master-square tuples={master_hits}")
     print(f"N == 1 (mod 8)={mod8_pass}")
     print(f"all odd p|M have (N/p)=+1={odd_residue_pass}")
-    print(f"both local conditions pass={combined_pass}")
-    print("first combined-pass tuples:")
-    for item in survivors[:12]:
+    print(f"both N-square-mod-M local conditions pass={combined_pass}")
+    print(f"fixed-prime set={FIXED_PRIMES}")
+    print(f"fixed-prime block counts (overlap allowed)={fixed_prime_block_counts}")
+    print(f"fixed-prime screen survivors={len(fixed_prime_survivors)}")
+    print("first fixed-prime screen survivors:")
+    for item in fixed_prime_survivors[:12]:
         print(item)
 
 
