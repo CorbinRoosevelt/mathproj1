@@ -85,6 +85,19 @@ and
 For instance, because q_A and q_B are coprime divisors of D, their least common multiple is q_Aq_B, and
 (gcd(D/q_A,D/q_B)=D/operatorname{lcm}(q_A,q_B)=D/(q_Aq_B)). The triple identity is the same argument.
 
+Taking products in (G2)–(G3) gives two compact identities:
+[
+oxed{H_AH_BH_C=D^2,gcd(H_A,H_B,H_C)}
+	ag{G4}
+]
+and
+[
+oxed{gcd(H_A,H_B)gcd(H_A,H_C)gcd(H_B,H_C)
+=D,gcd(H_A,H_B,H_C)^2.}
+	ag{G5}
+]
+These are exact integer identities. In valuation language, at each odd p the total body-Gaussian norm exponent is (3d-v_p(q_Aq_Bq_C)), while the common three-way exponent is (d-v_p(q_Aq_Bq_C)); their difference is (2d). Thus the three body representations contain a forced common square contribution (D^2) in the product of their hypotenuses, with the remaining factor exactly their common gcd.
+
 Thus the three pairwise intersections of the active sets are exactly the prime supports of (D/(q_Aq_B)), (D/(q_Aq_C)), and (D/(q_Bq_C)), and the triple intersection is exactly the prime support of (D/(q_Aq_Bq_C)). In particular, for every odd p dividing N_odd,
 [
 pmid DquadLongleftrightarrowquad
