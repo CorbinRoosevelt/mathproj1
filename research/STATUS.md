@@ -700,3 +700,12 @@ The candidate project-specific work remains the exact shared-side six-triangle c
 ## New E1 global prime-allocation constraint (2026-12-10)
 
 A hand proof now establishes that any hypothetical perfect cuboid with standard master tuple and E1 square root (S=\sqrt{f_1}) satisfies the exact identity (gcd(S,abmn)=q_Bq_C). Equivalently, the two physical diagonal cross-atoms are exactly the full common prime-power content between the E1 square root and the four Euclid parameters. The proof is the complementary Pythagorean identity (S^2+(V_1V_2)^2=(W_1W_2)^2) plus (gcd(W_1W_2,V_1V_2)=q_Bq_C). It is a derived global necessary condition within M-79, not a contradiction or a proof of E1. Peschmann's E1 decomposition and Cipollini's bounded-fiber master-tuple framework are prior art; the exact parameter-product gcd formulation was not located in the inspected primary texts. See `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
+
+
+## M-116 — three-matching hypotenuse square-product law (2026-12-10)
+
+The three primitive matching-derived triangles have hypotenuses \(h_A=EF/K_A\), \(h_B=EG/K_B\), \(h_C=FG/K_C\), where \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), and \(K_C=ueq_Aq_B\). Their product is the explicit integer square
+\[
+ h_Ah_Bh_C=\left(\frac{EFG}{uveq_Aq_Bq_C}\right)^2.
+\]
+The square root is integral because \(vq_C\mid E\), \(uq_B\mid F\), and \(eq_A\mid G\). This is a new cross-matching parity law for primitive hypotenuses relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
