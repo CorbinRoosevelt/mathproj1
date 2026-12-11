@@ -1,3 +1,7 @@
+## M-claim verification audit (2026-12-11)
+
+All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md).
+
 ## M-145 — E1-root-resolved nine-triangle incidence theorem
 
 For a hypothetical cuboid, define d_{X,+}=gcd(q_X,r_+) and d_{X,-}=gcd(q_X,r_-) for X=B,C, where R_E/H=r_+^2, L_E/H=r_-^2 and gcd(r_+,r_-)=1. The four d-factors are pairwise coprime, d_{X,+}d_{X,-}=Delta_X, and their product K_E=Delta_B Delta_C=gcd(q_Bq_C,r_+r_-). M-144's face-area row F_BC and matching-area row M_A, after their explicit baseline factors are removed, both equal K_E. Its body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. M-128/M-141 further place each resonance prime's full q_X-primary part on exactly one E1 root. This is a new candidate cross-network interface relative to the inspected corpus, not a proof of E1 or cuboid exclusion. Full proof: [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
@@ -172,11 +176,11 @@ Completed a targeted primary-source review of the active global constraints M-75
 
 ## Latest common-core constraint (2026-12-10)
 
-Added M-115: conditional on M-110's external inputs, at least five distinct odd primes divide all four vertex-star products \(Q_A,Q_B,Q_C,Q_D\) simultaneously:
+M-115: at least five distinct odd primes divide all four vertex-star products \(Q_A,Q_B,Q_C,Q_D\) simultaneously:
 \[
 N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D),\qquad \omega(N_{\rm odd})\ge5.
 \]
-This composes M-110's conditional five-prime lower bound with M-114's branch-independent four-star divisibility. It is a new global transport of the existing prime bound to four aggregate triangle-leg products, not a stronger lower bound on \(\omega(N_{\rm odd})\) and not a nonexistence result. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
+This composes M-110's five-prime lower bound with M-114's branch-independent four-star divisibility. It is a new global transport of the existing prime bound to four aggregate triangle-leg products, not a stronger lower bound on \(\omega(N_{\rm odd})\) and not a nonexistence result. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
 
 ## Latest E1 continuation (2026-12-10)
 
@@ -818,12 +822,12 @@ Added GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md. It composes the exact
 ## Integrated global constraints M-107–M-111 (2026-12-11)
 
 - **M-107 — six-leg product parity.** For each odd prime (pmid N=\operatorname{sf}(ABCD/2)), the product of the six normalized matching-triangle legs has odd (p)-adic valuation. This is a scalar consequence of M-83's valuation-leader star, not a contradiction.
-- **M-108 — four-prime lower bound.** Conditional on M-80's externally source-inspected edge-prime bounds, (\omega(N_{\rm odd})\ge4) by the seven-incidence count across the three edges. The count is sharp as an abstract support pattern.
-- **M-109 — equality rigidity.** Conditional on M-80 and (\omega(N_{\rm odd})=4), the body diagonal must be a prime power and the remaining edge-prime supports have one of three patterns.
+- **M-108 — four-prime lower bound.** Using M-80's externally CI-build-verified edge-prime bounds, (\omega(N_{\rm odd})\ge4) by the seven-incidence count across the three edges. The count is sharp as an abstract support pattern.
+- **M-109 — equality rigidity.** Given (\omega(N_{\rm odd})=4), the body diagonal must be a prime power and the remaining edge-prime supports have one of three patterns.
 - **M-110 — five-prime lower bound.** Korec 1992, Theorem 5.1 excludes the prime-power diagonal forced by M-109, so (\omega(N_{\rm odd})\ge5), still conditional on M-80.
 - **M-111 — fifth-half inert-prime parity.** For the exceptional weighted pair (VE\pm UG), the total (7\bmod8) valuation parity is exactly (1_{C>A}). It does not force this prime into (N) or a physical gcd atom.
 
-The global star-divisor note packages M-83 into (\gcd(N_{\rm odd},L_{XY})=N_XN_Y) for all six normalized matching-triangle legs. The prior-art note compares this formulation with Roberts (2010), Plick (2017), and van Luijk's reviewed thesis. All five results have explicit scope and dependency limits in the claim ledger; M-108–M-110 remain conditional on M-80. See the five theorem notes and bounded audit scripts catalogued in `research/FILE_CATALOG.md`.
+The global star-divisor note packages M-83 into (\gcd(N_{\rm odd},L_{XY})=N_XN_Y) for all six normalized matching-triangle legs. The prior-art note compares this formulation with Roberts (2010), Plick (2017), and van Luijk's reviewed thesis. M-80's exact theorem-introducing Lean commit has a successful core `lake build`; M-108–M-110 and their M-113/M-115 descendants are now hand-proof-in-scope. The finite M-108/M-109 support audits were independently replayed. See the five theorem notes and bounded audit scripts catalogued in `research/FILE_CATALOG.md`.
 
 
 ## M-112 — cubic divisibility of the six normalized legs (2026-12-10)
