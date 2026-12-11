@@ -196,7 +196,7 @@ M-97 identifies \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), hence
 \[
 [c_1c_2c_3]=[2^\epsilon XYZ].
 \]
-Because the pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\) has diagonal common-twist kernel, the total product \(XYZ\) selects the representative in that kernel fiber. The older \(Q(i)\)-twist product therefore supplies the same common-twist normalizer, up to the known 2-adic correction. See [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
+Because the pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\) has diagonal common-twist kernel, the total product \(XYZ\) selects the representative in that kernel fiber. The older \(Q(i)\)-twist product therefore supplies the same common-twist normalizer, up to the known 2-adic correction. See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
 
 
 ## 2026-12-10 crosslink to the genus-five \(K_3\) incidence matrix
