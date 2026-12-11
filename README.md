@@ -1,5 +1,7 @@
 # Perfect-cuboid research repository
 
+- [M-127: nine-triangle residual-core Smith form and determinant-gap theorem](NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md) — both residual cross-network cores have Smith invariant factors controlled by the gcd of residual-coordinate differences; primitive-hypotenuse prime restrictions sharpen the determinant gap to 32 or 944 and force divisibility by 16.
+
 - [M-126: cross-network gcd-matrix determinant theorem](NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — the two nontrivial cross-network gcd matrices have determinants equal to their natural gcd-content scale times the same nonnegative cubic, with exact singularity criteria, divisibility by 4, and the zero/8/140 determinant gap.
 
 - [M-125: nine-triangle 36-pair gcd-energy theorem](NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md) — the product of all 36 pairwise gcds among the nine primitive face/body/matching hypotenuses is exactly \((DZ)^3R^4\gcd(Q,T)\); after normalizing by the nine-hypotenuse product, its squarefree kernel is \(\operatorname{sf}(\gcd(Q,T))\).
