@@ -22,7 +22,7 @@ There is **no local formalization of the perfect-cuboid reductions or theorems**
 
 | Script | Purpose | Evidence status |
 |---|---|---|
-| `m149_product_only_area_energy_audit.py` | Check M-149 nine-area valuation profiles in the ordered M-146 branch for every content exponent | 353,920 ordinary-edge and 176,960 diagonal local-profile cases passed through bound 80; exact transcription regression only, not a proof or cuboid search |
+| `m149_product_only_area_energy_audit.py` | Check M-149 nine-area valuation profiles in the ordered M-146 branch for every content exponent | 360,560 ordinary-edge and 176,960 diagonal local-profile cases passed through bound 80; exact transcription regression only, not a proof or cuboid search |
 | `m147_product_only_qA_root_allocation_audit.py` | Check the strict/equal signed-gap local profiles for h_{1,z}=gcd(q_A,d_{++}) and M-146 valuation transfer | 6,420 exact local profiles passed; transcription regression only, not a proof or cuboid search |
 | `product_only_m1_valuation_audit.py` | Bounded exact consistency scan for product-only valuation formulas | Run reported in note; diagnostic only |
 | `product_only_support_split_local_regression.py` | Local exponent regression for corrected support split | Bounded consistency check; not a proof |
