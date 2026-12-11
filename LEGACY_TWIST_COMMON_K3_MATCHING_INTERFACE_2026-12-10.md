@@ -94,3 +94,20 @@ The product relation from M-97 is
 [c_1c_2c_3]=[2^\epsilon XYZ].
 \]
 Since M-20's pairwise-product quotient has diagonal kernel, \(XYZ\) fixes the common-twist representative. Thus the legacy twist product is also a normalizer for the common K3 matching interface, up to the same 2-adic correction.
+
+
+## 7. The \(K_3\) operator is literally the M-20 pairwise-product operator
+
+In additive \(\mathbb F_2\) squareclass-parity coordinates, M-20's map
+\[
+(X,Y,Z)\longmapsto(XY,YZ,XZ)
+\]
+has matrix
+\[
+\begin{pmatrix}
+1&1&0\\
+0&1&1\\
+1&0&1
+\end{pmatrix}=H.
+\]
+So M-94's \(K_3\) incidence operator is not merely analogous to the opposite-edge quotient: it is the same linear operator, with the same diagonal kernel \(\langle(1,1,1)\rangle\). M-97 supplies the legacy twist chart on its input space. This is the exact algebraic reason the three strands meet.
