@@ -576,3 +576,23 @@ The fifth elliptic quotient's exceptional weighted pair has product (VE+UG)(VEâˆ
 ## M-93 character-theoretic explanation of the fifth-factor opposite-edge collapse
 
 M-89's six half-function divisor characters are the six nonzero vectors of \(\mathbb F_2^3\) other than \(\chi_{UVW}\). Adding the omitted character pairs them as \((\chi_U,\chi_{VW})\), \((\chi_V,\chi_{UW})\), \((\chi_W,\chi_{UV})\). By M-88's physical linear-form map these are exactly the opposite edges \(BE/GD\), \(BG/ED\), \(BD/EG\) of the second K4. M-91's fifth-factor Kummer map collapses exactly these pairs on the sparse one-hot local image. The stabilizer of the omitted character in \(GL(3,2)\) is \(S_4\), acting on the six retained characters as the K4 edge action. This is an exact finite-group crosslink, not an identification of the character data with the physical atom data. See GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
+
+
+## 11. Main-branch update: a common K3 incidence code (M-94)
+
+The physical opposite-edge compression \(O\) sends the six atom parities to the three perfect-matching classes \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\). The derived-triangle character map is \(T=HO\). Independently, the genus-five character involution pairs the six sum-K4 edges into \((BG,ED),(BD,EG),(BE,GD)\); the corresponding pair-parity compression is \(\Pi\), and the fifth elliptic quotient's linear Kummer map is \(\Phi=H\Pi\). The shared matrix
+\[
+H=\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix}
+\]
+is the incidence map from the three vertices of \(K_3\) to its three edges. It has rank two and diagonal common-twist kernel. With the explicit matching alignment in M-94, the physical outputs \(K_A,K_B,K_C\) correspond coordinatewise to the three fifth-factor outputs.
+
+This is the most direct algebraic commonality found between the physical atom K4 and the genus-five sum K4: both reduce to the same triangle code after quotienting opposite edges. It does not identify their arithmetic inputs. The next theorem must relate \(Ox\) to \(\Pi s\) prime-by-prime, including valuations and cancellation, rather than infer it from the abstract S4 edge-module equivalence.
+
+See:
+- [M-94 matrix derivation](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md)
+- [M-93 character pairing](GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md)
+- [M-84 physical S4 action](S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md)
+- [M-20 opposite-edge quotient](OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md)
+- [M-91 fifth-factor Kummer map](FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md)
+- [M-88 genus-five B-star](GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md)
+- [M-83 weighted star](WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md)
