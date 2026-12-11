@@ -210,7 +210,7 @@ shows prime by prime that
 q_A^{++}\mid r_-,\qquad
 q_A^{+-}q_A^{-+}\mid r_+.
 \]
-Since \(\gcd(r_+,r_-)=1\), the first divisor is coprime to \(r_+\) and the second is coprime to \(r_-\). The displayed divisibilities therefore give the exact gcd identities (2a). M-141 then gives the q_B/q_C gcds with \(r_+r_-\); multiplying the three pairwise-coprime physical-atom contributions proves (4). This proves (2) and the complete overlap refinement. Finally M-146 gives \(z_{++}=h_{1,z}r_{++}^2\); inserting (1) proves (3). \(\square\)
+Since \(\gcd(r_+,r_-)=1\), the first divisor is coprime to \(r_+\) and the second is coprime to \(r_-\). The displayed divisibilities therefore give the exact gcd identities (2a). M-141 then gives \(d_{X,+}d_{X,-}=\Delta_X\) and the separate root gcds for \(X=B,C\). Since \(q_A,q_B,q_C\) are pairwise coprime, taking gcds with each root is multiplicative across these three atoms; combining the q_A identities (2a) with the M-141 factors proves both root-by-root identities (5) and their product (4). This proves (2) and the complete overlap refinement. Finally M-146 gives \(z_{++}=h_{1,z}r_{++}^2\); inserting (1) proves (3). \(\square\)
 
 ## 5. Why this is more than the component results
 
