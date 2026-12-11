@@ -249,3 +249,6 @@ M-94's physical derived-triangle map \(T=HO\) and genus-five fifth-factor map \(
 
 
 The product is \([c_1c_2c_3]=[2^\epsilon XYZ]\), so after the known 2-adic correction the legacy twist triple also supplies the total-product normalizer for the diagonal common-twist kernel of the pairwise-product quotient.
+
+
+The matrix \(H\) is exactly the additive \(\mathbb F_2\) matrix of M-20's pairwise-product quotient \((X,Y,Z)\mapsto(XY,YZ,XZ)\), including its diagonal common-twist kernel. The common K3 interface is therefore the same operator as the opposite-edge squareclass quotient.
