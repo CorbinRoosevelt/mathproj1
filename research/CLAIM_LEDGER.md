@@ -1,3 +1,11 @@
+## M-136 — two-adic strengthening of all-odd T-branch determinant energy
+
+**Statement.** In the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and nonsingular C_MF, det(C_FB)det(C_MF) ≥ 30,720 Δ_A R² if λ_A=1, and ≥706,560 Δ_A R² if λ_A>1.
+
+**Evidence/status.** Exact hand proof combining M-135's two-adic residual-coordinate dichotomy, M-132's determinant identity, and the pairwise coprimality of all six residual coordinates. The refined four-index minimum in the λ_A=1 one-unit case is 120 rather than 84, since the only smaller candidate {1,3,4,6} gives non-coprime residual values 5 and 25. Candidate novel branch-specific synthesis after targeted literature review; not an absolute priority certificate.
+
+**Limit.** Assumes nonsingular C_MF and δ₂≥3. Does not eliminate the singular case or the all-odd T-branch, and does not prove E1 or cuboid nonexistence.
+
 ## M-135 — complete two-adic residual-coordinate dichotomy
 
 **Statement.** For every hypothetical primitive perfect cuboid, if δ₂=|v₂(B)-v₂(C)|, then εE≡εF (mod 8) and εEεG≡5 (mod 8) for δ₂=2, while εEεG≡1 (mod 8) for δ₂≥3. Thus the only residual triples modulo 8 are (1,1,5) or (5,5,1) at gap 2, and (1,1,1) or (5,5,5) at gap at least 3. The (5,5,1) and (5,5,5) alternatives are automatically nonsingular for the matching/face gcd matrix.
