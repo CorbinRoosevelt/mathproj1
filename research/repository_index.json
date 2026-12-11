@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "41c78c7e1e4cdf31ff1c3db1a9ce9293b4b2f09a",
-  "count": 544,
+  "count": 545,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -440,6 +440,18 @@
       "blob_sha": "ae1d1f08aff55284fdcf183629e6656836dceaac",
       "size_bytes": 3952,
       "category": "computational_script"
+    },
+    {
+      "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
+      "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
+      "size_bytes": 8241,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md",
+      "blob_sha": "0366b792815c9ffaa2eb03ce028196b9ec136341",
+      "size_bytes": 9351,
+      "category": "research_note"
     },
     {
       "path": "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
@@ -1189,6 +1201,12 @@
       "path": "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
       "blob_sha": "0c25fa68c9313e12a46e7c11b663c05661e95b4b",
       "size_bytes": 8190,
+      "category": "research_note"
+    },
+    {
+      "path": "EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md",
+      "blob_sha": "1a24d39c7a8d10f940fb49c015c7403e5147e45f",
+      "size_bytes": 11193,
       "category": "research_note"
     },
     {
@@ -3124,6 +3142,12 @@
       "category": "research_note"
     },
     {
+      "path": "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md",
+      "blob_sha": "69db6f793076b7cbd4ae9be0d43a864648153ac4",
+      "size_bytes": 8037,
+      "category": "research_note"
+    },
+    {
       "path": "TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md",
       "blob_sha": "b4e6ea4b36aa88cf0c55168fcaa03b7a274ee3e6",
       "size_bytes": 10045,
@@ -3248,24 +3272,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
-      "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
-      "size_bytes": 8241,
-      "category": "research_note"
-    },
-    {
-      "path": "EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md",
-      "blob_sha": "1a24d39c7a8d10f940fb49c015c7403e5147e45f",
-      "size_bytes": 11193,
-      "category": "research_note"
-    },
-    {
-      "path": "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md",
-      "blob_sha": "69db6f793076b7cbd4ae9be0d43a864648153ac4",
-      "size_bytes": 8037,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
