@@ -1,5 +1,8 @@
 # M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
 
+> **Correction notice (M-171, 2026-12-11).** The displayed formula below is not established for all hypothetical perfect cuboids as originally stated. The missing balanced ordinary-edge/normalized-face-hypotenuse primes contribute the factor \(\mathcal B\) in [M-171](CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md). The universal corrected identity is \(\mathscr C=D^9\Omega^9\Delta^4Z^3R^4\mathcal B\); the original formula is valid when \(\mathcal B=1\). M-153/M-154 show why the missing case cannot be discarded by the previous local argument.
+
+
 **Date:** 2026-12-11  
 **Claim:** M-143  
 **Status:** proposed exact cross-network identity; proof-audit pending (M-153). The current proof's Z-support case has an unclosed ordinary-atom overlap issue. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. No E1 or Kummer-rank hypothesis is used.
