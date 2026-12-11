@@ -14,6 +14,37 @@
   ],
   "claims": [
     {
+      "id": "M-146",
+      "statement": "In the product-only normal form, for d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then z_{++}=h_{1,z}*r_{++}^2. Equivalently, for every p|d_{++}, v_p(z)=v_p(h_{1,z})+2v_p(r); in particular gcd(r,d_{++})^2*gcd(h_1,z)|z.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid in the product-only branch under the corrected product-only support split and the established master-tuple signed-gcd crosswalk. Not asserted for arbitrary triples satisfying only R square.",
+      "evidence": "Complete hand proof by the primewise local valuation cases in PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md and CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md. The committed companion regression passed 2,355 exact local exponent cases. The regression checks the transcribed case table; it is not an independent proof of that table, a cuboid search, or a Lean build.",
+      "depends_on": [
+        "P-02"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md",
+        "m146_signed_channel_square_transfer_audit.py",
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md"
+      ],
+      "gaps": [
+        "This is a necessary condition in the product-only branch; it does not eliminate any support stratum, prove Conjecture E1, or prove perfect-cuboid nonexistence.",
+        "The external Kantharr Lean project was source-inspected but not independently built here; the product-only converse/no-bad-prime bridge remains subject to its stated external scope.",
+        "Novelty is candidate-new relative to targeted inspection of Peschmann arXiv:2605.00573, Kantharr/PerfectCuboidResearch Master.lean and Valuation.lean, and targeted web searches; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_program_squareclass_theorem_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "Peschmann supplies the master-tuple signed Gaussian gcd channels and the E1 square normalization; Kantharr's Lean source supplies the product-only radicand normal form and local valuation lemmas. The inspected materials contain these ingredients separately but did not state the exact d_{++}-supported identity z_{++}=h_{1,z}r_{++}^2.",
+        "limitations": [
+          "No exhaustive bibliographic priority search.",
+          "No E1 proof or product-only branch elimination."
+        ]
+      }
+    },
+    {
       "id": "M-145",
       "statement": "Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, the four pairwise-coprime integers gcd(q_X,r_+), gcd(q_X,r_-) for X=B,C multiply atomwise to Delta_X and jointly to Delta_B Delta_C. This common E1-root overlap is recovered independently by the normalized face-area row F_BC and matching-area row M_A in the 9x9 area/hypotenuse gcd array; the body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.",
       "status": "hand_proof_in_scope",
@@ -3172,6 +3203,22 @@
         "limitations": [
           "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
           "The theorem is structural and does not eliminate a cuboid stratum, prove E1, or prove nonexistence."
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "note": "PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md",
+        "scope": "Targeted comparison of the exact d_{++}-supported square decomposition with Peschmann arXiv:2605.00573 §§2, 4.5, 6.1; Kantharr/PerfectCuboidResearch Lean Master.lean and Valuation.lean; the repository's corrected product-only/master-tuple crosswalk; and targeted web searches.",
+        "findings": [
+          "Peschmann supplies the master-tuple canonical E1 normalization and disjoint signed Gaussian gcd channels g_+,g_-; the paper does not state the d_{++}-supported decomposition of the product-only coordinate z.",
+          "Kantharr's Master.lean gives the product-only radicand reduction and Valuation.lean formalizes the one-/two-coordinate valuation cases for the cuboid reconstruction; the inspected files do not cross these cases with the d_{++} signed master-tuple factor.",
+          "The repository's corrected crosswalk identifies h_{1,z}|d_{++}, q_1=gcd(r,d_{++}), and the local exponent cases. Their exact synthesis yields z_{++}=h_{1,z}r_{++}^2.",
+          "No exact match for this primewise identity was located in the inspected sources or targeted searches."
+        ],
+        "novelty_effect": "M-146 is a candidate-new cross-program squareclass theorem relative to the inspected corpus only. It strengthens q_1^2|z by determining the entire d_{++}-supported part of z, but it is a necessary condition in the product-only branch and does not prove E1 or eliminate cuboids.",
+        "limitations": [
+          "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+          "The Kantharr Lean project was source-inspected, not independently built in this session."
         ]
       }
     ]
