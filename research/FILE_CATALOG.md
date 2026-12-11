@@ -676,3 +676,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Quarter-character normal form
 - [M-100 legacy twist normal form](../LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md) — the three quarter-character products become fixed pairwise products of the legacy Gaussian twists, with a single middle factor of 2.
+
+
+## Modular \(X(8)\) parameter bridge
+- [M-101 exact legacy/\(X(8)\) parameter identification](../LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md) — the legacy Gaussian parameter equals the modular \(X(8)\) parameter, and their three twist classes are an explicit permutation with a factor of 2.
