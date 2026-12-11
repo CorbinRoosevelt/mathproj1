@@ -153,6 +153,8 @@ Thus the D-side exponent is exactly that of \(D^9\Omega^9\Delta^4\). The strict 
 
 ### 3.4 Matching-square-root support p|Z
 
+**Proof-audit note (M-153, 2026-12-11):** the argument below invokes unequal ordinary-edge endpoint valuations for a general prime dividing u, v, or e. The cited M-49 support classification establishes that unequal-valuation description for p|g, not for every prime on those physical atoms. M-149/M-150 retain equal-endpoint cases outside g, and an explicit Euler brick realizes p|v and p|x_E. The additional perfect-space-diagonal exclusion has not been proved in this repository. Accordingly, this subsection and the global identity (1) are proof-audit pending; this note is not a counterexample to (1). See M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md.
+
 Since \(\gcd(D,Z)=1\) and \(Q\mid D\), we have \(p\nmid DQ\). We also have \(p\nmid uve\): if, for example, \(p\mid u=(A,C)\), the support theorem gives \(p\nmid B\) and unequal positive valuations on \(A,C\); hence \(E,G\) are p-units and \(v_p(F)=v_p(u)\), so all three \(x_E,x_F,x_G\) are p-units, a contradiction. The cases \(v,e\) are cyclic. Singleton-edge support likewise makes all three x-coordinates p-units. Thus all six physical atoms are p-units on the Z-side. Put
 \[
 \alpha=v_p(x_E),\quad\beta=v_p(x_F),\quad\gamma=v_p(x_G),
