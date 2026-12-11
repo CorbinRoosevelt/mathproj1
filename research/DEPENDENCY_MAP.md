@@ -524,9 +524,9 @@ For \(p=3,5\):
 \[
 \operatorname{Supp}(c_1)\subseteq\{e,q_A\},\qquad
 p\mid(VE\pm UG)\Longrightarrow p\mid B
-\Longrightarrow \operatorname{Supp}_{\{3,5\}}(VE\pm UG)\subseteq\{v,e,q_B\}.
+\Longrightarrow \operatorname{Supp}_{\{5\}}(VE\pm UG)\subseteq\{v,e,q_B\}.
 \]
-The common atom is therefore \(e\) alone. At \(p=5\), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at \(p=3\), q-atoms are units. This is a support-level intersection, not a valuation equality.
+For (p=3,5), if the same prime occurs in (c_1) and a weighted sum, the common atom is (e) alone. At (p=5), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at (p=3), q-atoms are units. This is a support-level intersection, not a valuation equality.
 
 
 ## M-97: legacy twist coordinates are the physical matching coordinates
@@ -549,4 +549,4 @@ c_2&(v,q_C)&v\\
 c_3&(u,q_B)&q_B
 \end{array}
 \]
-The M-92 weighted-sum support window is \(\{v,e,q_B\}\), so each legacy twist pair meets it in exactly one atom. This is the graph-theoretic reason the B-star is the natural shared support locus for the three twist coordinates.
+For 5-adic support, M-92 and M-75 give the weighted-sum window \(\{v,e,q_B\}\), so each legacy twist pair meets it in exactly one atom. For 3, M-92 only forces divisibility of (B); the common twist channels are (c_1/e) and (c_2/v), with (c_3) excluded. This is the graph-theoretic reason the B-star is the natural shared support locus for the three twist coordinates.
