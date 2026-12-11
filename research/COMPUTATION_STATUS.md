@@ -1,4 +1,4 @@
-undefinedundefined# Computation and formalization status
+# Computation and formalization status
 
 This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
 
