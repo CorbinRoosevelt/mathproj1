@@ -301,6 +301,9 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 
 
 ## E1 coprime-parameter descent
+
+- `E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md` — exact necessary condition that N=W_1W_2/(q_Bq_C) be a square modulo M=2abmn/(q_Bq_C); records the 100-bound sieve and explicit Master-Hit survivors showing the simple universal residue obstruction fails.
+- `e1_parameter_product_quadratic_residue_audit.py` — exact bounded enumeration and Legendre-symbol audit for the E1 parameter-product residue sieve.
 - `E1_COPRIME_PARAMETER_DESCENT_ATTEMPT_2026-12-10.md` — M-45 exact equivalence between E1 and a coprime product-and-sum system (H(r^2+s^2)=W_1W_2, Hrs=2abmn), with a forced (2)-adic valuation (v_2(	ext{even member})=1+v_2(abmn)); records the failed local descent and the remaining global Master-Hit coupling.
 
 - `LITERATURE_FOLLOWUP_ATOM_MATRIX_GENUS_FIVE_2026-12-10.md` — focused search using M-22/dual-K4/Kummer vocabulary; primary PDF audit of Cipollini's 968-fiber paper, 2-primary saturation caveat, genus-three resultant correction, and next atom-to-sum valuation questions.
