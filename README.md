@@ -65,3 +65,7 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-104: independence audit and next arithmetic target](INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md) — distinguishes repeated coordinate operators from complementary arithmetic constraints.
 
 - [M-105: E1 cross-gcds are physical K4 atoms](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md) — exact gcd equalities linking the Gaussian/E1 and physical K4 descriptions.
+
+## New global prime-allocation constraint
+
+- [M-106: global E1 prime-allocation constraint](GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md) — the exact E1 common content is q_B q_C; its residual exponents are automatically even, and the q_A Gaussian sign allocates its square contribution to one factor in the all-odd rank-two T branch.
