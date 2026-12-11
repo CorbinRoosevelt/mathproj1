@@ -92,5 +92,5 @@ Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audi
 
 ## New four-coordinate global valuation constraint
 
-- [M-114: four-star product valuation constraint](FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) — for every odd prime of \(N_{\rm odd}\), the four products of normalized legs incident to each K4 vertex have an exact valuation profile. The unique maximum recovers the valuation leader; the second level recovers the other endpoint of a physical gcd atom; the levels recover the endpoint valuations.
+- [M-114: four-star product valuation constraint](FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) — for every odd prime of \(N_{\rm odd}\), the four products of normalized legs incident to each K4 vertex have an exact valuation profile, and \(N_{\\rm odd}\\mid\\gcd(Q_A,Q_B,Q_C,Q_D)\). The unique maximum recovers the valuation leader; the second level recovers the other endpoint of a physical gcd atom; the levels recover the endpoint valuations.
 - [M-114 bounded audit](four_star_product_valuation_audit.py) — checks all 800 admissible singleton/two-vertex local valuation states through endpoint valuation 16. This is a regression audit, not a cuboid search.
