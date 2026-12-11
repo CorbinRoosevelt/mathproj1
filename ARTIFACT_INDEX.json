@@ -1595,5 +1595,14 @@
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
     }
+  ],
+  "files": [
+    {
+      "path": "NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md",
+      "blob_sha": "9de9597b32588c9cd80fdf4feaf379849ba7eb53",
+      "size_bytes": 7647,
+      "kind": "research_note",
+      "description": "Cross-era hand proof that the M-142 nine-area common content Γ is coprime to the M-171 balanced ordinary-edge correction B; equal-endpoint and unequal-endpoint prime strata are disjoint."
+    }
   ]
 }
