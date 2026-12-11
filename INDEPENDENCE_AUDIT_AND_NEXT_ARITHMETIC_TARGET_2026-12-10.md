@@ -130,3 +130,8 @@ A bounded symbolic or computational search can discover a pattern, but any resul
 ## 8. Conclusion
 
 The methods are neither wholly independent nor equally weak. The coordinate-level strands collapse to a smaller number of common operators, while the physical, Kummer, E1/Gaussian, Euclid-factor, and weighted-sum restrictions remain complementary. The research has become better organized and has gained conditional pruning statements. It has not yet gained a contradiction or a new global obstruction. The decisive next step is valuation/sign-level compatibility, not another coordinate matrix.
+
+
+## 9. Atom labels are literally shared (M-105)
+
+A potential notation concern is resolved by M-105: the E1 cross-gcds \(\gcd(A,G),\gcd(B,F),\gcd(C,E)\) equal the physical K4 body-diagonal gcds \(\gcd(A,D),\gcd(B,D),\gcd(C,D)\) exactly. The cross-program support intersections are therefore on identical integer atoms.
