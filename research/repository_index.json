@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4b55945f6b628ec08cf2a11bedd219d44fbfa74b",
+  "snapshot_commit": "83369a1a46c33eb841d7443dc649dd2a8bb82651",
   "count": 483,
   "entries": [
     {
@@ -2051,14 +2051,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "866920040f68fb64ea13622101ac9c879b0b56d9",
-      "size_bytes": 84038,
+      "blob_sha": "89bc1d9003db11b3ebe1f8cfc6f8517cdeb13fb2",
+      "size_bytes": 84089,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "52ff68b8a138b3cca3a016168cd92b4ef50fad14",
-      "size_bytes": 162438,
+      "blob_sha": "0c1a462ec46b58abda77266200fe5705215dca53",
+      "size_bytes": 162771,
       "category": "knowledge_base"
     },
     {
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "f4547a67c2f20e1dceebfcba4b0ec80bd5ad19e4",
-      "size_bytes": 61200,
+      "blob_sha": "b62ca7185672e6947656e3142c80cb8b42b95a6a",
+      "size_bytes": 61236,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7cdda2ae71cf008e9dbfd7a744d6e8bb83ca770e",
-      "size_bytes": 123965,
+      "blob_sha": "2afc317d97e9ca82c554ab255c49d86526158977",
+      "size_bytes": 124004,
       "category": "knowledge_base"
     },
     {
@@ -2897,8 +2897,8 @@
     },
     {
       "path": "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
-      "blob_sha": "e79da8daa45cba8b9f883cf3a3d4ff0808b2c975",
-      "size_bytes": 7050,
+      "blob_sha": "4a63ea4b4fabea5bb636fe4d746a664faaed1209",
+      "size_bytes": 7749,
       "category": "knowledge_base"
     }
   ],
