@@ -99,11 +99,6 @@ Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regress
 - `valuation_leader_star_audit.py` — finite regression of the normalized-leg valuation formulas for every support-size-one or support-size-two valuation vector with odd total valuation and coordinates in [0,8]. The session's independent exhaustive run checked 208 vectors. This is a consistency check only; the universal valuation-leader star theorem is proved by the symbolic six-leg/minimum calculation in `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
 
 
-## M-111 bounded residue audit (2026-12-10)
-
-`exceptional_weighted_sum_inert_prime_audit.py` enumerates primitive Pythagorean triples with hypotenuse at most 5000 and checks the residue support and orientation-sensitive (7\bmod8) valuation parity of the signed odd-leg/even-leg square difference. **792 triples passed.** This is a regression check only; the hand proof in `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` is the universal argument. The script does not construct cuboids or test the genus-five weighted identity on actual perfect-cuboid solutions.
-
-
 ## M-94 matrix audit (2026-12-10)
 
 The exact GF(2) matrices for \(T=HO\) and \(\Phi=H\Pi\) were independently executed in the analysis session. Checks passed for the matrix products, ranks \((2,3,2,3,2)\) of \((H,O,T,\Pi,\Phi)\), the common kernel of \(H\), all six one-hot fifth-factor outputs, and all 64 six-edge input vectors. The committed script is \`physical_genus_five_opposite_edge_intertwining_audit.py\`. This is a finite linear-algebra verification of M-94, not a valuation theorem or cuboid obstruction.
@@ -116,3 +111,13 @@ The committed \`legacy_gaussian_twist_atom_crosswalk_audit.py\` routine was inde
 ## M-97 symbolic identity audit (2026-12-10)
 
 The committed \`legacy_gaussian_full_twist_opposite_edge_audit.py\` routine was independently executed in the analysis session with SymPy. The two Gaussian norm identities and the two weighted numerator factorizations pass modulo \(D^2=A^2+B^2+C^2\), as do the \(s^2\pm1\) numerator reductions. This verifies the polynomial algebra only; the prime-by-prime gcd valuation argument and Gaussian square orientation are the hand proof in M-97.
+
+
+## M-107–M-111 bounded audit status (2026-12-11)
+
+- `odd_six_leg_product_parity_audit.py` — bounded singleton/two-vertex valuation-pattern regression for M-107 (endpoint valuations through 12). The hand valuation argument is the proof; no cuboid realization is tested.
+- `four_odd_prime_global_bound_audit.py` — finite incidence-count/sharpness audit for M-108. It does not verify external M-80.
+- `four_prime_equality_rigidity_audit.py` — exhaustive abstract support-pattern audit for M-109. It does not establish that any pattern is cuboid-realizable.
+- M-110 is a composition of M-108, M-109, and Korec 1992 Theorem 5.1; it has no separate computational proof.
+- `exceptional_weighted_sum_inert_prime_audit.py` — 792 primitive Pythagorean triples with hypotenuse at most 5000 passed the residue and orientation-sensitive (7\bmod8) valuation-parity checks for M-111. This is a regression test; the universal proof is the primitive-triple argument in the theorem note.
+
