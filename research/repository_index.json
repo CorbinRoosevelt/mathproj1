@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "809fc345767041ead9598b4a8d8b8428ea92f072",
-  "count": 237,
+  "snapshot_commit": "96d10a9337ea79a371ed082473815770eb115a8d",
+  "count": 239,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "0c573fba385045968a995538c1ac8de185359866",
-      "size_bytes": 27351,
+      "blob_sha": "3e138afc0ef5fd4fe301cc904bf1b438f46cae5f",
+      "size_bytes": 28026,
       "category": "structured_data"
     },
     {
@@ -481,6 +481,18 @@
       "path": "GITHUB_LANDSCAPE_AUDIT_2026-12-09.md",
       "blob_sha": "e5c91bb5107185d726723666e5b769c053211fb9",
       "size_bytes": 45820,
+      "category": "research_note"
+    },
+    {
+      "path": "global_star_divisor_audit.py",
+      "blob_sha": "ba063fdbce9910600ff49f7658fdc6f68dcb2044",
+      "size_bytes": 2692,
+      "category": "computational_script"
+    },
+    {
+      "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "ae80060653dcf37d27fccadc7e1948b424fc97cc",
+      "size_bytes": 7370,
       "category": "research_note"
     },
     {
@@ -989,8 +1001,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
-      "size_bytes": 37640,
+      "blob_sha": "b4ce6e573ea2d2a79cbbd00831077c5a78a7d573",
+      "size_bytes": 38175,
       "category": "research_note"
     },
     {
@@ -1049,14 +1061,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d38fae92762f182b05218a0c9a0c356a8a81432d",
-      "size_bytes": 38703,
+      "blob_sha": "92231106b56957467c4d4d2823dbd7249669cebb",
+      "size_bytes": 39209,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
-      "size_bytes": 46684,
+      "blob_sha": "1a78ebc7b2350a3fe5848e727975f4f5141b027d",
+      "size_bytes": 47170,
       "category": "research_note"
     },
     {
@@ -1067,8 +1079,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
-      "size_bytes": 90241,
+      "blob_sha": "f4e0677cef21fd92f4c25b74736bb0c72493c650",
+      "size_bytes": 90856,
       "category": "research_note"
     },
     {
@@ -1355,8 +1367,8 @@
     },
     {
       "path": "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
-      "blob_sha": "4e3135c6049b9d55b75aec06fe0e597d7db4e653",
-      "size_bytes": 9454,
+      "blob_sha": "00c7ea390b269e4d699d2d28327d6486a0f94a2a",
+      "size_bytes": 9960,
       "category": "research_note"
     },
     {
