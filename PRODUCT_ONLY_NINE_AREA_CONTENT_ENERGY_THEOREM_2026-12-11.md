@@ -1,7 +1,7 @@
 # M-149 — product-only content energy across the nine primitive triangle areas
 
 **Date:** 2026-12-11  
-**Status:** exact hand-proved cross-program theorem for a hypothetical primitive positive perfect cuboid in the product-only/master-tuple normalization. The E1-root refinement is conditional on the E1 square condition. Candidate-new relative to the inspected literature; no E1 proof or cuboid nonexistence conclusion.
+**Status:** exact hand-proved cross-program theorem for a hypothetical primitive positive perfect cuboid in the M-146 ordered product-only/master-tuple branch. The E1-root refinement is conditional on the E1 square condition. Candidate-new relative to the inspected literature; no E1 proof or cuboid nonexistence conclusion.
 
 ## 1. Cuboid and product-only notation
 
@@ -55,7 +55,7 @@ where
 \end{aligned}
 \]
 
-In the product-only normal form put
+In the M-146 ordered product-only normal form put
 \[
 x=E-B,\qquad y=F-C,\qquad z=D-G,
 \]
@@ -92,9 +92,9 @@ Then \(n=n_xn_yn_z\), with the three factors pairwise coprime. Define its nine-a
 =\prod_{U\in\mathcal A_9}\gcd(n,U).
 \]
 
-## 2. Theorem (M-149): exact nine-area energy formula
+## 2. Theorem (M-149): exact nine-area energy formula in the M-146 branch
 
-For every hypothetical primitive positive perfect cuboid in the stated product-only normalization, and every positive divisor \(n\mid h_1\),
+For every hypothetical primitive positive perfect cuboid in the M-146 ordered product-only branch, and every positive divisor \(n\mid h_1\),
 \[
 \boxed{
 \begin{aligned}
@@ -311,7 +311,7 @@ The component results address different data:
 
 M-149 joins these into a single divisor-level incidence-energy formula. The ordinary-edge coordinates contribute the common-area correction \(\gcd(h_1,\Gamma)^3\); the diagonal coordinate contributes two distinct residual corrections, \(\gcd(h_{1,z},\Omega_A)^3\) and \(\gcd(h_{1,z},\Delta_A)^2\). The E1 refinement then resolves this energy into the two signed roots and the root-invisible part.
 
-The result is a necessary arithmetic invariant, not a contradiction. It does not eliminate a product-only support pattern, prove E1, force \(T\) to be a square, or prove perfect-cuboid nonexistence.
+The result is a necessary arithmetic invariant in the M-146 ordered product-only branch, not a contradiction. It does not eliminate a product-only support pattern, prove E1, force \(T\) to be a square, or prove perfect-cuboid nonexistence.
 
 ## 6. Literature and novelty assessment
 
@@ -332,7 +332,7 @@ The exact component ingredients are prior art or established in the project; the
 
 ## 7. Scope and evidence
 
-- **Hypotheses:** hypothetical primitive positive perfect cuboid; product-only/master-tuple normalization; all six physical atoms and the stated nine primitive triangles are defined as above.
+- **Hypotheses:** hypothetical primitive positive perfect cuboid in the ordered M-146 product-only branch (in particular x>y>z>0, primitive product-only coordinates, and y²≠xz); all six physical atoms and the stated nine primitive triangles are defined as above.
 - **E1 overlay:** only Section 4 assumes the E1 square condition.
 - **Proof:** complete hand proof by the exhaustive one-coordinate support cases \(x\)-only, \(y\)-only, and \(z\)-only, with both strict diagonal valuation orientations separated.
 - **Computation:** the companion script m149_product_only_area_energy_audit.py checks the local valuation profiles and every allowed content exponent in a bounded range. It is an algebraic transcription regression, not a cuboid search or independent proof.
