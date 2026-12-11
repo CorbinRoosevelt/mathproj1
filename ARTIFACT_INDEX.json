@@ -109,8 +109,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
-      "size_bytes": 8251,
+      "blob_sha": "57091c15c197ebbbe9880ec823d4cb6d02ca1c72",
+      "size_bytes": 8810,
       "kind": "research_note",
       "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
     },
@@ -268,8 +268,8 @@
     {
       "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "ae80060653dcf37d27fccadc7e1948b424fc97cc",
-      "size_bytes": 7370,
+      "blob_sha": "4382663e7379203dbda5d64fe73559cf6013477a",
+      "size_bytes": 7935,
       "description": "Global squarefree four-factor decomposition of the odd part of N and six normalized-leg endpoint-product constraints, as a corollary of M-83."
     },
     {
@@ -762,8 +762,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
-      "size_bytes": 11939,
+      "blob_sha": "c0547147f942bcae66482f7e5b26f3e51fdce3d3",
+      "size_bytes": 12496,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
