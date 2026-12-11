@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2699dea3b83a34c4dbb9c4655206fc8fd3499b85",
-  "count": 528,
+  "snapshot_commit": "426562eba14dbe5848e63f30fd5d943ea962dee1",
+  "count": 529,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -269,8 +269,8 @@
     },
     {
       "path": "E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md",
-      "blob_sha": "f907e5db41fb0c16284b1b74faae98f10b61509e",
-      "size_bytes": 7996,
+      "blob_sha": "3b35a235bbdf0a2831706e5f075637bea72f3ccc",
+      "size_bytes": 8329,
       "category": "research_note"
     },
     {
@@ -718,6 +718,12 @@
       "category": "research_note"
     },
     {
+      "path": "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md",
+      "blob_sha": "2866bf225d86ee0cfaa36cf3ed79f9806f3b92f6",
+      "size_bytes": 7719,
+      "category": "research_note"
+    },
+    {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
       "blob_sha": "6d39a68b6728249915b71ecb4dbfbf9e60879862",
       "size_bytes": 11972,
@@ -803,8 +809,8 @@
     },
     {
       "path": "NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
-      "blob_sha": "20f5e2edc62b23d6713024552aacb764e955ca4e",
-      "size_bytes": 10658,
+      "blob_sha": "9b32cf322db213cda4d083d3596326cb4f35135d",
+      "size_bytes": 11340,
       "category": "research_note"
     },
     {
@@ -815,8 +821,8 @@
     },
     {
       "path": "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
-      "blob_sha": "6e3480cd7f5111558370562f0cbe8e020e403acc",
-      "size_bytes": 14295,
+      "blob_sha": "33cce80fdbfbb169e82e370dba912e859ca4dfc5",
+      "size_bytes": 14886,
       "category": "research_note"
     },
     {
@@ -1085,8 +1091,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b7f24a6c2855ab87cc1a21027ac5710bcf6fc90a",
-      "size_bytes": 24855,
+      "blob_sha": "ca899fd435c6fb361cacbe65fdaeca7305e51de8",
+      "size_bytes": 25190,
       "category": "documentation"
     },
     {
@@ -2537,8 +2543,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "1422617d1c95144b0678ce23e0e36698f1f7f90d",
-      "size_bytes": 120656,
+      "blob_sha": "854b0f08ae4da23569553fe01545504c3e3d6feb",
+      "size_bytes": 121828,
       "category": "knowledge_base"
     },
     {
@@ -2555,14 +2561,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "bdc77c78592f7fe34a287cc04fbf2d8e0ffac197",
-      "size_bytes": 87491,
+      "blob_sha": "e4ca0436ba7f419c1caa9344700ef2fb472f0fcf",
+      "size_bytes": 87777,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "e09a9780521d49e5289c4ba002368f4e91d6353b",
-      "size_bytes": 153483,
+      "blob_sha": "3213042124f8714439d09a76f3628ea52f47a1c6",
+      "size_bytes": 155330,
       "category": "knowledge_base"
     },
     {
@@ -2573,8 +2579,8 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "1936e5b6b07b09b2910c68ebb645ac8c22d83343",
-      "size_bytes": 105224,
+      "blob_sha": "62cea4f29fbc7b58cfd402eec0bd7c148734f8c0",
+      "size_bytes": 105442,
       "category": "structured_data"
     },
     {
