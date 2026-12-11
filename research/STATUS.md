@@ -6,6 +6,10 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
+## New three-face inert-prime parity constraint (2026-12-10)
+
+Added M-97, the branch-independent global parity law (-1)^Omega_7 = eta_BC sgn((A-B)(A-C)(B-C)). It multiplies the three M-96 facewise 7-mod-8 parity identities: the aggregate inert-prime exponent across the three normalized face differences is fixed by the full size ordering of A,B,C and the 2-adic ordering of B,C. A universal proof is given by multiplying M-96; a 12-case sign audit covers all six size orderings and both 2-adic orientations. This is a new cross-face necessary condition, not an obstruction or nonexistence proof. See THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md and three_face_inert_parity_audit.py.
+
 ## New conditional global prime-count constraint (2026-12-10)
 
 Added M-93, the four-prime lower bound `omega(N_odd) >= 4` for a hypothetical primitive perfect cuboid, conditional on M-80's externally formalized edge-prime bounds. The proof counts at least seven odd-prime incidences across the three edges and uses primitivity to show each prime covers at most two edges. Composing with M-83, each of the three primitive matching triangles must distribute at least four N-primes across its two legs, one leg per prime. The four-prime incidence bound is sharp as an abstract support pattern, so this count alone cannot be improved to five. The external Lean source was inspected but not rebuilt here; M-93 is therefore marked conditional. See `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` and `four_odd_prime_global_bound_audit.py`.
