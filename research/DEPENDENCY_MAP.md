@@ -523,11 +523,9 @@ Here \(e=BC\) and \(q_A=AD\) denote the corresponding physical gcd atoms (more p
 For \(p=3,5\):
 \[
 \operatorname{Supp}(c_1)\subseteq\{e,q_A\},\qquad
-p\mid(VE\pm UG)\Longrightarrow p\mid B
-\Longrightarrow \operatorname{Supp}_{\{5\}}(VE\pm UG)\subseteq\{v,e,q_B\}.
+p\mid(VE\pm UG)\Longrightarrow p\mid B.
 \]
-For (p=3,5), if the same prime occurs in (c_1) and a weighted sum, the common atom is (e) alone. At (p=5), M-75 says exactly one atom contains 5, giving the six-row table in M-96; at (p=3), q-atoms are units. This is a support-level intersection, not a valuation equality.
-
+For \(p=5\), M-75's unique-atom theorem puts the 5-divisor in \(\{v,e,q_B\}\). If the same \(p=3\) or \(5\) occurs in \(c_1\) and a weighted sum, the common atom must be \(e\): the alternative \(q_A\) would also force \(p\mid v\), contradicting pairwise coprimality. This is a support-level intersection, not a valuation equality.
 
 ## M-97: legacy twist coordinates are the physical matching coordinates
 
