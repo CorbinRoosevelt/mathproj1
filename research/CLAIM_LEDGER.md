@@ -455,3 +455,8 @@ expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer
 ### M-92 — odd total valuation of the six matching-triangle legs
 
 For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. In singleton support the total is 3r; on a two-vertex atom support with endpoint valuations r>s it is (r+s)+2(r-s)=3r-s, which is odd because r+s is odd. Consequently gcd(N_odd, product of the six normalized legs)=N_odd, and dividing the product by N_odd leaves even valuation at every prime of N. This is a scalar weighted corollary of M-83, not a nonexistence obstruction; primes outside N and p=2 are uncontrolled. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and its bounded audit.
+
+
+### M-94 — four-prime equality rigidity
+
+Assume the externally source-inspected M-80 edge-prime theorem and suppose \(\omega(N_{\rm odd})=4\). Then exactly one of the four primes is supported on a single one of \(A,B,C\), and it must also divide \(D\); the other three primes each divide exactly two of \(A,B,C\). Hence \(D=p_D^d\), exactly one diagonal gcd atom \(q_X=\gcd(X,D)>1\), and \(p_D\equiv1\pmod4\). Up to swapping the even edges, the three pair-support primes have patterns \(\{AB,AC,BC\}\), \(\{AB,AC,AC\}\), or \(\{AB,AB,AC\}\). This is a conditional classification of the equality case, not a proof that \(\omega(N_{\rm odd})\ge5\) and not a nonexistence theorem. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
