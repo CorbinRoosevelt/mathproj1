@@ -673,3 +673,10 @@ The exact cuboid identity
 shows that the legacy Gaussian parameter is precisely the modular \(X(8)\) parameter \(\xi\). Their twist classes satisfy \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). In the modular chart, M-100's quarter-character triple is \((d_2d_3,d_1d_3,2d_1d_2)\). This is a squareclass-level bridge, not an equivalence of the covering curves.
 
 See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md), [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md), and [the X(8) literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md).
+
+
+## 19. Main-branch update: exceptional primes in modular twist coordinates (M-102)
+
+M-101 identifies the modular twist windows as \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), and \(d_3\sim\{v,q_C\}\). If 5 divides a fifth-factor weighted sum, M-92 and M-75 select exactly one of \(e,q_B,v\), hence exactly one modular twist and two quarter-character \(W\)-classes. At 3, only the \(d_1/e\) and \(d_3/v\) channels can be shared with a weighted sum; \(d_2/u\) is excluded.
+
+See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md), [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md), and [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
