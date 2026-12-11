@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "426562eba14dbe5848e63f30fd5d943ea962dee1",
+  "snapshot_commit": "541882f37904a4d350e7f2383739c06a46acf9f6",
   "count": 529,
   "entries": [
     {
@@ -2543,8 +2543,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "854b0f08ae4da23569553fe01545504c3e3d6feb",
-      "size_bytes": 121828,
+      "blob_sha": "fc160685373c9d6339b9bbe5f02068ec6205ca4a",
+      "size_bytes": 122523,
       "category": "knowledge_base"
     },
     {
@@ -2555,8 +2555,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "51f151970f79a66c3901a4d8859f1b1e49c90374",
-      "size_bytes": 86672,
+      "blob_sha": "15a2d1da5e8b98f1fb87f81cc5da6a5c0f8b9206",
+      "size_bytes": 87246,
       "category": "knowledge_base"
     },
     {
@@ -2579,8 +2579,8 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "62cea4f29fbc7b58cfd402eec0bd7c148734f8c0",
-      "size_bytes": 105442,
+      "blob_sha": "8c79c0ae32566d809e58f26868c29054dbbd9f21",
+      "size_bytes": 105652,
       "category": "structured_data"
     },
     {
