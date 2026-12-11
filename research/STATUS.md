@@ -23,6 +23,12 @@ N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D),\qquad \omega(N_{\rm odd})\ge5.
 \]
 This composes M-110's conditional five-prime lower bound with M-114's branch-independent four-star divisibility. It is a new global transport of the existing prime bound to four aggregate triangle-leg products, not a stronger lower bound on \(\omega(N_{\rm odd})\) and not a nonexistence result. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
 
+## Latest E1 continuation (2026-12-10)
+
+The M-45 product-and-sum form gives the exact necessary local conditions \(N\equiv1\pmod8\) and \((N/p)=1\) for every odd \(p\mid M\), where \(N=W_1W_2/(q_Bq_C)\), \(M=2abmn/(q_Bq_C)\). The universal claim that some \(p\mid M\) must violate these conditions is false. A five-prime normalized-factor screen \(\{3,5,7,11,17\}\) was also disproved by a Master-Hit at parameter bound 300. A nine-prime screen \(\{3,5,7,11,13,17,19,23,29\}\) covers all 2,026 Master-Hits through parameter bound 500, but this remains finite evidence only.
+
+A hand construction shows that no fixed finite set of congruence conditions can alone prove the E1 obstruction: for any modulus \(q\), suitable \(K,t\) and \((a,b,m,n)=(2^tK,1,2^tK,1)\) give \(q_B=q_C=1\), master norm \(2(VU)^2\equiv0\pmod q\), and \(R_0,L_0\equiv1\pmod q\), although the master norm is not an integer square. Thus the missing lemma must exploit the exact integral Master-Hit equation, not merely local residue conditions. Full analysis and audits: E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md, e1_fixed_prime_screen.cpp, and e1_parameter_product_quadratic_residue_audit.py.
+
 **Snapshot branch:** `main`  
 **Indexed snapshot commit:** recorded in `research/repository_index.json` (the index excludes itself).
 **Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
