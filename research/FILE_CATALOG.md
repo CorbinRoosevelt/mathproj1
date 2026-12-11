@@ -1,3 +1,5 @@
+- NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md — M-122, exact identification of normalized E1 gcd channels with the body-diagonal gcds of the three primitive face hypotenuses; primewise face/body valuation partition.
+- E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md — corrected M-120, including the q_A|g master-factor correction and normalized q_A gcd channel.
 - NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md — M-121, exact cube product of the nine primitive face/body/matching hypotenuses, with a primewise diagonal valuation-conservation and 3-or-4 occupancy law.
 - `E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md` — exact comparison of the E1 q_Bq_C common-content/root-gcd channels with M-117's residual body-hypotenuse gcd T; identifies the unproved valuation-gap parity bridge.
 
