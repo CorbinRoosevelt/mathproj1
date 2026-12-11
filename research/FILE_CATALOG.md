@@ -1,3 +1,6 @@
+## Balanced-prime extension of the eighteen-triangle valuation law
+- [Cross-theorem valuation audit](../BALANCED_SUPPORT_EXTENSION_EIGHTEEN_TRIANGLE_VALUATION_CROSSWALK_2026-12-11.md) — M-172's \(6\max+\min\) law is valid on its stated \(N_{\rm odd}\)-support, but balanced ordinary-atom primes lie outside that support. If such a prime also divides its normalized face hypotenuse to exponent \(\alpha\), the exact eighteen-object valuation is \(7c+4\alpha\), not \(7c\). This is a proved domain-extension/correction, not an E1 or nonexistence result.
+
 ## M-174 parity redundancy attempt — false positive
 - [Corrected audit](../M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md) — rejects the proposed collapse of M-100's and M-173's 2-adic coordinates. A primitive Pythagorean even leg is divisible by 4, but its 2-adic valuation need not be even (examples: 4 and 24). Thus only M-m≥2 follows; the endpoint parity bits are not shown redundant. No global realizability claim or obstruction.
 
