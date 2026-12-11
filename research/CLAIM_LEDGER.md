@@ -1,3 +1,7 @@
+## M-132 — all-odd T-branch strengthened cross-core determinant energy
+
+Under the all-odd rank-two Kummer-T branch with q_B,q_C>1, M-131 forces C_FB nonsingular and J=1. If C_MF is nonsingular, then det(C_FB)det(C_MF) ≥ 21504 Δ_A R²; if additionally λ_A>1, the lower bound improves to 88320 Δ_A R². The proof sharpens M-130's four-index minimization using pairwise coprimality, excluding the formal index set {1,3,4,6} because the corresponding residual values 5 and 25 share a factor. The no-unit case uses the fact that residual coordinates have all prime factors 1 mod 4, giving minimal eligible pair/triple 5,13 and 5,13,17. Candidate novel branch-specific sharpening; no cuboid realizability of abstract extremal data is asserted. The C_MF-singular case is not eliminated. See [M-132](../ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md).
+
 ## Recent component theorem M-131 — all-odd T-branch face/body Smith anti-resonance
 
 M-131 composes the M-25 unique-nonunit Kummer-T valuation theorem and the M-82 qB/qC endpoint equality with the M-123/M-126 face/body Smith coordinates. It proves gcd(q_Bq_C,T)=1, hence Δ_B=Δ_C=1 and λ_B=q_B, λ_C=q_C; therefore gcd(q_Bq_C,δ_FB)=1 and the M-128 resonance divisor J is 1. This is exact in the all-odd rank-two T-branch and does not require E1 itself. It does not eliminate that branch. Candidate novelty is provisional and limited to this cross-system implication. See the full proof and literature boundary in [M-131](../ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md).
