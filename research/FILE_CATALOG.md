@@ -1,6 +1,6 @@
 ## Product-only signed-channel square transfer theorem (M-146)
 - [M-146 signed-channel square transfer theorem](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md) — the full d_{++}-supported part of z=D-G is exactly gcd(h_1,z) times the square of the d_{++}-supported part of r; also gcd(z,d_{++})=gcd(h_1,z)gcd(r,d_{++}) and gcd(z,g_-)gcd(s,g_-)=gcd(h_1,z)d_{++}.
-- [M-146 local exponent audit](../m146_signed_channel_square_transfer_audit.py) — exact regression of 2,355 local exponent cases; not a cuboid search or independent proof.
+- [M-146 local exponent audit](../m146_signed_channel_square_transfer_audit.py) — exact regression of 2,385 local exponent cases; not a cuboid search or independent proof.
 
 ## E1-root-resolved nine-triangle incidence theorem (M-145)
 - [M-145 E1-root-resolved incidence theorem](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md) — four pairwise-coprime gcds of q_B/q_C with the two E1 roots factor the common overlap measured by two independent area rows; body-hypotenuse columns recover each atom overlap squared, and Smith resonance primes are root-assigned.
