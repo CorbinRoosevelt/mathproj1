@@ -607,3 +607,6 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-102: exceptional-prime support in modular \(X(8)\) coordinates.** For a 5-divisor shared by a fifth-factor weighted sum, the unique 5-atom is \(e,q_B,\) or \(v\), selecting modular twist \(d_1,d_2,\) or \(d_3\); the quarter-character \(W\)-triple then has exactly two coordinates with odd 5-valuation. At 3, the only possible common weighted-sum/twist channels are \(d_1/e\) and \(d_3/v\), while \(d_2/u\) is excluded. These are support statements only. See \`LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md\`.
+
+
+**M-103: the modular exceptional-prime channels sharpen the E1 signatures.** If 5 divides a fifth-factor weighted sum, the only E1 support patterns are \(000,010,111\): the \(010\) case is the \(q_B/d_2\) channel, while \(e/d_1\) and \(v/d_3\) give equal support \(000/111\). At 3, the three E1 normalizers always have equal valuation because the q-atoms are 3-units. This is a support refinement only. See \`LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md\`.
