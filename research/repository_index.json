@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "387a53f11e9e50e2b8fa03b658f1227c378b5873",
-  "count": 488,
+  "count": 489,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -361,6 +361,12 @@
       "path": "ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md",
       "blob_sha": "efdbc960ac64915cdd66046baacc8dfca3e73a20",
       "size_bytes": 7344,
+      "category": "research_note"
+    },
+    {
+      "path": "ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md",
+      "blob_sha": "4b3cdf2744ccc9e60c130489d778f968426682e1",
+      "size_bytes": 9822,
       "category": "research_note"
     },
     {
@@ -2117,8 +2123,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "0e7e53c5edb85e02d9a00aea445ba9f4df78151f",
-      "size_bytes": 178810,
+      "blob_sha": "44946e6772021af9c05934dc30f91df2265fa2a1",
+      "size_bytes": 181160,
       "category": "knowledge_base"
     },
     {
