@@ -90,3 +90,71 @@ This pass re-scanned the full current `main` tree (including the root scripts, `
 - Chavarri Villarello–Dahmen (2026): arXiv abstract only.
 
 The source registry is authoritative for exact reading depth and future corrections. This is a broad targeted sweep, not an exhaustive MathSciNet/Zentralblatt, dissertation, multilingual, or unpublished-work priority search.
+
+
+## 5. Second-pass additions: modular curves, class groups, and the cuboid ball quotient
+
+This pass targeted tool families present in the current `main` tree but not sufficiently explicit in the first implementation table: the X(4) parameter in the mod-3 isogeny check, biquadratic class-group calculations, the Legendre/V4 twist and level-8 centralizer scripts, and the rational-curve/Picard-ball-quotient code. The new comparisons below are prior-art crosswalks, not claims that the repository's specific arithmetic consequences are already in the literature.
+
+### 5.1 The X(4) six-cusp parameter in the mod-3 isogeny check
+
+Livné–Yui, *The Modularity of Certain Non-Rigid Calabi–Yau Threefolds*, arXiv:math/0304497v2, explicitly lists \\(\Gamma(4)\\) as a torsion-free genus-zero congruence subgroup of index 24 with six cusps, all of width 4, and gives a Legendre-family parameter
+\\[
+\\lambda=\\frac14(\\sigma+\\sigma^{-1})^2.
+\\]
+With \\(\sigma=i s\\), this becomes exactly the repository coordinate
+\\[
+\\lambda=-\\frac{(s^2-1)^2}{4s^2}.
+\\]
+Thus the six cusp locations \\(s\in\{0,\infty,1,-1,i,-i\}\\), the Legendre \\(j(\lambda)\\)-map, and the modular interpretation of this coordinate are established X(4)/X(2) theory. They should not be described as a new modular parametrization.
+
+**Repository tool:** `scripts/isogeny_mod3.py`. Its additional contribution is the finite exact residue computation modulo 9 for the primitive box/face-square hypotheses, together with the mod-3 resultant checks showing no cancellation of the relevant numerator at the six cusp factors. This is a local arithmetic implication built on the standard X(4) parameter, not a global isogeny theorem and not a perfect-cuboid nonexistence result. The finite residue scan is exhaustive for its stated modulus and input variables only.
+
+**Reuse:** import the standard X(4) coordinate and cusp divisor data; keep the repository's mod-9 implication as a separate lemma with its own exact residue certificate. A future global argument must explain how the local cusp reduction interacts with the global elliptic family and its integral model.
+
+### 5.2 Biquadratic class groups and Gaussian Pythagorean groups
+
+Zanardo–Zannier (1991), already recorded in the source registry, give the direct structural antecedent for the class-group experiments: primitive Pythagorean triple classes over a number field are identified with the norm-one subgroup of \\(K(i)^\\times\\), and the free part is described using split prime ideals together with a correction from the ideal class group of the integer ring of \\(K(i)\\). This is exactly the reason class groups of fields \\(\mathbb Q(i,\sqrt D)\\) enter the near-cuboid and Euler-brick computations. The class-group computations themselves are standard algebraic number theory, not a new triple-group construction.
+
+**Repository tools:** `scripts/experiments/brick_classgroups.py` and `scripts/experiments/nearcuboid_classgroups.py` use PARI/GP to form \\(\mathbb Q(i,\sqrt D)\\), reduce a defining polynomial, and compute the invariant factors of the class group. Their output is a finite sample of fields, not a theorem for all \\(D\\).
+
+A crucial software-status detail: PARI/GP's `bnfinit(P,1)` requests the algebraic/compact unit data; the flag does **not** certify the class group unconditionally. The computed class group remains conditional on GRH until `bnfcertify(bnf)` returns 1. The repository's `docs/13_gaussian_cuboids.md` already correctly labels these class-group outputs GRH-conditional, and this warning should remain attached to any table or conclusion imported from those scripts. The 2-rank may separately be forced by genus theory in the cases where its hypotheses are checked; higher 2-primary structure is not thereby certified.
+
+**Reuse:** use PARI's `bnfinit` for discovery, then certify the specific fields needed with `bnfcertify` before using their class-group structure as an unconditional input. Keep genus-theory deductions separate from provisional PARI invariant factors.
+
+### 5.3 Full cuboid surface: Picard modular uniformization and low-genus curves
+
+The direct geometric prior art now has a particularly important new lead: Shuma Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*, PDF dated December 10, 2026. The PDF claims that the full seven-coordinate cuboid surface has exactly 92 irreducible curves of geometric genus at most one over \\(\mathbb C\\): the 32 known conics and 60 known genus-one curves (12 in \\(b_k=0\\), 48 in \\(a_j=\pm a_k\\) or \\(a_j=\pm i c\\)). On the minimal resolution, adding the 48 exceptional curves gives the 140-curve set. The claimed proof uses a level-four Gaussian Picard modular ball quotient, an orbifold Gauss–Bonnet inequality excluding rational curves outside the boundary, and a classification of totally geodesic genus-one curves by their plane images. Its Bombieri–Lang corollary is conditional finiteness, not nonexistence.
+
+The manuscript directly reuses and sharpens a chain of established geometry:
+- Kobayashi–Nakamura–Sakai (1989): equality in the log Miyaoka–Yau inequality for normal surface pairs with branch loci characterizes finite-volume ball quotients.
+- Uludağ (2004): covering towers of ball-quotient orbifolds on \\(\mathbb P^2\\) and K3 surfaces; the complete-quadrilateral/three-diagonal arrangement is the relevant intermediate orbifold.
+- Holzapfel–Petkova (2013): the Gaussian Picard modular congruence tower and the index-24 Uludağ subgroup.
+- Stover (2011): orbifold Euler–Poincaré characteristic \\(1/32\\) for the standard Gaussian Picard modular group.
+- Stoll–Testa (2026): the full cuboid surface's Picard group, geometric automorphism group of order 1536, modular/theta interpretation, and all integral curves of degree at most six.
+- Freitag–Salvati Manni (2016): theta-function parametrization of the box variety through level-eight modular curves.
+
+**Source caution:** the Sato PDF's hosting metadata explicitly labels it “Primarily AI-generated” and reports no human-understood portions; it is not peer reviewed. The PDF itself is dated December 10, while the hosting metadata reports a December 9 submission. The manuscript's source repository is public at `https://github.com/aomussi/perfect-cuboid-curves/tree/v1.0.0` (tagged commit `7270ef1`). Its README says `run_all.sh` reproduces Appendix A. The core scripts `g4.py`, `geod_fixed.py`, `sweep_fixed.py`, `prop32/checks.py`, `prop32/cusp.py`, `prop32/mirrors.py`, `prop32/detcheck2.py`, and `crossing_test.py` were source-inspected but not executed in this pass. The manuscript itself says its Appendix A.5 sweeps are consistency checks and are not used in the proofs. The bounded sweep uses Gaussian coordinates of size at most 2, norm parameter at most 10, and an index cap of 192; `geod_fixed.py` searches lattice-saturation denominators only through 64 and checks the resulting minors. These are reproducibility/proof-risk details, not a reason to treat the analytic theorem as independently verified.
+
+**Tool reuse and separation:**
+- `picard_lattice_volume_crosscheck.py` checks the integral Hermitian-form basis change and the numerical identity \\(1536\cdot(1/32)=48\\). This is a consistency check conditional on the reported subgroup index and uniformization, not a proof of either.
+- `scripts/rational_curves/ffsearch.py`, `degree_one_curves.py`, `mob5.py`, `octahedral_preimages.gp`, and `scripts/relaxed_congruences.py` use standard function-field square classes, branch-divisor parity, Möbius transformations and the octahedral cusp symmetry. If Sato's classification is correct, the search for additional genus-zero/genus-one curves on the **full box surface** is no longer an open classification target. These scripts remain finite/discovery checks, not a substitute for the global proof.
+- Do **not** transfer that conclusion to the repository's product-only K3 surface, six-line double covers, master-tuple fibres, or auxiliary genus-five curves. Those are different models until an explicit map and branch-divisor correspondence is proved.
+- `scripts/level8_centralizer.py` works on the Galois module \\(E[8]\\) and centralizers of a matrix image modulo 8. This is conceptually adjacent to the level-structure interpretation of rational box points in Stoll–Testa/Freitag–Salvati Manni, but it is not the same calculation as Sato's unitary group image modulo 4 in \\(\mathrm{PU}(2,1;\mathbb Z[i])\\). Do not identify their centralizers or group indices without a functorial comparison.
+- `scripts/legendre_v4_twist_checks.py` uses good-reduction point orders to rule out torsion for explicit sections of two Legendre twists. The specialization principle is standard; the selected finite-field point-order computations are exact certificates for those displayed sections and primes, not a general rank theorem.
+
+### 5.4 Genus-two quotients and rank-three point searches
+
+`scripts/genus2_layer.py` applies a 2-Selmer computation to an elliptic quotient over \\(\mathbb Q(\sqrt2)\\) of a genus-two curve. The general ingredients—2-descent, restriction of scalars, elliptic quotients, and Chabauty over number fields—are established. Hast (2022) is a close general two-cover/elliptic-Chabauty antecedent, but its genus-five curves are not thereby identified with this repository's genus-two quotient. The exact curve and quotient map remain the object-specific data.
+
+`scripts/rank3_points.py` searches bounded Gaussian-rational parameters on elliptic quotients of Selmer rank 3 and uses PARI's numerical height matrix to estimate the number of independent points found. The bounded search is exploratory. A floating-point determinant threshold for a height matrix is not by itself a rigorous independence certificate; promote a point to a proved lower-rank bound only after exact point verification and a certified height/regulator or an independent saturation argument. A 2-Selmer rank of 3 is an upper bound, not a proof that the Mordell–Weil rank is 3.
+
+### 5.5 Reading-depth and coverage update
+
+The new primary items checked in this second pass are:
+- Livné–Yui, arXiv:math/0304497v2: primary PDF, including the \\(\Gamma(4)\\)/X(4) cusp and Legendre parameter data.
+- PARI/GP current general-number-fields manual: `bnfinit` and `bnfcertify` documentation.
+- Sato, *Curves of Genus at Most One on the Perfect Cuboid Surface*: full PDF read and core tagged computation sources inspected, but the theorem remains unverified and the appendix suite was not run.
+- Sato's tagged GitHub repository v1.0.0: README and principal group/geodesic/cusp/sweep scripts inspected; no code execution claimed.
+
+This second pass is still not an exhaustive global priority search across every language, dissertation, unpublished note, or private codebase. It does, however, close several concrete tool-literature gaps in the actual `main` inventory and records where known theory ends and the repository-specific finite computation begins.
