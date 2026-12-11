@@ -1,3 +1,6 @@
+## Eighteen-triangle aggregate squareclass and valuation law (M-172)
+- [M-172 theorem](../EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md) — exact product of all nine primitive triangle areas and all nine primitive hypotenuses is `2EFGZ(D²ZW)²`; for every odd physical-support prime, the combined valuation is `6t` on singleton support and `6 max(r,s)+min(r,s)` on a two-coordinate atom. Its squareclass parity detects the smaller endpoint valuation. Hand-proved synthesis of M-107/M-112/M-121/M-139/M-142/M-163/M-167; targeted literature search found no equivalent statement.
+
 ## Three orientation congruent-number classes (cross-theorem result)
 - [Pairwise-distinct class crosswalk](../THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md) — identifies the three M-76 normalizers with the pairwise products of the external Beauville (mu_i) classes and proves the three M-100 orientation congruent-number classes are nontrivial and pairwise distinct, with product squareclass ([2]). External Lean source already supplies the ingredients and class labels; this is a normalization crosswalk, not a new theorem or obstruction.
 
