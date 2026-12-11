@@ -1,3 +1,7 @@
+## M-152: triple-incidence parity support to the L-root
+
+M-150 gives the squareclass `[J(h1)]=[h1,z gcd(h1,z,Omega_A) gcd(h1,z,Delta_A)]`, whose every representative prime is supported on `h1,z`. M-147 identifies that exact coordinate content with `gcd(q_A,d_{++})`; M-148 identifies it with `gcd(h1,r_-)` and proves it coprime to `r_+`. Therefore `sf(J(h1))` divides the L-root and is coprime to the R-root. This is a synthesis/corollary, not an independent obstruction. Full proof: TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md.
+
 ## M-151: M-149/M-150 exact energy compatibility
 
 M-149 gives \(\mathscr E_{\mathcal A}(n)=n_x^6n_y^6n_z^3\gcd(n_x,g_v)^3\gcd(n_y,g_u)^3\gcd(n_z,\Omega_A)^3\gcd(n_z,\Delta_A)^2\). M-150 gives \(\mathscr J(n)=\gcd(n_x,x_E)^{18}\gcd(n_y,x_F)^{18}n_z^9\gcd(n_z,\Omega_A)^9\gcd(n_z,\Delta_A)^{11}\). Cubing the first and comparing with the second cancels the common \(n_z^9\) and \(\Omega_A^9\) terms, leaves \(\Delta_A^5\), and retains the ordinary-edge corrections. This proves M-151's cleared identity. The initially tempting formula with only \(\Delta_A^5\) is incomplete because the M-150 ordinary-edge factors do not equal the cubed M-149 ordinary-edge factors in general. Direct hand proof; no independent computation. Full proof: PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md.
