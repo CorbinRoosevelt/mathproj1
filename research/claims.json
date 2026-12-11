@@ -1750,6 +1750,33 @@
         "The external X(8) twist input is source-inspected but not rebuilt in this repository.",
         "No Selmer or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-102",
+      "statement": "In the modular X(8) twist coordinates d1~{e,q_A}, d2~{u,q_B}, d3~{v,q_C}, the M-92/M-75 exceptional-prime support has an exact form: for p=5 dividing a fifth-factor weighted sum, the unique 5-atom is e, q_B, or v, selecting d1, d2, or d3 respectively; M-100 then puts 5 in exactly two of W_B,W_C; W_A,W_C; or W_A,W_B. For p=3, a shared weighted-sum/twist divisor can only occur through d1/e or d3/v; d2/u is excluded.",
+      "status": "hand_proof_in_scope",
+      "scope": "Support intersections only; 5-case conditional on 5 dividing a weighted sum; 3-case conditional on a common divisor of a weighted sum and a modular twist. No valuation equality or obstruction.",
+      "evidence": "M-92 forces p|B for p=3,5 in a weighted sum; M-75 gives unique 5-atom; M-101 gives modular twist matching windows; q-atoms are 1 mod 4; pairwise coprimality excludes simultaneous u and v support; M-100 gives W pairwise products.",
+      "depends_on": [
+        "M-75",
+        "M-92",
+        "M-98",
+        "M-100",
+        "M-101"
+      ],
+      "source_files": [
+        "LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md",
+        "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
+        "LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md",
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not force 3 or 5 to divide a weighted sum.",
+        "Does not identify signed Kummer bits or valuation magnitudes.",
+        "No E1 contradiction or perfect-cuboid nonexistence follows."
+      ]
     }
   ],
   "consolidation": {
