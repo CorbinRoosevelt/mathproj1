@@ -1471,6 +1471,35 @@
           "The relation is proved only for the five distinguished points induced by a common genus-five point, not arbitrary independent points on the five elliptic curves."
         ]
       }
+    },
+    {
+      "id": "M-92",
+      "statement": "For every odd prime p dividing N=sf(ABCD/2) of a hypothetical primitive perfect cuboid with integral body diagonal, the product of the six matching-triangle normalized legs has odd p-adic valuation. If the p-support among A,B,C,D is a singleton of valuation r, the total is 3r; if it is an atom edge with endpoint valuations r>s>0, the total is (r+s)+2(r-s)=3r-s. In either case it is odd. Hence gcd(N_odd, product of the six normalized legs)=N_odd, and after dividing by N_odd the quotient has even valuation at every p|N_odd.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes dividing the squarefree part of ABCD/2 for every hypothetical primitive perfect cuboid with integral body diagonal; exact six matching-normalized legs only.",
+      "evidence": "Universal support-stratum proof from pairwise coprimality of the six physical gcd atoms, oddness of v_p(ABCD/2), and the exact weighted valuation-leader star formulas. A bounded audit checks all singleton and two-vertex supports up to endpoint valuation 12.",
+      "source_files": [
+        "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+        "odd_six_leg_product_parity_audit.py",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md"
+      ],
+      "gaps": [
+        "No restriction is obtained at p=2 or at primes outside N.",
+        "Does not imply that the quotient of the six-leg product by N_odd is a global square; primes outside N are uncontrolled.",
+        "Does not prove simultaneous global realization of the local Euclid-factor patterns or exclude any cuboid.",
+        "This is a scalar weighted corollary of M-83; external priority for this packaging has not been separately searched."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_global_scalar_corollary_of_M83_external_priority_unchecked",
+        "prior_art": "The branch-independent valuation-leader star and its weighted (sum,gap,gap) profile are already established in M-83. M-92 packages the weighted profile into a single six-leg product parity identity.",
+        "connection": "The support-star has exactly three positive coordinates; the weighted profile forces their sum to be odd. This gives an integer gcd identity for the product of all six normalized legs, independent of the all-odd rank-two Kummer-T branch.",
+        "confidence": "high",
+        "caveats": [
+          "The theorem is a consequence of M-83, not an independent new obstruction.",
+          "The scalar gcd identity loses the individual star-center and atom information retained by M-83."
+        ]
+      }
     }
   ],
   "consolidation": {
