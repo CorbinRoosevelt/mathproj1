@@ -115,56 +115,32 @@ where \(\alpha\ge0\). The case \(\alpha=0\) is balanced without normalized-hypot
 \boxed{c(p)=(0,c,c;\ c,c,c+\alpha;\ 0,0,2c).}
 \tag{B}
 \]
-This includes M-171's correction stratum without treating it as an exceptional afterthought. For each threshold,
-\[
-N_p(t)=
-\begin{cases}
-6,&1\le t\le c,\\
-2,&c<t\le c+\alpha,\\
-1,&c+\alpha<t\le2c,
-\end{cases}
-\]
-with empty ranges omitted (the first interval counts the six entries at least c: the two c face entries, two c body entries plus the c part of c+alpha, and the 2c matching entry; note that this count is **six** only when \(\alpha=0\) and must be corrected when \(\alpha>0\) by the next line). More uniformly, to avoid endpoint overlap ambiguity, the exact threshold counts are
+This includes M-171's balanced-overlap case without treating it as an exceptional afterthought. The exact threshold count is
 \[
 \boxed{
-N_p(t)=
-\begin{cases}
-6,&1\le t\le c,\quad\text{if }\alpha=0,\\
-6,&1\le t\le c,\quad\text{if }\alpha>0\text{ and }t\le c,\\
-2,&c<t\le c+\alpha,\\
-1,&c+\alpha<t\le2c.
-\end{cases}}
-\]
-For \(\alpha>0\), the six entries at least t for t≤c are: four entries of valuation c (two face and two body), the body entry c+alpha, and the matching entry 2c, so indeed six. Thus (2) gives
-\[
-\boxed{
-v_p(\mathfrak E_k)
-=c\binom6k
-+\alpha\binom2k
-+\max(c-\alpha,0)\binom1k
+N_p(t)=4\mathbf1_{t\le c}
++\mathbf1_{t\le c+\alpha}
++\mathbf1_{t\le2c}.
 }
 \tag{5}
 \]
-where this expression requires care when \(\alpha>c\): the 2c entry can remain above c+alpha only if alpha<c. A fully correct universally valid form, directly from the vector, is
+Thus, for every k,
 \[
 \boxed{
 v_p(\mathfrak E_k)
-=\sum_{t=1}^{c}\binom6k
-+\sum_{t=c+1}^{c+\alpha}\binom2k
-+\sum_{t=c+\alpha+1}^{2c}\binom1k,
+=\sum_{t=1}^{\max(c+\alpha,2c)}
+\binom{4\mathbf1_{t\le c}
++\mathbf1_{t\le c+\alpha}
++\mathbf1_{t\le2c}}{k}.
 }
 \tag{6}
 \]
-where the three ranges are interpreted literally and may overlap in their valuation thresholds only through the displayed counts. Equivalently, the threshold count for t is
+This handles all relative sizes of c and alpha, including alpha greater than c. In particular,
 \[
-N_p(t)=
-\mathbf1_{t\le c}\cdot4
-+\mathbf1_{t\le c+\alpha}
-+\mathbf1_{t\le2c}.
-\tag{7}
+v_p(\mathfrak E_2)=14c+\min(c+\alpha,2c),
 \]
-Equation (7) is the preferred exact formula and resolves all relative sizes of c and alpha.
-
+by summing pairwise minima among the six positive entries \((c,c,c,c,c+\alpha,2c)\).
+ 
 ### (XD) Diagonal atom support \(XD\)
 
 For example, p divides \(A,D\). Put
