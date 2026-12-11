@@ -106,3 +106,8 @@ Run `four_prime_equality_rigidity_audit.py`. It enumerates every ordered assignm
 - `CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md` — six pairwise-coprime physical gcd atoms.
 - `THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md` and `COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md` — matching triangles and Gaussian shared-side constraints.
 - `BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md` — E1 square split to test against the three rigid atom cases.
+
+
+## Corollary via Korec (M-95)
+
+The prime-power diagonal forced by the equality case is impossible by Korec 1992, Theorem 5.1. Consequently M-94's three formal equality patterns are all eliminated for a perfect cuboid, once M-80 is assumed; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md for the resulting conditional lower bound omega(N_odd)>=5.
