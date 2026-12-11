@@ -236,3 +236,9 @@ M-91 also composes the fifth-factor map with M-28's sparse local edge image: its
 ## Component crosslink M-96 (2026-12-10)
 
 For \(p=3,5\), the legacy twist support window from M-95 is \(\{e,q_A\}\), while M-92 forces any such prime dividing a fifth-factor weighted sum \(VE\pm UG\) to divide \(B\), whose atom window is \(\{v,e,q_B\}\). Their intersection is only \(e=\gcd(B,C)\). At \(p=5\), M-75's unique-atom theorem gives the full six-atom possibility table; at \(p=3\), q-atoms are units. This is support localization only, not a local obstruction. See LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md.
+
+
+## Component crosslinks M-97–M-98 (2026-12-10)
+
+- **M-97 — full legacy twist dictionary.** The older Gaussian twist triple is \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), where \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), and \(\epsilon=1\) iff \(v_2(B)<v_2(C)\). The proof uses the two Gaussian norm-square identities for \(s^2\pm1\) and prime-by-prime gcd valuations. See LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md.
+- **M-98 — B-star transversal.** The M-92 B-star support \(\{v,e,q_B\}\) intersects the three M-97 twist pairings \(\{e,q_A\},\{v,q_C\},\{u,q_B\}\) in \(\{e\},\{v\},\{q_B\}\), one atom per matching. See LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md.
