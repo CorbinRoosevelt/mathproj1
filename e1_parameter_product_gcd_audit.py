@@ -50,6 +50,13 @@ def run(bound: int = 30):
                         assert gcd(S, W1 * W2) == H
                         assert gcd(S, a * b * m * n) == H
                         if is_master:
+                            g = gcd(U1, U2)
+                            h = gcd(T, U1 * U2)
+                            assert h % g == 0
+                            qA = h // g
+                            assert gcd(g * qA, H) == 1
+                            assert gcd(S, U1 * U2) == g * qA
+                            assert gcd(S, U1 * U2 * V1 * V2) == g * qA * H
                             simultaneous += 1
                     checked += 1
 
