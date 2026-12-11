@@ -1,3 +1,7 @@
+## M-136 — two-adic strengthening of all-odd T-branch determinant energy
+
+In the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and nonsingular C_MF, the determinant product satisfies det(C_FB)det(C_MF) ≥ 30,720 Δ_A R² if λ_A=1, and ≥706,560 Δ_A R² if λ_A>1. This improves M-132's respective constants 21,504 and 88,320. The proof combines M-135's residual mod-8 dichotomy with six-coordinate coprimality; in the λ_A=1 one-unit case the four nonunit coordinates require two even progression indices, raising the minimum index product from 84 to 120. Exact hand proof; no cuboid nonexistence or E1 conclusion. Full proof: [M-136](../TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md).
+
 ## M-135 — complete two-adic residual-coordinate dichotomy
 
 For every hypothetical primitive perfect cuboid, the normalized matching/face residual coordinates satisfy εE≡εF (mod 8), with εEεG≡5 (mod 8) when δ₂=|v₂(B)-v₂(C)|=2 and εEεG≡1 (mod 8) when δ₂≥3. Since each ε-coordinate is 1 or 5 mod 8, the only triples are (1,1,5)/(5,5,1) at gap 2 and (1,1,1)/(5,5,5) at gap at least 3. The (5,5,1) and (5,5,5) strata are automatically nonsingular for the matching/face gcd matrix. This extends M-134 from the singular case to the full cuboid class. Exact hand proof; candidate novel synthesis relative to targeted literature review, not an elimination or nonexistence result. Full proof: [M-135](../COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md).
