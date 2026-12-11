@@ -2050,6 +2050,30 @@
         "No assertion is made about p=2 or primes outside N_odd.",
         "External literature priority for the exact four-star-product packaging has not been exhaustively established."
       ]
+    },
+    {
+      "id": "M-115",
+      "statement": "Assuming M-80's externally reported edge-prime lower bounds and Korec 1992 Theorem 5.1 as in M-110, every hypothetical primitive perfect cuboid satisfies omega_odd(gcd(Q_A,Q_B,Q_C,Q_D))>=5, where Q_X is the product of the three normalized matching-triangle legs incident to X. This follows by combining omega(N_odd)>=5 (M-110) with the branch-independent M-114 divisibility N_odd|gcd(Q_A,Q_B,Q_C,Q_D). Thus at least five distinct odd primes divide all four star products simultaneously.",
+      "status": "conditional",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, conditional on M-80 and Korec 1992 Theorem 5.1 as in M-110; M-114 applies without a Kummer-branch hypothesis.",
+      "evidence": "Hand-proof composition of the conditional five-prime area-class lower bound M-110 and the universal four-star common-divisibility theorem M-114.",
+      "depends_on": [
+        "M-80",
+        "M-110",
+        "M-114"
+      ],
+      "source_files": [
+        "FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md",
+        "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The lower bound remains conditional on the external M-80 edge-prime theorem and Korec 1992 Theorem 5.1, exactly as M-110.",
+        "This transports the existing five-prime bound to four aggregate products; it does not strengthen omega(N_odd)>=5.",
+        "It is a necessary condition, not a contradiction or a nonexistence proof.",
+        "No absolute literature-priority claim is made for this repository-level synthesis."
+      ]
     }
   ],
   "consolidation": {
