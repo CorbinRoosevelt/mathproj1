@@ -469,3 +469,13 @@ For the older coordinate \(s=(B+iC)/(D-A)\), the twist class \(c_1=[s]\) is exac
 ## M-96 — unique common 3/5 support channel
 
 For \(p=3\) or \(5\), if \(p\) occurs in the legacy Gaussian twist \(c_1=[s]\) and divides a fifth-factor weighted sum \(VE\pm UG\), then its physical atom must be \(e=\gcd(B,C)\). M-95 restricts \(c_1\) to \(\{e,q_A\}\); M-92 restricts a 3/5 divisor of the weighted sum to the B-star atoms \(\{v,e,q_B\}\); the intersection is exactly \(\{e\}\). For 5, M-75's unique-atom theorem gives the six-state table in [M-96](../LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md). This is support localization only; divisibility of the weighted sums is not automatic.
+
+
+## M-97 — full legacy Gaussian twist triple equals the physical matching triple
+
+With \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), the legacy \(Q(i)\)-twist classes of \(s=(B+iC)/(D-A)\) satisfy
+\[
+(c_1,c_2,c_3)=(2^\epsilon Z,Y,X),\qquad
+\epsilon=1\iff v_2(B)<v_2(C).
+\]
+M-95 proves \(c_1\). For \(c_2,c_3\), the identities \(s^2+1=2(E^2+AD-iBC)/(B-iC)^2\) and \(s^2-1=2(F^2+AD+iBC)/(B-iC)^2\), together with the primitive Gaussian norm-square and atom-valuation arguments, give \(c_2=Y\), \(c_3=X\). The full derivation and symbolic polynomial audit are in [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md). This identifies squareclass input coordinates only; it does not identify the legacy and modern covering curves or Selmer conditions.
