@@ -1,3 +1,7 @@
+## M-155: parity closure of the area and area–hypotenuse energies
+
+M-149 gives the area-only squareclass and the exact identity gcd(h1,Gamma)=gcd(h1,x,g_v)gcd(h1,y,g_u). M-150 gives the 81-term triple-incidence squareclass. Cancelling their common h1,z and Omega_A factors yields [J/E_A]=[gcd(h1,Gamma)gcd(h1,z,Delta_A)]. M-151 independently gives the same class from the ordinary-edge hypotenuse-excess factors and the fifth-power D-leading overlap. M-152 adds that, conditional on E1, sf(J) is supported on h1,z and lies in r_-. The quotient is thus an exact ordinary-edge/diagonal parity character; its triviality is unresolved. Full note: AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md.
+
 ## M-154: M-153 balanced ordinary-edge prime to simultaneous square conditions
 
 M-153 isolates p|U₂W₁ with p∤U₁V₁V₂ as the missing balanced ordinary-edge profile. The Master condition is (V₁U₂)²+(U₁V₂)²=t² and the space-diagonal condition is (W₁U₂)²+(U₁V₂)²=s². At this p, U₁V₂ is a unit while V₁U₂ and W₁U₂ are divisible by p, so Hensel at 1 makes both normalized radicands local squares automatically. The Euclid identity W₁²−V₁²=U₁² gives s²−t²=(U₁U₂)², forcing the exact signed congruence s≡±t mod p^{2v_p(U₂)} with exact valuation 2v_p(U₂). This shows that a local one-prime valuation contradiction cannot supply the missing M-153 bridge. Any repair of M-143/M-144 must use global information. Full proof: BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md.
