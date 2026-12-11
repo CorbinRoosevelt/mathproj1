@@ -1,3 +1,6 @@
+## Complete higher gcd-energy spectrum (M-140)
+- [M-140 complete higher gcd-energy spectrum](../NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact products of gcds over every k-subset of the nine primitive hypotenuses; the spectrum isolates the coprime matching-content R and residual diagonal overlap Delta, and proves the three-fold energy is DZ times a square.
+
 ## Nine-triangle valuation trichotomy and cube-LCM law
 - [M-139 nine-triangle valuation trichotomy and cube-LCM theorem](../NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md) — completes the Z-prime side of M-121: every prime occupies 3, 4, or 5 of the nine primitive hypotenuses, with valuation sum three times the maximum; the nine-hypotenuse LCM is DZ and their product is its cube.
 
