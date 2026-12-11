@@ -1,3 +1,6 @@
+## Quarter-character / nine-network squareclass synchronization (M-160)
+- [M-160 theorem](../QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md) — exact ratio of the M-159 area / three-fold hypotenuse product and M-100 quarter-character product is the six-atom squareclass P; external Beauville theorem makes its odd part nontrivial.
+
 ## Six-atom area / three-fold hypotenuse square law (M-159)
 - [M-159 theorem](../SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md) — exact identity P times the product of all nine primitive areas times the three-fold gcd energy of the nine primitive hypotenuses equals twice the square (DEFG W R^4 Delta)^2; joins M-83, M-139, M-140, and M-142.
 
