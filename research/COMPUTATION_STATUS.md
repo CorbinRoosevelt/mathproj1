@@ -97,3 +97,8 @@ Added `three_triangle_torsion_star_audit.py`, a finite valuation-pattern regress
 ## Valuation-leader star regression
 
 - `valuation_leader_star_audit.py` — finite regression of the normalized-leg valuation formulas for every support-size-one or support-size-two valuation vector with odd total valuation and coordinates in [0,8]. The session's independent exhaustive run checked 208 vectors. This is a consistency check only; the universal valuation-leader star theorem is proved by the symbolic six-leg/minimum calculation in `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`.
+
+
+## M-96 bounded residue audit (2026-12-10)
+
+`exceptional_weighted_sum_inert_prime_audit.py` enumerates primitive Pythagorean triples with hypotenuse at most 5000 and checks the residue support and orientation-sensitive (7\bmod8) valuation parity of the signed odd-leg/even-leg square difference. **792 triples passed.** This is a regression check only; the hand proof in `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` is the universal argument. The script does not construct cuboids or test the genus-five weighted identity on actual perfect-cuboid solutions.
