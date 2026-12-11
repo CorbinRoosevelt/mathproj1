@@ -1,3 +1,7 @@
+## M-163: exact six-leg / nine-hypotenuse support intersection
+
+M-107 gives (\gcd(N_{\rm odd},\mathcal L_6)=N_{\rm odd}). M-116/M-119 give (\gcd(N_{\rm odd},Z)=1), while (q_X\mid D). Hence if (p\mid N_{\rm odd}) but (p\nmid D), then (p) divides none of the face, body, or matching primitive hypotenuses. If (p\mid D), M-139 gives (prod\mathcal H_9=(DZ)^3) and (\gcd(D,Z)=1), so its valuation is exactly (3v_p(D)). Therefore (\gcd(N_{\rm odd},\prod\mathcal H_9)=\operatorname{rad}(D)). This is a direct cross-family support theorem; it does not add a cuboid obstruction. Full note: SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md.
+
 ## M-162: congruent-number product versus six-leg / nine-hypotenuse quotient
 
 M-76 gives [t1 t2 t3]=[N]. M-161 gives [L6/prod(H9)]=[2NDZ]. Dividing yields [L6/(prod(H9)t1t2t3)]=[2DZ]. Since D and Z are odd, v2(2DZ)=1, so this class is nontrivial and the two compared squareclasses are always distinct. The odd component [DZ] is not shown constant. This is an exact early/late cross-family synthesis, not a cuboid obstruction. Full note: CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md.
