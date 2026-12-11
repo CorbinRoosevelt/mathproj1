@@ -1509,6 +1509,44 @@
           "No exhaustive external priority search has been performed."
         ]
       }
+    },
+    {
+      "id": "M-93",
+      "statement": "The six genus-five half-function divisor characters are the six nonzero vectors of F2^3 other than the omitted triple character chi_UVW. Addition by chi_UVW pairs them as (chi_U,chi_VW), (chi_V,chi_UW), (chi_W,chi_UV), which under M-88's exact half-function map are the opposite K4 edge pairs (BE,GD), (BG,ED), (BD,EG). The stabilizer of chi_UVW in GL(3,2) is order 24 and its action on the six retained characters is exactly the natural S4 edge action on K4. This explains the opposite-edge coarsening in M-91's fifth-factor Kummer map.",
+      "status": "hand_proof_in_scope",
+      "scope": "Abstract character group and exact second-K4 half-function labeling of the smooth genus-five master-fiber curve; no identification with the physical atom K4 action beyond abstract S4 edge-module equivalence.",
+      "evidence": "M-89's divisor-character table, M-88's physical linear-form identification, exact GL(3,2) stabilizer computation, and finite permutation-group equality audit.",
+      "depends_on": [
+        "M-84",
+        "M-88",
+        "M-89",
+        "M-91"
+      ],
+      "source_files": [
+        "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
+        "genus_five_character_k4_s4_audit.py",
+        "GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md",
+        "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
+        "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No equivariant arithmetic map between the physical atom K4 and the genus-five character K4 has been constructed.",
+        "The character bits are not identified with Gaussian orientation bits or valuation data.",
+        "The S4 stabilizer action is an abstract permutation representation, not a proved automorphism action on the genus-five curve.",
+        "No new Selmer obstruction or unrestricted perfect-cuboid nonexistence follows."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_structural_synthesis_external_priority_unchecked",
+        "prior_art": "The genus-five character table, second K4 half-function map, physical S4 atom representation, and fifth-factor opposite-edge collapse are separately established in M-84/M-88/M-89/M-91.",
+        "connection": "The omitted triple character is the difference between the two characters labeling each opposite K4 edge pair; its stabilizer in GL(3,2) acts as S4 on the six remaining characters.",
+        "confidence": "high",
+        "caveats": [
+          "The character-to-edge bijection is exact in the M-88 ordering.",
+          "The physical atom K4 and genus-five second K4 remain different labeled objects without a proven equivariant arithmetic map."
+        ]
+      }
     }
   ],
   "consolidation": {
