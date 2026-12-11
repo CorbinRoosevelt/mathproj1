@@ -1,4 +1,21 @@
 
+## M-172 — eighteen-triangle aggregate squareclass and valuation law
+
+**Question.** Do the different nine-area and nine-hypotenuse valuation profiles become one uniform law when the two nine-object products are multiplied?
+
+**Answer.** Yes. If `Pi_A` is the product of the nine primitive triangle areas and `Pi_H` the product of the nine primitive hypotenuses, then
+\[
+\boxed{\Pi_A\Pi_H=2EFGZ(D^2ZW)^2.}
+\]
+For every odd `p|N_odd`, the combined valuation is `6t` on singleton physical support of valuation `t`, and `6 max(r,s)+min(r,s)` on any two-coordinate physical atom with endpoint valuations `r,s`. Hence its parity on an atom is the parity of the smaller endpoint valuation; singleton support contributes even valuation. The key cancellation on diagonal atom `XD` is `(6a-2d)+3d=6a+d` if `a>d`, and `(a+3d)+3d=a+6d` if `d>a`.
+
+**Proof/evidence.** Exact hand proof from M-121/M-139 (hypotenuse product), M-142 (area product), M-163 (hypotenuse support/valuation on `N_odd`), and M-167 (area valuation by support type). The exact global identity is obtained by multiplying `Pi_A=2DEFG W²` and `Pi_H=(DZ)³`. Targeted literature search found adjacent results of Roberts (2010), Plick (2017), Korec (1992), Leech (1981), and the 2026 AMRAL common-hypotenuse programme, but no equivalent normalized eighteen-triangle aggregate. Candidate-new synthesis relative to inspected sources only; not an absolute priority claim. No E1, construction, or nonexistence result.
+
+**Dependencies.** M-75, M-107, M-112, M-121, M-139, M-142, M-163, M-167.
+
+Primary note: [M-172](../EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md).
+
+
 ## M-171 — corrected nine-triangle area–hypotenuse cross-gcd energy
 
 **Question.** What is the missing contribution to M-143's 81-entry area–hypotenuse gcd product when an odd prime divides an ordinary atom and its corresponding normalized face hypotenuse?
