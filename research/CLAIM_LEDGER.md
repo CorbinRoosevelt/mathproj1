@@ -1,3 +1,7 @@
+## Recent component theorem M-130 — dual Smith cross-core determinant-energy theorem
+
+M-130 combines M-126–M-129 with the cross-triple fact that all six residual coordinates are pairwise coprime. If both cross-network matrices are nonsingular, then (Phi_{FB}Phi_{MF}\ge6144J^4) for (J\not\equiv2\pmod3), and (ge7680J^4) for (J\equiv2\pmod3). The determinant product inherits the scale factors (Delta R^2), with (J\mid\Delta). The result is exact and hand-proved but conditional on nonsingularity; it is not a branch elimination. Candidate novelty is provisional, and no cuboid realization of the extremal abstract progression patterns is asserted. See [the full proof and literature boundary](../DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md).
+
 ## Recent component theorem M-129 — resonance-amplified Smith determinant gap
 
 M-129 is a hand-proved quantitative refinement of M-127/M-128. The full odd divisor \(J=\gcd(q_Bq_C,\delta_{FB},\delta_{MF})\) forces all six residual coordinates into \(1\bmod4J\); pairwise coprimality gives sharp abstract determinant-cubic lower bounds \(32J^2\) (exactly one coordinate is 1) and \(768J^3+176J^2\) (none is 1), with zero in the singular case. These are sharp among abstract pairwise-coprime triples in that progression, not asserted cuboid realizations. The result does not force resonance, nonsingularity, E1, or nonexistence. Its novelty is a provisional cuboid-specific quantitative synthesis; see [the full proof and literature boundary](../RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md).
