@@ -1,3 +1,6 @@
+## Area/triple-incidence parity closure (M-155)
+- [M-155 cross-theorem note](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md) — exact squareclass quotient of M-150's 81-term energy by M-149's area-only energy, checked independently against M-151 and placed in M-152's E1-root support context; no forced-square conclusion.
+
 ## Balanced ordinary-edge local compatibility (M-154)
 - [M-154 theorem](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md) — simultaneous Master/space-diagonal square conditions are locally automatic at the balanced prime, with an exact signed-root congruence; closes the local question raised by M-153 but not its global exclusion.
 
