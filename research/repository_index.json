@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "40732b792eb40306a88d2b8fbd9d0ed5f3477dc7",
-  "count": 473,
+  "count": 474,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -395,8 +395,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "47325a32ac1aad5dd0bfc6b28ded8452b1051167",
-      "size_bytes": 53978,
+      "blob_sha": "a23c3dea0de7a8f55d3910f5b926cea06ea2f649",
+      "size_bytes": 54429,
       "category": "knowledge_base"
     },
     {
@@ -1973,8 +1973,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "2688fe120330f1b7276173b61ec579b112d9e7ac",
-      "size_bytes": 9951,
+      "blob_sha": "9bbe6260935075fdacbe4edd3dcbe723f0f17d6b",
+      "size_bytes": 10495,
       "category": "documentation"
     },
     {
@@ -2020,9 +2020,15 @@
       "category": "governance"
     },
     {
+      "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
+      "category": "research_note",
+      "blob_sha": "81f61e04414a3b3181a5021909e66a779a5141eb",
+      "size_bytes": 24831
+    },
+    {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "1ceb7255a7a663c6efe888873f0d0dd5db03a3d7",
-      "size_bytes": 77374,
+      "blob_sha": "9a056a8d5962d39930b88b754291949c77025b73",
+      "size_bytes": 78093,
       "category": "knowledge_base"
     },
     {
@@ -2045,20 +2051,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b05ee652058ce5b475be4b388e0322d54f2f0861",
-      "size_bytes": 70421,
+      "blob_sha": "3df90389dd5b255bcd892e5abe196334ee9674c9",
+      "size_bytes": 70939,
       "category": "knowledge_base"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "35aeb5878e10e57c2674e54009e4de0a2fd04f83",
-      "size_bytes": 153161,
+      "blob_sha": "4c286cb4c47fdc833316e17ea4ca587e4b24d968",
+      "size_bytes": 154012,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "b8c65334d3e1f330bf8b2bdde649581471945aba",
-      "size_bytes": 107846,
+      "blob_sha": "f5e66d5b2676635b5a47d311e877a3d33d063299",
+      "size_bytes": 108700,
       "category": "knowledge_base"
     },
     {
