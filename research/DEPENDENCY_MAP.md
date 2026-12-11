@@ -1,6 +1,6 @@
 ## M-129: resonance-amplified Smith determinant gap
 
-Builds on M-126 determinant factorizations, M-127 pairwise-coprime \(1\bmod4\) residual triples, and M-128's \(J\mid\Delta_B\Delta_C\mid\Delta\), \(\gcd(J,R)=1\). If \(p^k\mid J\), then \(p\equiv1\bmod4\) and all six residual coordinates are \(1\bmod4p^k\). Pairwise coprimality yields the sharp progression-sensitive gap \(0\), \(32p^{2k}\), or \(768p^{3k}+176p^{2k}\), according as at least two, exactly one, or none of a residual triple equal 1. The two cross-network determinants inherit the bounds with scales \(\Delta\) and \(R^2\). This is a quantitative refinement, not a branch elimination or E1 proof. Full proof: RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md.
+Builds on M-126 determinant factorizations, M-127 pairwise-coprime \(1\bmod4\) residual triples, and M-128's \(J\mid\Delta_B\Delta_C\mid\Delta\), \(\gcd(J,R)=1\). If \(J>1\), then \(J\) is odd and all six residual coordinates are \(1\bmod4J\). Pairwise coprimality yields the sharp progression-sensitive gap \(0\), \(32J^2\), or \(768J^3+176J^2\), according as at least two, exactly one, or none of a residual triple equal 1. The two cross-network determinants inherit the bounds with scales \(\Delta\) and \(R^2\). This is a quantitative refinement, not a branch elimination or E1 proof. Full proof: RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md.
 
 
 # Dependency map: what would actually imply what
