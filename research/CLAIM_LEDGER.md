@@ -459,3 +459,8 @@ The physical opposite-edge compression \(O\) and the genus-five opposite-edge co
 H=\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix},
 \]
 the unoriented vertex-edge incidence matrix of a triangle. The exact identities are \(T=HO\) for the three derived-triangle gcd characters and \(\Phi=H\Pi\) for the fifth elliptic quotient's Kummer linear map. After the explicit matching-class alignment, \(K_A,K_B,K_C\) correspond to the three fifth-factor output coordinates. Both compressed maps have the same diagonal common-twist kernel. This is an exact repository-level matrix crosslink, not an arithmetic identification of the two inputs. The missing bridge is a valuation-sensitive theorem relating atom parities to the six genus-five sum-form parities. See [M-94](../PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md) and its exhaustive 64-input audit script.
+
+
+## M-95 — exact legacy Gaussian twist class from one physical opposite-edge pair
+
+For the older coordinate \(s=(B+iC)/(D-A)\), the twist class \(c_1=[s]\) is exactly \([2eq_A]\) when \(v_2(B)<v_2(C)\), and \([eq_A]\) when \(v_2(C)<v_2(B)\), with \(e=\gcd(B,C)\) and \(q_A=\gcd(A,G)=\gcd(A,D)\). Thus \(c_1\) is the physical opposite-edge class \(Z=[eq_A]\), corrected by a factor of 2 according to the 2-adic orientation. This sharpens docs/20's support-only containment. The hand proof and 1,702-case exact Pythagorean-pair audit are in [M-95](../LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md).
