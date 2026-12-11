@@ -1,3 +1,6 @@
+- [M-144: nine-triangle row/column cross-gcd factorization theorem](NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorizations of all 18 incident row/column products in the 9×9 area–hypotenuse gcd array; both marginal products recover M-143. Candidate-new structural refinement; no E1 or nonexistence conclusion.
+- [M-144 bounded row/column valuation audit](nine_triangle_cross_gcd_row_column_audit.py) — exact local-profile regression only.
+
 - [M-143: nine-triangle area–hypotenuse cross-gcd energy theorem](NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md) — the product of all 81 gcds between the nine primitive triangle areas and nine primitive triangle hypotenuses is exactly D^9 Ω^9 Δ^4 Z^3 R^4, with the diagonal overlap channels Ω and Δ coprime and disjoint from ZR. Candidate-new cross-network synthesis; no E1 or nonexistence conclusion.
 - [M-143 bounded valuation audit](nine_triangle_area_hypotenuse_cross_gcd_audit.py) — exact local-profile regression only.
 
