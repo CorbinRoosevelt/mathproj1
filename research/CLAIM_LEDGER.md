@@ -684,3 +684,8 @@ For every hypothetical primitive perfect cuboid, put Q=q_Aq_Bq_C and T=D/Q, and 
 (\gcd(F_X,H_Y))_{X,Y}=\begin{pmatrix}\gcd(q_A,T)&q_A&q_A\\q_B&\gcd(q_B,T)&q_B\\q_C&q_C&\gcd(q_C,T)\end{pmatrix}.
 \]
 The off-diagonal entries in row X equal q_X; the diagonal entry is gcd(q_X,T). Therefore the product of all nine entries is Q² gcd(Q,T). The p-adic matrix has a single nonunit row precisely for diagonal-atom support XD, identifies X and the valuation-leading endpoint, and is entirely a unit matrix for singleton-D support. In addition, gcd(F_AF_BF_C,H_AH_BH_C)=Q, and the two aggregate products divided by Q are coprime. Evidence: exact valuation proof in NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. The theorem does not require E1; the E1 interpretation is an optional link through M-122. Candidate novelty is the cross-network matrix and decoder relative to the inspected corpus; no absolute priority or nonexistence claim.
+
+
+## M-124 — matching/face hypotenuse gcd matrix
+
+Let x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A), r_EF=gcd(x_E,x_F), r_EG=gcd(x_E,x_G), r_FG=gcd(x_F,x_G). Then gcd(x_E,x_F,x_G)=1 and the three r-factors are pairwise coprime. With rows h_A,h_B,h_C and columns F_A,F_B,F_C, the exact gcd matrix is [[r_EG r_FG,x_F,x_E],[x_G,r_EF r_FG,x_E],[x_G,x_F,r_EF r_EG]]. The product of diagonal entries is (r_EF r_EG r_FG)^2; the product of all nine entries is (Z r_EF r_EG r_FG)^2. Together with M-123 and gcd(h_X,H_Y)=1, this completes all 27 mixed gcds across the three triangle networks. Proof: MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. Candidate novelty is the exact matrix/overlap decomposition relative to targeted literature review; not a nonexistence theorem.
