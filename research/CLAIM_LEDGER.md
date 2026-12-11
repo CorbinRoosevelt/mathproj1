@@ -450,3 +450,12 @@ expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer
 
 
 **M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.
+
+
+## M-94 — shared K3 incidence operator across the physical and genus-five K4s
+
+The physical opposite-edge compression \(O\) and the genus-five opposite-edge compression \(\Pi\) are followed by the **same** matrix
+\[
+H=\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix},
+\]
+the unoriented vertex-edge incidence matrix of a triangle. The exact identities are \(T=HO\) for the three derived-triangle gcd characters and \(\Phi=H\Pi\) for the fifth elliptic quotient's Kummer linear map. After the explicit matching-class alignment, \(K_A,K_B,K_C\) correspond to the three fifth-factor output coordinates. Both compressed maps have the same diagonal common-twist kernel. This is an exact repository-level matrix crosslink, not an arithmetic identification of the two inputs. The missing bridge is a valuation-sensitive theorem relating atom parities to the six genus-five sum-form parities. See [M-94](../PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md) and its exhaustive 64-input audit script.
