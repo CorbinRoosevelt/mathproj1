@@ -217,3 +217,13 @@ The q_B/q_C residual selector M-54 is the normalized hypotenuse-to-leg ratio in 
 ## M-82 full support map onto the first derived triangle
 
 M-82 combines the primitive normalization K_A=uvq_Bq_C with the M-23–M-25 torsion-index table. In the all-odd rank-two T branch, every odd p|N divides exactly one of AD/K_A and BC/K_A: the former exactly for t_1, the latter for t_2 or t_3. The q_B/q_C rows require the new M-82 consequence v_p(D)=v_p(q_i). Thus the first derived triangle carries the congruent-number prime support on one of its two legs, and the selected torsion index identifies the leg. See QB_QC_AUTOMATIC_E1_RESIDUAL_PARITY_2026-12-10.md.
+
+
+## Quarter-character / legacy-twist crosslink (M-100)
+
+The three derived-triangle normalizers \(K_A,K_B,K_C\) already have square product, and their quarter-character products \(W_A,W_B,W_C\) have the fixed legacy-twist normal form
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),
+\qquad [W_AW_BW_C]=[2].
+\]
+This is a parallel squareclass interface to the half-angle identity \([t_1t_2t_3]=[N]\). No direct formula identifying an individual \(W_i\) with a \(t_j\) is known; do not conflate these two triples. See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
