@@ -3,6 +3,8 @@
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
 ## Global prime and residue constraints
+- `THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md` — M-97: cross-face 7-mod-8 inert-prime parity equals the Vandermonde size-ordering sign twisted by the 2-adic ordering of B,C.
+- `three_face_inert_parity_audit.py` — 12-case finite audit of all strict size orderings and both 2-adic orientations.
 - `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` — M-96: all three normalized face-leg-square differences have prime support in classes (1,7\bmod8); the A-C exceptional fifth-half weighted pair has orientation-sensitive inert-prime parity.
 - `exceptional_weighted_sum_inert_prime_audit.py` — bounded exact regression through primitive triples with hypotenuse at most 5000.
 - `FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-95: conditional five-prime lower bound for the odd squarefree area class, using M-80, M-94, and Korec.
