@@ -451,3 +451,8 @@ M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Right
 M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum-edge states; the full four-quotient map remains injective on those states.
 
 - `BRANCH_REFRESH_AUDIT_2026-12-10.md` — branch-by-branch scope map, snapshot heads, index/manifest integrity caveats, and research-boundary notes.
+
+
+## Six-leg product parity
+- ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md — M-92; proves that every odd prime dividing N has odd total valuation in the product of all six matching-triangle normalized legs, hence the exact gcd with N_odd is N_odd.
+- odd_six_leg_product_parity_audit.py — bounded support-stratum regression audit for the odd total valuation identity.
