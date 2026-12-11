@@ -2646,10 +2646,10 @@
     },
     {
       "id": "M-133",
-      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, every prime dividing any pairwise overlap factor r_EF,r_EG,r_FG of the normalized face diagonals is 1 mod 8. Hence all three overlap factors are 1 mod 8; if epsilon_X=1 then the corresponding x_X is 1 mod 8. In the M-132 singular matching/face case, at least two x-coordinates are 1 mod 8.",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, every prime dividing any pairwise overlap factor r_EF,r_EG,r_FG of the normalized face diagonals is 1 mod 8. Hence all three overlap factors are 1 mod 8; if epsilon_X=1 then the corresponding x_X is 1 mod 8. In addition x_E≡x_F mod 8 always. In the M-132 singular matching/face case, if the unit-epsilon pair includes epsilon_G then all three x-coordinates are 1 mod 8; if epsilon_E=epsilon_F=1 then x_E,x_F are 1 mod 8.",
       "status": "hand_proof_in_scope",
       "scope": "Hypothetical primitive perfect cuboid with integral body diagonal; no Kummer-branch or E1 assumption.",
-      "evidence": "Hand proof: a prime dividing two of E,F,G but not the third forces both 2 and -2 to be quadratic residues by the three face-diagonal identities, so p=1 mod 8. M-124 supplies the pairwise gcd decomposition; M-126 supplies the singularity criterion.",
+      "evidence": "Hand proof: a prime dividing two of E,F,G but not the third forces both 2 and -2 to be quadratic residues by the three face-diagonal identities, so p=1 mod 8. M-124 supplies the pairwise gcd decomposition. The universal x_E≡x_F mod 8 crosslink follows because the primitive matching triangles T_B,T_C have even legs with the same 2-adic valuation.",
       "depends_on": [
         "M-124",
         "M-126"
