@@ -271,3 +271,8 @@ The cuboid identity \((D-A)(D+A)=B^2+C^2\) gives
 s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi.
 \]
 Hence the modular \(X(8)\) twist classes are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). This directly assigns the three modular twist classes to the physical opposite-edge matching classes, without identifying the legacy and modular covering curves. See LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md.
+
+
+## Component crosslink M-102 (2026-12-10)
+
+For \(p=5\) dividing a fifth-factor weighted sum, M-92 and M-75 place the unique atom in \(\{e,q_B,v\}\), selecting \(d_1,d_2,d_3\) respectively; M-100 then places the prime in exactly two quarter-character \(W\)-classes. At \(p=3\), only the \(d_1/e\) and \(d_3/v\) overlap channels remain. These are conditional support intersections, not obstructions. See LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md.
