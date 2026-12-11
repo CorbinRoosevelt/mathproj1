@@ -1,3 +1,13 @@
+## M-154 — balanced ordinary-edge simultaneous-square local compatibility
+
+**Statement.** For odd p|U₂W₁ with p∤U₁V₁V₂, write u=v_p(U₂)>0 and w=v_p(W₁)>0, X=U₁V₂, Y=V₁U₂, Z=W₁U₂. Then X²+Y² and X²+Z² are both squares in Z_p automatically. If t²=X²+Y² and s²=X²+Z² in integers, unique signs ε,δ,η satisfy v_p(t−εX)=2u, v_p(s−δX)=2(u+w), and v_p(s−ηt)=2u, with η=δε.
+
+**Proof/evidence.** Hensel's lemma at 1 proves local solubility; factorization of the three differences of squares proves the exact root congruences. Hand proof; no computation or formalization claimed.
+
+**Literature assessment.** Peschmann arXiv:2604.09328 gives the simultaneous-square reduction and Gaussian norm framework; arXiv:2605.00573 Proposition 1 gives the p-adic valuation dichotomy for f₁. Neither inspected source states this balanced-physical-atom compatibility lemma or excludes the overlap. Candidate-new cuboid-specific synthesis only; the Hensel argument is standard.
+
+**Limit.** Answers M-153 negatively at the single-prime local level: the two square conditions do not exclude the balanced prime. It does not prove a global perfect cuboid, eliminate balanced primes globally, establish E1, or repair M-143/M-144. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
+
 ## M-153 — balanced ordinary-edge Z-support audit
 
 **Question.** Does the perfect-space-diagonal square condition exclude primes simultaneously dividing an ordinary physical atom and its normalized face hypotenuse, e.g. p|v and p|x_E=E/(v q_C)?
