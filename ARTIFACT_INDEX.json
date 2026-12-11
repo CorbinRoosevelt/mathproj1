@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
+  "snapshot_commit": "8dfecd14e0b2ac9dc4e763173ca0e87b9adac167",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 119,
+  "count": 121,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -752,6 +752,20 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+      "blob_sha": "24352ee727ba1aa81aa78573ec1aad8f802c906d",
+      "size_bytes": 7044,
+      "kind": "research_note",
+      "description": "M-92: weighted-sum exceptional prime support; Gaussian split/inert classification and conditional physical B-star 5-adic localization."
+    },
+    {
+      "path": "weighted_sum_exceptional_prime_split_audit.py",
+      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
+      "size_bytes": 2017,
+      "kind": "verification_script",
+      "description": "Bounded primitive-Euclid audit of the M-92 exceptional prime-support dichotomy."
     }
   ]
 }
