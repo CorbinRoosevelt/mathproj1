@@ -731,3 +731,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Global-constraint literature audit
 - `GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md` — primary-source comparison of M-75, M-80, M-83, and M-106–M-115; separates established prior art, derived corollaries, conditional compositions, and candidate cross-coordinate contributions.
+
+## Broad research-tool literature atlas
+- `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md` — repository-wide prior-art map for the developed method families: master tuples/gcd atoms, Gaussian triple groups and six-triangle gluing, F2 incidence decoders, Kummer/torsion, genus-three/genus-five/K3/X(8), polynomial factorization, product-only parametrizations, fixed-fiber arithmetic geometry, computational search and Lean formalization. Distinguishes known tools from candidate cuboid-specific coordinate crosswalks.
