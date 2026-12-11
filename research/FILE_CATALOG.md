@@ -1,3 +1,7 @@
+## Nine-area higher gcd-energy duality — false-positive audit
+
+- [Local-profile audit](../NINE_AREA_HIGHER_GCD_ENERGY_DUALITY_AUDIT_2026-12-11.md) — compares M-140's complete nine-hypotenuse gcd-energy spectrum with M-142's nine-area content theorem. The hoped-for area spectrum controlled only by \(\Gamma\) is false: two unbalanced ordinary-atom profiles with the same \(v_p(\Gamma)=1\) give area pair-energy exponents 39 and 69. This is a local-data obstruction, not a global cuboid counterexample; a richer area-side spectrum may still exist. No new M-number or E1/nonexistence result.
+
 ## Three-block area/hypotenuse ratio crosswalk
 - [Cross-era blockwise audit](../THREE_BLOCK_AREA_HYPOTENUSE_RATIO_CROSSWALK_2026-12-11.md) — derives the three area-block products from M-142 and compares them with M-139's three hypotenuse blocks. The quotient classes multiply to the existing \\[2P\\] character; the balanced-prime normalized-face exponent cancels between face and body blocks. No new M-number or obstruction.
 
