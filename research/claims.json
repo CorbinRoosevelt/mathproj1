@@ -1500,6 +1500,30 @@
           "The scalar gcd identity loses the individual star-center and atom information retained by M-83."
         ]
       }
+    },
+    {
+      "id": "M-93",
+      "statement": "Assuming the external M-80 edge-prime theorem, every hypothetical primitive perfect cuboid has at least four distinct odd prime divisors of N=sf(ABCD/2). Combining with M-83, each of the three primitive matching triangles has at least four N-primes distributed across its two legs, exactly one selected leg per prime.",
+      "status": "conditional",
+      "scope": "Hypothetical primitive perfect cuboids; conditional on M-80's externally formalized lower bounds of at least two odd prime factors per edge and at least three on the odd edge; matching-triangle distribution also uses M-83.",
+      "evidence": "Hand proof by counting at least seven edge-prime incidences across A,B,C; primitivity limits each odd prime to at most two edges. Finite support enumeration audits the sharp incidence bound.",
+      "depends_on": [
+        "M-80",
+        "M-75",
+        "M-83"
+      ],
+      "source_files": [
+        "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "four_odd_prime_global_bound_audit.py",
+        "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "LITERATURE_SWEEP_2026-12-09.md"
+      ],
+      "gaps": [
+        "Depends on the external M-80 Lean theorem, which has been source-inspected but not rebuilt in this repository.",
+        "The incidence lower bound is sharp as an abstract support pattern; no stronger bound of five primes follows from this count alone.",
+        "Does not exclude any cuboid or prove realization of the abstract sharpness pattern."
+      ]
     }
   ],
   "consolidation": {
