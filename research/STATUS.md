@@ -1,3 +1,8 @@
+## M-128 — E1–dual Smith resonance theorem
+
+Define \(J=\gcd(q_Bq_C,\delta_{FB},\delta_{MF})\), the common divisor of the E1 common content and both M-127 Smith middle invariants. Then \(J\mid\Delta_B\Delta_C\mid T\), \(\gcd(J,R)=1\), \(J^2\) divides both normalized cross-network determinant cubics, and \(J^3\mid\det C_{FB}\), \(J^2\mid\det C_{MF}\). Every odd \(p\mid J\) lies on exactly one of \(q_B,q_C\), has \(v_p(D)\ge2v_p(X)\), and makes all six residual coordinates congruent to 1 modulo \(p^{v_p(J)}\). Under E1, the two coprime Brahmagupta factors have valuations \(v_p(H)\bmod2\) at this same prime. This is a hand-proved E1/dual-Smith interface theorem, not a contradiction: it does not force \(J\) nontrivial or trivial and does not prove E1 or cuboid nonexistence. Full proof and literature boundary: [E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md](../E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md).
+
+
 # Research status — canonical snapshot
 
 ## M-127 — residual-core Smith form and determinant-gap theorem
