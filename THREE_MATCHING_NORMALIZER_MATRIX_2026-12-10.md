@@ -192,3 +192,23 @@ The table is a composition of M-31, M-49/M-50, M-53, and M-79. It does not say t
 ## Weighted valuation decoder crosslink (M-83)
 
 The matching normalizers yield not just a binary incidence matrix but exact p-adic leg weights. On a two-vertex support edge, the unique sum-leg among the three legs incident to the valuation leader identifies that physical matching edge; the two remaining weights are the endpoint gap. The weighted star therefore refines the rank-two normalizer parity system without adding a new binary row. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
+
+
+## 7. Legacy twists and quarter-character normal form (M-97/M-100)
+
+The three pairwise gcds of the derived-triangle normalizers are the physical opposite-edge classes:
+\[
+\gcd(K_A,K_B)=vq_C=Y,\quad
+\gcd(K_A,K_C)=uq_B=X,\quad
+\gcd(K_B,K_C)=eq_A=Z.
+\]
+M-97 therefore identifies the legacy twist triple with these three pairwise normalizer intersections:
+\[
+(c_1,c_2,c_3)=(2^\epsilon Z,Y,X).
+\]
+M-100 then gives the quarter-character classes as
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),
+\quad [W_AW_BW_C]=[2].
+\]
+Thus the legacy Gaussian twists, the pairwise intersections of the three normalizers, and the quarter-character products are three coordinate descriptions of the same matching structure. No E1 or Selmer obstruction follows.
