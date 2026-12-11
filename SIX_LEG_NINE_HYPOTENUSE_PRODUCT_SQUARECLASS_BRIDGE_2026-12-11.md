@@ -1,0 +1,152 @@
+# M-161 — six-leg / nine-hypotenuse product squareclass bridge
+
+**Date:** 2026-12-11  
+**Status:** exact hand-proved cross-theorem identity, obtained by combining the branch-independent matching-leg product with the nine-hypotenuse cube-LCM law. It identifies the precise residual squareclass but does not determine whether that class is trivial for a hypothetical perfect cuboid.
+
+## 1. The pattern noticed across the main branch
+
+A scan across the early physical/K4 results and the later nine-triangle network reveals two unusually rigid product laws:
+
+- **M-112:** the product of the six normalized matching-triangle legs has the forced divisibility \(N_1^3N_2^5\mid\mathcal L_6\), where singleton-support primes contribute at least exponent three and physical-atom primes at least exponent five.
+- **M-139:** the product of the nine primitive face-, body-, and matching-derived hypotenuses is exactly the cube of their LCM, namely \((DZ)^3\).
+
+These are not the same family of objects. The cross-network question is:
+
+> **Question.** Does the six-leg product have the same squareclass as the nine-hypotenuse product, or does their quotient retain a physical invariant from the four vertices and six gcd atoms?
+
+The answer is an exact quotient formula. Its squareclass is \([ABC\,P\,EFG]\), with \(P\) the product of the six physical gcd atoms. Thus the two product laws do not by themselves synchronize to a square; the residual physical squareclass is the exact obstruction to that simplification.
+
+## 2. Definitions
+
+Let
+\[
+u=\gcd(A,C),\quad v=\gcd(A,B),\quad e=\gcd(B,C),
+\]
+\[
+q_A=\gcd(A,G),\quad q_B=\gcd(B,F),\quad q_C=\gcd(C,E),
+\]
+and
+\[
+P=uveq_Aq_Bq_C.
+\]
+The three matching-triangle normalizers are
+\[
+K_A=uvq_Bq_C,\quad K_B=veq_Aq_C,\quad K_C=ueq_Aq_B.
+\]
+Write the six normalized matching legs as
+\[
+L_{AD}=AD/K_A,\quad L_{BC}=BC/K_A,\quad
+L_{BD}=BD/K_B,\quad L_{AC}=AC/K_B,
+\]
+\[
+L_{CD}=CD/K_C,\quad L_{AB}=AB/K_C,
+\]
+and put
+\[
+\mathcal L_6=L_{AD}L_{BC}L_{BD}L_{AC}L_{CD}L_{AB}.
+\]
+
+Let \(\mathcal H_9\) be the nine primitive face-, body-, and matching-derived hypotenuses of M-139. That theorem gives
+\[
+\prod_{K\in\mathcal H_9}K=(DZ)^3,\qquad Z=\frac{EFG}{P}.
+\]
+
+## 3. Theorem (M-161)
+
+For every hypothetical primitive positive perfect cuboid with integral body diagonal,
+\[
+\boxed{
+\mathcal L_6=\frac{(ABCD)^3}{P^4},
+\qquad
+\prod_{K\in\mathcal H_9}K=\frac{(DEFG)^3}{P^3}.
+}
+\tag{1}
+\]
+Consequently,
+\[
+\boxed{
+\frac{\mathcal L_6}{\displaystyle\prod_{K\in\mathcal H_9}K}
+=\frac{(ABC)^3P^{-1}}{(EFG)^3}.
+}
+\tag{2}
+\]
+In the rational squareclass group,
+\[
+\boxed{
+\left[\frac{\mathcal L_6}{\displaystyle\prod_{K\in\mathcal H_9}K}\right]
+=[ABC\,P\,EFG]
+\quad\text{in }\mathbb Q_{>0}^{*}/\mathbb Q_{>0}^{*2}.
+}
+\tag{3}
+\]
+In particular, the two products have the same squareclass if and only if \(ABC\,P\,EFG\) is a rational square.
+
+### Proof
+
+First,
+\[
+K_AK_BK_C
+=(uvq_Bq_C)(veq_Aq_C)(ueq_Aq_B)
+=(uveq_Aq_Bq_C)^2=P^2.
+\]
+The six numerators in \(\mathcal L_6\) multiply to
+\[
+(AD)(BC)(BD)(AC)(CD)(AB)=(ABCD)^3.
+\]
+The six denominators multiply to \((K_AK_BK_C)^2=P^4\). This proves the first identity in (1).
+
+For the second, M-139 gives the nine-hypotenuse product \((DZ)^3\), while the normalized face/matching coordinates give \(Z=EFG/P\). Thus
+\[
+(DZ)^3=\left(\frac{DEFG}{P}\right)^3.
+\]
+Dividing the two identities proves (2). Since odd powers preserve squareclasses and inversion has no effect in a group of exponent two,
+\[
+\left[\frac{(ABC)^3}{P(EFG)^3}\right]
+=[ABC]\,[P]^{-1}\,[EFG]^{-1}
+=[ABC\,P\,EFG].
+\]
+This proves (3). QED.
+
+## 4. Interpretation and exact boundary
+
+The residual class is \([ABC\,P\,EFG]\). The face-diagonal factor is essential: it comes from the denominator \((EFG)^3\) in (2). It must not be dropped when passing to squareclasses.
+
+The two product laws therefore have a real common structure—both are exact global products controlled primewise—but they do not currently imply a common squareclass. The exact comparison reduces that question to whether
+\[
+ABC\,P\,EFG
+\]
+is a square in \(\mathbb Q\) under the full perfect-cuboid hypotheses. No theorem in the inspected main-branch corpus settles this.
+
+There is also no contradiction with M-112. M-112 controls the exponents in \(\mathcal L_6\) at primes of the odd squarefree physical support; M-139 controls the total exponent in the distinct nine-hypotenuse family. Equation (3) is the cross-family residue left after those two product identities are combined.
+
+**Logical status:** hand-proved exact identity. The question of whether its residual squareclass is always nontrivial, always trivial, or varies across hypothetical cuboids remains open. No hypothetical cuboid or counterexample is constructed.
+
+## 5. Literature check
+
+The targeted search looked for the exact cross-product comparison, or an equivalent theorem combining normalized matching-leg products with products of primitive face/body/matching hypotenuses.
+
+Inspected adjacent literature:
+
+- Plick, *A New Constraint on Perfect Cuboids*, *Integers* 17 (2017), A3. It proves divisibility conditions for the seven physical segment lengths, including a product-divisibility corollary, but does not define the six normalized matching legs or the nine-element primitive-hypotenuse network. https://math.colgate.edu/~integers/r3/r3.pdf
+- Roberts, *Some constraints on the existence of a perfect cuboid* (2010). It gives prime-factor restrictions on the space diagonal and modular constraints, but the inspected paper does not state this cross-network product identity. https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf
+- Leech, *A Remark on Rational Cuboids*, *Canadian Mathematical Bulletin* 24 (1981), 377–378. It studies rational-cuboid constructions and simultaneous quadratic conditions, not the six-leg/nine-hypotenuse product quotient. https://doi.org/10.4153/CMB-1981-058-1
+- Colman, *A Perfect Cuboid in Gaussian Integers* (1992). It develops Gaussian-integer cuboid parametrizations, but the inspected text does not contain this normalized product comparison. https://www.fq.math.ca/Scanned/32-3/colman.pdf
+- The recent AMRAL common-hypotenuse search reports a bounded exclusion through body diagonal \(10^{12}\); it is computational and does not supply the all-scale product identity. https://amral.evemisslab.com/en/perfect-cuboid/papers/search-to-1e12/
+
+**Literature conclusion:** no equivalent formula was found in these inspected sources. The component facts are repository theorems M-112 and M-139 plus direct multiplication. The candidate-new item is only the cross-network quotient identity (2)–(3), not a new theorem about Pythagorean triples or a nonexistence result. This is a targeted literature assessment, not an absolute priority claim.
+
+## 6. Main-branch crosswalk
+
+This observation joins results from separated stages of the branch:
+
+- **M-75–M-86:** physical six-atom support and weighted K4 valuation-leader star;
+- **M-107/M-112/M-114:** odd total valuation, the stronger \(N_1^3N_2^5\) divisibility of the six-leg product, and the four-star decoder;
+- **M-116–M-124:** primitive hypotenuse normalization and matching/body product identities;
+- **M-139:** complete \(3/4/5\) occupancy trichotomy and the nine-hypotenuse cube-LCM law;
+- **M-159/M-160:** later area/hypotenuse energy and its synchronization with the early quarter-character squareclass.
+
+The M-161 quotient is not already contained in M-159/M-160: it compares the six matching legs directly with the full nine-hypotenuse product, and it leaves the explicit residual class \(ABC\,P\,EFG\).
+
+## 7. Scope
+
+M-161 is conditional on a hypothetical primitive perfect cuboid with integral body diagonal, as are M-112 and M-139. It does not prove E1, determine the residual class, eliminate any support stratum, or prove perfect-cuboid nonexistence.
