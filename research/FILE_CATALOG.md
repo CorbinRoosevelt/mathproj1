@@ -11,6 +11,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 - `FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md` — M-109, conditional classification of the four-prime equality case.
 - `four_prime_equality_rigidity_audit.py` — exhaustive support-pattern audit for M-109.
 - `FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-110, conditional five-prime lower bound using Korec 1992 Theorem 5.1.
+- `FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md` — M-113, conditional two-prime concentration in at least one normalized-leg vertex star.
 - `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` — simultaneous six-leg endpoint-divisor identities derived from M-83.
 - `global_star_divisor_audit.py` — bounded valuation-support regression for the star-divisor identities.
 - `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` — M-111, orientation-sensitive inert-prime parity in the exceptional fifth-half weighted pair.
