@@ -475,3 +475,10 @@ For an odd prime p dividing either weighted form, p|B or p|V²−U². In the sec
 
 Logical chain: M-90 product identity + primitive Euclid triangle → M-92 Legendre support dichotomy → M-75 physical one-atom 5 localization → M-88 B-star genus-five support. M-91 says the fifth Kummer vector is affine-dependent on the four earlier quotient vectors, so M-92 adds support information, not a sixth independent Kummer rank. Do not infer that 5 actually divides either weighted form; do not identify this with the q_B composition bit; do not merge the v/e ordinary-edge cases with q_B common-content.
 See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
+
+
+## 0.5 Omitted triple character → opposite K4 edges → fifth-factor quotient (M-93)
+
+The six M-89 half-function characters omit exactly \(\chi_{UVW}\). Adding this character pairs \(\chi_U\leftrightarrow\chi_{VW}\), \(\chi_V\leftrightarrow\chi_{UW}\), and \(\chi_W\leftrightarrow\chi_{UV}\). M-88 identifies the pairs with opposite edges \(BE/GD\), \(BG/ED\), and \(BD/EG\) of the second K4. These are exactly the three pairs collapsed by M-91's fifth-factor map on the M-28 one-hot local states. The stabilizer of \(\chi_{UVW}\) in \(GL(3,2)\) is \(S_4\), with its natural six-edge permutation action. Thus the fifth-factor opposite-edge quotient is the quotient by the omitted triple-character involution on the six retained characters. M-46's four-quotient map still separates the seven admissible local states.
+
+The physical atom K4 in M-84 and the genus-five second K4 in M-88 therefore carry isomorphic abstract S4 edge modules, but no equivariant arithmetic map between their edge labels has been constructed. Do not identify the two K4 bit-vectors or infer a map to Gaussian orientations. Full proof and audit: GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
