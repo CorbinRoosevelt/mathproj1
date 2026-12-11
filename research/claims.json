@@ -3230,6 +3230,43 @@
           "No absolute priority claim; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search."
         ]
       }
+    },
+    {
+      "id": "M-163",
+      "statement": "For every hypothetical primitive perfect cuboid with integral face and body diagonals, gcd(N_odd, product of the nine primitive face/body/matching hypotenuses)=rad(D), while gcd(N_odd, product of the six normalized matching legs)=N_odd. Thus an odd prime p|N_odd is absent from all nine primitive hypotenuses iff p does not divide D; if p|D, its total valuation in the nine-hypotenuse product is 3v_p(D) and its occupancy is 3 or 4.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral face and body diagonals; support and valuation comparison only.",
+      "evidence": "Fix p|N_odd. If p does not divide D, then p does not divide Z by gcd(N_odd,Z)=1, and p does not divide any q_X since q_X|D. Each face hypotenuse is q_X times one x-coordinate, each body hypotenuse divides D, and each matching hypotenuse divides Z, so all nine are p-units. If p|D, M-139 gives product of the nine hypotenuses=(DZ)^3 with gcd(D,Z)=1, hence valuation 3v_p(D) and 3/4 occupancy. Since D is odd, rad(D)|N_odd. M-107 gives gcd(N_odd,L6)=N_odd. This proves the exact gcd identity.",
+      "depends_on": [
+        "M-107",
+        "M-116",
+        "M-119",
+        "M-139"
+      ],
+      "source_files": [
+        "SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md",
+        "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [
+        "SRC-LEECH-1981",
+        "SRC-KOREC-1992",
+        "SRC-PESCHMANN-2026"
+      ],
+      "gaps": [
+        "The theorem is conditional on a hypothetical primitive perfect cuboid; it does not prove one exists or does not exist.",
+        "The literature search was targeted, not exhaustive; candidate novelty is relative to the inspected corpus only."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_family_support_identity_relative_to_inspected_sources",
+        "confidence": "moderate",
+        "prior_art": "Leech (1981) treats rational-cuboid constructions and simultaneous quadratic conditions; Korec (1992) gives body-diagonal prime restrictions; Peschmann (2026) develops the master-tuple/E1 Gaussian framework. No exact normalized-six-leg/nine-hypotenuse support intersection was located in the inspected sources.",
+        "connection": "M-107 makes every odd prime of N_odd visible in the six normalized matching legs. M-116/M-119 give gcd(N_odd,Z)=1. M-139 says the nine-hypotenuse product is (DZ)^3. The common support is therefore exactly rad(D).",
+        "caveats": [
+          "Targeted web and primary-source search only; no absolute priority claim.",
+          "This is a cross-family synthesis, not a new nonexistence result."
+        ]
+      }
     }
   ],
   "consolidation": {
