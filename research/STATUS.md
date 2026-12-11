@@ -1,5 +1,14 @@
 # Research status — canonical snapshot
 
+
+## M-125 — nine-triangle 36-pair gcd-energy identity (2026-12-11)
+
+For the nine primitive hypotenuses from the three face, three body, and three matching-derived Pythagorean networks, let \(\mathfrak G_9\) be the product of their 36 unordered pairwise gcds. The exact identity is
+\[
+\mathfrak G_9=(DZ)^3R^4\gcd(Q,T),
+\]
+where \(Q=q_Aq_Bq_C\), \(T=D/Q\), \(Z=x_Ex_Fx_G\), and \(R=\gcd(h_A,h_B,h_C)=\gcd(x_E,x_F)\gcd(x_E,x_G)\gcd(x_F,x_G)\). Equivalently, after dividing by the product \((DZ)^3\) of all nine hypotenuses, the normalized pairwise-gcd product is a fourth power times \(\gcd(Q,T)\); its squarefree kernel is exactly \(\operatorname{sf}(\gcd(Q,T))\). The proof partitions the 36 pairs into the three within-network blocks and the three cross-network blocks, using M-123 and M-124; the matching/body block contributes 1. This is a new candidate aggregate cross-network invariant relative to the primary sources inspected, but is a synthesis of established component gcd matrices, not an independent obstruction. It does not prove E1, force \(T\) square, or rule out a cuboid. Full proof and literature boundary: [NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md](../NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md).
+
 ## Matching/face cross-network gcd theorem (M-124, 2026-12-11)
 
 Added MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. Write x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A), so the primitive matching hypotenuses are x_Ex_F, x_Ex_G, x_Fx_G and the primitive face hypotenuses are q_Ax_G, q_Bx_F, q_Cx_E. The proof shows gcd(x_E,x_F,x_G)=1; hence r_EF=gcd(x_E,x_F), r_EG=gcd(x_E,x_G), r_FG=gcd(x_F,x_G) are pairwise coprime. Writing R=r_EF r_EG r_FG, one has the intrinsic identity R=gcd(h_A,h_B,h_C). The exact matching-row/face-column gcd matrix is [[R/r_EF,x_F,x_E],[x_G,R/r_EG,x_E],[x_G,x_F,R/r_FG]]. Its diagonal product is R^2 and its full nine-entry product is (ZR)^2. Combined with M-123 and M-116/M-117, this completes all three cross-network 3x3 gcd blocks among face, body, and matching hypotenuses. Candidate novel exact synthesis relative to targeted literature review; no nonexistence consequence.
