@@ -790,8 +790,8 @@
     },
     {
       "path": "four_odd_prime_global_bound_audit.py",
-      "blob_sha": "fec55067f5f288ba9cd7ec15bf8bca3d4a94d88f",
-      "size_bytes": 1720,
+      "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
+      "size_bytes": 1670,
       "kind": "verification_script",
       "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
     }
