@@ -1,3 +1,7 @@
+## M-137 — singular matching/face core diagonal-atom residues modulo 8
+
+In every hypothetical primitive perfect cuboid whose matching/face gcd matrix is singular, \(q_A\equiv1\pmod8\), \(q_C\equiv5\pmod8\) exactly when \(v_2(B)=2\), and \(q_B\equiv5\pmod8\) exactly when \(v_2(C)=2\). Thus the two latter atoms are never both 5 mod 8. This is the atom-level pullback of M-133/M-134 through the three primitive face triangles; it is a universal necessary condition, not an elimination. Exact hand proof; candidate novel synthesis after primary-source checks of Roberts (2010) and Plick (2017), not an absolute priority certificate. Full proof: [M-137](../SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md).
+
 ## M-136 — two-adic strengthening of all-odd T-branch determinant energy
 
 In the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and nonsingular C_MF, the determinant product satisfies det(C_FB)det(C_MF) ≥ 30,720 Δ_A R² if λ_A=1, and ≥706,560 Δ_A R² if λ_A>1. This improves M-132's respective constants 21,504 and 88,320. The proof combines M-135's residual mod-8 dichotomy with six-coordinate coprimality; in the λ_A=1 one-unit case the four nonunit coordinates require two even progression indices, raising the minimum index product from 84 to 120. Exact hand proof; no cuboid nonexistence or E1 conclusion. Full proof: [M-136](../TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md).
