@@ -755,8 +755,8 @@
     },
     {
       "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
-      "blob_sha": "dad990b3884154cc492f9fc3efda56ed73d26f46",
-      "size_bytes": 7049,
+      "blob_sha": "d693abf3eb5e506ca10f973cdf8af83d3f4aacbd",
+      "size_bytes": 7042,
       "kind": "research_note",
       "description": "M-92: weighted-sum exceptional prime support; Gaussian split/inert classification and conditional physical B-star 5-adic localization."
     },
