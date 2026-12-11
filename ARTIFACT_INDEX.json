@@ -1,13 +1,12 @@
 {
   "schema_version": "1.2",
   "updated": "2026-12-10",
-  "snapshot_branch": "main",
-  "snapshot_commit": "3d4df9a808392dee8665324ebdf3f6af294e19f6",
+  "snapshot_branch": "merge/research-updates-2026-12-11",
+  "snapshot_commit": "integration-before-index-refresh",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 219,
+  "count": 232,
   "artifacts": [
     {
-  "count": 130,
       "path": ".github/workflows/build-research-handoff-pdf.yml",
       "blob_sha": "a7a108208f358e7e9803bda1b20210f98986580b",
       "size_bytes": 2114,
@@ -122,8 +121,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "57091c15c197ebbbe9880ec823d4cb6d02ca1c72",
-      "size_bytes": 8810,
+      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
+      "size_bytes": 8251,
       "kind": "research_note",
       "description": "M-85 cross-triangle Euclid-factor compensation theorem and q_A Gaussian-channel parity crosswalk."
     },
@@ -397,6 +396,12 @@
       "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
     },
     {
+      "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
+      "kind": "research_note",
+      "description": "M-106 global E1 prime-allocation constraint: exact q_B q_C common content, automatic even residual exponents, and branch-specific signed q_A allocation.",
+      "blob_sha": "0bac0b9688d0c4e863553f0cd2edb0023d6f5830",
+      "size_bytes": 6099
+    },
     {
       "path": "global_star_divisor_audit.py",
       "kind": "verification_script",
@@ -411,12 +416,6 @@
       "size_bytes": 7935,
       "description": "Global squarefree four-factor decomposition of the odd part of N and six normalized-leg endpoint-product constraints, as a corollary of M-83."
     },
-      "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
-      "kind": "research_note",
-      "description": "M-106 global E1 prime-allocation constraint: exact q_B q_C common content, automatic even residual exponents, and branch-specific signed q_A allocation.",
-      "blob_sha": "0bac0b9688d0c4e863553f0cd2edb0023d6f5830",
-      "size_bytes": 6099
-    },
     {
       "path": "joint_incidence_opposite_pair_audit.py",
       "kind": "verification_script",
@@ -426,8 +425,8 @@
     },
     {
       "path": "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
-      "blob_sha": "7b178cbe1312c337afcdc2950b9b663f8780e6c6",
-      "size_bytes": 14069,
+      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
+      "size_bytes": 13089,
       "kind": "research_note"
     },
     {
@@ -558,8 +557,8 @@
     },
     {
       "path": "LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md",
-      "blob_sha": "38eccdff23c9b8bccc4c5ae7259f16fdbfbcc33a",
-      "size_bytes": 11722,
+      "blob_sha": "487ab01fcf05beed03587a6f4551fd3756ffef1b",
+      "size_bytes": 11084,
       "kind": "research_note"
     },
     {
@@ -624,7 +623,6 @@
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
     },
     {
-    {
       "path": "odd_six_leg_product_parity_audit.py",
       "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
       "size_bytes": 1909,
@@ -638,6 +636,7 @@
       "kind": "research_note",
       "description": "M-92 global odd total valuation constraint for the product of six matching-triangle normalized legs."
     },
+    {
       "path": "physical_genus_five_opposite_edge_intertwining_audit.py",
       "blob_sha": "fd7390f6c88c5663b7f8dac95bb7f205c8b2e1be",
       "size_bytes": 2405,
@@ -745,8 +744,6 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "dda72ecc778230acc861c38c2e724bb6434f55d2",
-      "size_bytes": 40627
       "blob_sha": "782441a350fccf0293e0fdeea34e0d0758f6138a",
       "size_bytes": 5440
     },
@@ -763,9 +760,13 @@
       "kind": "transcript_or_notes"
     },
     {
-      "path": "research/COMPUTATION_STATUS.md",
+      "path": "research/claims.json",
+      "kind": "research_note",
       "blob_sha": "0dfb961a04bee2096d80db8aa451a01608d3f46e",
       "size_bytes": 117303
+    },
+    {
+      "path": "research/COMPUTATION_STATUS.md",
       "blob_sha": "aeb6aca63bfc9f5097aa992bd55c08ab4e1506e2",
       "size_bytes": 13059,
       "kind": "transcript_or_notes"
@@ -783,14 +784,14 @@
       "size_bytes": 66617
     },
     {
-      "path": "research/STATUS.md",
+      "path": "research/sources.json",
       "kind": "research_note",
-      "blob_sha": "4688490d3b0782e17b146cbaa1ca3c5966a9bfdb",
-      "size_bytes": 49240
       "blob_sha": "45948a6e2960610c5de4e19ed6082369f0773fbf",
       "size_bytes": 153239
-      "blob_sha": "2a49bc97dd7374f8deb9715fcc47f838bf255778",
-      "size_bytes": 94393
+    },
+    {
+      "path": "research/STATUS.md",
+      "kind": "research_note",
       "blob_sha": "d47df11ffc4128768e2c3b7f57a9d2d7b721a257",
       "size_bytes": 100453
     },
@@ -1443,8 +1444,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "c0547147f942bcae66482f7e5b26f3e51fdce3d3",
-      "size_bytes": 12496,
+      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
+      "size_bytes": 11939,
       "kind": "research_note",
       "description": "M-83 weighted valuation-leader star theorem and local endpoint reconstruction."
     },
