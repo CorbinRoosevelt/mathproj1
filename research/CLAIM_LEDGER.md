@@ -533,3 +533,18 @@ If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict its unique atom to 
 ## M-104 — independence audit of the cross-program connections
 
 The \(K_3\) pairwise-product matrix in M-20/M-94/M-99/M-100 is one repeated operator, not four independent tests. M-101 is an exact coordinate identification, and M-91's fifth Kummer block adds no rank. However, physical atom support, sparse genus-five Kummer support, E1/Gaussian local conditions, Euclid-factor placement, and weighted-sum prime support constrain different quantities. Their intersections yield genuine conditional pruning in M-102/M-103, but no global contradiction. The next target is valuation/sign-level compatibility in the three B-star 5-atoms \(v,e,q_B\). See [M-104](../INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md).
+
+
+## M-105 — E1 cross-gcds equal the physical K4 body-diagonal atoms
+
+For any \(z^2=x^2+y^2\), \(\gcd(x,y)=\gcd(x,z)\). Applying this to
+\[
+D^2=A^2+G^2=B^2+F^2=C^2+E^2
+\]
+gives
+\[
+\gcd(A,G)=\gcd(A,D),\quad
+\gcd(B,F)=\gcd(B,D),\quad
+\gcd(C,E)=\gcd(C,D).
+\]
+Thus the E1 \(q_A,q_B,q_C\) and physical K4 \(q_A,q_B,q_C\) are exactly the same integers. This validates the shared atom labels in M-97–M-103. See [M-105](../E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
