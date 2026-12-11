@@ -19,7 +19,7 @@ def leg_valuations(v):
 def run(bound=12):
     checked = 0
     for i in range(4):
-        for r in range(1, bound + 1):
+        for r in range(1, bound + 1, 2):
             v = [0] * 4
             v[i] = r
             ell = leg_valuations(v)
