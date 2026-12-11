@@ -90,7 +90,16 @@ Finally put \(Q=q_Aq_Bq_C\), \(T=D/Q\), and \(\Delta_X=\gcd(q_X,T)\). M-141 give
 \boxed{\gcd(Q,r_+r_-)=q_A\Delta_B\Delta_C.}
 \tag{4}
 \]
-Thus M-147 supplies the previously missing \(q_A\)-part of the common E1-root content; M-141 supplies the \(q_B,q_C\)-parts.
+More precisely, put \(d_{X,+}=\gcd(q_X,r_+)\) and \(d_{X,-}=\gcd(q_X,r_-)\) for \(X=B,C\), as in M-141. Then the full physical diagonal-atom content on each root is
+\[
+\boxed{
+\begin{aligned}
+\gcd(Q,r_+)&=q_A^{+-}q_A^{-+}d_{B,+}d_{C,+},\\
+\gcd(Q,r_-)&=q_A^{++}d_{B,-}d_{C,-}.
+\end{aligned}}
+\tag{5}
+\]
+Thus M-147 supplies the previously missing \(q_A\)-part of the common E1-root content; M-141 supplies the \(q_B,q_C\)-parts. Equation (5) is the complete root-by-root allocation of all three physical diagonal atoms.
 
 Thus the exact \(q_A\)-content on \(d_{++}\) is simultaneously the one-coordinate \(z\)-content \(h_{1,z}\), the squareclass residue of the \(d_{++}\)-part of \(z\), and a divisor of the \(L\)-side E1 square root \(r_-\). The remaining \(q_A\)-content, on \(d_{+-}d_{-+}\), is carried by the \(R\)-side E1 root \(r_+\).
 
