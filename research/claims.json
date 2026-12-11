@@ -2315,10 +2315,10 @@
     },
     {
       "id": "M-123",
-      "statement": "For every hypothetical primitive perfect cuboid, with Q=q_Aq_Bq_C, T=D/Q, primitive face hypotenuses F_A=G/e,F_B=F/u,F_C=E/v and primitive body hypotenuses H_X=D/q_X, the 3x3 matrix (gcd(F_X,H_Y)) is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]]. Its nine-entry product is Q^2 gcd(Q,T). Primewise, only the row corresponding to a diagonal-atom support XD is nonunit; its off-diagonal valuation identifies min(v_p(X),v_p(D)), while the diagonal entry detects the overlap with the residual exponent v_p(D)-v_p(X). Singleton-D support gives a unit matrix.",
+      "statement": "For every hypothetical primitive perfect cuboid, with Q=q_Aq_Bq_C, T=D/Q, primitive face hypotenuses F_A=G/e,F_B=F/u,F_C=E/v and primitive body hypotenuses H_X=D/q_X, the 3x3 matrix (gcd(F_X,H_Y)) is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]]. Its nine-entry product is Q^2 gcd(Q,T). Primewise, only the row corresponding to a diagonal-atom support XD is nonunit; its off-diagonal valuation identifies min(v_p(X),v_p(D)), while the diagonal entry detects the overlap with the residual exponent v_p(D)-v_p(X). Singleton-D support gives a unit matrix. Moreover gcd(F_AF_BF_C,H_AH_BH_C)=Q, so the aggregate face and body hypotenuse products divided by Q are coprime.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; no master-tuple or E1 assumption needed.",
-      "evidence": "Exact valuation proof from gcd(D,F_X)=q_X, pairwise coprimality of q_A,q_B,q_C, and T=D/(q_Aq_Bq_C).",
+      "evidence": "Exact valuation proof from gcd(D,F_X)=q_X, pairwise coprimality of q_A,q_B,q_C, and T=D/(q_Aq_Bq_C). The aggregate product gcd follows primewise: for p|q_X, the face-product exponent is c=v_p(q_X) and the body-product exponent is 3d-c≥c; all other primes cannot occur in both products.",
       "depends_on": [
         "M-105",
         "M-117",
