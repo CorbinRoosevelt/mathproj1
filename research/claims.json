@@ -2443,6 +2443,171 @@
           "No E1 conclusion follows."
         ]
       }
+    },
+    {
+      "id": "M-127",
+      "statement": "For every hypothetical primitive perfect cuboid with integral body diagonal, the two M-126 cross-network residual cores have Smith form diag(1,δ,Φ/δ), where δ is the gcd of the three pairwise residual-coordinate differences. Each residual triple is pairwise coprime and 1 mod 4, so δ is divisible by 4 and δ² divides Φ. The normalized determinant factor is 0, at least 32 if exactly one coordinate is 1, and at least 944 if none is 1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; abstract sharpness examples need not be cuboid realizations.",
+      "evidence": "Hand calculation of the Smith form and determinant cubic, followed by exact divisibility and monotonicity bounds for pairwise-coprime odd residual triples.",
+      "depends_on": [
+        "M-116",
+        "M-123",
+        "M-124",
+        "M-126"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not force either cross-network matrix to be nonsingular.",
+        "Abstract triples attaining the lower bounds are not asserted to arise from cuboids.",
+        "No E1 or nonexistence conclusion follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_cuboid_specific_smith_form_synthesis",
+        "prior_art": "General Smith normal forms and gcd-matrix methods are prior art; the claim is the exact specialization to the two nine-triangle residual cores.",
+        "connection": "Combines the M-123/M-124 cross-network matrices with primitive-hypotenuse residue restrictions.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted literature search only.",
+          "No cuboid realization of the abstract sharpness examples is claimed."
+        ]
+      }
+    },
+    {
+      "id": "M-128",
+      "statement": "For a hypothetical primitive perfect cuboid, let J=gcd(q_Bq_C,δ_FB,δ_MF), the common divisor of the E1 common content and the two cross-network Smith middle invariants. Then J divides Δ_BΔ_C and T, is coprime to the matching-core scale R, and J² divides both normalized determinant cubics; equivalently J³ divides det C_FB and J² divides det C_MF. Every p|J lies on a D-leading q_B- or q_C-atom with v_p(D)≥2v_p(X), and in the E1-square case the normalized E1 factors have valuation parity prescribed by v_p(q_Bq_C).",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; the E1 parity clause additionally assumes the E1 square condition.",
+      "evidence": "Hand proof from the M-126 determinant factorizations, M-127 Smith invariants, physical q-atom valuation support, and exact E1 gcd identities.",
+      "depends_on": [
+        "M-116",
+        "M-117",
+        "M-122",
+        "M-123",
+        "M-124",
+        "M-126",
+        "M-127"
+      ],
+      "source_files": [
+        "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not force J>1 or either matrix to be nonsingular.",
+        "The valuation threshold is compatible with the unrestricted physical support outside the all-odd T-branch.",
+        "No E1 proof or cuboid nonexistence follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_E1_smith_cross_network_interface",
+        "prior_art": "Peschmann supplies the master-tuple E1 Gaussian framework; general Smith/gcd matrix theory is prior art. The exact common divisor J and its localization are a cuboid-specific synthesis.",
+        "connection": "Links E1 common content q_Bq_C to both cross-network Smith middle invariants and determinant cubics.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted primary-source review only.",
+          "No absolute priority claim."
+        ]
+      }
+    },
+    {
+      "id": "M-129",
+      "statement": "If the M-128 resonance divisor J is greater than 1, then all six residual coordinates are 1 mod 4J. Pairwise coprimality gives sharp abstract determinant-cubic lower bounds 32J² when exactly one coordinate is 1 and 768J³+176J² when none is 1; the determinant is zero in the singular case.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid with M-128 resonance J>1; sharpness is among abstract pairwise-coprime triples in the progression.",
+      "evidence": "Hand proof using M-128 divisibility, the M-127 residual-coordinate restrictions, and exact minimization of the determinant cubic.",
+      "depends_on": [
+        "M-126",
+        "M-127",
+        "M-128"
+      ],
+      "source_files": [
+        "RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Does not force J>1 or nonsingularity.",
+        "Abstract extremal triples are not asserted cuboid-realizable.",
+        "No branch elimination follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_resonance_amplified_determinant_gap",
+        "prior_art": "General determinant and Smith-form inequalities are known; the progression 1 mod 4J and the exact coprime cubic minima are the claimed specialization.",
+        "connection": "Amplifies M-127 determinant gaps using the common E1/Smith resonance divisor M-128.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted literature search only.",
+          "No absolute priority claim."
+        ]
+      }
+    },
+    {
+      "id": "M-130",
+      "statement": "Assuming both M-126 cross-network gcd matrices are nonsingular, the product of their normalized determinant cubics is at least c_J J⁴, where c_J=6144,18432,46080 according as J is 0,1,2 mod 3. Restoring scales gives det(C_FB)det(C_MF)≥c_J Δ R² J⁴≥c_J R² J⁵.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid with both cross-network matrices nonsingular.",
+      "evidence": "Hand proof combining the M-126 determinant factorizations, M-127/M-128/M-129 progression bounds, six-coordinate pairwise coprimality, and absence of primes 3 mod 4 from primitive hypotenuses.",
+      "depends_on": [
+        "M-116",
+        "M-123",
+        "M-124",
+        "M-126",
+        "M-127",
+        "M-128",
+        "M-129"
+      ],
+      "source_files": [
+        "DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Nonsingularity is assumed, not proved.",
+        "No E1 proof or cuboid nonexistence follows."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_joint_cuboid_cross_core_determinant_energy",
+        "prior_art": "General gcd-matrix determinant and coprime-integer inequalities are prior art; the result is a cuboid-specific coupled bound for two different cross-network cores.",
+        "connection": "Combines the two determinant cubics and the joint prime support of all six residual coordinates.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted source review only.",
+          "No absolute priority claim."
+        ]
+      }
+    },
+    {
+      "id": "M-131",
+      "statement": "In the all-odd rank-two Kummer-T branch of a hypothetical primitive perfect cuboid, gcd(q_Bq_C,T)=1. Hence Δ_B=Δ_C=1, λ_B=q_B, λ_C=q_C, gcd(q_Bq_C,δ_FB)=1, and the M-128 resonance divisor J is 1. The face/body gcd matrix is singular exactly when at least two of λ_A,q_B,q_C equal 1; in particular it is nonsingular if q_B,q_C>1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid in the all-odd rank-two Kummer-T branch; no E1 square assumption.",
+      "evidence": "Hand proof: every p|q_Bq_C divides N; the M-25 unique-nonunit Kummer-T theorem and M-82 qB/qC endpoint equality force v_p(D)=v_p(q_X), so p∤T. The definitions of λ_X and δ_FB then give the Smith anti-resonance.",
+      "depends_on": [
+        "M-25",
+        "M-82",
+        "M-123",
+        "M-126",
+        "M-128"
+      ],
+      "source_files": [
+        "ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Restricted to the all-odd rank-two Kummer-T branch.",
+        "Does not eliminate that branch or address rank-three/two-odd branches.",
+        "Does not prove E1 or perfect-cuboid nonexistence."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_all_odd_T_branch_Smith_anti_resonance",
+        "prior_art": "Peschmann's master-tuple/E1 framework and Cipollini's genus-five Kummer reductions are prior art. The exact q_Bq_C/T separation and its implication for the face/body Smith invariant were not located in the inspected primary sources.",
+        "connection": "Composes the M-25 Kummer valuation allocation and M-82 qB/qC endpoint equality with the M-123/M-126 nine-triangle Smith lattice.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted primary-source review only; no systematic MathSciNet/zbMATH or multilingual priority search.",
+          "Branch-specific only; no global cuboid conclusion."
+        ]
+      }
     }
   ],
   "consolidation": {
