@@ -533,6 +533,12 @@ M-88 is registered as a component crosslink inside the existing genus-five/Kumme
 
 
 
+
+
+## Literature audit of the global star-divisor constraint (2026-12-10)
+`LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md` records a targeted prior-art comparison. Roberts (2010) was read in full: modulo-7/19 edge divisibility and 1 mod 4 space-diagonal prime support, using the three shared-hypotenuse triangles. Plick (2017) was read in full: modulo-125 argument giving a 5^4 product budget across the seven standard segment lengths. Neither states the repository's unique p-adic leader-vertex partition or the six normalized matching-leg identities. van Luijk's already-reviewed thesis is geometric and no exact match was identified in the reviewed notes. Paulsen–West was abstract-only in this search. Status: no exact match located in this bounded review; novelty is not certified. See the source registry records SRC-ROBERTS and SRC-PLICK and the detailed audit.
+
+
 ## Global star-divisor constraint (2026-12-10)
 
 `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` packages the branch-independent M-83 weighted K4 star theorem into four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D` of `N_odd`. For every physical edge `XY`, the normalized matching-triangle leg satisfies `gcd(N_odd, L_XY) = N_X N_Y`; two incident legs recover the factor at their common vertex, while disjoint legs have no common `N_odd`-prime. This is a global necessary condition, not a new M-family or a nonexistence proof. Its finite regression is `global_star_divisor_audit.py`.
