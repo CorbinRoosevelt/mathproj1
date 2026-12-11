@@ -1463,8 +1463,8 @@
     },
     {
       "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "45c6ed7a8db4361d207a49027b914353283e3349",
-      "size_bytes": 7024,
+      "blob_sha": "4c1e86ec1a6763aee986610bd891349d6e8abb5d",
+      "size_bytes": 7626,
       "kind": "research_note",
       "description": "M-114 exact four-star product valuation profile and inverse decoder for every odd prime of N_odd."
     },
