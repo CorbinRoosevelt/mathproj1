@@ -315,3 +315,7 @@ M-91 also maps M-28's six one-hot local sum-edge states through the fifth factor
 
 
 - [Cross-branch refresh and integrity audit](BRANCH_REFRESH_AUDIT_2026-12-10.md) — records all five branch scopes, index/manifest caveats, and the non-forced boundary between cuboid and cyclotomic research.
+
+
+- [Odd six-leg product parity constraint](ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md) — M-92: for every odd p|N, the total p-adic valuation across the six normalized legs of the three matching triangles is odd, so their product has gcd exactly N_odd with N_odd. This is a global weighted corollary of M-83, not a nonexistence result.
+- [M-92 bounded audit](odd_six_leg_product_parity_audit.py) — checks all singleton and two-vertex valuation supports up to the stated bound.
