@@ -106,3 +106,8 @@ The exact GF(2) matrices for \(T=HO\) and \(\Phi=H\Pi\) were independently execu
 ## M-95 Gaussian twist / atom audit (2026-12-10)
 
 The committed \`legacy_gaussian_twist_atom_crosswalk_audit.py\` routine was independently reproduced in the analysis session. With Euclid parameters \(m,n\le12\), it checked 1,702 compatible pairs of primitive Pythagorean triangles sharing the same \(G\), with \(\gcd(q_A,e)=1\): 851 cases in each parity orientation. The exact Gaussian-square identity passed in every case. This is a bounded consistency audit of the two-triangle algebra, not a search for perfect cuboids and not the proof of M-95; the universal proof is the hand derivation in the linked note.
+
+
+## M-97 symbolic identity audit (2026-12-10)
+
+The committed \`legacy_gaussian_full_twist_opposite_edge_audit.py\` routine was independently executed in the analysis session with SymPy. The two Gaussian norm identities and the two weighted numerator factorizations pass modulo \(D^2=A^2+B^2+C^2\), as do the \(s^2\pm1\) numerator reductions. This verifies the polynomial algebra only; the prime-by-prime gcd valuation argument and Gaussian square orientation are the hand proof in M-97.
