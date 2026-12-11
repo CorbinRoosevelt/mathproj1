@@ -101,3 +101,8 @@ The incidence argument in §2 is elementary and fully written out. The companion
 - \`CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md\` — primitive six-atom support and pairwise coprimality.
 - \`LITERATURE_SWEEP_2026-12-09.md\` — M-80 source provenance and scope.
 - \`four_odd_prime_global_bound_audit.py\` — finite audit of the incidence-counting lemma.
+
+
+## Equality case closed by Korec (M-95)
+
+The incidence count alone is sharp at four, but the four-prime equality case is not compatible with the diagonal theorem: M-94 forces D to be a prime power, and Korec 1992, Theorem 5.1 excludes prime-power body diagonals. Thus the combined conditional result is omega(N_odd)>=5; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md. The four-prime sharpness witness remains only a sharpness witness for the incidence-counting step, not a cuboid-realizable configuration.
