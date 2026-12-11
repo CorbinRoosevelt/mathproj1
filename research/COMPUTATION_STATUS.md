@@ -1,8 +1,4 @@
-## M-149 local valuation regression
-
-The script `m149_product_only_area_energy_audit.py` was run in-session for the ordered M-146 branch's local valuation profiles and passed 353,920 ordinary-edge and 176,960 diagonal local-profile cases through endpoint valuation bound 80 (530,880 cases total). It checks the nine-area valuation vectors against the closed energy formula for every content exponent from 0 through the smaller endpoint valuation. This is an exact transcription regression only; it does not prove the imported support theorems, verify cuboid realizability, or constitute an independent proof.
-
-# Computation and formalization status
+undefinedundefined# Computation and formalization status
 
 This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
 
