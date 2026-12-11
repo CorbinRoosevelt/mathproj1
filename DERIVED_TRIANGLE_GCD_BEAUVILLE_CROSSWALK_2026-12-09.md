@@ -177,3 +177,13 @@ Combining \(K_A=XY,\ K_B=YZ,\ K_C=XZ\) with M-97's \((c_1,c_2,c_3)=(2^\epsilon Z
 [K_C]=2^\epsilon c_1c_3.
 \]
 This expresses the physical derived-triangle squareclasses directly in the old \(Q(i)\)-twist coordinates, without identifying the underlying covering curves. See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
+
+
+## Legacy twist normal form (M-100)
+
+The M-97 Gaussian twist dictionary simplifies the three quarter-character products to
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),
+\qquad [W_AW_BW_C]=[2].
+\]
+The orientation-dependent square/twice-square rules cancel the \(2^\epsilon\) in \(K_B,K_C\), leaving a fixed middle factor 2. See [LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
