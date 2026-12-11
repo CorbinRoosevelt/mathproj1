@@ -1682,10 +1682,10 @@
     },
     {
       "id": "M-99",
-      "statement": "M-94's physical derived-triangle map T=HO and genus-five fifth-factor Kummer map Phi=H Pi share the same K3 matching-character interface xi=(X,Y,Z). M-97 identifies the legacy Gaussian twist vector by xi=(c3,c2,2^epsilon c1), so the legacy twist triple is a third coordinate chart on that interface, with a correction only at p=2.",
+      "statement": "M-94's physical derived-triangle map T=HO and genus-five fifth-factor Kummer map Phi=H Pi share the same K3 matching-character interface xi=(X,Y,Z). The matrix H is exactly M-20's additive pairwise-product matrix (X,Y,Z)->(XY,YZ,XZ), with diagonal kernel. M-97 identifies the legacy Gaussian twist vector by xi=(c3,c2,2^epsilon c1), so the legacy twist triple is a third coordinate chart on that interface, with a correction only at p=2.",
       "status": "hand_proof_in_scope",
       "scope": "Exact composition of squareclass coordinate dictionaries and linear maps; does not identify arithmetic inputs, curves, Jacobians, or Selmer groups.",
-      "evidence": "M-94 exact GF(2) matrix factorization and M-97 exact Gaussian twist-to-matching dictionary; the permutation matrix and p=2 offset are immediate.",
+      "evidence": "M-94 exact GF(2) matrix factorization; M-20 pairwise-product quotient has the identical matrix and diagonal kernel; M-97 exact Gaussian twist-to-matching dictionary; the permutation matrix and p=2 offset are immediate.",
       "depends_on": [
         "M-20",
         "M-94",
