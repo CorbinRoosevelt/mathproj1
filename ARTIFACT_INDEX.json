@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
+  "snapshot_commit": "9cdab5a61293ca3fcb9a3c4ccf50b6802c3af296",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 239,
   "artifacts": [
@@ -807,23 +807,23 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "kind": "research_note",
-      "description": "Expanded research-tool literature atlas and implementation-level crosswalk.",
-      "blob_sha": "c9eeb07967bafec7f22362493fe05365d6b8e064",
-      "size_bytes": 25769
+      "description": "Expanded research-tool literature atlas with second-pass X(4), class-group, Picard ball-quotient, and Sato-source crosswalk.",
+      "blob_sha": "d746928d5e80245fc99b7b053629df2cbf8b8994",
+      "size_bytes": 27251
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
-      "blob_sha": "664dcdc302a66b5d34ebc670baad9fcafed20ca1",
-      "size_bytes": 21841,
+      "blob_sha": "20e47cd536db09648e622c209e1633477a9a902a",
+      "size_bytes": 24549,
       "kind": "research_note",
-      "description": "Sweeping literature crosswalk of repository research tools and reuse priorities, including Gaussian common-hypotenuse search, Gaussian triple groups, master tuples/E1, F2 atom decoders, Kummer descent, Mordell-Weil sieves, Chabauty, p-adic heights, cuboid surfaces, polynomial methods and finite search."
+      "description": "Sweeping literature crosswalk extended with direct prior-art matches and reuse boundaries for additional current-main tool families."
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "10d00eea6c961594d6884d3dc906f7b5035c4dbf",
-      "size_bytes": 15435,
-      "description": "Implementation-level literature crosswalk for Gaussian Pythagorean groups, two-cover genus-five descent, Mordell-Weil sieve, p-adic height coefficient bounds, Lean certificates, and repository scripts."
+      "blob_sha": "112152feff436c78921c1f2fcbb235a4218c1c49",
+      "size_bytes": 26439,
+      "description": "Implementation-level literature supplement extended with X(4), PARI class-group certification, Picard modular uniformization, Sato tagged code, and genus-two/rank-three tool audits."
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
@@ -840,16 +840,16 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "f695905090a7e64c6a9d039c06db3b74c965a851",
-      "size_bytes": 71790,
-      "description": "Canonical catalog updated to include research-tool literature supplement."
+      "blob_sha": "27b07de7ee57b691d09a0d2d0ad350a6084b4af8",
+      "size_bytes": 72422,
+      "description": "Canonical catalog updated to include the second-pass research-tool literature comparisons."
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "1369a627f602d3a06582d677cb7cc189b3225e40",
-      "size_bytes": 110810,
-      "description": "Research status updated with sweeping tool literature findings."
+      "blob_sha": "6e6d7dcc6289baa9927cb1678ee0bc50a46e1e90",
+      "size_bytes": 111777,
+      "description": "Research status updated with second-pass literature findings and implementation caveats."
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
