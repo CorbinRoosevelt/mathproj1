@@ -26,7 +26,7 @@ The early derived-triangle and modular-character results appear to encode the sa
 
 The answer is **yes**. The exact result is a short composition of the six-atom normalizer identities, the pairwise-distinct Beauville character theorem, and the branch-free M-100 quarter-character dictionary.
 
-## 2. Identify the three external Beauville classes with the M-76 normalizers
+## 2. Identify the pairwise Beauville differences with the M-76 normalizers
 
 Use the external cuboid notation \((a,b,c,d,e,f,g)=(A,B,C,E,F,G,D)\). Its three odd squarefree gcd-product classes are represented by
 \[
