@@ -130,3 +130,12 @@ Summing the three positive weighted-star leg valuations gives an odd integer at 
 \n\n## M-112 product-level exponent consequence
 
 Summing the weighted star valuations over the six normalized legs gives exact total exponent \(3r\) for singleton support and \(3r-s\ge5\) for a two-vertex atom support. Thus the global product \(\mathcal P\) is divisible by \(N_1^3N_2^5\), where \(N_1,N_2\) separate singleton and atom-supported primes of \(N_{\rm odd}\). This is a product-level refinement of the endpoint gcd identities, not a new local star classification. Full proof: [CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md](CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md).
+
+
+## M-113 five-prime concentration crosslink
+
+Combining the conditional M-110 bound \(\omega(N_{\rm odd})\ge5\) with the four pairwise-coprime leader factors \(N_A,N_B,N_C,N_D\), at least one vertex factor has at least two distinct primes. For that vertex \(X\), every pair of incident normalized legs recovers the exact common core:
+\[
+\gcd(N_{\rm odd},L_{XY},L_{XZ})=N_X,\qquad \omega(N_X)\ge2.
+\]
+The same \(N_X\) is coprime to each of the three legs on the complementary triangle. See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md). This is a conditional pigeonhole synthesis, not an additional local star theorem.
