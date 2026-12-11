@@ -84,3 +84,8 @@ This is a sharper crosswalk of existing support information. It does not determi
 - M-102 — modular \(X(8)\) exceptional-prime channels.
 - [E1 5-adic signature](E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md).
 - [M-103 source note](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
+
+
+## 6. Atom identity assurance (M-105)
+
+The E1 factors \(q_A,q_B,q_C\) are exactly the physical K4 atoms \(\gcd(A,D),\gcd(B,D),\gcd(C,D)\). Thus the 5-adic B-star restriction in §2 is applied to the same \(q_B\) occurring in \(h_B=gq_B\), not to a distinct cross-gcd. See [M-105](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
