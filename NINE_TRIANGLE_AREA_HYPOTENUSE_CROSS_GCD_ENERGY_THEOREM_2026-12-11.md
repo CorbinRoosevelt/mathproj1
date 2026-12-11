@@ -60,6 +60,12 @@ Z=\frac{EFG}{uveQ}.
 \]
 The established matching theorem gives \(Z\in\mathbb Z\), \(Q\mid D\), \(\gcd(D,Z)=1\), and \(R\mid Z\).
 
+The physical support dictionary also gives the useful equivalent form
+\[
+\Omega=\gcd\!\left(Q,\frac{ABC}{Q}\right):
+\]
+for a prime on q_X, the other two edges are p-units, so its contribution to this gcd is exactly \(\gcd(q_X,X/q_X)\).
+
 ## 2. Theorem (M-143)
 
 Form the product of all 81 cross-network gcds, retaining the nine positions in each network:
@@ -79,6 +85,12 @@ Moreover,
 \tag{2}
 \]
 This is unconditional within the stated hypothetical primitive-perfect-cuboid setting. It does not prove E1, eliminate a valuation stratum, or prove nonexistence.
+
+Taking squarefree kernels in (1) gives the compact corollary
+\[
+\operatorname{sf}(\mathscr C)=\operatorname{sf}(D\Omega Z),
+\]
+since the exponents of Delta and R in (1) are even and those of D, Omega, and Z are odd.
 
 ## 3. Primewise proof
 
