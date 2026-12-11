@@ -616,3 +616,8 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-105: E1 and physical K4 body-diagonal gcd atoms are exactly equal.** The Pythagorean identities imply \(\gcd(A,G)=\gcd(A,D)\), \(\gcd(B,F)=\gcd(B,D)\), and \(\gcd(C,E)=\gcd(C,D)\). Thus the E1 cross-gcds used in the Gaussian twist dictionary are literally the physical K4 atoms, not merely analogous labels. See \`E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md\`.
+
+
+## M-106 — global E1 prime allocation
+
+Added GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md. It composes the exact E1 gcd split, automatic q_B/q_C residual parity, and the branch-specific signed q_A Gaussian channel. The result says that q_B/q_C primes cannot be odd-exponent E1 blockers; remaining obstruction primes lie outside H=q_Bq_C. It is a necessary-condition synthesis, not an E1 proof. The all-odd rank-two T restriction on q_A signs is not extended to other branches.
