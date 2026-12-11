@@ -116,3 +116,8 @@ The modular twist classes \(d_i\) are therefore not merely analogous to the lega
 ## 7. Exceptional-prime support (M-102)
 
 M-102 translates the B-star and the 3/5 weighted-sum support into the modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(d_3\sim\{v,q_C\}\). For 5, the unique B-star atom selects one modular twist and hence exactly two quarter-character products; at 3, only the \(d_1/e\) and \(d_3/v\) channels can overlap. See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
+
+
+## 8. Exact E1/K4 atom identity (M-105)
+
+The \(q_A,q_B,q_C\) in the modular twist windows are exactly the physical K4 body-diagonal gcds: \(\gcd(A,G)=\gcd(A,D)\), \(\gcd(B,F)=\gcd(B,D)\), \(\gcd(C,E)=\gcd(C,D)\). Hence the matching windows used in M-101/M-102 are literally the same integer atoms as the E1 normalization factors. See [M-105](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
