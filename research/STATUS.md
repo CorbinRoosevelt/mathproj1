@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Sweeping research-tool literature crosswalk (2026-12-10)
+
+A broad tool-family literature sweep has been integrated. The general methods in the repository—Gaussian UFD/orientation, one-triangle Pythagorean group laws, 2-descent/Kummer covers, Mordell–Weil sieves, Chabauty, p-adic heights, F2 linear algebra, symmetry representations, polynomial root sieves, and certified computation—are established. Direct cuboid prior art includes Peschmann/Cipollini master-tuple and fiber methods, Stoll–Testa and Freitag–Salvati Manni global surface geometry, Sharipov/Asiryan polynomial reductions, and the Gaussian common-hypotenuse search compared in the new report. Candidate repository-specific work is in exact physical-atom dictionaries and six-triangle compatibility maps, not in the underlying generic methods. See [RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md), the [research-tool atlas](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md), and the [implementation supplement](../RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md). This is not an exhaustive priority search.
+
+
 ## Repository-wide research-tool literature atlas (2026-12-10)
 
 Completed a broad prior-art map of the repository's method families, beyond the global constraints. The master tuple/E1 and Gaussian gcd architecture, individual Pythagorean-triple prime orientations, elliptic/Kummer/descent methods, genus-three/genus-five curves, global cuboid (X(8))/K3 geometry, Sharipov polynomial reductions, finite-fiber sieves, and Lean formalization all have substantial external antecedents. The main candidate repository-specific work is in the exact six-physical-atom coordinate dictionaries, F2 visibility decoders, coupled six-triangle Gaussian gluing, and atom-to-torsion/Kummer/E1 cross-model maps. See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md). This is a bounded search and not a novelty certificate.
