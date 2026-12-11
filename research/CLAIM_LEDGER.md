@@ -1,3 +1,18 @@
+## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
+
+**Statement.** For the nine primitive face/body/matching triangle areas A_i and hypotenuses H_j of a hypothetical primitive positive perfect cuboid, define Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Then
+[
+prod_{i,j=1}^9gcd(A_i,H_j)=D^9Omega^9Delta^4Z^3R^4,
+qquad
+gcd(Omega,Delta)=gcd(OmegaDelta,ZR)=1.
+]
+
+**Evidence/status.** Complete hand proof by prime valuations. On singleton-D support the exponent is 9v_p(D). On diagonal support XD, with a=v_p(X), d=v_p(D), the exponent is 9d+9min(d,a-d) if a>d, and 9d+4min(a,d-a) if d>a. On Z-support, with alpha,beta,gamma the valuations of x_E,x_F,x_G and at least one zero, it is 3v_p(Z)+4v_p(R). The companion audit's local formulas were independently reproduced in-session: 1,600 unequal diagonal pairs, 1,260 matching-support triples, and 40 singleton-D profiles passed. This is a bounded algebraic regression, not a cuboid search or formal proof.
+
+**Literature assessment.** Targeted inspection of Dragan (2014), Plick (2017), and AMRAL FTR–AREA R01 / PC–GSC did not locate this exact 81-term area–hypotenuse gcd product. Candidate-new synthesis relative to the inspected corpus; no absolute priority claim and broader MathSciNet/zbMATH, dissertation, and multilingual searches remain outstanding.
+
+**Limits.** This is a structural necessary identity. It does not prove E1, eliminate a cuboid stratum, or prove nonexistence. The universal E1 obstruction remains the sole primary research target. Full proof: [M-143](../NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md).
+
 ## M-142 — nine-triangle area content and reduced-product theorem
 
 **Statement.** For a hypothetical primitive positive perfect cuboid, let \(\mathcal A_1,\ldots,\mathcal A_9\) be the areas of the three primitive face, three primitive body-diagonal, and three primitive matching-derived triangles. Define
