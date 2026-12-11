@@ -85,7 +85,13 @@ More finely,
 }
 \tag{4}
 \]
-Thus the E1-exclusive \(q_A\) channel is exactly the body-diagonal common content of the \(BC\)-face primitive hypotenuse, while the E1-common \(q_Bq_C\) channel is exactly the combined body-diagonal common content of the other two face primitive hypotenuses.
+Thus the E1-exclusive \(q_A\) channel is exactly the body-diagonal common content of the \(BC\)-face primitive hypotenuse, while the E1-common \(q_Bq_C\) channel is exactly the combined body-diagonal common content of the other two face primitive hypotenuses. In particular, their product is the full diagonal-atom product:
+\[
+\boxed{\Gamma_A\Gamma_{BC}=Q
+=\gcd(D,F_A)\gcd(D,F_B)\gcd(D,F_C).}
+\tag{3C}
+\]
+For every odd prime \(p\mid D\), the prime divides \(\Gamma_A\Gamma_{BC}\) if and only if its physical support is a diagonal atom \(XD\); singleton-\(D\) primes are exactly the body-diagonal primes invisible to both E1 gcd channels.
 
 ### Primewise face/body valuation refinement
 
@@ -140,7 +146,7 @@ Because \(q_B,q_C\) are coprime, these imply
 \[
 \gcd(D,F_BF_C)=q_Bq_C.
 \]
-This proves (3A), (3BC), and (4).
+This proves (3A), (3BC), and (4), and multiplying the two E1 channel identities gives (3C). For the final support statement, use the physical six-atom support classification: a prime of D either lies on one diagonal atom, in which case it divides Q, or has singleton-D support, in which case it divides none of q_A,q_B,q_C. Since \(\Gamma_A\Gamma_{BC}=Q\), this is exactly the claimed E1 visibility dichotomy.
 
 For the primewise refinement, the physical support theorem says an odd prime on \(q_X\) is supported on the diagonal atom \(XD\), with endpoint valuations unequal. For \(X=A\), the identity
 \[
