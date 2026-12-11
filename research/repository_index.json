@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0ef3e95e174dbafed6be78ce6aca1cd544e07f80",
+  "snapshot_commit": "1d92d2f5b34234bdf50cbb78ec0276f7d7d3b61d",
   "count": 486,
   "entries": [
     {
@@ -2915,8 +2915,8 @@
     },
     {
       "path": "DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md",
-      "blob_sha": "7e991da1918b456678fae86688a0cc4e0f74d392",
-      "size_bytes": 9223,
+      "blob_sha": "cacf938f5e2f778a6ab10d6049f9698b4d57294e",
+      "size_bytes": 9628,
       "category": "research_note"
     }
   ],
