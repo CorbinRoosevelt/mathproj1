@@ -685,11 +685,11 @@ Since (gcd(W_1W_2,V_1V_2)=q_Bq_C) and (V_1V_2=4abmn),
 This makes the E1 common-content atoms the exact, full prime-power intersection between the space-diagonal norm root and the four Euclid parameters. Combined with M-39/M-40's (gcd(S,U_1U_2)=gq_A), it gives the E1 root's two complementary gcd channels. It is a necessary condition and a useful prime-allocation filter; it does not contradict E1. Full proof and literature comparison: `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
 
 
-## M-117: matching-hypotenuse square product
+## M-116: matching-hypotenuse square product
 
 Compose the three exact matching-triangle normalizers with the six pairwise-coprime physical gcd atoms. The incidences give the positive integers \(x_E=E/(vq_C)\), \(x_F=F/(uq_B)\), \(x_G=G/(eq_A)\), and the three primitive matching hypotenuses factor as \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\). Hence their product is \((x_Ex_Fx_G)^2\). This is an exact pairwise-factorization law and primewise even-total-valuation constraint, with no outgoing contradiction edge yet. It connects the physical six-atom layer to the matching-triangle layer and includes the E1 common content \(H=q_Bq_C\) in \(K_A\). It has no outgoing contradiction edge yet. Full proof: THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
 
 
-## M-117 × M-83: coprime hypotenuse square root
+## M-116 × M-83: coprime hypotenuse square root
 
 Let \(Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}\) be the integer square root from M-117 and \(N=\operatorname{sf}(ABCD/2)\). M-83 puts every odd \(p\mid N\) on one normalized leg in each matching triangle; primitive hypotenuses are coprime to their legs. Since \(h_A=x_Ex_F\), \(h_B=x_Ex_G\), \(h_C=x_Fx_G\), such a prime divides none of the three \(x\)-factors. All three factors are odd, so \(\gcd(N,Z)=1\). This is a new cross-program necessary condition, not a contradiction. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
