@@ -127,6 +127,20 @@ so the M-161 residual class is exactly
 \]
 Thus the six-atom class \([P]\) cancels completely in the target after the edge gcd decomposition. In particular, M-160's theorem that \(P\) has nontrivial odd squarefree part does **not** decide M-161's forced-squareclass question. The remaining question is whether the full perfect-cuboid equations force \(abcZ\) to be a square, force another fixed squareclass, or permit variation. The inspected theorem network supplies no such determination: M-15's related \(ABC\cdot Z\) integrality/square-factor statements are branch-conditional and do not prove a universal squareclass for \(abcZ\). No counterexample cuboid is known, so this is not evidence that the class varies.
 
+### 4.2 The residual class has a restricted prime support
+
+M-116 and M-139 give \(Z=EFG/P=x_Ex_Fx_G\), with \(\gcd(D,Z)=1\). Each \(x_E,x_F,x_G\) divides a primitive Pythagorean hypotenuse (for example, \(x_E\mid h_A=x_Ex_F\)); each prime dividing \(D\) divides at least one primitive body hypotenuse \(H_X=D/q_X\), since the three pairwise-coprime \(q_X\) cannot all contain the same prime. Every odd prime dividing a primitive Pythagorean hypotenuse is \(1\bmod4\). Therefore
+\[
+D,Z\text{ are odd, and every prime divisor of }DZ\text{ is }1\pmod4.
+\]
+Since \(N=\operatorname{sf}(ABCD/2)\), the identity \([ABCD]=[2N]\) and M-139's nine-hypotenuse product give the useful exact form
+\[
+\boxed{[\mathcal L_6/\prod\mathcal H_9]=[2NDZ].}
+\]
+It follows that the odd primes congruent to \(3\bmod4\) in the residual squareclass are **exactly** the primes congruent to \(3\bmod4\) occurring in \(N\). The 2-adic component is the class of \(2N\), since \(DZ\) is odd. Thus a necessary condition for the two products to have the same squareclass is that \(N\) be even and have no prime factor congruent to \(3\bmod4\); in addition, the \(1\bmod4\) valuations of \(DZ\) must match those of \(N\) modulo two. These are necessary conditions only, not a proof that the class is or is not fixed.
+
+The last condition is genuinely stronger than a simple parity observation: M-139 says \(DZ\) is the LCM of the nine primitive hypotenuses, while M-118/M-117 resolve its body-side content and M-124 its matching-side content. No theorem inspected so far identifies its full \(1\bmod4\) squarefree kernel with that of \(N\).
+
 ## 4. Interpretation and exact boundary
 
 The residual class is \([ABC\,P\,EFG]\). The face-diagonal factor is essential: it comes from the denominator \((EFG)^3\) in (2). It must not be dropped when passing to squareclasses.
