@@ -4,6 +4,8 @@
 **Claim:** M-145  
 **Status:** exact hand-proved theorem for every hypothetical primitive positive perfect cuboid with integral face and space diagonals. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. It does not prove E1 or cuboid nonexistence.
 
+**Dependency audit (M-153, 2026-12-11):** this theorem uses M-144's row/column identities. M-144's matching-square-root support case has an unresolved balanced ordinary-edge overlap issue, so M-145 inherits a proof-audit dependency until that case is repaired. This note does not refute the E1-root formulas in their other support cases. See M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md.
+
 ## 1. Setup
 
 Use the nine primitive face/body/matching triangle areas and hypotenuses, and the row and column energies
