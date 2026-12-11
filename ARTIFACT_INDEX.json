@@ -1577,7 +1577,7 @@
     {
       "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
       "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
-      "size_bytes": 8216,
+      "size_bytes": 8241,
       "kind": "research_note",
       "description": "M-168: incidence-level identification of the genus-five U,V,W S3 with the point-stabilizer S3 in the cuboid-surface S4; B-star and sum-K4 equivariance, with arithmetic non-identification caveat."
     }
