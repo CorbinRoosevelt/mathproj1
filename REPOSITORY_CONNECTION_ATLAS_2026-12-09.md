@@ -618,3 +618,15 @@ See [M-95](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md),
 M-95 gives the legacy Gaussian twist support window \(\{e,q_A\}\). M-92 says a 3- or 5-divisor of the fifth-factor weighted sums \(VE\pm UG\) must divide the physical edge \(B\), whose atom support is \(\{v,e,q_B\}\). The two windows intersect only in \(e=\gcd(B,C)\). For 5, M-75's unique-atom theorem gives the full six-atom possibility table; for 3, the q-atoms are units. This is a precise local-support alignment, not a theorem that 3 or 5 actually divides the weighted sums when it occurs in \(e\).
 
 See [M-96](LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md), [M-95](LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md), and [M-92](WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md).
+
+
+## 14. Main-branch update: the legacy Gaussian twist triple is the physical matching triple (M-97)
+
+The old package's three rational twist classes are not independent of the modern six-atom K4. With \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), the exact dictionary is
+\[
+(c_1,c_2,c_3)=(2^\epsilon Z,Y,X),\qquad
+\epsilon=1\iff v_2(B)<v_2(C).
+\]
+The \(c_1\) coordinate is M-95. The other two follow from the exact norm-square identities for \(E^2+AD-iBC\) and \(F^2+AD+iBC\), with prime-by-prime gcd support \([g_2]_{\rm odd}=[vq_C]\) and \([g_3]_{\rm odd}=[uq_B]\). This puts the legacy \(Q(i)\)-twist model and the physical opposite-edge quotient on a common squareclass input layer. It does not identify their covering curves or Selmer groups.
+
+See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), [its symbolic audit](legacy_gaussian_full_twist_opposite_edge_audit.py), and [M-94's common K3 incidence operator](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md).
