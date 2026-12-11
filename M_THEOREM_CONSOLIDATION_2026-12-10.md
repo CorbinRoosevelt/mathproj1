@@ -221,9 +221,9 @@ M-91 also composes the fifth-factor map with M-28's sparse local edge image: its
 
 - **M-83 — weighted K4 star reconstruction.** For odd \(p\mid N\), the three normalized legs at the valuation-leading physical vertex have profile \((r+s,|r-s|,|r-s|)\) on a two-vertex atom support, or \((r,r,r)\) on singleton support. The star identifies the supporting atom and recovers both endpoint valuations. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
 - **M-84 — physical S4 edge representation.** The four square-coordinate labels induce the natural six-edge permutation representation of \(S_4\); the first three M-22 star observations form an invariant quotient block. See S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
-- **M-85 — Euclid-factor parity.** The selected Kummer-T valuation sign determines the parity of the selected matching-triangle Euclid factor; on q_A it also controls the M-42 Gaussian \(G_+\) channel. See WEIGHTED_STAR_EUCLID_FACTOR_PARITY_2026-12-10.md.
+- **M-85 — Euclid-factor parity.** The selected Kummer-T valuation sign determines the parity of the selected matching-triangle Euclid factor; on q_A it also controls the M-42 Gaussian \(G_+\) channel. See CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md.
 - **M-86 — exact selected-leg allocation.** Each matching-derived primitive triangle has exactly one \(p\)-divisible leg; the weighted star and Kummer index/sign determine which Euclid factor carries \(p\). See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md.
-- **M-87 — q_A Gaussian orientation synchronization.** The two Gaussian orientation signs and the two unit half-angle residues have the same product; their common sign is determined up to simultaneous flip, completing the matching-triangle Euclid factors. See Q_A_GAUSSIAN_TORSION_ORIENTATION_SYNCHRONIZATION_2026-12-10.md.
+- **M-87 — q_A Gaussian orientation synchronization.** The two Gaussian orientation signs and the two unit half-angle residues have the same product; their common sign is determined up to simultaneous flip, completing the matching-triangle Euclid factors. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
 
 ## Component crosslinks M-92–M-95 (2026-12-10)
 
