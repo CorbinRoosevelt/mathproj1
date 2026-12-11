@@ -610,3 +610,6 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-103: the modular exceptional-prime channels sharpen the E1 signatures.** If 5 divides a fifth-factor weighted sum, the only E1 support patterns are \(000,010,111\): the \(010\) case is the \(q_B/d_2\) channel, while \(e/d_1\) and \(v/d_3\) give equal support \(000/111\). At 3, the three E1 normalizers always have equal valuation because the q-atoms are 3-units. This is a support refinement only. See \`LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md\`.
+
+
+**M-104: independence audit.** The repeated \(K_3\) matrices and legacy/\(X(8)\) twist dictionaries are coordinate redundancies; the fifth Kummer block adds no rank. Physical atoms, sparse Kummer support, E1/Gaussian conditions, Euclid-factor placement, and weighted-sum support are complementary constraints. M-102/M-103 give conditional pruning, not an obstruction. The next arithmetic target is to derive valuations and leading-unit signs of the fifth weighted sums separately on \(v,e,q_B\). See \`INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md\`.
