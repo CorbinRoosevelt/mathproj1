@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded audit for M-96; hand proof is in the companion note.
+"""Bounded audit for M-111; hand proof is in the companion note.
 
 Enumerates primitive Pythagorean triples with odd leg O and even leg T.
 Checks:
