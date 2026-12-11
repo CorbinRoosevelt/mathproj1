@@ -32,6 +32,18 @@ records x<-v, y<-u, z<-q_A. Exact F2 elimination gives rank([M;P])=5 and
 \]
 Thus product-only information detects two of the three old incidence-kernel directions, leaving exactly the even-edge common atom times the two even-edge E1 cross-gcds as the blind formal class. This is a linear-algebra statement only: it does not determine actual valuations, the half-angle index, or a signed Delta factor. See `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19.
 
+## 1.1 Five-prime star concentration (M-113)
+
+Conditional on M-110 (M-80 plus Korec 1992, Theorem 5.1), the four pairwise-coprime leader factors satisfy
+\[
+\omega(N_A)+\omega(N_B)+\omega(N_C)+\omega(N_D)=\omega(N_{\rm odd})\ge5.
+\]
+Hence at least one vertex factor (N_X) has at least two distinct prime divisors. The global star-divisor theorem then gives, for every pair of distinct neighbors (Y,Z) of (X),
+\[
+\gcd(N_{\rm odd},L_{XY},L_{XZ})=N_X,
+\]
+and (N_X) is coprime to each leg on the complementary triangle. This is a conditional concentration corollary, not an additional independent prime lower bound. Full statement and proof: `FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md`.
+
 ## 1. Direct master-tuple obstruction
 
 ```text
