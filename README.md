@@ -111,3 +111,6 @@ See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](RESEARCH_TOOL_LITERATURE_ATLA
 
 
 The implementation-level literature supplement has been reconciled against the full consolidated `main` code tree (154 source files, 148 registered sources). See Section 6 of [the supplement](RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md) for the complete tool-family inventory and reuse boundaries.
+
+
+- [E1 parameter-product gcd constraint](E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md) — for a hypothetical perfect cuboid, the E1 norm root (S) satisfies (gcd(S,abmn)=q_Bq_C), identifying the exact physical common content with the four Euclid parameters.
