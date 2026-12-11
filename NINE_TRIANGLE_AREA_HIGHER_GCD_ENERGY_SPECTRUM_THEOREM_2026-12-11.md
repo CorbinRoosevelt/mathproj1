@@ -194,7 +194,7 @@ All other primes have the zero vector and contribute 1 to every \(\mathfrak E_k\
 }
 \tag{8}
 \]
-where \(c(p)\) is exactly one of the local profiles (S), (D0), (O), (B), (XD), up to coordinate permutation, or is zero.
+where \(c(p)\) is exactly one of the local profiles (2-adic), (S), (D0), (O), (Z), (B), (XD), up to coordinate permutation, or is zero.
 
 This is an exact all-level spectrum. It is not merely an algorithmic restatement: the physical support theorem restricts all prime-local vectors to this short explicit list, and each vector is derived from the nine area formulas. The formula simultaneously includes:
 - unequal ordinary atoms, whose endpoint imbalance feeds M-142's \(\Gamma\);
