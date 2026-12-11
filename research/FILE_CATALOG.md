@@ -684,3 +684,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Exceptional-prime modular support
 - [M-102 modular \(X(8)\) support table](../LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md) — transports the 3/5 weighted-sum support results into modular twist and quarter-character coordinates.
+
+
+## E1 exceptional-prime signatures
+- [M-103 E1 normalization signatures](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md) — combines modular twist support and weighted-sum localization with the three E1 gcd normalization valuations.
