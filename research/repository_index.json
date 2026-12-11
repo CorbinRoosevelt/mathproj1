@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "04d35f370985a4c60398fa16ab0f0641b839c407",
-  "count": 465,
+  "snapshot_commit": "b95c8efb16e32f9fa91235c944cf6f6a4586922b",
+  "count": 467,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -511,6 +511,18 @@
       "path": "CROSSED_VISIBILITY_PRIME_SUPPORT_KUMMER_E1_2026-12-10.md",
       "blob_sha": "251f6e56e68c99f1c8118b7b7707b65f75ba85ae",
       "size_bytes": 18324,
+      "category": "research_note"
+    },
+    {
+      "path": "cubic_six_leg_divisibility_audit.py",
+      "blob_sha": "13d13eb1a11b1cd889d31b1eb904ce7934c4b4c9",
+      "size_bytes": 1931,
+      "category": "computational_script"
+    },
+    {
+      "path": "CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "45f2005698a10c1fd65c134f60b8e3b3a98cc4c6",
+      "size_bytes": 6737,
       "category": "research_note"
     },
     {
