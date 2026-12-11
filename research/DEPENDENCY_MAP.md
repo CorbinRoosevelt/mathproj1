@@ -1,3 +1,7 @@
+## M-160: M-100 quarter-character class to M-159 nine-network class
+
+M-100 proves [W_AW_BW_C]=[2]. M-159 proves [P Pi_A G_3]=[2]. Dividing gives [Pi_A G_3/(W_AW_BW_C)]=[P], exactly synchronizing the early legacy Gaussian/quarter-character coordinates with the later nine-area / nine-hypotenuse incidence network. The external yachi/lean-playground theorem `gcd_prod_ne_two_pow_mul_sq` proves P is not 2^k times a square, so the quotient has nontrivial odd squarefree part. The ratio is a hand-proved composition; the nontriviality theorem is external source-inspected. Full note: QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md.
+
 ## M-159: six-atom / area / three-fold hypotenuse square product
 
 M-83 provides the physical K4 star interpretation of the six pairwise-coprime atoms. M-139 defines Z=EFG/P, where P=uveQ. M-140 proves the three-fold hypotenuse gcd energy G_3=DZ R^8 Delta^2=DZ(R^4 Delta)^2. M-142 proves the product of all nine primitive triangle areas Pi_A=2DEFG W^2. Multiplying the last two identities and using PZ=EFG gives P Pi_A G_3=2(DEFG W R^4 Delta)^2. Thus the area and hypotenuse networks jointly recover the six-atom squareclass, with fixed residual 2. This is an exact synthesis, not an independent obstruction or cuboid exclusion. Full note: SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md.
