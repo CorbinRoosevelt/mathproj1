@@ -2275,7 +2275,7 @@
     },
     {
       "id": "M-122",
-      "statement": "Assume a hypothetical primitive perfect cuboid satisfies the master-square and E1-square conditions, so S=gD. Then the normalized exclusive E1 gcd channel is exactly gcd(S,U1U2)/g=q_A=gcd(D,G/e), while the common parameter-product channel is gcd(S,abmn)=q_Bq_C=gcd(D,(F/u)(E/v)); individually gcd(D,G/e)=q_A, gcd(D,F/u)=q_B, and gcd(D,E/v)=q_C. For every odd p|q_X, the corresponding normalized E1 channel and face primitive hypotenuse have valuation min(v_p(X),v_p(D)); the own body hypotenuse D/q_X has the complementary valuation max(v_p(D)-v_p(X),0).",
+      "statement": "Assume a hypothetical primitive perfect cuboid satisfies the master-square and E1-square conditions, so S=gD. Then the normalized exclusive E1 gcd channel is exactly gcd(S,U1U2)/g=q_A=gcd(D,G/e), while the common parameter-product channel is gcd(S,abmn)=q_Bq_C=gcd(D,(F/u)(E/v)); individually gcd(D,G/e)=q_A, gcd(D,F/u)=q_B, and gcd(D,E/v)=q_C. For every odd p|q_X, the corresponding normalized E1 channel and face primitive hypotenuse have valuation min(v_p(X),v_p(D)); the own body hypotenuse D/q_X has the complementary valuation max(v_p(D)-v_p(X),0). Their product is Q=q_Aq_Bq_C, so for every odd p|D the E1 gcd channels detect p exactly when its physical support is a diagonal atom XD; singleton-D primes are invisible to both.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal satisfying the standard master-square and E1-square conditions; local valuation refinement on all odd primes supported on q_A,q_B,q_C.",
       "evidence": "Hand proof: combine the exact E1 gcd identities gcd(S,U1U2)=gq_A and gcd(S,abmn)=q_Bq_C with the physical equalities q_A=gcd(D,G), q_B=gcd(D,F), q_C=gcd(D,E) and pairwise coprimality of u,v,e,q_A,q_B,q_C. The primewise refinement uses the strict valuation inequality on each diagonal atom and the corresponding body/face Pythagorean equation.",
@@ -2304,7 +2304,7 @@
       "literature_assessment": {
         "novelty": "candidate_novel_cross_network_identification_relative_to_inspected_corpus",
         "prior_art": "Peschmann's master-tuple E1 framework supplies the Gaussian gcd channels; M-105 supplies the exact physical gcd atoms; Korec treats the body-diagonal triangles and prime restrictions. No exact identity equating the normalized E1 gcd channels with gcd(D, primitive face hypotenuse) was located in the inspected sources.",
-        "connection": "The q_A-exclusive E1 channel, after division by g, is exactly gcd(D,G/e); the q_Bq_C common channel is exactly gcd(D,(F/u)(E/v)). Primewise, the face hypotenuse carries min(x,d) and the corresponding body hypotenuse carries d-min(x,d).",
+        "connection": "The q_A-exclusive E1 channel, after division by g, is exactly gcd(D,G/e); the q_Bq_C common channel is exactly gcd(D,(F/u)(E/v)). Primewise, the face hypotenuse carries min(x,d) and the corresponding body hypotenuse carries d-min(x,d). Their product Q is exactly the set of diagonal-atom primes of D, so singleton-D support is the E1-gcd-invisible body-diagonal stratum.",
         "confidence": "moderate",
         "caveats": [
           "Exact composition of established gcd identities; not an independent Diophantine obstruction.",
