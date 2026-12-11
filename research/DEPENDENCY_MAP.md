@@ -1,3 +1,7 @@
+## M-156: M-154 balanced-prime signs to the secondary Euclid pair
+
+M-39/M-40 give S²=T²+(U₁U₂)² and the exact common content h=gq_A, so (S/h,T/h,U₁U₂/h) is a primitive Pythagorean triple with Euclid parameters r′,s′. For the M-153 balanced prime, p∤gq_A and v_p(U₁U₂/h)=u. Therefore p divides exactly one of r′−s′ and r′+s′ to exact exponent u. M-154's exact signed valuations v_p(S−ηT)=2u identify the factor: η=+ selects r′−s′, η=− selects r′+s′; η is the product δε of the two local Gaussian signs. M-148 separately says the balanced one-coordinate prime outside g is invisible to both E1 roots. This records a distinct secondary-Euclid channel; it is not a balanced-prime exclusion or a repair of M-143/M-144. Full proof: BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md.
+
 ## M-155: parity closure of the area and area–hypotenuse energies
 
 M-149 gives the area-only squareclass and the exact identity gcd(h1,Gamma)=gcd(h1,x,g_v)gcd(h1,y,g_u). M-150 gives the 81-term triple-incidence squareclass. Cancelling their common h1,z and Omega_A factors yields [J/E_A]=[gcd(h1,Gamma)gcd(h1,z,Delta_A)]. M-151 independently gives the same class from the ordinary-edge hypotenuse-excess factors and the fifth-power D-leading overlap. M-152 adds that, conditional on E1, sf(J) is supported on h1,z and lies in r_-. The quotient is thus an exact ordinary-edge/diagonal parity character; its triviality is unresolved. Full note: AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md.
