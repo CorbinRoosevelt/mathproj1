@@ -14,6 +14,31 @@
   ],
   "claims": [
     {
+      "id": "M-170",
+      "statement": "M-168's S3-equivariance does not force synchronization of M-166's singleton-B exceptional sum parity eta_B=v_p(E+G) mod 2 with the other complementary-edge parities. Equivariance states kappa(g.P)=g.kappa(P), not that kappa(P) is S3-fixed; M-168 fixes the B-star incidence label, not a given arithmetic point or its local valuation vector. The geometric S4 action is not shown to preserve the positive integral chart/primitive normalization. Thus eta_B remains an extra local coordinate, and the proposed symmetry-based closure is a false positive.",
+      "status": "hand_proof_in_scope",
+      "scope": "Negative cross-theorem inference audit combining M-166 and M-168 with the geometric scope of Stoll–Testa's automorphism action. No new local restriction, global realization, E1 proof, or cuboid nonexistence result.",
+      "evidence": "For an equivariant map, kappa(g.P)=g.kappa(P) holds for all P and g, but equality kappa(P)=g.kappa(P) requires a fixed-point or invariant-point hypothesis not supplied by M-168. M-168 identifies the S3 action on incidence labels and Kummer coordinates, while M-166's eta_B is a local coordinate at a prime on one arithmetic state. The geometric action includes transformations involving i and is not proved to preserve the positive integral chart.",
+      "depends_on": [
+        "M-28",
+        "M-29",
+        "M-30",
+        "M-166",
+        "M-168"
+      ],
+      "source_files": [
+        "B_STAR_SYMMETRY_SINGLETON_CANCELLATION_FALSE_POSITIVE_2026-12-11.md",
+        "ATOM_TO_SUM_KUMMER_MAP_NO_GO_2026-12-11.md",
+        "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md"
+      ],
+      "gaps": [
+        "No same-point S3-fixed arithmetic subfamily is established.",
+        "The local eta_B=1 state is not shown globally realizable on a hypothetical perfect cuboid.",
+        "No arithmetic atom-to-sum map or global Kummer obstruction follows.",
+        "Literature search is targeted, not exhaustive."
+      ]
+    },
+    {
       "id": "M-169",
       "statement": "The exact threefold valuation law for the nine primitive hypotenuses is not the weighted valuation sum of the M-83 physical K4 star. M-83 has support weight three, but on a two-endpoint atom its weighted profile is (r+s, |r-s|, |r-s|), whose sum is strictly less than three times its maximum. M-139's separate law follows on the Z-side because each x-coordinate valuation occurs in one face and two matching hypotenuses, and on the D-side from the exact profile (x,d-x,d,d) or (d,d,d). The nine-area analogue fails on a D-leading diagonal atom with exact defect 2v_p(X), as in M-158. This identifies the common physical support input but distinguishes the three valuation mechanisms.",
       "status": "hand_proof_in_scope",
