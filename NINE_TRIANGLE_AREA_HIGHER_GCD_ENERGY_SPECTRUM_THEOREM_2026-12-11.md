@@ -60,6 +60,20 @@ and summing over all I counts exactly \(\binom{N_p(t)}k\) subsets at threshold t
 
 The six physical atoms are pairwise coprime. The physical-support theorem and the primitive face-triangle argument leave the following nonzero profiles. Coordinates are in the fixed area order above. Cyclic permutations of A,B,C give the other cases.
 
+### (2) The two-adic profile
+
+The prime 2 is a separate mandatory stratum: in a primitive cuboid, A,D are odd and B,C are even. Put
+\[
+b=v_2(B),\quad c=v_2(C),\quad h=\min(b,c),\quad
+\delta=|b-c|.
+\]
+The primitive Pythagorean constraints give \(h,\delta\ge2\). M-142's exact area valuation vector is
+\[
+\boxed{c(2)=(b-1,c-1,\delta-1;\ h-1,b-1,c-1;\ b+c-1,\delta-1,\delta-1).}
+\tag{2-adic}
+\]
+Its contribution to every energy level is given by the same threshold formula (2). This is the only two-adic profile; the remaining listed profiles concern odd primes.
+
 ### (S) Singleton edge support \(\{A\}\)
 
 For \(a=v_p(A)>0\),
