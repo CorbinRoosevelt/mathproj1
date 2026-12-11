@@ -601,3 +601,16 @@ while \(N_X\) is coprime to every normalized leg on the complementary triangle.
 **Evidence/status:** conditional hand proof. The only imported arithmetic input is M-110; the concentration step is pigeonhole, and the exact gcd identities are the proved global star-divisor theorem. This is a synthesis, not an independent nonexistence result or an absolute novelty claim.
 
 See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
+
+
+## M-114 — four-star product valuation constraint and decoder
+
+For each odd prime \(p\mid N_{\rm odd}\), define \(Q_X=\prod_{Y\ne X}L_{XY}\), the product of the three normalized matching-triangle legs incident to vertex \(X\). If the prime has singleton support at \(X\) with valuation \(r\), then
+\[
+(v_p(Q_X),v_p(Q_Y),v_p(Q_Z),v_p(Q_W))=(3r,r,r,r).
+\]
+If its physical support is an edge \(\{X,Y\}\), with \(X\) the valuation leader and endpoint valuations \(r>s>0\), then the four levels are
+\[
+(3r-s,\ r+s,\ r-s,\ r-s)
+\]
+in the order \(X,Y,Z,W\). Hence the unique maximum identifies the leader; the second level identifies the other endpoint; and the levels \(h=r+s\), \(g=r-s\) recover \(r=(h+g)/2\), \(s=(h-g)/2\). This compresses the six-leg M-83 weighted star into four aggregate integer products without losing any admissible local support/valuation state. It is an exact necessary condition, not an obstruction. The hand proof is in [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](../FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md); the bounded audit checks 800 admissible states through endpoint valuation 16.
