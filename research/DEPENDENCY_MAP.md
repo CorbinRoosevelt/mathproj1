@@ -557,3 +557,10 @@ T=HO,\qquad \Phi=H\Pi,\qquad
 \xi=(X,Y,Z)=(c_3,c_2,2^\epsilon c_1).
 \]
 M-94 supplies the common \(K_3\) incidence operator \(H\); M-97 supplies the legacy twist coordinate chart. The two precompressions \(O,\Pi\) and their arithmetic inputs remain distinct. The legacy genus-17 covers and genus-five master-fiber curve are not identified.
+
+
+The legacy twist product is the common-twist normalizer:
+\[
+[c_1c_2c_3]=[2^\epsilon XYZ].
+\]
+The known \(2^\epsilon\) correction recovers the total matching product \(XYZ\), which selects the representative in the diagonal kernel of the pairwise-product map.
