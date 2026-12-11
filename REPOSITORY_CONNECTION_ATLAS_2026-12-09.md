@@ -680,3 +680,10 @@ See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md), [M-100](
 M-101 identifies the modular twist windows as \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), and \(d_3\sim\{v,q_C\}\). If 5 divides a fifth-factor weighted sum, M-92 and M-75 select exactly one of \(e,q_B,v\), hence exactly one modular twist and two quarter-character \(W\)-classes. At 3, only the \(d_1/e\) and \(d_3/v\) channels can be shared with a weighted sum; \(d_2/u\) is excluded.
 
 See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md), [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md), and [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
+
+
+## 20. Main-branch update: E1 normalization signatures through modular exceptional-prime channels (M-103)
+
+For 5 dividing a fifth-factor weighted sum, the B-star leaves atoms \(e,q_B,v\), corresponding to modular twists \(d_1,d_2,d_3\). Their E1 normalization support is \(000/111,010,000/111\), respectively; only \(000,010,111\) can occur. At 3, all E1 normalization gcds have equal valuation because the q-atoms are 3-units.
+
+See [M-103](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md), [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md), and [the E1 5-adic signature](E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md).
