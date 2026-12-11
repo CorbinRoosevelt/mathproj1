@@ -82,10 +82,17 @@ be its full \(d_{++}\)-supported part. In particular, \(r_{++}\) and \(z_{++}\) 
 
 ## 2. Theorem (M-146)
 
-For every hypothetical primitive perfect cuboid in this product-only normal form,
+For every hypothetical primitive perfect cuboid in this product-only normal form, both exact identities hold:
 \[
-\boxed{\displaystyle z_{++}=h_{1,z}\,r_{++}^{\,2}.}
-\tag{M-146}
+\boxed{\displaystyle z_{++}=h_{1,z}\,r_{++}^{\,2},}
+\tag{M-146a}
+\]
+and
+\[
+\boxed{\displaystyle \gcd(z,d_{++})
+=h_{1,z}\,q_1
+=\gcd(h_1,z)\gcd(r,d_{++}).}
+\tag{M-146b}
 \]
 Equivalently, there is an integer \(z_\perp\) with
 \[
@@ -149,14 +156,15 @@ Put \(\beta=v_p(\kappa)\) and \(c=v_p(z)\). The equal-gap local table has three 
   \]
   and the same identity holds.
 
-Thus, in every case and for every prime \(p\mid d_{++}\),
+In addition, the same local cases give the exact minimum-exponent identity
 \[
-\boxed{v_p(z)=v_p(h_{1,z})+2v_p(r).}
-\tag{2}
+\boxed{v_p(\gcd(z,d_{++}))
+=v_p(h_{1,z})+v_p(q_1).}
+\tag{3}
 \]
-Multiplying these primewise equalities gives \(z_{++}=h_{1,z}r_{++}^2\), proving M-146.
+Indeed, in the strict-gap case with \(p\mid z\), both sides equal \(e\), and with \(p\nmid z\) both sides are zero. In the equal-gap cases \(\beta<c\), \(\beta>c\), and \(\beta=c\), the two sides are respectively \(e\), \(e\), and \(c\).
 
-Finally, \(q_1=\gcd(r,d_{++})\) divides \(r_{++}\), while \(h_{1,z}\mid d_{++}\) and both factors in (1) are supported on \(d_{++}\). Equation (2) therefore gives (1). \(\square\)
+Multiplying (2) over \(p\mid d_{++}\) gives \(z_{++}=h_{1,z}r_{++}^2\), while multiplying (3) gives M-146b. Finally, \(q_1=\gcd(r,d_{++})\) divides \(r_{++}\), so (2) also gives the divisibility (1). \(\square\)
 
 ## 4. Relation to the E1 signed Gaussian channels
 
