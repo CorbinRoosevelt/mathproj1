@@ -651,3 +651,14 @@ M-94's physical derived-triangle map \(T=HO\) and genus-five fifth-factor map \(
 The older \(Q(i)\) twist coordinates are therefore a third chart on the same three-coordinate squareclass interface. This does not identify the two M-94 precompressions or the underlying covering curves/Selmer groups.
 
 See [M-99](LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md), [M-94](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md), and [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
+
+
+## 17. Main-branch update: quarter-character normal form in legacy twist coordinates (M-100)
+
+M-97's full twist dictionary and the three derived-triangle quarter-character rules combine to give
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3).
+\]
+The branch-dependent 2-adic factors cancel, leaving a fixed factor 2 in the middle coordinate; the product is always \([2]\). Removing that middle factor recovers the same M-20 \(K_3\) pairwise-product operator. This is a new exact coordinate synthesis, not an obstruction.
+
+See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md), [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), and the [derived-triangle quarter-character crosswalk](DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md).
