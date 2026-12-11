@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f9b2babf5e3786e265288865045bedc6df511ec1",
+  "snapshot_commit": "ebe8add38d1792850760d8a98c999d0e9e7509b3",
   "count": 439,
   "entries": [
     {
@@ -389,8 +389,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "0e99aab0687944b1e021977a85663a7be619ec19",
-      "size_bytes": 44077,
+      "blob_sha": "a526a94dc9eb949eb3ee8b0335811c0f058ddd2e",
+      "size_bytes": 44439,
       "category": "structured_data"
     },
     {
@@ -1841,8 +1841,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "73ecb582e3cc2727eb854eb6119c711910dbc04c",
-      "size_bytes": 49738,
+      "blob_sha": "7cbdb9ef3afa930905056edd9ff479656b4ca7fb",
+      "size_bytes": 63690,
       "category": "research_note"
     },
     {
