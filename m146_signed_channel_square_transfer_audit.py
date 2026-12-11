@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Exact local-exponent regression for M-146.
+
+Checks the primewise identity
+    v_p(z) = v_p(h_{1,z}) + 2*v_p(r)
+for the cases in the corrected product-only/master-tuple crosswalk.
+This is a regression check of the case table, not a proof or cuboid search.
+"""
+
+
+def check(vz: int, vr: int, vh1z: int, label: object) -> None:
+    assert min(vz, vr, vh1z) >= 0, (label, vz, vr, vh1z)
+    assert vz == vh1z + 2 * vr, (label, vz, vr, vh1z)
+
+
+def main() -> None:
+    checked = 0
+
+    # Strict signed-valuation gap: alpha != gamma, e=min and M=max.
+    for e in range(1, 31):
+        for M in range(e + 1, 32):
+            check(2 * M, M, 0, ("gap-z", e, M))
+            checked += 1
+            check(0, 0, 0, ("gap-no-z", e, M))
+            checked += 1
+
+    # Equal signed valuations: alpha=gamma=e; beta=v_p(kappa), c=v_p(z).
+    for e in range(1, 31):
+        for beta in range(0, 2 * e + 1):
+            for c in range(0, 2 * e + 1):
+                if beta < c and beta + c == 2 * e:
+                    check(c, e - beta, beta, ("equal-beta-lt-c", e, beta, c))
+                    checked += 1
+                elif beta > c and c == e:
+                    check(c, 0, e, ("equal-beta-gt-c", e, beta, c))
+                    checked += 1
+                elif beta == c and c <= e:
+                    check(c, 0, c, ("equal-beta-eq-c", e, beta, c))
+                    checked += 1
+
+    print(f"PASS: {checked} exact local exponent cases")
+
+
+if __name__ == "__main__":
+    main()
