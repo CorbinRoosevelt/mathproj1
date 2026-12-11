@@ -17,7 +17,7 @@ def check():
                 continue
             e = min(alpha, gamma)
             M = max(alpha, gamma)
-            for c, r, s, h1z in ((0, 0, 0, 0), (2 * M, M, 0, 0)):
+            for c, r, s, h1z in ((0, 0, M, 0), (2 * M, M, 0, 0)):
                 vA = r + s  # A = r*s, so v_p(A) = v_p(r) + v_p(s)
                 qA = min(c, 2 * vA - c) if c <= 2 * vA else 0
                 assert c == h1z + 2 * r
