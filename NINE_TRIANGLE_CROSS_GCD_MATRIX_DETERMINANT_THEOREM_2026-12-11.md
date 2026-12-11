@@ -130,7 +130,7 @@ Equations (1)–(2) give two additional, separately normalized cross-network inv
 }
 	ag{3}
 ]
-Both quotients are nonnegative even integers. The first measures the determinant-level nondegeneracy of the face/body incidence pattern after removing its diagonal-atom content; the second measures the corresponding nondegeneracy of the matching/face pattern after removing the pairwise-overlap content. Their singularity criteria are exact and arithmetically distinct.
+Both quotients are nonnegative even integers; each is either zero or at least 8, and if none of its three residual coordinates is 1 it is at least 140. The first measures the determinant-level nondegeneracy of the face/body incidence pattern after removing its diagonal-atom content; the second measures the corresponding nondegeneracy of the matching/face pattern after removing the pairwise-overlap content. Their singularity criteria are exact and arithmetically distinct.
 
 This refines M-125: the aggregate gcd energy records the scale factors (R^4Delta), while the two determinants record whether the residual incidence matrices have full rank and quantify that rank through the same universal cubic (Phi).
 
