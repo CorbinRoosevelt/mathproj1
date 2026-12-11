@@ -60,7 +60,7 @@ More specifically, if any one residual coordinate equals \(1\), then the corresp
 }
 \tag{4}
 \]
-Thus in the remaining M-132 singular case, where at least two of the \(\epsilon\)'s equal \(1\), at least two of \(x_E,x_F,x_G\) are \(1\pmod8\).
+Thus in the remaining M-132 singular case, where at least two of the \(\epsilon\)'s equal \(1\), at least two of \(x_E,x_F,x_G\) are \(1\pmod8\). In addition, the physical 2-adic parity pattern gives \(x_E\equiv x_F\pmod8\) for every primitive perfect cuboid. Consequently, if a singular pair includes \(\epsilon_G=1\), then all three \(x\)-coordinates are \(1\pmod8\); if the singular pair is \(\epsilon_E=\epsilon_F=1\), then \(x_E,x_F\equiv1\pmod8\), with no conclusion here on \(x_G\).
 
 ## 3. Proof
 
@@ -97,6 +97,35 @@ x_F=r_{EF}r_{FG}\epsilon_F,\quad
 x_G=r_{EG}r_{FG}\epsilon_G.
 \]
 If \(\epsilon_E=1\), then (3) gives \(x_E\equiv1\pmod8\); the other two implications are identical. If the matching/face residual core is singular, M-126 says at least two \(\epsilon\)'s equal \(1\), so at least two corresponding \(x\)-coordinates are \(1\pmod8\). \(\square\)
+
+
+## 3A. A parity crosslink between the two odd face quotients
+
+There is a second physical congruence, independent of the prime-divisor argument:
+\[
+\boxed{x_E\equiv x_F\pmod8.}\tag{5}
+\]
+To see this, relabel the edges so that \(A\) is odd and \(B,C\) are even. In a primitive perfect cuboid, \(B,C\) are both divisible by \(4\), while \(u,v,q_A,q_B,q_C\) are odd. Put \(b=v_2(B)\), \(c=v_2(C)\), so \(b,c\ge2\). Since
+\[
+K_B=veq_Aq_C,\qquad K_C=ueq_Aq_B,
+\]
+we have
+\[
+v_2(K_B)=v_2(K_C)=\min(b,c).
+\]
+The two legs of \(T_B\) have 2-adic valuations \(b-\min(b,c)\) and \(c-\min(b,c)\); the two legs of \(T_C\) have the same two valuations in reverse order. Both are primitive Pythagorean triangles, so \(|b-c|\ge2\), and their even legs have the same 2-adic valuation.
+
+For a primitive Pythagorean triangle, the odd hypotenuse is \(5\pmod8\) when the even leg has 2-adic valuation exactly \(2\), and is \(1\pmod8\) when that valuation is at least \(3\). Therefore
+\[
+h_B\equiv h_C\pmod8.
+\]
+Using \(h_B=x_Ex_G\), \(h_C=x_Fx_G\), and the oddness of \(x_G\), we obtain (5).
+
+Combining (5) with (4) refines the singular alternatives:
+- if \(\epsilon_E=\epsilon_G=1\), or \(\epsilon_F=\epsilon_G=1\), then \(x_E\equiv x_F\equiv x_G\equiv1\pmod8\);
+- if \(\epsilon_E=\epsilon_F=1\), then \(x_E\equiv x_F\equiv1\pmod8\), while this argument leaves \(x_G\) unrestricted modulo \(8\).
+
+This still does not rule out any of the singular cases.
 
 ## 4. Relevance to the M-132 singular case
 
