@@ -32,7 +32,8 @@
         "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
       ],
       "source_ids": [
-        "SRC-ASIRYAN-2609"
+        "SRC-ASI-FINITE",
+        "SRC-ASI-RANK"
       ],
       "gaps": [
         "The odd part [DZ] of the separating class is not shown to be constant; only its nontrivial 2-primary coordinate is forced.",
