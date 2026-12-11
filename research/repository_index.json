@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9a980e7c27624b0466b45a0521fcfbf88c583be6",
-  "count": 478,
+  "snapshot_commit": "a3d60d72bfdfdcb66ba1fe826e3026aef43995da",
+  "count": 479,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1985,8 +1985,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d81ed985af8939cabccbc347ff93f9d72fae44f7",
-      "size_bytes": 11388,
+      "blob_sha": "f4139a7c5da77254afab27d9c1e726e830b2cc6d",
+      "size_bytes": 11679,
       "category": "documentation"
     },
     {
@@ -2051,14 +2051,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "5596670bac94a4ab12a469f3d8aaf49ba98f0408",
-      "size_bytes": 78908,
+      "blob_sha": "e18a4cc2f7f35cb246ae8c1a8830d599a29ed176",
+      "size_bytes": 81247,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "476131fac92cb6b45f26f74f0265e5ec07fac142",
-      "size_bytes": 147977,
+      "blob_sha": "e4cb38c5b1f7fbce5501a63d8fa07e11f5b5bc25",
+      "size_bytes": 154393,
       "category": "knowledge_base"
     },
     {
@@ -2069,14 +2069,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "c5ce1357174dac9b7fd39264eacdb6076c6f4db0",
-      "size_bytes": 51692,
+      "blob_sha": "7cb4049ec443c29af1648194855b64ed2b5c5dd2",
+      "size_bytes": 58648,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "758238873042b0f7aa1a3fbaa10f1e4083b6c02e",
-      "size_bytes": 73347,
+      "blob_sha": "24363283a9e32449ac35e8b48f8811f07a16c111",
+      "size_bytes": 76080,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "40959cafb69057ec733f0ae865fdf0b6cd01a9c6",
-      "size_bytes": 114021,
+      "blob_sha": "4ec747ad8314554efab00dc90b0672cad79869ec",
+      "size_bytes": 121330,
       "category": "knowledge_base"
     },
     {
@@ -2870,6 +2870,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+      "blob_sha": "80fdf258baeb856547980a579794714c9b0c5987",
+      "size_bytes": 9682,
+      "category": "knowledge_base"
     }
   ],
   "snapshot_branch": "main"
