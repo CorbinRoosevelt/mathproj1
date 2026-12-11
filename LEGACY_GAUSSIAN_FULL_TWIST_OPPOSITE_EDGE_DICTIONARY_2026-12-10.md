@@ -265,3 +265,8 @@ The legacy parameter satisfies
 s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi,
 \]
 where \(\xi\) is the modular parameter in the \(X(8)\) literature crosswalk. Thus its modular twists are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)\). Combining (1), this becomes \((2^{1+\epsilon}Z,X,Y)\). See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
+
+
+## 13. Exact gcd identity behind the shared atom notation (M-105)
+
+The E1 definitions \(q_A=\gcd(A,G),q_B=\gcd(B,F),q_C=\gcd(C,E)\) equal the physical K4 definitions \(q_A=\gcd(A,D),q_B=\gcd(B,D),q_C=\gcd(C,D)\), by the three Pythagorean identities for \(D\). This is exact integer equality, not just matching prime support. See [M-105](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
