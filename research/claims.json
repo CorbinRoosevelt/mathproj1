@@ -14,6 +14,21 @@
   ],
   "claims": [
     {
+      "id": "M-140",
+      "statement": "The complete k-subset gcd-energy spectrum of the nine primitive face/body/matching hypotenuses is ((DZ)^3,(DZ)^3 R^4 Delta,DZ R^8 Delta^2,R^5 Delta,R,1,1,1,1), where R=gcd(h_A,h_B,h_C) and Delta=gcd(Q,T).",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; all nine indexed primitive hypotenuses",
+      "evidence": "Exact hand proof by primewise valuation-profile summation from M-121/M-123/M-124/M-139; targeted literature comparison recorded in theorem note",
+      "source_files": [
+        "NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Candidate novelty is relative to inspected sources only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+        "No E1 obstruction or perfect-cuboid nonexistence follows."
+      ],
+      "source_ids": []
+    },
+    {
       "id": "A-01",
       "statement": "The product-only branch yields two abc triples with conditional radical inequalities.",
       "status": "conditional",
