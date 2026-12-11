@@ -1,3 +1,5 @@
+- [M-140: complete higher gcd-energy spectrum of the nine primitive hypotenuses](NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact k-subset gcd products for k=1,...,9; the three-fold energy is DZ times a square, the four-/five-fold levels separate residual diagonal and matching overlap, and every six hypotenuses have gcd 1.
+
 - [M-139: nine-triangle valuation trichotomy and cube-LCM law](NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md) — completes the Z-prime side of M-121: every prime occupies 3, 4, or 5 of the nine primitive hypotenuses, with valuation sum three times the maximum; the nine-hypotenuse LCM is DZ and their product is its cube.
 
 - [M-138: universal two-adic synchronization of the diagonal gcd atoms](UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md) — for every primitive perfect cuboid, one σ∈{1,5} satisfies (q_A,q_B,q_C)≡(σ,σχ(v_2(C)),σχ(v_2(B))) mod 8; in particular q_Bq_C is 5 mod 8 exactly when one even edge has 2-adic valuation 2, and otherwise is 1 mod 8. This extends M-137 beyond the singular Smith stratum and fixes the E1 common-content residue.
