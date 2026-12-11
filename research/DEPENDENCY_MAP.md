@@ -479,3 +479,8 @@ The three physical face triangles give a global residue restriction on their nor
 (VE+UG)(VE-UG)=(V^2-U^2)B^2
 ]
 transports the A-C orientation bit to the fifth elliptic-half Kummer input. The inert (\mathbb Q(i)) parity of the exceptional weighted pair is (1_{C>A}); the other two weighted pairs have square products. This is a new cross-coordinate necessary condition, but it is not linked to (N)-prime support or a physical gcd atom and yields no contradiction. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md`.
+
+
+## Three-face inert-prime parity law (M-97)
+
+M-97 is a branch-independent multiplicative corollary of M-96. Multiplying the three normalized-face identities gives `(-1)^Omega_7 = eta_BC sgn((A-B)(A-C)(B-C))`, where `eta_BC` records which even edge has smaller 2-adic valuation. It adds one global parity row linking the size permutation of the three edges, the 2-adic orientation of the even pair, and the aggregate `7 mod 8` prime support across the face differences. It does not connect these primes to `N`-support, the physical gcd atoms, or E1, so it is not an arrow toward nonexistence. See THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md.
