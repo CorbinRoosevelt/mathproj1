@@ -1,6 +1,6 @@
 # Repository architecture and preservation protocol
 
-**Canonical branch:** `research/internet-update-2026-12-09`  
+**Canonical branch:** `main` (all other branches are read-only).  
 **Global problem status:** open. This repository does not claim a proof of unrestricted perfect-cuboid nonexistence.
 
 ## 1. Design principle
