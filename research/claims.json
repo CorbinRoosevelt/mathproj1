@@ -14,6 +14,41 @@
   ],
   "claims": [
     {
+      "id": "M-142",
+      "statement": "For every hypothetical primitive positive perfect cuboid, the gcd of the nine primitive face/body/matching triangle areas is Gamma=(1/2)*gcd(u,AC/u^2)*gcd(v,AB/v^2)*gcd(e,BC/e^2). With P=uveq_Aq_Bq_C and W=A^3B^3C^3D/(32P^3), one has Gamma^4|W, Gamma|2DEFG, and the product of the nine areas after dividing each by Gamma is exactly (2DEFG/Gamma)*(W/Gamma^4)^2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; no E1, Kummer-rank, or Smith-rank hypothesis.",
+      "evidence": "Complete hand proof. The area-gcd formula is established by an exhaustive odd-prime support classification using the six pairwise-coprime physical gcd atoms and a separate 2-adic valuation calculation. The reduced product follows from multiplying the nine explicit primitive area formulas and proving the displayed divisibilities primewise. No computation or Lean formalization claimed.",
+      "depends_on": [
+        "M-75",
+        "M-76",
+        "M-116",
+        "M-121"
+      ],
+      "source_files": [
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "This is a strict necessary condition; it does not eliminate a cuboid stratum, prove E1, or prove nonexistence.",
+        "Novelty is provisional relative to targeted inspection of Dragan (2014) and Plick (2017) and the repository's existing matching/hypotenuse results; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "source_ids": [
+        "SRC-DRAGAN-2014",
+        "SRC-PLICK"
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_cross_network_synthesis_relative_to_inspected_corpus",
+        "prior_art": "Dragan (2014) discusses face Pythagorean triangles and a three-triangle common-hypotenuse configuration; Plick (2017) proves a modular divisibility constraint on the seven physical segment lengths. The repository already contains the three matching normalizers/common area and the nine-hypotenuse product/gcd-energy framework. No exact gcd of all nine primitive triangle areas or reduced nine-area product identity was located in the inspected material.",
+        "connection": "The six physical gcd atoms control the common content of the nine primitive areas. Ordinary-edge atoms contribute their residual endpoint-gap overlap; diagonal atoms do not. Multiplying all nine area formulas then yields a reduced product with squarefree class sf(2DEFG/Gamma).",
+        "confidence": "moderate",
+        "caveats": [
+          "The exact theorem is a synthesis of established triangle normalizations and atom gcds; novelty is at the nine-area content/reduced-product level.",
+          "The literature search was targeted and is not an absolute priority certificate.",
+          "No E1 obstruction or perfect-cuboid nonexistence consequence follows."
+        ]
+      }
+    },
+    {
       "id": "M-141",
       "statement": "For a hypothetical primitive perfect cuboid, with R/H=r_+^2, L/H=r_-^2, H=q_Bq_C and gcd(r_+,r_-)=1, one has gcd(q_B,r_+r_-)=Delta_B and gcd(q_C,r_+r_-)=Delta_C. Hence the q_B/q_C part Delta_B Delta_C of the nine-hypotenuse diagonal overlap splits coprimely between the two E1 square roots. Every M-128 resonance prime p on q_X has v_p(D)>=2v_p(q_X), so the full p-primary part of q_X lies in exactly one E1 square root. Consequently M-140's diagonal overlap factors as Delta=Delta_A*gcd(H,r_+r_-), expressing its 2-, 3-, and 4-fold gcd energies through the two E1 roots.",
       "status": "hand_proof_in_scope",
