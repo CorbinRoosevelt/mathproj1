@@ -566,3 +566,8 @@ The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundl
 ## New K4 cut-space bridge from torsion indices
 
 The star-code note `THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md` adds a second prime-local K4 vector to the repository atlas. The original six-bit atom vector records the gcd edge supporting p; the new six-bit vector records the normalized leg positions occupied by p across the three primitive matching triangles. In the all-odd rank-two T branch, this second vector is always one of the four vertex-star cut vectors. Its span is the K4 cut space, orthogonal to the cycle space already present in the atom-graph analysis. This is a distinct encoding, not an identification of atom support with leg support.
+
+
+## M-92 cross-program edge: fifth elliptic weighted sums and the B-star
+
+The fifth elliptic quotient's exceptional weighted pair has product (VE+UG)(VE−UG)=(V²−U²)B². Its odd prime support is now crosslinked to the physical K4: a prime p≡3 or 5 (mod 8) in either weighted form must divide the physical edge B, and in particular a 5-divisor must lie in one of the B-incident gcd atoms v,e,q_B by the one-atom 5-support law. These are exactly the three atoms defining the genus-five B-star cover. The exceptional factor's primes are 1 or 7 mod 8; the former split and the latter remain inert in Q(i). This does not force a 5-divisor to occur and does not add Kummer rank, since the fifth-factor map is affine-dependent by M-91. See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
