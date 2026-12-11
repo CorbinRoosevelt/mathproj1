@@ -1,3 +1,7 @@
+## M-155 — area/triple-incidence parity closure
+
+The M-149 and M-150 squareclasses have common factors h1,z and gcd(h1,z,Omega_A). Their quotient is exactly [gcd(h1,Gamma) gcd(h1,z,Delta_A)]. M-149 identifies gcd(h1,Gamma)=gcd(h1,x,g_v)gcd(h1,y,g_u); M-151 independently recovers the same quotient from its exact energy-compatibility formula. Conditional on E1, M-152 puts the 81-term energy squareclass entirely in the L-root. The residual product is therefore an exact ordinary-edge/diagonal parity character; no theorem presently forces it to be square, and no genuine perfect-cuboid example shows it non-square. Targeted literature search found no equivalent result. Full note: [M-155](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md).
+
 ## M-154 — balanced ordinary-edge simultaneous-square local compatibility
 
 M-153's question has a precise local answer: for an odd prime p|U_2W_1 with p∤U_1V_1V_2, put u=v_p(U_2), w=v_p(W_1), X=U_1V_2, Y=V_1U_2, Z=W_1U_2. Both X²+Y² and X²+Z² are automatically squares in Z_p, by Hensel at the unit 1. If their global integer roots t,s exist, then v_p(t−εX)=2u, v_p(s−δX)=2(u+w), and v_p(s−δεt)=2u for unique signs. Thus no local valuation contradiction at the balanced prime can repair M-143/M-144; a repair must couple this prime to global Gaussian/root/blocker information. Hand proof; no computation claimed. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
