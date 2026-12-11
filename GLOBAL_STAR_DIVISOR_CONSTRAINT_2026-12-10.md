@@ -126,3 +126,7 @@ Run `global_star_divisor_audit.py`. It exhausts all singleton and two-vertex val
 ## M-107 scalar product-parity corollary
 
 Summing the three positive weighted-star leg valuations gives an odd integer at every odd p|N: 3r for singleton support, or 3r-s when the leader valuation is r and the other endpoint valuation is s. Therefore the product of all six normalized matching-triangle legs has odd p-adic valuation at every p|N, and its gcd with N_odd is exactly N_odd. This is a scalar consequence of the weighted profile, not a stronger local classification. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and odd_six_leg_product_parity_audit.py.
+
+\n\n## M-112 product-level exponent consequence
+
+Summing the weighted star valuations over the six normalized legs gives exact total exponent \(3r\) for singleton support and \(3r-s\ge5\) for a two-vertex atom support. Thus the global product \(\mathcal P\) is divisible by \(N_1^3N_2^5\), where \(N_1,N_2\) separate singleton and atom-supported primes of \(N_{\rm odd}\). This is a product-level refinement of the endpoint gcd identities, not a new local star classification. Full proof: [CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md](CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md).
