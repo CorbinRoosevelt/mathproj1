@@ -590,3 +590,6 @@ After the crosslink updates, the canonical main tree contains 442 tracked blob f
 
 
 **M-96: the BC atom is the only possible common 3/5 channel.** M-95 puts the legacy \(c_1\) support in \(\{e,q_A\}\); M-92 puts any 3- or 5-divisor of the fifth-factor weighted sums in the B-star support \(\{v,e,q_B\}\). Their intersection is only \(e=\gcd(B,C)\). For 5, M-75's unique-atom theorem yields a complete six-atom possibility table; for 3, the q-atoms are units. This sharply localizes where the old twist and fifth-factor weighted Kummer channels can overlap, but it does not force a weighted-sum divisibility or an obstruction. See \`LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md\`.
+
+
+**M-97: the entire legacy twist triple is the physical opposite-edge matching triple.** The older \(Q(i)\) twist coordinates satisfy \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), where \(X=[u q_B]\), \(Y=[v q_C]\), \(Z=[e q_A]\), and \(\epsilon=1\) exactly when \(v_2(B)<v_2(C)\). M-95 supplies \(c_1\); the new norm identities and prime-by-prime gcd analysis give \(c_2=Y\) and \(c_3=X\). This is a full squareclass-coordinate bridge from the legacy twist model to the modern physical K4, not an identification of their covering curves or Selmer groups. See \`LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md\`.
