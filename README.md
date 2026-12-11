@@ -326,3 +326,6 @@ M-91 also maps M-28's six one-hot local sum-edge states through the fifth factor
 
 - [Four-prime equality rigidity](FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md) — M-94: conditional on M-80, if the odd squarefree area class has exactly four prime divisors, the space diagonal must be a pure power of a unique diagonal-spoke prime p congruent to 1 mod 4, and the remaining three primes have one of exactly three K4 edge-support patterns. This rigidifies M-93's sharp incidence case; it does not prove a five-prime lower bound.
 - [M-94 support audit](four_prime_equality_rigidity_audit.py) — exhaustive enumeration of the equality-case incidence patterns.
+
+
+- [Five-prime global lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — M-95: assuming M-80's external edge-prime bounds, Korec's published prime-power diagonal exclusion combines with M-93/M-94 to force at least five distinct odd primes in N_odd. This is a conditional global necessary condition, not a nonexistence result.
