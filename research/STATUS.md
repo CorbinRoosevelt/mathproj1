@@ -6,6 +6,10 @@
 
 This file is the current status authority. The chronological `RESEARCH_HANDOFF_2026-12-09.md`, older strategy memos, and research notes are supporting records; where their "next task" statements conflict, use this page and `RESEARCH_PROTOCOL.md`.
 
+## New conditional global prime-count constraint (2026-12-10)
+
+Added M-93, the four-prime lower bound `omega(N_odd) >= 4` for a hypothetical primitive perfect cuboid, conditional on M-80's externally formalized edge-prime bounds. The proof counts at least seven odd-prime incidences across the three edges and uses primitivity to show each prime covers at most two edges. Composing with M-83, each of the three primitive matching triangles must distribute at least four N-primes across its two legs, one leg per prime. The four-prime incidence bound is sharp as an abstract support pattern, so this count alone cannot be improved to five. The external Lean source was inspected but not rebuilt here; M-93 is therefore marked conditional. See `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` and `four_odd_prime_global_bound_audit.py`.
+
 ## M-theorem consolidation (2026-12-10)
 
 The active M-claim database has been reduced from 54 original component claims to 7 overarching theorem families, M-75–M-81. This is lossless consolidation: old IDs M-01–M-54 are assigned exactly once through two archived intermediate family layers; all original and intermediate registries are preserved in dated archive JSON files. No supporting note or audit script was deleted or renamed. Read [M_THEOREM_CONSOLIDATION_2026-12-10.md](../M_THEOREM_CONSOLIDATION_2026-12-10.md) for the unified prime-local architecture, theorem statements, scopes, non-results, and next questions.
@@ -33,7 +37,7 @@ A new bibliography-mining pass added the Stoll–Testa Picard/Galois/K3/fibratio
 
 ## Latest literature integration (2026-12-10)
 
-Added a primary-source crosswalk for the Beauville/X(8)/Gaussian-character keywords. Read the Stoll–Testa accepted manuscript (including §4's explicit X(8) quotient), Freitag–Salvati Manni's theta-function paper, Beauville's product-quotient note, the full Bruin–Thomas–Várilly-Alvarado and García-Fritz–Urzúa symmetric-differential papers, and Ramsden–Sharipov's 2-/3-descent manuscript. Inspected the relevant yachi Lean files at commit fa9f1abf44db835b54667120a3c545a7eb2c30e7; not locally rebuilt. Integrated these into research/sources.json (now 109 records), the expanded bibliography, the literature archive matrix, README, and file catalog. Detailed synthesis: LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md.
+Integrated these into research/sources.json (109 records at that stage; the registry now has 141 records after subsequent literature additions), the expanded bibliography, the literature archive matrix, README, and file catalog.
 
 The central exact connection is that Stoll–Testa's global cuboid surface is a quotient of X(8)×X(8) over Q(i), while the yachi Gaussian identities give three twist square classes 2ξ, ξ²−1, ξ²+1. The repository's derived-triangle gcds are uvq_Bq_C, veq_Aq_C, ueq_Aq_B in the six physical atom coordinates; their F2 character matrix has rank two and sum zero. This is a two-dimensional projection of the six-atom vector, not a replacement for the M-22 six-observation decoder. Cipollini's genus-five master-tuple fibre remains a distinct curve; no map to X(8) is known.
 
@@ -531,6 +535,19 @@ A new exact crosswalk identifies the genus-five master-fiber curve as the B-star
 M-88 is registered as a component crosslink inside the existing genus-five/Kummer and K4/Gaussian families, not as an eighth overarching theorem family. The claims registry and ledger record its scope and explicit non-results.
 
 
+
+
+
+
+## Literature audit of the global star-divisor constraint (2026-12-10)
+`LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md` records a targeted prior-art comparison. Roberts (2010) was read in full: modulo-7/19 edge divisibility and 1 mod 4 space-diagonal prime support, using the three shared-hypotenuse triangles. Plick (2017) was read in full: modulo-125 argument giving a 5^4 product budget across the seven standard segment lengths. Neither states the repository's unique p-adic leader-vertex partition or the six normalized matching-leg identities. van Luijk's already-reviewed thesis is geometric and no exact match was identified in the reviewed notes. Paulsen–West was abstract-only in this search. Status: no exact match located in this bounded review; novelty is not certified. See the source registry records SRC-ROBERTS and SRC-PLICK and the detailed audit.
+
+
+## Global star-divisor constraint (2026-12-10)
+
+`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` packages the branch-independent M-83 weighted K4 star theorem into four pairwise-coprime squarefree factors `N_A, N_B, N_C, N_D` of `N_odd`. For every physical edge `XY`, the normalized matching-triangle leg satisfies `gcd(N_odd, L_XY) = N_X N_Y`; two incident legs recover the factor at their common vertex, while disjoint legs have no common `N_odd`-prime. This is a global necessary condition, not a new M-family or a nonexistence proof. Its finite regression is `global_star_divisor_audit.py`.
+
+
 ## Genus-five infinity character matrix (M-89)
 
 The six half-Kummer functions (\tau+y_i) and (y_i+y_j) have divisors supported at the eight rational infinity points, with coefficient vectors the six weight-one/weight-two characters of (G=(\mathbb Z/2)^3). The missing weight-three character is the triple-product genus-two quotient, whose Jacobian supplies the last two elliptic factors. The 8-by-8 Hadamard matrix is audited; the displayed divisors are principal, so this is a geometric organization result, not a new Selmer obstruction. See `GENUS_FIVE_INFINITY_DIVISOR_CHARACTER_MATRIX_2026-12-10.md`.
@@ -552,6 +569,35 @@ M-91's composition with M-28's sparse local image has rank two and identifies op
 
 
 The five-branch scope and integrity snapshot is recorded in `BRANCH_REFRESH_AUDIT_2026-12-10.md`; it preserves the independent Claude cyclotomic line and distinguishes the package-level 968 manifest from a Git-tree index.
+
+
+## Six-leg product parity constraint (M-92)
+
+For every odd p|N, the product of all six normalized legs in the three matching-derived primitive triangles has odd p-adic valuation. The proof splits into singleton support (total 3r) and a two-vertex gcd-atom support (total 3r-s for leader valuation r>s). Equivalently, the gcd of N_odd with this six-leg product is exactly N_odd. This is a global integer constraint derived from M-83's weighted star, not a contradiction; no claim is made that the quotient by N_odd is a global square. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md.
+
+
+## Four-prime equality rigidity (M-94)
+
+The M-93 incidence lower bound has now been sharpened at equality. Assuming M-80, if omega(N_odd)=4, the four primes are all present on A,B,C; exactly one is a singleton-support prime there, and D>1 forces that prime also to divide D. It is therefore the only prime of D, so D=p_D^d, the unique diagonal gcd atom is q_X, and reduction of the cuboid equation modulo p_D gives p_D congruent to 1 mod 4. The remaining three prime labels have exactly three possible pair-support multisets (up to swapping B,C): {AB,AC,BC}, {AB,AC,AC}, {AB,AB,AC}. This is conditional equality rigidity, not omega(N_odd)>=5. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md; the support enumeration is audited by four_prime_equality_rigidity_audit.py.
+
+
+## Five-prime global lower bound (M-95)
+
+The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+## Five-prime global lower bound (M-95)
+
+The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+## New global fifth-half prime-parity constraint (M-96; 2026-12-10)
+
+A scan across the physical face-triangle, genus-five fifth-quotient, and Gaussian-prime notes produced M-96. In each of the three normalized primitive face triangles, every odd prime dividing the signed odd-leg-square minus even-leg-square is (1) or (7\bmod8); the parity of the (7\bmod8) valuations in its absolute value records whether the odd leg is shorter. The A-C face is the exceptional pair in M-90: with (U=A/u), (V=C/u), the exact identity
+`(VE+UG)(VE-UG)=(V^2-U^2)B^2`
+transports that orientation parity to the fifth elliptic half:
+`sum_{p=7 mod 8}(v_p(VE+UG)+v_p(VE-UG)) = 1_{C>A} mod 2`.
+Thus the exceptional weighted Kummer pair is the only one of the three weighted pairs that can carry an odd inert-`Q(i)` parity, and it does so exactly when (C>A). The primitive-triple congruence is elementary; the repository-specific result is its localization in the fifth-half channel. The audit passes for 792 primitive triples with hypotenuse at most 5000. This does not identify the prime with an (N)-prime or a physical gcd atom, and it does not prove nonexistence. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md`.
 
 
 ## M-92 — fifth-factor weighted prime support meets the physical B-star (2026-12-10)
