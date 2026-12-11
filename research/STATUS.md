@@ -1,3 +1,12 @@
+## M-151 — area/triple-incidence energy compatibility
+
+M-151 eliminates the common factors in M-149 and M-150 and proves
+\[
+\mathscr J(n)n_x^{18}n_y^{18}\gcd(n_x,g_v)^9\gcd(n_y,g_u)^9
+=\mathscr E_{\mathcal A}(n)^3\gcd(n_x,x_E)^{18}\gcd(n_y,x_F)^{18}\gcd(n_z,\Delta_A)^5.
+\]
+Thus the diagonal residual correction is exactly the fifth power of the D-leading overlap, while two ordinary-edge corrections measure the excess normalized face-hypotenuse contents. The tempting simpler formula without those ordinary-edge factors is not established. Direct hand proof by substitution of M-149/M-150; no separate computation. Candidate-new relative to inspected sources only. This is a compatibility identity, not an E1 proof or cuboid exclusion. Full proof: [M-151](../PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md).
+
 ## M-150 — product-only content / area / hypotenuse triple-incidence energy
 
 For every divisor n|h1 in the ordered M-146 product-only branch, M-150 proves the exact 81-term identity
