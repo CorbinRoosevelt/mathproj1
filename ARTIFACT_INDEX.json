@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 232,
+  "count": 234,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1460,6 +1460,20 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "45c6ed7a8db4361d207a49027b914353283e3349",
+      "size_bytes": 7024,
+      "kind": "research_note",
+      "description": "M-114 exact four-star product valuation profile and inverse decoder for every odd prime of N_odd."
+    },
+    {
+      "path": "four_star_product_valuation_audit.py",
+      "blob_sha": "546a703bbdcba8ded0e6f0b12679cc6cf760dc8f",
+      "size_bytes": 3242,
+      "kind": "verification_script",
+      "description": "Bounded exact regression of M-114 across 800 admissible local valuation states through endpoint valuation 16."
     }
   ]
 }
