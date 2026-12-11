@@ -1,3 +1,11 @@
+## M-137 — singular matching/face core diagonal-atom residues modulo 8
+
+**Statement.** For every hypothetical primitive perfect cuboid with singular matching/face gcd matrix, \(q_A\equiv1\pmod8\); \(q_C\equiv5\pmod8\) iff \(v_2(B)=2\), and \(q_B\equiv5\pmod8\) iff \(v_2(C)=2\). Hence \(q_B,q_C\) are never both 5 modulo 8.
+
+**Evidence/status.** Exact hand proof by composing M-133's overlap-factor congruences and M-134's singular residual-coordinate classification with the three primitive face-triangle hypotenuse residues. Primary-source checks read Roberts (2010) and Plick (2017); neither states this atom-level allocation. Candidate novel synthesis relative to the inspected corpus, not an absolute priority certificate.
+
+**Limit.** Restricted to the singular matching/face stratum. It does not eliminate that stratum, prove E1, or prove perfect-cuboid nonexistence.
+
 ## M-136 — two-adic strengthening of all-odd T-branch determinant energy
 
 **Statement.** In the all-odd rank-two Kummer-T branch with q_B,q_C>1, δ₂≥3, and nonsingular C_MF, det(C_FB)det(C_MF) ≥ 30,720 Δ_A R² if λ_A=1, and ≥706,560 Δ_A R² if λ_A>1.
