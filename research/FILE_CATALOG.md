@@ -771,3 +771,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - `e1_parameter_product_gcd_audit.py` — bounded exact regression audit for the complementary-difference identity and conditional gcd law.
 
 - `THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md` — M-116: exact pairwise factorization of the three primitive matching-derived hypotenuses through three atom-normalized face diagonals; their product is an explicit integer square. Candidate novelty relative to the inspected literature corpus; no nonexistence conclusion.
+
+
+## Six-triangle prime-incidence synthesis
+- [M-119 diagonal-prime isolation theorem](../SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md) — every body-diagonal prime is absent from the matching-hypotenuse block and occupies exactly two or three body hypotenuses; triple occupancy is precisely the residual content \(T\).
