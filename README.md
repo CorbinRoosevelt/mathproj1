@@ -49,3 +49,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-96: shared 3/5 support channel](LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md) — the BC atom is the only possible overlap of legacy (c_1) and fifth-factor weighted sums.
 
 - [M-97: full legacy Gaussian twist dictionary](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md) — all three legacy twist squareclasses match the physical opposite-edge coordinates.
+
+- [M-98: B-star transversal of the legacy twist matchings](LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md) — one B-star atom (e,v,q_B) from each opposite pair.
