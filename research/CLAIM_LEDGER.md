@@ -523,3 +523,8 @@ This identifies the three modular twist squareclasses with the three physical op
 ## M-102 — exceptional-prime support in modular \(X(8)\) coordinates
 
 M-101 gives modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(d_3\sim\{v,q_C\}\). If \(5\) divides a fifth-factor weighted sum, M-92 forces \(5\mid B\), and M-75 places the unique 5-atom in \(\{e,q_B,v\}\). It therefore selects \(d_1,d_2,d_3\), respectively; M-100 then gives the two-of-three \(W\)-support table. At 3, a common weighted-sum/twist divisor can only occur through \(d_1/e\) or \(d_3/v\); \(d_2/u\) is excluded. See [M-102](../LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
+
+
+## M-103 — E1 signatures in the modular exceptional-prime channels
+
+If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict its unique atom to \(e,q_B,v\). The E1 normalization support is \(000/111\) for \(e\) or \(v\), and \(010\) for \(q_B\); hence only \(000,010,111\) remain. At 3, all three E1 normalization gcds \(h_i=gq_i\) have equal valuation because \(3\nmid q_Aq_Bq_C\). See [M-103](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
