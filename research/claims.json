@@ -15,15 +15,16 @@
   "claims": [
     {
       "id": "M-147",
-      "statement": "In the M-146 product-only branch, the exact local valuation table gives h_{1,z}=gcd(q_A,d_{++})=:q_A^{++}, where q_A=gcd(A,G)=gcd(z,D+G). Under the E1 square condition, q_A=q_A^{++}q_A^{+-}q_A^{-+}, with q_A^{++}|r_- and q_A^{+-}q_A^{-+}|r_+, for the coprime roots R/(q_Bq_C)=r_+^2 and L/(q_Bq_C)=r_-^2. Consequently z_{++}=q_A^{++}r_{++}^2.",
+      "statement": "In the M-146 product-only branch, h_{1,z}=gcd(q_A,d_{++})=:q_A^{++}. Under E1, q_A=q_A^{++}q_A^{+-}q_A^{-+}, gcd(q_A,r_-)=q_A^{++}=h_{1,z}, and gcd(q_A,r_+)=q_A^{+-}q_A^{-+}, for the coprime roots R/(q_Bq_C)=r_+^2 and L/(q_Bq_C)=r_-^2. Combining with M-141 gives the full three-atom overlap gcd(Q,r_+r_-)=q_A*Delta_B*Delta_C, where Q=q_Aq_Bq_C and Delta_X=gcd(q_X,T). Also z_{++}=q_A^{++}r_{++}^2.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid in the corrected product-only branch of M-146. The root allocation additionally uses the E1/perfect-space-diagonal square condition. Not asserted for arbitrary triples satisfying only the product-only radicand-square equation.",
-      "evidence": "Complete hand proof by comparing the strict-gap and three equal-gap local valuation cases for each odd p|d_{++}; the E1 root allocation follows from the exact signed Gaussian gcd identities and Peschmann's square divisibilities. The companion audit passed 6,420 local profiles checking the valuation transfer and gcd exponents. The audit is a transcription regression, not an independent proof of the source table or cuboid realizability.",
+      "evidence": "Complete hand proof by comparing the strict-gap and three equal-gap local valuation cases for each odd p|d_{++}; the E1 root allocation follows from the exact signed Gaussian gcd identities and Peschmann's square divisibilities. The companion audit passed 6,420 local profiles checking the valuation transfer and gcd exponents. The audit is a transcription regression, not an independent proof of the source table or cuboid realizability. Since r_+,r_- are coprime, the q_A divisibilities give exact q_A root gcds; M-141 supplies the q_B/q_C root gcds, yielding the three-atom overlap identity.",
       "depends_on": [
         "P-02",
         "M-41",
         "M-44",
-        "M-146"
+        "M-146",
+        "M-141"
       ],
       "source_files": [
         "PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
