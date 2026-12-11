@@ -1,3 +1,7 @@
+## M-154: M-153 balanced ordinary-edge prime to simultaneous square conditions
+
+M-153 isolates p|U₂W₁ with p∤U₁V₁V₂ as the missing balanced ordinary-edge profile. The Master condition is (V₁U₂)²+(U₁V₂)²=t² and the space-diagonal condition is (W₁U₂)²+(U₁V₂)²=s². At this p, U₁V₂ is a unit while V₁U₂ and W₁U₂ are divisible by p, so Hensel at 1 makes both normalized radicands local squares automatically. The Euclid identity W₁²−V₁²=U₁² gives s²−t²=(U₁U₂)², forcing the exact signed congruence s≡±t mod p^{2v_p(U₂)} with exact valuation 2v_p(U₂). This shows that a local one-prime valuation contradiction cannot supply the missing M-153 bridge. Any repair of M-143/M-144 must use global information. Full proof: BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md.
+
 ## M-152: triple-incidence parity support to the L-root
 
 M-150 gives the squareclass `[J(h1)]=[h1,z gcd(h1,z,Omega_A) gcd(h1,z,Delta_A)]`, whose every representative prime is supported on `h1,z`. M-147 identifies that exact coordinate content with `gcd(q_A,d_{++})`; M-148 identifies it with `gcd(h1,r_-)` and proves it coprime to `r_+`. Therefore `sf(J(h1))` divides the L-root and is coprime to the R-root. This is a synthesis/corollary, not an independent obstruction. Full proof: TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md.
