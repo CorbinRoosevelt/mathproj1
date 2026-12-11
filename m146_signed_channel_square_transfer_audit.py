@@ -47,6 +47,7 @@ def main() -> None:
         check(0, 0, 0, e, e, ("outside-m", e))
         checked += 1
 
+    assert checked == 2385, checked
     print(f"PASS: {checked} exact local exponent cases")
 
 
