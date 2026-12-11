@@ -1,3 +1,11 @@
+## M-138 — universal two-adic synchronization of the diagonal gcd atoms
+
+For every hypothetical primitive perfect cuboid, there is one σ∈{1,5} such that
+\[
+(q_A,q_B,q_C)\equiv(\sigma,\sigma\chi(v_2(C)),\sigma\chi(v_2(B)))\pmod8,
+\]
+where \(\chi(k)=5\) for \(k=2\) and \(1\) for \(k\ge3\). Thus all three diagonal atoms have the same residue unless one even edge has valuation exactly 2; in that case the atom opposite that edge is the unique one with the opposite residue. In particular, the E1 common content \(H=q_Bq_C\) is always 5 mod 8 iff \(\min(v_2(B),v_2(C))=2\), and otherwise 1 mod 8. The proof composes M-133/M-135 with all three primitive face triangles, recovers M-137 on the singular stratum, and gives a new E1 residue refinement. Exact hand proof; candidate novel synthesis relative to primary-source checks of Korec (1992), Roberts (2010), Plick (2017), and AMRAL (2026), not an absolute priority certificate. It does not prove E1 or cuboid nonexistence. Full proof: [M-138](../UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md).
+
 ## M-137 — singular matching/face core diagonal-atom residues modulo 8
 
 In every hypothetical primitive perfect cuboid whose matching/face gcd matrix is singular, \(q_A\equiv1\pmod8\), \(q_C\equiv5\pmod8\) exactly when \(v_2(B)=2\), and \(q_B\equiv5\pmod8\) exactly when \(v_2(C)=2\). Thus the two latter atoms are never both 5 mod 8. This is the atom-level pullback of M-133/M-134 through the three primitive face triangles; it is a universal necessary condition, not an elimination. Exact hand proof; candidate novel synthesis after primary-source checks of Roberts (2010) and Plick (2017), not an absolute priority certificate. Full proof: [M-137](../SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md).
