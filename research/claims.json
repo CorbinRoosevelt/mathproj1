@@ -1622,6 +1622,27 @@
         "Does not prove a global Selmer obstruction or exclude perfect cuboids.",
         "External priority of the repository-specific cross-coordinate synthesis has not been established."
       ]
+    },
+    {
+      "id": "M-97",
+      "statement": "For every hypothetical primitive perfect cuboid, the total exponent of primes p≡7 mod 8 across the three normalized face-leg-square differences has parity determined exactly by the Vandermonde sign of (A,B,C), twisted by the 2-adic ordering of B,C: (-1)^Omega_7 = eta_BC sgn((A-B)(A-C)(B-C)).",
+      "status": "hand_proof_in_scope",
+      "scope": "All hypothetical primitive perfect cuboids with integral body diagonal; branch-independent three-face parity synthesis.",
+      "evidence": "Universal hand proof by multiplying the three M-96 facewise inert-prime parity identities; finite audit of all six strict size orderings and both 2-adic orientations.",
+      "depends_on": [
+        "M-96"
+      ],
+      "source_files": [
+        "THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md",
+        "three_face_inert_parity_audit.py",
+        "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not identify common prime divisors across the three face differences.",
+        "Does not show these 7 mod 8 primes divide N or a physical gcd atom.",
+        "Does not yield a Selmer obstruction or exclude perfect cuboids.",
+        "External priority of this cross-face synthesis has not been separately surveyed."
+      ]
     }
   ],
   "consolidation": {
