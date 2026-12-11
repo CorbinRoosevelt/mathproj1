@@ -2203,13 +2203,14 @@
     },
     {
       "id": "M-116",
-      "statement": "For every hypothetical primitive perfect cuboid, the three primitive matching-derived hypotenuses h_A=EF/(uvq_Bq_C), h_B=EG/(veq_Aq_C), h_C=FG/(ueq_Aq_B) factor pairwise through positive integers x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A): h_A=x_E x_F, h_B=x_E x_G, h_C=x_F x_G. Consequently h_A h_B h_C=(x_E x_F x_G)^2 is an integer square.",
+      "statement": "For every hypothetical primitive perfect cuboid, the three primitive matching-derived hypotenuses h_A=EF/(uvq_Bq_C), h_B=EG/(veq_Aq_C), h_C=FG/(ueq_Aq_B) factor pairwise through positive integers x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A): h_A=x_E x_F, h_B=x_E x_G, h_C=x_F x_G. Consequently h_A h_B h_C=(x_E x_F x_G)^2 is an integer square. Composing with M-83 gives gcd(N,x_E x_F x_G)=1 for N=sf(ABCD/2): every odd p|N is on a normalized leg, not a primitive hypotenuse, and all three cross-factors are odd.",
       "status": "hand_proof_in_scope",
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, using the standard six pairwise-coprime physical gcd atoms and the three matching-derived triangles.",
-      "evidence": "Hand proof: six-atom pairwise coprimality and the Pythagorean equations give vq_C|E, uq_B|F, eq_A|G; substitution into the exact matching normalizers yields the three pairwise products.",
+      "evidence": "Hand proof: six-atom pairwise coprimality and the Pythagorean equations give vq_C|E, uq_B|F, eq_A|G; substitution into the exact matching normalizers yields the three pairwise products. The coprimality corollary uses M-83's branch-independent valuation-leader theorem: each odd p|N divides one leg in each matching triangle, while a primitive Pythagorean hypotenuse is coprime to its legs.",
       "depends_on": [
         "M-14",
         "M-76",
+        "M-83",
         "M-105"
       ],
       "source_files": [
@@ -2221,12 +2222,13 @@
       "gaps": [
         "The identity is a necessary arithmetic constraint, not a contradiction and not a proof that any individual matching hypotenuse is square.",
         "It applies only when the space diagonal is integral.",
-        "Literature novelty is provisional relative to the inspected sources; no exhaustive MathSciNet/zbMATH or multilingual priority search has been completed."
+        "Literature novelty is provisional relative to the inspected sources; no exhaustive MathSciNet/zbMATH or multilingual priority search has been completed.",
+        "The gcd(N,x_E x_F x_G)=1 corollary depends on the branch-independent M-83 valuation-leader theorem."
       ],
       "literature_assessment": {
         "novelty": "candidate_novel_synthesis_relative_to_inspected_corpus",
         "prior_art": "The inspected sources contain the three matching-derived Pythagorean triangles, their congruent-number parameters, and the square product of their gcd normalizers, but no exact pairwise factorization of their primitive hypotenuses was located.",
-        "connection": "The six physical gcd atoms produce three cross-factors whose pairwise products are precisely the three primitive matching hypotenuses.",
+        "connection": "The six physical gcd atoms yield three pairwise face-diagonal cross-factors; M-83 further shows their product is coprime to the congruent-number squarefree invariant N.",
         "confidence": "moderate",
         "caveats": [
           "Elementary consequence of the six-atom normalizer formulas once those are established.",
