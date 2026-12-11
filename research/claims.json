@@ -1524,6 +1524,44 @@
         "The incidence lower bound is sharp as an abstract support pattern; no stronger bound of five primes follows from this count alone.",
         "Does not exclude any cuboid or prove realization of the abstract sharpness pattern."
       ]
+    },
+    {
+      "id": "M-94",
+      "statement": "Assuming M-80 and omega(N_odd)=4, the four odd primes of N_odd have a rigid support pattern: exactly one is a singleton among A,B,C and also divides D; the other three have pair supports; D is a pure power of that unique diagonal prime p_D, p_D≡1 mod 4, and (up to B/C interchange) the pair-support multiset is {AB,AC,BC}, {AB,AC,AC}, or {AB,AB,AC}.",
+      "status": "conditional",
+      "scope": "Equality case omega(N_odd)=4 for a hypothetical primitive perfect cuboid with integral body diagonal; conditional on the externally source-inspected M-80 edge-prime theorem.",
+      "evidence": "Hand proof from the M-80 incidence lower bounds, pairwise coprimality of the six physical gcd atoms, D>1, and reduction of D^2=X^2+Y^2+Z^2 modulo the unique diagonal prime. Exhaustive finite support audit verifies the three equality patterns.",
+      "depends_on": [
+        "M-80",
+        "M-83",
+        "M-93"
+      ],
+      "source_files": [
+        "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+        "four_prime_equality_rigidity_audit.py",
+        "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "VALUATION_LEADER_STAR_THEOREM_2026-12-10.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md"
+      ],
+      "source_ids": [
+        "SRC-YACHI"
+      ],
+      "gaps": [
+        "Conditional on M-80, whose external Lean source was inspected but not rebuilt here.",
+        "Does not prove omega(N_odd)>=5 or rule out the three rigid equality patterns.",
+        "The finite script audits the support combinatorics, not cuboid realization or nonexistence.",
+        "External priority for this exact equality-case classification has not been separately established."
+      ],
+      "literature_assessment": {
+        "novelty": "repository_level_conditional_equality_case_rigidity_external_priority_unchecked",
+        "prior_art": "M-93 supplies the conditional four-prime lower bound; M-83 supplies the prime-local weighted K4 star. This claim classifies the equality case by incorporating the requirement that D>1 and every prime of D must occur in N_odd.",
+        "connection": "M-93's seven edge-prime incidences force one singleton and three pair supports at equality. The singleton must be the unique diagonal-spoke prime, forcing D to be a pure power; the cuboid equation forces that prime to be 1 mod 4.",
+        "confidence": "high",
+        "caveats": [
+          "This is a conditional rigidity theorem, not a stronger unconditional prime-count bound.",
+          "The three formal support patterns are necessary configurations only; no realization is claimed."
+        ]
+      }
     }
   ],
   "consolidation": {
