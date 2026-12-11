@@ -1,5 +1,5 @@
 ## E1 square-root allocation of face/body overlap and Smith resonance (M-141)
-- [M-141 E1 square-root allocation theorem](../E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — the q_B/q_C part \(\Delta_B\Delta_C\) of the nine-hypotenuse diagonal overlap is exactly the gcd of \(H=q_Bq_C\) with the product of the two coprime E1 square roots; every resonance prime's full atom prime power is assigned to exactly one root.
+- [M-141 E1 square-root allocation theorem](../E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — the q_B/q_C part \(\Delta_B\Delta_C\) of the nine-hypotenuse diagonal overlap is exactly the gcd of \(H=q_Bq_C\) with the product of the two coprime E1 square roots; this rewrites the M-140 2-, 3-, and 4-fold energies through those roots, and every resonance prime's full atom power is assigned to one root.
 
 ## Complete higher gcd-energy spectrum (M-140)
 - [M-140 complete higher gcd-energy spectrum](../NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact products of gcds over every k-subset of the nine primitive hypotenuses; the spectrum isolates the coprime matching-content R and residual diagonal overlap Delta, and proves the three-fold energy is DZ times a square.
