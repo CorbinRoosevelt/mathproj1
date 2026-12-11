@@ -1,3 +1,6 @@
+## Six-leg / eighteen-network squareclass closure audit
+- [Exact closure and redundancy audit](../SIX_LEG_EIGHTEEN_NETWORK_SQUARECLASS_CLOSURE_AUDIT_2026-12-11.md) — M-172 and M-173 yield [L6]=[2N], with the atom class P cancelling. This is already implicit in M-161's direct product formula, so it is recorded as a cross-network consistency result rather than a new M-theorem. Targeted literature search found no exact external statement; no obstruction follows.
+
 ## Eighteen-triangle aggregate squareclass and valuation law (M-172)
 - [M-172 theorem](../EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md) — exact product of all nine primitive triangle areas and all nine primitive hypotenuses is `2EFGZ(D²ZW)²`; for every odd physical-support prime, the combined valuation is `6t` on singleton support and `6 max(r,s)+min(r,s)` on a two-coordinate atom. Its squareclass parity detects the smaller endpoint valuation. Hand-proved synthesis of M-107/M-112/M-121/M-139/M-142/M-163/M-167; targeted literature search found no equivalent statement.
 
