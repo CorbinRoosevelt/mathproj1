@@ -807,9 +807,9 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "kind": "research_note",
-      "description": "Expanded research-tool literature atlas with second-pass X(4), class-group, Picard ball-quotient, and Sato-source crosswalk.",
-      "blob_sha": "04dc3e6efa668128918ce50478c8d8759663ae59",
-      "size_bytes": 27247
+      "description": "Expanded research-tool literature atlas with second-pass X(4), class-group, Picard ball-quotient, and Sato-source crosswalk. Reconciled with the consolidated main-branch code inventory.",
+      "blob_sha": "8de73fdc6e3f08bc205972828512033440a518ab",
+      "size_bytes": 28324
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
@@ -821,9 +821,9 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "ad440d0e729eb3fdfeaa3efe6197c266160a75b8",
-      "size_bytes": 26388,
-      "description": "Implementation-level literature supplement extended with X(4), PARI class-group certification, Picard modular uniformization, Sato tagged code, and genus-two/rank-three tool audits."
+      "blob_sha": "d1c5b2552e5a29e338de46d674fc2dd82cc2ffb5",
+      "size_bytes": 38894,
+      "description": "Implementation-level literature supplement extended with X(4), PARI class-group certification, Picard modular uniformization, Sato tagged code, and genus-two/rank-three tool audits. Reconciled with the consolidated main-branch code inventory."
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
