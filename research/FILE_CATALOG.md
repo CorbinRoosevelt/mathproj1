@@ -2,6 +2,21 @@
 
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
+## Incoming global constraints and supporting audits
+
+- `ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md` — M-107, odd total valuation across the six matching-triangle normalized legs.
+- `odd_six_leg_product_parity_audit.py` — bounded support-pattern regression for M-107.
+- `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-108, conditional four-prime lower bound from M-80 and the incidence count.
+- `four_odd_prime_global_bound_audit.py` — finite incidence/support-count audit for M-108.
+- `FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md` — M-109, conditional classification of the four-prime equality case.
+- `four_prime_equality_rigidity_audit.py` — exhaustive support-pattern audit for M-109.
+- `FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-110, conditional five-prime lower bound using Korec 1992 Theorem 5.1.
+- `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` — simultaneous six-leg endpoint-divisor identities derived from M-83.
+- `global_star_divisor_audit.py` — bounded valuation-support regression for the star-divisor identities.
+- `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` — M-111, orientation-sensitive inert-prime parity in the exceptional fifth-half weighted pair.
+- `exceptional_weighted_sum_inert_prime_audit.py` — primitive-triple residue/valuation regression through hypotenuse 5000.
+- `LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md` — bounded prior-art comparison for the global star-divisor formulation.
+
 ## Theorem consolidation
 - NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md — primary-source prior-art and family-by-family novelty audit for M-75–M-81; records known ingredients, candidate new cross-coordinate connections, evidence limits, and follow-up comparisons.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.

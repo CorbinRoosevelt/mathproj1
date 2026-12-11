@@ -281,3 +281,15 @@ For \(p=5\) dividing a fifth-factor weighted sum, M-92 and M-75 place the unique
 ## Component crosslink M-103 (2026-12-10)
 
 If 5 divides a fifth-factor weighted sum, the unique atom lies in \(\{e,q_B,v\}\), so the E1 support patterns reduce to \(000,010,111\). At 3, the three E1 normalization gcds have equal valuation because the q-atoms are 3-units. See LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md.
+
+
+## M-107–M-111 global constraint crosslinks
+
+- **M-107:** odd total valuation of the product of the six normalized matching-triangle legs at every odd prime of (N); a scalar corollary of M-83.
+- **M-108:** conditional (omega(N_{\rm odd})\ge4) from M-80 edge-prime incidences and primitivity.
+- **M-109:** conditional classification of the four-prime equality case; it forces a prime-power body diagonal.
+- **M-110:** conditional (omega(N_{\rm odd})\ge5) by composing M-108/M-109 with Korec 1992, Theorem 5.1.
+- **M-111:** orientation-sensitive inert-prime parity in the fifth elliptic half, with parity (1_{C>A}).
+
+The exact statements, scope limits, and audits are in ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md, FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md, FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, and EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md. These do not establish nonexistence; M-108–M-110 remain conditional on external M-80.
+

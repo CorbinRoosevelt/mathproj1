@@ -40,6 +40,17 @@ The Lean/Mathlib scaffold is in `Mathproj/`, with project configuration at the r
 
 See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md) for the exact merge strategy, preserved branch heads, path-level conflict handling, and post-merge checks.
 
+## Incoming global constraints integrated from the research branch
+
+- [M-107: six matching-leg product parity](ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md) — for every odd prime dividing (N=\operatorname{sf}(ABCD/2)), the total valuation across the six normalized matching-triangle legs is odd.
+- [M-108: four-prime lower bound](FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — conditional on the external M-80 edge-prime theorem, (\omega(N_{\rm odd})\ge4).
+- [M-109: four-prime equality rigidity](FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md) — conditional classification of the equality case, forcing a prime-power body diagonal.
+- [M-110: five-prime lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — conditional on M-80 and Korec 1992 Theorem 5.1, (\omega(N_{\rm odd})\ge5).
+- [M-111: inert-prime parity in the fifth elliptic half](EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md) — the (7\bmod8) valuation parity of the exceptional weighted pair records whether (C>A).
+- [Global star-divisor constraint](GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md) and [prior-art audit](LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md) — packages M-83 into six simultaneous endpoint-divisor identities and records the literature comparison.
+
+Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audit.py`, `four_prime_equality_rigidity_audit.py`, `global_star_divisor_audit.py`, and `exceptional_weighted_sum_inert_prime_audit.py`. These are bounded regressions, not cuboid searches or nonexistence proofs.
+
 ## New cross-program matrix synthesis
 
 - [M-94: shared triangle-incidence operator](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md) — the physical derived-triangle and genus-five fifth-factor maps both factor through the same K3 incidence matrix; the arithmetic input map remains open.

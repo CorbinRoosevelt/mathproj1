@@ -621,3 +621,15 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 ## M-106 — global E1 prime allocation
 
 Added GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md. It composes the exact E1 gcd split, automatic q_B/q_C residual parity, and the branch-specific signed q_A Gaussian channel. The result says that q_B/q_C primes cannot be odd-exponent E1 blockers; remaining obstruction primes lie outside H=q_Bq_C. It is a necessary-condition synthesis, not an E1 proof. The all-odd rank-two T restriction on q_A signs is not extended to other branches.
+
+
+## Integrated global constraints M-107–M-111 (2026-12-11)
+
+- **M-107 — six-leg product parity.** For each odd prime (pmid N=\operatorname{sf}(ABCD/2)), the product of the six normalized matching-triangle legs has odd (p)-adic valuation. This is a scalar consequence of M-83's valuation-leader star, not a contradiction.
+- **M-108 — four-prime lower bound.** Conditional on M-80's externally source-inspected edge-prime bounds, (\omega(N_{\rm odd})\ge4) by the seven-incidence count across the three edges. The count is sharp as an abstract support pattern.
+- **M-109 — equality rigidity.** Conditional on M-80 and (\omega(N_{\rm odd})=4), the body diagonal must be a prime power and the remaining edge-prime supports have one of three patterns.
+- **M-110 — five-prime lower bound.** Korec 1992, Theorem 5.1 excludes the prime-power diagonal forced by M-109, so (\omega(N_{\rm odd})\ge5), still conditional on M-80.
+- **M-111 — fifth-half inert-prime parity.** For the exceptional weighted pair (VE\pm UG), the total (7\bmod8) valuation parity is exactly (1_{C>A}). It does not force this prime into (N) or a physical gcd atom.
+
+The global star-divisor note packages M-83 into (\gcd(N_{\rm odd},L_{XY})=N_XN_Y) for all six normalized matching-triangle legs. The prior-art note compares this formulation with Roberts (2010), Plick (2017), and van Luijk's reviewed thesis. All five results have explicit scope and dependency limits in the claim ledger; M-108–M-110 remain conditional on M-80. See the five theorem notes and bounded audit scripts catalogued in `research/FILE_CATALOG.md`.
+

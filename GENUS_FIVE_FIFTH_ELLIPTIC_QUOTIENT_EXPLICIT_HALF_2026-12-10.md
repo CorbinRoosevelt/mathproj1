@@ -266,3 +266,12 @@ This gives a precise boundary for coupling the exceptional fifth-half parity to 
 - M-89's Hadamard table isolates the triple-character genus-two quotient from the six weight-one/weight-two Kummer sums; M-90 supplies the missing complementary elliptic half and its weighted Kummer input.
 
 - FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md — exact affine dependence of the fifth-factor Kummer vector on the other four (M-91).
+
+
+## M-111 crosslink: orientation-sensitive inert-prime parity
+
+The exceptional weighted pair (K_{UV}^{\pm}=VE\pm UG) has exact inert-prime parity
+[
+\sum_{p\equiv7\ (8)}(v_p(K_{UV}^+)+v_p(K_{UV}^-))\equiv1_{\{C>A\}}\pmod2.
+]
+This follows because (U=A/u) is odd, (V=C/u) is even, (V^2-U^2\equiv7\pmod8), and each odd prime divisor of a primitive Pythagorean leg-square difference is (1) or (7\pmod8). The other two weighted sum/difference products are squares. Full proof and audit: `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md`.

@@ -111,3 +111,13 @@ The committed \`legacy_gaussian_twist_atom_crosswalk_audit.py\` routine was inde
 ## M-97 symbolic identity audit (2026-12-10)
 
 The committed \`legacy_gaussian_full_twist_opposite_edge_audit.py\` routine was independently executed in the analysis session with SymPy. The two Gaussian norm identities and the two weighted numerator factorizations pass modulo \(D^2=A^2+B^2+C^2\), as do the \(s^2\pm1\) numerator reductions. This verifies the polynomial algebra only; the prime-by-prime gcd valuation argument and Gaussian square orientation are the hand proof in M-97.
+
+
+## M-107–M-111 bounded audit status (2026-12-11)
+
+- `odd_six_leg_product_parity_audit.py` — bounded singleton/two-vertex valuation-pattern regression for M-107 (endpoint valuations through 12). The hand valuation argument is the proof; no cuboid realization is tested.
+- `four_odd_prime_global_bound_audit.py` — finite incidence-count/sharpness audit for M-108. It does not verify external M-80.
+- `four_prime_equality_rigidity_audit.py` — exhaustive abstract support-pattern audit for M-109. It does not establish that any pattern is cuboid-realizable.
+- M-110 is a composition of M-108, M-109, and Korec 1992 Theorem 5.1; it has no separate computational proof.
+- `exceptional_weighted_sum_inert_prime_audit.py` — 792 primitive Pythagorean triples with hypotenuse at most 5000 passed the residue and orientation-sensitive (7\bmod8) valuation-parity checks for M-111. This is a regression test; the universal proof is the primitive-triple argument in the theorem note.
+

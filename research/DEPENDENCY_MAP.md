@@ -612,3 +612,21 @@ q_B=\gcd(B,F)=\gcd(B,D),\quad
 q_C=\gcd(C,E)=\gcd(C,D).
 \]
 This is an exact gcd lemma applied to the three face/body Pythagorean identities. It validates the atom-level composition M-97 \(\to\) M-101 \(\to\) M-102/M-103.
+
+
+## Integrated global-constraint dependency chain M-107–M-111
+
+M-83's weighted valuation-leader star yields M-107: for every odd prime dividing (N=\operatorname{sf}(ABCD/2)), the total valuation across the six normalized matching-triangle legs is odd. Separately, external M-80 edge-prime bounds give M-108, the conditional incidence lower bound (\omega(N_{\rm odd})\ge4). M-109 classifies the equality case and forces a prime-power body diagonal. Korec 1992, Theorem 5.1 excludes that case, giving M-110: (\omega(N_{\rm odd})\ge5), still conditional on M-80. The dependency is therefore
+[
+M	ext{-}80+M	ext{-}83\Longrightarrow M	ext{-}108
+\Longrightarrow M	ext{-}109
+\xrightarrow{\text{Korec 5.1}}M	ext{-}110.
+]
+M-107 is a separate scalar consequence of M-83, not an extra edge in the prime-count argument.
+
+M-111 comes from the primitive A-C face triangle and M-90's identity
+[
+(VE+UG)(VE-UG)=(V^2-U^2)B^2.
+]
+It forces the inert (7\bmod8) valuation parity of the exceptional fifth-half weighted pair to equal (1_{C>A}). This does not imply the prime divides (N) or a physical gcd atom and is not connected to M-108–M-110 without a new divisibility theorem.
+

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -1880,6 +1880,107 @@
       "gaps": [
         "Does not prove either normalized E1 factor is nonsquare; simultaneous master-hit quartic and six-Gaussian shared-side constraints remain unresolved.",
         "The q_A signed statement does not extend beyond the stated all-odd rank-two T branch."
+      ]
+    },
+    {
+      "id": "M-107",
+      "statement": "For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. Hence gcd(N_odd, product of the six normalized legs)=N_odd.",
+      "status": "hand_proof_in_scope",
+      "scope": "Odd primes dividing the squarefree part of ABCD/2 for every hypothetical primitive perfect cuboid with integral body diagonal; the six matching-triangle normalized legs.",
+      "evidence": "Universal singleton/two-vertex support calculation from the valuation-leader star theorem; bounded audit through endpoint valuation 12.",
+      "depends_on": [
+        "M-83"
+      ],
+      "source_files": [
+        "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+        "odd_six_leg_product_parity_audit.py"
+      ],
+      "gaps": [
+        "No restriction at p=2 or primes outside N.",
+        "Does not imply the six-leg product divided by N_odd is a global square.",
+        "No nonexistence or simultaneous realization conclusion."
+      ]
+    },
+    {
+      "id": "M-108",
+      "statement": "Assuming the external M-80 edge-prime theorem, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=4 by counting at least seven odd-prime incidences across A,B,C and using primitivity.",
+      "status": "conditional",
+      "scope": "Odd squarefree part of ABCD/2 for a hypothetical primitive perfect cuboid; conditional on M-80.",
+      "evidence": "Hand incidence count plus bounded combinatorial audit of the support bound.",
+      "depends_on": [
+        "M-80",
+        "M-83"
+      ],
+      "source_files": [
+        "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "four_odd_prime_global_bound_audit.py"
+      ],
+      "gaps": [
+        "M-80 is external and was source-inspected but not rebuilt locally.",
+        "Incidence bound is sharp as an abstract support pattern.",
+        "Not a nonexistence theorem."
+      ]
+    },
+    {
+      "id": "M-109",
+      "statement": "Assuming M-80 and omega(N_odd)=4, exactly one prime supported on a singleton edge among A,B,C also divides D; the other three primes each divide exactly two edges. Consequently D is a prime power p_D^d, p_D=1 mod 4, and the three pair-support primes have one of three listed patterns up to swapping the even edges.",
+      "status": "conditional",
+      "scope": "Equality case omega(N_odd)=4 for a hypothetical primitive perfect cuboid; conditional on M-80.",
+      "evidence": "Hand support classification from primitivity, atom coprimality, and the cuboid equation; bounded exhaustive support-pattern audit.",
+      "depends_on": [
+        "M-80",
+        "M-108"
+      ],
+      "source_files": [
+        "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+        "four_prime_equality_rigidity_audit.py"
+      ],
+      "gaps": [
+        "Conditional on external M-80.",
+        "Classifies an equality case only; no realization or contradiction for omega>=5.",
+        "Korec is needed for the subsequent five-prime bound."
+      ]
+    },
+    {
+      "id": "M-110",
+      "statement": "Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=5, because the four-prime equality case would force a prime-power body diagonal.",
+      "status": "conditional",
+      "scope": "Odd squarefree part of ABCD/2 for a hypothetical primitive perfect cuboid; conditional on M-80 and Korec 1992 Theorem 5.1.",
+      "evidence": "Composition of M-108, M-109, and Korec's published prime-power body-diagonal exclusion.",
+      "depends_on": [
+        "M-80",
+        "M-108",
+        "M-109"
+      ],
+      "source_files": [
+        "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md"
+      ],
+      "gaps": [
+        "M-80 remains external and not locally rebuilt.",
+        "Korec's theorem is prior art.",
+        "No nonexistence theorem; cases with five or more primes remain open."
+      ]
+    },
+    {
+      "id": "M-111",
+      "statement": "For each normalized primitive face triangle, every odd prime dividing the signed odd-leg-square minus even-leg-square is 1 or 7 mod 8, and the parity of the total 7-mod-8 valuation in its absolute value is 1 exactly when the odd leg is shorter. On the A-C face, the exceptional fifth-half weighted pair VE±UG inherits parity 1_{C>A}.",
+      "status": "hand_proof_in_scope",
+      "scope": "All three normalized face triangles of every hypothetical primitive perfect cuboid with integral body diagonal; fifth elliptic-half weighted-sum interpretation in the standard genus-five/master coordinates.",
+      "evidence": "Hand proof from primitive Pythagorean parity and quadratic reciprocity, composed with M-90's exact weighted sum-difference identity; bounded factorization regression through hypotenuse 5000.",
+      "depends_on": [
+        "M-90"
+      ],
+      "source_files": [
+        "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+        "exceptional_weighted_sum_inert_prime_audit.py",
+        "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+        "GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md"
+      ],
+      "gaps": [
+        "Does not force the inert prime to divide N or a physical gcd atom.",
+        "Does not prove a global Selmer obstruction or exclude perfect cuboids.",
+        "External priority of the cross-coordinate synthesis has not been established."
       ]
     }
   ],
