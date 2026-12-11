@@ -215,3 +215,8 @@ M-91 derives the affine gluing relation for the fifth elliptic factor's Kummer v
 
 
 M-91 also composes the fifth-factor map with M-28's sparse local edge image: its rank-two linear part identifies opposite sum-K4 edges in pairs, while M-46's four-quotient map remains injective on the seven admissible local states. This is a deterministic coarsening, not new local discrimination.
+
+
+## M-94: equality rigidity in the four-prime global bound
+
+M-80 implies M-93's omega(N_odd)>=4. If equality holds, D>1 forces at least one singleton support among the four primes on A,B,C; the seven-incidence lower bound permits exactly one. It must be the only prime dividing D, so D is a pure prime power and the corresponding unique diagonal atom q_X is nontrivial. The cuboid equation modulo this prime forces p congruent to 1 mod 4. The other three prime labels have exactly three possible pair-support patterns up to swapping B,C. This is a conditional equality classification, not a five-prime bound or a nonexistence result. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its finite support audit.
