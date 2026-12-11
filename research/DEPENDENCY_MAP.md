@@ -463,3 +463,15 @@ The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six p
 ## Gaussian norm-one group prior art (Zanardo–Zannier 1991)
 
 The primitive Gaussian Pythagorean group is the norm-one torus (N_{mathbb Q(i)/mathbb Q}(z)=1) under (z=a/c+ib/c). Zanardo–Zannier's general number-field theorem decomposes its free part through conjugate split prime ideals, with a class-group correction; over (mathbb Z[i]), the PID property removes that correction and leaves split-prime generators. The global unit torsion (\{\pm1,\pm i\}) is separate from the local conjugate-prime orientation character (\rho_i) in M-42. The individual-triangle group law is established prior art; the repository's new dependency is the simultaneous six-triangle shared-side coupling and its M-53/E1 and M-42 torsion translations. See THIRD_WAVE_LITERATURE_GAUSSIAN_COMMON_HYPOTENUSE_P2Q_2026-12-10.md and LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md.
+
+
+## 0.4 Fifth-factor weighted support → Gaussian splitting → physical B-star (M-92)
+
+M-90's unique nonsquare weighted sum/difference product is
+\[
+(VE+UG)(VE-UG)=(V^2-U^2)B^2.
+\]
+For an odd prime p dividing either weighted form, p|B or p|V²−U². In the second case the primitive Euclid identity gives W²≡2U² (mod p), so p≡1,7 (mod 8). Thus p≡3,5 (mod 8) in either weighted form forces p|B, especially 5|B. Under the hypothetical perfect-cuboid setting, M-75's one-atom 5 law then puts the unique 5-atom among the three B-incident atoms v,e,q_B. M-88 identifies exactly this triple as the physical B-star genus-five cover. The exceptional p≡1 mod 8 part splits in Q(i), while p≡7 mod 8 is inert.
+
+Logical chain: M-90 product identity + primitive Euclid triangle → M-92 Legendre support dichotomy → M-75 physical one-atom 5 localization → M-88 B-star genus-five support. M-91 says the fifth Kummer vector is affine-dependent on the four earlier quotient vectors, so M-92 adds support information, not a sixth independent Kummer rank. Do not infer that 5 actually divides either weighted form; do not identify this with the q_B composition bit; do not merge the v/e ordinary-edge cases with q_B common-content.
+See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
