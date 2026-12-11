@@ -72,7 +72,7 @@ The matrix is singular if and only if at least two of
 
 > **The face/body cross-gcd matrix is singular exactly when at least two of the three diagonal atoms (q_A,q_B,q_C) divide the residual body content (T).**
 
-If it is nonsingular, then (det C_{FB}ge 2Delta).
+If it is nonsingular, then (det C_{FB}ge 8Delta).
 
 ## 3. Matching/face cross-gcd determinant
 
@@ -118,7 +118,7 @@ det C_{MF}ge0,qquad 4R^2middet C_{MF}.
 ]
 It is singular if and only if at least two of
 (epsilon_E,epsilon_F,epsilon_G) equal 1. If nonsingular, then
-(det C_{MF}ge2R^2).
+(det C_{MF}ge8R^2).
 
 ## 4. Combined determinant/overlap statement
 
