@@ -1,3 +1,5 @@
+- [M-128: E1–dual Smith resonance theorem](E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md) — the common divisor of the E1 content and both Smith middle invariants is supported on D-leading qB/qC atoms with (v_p(D)\ge2v_p(X)); its square divides both normalized determinant cubics.
+
 # Perfect-cuboid research repository
 
 - [M-127: nine-triangle residual-core Smith form and determinant-gap theorem](NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md) — both residual cross-network cores have Smith invariant factors controlled by the gcd of residual-coordinate differences; primitive-hypotenuse prime restrictions sharpen the determinant gap to 32 or 944 and force divisibility by 16.
