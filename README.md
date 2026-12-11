@@ -51,3 +51,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-97: full legacy Gaussian twist dictionary](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md) — all three legacy twist squareclasses match the physical opposite-edge coordinates.
 
 - [M-98: B-star transversal of the legacy twist matchings](LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md) — one B-star atom (e,v,q_B) from each opposite pair.
+
+- [M-99: common K3 matching interface](LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md) — the legacy twist triple is a third coordinate chart on the shared three-coordinate interface.
