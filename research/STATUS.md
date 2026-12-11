@@ -1,3 +1,7 @@
+## M-148 — full one-coordinate-content E1 root allocation
+
+M-148 proves the exact full one-coordinate-content allocation: gcd(h1,r-)=gcd(h1,d++) and gcd(h1,r+)=gcd(h1,d+- d-+); the x-, y-, and z-only pieces have separate signed-channel root placements, and the h1 part outside g is invisible to both E1 roots. It is conditional on the E1 square case and is not an E1 proof. The coordinate refinement assigns h1,x to d++/d-+, h1,y to d++/d+-, and h1,z entirely to d++; d-- receives no one-coordinate content. This composes the corrected product-only support split with the signed Gaussian square channels. Hand proof; no computation or formalization claimed. Candidate-new relative to inspected sources only. The universal E1 obstruction remains the sole primary priority. Full proof: [M-148](../PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md).
+
 ## M-147 — product-only one-coordinate content and E1 root allocation
 
 In the M-146 product-only branch, the exact local valuation cases identify the one-coordinate content of z=D-G with the d_{++}-part of the physical atom q_A=gcd(A,G):
