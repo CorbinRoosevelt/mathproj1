@@ -177,3 +177,12 @@ In these terms, the quarter-character normal form is
 [W_C]=2^\epsilon[\gcd(K_A,K_C)\gcd(K_B,K_C)]
 \]
 as squareclasses. The middle factor 2 is exactly the residual factor in (1).
+
+
+## 8. Modular \(X(8)\) form (M-101)
+
+Since the legacy parameter is exactly the modular parameter, \(d_1=2c_1,d_2=c_3,d_3=c_2\). The quarter-character normal form (1) becomes
+\[
+([W_A],[W_B],[W_C])=(d_2d_3,d_1d_3,2d_1d_2).
+\]
+Thus the fixed factor 2 is in the third modular-coordinate product. See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
