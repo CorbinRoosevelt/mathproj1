@@ -37,8 +37,8 @@ static int legendre_or_zero(i64 value, int p) {
 
 int main(int argc, char** argv) {
     const int bound = argc > 1 ? std::atoi(argv[1]) : 100;
-    if (bound < 2 || bound > 2000) {
-        std::cerr << "Choose 2 <= bound <= 2000 (128-bit audit range).\n";
+    if (bound < 2 || bound > 500) {
+        std::cerr << "Choose 2 <= bound <= 500 (tested practical range).\n";
         return 2;
     }
 
