@@ -1,3 +1,17 @@
+## M-150 — product-only content / area / hypotenuse triple-incidence energy
+
+**Statement.** In the ordered M-146 product-only branch, for n|h1, define \(\mathscr J(n)=\prod_{U\in\mathcal A_9,K\in\mathcal H_9}\gcd(n,U,K)\). Then
+\[
+\mathscr J(n)=\gcd(n_x,x_E)^{18}\gcd(n_y,x_F)^{18}n_z^9\gcd(n_z,\Omega_A)^9\gcd(n_z,\Delta_A)^{11}.
+\]
+Consequently \([\mathscr J(h_1)]=[h_{1,z}\gcd(h_{1,z},\Omega_A)\gcd(h_{1,z},\Delta_A)]\) in \(\mathbb Q^*/\mathbb Q^{*2}\).
+
+**Status/evidence.** Complete hand proof by the three one-coordinate support cases. Ordinary-edge unequal endpoint valuations give no hypotenuse contribution; equal endpoints give three hypotenuses meeting six area positions, producing exponent 18. On diagonal support the two strict orientations give respectively \(9k+9\min(k,\Omega_A)\) and \(9k+11\min(k,\Delta_A)\). The local-profile regression passed 891,760 ordinary-edge and 176,960 diagonal cases through bound 80. This is a transcription regression, not an independent proof or cuboid search; no Lean formalization claimed.
+
+**Literature assessment.** Targeted searches and inspection of Peschmann (2026), Dragan (2014), Roberts (2010), and Colman (1992) found adjacent Euclid/Gaussian/prime-support methods but no equivalent 81-term three-way gcd energy. Candidate-new relative to inspected sources only; no absolute priority claim or exhaustive MathSciNet/zbMATH, dissertation, or multilingual search.
+
+**Limit.** Necessary identity in the ordered M-146 product-only branch. It does not prove E1, eliminate the branch, force T square, or prove perfect-cuboid nonexistence. Full proof: [M-150](../PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md).
+
 ## M-149 — product-only nine-area content energy
 
 **Statement.** For a hypothetical primitive positive perfect cuboid in the ordered M-146 product-only/master-tuple branch, let h1=h1,x h1,y h1,z be its one-coordinate content, let A_9 be the nine primitive face/body/matching triangle areas, and let n|h1 with n_x=gcd(n,h_{1,x}), n_y=gcd(n,h_{1,y}), and n_z=gcd(n,h_{1,z}). Then
