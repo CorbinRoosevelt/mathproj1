@@ -27,7 +27,7 @@ def degree_vector(prime_supports):
 
 
 def meets_edge_prime_counts(degrees):
-    return tuple(sorted(degrees, reverse=True)) >= TARGETS
+    ordered = tuple(sorted(degrees, reverse=True))\n    return ordered[0] >= 3 and ordered[1] >= 2 and ordered[2] >= 2
 
 
 def run():
