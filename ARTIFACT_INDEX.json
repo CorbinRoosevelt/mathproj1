@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "676a96730fd7f25b4fec8a3ec11e45c1890165ba",
+  "snapshot_commit": "dc1268ef07ec1f59a6994e02b6d1373ea3f5a1ab",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 209,
   "artifacts": [
@@ -600,8 +600,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "7988f45fb444ef179f7c668045e237d92d130d2a",
-      "size_bytes": 3591
+      "blob_sha": "f5418a98041d6e599d29c25518da703bef473706",
+      "size_bytes": 3789
     },
     {
       "path": "replay_input_20260908.m",
@@ -617,27 +617,27 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "bb9e0f64f29b621dec9dc0e7b5e26256f16aab35",
-      "size_bytes": 11438,
+      "blob_sha": "a1d735d29488e9860d25ac8d61da54c1f66f94bc",
+      "size_bytes": 12571,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "8677a155d7a3c3ba2674c9e468b40833b6f38ce5",
-      "size_bytes": 42101,
+      "blob_sha": "3b3679dd0a2d6276c11d6e0fee5ee894dd693ac6",
+      "size_bytes": 42804,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "73ecb582e3cc2727eb854eb6119c711910dbc04c",
-      "size_bytes": 49738
+      "blob_sha": "ae5b239b24272711d223f2464aa936dc6227432d",
+      "size_bytes": 64288
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "ba64107ca2605b489f45c7339970c0542cf765e2",
-      "size_bytes": 94239
+      "blob_sha": "d4b9d14d8d5a51e4caa6f368e3c268e137e82e1e",
+      "size_bytes": 95259
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
