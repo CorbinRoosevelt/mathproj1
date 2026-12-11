@@ -105,3 +105,8 @@ This gives a uniform interpretation of the 5-adic two-of-three table and the two
 - M-100 — quarter-character normal form.
 - M-101 — exact modular \(X(8)\) parameter/twist identification.
 - [M-102 source note](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
+
+
+## E1 normalization consequence (M-103)
+
+The modular-channel table also sharpens the E1 normalization support: for 5 dividing a weighted sum, \(e/d_1\) and \(v/d_3\) give equal E1 support \(000\) or \(111\), while \(q_B/d_2\) gives \(010\). At 3, all three E1 normalization gcds have equal valuation because the q-atoms are 3-units. See [M-103](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
