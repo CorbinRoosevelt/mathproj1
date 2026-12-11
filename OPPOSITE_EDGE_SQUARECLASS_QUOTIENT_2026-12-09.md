@@ -197,3 +197,12 @@ M-97 identifies \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), hence
 [c_1c_2c_3]=[2^\epsilon XYZ].
 \]
 Because the pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\) has diagonal common-twist kernel, the total product \(XYZ\) selects the representative in that kernel fiber. The older \(Q(i)\)-twist product therefore supplies the same common-twist normalizer, up to the known 2-adic correction. See [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
+
+
+## 2026-12-10 crosslink to the genus-five \(K_3\) incidence matrix
+
+The pairwise-product map on \((X,Y,Z)\) has the additive parity matrix
+\[
+H=\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix}.
+\]
+This is exactly the \(K_3\) vertex-edge incidence matrix used in M-94 for both \(T=HO\) and \(\Phi=H\Pi\). Thus the M-20 opposite-edge quotient and the M-94 common K3 factor are the same linear operator, with the same diagonal common-twist kernel. M-99 adds the legacy Gaussian twist coordinate chart.
