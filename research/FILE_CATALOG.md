@@ -1,3 +1,5 @@
+- `E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md` — exact comparison of the E1 q_Bq_C common-content/root-gcd channels with M-117's residual body-hypotenuse gcd T; identifies the unproved valuation-gap parity bridge.
+
 # Repository file catalog
 - SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md — M-118, exact product identity coupling the three matching-derived and three body-diagonal primitive hypotenuses; its residual squareclass is the common gcd of the body hypotenuses.
 
