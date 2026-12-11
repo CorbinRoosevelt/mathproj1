@@ -1,3 +1,7 @@
+## Verification update (2026-12-11)
+
+M-80's external Lean theorem now has a successful CI core build at its theorem-introducing commit. M-108/M-109/M-110/M-113/M-115 are no longer conditional on an unbuilt input; see [the complete M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-81 remains conditional on the unverified Sato geometric input.
+
 ## M-145 — E1-root-resolved nine-triangle incidence theorem
 
 **Statement.** Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, let d_{X,±}=gcd(q_X,r_±), X=B,C, for the coprime Brahmagupta square roots R_E/H=r_+² and L_E/H=r_-². The four d-factors are pairwise coprime and d_{X,+}d_{X,-}=Delta_X. Their product Delta_B Delta_C is measured by both normalized row energies R(F_BC)/(q_Bq_C)^3 and R(M_A)/((q_A T)^3 Omega_B^3 Omega_C^3); the H_B,H_C columns recover Delta_B² and Delta_C² separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.
@@ -171,7 +175,7 @@ The active machine-readable registry now contains **7 overarching M-theorem fami
 | M-77 | F2 incidence and minimal six-observation decoder | M-69 | M-16, M-19, M-21, M-22 |
 | M-78 | Unified odd-prime torsion / genus-five Kummer fingerprint | M-70 | M-23–M-32, M-34–M-38, M-46 |
 | M-79 | Gaussian triangle network and E1 square-factor architecture | M-71, M-72 | M-39–M-42, M-44–M-45, M-47–M-54 |
-| M-80 | External edge prime-factor lower bound | M-73 | M-11 |
+| M-80 | External edge prime-factor lower bound (CI build verified) | M-73 | M-11 |
 | M-81 | Gaussian Picard lattice / orbifold-volume consistency check | M-74 | M-33 |
 
 The detailed M-01–M-54 entries later in this ledger are retained as historical component-level statements. Cite M-75–M-81 for current overarching claims and use the old IDs to identify exact sublemmas and audits.
@@ -720,15 +724,15 @@ For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-tri
 
 ### M-108 — conditional four-prime lower bound for the odd area class
 
-Assuming M-80's externally source-inspected edge-prime theorem, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=4. M-80 supplies at least seven odd-prime incidences across A,B,C; primitivity lets each prime account for at most two, giving at least four distinct odd primes. M-83 transports those same primes through the three matching-triangle valuation stars. The incidence bound is sharp as an abstract support count; this is conditional on M-80 and is not a nonexistence theorem. See FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md and its audit.
+Using M-80's externally CI-build-verified edge-prime theorem, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=4. M-80 supplies at least seven odd-prime incidences across A,B,C; primitivity lets each prime account for at most two, giving at least four distinct odd primes. M-83 transports those same primes through the three matching-triangle valuation stars. The incidence bound is sharp as an abstract support count. The external Lean input is build-verified; this is not a nonexistence theorem. See FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md and its audit.
 
 ### M-109 — four-prime equality rigidity
 
-Assume M-80 and omega(N_odd)=4. Then exactly one of the four primes is supported on a single one of A,B,C, and it must also divide D; the other three primes each divide exactly two of A,B,C. Hence D=p_D^d, exactly one diagonal gcd atom q_X=gcd(X,D)>1, and p_D=1 mod 4. Up to swapping the even edges, the three pair-support primes have patterns {AB,AC,BC}, {AB,AC,AC}, or {AB,AB,AC}. This is a conditional classification of the equality case, not an independent proof of the four-prime lower bound. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
+Suppose omega(N_odd)=4 (using the verified M-80 input). Then exactly one of the four primes is supported on a single one of A,B,C, and it must also divide D; the other three primes each divide exactly two of A,B,C. Hence D=p_D^d, exactly one diagonal gcd atom q_X=gcd(X,D)>1, and p_D=1 mod 4. Up to swapping the even edges, the three pair-support primes have patterns {AB,AC,BC}, {AB,AC,AC}, or {AB,AB,AC}. This is a hand-proved classification of the equality case, not an independent proof of the four-prime lower bound. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
 
 ### M-110 — conditional five-prime lower bound for the odd area class
 
-Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=5. M-108 gives the four-prime lower bound; M-109 shows equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. Korec is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+Using the verified M-80 edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies omega(N_odd)>=5. M-108 gives the four-prime lower bound; M-109 shows equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. Korec is prior art; M-80 is externally CI-build verified. This is a hand-proved cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
 
 ### M-111 — orientation-sensitive inert-prime parity in the fifth elliptic half
 
@@ -757,7 +761,7 @@ For singleton support with valuation \(r\), the six-leg product valuation is exa
 \]
 while \(N_X\) is coprime to every normalized leg on the complementary triangle.
 
-**Evidence/status:** conditional hand proof. The only imported arithmetic input is M-110; the concentration step is pigeonhole, and the exact gcd identities are the proved global star-divisor theorem. This is a synthesis, not an independent nonexistence result or an absolute novelty claim.
+**Evidence/status:** hand-proof composition. The only imported arithmetic input is the now-verified M-110; the concentration step is pigeonhole, and the exact gcd identities are the proved global star-divisor theorem. This is a synthesis, not an independent nonexistence result or an absolute novelty claim.
 
 See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
 
@@ -785,7 +789,7 @@ N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D).
 \]
 Here \(Q_X\) is the product of the three normalized matching-triangle legs incident to vertex \(X\). M-110 supplies \(\omega(N_{\rm odd})\ge5\), while M-114 proves the branch-independent common divisibility. Hence the same five-or-more odd primes divide all four star products simultaneously. The result transports the existing five-prime bound; it does not improve that bound or prove nonexistence. Its only external dependencies are exactly those already stated for M-110.
 
-**Evidence/status:** conditional hand-proof synthesis of M-110 and M-114; no independent literature-priority claim.
+**Evidence/status:** hand-proof synthesis of M-110 and M-114; no independent literature-priority claim.
 
 See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
 
