@@ -2,6 +2,15 @@
 
 The repository remains mostly flat to preserve established cross-links. The canonical database lives in `research/`; the exact tracked-file inventory is `research/repository_index.json`, the source registry is `research/sources.json`, the claim database is `research/claims.json`, and computational artifacts are indexed in the root `ARTIFACT_INDEX.json`.
 
+## Global prime and residue constraints
+- `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` — M-96: all three normalized face-leg-square differences have prime support in classes (1,7\bmod8); the A-C exceptional fifth-half weighted pair has orientation-sensitive inert-prime parity.
+- `exceptional_weighted_sum_inert_prime_audit.py` — bounded exact regression through primitive triples with hypotenuse at most 5000.
+- `FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-95: conditional five-prime lower bound for the odd squarefree area class, using M-80, M-94, and Korec.
+
+## Global prime-count constraint
+- `FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md` — M-93: conditional four-prime lower bound for the odd squarefree area class, derived from the M-80 edge-prime theorem and composed with the M-83 matching-triangle star.
+- `four_odd_prime_global_bound_audit.py` — finite combinatorial audit of the incidence lower bound and its four-prime sharpness pattern; does not verify M-80.
+
 ## Theorem consolidation
 - NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md — primary-source prior-art and family-by-family novelty audit for M-75–M-81; records known ingredients, candidate new cross-coordinate connections, evidence limits, and follow-up comparisons.
 - `M_THEOREM_CONSOLIDATION_2026-12-10.md` — lossless consolidation of 54 original component M-claims into 7 active theorem families; contains the common prime-local coordinate architecture, exact legacy-ID map, non-results, and next questions.
@@ -54,7 +63,7 @@ The repository remains mostly flat to preserve established cross-links. The cano
 
 ## Literature and external method maps
 - `LITERATURE_SWEEP_2026-12-09.md` — Peschmann E1, Asiryan congruent curves/polynomials, yachi Lean library, Stoll–Testa surface, Gaussian criterion, AMRAL fixed-slice/search papers, Ando Prym/Chabauty, Plick's modulo-125 (5)-adic restriction, Korec's space-diagonal factorization theorem, Roberts' divisibility restrictions, and classical parameterization/search sources. Includes source-quality cautions and cross-program research targets.
-- `research/sources.json` — 109 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, and semi-perfect/K3 antecedents.
+`research/sources.json` — 141 source records, including classical references, modular X(8)/Beauville literature, number-field cuboids, modern search algorithms, semi-perfect/K3 antecedents, and the 2026-12-10 star-divisor prior-art audit.
 
 ## Primary global arithmetic routes
 
@@ -413,6 +422,18 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - qa_gaussian_common_half_angle_twist_audit.py — exhaustive F2 audit of the rank-two common-twist map and its simultaneous-flip kernel.
 
 
+
+
+
+
+## Prior-art review of global star-divisor constraint
+- `LITERATURE_PRIOR_ART_GLOBAL_STAR_DIVISOR_2026-12-10.md` — full-paper comparisons with Roberts (2010) and Plick (2017), plus van Luijk and abstract-level Paulsen–West scope; distinguishes known modular divisibility restrictions from the exact K4 leader-factor identities.
+
+## Global star-divisor constraint
+- `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` — global four-factor squarefree partition of the odd part of (N); each normalized matching-triangle leg has N-supported part exactly (N_XN_Y), with incident-edge reconstruction and disjoint-edge coprimality consequences. Corollary of M-83, not a new obstruction.
+- `global_star_divisor_audit.py` — bounded exact regression for the six-leg endpoint-product identities and weighted star profiles.
+
+
 ## Cross-branch genus-five / K4 structure
 - `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` — exact identification of the genus-five master-fiber curve as the physical B-star cover; links the six atom K4, M-22 star decoder, six-Gaussian generator, six-sum Kummer K4, affine torsion-orientation map, and the bounded 968-fiber full-five audit.
 - `genus_five_star_k4_crosslink_audit.py` — symbolic verification of the three B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated 3-bit operator.
@@ -439,6 +460,24 @@ M-90 also records the exceptional-prime splitting corollary (p\mid V^2-U^2\Right
 M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum-edge states; the full four-quotient map remains injective on those states.
 
 - `BRANCH_REFRESH_AUDIT_2026-12-10.md` — branch-by-branch scope map, snapshot heads, index/manifest integrity caveats, and research-boundary notes.
+
+
+## Six-leg product parity
+- ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md — M-92; proves that every odd prime dividing N has odd total valuation in the product of all six matching-triangle normalized legs, hence the exact gcd with N_odd is N_odd.
+- odd_six_leg_product_parity_audit.py — bounded support-stratum regression audit for the odd total valuation identity.
+
+
+## Four-prime equality rigidity
+- FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md — M-94; conditional classification of the equality case omega(N_odd)=4. Forces D to be a pure power of the unique diagonal-spoke prime p congruent to 1 mod 4 and leaves exactly three pair-support patterns up to swapping the even edges.
+- four_prime_equality_rigidity_audit.py — exhaustive support enumeration for the three M-94 equality patterns; no cuboid realization claim.
+
+
+## Five-prime global lower bound
+- FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md — M-95; combines M-80/M-93 edge-prime incidence, M-94 equality rigidity, and Korec 1992 Theorem 5.1 to force omega(N_odd)>=5 conditionally.
+
+
+## Five-prime global lower bound
+- FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md — M-95; combines M-80/M-93 edge-prime incidence, M-94 equality rigidity, and Korec 1992 Theorem 5.1 to force omega(N_odd)>=5 conditionally.
 
 
 ## Fifth-factor weighted-sum / physical B-star crosslink
