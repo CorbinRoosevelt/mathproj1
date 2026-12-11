@@ -14,6 +14,55 @@
   ],
   "claims": [
     {
+      "id": "M-164",
+      "statement": "For an odd balanced master-tuple prime p|U2W1 with p∤U1V1V2, in any hypothetical primitive perfect cuboid the physical valuations satisfy v_p(A)=v_p(B)=u>0 and v_p(C)=v_p(D)=0, so p∤N_odd but p|v and p|x_E with v_p(x_E)=w. The six normalized matching-leg valuations are (0,0,0,0,0,2u), while exactly three of the nine primitive hypotenuses F_C,h_A,h_B are divisible by p, each to exponent w. Under the E1 square hypothesis p divides neither Brahmagupta root r_+,r_-, while M-156 assigns the full p^u to exactly one secondary Euclid factor r'−s' or r'+s'. The two simultaneous square conditions are locally soluble at p by M-154; no global exclusion or existence result follows.",
+      "status": "hand_proof_in_scope",
+      "scope": "Conditional local/cross-network profile for any hypothetical primitive perfect cuboid whose master tuple contains an odd prime p satisfying p|U2W1 and p∤U1V1V2. Global existence of such a prime in a genuine perfect cuboid is not established.",
+      "evidence": "Primewise derivation from the master-tuple physical dictionary and exact normalizers. Equal endpoint valuations give v_p(ABCD/2)=2u, hence p∤N_odd. Direct substitution into the six matching-leg and nine hypotenuse formulas gives the displayed profiles. M-154 proves local square-solubility and the signed-root congruence; M-156 transfers the sign to exactly one secondary Euclid factor; M-148/M-156 give invisibility to the E1 roots. The Euler-brick example in M-153 realizes the local physical overlap but is not a perfect cuboid.",
+      "depends_on": [
+        "M-83",
+        "M-107",
+        "M-116",
+        "M-139",
+        "M-148",
+        "M-153",
+        "M-154",
+        "M-156"
+      ],
+      "source_files": [
+        "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+        "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md",
+        "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
+        "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
+        "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+        "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
+        "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md"
+      ],
+      "source_ids": [
+        "SRC-PESCHMANN-2604-09328",
+        "SRC-PESCHMANN-2604-28072",
+        "SRC-PESCHMANN-2605-00573",
+        "SRC-COLMAN-1992",
+        "SRC-WONGPRADIT-SANGWISUT-2023"
+      ],
+      "gaps": [
+        "No theorem proves that a genuine perfect cuboid realizes this balanced prime profile.",
+        "M-154 is only a local p-adic compatibility result; it does not prove simultaneous global integer roots.",
+        "The M-153 Euler-brick example is not a perfect cuboid.",
+        "No exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_cross_family_visibility_signature_relative_to_inspected_sources",
+        "confidence": "moderate",
+        "prior_art": "Peschmann's master-tuple papers give the simultaneous-square and Gaussian framework; Colman gives Gaussian-integer cuboid parametrization; Wongpradit–Sangwisut give the general Gaussian Pythagorean-triple group. The inspected sources do not state the balanced-prime routing across N_odd, the six normalized legs, the nine primitive hypotenuses, the E1 roots, and the secondary Euclid pair.",
+        "connection": "M-83/M-107 describe the N_odd layer; M-139 describes all Z-primes; M-153/M-154 identify the balanced local overlap and its local transparency; M-148/M-156 separate E1-root visibility from the secondary Euclid sign channel. The key parity fact is that equal A,B endpoint valuations make p absent from N_odd.",
+        "limitations": [
+          "Targeted literature inspection only; no absolute priority claim.",
+          "The theorem is a conditional local signature, not an obstruction or construction."
+        ]
+      }
+    },
+    {
       "id": "M-162",
       "statement": "For every hypothetical primitive positive perfect cuboid with integral face and body diagonals, the three derived-triangle half-angle parameters satisfy [t1 t2 t3]=[N] by M-76, while the quotient of the six normalized matching-leg product by the nine primitive-hypotenuse product has class [2NDZ] by M-161. Hence [L6/((prod H9)t1t2t3)]=[2DZ], which is nontrivial because D and Z are odd. Thus these early congruent-number and late normalized-triangle product squareclasses are always distinct.",
       "status": "hand_proof_in_scope",
