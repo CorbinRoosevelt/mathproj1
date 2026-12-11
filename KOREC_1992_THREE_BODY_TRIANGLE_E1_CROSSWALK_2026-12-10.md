@@ -225,3 +225,8 @@ The AMRAL 2026 body-diagonal paper independently reworks the common-hypotenuse G
 ## Korec Theorem 5.1 composed with the physical atom equality case (M-95)
 
 Korec's Theorem 5.1 (p. 579) excludes a prime-power body diagonal. M-94 proves that the equality case omega(N_odd)=4 would force D=p_D^d. Thus Korec's prior-art theorem eliminates the entire four-prime boundary once M-80's edge-prime incidence input is assumed, giving M-95: omega(N_odd)>=5. This is a new repository cross-source deduction, not a new Korec theorem. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+## Korec Theorem 5.1 composed with the physical atom equality case (M-95)
+
+Korec's Theorem 5.1 (p. 579) excludes a prime-power body diagonal. M-94 proves that the equality case omega(N_odd)=4 would force D=p_D^d. Thus Korec's prior-art theorem eliminates the entire four-prime boundary once M-80's edge-prime incidence input is assumed, giving M-95: omega(N_odd)>=5. This is a new repository cross-source deduction, not a new Korec theorem. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
