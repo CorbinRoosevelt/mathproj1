@@ -2776,6 +2776,34 @@
         "SRC-ROBERTS",
         "SRC-PLICK"
       ]
+    },
+    {
+      "id": "M-138",
+      "statement": "For every hypothetical primitive perfect cuboid, there is a single sigma in {1,5} such that (q_A,q_B,q_C) ≡ (sigma,sigma chi(v_2(C)),sigma chi(v_2(B))) mod 8, where chi(k)=5 for k=2 and 1 for k>=3. Consequently q_B q_C ≡5 mod 8 iff min(v_2(B),v_2(C))=2, and otherwise q_B q_C ≡1 mod 8.",
+      "status": "hand_proof_in_scope",
+      "scope": "every hypothetical primitive perfect cuboid with integral body diagonal; no E1 or Kummer-branch assumption for the atom congruences",
+      "evidence": "Exact hand proof composing M-133 pairwise-overlap residues and M-135 full residual-coordinate dichotomy with the three primitive face-triangle hypotenuse residues; E1 factor-residue consequence follows from the exact common-content square factorization.",
+      "depends_on": [
+        "M-133",
+        "M-135",
+        "M-123",
+        "M-124",
+        "M-122",
+        "M-44"
+      ],
+      "source_files": [
+        "UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Strict necessary condition only; it does not eliminate any cuboid stratum, prove E1, or force T square.",
+        "Literature assessment is provisional after targeted primary-source checks; no absolute priority certificate."
+      ],
+      "source_ids": [
+        "SRC-KOREC",
+        "SRC-ROBERTS",
+        "SRC-PLICK",
+        "SRC-AMRAL-R26"
+      ]
     }
   ],
   "consolidation": {
