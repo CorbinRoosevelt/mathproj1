@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1d92d2f5b34234bdf50cbb78ec0276f7d7d3b61d",
-  "count": 486,
+  "snapshot_commit": "9daa6139655368b49c18981a8509cc2bc472e95c",
+  "count": 488,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -355,6 +355,12 @@
       "path": "ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md",
       "blob_sha": "58d862c28e5e822c7ee05d2db5ebeafd0a6751d8",
       "size_bytes": 14409,
+      "category": "research_note"
+    },
+    {
+      "path": "ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md",
+      "blob_sha": "efdbc960ac64915cdd66046baacc8dfca3e73a20",
+      "size_bytes": 7344,
       "category": "research_note"
     },
     {
@@ -1030,6 +1036,12 @@
       "category": "transcript_or_document"
     },
     {
+      "path": "DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "cacf938f5e2f778a6ab10d6049f9698b4d57294e",
+      "size_bytes": 9628,
+      "category": "research_note"
+    },
+    {
       "path": "E_Z94_93_adversary_setseed20260908.m",
       "blob_sha": "688786db0d10fe9577cf49299d33dedbfa8e25b7",
       "size_bytes": 707,
@@ -1066,6 +1078,12 @@
       "category": "research_note"
     },
     {
+      "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
+      "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
+      "size_bytes": 8863,
+      "category": "research_note"
+    },
+    {
       "path": "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
       "blob_sha": "2d009a3dc7805863293988ee7bc1d119bc1cb225",
       "size_bytes": 13175,
@@ -1082,6 +1100,12 @@
       "blob_sha": "5c00919ce00c0c01b22c88e6f07bdf3f2fbbd322",
       "size_bytes": 8830,
       "category": "research_note"
+    },
+    {
+      "path": "E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md",
+      "blob_sha": "f22fdccc9e0d6ac76fb0b2c3a2c5afa3515f165c",
+      "size_bytes": 6044,
+      "category": "knowledge_base"
     },
     {
       "path": "E1_RESIDUAL_SELECTOR_PRODUCT_DIAGONAL_IDENTITY_2026-12-10.md",
@@ -1684,6 +1708,12 @@
       "category": "research_note"
     },
     {
+      "path": "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+      "blob_sha": "4a63ea4b4fabea5bb636fe4d746a664faaed1209",
+      "size_bytes": 7749,
+      "category": "knowledge_base"
+    },
+    {
       "path": "Mathproj.lean",
       "blob_sha": "81c199f2b20bc0739fe3f392283474d0c08959bd",
       "size_bytes": 22,
@@ -1720,6 +1750,30 @@
       "category": "research_note"
     },
     {
+      "path": "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+      "blob_sha": "2285982ed6e00b5f5811db562b106874f7888f17",
+      "size_bytes": 7438,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+      "blob_sha": "80fdf258baeb856547980a579794714c9b0c5987",
+      "size_bytes": 9682,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md",
+      "blob_sha": "eff095ffacc52fa4813a916dc9ade57ba96ea111",
+      "size_bytes": 9155,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md",
+      "blob_sha": "c4f573d97d1a60cf122486974c70d71361cc521a",
+      "size_bytes": 10987,
+      "category": "research_note"
+    },
+    {
       "path": "NOVELTY_ASSESSMENT_M75_M81_2026-12-10.md",
       "blob_sha": "4856857e2e7df8d483c1ea03e49e348f4a509cf5",
       "size_bytes": 11593,
@@ -1747,6 +1801,12 @@
       "path": "ORDINARY_EDGE_ATOM_TORSION_INDEX_THEOREM_2026-12-10.md",
       "blob_sha": "a70a0a236a21bd6717b961405a2aac8bb589d45d",
       "size_bytes": 8439,
+      "category": "research_note"
+    },
+    {
+      "path": "ORTHOGONAL_GCD_LCM_SIX_HYPOTENUSE_THEOREM_2026-12-11.md",
+      "blob_sha": "8e8867095046483a7a9470b2f63ff77f2dc7320e",
+      "size_bytes": 2483,
       "category": "research_note"
     },
     {
@@ -2870,54 +2930,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
-      "blob_sha": "80fdf258baeb856547980a579794714c9b0c5987",
-      "size_bytes": 9682,
-      "category": "knowledge_base"
-    },
-    {
-      "path": "NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md",
-      "blob_sha": "eff095ffacc52fa4813a916dc9ade57ba96ea111",
-      "size_bytes": 9155,
-      "category": "knowledge_base"
-    },
-    {
-      "path": "E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md",
-      "blob_sha": "f22fdccc9e0d6ac76fb0b2c3a2c5afa3515f165c",
-      "size_bytes": 6044,
-      "category": "knowledge_base"
-    },
-    {
-      "path": "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
-      "blob_sha": "2285982ed6e00b5f5811db562b106874f7888f17",
-      "size_bytes": 7438,
-      "category": "knowledge_base"
-    },
-    {
-      "path": "MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
-      "blob_sha": "4a63ea4b4fabea5bb636fe4d746a664faaed1209",
-      "size_bytes": 7749,
-      "category": "knowledge_base"
-    },
-    {
-      "path": "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md",
-      "blob_sha": "c4f573d97d1a60cf122486974c70d71361cc521a",
-      "size_bytes": 10987,
-      "category": "research_note"
-    },
-    {
-      "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
-      "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
-      "size_bytes": 8863,
-      "category": "research_note"
-    },
-    {
-      "path": "DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md",
-      "blob_sha": "cacf938f5e2f778a6ab10d6049f9698b4d57294e",
-      "size_bytes": 9628,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
