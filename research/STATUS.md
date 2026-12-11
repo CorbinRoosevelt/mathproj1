@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Matching/face cross-network gcd theorem (M-124, 2026-12-11)
+
+Added MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. Write x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A), so the primitive matching hypotenuses are x_Ex_F, x_Ex_G, x_Fx_G and the primitive face hypotenuses are q_Ax_G, q_Bx_F, q_Cx_E. The proof shows gcd(x_E,x_F,x_G)=1; hence r_EF=gcd(x_E,x_F), r_EG=gcd(x_E,x_G), r_FG=gcd(x_F,x_G) are pairwise coprime. The exact matching-row/face-column gcd matrix is [[r_EG r_FG,x_F,x_E],[x_G,r_EF r_FG,x_E],[x_G,x_F,r_EF r_EG]]. Its diagonal product is (r_EF r_EG r_FG)^2 and its full nine-entry product is (Z r_EF r_EG r_FG)^2. Combined with M-123 and M-116/M-117, this completes all three cross-network 3x3 gcd blocks among face, body, and matching hypotenuses. Candidate novel exact synthesis relative to targeted literature review; no nonexistence consequence.
+
+
 ## Latest face/body gcd-matrix theorem (M-123, 2026-12-11)
 
 Added NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md. For primitive face hypotenuses F_X and primitive body hypotenuses H_Y, the exact 3x3 matrix is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]], where Q=q_Aq_Bq_C and T=D/Q. Thus every off-diagonal cross-gcd in row X is q_X, while the diagonal entry is gcd(q_X,T). The matrix product is Q^2 gcd(Q,T). Its p-adic row identifies singleton-D support versus diagonal-atom support, identifies the edge endpoint X, and distinguishes whether D or X is valuation-leading. It also yields the aggregate identity gcd(F_AF_BF_C,H_AH_BH_C)=Q, so after removing Q the total face-hypotenuse product and total body-hypotenuse product are coprime. This theorem requires only a hypothetical primitive perfect cuboid, not E1. It is a candidate novel cross-network gcd synthesis relative to targeted literature checks, not a nonexistence result.
