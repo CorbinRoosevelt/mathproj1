@@ -83,8 +83,10 @@ Consequently,
 \det(C_{FB})\det(C_{MF})\ge
 \begin{cases}
 6144\,\Delta R^2J^4\ge6144\,R^2J^5,
-  &J\not\equiv2\pmod3,\\
-7680\,\Delta R^2J^4\ge7680\,R^2J^5,
+  &J\equiv0\pmod3,\\
+18432\,\Delta R^2J^4\ge18432\,R^2J^5,
+  &J\equiv1\pmod3,\\
+46080\,\Delta R^2J^4\ge46080\,R^2J^5,
   &J\equiv2\pmod3.
 \end{cases}}
 \tag{5}
