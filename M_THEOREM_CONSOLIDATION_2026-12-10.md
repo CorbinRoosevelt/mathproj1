@@ -241,8 +241,7 @@ For \(p=3,5\), the legacy twist support window from M-95 is \(\{e,q_A\}\), while
 ## Component crosslinks M-97–M-98 (2026-12-10)
 
 - **M-97 — full legacy twist dictionary.** The older Gaussian twist triple is \((c_1,c_2,c_3)=(2^\epsilon Z,Y,X)\), where \(X=[uq_B]\), \(Y=[vq_C]\), \(Z=[eq_A]\), and \(\epsilon=1\) iff \(v_2(B)<v_2(C)\). The proof uses the two Gaussian norm-square identities for \(s^2\pm1\) and prime-by-prime gcd valuations. See LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md.
-- **M-98 — B-star transversal.** For (p=5), M-92 and M-75 give the B-star support ({v,e,q_B}); it intersects the three M-97 twist pairings ({e,q_A},{v,q_C},{u,q_B}) in ({e},{v},{q_B}), one atom per matching. At (p=3), the possible shared channels are (c_1/e) and (c_2/v), while (c_3) is excluded. See LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md.
-
+- **M-98 — B-star transversal.** For \(p=5\), M-92 and M-75 give the B-star support \(\{v,e,q_B\}\); it intersects the three M-97 twist pairings \(\{e,q_A\},\{v,q_C\},\{u,q_B\}\) in \(\{e\},\{v\},\{q_B\}\), one atom per matching. At \(p=3\), the possible shared channels are \(c_1/e\) and \(c_2/v\), while \(c_3\) is excluded. See LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md.
 
 ## Component crosslink M-99 (2026-12-10)
 
