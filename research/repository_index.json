@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8dfecd14e0b2ac9dc4e763173ca0e87b9adac167",
-  "count": 239,
+  "snapshot_commit": "625f160ab60b5a2f8b99ceed95312a8d2bb8869a",
+  "count": 241,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -1435,6 +1435,18 @@
       "path": "weighted_sum_exceptional_prime_split_audit.py",
       "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
       "size_bytes": 2017,
+      "category": "computational_script"
+    },
+    {
+      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
+      "size_bytes": 7459,
+      "category": "research_note"
+    },
+    {
+      "path": "genus_five_character_k4_s4_audit.py",
+      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
+      "size_bytes": 2092,
       "category": "computational_script"
     }
   ],
