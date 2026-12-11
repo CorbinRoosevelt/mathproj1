@@ -588,3 +588,16 @@ Let \(N_1\) be the product of odd primes of \(N_{\rm odd}\) supported on a singl
 \boxed{N_1^3N_2^5\mid\mathcal P.}
 \]
 For singleton support with valuation \(r\), the six-leg product valuation is exactly \(3r\) (with \(r\) odd). For two-vertex support with endpoint valuations \(r>s>0\), it is exactly \(3r-s\ge5\) (with \(r+s\) odd). Thus \(N_{\rm odd}^3\mid\mathcal P\), and the residual quotient has even valuation at every prime of \(N_{\rm odd}\), with at least two extra powers at every prime of \(N_2\). This strengthens M-107's parity-only conclusion, but supplies no upper bound for \(\mathcal P\) and no nonexistence result. See [M-112](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md) and its bounded audit.
+
+
+## M-113 — five-prime star concentration
+
+**Statement.** Assuming M-80 and Korec 1992, Theorem 5.1 (the hypotheses of M-110), at least one of the four pairwise-coprime leader factors \(N_A,N_B,N_C,N_D\) contains at least two distinct primes. For that vertex \(X\), and any two distinct other vertices \(Y,Z\),
+\[
+\gcd(N_{\rm odd},L_{XY},L_{XZ})=N_X,
+\]
+while \(N_X\) is coprime to every normalized leg on the complementary triangle.
+
+**Evidence/status:** conditional hand proof. The only imported arithmetic input is M-110; the concentration step is pigeonhole, and the exact gcd identities are the proved global star-divisor theorem. This is a synthesis, not an independent nonexistence result or an absolute novelty claim.
+
+See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md).
