@@ -1,4 +1,4 @@
-# The BC atom is the only possible shared 3/5 support channel between the legacy twist and fifth-factor weighted sums
+# The BC atom is the only possible shared 3/5 support channel for the legacy c1 coordinate
 
 **Claim:** M-96  
 **Date:** 2026-12-10  
@@ -82,3 +82,8 @@ But no such valuation-to-Kummer identity is proved here. In particular, the tabl
 - M-92: fifth-factor weighted-sum exceptional-prime support.
 - M-95: exact legacy Gaussian twist class \(c_1=[2^\epsilon e q_A]\).
 - research/claims.json: machine-readable claim M-96.
+
+
+## Later full-triple refinement
+
+M-97 subsequently identifies \(c_2=[vq_C]\) and \(c_3=[uq_B]\) as well. M-96 is specifically the \(c_1\) subcase: its unique shared atom is \(e\). The full three-coordinate support transversal is M-98, where \(c_2\) shares through \(v\) and \(c_3\) through \(q_B\).
