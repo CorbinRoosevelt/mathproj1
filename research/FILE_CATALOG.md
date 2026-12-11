@@ -1,3 +1,6 @@
+## Balanced correction / secondary Euclid false-positive audit
+- `../BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md` — cross-era comparison of M-156 and M-171. The secondary factor records valuation c and a sign, while the 81-entry correction has squareclass parity min(2c, alpha) mod 2; fixed-c balanced primitive Euclid profiles show both parities. No forced bridge follows from the local theorems; global synchronization remains open.
+
 ## K3 common-twist / cross-gcd determinant-bit scan
 - `../K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md` — compares early M-20/M-94/M-100 with M-126. The normalized determinant bit is a quadratic refinement that flips under H3's common kernel; H3 alone cannot recover it. Adding a common-sum normalizer resolves the abstract ambiguity, but no arithmetic identification with the legacy Gaussian total twist is proved. No new M-number.
 
