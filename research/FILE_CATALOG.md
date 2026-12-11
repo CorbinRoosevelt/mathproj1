@@ -668,3 +668,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Legacy twist / B-star transversal
 - [M-98 B-star transversal](../LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md) — the fifth-factor B-star intersects each legacy twist matching in one atom: \(e,v,q_B\).
+
+
+## Common K3 matching-character interface
+- [M-99 three-way interface](../LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md) — legacy \(Q(i)\) twist coordinates, physical derived-triangle characters, and genus-five fifth-factor characters share the same three-coordinate matching space.
