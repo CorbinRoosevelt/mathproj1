@@ -119,8 +119,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "8460f36723827f2221b2c763d9d829345f2d791e",
-      "size_bytes": 28406,
+      "blob_sha": "c05ee2a2661f9018cb9d361795f4bd8382445aaf",
+      "size_bytes": 29017,
       "category": "structured_data"
     },
     {
@@ -209,8 +209,8 @@
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-      "blob_sha": "10c1fb6b1c6ec433f68e7ed685fc56ac7c3d4b44",
-      "size_bytes": 8251,
+      "blob_sha": "57091c15c197ebbbe9880ec823d4cb6d02ca1c72",
+      "size_bytes": 8810,
       "category": "research_note"
     },
     {
@@ -491,8 +491,8 @@
     },
     {
       "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "ae80060653dcf37d27fccadc7e1948b424fc97cc",
-      "size_bytes": 7370,
+      "blob_sha": "4382663e7379203dbda5d64fe73559cf6013477a",
+      "size_bytes": 7935,
       "category": "research_note"
     },
     {
@@ -1007,8 +1007,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6f03d772b94fa22c88bbe5c3d40b7bb1de823772",
-      "size_bytes": 38558,
+      "blob_sha": "1b3ec65f3e538ecc190fc1713548c003789147d4",
+      "size_bytes": 38840,
       "category": "research_note"
     },
     {
@@ -1049,14 +1049,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c93d47c8df4554713d125fc1c7531bc13d60ce43",
-      "size_bytes": 59667,
+      "blob_sha": "30fc548650c6c6219b8278265167c9636baee6d6",
+      "size_bytes": 60161,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
-      "size_bytes": 107828,
+      "blob_sha": "d27463f21ccc3477fd2087501b851010715d4483",
+      "size_bytes": 110386,
       "category": "structured_data"
     },
     {
@@ -1073,8 +1073,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "dd4edd65115a0b6dea140291de7f9974d3d82bb0",
-      "size_bytes": 47548,
+      "blob_sha": "6602033e2a29149210ca7294e98074acaeed7ab5",
+      "size_bytes": 47453,
       "category": "research_note"
     },
     {
@@ -1085,8 +1085,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "87906347629a7e8c90981d7884dbe601d2be2ecb",
-      "size_bytes": 91193,
+      "blob_sha": "5c09ed10c7eee010df45ac2e2205a0543f6e70d4",
+      "size_bytes": 91507,
       "category": "research_note"
     },
     {
@@ -1433,8 +1433,8 @@
     },
     {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
-      "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
-      "size_bytes": 11939,
+      "blob_sha": "c0547147f942bcae66482f7e5b26f3e51fdce3d3",
+      "size_bytes": 12496,
       "category": "research_note"
     },
     {
