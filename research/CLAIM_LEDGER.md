@@ -464,3 +464,8 @@ the unoriented vertex-edge incidence matrix of a triangle. The exact identities 
 ## M-95 — exact legacy Gaussian twist class from one physical opposite-edge pair
 
 For the older coordinate \(s=(B+iC)/(D-A)\), the twist class \(c_1=[s]\) is exactly \([2eq_A]\) when \(v_2(B)<v_2(C)\), and \([eq_A]\) when \(v_2(C)<v_2(B)\), with \(e=\gcd(B,C)\) and \(q_A=\gcd(A,G)=\gcd(A,D)\). Thus \(c_1\) is the physical opposite-edge class \(Z=[eq_A]\), corrected by a factor of 2 according to the 2-adic orientation. This sharpens docs/20's support-only containment. The hand proof and 1,702-case exact Pythagorean-pair audit are in [M-95](../LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md).
+
+
+## M-96 — unique common 3/5 support channel
+
+For \(p=3\) or \(5\), if \(p\) occurs in the legacy Gaussian twist \(c_1=[s]\) and divides a fifth-factor weighted sum \(VE\pm UG\), then its physical atom must be \(e=\gcd(B,C)\). M-95 restricts \(c_1\) to \(\{e,q_A\}\); M-92 restricts a 3/5 divisor of the weighted sum to the B-star atoms \(\{v,e,q_B\}\); the intersection is exactly \(\{e\}\). For 5, M-75's unique-atom theorem gives the six-state table in [M-96](../LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md). This is support localization only; divisibility of the weighted sums is not automatic.
