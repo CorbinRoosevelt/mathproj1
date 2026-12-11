@@ -21,7 +21,11 @@ If, for example, (r=1), then
 [
 Phi(1,s,t)=(s-1)(t-1),
 ]
-and the other cases are symmetric. If (r,s,t) are odd, then (Phi(r,s,t)) is even.
+and the other cases are symmetric. If (r,s,t) are odd, write (r=2a+1,s=2b+1,t=2c+1). Direct expansion gives
+[
+Phi(r,s,t)=4(4abc+ab+ac+bc),
+]
+so in fact (4mid Phi(r,s,t)).
 
 ## 2. Face/body cross-gcd determinant
 
@@ -61,7 +65,7 @@ det C_{FB}=Delta,Phi(lambda_A,lambda_B,lambda_C).
 ]
 In particular,
 [
-det C_{FB}ge 0,qquad 2Deltamiddet C_{FB}.
+det C_{FB}ge 0,qquad 4Deltamiddet C_{FB}.
 ]
 The matrix is singular if and only if at least two of
 (lambda_A,lambda_B,lambda_C) equal 1. Since (lambda_X=1) exactly when (q_Xmid T), this is equivalent to:
@@ -110,7 +114,7 @@ det C_{MF}=R^2,Phi(epsilon_E,epsilon_F,epsilon_G).
 ]
 Consequently,
 [
-det C_{MF}ge0,qquad 2R^2middet C_{MF}.
+det C_{MF}ge0,qquad 4R^2middet C_{MF}.
 ]
 It is singular if and only if at least two of
 (epsilon_E,epsilon_F,epsilon_G) equal 1. If nonsingular, then
