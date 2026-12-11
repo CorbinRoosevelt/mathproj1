@@ -138,3 +138,8 @@ M-83 identifies the unique p-divisible leg in each matching-triangle star from t
 ## M-86: exact Euclid factor on each weighted-star leg
 
 M-86 completes the local factor identification: for every odd p|N in the all-odd rank-two T branch, each matching triangle has one p-divisible leg from the M-83 star; M-25 selects the unique nonunit t_i triangle; and the sign/residue of t_j identifies which of m_j,n_j,m_j-n_j,m_j+n_j contains p. See WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md. The remaining task is global simultaneous compatibility across all primes.
+
+
+## M-92 scalar product-parity corollary
+
+Summing the three positive weighted-star leg valuations gives an odd integer at every odd p|N: 3r for singleton support, or 3r-s when the leader valuation is r and the other endpoint valuation is s. Therefore the product of all six normalized matching-triangle legs has odd p-adic valuation at every p|N, and its gcd with N_odd is exactly N_odd. This is a scalar consequence of the weighted profile, not a stronger local classification. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and odd_six_leg_product_parity_audit.py.
