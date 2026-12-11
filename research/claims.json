@@ -1959,13 +1959,25 @@
       ],
       "source_files": [
         "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
-        "four_prime_equality_rigidity_audit.py"
+        "four_prime_equality_rigidity_audit.py",
+        "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md"
       ],
       "gaps": [
         "Conditional on external M-80.",
         "Classifies an equality case only; no realization or contradiction for omega>=5.",
         "Korec is needed for the subsequent five-prime bound."
-      ]
+      ],
+      "literature_assessment": {
+        "novelty": "conditional_equality_case_classification_no_exact_match_located",
+        "prior_art": "M-80 edge-prime counts are imported external formalization; Korec 1992 Theorem 5.1 excludes the prime-power diagonal produced by equality. Roberts and Plick are prior art for modular/segment divisibility but do not state this four-prime support classification.",
+        "connection": "The exhaustive equality-case support patterns and diagonal-atom localization are a conditional repository classification; their elimination is Korec prior art.",
+        "confidence": "medium",
+        "caveats": [
+          "Conditional on M-80.",
+          "No exact literature-priority claim; finite enumeration only checks the combinatorial case split.",
+          "M-110 uses Korec's theorem to eliminate the equality case."
+        ]
+      }
     },
     {
       "id": "M-110",
