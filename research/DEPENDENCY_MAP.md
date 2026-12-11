@@ -650,3 +650,8 @@ M-83's exact weighted star profile gives M-107's odd valuation parity, but retai
 N_1^3N_2^5\mid\mathcal P,
 \]
 where \(N_1\) is supported on singleton vertices and \(N_2\) on two-vertex physical gcd atoms. The prime-local totals are \(3r\) and \(3r-s\ge5\), respectively. Thus M-112 strictly strengthens M-107 and implies \(N_{\rm odd}^3\mid\mathcal P\). This is still only a lower divisibility bound; it has no outgoing contradiction edge until an independent upper bound or exact formula for \(\mathcal P\) is found. See CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md.
+
+
+## Four-star aggregate valuation decoder (M-114)
+
+M-83's six normalized-leg valuations can be compressed into the four vertex-star products \(Q_X=\prod_{Y\ne X}L_{XY}\). For every odd \(p\mid N_{\rm odd}\), their valuation vector is \((3r,r,r,r)\) for singleton support, or \((3r-s,r+s,r-s,r-s)\) for edge support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the support vertices, and the three levels recover \(r,s\). This is an injective compression on all admissible local states; it does not add a contradiction edge to the global nonexistence problem. See M-114 and its audit.
