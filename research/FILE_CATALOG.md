@@ -1,3 +1,6 @@
+## M-174 parity redundancy audit
+- [M-174 audit](../M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md) — corrects the interpretation of M-174: the smaller and larger even-edge 2-adic valuations have the same parity because their difference is the valuation of the even leg in a primitive Pythagorean triple, hence is even. M-100's individual quarter-character and M-173's eighteen-network quotient are two consistency channels for one bit, not two independent bits. No obstruction.
+
 ## Eighteen-product / area-ratio squareclass redundancy audit
 - [Exact redundancy audit](../EIGHTEEN_PRODUCT_AREA_RATIO_SQUARECLASS_REDUNDANCY_AUDIT_2026-12-11.md) — proves \([\Pi_A\Pi_H]=[\Pi_A/\Pi_H]=[2P]\); the M-172 aggregate and the existing area/hypotenuse ratio are the same squareclass. Primewise, the minimum-endpoint bit and M-173's leader bit are complementary on \(N_{\rm odd}\), not independent invariants. No new M-number or obstruction.
 
