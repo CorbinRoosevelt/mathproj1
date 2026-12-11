@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ad703c8099fdf7cf780d15c833e7cc13146496ee",
+  "snapshot_commit": "d13ccc71bd95a081c981b36f6d17864be26fadb4",
   "count": 532,
   "entries": [
     {
@@ -119,8 +119,8 @@
     },
     {
       "path": "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
-      "blob_sha": "1225b9c07266b5b005b013c341ef156919b47dd1",
-      "size_bytes": 7115,
+      "blob_sha": "cdee907a5eb20488c0b56f8cd399063dd56f408f",
+      "size_bytes": 7245,
       "category": "research_note"
     },
     {
@@ -2597,8 +2597,8 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "c4158945a30a934603b95bc608239276fcfd0b17",
-      "size_bytes": 106092,
+      "blob_sha": "ed02949b9aa4b0b2567049f3a72c4b43f674a5be",
+      "size_bytes": 106312,
       "category": "structured_data"
     },
     {
