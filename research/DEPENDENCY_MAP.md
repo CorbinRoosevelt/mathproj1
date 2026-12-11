@@ -1,3 +1,7 @@
+## Scan audit: balanced-prime extension already present
+
+The candidate local formula \(v_p(\Pi_{18})=7c+4\alpha\) at \(p\mid v,x_E\) (cyclically \(u,x_F\), \(e,x_G\)) is already derived in §4 of CROSS_GCD_ENERGY_EIGHTEEN_NETWORK_SQUARECLASS_CROSSWALK_2026-12-11.md from M-171's area and hypotenuse valuation vectors. This scan adds no dependency theorem; it records that the apparent gap is closed and that the M-172 domain is intentionally \(N_{\rm odd}\). Audit: BALANCED_EIGHTEEN_TRIANGLE_GAP_FALSE_POSITIVE_AUDIT_2026-12-11.md.
+
 ## Cross-theorem: balanced-prime extension of the eighteen-triangle valuation law
 
 M-142 gives the nine-area product and M-171 gives the balanced ordinary-atom local vectors. At \(p\mid v,x_E\), with \(v_p(A)=v_p(B)=c\) and \(\alpha=v_p(x_E)>0\), the nine area valuations are \((0,c,c,c,c,c+\alpha,0,0,2c)\), summing to \(7c+\alpha\). The only nonzero hypotenuse valuations are \(\alpha\) on \(F_C,h_A,h_B\), summing to \(3\alpha\). Thus \(v_p(\Pi_{18})=7c+4\alpha\); cyclically for \((u,x_F)\) and \((e,x_G)\). If \(\alpha=0\), the value is \(7c\). These balanced primes are outside \(N_{\rm odd}\), so this neither contradicts nor extends M-172's stated theorem without a correction term. M-171's 81-entry cross-gcd correction is a different quantity and must not be conflated with \(4\alpha\). Full derivation: BALANCED_SUPPORT_EXTENSION_EIGHTEEN_TRIANGLE_VALUATION_CROSSWALK_2026-12-11.md.
