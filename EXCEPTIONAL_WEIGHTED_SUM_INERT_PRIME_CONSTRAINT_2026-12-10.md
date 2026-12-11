@@ -27,7 +27,7 @@ Then:
 2. every odd prime divisor \(p\mid\Delta\) satisfies \(p\equiv1\) or \(7\pmod8\);
 3. the parity of the total exponent of primes \(p\equiv7\pmod8\) in \(|\Delta|\) is exactly \(1_{\{O<T\}}\).
 
-In particular, the \(7\bmod8\) part of each \(\Delta\) is a nontrivial squareclass only if it occurs with even total exponent; equivalently, no \(7\bmod8\) prime survives in the squarefree part of \(\Delta\).
+Equivalently, the parity of the \(7\bmod8\) part of \(\Delta\) records the orientation of the two legs: it is odd exactly when the even leg is longer than the odd leg.
 
 There is a sharper signed statement for the A-C face. In the standard master coordinates used by the genus-five crosswalk,
 \[
@@ -41,7 +41,7 @@ Consequently
 \[
 \boxed{\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv1_{\{C>A\}}\pmod2.}
 \]
-Thus at least one prime \(p\equiv7\pmod8\) divides \(V^2-U^2\) to odd exponent.
+If \(C>A\), at least one prime \(p\equiv7\pmod8\) divides \(V^2-U^2\) to odd exponent; if \(C<A\), the total such exponent is even.
 
 ## 2. Proof of the three-face theorem
 
@@ -90,14 +90,14 @@ Combining this with §1 gives the following **inert-prime channel constraint**:
 \]
 In particular, if \(C>A\), at least one \(p\equiv7\pmod8\) occurs to odd total exponent in the exceptional weighted-sum pair \(K_{UV},K_{UV}^{-}\). If \(C<A\), the total inert-prime exponent is even and need not be nonzero.
 
-Such a prime splits in \(\mathbb Q(\sqrt2)\) but is inert in \(\mathbb Q(i)\). Therefore the exceptional fifth-half pair necessarily carries a nontrivial inert-Gaussian squareclass component. It cannot be represented solely by the split-prime \(\pi/\bar\pi\) orientation data of the six-Gaussian generator. This isolates a genuinely different local channel that a future simultaneous five-factor/Gaussian descent must retain.
+Every prime in this parity channel splits in \(\mathbb Q(\sqrt2)\) and is inert in \(\mathbb Q(i)\). Therefore, when \(C>A\), the exceptional fifth-half pair has a nontrivial inert-Gaussian squareclass component and cannot be represented solely by the split-prime \(\pi/\bar\pi\) orientation data of the six-Gaussian generator. When \(C<A\), the inert component has even parity and may be trivial. This orientation-sensitive local channel must be retained in a future simultaneous five-factor/Gaussian descent.
 
 The other two weighted products in M-90,
 \[
 (WE+UD)(WE-UD)=V^2B^2,\qquad
 (WG+VD)(WG-VD)=U^2B^2,
 \]
-are squares. Thus the A-C exceptional pair is the unique one of the three weighted pairs with this forced odd inert-prime parity.
+are squares. Thus the A-C exceptional pair is the only one of the three weighted pairs whose inert-prime parity can be odd; its parity is exactly the indicator of \(C>A\).
 
 ## 4. Why this is stronger than merely listing allowed residue classes
 
