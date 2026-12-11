@@ -1,3 +1,6 @@
+## Weighted K4 star versus nine-hypotenuse threefold law (M-169)
+- [M-169 crosswalk](../THREEFOLD_HYPOTENUSE_LAW_VERSUS_WEIGHTED_STAR_CROSSWALK_2026-12-11.md) — separates M-83's weight-three support star and sum/gap valuation profile from M-139's distinct exact threefold valuation conservation law on nine hypotenuses; M-158's area profile is the negative control. Targeted literature audit; no obstruction.
+
 ## Nine-area / physical-support complement (M-167)
 - [M-167 theorem](../NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md) — the nine primitive areas recover the full physical odd squarefree support, including primes invisible in all nine primitive hypotenuses; gives exact valuation formulas for singleton-edge, ordinary-edge, singleton-D, and diagonal-atom support.
 
