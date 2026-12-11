@@ -1,3 +1,18 @@
+## M-140 — complete higher gcd-energy spectrum of the nine primitive hypotenuses
+
+**Statement.** For the nine indexed primitive face/body/matching hypotenuses, define \(\mathfrak G_k=\prod_{|I|=k}\gcd(H_i:i\in I)\), \(R=\gcd(h_A,h_B,h_C)\), and \(\Delta=\gcd(Q,T)\). Then
+\[
+(\mathfrak G_1,\ldots,\mathfrak G_9)
+=\bigl((DZ)^3,(DZ)^3R^4\Delta,DZ R^8\Delta^2,R^5\Delta,R,1,1,1,1\bigr).
+\]
+Consequently \(\mathfrak G_3/(DZ)=(R^4\Delta)^2\), \(\mathfrak G_4/(R\Delta)=R^4\), \(\mathfrak G_5=R\), and every six-position subfamily has gcd 1.
+
+**Evidence/status.** Exact hand proof. For p|D, the positive valuation profile is either (d,d,d) or (x,d-x,d,d), with \(v_p(\Delta)=\min(x,d-x)\) in the latter case. For p|Z, the positive profile is either (z,z,z) or (a,a,b,b,a+b), with \(v_p(R)=a\) and \(v_p(Z)=a+b\) in the latter case. Summing the minima over all k-subsets gives the nine formulas. No computation or Lean formalization is claimed.
+
+**Literature assessment.** Targeted inspection of Peschmann's master-tuple/E1 paper, Korec, Colman, Roberts/Plick references, and AMRAL's common-hypotenuse work did not locate the exact nine-position k-subset gcd-energy spectrum or its R/Delta exponents. Candidate-new synthesis relative to this inspected corpus; not an absolute priority certificate and not an exhaustive bibliographic search.
+
+**Limit.** Structural theorem conditional only on a hypothetical primitive perfect cuboid. It does not eliminate a stratum, prove E1, or prove nonexistence. Full proof: [M-140](../NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md).
+
 ## M-139 — nine-triangle valuation trichotomy and cube-LCM law
 
 **Statement.** For the nine primitive face/body/matching hypotenuses (mathcal H_9) of a hypothetical primitive perfect cuboid, every prime divisor has occupancy exactly 3, 4, or 5. A prime (pmid D) occupies 3 or 4 entries according to the diagonal-atom valuation comparison. A prime (pmid Z=x_Ex_Fx_G) occupies 3 entries if it divides exactly one x-coordinate and 5 entries if it divides exactly two. In every case,
