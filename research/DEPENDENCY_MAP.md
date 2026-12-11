@@ -1,3 +1,7 @@
+## M-130: dual Smith cross-core determinant-energy theorem
+
+Builds on M-116 and M-123–M-129. The six residual coordinates ((\lambda_A,\lambda_B,\lambda_C,\epsilon_E,\epsilon_F,\epsilon_G)) are pairwise coprime across both triples because the (lambda)'s divide (D), the (epsilon)'s divide (Z), and (gcd(D,Z)=1). Combining this with the common (1\bmod4J) progression gives a joint product bound for the two determinant cubics: (6144J^4) unless (J\equiv2\pmod3), when it is (7680J^4). After restoring the matrix scales, (det C_{FB}\det C_{MF}\ge c(J)\Delta R^2J^4\ge c(J)R^2J^5). This holds only when both matrices are nonsingular; it does not prove nonsingularity or exclude a cuboid. Full proof: DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md.
+
 ## M-129: resonance-amplified Smith determinant gap
 
 Builds on M-126 determinant factorizations, M-127 pairwise-coprime \(1\bmod4\) residual triples, and M-128's \(J\mid\Delta_B\Delta_C\mid\Delta\), \(\gcd(J,R)=1\). If \(J>1\), then \(J\) is odd and all six residual coordinates are \(1\bmod4J\). Pairwise coprimality yields the sharp progression-sensitive gap \(0\), \(32J^2\), or \(768J^3+176J^2\), according as at least two, exactly one, or none of a residual triple equal 1. The two cross-network determinants inherit the bounds with scales \(\Delta\) and \(R^2\). This is a quantitative refinement, not a branch elimination or E1 proof. Full proof: RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md.
