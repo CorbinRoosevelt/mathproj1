@@ -91,6 +91,22 @@ The inspected/search-returned material does not state this repository's nine-are
 
 Sources inspected or located: Leech (1981), Roberts (2010), Plick (2017), and standard Pythagorean-triangle references. Web search results: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26C1C29173FCB3E94C343C4ED8669FB3/S0008439500063608a.pdf/div-class-title-a-remark-on-rational-cuboids-div.pdf ; https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf ; https://math.colgate.edu/~integers/r3/r3.pdf .
 
+
+## Explicit comparison with the early weighted-star theorem
+
+There is an even stronger redundancy check than the complementary-parity calculation. M-83 gives the three positive matching-leg valuations on a two-coordinate atom as
+[
+(r+s,|r-s|,|r-s|).
+]
+The sum and gap recover the endpoints exactly:
+[
+max(r,s)=\frac{(r+s)+|r-s|}{2},\qquad
+min(r,s)=\frac{(r+s)-|r-s|}{2}.
+]
+For singleton support, M-83 gives ((t,t,t)). Thus the early weighted-star data already determine all endpoint valuations and the leader vertex. M-172/M-173 add global product identities and a useful independent consistency check, but their two parity readouts contain strictly less local information than M-83. In particular, the apparent “two-bit recovery” is not a new arithmetic invariant or a missing endpoint datum.
+
+This is the final novelty classification for the pattern: **real cross-network identity; false positive as new endpoint information**. The exact formulas should remain in the record as a cross-family checksum, not be promoted to a new M-number.
+
 ## Conclusion
 
 The pattern is **real as an identity but a false positive as an additional invariant**. The eighteen-object product and the area/hypotenuse ratio carry exactly the same squareclass ([2P]). Their primewise minimum-endpoint parity is the atom character already present in (P); M-173's maximum-endpoint parity is its complement on (N_{\rm odd}), not an independent obstruction. No E1 conclusion, branch elimination, or perfect-cuboid nonexistence result follows.
