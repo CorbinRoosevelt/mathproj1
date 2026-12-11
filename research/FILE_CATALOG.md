@@ -672,3 +672,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Common K3 matching-character interface
 - [M-99 three-way interface](../LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md) — legacy \(Q(i)\) twist coordinates, physical derived-triangle characters, and genus-five fifth-factor characters share the same three-coordinate matching space.
+
+
+## Quarter-character normal form
+- [M-100 legacy twist normal form](../LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md) — the three quarter-character products become fixed pairwise products of the legacy Gaussian twists, with a single middle factor of 2.
