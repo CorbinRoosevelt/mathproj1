@@ -25,7 +25,7 @@ Then:
 **Three-face splitting theorem.** For each of the three normalized face triangles:
 1. \(\Delta\equiv1\pmod 8\);
 2. every odd prime divisor \(p\mid\Delta\) satisfies \(p\equiv1\) or \(7\pmod8\);
-3. the total exponent of primes \(p\equiv7\pmod8\) in \(|\Delta|\) is even.
+3. the parity of the total exponent of primes \(p\equiv7\pmod8\) in \(|\Delta|\) is exactly \(1_{\{O<T\}}\).
 
 In particular, the \(7\bmod8\) part of each \(\Delta\) is a nontrivial squareclass only if it occurs with even total exponent; equivalently, no \(7\bmod8\) prime survives in the squarefree part of \(\Delta\).
 
@@ -39,7 +39,7 @@ V^2-U^2=-\Delta_{AC}\equiv7\pmod8.
 \]
 Consequently
 \[
-\boxed{\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv1\pmod2.}
+\boxed{\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv1_{\{C>A\}}\pmod2.}
 \]
 Thus at least one prime \(p\equiv7\pmod8\) divides \(V^2-U^2\) to odd exponent.
 
@@ -60,13 +60,13 @@ p\equiv\pm1\pmod8.
 \]
 This proves item 2.
 
-Finally, factor \(|\Delta|\) into primes. Every prime is \(1\) or \(7\bmod8\), and \(\Delta\equiv1\bmod8\). Since \(7\equiv-1\bmod8\), the signed product congruence forces
-\[
-\sum_{p\equiv7\ (8)}v_p(\Delta)\equiv0\pmod2.
-\]
-This proves item 3.
+Factor \(|\Delta|\) into primes. Every prime is \(1\) or \(7\bmod8\). If \(O>T\), then \(|\Delta|=\Delta\equiv1\bmod8\), so the total exponent of the \(7\bmod8\) primes is even. If \(O<T\), then \(|\Delta|=-\Delta\equiv7\bmod8\), so that total exponent is odd. This proves item 3.
 
-For the A-C face, \(U=A/u\) is odd and \(V=C/u\) is even, so \(V^2-U^2\equiv-1\equiv7\pmod8\). The same prime-support result applies to its prime divisors, but the product residue is now \(7\), forcing odd total exponent among the \(7\bmod8\) primes. In particular the \(7\bmod8\) part is nontrivial. \(\square\)
+For the A-C face, \(U=A/u\) is odd and \(V=C/u\) is even, so the signed exceptional factor \(V^2-U^2\) is congruent to \(7\bmod8\). Its absolute value is congruent to \(7\bmod8\) exactly when \(V>U\), i.e. \(C>A\), and is congruent to \(1\bmod8\) when \(C<A\). Therefore
+\[
+\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv 1_{\{C>A\}}\pmod2.
+\]
+The inert-prime component is forced to be nontrivial precisely in the orientation \(C>A\); it is even (possibly zero) when \(C<A\). \(\square\)
 
 ## 3. The new connection to the fifth elliptic half
 
@@ -86,9 +86,9 @@ v_p(K_{UV})+v_p(K_{UV}^{-})
 Combining this with §1 gives the following **inert-prime channel constraint**:
 \[
 \boxed{\sum_{p\equiv7\ (8)}
-\big(v_p(K_{UV})+v_p(K_{UV}^{-})\big)\equiv1\pmod2.}
+\big(v_p(K_{UV})+v_p(K_{UV}^{-})\big)\equiv1_{\{C>A\}}\pmod2.}
 \]
-In particular, at least one \(p\equiv7\pmod8\) occurs to odd total exponent in the exceptional weighted-sum pair \(K_{UV},K_{UV}^{-}\).
+In particular, if \(C>A\), at least one \(p\equiv7\pmod8\) occurs to odd total exponent in the exceptional weighted-sum pair \(K_{UV},K_{UV}^{-}\). If \(C<A\), the total inert-prime exponent is even and need not be nonzero.
 
 Such a prime splits in \(\mathbb Q(\sqrt2)\) but is inert in \(\mathbb Q(i)\). Therefore the exceptional fifth-half pair necessarily carries a nontrivial inert-Gaussian squareclass component. It cannot be represented solely by the split-prime \(\pi/\bar\pi\) orientation data of the six-Gaussian generator. This isolates a genuinely different local channel that a future simultaneous five-factor/Gaussian descent must retain.
 
@@ -102,8 +102,8 @@ are squares. Thus the A-C exceptional pair is the unique one of the three weight
 ## 4. Why this is stronger than merely listing allowed residue classes
 
 M-90 already observes that any odd prime dividing \(V^2-U^2\) is \(1\) or \(7\bmod8\). The additional global information here is the parity forced by the *specific* cuboid orientation \(U\) odd, \(V\) even:
-- the \(7\bmod8\) valuation total is odd, not merely unrestricted;
-- at least one inert prime survives in the squareclass of the exceptional weighted pair;
+- the \(7\bmod8\) valuation total is exactly the indicator of the physical orientation \(C>A\);
+- the inert-prime squareclass component is forced to be nontrivial when \(C>A\), while it is even when \(C<A\);
 - the other two weighted pairs have square product and cannot supply this odd inert component.
 
 This is not a claim that the prime divides \(N=\operatorname{sf}(ABCD/2)\), nor that it lies in one of the six physical gcd atoms. It is a restriction on the exceptional weighted Kummer input itself. Do not identify this prime with an \(N\)-prime or a physical atom without an additional divisibility theorem.
@@ -113,7 +113,7 @@ This is not a claim that the prime divides \(N=\operatorname{sf}(ABCD/2)\), nor 
 - The theorem applies to the three primitive face triangles of every hypothetical primitive perfect cuboid; it does not require a rank-two Kummer branch.
 - The fifth-half interpretation uses the standard master/genus-five coordinate identification and M-90's exact weighted-sum identities.
 - The congruence and splitting facts are elementary consequences of primitive Pythagorean triples and quadratic reciprocity; no external novelty or priority claim is made for them.
-- The repository-specific contribution is the exact localization of the forced inert \(7\bmod8\) squareclass in the unique exceptional weighted pair of the fifth elliptic half.
+- The repository-specific contribution is the exact localization of the orientation-sensitive inert \(7\bmod8\) parity in the unique exceptional weighted pair of the fifth elliptic half.
 - This gives no contradiction and does not show the inert prime is a divisor of \(N\), \(B\), or a particular gcd atom.
 - It does not resolve the full-five descent, its isogeny gluing, or any global Selmer condition.
 
