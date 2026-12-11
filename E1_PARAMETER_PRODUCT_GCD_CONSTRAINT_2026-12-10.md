@@ -101,6 +101,36 @@ This result makes the E1 common-content split visible directly on the four Eucli
 
 In particular, if a proposed perfect-cuboid master tuple has an odd prime \(p\mid abmn\) with \(p\nmid q_Bq_C\), then \(p\nmid S\). Conversely, every prime power in \(q_Bq_C\) must occur in both \(S\) and \(abmn\) to at least its full exponent in \(H\). This is an exact valuation statement, not merely a squareclass parity rule.
 
+
+## 3A. Full E1 root gcd fingerprint across both master legs
+
+M-39/M-40 already identify the other Pythagorean triple
+\[
+S^2=T^2+(U_1U_2)^2
+\]
+and its exact gcd
+\[
+\gcd(S,U_1U_2)=\gcd(T,U_1U_2)=gq_A.
+\]
+The new parameter-product law gives
+\[
+\gcd(S,V_1V_2)=q_Bq_C.
+\]
+The physical atom theorem says \(q_Bq_C\) is coprime to \(gq_A\): q_B and q_C are pairwise coprime to q_A and to g. Therefore no prime dividing S can occur in both \(U_1U_2\) and \(V_1V_2\). Taking the gcd with their product yields the exact combined identity
+\[
+\boxed{
+\gcd\!\left(S,U_1U_2V_1V_2\right)
+=gq_Aq_Bq_C.
+}
+\tag{6}
+\]
+Since \(U_1U_2V_1V_2=4abmn(a^2-b^2)(m^2-n^2)\), this is a complete two-channel prime-power fingerprint of S against the four Euclid parameters and their two odd-leg factors:
+- the \(U_1U_2\) channel contributes exactly \(gq_A\);
+- the \(V_1V_2\) channel contributes exactly \(q_Bq_C\);
+- the channels are coprime, so there is no overlap prime.
+
+This combined identity is a cross-family composition of M-39/M-40 with the new parameter-product law. It is not a new independent theorem family; its value is that the three physical diagonal atoms \(q_A,q_B,q_C\) now appear together in one exact gcd formula.
+
 ## 4. Relation to prior art
 
 The closest primary prior art is René Peschmann, *Exponent-one blockers and a Mordell–Weil construction of Euler bricks*, arXiv:2605.00573, especially Lemma 4.13 and Conjecture 4.14. Peschmann defines the same \(f_1\), proves the canonical decomposition
