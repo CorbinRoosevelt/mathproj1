@@ -39,3 +39,7 @@ The Lean/Mathlib scaffold is in `Mathproj/`, with project configuration at the r
 ## Branch consolidation record
 
 See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md) for the exact merge strategy, preserved branch heads, path-level conflict handling, and post-merge checks.
+
+## New cross-program matrix synthesis
+
+- [M-94: shared triangle-incidence operator](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md) — the physical derived-triangle and genus-five fifth-factor maps both factor through the same K3 incidence matrix; the arithmetic input map remains open.
