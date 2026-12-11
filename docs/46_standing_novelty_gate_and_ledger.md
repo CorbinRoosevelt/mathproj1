@@ -129,3 +129,12 @@ In user-facing updates, report:
 
 Do not claim "new ground" unless a specific new theorem, pattern, audit defect,
 or independently verified certificate has actually been established.
+
+
+## Main-branch updates after consolidation (2026-12-10)
+
+The canonical working branch is now \`main\`; the branch-specific instructions and snapshot references above are historical. Two later cross-program structural findings have been registered:
+- **M-94 (structural synthesis):** the physical derived-triangle character map and the genus-five fifth-factor Kummer map factor through the same \(K_3\) vertex-edge incidence matrix after their respective opposite-edge compressions. This is an exact matrix crosslink, not an arithmetic obstruction. See \`PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md\`.
+- **M-95 (exact squareclass refinement):** the legacy Gaussian twist class \(c_1=[(B+iC)/(D-A)]\) is exactly \([2eq_A]\) or \([eq_A]\), selected by the 2-adic ordering of \(B,C\); it is the physical matching class \(Z=[eq_A]\) up to that unit correction. See \`LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md\`.
+
+These results do not change the global priority or the full-five descent gate in Section E. They are repository-level cross-coordinate refinements, not new fiber eliminations and not a proof of E1 or perfect-cuboid nonexistence. External literature priority for these exact formulations remains unchecked.
