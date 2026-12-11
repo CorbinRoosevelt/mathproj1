@@ -150,3 +150,8 @@ f_1=(W_1U_2)^2+(U_1V_2)^2=\square
 when \(p\mid U_2W_1\) but \(p\nmid gV_1V_2U_1\). This is the missing local bridge. The analogous \(u\)- and \(e\)-atom cases should be treated cyclically / in the \(V_1,V_2\) coordinates.
 
 **Status:** the Euler-brick overlap is proved by the explicit example; the perfect-cuboid exclusion is open; M-143's support step requires repair. No claim of a perfect-cuboid counterexample is made.
+
+
+## 7. Answer to the local question (M-154)
+
+M-154 answers the displayed local-bridge question: at an odd prime with \(p\mid U_2W_1\) and \(p\nmid U_1V_1V_2\), the Master and space-diagonal radicands are both automatically squares in \(\mathbb Z_p\). If their global roots exist, they obey the exact signed congruence \(s\equiv\pm t\pmod {p^{2v_p(U_2)}}\), with exact valuation \(2v_p(U_2)\). Thus the simultaneous square conditions do not rule out this balanced profile by a one-prime local argument. See [M-154](BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md). The global exclusion question remains open.
