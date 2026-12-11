@@ -548,3 +548,12 @@ c_3&(u,q_B)&q_B
 \end{array}
 \]
 For 5-adic support, M-92 and M-75 give the weighted-sum window \(\{v,e,q_B\}\), so each legacy twist pair meets it in exactly one atom. For 3, M-92 only forces divisibility of (B); the common twist channels are (c_1/e) and (c_2/v), with (c_3) excluded. This is the graph-theoretic reason the B-star is the natural shared support locus for the three twist coordinates.
+
+
+## M-99 common K3 matching-character interface
+
+\[
+T=HO,\qquad \Phi=H\Pi,\qquad
+\xi=(X,Y,Z)=(c_3,c_2,2^\epsilon c_1).
+\]
+M-94 supplies the common \(K_3\) incidence operator \(H\); M-97 supplies the legacy twist coordinate chart. The two precompressions \(O,\Pi\) and their arithmetic inputs remain distinct. The legacy genus-17 covers and genus-five master-fiber curve are not identified.
