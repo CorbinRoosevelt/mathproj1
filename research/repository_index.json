@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "41c78c7e1e4cdf31ff1c3db1a9ce9293b4b2f09a",
-  "count": 542,
+  "count": 543,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3253,6 +3253,12 @@
       "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
       "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
       "size_bytes": 8241,
+      "category": "research_note"
+    },
+    {
+      "path": "EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md",
+      "blob_sha": "1a24d39c7a8d10f940fb49c015c7403e5147e45f",
+      "size_bytes": 11193,
       "category": "research_note"
     }
   ],
