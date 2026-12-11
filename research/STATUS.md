@@ -796,3 +796,10 @@ M-119 composes M-116, M-117, and M-83 into a prime-incidence theorem for all six
 ## M-120 — E1 residual body-overlap exponent gap (2026-12-11)
 
 Assuming the master-square and E1-square conditions, let \(S=gD\). If an odd prime \(p\mid T=D/(q_Aq_Bq_C)\) lies on a diagonal atom \(XD\), write \(d=v_p(D)>x=v_p(X)>0\). Then \(v_p(T)=d-x\). The E1 gcd channels determine the absorbed endpoint exponent exactly: on the \(q_A\) stratum, \(v_p(U_1U_2)=v_p(g)+x\), so the normalized gcd \(\gcd(S,U_1U_2)/g\) has exponent \(x\); on the \(q_B\) or \(q_C\) stratum, \(v_p(abmn)=x\). Thus the normalized gcd fingerprints see \(x\), not the residual gap \(d-x\). This is an exact conditional valuation theorem and a warning against inferring parity of \(v_p(T)\) from gcd minima alone. It does not show the full E1 square equations are blind to that gap. See [E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md](../E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md).
+
+
+## M-133 — pairwise face-diagonal overlap primes modulo 8
+
+For every hypothetical primitive perfect cuboid with integral body diagonal, every prime dividing one of the matching/face overlap factors \(r_{EF},r_{EG},r_{FG}\) is \(1\bmod8\). The proof uses the three face-diagonal identities: a prime dividing two face diagonals but not the third forces both \(2\) and \(-2\) to be quadratic residues. Hence all three overlap factors are \(1\bmod8\). If \(\epsilon_E=1\), then \(x_E\equiv1\pmod8\), and cyclically; thus M-132's singular matching/face case has at least two normalized face-diagonal quotients congruent to 1 mod 8. This adds a physical congruence restriction but does not eliminate the singular case.
+
+Primary note: `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md` (M-133).
