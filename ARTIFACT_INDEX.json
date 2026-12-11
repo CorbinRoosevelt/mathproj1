@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 128,
+  "count": 130,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -153,6 +153,20 @@
       "kind": "transcript_or_notes"
     },
     {
+      "path": "exceptional_weighted_sum_inert_prime_audit.py",
+      "kind": "verification_script",
+      "description": "Bounded exact regression of M-96 primitive Pythagorean residue and inert-prime parity claims.",
+      "blob_sha": "78fd85ca9734fcac96a9a8d61c16204913738dc3",
+      "size_bytes": 1996
+    },
+    {
+      "path": "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+      "kind": "research_note",
+      "description": "M-96: orientation-sensitive inert-prime parity in the exceptional fifth elliptic-half weighted-sum pair.",
+      "blob_sha": "e47edfb89e1720158ea85828ed32ab1fd7b73cdf",
+      "size_bytes": 7688
+    },
+    {
       "path": "fibers.csv",
       "blob_sha": "956eb3bf99bde6a81d0ece84bd286a4ff97a689b",
       "size_bytes": 19,
@@ -173,10 +187,35 @@
       "size_bytes": 3610
     },
     {
+      "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+      "blob_sha": "cd21c719adb59db4fdeafe34d94bd7d0ec4645de",
+      "size_bytes": 5021,
+      "kind": "research_note"
+    },
+    {
       "path": "forced_edge_divisors_modular_scan.py",
       "blob_sha": "c08177501a29c585d14897cf965bcb03ea8b4899",
       "size_bytes": 2671,
       "kind": "python_source"
+    },
+    {
+      "path": "four_odd_prime_global_bound_audit.py",
+      "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
+      "size_bytes": 1670,
+      "kind": "verification_script",
+      "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
+    },
+    {
+      "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
+      "blob_sha": "62d41be427c106864118212f2463383d43e28ab0",
+      "size_bytes": 9133,
+      "kind": "research_note"
+    },
+    {
+      "path": "four_prime_equality_rigidity_audit.py",
+      "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
+      "size_bytes": 1945,
+      "kind": "verification_script"
     },
     {
       "path": "full_physical_atom_e1_support_audit.py",
@@ -394,6 +433,20 @@
       "size_bytes": 943,
       "kind": "verification_script",
       "description": "Exhaustive F2 audit of the explicit minimal six-observation atom-parity decoder."
+    },
+    {
+      "path": "odd_six_leg_product_parity_audit.py",
+      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
+      "size_bytes": 1909,
+      "kind": "verification_script",
+      "description": "Bounded audit of M-92 over singleton and two-vertex valuation supports."
+    },
+    {
+      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
+      "size_bytes": 5931,
+      "kind": "research_note",
+      "description": "M-92 global odd total valuation constraint for the product of six matching-triangle normalized legs."
     },
     {
       "path": "picard_lattice_volume_crosscheck.py",
@@ -773,45 +826,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "1ca277e03edf066945feee7d940bd11937bbefe2",
-      "size_bytes": 5931,
-      "kind": "research_note",
-      "description": "M-92 global odd total valuation constraint for the product of six matching-triangle normalized legs."
-    },
-    {
-      "path": "odd_six_leg_product_parity_audit.py",
-      "blob_sha": "b48073fb74ff7ea4a56350e754d74d6ee1ffe774",
-      "size_bytes": 1909,
-      "kind": "verification_script",
-      "description": "Bounded audit of M-92 over singleton and two-vertex valuation supports."
-    },
-    {
-      "path": "four_odd_prime_global_bound_audit.py",
-      "blob_sha": "a98d63136d35c3c7e6b20ea49baad01e7442b86b",
-      "size_bytes": 1670,
-      "kind": "verification_script",
-      "description": "Finite combinatorial audit for M-93: no <=3 prime supports on three edges can meet the (3,2,2) odd-prime incidence bounds; four supports attain the incidence-count sharpness pattern. Does not prove external M-80."
-    },
-    {
-      "path": "FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md",
-      "blob_sha": "62d41be427c106864118212f2463383d43e28ab0",
-      "size_bytes": 9133,
-      "kind": "research_note"
-    },
-    {
-      "path": "four_prime_equality_rigidity_audit.py",
-      "blob_sha": "7d1d082dace134b7dbfbf969d3fe9e88fd459517",
-      "size_bytes": 1945,
-      "kind": "verification_script"
-    },
-    {
-      "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-      "blob_sha": "cd21c719adb59db4fdeafe34d94bd7d0ec4645de",
-      "size_bytes": 5021,
-      "kind": "research_note"
     }
   ]
 }
