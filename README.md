@@ -1,3 +1,6 @@
+- [M-145: E1-root-resolved nine-triangle incidence theorem](E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md) — under E1, four coprime q_B/q_C-to-root gcds factor the shared overlap measured independently by two area rows, while two body-hypotenuse columns recover its atom components as squares; Smith-resonance primes are assigned to one root. Candidate-new interface; no E1 proof or nonexistence conclusion.
+- [M-144 erratum](NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md#erratum-2026-12-11-matching-hypotenuse-column-ch_c) — corrects the printed h_C column overlap from r_EF r_FG to r_EF r_EG; the audit script already used the corrected formula.
+
 - [M-144: nine-triangle row/column cross-gcd factorization theorem](NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorizations of all 18 incident row/column products in the 9×9 area–hypotenuse gcd array; both marginal products recover M-143. Candidate-new structural refinement; no E1 or nonexistence conclusion.
 - [M-144 bounded row/column valuation audit](nine_triangle_cross_gcd_row_column_audit.py) — exact local-profile regression only.
 
