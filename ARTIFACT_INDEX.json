@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "b95c8efb16e32f9fa91235c944cf6f6a4586922b",
+  "snapshot_commit": "b6766fb143a6a910e85f223b79d9a3cf3f538cb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 231,
+  "count": 232,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -146,6 +146,13 @@
       "size_bytes": 1931,
       "kind": "verification_script",
       "description": "Bounded valuation-pattern regression for M-112's N_1^3 N_2^5 divisibility of the six normalized matching-triangle legs."
+    },
+    {
+      "path": "CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md",
+      "blob_sha": "45f2005698a10c1fd65c134f60b8e3b3a98cc4c6",
+      "size_bytes": 6737,
+      "kind": "research_note",
+      "description": "M-112 universal proof that singleton-support primes occur to exponent at least 3 and atom-support primes at least 5 in the six-leg product."
     },
     {
       "path": "cuboid/__init__.py",
@@ -422,8 +429,8 @@
     {
       "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
       "kind": "research_note",
-      "blob_sha": "c9d4a174f7a5d5b033ce3e13f2876643dd56d003",
-      "size_bytes": 7948,
+      "blob_sha": "ba140cbb433b094a0f7f9106a33814eda9808a77",
+      "size_bytes": 8546,
       "description": "Global squarefree four-factor decomposition of the odd part of N and six normalized-leg endpoint-product constraints, as a corollary of M-83."
     },
     {
@@ -641,8 +648,8 @@
     },
     {
       "path": "ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "63df5fba33763290b5151787b68d1c46de5b2c65",
-      "size_bytes": 5942,
+      "blob_sha": "cdd31af0e0490dc6d007d97e38a141873dc5cbda",
+      "size_bytes": 6485,
       "kind": "research_note",
       "description": "M-107: odd total valuation across the six normalized matching-triangle legs at every odd prime of N."
     },
