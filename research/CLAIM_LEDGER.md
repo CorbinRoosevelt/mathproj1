@@ -8,7 +8,7 @@ M-80's external Lean theorem now has a successful CI core build at its theorem-i
 
 **Status/evidence.** Hand proof from the corrected product-only/master-tuple local valuation table. The companion regression passed 2,355 exact exponent cases; this is a transcription check, not an independent proof of the source table or a Lean build.
 
-**Literature assessment.** Peschmann's master-tuple paper supplies the signed Gaussian gcd channels, and Kantharr's Lean source supplies the product-only normal form and local two-coordinate valuation lemmas. Targeted inspection did not locate this exact cross-program square decomposition. Candidate-new relative to the inspected corpus only; no exhaustive priority search.
+**Literature assessment.** Peschmann's master-tuple paper supplies the signed Gaussian gcd channels, and Kantharr's Lean source supplies the product-only normal form and local two-coordinate valuation lemmas. Targeted inspection did not locate either exact cross-program identity, z_{++}=h_{1,z}r_{++}^2 or gcd(z,d_{++})=h_{1,z}gcd(r,d_{++}). Candidate-new relative to the inspected corpus only; no exhaustive priority search.
 
 **Limit.** Necessary condition in the product-only branch only. It does not eliminate a support stratum, prove E1, or prove cuboid nonexistence. See [M-146](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md).
 
