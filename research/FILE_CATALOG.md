@@ -1,3 +1,6 @@
+## Congruent-number / six-leg / nine-hypotenuse squareclass separation (M-162)
+- [M-162 theorem](../CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md) — compares M-76's half-angle product class [N] with M-161's normalized six-leg / nine-hypotenuse quotient [2NDZ]; their quotient is the always-nonsquare class [2DZ] because D,Z are odd.
+
 ## Quarter-character / nine-network squareclass synchronization (M-160)
 - [M-160 theorem](../QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md) — exact ratio of the M-159 area / three-fold hypotenuse product and M-100 quarter-character product is the six-atom squareclass P; external Beauville theorem makes its odd part nontrivial.
 
