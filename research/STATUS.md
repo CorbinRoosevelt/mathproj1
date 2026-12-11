@@ -1,6 +1,6 @@
 ## M-claim verification audit (2026-12-11)
 
-All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md).
+All 66 active M-claims were reviewed by status. M-80's external Lean theorem is now CI-build verified; M-108, M-109, M-110, M-113, and M-115 have been upgraded from conditional to hand-proof-in-scope. M-81's local matrix/volume arithmetic is checked, but its external Sato index/uniformization/classification remains unverified. Full disposition: [M-claim verification audit](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). M-146 was added after that 66-claim audit snapshot and is not included in its count.
 
 ## M-146 — product-only signed-channel square transfer theorem
 
