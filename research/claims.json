@@ -1777,6 +1777,29 @@
         "Does not identify signed Kummer bits or valuation magnitudes.",
         "No E1 contradiction or perfect-cuboid nonexistence follows."
       ]
+    },
+    {
+      "id": "M-103",
+      "statement": "If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict the unique 5-atom to e,q_B,v. The corresponding E1 normalization support is 000 or 111 for e/v, and 010 for q_B; hence only 000,010,111 remain. At 3, all three E1 normalization gcds h_i=gq_i have equal valuation because 3 divides none of q_A,q_B,q_C.",
+      "status": "hand_proof_in_scope",
+      "scope": "E1 normalization support patterns at 3 unconditionally and at 5 conditional on a fifth-factor weighted sum being divisible by 5. No valuation magnitudes or obstruction.",
+      "evidence": "M-75 unique-5-atom E1 table; M-92 weighted-sum support forces 5|B; M-102 assigns B-star atoms to modular twists; q_A,q_B,q_C have only prime divisors 1 mod 4, so are 3-units.",
+      "depends_on": [
+        "M-75",
+        "M-92",
+        "M-102"
+      ],
+      "source_files": [
+        "LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md",
+        "E1_GCD_5_ADIC_SIGNATURE_2026-12-09.md",
+        "LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The equal 000/111 support cases do not distinguish e from v.",
+        "No valuation magnitudes or signed Kummer coordinates are determined.",
+        "No E1 contradiction or nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
