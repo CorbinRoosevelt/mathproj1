@@ -1,3 +1,12 @@
+## M-163 — six-leg / nine-hypotenuse support intersection
+
+The early M-107 six-leg theorem makes every odd prime of (N_{\rm odd}=\operatorname{oddpart}(\operatorname{sf}(ABCD/2))) visible in the six normalized matching legs. The later M-116/M-119 coprimality (\gcd(N_{\rm odd},Z)=1), together with M-139's nine-hypotenuse product ((DZ)^3), shows that such a prime occurs in the nine-hypotenuse family exactly when it divides (D). Thus
+\[
+\gcd(N_{\rm odd},\prod\mathcal H_9)=\operatorname{rad}(D),\qquad
+\gcd(N_{\rm odd},\mathcal L_6)=N_{\rm odd}.
+\]
+For (p\mid N_{\rm odd}\), the nine-hypotenuse product valuation is (0) if (p\nmid D), and (3v_p(D)) if (p\mid D). This is a support-interface theorem, not an existence or nonexistence result. Literature search found adjacent cuboid constraints but no equivalent two-network support identity; candidate novelty is provisional. Full note: [M-163](../SIX_LEG_NINE_HYPOTENUSE_SUPPORT_INTERSECTION_THEOREM_2026-12-11.md).
+
 ## M-162 — congruent-number product versus six-leg / nine-hypotenuse quotient
 
 M-76 proves [t1t2t3]=[N], while M-161 proves [L6/prod(H9)]=[2NDZ]. Their quotient is [2DZ]. Since D and Z are odd, v2(2DZ)=1, so this is always a nontrivial squareclass: the two products are never squareclass-equal. The odd part [DZ] is not shown constant. Targeted literature search found the congruent-number and cuboid product frameworks separately, but no exact comparison. Exact hand-proved cross-family identity only; no E1 or nonexistence conclusion. Full note: [M-162](../CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md).
