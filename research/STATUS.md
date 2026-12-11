@@ -601,3 +601,6 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-100: quarter-character products have a fixed legacy-twist normal form.** Combining the quarter-character square/twice-square rules with M-97 gives \(([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3)\), independent of which even edge has the larger 2-adic valuation. Their product is \([2]\). Dividing the middle coordinate by 2 recovers the exact M-20 \(K_3\) pairwise-product map, and the legacy total product fixes its diagonal common-twist ambiguity. This is a necessary squareclass identity, not an obstruction. See \`LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md\`.
+
+
+**M-101: the legacy Gaussian parameter is exactly the modular \(X(8)\) parameter.** The cuboid equation gives \(s=(B+iC)/(D-A)=(A+D)/(B-iC)=\xi\). Therefore the modular twists are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). This directly connects the \(X(8)\) twist classes to the physical opposite-edge atoms. It is a squareclass/input identification only, not an equivalence of covering curves or Selmer groups. See \`LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md\`.
