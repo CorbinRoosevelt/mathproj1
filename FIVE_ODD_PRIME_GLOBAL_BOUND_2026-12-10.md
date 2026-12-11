@@ -74,3 +74,8 @@ This does **not** settle the remaining five-prime-and-higher cases. The next mea
 - `KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md` — primary-source review of Korec 1992, including Theorem 5.1.
 - `LITERATURE_SUPPLEMENT_KOREC_MACLEOD_LAGRANGE_2026-12-10.md` — prior-art review and theorem scope.
 - `VALUATION_LEADER_STAR_THEOREM_2026-12-10.md`, `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md`, and `ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md` — prime-local and global normalized-leg constraints that remain available for the five-prime case.
+
+
+## M-113 star-concentration consequence
+
+Since the four pairwise-coprime leader factors multiply to \(N_{\rm odd}\), the M-110 bound \(\omega(N_{\rm odd})\ge5\) forces \(\omega(N_X)\ge2\) for at least one of the four vertices. The exact global star-divisor theorem then says that any two normalized legs incident to this vertex have common \(N_{\rm odd}\)-part exactly \(N_X\), while the complementary triangle legs are coprime to \(N_X\). This is M-113; see [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md). It is a conditional structural corollary, not a further lower bound on \(\omega(N_{\rm odd})\).
