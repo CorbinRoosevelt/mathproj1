@@ -126,14 +126,14 @@ Then \(z_2/g_2\) and \(z_3/g_3\) are primitive Gaussian integers of square norm,
 
 A prime dividing \(g_2\) must divide \(BC\), so by the physical atom incidence it lies in one of \(v,e,q_B,u,q_C\).
 
-- If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Put \(r=\min(v_p(A),v_p(B))=v_p(v)\). If \(v_p(A)=r\), then \(v_p(AD)=r\) and \(v_p(E^2)\ge2r\), so \(v_p(E^2+AD)=r\). If \(v_p(A)>r), then \(v_p(B)=r\), so \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
-- If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. Put \(r=\min(v_p(C),v_p(E))=v_p(q_C)\). If \(v_p(C)>r), then \(v_p(E)=r\) and \(D^2=E^2+C^2\) gives \(v_p(D)=r\); hence \(v_p(E^2+AD)=r\). If \(v_p(C)=r\), then \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
+- If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Put \(r=\min(v_p(A),v_p(B))=v_p(v)\). If \(v_p(A)=r\), then \(v_p(AD)=r\) and \(v_p(E^2)\ge2r\), so \(v_p(E^2+AD)=r\). If \(v_p(A)>r, then \(v_p(B)=r\), so \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
+- If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. Put \(r=\min(v_p(C),v_p(E))=v_p(q_C)\). If \(v_p(C)>r, then \(v_p(E)=r\) and \(D^2=E^2+C^2\) gives \(v_p(D)=r\); hence \(v_p(E^2+AD)=r\). If \(v_p(C)=r\), then \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
 - If \(p\mid q_B\), then \(E^2+AD\equiv A^2\not\equiv0\pmod p\); if \(p\mid u\), the same expression is congruent to \(B^2\). Neither contributes.
-- If \(p\mid e\), put \(h=\min(v_p(B),v_p(C))\). Then \(A,D\) are units and \(D\equiv\pm A\pmod p\). If \(D\equiv A\), then \(E^2+AD\equiv2A^2\not\equiv0\pmod p\). If \(D\equiv-A\), then \(D-A\) is a unit and
+- If \(p\mid e\), put \(h=\min(v_p(B),v_p(C))\). Then \(A,D\) are units and \(D\equiv\pm A\pmod p\). If \(D\equiv A\), then \(E^2+AD\equiv2A^2\not\equiv0\pmod p\), so \(p\nmid g_2\). If \(D\equiv-A\), then \(D-A\) is a unit and
   \[
   (D-A)(E^2+AD)=DB^2+AC^2.
   \]
-  If \(v_p(B)\ne v_p(C)\), the lower-valuation term on the right is unique, giving valuation \(2h\). If both equal \(h\), write \(B=p^hB_0,C=p^hC_0\). Since \(p\mid D+A\), the cuboid equation gives \(p\mid G/p^h\), hence \(B_0^2+C_0^2\equiv0\pmod p\). With \(D\equiv-A\), the normalized numerator is \(-2AB_0^2\not\equiv0\pmod p\). Thus the valuation is again \(2h\). In either sign case, \(v_p(E^2+AD)\) is even (zero or \(2h\)), so \(v_p(g_2)\) is even.
+  The right side is divisible by \(p^{2h}\). If \(v_p(B)\ne v_p(C)\), its lower-valuation term is unique and has valuation \(2h\), so \(v_p(E^2+AD)=2h\). If both endpoint valuations equal \(h\), then \(v_p(BC)=2h\) and \(v_p(E^2+AD)\ge2h\), so again \(v_p(g_2)=2h\). Thus the contribution of \(e\) to \(g_2\) is always even.
 
 Therefore the odd squareclass of \(g_2\) is exactly \(v q_C\).
 
@@ -143,11 +143,11 @@ The argument is symmetric with \(B,C\) exchanged:
 - \(p\mid u\) contributes exactly \(v_p(u)\): if \(v_p(A)=v_p(u)\), then \(AD\) has that valuation and \(F^2\) has at least twice it; otherwise \(v_p(C)=v_p(u)\) and \(BC\) has that valuation.
 - \(p\mid q_B\) contributes exactly \(v_p(q_B)\): if \(v_p(B)>v_p(q_B)\), then \(v_p(F)=v_p(q_B)\) and \(D^2=F^2+B^2\) gives the same valuation for \(D\); otherwise \(BC\) has the \(q_B\)-valuation.
 - \(p\mid v\) or \(q_C\) contributes nothing because \(F^2+AD\) is a unit modulo \(p\).
-- \(p\mid e\) contributes an even exponent. If \(D\equiv A\pmod p\), then \(F^2+AD\equiv2A^2\not\equiv0\pmod p\). If \(D\equiv-A\pmod p\), use
+- \(p\mid e\) contributes an even exponent. If \(D\equiv A\pmod p\), then \(F^2+AD\equiv2A^2\not\equiv0\pmod p\). If \(D\equiv-A\pmod p\), then \(D-A\) is a unit and
   \[
   (D-A)(F^2+AD)=DC^2+AB^2.
   \]
-  When \(v_p(B)\ne v_p(C)\), the lower-valuation term gives \(2h\). When both equal \(h\), \(B_0^2+C_0^2\equiv0\pmod p\), so the normalized numerator is \(2AB_0^2\not\equiv0\pmod p\). Hence \(v_p(F^2+AD)\) is even (zero or \(2h\)).
+  The right side is divisible by \(p^{2h}\). If the endpoint valuations differ, the lower term has valuation \(2h\); if both equal \(h\), then \(v_p(BC)=2h\) and \(v_p(F^2+AD)\ge2h\). In either case \(v_p(g_3)\) is even.
 Therefore the odd squareclass of \(g_3\) is exactly \(u q_B.
 
 ## 4. The 2-adic unit correction in \(c_2,c_3\)
