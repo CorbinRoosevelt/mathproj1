@@ -614,3 +614,18 @@ If its physical support is an edge \(\{X,Y\}\), with \(X\) the valuation leader 
 (3r-s,\ r+s,\ r-s,\ r-s)
 \]
 in the order \(X,Y,Z,W\). Hence the unique maximum identifies the leader; the second level identifies the other endpoint; and the levels \(h=r+s\), \(g=r-s\) recover \(r=(h+g)/2\), \(s=(h-g)/2\). This compresses the six-leg M-83 weighted star into four aggregate integer products without losing any admissible local support/valuation state. In particular, every one of the four valuations is positive odd, so the squarefree area class satisfies \(N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D)\). It is an exact necessary condition, not an obstruction. The hand proof is in [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](../FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md); the bounded audit checks 800 admissible states through endpoint valuation 16.
+
+
+## M-115 — five-prime common core of the four vertex-star products
+
+Assuming M-80 and Korec 1992, Theorem 5.1 (the hypotheses of M-110), every hypothetical primitive perfect cuboid satisfies
+\[
+\omega_{\rm odd}\!\left(\gcd(Q_A,Q_B,Q_C,Q_D)\right)\ge5,
+\qquad
+N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D).
+\]
+Here \(Q_X\) is the product of the three normalized matching-triangle legs incident to vertex \(X\). M-110 supplies \(\omega(N_{\rm odd})\ge5\), while M-114 proves the branch-independent common divisibility. Hence the same five-or-more odd primes divide all four star products simultaneously. The result transports the existing five-prime bound; it does not improve that bound or prove nonexistence. Its only external dependencies are exactly those already stated for M-110.
+
+**Evidence/status:** conditional hand-proof synthesis of M-110 and M-114; no independent literature-priority claim.
+
+See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
