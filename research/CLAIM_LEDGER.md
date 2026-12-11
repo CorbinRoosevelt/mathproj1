@@ -1,3 +1,15 @@
+## M-158 — failure of the nine-area cubic-LCM analogue
+
+**Question.** Does M-139's identity Σ_{K∈H9}v_p(K)=3 max v_p(K) extend to the nine primitive triangle areas?
+
+**Answer.** No, not as a universal primewise law. On a D-leading diagonal atom AD, with a=v_p(A)>0 and d=v_p(D)>a, the exact M-142 area valuation vector is (a,a,0,0,0,0,a+d,d-a,d-a). Its sum is a+3d and its maximum is a+d, so the defect from 3 times the maximum is exactly 2a. In contrast, M-139's hypotenuse vector is (a,0,0,d-a,d,d,0,0,0), whose sum is 3d=3 max.
+
+**Replacement law.** M-142 gives ∏_{U∈A9}U=2DEFG W^2 and, after removing common area content Γ, the squareclass sf(2DEFG/Γ). This is the correct global area-side product invariant.
+
+**Literature/evidence.** Targeted searches of perfect-cuboid, rational-cuboid, and Pythagorean-area literature found no equivalent nine-area cubic-LCM statement or exact contrast. Classical triangle-area and cuboid equations are prior art. Candidate-new relative to inspected sources only. Exact hand derivation from M-139 and M-142; no computation claimed.
+
+**Limit.** The local failure applies if a D-leading diagonal prime occurs; it does not establish that every hypothetical cuboid has one. It is not a perfect-cuboid example, E1 proof, or nonexistence result. Full note: [M-158](../NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md).
+
 ## M-157 — valuation-leader star / nine-hypotenuse decoder
 
 **Question.** For an odd prime p|D, does the valuation-leader star in the three primitive matching triangles determine its full valuation profile among the nine primitive face/body/matching hypotenuses?
