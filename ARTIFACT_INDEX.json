@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "d472a0ea7dcb68700005132b67fa49a1bb9a8129",
+  "snapshot_commit": "676a96730fd7f25b4fec8a3ec11e45c1890165ba",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 207,
+  "count": 209,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -386,6 +386,20 @@
       "blob_sha": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
       "size_bytes": 25,
       "kind": "build_config"
+    },
+    {
+      "path": "legacy_gaussian_twist_atom_crosswalk_audit.py",
+      "blob_sha": "6e7d1e1e3905af998598ed37a4e06c733586c131",
+      "size_bytes": 2603,
+      "kind": "verification_script",
+      "description": "Finite exact audit of 1,702 primitive-triangle pairs and both Gaussian parity orientations for M-95."
+    },
+    {
+      "path": "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
+      "blob_sha": "aa846eebbb1b9e97bbd9e70dc1d41107ad6edabd",
+      "size_bytes": 6199,
+      "kind": "research_note",
+      "description": "M-95 exact squareclass formula identifying the legacy Gaussian twist c1 with physical opposite-edge class Z up to a 2-adic unit correction."
     },
     {
       "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
