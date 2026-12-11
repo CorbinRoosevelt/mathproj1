@@ -1909,8 +1909,7 @@
       "evidence": "Hand incidence count plus bounded combinatorial audit of the support bound.",
       "depends_on": [
         "M-80",
-        "M-83",
-        "M-107"
+        "M-83"
       ],
       "source_files": [
         "FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
