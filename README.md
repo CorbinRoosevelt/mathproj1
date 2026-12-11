@@ -61,3 +61,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-102: exceptional primes in modular X(8) coordinates](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md) — translates the 3/5 weighted-sum support restrictions into modular twists and quarter-character signatures.
 
 - [M-103: E1 signatures in modular exceptional-prime channels](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md) — narrows the possible E1 5-adic support patterns when a fifth-factor weighted sum is divisible by 5.
+
+- [M-104: independence audit and next arithmetic target](INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md) — distinguishes repeated coordinate operators from complementary arithmetic constraints.
