@@ -395,7 +395,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "a23c3dea0de7a8f55d3910f5b926cea06ea2f649",
+      "blob_sha": "4e2e23dce3a5e86edd68dc5321c9954ca7966473",
       "size_bytes": 54429,
       "category": "knowledge_base"
     },
@@ -2051,7 +2051,7 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "3df90389dd5b255bcd892e5abe196334ee9674c9",
+      "blob_sha": "dbc05d44b65df5a7334b2fc973ad128807ec5662",
       "size_bytes": 70939,
       "category": "knowledge_base"
     },
