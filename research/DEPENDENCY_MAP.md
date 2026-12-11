@@ -590,3 +590,8 @@ This composes the legacy Gaussian parameter with the source-inspected modular \(
 ## M-102 exceptional-prime support in the modular chart
 
 M-92 localizes 3/5 weighted-sum divisors to \(B\). M-75 gives a unique 5-atom; M-101 translates the three matching windows into \(d_1,d_2,d_3\); M-100 sends a single twist support to the two \(W\)-products containing it. At 3, q-atoms are units and pairwise coprimality leaves only \(d_1/e,d_3/v\) as possible overlaps.
+
+
+## M-103 E1 normalization signature refinement
+
+For 5 dividing a weighted sum, M-92/M-75 restrict the unique atom to \(e,q_B,v\), yielding E1 support \(000/111,010,000/111\), respectively. At 3, \(q_A,q_B,q_C\) are units, so the three E1 normalizers always have equal valuation.
