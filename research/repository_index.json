@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f91e5da9b5028daeaec07d93f4ee08b6830cad81",
-  "count": 491,
+  "snapshot_commit": "c744ab23b3946a0d9cb64c5ead8527ea66018a29",
+  "count": 492,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -469,6 +469,12 @@
       "path": "CLAUDE.md",
       "blob_sha": "6b44cc2aae1104d6db3b37a1c0daca1b5f9b7748",
       "size_bytes": 3919,
+      "category": "research_note"
+    },
+    {
+      "path": "COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md",
+      "blob_sha": "ab7df976cf840919987cd9141c04878781a30f42",
+      "size_bytes": 7575,
       "category": "research_note"
     },
     {
@@ -2057,8 +2063,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "305314932268527f00bb48faeded612067626cf7",
-      "size_bytes": 16421,
+      "blob_sha": "c3bb42bf9f4fd76606eaf87742e575d9c6cd85dd",
+      "size_bytes": 16871,
       "category": "documentation"
     },
     {
@@ -2123,14 +2129,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "72ea459f7aa8ad0efb23f129648b0b6eb0552b88",
-      "size_bytes": 91470,
+      "blob_sha": "1a0e30cf1ab604b4dfb29981a334ba0ede31f0cc",
+      "size_bytes": 92521,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "1a87ea66371953a9b00d3a0c06af7eeae9f51df9",
-      "size_bytes": 184791,
+      "blob_sha": "92d341027e3c612c2150aca697e7e42a841f0862",
+      "size_bytes": 186133,
       "category": "knowledge_base"
     },
     {
@@ -2141,14 +2147,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1530eaa5dfdd1beb0adf602b6ddf1cce9e033740",
-      "size_bytes": 68865,
+      "blob_sha": "1d05e86ba83c3f9c1bc0409c85a56603c7bc49c7",
+      "size_bytes": 69733,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "ceb714548fb2fd39955d47927fe14cbd40fff8c4",
-      "size_bytes": 79977,
+      "blob_sha": "4b79cf24dda906fa702fce05288d27d3d73de919",
+      "size_bytes": 80367,
       "category": "knowledge_base"
     },
     {
@@ -2159,8 +2165,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "755e4540c86bd3018fcaa5bfd8ee4e0f430a73c1",
-      "size_bytes": 133831,
+      "blob_sha": "7573f3824416edd9f6e9d5669554a7ef2a04b060",
+      "size_bytes": 134626,
       "category": "knowledge_base"
     },
     {
