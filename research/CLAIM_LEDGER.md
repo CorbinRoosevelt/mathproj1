@@ -113,7 +113,7 @@ M-80's external Lean theorem now has a successful CI core build at its theorem-i
 
 **Statement.** Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, let d_{X,±}=gcd(q_X,r_±), X=B,C, for the coprime Brahmagupta square roots R_E/H=r_+² and L_E/H=r_-². The four d-factors are pairwise coprime and d_{X,+}d_{X,-}=Delta_X. Their product Delta_B Delta_C is measured by both normalized row energies R(F_BC)/(q_Bq_C)^3 and R(M_A)/((q_A T)^3 Omega_B^3 Omega_C^3); the H_B,H_C columns recover Delta_B² and Delta_C² separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.
 
-**Status/evidence.** Hand-proved composition of M-141 and corrected M-144 for every hypothetical primitive cuboid. Candidate-new root-resolved incidence interface relative to targeted primary-source inspection only; no exhaustive priority search.
+**Status/evidence.** Hand-proved composition of M-141 and M-144, with proof-audit dependency pending in M-144's Z-support case (M-153). Candidate-new root-resolved incidence interface relative to targeted primary-source inspection only; no exhaustive priority search.
 
 **Limit.** It does not prove E1, force a Smith matrix to be nonsingular, or prove cuboid nonexistence. See [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
 
