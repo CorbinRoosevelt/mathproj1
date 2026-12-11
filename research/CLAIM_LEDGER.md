@@ -1,3 +1,15 @@
+## M-155 — area/triple-incidence parity closure
+
+**Statement.** In the ordered M-146 product-only branch,
+\[
+\left[\frac{\mathscr J(h_1)}{\mathscr E_{\mathcal A}(h_1)}\right]
+=[\gcd(h_1,\Gamma)\gcd(h_{1,z},\Delta_A)]
+=[\gcd(h_{1,x},g_v)\gcd(h_{1,y},g_u)\gcd(h_{1,z},\Delta_A)].
+\]
+The first equality is M-149/M-150 squareclass cancellation; the second is M-149's exact common-area gcd identity. M-151 independently yields the same quotient after reducing its ninth-power correction factors modulo squares. Under E1, M-152 says sf(J(h1)) is supported on h1,z and lies in r_-.
+
+**Answer/status.** The residual class is exactly the product of ordinary-edge common-area content and D-leading diagonal overlap. The current theorem chain does not force it to be trivial, and does not establish that it can be nontrivial for an actual perfect cuboid. Targeted literature inspection found no equivalent statement or square-forcing theorem. This is a cross-theorem corollary, not an independent obstruction or E1 proof. Full note: [M-155](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md).
+
 ## M-154 — balanced ordinary-edge simultaneous-square local compatibility
 
 **Statement.** For odd p|U₂W₁ with p∤U₁V₁V₂, write u=v_p(U₂)>0 and w=v_p(W₁)>0, X=U₁V₂, Y=V₁U₂, Z=W₁U₂. Then X²+Y² and X²+Z² are both squares in Z_p automatically. If t²=X²+Y² and s²=X²+Z² in integers, unique signs ε,δ,η satisfy v_p(t−εX)=2u, v_p(s−δX)=2(u+w), and v_p(s−ηt)=2u, with η=δε.
