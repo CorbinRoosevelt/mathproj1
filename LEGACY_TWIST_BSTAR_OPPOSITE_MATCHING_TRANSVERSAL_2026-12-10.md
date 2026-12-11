@@ -19,14 +19,11 @@ Thus the physical atom support windows of the three legacy twist coordinates are
 \operatorname{Supp}(c_3)\subseteq\{u,q_B\}.
 \]
 
-M-92 says that if \(p=3\) or \(5\) divides either fifth-factor weighted sum \(VE+UG\) or \(VE-UG\), then \(p\mid B\). The B-edge incidence is
-\[
-B\supseteq v e q_B,
-\]
-so the possible physical support window for such a prime is the B-star
+For \(p=5\), M-92 forces \(5\mid B\) whenever 5 divides a weighted sum, and M-75's unique-5-atom theorem then puts that prime in exactly one of the B-star atoms
 \[
 \mathcal S_B=\{v,e,q_B\}.
 \]
+For \(p=3\), M-92 still forces \(3\mid B\), but there is no general unique-3-atom theorem placing every such divisor inside \(\mathcal S_B\). The B-star is nevertheless a graph-theoretic transversal of the three matchings, independent of any prime.
 
 Intersecting each legacy twist window with the B-star gives
 \[
@@ -57,12 +54,12 @@ M-75 says exactly one of the six pairwise-coprime atoms contains \(5\). Combinin
 
 ## 3. The 3-adic specialization
 
-All prime divisors of \(q_A,q_B,q_C\) are \(1\bmod4\), so 3 divides none of them. Therefore:
-- if 3 occurs in \(c_1\), it must occur through \(e\);
-- if 3 occurs in \(c_2\), it must occur through \(v\);
-- if 3 occurs in \(c_3\), it must occur through \(u\), which is outside the B-star and hence cannot divide either weighted sum by M-92.
+All prime divisors of \(q_A,q_B,q_C\) are \(1\bmod4\), so 3 divides none of them. Thus 3 can occur in \(c_1,c_2,c_3\) only through \(e,v,u\), respectively. If 3 also divides a weighted sum, M-92 forces \(3\mid B\):
+- the \(c_1\) case is through \(e\), which divides \(B\);
+- the \(c_2\) case is through \(v\), which divides \(B\);
+- the \(c_3\) case would put 3 in \(u=\gcd(A,C)\) and in \(B\), hence also in \(v=\gcd(A,B)\), contradicting pairwise coprimality of \(u,v\).
 
-Thus the only possible shared 3-channels are \(c_1\leftrightarrow e\) and \(c_2\leftrightarrow v\). The \(c_3\) channel is excluded from the weighted sums at 3.
+So the only possible shared 3-channels are \(c_1\leftrightarrow e\) and \(c_2\leftrightarrow v\); the \(c_3\) channel is excluded.
 
 ## 4. Why the transversal matters
 
@@ -70,7 +67,7 @@ The three twist coordinates are products of opposite atom pairs:
 \[
 c_1\sim(e,q_A),\qquad c_2\sim(v,q_C),\qquad c_3\sim(u,q_B).
 \]
-The B-star \((v,e,q_B)\) chooses one endpoint from each pair. M-92's weighted sums are therefore localized to one representative in each of the three twist pairings. This gives a natural three-channel organization for any future valuation comparison between the legacy \(Q(i)\)-twist model and the genus-five fifth quotient.
+The B-star \((v,e,q_B)\) chooses one endpoint from each pair. For 5-adic support, M-92 and M-75 localize the weighted sums to one representative in each of the three twist pairings. At 3, the two possible overlaps are (c_1/e) and (c_2/v), as shown above. This gives a natural three-channel organization for any future valuation comparison between the legacy \(Q(i)\)-twist model and the genus-five fifth quotient.
 
 No equality between the valuations of \(c_i\) and \(VE\pm UG\) is proved. No torsion sign, Kummer index, Selmer condition, or E1 obstruction follows.
 
