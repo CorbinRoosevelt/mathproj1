@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "30d9523f32460f6375dc13936567587cd51572e8",
-  "count": 526,
+  "snapshot_commit": "23b02ba54f456e187664612321f0996f9cc3d139",
+  "count": 527,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -916,6 +916,12 @@
       "category": "research_note"
     },
     {
+      "path": "PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md",
+      "blob_sha": "d1fe3bddc52cce93954ef8b19a501b7a88ba207e",
+      "size_bytes": 6783,
+      "category": "research_note"
+    },
+    {
       "path": "PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md",
       "blob_sha": "f7c0bc105f2bda664c89415573600ac2383690d1",
       "size_bytes": 9327,
@@ -1079,8 +1085,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ac28a27f07e86f735279244e39ebc3aa417a4f49",
-      "size_bytes": 24174,
+      "blob_sha": "71adf020110e91b11883ed461927b8fbc3ed8aad",
+      "size_bytes": 24597,
       "category": "documentation"
     },
     {
@@ -2525,8 +2531,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c8032ef4162a14264e87b1662a691f775e2e2710",
-      "size_bytes": 118181,
+      "blob_sha": "81ee206e4c5815e0eec957cdcb97bf419e7fb912",
+      "size_bytes": 119555,
       "category": "knowledge_base"
     },
     {
@@ -2537,20 +2543,20 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "6501be63fde4cafe726c1d977dab534afd893343",
-      "size_bytes": 85316,
+      "blob_sha": "d1a6f21138b3514c5ab7207d7a1ae04345b2d0eb",
+      "size_bytes": 86120,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "b68bd0501c2b5fe9ab7bc89a40a696fbafc918b9",
-      "size_bytes": 86863,
+      "blob_sha": "5351ca9b5b916cbd8c8e77e985207aa1928ab63f",
+      "size_bytes": 87204,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "7b3041ca7ea7ec709c2a263006ce6e7227a5c624",
-      "size_bytes": 151880,
+      "blob_sha": "137e0c6e4bcd24ecd2377fd1a9e15df0e08ef296",
+      "size_bytes": 152714,
       "category": "knowledge_base"
     },
     {
@@ -2561,8 +2567,8 @@
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "90d371f669f0385b26495f0a35df5b567d1f16e7",
-      "size_bytes": 104573,
+      "blob_sha": "357c8bf99f38d1694adb70ca4e7a441ccf6d63ec",
+      "size_bytes": 105004,
       "category": "structured_data"
     },
     {
