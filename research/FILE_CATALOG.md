@@ -1,5 +1,5 @@
 ## Three orientation congruent-number classes (cross-theorem result)
-- [Pairwise-distinct class crosswalk](../THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md) — identifies the three M-76 normalizers with the pairwise products of the external Beauville (mu_i) classes and proves the three M-100 orientation congruent-number classes are nontrivial and pairwise distinct, with product squareclass ([2]). Candidate-new composition of source-inspected Lean results; no obstruction.
+- [Pairwise-distinct class crosswalk](../THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md) — identifies the three M-76 normalizers with the pairwise products of the external Beauville (mu_i) classes and proves the three M-100 orientation congruent-number classes are nontrivial and pairwise distinct, with product squareclass ([2]). External Lean source already supplies the ingredients and class labels; this is a normalization crosswalk, not a new theorem or obstruction.
 
 ## Nine-area / nine-hypotenuse product-ratio crosswalk
 - [Product-ratio crosswalk](../NINE_AREA_NINE_HYPOTENUSE_PRODUCT_RATIO_CROSSWALK_2026-12-11.md) — exact identity [Pi_A/Pi_H]=[2P], derived from M-116/M-139/M-142 and already implicit in M-140/M-159. Recorded as a cross-network synthesis/novelty-control, not a new M-number or obstruction.
