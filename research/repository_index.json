@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a3d60d72bfdfdcb66ba1fe826e3026aef43995da",
-  "count": 479,
+  "snapshot_commit": "86315ed5bcbf4f03a2d6783fa8c307aeae2ff1c5",
+  "count": 481,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1985,8 +1985,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "f4139a7c5da77254afab27d9c1e726e830b2cc6d",
-      "size_bytes": 11679,
+      "blob_sha": "9704ebdba1b11c5b4dc45a1553b53f9d1d4096dd",
+      "size_bytes": 11966,
       "category": "documentation"
     },
     {
@@ -2051,14 +2051,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "e18a4cc2f7f35cb246ae8c1a8830d599a29ed176",
-      "size_bytes": 81247,
+      "blob_sha": "63d67398d2e58365b9bad3542b077ec111d2a60f",
+      "size_bytes": 82236,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "e4cb38c5b1f7fbce5501a63d8fa07e11f5b5bc25",
-      "size_bytes": 154393,
+      "blob_sha": "bdb8f9d9ec7e1eff30efdddff1461fc81f372a49",
+      "size_bytes": 157701,
       "category": "knowledge_base"
     },
     {
@@ -2069,14 +2069,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "7cb4049ec443c29af1648194855b64ed2b5c5dd2",
-      "size_bytes": 58648,
+      "blob_sha": "1a7c4a233f55bc14d19960537e04eef98a92a230",
+      "size_bytes": 59668,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "24363283a9e32449ac35e8b48f8811f07a16c111",
-      "size_bytes": 76080,
+      "blob_sha": "acfd589262d742aaa13ad63450e98424c1b75354",
+      "size_bytes": 76472,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "4ec747ad8314554efab00dc90b0672cad79869ec",
-      "size_bytes": 121330,
+      "blob_sha": "5dfb37560bc14978a100f2b8e7069e2c6c0fe934",
+      "size_bytes": 122136,
       "category": "knowledge_base"
     },
     {
@@ -2875,6 +2875,18 @@
       "path": "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
       "blob_sha": "80fdf258baeb856547980a579794714c9b0c5987",
       "size_bytes": 9682,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md",
+      "blob_sha": "675d67d9186cfd6b72d4de7ec237068799514cc7",
+      "size_bytes": 8401,
+      "category": "knowledge_base"
+    },
+    {
+      "path": "E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md",
+      "blob_sha": "f22fdccc9e0d6ac76fb0b2c3a2c5afa3515f165c",
+      "size_bytes": 6044,
       "category": "knowledge_base"
     }
   ],
