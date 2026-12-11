@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Repository-wide research-tool literature atlas (2026-12-10)
+
+Completed a broad prior-art map of the repository's method families, beyond the global constraints. The master tuple/E1 and Gaussian gcd architecture, individual Pythagorean-triple prime orientations, elliptic/Kummer/descent methods, genus-three/genus-five curves, global cuboid (X(8))/K3 geometry, Sharipov polynomial reductions, finite-fiber sieves, and Lean formalization all have substantial external antecedents. The main candidate repository-specific work is in the exact six-physical-atom coordinate dictionaries, F2 visibility decoders, coupled six-triangle Gaussian gluing, and atom-to-torsion/Kummer/E1 cross-model maps. See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md). This is a bounded search and not a novelty certificate.
+
+
 ## Global-constraint literature audit (2026-12-10)
 
 Completed a targeted primary-source review of the active global constraints M-75, M-80, M-83, and M-106–M-115. Korec (1992) and Plick (2017) are explicit prior art for the body-diagonal prime-power exclusion and seven-segment 5-adic budget, respectively; Peschmann (2026) is prior art for the master-tuple/E1 norm and Gaussian gcd architecture. The normalized-leg K4 valuation-star statements have no exact match in the sources reviewed, but M-107/M-112/M-114 are derived from M-83 and M-113/M-115 are short compositions, not independent discoveries. See [GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md](../GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md). The audit is not an exhaustive proof of novelty.
