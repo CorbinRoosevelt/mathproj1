@@ -67,6 +67,14 @@ q_A^{++}\mid r_-,\qquad
 q_A^{+-}q_A^{-+}\mid r_+.
 }\tag{2}
 \]
+Since the two E1 roots are coprime, this is the exact root allocation
+\[
+\boxed{
+\gcd(q_A,r_-)=q_A^{++}=h_{1,z},\qquad
+\gcd(q_A,r_+)=q_A^{+-}q_A^{-+}.
+}
+\tag{2a}
+\]
 In particular, combining (1) and (2),
 \[
 \boxed{
@@ -76,6 +84,13 @@ z_{++}=h_{1,z}\,r_{++}^{\,2}
 }\tag{3}
 \]
 where \(r_{++}\) is the full \(d_{++}\)-supported part of the product-only integer \(r\).
+
+Finally put \(Q=q_Aq_Bq_C\), \(T=D/Q\), and \(\Delta_X=\gcd(q_X,T)\). M-141 gives \(\gcd(q_B,r_+r_-)=\Delta_B\) and \(\gcd(q_C,r_+r_-)=\Delta_C\). Together with \(\gcd(q_A,r_+r_-)=q_A\) from (2a), and pairwise coprimality of the three physical atoms, this yields the complete three-atom overlap identity
+\[
+\boxed{\gcd(Q,r_+r_-)=q_A\Delta_B\Delta_C.}
+\tag{4}
+\]
+Thus M-147 supplies the previously missing \(q_A\)-part of the common E1-root content; M-141 supplies the \(q_B,q_C\)-parts.
 
 Thus the exact \(q_A\)-content on \(d_{++}\) is simultaneously the one-coordinate \(z\)-content \(h_{1,z}\), the squareclass residue of the \(d_{++}\)-part of \(z\), and a divisor of the \(L\)-side E1 square root \(r_-\). The remaining \(q_A\)-content, on \(d_{+-}d_{-+}\), is carried by the \(R\)-side E1 root \(r_+\).
 
@@ -186,7 +201,7 @@ shows prime by prime that
 q_A^{++}\mid r_-,\qquad
 q_A^{+-}q_A^{-+}\mid r_+.
 \]
-This proves (2). Finally M-146 gives \(z_{++}=h_{1,z}r_{++}^2\); inserting (1) proves (3). \(\square\)
+Since \(\gcd(r_+,r_-)=1\), the first divisor is coprime to \(r_+\) and the second is coprime to \(r_-\). The displayed divisibilities therefore give the exact gcd identities (2a). M-141 then gives the q_B/q_C gcds with \(r_+r_-\); multiplying the three pairwise-coprime physical-atom contributions proves (4). This proves (2) and the complete overlap refinement. Finally M-146 gives \(z_{++}=h_{1,z}r_{++}^2\); inserting (1) proves (3). \(\square\)
 
 ## 5. Why this is more than the component results
 
