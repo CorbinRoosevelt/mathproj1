@@ -1,3 +1,13 @@
+## M-153 — balanced ordinary-edge Z-support audit
+
+**Question.** Does the perfect-space-diagonal square condition exclude primes simultaneously dividing an ordinary physical atom and its normalized face hypotenuse, e.g. p|v and p|x_E=E/(v q_C)?
+
+**Answer obtained.** No exclusion is presently established. The master-tuple Euler brick from (a,b)=(9,8), (m,n)=(11,6) has (A,B,C)=(85,720,132), (E,F,G)=(725,157,732), v=5, q_C=1, x_E=145, and gcd(v,x_E)=5. Its space diagonal is not integral, so it does not settle the perfect-cuboid-specific question. Peschmann's Master-Hit paper and Roberts' constraints paper do not state the missing disjointness theorem.
+
+**Audit finding.** M-49's unequal ordinary-edge valuation classification is for p|g. M-143 §3.4 applies it to arbitrary p|u,v,e on Z-support without supplying the additional f1-square argument. M-149/M-150 explicitly retain equal-endpoint ordinary-edge cases. Thus M-143's final identity is not refuted, but its proof step is not established by the cited support theorem. Treat it as proof-audit pending.
+
+Full audit and exact arithmetic: [M-153](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md).
+
 ## M-152 — L-root support of the triple-incidence squareclass
 
 **Statement.** In the ordered M-146 product-only branch, conditional on E1, `sf(J(h1)) | h1,z = gcd(q_A,d_{++}) = gcd(h1,r_-)`, and `gcd(sf(J(h1)),r_+)=1`. Here `J` is M-150's 81-term product of capped gcds between the nine primitive areas and nine primitive hypotenuses.
