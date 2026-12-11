@@ -413,6 +413,13 @@ See LITERATURE_SYNTHESIS_MASTER_TUPLE_DESCENT_SYMMETRY_2026-12-10.md for the det
 - qa_gaussian_common_half_angle_twist_audit.py — exhaustive F2 audit of the rank-two common-twist map and its simultaneous-flip kernel.
 
 
+
+
+## Global star-divisor constraint
+- `GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` — global four-factor squarefree partition of the odd part of (N); each normalized matching-triangle leg has N-supported part exactly (N_XN_Y), with incident-edge reconstruction and disjoint-edge coprimality consequences. Corollary of M-83, not a new obstruction.
+- `global_star_divisor_audit.py` — bounded exact regression for the six-leg endpoint-product identities and weighted star profiles.
+
+
 ## Cross-branch genus-five / K4 structure
 - `GENUS_FIVE_STAR_K4_CUBOID_CROSSLINK_2026-12-10.md` — exact identification of the genus-five master-fiber curve as the physical B-star cover; links the six atom K4, M-22 star decoder, six-Gaussian generator, six-sum Kummer K4, affine torsion-orientation map, and the bounded 968-fiber full-five audit.
 - `genus_five_star_k4_crosslink_audit.py` — symbolic verification of the three B-star genus-five identities and exhaustive F2 rank/kernel/image check for the repeated 3-bit operator.
