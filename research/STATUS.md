@@ -667,3 +667,8 @@ The weighted valuation-leader star gives an exponent refinement of M-107. Partit
 \boxed{N_1^3N_2^5\mid\mathcal P.}
 \]
 At a singleton prime the exact exponent is \(3r\), with \(r\) odd; at an atom prime it is \(3r-s\ge5\), with \(r>s>0\) and \(r+s\) odd. Hence \(N_{\rm odd}^3\mid\mathcal P\), and \(N_2^2\mid\mathcal P/N_{\rm odd}^3\). The proof is branch-independent and universal under the primitive cuboid hypotheses; the companion audit checks 456 admissible local valuation patterns through bound 12. This is a stronger necessary divisibility condition, not a contradiction: no independent upper bound for \(\mathcal P\) is known. See [CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md).
+
+
+## Research-tool literature sweep (2026-12-10)
+
+A broad tool-level sweep has been added in [RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md), extending the existing [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md). New primary-source checks cover Hast's genus-five two-cover descent, Bruin–Stoll's Mordell–Weil sieve algorithm, Wongpradit–Sangwisut's Gaussian Pythagorean group, and the geometric quadratic Chabauty coefficient bound of Duque-Rosero–Hashimoto–Spelier. The latter gives a potentially reusable all-order p-adic height coefficient estimate, but its explicit constant and coordinate normalization must be verified before applying it to our \\(\\rho\\) series. The supplement inventories actual repository scripts and distinguishes established algorithms from cuboid-specific maps and experimental prototypes.
