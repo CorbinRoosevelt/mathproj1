@@ -69,6 +69,8 @@
 
 # Perfect-cuboid research repository
 
+- [M-171: corrected nine-triangle area–hypotenuse cross-gcd energy](CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md) — exact balanced ordinary-edge correction to the 81-entry cross-gcd product; M-143/M-144 are flagged with the corrected scope.
+
 - [M-127: nine-triangle residual-core Smith form and determinant-gap theorem](NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md) — both residual cross-network cores have Smith invariant factors controlled by the gcd of residual-coordinate differences; primitive-hypotenuse prime restrictions sharpen the determinant gap to 32 or 944 and force divisibility by 16.
 
 - [M-126: cross-network gcd-matrix determinant theorem](NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — the two nontrivial cross-network gcd matrices have determinants equal to their natural gcd-content scale times the same nonnegative cubic, with exact singularity criteria, divisibility by 4, and the zero/8/140 determinant gap.
