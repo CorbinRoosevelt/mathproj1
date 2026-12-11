@@ -1,7 +1,7 @@
 # Four-prime lower bound for the odd squarefree area class
 
 **Date:** 2026-12-10  
-**Claim:** M-93  
+**Claim:** M-108  
 **Status:** conditional global necessary condition for every hypothetical primitive perfect cuboid. The combinatorial deduction is proved here; its only non-internal input is the externally formalized edge-prime theorem recorded as M-80. It is not a nonexistence theorem.
 
 ## 1. Statement
@@ -84,7 +84,7 @@ Thus any improvement to \(\omega(N_{\rm odd})\ge5\) must use arithmetic beyond t
 
 The imported input is M-80, whose source is the public Lean 4 repository [yachi/lean-playground](https://github.com/yachi/lean-playground), file \`LeanPlayground/PerfectCuboid/EdgeTwoPrimes.lean\`. Its README reports the kernel-checked results \`IsPerfectCuboid.two_le_oddPrimeFactors_card\` and \`IsPerfectCuboid.three_le_oddPrimeFactors_card_of_odd\`, as well as the stronger statement that every edge has at least three distinct prime factors. The repository's M-80 record explicitly says that this external project was source-inspected, not rebuilt here.
 
-The incidence argument in §2 is elementary and fully written out. The companion script checks the finite combinatorial optimization only; it does not prove M-80 or any cuboid equation. Accordingly M-93 is marked **conditional**, not as an independently established unconditional theorem of this repository.
+The incidence argument in §2 is elementary and fully written out. The companion script checks the finite combinatorial optimization only; it does not prove M-80 or any cuboid equation. Accordingly M-108 is marked **conditional**, not as an independently established unconditional theorem of this repository.
 
 ## 6. What it does not prove
 
@@ -97,12 +97,12 @@ The incidence argument in §2 is elementary and fully written out. The companion
 ## 7. Crosslinks
 
 - \`VALUATION_LEADER_STAR_THEOREM_2026-12-10.md\` and \`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md\` — M-83 star support and simultaneous normalized-leg divisor identities.
-- \`ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md\` — M-92 odd total valuation of the six normalized legs.
+- \`ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md\` — M-107 odd total valuation of the six normalized legs.
 - \`CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md\` — primitive six-atom support and pairwise coprimality.
 - \`LITERATURE_SWEEP_2026-12-09.md\` — M-80 source provenance and scope.
 - \`four_odd_prime_global_bound_audit.py\` — finite audit of the incidence-counting lemma.
 
 
-## Equality case closed by Korec (M-95)
+## Equality case closed by Korec (M-110)
 
-The incidence count alone is sharp at four, but the four-prime equality case is not compatible with the diagonal theorem: M-94 forces D to be a prime power, and Korec 1992, Theorem 5.1 excludes prime-power body diagonals. Thus the combined conditional result is omega(N_odd)>=5; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md. The four-prime sharpness witness remains only a sharpness witness for the incidence-counting step, not a cuboid-realizable configuration.
+The incidence count alone is sharp at four, but the four-prime equality case is not compatible with the diagonal theorem: M-109 forces D to be a prime power, and Korec 1992, Theorem 5.1 excludes prime-power body diagonals. Thus the combined conditional result is omega(N_odd)>=5; see FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md. The four-prime sharpness witness remains only a sharpness witness for the incidence-counting step, not a cuboid-realizable configuration.
