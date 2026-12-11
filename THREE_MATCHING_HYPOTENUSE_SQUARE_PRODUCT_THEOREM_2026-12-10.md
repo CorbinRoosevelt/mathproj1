@@ -114,7 +114,25 @@ so its normalizer contains exactly the E1 common-content factor
 \]
 The equality is an integer identity under the cuboid hypotheses, not an extra E1 assumption.
 
-## 4. What the theorem does and does not say
+## 4. Coprimality with the congruent-number invariant
+
+There is a further cross-program consequence when the branch-independent valuation-leader theorem M-83 is included. Put
+\[
+N=\operatorname{sf}(ABCD/2),\qquad Z=x_Ex_Fx_G=\sqrt{h_Ah_Bh_C}.
+\]
+Then
+\[
+\boxed{\gcd(N,Z)=1.}\tag{5}
+\]
+Indeed, each \(h_i\) is the hypotenuse of a primitive Pythagorean triangle, hence is odd and coprime to both of its legs. For every odd prime \(p\mid N\), M-83 says that \(p\) divides exactly one normalized leg in each of the three matching triangles. It follows that \(p\nmid h_Ah_Bh_C\). Since
+\[
+h_A=x_Ex_F,\quad h_B=x_Ex_G,\quad h_C=x_Fx_G,
+\]
+the prime \(p\) divides none of \(x_E,x_F,x_G\). The same pairwise-product identities and oddness of the \(h_i\) show that all three \(x\)-factors are odd, so \(2\nmid Z\) as well. Thus no prime divisor of \(N\) divides \(Z\).
+
+This is a genuine interface between the six-atom matching factorization (M-116), the weighted K4 valuation-star theorem (M-83), and Asiryan's congruent-number squarefree invariant. It gives a canonical integer square \(Z^2\) built from the three primitive matching hypotenuses that is coprime to the congruent-number parameter \(N\).
+
+## 5. What the theorem does and does not say
 
 - It is stronger than merely noting \(K_AK_BK_C\) is a square: it gives a pairwise-product factorization of each primitive hypotenuse and identifies the *actual integer square root* of their product.
 - It gives a primewise parity law coupling all three matching triangles. The law is not visible from any one triangle in isolation.
