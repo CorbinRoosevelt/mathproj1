@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "83369a1a46c33eb841d7443dc649dd2a8bb82651",
-  "count": 483,
+  "snapshot_commit": "fecbed5822679e80a04088e0cd669be178ed79e8",
+  "count": 484,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1985,8 +1985,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a1741b46329e289e6134968189d3a0ffaff7b977",
-      "size_bytes": 12502,
+      "blob_sha": "d67c957bd5d017d52f36e4c90ab27290aa1d6766",
+      "size_bytes": 13602,
       "category": "documentation"
     },
     {
@@ -2075,8 +2075,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "fba9154008ceccfe5f6075ebe25ccd833b9d20a9",
-      "size_bytes": 76908,
+      "blob_sha": "e9d05945a5d12a72f32a4b3bd0ae5d9cf9b7c75b",
+      "size_bytes": 77908,
       "category": "knowledge_base"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "2afc317d97e9ca82c554ab255c49d86526158977",
-      "size_bytes": 124004,
+      "blob_sha": "364cab796dce9670b6365e5d80073c37bd88932d",
+      "size_bytes": 128106,
       "category": "knowledge_base"
     },
     {
@@ -2900,6 +2900,12 @@
       "blob_sha": "4a63ea4b4fabea5bb636fe4d746a664faaed1209",
       "size_bytes": 7749,
       "category": "knowledge_base"
+    },
+    {
+      "path": "NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md",
+      "blob_sha": "c4f573d97d1a60cf122486974c70d71361cc521a",
+      "size_bytes": 10987,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
