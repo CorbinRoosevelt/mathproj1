@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "86315ed5bcbf4f03a2d6783fa8c307aeae2ff1c5",
+  "snapshot_commit": "b725c7318e51ed17e091964a2230d4dbb365c1dc",
   "count": 481,
   "entries": [
     {
@@ -2057,8 +2057,8 @@
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "bdb8f9d9ec7e1eff30efdddff1461fc81f372a49",
-      "size_bytes": 157701,
+      "blob_sha": "c50efd5838d6ce4398665d7d6c6f3c6df5161854",
+      "size_bytes": 158015,
       "category": "knowledge_base"
     },
     {
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "1a7c4a233f55bc14d19960537e04eef98a92a230",
-      "size_bytes": 59668,
+      "blob_sha": "63a3cc3cd05b54a83a150e925f6229e512123098",
+      "size_bytes": 59848,
       "category": "knowledge_base"
     },
     {
@@ -2879,8 +2879,8 @@
     },
     {
       "path": "NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md",
-      "blob_sha": "675d67d9186cfd6b72d4de7ec237068799514cc7",
-      "size_bytes": 8401,
+      "blob_sha": "eff095ffacc52fa4813a916dc9ade57ba96ea111",
+      "size_bytes": 9155,
       "category": "knowledge_base"
     },
     {
