@@ -85,7 +85,7 @@ In particular, whenever both cross-network matrices are nonsingular in this bran
 \]
 The constant \(21504\) improves the \(18432\) supplied by direct substitution of \(J=1\) into M-130.
 
-The numerical constants in (5) are sharp for the abstract pairwise-coprime residual-coordinate and congruence constraints used in the proof. No claim is made that the abstract extremal coordinate patterns are realized by a perfect cuboid.
+The constant (21504) is sharp for the four-coordinate pairwise-coprime progression minimization in Case A: the indices (1,3,4,7) attain it. The (30208) bound in Case B is a valid product of the M-127 determinant gaps; it is not asserted to be optimal under the stronger prime-factor restrictions on actual residual coordinates. No claim is made that any abstract extremal coordinate pattern is realized by a perfect cuboid.
 
 ## 3. Proof
 
@@ -142,7 +142,7 @@ Therefore, in the present two-one-coordinate case,
 \]
 Multiplying by \(\Delta R^2=\Delta_A R^2\) in (1) proves the first line of (5).
 
-The abstract lower bound \(84\) is attained by the indices \(1,3,4,7\), giving the pairwise-coprime values \(5,13,17,29\). This establishes sharpness of the arithmetic minimization, not cuboid realizability.
+The abstract lower bound \(84\) is attained by the indices \(1,3,4,7\), giving the pairwise-coprime values \(5,13,17,29\). This establishes sharpness of the four-index arithmetic minimization, not cuboid realizability.
 
 ### Case B: \(\lambda_A>1\)
 
