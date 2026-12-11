@@ -99,7 +99,7 @@ More precisely, put \(d_{X,+}=\gcd(q_X,r_+)\) and \(d_{X,-}=\gcd(q_X,r_-)\) for 
 \end{aligned}}
 \tag{5}
 \]
-Thus M-147 supplies the previously missing \(q_A\)-part of the common E1-root content; M-141 supplies the \(q_B,q_C\)-parts. Equation (5) is the complete root-by-root allocation of all three physical diagonal atoms.
+Equation (4) is an aggregate consistency check, not the novelty claim: it also follows directly from \(r_+r_-=gq_AT\), \(q_A\mid g\), and M-141's q_B/q_C gcd identities. The q_A signed-channel root placement itself follows from M-41/M-44. The new assertion in M-147 is the exact identification \(h_{1,z}=q_A^{++}\), which connects the product-only one-coordinate valuation to that already-known L-side E1 component. Equation (5) packages this new identification together with M-141 into the complete root-by-root allocation of all three physical diagonal atoms.
 
 Thus the exact \(q_A\)-content on \(d_{++}\) is simultaneously the one-coordinate \(z\)-content \(h_{1,z}\), the squareclass residue of the \(d_{++}\)-part of \(z\), and a divisor of the \(L\)-side E1 square root \(r_-\). The remaining \(q_A\)-content, on \(d_{+-}d_{-+}\), is carried by the \(R\)-side E1 root \(r_+\).
 
