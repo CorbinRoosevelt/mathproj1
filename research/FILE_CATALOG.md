@@ -1,3 +1,4 @@
+- NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md — M-123, exact 3×3 gcd matrix between primitive face and body hypotenuses; off-diagonal q-atoms, diagonal residual-overlap gcds, and primewise support/leader decoder.
 - NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md — M-122, exact identification of normalized E1 gcd channels with the body-diagonal gcds of the three primitive face hypotenuses; primewise face/body valuation partition.
 - E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md — corrected M-120, including the q_A|g master-factor correction and normalized q_A gcd channel.
 - NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md — M-121, exact cube product of the nine primitive face/body/matching hypotenuses, with a primewise diagonal valuation-conservation and 3-or-4 occupancy law.
