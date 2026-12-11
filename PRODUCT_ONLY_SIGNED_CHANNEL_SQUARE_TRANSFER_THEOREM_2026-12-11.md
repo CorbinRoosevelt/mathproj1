@@ -187,7 +187,7 @@ d_{++}=\gcd(s,d_{++})q_1,
 while the local support classification gives \(\gcd(z,d_{--})=\gcd(s,d_{--})=1\). Combining these facts with M-146b yields
 \[
 \boxed{\displaystyle
-\gcd(z,g_- )\,\gcd(s,g_-)=h_{1,z}d_{++}.}
+\gcd(z,g_-)\,\gcd(s,g_-)=h_{1,z}d_{++}.}
 \tag{4}
 \]
 Thus the product of the two common contents of the product-only coordinates \(z=D-G\) and \(s\) in the negative signed Gaussian channel is exactly the signed factor \(d_{++}\), weighted by the one-coordinate content \(h_{1,z}\). This is an additional compact form of the same primewise allocation, not a separate nonexistence argument.
