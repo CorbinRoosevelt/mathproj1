@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "384c468f4b55937afc2e3d602f21f92e1f9f2568",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 244,
+  "count": 245,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1546,6 +1546,13 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
+      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
+      "size_bytes": 7520,
+      "kind": "research_note",
+      "description": "M-162 exact squareclass bridge between the K4 quarter-character product, six normalized matching legs, and nine-hypotenuse three-fold gcd energy; quotient class is sf(ABCD/2)."
     }
   ]
 }
