@@ -113,3 +113,8 @@ The goal is to see whether the B-star atom determines a valuation of the weighte
 ## 8. Verification boundary
 
 The proof is the two-line product identity plus the Legendre-symbol argument. weighted_sum_exceptional_prime_split_audit.py checks the primitive Euclid-triangle prime-support consequence over a bounded parameter range. The finite audit is corroborative only; it is not the proof. The claim is a necessary local support statement and does not produce a perfect cuboid or exclude one.
+
+
+## Modular \(X(8)\) twist interpretation (M-102)
+
+M-101 translates the three opposite-edge matchings into modular twists \(d_1,d_2,d_3\). The 5-adic B-star \(\{e,q_B,v\}\) selects exactly one of these twists; M-100's pairwise-product quarter-character map then gives the two-of-three \(W\)-support signature. At 3, only the \(e/d_1\) and \(v/d_3\) overlaps are possible. See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
