@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "9c0252101cfa4335f59a7092200fa0dea400aeb6",
+  "snapshot_commit": "5e8709552f873681e2eea53123bf8a06193e2a55",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 209,
+  "count": 214,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -388,6 +388,20 @@
       "kind": "build_config"
     },
     {
+      "path": "legacy_gaussian_full_twist_opposite_edge_audit.py",
+      "blob_sha": "15ee04ffabbceb24c12b4413a493cf6ad3ad6d44",
+      "size_bytes": 1129,
+      "kind": "verification_script",
+      "description": "M-97 symbolic audit of Gaussian norm and numerator identities modulo the cuboid equation."
+    },
+    {
+      "path": "LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md",
+      "blob_sha": "47204ca5e66a5a04d6255808e1120449d259faf5",
+      "size_bytes": 10893,
+      "kind": "research_note",
+      "description": "M-97 exact dictionary identifying all three legacy Gaussian twist classes with physical opposite-edge matching classes."
+    },
+    {
       "path": "legacy_gaussian_twist_atom_crosswalk_audit.py",
       "blob_sha": "6e7d1e1e3905af998598ed37a4e06c733586c131",
       "size_bytes": 2603,
@@ -396,10 +410,31 @@
     },
     {
       "path": "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
-      "blob_sha": "aa846eebbb1b9e97bbd9e70dc1d41107ad6edabd",
-      "size_bytes": 6199,
+      "blob_sha": "95c18964fd1bd2de8daced95fec815988702a04c",
+      "size_bytes": 5293,
       "kind": "research_note",
       "description": "M-95 exact squareclass formula identifying the legacy Gaussian twist c1 with physical opposite-edge class Z up to a 2-adic unit correction."
+    },
+    {
+      "path": "LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md",
+      "blob_sha": "300eda8ac099aa879c31ca8805e554fc48df3a58",
+      "size_bytes": 4192,
+      "kind": "research_note",
+      "description": "M-98 B-star transversal selecting one atom from each legacy twist matching."
+    },
+    {
+      "path": "LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md",
+      "blob_sha": "a48827b861773238cd49c42d63d091fc6f00c2f0",
+      "size_bytes": 3421,
+      "kind": "research_note",
+      "description": "M-99 three-way common K3 matching-character interface for legacy, physical, and genus-five maps."
+    },
+    {
+      "path": "LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md",
+      "blob_sha": "c98529c27df398c2c571e127c8387eb48d533c5c",
+      "size_bytes": 4566,
+      "kind": "research_note",
+      "description": "M-96 support intersection of the legacy c1 twist and fifth-factor weighted sums for p=3,5."
     },
     {
       "path": "LITERATURE_DEEP_REVIEW_LEECH_BREMNER_VANLUIJK_KOREC_2026-12-10.md",
@@ -500,8 +535,8 @@
     },
     {
       "path": "PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md",
-      "blob_sha": "2b98f628384318e2c08c6f53b8be3daea447a63e",
-      "size_bytes": 7301,
+      "blob_sha": "499dbbcf24ae87b9aba82b73d13ebfd9e58e1bb0",
+      "size_bytes": 7590,
       "kind": "research_note",
       "description": "M-94 exact shared K3 incidence factorization T=H O and Phi=H Pi across physical and genus-five opposite-edge quotients."
     },
@@ -600,8 +635,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "f5418a98041d6e599d29c25518da703bef473706",
-      "size_bytes": 3789
+      "blob_sha": "2f93d4d14d6a710e5370fa39e4fa65b8e9cfcbf2",
+      "size_bytes": 4563
     },
     {
       "path": "replay_input_20260908.m",
@@ -617,27 +652,27 @@
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "a1d735d29488e9860d25ac8d61da54c1f66f94bc",
-      "size_bytes": 12571,
+      "blob_sha": "aeb6aca63bfc9f5097aa992bd55c08ab4e1506e2",
+      "size_bytes": 13059,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "3b3679dd0a2d6276c11d6e0fee5ee894dd693ac6",
-      "size_bytes": 42804,
+      "blob_sha": "6845731bd90c37eb143241734fea588b90d5b45e",
+      "size_bytes": 44870,
       "kind": "transcript_or_notes"
     },
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "ae5b239b24272711d223f2464aa936dc6227432d",
-      "size_bytes": 64288
+      "blob_sha": "5671ec70c3040d7dd7e50540c3715e38dcf4a3b6",
+      "size_bytes": 65543
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "fbfc318427f816898928316e8b511ea4d7202545",
-      "size_bytes": 95895
+      "blob_sha": "fdf3535d1217c536207d38533276db919a698238",
+      "size_bytes": 98309
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
