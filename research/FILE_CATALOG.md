@@ -775,3 +775,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Six-triangle prime-incidence synthesis
 - [M-119 diagonal-prime isolation theorem](../SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md) — every body-diagonal prime is absent from the matching-hypotenuse block and occupies exactly two or three body hypotenuses; triple occupancy is precisely the residual content \(T\).
+
+
+## E1/body residual exponent interface
+- [M-120 residual body-overlap exponent gap](../E1_RESIDUAL_BODY_OVERLAP_EXPONENT_GAP_THEOREM_2026-12-11.md) — on diagonal-atom primes in \(T\), E1 gcd channels recover the absorbed endpoint exponent, while the residual exponent is the difference \(v_p(D)-v_p(X)\).
