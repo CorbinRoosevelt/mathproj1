@@ -112,3 +112,7 @@ Run \`odd_six_leg_product_parity_audit.py\`. It enumerates singleton supports an
 - \`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md\` — simultaneous endpoint-factor gcd identities.
 - \`WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md\` — M-86 local Euclid-factor placement.
 - \`CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md\` — M-85 even-weight distinguished-factor code.
+
+\n\n## M-112 exponent refinement
+
+The exact weighted valuation profile proves more than oddness: primes supported on a singleton vertex occur in the six-leg product to exponent \(3r\ge3\), while primes supported on a two-vertex physical gcd atom occur to exponent \(3r-s\ge5\). With \(N_1,N_2\) the corresponding squarefree support products, this gives \(N_1^3N_2^5\mid\mathcal P\). See [CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md](CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md). M-107 is therefore the parity shadow of M-112.
