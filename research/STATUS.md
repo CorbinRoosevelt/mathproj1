@@ -1,3 +1,11 @@
+## Main-branch scan — the nine hypotenuses split into three exact product blocks
+
+Scanning the earlier matching-hypotenuse square law (M-116), body-hypotenuse gcd lattice (M-117), and the later nine-hypotenuse cube law (M-139) isolates the complementary face-block product:
+\[
+F_AF_BF_C=QZ,\qquad H_AH_BH_C=D^2T,\qquad h_Ah_Bh_C=Z^2,
+\]
+where (Q=q_Aq_Bq_C), (T=D/Q), and (Z=x_Ex_Fx_G). The three products multiply to ((DZ)^3), and (gcd(Q,Z)=1). This is a real, exact missing row in the three-block crosswalk, but it follows immediately from the existing definitions and M-116/M-117/M-139; it is not an independent theorem, E1 obstruction, or nonexistence result. Targeted literature search found adjacent Gaussian/cuboid and prime-support work but no exact three-block statement; priority is not exhaustive. Full proof and scope: [NINE_TRIANGLE_THREE_BLOCK_HYPOTENUSE_PRODUCT_CROSSWALK_2026-12-11.md](../NINE_TRIANGLE_THREE_BLOCK_HYPOTENUSE_PRODUCT_CROSSWALK_2026-12-11.md).
+
 ## Main-branch scan — M-87 twist globally factors into two supports
 
 The local M-87 sign is no longer unconstrained across primes. The two normalized ratios \(ED/(EG+AC)\) and \(FD/(FG+AB)\), after dividing each numerator/denominator pair by its global gcd, yield four difference/sum integers. Their common difference gcd \(C_+\) contains exactly the M-87 primes with \(\tau_p=+1\); their common sum gcd \(C_-\) contains exactly those with \(\tau_p=-1\). The two selector gcds are coprime away from 2. This is a proved global support partition derived from the shared-side ratios. It is not a single quadratic character, does not identify the M-91 twist, and proves no E1/nonexistence result. Full proof: [M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md](../M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md).
