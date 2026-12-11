@@ -579,3 +579,8 @@ For every odd p|N, the product of all six normalized legs in the three matching-
 ## Four-prime equality rigidity (M-94)
 
 The M-93 incidence lower bound has now been sharpened at equality. Assuming M-80, if omega(N_odd)=4, the four primes are all present on A,B,C; exactly one is a singleton-support prime there, and D>1 forces that prime also to divide D. It is therefore the only prime of D, so D=p_D^d, the unique diagonal gcd atom is q_X, and reduction of the cuboid equation modulo p_D gives p_D congruent to 1 mod 4. The remaining three prime labels have exactly three possible pair-support multisets (up to swapping B,C): {AB,AC,BC}, {AB,AC,AC}, {AB,AB,AC}. This is conditional equality rigidity, not omega(N_odd)>=5. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md; the support enumeration is audited by four_prime_equality_rigidity_audit.py.
+
+
+## Five-prime global lower bound (M-95)
+
+The four-prime equality case is now eliminated using established prior art. M-93 gives omega(N_odd)>=4 conditional on M-80; M-94 shows equality forces D to be a prime power; Korec 1992 Theorem 5.1 excludes a prime-power body diagonal. Therefore omega(N_odd)>=5, conditional on M-80. The Korec theorem is prior art, not a new result here. This does not prove nonexistence or realization of any five-prime pattern. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
