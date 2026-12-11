@@ -1658,10 +1658,10 @@
     },
     {
       "id": "M-98",
-      "statement": "The three legacy twist support windows {e,q_A}, {v,q_C}, {u,q_B} intersect the fifth-factor B-star weighted-sum support {v,e,q_B} in exactly {e}, {v}, {q_B}, respectively. Thus the B-star is a transversal selecting one atom from each physical opposite-edge matching and gives one possible overlap channel for each legacy twist coordinate.",
+      "statement": "The three legacy twist support windows {e,q_A}, {v,q_C}, {u,q_B} intersect the B-star {v,e,q_B} in {e}, {v}, {q_B}, respectively, so the B-star is a graph-theoretic transversal of the three opposite-edge matchings. For p=5, M-92 plus M-75 makes this the full weighted-sum atom support window. For p=3, M-92 only forces p|B; if p also occurs in a legacy twist coordinate and a weighted sum, the only possible channels are c1/e and c2/v, while c3/u is excluded by pairwise coprimality.",
       "status": "hand_proof_in_scope",
-      "scope": "Support-window intersection for exceptional primes 3 and 5; does not force actual divisibility or valuation equality.",
-      "evidence": "Exact set intersections from M-92 and M-97; M-75 supplies the unique 5-atom state table and q-atom 1 mod 4 restriction at 3.",
+      "scope": "Graph-theoretic support-window intersection; 5-adic weighted-sum localization and 3-adic overlap refinement. Does not force actual divisibility or valuation equality.",
+      "evidence": "Exact set intersections from M-92, M-75, and M-97; at 3 the q-atoms are units and pairwise coprimality excludes simultaneous u and v support.",
       "depends_on": [
         "M-75",
         "M-83",
