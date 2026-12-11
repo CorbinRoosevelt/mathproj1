@@ -1,3 +1,6 @@
+## Singular Smith-core two-adic interface
+- [M-134 singular matching/face core two-adic rigidity](../SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md) — classifies the residual-coordinate mod-8 pattern in the remaining singular matching/face Smith case according to the 2-adic gap between the even edges.
+
 ## All-odd Kummer-T / nine-triangle Smith interface
 - [M-132 strengthened all-odd T-branch cross-core determinant energy](../ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md) — improves the J=1 joint determinant-product coefficient from 18432 to 21504 when qB,qC>1; improves to 88320 if λA>1, provided both cores are nonsingular.
 
