@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "809fc345767041ead9598b4a8d8b8428ea92f072",
-  "count": 237,
+  "snapshot_commit": "8dfecd14e0b2ac9dc4e763173ca0e87b9adac167",
+  "count": 239,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -1423,6 +1423,18 @@
       "path": "weighted_valuation_star_audit.py",
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
+      "category": "computational_script"
+    },
+    {
+      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+      "blob_sha": "24352ee727ba1aa81aa78573ec1aad8f802c906d",
+      "size_bytes": 7044,
+      "category": "research_note"
+    },
+    {
+      "path": "weighted_sum_exceptional_prime_split_audit.py",
+      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
+      "size_bytes": 2017,
       "category": "computational_script"
     }
   ],
