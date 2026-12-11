@@ -469,3 +469,7 @@ M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum
 
 ## Five-prime global lower bound
 - FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md — M-95; combines M-80/M-93 edge-prime incidence, M-94 equality rigidity, and Korec 1992 Theorem 5.1 to force omega(N_odd)>=5 conditionally.
+
+
+## Five-prime global lower bound
+- FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md — M-95; combines M-80/M-93 edge-prime incidence, M-94 equality rigidity, and Korec 1992 Theorem 5.1 to force omega(N_odd)>=5 conditionally.
