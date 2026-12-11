@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9d708c28eff554e5e93f01c69469b7fa4affc609",
+  "snapshot_commit": "384c468f4b55937afc2e3d602f21f92e1f9f2568",
   "count": 497,
   "entries": [
     {
@@ -1781,8 +1781,8 @@
     },
     {
       "path": "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
-      "blob_sha": "cff318721d008c8cdf2a5d0346c5ee4fa4efcf99",
-      "size_bytes": 12706,
+      "blob_sha": "c14ae0f0847a934952fdf17e94cb32dc98091923",
+      "size_bytes": 13643,
       "category": "research_note"
     },
     {
