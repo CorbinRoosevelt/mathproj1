@@ -1679,6 +1679,29 @@
         "No valuation identity connects the legacy twist coordinate to the fifth-factor Kummer index or torsion sign.",
         "No E1 or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-99",
+      "statement": "M-94's physical derived-triangle map T=HO and genus-five fifth-factor Kummer map Phi=H Pi share the same K3 matching-character interface xi=(X,Y,Z). M-97 identifies the legacy Gaussian twist vector by xi=(c3,c2,2^epsilon c1), so the legacy twist triple is a third coordinate chart on that interface, with a correction only at p=2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact composition of squareclass coordinate dictionaries and linear maps; does not identify arithmetic inputs, curves, Jacobians, or Selmer groups.",
+      "evidence": "M-94 exact GF(2) matrix factorization and M-97 exact Gaussian twist-to-matching dictionary; the permutation matrix and p=2 offset are immediate.",
+      "depends_on": [
+        "M-20",
+        "M-94",
+        "M-97"
+      ],
+      "source_files": [
+        "LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md",
+        "PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md",
+        "LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The inputs O eta and Pi eta' are not identified.",
+        "No isomorphism or map of covering curves, Jacobians, Selmer groups, or local conditions is constructed.",
+        "No E1 or nonexistence conclusion follows."
+      ]
     }
   ],
   "consolidation": {
