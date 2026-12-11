@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5f668df72700135a2932acd80e0312b5efd91785",
-  "count": 534,
+  "snapshot_commit": "a9b926a13c8ee54073e67eccc028878d5a1e5756",
+  "count": 535,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1115,8 +1115,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a4bfd2de53108141a2169cc1b7d08bb987a515e3",
-      "size_bytes": 27087,
+      "blob_sha": "06b8a4e8112b82b2197c83d838c4577f9b3b9a8c",
+      "size_bytes": 27462,
       "category": "documentation"
     },
     {
@@ -1213,6 +1213,12 @@
       "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
       "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
       "size_bytes": 8131,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_ATOM_AREA_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-11.md",
+      "blob_sha": "813a6cd26c94df4c814584d4948653c004545319",
+      "size_bytes": 7610,
       "category": "research_note"
     },
     {
@@ -2573,8 +2579,8 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "f1c8bf1a9829bf069cc3b23deafec88bc9c8854c",
-      "size_bytes": 129066,
+      "blob_sha": "1d5e43f9750f77dc6ff1177c40052952a43663e8",
+      "size_bytes": 130480,
       "category": "knowledge_base"
     },
     {
@@ -2585,32 +2591,32 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "a786828c10d136d13058bfd1993050e2ffe2eb58",
-      "size_bytes": 91362,
+      "blob_sha": "1bdffdbed3b001b5e9eb3829c9a20eb38dc21212",
+      "size_bytes": 92065,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e48dd14018b04fd78baf0e377614eded5d3ae1fa",
-      "size_bytes": 89537,
+      "blob_sha": "aa9c03cffc77caf3ace6a066f56de49fcd7da0f9",
+      "size_bytes": 89898,
       "category": "knowledge_base"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "ac4455f6e7a2440ac9c99ab8d97660191778a5a8",
-      "size_bytes": 159779,
+      "blob_sha": "a63ee334ba89efe4b9088e190d0b5afc374ae5e3",
+      "size_bytes": 160666,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "803a459de1684de247c05feb035910c36f2f13bc",
-      "size_bytes": 217444,
+      "blob_sha": "02a954975b018611b88ff444cee42580f6249240",
+      "size_bytes": 220602,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "76654a90b85fefd3b62382f7f6f171bccce49392",
-      "size_bytes": 106532,
+      "blob_sha": "54624294164fb8b463b5184385bd765eee2b9e3c",
+      "size_bytes": 106753,
       "category": "structured_data"
     },
     {
