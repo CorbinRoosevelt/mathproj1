@@ -79,3 +79,8 @@ No equality between the valuations of \(c_i\) and \(VE\pm UG\) is proved. No tor
 - M-83 — weighted K4-star valuation profile.
 - M-94 — opposite-edge compression and shared triangle-incidence code.
 - research/claims.json — machine-readable claim M-98.
+
+
+## Modular \(X(8)\) relabeling (M-101/M-102)
+
+The three legacy matching windows become \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), and \(d_3\sim\{v,q_C\}\). Thus the 5-adic B-star transversal selects \(d_1,d_2,d_3\) through \(e,q_B,v\), respectively. At 3 the only possible shared channels are \(d_1/e\) and \(d_3/v\). See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
