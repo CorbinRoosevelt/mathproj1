@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "research/internet-update-2026-12-09",
-  "snapshot_commit": "8dfecd14e0b2ac9dc4e763173ca0e87b9adac167",
+  "snapshot_commit": "625f160ab60b5a2f8b99ceed95312a8d2bb8869a",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 121,
+  "count": 123,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -766,6 +766,20 @@
       "size_bytes": 2017,
       "kind": "verification_script",
       "description": "Bounded primitive-Euclid audit of the M-92 exceptional prime-support dichotomy."
+    },
+    {
+      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
+      "size_bytes": 7459,
+      "kind": "research_note",
+      "description": "M-93: omitted triple-character pairing of six genus-five half-functions into opposite K4 edges; exact S4 stabilizer action."
+    },
+    {
+      "path": "genus_five_character_k4_s4_audit.py",
+      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
+      "size_bytes": 2092,
+      "kind": "verification_script",
+      "description": "Finite GL(3,2) stabilizer and S4 K4-edge action audit for M-93."
     }
   ]
 }
