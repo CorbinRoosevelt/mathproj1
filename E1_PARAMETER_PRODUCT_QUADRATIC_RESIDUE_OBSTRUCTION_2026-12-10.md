@@ -1,7 +1,7 @@
 # E1 parameter-product quadratic-residue obstruction
 
 **Date:** 2026-12-10  
-**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The proposed universal local obstruction is **false**. No perfect-cuboid nonexistence result is claimed.
+**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The simple universal obstruction via (N) modulo (M) is **false**. A separate fixed-prime screen on the normalized factors survives the bounded tests below, but remains unproved. No perfect-cuboid nonexistence result is claimed.
 
 ## 1. The parameter-product form
 
@@ -111,7 +111,44 @@ are both nonsquares. Thus even complete success of the local square-residue test
 
 The companion script e1_parameter_product_quadratic_residue_audit.py reproduces the bounded enumeration using exact integer arithmetic and trial-division factorization.
 
-## 4. What this says about the missing lemma
+## 4. A stronger fixed-prime screen: an empirical candidate
+
+There is a second, more promising pattern. For each Master-Hit, inspect the two exact normalized factors
+\[
+R_0=(W_1W_2+V_1V_2)/H,\qquad
+L_0=(W_1W_2-V_1V_2)/H.
+\]
+If E1 holds, both are integer squares. Therefore either one being a quadratic nonresidue modulo any prime is an immediate obstruction.
+
+In the exact bounded census, the five primes
+\[
+\mathcal P=\{3,5,7,11,17\}
+\]
+have the following covering property:
+
+| Parameter bound | Master-Hits | Hits blocked by at least one \(p\in\mathcal P\) | Survivors |
+|---:|---:|---:|---:|
+| 100 | 270 | 270 | 0 |
+| 250 | 894 | 894 | 0 |
+
+Here “blocked” means that for at least one \(p\in\mathcal P\), either \(R_0\) or \(L_0\) is a nonzero quadratic nonresidue modulo \(p\). The per-prime block counts, which overlap, were:
+
+| Bound | \(p=3\) | \(p=5\) | \(p=7\) | \(p=11\) | \(p=17\) |
+|---:|---:|---:|---:|---:|---:|
+| 100 | 164 | 212 | 164 | 182 | 184 |
+| 250 | 538 | 660 | 536 | 610 | 590 |
+
+This suggests the much stronger candidate lemma
+\[
+\boxed{\text{For every Master-Hit, some }p\in\{3,5,7,11,17\}
+\text{ makes }R_0\text{ or }L_0\text{ a quadratic nonresidue.}}
+\tag{3}
+\]
+If proved, (3) would rule out E1 directly. The companion audit script now tests this screen as well.
+
+**Important limitation.** This is only a bounded pattern, not a theorem. It is not a simple obstruction at any one of these primes: each prime separately admits local residue classes in which the master norm, \(R_0\), and \(L_0\) are all squares. For example, modulo \(3\), \((a,b,m,n)\equiv(0,1,0,1)\) gives master norm \(0\) and \(R_0=L_0=1\); modulo \(5\), \((0,1,1,2)\) gives master norm \(1\) and \(R_0=L_0=0\). The covering pattern therefore appears to use the global integral Master-Hit condition, not a one-prime congruence obstruction. No proof of (3), or a proof that it persists beyond the tested bounds, has been found.
+
+## 5. What this says about the missing lemma
 
 The local conditions are not the missing global fact. They only show that the hypothetical Euclid factors \(r,s\) are locally possible at every prime dividing their product. A successful global obstruction must use more than the square class of \(N\) modulo \(M\).
 
@@ -130,6 +167,6 @@ The remaining exact target can be stated in either of two equivalent ways:
 
 The second formulation is exactly the universal E1 obstruction already identified in the repository; it is not proved here. The useful advance is a rigorously proved local sieve and a finite, explicit diagnosis of its limitation. The next attempt should target a global constraint on the **actual complementary divisors** \(r,s\), using the master-square equation and six-triangle side-gluing, rather than trying to force a nonsquare residue at a prime dividing \(M\).
 
-## 5. Scope and literature boundary
+## 6. Scope and literature boundary
 
 Peschmann's *Exponent-one blockers and a Mordell-Weil construction of Euler bricks* (arXiv:2605.00573) treats the universal E1 obstruction as a conjectural phenomenon supported by extensive factorization data. The local lemma above is elementary and is not claimed as a novel theorem in the literature. The finite audit does not establish a universal statement. See the repository's E1/M-44/M-45 notes for the exact factorization and gcd dependencies.
