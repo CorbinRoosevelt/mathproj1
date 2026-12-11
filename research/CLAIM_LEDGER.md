@@ -4,7 +4,7 @@
 \[
 \prod_{U\in\mathcal A_9}\gcd(n,U)=n_x^6n_y^6n_z^3\gcd(n_x,g_v)^3\gcd(n_y,g_u)^3\gcd(n_z,\Omega_A)^3\gcd(n_z,\Delta_A)^2.
 \]
-Here g_v=gcd(v,AB/v^2), g_u=gcd(u,AC/u^2), Omega_A=gcd(q_A,A/q_A), and Delta_A=gcd(q_A,T). In particular the h1 energy is h1,x^6 h1,y^6 h1,z^3 gcd(h1,Gamma)^3 gcd(h_{1,z},Omega_A)^3 gcd(h_{1,z},Delta_A)^2, with Gamma the common gcd of all nine primitive areas. Conditional on E1, M-148 splits h1 into its r_- root part, r_+ root part, and root-invisible part; the same formula applies separately to all three.
+Here g_v=gcd(v,AB/v^2), g_u=gcd(u,AC/u^2), Omega_A=gcd(q_A,A/q_A), and Delta_A=gcd(q_A,T). In particular the h1 energy is h1,x^6 h1,y^6 h1,z^3 gcd(h1,Gamma)^3 gcd(h_{1,z},Omega_A)^3 gcd(h_{1,z},Delta_A)^2, with Gamma the common gcd of all nine primitive areas. Taking squareclasses gives [E_A(h1)]=[h_{1,z} gcd(h1,Gamma) gcd(h_{1,z},Omega_A)]. Conditional on E1, M-148 splits h1 into its r_- root part, r_+ root part, and root-invisible part; the same formula applies separately to all three.
 
 **Status/evidence.** Complete hand proof by the three exhaustive one-coordinate support cases and the two strict diagonal valuation orientations. Exact local-profile regression passed 360,560 ordinary-edge and 176,960 diagonal cases through endpoint-valuation bound 80. This is a transcription regression, not an independent proof or cuboid search. No Lean formalization claimed.
 
