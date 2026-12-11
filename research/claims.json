@@ -2005,6 +2005,28 @@
         "No claim that P/N_odd^3 is a global square; primes outside N_odd are uncontrolled.",
         "External priority for this precise exponent-refined packaging has not been exhaustively established."
       ]
+    },
+    {
+      "id": "M-113",
+      "statement": "Assuming M-80 and Korec 1992 Theorem 5.1 (the hypotheses of M-110), at least one of the four pairwise-coprime valuation-leader factors N_A,N_B,N_C,N_D contains at least two distinct odd primes. For that vertex X and any two distinct other vertices Y,Z, gcd(N_odd,L_XY,L_XZ)=N_X, and N_X is coprime to every normalized leg on the complementary triangle.",
+      "status": "conditional",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, conditional on M-110's external inputs; the star-divisor gcd deductions are unconditional in the stated cuboid scope.",
+      "evidence": "Hand proof by pigeonhole from omega(N_odd)>=5 and exact global star-divisor identities; no computation is needed.",
+      "depends_on": [
+        "M-110",
+        "M-83"
+      ],
+      "source_files": [
+        "FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md",
+        "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
+        "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Conditional on the externally source-inspected M-80 edge-prime theorem and Korec 1992 Theorem 5.1 through M-110.",
+        "No contradiction with the cuboid equations or proof of nonexistence follows.",
+        "This is an elementary synthesis; external priority for the exact packaging has not been surveyed."
+      ]
     }
   ],
   "consolidation": {
