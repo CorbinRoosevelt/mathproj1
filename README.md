@@ -1,4 +1,4 @@
-- [M-129: resonance-amplified Smith determinant gap](RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md) — a prime-power \(p^k\mid J\) forces all six residual coordinates to be \(1\bmod 4p^k\), sharpening the determinant gaps to \(32p^{2k}\) or \(768p^{3k}+176p^{2k}\) (before their natural scale factors).
+- [M-129: resonance-amplified Smith determinant gap](RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md) — the full odd resonance divisor \(J\) forces all six residual coordinates to be \(1\bmod 4J\), sharpening the determinant gaps to \(32J^2\) or \(768J^3+176J^2\) (before their natural scale factors).
 
 - [M-128: E1–dual Smith resonance theorem](E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md) — the common divisor of the E1 content and both Smith middle invariants is supported on D-leading qB/qC atoms with (v_p(D)\ge2v_p(X)); its square divides both normalized determinant cubics.
 
