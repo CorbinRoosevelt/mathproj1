@@ -71,8 +71,9 @@ Assume both cross-network matrices \(C_{FB}\) and \(C_{MF}\) are nonsingular. Th
 \boxed{
 \Phi_{FB}\Phi_{MF}\ge
 \begin{cases}
-6144J^4,&J\not\equiv2\pmod3,\\
-7680J^4,&J\equiv2\pmod3.
+6144J^4,&J\equiv0\pmod3,\\
+18432J^4,&J\equiv1\pmod3,\\
+46080J^4,&J\equiv2\pmod3.
 \end{cases}}
 \tag{4}
 \]
@@ -115,14 +116,22 @@ It follows that
 \tag{6}
 \]
 
-If \(J\not\equiv2\pmod3\), distinctness alone gives
-\(n_1n_2n_3n_4\ge1\cdot2\cdot3\cdot4=24\), proving the first bound in (4).
-
-If \(J\equiv2\pmod3\), the two integers \(1+4J\) and \(1+16J\) are both divisible by \(3\). They therefore cannot both occur among the four pairwise-coprime residual coordinates. Hence the four distinct \(n_i\) cannot be \(\{1,2,3,4\}\). The smallest product of four distinct positive integers after excluding that set is
+Each of the six residual coordinates has all its prime divisors congruent to \(1\pmod4\): every \(\lambda_X\) divides the corresponding primitive face hypotenuse, and every \(\epsilon_Y\) divides a primitive matching hypotenuse. In particular, none is divisible by \(3\). Therefore
 \[
-1\cdot2\cdot3\cdot5=30.
+1+4Jn_i\not\equiv0\pmod3.
 \]
-Equation (6) gives the second bound in (4).
+Since \(4\equiv1\pmod3\), this excludes \(n_i\equiv2\pmod3\) when \(J\equiv1\pmod3\), and excludes \(n_i\equiv1\pmod3\) when \(J\equiv2\pmod3\). There is no restriction from \(3\) when \(J\equiv0\pmod3\).
+
+The four \(n_i\) are distinct. Their smallest possible product under these respective exclusions is
+\[
+n_1n_2n_3n_4\ge
+\begin{cases}
+1\cdot2\cdot3\cdot4=24,&J\equiv0\pmod3,\\
+1\cdot3\cdot4\cdot6=72,&J\equiv1\pmod3,\\
+2\cdot3\cdot5\cdot6=180,&J\equiv2\pmod3.
+\end{cases}
+\]
+Substitution in (6) gives the three bounds in (4).
 
 **Case II: at least one residual triple has no coordinate equal to \(1\).**  
 M-129 gives, for that triple,
@@ -135,7 +144,7 @@ The other nonsingular triple has \(\Phi\ge32J^2\): this is M-129's one-unit boun
 \ge32J^2(768J^3+176J^2)
 =24576J^5+5632J^4.
 \]
-For every positive integer \(J\), this exceeds \(7680J^4\), and hence exceeds either right-hand side of (4). This completes the proof of (4).
+It exceeds the relevant bound in every residue class: if \(J\equiv0\pmod3\), then \(J\ge3\) and \(24576J+5632>6144\); if \(J\equiv1\pmod3\), then \(J\ge1\) and \(24576J+5632>18432\); if \(J\equiv2\pmod3\), then \(J\ge5\) because \(J\) is odd, and \(24576J+5632>46080\). This completes the proof of (4).
 
 Finally, multiply (4) by the positive scale factor \(\Delta R^2\) in (1). Since M-128 gives \(J\mid\Delta\), we have \(\Delta\ge J\), proving (5). \(\square\)
 
