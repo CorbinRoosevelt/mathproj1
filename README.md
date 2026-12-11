@@ -101,3 +101,10 @@ Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audi
 ## Literature map for research methods
 
 See [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md) for a repository-wide prior-art map of the methods and reusable tools developed here, including Gaussian Pythagorean groups, F2 atom decoders, Kummer/torsion methods, genus-three/genus-five curves, polynomial reductions, finite-fiber arithmetic geometry, search algorithms and Lean formalization. The source registry records which primary texts were read versus only inspected at abstract/metadata level.
+
+
+## Research-tool literature
+
+- [Research-tool literature atlas](RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md)
+- [Implementation-level literature supplement](RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md)
+- [Sweeping tool-literature reuse crosswalk](RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md)
