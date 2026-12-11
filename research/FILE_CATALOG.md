@@ -1,3 +1,6 @@
+## Balanced ordinary-edge local compatibility (M-154)
+- [M-154 theorem](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md) — simultaneous Master/space-diagonal square conditions are locally automatic at the balanced prime, with an exact signed-root congruence; closes the local question raised by M-153 but not its global exclusion.
+
 ## Balanced ordinary-edge Z-support audit (M-153)
 - [M-153 audit](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md) — identifies the M-143 §3.4 support gap, records an exact Euler-brick overlap example, and isolates the still-open perfect-space-diagonal local question.
 
