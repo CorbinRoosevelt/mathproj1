@@ -1,3 +1,7 @@
+## Recent component theorem M-131 — all-odd T-branch face/body Smith anti-resonance
+
+M-131 composes the M-25 unique-nonunit Kummer-T valuation theorem and the M-82 qB/qC endpoint equality with the M-123/M-126 face/body Smith coordinates. It proves gcd(q_Bq_C,T)=1, hence Δ_B=Δ_C=1 and λ_B=q_B, λ_C=q_C; therefore gcd(q_Bq_C,δ_FB)=1 and the M-128 resonance divisor J is 1. This is exact in the all-odd rank-two T-branch and does not require E1 itself. It does not eliminate that branch. Candidate novelty is provisional and limited to this cross-system implication. See the full proof and literature boundary in [M-131](../ALL_ODD_T_BRANCH_FACE_BODY_SMITH_ANTIRESONANCE_THEOREM_2026-12-11.md).
+
 ## Recent component theorem M-130 — dual Smith cross-core determinant-energy theorem
 
 M-130 combines M-126–M-129 with cross-triple pairwise coprimality and the primitive-hypotenuse restriction that none of the six residual coordinates has a prime factor congruent to \(3\pmod4\). If both cross-network matrices are nonsingular, then \(\Phi_{FB}\Phi_{MF}\ge c_JJ^4\), where \(c_J=6144,18432,46080\) for \(J\equiv0,1,2\pmod3\), respectively. The determinant product inherits the scale factors \(\Delta R^2\), with \(J\mid\Delta\). The result is exact and hand-proved but conditional on nonsingularity; it is not a branch elimination. Candidate novelty is provisional. See [the full proof and literature boundary](../DUAL_SMITH_CROSS_CORE_DETERMINANT_ENERGY_THEOREM_2026-12-11.md).
