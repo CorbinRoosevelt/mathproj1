@@ -124,7 +124,7 @@ Then \(z_2/g_2\) and \(z_3/g_3\) are primitive Gaussian integers of square norm,
 
 ### Odd-prime valuation calculation for \(g_2\)
 
-A prime dividing \(g_2\) must divide \(BC\), so by the physical atom incidence it lies in one of \(v,e,q_B,u,q_C\).
+A prime dividing \(g_2\) must divide \(BC\). Before the atom cases, exclude primes dividing only one of \(B,C\). If \(p\mid B\) but \(p\nmid A,C,D\), then \(E^2\equiv A^2\) and \(D^2\equiv A^2+C^2\pmod p\); \(E^2+AD\equiv0\) would force \(D\equiv-A\), then \(D^2\equiv A^2\), hence \(p\mid C\), a contradiction. If \(p\mid C\) but \(p\nmid A,B,D\), then \(D^2\equiv E^2\pmod p\); \(E^2+AD\equiv0\) would imply \(D\equiv-E^2/A\), and squaring gives \(E^2\equiv A^2\), hence \(p\mid B\), again a contradiction. Thus singleton-edge primes do not divide \(g_2\), and every prime divisor of \(g_2\) is in one of \(v,e,q_B,u,q_C\).
 
 - If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Put \(r=\min(v_p(A),v_p(B))=v_p(v)\). If \(v_p(A)=r\), then \(v_p(AD)=r\) and \(v_p(E^2)\ge2r\), so \(v_p(E^2+AD)=r\). If \(v_p(A)>r\), then \(v_p(B)=r\), so \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
 - If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. Put \(r=\min(v_p(C),v_p(E))=v_p(q_C)\). If \(v_p(C)>r\), then \(v_p(E)=r\) and \(D^2=E^2+C^2\) gives \(v_p(D)=r\); hence \(v_p(E^2+AD)=r\). If \(v_p(C)=r\), then \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
@@ -139,8 +139,7 @@ Therefore the odd squareclass of \(g_2\) is exactly \(v q_C\).
 
 ### Odd-prime valuation calculation for \(g_3\)
 
-The argument is symmetric with \(B,C\) exchanged:
-- \(p\mid u\) contributes exactly \(v_p(u)\): if \(v_p(A)=v_p(u)\), then \(AD\) has that valuation and \(F^2\) has at least twice it; otherwise \(v_p(C)=v_p(u)\) and \(BC\) has that valuation.
+The argument is symmetric with \(B,C\) exchanged. The same congruence argument excludes primes dividing only one of \(B,C\) from \(g_3\): if \(p\mid B\) alone, \(D^2\equiv F^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-F^2/A\), hence \(F^2\equiv A^2\) and \(p\mid C\); if \(p\mid C\) alone, \(F^2\equiv A^2\) and \(F^2+AD\equiv0\) would force \(D\equiv-A\), hence \(p\mid B\). So only the five shared-atom cases remain.- \(p\mid u\) contributes exactly \(v_p(u)\): if \(v_p(A)=v_p(u)\), then \(AD\) has that valuation and \(F^2\) has at least twice it; otherwise \(v_p(C)=v_p(u)\) and \(BC\) has that valuation.
 - \(p\mid q_B\) contributes exactly \(v_p(q_B)\): if \(v_p(B)>v_p(q_B)\), then \(v_p(F)=v_p(q_B)\) and \(D^2=F^2+B^2\) gives the same valuation for \(D\); otherwise \(BC\) has the \(q_B\)-valuation.
 - \(p\mid v\) or \(q_C\) contributes nothing because \(F^2+AD\) is a unit modulo \(p\).
 - \(p\mid e\) contributes an even exponent. If \(D\equiv A\pmod p\), then \(F^2+AD\equiv2A^2\not\equiv0\pmod p\). If \(D\equiv-A\pmod p\), then \(D-A\) is a unit and
