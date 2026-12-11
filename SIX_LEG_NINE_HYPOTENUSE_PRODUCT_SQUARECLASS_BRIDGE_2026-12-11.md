@@ -107,6 +107,26 @@ Dividing the two identities proves (2). Since odd powers preserve squareclasses 
 \]
 This proves (3). QED.
 
+### 4.1 Reduction of the residual class to the atom-free edge quotient
+
+The expression in (3) admits a further cancellation which is important for the forced-squareclass question. Write
+\[
+A=uv,a,\qquad B=ve,b,\qquad C=ue,c,
+\]
+where \(a=A/(uv), b=B/(ve), c=C/(ue)\) are positive integers, and retain M-139's \(EFG=PZ\). Then
+\[
+ABC=(uve)^2abc,\qquad EFG=PZ.
+\]
+Consequently
+\[
+ABC\,P\,EFG=(uve)^2P^2\,abcZ,
+\]
+so the M-161 residual class is exactly
+\[
+\boxed{[ABC\,P\,EFG]=[abcZ].}
+\]
+Thus the six-atom class \([P]\) cancels completely in the target after the edge gcd decomposition. In particular, M-160's theorem that \(P\) has nontrivial odd squarefree part does **not** decide M-161's forced-squareclass question. The remaining question is whether the full perfect-cuboid equations force \(abcZ\) to be a square, force another fixed squareclass, or permit variation. The inspected theorem network supplies no such determination: M-15's related \(ABC\cdot Z\) integrality/square-factor statements are branch-conditional and do not prove a universal squareclass for \(abcZ\). No counterexample cuboid is known, so this is not evidence that the class varies.
+
 ## 4. Interpretation and exact boundary
 
 The residual class is \([ABC\,P\,EFG]\). The face-diagonal factor is essential: it comes from the denominator \((EFG)^3\) in (2). It must not be dropped when passing to squareclasses.
