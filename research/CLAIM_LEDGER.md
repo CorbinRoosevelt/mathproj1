@@ -4,7 +4,7 @@ M-80's external Lean theorem now has a successful CI core build at its theorem-i
 
 ## M-146 — product-only signed-channel square transfer theorem
 
-**Statement.** In the product-only normal form, for the signed gcd factor d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then the exact primewise identity is v_p(z)=v_p(h_{1,z})+2v_p(r) for every p|d_{++}; equivalently z_{++}=h_{1,z}r_{++}^2. In particular gcd(r,d_{++})^2 gcd(h_1,z)|z.
+**Statement.** In the product-only normal form, for the signed gcd factor d_{++}=gcd(a+b,m_0+n), let n_{++} be the full d_{++}-supported part of n and h_{1,z}=gcd(h_1,z). Then for every p|d_{++}, v_p(z)=v_p(h_{1,z})+2v_p(r) and v_p(gcd(z,d_{++}))=v_p(h_{1,z})+v_p(gcd(r,d_{++})). Equivalently z_{++}=h_{1,z}r_{++}^2 and gcd(z,d_{++})=h_{1,z}gcd(r,d_{++}). In particular gcd(r,d_{++})^2 gcd(h_1,z)|z.
 
 **Status/evidence.** Hand proof from the corrected product-only/master-tuple local valuation table. The companion regression passed 2,355 exact exponent cases; this is a transcription check, not an independent proof of the source table or a Lean build.
 
