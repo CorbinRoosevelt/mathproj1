@@ -164,6 +164,13 @@ and every prime divisor of \(DZ\) is congruent to \(1\pmod4\). Therefore
 
 Indeed, because \(Z\) is coprime to \(ND\), triviality of \([2NDZ]\) forces every prime valuation of \(Z\) to be even, so \(Z\) is a square. The remaining condition is \([D]=[2N]\). Since \(D\) is odd and \(N\) is squarefree, this is equivalent to \(N\) being even and the odd squarefree kernel of \(D\) being exactly \(N/2\). The converse follows by substitution. This proves (4).
 
+There is an immediate 2-adic necessary condition. In a primitive cuboid exactly one edge is even: all three odd would make a face-diagonal square congruent to \(2\pmod4\), and two even edges would contradict \(\gcd(A,B,C)=1\). Let \(k\ge1\) be the 2-adic valuation of that even edge. Since \(D,Z\) are odd,
+\[
+v_2(2NDZ)=1+v_2(N)
+=\begin{cases}1,&k\text{ odd},\\2,&k\text{ even}.\end{cases}
+\]
+Here \(v_2(N)=1\) precisely when \(k-1=v_2(ABC/2)\) is odd. Thus triviality of the residual squareclass requires \(k\) even; in particular, the even edge cannot have valuation one. This is only a necessary condition: it does not establish that \(Z\) is square or that \(\operatorname{sf}(D)=N/2\).
+
 Thus equality of the two product squareclasses is an exceptionally rigid joint condition on the matching square-root \(Z\) and the body diagonal \(D\), relative to the physical squarefree kernel \(N\). The theorem network currently proves the coprimality and prime-support hypotheses used in this equivalence, but does not prove or disprove the three conditions in (4) for every hypothetical perfect cuboid. In particular, the equivalence is not a proof that the residual class is nontrivial.
 
 ## 4. Interpretation and exact boundary
