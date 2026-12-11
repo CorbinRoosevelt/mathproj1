@@ -1,3 +1,7 @@
+## Product-only content / area / hypotenuse triple incidence (M-150)
+- [M-150 theorem](../PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md) — exact 81-term product of gcd(n,U,K), coupling the M-149 content divisor to the M-144 area/hypotenuse incidence array; the squareclass retains both diagonal overlap channels.
+- [M-150 local audit](../m150_product_only_triple_incidence_audit.py) — bounded exact local-profile regression; not a cuboid search or independent proof.
+
 ## Product-only nine-area content energy (M-149)
 - [M-149 theorem](../PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md) — exact divisor-level gcd-incidence energy of the one-coordinate product-only content in the ordered M-146 branch against all nine primitive triangle areas, including the A-leading/D-leading diagonal split and conditional E1-root resolution.
 - [M-149 local valuation audit](../m149_product_only_area_energy_audit.py) — exact local-profile regression through endpoint valuation bound 80; 537,520 ordinary-edge and diagonal cases combined; not a cuboid search or independent proof.
