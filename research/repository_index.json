@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "10e5580a81c1985aac33c645729fd779ceb64c6b",
-  "count": 490,
+  "snapshot_commit": "f91e5da9b5028daeaec07d93f4ee08b6830cad81",
+  "count": 491,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -407,8 +407,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "6e264626aedf8f768af5880647ff328dabc9c439",
-      "size_bytes": 56108,
+      "blob_sha": "c772ff684595d2f665ca9bdb195ebb735fedbbcd",
+      "size_bytes": 56468,
       "category": "knowledge_base"
     },
     {
@@ -1822,6 +1822,12 @@
       "category": "research_note"
     },
     {
+      "path": "PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md",
+      "blob_sha": "ae6e64ae25853eb819cf2daf2f9fc2cc2a73813d",
+      "size_bytes": 7709,
+      "category": "research_note"
+    },
+    {
       "path": "PESCHMANN_COMPLETE_WORKS_SYNTHESIS_AND_CODE_AUDIT_2026-12-10.md",
       "blob_sha": "9daf2dfb7d1a529989cfbe81b1b3a4e081887874",
       "size_bytes": 22055,
@@ -2051,8 +2057,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "0316d7e4c7d6b355d4e9f0365e74153b8ef376c4",
-      "size_bytes": 13887,
+      "blob_sha": "305314932268527f00bb48faeded612067626cf7",
+      "size_bytes": 16421,
       "category": "documentation"
     },
     {
@@ -2117,14 +2123,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "89bc1d9003db11b3ebe1f8cfc6f8517cdeb13fb2",
-      "size_bytes": 84089,
+      "blob_sha": "72ea459f7aa8ad0efb23f129648b0b6eb0552b88",
+      "size_bytes": 91470,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "44946e6772021af9c05934dc30f91df2265fa2a1",
-      "size_bytes": 181160,
+      "blob_sha": "1a87ea66371953a9b00d3a0c06af7eeae9f51df9",
+      "size_bytes": 184791,
       "category": "knowledge_base"
     },
     {
@@ -2135,14 +2141,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "681aa629e9e5091efab48a2d0a7a8dfb21f13d35",
-      "size_bytes": 64780,
+      "blob_sha": "1530eaa5dfdd1beb0adf602b6ddf1cce9e033740",
+      "size_bytes": 68865,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "bee6d9ae7325497708c88fb8ae7147cdb3c6eff5",
-      "size_bytes": 78122,
+      "blob_sha": "ceb714548fb2fd39955d47927fe14cbd40fff8c4",
+      "size_bytes": 79977,
       "category": "knowledge_base"
     },
     {
@@ -2153,8 +2159,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "d12ea2d113524b889dee7325730156edad74aa3b",
-      "size_bytes": 129027,
+      "blob_sha": "755e4540c86bd3018fcaa5bfd8ee4e0f430a73c1",
+      "size_bytes": 133831,
       "category": "knowledge_base"
     },
     {
@@ -2620,6 +2626,12 @@
       "category": "research_note"
     },
     {
+      "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
+      "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
+      "size_bytes": 8131,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
       "blob_sha": "76f9e1e234865a0ffb4c8e3b7ad12281d3bd8c26",
       "size_bytes": 9946,
@@ -2936,12 +2948,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md",
-      "blob_sha": "ae6e64ae25853eb819cf2daf2f9fc2cc2a73813d",
-      "size_bytes": 7709,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
