@@ -1,3 +1,11 @@
+## M-145 — E1-root-resolved nine-triangle incidence theorem
+
+**Statement.** Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, let d_{X,±}=gcd(q_X,r_±), X=B,C, for the coprime Brahmagupta square roots R_E/H=r_+² and L_E/H=r_-². The four d-factors are pairwise coprime and d_{X,+}d_{X,-}=Delta_X. Their product Delta_B Delta_C is measured by both normalized row energies R(F_BC)/(q_Bq_C)^3 and R(M_A)/((q_A T)^3 Omega_B^3 Omega_C^3); the H_B,H_C columns recover Delta_B² and Delta_C² separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.
+
+**Status/evidence.** Hand-proved composition of M-141 and corrected M-144. Candidate-new root-resolved incidence interface relative to targeted primary-source inspection only; no exhaustive priority search.
+
+**Limit.** Conditional on E1; does not prove E1, force a Smith matrix to be nonsingular, or prove cuboid nonexistence. See [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
+
 ## M-144 — row/column factorization of the nine-triangle area–hypotenuse gcd array
 
 **Statement.** For the nine primitive areas \(\mathcal A_9=(\mathcal F_{AB},\mathcal F_{AC},\mathcal F_{BC},\mathcal B_A,\mathcal B_B,\mathcal B_C,\mathcal M_A,\mathcal M_B,\mathcal M_C)\) and hypotenuses \(\mathcal H_9=(F_A,F_B,F_C,H_A,H_B,H_C,h_A,h_B,h_C)\), put \(\Omega_X=\gcd(q_X,X/q_X)\), \(\Delta_X=\gcd(q_X,T)\), and let \(r_{EF},r_{EG},r_{FG}\) be the pairwise-coprime gcds of \(x_E,x_F,x_G\). Then the nine row products \(\prod_{K\in\mathcal H_9}\gcd(U,K)\) and nine column products \(\prod_{U\in\mathcal A_9}\gcd(U,K)\) have the exact factorizations displayed in M-144, equations (1)–(2). In particular, multiplying either family recovers \(D^9\Omega^9\Delta^4Z^3R^4\).
