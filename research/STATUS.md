@@ -704,8 +704,9 @@ A hand proof now establishes that any hypothetical perfect cuboid with standard 
 
 ## M-116 — three-matching hypotenuse square-product law (2026-12-10)
 
-The three primitive matching-derived triangles have hypotenuses \(h_A=EF/K_A\), \(h_B=EG/K_B\), \(h_C=FG/K_C\), where \(K_A=uvq_Bq_C\), \(K_B=veq_Aq_C\), and \(K_C=ueq_Aq_B\). Their product is the explicit integer square
+The three primitive matching-derived hypotenuses factor pairwise through three positive integers:
 \[
- h_Ah_Bh_C=\left(\frac{EFG}{uveq_Aq_Bq_C}\right)^2.
+x_E=E/(vq_C),\quad x_F=F/(uq_B),\quad x_G=G/(eq_A),
+\qquad (h_A,h_B,h_C)=(x_Ex_F,x_Ex_G,x_Fx_G).
 \]
-The square root is integral because \(vq_C\mid E\), \(uq_B\mid F\), and \(eq_A\mid G\). This is a new cross-matching parity law for primitive hypotenuses relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
+Consequently their product is the explicit integer square \((x_Ex_Fx_G)^2\). This is a new cross-matching factorization/parity law relative to the literature corpus inspected; it is not an obstruction and does not prove any one hypotenuse is square. See THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md.
