@@ -2200,6 +2200,40 @@
         "SRC-PES-E1",
         "SRC-CIP"
       ]
+    },
+    {
+      "id": "M-116",
+      "statement": "For every hypothetical primitive perfect cuboid, the three primitive matching-derived Pythagorean hypotenuses h_A=EF/(uvq_Bq_C), h_B=EG/(veq_Aq_C), and h_C=FG/(ueq_Aq_B) satisfy h_A h_B h_C=(EFG/(uveq_Aq_Bq_C))^2, with an integer square root. Equivalently, every prime has even total valuation across the three hypotenuses.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, using the standard six pairwise-coprime physical gcd atoms and the three matching-derived triangles.",
+      "evidence": "Hand proof: u q_B|F, v q_C|E, e q_A|G; pairwise coprimality gives uveq_Aq_Bq_C|EFG, while K_A K_B K_C=(uveq_Aq_Bq_C)^2.",
+      "depends_on": [
+        "M-14",
+        "M-76",
+        "M-105"
+      ],
+      "source_files": [
+        "THREE_MATCHING_HYPOTENUSE_SQUARE_PRODUCT_THEOREM_2026-12-10.md",
+        "THREE_MATCHING_NORMALIZER_MATRIX_2026-12-10.md",
+        "PRODUCT_DIAGONAL_PRIMITIVE_TRIANGLE_GCD_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The identity is a necessary arithmetic constraint, not a contradiction and not a proof that any individual matching hypotenuse is square.",
+        "It applies only when the space diagonal is integral.",
+        "Literature novelty is provisional relative to the inspected sources; no exhaustive MathSciNet/zbMATH or multilingual priority search has been completed."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_synthesis_relative_to_inspected_corpus",
+        "prior_art": "The inspected sources contain the three matching-derived Pythagorean triangles and the square product of their gcd normalizers, but no exact product-square identity for the primitive hypotenuses was located.",
+        "connection": "The six physical gcd atoms couple the three primitive matching hypotenuses into one explicit integer square.",
+        "confidence": "moderate",
+        "caveats": [
+          "Elementary consequence of the six-atom normalizer formulas once those are established.",
+          "Bounded literature search only; absolute priority is not claimed.",
+          "No global nonexistence consequence yet."
+        ]
+      }
     }
   ],
   "consolidation": {
