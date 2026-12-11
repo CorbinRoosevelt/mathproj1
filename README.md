@@ -1,3 +1,5 @@
+- [M-138: universal two-adic synchronization of the diagonal gcd atoms](UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md) — for every primitive perfect cuboid, one σ∈{1,5} satisfies (q_A,q_B,q_C)≡(σ,σχ(v_2(C)),σχ(v_2(B))) mod 8; in particular q_Bq_C is 5 mod 8 exactly when one even edge has 2-adic valuation 2, and otherwise is 1 mod 8. This extends M-137 beyond the singular Smith stratum and fixes the E1 common-content residue.
+
 - [M-137: singular matching/face core forces diagonal-atom residues modulo 8](SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md) — in the singular matching/face stratum, q_A is 1 mod 8, while q_B and q_C are 5 mod 8 exactly when their opposite even edge has 2-adic valuation 2.
 
 - [M-136: two-adic strengthening of the all-odd T-branch determinant-energy bound](TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md) — for δ₂≥3 and nonsingular matching/face core, raises the M-132 determinant-product bounds to 30,720 or 706,560 times Δ_A R², according as λ_A=1 or >1.
