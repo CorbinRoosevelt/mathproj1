@@ -88,3 +88,9 @@ Audits: `odd_six_leg_product_parity_audit.py`, `four_odd_prime_global_bound_audi
 ## New global prime-allocation constraint
 
 - [M-106: global E1 prime-allocation constraint](GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md) — the exact E1 common content is q_B q_C; its residual exponents are automatically even, and the q_A Gaussian sign allocates its square contribution to one factor in the all-odd rank-two T branch.
+
+
+## New four-coordinate global valuation constraint
+
+- [M-114: four-star product valuation constraint](FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) — for every odd prime of \(N_{\rm odd}\), the four products of normalized legs incident to each K4 vertex have an exact valuation profile. The unique maximum recovers the valuation leader; the second level recovers the other endpoint of a physical gcd atom; the levels recover the endpoint valuations.
+- [M-114 bounded audit](four_star_product_valuation_audit.py) — checks all 800 admissible singleton/two-vertex local valuation states through endpoint valuation 16. This is a regression audit, not a cuboid search.
