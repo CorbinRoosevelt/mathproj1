@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-10",
   "snapshot_branch": "main",
-  "snapshot_commit": "96e62281bb77a903a3d7d8ed84deb52e976cb593",
+  "snapshot_commit": "d472a0ea7dcb68700005132b67fa49a1bb9a8129",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 206,
+  "count": 207,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -483,6 +483,13 @@
       "blob_sha": "fd7390f6c88c5663b7f8dac95bb7f205c8b2e1be",
       "size_bytes": 2405,
       "kind": "computational_script"
+    },
+    {
+      "path": "PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md",
+      "blob_sha": "2b98f628384318e2c08c6f53b8be3daea447a63e",
+      "size_bytes": 7301,
+      "kind": "research_note",
+      "description": "M-94 exact shared K3 incidence factorization T=H O and Phi=H Pi across physical and genus-five opposite-edge quotients."
     },
     {
       "path": "picard_lattice_volume_crosscheck.py",
