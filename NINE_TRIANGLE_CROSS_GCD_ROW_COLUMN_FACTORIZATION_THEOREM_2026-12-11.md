@@ -109,7 +109,7 @@ The nine column energies factor as follows:
 \mathscr C(H_C)&=(D/q_C)^3\Delta_C^2\Omega_A^3\Omega_B^3,\\[2pt]
 \mathscr C(h_A)&=h_Ar_{EG}r_{FG},\\
 \mathscr C(h_B)&=h_Br_{EF}r_{FG},\\
-\mathscr C(h_C)&=h_Cr_{EF}r_{FG}.
+\mathscr C(h_C)&=h_Cr_{EF}r_{EG}.
 \end{aligned}}\tag{2}
 \]
 
@@ -327,3 +327,14 @@ The proof is an exact prime-valuation argument. The companion script nine_triang
 M-144 is a strict necessary structural theorem for a hypothetical primitive perfect cuboid. It does not eliminate any support stratum, prove E1, force \(T\) to be a square, or prove nonexistence.
 
 \(\square\)
+
+
+## Erratum (2026-12-11): matching-hypotenuse column C(h_C)
+
+The formula in (2) for the final matching-hypotenuse column is
+\[
+\mathscr C(h_C)=h_Cr_{EF}r_{EG},
+\]
+not \(h_Cr_{EF}r_{FG}\). The committed local audit already used the corrected expression. For example, on a matching-support prime with
+\((v_p(x_E),v_p(x_F),v_p(x_G))=(0,1,1)\), direct summation of the nine area valuations gives
+\(v_p(\mathscr C(h_C))=2\), whereas the misprinted expression gives 3. The correction restores the stated cyclic rule and makes the product of the nine column identities agree with M-143. No row formula, other column formula, or aggregate theorem is changed.
