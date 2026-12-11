@@ -1,3 +1,6 @@
+## Three-block area/hypotenuse ratio crosswalk
+- [Cross-era blockwise audit](../THREE_BLOCK_AREA_HYPOTENUSE_RATIO_CROSSWALK_2026-12-11.md) — derives the three area-block products from M-142 and compares them with M-139's three hypotenuse blocks. The quotient classes multiply to the existing \\[2P\\] character; the balanced-prime normalized-face exponent cancels between face and body blocks. No new M-number or obstruction.
+
 ## Nine-triangle three-block hypotenuse product crosswalk
 - [Cross-era scan result](../NINE_TRIANGLE_THREE_BLOCK_HYPOTENUSE_PRODUCT_CROSSWALK_2026-12-11.md) — completes the block decomposition latent in M-116/M-117/M-139: face product (F_AF_BF_C=QZ), body product (D^2T), matching product (Z^2), with pairwise coprimality (gcd(Q,Z)=1). Exact hand proof; no new M-number or obstruction; targeted literature search found no exact statement.
 
