@@ -1,7 +1,7 @@
 # The inert-prime obstruction in the exceptional fifth-half Kummer channel
 
 **Date:** 2026-12-10  
-**Claim:** M-96  
+**Claim:** M-111  
 **Status:** exact global necessary condition for every hypothetical primitive perfect cuboid with integral body diagonal. The underlying congruence is the elementary primitive-Pythagorean-triple restriction; the repository-level synthesis identifies its forced inert-prime component inside the fifth genus-five elliptic-half channel. This is not a nonexistence theorem.
 
 ## 1. Statement
