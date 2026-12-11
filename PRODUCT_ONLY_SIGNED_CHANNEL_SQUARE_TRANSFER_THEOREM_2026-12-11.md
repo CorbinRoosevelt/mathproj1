@@ -156,6 +156,12 @@ Put \(\beta=v_p(\kappa)\) and \(c=v_p(z)\). The equal-gap local table has three 
   \]
   and the same identity holds.
 
+Thus, in every case and for every prime \(p\mid d_{++}\),
+\[
+\boxed{v_p(z)=v_p(h_{1,z})+2v_p(r).}
+\tag{2}
+\]
+
 In addition, the same local cases give the exact minimum-exponent identity
 \[
 \boxed{v_p(\gcd(z,d_{++}))
