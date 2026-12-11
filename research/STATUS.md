@@ -1,3 +1,12 @@
+## M-140 — complete higher gcd-energy spectrum of the nine primitive hypotenuses
+
+For the nine indexed primitive face/body/matching hypotenuses, let \(\mathfrak G_k\) be the product of the gcds over all \(k\)-subsets of positions, \(R=\gcd(h_A,h_B,h_C)\), and \(\Delta=\gcd(Q,T)\). The exact spectrum is
+\[
+(\mathfrak G_1,\ldots,\mathfrak G_9)
+=\bigl((DZ)^3,(DZ)^3R^4\Delta,DZ R^8\Delta^2,R^5\Delta,R,1,1,1,1\bigr).
+\]
+In particular \(\mathfrak G_3/(DZ)=(R^4\Delta)^2\), every six hypotenuses have gcd 1, and the four-/five-fold gcd energies isolate the two coprime content channels. Exact hand proof by primewise composition of M-121/M-139 and M-123/M-124. Targeted primary-source review of Peschmann, Korec, Colman, Roberts/Plick, and AMRAL did not locate this all-level spectrum; candidate-new synthesis only, not an absolute priority certificate. It does not prove E1 or cuboid nonexistence. Full proof: [M-140](../NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md).
+
 ## M-139 — nine-triangle valuation trichotomy and cube-LCM law
 
 For every hypothetical primitive perfect cuboid, the nine primitive face/body/matching hypotenuses have a complete primewise support classification. A prime dividing (D) occupies exactly 3 or 4 entries, with the diagonal-atom valuation rule of M-121. A prime dividing (Z=x_Ex_Fx_G) occupies exactly 3 or 5 entries: because (gcd(x_E,x_F,x_G)=1), it divides exactly one or two x-coordinates, and the face/matching valuation vector is forced. In every case the sum of the nine valuations is three times their maximum. Consequently
