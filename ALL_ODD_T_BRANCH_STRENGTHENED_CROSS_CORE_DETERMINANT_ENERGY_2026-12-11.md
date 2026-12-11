@@ -73,7 +73,7 @@ Under (2)–(4), exactly one of the following holds:
 \det C_{FB}\det C_{MF}\ge
 \begin{cases}
 21504\,\Delta_A R^2,&\lambda_A=1,\\[2mm]
-30208\,\Delta_A R^2,&\lambda_A>1.
+88320\,\Delta_A R^2,&\lambda_A>1.
 \end{cases}}
 \tag{5}
 \]
@@ -85,7 +85,7 @@ In particular, whenever both cross-network matrices are nonsingular in this bran
 \]
 The constant \(21504\) improves the \(18432\) supplied by direct substitution of \(J=1\) into M-130.
 
-The constant (21504) is sharp for the four-coordinate pairwise-coprime progression minimization in Case A: the indices (1,3,4,7) attain it. The (30208) bound in Case B is a valid product of the M-127 determinant gaps; it is not asserted to be optimal under the stronger prime-factor restrictions on actual residual coordinates. No claim is made that any abstract extremal coordinate pattern is realized by a perfect cuboid.
+The constant (21504) is sharp for the four-coordinate pairwise-coprime progression minimization in Case A: the indices (1,3,4,7) attain it. The (88320) bound in the no-unit face/body case uses the stronger fact that every prime divisor of every residual coordinate is (1\\bmod4), so the smallest eligible pair and triple are (5,13) and (5,13,17), not (5,9) and (5,9,13). No claim is made that any abstract extremal coordinate pattern is realized by a perfect cuboid.
 
 ## 3. Proof
 
