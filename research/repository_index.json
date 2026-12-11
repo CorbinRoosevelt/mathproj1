@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "40732b792eb40306a88d2b8fbd9d0ed5f3477dc7",
+  "snapshot_commit": "cc2c3d9c31755b02e1c0d80f4f594a0ced9a0480",
   "count": 476,
   "entries": [
     {
@@ -395,8 +395,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "efd328e2967a92328fe5f9c97de0228265f19025",
-      "size_bytes": 55422,
+      "blob_sha": "1c8726bbeb24238017e6a272346d2868e5b79ec1",
+      "size_bytes": 55322,
       "category": "knowledge_base"
     },
     {
@@ -2022,20 +2022,20 @@
     {
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "c9eeb07967bafec7f22362493fe05365d6b8e064",
-      "size_bytes": 25769
+      "blob_sha": "d746928d5e80245fc99b7b053629df2cbf8b8994",
+      "size_bytes": 27251
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "664dcdc302a66b5d34ebc670baad9fcafed20ca1",
-      "size_bytes": 21841
+      "blob_sha": "20e47cd536db09648e622c209e1633477a9a902a",
+      "size_bytes": 24549
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "10d00eea6c961594d6884d3dc906f7b5035c4dbf",
-      "size_bytes": 15435
+      "blob_sha": "112152feff436c78921c1f2fcbb235a4218c1c49",
+      "size_bytes": 26439
     },
     {
       "path": "research/CLAIM_LEDGER.md",
@@ -2063,20 +2063,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f695905090a7e64c6a9d039c06db3b74c965a851",
-      "size_bytes": 71790,
+      "blob_sha": "27b07de7ee57b691d09a0d2d0ad350a6084b4af8",
+      "size_bytes": 72422,
       "category": "knowledge_base"
     },
     {
       "path": "research/sources.json",
-      "blob_sha": "f127ecc7118c8b0fb8c937d26f1e2b36cc695d71",
-      "size_bytes": 158877,
+      "blob_sha": "2cdcba66b57c70a4b0c1e064f0fba964384718a5",
+      "size_bytes": 161785,
       "category": "structured_data"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "1369a627f602d3a06582d677cb7cc189b3225e40",
-      "size_bytes": 110810,
+      "blob_sha": "6e6d7dcc6289baa9927cb1678ee0bc50a46e1e90",
+      "size_bytes": 111777,
       "category": "knowledge_base"
     },
     {
