@@ -93,6 +93,27 @@ with the indicated atom coprimalities. The Euler-brick example above realizes it
 
 For such a prime, \(p\nmid D\) and \(p\nmid G\) are locally compatible: the two norms defining the space diagonal and the remaining face diagonal have a \(p\)-adic unit summand. Therefore no contradiction follows merely by reducing the Pythagorean equations modulo \(p\).
 
+There is also an exact correction to the 81-term cross-gcd valuation in this balanced profile. Write \(c=v_p(v)>0\) and \(\alpha=v_p(x_E)>0\), and assume the other physical atoms, \(D\), and \(G\) are \(p\)-units. Then the nine area valuations and nine hypotenuse valuations are
+\[
+\mathbf a_p=(0,c,c,c,c,c+\alpha,0,0,2c),
+\qquad
+\mathbf h_p=(0,0,\alpha,0,0,0,\alpha,\alpha,0).
+\]
+Consequently
+\[
+\boxed{
+v_p\!\left(\prod_{i,j}\gcd(\mathcal A_i,\mathcal H_j)\right)
+=12\min(c,\alpha)+3\alpha+3\min(2c,\alpha).
+}
+\]
+Indeed, only three hypotenuse columns are nonzero, each of valuation \(\alpha\), and the sum of the nine capped area valuations in one such column is
+\(4\min(c,\alpha)+\alpha+\min(2c,\alpha)\).
+M-143's displayed right-hand side has valuation only \(3\alpha\) at this prime (\(p\nmid D\Omega\Delta R\), while \(v_p(Z)=\alpha\)). Thus the balanced profile would contribute the additional factor
+\[
+p^{\,12\min(c,\alpha)+3\min(2c,\alpha)}
+\]
+to the 81-term product. For the explicit brick above, \(c=\alpha=1\), so the actual local exponent is \(18\), whereas the M-143 right-hand side has exponent \(3\). This comparison is an audit of the local formula; because the example is not a perfect cuboid, it does not refute M-143 within its stated scope.
+
 ## 4. What the literature says—and does not say
 
 The targeted search found no published perfect-cuboid theorem asserting
