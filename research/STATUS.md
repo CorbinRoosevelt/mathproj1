@@ -604,3 +604,6 @@ After the crosslink updates, the canonical main tree contains 447 tracked blob f
 
 
 **M-101: the legacy Gaussian parameter is exactly the modular \(X(8)\) parameter.** The cuboid equation gives \(s=(B+iC)/(D-A)=(A+D)/(B-iC)=\xi\). Therefore the modular twists are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). This directly connects the \(X(8)\) twist classes to the physical opposite-edge atoms. It is a squareclass/input identification only, not an equivalence of covering curves or Selmer groups. See \`LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md\`.
+
+
+**M-102: exceptional-prime support in modular \(X(8)\) coordinates.** For a 5-divisor shared by a fifth-factor weighted sum, the unique 5-atom is \(e,q_B,\) or \(v\), selecting modular twist \(d_1,d_2,\) or \(d_3\); the quarter-character \(W\)-triple then has exactly two coordinates with odd 5-valuation. At 3, the only possible common weighted-sum/twist channels are \(d_1/e\) and \(d_3/v\), while \(d_2/u\) is excluded. These are support statements only. See \`LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md\`.
