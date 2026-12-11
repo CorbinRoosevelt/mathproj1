@@ -1,3 +1,12 @@
+## M-150 — product-only content / area / hypotenuse triple-incidence energy
+
+For every divisor n|h1 in the ordered M-146 product-only branch, M-150 proves the exact 81-term identity
+\[
+\prod_{U\in\mathcal A_9,K\in\mathcal H_9}\gcd(n,U,K)
+=\gcd(n_x,x_E)^{18}\gcd(n_y,x_F)^{18}n_z^9\gcd(n_z,\Omega_A)^9\gcd(n_z,\Delta_A)^{11}.
+\]
+Its squareclass is [h1,z gcd(h1,z,Omega_A) gcd(h1,z,Delta_A)]; in contrast to M-149's area-only squareclass, both diagonal overlap channels survive. The 9/11 exponents distinguish A-leading and D-leading diagonal support. Hand proof; local-profile regression passed 891,760 ordinary-edge and 176,960 diagonal cases through bound 80. Candidate-new relative to inspected sources only. This is a necessary identity, not an E1 proof or cuboid exclusion. Full proof: [M-150](../PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md).
+
 ## M-149 — product-only content energy across the nine primitive areas
 
 For every divisor n|h1 in the ordered M-146 product-only branch, M-149 proves the exact nine-area incidence-energy formula E_A(n)=n_x^6 n_y^6 n_z^3 gcd(n_x,g_v)^3 gcd(n_y,g_u)^3 gcd(n_z,Omega_A)^3 gcd(n_z,Delta_A)^2. The ordinary-edge factors h1,x and h1,y contribute the common-area correction; h1,z lies on q_A and distinguishes A-leading from D-leading diagonal support by exponents 3 and 2. Its squareclass is [h_{1,z} gcd(h1,Gamma) gcd(h_{1,z},Omega_A)]. Under E1, M-148 resolves h1 into the two coprime Brahmagupta roots and the root-invisible part, and M-149 applies the energy formula separately to each. Complete hand proof; companion exact local-profile regression passed 537,520 cases through bound 80. Candidate-new relative to inspected sources only. This is a branch-scoped necessary invariant, not an E1 proof or cuboid exclusion. The universal E1 obstruction remains the sole primary priority. Full proof: [M-149](../PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md).
