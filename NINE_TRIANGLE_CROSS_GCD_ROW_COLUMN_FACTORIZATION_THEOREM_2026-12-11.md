@@ -183,6 +183,8 @@ The column profile obtained from the same vector (4) is:
 
 These are exactly the valuations on the right sides of (2). This proves all diagonal-support cases.
 
+**Proof-audit note (M-153, 2026-12-11):** the assertion that all six physical atoms are p-units for p|Z is not established by M-49 for primes outside g. The balanced ordinary-edge profile p|v, p|x_E is explicitly realized by an Euler brick and is retained in M-149/M-150. The row/column formulas below therefore require the same missing perfect-space-diagonal exclusion or a separate balanced-profile case. Treat M-144's Z-support subsection and the global row/column theorem as proof-audit pending; this is not a counterexample within the perfect-cuboid scope. See M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md.
+
 ### 3.3 Matching-square-root support \(p\mid Z\)
 
 Suppose \(p\mid Z\). Since \(\gcd(D,Z)=1\) and \(Q\mid D\), all six physical atoms are \(p\)-units. Put
