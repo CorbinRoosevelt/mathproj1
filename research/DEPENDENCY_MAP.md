@@ -602,3 +602,13 @@ For 5 dividing a weighted sum, M-92/M-75 restrict the unique atom to \(e,q_B,v\)
 Coordinate-redundant family: M-20/M-94/M-99/M-100 (same \(K_3\) pairwise-product operator), M-97/M-101 (legacy and modular twist charts), and M-91 (fifth Kummer block is affine-dependent and adds no rank).
 
 Complementary arithmetic families: physical atom support (M-22/M-75), sparse sum-edge Kummer support (M-28/M-46), E1/Gaussian and Euclid-factor conditions (M-42–M-87), and weighted-sum prime support (M-90/M-92). Their conditional intersections are M-102/M-103. The unresolved edge is valuation/sign-level compatibility and global simultaneous realization.
+
+
+## M-105 exact identification of E1 and physical K4 atoms
+
+\[
+q_A=\gcd(A,G)=\gcd(A,D),\quad
+q_B=\gcd(B,F)=\gcd(B,D),\quad
+q_C=\gcd(C,E)=\gcd(C,D).
+\]
+This is an exact gcd lemma applied to the three face/body Pythagorean identities. It validates the atom-level composition M-97 \(\to\) M-101 \(\to\) M-102/M-103.
