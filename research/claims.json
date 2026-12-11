@@ -1631,7 +1631,7 @@
     },
     {
       "id": "M-97",
-      "statement": "For the legacy Gaussian cuboid parameter s=(B+iC)/(D-A), the full rational twist triple satisfies (c1,c2,c3)=(2^epsilon Z,Y,X), where X=[u q_B], Y=[v q_C], Z=[e q_A] are the three physical opposite-edge squareclasses and epsilon=1 iff v2(B)<v2(C). Thus the old Q(i)-twist coordinates are exactly the modern physical K4 matching coordinates up to a single 2-adic unit correction in c1.",
+      "statement": "For the legacy Gaussian cuboid parameter s=(B+iC)/(D-A), the full rational twist triple satisfies (c1,c2,c3)=(2^epsilon Z,Y,X), where X=[u q_B], Y=[v q_C], Z=[e q_A] are the three physical opposite-edge squareclasses and epsilon=1 iff v2(B)<v2(C). Thus the old Q(i)-twist coordinates are exactly the modern physical K4 matching coordinates up to the factor 2^epsilon in c1, selected by the 2-adic ordering of the even edges. This is a global squareclass factor; its valuation-parity effect is confined to p=2, but it can affect odd-p local unit squareclasses.",
       "status": "hand_proof_in_scope",
       "scope": "Hypothetical primitive perfect cuboid with all face and space diagonals integral; c2,c3 use E,F in their norm-square identities. Exact coordinate dictionary, not an obstruction.",
       "evidence": "Hand proof of c1 via M-95; exact norm identities for z2=E^2+AD-iBC and z3=F^2+AD+iBC; prime-by-prime gcd valuations [g2]_odd=[v q_C], [g3]_odd=[u q_B]; 2-adic orientation shows both Gaussian primitive factors are squares up to sign. SymPy polynomial audit passed.",
