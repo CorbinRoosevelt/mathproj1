@@ -126,8 +126,8 @@ Then \(z_2/g_2\) and \(z_3/g_3\) are primitive Gaussian integers of square norm,
 
 A prime dividing \(g_2\) must divide \(BC\), so by the physical atom incidence it lies in one of \(v,e,q_B,u,q_C\).
 
-- If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Writing \(r=v_p(v)\), \(v_p(E^2+AD)=r=v_p(BC)\), so \(v_p(g_2)=r\).
-- If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. If \(r=v_p(q_C)\), then \(v_p(E^2)\ge2r\), \(v_p(AD)=r\), and \(v_p(BC)=r\), so \(v_p(g_2)=r\).
+- If \(p\mid v\), then \(p\mid A,B\), while \(C,D\) are units. Put \(r=\min(v_p(A),v_p(B))=v_p(v)\). If \(v_p(A)=r\), then \(v_p(AD)=r\) and \(v_p(E^2)\ge2r\), so \(v_p(E^2+AD)=r\). If \(v_p(A)>r), then \(v_p(B)=r\), so \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
+- If \(p\mid q_C\), then \(p\mid C,D,E\), while \(A,B\) are units. Put \(r=\min(v_p(C),v_p(E))=v_p(q_C)\). If \(v_p(C)>r), then \(v_p(E)=r\) and \(D^2=E^2+C^2\) gives \(v_p(D)=r\); hence \(v_p(E^2+AD)=r\). If \(v_p(C)=r\), then \(v_p(BC)=r\), while both terms of \(E^2+AD\) are divisible by \(p^r\). In either case \(v_p(g_2)=r\).
 - If \(p\mid q_B\), then \(E^2+AD\equiv A^2\not\equiv0\pmod p\); if \(p\mid u\), the same expression is congruent to \(B^2\). Neither contributes.
 - If \(p\mid e\), put \(h=v_p(e)=\min(v_p(B),v_p(C))\). Primitivity of \((B/e,C/e,G/e)\) gives unequal endpoint valuations and \(v_p(G)=h\). Since \(p\nmid q_A\), exactly one of \(D-A,D+A\) has valuation \(2h\), the other zero. The identity
   \[
