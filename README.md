@@ -63,3 +63,5 @@ See [BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md](BRANCH_CONSOLIDATION_AUDIT_2026-1
 - [M-103: E1 signatures in modular exceptional-prime channels](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md) — narrows the possible E1 5-adic support patterns when a fifth-factor weighted sum is divisible by 5.
 
 - [M-104: independence audit and next arithmetic target](INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md) — distinguishes repeated coordinate operators from complementary arithmetic constraints.
+
+- [M-105: E1 cross-gcds are physical K4 atoms](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md) — exact gcd equalities linking the Gaussian/E1 and physical K4 descriptions.
