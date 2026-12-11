@@ -1,3 +1,17 @@
+## M-139 — nine-triangle valuation trichotomy and cube-LCM law
+
+**Statement.** For the nine primitive face/body/matching hypotenuses (mathcal H_9) of a hypothetical primitive perfect cuboid, every prime divisor has occupancy exactly 3, 4, or 5. A prime (pmid D) occupies 3 or 4 entries according to the diagonal-atom valuation comparison. A prime (pmid Z=x_Ex_Fx_G) occupies 3 entries if it divides exactly one x-coordinate and 5 entries if it divides exactly two. In every case,
+[
+sum_{Kinmathcal H_9}v_p(K)=3max_{Kinmathcal H_9}v_p(K).
+]
+Equivalently, (operatorname{lcm}(mathcal H_9)=DZ) and (prod_{Kinmathcal H_9}K=operatorname{lcm}(mathcal H_9)^3=(DZ)^3).
+
+**Evidence/status.** Exact hand proof. The D-side is M-121's diagonal-prime law. The new Z-side uses M-124's (gcd(x_E,x_F,x_G)=1): if the p-valuations are ((alpha,eta,gamma)), at least one is zero; the face valuations are ((gamma,eta,alpha)), and the matching valuations are ((alpha+eta,alpha+gamma,eta+gamma)). The one-coordinate and two-coordinate cases give occupancy 3 and 5, respectively, with total valuation three times the maximum. Combining the two coprime regimes proves the cube-LCM identity.
+
+**Literature assessment.** Targeted primary-source checks of Plick (2017), Roberts (2010), Korec (1992), Colman (1994), and the AMRAL 2026 common-hypotenuse papers did not locate the nine-entry normalized valuation trichotomy or cube-LCM law. Candidate-new synthesis relative to the inspected corpus; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.
+
+**Limit.** Structural necessary condition only. It does not eliminate a cuboid stratum, prove E1, or prove nonexistence. No computation or Lean formalization is claimed. Full proof: [M-139](../NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md).
+
 ## M-138 — universal two-adic synchronization of the diagonal gcd atoms
 
 **Statement.** For every hypothetical primitive perfect cuboid, with A odd and B,C even and b=v_2(B), c=v_2(C), there is a single \(\sigma\in\{1,5\}\) such that
