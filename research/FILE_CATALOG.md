@@ -734,3 +734,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Broad research-tool literature atlas
 - `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md` — repository-wide prior-art map for the developed method families: master tuples/gcd atoms, Gaussian triple groups and six-triangle gluing, F2 incidence decoders, Kummer/torsion, genus-three/genus-five/K3/X(8), polynomial factorization, product-only parametrizations, fixed-fiber arithmetic geometry, computational search and Lean formalization. Distinguishes known tools from candidate cuboid-specific coordinate crosswalks.
+
+## Research-tool literature sweep supplement
+- `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md` — implementation-level comparison of repository tools with Gaussian-triple group theory, Pythagorean n-tuple parametrization, two-cover genus-five descent, Mordell–Weil sieve algorithms, geometric quadratic Chabauty coefficient bounds, and certificate-oriented Lean formalization.
