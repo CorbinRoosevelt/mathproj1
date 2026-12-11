@@ -144,3 +144,8 @@ M-86 resolves the local factor choice left open by M-85: each p-divisible matchi
 ## M-87: q_A common twist
 
 For q_A primes, the Gaussian orientation pair (epsilon_EB,epsilon_FC) and the two unit half-angle residues (t_2,t_3) have the same product rho_1. The unique common twist tau_p therefore lifts the product sign to both residues. This determines which Euclid factors in matching triangles 2 and 3 contain p, via M-86, but does not yet give a cross-prime law for tau_p. See QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md.
+
+
+## M-92 scalar product-parity corollary
+
+Summing the three positive weighted-star leg valuations gives an odd integer at every odd p|N: 3r for singleton support, or 3r-s when the leader valuation is r and the other endpoint valuation is s. Therefore the product of all six normalized matching-triangle legs has odd p-adic valuation at every p|N, and its gcd with N_odd is exactly N_odd. This is a scalar consequence of the weighted profile, not a stronger local classification. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and odd_six_leg_product_parity_audit.py.
