@@ -170,3 +170,8 @@ The q_A signature (v_5(h_A),v_5(h_B),v_5(h_C))=(2,1,1) does not determine rho_1.
 ## M-41 Gaussian signed-channel crosslink (2026-12-10)
 
 The q_A torsion sign rho_1 is now identified with Peschmann's Gaussian gcd bundle: rho_1=+1 iff p divides G_-=gcd(am-bn,an-bm)=d_{++}d_{--}, and rho_1=-1 iff p divides G_+=gcd(am+bn,an+bm)=d_{+-}d_{-+}. Peschmann 2604.28072 Theorem 2.1 already gives the disjoint product g_+g_-=g; M-41 resolves the four signed subchannels and links them to M-38. Since G_±²|f1, q_A primes have f1 valuation at least two and cannot be generic exponent-one blockers. See GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md.
+
+
+## Weighted-sum refinement in modular twist coordinates (M-103)
+
+If 5 divides a fifth-factor weighted sum, M-92 forces the unique 5-atom into \(\{e,q_B,v\}\). M-101 labels these \(d_1,d_2,d_3\), respectively. The E1 support patterns therefore reduce from the unconditional four patterns \(000,010,001,111\) to \(000,010,111\): \(q_B/d_2\) gives \(010\), while \(e/d_1\) and \(v/d_3\) give equal support. At 3, all three \(h_i=gq_i\) have equal valuation because the q-atoms are 3-units. See [M-103](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
