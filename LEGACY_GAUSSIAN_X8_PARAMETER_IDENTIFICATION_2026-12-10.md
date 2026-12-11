@@ -111,3 +111,8 @@ The modular twist classes \(d_i\) are therefore not merely analogous to the lega
 - [Modular X(8) / Gaussian character literature crosswalk](LITERATURE_CROSSLINK_BEAUVILLE_X8_GAUSSIAN_CHARACTERS_2026-12-10.md).
 - [Opposite-edge quotient](OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md).
 - [research/claims.json](research/claims.json), claim M-101.
+
+
+## 7. Exceptional-prime support (M-102)
+
+M-102 translates the B-star and the 3/5 weighted-sum support into the modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(d_3\sim\{v,q_C\}\). For 5, the unique B-star atom selects one modular twist and hence exactly two quarter-character products; at 3, only the \(d_1/e\) and \(d_3/v\) channels can overlap. See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
