@@ -186,3 +186,8 @@ Since the legacy parameter is exactly the modular parameter, \(d_1=2c_1,d_2=c_3,
 ([W_A],[W_B],[W_C])=(d_2d_3,d_1d_3,2d_1d_2).
 \]
 Thus the fixed factor 2 is in the third modular-coordinate product. See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
+
+
+## Exceptional-prime support in the modular chart (M-102)
+
+The B-star \(\{e,q_B,v\}\) selects one of \(d_1,d_2,d_3\) at 5, and the corresponding \(W\)-classes are the two pairwise products containing that twist. At 3, only \(d_1/e\) and \(d_3/v\) can overlap the weighted-sum support. See [M-102](LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md).
