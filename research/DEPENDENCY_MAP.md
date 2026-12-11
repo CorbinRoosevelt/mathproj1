@@ -6,7 +6,7 @@ mu_2mu_3\leftrightarrow K_A=uvq_Bq_C,\quad
 mu_1mu_3\leftrightarrow K_B=veq_Aq_C,\quad
 mu_1mu_2\leftrightarrow K_C=ueq_Aq_B.
 ]
-Yachi's source-inspected Lean results prove each pairwise product is nontrivial; M-76's product identity makes the three K_i the three nonzero classes of their rank-two plane. M-100's fixed quarter-character dictionary transfers this to (W_A,W_B,W_C): W_A has class K_A, and exactly one of W_B,W_C has an extra factor 2, determined by the strict ordering of v_2(B),v_2(C). Since [2] is outside the normalizer plane (the odd parts of K_B,K_C are nontrivial), the three [W_i] are nontrivial and pairwise distinct; their product is [2]. The external CongruentCharacters theorem makes each W_i congruent. Full proof and literature boundary: THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md. This is a cross-theorem necessary condition, not a cuboid obstruction.
+Yachi's source-inspected Lean results prove each pairwise product is nontrivial; M-76's product identity makes the three K_i the three nonzero classes of their rank-two plane. M-100's fixed quarter-character dictionary transfers this to (W_A,W_B,W_C): W_A has class K_A, and exactly one of W_B,W_C has an extra factor 2, determined by the strict ordering of v_2(B),v_2(C). Since [2] is outside the normalizer plane (the odd parts of K_B,K_C are nontrivial), the three [W_i] are nontrivial and pairwise distinct; their product is [2]. The external CongruentCharacters theorem makes each W_i congruent. Full proof and literature boundary: THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md. This is a cross-theorem necessary condition already implicit in the external Lean source, not a new obstruction.
 
 ## M-167: nine-area / physical-support complement
 
