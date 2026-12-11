@@ -113,3 +113,19 @@ The next meaningful question is whether the physical shared-side equations force
 - M-94: exact shared \(K_3\) incidence operator, with explicit non-identification of arithmetic inputs.
 
 No new M-number is assigned.
+
+
+## Follow-up: global arithmetic gluing is now partially resolved
+
+The open arithmetic bridge posed in §3/§5 has a concrete answer. Define
+\[
+N_1=ED,\ M_1=EG+AC,\quad N_2=FD,\ M_2=FG+AB,
+\]
+\(g_j=\gcd(N_j,M_j)\), \(X_j=(N_j-M_j)/g_j\), and \(Y_j=(N_j+M_j)/g_j\). Then the M-87 identities imply, for every prime in their stated scope,
+\[
+\tau_p=+1\iff p\mid\gcd(X_1,X_2),\qquad
+\tau_p=-1\iff p\mid\gcd(Y_1,Y_2),
+\]
+and these two global gcds are coprime away from 2. Thus the local signs are not arbitrary: the shared-side ratios partition the relevant q_A primes into two fixed global supports.
+
+This does **not** make \(\tau_p\) a single quadratic character and does not identify it with M-91's genus-five common twist. The exact proof and scope are recorded in M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md. The remaining question is whether the cuboid equations force either global selector factor to be trivial, or relate these factors to the q_B/q_C composition selectors.
