@@ -1,7 +1,7 @@
 # E1 parameter-product quadratic-residue obstruction
 
 **Date:** 2026-12-10  
-**Status:** exact necessary local criterion, hand proof; bounded audit on all primitive Euclid-pair quadruples with parameters at most 100. The simple universal obstruction via (N) modulo (M) is **false**. A five-prime screen was disproved at parameter bound 300. A larger nine-prime screen survives the exact bounded tests through parameter bound 500, but remains unproved. No perfect-cuboid nonexistence result is claimed.
+**Status:** exact necessary local criterion and no-finite-modulus obstruction, both hand-proved; Python and optimized C++ exact audits. The simple universal obstruction via N modulo M is **false**. A five-prime screen was disproved at parameter bound 300. A larger nine-prime screen survives the exact bounded tests through parameter bound 500, but remains unproved. No perfect-cuboid nonexistence result is claimed.
 
 ## 1. The parameter-product form
 
