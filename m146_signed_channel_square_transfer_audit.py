@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Exact local-exponent regression for M-146.
 
-Checks the primewise identity
-    v_p(z) = v_p(h_{1,z}) + 2*v_p(r)
-for the cases in the corrected product-only/master-tuple crosswalk.
+Checks the square-transfer, exact gcd-decomposition, and signed-channel
+gcd-energy identities in the corrected product-only/master-tuple cases.
 This is a regression check of the case table, not a proof or cuboid search.
 """
 
