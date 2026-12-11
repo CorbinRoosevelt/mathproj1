@@ -500,3 +500,19 @@ The physical atom K4 in M-84 and the genus-five second K4 in M-88 therefore carr
 \end{array}
 \]
 The same triangle-incidence matrix \(H\) occurs in both diagrams. The first compression is M-20/M-22; the second is M-91/M-93. The exact alignment of matching-class labels is M-94. The diagrams are parallel but their inputs are not identified: the open dotted bridge is a valuation-sensitive arithmetic map \(Ox\leftrightarrow\Pi s\), requiring the six sum/difference cancellation identities and the singleton-B case. M-94 adds no edge to the implication chain leading to E1 or nonexistence.
+
+
+## M-95 legacy-to-modern arithmetic bridge
+
+\[
+s=\frac{B+iC}{D-A}
+\quad\longrightarrow\quad
+c_1=[s]=
+\begin{cases}
+[2eq_A],&v_2(B)<v_2(C),\\
+[eq_A],&v_2(C)<v_2(B),
+\end{cases}
+\quad\longrightarrow\quad
+Z=[eq_A].
+\]
+Here \(e=BC\) and \(q_A=AD\) denote the corresponding physical gcd atoms (more precisely \(e=\gcd(B,C)\), \(q_A=\gcd(A,G)=\gcd(A,D)\)). The 2-factor is the Gaussian unit correction \([i]=[2]\), selected by the parity orientation of the primitive triangle \((B/e,C/e,G/e)\). This connects the older \(Q(i)\)-twist coordinate to the physical K4 matching class \(Z\) in M-20. It is a necessary squareclass identity, not a link from the genus-17 Selmer set to the genus-five Kummer system.
