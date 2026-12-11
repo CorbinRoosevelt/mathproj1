@@ -491,3 +491,6 @@ M-94 gives \(T=HO\) and \(\Phi=H\Pi\) through the same \(K_3\) incidence matrix 
 
 
 The product also satisfies \([c_1c_2c_3]=[2^\epsilon XYZ]\). Since the pairwise-product quotient has diagonal kernel, \(XYZ\) is its common-twist normalizer; the legacy twist product recovers it after the known 2-adic correction.
+
+
+The M-94 matrix \(H\) is literally the additive matrix of M-20's pairwise-product map \((X,Y,Z)\mapsto(XY,YZ,XZ)\), with the same diagonal kernel. Thus the common interface is the exact M-20 quotient operator, not merely an analogous \(K_3\) pattern.
