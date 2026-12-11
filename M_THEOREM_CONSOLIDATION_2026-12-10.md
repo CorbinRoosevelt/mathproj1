@@ -220,3 +220,8 @@ M-91 also composes the fifth-factor map with M-28's sparse local edge image: its
 ## M-94: equality rigidity in the four-prime global bound
 
 M-80 implies M-93's omega(N_odd)>=4. If equality holds, D>1 forces at least one singleton support among the four primes on A,B,C; the seven-incidence lower bound permits exactly one. It must be the only prime dividing D, so D is a pure prime power and the corresponding unique diagonal atom q_X is nontrivial. The cuboid equation modulo this prime forces p congruent to 1 mod 4. The other three prime labels have exactly three possible pair-support patterns up to swapping B,C. This is a conditional equality classification, not a five-prime bound or a nonexistence result. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its finite support audit.
+
+
+## M-95: conditional five-prime lower bound
+
+M-80 -> M-93 -> M-94 -> Korec 1992, Theorem 5.1 -> M-95. The edge-prime incidences force omega(N_odd)>=4; equality forces D to be a prime power by M-94; Korec excludes prime-power body diagonals. Hence omega(N_odd)>=5, conditional on the external M-80 edge-prime theorem. Korec's prime-power exclusion is prior art. This is a global necessary condition, not a nonexistence result. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
