@@ -456,6 +456,13 @@ The repository adds the physical six-atom normalization, M-41/M-42 signed torsio
 
 Hast (arXiv:2009.10313v4) constructs genus-five Kummer hyperplane sections from 2-coverings of genus-two curves and proves their Jacobians are isogenous to restrictions of scalars of elliptic Jacobians. Its explicit divisor pullback formulas offer a route to valuation-incidence matrices. Before applying it to the cuboid program, one must construct a suitable genus-two quotient and a rational map to the master fibre; the current Cipollini genus-five curve is not identified with Hast's covering curve. This remains a method lead, not an arrow in the active theorem dependency graph.
 
+
+
+## Global star-divisor corollary of M-83
+
+`GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md` is a downstream multiplicative packaging of the branch-independent weighted-star theorem. M-83 gives the local leader-star support at each odd prime of (N); grouping primes by leader gives (N=N_A N_B N_C N_D) on the odd part and the six endpoint identities \(\gcd(N_{\\mathrm{odd}},L_{XY})=N_XN_Y\). This is a necessary divisor constraint and introduces no new dependency into the E1 or Kummer obstruction chain.
+
+
 ## M-84: geometric S4 action on the K4 atom module
 
 The cuboid surface's four square-coordinate labels (A^2,B^2,C^2,-D^2) have six pair sums indexed by K4 edges. Those six edges are the physical atom labels (u,v,e,q_A,q_B,q_C). Stoll–Testa's geometric S4 action therefore induces a natural edge-permutation module. M-22 transports this action through its six-observation basis using (T_\sigma=MP_\sigma M^{-1}); M-83's star is the weighted decoration of the same K4 incidence geometry. This is a literature/representation crosslink, not an arithmetic symmetry on positive integer cuboids. Full note: S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md.
