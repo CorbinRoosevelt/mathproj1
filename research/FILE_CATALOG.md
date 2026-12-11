@@ -1,3 +1,6 @@
+## E1-root-resolved nine-triangle incidence theorem (M-145)
+- [M-145 E1-root-resolved incidence theorem](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md) — four pairwise-coprime gcds of q_B/q_C with the two E1 roots factor the common overlap measured by two independent area rows; body-hypotenuse columns recover each atom overlap squared, and Smith resonance primes are root-assigned.
+
 ## Nine-triangle row/column cross-gcd factorization (M-144)
 - [NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorization of each of the nine area rows and nine hypotenuse columns in the 9×9 cross-gcd array; row and column products independently recover M-143.
 - [nine_triangle_cross_gcd_row_column_audit.py](../nine_triangle_cross_gcd_row_column_audit.py) — bounded exact regression for all 18 local row/column valuation formulas.
