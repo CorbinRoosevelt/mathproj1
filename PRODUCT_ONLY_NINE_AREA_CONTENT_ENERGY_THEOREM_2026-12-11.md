@@ -255,12 +255,23 @@ Substitution into (1) proves (2). \(\square\)
 
 ## 4. E1-root-resolved form
 
-Assume in addition the E1 square condition. Write
+Assume in addition the E1 square condition. In the master tuple write
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\qquad
+U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2,
+\]
+and put
+\[
+R_E=W_1W_2+V_1V_2,\qquad
+L_E=W_1W_2-V_1V_2,\qquad H=q_Bq_C.
+\]
+Write
 \[
 R_E=H r_+^2,\qquad L_E=H r_-^2,\qquad
-H=q_Bq_C,\qquad \gcd(r_+,r_-)=1,
+\gcd(r_+,r_-)=1.
 \]
-with the standard master-tuple Brahmagupta factors \(R_E,L_E\). Let
+Let
 \[
 h_1^-=\gcd(h_1,r_-),\qquad
 h_1^+=\gcd(h_1,r_+),\qquad
