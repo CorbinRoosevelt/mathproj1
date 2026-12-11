@@ -190,6 +190,28 @@
       ]
     },
     {
+      "id": "G-08",
+      "statement": "For every hypothetical primitive perfect cuboid in the standard master-tuple normalization, if S^2=f1, then gcd(S,abmn)=q_B q_C.",
+      "status": "hand_proof_in_scope",
+      "scope": "hypothetical primitive perfect cuboids in the standard master-tuple normalization",
+      "evidence": "Hand proof from S^2+(V1 V2)^2=(W1 W2)^2 and gcd(W1 W2,V1 V2)=q_B q_C; exact regression audit of the algebraic identities.",
+      "source_files": [
+        "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
+        "e1_parameter_product_gcd_audit.py"
+      ],
+      "depends_on": [
+        "G-02"
+      ],
+      "gaps": [
+        "This is a derived necessary condition, not a contradiction or a proof of E1.",
+        "Literature novelty is provisional and limited to the reviewed primary sources."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-CIP"
+      ]
+    },
+    {
       "id": "H-01",
       "statement": "In the AMRAL seven-state p^2q body-diagonal model, seven of the 22 listed open conjugation-orbits are excluded by rational discriminant obstructions; 15 remain.",
       "status": "hand_proof_in_scope",
@@ -571,148 +593,6 @@
       ],
       "source_ids": [
         "SRC-SOLOVYOV-DIVISOR"
-      ]
-    },
-    {
-      "id": "P-01",
-      "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
-      "status": "hand_proof_in_scope",
-      "scope": "product-only normal form",
-      "evidence": "written prime-adic derivation plus bounded exact audit",
-      "source_files": [
-        "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
-        "product_only_m1_valuation_audit.py"
-      ],
-      "gaps": [
-        "No branch elimination."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "P-02",
-      "statement": "Corrected support split gives gcd(h,s)=h1 and gcd(s,m)=h1, with corrected h1,h0,s0 normalization.",
-      "status": "hand_proof_in_scope",
-      "scope": "product-only normal form",
-      "evidence": "written valuation proof and local regression",
-      "source_files": [
-        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
-        "product_only_support_split_local_regression.py"
-      ],
-      "gaps": [
-        "Does not imply h1=1 or gcd(s,m)=1."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "P-03",
-      "statement": "The earlier inference that all three R-factors are p-adic units at a one-coordinate prime is false.",
-      "status": "hand_proof_in_scope",
-      "scope": "product-only candidate family",
-      "evidence": "explicit witness (355,331,325), p=13",
-      "source_files": [
-        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
-      ],
-      "gaps": [],
-      "source_ids": []
-    },
-    {
-      "id": "S-01",
-      "statement": "Sharipov's first and second polynomial irreducibility conjectures have substantial proofs; the third retains 22 of 76 patterns.",
-      "status": "external_theorem_reported",
-      "scope": "three separate polynomial formulations",
-      "evidence": "Lean formalization and Asiryan preprint",
-      "source_files": [
-        "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
-        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
-      ],
-      "gaps": [
-        "Third polynomial PCP-compatible patterns not eliminated."
-      ],
-      "source_ids": [
-        "SRC-ASI-POLY1",
-        "SRC-ASI-POLY2",
-        "SRC-ASI-POLY3"
-      ]
-    },
-    {
-      "id": "S-02",
-      "statement": "A fixed finite set of prime root tests cannot rule out all rational roots of the third polynomial.",
-      "status": "hand_proof_in_scope",
-      "scope": "fixed finite-prime sieve method",
-      "evidence": "exact algebraic construction",
-      "source_files": [
-        "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md"
-      ],
-      "gaps": [
-        "Does not rule out adaptive/infinite/local-global methods."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "V-01",
-      "statement": "The constructed K3-related double-cover resolution is of general type.",
-      "status": "not_independently_verified",
-      "scope": "specified product-only surface model",
-      "evidence": "divisor calculations plus SymPy regression",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
-        "verify_vojta_k3_double_cover.py"
-      ],
-      "gaps": [
-        "Needs independent algebraic-geometry review."
-      ],
-      "source_ids": [
-        "SRC-ST"
-      ]
-    },
-    {
-      "id": "V-02",
-      "statement": "Assuming Vojta, rational points on that general-type surface are not Zariski dense.",
-      "status": "conditional",
-      "scope": "specified smooth projective resolution",
-      "evidence": "Vojta non-density implication",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
-      ],
-      "depends_on": [
-        "V-01"
-      ],
-      "gaps": [
-        "Exceptional curves/points not classified; no effective height bound."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "V-03",
-      "statement": "Only rational base curves with 0,2,4 odd branch intersections or elliptic base curves with 0 odd intersections can lift to genus <=1.",
-      "status": "hand_proof_in_scope",
-      "scope": "specified double cover and connected lifts",
-      "evidence": "Riemann-Hurwitz",
-      "source_files": [
-        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
-      ],
-      "depends_on": [
-        "V-01"
-      ],
-      "gaps": [
-        "All such curves on base remain to be classified."
-      ],
-      "source_ids": []
-    },
-    {
-      "id": "X-01",
-      "statement": "Sato's future-dated manuscript proves a complete genus<=1 curve classification.",
-      "status": "not_independently_verified",
-      "scope": "original cuboid surface",
-      "evidence": "Hexagon-hosted manuscript, date 2026-12-10",
-      "source_files": [
-        "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md"
-      ],
-      "gaps": [
-        "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
-      ],
-      "source_ids": [
-        "SRC-SATO"
       ]
     },
     {
@@ -2180,28 +2060,6 @@
       }
     },
     {
-      "id": "G-08",
-      "statement": "For every hypothetical primitive perfect cuboid in the standard master-tuple normalization, if S^2=f1, then gcd(S,abmn)=q_B q_C.",
-      "status": "hand_proof_in_scope",
-      "scope": "hypothetical primitive perfect cuboids in the standard master-tuple normalization",
-      "evidence": "Hand proof from S^2+(V1 V2)^2=(W1 W2)^2 and gcd(W1 W2,V1 V2)=q_B q_C; exact regression audit of the algebraic identities.",
-      "source_files": [
-        "E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md",
-        "e1_parameter_product_gcd_audit.py"
-      ],
-      "depends_on": [
-        "G-02"
-      ],
-      "gaps": [
-        "This is a derived necessary condition, not a contradiction or a proof of E1.",
-        "Literature novelty is provisional and limited to the reviewed primary sources."
-      ],
-      "source_ids": [
-        "SRC-PES-E1",
-        "SRC-CIP"
-      ]
-    },
-    {
       "id": "M-116",
       "statement": "For every hypothetical primitive perfect cuboid, the three primitive matching-derived hypotenuses h_A=EF/(uvq_Bq_C), h_B=EG/(veq_Aq_C), h_C=FG/(ueq_Aq_B) factor pairwise through positive integers x_E=E/(vq_C), x_F=F/(uq_B), x_G=G/(eq_A): h_A=x_E x_F, h_B=x_E x_G, h_C=x_F x_G. Consequently h_A h_B h_C=(x_E x_F x_G)^2 is an integer square. Composing with M-83 gives gcd(N,x_E x_F x_G)=1 for N=sf(ABCD/2): every odd p|N is on a normalized leg, not a primitive hypotenuse, and all three cross-factors are odd.",
       "status": "hand_proof_in_scope",
@@ -2696,6 +2554,173 @@
         "SRC-ROBERTS",
         "SRC-PLICK",
         "SRC-AMRAL-R26"
+      ]
+    },
+    {
+      "id": "M-135",
+      "statement": "For every hypothetical primitive perfect cuboid, the matching/face residual coordinates satisfy (εE,εF,εG) ≡ (1,1,5) or (5,5,1) mod 8 when the two even-edge 2-adic valuations differ by 2, and ≡ (1,1,1) or (5,5,5) mod 8 when the gap is at least 3; the (5,5,1) and (5,5,5) strata force the matching/face gcd matrix to be nonsingular.",
+      "status": "hand_proof_in_scope",
+      "scope": "all hypothetical primitive perfect cuboids with integral body diagonal; no E1 or Kummer-branch assumption",
+      "evidence": "Complete hand proof combining M-127 prime-factor restrictions, M-133 pairwise-overlap congruences, and the 2-adic hypotenuse classes of the two primitive matching triangles",
+      "depends_on": [
+        "M-124",
+        "M-126",
+        "M-127",
+        "M-133"
+      ],
+      "source_files": [
+        "COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "The theorem is a strict necessary condition and does not eliminate the singular or remaining nonsingular strata.",
+        "Novelty is provisional after targeted review of Roberts (2010), Plick (2017), and AMRAL R26; no absolute priority search."
+      ],
+      "source_ids": [
+        "SRC-ROBERTS",
+        "SRC-PLICK",
+        "SRC-AMRAL-R26"
+      ]
+    },
+    {
+      "id": "P-01",
+      "statement": "Product-only valuation synthesis forces the stated normalized square conditions.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only normal form",
+      "evidence": "written prime-adic derivation plus bounded exact audit",
+      "source_files": [
+        "PRODUCT_ONLY_M1_SQUARE_VALUATION_SYNTHESIS_2026-12-09.md",
+        "product_only_m1_valuation_audit.py"
+      ],
+      "gaps": [
+        "No branch elimination."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "P-02",
+      "statement": "Corrected support split gives gcd(h,s)=h1 and gcd(s,m)=h1, with corrected h1,h0,s0 normalization.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only normal form",
+      "evidence": "written valuation proof and local regression",
+      "source_files": [
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "product_only_support_split_local_regression.py"
+      ],
+      "gaps": [
+        "Does not imply h1=1 or gcd(s,m)=1."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "P-03",
+      "statement": "The earlier inference that all three R-factors are p-adic units at a one-coordinate prime is false.",
+      "status": "hand_proof_in_scope",
+      "scope": "product-only candidate family",
+      "evidence": "explicit witness (355,331,325), p=13",
+      "source_files": [
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
+      ],
+      "gaps": [],
+      "source_ids": []
+    },
+    {
+      "id": "S-01",
+      "statement": "Sharipov's first and second polynomial irreducibility conjectures have substantial proofs; the third retains 22 of 76 patterns.",
+      "status": "external_theorem_reported",
+      "scope": "three separate polynomial formulations",
+      "evidence": "Lean formalization and Asiryan preprint",
+      "source_files": [
+        "INTERNET_RESEARCH_UPDATE_2026-12-09.md",
+        "LITERATURE_SWEEP_MASTER_TUPLE_E1_BRIDGE_2026-12-09.md"
+      ],
+      "gaps": [
+        "Third polynomial PCP-compatible patterns not eliminated."
+      ],
+      "source_ids": [
+        "SRC-ASI-POLY1",
+        "SRC-ASI-POLY2",
+        "SRC-ASI-POLY3"
+      ]
+    },
+    {
+      "id": "S-02",
+      "statement": "A fixed finite set of prime root tests cannot rule out all rational roots of the third polynomial.",
+      "status": "hand_proof_in_scope",
+      "scope": "fixed finite-prime sieve method",
+      "evidence": "exact algebraic construction",
+      "source_files": [
+        "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md"
+      ],
+      "gaps": [
+        "Does not rule out adaptive/infinite/local-global methods."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "V-01",
+      "statement": "The constructed K3-related double-cover resolution is of general type.",
+      "status": "not_independently_verified",
+      "scope": "specified product-only surface model",
+      "evidence": "divisor calculations plus SymPy regression",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md",
+        "verify_vojta_k3_double_cover.py"
+      ],
+      "gaps": [
+        "Needs independent algebraic-geometry review."
+      ],
+      "source_ids": [
+        "SRC-ST"
+      ]
+    },
+    {
+      "id": "V-02",
+      "statement": "Assuming Vojta, rational points on that general-type surface are not Zariski dense.",
+      "status": "conditional",
+      "scope": "specified smooth projective resolution",
+      "evidence": "Vojta non-density implication",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+      ],
+      "depends_on": [
+        "V-01"
+      ],
+      "gaps": [
+        "Exceptional curves/points not classified; no effective height bound."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "V-03",
+      "statement": "Only rational base curves with 0,2,4 odd branch intersections or elliptic base curves with 0 odd intersections can lift to genus <=1.",
+      "status": "hand_proof_in_scope",
+      "scope": "specified double cover and connected lifts",
+      "evidence": "Riemann-Hurwitz",
+      "source_files": [
+        "ABC_CONDITIONAL_PRODUCT_ONLY_APPLICATION_2026-12-09.md"
+      ],
+      "depends_on": [
+        "V-01"
+      ],
+      "gaps": [
+        "All such curves on base remain to be classified."
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "X-01",
+      "statement": "Sato's future-dated manuscript proves a complete genus<=1 curve classification.",
+      "status": "not_independently_verified",
+      "scope": "original cuboid surface",
+      "evidence": "Hexagon-hosted manuscript, date 2026-12-10",
+      "source_files": [
+        "EXTERNAL_DIRECT_SURFACE_CURVE_CLASSIFICATION_LEAD_2026-12-09.md"
+      ],
+      "gaps": [
+        "Future-dated relative to project snapshot; repository not peer-reviewed; proof audit incomplete."
+      ],
+      "source_ids": [
+        "SRC-SATO"
       ]
     }
   ],
