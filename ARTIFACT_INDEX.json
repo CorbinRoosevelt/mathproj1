@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ad5380e925eff8aaefb0fd0615074d77c676c4c4",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 238,
+  "count": 239,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -789,8 +789,8 @@
     {
       "path": "README.md",
       "kind": "research_note",
-      "blob_sha": "9bbe6260935075fdacbe4edd3dcbe723f0f17d6b",
-      "size_bytes": 10495
+      "blob_sha": "55c6c18796de00836c67e7b7683cfe1b56a7af41",
+      "size_bytes": 10812
     },
     {
       "path": "replay_input_20260908.m",
@@ -808,8 +808,15 @@
       "path": "RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md",
       "kind": "research_note",
       "description": "Expanded research-tool literature atlas and implementation-level crosswalk.",
-      "blob_sha": "640463a6d5f7fa22bf9cecb036dbaf1f1d5893a9",
-      "size_bytes": 25587
+      "blob_sha": "c9eeb07967bafec7f22362493fe05365d6b8e064",
+      "size_bytes": 25769
+    },
+    {
+      "path": "RESEARCH_TOOL_LITERATURE_REUSE_CROSSWALK_2026-12-10.md",
+      "blob_sha": "664dcdc302a66b5d34ebc670baad9fcafed20ca1",
+      "size_bytes": 21841,
+      "kind": "research_note",
+      "description": "Sweeping literature crosswalk of repository research tools and reuse priorities, including Gaussian common-hypotenuse search, Gaussian triple groups, master tuples/E1, F2 atom decoders, Kummer descent, Mordell-Weil sieves, Chabauty, p-adic heights, cuboid surfaces, polynomial methods and finite search."
     },
     {
       "path": "RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md",
