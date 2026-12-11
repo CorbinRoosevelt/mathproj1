@@ -803,3 +803,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Nine-triangle cross-network gcd determinants (M-126)
 - [NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md) — exact determinant factorizations for face/body and matching/face cross-gcd matrices through the common nonnegative cubic \(\Phi(r,s,t)=1-rs-rt-st+2rst\), including singularity criteria and the sharper zero/8/140 determinant gap.
+
+
+- `PAIRWISE_FACE_DIAGONAL_OVERLAP_PRIMES_MOD_8_THEOREM_2026-12-11.md` — M-133: every prime shared by two normalized face diagonals is 1 mod 8; unit epsilon coordinates force the associated normalized face-diagonal quotient to be 1 mod 8. Relevant to the unresolved M-132 singular cross-core case.
