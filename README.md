@@ -115,3 +115,4 @@ The implementation-level literature supplement has been reconciled against the f
 
 - [E1 parameter-product gcd constraint](E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md) — for a hypothetical perfect cuboid, the E1 norm root (S) satisfies (gcd(S,abmn)=q_Bq_C), identifying the exact physical common content with the four Euclid parameters.
 - [M-121: nine-triangle cubic hypotenuse law](NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md) — the product of all nine primitive face/body/matching hypotenuses is exactly (DZ)^3, with a primewise 3-or-4 occupancy and face/body valuation-compensation law for every odd prime dividing D.
+- [M-122: E1/face/body valuation bridge](NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md) — the normalized E1 gcd channels are exactly the body-diagonal gcds of the corresponding primitive face hypotenuses, with the residual exponent carried by the matching body hypotenuse.
