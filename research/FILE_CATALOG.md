@@ -1,3 +1,6 @@
+## Nine-triangle area content and reduced-product law (M-142)
+- [NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md) — exact gcd of all nine primitive face/body/matching triangle areas, with \(\Gamma=\frac12\gcd(u,AC/u^2)\gcd(v,AB/v^2)\gcd(e,BC/e^2)\); after dividing each area by \(\Gamma\), the product is \(2DEFG/\Gamma\) times an explicit integer square. Candidate-new supporting necessary condition; not an E1 proof.
+
 ## E1 square-root allocation of face/body overlap and Smith resonance (M-141)
 - [M-141 E1 square-root allocation theorem](../E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — the q_B/q_C part \(\Delta_B\Delta_C\) of the nine-hypotenuse diagonal overlap is exactly the gcd of \(H=q_Bq_C\) with the product of the two coprime E1 square roots; this rewrites the M-140 2-, 3-, and 4-fold energies through those roots, and every resonance prime's full atom power is assigned to one root.
 
