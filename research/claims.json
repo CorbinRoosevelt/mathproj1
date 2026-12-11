@@ -1702,6 +1702,31 @@
         "No isomorphism or map of covering curves, Jacobians, Selmer groups, or local conditions is constructed.",
         "No E1 or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-100",
+      "statement": "Combining the quarter-character square/twice-square rules for the three derived triangles with M-97's full Gaussian twist dictionary gives the orientation-free identities [W_A]=c2*c3, [W_B]=2*c1*c2, [W_C]=c1*c3. Consequently [W_A W_B W_C]=[2]. After dividing the middle coordinate by 2, the W-triple is exactly the M-20 K3 pairwise-product map on (c1,c2,c3); the legacy total product [c1c2c3] fixes its diagonal common-twist ambiguity.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid with all face and space diagonals integral; composition of M-97 with the quarter-character square/twice-square theorem. Necessary squareclass identity, not an obstruction.",
+      "evidence": "Two-case calculation in beta=v2(B), gamma=v2(C); the branch-dependent 2^epsilon in K_B,K_C cancels the quarter-character branch, yielding the fixed middle factor 2.",
+      "depends_on": [
+        "M-20",
+        "M-94",
+        "M-97",
+        "M-99"
+      ],
+      "source_files": [
+        "LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md",
+        "LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md",
+        "DERIVED_TRIANGLE_GCD_BEAUVILLE_CROSSWALK_2026-12-09.md",
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No E1 obstruction or cuboid nonexistence follows.",
+        "The quarter-character input is external formalized work inspected but not rebuilt here.",
+        "No map of covering curves, Jacobians, or Selmer groups is constructed."
+      ]
     }
   ],
   "consolidation": {
