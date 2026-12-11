@@ -42,7 +42,7 @@ with \(c_i\in\mathbb Q^*/\mathbb Q^{*2}\). Then the exact twist dictionary is
 \end{cases}}
 \tag{1}
 \]
-Thus the old three-coordinate Gaussian twist class is exactly the modern three-coordinate opposite-edge matching class, up to one 2-adic unit correction in \(c_1\). M-95 is the first coordinate of this theorem.
+Thus the old three-coordinate Gaussian twist class is exactly the modern three-coordinate opposite-edge matching class, up to the factor \(2^\epsilon\) in \(c_1\), selected by the 2-adic ordering of the even edges. M-95 is the first coordinate of this theorem.
 
 Equivalently, the derived-triangle gcd characters satisfy
 \[
@@ -198,7 +198,7 @@ The older twist triple and the modern matching triple are now explicitly related
 \[
 (c_1,c_2,c_3)\sim(Z,Y,X).
 \]
-Therefore the older \(Q(i)\)-twist descent is not using three unrelated squareclasses: its base twist coordinates are the three opposite-edge matching coordinates of the physical K4, with a single 2-adic quarter-character correction. This places the legacy genus-17 twist-cover program and the modern atom/derived-triangle program on a common squareclass input layer.
+Therefore the older \(Q(i)\)-twist descent is not using three unrelated squareclasses: its base twist coordinates are the three opposite-edge matching coordinates of the physical K4, with a factor-of-2 twist correction selected by the 2-adic ordering; as a global squareclass, this factor can also affect odd-prime local unit classes. This places the legacy genus-17 twist-cover program and the modern atom/derived-triangle program on a common squareclass input layer.
 
 It does **not** identify their covering curves, Selmer groups, or local conditions. The legacy genus-17 covers and the newer genus-five master-fiber curve remain different geometric objects.
 
