@@ -108,7 +108,7 @@ The nine column energies factor as follows:
 \mathscr C(H_B)&=(D/q_B)^3\Delta_B^2\Omega_A^3\Omega_C^3,\\
 \mathscr C(H_C)&=(D/q_C)^3\Delta_C^2\Omega_A^3\Omega_B^3,\\[2pt]
 \mathscr C(h_A)&=h_Ar_{EG}r_{FG},\\
-\mathscr C(h_B)&=h_Br_{EF}r_{EG},\\
+\mathscr C(h_B)&=h_Br_{EF}r_{FG},\\
 \mathscr C(h_C)&=h_Cr_{EF}r_{FG}.
 \end{aligned}}\tag{2}
 \]
