@@ -435,8 +435,8 @@
     },
     {
       "path": "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md",
-      "blob_sha": "d24af8ecd6f0c440ad8895b3ff97d25f02e35dba",
-      "size_bytes": 12208,
+      "blob_sha": "c9db5b4e801a2d7a21fad618e7a64e0c0ec7e4ad",
+      "size_bytes": 12644,
       "kind": "research_note",
       "description": "Primary-source prior-art comparison of global perfect-cuboid constraints M-75, M-80, M-83, and M-106–M-115."
     },
