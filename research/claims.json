@@ -23,7 +23,7 @@
         "E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md"
       ],
       "gaps": [
-        "Candidate novelty is relative to direct inspection of Peschmann arXiv:2605.00573 Lemma 4.13/Conjecture 4.14 and Cipollini arXiv:2609.14526; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+        "Candidate novelty is relative to direct inspection of Peschmann arXiv:2604.28072 Theorem 2.2/Corollary 2.3, Peschmann arXiv:2605.00573 Lemma 4.13/Conjecture 4.14, and Cipollini arXiv:2609.14526 §1; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
         "This is a necessary condition, not an E1 proof, Smith nonsingularity result, or perfect-cuboid nonexistence theorem."
       ],
       "source_ids": [
