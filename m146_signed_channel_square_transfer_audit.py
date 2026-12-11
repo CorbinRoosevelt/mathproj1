@@ -43,7 +43,12 @@ def main() -> None:
                     check(c, 0, c, e, e, ("equal-beta-eq-c", e, beta, c))
                     checked += 1
 
-    # Outside-m part of d_{++}: s carries the full d_{++} exponent, while z,r,h1z are units.\n    for e in range(1, 31):\n        check(0, 0, 0, e, e, ("outside-m", e))\n        checked += 1\n\n    print(f"PASS: {checked} exact local exponent cases")
+    # Outside-m part of d_{++}: s carries the full d_{++} exponent, while z,r,h1z are units.
+    for e in range(1, 31):
+        check(0, 0, 0, e, e, ("outside-m", e))
+        checked += 1
+
+    print(f"PASS: {checked} exact local exponent cases")
 
 
 if __name__ == "__main__":
