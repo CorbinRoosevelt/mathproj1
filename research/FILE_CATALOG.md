@@ -1,3 +1,5 @@
+- E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md — M-128, common E1/dual-Smith resonance divisor; simultaneous determinant divisibility and localization to D-leading qB/qC atoms with doubled valuation threshold.
+
 - NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md — M-127, Smith normal forms of the two residual cross-network cores; 1 mod 4 residual-coordinate theorem, square divisibility, and sharp 32/944 determinant gap.
 - MATCHING_FACE_HYPOTENUSE_GCD_MATRIX_2026-12-11.md — M-124, exact 3×3 gcd matrix between matching-derived and face primitive hypotenuses; three pairwise-coprime overlap factors and square-product corollaries.
 - NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md — M-123, exact 3×3 gcd matrix between primitive face and body hypotenuses; off-diagonal q-atoms, diagonal residual-overlap gcds, and primewise support/leader decoder.
