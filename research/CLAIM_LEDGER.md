@@ -580,3 +580,11 @@ For each normalized primitive face triangle, the odd prime divisors of the signe
 \]
 This is an exact branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides N or any physical gcd atom and is not a contradiction. See EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md and exceptional_weighted_sum_inert_prime_audit.py.
 
+
+### M-112 — cubic divisibility of the six normalized matching-triangle legs
+
+Let \(N_1\) be the product of odd primes of \(N_{\rm odd}\) supported on a singleton vertex among \(A,B,C,D\), and let \(N_2\) be the product of those supported on a physical two-vertex gcd atom. If \(\mathcal P\) is the product of the six normalized legs in the three matching-derived primitive triangles, then
+\[
+\boxed{N_1^3N_2^5\mid\mathcal P.}
+\]
+For singleton support with valuation \(r\), the six-leg product valuation is exactly \(3r\) (with \(r\) odd). For two-vertex support with endpoint valuations \(r>s>0\), it is exactly \(3r-s\ge5\) (with \(r+s\) odd). Thus \(N_{\rm odd}^3\mid\mathcal P\), and the residual quotient has even valuation at every prime of \(N_{\rm odd}\), with at least two extra powers at every prime of \(N_2\). This strengthens M-107's parity-only conclusion, but supplies no upper bound for \(\mathcal P\) and no nonexistence result. See [M-112](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md) and its bounded audit.
