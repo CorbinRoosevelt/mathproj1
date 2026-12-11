@@ -114,3 +114,12 @@ has matrix
 \end{pmatrix}=H.
 \]
 So M-94's \(K_3\) incidence operator is not merely analogous to the opposite-edge quotient: it is the same linear operator, with the same diagonal kernel \(\langle(1,1,1)\rangle\). M-97 supplies the legacy twist chart on its input space. This is the exact algebraic reason the three strands meet.
+
+
+## 8. Quarter-character coordinates (M-100)
+
+The quarter-character products satisfy
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3).
+\]
+After dividing the middle coordinate by 2, they are exactly the same \(K_3\) pairwise-product map. The branch-dependent \(2^\epsilon\) cancels against the quarter-character square/twice-square choice. See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
