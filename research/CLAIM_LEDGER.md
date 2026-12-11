@@ -1,3 +1,27 @@
+## M-142 — nine-triangle area content and reduced-product theorem
+
+**Statement.** For a hypothetical primitive positive perfect cuboid, let \(\mathcal A_1,\ldots,\mathcal A_9\) be the areas of the three primitive face, three primitive body-diagonal, and three primitive matching-derived triangles. Define
+\[
+\Gamma=\frac12\gcd(u,AC/u^2)\gcd(v,AB/v^2)\gcd(e,BC/e^2),
+\quad P=uveq_Aq_Bq_C,\quad W=\frac{A^3B^3C^3D}{32P^3}.
+\]
+Then
+\[
+\gcd(\mathcal A_1,\ldots,\mathcal A_9)=\Gamma,\quad
+\Gamma^4\mid W,\quad \Gamma\mid2DEFG,
+\]
+and
+\[
+\prod_{j=1}^9\frac{\mathcal A_j}{\Gamma}
+=\frac{2DEFG}{\Gamma}\left(\frac{W}{\Gamma^4}\right)^2.
+\]
+
+**Evidence/status.** Complete hand proof in scope. Odd-prime valuations are classified by the six pairwise-coprime physical gcd atoms; an ordinary-edge atom with endpoint valuations \(r,s\) contributes \(\min(\min(r,s),|r-s|)\), while singleton and diagonal-atom support contribute no common area factor. The 2-adic contribution is handled separately using the primitive face/body triangle parity conditions. The product identity follows by multiplying the nine explicit area formulas and using \(K_AK_BK_C=P^2\). No computation or Lean formalization is claimed.
+
+**Literature assessment.** Candidate-new cross-network theorem relative to the inspected corpus. Directly inspected Dragan (2014), which treats face triangles and a three-triangle common-hypotenuse arrangement, and Plick (2017), which gives a seven-segment divisibility theorem; neither states the nine-primitive-area gcd or reduced-product identity. The repository already contains the three matching normalizers/common area and the nine-hypotenuse network; M-142 is the exact area-side extension. No absolute priority claim is made.
+
+**Limits.** This is a strict necessary condition, not a contradiction, E1 proof, or perfect-cuboid nonexistence result. The universal E1 obstruction remains the sole primary research target. Full proof: [NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md](../NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md).
+
 ## M-141 — E1 square-root allocation of face/body overlap and Smith resonance
 
 **Statement.** Let \(R/H=r_+^2\), \(L/H=r_-^2\), \(H=q_Bq_C\), \(\gcd(r_+,r_-)=1\), and \(\Delta_X=\gcd(q_X,T)\). For every hypothetical primitive perfect cuboid,
