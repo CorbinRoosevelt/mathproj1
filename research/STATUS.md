@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## M-127 — residual-core Smith form and determinant-gap theorem
+
+The M-126 face/body and matching/face residual cores have exact Smith forms \(\operatorname{diag}(1,\delta,\Phi/\delta)\), where \(\delta\) is the gcd of the three residual-coordinate differences. The six residual coordinates are all \(1\bmod4\), because their prime factors divide primitive Pythagorean hypotenuses; hence \(\delta\) is a multiple of 4 and \(\delta^2\mid\Phi\). This sharpens the M-126 determinant gap: each normalized determinant is zero, at least 32 if exactly one residual coordinate is 1, and at least 944 if none is 1. The abstract lower bounds are attained by \((1,5,9)\) and \((5,9,13)\); cuboid realization of those triples is not claimed. This is a hand-proved strict refinement of M-126 and a candidate novel cuboid-specific Smith-form synthesis relative to the inspected literature, not a support elimination, E1 proof, or nonexistence result. Full proof and prior-art boundary: [NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md](../NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md).
+
+
 
 ## M-126 — cross-network gcd-matrix determinant theorem
 
