@@ -460,3 +460,8 @@ M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum
 ## Six-leg product parity
 - ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md — M-92; proves that every odd prime dividing N has odd total valuation in the product of all six matching-triangle normalized legs, hence the exact gcd with N_odd is N_odd.
 - odd_six_leg_product_parity_audit.py — bounded support-stratum regression audit for the odd total valuation identity.
+
+
+## Four-prime equality rigidity
+- FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md — M-94; conditional classification of the equality case omega(N_odd)=4. Forces D to be a pure power of the unique diagonal-spoke prime p congruent to 1 mod 4 and leaves exactly three pair-support patterns up to swapping the even edges.
+- four_prime_equality_rigidity_audit.py — exhaustive support enumeration for the three M-94 equality patterns; no cuboid realization claim.
