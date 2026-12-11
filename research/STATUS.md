@@ -1,5 +1,13 @@
 # Research status — canonical snapshot
 
+## Latest common-core constraint (2026-12-10)
+
+Added M-115: conditional on M-110's external inputs, at least five distinct odd primes divide all four vertex-star products \(Q_A,Q_B,Q_C,Q_D\) simultaneously:
+\[
+N_{\rm odd}\mid\gcd(Q_A,Q_B,Q_C,Q_D),\qquad \omega(N_{\rm odd})\ge5.
+\]
+This composes M-110's conditional five-prime lower bound with M-114's branch-independent four-star divisibility. It is a new global transport of the existing prime bound to four aggregate triangle-leg products, not a stronger lower bound on \(\omega(N_{\rm odd})\) and not a nonexistence result. See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
+
 **Snapshot branch:** `main`  
 **Indexed snapshot commit:** recorded in `research/repository_index.json` (the index excludes itself).
 **Status:** the perfect-cuboid problem remains open. No repository result proves unrestricted nonexistence.
