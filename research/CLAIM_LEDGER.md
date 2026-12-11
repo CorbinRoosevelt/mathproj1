@@ -642,3 +642,12 @@ M-109's equality-case classification is now included in the literature audit: it
 ## Research-tool literature audit (2026-12-10)
 
 The broad method-level prior-art map is in [RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md](../RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md). Key distinctions: Peschmann's master-tuple/E1/Gaussian gcd architecture is prior art; Gaussian prime orientations and free-abelian Pythagorean-triple groups are known for individual triangles; elliptic/Kummer/descent and fixed-fiber sieves are established tools. The candidate cuboid-specific contributions are the exact physical six-atom dictionary, F2 visibility matrices, six-triangle shared-side Gaussian gluing, and physical-atom to torsion/Kummer/E1 coordinate maps. Do not advertise the underlying general methods as new.
+
+
+## G-08 — E1 parameter-product gcd law
+
+For every hypothetical primitive perfect cuboid in the standard master-tuple normalization, if (S^2=f_1), then
+\[
+\boxed{\gcd(S,abmn)=q_Bq_C.}
+\]
+Evidence: hand proof from the complementary Pythagorean identity (S^2+(V_1V_2)^2=(W_1W_2)^2) and the exact cross-gcd (q_Bq_C=gcd(W_1W_2,V_1V_2)). This is a strict necessary condition and an exact prime-allocation refinement of M-44/M-45. It does not prove E1 or exclude any unrestricted class of master tuples by itself. Literature comparison: Peschmann arXiv:2605.00573, Lemma 4.13/Conjecture 4.14, and Cipollini arXiv:2609.14526 were inspected; no exact parameter-product gcd statement was located. Novelty is provisional and scoped to the reviewed sources. Full proof: `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
