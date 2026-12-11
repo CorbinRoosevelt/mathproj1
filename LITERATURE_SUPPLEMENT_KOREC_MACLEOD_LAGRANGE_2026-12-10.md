@@ -118,3 +118,8 @@ Access/review caveats:
 - MacLeod's unsuccessful search for Problem 1.1 is computational evidence only.
 - The 2013 almost-cuboid and Sawyer–Reiter parallelepiped papers concern non-cuboid geometries.
 - Lagrange's (n)-square problem is a generalization/neighboring construction, not a direct perfect-cuboid theorem.
+
+
+## Korec Theorem 5.1: new composition with M-94 (M-95)
+
+Korec 1992, Theorem 5.1, p. 579, proves that a perfect rational cuboid's body diagonal is neither a prime power nor a product of two primes. The prime-power exclusion is the only part used here. M-94 shows that the conditional four-prime equality case for N_odd forces the body diagonal to be a prime power; therefore Korec's theorem eliminates that equality case and upgrades M-93 to the conditional bound omega(N_odd)>=5. This is a cross-source composition; the diagonal theorem itself is prior art. Full proof and dependency caveats: FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
