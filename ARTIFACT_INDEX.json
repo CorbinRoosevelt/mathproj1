@@ -286,8 +286,8 @@
     },
     {
       "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
-      "blob_sha": "14649091aa686710eae45ba958184bcf77b94d59",
-      "size_bytes": 5036,
+      "blob_sha": "8bc13946881e8d3b2b081f0eeefca68980e626c4",
+      "size_bytes": 6199,
       "kind": "research_note",
       "description": "M-110: conditional five-prime lower bound using Korec 1992 Theorem 5.1."
     },
@@ -1463,8 +1463,8 @@
     },
     {
       "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
-      "blob_sha": "4c1e86ec1a6763aee986610bd891349d6e8abb5d",
-      "size_bytes": 7626,
+      "blob_sha": "ab6f8036692dac851bd3a9094197d556f43c002c",
+      "size_bytes": 8126,
       "kind": "research_note",
       "description": "M-114 exact four-star product valuation profile and inverse decoder for every odd prime of N_odd."
     },
