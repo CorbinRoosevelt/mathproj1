@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded regression audit for M-92: odd total valuation of six matching legs."""
+"""Bounded regression audit for M-107: odd total valuation of six matching legs."""
 
 from itertools import combinations
 
@@ -52,4 +52,4 @@ def run(bound=12):
 
 
 if __name__ == "__main__":
-    print(f"M-92 passed: {run()} valuation patterns")
+    print(f"M-107 passed: {run()} valuation patterns")
