@@ -1,8 +1,278 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "625f160ab60b5a2f8b99ceed95312a8d2bb8869a",
-  "count": 241,
+  "snapshot_commit": "f9b2babf5e3786e265288865045bedc6df511ec1",
+  "count": 439,
   "entries": [
+    {
+      "path": "_branch_archive/ccr/.gitignore",
+      "blob_sha": "b0d57a07add10efc9a4aec0c79541d8e13607349",
+      "size_bytes": 64,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/ccr/README.md",
+      "blob_sha": "a88f7c443f485904e9e741721727de29d94a09fe",
+      "size_bytes": 2070,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/.gitignore",
+      "blob_sha": "bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c",
+      "size_bytes": 7,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/ARTIFACT_INDEX.json",
+      "blob_sha": "9fa8d335678e9665c0f34dd507feba341e99f8b5",
+      "size_bytes": 10260,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+      "blob_sha": "36339631e30ecdc08ee030d7b5e7a5b497bdcab6",
+      "size_bytes": 7591,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/DIRECTION_REVIEW_2026-12-09.md",
+      "blob_sha": "f44f4fe810185958342eecf63e10d7c6f149e108",
+      "size_bytes": 8581,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+      "blob_sha": "d1b5bcddc74a9f3e432fa0302aea841829b713b1",
+      "size_bytes": 14987,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
+      "blob_sha": "b107c92bec9756f81b373f716693a56597dd12f4",
+      "size_bytes": 26461,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/METHOD.json",
+      "blob_sha": "0d790c99075abcd628843714b05597365cf7499d",
+      "size_bytes": 639,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+      "blob_sha": "1505ac0ea802d49bef0a8ae904b9815e26344968",
+      "size_bytes": 8319,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/RANK_TWO_KUMMER_RESEARCH_2026-12-09.md",
+      "blob_sha": "b7bbe916f94e1ea61916f7fd0b64f51c0b89ba9a",
+      "size_bytes": 8313,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/RANK_TWO_PARITY_AUDIT_2026-12-09.md",
+      "blob_sha": "d9726205172944705fc7e0b47ee7d28a339314bd",
+      "size_bytes": 11609,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/README.md",
+      "blob_sha": "a0619dddc8ef11e60695a1ad79dca6a09fab5bb9",
+      "size_bytes": 6757,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/RESEARCH_HANDOFF_2026-12-09.md",
+      "blob_sha": "90d9239da7cbba719904a0eb01fd5d3faba15479",
+      "size_bytes": 68020,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/research/CLAIM_LEDGER.md",
+      "blob_sha": "1020e8e1f6cc47e9f193bc2c5c0be824c9690a62",
+      "size_bytes": 41146,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/research/claims.json",
+      "blob_sha": "a0a7dd4158cc4e04a7496e3a397dba016edf8c5e",
+      "size_bytes": 90573,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/research/FILE_CATALOG.md",
+      "blob_sha": "07087fd0cd0300732c382017a629d6eb9f115234",
+      "size_bytes": 32166,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/research/repository_index.json",
+      "blob_sha": "56c3f670aea4457675b21ea3a0c24444583f966f",
+      "size_bytes": 35342,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/research/STATUS.md",
+      "blob_sha": "0a49ed615a1b53884a2f32a2042b9fff8d29ea98",
+      "size_bytes": 56691,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
+      "blob_sha": "961a00b0ddabbd91a54ba89228824bbde1970c34",
+      "size_bytes": 11778,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+      "blob_sha": "7c1d7f6d58e83f82ac3effea925a06e53c75d9d7",
+      "size_bytes": 11206,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+      "blob_sha": "ecd4535223de968776a55ef3fefd54c7b55280c0",
+      "size_bytes": 7615,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/main/TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md",
+      "blob_sha": "5a2e3d1bc71d5318503e24998d0ee119514002e5",
+      "size_bytes": 12119,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/.gitignore",
+      "blob_sha": "bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c",
+      "size_bytes": 7,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/ARTIFACT_INDEX.json",
+      "blob_sha": "0c573fba385045968a995538c1ac8de185359866",
+      "size_bytes": 27351,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+      "blob_sha": "a351420fc0da1814d3f1fb57a7fc1877e1222264",
+      "size_bytes": 7515,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/DIRECTION_REVIEW_2026-12-09.md",
+      "blob_sha": "f3440b7c10373eaaaecc666f034151adfeb304c2",
+      "size_bytes": 9384,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/KOREC_1992_THREE_BODY_TRIANGLE_E1_CROSSWALK_2026-12-10.md",
+      "blob_sha": "4ade3edbec6ea386e7ff0597e8d24b4b934b4fdb",
+      "size_bytes": 13089,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/LITERATURE_CROSSLINK_GAUSSIAN_PYTHAGOREAN_GROUPS_2026-12-10.md",
+      "blob_sha": "b247e789c406d478277c5b8a414f4f1a784698b8",
+      "size_bytes": 29213,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/METHOD.json",
+      "blob_sha": "2153a6d704703b90c6a3e4e6928f011d5192c5b0",
+      "size_bytes": 785,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/QB_QC_RESIDUAL_GAUSSIAN_ORIENTATION_FACTOR_2026-12-10.md",
+      "blob_sha": "4750db95fd5260b7f59907e35fc0d7a861195026",
+      "size_bytes": 10838,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/RANK_TWO_KUMMER_RESEARCH_2026-12-09.md",
+      "blob_sha": "766348817f8f7e9aac874b318135726e7d386303",
+      "size_bytes": 9143,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/RANK_TWO_PARITY_AUDIT_2026-12-09.md",
+      "blob_sha": "5d0d33fa0d47620fa4851834c1a38100a85da2ef",
+      "size_bytes": 20854,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/README.md",
+      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
+      "size_bytes": 37640,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/RESEARCH_HANDOFF_2026-12-09.md",
+      "blob_sha": "86c88887c743ebbd864949cab998ad24ea8f9876",
+      "size_bytes": 159557,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/research/CLAIM_LEDGER.md",
+      "blob_sha": "c93d47c8df4554713d125fc1c7531bc13d60ce43",
+      "size_bytes": 59667,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/research/claims.json",
+      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
+      "size_bytes": 107828,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/research/FILE_CATALOG.md",
+      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
+      "size_bytes": 46684,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/research/repository_index.json",
+      "blob_sha": "015f874e809df6f6c13281850e80aab3d6110b40",
+      "size_bytes": 47309,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/research/STATUS.md",
+      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
+      "size_bytes": 90241,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/SIGNED_LOCAL_TO_GLOBAL_FINGERPRINT_KUMMER_GAUSSIAN_E1_2026-12-10.md",
+      "blob_sha": "25f236d7da4ab8fd750cd47ebce1bc491e9bc1bd",
+      "size_bytes": 11197,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/SUPPORT_STRATIFIED_E1_COMMON_CONTENT_AND_SIGNED_CHANNELS_2026-12-10.md",
+      "blob_sha": "9bffea3fe3d45f46108a9fb12336b30330bb47a3",
+      "size_bytes": 12970,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+      "blob_sha": "bd410a71002b4bd41f3a0906b62cca5c9f8d7d88",
+      "size_bytes": 8053,
+      "category": "branch_archive"
+    },
+    {
+      "path": "_branch_archive/research/TORSION_T_BRANCH_LOCAL_DENOMINATOR_ALLOCATION_2026-12-09.md",
+      "blob_sha": "ba420644fb8b98a9f859e639c395830bd7b810d2",
+      "size_bytes": 12747,
+      "category": "branch_archive"
+    },
+    {
+      "path": ".github/workflows/build-research-handoff-pdf.yml",
+      "blob_sha": "a7a108208f358e7e9803bda1b20210f98986580b",
+      "size_bytes": 2114,
+      "category": "configuration"
+    },
     {
       "path": ".github/workflows/create-release.yml",
       "blob_sha": "6dacf77ca24a1a2a99dc974d16c53408e8b32058",
@@ -23,8 +293,8 @@
     },
     {
       "path": ".gitignore",
-      "blob_sha": "bfb30ec8c762cc74d4ee1593ab48fc091d04ca4c",
-      "size_bytes": 7,
+      "blob_sha": "ca90dff5856c8a5c5e2f52dcbe22a0a6d97f0926",
+      "size_bytes": 231,
       "category": "research_note"
     },
     {
@@ -119,8 +389,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "0c573fba385045968a995538c1ac8de185359866",
-      "size_bytes": 27351,
+      "blob_sha": "0e99aab0687944b1e021977a85663a7be619ec19",
+      "size_bytes": 44077,
       "category": "structured_data"
     },
     {
@@ -160,6 +430,12 @@
       "category": "research_note"
     },
     {
+      "path": "BRANCH_CONSOLIDATION_AUDIT_2026-12-10.md",
+      "blob_sha": "6546c37d7929476dfdb593bc536677b67b94e528",
+      "size_bytes": 3179,
+      "category": "research_note"
+    },
+    {
       "path": "BRANCH_REFRESH_AUDIT_2026-12-10.md",
       "blob_sha": "75baf1516ad73f8de1ffc54ffbad49c192b6663d",
       "size_bytes": 6895,
@@ -170,6 +446,12 @@
       "blob_sha": "6bbe22f8572402fc193fbaaa83cc5302cf0a6cf7",
       "size_bytes": 4851,
       "category": "computational_script"
+    },
+    {
+      "path": "CLAUDE.md",
+      "blob_sha": "6baf8423c59ea312a0c061e275ebfde70dcbd1fb",
+      "size_bytes": 3359,
+      "category": "research_note"
     },
     {
       "path": "CONDITIONAL_HYPOTHESES_ABC_VOJTA_2026-12-09.md",
@@ -232,6 +514,72 @@
       "category": "research_note"
     },
     {
+      "path": "cuboid/__init__.py",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/descent.py",
+      "blob_sha": "871dbb44b8951dc3c368fc9ca3fa17f969e91595",
+      "size_bytes": 1990,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/ec.py",
+      "blob_sha": "ea3dddb509c7244cf7bdd3a180ac1471846b8186",
+      "size_bytes": 2382,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/fermat.py",
+      "blob_sha": "e202f205f63c2cc014cf15802635bd3656a21c9a",
+      "size_bytes": 2324,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/gauss.py",
+      "blob_sha": "772c64fc66fd91a4ec1106ecab41f68c7423ef84",
+      "size_bytes": 8873,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/ksel.py",
+      "blob_sha": "8401a7f84f6d96c9f6f017fe372b8b5603ff0e9f",
+      "size_bytes": 2030,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/local.py",
+      "blob_sha": "f71bc511fc32ebc84b8d0cc9c8f84366d56df765",
+      "size_bytes": 3353,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/mirror.py",
+      "blob_sha": "93447fb5ef15fe47c68f71b8f431d8e95d7d126e",
+      "size_bytes": 10681,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/model.py",
+      "blob_sha": "32ac82c7424af040c1d22301f1be6b923ff7ed87",
+      "size_bytes": 2867,
+      "category": "computational_script"
+    },
+    {
+      "path": "cuboid/qsqrt2.py",
+      "blob_sha": "66d48ad25c8aa7ae0436053039ffa37034925dda",
+      "size_bytes": 10446,
+      "category": "computational_script"
+    },
+    {
+      "path": "data/peschmann_968_residual_fibers.csv",
+      "blob_sha": "3b29e108510ed10776335e54612e922ff6232d18",
+      "size_bytes": 24191,
+      "category": "structured_data"
+    },
+    {
       "path": "DEEP_LITERATURE_CONNECTIONS_MODULAR_PICARD_K3_2026-12-09.md",
       "blob_sha": "d173c697c824e25b912b014b4cae31891d57a7b7",
       "size_bytes": 19959,
@@ -254,6 +602,414 @@
       "blob_sha": "f3440b7c10373eaaaecc666f034151adfeb304c2",
       "size_bytes": 9384,
       "category": "transcript_or_legacy_note"
+    },
+    {
+      "path": "docs/00_prior_findings.md",
+      "blob_sha": "0950232339834e1f2426b56bc5afa780b59bbe58",
+      "size_bytes": 12200,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/01_verification_report.md",
+      "blob_sha": "443a6ed84cfe321b1b4d02e574b8eddb7ee58415",
+      "size_bytes": 19895,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/02_literature.md",
+      "blob_sha": "b36655baa795c7b08df7aafe5bfc36e543657102",
+      "size_bytes": 64779,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/03_unramified_rational_curves.md",
+      "blob_sha": "9ffec0647c0a2161186475729120a84d048c83cd",
+      "size_bytes": 8169,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/04_isogeny_degree.md",
+      "blob_sha": "2364e7836c40f8451031391b5e5f7f5a60e10fb9",
+      "size_bytes": 8205,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/05_genus2_layer.md",
+      "blob_sha": "d5b770aa7ada7fc06ef1b86228e62551ddcd4954",
+      "size_bytes": 3364,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/06_mw_sieve.md",
+      "blob_sha": "403e3fea0bad78a105b3eb36512e769af0b99b38",
+      "size_bytes": 6709,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/07_cover_chabauty.md",
+      "blob_sha": "7e47dd6ca719eb55f977ed545cafe971fc207c27",
+      "size_bytes": 8837,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/08_uniform_strategy.md",
+      "blob_sha": "5295f61361b47cc258d1fc37c3d985924513c559",
+      "size_bytes": 25507,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/09_writeup.md",
+      "blob_sha": "da980167f73dc41ed98c074078c9a556592f0bc3",
+      "size_bytes": 9179,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/10_isogenous_case_closed.md",
+      "blob_sha": "97f4126c0992fbebd9784b75ed65605bad9d7934",
+      "size_bytes": 8344,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/11_rational_curves_search.md",
+      "blob_sha": "4765074a4137214cc6e0901517ed2c6244c9a6ac",
+      "size_bytes": 15788,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/12_theoremD_verification.md",
+      "blob_sha": "f408fed52fa056c3099af4855690ac3470ff0b57",
+      "size_bytes": 12097,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/13_gaussian_cuboids.md",
+      "blob_sha": "17d08074fdaca69ded140bb069e7e540cea4a467",
+      "size_bytes": 6956,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/14_patterns_and_dead_ends.md",
+      "blob_sha": "37ae72e03c1f90098b00d81d3ecc4d302aba68d4",
+      "size_bytes": 18704,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/15_two_adic_depth.md",
+      "blob_sha": "e80647623abd70882de337fbb1d691ce71afc018",
+      "size_bytes": 6423,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/16_failure_modes_filter.md",
+      "blob_sha": "4ddf1a251f1b83d4793755c5f8215609236461d4",
+      "size_bytes": 12789,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/17_idea_ledger.md",
+      "blob_sha": "497a55b9a28601a21b9b0151b6032b0cea95f3c8",
+      "size_bytes": 53283,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/18_height_methods_survey.md",
+      "blob_sha": "fd5ba04863559665629a5a5c6070e02cd93fb21c",
+      "size_bytes": 7184,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/19_quotient_transfer.md",
+      "blob_sha": "eb893e01459a79472a765ad1ff2594b3fd35c8e4",
+      "size_bytes": 9267,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/20_status.md",
+      "blob_sha": "95fca74a0c04ea78cc1e10dfbe3c28c90ffd90b5",
+      "size_bytes": 32636,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/21_gaussian_product_audit.md",
+      "blob_sha": "a7f0e77d5f4e6bdccdeeddc56c982c46233240ce",
+      "size_bytes": 8900,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/22_adversarial_audit.md",
+      "blob_sha": "e27e1dcda4cdd250351a3ae0a1aad7f898d87dda",
+      "size_bytes": 4223,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/23_three_triangle_parametrization_audit.md",
+      "blob_sha": "60859dfcb06930bdaa469b67a50cd34bd2863941",
+      "size_bytes": 2811,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/24_shared_hypotenuse_gcd_lcm.md",
+      "blob_sha": "56f45951b23fa5e75f25e1d98347c5456ddd36e4",
+      "size_bytes": 3934,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/25_archive_audit_gaussian_common_hypotenuse.md",
+      "blob_sha": "900e2537276c9ad448fd46ca468f3789a56f8cc7",
+      "size_bytes": 5478,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/26_finite_length_routes.md",
+      "blob_sha": "cf7c00fd17dc1445bc2ef007f95998d55e01a943",
+      "size_bytes": 179652,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/27_research_operating_system.md",
+      "blob_sha": "f1831ae18faa3e7e2e67f67d11037604178c4195",
+      "size_bytes": 31775,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/28_route_map.md",
+      "blob_sha": "b82b9a72d7e903804470e456fe5451f3d46e279b",
+      "size_bytes": 63075,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/29_quarter_triangle_external_audit.md",
+      "blob_sha": "95f14479548c336dd06759fe0d5b0d79b023cc64",
+      "size_bytes": 32432,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/30_research_handoff.md",
+      "blob_sha": "17a3d656f30e8a1b8f96195b0f81bfa1563984c5",
+      "size_bytes": 44740,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/31_uniform_padic_height_tail_audit.md",
+      "blob_sha": "a1428bb26ceefee4cb2b297de44e2a6d5436221b",
+      "size_bytes": 12820,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/32_research_strategy_height_sieve.md",
+      "blob_sha": "0c4b2e3e4a636382c3449459d02df7523dcd4416",
+      "size_bytes": 6983,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/33_formal_series_tail_criterion.md",
+      "blob_sha": "ea501cd77ef1f1c6f03600a91022eafd53d7d204",
+      "size_bytes": 12232,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/34_elliptic_sigma_local_height_tail.md",
+      "blob_sha": "19fba16481986f95432f509aac93f11b323ba124",
+      "size_bytes": 27998,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/35_exact_alpha_scalar_audit.md",
+      "blob_sha": "292c34e613f24fc0fc41454f339f20fda341df99",
+      "size_bytes": 6860,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/36_literature_provenance_and_archive_first.md",
+      "blob_sha": "3ea95418cdff97509055212f0d398a36672a5b39",
+      "size_bytes": 6291,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/37_source_mirror_and_height_sieve_dependency_map.md",
+      "blob_sha": "1628c0e132f8549639893625500940bfc2b664e7",
+      "size_bytes": 4947,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/38_existing_local_height_tail_theorems.md",
+      "blob_sha": "a9c558b89d63289d5acc0155e5bda6f1b0a1050f",
+      "size_bytes": 4990,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/39_unconditional_eight_fiber_proof_audit_intake.md",
+      "blob_sha": "4805c97b886a6ce6d09a511a1214cbed56c8bba4",
+      "size_bytes": 8396,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/40_structural_checks_unconditional_eight_fibers.md",
+      "blob_sha": "bc9a93f5fc1440d608755e6f8b3bcb7a7b893712",
+      "size_bytes": 4309,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/41_rank_bounds_and_division_polynomial_literature.md",
+      "blob_sha": "ef97065d3c5320c57b9e4d81efcbd73498044746",
+      "size_bytes": 4479,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/42_magma_descent_provenance.md",
+      "blob_sha": "5b7d8559d3360489017bdf37a07eb59abf925d2b",
+      "size_bytes": 2935,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/43_all_order_tail_sigma_bridge.md",
+      "blob_sha": "8172292649848acd43ebbfca5fe310bc44e13bf5",
+      "size_bytes": 3541,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/44_magma_rank_bound_exact_interpretation.md",
+      "blob_sha": "3c2f6ddcc027ff3f2ff0cc2ab98a4a3bc6fdd0a5",
+      "size_bytes": 3445,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/45_novelty_pruning_checkpoint.md",
+      "blob_sha": "0e5af623cb1a3fdc36794e0ed9f9d9464c8b5aee",
+      "size_bytes": 3908,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/46_standing_novelty_gate_and_ledger.md",
+      "blob_sha": "d1f81600ece52ce072f2d3de0cb6a9a634f521c3",
+      "size_bytes": 6331,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/47_external_review_prior_art_and_finite_test_correction.md",
+      "blob_sha": "a5e2695718bec9fa41c6f2b37c2882d6ad72987e",
+      "size_bytes": 2910,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/48_archive_discoverability_check.md",
+      "blob_sha": "349396fff1f706702ee429c4776d5a978954dd7f",
+      "size_bytes": 2056,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/49_correction_proof_material_already_supplied.md",
+      "blob_sha": "a4d5c0a104892b0849c98789c6b5a665ccdf8602",
+      "size_bytes": 2396,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/49_scope_audit_uniform_height_tail_52_applications.md",
+      "blob_sha": "f019979663188b873329c233aaa67425c37e0741",
+      "size_bytes": 4154,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/50_independent_lean_fiber_overlap_and_pruning.md",
+      "blob_sha": "a759e66a3ab265ede49f7a66aab2068697e38eeb",
+      "size_bytes": 4042,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/50_independent_tail_arithmetic_and_scope_check.md",
+      "blob_sha": "fc40c7645c0b490ff2137def9bfbd04edcb51f73",
+      "size_bytes": 3596,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/51_exact_44_fiber_list_and_tail_scope.md",
+      "blob_sha": "154ed6616cb5d69703069fd1657d00b74ae9558a",
+      "size_bytes": 4712,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/52_primary_source_tail_dependency_52_cases.md",
+      "blob_sha": "7a629922b8923470b685163704d9a282e137328b",
+      "size_bytes": 4965,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/53_accepted_chart_scope_and_variant_mapping.md",
+      "blob_sha": "030f96202c45748c4da4aba2d2dc2bb9c23327b8",
+      "size_bytes": 6780,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/54_formal_series_chart_transition_criterion.md",
+      "blob_sha": "ffa6e8bfb54c9fc17734b01594337f845305fe46",
+      "size_bytes": 6912,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/55_standing_research_discipline.md",
+      "blob_sha": "45d6b3a6aaef47776af39b58269b734ff7d8f472",
+      "size_bytes": 3660,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/56_chart_family_burden_matrix.md",
+      "blob_sha": "d9444554fb724caa0097b7047b9ded03e2e5fe84",
+      "size_bytes": 4809,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/57_meta_learning_protocol.md",
+      "blob_sha": "20e61e07bfb216c6339cff9db028844b57a17766",
+      "size_bytes": 6270,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/58_machine_review_finite_test_audit.md",
+      "blob_sha": "4eea6727b176b9e46fff8ed140dfde53c7d9143c",
+      "size_bytes": 4331,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/59_branch_chart_torsion_center_classification.md",
+      "blob_sha": "130e5bb6a04322539984544e4074a30efe229901",
+      "size_bytes": 6394,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/60_end_to_end_968_fiber_completion_target.md",
+      "blob_sha": "91ab6555dd9de030ef1c18e9d09b0f8a6f375035",
+      "size_bytes": 8299,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/61_common_full_five_descent_global_gate.md",
+      "blob_sha": "7a7596b02713e2176c456775dac63dfd3538f930",
+      "size_bytes": 16645,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/62_independent_968_input_set_reconstruction.md",
+      "blob_sha": "1e27da944f1b7e861080faed52b1152a31d4083e",
+      "size_bytes": 6041,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/63_cipollini_branch_payload_availability_audit.md",
+      "blob_sha": "c8b773caf47c649b9f2b69af24aac739fe221b1a",
+      "size_bytes": 3874,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/64_rank_one_eight_fiber_first_pass.md",
+      "blob_sha": "7680bf47b0bd6750b685658ed09852a464277d82",
+      "size_bytes": 13933,
+      "category": "research_note"
+    },
+    {
+      "path": "docs/research_handoff.pdf",
+      "blob_sha": "c7ad71201f38255f65bca0159090913c4a6d4b75",
+      "size_bytes": 105825,
+      "category": "transcript_or_document"
     },
     {
       "path": "E_Z94_93_adversary_setseed20260908.m",
@@ -386,6 +1142,18 @@
       "blob_sha": "f896fd42663177d293f7ce68c0b8ef0cc11e8879",
       "size_bytes": 8713,
       "category": "research_note"
+    },
+    {
+      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
+      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
+      "size_bytes": 7488,
+      "category": "research_note"
+    },
+    {
+      "path": "genus_five_character_k4_s4_audit.py",
+      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
+      "size_bytes": 2092,
+      "category": "computational_script"
     },
     {
       "path": "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
@@ -778,6 +1546,18 @@
       "category": "research_note"
     },
     {
+      "path": "physical_genus_five_opposite_edge_intertwining_audit.py",
+      "blob_sha": "fd7390f6c88c5663b7f8dac95bb7f205c8b2e1be",
+      "size_bytes": 2405,
+      "category": "computational_script"
+    },
+    {
+      "path": "PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md",
+      "blob_sha": "2b98f628384318e2c08c6f53b8be3daea447a63e",
+      "size_bytes": 7301,
+      "category": "research_note"
+    },
+    {
       "path": "PHYSICAL_SUPPORT_TO_DUAL_GENUS_FIVE_K4_2026-12-10.md",
       "blob_sha": "882cdf2871dfc271b0bd2c81927475ea69606304",
       "size_bytes": 4480,
@@ -989,8 +1769,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bcb4add334d2b3f7525b4da08fa20e3d0df021f6",
-      "size_bytes": 37640,
+      "blob_sha": "7988f45fb444ef179f7c668045e237d92d130d2a",
+      "size_bytes": 3591,
       "category": "research_note"
     },
     {
@@ -1007,8 +1787,8 @@
     },
     {
       "path": "REPOSITORY_CONNECTION_ATLAS_2026-12-09.md",
-      "blob_sha": "3094f4742db505fd1b131c91d97b32c3c249db90",
-      "size_bytes": 49391,
+      "blob_sha": "5674d44d8cf4cc5dfa67b553db1fe99c3ae4377d",
+      "size_bytes": 52902,
       "category": "research_note"
     },
     {
@@ -1024,6 +1804,12 @@
       "category": "transcript_or_legacy_note"
     },
     {
+      "path": "RESEARCH_HANDOFF.md",
+      "blob_sha": "c7ef954069737c4e2131d144eb59642cb0412e4e",
+      "size_bytes": 20415,
+      "category": "research_note"
+    },
+    {
       "path": "RESEARCH_PROTOCOL.md",
       "blob_sha": "4410792bc3cc8242ed9e83cd4cf86fb74992ca06",
       "size_bytes": 12706,
@@ -1031,14 +1817,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "c93d47c8df4554713d125fc1c7531bc13d60ce43",
-      "size_bytes": 59667,
+      "blob_sha": "b6f1f74f6ba1f68e8db996a0513f89b966aef000",
+      "size_bytes": 60681,
       "category": "research_note"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "51872d998d2c46194a8a1c1c5aec4833efc41ce0",
-      "size_bytes": 107828,
+      "blob_sha": "6e3307f56f06e05f5b74499f538a126de34bc68a",
+      "size_bytes": 114999,
       "category": "structured_data"
     },
     {
@@ -1049,14 +1835,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "d38fae92762f182b05218a0c9a0c356a8a81432d",
-      "size_bytes": 38703,
+      "blob_sha": "8677a155d7a3c3ba2674c9e468b40833b6f38ce5",
+      "size_bytes": 42101,
       "category": "research_note"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f5f8eb25fd2f4ff239487268e2596a3f80cc8566",
-      "size_bytes": 46684,
+      "blob_sha": "73ecb582e3cc2727eb854eb6119c711910dbc04c",
+      "size_bytes": 49738,
       "category": "research_note"
     },
     {
@@ -1067,9 +1853,33 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "837cbad0b3396ba7c33e92faef59c9bdd964394f",
-      "size_bytes": 90241,
+      "blob_sha": "ba64107ca2605b489f45c7339970c0542cf765e2",
+      "size_bytes": 94239,
       "category": "research_note"
+    },
+    {
+      "path": "results/funnel_shell_100_150.jsonl.gz",
+      "blob_sha": "cbaecd87e15ea0b0daafb1e5542d38907a5ebaca",
+      "size_bytes": 3688020,
+      "category": "structured_data"
+    },
+    {
+      "path": "results/funnel_shell_150_200.jsonl.gz",
+      "blob_sha": "dfa5a01022702d44685c8369ff18317ca925b772",
+      "size_bytes": 7240195,
+      "category": "structured_data"
+    },
+    {
+      "path": "results/funnel100.json",
+      "blob_sha": "f7442193909ffbed8cefb2e69c439fbe4105ac37",
+      "size_bytes": 1095961,
+      "category": "structured_data"
+    },
+    {
+      "path": "results/funnel60.json",
+      "blob_sha": "6f72fd74b2301dc744ec7783784e222eca9ea669",
+      "size_bytes": 287357,
+      "category": "structured_data"
     },
     {
       "path": "root_80_33_adjudication.json",
@@ -1106,6 +1916,384 @@
       "blob_sha": "108ff5c06978db8ef59ae2dbb78637507f0224ba",
       "size_bytes": 8042,
       "category": "research_note"
+    },
+    {
+      "path": "scripts/case1_twist_rank_checks.py",
+      "blob_sha": "540266a4a81bf0b33d37b805fe55c5fcc1881d08",
+      "size_bytes": 1506,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/chabauty_budget.py",
+      "blob_sha": "5e6289e66cae587ce8d6cb018b9fd8b630b051d2",
+      "size_bytes": 3674,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/check_38_29_quotient_reductions.py",
+      "blob_sha": "e2a92d3b26c843739a26e6b69f14bfdc5d511ec7",
+      "size_bytes": 4575,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/close_point_orbits.py",
+      "blob_sha": "ab95c2e9e7394d04e1ed018a9c2bae90596e7943",
+      "size_bytes": 5876,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/cover_chabauty.py",
+      "blob_sha": "df6fabb54e4f1231e281ea194b7b77370290d6cd",
+      "size_bytes": 5488,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/cover_quotients.py",
+      "blob_sha": "dfd1bc4b03730854c88c1dda4c9a5693acf2b2de",
+      "size_bytes": 2033,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/cover_sieve.py",
+      "blob_sha": "f08aadc4452aaf9497894e4e2d68b76d3f2fe255",
+      "size_bytes": 7333,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/degree_one_curves.py",
+      "blob_sha": "579b22761c344c57f430426412dd9a4e52a951fa",
+      "size_bytes": 2132,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/diagnose_open.py",
+      "blob_sha": "0ce0673f09929faab205b1c879b83455c68b10a4",
+      "size_bytes": 1873,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bk_points.py",
+      "blob_sha": "8077c66283c6d3070cf8065d02b1d23072a6d0a2",
+      "size_bytes": 5372,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bodycub.py",
+      "blob_sha": "994cbbd139956bcc21f1dfc14bc6a492688f1689",
+      "size_bytes": 995,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bq_points.py",
+      "blob_sha": "c027b3eca68c8911e45408dfeb378a6679f736b8",
+      "size_bytes": 2147,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/brick_classgroups.py",
+      "blob_sha": "c30ab678ffd4dfc5dea62b1ecce38308538ad03a",
+      "size_bytes": 1511,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/bricks.py",
+      "blob_sha": "7e576f4ed3dc0153fb7ed8799e0ec2afbe787c3d",
+      "size_bytes": 2023,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgecub_all.py",
+      "blob_sha": "10a8d72ec6f3dbd61f96730264e0c2602b0dde9b",
+      "size_bytes": 1035,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgecub.py",
+      "blob_sha": "a85bb0f12b073253499c84b4de6da5e1b84faaa0",
+      "size_bytes": 1092,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/edgeperm2.gp",
+      "blob_sha": "6516097bbcd77b130ddc92fa2483792727f173c0",
+      "size_bytes": 851,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/facecub_all.py",
+      "blob_sha": "eb4cf0e1ad3020f8c7f673de1bed21381295ea03",
+      "size_bytes": 949,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/gaussian_cuboid.c",
+      "blob_sha": "482d155cb15abcf897771a99dff69afcecc7211f",
+      "size_bytes": 2271,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_classgroups.py",
+      "blob_sha": "94495929ff35f1834997c381ae1f5be0a7054792",
+      "size_bytes": 881,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_depth.gp",
+      "blob_sha": "630834e009baf75f824391444bd9b8ec645b24f4",
+      "size_bytes": 1755,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_oddell.gp",
+      "blob_sha": "df7769ceded1e077592606fc64b286a770b3882f",
+      "size_bytes": 1471,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/nearcuboid_sqfprimes.py",
+      "blob_sha": "1a5b2f19a8c1faffdc28eaad527564e63fb350d5",
+      "size_bytes": 1270,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/experiments/sqrt2cub.py",
+      "blob_sha": "5db2940dfb531e2ec161a0e6247b3d1e4f2a48ff",
+      "size_bytes": 1653,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/gaussian_box_pairs.py",
+      "blob_sha": "b8b17c6177df56c3c587dc7f42e19cc25316d64b",
+      "size_bytes": 2209,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/genus2_layer.py",
+      "blob_sha": "806a152bad5fbcad2263ef00c8afed81cb0501a6",
+      "size_bytes": 873,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/sp5_cartan_field.gp",
+      "blob_sha": "84126903d1ba7feda1bd33e92457929a2b6e233c",
+      "size_bytes": 489,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/sp5_search.gp",
+      "blob_sha": "3136c8b4eba3a8258ed421e247d1692b1b35c9bc",
+      "size_bytes": 520,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x049_points.gp",
+      "blob_sha": "0e2a1359b0d4ab41a6d941b694633b04d22faefb",
+      "size_bytes": 338,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x049_trace.gp",
+      "blob_sha": "f65d2f61de4ea69f6643339373a3c15646a79df9",
+      "size_bytes": 396,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_cm_check.gp",
+      "blob_sha": "e3cafdb6d70dd8cedbfc4eb447e91ba47bd2bb0c",
+      "size_bytes": 664,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_model.gp",
+      "blob_sha": "b62b46f8e81361f9a885ec440baeccdf0e5d7523",
+      "size_bytes": 630,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_param.gp",
+      "blob_sha": "4ba152110534a29313c966b25363e10a0d46db82",
+      "size_bytes": 720,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x050_quotient_points.gp",
+      "blob_sha": "ffc03f9736399c095dca7878e0009fcad00e701c",
+      "size_bytes": 265,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogenous_case/x09_norm.gp",
+      "blob_sha": "5b5e0107ef3af8d50054000cf0ffda4593dde0c2",
+      "size_bytes": 258,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/isogeny_mod3.py",
+      "blob_sha": "f8d85c766639e6b3009424901e49342dc15e3471",
+      "size_bytes": 2002,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/kummer8_symbolic.py",
+      "blob_sha": "514c7fcb591beff5de4ab52403af47e0a9d40d92",
+      "size_bytes": 1386,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/legendre_v4_twist_checks.py",
+      "blob_sha": "17e929052bafb308fd03d1cf1b0abf87d55918d0",
+      "size_bytes": 1765,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/level8_centralizer.py",
+      "blob_sha": "00241912ed79015179511061b7c8aac774f7123a",
+      "size_bytes": 5235,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/mirror_points.py",
+      "blob_sha": "10160abe6d13a27590dc7d4ebbaee892d4742051",
+      "size_bytes": 2097,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/mw_kummer_check.py",
+      "blob_sha": "b71fe92b289c4a4ca9fc4ad6088eb188ef8b964a",
+      "size_bytes": 2796,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/mw_sieve.py",
+      "blob_sha": "13a6b8e1394dd56db3fa7d7619987693db634991",
+      "size_bytes": 12313,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/quarter_triangle_rank1_search.py",
+      "blob_sha": "e0489ba36ab85659e6df0dc1b01d3254043c5fa1",
+      "size_bytes": 5405,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rank3_points.py",
+      "blob_sha": "66d528c495446046b49e40ea80c41e7c314308e9",
+      "size_bytes": 3253,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch_dc.py",
+      "blob_sha": "ce3903c55e6a813689a63191cc7a4f91352e766f",
+      "size_bytes": 3401,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch_Y.py",
+      "blob_sha": "c792424d4ba74c09057113bcd64dc083b518f737",
+      "size_bytes": 3428,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/ffsearch.py",
+      "blob_sha": "ced621d8e10be06941a70561ba387b921dd92fbf",
+      "size_bytes": 3066,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/mob5.py",
+      "blob_sha": "8f5ceef44e933d98f5399eabca4aec60505f3fa4",
+      "size_bytes": 835,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/rational_curves/octahedral_preimages.gp",
+      "blob_sha": "f2da08a50d936d64e5243caaeefb8391cd7e3721",
+      "size_bytes": 880,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/recheck_mirror.py",
+      "blob_sha": "e189fc9e7a4971a2bc40069cbbb3056da65f7e1f",
+      "size_bytes": 1150,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/relaxed_congruences.py",
+      "blob_sha": "d3675f4fec61409b21d750b44eecab8305a3a8e8",
+      "size_bytes": 2837,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/run_funnel_shell.py",
+      "blob_sha": "bc50ee0414f8f3dcd0799d38e4a948bec6b1bc1a",
+      "size_bytes": 3834,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/run_funnel.py",
+      "blob_sha": "d8c068934787ad2e7a17c8c6765771741afde523",
+      "size_bytes": 2864,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/sieve_by_element.py",
+      "blob_sha": "9868516cf8482f6c80aa3f3fb42724e15202cf32",
+      "size_bytes": 2022,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/triangle238.gp",
+      "blob_sha": "44f3c0d6823dcd8dab24bff5e7a691b4f25fd478",
+      "size_bytes": 615,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/validate_mw_sieve.py",
+      "blob_sha": "569de9a2cbcb9e8123279c3509896e17e94e0e02",
+      "size_bytes": 1129,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_Eprime_50b.py",
+      "blob_sha": "4c5d96a307952ceb5ca456c5cf37b3d452a43136",
+      "size_bytes": 1837,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_kummer8.py",
+      "blob_sha": "fec31f3d59173f528d524b2e3930932159a4577d",
+      "size_bytes": 1813,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_l7_divisibility.py",
+      "blob_sha": "680ba740f58d7ea1a5a9fc1d25f239b362cc39be",
+      "size_bytes": 1776,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_lemma1.py",
+      "blob_sha": "763ce0f7bce0eca562f4024db03b7c96a0602506",
+      "size_bytes": 833,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_quotient_transfer.py",
+      "blob_sha": "1a23724c18e393a46d76404dd9bd4bd55185b085",
+      "size_bytes": 3199,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_theoremC_inputs.py",
+      "blob_sha": "f33ac52ae56dff4dc7bbada94f6e89a4e610bdf2",
+      "size_bytes": 2082,
+      "category": "computational_script"
+    },
+    {
+      "path": "scripts/verify/verify_theoremD.py",
+      "blob_sha": "a7bdb851467ab315d032fa9a521b9ec07a6f3592",
+      "size_bytes": 5077,
+      "category": "computational_script"
     },
     {
       "path": "SECOND_GENERATION_CROSSLINK_MATRIX_2026-12-09.md",
@@ -1165,6 +2353,18 @@
       "path": "test_local_2selmer_experiment.py",
       "blob_sha": "6a991748d2fa13982a04cec4f262230e61e706d6",
       "size_bytes": 3433,
+      "category": "computational_script"
+    },
+    {
+      "path": "tests/test_local.py",
+      "blob_sha": "48699c83318faa7c40ce10d0b0c1b7bb06dd70fa",
+      "size_bytes": 2704,
+      "category": "computational_script"
+    },
+    {
+      "path": "tests/test_points_consistency.py",
+      "blob_sha": "9d0acb50a0748e92f4646015cbab5b00c68d2b1a",
+      "size_bytes": 3063,
       "category": "computational_script"
     },
     {
@@ -1414,6 +2614,18 @@
       "category": "computational_script"
     },
     {
+      "path": "weighted_sum_exceptional_prime_split_audit.py",
+      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
+      "size_bytes": 2017,
+      "category": "computational_script"
+    },
+    {
+      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+      "blob_sha": "d693abf3eb5e506ca10f973cdf8af83d3f4aacbd",
+      "size_bytes": 7060,
+      "category": "research_note"
+    },
+    {
       "path": "WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md",
       "blob_sha": "41a7e3b3ddf4ebd0ea5978fe3bbfbba59ccb8bb3",
       "size_bytes": 11939,
@@ -1424,31 +2636,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
-      "blob_sha": "d693abf3eb5e506ca10f973cdf8af83d3f4aacbd",
-      "size_bytes": 7042,
-      "category": "research_note"
-    },
-    {
-      "path": "weighted_sum_exceptional_prime_split_audit.py",
-      "blob_sha": "8163b2d37dcd43008a7c08a925dba7782d845f4d",
-      "size_bytes": 2017,
-      "category": "computational_script"
-    },
-    {
-      "path": "GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md",
-      "blob_sha": "9bfce80bd2e68c408f5207b9dcf7168bedede671",
-      "size_bytes": 7459,
-      "category": "research_note"
-    },
-    {
-      "path": "genus_five_character_k4_s4_audit.py",
-      "blob_sha": "46dd649245694ebbf95b263d9e5ebef6fbf9a609",
-      "size_bytes": 2092,
-      "category": "computational_script"
     }
-  ],
-  "snapshot_branch": "research/internet-update-2026-12-09"
+  ]
 }
