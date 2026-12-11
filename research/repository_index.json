@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "115428798ae6499f9ad75b66f62188e4d0efbc20",
-  "count": 537,
+  "count": 538,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3224,6 +3224,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "QUARTER_CHARACTER_MATCHING_LEG_NINE_HYPOTENUSE_N_SQUARECLASS_BRIDGE_2026-12-11.md",
+      "blob_sha": "6971fba2b49196797c5a0fbe6e29b896adb87ec6",
+      "size_bytes": 7520,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
