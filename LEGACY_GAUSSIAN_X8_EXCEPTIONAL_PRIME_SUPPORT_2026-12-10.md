@@ -110,3 +110,8 @@ This gives a uniform interpretation of the 5-adic two-of-three table and the two
 ## E1 normalization consequence (M-103)
 
 The modular-channel table also sharpens the E1 normalization support: for 5 dividing a weighted sum, \(e/d_1\) and \(v/d_3\) give equal E1 support \(000\) or \(111\), while \(q_B/d_2\) gives \(010\). At 3, all three E1 normalization gcds have equal valuation because the q-atoms are 3-units. See [M-103](LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
+
+
+## 7. Exact atom identity (M-105)
+
+The \(q_A,q_B,q_C\) appearing here are simultaneously the E1 cross-gcds and the physical K4 body-diagonal atoms, by M-105. Thus the B-star support and E1 normalization support are being intersected on identical integers, not merely similarly named quantities. See [M-105](E1_CROSS_GCDS_EQUAL_PHYSICAL_K4_BODY_ATOMS_2026-12-10.md).
