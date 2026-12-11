@@ -752,3 +752,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - `RESEARCH_TOOL_LITERATURE_SWEEP_SUPPLEMENT_2026-12-10.md`, Section 6 — reconciles all 154 executable/formalization source files on consolidated `main` with the 148-source bibliography; maps legacy and current tools to published prior art, reuse actions, and proof-scope boundaries.
 - `RESEARCH_TOOL_LITERATURE_ATLAS_2026-12-10.md`, Section 8 — summary of the post-consolidation inventory and candidate project-specific coordinate maps.
+
+
+## New global E1 cross-content constraint
+
+- `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md` — hand proof that (gcd(sqrt{f_1},abmn)=q_Bq_C) for every hypothetical perfect cuboid in master coordinates; exact prime-power allocation between E1 root and Euclid parameter product.
+- `e1_parameter_product_gcd_audit.py` — bounded exact regression audit for the complementary-difference identity and conditional gcd law.
