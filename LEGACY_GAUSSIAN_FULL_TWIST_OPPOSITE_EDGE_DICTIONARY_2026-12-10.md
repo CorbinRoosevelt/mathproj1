@@ -247,3 +247,12 @@ M-20's pairwise-product map
 (X,Y,Z)\longmapsto(XY,YZ,XZ)
 \]
 has diagonal common-twist kernel \((t,t,t)\). Multiplication by \(t\) changes the total product \(XYZ\) by \(t^3=t\), so the total product fixes the representative in that common-twist fiber. Consequently the legacy twist product recovers the M-20 common-twist normalizer up to the explicit factor \(2^\epsilon\). This is an exact squareclass statement, not a Selmer equivalence.
+
+
+## 11. Quarter-character normal form (M-100)
+
+Combining (2) with the derived-triangle quarter-character orientation gives the fixed formulas
+\[
+([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),
+\]
+independent of the ordering of \(v_2(B),v_2(C)\). In particular \([W_AW_BW_C]=[2]\). See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
