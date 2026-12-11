@@ -262,3 +262,12 @@ The quarter-character square/twice-square rules combine with M-97 to give
 [W_AW_BW_C]=[2].
 \]
 The 2-adic branch cancels, leaving a fixed factor 2 in the middle coordinate. After removing it, the triple is exactly the M-20 \(K_3\) pairwise-product map; the total twist product fixes the common-twist ambiguity. See LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md.
+
+
+## Component crosslink M-101 (2026-12-10)
+
+The cuboid identity \((D-A)(D+A)=B^2+C^2\) gives
+\[
+s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi.
+\]
+Hence the modular \(X(8)\) twist classes are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)=(2^{1+\epsilon}Z,X,Y)\). This directly assigns the three modular twist classes to the physical opposite-edge matching classes, without identifying the legacy and modular covering curves. See LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md.
