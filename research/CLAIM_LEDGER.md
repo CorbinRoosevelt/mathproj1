@@ -488,3 +488,6 @@ M-97 gives twist support windows \(\{e,q_A\}\), \(\{v,q_C\}\), and \(\{u,q_B\}\)
 ## M-99 — legacy twist coordinates are a third chart on the common K3 interface
 
 M-94 gives \(T=HO\) and \(\Phi=H\Pi\) through the same \(K_3\) incidence matrix \(H\) and three-coordinate matching-character space \(\xi=(X,Y,Z)\). M-97 gives \(\xi=(c_3,c_2,2^\epsilon c_1)\). Thus the old \(Q(i)\)-twist triple is a third coordinate chart on the same squareclass interface, with a correction only at \(p=2\). This does not identify \(O\eta\) with \(\Pi\eta'\), nor the legacy genus-17 covers with the genus-five master-fiber curve. See [M-99](../LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md).
+
+
+The product also satisfies \([c_1c_2c_3]=[2^\epsilon XYZ]\). Since the pairwise-product quotient has diagonal kernel, \(XYZ\) is its common-twist normalizer; the legacy twist product recovers it after the known 2-adic correction.
