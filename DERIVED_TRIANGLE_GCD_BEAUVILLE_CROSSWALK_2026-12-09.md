@@ -176,4 +176,4 @@ Combining \(K_A=XY,\ K_B=YZ,\ K_C=XZ\) with M-97's \((c_1,c_2,c_3)=(2^\epsilon Z
 [K_B]=2^\epsilon c_1c_2,\qquad
 [K_C]=2^\epsilon c_1c_3.
 \]
-This expresses the physical derived-triangle squareclasses directly in the old \(Q(i)\)-twist coordinates, without identifying the underlying covering curves. See [M-97](../LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
+This expresses the physical derived-triangle squareclasses directly in the old \(Q(i)\)-twist coordinates, without identifying the underlying covering curves. See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md).
