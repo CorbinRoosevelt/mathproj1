@@ -1,4 +1,6 @@
 # Repository file catalog
+- SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md — M-118, exact product identity coupling the three matching-derived and three body-diagonal primitive hypotenuses; its residual squareclass is the common gcd of the body hypotenuses.
+
 - FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md — M-117, exact inverse map from the four-star valuation decoder to the active subset and exact Gaussian exponents of the three body-triangle representations; includes pairwise and triple gcd identities for the body hypotenuses.
 
 
