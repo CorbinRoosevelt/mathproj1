@@ -1,3 +1,7 @@
+## M-166: atom-to-sum Kummer map no-go
+
+M-27/M-29 define the six sum-form squareclasses and the rank-five four-quotient Kummer observation map. M-28's local table shows that a singleton-B prime has zero parity in all six physical gcd atoms, but the exceptional E+G sum parity is the unresolved bit eta_B. Therefore no uniform primewise F2-linear map from atom parity to sum parity can cover the full local table if eta_B=1 is admitted. The other nonzero rows also require endpoint-minimum valuation parity. This rules out an atom-only linear decoder at the level of the local data, not every possible global arithmetic correspondence; global realizability of eta_B=1 is not established. Full note: ATOM_TO_SUM_KUMMER_MAP_NO_GO_2026-12-11.md.
+
 ## M-165: K3/K4 common-twist operator crosswalk
 
 M-20/M-100 use the three-bit pairwise-product operator H3, with diagonal kernel (1,1,1). M-78/M-29 stack the same facewise operator over the six edges of the second K4, giving rank five and the all-six diagonal kernel; the three-bit kernel is its restriction to a face. This is an exact F2 operator identity, not an identification of the arithmetic inputs. M-77's six-atom decoder has rank six and acts on different physical coordinates, so it cannot supply the missing M-78 Kummer bit. M-160's nontrivial six-atom squareclass is not identified with that Kummer kernel. Targeted literature search found no published cuboid-specific arithmetic comparison. Full audit: K3_K4_COMMON_TWIST_CROSSWALK_2026-12-11.md.
