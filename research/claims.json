@@ -14,6 +14,40 @@
   ],
   "claims": [
     {
+      "id": "M-148",
+      "statement": "For a hypothetical primitive perfect cuboid in the product-only/master-tuple normalization satisfying E1, with h1 the full prime-power content supported on primes dividing exactly one of x,y,z and R/H=r_+^2, L/H=r_-^2, one has gcd(h1,r_-)=gcd(h1,d_{++}) and gcd(h1,r_+)=gcd(h1,d_{+-}d_{-+}); hence gcd(h1,r_+r_-)=gcd(h1,g). The d_{--} channel contains no h1 prime. Coordinate-resolved formulas assign h1,x to d++/d-+, h1,y to d++/d+-, and h1,z to d++.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid in the product-only/master-tuple normalization, conditional on the E1/perfect-space-diagonal square condition. Not a theorem about arbitrary product-only triples without the full cuboid hypotheses.",
+      "evidence": "Complete hand proof by primewise support and valuation allocation. For p|h1 outside g, p|A and p∤qA, hence p∤D and p is absent from r+r-=gqAT. For p|g, the one-coordinate support forces the signed channel: d-- is impossible; x-only permits d++ or d-+; y-only permits d++ or d+-; z-only permits d++ only. Peschmann's G± square divisibilities place the signed channels into r±, and the exact product identity fixes the root valuations in the non-z-only cases. No computation, independent CAS verification, or Lean formalization is claimed.",
+      "depends_on": [
+        "M-41",
+        "M-44",
+        "M-147"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+        "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md",
+        "CROSS_GCD_TRIDENT_AND_ONE_PARTIAL_COORDINATE_2026-12-09.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "PRODUCT_ONLY_QA_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "The theorem is conditional on the E1 square case and does not prove E1 or perfect-cuboid nonexistence.",
+        "No computational or formal verification is claimed.",
+        "Novelty is candidate-new relative to the inspected sources and targeted exact-form searches only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_new_full_one_coordinate_E1_root_allocation_relative_to_inspected_corpus",
+        "confidence": "moderate",
+        "prior_art": "Peschmann arXiv:2605.00573, Remark 4.20 and Proposition 4.21, gives the signed Gaussian gcd square divisibilities and disjointness. Kantharr's PerfectCuboidResearch Lean source gives the product-only local support mechanism. The inspected sources do not state the joint h1-to-r± gcd formulas or their coordinate-resolved form.",
+        "limitations": [
+          "Candidate novelty is relative to the inspected corpus and targeted searches only.",
+          "No absolute priority or exhaustive bibliographic claim."
+        ]
+      }
+    },
+    {
       "id": "M-147",
       "statement": "In the M-146 product-only branch, h_{1,z}=gcd(q_A,d_{++})=:q_A^{++}. Under E1, q_A=q_A^{++}q_A^{+-}q_A^{-+}, gcd(q_A,r_-)=q_A^{++}=h_{1,z}, and gcd(q_A,r_+)=q_A^{+-}q_A^{-+}, for the coprime roots R/(q_Bq_C)=r_+^2 and L/(q_Bq_C)=r_-^2. Combining with M-141 gives gcd(Q,r_+r_-)=q_A*Delta_B*Delta_C and the root-by-root formulas gcd(Q,r_+)=q_A^{+-}q_A^{-+}d_{B,+}d_{C,+}, gcd(Q,r_-)=q_A^{++}d_{B,-}d_{C,-}, where d_{X,±}=gcd(q_X,r_±). Also z_{++}=q_A^{++}r_{++}^2.",
       "status": "hand_proof_in_scope",
