@@ -126,6 +126,7 @@ so the M-161 residual class is exactly
 \boxed{[ABC\,P\,EFG]=[abcZ].}
 \]
 Thus the six-atom class \([P]\) cancels completely in the target after the edge gcd decomposition. In particular, M-160's theorem that \(P\) has nontrivial odd squarefree part does **not** decide M-161's forced-squareclass question. The remaining question is whether the full perfect-cuboid equations force \(abcZ\) to be a square, force another fixed squareclass, or permit variation. The inspected theorem network supplies no such determination: M-15's related \(ABC\cdot Z\) integrality/square-factor statements are branch-conditional and do not prove a universal squareclass for \(abcZ\). No counterexample cuboid is known, so this is not evidence that the class varies.
+Moreover, the factors \(a,b,c\) cannot simply be declared coprime to \(Z\): M-153 exhibits an ordinary-edge/normalized-face-hypotenuse overlap in an Euler brick, and M-154 shows that the two relevant square conditions are locally compatible at such a balanced prime. Those results do not construct a perfect cuboid or prove the overlap occurs in one, but they rule out treating coprimality as an automatic local consequence.
 
 ### 4.2 The residual class has a restricted prime support
 
