@@ -231,3 +231,8 @@ M-91 also composes the fifth-factor map with M-28's sparse local edge image: its
 - **M-93 — omitted-character opposite-edge pairing.** The six genus-five half-function characters are paired by addition of the omitted triple character; the stabilizer is \(S_4\), and its six-point action is the natural K4 edge action. See GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
 - **M-94 — shared triangle-incidence factorization.** The physical derived-triangle character map \(T\) and the genus-five fifth-factor map \(\Phi\) both factor through the same K3 vertex-edge incidence matrix \(H\): \(T=HO\), \(\Phi=H\Pi\). Their compressed common-twist kernels agree, but their arithmetic inputs are not identified. See PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md.
 - **M-95 — legacy Gaussian twist to physical matching class.** The old twist coordinate \(c_1=[(B+iC)/(D-A)]\) is exactly \([2eq_A]\) or \([eq_A]\), selected by the 2-adic ordering of \(B,C\); it is the physical opposite-edge class \(Z=[eq_A]\) with the Gaussian unit correction. See LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md.
+
+
+## Component crosslink M-96 (2026-12-10)
+
+For \(p=3,5\), the legacy twist support window from M-95 is \(\{e,q_A\}\), while M-92 forces any such prime dividing a fifth-factor weighted sum \(VE\pm UG\) to divide \(B\), whose atom window is \(\{v,e,q_B\}\). Their intersection is only \(e=\gcd(B,C)\). At \(p=5\), M-75's unique-atom theorem gives the full six-atom possibility table; at \(p=3\), q-atoms are units. This is support localization only, not a local obstruction. See LEGACY_TWIST_FIFTH_FACTOR_3_5_SUPPORT_INTERSECTION_2026-12-10.md.
