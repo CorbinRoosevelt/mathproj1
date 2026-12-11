@@ -680,3 +680,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Modular \(X(8)\) parameter bridge
 - [M-101 exact legacy/\(X(8)\) parameter identification](../LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md) — the legacy Gaussian parameter equals the modular \(X(8)\) parameter, and their three twist classes are an explicit permutation with a factor of 2.
+
+
+## Exceptional-prime modular support
+- [M-102 modular \(X(8)\) support table](../LEGACY_GAUSSIAN_X8_EXCEPTIONAL_PRIME_SUPPORT_2026-12-10.md) — transports the 3/5 weighted-sum support results into modular twist and quarter-character coordinates.
