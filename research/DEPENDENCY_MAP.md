@@ -1,3 +1,7 @@
+## M-167: nine-area / physical-support complement
+
+M-142 gives the nine primitive area coordinates; M-75 gives the exhaustive six-atom support types; M-107 identifies the odd squarefree physical support and its odd total matching-leg valuation; M-163 says the nine-hypotenuse product meets that support exactly in rad(D). For each support type, direct valuation of the M-142 area formulas gives a positive product valuation: 6a for singleton-edge support; 6 max(r,s)+min(r,s) for an ordinary edge atom when r+s is odd; 3d for singleton-D; and 6a-2d or a+3d on diagonal atom XD according as a>d or d>a. Thus gcd(N_odd, product of nine areas)=N_odd, and the area/hypotenuse support partition is exact. The balanced ordinary-edge case r=s is excluded from N_odd because r+s is even; this avoids the M-153 balanced-prime caveat. No E1 or cuboid obstruction follows. Full proof: NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md.
+
 ## Cross-theorem: M-75 / M-80 / M-110 six-atom odd-prime budget
 
 Let A be the odd edge and B,C the even edges. M-75 gives pairwise-coprime atoms with A divisible by u v q_A, B by v e q_B, and C by u e q_C. M-80 gives odd-prime counts at least 3,2,2 on A,B,C. Adding the three incidence inequalities yields
