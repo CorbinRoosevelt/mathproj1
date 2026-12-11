@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "96ce323c698467cbbcb90ca7ec241c83f982b6a3",
-  "count": 249,
+  "count": 251,
   "entries": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -1495,6 +1495,18 @@
       "path": "weighted_valuation_star_audit.py",
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
+      "category": "computational_script"
+    },
+    {
+      "path": "THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md",
+      "blob_sha": "04035341a19996ef2daf54c5fa0f6e1d73142692",
+      "size_bytes": 6209,
+      "category": "research_note"
+    },
+    {
+      "path": "three_face_inert_parity_audit.py",
+      "blob_sha": "d2a8522acba7508b8226c1117c1d5cd5605065c6",
+      "size_bytes": 1250,
       "category": "computational_script"
     }
   ],
