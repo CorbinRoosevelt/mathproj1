@@ -724,3 +724,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Four-star product valuation decoder (M-114)
 - [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](../FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) — exact four-coordinate aggregate valuation profile; recovers prime support, leader, and endpoint valuations.
 - [four_star_product_valuation_audit.py](../four_star_product_valuation_audit.py) — bounded regression of the M-114 decoder (800 admissible local states through endpoint valuation 16).
+
+
+## Five-prime common-core constraint (M-115)
+- [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md) — conditional synthesis of M-110 and M-114: at least five odd primes divide all four vertex-star products simultaneously.
