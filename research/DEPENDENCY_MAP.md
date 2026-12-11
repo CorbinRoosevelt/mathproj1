@@ -482,3 +482,21 @@ See WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md.
 The six M-89 half-function characters omit exactly \(\chi_{UVW}\). Adding this character pairs \(\chi_U\leftrightarrow\chi_{VW}\), \(\chi_V\leftrightarrow\chi_{UW}\), and \(\chi_W\leftrightarrow\chi_{UV}\). M-88 identifies the pairs with opposite edges \(BE/GD\), \(BG/ED\), and \(BD/EG\) of the second K4. These are exactly the three pairs collapsed by M-91's fifth-factor map on the M-28 one-hot local states. The stabilizer of \(\chi_{UVW}\) in \(GL(3,2)\) is \(S_4\), with its natural six-edge permutation action. Thus the fifth-factor opposite-edge quotient is the quotient by the omitted triple-character involution on the six retained characters. M-46's four-quotient map still separates the seven admissible local states.
 
 The physical atom K4 in M-84 and the genus-five second K4 in M-88 therefore carry isomorphic abstract S4 edge modules, but no equivariant arithmetic map between their edge labels has been constructed. Do not identify the two K4 bit-vectors or infer a map to Gaussian orientations. Full proof and audit: GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md.
+
+
+## M-94 cross-program factorization
+
+\[
+\begin{array}{ccc}
+\text{physical atoms }x & \xrightarrow{O} & \text{three opposite-edge classes }(X,Y,Z)\\
+& & \downarrow H\\
+& & (K_A,K_B,K_C)
+\end{array}
+\qquad
+\begin{array}{ccc}
+\text{genus-five sum edges }s & \xrightarrow{\Pi} & \text{three opposite-edge parities }(\eta_1,\eta_2,\eta_3)\\
+& & \downarrow H\\
+& & \text{fifth-factor Kummer output }\Phi(s)
+\end{array}
+\]
+The same triangle-incidence matrix \(H\) occurs in both diagrams. The first compression is M-20/M-22; the second is M-91/M-93. The exact alignment of matching-class labels is M-94. The diagrams are parallel but their inputs are not identified: the open dotted bridge is a valuation-sensitive arithmetic map \(Ox\leftrightarrow\Pi s\), requiring the six sum/difference cancellation identities and the singleton-B case. M-94 adds no edge to the implication chain leading to E1 or nonexistence.
