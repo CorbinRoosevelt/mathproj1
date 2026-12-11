@@ -32,6 +32,11 @@ records x<-v, y<-u, z<-q_A. Exact F2 elimination gives rank([M;P])=5 and
 \]
 Thus product-only information detects two of the three old incidence-kernel directions, leaving exactly the even-edge common atom times the two even-edge E1 cross-gcds as the blind formal class. This is a linear-algebra statement only: it does not determine actual valuations, the half-angle index, or a signed Delta factor. See `ATOM_VISIBILITY_MATRIX_2026-12-09.md` and claim M-19.
 
+
+## 1.2 Four-star decoder to Gaussian body-orientation activation (M-116)
+
+M-114's four star valuations recover, for each odd p dividing N_odd, the support type, supporting K4 edge, valuation leader, and endpoint weights. M-116 composes this inverse decoder with the three body Gaussian norms D/q_A,D/q_B,D/q_C. The active body-orientation mask is empty on singleton A/B/C and ordinary-edge support; all three are active on singleton D; on a diagonal edge XD, the two orientations other than X are always active and alpha_X is active exactly when D is the valuation leader. The corresponding Gaussian prime exponent total is 2v_p(D/q_X). On diagonal support AD/BD/CD, the two always-active orientations are also the pair entering the M-35 torsion character products. This is an exact cross-model activation theorem, not a sign decoder or a contradiction.
+
 ## 1.1 Five-prime star concentration (M-113)
 
 Conditional on M-110 (M-80 plus Korec 1992, Theorem 5.1), the four pairwise-coprime leader factors satisfy
