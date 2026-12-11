@@ -1,3 +1,18 @@
+## M-151 — exact area/triple-incidence compatibility
+
+**Statement.** In the ordered M-146 product-only branch, for every n|h1,
+\[
+\mathscr J(n)n_x^{18}n_y^{18}\gcd(n_x,g_v)^9\gcd(n_y,g_u)^9
+=\mathscr E_{\mathcal A}(n)^3\gcd(n_x,x_E)^{18}\gcd(n_y,x_F)^{18}\gcd(n_z,\Delta_A)^5,
+\]
+where \(\mathscr E_{\mathcal A}\) is the M-149 nine-area energy and \(\mathscr J\) is the M-150 81-term triple-incidence energy. Equivalently the ratio is the product of the two ordinary-edge rational correction factors to the ninth power, times \(\gcd(n_z,\Delta_A)^5\).
+
+**Proof/evidence.** Immediate exact substitution of the complete hand-proved M-149 and M-150 formulas. No independent computation or Lean formalization is claimed.
+
+**Literature assessment.** Targeted searches for perfect-cuboid triple gcds and primitive triangle area/hypotenuse incidence did not locate the compatibility identity. Inspected adjacent sources: Peschmann (2026), Dragan (2014), Plick (2017), Colman (1992), and AMRAL's body-diagonal/common-hypotenuse work. Candidate-new relative to inspected corpus only; no absolute priority claim.
+
+**Limit.** Exact cross-theorem identity, not an independent obstruction. Does not prove E1, eliminate the ordered product-only branch, force T square, or prove nonexistence. Full proof: [M-151](../PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md).
+
 ## M-150 — product-only content / area / hypotenuse triple-incidence energy
 
 **Statement.** In the ordered M-146 product-only branch, for n|h1, define \(\mathscr J(n)=\prod_{U\in\mathcal A_9,K\in\mathcal H_9}\gcd(n,U,K)\). Then
