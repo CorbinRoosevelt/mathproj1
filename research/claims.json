@@ -1577,6 +1577,31 @@
         "The chosen matching-set alignment is not canonical from the physical equations.",
         "The result does not identify Kummer bits with Gaussian orientations or prove E1."
       ]
+    },
+    {
+      "id": "M-95",
+      "statement": "For the legacy Gaussian cuboid coordinate s=(B+iC)/(D-A), the rational twist squareclass c1=[s] is exactly [2 e q_A] when v2(B)<v2(C), and [e q_A] when v2(C)<v2(B), where e=gcd(B,C) and q_A=gcd(A,G)=gcd(A,D). Thus c1 is the physical opposite-edge class Z=[e q_A], with a factor of 2 selected by the 2-adic orientation of the even edges.",
+      "status": "hand_proof_in_scope",
+      "scope": "Primitive cuboid parity normalization A,D odd and B,C even; uses only G^2=B^2+C^2 and D^2=A^2+G^2. Exact squareclass identity, not a nonexistence result.",
+      "evidence": "Hand proof from gcd(D+A,D-A)=2q_A, coprime square factorization of D±A, and the two Gaussian square orientations of the primitive triangle (B/e,C/e,G/e). Finite exact audit over 1,702 independent primitive-triangle pairs checks both orientations.",
+      "depends_on": [
+        "M-20",
+        "M-75",
+        "M-76"
+      ],
+      "source_files": [
+        "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
+        "legacy_gaussian_twist_atom_crosswalk_audit.py",
+        "cuboid/model.py",
+        "docs/20_status.md",
+        "OPPOSITE_EDGE_SQUARECLASS_QUOTIENT_2026-12-09.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "Only c1=[s] is identified; exact atom formulas for c2=[s^2+1] and c3=[s^2-1] remain open.",
+        "No equivalence is established between the legacy genus-17 twist-cover Selmer set and the newer genus-five Kummer map.",
+        "The finite audit is a consistency check; the universal statement rests on the hand proof."
+      ]
     }
   ],
   "consolidation": {
