@@ -452,6 +452,36 @@ expresses the weighted fifth-factor inputs in terms of the six unweighted Kummer
 **M-91 local-image corollary.** Composing the fifth-factor linear map with M-28's zero-or-one-hot six-edge local image gives a rank-two map: BE and GD have the same fifth-factor shift 011; BG and ED give 101; BD and EG give 110. It is the quotient of the six sum-K4 edges by opposite-edge pairing. M-46's four-quotient map remains injective on the seven local states, so the fifth factor is a coarser fingerprint, not extra local discrimination.
 
 
+### M-92 — odd total valuation of the six matching-triangle legs
+
+For every odd prime p dividing N=sf(ABCD/2), the product of the six matching-triangle normalized legs has odd p-adic valuation. In singleton support the total is 3r; on a two-vertex atom support with endpoint valuations r>s it is (r+s)+2(r-s)=3r-s, which is odd because r+s is odd. Consequently gcd(N_odd, product of the six normalized legs)=N_odd, and dividing the product by N_odd leaves even valuation at every prime of N. This is a scalar weighted corollary of M-83, not a nonexistence obstruction; primes outside N and p=2 are uncontrolled. See ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md and its bounded audit.
+
+
+### M-94 — four-prime equality rigidity
+
+Assume the externally source-inspected M-80 edge-prime theorem and suppose \(\omega(N_{\rm odd})=4\). Then exactly one of the four primes is supported on a single one of \(A,B,C\), and it must also divide \(D\); the other three primes each divide exactly two of \(A,B,C\). Hence \(D=p_D^d\), exactly one diagonal gcd atom \(q_X=\gcd(X,D)>1\), and \(p_D\equiv1\pmod4\). Up to swapping the even edges, the three pair-support primes have patterns \(\{AB,AC,BC\}\), \(\{AB,AC,AC\}\), or \(\{AB,AB,AC\}\). This is a conditional classification of the equality case, not a proof that \(\omega(N_{\rm odd})\ge5\) and not a nonexistence theorem. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its exhaustive support audit.
+
+
+### M-95 — conditional five-prime lower bound for the odd area class
+
+Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies \(\omega(N_{\rm odd})\ge5\). M-93 gives the four-prime lower bound; M-94 shows that equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. The Korec theorem is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+### M-95 — conditional five-prime lower bound for the odd area class
+
+Assuming M-80's edge-prime lower bounds and Korec 1992 Theorem 5.1, every hypothetical primitive perfect cuboid satisfies \\(\\omega(N_{\\rm odd})\\ge5\\). M-93 gives the four-prime lower bound; M-94 shows that equality would force the body diagonal to be a prime power; Korec excludes prime-power body diagonals. The Korec theorem is prior art, and M-80 remains an external source-inspected but not locally rebuilt dependency. This is a conditional cross-source global constraint, not a nonexistence proof. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
+
+
+### M-96 — orientation-sensitive inert-prime parity in the fifth elliptic half
+
+For each normalized primitive face triangle, the odd prime divisors of the signed odd-leg-square minus even-leg-square are all (1) or (7mod8). The parity of the total (7mod8) exponent in the absolute value is (1) exactly when the odd leg is shorter. On the A-C face, the M-90 exceptional weighted pair (K_{UV}^{\pm}=VE\pm UG) inherits
+\[
+\sum_{p\equiv7\ (8)}\big(v_p(K_{UV}^+)+v_p(K_{UV}^-)\big)
+\equiv 1_{\{C>A\}}\pmod2.
+\]
+This is an exact, branch-independent necessary condition for a hypothetical primitive perfect cuboid, coupled to the fifth elliptic-half coordinate. It does not imply the inert prime divides (N) or any physical gcd atom and is not a contradiction. See `EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md` and `exceptional_weighted_sum_inert_prime_audit.py`.
+
+
 ## M-94 — shared K3 incidence operator across the physical and genus-five K4s
 
 The physical opposite-edge compression \(O\) and the genus-five opposite-edge compression \(\Pi\) are followed by the **same** matrix
