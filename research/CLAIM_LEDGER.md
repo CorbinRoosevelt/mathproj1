@@ -1,3 +1,11 @@
+## M-135 — complete two-adic residual-coordinate dichotomy
+
+**Statement.** For every hypothetical primitive perfect cuboid, if δ₂=|v₂(B)-v₂(C)|, then εE≡εF (mod 8) and εEεG≡5 (mod 8) for δ₂=2, while εEεG≡1 (mod 8) for δ₂≥3. Thus the only residual triples modulo 8 are (1,1,5) or (5,5,1) at gap 2, and (1,1,1) or (5,5,5) at gap at least 3. The (5,5,1) and (5,5,5) alternatives are automatically nonsingular for the matching/face gcd matrix.
+
+**Evidence/status.** Complete hand proof in `COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md`, combining M-127, M-133, and the common 2-adic type of the two matching hypotenuses. Targeted review inspected Roberts (2010), Plick (2017), and AMRAL R26; no exact full residual-coordinate dichotomy was located. Candidate novel cuboid-specific synthesis only; not an absolute priority certificate.
+
+**Limit.** This is a strict necessary condition, not an elimination. The singular alternatives and the nonsingular (1,1,1)/(1,1,5) residual strata remain possible.
+
 ## M-134 — singular matching/face core two-adic rigidity
 
 **Statement.** For a hypothetical primitive perfect cuboid, put δ₂=|v₂(B)-v₂(C)|. If the M-124 matching/face gcd matrix is singular, then δ₂=2 implies εE=εF=1 and εG≡5 (mod 8), while δ₂≥3 implies εE≡εF≡εG≡1 (mod 8). In the δ₂=2 case, εG>1 and has a prime divisor 5 (mod 8).
