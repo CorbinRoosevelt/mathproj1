@@ -1,4 +1,4 @@
-- RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md — M-129, resonance-prime-power progression 1 mod 4p^k for all six residual coordinates and sharp quadratic/cubic determinant-gap amplification.
+- RESONANCE_AMPLIFIED_SMITH_DETERMINANT_GAP_THEOREM_2026-12-11.md — M-129, full resonance-divisor progression 1 mod 4J for all six residual coordinates and sharp quadratic/cubic determinant-gap amplification.
 - E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md — M-128, common E1/dual-Smith resonance divisor; simultaneous determinant divisibility and localization to D-leading qB/qC atoms with doubled valuation threshold.
 
 - NINE_TRIANGLE_RESIDUAL_CORE_SMITH_FORM_AND_DETERMINANT_GAP_THEOREM_2026-12-11.md — M-127, Smith normal forms of the two residual cross-network cores; 1 mod 4 residual-coordinate theorem, square divisibility, and sharp 32/944 determinant gap.
