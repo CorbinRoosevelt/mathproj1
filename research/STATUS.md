@@ -1,4 +1,8 @@
 # Research status — canonical snapshot
+## Latest cross-model theorem: four-star/Gaussian activation (M-116)
+
+Added M-116, an exact branch-independent theorem mapping the four vertex-star prime valuations to the active subset of the three primitive Gaussian body-triangle representations. The star decoder recovers the physical support and valuation leader; the active mask is empty for singleton A/B/C and ordinary-edge support, full for singleton D, and on diagonal edge XD consists of the two non-X body triangles plus alpha_X precisely when D is the leader. It also determines the exact total Gaussian exponent 2v_p(D/q_X), while leaving the conjugate orientation bit unresolved. On diagonal atoms, the two guaranteed active body orientations are exactly those appearing in the existing signed torsion-character formulas. Literature search found no exact statement of this cross-model activation dictionary; standard Gaussian UFD and individual Pythagorean-triangle ingredients are prior art. This is a repository-level candidate novelty, not an external priority certificate and not a nonexistence result. Full proof: FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md.
+
 
 ## Sweeping research-tool literature crosswalk (2026-12-10)
 
