@@ -155,12 +155,7 @@ M-20 then places \(Z\) in the same three-coordinate system as \(X,Y\), while the
 
 ## 5. What remains open
 
-- This computes \(c_1=[s]\) only. It does not yet give exact atom formulas for \(c_2=[s^2+1]\) and \(c_3=[s^2-1]\).
-- It does not identify the older genus-17 twist-cover Selmer set with the newer genus-five Kummer map.
-- It uses only the two right-triangle identities \(G^2=B^2+C^2\) and \(D^2=A^2+G^2\); it does not use the other two face-diagonal square conditions, so it is a necessary coordinate identity rather than a perfect-cuboid obstruction.
-- No bound on \(e,q_A\), no finiteness result, and no nonexistence result follows.
 
-The next worthwhile target is to derive \(c_2,c_3\) from the other two physical Gaussian triangles and determine whether the full legacy twist triple \((c_1,c_2,c_3)\) is a permutation/twist of the three opposite-edge classes \((X,Y,Z)\). Stop if the exact formulas require assumptions not present in the model or merely reproduce an already-recorded relabeling identity.
 
 ## 6. Crosslinks
 
