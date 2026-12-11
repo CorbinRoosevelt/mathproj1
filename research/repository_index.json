@@ -395,7 +395,7 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "2bc25f6ee0a43c9de01c9bd1d4bd9cbfb73433d7",
+      "blob_sha": "47325a32ac1aad5dd0bfc6b28ded8452b1051167",
       "size_bytes": 53978,
       "category": "knowledge_base"
     },
@@ -1344,8 +1344,8 @@
     {
       "path": "GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md",
       "category": "research_note",
-      "blob_sha": "d24af8ecd6f0c440ad8895b3ff97d25f02e35dba",
-      "size_bytes": 12208
+      "blob_sha": "c9db5b4e801a2d7a21fad618e7a64e0c0ec7e4ad",
+      "size_bytes": 12644
     },
     {
       "path": "GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md",
@@ -2021,14 +2021,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "20020fd0313aaefb9a1a033d6df5705578a86194",
-      "size_bytes": 77052,
+      "blob_sha": "1ceb7255a7a663c6efe888873f0d0dd5db03a3d7",
+      "size_bytes": 77374,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "cfe07e4484a411b8b5210b79970c89a9342238d4",
-      "size_bytes": 146118,
+      "blob_sha": "ed8583fff5a114721978f3a74ced8cd41f125f50",
+      "size_bytes": 147055,
       "category": "knowledge_base"
     },
     {
