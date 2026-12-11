@@ -742,3 +742,8 @@ Let \(\mathfrak G_9\) be the product of the 36 pairwise gcds among the nine prim
 \mathfrak G_9=(DZ)^3R^4\gcd(Q,T),\qquad R=\gcd(h_A,h_B,h_C),\quad \gcd(R,\gcd(Q,T))=1.
 \]
 After dividing by the M-121 product of all nine hypotenuses, the squarefree kernel of the normalized pairwise-gcd product is exactly \(\operatorname{sf}(\gcd(Q,T))\). This is a structural aggregate of M-121/M-123/M-124, not an obstruction. Full proof and literature boundary: NINE_TRIANGLE_36_PAIR_GCD_ENERGY_THEOREM_2026-12-11.md.
+
+
+## M-126: cross-network gcd-matrix determinants
+
+Refining M-123, put \(\Delta_X=\gcd(q_X,T)\), \(\Delta=\gcd(Q,T)\), and \(\lambda_X=q_X/\Delta_X\). Then \(\det C_{FB}=\Delta\Phi(\lambda_A,\lambda_B,\lambda_C)\). Refining M-124, put \(R=r_{EF}r_{EG}r_{FG}\) and \(\epsilon_E=x_E/(r_{EF}r_{EG})\), \(\epsilon_F=x_F/(r_{EF}r_{FG})\), \(\epsilon_G=x_G/(r_{EG}r_{FG})\). Then \(\det C_{MF}=R^2\Phi(\epsilon_E,\epsilon_F,\epsilon_G)\), where \(\Phi(r,s,t)=1-rs-rt-st+2rst\). For positive integers \(\Phi\ge0\), with equality iff at least two inputs equal 1; for odd inputs it is even. Hence the two cross-network matrices are positive-semidefinite? **No such claim is made**; only their determinants are nonnegative, with exact singularity criteria. Full proof: NINE_TRIANGLE_CROSS_GCD_MATRIX_DETERMINANT_THEOREM_2026-12-11.md.
