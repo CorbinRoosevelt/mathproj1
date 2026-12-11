@@ -465,3 +465,7 @@ M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum
 ## Four-prime equality rigidity
 - FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md — M-94; conditional classification of the equality case omega(N_odd)=4. Forces D to be a pure power of the unique diagonal-spoke prime p congruent to 1 mod 4 and leaves exactly three pair-support patterns up to swapping the even edges.
 - four_prime_equality_rigidity_audit.py — exhaustive support enumeration for the three M-94 equality patterns; no cuboid realization claim.
+
+
+## Five-prime global lower bound
+- FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md — M-95; combines M-80/M-93 edge-prime incidence, M-94 equality rigidity, and Korec 1992 Theorem 5.1 to force omega(N_odd)>=5 conditionally.
