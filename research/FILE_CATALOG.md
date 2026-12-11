@@ -1,3 +1,6 @@
+## M-87 global local-twist selector
+- [Two-factor selector theorem](../M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md) — the two normalized M-87 ratios define global integers \(C_+=\gcd(X_1,X_2)\), \(C_-=\gcd(Y_1,Y_2)\). Every odd q_A prime in M-87's Kummer-T scope divides exactly one, with \(\tau_p=+1\) on \(C_+\) and \(-1\) on \(C_-\); \(\gcd(C_+,C_-)\mid2\). This is a global support selector, not a quadratic character or E1 obstruction.
+
 ## M-87 local twist / early K3 gauge crosswalk
 - [Cross-era scan](../M87_K3_COMMON_TWIST_COMPLETION_CROSSWALK_2026-12-11.md) — M-42's q_A torsion product and M-87's two Gaussian/half-angle sign equations complete to the same K3 pairwise-sum matrix as M-20/M-94. The diagonal kernel is the same abstract gauge direction, but no arithmetic identification with M-91's global genus-five all-six twist is established. No new M-number.
 
