@@ -2,6 +2,12 @@
 
 **Problem status:** the unrestricted perfect-cuboid problem remains open. This repository is a combined research archive, not a claim that every recorded argument is correct or that the conjecture has been resolved.
 
+> [!IMPORTANT]
+> **LLM / AI-AGENT BRANCH POLICY — READ BEFORE MAKING ANY CHANGE**
+>
+> **All repository updates MUST be committed directly to `main`. Treat every other branch as READ-ONLY.** Do not create, switch to, push, merge from, or otherwise write to another branch. Do not use another branch as a staging area. Before editing, read this policy and inspect the current state of `main`; make changes against the latest `main` contents. If direct writes to `main` are unavailable or blocked, stop and report the limitation—do not silently fall back to another branch or open a feature branch. Preserve existing work and verify each update on `main` after writing.
+
+
 ## Start here
 
 - [Current research status](research/STATUS.md) — active priorities, established results, and open bottlenecks.
