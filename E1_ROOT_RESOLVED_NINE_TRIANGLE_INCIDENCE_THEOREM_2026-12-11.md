@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-145  
-**Status:** exact hand-proved cross-interface theorem, conditional on a hypothetical primitive perfect cuboid satisfying the master-tuple E1 square condition. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. It does not prove E1 or cuboid nonexistence.
+**Status:** exact hand-proved theorem for every hypothetical primitive positive perfect cuboid with integral face and space diagonals. Candidate-new synthesis relative to the inspected literature; not an absolute priority claim. It does not prove E1 or cuboid nonexistence.
 
 ## 1. Setup
 
@@ -24,7 +24,7 @@ For the master tuple, write the two Brahmagupta factors as
 R_E=W_1W_2+V_1V_2,\qquad
 L_E=W_1W_2-V_1V_2.
 \]
-Under E1, M-44/M-141 give
+The hypothetical perfect-cuboid square condition (the square case ruled out by Conjecture E1) and M-44/M-141 give
 \[
 R_E=H r_+^2,\qquad L_E=H r_-^2,qquad
 \gcd(r_+,r_-)=1.
@@ -39,7 +39,7 @@ d_{X,-}=\gcd(q_X,r_-).
 
 ## 2. Theorem (M-145)
 
-For every hypothetical primitive positive perfect cuboid satisfying E1, the following statements hold.
+For every hypothetical primitive positive perfect cuboid, the following statements hold.
 
 **(a) Four-way coprime allocation.** The four integers
 \[
@@ -171,7 +171,7 @@ The roots are coprime, so all of the \(p\)-power in \(r_+r_-\), and in particula
 
 ## 4. Why this is a cross-network theorem
 
-M-141 identifies the E1 square roots with the q_B/q_C overlap \(\Delta_B\Delta_C\) in the body-diagonal network, and M-144 separately gives all 18 area–hypotenuse incidence margins. Neither statement alone says that two distinct area rows measure the same root-labelled overlap while two body-hypotenuse columns recover its B- and C-atom components as exact squares. M-145 supplies that interface.
+M-141 identifies the square roots forced by a hypothetical perfect cuboid with the q_B/q_C overlap \(\Delta_B\Delta_C\) in the body-diagonal network, and M-144 separately gives all 18 area–hypotenuse incidence margins. Neither statement alone says that two distinct area rows measure the same root-labelled overlap while two body-hypotenuse columns recover its B- and C-atom components as exact squares. M-145 supplies that interface.
 
 The result is a **necessary-condition detector**, not a contradiction. The four root-labelled divisors may be nontrivial or trivial; the theorem does not force \(J>1\), choose the global signs of the E1 roots, prove E1, or eliminate any cuboid stratum. Its potential value is that any future E1 obstruction must be compatible simultaneously with (5), (7), and the primewise Smith allocation in (d).
 
