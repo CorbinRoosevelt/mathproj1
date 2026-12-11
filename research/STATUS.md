@@ -1,3 +1,7 @@
+## M-162 — congruent-number product versus six-leg / nine-hypotenuse quotient
+
+M-76 proves [t1t2t3]=[N], while M-161 proves [L6/prod(H9)]=[2NDZ]. Their quotient is [2DZ]. Since D and Z are odd, v2(2DZ)=1, so this is always a nontrivial squareclass: the two products are never squareclass-equal. The odd part [DZ] is not shown constant. Targeted literature search found the congruent-number and cuboid product frameworks separately, but no exact comparison. Exact hand-proved cross-family identity only; no E1 or nonexistence conclusion. Full note: [M-162](../CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md).
+
 ## M-160 — quarter-character / nine-network squareclass synchronization
 
 The early M-100 and late M-159 theorems both have fixed squareclass 2. Dividing their identities gives [Pi_A G_3/(W_AW_BW_C)]=[P], where P=uveq_Aq_Bq_C is the six-atom product, Pi_A is the nine primitive area product, and G_3 is the three-fold gcd energy of the nine primitive hypotenuses. The external yachi/lean-playground theorem `IsPerfectCuboid.gcd_prod_ne_two_pow_mul_sq` proves P is never 2^k times a square, so the odd squarefree part of this ratio is nontrivial. The ratio identity is an exact hand-proved synthesis; the nontriviality input is source-inspected external Lean, not rebuilt here. Candidate-new relative to inspected sources only; no E1 or nonexistence conclusion. Full note: [M-160](../QUARTER_CHARACTER_NINE_NETWORK_SQUARECLASS_SYNCHRONIZATION_2026-12-11.md).
