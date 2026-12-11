@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ec3a198ed62146bdf0246a1447c175259d0d7cb8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 250,
+  "count": 251,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -78,6 +78,20 @@
       "size_bytes": 3952,
       "kind": "verification_script",
       "description": "Metadata audit that verifies all 54 original M component claims map exactly once through the archived 12- and 8-family intermediate layers to 7 active overarching theorem families, and that supporting-file references are preserved."
+    },
+    {
+      "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
+      "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
+      "size_bytes": 8241,
+      "kind": "research_note",
+      "description": "M-168: incidence-level identification of the genus-five U,V,W S3 with the point-stabilizer S3 in the cuboid-surface S4; B-star and sum-K4 equivariance, with arithmetic non-identification caveat."
+    },
+    {
+      "path": "BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md",
+      "blob_sha": "0366b792815c9ffaa2eb03ce028196b9ec136341",
+      "size_bytes": 9351,
+      "kind": "research_note",
+      "description": "Cross-era false-positive audit comparing M-156 secondary Euclid factor valuation with M-171 balanced 81-entry cross-gcd correction parity."
     },
     {
       "path": "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
@@ -1473,6 +1487,13 @@
       "kind": "python_source"
     },
     {
+      "path": "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md",
+      "blob_sha": "69db6f793076b7cbd4ae9be0d43a864648153ac4",
+      "size_bytes": 8037,
+      "kind": "research_note",
+      "description": "M-174: exact two-adic recovery of the smaller/larger even-edge valuation parities from M-100's individual quarter-character and M-173's eighteen-network quotient; distinguishes this from a false inference using only the total quarter-character product."
+    },
+    {
       "path": "unified_prime_fingerprint_audit.py",
       "blob_sha": "68bb73e2e648da93c60dd6e76451298e429445bf",
       "size_bytes": 3060,
@@ -1573,20 +1594,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "B_STAR_S3_STABILIZER_KUMMER_K4_CROSSLINK_2026-12-11.md",
-      "blob_sha": "21bfba4ee71170f8bb8fd21f442fb3c4ef7f14b3",
-      "size_bytes": 8241,
-      "kind": "research_note",
-      "description": "M-168: incidence-level identification of the genus-five U,V,W S3 with the point-stabilizer S3 in the cuboid-surface S4; B-star and sum-K4 equivariance, with arithmetic non-identification caveat."
-    },
-    {
-      "path": "TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md",
-      "blob_sha": "69db6f793076b7cbd4ae9be0d43a864648153ac4",
-      "size_bytes": 8037,
-      "kind": "research_note",
-      "description": "M-174: exact two-adic recovery of the smaller/larger even-edge valuation parities from M-100's individual quarter-character and M-173's eighteen-network quotient; distinguishes this from a false inference using only the total quarter-character product."
     }
   ]
 }
