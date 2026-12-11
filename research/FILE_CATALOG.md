@@ -1,3 +1,7 @@
+## Nine-area higher gcd-energy spectrum
+
+- [Complete local-profile spectrum](../NINE_TRIANGLE_AREA_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact all-k subset-gcd energies for the nine primitive areas, with exhaustive local profiles for singleton-edge, singleton-D, unequal/balanced ordinary-edge, and diagonal-atom support. Includes M-171 balanced overlaps. Full spectrum exists from local data; compression to common content \(\Gamma\) alone is false. No E1/nonexistence consequence; candidate novelty only.
+
 ## Nine-area higher gcd-energy duality — false-positive audit
 
 - [Local-profile audit](../NINE_AREA_HIGHER_GCD_ENERGY_DUALITY_AUDIT_2026-12-11.md) — compares M-140's complete nine-hypotenuse gcd-energy spectrum with M-142's nine-area content theorem. The hoped-for area spectrum controlled only by \(\Gamma\) is false: two unbalanced ordinary-atom profiles with the same \(v_p(\Gamma)=1\) give area pair-energy exponents 39 and 69. This is a local-data obstruction, not a global cuboid counterexample; a richer area-side spectrum may still exist. No new M-number or E1/nonexistence result.
