@@ -302,3 +302,18 @@ M-114 compresses the six M-83 normalized-leg valuations into four incident-star 
 Q_X=\prod_{Y\ne X}L_{XY}.
 \]
 For each odd \(p\mid N_{\rm odd}\), their valuation profile is \((3r,r,r,r)\) for singleton support at leader \(X\), or \((3r-s,r+s,r-s,r-s)\) for atom support \(\{X,Y\}\) with leader \(X\). The unique maximum and second level recover the two support vertices; the levels recover the exact positive endpoint valuations. All four valuations are positive odd, hence N_odd divides gcd(Q_A,Q_B,Q_C,Q_D). This is a four-coordinate injective decoder on the admissible local valuation states, not a new Kummer obstruction. See [FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md](FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md) and [its bounded audit](four_star_product_valuation_audit.py).
+
+
+## E1 parameter-product gcd corollary (within M-79)
+
+The new exact cross-content law is
+\[
+S^2=f_1,\qquad \boxed{\gcd(S,abmn)=q_Bq_C}
+\]
+for every hypothetical perfect cuboid in the standard master tuple. It follows because
+\[
+S^2+(V_1V_2)^2=(W_1W_2)^2,
+\quad \gcd(W_1W_2,V_1V_2)=q_Bq_C,
+\quad V_1V_2=4abmn.
+\]
+Thus the q_B/q_C atoms are exactly the prime-power common content of S and the four Euclid parameters. Alongside M-39/M-40's (gcd(S,U_1U_2)=gq_A), this gives a two-channel exact gcd fingerprint for the E1 square root. This is a derived corollary within M-79, **not** an eighth active theorem family and not an independent obstruction. See [the theorem note](E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md) and [its exact audit](e1_parameter_product_gcd_audit.py).
