@@ -114,6 +114,19 @@ Then
 \]
 This is M-142's local vector. Its all-level energies are given explicitly by (2), using the threshold profile of this displayed nine-tuple. In particular, k=1 gives \(6\max(r,s)+h\), and k=2 gives the pair-energy exponent computed from the same tuple.
 
+### (Z) Matching-square-root support outside the physical atoms
+
+For an odd prime with \(p\mid Z=x_Ex_Fx_G\), but with p on none of the six physical atoms, put
+\[
+\alpha=v_p(x_E),\quad\beta=v_p(x_F),\quad\gamma=v_p(x_G).
+\]
+The established coprimality \(\gcd(x_E,x_F,x_G)=1\) gives \(\min(\alpha,\beta,\gamma)=0\). The area vector is
+\[
+\boxed{c(p)=(0,0,0;\ \gamma,\beta,\alpha;\ 0,0,0).}
+\tag{Z}
+\]
+Its all-level contribution is given by the threshold formula (2). This covers both one-coordinate and two-coordinate matching overlap, including the primes that feed M-140's invariant R. It is distinct from the balanced ordinary-atom case, where p also divides one of u,v,e.
+
 ### (B) Balanced ordinary edge atom, including M-171 overlap
 
 For example, p divides \(v\) and
