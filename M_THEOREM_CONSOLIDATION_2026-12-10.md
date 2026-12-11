@@ -217,21 +217,6 @@ M-91 derives the affine gluing relation for the fifth elliptic factor's Kummer v
 M-91 also composes the fifth-factor map with M-28's sparse local edge image: its rank-two linear part identifies opposite sum-K4 edges in pairs, while M-46's four-quotient map remains injective on the seven admissible local states. This is a deterministic coarsening, not new local discrimination.
 
 
-## M-94: equality rigidity in the four-prime global bound
-
-M-80 implies M-93's omega(N_odd)>=4. If equality holds, D>1 forces at least one singleton support among the four primes on A,B,C; the seven-incidence lower bound permits exactly one. It must be the only prime dividing D, so D is a pure prime power and the corresponding unique diagonal atom q_X is nontrivial. The cuboid equation modulo this prime forces p congruent to 1 mod 4. The other three prime labels have exactly three possible pair-support patterns up to swapping B,C. This is a conditional equality classification, not a five-prime bound or a nonexistence result. See FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md and its finite support audit.
-
-
-## M-95: conditional five-prime lower bound
-
-M-80 -> M-93 -> M-94 -> Korec 1992, Theorem 5.1 -> M-95. The edge-prime incidences force omega(N_odd)>=4; equality forces D to be a prime power by M-94; Korec excludes prime-power body diagonals. Hence omega(N_odd)>=5, conditional on the external M-80 edge-prime theorem. Korec's prime-power exclusion is prior art. This is a global necessary condition, not a nonexistence result. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
-
-
-## M-95: conditional five-prime lower bound
-
-M-80 -> M-93 -> M-94 -> Korec 1992, Theorem 5.1 -> M-95. The edge-prime incidences force omega(N_odd)>=4; equality forces D to be a prime power by M-94; Korec excludes prime-power body diagonals. Hence omega(N_odd)>=5, conditional on the external M-80 edge-prime theorem. Korec's prime-power exclusion is prior art. This is a global necessary condition, not a nonexistence result. See FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md.
-
-
 ## Component crosslinks M-83–M-87 (2026-12-10)
 
 - **M-83 — weighted K4 star reconstruction.** For odd \(p\mid N\), the three normalized legs at the valuation-leading physical vertex have profile \((r+s,|r-s|,|r-s|)\) on a two-vertex atom support, or \((r,r,r)\) on singleton support. The star identifies the supporting atom and recovers both endpoint valuations. See WEIGHTED_VALUATION_LEADER_STAR_RECONSTRUCTION_2026-12-10.md.
@@ -296,3 +281,15 @@ For \(p=5\) dividing a fifth-factor weighted sum, M-92 and M-75 place the unique
 ## Component crosslink M-103 (2026-12-10)
 
 If 5 divides a fifth-factor weighted sum, the unique atom lies in \(\{e,q_B,v\}\), so the E1 support patterns reduce to \(000,010,111\). At 3, the three E1 normalization gcds have equal valuation because the q-atoms are 3-units. See LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md.
+
+
+## M-107–M-111 global constraint crosslinks
+
+- **M-107:** odd total valuation of the product of the six normalized matching-triangle legs at every odd prime of (N); a scalar corollary of M-83.
+- **M-108:** conditional (omega(N_{\rm odd})\ge4) from M-80 edge-prime incidences and primitivity.
+- **M-109:** conditional classification of the four-prime equality case; it forces a prime-power body diagonal.
+- **M-110:** conditional (omega(N_{\rm odd})\ge5) by composing M-108/M-109 with Korec 1992, Theorem 5.1.
+- **M-111:** orientation-sensitive inert-prime parity in the fifth elliptic half, with parity (1_{C>A}).
+
+The exact statements, scope limits, and audits are in ODD_SIX_LEG_PRODUCT_PARITY_CONSTRAINT_2026-12-10.md, FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, FOUR_PRIME_EQUALITY_RIGIDITY_2026-12-10.md, FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md, and EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md. These do not establish nonexistence; M-108–M-110 remain conditional on external M-80.
+
