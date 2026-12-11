@@ -1,7 +1,7 @@
 # Research status — canonical snapshot
-## Latest cross-model theorem: four-star/Gaussian activation (M-116)
+## Latest cross-model theorem: four-star/Gaussian activation (M-117)
 
-Added M-116, an exact branch-independent theorem mapping the four vertex-star prime valuations to the active subset of the three primitive Gaussian body-triangle representations. The star decoder recovers the physical support and valuation leader; the active mask is empty for singleton A/B/C and ordinary-edge support, full for singleton D, and on diagonal edge XD consists of the two non-X body triangles plus alpha_X precisely when D is the leader. It also determines the exact total Gaussian exponent 2v_p(D/q_X), while leaving the conjugate orientation bit unresolved. On diagonal atoms, the two guaranteed active body orientations are exactly those appearing in the existing signed torsion-character formulas. Literature search found no exact statement of this cross-model activation dictionary; standard Gaussian UFD and individual Pythagorean-triangle ingredients are prior art. This is a repository-level candidate novelty, not an external priority certificate and not a nonexistence result. Full proof: FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md.
+Added M-117, an exact branch-independent theorem mapping the four vertex-star prime valuations to the active subset of the three primitive Gaussian body-triangle representations. The star decoder recovers the physical support and valuation leader; the active mask is empty for singleton A/B/C and ordinary-edge support, full for singleton D, and on diagonal edge XD consists of the two non-X body triangles plus alpha_X precisely when D is the leader. It also determines the exact total Gaussian exponent 2v_p(D/q_X), while leaving the conjugate orientation bit unresolved. On diagonal atoms, the two guaranteed active body orientations are exactly those appearing in the existing signed torsion-character formulas. Literature search found no exact statement of this cross-model activation dictionary; standard Gaussian UFD and individual Pythagorean-triangle ingredients are prior art. This is a repository-level candidate novelty, not an external priority certificate and not a nonexistence result. Full proof: FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md.
 
 
 ## Sweeping research-tool literature crosswalk (2026-12-10)
@@ -706,7 +706,7 @@ The candidate project-specific work remains the exact shared-side six-triangle c
 A hand proof now establishes that any hypothetical perfect cuboid with standard master tuple and E1 square root (S=\sqrt{f_1}) satisfies the exact identity (gcd(S,abmn)=q_Bq_C). Equivalently, the two physical diagonal cross-atoms are exactly the full common prime-power content between the E1 square root and the four Euclid parameters. The proof is the complementary Pythagorean identity (S^2+(V_1V_2)^2=(W_1W_2)^2) plus (gcd(W_1W_2,V_1V_2)=q_Bq_C). It is a derived global necessary condition within M-79, not a contradiction or a proof of E1. Peschmann's E1 decomposition and Cipollini's bounded-fiber master-tuple framework are prior art; the exact parameter-product gcd formulation was not located in the inspected primary texts. See `E1_PARAMETER_PRODUCT_GCD_CONSTRAINT_2026-12-10.md`.
 
 
-## M-116 — three-matching hypotenuse square-product law (2026-12-10)
+## M-117 — three-matching hypotenuse square-product law (2026-12-10)
 
 The three primitive matching-derived hypotenuses factor pairwise through three positive integers:
 \[
