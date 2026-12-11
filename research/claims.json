@@ -1800,6 +1800,47 @@
         "No valuation magnitudes or signed Kummer coordinates are determined.",
         "No E1 contradiction or nonexistence conclusion follows."
       ]
+    },
+    {
+      "id": "M-104",
+      "statement": "The apparent cross-program connections divide into redundant coordinate presentations and complementary arithmetic constraints. M-20/M-94/M-99/M-100 share the same K3 pairwise-product operator; M-101 identifies legacy and modular X(8) parameter/twist coordinates; M-91's fifth Kummer block adds no rank. By contrast, physical atom support, sparse genus-five Kummer support, E1/Gaussian local conditions, Euclid-factor placement, and weighted-sum prime support constrain different quantities. Their intersection yields genuine conditional pruning in M-102/M-103, but no global contradiction.",
+      "status": "proved_information_content_audit",
+      "scope": "Dependency/information-content classification of claims M-20, M-22, M-28/M-46, M-42/M-54/M-82, M-75, M-83–M-92, and M-97–M-103. No new arithmetic theorem beyond the cited exact identities and conditional support intersections.",
+      "evidence": "Exact matrix identity and kernel comparison; M-91 rank/kernel theorem; M-101 exact parameter identity; M-92 weighted-sum prime-support theorem; M-75 unique-5-atom/E1 support theorem; M-102/M-103 conditional support intersections.",
+      "depends_on": [
+        "M-20",
+        "M-22",
+        "M-28",
+        "M-46",
+        "M-75",
+        "M-83",
+        "M-86",
+        "M-87",
+        "M-90",
+        "M-91",
+        "M-92",
+        "M-94",
+        "M-97",
+        "M-99",
+        "M-100",
+        "M-101",
+        "M-102",
+        "M-103"
+      ],
+      "source_files": [
+        "INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md",
+        "LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md",
+        "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
+        "WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md",
+        "LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "No valuation/sign-level law for VE±UG is proved from the B-star atom.",
+        "The q_A common local twist tau_p remains globally unconstrained.",
+        "The full-five Jacobian/Selmer gluing is not identified.",
+        "No E1 contradiction or perfect-cuboid nonexistence follows."
+      ]
     }
   ],
   "consolidation": {
