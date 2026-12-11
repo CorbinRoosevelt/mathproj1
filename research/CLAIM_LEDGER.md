@@ -1,3 +1,13 @@
+## M-157 — valuation-leader star / nine-hypotenuse decoder
+
+**Question.** For an odd prime p|D, does the valuation-leader star in the three primitive matching triangles determine its full valuation profile among the nine primitive face/body/matching hypotenuses?
+
+**Answer.** Yes, once the physical support label is retained. Singleton-D support gives a D-centered star and exactly H_A,H_B,H_C at exponent d=v_p(D). For support XD with x=v_p(X), the weighted star has values x+d, |x-d|, |x-d| on the three edges incident to the larger endpoint; the atom-edge value and repeated gap recover {x,d}, and the center orients them. The nine-hypotenuse profile is v_p(F_X)=min(x,d), v_p(H_X)=max(d-x,0), v_p(H_Y)=v_p(H_Z)=d, all others zero. Hence occupancy is 3 for X-leading and 4 for D-leading. A D-star alone does not imply occupancy 4: singleton-D is the counterexample to that tempting shortcut.
+
+**Evidence/status.** Exact hand proof from M-83 weighted valuation-leader star, M-121 diagonal-prime conservation, M-139 full nine-hypotenuse valuation trichotomy, and the six-atom support theorem. Targeted literature check of Korec (1992), Colman (1992), Plick (2017), AMRAL body-diagonal factorization, and standard perfect-cuboid equations found no equivalent cross-network statement. Candidate-new relative to inspected sources only; no exhaustive priority claim. No E1 proof or nonexistence result.
+
+Full note: [M-157](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026-12-11.md).
+
 ## M-156 — balanced-prime secondary Euclid sign transfer
 
 **Statement.** For a hypothetical primitive perfect cuboid and an odd balanced prime p|U₂W₁, p∤U₁V₁V₂, put u=v_p(U₂), h=gq_A. M-39/M-40 give the primitive Pythagorean triple (s/h,t/h,U₁U₂/h)=(r′²+s′²,2r′s′,r′²−s′²). Then p∤h and exactly one of r′−s′, r′+s′ has valuation u. Its sign is selected by M-154: η=+1 iff p^u||r′−s′ iff v_p(s−t)=2u; η=−1 iff p^u||r′+s′ iff v_p(s+t)=2u; η=δε for the two local Gaussian signs.
