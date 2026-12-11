@@ -14,6 +14,24 @@
   ],
   "claims": [
     {
+      "id": "M-141",
+      "statement": "For a hypothetical primitive perfect cuboid, with R/H=r_+^2, L/H=r_-^2, H=q_Bq_C and gcd(r_+,r_-)=1, one has gcd(q_B,r_+r_-)=Delta_B and gcd(q_C,r_+r_-)=Delta_C. Hence the q_B/q_C part Delta_B Delta_C of the nine-hypotenuse diagonal overlap splits coprimely between the two E1 square roots. Every M-128 resonance prime p on q_X has v_p(D)>=2v_p(q_X), so the full p-primary part of q_X lies in exactly one E1 square root.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid in the standard primitive master-tuple normalization satisfying the perfect space-diagonal square condition; q_B/q_C common-content and Smith-resonance primes",
+      "evidence": "Exact hand proof using M-44, M-54, M-117/M-120 and M-128. No computation or Lean formalization claimed.",
+      "source_files": [
+        "E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Candidate novelty is relative to direct inspection of Peschmann arXiv:2605.00573 Lemma 4.13/Conjecture 4.14 and Cipollini arXiv:2609.14526; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
+        "This is a necessary condition, not an E1 proof, Smith nonsingularity result, or perfect-cuboid nonexistence theorem."
+      ],
+      "source_ids": [
+        "SRC-PES-E1",
+        "SRC-CIP"
+      ]
+    },
+    {
       "id": "M-140",
       "statement": "The complete k-subset gcd-energy spectrum of the nine primitive face/body/matching hypotenuses is ((DZ)^3,(DZ)^3 R^4 Delta,DZ R^8 Delta^2,R^5 Delta,R,1,1,1,1), where R=gcd(h_A,h_B,h_C) and Delta=gcd(Q,T).",
       "status": "hand_proof_in_scope",
