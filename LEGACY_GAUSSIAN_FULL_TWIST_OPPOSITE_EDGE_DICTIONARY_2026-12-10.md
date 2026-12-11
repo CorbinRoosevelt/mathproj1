@@ -217,3 +217,14 @@ It does **not** identify their covering curves, Selmer groups, or local conditio
 - S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md — physical K4 action.
 - PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md — shared \(K_3\) incidence operator.
 - research/claims.json — machine-readable claim M-97.
+
+
+## 9. B-star transversal corollary (M-98)
+
+M-92's exceptional weighted-sum support is \(\{v,e,q_B\}\). The three twist supports in (1) meet this B-star in exactly one atom each:
+\[
+c_1:(e,q_A)\cap\mathcal S_B=\{e\},\quad
+c_2:(v,q_C)\cap\mathcal S_B=\{v\},\quad
+c_3:(u,q_B)\cap\mathcal S_B=\{q_B\}.
+\]
+Thus the B-star selects one representative from each opposite-edge pair. This is the support-level transversal recorded as M-98; it does not equate valuations or Kummer signs.
