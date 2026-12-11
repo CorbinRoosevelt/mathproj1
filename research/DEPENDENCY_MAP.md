@@ -957,3 +957,8 @@ The six M-126 residual coordinates are all \(1\bmod4\): each \(\lambda_X\) divid
 ## M-133: modulo-8 restriction on matching/face overlap primes
 
 `M-124` supplies the pairwise overlap factors \(r_{EF},r_{EG},r_{FG}\) and the residual coordinates \(\epsilon_E,\epsilon_F,\epsilon_G\). The physical face-diagonal identities then show that any prime dividing two of \(x_E,x_F,x_G\) makes both 2 and -2 quadratic residues, so it is 1 mod 8. `M-126` identifies the matching/face singular case with at least two epsilon coordinates equal to 1; M-133 therefore gives at least two corresponding \(x\)-coordinates congruent to 1 mod 8. This is a necessary local condition only; no contradiction or branch elimination is obtained.
+
+
+## Cross-era M-142 / M-171: coprime ordinary-edge factors
+
+M-142 gives v_p(Γ)=min(c,δ) on an odd prime of an ordinary atom, where c is the smaller endpoint valuation and δ is the endpoint gap; hence p|Γ forces unequal endpoints. M-171's correction B is supported on primes dividing an ordinary atom and its corresponding normalized face hypotenuse. Primitivity of that face triangle forces the two endpoint valuations to be equal. Therefore gcd(Γ,B)=1, with no E1 hypothesis. This separates the unequal-endpoint common-area content from the balanced ordinary-edge cross-energy correction. Full proof: NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md.
