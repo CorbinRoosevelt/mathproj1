@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2",
   "updated": "2026-12-10",
-  "snapshot_branch": "merge/research-updates-2026-12-11",
-  "snapshot_commit": "1a1c0a613bfad7f9d5cad1482d1a62e361427171",
+  "snapshot_branch": "main",
+  "snapshot_commit": "b95c8efb16e32f9fa91235c944cf6f6a4586922b",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 230,
+  "count": 231,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -139,6 +139,13 @@
       "size_bytes": 18324,
       "kind": "research_note",
       "description": "Cross-coordinate prime-stratum table joining physical atom support, torsion weights, genus-five sparse Kummer edges, and E1/Gaussian visibility layers."
+    },
+    {
+      "path": "cubic_six_leg_divisibility_audit.py",
+      "blob_sha": "13d13eb1a11b1cd889d31b1eb904ce7934c4b4c9",
+      "size_bytes": 1931,
+      "kind": "verification_script",
+      "description": "Bounded valuation-pattern regression for M-112's N_1^3 N_2^5 divisibility of the six normalized matching-triangle legs."
     },
     {
       "path": "cuboid/__init__.py",
