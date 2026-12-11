@@ -1,3 +1,7 @@
+## M-156 — balanced-prime sign transfer to the secondary Euclid pair
+
+The M-153/M-154 balanced prime p|U₂W₁, p∤U₁V₁V₂ is globally assigned to exactly one secondary Euclid factor. M-39/M-40 give the primitive triple (s/h,t/h,U₁U₂/h), h=gq_A, with Euclid parameters r′,s′. Since p∤h and v_p(U₂)=u, exactly one of r′−s′, r′+s′ has valuation u. M-154's sign η=δε selects it: η=+1 iff p^u||r′−s′, η=−1 iff p^u||r′+s′. In the E1 case, M-148 says such p outside g is invisible to both E1 roots r₊,r₋; the secondary Euclid pair is a distinct channel. Hand proof. Underlying Euclid parametrization is classical; candidate-new cuboid-specific sign-transfer synthesis only. This does not exclude balanced primes or repair M-143/M-144 globally. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
+
 ## M-155 — area/triple-incidence parity closure
 
 The M-149 and M-150 squareclasses have common factors h1,z and gcd(h1,z,Omega_A). Their quotient is exactly [gcd(h1,Gamma) gcd(h1,z,Delta_A)]. M-149 identifies gcd(h1,Gamma)=gcd(h1,x,g_v)gcd(h1,y,g_u); M-151 independently recovers the same quotient from its exact energy-compatibility formula. Conditional on E1, M-152 puts the 81-term energy squareclass entirely in the L-root. The residual product is therefore an exact ordinary-edge/diagonal parity character; no theorem presently forces it to be square, and no genuine perfect-cuboid example shows it non-square. Targeted literature search found no equivalent result. Full note: [M-155](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md).
