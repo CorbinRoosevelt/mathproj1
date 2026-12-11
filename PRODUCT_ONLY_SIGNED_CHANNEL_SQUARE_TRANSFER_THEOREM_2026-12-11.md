@@ -32,9 +32,14 @@ Q=x^2z^2+y^2z^2-x^2y^2,
 R=(x^2+y^2)(x^2-z^2)(y^2-z^2)=\kappa^2,\qquad
 h=\gcd(m,\kappa).
 \]
-The cuboid equations give
+The corrected product-only normalization gives
 \[
-A^2(m-\kappa)=mS,\qquad m/h=r^2.
+m=hr^2,\quad \kappa=hk,\quad
+S=(r^2-k)s^2,\quad h^2(r^2+k)=s^2Q,
+\]
+and the cuboid equation is
+\[
+A^2(m-\kappa)=mS.
 \]
 Write
 \[
