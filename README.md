@@ -329,3 +329,6 @@ M-91 also maps M-28's six one-hot local sum-edge states through the fifth factor
 
 
 - [Five-prime global lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — M-95: assuming M-80's external edge-prime bounds, Korec's published prime-power diagonal exclusion combines with M-93/M-94 to force at least five distinct odd primes in N_odd. This is a conditional global necessary condition, not a nonexistence result.
+
+
+- [Five-prime global lower bound](FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — M-95: assuming M-80's external edge-prime bounds, Korec's published prime-power diagonal exclusion combines with M-93/M-94 to force at least five distinct odd primes in N_odd. This is a conditional global necessary condition, not a nonexistence result.
