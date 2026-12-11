@@ -1,5 +1,10 @@
 # Research status — canonical snapshot
 
+## Global-constraint literature audit (2026-12-10)
+
+Completed a targeted primary-source review of the active global constraints M-75, M-80, M-83, and M-106–M-115. Korec (1992) and Plick (2017) are explicit prior art for the body-diagonal prime-power exclusion and seven-segment 5-adic budget, respectively; Peschmann (2026) is prior art for the master-tuple/E1 norm and Gaussian gcd architecture. The normalized-leg K4 valuation-star statements have no exact match in the sources reviewed, but M-107/M-112/M-114 are derived from M-83 and M-113/M-115 are short compositions, not independent discoveries. See [GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md](../GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md). The audit is not an exhaustive proof of novelty.
+
+
 ## Latest common-core constraint (2026-12-10)
 
 Added M-115: conditional on M-110's external inputs, at least five distinct odd primes divide all four vertex-star products \(Q_A,Q_B,Q_C,Q_D\) simultaneously:
