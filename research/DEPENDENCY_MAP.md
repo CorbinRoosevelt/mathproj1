@@ -1,3 +1,11 @@
+## M-138: universal two-adic diagonal-atom synchronization
+
+M-133 gives \(r_{EF},r_{EG},r_{FG}\equiv1\pmod8\), so the normalized face coordinates have the same residues as \(\epsilon_E,\epsilon_F,\epsilon_G\). M-135 says the first two residual coordinates share a common sign \(\sigma\in\{1,5\}\), while the third is \(5\sigma\) at even-edge valuation gap 2 and \(\sigma\) at larger gap. The three primitive face hypotenuses \(G/e,F/u,E/v\) have residues determined by the valuations of their even legs, namely \(\delta_2,v_2(C),v_2(B)\). Since they equal \(q_Ax_G,q_Bx_F,q_Cx_E\), respectively, this yields
+\[
+(q_A,q_B,q_C)\equiv(\sigma,\sigma\chi(v_2(C)),\sigma\chi(v_2(B)))\pmod8.
+\]
+Multiplying cancels \(\sigma\) from the E1 common content: \(q_Bq_C\equiv5\) iff one even edge has valuation 2. Under E1 this also fixes the mod-8 class of both Brahmagupta factors. M-137 is the special case \(\sigma=1\) forced by singularity. Full proof: UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md.
+
 ## M-137: singular-core diagonal-atom mod-8 allocation
 
 M-134 gives \((\epsilon_E,\epsilon_F,\epsilon_G)\equiv(1,1,5)\) for gap 2 and \((1,1,1)\) for gap at least 3 on the singular matching/face stratum. M-133 gives all three overlap factors \(r_{EF},r_{EG},r_{FG}\equiv1\pmod8\), hence \(x_E,x_F\equiv1\pmod8\) and \(x_G\equiv5\) or \(1\) according to the gap. The primitive face hypotenuses \(G/e,F/u,E/v\) have residue 5 exactly when their normalized even leg has 2-adic valuation 2. Since these are \(q_Ax_G,q_Bx_F,q_Cx_E\), respectively, the q-atom residue allocation follows. Full proof: SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md.
