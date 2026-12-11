@@ -1,3 +1,6 @@
+## Complete two-adic residual-coordinate classification
+- [M-135 complete two-adic residual-coordinate dichotomy](../COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md) — the full cuboid class has exactly two possible residual-coordinate mod-8 patterns for each of the two-adic even-edge-gap cases; two complementary patterns force matching/face Smith nonsingularity.
+
 ## Singular Smith-core two-adic interface
 - [M-134 singular matching/face core two-adic rigidity](../SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md) — classifies the residual-coordinate mod-8 pattern in the remaining singular matching/face Smith case according to the 2-adic gap between the even edges.
 
