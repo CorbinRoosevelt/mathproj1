@@ -5,6 +5,7 @@
 This repository is a research database, not a single linear proof. Its notes contain results with different scopes and evidence levels. Start with the canonical knowledge base below rather than the chronological handoff.
 
 ## New global constraints (2026-12-10)
+- [M-97: three-face inert-prime parity law](THREE_FACE_INERT_PRIME_PARITY_LAW_2026-12-10.md) — the aggregate 7-mod-8 prime exponent across all three normalized face differences is fixed by the Vandermonde sign of the three edge lengths, twisted by the 2-adic ordering of the even edges; branch-independent.
 - [M-96: orientation-sensitive inert-prime parity in the fifth elliptic half](EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md) — odd prime divisors of each normalized face-leg-square difference are 1 or 7 mod 8; on the A-C face, the inert 7-mod-8 parity in the exceptional weighted Kummer pair is exactly the indicator of C>A.
 - [Four-prime lower bound for the odd squarefree area class](FOUR_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md) — conditional on the external M-80 edge-prime theorem: at least four distinct odd primes divide N=sf(ABCD/2); M-83 transports those same primes through all three matching-triangle stars.
 
