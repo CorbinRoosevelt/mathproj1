@@ -1,5 +1,5 @@
 ## Product-only nine-area content energy (M-149)
-- [M-149 theorem](../PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md) — exact divisor-level gcd-incidence energy of the one-coordinate product-only content against all nine primitive triangle areas, including the A-leading/D-leading diagonal split and conditional E1-root resolution.
+- [M-149 theorem](../PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md) — exact divisor-level gcd-incidence energy of the one-coordinate product-only content in the ordered M-146 branch against all nine primitive triangle areas, including the A-leading/D-leading diagonal split and conditional E1-root resolution.
 - [M-149 local valuation audit](../m149_product_only_area_energy_audit.py) — exact local-profile regression through endpoint valuation bound 80; 530,880 ordinary-edge and diagonal cases combined; not a cuboid search or independent proof.
 
 ## Full one-coordinate-content E1 root allocation (M-148)
