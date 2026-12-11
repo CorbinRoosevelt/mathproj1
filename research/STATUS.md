@@ -1,4 +1,9 @@
 # Research status — canonical snapshot
+
+## Latest nine-triangle synthesis (M-121, 2026-12-11)
+
+Added NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md. Across the three primitive face, three body-diagonal, and three matching-derived triangles, the product of all nine primitive hypotenuses is exactly (DZ)^3, where Z is the M-116 matching square root and gcd(D,Z)=1. Primewise, every odd p|D is absent from the matching block; on singleton-D support it occurs in all three body hypotenuses, while on a diagonal atom XD it occurs in exactly one face hypotenuse and two or three body hypotenuses. The face valuation min(v_p(X),v_p(D)) exactly complements the X-body valuation max(v_p(D)-v_p(X),0), giving total exponent 3v_p(D). This is a proved synthesis/valuation theorem, not a nonexistence result; the novelty assessment is provisional relative to a targeted literature review.
+
 ## Latest E1/body-diagonal continuation (2026-12-11)
 
 Added `E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md`, an exact boundary note connecting the E1 common content H=q_Bq_C and root gcd channels to M-117's residual body-hypotenuse gcd T=D/(q_Aq_Bq_C). It records the primewise formula for v_p(T): singleton-D support contributes v_p(D); diagonal support XD contributes max(v_p(D)-v_p(X),0); all other support types contribute zero. It also makes explicit that the current E1 square-factor and gcd identities do not determine the parity of these valuation gaps. The next genuine target is simultaneous three-body Gaussian gluing at primes where D is the valuation-leading endpoint. This is a research boundary/crosswalk, not a new obstruction: no claim that T is square, E1 is proved, or perfect cuboid nonexistence follows.
