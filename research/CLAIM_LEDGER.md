@@ -528,3 +528,8 @@ M-101 gives modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(
 ## M-103 — E1 signatures in the modular exceptional-prime channels
 
 If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict its unique atom to \(e,q_B,v\). The E1 normalization support is \(000/111\) for \(e\) or \(v\), and \(010\) for \(q_B\); hence only \(000,010,111\) remain. At 3, all three E1 normalization gcds \(h_i=gq_i\) have equal valuation because \(3\nmid q_Aq_Bq_C\). See [M-103](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
+
+
+## M-104 — independence audit of the cross-program connections
+
+The \(K_3\) pairwise-product matrix in M-20/M-94/M-99/M-100 is one repeated operator, not four independent tests. M-101 is an exact coordinate identification, and M-91's fifth Kummer block adds no rank. However, physical atom support, sparse genus-five Kummer support, E1/Gaussian local conditions, Euclid-factor placement, and weighted-sum prime support constrain different quantities. Their intersections yield genuine conditional pruning in M-102/M-103, but no global contradiction. The next target is valuation/sign-level compatibility in the three B-star 5-atoms \(v,e,q_B\). See [M-104](../INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md).
