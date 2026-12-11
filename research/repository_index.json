@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bf06a6c385218be7292decdf70cb3fb8e8ec2bbd",
-  "count": 494,
+  "snapshot_commit": "03b786a0678e51416dce09d67615e62a14cf075c",
+  "count": 495,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1768,6 +1768,12 @@
       "category": "knowledge_base"
     },
     {
+      "path": "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md",
+      "blob_sha": "4abc5e216696b33e1d1d602f0b4bedbd7b533160",
+      "size_bytes": 11112,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
       "blob_sha": "80fdf258baeb856547980a579794714c9b0c5987",
       "size_bytes": 9682,
@@ -2632,6 +2638,12 @@
       "category": "research_note"
     },
     {
+      "path": "SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md",
+      "blob_sha": "e59eb7b4ed810f7852cf7e2a8e27360564b85fc6",
+      "size_bytes": 6446,
+      "category": "research_note"
+    },
+    {
       "path": "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md",
       "blob_sha": "2187e8545eb1617fbe4fc530f141aff9e8b9e932",
       "size_bytes": 8131,
@@ -2960,12 +2972,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md",
-      "blob_sha": "e59eb7b4ed810f7852cf7e2a8e27360564b85fc6",
-      "size_bytes": 6446,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
