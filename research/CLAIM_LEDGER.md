@@ -629,3 +629,8 @@ Here \(Q_X\) is the product of the three normalized matching-triangle legs incid
 **Evidence/status:** conditional hand-proof synthesis of M-110 and M-114; no independent literature-priority claim.
 
 See [FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md](../FIVE_PRIME_COMMON_CORE_FOUR_STAR_CONSTRAINT_2026-12-10.md).
+
+
+## Global-constraint literature status (2026-12-10)
+
+See [GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md](../GLOBAL_CONSTRAINTS_LITERATURE_AUDIT_2026-12-10.md). In brief: Korec's body-diagonal prime-power/product-of-two-primes theorem and Plick's modulo-125 (5^4) seven-segment theorem are known prior art; Peschmann's master-tuple/E1/Gaussian architecture is prior art. M-83's exact physical K4 weighted-star formula has no exact match in the reviewed sources, but M-107, M-112, and M-114 are derived consequences of it, while M-113 and M-115 are conditional pigeonhole/transport compositions. M-111's primitive-triangle residue parity is elementary prior arithmetic; its fifth-half coordinate placement is the candidate synthesis. Novelty is not certified by absence of a match in a bounded search.
