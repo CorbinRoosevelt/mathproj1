@@ -445,3 +445,9 @@ M-91 also records the rank-two opposite-edge quotient of M-28's sparse local sum
 
 - WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md — M-92: Legendre-symbol support dichotomy for the fifth elliptic quotient's exceptional weighted pair; links 1/7 mod 8 primes to Gaussian split/inert behavior and localizes any 5-divisor to the physical B-star atoms v,e,q_B.
 - weighted_sum_exceptional_prime_split_audit.py — bounded primitive-Euclid parameter audit for the exceptional prime-support lemma.
+
+
+## Character-theoretic K4 crosslink
+
+- GENUS_FIVE_CHARACTER_K4_OPPOSITE_EDGE_S4_CROSSLINK_2026-12-10.md — M-93: the omitted triple character pairs the six genus-five half-function characters into the three opposite-edge pairs of the second K4; its stabilizer acts as S4.
+- genus_five_character_k4_s4_audit.py — finite GL(3,2) stabilizer and S4 K4-edge action audit, including the exact M-88 labeling.
