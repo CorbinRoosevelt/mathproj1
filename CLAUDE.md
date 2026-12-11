@@ -32,6 +32,17 @@ Current state: `docs/20_status.md` (read it first). Research method: `docs/27_re
   the mathematics.
 
 ## Conventions
-- Develop on branch `ccr-92cf07cd-v02ct4`; commit and push work; no PRs unless asked.
+## Repository write policy
+
+**Mandatory: write directly to `main` only. Every other branch is READ-ONLY.**
+
+- Before working, read root `AGENTS.md` and the branch-policy notice in `README.md`.
+- Inspect the latest `main` and base all edits on its current contents.
+- Never create, switch to, write to, push, stage on, or merge from another branch.
+- Do not use a feature/staging branch or pull request as a workaround.
+- If direct writes to `main` are blocked, stop and report the blocker.
+- Verify every resulting commit and file on `main`.
+
+This policy overrides any older branch-specific instruction in this file or historical documentation.
 - Report times in Idaho time (Boise, MST/MDT).
 - Results and negative results go in `docs/` (numbered files).
