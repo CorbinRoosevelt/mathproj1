@@ -1,3 +1,6 @@
+## Area/triple-incidence energy compatibility (M-151)
+- [M-151 theorem](../PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md) — exact cleared compatibility identity between the M-149 nine-area energy and M-150 81-term triple-incidence energy, with two ordinary-edge corrections and a fifth-power diagonal residual term.
+
 ## Product-only content / area / hypotenuse triple incidence (M-150)
 - [M-150 theorem](../PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md) — exact 81-term product of gcd(n,U,K), coupling the M-149 content divisor to the M-144 area/hypotenuse incidence array; the squareclass retains both diagonal overlap channels.
 - [M-150 local audit](../m150_product_only_triple_incidence_audit.py) — bounded exact local-profile regression; not a cuboid search or independent proof.
