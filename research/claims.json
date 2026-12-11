@@ -2312,6 +2312,39 @@
           "Conditional on E1 and the master-square condition."
         ]
       }
+    },
+    {
+      "id": "M-123",
+      "statement": "For every hypothetical primitive perfect cuboid, with Q=q_Aq_Bq_C, T=D/Q, primitive face hypotenuses F_A=G/e,F_B=F/u,F_C=E/v and primitive body hypotenuses H_X=D/q_X, the 3x3 matrix (gcd(F_X,H_Y)) is [[gcd(q_A,T),q_A,q_A],[q_B,gcd(q_B,T),q_B],[q_C,q_C,gcd(q_C,T)]]. Its nine-entry product is Q^2 gcd(Q,T). Primewise, only the row corresponding to a diagonal-atom support XD is nonunit; its off-diagonal valuation identifies min(v_p(X),v_p(D)), while the diagonal entry detects the overlap with the residual exponent v_p(D)-v_p(X). Singleton-D support gives a unit matrix.",
+      "status": "hand_proof_in_scope",
+      "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal; no master-tuple or E1 assumption needed.",
+      "evidence": "Exact valuation proof from gcd(D,F_X)=q_X, pairwise coprimality of q_A,q_B,q_C, and T=D/(q_Aq_Bq_C).",
+      "depends_on": [
+        "M-105",
+        "M-117",
+        "M-122"
+      ],
+      "source_files": [
+        "NINE_FACE_BODY_HYPOTENUSE_GCD_MATRIX_2026-12-11.md",
+        "FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md",
+        "NINE_TRIANGLE_E1_FACE_BODY_VALUATION_BRIDGE_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "This is a necessary cross-network gcd identity, not a contradiction or nonexistence theorem.",
+        "The candidate novelty concerns the exact face/body hypotenuse gcd matrix and its local support/leader decoder; priority search is targeted, not exhaustive.",
+        "The optional E1 interpretation requires the additional master-square and E1-square conditions, but the gcd matrix itself does not."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_cross_network_gcd_matrix_relative_to_inspected_corpus",
+        "prior_art": "Korec's body-diagonal triangle prime restrictions and the common-hypotenuse framework; Peschmann's master/E1 Gaussian gcd framework; standard primitive Pythagorean triangle gcd identities.",
+        "connection": "Each row-X face hypotenuse has gcd q_X with each of the two non-X body hypotenuses, while its own body hypotenuse shares only gcd(q_X,T). This matrix transports the six-atom support data across the face/body triangle network.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted search only; no absolute priority certificate.",
+          "No perfect-cuboid nonexistence consequence."
+        ]
+      }
     }
   ],
   "consolidation": {
