@@ -2608,6 +2608,41 @@
           "Branch-specific only; no global cuboid conclusion."
         ]
       }
+    },
+    {
+      "id": "M-132",
+      "statement": "In the all-odd rank-two Kummer-T branch with q_B,q_C>1, the face/body cross-gcd matrix is nonsingular. If the matching/face matrix is also nonsingular, then det(C_FB)det(C_MF)≥21504 Δ_A R²; if λ_A>1, the stronger bound 88320 Δ_A R² holds.",
+      "status": "hand_proof_in_scope",
+      "scope": "Hypothetical primitive perfect cuboid in the all-odd rank-two Kummer-T branch with q_B,q_C>1; both determinant lower bounds additionally assume C_MF nonsingular.",
+      "evidence": "Hand proof from M-131, M-127 and M-130. The 21504 coefficient follows from four pairwise-coprime values 1+4n with n≠2 mod 3; the formal minimum index set {1,3,4,6} is excluded because 5 and 25 are not coprime. The 88320 coefficient uses the stronger prime-factor condition on residual coordinates: the smallest eligible coprime pair/triple are 5,13 and 5,13,17.",
+      "depends_on": [
+        "M-116",
+        "M-123",
+        "M-124",
+        "M-126",
+        "M-127",
+        "M-130",
+        "M-131"
+      ],
+      "source_files": [
+        "ALL_ODD_T_BRANCH_STRENGTHENED_CROSS_CORE_DETERMINANT_ENERGY_2026-12-11.md"
+      ],
+      "source_ids": [],
+      "gaps": [
+        "The matching/face singular case remains possible and is equivalent to at least two epsilon coordinates being 1.",
+        "No proof the abstract extremal residual patterns are cuboid-realizable.",
+        "Does not eliminate the all-odd T-branch, prove E1, force T square, or prove perfect-cuboid nonexistence."
+      ],
+      "literature_assessment": {
+        "novelty": "candidate_novel_branch_specific_strengthening_of_joint_cross_core_determinant_energy",
+        "prior_art": "M-130 supplies the prior joint determinant-energy inequality; primitive Pythagorean hypotenuse prime restrictions and Smith/gcd-matrix methods are classical.",
+        "connection": "Combines M-131's J=1 and automatic face/body nonsingularity with the six-way pairwise coprimality of residual coordinates to sharpen M-130's four-index minimization.",
+        "confidence": "moderate",
+        "caveats": [
+          "Targeted searches for the exact determinant-product bound and 21504 constant did not locate the result.",
+          "No systematic MathSciNet/zbMATH or multilingual priority search; no absolute priority claim."
+        ]
+      }
     }
   ],
   "consolidation": {
