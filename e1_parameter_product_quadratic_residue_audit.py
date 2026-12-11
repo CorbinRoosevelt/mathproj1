@@ -7,10 +7,11 @@ the master-square condition exactly. It then checks:
   (i) the necessary condition N is a square modulo M; and
   (ii) a fixed-prime screen on the two normalized Brahmagupta factors.
 """
+import argparse
 from math import gcd, isqrt
 
 
-FIXED_PRIMES = (3, 5, 7, 11, 17)
+FIXED_PRIMES = (3, 5, 7, 11, 13, 17, 19, 23, 29)
 
 
 def euclid_pairs(bound):
@@ -118,4 +119,6 @@ def audit(bound=100):
 
 
 if __name__ == "__main__":
-    audit()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bound", type=int, default=100)
+    audit(parser.parse_args().bound)
