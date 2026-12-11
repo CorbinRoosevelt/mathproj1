@@ -256,3 +256,12 @@ Combining (2) with the derived-triangle quarter-character orientation gives the 
 ([W_A],[W_B],[W_C])=(c_2c_3,2c_1c_2,c_1c_3),
 \]
 independent of the ordering of \(v_2(B),v_2(C)\). In particular \([W_AW_BW_C]=[2]\). See [M-100](LEGACY_TWIST_QUARTER_CHARACTER_NORMAL_FORM_2026-12-10.md).
+
+
+## 12. Exact modular \(X(8)\) parameter identification (M-101)
+
+The legacy parameter satisfies
+\[
+s=\frac{B+iC}{D-A}=\frac{A+D}{B-iC}=\xi,
+\]
+where \(\xi\) is the modular parameter in the \(X(8)\) literature crosswalk. Thus its modular twists are \((d_1,d_2,d_3)=(2c_1,c_3,c_2)\). Combining (1), this becomes \((2^{1+\epsilon}Z,X,Y)\). See [M-101](LEGACY_GAUSSIAN_X8_PARAMETER_IDENTIFICATION_2026-12-10.md).
