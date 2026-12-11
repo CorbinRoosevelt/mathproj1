@@ -819,14 +819,14 @@
     {
       "path": "research/FILE_CATALOG.md",
       "kind": "research_note",
-      "blob_sha": "23e94308ec37cd7fc484b335b748d4df054493d2",
-      "size_bytes": 68822
+      "blob_sha": "b05ee652058ce5b475be4b388e0322d54f2f0861",
+      "size_bytes": 70421
     },
     {
       "path": "research/STATUS.md",
       "kind": "research_note",
-      "blob_sha": "b7e4fbef3126f9c279f1c22dd12688ab26910db2",
-      "size_bytes": 103490
+      "blob_sha": "b8c65334d3e1f330bf8b2bdde649581471945aba",
+      "size_bytes": 107846
     },
     {
       "path": "results/funnel_shell_100_150.jsonl.gz",
