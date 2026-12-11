@@ -484,3 +484,8 @@ M-95 proves \(c_1\). For \(c_2,c_3\), the identities \(s^2+1=2(E^2+AD-iBC)/(B-iC
 ## M-98 — the B-star is a transversal of the three legacy twist matchings
 
 M-97 gives twist support windows \(\{e,q_A\}\), \(\{v,q_C\}\), and \(\{u,q_B\}\). M-92 confines any 3/5 divisor of the fifth-factor weighted sums to the B-star \(\{v,e,q_B\}\). The three intersections are respectively \(\{e\},\{v\},\{q_B\}\): one selected atom from each opposite-edge matching. M-75 supplies the unique-5-atom table and the 3-adic q-atom exclusion. This is a support transversal, not a valuation equality; see [M-98](../LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md).
+
+
+## M-99 — legacy twist coordinates are a third chart on the common K3 interface
+
+M-94 gives \(T=HO\) and \(\Phi=H\Pi\) through the same \(K_3\) incidence matrix \(H\) and three-coordinate matching-character space \(\xi=(X,Y,Z)\). M-97 gives \(\xi=(c_3,c_2,2^\epsilon c_1)\). Thus the old \(Q(i)\)-twist triple is a third coordinate chart on the same squareclass interface, with a correction only at \(p=2\). This does not identify \(O\eta\) with \(\Pi\eta'\), nor the legacy genus-17 covers with the genus-five master-fiber curve. See [M-99](../LEGACY_TWIST_COMMON_K3_MATCHING_INTERFACE_2026-12-10.md).
