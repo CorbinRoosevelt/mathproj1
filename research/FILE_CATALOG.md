@@ -961,3 +961,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Nine-area content / balanced cross-gcd coprimality audit
 - [Cross-era audit](../NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md) — proves the M-142 nine-area common content Γ is coprime to the M-171 balanced-overlap correction B. The disjointness is exactly the unequal-endpoint versus equal-endpoint split; no new M-number or cuboid obstruction.
+
+
+## Nine-area common content / hypotenuse-blindness crosswalk
+- [Exact cross-network separation](../NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK_2026-12-11.md) — proves \(\gcd(\Gamma,\prod\mathcal H_9)=\gcd(\Gamma,DZ)=\gcd(\Gamma,\mathcal B)=1\). The common area content comes from unequal ordinary-atom endpoint valuations; M-171 balanced overlaps come from equal endpoint valuations, so the two supports are disjoint. No new M-number or obstruction.
