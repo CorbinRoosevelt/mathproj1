@@ -4,7 +4,7 @@
   "snapshot_branch": "research/internet-update-2026-12-09",
   "snapshot_commit": "166747fb2d5f04dc7b5253546d2170668acf9dbb",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts. Excludes this index, the research knowledge-base JSON registries, and archived orphan manifest. See research/repository_index.json for every tracked path.",
-  "count": 119,
+  "count": 121,
   "artifacts": [
     {
       "path": ".github/workflows/create-release.yml",
@@ -257,6 +257,20 @@
       "size_bytes": 7935,
       "kind": "literature_synthesis",
       "description": "Hast explicit genus-two two-cover descent and genus-five Kummer hyperplane-section method crosswalk."
+    },
+    {
+      "path": "global_star_divisor_audit.py",
+      "kind": "verification_script",
+      "blob_sha": "ba063fdbce9910600ff49f7658fdc6f68dcb2044",
+      "size_bytes": 2692,
+      "description": "Bounded exact regression for the global four-factor star-divisor identities and weighted valuation profiles."
+    },
+    {
+      "path": "GLOBAL_STAR_DIVISOR_CONSTRAINT_2026-12-10.md",
+      "kind": "research_note",
+      "blob_sha": "ae80060653dcf37d27fccadc7e1948b424fc97cc",
+      "size_bytes": 7370,
+      "description": "Global squarefree four-factor decomposition of the odd part of N and six normalized-leg endpoint-product constraints, as a corollary of M-83."
     },
     {
       "path": "joint_incidence_opposite_pair_audit.py",
