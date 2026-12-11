@@ -630,3 +630,14 @@ The old package's three rational twist classes are not independent of the modern
 The \(c_1\) coordinate is M-95. The other two follow from the exact norm-square identities for \(E^2+AD-iBC\) and \(F^2+AD+iBC\), with prime-by-prime gcd support \([g_2]_{\rm odd}=[vq_C]\) and \([g_3]_{\rm odd}=[uq_B]\). This puts the legacy \(Q(i)\)-twist model and the physical opposite-edge quotient on a common squareclass input layer. It does not identify their covering curves or Selmer groups.
 
 See [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), [its symbolic audit](legacy_gaussian_full_twist_opposite_edge_audit.py), and [M-94's common K3 incidence operator](PHYSICAL_GENUS_FIVE_OPPOSITE_EDGE_QUOTIENT_INTERTWINING_2026-12-10.md).
+
+
+## 15. Main-branch update: the B-star is a transversal of the legacy twist matchings (M-98)
+
+M-97 identifies the legacy twist supports with the three physical opposite-edge pairs:
+\[
+c_1\sim(e,q_A),\quad c_2\sim(v,q_C),\quad c_3\sim(u,q_B).
+\]
+M-92 confines 3/5 divisors of the fifth-factor weighted sums to the B-star \(\{v,e,q_B\}\). The B-star therefore selects exactly one atom from each twist pair: \(e\) for \(c_1\), \(v\) for \(c_2\), and \(q_B\) for \(c_3\). This is a precise three-channel support alignment; it does not prove any valuation equality or Kummer sign relation.
+
+See [M-98](LEGACY_TWIST_BSTAR_OPPOSITE_MATCHING_TRANSVERSAL_2026-12-10.md), [M-97](LEGACY_GAUSSIAN_FULL_TWIST_OPPOSITE_EDGE_DICTIONARY_2026-12-10.md), and [M-92](WEIGHTED_SUM_EXCEPTIONAL_PRIME_SUPPORT_BSTAR_2026-12-10.md).
