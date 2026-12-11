@@ -1405,6 +1405,16 @@
       "type": "peer_reviewed_article",
       "status": "bibliographic_abstract_and_citation_checked",
       "notes": "Abstract and bibliographic record checked; not read in full in this pass. Establishes explicit projective models for broad classes of two-coverings of genus-two Jacobians as intersections of 72 quadrics in P^15, including the Selmer group over global fields, and gives explicit Jacobian/Kummer surface models and a map from the quartic Kummer to its desingularization. This is foundational prior art underlying Hast's explicit genus-five two-cover descent; distinguish it from the cuboid master-fibre genus-five curve."
+    },
+    {
+      "id": "SRC-FRISCH-VASERSTEIN-2012",
+      "author": "Sophie Frisch and Leonid Vaserstein",
+      "title": "Polynomial parametrization of Pythagorean quadruples, quintuples and sextuples",
+      "identifier": "Journal of Pure and Applied Algebra 216 (2012), 184–191; DOI 10.1016/j.jpaa.2011.06.002; arXiv:1106.3493",
+      "url": "https://arxiv.org/abs/1106.3493",
+      "type": "journal_article",
+      "status": "external_method_source",
+      "notes": "Abstract and bibliographic record reviewed in the sweeping research-tool audit. Gives polynomial parametrizations of Pythagorean n-tuples for n=4 and n=6, and an integer-valued polynomial parametrization for n=5. Relevant general antecedent for square-sum/product-only parameter tools; not itself a perfect-cuboid or E1 obstruction. Full primary text not read in this pass."
     }
   ]
 }
