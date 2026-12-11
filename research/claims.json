@@ -14,6 +14,37 @@
   ],
   "claims": [
     {
+      "id": "M-171",
+      "statement": "For every hypothetical primitive positive perfect cuboid, the 81-entry product C of gcds between the nine primitive triangle areas and nine primitive hypotenuses is D^9*Omega^9*Delta^4*Z^3*R^4*B, where B is the product over primes p shared by one ordinary atom (v,u,e) and its corresponding normalized face hypotenuse (x_E,x_F,x_G), with exponent 12 min(c_p,alpha_p)+3 min(2c_p,alpha_p). At such a prime the area valuation vector is (0,c,c,c,c,c+alpha,0,0,2c), the hypotenuse vector has exactly three entries alpha, and the cross-energy valuation is 12 min(c,alpha)+3 alpha+3 min(2c,alpha). Thus M-143's uncorrected formula is the special case B=1; the corrected squareclass is sf(D*Omega*Z*B).",
+      "status": "hand_proof_in_scope",
+      "scope": "Universal corrected 81-entry area-hypotenuse gcd identity for every hypothetical primitive positive perfect cuboid with integral face and body diagonals. The correction handles balanced ordinary-edge/normalized-face-hypotenuse overlap primes. It does not prove such primes globally occur or are excluded, and proves no E1 obstruction or cuboid nonexistence.",
+      "evidence": "Primewise hand proof. For p|v,x_E (cyclically u,x_F or e,x_G), pairwise-coprime physical atoms imply the remaining edge C is a p-unit, hence D,F,G and all q-atoms are p-units. The primitive face triple (A/v,B/v,E/v) and p|E/v force v_p(A)=v_p(B)=c and v_p(E)=c+alpha. The nine area valuations are (0,c,c,c,c,c+alpha,0,0,2c); exactly F_C,h_A,h_B have hypotenuse valuation alpha. Summing minima gives the correction exponent. Other primes are the already-classified D-side or atom-unit Z-side cases of M-139/M-142. M-153's Euler-brick example gives c=alpha=1 and missing exponent 15. No computational or Lean verification claimed.",
+      "depends_on": [
+        "M-75",
+        "M-116",
+        "M-124",
+        "M-139",
+        "M-142",
+        "M-143",
+        "M-144",
+        "M-153",
+        "M-154"
+      ],
+      "source_files": [
+        "CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
+        "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md",
+        "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
+        "NINE_TRIANGLE_CUBIC_HYPOTENUSE_LAW_2026-12-11.md",
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No genuine perfect cuboid is known, so the balanced profile is not globally realized in a perfect cuboid.",
+        "The formula corrects the aggregate 81-entry product; M-144's individual row/column factorizations need the local corrections stated in M-171 §6 before being treated as universal.",
+        "Targeted literature search only; no absolute priority claim.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-170",
       "statement": "M-168's S3-equivariance does not force synchronization of M-166's singleton-B exceptional sum parity eta_B=v_p(E+G) mod 2 with the other complementary-edge parities. Equivariance states kappa(g.P)=g.kappa(P), not that kappa(P) is S3-fixed; M-168 fixes the B-star incidence label, not a given arithmetic point or its local valuation vector. The geometric S4 action is not shown to preserve the positive integral chart/primitive normalization. Thus eta_B remains an extra local coordinate, and the proposed symmetry-based closure is a false positive.",
       "status": "hand_proof_in_scope",
