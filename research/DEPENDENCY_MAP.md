@@ -630,3 +630,11 @@ M-111 comes from the primitive A-C face triangle and M-90's identity
 ]
 It forces the inert (7\bmod8) valuation parity of the exceptional fifth-half weighted pair to equal (1_{C>A}). This does not imply the prime divides (N) or a physical gcd atom and is not connected to M-108–M-110 without a new divisibility theorem.
 
+
+\n## M-112 cubic divisibility refinement of the six-leg product
+
+M-83's exact weighted star profile gives M-107's odd valuation parity, but retaining the actual exponents yields the stronger statement
+\[
+N_1^3N_2^5\mid\mathcal P,
+\]
+where \(N_1\) is supported on singleton vertices and \(N_2\) on two-vertex physical gcd atoms. The prime-local totals are \(3r\) and \(3r-s\ge5\), respectively. Thus M-112 strictly strengthens M-107 and implies \(N_{\rm odd}^3\mid\mathcal P\). This is still only a lower divisibility bound; it has no outgoing contradiction edge until an independent upper bound or exact formula for \(\mathcal P\) is found. See CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md.
