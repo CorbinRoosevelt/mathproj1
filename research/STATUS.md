@@ -582,3 +582,8 @@ Here \(T\) is the physical derived-triangle character map and \(\Phi\) is the fi
 
 
 **M-95: legacy Gaussian twist meets the physical opposite-edge K4.** In the older \(Q(i)\)-coordinate \(s=(B+iC)/(D-A)\), the rational twist class \(c_1=[s]\) is exactly \([2eq_A]\) if \(v_2(B)<v_2(C)\), and \([eq_A]\) if \(v_2(C)<v_2(B)\), where \(e=\gcd(B,C)\) and \(q_A=\gcd(A,G)=\gcd(A,D)\). Thus the older twist class is the physical opposite-edge matching class \(Z=[eq_A]\), with the factor of 2 selected by the same 2-adic orientation that appears in the quarter-character framework. This sharpens docs/20's prior support-only containment. The proof uses only the two right triangles \((A,G,D)\) and \((B,C,G)\); it does not use all cuboid face-diagonal conditions and is not an obstruction. The exact derivation and bounded two-triangle regression are in \`LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md\` and \`legacy_gaussian_twist_atom_crosswalk_audit.py\`. The audit checked 1,702 primitive-triangle pairs in both parity orientations; it is a finite consistency check, not the proof.
+
+
+## Consolidated inventory verification (2026-12-10)
+
+After the crosslink updates, the canonical main tree contains 442 tracked blob files: 441 entries in research/repository_index.json (the index excludes its own self-referential blob) and 209 entries in ARTIFACT_INDEX.json. The 44 byte-preserved branch-conflict variants remain categorized as branch archives. A path-and-blob-SHA comparison against the live Git tree found zero missing or mismatched entries in either index. The repository index covers the full tree; the artifact index covers the executable, formalization, data, transcript, workflow, and selected handoff subset.
