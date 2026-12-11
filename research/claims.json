@@ -2672,6 +2672,31 @@
           "The theorem is a local necessary condition and does not eliminate the singular case."
         ]
       }
+    },
+    {
+      "id": "M-134",
+      "statement": "For every hypothetical primitive perfect cuboid, if the matching/face gcd matrix is singular, then δ₂=|v₂(B)-v₂(C)|=2 forces εE=εF=1 and εG≡5 mod 8, while δ₂≥3 forces all three ε-coordinates to be 1 mod 8; in the δ₂=2 case εG has a prime divisor 5 mod 8.",
+      "status": "hand_proof_in_scope",
+      "scope": "all hypothetical primitive perfect cuboids with integral body diagonal; no Kummer-rank or E1 assumption",
+      "evidence": "Complete hand proof combining M-126 singularity criterion, M-127 residual prime support, M-133 pairwise-overlap congruences, and Euclid parametrization of the two matching triangles",
+      "depends_on": [
+        "M-124",
+        "M-126",
+        "M-127",
+        "M-133"
+      ],
+      "source_files": [
+        "SINGULAR_MATCHING_FACE_CORE_TWO_ADIC_RIGIDITY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "The theorem classifies but does not eliminate the singular matching/face core.",
+        "Novelty is provisional after targeted review of Roberts (2010), Plick (2017), and AMRAL R26; no absolute priority search."
+      ],
+      "source_ids": [
+        "SRC-ROBERTS",
+        "SRC-PLICK",
+        "SRC-AMRAL-R26"
+      ]
     }
   ],
   "consolidation": {
