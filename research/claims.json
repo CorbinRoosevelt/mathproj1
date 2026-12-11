@@ -2752,6 +2752,30 @@
       "source_ids": [
         "SRC-SATO"
       ]
+    },
+    {
+      "id": "M-137",
+      "statement": "On the singular matching/face gcd-matrix stratum, q_A is 1 mod 8, q_C is 5 mod 8 iff v_2(B)=2, and q_B is 5 mod 8 iff v_2(C)=2.",
+      "status": "hand_proof_in_scope",
+      "scope": "every hypothetical primitive perfect cuboid with integral body diagonal and singular matching/face gcd matrix",
+      "evidence": "Exact hand proof composing M-133 and M-134 with the primitive face-triangle hypotenuse residue rule; primary-source checks of Roberts (2010) and Plick (2017) did not locate the atom-level allocation.",
+      "source_files": [
+        "SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md"
+      ],
+      "depends_on": [
+        "M-133",
+        "M-134",
+        "M-124",
+        "M-121"
+      ],
+      "gaps": [
+        "Restricted to the singular matching/face stratum; does not eliminate it or prove E1/nonexistence.",
+        "Literature check is targeted, not an absolute priority certificate."
+      ],
+      "source_ids": [
+        "SRC-ROBERTS",
+        "SRC-PLICK"
+      ]
     }
   ],
   "consolidation": {
