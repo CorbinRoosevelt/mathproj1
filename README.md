@@ -1,3 +1,5 @@
+- [M-137: singular matching/face core forces diagonal-atom residues modulo 8](SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md) — in the singular matching/face stratum, q_A is 1 mod 8, while q_B and q_C are 5 mod 8 exactly when their opposite even edge has 2-adic valuation 2.
+
 - [M-136: two-adic strengthening of the all-odd T-branch determinant-energy bound](TWO_ADIC_STRENGTHENING_ALL_ODD_T_DETERMINANT_ENERGY_2026-12-11.md) — for δ₂≥3 and nonsingular matching/face core, raises the M-132 determinant-product bounds to 30,720 or 706,560 times Δ_A R², according as λ_A=1 or >1.
 
 - [M-135: complete two-adic residual-coordinate dichotomy](COMPLETE_TWO_ADIC_RESIDUAL_COORDINATE_DICHOTOMY_THEOREM_2026-12-11.md) — for every primitive perfect cuboid, the matching/face residual triple is congruent to (1,1,5) or (5,5,1) when the even-edge valuation gap is 2, and to (1,1,1) or (5,5,5) when the gap is at least 3. The two all-5-containing alternatives are automatically nonsingular; this extends M-134 beyond the singular stratum.
