@@ -1,4 +1,4 @@
-# Cross-network squareclass comparison with the corrected M-171 energy
+# Cross-network squareclass identity after the balanced correction
 
 **Date:** 2026-12-11  
 **Type:** exact cross-theorem squareclass identity and proof-status reconciliation.  
