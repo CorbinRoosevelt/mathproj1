@@ -66,6 +66,7 @@
 - [M-141: E1 square-root allocation of face/body overlap and Smith resonance](E1_SMITH_RESONANCE_SQUARE_ROOT_ALLOCATION_THEOREM_2026-12-11.md) — the exact gcd of each common-content atom q_B,q_C with the two coprime E1 square roots is its face/body overlap Δ_B,Δ_C; this rewrites the q_B/q_C part of M-140's full gcd-energy spectrum through the E1 roots, and every Smith-resonance prime's full atom power is assigned wholly to one root.
 
 - [M-140: complete higher gcd-energy spectrum of the nine primitive hypotenuses](NINE_TRIANGLE_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact k-subset gcd products for k=1,...,9; the three-fold energy is DZ times a square, the four-/five-fold levels separate residual diagonal and matching overlap, and every six hypotenuses have gcd 1.
+- [M-133 / M-140 five-fold hypotenuse gcd-energy mod-8 crosswalk](FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md) — M-133 forces every prime of the matching/face overlap R to be 1 mod 8; M-140 identifies R with the five-fold gcd energy. Hence G5=R≡1 (mod 8), and G4 and G2/G1 are both congruent to Δ modulo 8. Exact corollary; no E1 or nonexistence conclusion.
 
 - [M-139: nine-triangle valuation trichotomy and cube-LCM law](NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md) — completes the Z-prime side of M-121: every prime occupies 3, 4, or 5 of the nine primitive hypotenuses, with valuation sum three times the maximum; the nine-hypotenuse LCM is DZ and their product is its cube.
 
