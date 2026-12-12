@@ -33,7 +33,7 @@ For an odd prime ideal \(\mathfrak p\) above p, use the standard local Hilbert s
 
 ## 2. Theorem (M-186): exact common-prime contribution
 
-Under E1,
+Under the hypothetical counterexample hypothesis,
 \[
 \boxed{
 \prod_{\mathfrak p\mid p}(\gamma,\theta)_{\mathfrak p}
@@ -144,4 +144,4 @@ M-184's coprime-stratum calculation has no common-prime terms. M-186 supplies th
 \]
 where \(\mathcal C\) consists of every p|L and those p|R for which \(v_p(N)\le v_p(Q)\). The p|R, \(v_p(Q)<v_p(N)\) terms are 1.
 
-M-187 performs the global assembly: after the dyadic and q|H terms are included, the known unrestricted product cancels to the mod-8 identity and leaves the exceptional-prime Jacobi condition. That restricted product is still not evaluated structurally. No E1 proof is claimed.
+M-187 performs the global assembly: after the dyadic and q|H terms are included, the full product cancels to the known mod-8 identity. The apparent exceptional correction is termwise trivial by the local valuation parity. No E1 proof is claimed.
