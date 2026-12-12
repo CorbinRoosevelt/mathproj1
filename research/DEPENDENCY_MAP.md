@@ -1,3 +1,7 @@
+## M-184: dyadic Hilbert reciprocity cancellation on the coprime stratum
+
+Under E1 and gcd(N,Q)=1, the Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2 gives 1=(2/W₂)(−N/H)(HW₁/Q). Quadratic reciprocity, (NQ/H)=(2/H), and E1's W₁W₂/H≡1 mod8 reduce it to the already-known H≡1 mod4. This route gives no new obstruction in the coprime stratum; common prime ideals and their leading units remain open. Exact proof: E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md.
+
 ## M-183: all-prime local square conditions for the E1 roots
 
 M-183 extends M-181 to every odd prime p|N. The prime support is p≡1 or 7 mod8 and p∤H. For p∤Q=a⁴+b⁴, both normalized roots are units and E1 requires both Legendre symbols +1. For p|Q, p≡1 mod8, exactly one root is divisible, and the other is congruent to 2W₁W₂/H; E1 forces the unit-root residue condition and the full p-adic square condition on the divisible root. Bounds 100/150/200: 266/270, 454/462, and 683/698 Master-Hits fail; 4/8/15 pass, and none of the Master-Hits through bound 200 satisfies both global E1 square conditions. The same proof identifies the fundamental unit ε=1+√2: at every prime ideal 𝔭|θ disjoint from α, E1 forces (α/𝔭)=(εH/𝔭), and multiplying gives a Jacobi-symbol identity on the non-common part of (θ). Exact proof: E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md. Script: e1_all_prime_root_square_sieve.py.
