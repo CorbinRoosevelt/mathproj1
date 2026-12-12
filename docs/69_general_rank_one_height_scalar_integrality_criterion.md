@@ -119,3 +119,12 @@ The remaining normalization check is finite and explicit: confirm that the compa
 - [scripts/check_rank1_height_scalar_integrality.py](../scripts/check_rank1_height_scalar_integrality.py) checks all 38 point-count, ordinary/good-reduction, odd-component-index, and 2-adic index assertions using exact integer arithmetic.
 - [docs/68](68_p_integrality_bound_for_rank_one_height_scalar.md) gives the representative (38,29) specialization and the arithmetic factorizations.
 - The source rank-one quotient/primes list is Cipollini, Table (14), lines 656–671 of the paper.
+
+
+### Good reduction of the genus-five source curves
+
+For each of the 19 fiber/prime pairs in Table (14), we also checked
+\[
+p\nmid UVW,\qquad U^2,V^2,W^2\text{ pairwise distinct modulo }p.
+\]
+Thus the three double covers defining the genus-five fiber have six distinct branch values modulo p, so the source curve has good reduction at every sieve prime used in these eight rows. This makes the finite affine quotient maps integral maps between smooth models; ramification at branch points does not spoil pullback of an integral unit. These 19 checks are included in the same script.
