@@ -103,7 +103,7 @@ Equivalently, in both cases the exact unified test is
 \[
 \boxed{
 v_p(R/H),v_p(L/H)\equiv0\pmod2,\qquad
-\left(\frac{(R/H)p^{-v_p(R/H)}p}{p}\right)
+\left(\frac{(R/H)p^{-v_p(R/H)}}p\right)
 =
 \left(\frac{(L/H)p^{-v_p(L/H)}}p\right)=1.
 }
