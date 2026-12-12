@@ -278,11 +278,10 @@ All 66 active M-claims were reviewed by status. M-80's external Lean theorem is 
 
 In the product-only branch, let d_{++}=gcd(a+b,m_0+n), h_{1,z}=gcd(h_1,z), and write N_{++} for the full d_{++}-supported part of any positive integer N. The corrected local valuation table gives the exact identities z_{++}=h_{1,z}r_{++}^2 and gcd(z,d_{++})=h_{1,z}gcd(r,d_{++}), hence gcd(r,d_{++})^2 gcd(h_1,z) divides z. Since d_{--} is coprime to z,s, this also gives gcd(z,g_-)gcd(s,g_-)=h_{1,z}d_{++}. This links the one-coordinate support split to one signed Gaussian gcd channel. Hand proof by the complete local case split; companion regression passed 2,385 exact exponent cases. Candidate-new relative to inspected sources only. It is a necessary condition in the product-only branch, not a branch elimination, E1 proof, or nonexistence result. The universal master-tuple E1 obstruction remains the sole primary priority. Full proof: [M-146](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md).
 
-## M-145 — E1-root-resolved nine-triangle incidence theorem [proof-audit pending]
+## M-145 — corrected E1-root incidence margins
 
-M-145 depends on M-144's row/column identities. M-144's Z-support case has the unresolved balanced ordinary-edge overlap identified in M-153, so this dependency is not currently closed.
+The two row measurements recover \(\Delta_B\Delta_C\) after dividing by the balanced-prime normalizers \(\mathcal B_{BC}\) and \(\mathcal B_{M_A}\) defined in the theorem note. The body-hypotenuse column measurements remain unchanged. The former M-153 dependency is repaired by M-171. Hand proof in scope; no E1 conclusion.
 
-For a hypothetical cuboid, define d_{X,+}=gcd(q_X,r_+) and d_{X,-}=gcd(q_X,r_-) for X=B,C, where R_E/H=r_+^2, L_E/H=r_-^2 and gcd(r_+,r_-)=1. The four d-factors are pairwise coprime, d_{X,+}d_{X,-}=Delta_X, and their product K_E=Delta_B Delta_C=gcd(q_Bq_C,r_+r_-). M-144's face-area row F_BC and matching-area row M_A, after their explicit baseline factors are removed, both equal K_E. Its body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. M-128/M-141 further place each resonance prime's full q_X-primary part on exactly one E1 root. This is a new candidate cross-network interface relative to the inspected corpus, not a proof of E1 or cuboid exclusion. Full proof: [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
 
 ## M-144 — corrected row/column cross-energy
 
