@@ -46,6 +46,13 @@ Under E1,
 \]
 In particular the contribution is always a quadratic character of the explicit rational unit H/W1, raised to the Q-valuation s. The exceptional orientation is p|R with s<e, where it is forced to be trivial.
 
+**Uniform corollary.** In the first case \(p\mid R,\ s<e\), the leading-term rule gives \(v_p(R)=s\). Since E1 makes \(R/H\) a square and p∤H, s is even. Therefore \((H/W_1|p)^s=1\) in this case too. Hence for every odd common prime,
+\[
+\boxed{\prod_{\mathfrak p\mid p}(\gamma,\theta)_{\mathfrak p}
+=\left(\frac{H/W_1}{p}\right)^s.}
+\tag{1b}
+\]
+
 ### Proof: the p|R orientation
 
 Let \(\mathfrak p\) be the prime above p dividing theta and alpha. In the completion \(K_{\mathfrak p}\simeq\mathbb Q_p\),
