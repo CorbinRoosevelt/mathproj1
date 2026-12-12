@@ -100,6 +100,10 @@ The M-153 Euler-brick local model \((A,B,C)=(85,720,132)\), \(p=5\), \(c=\alpha=
 
 ## 4A. A sharper bridge: the area normalizer has exactly three atom copies
 
+**Question.** Does the sign-selected secondary Euclid factor from M-156 account for the same balanced-prime parity that appears in the M-172 area normalizer, and can the multiplicity be determined exactly?
+
+**Answer.** Yes: the secondary factor has valuation \(c\), while the area normalizer has valuation exactly \(3c\). Their valuations therefore have the same parity, with a precise factor-of-three magnitude relation.
+
 The preceding parity calculation can be sharpened by bringing in the **individual** area and hypotenuse valuation vectors, rather than only the eighteen-object product.
 
 M-171 gives the nine primitive-area valuations at this balanced prime as
