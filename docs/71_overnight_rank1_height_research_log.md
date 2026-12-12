@@ -76,3 +76,24 @@ with the adaptive cutoff test in [doc 66](66_scalar_valuation_adaptive_tail_cuto
 3. Keep finite retained-coefficient precision separate from the all-order tail estimate.
 
 No scalar value, improved scalar budget, or improved truncation cutoff is claimed by this log.
+
+
+## E. New exact reduction: the logarithm valuation is rational-coordinate data
+
+[Doc 72](72_exact_elliptic_log_valuation_from_rational_points.md) proves the following useful strengthening. For p>=5 and a good integral Weierstrass model, if t is the formal parameter of a point in the formal group, then
+[
+log_p(P)=t+sum_{nge2}c_nt^n/n,qquad c_ninmathbb Z_p,
+]
+and for v_p(t)>=1 every nonlinear term has strictly greater valuation than t. Hence
+[
+v_p(log_p(P))=v_p(t(P)).
+]
+For an arbitrary rational point, multiply by its reduction order m (a p-adic unit) to enter the formal group. Additivity then gives
+[
+v_p(log_p(P))=v_p(t([m]P)).
+]
+The right side is computed exactly from rational coordinates and the rational group law. Thus no high-precision p-adic logarithm calculation is needed to determine its valuation once an explicit non-torsion rational point is known.
+
+This does **not** solve the scalar: the p-adic height numerator still needs a normalization-certified computation, and an explicit rational non-torsion point in the exact quotient model has not yet been located. A bounded search over small integral x-coordinates is not exhaustive and is not evidence of rank zero.
+
+The checker script's stale docstring claiming an automatic scalar lower bound was also corrected; the script is explicitly documented as not evaluating heights or logarithms.
