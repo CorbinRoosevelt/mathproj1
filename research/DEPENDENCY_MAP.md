@@ -1,3 +1,7 @@
+## Cross-theorem: M-139/M-140 convert M-159 into M-172 by an exact square
+
+Let \(\Pi_A,\Pi_H,\Pi_{18}=\Pi_A\Pi_H\) be the nine-area, nine-hypotenuse, and eighteen-object products, and let \(\mathfrak G_3\) be the three-fold gcd energy of the nine hypotenuses. M-139/M-140 give \(\Pi_H=(DZ)^3\) and \(\mathfrak G_3=DZ R^8\Delta^2\), hence \(\Pi_{18}/(\Pi_A\mathfrak G_3)=(DZ/(R^4\Delta))^2\). Thus M-159's \(P\Pi_A\mathfrak G_3=2(DEFGWR^4\Delta)^2\) transfers exactly to M-172's \(\Pi_{18}=2P(D^2Z^2W)^2\), using \(EFG=PZ\). This is a missing dependency/redundancy edge, not an independent theorem. Full derivation and literature boundary: EIGHTEEN_PRODUCT_THREEFOLD_HYPOTENUSE_ENERGY_EXACT_REDUNDANCY_2026-12-11.md.
+
 ## Singleton-B odd-character p-adic family: one-prime exclusion fails
 
 Added [SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md](../SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md). For every p ≡ ±1 (mod 8), (A,B,C)=(2,p,2(1+p)) gives four radicands E²,F²,G²,D² whose residues are 4,4,8,8, all nonzero squares mod p. Hensel gives all four roots in Q_p. With E ≡ 2 and G ≡ −2, p divides only B among A,B,C,D and v_p(E+G)=v_p(A²−C²)=1. Thus singleton-B eta_B=1 is locally compatible even with the body-diagonal square. No global integral realization or Selmer conclusion is claimed; the remaining problem is genuinely global.
