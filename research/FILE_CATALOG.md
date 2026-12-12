@@ -1,3 +1,6 @@
+## M-176 balanced-prime cross-energy / E1-root visibility crosswalk
+- [M-176 cross-energy detection despite E1-root blindness](../BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md) — a balanced prime is absent from both E1 roots and has even six-leg valuation, yet its 81-entry correction is odd exactly when the normalized face-hypotenuse valuation alpha is odd and alpha<=2c. Prime-local crosswalk only; no global realization or obstruction.
+
 ## X(8) diagonal quotient cohomology and B-star novelty audit
 - [Künneth/Picard ledger, residual sign eigenspaces, and fibration novelty correction](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) — exact 28+2 quotient cohomology; Picard 2+14+48; residual eigenspaces 2+2+2+8; B-star is a known genus-five rank-three-quadric fibration.
 
