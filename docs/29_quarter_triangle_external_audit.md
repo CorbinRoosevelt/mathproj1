@@ -706,3 +706,60 @@ Each pair is coprime, and none has square hypotenuse. This is only a diagnostic.
 K_1=u^2-v^2,\qquad K_2=2uv.
 \]
 The next task is to compare the prime factorization of \(u^2-v^2\) and \(2uv\) with the four original factors \(m_i-n_i,m_i+n_i,m_i,n_i\), using the cross-squareclass relations (P'') and the exact valuation condition (V2). If the gcd is not one, first isolate its exact support from the cross-gcds of the two Euclid pairs. No descent has been proved yet.
+
+
+### 7.5 The second Pythagorean triple is generally imprimitive
+
+The gcd question left open at the end of §7.4 has a clean exact answer in terms of *cross*-divisibility. Put
+\[
+C_i=m_i^2-n_i^2,\qquad M_i=m_in_i,
+\]
+and retain
+\[
+K_1^2=C_1C_2,\qquad K_2^2=4M_1M_2.
+\]
+For every odd prime \(p\), write
+\[
+\alpha_i=v_p(C_i),\qquad \beta_i=v_p(M_i).
+\]
+Since \(\gcd(C_i,M_i)=1\), we have \(\alpha_i\beta_i=0\). Since \(K_1,K_2\) are integers,
+\[
+v_p(K_1)=\frac{\alpha_1+\alpha_2}{2},\qquad
+v_p(K_2)=\frac{\beta_1+\beta_2}{2}.
+\]
+Consequently
+\[
+\boxed{v_p(\gcd(K_1,K_2))
+=\min\left\{\frac{\alpha_1+\alpha_2}{2},
+                 \frac{\beta_1+\beta_2}{2}\right\}.}
+\tag{7.5.1}
+\]
+In particular, because \(K_1\) is odd,
+\[
+\boxed{
+\operatorname{rad}(\gcd(K_1,K_2))
+=\operatorname{rad}\bigl(
+\gcd(C_1,M_2)\,\gcd(C_2,M_1)
+\bigr).
+}
+\tag{7.5.2}
+\]
+Proof of the support identity: a prime divides both \(K_i\) exactly when it divides at least one \(C_i\) and at least one \(M_j\). It cannot divide \(C_i\) and \(M_i\), so the two divisibilities must cross. Conversely, a cross-divisor makes both valuation sums positive; their evenness then makes both at least two. This proves (7.5.2). Formula (7.5.1) retains the exact exponent, which need not be one.
+
+This corrects the tempting but false hope that the new Pythagorean pair is automatically primitive. The bounded diagnostic was extended to \(m_i\le1500\), quarter Euclid parameters \(R,S<250\), with exact rational arithmetic. Among the \(D=1\) matches satisfying (P'') and (V2), it finds examples with gcd 7, including
+\[
+(m_1,n_1)=(961,128),\qquad (m_2,n_2)=(49,32),
+\]
+for which
+\[
+(C_1,C_2)=(907137,1377),\quad
+(K_1,K_2)=(35343,27776),\quad
+\gcd(K_1,K_2)=7.
+\]
+Here the cross-support is visible directly: \(7^2\mid C_1\) and \(7^2\mid M_2\). The matching quarter legs include \((r,s)=(144,17)\), with \((v_2(M_1),v_2(M_2),v_2(rs))=(7,5,4)\). Thus this example meets the stated bounded-search tests (P''), (V2), and \(D=1\); it is not asserted to satisfy the remaining global square condition \(Z\in\mathbb Q^2\).
+
+**Revised descent target.** One must first divide by the explicitly controlled cross-gcd
+\[
+G=\gcd(K_1,K_2),
+\]
+then parameterize the primitive legs \(K_1/G,K_2/G\). The primes of \(G\) are precisely the cross-overlap primes in (7.5.2), and their exponents are given by (7.5.1). Any proposed primitive-triple argument that skips this factor is invalid. The remaining useful question is whether (P'') forces a rigid enough allocation of these cross-overlap primes to the four factors \(m_i,n_i\) and \(m_i\pm n_i\) to make the *reduced* primitive Pythagorean parametrization impossible. No such impossibility has yet been established.
