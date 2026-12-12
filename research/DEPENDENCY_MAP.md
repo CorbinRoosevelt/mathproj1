@@ -1,4 +1,6 @@
-## M-180: exceptional sum/difference support routed through the fifth-half weighted pair
+## M-180: inert-prime routing into the fifth-half weighted pair
+
+For every odd p|U²−V² with p∤EG, write U≡κV and E≡−σG. Exactly one K±=VE±UG is divisible: K+ iff κ=σ, otherwise K−, with v_p(K_sel)=2v_p(B)+v_p(U²−V²). If p≡7 mod8, primitiveness forces p∤EG, so this applies to every inert prime in M-111's exceptional factor. Summing gives Σ_{p≡7}v_p(K_sel(p))≡1_{C>A} mod2. This upgrades M-111's aggregate product parity to a primewise signed allocation, but still supplies no link to the E1 roots and no E1 proof. Full proof: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md. Full proof and p=7 singleton-B controls: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md.
 
 At any odd unit-support prime p∤ACEG with p|A²−C², write A≡κC and E≡−σG (σ=+1 for E+G, σ=−1 for E−G). Exactly one of K±=VE±UG is divisible: K+ iff κ=σ, otherwise K−. Its valuation is 2v_p(B)+v_p(V²−U²), so its parity is the combined E+G/E−G signed valuation. Singleton-B is the M-179 special case, but the routing applies beyond that support label. This is an exact M-90/M-91/M-179 crosswalk, not an independent Kummer constraint or global E1 obstruction. Full proof and p=7 singleton-B controls: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md.
 
