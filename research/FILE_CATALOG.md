@@ -1,4 +1,7 @@
 ## X(8) diagonal quotient cohomology and B-star novelty audit
+- [Künneth/Picard ledger, residual sign eigenspaces, and fibration novelty correction](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) — exact 28+2 quotient cohomology; Picard 2+14+48; residual eigenspaces 2+2+2+8; B-star is a known genus-five rank-three-quadric fibration.
+
+## X(8) diagonal quotient cohomology and B-star novelty audit
 - [Exact Künneth/Picard ledger and fibration novelty correction](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) — computes the (28+2) invariant cohomology split, 14 tensor algebraic classes, 48 exceptional classes, and identifies B-star fibers with known Stoll–Testa rank-three-quadric genus-five fibrations.
 
 ## X(8) product quotient / B-star cover comparison
