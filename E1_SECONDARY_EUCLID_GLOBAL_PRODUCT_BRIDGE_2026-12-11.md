@@ -147,8 +147,8 @@ v_p(W)=3a+d-3x.
 | Prime stratum | \(\lambda_p=v_p(r_+r_-)\) | E1 root allocation | \(\sigma_p=v_p((r'-s')(r'+s'))\) | \(v_p(W)\) |
 |---|---:|---|---:|---:|
 | \(p\mid q_A\) | \(\gamma+x+t\) | \(r_-\) if \(p\mid d_{++}\); \(r_+\) if \(p\mid d_{+-}d_{-+}\) | \(a-x=\max(a-d,0)\) | \(3a+d-3x\) |
-| \(p\mid q_B\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(B)+d-3x\) |
-| \(p\mid q_C\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(C)+d-3x\) |
+| \(p\mid q_B\) | \(t\) | If \(t>0\), \(r_+\) if \(p\mid d_{B,+}\), \(r_-\) if \(p\mid d_{B,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(B)+d-3x\) |
+| \(p\mid q_C\) | \(t\) | If \(t>0\), \(r_+\) if \(p\mid d_{C,+}\), \(r_-\) if \(p\mid d_{C,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(C)+d-3x\) |
 | balanced \(v,x_E\) or \(u,x_F\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
 | balanced \(e,x_G\) | \(0\) | Neither E1 root | \(0\), since \(p\nmid A\) | \(3c_p\) |
 
