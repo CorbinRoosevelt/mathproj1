@@ -2,7 +2,7 @@
 
 M-183 extends M-181 from p≡7 mod8 to every odd p|N=V₂²−U₂². Such primes are 1 or 7 mod8 and avoid H. If p∤Q=a⁴+b⁴, both normalized roots are p-units and E1 requires both Legendre symbols +1. If p|Q, then p≡1 mod8, exactly one root is divisible, and the other is congruent to 2W₁W₂/H; E1 requires this unit root to be a residue and the divisible root to satisfy the full p-adic square criterion.
 
-Exact bounds 100/150: 270/462 Master-Hits; all-prime local test eliminates 266/454, leaving 4/8. For each prime ideal \(\mathfrak p=(p,\sqrt2-W_2/V_2)\) dividing \(\theta=W_2-V_2\sqrt2\) at which \(\alpha=V_1+W_1\sqrt2\) is a unit, E1 also gives \((\alpha/\mathfrak p)=(\epsilon H/\mathfrak p)\), where \(\epsilon=1+\sqrt2\). Multiplication yields a Jacobi-symbol identity over the non-common part of \((\theta)\); common prime ideals require the leading-unit refinement. The finite sieve is necessary but not sufficient.
+Exact bounds 100/150/200: 270/462/698 Master-Hits; all-prime local test eliminates 266/454/683, leaving 4/8/15. For each prime ideal \(\mathfrak p=(p,\sqrt2-W_2/V_2)\) dividing \(\theta=W_2-V_2\sqrt2\) at which \(\alpha=V_1+W_1\sqrt2\) is a unit, E1 also gives \((\alpha/\mathfrak p)=(\epsilon H/\mathfrak p)\), where \(\epsilon=1+\sqrt2\). Multiplication yields a Jacobi-symbol identity over the non-common part of \((\theta)\); common prime ideals require the leading-unit refinement. The finite sieve is necessary but not sufficient.
 
 Proof: [M-183](E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md); reproducible audit: [e1_all_prime_root_square_sieve.py](e1_all_prime_root_square_sieve.py).
 
