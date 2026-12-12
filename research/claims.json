@@ -20,7 +20,7 @@
       "scope": "Exact global product identity and primewise allocation table conditional on the hypothetical perfect-cuboid/E1-square setting. The secondary balanced selectors are restricted to v,x_E and u,x_F; the full balanced area factor also includes e,x_G. The q_A tau refinement is within M-87's all-odd rank-two Kummer-T branch. No E1 or nonexistence conclusion.",
       "evidence": "M-148 gives r_+r_-=gq_AT. M-39/M-40 identify (r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A). M-156 and its pair-swapped corollary allocate the balanced v,x_E and u,x_F primes to exactly one secondary factor; e,x_G primes do not divide A/q_A. M-142 gives v_p(W)=3c for every balanced ordinary atom. M-147 gives the q_A E1-root side, while M-87's common twist gives the q_A secondary sign in its stated branch.",
       "depends_on": [
-        "M-40",
+        "M-79",
         "M-87",
         "M-117",
         "M-141",
@@ -3929,8 +3929,7 @@
       "evidence": "M-39/M-40 identify the secondary product with A/q_A. M-154 gives the exact signed valuations for p|U_2W_1; swapping (a,b) and (m,n) proves the u,x_F case with its own swapped local sign product eta*=delta*epsilon*. For e,x_G, p∤A and hence p∤(r'-s')(r'+s').",
       "depends_on": [
         "M-79",
-        "M-154",
-        "M-40"
+        "M-154"
       ],
       "source_files": [
         "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md"
