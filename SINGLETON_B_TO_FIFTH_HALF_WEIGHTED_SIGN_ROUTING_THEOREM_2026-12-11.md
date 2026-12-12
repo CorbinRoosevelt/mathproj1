@@ -140,7 +140,7 @@ The p=7 local controls in the companion singleton-B audit realize both first-col
 
 M-180 strengthens M-111: the global inert-prime parity is not merely the parity of the product \(K_+K_-\); every contributing inert prime is assigned to exactly one weighted factor by the two signs \(\kappa,\sigma\). It also sharpens M-179 by showing how the singleton-B \(E+G\) character sits inside the complete \(E\pm G\) weighted channel.
 
-This still does **not** produce a contradiction with E1. The selected \(K_\pm\) are weighted Kummer inputs, not the E1 Brahmagupta roots \(r_+,r_-\). M-91 also shows that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, so the fifth factor adds no independent Kummer rank. The missing step is a global relation linking the selected inert valuations of \(K_\pm\) to the two coprime E1 root factors (or to their signed Gaussian gcd allocations). No such relation is proved here.
+This still does **not** produce a contradiction with E1. The selected \(K_\pm\) are weighted Kummer inputs, not the E1 Brahmagupta roots \(r_+,r_-\). M-91 also shows that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, so the fifth factor adds no independent Kummer rank. M-182 subsequently closes the valuation-parity crosswalk: the M-180 selector is exactly the local affine prediction of M-91 for the fifth Kummer vector. M-181 supplies a separate local residue condition on the E1 roots at these same primes. The missing step is now at unit level: relate the p-adic unit part of the selected K± to the E1 root-residue character, or find a global reciprocity law forcing a contradiction.
 
 No E1 proof, perfect-cuboid construction, or nonexistence theorem is claimed.
 
