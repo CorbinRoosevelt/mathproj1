@@ -1,3 +1,6 @@
+## Singleton-B arbitrary local parity: master-hit and E1 system
+- [Arbitrary-depth local construction at 113](../SINGLETON_B_ARBITRARY_LOCAL_PARITY_MASTER_E1_2026-12-11.md) — for every `r,s >= 1`, constructs a 113-adic singleton-B solution with `v_113(B)=r`, `v_113(E+G)=s`, master-hit square, E1 square, and both normalized Brahmagupta factors individually square. Thus every exceptional parity occurs locally at arbitrary depth; no one-prime valuation or local-square argument can force its global vanishing. This is not a global integer cuboid.
+
 ## Singleton-B exceptional character: global product descent
 - [Global product descent attempt](../SINGLETON_B_EXCEPTIONAL_CHARACTER_GLOBAL_PRODUCT_DESCENT_2026-12-11.md) — defines the squarefree odd-character support `Delta_B`; proves it divides `rad(gcd(B,A^2-C^2))` and every supporting prime is `±1 mod 8`, hence `(2/Delta_B)=1`. This is a genuine global necessary condition but the Jacobi-symbol product is automatic and gives no exclusion. Master-parameter coupling remains open.
 
