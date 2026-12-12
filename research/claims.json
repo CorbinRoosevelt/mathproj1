@@ -33,6 +33,7 @@
       "scope": "Exact necessary local condition for E1 at every inert prime dividing the second Euclid-parameter difference. The associated parameter-bound-100 audit is exact finite computation only; no global E1 exclusion is claimed.",
       "evidence": "Since p|V_2^2−U_2^2 and gcd(U_2,V_2)=1, p∤U_2V_2 and W_2^2≡2V_2^2, so p∤H. If p|R or L, then p∤V_1W_1 and (W_1/V_1)^2≡1/2, forcing (U_1/V_1)^2≡−1/2; this is impossible for p≡7 mod8. Thus p∤R L. E1 makes R/H and L/H integer squares, giving their local Legendre symbols +1. Their product modulo p is V_2^2(2U_1^2+V_1^2)=2V_2^2(a^4+b^4), which yields the weaker quartic-sum residue condition. The bound-100 script finds 270 Master-Hits, 264 with inert support, of which 250 fail the full local root-residue test and 14 pass it.",
       "depends_on": [
+        "M-106",
         "M-111",
         "M-180"
       ],
