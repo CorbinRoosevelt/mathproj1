@@ -716,7 +716,7 @@
     },
     {
       "id": "M-156",
-      "statement": "For a balanced prime p|U_2W_1 with p∤U_1V_1V_2, exactly one of r'-s', r'+s' has valuation v_p(U_2), selected by eta=delta epsilon. By swapping the two primitive Euclid pairs, the same result holds for the symmetric u,x_F stratum p|U_1W_2, p∤U_2V_1V_2. The balanced e,x_G stratum is excluded from this secondary pair because (r'-s')(r'+s')=A/q_A is p-unit there.",
+      "statement": "For a balanced prime p|U_2W_1 with p∤U_1V_1V_2, exactly one of r'-s', r'+s' has valuation v_p(U_2), selected by eta=delta epsilon. By swapping the two primitive Euclid pairs, the same result holds for the symmetric u,x_F stratum p|U_1W_2, p∤U_2V_1V_2, with valuation v_p(U_1) and its own swapped sign product eta*=delta*epsilon*. The balanced e,x_G stratum is excluded from this secondary pair because (r'-s')(r'+s')=A/q_A is p-unit there.",
       "status": "hand_proof_in_scope",
       "scope": "Exact sign transfer for balanced ordinary primes on the two ordinary atoms incident to the odd edge A (v,x_E and u,x_F), with an explicit non-extension to e,x_G. It does not exclude balanced primes or prove E1.",
       "evidence": "M-39/M-40 identify the secondary product with A/q_A. M-154 gives the exact signed valuations for p|U_2W_1; swapping (a,b) and (m,n) proves the u,x_F case with its own swapped local sign product eta*=delta*epsilon*. For e,x_G, p∤A and hence p∤(r'-s')(r'+s').",
