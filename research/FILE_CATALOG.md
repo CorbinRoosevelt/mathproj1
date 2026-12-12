@@ -1,3 +1,6 @@
+## Singleton-B correlated-halves character audit
+- [Exact character and global-obstruction boundary](../SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md) — proves (E+G)(E-G)=(A-C)(A+C), so on singleton-B support an odd E+G valuation is tied to an odd valuation of the selected A±C factor. The four elliptic halves detect eta_B by the unique two-face signature Q_UV and Q_Sigma; M-46 makes the sparse local decoder injective. This is a detector, not an exclusion: no uniform global Selmer/height relation forcing eta_B=0 is established.
+
 ## M-175 / M-166 augmented atom-to-Kummer false-positive audit
 - [Cross-theorem audit](../M175_M166_AUGMENTED_ATOM_TO_KUMMER_NO_GO_AUDIT_2026-12-11.md) — asks whether M-175's six-leg/nine-area quotient repairs M-166's atom-to-sum Kummer no-go. It does not: on singleton-B support the six atom parities are zero and the M-175 quotient parity is fixed at 1, while the unresolved E+G cancellation bit eta_B remains free in the local table. Hence even the augmented seven-bit data do not determine the six sum parities. Local-data result only; global realizability and E1 remain open.
 
