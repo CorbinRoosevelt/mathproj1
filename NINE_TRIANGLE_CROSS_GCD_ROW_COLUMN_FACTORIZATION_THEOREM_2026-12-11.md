@@ -5,7 +5,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-144  
-**Status:** row/column identities with proof-audit pending (M-153) in the matching-square-root support case. Candidate-new refinement relative to the inspected literature; no absolute priority claim. It does not prove E1 or nonexistence.
+**Status:** exact row/column factorization after the balanced-overlap correction in M-171 §6. The displayed uncorrected factors are the no-balanced-overlap baseline; the globally valid factors are obtained by multiplying the explicit row and column correction factors defined below. This is a necessary identity, not an E1 obstruction or nonexistence result.
 
 ## 1. Setup
 
@@ -123,6 +123,27 @@ Multiplying the nine row formulas, or independently the nine column formulas, gi
 \]
 recovering M-143. Equations (1) and (2) are strictly finer: they determine the product of the nine gcds incident to each individual area and to each individual hypotenuse, not merely the product of all 81 entries.
 
+## 2A. Universal correction factors (M-171)
+
+The formulas (1)–(2) above are the baseline factors and are valid as written when there is no balanced overlap. To state the universal row/column theorem, define for each balanced prime (p):
+- (c_p=v_p(v)), (alpha_p=v_p(x_E)) in the (v,x_E) case;
+- cyclically, (c_p=v_p(u),alpha_p=v_p(x_F)) or (c_p=v_p(e),alpha_p=v_p(x_G));
+- (m_p=min(c_p,alpha_p)), (n_p=min(2c_p,alpha_p)).
+
+For the (v,x_E) case, in the row order of (1), the correction exponent vector beyond the baseline is
+[
+(0,3m_p,3m_p,3m_p,3m_p,0,0,0,3n_p),
+]
+and in the column order of (2) it is
+[
+(0,0,4m_p+n_p,0,0,0,4m_p+n_p,4m_p+n_p,0).
+]
+For the (u,x_F) and (e,x_G) cases, use the corresponding cyclic permutation of the area and hypotenuse labels. Let (mathcal R_i) (respectively (mathcal C_j)) be the product over all balanced primes of (p) raised to the corresponding (i)-th row (respectively (j)-th column) correction exponent. Then the **universal** row and column energies are the right sides of (1) and (2), respectively, multiplied by (mathcal R_i) and (mathcal C_j). This is exactly M-171 §6; the aggregate of either correction vector is
+[
+12m_p+3n_p
+]
+at each balanced prime, agreeing with the factor (mathcal B) in M-171.
+
 ## 3. Proof
 
 For a prime \(p\), the valuation of a row energy is
@@ -186,7 +207,7 @@ The column profile obtained from the same vector (4) is:
 
 These are exactly the valuations on the right sides of (2). This proves all diagonal-support cases.
 
-**Proof-audit note (M-153, 2026-12-11):** the assertion that all six physical atoms are p-units for p|Z is not established by M-49 for primes outside g. The balanced ordinary-edge profile p|v, p|x_E is explicitly realized by an Euler brick and is retained in M-149/M-150. The row/column formulas below therefore require the same missing perfect-space-diagonal exclusion or a separate balanced-profile case. Treat M-144's Z-support subsection and the global row/column theorem as proof-audit pending; this is not a counterexample within the perfect-cuboid scope. See M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md.
+**Historical correction note (M-153/M-171):** the original (Z)-support proof omitted balanced ordinary-edge primes. M-171 supplies their exact local row/column contributions, now incorporated into the universal correction factors in §2A. The uncorrected baseline formulas (1)–(2) must not be quoted without either multiplying by those factors or assuming no balanced overlap.
 
 ### 3.3 Matching-square-root support \(p\mid Z\)
 
