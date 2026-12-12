@@ -28,16 +28,15 @@
   "claims": [
     {
       "id": "M-178",
-      "statement": "The E1 roots and the secondary Euclid pair satisfy r_+r_-(r'-s')(r'+s')=T U_1U_2. Only balanced primes on the two ordinary atoms incident to A (v,x_E and u,x_F) enter the secondary factors; their signed selectors divide r'-s' and r'+s'. The third balanced atom (e,x_G) is absent from the secondary pair. All three balanced atoms contribute a cube to the M-142 area normalizer W. For q_A primes, M-87's common twist tau selects R-S versus R+S when A is valuation-leading, independently of the E1 root selector rho_1.",
+      "statement": "The E1 roots and the secondary Euclid pair satisfy r_+r_-(r'-s')(r'+s')=T U_1U_2. Only balanced primes on the two ordinary atoms incident to A (v,x_E and u,x_F) enter the secondary factors; their signed selectors divide r'-s' and r'+s'. The third balanced atom (e,x_G) is absent from the secondary pair. All three balanced atoms contribute a cube to the M-142 area normalizer W. For q_A primes, M-41/M-44 assign the E1 root by rho_1, while M-87's common twist tau selects R-S versus R+S when A is valuation-leading.",
       "status": "hand_proof_in_scope",
       "scope": "Exact global product identity and primewise allocation table conditional on the hypothetical perfect-cuboid/E1-square setting. The secondary balanced selectors are restricted to v,x_E and u,x_F; the full balanced area factor also includes e,x_G. The q_A tau refinement is within M-87's all-odd rank-two Kummer-T branch. No E1 or nonexistence conclusion.",
-      "evidence": "M-148 gives r_+r_-=gq_AT. M-39/M-40 identify (r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A). M-156 and its pair-swapped corollary allocate the balanced v,x_E and u,x_F primes to exactly one secondary factor; e,x_G primes do not divide A/q_A. M-142 gives v_p(W)=3c for every balanced ordinary atom. M-147 gives the q_A E1-root side, while M-87's common twist gives the q_A secondary sign in its stated branch. M-87 and M-86 further identify the q_A common twist tau_p as the sign selecting r'-s' versus r'+s' in the A-leading body triangle, and place the same local signs into the exact Euclid factors of matching triangles 2 and 3.",
+      "evidence": "M-148 gives r_+r_-=gq_AT. M-39/M-40 identify (r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A). M-156 and its pair-swapped corollary allocate the balanced v,x_E and u,x_F primes to exactly one secondary factor; e,x_G primes do not divide A/q_A. M-142 gives v_p(W)=3c for every balanced ordinary atom. M-41/M-44 give the q_A E1-root side, while M-87's common twist gives the q_A secondary sign in its stated branch. M-85/M-86 place the same local signs into the exact Euclid factors of matching triangles 2 and 3.",
       "depends_on": [
         "M-79",
         "M-87",
         "M-117",
         "M-141",
-        "M-147",
         "M-148",
         "M-154",
         "M-156",
@@ -52,12 +51,13 @@
         "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md",
         "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
         "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
-        "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
         "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
         "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
         "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
         "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
-        "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md"
+        "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
+        "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
       ],
       "gaps": [
         "No relation between the q_A E1-root sign rho_1 and the secondary sign tau_p is forced by the current results.",
