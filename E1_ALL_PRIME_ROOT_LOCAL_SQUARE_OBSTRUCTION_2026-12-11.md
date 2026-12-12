@@ -191,7 +191,7 @@ factors N exactly by trial division, and tests the full p-adic square criterion 
 
 | Exact audit | Bound 100 | Bound 150 | Bound 200 |
 |---|---:|---:|---:|
-| Primitive Euclid pairs | 2,040 | 4,582 | 8,160 |
+| Primitive Euclid pairs | 2,040 | 4,582 | 8,156 |
 | Master-Hits | 270 | 462 | 698 |
 | Odd prime occurrences tested over all N | 905 | 1,625 | 2,527 |
 | Common-prime occurrences \(p\mid N,Q\) | 38 | 60 | 91 |
