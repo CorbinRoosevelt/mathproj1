@@ -1,3 +1,6 @@
+## Eighteen-object product / three-fold hypotenuse-energy exact redundancy
+- [Exact square-transfer identity](../EIGHTEEN_PRODUCT_THREEFOLD_HYPOTENUSE_ENERGY_EXACT_REDUNDANCY_2026-12-11.md) — M-139/M-140 give \(\Pi_H/\mathfrak G_3=(DZ/(R^4\Delta))^2\), so M-172's 18-object product and M-159's area-product-times-threefold-gcd-energy are exactly rational-square equivalent. This is a genuine cross-theorem identity but a redundancy/consistency link, not a new M-claim or obstruction.
+
 ## Singleton-B arbitrary local parity: master-hit and E1 system
 - [Arbitrary-depth local construction at 113](../SINGLETON_B_ARBITRARY_LOCAL_PARITY_MASTER_E1_2026-12-11.md) — for every `r,s >= 1`, constructs a 113-adic singleton-B solution with `v_113(B)=r`, `v_113(E+G)=s`, master-hit square, E1 square, and both normalized Brahmagupta factors individually square. Thus every exceptional parity occurs locally at arbitrary depth; no one-prime valuation or local-square argument can force its global vanishing. This is not a global integer cuboid.
 
