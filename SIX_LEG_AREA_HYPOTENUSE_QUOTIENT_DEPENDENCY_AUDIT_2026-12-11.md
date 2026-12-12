@@ -7,13 +7,13 @@
 
 The scan covered the archived original M-01–M-54 component layer, the consolidated M-75–M-81 families, and the current main-branch claims through M-175. The useful early/late junction is:
 
-- **M-83:** the six normalized matching-leg valuations form the star of the unique valuation-leading physical vertex; on a two-vertex atom with endpoint valuations (r,s), the three positive leg valuations are (r+s,|r-s|,|r-s|).
-- **M-139:** the nine primitive face/body/matching hypotenuses have product ((DZ)^3), with (gcd(D,Z)=1).
-- **M-142:** the nine primitive triangle areas have product (2DEFGW^2).
+- **M-83:** the six normalized matching-leg valuations form the star of the unique valuation-leading physical vertex; on a two-vertex atom with endpoint valuations \(r,s\), the three positive leg valuations are \(r+s,|r-s|,|r-s|\).
+- **M-139:** the nine primitive face/body/matching hypotenuses have product \((DZ)^3\), with \(\gcd(D,Z)=1\).
+- **M-142:** the nine primitive triangle areas have product \(2DEFGW^2\).
 - **M-167:** gives the physical-support valuation profile of that nine-area product.
 - **M-172:** combines the area and hypotenuse products into the eighteen-object product.
-- **M-173:** the six-leg/eighteen-object quotient has squareclass ([NP]), and on every odd (pmid N_{m odd}) its valuation parity is the parity of the largest physical endpoint valuation.
-- **M-175:** the six-leg/nine-area quotient has squareclass ([NPDZ]), and its local parity distinguishes edge-leading from D-leading diagonal atoms.
+- **M-173:** the six-leg/eighteen-object quotient has squareclass \([NP]\), and on every odd \(p\mid N_{\rm odd}\) its valuation parity is the parity of the largest physical endpoint valuation.
+- **M-175:** the six-leg/nine-area quotient has squareclass \([NPDZ]\), and its local parity distinguishes edge-leading from D-leading diagonal atoms.
 
 This suggests a precise question:
 
@@ -24,111 +24,108 @@ This suggests a precise question:
 ## 2. Exact global dependency
 
 Let
-[
-L_6=prod_{	ext{six normalized matching legs}}L,qquad
-Pi_A=prod_{	ext{nine primitive triangle areas}}U,
-]
-[
-Pi_H=prod_{	ext{nine primitive triangle hypotenuses}}K,qquad
-Pi_{18}=Pi_APi_H.
-]
-Also put (P=uveq_Aq_Bq_C), (Z=EFG/P), and (N=operatorname{sf}(ABCD/2)).
+\[
+L_6=\prod_{\text{six normalized matching legs}}L,\qquad
+\Pi_A=\prod_{\text{nine primitive triangle areas}}U,
+\]
+\[
+\Pi_H=\prod_{\text{nine primitive triangle hypotenuses}}K,\qquad
+\Pi_{18}=\Pi_A\Pi_H.
+\]
+Also put \(P=uveq_Aq_Bq_C\), \(Z=EFG/P\), and \(N=\operatorname{sf}(ABCD/2)\).
 
 M-173 gives
-[
-left[rac{L_6}{Pi_{18}}ight]=[NP].
-	ag{1}
-]
+\[
+\left[\frac{L_6}{\Pi_{18}}\right]=[NP].
+\tag{1}
+\]
 M-139 gives the exact integer product
-[
-Pi_H=(DZ)^3,
-]
+\[
+\Pi_H=(DZ)^3,
+\]
 so
-[
-[Pi_H]=[DZ].
-	ag{2}
-]
-Since (Pi_{18}=Pi_APi_H), division of (1) by (2) gives
-[
-oxed{
-left[rac{L_6}{Pi_A}ight]
-=left[rac{L_6}{Pi_{18}}ight][Pi_H]
+\[
+[\Pi_H]=[DZ].
+\tag{2}
+\]
+Since \(\Pi_{18}=\Pi_A\Pi_H\), division of (1) by (2) gives
+\[
+\boxed{
+\left[\frac{L_6}{\Pi_A}\right]
+=\left[\frac{L_6}{\Pi_{18}}\right][\Pi_H]
 =[NPDZ].
 }
-	ag{3}
-]
+\tag{3}
+\]
 This is exactly M-175's global squareclass.
 
 **Dependency finding.** At the global squareclass level, M-175 is not independent of M-173 and M-139. It is forced by them. Its direct M-83/M-142/M-167 derivation is a useful independent verification of the same identity, but not a third independent arithmetic restriction.
 
 ## 3. Primewise two-bit decoder on physical support
 
-Fix an odd prime (pmid N_{m odd}). Write
-[
-(a,b,c,d)=(v_p(A),v_p(B),v_p(C),v_p(D)),qquad
-lambda=max(a,b,c,d).
-]
-Set (d=0) when (p
-mid D). M-173 says
-[
-ell_p:=v_p(L_6/Pi_{18})equivlambdapmod2.
-	ag{4}
-]
-By M-139, M-163, and (Pi_H=(DZ)^3), the hypotenuse-network bit is
-[
-h_p:=v_p(Pi_H)equiv dpmod2.
-	ag{5}
-]
+Fix an odd prime \(p\mid N_{\rm odd}\). Write
+\[
+(a,b,c,d)=(v_p(A),v_p(B),v_p(C),v_p(D)),\qquad
+\lambda=\max(a,b,c,d).
+\]
+Set \(d=0\) when \(p\nmid D\). M-173 says
+\[
+\ell_p:=v_p(L_6/\Pi_{18})\equiv\lambda\pmod2.
+\tag{4}
+\]
+By M-139, M-163, and \(\Pi_H=(DZ)^3\), the hypotenuse-network bit is
+\[
+h_p:=v_p(\Pi_H)\equiv d\pmod2.
+\tag{5}
+\]
 Taking the quotient relation (3), or simply using
-(L_6/Pi_A=(L_6/Pi_{18})Pi_H), yields
-[
-omega_p:=v_p(L_6/Pi_A)
-equiv ell_p+h_p
-equivlambda+dpmod2.
-	ag{6}
-]
-Thus the two quotient observations ((ell_p,omega_p)), with the physical support type known, encode the following:
+\(L_6/\Pi_A=(L_6/\Pi_{18})\Pi_H\), yields
+\[
+\omega_p:=v_p(L_6/\Pi_A)
+\equiv \ell_p+h_p
+\equiv\lambda+d\pmod2.
+\tag{6}
+\]
+Thus the two quotient observations \((\ell_p,\omega_p)\), with the physical support type known, encode the following:
 
-| Physical support | (ell_p) | (h_p) | (omega_p=ell_p+h_p) |
+| Physical support | \(\ell_p\) | \(h_p\) | \(\omega_p=\ell_p+h_p\) |
 |---|---:|---:|---:|
-| singleton edge (X) | 1 | 0 | 1 |
-| singleton (D) | 1 | 1 | 0 |
-| ordinary edge (XY) | (max(r,s)mod2) | 0 | (max(r,s)mod2) |
-| diagonal (XD), (x>d) | (xmod2) | (dmod2) | 1 |
-| diagonal (XD), (d>x) | (dmod2) | (dmod2) | 0 |
+| singleton edge \(X\) | 1 | 0 | 1 |
+| singleton \(D\) | 1 | 1 | 0 |
+| ordinary edge \(XY\) | \(\max(r,s)\bmod2\) | 0 | \(\max(r,s)\bmod2\) |
+| diagonal \(XD\), \(x>d\) | \(x\bmod2\) | \(d\bmod2\) | 1 |
+| diagonal \(XD\), \(d>x\) | \(d\bmod2\) | \(d\bmod2\) | 0 |
 
-Here (x=v_p(X)), and the physical support parity theorem gives (x+d) odd on a diagonal atom. Consequently:
+Here \(x=v_p(X)\), and the physical support parity theorem gives \(x+d\) odd on a diagonal atom. Consequently:
 
-- (omega_p=1) exactly on the edge-leading orientation (x>d);
-- (omega_p=0) exactly on the D-leading orientation (d>x);
-- (ell_p) is the parity of the larger endpoint valuation.
+- \(\omega_p=1\) exactly on the edge-leading orientation \(x>d\);
+- \(\omega_p=0\) exactly on the D-leading orientation \(d>x\);
+- \(\ell_p\) is the parity of the larger endpoint valuation.
 
 For a diagonal atom, these two bits recover the **labelled** endpoint parities:
-[
-oxed{dequivell_p+omega_ppmod2,qquad
-xequiv1+ell_p+omega_ppmod2.}
-	ag{7}
-]
-Equivalently, if (omega_p=1), then (xequivell_p) and (dequiv1-ell_p); if (omega_p=0), then (dequivell_p) and (xequiv1-ell_p).
+\[
+\boxed{d\equiv\ell_p+\omega_p\pmod2,\qquad
+x\equiv1+\ell_p+\omega_p\pmod2.}
+\tag{7}
+\]
+Equivalently, if \(\omega_p=1\), then \(x\equiv\ell_p\) and \(d\equiv1-\ell_p\); if \(\omega_p=0\), then \(d\equiv\ell_p\) and \(x\equiv1-\ell_p\).
 
 This fills a small interpretive gap in M-173: its leader bit alone does not label the leader, but the second quotient supplies exactly the missing D-versus-edge orientation. M-83's weighted star still gives the stronger exact valuation data and the physical vertex label; the quotient pair is a compressed global-product fingerprint.
 
-## 4. Outside (N_{m odd}): what the difference measures
+## 4. Outside \(N_{\rm odd}\): what the difference measures
 
 The exact global relation also controls primes outside the odd physical squarefree support. From (3) and (1),
-[
-left[rac{(L_6/Pi_A)}{(L_6/Pi_{18})}ight]=[DZ].
-	ag{8}
-]
-For (p
-mid N_{m odd}), one has (p
-mid D), since (D) is odd and every prime of (D) divides (N_{m odd}). Thus the difference of the two quotient parities is
-[
-omega_p-ell_pequiv v_p(Z)pmod2.
-	ag{9}
-]
-For example, at a balanced ordinary-edge prime (pmid v,x_E), with
-(c=v_p(v)) and (alpha=v_p(x_E)), M-173 has parity (c), while M-175 has parity (c+alpha); their difference is exactly (alpha). This agrees with the balanced-prime calculation in M-175 and shows that the quotient comparison isolates the normalized matching-square-root factor (Z) off the physical support.
+\[
+\left[\frac{(L_6/\Pi_A)}{(L_6/\Pi_{18})}\right]=[DZ].
+\tag{8}
+\]
+For \(p\nmid N_{\rm odd}\), one has \(p\nmid D\), since \(D\) is odd and every prime of \(D\) divides \(N_{\rm odd}\). Thus the difference of the two quotient parities is
+\[
+\omega_p-\ell_p\equiv v_p(Z)\pmod2.
+\tag{9}
+\]
+For example, at a balanced ordinary-edge prime \(p\mid v,x_E\), with
+\(c=v_p(v)\) and \(\alpha=v_p(x_E)\), M-173 has parity \(c\), while M-175 has parity \(c+\alpha\); their difference is exactly \(\alpha\). This agrees with the balanced-prime calculation in M-175 and shows that the quotient comparison isolates the normalized matching-square-root factor \(Z\) off the physical support.
 
 ## 5. Literature check and novelty boundary
 
@@ -145,17 +142,17 @@ No equivalent paired quotient decoder was located in these inspected sources. Ho
 
 ## 6. False-positive audit and scope
 
-The tempting interpretation that M-173 and M-175 provide two independent global squareclass restrictions is a **false positive**: their quotient is exactly the nine-hypotenuse product class ([DZ]), already fixed by M-139.
+The tempting interpretation that M-173 and M-175 provide two independent global squareclass restrictions is a **false positive**: their quotient is exactly the nine-hypotenuse product class \([DZ]\), already fixed by M-139.
 
 The stronger interpretive statement is real: on a diagonal atom, the leader-parity bit from M-173 and the D-content bit from M-139 recover both endpoint valuation parities and determine the orientation bit recorded in M-175. This is a decoder for a hypothetical primitive perfect cuboid, not a contradiction.
 
-No assertion is made that any such cuboid exists. The result does not prove E1, force (T) to be a square, eliminate a support stratum, or prove perfect-cuboid nonexistence. No computation or Lean formalization is claimed.
+No assertion is made that any such cuboid exists. The result does not prove E1, force \(T\) to be a square, eliminate a support stratum, or prove perfect-cuboid nonexistence. No computation or Lean formalization is claimed.
 
 ## 7. Crosslinks
 
 - M-83: weighted valuation-leader star and exact endpoint valuations.
 - M-139: nine-hypotenuse cube-LCM/product law.
 - M-142/M-167: nine-area product and physical-support valuation profile.
-- M-163: support intersection of the nine hypotenuses with (N_{m odd}).
+- M-163: support intersection of the nine hypotenuses with \(N_{\rm odd}\).
 - M-172/M-173: eighteen-object product and leader-parity quotient.
 - M-175: six-leg/nine-area orientation quotient whose global class is shown here to be dependent.
