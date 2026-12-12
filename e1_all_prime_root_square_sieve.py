@@ -212,12 +212,21 @@ def main():
         "failing_prime_occurrences",
         "all_prime_local_fail",
         "all_prime_local_pass",
+        "Q_prime_occurrences",
+        "Q_N_common_occurrences",
+        "Q_N_disjoint_occurrences",
+        "Q_local_failing_prime_occurrences",
+        "Q_local_fail",
+        "Q_local_pass",
+        "combined_local_fail",
+        "combined_local_pass",
+        "combined_local_pass_and_global_E1",
     ):
         print(f"{key}={counts[key]}")
-    print("first_all_prime_local_survivors=(a,b,m,n,H,N,[(p,e,case,(vR,chiR),(vL,chiL)),...])")
+    print("first_combined_local_survivors=(a,b,m,n,H,N,N_prime_rows,Q_prime_rows)")
     for row in first_pass:
         print(row)
-    print("first_all_prime_local_failures=(a,b,m,n,H,N,[(p,e,case,(vR,chiR),(vL,chiL)),...])")
+    print("first_combined_local_failures=(a,b,m,n,H,N,N_prime_rows,Q_prime_rows)")
     for row in first_fail:
         print(row)
 
