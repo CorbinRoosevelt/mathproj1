@@ -17,6 +17,18 @@
 
 Primary note: [M-179](../UNIVERSAL_PHYSICAL_ATOM_SQUARECLASSES_GENUS_FIVE_HALF_KUMMER_2026-12-11.md).
 
+## M-181 — inert-prime local square obstruction for the E1 roots
+
+For every p≡7 (mod 8) dividing N=V₂²−U₂², p is coprime to H, R, and L. Therefore E1 forces both normalized Brahmagupta factors R/H and L/H to be quadratic residues modulo p, and in particular (a⁴+b⁴|p)=1. A quadratic-residue formulation in Q(√2) identifies the prime ideal selected by W₂−V₂√2. The exact bound-100 audit finds 250 of 264 Master-Hits with inert support fail the full two-root residue test; 14 pass locally. This is a necessary local sieve, not a proof.
+
+Primary note: [M-181](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md). Audit: [script](../e1_inert_prime_local_square_sieve.py).
+
+## M-180 — primewise inert routing into the fifth-half weighted pair
+
+For every odd p|U₂²−V₂² with p∤EG, the signs U₂≡κV₂ and E≡−σG route p to exactly one of K±=V₂E±U₂G: K+ iff κ=σ, otherwise K−. Every p≡7 (mod 8) dividing U₂²−V₂² is automatically coprime to EG in a primitive cuboid. Combining this selector with M-111 gives Σ_{p≡7}v_p(K_sel(p))≡1_{C>A} (mod 2). This sharpens the aggregate inert parity to a primewise allocation but does not link K± to the E1 roots.
+
+Primary note: [M-180](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md).
+
 ## M-119 — six-triangle diagonal-prime isolation
 
 Every odd prime dividing \(D\) is absent from all three primitive matching hypotenuses and occurs in exactly two or three primitive body hypotenuses. Three-fold occupancy is equivalent to divisibility of \(T\); two-fold occupancy identifies the missing body representation. Exact prime-incidence synthesis of M-116/M-117 and the physical support decoder. Full proof: [M-119](../SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md).
