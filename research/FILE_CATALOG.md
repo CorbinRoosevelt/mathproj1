@@ -1,3 +1,6 @@
+## X(8) product quotient / B-star cover comparison
+- [Modular product quotient and branch-involution comparison](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — Horie–Yamauchi's fixed genus-five X(8) product quotient is the canonical Picard/Jacobian route. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic: their inertia-pair branch data admit different base-involution behavior. This does not rule out abstract curve isomorphism or another deck subgroup; no arithmetic obstruction follows.
+
 ## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
 - [Global coprime factorization and primewise face/body valuations](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md) — normalized E1 roots r_+/G_+ and r_-/G_- are coprime and multiply to D/(q_Bq_C). Their qA-supported valuations are v_p(D)=v_p(F_A)+v_p(H_A); their qB/qC-supported valuations are v_p(H_X). Exact M-41/M-122/M-141/M-147 synthesis, not an obstruction.
 
