@@ -98,7 +98,7 @@ and E1 makes R/H a square, the nonarchimedean leading-term rule gives:
   Therefore
   \[
   \left(\frac{A T}{\epsilon H}\middle/p\right)
-  =\left(\frac{-W_1}{V_2\epsilon H\,/p}\right)
+  =\left(\frac{-W_1}{V_2\epsilon H}\middle/p\right)
   =\left(\frac{H/W_1}{p}\right),
   \]
   again using \((V_2/p)=(\epsilon/\mathfrak p)\), \((-1/p)=1\), and the fact that a unit and its inverse have the same Legendre symbol. The Hilbert formula with equal valuations s gives \((\gamma,\theta)_{\mathfrak p}=(H/W_1\,/p)^s\).
