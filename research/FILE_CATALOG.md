@@ -1,3 +1,6 @@
+## Derived-normalizer squareclass plane / B-star S3 module
+- [Cross-era representation and twist-boundary audit](../NORMALIZER_SQUARECLASS_PLANE_S3_MODULE_CROSSWALK_2026-12-11.md) — the three nonzero normalizer classes form the natural F2² module for the B-stabilizer S3 ≅ GL2(F2). The factor-2 quarter-character correction prevents naïve extension to the oriented congruent-number representatives; no arithmetic cuboid symmetry or obstruction.
+
 ## Area/hypotenuse gcd-spectrum asymmetry scan
 - [Cross-era scan and false-positive disposition](../MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md) — compares M-140's two-invariant hypotenuse spectrum with the nine-area threshold-count spectrum; the area pair energy is not determined by common content (Gamma) alone. Existing area-spectrum result, no new M-number.
 
