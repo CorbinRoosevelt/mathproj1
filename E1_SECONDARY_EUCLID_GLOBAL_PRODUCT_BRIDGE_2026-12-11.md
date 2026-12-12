@@ -217,6 +217,13 @@ By M-86, these signs place \(p\) in the exact matching-triangle factors:
 \bar t_3=-1\iff p\mid m_3+n_3,\qquad
 \bar t_3=+1\iff p\mid m_3-n_3.
 \]
+M-85 supplies the corresponding parity check for the three matching-triangle factors \(C_i=m_i(m_i+n_i)\):
+\[
+v_p(C_1)\equiv v_p(C_2C_3)
+\equiv \frac{1-\rho_1}{2}\pmod2.
+\]
+Hence \(C_1C_2C_3\) has even p-valuation for either value of \(\rho_1\), as required by \(C_1C_2C_3=W^2\). The common twist \(\tau_p\) refines the placement inside \(C_2,C_3\), but this parity identity does not determine \(\tau_p\).
+
 Thus the same local data have three distinct outputs:
 \[
 \boxed{
