@@ -153,7 +153,11 @@ F_p(N)=N+3-1-2\lfloor\log_p(N+1)\rfloor
 \]
 For \(p\ge11\) and \(N\ge20\), this is at least 20.
 
-Proof: at the first omitted degree \(N=20\), the logarithmic floor is 1 and \(F_p(20)=20\). Within each interval on which the floor is constant, \(F_p\) increases by one per degree. At the next jump, \(N=p^2-1\), the value is \(p^2-3\ge118\). At each later jump \(N=p^j-1\), the value is \(p^j+1-2j\), which increases with \(j\) because the successive difference is \((p-1)p^j-2>0\). Hence no later degree drops below 20.
+Proof: put \(r_0=\lfloor\log_p(21)\rfloor\), so \(r_0=1\) for \(p=11,13,17,19\) and \(r_0=0\) for the larger sieve primes. At the first omitted degree,
+\[
+F_p(20)=22-2r_0\ge20.
+\]
+Within each interval on which the logarithmic floor is constant, \(F_p\) increases by one per degree. The next jump is at \(N=p^{r_0+1}-1\), where the value is \(p^{r_0+1}+1-2(r_0+1)\): this is \(p^2-3\ge118\) when \(r_0=1\), and \(p-1\ge22\) when \(r_0=0\). At each later jump \(N=p^j-1\), the value is \(p^j+1-2j\), which increases with \(j\) because the successive difference is \((p-1)p^j-2>0\). Hence no later degree drops below 20.
 
 Therefore the all-order tail is in \(p^{20}\mathbb Z_p\) if degrees 0 through 19 are retained. This is only a tail statement: it does not assert that the retained coefficients are already known to the needed precision, and it does not recompute any terminal state intersection.
 
