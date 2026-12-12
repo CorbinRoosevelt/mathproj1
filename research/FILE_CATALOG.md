@@ -1,3 +1,6 @@
+## E1-root excess / residual body-content crosswalk
+- [Two-atom root-excess identity and qA blind spot](../E1_ROOT_EXCESS_RESIDUAL_BODY_CONTENT_CROSSWALK_2026-12-11.md) — on (q_B,q_C), the residual exponent (v_p(T/\Delta)=\max(d-2x,0)) is exactly the positive excess of the unique E1 root valuation (d-x) over the atom exponent (x). M-147 allocates (q_A) by signed channel but does not separate its (g)-contribution, so the analogous formula remains open. No E1 obstruction.
+
 ## Six-hypotenuse / 36-pair gcd-energy residual crosswalk
 - [Residual body-content quotient](../SIX_HYPOTENUSE_36_PAIR_GCD_RESIDUAL_CROSSWALK_2026-12-11.md) — combining M-118's six-hypotenuse product \((DZ)^2T\) with M-125's 36-pair gcd energy \((DZ)^3R^4\Delta\) gives \(\mathfrak G_9/((DZ)\mathcal H_6)=R^4/(T/\Delta)\). Its squareclass is exactly \([T/\Delta]\); on a D-leading diagonal atom this has exponent \(\max(d-2x,0)\), so it detects the strict threshold \(d>2x\), while singleton-D primes contribute exponent \(d\). Exact derived crosswalk; no new M-number or obstruction.
 
