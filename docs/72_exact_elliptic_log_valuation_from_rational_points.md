@@ -138,3 +138,37 @@ The scalar audit needs a rational non-torsion point on the *elliptic quotient it
 The rank-one hypothesis then makes the scalar independent of which such point is chosen. The trivial master-curve point at (T=0) maps to 2-torsion and is not enough.
 
 This is a substantive constraint on the search strategy: do not use the target curve's conjecturally empty rational locus to manufacture the auxiliary elliptic point needed to prove that emptiness.
+
+
+## 9. Explicit section on the untwisted quotient does not solve the twisted-point problem
+
+For the (38,29) Pythagorean triple, (m=38,n=29), so
+[
+U=m^2-n^2=603,quad V=2mn=2204,quad W=m^2+n^2=2285.
+]
+The explicit Naskrecki section (P_2) on the untwisted quotient
+[
+E_A: y^2=x(x-U^2)(x-V^2)
+]
+specializes, after the scaling (xmapsto n^4x), (ymapsto n^6y), to
+[
+oxed{Q_A=(136242, 382431294).}
+]
+Direct integer arithmetic verifies
+[
+382431294^2
+=136242(136242-603^2)(136242-2204^2).
+]
+This is useful exact point data on (E_A), but it does not furnish the missing rational point on (E_{UV}).
+
+Indeed (E_{UV}:y^2=x(x+U^2)(x+V^2)) is the ((-1))-quadratic twist of (E_A). The twist isomorphism over (mathbb Q(i)) sends
+[
+(x,y)longmapsto(-x,iy).
+]
+Thus (Q_A) maps to
+[
+(-136242, 382431294,i),
+]
+which is not rational. More generally, this rational section of (E_A) only supplies a rational point on the twist if its y-coordinate is zero, i.e. a 2-torsion point. It cannot be used as the independent non-torsion point required for the (E_{UV}) scalar.
+
+This closes one tempting shortcut exactly, while leaving the original point-data bottleneck unchanged. No point on (E_{UV}) or (E_{UW}), and no height scalar, is claimed here.
