@@ -22,7 +22,7 @@ The only apparent exceptional factors occur for p|Q,R with vₚ(Q)<vₚ(N); ther
 \]
 The tie case s=e uses the E1 even valuation and leading-term cancellation. This is a local theorem, not a global contradiction.
 
-**Gap.** The restricted product over common primes, combined with M-184's dyadic and q|H contributions, remains to be evaluated. See [M-186](../E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md).
+**Disposition.** M-187 combines this local formula with the dyadic and q|H contributions and shows the full quadratic Hilbert product is automatic; the exceptional case has even s by E1. See [M-186](../E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md).
 
 ## M-185 — paired residue obstruction at primes of Q=a⁴+b⁴
 
