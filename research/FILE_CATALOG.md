@@ -1,4 +1,7 @@
 ## X(8) product quotient / B-star cover comparison
+- [Modular product quotient, cover distinction, and uniform non-CM test](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — the cuboid surface is linked to X(8)×X(8); displayed master-fiber and X(8) covers differ; every primitive Pythagorean master fiber has non-CM elliptic pair-quotients and hence cannot have Jacobian isogenous to J(X(8)). Does not rule out selected-factor correspondences or an E1 obstruction.
+
+
 - [Modular product quotient and branch-involution/Jacobian comparison](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — Horie–Yamauchi's fixed genus-five X(8) product quotient is the canonical Picard/Jacobian route. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic; the (3,4,5) master fiber also has a non-CM elliptic quotient, ruling out a full Jacobian isogeny to the CM-factorized J(X(8)). No arithmetic obstruction follows.
 
 
