@@ -69,16 +69,16 @@ The physical support dictionary also gives the useful equivalent form
 \]
 for a prime on q_X, the other two edges are p-units, so its contribution to this gcd is exactly \(\gcd(q_X,X/q_X)\).
 
-## 2. Theorem (M-143)
+## 2. Theorem (M-143, original no-balanced-overlap case)
 
-Form the product of all 81 cross-network gcds, retaining the nine positions in each network:
+Assume there are no balanced ordinary-edge primes, so that the M-171 correction factor satisfies \(\mathcal B=1\). Form the product of all 81 cross-network gcds, retaining the nine positions in each network:
 \[
 \mathscr C=\prod_{i=1}^{9}\prod_{j=1}^{9}
 \gcd(\mathcal A_i,\mathcal H_j).
 \]
-Then
+Then the original M-143 identity is
 \[
-\boxed{\mathscr C=D^9\Omega^9\Delta^4Z^3R^4\mathcal B.}
+\boxed{\mathscr C=D^9\Omega^9\Delta^4Z^3R^4.}
 \tag{1}
 \]
 Moreover,
@@ -87,13 +87,13 @@ Moreover,
 \gcd(\Omega\Delta,ZR)=1.}
 \tag{2}
 \]
-Here \(\mathcal B\) is M-171's balanced-overlap factor: the product over primes simultaneously dividing one of \((v,x_E),(u,x_F),(e,x_G)\), with exponent \(12\min(c_p,\alpha_p)+3\min(2c_p,\alpha_p)\) as defined in M-171 §2. This is unconditional within the stated hypothetical primitive-perfect-cuboid setting. It does not prove E1, eliminate a valuation stratum, or prove nonexistence.
+This is the original baseline identity only; the universal corrected formula is M-171, with the additional factor \(\mathcal B\). The no-balanced-overlap hypothesis is essential for (1). The result does not prove E1, eliminate a valuation stratum, or prove nonexistence.
 
-Taking squarefree kernels in (1) gives the compact corollary
+Taking squarefree kernels in (1) gives the original no-overlap corollary
 \[
-\operatorname{sf}(\mathscr C)=\operatorname{sf}(D\Omega Z\mathcal B),
+\operatorname{sf}(\mathscr C)=\operatorname{sf}(D\Omega Z),
 \]
-since the exponents of Delta and R in (1) are even and those of D, Omega, and Z are odd.
+since the exponents of Delta and R in (1) are even and those of D, Omega, and Z are odd. In the unrestricted setting, M-171 gives \(\operatorname{sf}(\mathscr C)=\operatorname{sf}(D\Omega Z\mathcal B)\).
 
 ## 3. Primewise proof
 
