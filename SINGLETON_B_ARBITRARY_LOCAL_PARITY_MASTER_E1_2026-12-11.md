@@ -103,7 +103,7 @@ Put
 \[
 X=W_1W_2,\qquad Y=V_1V_2,\qquad R=X+Y,\quad L=X-Y.
 \]
-Here \(v_{113}(Y)=r\), while \(X\) is a unit. Modulo \(113\), \(X\equiv4W_2\), which is a square for either root choice above, since (4) is a square. Therefore
+Here \(v_{113}(Y)=r\), while \(X\) is a unit. Modulo \(113\), \(X\equiv4W_2\), which is a square for either root choice above, since (4) and (W_2) are both squares modulo (113). Therefore
 \[
 R\equiv L\equiv X\pmod{113}
 \]
