@@ -995,3 +995,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Six-leg / area / hypotenuse quotient dependency audit
 
 - [Cross-era dependency and endpoint-parity decoder](../SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md) — M-173 and M-139 force M-175's global squareclass; on diagonal atoms the leader-parity and D-content bits recover both labelled endpoint valuation parities. The apparent independent quotient is a false positive; the decoder is a real cross-theorem interpretation. No new M-number or obstruction.
+
+
+## Six-leg / 81-entry cross-gcd energy squareclass crosswalk
+- [Cross-era squareclass identity](../SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md) — compares M-107/M-175's six normalized matching-leg product with M-171's corrected 81-entry area–hypotenuse gcd energy. The quotient class is \([2ND\Omega Z\mathcal B]\); at a balanced prime its parity is \(\alpha+\min(2c,\alpha)\), vanishing for \(\alpha\le2c\) and retaining \(\alpha\) above the threshold. Exact dependent crosswalk, not a new M-number or obstruction; targeted literature search found no equivalent formulation.
