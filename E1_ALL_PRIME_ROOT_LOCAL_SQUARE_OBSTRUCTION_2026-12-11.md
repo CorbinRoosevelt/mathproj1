@@ -179,7 +179,7 @@ This ideal is coprime to \((\alpha)\), and \(H\) is a unit at every prime dividi
 }
 \tag{7}
 \]
-Thus E1 imposes a global quadratic-character identity on the part of \((\theta)\) disjoint from \((\alpha)\). The omitted common prime ideals are precisely the leading-unit cases in (5a). M-184 evaluates the associated Hilbert product on the coprime stratum \(\gcd(N,Q)=1\) and proves that it collapses to the already-known mod-8 condition; only the common-prime leading-unit terms remain as a possible source of new information. \(\square\`
+Thus E1 imposes a global quadratic-character identity on the part of \((\theta)\) disjoint from \((\alpha)\). The omitted common prime ideals are precisely the leading-unit cases in (5a). M-184 evaluates one aggregate Hilbert product on the coprime stratum \(\gcd(N,Q)=1\) and proves that this product collapses to the already-known mod-8 condition. M-185 nevertheless retains paired prime-by-prime characters at primes dividing Q but not N; at common primes, the leading-unit conditions in (5a) remain essential. \(\square\`
 
 ## 4. Exact bounded audit
 
