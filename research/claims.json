@@ -112,9 +112,7 @@
         "M-116",
         "M-124",
         "M-139",
-        "M-142",
-        "M-153",
-        "M-154"
+        "M-142"
       ],
       "source_files": [
         "CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
@@ -522,7 +520,8 @@
         "M-124",
         "M-139",
         "M-142",
-        "M-143"
+        "M-143",
+        "M-171"
       ],
       "source_files": [
         "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
@@ -3896,7 +3895,6 @@
       "scope": "Exact local p-adic compatibility theorem, not a global realization result.",
       "evidence": "Hensel's lemma at the common unit summand proves local solubility; factorization of differences of squares gives exact valuations and signs.",
       "depends_on": [
-        "M-153",
         "M-79"
       ],
       "source_files": [
