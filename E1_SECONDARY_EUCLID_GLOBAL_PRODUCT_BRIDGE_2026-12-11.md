@@ -223,7 +223,7 @@ Thus the same local data have three distinct outputs:
 \begin{array}{c|c}
 \text{network}&\text{selector}\\ \hline
 \text{E1 root }r_\pm&\rho_1=\epsilon_{EB}\epsilon_{FC}\\
-\text{body secondary factor }r'\mp s'&\tau_p\\
+\text{body secondary factor }r'-s'\text{ if }\tau_p=+1;\ r'+s'\text{ if }\tau_p=-1&\tau_p\\
 \text{matching factors in triangles 2,3}&
 (\tau_p\epsilon_{EB},\tau_p\epsilon_{FC})
 \end{array}}
