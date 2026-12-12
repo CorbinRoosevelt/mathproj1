@@ -6,13 +6,14 @@ The new `e1_all_prime_root_square_sieve.py` uses the correct Master-Hit norm (M=
 |---|---:|---:|
 | Primitive Euclid pairs | 2,040 | 4,582 | 8,156 |
 | Master-Hits | 270 | 462 | 698 |
+| Master-Hits satisfying both global E1 square conditions | 0 | 0 | 0 |
 | Odd prime occurrences tested | 905 | 1,625 | 2,527 |
 | Common-prime occurrences | 38 | 60 | 91 |
 | Disjoint occurrences | 867 | 1,565 | 2,436 |
 | Master-Hits failing at least one local test | 266 | 454 | 683 |
 | Master-Hits passing all local tests | 4 | 8 | 15 |
 
-These are exact finite computations, not a proof. Reproduce with `python3 e1_all_prime_root_square_sieve.py 150`.
+These are exact finite computations, not a proof. Reproduce with `python3 e1_all_prime_root_square_sieve.py 200`.
 
 # Computation and formalization status
 
