@@ -158,7 +158,28 @@ v_p(R/H),v_p(L/H)\equiv0\pmod2,\qquad
 }
 \tag{6}
 \]
-The case split explains which residues are directly visible modulo p and why the common-prime case cannot be handled by simply applying M-181's unit-root formula to both factors. \(\square\)
+The case split explains which residues are directly visible modulo p and why the common-prime case cannot be handled by simply applying M-181's unit-root formula to both factors.
+
+### Product over the non-common prime ideals
+
+Let
+\[
+\mathfrak t_{\rm nc}
+=\prod_{\substack{\mathfrak p\mid(\theta)\\
+\mathfrak p\nmid(\alpha)}}\mathfrak p^{v_{\mathfrak p}(\theta)},
+\qquad
+\alpha=V_1+W_1\sqrt2,\quad \theta=W_2-V_2\sqrt2.
+\]
+This ideal is coprime to \((\alpha)\), and \(H\) is a unit at every prime dividing it. Multiplying the local identities (1b) gives the exact Jacobi-symbol consequence
+\[
+\boxed{
+\left(\frac{\alpha}{\mathfrak t_{\rm nc}}\right)_{\mathbb Q(\sqrt2)}
+=
+\left(\frac{\epsilon H}{\mathfrak t_{\rm nc}}\right)_{\mathbb Q(\sqrt2)}.
+}
+\tag{7}
+\]
+Thus E1 imposes a global quadratic-character identity on the part of \((\theta)\) disjoint from \((\alpha)\). The omitted common prime ideals are precisely the leading-unit cases in (5a). Evaluating (7) by quadratic reciprocity, with the common-prime leading units and the prime above 2 included, is the next global target. \(\square\`
 
 ## 4. Exact bounded audit
 
