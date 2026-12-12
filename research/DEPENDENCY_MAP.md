@@ -1033,3 +1033,7 @@ Let R=r_EF*r_EG*r_FG. M-133 gives p | R implies p = 1 mod 8. M-111 gives the ori
 ## Cross-theorem: M-171/M-172/M-175 balanced-prime three-bit fingerprint
 
 At a balanced ordinary-edge prime (p\mid v,x_E) (cyclically (u,x_F) or (e,x_G)), put (c=v_p(v)>0), \(\alpha=v_p(x_E)>0\). M-171's area and hypotenuse vectors give \(v_p(\Pi_{18})=7c+4\alpha\), hence parity (c). M-175's \([\mathcal L_6/\Pi_A]=[NPDZ]\) gives parity (c+\alpha). M-171's correction factor has exponent \(12\min(c,\alpha)+3\min(2c,\alpha)\), hence parity \(\min(2c,\alpha)\). The third bit is not a function of the first two: ((c,\alpha)=(1,1)) and ((1,3)) give ((1,0,1)) and ((1,0,0)). It detects odd \(\alpha\le2c\). M-154's local square-solubility result means this is not a one-prime contradiction. Full derivation and literature boundary: BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md.
+
+## M-178: E1 roots versus secondary Euclid factors
+
+M-148 gives \(r_+r_-=gq_AT\); M-156 gives \((r'-s')(r'+s')=U_1U_2/(gq_A)\). Their product cancels the master gcd and yields \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-164/M-156 allocate each balanced prime to exactly one signed secondary factor while M-148/M-164 keep it out of both E1 roots; M-177 shows its cube divides the area normalizer \(W\). M-178 records the resulting global selector divisibility. The unresolved step is a further global relation involving \(W/\mathfrak b^3\) and the residual secondary product.
