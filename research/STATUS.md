@@ -1,3 +1,9 @@
+## M-186 — common-prime Hilbert symbol from E1 leading units
+
+For every odd common prime p|NQ, M-186 computes the rational-prime Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2. Writing s=vₚ(Q), e=vₚ(N), the contribution is 1 when p|R and s<e; in every other orientation/case it is (H/W₁|p)^s. The tie s=e uses E1's even valuation of R and cancellation of the two leading terms. This supplies the odd common-prime factors omitted in M-184, but the restricted product is not yet evaluated globally.
+
+Proof: [M-186](E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md).
+
 ## M-185 — paired residue obstruction at primes of Q=a⁴+b⁴
 
 For every odd p|Q with p∤N=V₂²−U₂², p≡1 mod8 and p∤H R L. E1 forces both (R/H|p)=(L/H|p)=+1. Since RL≡−W₁²N mod p, this implies (N|p)=+1. In Q(√2), if 𝔮|p is the unique prime ideal dividing α=V₁+W₁√2, the two conditions are (θ/𝔮)=(θ̄/𝔮)=(H/W₁/𝔮). Common primes p|Q,N are handled by M-183's full p-adic leading-unit conditions.
