@@ -243,3 +243,6 @@ The implementation-level literature supplement has been reconciled against the f
 
 
 - [Six-leg / 81-entry cross-gcd energy squareclass crosswalk](SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md) — the early six normalized matching-leg product and M-171's corrected 81-entry area–hypotenuse gcd energy have quotient squareclass \([2ND\Omega Z\mathcal B]\). At balanced primes the local parity is the thresholded tail \(\alpha+\min(2c,\alpha)\), zero through \(\alpha\le2c\) and equal to \(\alpha\bmod2\) above. Exact dependent crosswalk, no new M-number or obstruction.
+
+
+- [Full main-branch cross-theorem pattern scan](FULL_MAIN_BRANCH_CROSS_THEOREM_PATTERN_SCAN_2026-12-11.md) — ledger-level scan across the early physical/K4 and quarter-character theorems through the nine-/eighteen-triangle network. The eighteen-object product appears to add a new atom-parity character, but the exact identity is already recorded: its class is [2P], and its quotient by the area × three-fold hypotenuse gcd-energy aggregate is an explicit rational square. Real pattern, false positive for novelty/independence; no new M-number.
