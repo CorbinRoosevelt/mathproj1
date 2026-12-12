@@ -97,6 +97,49 @@ These are implications about the displayed parity formulas, not assertions that 
 
 The M-153 Euler-brick local model \((A,B,C)=(85,720,132)\), \(p=5\), \(c=\alpha=1\), gives both parities odd. It is an Euler brick, not a perfect cuboid, and is only a local consistency check.
 
+
+## 4A. A sharper bridge: the area normalizer has exactly three atom copies
+
+The preceding parity calculation can be sharpened by bringing in the **individual** area and hypotenuse valuation vectors, rather than only the eighteen-object product.
+
+M-171 gives the nine primitive-area valuations at this balanced prime as
+\[
+(0,c,c,c,c,c+\alpha,0,0,2c),
+\]
+whose sum is \(7c+\alpha\). M-176 gives the nine primitive-hypotenuse valuations
+\[
+(0,0,\alpha,0,0,0,\alpha,\alpha,0),
+\]
+whose sum is \(3\alpha\). Hence
+\[
+v_p(\Pi_{18})=7c+4\alpha.
+\tag{5}
+\]
+Comparing (5) with the exact M-172 factorization
+\[
+v_p(\Pi_{18})=c+4\alpha+2v_p(W)
+\]
+forces the stronger identity
+\[
+\boxed{v_p(W)=3c.}
+\tag{6}
+\]
+Thus the M-172 area normalizer \(W\) absorbs exactly three copies of the balanced physical-atom valuation. M-156, independently, says that exactly one of \(r'-s'\) and \(r'+s'\) has valuation exactly \(c\). If \(r_\eta\) denotes that sign-selected factor, then
+\[
+\boxed{v_p(W)=3v_p(r_\eta),\qquad
+v_p(\Pi_{18})\equiv v_p(r_\eta)\equiv c\pmod2.}
+\tag{7}
+\]
+This is an equality of valuation magnitudes/parities, not an equality of the integers or of their full \(p\)-adic unit squareclasses.
+
+The comparison is now more informative than “both later aggregates see the prime”:
+- the secondary Euclid factor carries one copy, valuation \(c\);
+- the area normalizer \(W\) carries three copies, valuation \(3c\);
+- the full eighteen-object product has valuation \(7c+4\alpha\), with the same parity \(c\);
+- the 81-entry correction has parity \(\min(2c,\alpha)\), a genuinely different statistic.
+
+The new statement is a direct cross-theorem consequence of M-156, M-171, M-172, and M-176. It is not a new independent M-claim; it sharpens M-177's explanation of where the eighteen-object parity is stored.
+
 ## 5. Proof status and limits
 
 The proof is the valuation calculation in §3, using the exact M-172 identity and the balanced local coordinates already established in M-164/M-176. No new existence or nonexistence statement is used.
