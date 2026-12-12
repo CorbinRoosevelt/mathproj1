@@ -123,3 +123,22 @@ The four-star package can still be a useful equivariant organization of pullback
 - Repository notes on the four-star family and the X(8) product quotient.
 
 No E1 conclusion follows from these geometric/cohomological identities.
+
+
+## 6. Residual sign-group eigenspaces on the 14 algebraic tensor classes
+
+There is also a useful second \(G_0\)-action. After quotienting \(X\times X\) by the diagonal copy of \(G_0\), the residual group
+\[
+(G_0\times G_0)/\Delta G_0\simeq G_0
+\]
+acts on \(\bar S\); Stoll–Testa identify it in cuboid coordinates with the independent sign changes of \(b_1,b_2,b_3\). Choose the residual action on the first factor. Then it acts on \(V_\chi\otimes V_\chi\) by the character \(\chi\). Consequently the middle Künneth invariant part decomposes into residual eigenspaces of dimensions
+\[
+4,\ 4,\ 4,\ 16
+\]
+for the three pairwise characters and the triple character. Its algebraic \((1,1)\)-part decomposes correspondingly as
+\[
+\boxed{2,\ 2,\ 2,\ 8}
+\]
+and its transcendental \((2,0)+(0,2)\)-part has the same dimensions \(2,2,2,8\). The two outer Künneth/Tate classes are residual-trivial.
+
+This gives a more refined arithmetic-geometric target than the bare rank 14: compare the residual \((\mathbb Z/2)^3\)-character multiplicities \(2+2+2+8\) with the signed divisor/atom channels in the E1 and M-117/M-118 structures. It is only a representation ledger at present. No theorem identifies these four cohomological eigenspaces with the E1 signed Gaussian channels, and no valuation parity follows from the dimension match.
