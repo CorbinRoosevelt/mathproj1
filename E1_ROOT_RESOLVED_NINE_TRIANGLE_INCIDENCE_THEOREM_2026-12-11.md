@@ -44,104 +44,104 @@ d_{X,-}=\gcd(q_X,r_-).
 For every hypothetical primitive positive perfect cuboid satisfying the E1 square condition, the following statements hold.
 
 **(a) Four-way coprime allocation.** The four integers
-[
-d_{B,+}, d_{B,-}, d_{C,+}, d_{C,-}
-]
+\[
+d_{B,+},\ d_{B,-},\ d_{C,+},\ d_{C,-}
+\]
 are pairwise coprime, and
-[
-oxed{
-d_{B,+}d_{B,-}=Delta_B,qquad
-d_{C,+}d_{C,-}=Delta_C.
+\[
+\boxed{
+d_{B,+}d_{B,-}=\Delta_B,\qquad
+d_{C,+}d_{C,-}=\Delta_C.
 }
-	ag{3}
-]
+\tag{3}
+\]
 In particular,
-[
-oxed{
-mathcal K_E=d_{B,+}d_{B,-}d_{C,+}d_{C,-}
-=Delta_BDelta_C=gcd(H,r_+r_-).
+\[
+\boxed{
+\mathcal K_E=d_{B,+}d_{B,-}d_{C,+}d_{C,-}
+=\Delta_B\Delta_C=\gcd(H,r_+r_-).
 }
-	ag{4}
-]
+\tag{4}
+\]
 
 **(b) Two corrected row measurements of the E1-root overlap.** Define the balanced-prime row normalizers
-[
-mathcal B_{BC}
-=prod_{substack{pmid v,x_E\	ext{or }pmid u,x_F}}
+\[
+\mathcal B_{BC}
+=\prod_{\substack{p\mid v,\ p\mid x_E\\\text{or }p\mid u,\ p\mid x_F}}
 p^{3m_p},
-qquad
-mathcal B_{M_A}
-=prod_{pmid e,x_G}p^{3n_p},
-]
-where in each case (m_p=min(c_p,alpha_p)), (n_p=min(2c_p,alpha_p)), and (c_p,alpha_p) are the corresponding atom and normalized-face-hypotenuse valuations as in M-171. Then
-[
-oxed{
-rac{mathscr R(mathcal F_{BC})}
-{(q_Bq_C)^3mathcal B_{BC}}
+\qquad
+\mathcal B_{M_A}
+=\prod_{\substack{p\mid e,\ p\mid x_G}}p^{3n_p},
+\]
+where in each case \(m_p=\min(c_p,\alpha_p)\), \(n_p=\min(2c_p,\alpha_p)\), and \(c_p,\alpha_p\) are the corresponding atom and normalized-face-hypotenuse valuations as in M-171. Then
+\[
+\boxed{
+\frac{\mathscr R(\mathcal F_{BC})}
+{(q_Bq_C)^3\mathcal B_{BC}}
 =
-rac{mathscr R(mathcal M_A)}
-{(q_AT)^3Omega_B^3Omega_C^3mathcal B_{M_A}}
-=mathcal K_E.
+\frac{\mathscr R(\mathcal M_A)}
+{(q_AT)^3\Omega_B^3\Omega_C^3\mathcal B_{M_A}}
+=\mathcal K_E.
 }
-	ag{5}
-]
+\tag{5}
+\]
 Equivalently,
-[
-oxed{
-egin{aligned}
-mathscr R(mathcal F_{BC})
-&=(q_Bq_C)^3mathcal B_{BC}
-d_{B,+}d_{B,-}d_{C,+}d_{C,-},\
-mathscr R(mathcal M_A)
-&=(q_ATOmega_BOmega_C)^3mathcal B_{M_A}
+\[
+\boxed{
+\begin{aligned}
+\mathscr R(\mathcal F_{BC})
+&=(q_Bq_C)^3\mathcal B_{BC}
+d_{B,+}d_{B,-}d_{C,+}d_{C,-},\\
+\mathscr R(\mathcal M_A)
+&=(q_AT\Omega_B\Omega_C)^3\mathcal B_{M_A}
 d_{B,+}d_{B,-}d_{C,+}d_{C,-}.
-end{aligned}}
-	ag{6}
-]
+\end{aligned}}
+\tag{6}
+\]
 Thus after removing the two explicitly different balanced-prime contributions, a face-area row and a matching-area row recover exactly the same product of the four E1-root-labelled atom overlaps.
 
 **(c) Separate recovery from body-hypotenuse columns.**
-[
-oxed{
-egin{aligned}
-rac{mathscr C(H_B)}
-{(D/q_B)^3Omega_A^3Omega_C^3}
-&=Delta_B^2=(d_{B,+}d_{B,-})^2,\
-rac{mathscr C(H_C)}
-{(D/q_C)^3Omega_A^3Omega_B^3}
-&=Delta_C^2=(d_{C,+}d_{C,-})^2.
-end{aligned}}
-	ag{7}
-]
+\[
+\boxed{
+\begin{aligned}
+\frac{\mathscr C(H_B)}
+{(D/q_B)^3\Omega_A^3\Omega_C^3}
+&=\Delta_B^2=(d_{B,+}d_{B,-})^2,\\
+\frac{\mathscr C(H_C)}
+{(D/q_C)^3\Omega_A^3\Omega_B^3}
+&=\Delta_C^2=(d_{C,+}d_{C,-})^2.
+\end{aligned}}
+\tag{7}
+\]
 Consequently the two body-hypotenuse columns recover the two atom-overlap magnitudes separately:
-[
-Delta_B=
-sqrt{rac{mathscr C(H_B)}
-{(D/q_B)^3Omega_A^3Omega_C^3}},qquad
-Delta_C=
-sqrt{rac{mathscr C(H_C)}
-{(D/q_C)^3Omega_A^3Omega_B^3}}.
-]
+\[
+\Delta_B=
+\sqrt{\frac{\mathscr C(H_B)}
+{(D/q_B)^3\Omega_A^3\Omega_C^3}},\qquad
+\Delta_C=
+\sqrt{\frac{\mathscr C(H_C)}
+{(D/q_C)^3\Omega_A^3\Omega_B^3}}.
+\]
 Their product is independently recovered by either corrected normalized row in (5).
 
 **(d) Smith-resonance primes are root-labelled without splitting their prime powers.** Let
-[
-J=gcd(H,delta_{FB},delta_{MF})
-]
+\[
+J=\gcd(H,\delta_{FB},\delta_{MF})
+\]
 be the M-128 E1–dual-Smith resonance divisor, and put
-[
-J_+=gcd(J,r_+),qquad J_-=gcd(J,r_-).
-]
+\[
+J_+=\gcd(J,r_+),\qquad J_-=\gcd(J,r_-).
+\]
 Then
-[
-oxed{J=J_+J_-,qquad gcd(J_+,J_-)=1.}
-	ag{8}
-]
-For each odd (pmid J), the unique atom (q_X), (Xin{B,C}), containing (p) has
-[
-v_p(D)ge 2v_p(q_X),
-]
-and its entire (p)-primary power in (q_X) lies in exactly one of (d_{X,+},d_{X,-}). Hence each resonance prime is assigned to one of the two E1 roots, and the corresponding full atom prime power is visible in the root-labelled incidence factorization (6)–(7).
+\[
+\boxed{J=J_+J_-,\qquad \gcd(J_+,J_-)=1.}
+\tag{8}
+\]
+For each odd \(p\mid J\), the unique atom \(q_X\), \(X\in\{B,C\}\), containing \(p\) has
+\[
+v_p(D)\ge 2v_p(q_X),
+\]
+and its entire \(p\)-primary power in \(q_X\) lies in exactly one of \(d_{X,+},d_{X,-}\). Hence each resonance prime is assigned to one of the two E1 roots, and the corresponding full atom prime power is visible in the root-labelled incidence factorization (6)–(7).
 
 ## 3. Proof
 
