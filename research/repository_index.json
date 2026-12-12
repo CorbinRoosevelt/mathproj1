@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "78659cfc017e31f8489451b90d70e96ef65cc5fd",
-  "count": 611,
+  "snapshot_commit": "558982428914c1d2820997a8013f95bd29d9c482",
+  "count": 612,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1216,9 +1216,15 @@
       "category": "research_note"
     },
     {
+      "path": "E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md",
+      "blob_sha": "f88e73d0184293a058532348285e8c96f064d801",
+      "size_bytes": 6363,
+      "category": "research_note"
+    },
+    {
       "path": "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md",
-      "blob_sha": "f61acc9f44343dbad4e59b4809281b1fbd43c35c",
-      "size_bytes": 6222,
+      "blob_sha": "c37f8686f90c1509ec6a9cc855cc63200b549cca",
+      "size_bytes": 8720,
       "category": "research_note"
     },
     {
@@ -2003,8 +2009,8 @@
     },
     {
       "path": "M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md",
-      "blob_sha": "b054faf653f8b790a132c297f1a2c91eb71ab16f",
-      "size_bytes": 7389,
+      "blob_sha": "0257bbba8d6a7090ad6d96b0c66f35d765721b22",
+      "size_bytes": 8937,
       "category": "research_note"
     },
     {
@@ -2027,8 +2033,8 @@
     },
     {
       "path": "M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md",
-      "blob_sha": "e65d13dd36739a71a99dce427fa539ad816e334d",
-      "size_bytes": 8401,
+      "blob_sha": "62751059e1779e7cb294c2d08bd76c595070b602",
+      "size_bytes": 9977,
       "category": "research_note"
     },
     {
@@ -2555,8 +2561,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ab305660fa696c28cfe0eff1aaf5dfbc76d3376a",
-      "size_bytes": 50607,
+      "blob_sha": "ddb12b96eebce9d5dac07e0c857120c2a16cba31",
+      "size_bytes": 51083,
       "category": "documentation"
     },
     {
@@ -2621,38 +2627,38 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "0b473ba53e73fe5d9ffdb943612181364f977a89",
-      "size_bytes": 4100,
+      "blob_sha": "78ed074724158b6b54b52566d81603ff4f5fd36d",
+      "size_bytes": 4832,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "a9ef77e77cc630f0a87a52e45d43ccce4f433947",
-      "size_bytes": 292378,
+      "blob_sha": "d497fb27fbe7bfb67f7757e66fa2a280d4ebfea2",
+      "size_bytes": 296290,
       "category": "knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "1b6af126ab858a9b1140656d9229e952c4905cf2",
-      "size_bytes": 18590,
+      "blob_sha": "d79cd1d319a0d8a7ac646b969042b18267be5ec4",
+      "size_bytes": 18928,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "5b395aee4d5819f2f20c54f2e6d0be8d76b62d25",
-      "size_bytes": 117577,
+      "blob_sha": "7a382b0a6fefc3ded62250cc18e57a4f77f3ff3f",
+      "size_bytes": 118444,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "3d61a52d0871c13c9f1e36bf0d9e19c7b5714b5e",
-      "size_bytes": 120552,
+      "blob_sha": "0346f9811fd519ad799a0c93f0108e2d7e9e4c17",
+      "size_bytes": 121020,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "4f1165d99a1894b17bb66b0a55826c7ae6e7c446",
-      "size_bytes": 109839,
+      "blob_sha": "a2852a611cca870f56b43aee9379cda0a1353e3b",
+      "size_bytes": 123387,
       "category": "structured_data"
     },
     {
@@ -2663,8 +2669,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "8e8ba266aa7ec464cb24a45098ef612679bf6f1a",
-      "size_bytes": 219424,
+      "blob_sha": "c62b75069698d7e5b01b7dcbce238945e0dad9c9",
+      "size_bytes": 220353,
       "category": "knowledge_base"
     },
     {
@@ -3185,8 +3191,8 @@
     },
     {
       "path": "SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md",
-      "blob_sha": "1b0fe8722cc03cdd484819c9b477e3d3f37f2849",
-      "size_bytes": 7001,
+      "blob_sha": "3f2dba0e6a0ec8212ec9a856bfe88c39127fc1b6",
+      "size_bytes": 7217,
       "category": "research_note"
     },
     {
