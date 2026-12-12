@@ -113,7 +113,7 @@ The original M-85/M-111 comparison above correctly records what M-85, M-92, and 
 
 - M-180 proves that every odd p|V²−U² with p∤EG is assigned to exactly one of K± by the signs U≡±V and E≡∓G. Every p≡7 mod8 dividing V²−U² automatically has p∤EG, so the M-111 inert contribution is now assigned prime by prime.
 - M-181 proves p∤H R L for every such p. Under E1, M-178 forces p∤T and p∤D; M-117 then gives an empty body-Gaussian activation mask. E1 additionally requires both R/H and L/H to be quadratic residues modulo p.
-- Thus the inert fifth-half channel is separate from the M-85 matching-Euclid square product, the q-atom/body-Gaussian support, and the E1 root divisibility support. It is not a false identification with the M-85 parity vector; it is a separate local coordinate with an E1 residue condition.
+- Thus the inert fifth-half channel is separate from the M-85 matching-Euclid square product, the q-atom/body-Gaussian support, and the E1 root divisibility support. It is not a false identification with the M-85 parity vector; it is a separate local coordinate with an E1 residue condition. M-182 then shows that its fifth-Kummer valuation parity is exactly the M-91 affine prediction from the old four-quotient sum-edge state; the remaining issue is the unit-character relation to the E1 roots.
 
 See:
 - M-180: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md
