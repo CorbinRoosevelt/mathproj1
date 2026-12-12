@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "e7761431d71c55c91df717ed57f38194c40d611e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 257,
+  "count": 258,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1636,6 +1636,13 @@
       "size_bytes": 11605,
       "kind": "research_note",
       "description": "Relative B-star genus-five family over the cuboid surface; induces four conjugate genus-five families and rank-40 H1 local system under the full automorphism extension, with S4 permutation action on summands."
+    },
+    {
+      "path": "SIX_LEG_HALF_ANGLE_FACTOR_TWO_CROSSWALK_2026-12-11.md",
+      "blob_sha": "7e622db8318f96b67b1a94358362ed96c1a6ea08",
+      "size_bytes": 6783,
+      "kind": "research_note",
+      "description": "Cross-era scan audit: M-76 and M-161 imply that the six normalized matching-leg product divided by the three half-angle parameters has squareclass 2; exact but redundant, no new M-number or obstruction."
     }
   ],
   "files": [
