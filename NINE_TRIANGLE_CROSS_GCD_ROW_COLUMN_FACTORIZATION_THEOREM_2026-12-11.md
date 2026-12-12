@@ -125,25 +125,34 @@ recovering the corrected M-171 aggregate. Equations (1) and (2), with the correc
 
 ## 2A. Universal correction factors (M-171)
 
-The formulas (1)–(2) above are the baseline factors and are valid as written when there is no balanced overlap. To state the universal row/column theorem, define for each balanced prime (p):
-- (c_p=v_p(v)), (alpha_p=v_p(x_E)) in the (v,x_E) case;
-- cyclically, (c_p=v_p(u),alpha_p=v_p(x_F)) or (c_p=v_p(e),alpha_p=v_p(x_G));
-- (m_p=min(c_p,alpha_p)), (n_p=min(2c_p,alpha_p)).
+The formulas (1)–(2) above are the baseline factors and are valid as written when there is no balanced overlap. Define the balanced-prime set
+\[
+\mathcal P_{\rm bal}
+=
+\{p:\ p\mid v,\ p\mid x_E\}
+\cup
+\{p:\ p\mid u,\ p\mid x_F\}
+\cup
+\{p:\ p\mid e,\ p\mid x_G\}.
+\]
+For each \(p\in\mathcal P_{\rm bal}\), let \(c_p\) be its valuation in the corresponding ordinary atom and \(\alpha_p\) its valuation in the corresponding normalized face hypotenuse. Put
+\[
+m_p=\min(c_p,\alpha_p),\qquad n_p=\min(2c_p,\alpha_p).
+\]
 
-For the (v,x_E) case, in the row order of (1), the correction exponent vector beyond the baseline is
-[
+For the \(v,x_E\) case, in the row order of (1), the correction exponent vector beyond the baseline is
+\[
 (0,3m_p,3m_p,3m_p,3m_p,0,0,0,3n_p),
-]
+\]
 and in the column order of (2) it is
-[
+\[
 (0,0,4m_p+n_p,0,0,0,4m_p+n_p,4m_p+n_p,0).
-]
-For the (u,x_F) and (e,x_G) cases, use the corresponding cyclic permutation of the area and hypotenuse labels. Let (mathcal R_i) (respectively (mathcal C_j)) be the product over all balanced primes of (p) raised to the corresponding (i)-th row (respectively (j)-th column) correction exponent. Then the **universal** row and column energies are the right sides of (1) and (2), respectively, multiplied by (mathcal R_i) and (mathcal C_j). This is exactly M-171 §6; the aggregate of either correction vector is
-[
+\]
+For the \(u,x_F\) and \(e,x_G\) cases, use the corresponding cyclic permutation of the area and hypotenuse labels. Let \(\mathcal R_i\) (respectively \(\mathcal C_j\)) be the product over all balanced primes of \(p\) raised to the corresponding \(i\)-th row (respectively \(j\)-th column) correction exponent. Then the universal row and column energies are the right sides of (1) and (2), respectively, multiplied by \(\mathcal R_i\) and \(\mathcal C_j\). The aggregate of either correction vector is
+\[
 12m_p+3n_p
-]
-at each balanced prime, agreeing with the factor (mathcal B) in M-171.
-
+\]
+at each balanced prime, agreeing with the factor \(\mathcal B\) in M-171.
 ## 3. Proof
 
 For a prime \(p\), the valuation of a row energy is
