@@ -46,7 +46,7 @@ This is the extra residue choice needed to make both E1 factors locally square, 
 
 ## 3. Construction for arbitrary positive integers \(r,s\)
 
-Fix any \(r,s\ge1\). Work in \(\mathbb Z_{113}\). Choose \(a=113^r,\ b=n=1\). Choose a \(113\)-adic root \(\alpha\) of \(P\) reducing to either \(52\) or \(63\), and put
+Fix any \(r,s\ge1\). Work in \(\mathbb Z_{113}\). Choose \(a=113^r,\ b=2,\ n=1\); this keeps the first Euclid pair primitive and opposite-parity. Choose a \(113\)-adic root \(\alpha\) of \(P\) reducing to either \(52\) or \(63\), and put
 \[
 m=\alpha+113^s c,\qquad c\in\mathbb Z_{113}^{\times}.
 \]
@@ -58,14 +58,14 @@ v_{113}(U_2-V_2)
 \]
 The two Euclid pairs are
 \[
-(U_1,V_1,W_1)=(a^2-1,2a,a^2+1),
+(U_1,V_1,W_1)=(a^2-4,4a,a^2+4),
 \quad
 (U_2,V_2,W_2)=(m^2-1,2m,m^2+1).
 \]
 Thus
 \[
 v_{113}(V_1)=r,\quad
-U_1\equiv-1,\quad W_1\equiv1,\quad U_2\equiv V_2\pmod{113}.
+U_1\equiv-4,\quad W_1\equiv4,\quad U_2\equiv V_2\pmod{113}.
 \]
 All \(U_1,U_2,V_2,W_1,W_2\) are units at \(113\), and \(q_B=q_C=1\) locally.
 
@@ -103,7 +103,7 @@ Put
 \[
 X=W_1W_2,\qquad Y=V_1V_2,\qquad R=X+Y,\quad L=X-Y.
 \]
-Here \(v_{113}(Y)=r\), while \(X\) is a unit. Modulo \(113\), \(X\equiv W_2\), which is a square for either root choice above. Therefore
+Here \(v_{113}(Y)=r\), while \(X\) is a unit. Modulo \(113\), \(X\equiv4W_2\), which is a square for either root choice above, since (4) is a square. Therefore
 \[
 R\equiv L\equiv X\pmod{113}
 \]
