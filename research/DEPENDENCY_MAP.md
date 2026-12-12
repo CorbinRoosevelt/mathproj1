@@ -2,9 +2,6 @@
 
 At any odd unit-support prime p∤ACEG with p|A²−C², write A≡κC and E≡−σG (σ=+1 for E+G, σ=−1 for E−G). Exactly one of K±=VE±UG is divisible: K+ iff κ=σ, otherwise K−. Its valuation is 2v_p(B)+v_p(V²−U²), so its parity is the combined E+G/E−G signed valuation. Singleton-B is the M-179 special case, but the routing applies beyond that support label. This is an exact M-90/M-91/M-179 crosswalk, not an independent Kummer constraint or global E1 obstruction. Full proof and p=7 singleton-B controls: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md.
 
-At an odd singleton-B prime p|A²−C², write A≡κC and E≡−σG (σ=+1 for E+G, σ=−1 for E−G). Exactly one of K±=VE±UG is divisible: K+ iff κ=σ, otherwise K−. Its valuation is 2v_p(B)+v_p(V²−U²), so its parity is the combined E+G/E−G signed valuation. The M-179 eta_B bit is only the E+G column. This is an exact M-90/M-91/M-179 crosswalk, not an independent Kummer constraint or global E1 obstruction. Full proof and p=7 local controls: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md.
-
-
 ## M-179: universal physical-atom squareclasses in genus-five half-Kummer data
 
 The five primitive right triangles (A,B,E), (B,C,G), (B,F,D), (C,E,D), (A,G,D) imply [B+E]=[v], [B+G]=[e] or [2e], [B+D]=[q_B], [E+D]=[2q_C], [G+D]=[q_A]. Therefore the first five coordinates of the M-27 half-Kummer sum graph are universally fixed at every odd prime; only [E+G] is an extra squareclass. This extends M-77/M-78 beyond their all-odd rank-two T-branch scope.
