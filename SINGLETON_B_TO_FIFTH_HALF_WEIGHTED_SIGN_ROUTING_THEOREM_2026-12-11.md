@@ -34,7 +34,7 @@ Then \(p\nmid uAC\), and \(E,G\) are p-adic units. Singleton-B primes from M-179
 
 ## 2. The signed selector theorem
 
-**Theorem (M-180).** For every odd prime with \(p\nmid ACEG\) and \(p\mid A^2-C^2\), There are unique signs
+**Theorem (M-180).** For every odd prime with \(p\nmid ACEG\) and \(p\mid A^2-C^2\), there are unique signs
 \[
 \kappa,\sigma\in\{+1,-1\}
 \]
@@ -71,19 +71,10 @@ The unselected weighted factor is a p-unit. In particular, the parity of the sel
 \[
 (E+G)(E-G)=E^2-G^2=A^2-C^2,
 \]
-and \(E,G\) are units, so exactly one of \(E+G,E-G\) is divisible by p; this defines \(\sigma\). Write
+and \(E,G\) are units, so exactly one of \(E+G,E-G\) is divisible by p; this defines \(\sigma\). Using \(A\equiv\kappa C\) and \(E\equiv-\sigma G\), calculate directly:
 \[
-E\equiv\epsilon A,\qquad G\equiv\eta C\pmod p,
-\qquad \epsilon,\eta\in\{\pm1\},
-\]
-using the fact that \(E,G\) are p-units and \(E\equiv\pm G\pmod p\). The selected signed branch gives
-\[
-\epsilon\kappa=-\sigma\eta.
-\]
-Consequently
-\[
-K_+\equiv\frac{AC}{u}\eta(1-\sigma\kappa),\qquad
-K_-\equiv-\frac{AC}{u}\eta(1+\sigma\kappa)\pmod p.
+K_+=\frac{CE+AG}{u}\equiv\frac{C}{u}(\kappa-\sigma)G,\qquad
+K_-=\frac{CE-AG}{u}\equiv-\frac{C}{u}(\kappa+\sigma)G\pmod p.
 \]
 Thus \(K_+\) is divisible exactly when \(\sigma\kappa=+1\), and \(K_-\) exactly when \(\sigma\kappa=-1\), giving (3). This argument uses only \(p\nmid ACEG\), not the singleton-B support label. Since the other factor is a unit, taking valuations in (1) gives
 \[
