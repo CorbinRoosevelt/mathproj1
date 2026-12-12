@@ -27,6 +27,29 @@
   ],
   "claims": [
     {
+      "id": "M-185",
+      "statement": "Assume E1. For every odd prime p|Q=a⁴+b⁴ with p∤N=V₂²−U₂², p≡1 mod8, p∤H R L, and both normalized roots R/H and L/H are quadratic residues modulo p. Equivalently, at the unique prime ideal 𝔮|p dividing α=V₁+W₁√2, one has (θ/𝔮)=(θ̄/𝔮)=(H/W₁/𝔮). In particular (N/p)=1. If p|N as well, the M-183 common-prime p-adic conditions apply.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact Q-prime paired residue obstruction complementary to M-183's N-prime test, with an exact bounded combined audit through parameter bound 200. This does not prove E1.",
+      "evidence": "For p|Q, (a/b)^4≡−1 gives p≡1 mod8; p∤W₁V₁H. Modulo p, V₁²≡2W₁² and hence RL≡−W₁²N. If p∤N, both R,L are units and E1 forces both normalized root symbols +1, so (N/p)=1. Since p splits in Q(√2) and exactly one prime ideal 𝔮|p divides α, reducing R=V₂α+W₁θ and L=W₁θ̄−V₂α modulo 𝔮 gives the paired character equations. Exact audit of 270/462/698 Master-Hits at bounds 100/150/200: 481/834/1338 Q-prime occurrences, of which 38/60/91 are common with N; 230/392/606 Master-Hits fail a Q-prime condition, 40/70/92 pass the Q-prime family; combining with M-183's N-prime tests leaves 0/1/1 Master-Hits. The unique bound-200 combined local survivor is (117,44,48,25), with H=25, Q=191136817, N=7·103·4079, R/H=1679² and L/H=842209, which is not a square. No Master-Hit through bound 200 satisfies both global E1 square conditions.",
+      "depends_on": [
+        "M-44",
+        "M-106",
+        "M-183"
+      ],
+      "source_files": [
+        "E1_Q_PRIME_PAIRED_RESIDUE_OBSTRUCTION_2026-12-11.md",
+        "e1_all_prime_root_square_sieve.py",
+        "E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md"
+      ],
+      "gaps": [
+        "The paired Q- and N-prime residue conditions remain necessary local tests, not a global contradiction; one Master-Hit passes both families through parameter bound 200.",
+        "The coprime-stratum Hilbert product of M-184 aggregates the local character data and cancels to the known mod-8 condition.",
+        "Common primes p|NQ require the full leading-unit p-adic data of M-183; no global compatibility theorem has been proved.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-184",
       "statement": "Assume E1 and gcd(N,Q)=1, where N=V₂²−U₂² and Q=a⁴+b⁴. Hilbert reciprocity for γ=(V₁+W₁√2)/((1+√2)H) and θ=W₂−V₂√2 yields 1=(2/W₂)(−N/H)(HW₁/Q). Quadratic reciprocity and the identities (NQ/H)=(2/H), W₁W₂/H≡1 mod8, and H≡1 mod4 reduce this condition to 1=1. Thus this Hilbert product gives no new obstruction on the coprime stratum.",
       "status": "hand_proof_in_scope",
