@@ -117,6 +117,34 @@ The three physical diagonal atoms are now seen in the E1 roots in different but 
 
 This explains why q_A is exceptional in the raw E1 root formula: its root includes the signed Gaussian master-gcd factor \(g\), while q_B and q_C are coprime to g. Once that factor is stripped, the remaining q_A valuation is exactly the same full D valuation that M-122 decomposes into the A-face and A-body hypotenuse pieces.
 
+
+## 4A. Global coprime factorization after removing both Gaussian bundles
+
+The primewise statement has an exact global form. Define
+\[
+\widehat r_+=r_+/\mathcal G_+,\qquad
+\widehat r_-=r_-/\mathcal G_-.
+\]
+These are positive integers: by (1), \(\mathcal G_+^2\mid R=Hr_+^2\) and \(\mathcal G_-^2\mid L=Hr_-^2\); moreover \(\gcd(H,\mathcal G_+\mathcal G_-)=1\), so \(\mathcal G_+\mid r_+\) and \(\mathcal G_-\mid r_-\).
+
+M-41 gives \(\mathcal G_+\mathcal G_-=g\), while the E1 root product is \(r_+r_-=gq_AT\). Therefore
+\[
+\boxed{
+\widehat r_+\widehat r_-=q_AT=\frac{D}{q_Bq_C},
+\qquad
+\gcd(\widehat r_+,\widehat r_-)=1.
+}
+\tag{5}
+\]
+This is an exact coprime factorization of the space diagonal after removing the two B/C physical atoms. The two factors are not asserted to be squares.
+
+Primewise, (5) recovers the full allocation:
+- for \(p\mid q_A\), the selected \(\widehat r_\epsilon\) has valuation \(v_p(D)\);
+- for \(p\mid q_B\) or \(q_C\), the selected \(\widehat r_\epsilon\) has valuation \(v_p(D/q_X)\);
+- no prime can occur in both normalized factors.
+
+Thus the signed Gaussian bundles do more than select the qA root: removing both bundles globally leaves two coprime factors whose product is \(D/(q_Bq_C)\), and whose diagonal-atom valuations are exactly the face/body allocations in (3A)–(3BC). This is a sharper global packaging of the primewise theorem, but it still does not force either factor to be a square or otherwise contradict the cuboid equations.
+
 ## 5. What this does not prove
 
 The identities do not force a forbidden parity or a contradiction. The \(q_A\) result is a local valuation statement about the quotient by the selected Gaussian gcd; the \(q_B,q_C\) results are local valuation statements about the body hypotenuse. None says that the corresponding integers are squares, nor does it constrain primes outside the diagonal-atom support. The simultaneous master quartic and six-Gaussian shared-side equations remain the global coupling problem.
