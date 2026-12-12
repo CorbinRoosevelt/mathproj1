@@ -1,3 +1,6 @@
+## M-180 singleton-B / fifth-half weighted-sign routing
+- [Signed selector theorem for the weighted pair VE±UG](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md) — on singleton-B primes dividing A²−C², the A±C and E±G branches determine whether K+ or K− carries the full valuation; the E+G character is only one branch of the weighted-pair parity. Local crosswalk only, no E1 obstruction.
+
 
 ## M-179 universal physical-atom / genus-five half-Kummer squareclasses
 - [Universal five-atom squareclass transfer and balanced e,x_G half-Kummer signature](../UNIVERSAL_PHYSICAL_ATOM_SQUARECLASSES_GENUS_FIVE_HALF_KUMMER_2026-12-11.md) — five sum forms have odd-prime squareclasses v,e,q_B,q_C,q_A for every hypothetical primitive cuboid; E+G is the sole exceptional coordinate. The balanced e,x_G prime maps to the BG edge in two elliptic halves despite blindness in the E1 roots and secondary Euclid pair.
