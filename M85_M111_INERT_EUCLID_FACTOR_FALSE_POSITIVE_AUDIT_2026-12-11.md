@@ -67,7 +67,7 @@ In particular, the M-85 (q_A)-channel identity
 ]
 is a statement on (q_A\cap N), where M-42's Gaussian channel applies. Every odd prime dividing (q_A\mid D) is (1\pmod4): it divides the hypotenuse of a primitive body-diagonal Pythagorean triangle after the appropriate atom normalization. Thus a (7\pmod8) prime cannot lie on (q_A), and the inert M-111 contribution cannot be a (q_A) split-orientation bit.
 
-M-92's alternative (p\mid B) remains important: a (7\pmod8) prime may also lie on the physical B-star. If it lies in (B), the one-atom support theorem localizes it among (v,e,q_B); the (q_B) possibility is not ruled out by M-92 alone. The present comparison does not claim the inert primes are disjoint from the B-star or from every physical atom.
+M-92's alternative (p\mid B) remains important, but M-180 sharpens it for the specific inert primes p≡7 dividing V²−U²: p∤E,G, and if p|B then p∤A,C,F, so p is singleton-B and lies in none of the B-star atoms (v,e,q_B). If p∤B, its only possible physical edge support is the ordinary AC edge (p|u, hence p|F) or no edge support. Under E1, M-178 further forces p∤D. Thus the inert primes in M-111's exceptional channel are outside all three q-atoms and, under E1, outside the body diagonal.
 
 ## 4. Precise scope of the conclusion
 
@@ -84,7 +84,7 @@ What is **not** proved:
 
 - No equality or inequality between the complete products (C_1C_2C_3) and (K_+K_-) is asserted for (C<A).
 - No relation is established between each individual (v_p(K_+K_-)) and the M-85 vector ((v_p(C_1),v_p(C_2),v_p(C_3))\bmod2).
-- The aggregate inert parity does not identify a particular prime, assign it to (K_+) rather than (K_-), or decide whether it divides (B).
+- M-111 alone does not identify a particular prime or assign it to (K_+) rather than (K_-); M-180 later supplies the primewise signed selector. Whether a given inert prime divides B remains a separate support case.
 - This does not constrain the common twist in M-87, prove E1, or prove perfect-cuboid nonexistence.
 
 The useful interpretation is that the fifth-half quotient carries a separate inert-prime coordinate which must be retained alongside (not folded into) the three matching-triangle Euclid-factor bits and the split Gaussian orientation bits.
@@ -105,3 +105,16 @@ The result above is therefore answered internally by the exact square identity i
 ## 6. Repository disposition
 
 Record this as a **cross-theorem false-positive audit**, not a new M-theorem. It sharpens the existing M-92/M-111 crosswalk by comparing that inert channel with the earlier M-85 matching-Euclid parity code. The distinction matters for any future combined descent: split Gaussian orientation, matching-Euclid parity, and fifth-half inert parity are separate coordinates unless a further arithmetic map is proved.
+
+
+## 7. Later primewise refinement (M-180/M-181)
+
+The original M-85/M-111 comparison above correctly records what M-85, M-92, and M-111 alone established. Subsequent theorems sharpen that boundary:
+
+- M-180 proves that every odd p|V²−U² with p∤EG is assigned to exactly one of K± by the signs U≡±V and E≡∓G. Every p≡7 mod8 dividing V²−U² automatically has p∤EG, so the M-111 inert contribution is now assigned prime by prime.
+- M-181 proves p∤H R L for every such p. Under E1, M-178 forces p∤T and p∤D; M-117 then gives an empty body-Gaussian activation mask. E1 additionally requires both R/H and L/H to be quadratic residues modulo p.
+- Thus the inert fifth-half channel is separate from the M-85 matching-Euclid square product, the q-atom/body-Gaussian support, and the E1 root divisibility support. It is not a false identification with the M-85 parity vector; it is a separate local coordinate with an E1 residue condition.
+
+See:
+- M-180: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md
+- M-181: E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md
