@@ -31,7 +31,7 @@
       "statement": "For every odd prime p≡7 mod8 dividing N=V_2^2−U_2^2, one has p∤H R L, where H=gcd(W_2,V_1)gcd(W_1,V_2), R=W_1W_2+V_1V_2, and L=W_1W_2−V_1V_2. Therefore E1's two normalized root-square conditions R/H=r_+^2 and L/H=r_-^2 force (R/H|p)=(L/H|p)=1, and in particular (a^4+b^4|p)=1. The local condition is expressible as a quadratic-residue symbol in Q(√2) at the prime ideal selected by W_2−V_2√2. Under E1, M-178's product bridge also forces p∤T and p∤D, so M-117 places these primes in an empty body-Gaussian activation stratum.",
       "status": "hand_proof_in_scope",
       "scope": "Exact necessary local condition for E1 at every inert prime dividing the second Euclid-parameter difference. The associated parameter-bounds-100-and-150 audit is exact finite computation only; no global E1 exclusion is claimed.",
-      "evidence": "Since p|V_2^2−U_2^2 and gcd(U_2,V_2)=1, p∤U_2V_2 and W_2^2≡2V_2^2, so p∤H. If p|R or L, then p∤V_1W_1 and (W_1/V_1)^2≡1/2, forcing (U_1/V_1)^2≡−1/2; this is impossible for p≡7 mod8. Thus p∤R L. E1 makes R/H and L/H integer squares, giving their local Legendre symbols +1. Their product modulo p is V_2^2(2U_1^2+V_1^2)=2V_2^2(a^4+b^4), which yields the weaker quartic-sum residue condition. The exact audit at bounds 100 and 150 finds respectively 270/462 Master-Hits, 264/452 with inert support, 250/424 fail the full local root-residue test, and 14/28 pass it. Since p∤G, q_A is a p-unit; since p∤U_2, g=gcd(U_1,U_2) is a p-unit. M-178 gives r_+r_-(r'−s')(r'+s')=TU_1U_2 and (r'−s')(r'+s')=U_1U_2/(gq_A). As p∤r_+r_- and p∤U_2gq_A, valuation comparison yields v_p(T)=0 and p∤D. The only physical edge support can be ordinary AC, singleton B, or none, all with empty M-117 body-Gaussian activation mask.",
+      "evidence": "Since p|V_2^2−U_2^2 and gcd(U_2,V_2)=1, p∤U_2V_2 and W_2^2≡2V_2^2, so p∤H. If p|R or L, then p∤V_1W_1 and (W_1/V_1)^2≡1/2, forcing (U_1/V_1)^2≡−1/2; this is impossible for p≡7 mod8. Thus p∤R L. E1 makes R/H and L/H integer squares, giving their local Legendre symbols +1. Their product modulo p is V_2^2(2U_1^2+V_1^2)=2V_2^2(a^4+b^4), which yields the weaker quartic-sum residue condition. The exact audit at bounds 100 and 150 finds respectively 270/462 Master-Hits, 264/452 with inert support, 250/424 fail the full local root-residue test, and 14/28 pass it. Since p∤G, q_A is a p-unit; since p∤U_2, g=gcd(U_1,U_2) is a p-unit. M-178 gives r_+r_-(r'−s')(r'+s')=TU_1U_2 and (r'−s')(r'+s')=U_1U_2/(gq_A). As p∤r_+r_- and p∤U_2gq_A, valuation comparison yields v_p(T)=0 and p∤D. The only physical edge support can be ordinary AC, singleton B, or none, all with empty M-117 body-Gaussian activation mask. The same support classification shows these primes are outside M-171's balanced set: on ordinary AC support p|u but p∤x_F=W_2/q_B; on singleton-B or no-edge support they meet none of the balanced atoms. By M-142, their normalizer valuation is respectively 3v_p(u), 3v_p(B), or 0.",
       "depends_on": [
         "M-106",
         "M-111",
@@ -39,7 +39,9 @@
         "M-128",
         "M-178",
         "M-180",
-        "M-145"
+        "M-145",
+        "M-142",
+        "M-171"
       ],
       "source_files": [
         "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md",
