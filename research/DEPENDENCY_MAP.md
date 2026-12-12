@@ -970,3 +970,12 @@ The six M-126 residual coordinates are all \(1\bmod4\): each \(\lambda_X\) divid
 ## Cross-era M-142 / M-171: coprime ordinary-edge factors
 
 M-142 gives v_p(Γ)=min(c,δ) on an odd prime of an ordinary atom, where c is the smaller endpoint valuation and δ is the endpoint gap; hence p|Γ forces unequal endpoints. M-171's correction B is supported on primes dividing an ordinary atom and its corresponding normalized face hypotenuse. Primitivity of that face triangle forces the two endpoint valuations to be equal. Therefore gcd(Γ,B)=1, with no E1 hypothesis. This separates the unequal-endpoint common-area content from the balanced ordinary-edge cross-energy correction. Full proof: NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md.
+
+
+## M-92 × M-111: exceptional fifth-half prime-channel decomposition
+
+M-90 supplies (K_+K_-=(V^2-U^2)B^2). M-92 says every odd prime of (K_+K_-) either divides (B) or is (1,7\pmod8); hence (3,5\pmod8) divisors are B-supported, and a 5-divisor lies in the unique B-star atom (v,e,q_B) by M-75. M-111 adds
+\[
+\sum_{p\equiv7\ (8)}(v_p(K_+)+v_p(K_-))\equiv\mathbf1_{C>A}\pmod2.
+\]
+Thus the (7\pmod8) part is an orientation-sensitive inert-Gaussian channel, while (1\pmod8) is split with no parity fixed by these results. A 7-mod-8 prime may also divide B, and no atom or N-support assignment follows for it. This is a real local crosswalk, not a new M-number or obstruction. Full note: M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md.
