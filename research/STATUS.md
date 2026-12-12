@@ -1254,3 +1254,7 @@ Added [BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md](../BA
 ## M-177 refinement — balanced-prime secondary-Euclid / area-normalizer valuation bridge
 
 The [M-177 note](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) now also combines M-156, M-171, and M-172 to prove that at a balanced prime, the sign-selected secondary Euclid factor has valuation c while the M-172 area normalizer W has valuation exactly 3c. The eighteen-object product has valuation 7c+4alpha and therefore the same parity c. This is a valuation-magnitude/parity bridge only; it does not identify p-adic unit squareclasses or yield a global obstruction.
+
+## M-178 — global E1/secondary-Euclid product bridge
+
+M-148 and M-156 give the exact product identity \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). For balanced primes, the M-156 signs define coprime selectors \(\mathfrak b_+,\mathfrak b_-\) dividing the two secondary factors; \(\mathfrak b\) is coprime to the E1-root product and \(T\), while M-177 gives \(\mathfrak b^3\mid W\). This is the first exact global product-level bridge between the E1 roots and the secondary Euclid pair. It does not yet give a squareclass contradiction.
