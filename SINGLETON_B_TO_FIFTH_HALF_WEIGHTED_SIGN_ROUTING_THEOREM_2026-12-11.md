@@ -25,16 +25,16 @@ The exact M-90 product identity is
 \tag{1}
 \]
 
-Take an odd prime in singleton-B support:
+Take an odd prime satisfying the unit-support hypotheses
 \[
-p\mid B,\qquad p\nmid ACD.
+p\nmid ACEG,\qquad p\mid A^2-C^2.
 \tag{2}
 \]
-Then \(p\nmid uAC\), and \(E,G\) are p-adic units.
+Then \(p\nmid uAC\), and \(E,G\) are p-adic units. Singleton-B primes from M-179, where additionally \(p\mid B\) and \(p\nmid D\), are an important special case; the signed routing itself does not require \(p\mid B\) or \(p\nmid D\).
 
 ## 2. The signed selector theorem
 
-**Theorem (M-180).** Suppose additionally that \(p\mid A^2-C^2\). There are unique signs
+**Theorem (M-180).** For every odd prime with \(p\nmid ACEG\) and \(p\mid A^2-C^2\), There are unique signs
 \[
 \kappa,\sigma\in\{+1,-1\}
 \]
@@ -76,7 +76,7 @@ and \(E,G\) are units, so exactly one of \(E+G,E-G\) is divisible by p; this def
 E\equiv\epsilon A,\qquad G\equiv\eta C\pmod p,
 \qquad \epsilon,\eta\in\{\pm1\},
 \]
-using \(E^2\equiv A^2\) and \(G^2\equiv C^2\). The selected signed branch gives
+using the fact that \(E,G\) are p-units and \(E\equiv\pm G\pmod p\). The selected signed branch gives
 \[
 \epsilon\kappa=-\sigma\eta.
 \]
@@ -85,7 +85,7 @@ Consequently
 K_+\equiv\frac{AC}{u}\eta(1-\sigma\kappa),\qquad
 K_-\equiv-\frac{AC}{u}\eta(1+\sigma\kappa)\pmod p.
 \]
-Thus \(K_+\) is divisible exactly when \(\sigma\kappa=+1\), and \(K_-\) exactly when \(\sigma\kappa=-1\), giving (3). Since the other factor is a unit, taking valuations in (1) gives
+Thus \(K_+\) is divisible exactly when \(\sigma\kappa=+1\), and \(K_-\) exactly when \(\sigma\kappa=-1\), giving (3). This argument uses only \(p\nmid ACEG\), not the singleton-B support label. Since the other factor is a unit, taking valuations in (1) gives
 \[
 v_p(K_{\mathrm{sel}})=v_p(V^2-U^2)+2v_p(B).
 \]
@@ -124,9 +124,9 @@ All displayed radicands are nonzero squares modulo 7, so their roots lift by Hen
 
 ## 5. What this does and does not add to the E1 program
 
-The theorem gives a signed routing of the singleton-B exceptional character into the fifth-half weighted pair. It is a genuine crosswalk between M-179's \(E+G\) edge and M-90's \(VE\pm UG\) pair. It does **not** add an independent Kummer rank: M-91 already proves that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, with the common all-six twist still in its kernel.
+The theorem gives a signed routing of the exceptional \(E+G\) sum/difference support into the fifth-half weighted pair; singleton-B is the M-179 application. It is a genuine crosswalk between M-179's \(E+G\) edge and M-90's \(VE\pm UG\) pair. It does **not** add an independent Kummer rank: M-91 already proves that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, with the common all-six twist still in its kernel.
 
-The remaining global target is sharper than before: control, across all odd primes dividing \(V^2-U^2\), the signed allocation between \(E+G\) and \(E-G\), together with the \(A-C\) versus \(A+C\) selector. M-111 controls the aggregate \(7\bmod8\) parity of the full exceptional weighted product, but does not isolate the singleton-B plus branch. No theorem currently forces that branch to vanish or makes the two signed allocations globally incompatible with the E1 root squares.
+The remaining global target is sharper than before: control, across all odd primes dividing \(V^2-U^2\) at which \(A,C,E,G\) are units, the signed allocation between \(E+G\) and \(E-G\), together with the \(A-C\) versus \(A+C\) selector. M-111 controls the aggregate \(7\bmod8\) parity of the full exceptional weighted product, but does not isolate the singleton-B plus branch. No theorem currently forces that branch to vanish or makes the two signed allocations globally incompatible with the E1 root squares.
 
 No E1 proof, perfect-cuboid construction, or nonexistence theorem is claimed.
 
