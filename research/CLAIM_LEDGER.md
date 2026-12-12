@@ -1203,3 +1203,9 @@ The paired quotient bits recover both labelled endpoint valuation parities. Off 
 **Literature.** Targeted searches and inspection of Leech (1981), Roberts (2010), Plick (2017), Colman (1994), Peschmann (2026), and the AMRAL common-hypotenuse programme found adjacent cuboid/Gaussian/prime-support results but no equivalent paired quotient decoder. This is not an independent novelty claim: the global relation is forced by existing product identities, and the local decoder is its primewise interpretation. Search was not exhaustive.
 
 **Disposition.** Exact hand-proved dependency/consistency audit; no new M-number, E1 result, or cuboid obstruction. Full note: [SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md](../SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md).
+
+## M-177 refinement — secondary Euclid factor and area normalizer
+
+At a balanced prime, M-171's nine-area and nine-hypotenuse valuation vectors give \(v_p(\Pi_{18})=7c+4\alpha\). Comparing with M-172's exact product identity \(v_p(\Pi_{18})=c+4\alpha+2v_p(W)\) forces \(v_p(W)=3c\). M-156 says the sign-selected secondary Euclid factor has valuation exactly \(c\), so its valuation parity agrees with both \(W\) and \(\Pi_{18}\). This is not equality of p-adic unit squareclasses. It refines M-177 and does not create a new independent obstruction.
+
+Primary note: [M-177 balanced-prime / eighteen-triangle visibility crosswalk](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md).
