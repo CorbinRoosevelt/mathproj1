@@ -197,6 +197,39 @@ Now \(p\mid R^2-S^2\), so \(R\equiv S\) or \(R\equiv-S\pmod p\). Therefore
 \]
 The exponent in the selected factor is \(a-d\). If \(d>a\), then \(p\nmid A/q_A\), so neither secondary factor contains \(p\); in M-117 language the \(A\)-body Gaussian orientation is active precisely in this D-leading case.
 
+M-87 also connects this same twist to the other two matching-triangle Euclid pairs. Write
+\[
+\epsilon_{EB}=\overline{E/B},\qquad
+\epsilon_{FC}=\overline{F/C},\qquad
+\rho_1=\epsilon_{EB}\epsilon_{FC}.
+\]
+Then
+\[
+\bar t_2=\tau_p\epsilon_{EB},\qquad
+\bar t_3=\tau_p\epsilon_{FC}.
+\]
+By M-86, these signs place \(p\) in the exact matching-triangle factors:
+\[
+\bar t_2=-1\iff p\mid m_2,\qquad
+\bar t_2=+1\iff p\mid n_2,
+\]
+\[
+\bar t_3=-1\iff p\mid m_3+n_3,\qquad
+\bar t_3=+1\iff p\mid m_3-n_3.
+\]
+Thus the same local data have three distinct outputs:
+\[
+\boxed{
+\begin{array}{c|c}
+\text{network}&\text{selector}\\ \hline
+\text{E1 root }r_\pm&\rho_1=\epsilon_{EB}\epsilon_{FC}\\
+\text{body secondary factor }r'\mp s'&\tau_p\\
+\text{matching factors in triangles 2,3}&
+(\tau_p\epsilon_{EB},\tau_p\epsilon_{FC})
+\end{array}}
+\]
+The q_A E1 root is therefore not selected by the same bit as the secondary body factor: the former sees the product of the two Gaussian orientations, while the latter sees the common twist. M-85/M-87 show that both pieces of information are needed to locate the p-adic contribution across the three matching triangles.
+
 The two signs have different meanings:
 - \(\rho_1\) selects which E1 square root contains \(p\);
 - \(\tau_p\) selects which secondary Euclid factor contains \(p\), when \(A\) is valuation-leading.
