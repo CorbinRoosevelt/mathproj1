@@ -1,3 +1,6 @@
+## M-186 common-prime Hilbert symbol formula
+- [Common-prime leading-unit Hilbert contribution](../E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md) — exact local rational-prime Hilbert product at every odd p|NQ, conditional on E1; the remaining restricted global product is open.
+
 ## M-185 — paired residue obstruction at primes of Q=a⁴+b⁴
 
 For every odd p|Q with p∤N=V₂²−U₂², p≡1 mod8 and p∤H R L. E1 forces both (R/H|p)=(L/H|p)=+1. Since RL≡−W₁²N mod p, this implies (N|p)=+1. In Q(√2), if 𝔮|p is the unique prime ideal dividing α=V₁+W₁√2, the two conditions are (θ/𝔮)=(θ̄/𝔮)=(H/W₁/𝔮). Common primes p|Q,N are handled by M-183's full p-adic leading-unit conditions.
