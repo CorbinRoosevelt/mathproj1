@@ -1,3 +1,5 @@
+- [M-183 all-prime E1 root local square theorem](E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) — extends M-181 to every odd prime dividing N, including the p≡1 mod8 common-prime case; the exact bound-100/150 local audit leaves 4/8 survivors.
+
 - [M-182 inert-prime fifth-Kummer affine parity crosswalk](E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md) — under E1, the M-180 K± selector is exactly the M-91 affine prediction for the fifth Kummer vector's local valuation parity. This closes the parity-level crosswalk but leaves the unit-character bridge to M-181 open.
 
 - [M-181 inert-prime local E1 root-residue obstruction](E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) — every p≡7 mod8 dividing V₂²−U₂² is absent from H,R,L; E1 forces both normalized root factors to be quadratic residues modulo p. The exact bound-100/150 tests block 250/264 and 424/452 Master-Hits with inert support; 14/28 pass locally. Under E1, M-178 forces p∤D and M-117 gives an empty body-Gaussian activation mask. Necessary local sieve, not a proof.
