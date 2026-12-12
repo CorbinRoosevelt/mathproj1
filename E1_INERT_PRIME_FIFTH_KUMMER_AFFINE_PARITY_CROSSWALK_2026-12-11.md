@@ -138,9 +138,9 @@ v_p(E+G)=2v_p(u)+e\equiv e\pmod2.
 \]
 If \(\sigma=-1\), E+G is a p-unit. This proves (4).
 
-M-91 gives the affine relation
+Applying the valuation-parity homomorphism to M-91's unconditional §2 affine Kummer identity gives
 \[
-\delta_B=c+\phi(s_p),
+\nu_p(\delta_B)=\nu_p(c)+\phi(s_p),
 \]
 where
 \[
