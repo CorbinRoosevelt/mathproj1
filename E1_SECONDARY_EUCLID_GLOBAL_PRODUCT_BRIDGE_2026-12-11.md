@@ -140,7 +140,38 @@ The balanced part has therefore been removed from both the secondary product and
 
 This is the precise global comparison currently justified by the theorem chain. It does **not** identify \(W_{\rm res}\) with a square, a factor of \(r_+r_-\), or a function of \(U_{\rm res}\). In particular, the exponent-three occurrence in \(W\) and exponent-one occurrence in the secondary Euclid product are not by themselves contradictory.
 
-## 5. Relation to the master quartic and E1 roots
+## 5. Primewise table: the three diagonal atoms versus the balanced ordinary atom
+
+The global identity (1) can be resolved on each physical diagonal atom. For \(p\mid q_X\), put
+\[
+x=v_p(q_X),\qquad d=v_p(D),\qquad t=v_p(T)=d-x,\qquad a=v_p(X).
+\]
+For \(X=A\), also put \(\gamma=v_p(g)\). The valuation of the M-142 area normalizer follows directly from
+\[
+W=\frac{A^3B^3C^3D}{32( uveq_Aq_Bq_C)^3}:
+\qquad
+v_p(W)=3a+d-3x.
+\tag{10}
+\]
+For \(X=B,C\), M-141 gives \(p\nmid gq_A\). For \(X=A\), M-147 gives \(q_A\mid g\), so \(\gamma\ge x\).
+
+| Prime stratum | E1-root product valuation \(\lambda_p=v_p(r_+r_-)\) | E1 root receiving \(p\) | Secondary product valuation \(\sigma_p=v_p((r'-s')(r'+s'))\) | \(v_p(W)\) |
+|---|---:|---|---:|---:|
+| \(p\mid q_A\) | \(\gamma+x+t\) | \(r_-\) if \(p\mid d_{++}\); \(r_+\) if \(p\mid d_{+-}d_{-+}\) | \(v_p(U_1U_2)-\gamma-x\) | \(3v_p(A)+d-3x\) |
+| \(p\mid q_B\) | \(t\) | The unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(B)+d-3x\) |
+| \(p\mid q_C\) | \(t\) | The unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(C)+d-3x\) |
+| balanced ordinary atom, valuation \(c_p\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
+
+For the first three rows, the entries follow from M-148, M-141, M-147, and the global product identity (1). In every row,
+\[
+\boxed{\lambda_p+\sigma_p=t+v_p(U_1U_2).}
+\tag{11}
+\]
+For the balanced row, M-164/M-156 give \(p\nmid gq_AT\), \(v_p(U_1U_2)=c_p\), and the exact sign-selected secondary valuation \(c_p\); M-177 gives \(v_p(W)=3c_p\).
+
+This table is the requested separation of the three diagonal physical atoms from the balanced ordinary-edge state. It also isolates the remaining issue: for \(q_A,q_B,q_C\), the repository determines the E1 root side and the *total* secondary Euclid valuation, but does not yet relate the E1 root selector to the secondary sign selecting \(r'-s'\) versus \(r'+s'\). For balanced ordinary primes the secondary sign is known, but both E1 roots are blind. No contradiction follows from the table alone.
+
+## 6. Relation to the master quartic and E1 roots
 
 The secondary triple also satisfies
 \[
@@ -166,7 +197,7 @@ W&3c_p
 \]
 This table confirms that the balanced prime is not an E1-root obstruction by itself. It is a prime dividing the master-side quartic difference and the secondary Euclid pair, while the area normalizer records its triple valuation.
 
-## 6. What remains open
+## 7. What remains open
 
 The next useful target is not another local sign lemma. It is to find an independent global relation involving \(W\) and the normalized secondary product \(U_{\rm res}\), or to show that the simultaneous E1 square equations force a restriction on the signed selector pair \((\mathfrak b_+,\mathfrak b_-)\) beyond (3)–(6).
 
