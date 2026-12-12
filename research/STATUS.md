@@ -1,6 +1,6 @@
 ## M-187 — exceptional common-prime Jacobi condition
 
-Global Hilbert reciprocity, now including M-186's common-prime leading-unit factors, forces
+Global Hilbert reciprocity, now including M-186's common-prime leading-unit factors, initially appears to force
 \[
 \prod_{p\mid Q,\ p\mid R,\ v_p(Q)<v_p(N)}
 \left(\frac{H/W_1}{p}\right)^{v_p(Q)}=1.
