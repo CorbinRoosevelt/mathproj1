@@ -15,28 +15,37 @@
   "claims": [
     {
       "id": "M-178",
-      "statement": "In the hypothetical primitive-perfect-cuboid/E1-square setting, the E1 roots and secondary Euclid factors satisfy the exact global product identity r_+r_-(r'-s')(r'+s')=T U_1U_2 after cancellation of the master gcd gq_A. For the balanced-prime set, signed selectors b_+,b_- divide r'-s' and r'+s' respectively, are coprime, and b=b_+b_- is coprime to r_+r_- and T; M-177 gives b^3|W for the M-142 area normalizer.",
+      "statement": "The E1 roots and the secondary Euclid pair satisfy r_+r_-(r'-s')(r'+s')=T U_1U_2. Only balanced primes on the two ordinary atoms incident to A (v,x_E and u,x_F) enter the secondary factors; their signed selectors divide r'-s' and r'+s'. The third balanced atom (e,x_G) is absent from the secondary pair. All three balanced atoms contribute a cube to the M-142 area normalizer W. For q_A primes, M-87's common twist tau selects R-S versus R+S when A is valuation-leading, independently of the E1 root selector rho_1.",
       "status": "hand_proof_in_scope",
-      "scope": "Exact global product identity and balanced-prime allocation conditional on the hypothetical perfect-cuboid/E1-square setting. It does not prove balanced-prime occurrence, E1, cuboid existence, or nonexistence.",
-      "evidence": "M-148 gives r_+r_-=gq_AT. M-156 gives (r'-s')(r'+s')=U_1U_2/(gq_A) and the exact signed valuation c_p at each balanced prime. M-164/M-148 show balanced primes are absent from both E1 roots and from T. M-177 gives v_p(W)=3c_p, hence b^3|W. Multiplication proves the global product identity.",
+      "scope": "Exact global product identity and primewise allocation table conditional on the hypothetical perfect-cuboid/E1-square setting. The secondary balanced selectors are restricted to v,x_E and u,x_F; the full balanced area factor also includes e,x_G. The q_A tau refinement is within M-87's all-odd rank-two Kummer-T branch. No E1 or nonexistence conclusion.",
+      "evidence": "M-148 gives r_+r_-=gq_AT. M-39/M-40 identify (r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A). M-156 and its pair-swapped corollary allocate the balanced v,x_E and u,x_F primes to exactly one secondary factor; e,x_G primes do not divide A/q_A. M-142 gives v_p(W)=3c for every balanced ordinary atom. M-147 gives the q_A E1-root side, while M-87's common twist gives the q_A secondary sign in its stated branch.",
       "depends_on": [
+        "M-40",
+        "M-87",
+        "M-117",
+        "M-141",
+        "M-147",
         "M-148",
+        "M-154",
         "M-156",
         "M-164",
+        "M-171",
         "M-172",
         "M-177"
       ],
       "source_files": [
         "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md",
+        "THREE_PRIMITIVE_TRIANGLE_GAUSSIAN_GLUING_2026-12-10.md",
+        "QA_GAUSSIAN_COMMON_HALF_ANGLE_TWIST_2026-12-10.md",
         "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
         "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
         "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
         "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md"
       ],
       "gaps": [
-        "No independent global relation identifies W/b^3 with the residual secondary product or a prescribed squareclass.",
-        "No theorem forces the balanced selector b to be nontrivial or square.",
-        "No E1 proof or perfect-cuboid nonexistence consequence follows."
+        "No relation between the q_A E1-root sign rho_1 and the secondary sign tau_p is forced by the current results.",
+        "No relation is established between the q_B/q_C E1 root selectors and the q_A secondary Euclid pair.",
+        "No prescribed squareclass for A_res or W_res; no E1 proof or nonexistence result."
       ]
     },
     {
@@ -3914,13 +3923,14 @@
     },
     {
       "id": "M-156",
-      "statement": "For a balanced prime p|U_2W_1 with p∤U_1V_1V_2, the primitive secondary Pythagorean triple (s/h,t/h,U_1U_2/h)=(r'^2+s'^2,2r's',r'^2-s'^2) has p-adic valuation u in exactly one of r'-s' and r'+s'; M-154's sign eta selects the factor.",
+      "statement": "For a balanced prime p|U_2W_1 with p∤U_1V_1V_2, exactly one of r'-s', r'+s' has valuation v_p(U_2), selected by eta=delta epsilon. By swapping the two primitive Euclid pairs, the same result holds for the symmetric u,x_F stratum p|U_1W_2, p∤U_2V_1V_2. The balanced e,x_G stratum is excluded from this secondary pair because (r'-s')(r'+s')=A/q_A is p-unit there.",
       "status": "hand_proof_in_scope",
-      "scope": "Exact sign transfer from the local Gaussian-root signs to the global secondary Euclid factors.",
-      "evidence": "Compose M-39/M-40's primitive Pythagorean reduction with M-154's signed valuations; p∤h and the factors r'±s' are coprime at odd p.",
+      "scope": "Exact sign transfer for balanced ordinary primes on the two ordinary atoms incident to the odd edge A (v,x_E and u,x_F), with an explicit non-extension to e,x_G. It does not exclude balanced primes or prove E1.",
+      "evidence": "M-39/M-40 identify the secondary product with A/q_A. M-154 gives the exact signed valuations for p|U_2W_1; swapping (a,b) and (m,n) proves the u,x_F case with unchanged eta=delta epsilon. For e,x_G, p∤A and hence p∤(r'-s')(r'+s').",
       "depends_on": [
         "M-79",
-        "M-154"
+        "M-154",
+        "M-40"
       ],
       "source_files": [
         "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md"
