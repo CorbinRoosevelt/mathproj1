@@ -119,9 +119,9 @@ The nine column energies factor as follows:
 Multiplying the nine row formulas, or independently the nine column formulas, gives
 \[
 \boxed{\prod_{U\in\mathcal A_9}\prod_{K\in\mathcal H_9}
-\gcd(U,K)=D^9\Omega^9\Delta^4Z^3R^4,}\tag{3}
+\gcd(U,K)=D^9\Omega^9\Delta^4Z^3R^4\mathcal B,}\tag{3}
 \]
-recovering M-143. Equations (1) and (2) are strictly finer: they determine the product of the nine gcds incident to each individual area and to each individual hypotenuse, not merely the product of all 81 entries.
+recovering the corrected M-171 aggregate. Equations (1) and (2), with the correction factors of §2A, are strictly finer: they determine the product of the nine gcds incident to each individual area and to each individual hypotenuse, not merely the product of all 81 entries.
 
 ## 2A. Universal correction factors (M-171)
 
@@ -211,7 +211,7 @@ These are exactly the valuations on the right sides of (2). This proves all diag
 
 ### 3.3 Matching-square-root support \(p\mid Z\)
 
-Suppose \(p\mid Z\). Since \(\gcd(D,Z)=1\) and \(Q\mid D\), all six physical atoms are \(p\)-units. Put
+Suppose \(p\mid Z\). If \(p\in\mathcal P_{\rm bal}\), its row/column contributions have already been handled in §2A. For the remaining \(Z\)-support primes, \(\gcd(D,Z)=1\), \(Q\mid D\), and the exclusion of the three simultaneous ordinary-atom overlaps imply that all six physical atoms are \(p\)-units. Put
 \[
 \alpha=v_p(x_E),\quad\beta=v_p(x_F),\quad\gamma=v_p(x_G).
 \]
