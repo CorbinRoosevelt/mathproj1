@@ -173,7 +173,7 @@ M-180 routes every p≡7 prime dividing N into exactly one of the weighted facto
 \sum_{p\equiv7(8)}v_p(K_{\rm sel(p)})
 \equiv\mathbf1_{\{C>A\}}\pmod2.
 \]
-M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots. Since M-128's Smith resonance divisor J divides H, these inert primes are also coprime to J. Thus M-128 controls the valuation channel at primes in H, while M-181 controls unit residue characters at a disjoint inert-prime channel outside H. Under E1, M-178's product bridge further forces \(p\nmid T\): we have \(p\nmid gq_AU_2\) and \(p\nmid r_+r_-\), while
+M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots. Since M-128's Smith resonance divisor J divides H, these inert primes are also coprime to J. Thus M-128 controls the valuation channel at primes in H, while M-181 controls unit residue characters at a disjoint inert-prime channel outside H. They are also absent from all four M-145 root-labelled overlaps d_{B,+}, d_{B,-}, d_{C,+}, d_{C,-}, since those divide q_Bq_C and the roots r_±. Under E1, M-178's product bridge further forces \(p\nmid T\): we have \(p\nmid gq_AU_2\) and \(p\nmid r_+r_-\), while
 \[
 r_+r_-(r'-s')(r'+s')=TU_1U_2,\qquad
 (r'-s')(r'+s')=\frac{U_1U_2}{gq_A}.
