@@ -251,6 +251,8 @@ The current global information fixes:
 - the secondary sign on q_A in the M-87 branch through \(\tau_p\);
 - the fact that balanced \(e,x_G\) primes are absent from both the E1 roots and the q_A secondary pair, despite \(v_p(W)=3c_p\).
 
+There is also a definite support-level limitation, not merely a missing sign lemma: for \(p\in\mathcal P_{\rm blind}\) (the balanced \(e,x_G\) atom), \(p\) divides neither E1 root nor either factor \(r'\pm s'\), but it can still divide the squarefree correction \(\operatorname{sf}(\mathcal B)\) whenever \(\alpha_p\) is odd and \(\alpha_p\le2c_p\). Therefore the M-156 secondary pair cannot by itself encode the full balanced correction \(\mathcal B\), even before asking for a global sign synchronization. Any global squareclass argument must also use a channel that sees the \(e,x_G\) primes.
+
 What is not known is a global relation forcing the two q_A signs \(\rho_1,\tau_p\) to obey a restrictive cross-prime law, or a global compatibility law between the q_B/q_C E1 root selectors and their M-85/M-86 matching-triangle factor allocations. M-85/M-86 give local factor placement, but do not solve the shared-side/global lifting problem. The common twist \(\tau_p\) remains an independent local bit in M-87.
 
 No theorem currently proves that the balanced correction is nontrivial or nonsquare globally, that \(W/\mathfrak b_{\rm area}^3\) has a prescribed squareclass, or that the simultaneous E1 conditions are impossible. M-178 is an exact global product bridge and allocation table, not a contradiction.
