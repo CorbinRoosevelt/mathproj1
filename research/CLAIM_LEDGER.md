@@ -280,13 +280,10 @@ M-80's external Lean theorem now has a successful CI core build at its theorem-i
 
 **Limit.** Necessary condition in the product-only branch only. It does not eliminate a support stratum, prove E1, or prove cuboid nonexistence. See [M-146](../PRODUCT_ONLY_SIGNED_CHANNEL_SQUARE_TRANSFER_THEOREM_2026-12-11.md).
 
-## M-145 — E1-root-resolved nine-triangle incidence theorem
+## M-145 — corrected E1-root incidence margins
 
-**Statement.** Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, let d_{X,±}=gcd(q_X,r_±), X=B,C, for the coprime Brahmagupta square roots R_E/H=r_+² and L_E/H=r_-². The four d-factors are pairwise coprime and d_{X,+}d_{X,-}=Delta_X. Their product Delta_B Delta_C is measured by both normalized row energies R(F_BC)/(q_Bq_C)^3 and R(M_A)/((q_A T)^3 Omega_B^3 Omega_C^3); the H_B,H_C columns recover Delta_B² and Delta_C² separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.
+M-141's four q_B/q_C root-overlap factors still multiply to \(\Delta_B\Delta_C\). The M-144 row identities now require balanced-prime normalizers: the \(\mathcal F_{BC}\) row is divided by \(\mathcal B_{BC}\), supported on \((v,x_E)\) and \((u,x_F)\) with exponent \(3\min(c,\alpha)\); the \(\mathcal M_A\) row is divided by \(\mathcal B_{M_A}\), supported on \((e,x_G)\) with exponent \(3\min(2c,\alpha)\). The body-hypotenuse columns are unchanged. After these corrections both normalized rows recover \(\Delta_B\Delta_C\). Hand proof in scope; no E1 proof/nonexistence consequence.
 
-**Status/evidence.** Hand-proved composition of M-141 and M-144, with proof-audit dependency pending in M-144's Z-support case (M-153). Candidate-new root-resolved incidence interface relative to targeted primary-source inspection only; no exhaustive priority search.
-
-**Limit.** It does not prove E1, force a Smith matrix to be nonsingular, or prove cuboid nonexistence. See [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
 
 ## M-144 — corrected nine-triangle row/column factorization
 
