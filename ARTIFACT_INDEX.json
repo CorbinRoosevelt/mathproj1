@@ -1618,8 +1618,8 @@
     },
     {
       "path": "S4_EQUIVARIANT_FOUR_STAR_GENUS_FIVE_FAMILY_2026-12-11.md",
-      "blob_sha": "cc99ee5a25931018554fb9769783407e035a4459",
-      "size_bytes": 11008,
+      "blob_sha": "3e2914f0d79ef9eec6508faf5b2872f905be2197",
+      "size_bytes": 11605,
       "kind": "research_note",
       "description": "Relative B-star genus-five family over the cuboid surface; induces four conjugate genus-five families and rank-40 H1 local system under the full automorphism extension, with S4 permutation action on summands."
     }
