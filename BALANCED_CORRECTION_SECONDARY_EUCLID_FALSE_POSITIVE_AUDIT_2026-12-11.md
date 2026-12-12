@@ -10,13 +10,13 @@ The main-branch scan was deliberately not restricted to the newest theorem famil
 
 One seam looked potentially stronger than the individual theorems state:
 
-- M-156 says a balanced prime with atom valuation \(c\) is carried to exactly one of the secondary Euclid factors \(r'-s'\) and \(r'+s'\), with valuation exactly \(c\); the sign selects which factor.
+- M-156 says a balanced prime on either ordinary atom incident to the odd edge A (the \(v,x_E\) or symmetric \(u,x_F\) stratum) is carried to exactly one of the secondary Euclid factors \(r'-s'\) and \(r'+s'\), with valuation exactly \(c\); the sign selects which factor. The third balanced atom \(e,x_G\) is not in this secondary pair because \((r'-s')(r'+s')=A/q_A\) and \(p\nmid A\) there.
 - M-171 says the same prime contributes an extra exponent
   \[
   e_{\mathcal B}(p)=12\min(c,\alpha)+3\min(2c,\alpha)
   \]
   to the 81-entry area–hypotenuse gcd correction, where \(\alpha\) is its valuation in the corresponding normalized face hypotenuse.
-- M-164 says the prime is absent from both E1 Brahmagupta roots, but present in one secondary Euclid factor and in three primitive hypotenuses.
+- M-164 says the displayed \(v,x_E\) balanced prime is absent from both E1 Brahmagupta roots, but present in one secondary Euclid factor and in three primitive hypotenuses. The E1-root blindness extends to the full balanced set; the secondary-factor visibility does not extend to \(e,x_G\).
 
 This suggests the question:
 
@@ -30,7 +30,7 @@ For a balanced prime, write
 \[
 c=v_p(v)>0,\qquad \alpha=v_p(x_E)>0
 \]
-in the \(p\mid v,x_E\) case; the \(u,x_F\) and \(e,x_G\) cases are cyclic. M-156 identifies \(c=v_p(U_2)\) and \(\alpha=v_p(W_1)\) in the displayed master-tuple orientation.
+in the \(p\mid v,x_E\) case; the \(u,x_F\) case follows by swapping the two primitive Euclid pairs. The \(e,x_G\) case is not part of M-156's secondary pair, since \(p\nmid A/q_A\). M-156 identifies \(c=v_p(U_2)\) and \(\alpha=v_p(W_1)\) in the displayed master-tuple orientation.
 
 M-171's correction exponent is
 \[
@@ -49,7 +49,7 @@ p\text{ contributes to }\operatorname{sf}(\mathcal B)
 \tag{1}
 \]
 
-By contrast, M-156 proves, conditional on the global primitive secondary Pythagorean triple existing, that exactly one of \(r'-s'\) and \(r'+s'\) has valuation \(c\), and the other is a \(p\)-unit:
+By contrast, M-156 proves, for the two A-incident balanced strata, conditional on the global primitive secondary Pythagorean triple existing, that exactly one of \(r'-s'\) and \(r'+s'\) has valuation \(c\), and the other is a \(p\)-unit:
 \[
 \boxed{\{v_p(r'-s'),v_p(r'+s')\}=\{c,0\}.}
 \]
@@ -85,7 +85,7 @@ The full cross-era comparison gives the following division of labor:
 
 - **M-153:** proves that the ordinary atom / normalized-face-hypotenuse overlap can occur in an Euler brick; it identifies the missing support case in the original 81-entry argument.
 - **M-154:** proves both relevant square radicands are locally soluble over \(\mathbb Z_p\) at such a balanced prime, and gives the signed-root congruence. It therefore blocks a one-prime local contradiction.
-- **M-156:** transfers the signed-root selector to exactly one secondary Euclid factor \(r'\pm s'\), with full valuation \(c\).
+- **M-156:** transfers the signed-root selector to exactly one secondary Euclid factor \(r'\pm s'\), with full valuation \(c\), on the two A-incident balanced atoms \(v,x_E\) and \(u,x_F\); the balanced \(e,x_G\) atom is absent from this secondary pair.
 - **M-164:** places the prime in one normalized matching leg and exactly three primitive hypotenuses; it is invisible to \(N_{\rm odd}\) and absent from both E1 roots.
 - **M-171:** computes the 81-entry correction, whose squareclass depends on (1).
 - **M-172/M-173:** concern the eighteen-triangle aggregate and the six-leg/eighteen-network quotient on their stated support domains; they do not add a relation between \(\alpha\) and the M-156 sign.
@@ -117,7 +117,7 @@ This is a **false positive as a forced local bridge**, not a dead end and not a 
 
 A sharper next question is:
 
-> **On a genuine global perfect-cuboid specialization, can the simultaneous three-body Gaussian gluing equations force \(\min(2c,\alpha)\equiv c\) (or force it to vanish) at every balanced ordinary-atom prime?**
+> **On a genuine global perfect-cuboid specialization, can the simultaneous three-body Gaussian gluing equations force a relation between \(\min(2c,\alpha)\) and the secondary factor at the two A-incident balanced atoms, while separately constraining the \(e,x_G\) correction primes that are invisible to this secondary pair?**
 
 No such synchronization theorem is established here. In particular, this note proves neither E1 nor perfect-cuboid nonexistence, and it does not claim that either local profile in §3 occurs on a global perfect cuboid.
 
