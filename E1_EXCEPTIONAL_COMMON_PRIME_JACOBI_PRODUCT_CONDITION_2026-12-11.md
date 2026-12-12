@@ -1,8 +1,8 @@
-# Global exceptional-prime character forced by Hilbert reciprocity
+# Global Hilbert reciprocity cancellation including common primes
 
 **Date:** 2026-12-11  
 **Claim:** M-187  
-**Status:** exact conditional global consequence of E1. It combines M-183, M-185, M-186, and the dyadic Hilbert calculation. The resulting restricted Jacobi product is a new necessary condition, but the bounded audit below finds no exclusions through bound 200.
+**Status:** exact conditional no-go theorem for this Hilbert pairing. It combines M-183, M-185, M-186, and the dyadic Hilbert calculation. Once the local valuation parity is used, the exceptional correction is identically trivial, so the global product adds no obstruction even when gcd(N,Q)>1.
 
 ## 1. Setup
 
@@ -101,7 +101,7 @@ The full product before removing the exceptional primes is already 1 by the arit
 =1.
 \tag{7}
 \]
-Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and E1 gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). \(\square\)
+Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and E1 gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). Since every exceptional exponent (s_p) is even, (2) is automatic. Equivalently, the actual common-prime Hilbert contribution in M-186 agrees with the unrestricted factor ((H/W_1|p)^{s_p}) even in the exceptional case. Thus the full Hilbert product, over all odd primes and including common primes, is exactly the same product as in M-184 and cancels to the known mod-8 identity. \(\square\)
 
 ## 3. Exact bounded audit
 
@@ -113,7 +113,7 @@ For every Master-Hit through parameter bound 200, factor Q and N, identify prime
 | 150 | 462 | 2 | 2 | 0 |
 | 200 | 698 | 2 | 2 | 0 |
 
-The only exceptional occurrences are:
+The only exceptional occurrences in the bounded Master-Hit enumeration are:
 \[
 (a,b,m,n)=(21,8,99,70),\quad p=17,\quad
 s_p=1,\ e_p=2,\quad
@@ -125,10 +125,10 @@ and
 s_p=1,\ e_p=2,\quad
 \left(\frac{H/W_1}{17}\right)=1.
 \]
-Thus the new global condition is satisfied in both observed cases. This finite check does not establish that it is automatic.
+Both have odd (s_p=1), so both already fail the local E1 valuation-parity condition (v_p(R/H)equiv0\pmod2). The absence of a Jacobi failure is not evidence for a new obstruction; the proof above shows that the exceptional correction is automatically trivial for every hypothetical E1 solution.
 
 ## 4. Research consequence
 
-M-184's Hilbert product was previously evaluated only on the coprime stratum. M-186 now supplies the common-prime local factors, and M-187 isolates exactly what remains after the known mod-8 cancellation: the restricted Jacobi character over primes p|R with \(v_p(Q)<v_p(N)\).
+M-184's cancellation on the coprime stratum extends to all common-prime cases. M-186 gives the common-prime local factors; M-187 shows that the only apparent correction occurs when (p|R) and (s_p<e_p), but then E1 itself forces (s_p) even. The correction is therefore 1 term by term.
 
-This is more precise than the unrestricted product, which is forced by the existing mod-8 condition. It is not yet a contradiction. The next question is whether the exceptional set has a structural characterization that forces an individual factor or the whole restricted product to be nontrivial, or whether a different prime ideal pairing is needed. No E1 proof is claimed.
+Conclusion: this particular quadratic Hilbert pairing contributes no obstruction beyond the already-known mod-8 condition, globally and not merely on gcd(N,Q)=1. The next search must use a different global character, a higher-power residue symbol, or a descent retaining more than quadratic Hilbert data. No E1 proof is claimed.
