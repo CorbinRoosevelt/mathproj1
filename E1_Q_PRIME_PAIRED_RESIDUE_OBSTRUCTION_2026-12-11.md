@@ -4,6 +4,9 @@
 **Claim:** M-185  
 **Status:** exact necessary condition for E1, complementary to M-183's N-prime test; exact bounded audit through parameter bound 200. It is not a proof of E1.
 
+**Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
+
+
 ## 1. Setup
 
 Let
@@ -29,7 +32,7 @@ The exact identities are
 RL=(W_1U_2)^2+(U_1V_2)^2,\qquad
 R+L=2W_1W_2,\qquad R-L=2V_1V_2.
 \]
-On a Master-Hit, E1 requires \(r,\ell\) to be integer squares.
+On a Master-Hit, the counterexample hypothesis requires \(r,\ell\) to be integer squares.
 
 ## 2. Prime support of Q
 
@@ -62,11 +65,11 @@ RL=W_1^2W_2^2-V_1^2V_2^2
 
 ## 3. Theorem (M-185): paired residue conditions
 
-Assume E1. Let \(p\) be any odd prime divisor of Q with \(p\nmid N\). Then
+Assume a hypothetical counterexample to Conjecture E1. Let \(p\) be any odd prime divisor of Q with \(p\nmid N\). Then
 \[
 p\nmid H R L,
 \]
-and both normalized roots are p-adic units. E1 therefore forces
+and both normalized roots are p-adic units. the counterexample hypothesis therefore forces
 \[
 \boxed{
 \left(\frac{R/H}{p}\right)
@@ -169,8 +172,8 @@ python3 e1_all_prime_root_square_sieve.py 200.
 ## 5. Research consequence
 
 M-183 and M-185 give a symmetric primewise picture:
-- at \(p\mid N,\ p\nmid Q\), E1 forces Q to be a quadratic residue modulo p (and in fact forces both normalized roots to be residues);
-- at \(p\mid Q,\ p\nmid N\), E1 forces N to be a quadratic residue modulo p (and both normalized roots to be residues);
+- at \(p\mid N,\ p\nmid Q\), the counterexample hypothesis forces Q to be a quadratic residue modulo p (and in fact forces both normalized roots to be residues);
+- at \(p\mid Q,\ p\nmid N\), the counterexample hypothesis forces N to be a quadratic residue modulo p (and both normalized roots to be residues);
 - at common primes \(p\mid NQ\), the leading-unit p-adic conditions of M-183 apply.
 
 The coprime-stratum Hilbert product in M-184 aggregates these local data and cancels to the known mod-8 condition. The remaining obstruction, if this route is to succeed, must use finer prime-by-prime compatibility than that aggregate quadratic character, or retain the common-prime leading-unit data. No E1 proof is claimed.
