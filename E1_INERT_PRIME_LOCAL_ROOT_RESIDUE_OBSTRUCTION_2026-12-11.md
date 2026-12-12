@@ -1,0 +1,170 @@
+# E1 inert-prime local square obstruction
+
+**Date:** 2026-12-11  
+**Claim:** M-181  
+**Status:** exact necessary local condition for E1 at every inert prime dividing the second Euclid difference, plus a bounded reproducible audit. This is an adaptive prime test, not a proof of E1.
+
+## 1. E1 root factorization
+
+Use
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\]
+\[
+U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2.
+\]
+Put
+\[
+q_B=\gcd(W_2,V_1),\quad q_C=\gcd(W_1,V_2),\quad H=q_Bq_C,
+\]
+\[
+R=W_1W_2+V_1V_2,\qquad L=W_1W_2-V_1V_2.
+\]
+For a Master-Hit, E1 is equivalent to
+\[
+\boxed{R/H=r_+^2,\qquad L/H=r_-^2,\qquad \gcd(r_+,r_-)=1.}
+\tag{1}
+\]
+Define the second-parameter difference
+\[
+N=V_2^2-U_2^2.
+\]
+
+## 2. The inert-prime theorem
+
+**Theorem (M-181).** Let \(p\equiv7\pmod8\) be an odd prime dividing \(N\). Then
+\[
+p\nmid H R L.
+\]
+Consequently, if E1 holds, both normalized root factors must be quadratic residues modulo p:
+\[
+\boxed{
+\left(\frac{R/H}{p}\right)=
+\left(\frac{L/H}{p}\right)=1.
+}
+\tag{2}
+\]
+In particular,
+\[
+\boxed{
+\left(\frac{a^4+b^4}{p}\right)=1.
+}
+\tag{3}
+\]
+
+**Proof.** Since \(\gcd(U_2,V_2)=1\) and \(p\mid V_2^2-U_2^2\), p divides neither \(U_2\) nor \(V_2\). Thus
+\[
+W_2^2=U_2^2+V_2^2\equiv2V_2^2\not\equiv0\pmod p,
+\]
+so p does not divide \(W_2\). It follows that p does not divide \(q_B=\gcd(W_2,V_1)\); and since p does not divide \(V_2\), it does not divide \(q_C=\gcd(W_1,V_2)\). Hence \(p\nmid H\).
+
+Next suppose p divides \(R\) or \(L\). Since p divides neither \(W_2\) nor \(V_2\), the relation
+\[
+W_1W_2\equiv\pm V_1V_2\pmod p
+\]
+shows that p cannot divide \(V_1\): otherwise it would divide \(W_1\), contradicting \(\gcd(W_1,V_1)=1\). It also cannot divide \(W_1\). We may therefore divide by \(V_1W_2\), obtaining
+\[
+\left(\frac{W_1}{V_1}\right)^2
+\equiv\left(\frac{V_2}{W_2}\right)^2
+\equiv\frac12\pmod p.
+\]
+Since \(W_1^2=U_1^2+V_1^2\), this forces
+\[
+\left(\frac{U_1}{V_1}\right)^2\equiv-\frac12\pmod p.
+\]
+But for p≡7 mod8, \((2/p)=1\) and \((-1/p)=-1\), so \((-1/2/p)=-1\). Contradiction. Thus p divides neither R nor L.
+
+If (1) holds, both R/H and L/H are integer squares. Since p is coprime to H,R,L, their residues are nonzero squares, proving (2). Finally,
+\[
+\begin{aligned}
+RL
+&=(W_1W_2)^2-(V_1V_2)^2\\
+&\equiv V_2^2(2W_1^2-V_1^2)\\
+&=V_2^2(2U_1^2+V_1^2)\\
+&=2V_2^2(a^4+b^4)\pmod p.
+\end{aligned}
+\]
+By (2), RL is a square modulo p; \(V_2^2\) is a nonzero square and \((2/p)=1\). Hence (3). \(\square\)
+
+## 3. A quadratic-residue symbol in Q(sqrt(2))
+
+The full condition (2) has a useful number-field form. Since p≡7 mod8, 2 is a square modulo p. Let
+\[
+\omega_p=W_2/V_2\pmod p,\qquad \omega_p^2=2,
+\]
+and let
+\[
+\mathfrak p_p=(p,\sqrt2-\omega_p)
+\]
+be the corresponding prime of \(\mathbb Z[\sqrt2]\). It divides
+\[
+\theta=W_2-V_2\sqrt2,\qquad
+N_{\mathbb Q(\sqrt2)/\mathbb Q}(\theta)=U_2^2-V_2^2=-N.
+\]
+Set
+\[
+\alpha=V_1+W_1\sqrt2.
+\]
+Then
+\[
+R/V_2\equiv\alpha\pmod{\mathfrak p_p}.
+\]
+Thus the R-side of (2) is equivalently
+\[
+\boxed{
+\left(\frac{\alpha}{\mathfrak p_p}\right)
+=
+\left(\frac{V_2H}{p}\right).
+}
+\tag{4}
+\]
+This places the inert-prime E1 test on the prime ideals selected by the factorization of \(W_2-V_2\sqrt2\). Multiplying (4) over these primes suggests a quadratic-reciprocity approach in \(\mathbb Q(\sqrt2)\). The p≡1 mod8 factors of N, common factors of alpha and theta, and the 2-adic contribution still need to be controlled; no global reciprocity contradiction is established.
+
+## 4. Exact bounded audit
+
+The companion script e1_inert_prime_local_square_sieve.py enumerates primitive opposite-parity Euclid pairs with each parameter at most 100, tests the master-square condition exactly, factors N by trial division, and applies (2) at every p≡7 mod8 dividing N.
+
+| Exact bounded test | Count |
+|---|---:|
+| Primitive Euclid pairs | 2,040 |
+| Master-Hits | 270 |
+| Master-Hits with at least one p≡7 mod8 dividing N | 264 |
+| Master-Hits with no such inert prime | 6 |
+| Fail the weaker product condition (3) somewhere | 222 |
+| Pass the weaker product condition everywhere | 42 |
+| Fail the full two-root condition (2) somewhere | 250 |
+| Pass the full two-root condition everywhere | 14 |
+| Pass (3) but fail the full condition (2) | 28 |
+
+The 14 survivors are survivors of this *local test only*, not E1 solutions. For example,
+\[
+(a,b,m,n)=(15,4,91,80),\quad H=1,\quad N=208455439
+\]
+has the single inert prime \(p=31\) in N, and both normalized factors are quadratic residues modulo 31, although R/H and L/H are not both integer squares.
+
+A sample failure is
+\[
+(a,b,m,n)=(6,5,8,5),\quad N=4879.
+\]
+Here p=71 divides N and one of R/H,L/H is a nonresidue modulo 71, so E1 is ruled out for this Master-Hit by M-181.
+
+These are finite computational observations only. They do not prove that every Master-Hit fails the inert-prime test.
+
+## 5. E1 research significance and next target
+
+M-180 routes every p≡7 prime dividing N into exactly one of the weighted factors \(K_+=VE+UG\) or \(K_-=VE-UG\), with
+\[
+\sum_{p\equiv7(8)}v_p(K_{\rm sel(p)})
+\equiv\mathbf1_{\{C>A\}}\pmod2.
+\]
+M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots.
+
+The next global target is to combine (4) over the selected prime ideals of \(W_2-V_2\sqrt2\), while incorporating the p≡1 factors and the 2-adic term. The bounded survivors show that the p≡7 conditions alone are not sufficient. No E1 proof or perfect-cuboid nonexistence result is claimed.
+
+## 6. Dependencies
+
+- M-44: E1 equivalence to the two coprime square factors R/H and L/H.
+- M-111: aggregate p≡7 parity of \(V_2^2-U_2^2\).
+- M-180: primewise signed allocation of every inert exceptional prime to K+ or K−.
+- E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md: fixed-modulus and parameter-product local tests.
+- e1_inert_prime_local_square_sieve.py: exact reproducible bound-100 audit.
