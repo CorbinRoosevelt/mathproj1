@@ -178,7 +178,7 @@ v_{113}(U_2-V_2)
 =v_{113}(m^2-2m-1)=s.
 \tag{1}
 \]
-Set \(n=1\). Both Euclid pairs are now genuine primitive, opposite-parity integer pairs; only the diagonal square root \(T\) below is taken in \(\mathbb Z_{113}\).
+Set \(n=1\). Both Euclid pairs are now genuine primitive, opposite-parity integer pairs; the master root (T) and the required E1 roots are taken in (mathbb Z_{113}).
 
 The two Euclid pairs are
 \[
