@@ -539,7 +539,7 @@
       "statement": "The original uncorrected M-143 formula is valid only when the balanced-overlap factor B=1; its universal replacement is M-171: C=D^9 Omega^9 Delta^4 Z^3 R^4 B, with sf(C)=sf(D Omega Z B).",
       "status": "superseded",
       "scope": "Historical baseline formula; superseded as a universal statement by M-171. The no-balanced-overlap specialization remains valid. The M-153 proof gap is repaired by M-171's explicit balanced-prime correction.",
-      "evidence": "Complete hand proof by exact prime valuations. The companion local audit passed 1,600 unequal diagonal-support pairs, 1,260 matching-support triples, and 40 singleton-D profiles. This is a bounded regression, not a cuboid search or a formal proof.",
+      "evidence": "The original no-balanced-overlap primewise calculations are retained as a special case. The universal proof, including the balanced-prime contribution, is M-171: for each p in P_bal the missing exponent is 12 min(c_p,alpha_p)+3 min(2c_p,alpha_p), giving the factor B. The original bounded audit is only a local transcription regression, not the universal proof.",
       "depends_on": [
         "M-75",
         "M-116",
