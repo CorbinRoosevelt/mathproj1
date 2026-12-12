@@ -35,7 +35,7 @@ This is not a marginal case: it includes both (r=s) and unequal valuations of th
 
 For a singleton-supported prime, the same separation occurs when its lone endpoint valuation is even: it counts as an edge prime but is absent from (N).
 
-M-25's edge-support statement does not repair the gap. It says where primes of (N) may occur; it does not say that every prime divisor of an edge occurs in (N), nor does it give a lower bound for any (N_i). M-173 likewise records only the parity of the valuation leader. It cannot recover primes whose endpoint valuations have the same parity.
+M-25's edge-support statement does not repair the gap. It says where primes of (N) may occur; it does not say that every prime divisor of an edge occurs in (N), nor does it give a lower bound for any (N_i). M-173 records the parity of the larger endpoint valuation, not merely the M-18 mismatch bit. Thus an equal-odd atom prime can still appear in the M-173 quotient through the P-factor, even though it is absent from N. But an equal-even atom prime is absent from both N and the M-173 quotient.
 
 Thus:
 \[
