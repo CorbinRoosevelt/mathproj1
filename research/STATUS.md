@@ -213,7 +213,7 @@ For each odd prime p|D, the M-83 weighted star and the physical six-atom support
 
 ## M-156 — balanced-prime sign transfer to the secondary Euclid pair
 
-The M-153/M-154 balanced prime p|U₂W₁, p∤U₁V₁V₂ is globally assigned to exactly one secondary Euclid factor. M-39/M-40 give the primitive triple (s/h,t/h,U₁U₂/h), h=gq_A, with Euclid parameters r′,s′. Since p∤h and v_p(U₂)=u, exactly one of r′−s′, r′+s′ has valuation u. M-154's sign η=δε selects it: η=+1 iff p^u||r′−s′, η=−1 iff p^u||r′+s′. In the E1 case, M-148 says such p outside g is invisible to both E1 roots r₊,r₋; the secondary Euclid pair is a distinct channel. Hand proof. Underlying Euclid parametrization is classical; candidate-new cuboid-specific sign-transfer synthesis only. This does not exclude balanced primes or repair M-143/M-144 globally. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
+The M-153/M-154 balanced prime p|U₂W₁, p∤U₁V₁V₂ (physical v,x_E) is assigned to exactly one secondary Euclid factor. M-39/M-40 give (r′−s′)(r′+s′)=A/q_A; M-154's sign η=δε selects the factor. Swapping the two primitive Euclid pairs gives the symmetric u,x_F result with its own swapped sign η*. The balanced e,x_G atom is not in this secondary pair because p∤A/q_A. All balanced primes remain invisible to both E1 roots, while M-142 gives their 3c contribution to W. This does not exclude balanced primes or prove E1. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
 
 ## M-155 — area/triple-incidence parity closure
 
