@@ -33,10 +33,6 @@
       "scope": "Universal odd-prime squareclass transfer for every hypothetical primitive positive perfect cuboid, obtained from five primitive Pythagorean triangles and Cipollini's explicit genus-five elliptic-half Kummer formulas. Balanced e,x_G specialization is conditional on that local profile. No E1 proof, construction, or unrestricted nonexistence result.",
       "evidence": "For a primitive Pythagorean triple, hypotenuse plus its even leg is a square and hypotenuse plus its odd leg is twice a square. Apply this to (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D), whose common gcds are v,e,q_B,q_C,q_A respectively. The selected legs B,B,B,E,G have parities even, variable, even, odd, even after primitive normalization, giving the stated 2-factors. Substitute the five resulting odd-prime squareclasses and epsilon_EG into M-27's exact Kummer-half formulas. For balanced e,x_G, v_p(B)=v_p(C)=c, v_p(G)=c+alpha, while A,E,D are p-units; hence only B+G has positive valuation, exactly c.",
       "depends_on": [
-        "M-27",
-        "M-29",
-        "M-30",
-        "M-77",
         "M-78",
         "M-166",
         "M-178"
