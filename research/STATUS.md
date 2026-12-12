@@ -1,5 +1,9 @@
 ## X(8) product quotient / B-star cover comparison
 
+Added and extended [X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md). Horie–Yamauchi identify the cuboid surface through the diagonal quotient of X(8)×X(8), and their modular-form decomposition shows all simple factors of J(X(8)) are CM. The displayed master-fiber and X(8) sign covers differ by a branch-involution invariant. More strongly, for any primitive positive Pythagorean triple (U,V,W), all three pair-character elliptic quotients of C_{U,V,W} have rational non-integral j-invariants: an odd prime divides one coordinate of every pair, and the j numerator is a unit at that prime. Hence the genus-five master Jacobian is not isogenous over C to J(X(8)). This is a full-Jacobian exclusion only; selected-factor correspondences and the X(8)×X(8) product-quotient route remain open. No E1/perfect-cuboid obstruction.
+
+
+
 Added [X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md). Horie–Yamauchi identify the cuboid surface over Q(i) as a quotient of X(8)×X(8), with X(8) a fixed genus-five modular curve, and determine the rank-64 Picard Galois module. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic: the master fiber has a base involution swapping all three inertia pairs, while no Möbius involution of the displayed X(8) base swaps {0,∞}, {±1}, and {±i} pairwise. More strongly, the (3,4,5) master fiber has an elliptic quotient with non-CM j-invariant 13027640977/21609, whereas the simple isogeny factors of J(X(8)) are CM; hence the two genus-five Jacobians are not isogenous over C. The correct surface-level target remains the diagonal quotient of H1(X(8))⊗H1(X(8)), not the rank-40 moving family local system. No E1 or perfect-cuboid obstruction.
 
 
