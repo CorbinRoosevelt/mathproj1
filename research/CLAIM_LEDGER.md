@@ -344,7 +344,7 @@ sum_{Kinmathcal H_9}v_p(K)=3max_{Kinmathcal H_9}v_p(K).
 ]
 Equivalently, (operatorname{lcm}(mathcal H_9)=DZ) and (prod_{Kinmathcal H_9}K=operatorname{lcm}(mathcal H_9)^3=(DZ)^3).
 
-**Evidence/status.** Exact hand proof. The D-side is M-121's diagonal-prime law. The new Z-side uses M-124's (gcd(x_E,x_F,x_G)=1): if the p-valuations are ((alpha,eta,gamma)), at least one is zero; the face valuations are ((gamma,eta,alpha)), and the matching valuations are ((alpha+eta,alpha+gamma,eta+gamma)). The one-coordinate and two-coordinate cases give occupancy 3 and 5, respectively, with total valuation three times the maximum. Combining the two coprime regimes proves the cube-LCM identity.
+**Evidence/status.** Exact hand proof. The D-side is M-121's diagonal-prime law. The new Z-side uses M-124's (gcd(x_E,x_F,x_G)=1): if the p-valuations are ((alpha,\beta,gamma)), at least one is zero; the face valuations are ((gamma,\beta,alpha)), and the matching valuations are ((alpha+\beta,alpha+gamma,\beta+gamma)). The one-coordinate and two-coordinate cases give occupancy 3 and 5, respectively, with total valuation three times the maximum. Combining the two coprime regimes proves the cube-LCM identity.
 
 **Literature assessment.** Targeted primary-source checks of Plick (2017), Roberts (2010), Korec (1992), Colman (1994), and the AMRAL 2026 common-hypotenuse papers did not locate the nine-entry normalized valuation trichotomy or cube-LCM law. Candidate-new synthesis relative to the inspected corpus; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.
 
