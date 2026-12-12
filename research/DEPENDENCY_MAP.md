@@ -1015,3 +1015,12 @@ Thus the two late aggregates are exactly rational-square equivalent; \(\Pi_{18}\
 ## Cross-theorem: six-leg product versus 81-entry area–hypotenuse cross-gcd energy
 
 M-142/M-139/M-175 give \([\mathcal L_6]=[2N]\), while M-171 gives \([\mathscr C]=[D\Omega Z\mathcal B]\). Therefore \([\mathcal L_6/\mathscr C]=[2ND\Omega Z\mathcal B]\). On a balanced prime with atom valuation \(c\) and normalized face-hypotenuse valuation \(\alpha\), the local quotient parity is \(\alpha+\min(2c,\alpha)\), which is zero for \(\alpha\le2c\) and \(\alpha\bmod2\) for \(\alpha>2c\). This is a dependent cross-network identity; it adds no independent restriction. Full derivation: `SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md`.
+
+
+## Cross-theorem: M-111 inert fifth-half channel is disjoint from the M-133 face-overlap core
+
+Let (R=r_{EF}r_{EG}r_{FG}). M-133 gives (p\mid R\Rightarrow p\equiv1\pmod8). M-111 gives the orientation-sensitive parity
+\[
+\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv\mathbf1_{C>A}\pmod2,
+\]
+and M-90 transfers this parity to (K_{UV}^+K_{UV}^-), since their quotient is (B^2). Therefore the squarefree (7\bmod8) support of the exceptional fifth-half pair is coprime to (R), and is nontrivial iff (C>A). This is a residue-class separation, not full coprimality of the exceptional factor with (R): the (1\bmod8) part may overlap, and primes dividing (B) are not excluded. Full note: `FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md`.
