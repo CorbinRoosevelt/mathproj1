@@ -28,10 +28,10 @@
   "claims": [
     {
       "id": "M-187",
-      "statement": "Assume E1. Let E={p: p|Q, p|R, v_p(Q)<v_p(N)}. Global Hilbert reciprocity for γ=α/((1+√2)H) and θ=W₂−V₂√2, combined with M-183/M-185/M-186 and the mod-8 identity, forces ∏_{p∈E}(H/W₁|p)^{v_p(Q)}=1.",
+      "statement": "Assume E1. For γ=α/((1+√2)H) and θ=W₂−V₂√2, the full Hilbert reciprocity product over K=Q(√2), including all odd common primes p|NQ, equals the unrestricted product (2/W₂)(−N/H)(H W₁/Q), which is already 1 by the known mod-8 identity. The only apparent exceptional correction occurs for p|R with v_p(Q)<v_p(N), but there v_p(Q)=v_p(R) is even by E1, so the correction is termwise 1. Thus this quadratic Hilbert pairing yields no new E1 obstruction on any stratum.",
       "status": "hand_proof_in_scope",
-      "scope": "Exact conditional global Jacobi-symbol constraint on the exceptional common-prime set. The unrestricted Hilbert product cancels to the known mod-8 identity; M-187 isolates the omitted common-prime factors. No E1 proof follows.",
-      "evidence": "At p|Q, p∤N, M-185 gives local Hilbert contribution (H/W₁|p)^{v_p(Q)}. At p|N, p∤Q, M-183 makes the contribution 1. At common p|NQ, M-186 gives contribution 1 exactly when p|R and v_p(Q)<v_p(N), and otherwise (H/W₁|p)^{v_p(Q)}. At q|H the product is (−N/H), and at 2 it is (2/W₂). Global Hilbert reciprocity gives the full unrestricted Q-Jacobi factor with the exceptional factors omitted. The unrestricted product (2/W₂)(−N/H)(H W₁/Q) is already 1 by (NQ/H)=(2/H), H≡1 mod4, quadratic reciprocity, and E1's W₁W₂/H≡1 mod8. Therefore the exceptional product must be 1.",
+      "scope": "Exact conditional no-go theorem: extends M-184's Hilbert-product cancellation from gcd(N,Q)=1 to all common-prime cases. No E1 proof follows.",
+      "evidence": "At p|Q, p∤N, M-185 gives local Hilbert contribution (H/W₁|p)^{v_p(Q)}. At p|N, p∤Q, M-183 makes the contribution 1. At common p|NQ, M-186 gives contribution 1 exactly when p|R and v_p(Q)<v_p(N), and otherwise (H/W₁|p)^{v_p(Q)}. At q|H the product is (−N/H), and at 2 it is (2/W₂). Global Hilbert reciprocity gives the full unrestricted Q-Jacobi factor with the exceptional factors omitted. The unrestricted product (2/W₂)(−N/H)(H W₁/Q) is already 1 by (NQ/H)=(2/H), H≡1 mod4, quadratic reciprocity, and E1's W₁W₂/H≡1 mod8. Therefore the exceptional product must be 1. For the apparent exceptional set E={p|Q,R: s=v_p(Q)<e=v_p(N)}, the valuation rule gives v_p(R)=s. E1 requires v_p(R/H) even, and p∤H, hence s is even. Therefore the omitted factor (H/W₁|p)^s is itself 1 at each exceptional p. The global product is fully automatic.",
       "depends_on": [
         "M-183",
         "M-184",
@@ -43,9 +43,7 @@
         "E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md"
       ],
       "gaps": [
-        "The restricted Jacobi product is +1 in all exceptional cases found through parameter bound 200; no bounded exclusion has yet been obtained.",
-        "A structural evaluation of the exceptional set or its Jacobi character is still missing.",
-        "No E1 proof or perfect-cuboid nonexistence result follows."
+        "This specific quadratic Hilbert pairing is exhausted and gives no new obstruction; progress requires a different global character, a higher-power residue symbol, or a descent retaining more information than quadratic Hilbert symbols."
       ]
     },
     {
