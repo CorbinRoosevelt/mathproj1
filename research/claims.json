@@ -27,6 +27,27 @@
   ],
   "claims": [
     {
+      "id": "M-184",
+      "statement": "Assume E1 and gcd(N,Q)=1, where N=V₂²−U₂² and Q=a⁴+b⁴. Hilbert reciprocity for γ=(V₁+W₁√2)/((1+√2)H) and θ=W₂−V₂√2 yields 1=(2/W₂)(−N/H)(HW₁/Q). Quadratic reciprocity and the identities (NQ/H)=(2/H), W₁W₂/H≡1 mod8, and H≡1 mod4 reduce this condition to 1=1. Thus this Hilbert product gives no new obstruction on the coprime stratum.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact conditional no-go theorem for the Hilbert-reciprocity product on the stratum gcd(N,Q)=1. It identifies the cancellation with the existing E1 mod-8 condition; it does not address common prime ideals or prove E1.",
+      "evidence": "Set K=Q(√2), α=V₁+W₁√2, θ=W₂−V₂√2, ε=1+√2, γ=α/(εH). Under gcd(N,Q)=1, (α) and (θ) are coprime. E1 makes the local Hilbert symbols at primes dividing θ equal to 1; at primes dividing α their product is (H/W₁/Q); at primes above q|H their product is (−N/H). The dyadic symbol is (γ,θ)_λ=(2/W₂): θ/W₂∈1+π⁵O_{Kλ} is a square, and the Hilbert-symbol projection formula gives (N(α/ε),W₂)₂=(2Q,W₂)₂=(2/W₂). Infinite contributions vanish because γ is totally positive. Hilbert reciprocity gives the displayed product. Every prime divisor of H is 1 mod4, so H≡1 mod4. Primewise, (NQ/q)=(2/q) for q|qB and q|qC, hence (NQ/H)=(2/H). Quadratic reciprocity gives (H/Q)=(Q/H) and (W₁/Q)=(Q/W₁)=(2/W₁). E1 already gives W₁W₂/H≡1 mod8. The product therefore reduces to (2/H)(−2/H)=(−1/H)=1.",
+      "depends_on": [
+        "M-44",
+        "M-106",
+        "M-183"
+      ],
+      "source_files": [
+        "E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md",
+        "E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md"
+      ],
+      "gaps": [
+        "The argument assumes gcd(N,Q)=1 and does not handle common prime ideals when gcd(N,Q)>1.",
+        "The common-prime leading-unit cancellation and the associated local Hilbert symbols remain unresolved.",
+        "This particular global Hilbert pairing adds no obstruction on the coprime stratum; a different global character or descent is needed."
+      ]
+    },
+    {
       "id": "M-183",
       "statement": "Assume E1 and let p be any odd prime dividing N=V₂²−U₂². Then p≡1 or 7 mod8 and p∤H. If p∤Q=a⁴+b⁴, both normalized roots R/H,L/H are p-units and E1 forces both Legendre symbols to be +1. If p|Q, then p≡1 mod8, exactly one of R,L is divisible by p, the other divided by H is congruent to 2W₁W₂/H, and E1 forces that unit-root symbol to be +1 as well as the divisible root's full p-adic square criterion (even valuation and square leading unit).",
       "status": "hand_proof_in_scope",
