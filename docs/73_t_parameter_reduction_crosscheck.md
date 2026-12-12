@@ -114,3 +114,42 @@ Those are additional hypotheses in the repository's all-odd Kummer-(T) branch an
 **Not established:** a new local obstruction, a global descent, exclusion of the all-odd (T)-branch, or perfect-cuboid nonexistence. The chart does not improve the existing split-cubic/genus-one reduction unless it yields a genuinely new constraint from the coordinatewise elliptic squareclasses.
 
 **Next meaningful test:** rewrite all three coordinatewise identities ([1-t_i^2]=[t_jt_k]) in the (u,v,w) chart and check whether they yield a squareclass condition independent of the existing split-cubic quartic and the rational-circle conditions. If they merely reproduce those conditions, close this chart as a reparametrization and return to the global support bottleneck.
+
+
+## 5. Coordinatewise elliptic squareclasses in the (u,v,w) chart
+
+In the all-odd Kummer-(T) branch the three individual curve equations imply, for each permutation ({i,j,k}={1,2,3}),
+[
+1-t_i^2=ho_i^2t_jt_k,qquad ho_iinmathbb Q.
+]
+Choose the sign of (w) so that
+[
+t_1=(u+w)/2,qquad t_2=(u-w)/2,qquad t_3=(1-v)/u,
+quad w^2=u^2-4v.
+]
+Direct substitution gives
+[
+oxed{
+ho_1^2=
+rac{u(2-u^2-uw+2v)}{(u-w)(1-v)},qquad
+ho_2^2=
+rac{u(2-u^2+uw+2v)}{(u+w)(1-v)},
+}
+]
+and
+[
+oxed{
+ho_3^2=rac{u^2-(1-v)^2}{u^2v}.
+}
+]
+These are the explicit coordinatewise square tests in this chart. They are not consequences established here from the split-cubic discriminant and the rational-circle condition; they are the extra individual Kummer/elliptic input.
+
+Their product obeys
+[
+(ho_1ho_2ho_3)^2
+=rac{prod_i(1-t_i^2)}{(t_1t_2t_3)^2}
+=rac{AB}{q^2},
+]
+where (A=prod_i(1+t_i)), (B=prod_i(1-t_i)), and (q=t_1t_2t_3). In the full all-odd (T)-branch, (A) and (B) are both rational squares, so the product relation is automatic at the squareclass level. There are two independent coordinatewise squareclass conditions, not three independent ones.
+
+This calculation does not yet simplify those two conditions to a contradiction or to a lower-genus curve. It makes explicit where the extra arithmetic sits relative to the split-cubic chart.
