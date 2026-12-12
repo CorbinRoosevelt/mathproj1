@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "41c78c7e1e4cdf31ff1c3db1a9ce9293b4b2f09a",
-  "count": 546,
+  "snapshot_commit": "a1b0d76d70625628b6b282b3b8c30c8b17c0973e",
+  "count": 547,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2878,6 +2878,12 @@
       "category": "research_note"
     },
     {
+      "path": "SINGLETON_B_CANCELLATION_BIT_TRIANGLE_NETWORK_NONDETECTION_AUDIT_2026-12-11.md",
+      "blob_sha": "27a9247adb3ef70d55eb20b3a6be0597a086f611",
+      "size_bytes": 7947,
+      "category": "research_note"
+    },
+    {
       "path": "SINGULAR_MATCHING_FACE_CORE_DIAGONAL_ATOM_MOD8_THEOREM_2026-12-11.md",
       "blob_sha": "e59eb7b4ed810f7852cf7e2a8e27360564b85fc6",
       "size_bytes": 6456,
@@ -2905,6 +2911,12 @@
       "path": "SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md",
       "blob_sha": "e6d5c8056f0e248231733d029f994a19abab778f",
       "size_bytes": 5789,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
+      "blob_sha": "727a3728c1d5db441120296b384dedf13599caed",
+      "size_bytes": 8838,
       "category": "research_note"
     },
     {
@@ -3272,12 +3284,6 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
-    },
-    {
-      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
-      "blob_sha": "727a3728c1d5db441120296b384dedf13599caed",
-      "size_bytes": 8838,
-      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
