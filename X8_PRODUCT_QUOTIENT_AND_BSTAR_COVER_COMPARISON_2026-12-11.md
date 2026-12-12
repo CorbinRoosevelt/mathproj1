@@ -101,3 +101,30 @@ A match would give a candidate algebraic correspondence channel; a mismatch woul
 - **Derived here:** the explicit no-isomorphism test for the two *displayed deck-cover structures* using the base-involution/branch-pair argument.
 - **Still candidate-new:** the four-star relative family over the cuboid surface and its induced rank-40 equivariant local system, subject to a broader literature search.
 - **Not proved:** an \(\operatorname{Aut}(S)\)-equivariant Picard/Jacobian correspondence, a splitting of the automorphism extension, a new Selmer condition, E1, or perfect-cuboid nonexistence.
+
+
+## 6. A concrete fiberwise Jacobian-isogeny test also fails
+
+There is a sharper test than comparing the six abstract character labels. For the master Pythagorean triple \((U,V,W)=(3,4,5)\), the pair-character quotient associated with \(U,V\) is
+\[
+E_{34}:\quad z^2=(\tau^2+9)(\tau^2+16).
+\]
+Its four branch points are \(\pm3i,\pm4i\), so a Legendre parameter is
+\[
+\lambda=\left(\frac{4-3}{4+3}\right)^2=\frac1{49}.
+\]
+Consequently
+\[
+j(E_{34})
+=256\frac{(1-\lambda+\lambda^2)^3}{\lambda^2(1-\lambda)^2}
+=\frac{13027640977}{21609}.
+\]
+This is rational but not an integer, hence is not an algebraic integer. A CM elliptic curve has an algebraic-integer \(j\)-invariant, so \(E_{34}\) is non-CM.
+
+By contrast, Horie–Yamauchi's explicit decomposition of \(S_2(\Gamma(8))\) (§3) is built from \(f_{32}\), its oldform \(f_{32}(2\tau)\), \(f_{64}\), and the conjugate pair \(g_{64,\pm2i}\). They identify \(f_{32},f_{64}\) as CM by \(\mathbb Q(i)\) and \(g_{64,\pm2i}\) as CM by \(\mathbb Q(\sqrt{-2})\). Thus the simple isogeny factors of \(J(X(8))\) are CM (the \(g\)-pair contributes the corresponding CM abelian-surface piece). In particular \(J(X(8))\) has no non-CM elliptic isogeny factor.
+
+Since \(E_{34}\) is an elliptic quotient of \(C_{3,4,5}\), Poincaré reducibility makes it an elliptic isogeny factor of \(J(C_{3,4,5})\). Therefore
+\[
+\boxed{J(C_{3,4,5})\not\sim_{\mathbb C}J(X(8)).}
+\]
+This rules out a naive fiberwise full-Jacobian isogeny between this master fiber and the fixed modular curve. It does not rule out correspondences between selected non-isogenous factors after a base change, a correspondence involving \(X(8)\times X(8)\), or a different special master fiber. The calculation is a concrete negative test, not a statement that no Picard/Jacobian correspondence exists for the surface.
