@@ -1,3 +1,20 @@
+## M-185 combined N- and Q-prime E1 local audit
+
+The updated e1_all_prime_root_square_sieve.py tests M-183's full p-adic square criterion at every odd p|N and, for every odd p|Q=a⁴+b⁴ with p∤N, tests both unit-root Legendre symbols (R/H|p) and (L/H|p). At common primes p|Q,N, the full M-183 test is used. The Q-side test follows from RL≡−W₁²N (mod p), p≡1 (mod 8), and p∤H.
+
+| Exact run | Bound 100 | Bound 150 | Bound 200 |
+|---|---:|---:|---:|
+| Master-Hits | 270 | 462 | 698 |
+| Odd p occurrences over Q | 481 | 834 | 1,338 |
+| Common p occurrences p|Q,N | 38 | 60 | 91 |
+| Disjoint p occurrences p|Q, p∤N | 443 | 774 | 1,247 |
+| Master-Hits failing a Q-prime test | 230 | 392 | 606 |
+| Master-Hits passing all Q-prime tests | 40 | 70 | 92 |
+| Master-Hits passing both N- and Q-prime families | 0 | 1 | 1 |
+| Master-Hits satisfying both global E1 square conditions | 0 | 0 | 0 |
+
+At bound 200, 592 Master-Hits fail both local families, 91 fail only the N-family, 14 fail only the Q-family, and one passes both. That one is (117,44,48,25), for which R/H=1679² but L/H=842209 is not square. This is exact bounded evidence, not a proof. Reproduce with python3 e1_all_prime_root_square_sieve.py 200.
+
 ## M-183 all-prime E1 root local-square audit
 
 The new `e1_all_prime_root_square_sieve.py` uses the correct Master-Hit norm (M=(V_1U_2)^2+(U_1V_2)^2), then tests the full p-adic square criterion for both (R/H,L/H) at every odd prime dividing (N=V_2^2-U_2^2). It distinguishes the common-prime case (p\mid a^4+b^4), where exactly one root is divisible and the other is congruent to (2W_1W_2/H).
