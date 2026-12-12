@@ -1,4 +1,20 @@
-## M-179 — universal physical-atom squareclasses in the genus-five half-Kummer graph\n\n**Question.** Are the six physical sums controlling Cipollini's elliptic-half Kummer images independent arithmetic quantities, or are most of their squareclasses already fixed by the cuboid's physical gcd atoms?\n\n**Answer.** Five are fixed globally at every odd prime. The primitive right triangles (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D) give [B+E]=[v], [B+G]=[e] or [2e], [B+D]=[q_B], [E+D]=[2q_C], and [G+D]=[q_A]. Thus the six sum-edge parity vector is (v,e,q_B,epsilon_EG,q_C,q_A), where epsilon_EG=v_p(E+G) mod 2 is the only exceptional coordinate. This is valid for every hypothetical primitive positive perfect cuboid and every odd prime, not merely the all-odd rank-two T branch or p|N_odd.\n\n**Balanced-prime consequence.** For p|e,x_G with c=v_p(e), alpha=v_p(x_G)>0, only B+G has positive valuation, exactly c. Hence the genus-five halves Q_UV and Q_VW have Kummer vectors (c,0,c) and (c,c,0), while Q_UW and Q_Sigma are trivial. The prime is invisible to both E1 roots and the secondary Euclid pair (M-178), but visible in the half-Kummer graph.\n\n**Proof/evidence.** Primitive Pythagorean parametrization gives hypotenuse+even-leg=square and hypotenuse+odd-leg=2*square. The five gcds of the listed triples are v,e,q_B,q_C,q_A. Substitution into M-27's exact Kummer-half formulas gives the universal transfer. The balanced e,x_G valuation profile gives v_p(B)=v_p(C)=c, v_p(G)=c+alpha, and A,E,D p-units, so B+G alone is divisible by p.\n\n**Limits.** The exceptional [E+G] class is not determined by the six atoms. The half-Kummer map is a necessary condition, not an obstruction; nontrivial Kummer classes of rational halves are allowed. No E1 proof or nonexistence conclusion.\n\n**Dependencies.** M-27, M-29, M-30, M-77, M-78, M-166, M-178.\n\nPrimary note: [M-179](../${note}).\n\n## Cross-theorem scan — K3 quotient does not determine the cross-gcd determinant bit
+## M-179 — universal physical-atom squareclasses in the genus-five half-Kummer graph
+
+**Question.** Are the six physical sums controlling Cipollini's elliptic-half Kummer images independent arithmetic quantities, or are most of their squareclasses already fixed by the cuboid's physical gcd atoms?
+
+**Answer.** Five are fixed globally at every odd prime. The primitive right triangles (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D) give [B+E]=[v], [B+G]=[e] or [2e], [B+D]=[q_B], [E+D]=[2q_C], and [G+D]=[q_A]. Thus the six sum-edge parity vector is (v,e,q_B,epsilon_EG,q_C,q_A), where epsilon_EG=v_p(E+G) mod 2 is the only exceptional coordinate. This is valid for every hypothetical primitive positive perfect cuboid and every odd prime, not merely the all-odd rank-two T branch or p|N_odd.
+
+**Balanced-prime consequence.** For p|e,x_G with c=v_p(e), alpha=v_p(x_G)>0, only B+G has positive valuation, exactly c. Hence the genus-five halves Q_UV and Q_VW have Kummer vectors (c,0,c) and (c,c,0), while Q_UW and Q_Sigma are trivial. The prime is invisible to both E1 roots and the secondary Euclid pair (M-178), but visible in the half-Kummer graph.
+
+**Proof/evidence.** Primitive Pythagorean parametrization gives hypotenuse+even-leg=square and hypotenuse+odd-leg=2*square. The five gcds of the listed triples are v,e,q_B,q_C,q_A. Substitution into M-27's exact Kummer-half formulas gives the universal transfer. The balanced e,x_G valuation profile gives v_p(B)=v_p(C)=c, v_p(G)=c+alpha, and A,E,D p-units, so B+G alone is divisible by p.
+
+**Limits.** The exceptional [E+G] class is not determined by the six atoms. The half-Kummer map is a necessary condition, not an obstruction; nontrivial Kummer classes of rational halves are allowed. No E1 proof or nonexistence conclusion.
+
+**Dependencies.** M-27, M-29, M-30, M-77, M-78, M-166, M-178.
+
+Primary note: [M-179](../${note}).
+
+## Cross-theorem scan — K3 quotient does not determine the cross-gcd determinant bit
 
 **Question.** Does the early M-20/M-94/M-100 common-twist quotient determine the later M-126 normalized determinant parity?
 
@@ -81,9 +97,14 @@ At such a prime the area valuation vector is \((0,c,c,c,c,c+\alpha,0,0,2c)\); ex
 \boxed{\gcd(N_{\rm odd},\prod\mathcal H_9)=\operatorname{rad}(D),\qquad
 \gcd(N_{\rm odd},\mathcal L_6)=N_{\rm odd}.}
 \]
-For (p\mid N_{\rm odd}), the nine-hypotenuse occupancy is zero if (p\nmid D), and three or four if (p\mid D); the product valuation in the latter case is (3v_p(D)).
+For (p\mid N_{\rm odd}), the nine-hypotenuse occupancy is zero if (p
+mid D), and three or four if (p\mid D); the product valuation in the latter case is (3v_p(D)).
 
-**Proof.** If (p\mid N_{\rm odd}) and (p\nmid D), then (p\nmid Z) by M-116/M-119 and (p\nmid q_X) because (q_X\mid D). Each face hypotenuse is (q_Xx_\bullet), each body hypotenuse divides (D), and each matching hypotenuse divides (Z); all nine are (p)-units. If (p\mid D), then (p\mid N_{\rm odd}) because (D) is odd, and M-139 gives (prod\mathcal H_9=(DZ)^3), with (p\nmid Z), so the product valuation is (3v_p(D)) and occupancy is three or four. This proves the gcd identity. M-107 gives the six-leg gcd identity.
+**Proof.** If (p\mid N_{\rm odd}) and (p
+mid D), then (p
+mid Z) by M-116/M-119 and (p
+mid q_X) because (q_X\mid D). Each face hypotenuse is (q_Xx_\bullet), each body hypotenuse divides (D), and each matching hypotenuse divides (Z); all nine are (p)-units. If (p\mid D), then (p\mid N_{\rm odd}) because (D) is odd, and M-139 gives (prod\mathcal H_9=(DZ)^3), with (p
+mid Z), so the product valuation is (3v_p(D)) and occupancy is three or four. This proves the gcd identity. M-107 gives the six-leg gcd identity.
 
 **Literature/evidence.** Targeted search and inspection of Leech (1981), Korec (1992), and Peschmann's master-tuple/E1 work found adjacent component results but no equivalent normalized-six-leg/nine-hypotenuse support intersection. Candidate-new cross-family packaging only; not an absolute priority claim.
 
@@ -141,7 +162,9 @@ Full note: [M-157](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026
 
 ## M-156 — balanced-prime secondary Euclid sign transfer
 
-For a hypothetical primitive perfect cuboid and an odd balanced prime \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\) (the physical \(v,x_E\) stratum), M-39/M-40 identify \((r'-s')(r'+s')=A/q_A\). M-154's sign \(\eta=\delta\epsilon\) puts the full exponent \(c_p\) in exactly one factor. Swapping the two primitive Euclid pairs proves the symmetric \(u,x_F\) case with its own swapped sign \(\eta^*\). The balanced \(e,x_G\) case does not enter this secondary pair because \(p\nmid A\). M-178 combines these allocations with the E1 roots through \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 itself does not exclude balanced primes.
+For a hypothetical primitive perfect cuboid and an odd balanced prime \(p\mid U_2W_1\), \(p
+mid U_1V_1V_2\) (the physical \(v,x_E\) stratum), M-39/M-40 identify \((r'-s')(r'+s')=A/q_A\). M-154's sign \(\eta=\delta\epsilon\) puts the full exponent \(c_p\) in exactly one factor. Swapping the two primitive Euclid pairs proves the symmetric \(u,x_F\) case with its own swapped sign \(\eta^*\). The balanced \(e,x_G\) case does not enter this secondary pair because \(p
+mid A\). M-178 combines these allocations with the E1 roots through \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 itself does not exclude balanced primes.
 
 ## M-155 — area/triple-incidence parity closure
 
@@ -157,7 +180,8 @@ The first equality is M-149/M-150 squareclass cancellation; the second is M-149'
 
 ## M-154 — balanced ordinary-edge simultaneous-square local compatibility
 
-For odd \(p\mid U_2W_1\) with \(p\nmid U_1V_1V_2\), the Master and space-diagonal radicands are automatically squares in \(\mathbb Z_p\). If global integer roots exist, unique signs satisfy \(v_p(t-\epsilon X)=2u\), \(v_p(s-\delta X)=2(u+w)\), and \(v_p(s-\delta\epsilon t)=2u\). Thus the balanced state cannot be eliminated by a one-prime local argument. M-171 later repairs M-143's aggregate identity by retaining the balanced profile; M-144/M-145 include the row/column consequences. M-154 itself is only the local compatibility result. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
+For odd \(p\mid U_2W_1\) with \(p
+mid U_1V_1V_2\), the Master and space-diagonal radicands are automatically squares in \(\mathbb Z_p\). If global integer roots exist, unique signs satisfy \(v_p(t-\epsilon X)=2u\), \(v_p(s-\delta X)=2(u+w)\), and \(v_p(s-\delta\epsilon t)=2u\). Thus the balanced state cannot be eliminated by a one-prime local argument. M-171 later repairs M-143's aggregate identity by retaining the balanced profile; M-144/M-145 include the row/column consequences. M-154 itself is only the local compatibility result. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
 
 ## M-153 — balanced ordinary-edge Z-support audit (gap repaired)
 
@@ -315,7 +339,8 @@ and
 \]
 Hence \(\gcd(H,r_+r_-)=\Delta_B\Delta_C\), and each \(\Delta_X\) splits as the product of two coprime factors \(\gcd(q_X,r_+)\gcd(q_X,r_-)\). Combining with M-140 gives \(\Delta=\Delta_A\gcd(H,r_+r_-)\), so the q_B/q_C portion of the 2-, 3-, and 4-fold nine-hypotenuse gcd energies is exactly the divisor visible in the E1 roots. If \(J=\gcd(H,\delta_{FB},\delta_{MF})\), then \(J\mid r_+r_-\); for every \(p\mid J\) on \(q_X\), the full \(p^{v_p(q_X)}\) lies in exactly one of \(r_+,r_-\), because \(v_p(D)\ge2v_p(q_X)\) and \(v_p(r_+r_-)=v_p(D)-v_p(q_X)\).
 
-**Evidence/status.** Exact hand proof. The identity \(S/H=r_+r_-\) follows from M-44's coprime Brahmagupta square split. For \(p\mid q_Bq_C\), \(p\nmid gq_{\text{other}}\), so \(v_p(S/H)=v_p(D)-v_p(q_X)=v_p(T)\); taking gcds with \(q_X\) proves the atomwise formula. M-128 gives the stronger \(D\)-leading inequality on resonance primes. M-54 supplies the local side selector. No computation or Lean formalization is claimed.
+**Evidence/status.** Exact hand proof. The identity \(S/H=r_+r_-\) follows from M-44's coprime Brahmagupta square split. For \(p\mid q_Bq_C\), \(p
+mid gq_{\text{other}}\), so \(v_p(S/H)=v_p(D)-v_p(q_X)=v_p(T)\); taking gcds with \(q_X\) proves the atomwise formula. M-128 gives the stronger \(D\)-leading inequality on resonance primes. M-54 supplies the local side selector. No computation or Lean formalization is claimed.
 
 **Literature assessment.** Direct inspection of Peschmann, arXiv:2604.28072, Theorem 2.2/Corollary 2.3, found the polynomial factorization \(f_1=RL\) and separate Gaussian-gcd square divisibilities; Peschmann, arXiv:2605.00573, Lemma 4.13/Conjecture 4.14, gives the canonical primitive sum-of-two-squares decomposition and E1 formulation. Neither source states the physical \(q_B,q_C\)-to-\(T\) gcd of the two Brahmagupta square roots or the Smith-resonance root allocation. Cipollini, arXiv:2609.14526, supplies the complete master-tuple reduction and a direct genus-five curve, but not these atomwise identities. Candidate-new cuboid-specific synthesis relative to these inspected sources, not an absolute priority certificate.
 
@@ -558,7 +583,8 @@ Every new result must get a stable ID, a scope, an evidence class, exact depende
 
 | K-07 | The current primitive-relation Kummer analysis covers generated rank-two configurations only; generated rank-three configurations require a separate argument | Scope limitation, hand-audited | Correct statement of method scope | A separate rank-three method is not yet available |
 
-| M-16 | Over \\(\\mathbb F_2\\), the three derived-triangle gcd-character rows are exactly the three physical edge-incidence rows added to the space-diagonal row; the edge/diagonal matrix has rank 3 and stacking the character rows leaves rank 3 | Exact binary-matrix row identities and Gaussian elimination from M-09/M-12 | Proved linear-algebra crosswalk; no new independent arithmetic obstruction | Beauville non-square and quarter-character inputs remain additional arithmetic; no global E1 obstruction |\n| M-15 | In the all-three-odd T branch, the residual square condition is equivalent to an explicit physical diagonal-sum identity and the denominator bound ABC·Z ∈ Z; the Euclid-factor product has an explicit square root and an even triangle-wise valuation parity law at every prime | Hand proof from M-12/M-13 and the all-odd T hyperbola | Equivalent form of the existing Kummer condition, not an independent obstruction | Cross-triangle gcds remain unknown; no branch is eliminated |
+| M-16 | Over \\(\\mathbb F_2\\), the three derived-triangle gcd-character rows are exactly the three physical edge-incidence rows added to the space-diagonal row; the edge/diagonal matrix has rank 3 and stacking the character rows leaves rank 3 | Exact binary-matrix row identities and Gaussian elimination from M-09/M-12 | Proved linear-algebra crosswalk; no new independent arithmetic obstruction | Beauville non-square and quarter-character inputs remain additional arithmetic; no global E1 obstruction |
+| M-15 | In the all-three-odd T branch, the residual square condition is equivalent to an explicit physical diagonal-sum identity and the denominator bound ABC·Z ∈ Z; the Euclid-factor product has an explicit square root and an even triangle-wise valuation parity law at every prime | Hand proof from M-12/M-13 and the all-odd T hyperbola | Equivalent form of the existing Kummer condition, not an independent obstruction | Cross-triangle gcds remain unknown; no branch is eliminated |
 | M-17 | In the all-three-odd Kummer-T branch, the exact denominator identity plus M-15's Euclid-factor square gives \\([N]=[m_1(m_1-n_1)m_2(m_2-n_2)n_3(m_3+n_3)]\\) after labeling the unique even-numerator triangle 3 | Exact substitution and multiplication of the two established square identities | Proved equivalent squareclass reformulation | Not an independent obstruction; atom-to-signed-factor incidence and cross-triangle gcd constraints remain open |
 | M-18 | The six atoms are exactly the six pairwise gcds of A,B,C,D; if p lies in lambda=gcd(L_r,L_s), then v_p(ABCD)=2v_p(lambda)+|v_p(L_r)-v_p(L_s)|, so p|N iff the valuation gap is odd; primes in no atom divide at most one length | Six gcd identities, pairwise coprimality, and right-triangle gcd lemma | Proved physical support criterion for odd-prime N support | Does not identify the half-angle index or signed Delta factor; p=2 excluded |
 
@@ -941,7 +967,8 @@ M-101 gives modular twist windows \(d_1\sim\{e,q_A\}\), \(d_2\sim\{u,q_B\}\), \(
 
 ## M-103 — E1 signatures in the modular exceptional-prime channels
 
-If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict its unique atom to \(e,q_B,v\). The E1 normalization support is \(000/111\) for \(e\) or \(v\), and \(010\) for \(q_B\); hence only \(000,010,111\) remain. At 3, all three E1 normalization gcds \(h_i=gq_i\) have equal valuation because \(3\nmid q_Aq_Bq_C\). See [M-103](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
+If 5 divides a fifth-factor weighted sum, M-92/M-75 restrict its unique atom to \(e,q_B,v\). The E1 normalization support is \(000/111\) for \(e\) or \(v\), and \(010\) for \(q_B\); hence only \(000,010,111\) remain. At 3, all three E1 normalization gcds \(h_i=gq_i\) have equal valuation because \(3
+mid q_Aq_Bq_C\). See [M-103](../LEGACY_X8_E1_EXCEPTIONAL_PRIME_SIGNATURES_2026-12-10.md).
 
 
 ## M-104 — independence audit of the cross-program connections
@@ -1019,7 +1046,8 @@ See [FIVE_PRIME_STAR_CONCENTRATION_2026-12-10.md](../FIVE_PRIME_STAR_CONCENTRATI
 
 ## M-114 — four-star product valuation constraint and decoder
 
-For each odd prime \(p\mid N_{\rm odd}\), define \(Q_X=\prod_{Y\ne X}L_{XY}\), the product of the three normalized matching-triangle legs incident to vertex \(X\). If the prime has singleton support at \(X\) with valuation \(r\), then
+For each odd prime \(p\mid N_{\rm odd}\), define \(Q_X=\prod_{Y
+e X}L_{XY}\), the product of the three normalized matching-triangle legs incident to vertex \(X\). If the prime has singleton support at \(X\) with valuation \(r\), then
 \[
 (v_p(Q_X),v_p(Q_Y),v_p(Q_Z),v_p(Q_W))=(3r,r,r,r).
 \]
@@ -1151,7 +1179,8 @@ Source: TWO_ADIC_QUARTER_CHARACTER_EIGHTEEN_NETWORK_CROSSWALK_2026-12-11.md.
 \[
 \gcd\!\left(\Gamma,\prod_{H\in\mathcal H_9}H\right)=\gcd(\Gamma,DZ)=1.
 \]
-For an odd \(p\mid\Gamma\) on (say) \(v=\gcd(A,B)\), M-142 gives \(v_p(\Gamma)=\min(\min(v_p(A),v_p(B)),|v_p(A)-v_p(B)|)>0\), so the endpoint valuations are unequal. Then \(v_p(E)=\min(v_p(A),v_p(B))=v_p(v)\), while \(F,G,D\) and all diagonal atoms are p-units; hence \(x_E=E/(vq_C),x_F,x_G\) and all nine hypotenuses are p-units. The prime 2 is absent from every primitive Pythagorean hypotenuse. M-171's balanced overlap primes instead have equal endpoint valuations, so \(p\nmid\Gamma\); in particular \(\gcd(\Gamma,\mathcal B)=1\).
+For an odd \(p\mid\Gamma\) on (say) \(v=\gcd(A,B)\), M-142 gives \(v_p(\Gamma)=\min(\min(v_p(A),v_p(B)),|v_p(A)-v_p(B)|)>0\), so the endpoint valuations are unequal. Then \(v_p(E)=\min(v_p(A),v_p(B))=v_p(v)\), while \(F,G,D\) and all diagonal atoms are p-units; hence \(x_E=E/(vq_C),x_F,x_G\) and all nine hypotenuses are p-units. The prime 2 is absent from every primitive Pythagorean hypotenuse. M-171's balanced overlap primes instead have equal endpoint valuations, so \(p
+mid\Gamma\); in particular \(\gcd(\Gamma,\mathcal B)=1\).
 
 **Literature.** Targeted searches and inspection of Roberts (2010), Leech (1981), and AMRAL common-body-diagonal work found adjacent prime-support results but no equivalent common-content versus nine-hypotenuse statement. Negative search result only; not an exhaustive priority search. The proof is an exact synthesis of M-75/M-142 and M-116/M-121/M-139/M-171.
 
