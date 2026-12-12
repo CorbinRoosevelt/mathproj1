@@ -97,6 +97,20 @@ then
 \]
 Thus the product of the two local Gaussian/root signs selects the unique secondary Euclid factor carrying the entire balanced-prime power.
 
+## 2A. Symmetric balanced atom \(u,x_F\)
+
+The same statement holds for the balanced prime on the other ordinary atom incident to the odd edge:
+\[
+p\mid U_1W_2,\qquad p\nmid U_2V_1V_2,
+\]
+which is the physical \(u,x_F\) case. Indeed, interchange the two primitive Euclid pairs
+\[
+(a,b)\longleftrightarrow(m,n).
+\]
+This swaps \(U_1\leftrightarrow U_2\), \(V_1\leftrightarrow V_2\), \(W_1\leftrightarrow W_2\), and the even edges \(B\leftrightarrow C\), while leaving \(U_1U_2\), \(g\), \(q_A\), and the secondary primitive triple unchanged. The two local signs \(\delta,\epsilon\) are interchanged, so their product \(\eta=\delta\epsilon\) is unchanged. Therefore the same exact valuation \(c=v_p(U_1)\) lies in \(r'-s'\) when \(\eta=+1\), and in \(r'+s'\) when \(\eta=-1\).
+
+The theorem does **not** extend to the balanced \(e,x_G\) case: there \(p\) divides \(B,C\) but not \(A\), and the secondary product \((r'-s')(r'+s')=A/q_A\) is a \(p\)-unit. That case must be kept separate in cross-network tables.
+
 ## 3. Proof
 
 By the balanced hypotheses, \(p\nmid U_1\), so \(p\nmid g=\gcd(U_1,U_2)\). Also \(p\nmid q_A\): the edge \(A\) is divisible by \(p\), while \(B=V_1U_2\) is divisible by \(p\) and \(C=U_1V_2\) is a \(p\)-unit. Since \(G^2=B^2+C^2\), reduction modulo \(p\) gives \(G^2\equiv C^2\not\equiv0\pmod p\). Hence \(p\nmid G\), and therefore \(p\nmid q_A=\gcd(A,G)\). Thus \(p\nmid h=gq_A\).
