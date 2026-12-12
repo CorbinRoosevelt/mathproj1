@@ -1208,3 +1208,8 @@ Added [FULL_MAIN_BRANCH_CROSS_THEOREM_PATTERN_SCAN_2026-12-11.md](../FULL_MAIN_B
 ## Fifth-half inert channel versus normalized face-overlap core
 
 Added [FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md](../FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md). Scanning M-90/M-111 against M-124/M-133 answers whether the fifth-half exceptional inert 7 mod 8 primes can sit in the pairwise normalized-face overlap core: they cannot, since M-133 forces every overlap prime to be 1 mod 8. The inert squareclass is nontrivial exactly when C>A, and lies outside R=r_EF*r_EG*r_FG. The 1 mod 8 part may still overlap; no full coprimality or Selmer/E1 obstruction is claimed. Targeted literature search found adjacent cuboid, Gaussian, and primitive-Pythagorean restrictions but no equivalent cross-network statement; the exact answer is the residue-class intersection of existing theorems. No new M-number.
+
+
+## Balanced-overlap three-network valuation fingerprint
+
+Added [BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md](../BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md). The full-main-branch scan found a cross-era local character not captured by the endpoint parity bits: M-172 sees (c\bmod2), M-175 sees (c+\alpha\bmod2), and M-171's balanced correction sees \(\min(2c,\alpha)\bmod2\). The third coordinate is independent of the first two (profiles (1,1) and (1,3) witness this) and detects odd \(\alpha\le2c\). Targeted literature search found no equivalent statement. This is an exact local synthesis, not a global obstruction; M-154 shows the two local square conditions do not immediately eliminate the balanced profile.
