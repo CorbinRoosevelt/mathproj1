@@ -1020,3 +1020,8 @@ M-142/M-139/M-175 give \([\mathcal L_6]=[2N]\), while M-171 gives \([\mathscr C]
 ## Cross-theorem: M-111 inert fifth-half channel is disjoint from the M-133 face-overlap core
 
 Let R=r_EF*r_EG*r_FG. M-133 gives p | R implies p = 1 mod 8. M-111 gives the orientation-sensitive parity that the total 7 mod 8 valuation in V^2-U^2 is odd exactly when C>A; M-90 transfers that parity to K_UV^+*K_UV^-, since their product differs by the square B^2. Therefore the squarefree 7 mod 8 support of the exceptional fifth-half pair is coprime to R, and is nontrivial iff C>A. This is a residue-class separation, not full coprimality of the exceptional factor with R: the 1 mod 8 part may overlap, and primes dividing B are not excluded. Full note: FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md.
+
+
+## Cross-theorem: M-171/M-172/M-175 balanced-prime three-bit fingerprint
+
+At a balanced ordinary-edge prime (p\mid v,x_E) (cyclically (u,x_F) or (e,x_G)), put (c=v_p(v)>0), \(\alpha=v_p(x_E)>0\). M-171's area and hypotenuse vectors give \(v_p(\Pi_{18})=7c+4\alpha\), hence parity (c). M-175's \([\mathcal L_6/\Pi_A]=[NPDZ]\) gives parity (c+\alpha). M-171's correction factor has exponent \(12\min(c,\alpha)+3\min(2c,\alpha)\), hence parity \(\min(2c,\alpha)\). The third bit is not a function of the first two: ((c,\alpha)=(1,1)) and ((1,3)) give ((1,0,1)) and ((1,0,0)). It detects odd \(\alpha\le2c\). M-154's local square-solubility result means this is not a one-prime contradiction. Full derivation and literature boundary: BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md.
