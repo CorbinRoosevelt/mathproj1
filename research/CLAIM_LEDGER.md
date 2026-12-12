@@ -141,7 +141,7 @@ Full note: [M-157](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026
 
 ## M-156 — balanced-prime secondary Euclid sign transfer
 
-For a hypothetical primitive perfect cuboid and an odd balanced prime \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\), put \(u=v_p(U_2)\), \(h=gq_A\). M-39/M-40 give the primitive triple \((s/h,t/h,U_1U_2/h)=(r'^2+s'^2,2r's',r'^2-s'^2)\). Then \(p\nmid h\), and exactly one of \(r'-s'\), \(r'+s'\) has valuation \(u\), selected by M-154's sign \(\eta=\delta\epsilon\). In the E1 case M-148 places this balanced prime outside both E1 roots, so it is a distinct secondary-Euclid channel. M-178 now combines the two root products into the global identity \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 itself does not exclude balanced primes. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
+For a hypothetical primitive perfect cuboid and an odd balanced prime \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\) (the physical \(v,x_E\) stratum), M-39/M-40 identify \((r'-s')(r'+s')=A/q_A\). M-154's sign \(\eta=\delta\epsilon\) puts the full exponent \(c_p\) in exactly one factor. Swapping the two primitive Euclid pairs proves the symmetric \(u,x_F\) case with its own swapped sign \(\eta^*\). The balanced \(e,x_G\) case does not enter this secondary pair because \(p\nmid A\). M-178 combines these allocations with the E1 roots through \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 itself does not exclude balanced primes.
 
 ## M-155 — area/triple-incidence parity closure
 
