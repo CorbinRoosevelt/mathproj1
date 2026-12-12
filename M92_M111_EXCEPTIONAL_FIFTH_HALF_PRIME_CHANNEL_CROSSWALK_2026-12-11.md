@@ -117,4 +117,4 @@ The original M-92/M-111 crosswalk classified prime support by residue class and 
 
 Thus the inert channel is now primewise routed and separated from the E1 root, q-atom, and body-Gaussian supports. M-182 shows that the fifth Kummer valuation parity is exactly the M-91 affine prediction, so the remaining problem is not another parity bit but a unit-character bridge. The remaining problem is global: combine the Q(√2) residue symbols with the p≡1 factors and the 2-adic data, or connect them to the fifth-factor Kummer coordinates in a way that forces a contradiction.
 
-See M-180 and M-181 in the current claim ledger.
+See M-180, M-181, and M-182 in the current claim ledger.
