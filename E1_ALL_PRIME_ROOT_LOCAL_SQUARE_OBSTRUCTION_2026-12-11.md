@@ -4,6 +4,9 @@
 **Claim:** M-183  
 **Status:** exact necessary local condition at every odd prime dividing \(N=V_2^2-U_2^2\), with a reproducible bounded Master-Hit audit. This extends the \(p\equiv7\pmod8\) test of M-181 to the \(p\equiv1\pmod8\) primes and resolves the common-prime branch \(p\mid a^4+b^4\). It is a stronger adaptive sieve, not a proof of E1.
 
+**Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
+
+
 ## 1. Setup
 
 Let
@@ -29,7 +32,7 @@ and \(Q=a^4+b^4\). The exact identity is
 \[
 RL=(W_1U_2)^2+(U_1V_2)^2=f_1.
 \]
-For a Master-Hit, E1 requires the two coprime integers \(R/H,L/H\) to be squares.
+For a Master-Hit, the counterexample hypothesis requires the two coprime integers \(R/H,L/H\) to be squares.
 
 ## 2. Prime support over \(N\)
 
@@ -57,7 +60,7 @@ and use \(2W_1^2-V_1^2=2(a^4+b^4)\).
 
 ## 3. Theorem (M-183): complete local case split
 
-Assume E1, so \(r=R/H\) and \(\ell=L/H\) are integer squares. Let p be any odd prime dividing N. Write
+Assume a hypothetical counterexample to Conjecture E1, so \(r=R/H\) and \(\ell=L/H\) are integer squares. Let p be any odd prime dividing N. Write
 \[
 \omega=W_2/V_2\pmod p,\qquad
 \mathfrak p=(p,\sqrt2-\omega)\subset\mathbb Z[\sqrt2],
@@ -75,7 +78,7 @@ Whenever \(\alpha=V_1+W_1\sqrt2\) is a \(\mathfrak p\)-unit, reduction of
 \[
 R=V_2\alpha+W_1\theta
 \]
-gives \(R\equiv V_2\alpha\pmod{\mathfrak p}\). E1's square condition on R/H therefore becomes the exact local character equation
+gives \(R\equiv V_2\alpha\pmod{\mathfrak p}\). the counterexample's square condition on R/H therefore becomes the exact local character equation
 \[
 \boxed{\left(\frac{\alpha}{\mathfrak p}\right)
 =\left(\frac{\epsilon H}{\mathfrak p}\right).}
@@ -86,7 +89,7 @@ For \(p\equiv7\pmod8\), M-181 guarantees \(\alpha\) is a unit. For \(p\equiv1\pm
 
 ### Case I: \(p\nmid Q\)
 
-By (1), p divides neither R nor L. Since p∤H, both r and \(\ell\) are p-adic units. E1 therefore forces
+By (1), p divides neither R nor L. Since p∤H, both r and \(\ell\) are p-adic units. the counterexample hypothesis therefore forces
 \[
 \boxed{\left(\frac{R/H}{p}\right)=
 \left(\frac{L/H}{p}\right)=1.}
@@ -117,7 +120,7 @@ and p∤W_1W_2, the unit root satisfies
 \]
 Here p∤W_1: otherwise \(W_1^2=Q+2a^2b^2\equiv2a^2b^2\not\equiv0\pmod p\), a contradiction.
 
-Consequently E1 forces the explicit unit-residue condition
+Consequently the counterexample hypothesis forces the explicit unit-residue condition
 \[
 \boxed{\left(\frac{2W_1W_2/H}{p}\right)=1.}
 \tag{5}
@@ -146,7 +149,7 @@ When \(s<e\), the leading unit of \(R/p^s\) is \(V_2(\alpha/p^s)\) modulo \(\mat
 L=W_1\bar\theta-V_2\alpha,\qquad
 \bar\theta=W_2+V_2\sqrt2.
 \]
-Thus, when \(s\ne e\), E1 forces \(\min(s,e)\) to be even as well as the displayed leading unit to be a square. When \(s=e\), E1 forces the cancellation result itself to have even valuation and square leading unit. This is the local leading-unit datum that a global reciprocity argument must retain.
+Thus, when \(s\ne e\), the counterexample hypothesis forces \(\min(s,e)\) to be even as well as the displayed leading unit to be a square. When \(s=e\), the counterexample hypothesis forces the cancellation result itself to have even valuation and square leading unit. This is the local leading-unit datum that a global reciprocity argument must retain.
 
 Equivalently, in both cases the exact unified test is
 \[
@@ -193,7 +196,7 @@ factors N exactly by trial division, and tests the full p-adic square criterion 
 |---|---:|---:|---:|
 | Primitive Euclid pairs | 2,040 | 4,582 | 8,156 |
 | Master-Hits | 270 | 462 | 698 |
-| Master-Hits satisfying both global E1 square conditions | 0 | 0 | 0 |
+| Master-Hits satisfying both global normalized root-square conditions | 0 | 0 | 0 |
 | Odd prime occurrences tested over all N | 905 | 1,625 | 2,527 |
 | Common-prime occurrences \(p\mid N,Q\) | 38 | 60 | 91 |
 | Disjoint occurrences \(p\mid N,\ p\nmid Q\) | 867 | 1,565 | 2,436 |
@@ -219,7 +222,7 @@ At p=31, the two M-181 root residues are both squares, so the \(p\equiv7\pmod8\)
 \]
 Thus the unit root fails the common-prime condition (5), and the divisible root also fails the p-adic square criterion because its valuation is odd. This Master-Hit is ruled out by the new \(p\equiv1\pmod8\) local test.
 
-The bounded survivors are not E1 solutions: they pass only these local tests. The exact enumeration finds no Master-Hit satisfying both global E1 square conditions through bound 200, but this remains bounded evidence only.
+The bounded survivors are not E1 solutions: they pass only these local tests. The exact enumeration finds no Master-Hit satisfying both global normalized root-square conditions through bound 200, but this remains bounded evidence only.
 
 ## 5. Research interpretation
 
@@ -231,7 +234,7 @@ No E1 proof or perfect-cuboid nonexistence result is claimed.
 
 ## 6. Dependencies
 
-- M-44/M-106: \(\gcd(R,L)=H\), E1 equivalence to the two normalized square factors.
+- M-44/M-106: \(\gcd(R,L)=H\), equivalence between an E1 counterexample and the two normalized square factors.
 - M-181: the \(p\equiv7\pmod8\) unit-root case.
 - M-180/M-182: inert-prime signed routing and fifth-Kummer parity compatibility.
 - e1_all_prime_root_square_sieve.py: exact reproducible all-prime audit.
