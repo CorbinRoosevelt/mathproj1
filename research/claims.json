@@ -15,15 +15,16 @@
   "claims": [
     {
       "id": "M-177",
-      "statement": "For a balanced master-tuple prime p|v,x_E with c=v_p(v)=v_p(A)=v_p(B)>0 and alpha=v_p(x_E)>0, M-172's exact eighteen-triangle identity gives v_p(Pi_18)=c+4alpha+2v_p(W), hence Pi_18 sees p in its squareclass iff c is odd, independently of alpha. This contrasts with M-176's 81-entry correction, whose parity is min(2c,alpha), while the six-leg product is even at p and both E1 roots are p-units; one secondary Euclid factor has valuation c.",
+      "statement": "For a balanced master-tuple prime p|v,x_E with c=v_p(v)=v_p(A)=v_p(B)>0 and alpha=v_p(x_E)>0, M-172's exact eighteen-triangle identity gives v_p(Pi_18)=c+4alpha+2v_p(W), hence Pi_18 sees p in its squareclass iff c is odd, independently of alpha. This contrasts with M-176's 81-entry correction, whose parity is min(2c,alpha), while the six-leg product is even at p and both E1 roots are p-units; one secondary Euclid factor has valuation c. In addition, the M-171 area/hypotenuse valuation vectors sum to v_p(Pi_18)=7c+4alpha; comparison with M-172's exact factorization forces v_p(W)=3c. Thus the sign-selected secondary Euclid factor has valuation c, W has valuation 3c, and Pi_18 has the same valuation parity c (not necessarily the same p-adic unit squareclass).",
       "status": "hand_proof_in_scope",
       "scope": "Exact prime-local crosswalk conditional on a hypothetical primitive perfect cuboid realizing the M-164 balanced-prime stratum. It does not establish global realization, global nonsquareness, E1, or cuboid existence/nonexistence.",
-      "evidence": "From M-172, Pi_18=2EFGZ(D^2ZW)^2. In the balanced stratum, E=v q_C x_E, Z=x_E x_F x_G, p is a unit in F,G,D,q_C,x_F,x_G, so v_p(EFGZ)=c+2alpha and v_p(D^2ZW)=alpha+v_p(W). Thus v_p(Pi_18)=c+4alpha+2v_p(W), with parity c. M-176 gives the distinct correction parity min(2c,alpha), and the six-leg/E1-root/secondary-Euclid values as stated.",
+      "evidence": "From M-172, Pi_18=2EFGZ(D^2ZW)^2. In the balanced stratum, E=v q_C x_E, Z=x_E x_F x_G, p is a unit in F,G,D,q_C,x_F,x_G, so v_p(EFGZ)=c+2alpha and v_p(D^2ZW)=alpha+v_p(W). Thus v_p(Pi_18)=c+4alpha+2v_p(W), with parity c. M-176 gives the distinct correction parity min(2c,alpha), and the six-leg/E1-root/secondary-Euclid values as stated. M-171's area vector sums to 7c+alpha and its hypotenuse vector to 3alpha, so v_p(Pi_18)=7c+4alpha. Comparing with M-172's identity v_p(Pi_18)=c+4alpha+2v_p(W) gives v_p(W)=3c. M-156 selects exactly one secondary factor with valuation c; this is a magnitude/parity comparison, not equality of p-adic unit squareclasses.",
       "depends_on": [
         "M-164",
         "M-171",
         "M-172",
-        "M-176"
+        "M-176",
+        "M-156"
       ],
       "source_files": [
         "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
