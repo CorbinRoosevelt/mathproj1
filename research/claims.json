@@ -31,11 +31,10 @@
       "statement": "Assume a hypothetical primitive perfect cuboid satisfying E1. For every p≡7 mod8 dividing V_2²−U_2², let e=v_p(V_2²−U_2²), U_2≡κV_2, and E≡−σG mod p. The fifth Kummer vector has local valuation parity ν_p(δ_B)=(e,e,0) if κ=σ and (0,0,0) otherwise. This is exactly the value predicted by M-91's affine fifth-factor gluing from the six unweighted sum-edge parities, so M-180's primewise selector introduces no new Kummer rank or valuation-parity obstruction.",
       "status": "hand_proof_in_scope",
       "scope": "Exact conditional local compatibility theorem for a hypothetical primitive perfect cuboid satisfying E1. It reconciles the inert-prime K± selector with the affine genus-five fifth-quotient Kummer map; it is not an E1 obstruction.",
-      "evidence": "M-180 gives p∤EG and v_p(K_sel)=2v_p(B)+e, with K_+ selected iff κ=σ. M-181/M-178 give p∤D; p∤U_2V_2W_2 follows from p|V_2²−U_2² and W_2²≡2V_2². The six unweighted sum-edge valuation vector is (0,0,0,η,0,0), where η=e if σ=+1 and 0 otherwise: the five nonexceptional sum/difference products are A²,C²,F²,C²,A² and have even valuations with at most one factor divisible, while (E+G)(E−G)=u²(U_2²−V_2²). M-91's affine formula then predicts ν_p(δ_B)=(e,e,0) iff κ=σ. Directly, K_UW and K_VW have even valuations because their plus/minus products are V_2²B² and U_2²B² and their two factors cannot both be divisible (p∤E,G,D,U_2,V_2,W_2); K_UV has parity e iff κ=σ. The two calculations agree. The support cases are the empty body-Gaussian activation strata of M-117.",
+      "evidence": "M-180 gives p∤EG and v_p(K_sel)=2v_p(B)+e, with K_+ selected iff κ=σ. M-181/M-178 give p∤D; p∤U_2V_2W_2 follows from p|V_2²−U_2² and W_2²≡2V_2². The six unweighted sum-edge valuation vector is (0,0,0,η,0,0), where η=e if σ=+1 and 0 otherwise: the five nonexceptional sum/difference products are A²,C²,F²,C²,A² and have even valuations with at most one factor divisible, while (E+G)(E−G)=u²(U_2²−V_2²). M-91's affine formula then predicts ν_p(δ_B)=(e,e,0) iff κ=σ. Directly, K_UW and K_VW have even valuations because their plus/minus products are V_2²B² and U_2²B² and their two factors cannot both be divisible (p∤E,G,D,U_2,V_2,W_2); K_UV has parity e iff κ=σ. The two calculations agree. ",
       "depends_on": [
         "M-90",
         "M-91",
-        "M-117",
         "M-178",
         "M-180",
         "M-181"
