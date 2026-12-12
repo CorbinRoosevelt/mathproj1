@@ -27,6 +27,33 @@
   ],
   "claims": [
     {
+      "id": "M-182",
+      "statement": "Assume a hypothetical primitive perfect cuboid satisfying E1. For every p≡7 mod8 dividing V_2²−U_2², let e=v_p(V_2²−U_2²), U_2≡κV_2, and E≡−σG mod p. The fifth Kummer vector has local valuation parity ν_p(δ_B)=(e,e,0) if κ=σ and (0,0,0) otherwise. This is exactly the value predicted by M-91's affine fifth-factor gluing from the six unweighted sum-edge parities, so M-180's primewise selector introduces no new Kummer rank or valuation-parity obstruction.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact conditional local compatibility theorem for a hypothetical primitive perfect cuboid satisfying E1. It reconciles the inert-prime K± selector with the affine genus-five fifth-quotient Kummer map; it is not an E1 obstruction.",
+      "evidence": "M-180 gives p∤EG and v_p(K_sel)=2v_p(B)+e, with K_+ selected iff κ=σ. M-181/M-178 give p∤D; p∤U_2V_2W_2 follows from p|V_2²−U_2² and W_2²≡2V_2². The six unweighted sum-edge valuation vector is (0,0,0,η,0,0), where η=e if σ=+1 and 0 otherwise: the five nonexceptional sum/difference products are A²,C²,F²,C²,A² and have even valuations with at most one factor divisible, while (E+G)(E−G)=u²(U_2²−V_2²). M-91's affine formula then predicts ν_p(δ_B)=(e,e,0) iff κ=σ. Directly, K_UW and K_VW have even valuations because their plus/minus products are V_2²B² and U_2²B² and their two factors cannot both be divisible (p∤E,G,D,U_2,V_2,W_2); K_UV has parity e iff κ=σ. The two calculations agree.",
+      "depends_on": [
+        "M-90",
+        "M-91",
+        "M-117",
+        "M-178",
+        "M-180",
+        "M-181"
+      ],
+      "source_files": [
+        "E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md",
+        "FIVE_FACTOR_KUMMER_GLUE_AFFINE_COMMON_TWIST_2026-12-10.md",
+        "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md",
+        "SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md",
+        "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md"
+      ],
+      "gaps": [
+        "This is only a valuation-parity identity; it gives no contradiction.",
+        "M-181's local Q(√2) residue condition on R/H and L/H is not yet related to the unit part of K_+ or to the full local unit character of δ_B.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-181",
       "statement": "For every odd prime p≡7 mod8 dividing N=V_2^2−U_2^2, one has p∤H R L, where H=gcd(W_2,V_1)gcd(W_1,V_2), R=W_1W_2+V_1V_2, and L=W_1W_2−V_1V_2. Therefore E1's two normalized root-square conditions R/H=r_+^2 and L/H=r_-^2 force (R/H|p)=(L/H|p)=1, and in particular (a^4+b^4|p)=1. The local condition is expressible as a quadratic-residue symbol in Q(√2) at the prime ideal selected by W_2−V_2√2. Under E1, M-178's product bridge also forces p∤T and p∤D, so M-117 places these primes in an empty body-Gaussian activation stratum.",
       "status": "hand_proof_in_scope",
