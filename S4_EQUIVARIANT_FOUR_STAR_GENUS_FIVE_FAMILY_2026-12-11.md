@@ -171,3 +171,18 @@ A matching constituent would identify a plausible correspondence channel. A mism
 - M-168: B-star S3 as the point stabilizer in the surface S4 quotient.
 - Stoll–Testa, *The surface parametrizing cuboids*.
 - Cipollini, arXiv:2609.14526.
+
+
+## 9. Literature audit correction: this is a known genus-five fibration in new coordinates
+
+Stoll–Testa §5 already construct six genus-five fibrations from the six rank-three quadrics, plus 22 further genus-five fibrations from rank-four quadrics. Under the coordinate dictionary in §2, the B-star base relation is
+\[
+F^2=A^2+C^2,
+\]
+and fixing \([A:C:F]\) leaves the three quadrics
+\[
+E^2=B^2+A^2,\quad G^2=B^2+C^2,\quad D^2=B^2+F^2
+\]
+in \([B:E:G:D]\). This is a genus-five fiber of the rank-three-quadric fibration associated with \(F^2=A^2+C^2\). Thus the genus-five fiber family itself is not new; the construction is a root-coordinate presentation and an equivariant pullback/package of a known fibration.
+
+The potentially new part is narrower: the explicit \(i\)-twisted stabilizer transport and the four-label \(\widetilde G\)-equivariant organization of the pulled-back relative cohomology system. I have not found this exact package in the inspected literature, but it is candidate-new synthesis only. The previous wording in §6 should be read with this qualification: no claim of a new intrinsic genus-five fibration is made.
