@@ -138,7 +138,7 @@ This places the inert-prime E1 test on the prime ideals selected by the factoriz
 
 ## 4. Exact bounded audit
 
-The companion script e1_inert_prime_local_square_sieve.py enumerates primitive opposite-parity Euclid pairs with each parameter at most 100, tests the master-square condition exactly, factors N by trial division, and applies (2) at every p≡7 mod8 dividing N.
+The companion script e1_inert_prime_local_square_sieve.py enumerates primitive opposite-parity Euclid pairs up to a command-line parameter bound (100 by default), tests the master-square condition exactly, factors N by trial division, and applies (2) at every p≡7 mod8 dividing N. Run `python3 e1_inert_prime_local_square_sieve.py 150` to reproduce the second column.
 
 | Exact bounded test | Bound 100 | Bound 150 |
 |---|---:|---:|
