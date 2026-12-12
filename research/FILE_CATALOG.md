@@ -1,5 +1,5 @@
-## M-180 exceptional-sum / fifth-half weighted-sign routing
-- [Signed selector theorem for the weighted pair VE±UG](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md) — at odd primes p∤ACEG dividing A²−C², the A±C and E±G branches determine whether K+ or K− carries the full valuation; singleton-B is a special case. The E+G character is only one branch of the weighted-pair parity. Local crosswalk only, no E1 obstruction.
+## M-180 inert-prime / fifth-half weighted-sign routing
+- [Inert-prime selector and global weighted-factor parity](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md) — each odd p|U²−V² with p∤EG is routed to exactly one of VE±UG; all p≡7 mod8 are covered for a primitive cuboid, yielding Σ_{p≡7}v_p(K_sel(p))≡1_{C>A}. Primewise refinement of M-111, not an E1 obstruction.
 
 
 ## M-179 universal physical-atom / genus-five half-Kummer squareclasses
