@@ -162,9 +162,6 @@ Expression (8) is therefore \((-1/H)=1\) by (6). The Hilbert reciprocity conditi
 
 This closes one tempting global route: on the coprime stratum \(\gcd(N,Q)=1\), the quadratic Hilbert product formed from \(\alpha/(\epsilon H)\) and \(\theta\) adds no condition beyond the already-known mod-8 E1 congruence and \(H\equiv1\pmod4\).
 
-The calculation is still useful because it identifies exactly where a stronger reciprocity argument would have to live:
-- common prime ideals when \(\gcd(N,Q)>1\), where M-183's leading-unit cancellation data must be retained;
-- finer local characters not killed by the Hilbert product above;
-- or a different global object coupling the E1 roots to the signed Gaussian/Kummer factors.
+The calculation shows that this particular aggregate Hilbert product is too coarse. M-185 extracts paired local characters at the Q-primes that are not recorded by the product as a separate obstruction. A stronger global argument would have to preserve that prime-by-prime information, retain M-183's leading-unit data at common primes when \(\gcd(N,Q)>1\), or use a different global object coupling the E1 roots to the signed Gaussian/Kummer factors.
 
 No E1 proof or perfect-cuboid nonexistence result is claimed.
