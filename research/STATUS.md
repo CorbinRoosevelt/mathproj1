@@ -1257,4 +1257,4 @@ The [M-177 note](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-1
 
 ## M-178 — global E1/secondary-Euclid product bridge
 
-M-148 and M-156 give the exact product identity \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). For balanced primes, the M-156 signs define coprime selectors \(\mathfrak b_+,\mathfrak b_-\) dividing the two secondary factors; \(\mathfrak b\) is coprime to the E1-root product and \(T\), while M-177 gives \(\mathfrak b^3\mid W\). This is the first exact global product-level bridge between the E1 roots and the secondary Euclid pair. It does not yet give a squareclass contradiction.
+M-148 and M-39/M-40 give the exact product identity \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Only balanced primes on \(v,x_E\) or \(u,x_F\) enter the secondary pair; the balanced \(e,x_G\) primes are absent from it. All balanced ordinary atoms contribute their cube to the area normalizer \(W\). For q_A primes, M-147 gives the E1 root side \(\rho_1\), while M-87 gives the secondary factor side \(\tau_p\) in its stated branch; no relation between these signs is yet known.
