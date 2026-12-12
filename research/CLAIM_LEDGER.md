@@ -1,3 +1,13 @@
+## M-184 — dyadic Hilbert reciprocity cancellation on the coprime stratum
+
+**Result.** Under E1 and gcd(N,Q)=1, Hilbert reciprocity for \(\gamma=\alpha/((1+\sqrt2)H)\) and \(\theta=W_2-V_2\sqrt2\) gives
+\[
+1=\left(\frac2{W_2}\right)\left(\frac{-N}{H}\right)\left(\frac{HW_1}{Q}\right).
+\]
+Quadratic reciprocity reduces this to \((2/W_1)(2/W_2)(-2/H)=1\), already forced by E1's \(W_1W_2/H\equiv1\pmod8\) and the structural fact \(H\equiv1\pmod4\). This Hilbert pairing therefore adds no obstruction on the coprime stratum.
+
+**Disposition.** Exact no-go for this reciprocity pairing, not an E1 proof. The common-prime leading-unit terms when gcd(N,Q)>1 remain unresolved. See [M-184](../E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md).
+
 ## M-183 — all-prime local square conditions for the E1 Brahmagupta roots
 
 **Question.** Can M-181's inert-prime residue test be extended across the split (p\equiv1\pmod8) factors of (N=V_2^2-U_2^2), including primes shared with (Q=a^4+b^4)?
