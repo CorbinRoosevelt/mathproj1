@@ -88,7 +88,7 @@ Their inertia labels in G are, respectively, the three basis vectors e_U,e_V,e_W
 mathcal I=\{e_U,e_V,e_W\}\subset V.
 ]
 
-A deck-group-normalizing automorphism of this cover, over the fixed base P1_tau, must carry inertia generators to inertia generators. Its induced linear action on V must therefore preserve I. The subgroup of G_w preserving I is just the coordinate-permutation subgroup S3. It is strictly smaller than G_w≅S4.
+Any automorphism of the curve that normalizes the deck group G induces an automorphism of G and permutes the ramification points of the quotient map. It must therefore carry inertia generators to inertia generators, even if its induced automorphism of the base P1_tau is nontrivial. Its induced linear action on V must preserve I. The subgroup of G_w preserving I is just the coordinate-permutation subgroup S3. It is strictly smaller than G_w≅S4.
 
 For an explicit witness, transpose the affine vertices 0 and e_U while fixing e_V and e_W. The induced linear part L fixes w but sends
 [
