@@ -251,7 +251,7 @@ The current global information fixes:
 - the secondary sign on q_A in the M-87 branch through \(\tau_p\);
 - the fact that balanced \(e,x_G\) primes are absent from both the E1 roots and the q_A secondary pair, despite \(v_p(W)=3c_p\).
 
-What is not known is a global relation forcing the two q_A signs \(\rho_1,\tau_p\) to be compatible in a restrictive way across primes, or relating the q_B/q_C E1 root selectors to the secondary Euclid pair. The common twist \(\tau_p\) remains an independent local bit in M-87.
+What is not known is a global relation forcing the two q_A signs \(\rho_1,\tau_p\) to obey a restrictive cross-prime law, or a global compatibility law between the q_B/q_C E1 root selectors and their M-85/M-86 matching-triangle factor allocations. M-85/M-86 give local factor placement, but do not solve the shared-side/global lifting problem. The common twist \(\tau_p\) remains an independent local bit in M-87.
 
 No theorem currently proves that the balanced correction is nontrivial or nonsquare globally, that \(W/\mathfrak b_{\rm area}^3\) has a prescribed squareclass, or that the simultaneous E1 conditions are impossible. M-178 is an exact global product bridge and allocation table, not a contradiction.
 
@@ -262,4 +262,5 @@ No theorem currently proves that the balanced correction is nontrivial or nonsqu
 - M-141/M-147/M-148: q_B/q_C and q_A E1-root allocation and root-product identity.
 - M-154/M-156: balanced local signs and secondary factor allocation.
 - M-164/M-171/M-172/M-177: balanced-prime support, area correction, and normalizer valuation.
+- M-85/M-86: cross-triangle Euclid-factor compensation and exact matching-triangle factor placement.
 - M-87: q_A common twist and its exact residue formula.
