@@ -980,7 +980,6 @@ M-90 supplies (K_+K_-=(V^2-U^2)B^2). M-92 says every odd prime of (K_+K_-) eithe
 \]
 Thus the (7\pmod8) part is an orientation-sensitive inert-Gaussian channel, while (1\pmod8) is split with no parity fixed by these results. A 7-mod-8 prime may also divide B, and no atom or N-support assignment follows for it. This is a real local crosswalk, not a new M-number or obstruction. Full note: M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md.
 
-
 ## M-133 / M-140: five-fold gcd-energy residue
 
-M-124 gives (R=r_{EF}r_{EG}r_{FG}); M-133 forces every prime factor of each overlap factor to be (1mod8), so (Requiv1mod8). M-140 identifies (mathfrak G_5=R), (mathfrak G_4=R^5Delta), and (mathfrak G_2/mathfrak G_1=R^4Delta). Hence (mathfrak G_5equiv1mod8) and (mathfrak G_4equivmathfrak G_2/mathfrak G_1equivDeltamod8). This is an exact corollary only; it does not force (R=1), constrain (Delta) beyond the displayed congruence, or imply E1/nonexistence. Full note: `FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md`.
+M-124 gives \(R=r_{EF}r_{EG}r_{FG}\); M-133 forces every prime factor of each overlap factor to be \(1\bmod8\), so \(R\equiv1\bmod8\). M-140 identifies \(\mathfrak G_5=R\), \(\mathfrak G_4=R^5\Delta\), and \(\mathfrak G_2/\mathfrak G_1=R^4\Delta\). Hence \(\mathfrak G_5\equiv1\bmod8\) and \(\mathfrak G_4\equiv\mathfrak G_2/\mathfrak G_1\equiv\Delta\bmod8\). This is an exact corollary only; it does not force \(R=1\), constrain \(\Delta\) beyond the displayed congruence, or imply E1/nonexistence. Full note: FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md.
