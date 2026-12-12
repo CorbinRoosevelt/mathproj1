@@ -1042,3 +1042,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Fifth-half inert channel / face-overlap separation
 - [Inert exceptional support misses pairwise face-overlap core](../FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md) — M-111's orientation-forced 7 mod 8 squareclass in V^2-U^2 is coprime to M-124's pairwise face-overlap product R=r_EF*r_EG*r_FG, because M-133 forces all prime divisors of R to be 1 mod 8. The inert component is nontrivial iff C>A; split 1 mod 8 overlap remains unresolved. Cross-theorem corollary; no new M-number or obstruction.
+
+
+## Balanced-overlap three-network valuation fingerprint
+- [Three-network threshold character at balanced ordinary-edge primes](../BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md) — M-172's eighteen-object product sees (c\bmod2), M-175's six-leg/area quotient sees (c+\alpha\bmod2), while M-171's balanced correction sees \(\min(2c,\alpha)\bmod2\). The third bit is not determined by the two endpoint parities; it detects odd \(\alpha\le2c\). Exact local synthesis, not a global obstruction.
