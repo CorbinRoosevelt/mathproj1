@@ -1,6 +1,6 @@
 ## M-187: exceptional common-prime Jacobi condition
 
-M-183/M-185/M-186 compute every odd local Hilbert contribution for (γ,θ). Global reciprocity and the M-184 arithmetic cancellation force the restricted character product over p|Q,R with vₚ(Q)<vₚ(N) to be +1. The bounded audit through 200 finds two exceptional occurrences, both +1; the structural character evaluation remains open. Exact proof: E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md.
+M-183/M-185/M-186 compute every odd local Hilbert contribution for (γ,θ). The only apparent correction is at p|Q,R with vₚ(Q)<vₚ(N), but E1 forces vₚ(Q)=vₚ(R) even there. Thus the correction is termwise 1 and the full Hilbert product cancels to the known mod-8 identity on all strata. This pairing is exhausted and yields no new obstruction. Exact proof: E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md.
 
 ## M-186: common-prime Hilbert symbol formula
 
