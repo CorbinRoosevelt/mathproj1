@@ -1076,3 +1076,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## S4-induced four-star genus-five family
 - [S4-induced four-star genus-five family](../S4_EQUIVARIANT_FOUR_STAR_GENUS_FIVE_FAMILY_2026-12-11.md) — the B-star curve is realized as a relative genus-five family over the cuboid surface; its full stabilizer preimage preserves it, including the i-twisted generator. Inducing across four vertices gives a rank-40 H¹ local system whose four summand labels carry the S4 permutation action. The total fiber action retains the Stoll–Testa sign-kernel extension; no standalone S4 splitting, Picard–Jacobian correspondence, or new arithmetic obstruction is claimed.
+
+## M-177 balanced-prime / eighteen-triangle visibility crosswalk
+- [M-177 and its secondary-Euclid refinement](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) — a balanced prime is invisible to the six-leg product and E1 roots but visible in the eighteen-object squareclass iff c is odd; M-171/M-172 additionally force v_p(W)=3c, matching the parity of the sign-selected secondary Euclid factor of valuation c. The 81-entry correction instead has parity min(2c,alpha). Conditional prime-local crosswalk; no global obstruction.
