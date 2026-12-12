@@ -2,7 +2,10 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-186  
-**Status:** exact local theorem, conditional on E1. It computes the rational-prime Hilbert product at every odd common prime p|NQ; M-187 then shows that the resulting global product cancels completely to the known mod-8 identity.
+**Status:** exact local theorem, conditional on a hypothetical counterexample to Conjecture E1. It computes the rational-prime Hilbert product at every odd common prime p|NQ; M-187 then shows that the resulting global product cancels completely to the known mod-8 identity.
+
+**Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
+
 
 ## 1. Setup
 
@@ -16,7 +19,7 @@ Let K=Q(√2), ε=1+√2, and
 Q=a^4+b^4,\quad N=V_2^2-U_2^2,\quad
 H=q_Bq_C,\quad \gamma=\frac{\alpha}{\epsilon H}.
 \]
-Assume E1. Let p be an odd prime dividing both Q and N. Then p≡1 mod8, p∤H W1V2, and p splits in K. The norms are
+Assume a hypothetical counterexample to Conjecture E1. Let p be an odd prime dividing both Q and N. Then p≡1 mod8, p∤H W1V2, and p splits in K. The norms are
 \[
 N_{K/Q}(\alpha)=-2Q,\qquad N_{K/Q}(\theta)=-N.
 \]
@@ -46,7 +49,7 @@ Under E1,
 \]
 In particular the contribution is always a quadratic character of the explicit rational unit H/W1, raised to the Q-valuation s. The exceptional orientation is p|R with s<e, where it is forced to be trivial.
 
-**Uniform corollary.** In the first case \(p\mid R,\ s<e\), the leading-term rule gives \(v_p(R)=s\). Since E1 makes \(R/H\) a square and p∤H, s is even. Therefore \((H/W_1|p)^s=1\) in this case too. Hence for every odd common prime,
+**Uniform corollary.** In the first case \(p\mid R,\ s<e\), the leading-term rule gives \(v_p(R)=s\). Since the counterexample hypothesis makes \(R/H\) a square and p∤H, s is even. Therefore \((H/W_1|p)^s=1\) in this case too. Hence for every odd common prime,
 \[
 \boxed{\prod_{\mathfrak p\mid p}(\gamma,\theta)_{\mathfrak p}
 =\left(\frac{H/W_1}{p}\right)^s.}
@@ -66,7 +69,7 @@ Put \(A=\alpha/p^s\) and \(T=\theta/p^e\), viewed in the local field as units. S
 \[
 R=V_2\alpha+W_1\theta
 \]
-and E1 makes R/H a square, the nonarchimedean leading-term rule gives:
+and the counterexample hypothesis makes R/H a square, the nonarchimedean leading-term rule gives:
 
 - If s<e, then s is even and \(V_2A/H\) is a square unit. Hence
   \[
@@ -98,7 +101,7 @@ and E1 makes R/H a square, the nonarchimedean leading-term rule gives:
   \]
   now gives \((\gamma,\theta)_{\mathfrak p}=(H/W_1\,/p)^s\), since e is even and p≡1 mod4.
 
-- If s=e, let \(t=v_p(R)\). E1 makes t even. If s is even, the Hilbert symbol is 1, which equals \((H/W_1\,/p)^s\). If s is odd, t>s, so the two leading terms cancel:
+- If s=e, let \(t=v_p(R)\). the counterexample hypothesis makes t even. If s is even, the Hilbert symbol is 1, which equals \((H/W_1\,/p)^s\). If s is odd, t>s, so the two leading terms cancel:
   \[
   V_2A+W_1T\equiv0\pmod p.
   \]
@@ -126,7 +129,7 @@ At \(\bar{\mathfrak p}\), gamma has valuation s while theta is a unit. The same 
 \[
 R\equiv W_1\theta\pmod{\bar{\mathfrak p}},
 \]
-so E1 forces \((\theta/\bar{\mathfrak p})=(H/W_1\,/p)\). Hence
+so the counterexample hypothesis forces \((\theta/\bar{\mathfrak p})=(H/W_1\,/p)\). Hence
 \[
 (\gamma,\theta)_{\bar{\mathfrak p}}=(H/W_1\,/p)^s.
 \]
