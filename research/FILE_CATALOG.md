@@ -1,3 +1,5 @@
+- [t-parameter symmetric-chart cross-check](../docs/73_t_parameter_reduction_crosscheck.md) — exact two-coordinate chart and corrected (Z)-identity; a reparametrization of the existing all-odd Kummer-(T) split-cubic setup, not a new obstruction.
+
 ## M-187 exceptional common-prime Jacobi condition
 - [Global restricted Jacobi condition](../E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md) — combines the local common-prime Hilbert formula with global reciprocity; proves the full quadratic Hilbert product cancels to the known mod-8 condition even on the common-prime stratum.
 
