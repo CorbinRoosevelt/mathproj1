@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ec3a198ed62146bdf0246a1447c175259d0d7cb8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 252,
+  "count": 253,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1368,6 +1368,20 @@
       "description": "M-134: hand-proved two-adic classification of the singular matching/face gcd core, with a targeted literature boundary."
     },
     {
+      "path": "SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "e82d16a77f32462c08eef94a81bb6253f07879e9",
+      "size_bytes": 8026,
+      "kind": "research_note",
+      "description": "Cross-era M-107/M-142/M-171/M-175 squareclass crosswalk: six normalized matching-leg product divided by the corrected 81-entry area-hypotenuse gcd energy; balanced-prime threshold parity."
+    },
+    {
+      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
+      "blob_sha": "727a3728c1d5db441120296b384dedf13599caed",
+      "size_bytes": 8838,
+      "kind": "research_note",
+      "description": "Cross-era M-173/M-139/M-175 quotient dependency audit; two-bit recovery of labelled diagonal-atom endpoint valuation parities and false-positive independence check."
+    },
+    {
       "path": "support_stratified_e1_common_content_audit.py",
       "blob_sha": "84f758f85ccf834770e538a9c9535ab67a9a8dcf",
       "size_bytes": 3185,
@@ -1594,13 +1608,6 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
-    },
-    {
-      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
-      "blob_sha": "727a3728c1d5db441120296b384dedf13599caed",
-      "size_bytes": 8838,
-      "kind": "research_note",
-      "description": "Cross-era M-173/M-139/M-175 quotient dependency audit; two-bit recovery of labelled diagonal-atom endpoint valuation parities and false-positive independence check."
     }
   ],
   "files": [
