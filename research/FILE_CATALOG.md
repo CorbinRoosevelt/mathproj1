@@ -143,7 +143,7 @@
 - [M-157 theorem](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026-12-11.md) — exact cross-network prime-local decoder from the weighted K4 star and physical diagonal atom to the full nine-hypotenuse valuation vector; explicitly records the singleton-D false-positive case.
 
 ## Balanced-prime secondary Euclid sign transfer (M-156)
-- [M-156 theorem](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md) — identifies the M-154 local sign with the unique secondary Euclid factor r′±s′ carrying the full balanced-prime valuation; distinguishes this pair from the E1 roots.
+- [M-156 theorem](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md) — identifies the M-154 local sign with the unique secondary Euclid factor r′±s′ on the two A-incident balanced atoms v,x_E and u,x_F; the balanced e,x_G atom is absent from this secondary pair. The result distinguishes this body-secondary pair from the E1 roots.
 
 ## Area/triple-incidence parity closure (M-155)
 - [M-155 cross-theorem note](../AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md) — exact squareclass quotient of M-150's 81-term energy by M-149's area-only energy, checked independently against M-151 and placed in M-152's E1-root support context; no forced-square conclusion.
@@ -1080,4 +1080,4 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## M-177 balanced-prime / eighteen-triangle visibility crosswalk
 - [M-177 and its secondary-Euclid refinement](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) — a balanced prime is invisible to the six-leg product and E1 roots but visible in the eighteen-object squareclass iff c is odd; M-171/M-172 additionally force v_p(W)=3c, matching the parity of the sign-selected secondary Euclid factor of valuation c. The 81-entry correction instead has parity min(2c,alpha). Refinement: M-171/M-172 force v_p(W)=3c, three times the selected secondary Euclid factor valuation c. Conditional prime-local crosswalk; no global obstruction.
 
-| `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity, corrected A-incident balanced selectors, and q_A three-network sign map via M-85/M-86/M-87 | M-148, M-156, M-164, M-172, M-177 |
+| `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity, corrected A-incident balanced selectors, and q_A three-network sign map via M-85/M-86/M-87 | M-40, M-41/M-44, M-79, M-85, M-86, M-87, M-117, M-141, M-148, M-154, M-156, M-164, M-171, M-172, M-177 |
