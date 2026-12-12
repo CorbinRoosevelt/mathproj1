@@ -1,3 +1,6 @@
+## E1 three-atom signed root-excess formula
+- [All-three-atom signed root-excess law](../E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md) — M-147's signed qA allocation plus r+r-=gq_AT gives exact qA root excess v_p(g)+v_p(T), with d++ selecting r- and d+-/d-+ selecting r+. For qB/qC the excess remains max(v_p(T)-v_p(qX),0)=v_p(T/gcd(qX,T)) by M-141. Closes the accounting gap, not the E1 conjecture.
+
 ## E1-root excess / residual body-content crosswalk
 - [Two-atom root-excess identity and qA blind spot](../E1_ROOT_EXCESS_RESIDUAL_BODY_CONTENT_CROSSWALK_2026-12-11.md) — on (q_B,q_C), the residual exponent (v_p(T/\Delta)=\max(d-2x,0)) is exactly the positive excess of the unique E1 root valuation (d-x) over the atom exponent (x). M-147 allocates (q_A) by signed channel but does not separate its (g)-contribution, so the analogous formula remains open. No E1 obstruction.
 
