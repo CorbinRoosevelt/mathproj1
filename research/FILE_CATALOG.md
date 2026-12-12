@@ -984,3 +984,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Five-fold hypotenuse gcd energy modulo 8
 - [Crosswalk](../FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md) — composes M-133's prime congruence on the pairwise normalized-face overlap factors with M-140's higher gcd-energy spectrum. The five-fold energy is \(1\bmod8\); the four-fold and normalized pairwise energies are both \(\Delta\bmod8\).
+
+## Eighteen-triangle aggregate / physical atom squareclass redundancy
+- [Cross-era squareclass audit](../EIGHTEEN_TRIANGLE_PHYSICAL_ATOM_SQUARECLASS_REDUNDANCY_CROSSWALK_2026-12-11.md) — M-172 and M-159 both encode \([2P]\); their ratio is exactly \((DZ/(R^4\Delta))^2\) by M-139/M-140. The eighteen-object aggregate is therefore not an independent atom-parity observation. Crosslinks M-77/M-100/M-159/M-160/M-165/M-172; no new M-claim or obstruction.
