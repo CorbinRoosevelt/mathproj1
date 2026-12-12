@@ -1,3 +1,7 @@
+## M-77/M-78 cross-theorem transfer: exact but non-isomorphic
+
+Added [M77_M78_SPARSE_KUMMER_TRANSFER_CROSSWALK_2026-12-11.md](../M77_M78_SPARSE_KUMMER_TRANSFER_CROSSWALK_2026-12-11.md). In the all-odd rank-two Kummer-T branch, the M-28 six-edge parity vector is exactly `(v,e,q_B,eta_B,q_C,q_A)`: five physical gcd atoms map to five distinct sum-K4 edges, the `u` atom is invisible, and singleton-B contributes the exceptional `EG` bit. The augmented transfer has rank six and kernel precisely the `u` coordinate. This answers the apparent shared-K4 pattern: there is a sparse arithmetic coordinate transfer, but not an isomorphism of the two six-coordinate spaces or an S4 graph identification. Literature supplies the general incidence/Kummer frameworks but no exact cuboid-specific transfer; the result is a hand-derived recombination of existing M-22/M-28 tables, not a new obstruction or absolute-priority claim.
+
 ## Singleton-B odd-character p-adic family: one-prime exclusion fails
 
 Added [SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md](../SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md). For every p ≡ ±1 (mod 8), (A,B,C)=(2,p,2(1+p)) gives four radicands E²,F²,G²,D² whose residues are 4,4,8,8, all nonzero squares mod p. Hensel gives all four roots in Q_p. With E ≡ 2 and G ≡ −2, p divides only B among A,B,C,D and v_p(E+G)=v_p(A²−C²)=1. Thus singleton-B eta_B=1 is locally compatible even with the body-diagonal square. No global integral realization or Selmer conclusion is claimed; the remaining problem is genuinely global.
