@@ -983,3 +983,14 @@ Thus the (7\pmod8) part is an orientation-sensitive inert-Gaussian channel, whil
 ## M-133 / M-140: five-fold gcd-energy residue
 
 M-124 gives \(R=r_{EF}r_{EG}r_{FG}\); M-133 forces every prime factor of each overlap factor to be \(1\bmod8\), so \(R\equiv1\bmod8\). M-140 identifies \(\mathfrak G_5=R\), \(\mathfrak G_4=R^5\Delta\), and \(\mathfrak G_2/\mathfrak G_1=R^4\Delta\). Hence \(\mathfrak G_5\equiv1\bmod8\) and \(\mathfrak G_4\equiv\mathfrak G_2/\mathfrak G_1\equiv\Delta\bmod8\). This is an exact corollary only; it does not force \(R=1\), constrain \(\Delta\) beyond the displayed congruence, or imply E1/nonexistence. Full note: FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md.
+
+
+## Cross-era: the eighteen-object aggregate is the same atom character as the area / three-fold-energy aggregate
+
+M-172 gives \([\Pi_{18}]=[2P]\), since \(EFG=PZ\). M-159 independently gives \([\Pi_A\mathfrak G_3]=[2P]\). More strongly, M-139/M-140 imply
+\[
+\frac{\Pi_{18}}{\Pi_A\mathfrak G_3}
+=\frac{\Pi_H}{\mathfrak G_3}
+=\left(\frac{DZ}{R^4\Delta}\right)^2.
+\]
+Thus the two late aggregates are exactly rational-square equivalent; \(\Pi_{18}\) adds no independent squareclass bit beyond M-159. M-100/M-160 then identify their quotient by the quarter-character product with the total six-atom character \([P]\). This is only the all-six physical atom parity functional, not an identification with the genus-five Kummer all-six kernel (see M-165). Full audit: EIGHTEEN_TRIANGLE_PHYSICAL_ATOM_SQUARECLASS_REDUNDANCY_CROSSWALK_2026-12-11.md.
