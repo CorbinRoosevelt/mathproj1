@@ -1,3 +1,6 @@
+## M-184 dyadic Hilbert reciprocity cancellation
+- [Coprime-stratum Hilbert product audit](../E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md) — proves that the Q(√2) Hilbert product under E1 and gcd(N,Q)=1 reduces to the existing mod-8 condition; common-prime corrections remain open.
+
 ## M-183 all-prime local square conditions for the E1 roots
 - [All-prime E1 root local square theorem](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) — exact p-adic square criterion at every odd p|N, including the p≡1 mod8 common-prime branch p|a⁴+b⁴; identifies the Q(√2) fundamental-unit character ε=1+√2 and a non-common Jacobi product; bound-100/150 audit leaves 4/8 local survivors.
 - [All-prime root square audit](../e1_all_prime_root_square_sieve.py) — exact Master-Hit enumeration and p-adic square tests for every odd prime divisor of N.
