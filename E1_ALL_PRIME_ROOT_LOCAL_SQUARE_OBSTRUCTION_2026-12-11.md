@@ -189,17 +189,17 @@ M=(V_1U_2)^2+(U_1V_2)^2,
 \]
 factors N exactly by trial division, and tests the full p-adic square criterion (6) at **every** odd prime divisor of N. In the common-prime case it also checks the explicit unit-root congruence (4).
 
-| Exact audit | Parameter bound 100 | Parameter bound 150 |
-|---|---:|---:|
-| Primitive Euclid pairs | 2,040 | 4,582 |
-| Master-Hits | 270 | 462 |
-| Odd prime occurrences tested over all N | 905 | 1,625 |
-| Common-prime occurrences \(p\mid N,Q\) | 38 | 60 |
-| Disjoint occurrences \(p\mid N,\ p\nmid Q\) | 867 | 1,565 |
-| Master-Hits failing at least one all-prime local test | 266 | 454 |
-| Master-Hits passing every all-prime local test | 4 | 8 |
+| Exact audit | Bound 100 | Bound 150 | Bound 200 |
+|---|---:|---:|---:|
+| Primitive Euclid pairs | 2,040 | 4,582 | 8,160 |
+| Master-Hits | 270 | 462 | 698 |
+| Odd prime occurrences tested over all N | 905 | 1,625 | 2,527 |
+| Common-prime occurrences \(p\mid N,Q\) | 38 | 60 | 91 |
+| Disjoint occurrences \(p\mid N,\ p\nmid Q\) | 867 | 1,565 | 2,436 |
+| Master-Hits failing at least one all-prime local test | 266 | 454 | 683 |
+| Master-Hits passing every all-prime local test | 4 | 8 | 15 |
 
-For comparison, M-181's \(p\equiv7\pmod8\)-only test leaves 20 and 38 cases respectively when the cases with no such prime are included. The all-prime test reduces these to 4 and 8. Thus the \(p\equiv1\pmod8\) factors supply additional exclusions, including the common-prime branch.
+For comparison, M-181's \(p\equiv7\pmod8\)-only test leaves 20, 38, and 60 cases respectively when the cases with no such prime are included. The all-prime test reduces these to 4, 8, and 15. Thus the \(p\equiv1\pmod8\) factors supply additional exclusions, including the common-prime branch.
 
 A concrete example shows why that branch matters:
 \[
@@ -224,7 +224,7 @@ The bounded survivors are not E1 solutions: they pass only these local tests. No
 
 M-181 isolated the inert \(p\equiv7\pmod8\) channel, where both Brahmagupta roots are units. M-183 completes the prime-support case split over N: every odd prime divisor is \(1\) or \(7\pmod8\), and the \(1\pmod8\) primes either give two unit-root symbols or the explicitly resolved common-prime branch \(p\mid Q\).
 
-The next useful global step is not to multiply only the M-181 symbols. It is to aggregate the full local square data in (6), including the even valuation and leading-unit characters at common primes, and compare that aggregate with the signed Gaussian/Kummer factorization. The finite audit shows that this stronger local sieve is substantially sharper, but its eight bound-150 survivors make clear that it is still not sufficient.
+The next useful global step is not to multiply only the M-181 symbols. It is to aggregate the full local square data in (6), including the even valuation and leading-unit characters at common primes, and compare that aggregate with the signed Gaussian/Kummer factorization. The finite audit shows that this stronger local sieve is substantially sharper, but its 15 bound-200 survivors make clear that it is still not sufficient.
 
 No E1 proof or perfect-cuboid nonexistence result is claimed.
 
