@@ -35,7 +35,9 @@
       "depends_on": [
         "M-106",
         "M-111",
+        "M-117",
         "M-128",
+        "M-178",
         "M-180"
       ],
       "source_files": [
@@ -47,7 +49,8 @@
       "gaps": [
         "The p≡7 local conditions alone have bounded survivors and are not sufficient for E1.",
         "The p≡1 factors, common factors of the Q(√2) elements, and the 2-adic contribution are not controlled by a global reciprocity identity.",
-        "No E1 proof or perfect-cuboid nonexistence result."
+        "No E1 proof or perfect-cuboid nonexistence result.",
+        "Under E1, M-178 forces p∤T for these p≡7 primes; M-117 then places them in empty body-Gaussian activation strata. This separates the inert weighted-Kummer channel from the body-Gaussian and Smith-resonance supports, but still gives no contradiction."
       ]
     },
     {
