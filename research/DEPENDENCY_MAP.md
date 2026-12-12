@@ -994,3 +994,8 @@ M-172 gives \([\Pi_{18}]=[2P]\), since \(EFG=PZ\). M-159 independently gives \([
 =\left(\frac{DZ}{R^4\Delta}\right)^2.
 \]
 Thus the two late aggregates are exactly rational-square equivalent; \(\Pi_{18}\) adds no independent squareclass bit beyond M-159. M-100/M-160 then identify their quotient by the quarter-character product with the total six-atom character \([P]\). This is only the all-six physical atom parity functional, not an identification with the genus-five Kummer all-six kernel (see M-165). Full audit: EIGHTEEN_TRIANGLE_PHYSICAL_ATOM_SQUARECLASS_REDUNDANCY_CROSSWALK_2026-12-11.md.
+
+
+## Cross-theorem: six-leg product versus 81-entry area–hypotenuse cross-gcd energy
+
+M-142/M-139/M-175 give \([\mathcal L_6]=[2N]\), while M-171 gives \([\mathscr C]=[D\Omega Z\mathcal B]\). Therefore \([\mathcal L_6/\mathscr C]=[2ND\Omega Z\mathcal B]\). On a balanced prime with atom valuation \(c\) and normalized face-hypotenuse valuation \(\alpha\), the local quotient parity is \(\alpha+\min(2c,\alpha)\), which is zero for \(\alpha\le2c\) and \(\alpha\bmod2\) for \(\alpha>2c\). This is a dependent cross-network identity; it adds no independent restriction. Full derivation: `SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md`.
