@@ -97,3 +97,11 @@ The right side is computed exactly from rational coordinates and the rational gr
 This does **not** solve the scalar: the p-adic height numerator still needs a normalization-certified computation, and an explicit rational non-torsion point in the exact quotient model has not yet been located. A bounded search over small integral x-coordinates is not exhaustive and is not evidence of rank zero.
 
 The checker script's stale docstring claiming an automatic scalar lower bound was also corrected; the script is explicitly documented as not evaluating heights or logarithms.
+
+
+A small exact integral-point search on the (38,29) pair found one integral point on each displayed curve in the negative-x interval, but both are order-four torsion:
+[
+(-1329012,2127748212)in E_{UV}(mathbb Q),quad
+(-1377855,2317552110)in E_{UW}(mathbb Q),
+]
+with [2]P=(0,0). They are recorded in doc 72 only to prevent their accidental reuse as generators. This bounded integral search found no usable non-torsion point; it is not a search over all rational points.
