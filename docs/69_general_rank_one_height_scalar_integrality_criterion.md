@@ -1,61 +1,42 @@
-# 69. Uniform scalar-integrality criterion across all eight rank-one height/Kummer fibers
+# 69. Uniform p-integrality inputs across all eight rank-one height/Kummer fibers
 
 Date: 2026-12-12
 
-## Main theorem
+## Scope and correction
+
+This note records a reusable local/global integrality criterion and the exact arithmetic checks for all eight rank-one rows in Cipollini's Table (14).
+
+**Correction to the earlier version:** the checks prove that the p-adic elliptic logarithms and the standard global p-adic heights lie in \(p\mathbb Z_p\). They do **not** prove a lower bound for
+\[
+\alpha_p(G)=h_p(G)/\log_p(G)^2,
+\]
+because the valuation of \(\log_p(G)\) may be arbitrarily deeper than 1 absent a separate upper bound. Therefore the previous claim \(v_p(\alpha_p)\ge-1\), and the claimed automatic closure of the \(-4\) scalar budget, are withdrawn. The exact scalar valuations remain unresolved.
+
+## 1. Valid integrality criterion
 
 Let \(E/\mathbb Q\) have good ordinary reduction at an odd prime \(p\), with
 \[
-p\nmid \#E(\mathbb F_p).
+p\nmid\#E(\mathbb F_p).
 \]
-Assume that at every bad prime \(q\ne p\), the denominator of the rational component correction in the global p-adic height is a p-adic unit (it is enough that \(p\) not divide the exponent of the rational component group). Then, for the standard global p-adic height normalization,
+Assume that at every bad prime \(q\ne p\), the denominator of the rational component correction in the global p-adic height is a p-adic unit (it suffices that p not divide the rational component-group exponent). Then, under the standard global height normalization,
 \[
 \log_p(E(\mathbb Q))\subset p\mathbb Z_p,
 \qquad
 h_p(E(\mathbb Q))\subset p\mathbb Z_p.
-\]
-For every non-torsion \(G\in E(\mathbb Q)\),
-\[
-\boxed{v_p\!\left(\frac{h_p(G)}{\log_p(G)^2}\right)\ge -1.}
 \tag{1}
 \]
 
-The proof is local and does not require knowing a Mordell--Weil generator. Rank one is needed only to use this scalar as the coefficient in the global relation \(h_p(P)=\alpha_p\log_p(P)^2\) for every rational point.
+For the logarithm, multiply a point by the order \(m\) of its reduction. This order divides \(\#E(\mathbb F_p)\), hence is a p-adic unit. The multiple lies in the formal group, and its formal logarithm has coefficients \(a_n/n\), \(a_n\in\mathbb Z_p\), so it lies in \(p\mathbb Z_p\).
 
-If the chosen global height normalization is multiplied by \(p\), the lower bound improves by one. If it is divided by \(p\), the lower bound weakens to \(-2\), which still exceeds the \(-4\) coefficient budget used in the height-tail argument.
+For the local height at p, Bianchi's residue-disk sigma/division-polynomial identity expresses it as the logarithm of a cancelled p-adic unit on every nonzero residue disk; on the disk of \(O\), the formal sigma expression gives the same p-integrality using \(\log_p(p)=0\). At every bad prime \(q\ne p\), the local correction is p-integral by the component-group denominator hypothesis, while \(\log_p(q)\in p\mathbb Z_p\). Summing the local contributions gives (1).
 
-## Proof
+**What (1) does not imply:** it supplies lower bounds on both valuations, not an upper bound on \(v_p(\log_p(G))\). Hence it does not bound \(v_p(h_p(G)/\log_p(G)^2)\) from below.
 
-### Elliptic logarithm
+## 2. Exact verification for the eight rank-one rows
 
-Let \(m\) be the order of the reduction of \(P\). Since \(m\mid\#E(\mathbb F_p)\), it is a p-adic unit. Then \([m]P\) lies in the formal group and
-\[
-\log_p(P)=m^{-1}\log_{\widehat E}([m]P).
-\]
-The formal logarithm has coefficients \(a_n/n\), with \(a_n\in\mathbb Z_p\). For a formal parameter \(t\in p\mathbb Z_p\), each term has valuation at least \(n-v_p(n)\ge1\). Thus \(\log_p(P)\in p\mathbb Z_p\). The case reducing to \(O\) is the same with \(m=1\).
+The eight quotient pairs and sieve-prime lists are those of Table (14). We checked all 38 curve/prime combinations by direct finite-field point counts and exact discriminant arithmetic.
 
-### Local contribution at p
-
-For a nonzero residue disk, Bianchi's sigma/division-polynomial identity expresses the full local height as
-\[
-\lambda_p(P)=-\frac{2}{m^2}
-\log_p\!\left(\frac{\sigma_p^{(\gamma)}(mP)}{f_m(P)}\right),
-\]
-where \(m\) kills the reduced point. The quotient is a p-adic unit after cancellation, so its p-adic logarithm is in \(p\mathbb Z_p\). On the disk reducing to \(O\), use \(\sigma(t)=tS(t)\) with \(S(t)\in1+t\mathbb Z_p[[t]]\) and the standard branch \(\log_p(p)=0\); the logarithm of every nonzero \(t\in\mathbb Q_p\) is also in \(p\mathbb Z_p\). Hence the local p-height contribution is p-integral with one factor of p.
-
-### Bad primes
-
-For \(q\ne p\), the local height \(\lambda_q(P)\) is rational with denominator supported on the component-group exponent and fixed factors such as 2 and 12. Under the stated hypothesis it lies in \(\mathbb Z_p\). But
-\[
-\log_p(q)\in p\mathbb Z_p
-\]
-for every rational prime \(q\ne p\), because \(q\in\mathbb Z_p^\times\) and the p-adic logarithm kills its Teichmüller part. Thus every bad-prime summand \(\lambda_q(P)\log_p(q)\) lies in \(p\mathbb Z_p\). Summing the local terms proves \(h_p(P)\in p\mathbb Z_p\), and (1) follows.
-
-## Verification for the eight rank-one rows in Table (14)
-
-The eight fibers, their rank-one quotient pairs, and their sieve primes are exactly those in Cipollini's Table (14). We independently checked all 38 curve/prime combinations by direct finite-field point counts and exact discriminant arithmetic.
-
-In the table below, each entry is \(\#E(\mathbb F_p)/a_p\), where \(a_p=p+1-\#E(\mathbb F_p)\). Every entry has \(p\nmid\#E(\mathbb F_p)\) and \(a_p\not\equiv0\pmod p\), so every reduction is good ordinary and the logarithm/sigma multiplication index is prime to p.
+Each entry below is \(\#E(\mathbb F_p)/a_p\), where \(a_p=p+1-\#E(\mathbb F_p)\). Every entry has \(p\nmid\#E(\mathbb F_p)\) and \(a_p\not\equiv0\pmod p\), so the reduction is good ordinary and the reduction-point order is prime to p.
 
 | Fiber | p | Quotient data: \(E:\#E/a_p\) |
 |---|---:|---|
@@ -79,52 +60,55 @@ In the table below, each entry is \(\#E(\mathbb F_p)/a_p\), where \(a_p=p+1-\#E(
 | (100,59) | 11 | UW: 16/−4; VW: 8/4 |
 | (100,59) | 19 | UW: 16/4; VW: 24/−4 |
 
-The 38 rows all pass:
-- the displayed cubic discriminant is nonzero modulo \(p\);
-- the point count is not divisible by \(p\);
-- the trace is not divisible by \(p\) (ordinary reduction).
-
-### Component-group denominator check
-
-For the two-root quotient \(E_{AB}:y^2=x(x+A^2)(x+B^2)\), at odd bad primes the multiplicative indices are
-\[
-4v_q(A),\quad 4v_q(B),\quad 2v_q(A^2-B^2).
-\]
-For the two \(E_A\) rows, the odd bad primes divide one of the three pairwise root differences; no odd prime divides two such differences, so the reduction is multiplicative and the index is twice the valuation of that difference.
-
-Across all eight rows and all quotient curves, the odd-prime multiplicative indices are only
-\[
-\{2,4,8\}.
-\]
-In particular, none is divisible by any sieve prime (all sieve primes are at least 11).
-
-At 2, direct invariant calculations for every quotient used give
-\[
-v_2(c_4)=4,\qquad v_2(\Delta)\in\{12,16,32\}.
-\]
-If \(v_2(j)\ge0\), reduction is potentially good and the geometric component group has order at most 4. If \(v_2(j)<0\), reduction is potentially multiplicative and the possible positive minimal discriminant valuations are:
-- raw valuation 16: \(16,4\);
-- raw valuation 32: \(32,20,8\).
-
-If the reduction is actually multiplicative, its component-group order divides the corresponding minimal discriminant valuation in these lists; if it is additive potentially multiplicative (type \(I_n^*\)), its component group is 2-primary of order at most 4. None of the listed integers is divisible by any sieve prime \(11,13,17,19,37,41,43\). Thus the component-correction denominators at every bad prime are p-adic units for every row.
-
-## Consequence
-
-The scalar bound (1) is therefore available simultaneously for all eight rank-one height/Kummer fibers and all 38 curve/prime applications in Table (14), under the standard global height normalization. It removes the need to recover or numerically evaluate the eight pairs of rank-one generators merely to prove the sufficient \(v_p(\alpha)\ge-4\) hypothesis.
-
-The remaining normalization check is finite and explicit: confirm that the companion's \(h_p\) differs from the standard global decomposition by the documented factor (the cited Bianchi/Harvey convention is \(\pm2p\), which only improves the bound), rather than by an unrecorded negative power of \(p\). No exact scalar value is claimed.
-
-## Reproducibility
-
-- [scripts/check_rank1_height_scalar_integrality.py](../scripts/check_rank1_height_scalar_integrality.py) checks all 38 point-count, ordinary/good-reduction, odd-component-index, and 2-adic index assertions using exact integer arithmetic.
-- [docs/68](68_p_integrality_bound_for_rank_one_height_scalar.md) gives the representative (38,29) specialization and the arithmetic factorizations.
-- The source rank-one quotient/primes list is Cipollini, Table (14), lines 656–671 of the paper.
-
-
-### Good reduction of the genus-five source curves
-
-For each of the 19 fiber/prime pairs in Table (14), we also checked
+The 19 source-curve/fiber-prime combinations also satisfy
 \[
 p\nmid UVW,\qquad U^2,V^2,W^2\text{ pairwise distinct modulo }p.
 \]
-Thus the three double covers defining the genus-five fiber have six distinct branch values modulo p, so the source curve has good reduction at every sieve prime used in these eight rows. This makes the finite affine quotient maps integral maps between smooth models; ramification at branch points does not spoil pullback of an integral unit. These 19 checks are included in the same script.
+Thus the genus-five source curves have good reduction at all these primes.
+
+## 3. Component-correction denominator check
+
+For \(E_{AB}:y^2=x(x+A^2)(x+B^2)\), the discriminant is
+\[
+\Delta=16A^4B^4(A^2-B^2)^2.
+\]
+At odd bad primes the multiplicative indices are
+\[
+4v_q(A),\quad 4v_q(B),\quad 2v_q(A^2-B^2).
+\]
+For the two \(E_A\) rows, the odd bad primes divide only one of the three pairwise root differences; their multiplicative indices are twice the valuations of those differences.
+
+Across all eight rows and all quotient curves, the odd-prime indices are only
+\[
+\{2,4,8\}.
+\]
+No sieve prime divides one of these indices.
+
+At 2, the direct invariant calculations for every quotient give
+\[
+v_2(c_4)=4,\qquad v_2(\Delta)\in\{12,16,32\}.
+\]
+If \(v_2(j)\ge0\), reduction is potentially good and the geometric component group has order at most 4. If \(v_2(j)<0\), reduction is potentially multiplicative. The possible positive minimal discriminant valuations are:
+- raw valuation 16: \(16,4\);
+- raw valuation 32: \(32,20,8\).
+
+If reduction is actually multiplicative, its component-group order divides the corresponding minimal discriminant valuation; if it is additive potentially multiplicative (type \(I_n^*\)), its component group is 2-primary of order at most 4. None of these values is divisible by a sieve prime \(11,13,17,19,37,41,43\).
+
+Consequently the component-correction denominators are p-adic units in all 38 curve/prime applications. This verifies the bad-prime hypothesis in (1).
+
+## 4. What remains for the scalar
+
+The scalar valuation is
+\[
+v_p(\alpha_p(G))
+=v_p(h_p(G))-2v_p(\log_p(G)).
+\]
+The arithmetic above establishes \(v_p(h_p(G))\ge1\) and \(v_p(\log_p(G))\ge1\), but it does not bound the second valuation above. A rational non-torsion point can have a logarithm unusually close to zero p-adically. Rank one does not prevent that.
+
+The point-independence result in [doc 67](67_integral_sigma_unit_and_scalar_invariance.md) still helps: on a rank-one curve, any rational non-torsion point gives the same ratio \(\alpha_p\). But one must know or bound its logarithm valuation. The four values for (38,29), and the corresponding values for the other seven rows, remain unresolved.
+
+## 5. Reproducibility
+
+- [scripts/check_rank1_height_scalar_integrality.py](../scripts/check_rank1_height_scalar_integrality.py) checks all 38 point-count, ordinarity/good-reduction, odd-component-index, and 2-adic-index assertions using exact integer arithmetic.
+- The script also checks good reduction of the genus-five source model at all 19 fiber/prime pairs.
+- The script does not evaluate p-adic heights or elliptic logarithms and therefore does not certify any \(\alpha_p\) valuation.
