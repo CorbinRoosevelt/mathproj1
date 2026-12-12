@@ -1,4 +1,4 @@
-# Singleton-B signed routing into the fifth-half weighted Kummer pair
+# Exceptional sum/difference routing into the fifth-half weighted Kummer pair
 
 **Date:** 2026-12-11  
 **Claim:** M-180  
@@ -92,7 +92,7 @@ M-180 sharpens its interpretation:
 
 - On the \(E+G\) branch, \(\eta_B(p)\) is the parity of \(K_+\) if \(A\equiv C\pmod p\), and of \(K_-\) if \(A\equiv-C\pmod p\).
 - On the complementary \(E-G\) branch, \(\eta_B(p)=0\), but the selected weighted factor can still have odd valuation. Thus M-90's weighted pair records the combined parity of \(E+G\) and \(E-G\), while M-179 singles out only the plus branch.
-- If \(p\nmid A^2-C^2\), then (1) still shows that exactly one of \(K_+,K_-\) has valuation \(2v_p(B)\); its parity is even. The signed selector in (3) is only needed on the exceptional support \(p\mid A^2-C^2\).
+- If \(p\nmid A^2-C^2\) and \(p\mid B\), then exactly one of \(K_+,K_-\) has valuation \(2v_p(B)\), which is even. If also \(p\nmid B\), both weighted factors are p-units. The signed selector in (3) is only needed on the exceptional support \(p\mid A^2-C^2\).
 
 Since p divides \(V^2-U^2\), the Euclid identity \(W^2=U^2+V^2\) gives
 \[
