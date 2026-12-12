@@ -1,3 +1,7 @@
+## Singleton-B odd-character p-adic family: one-prime exclusion fails
+
+Added [SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md](../SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md). For every p ≡ ±1 (mod 8), (A,B,C)=(2,p,2(1+p)) gives four radicands E²,F²,G²,D² whose residues are 4,4,8,8, all nonzero squares mod p. Hensel gives all four roots in Q_p. With E ≡ 2 and G ≡ −2, p divides only B among A,B,C,D and v_p(E+G)=v_p(A²−C²)=1. Thus singleton-B eta_B=1 is locally compatible even with the body-diagonal square. No global integral realization or Selmer conclusion is claimed; the remaining problem is genuinely global.
+
 ## Singleton-B correlated-halves character: exact detection, no global exclusion
 
 Added [SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md](../SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md). The physical identity (E+G)(E-G)=(A-C)(A+C) refines eta_B: if p|E+G in singleton-B support, then E-G is a p-unit and v_p(E+G)=v_p(A-C)+v_p(A+C), with at most one A±C factor divisible by odd p. The four quotient halves map eta_B=1 to the unique two-face Kummer signature on Q_UV and Q_Sigma. M-46 shows this state is distinguishable on the sparse local image. This does not force the state to vanish: the incidence matrix admits it, and a global simultaneous Selmer/height relation is still missing. Literature supports fiberwise correlated Kummer/height methods, not a uniform parity theorem for this character.
