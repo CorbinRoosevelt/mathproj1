@@ -462,10 +462,10 @@
     },
     {
       "id": "M-145",
-      "statement": "Under the hypothetical primitive-perfect-cuboid and E1 hypotheses, the four pairwise-coprime integers gcd(q_X,r_+), gcd(q_X,r_-) for X=B,C multiply atomwise to Delta_X and jointly to Delta_B Delta_C. This common E1-root overlap is recovered independently by the normalized face-area row F_BC and matching-area row M_A in the 9x9 area/hypotenuse gcd array; the body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. Every M-128 resonance prime's full q_X-primary part lies on one E1 root.",
+      "statement": "Under the hypothetical perfect-cuboid and E1-square hypotheses, the four pairwise-coprime q_B/q_C root-overlap factors multiply to Delta_B Delta_C. This is recovered by the M-144 face-area and matching-area rows only after dividing by the explicit balanced-prime row normalizers B_BC and B_MA; the body-hypotenuse columns recover Delta_B^2 and Delta_C^2 unchanged.",
       "status": "hand_proof_in_scope",
-      "scope": "Every hypothetical primitive positive perfect cuboid with integral face diagonals and integral space diagonal; the perfect-cuboid square condition supplies the two coprime Brahmagupta roots. No assumption that Conjecture E1 is true.",
-      "evidence": "Complete hand proof by composition of M-141 and corrected M-144; no new computation is required. The existing M-144 audit script was independently replayed on all 1,260 matching-support valuation profiles and already uses the corrected h_C column formula.",
+      "scope": "Necessary condition in the hypothetical perfect-cuboid/E1-square setting. The row identities include the M-171 balanced-overlap corrections; the body-hypotenuse column identities are unchanged. No E1 proof or nonexistence result.",
+      "evidence": "M-141 gives the root gcd allocation. M-144 §2A/M-171 §6 give the balanced-prime row correction vectors: F_BC receives 3 min(c,alpha) from v,x_E and u,x_F; M_A receives 3 min(2c,alpha) from e,x_G. The H_B,H_C columns have no balanced correction because such primes do not divide D.",
       "depends_on": [
         "M-44",
         "M-128",
@@ -478,8 +478,8 @@
         "nine_triangle_cross_gcd_row_column_audit.py"
       ],
       "gaps": [
-        "This is a necessary condition for a hypothetical cuboid; it does not prove Conjecture E1 or cuboid nonexistence.",
-        "Novelty is candidate-new relative to targeted inspection of Peschmann (arXiv:2604.28072 and 2605.00573), Dragan (2014), Plick (2017), and AMRAL 2026; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search."
+        "No E1 proof or perfect-cuboid nonexistence consequence follows.",
+        "The correction factors are necessary normalizers, not a contradiction."
       ]
     },
     {
