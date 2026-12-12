@@ -139,3 +139,10 @@ The valuation is independent of which non-torsion rational point is chosen, but 
 5. Check the eight infinity charts with their exact sign choices and differential scalings.
 
 No scalar valuation is asserted in this note. No all-fiber conclusion is drawn.
+
+
+## General prime-to-p index
+
+The same argument is not restricted to \(m=2,4\). For any \(m\) with \(p\nmid m\), the finite group scheme \(E[m]\) is finite étale, so its nonzero torsion divisor is reduced. The standard division-polynomial recurrence gives an integral primitive division function: for odd m its leading coefficient is m, and for even m the leading scalar factor is a divisor of a power of 2 times m. Hence it is a unit modulo p whenever \(p\nmid 2m\). Since all primes in the eight rank-one sieve rows are odd and the reduction-point order divides \(\#E(\mathbb F_p)\), the same integral-unit cancellation applies to every finite residue disk in all 38 curve/prime instances, not just the (38,29) orders 2 and 4.
+
+This is the finite-disk input used in [doc 70](70_infinity_chart_and_improved_rank1_tail.md).
