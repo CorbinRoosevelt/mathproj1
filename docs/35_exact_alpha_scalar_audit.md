@@ -114,3 +114,15 @@ is independent of the chosen non-torsion rational point on a rank-one elliptic c
 and the ratio is unchanged.
 
 Accordingly, the actual computational input can be any exact rational non-torsion point, not necessarily the companion's named generator or a saturated generator. The rank-one hypothesis remains essential: without it, two non-torsion points need not lie in the same rational rank-one direction. This refinement reduces the data-recovery burden but does not supply the missing point or any of the four p-adic valuations. See [docs/67](67_integral_sigma_unit_and_scalar_invariance.md) for the proof and the integral finite-disk sigma-unit lemma.
+
+
+## 2026-12-12 refinement: an exact lower bound may replace the four scalar computations
+
+The arithmetic and local-height decomposition in [docs/68](68_p_integrality_bound_for_rank_one_height_scalar.md) give a stronger route than evaluating the four exact scalar valuations. For these two curves, the bad-prime component-group exponents have no factor 11 or 13; the good-prime local height and the p-adic elliptic logarithm are both in p Z_p. Under the standard global height normalization this gives
+\[
+v_p(h_p(P))\ge1,\qquad v_p(\log_p(P))\ge1,
+\qquad v_p(\alpha_p(P))\ge-1.
+\]
+The documented \(\pm2p\) normalization only improves this bound. Even allowing one inverse factor of p would give \(v_p(\alpha)\ge-2\), still above the required -4.
+
+Therefore the exact four valuations in the table are no longer necessary to establish the scalar-budget inequality, provided the package's normalization is matched to the stated global decomposition and the component-correction denominator convention. They remain useful only if an exact scalar value is independently desired. The arithmetic inputs are reproducible with [scripts/check_38_29_p_integrality_data.py](../scripts/check_38_29_p_integrality_data.py). This is a conditional lower-bound proof, not an exact scalar evaluation.
