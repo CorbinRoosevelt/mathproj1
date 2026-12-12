@@ -87,7 +87,7 @@ Moreover,
 \gcd(\Omega\Delta,ZR)=1.}
 \tag{2}
 \]
-This is unconditional within the stated hypothetical primitive-perfect-cuboid setting. It does not prove E1, eliminate a valuation stratum, or prove nonexistence.
+Here \(\mathcal B\) is M-171's balanced-overlap factor: the product over primes simultaneously dividing one of \((v,x_E),(u,x_F),(e,x_G)\), with exponent \(12\min(c_p,\alpha_p)+3\min(2c_p,\alpha_p)\) as defined in M-171 §2. This is unconditional within the stated hypothetical primitive-perfect-cuboid setting. It does not prove E1, eliminate a valuation stratum, or prove nonexistence.
 
 Taking squarefree kernels in (1) gives the compact corollary
 \[
