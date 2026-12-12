@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Type:** exact cross-theorem product identity and primewise allocation table.  
-**Status:** hand proof from M-40, M-117, M-141, M-147, M-148, M-154, M-156, M-164, M-171, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
+**Status:** hand proof from M-40, M-85, M-86, M-87, M-117, M-141, M-147, M-148, M-154, M-156, M-164, M-171, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
 
 ## 1. Question
 
