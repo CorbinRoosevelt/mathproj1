@@ -4014,7 +4014,7 @@
     "prior_family_archive": "archive/M_THEOREM_FAMILIES_PRETHIRD_CONSOLIDATION_2026-12-10.json",
     "intermediate_family_archive": "archive/M_THEOREM_FAMILIES_PRESECOND_CONSOLIDATION_2026-12-10.json",
     "original_component_archive": "archive/M_CLAIMS_PRECONSOLIDATION_2026-12-10.json",
-    "consolidation_note": "M_THEOREM_CONSOLIDATION_2026-12-10.md",
+    "consolidation_note": "M_THEOREM_CONSOLIDATION_2026-12-10.md; legacy M-25–M-54 component entries are retained in the ledger for provenance and map to M-75–M-79; M-82 is a component corollary of M-79. The active registry records the consolidated claims, not duplicate component claims.",
     "mapping": {
       "M-75": {
         "prior_families": [
@@ -4119,6 +4119,12 @@
         "original_component_ids": [
           "M-33"
         ]
+      },
+      "M-82": {
+        "prior_families": [
+          "M-79"
+        ],
+        "original_component_ids": []
       }
     }
   },
