@@ -27,6 +27,49 @@
   ],
   "claims": [
     {
+      "id": "M-181",
+      "statement": "For every odd prime p≡7 mod8 dividing N=V_2^2−U_2^2, one has p∤H R L, where H=gcd(W_2,V_1)gcd(W_1,V_2), R=W_1W_2+V_1V_2, and L=W_1W_2−V_1V_2. Therefore E1's two normalized root-square conditions R/H=r_+^2 and L/H=r_-^2 force (R/H|p)=(L/H|p)=1, and in particular (a^4+b^4|p)=1. The local condition is expressible as a quadratic-residue symbol in Q(√2) at the prime ideal selected by W_2−V_2√2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact necessary local condition for E1 at every inert prime dividing the second Euclid-parameter difference. The associated parameter-bound-100 audit is exact finite computation only; no global E1 exclusion is claimed.",
+      "evidence": "Since p|V_2^2−U_2^2 and gcd(U_2,V_2)=1, p∤U_2V_2 and W_2^2≡2V_2^2, so p∤H. If p|R or L, then p∤V_1W_1 and (W_1/V_1)^2≡1/2, forcing (U_1/V_1)^2≡−1/2; this is impossible for p≡7 mod8. Thus p∤R L. E1 makes R/H and L/H integer squares, giving their local Legendre symbols +1. Their product modulo p is V_2^2(2U_1^2+V_1^2)=2V_2^2(a^4+b^4), which yields the weaker quartic-sum residue condition. The bound-100 script finds 270 Master-Hits, 264 with inert support, of which 250 fail the full local root-residue test and 14 pass it.",
+      "depends_on": [
+        "M-111",
+        "M-180"
+      ],
+      "source_files": [
+        "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md",
+        "e1_inert_prime_local_square_sieve.py",
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md"
+      ],
+      "gaps": [
+        "The p≡7 local conditions alone have bounded survivors and are not sufficient for E1.",
+        "The p≡1 factors, common factors of the Q(√2) elements, and the 2-adic contribution are not controlled by a global reciprocity identity.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
+      "id": "M-180",
+      "statement": "For every hypothetical primitive positive perfect cuboid, and every odd prime p dividing U_2^2-V_2^2 with p not dividing E G, the signs U_2≡κV_2 and E≡−σG modulo p route p to exactly one fifth-half weighted factor K_+=V_2E+U_2G or K_−=V_2E−U_2G: K_+ iff κ=σ, otherwise K_−. The selected factor has valuation 2v_p(B)+v_p(U_2^2−V_2^2). For every p≡7 mod8 dividing U_2^2−V_2^2, primitiveness forces p∤EG, so all inert exceptional primes are covered; summing gives Σ_{p≡7(8)}v_p(K_sel(p))≡1_{C>A} mod2.",
+      "status": "hand_proof_in_scope",
+      "scope": "Prime-local signed allocation and global inert-prime parity for every hypothetical primitive positive perfect cuboid in the genus-five/master coordinates. It refines M-90/M-111 but does not prove E1 or cuboid nonexistence.",
+      "evidence": "The weighted product identity is K_+K_−=(V_2^2−U_2^2)B^2. If p|U_2^2−V_2^2, gcd(U_2,V_2)=1 gives U_2≡κV_2 with κ=±1. If p∤EG, (E+G)(E−G)=u^2(U_2^2−V_2^2) gives E≡−σG with σ=±1. Reducing K± modulo p shows exactly one is divisible, K+ iff κ=σ; the product identity gives its full valuation. For p≡7 mod8, p∤EG follows by contradiction from E^2=A^2+B^2 and G^2=B^2+C^2: divisibility of E or G would either force p|A,B,C or make −1 a square modulo p. M-111's aggregate parity then gives the global selected-factor sum.",
+      "depends_on": [
+        "M-90",
+        "M-111"
+      ],
+      "source_files": [
+        "SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md",
+        "EXCEPTIONAL_WEIGHTED_SUM_INERT_PRIME_CONSTRAINT_2026-12-10.md",
+        "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md"
+      ],
+      "gaps": [
+        "No relation yet connects the selected K± inert valuations to the E1 Brahmagupta root factors.",
+        "The fifth Kummer vector is not an independent Kummer rank; the global parity is a necessary arithmetic datum, not an obstruction.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-179",
       "statement": "For every hypothetical primitive positive perfect cuboid, the odd-prime squareclasses of B+E, B+G, B+D, E+D, G+D are respectively v,e,q_B,q_C,q_A. The six genus-five half-Kummer sum-edge parities are universally (v,e,q_B,epsilon_EG,q_C,q_A), with epsilon_EG=v_p(E+G) mod 2; no all-odd rank-two T-branch or p|N_odd hypothesis is needed. Across the three balanced atoms, v,x_E gives the BE Kummer edge and one secondary Euclid factor; e,x_G gives the BG Kummer edge but no secondary factor; u,x_F gives no odd half-Kummer edge but does give one secondary factor. In the u,x_F case, v_p(E+G) is either 0 or exactly 2c, so its parity is zero.",
       "status": "hand_proof_in_scope",
