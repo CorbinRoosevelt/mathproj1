@@ -141,11 +141,7 @@ Full note: [M-157](../VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026
 
 ## M-156 — balanced-prime secondary Euclid sign transfer
 
-**Statement.** For a hypothetical primitive perfect cuboid and an odd balanced prime p|U₂W₁, p∤U₁V₁V₂, put u=v_p(U₂), h=gq_A. M-39/M-40 give the primitive Pythagorean triple (s/h,t/h,U₁U₂/h)=(r′²+s′²,2r′s′,r′²−s′²). Then p∤h and exactly one of r′−s′, r′+s′ has valuation u. Its sign is selected by M-154: η=+1 iff p^u||r′−s′ iff v_p(s−t)=2u; η=−1 iff p^u||r′+s′ iff v_p(s+t)=2u; η=δε for the two local Gaussian signs.
-
-**Evidence/status.** Complete hand proof from M-39/M-40 and M-154. Candidate-new only as a cuboid-specific sign-transfer statement; classical primitive Pythagorean parametrization and factor identities are prior art. In the E1 case, M-148 places balanced one-coordinate primes outside g away from both E1 roots, so this secondary Euclid pair is a distinct channel. No congruence p≡1 mod 4 is claimed: p divides a leg, not the hypotenuse, of the primitive triple.
-
-**Limit.** Does not exclude balanced primes, prove E1, or repair M-143/M-144's proof-audit gap. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
+For a hypothetical primitive perfect cuboid and an odd balanced prime \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\), put \(u=v_p(U_2)\), \(h=gq_A\). M-39/M-40 give the primitive triple \((s/h,t/h,U_1U_2/h)=(r'^2+s'^2,2r's',r'^2-s'^2)\). Then \(p\nmid h\), and exactly one of \(r'-s'\), \(r'+s'\) has valuation \(u\), selected by M-154's sign \(\eta=\delta\epsilon\). In the E1 case M-148 places this balanced prime outside both E1 roots, so it is a distinct secondary-Euclid channel. M-178 now combines the two root products into the global identity \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 itself does not exclude balanced primes. Full proof: [M-156](../BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md).
 
 ## M-155 — area/triple-incidence parity closure
 
@@ -161,23 +157,11 @@ The first equality is M-149/M-150 squareclass cancellation; the second is M-149'
 
 ## M-154 — balanced ordinary-edge simultaneous-square local compatibility
 
-**Statement.** For odd p|U₂W₁ with p∤U₁V₁V₂, write u=v_p(U₂)>0 and w=v_p(W₁)>0, X=U₁V₂, Y=V₁U₂, Z=W₁U₂. Then X²+Y² and X²+Z² are both squares in Z_p automatically. If t²=X²+Y² and s²=X²+Z² in integers, unique signs ε,δ,η satisfy v_p(t−εX)=2u, v_p(s−δX)=2(u+w), and v_p(s−ηt)=2u, with η=δε.
+For odd \(p\mid U_2W_1\) with \(p\nmid U_1V_1V_2\), the Master and space-diagonal radicands are automatically squares in \(\mathbb Z_p\). If global integer roots exist, unique signs satisfy \(v_p(t-\epsilon X)=2u\), \(v_p(s-\delta X)=2(u+w)\), and \(v_p(s-\delta\epsilon t)=2u\). Thus the balanced state cannot be eliminated by a one-prime local argument. M-171 later repairs M-143's aggregate identity by retaining the balanced profile; M-144/M-145 include the row/column consequences. M-154 itself is only the local compatibility result. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
 
-**Proof/evidence.** Hensel's lemma at 1 proves local solubility; factorization of the three differences of squares proves the exact root congruences. Hand proof; no computation or formalization claimed.
+## M-153 — balanced ordinary-edge Z-support audit (gap repaired)
 
-**Literature assessment.** Peschmann arXiv:2604.09328 gives the simultaneous-square reduction and Gaussian norm framework; arXiv:2605.00573 Proposition 4.10 gives the p-adic valuation dichotomy for f₁. Neither inspected source states this balanced-physical-atom compatibility lemma or excludes the overlap. Candidate-new cuboid-specific synthesis only; the Hensel argument is standard.
-
-**Limit.** Answers M-153 negatively at the single-prime local level: the two square conditions do not exclude the balanced prime. It does not prove a global perfect cuboid, eliminate balanced primes globally, establish E1, or repair M-143/M-144. Full proof: [M-154](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md).
-
-## M-153 — balanced ordinary-edge Z-support audit
-
-**Question.** Does the perfect-space-diagonal square condition exclude primes simultaneously dividing an ordinary physical atom and its normalized face hypotenuse, e.g. p|v and p|x_E=E/(v q_C)?
-
-**Answer obtained.** No exclusion is presently established. The master-tuple Euler brick from (a,b)=(9,8), (m,n)=(11,6) has (A,B,C)=(85,720,132), (E,F,G)=(725,157,732), v=5, q_C=1, x_E=145, and gcd(v,x_E)=5. Its space diagonal is not integral, so it does not settle the perfect-cuboid-specific question. Peschmann's Master-Hit paper and Roberts' constraints paper do not state the missing disjointness theorem.
-
-**Audit finding.** M-49's unequal ordinary-edge valuation classification is for p|g. M-143 §3.4 applies it to arbitrary p|u,v,e on Z-support without supplying the additional f1-square argument. M-149/M-150 explicitly retain equal-endpoint ordinary-edge cases. Thus M-143's final identity is not refuted, but its proof step is not established by the cited support theorem. Treat it as proof-audit pending.
-
-Full audit and exact arithmetic: [M-153](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md).
+This audit identified a genuine gap in the original M-143/M-144 argument: M-49's unequal-endpoint calculation was used outside its \(p\mid g\) scope, while equal-endpoint ordinary-atom primes can also divide a normalized face hypotenuse. M-154 showed that the two local square conditions do not exclude this balanced profile. M-171 then repaired the universal 81-entry formula by adding the exact balanced correction \(\mathcal B\); M-144 now includes row/column correction vectors, and M-145 includes the corresponding row normalizers. The old uncorrected M-143 formula is superseded, not disproved. The remaining open question is whether a genuine perfect cuboid realizes such a prime or whether global E1/master-tuple information constrains the aggregate correction. Full audit: [M-153](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md).
 
 ## M-152 — L-root support of the triple-incidence squareclass
 
@@ -297,17 +281,6 @@ mathscr C=D^9Omega^9Delta^4Z^3R^4mathcal B,qquad
 operatorname{sf}(mathscr C)=operatorname{sf}(DOmega Zmathcal B).
 ]
 The M-153 gap is repaired by M-171's explicit local correction; do not cite the uncorrected formula universally. Status: superseded.
-
-## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
-
-**Statement.** For the nine primitive face/body/matching triangle areas A_i and hypotenuses H_j of a hypothetical primitive positive perfect cuboid, define Q=q_Aq_Bq_C, T=D/Q, Z=EFG/(uveQ), R=gcd(h_A,h_B,h_C), Delta=gcd(Q,T), and Omega=product_X gcd(q_X,X/q_X). Then
-Product_{i,j=1..9} gcd(A_i,H_j) = D^9 * Omega^9 * Delta^4 * Z^3 * R^4; Omega=gcd(Q,ABC/Q), gcd(Omega,Delta)=1, and gcd(Omega*Delta,Z*R)=1. Consequently sf(C)=sf(D*Omega*Z).
-
-**Evidence/status.** Proof-audit pending (M-153). The singleton-D and diagonal-support valuation calculations are retained, but the Z-support case assumes all physical atoms are p-units. M-49's cited unequal-valuation classification is only for p|g; M-149/M-150 retain equal-endpoint ordinary-atom primes outside g. An exact Euler brick realizes p|v and p|x_E. The perfect-space-diagonal exclusion remains open, so the global identity is not disproved but its current proof is incomplete. On singleton-D support the exponent is 9v_p(D). On diagonal support XD, with a=v_p(X), d=v_p(D), the exponent is 9d+9min(d,a-d) if a>d, and 9d+4min(a,d-a) if d>a. On Z-support, with alpha,beta,gamma the valuations of x_E,x_F,x_G and at least one zero, it is 3v_p(Z)+4v_p(R). The companion audit's local formulas were independently reproduced in-session: 1,600 unequal diagonal pairs, 1,260 matching-support triples, and 40 singleton-D profiles passed. This is a bounded algebraic regression, not a cuboid search or formal proof.
-
-**Literature assessment.** Targeted inspection of Dragan (2014), Plick (2017), AMRAL FTR–AREA R01, and AMRAL PC–GSC-35 did not locate this exact 81-term area–hypotenuse gcd product. GSC-35's paired signed-diagonal gcd masks are adjacent prime-support machinery, but concern two Euclid-source legs rather than the nine-area/nine-hypotenuse cross-network. Candidate-new synthesis relative to the inspected corpus; no absolute priority claim and broader MathSciNet/zbMATH, dissertation, and multilingual searches remain outstanding.
-
-**Limits.** This is a structural necessary identity. It does not prove E1, eliminate a cuboid stratum, or prove nonexistence. The universal E1 obstruction remains the sole primary research target. Full proof: [M-143](../NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md).
 
 ## M-142 — nine-triangle area content and reduced-product theorem
 
@@ -1213,3 +1186,16 @@ Primary note: [M-177 balanced-prime / eighteen-triangle visibility crosswalk](..
 ## M-178 — global E1/secondary-Euclid product bridge
 
 The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Balanced-prime sign selectors \(\mathfrak b_+\mid r'-s'\), \(\mathfrak b_-\mid r'+s'\) are coprime; their product is absent from both E1 roots and from \(T\), but its cube divides the M-142 area normalizer \(W\) by M-177. Exact necessary compatibility identity only; no contradiction.
+
+## M-117 — four-star to Gaussian-orientation activation
+
+M-114's four-star valuation decoder determines the active subset among the three primitive Gaussian body-triangle representations at every odd \(p\mid N_{\rm odd}\). The exact pairwise and triple gcd lattice of \(H_A,H_B,H_C\) is recorded, with common content \(T=D/(q_Aq_Bq_C)\). Structural activation theorem; no nonexistence conclusion. Full proof: [M-117](../FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md).
+
+## M-118 — six-hypotenuse cross-network squareclass
+
+The product of the three primitive matching hypotenuses and three primitive body hypotenuses is \((DZ)^2T\); its squarefree kernel is \(\operatorname{sf}(T)\), the common body-hypotenuse gcd. This is the exact product/squareclass composition of M-116 and M-117, not a proof that \(T\) is square. Full proof: [M-118](../SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md).
+
+## M-119 — six-triangle diagonal-prime isolation
+
+Every odd prime dividing \(D\) is absent from all three primitive matching hypotenuses and occurs in exactly two or three primitive body hypotenuses. Three-fold occupancy is equivalent to divisibility of \(T\); two-fold occupancy identifies the missing body representation. Exact prime-incidence synthesis of M-116/M-117 and the physical support decoder. Full proof: [M-119](../SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md).
+
