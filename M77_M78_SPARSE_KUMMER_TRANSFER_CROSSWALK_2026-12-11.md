@@ -7,13 +7,13 @@
 ## 1. Question
 
 M-77 (component M-22) reconstructs the six physical gcd-atom parity coordinates
-[
+\[
 x=(u,v,e,q_A,q_B,q_C)^T\in\mathbb F_2^6.
-]
+\]
 M-78 (components M-28–M-30 and M-46) reconstructs a sparse six-edge Kummer valuation-parity vector on the second (K_4), with edge order
-[
+\[
 (BE,BG,BD,EG,ED,GD).
-]
+\]
 Both are six-coordinate systems, but their vertices, edges, and arithmetic meanings differ.
 
 **Question.** Is there an exact transfer from the physical atom decoder to the genus-five Kummer decoder, or is the apparent shared (K_4) structure only a visual analogy?
@@ -21,19 +21,19 @@ Both are six-coordinate systems, but their vertices, edges, and arithmetic meani
 ## 2. Exact transfer formula
 
 For an odd prime (p\mid N) in the all-odd rank-two Kummer-`T` branch, define
-[
+\[
 x_p=(v_p(u),v_p(v),v_p(e),v_p(q_A),v_p(q_B),v_p(q_C))^T\bmod2.
-]
+\]
 Let
-[
+\[
 \eta_B(p)=v_p(E+G)\bmod2
-]
+\]
 on singleton-(B) support, and set \(\eta_B(p)=0\) on all other support strata. The M-28 Kummer vector is
-[
+\[
 k_p=(v_p(B+E),v_p(B+G),v_p(B+D),v_p(E+G),v_p(E+D),v_p(G+D))^T\bmod2.
-]
+\]
 Then the complete atom-to-Kummer table is exactly
-[
+\[
 \boxed{
 k_p=
 \begin{pmatrix}
@@ -53,7 +53,7 @@ v\\e\\q_B\\\eta_B\\q_C\\q_A
 \end{pmatrix}
 \pmod2.}
 \tag{1}
-]
+\]
 Here each atom symbol in the vector denotes its (p)-adic valuation modulo two.
 
 In words:
@@ -66,23 +66,23 @@ In words:
 - singleton-(B) support contributes the exceptional (EG) coordinate \(\eta_B\), which is not a physical gcd atom.
 
 The five atom-to-edge entries follow because the M-28 values are
-[
+\[
 \epsilon_v=\min(v_p(A),v_p(B))=v_p(v),\quad
 \epsilon_e=v_p(e),\quad
 \epsilon_{q_X}=v_p(q_X).
-]
+\]
 The (u)-row is zero by M-28. The exceptional singleton-(B) bit is exactly M-28's \(\eta_B\).
 
 ## 3. Rank, kernel, and what the six observations do not encode
 
 The (6\times7) matrix in (1) has rank six and kernel
-[
+\[
 \ker P=\langle(1,0,0,0,0,0,0)\rangle,
-]
+\]
 the physical (u)-coordinate. If the singleton-(B) coordinate is omitted, the (6\times6) atom-only transfer has rank five and kernel
-[
+\[
 \langle(1,0,0,0,0,0)\rangle,
-]
+\]
 and its image is the five-coordinate subspace \(k_{EG}=0\).
 
 This gives a precise interpretation of M-46's sparse-image recovery:
@@ -108,8 +108,8 @@ The two (K_4) pictures share incidence language but are not the same graph actin
 ## 5. Proof
 
 M-28 gives, in edge order \((BE,BG,BD,EG,ED,GD)\), the local parity vectors:
-[
-egin{array}{c|c}
+\[
+\boxedegin{array}{c|c}
 \text{physical support}&k_p\\\hline
 u&000000\\
 v&(\epsilon_v,0,0,0,0,0)\\
@@ -121,7 +121,7 @@ q_C&(0,0,0,0,\epsilon_{q_C},0)\\
 \text{singleton }B&(0,0,0,\eta_B,0,0)\\
 \text{singleton }C&000000.
 \end{array}
-]
+\]
 For each physical atom (X\!Y), its atom is the gcd of the corresponding endpoints, so its valuation is \(\min(v_p(X),v_p(Y))\). M-28 identifies the corresponding nonzero Kummer coordinate with this same minimum modulo two. The (u)-case and singleton cases are explicitly given by M-28. Since M-25 classifies the allowed support strata as mutually exclusive at such a prime, these rows combine into the single formula (1). The rank and kernel follow by inspection: the six nonzero columns are six distinct standard basis vectors, while the (u)-column is zero. \(\square\)
 
 ## 6. Literature check
