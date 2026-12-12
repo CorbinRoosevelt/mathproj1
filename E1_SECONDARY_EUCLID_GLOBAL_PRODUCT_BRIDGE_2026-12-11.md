@@ -132,7 +132,7 @@ W=\frac{A^3B^3C^3D}{32( uveq_Aq_Bq_C)^3}
 \]
 gives \(v_p(W)=3c_p\): exactly two physical edges and their ordinary gcd atom have valuation \(c_p\), while \(D\) and all q-atoms are p-units. Multiplying over the balanced set proves (9).
 
-## 5. Primewise table: the three diagonal atoms versus the balanced ordinary atoms
+## 6. Primewise table: the three diagonal atoms versus the balanced ordinary atoms
 
 For \(p\mid q_X\), \(X\in\{A,B,C\}\), put
 \[
@@ -161,7 +161,7 @@ At every listed prime,
 \]
 This is the primewise form of the global product identity (3).
 
-## 6. The q_A two-sign refinement from M-87
+## 7. The q_A two-sign refinement from M-87
 
 For \(p\mid q_A\), let \(\rho_1(p)\) be the M-38/M-41 signed Gaussian character. M-147 gives the E1-root side:
 \[
@@ -203,7 +203,7 @@ The two signs have different meanings:
 
 M-87 gives \(\tau_p\) from the two Gaussian orientations and a common twist, but does not force \(\tau_p\) from \(\rho_1\). Hence this refines the local allocation without yet coupling the E1-root side to the secondary-factor side.
 
-## 7. Relation to the master quartic and remaining gap
+## 8. Relation to the master quartic and remaining gap
 
 The secondary triple also satisfies
 \[
@@ -222,7 +222,7 @@ What is not known is a global relation forcing the two q_A signs \(\rho_1,\tau_p
 
 No theorem currently proves that the balanced correction is nontrivial or nonsquare globally, that \(W/\mathfrak b_{\rm area}^3\) has a prescribed squareclass, or that the simultaneous E1 conditions are impossible. M-178 is an exact global product bridge and allocation table, not a contradiction.
 
-## 8. Dependencies
+## 9. Dependencies
 
 - M-40: the secondary Euclid pair is the primitive \((G,A,D)\) triangle.
 - M-117: body Gaussian activation on q_A diagonal support.
