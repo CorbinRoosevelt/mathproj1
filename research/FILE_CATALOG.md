@@ -1,3 +1,6 @@
+## M-175 / M-166 augmented atom-to-Kummer false-positive audit
+- [Cross-theorem audit](../M175_M166_AUGMENTED_ATOM_TO_KUMMER_NO_GO_AUDIT_2026-12-11.md) — asks whether M-175's six-leg/nine-area quotient repairs M-166's atom-to-sum Kummer no-go. It does not: on singleton-B support the six atom parities are zero and the M-175 quotient parity is fixed at 1, while the unresolved E+G cancellation bit eta_B remains free in the local table. Hence even the augmented seven-bit data do not determine the six sum parities. Local-data result only; global realizability and E1 remain open.
+
 ## Nine-area higher gcd-energy spectrum
 
 - [Complete local-profile spectrum](../NINE_TRIANGLE_AREA_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md) — exact all-k subset-gcd energies for the nine primitive areas, with exhaustive two-adic, singleton-edge, singleton-D, unequal/balanced ordinary-edge, matching-square-root, and diagonal-atom profiles. Includes M-171 balanced overlaps. Full spectrum exists from local data; compression to common content \(\Gamma\) alone is false. No E1/nonexistence consequence; candidate novelty only.
