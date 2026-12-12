@@ -1,4 +1,4 @@
-- [M-183 all-prime E1 root local square theorem](E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) — extends M-181 to every odd prime dividing N, including the p≡1 mod8 common-prime case; the exact bound-100/150 local audit leaves 4/8 survivors. At prime ideals over N disjoint from α, E1 also forces the Q(√2) character identity (α/𝔭)=(εH/𝔭), ε=1+√2; the common-prime leading-unit terms remain.
+- [M-183 all-prime E1 root local square theorem](E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) — extends M-181 to every odd prime dividing N, including the p≡1 mod8 common-prime case; the exact bound-100/150/200 local audit leaves 4/8/15 survivors. At prime ideals over N disjoint from α, E1 also forces the Q(√2) character identity (α/𝔭)=(εH/𝔭), ε=1+√2; the common-prime leading-unit terms remain.
 
 - [M-182 inert-prime fifth-Kummer affine parity crosswalk](E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md) — under E1, the M-180 K± selector is exactly the M-91 affine prediction for the fifth Kummer vector's local valuation parity. This closes the parity-level crosswalk but leaves the unit-character bridge to M-181 open.
 
