@@ -106,7 +106,7 @@ If \(v_2(j)\ge0\), reduction is potentially good and the geometric component gro
 - raw valuation 16: \(16,4\);
 - raw valuation 32: \(32,20,8\).
 
-None of these integers is divisible by any of the sieve primes \(11,13,17,19,37,41,43\). Thus the component-correction denominators at every bad prime are p-adic units for every row.
+If the reduction is actually multiplicative, its component-group order divides the corresponding minimal discriminant valuation in these lists; if it is additive potentially multiplicative (type \(I_n^*\)), its component group is 2-primary of order at most 4. None of the listed integers is divisible by any sieve prime \(11,13,17,19,37,41,43\). Thus the component-correction denominators at every bad prime are p-adic units for every row.
 
 ## Consequence
 
