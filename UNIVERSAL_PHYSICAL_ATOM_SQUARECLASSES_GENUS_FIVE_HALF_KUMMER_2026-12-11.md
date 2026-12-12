@@ -155,10 +155,24 @@ If \(c\) is odd, the balanced \(e,x_G\) prime gives a nontrivial Kummer class on
 
 This resolves a visibility gap in M-178: the balanced \(e,x_G\) prime is absent from both E1 roots and from the secondary Euclid product, but it is not invisible to the genus-five half-Kummer system. It is recorded by the single sum edge \(B+G\), and the same parity \(c\) is seen by M-177's eighteen-triangle aggregate.
 
-For comparison, the other two balanced atoms route differently:
-- \(v,x_E\): the forced sum edge is \(BE\), while M-156 also routes the prime to one secondary Euclid factor.
-- \(u,x_F\): the five atom-controlled Kummer edges are units; the only possible sum-edge contribution is the exceptional \(EG\) coordinate \(\epsilon_{EG}\), while M-156 routes the prime to one secondary Euclid factor.
-- \(e,x_G\): the forced sum edge is \(BG\), but the secondary Euclid pair is blind to it.
+The three balanced atoms now have a complete and complementary half-Kummer/secondary-Euclid routing:
+
+- **\(v,x_E\):** the sum-edge parity vector is \((c,0,0,0,0,0)\). Only edge \(BE\) is nontrivial, and M-156 also sends the prime to exactly one secondary Euclid factor. The half-points \(Q_{UV}\) and \(Q_{UW}\) see it.
+- **\(e,x_G\):** the vector is \((0,c,0,0,0,0)\). Only edge \(BG\) is nontrivial, while the secondary Euclid pair is blind. The half-points \(Q_{UV}\) and \(Q_{VW}\) see it.
+- **\(u,x_F\):** all six sum-edge parities are zero, even though M-156 sends the prime to exactly one secondary Euclid factor. The only potentially ambiguous edge is \(EG\), but its valuation is always even in this balanced profile.
+
+For the last assertion, write \(v_p(A)=v_p(C)=c\) and \(v_p(F)=c+\alpha\), with \(\alpha>0\). Since \(F^2=A^2+C^2\),
+\[
+v_p(A^2+C^2)=2(c+\alpha)>2c.
+\]
+Writing \(A=p^cA_0\), \(C=p^cC_0\), we have \(A_0^2+C_0^2\equiv0\pmod p\), hence
+\[
+A_0^2-C_0^2\equiv-2C_0^2\not\equiv0\pmod p,
+\qquad v_p(A^2-C^2)=2c.
+\]
+Now \((E+G)(E-G)=E^2-G^2=A^2-C^2\), and \(E,G\) are \(p\)-adic units. Exactly one of \(E+G,E-G\) is divisible by \(p\); if it is \(E+G\), its valuation is exactly \(2c\), which is even. Thus \(\epsilon_{EG}(p)=0\) as well. Consequently the entire six-edge Kummer vector is zero on \(u,x_F\).
+
+There is also an exact sign interpretation. Define \(\sigma_E,\sigma_G\in\{\pm1\}\) by \(E\equiv\sigma_E B\) and \(G\equiv\sigma_G B\pmod p\). Then \(p\mid E+G\) exactly when \(\sigma_E=-\sigma_G\). The sign \(\sigma_G\) is the swapped M-154 sign \(\epsilon^*\), while \(\sigma_E=+1\) iff \(p\mid a-b\) and \(\sigma_E=-1\) iff \(p\mid a+b\), since \(E/B=W_1/V_1\) and \(W_1\mp V_1=(a\mp b)^2\). This relative sign can change which of \(E+G\) and \(E-G\) carries the valuation, but it cannot make the \(EG\) Kummer parity odd in this balanced stratum.
 
 These are support/valuation statements conditional on the corresponding balanced local profile. They do not assert that any of the three profiles occurs in a genuine perfect cuboid.
 
