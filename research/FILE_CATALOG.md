@@ -1049,3 +1049,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## S4 physical K4 / genus-five character module
 - [Physical K4 / genus-five character S4 module crosswalk](../S4_PHYSICAL_K4_GENUS_FIVE_CHARACTER_MODULE_CROSSWALK_2026-12-11.md) — M-84/M-89/M-93/M-168: the six physical atom edges and six genus-five characters are isomorphic as abstract S4 permutation sets; the omitted triple character is fixed by the S4 stabilizer. The full S4 does not preserve the genus-five cover's three weight-one branch-inertia labels, so this is not a full S4 lift to the fixed curve. Exact representation result and geometric false-positive boundary; no arithmetic obstruction.
+
+## S4-induced four-star genus-five family
+- [S4-induced four-star genus-five family](../S4_EQUIVARIANT_FOUR_STAR_GENUS_FIVE_FAMILY_2026-12-11.md) — the B-star curve is realized as a relative genus-five family over the cuboid surface; its full stabilizer preimage preserves it, including the i-twisted generator. Inducing across four vertices gives a rank-40 H¹ local system whose four summand labels carry the S4 permutation action. The total fiber action retains the Stoll–Testa sign-kernel extension; no standalone S4 splitting, Picard–Jacobian correspondence, or new arithmetic obstruction is claimed.
