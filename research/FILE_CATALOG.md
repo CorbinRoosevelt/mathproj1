@@ -1,3 +1,6 @@
+## M-77/M-78 physical-atom to sparse-Kummer transfer
+- [Exact transfer and kernel crosswalk](../M77_M78_SPARSE_KUMMER_TRANSFER_CROSSWALK_2026-12-11.md) — in the all-odd rank-two Kummer-T branch, the six Kummer edge parities are exactly `(v,e,q_B,eta_B,q_C,q_A)`: five physical atom coordinates transfer to five distinct sum-K4 edges, the `u` atom is killed, and singleton-B supplies the exceptional `EG` bit. The augmented map has rank six and kernel the `u` coordinate; this is a sparse coordinate transfer, not a graph isomorphism or global obstruction.
+
 ## Singleton-B odd-character p-adic family
 - [Local family and one-prime obstruction no-go](../SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md) — for every prime p ≡ ±1 (mod 8), take (A,B,C)=(2,p,2(1+p)). All four radicands E²,F²,G²,D² are nonzero quadratic residues mod p and hence squares in Q_p. Choosing E ≡ 2 and G ≡ −2 gives singleton-B support and v_p(E+G)=1. Thus the odd eta_B state survives even after imposing the body-diagonal square locally. This is not a global integral cuboid or global Selmer point.
 
