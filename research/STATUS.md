@@ -1,5 +1,9 @@
 ## X(8) diagonal quotient cohomology and B-star novelty audit
 
+The updated note [X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) now also computes the residual (G_0)-eigenspace dimensions: (4,4,4,16) on the middle Künneth invariant piece and (2,2,2,8) on its algebraic ((1,1))-part. The 14-dimensional transcendental complement has the same character dimensions. This is a refined representation ledger only; no identification with E1 signed Gaussian channels or valuation parity has been proved. B-star fibers are known rank-three-quadric genus-five fibrations of Stoll–Testa; the candidate novelty is the explicit equivariant packaging, not the fibration itself.
+
+## X(8) diagonal quotient cohomology and B-star novelty audit
+
 Added [X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md). The diagonal (G_0=(mathbb Z/2)^3)-invariant Künneth calculation gives (H^2(ar S)=mathbb Q_ell(-1)^{oplus2}oplusigoplus_chi V_chi^{otimes2}), dimensions (2+12+16=30). The Hodge ledger is 2 outer classes + 14 algebraic classes in the tensor invariants + 48 exceptional curves = Picard rank 64, with a 14-dimensional transcendental complement. Also corrected the four-star novelty claim: the B-star curve fibers are among the six rank-three-quadric genus-five fibrations already constructed by Stoll–Testa; the potentially new synthesis is only the explicit stabilizer transport/four-label equivariant package, not a new fibration. No E1 obstruction.
 
 ## Recent low-genus / ball-quotient preprint alert (unverified)
