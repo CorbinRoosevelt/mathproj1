@@ -288,15 +288,18 @@ M-80's external Lean theorem now has a successful CI core build at its theorem-i
 
 **Limit.** It does not prove E1, force a Smith matrix to be nonsingular, or prove cuboid nonexistence. See [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
 
-## M-144 — row/column factorization of the nine-triangle area–hypotenuse gcd array
+## M-144 — corrected nine-triangle row/column factorization
 
-**Statement.** For the nine primitive areas \(\mathcal A_9=(\mathcal F_{AB},\mathcal F_{AC},\mathcal F_{BC},\mathcal B_A,\mathcal B_B,\mathcal B_C,\mathcal M_A,\mathcal M_B,\mathcal M_C)\) and hypotenuses \(\mathcal H_9=(F_A,F_B,F_C,H_A,H_B,H_C,h_A,h_B,h_C)\), put \(\Omega_X=\gcd(q_X,X/q_X)\), \(\Delta_X=\gcd(q_X,T)\), and let \(r_{EF},r_{EG},r_{FG}\) be the pairwise-coprime gcds of \(x_E,x_F,x_G\). Then the nine row products \(\prod_{K\in\mathcal H_9}\gcd(U,K)\) and nine column products \(\prod_{U\in\mathcal A_9}\gcd(U,K)\) have the exact factorizations displayed in M-144, equations (1)–(2). In particular, multiplying either family recovers \(D^9\Omega^9\Delta^4Z^3R^4\).
+The nine row and nine column energies factor as in `NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md`, with the universal balanced-prime correction factors in §2A. M-171 §6 supplies the exact local row/column exponent vectors. The original uncorrected factors are only the no-balanced-overlap baseline. Status: hand proof in scope; no E1/nonexistence consequence.
 
-**Evidence/status.** Proof-audit pending (M-153) in the matching-square-root support case: the all-six-atoms-p-units assertion is not established for p|Z outside g. The balanced ordinary-edge overlap is realized by an Euler brick; the additional perfect-space-diagonal exclusion is open. The other displayed support calculations and bounded local audit remain recorded, but do not close this case. The committed local audit was replayed exactly: 1,600 unequal diagonal profiles, 1,260 matching-support triples, and 40 singleton-D profiles passed for all nine row and nine column formulas. This is bounded algebraic regression, not a cuboid search or proof of realizability; no Lean or independent CAS proof is claimed.
+## M-143 — original nine-triangle cross-energy formula (superseded)
 
-**Literature assessment.** Targeted web inspection of Dragan (2014), Plick (2017), and AMRAL's 2026 body-diagonal/common-hypotenuse work did not locate the individual incident-gcd row/column factorizations. Candidate-new cuboid-specific refinement relative to this inspected corpus only; no absolute priority claim or exhaustive MathSciNet/zbMATH, dissertation, or multilingual search.
-
-**Limits.** Structural necessary theorem only. It does not eliminate a support stratum, prove E1, force \(T\) square, or prove nonexistence. Full proof: [M-144](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md).
+The original formula without a balanced-overlap factor is valid only when `B=1`. The universal identity is M-171:
+[
+mathscr C=D^9Omega^9Delta^4Z^3R^4mathcal B,qquad
+operatorname{sf}(mathscr C)=operatorname{sf}(DOmega Zmathcal B).
+]
+The M-153 gap is repaired by M-171's explicit local correction; do not cite the uncorrected formula universally. Status: superseded.
 
 ## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem
 
