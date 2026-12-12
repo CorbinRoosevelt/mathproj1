@@ -1,3 +1,19 @@
+## M-183 all-prime E1 root local-square audit
+
+The new `e1_all_prime_root_square_sieve.py` uses the correct Master-Hit norm (M=(V_1U_2)^2+(U_1V_2)^2), then tests the full p-adic square criterion for both (R/H,L/H) at every odd prime dividing (N=V_2^2-U_2^2). It distinguishes the common-prime case (p\mid a^4+b^4), where exactly one root is divisible and the other is congruent to (2W_1W_2/H).
+
+| Exact run | Bound 100 | Bound 150 |
+|---|---:|---:|
+| Primitive Euclid pairs | 2,040 | 4,582 |
+| Master-Hits | 270 | 462 |
+| Odd prime occurrences tested | 905 | 1,625 |
+| Common-prime occurrences | 38 | 60 |
+| Disjoint occurrences | 867 | 1,565 |
+| Master-Hits failing at least one local test | 266 | 454 |
+| Master-Hits passing all local tests | 4 | 8 |
+
+These are exact finite computations, not a proof. Reproduce with `python3 e1_all_prime_root_square_sieve.py 150`.
+
 # Computation and formalization status
 
 This page records what the current repository actually contains. A script's existence is not evidence that it was executed; a test that checks internal consistency is not an independent proof.
