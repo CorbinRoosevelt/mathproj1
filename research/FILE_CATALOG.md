@@ -1046,3 +1046,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Balanced-overlap three-network valuation fingerprint
 - [Three-network threshold character at balanced ordinary-edge primes](../BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md) — M-172's eighteen-object product sees (c\bmod2), M-175's six-leg/area quotient sees (c+\alpha\bmod2), while M-171's balanced correction sees \(\min(2c,\alpha)\bmod2\). The third bit is not determined by the two endpoint parities; it detects odd \(\alpha\le2c\). Exact local synthesis, not a global obstruction.
+
+## S4 physical K4 / genus-five character module
+- [Physical K4 / genus-five character S4 module crosswalk](../S4_PHYSICAL_K4_GENUS_FIVE_CHARACTER_MODULE_CROSSWALK_2026-12-11.md) — M-84/M-89/M-93/M-168: the six physical atom edges and six genus-five characters are isomorphic as abstract S4 permutation sets; the omitted triple character is fixed by the S4 stabilizer. The full S4 does not preserve the genus-five cover's three weight-one branch-inertia labels, so this is not a full S4 lift to the fixed curve. Exact representation result and geometric false-positive boundary; no arithmetic obstruction.
