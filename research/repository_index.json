@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a1b0d76d70625628b6b282b3b8c30c8b17c0973e",
+  "snapshot_commit": "c63b6cb49334b1ad1cd25b9a4214be5b32476246",
   "count": 548,
   "entries": [
     {
@@ -2297,8 +2297,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bb45f559818c78da2247677ec1f69318e7373605",
-      "size_bytes": 27827,
+      "blob_sha": "fff0cf57a19c2a01af0c42c2845849c812df5fd2",
+      "size_bytes": 48585,
       "category": "documentation"
     },
     {
@@ -2363,14 +2363,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "88adae2af72dad896a4166ce8c374c668a3083a8",
-      "size_bytes": 131835,
+      "blob_sha": "999958cc5a40f986f908046a41e83c8c52facd20",
+      "size_bytes": 146828,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "4a2bf4a2232f09ddddd31e026fceb39cd9bcd3e6",
-      "size_bytes": 223712,
+      "blob_sha": "b4a5a00faefa37f742965991c4165c3182e8c981",
+      "size_bytes": 267030,
       "category": "knowledge_base"
     },
     {
@@ -2387,8 +2387,8 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "a63dfd166fbd3753021725cfec15c72c373a88d7",
-      "size_bytes": 90257,
+      "blob_sha": "e8cbdc0d2b09da0877df0a6651932bff2ee90f60",
+      "size_bytes": 118620,
       "category": "knowledge_base"
     },
     {
@@ -2405,8 +2405,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "a1076b1a2f154cf4958a370382fe96a2488b74c2",
-      "size_bytes": 161526,
+      "blob_sha": "1adac5afb6c830bbb2df2a618452db3c47c5f50c",
+      "size_bytes": 219989,
       "category": "knowledge_base"
     },
     {
@@ -3287,8 +3287,8 @@
     },
     {
       "path": "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
-      "blob_sha": "73b665f074732c1cc9a224596569410fc6127121",
-      "size_bytes": 7041,
+      "blob_sha": "f5c089a7bd084de5e0d8e1fd7bf2eed0fa1171bb",
+      "size_bytes": 8919,
       "category": "research_note"
     }
   ],
