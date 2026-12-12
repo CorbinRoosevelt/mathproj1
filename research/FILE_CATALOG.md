@@ -982,6 +982,5 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## M-92 / M-111 exceptional fifth-half prime-channel crosswalk
 - [Cross-era scan result](../M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md) — combines M-92's support alternative for the exceptional weighted pair (VE\pm UG) with M-111's orientation-sensitive (7\bmod8) valuation parity. Primes (3,5\bmod8) are forced onto (B) (and 5 into one B-star atom); (1\bmod8) primes are Gaussian-split with parity unresolved; the (7\bmod8) inert-Gaussian contribution has parity (1_{C>A}). Real local crosswalk, no new M-number or global obstruction.
 
-
 ## Five-fold hypotenuse gcd energy modulo 8
-- [Crosswalk](../FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md) — composes M-133's prime congruence on the pairwise normalized-face overlap factors with M-140's higher gcd-energy spectrum. The five-fold energy is (1mod8); the four-fold and normalized pairwise energies are both (Deltamod8).
+- [Crosswalk](../FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md) — composes M-133's prime congruence on the pairwise normalized-face overlap factors with M-140's higher gcd-energy spectrum. The five-fold energy is \(1\bmod8\); the four-fold and normalized pairwise energies are both \(\Delta\bmod8\).
