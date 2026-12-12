@@ -1,3 +1,7 @@
+## M-181 — inert-prime local square obstruction for the E1 roots
+
+Added [E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) and the reproducible audit script [e1_inert_prime_local_square_sieve.py](../e1_inert_prime_local_square_sieve.py). For every p≡7 (mod 8) dividing N=V₂²−U₂², the proof shows p∤H R L. Hence E1 forces both (R/H|p)=(L/H|p)=1, and in particular (a⁴+b⁴|p)=1. At parameter bound 100, 250 of 264 Master-Hits with inert support fail the full two-root residue test; 14 pass it. This is an adaptive local sieve and a number-field reciprocity lead, not a proof: the survivors show the p≡7 tests alone are insufficient.
+
 ## M-180 — exceptional sum/difference routing into the fifth-half weighted Kummer pair
 
 Added [SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md). For every odd p|U²−V² with p∤EG, write U≡κV and E≡−σG; exactly one of K±=VE±UG is divisible, K+ iff κ=σ, and v_p(K_sel)=2v_p(B)+v_p(U²−V²). A separate primitive-edge argument proves p∤EG automatically for every p≡7 (mod 8) dividing U²−V². Combining M-111 therefore yields Σ_{p≡7}v_p(K_sel(p)) ≡ 1_{C>A} (mod 2): every inert prime is assigned to one weighted factor, not merely to their product. This sharpens M-111/M-179, but the K± factors are not the E1 roots; no E1 obstruction follows.
