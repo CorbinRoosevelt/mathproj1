@@ -103,9 +103,18 @@ N_{\mathbb Q(\sqrt2)/\mathbb Q}(\theta)=U_2^2-V_2^2=-N.
 \]
 Set
 \[
-\alpha=V_1+W_1\sqrt2.
+\alpha=V_1+W_1\sqrt2
+=\sqrt2\bigl(a^2+b^2+ab\sqrt2\bigr).
 \]
-Then
+Its norm is
+\[
+N(\alpha)=V_1^2-2W_1^2=-2(a^4+b^4).
+\]
+Also
+\[
+\theta=(m-n-n\sqrt2)(m+n-n\sqrt2),
+\]
+so the two factors correspond to \(U_2-V_2\) and \(U_2+V_2\). Then
 \[
 R/V_2\equiv\alpha\pmod{\mathfrak p_p}.
 \]
