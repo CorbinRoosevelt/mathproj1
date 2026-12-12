@@ -1,3 +1,13 @@
+## M-183 — all-prime local square conditions for the E1 Brahmagupta roots
+
+**Question.** Can M-181's inert-prime residue test be extended across the split (p\equiv1\pmod8) factors of (N=V_2^2-U_2^2), including primes shared with (Q=a^4+b^4)?
+
+**Answer.** Yes, as a complete local case split. Every odd (p\mid N) is (1) or (7\pmod8) and avoids (H). If (p\nmid Q), both normalized roots are units and must both be quadratic residues. If (p\mid Q), then (p\equiv1\pmod8), exactly one root is divisible, and the other is congruent to (2W_1W_2/H); the divisible root must also have even valuation and square leading unit.
+
+**Evidence.** The proof is the congruence (RL\equiv2V_2^2Q\pmod p), the gcd identity \(\gcd(R,L)=H\), and the p-adic square criterion. Exact bounds 100/150: 270/462 Master-Hits; 266/454 fail at least one all-prime local test; 4/8 pass. The p=41 common-prime condition eliminates the previously p=31-surviving example ((15,4,91,80)). See [M-183](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) and [the audit script](../e1_all_prime_root_square_sieve.py).
+
+**Limit.** The local sieve is not sufficient; no global E1 proof or nonexistence result follows.
+
 ## M-179 — universal physical-atom squareclasses in the genus-five half-Kummer graph
 
 **Question.** Are the six physical sums controlling Cipollini's elliptic-half Kummer images independent arithmetic quantities, or are most of their squareclasses already fixed by the cuboid's physical gcd atoms?
