@@ -176,7 +176,7 @@ In the M-87 all-odd rank-two Kummer-\(T\) branch, there is a second local sign
 \tau_p=\overline{\frac{ED}{EG+AC}}
       =\overline{\frac{FD}{FG+AB}},
 \]
-with quotients normalized after cancelling their common p-adic valuation. If \(a=v_p(A)>d=v_p(D)\), then \(p\mid A/q_A\), while \(G/q_A,D/q_A\) are p-units. M-40 writes
+with quotients normalized after cancelling their common p-adic valuation. If \(a=v_p(A)>d=v_p(D)\), then \(p\mid A/q_A\), while \(G/q_A,D/q_A\) are p-units. By uniqueness of the primitive Euclid parametrization in M-39/M-40, these are the same parameters \(R=r'\), \(S=s'\). M-40 writes
 \[
 \frac{A}{q_A}=R^2-S^2,\qquad
 \frac{G}{q_A}=2RS,\qquad
