@@ -27,6 +27,28 @@
   ],
   "claims": [
     {
+      "id": "M-187",
+      "statement": "Assume E1. Let E={p: p|Q, p|R, v_p(Q)<v_p(N)}. Global Hilbert reciprocity for γ=α/((1+√2)H) and θ=W₂−V₂√2, combined with M-183/M-185/M-186 and the mod-8 identity, forces ∏_{p∈E}(H/W₁|p)^{v_p(Q)}=1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact conditional global Jacobi-symbol constraint on the exceptional common-prime set. The unrestricted Hilbert product cancels to the known mod-8 identity; M-187 isolates the omitted common-prime factors. No E1 proof follows.",
+      "evidence": "At p|Q, p∤N, M-185 gives local Hilbert contribution (H/W₁|p)^{v_p(Q)}. At p|N, p∤Q, M-183 makes the contribution 1. At common p|NQ, M-186 gives contribution 1 exactly when p|R and v_p(Q)<v_p(N), and otherwise (H/W₁|p)^{v_p(Q)}. At q|H the product is (−N/H), and at 2 it is (2/W₂). Global Hilbert reciprocity gives the full unrestricted Q-Jacobi factor with the exceptional factors omitted. The unrestricted product (2/W₂)(−N/H)(H W₁/Q) is already 1 by (NQ/H)=(2/H), H≡1 mod4, quadratic reciprocity, and E1's W₁W₂/H≡1 mod8. Therefore the exceptional product must be 1.",
+      "depends_on": [
+        "M-183",
+        "M-184",
+        "M-185",
+        "M-186"
+      ],
+      "source_files": [
+        "E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md",
+        "E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md"
+      ],
+      "gaps": [
+        "The restricted Jacobi product is +1 in all exceptional cases found through parameter bound 200; no bounded exclusion has yet been obtained.",
+        "A structural evaluation of the exceptional set or its Jacobi character is still missing.",
+        "No E1 proof or perfect-cuboid nonexistence result follows."
+      ]
+    },
+    {
       "id": "M-186",
       "statement": "Assume E1 and let p be an odd common prime dividing Q=a⁴+b⁴ and N=V₂²−U₂². For γ=(V₁+W₁√2)/((1+√2)H) and θ=W₂−V₂√2, the rational-prime Hilbert contribution is 1 if p|R and v_p(Q)<v_p(N), and otherwise equals (H/W₁|p)^{v_p(Q)} (including p|L and the p|R tie case).",
       "status": "hand_proof_in_scope",
