@@ -284,23 +284,15 @@ M-145 depends on M-144's row/column identities. M-144's Z-support case has the u
 
 For a hypothetical cuboid, define d_{X,+}=gcd(q_X,r_+) and d_{X,-}=gcd(q_X,r_-) for X=B,C, where R_E/H=r_+^2, L_E/H=r_-^2 and gcd(r_+,r_-)=1. The four d-factors are pairwise coprime, d_{X,+}d_{X,-}=Delta_X, and their product K_E=Delta_B Delta_C=gcd(q_Bq_C,r_+r_-). M-144's face-area row F_BC and matching-area row M_A, after their explicit baseline factors are removed, both equal K_E. Its body-hypotenuse columns H_B,H_C recover Delta_B^2 and Delta_C^2 separately. M-128/M-141 further place each resonance prime's full q_X-primary part on exactly one E1 root. This is a new candidate cross-network interface relative to the inspected corpus, not a proof of E1 or cuboid exclusion. Full proof: [M-145](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md).
 
-## M-144 correction — final matching-hypotenuse column
+## M-144 — corrected row/column cross-energy
 
-The correct final column formula is C(h_C)=h_C r_EF r_EG. The earlier printed r_EF r_FG was a transcription error; the committed audit script already contained the corrected expression. Direct valuation at (v_p(x_E),v_p(x_F),v_p(x_G))=(0,1,1) detects the error. The row formulas, remaining column formulas, and M-143 aggregate remain unchanged.
+The universal row and column identities include the balanced-prime correction vectors specified in the theorem note §2A, derived from M-171 §6. The no-overlap formulas are only the baseline. Hand proof in scope; no E1 conclusion.
 
-## M-144 — row/column factorization of the nine-triangle area–hypotenuse gcd array [proof-audit pending]
 
-M-144's matching-square-root support case assumes all six physical atoms are p-units for p|Z. M-49 only establishes the cited unequal ordinary-edge valuation pattern for p|g; M-153 gives an Euler-brick counterexample to the broader support inference. The Z-support row/column formulas require an additional perfect-space-diagonal argument or a balanced-profile correction.
+## M-143 — superseded baseline cross-energy
 
-For the nine primitive face/body/matching triangle areas \(\mathcal A_9\) and hypotenuses \(\mathcal H_9\), define the incident row and column gcd-products \(\mathscr R(U)=\prod_{K\in\mathcal H_9}\gcd(U,K)\) and \(\mathscr C(K)=\prod_{U\in\mathcal A_9}\gcd(U,K)\). With \(\Omega_X=\gcd(q_X,X/q_X)\), \(\Delta_X=\gcd(q_X,T)\), and \(r_{EF},r_{EG},r_{FG}\) the pairwise-coprime overlaps of \(x_E,x_F,x_G\), all 18 products have exact factorizations. Face-area rows are \((q_Xq_Y)^3\Delta_X\Delta_Y\); body-area rows are \(\Omega_X^3x_{opp(X)}^3\) times the square of the two overlaps incident to \(x_{opp(X)}\); matching-area rows are \((q_XT)^3\prod_{Y\ne X}\Omega_Y^3\Delta_Y\). Face-hypotenuse columns are \((q_X\Omega_X)^3\Delta_X^2x_{opp(X)}\) times the two incident overlaps; body-hypotenuse columns are \((D/q_X)^3\Delta_X^2\prod_{Y\ne X}\Omega_Y^3\); matching-hypotenuse columns are \(h_X\) times the two overlaps involving its two x-coordinates. Their row and column products independently recover M-143's \(D^9\Omega^9\Delta^4Z^3R^4\). **Correction:** this is only the no-balanced-overlap specialization. M-171 supplies the missing per-prime row/column terms for \(p\mid(v,x_E)\), \(p\mid(u,x_F)\), or \(p\mid(e,x_G)\), and its corrected aggregate factor \(\mathcal B\). Exact hand proof; bounded local audit passed 1,600 diagonal, 1,260 matching-support, and 40 singleton-D profiles. Candidate-new refinement relative to targeted literature inspection; not an E1 proof or cuboid exclusion. Full proof: [M-144](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md).
+The original formula without \(\mathcal B\) is valid only when \(\mathcal B=1\). M-171 is the universal corrected identity. The M-153 proof gap is repaired by the balanced-prime correction; the old Z-support exclusion argument is not valid and is no longer used.
 
-## M-143 — nine-triangle area–hypotenuse cross-gcd energy theorem [proof-audit pending]
-
-M-143's Z-support proof applies the p|g unequal-valuation classification to arbitrary primes on u,v,e. M-153 records the exact gap and the missing perfect-diagonal bridge. The 81-gcd identity is not disproved, but its current proof is incomplete until this case is repaired.
-
-For every hypothetical primitive positive perfect cuboid, let A_1,...,A_9 be the nine primitive face/body/matching triangle areas and H_1,...,H_9 their hypotenuses. M-171 corrects the 81-term product by the balanced-overlap factor B:
-Product_{i,j=1..9} gcd(A_i,H_j) = D^9 * Omega^9 * Delta^4 * Z^3 * R^4 * B,
-where B is the product over p shared by (v,x_E), (u,x_F), or (e,x_G), with exponent 12 min(c_p,alpha_p)+3 min(2c_p,alpha_p). Thus sf(C)=sf(D*Omega*Z*B). The earlier M-143 formula is recovered only when B=1. M-153 identifies the omitted balanced ordinary-edge profile; M-154 proves its local compatibility; M-171 gives the exact correction and the affected M-144 row/column terms. The proof is hand-primewise, not a computational cuboid search. The targeted literature check found no equivalent corrected cross-energy in Roberts (2010), Plick (2017), Colman (1992), or Leech (1981); this is candidate-new relative to inspected sources only. It is a structural identity, not an E1 proof or cuboid exclusion. **The universal E1 obstruction remains the sole primary research priority.** Full proof: [M-171](../CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md).
 
 ## M-142 — nine-triangle area content and reduced-product theorem
 
