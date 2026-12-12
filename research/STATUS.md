@@ -1262,4 +1262,4 @@ Added [BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md](../BA
 
 ## M-177 refinement — balanced-prime secondary-Euclid / area-normalizer valuation bridge
 
-The M-177 note now also combines M-156, M-171, and M-172 to prove that at a balanced prime, the sign-selected secondary Euclid factor has valuation c while the M-172 area normalizer W has valuation exactly 3c. The eighteen-object product has valuation 7c+4alpha and therefore the same parity c. This is a valuation-magnitude/parity bridge only; it does not identify p-adic unit squareclasses or yield a global obstruction.
+The [M-177 note](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) now also combines M-156, M-171, and M-172 to prove that at a balanced prime, the sign-selected secondary Euclid factor has valuation c while the M-172 area normalizer W has valuation exactly 3c. The eighteen-object product has valuation 7c+4alpha and therefore the same parity c. This is a valuation-magnitude/parity bridge only; it does not identify p-adic unit squareclasses or yield a global obstruction.
