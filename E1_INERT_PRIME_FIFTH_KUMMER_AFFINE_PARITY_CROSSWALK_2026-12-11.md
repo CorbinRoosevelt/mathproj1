@@ -111,7 +111,7 @@ s_p=(0,0,0,\eta,0,0),
 \tag{4}
 \]
 
-By M-178, p∤D. Since p∤U,V, any physical edge support is one of:
+By the M-181/M-178 valuation argument, p∤D. Since p∤U,V, any physical edge support is one of:
 - ordinary AC support, p|u and p|A,C,F, with p∤B;
 - singleton-B support, p|B and p∤A,C,F;
 - no edge support.
@@ -155,7 +155,7 @@ and
 \phi(BE,BG,BD,EG,ED,GD)
 =(BG+BD+EG+ED,\ BE+BD+EG+GD,\ BE+BG+ED+GD).
 \]
-Because p|U²−V², exactly one of U−V,U+V is divisible. Also p divides neither U+W nor V+W: either divisibility, together with W²≡2V² and U²≡V², would force p|UV. Hence the p-valuation parity of c is
+Because p|U²−V², exactly one of U−V,U+V is divisible. Also p divides neither U+W nor V+W: either divisibility, together with W²≡2V² and U²≡V², would force p|V. Hence the p-valuation parity of c is
 \[
 \nu_p(c)=
 \begin{cases}
@@ -193,6 +193,6 @@ No E1 proof or perfect-cuboid nonexistence result is claimed.
 
 - M-90: fifth elliptic half and the three weighted sum/difference product identities.
 - M-91: affine fifth-factor Kummer gluing and the six-edge linear map.
-- M-117/M-178: body-support separation and p∤D under E1.
+- M-178/M-181: p∤D under E1.
 - M-180: inert-prime signed selector and exact valuation of K_sel.
 - M-181: complementary E1 root-unit residue condition.
