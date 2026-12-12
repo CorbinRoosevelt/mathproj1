@@ -1,3 +1,6 @@
+## Six-hypotenuse / 36-pair gcd-energy residual crosswalk
+- [Residual body-content quotient](../SIX_HYPOTENUSE_36_PAIR_GCD_RESIDUAL_CROSSWALK_2026-12-11.md) — combining M-118's six-hypotenuse product \((DZ)^2T\) with M-125's 36-pair gcd energy \((DZ)^3R^4\Delta\) gives \(\mathfrak G_9/((DZ)\mathcal H_6)=R^4/(T/\Delta)\). Its squareclass is exactly \([T/\Delta]\); on a D-leading diagonal atom this has exponent \(\max(d-2x,0)\), so it detects the strict threshold \(d>2x\), while singleton-D primes contribute exponent \(d\). Exact derived crosswalk; no new M-number or obstruction.
+
 ## Eighteen-object product / three-fold hypotenuse-energy exact redundancy
 - [Exact square-transfer identity](../EIGHTEEN_PRODUCT_THREEFOLD_HYPOTENUSE_ENERGY_EXACT_REDUNDANCY_2026-12-11.md) — M-139/M-140 give \(\Pi_H/\mathfrak G_3=(DZ/(R^4\Delta))^2\), so M-172's 18-object product and M-159's area-product-times-threefold-gcd-energy are exactly rational-square equivalent. This is a genuine cross-theorem identity but a redundancy/consistency link, not a new M-claim or obstruction.
 
