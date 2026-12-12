@@ -5,7 +5,7 @@ Global Hilbert reciprocity, now including M-186's common-prime leading-unit fact
 \prod_{p\mid Q,\ p\mid R,\ v_p(Q)<v_p(N)}
 \left(\frac{H/W_1}{p}\right)^{v_p(Q)}=1.
 \]
-The unrestricted product cancels to the known mod-8 identity; this restricted product is the remaining correction. Exact bounded audit: 1/1/2 exceptional hits at bounds 100/150/200, all with product +1. No exclusion found.
+But in that exceptional case E1 itself forces vₚ(Q) even, so every correction factor is 1 termwise. The full Hilbert product therefore cancels to the known mod-8 identity on all strata. The bounded exceptional examples have vₚ(Q)=1 and already fail the local valuation test.
 
 Proof: [M-187](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md).
 
