@@ -4,6 +4,9 @@
 **Claim:** M-187  
 **Status:** exact conditional no-go theorem for this Hilbert pairing. It combines M-183, M-185, M-186, and the dyadic Hilbert calculation. Once the local valuation parity is used, the exceptional correction is identically trivial, so the global product adds no obstruction even when gcd(N,Q)>1.
 
+**Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
+
+
 ## 1. Setup
 
 Retain
@@ -22,7 +25,7 @@ and
 R=V_2\alpha+W_1\theta,\qquad
 L=W_1\bar\theta-V_2\alpha.
 \]
-Assume E1. For each odd p|Q, put
+Assume a hypothetical counterexample to Conjecture E1. For each odd p|Q, put
 \[
 s_p=v_p(Q),\qquad e_p=v_p(N)
 \]
@@ -36,7 +39,7 @@ All its primes satisfy p≡1 mod8 and p∤HW1.
 
 ## 2. Theorem (M-187): full quadratic Hilbert product cancellation
 
-E1 forces
+the counterexample hypothesis forces
 \[
 \boxed{
 \prod_{p\in\mathcal E}
@@ -44,7 +47,7 @@ E1 forces
 }
 \tag{2}
 \]
-For every exceptional p, \(v_p(R)=s_p\), and E1 makes \(R/H\) a square. Since p∤H, \(s_p\) is even. Thus every factor in (2) is individually 1.
+For every exceptional p, \(v_p(R)=s_p\), and the counterexample hypothesis makes \(R/H\) a square. Since p∤H, \(s_p\) is even. Thus every factor in (2) is individually 1.
 
 ### Proof
 
@@ -101,7 +104,7 @@ The full product before removing the exceptional primes is already 1 by the arit
 =1.
 \tag{7}
 \]
-Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and E1 gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). Since every exceptional exponent \(s_p\) is even, (2) is automatic. Equivalently, the actual common-prime Hilbert contribution in M-186 agrees with the unrestricted factor \(\left(\frac{H/W_1}{p}\right)^{s_p}\) even in the exceptional case. Thus the full Hilbert product, over all odd primes and including common primes, is exactly the same product as in M-184 and cancels to the known mod-8 identity. \(\square\)
+Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and the counterexample hypothesis gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). Since every exceptional exponent \(s_p\) is even, (2) is automatic. Equivalently, the actual common-prime Hilbert contribution in M-186 agrees with the unrestricted factor \(\left(\frac{H/W_1}{p}\right)^{s_p}\) even in the exceptional case. Thus the full Hilbert product, over all odd primes and including common primes, is exactly the same product as in M-184 and cancels to the known mod-8 identity. \(\square\)
 
 ## 3. Exact bounded audit
 
