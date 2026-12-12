@@ -20,7 +20,7 @@ for primitive opposite-parity Euclid pairs. A **Master-Hit** means
 \[
 M=(V_1U_2)^2+(U_1V_2)^2=T^2.
 \]
-This is distinct from the additional E1 square condition. Put
+This is distinct from the additional square condition whose impossibility is asserted by Conjecture E1. Put
 \[
 q_B=\gcd(W_2,V_1),\quad q_C=\gcd(W_1,V_2),\quad H=q_Bq_C,
 \]
