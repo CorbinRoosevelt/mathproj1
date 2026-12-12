@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b0b425a8ef3b3ab564cb3450c4480756829894e4",
-  "count": 548,
+  "snapshot_commit": "78659cfc017e31f8489451b90d70e96ef65cc5fd",
+  "count": 611,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -413,8 +413,8 @@
     },
     {
       "path": "ARTIFACT_INDEX.json",
-      "blob_sha": "3b0268e7e86d139c8134585d28c58b9b719cfc39",
-      "size_bytes": 57137,
+      "blob_sha": "f596837c2cdd8f48e7bc0cc37311c0284645fb0f",
+      "size_bytes": 63977,
       "category": "knowledge_base"
     },
     {
@@ -427,6 +427,12 @@
       "path": "ASIRYAN_FIXED_N_REAL_COSET_AUDIT_2026-12-09.md",
       "blob_sha": "52a9139dbe78ed99e5921177268cf54f23639e3c",
       "size_bytes": 4516,
+      "category": "research_note"
+    },
+    {
+      "path": "ATOM_TO_SUM_KUMMER_MAP_NO_GO_2026-12-11.md",
+      "blob_sha": "2b1cadd52131610cb307de84efa4bb2a1801a0ed",
+      "size_bytes": 7128,
       "category": "research_note"
     },
     {
@@ -448,15 +454,45 @@
       "category": "research_note"
     },
     {
+      "path": "B_STAR_SYMMETRY_SINGLETON_CANCELLATION_FALSE_POSITIVE_2026-12-11.md",
+      "blob_sha": "af10af4c714e3caec7aae917f89b759ecc5d38fc",
+      "size_bytes": 6966,
+      "category": "research_note"
+    },
+    {
       "path": "BALANCED_CORRECTION_SECONDARY_EUCLID_FALSE_POSITIVE_AUDIT_2026-12-11.md",
-      "blob_sha": "e95d13d23ccc8c364b52ec2507387c74f562aefa",
-      "size_bytes": 10423,
+      "blob_sha": "8ba138ab2d974c7884e6e3d3658bd842ddfc47af",
+      "size_bytes": 11164,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_EIGHTEEN_TRIANGLE_GAP_FALSE_POSITIVE_AUDIT_2026-12-11.md",
+      "blob_sha": "9d34ff79a8ceb3d3449368f5b4287bd12060c467",
+      "size_bytes": 4534,
       "category": "research_note"
     },
     {
       "path": "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md",
-      "blob_sha": "a13c2252e9d4576f6f4cbfa954f4fa252a781123",
-      "size_bytes": 6371,
+      "blob_sha": "1a76a86dc9ac3ea5510ec282affc3186bf757d0b",
+      "size_bytes": 6543,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_OVERLAP_THREE_NETWORK_VALUATION_FINGERPRINT_2026-12-11.md",
+      "blob_sha": "79d536b6430302d496703855913b2aa4b1720e9c",
+      "size_bytes": 8672,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "166b3de64e0d223b1f45b89a439dac54b7077f7a",
+      "size_bytes": 6545,
+      "category": "research_note"
+    },
+    {
+      "path": "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
+      "blob_sha": "2cc1fba4da0dc0266abcca0ef717afa51ef00513",
+      "size_bytes": 9342,
       "category": "research_note"
     },
     {
@@ -466,9 +502,15 @@
       "category": "research_note"
     },
     {
+      "path": "BALANCED_PRIME_HALF_ANGLE_UNIT_CROSSWALK_2026-12-11.md",
+      "blob_sha": "c076fab331a162dc2d40e5d366e3f2ee04c10c8a",
+      "size_bytes": 6957,
+      "category": "research_note"
+    },
+    {
       "path": "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
-      "blob_sha": "cdee907a5eb20488c0b56f8cd399063dd56f408f",
-      "size_bytes": 7245,
+      "blob_sha": "5e8a3ca46bc010d748c104e4bc2416858d526602",
+      "size_bytes": 8383,
       "category": "research_note"
     },
     {
@@ -526,6 +568,18 @@
       "category": "research_note"
     },
     {
+      "path": "CONGRUENT_PRODUCT_SIX_LEG_NINE_HYPOTENUSE_SQUARECLASS_SEPARATION_2026-12-11.md",
+      "blob_sha": "5d02f4388be9f83c8dda367bc6a3a6d3fa677792",
+      "size_bytes": 5774,
+      "category": "research_note"
+    },
+    {
+      "path": "CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
+      "blob_sha": "1396b8d8b18c8a7a226eeaed98af01a3f2d8577b",
+      "size_bytes": 11834,
+      "category": "research_note"
+    },
+    {
       "path": "coupled_six_gaussian_generator_audit.py",
       "blob_sha": "cd02d1f78aad9aab64b46ca7176c18690859e810",
       "size_bytes": 3740,
@@ -535,6 +589,12 @@
       "path": "COUPLED_SIX_GAUSSIAN_PRIME_GENERATOR_MATRIX_2026-12-10.md",
       "blob_sha": "331724759f6ed7889712bda2ee8f4e5c371343fd",
       "size_bytes": 13563,
+      "category": "research_note"
+    },
+    {
+      "path": "CROSS_GCD_ENERGY_EIGHTEEN_NETWORK_SQUARECLASS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "582e29b51b2b683162d273841a7f372b9478a762",
+      "size_bytes": 9095,
       "category": "research_note"
     },
     {
@@ -548,6 +608,12 @@
       "blob_sha": "ddd89dc428ce546fbc5dae597b317269c915eb89",
       "size_bytes": 6530,
       "category": "computational_script"
+    },
+    {
+      "path": "CROSS_NETWORK_AREA_HYPOTENUSE_SQUARECLASS_AUDIT_2026-12-11.md",
+      "blob_sha": "d7389e83e6d90701302f1a038dbb4efa310930f0",
+      "size_bytes": 4656,
+      "category": "research_note"
     },
     {
       "path": "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
@@ -1150,6 +1216,18 @@
       "category": "research_note"
     },
     {
+      "path": "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md",
+      "blob_sha": "f61acc9f44343dbad4e59b4809281b1fbd43c35c",
+      "size_bytes": 6222,
+      "category": "research_note"
+    },
+    {
+      "path": "e1_inert_prime_local_square_sieve.py",
+      "blob_sha": "d74f94afee97b73ca5ecbd196708a5f20dcc0194",
+      "size_bytes": 4080,
+      "category": "computational_script"
+    },
+    {
       "path": "e1_parameter_product_gcd_audit.py",
       "blob_sha": "759d52f6fc47259c8157e4a1798297e3ce1b01df",
       "size_bytes": 2630,
@@ -1186,9 +1264,27 @@
       "category": "research_note"
     },
     {
+      "path": "E1_ROOT_EXCESS_RESIDUAL_BODY_CONTENT_CROSSWALK_2026-12-11.md",
+      "blob_sha": "c70f7bf20a0e1e51dd9a9cad2fbc4474b6496307",
+      "size_bytes": 6992,
+      "category": "research_note"
+    },
+    {
       "path": "E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md",
-      "blob_sha": "3b35a235bbdf0a2831706e5f075637bea72f3ccc",
-      "size_bytes": 8329,
+      "blob_sha": "47e6d4f666dba07c0d65b8c9f784b83d998434e7",
+      "size_bytes": 8953,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md",
+      "blob_sha": "72ea519207470bf57eaaeb4b48d5b4d98af008b0",
+      "size_bytes": 8399,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md",
+      "blob_sha": "8b629157c0f8c0754ad2478aad7aed9ea3e9385a",
+      "size_bytes": 12809,
       "category": "research_note"
     },
     {
@@ -1198,15 +1294,45 @@
       "category": "research_note"
     },
     {
+      "path": "E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md",
+      "blob_sha": "a8485bad96a885f90afd16f800fc637442ba6edf",
+      "size_bytes": 5922,
+      "category": "research_note"
+    },
+    {
       "path": "E1_WONGPRADIT_LEMMA10_COMPOSITION_TRANSLATION_2026-12-10.md",
       "blob_sha": "0c25fa68c9313e12a46e7c11b663c05661e95b4b",
       "size_bytes": 8190,
       "category": "research_note"
     },
     {
+      "path": "EDGE_PRIME_COUNTS_VERSUS_SQUAREFREE_SUPPORT_FALSE_POSITIVE_AUDIT_2026-12-11.md",
+      "blob_sha": "a75cc0c43b270d3836fccee397f524d38515f594",
+      "size_bytes": 6470,
+      "category": "research_note"
+    },
+    {
+      "path": "EIGHTEEN_PRODUCT_AREA_RATIO_SQUARECLASS_REDUNDANCY_AUDIT_2026-12-11.md",
+      "blob_sha": "9520877942b8ca5ae5a22a70e045f3887a58696f",
+      "size_bytes": 7504,
+      "category": "research_note"
+    },
+    {
+      "path": "EIGHTEEN_PRODUCT_THREEFOLD_HYPOTENUSE_ENERGY_EXACT_REDUNDANCY_2026-12-11.md",
+      "blob_sha": "b26df157abbf0eb10d75c73a44f4f75e7d318cd9",
+      "size_bytes": 7239,
+      "category": "research_note"
+    },
+    {
       "path": "EIGHTEEN_TRIANGLE_AGGREGATE_VALUATION_AND_SQUARECLASS_THEOREM_2026-12-11.md",
       "blob_sha": "1a24d39c7a8d10f940fb49c015c7403e5147e45f",
-      "size_bytes": 11193,
+      "size_bytes": 11221,
+      "category": "research_note"
+    },
+    {
+      "path": "EIGHTEEN_TRIANGLE_PHYSICAL_ATOM_SQUARECLASS_REDUNDANCY_CROSSWALK_2026-12-11.md",
+      "blob_sha": "c445af8d7798d978a2926ee8cd870b7e90d5ae21",
+      "size_bytes": 7718,
       "category": "research_note"
     },
     {
@@ -1252,6 +1378,12 @@
       "category": "research_note"
     },
     {
+      "path": "FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md",
+      "blob_sha": "12e66c9cc26a630c4b80b77f91e8e8fddb9c3e96",
+      "size_bytes": 6916,
+      "category": "research_note"
+    },
+    {
       "path": "FINITE_PRIME_ROOT_SIEVE_LIMITATION_2026-12-09.md",
       "blob_sha": "727d9722f1f0416b0ee04c88344faf28a3186a9b",
       "size_bytes": 5694,
@@ -1268,6 +1400,12 @@
       "blob_sha": "ae79cd7398d6afe5e89edb33ffd42d3949d7089b",
       "size_bytes": 3610,
       "category": "computational_script"
+    },
+    {
+      "path": "FIVE_FOLD_HYPOTENUSE_GCD_ENERGY_MOD8_CROSSWALK_2026-12-11.md",
+      "blob_sha": "d5e02f9c9b1c60d8f4feb0b791589cd75b82f03b",
+      "size_bytes": 5844,
+      "category": "research_note"
     },
     {
       "path": "FIVE_ODD_PRIME_GLOBAL_BOUND_2026-12-10.md",
@@ -1333,6 +1471,12 @@
       "path": "FOUR_STAR_PRODUCT_VALUATION_CONSTRAINT_2026-12-10.md",
       "blob_sha": "ab6f8036692dac851bd3a9094197d556f43c002c",
       "size_bytes": 8126,
+      "category": "research_note"
+    },
+    {
+      "path": "FULL_MAIN_BRANCH_CROSS_THEOREM_PATTERN_SCAN_2026-12-11.md",
+      "blob_sha": "6f7bb99ea72c72673c556b6f71e90ea0fb13f79c",
+      "size_bytes": 6058,
       "category": "research_note"
     },
     {
@@ -1498,6 +1642,12 @@
       "category": "research_note"
     },
     {
+      "path": "HALF_ANGLE_NINE_AREA_SIX_LEG_CANCELLATION_2026-12-11.md",
+      "blob_sha": "5639db95d4af07835cc13904926b6f861f2414ac",
+      "size_bytes": 6056,
+      "category": "research_note"
+    },
+    {
       "path": "INDEPENDENCE_AUDIT_AND_NEXT_ARITHMETIC_TARGET_2026-12-10.md",
       "blob_sha": "9a0823c3bf91054532c751cb3e36ca9f2e76d94b",
       "size_bytes": 9303,
@@ -1519,6 +1669,18 @@
       "path": "JOINT_INCIDENCE_OPPOSITE_PAIR_RECONSTRUCTION_2026-12-09.md",
       "blob_sha": "f30eed267efdae3db17ad46115e0ec5ea7ca145e",
       "size_bytes": 5970,
+      "category": "research_note"
+    },
+    {
+      "path": "K3_COMMON_TWIST_VERSUS_CROSS_GCD_DETERMINANT_BIT_AUDIT_2026-12-11.md",
+      "blob_sha": "b5dc160ffbd3ebcd8ad320e129f8b3bd16dbb22a",
+      "size_bytes": 5613,
+      "category": "research_note"
+    },
+    {
+      "path": "K3_K4_COMMON_TWIST_CROSSWALK_2026-12-11.md",
+      "blob_sha": "3c34f971a6552cab48442ffe89a06db42ea9a3f8",
+      "size_bytes": 7537,
       "category": "research_note"
     },
     {
@@ -1775,8 +1937,8 @@
     },
     {
       "path": "M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md",
-      "blob_sha": "f353dfa21bd45e1b736d7589a6ae1a680d311bd7",
-      "size_bytes": 6470,
+      "blob_sha": "1ced47810b57906cbb15c4113e25b46f25599bd7",
+      "size_bytes": 7128,
       "category": "research_note"
     },
     {
@@ -1811,14 +1973,68 @@
     },
     {
       "path": "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md",
-      "blob_sha": "829145f03c404a423588eab8a745aef338ccbd81",
-      "size_bytes": 8365,
+      "blob_sha": "7da3dfb31c91e9669ebcf61cb42beb69ce2f580e",
+      "size_bytes": 8651,
+      "category": "research_note"
+    },
+    {
+      "path": "M174_PARITY_REDUNDANCY_AUDIT_2026-12-11.md",
+      "blob_sha": "408fac5c43fd3c6b0acfd8666d40f554ed9c8a10",
+      "size_bytes": 4628,
+      "category": "research_note"
+    },
+    {
+      "path": "M175_M166_AUGMENTED_ATOM_TO_KUMMER_NO_GO_AUDIT_2026-12-11.md",
+      "blob_sha": "5d47bd0aea4f054bdc2b0b4e7e3e049b1200e2e0",
+      "size_bytes": 6354,
       "category": "research_note"
     },
     {
       "path": "M75_M78_M79_FORMULA_LEVEL_LITERATURE_AUDIT_2026-12-10.md",
       "blob_sha": "6d39a68b6728249915b71ecb4dbfbf9e60879862",
       "size_bytes": 11972,
+      "category": "research_note"
+    },
+    {
+      "path": "M77_M78_SPARSE_KUMMER_TRANSFER_CROSSWALK_2026-12-11.md",
+      "blob_sha": "af8d45cfd1aea96c35559e1cb73a4d53efa5dd17",
+      "size_bytes": 8477,
+      "category": "research_note"
+    },
+    {
+      "path": "M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md",
+      "blob_sha": "b054faf653f8b790a132c297f1a2c91eb71ab16f",
+      "size_bytes": 7389,
+      "category": "research_note"
+    },
+    {
+      "path": "M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md",
+      "blob_sha": "5f2e61a57b3a3f3bd35a00c908a1344649c3aca3",
+      "size_bytes": 7511,
+      "category": "research_note"
+    },
+    {
+      "path": "M87_K3_COMMON_TWIST_COMPLETION_CROSSWALK_2026-12-11.md",
+      "blob_sha": "a5f9ac8086db36165f5ea1c0a808c93a5fdeaf3a",
+      "size_bytes": 8378,
+      "category": "research_note"
+    },
+    {
+      "path": "M87_QA_SELECTOR_QBQC_CROSS_DETERMINANT_BRIDGE_2026-12-11.md",
+      "blob_sha": "8052b116f9bd63cc2c86397fa814d7bd5f061fb5",
+      "size_bytes": 5166,
+      "category": "research_note"
+    },
+    {
+      "path": "M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md",
+      "blob_sha": "e65d13dd36739a71a99dce427fa539ad816e334d",
+      "size_bytes": 8401,
+      "category": "research_note"
+    },
+    {
+      "path": "MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md",
+      "blob_sha": "2f17530c7fec9a76ca23f04573f76390c61c9e23",
+      "size_bytes": 7551,
       "category": "research_note"
     },
     {
@@ -1882,9 +2098,33 @@
       "category": "research_note"
     },
     {
+      "path": "NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "b05a97186bac4bb90a9859f7bfe29e34358a858b",
+      "size_bytes": 5822,
+      "category": "research_note"
+    },
+    {
+      "path": "NINE_AREA_CONTENT_BALANCED_CROSS_GCD_COPRIMALITY_2026-12-11.md",
+      "blob_sha": "9de9597b32588c9cd80fdf4feaf379849ba7eb53",
+      "size_bytes": 7654,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md",
       "blob_sha": "f8237e00e607f6f479eb824ea0330576d59a3b37",
       "size_bytes": 8254,
+      "category": "research_note"
+    },
+    {
+      "path": "NINE_AREA_HIGHER_GCD_ENERGY_DUALITY_AUDIT_2026-12-11.md",
+      "blob_sha": "9c26071df6650e9388aeb6bf184259ef2376aec5",
+      "size_bytes": 7363,
+      "category": "research_note"
+    },
+    {
+      "path": "NINE_AREA_NINE_HYPOTENUSE_PRODUCT_RATIO_CROSSWALK_2026-12-11.md",
+      "blob_sha": "b781700688d60c43c80bea2ad1993509571e2e59",
+      "size_bytes": 5165,
       "category": "research_note"
     },
     {
@@ -1912,6 +2152,12 @@
       "category": "research_note"
     },
     {
+      "path": "NINE_TRIANGLE_AREA_HIGHER_GCD_ENERGY_SPECTRUM_THEOREM_2026-12-11.md",
+      "blob_sha": "9bfbb376ff0a1271c532497c3a1e5681aa03436f",
+      "size_bytes": 10445,
+      "category": "research_note"
+    },
+    {
       "path": "nine_triangle_area_hypotenuse_cross_gcd_audit.py",
       "blob_sha": "70b73e5844a88f3d92623cb4b0059a156049e9dd",
       "size_bytes": 2394,
@@ -1919,8 +2165,8 @@
     },
     {
       "path": "NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md",
-      "blob_sha": "9b32cf322db213cda4d083d3596326cb4f35135d",
-      "size_bytes": 11340,
+      "blob_sha": "e982e1c5208b195d52c6b3d0a50117b13ac7ed61",
+      "size_bytes": 10517,
       "category": "research_note"
     },
     {
@@ -1937,8 +2183,8 @@
     },
     {
       "path": "NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md",
-      "blob_sha": "33cce80fdbfbb169e82e370dba912e859ca4dfc5",
-      "size_bytes": 14886,
+      "blob_sha": "6261c3dceb29ccf0bf369aeb620fb71bdf732308",
+      "size_bytes": 17026,
       "category": "research_note"
     },
     {
@@ -1966,9 +2212,21 @@
       "category": "research_note"
     },
     {
+      "path": "NINE_TRIANGLE_THREE_BLOCK_HYPOTENUSE_PRODUCT_CROSSWALK_2026-12-11.md",
+      "blob_sha": "b6eed0f1b3ce8e41b6b6f9b37921be75a6967641",
+      "size_bytes": 6442,
+      "category": "research_note"
+    },
+    {
       "path": "NINE_TRIANGLE_VALUATION_TRICHOTOMY_AND_CUBE_LCM_THEOREM_2026-12-11.md",
       "blob_sha": "0e020357dfff229eb6e64d7c7eed95579b578a86",
       "size_bytes": 11391,
+      "category": "research_note"
+    },
+    {
+      "path": "NORMALIZER_SQUARECLASS_PLANE_S3_MODULE_CROSSWALK_2026-12-11.md",
+      "blob_sha": "ab672944a7f3b44590fd6b6d4d069dd08607e4e5",
+      "size_bytes": 6709,
       "category": "research_note"
     },
     {
@@ -2297,8 +2555,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "fff0cf57a19c2a01af0c42c2845849c812df5fd2",
-      "size_bytes": 48585,
+      "blob_sha": "ab305660fa696c28cfe0eff1aaf5dfbc76d3376a",
+      "size_bytes": 50607,
       "category": "documentation"
     },
     {
@@ -2363,14 +2621,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "999958cc5a40f986f908046a41e83c8c52facd20",
-      "size_bytes": 146828,
+      "blob_sha": "0b473ba53e73fe5d9ffdb943612181364f977a89",
+      "size_bytes": 4100,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "b4a5a00faefa37f742965991c4165c3182e8c981",
-      "size_bytes": 267030,
+      "blob_sha": "a9ef77e77cc630f0a87a52e45d43ccce4f433947",
+      "size_bytes": 292378,
       "category": "knowledge_base"
     },
     {
@@ -2381,20 +2639,20 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "02d42cb4578c6636066df9f59d904666cf37f05a",
-      "size_bytes": 92720,
+      "blob_sha": "5b395aee4d5819f2f20c54f2e6d0be8d76b62d25",
+      "size_bytes": 117577,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "e8cbdc0d2b09da0877df0a6651932bff2ee90f60",
-      "size_bytes": 118620,
+      "blob_sha": "3d61a52d0871c13c9f1e36bf0d9e19c7b5714b5e",
+      "size_bytes": 120552,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "995bc2cbb4ae88d6fa1d1381079f54d531e92718",
-      "size_bytes": 106967,
+      "blob_sha": "4f1165d99a1894b17bb66b0a55826c7ae6e7c446",
+      "size_bytes": 109839,
       "category": "structured_data"
     },
     {
@@ -2405,8 +2663,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "1adac5afb6c830bbb2df2a618452db3c47c5f50c",
-      "size_bytes": 219989,
+      "blob_sha": "8e8ba266aa7ec464cb24a45098ef612679bf6f1a",
+      "size_bytes": 219424,
       "category": "knowledge_base"
     },
     {
@@ -2470,9 +2728,21 @@
       "category": "computational_script"
     },
     {
+      "path": "S4_EQUIVARIANT_FOUR_STAR_GENUS_FIVE_FAMILY_2026-12-11.md",
+      "blob_sha": "507212ea03bcca80eb182a17682c204a39089c71",
+      "size_bytes": 12770,
+      "category": "research_note"
+    },
+    {
       "path": "S4_K4_ATOM_REPRESENTATION_M22_CROSSLINK_2026-12-10.md",
       "blob_sha": "108ff5c06978db8ef59ae2dbb78637507f0224ba",
       "size_bytes": 8042,
+      "category": "research_note"
+    },
+    {
+      "path": "S4_PHYSICAL_K4_GENUS_FIVE_CHARACTER_MODULE_CROSSWALK_2026-12-11.md",
+      "blob_sha": "7b2f8fe166bf07395e57f95d2b294422bb294792",
+      "size_bytes": 9940,
       "category": "research_note"
     },
     {
@@ -2878,9 +3148,45 @@
       "category": "research_note"
     },
     {
+      "path": "SINGLETON_B_ARBITRARY_LOCAL_PARITY_MASTER_E1_2026-12-11.md",
+      "blob_sha": "3302e575b8110b1ae5335d6c4644443af2fc7833",
+      "size_bytes": 13660,
+      "category": "research_note"
+    },
+    {
       "path": "SINGLETON_B_CANCELLATION_BIT_TRIANGLE_NETWORK_NONDETECTION_AUDIT_2026-12-11.md",
       "blob_sha": "27a9247adb3ef70d55eb20b3a6be0597a086f611",
       "size_bytes": 7947,
+      "category": "research_note"
+    },
+    {
+      "path": "SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md",
+      "blob_sha": "1f212357d34b9f6e272965fa86f073957cecf2ee",
+      "size_bytes": 6666,
+      "category": "research_note"
+    },
+    {
+      "path": "SINGLETON_B_EXCEPTIONAL_CHARACTER_GLOBAL_PRODUCT_DESCENT_2026-12-11.md",
+      "blob_sha": "fbe6a1d6327a64f067b9fb8edfa80ee648ae732d",
+      "size_bytes": 7884,
+      "category": "research_note"
+    },
+    {
+      "path": "SINGLETON_B_MASTER_TUPLE_CROSS_GCD_LOCAL_NO_GO_2026-12-11.md",
+      "blob_sha": "8c13c8e8553cede1b7681ff2d0a561253c308d2a",
+      "size_bytes": 7219,
+      "category": "research_note"
+    },
+    {
+      "path": "SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md",
+      "blob_sha": "6fb5aacce657b372a6d75a014b731abc943da8e2",
+      "size_bytes": 5691,
+      "category": "research_note"
+    },
+    {
+      "path": "SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md",
+      "blob_sha": "1b0fe8722cc03cdd484819c9b477e3d3f37f2849",
+      "size_bytes": 7001,
       "category": "research_note"
     },
     {
@@ -2902,9 +3208,21 @@
       "category": "research_note"
     },
     {
+      "path": "SIX_ATOM_ODD_PRIME_BUDGET_CROSS_THEOREM_2026-12-11.md",
+      "blob_sha": "0af61f39c846a8fe56070a1fa7845b68960c2904",
+      "size_bytes": 6972,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md",
       "blob_sha": "76f9e1e234865a0ffb4c8e3b7ad12281d3bd8c26",
       "size_bytes": 9946,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_HYPOTENUSE_36_PAIR_GCD_RESIDUAL_CROSSWALK_2026-12-11.md",
+      "blob_sha": "3e0b06a2ffc0be3a956da21cc931fc1dd473fdc1",
+      "size_bytes": 8625,
       "category": "research_note"
     },
     {
@@ -2914,15 +3232,45 @@
       "category": "research_note"
     },
     {
+      "path": "SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "e82d16a77f32462c08eef94a81bb6253f07879e9",
+      "size_bytes": 8033,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
       "blob_sha": "727a3728c1d5db441120296b384dedf13599caed",
       "size_bytes": 8838,
       "category": "research_note"
     },
     {
+      "path": "SIX_LEG_EIGHTEEN_NETWORK_SQUARECLASS_CLOSURE_AUDIT_2026-12-11.md",
+      "blob_sha": "b6d8c41ef5b0aef60ff666c1449b4236787ebefe",
+      "size_bytes": 7112,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_LEG_EIGHTEEN_TRIANGLE_VALUATION_LEADER_QUOTIENT_THEOREM_2026-12-11.md",
+      "blob_sha": "4191112984c773ff60398b60fbfe96b45c040d98",
+      "size_bytes": 8205,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_LEG_HALF_ANGLE_FACTOR_TWO_CROSSWALK_2026-12-11.md",
+      "blob_sha": "7e622db8318f96b67b1a94358362ed96c1a6ea08",
+      "size_bytes": 6783,
+      "category": "research_note"
+    },
+    {
+      "path": "SIX_LEG_NINE_AREA_QUOTIENT_ORIENTATION_CROSSWALK_2026-12-11.md",
+      "blob_sha": "12446ca64d8b3beacbe02564bdd369dc9b855563",
+      "size_bytes": 8582,
+      "category": "research_note"
+    },
+    {
       "path": "SIX_LEG_NINE_HYPOTENUSE_PRODUCT_SQUARECLASS_BRIDGE_2026-12-11.md",
-      "blob_sha": "c4bf70b84c6723dbd6c5f9ca5b4db4ac096ee537",
-      "size_bytes": 7852,
+      "blob_sha": "198d0fd6ed0f731c87413cb82076d96e22941c4d",
+      "size_bytes": 13183,
       "category": "research_note"
     },
     {
@@ -2998,6 +3346,18 @@
       "category": "literature_synthesis"
     },
     {
+      "path": "THREE_BLOCK_AREA_HYPOTENUSE_RATIO_CROSSWALK_2026-12-11.md",
+      "blob_sha": "9a86dc242c66aefab6da13ba488f5a356d017bb5",
+      "size_bytes": 6746,
+      "category": "research_note"
+    },
+    {
+      "path": "THREE_CONGRUENT_CLASS_PAIRWISE_DISTINCTNESS_CROSSWALK_2026-12-11.md",
+      "blob_sha": "247a39a5533a531090e552aa18588e78a3c99839",
+      "size_bytes": 8556,
+      "category": "research_note"
+    },
+    {
       "path": "THREE_DERIVED_TRIANGLE_CONGRUENT_STRUCTURE_2026-12-09.md",
       "blob_sha": "c4e0575f6f7d1b3cf676af9cc74d6199acf11006",
       "size_bytes": 9463,
@@ -3043,6 +3403,12 @@
       "path": "THREE_TRIANGLE_TORSION_STAR_CODE_2026-12-10.md",
       "blob_sha": "72d6ace59249a049cbdf2d1e8a9036b71c4118c5",
       "size_bytes": 9521,
+      "category": "research_note"
+    },
+    {
+      "path": "THREEFOLD_HYPOTENUSE_LAW_VERSUS_WEIGHTED_STAR_CROSSWALK_2026-12-11.md",
+      "blob_sha": "b2f7b3aba0e4bcc18a436ac9691277f21f8ed88a",
+      "size_bytes": 9178,
       "category": "research_note"
     },
     {
@@ -3178,6 +3544,12 @@
       "category": "research_note"
     },
     {
+      "path": "UNIVERSAL_PHYSICAL_ATOM_SQUARECLASSES_GENUS_FIVE_HALF_KUMMER_2026-12-11.md",
+      "blob_sha": "6201429117ea00f2b3e1fa8abfea77ec1276e300",
+      "size_bytes": 11628,
+      "category": "research_note"
+    },
+    {
       "path": "UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md",
       "blob_sha": "326471657779903f32c340ef90a3ab0b4313364d",
       "size_bytes": 9590,
@@ -3286,11 +3658,16 @@
       "category": "computational_script"
     },
     {
-      "path": "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
-      "blob_sha": "2cc1fba4da0dc0266abcca0ef717afa51ef00513",
-      "size_bytes": 9342,
+      "path": "X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md",
+      "blob_sha": "144c39e86514bfda9d5ad583037ed15bce82f829",
+      "size_bytes": 7892,
+      "category": "research_note"
+    },
+    {
+      "path": "X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md",
+      "blob_sha": "aec5db27d238e1f38dfb3a8dc3fd947dd2c55dd1",
+      "size_bytes": 11432,
       "category": "research_note"
     }
-  ],
-  "snapshot_branch": "main"
+  ]
 }
