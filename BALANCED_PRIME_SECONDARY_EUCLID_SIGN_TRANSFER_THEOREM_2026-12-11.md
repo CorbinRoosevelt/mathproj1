@@ -107,7 +107,7 @@ which is the physical \(u,x_F\) case. Indeed, interchange the two primitive Eucl
 \[
 (a,b)\longleftrightarrow(m,n).
 \]
-This swaps \(U_1\leftrightarrow U_2\), \(V_1\leftrightarrow V_2\), \(W_1\leftrightarrow W_2\), and the even edges \(B\leftrightarrow C\), while leaving \(U_1U_2\), \(g\), \(q_A\), and the secondary primitive triple unchanged. The two local signs \(\delta,\epsilon\) are interchanged, so their product \(\eta=\delta\epsilon\) is unchanged. Therefore the same exact valuation \(c=v_p(U_1)\) lies in \(r'-s'\) when \(\eta=+1\), and in \(r'+s'\) when \(\eta=-1\).
+This swaps \(U_1\leftrightarrow U_2\), \(V_1\leftrightarrow V_2\), \(W_1\leftrightarrow W_2\), and the even edges \(B\leftrightarrow C\), while leaving \(U_1U_2\), \(g\), \(q_A\), and the secondary primitive triple unchanged. The swapped tuple has its own local signs \(\delta^*,\epsilon^*\) and selector \(\eta^*=\delta^*\epsilon^*\). Repeating the M-154 factorization verbatim gives the same rule: the full valuation \(c=v_p(U_1)\) lies in \(r'-s'\) when \(\eta^*=+1\), and in \(r'+s'\) when \(\eta^*=-1\). No identification of \(\eta^*\) with the original \(\eta\) is needed or asserted.
 
 The theorem does **not** extend to the balanced \(e,x_G\) case: there \(p\) divides \(B,C\) but not \(A\), and the secondary product \((r'-s')(r'+s')=A/q_A\) is a \(p\)-unit. That case must be kept separate in cross-network tables.
 
