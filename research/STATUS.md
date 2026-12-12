@@ -1,3 +1,11 @@
+## M-183 — all-prime local square conditions for the E1 roots
+
+M-183 extends M-181 from p≡7 mod8 to every odd p|N=V₂²−U₂². Such primes are 1 or 7 mod8 and avoid H. If p∤Q=a⁴+b⁴, both normalized roots are p-units and E1 requires both Legendre symbols +1. If p|Q, then p≡1 mod8, exactly one root is divisible, and the other is congruent to 2W₁W₂/H; E1 requires this unit root to be a residue and the divisible root to satisfy the full p-adic square criterion.
+
+Exact bounds 100/150: 270/462 Master-Hits; all-prime local test eliminates 266/454, leaving 4/8. This is a finite necessary-condition sieve, not a proof.
+
+Proof: [M-183](E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md); reproducible audit: [e1_all_prime_root_square_sieve.py](e1_all_prime_root_square_sieve.py).
+
 ## M-182 — inert-prime fifth-Kummer affine parity crosswalk
 
 For a hypothetical E1 cuboid and p≡7 mod8 dividing V₂²−U₂², the fifth Kummer vector has valuation parity (e,e,0) exactly when κ=σ (the M-180 K+ selector), and zero otherwise. This is exactly the M-91 affine prediction from the old four-quotient sum-edge state. It closes the valuation-parity crosswalk but gives no obstruction; the unresolved bridge is at the local unit-character level, between K+ and M-181's Q(√2) root-residue condition.
