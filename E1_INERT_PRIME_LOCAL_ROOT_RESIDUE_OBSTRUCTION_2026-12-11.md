@@ -146,7 +146,7 @@ A sample failure is
 \[
 (a,b,m,n)=(6,5,8,5),\quad N=4879.
 \]
-Here p=71 divides N and one of R/H,L/H is a nonresidue modulo 71, so E1 is ruled out for this Master-Hit by M-181.
+Here p=7 divides N and L/H is a nonresidue modulo 7, so E1 is ruled out for this Master-Hit by M-181.
 
 These are finite computational observations only. They do not prove that every Master-Hit fails the inert-prime test.
 
