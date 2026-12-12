@@ -166,7 +166,7 @@ M-180 routes every p≡7 prime dividing N into exactly one of the weighted facto
 \sum_{p\equiv7(8)}v_p(K_{\rm sel(p)})
 \equiv\mathbf1_{\{C>A\}}\pmod2.
 \]
-M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots.
+M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots. Since M-128's Smith resonance divisor J divides H, these inert primes are also coprime to J. Thus M-128 controls the valuation channel at primes in H, while M-181 controls unit residue characters at a disjoint inert-prime channel outside H.
 
 The next global target is to combine (4) over the selected prime ideals of \(W_2-V_2\sqrt2\), while incorporating the p≡1 factors and the 2-adic term. The bounded survivors show that the p≡7 conditions alone are not sufficient. No E1 proof or perfect-cuboid nonexistence result is claimed.
 
