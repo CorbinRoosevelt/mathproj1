@@ -128,3 +128,44 @@ Since \(E_{34}\) is an elliptic quotient of \(C_{3,4,5}\), Poincaré reducibilit
 \boxed{J(C_{3,4,5})\not\sim_{\mathbb C}J(X(8)).}
 \]
 This rules out a naive fiberwise full-Jacobian isogeny between this master fiber and the fixed modular curve. It does not rule out correspondences between selected non-isogenous factors after a base change, a correspondence involving \(X(8)\times X(8)\), or a different special master fiber. The calculation is a concrete negative test, not a statement that no Picard/Jacobian correspondence exists for the surface.
+
+
+## 7. Uniform non-CM obstruction for every primitive Pythagorean master triple
+
+For any distinct nonzero parameters \(r,s\), the pair-character quotient
+\[
+E_{r,s}:\quad z^2=(t^2+r^2)(t^2+s^2)
+\]
+has
+\[
+j(E_{r,s})=
+\frac{16(r^4+14r^2s^2+s^4)^3}
+{r^2s^2(r^2-s^2)^4}.
+\]
+This follows by taking the Legendre parameter \(\lambda=((r-s)/(r+s))^2\) and simplifying the usual \(j\)-formula.
+
+Suppose \(r,s\) are coprime positive integers and an odd prime \(p\) divides \(r\). Then \(p\nmid s\), and
+\[
+r^4+14r^2s^2+s^4\equiv s^4\not\equiv0\pmod p.
+\]
+The numerator of \(j\) is therefore a \(p\)-adic unit, while its denominator has \(p\)-adic valuation at least \(2v_p(r)>0\). Thus \(j\notin\mathbb Z\). The same argument applies if \(p\mid s\). Since a rational CM \(j\)-invariant is an algebraic integer, \(E_{r,s}\) is non-CM.
+
+Now let \((U,V,W)\) be a primitive positive Pythagorean triple. For the pairs \((U,W)\) and \((V,W)\), use an odd prime divisor of \(W>1\). For \((U,V)\), use an odd prime divisor of the odd leg, which is greater than one in every nontrivial positive Pythagorean triple. Hence all three elliptic pair-character quotients
+\[
+E_{U,V},\quad E_{U,W},\quad E_{V,W}
+\]
+are non-CM.
+
+Each is a quotient of the genus-five sign-cover curve
+\[
+C_{U,V,W}:\quad y_U^2=t^2+U^2,\quad
+y_V^2=t^2+V^2,\quad
+y_W^2=t^2+W^2.
+\]
+By Poincaré reducibility, each quotient elliptic curve occurs as an isogeny factor of \(J(C_{U,V,W})\). Since all simple isogeny factors of \(J(X(8))\) are CM (Horie–Yamauchi §3; equivalently Beauville's \(J(X(8))\sim E_i^3\times E_{\sqrt{-2}}^2\)), it follows that
+\[
+J(C_{U,V,W})\not\sim_{\mathbb C}J(X(8))
+\]
+for every primitive positive Pythagorean triple \((U,V,W)\).
+
+**Scope condition:** this uniform statement applies when the three parameters of the master curve are exactly a primitive Pythagorean triple (or a common nonzero rational scaling thereof). It does not automatically apply to a different master-curve normalization whose three parameters are not pairwise coprime Pythagorean data. It rules out full Jacobian isogeny to \(X(8)\), not correspondences involving selected factors or the product \(X(8)\times X(8)\).
