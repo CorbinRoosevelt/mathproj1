@@ -987,3 +987,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Eighteen-triangle aggregate / physical atom squareclass redundancy
 - [Cross-era squareclass audit](../EIGHTEEN_TRIANGLE_PHYSICAL_ATOM_SQUARECLASS_REDUNDANCY_CROSSWALK_2026-12-11.md) — M-172 and M-159 both encode \([2P]\); their ratio is exactly \((DZ/(R^4\Delta))^2\) by M-139/M-140. The eighteen-object aggregate is therefore not an independent atom-parity observation. Crosslinks M-77/M-100/M-159/M-160/M-165/M-172; no new M-claim or obstruction.
+
+
+## M-85 / M-111 inert-prime versus Euclid-factor audit
+- [Cross-era false-positive audit](../M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md) — compares M-85's square product of the three matching-triangle Euclid factors with M-111's orientation-sensitive (7\bmod8) valuation of the fifth-half weighted pair. They cannot have the same squareclass when (C>A); the (7\bmod8) inert component is not a (q_A) split-Gaussian orientation bit. No new M-number or cuboid obstruction.
