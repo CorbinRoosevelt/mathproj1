@@ -4,7 +4,7 @@
 
 **Answer.** Yes, as a complete local case split. Every odd (p\mid N) is (1) or (7\pmod8) and avoids (H). If (p\nmid Q), both normalized roots are units and must both be quadratic residues. If (p\mid Q), then (p\equiv1\pmod8), exactly one root is divisible, and the other is congruent to (2W_1W_2/H); the divisible root must also have even valuation and square leading unit.
 
-**Evidence.** The proof is the congruence (RL\equiv2V_2^2Q\pmod p), the gcd identity \(\gcd(R,L)=H\), and the p-adic square criterion. Exact bounds 100/150: 270/462 Master-Hits; 266/454 fail at least one all-prime local test; 4/8 pass. The p=41 common-prime condition eliminates the previously p=31-surviving example ((15,4,91,80)). See [M-183](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) and [the audit script](../e1_all_prime_root_square_sieve.py).
+**Evidence.** The proof is the congruence (RL\equiv2V_2^2Q\pmod p), the gcd identity \(\gcd(R,L)=H\), and the p-adic square criterion. Exact bounds 100/150/200: 270/462/698 Master-Hits; 266/454/683 fail at least one all-prime local test; 4/8/15 pass. The p=41 common-prime condition eliminates the previously p=31-surviving example ((15,4,91,80)). See [M-183](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) and [the audit script](../e1_all_prime_root_square_sieve.py).
 
 **Reciprocity bridge.** At every prime ideal \(\mathfrak p\mid(W_2-V_2\sqrt2)\) disjoint from \((\alpha)\), E1 forces \((\alpha/\mathfrak p)=(\epsilon H/\mathfrak p)\), where \(\epsilon=1+\sqrt2\). Their product is an exact Jacobi-symbol identity over the non-common ideal part; common prime ideals retain leading-unit conditions.
 
