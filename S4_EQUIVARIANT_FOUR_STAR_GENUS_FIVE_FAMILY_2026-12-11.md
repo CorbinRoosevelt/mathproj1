@@ -39,6 +39,8 @@ The Riemann–Hurwitz calculation gives genus five: degree eight, six branch val
 $$
 2g-2=8(-2)+6\cdot4=8.
 $$
+Because the cuboid surface is projective, the letters $A,C,F,B,E,G,D$ are homogeneous coordinate sections, not globally defined scalar functions. The construction is made global by taking $\mathcal L=\mathcal O_S(1)$: the variables $t,Y_A,Y_C,Y_F$ are fiber coordinates in $\mathcal L$, and the equations are homogeneous identities in $\mathcal L^{\otimes2}$. Equivalently, the projective completion is formed in the associated projective bundle over $S^\circ$. On a trivializing chart this is exactly the displayed affine model. Thus the family is independent of a choice of projective scaling.
+
 The cuboid coordinates give a section
 $$
 t=B,\qquad (Y_A,Y_C,Y_F)=(E,G,D).
