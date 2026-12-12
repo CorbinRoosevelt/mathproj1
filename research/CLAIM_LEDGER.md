@@ -17,6 +17,12 @@
 
 Primary note: [M-179](../UNIVERSAL_PHYSICAL_ATOM_SQUARECLASSES_GENUS_FIVE_HALF_KUMMER_2026-12-11.md).
 
+## M-182 — inert-prime fifth-Kummer affine parity crosswalk
+
+For a hypothetical E1 cuboid and p≡7 mod8 dividing V₂²−U₂², the fifth Kummer vector has local valuation parity (e,e,0) iff κ=σ, and zero otherwise. This agrees exactly with M-91's affine image of the old four-quotient sum-edge state. The M-180 selector therefore adds no independent valuation-parity Kummer rank; the remaining gap is to relate the full local unit character of K+ to M-181's E1 root-residue condition.
+
+Primary note: [M-182](../E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md).
+
 ## M-181 — inert-prime local square obstruction for the E1 roots
 
 For every p≡7 (mod 8) dividing N=V₂²−U₂², p is coprime to H, R, and L. Therefore E1 forces both normalized Brahmagupta factors R/H and L/H to be quadratic residues modulo p, and in particular (a⁴+b⁴|p)=1. A quadratic-residue formulation in Q(√2) identifies the prime ideal selected by W₂−V₂√2. Under E1, M-178 further forces these primes off T and D, and M-117 gives an empty body-Gaussian activation mask. The exact bounds-100/150 audit finds 250/264 and 424/452 Master-Hits with inert support fail the full two-root residue test, respectively; 14/28 pass locally. This is a necessary local sieve, not a proof.
