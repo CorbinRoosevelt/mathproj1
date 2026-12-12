@@ -1,3 +1,7 @@
+## Main-branch scan — area/hypotenuse gcd-spectrum asymmetry
+
+Added [MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md](../MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md). The apparent parallel between M-140's two-invariant hypotenuse subset-gcd spectrum and the nine-area spectrum is false as a compression claim: the area threshold-count formula needs the full local valuation profile, and two unequal ordinary-atom profiles with the same (v_p(\Gamma)=1) have pair-energy exponents 39 and 69. This is already implicit in the area-spectrum theorem's Sections 2/5/7; the scan records the cross-era question and duplicate disposition, with no new M-number or E1/nonexistence claim.
+
 ## M-176 — balanced-prime cross-energy detects an E1-root-blind prime
 
 Added [BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md](../BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md). Combining M-164 with M-171, the 81-entry correction exponent is beta_p=12 min(c,alpha)+3 min(2c,alpha), odd iff alpha is odd and alpha<=2c. The same prime is absent from both E1 Brahmagupta roots and has even six-leg valuation, while exactly one secondary Euclid factor receives valuation c. This is a conditional prime-local visibility crosswalk, not a global existence/exclusion theorem or E1 proof.
