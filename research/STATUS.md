@@ -1,3 +1,14 @@
+## M-187 — exceptional common-prime Jacobi condition
+
+Global Hilbert reciprocity, now including M-186's common-prime leading-unit factors, forces
+\[
+\prod_{p\mid Q,\ p\mid R,\ v_p(Q)<v_p(N)}
+\left(\frac{H/W_1}{p}\right)^{v_p(Q)}=1.
+\]
+The unrestricted product cancels to the known mod-8 identity; this restricted product is the remaining correction. Exact bounded audit: 1/1/2 exceptional hits at bounds 100/150/200, all with product +1. No exclusion found.
+
+Proof: [M-187](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md).
+
 ## M-186 — common-prime Hilbert symbol from E1 leading units
 
 For every odd common prime p|NQ, M-186 computes the rational-prime Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2. Writing s=vₚ(Q), e=vₚ(N), the contribution is 1 when p|R and s<e; in every other orientation/case it is (H/W₁|p)^s. The tie s=e uses E1's even valuation of R and cancellation of the two leading terms. This supplies the odd common-prime factors omitted in M-184, but the restricted product is not yet evaluated globally.
