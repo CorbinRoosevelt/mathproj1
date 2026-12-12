@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-184  
-**Status:** exact conditional no-go theorem for one global reciprocity route. On the stratum \(\gcd(N,Q)=1\), the Hilbert reciprocity product built from the M-183 \(\mathbb Q(\sqrt2)\) character identity reduces exactly to the already-known E1 congruence \(W_1W_2/H\equiv1\pmod8\) and the structural fact \(H\equiv1\pmod4\). It gives no additional obstruction there.
+**Status:** exact conditional no-go theorem for one global reciprocity route. On the stratum \(\gcd(N,Q)=1\), the Hilbert reciprocity product built from the M-183 \(\mathbb Q(\sqrt2)\) character identity reduces exactly to the mod-8 congruence required by a hypothetical E1 counterexample \(W_1W_2/H\equiv1\pmod8\) and the structural fact \(H\equiv1\pmod4\). It gives no additional obstruction there.
 
 **Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
 
