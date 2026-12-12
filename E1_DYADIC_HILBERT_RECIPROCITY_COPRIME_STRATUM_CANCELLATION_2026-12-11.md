@@ -167,4 +167,4 @@ This closes one tempting global route: on the coprime stratum \(\gcd(N,Q)=1\), t
 
 The calculation shows that this particular aggregate Hilbert product is too coarse. M-185 extracts paired local characters at the Q-primes that are not recorded by the product as a separate obstruction. A stronger global argument would have to preserve that prime-by-prime information, retain M-183's leading-unit data at common primes when \(\gcd(N,Q)>1\), or use a different global object coupling the E1 roots to the signed Gaussian/Kummer factors.
 
-M-186 extends the local calculation across common primes, and M-187 derives the resulting exceptional-prime Jacobi condition globally. No E1 proof or perfect-cuboid nonexistence result is claimed.
+M-186 extends the local calculation across common primes, and M-187 shows that the full quadratic Hilbert product still cancels to the mod-8 condition required by a hypothetical counterexample. No E1 proof or perfect-cuboid nonexistence result is claimed.
