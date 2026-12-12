@@ -1,4 +1,4 @@
-## Derived-normalizer squareclass plane / B-star S3 module
+\n## M-179 universal physical-atom / genus-five half-Kummer squareclasses\n- [Universal five-atom squareclass transfer and balanced e,x_G half-Kummer signature](../${note}) — five sum forms have odd-prime squareclasses v,e,q_B,q_C,q_A for every hypothetical primitive cuboid; E+G is the sole exceptional coordinate. The balanced e,x_G prime maps to the BG edge in two elliptic halves despite blindness in the E1 roots and secondary Euclid pair.\n## Derived-normalizer squareclass plane / B-star S3 module
 - [Cross-era representation and twist-boundary audit](../NORMALIZER_SQUARECLASS_PLANE_S3_MODULE_CROSSWALK_2026-12-11.md) — the three nonzero normalizer classes form the natural F2² module for the B-stabilizer S3 ≅ GL2(F2). The factor-2 quarter-character correction prevents naïve extension to the oriented congruent-number representatives; no arithmetic cuboid symmetry or obstruction.
 
 ## Area/hypotenuse gcd-spectrum asymmetry scan
