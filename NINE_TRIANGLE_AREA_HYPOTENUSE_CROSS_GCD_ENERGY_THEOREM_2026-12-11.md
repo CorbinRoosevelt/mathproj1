@@ -162,7 +162,7 @@ M-171 replaces this case analysis with the exact balanced-prime valuation profil
 
 ## 4. Structural meaning
 
-M-139 classifies the prime valuations of the nine hypotenuses; M-142 determines the common content and reduced product of the nine areas. Neither computes the 81 area–hypotenuse gcds. M-143 combines their prime-support decompositions with the individual area valuations.
+M-139 classifies the prime valuations of the nine hypotenuses; M-142 determines the common content and reduced product of the nine areas. M-171 supplies the balanced-overlap correction needed to combine those prime-support decompositions into the universal 81-entry identity.
 
 The diagonal factors distinguish two genuinely different valuation orientations:
 - \(\Omega\) records the edge-leading case \(v_p(X)>v_p(D)\), where the excess edge valuation overlaps \(q_X\);
@@ -192,6 +192,6 @@ This is a **candidate-new synthesis relative to the inspected corpus**, not an a
 - M-142: nine primitive area formulas and area-side normalization.
 - M-140: matching common-content \(R\) in the nine-hypotenuse gcd-energy spectrum.
 
-The proof is by exact integer valuations and is complete in the stated scope. The companion script **nine_triangle_area_hypotenuse_cross_gcd_audit.py** checks the local valuation-table arithmetic over bounded exponent ranges; it is a regression audit, not a substitute for the hand proof. No Lean formalization is claimed.
+The universal proof is M-171, by exact integer valuations. The companion script **nine_triangle_area_hypotenuse_cross_gcd_audit.py** checks the original local valuation-table arithmetic over bounded exponent ranges; it is a regression audit, not a substitute for the corrected hand proof. No Lean formalization is claimed.
 
-The unrestricted perfect-cuboid problem remains open. M-143 neither proves E1 nor proves nonexistence.
+The unrestricted perfect-cuboid problem remains open. This identity neither proves E1 nor proves nonexistence.
