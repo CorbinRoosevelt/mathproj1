@@ -1,3 +1,7 @@
+## M-176: balanced-prime cross-energy versus E1-root blindness
+
+M-164 routes a balanced prime p|v,x_E outside N_odd: the six-leg valuation is 2c, both E1 roots are p-units, and exactly one secondary Euclid factor r'-s' or r'+s' has valuation c. M-171 gives the 81-entry correction exponent beta_p=12 min(c,alpha)+3 min(2c,alpha). Hence beta_p is odd exactly when alpha is odd and alpha<=2c. The cross-energy therefore detects a squareclass contribution that the E1 roots do not. This is a conditional local crosswalk, not a global obstruction. Full derivation: BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md.
+
 ## Cross-theorem: M-139/M-140 convert M-159 into M-172 by an exact square
 
 Let \(\Pi_A,\Pi_H,\Pi_{18}=\Pi_A\Pi_H\) be the nine-area, nine-hypotenuse, and eighteen-object products, and let \(\mathfrak G_3\) be the three-fold gcd energy of the nine hypotenuses. M-139/M-140 give \(\Pi_H=(DZ)^3\) and \(\mathfrak G_3=DZ R^8\Delta^2\), hence \(\Pi_{18}/(\Pi_A\mathfrak G_3)=(DZ/(R^4\Delta))^2\). Thus M-159's \(P\Pi_A\mathfrak G_3=2(DEFGWR^4\Delta)^2\) transfers exactly to M-172's \(\Pi_{18}=2P(D^2Z^2W)^2\), using \(EFG=PZ\). This is a missing dependency/redundancy edge, not an independent theorem. Full derivation and literature boundary: EIGHTEEN_PRODUCT_THREEFOLD_HYPOTENUSE_ENERGY_EXACT_REDUNDANCY_2026-12-11.md.
