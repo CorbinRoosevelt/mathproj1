@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-11",
   "snapshot_branch": "main",
-  "snapshot_commit": "ec3a198ed62146bdf0246a1447c175259d0d7cb8",
+  "snapshot_commit": "408fec3f24184f0f12f93b648af3c7ae446c2c3b",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 253,
   "artifacts": [
@@ -1370,7 +1370,7 @@
     {
       "path": "SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md",
       "blob_sha": "e82d16a77f32462c08eef94a81bb6253f07879e9",
-      "size_bytes": 8026,
+      "size_bytes": 8033,
       "kind": "research_note",
       "description": "Cross-era M-107/M-142/M-171/M-175 squareclass crosswalk: six normalized matching-leg product divided by the corrected 81-entry area-hypotenuse gcd energy; balanced-prime threshold parity."
     },
