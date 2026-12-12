@@ -1,5 +1,9 @@
 ## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
 
+Added [E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md). Beyond the primewise valuation identities, M-41/M-44 imply that the normalized roots r_+/G_+ and r_-/G_- are positive coprime integers with product exactly D/(q_Bq_C). At qA-primes the selected normalized root carries v_p(D)=v_p(F_A)+v_p(H_A); at qB/qC-primes the selected root carries v_p(H_X). This is a global coprime factorization and geometric crosswalk, but it does not force either factor to be square or yield an obstruction.
+
+## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
+
 Added [E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md). This combines M-41/M-44 signed Gaussian extraction with M-122 face/body valuations and M-141/M-147 root allocation. For p|qA, the selected Gaussian gcd carries v_p(g), and stripping it from the selected E1 root leaves exactly v_p(D)=v_p(F_A)+v_p(H_A). For p|qB or qC, the selected root itself has valuation v_p(H_X), while the primitive face hypotenuse has valuation v_p(F_X)=v_p(q_X). This is an exact primewise geometric crosswalk, not an E1 obstruction or nonexistence result.
 
 ## E1 three-atom signed root-excess formula
