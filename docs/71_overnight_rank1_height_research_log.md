@@ -105,3 +105,33 @@ A small exact integral-point search on the (38,29) pair found one integral point
 (-1377855,2317552110)in E_{UW}(mathbb Q),
 ]
 with [2]P=(0,0). They are recorded in doc 72 only to prevent their accidental reuse as generators. This bounded integral search found no usable non-torsion point; it is not a search over all rational points.
+
+
+## Follow-up: certified points recovered and logarithm denominator closed
+
+On 2026-12-12, the exact rank-one basis records were retrieved from
+`14_RANK_ONE_HEIGHT_KUMMER/PROOF.txt` on branch
+`968-fibers-(Cipollini)`. The (38,29) raw-model points are
+[
+G_{UV}=(-13257884895009732/6990464881,,
+1714869611348469636555612/584465778235529),
+]
+[
+G_{UW}=(431726287195461825/118897216,,
+283887650026225262679292575/1296455243264).
+]
+Both satisfy the raw curve equations exactly. Their reductions have orders
+4,2 on (E_{UV}) at 11,13 and 8,4 on (E_{UW}) at 11,13. Exact rational
+multiplication by those orders gives formal parameters of valuation exactly
+one in all four cases. Hence all four normalized logarithms have valuation
+exactly one.
+
+The scalar audit therefore simplifies to
+[
+v_p(\alpha_{E,p})=v_p(h_p(G_E))-2.
+]
+The proof note's stated sufficient bound (v_p(\alpha_{E,p})\ge-3)
+would amount to (v_p(h_p(G_E))\ge-1) for these points. The exact
+logarithm calculation is independently reproduced in docs/72. The height
+numerator and its normalization are still not independently evaluated here;
+no scalar valuation is claimed.
