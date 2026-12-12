@@ -6,6 +6,8 @@
 
 **Evidence.** The proof is the congruence (RL\equiv2V_2^2Q\pmod p), the gcd identity \(\gcd(R,L)=H\), and the p-adic square criterion. Exact bounds 100/150: 270/462 Master-Hits; 266/454 fail at least one all-prime local test; 4/8 pass. The p=41 common-prime condition eliminates the previously p=31-surviving example ((15,4,91,80)). See [M-183](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) and [the audit script](../e1_all_prime_root_square_sieve.py).
 
+**Reciprocity bridge.** At every prime ideal \(\mathfrak p\mid(W_2-V_2\sqrt2)\) disjoint from \((\alpha)\), E1 forces \((\alpha/\mathfrak p)=(\epsilon H/\mathfrak p)\), where \(\epsilon=1+\sqrt2\). Their product is an exact Jacobi-symbol identity over the non-common ideal part; common prime ideals retain leading-unit conditions.
+
 **Limit.** The local sieve is not sufficient; no global E1 proof or nonexistence result follows.
 
 ## M-179 — universal physical-atom squareclasses in the genus-five half-Kummer graph
