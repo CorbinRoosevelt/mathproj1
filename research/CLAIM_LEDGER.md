@@ -7,7 +7,7 @@
 \]
 The only apparent exceptional factors occur for p|Q,R with vₚ(Q)<vₚ(N); there vₚ(Q)=vₚ(R) is even by the local E1 square condition, so each factor is 1. The full product therefore reduces to the known mod-8 identity, and this pairing gives no new obstruction.
 
-**Audit.** Through parameter bound 200 there are two exceptional occurrences, both at p=17 with vₚ(Q)=1, vₚ(N)=2, and (H/W₁|17)=+1. No bounded exclusion found. See [M-187](../E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md).
+**Audit.** Through parameter bound 200 there are two Master-Hit exceptional occurrences, both at p=17 with vₚ(Q)=1 and vₚ(N)=2. Both already fail the local E1 valuation-parity condition; they are not E1 candidates. See [M-187](../E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md).
 
 ## M-186 — common-prime Hilbert symbol from E1 leading units
 
