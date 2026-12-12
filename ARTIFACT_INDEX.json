@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "ec3a198ed62146bdf0246a1447c175259d0d7cb8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 251,
+  "count": 252,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1594,6 +1594,13 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
+      "blob_sha": "5623e85212acd15b68e451705e9615f4fb4ead7e",
+      "size_bytes": 8561,
+      "kind": "research_note",
+      "description": "Cross-era M-173/M-139/M-175 quotient dependency audit; two-bit recovery of labelled diagonal-atom endpoint valuation parities and false-positive independence check."
     }
   ],
   "files": [
