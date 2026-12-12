@@ -636,3 +636,73 @@ An odd 2-adic unit is a square exactly when it is \(1\bmod8\). Hence \(Z\) is al
 A separate exact-rational reimplementation of the enumeration in scripts/quarter_triangle_rank1_search.py, with \(m_i\le1000\) and quarter Euclid parameters \(R,S<200\), found 21 ordered matches satisfying (P'') and (V2). Fourteen have \(D=1\), seven have nonsquare \(D\), and none of the 21 has square \(Z\). This extends the earlier finite diagnostic but remains bounded evidence only; it gives no parameter bound and is not a proof of global impossibility.
 
 **Current mathematical verdict.** The full T3-quarter rank-one reduction has one genuine remaining global arithmetic demand: the rational number \(Z\) must be a square, in addition to (P''), (V2), and \(D=1\). The space-diagonal equation adds no independent condition, and the 2-adic place adds no obstruction. The next productive attack must therefore use odd-prime/global information in the simultaneous squareclass system, or a descent on the rational-square equation for \(Z\). No quarter-free theorem or perfect-cuboid nonexistence result has been proved here.
+
+
+### 7.4 Recasting the remaining square condition as a new Pythagorean triple
+
+There is a useful exact reformulation of (Q) after imposing the edge-reconstruction condition \(D=1\). It does not yet give a contradiction, but it exposes a second Pythagorean structure that is not visible in the original \(Z\)-formula.
+
+Write
+\[
+C_i=m_i^2-n_i^2,\quad
+P=m_1m_2+n_1n_2,\quad
+Q_0=m_2n_1-m_1n_2.
+\]
+Then the numerator and denominator of \(Z\) are respectively \(P+Q_0\) and \(P-Q_0\), so
+\[
+Z=\frac{P+Q_0}{P-Q_0},\qquad
+(P+Q_0)(P-Q_0)=P^2-Q_0^2.
+\]
+A direct expansion gives
+\[
+\boxed{P^2-Q_0^2=C_1C_2+4m_1m_2n_1n_2.}
+\tag{7.4.1}
+\]
+
+Now assume the two coupled squareclass conditions (P'') and \(D=1\). The latter says \(C_1C_2=K_1^2\) for an integer \(K_1>0\). Also,
+\[
+\frac{A_1B_1}{A_2B_2}
+=\frac{m_1n_1C_1}{m_2n_2C_2}\in\mathbb Q^2,
+\]
+because \(A_1/A_2\) and \(B_1/B_2\) are squares. Since \(C_1C_2\) is a square, \(C_1/C_2\) is a rational square. It follows that
+\[
+\frac{m_1n_1}{m_2n_2}\in\mathbb Q^2,
+\]
+and hence \(m_1m_2n_1n_2\) is an integer square. Put
+\[
+K_2=2\sqrt{m_1m_2n_1n_2}\in\mathbb Z_{>0}.
+\]
+Equation (7.4.1) becomes
+\[
+P^2-Q_0^2=K_1^2+K_2^2.
+\]
+
+Because \(P>|Q_0|\), both \(P+Q_0\) and \(P-Q_0\) are positive. Therefore
+\[
+Z\in\mathbb Q^2
+\quad\Longleftrightarrow\quad
+(P+Q_0)(P-Q_0)\in\mathbb Z^2
+\quad\Longleftrightarrow\quad
+\boxed{K_1^2+K_2^2\text{ is an integer square}.}
+\tag{7.4.2}
+\]
+The first equivalence uses \(Z=(P+Q_0)/(P-Q_0)\): a ratio of two positive rationals is a square exactly when their product is a square, since their quotient differs from their product by a rational square.
+
+Thus, on the \(D=1\) stratum, the last rank-one configuration condition is equivalent to asking that the two explicitly constructed integers
+\[
+K_1=\sqrt{(m_1^2-n_1^2)(m_2^2-n_2^2)},\qquad
+K_2=2\sqrt{m_1m_2n_1n_2}
+\]
+be the legs of a Pythagorean triple.
+
+For the three distinct \(D=1\) parameter pairs in the earlier bounded table, these legs are:
+\[
+(495,448),\qquad (12103,9504),\qquad (37961,9120).
+\]
+Each pair is coprime, and none has square hypotenuse. This is only a diagnostic. Coprimality of \(K_1,K_2\) has not been proved in general, and the fact that a pair is primitive Pythagorean-compatible is not itself contradictory.
+
+**New descent target.** If \(\gcd(K_1,K_2)=1\), a hypothetical solution gives coprime \(u>v>0\), of opposite parity, with
+\[
+K_1=u^2-v^2,\qquad K_2=2uv.
+\]
+The next task is to compare the prime factorization of \(u^2-v^2\) and \(2uv\) with the four original factors \(m_i-n_i,m_i+n_i,m_i,n_i\), using the cross-squareclass relations (P'') and the exact valuation condition (V2). If the gcd is not one, first isolate its exact support from the cross-gcds of the two Euclid pairs. No descent has been proved yet.
