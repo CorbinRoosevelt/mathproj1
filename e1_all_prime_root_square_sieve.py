@@ -187,6 +187,24 @@ def main():
             else:
                 counts["Q_local_fail"] += 1
 
+            # M-187 global exceptional-prime Jacobi correction.
+            exceptional_product = 1
+            exceptional_rows = []
+            for p, s_q in sorted(factorint(Q).items()):
+                if p == 2 or p not in factors:
+                    continue
+                e_n = factors[p]
+                if R % p == 0 and s_q < e_n:
+                    chi = legendre(H * pow(W1, -1, p), p)
+                    counts["exceptional_prime_occurrences"] += 1
+                    if s_q % 2:
+                        exceptional_product *= chi
+                    exceptional_rows.append((p, s_q, e_n, chi))
+            if exceptional_rows:
+                counts["hits_with_exceptional_prime"] += 1
+            if exceptional_product == -1:
+                counts["exceptional_jacobi_fail"] += 1
+
             combined_ok = n_case_ok and q_case_ok
             if combined_ok:
                 counts["combined_local_pass"] += 1
@@ -222,6 +240,9 @@ def main():
         "combined_local_fail",
         "combined_local_pass",
         "combined_local_pass_and_global_E1",
+        "hits_with_exceptional_prime",
+        "exceptional_prime_occurrences",
+        "exceptional_jacobi_fail",
     ):
         print(f"{key}={counts[key]}")
     print("first_combined_local_survivors=(a,b,m,n,H,N,N_prime_rows,Q_prime_rows)")
