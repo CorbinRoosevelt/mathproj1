@@ -1,3 +1,7 @@
+## M-182: inert-prime fifth-Kummer affine parity crosswalk
+
+Under E1, for p≡7 mod8 dividing V₂²−U₂², the local valuation parity of δ_B is (e,e,0) iff κ=σ, and zero otherwise. M-91's affine four-quotient formula predicts exactly the same vector from the six sum-edge parities; M-180's primewise K± selector is therefore the affine image of the old quotient state, not an independent Kummer rank. This closes the parity-level crosswalk but leaves the M-181 unit-character bridge unresolved. Exact proof: E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md.
+
 ## M-181: inert-prime local square conditions on the E1 roots
 
 For every p≡7 mod8 dividing N=V₂²−U₂², one has p∤H R L. Therefore E1 requires both normalized Brahmagupta factors R/H,L/H to be quadratic residues modulo p; a weaker corollary is (a⁴+b⁴|p)=1. The local condition is expressible as a residue symbol in Q(√2) at the prime ideal selected by W₂−V₂√2. These inert primes are disjoint from M-128's Smith resonance divisor J and M-145's four root-labelled overlaps because those divisors are supported in H. Under E1, M-178 forces p∤T and p∤D; M-117 then gives an empty body-Gaussian activation mask. Exact proof: E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md. The exact bound-100/150 audit eliminates 250/264 and 424/452 Master-Hits with inert support, respectively; 14/28 pass locally.; no universal exclusion is claimed. Reproducible code: e1_inert_prime_local_square_sieve.py.
