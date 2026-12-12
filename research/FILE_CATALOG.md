@@ -1,3 +1,7 @@
+## M-181 inert-prime local square obstruction
+- [E1 root residues at p≡7 mod8 dividing V₂²−U₂²](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) — proves p∤H R L and derives the necessary two-root Legendre condition; gives the Q(√2) prime-ideal formulation and carefully bounded evidence.
+- [Exact bound-100 audit script](../e1_inert_prime_local_square_sieve.py) — enumerates primitive opposite-parity pairs, tests Master-Hits, factors N, and applies the inert-prime residue conditions without third-party packages.
+
 ## M-180 inert-prime / fifth-half weighted-sign routing
 - [Inert-prime selector and global weighted-factor parity](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md) — every odd p|U²−V² with p∤EG is routed to exactly one of VE±UG; all p≡7 mod8 are covered for a primitive cuboid, yielding Σ_{p≡7}v_p(K_sel(p))≡1_{C>A}. Primewise refinement of M-111, not an E1 obstruction.
 
