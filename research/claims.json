@@ -28,10 +28,10 @@
   "claims": [
     {
       "id": "M-179",
-      "statement": "For every hypothetical primitive positive perfect cuboid, the odd-prime squareclasses of B+E, B+G, B+D, E+D, G+D are respectively v,e,q_B,q_C,q_A. Consequently the six genus-five half-Kummer sum-edge parities are universally (v,e,q_B,epsilon_EG,q_C,q_A), with epsilon_EG=v_p(E+G) mod 2; no all-odd rank-two T-branch or p|N_odd hypothesis is needed. On the balanced e,x_G stratum, exactly the BG edge has valuation c, so Q_UV and Q_VW have Kummer vectors (c,0,c) and (c,c,0), while Q_UW and Q_Sigma are trivial.",
+      "statement": "For every hypothetical primitive positive perfect cuboid, the odd-prime squareclasses of B+E, B+G, B+D, E+D, G+D are respectively v,e,q_B,q_C,q_A. The six genus-five half-Kummer sum-edge parities are universally (v,e,q_B,epsilon_EG,q_C,q_A), with epsilon_EG=v_p(E+G) mod 2; no all-odd rank-two T-branch or p|N_odd hypothesis is needed. Across the three balanced atoms, v,x_E gives the BE Kummer edge and one secondary Euclid factor; e,x_G gives the BG Kummer edge but no secondary factor; u,x_F gives no odd half-Kummer edge but does give one secondary factor. In the u,x_F case, v_p(E+G) is either 0 or exactly 2c, so its parity is zero.",
       "status": "hand_proof_in_scope",
       "scope": "Universal odd-prime squareclass transfer for every hypothetical primitive positive perfect cuboid, obtained from five primitive Pythagorean triangles and Cipollini's explicit genus-five elliptic-half Kummer formulas. Balanced e,x_G specialization is conditional on that local profile. No E1 proof, construction, or unrestricted nonexistence result.",
-      "evidence": "For a primitive Pythagorean triple, hypotenuse plus its even leg is a square and hypotenuse plus its odd leg is twice a square. Apply this to (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D), whose common gcds are v,e,q_B,q_C,q_A respectively. The selected legs B,B,B,E,G have parities even, variable, even, odd, even after primitive normalization, giving the stated 2-factors. Substitute the five resulting odd-prime squareclasses and epsilon_EG into M-27's exact Kummer-half formulas. For balanced e,x_G, v_p(B)=v_p(C)=c, v_p(G)=c+alpha, while A,E,D are p-units; hence only B+G has positive valuation, exactly c.",
+      "evidence": "For a primitive Pythagorean triple, hypotenuse plus its even leg is a square and hypotenuse plus its odd leg is twice a square. Apply this to (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D), whose common gcds are v,e,q_B,q_C,q_A respectively. The selected legs B,B,B,E,G have parities even, variable, even, odd, even after primitive normalization, giving the stated 2-factors. Substitute the five resulting odd-prime squareclasses and epsilon_EG into M-27's exact Kummer-half formulas. For balanced e,x_G, v_p(B)=v_p(C)=c, v_p(G)=c+alpha, while A,E,D are p-units; hence only B+G has positive valuation, exactly c. For balanced u,x_F, v_p(A)=v_p(C)=c and v_p(F)=c+alpha with alpha>0; F^2=A^2+C^2 implies v_p(A^2-C^2)=2c because after dividing by p^(2c), the sum of the unit squares vanishes mod p while their difference is a unit mod odd p. Since (E+G)(E-G)=A^2-C^2 and E,G are p-units, E+G is either a unit or has valuation 2c. Thus epsilon_EG=0 and the entire six-edge Kummer parity vector vanishes in this balanced stratum.",
       "depends_on": [
         "M-78",
         "M-166",
@@ -44,9 +44,9 @@
         "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md"
       ],
       "gaps": [
-        "The exceptional squareclass [E+G] is not determined by the six physical gcd atoms.",
+        "The exceptional squareclass [E+G] is not determined by the six physical gcd atoms in general, although its parity vanishes on the balanced u,x_F stratum.",
         "The universal Kummer classes are necessary arithmetic data, not an obstruction; nontrivial Kummer classes of rational halves are permitted.",
-        "No relation yet couples epsilon_EG to the global M-178 signed selectors or forces a forbidden Selmer/height state.",
+        "No relation yet couples the general exceptional E+G squareclass to the global M-178 signed selectors or forces a forbidden Selmer/height state.",
         "No E1 proof or perfect-cuboid nonexistence result."
       ]
     },
