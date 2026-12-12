@@ -1,4 +1,7 @@
 ## X(8) product quotient / B-star cover comparison
+- [Modular product quotient and branch-involution/Jacobian comparison](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — Horie–Yamauchi's fixed genus-five X(8) product quotient is the canonical Picard/Jacobian route. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic; the (3,4,5) master fiber also has a non-CM elliptic quotient, ruling out a full Jacobian isogeny to the CM-factorized J(X(8)). No arithmetic obstruction follows.
+
+
 - [Modular product quotient and branch-involution comparison](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — Horie–Yamauchi's fixed genus-five X(8) product quotient is the canonical Picard/Jacobian route. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic: their inertia-pair branch data admit different base-involution behavior. This does not rule out abstract curve isomorphism or another deck subgroup; no arithmetic obstruction follows.
 
 ## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
