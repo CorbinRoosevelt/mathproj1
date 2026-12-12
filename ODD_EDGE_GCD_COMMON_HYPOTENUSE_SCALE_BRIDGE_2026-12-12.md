@@ -119,6 +119,19 @@ p\mid a\quad\Longleftrightarrow\quad p\mid D,
 \]
 which follows immediately from \(D^2\equiv a^2\pmod p\). The equality \(H_a=d_k\) strengthens this support equivalence to an exact gcd identity, including all prime-power exponents.
 
+There is a complementary routing statement for all three odd-edge gcds:
+\[
+\boxed{
+d_b\mid V,\quad d_c\mid W,\quad d_k\mid D,
+\qquad
+\gcd(d_b,WD)=\gcd(d_c,VD)=\gcd(d_k,VW)=1.
+}
+\tag{M188.7}
+\]
+The divisibilities follow by squaring: for example, \(d_b^2\mid a^2+4g^2b^2=V^2\), hence \(d_b\mid V\). For the coprimalities, if an odd prime divided \(d_b\) and \(W\), then it would divide \(a,W\), while \(W^2=a^2+4g^2c^2\) and \(p\nmid gc\) make this impossible modulo \(p\); the case with \(D\) is (M188.2). The other two cases follow cyclically, using pairwise coprimality of \(b,c,k\).
+
+Thus a prime shared by \(a\) and \(b\) occurs in the face diagonal \(V\) but in neither \(W\) nor \(D\); a prime shared by \(a,c\) occurs only in \(W\); and a prime shared by \(a,k\) occurs only in \(D\). This is an exact allocation of the odd-edge gcd supports among the three diagonal lengths.
+
 ## 3. How the two Euclidean parametrizations meet
 
 The odd-edge triples
