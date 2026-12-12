@@ -2,15 +2,15 @@
 
 The new `e1_all_prime_root_square_sieve.py` uses the correct Master-Hit norm (M=(V_1U_2)^2+(U_1V_2)^2), then tests the full p-adic square criterion for both (R/H,L/H) at every odd prime dividing (N=V_2^2-U_2^2). It distinguishes the common-prime case (p\mid a^4+b^4), where exactly one root is divisible and the other is congruent to (2W_1W_2/H).
 
-| Exact run | Bound 100 | Bound 150 |
+| Exact run | Bound 100 | Bound 150 | Bound 200 |
 |---|---:|---:|
-| Primitive Euclid pairs | 2,040 | 4,582 |
-| Master-Hits | 270 | 462 |
-| Odd prime occurrences tested | 905 | 1,625 |
-| Common-prime occurrences | 38 | 60 |
-| Disjoint occurrences | 867 | 1,565 |
-| Master-Hits failing at least one local test | 266 | 454 |
-| Master-Hits passing all local tests | 4 | 8 |
+| Primitive Euclid pairs | 2,040 | 4,582 | 8,156 |
+| Master-Hits | 270 | 462 | 698 |
+| Odd prime occurrences tested | 905 | 1,625 | 2,527 |
+| Common-prime occurrences | 38 | 60 | 91 |
+| Disjoint occurrences | 867 | 1,565 | 2,436 |
+| Master-Hits failing at least one local test | 266 | 454 | 683 |
+| Master-Hits passing all local tests | 4 | 8 | 15 |
 
 These are exact finite computations, not a proof. Reproduce with `python3 e1_all_prime_root_square_sieve.py 150`.
 
