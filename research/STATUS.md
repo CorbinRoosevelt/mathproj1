@@ -1,3 +1,7 @@
+## M-176 — balanced-prime cross-energy detects an E1-root-blind prime
+
+Added [BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md](../BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md). Combining M-164 with M-171, the 81-entry correction exponent is beta_p=12 min(c,alpha)+3 min(2c,alpha), odd iff alpha is odd and alpha<=2c. The same prime is absent from both E1 Brahmagupta roots and has even six-leg valuation, while exactly one secondary Euclid factor receives valuation c. This is a conditional prime-local visibility crosswalk, not a global existence/exclusion theorem or E1 proof.
+
 ## X(8) diagonal quotient cohomology and B-star novelty audit
 
 The updated note [X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) now also computes the residual (G_0)-eigenspace dimensions: (4,4,4,16) on the middle Künneth invariant piece and (2,2,2,8) on its algebraic ((1,1))-part. The 14-dimensional transcendental complement has the same character dimensions. This is a refined representation ledger only; no identification with E1 signed Gaussian channels or valuation parity has been proved. B-star fibers are known rank-three-quadric genus-five fibrations of Stoll–Testa; the candidate novelty is the explicit equivariant packaging, not the fibration itself.
