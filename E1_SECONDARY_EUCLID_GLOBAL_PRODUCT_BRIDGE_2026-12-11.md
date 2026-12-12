@@ -1,211 +1,232 @@
 # M-178 — global product bridge between the E1 roots and the secondary Euclid pair
 
 **Date:** 2026-12-11  
-**Type:** exact cross-theorem product identity and balanced-prime divisor allocation.  
-**Status:** hand proof from M-148, M-156, M-164, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
+**Type:** exact cross-theorem product identity and primewise allocation table.  
+**Status:** hand proof from M-40, M-117, M-141, M-147, M-148, M-154, M-156, M-164, M-171, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
 
 ## 1. Question
 
-The E1 Brahmagupta roots \(r_+,r_-\) and the secondary Euclid factors \(r'-s'\), \(r'+s'\) are different arithmetic channels:
+The E1 Brahmagupta roots \(r_+,r_-\) and the secondary Euclid factors \(r'-s'\), \(r'+s'\) are different arithmetic channels. M-148 gives the E1-root product, while M-39/M-40 identify the secondary Pythagorean triple with the primitive body triangle \((G,A,D)\). The balanced ordinary-edge results add a third channel: some balanced primes are absent from both E1 roots but occur in a secondary factor and in the area normalizer.
 
-- M-148 allocates the physical one-coordinate content to the E1 roots and gives
-  \[
-  r_+r_-=gq_AT,
-  \qquad T=\frac{D}{q_Aq_Bq_C}.
-  \]
-- M-156 parametrizes the primitive secondary Pythagorean triple by coprime opposite-parity \(r'>s'>0\), with
-  \[
-  (r'-s')(r'+s')=\frac{U_1U_2}{gq_A}.
-  \]
-- M-164/M-177 show that a balanced ordinary-edge prime is absent from both E1 roots, but appears in exactly one secondary factor and three times as strongly in the area normalizer \(W\).
+The task is to combine these channels without treating all three balanced ordinary atoms as if they divided the same secondary product.
 
-The question is whether these channels admit an exact global product identity, rather than only separate prime-local descriptions.
+## 2. Theorem (M-178): exact global product identity
 
-## 2. Theorem (M-178)
-
-Assume the hypothetical primitive perfect-cuboid setting with the E1 square condition, and retain the M-148/M-156 notation. Put
+Assume the hypothetical primitive perfect-cuboid setting with the E1 square condition. Put
 \[
-h=gq_A.
+h=gq_A,\qquad T=\frac{D}{q_Aq_Bq_C}.
 \]
-Then
+M-148 gives
+\[
+r_+r_-=gq_AT,
+\tag{1}
+\]
+and M-39/M-40 give
+\[
+(r'-s')(r'+s')=\frac{U_1U_2}{gq_A}=\frac{A}{q_A}.
+\tag{2}
+\]
+Consequently
 \[
 \boxed{
 r_+r_-(r'-s')(r'+s')=TU_1U_2.
 }
-\tag{1}
+\tag{3}
 \]
-Equivalently, the master gcd \(gq_A\) cancels exactly between the E1-root product and the secondary Euclid product:
-\[
-(r_+r_-)\bigl(r'^2-s'^2\bigr)=T\,U_1U_2.
-\]
+This is an exact identity of positive integers: the master gcd \(gq_A\) cancels between the E1-root product and the secondary Euclid product.
 
-Now let \(\mathcal P_{\rm bal}\) be the balanced-prime set of M-171/M-176. For each \(p\in\mathcal P_{\rm bal}\), put
+## 3. Balanced-prime selectors: only the two A-incident atoms enter the secondary pair
+
+Let
 \[
-c_p=v_p(v)\quad\text{or cyclically }v_p(u),v_p(e),
+\mathcal P_{\rm bal}
+=
+\{p:\ p\mid v,\ p\mid x_E\}
+\cup
+\{p:\ p\mid u,\ p\mid x_F\}
+\cup
+\{p:\ p\mid e,\ p\mid x_G\}
 \]
-and let \(\eta_p\in\{+1,-1\}\) be the M-154/M-156 sign. Define
+be the full balanced set from M-171. Split it into
+\[
+\mathcal P_{\rm sec}
+=
+\{p:\ p\mid v,\ p\mid x_E\}
+\cup
+\{p:\ p\mid u,\ p\mid x_F\},
+\qquad
+\mathcal P_{\rm blind}
+=
+\{p:\ p\mid e,\ p\mid x_G\}.
+\]
+For each balanced prime let \(c_p\) be its valuation in the corresponding ordinary atom. For \(p\in\mathcal P_{\rm sec}\), M-156 (and its symmetric \(u,x_F\) case in §2A of that note) gives a sign \(\eta_p\in\{+1,-1\}\) and exact valuation \(c_p\) in one of the two secondary factors. Define
 \[
 \mathfrak b_+
-=\prod_{\substack{p\in\mathcal P_{\rm bal}\\\eta_p=+1}}p^{c_p},
+=
+\prod_{\substack{p\in\mathcal P_{\rm sec}\\\eta_p=+1}}p^{c_p},
 \qquad
 \mathfrak b_-
-=\prod_{\substack{p\in\mathcal P_{\rm bal}\\\eta_p=-1}}p^{c_p},
+=
+\prod_{\substack{p\in\mathcal P_{\rm sec}\\\eta_p=-1}}p^{c_p},
 \qquad
-\mathfrak b=\mathfrak b_+\mathfrak b_-.
-\tag{2}
+\mathfrak b_{\rm sec}=\mathfrak b_+\mathfrak b_-.
+\tag{4}
 \]
+Also define the full balanced area-content factor
+\[
+\mathfrak b_{\rm area}
+=
+\prod_{p\in\mathcal P_{\rm bal}}p^{c_p}.
+\tag{5}
+\]
+
 Then
 \[
 \boxed{
 \mathfrak b_+\mid r'-s',\qquad
 \mathfrak b_-\mid r'+s',\qquad
-\mathfrak b\mid \frac{U_1U_2}{gq_A}.
+\mathfrak b_{\rm sec}\mid\frac{A}{q_A}
+=\frac{U_1U_2}{gq_A}.
 }
-\tag{3}
+\tag{6}
 \]
 The two selectors are coprime:
 \[
 \gcd(\mathfrak b_+,\mathfrak b_-)=1.
-\tag{4}
-\]
-Moreover,
-\[
-\boxed{
-\gcd(\mathfrak b,r_+r_-)=1,\qquad
-\gcd(\mathfrak b,T)=1.
-}
-\tag{5}
-\]
-
-Finally, let \(W\) be the M-142 area normalizer
-\[
-W=\frac{A^3B^3C^3D}{32P^3},\qquad P=uveq_Aq_Bq_C.
-\]
-M-177 gives \(v_p(W)=3c_p\) for every balanced prime. Consequently
-\[
-\boxed{\mathfrak b^3\mid W.}
-\tag{6}
-\]
-
-Thus the balanced-prime contribution is routed as follows: its full \(p^{c_p}\) lies in one signed secondary Euclid factor; it is absent from the E1 root product; and its cube \(p^{3c_p}\) lies in the area normalizer.
-
-## 3. Proof
-
-M-148 gives
-\[
-r_+r_-=gq_AT.
 \tag{7}
 \]
-M-156 gives the primitive secondary Euclid parametrization
+Every balanced prime is absent from both E1 roots and from \(T\), so
 \[
-s-t=h(r'-s')^2,\qquad
-s+t=h(r'+s')^2,\qquad h=gq_A,
-\]
-and
-\[
-(r'-s')(r'+s')=\frac{U_1U_2}{h}.
+\boxed{
+\gcd(\mathfrak b_{\rm area},r_+r_-)=
+\gcd(\mathfrak b_{\rm area},T)=1.
+}
 \tag{8}
 \]
-Multiplying (7) and (8) cancels \(gq_A=h\), proving (1).
-
-Fix \(p\in\mathcal P_{\rm bal}\). In the M-164 master-tuple dictionary,
+Finally, the exact M-142 normalizer formula and the equal-endpoint balanced support give
 \[
-c_p=v_p(U_2)>0,
+\boxed{\mathfrak b_{\rm area}^{\,3}\mid W.}
+\tag{9}
 \]
-and M-156 proves \(p\nmid h\) and that exactly one of \(r'-s'\), \(r'+s'\) has valuation \(c_p\). The M-156 sign convention assigns it to \(r'-s'\) when \(\eta_p=+1\), and to \(r'+s'\) when \(\eta_p=-1\). Taking the product over the finite balanced-prime set proves (3). Since \(r',s'\) are coprime and of opposite parity,
+In particular, \(\mathfrak b_{\rm sec}^{\,3}\mid W\). The primes in \(\mathcal P_{\rm blind}\) also occur to exponent \(3c_p\) in \(W\), but they do **not** divide \(r'-s'\) or \(r'+s'\), since they do not divide \(A\).
+
+## 4. Proof
+
+Equation (3) follows by multiplying (1) and (2).
+
+Fix \(p\in\mathcal P_{\rm sec}\). The M-164/M-156 master-tuple dictionary identifies \(p\mid v,x_E\) with the stratum \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\). The symmetric pair-swap gives \(p\mid u,x_F\) with \(p\mid U_1W_2\), \(p\nmid U_2V_1V_2\). In either case \(p\nmid gq_A\), \(v_p(A)=c_p\), and M-156 gives
+\[
+v_p(r'-s')+v_p(r'+s')=c_p,
+\]
+with the full exponent \(c_p\) in the factor selected by \(\eta_p\). Since \(r',s'\) are coprime and of opposite parity,
 \[
 \gcd(r'-s',r'+s')\mid2.
 \]
-All balanced primes are odd, so the two selectors are coprime, proving (4).
+All these primes are odd, so the two selector products are coprime. Taking products proves (6)–(7).
 
-M-164/M-148 show that a balanced prime divides neither E1 root, proving the first identity in (5). It also does not divide \(D\), and \(Q\mid D\), so it does not divide \(T=D/Q\); this proves the second identity.
+Now fix \(p\in\mathcal P_{\rm blind}\). It divides \(e,x_G\), hence \(B,C\), but not \(A,D\) or any diagonal atom. Thus \(p\nmid A/q_A\), and (2) shows \(p\nmid(r'-s')(r'+s')\). It is nevertheless absent from \(r_+r_-\) and \(T\), because \(p\nmid D\) and the balanced ordinary atoms are disjoint from the q-atoms and the master gcd. This proves (8) and the stated distinction between \(\mathcal P_{\rm sec}\) and \(\mathcal P_{\rm blind}\).
 
-For each balanced prime, M-177 proves \(v_p(W)=3c_p\). Multiplying these exact prime-power divisibilities gives \(\mathfrak b^3\mid W\), proving (6). \(\square\)
-
-## 4. The normalized residual identity
-
-Define the positive integers
+For every \(p\in\mathcal P_{\rm bal}\), the M-142 formula
 \[
-W_{\rm res}=\frac{W}{\mathfrak b^3},\qquad
-U_{\rm res}=\frac{U_1U_2}{gq_A\mathfrak b}.
+W=\frac{A^3B^3C^3D}{32( uveq_Aq_Bq_C)^3}
 \]
-Their integrality follows from (3) and (6). Equation (1) becomes
+gives \(v_p(W)=3c_p\): exactly two physical edges and their ordinary gcd atom have valuation \(c_p\), while \(D\) and all q-atoms are p-units. Multiplying over the balanced set proves (9).
+
+## 5. Primewise table: the three diagonal atoms versus the balanced ordinary atoms
+
+For \(p\mid q_X\), \(X\in\{A,B,C\}\), put
 \[
-\boxed{
-r_+r_-\,\mathfrak b\,U_{\rm res}=T\,U_1U_2.
-}
-\tag{9}
+x=v_p(q_X),\quad d=v_p(D),\quad t=v_p(T)=d-x,\quad a=v_p(X).
 \]
-The balanced part has therefore been removed from both the secondary product and the area normalizer, but not from the master-side integer \(U_1U_2\): it remains exactly once there, while appearing cubically in \(W\).
-
-This is the precise global comparison currently justified by the theorem chain. It does **not** identify \(W_{\rm res}\) with a square, a factor of \(r_+r_-\), or a function of \(U_{\rm res}\). In particular, the exponent-three occurrence in \(W\) and exponent-one occurrence in the secondary Euclid product are not by themselves contradictory.
-
-## 5. Primewise table: the three diagonal atoms versus the balanced ordinary atom
-
-The global identity (1) can be resolved on each physical diagonal atom. For \(p\mid q_X\), put
+For \(X=A\), also put \(\gamma=v_p(g)\). The M-142 normalizer valuation is
 \[
-x=v_p(q_X),\qquad d=v_p(D),\qquad t=v_p(T)=d-x,\qquad a=v_p(X).
-\]
-For \(X=A\), also put \(\gamma=v_p(g)\). The valuation of the M-142 area normalizer follows directly from
-\[
-W=\frac{A^3B^3C^3D}{32( uveq_Aq_Bq_C)^3}:
-\qquad
 v_p(W)=3a+d-3x.
 \tag{10}
 \]
-For \(X=B,C\), M-141 gives \(p\nmid gq_A\). For \(X=A\), M-147 gives \(q_A\mid g\), so \(\gamma\ge x\).
 
-| Prime stratum | E1-root product valuation \(\lambda_p=v_p(r_+r_-)\) | E1 root receiving \(p\) | Secondary product valuation \(\sigma_p=v_p((r'-s')(r'+s'))\) | \(v_p(W)\) |
+| Prime stratum | \(\lambda_p=v_p(r_+r_-)\) | E1 root allocation | \(\sigma_p=v_p((r'-s')(r'+s'))\) | \(v_p(W)\) |
 |---|---:|---|---:|---:|
-| \(p\mid q_A\) | \(\gamma+x+t\) | \(r_-\) if \(p\mid d_{++}\); \(r_+\) if \(p\mid d_{+-}d_{-+}\) | \(v_p(U_1U_2)-\gamma-x\) | \(3v_p(A)+d-3x\) |
-| \(p\mid q_B\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); if \(t=0\), neither root. M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(B)+d-3x\) |
-| \(p\mid q_C\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); if \(t=0\), neither root. M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(C)+d-3x\) |
-| balanced ordinary atom, valuation \(c_p\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
+| \(p\mid q_A\) | \(\gamma+x+t\) | \(r_-\) if \(p\mid d_{++}\); \(r_+\) if \(p\mid d_{+-}d_{-+}\) | \(a-x=\max(a-d,0)\) | \(3a+d-3x\) |
+| \(p\mid q_B\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(B)+d-3x\) |
+| \(p\mid q_C\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); if \(t=0\), neither root | \(0\), since \(p\nmid A/q_A\) | \(3v_p(C)+d-3x\) |
+| balanced \(v,x_E\) or \(u,x_F\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
+| balanced \(e,x_G\) | \(0\) | Neither E1 root | \(0\), since \(p\nmid A\) | \(3c_p\) |
 
-For the first three rows, the entries follow from M-148, M-141, M-147, and the global product identity (1). In every row,
+For the q-atoms, the first two columns follow from M-148, M-141, and M-147. Equation (2) identifies the secondary product with \(A/q_A\), giving \(\sigma_p=a-x\) on q_A and zero on q_B/q_C. For balanced primes, M-156 and its symmetric case determine the secondary sign exactly on the two A-incident atoms; the e-atom is invisible to this secondary pair. The area-normalizer column follows from (10).
+
+At every listed prime,
 \[
 \boxed{\lambda_p+\sigma_p=t+v_p(U_1U_2).}
 \tag{11}
 \]
-For the balanced row, M-164/M-156 give \(p\nmid gq_AT\), \(v_p(U_1U_2)=c_p\), and the exact sign-selected secondary valuation \(c_p\); M-177 gives \(v_p(W)=3c_p\).
+This is the primewise form of the global product identity (3).
 
-This table is the requested separation of the three diagonal physical atoms from the balanced ordinary-edge state. It also isolates the remaining issue: for \(q_A,q_B,q_C\), the repository determines the E1 root side and the *total* secondary Euclid valuation, but does not yet relate the E1 root selector to the secondary sign selecting \(r'-s'\) versus \(r'+s'\). For balanced ordinary primes the secondary sign is known, but both E1 roots are blind. No contradiction follows from the table alone.
+## 6. The q_A two-sign refinement from M-87
 
-## 6. Relation to the master quartic and E1 roots
+For \(p\mid q_A\), let \(\rho_1(p)\) be the M-38/M-41 signed Gaussian character. M-147 gives the E1-root side:
+\[
+\rho_1=+1\quad(d_{++})\Longrightarrow r_-,
+\qquad
+\rho_1=-1\quad(d_{+-}\text{ or }d_{-+})\Longrightarrow r_+.
+\]
+Thus the q_A prime has an E1-root selector \(\rho_1\).
+
+In the M-87 all-odd rank-two Kummer-\(T\) branch, there is a second local sign
+\[
+\tau_p=\overline{\frac{ED}{EG+AC}}
+      =\overline{\frac{FD}{FG+AB}},
+\]
+with quotients normalized after cancelling their common p-adic valuation. If \(a=v_p(A)>d=v_p(D)\), then \(p\mid A/q_A\), while \(G/q_A,D/q_A\) are p-units. M-40 writes
+\[
+\frac{A}{q_A}=R^2-S^2,\qquad
+\frac{G}{q_A}=2RS,\qquad
+\frac{D}{q_A}=R^2+S^2.
+\]
+Since \(p\nmid B,C,E,F\), \(v_p(EG)=d<a=v_p(AC)\), so the first M-87 quotient reduces to
+\[
+\tau_p=\overline{D/G}
+=\overline{\frac{R^2+S^2}{2RS}}.
+\]
+Now \(p\mid R^2-S^2\), so \(R\equiv S\) or \(R\equiv-S\pmod p\). Therefore
+\[
+\boxed{
+\tau_p=+1\iff p\mid R-S,\qquad
+\tau_p=-1\iff p\mid R+S.
+}
+\tag{12}
+\]
+The exponent in the selected factor is \(a-d\). If \(d>a\), then \(p\nmid A/q_A\), so neither secondary factor contains \(p\); in M-117 language the \(A\)-body Gaussian orientation is active precisely in this D-leading case.
+
+The two signs have different meanings:
+- \(\rho_1\) selects which E1 square root contains \(p\);
+- \(\tau_p\) selects which secondary Euclid factor contains \(p\), when \(A\) is valuation-leading.
+
+M-87 gives \(\tau_p\) from the two Gaussian orientations and a common twist, but does not force \(\tau_p\) from \(\rho_1\). Hence this refines the local allocation without yet coupling the E1-root side to the secondary-factor side.
+
+## 7. Relation to the master quartic and remaining gap
 
 The secondary triple also satisfies
 \[
-s^2-t^2=(U_1U_2)^2.
+S_0^2-T_0^2=(U_1U_2)^2,
 \]
-Using (8), this is the same identity as
-\[
-(s-t)(s+t)=h^2(r'-s')^2(r'+s')^2.
-\]
-The E1 roots enter through their product \(r_+r_-=hT\), so the exact cancellation in (1) is the only global relation between the two root systems presently forced by M-148 and M-156.
+where \((S_0,T_0,U_1U_2)\) is the primitive normalization of M-39's difference-of-squares triple. Its Euclid factors are precisely the q_A body-triangle factors in M-40. Equation (3) is therefore the exact product-level coupling of this secondary representation with the E1 roots.
 
-At a balanced prime, the valuation table is now completely synchronized:
-\[
-\begin{array}{c|c}
-\text{quantity}&v_p(\text{quantity})\\ \hline
-r_+r_-&0\\
-r'-s'\text{ or }r'+s'\text{ (selected)}&c_p\\
-(r'-s')(r'+s')&c_p\\
-T&0\\
-U_1U_2&c_p\\
-W&3c_p
-\end{array}
-\]
-This table confirms that the balanced prime is not an E1-root obstruction by itself. It is a prime dividing the master-side quartic difference and the secondary Euclid pair, while the area normalizer records its triple valuation.
+The current global information fixes:
+- the E1 root receiving each q_A prime through \(d_{++},d_{+-},d_{-+}\);
+- the q_B/q_C root overlap through \(d_{X,+},d_{X,-}\) and M-54;
+- the secondary sign on the balanced \(v,x_E\) and \(u,x_F\) atoms through M-156;
+- the secondary sign on q_A in the M-87 branch through \(\tau_p\);
+- the fact that balanced \(e,x_G\) primes are absent from both the E1 roots and the q_A secondary pair, despite \(v_p(W)=3c_p\).
 
-## 7. What remains open
+What is not known is a global relation forcing the two q_A signs \(\rho_1,\tau_p\) to be compatible in a restrictive way across primes, or relating the q_B/q_C E1 root selectors to the secondary Euclid pair. The common twist \(\tau_p\) remains an independent local bit in M-87.
 
-The next useful target is not another local sign lemma. It is to find an independent global relation involving \(W\) and the normalized secondary product \(U_{\rm res}\), or to show that the simultaneous E1 square equations force a restriction on the signed selector pair \((\mathfrak b_+,\mathfrak b_-)\) beyond (3)–(6).
+No theorem currently proves that the balanced correction is nontrivial or nonsquare globally, that \(W/\mathfrak b_{\rm area}^3\) has a prescribed squareclass, or that the simultaneous E1 conditions are impossible. M-178 is an exact global product bridge and allocation table, not a contradiction.
 
-At present, no theorem proves any of the following:
-- that \(\mathfrak b>1\) for a genuine perfect cuboid;
-- that \(\mathfrak b\) must be a square;
-- that \(W_{\rm res}\) or \(U_{\rm res}\) has a prescribed squareclass;
-- that the sign-selected secondary factors are incompatible with the E1 roots;
-- that E1 or perfect-cuboid nonexistence follows.
+## 8. Dependencies
 
-This is an exact global compatibility identity and a sharpened prime-allocation theorem, not a contradiction.
+- M-40: the secondary Euclid pair is the primitive \((G,A,D)\) triangle.
+- M-117: body Gaussian activation on q_A diagonal support.
+- M-141/M-147/M-148: q_B/q_C and q_A E1-root allocation and root-product identity.
+- M-154/M-156: balanced local signs and secondary factor allocation.
+- M-164/M-171/M-172/M-177: balanced-prime support, area correction, and normalizer valuation.
+- M-87: q_A common twist and its exact residue formula.
