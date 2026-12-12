@@ -164,6 +164,7 @@ The inspected literature gives adjacent but different constraints:
 
 ## 7. Dependencies
 
+- M-156: sign-selected secondary Euclid factor and its exact valuation c.
 - M-164: balanced-prime physical support, six-leg valuation, E1-root blindness, and secondary Euclid allocation.
 - M-171: corrected 81-entry area–hypotenuse gcd-energy formula.
 - M-172: exact eighteen-triangle product identity.
