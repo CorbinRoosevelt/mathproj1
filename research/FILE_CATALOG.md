@@ -152,7 +152,7 @@
 - [M-154 theorem](../BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md) — simultaneous Master/space-diagonal square conditions are locally automatic at the balanced prime, with an exact signed-root congruence; closes the local question raised by M-153 but not its global exclusion.
 
 ## Balanced ordinary-edge Z-support audit (M-153)
-- [M-153 audit](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md) — identifies the M-143 §3.4 support gap, records an exact Euler-brick overlap example, and isolates the still-open perfect-space-diagonal local question.
+- [M-153 audit](../M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md) — identifies the original M-143/M-144 balanced-overlap proof gap, records an exact Euler-brick example, and explains why the local square conditions do not exclude it; M-171 subsequently repairs the cross-energy formulas by an explicit correction.
 
 ## Triple-incidence L-root squareclass support (M-152)
 - [M-152 theorem](../TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md) — the odd-prime support of M-150's 81-term incidence energy is confined to `h1,z=gcd(q_A,d_{++})=gcd(h1,r_-)`, and is coprime to the R-root.
@@ -179,7 +179,7 @@
 - [M-145 E1-root-resolved incidence theorem](../E1_ROOT_RESOLVED_NINE_TRIANGLE_INCIDENCE_THEOREM_2026-12-11.md) — four pairwise-coprime gcds of q_B/q_C with the two E1 roots factor the common overlap measured by two independent area rows; body-hypotenuse columns recover each atom overlap squared, and Smith resonance primes are root-assigned.
 
 ## Nine-triangle row/column cross-gcd factorization (M-144)
-- [NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorization of each of the nine area rows and nine hypotenuse columns in the 9×9 cross-gcd array; row and column products independently recover M-143.
+- [NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md](../NINE_TRIANGLE_CROSS_GCD_ROW_COLUMN_FACTORIZATION_THEOREM_2026-12-11.md) — exact factorization of each area row and hypotenuse column with the M-171 balanced-prime correction vectors; multiplying corrected rows/columns recovers the universal M-171 aggregate.
 - [nine_triangle_cross_gcd_row_column_audit.py](../nine_triangle_cross_gcd_row_column_audit.py) — bounded exact regression for all 18 local row/column valuation formulas.
 
 ## Nine-triangle area–hypotenuse cross-gcd energy (M-143)
