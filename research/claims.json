@@ -10,7 +10,20 @@
     "open",
     "withdrawn",
     "superseded",
-    "not_independently_verified"
+    "not_independently_verified",
+    "external_partial_theorem_reported",
+    "external_fixed_slice_claim_unreviewed",
+    "external_bounded_search_reported",
+    "external_bounded_claim_requires_reproduction",
+    "external_preprint_criterion_unverified",
+    "external_formalization_source_inspected_not_built",
+    "AI_assisted_preprint_unverified",
+    "external_peer_reviewed_theorem_reported",
+    "exact_finite_computation",
+    "proof_gap_identified",
+    "external_formalization_ci_build_verified",
+    "proved_information_content_audit",
+    "proved_exact_integer_identity"
   ],
   "claims": [
     {
