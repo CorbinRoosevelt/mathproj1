@@ -1,4 +1,4 @@
-## M-180 — singleton-B signed routing into the fifth-half weighted Kummer pair
+## M-180 — exceptional sum/difference routing into the fifth-half weighted Kummer pair
 
 Added [SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md). At an odd unit-support prime p∤ACEG with p|A²−C², the unique divisible weighted factor VE±UG is selected by the two signs A≡±C and E≡±G: K+ iff the signs match, K− otherwise. Its valuation is 2v_p(B)+v_p(A²−C²)=2v_p(B)+v_p(E+G)+v_p(E−G). Singleton-B primes from M-179 are a special case; the result also covers unit-support primes outside that physical atom stratum. Thus M-179's exceptional E+G parity is one branch of M-90's full signed weighted pair; the complementary E−G branch can carry odd valuation while eta_B=0. This refines the local global-descent target but adds no Kummer rank (M-91) and proves no E1 obstruction.
 
