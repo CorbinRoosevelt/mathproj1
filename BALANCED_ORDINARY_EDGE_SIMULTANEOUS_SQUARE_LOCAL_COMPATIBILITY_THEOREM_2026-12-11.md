@@ -119,7 +119,7 @@ Therefore:
    t^2+(U_1U_2)^2=s^2
    \]
    to the other signed Gaussian channels or to the global blocker prime.
-3. M-143/M-144 remain proof-audit pending on their Z-support case. M-154 does not repair their global identities; it identifies why the naive local repair fails.
+3. M-153's audit identified the missing balanced-overlap case in the original M-143/M-144 formulas. M-171 now repairs the universal aggregate identity with an explicit balanced correction, and M-144/M-145 incorporate the corresponding row/column corrections. M-154 itself remains a local compatibility theorem, not the global repair.
 
 The Euler brick \((85,720,132)\) from M-153 has \(p=5\), \(u=w=1\), and realizes the valuation pattern. It is not a perfect cuboid, so it is an illustration of the local profile, not a counterexample to any perfect-cuboid statement.
 
