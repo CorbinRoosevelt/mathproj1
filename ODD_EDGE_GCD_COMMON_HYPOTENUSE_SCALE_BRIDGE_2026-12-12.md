@@ -145,6 +145,26 @@ a/H_a&=m^2-n^2,& gk/H_a&=mn.
 \]
 The third line is simultaneously the third common-hypotenuse Euclidean parametrization. This identifies exactly where the two gcd architectures overlap.
 
+Writing
+\[
+\ell=\frac{a}{d_bd_cH_a}\in\mathbb Z_{>0},
+\]
+the three odd-leg difference equations become
+\[
+\boxed{
+r^2-s^2=d_cH_a\ell,\qquad
+p^2-q^2=d_bH_a\ell,\qquad
+m^2-n^2=d_bd_c\ell.
+}
+\tag{M188.5}
+\]
+The products and the primitive Pythagorean identity for \((b,c,k)\) give the simultaneous cross-equation
+\[
+\boxed{(d_brs)^2+(d_cpq)^2=(H_amn)^2.}
+\tag{M188.6}
+\]
+Indeed, \(d_brs=gb\), \(d_cpq=gc\), and \(H_amn=gk\). These equations are the concrete coupled system to test next; by themselves they are still equivalent to the three shared-odd-leg triples and \(b^2+c^2=k^2\).
+
 ## 4. Audit of the equal-sum factor-pair route
 
 Set
