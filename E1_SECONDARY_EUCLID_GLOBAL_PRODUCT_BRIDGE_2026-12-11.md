@@ -114,7 +114,7 @@ In particular, \(\mathfrak b_{\rm sec}^{\,3}\mid W\). The primes in \(\mathcal P
 
 Equation (3) follows by multiplying (1) and (2).
 
-Fix \(p\in\mathcal P_{\rm sec}\). The M-164/M-156 master-tuple dictionary identifies \(p\mid v,x_E\) with the stratum \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\). The symmetric pair-swap gives \(p\mid u,x_F\) with \(p\mid U_1W_2\), \(p\nmid U_2V_1V_2\). In either case \(p\nmid gq_A\), \(v_p(A)=c_p\), and M-156 gives
+Fix \(p\in\mathcal P_{\rm sec}\). The M-164/M-156 master-tuple dictionary identifies \(p\mid v,x_E\) with the stratum \(p\mid U_2W_1\), \(p\nmid U_1V_1V_2\). Swapping the two primitive Euclid pairs gives the symmetric \(u,x_F\) stratum \(p\mid U_1W_2\), \(p\nmid U_2V_1V_2\). In either case \(p\nmid gq_A\), \(v_p(A)=c_p\), and M-156 gives
 \[
 v_p(r'-s')+v_p(r'+s')=c_p,
 \]
