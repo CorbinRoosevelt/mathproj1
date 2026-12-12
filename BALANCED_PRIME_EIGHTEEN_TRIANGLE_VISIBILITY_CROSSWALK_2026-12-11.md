@@ -1,0 +1,127 @@
+# M-177 — balanced-prime visibility in the eighteen-triangle aggregate
+
+**Date:** 2026-12-11  
+**Type:** cross-era synthesis of M-164, M-171, M-172, and M-176.  
+**Status:** exact hand-proved prime-local theorem conditional on a hypothetical primitive perfect cuboid realizing the balanced master-tuple prime. This is a new cross-channel accounting identity relative to the inspected repository and targeted literature, not a new global obstruction, a construction, or a proof of E1.
+
+## 1. The pattern and question
+
+M-176 identifies a balanced ordinary-edge prime that is invisible in two prominent early channels:
+- its valuation in the product of the six normalized matching legs is \(2c\), hence even;
+- it divides neither E1 Brahmagupta root \(r_+,r_-\).
+
+But M-176 also shows that the same prime can be visible in the later 81-entry area–hypotenuse gcd energy. M-172 supplies another later aggregate, the product \(\Pi_{18}\) of all nine primitive triangle areas and all nine primitive triangle hypotenuses. Its prime-local valuation table was stated only for primes in \(N_{\rm odd}\), whereas the balanced primes of M-164 lie outside \(N_{\rm odd}\).
+
+This suggests the cross-era question:
+
+> **Question.** For a balanced prime \(p\mid v,x_E\) outside \(N_{\rm odd}\), does the eighteen-triangle aggregate remain blind like the six matching legs and the E1 roots, or does it detect the prime? If it detects it, is that signal the same as the 81-entry cross-energy correction?
+
+**Answer:** it detects \(p\) exactly when \(c=v_p(v)\) is odd, independently of \(\alpha=v_p(x_E)\). This is generally a different parity test from the 81-entry correction, which detects \(p\) exactly when \(\alpha\) is odd and \(\alpha\le 2c\).
+
+## 2. Balanced-prime hypotheses and known local data
+
+Assume the M-164 balanced stratum for an odd prime \(p\):
+\[
+p\mid v,x_E,\qquad
+c=v_p(v)=v_p(A)=v_p(B)>0,\qquad
+\alpha=v_p(x_E)>0.
+\]
+Then
+\[
+v_p(C)=v_p(D)=0,\quad
+p\nmid N_{\rm odd},\quad
+v_p(x_F)=v_p(x_G)=0,
+\]
+and \(q_A,q_B,q_C\) are \(p\)-units. Since
+\[
+E=vq_Cx_E,\qquad Z=x_Ex_Fx_G,
+\]
+we have
+\[
+v_p(E)=c+\alpha,\quad v_p(F)=v_p(G)=0,\quad v_p(Z)=\alpha.
+\]
+M-164/M-176 further give:
+\[
+v_p(\text{six-leg product})=2c,\qquad p\nmid r_+r_-,
+\]
+and exactly one of the secondary Euclid factors \(r'-s'\), \(r'+s'\) has valuation \(c\).
+
+## 3. The eighteen-triangle signal
+
+M-172 proves the exact global identity
+\[
+\Pi_{18}=2EFGZ\,(D^2ZW)^2,
+\]
+where \(W\) is an integer. This identity is global and does not require \(p\mid N_{\rm odd}\); only M-172's separate support-stratified valuation table has that restriction.
+
+Taking \(p\)-adic valuations and using the balanced data,
+\[
+\begin{aligned}
+v_p(\Pi_{18})
+&=v_p(EFGZ)+2v_p(D^2ZW)\\
+&=(c+\alpha+0+\alpha)+2(0+\alpha+v_p(W))\\
+&=\boxed{c+4\alpha+2v_p(W)}.
+\end{aligned}
+\]
+Consequently
+\[
+\boxed{v_p(\Pi_{18})\equiv c\pmod2.}
+\]
+Thus the eighteen-triangle squareclass detects this balanced prime precisely when \(c\) is odd, with no condition on \(\alpha\).
+
+## 4. Comparison with the other channels
+
+M-176 gives the 81-entry cross-energy correction exponent
+\[
+\beta_p=12\min(c,\alpha)+3\min(2c,\alpha),
+\]
+so
+\[
+\boxed{\beta_p\equiv\min(2c,\alpha)\pmod2.}
+\]
+The complete local comparison is therefore:
+
+| Channel | \(p\)-valuation parity |
+|---|---:|
+| Six normalized matching-leg product | \(0\) |
+| Either E1 Brahmagupta root \(r_+,r_-\) | \(0\) (prime absent) |
+| Selected secondary Euclid factor \(r'-s'\) or \(r'+s'\) | \(c\) |
+| Eighteen-triangle aggregate \(\Pi_{18}\) | \(c\) |
+| 81-entry area–hypotenuse cross-energy correction | \(\min(2c,\alpha)\) |
+
+The two later aggregate statistics are not the same local character. For example, at the abstract valuation level:
+- if \(c\) is odd and \(\alpha\) is even, \(\Pi_{18}\) detects \(p\) but the correction does not;
+- if \(c\) is even and \(\alpha\) is odd with \(\alpha\le2c\), the correction detects \(p\) but \(\Pi_{18}\) does not.
+
+These are implications about the displayed parity formulas, not assertions that every pair \((c,\alpha)\) is globally realizable by a perfect cuboid.
+
+The M-153 Euler-brick local model \((A,B,C)=(85,720,132)\), \(p=5\), \(c=\alpha=1\), gives both parities odd. It is an Euler brick, not a perfect cuboid, and is only a local consistency check.
+
+## 5. Proof status and limits
+
+The proof is the valuation calculation in §3, using the exact M-172 identity and the balanced local coordinates already established in M-164/M-176. No new existence or nonexistence statement is used.
+
+In particular:
+- \(p\nmid N_{\rm odd}\) does **not** imply that \(p\) is invisible to every aggregate built from the nine primitive areas and nine primitive hypotenuses.
+- The eighteen-object product sees the balanced prime through \(EFGZ\), even though the six-leg product and the two E1 roots do not.
+- The 81-entry correction has a different threshold character and can supply a second, independent-looking parity measurement.
+- This does not show that either global aggregate is nonsquare, that a balanced prime occurs in a genuine perfect cuboid, or that E1 or perfect-cuboid nonexistence follows.
+
+## 6. Literature check
+
+A targeted search for a published statement comparing balanced ordinary-edge/normalized-face-hypotenuse primes with (i) E1-root divisibility, (ii) the eighteen primitive triangle area–hypotenuse product, and (iii) the 81-entry gcd energy did not locate an equivalent result.
+
+The inspected literature gives adjacent but different constraints:
+- Plick, *A New Constraint on Perfect Cuboids*, **Integers** 17 (2017), A3, gives divisibility constraints on the seven physical segment lengths, not this normalized aggregate comparison: https://math.colgate.edu/~integers/r3/r3.pdf.
+- Roberts, *Some Constraints on the Existence of a Perfect Cuboid* (2010), treats congruence and prime-divisibility restrictions on the segment lengths: https://www.austms.org.au/wp-content/uploads/Gazette/2010/Mar10/TechPaperRoberts.pdf.
+- Korec, *Lower Bounds for Perfect Rational Cuboids*, **Mathematica Slovaca** 42 (1992), 565–582, gives body-diagonal prime restrictions: https://dml.cz/handle/10338.dmlcz/132903.
+- Colman, *A Perfect Cuboid in Gaussian Integers* (1992), develops Gaussian-integer parametrization, not the eighteen-object or 81-entry gcd-energy statistics: https://www.fq.math.ca/Scanned/32-3/colman.pdf.
+
+**Literature result:** no answer to this exact cross-network question was found in the targeted search. The answer is derived here from the repository's exact identities. This is a candidate-new explanatory crosswalk relative to the inspected sources, not an absolute priority claim; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual search was completed.
+
+## 7. Dependencies
+
+- M-164: balanced-prime physical support, six-leg valuation, E1-root blindness, and secondary Euclid allocation.
+- M-171: corrected 81-entry area–hypotenuse gcd-energy formula.
+- M-172: exact eighteen-triangle product identity.
+- M-176: balanced-prime cross-energy visibility criterion.
