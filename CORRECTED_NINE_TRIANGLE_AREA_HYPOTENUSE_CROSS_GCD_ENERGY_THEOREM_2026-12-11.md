@@ -188,7 +188,7 @@ p^{\,4\min(c,\alpha)+\min(2c,\alpha)}
 \]
 beyond the old displayed formula. Equations (10) and (11) are cyclically permuted for \(p\mid u,x_F\) and \(p\mid e,x_G\). Multiplying the corrected row or column factors gives (9), so the correction is consistent on both sides of the \(9\times9\) array.
 
-This identifies exactly what must be added to M-144; it does not silently treat the old row/column formulas as globally established.
+This identifies exactly what must be added to M-144; it does not silently treat the old row/column formulas as globally established. The current M-144 note incorporates these vectors in §2A, and M-145 includes the induced balanced-prime normalizers in its two affected row measurements.
 
 ## 7. Squareclass of the correction and the M-153 example
 
