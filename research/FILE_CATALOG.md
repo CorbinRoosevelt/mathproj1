@@ -1,3 +1,6 @@
+## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
+- [Signed Gaussian extraction and face/body valuations](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md) — qA: selected root divided p-adically by its signed Gaussian gcd has valuation v_p(D)=v_p(F_A)+v_p(H_A); qB/qC: selected root has valuation v_p(H_X), with v_p(F_X)=v_p(q_X). Exact M-41/M-122/M-141/M-147 synthesis, not an obstruction.
+
 ## E1 three-atom signed root-excess formula
 - [All-three-atom signed root-excess law](../E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md) — M-147's signed qA allocation plus r+r-=gq_AT gives exact qA root excess v_p(g)+v_p(T), with d++ selecting r- and d+-/d-+ selecting r+. For qB/qC the excess remains max(v_p(T)-v_p(qX),0)=v_p(T/gcd(qX,T)) by M-141. Closes the accounting gap, not the E1 conjecture.
 
