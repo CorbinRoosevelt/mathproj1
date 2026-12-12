@@ -555,3 +555,84 @@ The eight rows in the paper's rank-one height/Kummer table (14) are
 That table names only \(E_{UV},E_{UW},E_{VW},E_A\); it gives no rank assertion for \(E_B\) on those fibers. The next finite audit should calculate exact ranks/descent bounds for \(E_B\) on those eight rows. Rank zero would directly eliminate a row; rank one could potentially add a height equation. Rank at least one alone does not justify the scalar rank-one height formula.
 
 The fifth Kummer condition is also not automatically independent: its three Kummer coordinates are squares by identities on the genus-five curve itself. Whether this prunes Cipollini's recorded finite states depends on whether those identities are already built into the full-five descent and local-cover coordinates. Do not count it as a new sieve condition without checking the actual state construction.
+
+
+## 7. Dependency audit of the full T3-quarter compatibility
+
+This section records two checks that prevent overcounting the remaining equations.
+
+### 7.1 The space-diagonal equation is exactly the configuration equation
+
+In §§3.5–3.6 put
+\[
+x=t_1=\frac{m_1-n_1}{m_1+n_1},\qquad
+y=t_2=\frac{n_2}{m_2},\qquad
+z=t_3=\left(\frac{r-s}{r+s}\right)^2.
+\]
+All three lie in \((0,1)\). The corresponding ratios are
+\[
+\rho_1=\frac{ag}{bc}=\frac{2x}{1-x^2},\quad
+\rho_2=\frac{bg}{ac}=\frac{2y}{1-y^2},\quad
+\rho_3=\frac{cg}{ab}=\frac{2z}{1-z^2}.
+\]
+The first two follow from the ordinary Euclid parametrizations in §3.3; the third follows by applying the same formula to the quarter triangle's Euclid pair \((\tau^2,2rs)\).
+
+Direct common-denominator algebra gives
+\[
+\boxed{
+\rho_1+\rho_2+\rho_3-\rho_1\rho_2\rho_3
+=
+\frac{2(1-xy-xz-yz)(x+y+z-xyz)}
+{(1-x^2)(1-y^2)(1-z^2)}.
+}
+\]
+The second numerator factor is strictly positive for \(0<x,y,z<1\), and the denominator is positive. Therefore the space-diagonal equation (SD) is **equivalent** to the configuration equation (IC):
+\[
+xy+xz+yz=1.
+\]
+Thus (SD) is not a second independent restriction after the three \(t_i\) are introduced. It is the same relation in the tangent-type coordinates \(\rho_i=2t_i/(1-t_i^2)\). The control example in §3.5 violates both equations for this same reason. Any future argument must not count (SD) and (IC) as two separate constraints.
+
+### 7.2 The remaining square condition has no 2-adic obstruction
+
+The unresolved condition from (Q) is
+\[
+Z=\frac{1-xy}{x+y}\in\mathbb Q^2.
+\]
+Under (P'') and (V2), its 2-adic square test is automatic.
+
+Indeed, since \(m_i\pm n_i\) are odd, (P'') implies
+\[
+v_2(m_1)\equiv v_2(m_2)\pmod2,\qquad
+v_2(n_1)\equiv v_2(n_2)\pmod2.
+\]
+Each Euclid pair has exactly one even parameter, so the even parameter occupies the same position in both pairs: either \(m_1,m_2\) are even and \(n_1,n_2\) odd, or vice versa.
+
+Also, \(r,s\) are coprime legs of a primitive Pythagorean triple, so the even one is divisible by \(4\), giving \(C=v_2(rs)\ge2\). From (V2),
+\[
+v_2(m_1n_1)=A\ge C+3\ge5,\qquad
+v_2(m_2n_2)=B=C+1\ge3.
+\]
+Thus the even parameter in the first pair is divisible by at least \(2^5\), and the even parameter in the second pair by at least \(2^3\). Consequently
+\[
+x\equiv
+\begin{cases}
+-1\pmod8,&m_1\text{ even},\\
+1\pmod8,&n_1\text{ even}.
+\end{cases}
+\]
+
+If \(m_1,m_2\) are even, set \(w=m_2/n_2\). Then \(8\mid w\) in \(\mathbb Z_2\), and
+\[
+Z=\frac{w-x}{1+xw}\equiv -x\equiv1\pmod8.
+\]
+If \(n_1,n_2\) are even, then \(8\mid y=n_2/m_2\) in \(\mathbb Z_2\), and
+\[
+Z=\frac{1-xy}{x+y}\equiv x^{-1}\equiv1\pmod8.
+\]
+An odd 2-adic unit is a square exactly when it is \(1\bmod8\). Hence \(Z\) is always a square in \(\mathbb Q_2\) on this reduced stratum. This does **not** imply it is a square in \(\mathbb Q\); it proves that a 2-adic obstruction cannot eliminate the remaining candidates.
+
+### 7.3 Extended bounded diagnostic
+
+A separate exact-rational reimplementation of the enumeration in scripts/quarter_triangle_rank1_search.py, with \(m_i\le1000\) and quarter Euclid parameters \(R,S<200\), found 21 ordered matches satisfying (P'') and (V2). Fourteen have \(D=1\), seven have nonsquare \(D\), and none of the 21 has square \(Z\). This extends the earlier finite diagnostic but remains bounded evidence only; it gives no parameter bound and is not a proof of global impossibility.
+
+**Current mathematical verdict.** The full T3-quarter rank-one reduction has one genuine remaining global arithmetic demand: the rational number \(Z\) must be a square, in addition to (P''), (V2), and \(D=1\). The space-diagonal equation adds no independent condition, and the 2-adic place adds no obstruction. The next productive attack must therefore use odd-prime/global information in the simultaneous squareclass system, or a descent on the rational-square equation for \(Z\). No quarter-free theorem or perfect-cuboid nonexistence result has been proved here.
