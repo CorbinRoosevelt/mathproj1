@@ -14,6 +14,32 @@
   ],
   "claims": [
     {
+      "id": "M-178",
+      "statement": "In the hypothetical primitive-perfect-cuboid/E1-square setting, the E1 roots and secondary Euclid factors satisfy the exact global product identity r_+r_-(r'-s')(r'+s')=T U_1U_2 after cancellation of the master gcd gq_A. For the balanced-prime set, signed selectors b_+,b_- divide r'-s' and r'+s' respectively, are coprime, and b=b_+b_- is coprime to r_+r_- and T; M-177 gives b^3|W for the M-142 area normalizer.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact global product identity and balanced-prime allocation conditional on the hypothetical perfect-cuboid/E1-square setting. It does not prove balanced-prime occurrence, E1, cuboid existence, or nonexistence.",
+      "evidence": "M-148 gives r_+r_-=gq_AT. M-156 gives (r'-s')(r'+s')=U_1U_2/(gq_A) and the exact signed valuation c_p at each balanced prime. M-164/M-148 show balanced primes are absent from both E1 roots and from T. M-177 gives v_p(W)=3c_p, hence b^3|W. Multiplication proves the global product identity.",
+      "depends_on": [
+        "M-148",
+        "M-156",
+        "M-164",
+        "M-172",
+        "M-177"
+      ],
+      "source_files": [
+        "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md",
+        "PRODUCT_ONLY_FULL_H1_E1_ROOT_ALLOCATION_THEOREM_2026-12-11.md",
+        "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md",
+        "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+        "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md"
+      ],
+      "gaps": [
+        "No independent global relation identifies W/b^3 with the residual secondary product or a prescribed squareclass.",
+        "No theorem forces the balanced selector b to be nontrivial or square.",
+        "No E1 proof or perfect-cuboid nonexistence consequence follows."
+      ]
+    },
+    {
       "id": "M-177",
       "statement": "For a balanced master-tuple prime p|v,x_E with c=v_p(v)=v_p(A)=v_p(B)>0 and alpha=v_p(x_E)>0, M-172's exact eighteen-triangle identity gives v_p(Pi_18)=c+4alpha+2v_p(W), hence Pi_18 sees p in its squareclass iff c is odd, independently of alpha. This contrasts with M-176's 81-entry correction, whose parity is min(2c,alpha), while the six-leg product is even at p and both E1 roots are p-units; one secondary Euclid factor has valuation c. In addition, the M-171 area/hypotenuse valuation vectors sum to v_p(Pi_18)=7c+4alpha; comparison with M-172's exact factorization forces v_p(W)=3c. Thus the sign-selected secondary Euclid factor has valuation c, W has valuation 3c, and Pi_18 has the same valuation parity c (not necessarily the same p-adic unit squareclass).",
       "status": "hand_proof_in_scope",
