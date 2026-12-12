@@ -1,3 +1,6 @@
+## Singleton-B odd-character p-adic family
+- [Local family and one-prime obstruction no-go](../SINGLETON_B_ODD_CHARACTER_PADIC_FAMILY_NO_GO_2026-12-11.md) — for every prime p ≡ ±1 (mod 8), take (A,B,C)=(2,p,2(1+p)). All four radicands E²,F²,G²,D² are nonzero quadratic residues mod p and hence squares in Q_p. Choosing E ≡ 2 and G ≡ −2 gives singleton-B support and v_p(E+G)=1. Thus the odd eta_B state survives even after imposing the body-diagonal square locally. This is not a global integral cuboid or global Selmer point.
+
 ## Singleton-B correlated-halves character audit
 - [Exact character and global-obstruction boundary](../SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md) — proves (E+G)(E-G)=(A-C)(A+C), so on singleton-B support an odd E+G valuation is tied to an odd valuation of the selected A±C factor. The four elliptic halves detect eta_B by the unique two-face signature Q_UV and Q_Sigma; M-46 makes the sparse local decoder injective. This is a detector, not an exclusion: no uniform global Selmer/height relation forcing eta_B=0 is established.
 
