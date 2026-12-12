@@ -1,3 +1,6 @@
+## Singleton-B character in master-tuple coordinates
+- [Exact cross-intersection and local master-square no-go](../SINGLETON_B_MASTER_TUPLE_CROSS_GCD_LOCAL_NO_GO_2026-12-11.md) — singleton-B support forces `p|2ab` and exactly one of `p|(U−V)` or `p|(U+V)`; eta_B is the parity of that selected valuation. The master radicands are locally squares whenever `(2/p)=1`, so they impose no further parity restriction. Global cross-gcd/Selmer control remains open.
+
 ## M-77/M-78 physical-atom to sparse-Kummer transfer
 - [Exact transfer and kernel crosswalk](../M77_M78_SPARSE_KUMMER_TRANSFER_CROSSWALK_2026-12-11.md) — in the all-odd rank-two Kummer-T branch, the six Kummer edge parities are exactly `(v,e,q_B,eta_B,q_C,q_A)`: five physical atom coordinates transfer to five distinct sum-K4 edges, the `u` atom is killed, and singleton-B supplies the exceptional `EG` bit. The augmented map has rank six and kernel the `u` coordinate; this is a sparse coordinate transfer, not a graph isomorphism or global obstruction.
 
