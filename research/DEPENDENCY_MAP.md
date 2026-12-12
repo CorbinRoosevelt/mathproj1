@@ -1,3 +1,7 @@
+## Cross-theorem scan — area versus hypotenuse subset-gcd spectra
+
+M-140 compresses the nine-hypotenuse energies into (R,Delta). The nine-area energies instead obey the threshold-count formula (v_p(\mathfrak E_k)=\sum_t\binom{N_p(t)}k), with the full local profile required: the two ordinary-atom profiles ((r,s)=(2,1),(4,1)) have the same (v_p(\Gamma)=1) but pair-energy exponents 39 and 69. Thus the apparent two-invariant duality is false; the exact asymmetry and its duplicate-detection boundary are recorded in MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md. No new M-number or E1 consequence.
+
 ## M-176: balanced-prime cross-energy versus E1-root blindness
 
 M-164 routes a balanced prime p|v,x_E outside N_odd: the six-leg valuation is 2c, both E1 roots are p-units, and exactly one secondary Euclid factor r'-s' or r'+s' has valuation c. M-171 gives the 81-entry correction exponent beta_p=12 min(c,alpha)+3 min(2c,alpha). Hence beta_p is odd exactly when alpha is odd and alpha<=2c. The cross-energy therefore detects a squareclass contribution that the E1 roots do not. This is a conditional local crosswalk, not a global obstruction. Full derivation: BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md.
