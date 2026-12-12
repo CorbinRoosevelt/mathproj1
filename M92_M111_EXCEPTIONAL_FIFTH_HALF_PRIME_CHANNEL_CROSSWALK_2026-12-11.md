@@ -65,8 +65,8 @@ The Gaussian consequence is important but limited. A prime (p\equiv7\pmod8) is (
 
 However:
 - M-92 does not say that every (7\pmod8) divisor is coprime to (B); the inert component is not automatically disjoint from the B-star.
-- M-111 does not say that a (7\pmod8) prime divides (N=\operatorname{sf}(ABCD/2)), any one of the six physical atoms, or a specified Euclid factor.
-- The parity is aggregated over all (7\pmod8) primes. It does not identify a particular prime or assign its valuation to (K_+) rather than (K_-).
+- M-111 alone does not say that a (7\pmod8) prime divides (N=\operatorname{sf}(ABCD/2)), any one of the six physical atoms, or a specified Euclid factor. M-180/M-181 later show that these primes avoid all q-atoms and the E1 root factors; under E1, M-178 forces them off D as well.
+- M-111 alone gives only aggregate parity and does not assign a prime to (K_+) rather than (K_-); M-180 later supplies an exact primewise signed selector for every p≡7 dividing (V²−U²).
 - The (1\pmod8) split-prime contribution has no corresponding parity law here.
 
 Thus the pattern is a refined *local input decomposition*, not a global compatibility theorem.
@@ -106,3 +106,15 @@ This is a targeted negative search, not an exhaustive MathSciNet/zbMATH, dissert
 - M-166/M-170: limits of recovering weighted-sum coordinates from atom parity or symmetry alone.
 
 The next meaningful question is whether the (7\pmod8) inert parity can be expressed as a character of the *fifth-factor Kummer coordinates* together with the physical B-star state, rather than as a free external parity bit. The current theorems do not supply that map; M-166 warns that atom parity alone is insufficient in a related sum-coordinate problem.
+
+
+## 7. Later M-180/M-181 refinement
+
+The original M-92/M-111 crosswalk classified prime support by residue class and gave the aggregate inert parity. Two later exact results sharpen it:
+
+- **M-180** assigns every p≡7 prime dividing V²−U² to exactly one of K+ or K− using the signs U≡±V and E≡∓G. It also proves p∤EG for every such prime. If p|B, it is singleton-B rather than a prime in the B-star atoms; if p∤B, its only possible edge support is the ordinary AC edge or no edge support.
+- **M-181** proves p∤H R L, so E1 requires both normalized Brahmagupta factors R/H and L/H to be quadratic residues modulo p. Under E1, M-178 further forces p∤T and p∤D, and M-117 gives an empty body-Gaussian activation mask.
+
+Thus the inert channel is now primewise routed and separated from the E1 root, q-atom, and body-Gaussian supports. The remaining problem is global: combine the Q(√2) residue symbols with the p≡1 factors and the 2-adic data, or connect them to the fifth-factor Kummer coordinates in a way that forces a contradiction.
+
+See M-180 and M-181 in the current claim ledger.
