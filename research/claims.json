@@ -2091,7 +2091,7 @@
       "depends_on": [
         "M-76",
         "M-77",
-        "M-46",
+        "M-78",
         "M-84",
         "M-88",
         "M-89",
@@ -2343,7 +2343,6 @@
         "M-76",
         "M-77",
         "M-78",
-        "M-46",
         "M-75",
         "M-83",
         "M-86",
@@ -3864,7 +3863,7 @@
       "scope": "Proof-gap audit and local counterexample to the attempted support exclusion; not a perfect-cuboid counterexample.",
       "evidence": "Explicit Euler-brick arithmetic, comparison with M-49's restricted p|g scope, and M-154 local square compatibility. M-171 later repairs the global identity rather than excluding the balanced state.",
       "depends_on": [
-        "M-49",
+        "M-79",
         "M-149",
         "M-150",
         "M-154",
@@ -3982,6 +3981,29 @@
         "NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md"
       ],
       "gaps": [
+        "No E1 or nonexistence consequence."
+      ]
+    },
+    {
+      "id": "M-173",
+      "statement": "The quotient of the six normalized matching-leg product by the eighteen-object primitive triangle area/hypotenuse product has squareclass [N P], and at every odd p|N_odd its valuation parity recovers the parity of the unique largest physical endpoint valuation.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact squareclass and primewise valuation-leader parity theorem for a hypothetical primitive perfect cuboid with integral face/body diagonals.",
+      "evidence": "M-161 gives [L6/Pi_H]=[2NDZ]; M-142 gives Pi_A=2DEFGW^2; M-139 gives EFG=PZ. Dividing yields [L6/Pi18]=[NP]. The primewise interpretation follows from M-75's support classification and the endpoint parity condition.",
+      "depends_on": [
+        "M-161",
+        "M-142",
+        "M-139",
+        "M-75",
+        "M-107",
+        "M-172"
+      ],
+      "source_files": [
+        "SIX_LEG_EIGHTEEN_TRIANGLE_VALUATION_LEADER_QUOTIENT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "The quotient recovers leader parity, not the leader vertex.",
+        "Primes outside N_odd are not controlled.",
         "No E1 or nonexistence consequence."
       ]
     }
