@@ -1,3 +1,14 @@
+## M-187 — exceptional common-prime Jacobi condition
+
+**Result.** Under E1, global Hilbert reciprocity forces
+\[
+\prod_{p\mid Q,\ p\mid R,\ v_p(Q)<v_p(N)}
+\left(\frac{H/W_1}{p}\right)^{v_p(Q)}=1.
+\]
+The unrestricted Hilbert product is already forced by the known mod-8 identity, so only the exceptional common-prime factors remain.
+
+**Audit.** Through parameter bound 200 there are two exceptional occurrences, both at p=17 with vₚ(Q)=1, vₚ(N)=2, and (H/W₁|17)=+1. No bounded exclusion found. See [M-187](../E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md).
+
 ## M-186 — common-prime Hilbert symbol from E1 leading units
 
 **Result.** For every odd p|NQ, with s=vₚ(Q), e=vₚ(N), the rational-prime Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2 is
