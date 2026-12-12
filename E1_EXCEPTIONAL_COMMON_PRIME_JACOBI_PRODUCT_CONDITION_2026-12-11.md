@@ -132,6 +132,6 @@ Both have odd \(s_p=1\), so both already fail the local E1 valuation-parity cond
 
 ## 4. Research consequence
 
-M-184's cancellation on the coprime stratum extends to all common-prime cases. M-186 gives the common-prime local factors; M-187 shows that the only apparent correction occurs when \(p\mid R\) and \(s_p<e_p\), but then E1 itself forces (s_p) even. The correction is therefore 1 term by term.
+M-184's cancellation on the coprime stratum extends to all common-prime cases. M-186 gives the common-prime local factors; M-187 shows that the only apparent correction occurs when \(p\mid R\) and \(s_p<e_p\), but then the counterexample hypothesis itself forces \(s_p\) even. The correction is therefore 1 term by term.
 
 Conclusion: this particular quadratic Hilbert pairing contributes no obstruction beyond the already-known mod-8 condition, globally and not merely on gcd(N,Q)=1. The next search must use a different global character, a higher-power residue symbol, or a descent retaining more than quadratic Hilbert data. No E1 proof is claimed.
