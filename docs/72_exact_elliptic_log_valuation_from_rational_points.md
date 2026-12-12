@@ -172,3 +172,74 @@ Thus (Q_A) maps to
 which is not rational. More generally, this rational section of (E_A) only supplies a rational point on the twist if its y-coordinate is zero, i.e. a 2-torsion point. It cannot be used as the independent non-torsion point required for the (E_{UV}) scalar.
 
 This closes one tempting shortcut exactly, while leaving the original point-data bottleneck unchanged. No point on (E_{UV}) or (E_{UW}), and no height scalar, is claimed here.
+
+
+## 10. Exact generators recovered; all four logarithm valuations computed
+
+The certificate index on branch `968-fibers-(Cipollini)`, file
+`14_RANK_ONE_HEIGHT_KUMMER/PROOF.txt`, supplies certified rank-one points
+in the raw models. For the (38,29) fiber these raw models are exactly
+`[0,5221225,0,1766272896144,0]` for (E_{UV}) and
+`[0,5584834,0,1898484401025,0]` for (E_{UW}), i.e. the displayed
+(y^2=x(x+U^2)(x+V^2)) and (y^2=x(x+U^2)(x+W^2)) models.
+
+The certified points are
+[
+G_{UV}=left(-rac{13257884895009732}{6990464881},
+rac{1714869611348469636555612}{584465778235529}ight),
+]
+[
+G_{UW}=left(rac{431726287195461825}{118897216},
+rac{283887650026225262679292575}{1296455243264}ight).
+]
+Exact substitution into the raw equations gives equality in both cases.
+
+The reductions and exact orders are:
+
+| Curve | (p) | (#E(\mathbb F_p)) | (widetilde G) | order (m) |
+|---|---:|---:|---|---:|
+| (E_{UV}) | 11 | 8 | ((3,6)) | 4 |
+| (E_{UV}) | 13 | 16 | ((1,0)) | 2 |
+| (E_{UW}) | 11 | 16 | ((8,2)) | 8 |
+| (E_{UW}) | 13 | 16 | ((11,4)) | 4 |
+
+The point coordinates are p-integral in these four cases. Exact rational
+group-law multiplication by the indicated (m) puts (G) in the formal
+group. Computing (t([m]G)=-x([m]G)/y([m]G)) as a reduced rational number
+gives
+[
+egin{array}{c|cc}
+ &p=11&p=13\hline
+E_{UV}&1&1\
+E_{UW}&1&1
+end{array}
+]
+for its p-adic valuation. These are exact integer-factorization statements:
+in each case the numerator of (t([m]G)) is divisible by (p), and its
+denominator is not. By the formal-log valuation lemma and (p\nmid m),
+[
+oxed{
+v_{11}(\log_{11}G_{UV})=
+v_{13}(\log_{13}G_{UV})=
+v_{11}(\log_{11}G_{UW})=
+v_{13}(\log_{13}G_{UW})=1.}
+]
+
+Consequently the four scalar valuations reduce to the four height valuations:
+[
+v_p(\alpha_{E,p})=v_p(h_p(G_E))-2,
+qquad E\in\{E_{UV},E_{UW}\},\quad p\in\{11,13\}.
+]
+In particular, the required threshold (v_p(\alpha_{E,p})\ge-4)
+is equivalent, for these exact points and this differential normalization,
+to
+[
+v_p(h_p(G_E))\ge-2.
+]
+
+**Scope.** The point coordinates, curve membership, finite reductions, reduction
+orders, and formal-parameter valuations above were computed by exact rational
+and finite-field arithmetic. This does not compute the p-adic height
+numerators, reconcile a different package differential normalization, or
+establish the four scalar bounds. The scalar bottleneck is now solely the
+height numerator plus its normalization.
