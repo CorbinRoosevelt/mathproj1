@@ -227,10 +227,10 @@ No equivalent published correction or squareclass statement was located in these
 
 ## 9. Disposition and limits
 
-1. The M-153 balanced overlap is not excluded by the simultaneous square conditions at a single prime; M-154 already proves local solubility.
-2. The global 81-entry formula can nevertheless be repaired without proving that balanced primes occur or do not occur: multiply the M-143 expression by the explicit factor \(\mathcal B\).
-3. The original M-143 formula is valid under the additional condition \(\mathcal B=1\), but its universal form must remain proof-audit pending unless one proves \(\mathcal B=1\) for every hypothetical perfect cuboid.
-4. M-144's row/column formulas need the local corrections (10)–(11) on the same balanced support.
+1. The M-153 balanced overlap is not excluded by the simultaneous square conditions at a single prime; M-154 proves local solubility in its stated balanced stratum.
+2. The universal 81-entry formula is now established with the explicit balanced correction factor \(\mathcal B\) in (1). No balanced prime is excluded or assumed to occur globally.
+3. M-143 is the original no-balanced-overlap specialization \(\mathcal B=1\); its uncorrected formula is not universal.
+4. M-144 now includes the exact balanced-prime row/column correction vectors in §2A. M-145's two affected row measurements have been normalized by their distinct balanced factors \(\mathcal B_{BC}\) and \(\mathcal B_{M_A}\).
 5. No E1 proof, perfect-cuboid construction, or nonexistence result follows.
 
-The next genuine arithmetic question is whether the global Master-Hit and E1 conditions force the squareclass in (12) to be trivial, or whether the balanced correction survives in a more global root-allocation identity. A one-prime Hensel argument cannot decide this.
+The next arithmetic question is whether the global Master-Hit and E1 conditions force the squareclass in (12) to be trivial, or whether the balanced correction survives in a more global root-allocation identity. A one-prime Hensel argument cannot decide this.
