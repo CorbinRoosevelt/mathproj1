@@ -98,6 +98,9 @@ def main():
             assert R % H == 0 and L % H == 0
             r = R // H
             ell = L // H
+            global_e1 = (math.isqrt(r) ** 2 == r and math.isqrt(ell) ** 2 == ell)
+            if global_e1:
+                counts["global_E1_hits"] += 1
             factors = factorint(N)
             case_ok = True
             rows = []
@@ -142,6 +145,8 @@ def main():
 
             if case_ok:
                 counts["all_prime_local_pass"] += 1
+                if global_e1:
+                    counts["local_pass_and_global_E1"] += 1
                 if len(first_pass) < 20:
                     first_pass.append((a, b, m, n, H, N, rows))
             else:
@@ -153,6 +158,8 @@ def main():
     print(f"primitive_euclid_pairs={len(pairs)}")
     for key in (
         "master_hits",
+        "global_E1_hits",
+        "local_pass_and_global_E1",
         "odd_prime_occurrences",
         "p7_prime_occurrences",
         "p7_failing_prime_occurrences",
