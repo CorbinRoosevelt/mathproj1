@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-186  
-**Status:** exact local theorem, conditional on E1. It computes the rational-prime Hilbert product at every odd common prime p|NQ. It does not yet evaluate the product over all common primes globally.
+**Status:** exact local theorem, conditional on E1. It computes the rational-prime Hilbert product at every odd common prime p|NQ; M-187 then shows that the resulting global product cancels completely to the known mod-8 identity.
 
 ## 1. Setup
 
