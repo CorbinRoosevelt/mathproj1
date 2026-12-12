@@ -1,8 +1,11 @@
-# Dyadic Hilbert reciprocity cancels on the coprime E1 stratum
+# Dyadic Hilbert reciprocity cancels on the coprime counterexample stratum
 
 **Date:** 2026-12-11  
 **Claim:** M-184  
 **Status:** exact conditional no-go theorem for one global reciprocity route. On the stratum \(\gcd(N,Q)=1\), the Hilbert reciprocity product built from the M-183 \(\mathbb Q(\sqrt2)\) character identity reduces exactly to the already-known E1 congruence \(W_1W_2/H\equiv1\pmod8\) and the structural fact \(H\equiv1\pmod4\). It gives no additional obstruction there.
+
+**Logical direction.** Conjecture E1 asserts that the normalized pair is not Pythagorean. This note assumes a hypothetical counterexample to Conjecture E1: a Master-Hit for which the normalized pair is Pythagorean, equivalently \(R/H\) and \(L/H\) are integer squares. Every local condition below is necessary for such a counterexample; none is being asserted as a consequence of Conjecture E1 itself.
+
 
 ## 1. Setup
 
@@ -13,7 +16,7 @@ Use the notation
 \epsilon=1+\sqrt2,\quad
 Q=a^4+b^4,\quad N=V_2^2-U_2^2.
 \]
-Let \(K=\mathbb Q(\sqrt2)\), with its unique prime \(\lambda=(\sqrt2)\) above 2. Assume E1 and the coprimality condition
+Let \(K=\mathbb Q(\sqrt2)\), with its unique prime \(\lambda=(\sqrt2)\) above 2. Assume a hypothetical counterexample to Conjecture the counterexample hypothesis and the coprimality condition
 \[
 \gcd(N,Q)=1.
 \tag{1}
@@ -29,7 +32,7 @@ For every odd prime ideal \(\mathfrak p\mid(\theta)\), M-183 gives
 \left(\frac{\gamma}{\mathfrak p}\right)=1.
 \tag{2}
 \]
-For every odd prime ideal \(\mathfrak q\mid(\alpha)\), E1 and
+For every odd prime ideal \(\mathfrak q\mid(\alpha)\), the counterexample hypothesis and
 \(R=V_2\alpha+W_1\theta\) give
 \[
 \left(\frac{\theta}{\mathfrak q}\right)
@@ -142,7 +145,7 @@ Substituting these and (7) into (5), its right-hand side becomes
 \tag{8}
 \]
 
-Finally, E1 already gives
+Finally, the counterexample hypothesis already gives
 \[
 \frac{W_1W_2}{H}\equiv1\pmod8.
 \tag{9}
@@ -160,7 +163,7 @@ Expression (8) is therefore \((-1/H)=1\) by (6). The Hilbert reciprocity conditi
 
 ## 5. Research conclusion
 
-This closes one tempting global route: on the coprime stratum \(\gcd(N,Q)=1\), the quadratic Hilbert product formed from \(\alpha/(\epsilon H)\) and \(\theta\) adds no condition beyond the already-known mod-8 E1 congruence and \(H\equiv1\pmod4\).
+This closes one tempting global route: on the coprime stratum \(\gcd(N,Q)=1\), the quadratic Hilbert product formed from \(\alpha/(\epsilon H)\) and \(\theta\) adds no condition beyond the already-mod-8 condition required by the counterexample hypothesis and \(H\equiv1\pmod4\).
 
 The calculation shows that this particular aggregate Hilbert product is too coarse. M-185 extracts paired local characters at the Q-primes that are not recorded by the product as a separate obstruction. A stronger global argument would have to preserve that prime-by-prime information, retain M-183's leading-unit data at common primes when \(\gcd(N,Q)>1\), or use a different global object coupling the E1 roots to the signed Gaussian/Kummer factors.
 
