@@ -1139,3 +1139,12 @@ Added [M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md](../M85_M
 ## Six-leg / area / hypotenuse quotient dependency audit
 
 Added [SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md](../SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md). Main-branch scan through M-175 identified the exact relation \([L_6/\Pi_A]=[L_6/\Pi_{18}][DZ]\): M-175 is globally dependent on M-173 and M-139. Primewise, the M-173 leader bit and M-139 D-content bit recover both labelled endpoint valuation parities on a diagonal atom; the M-175 orientation bit is their sum. This is a redundancy/consistency audit, not a new independent theorem or cuboid obstruction. Targeted literature search found adjacent cuboid/Gaussian constraints but no equivalent paired quotient decoder; no absolute priority claim.
+
+
+## Six-leg / 81-entry cross-gcd energy squareclass crosswalk
+
+A main-branch scan found an unrecorded direct comparison between the early six normalized matching-leg product and M-171's corrected 81-entry area–hypotenuse gcd energy. Combining M-175 with M-142/M-139 gives \([\mathcal L_6]=[2N]\); M-171 gives \([\mathscr C]=[D\Omega Z\mathcal B]\). Hence
+\[
+\left[\frac{\mathcal L_6}{\mathscr C}\right]=[2ND\Omega Z\mathcal B].
+\]
+At a balanced prime with atom valuation \(c\) and normalized face-hypotenuse valuation \(\alpha\), the local parity is \(\alpha+\min(2c,\alpha)\): it is zero for \(\alpha\le2c\), and equals \(\alpha\bmod2\) for \(\alpha>2c\). Thus the M-171 correction and the \(Z\)-coordinate cancel below the threshold and leave a tail parity above it. This is an exact dependent crosswalk, not an independent cuboid restriction, E1 proof, or nonexistence result. Targeted literature search found adjacent cuboid and Gaussian work but no equivalent six-leg/81-entry identity; priority is not exhaustive. Full derivation and scope: [SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md](../SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md).
