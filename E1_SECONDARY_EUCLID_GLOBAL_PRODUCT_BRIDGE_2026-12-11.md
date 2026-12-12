@@ -158,8 +158,8 @@ For \(X=B,C\), M-141 gives \(p\nmid gq_A\). For \(X=A\), M-147 gives \(q_A\mid g
 | Prime stratum | E1-root product valuation \(\lambda_p=v_p(r_+r_-)\) | E1 root receiving \(p\) | Secondary product valuation \(\sigma_p=v_p((r'-s')(r'+s'))\) | \(v_p(W)\) |
 |---|---:|---|---:|---:|
 | \(p\mid q_A\) | \(\gamma+x+t\) | \(r_-\) if \(p\mid d_{++}\); \(r_+\) if \(p\mid d_{+-}d_{-+}\) | \(v_p(U_1U_2)-\gamma-x\) | \(3v_p(A)+d-3x\) |
-| \(p\mid q_B\) | \(t\) | The unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(B)+d-3x\) |
-| \(p\mid q_C\) | \(t\) | The unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(C)+d-3x\) |
+| \(p\mid q_B\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{B,+}\) or \(d_{B,-}\); if \(t=0\), neither root. M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(B)+d-3x\) |
+| \(p\mid q_C\) | \(t\) | If \(t>0\), the unique root labelled by \(d_{C,+}\) or \(d_{C,-}\); if \(t=0\), neither root. M-54 gives the local selector in its scope | \(v_p(U_1U_2)\) | \(3v_p(C)+d-3x\) |
 | balanced ordinary atom, valuation \(c_p\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
 
 For the first three rows, the entries follow from M-148, M-141, M-147, and the global product identity (1). In every row,
