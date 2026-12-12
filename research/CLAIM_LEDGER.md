@@ -1,6 +1,6 @@
 ## M-187 — exceptional common-prime Jacobi condition
 
-**Result.** Under E1, global Hilbert reciprocity forces
+**Result.** Under E1, global Hilbert reciprocity including common primes
 \[
 \prod_{p\mid Q,\ p\mid R,\ v_p(Q)<v_p(N)}
 \left(\frac{H/W_1}{p}\right)^{v_p(Q)}=1.
