@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "e7761431d71c55c91df717ed57f38194c40d611e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 258,
+  "count": 259,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1643,6 +1643,13 @@
       "size_bytes": 6783,
       "kind": "research_note",
       "description": "Cross-era scan audit: M-76 and M-161 imply that the six normalized matching-leg product divided by the three half-angle parameters has squareclass 2; exact but redundant, no new M-number or obstruction."
+    },
+    {
+      "path": "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
+      "blob_sha": "73b665f074732c1cc9a224596569410fc6127121",
+      "size_bytes": 7041,
+      "kind": "research_note",
+      "description": "M-177: balanced primes outside N_odd are invisible to six matching legs and E1 roots but appear in the eighteen-triangle squareclass iff the physical-atom valuation c is odd; this differs from the 81-entry cross-energy correction parity."
     }
   ],
   "files": [
