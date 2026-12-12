@@ -57,7 +57,32 @@ and use \(2W_1^2-V_1^2=2(a^4+b^4)\).
 
 ## 3. Theorem (M-183): complete local case split
 
-Assume E1, so \(r=R/H\) and \(\ell=L/H\) are integer squares. Let p be any odd prime dividing N.
+Assume E1, so \(r=R/H\) and \(\ell=L/H\) are integer squares. Let p be any odd prime dividing N. Write
+\[
+\omega=W_2/V_2\pmod p,\qquad
+\mathfrak p=(p,\sqrt2-\omega)\subset\mathbb Z[\sqrt2],
+\qquad \epsilon=1+\sqrt2.
+\]
+Then \(\mathfrak p\mid\theta=W_2-V_2\sqrt2\). The fundamental-unit character has the exact identity
+\[
+\boxed{\left(\frac{V_2}{p}\right)
+=\left(\frac{\epsilon}{\mathfrak p}\right).}
+\tag{1a}
+\]
+To prove it, put \(x=m/n\pmod p\), which is defined since p∤mn. If \(U_2\equiv V_2\), then \(x^2-2x-1=0\) and \(\omega=(x^2+1)/(2x)\), giving \(x=\omega+1\). If \(U_2\equiv -V_2\), then \(x^2+2x-1=0\), giving \(x=\omega-1\). Since \((\omega+1)(\omega-1)=1\), the two values have the same Legendre symbol. Finally \(V_2=2n^2x\) and \((2/p)=1\), proving (1a).
+
+Whenever \(\alpha=V_1+W_1\sqrt2\) is a \(\mathfrak p\)-unit, reduction of
+\[
+R=V_2\alpha+W_1\theta
+\]
+gives \(R\equiv V_2\alpha\pmod{\mathfrak p}\). E1's square condition on R/H therefore becomes the exact local character equation
+\[
+\boxed{\left(\frac{\alpha}{\mathfrak p}\right)
+=\left(\frac{\epsilon H}{\mathfrak p}\right).}
+\tag{1b}
+\]
+For \(p\equiv7\pmod8\), M-181 guarantees \(\alpha\) is a unit. For \(p\equiv1\pmod8\) with \(p\mid Q\), this also applies in the orientation where p divides L (the conjugate prime of \(\alpha\)); it fails to apply only in the ideal-common orientation p|R, which is treated by the leading-unit refinement below.
+
 
 ### Case I: \(p\nmid Q\)
 
