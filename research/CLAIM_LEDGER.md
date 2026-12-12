@@ -1183,3 +1183,23 @@ For an odd \(p\mid\Gamma\) on (say) \(v=\gcd(A,B)\), M-142 gives \(v_p(\Gamma)=\
 **Literature.** Targeted searches and inspection of Roberts (2010), Leech (1981), and AMRAL common-body-diagonal work found adjacent prime-support results but no equivalent common-content versus nine-hypotenuse statement. Negative search result only; not an exhaustive priority search. The proof is an exact synthesis of M-75/M-142 and M-116/M-121/M-139/M-171.
 
 **Disposition.** Exact hand-proved cross-network separation; no new M-number, E1 conclusion, or cuboid nonexistence result. Full note: [NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK](../NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK_2026-12-11.md).
+
+## Cross-theorem scan — M-175 quotient is dependent on M-173 and M-139
+
+**Question.** Does the six-leg/nine-area quotient in M-175 add an independent global squareclass to M-173's six-leg/eighteen-object quotient?
+
+**Answer.** No. Writing \(\Pi_{18}=\Pi_A\Pi_H\), M-173 gives \([L_6/\Pi_{18}]=[NP]\), while M-139 gives \(\Pi_H=(DZ)^3\), hence \([\Pi_H]=[DZ]\). Therefore
+\[
+[L_6/\Pi_A]=[L_6/\Pi_{18}][\Pi_H]=[NPDZ],
+\]
+which is exactly M-175. The apparent second independent character is a false positive.
+
+There is nevertheless a real local decoder. For odd \(p\mid N_{\rm odd}\), put \(\ell=v_p(L_6/\Pi_{18})\bmod2\), \(h=v_p(\Pi_H)\bmod2=v_p(D)\bmod2\), and \(\omega=v_p(L_6/\Pi_A)\bmod2\). Then \(\omega=\ell+h\). On a diagonal atom \(XD\), the endpoint valuations \(x=v_p(X)\) and \(d=v_p(D)\) have odd sum; \(\ell\) is the larger endpoint's parity and \(\omega=1\) exactly when \(x>d\). Thus
+\[
+d\equiv\ell+\omega,\qquad x\equiv1+\ell+\omega\pmod2.
+\]
+The paired quotient bits recover both labelled endpoint valuation parities. Off \(N_{\rm odd}\), their difference records \(v_p(Z)\bmod2\).
+
+**Literature.** Targeted searches and inspection of Leech (1981), Roberts (2010), Plick (2017), Colman (1994), Peschmann (2026), and the AMRAL common-hypotenuse programme found adjacent cuboid/Gaussian/prime-support results but no equivalent paired quotient decoder. This is not an independent novelty claim: the global relation is forced by existing product identities, and the local decoder is its primewise interpretation. Search was not exhaustive.
+
+**Disposition.** Exact hand-proved dependency/consistency audit; no new M-number, E1 result, or cuboid obstruction. Full note: [SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md](../SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md).
