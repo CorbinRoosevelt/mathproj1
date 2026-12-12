@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Type:** exact cross-theorem product identity and primewise allocation table.  
-**Status:** hand proof from M-40, M-85, M-86, M-87, M-117, M-141, M-147, M-148, M-154, M-156, M-164, M-171, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
+**Status:** hand proof from M-40, M-41, M-44, M-85, M-86, M-87, M-117, M-141, M-148, M-154, M-156, M-164, M-171, M-172, and M-177. This is a necessary compatibility identity in the hypothetical perfect-cuboid/E1-square setting; it is not an E1 proof or a nonexistence result.
 
 ## 1. Question
 
@@ -152,7 +152,7 @@ v_p(W)=3a+d-3x.
 | balanced \(v,x_E\) or \(u,x_F\) | \(0\) | Neither E1 root | \(c_p\), all in the factor selected by \(\eta_p\) | \(3c_p\) |
 | balanced \(e,x_G\) | \(0\) | Neither E1 root | \(0\), since \(p\nmid A\) | \(3c_p\) |
 
-For the q-atoms, the first two columns follow from M-148, M-141, and M-147. Equation (2) identifies the secondary product with \(A/q_A\), giving \(\sigma_p=a-x\) on q_A and zero on q_B/q_C. For balanced primes, M-156 and its symmetric case determine the secondary sign exactly on the two A-incident atoms; the e-atom is invisible to this secondary pair. The area-normalizer column follows from (10).
+For the q-atoms, the first two columns follow from M-148, M-141, and M-41/M-44's signed Gaussian gcd allocation. Equation (2) identifies the secondary product with \(A/q_A\), giving \(\sigma_p=a-x\) on q_A and zero on q_B/q_C. For balanced primes, M-156 and its symmetric case determine the secondary sign exactly on the two A-incident atoms; the e-atom is invisible to this secondary pair. The area-normalizer column follows from (10).
 
 At every listed prime,
 \[
@@ -163,7 +163,7 @@ This is the primewise form of the global product identity (3).
 
 ## 7. The q_A two-sign refinement from M-87
 
-For \(p\mid q_A\), let \(\rho_1(p)\) be the M-38/M-41 signed Gaussian character. M-147 gives the E1-root side:
+For \(p\mid q_A\), let \(\rho_1(p)\) be the M-38/M-41 signed Gaussian character. M-41/M-44 give the E1-root side (also recorded in the q_A part of M-147's product-only refinement):
 \[
 \rho_1=+1\quad(d_{++})\Longrightarrow r_-,
 \qquad
@@ -268,7 +268,7 @@ No theorem currently proves that the balanced correction is nontrivial or nonsqu
 
 - M-40: the secondary Euclid pair is the primitive \((G,A,D)\) triangle.
 - M-117: body Gaussian activation on q_A diagonal support.
-- M-141/M-147/M-148: q_B/q_C and q_A E1-root allocation and root-product identity.
+- M-141/M-41/M-44/M-148: q_A signed root allocation, q_B/q_C root allocation, and the E1-root product identity.
 - M-154/M-156: balanced local signs and secondary factor allocation.
 - M-164/M-171/M-172/M-177: balanced-prime support, area correction, and normalizer valuation.
 - M-85/M-86: cross-triangle Euclid-factor compensation and exact matching-triangle factor placement.
