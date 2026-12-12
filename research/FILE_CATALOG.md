@@ -1,3 +1,6 @@
+## M-187 exceptional common-prime Jacobi condition
+- [Global restricted Jacobi condition](../E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md) — combines the local common-prime Hilbert formula with global reciprocity; isolates the remaining restricted character product.
+
 ## M-186 common-prime Hilbert symbol formula
 - [Common-prime leading-unit Hilbert contribution](../E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md) — exact local rational-prime Hilbert product at every odd p|NQ, conditional on E1; the remaining restricted global product is open.
 
