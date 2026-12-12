@@ -176,4 +176,4 @@ M-183 and M-185 give a symmetric primewise picture:
 - at \(p\mid Q,\ p\nmid N\), the counterexample hypothesis forces N to be a quadratic residue modulo p (and both normalized roots to be residues);
 - at common primes \(p\mid NQ\), the leading-unit p-adic conditions of M-183 apply.
 
-The coprime-stratum Hilbert product in M-184 aggregates these local data and cancels to the known mod-8 condition. M-187 shows that the full quadratic Hilbert pairing cancels even after common-prime leading units are included. Any further obstruction must use finer data than this quadratic character. No E1 proof is claimed.
+The coprime-stratum Hilbert product in M-184 aggregates these local data and cancels to the mod-8 condition required by a hypothetical counterexample. M-187 shows that the full quadratic Hilbert pairing cancels even after common-prime leading units are included. Any further obstruction must use finer data than this quadratic character. No E1 proof is claimed.
