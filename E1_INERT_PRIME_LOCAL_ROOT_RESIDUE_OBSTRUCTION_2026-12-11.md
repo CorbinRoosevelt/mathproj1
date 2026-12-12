@@ -178,7 +178,16 @@ M-181 shows that the *same* primes are absent from the two E1 root factors and f
 r_+r_-(r'-s')(r'+s')=TU_1U_2,\qquad
 (r'-s')(r'+s')=\frac{U_1U_2}{gq_A}.
 \]
-Taking p-valuations gives \(v_p(T)=0\), hence \(p\nmid D\). The only possible physical edge supports are therefore the ordinary AC edge (p|u), singleton B, or no edge support. M-117's activation table is empty in all three cases: none of the three body Gaussian representations is active at such a prime. So the inert primes tested by M-181 are outside H and J, outside the E1 root factors, and outside the active body-Gaussian support, even though M-180 routes their weighted K± valuation.
+Taking p-valuations gives \(v_p(T)=0\), hence \(p\nmid D\). The only possible physical edge supports are therefore the ordinary AC edge (p|u), singleton B, or no edge support. M-117's activation table is empty in all three cases: none of the three body Gaussian representations is active at such a prime. So the inert primes tested by M-181 are outside H and J, outside the E1 root factors, and outside the active body-Gaussian support, even though M-180 routes their weighted K± valuation. They are also outside M-171's balanced set \(\mathcal P_{\rm bal}\): in the ordinary-AC case \(p\mid u\) but \(p\nmid x_F=W_2/q_B\); in the singleton-B and no-edge-support cases none of the balanced atoms is divisible by p. Hence \(p\nmid\mathfrak b_{\rm area}\). The M-142 normalizer has the exact remaining valuation
+\[
+v_p(W)=
+\begin{cases}
+3v_p(u),&p\mid u\quad(\text{ordinary AC}),\\
+3v_p(B),&p\mid B\quad(\text{singleton B}),\\
+0,&\text{no edge support}.
+\end{cases}
+\]
+So these are unbalanced edge/singleton/no-support contributions, not part of the balanced-prime correction.
 
 The next global target is to combine (4) over the selected prime ideals of \(W_2-V_2\sqrt2\), while incorporating the p≡1 factors and the 2-adic term. The bounded survivors show that the p≡7 conditions alone are not sufficient. No E1 proof or perfect-cuboid nonexistence result is claimed.
 
