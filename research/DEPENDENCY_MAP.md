@@ -4,7 +4,7 @@ M-183/M-185/M-186 compute every odd local Hilbert contribution for (γ,θ). The 
 
 ## M-186: common-prime Hilbert symbol formula
 
-M-183's p-adic leading-unit conditions determine the Hilbert-symbol product at every odd p|NQ. With s=vₚ(Q), e=vₚ(N), the contribution is 1 for p|R and s<e, and otherwise (H/W₁|p)^s. The remaining task is to evaluate the restricted product over common primes together with M-184's dyadic and q|H terms. Exact proof: E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md.
+M-183's p-adic leading-unit conditions determine the Hilbert-symbol product at every odd p|NQ. With s=vₚ(Q), e=vₚ(N), the contribution is 1 for p|R and s<e, and otherwise (H/W₁|p)^s. By M-187, the exceptional case has even s by E1, so the full product including M-184's dyadic and q|H terms cancels to the known mod-8 identity. Exact proof: E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md.
 
 ## M-185 — paired residue obstruction at primes of Q=a⁴+b⁴
 
