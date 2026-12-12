@@ -1,3 +1,6 @@
+## M-182 inert-prime fifth-Kummer affine parity crosswalk
+- [M-182 local parity compatibility](../E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md) — under E1, the M-180 K± selector is exactly the M-91 affine prediction for the fifth Kummer vector's local valuation parity; no new obstruction, unit-character gap remains.
+
 ## M-181 inert-prime local square obstruction
 - [E1 root residues at p≡7 mod8 dividing V₂²−U₂²](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) — proves p∤H R L and derives the necessary two-root Legendre condition; under E1, M-178 forces p∤D and M-117 gives empty body-Gaussian activation. Includes the Q(√2) prime-ideal formulation and bounded evidence.
 - [Exact parameter-bound audit script](../e1_inert_prime_local_square_sieve.py) — enumerates primitive opposite-parity pairs, tests Master-Hits, factors N, and applies the inert-prime residue conditions without third-party packages.
@@ -1090,5 +1093,4 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## M-177 balanced-prime / eighteen-triangle visibility crosswalk
 - [M-177 and its secondary-Euclid refinement](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) — a balanced prime is invisible to the six-leg product and E1 roots but visible in the eighteen-object squareclass iff c is odd; M-171/M-172 additionally force v_p(W)=3c, matching the parity of the sign-selected secondary Euclid factor of valuation c. The 81-entry correction instead has parity min(2c,alpha). Refinement: M-171/M-172 force v_p(W)=3c, three times the selected secondary Euclid factor valuation c. Conditional prime-local crosswalk; no global obstruction.
 
-| `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity, corrected A-incident balanced selectors, and q_A three-network sign map via M-85/M-86/M-87 | M-40, M-41/M-44, M-79, M-85, M-86, M-87, M-117, M-141, M-142, M-148, M-154, M-156, M-164, M-171, M-172, M-177 || `E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md` | M-182 exact local compatibility theorem: the M-180 inert K± selector equals the M-91 affine fifth-Kummer valuation-parity prediction; no new obstruction, unit-character gap remains |
-
+| `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity, corrected A-incident balanced selectors, and q_A three-network sign map via M-85/M-86/M-87 | M-40, M-41/M-44, M-79, M-85, M-86, M-87, M-117, M-141, M-142, M-148, M-154, M-156, M-164, M-171, M-172, M-177 |
