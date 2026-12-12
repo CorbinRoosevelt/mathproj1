@@ -1,3 +1,7 @@
+## E1 three-atom signed root-excess formula
+
+Added [E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md](../E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md). The signed-channel formulas close the qA accounting gap: for p|qA, exactly one of d++, d+-, d-+ contains p (d-- is excluded), and that channel carries the full v_p(g). M-147 selects r- for d++ and r+ for d+-/d-+. Since r+r-=gq_AT, the selected root has valuation v_p(g)+v_p(qA)+v_p(T), so its excess beyond qA is exactly v_p(g)+v_p(T). For p|qB or qC, M-141 gives excess max(v_p(T)-v_p(qX),0)=v_p(T/gcd(qX,T)). This is the exact three-atom root-excess law. It does not force a contradiction, prove E1, or prove nonexistence.
+
 ## E1-root excess / residual body-content crosswalk
 
 Added [E1_ROOT_EXCESS_RESIDUAL_BODY_CONTENT_CROSSWALK_2026-12-11.md](../E1_ROOT_EXCESS_RESIDUAL_BODY_CONTENT_CROSSWALK_2026-12-11.md). For (pmid q_Bq_C), M-141 gives (v_p(r_+r_-)=d-x), with the full exponent on exactly one root, while (v_p(Delta_X)=min(x,d-x)). Hence (v_p(T/Delta)=max(d-2x,0)=max(v_p(r_{\epsilon})-v_p(q_X),0)): the six-vs-nine residual is precisely the positive E1-root excess beyond the physical atom. For (q_A), M-147 allocates the full atom among signed channels but (gcd(q_A,r_+r_-)=q_A), and the total root valuation includes the (g)-factor; no exact excess formula follows yet. Targeted literature search found no matching residual-root-excess identity. This is an exact two-atom bridge and a precise qA proof gap, not an E1 or nonexistence result.
