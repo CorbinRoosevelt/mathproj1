@@ -142,3 +142,6 @@ The package's height normalization must be checked against the standard global d
 4. certify the retained finite polynomial coefficients and precision propagation.
 
 The argument does not give the exact value of \(v_p(\alpha)\), does not replace the finite-precision certificate, and does not by itself prove the complete height-tail proposition. The adaptive cutoff in [doc 66](66_scalar_valuation_adaptive_tail_cutoff.md) remains available if the final normalization audit changes the scalar budget.
+
+
+The arithmetic factorizations, the exact \(2\)-adic invariant valuations, and the four finite-field point counts are checked by [scripts/check_38_29_p_integrality_data.py](../scripts/check_38_29_p_integrality_data.py). That script intentionally does not claim to run Tate's algorithm or evaluate a p-adic height; the reduction-type and denominator argument is the mathematical step recorded above.
