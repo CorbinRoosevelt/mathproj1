@@ -4,7 +4,7 @@
   "snapshot_branch": "main",
   "snapshot_commit": "408fec3f24184f0f12f93b648af3c7ae446c2c3b",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 253,
+  "count": 254,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1608,6 +1608,13 @@
       "size_bytes": 2563,
       "kind": "verification_script",
       "description": "Exhaustive bounded audit of the weighted valuation-leader star profile."
+    },
+    {
+      "path": "S4_PHYSICAL_K4_GENUS_FIVE_CHARACTER_MODULE_CROSSWALK_2026-12-11.md",
+      "blob_sha": "aa65a801f38897482df92f54563102e15b0915ed",
+      "size_bytes": 9781,
+      "kind": "research_note",
+      "description": "Cross-theorem S4 permutation-module identification between the six physical K4 atoms and six genus-five divisor characters; records the branch-inertia obstruction to a full deck-cover lift."
     }
   ],
   "files": [
