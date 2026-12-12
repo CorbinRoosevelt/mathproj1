@@ -64,7 +64,7 @@ For the sharper (7\pmod8) parity, M-111 proves (V^2-U^2\equiv-1\pmod8) when (C>A
 The Gaussian consequence is important but limited. A prime (p\equiv7\pmod8) is (3\pmod4), hence inert in \(\mathbb Z[i]\). It cannot be assigned to one of the split Gaussian prime/conjugate-prime orientation choices used in the six-Gaussian generator. When (C>A), the exceptional fifth-half pair therefore has a nontrivial inert-Gaussian squareclass component. This is a genuine extra channel that must be retained in any joint fifth-half/Gaussian descent.
 
 However:
-- M-92 does not say that every (7\pmod8) divisor is coprime to (B); the inert component is not automatically disjoint from the B-star.
+- M-92 alone does not say that every (7\pmod8) divisor is coprime to B. M-180 later shows that if such a prime divides B, it is singleton-B and therefore lies in none of the B-star atoms (v,e,q_B): it may divide the edge B, but not its atom content.
 - M-111 alone does not say that a (7\pmod8) prime divides (N=\operatorname{sf}(ABCD/2)), any one of the six physical atoms, or a specified Euclid factor. M-180/M-181 later show that these primes avoid all q-atoms and the E1 root factors; under E1, M-178 forces them off D as well.
 - M-111 alone gives only aggregate parity and does not assign a prime to (K_+) rather than (K_-); M-180 later supplies an exact primewise signed selector for every p≡7 dividing (V²−U²).
 - The (1\pmod8) split-prime contribution has no corresponding parity law here.
