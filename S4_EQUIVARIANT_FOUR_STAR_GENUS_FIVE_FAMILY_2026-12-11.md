@@ -103,7 +103,7 @@ The full group (widetilde G) acts on this disjoint union and on its projection t
 [
 widetilde G/Kcong S_4,
 ]
-and is the natural permutation action on the four vertices. The action on the fibers retains the sign-kernel/deck transformations.
+and is the natural permutation action on the four vertices. The action on the fibers retains the sign-kernel sign automorphisms; these can include root sign changes and the base involution, so they need not be trivial on cohomology.
 
 On the smooth locus, each fiber has genus five, so the direct sum of first cohomology local systems
 [
