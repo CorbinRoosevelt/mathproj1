@@ -134,4 +134,4 @@ M-184's coprime-stratum calculation has no common-prime terms. M-186 supplies th
 \]
 where \(\mathcal C\) consists of every p|L and those p|R for which \(v_p(N)\le v_p(Q)\). The p|R, \(v_p(Q)<v_p(N)\) terms are 1.
 
-This is an exact formula, not yet a contradiction. To close the global reciprocity argument one must evaluate this restricted Jacobi character, include the dyadic and q|H terms, and determine whether the resulting condition is independent of the existing mod-8 identity. No E1 proof is claimed.
+M-187 performs the global assembly: after the dyadic and q|H terms are included, the known unrestricted product cancels to the mod-8 identity and leaves the exceptional-prime Jacobi condition. That restricted product is still not evaluated structurally. No E1 proof is claimed.
