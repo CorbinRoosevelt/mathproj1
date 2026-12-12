@@ -1,5 +1,5 @@
 ## M-187 — exceptional common-prime Jacobi condition
-- [Proof note](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md) — global reciprocity reduces to a restricted Jacobi product over the exceptional p|Q,R with vₚ(Q)<vₚ(N) primes; bounded examples all satisfy it.
+- [Proof note](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md) — global reciprocity, including common primes, collapses to the known mod-8 identity because the apparent exceptional factors have even exponent by E1; this Hilbert pairing gives no new obstruction.
 
 ## M-186 — common-prime Hilbert symbol formula
 - [Proof note](E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md) — computes the local Hilbert contribution at every odd common prime p|NQ from the E1 leading units. The remaining global restricted product is unresolved.
