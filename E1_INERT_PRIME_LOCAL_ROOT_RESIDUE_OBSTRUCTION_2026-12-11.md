@@ -140,17 +140,17 @@ This places the inert-prime E1 test on the prime ideals selected by the factoriz
 
 The companion script e1_inert_prime_local_square_sieve.py enumerates primitive opposite-parity Euclid pairs with each parameter at most 100, tests the master-square condition exactly, factors N by trial division, and applies (2) at every p≡7 mod8 dividing N.
 
-| Exact bounded test | Count |
-|---|---:|
-| Primitive Euclid pairs | 2,040 |
-| Master-Hits | 270 |
-| Master-Hits with at least one p≡7 mod8 dividing N | 264 |
-| Master-Hits with no such inert prime | 6 |
-| Fail the weaker product condition (3) somewhere | 222 |
-| Pass the weaker product condition everywhere | 42 |
-| Fail the full two-root condition (2) somewhere | 250 |
-| Pass the full two-root condition everywhere | 14 |
-| Pass (3) but fail the full condition (2) | 28 |
+| Exact bounded test | Bound 100 | Bound 150 |
+|---|---:|---:|
+| Primitive Euclid pairs | 2,040 | 4,582 |
+| Master-Hits | 270 | 462 |
+| Master-Hits with at least one p≡7 mod8 dividing N | 264 | 452 |
+| Master-Hits with no such inert prime | 6 | 10 |
+| Fail the weaker product condition (3) somewhere | 222 | 362 |
+| Pass the weaker product condition everywhere | 42 | 90 |
+| Fail the full two-root condition (2) somewhere | 250 | 424 |
+| Pass the full two-root condition everywhere | 14 | 28 |
+| Pass (3) but fail the full condition (2) | 28 | 62 |
 
 The 14 survivors are survivors of this *local test only*, not E1 solutions. For example,
 \[
