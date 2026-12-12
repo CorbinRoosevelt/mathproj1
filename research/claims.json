@@ -14,6 +14,30 @@
   ],
   "claims": [
     {
+      "id": "M-176",
+      "statement": "For a balanced master-tuple prime p with p|v,x_E and c=v_p(v)=v_p(A)=v_p(B)>0, alpha=v_p(x_E)>0, the M-171 correction exponent in the 81-entry area-hypotenuse cross-gcd energy is beta_p=12 min(c,alpha)+3 min(2c,alpha), so beta_p is odd exactly when alpha is odd and alpha<=2c. At the same prime M-164 gives p outside N_odd, six-leg valuation 2c, p absent from both E1 Brahmagupta roots, and valuation c in exactly one secondary Euclid factor r'-s' or r'+s'. Thus E1-root blindness does not imply cross-energy squareclass blindness; the 81-entry correction detects p under the stated threshold.",
+      "status": "hand_proof_in_scope",
+      "scope": "Prime-local crosswalk for a balanced ordinary-edge/normalized-face-hypotenuse prime in a hypothetical primitive perfect cuboid satisfying the M-164 balanced master-tuple hypotheses. It does not establish global realization of the prime, global nonsquareness of the correction, E1, or cuboid existence/nonexistence.",
+      "evidence": "Compose M-164's balanced profile and E1-root/secondary-Euclid allocation with M-171's exact area vector (0,c,c,c,c,c+alpha,0,0,2c), three hypotenuse columns of valuation alpha, and correction exponent beta_p=12 min(c,alpha)+3 min(2c,alpha). Modulo 2, beta_p=min(2c,alpha), which is odd iff alpha is odd and alpha<=2c. The Euler-brick local model (85,720,132), p=5, c=alpha=1, gives beta_p=15 and total 81-energy valuation 18; it is not a perfect cuboid.",
+      "depends_on": [
+        "M-153",
+        "M-154",
+        "M-164",
+        "M-171"
+      ],
+      "source_files": [
+        "BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md",
+        "BALANCED_PRIME_EVEN_SUPPORT_VISIBILITY_SIGNATURE_2026-12-11.md",
+        "CORRECTED_NINE_TRIANGLE_AREA_HYPOTENUSE_CROSS_GCD_ENERGY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No genuine perfect cuboid is known to realize the balanced master-tuple prime profile.",
+        "The Euler-brick example verifies the local profile only, not the body-diagonal square condition.",
+        "The literature check was targeted, not exhaustive; no absolute priority claim.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-171",
       "statement": "For every hypothetical primitive positive perfect cuboid, the 81-entry product C of gcds between the nine primitive triangle areas and nine primitive hypotenuses is D^9*Omega^9*Delta^4*Z^3*R^4*B, where B is the product over primes p shared by one ordinary atom (v,u,e) and its corresponding normalized face hypotenuse (x_E,x_F,x_G), with exponent 12 min(c_p,alpha_p)+3 min(2c_p,alpha_p). At such a prime the area valuation vector is (0,c,c,c,c,c+alpha,0,0,2c), the hypotenuse vector has exactly three entries alpha, and the cross-energy valuation is 12 min(c,alpha)+3 alpha+3 min(2c,alpha). Thus M-143's uncorrected formula is the special case B=1; the corrected squareclass is sf(D*Omega*Z*B).",
       "status": "hand_proof_in_scope",
