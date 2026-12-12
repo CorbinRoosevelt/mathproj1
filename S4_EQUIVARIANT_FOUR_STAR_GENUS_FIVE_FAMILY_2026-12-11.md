@@ -116,6 +116,17 @@ has rank $4\cdot 2\cdot5=40$ and is $\widetilde G$-equivariant. Its four summand
 
 **Important precision:** Stoll–Testa give an extension $\widetilde G\to S_4$, not a stated splitting. Therefore what is proved is an action of $\widetilde G$ on the total local system whose permutation on the four summands factors through $S_4$. I do not claim a standalone $S_4$ action on the total cohomology local system unless the extension is shown to split or the kernel action is quotiented out. This is the correct resolution of the earlier single-fiber branch-inertia obstruction.
 
+### Deck-character decomposition of each rank-ten summand
+
+For a fiber with parameters $(A,C,F)$, the nontrivial deck characters split the first cohomology as
+$
+H^1(C_B,\mathbb Q_\ell)
+=
+H^1(E_{AC})\oplus H^1(E_{AF})\oplus H^1(E_{CF})
+\oplus H^1(C_{ACF}),
+$
+with dimensions $2+2+2+4=10$. The three weight-one characters have rational quotient genus zero and contribute no $H^1$; the three weight-two characters give the pairwise elliptic quotients; the triple character gives the genus-two quotient. This is the character decomposition already underlying M-89/M-90, now interpreted fiberwise in the relative family. The three elliptic summands are permuted when the star's three incident triangles are permuted; the genus-two summand is the distinguished triple-character part. This describes the deck decomposition, not a representation of the full stabilizer on one generic fiber (the stabilizer moves the base point).
+
 ## 5. What this gives, and what it does not
 
 **Established construction**
