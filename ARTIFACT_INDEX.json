@@ -2,9 +2,9 @@
   "schema_version": "1.2",
   "updated": "2026-12-11",
   "snapshot_branch": "main",
-  "snapshot_commit": "408fec3f24184f0f12f93b648af3c7ae446c2c3b",
+  "snapshot_commit": "24f7f8940120fd6c26c0106192e9368ed64fb0d8",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
-  "count": 255,
+  "count": 256,
   "artifacts": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -41,6 +41,13 @@
       "blob_sha": "324f508655d33fdafa69f22dc3bf15e4a8f29d26",
       "size_bytes": 8258,
       "kind": "transcript_or_notes"
+    },
+    {
+      "path": "X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md",
+      "blob_sha": "33c6a47519b330ea73c6a159ec451e89cd4fc739",
+      "size_bytes": 7421,
+      "kind": "research_note",
+      "description": "Literature crosswalk to the cuboid surface's X(8)×X(8) quotient and exact branch-involution test distinguishing the displayed modular and master-fiber (Z/2)^3 covers."
     },
     {
       "path": "adjudicate_80_33.py",
