@@ -90,7 +90,7 @@ At q|H, both \(\alpha\) and \(\theta\) are q-units, while \(v_{\mathfrak q}(\gam
 \left(\frac{N_{K/\mathbb Q}(\theta)}q\right)^{v_q(H)}
 =\left(\frac{-N}{q}\right)^{v_q(H)}.
 \]
-Thus the total q|H contribution is \((-N/H)\).
+Thus the total q|H contribution is \((-N/H)\). This calculation also covers inert primes of \(K\), not just split ones: q is unramified in \(K\); if q is inert, the unique residue field is \(\mathbb F_{q^2}\), and its quadratic character on the residue of \(\theta\) is the Legendre character of its norm \(N_{K/\mathbb Q}(\theta)=-N\) in \(\mathbb F_q\). If q splits, multiplying the two local symbols gives the same norm character. Hence the stated factor \((-N/q)^{v_q(H)}\) is valid in either splitting case.
 
 At all other odd primes both entries are units, so the Hilbert symbol is 1. At the real places \(\gamma\) is totally positive, so the infinite contribution is 1. The dyadic contribution is (4). Hilbert reciprocity therefore gives the necessary identity
 \[
