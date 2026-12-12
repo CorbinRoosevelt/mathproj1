@@ -224,3 +224,6 @@ The implementation-level literature supplement has been reconciled against the f
 
 
 - [M-175: six matching legs / nine primitive areas quotient orientation crosswalk](SIX_LEG_NINE_AREA_QUOTIENT_ORIENTATION_CROSSWALK_2026-12-11.md) — the exact squareclass \([L_6/\Pi_A]=[NPDZ]\); on odd physical-support primes it distinguishes edge-leading from D-leading diagonal atoms, and it gives the balanced-prime parity \(c+\alpha\) outside \(N_{\rm odd}\). Exact cross-theorem identity; no E1 or nonexistence conclusion.
+
+
+- [Edge prime counts versus squarefree support false-positive audit](EDGE_PRIME_COUNTS_VERSUS_SQUAREFREE_SUPPORT_FALSE_POSITIVE_AUDIT_2026-12-11.md) — scanning early M-11/M-18/M-25 against late M-173 shows that edge-prime lower bounds do not force many primes into N: equal-parity primes in physical gcd atoms count on both edges but disappear from the squarefree support. Exact valuation-level non-implication; no cuboid counterexample or E1 conclusion.
