@@ -1,3 +1,6 @@
+## X(8) diagonal quotient cohomology and B-star novelty audit
+- [Exact Künneth/Picard ledger and fibration novelty correction](../X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md) — computes the (28+2) invariant cohomology split, 14 tensor algebraic classes, 48 exceptional classes, and identifies B-star fibers with known Stoll–Testa rank-three-quadric genus-five fibrations.
+
 ## X(8) product quotient / B-star cover comparison
 - [Modular product quotient, cover distinction, and uniform non-CM test](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md) — the cuboid surface is linked to X(8)×X(8); displayed master-fiber and X(8) covers differ; every primitive Pythagorean master fiber has non-CM elliptic pair-quotients and hence cannot have Jacobian isogenous to J(X(8)). Does not rule out selected-factor correspondences or an E1 obstruction.
 
