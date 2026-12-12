@@ -77,7 +77,23 @@ For example, at (p=7), the integer data are ((A,B,C)=(2,7,16)), and
 ]
 Modulo (7), these are ((4,4,1,1)); choose (E\equiv2), (G\equiv5). The same valuation calculation gives (v_7(E+G)=1).
 
-## 4. What this rules out—and what it does not
+## 4. A necessary congruence for any integral realization
+
+The same calculation gives a genuine restriction on a hypothetical integer Euler brick or perfect cuboid. If an odd singleton-(B) prime satisfies (p\mid E+G), then
+[
+p\mid A^2-C^2,
+]
+so (C\equiv\pm A\pmod p). Since (p\nmid A,B,D) and (p\mid B),
+[
+D^2=A^2+B^2+C^2\equiv A^2+C^2\equiv2A^2\pmod p.
+]
+As (A,D) are nonzero modulo (p), this forces
+[
+\boxed{\left(\frac2p\right)=1,\quad p\equiv\pm1\pmod8.}
+]
+Thus primes (p\equiv3,5\pmod8) cannot carry the odd singleton-(B) character in an integral cuboid. The (p\equiv\pm1\pmod8) local family above shows that this necessary congruence is sharp at the level of the four local square equations.
+
+## 5. What this rules out—and what it does not
 
 This family proves that no argument based only on:
 - singleton-(B) support at one odd prime;
