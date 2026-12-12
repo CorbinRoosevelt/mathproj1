@@ -1,5 +1,5 @@
 ## M-181 inert-prime local square obstruction
-- [E1 root residues at p≡7 mod8 dividing V₂²−U₂²](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) — proves p∤H R L and derives the necessary two-root Legendre condition; gives the Q(√2) prime-ideal formulation and carefully bounded evidence.
+- [E1 root residues at p≡7 mod8 dividing V₂²−U₂²](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) — proves p∤H R L and derives the necessary two-root Legendre condition; under E1, M-178 forces p∤D and M-117 gives empty body-Gaussian activation. Includes the Q(√2) prime-ideal formulation and bounded evidence.
 - [Exact bound-100 audit script](../e1_inert_prime_local_square_sieve.py) — enumerates primitive opposite-parity pairs, tests Master-Hits, factors N, and applies the inert-prime residue conditions without third-party packages.
 
 ## M-180 inert-prime / fifth-half weighted-sign routing
