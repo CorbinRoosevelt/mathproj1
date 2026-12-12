@@ -1038,3 +1038,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Six-leg / 81-entry cross-gcd energy squareclass crosswalk
 - [Cross-era squareclass identity](../SIX_LEG_81_CROSS_GCD_ENERGY_SQUARECLASS_CROSSWALK_2026-12-11.md) — compares M-107/M-175's six normalized matching-leg product with M-171's corrected 81-entry area–hypotenuse gcd energy. The quotient class is \([2ND\Omega Z\mathcal B]\); at a balanced prime its parity is \(\alpha+\min(2c,\alpha)\), vanishing for \(\alpha\le2c\) and retaining \(\alpha\) above the threshold. Exact dependent crosswalk, not a new M-number or obstruction; targeted literature search found no equivalent formulation.
+
+
+## Fifth-half inert channel / face-overlap separation
+- [Inert exceptional support misses pairwise face-overlap core](../FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md) — M-111's orientation-forced (7\bmod8) squareclass in (V^2-U^2) is coprime to M-124's pairwise face-overlap product (R=r_{EF}r_{EG}r_{FG}), because M-133 forces all prime divisors of (R) to be (1\bmod8). The inert component is nontrivial iff (C>A); split (1\bmod8) overlap remains unresolved. Cross-theorem corollary; no new M-number or obstruction.
