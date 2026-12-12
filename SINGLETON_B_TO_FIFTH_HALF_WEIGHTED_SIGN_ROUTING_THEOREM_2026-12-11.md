@@ -1,130 +1,153 @@
-# Exceptional sum/difference routing into the fifth-half weighted Kummer pair
+# Inert-prime routing into the fifth-half weighted Kummer pair
 
 **Date:** 2026-12-11  
 **Claim:** M-180  
-**Status:** exact prime-local crosswalk between M-179's \([E+G]\) character and M-90's exceptional weighted pair \(VE\pm UG\). It refines the local character data but does not produce a global E1 obstruction.
+**Status:** exact prime-local signed selector plus a global parity corollary for every hypothetical primitive perfect cuboid. It refines M-111 by assigning each inert prime to exactly one of the two fifth-half weighted factors. It is not an E1 obstruction.
 
 ## 1. Setup
 
-Assume the physical right-triangle relations of a hypothetical primitive cuboid:
+Assume a hypothetical primitive perfect cuboid with odd edge \(A\), even edges \(B,C\), face diagonals \(E,F,G\), and body diagonal \(D\). Put
 \[
-E^2=A^2+B^2,\qquad G^2=B^2+C^2.
+u=\gcd(A,C),\qquad U=A/u,\qquad V=C/u,\qquad W=F/u.
 \]
-Let
+Then \((U,V,W)\) is a primitive Pythagorean triple, so
 \[
-u=\gcd(A,C),\qquad U=A/u,\qquad V=C/u,
+\gcd(U,V)=1,\qquad W^2=U^2+V^2.
 \]
-and define the fifth-half weighted forms
+The fifth-half weighted forms are
 \[
 K_+=VE+UG,\qquad K_-=VE-UG.
 \]
-The exact M-90 product identity is
+M-90 gives the exact product identity
 \[
-\boxed{K_+K_-=(V^2-U^2)B^2
-=\frac{C^2-A^2}{u^2}B^2.}
+\boxed{K_+K_-=(V^2-U^2)B^2.}
 \tag{1}
 \]
 
-Take an odd prime satisfying the unit-support hypotheses
+The physical face equations also give
 \[
-p\nmid ACEG,\qquad p\mid A^2-C^2.
+\boxed{(E+G)(E-G)=E^2-G^2=A^2-C^2=u^2(U^2-V^2).}
 \tag{2}
 \]
-Then \(p\nmid uAC\), and \(E,G\) are p-adic units. Singleton-B primes from M-179, where additionally \(p\mid B\) and \(p\nmid D\), are an important special case; the signed routing itself does not require \(p\mid B\) or \(p\nmid D\).
 
-## 2. The signed selector theorem
+## 2. Signed selector theorem
 
-**Theorem (M-180).** For every odd prime with \(p\nmid ACEG\) and \(p\mid A^2-C^2\), there are unique signs
+**Theorem (M-180).** Let \(p\) be an odd prime such that
 \[
-\kappa,\sigma\in\{+1,-1\}
+p\mid U^2-V^2,\qquad p\nmid EG.
+\tag{3}
 \]
-such that
+Since \(\gcd(U,V)=1\), there is a unique \(\kappa\in\{+1,-1\}\) with
 \[
-A\equiv\kappa C\pmod p,\qquad
+U\equiv\kappa V\pmod p.
+\]
+By (2) and \(p\nmid EG\), exactly one of \(E+G,E-G\) is divisible by \(p\). Define \(\sigma\in\{+1,-1\}\) by
+\[
+E\equiv-\sigma G\pmod p
+\quad
 \begin{cases}
-E\equiv-G\pmod p,&\sigma=+1,\\
-E\equiv G\pmod p,&\sigma=-1.
+\sigma=+1 &\Longleftrightarrow p\mid E+G,\\
+\sigma=-1 &\Longleftrightarrow p\mid E-G.
 \end{cases}
 \]
-Exactly one of \(E+G,E-G\) is divisible by \(p\), and exactly one of \(K_+,K_-\) is divisible by \(p\). The selector is
+Then exactly one of \(K_+,K_-\) is divisible by \(p\), with selector
 \[
 \boxed{
 \begin{array}{c|cc}
 & p\mid E+G\ (\sigma=+1)&p\mid E-G\ (\sigma=-1)\\ \hline
-p\mid A-C\ (\kappa=+1)&K_+&K_-\\
-p\mid A+C\ (\kappa=-1)&K_-&K_+
+p\mid U-V\ (\kappa=+1)&K_+&K_-\\
+p\mid U+V\ (\kappa=-1)&K_-&K_+
 \end{array}}
-\tag{3}
-\]
-The selected weighted factor carries the entire p-adic valuation in (1):
-\[
-\boxed{
-v_p(K_{\mathrm{sel}})
-=2v_p(B)+v_p(V^2-U^2)
-=2v_p(B)+v_p(E+G)+v_p(E-G).
-}
 \tag{4}
 \]
-The unselected weighted factor is a p-unit. In particular, the parity of the selected weighted factor is the parity of the *signed sum/difference pair* \((E+G)(E-G)\), not just the M-179 coordinate \(E+G\).
-
-**Proof.** Since \(p\mid A^2-C^2\), and \(p\nmid AC\) with p odd, exactly one of \(A-C,A+C\) is divisible by p; this defines \(\kappa\). Also
+The selected factor carries the full p-adic valuation in (1):
 \[
-(E+G)(E-G)=E^2-G^2=A^2-C^2,
+\boxed{
+v_p(K_{\rm sel})=2v_p(B)+v_p(U^2-V^2).
+}
+\tag{5}
 \]
-and \(E,G\) are units, so exactly one of \(E+G,E-G\) is divisible by p; this defines \(\sigma\). Using \(A\equiv\kappa C\) and \(E\equiv-\sigma G\), calculate directly:
+In particular,
 \[
-K_+=\frac{CE+AG}{u}\equiv\frac{C}{u}(\kappa-\sigma)G,\qquad
-K_-=\frac{CE-AG}{u}\equiv-\frac{C}{u}(\kappa+\sigma)G\pmod p.
+\boxed{
+v_p(K_{\rm sel})\equiv
+v_p(E+G)+v_p(E-G)\pmod2.
+}
+\tag{6}
 \]
-Thus \(K_+\) is divisible exactly when \(\sigma\kappa=+1\), and \(K_-\) exactly when \(\sigma\kappa=-1\), giving (3). This argument uses only \(p\nmid ACEG\), not the singleton-B support label. Since the other factor is a unit, taking valuations in (1) gives
+
+**Proof.** The coprimality of \(U,V\) and \(p\mid U^2-V^2\) imply \(p\nmid UV\), so \(\kappa\) is well-defined. Equation (2), together with \(p\nmid EG\), shows that exactly one of \(E+G,E-G\) is divisible by \(p\), so \(\sigma\) is well-defined. Reducing the weighted forms modulo \(p\),
 \[
-v_p(K_{\mathrm{sel}})=v_p(V^2-U^2)+2v_p(B).
+\begin{aligned}
+K_+&=VE+UG\equiv V(E+\kappa G)
+\equiv V(\kappa-\sigma)G,\\
+K_-&=VE-UG\equiv V(E-\kappa G)
+\equiv -V(\sigma+\kappa)G.
+\end{aligned}
 \]
-As p is coprime to u, \(v_p(V^2-U^2)=v_p(A^2-C^2)\), and the product identity for \(E\pm G\) gives (4). \(\square\)
-
-## 3. Relation to the M-179 exceptional character
-
-M-179's singleton-B character is
+Since \(V,G\) are p-units, \(K_+\) is divisible exactly when \(\kappa=\sigma\), and \(K_-\) exactly when \(\kappa=-\sigma\). Thus exactly one factor is divisible, as in (4). Taking valuations in (1) gives (5). Finally (2) gives
 \[
-\eta_B(p)=v_p(E+G)\pmod2.
+v_p(E+G)+v_p(E-G)=2v_p(u)+v_p(U^2-V^2),
 \]
-M-180 sharpens its interpretation:
+whose parity is \(v_p(U^2-V^2)\); combining with (5) proves (6). \(\square\)
 
-- On the \(E+G\) branch, \(\eta_B(p)\) is the parity of \(K_+\) if \(A\equiv C\pmod p\), and of \(K_-\) if \(A\equiv-C\pmod p\).
-- On the complementary \(E-G\) branch, \(\eta_B(p)=0\), but the selected weighted factor can still have odd valuation. Thus M-90's weighted pair records the combined parity of \(E+G\) and \(E-G\), while M-179 singles out only the plus branch.
-- If \(p\nmid A^2-C^2\) and \(p\mid B\), then exactly one of \(K_+,K_-\) has valuation \(2v_p(B)\), which is even. If also \(p\nmid B\), both weighted factors are p-units. The signed selector in (3) is only needed on the exceptional support \(p\mid A^2-C^2\).
+## 3. Every \(7\bmod8\) exceptional prime is covered
 
-Since p divides \(V^2-U^2\), the Euclid identity \(W^2=U^2+V^2\) gives
+**Corollary.** For a primitive cuboid, if \(p\equiv7\pmod8\) and \(p\mid U^2-V^2\), then \(p\nmid EG\). Hence M-180 applies to *every* \(7\bmod8\) prime in M-111's exceptional factor, not merely to the singleton-B subcase.
+
+**Proof.** We have \(p\nmid UV\) because \(\gcd(U,V)=1\). Suppose \(p\mid E\). From \(E^2=A^2+B^2\), if \(p\mid B\) then \(p\mid A\). Since \(p\nmid U\), \(p\mid A=uU\) implies \(p\mid u\), hence \(p\mid C=uV\); this would make \(p\) divide all three edges \(A,B,C\), contradicting primitiveness. Thus \(p\nmid B\). If \(p\mid A\), the same argument gives \(p\mid C\), and then \(E^2\equiv B^2\not\equiv0\pmod p\), a contradiction. So \(A,B\) are p-units and \(A^2\equiv-B^2\pmod p\), which would make \(-1\) a quadratic residue. This is impossible for \(p\equiv3\pmod4\). Thus \(p\nmid E\). The argument for \(G\) is identical with \(C\) in place of \(A\). \(\square\)
+
+## 4. Global inert-prime parity, now assigned to individual factors
+
+M-111 proves
 \[
-W^2\equiv2U^2\pmod p,
+\sum_{p\equiv7\ (8)}v_p(U^2-V^2)
+\equiv \mathbf 1_{\{C>A\}}\pmod2.
 \]
-so \((2/p)=1\) and \(p\equiv1,7\pmod8\), in agreement with M-90/M-111.
+By the corollary, every prime in this sum has a unique selected factor \(K_{\rm sel(p)}\). Equation (5) therefore gives the sharpened global statement
+\[
+\boxed{
+\sum_{p\equiv7\ (8)}v_p(K_{\rm sel(p)})
+\equiv \mathbf 1_{\{C>A\}}\pmod2.
+}
+\tag{7}
+\]
+The \(2v_p(B)\) terms vanish modulo 2. Thus:
 
-## 4. Local controls for both selector branches
+- If \(C>A\), at least one \(p\equiv7\pmod8\) divides its selected weighted factor \(K_+\) or \(K_-\) to odd exponent.
+- If \(C<A\), the total selected inert-prime exponent is even.
+- At each such prime, (4) specifies which of \(K_+\) and \(K_-\) receives the valuation.
 
-Both entries in the first column of (3) occur in p-adic singleton-B data with the primitive cuboid parity pattern. At p=7:
+Every \(p\equiv7\pmod8\) here is inert in \(\mathbb Q(i)\) and split in \(\mathbb Q(\sqrt2)\). This is the same exceptional channel isolated by M-90/M-111, now resolved prime by prime into the two signed weighted factors.
 
-| Data | \(A\equiv C\) branch | \(A\equiv-C\) branch |
-|---|---:|---:|
-| \((A,B,C)\) | \((1,14,8)\) | \((1,14,6)\) |
-| \((E^2,F^2,G^2,D^2)\bmod7\) | \((1,2,1,2)\) | \((1,2,1,2)\) |
-| chosen \((E,G)\bmod7\) | \((1,-1)\) | \((1,-1)\) |
-| selected factor | \(K_+\) | \(K_-\) |
+## 5. Relation to M-179's exceptional \([E+G]\) coordinate
 
-All displayed radicands are nonzero squares modulo 7, so their roots lift by Hensel's lemma. In both columns \(p\mid E+G\), hence \(\eta_B=1\); the weighted factor carrying the odd valuation changes with \(A/C\). These are local controls, not global integer cuboids.
+If, in addition, \(p\mid B\), then \(p\nmid u\): otherwise p would divide \(A,B,C\). Also
+\[
+D^2=A^2+B^2+C^2\equiv2A^2\not\equiv0\pmod p,
+\]
+so \(p\nmid D\). Thus such a \(7\bmod8\) prime is in M-179's singleton-B stratum.
 
-## 5. What this does and does not add to the E1 program
+On the \(\sigma=+1\) branch, M-179's
+\[
+\eta_B(p)=v_p(E+G)\pmod2
+\]
+is exactly the parity of the selected weighted factor: \(K_+\) if \(U\equiv V\), and \(K_-\) if \(U\equiv-V\). On the complementary \(\sigma=-1\) branch, \(\eta_B(p)=0\), but \(K_{\rm sel}\) can still have odd valuation through \(E-G\). This is why the fifth-half pair records the full signed sum/difference parity while M-179's six-sum graph sees only \(E+G\).
 
-The theorem gives a signed routing of the exceptional \(E+G\) sum/difference support into the fifth-half weighted pair; singleton-B is the M-179 application. It is a genuine crosswalk between M-179's \(E+G\) edge and M-90's \(VE\pm UG\) pair. It does **not** add an independent Kummer rank: M-91 already proves that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, with the common all-six twist still in its kernel.
+The p=7 local controls in the companion singleton-B audit realize both first-column selectors: \(A\equiv C\) routes to \(K_+\), while \(A\equiv-C\) routes to \(K_-\). They are p-adic data, not global integer cuboids.
 
-The remaining global target is sharper than before: control, across all odd primes dividing \(V^2-U^2\) at which \(A,C,E,G\) are units, the signed allocation between \(E+G\) and \(E-G\), together with the \(A-C\) versus \(A+C\) selector. M-111 controls the aggregate \(7\bmod8\) parity of the full exceptional weighted product, but does not isolate the singleton-B plus branch. No theorem currently forces that branch to vanish or makes the two signed allocations globally incompatible with the E1 root squares.
+## 6. What this adds—and what remains open
+
+M-180 strengthens M-111: the global inert-prime parity is not merely the parity of the product \(K_+K_-\); every contributing inert prime is assigned to exactly one weighted factor by the two signs \(\kappa,\sigma\). It also sharpens M-179 by showing how the singleton-B \(E+G\) character sits inside the complete \(E\pm G\) weighted channel.
+
+This still does **not** produce a contradiction with E1. The selected \(K_\pm\) are weighted Kummer inputs, not the E1 Brahmagupta roots \(r_+,r_-\). M-91 also shows that the fifth elliptic Kummer vector is an affine function of the four earlier quotient vectors, so the fifth factor adds no independent Kummer rank. The missing step is a global relation linking the selected inert valuations of \(K_\pm\) to the two coprime E1 root factors (or to their signed Gaussian gcd allocations). No such relation is proved here.
 
 No E1 proof, perfect-cuboid construction, or nonexistence theorem is claimed.
 
-## 6. Dependencies
+## 7. Dependencies
 
 - M-90: fifth elliptic half and weighted identities \((VE\pm UG)(VE\mp UG)=(V^2-U^2)B^2\).
 - M-91: affine gluing of the fifth Kummer vector to the four earlier quotient vectors.
-- M-111: inert-prime parity for the exceptional \(V^2-U^2\) weighted pair.
+- M-111: aggregate \(7\bmod8\) parity of \(V^2-U^2\), equal to \(\mathbf 1_{\{C>A\}}\).
 - M-179: universal five-atom squareclasses and the singleton-B exceptional \([E+G]\) coordinate.
 - SINGLETON_B_CORRELATED_HALVES_GLOBAL_CHARACTER_AUDIT_2026-12-11.md: four-quotient detection of \(\eta_B\), without global exclusion.
