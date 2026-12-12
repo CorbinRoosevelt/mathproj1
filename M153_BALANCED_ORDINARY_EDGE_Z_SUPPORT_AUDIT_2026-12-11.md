@@ -134,24 +134,20 @@ Accordingly, the literature search supplies **no answer to the perfect-cuboid-sp
 
 ## 5. Consequence for the current repository proofs
 
-This audit identifies a **proof gap**, not a counterexample to M-143's final identity.
+This audit identified a **real proof gap**, not a counterexample to the corrected cross-energy identity.
 
-- M-49's unequal-valuation support calculation is for primes \(p\mid g\). It cannot be invoked for an arbitrary prime \(p\mid u,v,e\).
-- M-149/M-150 correctly retain equal-endpoint ordinary-edge cases and the possible excess \(v_p(x_E)\) or \(v_p(x_F)\).
-- M-143 §3.4 needs an additional argument showing that the perfect-space-diagonal square condition eliminates these balanced \(Z\)-primes, or it must include them in the \(Z\)-support valuation analysis.
-- Until that bridge is proved, the assertion in M-143 that all six physical atoms are \(p\)-units on \(Z\)-support is not established by its cited support theorem. The resulting global 81-gcd identity should be treated as **proof-audit pending**, not as disproved.
+- M-49's unequal-valuation support calculation is for primes \(p\mid g\); it cannot be invoked for an arbitrary prime on an ordinary physical atom.
+- M-149/M-150 retain equal-endpoint ordinary-edge cases and possible excess in the normalized face-hypotenuse coordinates.
+- M-154 proves that the simultaneous master and space-diagonal square conditions are locally compatible at the balanced prime, so a one-prime exclusion is unavailable.
+- M-171 repairs the global 81-entry identity by adding the exact balanced correction factor \(\mathcal B\), and gives the corresponding row/column correction vectors. M-144 incorporates those corrections; M-145 now includes the induced row normalizers.
 
-A useful immediate repair target is to derive the exact \(p\)-adic conditions imposed jointly by
-\[
-M=(V_1U_2)^2+(U_1V_2)^2=\square
-\quad\text{and}\quad
-f_1=(W_1U_2)^2+(U_1V_2)^2=\square
-\]
-when \(p\mid U_2W_1\) but \(p\nmid gV_1V_2U_1\). This is the missing local bridge. The analogous \(u\)- and \(e\)-atom cases should be treated cyclically / in the \(V_1,V_2\) coordinates.
+Thus the old uncorrected M-143 formula is superseded as a universal statement, not disproved. The universal aggregate identity is M-171. The former M-144 row/column formulas are baseline formulas and are now corrected in §2A of M-144.
 
-**Status:** the Euler-brick overlap is proved by the explicit example; the perfect-cuboid exclusion is open; M-143's support step requires repair. No claim of a perfect-cuboid counterexample is made.
+**Status:** the local overlap is exhibited by an Euler brick and is locally compatible with the square conditions. Whether it occurs in a genuine perfect cuboid, and whether the global E1/master-tuple equations constrain its aggregate squareclass, remain open. No perfect-cuboid counterexample is known.
 
 
-## 7. Answer to the local question (M-154)
+## 7. Answer to the local question (M-154) and global repair (M-171)
 
-M-154 answers the displayed local-bridge question: at an odd prime with \(p\mid U_2W_1\) and \(p\nmid U_1V_1V_2\), the Master and space-diagonal radicands are both automatically squares in \(\mathbb Z_p\). If their global roots exist, they obey the exact signed congruence \(s\equiv\pm t\pmod {p^{2v_p(U_2)}}\), with exact valuation \(2v_p(U_2)\). Thus the simultaneous square conditions do not rule out this balanced profile by a one-prime local argument. See [M-154](BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md). The global exclusion question remains open.
+M-154 answers the local-bridge question: at an odd prime with \(p\mid U_2W_1\) and \(p\nmid U_1V_1V_2\), the Master and space-diagonal radicands are both automatically squares in \(\mathbb Z_p\). If their global roots exist, they obey the exact signed congruence \(s\equiv\pm t\pmod {p^{2v_p(U_2)}}\), with exact valuation \(2v_p(U_2)\). Thus the simultaneous square conditions do not rule out this balanced profile by a one-prime local argument.
+
+M-171 then repairs the global 81-entry identity without excluding the profile: it computes the missing exponent \(12\min(c,\alpha)+3\min(2c,\alpha)\) at each balanced prime. M-144 and M-145 have been updated to incorporate the row/column-level consequences. The remaining problem is no longer a missing cross-energy formula; it is whether the balanced correction and its signed secondary-Euclid routing can be constrained globally by E1/master-tuple compatibility.
