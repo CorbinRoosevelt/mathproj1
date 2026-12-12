@@ -1,3 +1,7 @@
+## Cross-theorem: M-175 quotient does not supply M-166's missing singleton-B Kummer bit
+
+M-166's singleton-B local row has zero parity on all six physical gcd atoms but retains eta_B=v_p(E+G) mod 2 in the fourth second-K4 sum coordinate. M-175's [L6/Pi_A]=[NPDZ] quotient has parity 1 on singleton-edge support, including singleton B, independently of eta_B. Therefore the augmented input (six atom parities, M-175 quotient parity) is the same for both eta_B alternatives, while the Kummer sum vector differs. No decoder—linear or nonlinear—depending only on these seven bits can recover the six sum parities on the full local table. This is a local-data statement only; the global perfect-cuboid equations may still constrain eta_B. Full audit: M175_M166_AUGMENTED_ATOM_TO_KUMMER_NO_GO_AUDIT_2026-12-11.md.
+
 ## Cross-theorem: M-87 local twist has a global two-factor selector
 
 Set \(N_1=ED,M_1=EG+AC,N_2=FD,M_2=FG+AB\), \(g_j=\gcd(N_j,M_j)\), \(X_j=(N_j-M_j)/g_j\), \(Y_j=(N_j+M_j)/g_j\). For each odd p in M-87's q_A/Kummer-T scope, the two normalized ratios equal \(\tau_p=\pm1\). Hence \(\tau_p=+1\) exactly when p divides both \(X_1,X_2\), and \(\tau_p=-1\) exactly when p divides both \(Y_1,Y_2\). Thus \(C_+=\gcd(X_1,X_2)\) and \(C_-=\gcd(Y_1,Y_2)\) are fixed global selector factors, with \(\gcd(C_+,C_-)\mid2\). This gives a global gluing law for the local signs but not a single quadratic character. Full proof: M87_GLOBAL_TWIST_TWO_FACTOR_SELECTOR_2026-12-11.md.
