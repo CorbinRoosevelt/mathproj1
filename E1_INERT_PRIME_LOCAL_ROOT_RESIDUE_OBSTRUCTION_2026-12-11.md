@@ -196,5 +196,6 @@ The next global target is to combine (4) over the selected prime ideals of \(W_2
 - M-106: E1 equivalence to the two coprime square factors R/H and L/H.
 - M-111: aggregate p≡7 parity of \(V_2^2-U_2^2\).
 - M-180: primewise signed allocation of every inert exceptional prime to K+ or K−.
+- M-183: all-prime extension, including the p≡1 mod8 common-prime branch.
 - E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md: fixed-modulus and parameter-product local tests.
 - e1_inert_prime_local_square_sieve.py: exact reproducible bound-100 audit.
