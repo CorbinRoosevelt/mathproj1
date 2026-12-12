@@ -87,7 +87,72 @@ The one-prime (p)-adic family
 ]
 has all four square radicands locally soluble and (v_p(E+G)=1). It therefore rules out upgrading (2) to a local evenness statement. It does not provide a global integral cuboid, so it is not a counterexample to a global restriction.
 
-## 5. Master-fiber and Kummer literature check
+## 5. Exact pullback to the master parameters
+
+The physical-to-master dictionary in M-50 is
+[
+A=u_0U_2,quad B=v_0V_1,quad C=u_0V_2,quad
+E=v_0W_1,quad G=T/g,quad
+U_1=gu_0,quad U_2=gv_0,
+]
+where (T^2=(V_1U_2)^2+(U_1V_2)^2), and
+[
+U_1^2+V_1^2=W_1^2.
+]
+Consequently
+[
+g(E+G)=U_2W_1+T,qquad
+g(E-G)=U_2W_1-T.
+]
+Subtracting the squares gives the exact master-coordinate factorization
+[
+oxed{
+(U_2W_1+T)(U_2W_1-T)
+=U_1^2(U_2^2-V_2^2).
+}
+	ag{3}
+]
+This is precisely the signed-factor identity (g^2(E+G)(E-G)=g^2(A^2-C^2)) after substituting (A=u_0U_2,C=u_0V_2,U_1=gu_0).
+
+Now let (p) be singleton-(B) and (eta_B(p)=1). Since (p
+mid A=u_0U_2), it divides neither (u_0) nor (U_2). Since (B=v_0V_1) and (p
+mid A), it also does not divide (v_0); hence
+[
+pmid V_1=2ab.
+]
+Since (p
+mid C=u_0V_2), it does not divide (V_2). The selected (E+G) branch says (pmid U_2W_1+T), while (E-G) being a unit says (p
+mid U_2W_1-T). Equation (3) therefore yields
+[
+oxed{
+v_p(E+G)=v_p(U_2^2-V_2^2)
+=v_p(U_2-V_2)+v_p(U_2+V_2).
+}
+	ag{4}
+]
+Exactly one of (U_2-V_2,U_2+V_2) is divisible by (p), because (p) is odd and (p
+mid U_2V_2). Thus the exceptional character has the following master-parameter description:
+[
+oxed{
+pmid 2ab,qquad
+pmid (m^2-n^2)^2-(2mn)^2,
+}
+]
+with its odd valuation equal to the valuation of the selected one of
+[
+m^2-n^2-2mn,qquad m^2-n^2+2mn.
+]
+More precisely, (pmid a) gives (W_1equiv-U_1pmod p), whereas (pmid b) gives (W_1equiv U_1pmod p). Combining this with (Tequiv-U_2W_1pmod p) and (T^2equiv(U_1V_2)^2pmod p) fixes which of (U_2pm V_2) is selected, according to the (a)- or (b)-branch.
+
+This is the first exact master-parameter pullback of the exceptional singleton-(B) character in this note. It sharpens the physical description: the odd character is not merely supported on (B) and (A^2-C^2); it is supported on the intersection of the first Euclid even leg (V_1=2ab) with the quartic (U_2^2-V_2^2), and its sign is tied to whether the prime divides (a) or (b).
+
+It still does not prove that this intersection is empty or has even valuations. The two primitive Euclid pairs are coupled by the Master-Hit square equation for (T), but no universal gcd/parity theorem for
+[
+gcd(2ab,,(m^2-n^2)^2-(2mn)^2)
+]
+has been established here. This is now the precise master-parameter bottleneck.
+
+## 6. Master-fiber and Kummer literature check
 
 The inspected literature does not provide the missing uniform product relation.
 
@@ -97,7 +162,7 @@ The inspected literature does not provide the missing uniform product relation.
 
 Thus the literature points toward a genuinely global simultaneous Selmer/height or master-fiber argument, not a missing elementary Jacobi-symbol trick.
 
-## 6. Finding
+## 7. Finding
 
 **The proposed global product-formula route does not exclude the odd singleton-(B) character.** It yields the exact support restriction
 [
