@@ -123,9 +123,9 @@
       ],
       "gaps": [
         "No genuine perfect cuboid is known, so the balanced profile is not globally realized in a perfect cuboid.",
-        "The formula corrects the aggregate 81-entry product; M-144's individual row/column factorizations need the local corrections stated in M-171 §6 before being treated as universal.",
         "Targeted literature search only; no absolute priority claim.",
-        "No E1 proof or perfect-cuboid nonexistence result."
+        "No E1 proof or perfect-cuboid nonexistence result.",
+        "The balanced correction is a necessary factor, not an E1 obstruction; M-144 and M-145 now incorporate the row/column corrections."
       ]
     },
     {
