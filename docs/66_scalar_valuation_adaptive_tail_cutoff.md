@@ -105,3 +105,12 @@ More generally, the exact minimum retained degree can be found by testing (3) fo
 ## Classification
 
 **New technical lemma / exact robustness refinement.** It removes the unnecessary all-or-nothing interpretation of the \(-4\) scalar threshold and gives an exact cutoff test for any certified scalar valuation. It is conditional on the chartwise coefficient bound (1), and is not itself a proof of that bound or of the perfect-cuboid result.
+
+
+## 2026-12-12 application of the p-integrality bound
+
+The scalar-integrality criterion in [doc 69](69_general_rank_one_height_scalar_integrality_criterion.md) gives \(c=1\) under the standard global height normalization for all 38 curve/prime instances in the eight rank-one rows. Substituting \(c=1\) into (3), the first omitted degree \(N_0=20\) works for every \(p\ge11\):
+\[
+F_{p,1}(20)=20+3-1-2=20,
+\]
+and the next logarithmic jump occurs at \(N=p^2-1\), where the lower bound is \(p^2-3\ge118\). Thus retaining through degree 19 is enough for the analytic tail. If the normalization audit allows one inverse factor of p, use \(c=2\) and \(N_0=21\). The published cutoff (first omitted degree 23) remains valid and more conservative.
