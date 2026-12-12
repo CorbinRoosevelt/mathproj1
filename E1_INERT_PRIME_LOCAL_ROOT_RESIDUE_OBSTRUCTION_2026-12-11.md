@@ -118,6 +118,13 @@ so the two factors correspond to \(U_2-V_2\) and \(U_2+V_2\). Then
 \[
 R/V_2\equiv\alpha\pmod{\mathfrak p_p}.
 \]
+The exact two-factor identities are
+\[
+R=V_2\alpha+W_1\theta,\qquad
+L=W_1\bar\theta-V_2\alpha.
+\]
+They expose the leading-unit issue at primes where alpha and theta share a prime ideal: the two terms in R can have equal valuation and cancel, while the E1 condition requires the resulting rational valuations in R/H and L/H to be even. At p≡7 the preceding proof shows alpha is a unit at the selected prime, so this cancellation issue does not arise.
+
 Thus the R-side of (2) is equivalently
 \[
 \boxed{
