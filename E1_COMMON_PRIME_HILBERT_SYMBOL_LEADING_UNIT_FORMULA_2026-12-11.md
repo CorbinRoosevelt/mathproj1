@@ -97,7 +97,7 @@ and E1 makes R/H a square, the nonarchimedean leading-term rule gives:
   \]
   Therefore
   \[
-  \left(\frac{A T}{\epsilon H\,/p}\right)
+  \left(\frac{A T}{\epsilon H}\middle/p\right)
   =\left(\frac{-W_1}{V_2\epsilon H\,/p}\right)
   =\left(\frac{H/W_1}{p}\right),
   \]
