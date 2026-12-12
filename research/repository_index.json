@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "41c78c7e1e4cdf31ff1c3db1a9ce9293b4b2f09a",
-  "count": 545,
+  "count": 546,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3272,6 +3272,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md",
+      "blob_sha": "5623e85212acd15b68e451705e9615f4fb4ead7e",
+      "size_bytes": 8561,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
