@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-11",
   "snapshot_branch": "main",
-  "snapshot_commit": "24f7f8940120fd6c26c0106192e9368ed64fb0d8",
+  "snapshot_commit": "e17d9b5cfe73e95f12c6172170b76497bc05dc12",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 256,
   "artifacts": [
@@ -44,10 +44,10 @@
     },
     {
       "path": "X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md",
-      "blob_sha": "33c6a47519b330ea73c6a159ec451e89cd4fc739",
-      "size_bytes": 7421,
+      "blob_sha": "259b8ec3ac51bc233aaee61e19fe60783973d45d",
+      "size_bytes": 9261,
       "kind": "research_note",
-      "description": "Literature crosswalk to the cuboid surface's X(8)×X(8) quotient and exact branch-involution test distinguishing the displayed modular and master-fiber (Z/2)^3 covers."
+      "description": "Literature crosswalk to the cuboid surface's X(8)×X(8) quotient; branch-involution distinction between the displayed sign covers; non-CM j-invariant of the (3,4,5) master-fiber elliptic quotient rules out a full Jacobian isogeny to X(8)."
     },
     {
       "path": "adjudicate_80_33.py",
