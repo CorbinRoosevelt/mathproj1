@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "updated": "2026-12-11",
   "snapshot_branch": "main",
-  "snapshot_commit": "b46039df7ced88277ac73e5572899ea17456db5d",
+  "snapshot_commit": "e7761431d71c55c91df717ed57f38194c40d611e",
   "description": "Reconciled inventory of tracked computational, formalization, data, transcript, and configuration artifacts on canonical main. Archived branch-conflict copies and the research knowledge-base JSON registries are excluded. See research/repository_index.json for the complete tracked-file inventory.",
   "count": 257,
   "artifacts": [
@@ -44,10 +44,10 @@
     },
     {
       "path": "X8_DIAGONAL_QUOTIENT_COHOMOLOGY_AND_FIBRATION_NOVELTY_AUDIT_2026-12-11.md",
-      "blob_sha": "0534a790f5cc83a03f9f516265301f486212f79c",
-      "size_bytes": 6536,
+      "blob_sha": "144c39e86514bfda9d5ad583037ed15bce82f829",
+      "size_bytes": 7892,
       "kind": "research_note",
-      "description": "Exact 28+2 diagonal G0-invariant Künneth decomposition of H2 of the singular cuboid surface, 14 algebraic tensor classes plus 48 exceptional Picard classes, and novelty audit showing B-star fibers are among Stoll–Testa's known genus-five fibrations."
+      "description": "Exact 28+2 diagonal G0-invariant Künneth decomposition of H2 of the singular cuboid surface; Picard ledger 2 outer + 14 algebraic tensor + 48 exceptional; residual sign-character eigenspaces 2+2+2+8; novelty audit identifies B-star fibers with known Stoll–Testa rank-three-quadric genus-five fibrations."
     },
     {
       "path": "X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md",
