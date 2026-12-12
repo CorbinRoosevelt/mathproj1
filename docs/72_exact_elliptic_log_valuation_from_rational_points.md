@@ -106,3 +106,21 @@ A bounded search over small integral x-coordinates is not a search over all rati
 **Reduced to exact rational arithmetic:** determining \(v_p(\log_p(P))\) for any explicit rational point.
 
 **Still unresolved:** finding explicit rational points in the precise quotient models and computing the normalization-certified p-adic height numerator. No scalar bound or cuboid conclusion follows yet.
+
+
+## 7. Concrete point-search result (not a scalar computation)
+
+An exact search through integral x-coordinates on the two displayed (38,29) curves found the following integral points in the interval where the cubic is nonnegative:
+[
+E_{UV}:quad (x,y)=(-1329012,;2127748212),
+]
+[
+E_{UW}:quad (x,y)=(-1377855,;2317552110).
+]
+Both satisfy the curve equations exactly, but both are order-four torsion points: exact rational group-law arithmetic gives
+[
+[2]P=(0,0),qquad [4]P=O.
+]
+They therefore cannot be used in the rank-one scalar ratio. This is a useful negative result about the naive integral-point search, not evidence against the rank-one assertion and not an exhaustive search for rational points. The search must move to rational points with nontrivial denominators or recover the supplied rank-one point data.
+
+No logarithm valuation or height value is computed from these torsion points.
