@@ -348,16 +348,14 @@ The Sage source for padic_height_via_multiply (the routine documented for good o
 with the multiplication factors included in \(n\). The source comment says the minus sign was changed to make the result correct for the \(p\)-adic BSD normalization. This matches the sign and factor \(2\) in Bianchi's local sigma formula on the formal subgroup, rather than introducing a new factor \(p\). The current Sage source available for inspection is 10.10; Sage 9.4/10.8 documentation records the same routine and normalization description. The package reports SageMath 10.9, so the 10.9 source should be treated as the relevant version to verify if the companion calls this routine directly. The package's actual call site is not visible in the public ZIP-only repository, so this is a strong convention match, not proof of the companion's implementation path.
 
 
-## 2026-12-12 update: scalar budget has a uniform integrality proof
+## 2026-12-12 update: uniform local integrality checks; scalar remains open
 
-The earlier statement in §§4–6 that the exact values of \(\alpha_{UV,p},\alpha_{UW,p}\) are the decisive remaining arithmetic input is superseded for the *lower-bound requirement*. The global local-height decomposition gives a direct p-integrality criterion: if \(p\nmid\#E(\mathbb F_p)\) and every bad-prime component-correction denominator is a p-adic unit, then
+The arithmetic and local-height decomposition now give a uniform p-integrality statement for all 38 curve/prime combinations in the eight rank-one rows: under the standard normalization,
 \[
-\log_p(P),h_p(P)\in p\mathbb Z_p,
-\qquad
-v_p\!\left(h_p(P)/\log_p(P)^2\right)\ge-1
+h_p(P),\log_p(P)\in p\mathbb Z_p.
 \]
-under the standard normalization. For all 38 curve/prime combinations in the eight rank-one rows of Table (14), the point counts, ordinarity, odd component indices, and 2-adic index possibilities have now been checked. The documented \(\pm2p\) height normalization only strengthens the bound; even one inverse factor of p would leave the valuation at least -2, still above -4.
+The point counts, ordinarity, odd component indices, 2-adic component-index possibilities, and good reduction of the genus-five source models have all been checked. See [docs/69](69_general_rank_one_height_scalar_integrality_criterion.md) and [scripts/check_rank1_height_scalar_integrality.py](../scripts/check_rank1_height_scalar_integrality.py).
 
-Thus exact generator coordinates and exact alpha digits are not needed to establish the coefficient-budget hypothesis, once the package normalization is matched. See [docs/69](69_general_rank_one_height_scalar_integrality_criterion.md) for the general criterion and the full 38-row arithmetic record, and [scripts/check_rank1_height_scalar_integrality.py](../scripts/check_rank1_height_scalar_integrality.py) for the reproducible checker.
+**This does not bound the scalar** \(\alpha_p=h_p(G)/\log_p(G)^2\): the logarithm may have valuation greater than 1, and no upper bound for that valuation has been established. The earlier claim that this made the \(-4\) scalar budget automatic is withdrawn. Exact scalar valuations or a separate upper bound for \(v_p(\log_p(G))\) remain necessary.
 
-This closes the scalar *inequality* conditionally. It does not close the infinity-chart sign/differential comparison or the retained-polynomial precision propagation, and it does not replace those obligations with a numerical computation.
+The finite/branch sigma-unit argument and the sign-uniform infinity cancellation are recorded in [docs/67](67_integral_sigma_unit_and_scalar_invariance.md) and [docs/70](70_infinity_chart_and_improved_rank1_tail.md). The all-order coefficient estimate remains conditional on the actual scalar budget.
