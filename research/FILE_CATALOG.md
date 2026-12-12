@@ -991,3 +991,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## M-85 / M-111 inert-prime versus Euclid-factor audit
 - [Cross-era false-positive audit](../M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md) — compares M-85's square product of the three matching-triangle Euclid factors with M-111's orientation-sensitive (7\bmod8) valuation of the fifth-half weighted pair. They cannot have the same squareclass when (C>A); the (7\bmod8) inert component is not a (q_A) split-Gaussian orientation bit. No new M-number or cuboid obstruction.
+
+## Six-leg / area / hypotenuse quotient dependency audit
+
+- [Cross-era dependency and endpoint-parity decoder](../SIX_LEG_AREA_HYPOTENUSE_QUOTIENT_DEPENDENCY_AUDIT_2026-12-11.md) — M-173 and M-139 force M-175's global squareclass; on diagonal atoms the leader-parity and D-content bits recover both labelled endpoint valuation parities. The apparent independent quotient is a false positive; the decoder is a real cross-theorem interpretation. No new M-number or obstruction.
