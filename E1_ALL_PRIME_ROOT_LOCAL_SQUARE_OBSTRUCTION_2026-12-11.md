@@ -99,6 +99,30 @@ Consequently E1 forces the explicit unit-residue condition
 \]
 It also forces the *divisible* normalized root to be a p-adic square: its p-valuation must be even, and after removing that even power of p its unit part must be a quadratic residue modulo p.
 
+### Leading-unit refinement in the common-prime branch
+
+This common-prime case is precisely where the two \(\mathbb Q(\sqrt2)\) factors meet. Let \(\mathfrak p=(p,\sqrt2-W_2/V_2)\), so \(\mathfrak p\mid\theta=W_2-V_2\sqrt2\). If \(p\mid R\), then \(R=V_2\alpha+W_1\theta\) and reduction modulo \(\mathfrak p\) shows \(\mathfrak p\mid\alpha\), where
+\[
+\alpha=V_1+W_1\sqrt2,\qquad
+\theta=W_2-V_2\sqrt2.
+\]
+Put \(s=v_{\mathfrak p}(\alpha)=v_p(Q)\) and \(e=v_{\mathfrak p}(\theta)=v_p(N)\). Since \(p\nmid V_2W_1\), the nonarchimedean valuation rule gives
+\[
+v_p(R)=
+\begin{cases}
+s,&s<e,\\
+e,&e<s,\\
+\ge s,&e=s.
+\end{cases}
+\tag{5a}
+\]
+When \(s<e\), the leading unit of \(R/p^s\) is \(V_2(\alpha/p^s)\) modulo \(\mathfrak p\); when \(e<s\), the leading unit of \(R/p^e\) is \(W_1(\theta/p^e)\). If \(s=e\), the two leading terms may cancel and the valuation can rise. The \(p\mid L\) branch is the conjugate statement using
+\[
+L=W_1\bar\theta-V_2\alpha,\qquad
+\bar\theta=W_2+V_2\sqrt2.
+\]
+Thus, when \(s\ne e\), E1 forces \(\min(s,e)\) to be even as well as the displayed leading unit to be a square. When \(s=e\), E1 forces the cancellation result itself to have even valuation and square leading unit. This is the local leading-unit datum that a global reciprocity argument must retain.
+
 Equivalently, in both cases the exact unified test is
 \[
 \boxed{
