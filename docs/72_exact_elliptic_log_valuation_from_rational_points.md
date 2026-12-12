@@ -124,3 +124,17 @@ Both satisfy the curve equations exactly, but both are order-four torsion points
 They therefore cannot be used in the rank-one scalar ratio. This is a useful negative result about the naive integral-point search, not evidence against the rank-one assertion and not an exhaustive search for rational points. The search must move to rational points with nontrivial denominators or recover the supplied rank-one point data.
 
 No logarithm valuation or height value is computed from these torsion points.
+
+
+## 8. A tempting point source is circular for the fiber-elimination task
+
+The route map notes that a nondegenerate rational point on the master genus-five curve induces a non-torsion point on (2E_{UV}(mathbb Q)). This implication is correct as a point-construction statement, but it is not a usable way to obtain the point needed for the scalar audit in the present application: the p-adic height argument is being used to prove that the master curve has no such nondegenerate rational point. Assuming one exists in order to compute the scalar would reverse the intended logic and be circular.
+
+The scalar audit needs a rational non-torsion point on the *elliptic quotient itself*, obtained independently of a master-curve point. Suitable sources are:
+- the exact Mordell--Weil generator already used in the rank-one certificate;
+- a point reconstructed from the companion's rank computation or descent;
+- an independently certified rational point found by a rational-coordinate search.
+
+The rank-one hypothesis then makes the scalar independent of which such point is chosen. The trivial master-curve point at (T=0) maps to 2-torsion and is not enough.
+
+This is a substantive constraint on the search strategy: do not use the target curve's conjecturally empty rational locus to manufacture the auxiliary elliptic point needed to prove that emptiness.
