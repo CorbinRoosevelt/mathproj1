@@ -1,3 +1,7 @@
+## M-188 — odd-edge gcd / common-hypotenuse scale bridge
+
+- [Proof note](ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md) — proves the exact identity \(\gcd(D,a)=\gcd(a,k)\) for the odd edge and Pythagorean hypotenuse, while \(\gcd(a,b)\) and \(\gcd(a,c)\) are coprime to \(D\). The five factors \(d_b,d_c,H_b,H_c,H_a\) are pairwise coprime. This links the shared-odd-leg and common-hypotenuse Euclid parametrizations; no contradiction yet.
+
 - [t-parameter symmetric-chart cross-check](docs/73_t_parameter_reduction_crosscheck.md) — records the corrected (u,v) chart, identifies its overlap with the all-odd Kummer-T reduction, and derives a singleton-B inert-prime selector/leading-unit crosswalk to compare with the E1 root character; no obstruction is claimed.
 
 ## M-187 — exceptional common-prime Jacobi condition
