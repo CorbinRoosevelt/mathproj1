@@ -51,7 +51,7 @@
       "statement": "Assume E1 and let p be an odd common prime dividing Q=a⁴+b⁴ and N=V₂²−U₂². For γ=(V₁+W₁√2)/((1+√2)H) and θ=W₂−V₂√2, the rational-prime Hilbert contribution is 1 if p|R and v_p(Q)<v_p(N), and otherwise equals (H/W₁|p)^{v_p(Q)} (including p|L and the p|R tie case).",
       "status": "hand_proof_in_scope",
       "scope": "Exact local Hilbert-symbol formula at every odd common prime p|NQ, conditional on E1. It completes the odd-prime common-factor terms missing from M-184, but does not evaluate their global product or prove E1.",
-      "evidence": "In K=Q(√2), p≡1 mod8 splits. If p|R, the prime ideal dividing θ and α is common; set s=v_p(Q), e=v_p(N). For s<e, E1's leading unit in R=V₂α+W₁θ gives s even and (α/(εH p^s)|p)=1 by M-183's (V₂/p)=(ε/𝔭), so the local Hilbert symbol is 1. For e<s, E1 gives e even and (θ/p^e|p)=(H/W₁|p); L=W₁θ̄−V₂α and E1's L-square give (θ̄|p)=(H/W₁|p). Since RL=2V₂²Q−W₁²N and e<s, the unit part of −N/p^e is square, so θ/p^e and θ̄ have the same character. The standard Hilbert formula yields (H/W₁|p)^s. For s=e, E1 makes v_p(R) even; if s is even the symbol is 1, and if s is odd the leading terms cancel, V₂(α/p^s)+W₁(θ/p^s)≡0, giving the product of unit characters (γθ/p)=(H/W₁|p), hence the same formula. If p|L, at the prime dividing θ, R≡V₂α and E1 plus M-183 makes γ a square unit; at the conjugate prime, R≡W₁θ and E1 gives (θ|p)=(H/W₁|p), so the product is (H/W₁|p)^s.",
+      "evidence": "In K=Q(√2), p≡1 mod8 splits. If p|R, the prime ideal dividing θ and α is common; set s=v_p(Q), e=v_p(N). For s<e, E1's leading unit in R=V₂α+W₁θ gives s even and (α/(εH p^s)|p)=1 by M-183's (V₂/p)=(ε/𝔭), so the local Hilbert symbol is 1. For e<s, E1 gives e even and (θ/p^e|p)=(H/W₁|p); L=W₁θ̄−V₂α and E1's L-square give (θ̄|p)=(H/W₁|p). Since RL=2V₂²Q−W₁²N and e<s, the unit part of −N/p^e is square, so θ/p^e and θ̄ have the same character. The standard Hilbert formula yields (H/W₁|p)^s. For s=e, E1 makes v_p(R) even; if s is even the symbol is 1, and if s is odd the leading terms cancel, V₂(α/p^s)+W₁(θ/p^s)≡0, giving the product of unit characters (γθ/p)=(H/W₁|p), hence the same formula. If p|L, at the prime dividing θ, R≡V₂α and E1 plus M-183 makes γ a square unit; at the conjugate prime, R≡W₁θ and E1 gives (θ|p)=(H/W₁|p), so the product is (H/W₁|p)^s. In the p|R, s<e branch, E1 forces s even because v_p(R)=s and R/H is a square. Thus the piecewise value 1 equals (H/W₁|p)^s there as well; the local contribution is uniformly (H/W₁|p)^s at every common prime.",
       "depends_on": [
         "M-183",
         "M-184",
@@ -63,9 +63,7 @@
         "E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md"
       ],
       "gaps": [
-        "The restricted product over common primes p|NQ still needs to be evaluated globally.",
-        "The dyadic and q|H contributions must be combined with the M-186 common-prime factors in a complete reciprocity identity.",
-        "No contradiction or E1 proof follows from the local formula alone."
+        "The local formula does not itself contradict E1. M-187 shows that the full quadratic Hilbert product, including the dyadic and q|H contributions, cancels to the existing mod-8 identity on all strata."
       ]
     },
     {
