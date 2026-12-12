@@ -182,7 +182,7 @@ This ideal is coprime to \((\alpha)\), and \(H\) is a unit at every prime dividi
 }
 \tag{7}
 \]
-Thus E1 imposes a global quadratic-character identity on the part of \((\theta)\) disjoint from \((\alpha)\). The omitted common prime ideals are precisely the leading-unit cases in (5a). M-184 evaluates the coprime-stratum Hilbert product and shows its cancellation to the mod-8 condition. M-186 computes the missing common-prime Hilbert factors, and M-187 assembles them into the exceptional-prime Jacobi condition. M-185 retains the paired prime-by-prime characters at Q-primes. \(\square\`
+Thus a hypothetical E1 counterexample imposes a global quadratic-character identity on the part of \((\theta)\) disjoint from \((\alpha)\). The omitted common prime ideals are precisely the leading-unit cases in (5a). M-184 evaluates the coprime-stratum Hilbert product and shows its cancellation to the mod-8 condition. M-186 computes the common-prime Hilbert factors, and M-187 shows that the full quadratic Hilbert product cancels to the known mod-8 condition. M-185 retains the paired prime-by-prime characters at Q-primes. \(\square\`
 
 ## 4. Exact bounded audit
 
@@ -222,7 +222,7 @@ At p=31, the two M-181 root residues are both squares, so the \(p\equiv7\pmod8\)
 \]
 Thus the unit root fails the common-prime condition (5), and the divisible root also fails the p-adic square criterion because its valuation is odd. This Master-Hit is ruled out by the new \(p\equiv1\pmod8\) local test.
 
-The bounded survivors are not E1 solutions: they pass only these local tests. The exact enumeration finds no Master-Hit satisfying both global normalized root-square conditions through bound 200, but this remains bounded evidence only.
+The bounded survivors are not counterexamples to E1: they pass only these local tests. The exact enumeration finds no Master-Hit satisfying both global normalized root-square conditions through bound 200, but this remains bounded evidence only.
 
 ## 5. Research interpretation
 
