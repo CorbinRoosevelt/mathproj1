@@ -81,6 +81,7 @@ def main():
     first_fail = []
 
     for a, b, U1, V1, W1 in pairs:
+        Q = a ** 4 + b ** 4
         for m, n, U2, V2, W2 in pairs:
             # This is the Master-Hit square, not the additional E1 square f1.
             master_norm = (V1 * U2) ** 2 + (U1 * V2) ** 2
