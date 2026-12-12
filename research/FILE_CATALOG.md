@@ -1,3 +1,18 @@
+## M-185 — paired residue obstruction at primes of Q=a⁴+b⁴
+
+For every odd p|Q with p∤N=V₂²−U₂², p≡1 mod8 and p∤H R L. E1 forces both (R/H|p)=(L/H|p)=+1. Since RL≡−W₁²N mod p, this implies (N|p)=+1. In Q(√2), if 𝔮|p is the unique prime ideal dividing α=V₁+W₁√2, the two conditions are (θ/𝔮)=(θ̄/𝔮)=(H/W₁/𝔮). Common primes p|Q,N are handled by M-183's full p-adic leading-unit conditions.
+
+Combined exact N- and Q-prime audit:
+| Bound | Master-Hits | N-test survivors | Q-test survivors | Both families |
+|---|---:|---:|---:|---:|
+| 100 | 270 | 4 | 40 | 0 |
+| 150 | 462 | 8 | 70 | 1 |
+| 200 | 698 | 15 | 92 | 1 |
+
+The unique combined survivor through bounds 150/200 is (117,44,48,25); it has R/H=1679² but L/H=842209, not a square. This is finite evidence only.
+
+Proof and reproducible audit: [M-185](E1_Q_PRIME_PAIRED_RESIDUE_OBSTRUCTION_2026-12-11.md); [audit script](e1_all_prime_root_square_sieve.py).
+
 ## M-184 dyadic Hilbert reciprocity cancellation
 - [Coprime-stratum Hilbert product audit](../E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md) — proves that the Q(√2) Hilbert product under E1 and gcd(N,Q)=1 reduces to the existing mod-8 condition; common-prime corrections remain open.
 
