@@ -1,3 +1,6 @@
+## Area/hypotenuse gcd-spectrum asymmetry scan
+- [Cross-era scan and false-positive disposition](../MAIN_BRANCH_AREA_HYPOTENUSE_GCD_SPECTRUM_ASYMMETRY_AUDIT_2026-12-11.md) — compares M-140's two-invariant hypotenuse spectrum with the nine-area threshold-count spectrum; the area pair energy is not determined by common content (Gamma) alone. Existing area-spectrum result, no new M-number.
+
 ## M-176 balanced-prime cross-energy / E1-root visibility crosswalk
 - [M-176 cross-energy detection despite E1-root blindness](../BALANCED_PRIME_CROSS_ENERGY_E1_ROOT_BLINDNESS_CROSSWALK_2026-12-11.md) — a balanced prime is absent from both E1 roots and has even six-leg valuation, yet its 81-entry correction is odd exactly when the normalized face-hypotenuse valuation alpha is odd and alpha<=2c. Prime-local crosswalk only; no global realization or obstruction.
 
