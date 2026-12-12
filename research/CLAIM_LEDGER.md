@@ -1185,7 +1185,7 @@ Primary note: [M-177 balanced-prime / eighteen-triangle visibility crosswalk](..
 
 ## M-178 — global E1/secondary-Euclid product bridge
 
-The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Only balanced primes on \(v,x_E\) or \(u,x_F\) enter the secondary pair; the balanced \(e,x_G\) primes do not divide \(A/q_A\). All three balanced atoms contribute valuation \(3c_p\) to the area normalizer \(W\). For q_A primes, M-147 assigns the E1 root by \(\rho_1\), while M-87 assigns the secondary factor by \(\tau_p\) when A leads. The two signs are not yet globally related.
+The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Only balanced primes on \(v,x_E\) or \(u,x_F\) enter the secondary pair; the balanced \(e,x_G\) primes do not divide \(A/q_A\). All three balanced atoms contribute valuation \(3c_p\) to the area normalizer \(W\). For q_A primes, M-147 assigns the E1 root by \(\rho_1\), while M-87 assigns the body-secondary factor by \(\tau_p\) when A leads. M-85/M-86 place the same prime in the matching-triangle Euclid factors; the square-product parity is automatic and does not determine \(\tau_p\). The global relation between \(\rho_1\) and \(\tau_p\) remains open.
 
 ## M-117 — four-star to Gaussian-orientation activation
 
