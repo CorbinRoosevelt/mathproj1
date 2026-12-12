@@ -977,3 +977,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Nine-area common content / hypotenuse-blindness crosswalk
 - [Exact cross-network separation](../NINE_AREA_COMMON_CONTENT_HYPOTENUSE_BLINDNESS_CROSSWALK_2026-12-11.md) — proves \(\gcd(\Gamma,\prod\mathcal H_9)=\gcd(\Gamma,DZ)=\gcd(\Gamma,\mathcal B)=1\). The common area content comes from unequal ordinary-atom endpoint valuations; M-171 balanced overlaps come from equal endpoint valuations, so the two supports are disjoint. No new M-number or obstruction.
+
+
+## M-92 / M-111 exceptional fifth-half prime-channel crosswalk
+- [Cross-era scan result](../M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md) — combines M-92's support alternative for the exceptional weighted pair (VE\pm UG) with M-111's orientation-sensitive (7\bmod8) valuation parity. Primes (3,5\bmod8) are forced onto (B) (and 5 into one B-star atom); (1\bmod8) primes are Gaussian-split with parity unresolved; the (7\bmod8) inert-Gaussian contribution has parity (1_{C>A}). Real local crosswalk, no new M-number or global obstruction.
