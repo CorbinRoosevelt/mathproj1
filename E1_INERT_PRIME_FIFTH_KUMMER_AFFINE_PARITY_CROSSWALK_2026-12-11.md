@@ -142,7 +142,7 @@ Applying the valuation-parity homomorphism to M-91's unconditional §2 affine Ku
 \[
 \nu_p(\delta_B)=\nu_p(c)+\phi(s_p),
 \]
-where
+where. Unlike M-91 §4A's use of M-28's all-odd rank-two Kummer-T branch, no such branch assumption is used here: we derive the required (s_p) directly from the five nonexceptional sum/difference identities and the exceptional (E,G) identity.
 \[
 \begin{aligned}
 c_1&=\left[\frac{(U+V)(U+W)}{VW}\right],\\
