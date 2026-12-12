@@ -1,0 +1,116 @@
+# 73. Symmetric (t_i)-coordinate cross-check: exact identities and duplicate boundary
+
+**Date:** 2026-12-12  
+**Status:** exact algebraic cross-check and correction of a conversational derivation; no new obstruction and no cuboid nonexistence claim.
+
+## 1. Starting residual system
+
+The exploratory calculation used positive rationals (a_1,a_2,a_3), with
+[
+s=a_1+a_2+a_3,qquad q=s+2,
+]
+and
+[
+a_1a_2a_3=2q,qquad
+Z^2=(a_1+1)(a_2+1)(a_3+1)+1,qquad
+q=Nr^2Z^2.
+]
+Expanding the second equation and using (a_1a_2a_3=2q) gives
+[
+Z^2=(a_1a_2+a_1a_3+a_2a_3)+3q.
+]
+Also
+[
+(a_1+2)(a_2+2)(a_3+2)=2Z^2.
+]
+Both identities are exact.
+
+Set
+[
+t_i=rac{a_i}{a_i+2}in(0,1).
+]
+Then
+[
+oxed{t_1t_2+t_1t_3+t_2t_3=1,}
+]
+and
+[
+oxed{prod_i t_i=Nr^2,qquad
+prod_i(1-t_i)=rac4{Z^2}.}
+]
+For example, the product identities follow from
+[
+prod_i(a_i+2)=2Z^2,quad
+prod_i t_i=rac{a_1a_2a_3}{prod_i(a_i+2)}
+=rac{q}{Z^2}=Nr^2,
+]
+and (1-t_i=2/(a_i+2)).
+
+**Correction to the conversational derivation:** the two products (prod t_i) and (prod(1-t_i)) are not equal in general. The latter is (4/Z^2), a square; the former has squareclass ([N]).
+
+## 2. Two-coordinate chart
+
+Put
+[
+u=t_1+t_2,qquad v=t_1t_2.
+]
+The pair-sum equation gives
+[
+t_3=rac{1-v}{u},
+]
+so
+[
+oxed{Nr^2=rac{v(1-v)}u.}
+]
+The first two parameters are rational precisely when
+[
+oxed{u^2-4v=w^2}
+]
+for some (winmathbb Q). The complementary-product identity gives
+[
+prod_i(1-t_i)
+=rac{(1-u+v)(u-1+v)}u
+=rac{v^2-(u-1)^2}{u},
+]
+hence the correct (Z)-equation is
+[
+oxed{Z^2=rac{4u}{v^2-(u-1)^2}.}
+]
+The denominator is positive in the real domain (0<t_i<1).
+
+**Correction:** an earlier conversational expression (4u/(2u-u^2-v+v^2)) was an algebra error. The denominator is (v^2-(u-1)^2=v^2-u^2+2u-1).
+
+## 3. Relation to the existing all-odd Kummer-(T) work
+
+The symmetric core
+[
+0<t_i<1,qquad
+t_1t_2+t_1t_3+t_2t_3=1,qquad
+[t_1t_2t_3]=[N],qquad
+prod_i(1-t_i)inmathbb Q^{	imes2}
+]
+is already present in the repository's all-odd Kummer-(T) branch. In particular:
+
+- `ALL_ODD_KUMMER_T_BRANCH_LOCAL_SIGNATURES_2026-12-09.md` proves the stronger local statement that for every prime (pmid N), exactly one of (v_p(t_1),v_p(t_2),v_p(t_3)) is nonzero.
+- The same note derives the coordinatewise squareclass identities
+  [
+  [1-t_i^2]=[t_jt_k]qquad({i,j,k}={1,2,3}),
+  ]
+  from the three individual elliptic equations and the product Kummer class.
+- `RANK_TWO_ALL_ODD_TORSION_T_BRANCH_REDUCTION_2026-12-09.md` already gives a split-cubic reduction, a one-root chart, and an explicit genus-one quartic model for the rational splitting condition.
+
+The present (u,v) chart is therefore an alternative coordinate description of the same symmetric pair-sum/split-cubic geometry, not a new independent obstruction. The prior valuation observation that a unique least-valuation term cannot occur is weaker than the existing exactly-one-nonunit theorem.
+
+There is also an important scope distinction: the (a_i,Z) residual equations above give the displayed symmetric core and the square condition on (prod(1-t_i)), but they do not by themselves supply the three individual equations
+[
+Neta_i^2=t_i(1-t_i^2).
+]
+Those are additional hypotheses in the repository's all-odd Kummer-(T) branch and must not be silently inferred from the symmetric identities.
+
+## 4. What survives and what does not
+
+**Exact reusable output:** the (u,v) chart and the corrected formula for (Z^2) above.
+
+**Not established:** a new local obstruction, a global descent, exclusion of the all-odd (T)-branch, or perfect-cuboid nonexistence. The chart does not improve the existing split-cubic/genus-one reduction unless it yields a genuinely new constraint from the coordinatewise elliptic squareclasses.
+
+**Next meaningful test:** rewrite all three coordinatewise identities ([1-t_i^2]=[t_jt_k]) in the (u,v,w) chart and check whether they yield a squareclass condition independent of the existing split-cubic quartic and the rational-circle conditions. If they merely reproduce those conditions, close this chart as a reparametrization and return to the global support bottleneck.
