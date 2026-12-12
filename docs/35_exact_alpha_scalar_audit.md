@@ -99,3 +99,18 @@ The public repository search for PROOF_UNIFORM_HEIGHT_UPGRADES, 38_29, and gener
 ## Research-method checkpoint
 
 Further formal-series expansions, finite-degree coefficient tables, or repeated finite-field enumerations will not resolve this scalar question. The next productive input is the exact generator/model/height record from the companion artifact, after which a short certified p-adic computation decides the threshold. Until that data are exposed, the honest status is **unresolved**, not pass and not counterexample.
+
+
+## 2026-12-12 refinement: the named generator is not essential
+
+The scalar
+\[
+\alpha_p(P)=h_p(P)/\log_p(P)^2
+\]
+is independent of the chosen non-torsion rational point on a rank-one elliptic curve. If \(P=nG+T\) with \(T\) torsion, then the p-adic logarithm kills torsion and is additive, while the quadratic p-adic height kills torsion and its associated bilinear pairing pairs torsion trivially. Thus
+\[
+\log_p(P)=n\log_p(G),\qquad h_p(P)=n^2h_p(G),
+\]
+and the ratio is unchanged.
+
+Accordingly, the actual computational input can be any exact rational non-torsion point, not necessarily the companion's named generator or a saturated generator. The rank-one hypothesis remains essential: without it, two non-torsion points need not lie in the same rational rank-one direction. This refinement reduces the data-recovery burden but does not supply the missing point or any of the four p-adic valuations. See [docs/67](67_integral_sigma_unit_and_scalar_invariance.md) for the proof and the integral finite-disk sigma-unit lemma.
