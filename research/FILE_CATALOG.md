@@ -1,3 +1,6 @@
+## M-188 odd-edge gcd / common-hypotenuse scale bridge
+- [Exact gcd identity and cross-parametrization theorem](../ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md) — proves \(\gcd(D,a)=\gcd(a,k)\), shows \(\gcd(a,b),\gcd(a,c)\) are coprime to \(D\), and obtains five pairwise-coprime gcd factors linking the two Euclidean parametrizations. The factor-pair reformulation is audited as already contained in the common-hypotenuse reduction; no nonexistence conclusion.
+
 - [t-parameter symmetric-chart cross-check](../docs/73_t_parameter_reduction_crosscheck.md) — corrected two-coordinate chart, overlap with the all-odd Kummer-T split-cubic setup, and singleton-B inert-prime selector/leading-unit formula; the E1 unit-character comparison remains open.
 
 ## M-187 exceptional common-prime Jacobi condition
