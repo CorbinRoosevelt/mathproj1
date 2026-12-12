@@ -1,3 +1,13 @@
+## M-184 — dyadic Hilbert reciprocity cancellation on the coprime stratum
+
+Assume E1 and gcd(N,Q)=1, with N=V₂²−U₂² and Q=a⁴+b⁴. Hilbert reciprocity for γ=(V₁+W₁√2)/((1+√2)H) and θ=W₂−V₂√2 gives
+\[
+1=(2/W₂)(-N/H)(HW₁/Q).
+\]
+Quadratic reciprocity reduces this to (2/W₁)(2/W₂)(−2/H)=1, which is already forced by E1's W₁W₂/H≡1 mod8 and H≡1 mod4. Thus this particular global Hilbert product adds no obstruction on the coprime stratum. The common-prime leading-unit terms remain unresolved.
+
+Proof: [M-184](E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md).
+
 ## M-183 — all-prime local square conditions for the E1 roots
 
 M-183 extends M-181 from p≡7 mod8 to every odd p|N=V₂²−U₂². Such primes are 1 or 7 mod8 and avoid H. If p∤Q=a⁴+b⁴, both normalized roots are p-units and E1 requires both Legendre symbols +1. If p|Q, then p≡1 mod8, exactly one root is divisible, and the other is congruent to 2W₁W₂/H; E1 requires this unit root to be a residue and the divisible root to satisfy the full p-adic square criterion.
