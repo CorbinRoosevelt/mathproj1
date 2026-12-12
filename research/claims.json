@@ -72,7 +72,7 @@
         "GENUS_FIVE_FIFTH_ELLIPTIC_QUOTIENT_EXPLICIT_HALF_2026-12-10.md"
       ],
       "gaps": [
-        "No relation yet connects the selected K± inert valuations to the E1 Brahmagupta root factors.",
+        "M-181 adds a separate local residue condition on the E1 roots at the same inert primes, but no formula yet relates the p-adic unit part of K_sel to that root-residue character, and no global reciprocity contradiction is known.",
         "The fifth Kummer vector is not an independent Kummer rank; the global parity is a necessary arithmetic datum, not an obstruction.",
         "No E1 proof or perfect-cuboid nonexistence result."
       ]
