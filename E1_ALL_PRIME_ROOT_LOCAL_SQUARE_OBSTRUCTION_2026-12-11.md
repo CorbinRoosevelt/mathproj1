@@ -193,6 +193,7 @@ factors N exactly by trial division, and tests the full p-adic square criterion 
 |---|---:|---:|---:|
 | Primitive Euclid pairs | 2,040 | 4,582 | 8,156 |
 | Master-Hits | 270 | 462 | 698 |
+| Master-Hits satisfying both global E1 square conditions | 0 | 0 | 0 |
 | Odd prime occurrences tested over all N | 905 | 1,625 | 2,527 |
 | Common-prime occurrences \(p\mid N,Q\) | 38 | 60 | 91 |
 | Disjoint occurrences \(p\mid N,\ p\nmid Q\) | 867 | 1,565 | 2,436 |
@@ -218,7 +219,7 @@ At p=31, the two M-181 root residues are both squares, so the \(p\equiv7\pmod8\)
 \]
 Thus the unit root fails the common-prime condition (5), and the divisible root also fails the p-adic square criterion because its valuation is odd. This Master-Hit is ruled out by the new \(p\equiv1\pmod8\) local test.
 
-The bounded survivors are not E1 solutions: they pass only these local tests. No global E1 proof is claimed.
+The bounded survivors are not E1 solutions: they pass only these local tests. The exact enumeration finds no Master-Hit satisfying both global E1 square conditions through bound 200, but this remains bounded evidence only.
 
 ## 5. Research interpretation
 
