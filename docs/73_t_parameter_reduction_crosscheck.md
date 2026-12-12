@@ -153,3 +153,65 @@ Their product obeys
 where (A=prod_i(1+t_i)), (B=prod_i(1-t_i)), and (q=t_1t_2t_3). In the full all-odd (T)-branch, (A) and (B) are both rational squares, so the product relation is automatic at the squareclass level. There are two independent coordinatewise squareclass conditions, not three independent ones.
 
 This calculation does not yet simplify those two conditions to a contradiction or to a lower-genus curve. It makes explicit where the extra arithmetic sits relative to the split-cubic chart.
+
+
+## 6. Singleton-(B) inert primes: the K± selector is the sign of (t_2)
+
+There is one exact local bridge worth retaining between M-180 and M-25/M-182. Assume an odd prime (p) satisfies
+[
+pequiv7pmod8,qquad pmid V^2-U^2,
+]
+and lies in the singleton-(B) physical support stratum
+[
+pmid B,qquad p
+mid ACD.
+]
+Here (U=A/u, V=C/u), and (p
+mid u). Write (b=v_p(B)>0), and define
+[
+Uequivkappa Vpmod p,qquad Eequiv-sigma Gpmod p,
+quad kappa,sigmain{pm1}.
+]
+Since (E^2=A^2+B^2) and (G^2=B^2+C^2), there are signs
+(epsilon_E,epsilon_Gin{pm1}) with
+[
+Eequivepsilon_E A,qquad Gequivepsilon_G Cpmod p.
+]
+Using (Aequivkappa C) and (Eequiv-sigma G) gives
+[
+epsilon_Eepsilon_G=-sigmakappa,
+qquad
+EGequiv-sigmakappa,ACpmod p.
+]
+But
+[
+(EG+AC)(EG-AC)=B^2D^2
+]
+has valuation (2b), and (p) is odd, so exactly one factor is a unit and the other has valuation (2b). It follows that
+[
+oxed{
+v_p(t_2)=
+egin{cases}
+-b,&kappa=sigma,\
++b,&kappa
+esigma,
+end{cases}
+qquad
+t_2=rac{BD}{EG+AC}=rac{EG-AC}{BD}.
+}
+]
+M-180 selects (K_+=VE+UG) exactly when (kappa=sigma). Therefore
+[
+oxed{K_+	ext{ selected}iff v_p(t_2)<0,qquad
+K_-	ext{ selected}iff v_p(t_2)>0.}
+]
+If in addition (pmid N) (equivalently (b) is odd in this singleton-(B) stratum), M-25's signed half-angle rule identifies the corresponding labelled pair factor:
+[
+oxed{
+K_+	ext{ selected}iff pmidDelta_2^+,qquad
+K_-	ext{ selected}iff pmidDelta_2^-.
+}
+]
+Here (Delta_2^pm) are the numerator/denominator pair factors defined in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md).
+
+This is an exact selector crosswalk, obtained by composing the physical congruences with M-180 and M-25. It does **not** identify the leading unit of the selected (K_pm) with either E1 root character ((R/Hmid p)) or ((L/Hmid p)). M-182 already shows the fifth Kummer valuation vector is the affine prediction of the earlier quotients; the remaining gap is still at the unit-character level. The argument also applies only to the singleton-(B) support case: in the ordinary-AC and no-edge-support cases, (p) need not divide (N), and no (t_i)-sign conclusion follows from M-25.
