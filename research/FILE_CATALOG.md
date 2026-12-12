@@ -1,4 +1,7 @@
 ## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
+- [Global coprime factorization and primewise face/body valuations](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md) — normalized E1 roots r_+/G_+ and r_-/G_- are coprime and multiply to D/(q_Bq_C). Their qA-supported valuations are v_p(D)=v_p(F_A)+v_p(H_A); their qB/qC-supported valuations are v_p(H_X). Exact M-41/M-122/M-141/M-147 synthesis, not an obstruction.
+
+## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
 - [Signed Gaussian extraction and face/body valuations](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md) — qA: selected root divided p-adically by its signed Gaussian gcd has valuation v_p(D)=v_p(F_A)+v_p(H_A); qB/qC: selected root has valuation v_p(H_X), with v_p(F_X)=v_p(q_X). Exact M-41/M-122/M-141/M-147 synthesis, not an obstruction.
 
 ## E1 three-atom signed root-excess formula
