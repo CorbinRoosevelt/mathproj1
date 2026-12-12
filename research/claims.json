@@ -124,9 +124,7 @@
       "scope": "Negative cross-theorem inference audit combining M-166 and M-168 with the geometric scope of Stoll–Testa's automorphism action. No new local restriction, global realization, E1 proof, or cuboid nonexistence result.",
       "evidence": "For an equivariant map, kappa(g.P)=g.kappa(P) holds for all P and g, but equality kappa(P)=g.kappa(P) requires a fixed-point or invariant-point hypothesis not supplied by M-168. M-168 identifies the S3 action on incidence labels and Kummer coordinates, while M-166's eta_B is a local coordinate at a prime on one arithmetic state. The geometric action includes transformations involving i and is not proved to preserve the positive integral chart.",
       "depends_on": [
-        "M-28",
-        "M-29",
-        "M-30",
+        "M-78",
         "M-166",
         "M-168"
       ],
@@ -188,11 +186,9 @@
       "scope": "Exact incidence-level comparison of the genus-five U,V,W permutation with the point-stabilizer S3 in Stoll–Testa's S4 quotient, under the stated coordinate dictionary. Does not establish an embedding of the genus-five curve in the cuboid surface, a Jacobian/Picard correspondence, an arithmetic atom-to-sum map, or a cuboid obstruction.",
       "evidence": "Stoll–Testa identify the quotient S4 acting on {a1^2,a2^2,a3^2,-c^2}; the stabilizer of a1^2 is S3 and permutes the three rank-three quadrics a1^2+b1^2=c^2, a1^2+a3^2=b2^2, a1^2+a2^2=b3^2. Under B=a1,A=a2,C=a3,F=b1,G=b2,E=b3,D=c these are (B,F,D),(B,C,G),(A,B,E), the B-star triangles. M-27 identifies the genus-five equations indexed by U,V,W with those same triangles, and M-27/M-29 give the second sum-K4 and rank-five Kummer map. The S3 permutes the three pair quotients and fixes the triple quotient, so the indexed Kummer observation map is equivariant; its all-six kernel is fixed.",
       "depends_on": [
-        "M-27",
-        "M-29",
+        "M-78",
         "M-75",
         "M-84",
-        "M-78",
         "M-166"
       ],
       "source_files": [
@@ -228,12 +224,9 @@
       "scope": "Conditional local-data no-go for a uniform primewise linear atom-parity decoder in the M-28 all-odd rank-two Kummer-T branch. Does not rule out a map using endpoint valuations, local unit/cancellation data, or a global point; does not prove a cuboid obstruction.",
       "evidence": "M-28's singleton-B row gives atom parity vector 000000 and sum parity vector (0,0,0,eta_B,0,0), with eta_B unresolved. Any F2-linear map sends zero to zero. The same M-28 table gives nonzero rows depending on min endpoint valuations. M-27/M-29 give the reverse sum-to-Kummer map with rank five and all-six kernel.",
       "depends_on": [
-        "M-18",
-        "M-22",
-        "M-27",
-        "M-28",
-        "M-29",
+        "M-75",
         "M-77",
+        "M-78",
         "M-100",
         "M-160"
       ],
@@ -271,9 +264,7 @@
       "scope": "Exact F2 operator comparison and negative logical conclusion about what follows from the existing coordinate maps. Does not assert an arithmetic map between the three squareclass systems, and proves no E1 or perfect-cuboid obstruction.",
       "evidence": "M-100 identifies its normalized quarter-character triple with the M-20 H3 pairwise-product map. M-78/M-29 give the rank-five full Kummer map on six second-K4 sum forms with all-six kernel. Restricting the all-six vector to a triangular face gives the H3 all-three kernel. M-77's physical six-atom observation matrix has rank six. Since the inputs are defined in distinct coordinate systems and no homomorphism identifying them is supplied, equality of the abstract kernels does not imply equality of arithmetic squareclasses.",
       "depends_on": [
-        "M-20",
-        "M-22",
-        "M-29",
+        "M-76",
         "M-77",
         "M-78",
         "M-100",
@@ -390,8 +381,7 @@
       "scope": "Every hypothetical primitive perfect cuboid in the product-only/master-tuple normalization, conditional on the E1/perfect-space-diagonal square condition. Not a theorem about arbitrary product-only triples without the full cuboid hypotheses.",
       "evidence": "Complete hand proof by primewise support and valuation allocation. For p|h1 outside g, p|A and p∤qA, hence p∤D and p is absent from r+r-=gqAT. For p|g, the one-coordinate support forces the signed channel: d-- is impossible; x-only permits d++ or d-+; y-only permits d++ or d+-; z-only permits d++ only. Peschmann's G± square divisibilities place the signed channels into r±, and the exact product identity fixes the root valuations in the non-z-only cases. No computation, independent CAS verification, or Lean formalization is claimed.",
       "depends_on": [
-        "M-41",
-        "M-44",
+        "M-79",
         "M-147"
       ],
       "source_files": [
@@ -425,8 +415,7 @@
       "evidence": "Complete hand proof by comparing the strict-gap and three equal-gap local valuation cases for each odd p|d_{++}; the E1 root allocation follows from the exact signed Gaussian gcd identities and Peschmann's square divisibilities. The companion audit passed 6,420 local profiles checking the valuation transfer and gcd exponents. The audit is a transcription regression, not an independent proof of the source table or cuboid realizability. Since r_+,r_- are coprime, the q_A divisibilities give exact q_A root gcds; M-141 supplies the q_B/q_C root gcds, yielding the three-atom overlap identity.",
       "depends_on": [
         "P-02",
-        "M-41",
-        "M-44",
+        "M-79",
         "M-146",
         "M-141"
       ],
@@ -493,7 +482,7 @@
       "scope": "Necessary condition in the hypothetical perfect-cuboid/E1-square setting. The row identities include the M-171 balanced-overlap corrections; the body-hypotenuse column identities are unchanged. No E1 proof or nonexistence result.",
       "evidence": "M-141 gives the root gcd allocation. M-144 §2A/M-171 §6 give the balanced-prime row correction vectors: F_BC receives 3 min(c,alpha) from v,x_E and u,x_F; M_A receives 3 min(2c,alpha) from e,x_G. The H_B,H_C columns have no balanced correction because such primes do not divide D.",
       "depends_on": [
-        "M-44",
+        "M-79",
         "M-128",
         "M-141",
         "M-144"
@@ -623,7 +612,8 @@
       "source_ids": [
         "SRC-PES-E1",
         "SRC-CIP"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "M-140",
@@ -638,7 +628,8 @@
         "Candidate novelty is relative to inspected sources only; no exhaustive MathSciNet/zbMATH, dissertation, or multilingual priority search.",
         "No E1 obstruction or perfect-cuboid nonexistence follows."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "A-01",
@@ -652,7 +643,8 @@
       "gaps": [
         "Required radical upper bounds missing."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "C-01",
@@ -670,7 +662,8 @@
       "gaps": [
         "Full historical artifact tree missing; clean independent replay not performed in this cleanup."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "C-02",
@@ -685,7 +678,8 @@
       "gaps": [
         "Local Kummer images not independently certified."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "C-03",
@@ -699,7 +693,8 @@
       "gaps": [
         "Regression is corroborative only; written proof carries theorem."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "G-01",
@@ -728,7 +723,8 @@
       ],
       "source_ids": [
         "SRC-PES-FIBERS"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "G-03",
@@ -765,7 +761,8 @@
       "source_ids": [
         "SRC-PES-FIBERS",
         "SRC-CIP"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "G-05",
@@ -782,7 +779,8 @@
       ],
       "source_ids": [
         "SRC-KANTHARR"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "G-06",
@@ -798,7 +796,8 @@
       ],
       "source_ids": [
         "SRC-ASI-FINITE"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "G-07",
@@ -814,7 +813,8 @@
       ],
       "source_ids": [
         "SRC-ASI-RANK"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "G-08",
@@ -875,7 +875,8 @@
         "SRC-ASI-RANK",
         "SRC-ASI-FINITE",
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "K-02",
@@ -893,7 +894,8 @@
       "source_ids": [
         "SRC-ASI-FINITE",
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "K-03",
@@ -910,7 +912,8 @@
       "source_ids": [
         "SRC-ASI-FINITE",
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "K-04",
@@ -927,7 +930,8 @@
       "source_ids": [
         "SRC-ASI-FINITE",
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "K-05",
@@ -941,7 +945,8 @@
       "gaps": [
         "Need global support/denominator coupling."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "K-06",
@@ -958,7 +963,8 @@
       "source_ids": [],
       "superseded_by": [
         "K-07"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "K-07",
@@ -991,7 +997,8 @@
       ],
       "source_ids": [
         "SRC-ASI-POLY3"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-02",
@@ -1010,7 +1017,8 @@
       "source_ids": [
         "SRC-AMRAL-FIXED",
         "SRC-AMRAL-OVERVIEW"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-03",
@@ -1028,7 +1036,8 @@
       "source_ids": [
         "SRC-AMRAL-1E12",
         "SRC-MATSON"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-04",
@@ -1045,7 +1054,8 @@
       ],
       "source_ids": [
         "SRC-ANDO-CHABAUTY"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-05",
@@ -1063,7 +1073,8 @@
       "source_ids": [
         "SRC-WEILUN-DA",
         "SRC-ST"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-06",
@@ -1083,7 +1094,8 @@
       "source_ids": [
         "SRC-YACHI",
         "SRC-ASI-RANK"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-07",
@@ -1101,7 +1113,8 @@
       "source_ids": [
         "SRC-YIYU",
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-08",
@@ -1117,7 +1130,8 @@
       ],
       "source_ids": [
         "SRC-PLICK"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-09",
@@ -1134,7 +1148,8 @@
       ],
       "source_ids": [
         "SRC-YACHI"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-10",
@@ -1152,7 +1167,8 @@
       ],
       "source_ids": [
         "SRC-PLICK"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-11",
@@ -1168,7 +1184,8 @@
       ],
       "source_ids": [
         "SRC-ANDO-CHABAUTY"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-12",
@@ -1184,7 +1201,8 @@
       ],
       "source_ids": [
         "SRC-ANDO-CHABAUTY"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "L-13",
@@ -1299,7 +1317,8 @@
           "Plick's seven-segment product is not the six normalized-leg product.",
           "Euler-brick, perfect-cuboid, and master-tuple scopes must remain separate."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-76",
@@ -1367,7 +1386,8 @@
           "Elliptic rank filters, torsion-organized near-cuboid families, and Gaussian conjugation/2-adic gates are prior art in nearby settings; the possible new step is the exact physical-atom-indexed torsion-T branch correspondence.",
           "Do not claim elliptic-curve parameterization of rational cuboids or common square-difference conditions as new; MacLeod 2015 supplies explicit constructions."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-77",
@@ -1425,7 +1445,8 @@
           "A novelty claim requires showing that the physical six-atom observations add information not already encoded in the eight S3 factor equations; prove the decoder's S3-equivariance before asserting a new invariant.",
           "The Spohn–Chein–Lagrange derived-Eulerian exclusion is a strict subfamily theorem and must not be promoted to a universal perfect-cuboid obstruction."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-78",
@@ -1515,7 +1536,8 @@
           "Credit Korec 1992 for simultaneous body-diagonal Gaussian parameterization/allocation. His Theorem 3.2 merely restates B^2+C^2=G^2; do not claim it supplies an extra three-body compatibility law.",
           "The selected Korec k_i=0 state corresponds to the common-leg q_i content; the k_i=1,2 labels are Gaussian allocation choices, not the repository torsion signs or Kummer parity bits."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-79",
@@ -1615,7 +1637,8 @@
           "Do not claim the Brahmagupta factorization f1=RL as new; Peschmann 2604.28072 Theorem 2.2 proves it. The candidate addition is gcd(R,L)=q_Bq_C and its six-atom interpretation.",
           "The corrected Korec-to-M51 slope map is explicit, but Theorem 3.2 is tautological relative to the face equation. Do not use it as an independent lambda-elimination constraint or identify k_i with torsion signs."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-80",
@@ -1645,7 +1668,8 @@
         "caveats": [
           "External CI build verified at commit 95cb89a92ff74695c987e0c2c5db9268f9b89344; the repository itself was not locally rebuilt in this session."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-81",
@@ -1691,7 +1715,8 @@
           "Keep separate from the core arithmetic chain.",
           "General-type surface geometry, 48-node resolution, K3 quotient and rank-20 Néron–Severi analysis are prior art; do not attribute the face-cuboid K3 Picard rank to the full perfect-cuboid surface."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-83",
@@ -1721,7 +1746,8 @@
           "Literature search is not exhaustive.",
           "The T-branch torsion interpretation has narrower hypotheses than the geometric star theorem."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-84",
@@ -1752,7 +1778,8 @@
           "Only the formal geometric edge-label action is used; do not infer an arithmetic symmetry on positive integer cuboids.",
           "The script is a finite audit of the 24-element group action; the universal identity is the change-of-basis formula."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-85",
@@ -1783,7 +1810,8 @@
           "The finite script audits only the F2 truth table; the valuation proof is in the note.",
           "Do not conflate the q_B/q_C composition selector with the Euclid compensation bit."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-86",
@@ -1812,7 +1840,8 @@
           "The eight-case audit is finite corroboration; the table follows from the exact formulas.",
           "This is local incidence, not global arithmetic obstruction."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-87",
@@ -1841,7 +1870,8 @@
           "The common twist is a local variable, not a globally constrained character.",
           "The F2 script audits the matrix, while the equality of the two products is proved in the note."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-88",
@@ -1875,7 +1905,8 @@
           "The common-flip kernel is an abstract operator kernel, not an arithmetic identification of the input characters.",
           "The three O2 rows refer to mutually exclusive atom-support strata, not simultaneous same-prime torsion signs."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-89",
@@ -1906,7 +1937,8 @@
           "The divisor vectors are principal divisors, not nontrivial divisor classes.",
           "The matrix organizes the geometry but is not a descent obstruction."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-90",
@@ -1938,7 +1970,8 @@
           "The explicit half is a consequence of the split cubic and the induced rational point; it is not evidence that the paper's full-five descent is a product of five elliptic descents.",
           "The local arithmetic of the weighted sums remains to be coupled to the existing atom support data."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-91",
@@ -1970,7 +2003,8 @@
           "Kummer matrix row orders differ by a permutation between the elliptic half coordinates and O2; the underlying rank-two pairwise-sum operator is the same.",
           "The relation is proved only for the five distinguished points induced by a common genus-five point, not arbitrary independent points on the five elliptic curves."
         ]
-      }
+      },
+      "depends_on": []
     },
     {
       "id": "M-92",
@@ -2055,8 +2089,8 @@
       "scope": "Exact F2 matrix identity on the physical atom K4 and genus-five sum K4; no arithmetic identification between their inputs and no perfect-cuboid obstruction.",
       "evidence": "Direct matrix multiplication, exact ranks/kernels, one-hot edge table, and exhaustive 64-state GF(2) audit.",
       "depends_on": [
-        "M-20",
-        "M-22",
+        "M-76",
+        "M-77",
         "M-46",
         "M-84",
         "M-88",
@@ -2085,9 +2119,8 @@
       "scope": "Primitive cuboid parity normalization A,D odd and B,C even; uses only G^2=B^2+C^2 and D^2=A^2+G^2. Exact squareclass identity, not a nonexistence result.",
       "evidence": "Hand proof from gcd(D+A,D-A)=2q_A, coprime square factorization of D±A, and the two Gaussian square orientations of the primitive triangle (B/e,C/e,G/e). Finite exact audit over 1,702 independent primitive-triangle pairs checks both orientations.",
       "depends_on": [
-        "M-20",
-        "M-75",
-        "M-76"
+        "M-76",
+        "M-75"
       ],
       "source_files": [
         "LEGACY_GAUSSIAN_TWIST_TO_PHYSICAL_OPPOSITE_EDGE_CLASS_2026-12-10.md",
@@ -2136,9 +2169,8 @@
       "scope": "Hypothetical primitive perfect cuboid with all face and space diagonals integral; c2,c3 use E,F in their norm-square identities. Exact coordinate dictionary, not an obstruction.",
       "evidence": "Hand proof of c1 via M-95; exact norm identities for z2=E^2+AD-iBC and z3=F^2+AD+iBC; prime-by-prime gcd valuations [g2]_odd=[v q_C], [g3]_odd=[u q_B]; 2-adic orientation shows both Gaussian primitive factors are squares up to sign. SymPy polynomial audit passed.",
       "depends_on": [
-        "M-20",
-        "M-75",
         "M-76",
+        "M-75",
         "M-95"
       ],
       "source_files": [
@@ -2187,7 +2219,7 @@
       "scope": "Exact composition of global squareclass coordinate dictionaries and linear maps; valuation-parity offset only at p=2. Does not identify arithmetic inputs, curves, Jacobians, or Selmer groups.",
       "evidence": "M-94 exact GF(2) matrix factorization; M-20 pairwise-product quotient has the identical matrix and diagonal kernel; M-97 exact Gaussian twist-to-matching dictionary. The local distinction follows from v_p(2)=0 for odd p while 2 may be a nonsquare unit in Q_p.",
       "depends_on": [
-        "M-20",
+        "M-76",
         "M-94",
         "M-97"
       ],
@@ -2210,7 +2242,7 @@
       "scope": "Hypothetical primitive perfect cuboid with all face and space diagonals integral; composition of M-97 with the quarter-character square/twice-square theorem. Necessary squareclass identity, not an obstruction.",
       "evidence": "Two-case calculation in beta=v2(B), gamma=v2(C); the branch-dependent 2^epsilon in K_B,K_C cancels the quarter-character branch, yielding the fixed middle factor 2.",
       "depends_on": [
-        "M-20",
+        "M-76",
         "M-94",
         "M-97",
         "M-99"
@@ -2308,9 +2340,9 @@
       "scope": "Dependency/information-content classification of claims M-20, M-22, M-28/M-46, M-42/M-54/M-82, M-75, M-83–M-92, and M-97–M-103. No new arithmetic theorem beyond the cited exact identities and conditional support intersections.",
       "evidence": "Exact matrix identity and kernel comparison; M-91 rank/kernel theorem; M-101 exact parameter identity; M-92 weighted-sum prime-support theorem; M-75 unique-5-atom/E1 support theorem; M-102/M-103 conditional support intersections.",
       "depends_on": [
-        "M-20",
-        "M-22",
-        "M-28",
+        "M-76",
+        "M-77",
+        "M-78",
         "M-46",
         "M-75",
         "M-83",
@@ -2687,7 +2719,7 @@
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal, using the standard six pairwise-coprime physical gcd atoms and the three matching-derived triangles.",
       "evidence": "Hand proof: six-atom pairwise coprimality and the Pythagorean equations give vq_C|E, uq_B|F, eq_A|G; substitution into the exact matching normalizers yields the three pairwise products. The coprimality corollary uses M-83's branch-independent valuation-leader theorem: each odd p|N divides one leg in each matching triangle, while a primitive Pythagorean hypotenuse is coprime to its legs.",
       "depends_on": [
-        "M-14",
+        "M-75",
         "M-76",
         "M-83",
         "M-105"
@@ -2759,8 +2791,7 @@
       "scope": "Every hypothetical primitive perfect cuboid with integral body diagonal satisfying the standard master-square and E1-square conditions; local valuation refinement on all odd primes supported on q_A,q_B,q_C.",
       "evidence": "Hand proof: combine the exact E1 gcd identities gcd(S,U1U2)=gq_A and gcd(S,abmn)=q_Bq_C with the physical equalities q_A=gcd(D,G), q_B=gcd(D,F), q_C=gcd(D,E) and pairwise coprimality of u,v,e,q_A,q_B,q_C. The primewise refinement uses the strict valuation inequality on each diagonal atom and the corresponding body/face Pythagorean equation.",
       "depends_on": [
-        "M-38",
-        "M-39",
+        "M-79",
         "M-105",
         "M-116",
         "M-117",
@@ -3062,8 +3093,8 @@
       "scope": "Hypothetical primitive perfect cuboid in the all-odd rank-two Kummer-T branch; no E1 square assumption.",
       "evidence": "Hand proof: every p|q_Bq_C divides N; the M-25 unique-nonunit Kummer-T theorem and M-82 qB/qC endpoint equality force v_p(D)=v_p(q_X), so p∤T. The definitions of λ_X and δ_FB then give the Smith anti-resonance.",
       "depends_on": [
-        "M-25",
-        "M-82",
+        "M-78",
+        "M-79",
         "M-123",
         "M-126",
         "M-128"
@@ -3245,7 +3276,8 @@
       "gaps": [
         "No branch elimination."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "P-02",
@@ -3260,7 +3292,8 @@
       "gaps": [
         "Does not imply h1=1 or gcd(s,m)=1."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "P-03",
@@ -3272,7 +3305,8 @@
         "PRODUCT_ONLY_SUPPORT_SPLIT_CORRECTION_2026-12-09.md"
       ],
       "gaps": [],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "S-01",
@@ -3291,7 +3325,8 @@
         "SRC-ASI-POLY1",
         "SRC-ASI-POLY2",
         "SRC-ASI-POLY3"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "S-02",
@@ -3305,7 +3340,8 @@
       "gaps": [
         "Does not rule out adaptive/infinite/local-global methods."
       ],
-      "source_ids": []
+      "source_ids": [],
+      "depends_on": []
     },
     {
       "id": "V-01",
@@ -3322,7 +3358,8 @@
       ],
       "source_ids": [
         "SRC-ST"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "V-02",
@@ -3372,7 +3409,8 @@
       ],
       "source_ids": [
         "SRC-SATO"
-      ]
+      ],
+      "depends_on": []
     },
     {
       "id": "M-137",
@@ -3410,7 +3448,7 @@
         "M-123",
         "M-124",
         "M-122",
-        "M-44"
+        "M-79"
       ],
       "source_files": [
         "UNIVERSAL_TWO_ADIC_DIAGONAL_ATOM_SYNCHRONIZATION_THEOREM_2026-12-11.md"
@@ -3691,6 +3729,261 @@
           "No perfect cuboid is known."
         ]
       }
+    },
+    {
+      "id": "M-117",
+      "statement": "At every odd prime in N_odd, the four-star valuation decoder determines exactly which of the three primitive Gaussian body-triangle representations are active. The exact gcd lattice of H_A,H_B,H_C is D/(q_Xq_Y) pairwise and T=D/(q_Aq_Bq_C) jointly.",
+      "status": "hand_proof_in_scope",
+      "scope": "Primewise activation dictionary and exact body-hypotenuse gcd lattice for a hypothetical primitive perfect cuboid with integral body diagonal.",
+      "evidence": "Compose M-114's support/leader decoder with the primitive Gaussian body-triangle norms; pairwise and triple gcds follow from the pairwise-coprime q_A,q_B,q_C divisors of D.",
+      "depends_on": [
+        "M-114",
+        "M-75",
+        "M-83"
+      ],
+      "source_files": [
+        "FOUR_STAR_GAUSSIAN_ACTIVATION_THEOREM_2026-12-10.md"
+      ],
+      "gaps": [
+        "No E1 or nonexistence conclusion."
+      ]
+    },
+    {
+      "id": "M-118",
+      "statement": "The product of the six primitive matching/body hypotenuses is (DZ)^2 T, so its squarefree kernel is sf(T), where T is the common gcd of the three primitive body hypotenuses; gcd(Z,D)=gcd(Z,T)=1.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact six-hypotenuse cross-network product and squareclass theorem for a hypothetical primitive perfect cuboid with integral body diagonal.",
+      "evidence": "M-116 gives h_Ah_Bh_C=Z^2; M-117 gives H_AH_BH_C=D^2T. Multiply and use gcd(D,Z)=1.",
+      "depends_on": [
+        "M-116",
+        "M-117"
+      ],
+      "source_files": [
+        "SIX_HYPOTENUSE_CROSS_NETWORK_SQUARECLASS_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Does not prove T square or E1."
+      ]
+    },
+    {
+      "id": "M-119",
+      "statement": "For every odd p|D, p divides none of the three primitive matching hypotenuses and occupies exactly two or three of the three primitive body hypotenuses. Three-fold occupancy occurs exactly when p|T; two-fold occupancy identifies the missing q_X on a diagonal atom.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact prime-incidence theorem for the six matching/body primitive hypotenuses in a hypothetical primitive perfect cuboid with integral body diagonal.",
+      "evidence": "M-116 gives gcd(Z,D)=1; M-117 gives body Gaussian activation and the T gcd lattice; the physical support table identifies the missing representation.",
+      "depends_on": [
+        "M-116",
+        "M-117",
+        "M-83",
+        "M-75"
+      ],
+      "source_files": [
+        "SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No E1 or nonexistence conclusion."
+      ]
+    },
+    {
+      "id": "M-149",
+      "statement": "For n|h_1 in the ordered M-146 product-only branch, the product of gcd(n,U) over the nine primitive triangle areas has the exact factorization n_x^6 n_y^6 n_z^3 gcd(n_x,g_v)^3 gcd(n_y,g_u)^3 gcd(n_z,Omega_A)^3 gcd(n_z,Delta_A)^2; its squareclass is the displayed h_1,z/common-content/diagonal-overlap character.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact nine-area divisor-energy formula in the ordered product-only/master-tuple branch.",
+      "evidence": "Primewise proof by the three one-coordinate support cases and the two strict diagonal valuation orientations; bounded local regression is transcription evidence only.",
+      "depends_on": [
+        "M-146",
+        "M-142",
+        "M-75"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_NINE_AREA_CONTENT_ENERGY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Does not eliminate the branch or prove E1/nonexistence."
+      ]
+    },
+    {
+      "id": "M-150",
+      "statement": "For n|h_1 in the ordered M-146 branch, the 81-term capped triple-incidence energy product gcd(n,U,K) over nine primitive areas and nine primitive hypotenuses has the exact factorization stated in M-150, including the h_1,z Omega_A and Delta_A exponents.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact three-way area/hypotenuse/content incidence energy in the ordered product-only branch.",
+      "evidence": "Primewise proof by the three one-coordinate support cases; equal ordinary-edge endpoint cases and both diagonal orientations are included.",
+      "depends_on": [
+        "M-146",
+        "M-149",
+        "M-144",
+        "M-124"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_CONTENT_AREA_HYPOTENUSE_TRIPLE_INCIDENCE_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Necessary identity only; no E1 or nonexistence conclusion."
+      ]
+    },
+    {
+      "id": "M-151",
+      "statement": "The M-149 nine-area energy and M-150 triple-incidence energy satisfy an exact compatibility identity after eliminating common ordinary-edge and diagonal valuation factors.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact cross-theorem identity in the ordered M-146 product-only branch.",
+      "evidence": "Direct substitution of the complete M-149 and M-150 formulas; no independent computation or formalization claimed.",
+      "depends_on": [
+        "M-149",
+        "M-150"
+      ],
+      "source_files": [
+        "PRODUCT_ONLY_AREA_TRIPLE_ENERGY_COMPATIBILITY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Not an independent obstruction."
+      ]
+    },
+    {
+      "id": "M-152",
+      "statement": "Conditional on E1 in the ordered M-146 branch, the squarefree kernel of the M-150 triple-incidence energy is supported on h_1,z=gcd(q_A,d_{++})=gcd(h_1,r_-), and is coprime to r_+.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact E1-root support corollary in the ordered product-only branch.",
+      "evidence": "Compose M-150's squareclass with M-147's q_A signed allocation and M-148's root gcd identities.",
+      "depends_on": [
+        "M-147",
+        "M-148",
+        "M-150",
+        "M-146"
+      ],
+      "source_files": [
+        "TRIPLE_INCIDENCE_L_ROOT_SQUARECLASS_SUPPORT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No E1 proof or nonexistence conclusion."
+      ]
+    },
+    {
+      "id": "M-153",
+      "statement": "The M-143/M-144 Z-support proof omitted balanced primes simultaneously dividing an ordinary physical atom and its normalized face hypotenuse. The Euler-brick example realizes the overlap; the perfect-cuboid global occurrence question is open. M-171 subsequently repairs the universal cross-energy identity by an explicit correction factor.",
+      "status": "open",
+      "scope": "Proof-gap audit and local counterexample to the attempted support exclusion; not a perfect-cuboid counterexample.",
+      "evidence": "Explicit Euler-brick arithmetic, comparison with M-49's restricted p|g scope, and M-154 local square compatibility. M-171 later repairs the global identity rather than excluding the balanced state.",
+      "depends_on": [
+        "M-49",
+        "M-149",
+        "M-150",
+        "M-154",
+        "M-171"
+      ],
+      "source_files": [
+        "M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md"
+      ],
+      "gaps": [
+        "Whether any genuine perfect cuboid realizes a balanced prime remains open."
+      ]
+    },
+    {
+      "id": "M-154",
+      "statement": "At an odd balanced prime p|U_2W_1 with p∤U_1V_1V_2, both required master and space-diagonal square radicands are automatically squares in Z_p; any global roots obey the exact signed congruences and eta=delta epsilon.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact local p-adic compatibility theorem, not a global realization result.",
+      "evidence": "Hensel's lemma at the common unit summand proves local solubility; factorization of differences of squares gives exact valuations and signs.",
+      "depends_on": [
+        "M-153",
+        "M-79"
+      ],
+      "source_files": [
+        "BALANCED_ORDINARY_EDGE_SIMULTANEOUS_SQUARE_LOCAL_COMPATIBILITY_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No global exclusion or construction."
+      ]
+    },
+    {
+      "id": "M-155",
+      "statement": "The quotient of the M-150 triple-incidence energy by the M-149 area energy has squareclass gcd(h_1,Gamma) gcd(h_1,z,Delta_A), equivalently the ordinary-edge common-area and D-leading diagonal-overlap character; the theorem chain does not force it to be trivial.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact cross-theorem squareclass corollary in the ordered M-146 branch.",
+      "evidence": "Compose M-149/M-150 and check independently against M-151; M-152 identifies the E1 L-root support.",
+      "depends_on": [
+        "M-149",
+        "M-150",
+        "M-151",
+        "M-152"
+      ],
+      "source_files": [
+        "AREA_TRIPLE_INCIDENCE_PARITY_CLOSURE_2026-12-11.md"
+      ],
+      "gaps": [
+        "No square-forcing theorem or E1 proof."
+      ]
+    },
+    {
+      "id": "M-156",
+      "statement": "For a balanced prime p|U_2W_1 with p∤U_1V_1V_2, the primitive secondary Pythagorean triple (s/h,t/h,U_1U_2/h)=(r'^2+s'^2,2r's',r'^2-s'^2) has p-adic valuation u in exactly one of r'-s' and r'+s'; M-154's sign eta selects the factor.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact sign transfer from the local Gaussian-root signs to the global secondary Euclid factors.",
+      "evidence": "Compose M-39/M-40's primitive Pythagorean reduction with M-154's signed valuations; p∤h and the factors r'±s' are coprime at odd p.",
+      "depends_on": [
+        "M-79",
+        "M-154"
+      ],
+      "source_files": [
+        "BALANCED_PRIME_SECONDARY_EUCLID_SIGN_TRANSFER_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "Does not exclude balanced primes or prove E1."
+      ]
+    },
+    {
+      "id": "M-157",
+      "statement": "The weighted valuation-leader star together with the physical support label decodes the full nine-hypotenuse valuation profile at every odd p|D; it distinguishes singleton-D from D-leading diagonal support and gives occupancy three or four.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact prime-local cross-network decoder for a hypothetical primitive perfect cuboid.",
+      "evidence": "Combine M-83's weighted star with M-121/M-139's nine-hypotenuse profiles and the six-atom support classification.",
+      "depends_on": [
+        "M-83",
+        "M-121",
+        "M-139",
+        "M-75"
+      ],
+      "source_files": [
+        "VALUATION_LEADER_STAR_NINE_HYPOTENUSE_DECODER_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No E1 or nonexistence conclusion."
+      ]
+    },
+    {
+      "id": "M-158",
+      "statement": "The nine-area valuation sum does not obey the nine-hypotenuse cubic-LCM law: on a D-leading diagonal atom AD its exact defect from three times the maximum area valuation is 2v_p(A); M-142's area product is the correct replacement invariant.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact local contrast between the nine-area and nine-hypotenuse valuation laws.",
+      "evidence": "Direct substitution of M-142's area vector and M-139's hypotenuse vector.",
+      "depends_on": [
+        "M-139",
+        "M-142"
+      ],
+      "source_files": [
+        "NINE_AREA_CUBIC_LCM_FALSE_POSITIVE_AND_SQUARECLASS_LAW_2026-12-11.md"
+      ],
+      "gaps": [
+        "Applies conditionally if a D-leading diagonal prime occurs; no E1 consequence."
+      ]
+    },
+    {
+      "id": "M-167",
+      "statement": "The product of the nine primitive triangle areas contains every prime of N_odd; for each support type its valuation is explicitly given. Together with M-163, this partitions N_odd into primes visible in both area and hypotenuse networks (D-support) and primes visible only in the area network.",
+      "status": "hand_proof_in_scope",
+      "scope": "Exact physical-support and valuation theorem for a hypothetical primitive perfect cuboid with integral face/body diagonals.",
+      "evidence": "Primewise calculation from M-142's area formulas and M-75's exhaustive support types; M-163 supplies the hypotenuse-side comparison.",
+      "depends_on": [
+        "M-142",
+        "M-75",
+        "M-107",
+        "M-163"
+      ],
+      "source_files": [
+        "NINE_AREA_PHYSICAL_SUPPORT_COMPLEMENT_THEOREM_2026-12-11.md"
+      ],
+      "gaps": [
+        "No E1 or nonexistence consequence."
+      ]
     }
   ],
   "consolidation": {
