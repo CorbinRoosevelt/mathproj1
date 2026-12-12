@@ -1,5 +1,9 @@
 ## X(8) product quotient / B-star cover comparison
 
+Added [X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md). Horie–Yamauchi identify the cuboid surface over Q(i) as a quotient of X(8)×X(8), with X(8) a fixed genus-five modular curve, and determine the rank-64 Picard Galois module. The displayed master-fiber and X(8) sign covers are not equivariantly isomorphic: the master fiber has a base involution swapping all three inertia pairs, while no Möbius involution of the displayed X(8) base swaps {0,∞}, {±1}, and {±i} pairwise. More strongly, the (3,4,5) master fiber has an elliptic quotient with non-CM j-invariant 13027640977/21609, whereas the simple isogeny factors of J(X(8)) are CM; hence the two genus-five Jacobians are not isogenous over C. The correct surface-level target remains the diagonal quotient of H1(X(8))⊗H1(X(8)), not the rank-40 moving family local system. No E1 or perfect-cuboid obstruction.
+
+
+
 Added [X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md](../X8_PRODUCT_QUOTIENT_AND_BSTAR_COVER_COMPARISON_2026-12-11.md). Horie–Yamauchi already identify the cuboid surface over Q(i) as a quotient of X(8)×X(8), with X(8) a fixed genus-five modular curve, and determine the rank-64 Picard Galois module. I compared its displayed (Z/2)^3 sign-cover model with the master-fiber curve: the latter has a base involution swapping all three inertia pairs, while no Möbius involution of the displayed X(8) base swaps {0,∞}, {±1}, and {±i} pairwise. Thus these displayed covers are not equivariantly isomorphic, though abstract curve isomorphism or a different deck subgroup is not ruled out. The correct Picard/Jacobian target is the diagonal quotient of H1(X(8))⊗H1(X(8)), not an identification of the rank-40 moving family local system with Pic(S). No E1 or perfect-cuboid obstruction.
 
 ## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
