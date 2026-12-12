@@ -1,6 +1,6 @@
 ## M-180 — exceptional sum/difference routing into the fifth-half weighted Kummer pair
 
-Added [SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md). The result now covers every odd p|U²−V² with p∤EG: write U≡κV and E≡−σG; exactly one of K±=VE±UG is divisible, K+ iff κ=σ, and v_p(K_sel)=2v_p(B)+v_p(U²−V²). Every p≡7 (mod 8) dividing U²−V² is automatically coprime to EG in a primitive cuboid, so all inert primes are covered. Combining M-111 gives the sharpened global parity Σ_{p≡7}v_p(K_sel(p)) ≡ 1_{C>A} (mod 2): each inert prime is assigned to one weighted factor, not merely to their product. This is a stronger primewise localization of M-111/M-179, but the K± factors are not the E1 roots; no E1 obstruction follows.
+Added [SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md). For every odd p|U²−V² with p∤EG, write U≡κV and E≡−σG; exactly one of K±=VE±UG is divisible, K+ iff κ=σ, and v_p(K_sel)=2v_p(B)+v_p(U²−V²). A separate primitive-edge argument proves p∤EG automatically for every p≡7 (mod 8) dividing U²−V². Combining M-111 therefore yields Σ_{p≡7}v_p(K_sel(p)) ≡ 1_{C>A} (mod 2): every inert prime is assigned to one weighted factor, not merely to their product. This sharpens M-111/M-179, but the K± factors are not the E1 roots; no E1 obstruction follows.
 
 ## Derived-normalizer squareclass plane / B-star S3 cross-era scan
 
