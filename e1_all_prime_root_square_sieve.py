@@ -11,10 +11,11 @@ For a Master-Hit, put
   N=V2^2-U2^2.
 E1 requires both R/H and L/H to be integer squares.
 
-For every odd p|N, p is 1 or 7 mod 8 and p does not divide H.
-This script tests the exact necessary p-adic square criterion for both
-normalized roots at every such p, including the p|a^4+b^4 common-prime
-case where exactly one root is divisible by p.
+For every odd p|N, p is 1 or 7 mod 8 and p does not divide H. At p|Q=a^4+b^4
+with p not dividing N, p is 1 mod 8, p does not divide H R L, and E1
+requires both normalized roots to be quadratic residues modulo p. If p|Q and
+p|N, the full p-adic common-prime test is already included in the N loop.
+This script combines both exact necessary-condition families.
 
 No external packages are required. Default parameter bound: 100.
 """
@@ -143,16 +144,59 @@ def main():
 
                 rows.append((p, exponent, case, r_data, l_data))
 
-            if case_ok:
+            n_case_ok = case_ok
+            if n_case_ok:
                 counts["all_prime_local_pass"] += 1
                 if global_e1:
                     counts["local_pass_and_global_E1"] += 1
-                if len(first_pass) < 20:
-                    first_pass.append((a, b, m, n, H, N, rows))
             else:
                 counts["all_prime_local_fail"] += 1
+
+            # Complementary Q-side test. If p|Q and p|N, the common-prime
+            # case has already been tested by the full p-adic N-side test.
+            q_case_ok = True
+            q_rows = []
+            for p, exponent in sorted(factorint(Q).items()):
+                if p == 2:
+                    continue
+                counts["Q_prime_occurrences"] += 1
+                assert p % 8 == 1
+                assert H % p
+                if N % p == 0:
+                    counts["Q_N_common_occurrences"] += 1
+                    # M-183 handles this prime: exactly one root is divisible,
+                    # and its full p-adic square criterion is in the N loop.
+                    assert p in factors
+                    continue
+
+                counts["Q_N_disjoint_occurrences"] += 1
+                # Since R*L == -W1^2*N (mod p), both roots are p-adic units.
+                assert r % p and ell % p
+                assert R % p and L % p
+                r_symbol = legendre(r, p)
+                l_symbol = legendre(ell, p)
+                q_ok = (r_symbol == 1 and l_symbol == 1)
+                q_rows.append((p, exponent, r_symbol, l_symbol))
+                if not q_ok:
+                    q_case_ok = False
+                    counts["Q_local_failing_prime_occurrences"] += 1
+
+            if q_case_ok:
+                counts["Q_local_pass"] += 1
+            else:
+                counts["Q_local_fail"] += 1
+
+            combined_ok = n_case_ok and q_case_ok
+            if combined_ok:
+                counts["combined_local_pass"] += 1
+                if global_e1:
+                    counts["combined_local_pass_and_global_E1"] += 1
+                if len(first_pass) < 20:
+                    first_pass.append((a, b, m, n, H, N, rows, q_rows))
+            else:
+                counts["combined_local_fail"] += 1
                 if len(first_fail) < 20:
-                    first_fail.append((a, b, m, n, H, N, rows))
+                    first_fail.append((a, b, m, n, H, N, rows, q_rows))
 
     print(f"parameter_bound={bound}")
     print(f"primitive_euclid_pairs={len(pairs)}")
