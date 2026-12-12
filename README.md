@@ -1,4 +1,4 @@
-- [t-parameter symmetric-chart cross-check](docs/73_t_parameter_reduction_crosscheck.md) — records the exact (u,v) chart, corrects two conversational algebra slips, and explains that the symmetric core is already covered by the all-odd Kummer-(T) notes; no new obstruction is claimed.
+- [t-parameter symmetric-chart cross-check](docs/73_t_parameter_reduction_crosscheck.md) — records the corrected (u,v) chart, identifies its overlap with the all-odd Kummer-T reduction, and derives a singleton-B inert-prime selector/leading-unit crosswalk to compare with the E1 root character; no obstruction is claimed.
 
 ## M-187 — exceptional common-prime Jacobi condition
 - [Proof note](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md) — global reciprocity, including common primes, collapses to the known mod-8 identity because the apparent exceptional factors have even exponent by E1; this Hilbert pairing gives no new obstruction.
