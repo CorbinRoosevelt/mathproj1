@@ -1037,4 +1037,4 @@ At a balanced ordinary-edge prime (p\mid v,x_E) (cyclically (u,x_F) or (e,x_G)),
 
 ## M-178: E1 roots versus secondary Euclid factors
 
-M-148 gives \(r_+r_-=gq_AT\); M-156 gives \((r'-s')(r'+s')=U_1U_2/(gq_A)\). Their product cancels the master gcd and yields \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-164/M-156 allocate each balanced prime to exactly one signed secondary factor while M-148/M-164 keep it out of both E1 roots; M-177 shows its cube divides the area normalizer \(W\). M-178 records the resulting global selector divisibility. The unresolved step is a further global relation involving \(W/\mathfrak b^3\) and the residual secondary product.
+M-148 gives \(r_+r_-=gq_AT\); M-39/M-40 give \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A)\). Their product cancels the master gcd and yields \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 assigns balanced primes on the A-incident atoms \(v,x_E\) and \(u,x_F\) to one signed secondary factor; balanced \(e,x_G\) primes do not divide the secondary product. All three balanced atoms contribute their cube to \(W\). M-147 and M-87 give the two q_A selectors \(\rho_1\) and \(\tau_p\), whose global relation is open.
