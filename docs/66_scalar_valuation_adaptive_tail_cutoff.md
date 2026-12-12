@@ -109,8 +109,8 @@ More generally, the exact minimum retained degree can be found by testing (3) fo
 
 ## 2026-12-12 application of the p-integrality bound
 
-The scalar-integrality criterion in [doc 69](69_general_rank_one_height_scalar_integrality_criterion.md) gives \(c=1\) under the standard global height normalization for all 38 curve/prime instances in the eight rank-one rows. Substituting \(c=1\) into (3), the first omitted degree \(N_0=20\) works for every \(p\ge11\):
+The scalar-integrality criterion in [doc 69](69_general_rank_one_height_scalar_integrality_criterion.md) gives \(c=1\) under the standard global height normalization for all 38 curve/prime instances in the eight rank-one rows. Substituting \(c=1\) into (3), the first omitted degree \(N_0=20\) works for every \(p\ge11\). Indeed, with \(r_0=\lfloor\log_p(21)\rfloor\in\{0,1\}\),
 \[
-F_{p,1}(20)=20+3-1-2=20,
+F_{p,1}(20)=22-2r_0\ge20.
 \]
-and the next logarithmic jump occurs at \(N=p^2-1\), where the lower bound is \(p^2-3\ge118\). Thus retaining through degree 19 is enough for the analytic tail. If the normalization audit allows one inverse factor of p, use \(c=2\) and \(N_0=21\). The published cutoff (first omitted degree 23) remains valid and more conservative.
+The next logarithmic jump is at \(N=p^{r_0+1}-1\): its lower bound is \(p^2-3\ge118\) if \(r_0=1\), and \(p-1\ge22\) if \(r_0=0\). Thus retaining through degree 19 is enough for the analytic tail. If the normalization audit allows one inverse factor of p, use \(c=2\) and \(N_0=21\). The published cutoff (first omitted degree 23) remains valid and more conservative.
