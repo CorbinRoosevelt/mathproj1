@@ -27,6 +27,34 @@
   ],
   "claims": [
     {
+      "id": "M-179",
+      "statement": "For every hypothetical primitive positive perfect cuboid, the odd-prime squareclasses of B+E, B+G, B+D, E+D, G+D are respectively v,e,q_B,q_C,q_A. Consequently the six genus-five half-Kummer sum-edge parities are universally (v,e,q_B,epsilon_EG,q_C,q_A), with epsilon_EG=v_p(E+G) mod 2; no all-odd rank-two T-branch or p|N_odd hypothesis is needed. On the balanced e,x_G stratum, exactly the BG edge has valuation c, so Q_UV and Q_VW have Kummer vectors (c,0,c) and (c,c,0), while Q_UW and Q_Sigma are trivial.",
+      "status": "hand_proof_in_scope",
+      "scope": "Universal odd-prime squareclass transfer for every hypothetical primitive positive perfect cuboid, obtained from five primitive Pythagorean triangles and Cipollini's explicit genus-five elliptic-half Kummer formulas. Balanced e,x_G specialization is conditional on that local profile. No E1 proof, construction, or unrestricted nonexistence result.",
+      "evidence": "For a primitive Pythagorean triple, hypotenuse plus its even leg is a square and hypotenuse plus its odd leg is twice a square. Apply this to (A,B,E), (B,C,G), (B,F,D), (C,E,D), and (A,G,D), whose common gcds are v,e,q_B,q_C,q_A respectively. The selected legs B,B,B,E,G have parities even, variable, even, odd, even after primitive normalization, giving the stated 2-factors. Substitute the five resulting odd-prime squareclasses and epsilon_EG into M-27's exact Kummer-half formulas. For balanced e,x_G, v_p(B)=v_p(C)=c, v_p(G)=c+alpha, while A,E,D are p-units; hence only B+G has positive valuation, exactly c.",
+      "depends_on": [
+        "M-27",
+        "M-29",
+        "M-30",
+        "M-77",
+        "M-78",
+        "M-166",
+        "M-178"
+      ],
+      "source_files": [
+        "UNIVERSAL_PHYSICAL_ATOM_SQUARECLASSES_GENUS_FIVE_HALF_KUMMER_2026-12-11.md",
+        "GENUS_FIVE_ELLIPTIC_HALF_KUMMER_SUM_MATRIX_2026-12-10.md",
+        "GENUS_FIVE_KUMMER_ATOM_CROSSWALK_2026-12-10.md",
+        "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md"
+      ],
+      "gaps": [
+        "The exceptional squareclass [E+G] is not determined by the six physical gcd atoms.",
+        "The universal Kummer classes are necessary arithmetic data, not an obstruction; nontrivial Kummer classes of rational halves are permitted.",
+        "No relation yet couples epsilon_EG to the global M-178 signed selectors or forces a forbidden Selmer/height state.",
+        "No E1 proof or perfect-cuboid nonexistence result."
+      ]
+    },
+    {
       "id": "M-178",
       "statement": "The E1 roots and the secondary Euclid pair satisfy r_+r_-(r'-s')(r'+s')=T U_1U_2. Only balanced primes on the two ordinary atoms incident to A (v,x_E and u,x_F) enter the secondary factors; their signed selectors divide r'-s' and r'+s'. The third balanced atom (e,x_G) is absent from the secondary pair. All three balanced atoms contribute a cube to the M-142 area normalizer W. For q_A primes, M-41/M-44 assign the E1 root by rho_1, while M-87's common twist tau selects R-S versus R+S when A is valuation-leading.",
       "status": "hand_proof_in_scope",
@@ -4250,4 +4278,4 @@
       }
     ]
   }
-}
+}\n
