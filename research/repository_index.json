@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_commit": "a1b0d76d70625628b6b282b3b8c30c8b17c0973e",
-  "count": 547,
+  "count": 548,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -3284,6 +3284,12 @@
       "blob_sha": "916ad8cce8ba451885c56caa593f352119066a55",
       "size_bytes": 2563,
       "category": "computational_script"
+    },
+    {
+      "path": "BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md",
+      "blob_sha": "",
+      "size_bytes": 0,
+      "category": "research_note"
     }
   ],
   "snapshot_branch": "main"
