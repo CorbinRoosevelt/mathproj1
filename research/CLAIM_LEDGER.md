@@ -1185,7 +1185,7 @@ Primary note: [M-177 balanced-prime / eighteen-triangle visibility crosswalk](..
 
 ## M-178 — global E1/secondary-Euclid product bridge
 
-The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Balanced-prime sign selectors \(\mathfrak b_+\mid r'-s'\), \(\mathfrak b_-\mid r'+s'\) are coprime; their product is absent from both E1 roots and from \(T\), but its cube divides the M-142 area normalizer \(W\) by M-177. Exact necessary compatibility identity only; no contradiction.
+The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Only balanced primes on \(v,x_E\) or \(u,x_F\) enter the secondary pair; the balanced \(e,x_G\) primes do not divide \(A/q_A\). All three balanced atoms contribute valuation \(3c_p\) to the area normalizer \(W\). For q_A primes, M-147 assigns the E1 root by \(\rho_1\), while M-87 assigns the secondary factor by \(\tau_p\) when A leads. The two signs are not yet globally related.
 
 ## M-117 — four-star to Gaussian-orientation activation
 
