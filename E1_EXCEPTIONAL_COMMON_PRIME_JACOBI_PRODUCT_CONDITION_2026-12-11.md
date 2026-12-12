@@ -34,7 +34,7 @@ with \(e_p=0\) if p does not divide N. Define the exceptional set
 \]
 All its primes satisfy p≡1 mod8 and p∤HW1.
 
-## 2. Theorem (M-187): exceptional-prime Jacobi condition
+## 2. Theorem (M-187): full quadratic Hilbert product cancellation
 
 E1 forces
 \[
@@ -44,7 +44,7 @@ E1 forces
 }
 \tag{2}
 \]
-For every exceptional p, (v_p(R)=s_p), and E1 makes (R/H) a square. Since p∤H, (s_p) is even. Thus every factor in (2) is individually 1.
+For every exceptional p, \(v_p(R)=s_p\), and E1 makes \(R/H\) a square. Since p∤H, \(s_p\) is even. Thus every factor in (2) is individually 1.
 
 ### Proof
 
