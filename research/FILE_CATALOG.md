@@ -1,3 +1,6 @@
+## Singleton-B exceptional character: global product descent
+- [Global product descent attempt](../SINGLETON_B_EXCEPTIONAL_CHARACTER_GLOBAL_PRODUCT_DESCENT_2026-12-11.md) — defines the squarefree odd-character support `Delta_B`; proves it divides `rad(gcd(B,A^2-C^2))` and every supporting prime is `±1 mod 8`, hence `(2/Delta_B)=1`. This is a genuine global necessary condition but the Jacobi-symbol product is automatic and gives no exclusion. Master-parameter coupling remains open.
+
 ## Singleton-B character in master-tuple coordinates
 - [Exact cross-intersection and local master-square no-go](../SINGLETON_B_MASTER_TUPLE_CROSS_GCD_LOCAL_NO_GO_2026-12-11.md) — singleton-B support forces `p|2ab` and exactly one of `p|(U−V)` or `p|(U+V)`; eta_B is the parity of that selected valuation. The master radicands are locally squares whenever `(2/p)=1`, so they impose no further parity restriction. Global cross-gcd/Selmer control remains open.
 
