@@ -1019,8 +1019,4 @@ M-142/M-139/M-175 give \([\mathcal L_6]=[2N]\), while M-171 gives \([\mathscr C]
 
 ## Cross-theorem: M-111 inert fifth-half channel is disjoint from the M-133 face-overlap core
 
-Let (R=r_{EF}r_{EG}r_{FG}). M-133 gives (p\mid R\Rightarrow p\equiv1\pmod8). M-111 gives the orientation-sensitive parity
-\[
-\sum_{p\equiv7\ (8)}v_p(V^2-U^2)\equiv\mathbf1_{C>A}\pmod2,
-\]
-and M-90 transfers this parity to (K_{UV}^+K_{UV}^-), since their quotient is (B^2). Therefore the squarefree (7\bmod8) support of the exceptional fifth-half pair is coprime to (R), and is nontrivial iff (C>A). This is a residue-class separation, not full coprimality of the exceptional factor with (R): the (1\bmod8) part may overlap, and primes dividing (B) are not excluded. Full note: `FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md`.
+Let R=r_EF*r_EG*r_FG. M-133 gives p | R implies p = 1 mod 8. M-111 gives the orientation-sensitive parity that the total 7 mod 8 valuation in V^2-U^2 is odd exactly when C>A; M-90 transfers that parity to K_UV^+*K_UV^-, since their product differs by the square B^2. Therefore the squarefree 7 mod 8 support of the exceptional fifth-half pair is coprime to R, and is nontrivial iff C>A. This is a residue-class separation, not full coprimality of the exceptional factor with R: the 1 mod 8 part may overlap, and primes dividing B are not excluded. Full note: FIFTH_HALF_INERT_CHANNEL_FACE_OVERLAP_SEPARATION_2026-12-11.md.
