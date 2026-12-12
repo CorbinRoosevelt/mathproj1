@@ -1079,3 +1079,5 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## M-177 balanced-prime / eighteen-triangle visibility crosswalk
 - [M-177 and its secondary-Euclid refinement](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md) — a balanced prime is invisible to the six-leg product and E1 roots but visible in the eighteen-object squareclass iff c is odd; M-171/M-172 additionally force v_p(W)=3c, matching the parity of the sign-selected secondary Euclid factor of valuation c. The 81-entry correction instead has parity min(2c,alpha). Refinement: M-171/M-172 force v_p(W)=3c, three times the selected secondary Euclid factor valuation c. Conditional prime-local crosswalk; no global obstruction.
+
+| `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity and balanced-prime selector divisibility | M-148, M-156, M-164, M-172, M-177 |
