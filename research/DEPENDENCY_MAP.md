@@ -1,3 +1,7 @@
+## M-180: singleton-B character routed through the fifth-half weighted pair
+
+At an odd singleton-B prime p|A²−C², write A≡κC and E≡−σG (σ=+1 for E+G, σ=−1 for E−G). Exactly one of K±=VE±UG is divisible: K+ iff κ=σ, otherwise K−. Its valuation is 2v_p(B)+v_p(V²−U²), so its parity is the combined E+G/E−G signed valuation. The M-179 eta_B bit is only the E+G column. This is an exact M-90/M-91/M-179 crosswalk, not an independent Kummer constraint or global E1 obstruction. Full proof and p=7 local controls: SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM_2026-12-11.md.
+
 
 ## M-179: universal physical-atom squareclasses in genus-five half-Kummer data
 
