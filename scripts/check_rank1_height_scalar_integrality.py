@@ -132,6 +132,10 @@ def main() -> None:
     for (m, n), (labels, primes) in FIBERS.items():
         U, V, W = uvw(m, n)
         for p in primes:
+            # Smooth good reduction of the genus-five fiber requires the
+            # three branch values +/-iU, +/-iV, +/-iW to remain distinct.
+            assert U % p and V % p and W % p
+            assert len({U * U % p, V * V % p, W * W % p}) == 3
             for label in labels:
                 c4, delta, _ = curve_data(label, U, V, W)
                 assert delta % p != 0, (m, n, label, p, "bad reduction")
