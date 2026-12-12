@@ -44,7 +44,7 @@ E1 forces
 }
 \tag{2}
 \]
-Equivalently, since only the parity of \(s_p\) matters, the product may be restricted to exceptional primes with odd \(v_p(Q)\).
+For every exceptional p, (v_p(R)=s_p), and E1 makes (R/H) a square. Since p∤H, (s_p) is even. Thus every factor in (2) is individually 1.
 
 ### Proof
 
@@ -101,7 +101,7 @@ The full product before removing the exceptional primes is already 1 by the arit
 =1.
 \tag{7}
 \]
-Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and E1 gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). Since every exceptional exponent (s_p) is even, (2) is automatic. Equivalently, the actual common-prime Hilbert contribution in M-186 agrees with the unrestricted factor ((H/W_1|p)^{s_p}) even in the exceptional case. Thus the full Hilbert product, over all odd primes and including common primes, is exactly the same product as in M-184 and cancels to the known mod-8 identity. \(\square\)
+Indeed, \((NQ/H)=(2/H)\), H≡1 mod4, quadratic reciprocity gives \((H/Q)=(Q/H)\) and \((W_1/Q)=(2/W_1)\), and E1 gives \(W_1W_2/H\equiv1\pmod8\). Substituting (7) into (6) proves (2). Since every exceptional exponent \(s_p\) is even, (2) is automatic. Equivalently, the actual common-prime Hilbert contribution in M-186 agrees with the unrestricted factor \(\left(\frac{H/W_1}{p}\right)^{s_p}\) even in the exceptional case. Thus the full Hilbert product, over all odd primes and including common primes, is exactly the same product as in M-184 and cancels to the known mod-8 identity. \(\square\)
 
 ## 3. Exact bounded audit
 
@@ -125,10 +125,10 @@ and
 s_p=1,\ e_p=2,\quad
 \left(\frac{H/W_1}{17}\right)=1.
 \]
-Both have odd (s_p=1), so both already fail the local E1 valuation-parity condition (v_p(R/H)equiv0\pmod2). The absence of a Jacobi failure is not evidence for a new obstruction; the proof above shows that the exceptional correction is automatically trivial for every hypothetical E1 solution.
+Both have odd \(s_p=1\), so both already fail the local E1 valuation-parity condition \(v_p(R/H)\equiv0\pmod2\). The absence of a Jacobi failure is not evidence for a new obstruction; the proof above shows that the exceptional correction is automatically trivial for every hypothetical E1 solution.
 
 ## 4. Research consequence
 
-M-184's cancellation on the coprime stratum extends to all common-prime cases. M-186 gives the common-prime local factors; M-187 shows that the only apparent correction occurs when (p|R) and (s_p<e_p), but then E1 itself forces (s_p) even. The correction is therefore 1 term by term.
+M-184's cancellation on the coprime stratum extends to all common-prime cases. M-186 gives the common-prime local factors; M-187 shows that the only apparent correction occurs when \(p\mid R\) and \(s_p<e_p\), but then E1 itself forces (s_p) even. The correction is therefore 1 term by term.
 
 Conclusion: this particular quadratic Hilbert pairing contributes no obstruction beyond the already-known mod-8 condition, globally and not merely on gcd(N,Q)=1. The next search must use a different global character, a higher-power residue symbol, or a descent retaining more than quadratic Hilbert data. No E1 proof is claimed.
