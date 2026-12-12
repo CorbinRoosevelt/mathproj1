@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "558982428914c1d2820997a8013f95bd29d9c482",
+  "snapshot_commit": "785ec8b6ea196f86b039c765fe0d2d01c31f8cc7",
   "count": 612,
   "entries": [
     {
@@ -1217,8 +1217,8 @@
     },
     {
       "path": "E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md",
-      "blob_sha": "f88e73d0184293a058532348285e8c96f064d801",
-      "size_bytes": 6363,
+      "blob_sha": "b11a4d5660a839df17fa2e5f9a5853dacf6ec669",
+      "size_bytes": 6600,
       "category": "research_note"
     },
     {
@@ -2009,8 +2009,8 @@
     },
     {
       "path": "M85_M111_INERT_EUCLID_FACTOR_FALSE_POSITIVE_AUDIT_2026-12-11.md",
-      "blob_sha": "0257bbba8d6a7090ad6d96b0c66f35d765721b22",
-      "size_bytes": 8937,
+      "blob_sha": "0624765aab9c0e48953e49fa7b2d1708289b5a70",
+      "size_bytes": 9012,
       "category": "research_note"
     },
     {
@@ -2033,8 +2033,8 @@
     },
     {
       "path": "M92_M111_EXCEPTIONAL_FIFTH_HALF_PRIME_CHANNEL_CROSSWALK_2026-12-11.md",
-      "blob_sha": "62751059e1779e7cb294c2d08bd76c595070b602",
-      "size_bytes": 9977,
+      "blob_sha": "7de10b109668834ad055506d28a6e5ebe43e548e",
+      "size_bytes": 9985,
       "category": "research_note"
     },
     {
@@ -2651,14 +2651,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "0346f9811fd519ad799a0c93f0108e2d7e9e4c17",
-      "size_bytes": 121020,
+      "blob_sha": "4959ad7b9e070d0e00f00f1c54888951f1686dbb",
+      "size_bytes": 121106,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "a2852a611cca870f56b43aee9379cda0a1353e3b",
-      "size_bytes": 123387,
+      "blob_sha": "28fa35d4c95f07415a0e91862f398364864aa958",
+      "size_bytes": 123605,
       "category": "structured_data"
     },
     {
