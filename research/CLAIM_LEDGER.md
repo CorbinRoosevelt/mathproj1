@@ -1209,3 +1209,7 @@ The paired quotient bits recover both labelled endpoint valuation parities. Off 
 At a balanced prime, M-171's nine-area and nine-hypotenuse valuation vectors give \(v_p(\Pi_{18})=7c+4\alpha\). Comparing with M-172's exact product identity \(v_p(\Pi_{18})=c+4\alpha+2v_p(W)\) forces \(v_p(W)=3c\). M-156 says the sign-selected secondary Euclid factor has valuation exactly \(c\), so its valuation parity agrees with both \(W\) and \(\Pi_{18}\). This is not equality of p-adic unit squareclasses. It refines M-177 and does not create a new independent obstruction.
 
 Primary note: [M-177 balanced-prime / eighteen-triangle visibility crosswalk](../BALANCED_PRIME_EIGHTEEN_TRIANGLE_VISIBILITY_CROSSWALK_2026-12-11.md).
+
+## M-178 — global E1/secondary-Euclid product bridge
+
+The E1-root product \(r_+r_-=gq_AT\) and secondary Euclid product \((r'-s')(r'+s')=U_1U_2/(gq_A)\) combine to give \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). Balanced-prime sign selectors \(\mathfrak b_+\mid r'-s'\), \(\mathfrak b_-\mid r'+s'\) are coprime; their product is absent from both E1 roots and from \(T\), but its cube divides the M-142 area normalizer \(W\) by M-177. Exact necessary compatibility identity only; no contradiction.
