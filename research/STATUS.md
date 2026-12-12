@@ -1,3 +1,7 @@
+## E1 roots / signed Gaussian / face-body hypotenuse crosswalk
+
+Added [E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md](../E1_ROOTS_SIGNED_GAUSSIAN_FACE_BODY_HYPOTENUSE_CROSSWALK_2026-12-11.md). This combines M-41/M-44 signed Gaussian extraction with M-122 face/body valuations and M-141/M-147 root allocation. For p|qA, the selected Gaussian gcd carries v_p(g), and stripping it from the selected E1 root leaves exactly v_p(D)=v_p(F_A)+v_p(H_A). For p|qB or qC, the selected root itself has valuation v_p(H_X), while the primitive face hypotenuse has valuation v_p(F_X)=v_p(q_X). This is an exact primewise geometric crosswalk, not an E1 obstruction or nonexistence result.
+
 ## E1 three-atom signed root-excess formula
 
 Added [E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md](../E1_THREE_ATOM_SIGNED_ROOT_EXCESS_FORMULA_2026-12-11.md). The signed-channel formulas close the qA accounting gap: for p|qA, exactly one of d++, d+-, d-+ contains p (d-- is excluded), and that channel carries the full v_p(g). M-147 selects r- for d++ and r+ for d+-/d-+. Since r+r-=gq_AT, the selected root has valuation v_p(g)+v_p(qA)+v_p(T), so its excess beyond qA is exactly v_p(g)+v_p(T). For p|qB or qC, M-141 gives excess max(v_p(T)-v_p(qX),0)=v_p(T/gcd(qX,T)). This is the exact three-atom root-excess law. It does not force a contradiction, prove E1, or prove nonexistence.
