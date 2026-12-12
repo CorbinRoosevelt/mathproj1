@@ -45,7 +45,8 @@
         "M-172",
         "M-177",
         "M-85",
-        "M-86"
+        "M-86",
+        "M-142"
       ],
       "source_files": [
         "E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md",
@@ -57,7 +58,8 @@
         "CROSS_TRIANGLE_EUCLID_FACTOR_COMPENSATION_2026-12-10.md",
         "WEIGHTED_STAR_EUCLID_FACTOR_INCIDENCE_2026-12-10.md",
         "GAUSSIAN_GCD_SIGNED_CHANNEL_CROSSWALK_2026-12-10.md",
-        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md"
+        "BRAHMAGUPTA_E1_COPRIME_SQUARE_FACTOR_SPLIT_2026-12-10.md",
+        "NINE_TRIANGLE_AREA_CONTENT_AND_REDUCED_PRODUCT_THEOREM_2026-12-11.md"
       ],
       "gaps": [
         "No relation between the q_A E1-root sign rho_1 and the secondary sign tau_p is forced by the current results.",
