@@ -65,7 +65,7 @@ Since p|V²−U² and gcd(U,V)=1, p∤UV. Also
 \[
 W^2\equiv2V^2\pmod p,
 \]
-so p∤W. Under E1, M-178 gives p∤D; M-180 gives p∤E,G.
+so p∤W. Under E1, the M-181/M-178 valuation argument gives p∤D; M-180 gives p∤E,G.
 
 M-180's exact valuation formula is
 \[
