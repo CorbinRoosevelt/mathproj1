@@ -107,10 +107,8 @@ More generally, the exact minimum retained degree can be found by testing (3) fo
 **New technical lemma / exact robustness refinement.** It removes the unnecessary all-or-nothing interpretation of the \(-4\) scalar threshold and gives an exact cutoff test for any certified scalar valuation. It is conditional on the chartwise coefficient bound (1), and is not itself a proof of that bound or of the perfect-cuboid result.
 
 
-## 2026-12-12 application of the p-integrality bound
+## 2026-12-12 correction to the attempted scalar-budget application
 
-The scalar-integrality criterion in [doc 69](69_general_rank_one_height_scalar_integrality_criterion.md) gives \(c=1\) under the standard global height normalization for all 38 curve/prime instances in the eight rank-one rows. Substituting \(c=1\) into (3), the first omitted degree \(N_0=20\) works for every \(p\ge11\). Indeed, with \(r_0=\lfloor\log_p(21)\rfloor\in\{0,1\}\),
-\[
-F_{p,1}(20)=22-2r_0\ge20.
-\]
-The next logarithmic jump is at \(N=p^{r_0+1}-1\): its lower bound is \(p^2-3\ge118\) if \(r_0=1\), and \(p-1\ge22\) if \(r_0=0\). Thus retaining through degree 19 is enough for the analytic tail. If the normalization audit allows one inverse factor of p, use \(c=2\) and \(N_0=21\). The published cutoff (first omitted degree 23) remains valid and more conservative.
+The p-integrality result in [doc 69](69_general_rank_one_height_scalar_integrality_criterion.md) proves \(h_p(G),\log_p(G)\in p\mathbb Z_p\), but it does **not** prove \(v_p(h_p(G)/\log_p(G)^2)\ge-1\): the valuation of the logarithm may be greater than 1. Therefore the proposed substitution \(c=1\), the first-omitted-degree-20 conclusion, and the corresponding degree-19 retention claim are withdrawn.
+
+The exact cutoff test (3) remains valid for any independently certified scalar budget c. At present, the published \(c=4,N_0=23\) implication remains the only justified cutoff for the rank-one rows from the available scalar data. See [doc 70](70_infinity_chart_and_improved_rank1_tail.md) for the valid sign-uniform infinity cancellation and conditional coefficient bound.
