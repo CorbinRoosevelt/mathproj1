@@ -11,7 +11,7 @@ Proof: [M-187](E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.m
 
 ## M-186 — common-prime Hilbert symbol from E1 leading units
 
-For every odd common prime p|NQ, M-186 computes the rational-prime Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2. Writing s=vₚ(Q), e=vₚ(N), the contribution is 1 when p|R and s<e; in every other orientation/case it is (H/W₁|p)^s. The tie s=e uses E1's even valuation of R and cancellation of the two leading terms. This supplies the odd common-prime factors omitted in M-184, but the restricted product is not yet evaluated globally.
+For every odd common prime p|NQ, M-186 computes the rational-prime Hilbert product for γ=α/((1+√2)H) and θ=W₂−V₂√2. Writing s=vₚ(Q), e=vₚ(N), the contribution is 1 when p|R and s<e; in every other orientation/case it is (H/W₁|p)^s. The tie s=e uses E1's even valuation of R and cancellation of the two leading terms. This supplies the odd common-prime factors omitted in M-184, M-187 shows that the exceptional case has even s by E1, so the full product cancels to the known mod-8 identity globally.
 
 Proof: [M-186](E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md).
 
