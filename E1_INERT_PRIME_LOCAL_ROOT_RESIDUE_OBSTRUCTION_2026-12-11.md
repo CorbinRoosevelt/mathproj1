@@ -166,7 +166,12 @@ M-180 routes every p≡7 prime dividing N into exactly one of the weighted facto
 \sum_{p\equiv7(8)}v_p(K_{\rm sel(p)})
 \equiv\mathbf1_{\{C>A\}}\pmod2.
 \]
-M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots. Since M-128's Smith resonance divisor J divides H, these inert primes are also coprime to J. Thus M-128 controls the valuation channel at primes in H, while M-181 controls unit residue characters at a disjoint inert-prime channel outside H.
+M-181 shows that the *same* primes are absent from the two E1 root factors and from H, so E1 imposes a nontrivial residue condition on their unit parts. This is a genuine bridge between the inert weighted-Kummer channel and the E1 Brahmagupta roots. Since M-128's Smith resonance divisor J divides H, these inert primes are also coprime to J. Thus M-128 controls the valuation channel at primes in H, while M-181 controls unit residue characters at a disjoint inert-prime channel outside H. Under E1, M-178's product bridge further forces \(p\nmid T\): we have \(p\nmid gq_AU_2\) and \(p\nmid r_+r_-\), while
+\[
+r_+r_-(r'-s')(r'+s')=TU_1U_2,\qquad
+(r'-s')(r'+s')=\frac{U_1U_2}{gq_A}.
+\]
+Taking p-valuations gives \(v_p(T)=0\), hence \(p\nmid D\). The only possible physical edge supports are therefore the ordinary AC edge (p|u), singleton B, or no edge support. M-117's activation table is empty in all three cases: none of the three body Gaussian representations is active at such a prime. So the inert primes tested by M-181 are outside H and J, outside the E1 root factors, and outside the active body-Gaussian support, even though M-180 routes their weighted K± valuation.
 
 The next global target is to combine (4) over the selected prime ideals of \(W_2-V_2\sqrt2\), while incorporating the p≡1 factors and the 2-adic term. The bounded survivors show that the p≡7 conditions alone are not sufficient. No E1 proof or perfect-cuboid nonexistence result is claimed.
 
