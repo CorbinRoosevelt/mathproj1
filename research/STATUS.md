@@ -1,3 +1,9 @@
+## M-182 — inert-prime fifth-Kummer affine parity crosswalk
+
+For a hypothetical E1 cuboid and p≡7 mod8 dividing V₂²−U₂², the fifth Kummer vector has valuation parity (e,e,0) exactly when κ=σ (the M-180 K+ selector), and zero otherwise. This is exactly the M-91 affine prediction from the old four-quotient sum-edge state. It closes the valuation-parity crosswalk but gives no obstruction; the unresolved bridge is at the local unit-character level, between K+ and M-181's Q(√2) root-residue condition.
+
+Proof: [M-182](../E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md).
+
 ## M-181 — inert-prime local square obstruction for the E1 roots
 
 Added [E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md](../E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md) and the reproducible audit script [e1_inert_prime_local_square_sieve.py](../e1_inert_prime_local_square_sieve.py). For every p≡7 (mod 8) dividing N=V₂²−U₂², the proof shows p∤H R L. Hence E1 forces both (R/H|p)=(L/H|p)=1, and in particular (a⁴+b⁴|p)=1. At parameter bounds 100 and 150, respectively, 250/264 and 424/452 Master-Hits with inert support fail the full two-root residue test; 14 and 28 pass locally. These inert primes are disjoint from M-128's Smith resonance divisor J and all four M-145 root-labelled atom overlaps because J and those overlaps are supported in H. Under E1, M-178 also forces p∤T and p∤D; M-117 then puts them in an empty body-Gaussian activation stratum. This is an adaptive local sieve and a number-field reciprocity lead, not a proof: the survivors show the p≡7 tests alone are insufficient.
