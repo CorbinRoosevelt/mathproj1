@@ -1,3 +1,7 @@
+## M-183 all-prime local square conditions for the E1 roots
+- [All-prime E1 root local square theorem](../E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md) — exact p-adic square criterion at every odd p|N, including the p≡1 mod8 common-prime branch p|a⁴+b⁴; bound-100/150 audit leaves 4/8 local survivors.
+- [All-prime root square audit](../e1_all_prime_root_square_sieve.py) — exact Master-Hit enumeration and p-adic square tests for every odd prime divisor of N.
+
 ## M-182 inert-prime fifth-Kummer affine parity crosswalk
 - [M-182 local parity compatibility](../E1_INERT_PRIME_FIFTH_KUMMER_AFFINE_PARITY_CROSSWALK_2026-12-11.md) — under E1, the M-180 K± selector is exactly the M-91 affine prediction for the fifth Kummer vector's local valuation parity; no new obstruction, unit-character gap remains.
 
