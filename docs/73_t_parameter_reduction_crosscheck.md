@@ -215,3 +215,59 @@ K_-	ext{ selected}iff pmidDelta_2^-.
 Here (Delta_2^pm) are the numerator/denominator pair factors defined in `TORSION_T_ATOM_EUCLID_CROSSWALK_2026-12-09.md).
 
 This is an exact selector crosswalk, obtained by composing the physical congruences with M-180 and M-25. It does **not** identify the leading unit of the selected (K_pm) with either E1 root character ((R/Hmid p)) or ((L/Hmid p)). M-182 already shows the fifth Kummer valuation vector is the affine prediction of the earlier quotients; the remaining gap is still at the unit-character level. The argument also applies only to the singleton-(B) support case: in the ordinary-AC and no-edge-support cases, (p) need not divide (N), and no (t_i)-sign conclusion follows from M-25.
+
+
+## 7. Leading unit of the selected weighted factor
+
+The selector bridge also gives an exact formula for the *unit part* of (K_{m sel}), which is a more precise target for the M-181/M-182 gap. Retain the singleton-(B) hypotheses of §6, put
+[
+e=v_p(V^2-U^2),qquad N_p=(V^2-U^2)/p^e,
+]
+and write (b=v_p(B)). Let (delta=-1) when (K_+) is selected and (delta=+1) when (K_-) is selected. The unselected factor satisfies
+[
+K_{m other}equiv2deltakappa VGpmod p.
+]
+Using (K_+K_-=(V^2-U^2)B^2), it follows that
+[
+rac{K_{m sel}}{p^{2b+e}}
+equiv
+rac{N_p}{2deltakappa VG}
+left(rac{B}{p^b}ight)^2
+pmod p.
+]
+Now (Gequivepsilon_G C=epsilon_G uVpmod p), and the sign calculation in §6 gives
+[
+deltakappaepsilon_G=kappaepsilon_E.
+]
+In the master tuple,
+[
+epsilon_Eequiv E/Aequiv W_1/U_1pmod p,qquad
+u=U_1/g.
+]
+Because (pmid V_1=2ab), (p) divides exactly one of (a,b), so (W_1=a^2+b^2) is a nonzero square modulo p. Since (2) and (V^2) are also squares modulo (p) for (pequiv7pmod8), the exact Legendre-symbol simplification is
+[
+oxed{
+left(rac{K_{m sel}/p^{2b+e}}pight)
+=
+left(rac{kappa g,N_p}{p}ight).
+}
+]
+Here (g=gcd(U_1,U)), with (U=U_2,V=V_2). This formula is valid in the singleton-(B) stratum; it does not assert that the selected leading unit is a square.
+
+On the E1 side, (pmid V_1) gives
+[
+R=W_1W_2+V_1V_2equiv W_1W_2,qquad
+L=W_1W_2-V_1V_2equiv W_1W_2pmod p.
+]
+Since (W_1) is a nonzero square and (p
+mid H), E1's two root-square conditions at this prime reduce to the single unit condition
+[
+oxed{left(rac{W_2H}{p}ight)=1.}
+]
+Thus the remaining local unit-level comparison can be stated concretely:
+[
+left(rac{kappa g,N_p}{p}ight)
+quad	ext{versus}quad
+left(rac{W_2H}{p}ight).
+]
+No identity equating these characters has been proved here. In particular, M-182's valuation-vector compatibility does not settle this comparison. A direct relation, or a global product law coupling these characters over all relevant primes, is still required.
