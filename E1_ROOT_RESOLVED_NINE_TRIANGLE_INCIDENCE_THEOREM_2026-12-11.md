@@ -2,9 +2,9 @@
 
 **Date:** 2026-12-11  
 **Claim:** M-145  
-**Status:** E1-root synthesis with proof-audit dependency on M-144 (M-153). Candidate-new relative to the inspected literature; not an absolute priority claim. It does not prove E1 or cuboid nonexistence.
+**Status:** exact E1-root/area-incidence synthesis using the universally corrected M-144 row/column formulas. The original uncorrected row comparison is repaired below by separate balanced-prime normalizers. Candidate-new relative to the inspected literature; not an absolute priority claim. It does not prove E1 or cuboid nonexistence.
 
-**Dependency audit (M-153, 2026-12-11):** this theorem uses M-144's row/column identities. M-144's matching-square-root support case has an unresolved balanced ordinary-edge overlap issue, so M-145 inherits a proof-audit dependency until that case is repaired. This note does not refute the E1-root formulas in their other support cases. See M153_BALANCED_ORDINARY_EDGE_Z_SUPPORT_AUDIT_2026-12-11.md.
+**Correction history:** M-153 identified a missing balanced ordinary-edge contribution in M-144; M-171 supplied the exact local row/column corrections. The formulas below incorporate those corrections. No proof-audit dependency remains on the former M-153 gap.
 
 ## 1. Setup
 
@@ -41,102 +41,107 @@ d_{X,-}=\gcd(q_X,r_-).
 
 ## 2. Theorem (M-145)
 
-For every hypothetical primitive positive perfect cuboid, the following statements hold.
+For every hypothetical primitive positive perfect cuboid satisfying the E1 square condition, the following statements hold.
 
 **(a) Four-way coprime allocation.** The four integers
-\[
-d_{B,+},\ d_{B,-},\ d_{C,+},\ d_{C,-}
-\]
+[
+d_{B,+}, d_{B,-}, d_{C,+}, d_{C,-}
+]
 are pairwise coprime, and
-\[
-\boxed{
-d_{B,+}d_{B,-}=\Delta_B,\qquad
-d_{C,+}d_{C,-}=\Delta_C.
+[
+oxed{
+d_{B,+}d_{B,-}=Delta_B,qquad
+d_{C,+}d_{C,-}=Delta_C.
 }
-\tag{3}
-\]
-In particular, with
-\[
-\mathcal K_E=d_{B,+}d_{B,-}d_{C,+}d_{C,-},
-\]
-one has
-\[
-\boxed{
-\mathcal K_E=\Delta_B\Delta_C
-=\gcd(H,r_+r_-).
+	ag{3}
+]
+In particular,
+[
+oxed{
+mathcal K_E=d_{B,+}d_{B,-}d_{C,+}d_{C,-}
+=Delta_BDelta_C=gcd(H,r_+r_-).
 }
-\tag{4}
-\]
+	ag{4}
+]
 
-**(b) Two independent row measurements of the E1-root overlap.**
-\[
-\boxed{
-\frac{\mathscr R(\mathcal F_{BC})}{(q_Bq_C)^3}
+**(b) Two corrected row measurements of the E1-root overlap.** Define the balanced-prime row normalizers
+[
+mathcal B_{BC}
+=prod_{substack{pmid v,x_E\	ext{or }pmid u,x_F}}
+p^{3m_p},
+qquad
+mathcal B_{M_A}
+=prod_{pmid e,x_G}p^{3n_p},
+]
+where in each case (m_p=min(c_p,alpha_p)), (n_p=min(2c_p,alpha_p)), and (c_p,alpha_p) are the corresponding atom and normalized-face-hypotenuse valuations as in M-171. Then
+[
+oxed{
+rac{mathscr R(mathcal F_{BC})}
+{(q_Bq_C)^3mathcal B_{BC}}
 =
-\frac{\mathscr R(\mathcal M_A)}
-{(q_AT)^3\Omega_B^3\Omega_C^3}
-=
-\mathcal K_E.
+rac{mathscr R(mathcal M_A)}
+{(q_AT)^3Omega_B^3Omega_C^3mathcal B_{M_A}}
+=mathcal K_E.
 }
-\tag{5}
-\]
-Equivalently, the unnormalized row energies are
-\[
-\boxed{
-\begin{aligned}
-\mathscr R(\mathcal F_{BC})
-&=(q_Bq_C)^3
-d_{B,+}d_{B,-}d_{C,+}d_{C,-},\\
-\mathscr R(\mathcal M_A)
-&=(q_AT\Omega_B\Omega_C)^3
+	ag{5}
+]
+Equivalently,
+[
+oxed{
+egin{aligned}
+mathscr R(mathcal F_{BC})
+&=(q_Bq_C)^3mathcal B_{BC}
+d_{B,+}d_{B,-}d_{C,+}d_{C,-},\
+mathscr R(mathcal M_A)
+&=(q_ATOmega_BOmega_C)^3mathcal B_{M_A}
 d_{B,+}d_{B,-}d_{C,+}d_{C,-}.
-\end{aligned}}
-\tag{6}
-\]
-Thus a face-area row and a matching-area row, arising from different parts of the nine-triangle network, measure exactly the same product of the four E1-root-labelled atom overlaps.
+end{aligned}}
+	ag{6}
+]
+Thus after removing the two explicitly different balanced-prime contributions, a face-area row and a matching-area row recover exactly the same product of the four E1-root-labelled atom overlaps.
 
 **(c) Separate recovery from body-hypotenuse columns.**
-\[
-\boxed{
-\begin{aligned}
-\frac{\mathscr C(H_B)}
-{(D/q_B)^3\Omega_A^3\Omega_C^3}
-&=\Delta_B^2=(d_{B,+}d_{B,-})^2,\\
-\frac{\mathscr C(H_C)}
-{(D/q_C)^3\Omega_A^3\Omega_B^3}
-&=\Delta_C^2=(d_{C,+}d_{C,-})^2.
-\end{aligned}}
-\tag{7}
-\]
-Consequently the four row/column measurements in (5) and (7) recover the two atom-overlap magnitudes separately:
-\[
-\Delta_B=
-\sqrt{\frac{\mathscr C(H_B)}
-{(D/q_B)^3\Omega_A^3\Omega_C^3}},\qquad
-\Delta_C=
-\sqrt{\frac{\mathscr C(H_C)}
-{(D/q_C)^3\Omega_A^3\Omega_B^3}},
-\]
-and their product is independently recovered by either normalized row in (5).
+[
+oxed{
+egin{aligned}
+rac{mathscr C(H_B)}
+{(D/q_B)^3Omega_A^3Omega_C^3}
+&=Delta_B^2=(d_{B,+}d_{B,-})^2,\
+rac{mathscr C(H_C)}
+{(D/q_C)^3Omega_A^3Omega_B^3}
+&=Delta_C^2=(d_{C,+}d_{C,-})^2.
+end{aligned}}
+	ag{7}
+]
+Consequently the two body-hypotenuse columns recover the two atom-overlap magnitudes separately:
+[
+Delta_B=
+sqrt{rac{mathscr C(H_B)}
+{(D/q_B)^3Omega_A^3Omega_C^3}},qquad
+Delta_C=
+sqrt{rac{mathscr C(H_C)}
+{(D/q_C)^3Omega_A^3Omega_B^3}}.
+]
+Their product is independently recovered by either corrected normalized row in (5).
 
 **(d) Smith-resonance primes are root-labelled without splitting their prime powers.** Let
-\[
-J=\gcd(H,\delta_{FB},\delta_{MF})
-\]
+[
+J=gcd(H,delta_{FB},delta_{MF})
+]
 be the M-128 E1–dual-Smith resonance divisor, and put
-\[
-J_+=\gcd(J,r_+),\qquad J_-=\gcd(J,r_-).
-\]
+[
+J_+=gcd(J,r_+),qquad J_-=gcd(J,r_-).
+]
 Then
-\[
-\boxed{J=J_+J_-,\qquad \gcd(J_+,J_-)=1.}
-\tag{8}
-\]
-For each odd \(p\mid J\), the unique atom \(q_X\), \(X\in\{B,C\}\), containing \(p\) has
-\[
-v_p(D)\ge 2v_p(q_X),
-\]
-and its entire \(p\)-primary power in \(q_X\) lies in exactly one of \(d_{X,+},d_{X,-}\). Hence each resonance prime is assigned to one of the two E1 roots, and the corresponding full atom prime power is visible in the root-labelled incidence factorization (6)–(7).
+[
+oxed{J=J_+J_-,qquad gcd(J_+,J_-)=1.}
+	ag{8}
+]
+For each odd (pmid J), the unique atom (q_X), (Xin{B,C}), containing (p) has
+[
+v_p(D)ge 2v_p(q_X),
+]
+and its entire (p)-primary power in (q_X) lies in exactly one of (d_{X,+},d_{X,-}). Hence each resonance prime is assigned to one of the two E1 roots, and the corresponding full atom prime power is visible in the root-labelled incidence factorization (6)–(7).
 
 ## 3. Proof
 
@@ -146,18 +151,18 @@ By M-141,
 \]
 Since \(\gcd(r_+,r_-)=1\), the two gcds \(d_{X,+},d_{X,-}\) are coprime and their product is \(\Delta_X\). Since \(\gcd(q_B,q_C)=1\), factors supported on the B-atom are coprime to factors supported on the C-atom. This proves (3) and (4).
 
-M-144 gives
+M-144's baseline row formulas, together with its §2A balanced corrections from M-171, give
 \[
-\mathscr R(\mathcal F_{BC})=(q_Bq_C)^3\Delta_B\Delta_C
+\mathscr R(\mathcal F_{BC})=(q_Bq_C)^3\mathcal B_{BC}\Delta_B\Delta_C
 \]
 and
 \[
 \mathscr R(\mathcal M_A)
-=(q_AT)^3\Omega_B^3\Omega_C^3\Delta_B\Delta_C.
+=(q_AT)^3\Omega_B^3\Omega_C^3\mathcal B_{M_A}\Delta_B\Delta_C.
 \]
 Substitution of (4) proves (5) and (6).
 
-The M-144 body-hypotenuse column formulas are
+The M-144 body-hypotenuse column formulas are unchanged by balanced overlaps (balanced primes divide neither D nor any H_X), and are
 \[
 \mathscr C(H_B)=(D/q_B)^3\Delta_B^2\Omega_A^3\Omega_C^3,
 \quad
