@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "785ec8b6ea196f86b039c765fe0d2d01c31f8cc7",
-  "count": 612,
+  "snapshot_commit": "f3707769f307dc9617c1868aa47991fcdc3f8f0a",
+  "count": 618,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1180,9 +1180,27 @@
       "category": "research_note"
     },
     {
+      "path": "E1_ALL_PRIME_ROOT_LOCAL_SQUARE_OBSTRUCTION_2026-12-11.md",
+      "blob_sha": "722df5bcd93cdaf81afd47dc36b03ac476c4b88d",
+      "size_bytes": 10518,
+      "category": "research_note"
+    },
+    {
+      "path": "e1_all_prime_root_square_sieve.py",
+      "blob_sha": "7533c4655b79fa9a9c13e3cd2aaed5bd8a0b6f29",
+      "size_bytes": 8862,
+      "category": "computational_script"
+    },
+    {
       "path": "E1_BODY_COMMON_CONTENT_VALUATION_INTERFACE_2026-12-11.md",
       "blob_sha": "10d0624640256527e2ded779ce8bc94f06979307",
       "size_bytes": 4569,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_COMMON_PRIME_HILBERT_SYMBOL_LEADING_UNIT_FORMULA_2026-12-11.md",
+      "blob_sha": "fc7830ba0b9c0ae0aba9f85e1c08f98e704ab360",
+      "size_bytes": 5362,
       "category": "research_note"
     },
     {
@@ -1201,6 +1219,18 @@
       "path": "E1_DUAL_SMITH_RESONANCE_THEOREM_2026-12-11.md",
       "blob_sha": "cd697eaa3c7530eeebd79f4b6b4009b2a507e154",
       "size_bytes": 8863,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_DYADIC_HILBERT_RECIPROCITY_COPRIME_STRATUM_CANCELLATION_2026-12-11.md",
+      "blob_sha": "53fd8b72d5ed0c39aa9ddb29a01004a36390bf0b",
+      "size_bytes": 6092,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md",
+      "blob_sha": "05392a10ccb77560eddde38dba10e378c707bbb7",
+      "size_bytes": 4672,
       "category": "research_note"
     },
     {
@@ -1223,8 +1253,8 @@
     },
     {
       "path": "E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md",
-      "blob_sha": "c37f8686f90c1509ec6a9cc855cc63200b549cca",
-      "size_bytes": 8720,
+      "blob_sha": "b1bc1f92676c38cc9de16a52415a5a4c86552ea7",
+      "size_bytes": 8796,
       "category": "research_note"
     },
     {
@@ -1255,6 +1285,12 @@
       "path": "E1_PARAMETER_PRODUCT_QUADRATIC_RESIDUE_OBSTRUCTION_2026-12-10.md",
       "blob_sha": "9d6bd9cd5bd179f19088ce2399a572dcbbcd7599",
       "size_bytes": 9191,
+      "category": "research_note"
+    },
+    {
+      "path": "E1_Q_PRIME_PAIRED_RESIDUE_OBSTRUCTION_2026-12-11.md",
+      "blob_sha": "43f40045a286975c98fc6ab8771696bcc26231df",
+      "size_bytes": 5887,
       "category": "research_note"
     },
     {
@@ -2561,8 +2597,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ddb12b96eebce9d5dac07e0c857120c2a16cba31",
-      "size_bytes": 51083,
+      "blob_sha": "05e9503307d928ccb93b20838d6a64ba192eed2e",
+      "size_bytes": 53385,
       "category": "documentation"
     },
     {
@@ -2627,37 +2663,37 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "78ed074724158b6b54b52566d81603ff4f5fd36d",
-      "size_bytes": 4832,
+      "blob_sha": "9e1d904ce6354b11576933f161eb0f20f0a220e4",
+      "size_bytes": 9450,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "d497fb27fbe7bfb67f7757e66fa2a280d4ebfea2",
-      "size_bytes": 296290,
+      "blob_sha": "c14709f44853446b1ca44c6aa14ffc964764c8d0",
+      "size_bytes": 308083,
       "category": "knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "d79cd1d319a0d8a7ac646b969042b18267be5ec4",
-      "size_bytes": 18928,
+      "blob_sha": "5490a79f36acc22ba7beedfb16d559f8e7b282c0",
+      "size_bytes": 21148,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "7a382b0a6fefc3ded62250cc18e57a4f77f3ff3f",
-      "size_bytes": 118444,
+      "blob_sha": "8c47d6722831add8649caa003b2e92ba054627ce",
+      "size_bytes": 121774,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "4959ad7b9e070d0e00f00f1c54888951f1686dbb",
-      "size_bytes": 121106,
+      "blob_sha": "f0d7e079903e7abeaea354cb5493e43dd790d94c",
+      "size_bytes": 123551,
       "category": "knowledge_base"
     },
     {
       "path": "research/repository_index.json",
-      "blob_sha": "28fa35d4c95f07415a0e91862f398364864aa958",
+      "blob_sha": "3dbbbb1efeb22dd46a28d5a7efef058e36fed05e",
       "size_bytes": 123605,
       "category": "structured_data"
     },
@@ -2669,8 +2705,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "c62b75069698d7e5b01b7dcbce238945e0dad9c9",
-      "size_bytes": 220353,
+      "blob_sha": "463349088b951762cf35c6418a0863821542c4e4",
+      "size_bytes": 224279,
       "category": "knowledge_base"
     },
     {
