@@ -1,0 +1,166 @@
+# All-prime local square conditions for the E1 Brahmagupta roots
+
+**Date:** 2026-12-11  
+**Claim:** M-183  
+**Status:** exact necessary local condition at every odd prime dividing \(N=V_2^2-U_2^2\), with a reproducible bounded Master-Hit audit. This extends the \(p\equiv7\pmod8\) test of M-181 to the \(p\equiv1\pmod8\) primes and resolves the common-prime branch \(p\mid a^4+b^4\). It is a stronger adaptive sieve, not a proof of E1.
+
+## 1. Setup
+
+Let
+\[
+U_1=a^2-b^2,\quad V_1=2ab,\quad W_1=a^2+b^2,
+\]
+\[
+U_2=m^2-n^2,\quad V_2=2mn,\quad W_2=m^2+n^2
+\]
+for primitive opposite-parity Euclid pairs. A **Master-Hit** means
+\[
+M=(V_1U_2)^2+(U_1V_2)^2=T^2.
+\]
+This is distinct from the additional E1 square condition. Put
+\[
+q_B=\gcd(W_2,V_1),\quad q_C=\gcd(W_1,V_2),\quad H=q_Bq_C,
+\]
+\[
+R=W_1W_2+V_1V_2,\qquad L=W_1W_2-V_1V_2,\qquad
+N=V_2^2-U_2^2,
+\]
+and \(Q=a^4+b^4\). The exact identity is
+\[
+RL=(W_1U_2)^2+(U_1V_2)^2=f_1.
+\]
+For a Master-Hit, E1 requires the two coprime integers \(R/H,L/H\) to be squares.
+
+## 2. Prime support over \(N\)
+
+**Lemma.** If \(p\) is an odd prime dividing \(N\), then
+\[
+p\nmid U_2V_2W_2H,\qquad p\equiv1\text{ or }7\pmod8.
+\]
+
+**Proof.** Since \(\gcd(U_2,V_2)=1\) and \(U_2^2\equiv V_2^2\pmod p\), neither \(U_2\) nor \(V_2\) is divisible by p. Then
+\[
+W_2^2=U_2^2+V_2^2\equiv2V_2^2\not\equiv0\pmod p,
+\]
+so p does not divide \(W_2\). Thus p divides neither \(q_B=\gcd(W_2,V_1)\) nor \(q_C=\gcd(W_1,V_2)\), hence p∤H. The same congruence says 2 is a square modulo p, so p≡±1 mod8. \(\square\)
+
+A second exact congruence, valid at every such p, is
+\[
+\boxed{RL\equiv2V_2^2Q\pmod p.}
+\tag{1}
+\]
+Indeed, substitute \(W_2^2\equiv2V_2^2\) into
+\[
+RL=W_1^2W_2^2-V_1^2V_2^2
+\]
+and use \(2W_1^2-V_1^2=2(a^4+b^4)\).
+
+## 3. Theorem (M-183): complete local case split
+
+Assume E1, so \(r=R/H\) and \(\ell=L/H\) are integer squares. Let p be any odd prime dividing N.
+
+### Case I: \(p\nmid Q\)
+
+By (1), p divides neither R nor L. Since p∤H, both r and \(\ell\) are p-adic units. E1 therefore forces
+\[
+\boxed{\left(\frac{R/H}{p}\right)=
+\left(\frac{L/H}{p}\right)=1.}
+\tag{2}
+\]
+This includes every \(p\equiv7\pmod8\) prime from M-181, and also the \(p\equiv1\pmod8\) primes not shared with Q.
+
+### Case II: \(p\mid Q\)
+
+Since \(\gcd(a,b)=1\), p divides neither a nor b. Thus
+\[
+(a/b)^4\equiv-1\pmod p,
+\]
+so \(a/b\) has order exactly eight in \(\mathbb F_p^\times\), and
+\[
+\boxed{p\equiv1\pmod8.}
+\tag{3}
+\]
+By (1), p divides RL. The exact gcd identity \(\gcd(R,L)=H\), together with p∤H, shows that **exactly one** of R,L is divisible by p. The other is a p-adic unit. Since
+\[
+R+L=2W_1W_2
+\]
+and p∤W_1W_2, the unit root satisfies
+\[
+\boxed{\frac{\text{unit root}}{H}
+\equiv\frac{2W_1W_2}{H}\pmod p.}
+\tag{4}
+\]
+Here p∤W_1: otherwise \(W_1^2=Q+2a^2b^2\equiv2a^2b^2\not\equiv0\pmod p\), a contradiction.
+
+Consequently E1 forces the explicit unit-residue condition
+\[
+\boxed{\left(\frac{2W_1W_2/H}{p}\right)=1.}
+\tag{5}
+\]
+It also forces the *divisible* normalized root to be a p-adic square: its p-valuation must be even, and after removing that even power of p its unit part must be a quadratic residue modulo p.
+
+Equivalently, in both cases the exact unified test is
+\[
+\boxed{
+v_p(R/H),v_p(L/H)\equiv0\pmod2,\qquad
+\left(\frac{(R/H)p^{-v_p(R/H)}p}{p}\right)
+=
+\left(\frac{(L/H)p^{-v_p(L/H)}}p\right)=1.
+}
+\tag{6}
+\]
+The case split explains which residues are directly visible modulo p and why the common-prime case cannot be handled by simply applying M-181's unit-root formula to both factors. \(\square\)
+
+## 4. Exact bounded audit
+
+The companion script e1_all_prime_root_square_sieve.py enumerates primitive opposite-parity Euclid pairs, selects Master-Hits using the correct master norm
+\[
+M=(V_1U_2)^2+(U_1V_2)^2,
+\]
+factors N exactly by trial division, and tests the full p-adic square criterion (6) at **every** odd prime divisor of N. In the common-prime case it also checks the explicit unit-root congruence (4).
+
+| Exact audit | Parameter bound 100 | Parameter bound 150 |
+|---|---:|---:|
+| Primitive Euclid pairs | 2,040 | 4,582 |
+| Master-Hits | 270 | 462 |
+| Odd prime occurrences tested over all N | 905 | 1,625 |
+| Common-prime occurrences \(p\mid N,Q\) | 38 | 60 |
+| Disjoint occurrences \(p\mid N,\ p\nmid Q\) | 867 | 1,565 |
+| Master-Hits failing at least one all-prime local test | 266 | 454 |
+| Master-Hits passing every all-prime local test | 4 | 8 |
+
+For comparison, M-181's \(p\equiv7\pmod8\)-only test leaves 20 and 38 cases respectively when the cases with no such prime are included. The all-prime test reduces these to 4 and 8. Thus the \(p\equiv1\pmod8\) factors supply additional exclusions, including the common-prime branch.
+
+A concrete example shows why that branch matters:
+\[
+(a,b,m,n)=(15,4,91,80),\quad H=1,
+\]
+\[
+N=208455439=31\cdot41\cdot401\cdot409,
+\]
+\[
+R=5285321,\qquad L=1790921,\qquad Q=50881=41\cdot1241.
+\]
+At p=31, the two M-181 root residues are both squares, so the \(p\equiv7\pmod8\)-only test passes. But p=41 is a common prime: \(41\mid L\), \(v_{41}(L)=1\), and
+\[
+\left(\frac{R}{41}\right)=-1,\qquad
+\left(\frac{L/41}{41}\right)=1.
+\]
+Thus the unit root fails the common-prime condition (5), and the divisible root also fails the p-adic square criterion because its valuation is odd. This Master-Hit is ruled out by the new \(p\equiv1\pmod8\) local test.
+
+The bounded survivors are not E1 solutions: they pass only these local tests. No global E1 proof is claimed.
+
+## 5. Research interpretation
+
+M-181 isolated the inert \(p\equiv7\pmod8\) channel, where both Brahmagupta roots are units. M-183 completes the prime-support case split over N: every odd prime divisor is \(1\) or \(7\pmod8\), and the \(1\pmod8\) primes either give two unit-root symbols or the explicitly resolved common-prime branch \(p\mid Q\).
+
+The next useful global step is not to multiply only the M-181 symbols. It is to aggregate the full local square data in (6), including the even valuation and leading-unit characters at common primes, and compare that aggregate with the signed Gaussian/Kummer factorization. The finite audit shows that this stronger local sieve is substantially sharper, but its eight bound-150 survivors make clear that it is still not sufficient.
+
+No E1 proof or perfect-cuboid nonexistence result is claimed.
+
+## 6. Dependencies
+
+- M-44/M-106: \(\gcd(R,L)=H\), E1 equivalence to the two normalized square factors.
+- M-181: the \(p\equiv7\pmod8\) unit-root case.
+- M-180/M-182: inert-prime signed routing and fifth-Kummer parity compatibility.
+- e1_all_prime_root_square_sieve.py: exact reproducible all-prime audit.
