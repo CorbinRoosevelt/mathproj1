@@ -1,6 +1,6 @@
 ## M-181: inert-prime local square conditions on the E1 roots
 
-For every p≡7 mod8 dividing N=V₂²−U₂², one has p∤H R L. Therefore E1 requires both normalized Brahmagupta factors R/H,L/H to be quadratic residues modulo p; a weaker corollary is (a⁴+b⁴|p)=1. The local condition is expressible as a residue symbol in Q(√2) at the prime ideal selected by W₂−V₂√2. Exact proof: E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md. The bound-100 audit eliminates 250/264 Master-Hits with inert support, with 14 local survivors; no universal exclusion is claimed. Reproducible code: e1_inert_prime_local_square_sieve.py.
+For every p≡7 mod8 dividing N=V₂²−U₂², one has p∤H R L. Therefore E1 requires both normalized Brahmagupta factors R/H,L/H to be quadratic residues modulo p; a weaker corollary is (a⁴+b⁴|p)=1. The local condition is expressible as a residue symbol in Q(√2) at the prime ideal selected by W₂−V₂√2. These inert primes are disjoint from M-128's Smith resonance divisor J because J|H. Exact proof: E1_INERT_PRIME_LOCAL_ROOT_RESIDUE_OBSTRUCTION_2026-12-11.md. The bound-100 audit eliminates 250/264 Master-Hits with inert support, with 14 local survivors; no universal exclusion is claimed. Reproducible code: e1_inert_prime_local_square_sieve.py.
 
 ## M-180: inert-prime routing into the fifth-half weighted pair
 
