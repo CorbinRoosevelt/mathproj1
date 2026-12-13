@@ -183,3 +183,10 @@ These give exactly the eight affine rational points with \(t\ne0\):
 with independent signs. The two points at \(h=\infty\) are the affine points \((q,t)=(\pm2c,0)\). Thus the cleared affine model has ten rational points in total: two points with \(t=0\), corresponding to 2-torsion, and eight points with \(t^2=1\), corresponding to the degenerate square value. In particular, there is **no non-degenerate rational point with \(t^2\ne1\)** on the \(s=4\) genus-five cover.
 
 This settles the \(s=4\) specialization of the \(\delta_3=1\) square-value cover: its rational points are all degenerate (the two 2-torsion points with \(f(P)=0\), and the eight torsion points with \(f(P)=1\)). It does not settle other values of the Euclid parameter \(s\), nor the full perfect-cuboid problem.
+
+
+## 8. M-191 consolidation and projective completion (2026-12-13)
+
+The descent and affine classification above have been audited and consolidated as [M-191](M191_S4_RANK_ZERO_QUARTIC_QUOTIENT_COMPLETE_RATIONAL_POINT_CLASSIFICATION_2026-12-13.md). The projective fibre product has exactly sixteen rational points: four above each of h=0, h=1, h=-1, and h=infinity. The affine (q,t)-chart has the ten points already listed in Section 7. The exact arithmetic checks are in scripts/m191_s4_rank_zero_quartic_audit.py.
+
+M-191 is explicitly a single s=4 fibre result; it does not imply nonexistence on other parameter fibres or solve the global perfect-cuboid problem.
