@@ -3,7 +3,7 @@
 The rank-zero minus elliptic quotient forces the quartic coordinate to h=0, ±1, or infinity. Lifting to the biquadratic genus-five fibre product gives **exactly 16 rational points on its smooth projective model** and exactly ten on the affine square-value model: (q,t)=(±2c,0), (±14/17,±1), (±46/17,±1), with independent signs and c=161/289. Thus this fixed s=4 fibre has no non-degenerate rational point (t≠0, t²≠1). The proof is an exact 2-isogeny descent plus finite-field torsion bound, not a height search; it assumes neither BSD nor GRH. It is a one-fibre theorem, not a global perfect-cuboid proof.
 
 - [M-191 proof and full sixteen-point classification](M191_S4_RANK_ZERO_QUARTIC_QUOTIENT_COMPLETE_RATIONAL_POINT_CLASSIFICATION_2026-12-13.md)
-- [Exact-arithmetic audit script](scripts/m191_s4_rank_zero_quartic_audit.py)
+- [Exact-arithmetic audit script](scripts/m191_s4_rank_zero_quartic_audit.py); [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49157927367)
 - Earlier detailed s=4 descent note: [PESCHMANN_S4_RANK_ZERO_DEScent_AND_RATIONAL_POINTS_2026-12-12.md](PESCHMANN_S4_RANK_ZERO_DEScent_AND_RATIONAL_POINTS_2026-12-12.md)
 
 ---
