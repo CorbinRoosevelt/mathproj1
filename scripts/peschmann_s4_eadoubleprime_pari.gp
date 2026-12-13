@@ -57,6 +57,17 @@ c6code = -(4*289/240)^3 + 36*(4*289/240)*(2*(-1)) - 216*(4*(-289/240));
 c6F1 = -(4*2312/289)^3 + 36*(4*2312/289)*(2*414736/83521);
 print("c6(code)/c6(actual quartic Jacobian) = ", c6code/c6F1);
 
+c6code2 = -(4*431/120)^3 + 36*(4*431/120)*(2*279841/57600);
+c6F2 = -(4*(-3448/289))^3 + 36*(4*(-3448/289))*(2*4477456/83521);
+print("c6(code target)/c6(actual target) = ", c6code2/c6F2);
+if(F1.j != E.j, error("F1 and E j-invariants differ"), 0);
+if(F2.j != J.j, error("F2 and J j-invariants differ"), 0);
+if(Ecode.j != F1.j, error("code model and F1 j-invariants differ"), 0);
+if(Ecode2.j != F2.j, error("code target and F2 j-invariants differ"), 0);
+if(c6code/c6F1 != -24137569/884736000, error("unexpected code-model twist class"), 0);
+if(c6code2/c6F2 != -24137569/884736000, error("unexpected target twist class"), 0);
+
+
 print("M-196 Jacobian global reduction data = ", ellglobalred(J));
 print("M-196 Jacobian global root number = ", ellrootno(J));
 J_rank0 = ellrank(J);
