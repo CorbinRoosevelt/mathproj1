@@ -1,3 +1,18 @@
+## M-196 — everywhere locally soluble genus-one torsor
+
+**Result.** The genus-one curve
+\(N^2=2(U^2-960V^2)(U^2+98V^2)\) has points over R and every Q_p:
+explicit witnesses handle 2,3,5,7,23, and good reduction plus the Hasse
+bound handles all other primes. M-195 proves it has no Q-point. Its
+Jacobian is \(Y^2=X^3+3448X^2+4477456X\); the conjugate infinity points
+give a rational divisor of degree 2, so the torsor class is nonzero of
+exact order 2 in \(\Sha(J/\mathbb Q)[2]\).
+
+**Audit.** The local evaluations, discriminant support, and Jacobian
+coefficients pass CI run
+[49162431767](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162431767).
+Proof: [M-196](../M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md).
+
 ## M-195 — coprime factor split closes the reduced d=2 quartic
 
 **Result.** The reduced quartic factors as
