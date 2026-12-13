@@ -88,7 +88,7 @@ for r in range(1, Q):
 
 expected_lifted = {r for r in range(1, Q) if r % P in (2, 15)}
 assert set(lifted) == expected_lifted, (sorted(lifted), sorted(expected_lifted))
-assert len(lifted) == 32
+assert len(lifted) == 34
 print("F_289 admissible ratio lifts:", sorted(lifted))
 print("F_289 lift count:", len(lifted))
 for residue17 in sorted({r % P for r in lifted}):
