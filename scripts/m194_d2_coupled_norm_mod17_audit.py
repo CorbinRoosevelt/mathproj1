@@ -59,3 +59,36 @@ assert exceptional_b17 == [(1, 1), (16, 16)], exceptional_b17
 print("17|a exceptional normalized (x,y):", exceptional_a17)
 print("17|b exceptional normalized (x,y):", exceptional_b17)
 print("M-194 residue audit: PASS")
+
+
+# Lift the same normalized equations to Z/17^2 Z.
+# For 17 not dividing ab, b is invertible modulo 289, so
+# r=a/b, x=m^2/b^2, y=2*k^2/b^2 are well-defined. Since 2 is a
+# square modulo 289, x and y both lie in the square set.
+Q = P * P
+squares_q = {x*x % Q for x in range(Q)}
+twice_squares_q = {2*x*x % Q for x in range(Q)}
+assert len(squares_q) == 145
+assert twice_squares_q == squares_q
+
+lifted = {}
+for r in range(1, Q):
+    if r % P == 0:
+        continue
+    witnesses = []
+    for x in squares_q:
+        for sign in (-1, 1):
+            y = (x + sign * 23 * r) % Q
+            if y not in twice_squares_q:
+                continue
+            if (x*y - 2*(5 - 3*r*r)**2) % Q == 0:
+                witnesses.append((x, y))
+    if witnesses:
+        lifted[r] = sorted(set(witnesses))
+
+print("F_289 admissible ratio lifts:", sorted(lifted))
+print("F_289 lift count:", len(lifted))
+for residue17 in sorted({r % P for r in lifted}):
+    lifts = [r for r in sorted(lifted) if r % P == residue17]
+    print(f"r={residue17} mod 17: lifts mod 289 = {lifts}")
+print("M-194 mod-289 lift audit: COMPLETE")
