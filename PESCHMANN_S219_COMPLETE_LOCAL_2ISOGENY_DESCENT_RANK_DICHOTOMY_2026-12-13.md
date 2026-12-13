@@ -74,32 +74,6 @@ The remaining four classes \(1,-1,19,-19\) are all represented by rational point
 
 Thus the dual isogeny Kummer image and dual Selmer group both have size 4 (dimension 2).
 
-## Rank dichotomy
-
-The standard 2-isogeny rank formula is
-\[
-\operatorname{rank}E(\mathbb Q)
-=
-\dim_{\mathbb F_2}\alpha(E(\mathbb Q))
-+
-\dim_{\mathbb F_2}\alpha'(E'(\mathbb Q))
--2.
-\]
-The second dimension is exactly 2. The first image contains the nontrivial order-four class d and is contained in the four-element first Selmer group \(\{1,d,17,17d\}\). Therefore its dimension is either 1 or 2, and
-\[
-\boxed{\operatorname{rank}E(\mathbb Q)\in\{1,2\}.}
-\]
-
-More precisely:
-- If 17 is not in the rational Kummer image, then the rank is 1 and the locally soluble class 17 represents a nontrivial element of the relevant Tate-Shafarevich group.
-- If 17 is in the rational Kummer image, then the rank is 2.
-
-The explicit non-torsion point on E' proves the lower bound 1. The unresolved global question is now exactly whether the class-17 covering has a rational point.
-
-## Why this is a useful stopping point
-
-For this parameter pair, the local descent is complete on both sides. It does not yet determine the rank, but it reduces the remaining issue to a single genus-one covering. A Cassels-Tate pairing or an explicit global argument for that covering is the natural next target.
-
 ## Rank: resolved
 
 The class-17 covering has no rational point by the mod-73 gcd obstruction recorded in
