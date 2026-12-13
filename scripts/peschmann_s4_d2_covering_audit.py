@@ -26,9 +26,6 @@ def verify_factorisation() -> None:
                        * (d * U**2 + 196 * V**2)) // d
                 assert lhs == rhs
 
-    # After the proved d=2 reduction and the first gcd squeeze:
-    # s^2 = 8(5b^2 - 3a^2)^2 + 529 a^2 b^2
-    #     = 72a^4 + 289a^2b^2 + 200b^4.
     for a in range(-4, 5):
         for b in range(-4, 5):
             lhs = 8 * (5*b*b - 3*a*a)**2 + 529*a*a*b*b
@@ -63,6 +60,9 @@ def reduced_ab_search(bound: int = 1000):
             value = 72*a**4 + 289*a*a*b*b + 200*b**4
             s = isqrt(value)
             if s*s == value:
+                assert s % 3 == 0
+                assert (a*a - 7*b*b) % 9 == 0
+                assert (a*a - b*b) % 5 == 0
                 hits.append((a, b, s))
     return hits
 
