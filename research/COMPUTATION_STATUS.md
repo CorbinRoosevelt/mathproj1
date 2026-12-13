@@ -30,13 +30,13 @@ Hasse bound, not by finite computation. CI passed at run
 
 ## M-195 exact coprime-factor audit
 
-The new `scripts/m195_d2_factor_coprimality_audit.py` verifies the quartic
-factorization and exhaustively checks that neither quadratic factor
-vanishes on any nonzero projective pair modulo 7 or 23. It also checks
-the final mod-3 nonsquare. The workflow
-`.github/workflows/m195-d2-factor-coprimality-audit.yml` passed at run
-[49161499212](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49161499212).
-The finite audit is a regression check; the integer proof is in M-195.
+The updated `scripts/m195_d2_factor_coprimality_audit.py` verifies the
+quartic factorization, exhausts the nonzero projective pairs modulo 7 and
+23, and checks both complementary mod-3 cases. The proof now handles all
+nonzero integer pairs by homogeneity, with no coprimality or divisibility
+hypothesis in the theorem statement. The updated workflow is running for
+the latest commit; the finite audit is a regression check, while the
+integer proof is in M-195.
 
 ## M-185 combined N- and Q-prime E1 local audit
 
