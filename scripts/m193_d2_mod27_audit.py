@@ -33,3 +33,15 @@ for r in UNITS81:
     if r in SURVIVORS81:
         print(f"mod 81 survivor r={r:2d}: f(r)={VALUES81[r]:2d}")
 print("M-193 mod-81 lift audit: PASS")
+
+# Exploratory next lift: modulus 243. The output is recorded by CI;
+# the exact survivor list is promoted into assertions after inspection.
+MOD243 = 243
+SQUARES243 = {x * x % MOD243 for x in range(MOD243)}
+UNITS243 = [r for r in range(MOD243) if r % 3]
+VALUES243 = {r: (72 * pow(r, 4, MOD243) + 289 * pow(r, 2, MOD243) + 200) % MOD243
+             for r in UNITS243}
+SURVIVORS243 = [r for r in UNITS243 if VALUES243[r] in SQUARES243]
+print("M-193 mod-243 survivor count:", len(SURVIVORS243))
+print("M-193 mod-243 survivors:", SURVIVORS243)
+assert all(r % 81 in EXPECTED81 for r in SURVIVORS243)
