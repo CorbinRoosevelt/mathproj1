@@ -123,3 +123,17 @@ The right side is invariant under P\mapsto P+T_3 and descends to the 2-isogenous
 
 - René Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, arXiv:2604.09328v1, especially §§4--6 and the discussion of the genus-five cover in §8: https://arxiv.org/abs/2604.09328
 - Existing specialization calculations in this repository: `PESCHMANN_S4_HYPERELLIPTIC_MODEL_AND_SPLIT_PRYM_2026-12-12.md`.
+
+
+## 6. Subsequent exact elliptic-rank resolution (2026-12-13)
+
+The remaining elliptic factor E_A'' in the five-factor Jacobian decomposition has now been resolved by an exact PARI/GP 2-descent:
+\[
+\operatorname{rank}E_A''(\mathbb Q)=0.
+\]
+Together with the other four factor ranks 1,1,1,0, this gives
+\[
+\operatorname{rank}J(C_{T_4})(\mathbb Q)=3<5.
+\]
+Thus classical Chabauty is now available in principle for this genus-five curve. This does not yet compute C_{T_4}(Q), nor does it settle perfect-cuboid nonexistence. Full certificate and reproducible workflow:
+[PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md](PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md).
