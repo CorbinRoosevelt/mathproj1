@@ -7,7 +7,7 @@
 \]
 Thus twisting by \(-1\) changes rank one to rank zero and activates nontrivial 2-primary Sha with different divisibility profiles across the 2-isogeny.
 
-The Paper 1 companion-code model is a different \(-15\)-twist of \(F_1\), not the quartic quotient; see [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Proof and exact transformations: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md). PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp). Successful audit run 49181330183.
+The Paper 1 companion-code model is a different \(-15\)-twist of \(F_1\), not the quartic quotient; see [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Proof and exact transformations: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md). PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp). Successful audit run 49181578578.
 
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
@@ -18,7 +18,7 @@ The Paper 1 companion-code model is a different \(-15\)-twist of \(F_1\), not th
 \]
 Thus the entire 2-primary subgroup on E is (Z/2)^2, while every order-two Sha class on J lifts to order four. In particular Sha(J) contains (Z/4Z)^2. This is a concrete comparison in one isogeny class; it does not identify the isogeny map on Sha or determine either full Sha group.
 
-Proof and literature boundary: [M-199](../M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md). Reproducible PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp); CI run 49181330183.
+Proof and literature boundary: [M-199](../M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md). Reproducible PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp); CI run 49181578578.
 ## M-197 supplement — explicit 2-Selmer basis inventory
 
 PARI `ell2cover(J)` gives a three-element basis with quartic models
@@ -205,4 +205,4 @@ modulo rational squares. Thus the code model is a nontrivial quadratic twist of 
 
 At \(s=1/4\), PARI gives rank one for the actual quotient, with point \((-4,1920/289)\), and rank zero for the code model. The actual 2-isogenous target likewise has rank one, while the code target has rank zero. The paper's main nonexistence theorem is not refuted; its rank scan is computational evidence, not the unconditional proof.
 
-Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181330183. Full 119-pair scan: [workflow run 49181687102](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181687102), pending log review.
+Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181578578. Full 119-pair scan: [workflow run 49181687102](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181687102), pending log review.
