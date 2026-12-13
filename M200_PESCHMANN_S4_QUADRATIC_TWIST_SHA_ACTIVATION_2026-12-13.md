@@ -140,7 +140,7 @@ The result here is an elliptic/Sha arithmetic statement at one specialization. I
 ## 5. Reproducibility
 
 The PARI/GP script scripts/peschmann_s4_eadoubleprime_pari.gp computes the actual quartic Jacobian and target, the companion-code twist, and the M-199 pair. Successful GitHub Actions audit:
-https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183
+https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
 
 Relevant references:
 - Peschmann, arXiv:2604.09328: https://arxiv.org/abs/2604.09328
