@@ -91,3 +91,42 @@ Paper 2's large database and blocker phenomenon concern the Master-Hit surface a
 ## 5. Status discipline
 
 No global perfect-cuboid nonexistence theorem is claimed. No rank determination for the fixed E_A'' is claimed. The 1,072 Paper 3 fibres are genuine finite-fibre results, and the 1,284,670 Paper 2 Master-Hits are finite computational records. The next step is to test exact model correspondences and reproduce the relevant certificates.
+
+
+## 6. Exact j-invariant test against the Paper 3 E_3 family
+
+The model comparison can be sharpened from a finite scan to an exact exclusion of **Q-isomorphism** with every rational master-tuple E_3 fibre.
+
+Paper 3 gives
+\[
+E_3:\quad v^2=(V_2^2w^2+4U_2^2)(W_2^2w^2+4U_2^2),
+\]
+where \(U_2=m^2-n^2\), \(V_2=2mn\), and \(W_2=m^2+n^2\), with \(m,n\in\mathbb Q\), \(mnU_2V_2W_2\ne0\). For a quartic \(y^2=(Aw^2+C)(Bw^2+C)\), its Jacobian has a model
+\[
+Y^2=X\bigl(X^2-2C(A+B)X+C^2(A-B)^2\bigr)
+ =X(X-C(\sqrt A+\sqrt B)^2)(X-C(\sqrt A-\sqrt B)^2).
+\]
+Here \(A=V_2^2\), \(B=W_2^2\), \(C=4U_2^2\), and \(C=(2U_2)^2\) is a rational square. Thus the two nonzero 2-torsion roots, up to a common square scaling and signs, have ratio
+\[
+\lambda_{m,n}=\left(\frac{V_2+W_2}{V_2-W_2}\right)^2
+=\left(\frac{(m+n)^2}{-(m-n)^2}\right)^2
+=\left(\frac{m+n}{m-n}\right)^4.
+\]
+The sign is immaterial to the cross-ratio convention; the ratio is a positive rational fourth power.
+
+For our fixed curve \(E_A'':Y^2=X(X-49)(X-529)\), the Legendre parameter is \(\lambda_0=49/529\), and
+\[
+j(E_A'')=256\frac{(1-\lambda_0+\lambda_0^2)^3}{\lambda_0^2(1-\lambda_0)^2}
+=\frac{16840406336564161}{604708416900}.
+\]
+Two Legendre parameters give the same j-invariant only if one is among the six transforms \(\lambda_0,1-\lambda_0,1/\lambda_0,1/(1-\lambda_0),\lambda_0/(\lambda_0-1),(\lambda_0-1)/\lambda_0\). These six values are
+\[
+\frac{49}{529},\quad\frac{480}{529},\quad\frac{529}{49},\quad\frac{529}{480},\quad-\frac{49}{480},\quad-\frac{480}{49}.
+\]
+The last two are negative, while \(\lambda_{m,n}>0\). None of the first four is a rational fourth power: their prime valuations include respectively exponents \(2,-2\) at 7 and 23; \(5,1,1,-2\) at 2,3,5,23; and the corresponding reversed/negated exponents for the reciprocals. A rational fourth power has every prime valuation divisible by four.
+
+**Conclusion:** no rational master-tuple E_3 fibre in this family is Q-isomorphic to our fixed \(E_A''\). This is an exact all-rational-parameters statement, not merely a scan up to \(\max(m,n)=100\).
+
+**Limit:** this j-invariant argument does not exclude Q-isogeny. Different j-invariants can occur in the same isogeny class, and rank is preserved under Q-isogeny. The next meaningful comparison is therefore an isogeny-class test (for example via conductors and explicit rational isogenies), not another search for an identical model. It also does not address the Paper 3 \(E_{uV}\) quotient.
+
+The quartic/Jacobian calculation above is the standard binary-quartic invariant calculation; it should be retained as a derivation, not mistaken for an isogeny computation.
