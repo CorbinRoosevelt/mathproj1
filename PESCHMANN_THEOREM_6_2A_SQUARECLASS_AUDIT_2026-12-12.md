@@ -21,7 +21,7 @@ then obtains \(f(P)=2\alpha/(\beta\gamma)\) (up to the sign convention for \(y\)
 
 ## 2. Explicit specialization and point
 
-Take the allowed first Euclid ratio \(s=a/b=4/1\). The paper's definitions give
+Take the allowed first Euclid ratio `s=a/b=4/1`. The paper's definitions give
 \[
 c=\frac{s^4-6s^2+1}{(1+s^2)^2}=\frac{161}{289},
 \qquad
@@ -32,53 +32,45 @@ Thus
 E_A:\quad y^2=(x+A)(x-2)(x+2).
 \]
 
-Consider
+First take
 \[
 P=\left(-\frac{142}{169},-\frac{329280}{634933}\right).
 \]
-Direct exact substitution verifies the curve equation. Moreover,
+Exact substitution verifies that \(P\in E_A(\mathbb Q)\). Its double, computed using the group law on the Weierstrass model, is
 \[
-x+2=\left(\frac{14}{13}\right)^2,
+Q=2P=\left(\frac{7044332402}{691637401},
+-\frac{600924875760000}{18189372008899}\right).
+\]
+The denominator of \(x(Q)\) is \(26299^2\), with \(26299=7\cdot13\cdot17^2\). Thus the paper's literal recipe \(x=u/v^2\), \(v>0\), \(\gcd(u,v)=1\), applies with \(v=26299\). Direct exact calculation gives
+\[
+v^2(x(Q)+A)=7569000000=87000^2,
 \]
 \[
-x-2=-30\left(\frac{4}{13}\right)^2,
+v^2(x(Q)-2)=5661057600=75240^2,
 \]
 \[
-x+A=-30\left(\frac{196}{3757}\right)^2.
+v^2(x(Q)+2)=8427607204=91802^2.
 \]
-In the natural Kummer squareclass group \(\mathbb Q^*/\mathbb Q^{*2}\), the three classes are
+All three are integers and squares. Hence the descent representatives under the paper's literal integer definition are
 \[
-[x+A]=[x-2]=[-30],\qquad [x+2]=[1].
+(\delta_1,\delta_2,\delta_3)=(1,1,1).
 \]
-Thus the natural rational-squareclass interpretation gives \((\delta_1,\delta_2,\delta_3)=(-30,-30,1)\).
-
-**Important definitional caveat.** The paper's concrete definition says to write \(x=u/v^2\) in lowest terms and take the squarefree part of the *integer* \(v^2(x-r_i)\). Here the reduced denominator of \(x\) gives \(v=13\), but
-\[
- v^2(x+A)=-\frac{1152480}{83521}
-\]
-is not an integer. So this point does **not** satisfy that literal integer-valued recipe for \(\delta_1\). The paper's preceding description of the descent map as a triple in \(\mathbb Q^*/\mathbb Q^{*2}\) naturally supports the rational-squareclass interpretation, but the displayed integer recipe is not valid for this specialization and point. Consequently, this example is a counterexample to the algebraic inference from the three rational squareclasses, but should not be presented as a fully unconditional counterexample to Theorem 6.2(a) under its literal integer definition until that definitional issue is resolved.
+In particular, this point unambiguously satisfies \(\delta_3=1\), without relying on a rational-squareclass reinterpretation of a nonintegral expression.
 
 Its function value is
 \[
-\boxed{f(P)=\frac{91}{289}.}
+\boxed{f(Q)=-\frac{19066775}{28779927}.}
 \]
-This is not square-equivalent to 2: its squareclass is 91, whereas 2 has squareclass 2.
-
-Equivalently, with
+The value is negative, so it is not a rational square. More importantly, its squareclass is negative, and therefore is not the positive squareclass \([2]\) asserted by Theorem 6.2(a). The factorisations are
 \[
-\alpha=\frac{196}{3757},\quad
-\beta=\frac{4}{13},\quad
-\gamma=\frac{14}{13},
+19066775=5^2\cdot7\cdot13\cdot17^2\cdot29,
+\qquad
+28779927=3\cdot11\cdot19\cdot197\cdot233.
 \]
-one has
-\[
-\frac{2\alpha}{\beta\gamma}=\frac{91}{289},
-\]
-not a number in \(2\mathbb Q^{*2}\).
 
 ## 3. Non-torsion certificate
 
-The point is non-torsion; this is not merely a small-multiple search.
+The point \(Q\) is non-torsion; this is certified by reduction, not by a finite search for small multiples.
 
 The curve has good reduction at 11, 19, and 37. Exact finite-field counts give
 \[
@@ -89,19 +81,13 @@ For any prime \(\ell\ne11\), the \(\ell\)-primary rational torsion injects under
 
 Modulo 37,
 \[
-A\equiv32,\qquad P\equiv(32,30).
+A\equiv32,\qquad P\equiv(32,30),\qquad Q=2P\equiv(14,10).
 \]
-The group-law multiples are
-\[
-2P=(9,17),\quad 3P=(8,27),\quad
-4P=(8,10),\quad 5P=(9,20),\quad
-6P=(32,7),\quad 7P=O.
-\]
-Thus the reduction of \(P\) has exact order 7. Since the rational torsion has order dividing 16 and 37 does not divide 16, reduction at 37 is injective on rational torsion. A rational torsion point cannot therefore reduce to a point of order 7. Hence \(P\) is non-torsion.
+The reduced point \((14,10)\) has exact order 3: its double is \((14,27)\), and its triple is the identity. Since rational torsion has order dividing 16, reduction at 37 is injective on it. A rational torsion point cannot reduce to a point of order 3. Therefore \(Q\) is non-torsion.
 
 ## 4. Disposition
 
-This is a counterexample to the **intermediate squareclass assertion**
+This is a counterexample, satisfying the paper's literal integer-valued descent definition, to the **intermediate squareclass assertion**
 \[
 \delta_3=1\Longrightarrow f(P)\equiv2\pmod{\mathbb Q^{*2}}
 \]
