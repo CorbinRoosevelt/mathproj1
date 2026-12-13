@@ -1,3 +1,7 @@
+## M-191 — Pairwise-coprime squarefree kernels divide the body diagonal
+
+- [Proof note](M191_PAIRWISE_COPRIME_SQUAREFREE_KERNELS_DIVIDE_D_2026-12-12.md) — proves the squarefree kernels of \(\alpha,b,c\) are pairwise coprime, supported only on primes \(1\bmod4\), and their product divides \(D\). Uses the joint gcd only; no pairwise edge-coprimality assumption and no nonexistence conclusion.
+
 ## M-190 — Compatible norm allocation / linked-norm tautology
 
 - [Correction and factor-allocation audit](M190_COMPATIBLE_NORM_ALLOCATION_TAUTOLOGY_2026-12-12.md) — proves the four rational factors are norms and allocates the first norm compatibly, then shows the apparent second factorization is exactly the original norm identity. Withdraws the false square/twice-square and coordinate-alignment inference; no descent.
