@@ -1,3 +1,14 @@
+## M-196 — nontrivial Sha class from the d=2 covering
+
+M-195 proves the d=2 genus-one covering has no rational point. Explicit
+local witnesses at 2,3,5,7,23 and R, together with good reduction and
+the Hasse bound at every other prime, prove it is everywhere locally
+soluble. Its Jacobian is Y^2=X^3+3448X^2+4477456X; the degree-two
+rational divisor at infinity forces the torsor class to have order 2.
+Thus it gives a nonzero element of Sha(J/Q)[2]. This is a statement
+about this Jacobian and covering, not a perfect-cuboid conclusion.
+Exact proof: M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md.
+
 ## M-195 — d=2 covering closure
 
 The parent Peschmann s=4 reduction maps every rational point on the d=2
