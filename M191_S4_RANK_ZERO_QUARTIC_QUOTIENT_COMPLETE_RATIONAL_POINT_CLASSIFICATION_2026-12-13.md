@@ -221,3 +221,11 @@ checks every modular residue set, the finite-field point counts, the displayed r
 ## Scope and novelty boundary
 
 This is a complete rational-point classification for one explicit s=4 genus-five fibre. It is stronger than a bounded search and does not depend on the genus-five Chabauty computation. It does **not** prove nonexistence on other s-fibres and does not settle the global perfect-cuboid problem. The underlying s=4 rank-zero descent and affine classification were present in an earlier unindexed research note; this M-191 record audits, consolidates, and extends that result by giving the complete sixteen-point projective classification and a reproducible exact-arithmetic audit.
+
+
+The committed CI workflow `.github/workflows/m191-s4-audit.yml` ran this script successfully:
+- [GitHub Actions run 49157927367](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49157927367)
+- Commit: `9d0f098da9f4cc2372d11407b0e0a05a15047e8b`
+- Job: `exact-audit`, conclusion `success`
+
+The log prints the two excluded-class lists, the exact Kummer image sizes, both finite-field counts, the full torsion group, the allowed quartic h-coordinates, and the resulting counts 16 and 10.
