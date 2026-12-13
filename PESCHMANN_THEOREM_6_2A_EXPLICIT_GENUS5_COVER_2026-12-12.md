@@ -106,4 +106,4 @@ This is a local necessary condition on the genus-5 rational points.
 
 This gives an explicit genus-5 model for the square-value obstruction and a local sieve. It does **not** prove that the genus-5 curve has no rational points. A global argument (for example, a suitable descent, Chabauty method, or Mordell–Weil sieve) is still required for each relevant parameter.
 
-The construction is consistent with the genus-5 covering direction mentioned by Peschmann in the discussion of the remaining gap in arXiv:2604.09328v1. The explicit equation and ramification calculation above are derived directly from the square-value condition.
+The paper also discusses a genus-5 cover in §8, but its cover is specifically \(z^2=f(P+T_4)/f(P)\), intended to compare squareclasses at a 4-torsion translate. The curve (1) here is a different genus-5 cover: it encodes the simultaneous conditions \(\delta_3=1\) and \(f(P)\in\mathbb Q^{*2}\). The explicit equation and ramification calculation above are derived directly from those two conditions; this is not the same construction as the paper's \(C_{T_4}\).
