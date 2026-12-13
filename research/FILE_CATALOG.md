@@ -1152,3 +1152,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## M-192 — minus-factor 2-adic Kummer congruence
 - [2-adic Kummer congruence](../M-192_MINUS_FACTOR_2ADIC_KUMMER_CONGRUENCE_2026-12-12.md) — every soluble first-isogeny Kummer class has signed representative \(\delta\equiv1\pmod4\), strengthened to modulo eight when one quartic coordinate is even. Combined with the odd-prime local obstruction; necessary condition, not rank determination.
+
+
+## Dual 2-isogeny local Kummer analysis
+- [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p\nmid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
