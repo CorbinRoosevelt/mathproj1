@@ -1,0 +1,27 @@
+name: PARI elliptic rank audit
+
+on:
+  push:
+    paths:
+      - 'scripts/peschmann_s4_eadoubleprime_pari.gp'
+      - '.github/workflows/pari-elliptic-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  pari-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pari-gp
+      - name: Run exact descent and analytic-rank calculation
+        run: |
+          gp -q scripts/peschmann_s4_eadoubleprime_pari.gp | tee pari-elliptic-audit.log
+      - name: Upload computation log
+        uses: actions/upload-artifact@v4
+        with:
+          name: pari-elliptic-audit
+          path: pari-elliptic-audit.log
