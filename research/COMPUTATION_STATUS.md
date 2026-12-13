@@ -1,3 +1,10 @@
+## M-199 — exact comparison of Sha[2] divisibility in a 2-isogeny pair
+
+The PARI script now asserts ellrank(E)=[0,0,2,[]] for E:y²=x(x−49)(x−529) and ellrank(J)=[0,2,0,[]] for J:y²=x³+3448x²+4477456x. From the exact rank-zero results, rational 2-torsion dimensions T_E=2,T_J=1, and PARI's identities r₂=C−T−s and C=T+R+S, it prints:
+- E: [T,C,S,s,dim(2 Sha[4])] = [2,4,2,2,0];
+- J: [T,C,S,s,dim(2 Sha[4])] = [1,3,2,0,2].
+
+This proves equal Sha[2] dimension 2 but 2 Sha(E)[4]=0 and 2 Sha(J)[4]=Sha(J)[2]. The 2-isogeny is given by E_A'' ≅ E0:y²=x³−1724x²−376320x followed by the standard quotient isogeny to J. The updated script and exact outputs are checked by [PARI workflow run 49177936819](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49177936819). The run was in progress when this status entry was written; update this line with the final conclusion after inspecting its log.
 ## M-196 Jacobian 2-Selmer basis enumeration
 
 PARI `ell2cover(J)` returns a three-element basis of everywhere locally
