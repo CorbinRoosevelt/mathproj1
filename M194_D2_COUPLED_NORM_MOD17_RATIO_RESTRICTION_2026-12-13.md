@@ -203,3 +203,14 @@ corresponding value of m^2 give
 This identifies the two factors in the earlier square-factor split
 with the actual coupled variables. It is a useful consistency identity,
 not an additional obstruction.
+## Subsequent global status
+
+M-195 later proves that the reduced d=2 quartic has no integer solutions
+by factoring it into two coprime quadratic factors and obtaining a
+mod-3 contradiction. Via the parent reduction, the d=2 covering therefore
+has no rational points. M-194 remains a correct local theorem about the
+normalized coupled equations, and its 17-adic stability analysis remains
+valid, but these local restrictions are no longer needed to rule out the
+global d=2 covering.
+
+- [M-195 coprime-factor obstruction](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
