@@ -87,12 +87,12 @@ J(C_{T_4})\sim E_A\times\operatorname{Prym}_4
 for the original double cover C_{T_4}\to E_A, it follows that, up to isogeny,
 \[
 \boxed{
-\operatorname{Prym}_4
+\operatorname{Prym}_4\times \bar E_A^2
 \sim
-\bigl(J(D_+)\times J(D_-)\bigr)/\bar E_A^2.
+J(D_+)\times J(D_-).
 }
 \]
-This is a genuine reduction of the four-dimensional Prym problem to two explicit genus-three quotient Jacobians, together with the common elliptic factor that must be removed. It is not yet a decomposition into elliptic curves, nor a rank computation.
+This is a genuine reduction of the four-dimensional Prym problem to two explicit genus-three quotient Jacobians, with the common elliptic factor accounted for by an isogeny relation. The relation is stated as a product identity rather than an informal quotient notation. It is not yet a decomposition into elliptic curves, nor a rank computation.
 
 ## 4. Check against the earlier s=4 genus-three curve
 
