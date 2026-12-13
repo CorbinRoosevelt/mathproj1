@@ -95,7 +95,47 @@ Together with pairwise coprimality (5),
 \]
 The three factors on the left are pairwise-coprime, odd, squarefree integers whose prime divisors are all \(1\bmod4\).
 
-## 5. What this does and does not give
+## 5. A normalized three-sum-of-two-squares system
+
+Write
+\[
+\alpha=\delta_\alpha a^2,\quad b=\delta_b e^2,\quad c=\delta_c f^2.
+\]
+By (3), there are positive integers \(A,U,B,V,C,W\) such that
+\[
+2D-\alpha=\delta_\alpha A^2,\quad
+D-b=\delta_b V^2,\quad
+D-c=\delta_c W^2.
+\]
+Since the three \(\delta\)'s are pairwise coprime and their product divides \(D\), write
+\[
+D=\delta_\alpha\delta_b\delta_c D_0.
+\]
+The three equations in (1) now give the exact system
+\[
+a^2+A^2=2\delta_b\delta_c D_0,
+\]
+\[
+e^2+V^2=\delta_\alpha\delta_c D_0,
+\qquad
+f^2+W^2=\delta_\alpha\delta_b D_0, \tag{7}
+\]
+and the edges are
+\[
+x=\delta_\alpha aA,\qquad
+Y=\delta_b eV,\qquad
+Z=\delta_c fW. \tag{8}
+\]
+Thus the squarefree factors attached to the three edges are pairwise coprime and appear in a crossed pattern in three sums of two squares. No coprimality is asserted for the six auxiliary coordinates \(a,A,e,V,f,W\).
+
+## 6. What this does and does not give
+
+The system (7) is a more structured target than the original gap equations: the three coefficients \(\delta_\alpha,\delta_b,\delta_c\) are pairwise coprime, odd, squarefree, and supported on primes \(1\bmod4\). The remaining challenge is to use the shared \(D_0\) and the original Pythagorean face relations to force an incompatibility. The reduction alone does not do so.
+
+**No descent or proof of nonexistence is claimed.**
+
+
+## 7. What this does and does not give
 
 This is a genuine consequence of all three edge-square conditions simultaneously. It replaces the invalid pairwise-coprimality claim about \(\alpha,b,c,h\) with a valid pairwise-coprimality theorem about their squarefree kernels.
 
