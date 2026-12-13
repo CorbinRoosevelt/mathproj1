@@ -34,9 +34,11 @@ The updated `scripts/m195_d2_factor_coprimality_audit.py` verifies the
 quartic factorization, exhausts the nonzero projective pairs modulo 7 and
 23, and checks both complementary mod-3 cases. The proof now handles all
 nonzero integer pairs by homogeneity, with no coprimality or divisibility
-hypothesis in the theorem statement. The updated workflow is running for
-the latest commit; the finite audit is a regression check, while the
-integer proof is in M-195.
+hypothesis in the theorem statement. The updated factor-audit workflow completed successfully at run
+[49177017264](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49177017264).
+Its log prints the mod-7 and mod-23 nonvanishing checks and
+M-195 factor-coprimality audit: PASS. This is a regression check;
+the integer proof is in M-195.
 
 ## M-185 combined N- and Q-prime E1 local audit
 
