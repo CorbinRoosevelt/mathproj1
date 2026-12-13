@@ -1351,3 +1351,7 @@ Proof audit: [PESCHMANN_THEOREM_6_2A_SQUARECLASS_AUDIT_2026-12-12.md](../PESCHMA
 
 ## M-192 — minus-factor 2-adic Kummer congruence
 Added [M-192](../M-192_MINUS_FACTOR_2ADIC_KUMMER_CONGRUENCE_2026-12-12.md). For the general minus-factor curve (Y^2=X(X-d^2)(X-e^2)), with (d=a^2+b^2), (e=a^2-b^2) odd, every soluble first-isogeny Kummer class has signed representative (delta\equiv1\pmod4); if one quartic coordinate is even, (delta\equiv1\pmod8). Combined with the odd-prime obstruction, this removes all (3\pmod4) prime factors and fixes the sign class modulo four. Necessary local conditions only; the (1\pmod4) support and dual-isogeny image remain unresolved.
+
+
+## Dual 2-isogeny local Kummer analysis (2026-12-12)
+Added [dual-isogeny local analysis](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md). At an odd prime \(p\mid a\), \(p\nmid b\), with \(p\mid\delta\), the dual quartic is locally soluble exactly when \(V\) is a unit and \(v_p(U)<2v_p(a)\); this is a coordinate valuation bound, not a restriction \(p\equiv1\pmod4\). At 2, even \(\delta\) forces \(U\) even and \(V\) odd; for odd \(\delta\), the cases \((U,V)\equiv(1,0),(1,1)\pmod2\) force respectively \(\delta\equiv1,5\pmod8\). These are local necessary conditions and do not determine the global Kummer image.
