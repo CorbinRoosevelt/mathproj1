@@ -16,12 +16,12 @@ or a complete Mordell-Weil rank determination.
 
 ---
 
-## M-194 / M-193 combined local sieve
+## M-194 / M-193 combined local sieve (historical intermediate)
 
-Combining the coupled mod-17 restriction with the reduced-quartic mod-27
-refinement gives eight possible values of a/b modulo 459, provided
-17 does not divide ab: 104, 121, 185, 202, 257, 274, 338, 355.
-This is a CRT corollary of the two results, not a new obstruction.
+Before M-195 closed the reduced quartic, the coupled mod-17 restriction
+and the mod-27 refinement combined to give eight possible values of a/b
+modulo 459 when 17 does not divide ab. This CRT corollary remains correct,
+but is now superseded for the d=2 covering by the direct M-195 contradiction.
 
 - [Joint CRT table and qualifications](M194_D2_COUPLED_NORM_MOD17_RATIO_RESTRICTION_2026-12-13.md#joint-mod-459-consequence-with-m-193)
 
@@ -41,11 +41,14 @@ local restriction, not a contradiction.
 
 ## M-193 — mod-27 refinement of the reduced d=2 covering
 
-The reduced d=2 quartic is now proved insoluble by M-195. Its earlier local refinement remains valid: any positive odd coprime solution, if one existed, would have
-\(s^2=72a^4+289a^2b^2+200b^4\), with \(3\nmid ab\), must satisfy
-\(ab^{-1}\equiv4,13,14,23\pmod{27}\). This sharpens the earlier mod-9
-condition \(a^2\equiv7b^2\pmod9\) by eliminating two of its six unit lifts.
-The mod-27 statement is a necessary local refinement; M-195 supplies the separate global factor-coprimality contradiction.
+The reduced d=2 quartic is proved insoluble by M-195. As a conditional
+local statement, any hypothetical positive odd coprime pair satisfying
+\(s^2=72a^4+289a^2b^2+200b^4\), with \(3\nmid ab\), would have to satisfy
+\(ab^{-1}\equiv4,13,14,23\pmod{27}\). This sharpens the mod-9 condition
+\(a^2\equiv7b^2\pmod9\). Higher-power necessary classes were also audited:
+modulo 81 they are 4,13,23,31,50,58,68,77; modulo 243 they are
+4,13,23,31,50,58,77,85,94,104,112,131,139,149,158,166,185,193,212,220,230,239.
+These local sieves are now subsidiary to M-195's global factor-coprimality contradiction.
 
 - [M-193 proof note](M193_D2_COVERING_MOD27_RATIO_REFINEMENT_2026-12-13.md)
 - [Exact residue audit](scripts/m193_d2_mod27_audit.py); [CI workflow](.github/workflows/m193-d2-mod27-audit.yml)
