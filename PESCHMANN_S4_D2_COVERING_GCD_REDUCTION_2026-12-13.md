@@ -210,3 +210,20 @@ The Magma handbook documents TwoPowerIsogenyDescentRankBound(E,T), a higher 2-po
 https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html
 
 This is the appropriate computational follow-up. The earlier visual resemblance with the class group of Q(sqrt(-30)) remains only a structural observation; no class-group obstruction is claimed here.
+
+
+### Reproducible higher-descent script
+
+A Magma driver is now committed at
+scripts/peschmann_s4_eadoubleprime_magma_higher_descent.m. It invokes
+TwoPowerIsogenyDescentRankBound on the integral model
+y^2=x(x-49)(x-529), using T=(0,0), requests up to six steps, and separately
+requests the 4-coverings. It has not been run here; no Magma output or rank
+improvement is claimed.
+
+The Magma documentation states that the sixth step is available when one of
+the isogenous curves has full rational 2-torsion, as it does here, and that
+each step can improve the rank bound by an even integer or leave it unchanged.
+It also explains that the global calculations use quadratic forms of ranks
+3 and 4 rather than class-group/unit computations. This is a cleaner
+computational route than the speculative class-group interpretation.
