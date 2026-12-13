@@ -1,3 +1,18 @@
+## M-196 — explicit order-two Sha class from the d=2 covering
+
+The d=2 genus-one covering is everywhere locally soluble: explicit
+points are supplied at 2, 3, 5, 7, 23 and the real place, while the
+Hasse bound supplies points at every remaining good prime. M-195 proves
+it has no rational point. Its Jacobian is
+\(Y^2=X^3+3448X^2+4477456X\); the conjugate points at infinity give
+a rational divisor of degree 2. Thus the torsor defines a nonzero
+order-two class in \(\Sha(J/\mathbb Q)\).
+
+- [M-196 proof note](M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md)
+- [Local-solubility audit](scripts/m196_d2_genus_one_local_solubility_audit.py); [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162431767)
+
+---
+
 ## M-195 — coprime factor split closes the reduced d=2 quartic
 
 The reduced quartic factors as
