@@ -1,3 +1,12 @@
+## Peschmann s=4 genus-five elliptic obstruction — exact rank resolved
+
+- **Exact result:** the remaining factor E_A'' : y^2=x(x-49)(x-529) has Mordell--Weil rank 0. On the minimal model Y^2+XY=X^3-144X^2+1548X+396, PARI/GP 2.17.3 returns ellrank(E) = [0,0,2,[]] at effort 0 and 10, giving unconditional rank bounds 0 <= rank <= 0. Global root number is +1 (the earlier -1 calculation was wrong).
+- **Conductor:** 4830. The explicit change is x=4X+1, y=8Y+4X.
+- [Exact rank certificate and workflow evidence](PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md); [successful GitHub Actions run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49157175238).
+- With the other elliptic factor ranks 1,1,1,0, this gives rank J(C_T4)(Q)=3<5. Classical Chabauty is now available in principle, but the genus-five rational-point computation and perfect-cuboid conclusion remain open.
+
+---
+
 ## Gap-variable sign-resolved edge-gcd factorization
 
 - [Exploratory factor-allocation note](GAP_VARIABLE_SIGN_RESOLVED_EDGE_GCD_FACTORIZATION_2026-12-12.md) — decomposes each pairwise edge gcd into four pairwise-coprime square-root gcd cells, routes the cells into \(h,h+2b,h+4b\) and cyclic variants, and refines M-188's gcd factors. No nonexistence conclusion.
