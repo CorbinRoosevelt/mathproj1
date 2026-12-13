@@ -1,3 +1,6 @@
+## M-191 — Pairwise-coprime squarefree kernels divide the body diagonal
+- [Proof note](../M191_PAIRWISE_COPRIME_SQUAREFREE_KERNELS_DIVIDE_D_2026-12-12.md) — proves the squarefree kernels of \(\alpha,b,c\) are pairwise coprime, supported only on primes \(1\bmod4\), and their product divides \(D\). Uses the joint gcd only; no pairwise edge-coprimality assumption and no nonexistence conclusion.
+
 ## M-188 odd-edge gcd / common-hypotenuse scale bridge
 - [Exact gcd identity and cross-parametrization theorem](../ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md) — proves \(\gcd(D,a)=\gcd(a,k)\), shows \(\gcd(a,b),\gcd(a,c)\) are coprime to \(D\), and obtains five pairwise-coprime gcd factors linking the two Euclidean parametrizations. The factor-pair reformulation is audited as already contained in the common-hypotenuse reduction; no nonexistence conclusion.
 
