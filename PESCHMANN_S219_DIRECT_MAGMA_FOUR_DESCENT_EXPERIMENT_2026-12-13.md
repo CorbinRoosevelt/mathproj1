@@ -83,3 +83,60 @@ At the bad primes the following checks are explicit:
 - At p=19, set U=1,V=0. The right-hand side is 17 modulo 19, and 17≡6^2 (mod 19), again a nonsingular point.
 
 This closes the local-solubility audit for this particular quartic, assuming the stated smooth-reduction/Hasse argument at primes not dividing its discriminant. It does not decide global solubility or the four-descent output.
+
+
+## Elementary global obstruction at 73 (stronger than the proposed four-descent experiment)
+
+The class-17 quartic admits the exact factorisation
+[
+17U^4-260674U^2V^2+998787825V^4
+=(U^2-7497V^2)(17U^2-133225V^2),
+]
+where (7497=17\cdot21^2) and (133225=365^2). Put
+[
+A=U^2-7497V^2,qquad B=17U^2-133225V^2.
+]
+I now have a short proof that this quartic has **no rational point**, despite the local-solubility checks above.
+
+Suppose a rational point existed. Clear denominators and divide out the common gcd of (U,V), so (U,V\in\mathbb Z), (gcd(U,V)=1), and (N\in\mathbb Z) with (N^2=AB). Neither (A) nor (B) can vanish: either equality would make (U/V) a rational multiple of (\sqrt{17}). Also
+[
+B-17A=-5776V^2,qquad \gcd(A,V)=1.
+]
+Consequently (g=\gcd(A,B)) divides (5776=2^4\cdot19^2).
+
+Since (A/g) and (B/g) are coprime integers and their product is a square, they are signed squares with the same sign. Writing (g=d t^2) with (d) squarefree gives
+[
+A=\varepsilon d r^2,qquad B=\varepsilon d s^2,
+]
+for integers (r,s), a common sign (\varepsilon\in\{1,-1\}), and
+[
+d\in\{1,2,19,38\}.
+]
+But every one of (1,2,19,38,-1,-2,-19,-38) is a square modulo 73:
+[
+\left(\frac2{73}\right)=1,\qquad
+\left(\frac{19}{73}\right)
+=\left(\frac{73}{19}\right)
+=\left(\frac{16}{19}\right)=1,qquad
+\left(\frac{-1}{73}\right)=1.
+]
+Thus a rational point would force **both** (A) and (B) to be quadratic residues modulo 73 (zero allowed).
+
+That is impossible. Since (365\equiv0\pmod{73}) and (7497\equiv51\pmod{73}),
+[
+B\equiv17U^2\pmod{73},\qquad
+A\equiv U^2+22V^2\pmod{73}.
+]
+The symbols satisfy
+[
+\left(\frac{17}{73}\right)
+=\left(\frac5{17}\right)=-1,qquad
+\left(\frac{22}{73}\right)
+=\left(\frac2{73}\right)\left(\frac{11}{73}\right)
+=\left(\frac7{11}\right)=-1.
+]
+If (U\not\equiv0\pmod{73}), then (B) is a nonzero nonresidue. If (U\equiv0\pmod{73}), primitivity forces (V\not\equiv0\pmod{73}), and then (A\equiv22V^2) is a nonresidue. In either case (A,B) cannot both be residues. Contradiction.
+
+So (C_{17}(\mathbb Q)=\varnothing). This is a genuine local-global failure: for example, the previously exhibited local point at 73, (U=1,V=36,N=1\pmod{73}), has (A\equiv43) and (B\equiv17\pmod{73}), both nonresidues, while their product is a square.
+
+**Consequence for the descent:** the locally soluble class 17 is not in the rational Kummer image. This makes the proposed Magma four-descent unnecessary for deciding this particular class. Subject to the already-recorded enumeration of the other first-isogeny classes and the dual descent, it selects the rank-one branch for the ((a,b)=(2,19)) elliptic factor. It does not prove anything by itself about all perfect cuboids.
