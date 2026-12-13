@@ -1,3 +1,6 @@
+## M-191 — three odd-edge Euclid-product gcd trident
+- [Exact common-gcd theorem](../THREE_ODD_EDGE_EUCLID_PRODUCT_GCD_TRIDENT_2026-12-12.md) — the three Euclid parameter products (rs,pq,mn) have pairwise gcd exactly (g=gcd(B/2,C/2)); after division by (g), the three products are pairwise coprime. This is an exact corollary/crosswalk of M-188 and the primitive ((b,c,k)) triple, not a new obstruction.
+
 ## Gap-variable sign-resolved edge-gcd factorization
 - [Exploratory factor-allocation note](../GAP_VARIABLE_SIGN_RESOLVED_EDGE_GCD_FACTORIZATION_2026-12-12.md) — decomposes each pairwise edge gcd into four pairwise-coprime square-root gcd cells, routes the cells into \(h,h+2b,h+4b\) and cyclic variants, and refines M-188's gcd factors. No nonexistence conclusion.
 
