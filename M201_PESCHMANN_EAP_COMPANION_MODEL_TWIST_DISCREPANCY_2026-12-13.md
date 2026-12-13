@@ -121,7 +121,11 @@ A direct invariant calculation gives
 j(F_{\rm actual})=j(F_{\rm code})
 =\frac{64(3V^2+4)^3}{V^2(V^2-4)^2},
 \]
-and
+[
+c_6(F_{\rm actual})=1024(4-9V^2),qquad
+c_6(F_{\rm code})=128(9V^2-4)/V^3,
+]
+and hence
 \[
 \frac{c_6(F_{\rm code})}{c_6(F_{\rm actual})}
 =-\frac{1}{8V^3}.
