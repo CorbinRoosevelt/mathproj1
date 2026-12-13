@@ -172,7 +172,7 @@ Thus
 q=\alpha+\beta\in
 \left\{\pm\frac{14}{17},\ \pm\frac{46}{17}\right\}.
 \]
-These give exactly the eight affine rational points with (t\ne0):
+These give exactly the eight affine rational points with \(t\ne0\):
 \[
 \boxed{
 (q,t)=
@@ -180,6 +180,6 @@ These give exactly the eight affine rational points with (t\ne0):
 \left(\pm\frac{46}{17},\pm1\right),
 }
 \]
-with independent signs. The two points at (h=\infty) are the affine points ((q,t)=(\pm2c,0)). Thus the cleared affine model has ten rational points in total: those two 2-torsion degeneracies and the eight points with (t^2=1). In particular, there is **no non-degenerate rational point with (t^2\ne1)** on the (s=4) genus-five cover.
+with independent signs. The two points at \(h=\infty\) are the affine points \((q,t)=(\pm2c,0)\). Thus the cleared affine model has ten rational points in total: two points with \(t=0\), corresponding to 2-torsion, and eight points with \(t^2=1\), corresponding to the degenerate square value. In particular, there is **no non-degenerate rational point with \(t^2\ne1\)** on the \(s=4\) genus-five cover.
 
-This settles the \(s=4\) specialization of the \(\delta_3=1\) square-value cover: the only affine rational points are the already identified degenerate \(f(P)=1\) points. It does not settle other values of the Euclid parameter \(s\), nor the full perfect-cuboid problem.
+This settles the \(s=4\) specialization of the \(\delta_3=1\) square-value cover: its rational points are all degenerate (the two 2-torsion points with \(f(P)=0\), and the eight torsion points with \(f(P)=1\)). It does not settle other values of the Euclid parameter \(s\), nor the full perfect-cuboid problem.
