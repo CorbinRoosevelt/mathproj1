@@ -1145,3 +1145,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## M-189 — Gap-variable linked quadratic norms
 - [Corrected exploratory note](../M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable equations and linked norm identities; corrects the earlier overclaim by retaining only gcd(α,b,c)=1, not pairwise coprimality.
+
+## Literature proof audit — Peschmann Theorem 6.2(a)
+- [Exact squareclass counterexample](../PESCHMANN_THEOREM_6_2A_SQUARECLASS_AUDIT_2026-12-12.md) — explicit non-torsion point with δ₃=1 and f(P)=91/289, disproving the paper's intermediate assertion f(P)≡2 mod squares. The stated nonsquare conclusion is not contradicted; its printed proof needs repair.
