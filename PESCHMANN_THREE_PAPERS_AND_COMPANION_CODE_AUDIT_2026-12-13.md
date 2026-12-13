@@ -257,7 +257,7 @@ M-201 gives the general discrepancy explicitly: with \(V=8s(1-s^2)/(1+s^2)^2\), 
 \[
 d(s)=-s(1-s^2).
 \]
-At \(s=1/4\), the actual quotient has rank one and the code model rank zero. This affects the interpretation of the Paper 1 rank scan, but not its unconditional nonexistence theorem. The 119-specialization comparison has its own reproducible PARI workflow; aggregate counts are not asserted until that workflow log is reviewed.
+At \(s=1/4\), the actual quotient has rank one and the code model rank zero. This affects the interpretation of the Paper 1 rank scan, but not its unconditional nonexistence theorem. The actual quotient has the explicit point \((-4,1920/289)\), and PARI proves rank exactly one. This is independently consistent with Paper 1 §6.4, which gives the Weierstrass roots \(0,-(\alpha-\beta)^2,-(\alpha+\beta)^2\) for \(E_A'\); at this parameter those are \(0,-2116/289,-196/289\). The code model's rank-zero output therefore does not match the quotient model explicitly written in the paper. The 119-specialization comparison has its own reproducible PARI workflow; aggregate counts are not asserted until that workflow log is reviewed.
 
 M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner. The actual \(E_A'\) quartic quotient at \(c=161/289\) has rank one; its Jacobian and 2-isogenous target are the common \(-1\)-twists of the M-199 pair. M-201 identifies a separate \(-15\)-twist used by the Paper 1 companion rank-scan script, which is not the quotient Jacobian. These are elliptic arithmetic results at the same parameter value; they are not any of the 2,040 master-tuple fiber nonexistence certificates, and should not be counted as additional eliminated \((m,n)\)-fibers.
 
@@ -266,4 +266,4 @@ The literature tree now relevant to this project is:
 2. Peschmann Paper 2 (arXiv:2605.00573): exponent-one blockers and bounded Master-Hit/Mordell–Weil database construction.
 3. Peschmann Paper 3 (arXiv:2604.28072): structural master-tuple converse and 1,072 fiber eliminations.
 4. Cipollini (arXiv:2609.14526): complementary 968 eliminations; together with Paper 3 covers all 2,040 fibers through \(m=100\).
-5. The repository's M-191 and M-195–M-200: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
+5. The repository's M-191 and M-195–M-201: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
