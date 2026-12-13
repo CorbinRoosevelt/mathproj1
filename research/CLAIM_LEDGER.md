@@ -1,3 +1,14 @@
+## M-197 supplement — explicit 2-Selmer basis inventory
+
+PARI `ell2cover(J)` gives a three-element basis with quartic models
+-120x^4-431x^2+196, -8x^4-431x^2+2940, and
+-12x^4-431x^2+1960. The M-196 quartic, after x=2t and y=4w, is
+w^2=2t^4-431t^2-11760. All four even quartics have middle coefficient
+-431 and leading-times-constant coefficient -23520, but this does not
+identify their torsor classes. The M-196 Selmer coordinate vector and
+an explicit 4-covering preimage remain open. See M-197 and the successful
+PARI run 49164212760.
+
 ## M-197 — an order-four Sha class above the M-196 torsor
 
 M-196 gives a nonzero alpha in Sha(J)[2]. The committed PARI/GP
