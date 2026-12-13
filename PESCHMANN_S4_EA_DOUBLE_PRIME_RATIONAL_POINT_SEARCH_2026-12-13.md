@@ -56,3 +56,15 @@ The original rectangle was also reproduced:
 | 1,000,000 | 200 | 81,669,321 | 0 |
 
 These are different rectangles in (a,c), not a single nested height ordering. In total, the three runs test 349,026,549 admissible primitive pairs with no non-torsion rational point found. The integer-square check is exact; the bounds remain finite and do not imply a global rank statement.
+
+
+## Superseding exact rank result (2026-12-13)
+
+The earlier statement above that the root number was -1 is incorrect. A full PARI/GP 2-descent on the explicit minimal model
+\[
+Y^2+XY=X^3-144X^2+1548X+396
+\]
+returns [0,0,2,[]] at both default effort and effort 10. PARI documents the first two entries as unconditional lower and upper bounds for the Mordell--Weil rank, so the rank is exactly zero. PARI also computes global root number +1 and analytic rank 0. The exact computation, run log, and workflow are recorded in
+PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md.
+
+The bounded searches above remain correct as finite searches, but they are no longer needed to decide the rank.
