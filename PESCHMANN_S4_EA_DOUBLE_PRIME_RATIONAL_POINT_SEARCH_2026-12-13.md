@@ -41,3 +41,18 @@ This search includes non-integral x-coordinates with denominators up to 200; it 
 This is a bounded search, **not** a proof that E_A'' has rank zero, and not a proof that it has no non-torsion rational points. It does not establish the Mordell-Weil rank or the analytic rank. The root number is -1, but that fact alone is not being used to assert odd Mordell-Weil rank.
 
 A useful next step is an exact analytic-rank computation or a higher descent, rather than simply extending the same box without a height bound derived from arithmetic structure.
+
+
+## Extended rectangles
+
+I independently recompiled the committed C++ source with g++ -O3 -std=c++17 and reran it with two additional parameter rectangles:
+
+| Numerator bound | Denominator bound | Primitive positive pairs tested | Non-torsion hits |
+|---:|---:|---:|---:|
+| 100,000 | 2,000 | 120,349,492 | 0 |
+| 250,000 | 1,000 | 147,007,736 | 0 |
+
+The original rectangle was also reproduced:
+| 1,000,000 | 200 | 81,669,321 | 0 |
+
+These are different rectangles in (a,c), not a single nested height ordering. In total, the three runs test 349,026,549 admissible primitive pairs with no non-torsion rational point found. The integer-square check is exact; the bounds remain finite and do not imply a global rank statement.
