@@ -253,6 +253,12 @@ The 2,040-fiber theorem fixes \((m,n)\) and proves the absence of a positive spe
 
 ### Relation to M-199/M-200/M-201
 
+M-201 gives the general discrepancy explicitly: with \(V=8s(1-s^2)/(1+s^2)^2\), the code model is a quadratic twist of the actual quartic-quotient Jacobian by
+\[
+d(s)=-s(1-s^2).
+\]
+At \(s=1/4\), the actual quotient has rank one and the code model rank zero. This affects the interpretation of the Paper 1 rank scan, but not its unconditional nonexistence theorem. The 119-specialization comparison has its own reproducible PARI workflow; aggregate counts are not asserted until that workflow log is reviewed.
+
 M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner. The actual \(E_A'\) quartic quotient at \(c=161/289\) has rank one; its Jacobian and 2-isogenous target are the common \(-1\)-twists of the M-199 pair. M-201 identifies a separate \(-15\)-twist used by the Paper 1 companion rank-scan script, which is not the quotient Jacobian. These are elliptic arithmetic results at the same parameter value; they are not any of the 2,040 master-tuple fiber nonexistence certificates, and should not be counted as additional eliminated \((m,n)\)-fibers.
 
 The literature tree now relevant to this project is:
