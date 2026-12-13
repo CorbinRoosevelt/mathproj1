@@ -177,7 +177,7 @@ a,b,m,k.
 
 For an independent finite check at the first lift level, the companion
 script exhausts all unit ratios modulo 289 and verifies that precisely
-the 32 residues reducing to 2 or 15 modulo 17 survive.
+the 34 residues reducing to 2 or 15 modulo 17 survive.
 
 ## Discriminant identity in the coupled variables
 
