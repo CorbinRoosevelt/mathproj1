@@ -1,13 +1,13 @@
-## M-200 — quadratic twist activates 2-primary Sha on the s=4 Peschmann quotient
+## M-200 — the negative twist of Peschmann's actual quartic quotient has nontrivial 2-primary Sha
 
-**Result.** The untwisted Peschmann s=1/4 specialization (same c=161/289 as the fixed s=4 fibre) E_A': y²=x³+(289/240)x²−x−289/240 and its explicit 2-isogenous target E₂: y²=x³+(431/120)x²+(279841/57600)x both have rank zero and Sha[2]=0 by exact PARI outputs [0,0,0,[]]. Twisting both by the common squareclass 15 gives the M-199 pair E,J. The twist pair has
-[
-Sha(E)[2^infty]simeq(mathbb Z/2mathbb Z)^2,qquad
-2Sha(J)[4]=Sha(J)[2]simeq(mathbb Z/2mathbb Z)^2.
-]
-Thus a concrete quadratic twist turns on nontrivial 2-primary Sha and creates opposite 2-divisibility profiles across a 2-isogeny. This is a specialization-specific theorem, not a general twist theorem.
+**Result.** The actual Jacobian \(F_1:y^2=x(x+196/289)(x+2116/289)\) of Peschmann's \(c=161/289\) quartic quotient, and its 2-isogenous target \(F_2:y^2=x^3-(3448/289)x^2+(4477456/83521)x\), both have exact rank one and \(\Sha[2]=0\). Their common \(-1\)-twist is the M-199 pair \(E,J\), both rank zero. On that twist,
+\[
+\Sha(E)[2^\infty]\simeq(\mathbb Z/2\mathbb Z)^2,\qquad
+2\Sha(J)[4]=\Sha(J)[2]\simeq(\mathbb Z/2\mathbb Z)^2.
+\]
+Thus twisting by \(-1\) changes rank one to rank zero and activates nontrivial 2-primary Sha with different divisibility profiles across the 2-isogeny.
 
-Proof and exact models: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md). PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp). Successful audit run 49180268361.
+The Paper 1 companion-code model is a different \(-15\)-twist of \(F_1\), not the quartic quotient; see [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Proof and exact transformations: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md). PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp). Successful audit run 49181330183.
 
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
