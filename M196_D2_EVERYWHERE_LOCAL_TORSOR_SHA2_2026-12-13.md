@@ -71,9 +71,9 @@ M-195 proves that the reduced quartic
 s^2=72a^4+289a^2b^2+200b^4
 \]
 
-has no integer solutions when gcd(a,b)=1 and 3 does not divide b.
-The parent Peschmann reduction proves that every rational point on C
-would yield such a pair (a,b). It also separately excludes V=0.
+has no integer solutions for any nonzero integer pair (a,b), by M-195.
+The parent Peschmann reduction supplies such a nonzero pair from every
+rational point on C. It also separately excludes V=0.
 Therefore C(Q) is empty.
 
 ## Jacobian and Sha class
