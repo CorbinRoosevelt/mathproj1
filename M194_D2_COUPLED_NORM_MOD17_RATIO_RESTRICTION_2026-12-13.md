@@ -118,3 +118,24 @@ original quartic: its two inputs are exactly M-193 and M-194. It is recorded
 here as a cross-result to make the joint restriction easy to cite. It does
 not prove that any of the eight classes is impossible, and it does not
 change the rank bound or settle the covering.
+
+
+## Exact treatment of the two exceptional 17-adic branches
+
+The ratio conclusion above excludes 17|ab because b^{-1} (or the ratio
+a/b) is unavailable. The coupled equations still give exact information
+in each exceptional case.
+
+- If 17|a, then 17 does not divide b. Put
+  x=m^2/b^2 and y=2k^2/b^2 in F_17. The second equation gives y=x,
+  while the first gives xy=2*5^2=16. Hence
+  (x,y) is either (4,4) or (13,13).
+- If 17|b, then 17 does not divide a. Put
+  x=m^2/a^2 and y=2k^2/a^2. Again y=x, and now
+  xy=2*(-3)^2=1. Hence (x,y) is either (1,1) or (16,16).
+
+These statements use gcd(a,b)=1, so the two exceptional cases cannot
+occur simultaneously. They complete the normalized mod-17 audit of all
+projective cases, but they do not eliminate either exceptional branch.
+The companion script now asserts these two survivor lists as well as the
+nonexceptional ratio theorem.
