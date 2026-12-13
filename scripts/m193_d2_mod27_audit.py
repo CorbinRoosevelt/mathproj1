@@ -45,3 +45,6 @@ SURVIVORS243 = [r for r in UNITS243 if VALUES243[r] in SQUARES243]
 print("M-193 mod-243 survivor count:", len(SURVIVORS243))
 print("M-193 mod-243 survivors:", SURVIVORS243)
 assert all(r % 81 in EXPECTED81 for r in SURVIVORS243)
+EXPECTED243 = [4, 13, 23, 31, 50, 58, 77, 85, 94, 104, 112, 131, 139, 149, 158, 166, 185, 193, 212, 220, 230, 239]
+assert SURVIVORS243 == EXPECTED243, SURVIVORS243
+print("M-193 mod-243 lift audit: PASS")
