@@ -64,3 +64,22 @@ No Magma execution has been performed in this environment. The input is now alig
 
 - Magma Handbook, “Mordell–Weil Groups and Descent Methods,” Four-Descent and Quadric Intersections: https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html
 - Magma Handbook index: https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/index-elliptic-curves-over-q-and-number-fields.html
+
+
+## Independent arithmetic audit of local solubility
+
+For the quartic polynomial f(T)=17T^4-260674T^2+998787825, direct exact-integer computation gives
+\[
+\operatorname{disc}(f)=302378481707126031935078400
+=2^{20}3^2 5^2 7^2 17^2 19^8 73^2.
+\]
+Thus the only primes of bad reduction of this displayed quartic model are among 2,3,5,7,17,19,73. At every other prime, the smooth genus-one reduction has an F_p-point by the Hasse bound, hence the curve has a Q_p-point by smooth-point lifting.
+
+At the bad primes the following checks are explicit:
+
+- At 2 and over R, the point at infinity on the quartic model has leading coefficient 17; equivalently the affine chart with V=0 gives N^2=17. Since 17 is positive and 17≡1 (mod 8), it is a square in R and Q_2.
+- At p=3,7,5,73, respectively, set U=1 and V=1,3,2,36. Substitution into the homogeneous quartic gives N^2≡1 modulo p in each case; N=1 is a nonsingular point because 2N is nonzero modulo p, so Hensel lifting applies.
+- At p=17, set U=V=1. The right-hand side is 4 modulo 17, a nonzero square, and the derivative with respect to N is nonzero at N=±2.
+- At p=19, set U=1,V=0. The right-hand side is 17 modulo 19, and 17≡6^2 (mod 19), again a nonsingular point.
+
+This closes the local-solubility audit for this particular quartic, assuming the stated smooth-reduction/Hasse argument at primes not dividing its discriminant. It does not decide global solubility or the four-descent output.
