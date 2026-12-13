@@ -4,16 +4,21 @@
 
 ## Theorem
 
-There are no integers a,b,s with
+There are no integers a,b,s with (a,b) not equal to (0,0) satisfying
+\[
+s^2=72a^4+289a^2b^2+200b^4.
+\]
+The only solution with (a,b)=(0,0) is s=0.
 
-- gcd(a,b)=1,
-- s^2 = 72a^4 + 289a^2b^2 + 200b^4.
-
-In particular, the reduced quartic obtained from the d=2 covering in the
-Peschmann s=4 reduction has no integer solution, because its reduction
-supplies gcd(a,b)=1 and 3 does not divide ab.
+This strengthens the covering application: no extra condition on 3 or 5
+is needed for the quartic obstruction.
 
 ## Proof
+
+By homogeneity, let d=gcd(|a|,|b|)>0 and write a=da_0, b=db_0.
+Then d^4 divides s^2, so d^2 divides s (compare prime valuations).
+Writing s=d^2s_0 and dividing by d^4 reduces to the case
+\(\gcd(a_0,b_0)=1\). We may therefore assume gcd(a,b)=1.
 
 Factor the quartic:
 
