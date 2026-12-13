@@ -83,14 +83,15 @@ For any prime \(\ell\ne11\), the \(\ell\)-primary rational torsion injects under
 
 Modulo 37,
 \[
-A\equiv32,\qquad P\equiv(32,7).
+A\equiv32,\qquad P\equiv(32,30).
 \]
 The group-law multiples are
 \[
-2P=(14,27),\quad 3P=(5,0),\quad
-4P=(14,10),\quad 5P=(32,30),\quad 6P=O.
+2P=(9,17),\quad 3P=(8,27),\quad
+4P=(8,10),\quad 5P=(9,20),\quad
+6P=(32,7),\quad 7P=O.
 \]
-So the reduction of \(P\) has exact order 6. Since the rational torsion has order dividing 16 and 37 does not divide 16, reduction at 37 is injective on rational torsion. A rational torsion point cannot therefore reduce to a point of order 6. Hence \(P\) is non-torsion.
+Thus the reduction of \(P\) has exact order 7. Since the rational torsion has order dividing 16 and 37 does not divide 16, reduction at 37 is injective on rational torsion. A rational torsion point cannot therefore reduce to a point of order 7. Hence \(P\) is non-torsion.
 
 ## 4. Disposition
 
