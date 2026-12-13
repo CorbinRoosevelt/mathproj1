@@ -1,0 +1,100 @@
+# M-195 — coprime factor split closes the reduced d=2 quartic
+
+**Date:** 2026-12-13
+
+## Theorem
+
+There are no integers a,b,s with
+
+- gcd(a,b)=1,
+- 3 does not divide b, and
+- s^2 = 72a^4 + 289a^2b^2 + 200b^4.
+
+In particular, the reduced quartic obtained from the d=2 covering in the
+Peschmann s=4 reduction has no integer solution, because its reduction
+supplies gcd(a,b)=1 and 3 does not divide ab.
+
+## Proof
+
+Factor the quartic:
+
+\[
+s^2=(9a^2+8b^2)(8a^2+25b^2)=PQ,
+\]
+
+where P=9a^2+8b^2 and Q=8a^2+25b^2. The two linear combinations
+
+\[
+9Q-8P=161b^2,\qquad 25P-8Q=161a^2
+\]
+
+show that gcd(P,Q) divides 161. Indeed, a common divisor divides
+161a^2 and 161b^2, and gcd(a^2,b^2)=1.
+
+We next show that neither 7 nor 23 divides either P or Q.
+
+- Modulo 7, the nonzero squares are 1,2,4. If 7 divided P, then
+  a would be nonzero modulo 7 and (b/a)^2 = -2 = 5, impossible.
+  If 7 divided Q, then b would be nonzero and (a/b)^2 = -4 = 3,
+  also impossible.
+- Modulo 23, the nonzero squares are
+  1,2,3,4,6,8,9,12,13,16,18. If 23 divided P, then
+  (b/a)^2 = -9/8 = 19, impossible. If 23 divided Q, then
+  (a/b)^2 = -2/8 = 17, also impossible.
+
+The divisions by a or b in these residue arguments are legitimate:
+if the relevant denominator were zero modulo p, the corresponding
+factor could not vanish unless both a and b were zero modulo p,
+contrary to gcd(a,b)=1.
+
+Thus neither prime divisor of 161 divides P or Q. Since
+gcd(P,Q) divides 161, we conclude
+
+\[
+\gcd(P,Q)=1.
+\]
+
+Now PQ=s^2 is a square and P,Q are coprime positive integers, so each
+factor is itself a square. In particular P must be a square.
+But 3 does not divide b, and
+
+\[
+P=9a^2+8b^2\equiv 2b^2\equiv2\pmod3.
+\]
+
+The only square residues modulo 3 are 0 and 1. This contradiction
+proves the theorem. \(\square\)
+
+## Consequence for the d=2 covering
+
+The parent reduction proves that any rational point on
+
+\[
+N^2=2(U^2-960V^2)(U^2+98V^2)
+\]
+
+would yield positive odd coprime integers a,b and an integer s with
+3 not dividing ab and
+
+\[
+s^2=72a^4+289a^2b^2+200b^4.
+\]
+
+M-195 rules out that necessary quartic. Therefore the displayed d=2
+covering has no rational point.
+
+This closes this particular covering obstruction. It does not by itself
+prove the perfect-cuboid conjecture, classify all rational points on the
+genus-five curve, or determine the full Mordell-Weil rank: those conclusions
+require checking the remaining descent classes and the dependency chain
+outside this d=2 covering.
+
+## Reproducibility
+
+- `scripts/m195_d2_factor_coprimality_audit.py` checks the polynomial
+  factorization and exhaustively verifies the nonvanishing of P and Q
+  on every nonzero projective pair modulo 7 and 23.
+- `.github/workflows/m195-d2-factor-coprimality-audit.yml` runs the audit.
+
+The proof is elementary and independent of the audit; CI is a regression
+check for the finite-field calculations and polynomial identity.
