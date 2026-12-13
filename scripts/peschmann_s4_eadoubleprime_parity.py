@@ -43,8 +43,8 @@ assert all(valuation(I1[0], p) == 0 for p in bad_odd)
 assert [valuation(I1[2], p) for p in bad_odd] == [2, 2, 4, 4]
 assert [valuation(I1[i], 2) for i in range(3)] == [4, 6, 14]
 
-# For E_A': y^2 = x(x-480)(x-529), the tangent-cone coefficients
-# at the singular points are -529, -529, 4, -480, respectively.
+# For E_A': y^2 = x(x+480)(x-49), the tangent-cone coefficients
+# at the singular points are -49, -49, 4, 3, respectively.
 tangent_coefficients = {3: -49, 5: -49, 7: 4, 23: 3}
 split = {p: is_square_mod(c, p) for p, c in tangent_coefficients.items()}
 assert split == {3: False, 5: True, 7: True, 23: True}
