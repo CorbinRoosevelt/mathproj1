@@ -39,14 +39,14 @@ Proof: [M-196](../M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md).
 
 ## M-195 — coprime factor split closes the reduced d=2 quartic
 
-**Result.** The reduced quartic factors as
-\(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
-161, and neither 7 nor 23 can divide either factor by the exact
-quadratic-nonresidue checks modulo those primes. They are therefore
-coprime and each must be a square. If 3 does not divide b, then
-9a^2+8b^2 is 2 modulo 3; if 3 divides b, coprimality makes a a unit
-and 8a^2+25b^2 is 2 modulo 3. Thus the quartic is impossible for every
-coprime pair, without a separate mod-3 hypothesis.
+**Result.** The quartic has no nontrivial integer solutions, even
+without a coprimality assumption: homogeneity reduces to a primitive
+pair. Its factorization is
+\(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The factors are coprime because
+their gcd divides 161 and neither 7 nor 23 can divide either factor.
+Each must be a square. If 3 does not divide b, the first factor is 2
+modulo 3; if 3 divides b, coprimality makes the second factor 2 modulo
+3. Thus no nonzero pair is possible.
 
 **Consequence.** The reduced quartic has no integer solutions. The parent
 gcd reduction therefore proves that the d=2 covering
