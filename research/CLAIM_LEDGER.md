@@ -43,8 +43,10 @@ Proof: [M-196](../M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md).
 \(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
 161, and neither 7 nor 23 can divide either factor by the exact
 quadratic-nonresidue checks modulo those primes. They are therefore
-coprime and each must be a square. But 9a^2+8b^2 is 2 modulo 3 when
-3 does not divide b, contradiction.
+coprime and each must be a square. If 3 does not divide b, then
+9a^2+8b^2 is 2 modulo 3; if 3 divides b, coprimality makes a a unit
+and 8a^2+25b^2 is 2 modulo 3. Thus the quartic is impossible for every
+coprime pair, without a separate mod-3 hypothesis.
 
 **Consequence.** The reduced quartic has no integer solutions. The parent
 gcd reduction therefore proves that the d=2 covering
