@@ -68,7 +68,7 @@ print("M-194 residue audit: PASS")
 Q = P * P
 squares_q = {x*x % Q for x in range(Q)}
 twice_squares_q = {2*x*x % Q for x in range(Q)}
-assert len(squares_q) == 145
+assert len(squares_q) == 137
 assert twice_squares_q == squares_q
 
 lifted = {}
