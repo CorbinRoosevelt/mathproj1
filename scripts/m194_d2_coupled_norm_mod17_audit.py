@@ -37,9 +37,9 @@ for r, pairs in sorted(survivors.items()):
     print(f"r={r}: (x,y)={pairs}")
 
 
-// Exceptional projective branches, treated without dividing by a or b.
-// If 17|a, normalize by b: x=m^2/b^2, y=2k^2/b^2.
-// Then y=x and xy=2*5^2=16, so x=y is 4 or 13.
+# Exceptional projective branches, treated without dividing by a or b.
+# If 17|a, normalize by b: x=m^2/b^2, y=2k^2/b^2.
+# Then y=x and xy=2*5^2=16, so x=y is 4 or 13.
 exceptional_a17 = []
 for x in squares:
     y = x
@@ -47,8 +47,8 @@ for x in squares:
         exceptional_a17.append((x, y))
 assert exceptional_a17 == [(4, 4), (13, 13)], exceptional_a17
 
-// If 17|b, normalize by a: x=m^2/a^2, y=2k^2/a^2.
-// Then y=x and xy=2*(-3)^2=1, so x=y is 1 or 16.
+# If 17|b, normalize by a: x=m^2/a^2, y=2k^2/a^2.
+# Then y=x and xy=2*(-3)^2=1, so x=y is 1 or 16.
 exceptional_b17 = []
 for x in squares:
     y = x
