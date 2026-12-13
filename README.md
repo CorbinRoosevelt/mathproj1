@@ -12,7 +12,7 @@ The repository's M-191 fixed-\(s=4\) genus-five classification is complementary:
 
 ## M-200 — quadratic twist activates nontrivial 2-primary Sha on Peschmann's s=4 quotient
 
-The untwisted Peschmann s=1/4 elliptic quotient E_A' (with the same c=161/289 as the fixed s=4 fibre) and its explicit rational 2-isogenous target E_2 both have rank zero and Sha[2]=0. Their common quadratic twist by squareclass 15 is the M-199 pair E:y²=x(x−49)(x−529), J:Y²=X³+3448X²+4477456X. On the twist, Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. Thus the twist activates nontrivial 2-primary Sha and yields different divisibility profiles across the isogeny.
+The actual Peschmann quartic quotient Jacobian F_1 and its 2-isogenous target F_2 both have rank one and Sha[2]=0. Their common quadratic twist by -1 is the M-199 pair E,J, both rank zero; on that twist Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. The companion code uses a different -15 twist of the quotient, not the quotient itself; M-201 records the exact model discrepancy.
 
 - [M-200 proof and exact twist identification](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
 - [Successful PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361)
