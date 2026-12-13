@@ -1,0 +1,69 @@
+# M-197 — an order-four Sha class above the M-196 torsor
+
+**Date:** 2026-12-13
+
+## Theorem (conditional only on the exact PARI descent output recorded below)
+
+Let J be the Jacobian from M-196,
+
+\[
+J:\quad Y^2=X^3+3448X^2+4477456X.
+\]
+
+Then \(\Sha(J/\mathbb Q)\) contains an element of order 4.
+
+## Proof
+
+M-196 constructs a genus-one torsor C under J which is everywhere
+locally soluble and has no rational point. Its rational divisor of
+degree 2 at infinity shows that its class
+
+\[
+0\ne\alpha=[C]\in\Sha(J/\mathbb Q)[2]
+\]
+
+has exact order 2.
+
+The committed PARI/GP audit evaluates
+
+`ellrank(J)` and `ellrank(J,10)`
+
+and both return
+
+`[0, 2, 0, []]`.
+
+The first two entries are rank bounds and are not used here. The third
+entry s is the exact 2-descent/Cassels-pairing invariant described in
+the PARI/GP manual: it is the F_2-rank of
+
+\[
+G[2]/2G[4],\qquad G=\Sha(J/\mathbb Q).
+\]
+
+Thus s=0 implies \(G[2]=2G[4]\). In particular the nonzero class
+alpha lies in 2G[4], so there is beta in G[4] with
+
+\[
+2\beta=\alpha\ne0.
+\]
+
+Therefore beta is not killed by 2, but is killed by 4; it has exact
+order 4. This proves the assertion.
+
+## Reproducibility and scope
+
+- The PARI output is reproduced by
+  `scripts/peschmann_s4_eadoubleprime_pari.gp`.
+- Successful run:
+  [49162692995](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162692995).
+- The official PARI/GP documentation describes the third output component
+  of `ellrank` as the rank of G[2]/2G[4]:
+  https://pari.math.u-bordeaux.fr/pub/pari/manuals/2.17.1/users.pdf#page=561.
+- The rank of J is independently 0 because it is 2-isogenous to the
+  rank-zero curve E_A'' classified in M-191. The `[0,2,0,[]]` output
+  itself does not prove that rank.
+
+This establishes existence of an order-four Sha element, not the full
+structure or order of Sha(J). The preimage beta is proved to exist by
+the exact descent invariant but is not explicitly represented by a
+quartic or 4-covering in this note.
