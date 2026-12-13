@@ -87,3 +87,34 @@ Run:
 `python3 scripts/m194_d2_coupled_norm_mod17_audit.py`
 
 The script uses only the Python standard library and checks all (16cdot9cdot9) normalized ((r,x,y)) cases exactly in (mathbf F_{17}).
+
+
+## Joint mod-459 consequence with M-193
+
+The M-193 condition gives
+`a/b = 4, 13, 14, or 23 (mod 27)`.
+Under the additional hypothesis `17 does not divide ab`, M-194 gives
+`a/b = 2 or 15 (mod 17)`.
+Since 27 and 17 are coprime, the Chinese remainder theorem combines these
+independent necessary conditions into the following eight classes:
+
+| a/b modulo 459 | modulo 27 | modulo 17 |
+|---:|---:|---:|
+| 104 | 23 | 2 |
+| 121 | 13 | 2 |
+| 185 | 23 | 15 |
+| 202 | 13 | 15 |
+| 257 | 14 | 2 |
+| 274 | 4 | 2 |
+| 338 | 14 | 15 |
+| 355 | 4 | 15 |
+
+Thus, when 17 does not divide ab, every hypothetical point lies in one of
+these eight ratio classes modulo 459. If 17 divides a or b, the M-194 ratio
+statement is unavailable and this CRT conclusion is not asserted.
+
+This is a **combined local sieve**, not a new independent theorem about the
+original quartic: its two inputs are exactly M-193 and M-194. It is recorded
+here as a cross-result to make the joint restriction easy to cite. It does
+not prove that any of the eight classes is impossible, and it does not
+change the rank bound or settle the covering.
