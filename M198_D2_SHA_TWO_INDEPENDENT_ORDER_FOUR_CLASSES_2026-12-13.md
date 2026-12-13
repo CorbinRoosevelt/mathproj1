@@ -22,7 +22,7 @@ This is stronger than the existence of one order-four element in M-197. It does 
 \[
 \dim_{\mathbb F_2}\operatorname{Sel}^{(2)}(J/\mathbb Q)=3.
 \]
-The exact three quartic representatives are recorded in M-197 and printed by the audit script.
+The exact three quartic representatives are recorded in M-197 and printed by the audit script. See the [official PARI/GP `ell2cover` documentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ell2cover).
 
 2. **The rational 2-torsion has dimension one.** The cubic defining J factors as
 \[
@@ -51,7 +51,7 @@ now gives
 \dim_{\mathbb F_2}G[2]=3-1=2.
 \]
 
-5. **Every element of G[2] is twice an element of G[4].** The J-specific PARI calls `ellrank(J)` and `ellrank(J,10)` both return `[0,2,0,[]]`. As documented by PARI, the third entry is the \(\mathbb F_2\)-dimension of \(G[2]/2G[4]\). Its vanishing gives
+5. **Every element of G[2] is twice an element of G[4].** The J-specific PARI calls `ellrank(J)` and `ellrank(J,10)` both return `[0,2,0,[]]`. As documented in the [official PARI/GP `ellrank` documentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank), the third entry is the \(\mathbb F_2\)-dimension of \(G[2]/2G[4]\). Its vanishing gives
 \[
 G[2]=2G[4].
 \]
