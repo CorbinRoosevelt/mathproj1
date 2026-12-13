@@ -54,7 +54,15 @@ The repository contains separate paper1, paper2, and paper3 trees. The paper3 da
 - 827 proven via E_3;
 - 245 proven via E_uV.
 
-This matches the abstract and the body of Paper 3. The shorter `paper3/data/proven_fibers.csv` has 117 rows and corresponds to the earlier M_MAX=50 release described in the repository README; it is not the full M_MAX=100 list.
+This matches the abstract and the body of Paper 3. 
+The 1,072 records split exactly as follows in the fetched JSONL:
+- 359 via E_3 with PARI ellrank;
+- 468 via E_3 with modular-symbol nonvanishing;
+- 209 via E_uV with PARI ellrank and the refined torsion-lift count;
+- 36 via E_uV with modular-symbol nonvanishing and the refined torsion-lift count.
+
+Thus the public machine-readable scan is internally consistent with the paper's total and its stated 468+36 modular-symbol resolutions.
+The shorter `paper3/data/proven_fibers.csv` has 117 rows and corresponds to the earlier M_MAX=50 release described in the repository README; it is not the full M_MAX=100 list.
 
 The main full-scan worker is `paper3/analysis/jh_torsion_full_worker.py`. Its E_3 rank-zero route uses the exact torsion-order criterion. For the refined E_uV route, it calls PARI's `hyperellratpoints` with a height bound and only accepts a lift count when the number of returned affine points plus points at infinity matches the independently computed torsion order. Older exploratory scripts such as `jh_torsion_intersect.sage` use small-height brute force and should not be confused with the later full-worker proof pipeline.
 
