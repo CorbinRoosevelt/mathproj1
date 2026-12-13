@@ -38,13 +38,14 @@ of degree 2, so the torsor defines a nonzero order-two class in
 
 ## M-195 — coprime factor split closes the reduced d=2 quartic
 
-The reduced quartic factors as
-\(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
-161; quadratic-nonresidue checks modulo 7 and 23 show they are coprime.
+The reduced quartic has no nontrivial integer solutions at all (not
+merely no primitive solutions): homogeneity reduces any nonzero pair to
+a coprime pair. It factors as
+\(s^2=(9a^2+8b^2)(8a^2+25b^2)\); the two factors are coprime because
+their gcd divides 161 and neither 7 nor 23 can divide either factor.
 Each would therefore have to be a square. Modulo 3, if 3 does not divide
 b then the first factor is 2; if 3 divides b, coprimality makes the
-second factor 2. Either way there is a contradiction, with no extra
-3-adic hypothesis.
+second factor 2. Either way there is a contradiction.
 
 **Consequence:** the reduced quartic has no integer solutions, and the
 parent reduction therefore proves that the d=2 covering has no rational
