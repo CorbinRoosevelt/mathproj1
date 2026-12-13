@@ -1,3 +1,16 @@
+## M-195 — d=2 covering closure
+
+The parent Peschmann s=4 reduction maps every rational point on the d=2
+covering to coprime integers a,b and the quartic
+\(s^2=72a^4+289a^2b^2+200b^4\), with 3 not dividing b.
+M-195 factors this quartic into coprime positive integers
+\(9a^2+8b^2\) and \(8a^2+25b^2\): their gcd divides 161, while
+quadratic-nonresidue checks modulo 7 and 23 exclude both prime divisors.
+Each factor would be a square, contradicting the first factor modulo 3.
+Thus the d=2 covering has no rational points. This does not by itself
+settle the remaining descent classes, the full rank problem, or the
+perfect-cuboid conjecture. Exact proof: M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md.
+
 ## M-187: exceptional common-prime Jacobi condition
 
 M-183/M-185/M-186 compute every odd local Hilbert contribution for (γ,θ). The only apparent correction is at p|Q,R with vₚ(Q)<vₚ(N), but E1 forces vₚ(Q)=vₚ(R) even there. Thus the correction is termwise 1 and the full Hilbert product cancels to the known mod-8 identity on all strata. This pairing is exhausted and yields no new obstruction. Exact proof: E1_EXCEPTIONAL_COMMON_PRIME_JACOBI_PRODUCT_CONDITION_2026-12-11.md.
