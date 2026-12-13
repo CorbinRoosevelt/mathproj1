@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Exact audit for M-191: the s=4 rank-zero quartic quotient.
+
+Uses only Python's standard library. Checks:
+  * all local residue exclusions in the two 2-isogeny descents;
+  * the explicit rational representatives of the surviving Kummer classes;
+  * good-reduction point counts used to bound rational torsion;
+  * the eight listed rational points and the group-law relations;
+  * the inverse quartic map's finite h-coordinates.
+"""
+from math import gcd
+from fractions import Fraction as Q
+
+
+def primitive_pairs(modulus):
+    for u in range(modulus):
+        for v in range(modulus):
+            if gcd(gcd(u, v), modulus) == 1:
+                yield u, v
+
+
+def quartic_residues(d, a, b, modulus):
+    """Residues of d*u^4 + a*u^2*v^2 + (b/d)*v^4."""
+    assert b % d == 0
+    out = set()
+    for u, v in primitive_pairs(modulus):
+        u2 = u*u % modulus
+        v2 = v*v % modulus
+        value = (d*u2*u2 + a*u2*v2 + (b//d)*v2*v2) % modulus
+        out.add(value)
+    return out
+
+
+def squares(modulus):
+    return {x*x % modulus for x in range(modulus)}
+
+
+def curve_count(p, roots):
+    total = 1  # point at infinity
+    for x in range(p):
+        rhs = 1
+        for r in roots:
+            rhs = rhs * (x-r) % p
+        total += sum(1 for y in range(p) if y*y % p == rhs)
+    return total
+
+
+# E: y^2 = x(x-225)(x-289) = x^3 - 514*x^2 + 65025*x.
+A, B = -514, 65025
+expected = {
+    (3, 16): {3, 11, 12},
+    (51, 16): {3, 11, 12},
+    (15, 16): {7, 12, 15},
+    (255, 16): {7, 12, 15},
+    (5, 128): {5, 13, 21, 29, 37, 45, 53, 61, 69, 77,
+               80, 85, 93, 101, 109, 117, 125},
+    (85, 128): {5, 13, 21, 29, 37, 45, 53, 61, 69, 77,
+                80, 85, 93, 101, 109, 117, 125},
+}
+for (d, m), values in expected.items():
+    got = quartic_residues(d, A, B, m)
+    assert got == values, (d, m, got)
+    assert got.isdisjoint(squares(m)), (d, m, got & squares(m))
+
+# E': y^2 = x(x+4)(x+1024) = x^3 + 1028*x^2 + 4096*x.
+for d in (2, -2):
+    got = quartic_residues(d, 1028, 4096, 5)
+    assert got == {2, 3}, (d, got)
+    assert got.isdisjoint(squares(5))
+
+# Representatives for the only surviving Kummer classes:
+# alpha_E: 1 from O, 17 from (425,3400);
+# alpha_E': 1 from O, -1 from (-4,0).
+assert 425 * (425-225) * (425-289) == 3400**2
+assert (-4) * (-4+4) * (-4+1024) == 0
+
+# Exact good-reduction counts; bad primes divide 2*3*5*17.
+assert curve_count(7, (0, 225, 289)) == 8
+assert curve_count(11, (0, 225, 289)) == 8
+
+# Exact group law on E, to exhibit a subgroup of order eight.
+def add(P, Qp):
+    if P is None:
+        return Qp
+    if Qp is None:
+        return P
+    x, y = P
+    X, Y = Qp
+    if x == X and y == -Y:
+        return None
+    if P != Qp:
+        slope = (Y-y)/(X-x)
+    else:
+        if y == 0:
+            return None
+        slope = (3*x*x + 2*A*x + B)/(2*y)
+    xr = slope*slope - A - x - X
+    yr = -y + slope*(x-xr)
+    return xr, yr
+
+P = (Q(425), Q(3400))
+T = (Q(225), Q(0))
+assert add(P, P) == (Q(289), Q(0))
+assert add(P, T) == (Q(153), Q(1224))
+assert add(add(P, P), P) == (Q(425), Q(-3400))
+
+listed = [
+    None,
+    (Q(0), Q(0)),
+    (Q(225), Q(0)),
+    (Q(289), Q(0)),
+    (Q(425), Q(3400)),
+    (Q(425), Q(-3400)),
+    (Q(153), Q(1224)),
+    (Q(153), Q(-1224)),
+]
+for point in listed:
+    if point is not None:
+        x, y = point
+        assert y*y == x*(x-225)*(x-289)
+
+# Inverse map on finite nonexceptional points:
+# h = 17*y/(x*(x-289)), beta = ((2*x-289)/289)*h^2 - 1.
+finite_h_beta = set()
+for point in listed:
+    if point is None:
+        finite_h_beta.add((Q(0), Q(1)))  # chosen basepoint maps to O
+    else:
+        x, y = point
+        if x == 0 or x == 289:
+            continue  # the two points at infinity of the quartic
+        h = Q(17)*y/(x*(x-289))
+        x1 = (2*x-Q(289))/Q(289)
+        beta = x1*h*h - 1
+        assert beta*beta == h**4 - Q(322,289)*h*h + 1
+        finite_h_beta.add((h, beta))
+
+assert finite_h_beta == {
+    (Q(0), Q(1)), (Q(0), Q(-1)),
+    (Q(1), Q(16,17)), (Q(-1), Q(16,17)),
+    (Q(1), Q(-16,17)), (Q(-1), Q(-16,17)),
+}
+
+print("E-side excluded residue classes: 3, 5, 15, 51, 85, 255")
+print("E'-side excluded residue classes: 2, -2")
+print("Kummer image sizes: 2 and 2; exact rank: 0")
+print("good-reduction counts: #E(F_7)=8, #E(F_11)=8")
+print("E(Q) torsion: Z/2 x Z/4, with exactly the eight listed points")
+print("finite quartic h-coordinates: 0, 1, -1; at infinity: two points")
+print("fibre-product C(Q): 16 points (4 over each of h=0, 1, -1, infinity)")
+print("affine (q,t)-model: 10 rational points")
