@@ -114,3 +114,30 @@ perfect-cuboid problem.
   explicit local evaluations and residues.
 - `.github/workflows/m196-d2-local-solubility-audit.yml` runs the audit.
 - The global no-point input is [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md).
+## Relation to the rank-zero elliptic factor
+
+Let
+
+\[
+E_0:\quad y^2=x^3-1724x^2-376320x.
+\]
+
+The standard 2-isogeny formula sends E_0 to the Jacobian J above.
+Moreover E_0 is Q-isomorphic to the already studied curve
+\(E_A'':Y^2=X(X-49)(X-529)\): the change of variables is
+
+\[
+x=4(X-49),\qquad y=8Y.
+\]
+
+Indeed, after writing x=4x_0 and y=8y_0, the equation becomes
+\(y_0^2=x_0(x_0-480)(x_0+49)\); setting \(x_0=X-49\) gives
+\(Y^2=X(X-49)(X-529)\). Thus J is 2-isogenous to E_A'' and belongs
+to the same Q-isogeny class.
+
+Since M-191 proves rank E_A''(Q)=0, the isogenous Jacobian J also has
+rank zero. M-196 therefore exhibits a nontrivial order-two Sha class
+on a rank-zero elliptic curve in the same isogeny class as the remaining
+Peschmann elliptic factor. This is compatible with, and gives arithmetic
+context for, the auxiliary 2-descent data; it does not change the
+Mordell-Weil rank.
