@@ -26,7 +26,9 @@ covering to coprime integers a,b and the quartic
 M-195 factors this quartic into coprime positive integers
 \(9a^2+8b^2\) and \(8a^2+25b^2\): their gcd divides 161, while
 quadratic-nonresidue checks modulo 7 and 23 exclude both prime divisors.
-Each factor would be a square, contradicting the first factor modulo 3.
+Each factor would be a square. If 3 does not divide b, the first factor
+is 2 modulo 3; if 3 divides b, coprimality makes the second factor 2
+modulo 3. Thus the quartic is impossible without any mod-3 hypothesis.
 Thus the d=2 covering has no rational points. This does not by itself
 settle the remaining descent classes, the full rank problem, or the
 perfect-cuboid conjecture. Exact proof: M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md.
