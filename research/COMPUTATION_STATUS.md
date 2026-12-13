@@ -1,3 +1,13 @@
+## M-195 exact coprime-factor audit
+
+The new `scripts/m195_d2_factor_coprimality_audit.py` verifies the quartic
+factorization and exhaustively checks that neither quadratic factor
+vanishes on any nonzero projective pair modulo 7 or 23. It also checks
+the final mod-3 nonsquare. The workflow
+`.github/workflows/m195-d2-factor-coprimality-audit.yml` passed at run
+[49161499212](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49161499212).
+The finite audit is a regression check; the integer proof is in M-195.
+
 ## M-185 combined N- and Q-prime E1 local audit
 
 The updated e1_all_prime_root_square_sieve.py tests M-183's full p-adic square criterion at every odd p|N and, for every odd p|Q=a⁴+b⁴ with p∤N, tests both unit-root Legendre symbols (R/H|p) and (L/H|p). At common primes p|Q,N, the full M-183 test is used. The Q-side test follows from RL≡−W₁²N (mod p), p≡1 (mod 8), and p∤H.
