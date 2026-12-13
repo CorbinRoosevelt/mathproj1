@@ -29,7 +29,7 @@ up to the usual sign convention (the displayed expression is the cubic-polynomia
 
 A direct count gives
 \[
-\#E(\mathbb F_{11})=27.
+\#E(\mathbb F_{11})=8.
 \]
 Thus the 2-primary subgroup of \(E(\mathbb F_{11})\) is trivial.
 
