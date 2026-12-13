@@ -3,7 +3,7 @@
 A direct birational map from Peschmann's quartic E_A' gives its actual Jacobian F_actual:y²=x³+8x²+(16−4V²)x. The Paper 1 companion scan instead uses F_code:y²=x³+(2/V)x²−x−2/V. Their exact c₆ ratio is −1/(8V³), so the code model is the twist by d(s)=−s(1−s²), not the quotient itself. At s=1/4, the actual quotient has rank 1 while the code model has rank 0. This is a model-identification issue in the rank scan, not a refutation of Peschmann's main theorem.
 
 - [M-201 derivation and scope](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md)
-- [Exact single-specialization PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183)
+- [Exact single-specialization PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578)
 - [119-specialization comparison workflow](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181687102)
 
 ---
@@ -25,7 +25,7 @@ The repository's M-191 fixed-\(s=4\) genus-five classification is complementary:
 The actual Peschmann quartic quotient Jacobian F_1 and its 2-isogenous target F_2 both have rank one and Sha[2]=0. Their common quadratic twist by -1 is the M-199 pair E,J, both rank zero; on that twist Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. The companion code uses a different -15 twist of the quotient, not the quotient itself; see [M-201](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md) for the exact model discrepancy.
 
 - [M-200 proof and exact twist identification](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
-- [Successful PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183)
+- [Successful PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578)
 
 ---
 
