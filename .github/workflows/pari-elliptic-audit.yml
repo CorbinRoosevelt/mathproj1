@@ -19,7 +19,12 @@ jobs:
           sudo apt-get install -y pari-gp
       - name: Run exact descent and analytic-rank calculation
         run: |
+          set -o pipefail
           gp -q scripts/peschmann_s4_eadoubleprime_pari.gp | tee pari-elliptic-audit.log
+          if grep -F '***' pari-elliptic-audit.log; then
+            echo 'PARI/GP reported an error; failing the audit.'
+            exit 1
+          fi
       - name: Upload computation log
         uses: actions/upload-artifact@v4
         with:
