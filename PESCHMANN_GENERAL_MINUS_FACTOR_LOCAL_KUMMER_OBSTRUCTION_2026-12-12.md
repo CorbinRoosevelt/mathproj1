@@ -45,12 +45,15 @@ mid U). The three terms on the right of (1) have respective valuations
   ]
   Thus the right side has valuation exactly one, impossible for a square.
 
-* If (pmid U), then (p
-mid V). The valuations of the three terms are respectively
+* If (pmid U), write (k=v_p(U)\\geq1), so (p\\nmid V). The three valuations are
   [
-  \geq5,quad \geq2,quad 2r-1.
+  1+4k,quad 2k,quad 2r-1.
   ]
-  The middle valuation is even and the last is odd, so the minimum of these valuations is odd and cannot cancel. The right side therefore has odd valuation, again impossible for a square.
+  If (k\\geq r), the last term has the unique smallest valuation (2r-1), which is odd, impossible for a square. If (k<r), the middle term has the unique smallest valuation (2k). Dividing (1) by (p^{2k}) and reducing modulo (p) gives
+  [
+  (N/p^k)^2\\equiv-d^2(U/p^k)^2V^2\\pmod p.
+  ]
+  This is a nonsquare because (p\\equiv3\\pmod4). Thus this case is impossible too.
 
 This proves the lemma. The same proof, interchanging (d) and (e), applies when (pmid d) and (p
 mid e). (square)
