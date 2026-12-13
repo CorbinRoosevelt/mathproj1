@@ -35,10 +35,17 @@ for p, expected_squares in (
             assert Q(a, b) % p != 0, (p, a, b, "Q")
     print(f"mod {p}: P,Q nonzero on all nonzero projective pairs")
 
-# The final mod-3 obstruction: if 3 does not divide b, P is 2 mod 3.
+# The final mod-3 obstruction has two complementary cases. For every
+# primitive pair modulo 3, at least one of P,Q is 2 mod 3.
 for a in range(3):
-    for b in (1, 2):
-        assert P(a, b) % 3 == 2
+    for b in range(3):
+        if a == 0 and b == 0:
+            continue
+        assert gcd(a, b, 3) == 1
+        if b % 3:
+            assert P(a, b) % 3 == 2
+        else:
+            assert Q(a, b) % 3 == 2
 assert {x*x % 3 for x in range(3)} == {0, 1}
 
 print("M-195 factor-coprimality audit: PASS")
