@@ -1,0 +1,16 @@
+name: M-195 d=2 coprime factor audit
+
+on:
+  push:
+    paths:
+      - 'scripts/m195_d2_factor_coprimality_audit.py'
+      - '.github/workflows/m195-d2-factor-coprimality-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  factor-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify factor split and local nonvanishing
+        run: python3 scripts/m195_d2_factor_coprimality_audit.py
