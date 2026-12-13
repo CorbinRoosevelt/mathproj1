@@ -69,3 +69,8 @@ The exact PARI computation is in `scripts/peschmann_s4_eadoubleprime_pari.gp`. I
 - M-197 order-four consequence: [M-197](M197_D2_ORDER_FOUR_SHA_FROM_PARIS_DESCENT_2026-12-13.md)
 
 M-196 supplies one explicit nonzero element of G[2]. M-198 proves there is a second independent element and that both admit order-four lifts, but does not identify a concrete quartic for the second class or either lift. The M-196 class's coordinates in the three-element 2-Selmer basis, and explicit 4-covering models for the lifts, remain open. None of this resolves the perfect-cuboid conjecture globally.
+
+
+## M-199 cross-reference
+
+M-199 gives a shorter independent derivation of \(\dim_{\mathbb F_2}\Sha(J)[2]=2\) directly from the ellrank(J)=[0,2,0,[]] output, the exact rank-zero isogeny result, and \(\dim J(\mathbb Q)[2]=1\). It also proves the stronger identity \(2\Sha(J)[4]=\Sha(J)[2]\) and compares this filtration with the 2-isogenous curve \(E:y^2=x(x-49)(x-529)\), whose entire 2-primary Sha subgroup is \((\mathbb Z/2\mathbb Z)^2\). See [M-199](M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md).
