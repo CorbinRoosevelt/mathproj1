@@ -161,7 +161,7 @@ The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companio
 ## 5. Reproducibility
 
 The updated PARI/GP script computes the actual quartic Jacobian, the companion-code model, both 2-isogenous targets, their exact rank bounds, and the \(c_6\)-ratio. Successful GitHub Actions audit:
-https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183
+https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
 
 References:
 - Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, especially §4.1 and Remark 4.3: https://arxiv.org/abs/2604.09328
