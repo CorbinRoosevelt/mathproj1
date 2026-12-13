@@ -41,8 +41,10 @@ of degree 2, so the torsor defines a nonzero order-two class in
 The reduced quartic factors as
 \(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
 161; quadratic-nonresidue checks modulo 7 and 23 show they are coprime.
-Each would therefore have to be a square, but the first is 2 modulo 3
-because 3 does not divide b. Contradiction.
+Each would therefore have to be a square. Modulo 3, if 3 does not divide
+b then the first factor is 2; if 3 divides b, coprimality makes the
+second factor 2. Either way there is a contradiction, with no extra
+3-adic hypothesis.
 
 **Consequence:** the reduced quartic has no integer solutions, and the
 parent reduction therefore proves that the d=2 covering has no rational
