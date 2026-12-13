@@ -101,3 +101,20 @@ The updated PARI run
 successfully prints the basis and verifies its size is three. The
 workflow now explicitly fails if PARI emits an interpreter diagnostic;
 this guards against GP syntax errors being silently treated as success.
+After the rational change x=2t, y=4w, the M-196 quartic becomes
+
+\[
+w^2=2t^4-431t^2-11760.
+\]
+
+Each of the three PARI basis quartics has the same middle coefficient
+-431 and the same product of leading and constant coefficients:
+
+\[
+(-120)(196)=(-8)(2940)=(-12)(1960)=2(-11760)=-23520.
+\]
+
+This puts the four models in a directly comparable even-quartic normal
+form and confirms their common Jacobian invariants. It still does not
+determine the Selmer-coordinate vector: equality of these two coarse
+coefficient invariants is not equivalence of genus-one torsors.
