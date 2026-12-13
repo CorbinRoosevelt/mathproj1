@@ -53,7 +53,7 @@ points. This closes that covering only; it is not a perfect-cuboid proof
 or a complete Mordell-Weil rank determination.
 
 - [M-195 proof note](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
-- [Finite-field audit script](scripts/m195_d2_factor_coprimality_audit.py); [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49161499212)
+- [Finite-field audit script](scripts/m195_d2_factor_coprimality_audit.py); [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49177017264)
 
 ---
 
