@@ -19,6 +19,22 @@ Ep = ellinit([0,431,0,-23520,0]);
 print("E_A' global root number = ", ellrootno(Ep));
 print("E_A' ellrank effort 10 = ", ellrank(Ep,10));
 
+/* Peschmann Paper 1 specialization s=1/4 (equivalent to s=4):
+   c=161/289, V=480/289. Its E_A' model is
+   y^2=x^3-(289/120)x^2+(25921/57600)x after shifting the
+   rational root to zero. Quotienting by the 2-torsion root 49/240
+   gives the displayed 2-isogenous target E_A''-candidate. */
+EAp = ellinit([0,-289/120,0,25921/57600,0]);
+EAp2 = ellinit([0,431/120,0,279841/57600,0]);
+print("Peschmann s=4 E_A' = ", EAp);
+print("Peschmann s=4 E_A' ellrank = ", ellrank(EAp));
+print("Peschmann s=4 2-isogenous target = ", EAp2);
+print("Peschmann s=4 target ellrank = ", ellrank(EAp2));
+print("Peschmann s=4 E_A' j = ", EAp.j);
+print("Peschmann s=4 target j = ", EAp2.j);
+print("M-199 E and Peschmann E_A' have same j = ", E.j == EAp.j);
+print("M-199 J and Peschmann target have same j = ", J.j == EAp2.j);
+
 J = ellinit([0,3448,0,4477456,0]);
 print("M-196 Jacobian J = ", J);
 print("M-196 Jacobian global reduction data = ", ellglobalred(J));
