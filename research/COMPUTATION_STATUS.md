@@ -1,3 +1,14 @@
+## M-197 PARI descent on the M-196 Jacobian
+
+The PARI workflow was extended to compute ellrank on
+J: y^2=x^3+3448x^2+4477456x. At efforts 0 and 10 it returns
+[0,2,0,[]]. The third component is documented as the F_2-rank of
+Sha(J)[2]/2Sha(J)[4], and is zero. Combined with the explicit nonzero
+order-two M-196 class, this implies an order-four element in Sha(J).
+The [workflow run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162692995)
+completed successfully. The rank interval [0,2] from this J-model is
+not used for rank zero; that follows by isogeny from M-191.
+
 ## M-196 local-solubility regression
 
 The M-196 script verifies the quartic discriminant factorization, the
