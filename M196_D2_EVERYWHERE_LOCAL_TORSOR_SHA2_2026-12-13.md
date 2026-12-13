@@ -141,3 +141,5 @@ on a rank-zero elliptic curve in the same isogeny class as the remaining
 Peschmann elliptic factor. This is compatible with, and gives arithmetic
 context for, the auxiliary 2-descent data; it does not change the
 Mordell-Weil rank.
+
+No claim is made here that this class is identified with a particular element in PARI/GP's auxiliary `ellrank` output. The proof establishes the existence and exact order of the Sha class directly from the torsor and its local points.
