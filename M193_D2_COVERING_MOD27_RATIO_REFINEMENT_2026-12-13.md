@@ -87,3 +87,26 @@ ab:
 The CRT table and its precise exceptional-case qualification are recorded
 in the M-194 note. This is a combination of M-193 and M-194, not a separate
 M-number or a global obstruction.
+
+## Higher 3-power lifts (subsequently audited)
+
+The same quartic square condition can be checked modulo 81 and 243.
+Exhausting all unit ratios gives the following necessary classes:
+
+- Modulo 81:
+  `4, 13, 23, 31, 50, 58, 68, 77`.
+- Modulo 243:
+  `4, 13, 23, 31, 50, 58, 77, 85, 94, 104, 112, 131, 139, 149,
+  158, 166, 185, 193, 212, 220, 230, 239`.
+
+The modulus-81 audit removes four of the twelve lifts of the M-193
+classes modulo 27. The modulus-243 audit removes two more of the 24
+lifts of the modulus-81 classes. These are exact finite residue checks,
+not a proof of global insolubility.
+
+**Subsequent closure:** M-195 factors the quartic into two coprime
+quadratic factors and proves that the reduced quartic has no integer
+solutions at all. Thus these higher-power sieves are now subsidiary
+local refinements of an equation already ruled out by M-195.
+
+- [M-195 coprime-factor obstruction](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
