@@ -164,7 +164,7 @@ The updated PARI/GP script computes the actual quartic Jacobian, the companion-c
 https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
 
 References:
-- Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, especially §4.1 and Remark 4.3: https://arxiv.org/abs/2604.09328
+- Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, especially §4.1, §6.4, and Remark 4.3: https://arxiv.org/abs/2604.09328
 - Peschmann companion code, paper1/pari_check_rank0.gp: https://github.com/renpe/euler-brick-obstructions
 - PARI/GP ellrank: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
 - M-200: [actual quotient and its negative twist](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
