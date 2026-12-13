@@ -4,9 +4,9 @@
 [
 2\Sha(E)[4]=0,\qquad 2\Sha(J)[4]=\Sha(J)[2].
 ]
-Thus every order-two Sha class on J lifts to order four, while none on E does. In particular Sha(J) contains (Z/4Z)^2. This is a concrete comparison in one isogeny class; it does not identify the isogeny map on Sha or determine either full Sha group.
+Thus the entire 2-primary subgroup on E is (Z/2)^2, while every order-two Sha class on J lifts to order four. In particular Sha(J) contains (Z/4Z)^2. This is a concrete comparison in one isogeny class; it does not identify the isogeny map on Sha or determine either full Sha group.
 
-Proof and literature boundary: [M-199](../M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md). Reproducible PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp); CI run 49177936819.
+Proof and literature boundary: [M-199](../M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md). Reproducible PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp); CI run 49178208532.
 ## M-197 supplement — explicit 2-Selmer basis inventory
 
 PARI `ell2cover(J)` gives a three-element basis with quartic models
