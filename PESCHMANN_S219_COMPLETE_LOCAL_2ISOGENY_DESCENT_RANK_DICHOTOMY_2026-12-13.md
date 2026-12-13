@@ -99,3 +99,19 @@ The explicit non-torsion point on E' proves the lower bound 1. The unresolved gl
 ## Why this is a useful stopping point
 
 For this parameter pair, the local descent is complete on both sides. It does not yet determine the rank, but it reduces the remaining issue to a single genus-one covering. A Cassels-Tate pairing or an explicit global argument for that covering is the natural next target.
+
+## Rank: resolved
+
+The class-17 covering has no rational point by the mod-73 gcd obstruction recorded in
+`PESCHMANN_S219_DIRECT_MAGMA_FOUR_DESCENT_EXPERIMENT_2026-12-13.md`.
+Therefore the first-isogeny rational Kummer image is exactly ({1,d}), of dimension 1.
+
+The dual isogeny rational Kummer image is exactly ({1,-1,19,-19}), of dimension 2: the even classes are excluded by the mod-256 calculation above, while the four remaining classes are represented by the identity, the rational 2-torsion point, the point (Q'), and its product with the 2-torsion point.
+
+The 2-isogeny rank formula now gives
+[
+\operatorname{rank}E(\mathbb Q)=1+2-2=1.
+]
+The non-torsion point (Q'=(438976,-430196480)) on (E') is checked directly on the equation. Its reduction has order 16 modulo 29, whereas (#E'(\mathbb F_{11})=8); both primes are of good reduction, so (Q') cannot be torsion. Thus the rank-one conclusion is consistent with, and includes, the established positive-rank lower bound.
+
+This determines the rank of this particular elliptic factor. It does not settle the perfect-cuboid problem.
