@@ -1,14 +1,14 @@
 ## M-200 — base-versus-twist Sha[2] audit
 
-The successful PARI workflow 49180268361 checks the untwisted Peschmann s=4 models and their 2-isogenous target:
-- E_A': ellrank=[0,0,0,[]], T=2, rank=0, s=0, hence dim Sha[2]=0;
-- E₂: ellrank=[0,0,0,[]], T=1, rank=0, s=0, hence dim Sha[2]=0.
+The successful PARI workflow 49181330183 checks the actual Peschmann quartic quotient Jacobian and its 2-isogenous target:
+- F₁: ellrank=[1,1,0,[[-4,1920/289]]], T=2, rank=1, s=0, hence dim Sha[2]=0;
+- F₂: ellrank=[1,1,0,[[4,2704/289]]], T=1, rank=1, s=0, hence dim Sha[2]=0.
 
-It also rechecks the common squareclass-15 twist:
+The same audit verifies that the companion-code model is a -15 twist of F₁, has rank zero, and is not Q-isomorphic to the quotient. It then rechecks the common -1 twist:
 - E: ellrank=[0,0,2,[]], T=2, rank=0, dim Sha[2]=2, 2Sha[4]=0;
 - J: ellrank=[0,2,0,[]], T=1, rank=0 by 2-isogeny, dim Sha[2]=2, 2Sha[4]=Sha[2].
 
-The script verifies the exact j-invariant matches and outputs all four descent records. No PARI diagnostics; [run 49180268361](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+The script verifies the exact j-invariant matches, the c6 twist ratio, and outputs the descent records. No PARI diagnostics; [run 49181330183](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
 
 ## M-199 — exact comparison of Sha[2] divisibility in a 2-isogeny pair
 
