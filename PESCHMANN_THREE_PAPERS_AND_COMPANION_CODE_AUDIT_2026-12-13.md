@@ -179,3 +179,45 @@ This is **not** a complete Q-isogeny-class exclusion. It does not test other pri
 
 The earlier notes about the root number of E_A'' and the absence of a rank certificate are superseded. An exact PARI/GP 2-descent on the minimal model [1,-144,0,1548,396] returned [0,0,2,[]] (both effort 0 and effort 10), proving rank E_A''(Q)=0 unconditionally. PARI computes global root number +1. The reproducible workflow and full evidence are in
 PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md.
+
+
+## 8. M-195 quartic obstruction: exact prior-art boundary (13 December 2026)
+
+The project's d=2 branch now reduces to the binary quartic
+\[
+s^2=72a^4+289a^2b^2+200b^4
+ =(9a^2+8b^2)(8a^2+25b^2).
+\]
+M-195 proves that this equation has no solution for any nonzero integer
+pair (a,b), without a primitivity or mod-3 hypothesis. Homogeneity
+reduces to a primitive pair; the two quadratic factors are coprime by
+the gcd-161 identity and the mod-7/mod-23 nonresidue checks; modulo 3,
+one of the factors is always 2.
+
+**Comparison with Peschmann's papers.** Paper 1, section 10, proposes the genus-five
+cover C_T4:z^2=f(P+T4)/f(P) and explicitly leaves a rank/Prym
+decomposition gap. It does not display the present d=2 quartic model:
+searches of the primary PDF for the exact coefficients 960 and 3448
+return no match. Paper 3 proves nonexistence on 1,072 specified
+master-tuple fibres by rank-zero elliptic quotients and torsion
+intersection; its primary PDF likewise contains no match for 960 or
+3448. These are important conceptual and methodological predecessors,
+but neither inspected paper states this exact covering obstruction.
+
+**Comparison with this repository.** The repository's own prior-art map
+is part of the literature audit, not merely a log of our discoveries:
+see EXPANDED_LITERATURE_BIBLIOGRAPHY_2026-12-09.md,
+SECOND_WAVE_LITERATURE_SWEEP_2026-12-09.md, research/sources.json, and
+the exact curve/isogeny comparison above. A repository code search
+finds the reduced quartic in the earlier M-193 local-sieve note, the
+parent d=2 reduction, and the M-195/M-196 cross-references; the
+quadratic factor split is first recorded in M-195. Thus the strengthened
+all-integer theorem is new relative to the project's prior recorded
+deductions. Public exact-coefficient searches also returned no direct
+match, but that is not a proof of literature novelty.
+
+**Novelty status:** mathematically proved and new within the current
+repository's deduction history; external novelty remains provisional
+pending a wider search of older quartic/Thue and 2-descent literature.
+The underlying genus-five strategy and elliptic-descent framework are
+not claimed as new.
