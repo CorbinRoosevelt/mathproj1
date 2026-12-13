@@ -21,38 +21,39 @@ print("E_A' ellrank effort 10 = ", ellrank(Ep,10));
 
 J = ellinit([0,3448,0,4477456,0]);
 print("M-196 Jacobian J = ", J);
-/* Peschmann Paper 1 specialization s=1/4 (equivalent to s=4):
-   c=161/289, V=480/289. E_A' is first translated to
-   y^2=x^3-(289/120)x^2+(25921/57600)x. Its 2-isogenous
-   target is obtained by quotienting at the root 49/240. */
-EAp = ellinit([0,-289/120,0,25921/57600,0]);
-EAp2 = ellinit([0,431/120,0,279841/57600,0]);
-EAp_rank = ellrank(EAp);
-EAp2_rank = ellrank(EAp2);
-/* Actual Jacobian model of the paper's quartic quotient
-   E'_A: u^2=eta^4-4 eta^2+(A+2), obtained by
+/* Exact Jacobian of the paper's quartic quotient
+   E'_A: u^2=eta^4-4 eta^2+(A+2), from
    z=u+eta^2, X=2z-4, Y=2 eta X. */
 F1 = ellinit([0,2312/289,0,414736/83521,0]);
 /* The 2-isogenous target via the root -196/289. */
 F2 = ellinit([0,-3448/289,0,4477456/83521,0]);
 F1_rank = ellrank(F1);
 F2_rank = ellrank(F2);
-print("Actual Peschmann quartic E_A' Jacobian ellrank = ", F1_rank);
+print("Actual quartic E_A' Jacobian ellrank = ", F1_rank);
 print("Actual quartic E_A' 2-isogenous target ellrank = ", F2_rank);
+if(F1_rank[1] != 1 || F1_rank[2] != 1 || F1_rank[3] != 0,
+  error("unexpected actual quartic E_A' rank output"), 0);
+if(F2_rank[1] != 1 || F2_rank[2] != 1 || F2_rank[3] != 0,
+  error("unexpected actual quartic target rank output"), 0);
 print("Actual quartic E_A' Jacobian j = ", F1.j);
 print("Actual quartic target j = ", F2.j);
-print("Peschmann s=4 E_A' ellrank = ", EAp_rank);
-print("Peschmann s=4 2-isogenous target ellrank = ", EAp2_rank);
-if(EAp_rank != [0,0,0,[]], error("unexpected Peschmann E_A' rank output"), 0);
-if(EAp2_rank != [0,0,0,[]], error("unexpected Peschmann target rank output"), 0);
-/* E_A' has three rational 2-torsion points (T=2); target has
-   only one (T=1). For both, rank=0 and s=0 imply Sha[2]=0. */
-print("Peschmann E_A' Sha[2] dimension = ", EAp_rank[2] + 2 + EAp_rank[3] - 2);
-print("Peschmann target Sha[2] dimension = ", EAp2_rank[2] + 1 + EAp2_rank[3] - 1);
-print("Peschmann s=4 E_A' j = ", EAp.j);
-print("Peschmann s=4 target j = ", EAp2.j);
-print("M-199 E and Peschmann E_A' have same j = ", E.j == EAp.j);
-print("M-199 J and Peschmann target have same j = ", J.j == EAp2.j);
+/* Companion script model and its 2-isogenous target. These are
+   different quadratic twists from F1,F2; see M-201. */
+Ecode = ellinit([0,289/240,0,-1,-289/240]);
+Ecode2 = ellinit([0,431/120,0,279841/57600,0]);
+Ecode_rank = ellrank(Ecode);
+Ecode2_rank = ellrank(Ecode2);
+print("Peschmann companion-code Weierstrass model ellrank = ", Ecode_rank);
+print("Companion-code 2-isogenous target ellrank = ", Ecode2_rank);
+if(Ecode_rank != [0,0,0,[]], error("unexpected companion-code model output"), 0);
+if(Ecode2_rank != [0,0,0,[]], error("unexpected companion-code target output"), 0);
+print("Companion-code model j = ", Ecode.j);
+print("Companion-code target j = ", Ecode2.j);
+print("M-199 E and code model have same j = ", E.j == Ecode.j);
+print("M-199 J and code target have same j = ", J.j == Ecode2.j);
+c6code = -(4*289/240)^3 + 36*(4*289/240)*(2*(-1)) - 216*(4*(-289/240));
+c6F1 = -(4*2312/289)^3 + 36*(4*2312/289)*(2*414736/83521);
+print("c6(code)/c6(actual quartic Jacobian) = ", c6code/c6F1);
 
 print("M-196 Jacobian global reduction data = ", ellglobalred(J));
 print("M-196 Jacobian global root number = ", ellrootno(J));
