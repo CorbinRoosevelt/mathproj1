@@ -34,7 +34,7 @@ Here \(G[n]\) denotes the subgroup killed by \(n\).
 
 ## 1. The explicit 2-isogeny
 
-The curve \(E\) is the explicit integral model whose quadratic twist by the squareclass \(240\) is the (s=4) specialization of Peschmann's (E_A') quotient (equivalently the (s=1/4) representative used in his code). It is not the separate rank-zero curve (y^2=x(x-225)(x-289)) classified in M-191. The change
+The curve \(E\) is the (E_A'') rank-zero factor established in the project's exact M-191 descent note. It is also the quadratic twist by squareclass (240) of Peschmann's (E_A') quotient at (s=4) (the (s=1/4) representative used in his code). Do not confuse it with the separate auxiliary minus-quartic quotient (y^2=x(x-225)(x-289)) used in the M-191 genus-five point classification. The change
 \[
 x_0=4(X-49),\qquad y_0=8Y
 \]
