@@ -250,3 +250,10 @@ ring Z[sqrt(2)] is norm-Euclidean, so this formulation offers a possible
 ideal-factorisation/continued-fraction route that is quite different from
 the original elliptic-curve coordinates. No contradiction or infinite
 descent has yet been extracted from it.
+
+
+## 11. Larger reproducible bounded search
+
+An optimized C++ search is committed at scripts/peschmann_s4_d2_reduced_search.cpp. Compiled with g++ -O3 -std=c++17 and run with bound 50000, it tested 168,884,071 admissible pairs (a,b) and found zero square values. Here “admissible” means positive odd a,b <= 50000, gcd(a,b)=1, and 3,5 do not divide ab.
+
+This is a materially larger search on the *proved necessary reduced quartic*, not on arbitrary original coordinates. It still does not prove that the quartic has no rational point; a rational point could have larger parameters.
