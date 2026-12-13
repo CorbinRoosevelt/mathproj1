@@ -34,7 +34,7 @@ Here \(G[n]\) denotes the subgroup killed by \(n\).
 
 ## 1. The explicit 2-isogeny
 
-The curve \(E\) is the (E_A'') rank-zero factor established in the project's exact M-191 descent note. It is also the quadratic twist by squareclass (240) of Peschmann's (E_A') quotient at (s=4) (the (s=1/4) representative used in his code). Do not confuse it with the separate auxiliary minus-quartic quotient (y^2=x(x-225)(x-289)) used in the M-191 genus-five point classification. The change
+The curve \(E\) is the (E_A'') rank-zero factor established in the project's exact M-191 descent note. It is the (-1)-quadratic twist of the actual Jacobian (F_1) of Peschmann's quartic quotient (E_A') at (c=161/289); its 2-isogenous partner (J) is likewise the (-1)-twist of the corresponding target (F_2). The companion-code Weierstrass model is a different (-15)-twist of (F_1), not the quotient itself; see M-201. Do not confuse (E) with the separate auxiliary minus-quartic quotient (y^2=x(x-225)(x-289)) used in the M-191 genus-five point classification. The change
 \[
 x_0=4(X-49),\qquad y_0=8Y
 \]
@@ -119,62 +119,47 @@ M-199 strengthens the structural picture: the entire two-dimensional group \(\Sh
 
 The theorem does **not** identify the image of the M-196 torsor under the isogeny on Sha, nor does it construct explicit quartic representatives for a basis of \(\Sha(J)[2]\) or its order-four lifts.
 
-## 4. Identification with Peschmann's (c=161/289) specialization
+## 4. Identification with Peschmann's actual quartic quotient
 
-Peschmann's Paper 1 gives, for \(s=a/b\),
+Peschmann's Paper 1 defines the quotient
 \[
-c=\frac{s^4-6s^2+1}{(1+s^2)^2},\qquad
-V=\frac{8s(1-s^2)}{(1+s^2)^2},
+E_A':\quad u^2=\eta^4-4\eta^2+(A+2).
 \]
-and the elliptic quotient
+At \(c=161/289\), \(A=2-4c^2\), so
 \[
-E_A':\quad y^2=x^3+\frac{2}{V}x^2-x-\frac{2}{V}.
+A+2=\frac{230400}{83521}.
 \]
-At \(s=1/4\), which gives the same (c=161/289) as the fixed (s=4) fibre. The auxiliary parameter (V) changes sign under (s\mapsto1/s), so this is specifically the (s=1/4) model used in Peschmann's code, not an assertion that the two displayed (E_A') equations are identical. At this value,
+The birational substitution
 \[
-c=\frac{161}{289},\qquad V=\frac{480}{289},
+z=u+\eta^2,\qquad x=2z-4,\qquad y=2\eta x
 \]
-so
+gives
 \[
-E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}.
+F_1:\quad y^2=x\left(x+\frac{196}{289}\right)
+                 \left(x+\frac{2116}{289}\right).
 \]
-After the rational translation \(X=x+289/240\), this is
+The standard 2-isogeny at the root \(-196/289\) has target
 \[
-y^2=X\left(X-\frac{49}{240}\right)
-        \left(X-\frac{529}{240}\right).
+F_2:\quad y^2=x^3-\frac{3448}{289}x^2
+                    +\frac{4477456}{83521}x.
 \]
-Putting \(Z=240X\), \(W=240^2y\) gives
-\[
-W^2=240\,Z(Z-49)(Z-529).
-\]
-Thus the M-199 curve \(E\) is the quadratic twist by the squareclass \(240\) (equivalently \(15\)) of this published \(E_A'\) specialization.
+Both have exact rank one and \(\Sha[2]=0\), as detailed in M-200.
 
-The rational 2-torsion point \(X=49/240\) on the translated model gives, after shifting that root to zero, the standard 2-isogenous target
+The M-199 curves are their common \(-1\)-twists:
 \[
-E_2:\quad y^2=x^3+\frac{431}{120}x^2
-                    +\frac{279841}{57600}x.
+F_1\simeq E^{(-1)},\qquad F_2\simeq J^{(-1)}.
 \]
-Its twist by \(960=4\cdot240\), the same quadratic twist class, is
+For example, \(E^{(-1)}\) has model
 \[
-Y^2=X^3+3448X^2+4477456X,
+y^2=x^3+578x^2+25921x,
 \]
-which is exactly \(J\). Therefore M-199 studies the common quadratic twist by \(15\) of Peschmann's (s=1/4) (E_A') model and its explicit rational 2-isogenous target.
+and scaling by \(u^2=289/4\) gives \(F_1\). Likewise, \(J^{(-1)}\) has model
+\[
+y^2=x^3-3448x^2+4477456x,
+\]
+and scaling by \(u^2=289\) gives \(F_2\). Thus M-199's nontrivial Sha filtration is the one on the \(-1\)-twist of the actual Peschmann quotient pair.
 
-The same audit also checks the untwisted Peschmann models and their 2-isogenous pair. Both have exact PARI output
-\[
-\operatorname{ellrank}(E_A')=[0,0,0,[]],\qquad
-\operatorname{ellrank}(E_2)=[0,0,0,[]].
-\]
-The first has \(T=2\), the target has \(T=1\), and both have \(R=0\), \(s=0\), \(r_2=0\). Hence
-\[
-\Sha(E_A')[2]=\Sha(E_2)[2]=0.
-\]
-By contrast, their common quadratic twist by \(15\), namely the M-199 pair \(E,J\), has two-dimensional Sha[2] on each side, with the different divisibility profiles in the theorem. This is a twist-specific arithmetic phenomenon, not a claim that the untwisted Peschmann curves already have the M-199 Sha groups. The exact GP output is in successful run 49180268361.
-
-This is a useful prior-art distinction:
-- Peschmann's Paper 1 already introduces the \(E_A'\) family and includes \(s=1/4\) in the range of its rank scan; the method and family are not new.
-- The companion code records the first two PARI ellrank entries for rank certification, not the Cassels-pairing invariant \(s\) or the quotient \(G[2]/2G[4]\).
-- M-199's new computation is the unconditional Sha[2] and 2-divisibility analysis for the common quadratic twist by \(15\) and its 2-isogenous partner. It should not be described as a Sha computation for the untwisted \(E_A'\) model itself.
+There is an important companion-code caveat: the model used in paper1/pari_check_rank0.gp at \(s=1/4\) is not \(F_1\); it is a \(-15\)-twist of \(F_1\). At this specialization the actual quotient has rank one, while the code model has rank zero. M-201 gives the exact \(c_6\)-ratio and rank certificates. Consequently, the companion code's rank-zero output cannot be cited as a rank-zero certificate for the quartic quotient itself unless an alternative twist convention is intended.
 
 ## 5. Literature and novelty boundary
 
