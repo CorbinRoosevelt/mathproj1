@@ -251,9 +251,9 @@ Cipollini explicitly corrects a printed resultant in Peschmann's 1,072-fiber pap
 
 The 2,040-fiber theorem fixes \((m,n)\) and proves the absence of a positive specialization in the other Pythagorean parameter pair. The repository's M-191 theorem fixes \(s=a/b=4\) and classifies the corresponding genus-five curve while leaving the other parameter free. These are complementary slices of the two-parameter master-tuple space. Neither subsumes the other: M-191 is one fixed \(a/b\) slice with unbounded \((m,n)\), while the combined Peschmann–Cipollini result covers every \(a/b\) on the finite set \(\max(m,n)\le100\).
 
-### Relation to M-199/M-200
+### Relation to M-199/M-200/M-201
 
-M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner, including the common quadratic twist by 15 of Peschmann's \(s=4\) \(E_A'\) specialization. This is elliptic arithmetic attached to the same parameter value; it is not one of the 2,040 master-tuple fiber nonexistence certificates, and it should not be counted as an additional eliminated \((m,n)\)-fiber.
+M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner. The actual \(E_A'\) quartic quotient at \(c=161/289\) has rank one; its Jacobian and 2-isogenous target are the common \(-1\)-twists of the M-199 pair. M-201 identifies a separate \(-15\)-twist used by the Paper 1 companion rank-scan script, which is not the quotient Jacobian. These are elliptic arithmetic results at the same parameter value; they are not any of the 2,040 master-tuple fiber nonexistence certificates, and should not be counted as additional eliminated \((m,n)\)-fibers.
 
 The literature tree now relevant to this project is:
 1. Peschmann Paper 1 (arXiv:2604.09328): genus-three curve, three elliptic quotients, Kummer/2-descent obstructions.
