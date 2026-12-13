@@ -99,13 +99,15 @@ The three factors on the left are pairwise-coprime, odd, squarefree integers who
 
 Write
 \[
-\alpha=\delta_\alpha a^2,\quad b=\delta_b e^2,\quad c=\delta_c f^2.
+\alpha=\delta_\alpha a_1^2,\quad
+b=\delta_b b_1^2,\quad
+c=\delta_c c_1^2.
 \]
-By (3), there are positive integers \(A,U,B,V,C,W\) such that
+By (3), there are positive integers \(a_2,b_2,c_2\) such that
 \[
-2D-\alpha=\delta_\alpha A^2,\quad
-D-b=\delta_b V^2,\quad
-D-c=\delta_c W^2.
+2D-\alpha=\delta_\alpha a_2^2,\quad
+D-b=\delta_b b_2^2,\quad
+D-c=\delta_c c_2^2.
 \]
 Since the three \(\delta\)'s are pairwise coprime and their product divides \(D\), write
 \[
@@ -113,20 +115,20 @@ D=\delta_\alpha\delta_b\delta_c D_0.
 \]
 The three equations in (1) now give the exact system
 \[
-a^2+A^2=2\delta_b\delta_c D_0,
+a_1^2+a_2^2=2\delta_b\delta_c D_0,
 \]
 \[
-e^2+V^2=\delta_\alpha\delta_c D_0,
+b_1^2+b_2^2=\delta_\alpha\delta_c D_0,
 \qquad
-f^2+W^2=\delta_\alpha\delta_b D_0, \tag{7}
+c_1^2+c_2^2=\delta_\alpha\delta_b D_0, \tag{7}
 \]
 and the edges are
 \[
-x=\delta_\alpha aA,\qquad
-Y=\delta_b eV,\qquad
-Z=\delta_c fW. \tag{8}
+x=\delta_\alpha a_1a_2,\qquad
+Y=\delta_b b_1b_2,\qquad
+Z=\delta_c c_1c_2. \tag{8}
 \]
-Thus the squarefree factors attached to the three edges are pairwise coprime and appear in a crossed pattern in three sums of two squares. No coprimality is asserted for the six auxiliary coordinates \(a,A,e,V,f,W\).
+Thus the squarefree factors attached to the three edges are pairwise coprime and appear in a crossed pattern in three sums of two squares. No coprimality is asserted for the six auxiliary coordinates \(a_1,a_2,b_1,b_2,c_1,c_2\).
 
 ## 6. Prime allocation across edges and face diagonals
 
