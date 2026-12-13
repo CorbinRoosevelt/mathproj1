@@ -1,4 +1,4 @@
-name: M-194 d=2 coupled norm mod-17 audit
+name: M-194 d=2 coupled norm mod-17 and mod-289 audit
 
 on:
   push:
@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Exhaustive F_17 audit
+      - name: Exhaustive F_17 and F_289 audits
         run: python scripts/m194_d2_coupled_norm_mod17_audit.py
