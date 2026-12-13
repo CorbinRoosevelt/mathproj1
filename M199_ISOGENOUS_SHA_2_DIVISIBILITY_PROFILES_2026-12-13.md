@@ -22,9 +22,10 @@ These curves are connected by a rational 2-isogeny. Their 2-torsion Tate–Shafa
 \]
 but their 2-divisibility filtrations are opposite:
 \[
-\boxed{2\Sha(E)[4]=0,\qquad 2\Sha(J)[4]=\Sha(J)[2].}
+\boxed{\Sha(E)[2^\infty]\simeq(\mathbb Z/2\mathbb Z)^2,\qquad
+2\Sha(J)[4]=\Sha(J)[2].}
 \]
-In particular, no nonzero element of \(\Sha(E)[2]\) is twice an element of \(\Sha(E)[4]\), whereas every element of \(\Sha(J)[2]\) is twice an element of \(\Sha(J)[4]\). Consequently,
+In fact the entire 2-primary subgroup of \(\Sha(E)\) is elementary abelian of order 4: if it contained an element of order \(2^n\) with \(n\ge2\), an appropriate multiple would be an order-four element whose double is nonzero in \(2\Sha(E)[4]\), a contradiction. On \(J\), every element of \(\Sha(J)[2]\) is twice an element of \(\Sha(J)[4]\). Consequently,
 \[
 \Sha(J/\mathbb Q)\supseteq (\mathbb Z/4\mathbb Z)^2.
 \]
@@ -92,6 +93,10 @@ The quotient has the same dimension as \(G_E[2]\), so its denominator subgroup i
 \[
 2G_E[4]=0.
 \]
+If the 2-primary subgroup contained any element of order \(2^n\), \(n\ge2\), multiplying it by \(2^{n-2}\) would give an element \(h\in G_E[4]\) of exact order 4, with \(2h\ne0\). This contradicts \(2G_E[4]=0\). Hence every 2-primary element is killed by 2, and
+\[
+G_E[2^\infty]=G_E[2]\simeq(\mathbb Z/2\mathbb Z)^2.
+\]
 
 For \(J\), the output has \(r_2=2,s=0\), hence
 \[
@@ -118,18 +123,20 @@ The theorem does **not** identify the image of the M-196 torsor under the isogen
 
 The algebraic framework is standard Cassels-pairing/2-descent theory, and the invariant \(s\) is explicitly documented by PARI/GP. PARI's own manual gives a generic example where \(s=0\) and, conditionally on BSD for the full Sha order, obtains \((\mathbb Z/4\mathbb Z)^2\). This project makes no claim to have invented that method.
 
-The relevant cuboid-specific predecessor is Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks* (arXiv:2604.09328), which develops the genus-three family and its elliptic quotients, and discusses a genus-five covering strategy. The exact 2-isogeny pair and the contrasting Sha-filtration calculation above are a specialization-level deduction from the project's M-191/M-196 rank and torsor results. The literature searches performed for the exact displayed Jacobian coefficients and torsor equation did not locate an earlier publication of this specific comparison. That is a bounded search finding, **not** a proof of priority or novelty.
+The relevant cuboid-specific predecessor is Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks* (arXiv:2604.09328), which develops the genus-three family and its elliptic quotients, and discusses a genus-five covering strategy. The exact 2-isogeny pair and the contrasting Sha-filtration calculation above are a specialization-level deduction from the project's M-191/M-196 rank and torsor results. I also checked the LMFDB conductor-4830 catalogue. It is complete in this conductor range, but the readily surfaced 4830.u2 record is not our curve: its j-invariant differs from both models here. A conductor match alone is not an isogeny-class match, and I have not yet assigned the exact LMFDB labels to our pair. The LMFDB's analytic Sha field is not a substitute for the unconditional 2-descent filtration proved here. Searches for the exact displayed coefficients and torsor equation did not locate an earlier publication of this specific comparison. These are bounded search findings, **not** a proof of priority or novelty.
 
 References:
 - PARI/GP, *Catalogue of GP/PARI Functions: Elliptic curves*, ellrank: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
 - PARI/GP, ell2cover: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ell2cover
 - Peschmann, arXiv:2604.09328: https://arxiv.org/abs/2604.09328
+- LMFDB conductor-4830 catalogue (complete at this conductor): https://www.lmfdb.org/EllipticCurve/Q/4830/
+- LMFDB 4830.u2 false-match check: https://www.lmfdb.org/EllipticCurve/Q/4830/u/2
 - M-191: [exact rank-zero factor and isogeny-class input](M191_S4_RANK_ZERO_QUARTIC_QUOTIENT_COMPLETE_RATIONAL_POINT_CLASSIFICATION_2026-12-13.md)
 - M-196: [explicit Sha[2] torsor](M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md)
 - M-198: [two independent order-four classes](M198_D2_SHA_TWO_INDEPENDENT_ORDER_FOUR_CLASSES_2026-12-13.md)
 
 ## 5. Reproducibility and scope
 
-The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp now asserts both exact descent outputs and prints the derived values \((T,C,S,s,\dim 2G[4])\) for each curve. The dedicated GitHub Actions workflow runs the same exact computation.
+The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints both exact descent outputs and the derived values \((T,C,S,s,\dim 2G[4])\) for each curve. The dedicated GitHub Actions workflow runs the same exact computation.
 
 This result concerns one explicit isogeny class and its 2-primary Sha filtration. It is not a perfect-cuboid nonexistence theorem, does not determine the full Sha groups, and does not imply that Sha is invariant under isogeny. In fact, the contrasting filtrations are a concrete illustration that the 2-primary group structure can look quite different on isogenous models.
