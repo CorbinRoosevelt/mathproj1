@@ -137,6 +137,6 @@ References:
 
 ## 5. Reproducibility and scope
 
-The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints both exact descent outputs and the derived values \((T,C,S,s,\dim 2G[4])\) for each curve. The dedicated GitHub Actions workflow runs the same exact computation.
+The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints both exact descent outputs and the derived values \((T,C,S,s,\dim 2G[4])\) for each curve. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49178208532.
 
 This result concerns one explicit isogeny class and its 2-primary Sha filtration. It is not a perfect-cuboid nonexistence theorem, does not determine the full Sha groups, and does not imply that Sha is invariant under isogeny. In fact, the contrasting filtrations are a concrete illustration that the 2-primary group structure can look quite different on isogenous models.
