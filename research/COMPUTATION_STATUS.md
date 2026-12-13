@@ -8,7 +8,7 @@ The same audit verifies that the companion-code model is a -15 twist of F₁, ha
 - E: ellrank=[0,0,2,[]], T=2, rank=0, dim Sha[2]=2, 2Sha[4]=0;
 - J: ellrank=[0,2,0,[]], T=1, rank=0 by 2-isogeny, dim Sha[2]=2, 2Sha[4]=Sha[2].
 
-The script verifies the exact j-invariant matches, the c6 twist ratio, and outputs the descent records. No PARI diagnostics; [run 49181330183](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+The script verifies the exact j-invariant matches, the c6 twist ratio, and outputs the descent records. No PARI diagnostics; [run 49181330183](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
 
 ## M-199 — exact comparison of Sha[2] divisibility in a 2-isogeny pair
 
