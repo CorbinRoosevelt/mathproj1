@@ -1,7 +1,7 @@
 # M-200 — a quadratic twist activates nontrivial 2-primary Sha at the c=161/289 specialization
 
 **Date:** 2026-12-13  
-**Status:** exact algebraic identification plus PARI/GP 2-descent audit. This is a concrete twist-specific theorem attached to Peschmann's \(s=4\) specialization, not a general theorem about quadratic twists.
+**Status:** exact algebraic identification plus PARI/GP 2-descent audit. This is a concrete twist-specific theorem attached to Peschmann's (c=161/289) specialization, not a general theorem about quadratic twists.
 
 ## Theorem
 
