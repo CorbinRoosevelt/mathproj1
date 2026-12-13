@@ -1347,3 +1347,7 @@ The balanced-prime routing is now complete across the three ordinary atoms incid
 ## Literature proof audit — Peschmann Theorem 6.2(a) (2026-12-12)
 An exact non-torsion point on the s=4 specialization has δ₁=δ₂=−30, δ₃=1 and f(P)=91/289. This contradicts the intermediate squareclass claim f(P)≡2 in the printed proof, but does not contradict f(P) being nonsquare. Treat the δ₃=1 exclusion as unproved by that displayed argument until repaired; do not infer the main theorem is false.
 Proof audit: [PESCHMANN_THEOREM_6_2A_SQUARECLASS_AUDIT_2026-12-12.md](../PESCHMANN_THEOREM_6_2A_SQUARECLASS_AUDIT_2026-12-12.md).
+
+
+## M-192 — minus-factor 2-adic Kummer congruence
+Added [M-192](../M-192_MINUS_FACTOR_2ADIC_KUMMER_CONGRUENCE_2026-12-12.md). For the general minus-factor curve (Y^2=X(X-d^2)(X-e^2)), with (d=a^2+b^2), (e=a^2-b^2) odd, every soluble first-isogeny Kummer class has signed representative (delta\equiv1\pmod4); if one quartic coordinate is even, (delta\equiv1\pmod8). Combined with the odd-prime obstruction, this removes all (3\pmod4) prime factors and fixes the sign class modulo four. Necessary local conditions only; the (1\pmod4) support and dual-isogeny image remain unresolved.
