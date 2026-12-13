@@ -89,13 +89,13 @@ The reduced point \((14,10)\) has exact order 3: its double is \((14,27)\), and 
 
 This is a counterexample, satisfying the paper's literal integer-valued descent definition, to the **intermediate squareclass assertion**
 \[
-\delta_3=1\Longrightarrow f(P)\equiv2\pmod{\mathbb Q^{*2}}
+\delta_3=1\Longrightarrow f(Q)\equiv2\pmod{\mathbb Q^{*2}}
 \]
 as stated in Theorem 6.2(a).
 
-It is **not** a counterexample to the final assertion \(f(P)\notin\mathbb Q^{*2}\): here \(91/289\) is positive and nonsquare. Therefore this audit does not produce a perfect cuboid and does not disprove the desired obstruction. It shows that the printed derivation does not establish the stated squareclass, and the nonsquare conclusion needs a different argument or an omitted hypothesis.
+It is **not** a counterexample to the final assertion \(f(Q)\notin\mathbb Q^{*2}\): here \(f(Q)=-19066775/28779927\) is negative and therefore nonsquare. Thus this audit does not produce a perfect cuboid or disprove the desired nonsquare obstruction. It does refute the stronger printed squareclass identity with a point satisfying the literal descent definition.
 
-The immediate mathematical task is to determine the correct squareclass of \(f(P)\) on the \(\delta_3=1\) descent stratum and prove it cannot be trivial for non-torsion points. Do not replace the false assertion by another unproved universal squareclass formula.
+The remaining mathematical question is whether the final nonsquare conclusion is true on the entire \(\delta_3=1\) stratum by some different argument. This example does not settle that question. Do not replace the false identity by another unproved universal squareclass formula.
 
 ## 5. Source
 
