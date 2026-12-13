@@ -227,3 +227,26 @@ each step can improve the rank bound by an even integer or leave it unchanged.
 It also explains that the global calculations use quadratic forms of ranks
 3 and 4 rather than class-group/unit computations. This is a cleaner
 computational route than the speculative class-group interpretation.
+
+
+## 10. The final coupled norm system
+
+The first reduction also gives gcd(5,r0)=gcd(3,r0)=1: modulo 3,
+r0^2=u^2 and u is a unit; modulo 5 the same is true. Equivalently this
+follows from r0=|5b^2-3a^2| and 3,5 not dividing ab. Since mn=2r0,
+neither m nor n is divisible by 3 or 5.
+
+The two equations
+
+    mn = 2|5b^2 - 3a^2|,
+    |n^2 - 2m^2| = 46ab
+
+can be read as a coupled product/norm system. In particular,
+
+    Norm_Q(sqrt(2)/Q)(n + m*sqrt(2)) = n^2 - 2m^2 = +/-46ab,
+
+with gcd(m,n)=1, m odd, n even, and 3,5 not dividing mn. The quadratic
+ring Z[sqrt(2)] is norm-Euclidean, so this formulation offers a possible
+ideal-factorisation/continued-fraction route that is quite different from
+the original elliptic-curve coordinates. No contradiction or infinite
+descent has yet been extracted from it.
