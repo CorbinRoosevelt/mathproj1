@@ -1,0 +1,122 @@
+# M-201 — a twist mismatch in the companion Weierstrass model for Peschmann's \(E_A'\)
+
+**Date:** 2026-12-13  
+**Status:** exact birational calculation, exact \(c_6\)-twist comparison, and PARI/GP rank certificates. This identifies a model mismatch at one specialization; it is not a claim that Peschmann's main nonexistence theorem is false.
+
+## Finding
+
+Peschmann's Paper 1 defines the quotient
+\[
+E_A':\quad u^2=\eta^4-4\eta^2+(A+2).
+\]
+At \(s=1/4\), \(c=161/289\), \(A=2-4c^2\), and
+\[
+A+2=\frac{230400}{83521}.
+\]
+The actual Jacobian of this quartic is
+\[
+F_1:\quad y^2=x\left(x+\frac{196}{289}\right)
+                 \left(x+\frac{2116}{289}\right).
+\tag{1}
+\]
+It has exact Mordell–Weil rank one, with PARI returning the generator
+\[
+P=(-4,1920/289).
+\]
+
+However, the companion script paper1/pari_check_rank0.gp uses, at the same reciprocal parameter \(s=1/4\), the Weierstrass model
+\[
+F_{\rm code}:\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}.
+\tag{2}
+\]
+The two curves have the same \(j\)-invariant, but they are **not \(\mathbb Q\)-isomorphic**: the code model is the quadratic twist by squareclass \(-15\) of the actual quotient Jacobian (1).
+
+The PARI outputs are:
+\[
+\begin{aligned}
+\operatorname{ellrank}(F_1)&=[1,1,0,[[-4,1920/289]]],\\
+\operatorname{ellrank}(F_{\rm code})&=[0,0,0,[]].
+\end{aligned}
+\]
+Thus the rank-zero result for the companion-code model does not certify rank zero for the quartic quotient. At this specialization the actual quotient has rank exactly one.
+
+## 1. Deriving the quotient Jacobian directly
+
+Write \(C=A+2=230400/83521\). Starting from
+\[
+u^2=\eta^4-4\eta^2+C,
+\]
+put
+\[
+z=u+\eta^2,\qquad x=2z-4,\qquad y=2\eta x.
+\]
+Then
+\[
+z^2-C=(2z-4)\eta^2
+\]
+and hence
+\[
+y^2=x\bigl((x+4)^2-4C\bigr).
+\]
+Since \(2\sqrt C=960/289\),
+\[
+(x+4)^2-4C
+=\left(x+\frac{196}{289}\right)
+ \left(x+\frac{2116}{289}\right).
+\]
+This gives (1) by a birational transformation over \(\mathbb Q\).
+
+The point \(P=(-4,1920/289)\) lies on (1), since
+\[
+(-4)\left(-4+\frac{196}{289}\right)
+\left(-4+\frac{2116}{289}\right)
+=\left(\frac{1920}{289}\right)^2.
+\]
+PARI's exact descent bounds are \([1,1]\), so this is a rank-one curve, not merely a curve with an unverified candidate point.
+
+## 2. The code model is a different quadratic twist
+
+The code model (2) has
+\[
+c_6(F_{\rm code})=\frac{125680031}{216000}.
+\]
+For the actual quotient Jacobian (1),
+\[
+c_6(F_1)=-\frac{1781264384}{83521}.
+\]
+Their ratio is
+\[
+\frac{c_6(F_{\rm code})}{c_6(F_1)}
+=-\frac{24137569}{884736000}
+=-\frac{17^6}{2^{18}3^3 5^3}.
+\]
+Modulo rational squares, this is \(-15\). Since the common \(j\)-invariant is neither \(0\) nor \(1728\), the two curves are quadratic twists by \(-15\), and cannot be \(\mathbb Q\)-isomorphic.
+
+The companion code's chosen 2-isogenous target is likewise a \(-15\)-twist of the actual target. Its rank is also zero, whereas the actual target has rank one:
+\[
+F_2:\quad y^2=x^3-\frac{3448}{289}x^2
+                    +\frac{4477456}{83521}x,
+\]
+\[
+\operatorname{ellrank}(F_2)=[1,1,0,[[4,2704/289]]],
+\]
+while the companion-code target has output \([0,0,0,[]]\).
+
+## 3. What this does and does not invalidate
+
+The rank of an elliptic curve is not invariant under quadratic twisting. Therefore, unless the code intended to scan the \(-15\)-twist rather than the quartic quotient, the companion script's rank-zero result at \(s=1/4\) does not support a rank-zero claim for the quotient \(E_A'\) defined in the paper.
+
+This is a concrete model-identification discrepancy, not a refutation of the paper's main theorem. Peschmann explicitly labels the rank scans as computational evidence and notes that they do not prove generic rank zero: the possible exceptional set of non-injective specializations could contain all tested values. The paper's unconditional obstructions are separate. The discrepancy should nevertheless be corrected before the 54 rank-zero scan is cited as evidence about the actual \(E_A'\) quotient.
+
+The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companion-code twist. It shows that the common \(-1\)-twist of \(F_1,F_2\) is the M-199 pair \(E,J\), with the nontrivial Sha[2] profiles recorded there.
+
+## 4. Reproducibility
+
+The updated PARI/GP script computes the actual quartic Jacobian, the companion-code model, both 2-isogenous targets, their exact rank bounds, and the \(c_6\)-ratio. Successful GitHub Actions audit:
+https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181203820
+
+References:
+- Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, especially §4.1 and Remark 4.3: https://arxiv.org/abs/2604.09328
+- Peschmann companion code, paper1/pari_check_rank0.gp: https://github.com/renpe/euler-brick-obstructions
+- PARI/GP ellrank: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
+- M-200: [actual quotient and its negative twist](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
