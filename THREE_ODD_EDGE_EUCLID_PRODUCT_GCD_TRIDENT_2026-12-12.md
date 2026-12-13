@@ -1,0 +1,94 @@
+# M-191: the three odd-edge Euclid products have one exact common gcd
+
+**Date:** 2026-12-12  
+**Scope:** every hypothetical primitive perfect cuboid, in the notation of M-188.  
+**Status:** exact corollary of the M-188 cross-parametrization; useful prime-support organization, but no new obstruction or nonexistence result.
+
+## 1. Setup
+
+Write the unique odd edge as (a), and the even edges as
+[
+B=2gb,qquad C=2gc,qquad gcd(b,c)=1,
+]
+where (g=gcd(B/2,C/2)). Put (k^2=b^2+c^2). Then ((b,c,k)) is a primitive Pythagorean triple, so (b,c,k) are pairwise coprime. Let
+[
+d_b=gcd(a,b),quad d_c=gcd(a,c),quad d_k=gcd(a,k).
+]
+M-188 proves that (d_b,d_c,d_k) are pairwise coprime and (d_k=H_a=gcd(D,a)).
+
+Parametrize the three odd-edge right triangles by coprime opposite-parity pairs:
+[
+egin{aligned}
+a/d_b&=r^2-s^2,& gb/d_b&=rs,\
+a/d_c&=p^2-q^2,& gc/d_c&=pq,\
+a/d_k&=m^2-n^2,& gk/d_k&=mn.
+end{aligned}
+	ag{1}
+]
+The pair labels are chosen independently; swapping the two even-leg coordinates within a Euclid pair does not affect its product.
+
+## 2. Exact common-gcd theorem
+
+The three parameter products satisfy
+[
+oxed{gcd(rs,pq)=gcd(rs,mn)=gcd(pq,mn)=g.}
+	ag{2}
+]
+
+**Proof.** From (1),
+[
+rs=grac b{d_b},qquad
+pq=grac c{d_c},qquad
+mn=grac k{d_k}.
+]
+Since (b,c,k) are pairwise coprime and (d_bmid b,d_cmid c,d_kmid k), the three quotients
+[
+R=rac b{d_b},qquad S=rac c{d_c},qquad T=rac k{d_k}
+]
+are pairwise coprime. Thus
+[
+rs=gR,quad pq=gS,quad mn=gT,
+]
+and (2) follows. (square)
+
+Equivalently,
+[
+oxed{rac{rs}{g},quadrac{pq}{g},quadrac{mn}{g}
+	ext{ are pairwise coprime positive integers}.}
+	ag{3}
+]
+The primitive Pythagorean relation on ((b,c,k)) becomes
+[
+oxed{(d_bR)^2+(d_cS)^2=(d_kT)^2.}
+	ag{4}
+]
+This is exactly the third odd-edge triangle, not an additional equation.
+
+## 3. Prime-support interpretation
+
+For every rational prime (ell
+mid g), at most one of (rs,pq,mn) is divisible by (ell). For every (ell^tVert g), all three products have valuation at least (t), and
+[
+v_ell(rs)-t,quad v_ell(pq)-t,quad v_ell(mn)-t
+]
+are the valuations of the pairwise-coprime integers (R,S,T). Consequently at most one of these three excess valuations is nonzero.
+
+Because each Euclid pair is internally coprime, a prime dividing one of its products divides exactly one coordinate of that pair. Hence each (ellmid g) selects one coordinate from each of the three pairs ((r,s),(p,q),(m,n)): there are eight possible coordinate-orientation patterns. The common exponent (v_ell(g)) occurs in all three products; any extra exponent can occur in only one of the three products.
+
+Also (g) is odd: (B/2) and (C/2) have opposite parity in a primitive cuboid, so their gcd has no factor 2.
+
+This is a concise three-pair version of the shared-parameter-product phenomenon. It sharpens the two-pair identity (gcd(rs,pq)=g) by showing that the third odd-edge parametrization has the same common gcd, and that the residual products are pairwise coprime.
+
+## 4. Relation to existing parametrizations and limits
+
+Peschmann's 2026 master-tuple reduction parametrizes every primitive Euler brick using two coprime opposite-parity Euclid pairs and imposes a third Pythagorean square condition (arXiv:2604.28072, Theorem 1.2 and §1.2). Thus the existence of a two-pair master parametrization is established prior art. M-191 does not replace it or provide a new parametrization of all bricks; it records the exact common-gcd organization when all three odd-edge triangles are parametrized at once.
+
+Peschmann's 1,072-fibre result and Cipollini's subsequent elimination of the other 968 fibres cover all admissible master fibres with (mle100), but remain bounded in that master parameter. M-191 does not change that boundary.
+
+The theorem is an exact repackaging of M-188 and the primitive relation (b^2+c^2=k^2). It does **not** force (g=1), constrain the eight orientation patterns incompatibly, bound the parameters, or imply that any factor vanishes. It should be used only as a bookkeeping interface if a later argument genuinely couples the three parameter pairs' coordinate orientations.
+
+## 5. Crosslinks
+
+- M-188: `ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md`.
+- M-50: `SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md`.
+- Peschmann, arXiv:2604.28072; Cipollini, arXiv:2609.14526.
