@@ -29,13 +29,15 @@ F1 = ellinit([0,2312/289,0,414736/83521,0]);
 F2 = ellinit([0,-3448/289,0,4477456/83521,0]);
 F1_rank = ellrank(F1);
 F2_rank = ellrank(F2);
-print("Actual quartic E_A' Jacobian ellrank = ", F1_rank);
-print("Actual quartic E_A' 2-isogenous target ellrank = ", F2_rank);
-if(F1_rank[1] != 1 || F1_rank[2] != 1 || F1_rank[3] != 0,
-  error("unexpected actual quartic E_A' rank output"), 0);
-if(F2_rank[1] != 1 || F2_rank[2] != 1 || F2_rank[3] != 0,
-  error("unexpected actual quartic target rank output"), 0);
-print("Actual quartic E_A' Jacobian j = ", F1.j);
+print("Actual quartic Jacobian ellrank = ", F1_rank);
+print("Actual quartic 2-isogenous target ellrank = ", F2_rank);
+if(F1_rank[1] != 1, error("unexpected F1 lower rank"), 0);
+if(F1_rank[2] != 1, error("unexpected F1 upper rank"), 0);
+if(F1_rank[3] != 0, error("unexpected F1 Sha invariant"), 0);
+if(F2_rank[1] != 1, error("unexpected F2 lower rank"), 0);
+if(F2_rank[2] != 1, error("unexpected F2 upper rank"), 0);
+if(F2_rank[3] != 0, error("unexpected F2 Sha invariant"), 0);
+print("Actual quartic Jacobian j = ", F1.j);
 print("Actual quartic target j = ", F2.j);
 /* Companion script model and its 2-isogenous target. These are
    different quadratic twists from F1,F2; see M-201. */
