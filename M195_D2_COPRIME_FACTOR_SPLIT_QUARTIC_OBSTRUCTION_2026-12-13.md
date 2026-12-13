@@ -98,3 +98,7 @@ outside this d=2 covering.
 
 The proof is elementary and independent of the audit; CI is a regression
 check for the finite-field calculations and polynomial identity.
+
+## Further consequence: Hasse-principle failure
+
+The same d=2 covering is everywhere locally soluble but has no rational point. Its genus-one torsor class is a nonzero element of order two in the Sha group of its Jacobian. See [M-196](M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md) for the local witnesses, discriminant, and Jacobian model.
