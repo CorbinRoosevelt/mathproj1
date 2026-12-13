@@ -1,3 +1,15 @@
+## M-200 — base-versus-twist Sha[2] audit
+
+The successful PARI workflow 49180268361 checks the untwisted Peschmann s=4 models and their 2-isogenous target:
+- E_A': ellrank=[0,0,0,[]], T=2, rank=0, s=0, hence dim Sha[2]=0;
+- E₂: ellrank=[0,0,0,[]], T=1, rank=0, s=0, hence dim Sha[2]=0.
+
+It also rechecks the common squareclass-15 twist:
+- E: ellrank=[0,0,2,[]], T=2, rank=0, dim Sha[2]=2, 2Sha[4]=0;
+- J: ellrank=[0,2,0,[]], T=1, rank=0 by 2-isogeny, dim Sha[2]=2, 2Sha[4]=Sha[2].
+
+The script verifies the exact j-invariant matches and outputs all four descent records. No PARI diagnostics; [run 49180268361](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+
 ## M-199 — exact comparison of Sha[2] divisibility in a 2-isogeny pair
 
 The PARI script prints ellrank(E)=[0,0,2,[]] for E:y²=x(x−49)(x−529) and ellrank(J)=[0,2,0,[]] for J:y²=x³+3448x²+4477456x. From the exact rank-zero results, rational 2-torsion dimensions T_E=2,T_J=1, and PARI's identities r₂=C−T−s and C=T+R+S, it prints:
