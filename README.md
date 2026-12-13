@@ -1,3 +1,16 @@
+## M-197 — order-four Sha class from the M-196 torsor
+
+PARI/GP's exact 2-descent on the M-196 Jacobian returns
+`ellrank(J)=[0,2,0,[]]` at efforts 0 and 10. Its third entry is the
+F_2-rank of \(\Sha(J)[2]/2\Sha(J)[4]\), which is zero. Since M-196
+provides a nonzero class in \(\Sha(J)[2]\), that class is twice a
+class in \(\Sha(J)[4]\); hence Sha contains an element of exact order 4.
+
+- [M-197 proof note](M197_D2_ORDER_FOUR_SHA_FROM_PARIS_DESCENT_2026-12-13.md)
+- [Successful PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162692995)
+
+---
+
 ## M-196 — explicit order-two Sha class from the d=2 covering
 
 The d=2 genus-one covering is everywhere locally soluble: explicit
