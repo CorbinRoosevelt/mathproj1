@@ -1,9 +1,10 @@
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
 **Result.** The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. PARI gives ellrank(E)=[0,0,2,[]] and ellrank(J)=[0,2,0,[]]. With dim E(Q)[2]=2, dim J(Q)[2]=1, and both MW ranks zero, PARI's identities C=T+R+S and r₂=C−T−s give dim Sha(E)[2]=dim Sha(J)[2]=2. But s_E=2 and s_J=0, so
-[
-2\Sha(E)[4]=0,\qquad 2\Sha(J)[4]=\Sha(J)[2].
-]
+\[
+\Sha(E)[2^\infty]\simeq(\mathbb Z/2\mathbb Z)^2,\qquad
+2\Sha(J)[4]=\Sha(J)[2].
+\]
 Thus the entire 2-primary subgroup on E is (Z/2)^2, while every order-two Sha class on J lifts to order four. In particular Sha(J) contains (Z/4Z)^2. This is a concrete comparison in one isogeny class; it does not identify the isogeny map on Sha or determine either full Sha group.
 
 Proof and literature boundary: [M-199](../M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md). Reproducible PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp); CI run 49178208532.
