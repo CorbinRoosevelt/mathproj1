@@ -1,3 +1,15 @@
+## Literature update — the bounded master-tuple tree is now complete
+
+Peschmann's 1,072-fiber theorem (arXiv:2604.28072) and Cipollini's complementary 968-fiber theorem (arXiv:2609.14526) together eliminate every one of the 2,040 admissible master-tuple fibers with \(\max(m,n)\le100\). This is a complete bounded-fiber result, not the global perfect-cuboid conjecture: no theorem currently bounds \(m\) by 100 for an arbitrary hypothetical cuboid.
+
+The repository's M-191 fixed-\(s=4\) genus-five classification is complementary: it fixes the other Pythagorean parameter ratio and leaves the master-tuple pair unbounded. M-199/M-200 add elliptic Sha information at the same \(c=161/289\) specialization; they are not additional master-tuple fiber eliminations.
+
+- [Peschmann, 1,072 fibers](https://arxiv.org/abs/2604.28072)
+- [Cipollini, remaining 968 fibers](https://arxiv.org/abs/2609.14526)
+- [Full paper and companion-code literature audit](PESCHMANN_THREE_PAPERS_AND_COMPANION_CODE_AUDIT_2026-12-13.md)
+
+---
+
 ## M-200 — quadratic twist activates nontrivial 2-primary Sha on Peschmann's s=4 quotient
 
 The untwisted Peschmann s=1/4 elliptic quotient E_A' (with the same c=161/289 as the fixed s=4 fibre) and its explicit rational 2-isogenous target E_2 both have rank zero and Sha[2]=0. Their common quadratic twist by squareclass 15 is the M-199 pair E:y²=x(x−49)(x−529), J:Y²=X³+3448X²+4477456X. On the twist, Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. Thus the twist activates nontrivial 2-primary Sha and yields different divisibility profiles across the isogeny.
