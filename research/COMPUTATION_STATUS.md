@@ -1,3 +1,14 @@
+## M-196 Jacobian 2-Selmer basis enumeration
+
+PARI `ell2cover(J)` returns a three-element basis of everywhere locally
+soluble 2-covers, with quartic representatives
+-120x^4-431x^2+196, -8x^4-431x^2+2940, and
+-12x^4-431x^2+1960. The M-196 quartic 2x^4-1724x^2-188160 is not
+coefficient-identical to any representative. No claim is made that this
+identifies its Selmer coordinates; those coordinates and an explicit
+4-covering preimage remain open. The audit passed at
+[run 49164212760](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49164212760).
+
 ## M-197 PARI descent on the M-196 Jacobian
 
 The PARI workflow was extended to compute ellrank on
