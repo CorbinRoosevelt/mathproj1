@@ -67,3 +67,37 @@ This establishes existence of an order-four Sha element, not the full
 structure or order of Sha(J). The preimage beta is proved to exist by
 the exact descent invariant but is not explicitly represented by a
 quartic or 4-covering in this note.
+## Attempt to identify the M-196 class in the 2-Selmer basis
+
+The same PARI run computes `ell2cover(J)`, which returns a basis of
+the everywhere locally soluble 2-covers of J. The basis has three
+quartic representatives:
+
+\[
+y^2=-120x^4-431x^2+196,
+\]
+\[
+y^2=-8x^4-431x^2+2940,
+\]
+\[
+y^2=-12x^4-431x^2+1960.
+\]
+
+The M-196 curve in the affine chart V=1 is
+
+\[
+y^2=2x^4-1724x^2-188160.
+\]
+
+It is not coefficient-identical to any of the three displayed basis
+models. This does **not** mean its class is outside the basis: the basis
+spans the Selmer group, and a different class can be a sum of basis
+classes or have a different quartic representative. The coordinate
+vector of the M-196 class has not yet been computed. In particular,
+this computation does not construct the order-four preimage beta.
+
+The updated PARI run
+[49164212760](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49164212760)
+successfully prints the basis and verifies its size is three. The
+workflow now explicitly fails if PARI emits an interpreter diagnostic;
+this guards against GP syntax errors being silently treated as success.
