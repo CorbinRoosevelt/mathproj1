@@ -98,3 +98,7 @@ For each row, direct factorization confirms (pmid d), (p\equiv1\pmod8), ((\delta
 Each listed (delta) is a nontrivial locally soluble 2-isogeny covering with no rational point. It therefore gives a concrete nontrivial Selmer-to-rational-image obstruction for that elliptic factor. In the ((2,19)) case, combining this with the already completed dual descent determines the factor's rank to be 1.
 
 The table is a finite computational scan, not a theorem that all pairs in the range have been classified, and these factor-level results do not by themselves prove nonexistence of perfect cuboids. The useful new result is the general gcd-squeeze criterion, which can be tested on larger ranges and on further Selmer candidates.
+
+
+A reproducible SymPy scan for the table is committed at
+`scripts/peschmann_gcd_squeeze_scan.py`. Running it over (1\le a<b\le100) returns the 16 rows above.
