@@ -157,3 +157,56 @@ The Magma handbook documents TwoPowerIsogenyDescentRankBound(E,T), a higher 2-po
 https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html
 
 This is the appropriate computational follow-up. The earlier visual resemblance with the class group of Q(sqrt(-30)) remains only a structural observation; no class-group obstruction is claimed here.
+
+
+## 7. Congruence consequences of the reduced quartic
+
+The reduced equation is
+
+    s^2 = 72a^4 + 289a^2b^2 + 200b^4,
+
+where a,b are odd and coprime, and neither is divisible by 3 or 5.
+
+Modulo 3, the right side is zero, so 3 divides s.
+
+Modulo 9, using 3|s and the coefficient reductions 72=0, 289=1, 200=2, we obtain
+
+    0 = b^2(a^2 + 2b^2) (mod 9).
+
+Since 3 does not divide b,
+
+    a^2 = 7b^2 (mod 9).
+
+Modulo 5, the equation becomes
+
+    s^2 = 2a^2(a^2+2b^2) (mod 5).
+
+Since a,b are units modulo 5, checking the two nonzero square classes 1 and 4 shows this is a square only if
+
+    a^2 = b^2 (mod 5).
+
+Combining the last two congruences by the Chinese remainder theorem gives
+
+    a^2 = 16b^2 (mod 45).
+
+Equivalently, 45 divides (a-4b)(a+4b). The two factors are odd and coprime: any common odd prime divides both 8b and 2a, hence divides a and b, impossible; their gcd therefore divides 8 and is odd, so it is 1.
+
+Thus the factors a-4b and a+4b are coprime odd integers whose product is divisible by 45. This is an additional exact restriction on any hypothetical rational point. It does not by itself finish the descent.
+
+## 8. Computation and honest status
+
+The companion script checks the identities and searches:
+- primitive U,V with 0<=U,V<=1000 on the d=2,3,5 quartics;
+- positive odd coprime a,b<=1000, with 3,5 not dividing ab, on the reduced d=2 quartic.
+
+The searches find no points in those boxes. This is computational evidence only, not a proof of insolubility.
+
+The proved result is the implication from a rational point on the d=2 covering to the constrained system above. We have not shown that this system is impossible, so the rank upper bound remains unchanged.
+
+## 9. Higher-descent computational route
+
+The Magma handbook documents TwoPowerIsogenyDescentRankBound(E,T), a higher 2-power isogeny descent using Cassels--Tate and quadratic-form refinements. It is designed for cases where ordinary 2-isogeny descent leaves a rank bound:
+
+https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html
+
+This is the appropriate computational follow-up. The earlier visual resemblance with the class group of Q(sqrt(-30)) remains only a structural observation; no class-group obstruction is claimed here.
