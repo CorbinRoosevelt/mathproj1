@@ -31,13 +31,13 @@ A direct count gives
 \[
 \#E(\mathbb F_{11})=8.
 \]
-Thus the 2-primary subgroup of \(E(\mathbb F_{11})\) is trivial.
+Thus the 2-primary subgroup of \(E(\mathbb F_{11})\) has order 8.
 
 Modulo 23, direct finite-field addition gives
 \[
 \operatorname{ord}(Q\bmod23)=16.
 \]
-At a prime of good reduction p, reduction is injective on rational torsion of order prime to p. Therefore, if Q were torsion, its 2-primary component would inject into \(E(\mathbb F_{11})\), forcing that component to be trivial; but its 2-primary component also injects into \(E(\mathbb F_{23})\), where the reduction of Q has order 16. This is a contradiction.
+At a prime of good reduction p, reduction is injective on rational torsion of order prime to p. Therefore, if Q were torsion, its 2-primary component would inject into \(E(\mathbb F_{11})\), forcing that component to have order at most 8; but its 2-primary component also injects into \(E(\mathbb F_{23})\), where the reduction of Q has order 16. This is a contradiction.
 
 Hence Q is non-torsion, and
 \[
