@@ -1,4 +1,4 @@
-# M-200 — a quadratic twist activates nontrivial 2-primary Sha on the s=4 elliptic quotient
+# M-200 — a quadratic twist activates nontrivial 2-primary Sha at the c=161/289 specialization
 
 **Date:** 2026-12-13  
 **Status:** exact algebraic identification plus PARI/GP 2-descent audit. This is a concrete twist-specific theorem attached to Peschmann's \(s=4\) specialization, not a general theorem about quadratic twists.
@@ -9,7 +9,7 @@ Let
 \[
 E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}
 \]
-be Peschmann's elliptic quotient at \(s=1/4\), equivalent by \(s\leftrightarrow1/s\) to \(s=4\). Let
+be Peschmann's elliptic quotient at (s=1/4), which gives (c=161/289), the same (c)-value used for the repository's fixed (s=4) fibre. The auxiliary parameter (V) changes sign under (s\leftrightarrow1/s), so this note uses the exact (s=1/4) model from Peschmann's code. Let
 \[
 E_2:\quad y^2=x^3+\frac{431}{120}x^2+
 \frac{279841}{57600}x
