@@ -75,3 +75,15 @@ No claim is made that the four classes are globally impossible.
 This is a necessary congruence for the reduced quartic arising from the d=2 covering. It is a local refinement, not an insolubility proof, not an infinite descent, and not a new Mordell–Weil rank determination. The 50,000-bound search recorded in the parent reduction note remains finite evidence only.
 
 A standard-library audit script exhaustively checks the 18 residue classes and the square-residue set modulo 27.
+
+
+## Cross-reference: joint mod-459 sieve
+
+Combining this theorem with the coupled-system restriction in
+[M-194](M194_D2_COUPLED_NORM_MOD17_RATIO_RESTRICTION_2026-12-13.md)
+gives eight possible values of a/b modulo 459 whenever 17 does not divide
+ab:
+`104, 121, 185, 202, 257, 274, 338, 355`.
+The CRT table and its precise exceptional-case qualification are recorded
+in the M-194 note. This is a combination of M-193 and M-194, not a separate
+M-number or a global obstruction.
