@@ -1,3 +1,12 @@
+## M-197 — order-four Sha class from PARI's 2-descent invariant
+
+M-196 constructs a nonzero alpha in Sha(J)[2]. PARI's exact ellrank
+output on J has third entry s=0; the PARI manual identifies s with the
+F_2-rank of Sha(J)[2]/2Sha(J)[4]. Hence alpha=2 beta for some beta
+killed by 4, and beta has exact order 4. The PARI rank interval [0,2]
+is not used for the rank-zero claim, which follows by isogeny to E_A''.
+Exact descent log: workflow run 49162692995. Proof: M197_D2_ORDER_FOUR_SHA_FROM_PARIS_DESCENT_2026-12-13.md.
+
 ## M-196 — nontrivial Sha class from the d=2 covering
 
 M-195 proves the d=2 genus-one covering has no rational point. Explicit
