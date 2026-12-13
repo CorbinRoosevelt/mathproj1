@@ -4,9 +4,17 @@ Date: 2026-12-13
 
 ## Scope and status
 
-This note proves a sharper elementary reduction for the d=2 quartic covering arising in the second 2-isogeny descent on the dual curve. It does **not** prove that the covering has no rational point, does not determine the Mordell--Weil rank of E_A'', and does not improve the established rank upper bound.
+This note proves the reduction from a rational point on the d=2 covering to
+the constrained quartic and coupled norm system below. A subsequent
+coprime-factor argument, recorded as [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md),
+proves that the reduced quartic has no integer solutions. Consequently the
+d=2 covering displayed here has no rational point. This closes this
+particular covering, but does **not** by itself determine the full
+Mordell--Weil rank or prove the perfect-cuboid conjecture.
 
-The companion script scripts/peschmann_s4_d2_covering_audit.py checks the polynomial identities and performs bounded primitive searches. The proofs below are independent of the searches.
+The companion script scripts/peschmann_s4_d2_covering_audit.py checks the
+polynomial identities and performs bounded primitive searches. The proofs
+below are independent of the searches.
 
 ## 1. The covering
 
@@ -259,3 +267,18 @@ descent has yet been extracted from it.
 An optimized C++ search is committed at scripts/peschmann_s4_d2_reduced_search.cpp. Compiled with g++ -O3 -std=c++17 and run with bound 50000, it tested 168,884,071 admissible pairs (a,b) and found zero square values. Here “admissible” means positive odd a,b <= 50000, gcd(a,b)=1, and 3,5 do not divide ab.
 
 This is a materially larger search on the *proved necessary reduced quartic*, not on arbitrary original coordinates. It still does not prove that the quartic has no rational point; a rational point could have larger parameters.
+
+
+## 12. Subsequent closure of the reduced quartic
+
+The quartic at the end of Section 5 factors as
+
+    s^2 = (9a^2+8b^2)(8a^2+25b^2).
+
+The two factors are coprime: their gcd divides 161 by the linear
+combinations 9Q-8P=161b^2 and 25P-8Q=161a^2; neither 7 nor 23 can divide
+either factor, by the quadratic-nonresidue checks in M-195. Hence each
+factor would have to be a square. But 9a^2+8b^2 is 2 modulo 3 because
+3 does not divide b, contradiction. See [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
+for the complete proof and exact finite-field audit. Therefore the d=2
+covering in Section 1 has no rational point.
