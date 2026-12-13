@@ -50,3 +50,15 @@ Y=\delta U N/V^3=-15084160.
 This confirms that the one-dimensional kernel left by the Legendre-symbol matrix in this example is genuinely present in the Kummer image. In particular, the matrix sieve cannot be expected to force the normalized class to be trivial in every parameter pair.
 
 This is only a Kummer-image statement; no rank conclusion is asserted here.
+
+
+## Non-torsion certificate
+
+The prime 23 is a prime of good reduction for this model: the discriminant factor
+\[
+B(A^2-4B),\qquad A=-(197^2+195^2),\quad B=197^2\cdot195^2,
+\]
+is congruent to 8 modulo 23. The reduction of Q is (21,22) and has order 16 in E(F_23), as direct finite-field addition verifies. Reduction is injective on the 2-primary torsion subgroup at a prime of good reduction different from 2. Thus, if Q were rational torsion, its 2-primary component would have order divisible by 16. Mazur's theorem on rational torsion excludes a rational torsion point of order divisible by 16. Hence Q is non-torsion and
+\[
+\operatorname{rank}E(\mathbb Q)\geq1.
+\]
