@@ -19,20 +19,21 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Set up Miniforge
-        uses: conda-forge/setup-miniforge@v1
+      - name: Set up micromamba and install SageMath
+        uses: mamba-org/setup-micromamba@v2
         with:
-          miniforge-version: latest
-          use-mamba: true
-
-      - name: Install SageMath from conda-forge
-        run: mamba create --yes --name sage --channel conda-forge sage python=3.13
+          environment-name: sage
+          create-args: >-
+            sage
+            python=3.13
+          init-shell: bash
+          cache-environment: true
 
       - name: Run enhanced two-descent audit
         shell: bash -el {0}
         run: |
           set -o pipefail
-          conda run --no-capture-output --name sage sage -python scripts/peschmann_s4_eadoubleprime_sage_audit.py 2>&1 | tee sage-elliptic-audit.log
+          micromamba run --name sage sage -python scripts/peschmann_s4_eadoubleprime_sage_audit.py 2>&1 | tee sage-elliptic-audit.log
 
       - name: Upload computation log
         if: always()
