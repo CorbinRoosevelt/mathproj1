@@ -1,0 +1,16 @@
+name: M-191 exact arithmetic audit
+
+on:
+  push:
+    paths:
+      - 'scripts/m191_s4_rank_zero_quartic_audit.py'
+      - '.github/workflows/m191-s4-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  exact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run standard-library exact arithmetic audit
+        run: python3 scripts/m191_s4_rank_zero_quartic_audit.py
