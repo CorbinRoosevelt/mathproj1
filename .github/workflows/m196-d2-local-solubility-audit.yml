@@ -1,0 +1,16 @@
+name: M-196 d=2 everywhere-local torsor audit
+
+on:
+  push:
+    paths:
+      - 'scripts/m196_d2_genus_one_local_solubility_audit.py'
+      - '.github/workflows/m196-d2-local-solubility-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  local-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify discriminant, Jacobian, and local witnesses
+        run: python3 scripts/m196_d2_genus_one_local_solubility_audit.py
