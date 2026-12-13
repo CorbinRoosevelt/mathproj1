@@ -1,0 +1,85 @@
+# Literature and code audit: Peschmann's three 2026 Euler-brick papers
+
+Date: 2026-12-13
+
+## Purpose
+
+This note records a first-pass audit of the directly relevant papers and their public companion repository. It distinguishes proved theorems, finite-fibre results, and computationally bounded evidence. It also records what these papers do not resolve about the project's fixed genus-five T_4 cover and its remaining elliptic factor.
+
+## 1. The three directly relevant papers
+
+### Paper 1 — genus-three reduction and elliptic obstructions
+
+René Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, arXiv:2604.09328 (10 April 2026).
+
+- Reduces a perfect cuboid to a pair of simultaneous quartic square conditions.
+- Constructs the genus-three curve C_A: w^2 = lambda^8 + A lambda^4 + 1, with A=2-4c(s)^2 and s=a/b.
+- Identifies three elliptic quotients E_A, E_A', E_A'' and their Jacobian decomposition up to Q-isogeny.
+- Proves a Kummer-character obstruction on torsion and excludes specified 2-descent classes.
+- Explicitly leaves a residual descent class untreated. It does not compute the genus-five Coleman-Chabauty set or decompose the four-dimensional Prym in the T_4 cover.
+
+Source: https://arxiv.org/abs/2604.09328
+
+### Paper 2 — exponent-one blockers and Mordell-Weil generation
+
+René Peschmann, *Exponent-one blockers and a Mordell-Weil construction of Euler bricks*, arXiv:2605.00573 (1 May 2026).
+
+- Reports an exponent-one prime blocker for every one of 151,575 fully factored Master-Hit records.
+- Reports 1,222,841 further generated Master-Hits across 411 elliptic fibres, for 1,284,670 records total.
+- The Mordell-Weil generation is explicitly bounded. The abstract's finite database claims should not be read as an exhaustive enumeration of all rational points on every fibre or as a global proof of cuboid nonexistence.
+- The public code README says the full PostgreSQL database and factorisation logs are hosted separately; the Git repository contains scripts but not the full database dump.
+
+Source: https://arxiv.org/abs/2605.00573
+
+### Paper 3 — torsion-intersection on 1,072 master-tuple fibres
+
+René Peschmann, *A torsion-intersection proof of perfect-cuboid nonexistence on 1,072 explicit master-tuple fibers*, arXiv:2604.28072 (30 April 2026).
+
+- Proves nonexistence on 1,072 specific (m,n)-fibres among the 2,040 coprime opposite-parity pairs with max(m,n)<=100.
+- The key lemma: for a degree-two quotient H_{m,n}->E_q with rank(E_q(Q))=0 and no rational ramification points, |H_{m,n}(Q)|<=2|E_q(Q)_tors|. Since eight degenerate rational points are known, a quotient with torsion order four forces these to be all the points.
+- For E_3, the quotient is unramified over Q; for E_uV there are four rational ramification points and a refined lift count.
+- Rank zero is certified either by PARI ellrank (2-descent) or, for ambiguous bounds, by exact modular-symbol evaluation of L(E,1)/Omega_E on semistable curves, together with modularity and Kolyvagin. The paper states no GRH or BSD assumption is used for these certificates.
+- This is a substantial unconditional result on finitely many fibres, not a proof for all fibres and not a solution of the global perfect-cuboid conjecture.
+
+Source: https://arxiv.org/abs/2604.28072
+
+## 2. Companion repository audit
+
+Author's public repository:
+https://github.com/renpe/euler-brick-obstructions
+
+The repository contains separate paper1, paper2, and paper3 trees. The paper3 data file `paper3/data/scan_full_M100.jsonl` was fetched and parsed independently:
+- 2,040 records (all coprime opposite-parity pairs in the stated range);
+- 1,072 records marked proven;
+- 827 proven via E_3;
+- 245 proven via E_uV.
+
+This matches the abstract and the body of Paper 3. The shorter `paper3/data/proven_fibers.csv` has 117 rows and corresponds to the earlier M_MAX=50 release described in the repository README; it is not the full M_MAX=100 list.
+
+The main full-scan worker is `paper3/analysis/jh_torsion_full_worker.py`. Its E_3 rank-zero route uses the exact torsion-order criterion. For the refined E_uV route, it calls PARI's `hyperellratpoints` with a height bound and only accepts a lift count when the number of returned affine points plus points at infinity matches the independently computed torsion order. Older exploratory scripts such as `jh_torsion_intersect.sage` use small-height brute force and should not be confused with the later full-worker proof pipeline.
+
+## 3. Relevance to our unresolved s=4 T_4 cover
+
+Our fixed genus-five T_4 specialization has
+[
+J(C_{T_4})\sim E_A\times E_A'\times E_A''\times E_+\times E_-,
+]
+with known ranks 1,1,1,1,0 and the remaining factor
+[
+E_A'': y^2=x(x-49)(x-529),\qquad 0\leq\operatorname{rank}E_A''(\mathbb Q)\leq2.
+]
+
+Paper 3 is highly relevant methodologically: it demonstrates that rank-zero elliptic quotients plus a degree-two map can force a genus-three fibre to have only its degenerate rational points. But its 1,072 certificates are for particular master-tuple fibres. They do not certify rank zero for our fixed E_A''; our exact local-root-number calculation gives W(E_A'')=-1, unlike the rank-zero quotients used in those certificates. Nor does Paper 3 compute the rational points on our genus-five T_4 cover.
+
+Paper 2's large database and blocker phenomenon concern the Master-Hit surface and its boundedly generated records. They may provide useful arithmetic data, but do not directly resolve the fixed E_A'' rank or the genus-five T_4 rational-point problem.
+
+## 4. Concrete next research tasks
+
+1. Reproduce the 1,072-fibre rank-zero and torsion criteria from the public Paper 3 scripts, rather than treating the abstract as a black box.
+2. Derive the exact change of variables between the fixed T_4 genus-five cover and the master-tuple fibre models, if one exists. Do not identify elliptic factors solely because the papers use the same labels E_A'' or E_3.
+3. Search the author's paper1/paper3 scripts and data for any specialization isomorphic or isogenous to the exact model y^2=x(x-49)(x-529). A match must be established by exact invariants or an explicit isogeny, not visual resemblance.
+4. Continue the independent descent on the fixed E_A'', including the surviving d=2,3,5 coverings. The new d=2 gcd reduction is not yet an insolubility proof.
+
+## 5. Status discipline
+
+No global perfect-cuboid nonexistence theorem is claimed. No rank determination for the fixed E_A'' is claimed. The 1,072 Paper 3 fibres are genuine finite-fibre results, and the 1,284,670 Paper 2 Master-Hits are finite computational records. The next step is to test exact model correspondences and reproduce the relevant certificates.
