@@ -1148,3 +1148,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Literature proof audit — Peschmann Theorem 6.2(a)
 - [Exact squareclass counterexample](../PESCHMANN_THEOREM_6_2A_SQUARECLASS_AUDIT_2026-12-12.md) — explicit non-torsion point with δ₃=1 and f(P)=91/289, disproving the paper's intermediate assertion f(P)≡2 mod squares. The stated nonsquare conclusion is not contradicted; its printed proof needs repair.
+
+
+## M-192 — minus-factor 2-adic Kummer congruence
+- [2-adic Kummer congruence](../M-192_MINUS_FACTOR_2ADIC_KUMMER_CONGRUENCE_2026-12-12.md) — every soluble first-isogeny Kummer class has signed representative \(\delta\equiv1\pmod4\), strengthened to modulo eight when one quartic coordinate is even. Combined with the odd-prime local obstruction; necessary condition, not rank determination.
