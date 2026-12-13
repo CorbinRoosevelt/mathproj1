@@ -126,29 +126,31 @@ These three values are pairwise distinct. In particular, the quotient elliptic c
 
 This comparison is a diagnostic, not a proof that D_\pm are not isomorphic to C_A by some entirely different correspondence.
 
-### Exact twist relation between the two same-j quotient factors
+### Exact twist relation between the two same-\(j\) quotient factors
 
-The same-j statement above can be sharpened. At the reciprocal representative \(s=1/4\), Peschmann's Paper 1 companion code uses
+At \(c=161/289\), write \(C=A+2=230400/83521\). The two quartic quotients are
 \[
-E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}.
+E_A':\quad u^2=\eta^4-4\eta^2+C,\qquad
+E_A'':\quad v^2=\sigma^4+4\sigma^2+C.
 \]
-After \(X=x+289/240\),
+The birational transformation \(z=u+\eta^2,\ x=2z-4,\ y=2\eta x\) identifies the Jacobian of \(E_A'\) with
 \[
-y^2=X\left(X-\frac{49}{240}\right)
-       \left(X-\frac{529}{240}\right).
+F_1:\quad y^2=x\left(x+\frac{196}{289}\right)
+                    \left(x+\frac{2116}{289}\right).
 \]
-Putting \(Z=240X\), \(W=240^2y\) gives
+The analogous transformation \(z=v+\sigma^2,\ x=2z+4,\ y=2\sigma x\) identifies the Jacobian of \(E_A''\) with
 \[
-W^2=240\,Z(Z-49)(Z-529).
+E:\quad y^2=x(x-49)(x-529).
 \]
-The Weierstrass model of the other quotient factor already established in the project is
-\[
-E_A'':\quad y^2=Z(Z-49)(Z-529).
-\]
-Thus the two same-j elliptic factors are explicitly quadratic twists by the squareclass \(240=15\), not merely curves with coincidentally equal \(j\)-invariants. The auxiliary \(V\) parameter changes sign under \(s\leftrightarrow1/s\); the calculation here uses the exact reciprocal representative \(s=1/4\) from the published companion code.
+These are quadratic twists by \(-1\): \(F_1\simeq E^{(-1)}\). This sharpens the previous same-\(j\) observation to an exact twist relation between the actual quotient Jacobians.
 
-M-200 adds the arithmetic consequence: the untwisted \(E_A'\) model and a specific 2-isogenous target both have rank zero and Sha[2]=0, whereas the \(15\)-twist \(E_A''\) has \(\Sha(E_A'')[2^\infty]\simeq(\mathbb Z/2)^2\), and its 2-isogenous partner \(J\) has \(\Sha(J)\supseteq(\mathbb Z/4)^2\). See [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+There is a separate model-identification issue in the companion code. Its Weierstrass model
+\[
+F_{\rm code}:\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}
+\]
+is a \(-15\)-twist of the actual \(F_1\), not the quotient Jacobian itself. The exact \(c_6\)-ratio and the rank-one/rank-zero discrepancy are recorded in [M-201](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md).
 
+M-200 adds the arithmetic consequence: the actual \(E_A'\) Jacobian \(F_1\) and its 2-isogenous target \(F_2\) both have rank one and Sha[2]=0, whereas their common \(-1\)-twist \(E,J\) has \(\Sha(E)[2^\infty]\simeq(\mathbb Z/2)^2\) and \(\Sha(J)\supseteq(\mathbb Z/4)^2\). See [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
 
 ## 5. Next proof obligations
 
