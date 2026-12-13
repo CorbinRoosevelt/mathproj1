@@ -1126,3 +1126,8 @@ At a balanced ordinary-edge prime (p\mid v,x_E) (cyclically (u,x_F) or (e,x_G)),
 ## M-178: E1 roots versus secondary Euclid factors
 
 M-148 gives \(r_+r_-=gq_AT\); M-39/M-40 give \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A)\). Their product cancels the master gcd and yields \(r_+r_-(r'-s')(r'+s')=TU_1U_2\). M-156 assigns balanced primes on the A-incident atoms \(v,x_E\) and \(u,x_F\) to one signed secondary factor; balanced \(e,x_G\) primes do not divide the secondary product. All three balanced atoms contribute their cube to \(W\). M-41/M-44 and M-87 give the q_A selectors \(\rho_1\) and \(\tau_p\); M-85/M-86 map these signs into the matching-triangle Euclid factors and show the square-product parity is automatic, but no global law between \(\rho_1\) and \(\tau_p\) is known.
+
+
+## M-201 — Paper 1 quotient model audit
+
+The Paper 1 companion-code Weierstrass model is the quadratic twist by \(d(s)=-s(1-s^2)\) of the actual quartic quotient Jacobian. At \(s=1/4\), actual rank is one and code-model rank is zero. See M-201 for the birational map and exact \(c_6\) comparison; the all-119-pair scan is in workflow run 49181687102.
