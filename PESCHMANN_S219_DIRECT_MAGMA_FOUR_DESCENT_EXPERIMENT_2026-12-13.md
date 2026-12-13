@@ -2,21 +2,19 @@
 
 Date: 2026-12-13
 
-## Why this is the next computation
+## Mathematical target
 
 The remaining question is whether the everywhere-locally-soluble 2-covering
 \[
 C_{17}: y^2=17x^4-260674x^2+998787825
 \]
-lifts to a locally soluble 4-covering of its Jacobian. Magma implements this exact operation as \`FourDescent(C)\` for a genus-one quartic \`C\`. Its documentation states that an empty result means the class has no locally soluble 4-covering above it; a nonempty result supplies the 4-coverings to investigate.
+lifts to a locally soluble 4-covering of its Jacobian. Magma implements this as **FourDescent(C)** for a genus-one quartic **C**. The Magma Handbook says that an empty result means there is no locally soluble 4-covering above the input quartic. A nonempty result supplies 4-coverings to investigate.
 
-This is more direct than first enumerating the entire 2-Selmer group and constructing a Cassels–Tate matrix.
+This is the direct first-lift test; it avoids computing the entire 2-Selmer group and a Cassels–Tate matrix first.
 
-## Reproducible Magma input
+## Minimal reproducible Magma input
 
-Paste the following into the Magma calculator or a local Magma session:
-
-\`\`\`magma
+```magma
 Q := Rationals();
 P<x> := PolynomialRing(Q);
 
@@ -24,46 +22,45 @@ Eprime := EllipticCurve([ Q!0, Q!521348, Q!0, Q!33362176, Q!0 ]);
 f := 17*x^4 - 260674*x^2 + 998787825;
 C := HyperellipticCurve(f);
 
-"Input quartic:";
-C;
-
-"Jacobian of input quartic:";
-J, jacmap := AssociatedEllipticCurve(C);
-J;
-
-"Target dual curve:";
-Eprime;
-
-"Are the Jacobians Q-isomorphic?";
-IsIsomorphic(J, Eprime);
-
 "Four-descent above the class-17 covering:";
 F := FourDescent(C);
 "Number of locally soluble 4-coverings:";
 #F;
+```
 
-"Point searches on the resulting 4-coverings (height bound 100):";
-[ PointsQI(F[i], 100) : i in [1..#F] ];
-\`\`\`
-
-The elliptic curve coefficient list is the long Weierstrass model
+The target elliptic curve is the long Weierstrass model
 \[
-[0,521348,0,33362176,0],
+E':Y^2=X^3+521348X^2+33362176X.
 \]
-i.e. \(Y^2=X^3+521348X^2+33362176X\).
+The quartic's Jacobian is Q-isomorphic to this curve (the classical binary-quartic invariants agree with those of this model's associated genus-one model). The following second-stage code both checks the identification in Magma and searches each returned quadric intersection:
+
+```magma
+for i in [1..#F] do
+    "Four-cover number:", i;
+    _, m := AssociatedEllipticCurve(F[i] : E := Eprime);
+    pts := PointsQI(F[i], 10^4);
+    "Points found on this four-cover:";
+    pts;
+    "Images on Eprime:";
+    [ m(pt) : pt in pts ];
+end for;
+```
+
+Important API correction: **AssociatedEllipticCurve** in this context takes a quadric-intersection curve (the output of **FourDescent**), not the input hyperelliptic quartic. The earlier draft incorrectly called it on the quartic. That diagnostic call has been removed. The handbook's own example uses AssociatedEllipticCurve(S[1] : E:=E) and PointsQI(S[1], B).
 
 ## Interpretation
 
-- If \`#F eq 0\`, the class-17 element is not in the image of Sel4. It therefore gives a nonzero element of
-  \[
-  \Sha(E'/\mathbb Q)[2]/2\Sha(E'/\mathbb Q)[4].
-  \]
-  In particular it is not a rational Kummer class, and the original minus-factor curve has rank 1.
-- If \`#F gt 0\`, the class lifts to Sel4. This alone does **not** prove that the quartic has a rational point: a lift may itself represent a nontrivial 4-primary Sha class. The point searches are the next step. A rational point on one of these 4-coverings maps to a rational point on E' and settles the class as a Mordell–Weil class.
-- If no point is found at height 100, that is only a search failure, not evidence of insolubility. One can increase the bound or continue with an 8-descent / Cassels–Tate computation on the 4-coverings.
+- If **#F eq 0**, the class-17 element is not in the image of Sel4 under Sel4 → Sel2. Hence it is not a rational Kummer class: every rational point class has a preimage under multiplication by 2. Combined with the already-derived dual 2-isogeny Selmer dimension 2 and the first-isogeny alternatives (dimension 1 or 2), this forces rank E(Q)=1 for the (2,19) pair.
+- If **#F gt 0**, the class lifts to Sel4. This alone does **not** prove that the quartic has a rational point: a lift may itself represent a nontrivial 4-primary Sha class. The point searches are the next step. A rational point on one of these 4-coverings maps to a rational point on E' and settles the class as a Mordell–Weil class.
+- If no point is found at height 10^4, that is only a search failure, not evidence of insolubility. One can increase the bound or continue with an 8-descent / Cassels–Tate computation on the 4-coverings.
 
-The \`FourDescent\` and \`PointsQI\` signatures and their intended interpretation are documented in the Magma Handbook, *Mordell–Weil Groups and Descent Methods*, sections “Four-Descent” and “Quadric Intersections”. The handbook also confirms that \`TwoDescent(E)\` returns the locally soluble quartics representing the full 2-Selmer group, should we need the complementary full-Selmer computation.
+The Magma Handbook documents FourDescent(C), its output as intersections of two quadrics, the associated elliptic-curve map, and PointsQI. It also describes 8-descent on these intersections of quadrics as a way to test for locally soluble 2-coverings above a 4-covering.
 
-## Important distinction
+## Execution status
 
-This experiment decides the first lift obstruction, not automatically the rational solubility of C17. The empty/nonempty distinction is mathematically meaningful; finite-height point searches remain heuristic unless an actual point is found or a separate theorem proves nonexistence.
+No Magma execution has been performed in this environment. The input is now aligned with the documented API; the returned count and any point coordinates must be recorded from an actual Magma run. An empty result is a descent conclusion; a failed bounded point search is not.
+
+## References
+
+- Magma Handbook, “Mordell–Weil Groups and Descent Methods,” Four-Descent and Quadric Intersections: https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html
+- Magma Handbook index: https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/index-elliptic-curves-over-q-and-number-fields.html
