@@ -1,7 +1,7 @@
 # M-200 — a quadratic twist activates nontrivial 2-primary Sha at the c=161/289 specialization
 
 **Date:** 2026-12-13  
-**Status:** exact algebraic identification plus PARI/GP 2-descent audit. This is a concrete twist-specific theorem attached to Peschmann's (c=161/289) specialization, not a general theorem about quadratic twists.
+**Status:** exact algebraic identification plus PARI/GP 2-descent audit. This is a concrete twist-specific theorem attached to Peschmann's \(c=161/289\) specialization, not a general theorem about quadratic twists.
 
 ## Theorem
 
@@ -9,7 +9,7 @@ Let
 \[
 E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}
 \]
-be Peschmann's elliptic quotient at (s=1/4), which gives (c=161/289), the same (c)-value used for the repository's fixed (s=4) fibre. The auxiliary parameter (V) changes sign under (s\leftrightarrow1/s), so this note uses the exact (s=1/4) model from Peschmann's code. Let
+be Peschmann's elliptic quotient at \(s=1/4\), which gives \(c=161/289\), the same (c)-value used for the repository's fixed \(s=4\) fibre. The auxiliary parameter \(V\) changes sign under (s\leftrightarrow1/s), so this note uses the exact \(s=1/4\) model from Peschmann's code. Let
 \[
 E_2:\quad y^2=x^3+\frac{431}{120}x^2+
 \frac{279841}{57600}x
@@ -106,7 +106,7 @@ y^2=x^3+3448x^2+4477456x,
 \]
 which is \(J\). Since \(960/240=4\) is a square, both are twists by the same squareclass \(15\).
 
-This verifies the relationship by explicit equations, not merely by matching \(j\)-invariants.
+The curve \(E\) is the \(E_A''\) rank-zero factor in the repository's fixed-\(s=4\) genus-five decomposition. Thus the same-\(j\) relationship between the two genus-three elliptic quotients \(E_A'\) and \(E_A''\), recorded in the project's Klein-four quotient note, is sharpened here to an exact quadratic-twist identification by squareclass \(15\). This is an explicit model calculation, not merely a \(j\)-invariant match.
 
 ## 3. Exact descent invariants
 
