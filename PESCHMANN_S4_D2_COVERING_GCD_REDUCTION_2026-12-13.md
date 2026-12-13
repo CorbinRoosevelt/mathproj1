@@ -148,7 +148,7 @@ Comparing sum and difference gives the further necessary conditions
     mn = 2r0 = 2|5b^2-3a^2|,
     |n^2 - 2m^2| = 46V = 46ab.
 
-This is a second, independent factorisation squeeze. It is not yet an infinite descent, but it converts the quartic point problem into a tightly constrained simultaneous system.
+This is a second, independent factorisation squeeze. At the time this section was written, it was not yet an infinite descent; M-195 subsequently proves the reduced quartic impossible directly, so the coupled system has no solutions either.
 
 ## 7. Computation and honest status
 
@@ -158,7 +158,7 @@ The companion script checks the identities and searches:
 
 The searches find no points in those boxes. This is computational evidence only, not a proof of insolubility.
 
-The proved result is the implication from a rational point on the d=2 covering to the constrained system above. We have not shown that this system is impossible, so the rank upper bound remains unchanged.
+The proved result is the implication from a rational point on the d=2 covering to the constrained system above. The original note did not yet rule out this system. M-195 now does so via the coprime-factor split in Section 12; the full Mordell--Weil rank and the perfect-cuboid conjecture remain separate questions.
 
 ## 8. Higher-descent computational route
 
