@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Exact exhaustive F_17 audit for M-194.
+
+The coupled d=2 covering system gives
+    m*k = +/- (5*b^2 - 3*a^2),
+    2*k^2 - m^2 = +/- 23*a*b.
+For 17 not dividing a*b, set r=a/b, x=m^2/b^2,
+y=2*k^2/b^2 in F_17. Then x,y are squares (2 is a square mod 17),
+xy=2(5-3r^2)^2, and y-x=+/-23r.
+"""
+P = 17
+squares = sorted({x*x % P for x in range(P)})
+twice_squares = sorted({2*x*x % P for x in range(P)})
+survivors = {}
+for r in range(1, P):
+    witnesses = []
+    for x in squares:
+        for y in twice_squares:
+            product_ok = (x*y - 2*(5 - 3*r*r)**2) % P == 0
+            difference_ok = ((y-x-23*r) % P == 0 or
+                             (y-x+23*r) % P == 0)
+            if product_ok and difference_ok:
+                witnesses.append((x, y))
+    if witnesses:
+        survivors[r] = sorted(set(witnesses))
+
+assert squares == [0, 1, 2, 4, 8, 9, 13, 15, 16]
+assert twice_squares == squares
+expected = {
+    2: [(1, 13), (4, 16), (13, 1), (16, 4)],
+    15: [(1, 13), (4, 16), (13, 1), (16, 4)],
+}
+assert survivors == expected, survivors
+
+print("F_17 square set:", squares)
+for r, pairs in sorted(survivors.items()):
+    print(f"r={r}: (x,y)={pairs}")
+print("M-194 residue audit: PASS")
