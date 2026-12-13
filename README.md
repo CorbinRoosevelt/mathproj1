@@ -1,3 +1,14 @@
+## M-194 / M-193 combined local sieve
+
+Combining the coupled mod-17 restriction with the reduced-quartic mod-27
+refinement gives eight possible values of a/b modulo 459, provided
+17 does not divide ab: 104, 121, 185, 202, 257, 274, 338, 355.
+This is a CRT corollary of the two results, not a new obstruction.
+
+- [Joint CRT table and qualifications](M194_D2_COUPLED_NORM_MOD17_RATIO_RESTRICTION_2026-12-13.md#joint-mod-459-consequence-with-m-193)
+
+---
+
 ## M-194 — mod-17 ratio restriction from the coupled d=2 norm system
 
 The coupled equations (mk=\pm(5b^2-3a^2)) and (2k^2-m^2=\pm23ab)
