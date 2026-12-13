@@ -119,7 +119,9 @@ Both C,D are positive even integers, and
 
 We have gcd(s,V)=1: if a prime divides both, the equation s^2=8r0^2+529V^2 forces it to divide r0 (the prime 2 is impossible since V is odd), contradicting gcd(r0,V)=1.
 
-If an odd prime divides both C and D, it divides 46V and s. This contradicts gcd(s,V)=1, including at p=23. Hence gcd(C,D) is a power of 2. Since both are even and D-C has 2-adic valuation exactly 1,
+There is one exceptional prime in the difference D-C=46V, namely 23, so gcd(s,V)=1 alone does not dispose of it. We prove separately that 23 does not divide s. If 23 divides s, then the second equation gives 23|r0. The first then gives u^2 = 60V^2 = 14V^2 (mod 23). Since 14 is a quadratic nonresidue modulo 23, this forces 23|V, and then 23|u, contradicting gcd(u,V)=1. Thus 23 does not divide s.
+
+If an odd prime p divides both C and D, it divides 2s=C+D. For p=23 this contradicts 23 not dividing s. For p≠23, it also divides D-C=46V, hence V, and then contradicts gcd(s,V)=1. Therefore gcd(C,D) has no odd prime factor and is a power of 2. Since both are even and D-C has 2-adic valuation exactly 1,
 
     gcd(C,D)=2.
 
