@@ -1128,5 +1128,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 | `E1_SECONDARY_EUCLID_GLOBAL_PRODUCT_BRIDGE_2026-12-11.md` | M-178 global E1-root / secondary-Euclid product identity, corrected A-incident balanced selectors, and q_A three-network sign map via M-85/M-86/M-87 | M-40, M-41/M-44, M-79, M-85, M-86, M-87, M-117, M-141, M-142, M-148, M-154, M-156, M-164, M-171, M-172, M-177 |
 
+## M-190 — Shared-coefficient norm factorization
+- [Proof note](../M190_SHARED_COEFFICIENT_NORM_FACTOR_SQUARE_TWICE_SQUARE_2026-12-12.md) — proves a compatible factorization of the linked norms in Z[√−2] and the necessary alternative that one of m=b+c or n=b+c+2α is a square or twice a square. No contradiction.
+
 ## M-189 — Gap-variable linked quadratic norms
-- [Exploratory note](../M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable reformulation, linked norm identities in Z[√−2], and the unresolved simultaneous square-condition/factor-allocation question. No descent or nonexistence conclusion.
+- [Corrected exploratory note](../M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable equations and linked norm identities; corrects the earlier overclaim by retaining only gcd(α,b,c)=1, not pairwise coprimality.
