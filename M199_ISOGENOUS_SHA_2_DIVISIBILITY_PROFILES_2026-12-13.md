@@ -130,7 +130,7 @@ and the elliptic quotient
 \[
 E_A':\quad y^2=x^3+\frac{2}{V}x^2-x-\frac{2}{V}.
 \]
-At \(s=1/4\) (equivalent under \(s\mapsto1/s\) to \(s=4\)),
+At \(s=1/4\), which gives the same (c=161/289) as the fixed (s=4) fibre. The auxiliary parameter (V) changes sign under (s\mapsto1/s), so this is specifically the (s=1/4) model used in Peschmann's code, not an assertion that the two displayed (E_A') equations are identical. At this value,
 \[
 c=\frac{161}{289},\qquad V=\frac{480}{289},
 \]
