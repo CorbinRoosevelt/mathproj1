@@ -1,6 +1,6 @@
-## M-191 — Pairwise-coprime squarefree kernels divide the body diagonal
+## Gap-variable squarefree-kernel / common-hypotenuse crosswalk
 
-- [Proof note](M191_PAIRWISE_COPRIME_SQUAREFREE_KERNELS_DIVIDE_D_2026-12-12.md) — proves the squarefree kernels of \(\alpha,b,c\) are pairwise coprime, supported only on primes \(1\bmod4\), and their product divides \(D\). Uses the joint gcd only; no pairwise edge-coprimality assumption and no nonexistence conclusion.
+- [Crosswalk note](GAP_VARIABLE_SQUAREFREE_KERNEL_COMMON_HYPOTENUSE_CROSSWALK_2026-12-12.md) — identifies the squarefree kernels of \(\alpha,b,c\) with the squarefree parts of M-188's three common-hypotenuse gcd scales. The pairwise-coprime divisor result is a corollary of M-188, not a new obstruction.
 
 ## M-190 — Compatible norm allocation / linked-norm tautology
 
