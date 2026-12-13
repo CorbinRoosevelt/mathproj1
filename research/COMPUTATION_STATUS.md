@@ -16,7 +16,7 @@ The PARI script prints ellrank(E)=[0,0,2,[]] for E:y²=x(x−49)(x−529) and el
 - E: [T,C,S,s,dim(2 Sha[4])] = [2,4,2,2,0];
 - J: [T,C,S,s,dim(2 Sha[4])] = [1,3,2,0,2].
 
-This proves equal Sha[2] dimension 2 but 2 Sha(E)[4]=0 and 2 Sha(J)[4]=Sha(J)[2]. The 2-isogeny is given by E_A'' ≅ E0:y²=x³−1724x²−376320x followed by the standard quotient isogeny to J. The updated script and exact outputs are checked by [successful PARI workflow run 49178208532](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49178208532). The log confirms E Sha data [2,4,2,2,0] and J Sha data [1,3,2,0,2], with no PARI diagnostics. Since 2 Sha(E)[4]=0, the entire 2-primary subgroup of Sha(E) is (Z/2)^2; since 2 Sha(J)[4]=Sha(J)[2], Sha(J) contains (Z/4)^2.
+This proves equal Sha[2] dimension 2 but 2 Sha(E)[4]=0 and 2 Sha(J)[4]=Sha(J)[2]. The 2-isogeny is given by E_A'' ≅ E0:y²=x³−1724x²−376320x followed by the standard quotient isogeny to J. The updated script and exact outputs are checked by [successful PARI workflow run 49181330183](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183). The log confirms E Sha data [2,4,2,2,0] and J Sha data [1,3,2,0,2], with no PARI diagnostics. Since 2 Sha(E)[4]=0, the entire 2-primary subgroup of Sha(E) is (Z/2)^2; since 2 Sha(J)[4]=Sha(J)[2], Sha(J) contains (Z/4)^2.
 ## M-196 Jacobian 2-Selmer basis enumeration
 
 PARI `ell2cover(J)` returns a three-element basis of everywhere locally
