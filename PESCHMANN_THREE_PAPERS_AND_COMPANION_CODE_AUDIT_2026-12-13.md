@@ -173,3 +173,9 @@ The degree-5 polynomial is degree 6, as expected for the classical prime-level m
 Combining Sections 6 and 7, no Paper 3 quotient curve is Q-isomorphic to (E_A''), and no such curve is the target of a rational cyclic isogeny of prime degree 2, 3, or 5 from (E_A'').
 
 This is **not** a complete Q-isogeny-class exclusion. It does not test other prime degrees; nor does it rule out a Q-isogeny whose kernel is non-cyclic and does not admit a rational subgroup of prime order. No rank certificate from Paper 3 can therefore be transferred to our curve on the basis of this work. The exact modular-polynomial factorisations are arithmetic computations, not a rank computation.
+
+
+## Superseding rank certificate (2026-12-13)
+
+The earlier notes about the root number of E_A'' and the absence of a rank certificate are superseded. An exact PARI/GP 2-descent on the minimal model [1,-144,0,1548,396] returned [0,0,2,[]] (both effort 0 and effort 10), proving rank E_A''(Q)=0 unconditionally. PARI computes global root number +1. The reproducible workflow and full evidence are in
+PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md.
