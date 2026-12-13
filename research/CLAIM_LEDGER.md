@@ -1,6 +1,6 @@
 ## M-200 — quadratic twist activates 2-primary Sha on the s=4 Peschmann quotient
 
-**Result.** The untwisted Peschmann specialization E_A': y²=x³+(289/240)x²−x−289/240 and its explicit 2-isogenous target E₂: y²=x³+(431/120)x²+(279841/57600)x both have rank zero and Sha[2]=0 by exact PARI outputs [0,0,0,[]]. Twisting both by the common squareclass 15 gives the M-199 pair E,J. The twist pair has
+**Result.** The untwisted Peschmann s=1/4 specialization (same c=161/289 as the fixed s=4 fibre) E_A': y²=x³+(289/240)x²−x−289/240 and its explicit 2-isogenous target E₂: y²=x³+(431/120)x²+(279841/57600)x both have rank zero and Sha[2]=0 by exact PARI outputs [0,0,0,[]]. Twisting both by the common squareclass 15 gives the M-199 pair E,J. The twist pair has
 [
 Sha(E)[2^infty]simeq(mathbb Z/2mathbb Z)^2,qquad
 2Sha(J)[4]=Sha(J)[2]simeq(mathbb Z/2mathbb Z)^2.
