@@ -130,3 +130,46 @@ The last two are negative, while \(\lambda_{m,n}>0\). None of the first four is 
 **Limit:** this j-invariant argument does not exclude Q-isogeny. Different j-invariants can occur in the same isogeny class, and rank is preserved under Q-isogeny. The next meaningful comparison is therefore an isogeny-class test (for example via conductors and explicit rational isogenies), not another search for an identical model. It also does not address the Paper 3 \(E_{uV}\) quotient.
 
 The quartic/Jacobian calculation above is the standard binary-quartic invariant calculation; it should be retained as a derivation, not mistaken for an isogeny computation.
+
+
+## 7. Small-prime rational-isogeny tests against both Paper 3 quotient families
+
+The preceding Legendre-parameter calculation applies to **both** Paper 3 elliptic quotient families, not just (E_3). The (E_{uV}) quartic has the corresponding form
+\[
+V^2=(V_2^2u^2-4U_2^2)(W_2^2u^2-4U_2^2).
+\]
+Changing the common sign of the constant term changes the signs of the two nonzero Jacobian 2-torsion roots together, but not their ratio. Thus both quotient families have the same (j)-invariant family, parametrised by a rational Legendre parameter (t^4), up to the six Legendre transformations. In particular, the preceding direct-isomorphism exclusion covers (E_{uV}) as well.
+
+I then tested whether our fixed curve could be connected to any member of either family by a **rational cyclic isogeny of prime degree 2, 3, or 5**. For a rational cyclic ℓ-isogeny, the target j-invariant must be a rational root of the classical modular polynomial \(\Phi_\ell(j_0,Y)\), where
+\[
+j_0=16840406336564161/604708416900.
+\]
+The modular-polynomial tables used for the degree-5 calculation are the public tables maintained by Andrew Sutherland at MIT (the page documents the coefficient-file convention and construction references): https://math.mit.edu/~drew/ClassicalModPolys.html.
+
+### Degree 2
+
+The three rational 2-isogeny quotients of (E_A'') have j-invariants
+\[
+\frac{65553197996161}{20996010000},\quad
+\frac{898045580910239}{115117148363070},\quad
+\frac{67176973097223766561}{91487391870}.
+\]
+For the first, the six rational Legendre parameters are
+\[
+225/64,\ -161/64,\ 225/161,\ -64/161,\ 161/225,\ 64/225.
+\]
+None is a rational fourth power: the positive values have prime valuations not all divisible by four, and the negative values cannot be fourth powers. For each of the other two quotient j-invariants, the degree-six Legendre equation factors as three irreducible quadratics over \(\mathbb Q\), so there is no rational Legendre parameter at all. Hence none of the three 2-isogenous quotients is Q-isomorphic to a member of either Paper 3 family.
+
+### Degrees 3 and 5
+
+Exact substitution and factorisation over \(\mathbb Q\) gives:
+- \(\Phi_3(j_0,Y)\) is irreducible of degree 4 in \(Y\);
+- \(\Phi_5(j_0,Y)\) is irreducible of degree 5 in \(Y\).
+
+Neither polynomial has a rational root. Therefore there is no rational cyclic 3-isogeny or rational cyclic 5-isogeny from (E_A'') to a member of either Paper 3 quotient family.
+
+### Scope of this conclusion
+
+Combining Sections 6 and 7, no Paper 3 quotient curve is Q-isomorphic to (E_A''), and no such curve is the target of a rational cyclic isogeny of prime degree 2, 3, or 5 from (E_A'').
+
+This is **not** a complete Q-isogeny-class exclusion. It does not test other prime degrees; nor does it rule out a Q-isogeny whose kernel is non-cyclic and does not admit a rational subgroup of prime order. No rank certificate from Paper 3 can therefore be transferred to our curve on the basis of this work. The exact modular-polynomial factorisations are arithmetic computations, not a rank computation.
