@@ -1,3 +1,11 @@
+## M-196 local-solubility regression
+
+The M-196 script verifies the quartic discriminant factorization, the
+Jacobian coefficients, and the explicit local evaluations at 2,3,5,7,23.
+The infinite family of good primes is handled mathematically by the
+Hasse bound, not by finite computation. CI passed at run
+[49162431767](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162431767).
+
 ## M-195 exact coprime-factor audit
 
 The new `scripts/m195_d2_factor_coprimality_audit.py` verifies the quartic
