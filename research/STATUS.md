@@ -1,3 +1,9 @@
+## Literature scan — master-tuple tail (2026-12-12)
+
+The three-coupled-Pythagorean restart is subsumed by Peschmann's complete two-Euclid-pair master-tuple parametrization; M-191 is only a useful gcd crosswalk. Peschmann claims 1,072 fibres with max(m,n)≤100; Cipollini claims the remaining 968, but an external machine review identifies the deferred all-order p-adic tail bound as a load-bearing audit target for 52 fibres. Yi Yu's new prime-cofactor edge bound and Shuma Sato's Bombieri–Lang/low-genus curve classification are AI-assisted and unaudited here. The unbounded master-fibre tail remains the actual arithmetic frontier.
+
+Literature note: [master-tuple tail scan](../LITERATURE_SCAN_MASTER_TUPLE_TAIL_2026-12-12.md).
+
 ## M-191 — three odd-edge Euclid-product gcd trident
 
 For the three primitive odd-edge triangles, write their Euclid pairs as ((r,s),(p,q),(m,n)). M-188 gives (rs=gb/d_b), (pq=gc/d_c), (mn=gk/d_k), where ((b,c,k)) is primitive Pythagorean and hence pairwise coprime. Therefore
