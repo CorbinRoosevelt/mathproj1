@@ -110,6 +110,19 @@ therefore reads
 \]
 which is exactly the standard master condition (B^2+C^2=G^2), divided by four. Thus the three-pair presentation is not a competing parametrization: it is Peschmann's complete two-pair master tuple, together with the Euclid parametrization of the space-diagonal triangle. The third pair records the square root of the master condition in a second way; it does not create an independent degree of freedom.
 
+
+### Refinement: the third scale is the master gcd's (G)-part
+
+In the master-tuple notation above, put (q_A=gcd(a,G)), where (G^2=B^2+C^2). Then
+\[
+\boxed{d_k=q_A=\gcd(h,G),\qquad \ell=\frac{h}{q_A}.}
+\]
+Indeed, if a prime divided (u_1) and (G), then it would divide (C=u_1V_2) and (G), hence (B=V_1u_2); since (gcd(u_1,u_2)=1), it would divide (V_1), contradicting (gcd(U_1,V_1)=1) and (u_1\mid U_1). Thus (gcd(u_1,G)=1), and symmetrically (gcd(u_2,G)=1). Therefore
+\[
+\gcd(a,G)=\gcd(hu_1u_2,G)=\gcd(h,G).
+\]
+M-188 gives (d_k=\gcd(a,G)=\gcd(a,k)), and (a/(d_bd_cd_k)=h/q_A). This makes the relation between M-188's five-factor split and the standard master-tuple gcd explicit: the two first odd-edge gcds remove (u_2,u_1), while the third removes precisely the (G)-supported part (q_A) of (h).
+
 ## 5. Relation to existing parametrizations and limits
 
 Peschmann's 2026 master-tuple reduction parametrizes every primitive Euler brick using two coprime opposite-parity Euclid pairs and imposes a third Pythagorean square condition (arXiv:2604.28072, Theorem 1.2 and §1.2). Thus the existence of a two-pair master parametrization is established prior art. M-191 does not replace it or provide a new parametrization of all bricks; it records the exact common-gcd organization when all three odd-edge triangles are parametrized at once.
