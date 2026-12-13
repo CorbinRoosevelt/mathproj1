@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/sage-elliptic-audit.yml"
+      - "scripts/peschmann_s4_eadoubleprime_sage_audit.py"
   workflow_dispatch:
 
 permissions:
