@@ -158,7 +158,7 @@ Its twist by \(960=4\cdot240\), the same quadratic twist class, is
 \[
 Y^2=X^3+3448X^2+4477456X,
 \]
-which is exactly \(J\). Therefore M-199 studies the common quadratic twist by \(15\) of Peschmann's \(s=4\) \(E_A'\) specialization and its explicit rational 2-isogenous target.
+which is exactly \(J\). Therefore M-199 studies the common quadratic twist by \(15\) of Peschmann's (s=1/4) (E_A') model and its explicit rational 2-isogenous target.
 
 The same audit also checks the untwisted Peschmann models and their 2-isogenous pair. Both have exact PARI output
 \[
@@ -195,6 +195,6 @@ References:
 
 ## 6. Reproducibility and scope
 
-The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints the exact descent outputs for the M-199 twist pair and for the untwisted Peschmann s=4 pair, including both j-invariant matches and the derived Sha[2] dimensions. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361.
+The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints the exact descent outputs for the M-199 twist pair and for the untwisted Peschmann s=1/4 pair, including both j-invariant matches and the derived Sha[2] dimensions. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361.
 
 This result concerns one explicit isogeny class and its 2-primary Sha filtration. It is not a perfect-cuboid nonexistence theorem, does not determine the full Sha groups, and does not imply that Sha is invariant under isogeny. In fact, the contrasting filtrations are a concrete illustration that the 2-primary group structure can look quite different on isogenous models.
