@@ -1,0 +1,16 @@
+name: M-193 mod-27 covering audit
+
+on:
+  push:
+    paths:
+      - 'scripts/m193_d2_mod27_audit.py'
+      - '.github/workflows/m193-d2-mod27-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  residue-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exhaust all unit residues modulo 27
+        run: python3 scripts/m193_d2_mod27_audit.py
