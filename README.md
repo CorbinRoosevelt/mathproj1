@@ -1,3 +1,21 @@
+## M-195 — coprime factor split closes the reduced d=2 quartic
+
+The reduced quartic factors as
+\(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
+161; quadratic-nonresidue checks modulo 7 and 23 show they are coprime.
+Each would therefore have to be a square, but the first is 2 modulo 3
+because 3 does not divide b. Contradiction.
+
+**Consequence:** the reduced quartic has no integer solutions, and the
+parent reduction therefore proves that the d=2 covering has no rational
+points. This closes that covering only; it is not a perfect-cuboid proof
+or a complete Mordell-Weil rank determination.
+
+- [M-195 proof note](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
+- [Finite-field audit script](scripts/m195_d2_factor_coprimality_audit.py); [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49161499212)
+
+---
+
 ## M-194 / M-193 combined local sieve
 
 Combining the coupled mod-17 restriction with the reduced-quartic mod-27
@@ -23,11 +41,11 @@ local restriction, not a contradiction.
 
 ## M-193 — mod-27 refinement of the reduced d=2 covering
 
-Any positive odd coprime solution of the reduced d=2 quartic
+The reduced d=2 quartic is now proved insoluble by M-195. Its earlier local refinement remains valid: any positive odd coprime solution, if one existed, would have
 \(s^2=72a^4+289a^2b^2+200b^4\), with \(3\nmid ab\), must satisfy
 \(ab^{-1}\equiv4,13,14,23\pmod{27}\). This sharpens the earlier mod-9
 condition \(a^2\equiv7b^2\pmod9\) by eliminating two of its six unit lifts.
-It is a necessary local condition only, not an insolubility proof.
+The mod-27 statement is a necessary local refinement; M-195 supplies the separate global factor-coprimality contradiction.
 
 - [M-193 proof note](M193_D2_COVERING_MOD27_RATIO_REFINEMENT_2026-12-13.md)
 - [Exact residue audit](scripts/m193_d2_mod27_audit.py); [CI workflow](.github/workflows/m193-d2-mod27-audit.yml)
