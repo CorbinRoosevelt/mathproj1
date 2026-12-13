@@ -52,13 +52,18 @@ This confirms that the one-dimensional kernel left by the Legendre-symbol matrix
 This is only a Kummer-image statement; no rank conclusion is asserted here.
 
 
-## Non-torsion certificate
+## Non-torsion certificate (corrected)
 
-The prime 23 is a prime of good reduction for this model: the discriminant factor
+The reductions at 11 and 23 are both good. Direct point counting gives
 \[
-B(A^2-4B),\qquad A=-(197^2+195^2),\quad B=197^2\cdot195^2,
+\#E(\mathbb F_{11})=27,
 \]
-is congruent to 8 modulo 23. The reduction of Q is (21,22) and has order 16 in E(F_23), as direct finite-field addition verifies. Reduction is injective on the 2-primary torsion subgroup at a prime of good reduction different from 2. Thus, if Q were rational torsion, its 2-primary component would have order divisible by 16. Mazur's theorem on rational torsion excludes a rational torsion point of order divisible by 16. Hence Q is non-torsion and
+so the 2-primary subgroup at 11 is trivial. Direct finite-field addition gives
+\[
+\operatorname{ord}(Q\bmod23)=16.
+\]
+If Q were rational torsion, its 2-primary component would inject under reduction at both good primes (since both primes are odd). The first reduction forces that component to be trivial, while the second forces it to have order divisible by 16, a contradiction. Thus Q is non-torsion and
 \[
 \operatorname{rank}E(\mathbb Q)\geq1.
 \]
+See the companion correction note for the explicit correction to the earlier invalid Mazur inference.
