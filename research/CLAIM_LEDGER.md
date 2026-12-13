@@ -184,3 +184,25 @@ Primary note: [M-180](../SINGLETON_B_TO_FIFTH_HALF_WEIGHTED_SIGN_ROUTING_THEOREM
 
 Every odd prime dividing \(D\) is absent from all three primitive matching hypotenuses and occurs in exactly two or three primitive body hypotenuses. Three-fold occupancy is equivalent to divisibility of \(T\); two-fold occupancy identifies the missing body representation. Exact prime-incidence synthesis of M-116/M-117 and the physical support decoder. Full proof: [M-119](../SIX_TRIANGLE_DIAGONAL_PRIME_ISOLATION_THEOREM_2026-12-11.md).
 
+
+
+## M-201 — companion-code Weierstrass model is a twist of the actual quartic quotient
+
+**Finding.** The actual Jacobian of Peschmann's quartic \(E_A':u^2=\eta^4-4\eta^2+(A+2)\) is, for \(V=8s(1-s^2)/(1+s^2)^2\),
+\[
+F_{\rm actual}:y^2=x^3+8x^2+(16-4V^2)x.
+\]
+The Paper 1 companion script uses
+\[
+F_{\rm code}:y^2=x^3+(2/V)x^2-x-2/V.
+\]
+They have the same \(j\), but
+\[
+c_6(F_{\rm code})/c_6(F_{\rm actual})=-1/(8V^3)
+\sim -s(1-s^2)
+\]
+modulo rational squares. Thus the code model is a nontrivial quadratic twist of the actual quotient for every rational \(0<s<1\).
+
+At \(s=1/4\), PARI gives rank one for the actual quotient, with point \((-4,1920/289)\), and rank zero for the code model. The actual 2-isogenous target likewise has rank one, while the code target has rank zero. The paper's main nonexistence theorem is not refuted; its rank scan is computational evidence, not the unconditional proof.
+
+Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181330183. Full 119-pair scan: [workflow run 49181687102](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181687102), pending log review.
