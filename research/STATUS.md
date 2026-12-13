@@ -1,3 +1,13 @@
+## M-191 — three odd-edge Euclid-product gcd trident
+
+For the three primitive odd-edge triangles, write their Euclid pairs as ((r,s),(p,q),(m,n)). M-188 gives (rs=gb/d_b), (pq=gc/d_c), (mn=gk/d_k), where ((b,c,k)) is primitive Pythagorean and hence pairwise coprime. Therefore
+\[
+\gcd(rs,pq)=\gcd(rs,mn)=\gcd(pq,mn)=g,
+\]
+and (rs/g,pq/g,mn/g) are pairwise coprime. A prime outside (g) occurs in at most one product; a prime dividing (g) selects one coordinate in each Euclid pair, with any excess valuation confined to at most one product. This is an exact organizational corollary, not a new obstruction.
+
+Proof: [M-191](../THREE_ODD_EDGE_EUCLID_PRODUCT_GCD_TRIDENT_2026-12-12.md).
+
 ## M-187 — exceptional common-prime Jacobi condition
 
 Global Hilbert reciprocity, now including M-186's common-prime leading-unit factors, initially appears to force
