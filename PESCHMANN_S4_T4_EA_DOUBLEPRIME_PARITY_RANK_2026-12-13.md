@@ -1,3 +1,5 @@
+> **SUPERSEDED BY AN EXACT RANK COMPUTATION (2026-12-13).** The claimed root number -1 and the resulting parity discussion below contain an incorrect 2-adic local-root-number calculation. On the explicit minimal model [1,-144,0,1548,396], PARI/GP 2.17.3 gives global root number +1 and exact 2-descent output [0,0,2,[]], proving rank E_A''(Q)=0. See [the exact rank certificate](PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md) and [the successful reproducible workflow](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49157175238). The historical analysis below is retained for audit only; its root-number and unresolved-rank conclusions must not be used.
+
 # Remaining s=4 elliptic factor: twist relation and root-number parity
 
 Date: 2026-12-13
