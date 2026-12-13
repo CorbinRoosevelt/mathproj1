@@ -62,7 +62,7 @@ so the 2-primary subgroup at 11 is trivial. Direct finite-field addition gives
 \[
 \operatorname{ord}(Q\bmod23)=16.
 \]
-If Q were rational torsion, its 2-primary component would inject under reduction at both good primes (since both primes are odd). The first reduction forces that component to be trivial, while the second forces it to have order divisible by 16, a contradiction. Thus Q is non-torsion and
+If Q were rational torsion, its 2-primary component would inject under reduction at both good primes (since both primes are odd). The first reduction forces that component to have order at most 8, while the second forces it to have order at least 16, a contradiction. Thus Q is non-torsion and
 \[
 \operatorname{rank}E(\mathbb Q)\geq1.
 \]
