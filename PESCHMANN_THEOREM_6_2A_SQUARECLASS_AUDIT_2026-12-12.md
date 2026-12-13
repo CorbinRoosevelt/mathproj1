@@ -46,11 +46,17 @@ x-2=-30\left(\frac{4}{13}\right)^2,
 \[
 x+A=-30\left(\frac{196}{3757}\right)^2.
 \]
-Therefore the signed squarefree descent representatives are
+In the natural Kummer squareclass group \(\mathbb Q^*/\mathbb Q^{*2}\), the three classes are
 \[
-\delta_1=\delta_2=-30,\qquad \delta_3=1.
+[x+A]=[x-2]=[-30],\qquad [x+2]=[1].
 \]
-The point satisfies the hypothesis \(\delta_3=1\).
+Thus the natural rational-squareclass interpretation gives \((\delta_1,\delta_2,\delta_3)=(-30,-30,1)\).
+
+**Important definitional caveat.** The paper's concrete definition says to write \(x=u/v^2\) in lowest terms and take the squarefree part of the *integer* \(v^2(x-r_i)\). Here the reduced denominator of \(x\) gives \(v=13\), but
+\[
+ v^2(x+A)=-\frac{1152480}{83521}
+\]
+is not an integer. So this point does **not** satisfy that literal integer-valued recipe for \(\delta_1\). The paper's preceding description of the descent map as a triple in \(\mathbb Q^*/\mathbb Q^{*2}\) naturally supports the rational-squareclass interpretation, but the displayed integer recipe is not valid for this specialization and point. Consequently, this example is a counterexample to the algebraic inference from the three rational squareclasses, but should not be presented as a fully unconditional counterexample to Theorem 6.2(a) under its literal integer definition until that definitional issue is resolved.
 
 Its function value is
 \[
