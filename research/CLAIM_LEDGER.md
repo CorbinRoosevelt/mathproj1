@@ -1,3 +1,23 @@
+## M-195 — coprime factor split closes the reduced d=2 quartic
+
+**Result.** The reduced quartic factors as
+\(s^2=(9a^2+8b^2)(8a^2+25b^2)\). The two factors have gcd dividing
+161, and neither 7 nor 23 can divide either factor by the exact
+quadratic-nonresidue checks modulo those primes. They are therefore
+coprime and each must be a square. But 9a^2+8b^2 is 2 modulo 3 when
+3 does not divide b, contradiction.
+
+**Consequence.** The reduced quartic has no integer solutions. The parent
+gcd reduction therefore proves that the d=2 covering
+\(N^2=2(U^2-960V^2)(U^2+98V^2)\) has no rational points. This closes
+that covering only; it does not prove the perfect-cuboid conjecture or
+determine the full Mordell-Weil rank.
+
+**Audit.** The standard-library audit checks the polynomial factorization
+and exhausts all nonzero projective pairs modulo 7 and 23; CI passed.
+See [M-195](../M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
+and [the audit script](../scripts/m195_d2_factor_coprimality_audit.py).
+
 ## M-187 — exceptional common-prime Jacobi condition
 
 **Result.** Under E1, global Hilbert reciprocity including common primes
