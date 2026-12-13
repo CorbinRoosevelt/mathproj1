@@ -139,3 +139,67 @@ occur simultaneously. They complete the normalized mod-17 audit of all
 projective cases, but they do not eliminate either exceptional branch.
 The companion script now asserts these two survivor lists as well as the
 nonexceptional ratio theorem.
+
+## 17-adic stability: no higher-power ratio refinement
+
+The normalized system is not merely stable modulo 17 by numerical accident.
+Fix a sign sigma in {+1,-1} and write
+\[
+F_1(x,y,r)=xy-2(5-3r^2)^2=0,\qquad
+F_2(x,y,r)=y-x-\sigma23r=0.
+\]
+At each of the four surviving pairs for either r=2 or r=15, the Jacobian
+with respect to (x,y) is
+\[
+J=\begin{pmatrix}y&x\\-1&1\end{pmatrix},
+\qquad \det J=x+y.
+\]
+The possible determinants are 14 and 3 modulo 17, hence are units.
+The multivariable Hensel lemma therefore lifts each surviving solution
+uniquely in (x,y) for every 17-adic lift of its ratio r.
+
+Moreover, the lifted x,y are units whose reductions are nonzero
+quadratic residues. Every such 17-adic unit is a square in Z_17.
+Since 2 is itself a square in Z_17, these lifted variables have
+exactly the square forms required by x=(m/b)^2, y=2(k/b)^2 at the
+level of 17-adic local solvability.
+
+Consequently, the normalized coupled congruence system is 17-adically
+soluble for every ratio in either residue disc
+\[
+r\in 2+17\mathbf Z_{17}\quad\text{or}\quad
+r\in -2+17\mathbf Z_{17}.
+\]
+Thus no modulus 17^j, for any j>=2, can sharpen the M-194
+ratio condition by itself. This is a local-stability result, not a claim
+that every such 17-adic local solution comes from global coprime integers
+a,b,m,k.
+
+For an independent finite check at the first lift level, the companion
+script exhausts all unit ratios modulo 289 and verifies that precisely
+the 32 residues reducing to 2 or 15 modulo 17 survive.
+
+## Discriminant identity in the coupled variables
+
+Put epsilon=+1 or -1 so that
+\[
+2k^2-m^2=\varepsilon23ab,\qquad
+mk=\pm(5b^2-3a^2).
+\]
+The quartic discriminant identity is
+\[
+s^2=529a^2b^2+8(5b^2-3a^2)^2.
+\]
+Eliminating m^2k^2 gives the quadratic equation
+\[
+2(k^2)^2-\varepsilon23ab\,k^2-(5b^2-3a^2)^2=0.
+\]
+Its discriminant is exactly s^2. Its positive root and the
+corresponding value of m^2 give
+\[
+4k^2=s+\varepsilon23ab,\qquad
+2m^2=s-\varepsilon23ab.
+\]
+This identifies the two factors in the earlier square-factor split
+with the actual coupled variables. It is a useful consistency identity,
+not an additional obstruction.
