@@ -1,3 +1,6 @@
+## Gap-variable sign-resolved edge-gcd factorization
+- [Exploratory factor-allocation note](../GAP_VARIABLE_SIGN_RESOLVED_EDGE_GCD_FACTORIZATION_2026-12-12.md) — decomposes each pairwise edge gcd into four pairwise-coprime square-root gcd cells, routes the cells into \(h,h+2b,h+4b\) and cyclic variants, and refines M-188's gcd factors. No nonexistence conclusion.
+
 ## Gap-variable squarefree-kernel / common-hypotenuse crosswalk
 - [Crosswalk note](../GAP_VARIABLE_SQUAREFREE_KERNEL_COMMON_HYPOTENUSE_CROSSWALK_2026-12-12.md) — identifies the squarefree kernels of \(\alpha,b,c\) with the squarefree parts of M-188's three common-hypotenuse gcd scales. The pairwise-coprime divisor result is a corollary of M-188, not a new obstruction.
 
