@@ -79,7 +79,38 @@ Also (g) is odd: (B/2) and (C/2) have opposite parity in a primitive cuboid, so 
 
 This is a concise three-pair version of the shared-parameter-product phenomenon. It sharpens the two-pair identity (gcd(rs,pq)=g) by showing that the third odd-edge parametrization has the same common gcd, and that the residual products are pairwise coprime.
 
-## 4. Relation to existing parametrizations and limits
+
+## 4. Explicit dictionary to the standard master tuple
+
+Let Peschmann's two Euclid pairs be ((alpha,eta)) and ((mu,
+u)), and set
+\[
+U_1=\alpha^2-\beta^2,\quad V_1=2\alpha\beta,\qquad
+U_2=\mu^2-\nu^2,\quad V_2=2\mu\nu,
+\]
+with (h=\gcd(U_1,U_2)), (U_1=hu_1), (U_2=hu_2). The standard primitive Euler-brick edges are
+\[
+a=hu_1u_2,\qquad B=V_1u_2,\qquad C=u_1V_2.
+\]
+The M-188 odd-edge gcds and the first two M-191 Euclid pairs are exactly
+\[
+d_b=u_2,\quad d_c=u_1,\quad (r,s)=(\alpha,\beta),\quad(p,q)=(\mu,\nu),
+\]
+up to the harmless ordering convention within each pair. Also
+\[
+g=\gcd(B/2,C/2)=\gcd(\alpha\beta,\mu\nu)=\gcd(rs,pq).
+\]
+The third pair ((m,n)) is the Euclid pair for the body-diagonal triangle ((a,G,D)), where (G=2gk), and (d_k=\gcd(a,k)=\gcd(a,D)). The identity
+\[
+(d_brs)^2+(d_cpq)^2=(d_kmn)^2
+\]
+therefore reads
+\[
+(B/2)^2+(C/2)^2=(G/2)^2,
+\]
+which is exactly the standard master condition (B^2+C^2=G^2), divided by four. Thus the three-pair presentation is not a competing parametrization: it is Peschmann's complete two-pair master tuple, together with the Euclid parametrization of the space-diagonal triangle. The third pair records the square root of the master condition in a second way; it does not create an independent degree of freedom.
+
+## 5. Relation to existing parametrizations and limits
 
 Peschmann's 2026 master-tuple reduction parametrizes every primitive Euler brick using two coprime opposite-parity Euclid pairs and imposes a third Pythagorean square condition (arXiv:2604.28072, Theorem 1.2 and §1.2). Thus the existence of a two-pair master parametrization is established prior art. M-191 does not replace it or provide a new parametrization of all bricks; it records the exact common-gcd organization when all three odd-edge triangles are parametrized at once.
 
@@ -87,7 +118,7 @@ Peschmann's 1,072-fibre result and Cipollini's subsequent elimination of the oth
 
 The theorem is an exact repackaging of M-188 and the primitive relation (b^2+c^2=k^2). It does **not** force (g=1), constrain the eight orientation patterns incompatibly, bound the parameters, or imply that any factor vanishes. It should be used only as a bookkeeping interface if a later argument genuinely couples the three parameter pairs' coordinate orientations.
 
-## 5. Crosslinks
+## 6. Crosslinks
 
 - M-188: `ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md`.
 - M-50: `SIX_ATOM_SIX_GAUSSIAN_TRIANGLE_NETWORK_2026-12-10.md`.
