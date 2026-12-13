@@ -63,3 +63,8 @@ j=\frac{16840406336564161}{604708416900}.
 The conductor is now rigorously established as 4830, placing the curve well inside the range where modular-symbol methods can be practical. This calculation does **not** determine the analytic or Mordell--Weil rank. The root number is -1, but that alone is not a rank proof. The bounded rational-point searches recorded separately remain only bounded searches.
 
 Next target: identify the newform/isogeny class at level 4830 matching this exact j-invariant (or compute its modular-symbol L-value directly), then use a rigorous analytic-rank-one theorem if the central derivative is certified nonzero.
+
+
+## Subsequent exact rank result
+
+The same minimal model was submitted to PARI/GP 2.17.3. Exact 2-descent returns [0,0,2,[]], proving rank E_A''(Q)=0; the global root number is +1. See [the complete rank certificate](PESCHMANN_S4_EA_DOUBLE_PRIME_EXACT_RANK_2026-12-13.md) and [workflow log](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49157175238).
