@@ -143,3 +143,8 @@ context for, the auxiliary 2-descent data; it does not change the
 Mordell-Weil rank.
 
 No claim is made here that this class is identified with a particular element in PARI/GP's auxiliary `ellrank` output. The proof establishes the existence and exact order of the Sha class directly from the torsor and its local points.
+
+
+## PARI 2-descent consequence
+
+The reproducible PARI audit on this Jacobian returns `ellrank(J)=[0,2,0,[]]` at efforts 0 and 10. The third entry is the exact F_2-rank of Sha(J)[2]/2Sha(J)[4]; since it is zero, the nonzero order-two class [C] from M-196 is twice an element of Sha(J)[4]. Hence Sha(J) contains an element of order 4. The deduction and its scope are recorded separately as [M-197](M197_D2_ORDER_FOUR_SHA_FROM_PARIS_DESCENT_2026-12-13.md). The rank interval [0,2] from this particular PARI call is not used to prove rank zero; rank zero follows by isogeny from M-191.
