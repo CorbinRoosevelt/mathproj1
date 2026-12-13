@@ -45,7 +45,7 @@ assert [valuation(I1[i], 2) for i in range(3)] == [4, 6, 14]
 
 # For E_A': y^2 = x(x-480)(x-529), the tangent-cone coefficients
 # at the singular points are -529, -529, 4, -480, respectively.
-tangent_coefficients = {3: -529, 5: -529, 7: 4, 23: -480}
+tangent_coefficients = {3: -49, 5: -49, 7: 4, 23: 3}
 split = {p: is_square_mod(c, p) for p, c in tangent_coefficients.items()}
 assert split == {3: False, 5: True, 7: True, 23: True}
 odd_local = {p: (-1 if split[p] else 1) for p in bad_odd}
