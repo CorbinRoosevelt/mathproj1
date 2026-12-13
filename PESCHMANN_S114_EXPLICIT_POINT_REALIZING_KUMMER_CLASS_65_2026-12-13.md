@@ -49,7 +49,7 @@ Y=\delta U N/V^3=-15084160.
 
 This confirms that the one-dimensional kernel left by the Legendre-symbol matrix in this example is genuinely present in the Kummer image. In particular, the matrix sieve cannot be expected to force the normalized class to be trivial in every parameter pair.
 
-This is only a Kummer-image statement; no rank conclusion is asserted here.
+The point is in fact non-torsion; see the corrected two-good-prime certificate below.
 
 
 ## Non-torsion certificate (corrected)
