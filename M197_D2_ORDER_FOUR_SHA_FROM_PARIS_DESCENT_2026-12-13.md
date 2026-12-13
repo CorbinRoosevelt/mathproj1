@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-13
 
-## Theorem (conditional only on the exact PARI descent output recorded below)
+## Theorem (using the exact PARI descent output recorded below)
 
 Let J be the Jacobian from M-196,
 
@@ -58,7 +58,7 @@ order 4. This proves the assertion.
   [49162692995](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162692995).
 - The official PARI/GP documentation describes the third output component
   of `ellrank` as the rank of G[2]/2G[4]:
-  https://pari.math.u-bordeaux.fr/pub/pari/manuals/2.17.1/users.pdf#page=561.
+  https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank (current online catalogue); see also the 2.17.1 manual, p. 561.
 - The rank of J is independently 0 because it is 2-isogenous to the
   rank-zero curve E_A'' classified in M-191. The `[0,2,0,[]]` output
   itself does not prove that rank.
