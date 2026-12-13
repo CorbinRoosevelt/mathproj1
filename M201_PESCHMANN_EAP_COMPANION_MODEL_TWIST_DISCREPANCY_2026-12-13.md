@@ -141,7 +141,7 @@ d(s)=-s(1-s^2)
 \]
 of the actual quotient Jacobian. For every rational \(s\) in the scan range \(0<s<1\), \(d(s)<0\), so this is a nontrivial twist. The same twist relation carries to the corresponding 2-isogenous targets.
 
-The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. A full 119-specialization PARI comparison is now running in the separate audit workflow; its final counts will be added here after the logs are inspected.
+The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. A full 119-specialization PARI comparison has been submitted as a separate audit workflow and was queued when this note was updated; aggregate counts will be added only after its logs are inspected.
 
 ## 4. What this does and does not invalidate
 
