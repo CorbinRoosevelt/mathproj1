@@ -116,3 +116,37 @@ Y^2=X(X-289)(X-225),\qquad
 Y^2=X(X+1024)(X+4),
 \]
 which are the curves used in the previously recorded rank-zero descent.
+
+
+## Kummer support and the rank formula
+
+In the integral models, write
+\[
+\mathcal E:\ Y^2=X^3+A X^2+B X,\quad
+A=-(d^2+e^2),\quad B=d^2e^2,
+\]
+and
+\[
+\mathcal E':\ Y^2=X^3+A'X^2+B'X,\quad
+A'=2(d^2+e^2),\quad B'=(d^2-e^2)^2=16a^4b^4.
+\]
+For the standard 2-isogeny Kummer maps, the squareclasses in the first image are represented by signed squarefree divisors of \(B\), and those in the dual image by signed squarefree divisors of \(B'\), subject to the usual local solubility conditions. Thus the possible prime supports are sharply separated:
+\[
+\operatorname{supp}(B)\subseteq\{p:p\mid de\},\qquad
+\operatorname{supp}(B')\subseteq\{p:p\mid ab\}.
+\]
+For coprime \(a,b\), these two prime sets are disjoint, since
+\[
+\gcd(ab,de)=1.
+\]
+This disjoint-support feature is not visible in the original rational quartic model.
+
+There are also uniform nontrivial classes in the two images. The order-four point \(P_{a,b}\) has \(X=d(a+b)^2\), so its Kummer class is \(d\) modulo squares. On \(\mathcal E'\), the 2-torsion point \((-4a^4,0)\) has Kummer class \(-1\). Consequently, when \(d\) is nonsquare, both Kummer images have at least two elements, containing respectively \(\{1,d\}\) and \(\{1,-1\}\). The standard rank formula is
+\[
+2^{\operatorname{rank}\mathcal E(\mathbb Q)}
+=\frac{|\alpha_{\mathcal E}(\mathcal E(\mathbb Q))|\,
+|\alpha_{\mathcal E'}(\mathcal E'(\mathbb Q))|}{4}.
+\]
+In the \(s=4\) case, \(d=17\), and the two images were proved to be exactly these minimal two-element groups, yielding rank zero.
+
+The disjoint supports suggest a prime-by-prime strategy for general \(a,b\): compute the quartic-cover local conditions at primes dividing \(de\) for \(\alpha_{\mathcal E}\), and independently at primes dividing \(ab\) (plus the real place and 2) for the dual image. This is a reduction of the general rank question to explicit local tests, not yet a uniform evaluation of those tests. If \(d\) is a square, the displayed class \(d\) is trivial and the lower-bound statement for the first image must be adjusted; the rank formula itself remains valid.
