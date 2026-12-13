@@ -118,3 +118,7 @@ This puts the four models in a directly comparable even-quartic normal
 form and confirms their common Jacobian invariants. It still does not
 determine the Selmer-coordinate vector: equality of these two coarse
 coefficient invariants is not equivalence of genus-one torsors.
+
+## Stronger consequence: two independent order-four classes
+
+The same computation shows `#ell2cover(J)=3`. PARI documents `ell2cover` as returning a **basis** of the everywhere locally soluble 2-covers, hence the 2-Selmer group has F2-dimension 3. The rational 2-torsion of J has dimension 1 because its cubic is X(X^2+3448X+4477456), whose quadratic factor has discriminant -6021120. M-191 independently proves rank J(Q)=0. The 2-Selmer exact sequence therefore gives dim_F2 Sha(J/Q)[2]=3-1=2. Since the third `ellrank` entry is zero, Sha[2]=2Sha[4]. Lifting a basis of Sha[2] gives a subgroup (Z/4Z)^2. Full proof: [M-198](M198_D2_SHA_TWO_INDEPENDENT_ORDER_FOUR_CLASSES_2026-12-13.md).
