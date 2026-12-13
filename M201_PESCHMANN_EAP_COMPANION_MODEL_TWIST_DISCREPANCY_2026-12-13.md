@@ -102,7 +102,44 @@ F_2:\quad y^2=x^3-\frac{3448}{289}x^2
 \]
 while the companion-code target has output \([0,0,0,[]]\).
 
-## 3. What this does and does not invalidate
+## 3. The mismatch is systematic in the parameter
+
+This is not an accidental factor at \(s=1/4\). Put
+\[
+V=\frac{8s(1-s^2)}{(1+s^2)^2}.
+\]
+The actual quotient Jacobian obtained above, for general rational \(s\), is
+\[
+F_{\rm actual}(s):\quad y^2=x^3+8x^2+(16-4V^2)x.
+\]
+The companion script uses
+\[
+F_{\rm code}(s):\quad y^2=x^3+\frac2Vx^2-x-\frac2V.
+\]
+A direct invariant calculation gives
+\[
+j(F_{\rm actual})=j(F_{\rm code})
+=\frac{64(3V^2+4)^3}{V^2(V^2-4)^2},
+\]
+and
+\[
+\frac{c_6(F_{\rm code})}{c_6(F_{\rm actual})}
+=-\frac{1}{8V^3}.
+\]
+Modulo rational squares,
+\[
+-\frac{1}{8V^3}\sim -2V
+\sim -s(1-s^2).
+\]
+Therefore the companion model is the quadratic twist by
+\[
+d(s)=-s(1-s^2)
+\]
+of the actual quotient Jacobian. For every rational \(s\) in the scan range \(0<s<1\), \(d(s)<0\), so this is a nontrivial twist. The same twist relation carries to the corresponding 2-isogenous targets.
+
+The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. A full 119-specialization PARI comparison is now running in the separate audit workflow; its final counts will be added here after the logs are inspected.
+
+## 4. What this does and does not invalidate
 
 The rank of an elliptic curve is not invariant under quadratic twisting. Therefore, unless the code intended to scan the \(-15\)-twist rather than the quartic quotient, the companion script's rank-zero result at \(s=1/4\) does not support a rank-zero claim for the quotient \(E_A'\) defined in the paper.
 
@@ -110,7 +147,7 @@ This is a concrete model-identification discrepancy, not a refutation of the pap
 
 The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companion-code twist. It shows that the common \(-1\)-twist of \(F_1,F_2\) is the M-199 pair \(E,J\), with the nontrivial Sha[2] profiles recorded there.
 
-## 4. Reproducibility
+## 5. Reproducibility
 
 The updated PARI/GP script computes the actual quartic Jacobian, the companion-code model, both 2-isogenous targets, their exact rank bounds, and the \(c_6\)-ratio. Successful GitHub Actions audit:
 https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181330183
