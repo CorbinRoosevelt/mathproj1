@@ -1,3 +1,16 @@
+## M-193 — mod-27 refinement of the reduced d=2 covering
+
+Any positive odd coprime solution of the reduced d=2 quartic
+\(s^2=72a^4+289a^2b^2+200b^4\), with \(3\nmid ab\), must satisfy
+\(ab^{-1}\equiv4,13,14,23\pmod{27}\). This sharpens the earlier mod-9
+condition \(a^2\equiv7b^2\pmod9\) by eliminating two of its six unit lifts.
+It is a necessary local condition only, not an insolubility proof.
+
+- [M-193 proof note](M193_D2_COVERING_MOD27_RATIO_REFINEMENT_2026-12-13.md)
+- [Exact residue audit](scripts/m193_d2_mod27_audit.py); [CI workflow](.github/workflows/m193-d2-mod27-audit.yml)
+
+---
+
 ## M-191 — Exact rational points on the s=4 genus-five fibre
 
 The rank-zero minus elliptic quotient forces the quartic coordinate to h=0, ±1, or infinity. Lifting to the biquadratic genus-five fibre product gives **exactly 16 rational points on its smooth projective model** and exactly ten on the affine square-value model: (q,t)=(±2c,0), (±14/17,±1), (±46/17,±1), with independent signs and c=161/289. Thus this fixed s=4 fibre has no non-degenerate rational point (t≠0, t²≠1). The proof is an exact 2-isogeny descent plus finite-field torsion bound, not a height search; it assumes neither BSD nor GRH. It is a one-fibre theorem, not a global perfect-cuboid proof.
