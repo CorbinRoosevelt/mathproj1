@@ -66,6 +66,13 @@ Since \(2\sqrt C=960/289\),
 \]
 This gives (1) by a birational transformation over \(\mathbb Q\).
 
+This model also agrees independently with the Weierstrass-root description in Peschmann's own §6.4: the quotient has roots \(0,-(\alpha-\beta)^2,-(\alpha+\beta)^2\), where
+\[
+\alpha=\frac{2(s^2-1)}{1+s^2},\qquad
+\beta=\frac{4s}{1+s^2}.
+\]
+At \(s=1/4\), these are \(0,-2116/289,-196/289\), exactly the roots of (1). Thus the birational model above matches the paper's own stated quotient model, not just a convenient curve with the same \(j\).
+
 The point \(P=(-4,1920/289)\) lies on (1), since
 \[
 (-4)\left(-4+\frac{196}{289}\right)
@@ -147,7 +154,7 @@ The single specialization \(s=1/4\) already shows the practical consequence: the
 
 The rank of an elliptic curve is not invariant under quadratic twisting. Therefore, unless the code intended to scan the \(-15\)-twist rather than the quartic quotient, the companion script's rank-zero result at \(s=1/4\) does not support a rank-zero claim for the quotient \(E_A'\) defined in the paper.
 
-This is a concrete model-identification discrepancy, not a refutation of the paper's main theorem. Peschmann explicitly labels the rank scans as computational evidence and notes that they do not prove generic rank zero: the possible exceptional set of non-injective specializations could contain all tested values. The paper's unconditional obstructions are separate. The discrepancy should nevertheless be corrected before the 54 rank-zero scan is cited as evidence about the actual \(E_A'\) quotient.
+This is a concrete model-identification discrepancy, not a refutation of the paper's main theorem. Peschmann explicitly labels the rank scans as computational evidence and notes that they do not prove generic rank zero: the possible exceptional set of non-injective specializations could contain all tested values. The correction here is narrower and concrete: the particular rank-zero count for (E_A') is computed on a different twist than the quartic quotient. The paper's unconditional obstructions are separate. The discrepancy should nevertheless be corrected before the 54 rank-zero scan is cited as evidence about the actual \(E_A'\) quotient.
 
 The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companion-code twist. It shows that the common \(-1\)-twist of \(F_1,F_2\) is the M-199 pair \(E,J\), with the nontrivial Sha[2] profiles recorded there.
 
