@@ -17,3 +17,5 @@ jobs:
           python-version: "3.12"
       - name: Exhaustive F_17 and F_289 audits
         run: python scripts/m194_d2_coupled_norm_mod17_audit.py
+
+# Modulus-289 lift checks are included in the audit script.
