@@ -1,3 +1,16 @@
+## M-197 — an order-four Sha class above the M-196 torsor
+
+M-196 gives a nonzero alpha in Sha(J)[2]. The committed PARI/GP
+calculation returns ellrank(J)=[0,2,0,[]] at efforts 0 and 10.
+PARI documents the third entry s as the F_2-rank of
+Sha(J)[2]/2Sha(J)[4]. Since s=0, this quotient is trivial and
+alpha=2 beta for some beta in Sha(J)[4]. Because alpha is nonzero,
+beta has exact order 4. The PARI rank interval [0,2] is not used to
+prove rank zero; that follows from the isogeny to E_A'' in M-191.
+
+**Audit.** [PARI workflow run 49162692995](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49162692995)
+completed successfully. See [M-197](../M197_D2_ORDER_FOUR_SHA_FROM_PARIS_DESCENT_2026-12-13.md).
+
 ## M-196 — everywhere locally soluble genus-one torsor
 
 **Result.** The genus-one curve
