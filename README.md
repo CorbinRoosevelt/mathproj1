@@ -1,3 +1,16 @@
+## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
+
+The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. Exact PARI 2-descent gives
+- E: ellrank = [0,0,2,[]], dim Sha(E)[2]=2, and 2 Sha(E)[4]=0;
+- J: ellrank = [0,2,0,[]], dim Sha(J)[2]=2, and 2 Sha(J)[4]=Sha(J)[2].
+
+Thus the two isogenous curves have the same 2-rank of Sha but opposite 2-divisibility profiles. In particular Sha(J) contains (Z/4Z)^2. This is a specialization-level comparison using standard PARI/Cassels-pairing invariants, not a new general theorem and not a perfect-cuboid proof.
+
+- [M-199 proof and literature boundary](M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md)
+- [PARI source](scripts/peschmann_s4_eadoubleprime_pari.gp); [audit run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49177936819)
+
+---
+
 ## M-198 — two independent order-four Sha classes
 
 For the M-196 Jacobian, `ell2cover(J)` returns a basis of three locally soluble 2-covers, so the 2-Selmer dimension is 3. The rational 2-torsion dimension is 1 and the Mordell–Weil rank is independently 0. The 2-Selmer exact sequence gives dim_F2 Sha(J/Q)[2]=2. PARI's third `ellrank` entry is 0, so Sha[2]=2Sha[4]. Lifting a basis yields a subgroup isomorphic to (Z/4Z)^2.
