@@ -119,7 +119,7 @@ M-199 strengthens the structural picture: the entire two-dimensional group \(\Sh
 
 The theorem does **not** identify the image of the M-196 torsor under the isogeny on Sha, nor does it construct explicit quartic representatives for a basis of \(\Sha(J)[2]\) or its order-four lifts.
 
-## 4. Identification with Peschmann's \(s=4\) specialization
+## 4. Identification with Peschmann's (c=161/289) specialization
 
 Peschmann's Paper 1 gives, for \(s=a/b\),
 \[
