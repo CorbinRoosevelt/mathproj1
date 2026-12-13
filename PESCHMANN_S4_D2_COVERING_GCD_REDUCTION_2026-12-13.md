@@ -278,8 +278,9 @@ The quartic at the end of Section 5 factors as
 The two factors are coprime: their gcd divides 161 by the linear
 combinations 9Q-8P=161b^2 and 25P-8Q=161a^2; neither 7 nor 23 can divide
 either factor, by the quadratic-nonresidue checks in M-195. Hence each
-factor would have to be a square. But 9a^2+8b^2 is 2 modulo 3 because
-3 does not divide b, contradiction. See [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
+factor would have to be a square. If 3 does not divide b, the first factor is 2 modulo 3; if 3 divides
+b, coprimality makes the second factor 2 modulo 3. Either case is a
+contradiction. See [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
 for the complete proof and exact finite-field audit. Therefore the d=2
 covering in Section 1 has no rational point.
 
