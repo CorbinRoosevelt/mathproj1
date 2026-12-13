@@ -1,3 +1,6 @@
+## Literature scan — master-tuple tail and recent preprints
+- [Literature audit](../LITERATURE_SCAN_MASTER_TUPLE_TAIL_2026-12-12.md) — confirms the three-pair restart is subsumed by Peschmann's complete two-pair master parametrization; records the 2,040 claimed bounded fibres and a specific unverified p-adic tail-bound concern in Cipollini; flags two AI-assisted December preprints as unaudited; identifies the unbounded master-fibre tail as the real frontier.
+
 ## M-191 — three odd-edge Euclid-product gcd trident
 - [Exact common-gcd theorem](../THREE_ODD_EDGE_EUCLID_PRODUCT_GCD_TRIDENT_2026-12-12.md) — the three Euclid parameter products (rs,pq,mn) have pairwise gcd exactly (g=gcd(B/2,C/2)); after division by (g), the three products are pairwise coprime. This is an exact corollary/crosswalk of M-188 and the primitive ((b,c,k)) triple, not a new obstruction.
 
