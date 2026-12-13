@@ -1,0 +1,19 @@
+name: M-194 d=2 coupled norm mod-17 audit
+
+on:
+  push:
+    paths:
+      - "scripts/m194_d2_coupled_norm_mod17_audit.py"
+      - ".github/workflows/m194-d2-coupled-norm-mod17-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  residue-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exhaustive F_17 audit
+        run: python scripts/m194_d2_coupled_norm_mod17_audit.py
