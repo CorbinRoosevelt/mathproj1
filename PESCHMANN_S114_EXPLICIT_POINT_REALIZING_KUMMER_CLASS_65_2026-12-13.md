@@ -56,9 +56,9 @@ This is only a Kummer-image statement; no rank conclusion is asserted here.
 
 The reductions at 11 and 23 are both good. Direct point counting gives
 \[
-\#E(\mathbb F_{11})=27,
+\#E(\mathbb F_{11})=8,
 \]
-so the 2-primary subgroup at 11 is trivial. Direct finite-field addition gives
+so the 2-primary subgroup at 11 has order 8. Direct finite-field addition gives
 \[
 \operatorname{ord}(Q\bmod23)=16.
 \]
