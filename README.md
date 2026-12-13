@@ -1,3 +1,11 @@
+## M-190 — Shared-coefficient norm factorization
+
+- [Proof note](M190_SHARED_COEFFICIENT_NORM_FACTOR_SQUARE_TWICE_SQUARE_2026-12-12.md) — retains common factors correctly, allocates the two linked \(\mathbb Z[\sqrt{-2}]\) norms compatibly, and proves that one of \(m=b+c\) or \(n=b+c+2\alpha\) must be a square or twice a square. This is a necessary reduction, not a contradiction.
+
+## M-189 — Gap-variable linked quadratic norms
+
+- [Corrected exploratory note](M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable equations and linked norm identities; corrects the earlier overclaim by retaining only \(\gcd(\alpha,b,c)=1\), not pairwise coprimality.
+
 ## M-188 — odd-edge gcd / common-hypotenuse scale bridge
 
 - [Proof note](ODD_EDGE_GCD_COMMON_HYPOTENUSE_SCALE_BRIDGE_2026-12-12.md) — proves the exact identity \(\gcd(D,a)=\gcd(a,k)\) for the odd edge and Pythagorean hypotenuse, while \(\gcd(a,b)\) and \(\gcd(a,c)\) are coprime to \(D\). The five factors \(d_b,d_c,H_b,H_c,H_a\) are pairwise coprime. This links the shared-odd-leg and common-hypotenuse Euclid parametrizations; no contradiction yet.
