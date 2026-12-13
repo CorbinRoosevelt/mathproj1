@@ -130,15 +130,8 @@ Thus the squarefree factors attached to the three edges are pairwise coprime and
 
 ## 6. What this does and does not give
 
-The system (7) is a more structured target than the original gap equations: the three coefficients \(\delta_\alpha,\delta_b,\delta_c\) are pairwise coprime, odd, squarefree, and supported on primes \(1\bmod4\). The remaining challenge is to use the shared \(D_0\) and the original Pythagorean face relations to force an incompatibility. The reduction alone does not do so.
+The system (7) is a more structured target than the original gap equations: the three coefficients \(\delta_\alpha,\delta_b,\delta_c\) are pairwise coprime, odd, squarefree, and supported on primes \(1\bmod4\). The remaining challenge is to use the shared \(D_0\) and the original Pythagorean face relations to force an incompatibility.
 
-**No descent or proof of nonexistence is claimed.**
-
-
-## 7. What this does and does not give
-
-This is a genuine consequence of all three edge-square conditions simultaneously. It replaces the invalid pairwise-coprimality claim about \(\alpha,b,c,h\) with a valid pairwise-coprimality theorem about their squarefree kernels.
-
-It does not force any \(\delta\) to exceed \(1\), and it does not contradict the existence of \(D\). The next question is whether the divisibility \(\delta_\alpha\delta_b\delta_c\mid D\), together with the three Pythagorean face/space relations, imposes an incompatible prime allocation.
+This is a genuine consequence of all three edge-square conditions simultaneously. It replaces the invalid pairwise-coprimality claim about \(\alpha,b,c,h\) with a valid pairwise-coprimality theorem about their squarefree kernels. It does not force any \(\delta\) to exceed \(1\), and it does not contradict the existence of \(D\).
 
 **No descent or proof of nonexistence is claimed.**
