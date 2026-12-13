@@ -1,0 +1,43 @@
+name: SageMath elliptic audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/sage-elliptic-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Miniforge
+        uses: conda-forge/setup-miniforge@v1
+        with:
+          miniforge-version: latest
+          use-mamba: true
+
+      - name: Install SageMath from conda-forge
+        run: mamba create --yes --name sage --channel conda-forge sage python=3.13
+
+      - name: Run enhanced two-descent audit
+        shell: bash -el {0}
+        run: |
+          set -o pipefail
+          conda run --no-capture-output --name sage sage -python scripts/peschmann_s4_eadoubleprime_sage_audit.py 2>&1 | tee sage-elliptic-audit.log
+
+      - name: Upload computation log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sage-elliptic-audit-log
+          path: sage-elliptic-audit.log
+          if-no-files-found: ignore
+          retention-days: 30
