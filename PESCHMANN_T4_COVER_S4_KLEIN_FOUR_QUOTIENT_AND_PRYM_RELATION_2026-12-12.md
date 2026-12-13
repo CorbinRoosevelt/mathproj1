@@ -126,6 +126,30 @@ These three values are pairwise distinct. In particular, the quotient elliptic c
 
 This comparison is a diagnostic, not a proof that D_\pm are not isomorphic to C_A by some entirely different correspondence.
 
+### Exact twist relation between the two same-j quotient factors
+
+The same-j statement above can be sharpened. At the reciprocal representative \(s=1/4\), Peschmann's Paper 1 companion code uses
+\[
+E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}.
+\]
+After \(X=x+289/240\),
+\[
+y^2=X\left(X-\frac{49}{240}\right)
+       \left(X-\frac{529}{240}\right).
+\]
+Putting \(Z=240X\), \(W=240^2y\) gives
+\[
+W^2=240\,Z(Z-49)(Z-529).
+\]
+The Weierstrass model of the other quotient factor already established in the project is
+\[
+E_A'':\quad y^2=Z(Z-49)(Z-529).
+\]
+Thus the two same-j elliptic factors are explicitly quadratic twists by the squareclass \(240=15\), not merely curves with coincidentally equal \(j\)-invariants. The auxiliary \(V\) parameter changes sign under \(s\leftrightarrow1/s\); the calculation here uses the exact reciprocal representative \(s=1/4\) from the published companion code.
+
+M-200 adds the arithmetic consequence: the untwisted \(E_A'\) model and a specific 2-isogenous target both have rank zero and Sha[2]=0, whereas the \(15\)-twist \(E_A''\) has \(\Sha(E_A'')[2^\infty]\simeq(\mathbb Z/2)^2\), and its 2-isogenous partner \(J\) has \(\Sha(J)\supseteq(\mathbb Z/4)^2\). See [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+
+
 ## 5. Next proof obligations
 
 1. Write D_+ and D_- as explicit hyperelliptic genus-three models over Q, by expressing g+g^{-1} in coordinates on \bar E_A.
