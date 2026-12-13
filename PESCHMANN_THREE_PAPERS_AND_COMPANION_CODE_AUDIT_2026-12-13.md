@@ -164,9 +164,9 @@ None is a rational fourth power: the positive values have prime valuations not a
 
 Exact substitution and factorisation over \(\mathbb Q\) gives:
 - \(\Phi_3(j_0,Y)\) is irreducible of degree 4 in \(Y\);
-- \(\Phi_5(j_0,Y)\) is irreducible of degree 5 in \(Y\).
+- \(\Phi_5(j_0,Y)\) is irreducible of degree 6 in \(Y\).
 
-Neither polynomial has a rational root. Therefore there is no rational cyclic 3-isogeny or rational cyclic 5-isogeny from (E_A'') to a member of either Paper 3 quotient family.
+The degree-5 polynomial is degree 6, as expected for the classical prime-level modular polynomial. The MIT coefficient file lists only terms up to symmetry; the reflected off-diagonal terms were included in reconstructing the full polynomial. Neither polynomial has a rational root. Therefore there is no rational cyclic 3-isogeny or rational cyclic 5-isogeny from (E_A'') to a member of either Paper 3 quotient family.
 
 ### Scope of this conclusion
 
