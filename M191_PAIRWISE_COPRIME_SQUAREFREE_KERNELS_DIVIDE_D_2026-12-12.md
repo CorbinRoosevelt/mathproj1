@@ -128,7 +128,25 @@ Z=\delta_c fW. \tag{8}
 \]
 Thus the squarefree factors attached to the three edges are pairwise coprime and appear in a crossed pattern in three sums of two squares. No coprimality is asserted for the six auxiliary coordinates \(a,A,e,V,f,W\).
 
-## 6. What this does and does not give
+## 6. Prime allocation across edges and face diagonals
+
+The divisibilities above have a direct geometric meaning:
+\[
+\delta_\alpha\mid\gcd(D,x,u),\qquad
+\delta_b\mid\gcd(D,y,v),\qquad
+\delta_c\mid\gcd(D,z,w). \tag{9}
+\]
+For example, if \(p\mid\delta_\alpha\), then \(p\mid\alpha,2D-\alpha\), hence \(p\mid D,x,u\). It cannot divide \(y\) or \(z\), since \(p\mid D,x\) together with either one would force all three edges divisible by \(p\). It cannot divide \(v\) or \(w\), since \(p\mid x,v\) forces \(p\mid z\), while \(p\mid x,w\) forces \(p\mid y\), again contradicting primitive edges. The other two cases are symmetric.
+
+Thus each prime in \(\delta_\alpha\delta_b\delta_c\) is assigned to exactly one edge and its opposite face diagonal:
+\[
+\delta_\alpha\delta_b\delta_c\mid D,\qquad
+\delta_\alpha\delta_b\delta_c\mid xyz,\qquad
+\delta_\alpha\delta_b\delta_c\mid uvw. \tag{10}
+\]
+The three prime supports are disjoint.
+
+## 7. What this does and does not give
 
 The system (7) is a more structured target than the original gap equations: the three coefficients \(\delta_\alpha,\delta_b,\delta_c\) are pairwise coprime, odd, squarefree, and supported on primes \(1\bmod4\). The remaining challenge is to use the shared \(D_0\) and the original Pythagorean face relations to force an incompatibility.
 
