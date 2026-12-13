@@ -1,3 +1,12 @@
+## M-198 — two independent order-four Sha classes
+
+For the M-196 Jacobian, `ell2cover(J)` returns a basis of three locally soluble 2-covers, so the 2-Selmer dimension is 3. The rational 2-torsion dimension is 1 and the Mordell–Weil rank is independently 0. The 2-Selmer exact sequence gives dim_F2 Sha(J/Q)[2]=2. PARI's third `ellrank` entry is 0, so Sha[2]=2Sha[4]. Lifting a basis yields a subgroup isomorphic to (Z/4Z)^2.
+
+- [M-198 full proof](M198_D2_SHA_TWO_INDEPENDENT_ORDER_FOUR_CLASSES_2026-12-13.md)
+- [PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49164212760)
+
+---
+
 ## M-197 — order-four Sha class from the M-196 torsor
 
 PARI/GP's exact 2-descent on the M-196 Jacobian returns
