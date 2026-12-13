@@ -248,3 +248,16 @@ M-145 is a hand proof obtained by substituting M-141's E1-root allocation into M
 ## M-claim verification audit (2026-12-11)
 
 See [M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md](../M_CLAIMS_VERIFICATION_AUDIT_2026-12-11.md). The formerly unresolved M-80 external Lean theorem is now verified by a successful core `lake build` at its theorem-introducing commit. Independent replays of the M-108 and M-109 finite support enumerations passed (258 and 48 admissible assignments respectively); the M-81 local matrix/volume arithmetic passed. M-108/M-109/M-110/M-113/M-115 are upgraded from conditional to hand-proof-in-scope. M-81 remains conditional on unverified external geometric claims.
+
+
+## M-201 — systematic companion-code twist discrepancy
+
+The actual quartic quotient model and the companion-code model have
+\[
+j_{\rm actual}=j_{\rm code},\qquad
+c_6({\rm code})/c_6({\rm actual})=-1/(8V^3)
+\sim -s(1-s^2).
+\]
+At \(s=1/4\), the actual quotient and target both have exact rank one; the code model and its target both have exact rank zero. Exact outputs and \(c_6\) ratio are checked in successful PARI audit 49181330183.
+
+A full comparison of all 119 coprime pairs \(1\le a<b\le19\) has been added as scripts/peschmann_paper1_actual_eap_rank_scan.gp and workflow run 49181687102. It was queued when this status was written; do not quote aggregate counts until the log is inspected.
