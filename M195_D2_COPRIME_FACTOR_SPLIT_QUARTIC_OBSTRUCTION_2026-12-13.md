@@ -7,7 +7,6 @@
 There are no integers a,b,s with
 
 - gcd(a,b)=1,
-- 3 does not divide b, and
 - s^2 = 72a^4 + 289a^2b^2 + 200b^4.
 
 In particular, the reduced quartic obtained from the d=2 covering in the
@@ -56,14 +55,17 @@ gcd(P,Q) divides 161, we conclude
 
 Now PQ=s^2 is a square and P,Q are coprime positive integers, so each
 factor is itself a square. In particular P must be a square.
-But 3 does not divide b, and
-
+If 3 does not divide b, then
 \[
 P=9a^2+8b^2\equiv 2b^2\equiv2\pmod3.
 \]
-
-The only square residues modulo 3 are 0 and 1. This contradiction
-proves the theorem. \(\square\)
+If 3 divides b, coprimality gives 3 not dividing a, and instead
+\[
+Q=8a^2+25b^2\equiv2a^2\equiv2\pmod3.
+\]
+In either case one of the two coprime factors is 2 modulo 3, hence is
+not a square. This contradiction proves the stronger theorem, with no
+condition on divisibility by 3. \(\square\)
 
 ## Consequence for the d=2 covering
 
