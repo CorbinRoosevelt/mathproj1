@@ -29,6 +29,18 @@ EAp = ellinit([0,-289/120,0,25921/57600,0]);
 EAp2 = ellinit([0,431/120,0,279841/57600,0]);
 EAp_rank = ellrank(EAp);
 EAp2_rank = ellrank(EAp2);
+/* Actual Jacobian model of the paper's quartic quotient
+   E'_A: u^2=eta^4-4 eta^2+(A+2), obtained by
+   z=u+eta^2, X=2z-4, Y=2 eta X. */
+F1 = ellinit([0,2312/289,0,414736/83521,0]);
+/* The 2-isogenous target via the root -196/289. */
+F2 = ellinit([0,-3448/289,0,4477456/83521,0]);
+F1_rank = ellrank(F1);
+F2_rank = ellrank(F2);
+print("Actual Peschmann quartic E_A' Jacobian ellrank = ", F1_rank);
+print("Actual quartic E_A' 2-isogenous target ellrank = ", F2_rank);
+print("Actual quartic E_A' Jacobian j = ", F1.j);
+print("Actual quartic target j = ", F2.j);
 print("Peschmann s=4 E_A' ellrank = ", EAp_rank);
 print("Peschmann s=4 2-isogenous target ellrank = ", EAp2_rank);
 if(EAp_rank != [0,0,0,[]], error("unexpected Peschmann E_A' rank output"), 0);
