@@ -114,9 +114,9 @@ X'=2X-(1+\lambda)\pm\frac{2Y}{r}.
 The two rational preimages have coordinates
 [
 P'_1=\left(\frac{180000}{83521},\frac{6840000}{1419857}\right),\qquad
-P'_2=\left(\frac{18432}{83521},\frac{700416}{1419857}\right)
+P'_2=\left(\frac{18432}{83521},-\frac{700416}{1419857}\right)
 ]
-on (E'); direct substitution verifies both points, and the dual isogeny sends each to (P) (with the displayed sign convention).
+on (E'); direct substitution verifies both points, and the dual isogeny sends each to (P) with the corrected sign shown.
 
 Thus the first square condition is not an arbitrary extra restriction: it selects the image of a 2-isogeny. The unresolved second condition is the square condition on
 [
