@@ -1,3 +1,14 @@
+## M-200 — quadratic twist activates 2-primary Sha on the s=4 Peschmann quotient
+
+**Result.** The untwisted Peschmann specialization E_A': y²=x³+(289/240)x²−x−289/240 and its explicit 2-isogenous target E₂: y²=x³+(431/120)x²+(279841/57600)x both have rank zero and Sha[2]=0 by exact PARI outputs [0,0,0,[]]. Twisting both by the common squareclass 15 gives the M-199 pair E,J. The twist pair has
+[
+Sha(E)[2^infty]simeq(mathbb Z/2mathbb Z)^2,qquad
+2Sha(J)[4]=Sha(J)[2]simeq(mathbb Z/2mathbb Z)^2.
+]
+Thus a concrete quadratic twist turns on nontrivial 2-primary Sha and creates opposite 2-divisibility profiles across a 2-isogeny. This is a specialization-specific theorem, not a general twist theorem.
+
+Proof and exact models: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md). PARI source: [peschmann_s4_eadoubleprime_pari.gp](../scripts/peschmann_s4_eadoubleprime_pari.gp). Successful audit run 49180268361.
+
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
 **Result.** The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. PARI gives ellrank(E)=[0,0,2,[]] and ellrank(J)=[0,2,0,[]]. With dim E(Q)[2]=2, dim J(Q)[2]=1, and both MW ranks zero, PARI's identities C=T+R+S and r₂=C−T−s give dim Sha(E)[2]=dim Sha(J)[2]=2. But s_E=2 and s_J=0, so
