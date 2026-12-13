@@ -1,0 +1,32 @@
+name: PARI Paper 1 actual E_A' quotient scan
+
+on:
+  push:
+    paths:
+      - 'scripts/peschmann_paper1_actual_eap_rank_scan.gp'
+      - '.github/workflows/pari-paper1-actual-eap-scan.yml'
+  workflow_dispatch:
+
+jobs:
+  actual-quotient-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pari-gp
+      - name: Compare actual quotient and companion-code twist on all 119 specializations
+        run: |
+          set -o pipefail
+          gp -q scripts/peschmann_paper1_actual_eap_rank_scan.gp | tee paper1-actual-eap-scan.log
+          if grep -F '***' paper1-actual-eap-scan.log; then
+            echo 'PARI/GP reported an error; failing the audit.'
+            exit 1
+          fi
+      - name: Upload scan log
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper1-actual-eap-scan
+          path: paper1-actual-eap-scan.log
