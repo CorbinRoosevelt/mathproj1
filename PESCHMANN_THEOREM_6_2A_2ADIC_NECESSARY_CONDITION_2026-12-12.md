@@ -45,23 +45,31 @@ v_2(x+2)\equiv2\pmod4.}
 
 ### Proof
 
-If \(q\) were odd in \(\mathbb Q_2\), then \(q^2\), \(q^2-4\), and \(q^2-4c^2\) would all be 2-adic units, because \(c\) is odd in \(\mathbb Z_2\). In (1), the left side would have valuation \(4v_2(t)\), while the right side would have valuation exactly 2. This is impossible. Therefore \(v_2(q)\ge1\), so write \(q=2r\) with \(r\in\mathbb Z_2\).
+Put \(k=v_2(q)\). We split into three cases.
 
-Equation (1) simplifies to
+If \(k=0\), then \(q^2\), \(q^2-4\), and \(q^2-4c^2\) are all 2-adic units, since \(c\) is odd. In (1), the left side has valuation \(4v_2(t)\), while the right side has valuation 2. This is impossible.
+
+If \(k<0\), then the \(q^2\) terms dominate the constants 4 and \(4c^2\), so
+\[
+v_2(q^2-4)=v_2(q^2-4c^2)=2k.
+\]
+Taking valuations in (1) gives
+\[
+4v_2(t)+4k=2+2k,
+\]
+so \(4v_2(t)=2-2k\). Since \(v_2(t)\) is an integer, \(k\) must be odd.
+
+If \(k>0\), write \(q=2r\), where \(r\in\mathbb Z_2\). Equation (1) becomes
 \[
 t^4r^2(r^2-1)=r^2-c^2.\tag{2}
 \]
-If \(r\) is odd, then \(v_2(r)=0\), and hence \(v_2(q)=1\).
-
-If \(r\) is even, then both \(r^2-1\) and \(r^2-c^2\) are 2-adic units. Taking valuations in (2) yields
+If \(r\) is odd, then \(k=1\), which is odd. If \(r\) is even, both \(r^2-1\) and \(r^2-c^2\) are 2-adic units. Taking valuations in (2) yields
 \[
 4v_2(t)+2v_2(r)=0.
 \]
-Thus \(v_2(r)=-2v_2(t)\) is even. In either case, \(v_2(r)\) is even, and
-\[
-v_2(q)=1+v_2(r)
-\]
-is odd. Since \(x+2=q^2\), its valuation is twice an odd integer, proving the claim. \(\square\)
+Thus \(v_2(r)=-2v_2(t)\) is even, and \(k=1+v_2(r)\) is odd.
+
+In all possible cases, \(v_2(q)\) is odd. Since \(x+2=q^2\), its valuation is twice an odd integer, proving the claim. \(\square\`
 
 ## Interpretation
 
