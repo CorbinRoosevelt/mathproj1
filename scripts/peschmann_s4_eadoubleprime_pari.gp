@@ -3,8 +3,19 @@ E = ellinit([1,-144,0,1548,396]);
 print("E_A'' = ", E);
 print("global reduction data = ", ellglobalred(E));
 print("E_A'' global root number = ", ellrootno(E));
-print("E_A'' ellrank effort 0 = ", ellrank(E));
-print("E_A'' ellrank effort 10 = ", ellrank(E,10));
+E_rank0 = ellrank(E);
+E_rank10 = ellrank(E,10);
+print("E_A'' ellrank effort 0 = ", E_rank0);
+print("E_A'' ellrank effort 10 = ", E_rank10);
+if(E_rank0 != [0,0,2,[]] || E_rank10 != [0,0,2,[]],
+  error("unexpected E_A'' descent output"));
+/* E_A'' has full rational 2-torsion: roots 0,49,529, so T=2.
+   PARI: r2=C-T-s and C=T+R+S. Since R=0, S=r2+s. */
+T_E = 2;
+C_E = E_rank0[2] + T_E + E_rank0[3];
+S_E = C_E - T_E;
+print("E_A'' Sha filtration [T,C,S,s,dim(2 Sha[4])] = ",
+  [T_E,C_E,S_E,E_rank0[3],S_E-E_rank0[3]]);
 print("E_A'' analytic rank and leading derivative = ", ellanalyticrank(E));
 
 Ep = ellinit([0,431,0,-23520,0]);
@@ -15,8 +26,19 @@ J = ellinit([0,3448,0,4477456,0]);
 print("M-196 Jacobian J = ", J);
 print("M-196 Jacobian global reduction data = ", ellglobalred(J));
 print("M-196 Jacobian global root number = ", ellrootno(J));
-print("M-196 Jacobian ellrank effort 0 = ", ellrank(J));
-print("M-196 Jacobian ellrank effort 10 = ", ellrank(J,10));
+J_rank0 = ellrank(J);
+J_rank10 = ellrank(J,10);
+print("M-196 Jacobian ellrank effort 0 = ", J_rank0);
+print("M-196 Jacobian ellrank effort 10 = ", J_rank10);
+if(J_rank0 != [0,2,0,[]] || J_rank10 != [0,2,0,[]],
+  error("unexpected M-196 Jacobian descent output"));
+/* J has exactly one rational 2-torsion point: the quadratic factor
+   X^2+3448X+4477456 has negative discriminant. Hence T=1. */
+T_J = 1;
+C_J = J_rank0[2] + T_J + J_rank0[3];
+S_J = C_J - T_J;
+print("M-196 Jacobian Sha filtration [T,C,S,s,dim(2 Sha[4])] = ",
+  [T_J,C_J,S_J,J_rank0[3],S_J-J_rank0[3]]);
 /* Enumerate a basis of the everywhere locally soluble 2-covers of J. */
 Jcovers = ell2cover(J);
 print("M-196 Jacobian locally soluble 2-cover basis size = ", #Jcovers);
