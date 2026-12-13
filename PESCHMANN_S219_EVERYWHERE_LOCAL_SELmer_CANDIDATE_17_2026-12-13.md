@@ -59,14 +59,6 @@ points over \(\mathbb F_p\). Smoothness makes any such point lift by Hensel's le
 
 Therefore (1) is soluble over R and over Q_p for every prime p. It defines an element of the 2-isogeny Selmer group.
 
-## Global status: deliberately unresolved
-
-A search over primitive integer pairs with \(|U|\leq3000\), \(1\leq V\leq3000\) found no rational point, but this finite search proves nothing about global insolubility. The quartic may have a rational point with much larger coordinates.
-
-If it has no rational point, this Selmer element represents a nontrivial class in the relevant Tate-Shafarevich group. If it does have a rational point, it contributes to the Mordell-Weil Kummer image and forces positive rank beyond the known order-four class. Distinguishing these alternatives requires a global argument, such as a second descent or a Cassels-Tate pairing calculation.
-
-The important point is that the local Legendre and 2-adic filters are not the end of the story: this parameter pair produces a concrete, everywhere-locally-soluble nontrivial covering whose global status is a genuine arithmetic question.
-
 ## Global status: resolved
 
 The covering has no rational point. The proof is an elementary gcd-and-residue obstruction at 73; it is recorded in full in
