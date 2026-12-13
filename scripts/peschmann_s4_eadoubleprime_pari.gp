@@ -7,8 +7,8 @@ E_rank0 = ellrank(E);
 E_rank10 = ellrank(E,10);
 print("E_A'' ellrank effort 0 = ", E_rank0);
 print("E_A'' ellrank effort 10 = ", E_rank10);
-if(E_rank0 != [0,0,2,[]] || E_rank10 != [0,0,2,[]],
-  error("unexpected E_A'' descent output"));
+if(E_rank0 != [0,0,2,[]], error("unexpected E_A'' effort-0 output"));
+if(E_rank10 != [0,0,2,[]], error("unexpected E_A'' effort-10 output"));
 /* E_A'' has full rational 2-torsion: roots 0,49,529, so T=2.
    PARI: r2=C-T-s and C=T+R+S. Since R=0, S=r2+s. */
 T_E = 2;
@@ -30,8 +30,8 @@ J_rank0 = ellrank(J);
 J_rank10 = ellrank(J,10);
 print("M-196 Jacobian ellrank effort 0 = ", J_rank0);
 print("M-196 Jacobian ellrank effort 10 = ", J_rank10);
-if(J_rank0 != [0,2,0,[]] || J_rank10 != [0,2,0,[]],
-  error("unexpected M-196 Jacobian descent output"));
+if(J_rank0 != [0,2,0,[]], error("unexpected J effort-0 output"));
+if(J_rank10 != [0,2,0,[]], error("unexpected J effort-10 output"));
 /* J has exactly one rational 2-torsion point: the quadratic factor
    X^2+3448X+4477456 has negative discriminant. Hence T=1. */
 T_J = 1;
