@@ -1,6 +1,6 @@
-## M-190 — Shared-coefficient norm factorization
+## M-190 — Compatible norm allocation / linked-norm tautology
 
-- [Proof note](M190_SHARED_COEFFICIENT_NORM_FACTOR_SQUARE_TWICE_SQUARE_2026-12-12.md) — retains common factors correctly, allocates the two linked \(\mathbb Z[\sqrt{-2}]\) norms compatibly, and proves that one of \(m=b+c\) or \(n=b+c+2\alpha\) must be a square or twice a square. This is a necessary reduction, not a contradiction.
+- [Correction and factor-allocation audit](M190_COMPATIBLE_NORM_ALLOCATION_TAUTOLOGY_2026-12-12.md) — proves the four rational factors are norms and allocates the first norm compatibly, then shows the apparent second factorization is exactly the original norm identity. Withdraws the false square/twice-square and coordinate-alignment inference; no descent.
 
 ## M-189 — Gap-variable linked quadratic norms
 
