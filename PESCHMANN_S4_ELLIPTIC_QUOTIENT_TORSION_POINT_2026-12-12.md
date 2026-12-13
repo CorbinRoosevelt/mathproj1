@@ -95,3 +95,42 @@ The useful distinction is therefore:
 - the unresolved task is to find or rule out points with (t^2\ne1), together with the other non-degeneracy conditions.
 
 No claim is made here that these are the only rational points on the genus-five curve or on its elliptic quotient.
+
+
+## 5. Completing the (t^2=1) fibre: there are two (q^2)-values
+
+The preceding section listed the points arising from one pair of halves of the 2-torsion point. In fact the entire (t^2=1) fibre can be solved directly, without the elliptic group law.
+
+Set (u=q^2) in (1) and impose (t^4=1). Then
+[
+u(u-4)=4(u-d),
+]
+so
+[
+u^2-8u+4d=0,qquad
+u=4\pm2\sqrt{4-d}.
+]
+Since
+[
+\sqrt{4-d}=\frac{480}{289},
+]
+the two roots are
+[
+u=4\pm\frac{960}{289}
+=\frac{2116}{289}=\left(\frac{46}{17}\right)^2,
+\quad
+\frac{196}{289}=\left(\frac{14}{17}\right)^2.
+]
+Therefore the complete rational fibre with (t^2=1) consists of exactly
+[
+(q,t)=\left(\pm\frac{14}{17},\pm1\right),
+\qquad
+\left(\pm\frac{46}{17},\pm1\right),
+]
+with independent signs. There are eight such affine rational points. This is an exact statement about the (t^2=1) fibre only; it does not classify the other rational points of the genus-five curve.
+
+The second pair is visible on the elliptic quotient at
+[
+(X,Y)=\left(\frac{49}{289},\pm\frac{11760}{83521}\right)
+]
+in the Legendre model (Y^2=X(X-1)(X-c^2)). Under the quotient map it gives (u=2116/289) and (v=\pm1); the sign (v=1) lifts to rational (t=\pm1), while (v=-1) does not lift over (mathbb Q).
