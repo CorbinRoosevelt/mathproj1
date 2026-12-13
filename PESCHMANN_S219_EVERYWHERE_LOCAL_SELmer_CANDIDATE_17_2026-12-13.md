@@ -66,3 +66,22 @@ A search over primitive integer pairs with \(|U|\leq3000\), \(1\leq V\leq3000\) 
 If it has no rational point, this Selmer element represents a nontrivial class in the relevant Tate-Shafarevich group. If it does have a rational point, it contributes to the Mordell-Weil Kummer image and forces positive rank beyond the known order-four class. Distinguishing these alternatives requires a global argument, such as a second descent or a Cassels-Tate pairing calculation.
 
 The important point is that the local Legendre and 2-adic filters are not the end of the story: this parameter pair produces a concrete, everywhere-locally-soluble nontrivial covering whose global status is a genuine arithmetic question.
+
+## Global status: resolved
+
+The covering has no rational point. The proof is an elementary gcd-and-residue obstruction at 73; it is recorded in full in
+`PESCHMANN_S219_DIRECT_MAGMA_FOUR_DESCENT_EXPERIMENT_2026-12-13.md`.
+
+In brief, factor the right side as
+[
+A B=(U^2-7497V^2)(17U^2-133225V^2).
+]
+For coprime integers (U,V), the identity (B-17A=-5776V^2), together with (gcd(A,V)=1), forces (gcd(A,B)mid5776=2^4 19^2). If (AB) were a square, both (A) and (B) would therefore have the same squareclass supported only at 2 and 19. Every such signed squareclass is a square modulo 73. But modulo 73,
+[
+Bequiv17U^2,qquad Aequiv U^2+22V^2,
+]
+and both 17 and 22 are quadratic nonresidues. If (U
+e0), (B) is a nonresidue; if (U=0), primitivity makes (V
+e0), and (A) is a nonresidue. Contradiction.
+
+Thus the locally soluble class 17 is not in the rational Kummer image.
