@@ -221,3 +221,43 @@ repository's deduction history; external novelty remains provisional
 pending a wider search of older quartic/Thue and 2-descent literature.
 The underlying genus-five strategy and elliptic-descent framework are
 not claimed as new.
+
+
+## 9. Cipollini's complementary 968-fiber elimination (literature update, 13 December 2026)
+
+A fourth directly relevant paper must now be included:
+
+Ricky Cipollini, *Elimination of René Peschmann's 968 Remaining Hard Fibers for the Perfect Cuboid Problem*, arXiv:2609.14526 (13 September 2026):
+https://arxiv.org/abs/2609.14526
+
+Its theorem eliminates the 968 admissible \((m,n)\)-pairs left over from Peschmann's 1,072-fiber result. The two papers together prove nonexistence on **all 2,040 admissible master-tuple fibers with \(\max(m,n)\le100\)**. This is an unconditional bounded-fiber theorem, not the global perfect-cuboid conjecture: a hypothetical master tuple is not known to satisfy \(m\le100\).
+
+The architecture of Cipollini's proof is worth retaining:
+- A full five-descent on each of the 968 fibers leaves only the degenerate rank-three survivor space; modulo signs, the remaining classes are the identity and infinity classes.
+- The infinity class is eliminated uniformly by mapping over \(\mathbb Q(i)\) to the CM curve \(y^2=x^3-x\), whose rank over \(\mathbb Q(i)\) is zero.
+- The identity class is eliminated by explicit cross-covers, Kummer parity, exact rank-zero quotients, and whole-fiber concordant-form arguments.
+- The final 120 fibers require a correlated \(p\)-adic height/Kummer sieve; the paper keeps local disks and bad-prime contributions in the same state calculation and gives all-order tail bounds.
+- Two terminal fibers, \((80,33)\) and \((94,93)\), use higher 2-isogeny descent; other final fibers use exact rank-zero descents, modular-symbol \(L\)-value certificates, or height/Kummer sieves.
+
+The companion package is public:
+https://github.com/mrricky22/968-fibers
+It contains the exact inputs, scripts, outputs and fiber-by-fiber data. The paper states that bounded rational-point searches are not used for completeness.
+
+### A correction inherited from the literature
+
+Cipollini explicitly corrects a printed resultant in Peschmann's 1,072-fiber paper: the resultant in the genus-three \(H_{m,n}\) model is not the printed \(256U^4V^4\). The corrected expression is given in Cipollini §1, immediately after the discriminant identities. The correction does not affect the nonvanishing, smoothness, or genus-three conclusion, but any future symbolic reproduction should use Cipollini's corrected resultant rather than copy the earlier printed value.
+
+### Relation to the repository's fixed \(s=4\) results
+
+The 2,040-fiber theorem fixes \((m,n)\) and proves the absence of a positive specialization in the other Pythagorean parameter pair. The repository's M-191 theorem fixes \(s=a/b=4\) and classifies the corresponding genus-five curve while leaving the other parameter free. These are complementary slices of the two-parameter master-tuple space. Neither subsumes the other: M-191 is one fixed \(a/b\) slice with unbounded \((m,n)\), while the combined Peschmann–Cipollini result covers every \(a/b\) on the finite set \(\max(m,n)\le100\).
+
+### Relation to M-199/M-200
+
+M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner, including the common quadratic twist by 15 of Peschmann's \(s=4\) \(E_A'\) specialization. This is elliptic arithmetic attached to the same parameter value; it is not one of the 2,040 master-tuple fiber nonexistence certificates, and it should not be counted as an additional eliminated \((m,n)\)-fiber.
+
+The literature tree now relevant to this project is:
+1. Peschmann Paper 1 (arXiv:2604.09328): genus-three curve, three elliptic quotients, Kummer/2-descent obstructions.
+2. Peschmann Paper 2 (arXiv:2605.00573): exponent-one blockers and bounded Master-Hit/Mordell–Weil database construction.
+3. Peschmann Paper 3 (arXiv:2604.28072): structural master-tuple converse and 1,072 fiber eliminations.
+4. Cipollini (arXiv:2609.14526): complementary 968 eliminations; together with Paper 3 covers all 2,040 fibers through \(m=100\).
+5. The repository's M-191 and M-195–M-200: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
