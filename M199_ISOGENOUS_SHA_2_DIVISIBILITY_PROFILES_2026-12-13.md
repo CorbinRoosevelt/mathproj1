@@ -34,7 +34,7 @@ Here \(G[n]\) denotes the subgroup killed by \(n\).
 
 ## 1. The explicit 2-isogeny
 
-The curve \(E\) is the rank-zero factor already treated in M-191. The change
+The curve \(E\) is the explicit integral model whose quadratic twist by the squareclass \(240\) is the (s=4) specialization of Peschmann's (E_A') quotient (equivalently the (s=1/4) representative used in his code). It is not the separate rank-zero curve (y^2=x(x-225)(x-289)) classified in M-191. The change
 \[
 x_0=4(X-49),\qquad y_0=8Y
 \]
@@ -119,7 +119,53 @@ M-199 strengthens the structural picture: the entire two-dimensional group \(\Sh
 
 The theorem does **not** identify the image of the M-196 torsor under the isogeny on Sha, nor does it construct explicit quartic representatives for a basis of \(\Sha(J)[2]\) or its order-four lifts.
 
-## 4. Literature and novelty boundary
+## 4. Identification with Peschmann's \(s=4\) specialization
+
+Peschmann's Paper 1 gives, for \(s=a/b\),
+\[
+c=\frac{s^4-6s^2+1}{(1+s^2)^2},\qquad
+V=\frac{8s(1-s^2)}{(1+s^2)^2},
+\]
+and the elliptic quotient
+\[
+E_A':\quad y^2=x^3+\frac{2}{V}x^2-x-\frac{2}{V}.
+\]
+At \(s=1/4\) (equivalent under \(s\mapsto1/s\) to \(s=4\)),
+\[
+c=\frac{161}{289},\qquad V=\frac{480}{289},
+\]
+so
+\[
+E_A':\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}.
+\]
+After the rational translation \(X=x+289/240\), this is
+\[
+y^2=X\left(X-\frac{49}{240}\right)
+        \left(X-\frac{529}{240}\right).
+\]
+Putting \(Z=240X\), \(W=240^2y\) gives
+\[
+W^2=240\,Z(Z-49)(Z-529).
+\]
+Thus the M-199 curve \(E\) is the quadratic twist by the squareclass \(240\) (equivalently \(15\)) of this published \(E_A'\) specialization.
+
+The rational 2-torsion point \(X=49/240\) on the translated model gives, after shifting that root to zero, the standard 2-isogenous target
+\[
+E_2:\quad y^2=x^3+\frac{431}{120}x^2
+                    +\frac{279841}{57600}x.
+\]
+Its twist by \(960=4\cdot240\), the same quadratic twist class, is
+\[
+Y^2=X^3+3448X^2+4477456X,
+\]
+which is exactly \(J\). Therefore M-199 studies the common quadratic twist by \(15\) of Peschmann's \(s=4\) \(E_A'\) specialization and its explicit rational 2-isogenous target.
+
+This is a useful prior-art distinction:
+- Peschmann's Paper 1 already introduces the \(E_A'\) family and includes \(s=1/4\) in the range of its rank scan; the method and family are not new.
+- The companion code records the first two PARI ellrank entries for rank certification, not the Cassels-pairing invariant \(s\) or the quotient \(G[2]/2G[4]\).
+- M-199's new computation is the unconditional Sha[2] and 2-divisibility analysis for the common quadratic twist by \(15\) and its 2-isogenous partner. It should not be described as a Sha computation for the untwisted \(E_A'\) model itself.
+
+## 5. Literature and novelty boundary
 
 The algebraic framework is standard Cassels-pairing/2-descent theory, and the invariant \(s\) is explicitly documented by PARI/GP. PARI's own manual gives a generic example where \(s=0\) and, conditionally on BSD for the full Sha order, obtains \((\mathbb Z/4\mathbb Z)^2\). This project makes no claim to have invented that method.
 
@@ -136,7 +182,7 @@ References:
 - M-196: [explicit Sha[2] torsor](M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md)
 - M-198: [two independent order-four classes](M198_D2_SHA_TWO_INDEPENDENT_ORDER_FOUR_CLASSES_2026-12-13.md)
 
-## 5. Reproducibility and scope
+## 6. Reproducibility and scope
 
 The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints both exact descent outputs and the derived values \((T,C,S,s,\dim 2G[4])\) for each curve. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49178208532.
 
