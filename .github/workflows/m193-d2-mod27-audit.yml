@@ -1,4 +1,4 @@
-name: M-193 mod-27 covering audit
+name: M-193 mod-27 and mod-81 covering audit
 
 on:
   push:
@@ -12,5 +12,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Exhaust all unit residues modulo 27
+      - name: Exhaust unit residues modulo 27 and 81
         run: python3 scripts/m193_d2_mod27_audit.py
