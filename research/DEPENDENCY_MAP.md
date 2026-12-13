@@ -1,6 +1,6 @@
 ## M-200 — quadratic twist Sha activation at s=4
 
-The Peschmann s=4 quotient E_A' and the 2-isogenous target E₂ both have exact rank zero and Sha[2]=0. Their common twist by squareclass 15 is the M-199 pair E,J. The twist has Sha(E)[2∞] ≅ (Z/2)^2 and 2Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. Exact algebraic twist identities and PARI outputs are in M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md; audit run 49180268361.
+The Peschmann s=1/4 quotient E_A' (same c=161/289 as the fixed s=4 fibre) and the 2-isogenous target E₂ both have exact rank zero and Sha[2]=0. Their common twist by squareclass 15 is the M-199 pair E,J. The twist has Sha(E)[2∞] ≅ (Z/2)^2 and 2Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. Exact algebraic twist identities and PARI outputs are in M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md; audit run 49180268361.
 
 ## M-197 — order-four Sha class from PARI's 2-descent invariant
 
