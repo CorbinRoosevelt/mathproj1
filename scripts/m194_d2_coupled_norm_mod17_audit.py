@@ -92,3 +92,5 @@ for residue17 in sorted({r % P for r in lifted}):
     lifts = [r for r in sorted(lifted) if r % P == residue17]
     print(f"r={residue17} mod 17: lifts mod 289 = {lifts}")
 print("M-194 mod-289 lift audit: COMPLETE")
+
+# Reproducible lift audit includes all unit ratios modulo 17^2.
