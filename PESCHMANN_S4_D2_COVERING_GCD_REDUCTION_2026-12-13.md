@@ -282,3 +282,8 @@ factor would have to be a square. But 9a^2+8b^2 is 2 modulo 3 because
 3 does not divide b, contradiction. See [M-195](M195_D2_COPRIME_FACTOR_SPLIT_QUARTIC_OBSTRUCTION_2026-12-13.md)
 for the complete proof and exact finite-field audit. Therefore the d=2
 covering in Section 1 has no rational point.
+
+
+## 13. Hasse-principle failure for the empty covering
+
+Although the d=2 covering has no rational points by M-195, it has points over every completion of Q. The local witnesses at 2,3,5,7,23 and the real place, together with the Hasse bound at all other good primes, are recorded in [M-196](M196_D2_EVERYWHERE_LOCAL_TORSOR_SHA2_2026-12-13.md). Its Jacobian is Y^2=X^3+3448X^2+4477456X, and the torsor gives a nonzero order-two Sha class. This is a Hasse-principle failure for the covering curve, not a perfect-cuboid conclusion.
