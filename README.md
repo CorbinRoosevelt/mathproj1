@@ -1,3 +1,15 @@
+## M-194 — mod-17 ratio restriction from the coupled d=2 norm system
+
+The coupled equations (mk=\pm(5b^2-3a^2)) and (2k^2-m^2=\pm23ab)
+force (a\equiv\pm2b\pmod{17}) whenever (17\nmid ab). In projective
+terms, only ([0:1],[1:0],[2:1],[-2:1]) survive. This is a necessary
+local restriction, not a contradiction.
+
+- [M-194 proof note](M194_D2_COUPLED_NORM_MOD17_RATIO_RESTRICTION_2026-12-13.md)
+- [Exact F17 audit](scripts/m194_d2_coupled_norm_mod17_audit.py); [CI workflow](.github/workflows/m194-d2-coupled-norm-mod17-audit.yml)
+
+---
+
 ## M-193 — mod-27 refinement of the reduced d=2 covering
 
 Any positive odd coprime solution of the reduced d=2 quartic
