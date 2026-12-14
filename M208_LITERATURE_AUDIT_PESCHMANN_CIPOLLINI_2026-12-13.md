@@ -59,7 +59,7 @@ For the cubic with roots \(-A,2,-2\), a Legendre parameter is
 =-\frac{c(s)^2}{1-c(s)^2}
 =\frac1{1-h(r)^2}.
 \]
-This is the standard \(S_3\)-transform \(\lambda\mapsto1/(1-\lambda)\) of the parameter \(\lambda=h(r)^2\) of \(E_r\). Moreover,
+This is the standard \(S_3\)-transform \(\lambda\mapsto1/(1-\lambda)\) of the parameter \(\lambda=h(r)^2\) of \(E_r\). The associated quadratic-twist class is \(\lambda-1=h(r)^2-1=z(r)^2\), so the twist is trivial over \(\mathbb Q(r)\). Moreover,
 \[
 1-c(s)^2=
 \left(\frac{4s(1-s^2)}{(1+s^2)^2}\right)^2,
