@@ -1,3 +1,28 @@
+## M-204 — a two-rotation genus-five fibration has no nondegenerate function-field sections
+
+Fix one rational Pythagorean rotation and let the second vary. The simultaneous Master-Hit and E1-square conditions define a genus-five family \(C_r/\mathbb Q(r)\). Its genus-two quotient
+\[
+D_r:\quad w^2=(1-y^2)(1-qy^2)(q+(1-2q)y^2),\qquad
+q=\frac{z^2}{1+z^2},\quad z=\frac{2r}{1-r^2},
+\]
+maps with degree two to the Legendre curve \(Y^2=X(X-1)(X-h^2)\), \(h=(1+r^2)/(1-r^2)\). This elliptic surface has six \(I_4\) fibers, so Shioda--Tate gives geometric rank zero. Its function-field torsion is exactly \(\mathbb Z/2\times\mathbb Z/4\), and pulling all eight torsion points back proves
+\[
+D_r(\mathbb Q(r))=\{(0,\pm z/h),(\pm1,0),(\pm h/z,0)\}.
+\]
+All six points are degenerate in the Pythagorean model. Hence \(C_r\) has no nondegenerate \(\mathbb Q(r)\)-rational section.
+
+The five elliptic character quotients also give
+\[
+\operatorname{rank}J(C_r)(\mathbb Q(r))=1,\qquad
+\operatorname{rank}J(C_r)(\overline{\mathbb Q}(r))=4.
+\]
+This is a function-field result only: it does not eliminate isolated rational points on special fibers and does not prove the universal E1 obstruction.
+
+- [Full derivation, prior-art boundary, and specialization target](TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md)
+- [Finite-field audit script](scripts/two_rotation_finite_field_audit.py)
+
+---
+
 ## M-201 — companion-code model is a parameter-dependent twist, not the quartic quotient
 
 A direct birational map from Peschmann's quartic E_A' gives its actual Jacobian F_actual:y²=x³+8x²+(16−4V²)x. The Paper 1 companion scan instead uses F_code:y²=x³+(2/V)x²−x−2/V. Their exact c₆ ratio is −1/(8V³), so the code model is the twist by d(s)=−s(1−s²), not the quotient itself. At s=1/4, the actual quotient has rank 1 while the code model has rank 0. The completed scan of all 119 coprime pairs finds 0 actual rank-zero cases and 119 positive-rank cases; all 54 code-model rank-zero cases are mismatches. This corrects the rank-scan evidence, not Peschmann's main theorem.
