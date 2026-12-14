@@ -1,3 +1,7 @@
+## M-212 — fixed 2/3 ratio exclusion (2026-12-13)
+
+The ratio 4/6 reduces to 2/3. If a/d=2/3 then a=2k,d=3k, and the opposite face diagonal satisfies f²=5k², impossible by the parity of its 5-adic valuation. Full elementary proof: [M-212](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md). This is a fixed-ratio result only.
+
 ## Auxiliary fixed-ratio theorem — 4/5 (2026-12-13)
 
 A separate fixed-ratio argument now proves that no perfect cuboid has an edge/body-diagonal ratio 4/5. The reduction gives q²=25p⁴+14p²+25 with p>1; an explicit two-isogeny descent on E: w²=x(x−64)(x+36) gives rank zero and a complete rational-point list, excluding p>1. Full proof: [M-211](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md); finite arithmetic audit: [script](../scripts/m211_fixed_4_5_ratio_audit.py).
