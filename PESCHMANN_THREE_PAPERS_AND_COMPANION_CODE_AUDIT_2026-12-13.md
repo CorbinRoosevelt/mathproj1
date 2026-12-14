@@ -261,6 +261,8 @@ At \(s=1/4\), the actual quotient has rank one and the code model rank zero. Thi
 
 M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner. The actual \(E_A'\) quartic quotient at \(c=161/289\) has rank one; its Jacobian and 2-isogenous target are the common \(-1\)-twists of the M-199 pair. M-201 identifies a separate \(-15\)-twist used by the Paper 1 companion rank-scan script, which is not the quotient Jacobian. These are elliptic arithmetic results at the same parameter value; they are not any of the 2,040 master-tuple fiber nonexistence certificates, and should not be counted as additional eliminated \((m,n)\)-fibers.
 
+A scope clarification: Paper 3's companion rank worker (paper3/analysis/jh_full_decomp.sage) constructs its three elliptic factors by applying PARI's ellfromeqn directly to the quartic quotient equations. That is a different computation from Paper 1's hand-written E_A' Weierstrass model, so M-201 does **not** establish a defect in Paper 3's 1,072-fiber proof. Paper 2's pari_rank_scan.sage also uses ellfromeqn for its quartics; its separate metadata issue is that it names PARI's third ellrank output sha2_dim even though that output is the dimension of Sha[2]/2Sha[4], not generally the full Sha[2] dimension.
+
 The literature tree now relevant to this project is:
 1. Peschmann Paper 1 (arXiv:2604.09328): genus-three curve, three elliptic quotients, Kummer/2-descent obstructions.
 2. Peschmann Paper 2 (arXiv:2605.00573): exponent-one blockers and bounded Master-Hit/Mordell–Weil database construction.
