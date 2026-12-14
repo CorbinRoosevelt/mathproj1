@@ -260,4 +260,4 @@ c_6({\rm code})/c_6({\rm actual})=-1/(8V^3)
 \]
 At \(s=1/4\), the actual quotient and target both have exact rank one; the code model and its target both have exact rank zero. Exact outputs and \(c_6\) ratio are checked in successful PARI audit 49181578578.
 
-A full comparison of all 119 coprime pairs \(1\le a<b\le19\) has been added as scripts/peschmann_paper1_actual_eap_rank_scan.gp and workflow run 49182477762. It was queued when this status was written; do not quote aggregate counts until the log is inspected.
+A full comparison of all 119 coprime pairs \(1\le a<b\le19\) has been added as scripts/peschmann_paper1_actual_eap_rank_scan.gp and workflow run 49182956598. It was queued when this status was written; do not quote aggregate counts until the log is inspected.
