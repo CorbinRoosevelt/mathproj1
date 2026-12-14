@@ -113,7 +113,7 @@ There are also the two rational points \(q=0,\ y=\pm4c\), and the two rational p
 Equivalently, on (2) the points
 \[
 O,\ (0,0),\ (-1024,0),\ (-3600,0),\
-(1920,\pm176640),\ \text{and the two remaining points}
+(1920,\pm176640),\ (-1920,\pm53760)
 \]
 give the expected order-eight torsion subgroup; in particular
 \[
