@@ -1,3 +1,11 @@
+## M-212 — the fixed edge/body-diagonal ratio 2/3 is impossible
+
+If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=b²+c²=d²−a²=5k², impossible because its 5-adic valuation would be odd. Thus 4/6 is excluded immediately. This is an elementary fixed-ratio result only.
+
+- [Full proof](M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
+
+---
+
 ## M-211 — the fixed edge/body-diagonal ratio 4/5 is impossible
 
 A primitive cuboid with an edge/body-diagonal ratio 4/5 would give a rational point with parameter p>1 on q²=25p⁴+14p²+25. This quartic maps to E: w²=x(x−64)(x+36). An explicit two-isogeny descent gives rank zero; the eight rational points are determined by good reduction at 7 and 11, and none maps back with p>1. This is a fixed-ratio theorem only; the unrestricted perfect-cuboid problem remains open.
