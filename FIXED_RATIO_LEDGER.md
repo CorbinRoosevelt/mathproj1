@@ -1,0 +1,185 @@
+# Fixed edge-to-space-diagonal ratio ledger
+
+**Purpose.** This file collects fixed-ratio exclusions for a hypothetical perfect cuboid. It is a claim ledger, not a claim that the unrestricted perfect-cuboid problem is solved. Each entry records the exact range of denominators, the proof mechanism, and any exceptional denominator.
+
+## Conventions and common reduction
+
+A perfect cuboid has positive integer edges \(a,b,c\), all three face diagonals integral, and an integral space diagonal \(d\). We consider a chosen edge and its ratio \(a/d=r/n\), with \(r,n\) positive and coprime.
+
+Because \(b,c>0\), necessarily \(d>a\), so \(n>r\). After dividing all seven lengths by their common edge gcd, we may assume the edges are primitive. If \(a=rk\) and \(d=nk\), the face diagonal \(f\) on the face opposite \(a\) must satisfy
+\[
+ f^2=b^2+c^2=d^2-a^2=(n^2-r^2)k^2. \tag{0.1}
+\]
+Thus \(n^2-r^2\) must be a square in \(\mathbb Z\): if \((f/k)^2\) is an integer, then the rational number \(f/k\) is in fact an integer.
+
+The elementary part of the ledger is therefore controlled by the integer-square equation
+\[
+m^2=n^2-r^2,\qquad (n-m)(n+m)=r^2. \tag{0.2}
+\]
+When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few exceptional square cases require additional face-diagonal information.
+
+## Summary table
+
+| Numerator \(r\) | Denominator range | Status | Main reason |
+|---|---:|---|---|
+| \(1\) | \(n\geq2\) | Excluded | \(n^2-1\) lies strictly between consecutive squares |
+| \(2\) | \(n\geq3\) | Excluded | \((n-m)(n+m)=4\) has no admissible solution |
+| \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
+| \(3\) | \(n=5\) | Excluded | Modulo-16 divisibility followed by modulo-5 descent |
+| \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
+| \(4\) | \(n=5\) | Excluded in M-211 | Quartic-to-elliptic-curve map and two-isogeny descent |
+
+The rows for \(r=4\) together exclude every reduced ratio \(4/n\) with \(n>4\). Ratios that are not reduced must first be simplified; for example \(4/6=2/3\), which is covered by the \(r=2\) row.
+
+---
+
+## 1. Numerator \(1\): every \(1/n\) is impossible
+
+**Claim.** No perfect cuboid has a chosen edge-to-space-diagonal ratio \(1/n\) for any integer \(n\geq2\).
+
+Write \(a=k\), \(d=nk\). Equation (0.1) gives
+\[
+ f^2=(n^2-1)k^2.
+\]
+Hence \(n^2-1\) would have to be a perfect square. But for every \(n\geq2\),
+\[
+ (n-1)^2<n^2-1<n^2,
+\]
+so it lies strictly between consecutive integer squares. Contradiction.
+
+The value \(n=1\) is not a possible cuboid ratio in the first place: \(d>a\) because the other two edges are positive.
+
+**Status:** complete elementary proof for the entire family.
+
+## 2. Numerator \(2\): every \(2/n\) is impossible
+
+**Claim.** No perfect cuboid has a chosen edge-to-space-diagonal ratio \(2/n\) for any integer \(n\geq3\).
+
+Write \(a=2k\), \(d=nk\). Then
+\[
+ f^2=(n^2-4)k^2,
+\]
+so \(m^2=n^2-4\) for some integer \(m\geq0\). Factoring gives
+\[
+ (n-m)(n+m)=4.
+\]
+The two factors are positive integers of the same parity. The only same-parity factor pair of \(4\) is \((2,2)\), which gives \(n=2,m=0\), contrary to \(n\geq3\). Thus no admissible square exists.
+
+**Status:** complete elementary proof for the entire family.
+
+**Example of simplification:** \(4/6\) reduces to \(2/3\), so it is excluded here.
+
+## 3. Numerator \(3\): every \(3/n\) is impossible
+
+### 3.1 All denominators except \(n=5\)
+
+**Claim.** If \(n\geq4\) and \(n\ne5\), ratio \(3/n\) is impossible from the opposite face diagonal alone.
+
+The necessary square equation is
+\[
+m^2=n^2-9,\qquad (n-m)(n+m)=9.
+\]
+The positive factor pairs of \(9\) with the same parity are \((1,9)\) and \((3,3)\). They give respectively
+\[
+(n,m)=(5,4),\qquad (3,0).
+\]
+Only \(n=5\) lies in the feasible range \(n\geq4\). Therefore all \(n\geq4\), \(n\ne5\), are excluded.
+
+### 3.2 The exceptional denominator \(n=5\)
+
+**Claim.** Ratio \(3/5\) is also impossible, using the other two face diagonals.
+
+Assume for contradiction that a primitive perfect cuboid has
+\[
+a=3k,\qquad d=5k.
+\]
+The opposite face diagonal gives
+\[
+b^2+c^2=16k^2. \tag{3.1}
+\]
+The square residues modulo \(16\) are \(0,1,4,9\). The only way two square residues can sum to \(0\pmod {16}\) is \(0+0\). Hence \(4\mid b\) and \(4\mid c\). Write
+\[
+b=4B,\qquad c=4C.
+\]
+Then (3.1) becomes
+\[
+B^2+C^2=k^2. \tag{3.2}
+\]
+
+We have \(5\nmid k\). Indeed, if \(5\mid k\), then (3.1) modulo \(5\) gives \(b^2+c^2\equiv0\pmod5\). Since \(-1\) is not a square modulo \(5\), this forces \(5\mid b,c\), and \(5\mid a\) as well, contradicting primitivity.
+
+Let \(u,v\) be the integral face diagonals satisfying
+\[
+u^2=a^2+b^2,\qquad v^2=a^2+c^2.
+\]
+Modulo \(5\), using \(a=3k\), \(b=4B\), \(c=4C\), and (3.2), we obtain
+\[
+u^2\equiv 9k^2+16B^2
+\equiv -k^2+B^2
+\equiv -C^2\pmod5,
+\]
+and similarly
+\[
+v^2\equiv -B^2\pmod5.
+\]
+Because \(-1\) is a quadratic nonresidue modulo \(5\), the first congruence forces \(5\mid C\), and the second forces \(5\mid B\). Equation (3.2) then forces \(5\mid k\), contradicting \(5\nmid k\).
+
+Thus \(3/5\) is impossible, completing the \(3/n\) family.
+
+**Status:** complete proof for every feasible denominator \(n\geq4\).
+
+## 4. Numerator \(4\): every \(4/n\) is impossible
+
+### 4.1 All denominators except \(n=5\)
+
+The necessary square equation is
+\[
+m^2=n^2-16,\qquad (n-m)(n+m)=16.
+\]
+The positive same-parity factor pairs of \(16\) are \((2,8)\) and \((4,4)\). They give
+\[
+(n,m)=(5,3),\qquad (4,0).
+\]
+Since a cuboid requires \(n>4\), the only feasible exceptional denominator is \(n=5\). Hence every \(4/n\) with \(n\geq5\), \(n\ne5\), is excluded by the opposite face diagonal alone.
+
+### 4.2 The exceptional denominator \(n=5\): the \(4/5\) theorem
+
+The \(4/5\) case is the non-elementary entry M-211. Its proof reduces a hypothetical cuboid to a rational point with \(p>1\) on
+\[
+q^2=25p^4+14p^2+25.
+\]
+This quartic maps birationally, away from explicitly treated exceptional points, to
+\[
+E:\quad w^2=x(x-64)(x+36).
+\]
+The recorded two-isogeny descent computes both descent images to have order \(2\), giving
+\[
+\operatorname{rank}E(\mathbb Q)=0.
+\]
+The eight explicitly exhibited rational points exhaust the torsion by good-reduction bounds at \(7\) and \(11\). Tracing those points back through the inverse map gives only the exceptional parameters \(p=0,\pm1\), never \(p>1\). This contradicts the parameter forced by the cuboid construction.
+
+See [M-211: full \(4/5\) proof](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md).
+
+**Audit note.** The two-isogeny quartic residue sets and the point counts \(\#E(\mathbb F_7)=8\), \(\#E(\mathbb F_{11})=16\) were recomputed as finite arithmetic checks while preparing this ledger. The written M-211 argument remains the detailed proof record; this ledger does not claim a separate formal proof-assistant verification.
+
+**Status:** the \(4/5\) proof is recorded in M-211; combined with §4.1, this excludes every feasible reduced ratio \(4/n\).
+
+---
+
+## 5. How to extend this ledger
+
+For a new numerator \(r\):
+
+1. Reduce the proposed ratio to coprime positive integers \(r/n\).
+2. Require \(n>r\).
+3. Test whether \(n^2-r^2\) can be a square by factoring
+   \[
+   (n-m)(n+m)=r^2.
+   \]
+4. Record every exceptional denominator where this elementary obstruction vanishes.
+5. For each exception, use the remaining face-diagonal equations; do not infer impossibility merely because the opposite-face test is inconclusive.
+6. Give every claim a status: **proved**, **conditional**, **computational evidence only**, or **open**. Keep a separate proof file for non-elementary cases.
+
+## Scope
+
+These are fixed-ratio exclusions. Even excluding every ratio in a finite or infinite family of forms does not by itself prove that no perfect cuboid exists. The general perfect-cuboid existence problem remains a separate open problem.
