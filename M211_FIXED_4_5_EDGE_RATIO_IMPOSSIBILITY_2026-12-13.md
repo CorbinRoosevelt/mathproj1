@@ -284,7 +284,7 @@ Since (12) says the rank is zero, all rational points are torsion.
 The torsion bound and these eight points therefore give the complete list
 of \(E(\mathbb Q)\).
 
-For the six nonexceptional affine points, formula (8) gives
+For the five nonexceptional affine points, formula (8) gives
 \[
 \begin{array}{c|c}
 (x,w)&p\\ \hline
