@@ -221,3 +221,11 @@ Before relying on the published proof verbatim, check the corrected divisor calc
 
 
 M-210 uses the M-209 rank-zero theorem plus an independently certified rational torsion classification to exclude every nondegenerate \(\mathbb Q(s)\)-section of Peschmann's genus-three \(C_A\). It still leaves isolated rational points on special fibres open.
+
+
+For clarity, with the corrected relation \(2T_4=T_2\) and \(T_3=T_1+2T_4\), the divisor of \(g(P)=f(P+T_4)/f(P)\) is
+\[
+(T_1+3T_4)+(3T_4)+(T_2)+(T_3)
+-(T_1)-(O)-(T_4)-(T_1+T_4).
+\]
+All eight points are distinct in the subgroup \(\langle T_1,T_4\rangle\cong\mathbb Z/2\times\mathbb Z/4\), and every coefficient is odd. Hence \(g\) cannot be a square in the function field. This explicitly repairs the parity step, subject to the paper's intended base field for \(T_4\).
