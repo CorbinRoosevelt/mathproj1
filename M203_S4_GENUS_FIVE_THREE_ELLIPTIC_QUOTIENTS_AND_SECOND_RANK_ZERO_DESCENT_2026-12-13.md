@@ -156,3 +156,66 @@ Peschmann's Paper 1, §10, constructs a genus-five double cover \(C_{T_4}\to E_A
 The exact quotient identities, quartic factorization, Weierstrass transformation, 2-isogeny coefficients, good-reduction counts, and order-four point are checked in scripts/m191_s4_rank_zero_quartic_audit.py. The underlying rank-zero input for \(E_A''\) is checked in scripts/peschmann_s4_eadoubleprime_pari.gp.
 
 Scope: this is an independent proof of the same fixed-fibre rational-point classification, not a global perfect-cuboid result.
+
+
+## 6. The full three-quotient pattern
+
+The same genus-five curve has two further involutions with genus-one quotients. This is the useful structural point: at the specialization \(c=161/289\), there are three degree-two maps from \(C\) to genus-one curves \(D_\sigma,D_\tau,D_\iota\), and each quotient is itself 2-isogenous to one of Peschmann's three elliptic quotients \(E_A,E_A',E_A''\).
+
+### Quotient by \(\sigma:(h,\alpha,\beta)\mapsto(-h,\alpha,\beta)\)
+
+The fixed points lie above \(h=0,\infty\), eight in total. Put
+\[
+t=h^2,\quad q=\alpha+\beta,\quad r=\alpha-\beta.
+\]
+Then \(qr=4ct\) and \(q^2+r^2=4(t^2+1)\). Eliminating \(t,r\), with \(y_\sigma=r(q^2-4c^2)/(2c)\), gives
+\[
+D_\sigma:\quad y_\sigma^2=(q^2-4)(q^2-4c^2).
+\]
+The map
+\[
+D_\sigma\longrightarrow E_A:\quad
+t=\frac{qr}{4c},\qquad w=\alpha\beta=\frac{q^2-r^2}{4}
+\]
+has degree two, where \(E_A:w^2=t^4+A t^2+1\), \(A=2-4c^2\). Since both curves have rational points, this is a rational 2-isogeny after choosing origins.
+
+### Quotient by \(\tau:(h,\alpha,\beta)\mapsto(1/h,\alpha/h^2,\beta/h^2)\)
+
+The fixed points lie above \(h=\pm1\), eight in total. Put
+\[
+u=h+h^{-1},\quad a=\alpha/h,\quad b=\beta/h,\quad q=a+b,\quad r=a-b.
+\]
+Then \(a^2=u^2+2c-2\), \(b^2=u^2-2c-2\), \(qr=4c\), and \(q^2+r^2=4u^2-8\). With \(y_\tau=2qu\),
+\[
+D_\tau:\quad y_\tau^2=q^4+8q^2+16c^2.
+\]
+The degree-two map to Peschmann's
+\[
+E_A':\quad w^2=u^4-4u^2+(A+2)
+\]
+is \(u=y_\tau/(2q)\), \(w=ab=(q^2-r^2)/4\).
+
+### Quotient by \(\iota\)
+
+This is the quotient already used in the theorem. Its model is
+\[
+D_\iota:\quad y_\iota^2=q^4-8q^2+16c^2,
+\]
+and its degree-two map to
+\[
+E_A'':\quad w^2=u^4+4u^2+(A+2)
+\]
+is \(u=y_\iota/(2q)\), \(w=ab=(q^2-r^2)/4\).
+
+The exact quartic \(j\)-invariants are
+\[
+j(D_\sigma)=
+\frac{13350979617415439280823624321}{363628103290905600000000},
+\]
+\[
+j(D_\tau)=j(D_\iota)=
+\frac{65553197996161}{20996010000}.
+\]
+These values are independently checked in the M-191 exact-arithmetic audit. In particular, the three quotient maps are not guesses based on matching \(j\)-invariants: the maps themselves have degree two, and their rational points make them 2-isogenies. The \(j\)-invariants are a consistency check against the explicit 2-isogenous targets.
+
+Thus the M-191 genus-five fibre product carries three explicit degree-two elliptic quotients, each sitting one 2-isogeny away from one of Peschmann's three elliptic factors. This gives a concrete bridge between the genus-five fibre-product model and the elliptic quotient decomposition of the genus-three Peschmann curve. It still does not identify this curve with the separate \(C_{T_4}\to E_A\) cover of Paper 1, §10.
