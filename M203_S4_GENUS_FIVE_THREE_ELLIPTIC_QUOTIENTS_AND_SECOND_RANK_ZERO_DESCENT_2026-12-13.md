@@ -149,7 +149,7 @@ The branch points of \(C\to D\) lie above \(h=\pm i\), so none is rational. Each
 
 ## 5. Relation to Peschmann's genus-five covering strategy
 
-Peschmann's Paper 1, §10, constructs a genus-five double cover \(C_{T_4}\to E_A\) using the rational 4-torsion translation function \(f(P+T_4)/f(P)\). M-203 does **not** identify \(C\) with that \(C_{T_4}\): its quotient \(D\) is 2-isogenous to \(E_A''\), and the displayed quotient map is not the \(C_{T_4}\to E_A\) map. What M-203 adds is a second, explicit genus-one quotient of the M-191 fibre product, directly linked by a 2-isogeny to the \(E_A''\) factor in Peschmann's genus-three decomposition. This may be useful when comparing Prym and covering constructions, but no abstract isomorphism with \(C_{T_4}\) is claimed.
+Peschmann's Paper 1, §10, constructs a genus-five double cover \(C_{T_4}\to E_A\) using the rational 4-torsion translation function \(f(P+T_4)/f(P)\). M-203 does **not** identify \(C\) with that \(C_{T_4}\): its quotient \(D\) is 2-isogenous to \(E_A''\), and the displayed quotient map is not the \(C_{T_4}\to E_A\) map. What M-203 adds is a further explicit genus-one quotient of the M-191 fibre product, directly linked by a 2-isogeny to the \(E_A''\) factor in Peschmann's genus-three decomposition. This may be useful when comparing Prym and covering constructions, but no abstract isomorphism with \(C_{T_4}\) is claimed.
 
 ## Reproducibility
 
