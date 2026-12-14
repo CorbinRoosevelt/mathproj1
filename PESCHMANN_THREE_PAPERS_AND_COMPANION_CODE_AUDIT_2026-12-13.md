@@ -269,3 +269,10 @@ The literature tree now relevant to this project is:
 3. Peschmann Paper 3 (arXiv:2604.28072): structural master-tuple converse and 1,072 fiber eliminations.
 4. Cipollini (arXiv:2609.14526): complementary 968 eliminations; together with Paper 3 covers all 2,040 fibers through \(m=100\).
 5. The repository's M-191 and M-195–M-201: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
+
+
+## M-200 strengthening — full 2-primary vanishing on the actual quartic quotient pair
+
+The exact rank-one PARI outputs for the actual quartic Jacobian pair are [1,1,0,[point]] on both curves. Their rational 2-torsion dimensions are T=2 and T=1. Using PARI's \(r_2=C-T-s\) and \(C=T+R+S\), with R=1 and s=0, gives S=dim Sha[2]=0 on each curve. This implies the stronger unconditional statement Sha(F_1)[2∞]=Sha(F_2)[2∞]=0: any nonzero 2-primary torsion element would have a nonzero multiple of order two. No finiteness conjecture is used.
+
+This is a specific twist comparison, not a new general phenomenon: quadratic twists with varying rank and Selmer rank are a classical subject (Mazur–Rubin, *Ranks of twists of elliptic curves and Hilbert's tenth problem*, Invent. Math. 181 (2010), https://link.springer.com/article/10.1007/s00222-010-0252-0). The exact arithmetic for the Peschmann specialization is recorded in [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
