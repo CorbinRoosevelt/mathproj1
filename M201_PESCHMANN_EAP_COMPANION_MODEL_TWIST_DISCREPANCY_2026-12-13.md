@@ -1,7 +1,7 @@
 # M-201 — a twist mismatch in the companion Weierstrass model for Peschmann's \(E_A'\)
 
 **Date:** 2026-12-13  
-**Status:** exact birational calculation, exact \(c_6\)-twist comparison, and PARI/GP rank certificates. This identifies a model mismatch at one specialization; it is not a claim that Peschmann's main nonexistence theorem is false.
+**Status:** exact birational calculation, exact \(c_6\)-twist comparison, and PARI/GP rank certificates. Here (s) denotes the reciprocal representative (s'=b/ain(0,1)) used in the companion scan. This identifies a model mismatch at one specialization; it is not a claim that Peschmann's main nonexistence theorem is false.
 
 ## Finding
 
