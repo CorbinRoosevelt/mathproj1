@@ -260,4 +260,9 @@ c_6({\rm code})/c_6({\rm actual})=-1/(8V^3)
 \]
 At \(s=1/4\), the actual quotient and target both have exact rank one; the code model and its target both have exact rank zero. Exact outputs and \(c_6\) ratio are checked in successful PARI audit 49181578578.
 
-A full comparison of all 119 coprime pairs \(1\le a<b\le19\) has been added as scripts/peschmann_paper1_actual_eap_rank_scan.gp and workflow run 49182956598. It was queued when this status was written; do not quote aggregate counts until the log is inspected.
+A successful full comparison of all 119 coprime pairs \(1\le a<b\le19\) is in [workflow run 49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598). The log confirms actual quotient ranks positive for all 119, no uncertain rank bounds, and code-model rank zero for 54; all 54 are positive-rank mismatches. The script uses 119 explicit top-level PARI calls, captures stderr, and fails on diagnostics.
+
+
+## M-202 — generic rank lower bound for the actual \(E_A'\) quotient
+
+The actual quotient Jacobian has a rational section \(P(s)=(-4,4V(s))\). At \(s=1/4\), the specialization \(P_0=(-4,1920/289)\) reduces to order 8 modulo 19 and order 10 modulo 31; both primes are good. Mazur's torsion theorem and injectivity of prime-to-\(p\) torsion under good reduction prove \(P_0\) nontorsion, hence \(P(s)\) nontorsion over \(\mathbb Q(s)\). Therefore the generic rank is at least one. The all-119 scan independently confirms every tested actual quotient has positive rank. Full proof and references: [M-202](../M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md).
