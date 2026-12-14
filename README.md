@@ -35,7 +35,7 @@ The repository's M-191 fixed-\(s=4\) genus-five classification is complementary:
 
 ## M-200 — quadratic twist activates nontrivial 2-primary Sha on Peschmann's s=4 quotient
 
-The actual Peschmann quartic quotient Jacobian F_1 and its 2-isogenous target F_2 both have rank one and no 2-primary Sha at all: Sha(F_1)[2∞]=Sha(F_2)[2∞]=0. Their common quadratic twist by -1 is the M-199 pair E,J, both rank zero; on that twist Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. The companion code uses a different -15 twist of the quotient, not the quotient itself; see [M-201](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md) for the exact model discrepancy.
+The actual Peschmann quartic quotient Jacobian F_1 and its 2-isogenous target F_2 both have rank one and no 2-primary Sha at all (the generic rank of the full E_A' family is at least one by M-202): Sha(F_1)[2∞]=Sha(F_2)[2∞]=0. Their common quadratic twist by -1 is the M-199 pair E,J, both rank zero; on that twist Sha(E)[2∞] ≅ (Z/2)^2, while 2 Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. The companion code uses a different -15 twist of the quotient, not the quotient itself; see [M-201](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md) for the exact model discrepancy.
 
 - [M-200 proof and exact twist identification](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
 - [Successful PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578)
