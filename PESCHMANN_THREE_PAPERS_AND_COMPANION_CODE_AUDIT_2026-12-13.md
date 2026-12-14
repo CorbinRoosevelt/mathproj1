@@ -307,3 +307,14 @@ j(E_A)=\frac{164810665209657549410090824321}{60743509039087274201760000}.
 Thus the displayed natural elliptic quotient of \(C_{T_4}\) is not either of the displayed natural elliptic quotients \(Q_\pm\) of M-191. This rules out identifying the two *as these displayed double-cover models*; it is not, by itself, a proof that the abstract genus-five curves cannot be isomorphic under some other involution.
 
 Accordingly, M-191's exact 16-point classification does **not** currently solve the \(C_{T_4}\) rational-point problem posed in Paper 1, §10. The two genus-five curves must remain separate objects in the project map until an explicit birational/isomorphism or a stronger non-isomorphism argument is supplied. M-199/M-200 concern the elliptic quotients and their quadratic twists; they do not compute \(J(C_{T_4})(\mathbb Q)\) or its Prym rank.
+
+
+### M-202 update: an explicit 2-isogenous elliptic quotient
+
+The M-191 fibre product has a further involution
+\[
+(h,\alpha,\beta)\mapsto(-1/h,-\alpha/h^2,-\beta/h^2)
+\]
+whose quotient is the genus-one quartic \(y^2=q^4-8q^2+16c^2\). Its Jacobian is \(y^2=x(x+1024)(x+3600)\), a 2-isogenous curve to Peschmann's \(E_A''\) factor \(y^2=x(x-49)(x-529)\). This gives M-191 a second rank-zero elliptic descent and an independent proof of its 16-point classification; see [M-202](M202_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md).
+
+This improves the structural connection to Paper 1, but the quotient is the 2-isogenous partner of \(E_A''\), not \(E_A\). The Paper 1 curve \(C_{T_4}\to E_A\) therefore remains a distinct covering problem unless a separate birational or isogeny-of-coverings argument is supplied. The new quotient does not yet determine the Prym rank left open in Paper 1, §10.
