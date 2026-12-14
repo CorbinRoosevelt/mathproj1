@@ -1,3 +1,9 @@
+## Fixed-ratio exclusion ledger
+
+A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the exceptional 3/5 descent, and the 4/n family including the elliptic-curve treatment of 4/5. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
+
+---
+
 ## M-212 — the fixed edge/body-diagonal ratio 2/3 is impossible
 
 If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=b²+c²=d²−a²=5k², impossible because its 5-adic valuation would be odd. Thus 4/6 is excluded immediately. This is an elementary fixed-ratio result only.
