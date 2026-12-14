@@ -1,3 +1,9 @@
+## Auxiliary fixed-ratio theorem — 4/5 (2026-12-13)
+
+A separate fixed-ratio argument now proves that no perfect cuboid has an edge/body-diagonal ratio 4/5. The reduction gives q²=25p⁴+14p²+25 with p>1; an explicit two-isogeny descent on E: w²=x(x−64)(x+36) gives rank zero and a complete rational-point list, excluding p>1. Full proof: [M-211](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md); finite arithmetic audit: [script](../scripts/m211_fixed_4_5_ratio_audit.py).
+
+This is a narrow fixed-ratio result and does not change the primary research priority or settle the unrestricted perfect-cuboid problem.
+
 ## M-204 — new two-rotation function-field fibration (2026-12-13)
 
 An auxiliary E1 line now has an exact no-section theorem. Fixing one Pythagorean rotation and allowing the second to vary gives a genus-five curve \(C_r\), with a genus-two quotient \(D_r\) mapping to a rank-zero Legendre elliptic surface. Exact torsion-preimage analysis gives
