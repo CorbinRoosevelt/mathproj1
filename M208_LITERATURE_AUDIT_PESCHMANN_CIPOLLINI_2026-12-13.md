@@ -109,29 +109,47 @@ Cipollini's methods are nevertheless relevant as a methodological reference. In 
 - Cipollini scripts/data: https://github.com/mrricky22/968-fibers
 
 
-## 2.1. A geometric rank bound after the quadratic base change
+## 2.1. Geometric rank zero after the quadratic base change
 
-The quadratic base change can be made more concrete. The map
+The local fibre calculation sharpens the preceding rank comparison all the way to rank zero.
+
+The map
 [
 r=\frac{2s}{s^2-1}
 ]
-is branched over (r=\pm i). The M-204 elliptic surface (E_r\to\mathbb P^1_r) has six (I_4) fibres at (r=0,\infty,\pm1,\pm i). After base change:
-- the four unramified singular values (0,\infty,1,-1) each have two preimages, giving eight (I_4) fibres;
-- the two ramified values (i,-i) each have one ramified preimage, and (I_4) becomes (I_8).
+has degree two and is branched over (r=\pm i). The M-204 elliptic surface
+[
+E_r:Y^2=X(X-1)(X-h(r)^2)
+]
+has six multiplicative fibres of type (I_4), at (r=0,\infty,\pm1,\pm i). This follows directly from the Legendre discriminant
+[
+\Delta=16\lambda^2(1-\lambda)^2,\qquad \lambda=h(r)^2,
+]
+together with the fact that (c_4=16(1-\lambda+\lambda^2)) is a unit at the relevant local minimal models. At (r=0,\infty), (1-\lambda) has order two; at (r=\pm i), (lambda) has order two; and at (r=\pm1), (1/\lambda) has order two after the standard Legendre change of model. In each case the minimal discriminant has valuation four and (c_4) is a unit.
 
-Thus the relatively minimal base-changed elliptic surface has fibre configuration
+Under the degree-two base change:
+- the four unramified singular values (0,\infty,1,-1) each have two preimages, giving eight (I_4) fibres;
+- the two ramified values (i,-i) each have one ramified preimage. A ramified base change of index two sends a multiplicative (I_4) fibre to (I_8).
+
+There are no other singular fibres, since the original elliptic surface is smooth away from those six values and base change preserves smoothness there. The relatively minimal base-changed surface therefore has fibre configuration
 [
-I_4^8 I_8^2,
+I_4^8 I_8^2.
 ]
-Euler number (8\cdot4+2\cdot8=48), and (chi(\mathcal O)=4). For an elliptic surface over (mathbb P^1), (h^{1,1}=10\chi(\mathcal O)+2=42). The reducible-fibre root lattice has rank
+Its Euler number is (8\cdot4+2\cdot8=48), so (chi(\mathcal O)=48/12=4). For a relatively minimal elliptic surface with section over (mathbb P^1), (q=0), (p_g=\chi(\mathcal O)-1=3), and
 [
-8\cdot\operatorname{rank}(A_3)+2\cdot\operatorname{rank}(A_7)
-=8\cdot3+2\cdot7=38.
+h^{1,1}=b_2-2p_g=(48-2)-6=40.
 ]
-Shioda–Tate therefore gives the geometric bound
+The reducible-fibre root lattice is (A_3^8\oplus A_7^2), of rank
 [
-\operatorname{rank}E_A(\overline{\mathbb Q}(s))
-=\operatorname{rank}E_r(\overline{\mathbb Q}(s))
-\le 42-2-38=2.
+8\cdot3+2\cdot7=38.
 ]
-This is a genuine improvement over leaving the base-change rank entirely uncontrolled, but it does not decide whether the rank is 0, 1, or 2. Equivalently, it bounds the rank of the anti-invariant quadratic-twist contribution by 2, since the invariant part is the M-204 rank-zero group. A proof that the geometric Picard number is at most 40 would force rank zero; alternatively, one can seek explicit independent sections and determine the exact rank. This calculation assumes the stated fibre types remain relatively minimal after the indicated ramified base change; the local minimal models at the two ramified fibres should be included in a formal audit before promoting this to a certified theorem.
+Shioda–Tate gives
+[
+\rho=2+38+\operatorname{rank}E_A(\overline{\mathbb Q}(s)).
+]
+Since (\rho\le h^{1,1}=40), the geometric Mordell–Weil rank is at most zero, hence exactly zero:
+[
+\boxed{\operatorname{rank}E_A(\overline{\mathbb Q}(s))=0.}
+]
+
+This appears to close the generic-rank gap identified in Peschmann §4.3 for the distinguished quotient (E_A). The argument is geometric, not a specialization heuristic. It does not settle the ranks of (E'_A,E''_A), the residual Kummer descent class on (E_A), or the genus-five Prym problem. The proof depends on the exact Legendre identification in §2 and the local fibre analysis above; those identities and fibre types should be independently checked in the dedicated M-209 proof note before treating the result as fully audited.
