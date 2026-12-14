@@ -26,7 +26,7 @@ Its specialization at \(s=1/4\) is nontorsion (reductions have orders 8 mod 19 a
 The M-191 genus-five fibre product has three involutions with genus-one quotients (D_\sigma,D_\tau,D_\iota). Each quotient is 2-isogenous to one of Peschmann's three elliptic factors (E_A,E_A',E_A''), respectively. The (D_\iota) quotient has model (y^2=q^4-8q^2+16(161/289)^2), with Jacobian (E_D:y^2=x(x+1024)(x+3600)), 2-isogenous to the rank-zero (E_A'':y^2=x(x-49)(x-529)). This gives an independent rank-zero descent and recovers the exact 16-point classification in M-191.
 
 - [M-203 proof and quotient map](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md)
-- [Exact arithmetic audit](scripts/m191_s4_rank_zero_quartic_audit.py)
+- [Exact arithmetic audit](scripts/m191_s4_rank_zero_quartic_audit.py); [successful CI run 49183703427](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49183703427)
 
 ---
 
