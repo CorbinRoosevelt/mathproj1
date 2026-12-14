@@ -1,3 +1,15 @@
+## M-212 — exclusion of the fixed edge/body-diagonal ratio 2/3
+
+**Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to 2/3 (hence none has ratio 4/6).
+
+**Proof.** Write a=2k and d=3k. The opposite face diagonal f is an integer and satisfies f²=d²−a²=5k². Its 5-adic valuation would obey 2v₅(f)=1+2v₅(k), an even integer equal to an odd integer, contradiction.
+
+**Status:** elementary_proof_complete.
+
+**Scope.** Fixed ratio only; no implication to other ratios or the unrestricted conjecture.
+
+**Evidence.** [M-212 proof](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md).
+
 ## M-211 — exclusion of the fixed edge/body-diagonal ratio 4/5
 
 **Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to 4/5.
