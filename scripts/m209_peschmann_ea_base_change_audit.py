@@ -18,11 +18,14 @@ def main():
 
     k = 4*s*(1 - s**2)/(1 + s**2)**2
     assert sp.factor(1 - c**2 - k**2) == 0
+    z = 2*r/(1 - r**2)
+    assert sp.factor(h**2 - 1 - z**2) == 0
 
     A = 2 - 4*c**2
     lambda_A = (A - 2)/(A + 2)
     lambda_M204 = h**2
     assert sp.factor(lambda_A - 1/(1 - lambda_M204)) == 0
+    assert sp.factor(A + 2 - (2*k)**2) == 0
 
     # The map r(s) has degree two; its critical points s=±i map to r=∓i.
     dr = sp.factor(sp.diff(r, s))
