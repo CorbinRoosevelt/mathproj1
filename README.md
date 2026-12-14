@@ -1,3 +1,12 @@
+## M-211 — the fixed edge/body-diagonal ratio 4/5 is impossible
+
+A primitive cuboid with an edge/body-diagonal ratio 4/5 would give a rational point with parameter p>1 on q²=25p⁴+14p²+25. This quartic maps to E: w²=x(x−64)(x+36). An explicit two-isogeny descent gives rank zero; the eight rational points are determined by good reduction at 7 and 11, and none maps back with p>1. This is a fixed-ratio theorem only; the unrestricted perfect-cuboid problem remains open.
+
+- [Full hand proof and descent](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
+- [Exact finite-arithmetic audit](scripts/m211_fixed_4_5_ratio_audit.py); [CI workflow](.github/workflows/m211-fixed-4-5-ratio-audit.yml)
+
+---
+
 ## M-207 — uniform exclusion of both order-four torsion lifts
 
 The order-four inverse-image square conditions reduce to a genus-three curve that is bielliptic. Its elliptic quotient is
