@@ -205,4 +205,4 @@ modulo rational squares. Thus the code model is a nontrivial quadratic twist of 
 
 At \(s=1/4\), PARI gives rank one for the actual quotient, with point \((-4,1920/289)\), and rank zero for the code model. The actual 2-isogenous target likewise has rank one, while the code target has rank zero. The paper's main nonexistence theorem is not refuted; its rank scan is computational evidence, not the unconditional proof.
 
-Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181578578. Full 119-pair scan: [workflow run 49181687102](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181687102), pending log review.
+Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181578578. Full 119-pair scan: [workflow run 49182232276](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182232276), queued pending log review.
