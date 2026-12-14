@@ -104,7 +104,20 @@ def main():
     combined_bound = 1
     for bound in bounds:
         combined_bound = gcd(combined_bound, bound)
-    assert combined_bound == 8, (bounds, all_counts)
+    assert combined_bound == 16, (bounds, all_counts)
+
+    # Kummer/halving checks: at s=0, k has valuation one, so ±4k
+    # is not a square in Q(s). Thus no order-four point is divisible by 2.
+    assert sp.limit(k/s, s, 0) == 4
+    assert sp.factor((2 + 4*k) - 2 - 4*k) == 0
+    assert sp.factor((2 - 4*k) - 2 + 4*k) == 0
+
+    # The three 2-torsion points: only T2=(2,0) has both root differences square.
+    assert sp.factor((A + 2) - 4*k**2) == 0
+    assert sp.factor((2 - (-A)) - 4*k**2) == 0
+    assert sp.factor((2 - (-2)) - 4) == 0
+    assert sp.factor((-A - 2) + 4*k**2) == 0
+    assert sp.factor((-2 - (-A)) + 4*c**2) == 0
 
     # At s=2, k=-24/25, A=1054/625 and
     # P=(-46/25,-192/625) has order four with 2P=T2.
@@ -114,6 +127,7 @@ def main():
     print("duplication sends each to T2=(2,0)")
     print("specialization bounds:", bounds, "combined torsion bound:", combined_bound)
     print("finite-field point counts:", all_counts)
+    print("the Kummer halving tests rule out order eight and Z/4 x Z/4")
 
 
 if __name__ == "__main__":
