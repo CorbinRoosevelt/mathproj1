@@ -60,7 +60,7 @@ The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+
 Thus the two isogenous curves have the same 2-rank of Sha but opposite 2-divisibility profiles. In particular Sha(J) contains (Z/4Z)^2. This is a specialization-level comparison using standard PARI/Cassels-pairing invariants, not a new general theorem and not a perfect-cuboid proof.
 
 - [M-199 proof and literature boundary](M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md)
-- [PARI source](scripts/peschmann_s4_eadoubleprime_pari.gp); [audit run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361)
+- [PARI source](scripts/peschmann_s4_eadoubleprime_pari.gp); [audit run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505)
 
 ---
 
