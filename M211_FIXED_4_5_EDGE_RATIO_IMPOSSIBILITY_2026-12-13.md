@@ -319,4 +319,6 @@ the proof of the rank statement is the explicit hand descent above.
 
 For the standard 2-isogeny descent construction and rank formula, see
 [the SageMath two-isogeny descent reference](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/descent_two_isogeny.html)
-and Silverman, *The Arithmetic of Elliptic Curves*, Chapter X.
+and Silverman, *The Arithmetic of Elliptic Curves*, Chapter X. The
+committed arithmetic audit passed GitHub Actions run
+[49217534048](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49217534048).
