@@ -139,3 +139,10 @@ This proves the theorem.
 - R. Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, arXiv:2604.09328, §§4.1–4.3: https://arxiv.org/abs/2604.09328
 - M-204, *Two-rotation genus-five fibration*: [TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md](TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md)
 - M-208, literature comparison: [M208_LITERATURE_AUDIT_PESCHMANN_CIPOLLINI_2026-12-13.md](M208_LITERATURE_AUDIT_PESCHMANN_CIPOLLINI_2026-12-13.md)
+
+
+## Verification record
+
+The exact symbolic parameter/base-change and surface-arithmetic audit passed in GitHub Actions:
+- Run 49195777248: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49195777248
+- The script checks the parameter identities, triviality of the Legendre twist, degree-two branch values, fibre Euler/root-lattice arithmetic, and the resulting Shioda–Tate rank bound. The local Kodaira fibre analysis remains the mathematical argument in §2–§3, not a finite-sample assertion.
