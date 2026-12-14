@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -26,6 +26,21 @@
     "proved_exact_integer_identity"
   ],
   "claims": [
+    {
+      "id": "M-211",
+      "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 4/5.",
+      "status": "hand_proof_in_scope",
+      "scope": "Fixed-ratio exclusion only. The unrestricted perfect-cuboid problem remains open.",
+      "evidence": "Primitive normalization and two primitive Pythagorean triples with common hypotenuse reduce either parity case to q^2=25p^4+14p^2+25 with p>1. The quartic maps on the relevant chart to E: w^2=x(x-64)(x+36). For E, the 2-isogeny descent images have sizes 2 and 2: the candidates for E are signed squarefree divisors of -2304, with d=±2 excluded modulo 25 and d=±3,±6 excluded modulo 9; for the isogenous curve E': y^2=x(x^2+56x+10000), negative classes are excluded by real positivity, d=2,10 are excluded modulo 16, and classes 1,5 occur. The rank formula gives rank 0. Good reductions at 7 and 11 have orders 8 and 16, and eight explicit rational points exhaust E(Q); their inverse quartic parameters are 0 or ±1, with the two exceptional points outside the finite-p chart. The companion arithmetic audit checks the residue enumerations, point counts, and point substitutions.",
+      "depends_on": [],
+      "source_files": [
+        "M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md",
+        "scripts/m211_fixed_4_5_ratio_audit.py"
+      ],
+      "gaps": [
+        "No conclusion for any other edge-to-space-diagonal ratio or for the unrestricted perfect-cuboid problem."
+      ]
+    },
     {
       "id": "M-187",
       "statement": "Assume E1. For γ=α/((1+√2)H) and θ=W₂−V₂√2, the full Hilbert reciprocity product over K=Q(√2), including all odd common primes p|NQ, equals the unrestricted product (2/W₂)(−N/H)(H W₁/Q), which is already 1 by the known mod-8 identity. The only apparent exceptional correction occurs for p|R with v_p(Q)<v_p(N), but there v_p(Q)=v_p(R) is even by E1, so the correction is termwise 1. Thus this quadratic Hilbert pairing yields no new E1 obstruction on any stratum.",
