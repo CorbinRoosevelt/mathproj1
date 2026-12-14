@@ -133,7 +133,7 @@ P_2=(4,2704/289)\in F_2(\mathbb Q).
 
 ## 4. Literature boundary
 
-Peschmann's Paper 1 gives the genus-three curve and the quartic quotient \(\mathcal E_A'\). The explicit birational transformation above reconstructs its actual Jacobian and corrects a model-identification issue in the companion rank-scan script; see M-201 for the exact discrepancy. The paper itself describes its rank scan as computational evidence, not as an unconditional nonexistence theorem. More generally, the existence of quadratic twists with changed Mordell–Weil rank or 2-Selmer rank is classical and is studied systematically by Mazur–Rubin; this note claims only the exact arithmetic of this particular quotient pair and its \(-1\)-twist, not a new general twist phenomenon.
+Peschmann's Paper 1 gives the genus-three curve and the quartic quotient \(\mathcal E_A'\). The explicit birational transformation above reconstructs its actual Jacobian and corrects a model-identification issue in the companion rank-scan script; see M-201 for the exact discrepancy. M-202 further proves that the actual (E_A') family has generic rank at least one via a non-torsion rational section. The paper itself describes its rank scan as computational evidence, not as an unconditional nonexistence theorem. More generally, the existence of quadratic twists with changed Mordell–Weil rank or 2-Selmer rank is classical and is studied systematically by Mazur–Rubin; this note claims only the exact arithmetic of this particular quotient pair and its \(-1\)-twist, not a new general twist phenomenon.
 
 The result here is an elliptic/Sha arithmetic statement at one specialization. It does not eliminate further perfect-cuboid fibers or prove the global conjecture.
 
