@@ -3,7 +3,7 @@
 The companion standard-library audit checks all eight quartic-cover residue enumerations used in the hand two-isogeny descent:
 - E, d=±2 modulo 25; E, d=±3,±6 modulo 9;
 - E', d=2,10 modulo 16.
-It confirms that each resulting residue set is disjoint from the square residues. It also checks the explicit d=5 point on E', the exact point counts #E(F7)=8 and #E(F11)=16, and all seven listed affine rational points on E. An exact source-equivalent run in the session returned PASS. The audit is a finite arithmetic regression; the rank-zero result is established by the hand descent in M211, not by the script.
+It confirms that each resulting residue set is disjoint from the square residues. It also checks the explicit d=5 point on E', the exact point counts #E(F7)=8 and #E(F11)=16, and all seven listed affine rational points on E. The committed script ran successfully in GitHub Actions: [run 49217534048](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49217534048) completed with conclusion success. The log prints every residue set, both group orders, and the final PASS line. The audit is a finite arithmetic regression; the rank-zero result is established by the hand descent in M211, not by the script.
 
 See [M-211 proof](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md), [audit script](../scripts/m211_fixed_4_5_ratio_audit.py), and [workflow](../.github/workflows/m211-fixed-4-5-ratio-audit.yml).
 
