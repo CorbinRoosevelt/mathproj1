@@ -1,3 +1,15 @@
+## M-207 — uniform exclusion of both order-four torsion lifts
+
+The order-four inverse-image square conditions reduce to a genus-three curve that is bielliptic. Its elliptic quotient is
+\[
+E:\quad Y^2=u^3+u^2-u.
+\]
+An exact 2-isogeny descent gives rank zero; reductions at 3 and 7 bound the torsion, and an explicit point has order 6. The six rational points show that the only order-four square-lift specializations are the degenerate values \(r=\pm1\). Together with M-205 and the explicit 2-torsion branches, this uniformly excludes **all eight generic elliptic-quotient torsion points** as sources of nondegenerate rational points on every specialized genus-two quotient. Any remaining point must map to a non-torsion point on a rank-jumping specialized elliptic curve; that problem remains open.
+
+- [Full 2-isogeny descent and uniform exclusion](M207_UNIFORM_ORDER_FOUR_TORSION_LIFT_EXCLUSION_2026-12-13.md)
+
+---
+
 ## M-205 — uniform exclusion of the identity-torsion lift on every nondegenerate rational fibre
 
 For the genus-two quotient (D_r) and its elliptic quotient (E_r) in M-204, the inverse image of the identity point on (E_r) has (y^2=q/(2q-1)=-4r^2/(r^4-6r^2+1)). M-205 proves this is not a rational square for **any** (r\in\mathbb Q\setminus\{0,\pm1\}). The proof reduces the exceptional-square condition to (S^2=T^4+6T^2+1), maps that quartic to (Y^2=X(X-1)(X-2)), and proves the latter has rank zero by an explicit 2-isogeny descent and torsion bound. Thus one of the eight generic torsion preimage branches is uniformly eliminated on all nondegenerate rational specializations. This does not eliminate the other torsion branches or non-torsion points on rank-jumping fibres.
