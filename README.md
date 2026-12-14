@@ -1,3 +1,12 @@
+## M-213 — numerator-five fixed-ratio family and the 5/13 frontier
+
+The opposite-face square condition excludes every feasible reduced ratio 5/n except 5/13. The remaining case reduces exactly to the simultaneous system `U²+V²=k²`, `x²=169U²+25V²`, `y²=25U²+169V²`, with `gcd(U,V)=1` and opposite parity. No impossibility proof for this system is claimed.
+
+- [Reduction and open frontier](M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md)
+- [Central fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
+
+---
+
 ## Fixed-ratio exclusion ledger
 
 A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the exceptional 3/5 descent, and the 4/n family including the elliptic-curve treatment of 4/5. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
