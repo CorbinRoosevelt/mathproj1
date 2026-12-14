@@ -97,7 +97,7 @@ J^{(-1)}:\quad y^2=x^3-3448x^2+4477456x.
 \]
 Scaling \(x\) by \(289=17^2\) identifies \(F_2\) with \(J^{(-1)}\).
 
-Thus M-199's \(E,J\) pair is exactly the common \(-1\)-twist of the actual quartic-quotient Jacobian pair \(F_1,F_2\).
+Thus M-199's \(E,J\) pair is exactly the common \(-1\)-twist of the actual quartic-quotient Jacobian pair \(F_1,F_2\). PARI's exact database identification gives \(F_1=38640\mathrm{cf}4\), \(F_2=38640\mathrm{cf}5\), \(E=4830\mathrm{bh}3\), and \(J=4830\mathrm{bh}6\). Thus the untwisted pair lies in isogeny class 38640.cf and its common \(-1\)-twist lies in 4830.bh.
 
 ## 3. Exact descent data
 
@@ -114,7 +114,7 @@ The first two entries prove exact ranks. The third entry is
 \[
 s=\dim_{\mathbb F_2}\bigl(\Sha[2]/2\Sha[4]\bigr).
 \]
-For the actual quotient pair, \(T_1=2,T_2=1\), \(R=1\), \(r_2=1\), and \(s=0\) on both curves. Hence \(S=\dim\Sha[2]=r_2+s-R=0\).
+For the actual quotient pair, \(T_1=2,T_2=1\), \(R=1\), \(r_2=1\), and \(s=0\) on both curves. Hence \(S=\dim\Sha[2]=r_2+s-R=0\). Any nonzero element of 2-power order has a nonzero multiple of order two, so this proves \(\Sha(F_i)[2^\infty]=0\) for both curves, without assuming finiteness of Sha.
 
 For the M-199 twist pair, \(T_E=2,T_J=1\), \(R=0\), and the descent outputs give:
 \[
@@ -139,13 +139,14 @@ The result here is an elliptic/Sha arithmetic statement at one specialization. I
 
 ## 5. Reproducibility
 
-The PARI/GP script scripts/peschmann_s4_eadoubleprime_pari.gp computes the actual quartic Jacobian and target, the companion-code twist, and the M-199 pair. Successful GitHub Actions audit:
-https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
+The PARI/GP script scripts/peschmann_s4_eadoubleprime_pari.gp computes the actual quartic Jacobian and target, the companion-code twist, and the M-199 pair. Successful GitHub Actions audit (including the explicit Sha[2] dimension calculations and Cremona/LMFDB identifications):
+https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505
 
 Relevant references:
 - Peschmann, arXiv:2604.09328: https://arxiv.org/abs/2604.09328
 - B. Mazur and K. Rubin, *Ranks of twists of elliptic curves and Hilbert's tenth problem*, Invent. Math. 181 (2010), 541–575: https://link.springer.com/article/10.1007/s00222-010-0252-0
 - PARI/GP ellrank documentation: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
+- PARI/GP ellidentify documentation: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellidentify
 - Companion code: https://github.com/renpe/euler-brick-obstructions
 - M-199: [isogenous Sha divisibility profiles](M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md)
 - M-201: [companion-code model discrepancy](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md)
