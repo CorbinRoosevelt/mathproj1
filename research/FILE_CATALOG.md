@@ -1,3 +1,9 @@
+## M-204 — two-rotation genus-five no-section theorem
+- [Full proof and scope](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md) — genus-five Master-Hit+E1 family, genus-two quotient, rank-zero elliptic quotient, exact torsion-preimage classification, and generic Jacobian rank.
+- [Finite-field audit](../scripts/two_rotation_finite_field_audit.py) — reproduces the point counts and reduction orders used in the proof.
+
+
+
 ## Literature scan — master-tuple tail and recent preprints
 - [Literature audit](../LITERATURE_SCAN_MASTER_TUPLE_TAIL_2026-12-12.md) — confirms the three-pair restart is subsumed by Peschmann's complete two-pair master parametrization; records the 2,040 claimed bounded fibres and a specific unverified p-adic tail-bound concern in Cipollini; flags two AI-assisted December preprints as unaudited; identifies the unbounded master-fibre tail as the real frontier.
 
