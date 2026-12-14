@@ -4,7 +4,7 @@ A direct birational map from Peschmann's quartic E_A' gives its actual Jacobian 
 
 - [M-201 derivation and scope](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md)
 - [Exact single-specialization PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578)
-- [119-specialization comparison workflow](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182477762)
+- [119-specialization comparison workflow](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598)
 
 ---
 
