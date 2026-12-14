@@ -539,3 +539,16 @@ The most directly applicable statement is Bianchi, *Quadratic Chabauty for (bi)e
 Here \(\sigma_p^{(\gamma)}\) is the sigma function associated to the local height splitting; in the ordinary case \(\gamma\) is the unit-root Frobenius constant and the function is the Mazur–Tate sigma function. The numerator and division polynomial have the same simple zeros, so the quotient extends analytically across the entire disk. Footnote 7 explicitly says one can take \(m\) to be the order of the reduced point, allowing different \(m\)'s on different disks.
 
 This is stronger and more exact than citing only the formal-group identity \(\lambda_p=-2\log\sigma_p\): it gives the local height on an arbitrary residue disk after prime-to-\(p\) multiplication. It is the key literature input for the finite-disk part of the (38,29) audit. Integrality of the cancelled quotient after pullback, and the exact model/differential normalization, must still be checked for the particular quotient curves.
+
+
+### Two-rotation genus-five fibration: prior-art boundary (2026-12-13)
+
+A separate two-rotation slice of the Master-Hit plus E1 square conditions yields the genus-five family \(C_r\) and genus-two quotient \(D_r\) recorded in TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md. The displayed \(D_r\) has a bielliptic involution and maps to a Legendre elliptic surface with six \(I_4\) fibers; torsion-preimage analysis proves that its only \(\mathbb Q(r)\)-points are the six degenerate points in the note.
+
+Prior-art checks:
+- The repository's docs/26 family \(C_T\) is a different displayed genus-five cover; its elliptic factors are not obtained from this model by the naive parameter identification \(\kappa=2z/(1+z^2)\).
+- AMRAL Radical-FDRS R4/R5--R7 studies a fixed-\(n\) Twin-\(\Psi\) genus-five fiber with a five-elliptic decomposition. One quotient \(j\)-function agrees with \(j(1+z^2)\) under \(z=2n/(1-n^2)\), while the other displayed factors differ at the same parameter in the checks made here. A complete birational/isogeny comparison is unresolved; do not claim the five-factor decomposition itself as novel. [AMRAL R4 note](https://amral.evemisslab.com/en/perfect-cuboid/radical-fdrs/files/Perfect_Cuboid_Radical_FDRS_R4_Conic_Elliptic_FiveFactor_Decomposition.md).
+- Ando's genus-five/Prym fibration is another relevant route; no birational identification with the displayed \(C_r\) has been established.
+
+The result claimed here is the explicit function-field no-section classification for the displayed \(D_r\), together with the rank calculation and its exact scope. It does not control isolated rational points on specialized fibers and is not a proof of the universal E1 obstruction.
+
