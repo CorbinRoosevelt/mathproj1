@@ -183,7 +183,7 @@ print("D_tau -> E_A' (2-isogeny):", j_Dtau)
 print("D_iota -> E_A'' (2-isogeny):", j_Diota)
 
 
-# M-202: second elliptic quotient D of the genus-five fibre product.
+# M-203: second elliptic quotient D of the genus-five fibre product.
 # Its quartic is y^2=q^4-8q^2+16c^2, with c=161/289.
 c = Q(161, 289)
 a = Q(46, 17)
@@ -237,7 +237,7 @@ Q_ED = (Q(-1024), Q(0))
 assert add_ed(P_ED, Q_ED) == (Q(-1920), Q(53760))
 assert add_ed((P_ED[0], -P_ED[1]), Q_ED) == (Q(-1920), Q(-53760))
 
-print("M-202 quotient E_D: y^2=x(x+1024)(x+3600)")
-print("M-202 good-reduction counts: #E_D(F_11)=8, #E_D(F_13)=16")
-print("M-202 order-four point: (1920,176640), double=(0,0)")
-print("M-202 rational torsion subgroup: Z/2 x Z/4, order 8")
+print("M-203 quotient E_D: y^2=x(x+1024)(x+3600)")
+print("M-203 good-reduction counts: #E_D(F_11)=8, #E_D(F_13)=16")
+print("M-203 order-four point: (1920,176640), double=(0,0)")
+print("M-203 rational torsion subgroup: Z/2 x Z/4, order 8")
