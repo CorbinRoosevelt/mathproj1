@@ -1,3 +1,9 @@
+
+
+## 10. Final closeout disposition (13 December 2026)
+
+The full claim-by-claim status, exact (E_A') twist correction, generic-rank theorem, Paper 2 conjecture boundary, 2,040-fibre bounded coverage, and remaining audit dependencies are consolidated in [PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md](PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md). In brief: Paper 1's independent Kummer/2-descent obstruction survives, but its (E_A') companion rank scan is a different quadratic twist; Paper 2's universal blocker/E1 remain conjectures; Paper 3 plus Cipollini claim all 2,040 fibres with max(m,n)<=100, while the Cipollini all-order p-adic tail bound remains un-audited here. None of these results resolves the unbounded master-fibre tail or the repository's fixed (s=4) genus-five rational-point problem.
+
 # Literature and code audit: Peschmann's three 2026 Euler-brick papers
 
 Date: 2026-12-13
