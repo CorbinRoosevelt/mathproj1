@@ -166,7 +166,72 @@ See [M-211: full \(4/5\) proof](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-
 
 ---
 
-## 5. How to extend this ledger
+
+## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
+
+### 5.1 The elementary denominator reduction
+
+For a reduced ratio \(5/n\), feasibility requires \(n>5\). The opposite-face condition is
+\[
+m^2=n^2-25,\qquad (n-m)(n+m)=25.
+\]
+The positive factor pairs of \(25\) with the same parity are \((1,25)\) and \((5,5)\). They give
+\[
+(n,m)=(13,12),\qquad(n,m)=(5,0).
+\]
+The second is the infeasible boundary \(n=5\). Thus every feasible denominator \(n>5\), except \(n=13\), is ruled out by the opposite face diagonal.
+
+### 5.2 The exceptional ratio \(5/13\): reduced simultaneous-square system
+
+The elementary square-gap argument does **not** decide \(5/13\). The following is a further reduction, not a proof of impossibility.
+
+Assume a primitive perfect cuboid has
+\[
+a=5k,\qquad d=13k.
+\]
+The opposite face diagonal gives
+\[
+b^2+c^2=144k^2.
+\]
+Modulo \(3\), a sum of two squares is zero only when both terms are zero, so \(3\mid b,c\). Write \(b=3B,c=3C\). Then
+\[
+B^2+C^2=16k^2.
+\]
+Modulo \(16\), the only way two square residues sum to zero is \(0+0\), so \(4\mid B,C\). Write
+\[
+b=12U,\qquad c=12V.
+\]
+It follows that
+\[
+\boxed{U^2+V^2=k^2.} \tag{5.1}
+\]
+
+Moreover \(\gcd(U,V)=1\): a prime dividing both \(U,V\) also divides \(k\) by (5.1), and hence divides all three edges \(5k,12U,12V\), contradicting primitivity. Thus \(U,V\) are coprime and of opposite parity.
+
+Let \(x,y\) be the two face diagonals involving the edge \(a=5k\). Their integrality requires
+\[
+x^2=25k^2+144U^2,\qquad
+y^2=25k^2+144V^2.
+\]
+Using (5.1), these become
+\[
+\boxed{
+x^2=169U^2+25V^2,\qquad
+y^2=25U^2+169V^2,\qquad
+U^2+V^2=k^2,
+}
+\tag{5.2}
+\]
+with positive coprime \(U,V\) of opposite parity.
+
+Conversely, any positive integer solution of (5.2) gives the three face-diagonal conditions and space diagonal for the candidate edges \((5k,12U,12V)\). Thus (5.2) is an exact equivalent Diophantine system for this ratio after the stated normalization.
+
+No descent or local obstruction excluding all primitive solutions of (5.2) is established in this ledger. In particular, do **not** mark \(5/13\) as impossible on the strength of the square-gap argument.
+
+**Status:** \(5/n\) is proved impossible for all feasible \(n\ne13\); the exceptional \(5/13\) case is open in this project ledger.
+
+
+## 6. How to extend this ledger
 
 For a new numerator \(r\):
 
