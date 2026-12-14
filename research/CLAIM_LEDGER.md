@@ -1,3 +1,14 @@
+## Peschmann program closeout — 2026-12-13
+
+The Peschmann-facing audit is consolidated in [PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md).
+
+- Paper 1: the companion-code (E_A') model is a systematic quadratic twist of the quotient in the paper. M-201 identifies the twist (d(s)=-s(1-s^2)); M-202 proves the actual family has generic rank at least one by an explicit non-torsion section. The exact generic rank remains open. The Paper 1 Kummer/2-descent obstruction is separate and unaffected.
+- Paper 2: universal exponent-one blocker and E1 statements remain conjectures; finite Master-Hit data are not universal proofs.
+- Paper 3: 1,072 bounded fibres are supported by the public scan. With Cipollini's complementary 968-fibre theorem, the stated bounded coverage is all 2,040 admissible fibres with max(m,n)<=100. Cipollini's deferred all-order p-adic tail estimate remains an independent audit target.
+- No Peschmann result currently transfers to the repository's fixed (s=4) genus-five (T_4) rational-point problem. The unbounded master-fibre tail remains open.
+
+This is a scope/claim disposition, not a global perfect-cuboid theorem.
+
 ## M-200 — the negative twist of Peschmann's actual quartic quotient has nontrivial 2-primary Sha
 
 **Result.** The actual Jacobian \(F_1:y^2=x(x+196/289)(x+2116/289)\) of Peschmann's \(c=161/289\) quartic quotient, and its 2-isogenous target \(F_2:y^2=x^3-(3448/289)x^2+(4477456/83521)x\), both have exact rank one and \(\Sha[2^\infty]=0\). Their common \(-1\)-twist is the M-199 pair \(E,J\), both rank zero. On that twist,
