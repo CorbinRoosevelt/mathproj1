@@ -1,0 +1,20 @@
+name: M-207 order-four elliptic quotient audit
+
+on:
+  push:
+    paths:
+      - "scripts/m207_order_four_elliptic_quotient_audit.py"
+      - ".github/workflows/m207-order-four-elliptic-quotient-audit.yml"
+      - "M207_UNIFORM_ORDER_FOUR_TORSION_LIFT_EXCLUSION_2026-12-13.md"
+  workflow_dispatch:
+
+jobs:
+  exact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact elliptic arithmetic
+        run: python scripts/m207_order_four_elliptic_quotient_audit.py
