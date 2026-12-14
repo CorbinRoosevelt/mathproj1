@@ -159,7 +159,7 @@ y^2=x^3-3448x^2+4477456x,
 \]
 and scaling by \(u^2=289\) gives \(F_2\). Thus M-199's nontrivial Sha filtration is the one on the \(-1\)-twist of the actual Peschmann quotient pair.
 
-There is an important companion-code caveat: the model used in paper1/pari_check_rank0.gp at \(s=1/4\) is not \(F_1\); it is a \(-15\)-twist of \(F_1\). At this specialization the actual quotient has rank one, while the code model has rank zero. M-201 gives the exact \(c_6\)-ratio and rank certificates. Consequently, the companion code's rank-zero output cannot be cited as a rank-zero certificate for the quartic quotient itself unless an alternative twist convention is intended.
+There is an important companion-code caveat: the model used in paper1/pari_check_rank0.gp at \(s=1/4\) is not \(F_1\); it is a \(-15\)-twist of \(F_1\). At this specialization the actual quotient has rank one, while the code model has rank zero. M-201 gives the exact \(c_6\)-ratio and rank certificates. Consequently, the companion code's rank-zero output cannot be cited as a rank-zero certificate for the quartic quotient itself unless an alternative twist convention is intended. M-202 proves the actual (E_A') family has generic rank at least one.
 
 ## 5. Literature and novelty boundary
 
