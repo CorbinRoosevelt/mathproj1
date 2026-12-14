@@ -1,6 +1,6 @@
 ## M-200 — the negative twist of Peschmann's actual quartic quotient has nontrivial 2-primary Sha
 
-**Result.** The actual Jacobian \(F_1:y^2=x(x+196/289)(x+2116/289)\) of Peschmann's \(c=161/289\) quartic quotient, and its 2-isogenous target \(F_2:y^2=x^3-(3448/289)x^2+(4477456/83521)x\), both have exact rank one and \(\Sha[2]=0\). Their common \(-1\)-twist is the M-199 pair \(E,J\), both rank zero. On that twist,
+**Result.** The actual Jacobian \(F_1:y^2=x(x+196/289)(x+2116/289)\) of Peschmann's \(c=161/289\) quartic quotient, and its 2-isogenous target \(F_2:y^2=x^3-(3448/289)x^2+(4477456/83521)x\), both have exact rank one and \(\Sha[2^\infty]=0\). Their common \(-1\)-twist is the M-199 pair \(E,J\), both rank zero. On that twist,
 \[
 \Sha(E)[2^\infty]\simeq(\mathbb Z/2\mathbb Z)^2,\qquad
 2\Sha(J)[4]=\Sha(J)[2]\simeq(\mathbb Z/2\mathbb Z)^2.
@@ -11,7 +11,7 @@ The Paper 1 companion-code model is a different \(-15\)-twist of \(F_1\), not th
 
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
-**Result.** The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. PARI gives ellrank(E)=[0,0,2,[]] and ellrank(J)=[0,2,0,[]]. With dim E(Q)[2]=2, dim J(Q)[2]=1, and both MW ranks zero, PARI's identities C=T+R+S and r₂=C−T−s give dim Sha(E)[2]=dim Sha(J)[2]=2. But s_E=2 and s_J=0, so
+**Result.** The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. PARI identifies them as 4830bh3 and 4830bh6 in isogeny class 4830.bh. PARI gives ellrank(E)=[0,0,2,[]] and ellrank(J)=[0,2,0,[]]. With dim E(Q)[2]=2, dim J(Q)[2]=1, and both MW ranks zero, PARI's identities C=T+R+S and r₂=C−T−s give dim Sha(E)[2]=dim Sha(J)[2]=2. But s_E=2 and s_J=0, so
 \[
 \Sha(E)[2^\infty]\simeq(\mathbb Z/2\mathbb Z)^2,\qquad
 2\Sha(J)[4]=\Sha(J)[2].
