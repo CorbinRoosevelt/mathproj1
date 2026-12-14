@@ -1,0 +1,22 @@
+name: M-209 Peschmann generic-rank base-change audit
+
+on:
+  push:
+    paths:
+      - "M209_PESCHMANN_EA_GEOMETRIC_GENERIC_RANK_ZERO_2026-12-13.md"
+      - "scripts/m209_peschmann_ea_base_change_audit.py"
+      - ".github/workflows/m209-peschmann-ea-base-change-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-symbolic-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install symbolic arithmetic
+        run: python -m pip install sympy
+      - name: Verify parameter and surface arithmetic
+        run: python scripts/m209_peschmann_ea_base_change_audit.py
