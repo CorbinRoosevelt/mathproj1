@@ -184,7 +184,17 @@ The same curve can be viewed over \(t=y^2\). The resulting \((\mathbb Z/2)^4\)-c
 \[
 \left\{0,1,\frac1q,\frac{q}{2q-1},\infty\right\}.
 \]
-The five genus-one character quotients give a Kani--Rosen isogeny over \(\mathbb Q(r)\):
+The five genus-one character quotients give a Kani--Rosen isogeny over \(\mathbb Q(r)\). The branch-cross-ratio and twist calculation is:
+
+| Omitted branch point | Legendre parameter \(\ell\) | Twist squareclass over \(\mathbb Q(z)\) | Over \(\mathbb Q(r)\) |
+|---|---:|---:|---:|
+| \(0\) | \(z^2\) | \(1\) | \(1\) |
+| \(1\) | \(z^4\) | \(-1\) | \(-1\) |
+| \(1/q\) | \(z^2\) | \(-1/(1+z^2)\) | \(-1\) |
+| \(q/(2q-1)\) | \(1+z^2\) | \(-1/(1+z^2)\) | \(-1\) |
+| \(\infty\) | \(1+z^2\) | \(1\) | \(1\) |
+
+Here the final column uses \(1+z^2=h^2\). Thus
 \[
 J(C_r)\sim
 E_{z^2}\times E_{z^2}^{(-1)}
@@ -192,7 +202,7 @@ E_{z^2}\times E_{z^2}^{(-1)}
 \times E_{z^4}^{(-1)},
 \tag{5}
 \]
-where \(E_\ell\) denotes the Legendre curve \(Y^2=X(X-1)(X-\ell)\), and \((-1)\) denotes the constant quadratic twist. The two pairs arise from equal-\(j\) quotients; the twist classes become \(-1\) over \(\mathbb Q(r)\) because \(1+z^2=h^2\).
+where \(E_\ell\) denotes \(Y^2=X(X-1)(X-\ell)\), and \((-1)\) denotes the constant quadratic twist.
 
 The rank contributions are as follows.
 
@@ -214,7 +224,7 @@ The section and specialization checks are reproduced in the companion audit scri
 ## 6. Prior-art boundary and limitations
 
 - The repository's docs/26_finite_length_routes.md studies a different genus-five family \(C_T\), with its own five elliptic factors and function-field rank calculation. The branch set and Legendre parameters above are not obtained from that model by the naive identification \(\kappa=2z/(1+z^2)\); their displayed \(j\)-functions differ.
-- The AMRAL Radical-FDRS R4/R5--R7 line studies a fixed-\(n\) Twin-\(\Psi\) genus-five fiber and also has a five-elliptic decomposition. One elliptic \(j\)-function agrees with \(j(1+z^2)\) under the Pythagorean parameter \(z=2n/(1-n^2)\). The other displayed factors differ at the same parameter in the checks made here. A complete birational/isogeny comparison with that line remains open; no priority claim is made for the generic five-factor decomposition as a phenomenon.
+- The AMRAL Radical-FDRS R4/R5--R7 line studies a fixed-\(n\) Twin-\(\Psi\) genus-five fiber and also has a five-elliptic decomposition. The quotient \(E_{1+z^2}\) is in fact the same \(E_f(n^2)\) elliptic family after \(z=2n/(1-n^2)\): the \(c_4,c_6\) ratios are \(d^2,d^3\) with \(d=1/[9(1-n^2)^2]\), a rational square. The other two displayed factor families do not match the R4 \(E_0,E_-\) factors by the same-parameter \(j\)-identification checked here. A complete birational/isogeny comparison remains open; in particular, \(D_r\) has not been identified with the canonical genus-two quotient \(G_n\) of R6/R7. R5--R7 explicitly state that they do not classify \(G_n(\mathbb Q)\). No priority claim is made for five-factor splitting as a phenomenon.
 - Ando's genus-five/Prym fibration is another relevant prior route. No birational identification with (1) has been established.
 - The result is about \(\mathbb Q(r)\)-rational sections. It does **not** show that every rational specialization \(r=r_0\) has only degenerate points. Specialized elliptic ranks can jump, and a perfect cuboid would give a point on one special fiber, not a section over the function field. The universal E1 obstruction remains open.
 
