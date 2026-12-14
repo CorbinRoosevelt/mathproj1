@@ -2,7 +2,7 @@
 
 Date: 2026-12-13
 
-Status: exact reduction and local necessary condition; **not** a rational-point classification and **not** a uniform exclusion.
+Status: exact reduction, now superseded by M-207's complete elliptic-quotient descent and uniform exclusion.
 
 ## 1. The remaining torsion-lift test
 
