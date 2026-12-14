@@ -151,3 +151,10 @@ All rational points of \(E_A(\mathbb Q(s))\) have now been checked. By Peschmann
 - R. Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, arXiv:2604.09328, §§4–5: https://arxiv.org/abs/2604.09328
 - M-209: [M209_PESCHMANN_EA_GEOMETRIC_GENERIC_RANK_ZERO_2026-12-13.md](M209_PESCHMANN_EA_GEOMETRIC_GENERIC_RANK_ZERO_2026-12-13.md)
 - M-208: [M208_LITERATURE_AUDIT_PESCHMANN_CIPOLLINI_2026-12-13.md](M208_LITERATURE_AUDIT_PESCHMANN_CIPOLLINI_2026-12-13.md)
+
+
+## Verification record
+
+The exact symbolic torsion/lift audit passed in GitHub Actions:
+- Run 49196391740: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49196391740
+- It verifies the four order-four points, their duplication to \(T_2\), the values \(f(P)=\pm1\), the four-specialization finite-field torsion bound, and the symbolic halving obstructions.
