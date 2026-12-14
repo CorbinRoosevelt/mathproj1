@@ -48,7 +48,11 @@ x^3+8x^2+(16-4V^2)x
 =-64+128-64+16V^2
 =16V^2.
 \]
-Hence \(P(s)=(-4,4V(s))\) is a rational point over \(\mathbb Q(s)\).
+Hence \(P(s)=(-4,4V(s))\) is a rational point over \(\mathbb Q(s)\). On the quartic itself, this section comes from the explicit rational point
+\[
+(\eta,u)=\left(-\frac{V(s)}2,-\frac{V(s)^2}{4}\right),
+\]
+which satisfies \(u^2=\eta^4-4\eta^2+V(s)^2\).
 
 ## 2. Proving the section is non-torsion
 
