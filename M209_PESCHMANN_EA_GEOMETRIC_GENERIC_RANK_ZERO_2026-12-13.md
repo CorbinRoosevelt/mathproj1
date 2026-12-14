@@ -45,7 +45,11 @@ For the cubic with roots \(-A,2,-2\), the Legendre parameter obtained by sending
 =-\frac{c^2}{1-c^2}
 =\frac1{1-h(r)^2}.
 \]
-The six standard Legendre parameters are related by the \(S_3\)-action. In particular, \(\lambda\mapsto1/(1-\lambda)\) takes \(h^2\) to \(1/(1-h^2)\). Since \(A+2\) is a square, the coordinate rescalings are defined over \(\mathbb Q(s)\), not merely over a quadratic twist. Hence \(E_A\) is \(\mathbb Q(s)\)-isomorphic to the pullback of the M-204 curve
+The six standard Legendre parameters are related by the \(S_3\)-action. There is a twist subtlety: the Legendre curves with parameters \(\lambda\) and \(1/(1-\lambda)\) differ by the quadratic-twist class \(\lambda-1\). Here \(\lambda=h^2\) and
+\[
+\lambda-1=h^2-1=z^2,\qquad z=\frac{2r}{1-r^2},
+\]
+so this twist is trivial over \(\mathbb Q(s)\). Also \(A+2=4(1-c^2)\) is a square, so the cubic-to-Legendre rescaling is defined over \(\mathbb Q(s)\). Hence \(E_A\) is \(\mathbb Q(s)\)-isomorphic to the pullback of the M-204 curve
 \[
 E_r:\quad Y^2=X(X-1)(X-h(r)^2)
 \]
