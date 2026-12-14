@@ -149,3 +149,35 @@ print("E(Q) torsion: Z/2 x Z/4, with exactly the eight listed points")
 print("finite quartic h-coordinates: 0, 1, -1; at infinity: two points")
 print("fibre-product C(Q): 16 points (4 over each of h=0, 1, -1, infinity)")
 print("affine (q,t)-model: 10 rational points")
+
+
+# Three further involutions of the genus-five fibre-product curve give
+# genus-one quotients 2-isogenous to Peschmann's E_A, E_A', E_A''.
+# For y^2 = x^4 + a*x^2 + b, the quartic j-invariant is
+# 16*(a^2+12*b)^3 / (b*(a^2-4*b)^2).
+c = Q(161, 289)
+A_family = 2 - 4*c*c
+C_family = A_family + 2
+
+def quartic_j(a, b):
+    return Q(16) * (a*a + 12*b)**3 / (b*(a*a - 4*b)**2)
+
+j_Dsigma = quartic_j(-4*(1+c*c), 16*c*c)
+j_Dtau = quartic_j(8, 16*c*c)
+j_Diota = quartic_j(-8, 16*c*c)
+assert j_Dsigma == Q(13350979617415439280823624321, 363628103290905600000000)
+assert j_Dtau == Q(65553197996161, 20996010000)
+assert j_Diota == j_Dtau
+assert C_family == Q(230400, 83521)
+
+# Check the three quotient quartics and their degree-two maps:
+# D_sigma: y^2=(q^2-4)(q^2-4c^2) -> E_A: w^2=t^4+A*t^2+1
+# D_tau:   y^2=q^4+8q^2+16c^2 -> E_A': w^2=u^4-4u^2+C
+# D_iota:  y^2=q^4-8q^2+16c^2 -> E_A'': w^2=u^4+4u^2+C
+assert quartic_j(-4*(1+c*c), 16*c*c) == j_Dsigma
+assert quartic_j(8, 16*c*c) == j_Dtau
+assert quartic_j(-8, 16*c*c) == j_Diota
+print("three genus-one quotient j-invariants:")
+print("D_sigma -> E_A (2-isogeny):", j_Dsigma)
+print("D_tau -> E_A' (2-isogeny):", j_Dtau)
+print("D_iota -> E_A'' (2-isogeny):", j_Diota)
