@@ -1,3 +1,7 @@
+## M-211 — fixed 4/5 edge/body-diagonal ratio exclusion
+- [Full hand proof](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) — reduces both parity branches to a quartic, proves rank zero of its elliptic model by explicit 2-isogeny descent, and determines all rational points.
+- [Finite arithmetic audit](../scripts/m211_fixed_4_5_ratio_audit.py) — verifies covering residue sets, finite-field point counts, and the listed rational points; CI workflow is in .github/workflows/m211-fixed-4-5-ratio-audit.yml.
+
 ## M-204 — two-rotation genus-five no-section theorem
 - [Full proof and scope](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md) — genus-five Master-Hit+E1 family, genus-two quotient, rank-zero elliptic quotient, exact torsion-preimage classification, and generic Jacobian rank.
 - [Finite-field audit](../scripts/two_rotation_finite_field_audit.py) — reproduces the point counts and reduction orders used in the proof.
