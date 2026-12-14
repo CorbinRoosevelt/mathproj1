@@ -262,3 +262,15 @@ This turns the specialization problem into a concrete arithmetic filter on (E_r(
 ## 9. Next mathematical target
 
 The new bottleneck is now sharply stated: control the exceptional rational specializations of the rank-zero elliptic quotient \(E_r\), or use the rank-one generic Jacobian and the explicit torsion-preimage description to build a relative Chabauty argument uniform in \(r\). First test whether a specialization can produce a nondegenerate point on \(D_{r_0}\); do not infer a uniform result from the generic rank calculation.
+
+
+## 10. M-205: uniform specialization exclusion for the identity torsion point
+
+The generic identity-preimage coordinate is
+[
+t=\frac{q}{2q-1}
+=-\frac{4r^2}{r^4-6r^2+1}.
+]
+The fact that this is not a square in \(\mathbb Q(r)\) does not alone exclude square specializations. M-205 proves the stronger statement that it is not a rational square for **any** (r\in\mathbb Q\setminus\{0,\pm1\}). The proof reduces the exceptional-square condition to the quartic (S^2=T^4+6T^2+1), whose Jacobian is the rank-zero curve (Y^2=X(X-1)(X-2)), and then determines its rational points. See [M-205](M205_UNIFORM_IDENTITY_TORSION_SPECIALIZATION_EXCLUSION_2026-12-13.md).
+
+This closes the identity-torsion branch uniformly over all nondegenerate rational specializations. The other torsion branches and non-torsion points on rank-jumping fibers remain open.
