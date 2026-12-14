@@ -1131,3 +1131,8 @@ M-148 gives \(r_+r_-=gq_AT\); M-39/M-40 give \((r'-s')(r'+s')=A/q_A=U_1U_2/(gq_A
 ## M-201 — Paper 1 quotient model audit
 
 The Paper 1 companion-code Weierstrass model is the quadratic twist by \(d(s)=-s(1-s^2)\) of the actual quartic quotient Jacobian. At \(s=1/4\), actual rank is one and code-model rank is zero. See M-201 for the birational map and exact \(c_6\) comparison; the all-119-pair scan is in workflow run 49181687102.
+
+
+## M-202 — generic rank of the actual \(E_A'\) family
+
+The quotient Jacobian has the rational section \(P(s)=(-4,4V(s))\). Its \(s=1/4\) specialization is nontorsion by reductions of orders 8 and 10 modulo good primes 19 and 31, together with Mazur's torsion theorem. Thus the generic rank is at least one. Proof: M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md. The full 119-pair PARI audit is run 49182956598.
