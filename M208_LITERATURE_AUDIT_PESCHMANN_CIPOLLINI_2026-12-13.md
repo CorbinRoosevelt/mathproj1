@@ -107,3 +107,31 @@ Cipollini's methods are nevertheless relevant as a methodological reference. In 
 - Cipollini: https://arxiv.org/abs/2609.14526
 - Peschmann scripts: https://github.com/renpe/euler-brick-obstructions
 - Cipollini scripts/data: https://github.com/mrricky22/968-fibers
+
+
+## 2.1. A geometric rank bound after the quadratic base change
+
+The quadratic base change can be made more concrete. The map
+[
+r=\frac{2s}{s^2-1}
+]
+is branched over (r=\pm i). The M-204 elliptic surface (E_r\to\mathbb P^1_r) has six (I_4) fibres at (r=0,\infty,\pm1,\pm i). After base change:
+- the four unramified singular values (0,\infty,1,-1) each have two preimages, giving eight (I_4) fibres;
+- the two ramified values (i,-i) each have one ramified preimage, and (I_4) becomes (I_8).
+
+Thus the relatively minimal base-changed elliptic surface has fibre configuration
+[
+I_4^8 I_8^2,
+]
+Euler number (8\cdot4+2\cdot8=48), and (chi(\mathcal O)=4). For an elliptic surface over (mathbb P^1), (h^{1,1}=10\chi(\mathcal O)+2=42). The reducible-fibre root lattice has rank
+[
+8\cdot\operatorname{rank}(A_3)+2\cdot\operatorname{rank}(A_7)
+=8\cdot3+2\cdot7=38.
+]
+Shioda–Tate therefore gives the geometric bound
+[
+\operatorname{rank}E_A(\overline{\mathbb Q}(s))
+=\operatorname{rank}E_r(\overline{\mathbb Q}(s))
+\le 42-2-38=2.
+]
+This is a genuine improvement over leaving the base-change rank entirely uncontrolled, but it does not decide whether the rank is 0, 1, or 2. Equivalently, it bounds the rank of the anti-invariant quadratic-twist contribution by 2, since the invariant part is the M-204 rank-zero group. A proof that the geometric Picard number is at most 40 would force rank zero; alternatively, one can seek explicit independent sections and determine the exact rank. This calculation assumes the stated fibre types remain relatively minimal after the indicated ramified base change; the local minimal models at the two ramified fibres should be included in a formal audit before promoting this to a certified theorem.
