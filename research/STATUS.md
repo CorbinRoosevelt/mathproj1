@@ -3,7 +3,7 @@
 An auxiliary E1 line now has an exact no-section theorem. Fixing one Pythagorean rotation and allowing the second to vary gives a genus-five curve \(C_r\), with a genus-two quotient \(D_r\) mapping to a rank-zero Legendre elliptic surface. Exact torsion-preimage analysis gives
 \(D_r(\mathbb Q(r))=\{(0,\pm z/h),(\pm1,0),(\pm h/z,0)\}\), all degenerate. Thus there is no nondegenerate \(\mathbb Q(r)\)-section. The five elliptic quotient calculation gives generic Jacobian ranks 1 over \(\mathbb Q(r)\) and 4 over \(\overline{\mathbb Q}(r)\).
 
-This is not a uniform specialization theorem: isolated rational points on fibers remain possible, and the universal E1 obstruction is still open. The new next target is to control rank jumps/specializations of the rank-zero elliptic quotient. Full proof and finite-field audit: [two-rotation note](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md), [audit script](../scripts/two_rotation_finite_field_audit.py).
+This is not a uniform specialization theorem: isolated rational points on fibers remain possible, and the universal E1 obstruction is still open. Prior-art boundary: one elliptic quotient is the AMRAL R4 E_f family; D_r has not been identified with the AMRAL R6/R7 genus-two quotient. The new next target is to control rank jumps/specializations of the rank-zero elliptic quotient. Full proof and finite-field audit: [two-rotation note](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md), [audit script](../scripts/two_rotation_finite_field_audit.py).
 
 
 
