@@ -20,8 +20,6 @@ print("E_A' global root number = ", ellrootno(Ep));
 print("E_A' ellrank effort 10 = ", ellrank(Ep,10));
 
 print("LMFDB/Cremona identification E = ", ellidentify(E));
-print("LMFDB/Cremona identification F1 = ", ellidentify(F1));
-print("LMFDB/Cremona identification F2 = ", ellidentify(F2));
 J = ellinit([0,3448,0,4477456,0]);
 print("LMFDB/Cremona identification J = ", ellidentify(J));
 print("M-196 Jacobian J = ", J);
@@ -31,6 +29,8 @@ print("M-196 Jacobian J = ", J);
 F1 = ellinit([0,2312/289,0,414736/83521,0]);
 /* The 2-isogenous target via the root -196/289. */
 F2 = ellinit([0,-3448/289,0,4477456/83521,0]);
+print("LMFDB/Cremona identification F1 = ", ellidentify(F1));
+print("LMFDB/Cremona identification F2 = ", ellidentify(F2));
 F1_rank = ellrank(F1);
 F2_rank = ellrank(F2);
 print("Actual quartic Jacobian ellrank = ", F1_rank);
