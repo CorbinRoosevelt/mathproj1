@@ -1,3 +1,18 @@
+## M-204 — two-rotation finite-field audit (2026-12-13)
+
+The standard-library script scripts/two_rotation_finite_field_audit.py was executed successfully. It reproduces:
+- For \(E_{\lambda=25/9}\), good reductions at \(p=7,11\) have group orders \(8,16\), bounding the generic torsion subgroup by order \(8\).
+- For \(E_{\lambda=4}\) at the \(z=2\) specialization, the points \(P=(-1,\sqrt{-10})\) and \(R=(5,2\sqrt5)\) have reduction orders \(8,12\) at \(p=11,41\), respectively for \(P\), and \(4,3\) for \(R\). These certify both sections are nontorsion.
+The exact output is:
+\[
+\#E(\mathbb F_7)=8,\quad \#E(\mathbb F_{11})=16;\qquad
+\operatorname{ord}(P\bmod 11,41)=(8,12),\quad
+\operatorname{ord}(R\bmod 11,41)=(4,3).
+\]
+This audits the finite-field inputs only. The branch, twist, and Shioda--Tate calculations are algebraic arguments in TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md. It does not test or classify rational points on specialized genus-five fibers.
+
+
+
 ## Peschmann audit closeout — 2026-12-13
 
 The final literature/code disposition is in [PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md).
