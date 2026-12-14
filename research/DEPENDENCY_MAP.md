@@ -1,3 +1,9 @@
+## M-204 — two-rotation genus-five fibration
+
+The normalized master/E1 square conditions give \(C_r\) (genus five) and its genus-two quotient \(D_r\). The degree-two map \(D_r\to E_r\) lands on a Legendre elliptic surface with six \(I_4\) fibers, hence geometric rank zero. Exact torsion and preimage analysis proves \(D_r(\mathbb Q(r))\) consists of six degenerate points; therefore \(C_r\) has no nondegenerate function-field section. Kani--Rosen decomposition gives generic Jacobian ranks 1 over \(\mathbb Q(r)\), 4 over \(\overline{\mathbb Q}(r)\). This is a function-field statement only; specializations may have rank jumps. See TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md and scripts/two_rotation_finite_field_audit.py.
+
+
+
 ## M-200 — negative twist Sha activation at c=161/289
 
 The actual Peschmann quartic quotient Jacobian F₁ and its 2-isogenous target F₂ have rank one and Sha[2]=0. Their common -1 twist is the M-199 pair E,J, rank zero with Sha(E)[2∞] ≅ (Z/2)^2 and 2Sha(J)[4]=Sha(J)[2] ≅ (Z/2)^2. The companion-code model is a separate -15 twist of F₁; see M-201. Exact models and PARI outputs are in M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md; audit run 49181578578.
