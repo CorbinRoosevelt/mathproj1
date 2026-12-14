@@ -5,7 +5,7 @@
 
 ## Theorem
 
-At \(c=161/289\), Peschmann's quartic quotient
+At the reciprocal representative (s'=1/4) (corresponding to (s=4) under (s\mapsto1/s), with (c(s)=c(1/s))), so (c=161/289), Peschmann's quartic quotient
 \[
 \mathcal E_A':\quad u^2=\eta^4-4\eta^2+\frac{230400}{83521}
 \]
@@ -53,7 +53,7 @@ So, in this explicit isogeny pair, twisting by \(-1\) changes rank one to rank z
 
 ## 1. Deriving the actual Jacobian of the paper's quartic quotient
 
-For \(s=1/4\), the family parameter is
+For the reciprocal representative (s'=1/4) of the paper's (s=4) parameter, the family parameter is
 \[
 c=\frac{161}{289},\qquad A=2-4c^2,
 \qquad A+2=\frac{230400}{83521}.
