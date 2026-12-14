@@ -26,7 +26,7 @@ def main():
 
     # The map r(s) has degree two; its critical points s=±i map to r=∓i.
     dr = sp.factor(sp.diff(r, s))
-    assert dr == -2*(s**2 + 1)/(s**2 - 1)**2
+    assert sp.factor(dr + 2*(s**2 + 1)/(s**2 - 1)**2) == 0
     assert sp.simplify(r.subs(s, sp.I) + sp.I) == 0
     assert sp.simplify(r.subs(s, -sp.I) - sp.I) == 0
 
