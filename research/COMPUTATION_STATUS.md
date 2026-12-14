@@ -1,6 +1,6 @@
 ## M-200 — base-versus-twist Sha[2] audit
 
-The successful PARI workflow 49181578578 checks the actual Peschmann quartic quotient Jacobian and its 2-isogenous target:
+The successful PARI workflow 49184008505 checks the actual Peschmann quartic quotient Jacobian and its 2-isogenous target:
 - F₁: ellrank=[1,1,0,[[-4,1920/289]]], T=2, rank=1, s=0, hence Sha[2∞]=0;
 - F₂: ellrank=[1,1,0,[[4,2704/289]]], T=1, rank=1, s=0, hence dim Sha[2]=0.
 
@@ -258,7 +258,7 @@ j_{\rm actual}=j_{\rm code},\qquad
 c_6({\rm code})/c_6({\rm actual})=-1/(8V^3)
 \sim -s(1-s^2).
 \]
-At \(s=1/4\), the actual quotient and target both have exact rank one; the code model and its target both have exact rank zero. Exact outputs and \(c_6\) ratio are checked in successful PARI audit 49181578578.
+At \(s=1/4\), the actual quotient and target both have exact rank one; the code model and its target both have exact rank zero. Exact outputs and \(c_6\) ratio are checked in successful PARI audit 49184008505.
 
 A successful full comparison of all 119 coprime pairs \(1\le a<b\le19\) is in [workflow run 49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598). The log confirms actual quotient ranks positive for all 119, no uncertain rank bounds, and code-model rank zero for 54; all 54 are positive-rank mismatches. The script uses 119 explicit top-level PARI calls, captures stderr, and fails on diagnostics.
 
