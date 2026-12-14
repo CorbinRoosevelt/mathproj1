@@ -8,7 +8,7 @@ actual_uncertain = 0;
 code_rank0 = 0;
 mismatch = 0;
 
-scanpair(a,b) =
+scanpair = (a,b) ->
 {
   local(s0,vval,ra,rc);
   s0 = a/b;
@@ -26,7 +26,7 @@ scanpair(a,b) =
   if(s0 == 1/4,
     print("CHECK s=1/4 actual=",ra," code=",rc), 0);
   0
-}
+};
 
 for(a=1,19,
   for(b=a+1,19,
