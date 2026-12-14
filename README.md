@@ -1,3 +1,11 @@
+## M-205 — uniform exclusion of the identity-torsion lift on every nondegenerate rational fibre
+
+For the genus-two quotient (D_r) and its elliptic quotient (E_r) in M-204, the inverse image of the identity point on (E_r) has (y^2=q/(2q-1)=-4r^2/(r^4-6r^2+1)). M-205 proves this is not a rational square for **any** (r\in\mathbb Q\setminus\{0,\pm1\}). The proof reduces the exceptional-square condition to (S^2=T^4+6T^2+1), maps that quartic to (Y^2=X(X-1)(X-2)), and proves the latter has rank zero by an explicit 2-isogeny descent and torsion bound. Thus one of the eight generic torsion preimage branches is uniformly eliminated on all nondegenerate rational specializations. This does not eliminate the other torsion branches or non-torsion points on rank-jumping fibres.
+
+- [Full proof](M205_UNIFORM_IDENTITY_TORSION_SPECIALIZATION_EXCLUSION_2026-12-13.md)
+
+---
+
 ## M-204 — a two-rotation genus-five fibration has no nondegenerate function-field sections
 
 Fix one rational Pythagorean rotation and let the second vary. The simultaneous Master-Hit and E1-square conditions define a genus-five family \(C_r/\mathbb Q(r)\). Its genus-two quotient
