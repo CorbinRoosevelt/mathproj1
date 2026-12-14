@@ -16,7 +16,7 @@ The five elliptic character quotients also give
 \operatorname{rank}J(C_r)(\mathbb Q(r))=1,\qquad
 \operatorname{rank}J(C_r)(\overline{\mathbb Q}(r))=4.
 \]
-This is a function-field result only: it does not eliminate isolated rational points on special fibers and does not prove the universal E1 obstruction.
+This is a function-field result only: it does not eliminate isolated rational points on special fibers and does not prove the universal E1 obstruction. One elliptic quotient is the AMRAL R4 E_f family; the genus-two quotient has not been identified with the AMRAL R6/R7 quotient, so no novelty claim is made for five-factor splitting.
 
 - [Full derivation, prior-art boundary, and specialization target](TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md)
 - [Finite-field audit script](scripts/two_rotation_finite_field_audit.py)
