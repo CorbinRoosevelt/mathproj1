@@ -20,12 +20,12 @@ F_2:\quad y^2=x^3-\frac{3448}{289}x^2
                     +\frac{4477456}{83521}x.
 \]
 
-Both curves have Mordell–Weil rank exactly one and trivial Sha[2]:
+Both curves have Mordell–Weil rank exactly one and **no nonzero 2-primary Sha classes**:
 \[
 \operatorname{rank}F_1(\mathbb Q)
 =\operatorname{rank}F_2(\mathbb Q)=1,
 \qquad
-\Sha(F_1)[2]=\Sha(F_2)[2]=0.
+\boxed{\Sha(F_1)[2^\infty]=\Sha(F_2)[2^\infty]=0.}
 \]
 
 Their common quadratic twist by \(-1\) is the M-199 pair:
@@ -133,7 +133,7 @@ P_2=(4,2704/289)\in F_2(\mathbb Q).
 
 ## 4. Literature boundary
 
-Peschmann's Paper 1 gives the genus-three curve and the quartic quotient \(\mathcal E_A'\). The explicit birational transformation above reconstructs its actual Jacobian and corrects a model-identification issue in the companion rank-scan script; see M-201 for the exact discrepancy. The paper itself describes its rank scan as computational evidence, not as an unconditional nonexistence theorem.
+Peschmann's Paper 1 gives the genus-three curve and the quartic quotient \(\mathcal E_A'\). The explicit birational transformation above reconstructs its actual Jacobian and corrects a model-identification issue in the companion rank-scan script; see M-201 for the exact discrepancy. The paper itself describes its rank scan as computational evidence, not as an unconditional nonexistence theorem. More generally, the existence of quadratic twists with changed Mordell–Weil rank or 2-Selmer rank is classical and is studied systematically by Mazur–Rubin; this note claims only the exact arithmetic of this particular quotient pair and its \(-1\)-twist, not a new general twist phenomenon.
 
 The result here is an elliptic/Sha arithmetic statement at one specialization. It does not eliminate further perfect-cuboid fibers or prove the global conjecture.
 
@@ -144,6 +144,7 @@ https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
 
 Relevant references:
 - Peschmann, arXiv:2604.09328: https://arxiv.org/abs/2604.09328
+- B. Mazur and K. Rubin, *Ranks of twists of elliptic curves and Hilbert's tenth problem*, Invent. Math. 181 (2010), 541–575: https://link.springer.com/article/10.1007/s00222-010-0252-0
 - PARI/GP ellrank documentation: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
 - Companion code: https://github.com/renpe/euler-brick-obstructions
 - M-199: [isogenous Sha divisibility profiles](M199_ISOGENOUS_SHA_2_DIVISIBILITY_PROFILES_2026-12-13.md)
