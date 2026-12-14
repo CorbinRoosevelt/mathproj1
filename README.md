@@ -21,6 +21,19 @@ Its specialization at \(s=1/4\) is nontorsion (reductions have orders 8 mod 19 a
 
 ---
 
+## M-203 — a second rank-zero elliptic quotient proves the s=4 genus-five fibre has 16 points
+
+The M-191 genus-five fibre product has a further involution
+\[
+(h,\alpha,\beta)\mapsto(-1/h,-\alpha/h^2,-\beta/h^2).
+\]
+Its quotient is \(y^2=q^4-8q^2+16(161/289)^2\), whose Jacobian is \(E_D:y^2=x(x+1024)(x+3600)\). This curve is 2-isogenous to Peschmann's rank-zero factor \(E_A'':y^2=x(x-49)(x-529)\). Hence the quotient has exactly eight rational points; each has two rational lifts, independently recovering the exact 16-point classification in M-191.
+
+- [M-203 proof and quotient map](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md)
+- [Exact arithmetic audit](scripts/m191_s4_rank_zero_quartic_audit.py)
+
+---
+
 ## Literature update — the bounded master-tuple tree is now complete
 
 Peschmann's 1,072-fiber theorem (arXiv:2604.28072) and Cipollini's complementary 968-fiber theorem (arXiv:2609.14526) together eliminate every one of the 2,040 admissible master-tuple fibers with \(\max(m,n)\le100\). This is a complete bounded-fiber result, not the global perfect-cuboid conjecture: no theorem currently bounds \(m\) by 100 for an arbitrary hypothetical cuboid.
