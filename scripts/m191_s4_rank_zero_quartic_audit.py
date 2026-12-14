@@ -181,3 +181,63 @@ print("three genus-one quotient j-invariants:")
 print("D_sigma -> E_A (2-isogeny):", j_Dsigma)
 print("D_tau -> E_A' (2-isogeny):", j_Dtau)
 print("D_iota -> E_A'' (2-isogeny):", j_Diota)
+
+
+# M-202: second elliptic quotient D of the genus-five fibre product.
+# Its quartic is y^2=q^4-8q^2+16c^2, with c=161/289.
+c = Q(161, 289)
+a = Q(46, 17)
+b = Q(14, 17)
+assert a*a + b*b == 8
+assert a*a * b*b == 16*c*c
+# The quartic factors over Q as the product of its four rational roots.
+assert (a*a + b*b) == 8
+assert a*a + b*b == 8
+assert a*a * b*b == 16*c*c
+
+# Its Jacobian model E_D: y^2=x(x+1024)(x+3600).
+# It is the standard 2-isogenous target of E_A'': y^2=x(x-49)(x-529),
+# whose coefficients are A=-578, B=25921.
+A_EApp, B_EApp = -578, 25921
+A_target = -2*A_EApp
+B_target = A_EApp*A_EApp - 4*B_EApp
+assert (A_target, B_target) == (1156, 230400)
+# Scaling X=4x, Y=8y gives x(x+1024)(x+3600).
+assert 4*A_target == 4624
+assert 16*B_target == 3686400
+
+# Exact good-reduction counts on E_D; bad primes are 2,3,5,7,23.
+assert curve_count(11, (0, -1024, -3600)) == 8
+assert curve_count(13, (0, -1024, -3600)) == 16
+
+# E_D has full rational 2-torsion and a rational point of order four.
+A_ED, B_ED = 4624, 3686400
+P_ED = (Q(1920), Q(176640))
+def add_ed(P1, P2):
+    if P1 is None:
+        return P2
+    if P2 is None:
+        return P1
+    x1, y1 = P1
+    x2, y2 = P2
+    if x1 == x2 and y1 == -y2:
+        return None
+    if P1 != P2:
+        slope = (y2-y1)/(x2-x1)
+    else:
+        if y1 == 0:
+            return None
+        slope = (3*x1*x1 + 2*A_ED*x1 + B_ED)/(2*y1)
+    xr = slope*slope - A_ED - x1 - x2
+    yr = -y1 + slope*(x1-xr)
+    return xr, yr
+assert P_ED[1]**2 == P_ED[0]*(P_ED[0]+1024)*(P_ED[0]+3600)
+assert add_ed(P_ED, P_ED) == (Q(0), Q(0))
+Q_ED = (Q(-1024), Q(0))
+assert add_ed(P_ED, Q_ED) == (Q(-1920), Q(53760))
+assert add_ed((P_ED[0], -P_ED[1]), Q_ED) == (Q(-1920), Q(-53760))
+
+print("M-202 quotient E_D: y^2=x(x+1024)(x+3600)")
+print("M-202 good-reduction counts: #E_D(F_11)=8, #E_D(F_13)=16")
+print("M-202 order-four point: (1920,176640), double=(0,0)")
+print("M-202 rational torsion subgroup: Z/2 x Z/4, order 8")
