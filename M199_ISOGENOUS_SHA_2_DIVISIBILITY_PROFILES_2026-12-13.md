@@ -169,6 +169,7 @@ The relevant cuboid-specific predecessor is Peschmann, *Quartic reductions and e
 
 References:
 - PARI/GP, *Catalogue of GP/PARI Functions: Elliptic curves*, ellrank: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
+- PARI/GP, ellidentify (Cremona database label and minimal model): https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellidentify
 - PARI/GP, ell2cover: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ell2cover
 - Peschmann, arXiv:2604.09328: https://arxiv.org/abs/2604.09328
 - Peschmann companion code, Paper 1/2/3: https://github.com/renpe/euler-brick-obstructions
