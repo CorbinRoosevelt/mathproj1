@@ -2,7 +2,6 @@
 """Exact symbolic audit of the torsion lift values used in M-210."""
 import sympy as sp
 from fractions import Fraction
-from math import gcd
 
 
 def is_prime(n):
@@ -101,10 +100,8 @@ def main():
         bound = torsion_order_bound(counts)
         bounds.append(bound)
         all_counts[s0] = counts
-    combined_bound = 1
-    for bound in bounds:
-        combined_bound = gcd(combined_bound, bound)
-    assert combined_bound == 16, (bounds, all_counts)
+    assert all(bound == 16 for bound in bounds), (bounds, all_counts)
+    combined_bound = 16
 
     # Kummer/halving checks: at s=0, k has valuation one, so ±4k
     # is not a square in Q(s). Thus no order-four point is divisible by 2.
