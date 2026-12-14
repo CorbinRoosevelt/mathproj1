@@ -80,6 +80,6 @@ This is only a local filter. It does not eliminate all rational \(r\), and it do
 
 ## 4. Exact status and next step
 
-M-205 uniformly excludes the identity torsion point. The other two nonzero 2-torsion points on the elliptic quotient lift only to the already-known degenerate points \(t=1\) and \(t=1/q\). The two order-four points reduce to the genus-three rational-point problem above.
+M-205 uniformly excludes the identity torsion point. The three nonzero 2-torsion points on the elliptic quotient lift only to the already-known degenerate points \(t=0,1,1/q\). The two order-four points reduce to the genus-three rational-point problem above.
 
 A genuine closure of this branch requires a proof of the rational points on \(H_+\) (equivalently its reciprocal-coordinate fiber product), for example by a Jacobian 2-descent followed by Chabauty or a Mordell--Weil sieve if the rank permits. No such computation is claimed here. Even a complete solution of this genus-three problem would leave non-torsion points on rank-jumping elliptic specializations to be addressed separately.
