@@ -318,3 +318,8 @@ The M-191 fibre product has three further involutions with genus-one quotients
 whose quotient is the genus-one quartic \(y^2=q^4-8q^2+16c^2\). Its Jacobian is \(y^2=x(x+1024)(x+3600)\), a 2-isogenous curve to Peschmann's \(E_A''\) factor \(y^2=x(x-49)(x-529)\). This gives M-191 a second rank-zero elliptic descent and an independent proof of its 16-point classification; see [M-203](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md).
 
 This improves the structural connection to Paper 1, but the quotient is the 2-isogenous partner of \(E_A''\), not \(E_A\). The Paper 1 curve \(C_{T_4}\to E_A\) therefore remains a distinct covering problem unless a separate birational or isogeny-of-coverings argument is supplied. The new quotient does not yet determine the Prym rank left open in Paper 1, §10.
+
+
+## Database labels for the Sha twist pair
+
+The strengthened PARI audit identifies the untwisted Peschmann quotient pair as \(F_1=38640\mathrm{cf}4\) and \(F_2=38640\mathrm{cf}5\), in isogeny class 38640.cf. Their common \(-1\)-twist is \(E=4830\mathrm{bh}3\) and \(J=4830\mathrm{bh}6\), in isogeny class 4830.bh. The exact minimal models are printed by PARI's database-identification routine in [successful run 49184008505](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505). These labels make the twist relationship visible in the standard Cremona/LMFDB database, rather than relying only on equation or \(j\)-invariant comparisons.
