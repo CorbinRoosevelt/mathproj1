@@ -158,6 +158,8 @@ The single specialization \(s=1/4\) already shows the practical consequence: the
 
 The rank of an elliptic curve is not invariant under quadratic twisting. Therefore, unless the code intended to scan the \(-15\)-twist rather than the quartic quotient, the companion script's rank-zero result at \(s=1/4\) does not support a rank-zero claim for the quotient \(E_A'\) defined in the paper.
 
+The discrepancy is isolated to the \(E_A'\) model. The same companion script's \(E_A\) model \(y^2=x^3+A x^2-4x-4A\) agrees with the paper's quotient model \(y^2=(x+A)(x-2)(x+2)\); M-201 does not challenge the reported 42 rank-zero \(E_A\) specializations.
+
 This is a concrete model-identification discrepancy, not a refutation of the paper's main theorem. Peschmann explicitly labels the rank scans as computational evidence and notes that they do not prove generic rank zero: the possible exceptional set of non-injective specializations could contain all tested values. The correction here is narrower and concrete: the particular rank-zero count for (E_A') is computed on a different twist than the quartic quotient. The paper's unconditional obstructions are separate. The discrepancy should nevertheless be corrected before the 54 rank-zero scan is cited as evidence about the actual \(E_A'\) quotient.
 
 The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companion-code twist. It shows that the common \(-1\)-twist of \(F_1,F_2\) is the M-199 pair \(E,J\), with the nontrivial Sha[2] profiles recorded there.
