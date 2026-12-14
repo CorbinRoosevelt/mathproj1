@@ -139,3 +139,40 @@ Cipollini's methods are nevertheless relevant as a methodological reference. In 
 - Cipollini: https://arxiv.org/abs/2609.14526
 - Peschmann scripts: https://github.com/renpe/euler-brick-obstructions
 - Cipollini scripts/data: https://github.com/mrricky22/968-fibers
+
+
+## 7. Peschmann's Master-Hit/E1 paper: direct overlap with the remaining obstruction
+
+A further primary paper is René Peschmann, *Exponent-one blockers and a Mordell–Weil construction of Euler bricks*, arXiv:2605.00573 (1 May 2026; manuscript dated 24 Aug 2026): https://arxiv.org/abs/2605.00573
+
+This paper is especially close to the project's remaining E1 bottleneck.
+
+- It defines the Master condition
+  \[
+  M=(V_1U_2)^2+(U_1V_2)^2=\square
+  \]
+  and the space-diagonal expression
+  \[
+  f_1=(W_1U_2)^2+(U_1V_2)^2.
+  \]
+  A Master-Hit is a parameter tuple satisfying the first square condition; it is a perfect cuboid exactly when the second expression is also a square.
+- It records the canonical decomposition
+  \[
+  f_1=g_0^2(\xi^2+\eta^2),\quad
+  g_0=\gcd(W_1U_2,U_1V_2),\quad
+  \gcd(\xi,\eta)=1,
+  \]
+  and formulates Conjecture E1: \(\xi^2+\eta^2\) is never a square for a Master-Hit. This is equivalent to the existence of an odd-exponent prime blocker for \(f_1\).
+- A stronger exponent-one blocker conjecture is verified on all 151,575 fully factorised Master-Hits in the database, but remains a conjecture. The basis-form blocker statement is likewise empirical, not a theorem.
+- The paper's Mordell–Weil generator is a rigorous construction algorithm: every emitted tuple is checked exactly and is a Master-Hit. Its finite database contains 1,284,670 Master-Hits and no perfect cuboid; this is a finite exact computation, not a universal nonexistence proof.
+- The fixed-\((m,n)\) Master condition is a genus-one quartic \(H_{m,n}\), with an explicit rational function \(\tau\) whose positive-square values lift to rational \(a/b\). The paper notes that the Mordell–Weil ranks of these fibres can be at least five and leaves the supremum of their ranks open.
+- The paper explicitly identifies the remaining global problem as proving Conjecture E1 (or the exponent-one blocker conjecture), and suggests descent on \(H_{m,n}\) together with height/discriminant estimates.
+
+This is direct prior art for the Master-Hit plus E1-square formulation pursued in M-204. The M-204 two-rotation family packages the simultaneous square conditions into a genus-five fibration and its genus-two/elliptic quotients. The exact change of variables between the paper's \((a,b,m,n,\lambda)\) coordinates and the M-204 \((r,y)\) coordinates should be documented separately before claiming an isomorphism of the full genus-five fibres. The elliptic quotient comparison with Peschmann's \(E_A\), however, is already exact and is proved in M-209.
+
+The bounded-fibre results of Peschmann arXiv:2604.28072 and Cipollini arXiv:2609.14526 complement, rather than replace, this E1 route: they eliminate all 2,040 admissible fixed-\((m,n)\) fibres with \(m\le100\), while Conjecture E1 is a uniform statement over all Master-Hits.
+
+Source and code:
+- Paper: https://arxiv.org/abs/2605.00573
+- Full HTML: https://arxiv.org/html/2605.00573v1
+- Companion code: https://github.com/renpe/euler-brick-obstructions/tree/main/paper2
