@@ -20,7 +20,7 @@ jobs:
       - name: Run exact descent and analytic-rank calculation
         run: |
           set -o pipefail
-          gp -q scripts/peschmann_s4_eadoubleprime_pari.gp | tee pari-elliptic-audit.log
+          gp -q scripts/peschmann_s4_eadoubleprime_pari.gp 2>&1 | tee pari-elliptic-audit.log
           if grep -F '***' pari-elliptic-audit.log; then
             echo 'PARI/GP reported an error; failing the audit.'
             exit 1
