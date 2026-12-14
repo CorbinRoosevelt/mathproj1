@@ -84,7 +84,7 @@ There is an independent reduction certificate that \(P_0\) is not torsion.
   \]
   so its order is \(10\).
 
-Both are good reductions: the discriminant is nonzero modulo \(19\) and \(31\). By Mazur's torsion theorem, a rational torsion point has order at most \(12\); since \(19,31>12\), reduction at both primes would preserve its order. The incompatible orders \(8\) and \(10\) prove that \(P_0\) is non-torsion.
+Both are good reductions: the discriminant satisfies \(\Delta\equiv6\pmod{19}\) and \(\Delta\equiv14\pmod{31}\). By the prime-to-residue-characteristic injectivity of reduction on torsion (Silverman, *The Arithmetic of Elliptic Curves*, Thm. VII.3.1) and Mazur's rational torsion theorem, a rational torsion point has order at most \(12\); since \(19,31>12\), reduction at both primes would preserve its order. The incompatible orders \(8\) and \(10\) prove that \(P_0\) is non-torsion.
 
 If \(P(s)\) were torsion over \(\mathbb Q(s)\), every good specialization would be torsion. Since \(P_0\) is not, \(P(s)\) is non-torsion. This proves the generic rank lower bound.
 
@@ -141,5 +141,7 @@ The result does not determine the exact generic rank of \(E_A'\); it proves only
 - Peschmann, Paper 1, §4.1, §6.4, Remark 4.3: https://arxiv.org/abs/2604.09328
 - Peschmann Paper 1 companion code: https://github.com/renpe/euler-brick-obstructions
 - PARI/GP ellrank: https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank
+- B. Mazur, *Modular curves and the Eisenstein ideal*, Publ. Math. IHÉS 47 (1977), 33–186: https://www.numdam.org/article/PMIHES_1977__47__33_0.pdf
+- J. H. Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., GTM 106, Springer (2009), Theorem VII.3.1.
 - M-201: [the companion-code twist discrepancy](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md)
 - M-200: [the actual quotient and its negative twist](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md)
