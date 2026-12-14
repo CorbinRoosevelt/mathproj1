@@ -253,6 +253,6 @@ The quartic \(D\) has eight explicit rational points:
 (q,y)=(\pm14/17,0),\quad(\pm46/17,0),\quad
 (0,\pm4c),\quad\infty_+,\infty_-.
 \]
-The corresponding Weierstrass curve \(E_D\) has good-reduction counts 8 and 16 at 11 and 13, and the order-four point \((1920,176640)\) doubles to \((0,0)\). Thus \(E_D(\mathbb Q)\simeq\mathbb Z/2\times\mathbb Z/4\) and \(D(\mathbb Q)\) has exactly eight points. Each has two rational preimages on \(C\), yielding a second proof of \(\#C(\mathbb Q)=16\). Full details and exact audit are in [M-203](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md).
+The corresponding Weierstrass curve \(E_D\) has good-reduction counts 8 and 16 at 11 and 13, and the order-four point \((1920,176640)\) doubles to \((0,0)\). Thus \(E_D(\mathbb Q)\simeq\mathbb Z/2\times\mathbb Z/4\) and \(D(\mathbb Q)\) has exactly eight points. Each has two rational preimages on \(C\), yielding a second proof of \(\#C(\mathbb Q)=16\). Full details and exact audit are in [M-203](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md). The exact-arithmetic workflow passed in [run 49183703427](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49183703427).
 
 This is an independent descent route to the same classification; it is not a second set of rational points and does not extend the result to other \(s\)-fibres.
