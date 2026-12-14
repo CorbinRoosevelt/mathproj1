@@ -150,7 +150,7 @@ F_{\rm code}:\quad y^2=x^3+\frac{289}{240}x^2-x-\frac{289}{240}
 \]
 is a \(-15\)-twist of the actual \(F_1\), not the quotient Jacobian itself. The exact \(c_6\)-ratio and the rank-one/rank-zero discrepancy are recorded in [M-201](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md).
 
-M-200 adds the arithmetic consequence: the actual \(E_A'\) Jacobian \(F_1\) and its 2-isogenous target \(F_2\) both have rank one and Sha[2]=0, whereas their common \(-1\)-twist \(E,J\) has \(\Sha(E)[2^\infty]\simeq(\mathbb Z/2)^2\) and \(\Sha(J)\supseteq(\mathbb Z/4)^2\). See [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+M-200 adds the arithmetic consequence: the actual \(E_A'\) Jacobian \(F_1\) and its 2-isogenous target \(F_2\) both have rank one and Sha[2]=0, whereas their common \(-1\)-twist \(E,J\) has \(\Sha(E)[2^\infty]\simeq(\mathbb Z/2)^2\) and \(\Sha(J)\supseteq(\mathbb Z/4)^2\). See [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md) and [M-202](M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md) for the actual quotient's negative-twist Sha profile and generic rank lower bound.
 
 ## 5. Next proof obligations
 
