@@ -1,3 +1,8 @@
+## M-211 — fixed 4/5 ratio exclusion
+
+A hypothetical primitive cuboid with a/d=4/5 gives two primitive Pythagorean triples with common hypotenuse k:
+C²+(5U)²=k² and v²+(3U)²=k². Euclid parametrization in the two parity cases gives q²=25p⁴+14p²+25 with p>1. The quartic maps to E: w²=x(x−64)(x+36). A hand two-isogeny descent proves rank(E/Q)=0; finite-field reductions bound torsion and the complete rational-point list excludes p>1. Thus the fixed ratio is impossible. This node has no dependency on the universal E1 line and does not settle the unrestricted conjecture. Full proof: M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md.
+
 ## M-204 — two-rotation genus-five fibration
 
 The normalized master/E1 square conditions give \(C_r\) (genus five) and its genus-two quotient \(D_r\). The degree-two map \(D_r\to E_r\) lands on a Legendre elliptic surface with six \(I_4\) fibers, hence geometric rank zero. Exact torsion and preimage analysis proves \(D_r(\mathbb Q(r))\) consists of six degenerate points; therefore \(C_r\) has no nondegenerate function-field section. Kani--Rosen decomposition gives generic Jacobian ranks 1 over \(\mathbb Q(r)\), 4 over \(\overline{\mathbb Q}(r)\). This is a function-field statement only; specializations may have rank jumps. See TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md and scripts/two_rotation_finite_field_audit.py.
