@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Exact symbolic audit of the torsion lift values used in M-210."""
 import sympy as sp
+from fractions import Fraction
+from math import gcd
 
 
 def is_prime(n):
@@ -9,10 +11,16 @@ def is_prime(n):
     return all(n % d for d in range(2, int(n**0.5) + 1))
 
 
-def count_curve_mod(p):
-    # At s=2, A=1054/625 and E: y^2=x^3+A*x^2-4*x-4*A.
-    a = (1054 * pow(625, -1, p)) % p
-    if p in (2, 5) or (a*a - 4) % p == 0:
+def specialized_A(s_num, s_den=1):
+    s = Fraction(s_num, s_den)
+    c = (s**4 - 6*s**2 + 1)/(1 + s**2)**2
+    return 2 - 4*c**2
+
+
+def count_curve_mod(p, A):
+    # E_s: y^2=x^3+A*x^2-4*x-4*A, reduced at a good prime.
+    a = (A.numerator * pow(A.denominator, -1, p)) % p
+    if p == 2 or A.denominator % p == 0 or (a*a - 4) % p == 0:
         raise ValueError(f"bad reduction at p={p}")
     total = 1  # point at infinity
     for x in range(p):
@@ -75,13 +83,28 @@ def main():
         x2 = sp.factor(slope**2 - A - 2*x)
         assert sp.factor(x2 - 2) == 0
 
-    # At s=2, the family has good reduction over Q((s-2)).
-    # The torsion specialization map is injective because the formal group
-    # over the characteristic-zero local field has no nonzero torsion.
+    # Specialize at several good rational base points. At each such place,
+    # the torsion specialization map is injective: its kernel lies in the
+    # formal group over a characteristic-zero local field, which is torsion-free.
     primes = [11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79]
-    counts = [(p, count_curve_mod(p)) for p in primes]
-    bound = torsion_order_bound(counts)
-    assert bound == 8, (counts, bound)
+    bounds = []
+    all_counts = {}
+    for s0 in (2, 4, 5, 6):
+        A0 = specialized_A(s0)
+        counts = []
+        for p in primes:
+            if p == 2 or A0.denominator % p == 0:
+                continue
+            a = (A0.numerator * pow(A0.denominator, -1, p)) % p
+            if (a*a - 4) % p:
+                counts.append((p, count_curve_mod(p, A0)))
+        bound = torsion_order_bound(counts)
+        bounds.append(bound)
+        all_counts[s0] = counts
+    combined_bound = 1
+    for bound in bounds:
+        combined_bound = gcd(combined_bound, bound)
+    assert combined_bound == 8, (bounds, all_counts)
 
     # At s=2, k=-24/25, A=1054/625 and
     # P=(-46/25,-192/625) has order four with 2P=T2.
@@ -89,8 +112,8 @@ def main():
     print("M-210 exact torsion-lift audit: PASS")
     print("all four order-four points lie on E_A and have f(P)=±1")
     print("duplication sends each to T2=(2,0)")
-    print("specialization at s=2 and finite-field reductions bound torsion by 8")
-    print("reduction point counts:", counts)
+    print("specialization bounds:", bounds, "combined torsion bound:", combined_bound)
+    print("finite-field point counts:", all_counts)
 
 
 if __name__ == "__main__":
