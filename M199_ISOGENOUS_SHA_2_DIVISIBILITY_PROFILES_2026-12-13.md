@@ -182,6 +182,6 @@ References:
 
 ## 6. Reproducibility and scope
 
-The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints the exact descent outputs for the M-199 twist pair and for the untwisted Peschmann s=1/4 pair, including both j-invariant matches and the derived Sha[2] dimensions. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49180268361.
+The PARI script scripts/peschmann_s4_eadoubleprime_pari.gp prints the exact descent outputs for the M-199 twist pair and for the untwisted Peschmann s=1/4 pair, including both j-invariant matches and the derived Sha[2] dimensions. The dedicated GitHub Actions workflow ran successfully with no PARI diagnostics: https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505.
 
 This result concerns one explicit isogeny class and its 2-primary Sha filtration. It is not a perfect-cuboid nonexistence theorem, does not determine the full Sha groups, and does not imply that Sha is invariant under isogeny. In fact, the contrasting filtrations are a concrete illustration that the 2-primary group structure can look quite different on isogenous models.
