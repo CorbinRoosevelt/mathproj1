@@ -1,10 +1,23 @@
 ## M-201 — companion-code model is a parameter-dependent twist, not the quartic quotient
 
-A direct birational map from Peschmann's quartic E_A' gives its actual Jacobian F_actual:y²=x³+8x²+(16−4V²)x. The Paper 1 companion scan instead uses F_code:y²=x³+(2/V)x²−x−2/V. Their exact c₆ ratio is −1/(8V³), so the code model is the twist by d(s)=−s(1−s²), not the quotient itself. At s=1/4, the actual quotient has rank 1 while the code model has rank 0. This is a model-identification issue in the rank scan, not a refutation of Peschmann's main theorem.
+A direct birational map from Peschmann's quartic E_A' gives its actual Jacobian F_actual:y²=x³+8x²+(16−4V²)x. The Paper 1 companion scan instead uses F_code:y²=x³+(2/V)x²−x−2/V. Their exact c₆ ratio is −1/(8V³), so the code model is the twist by d(s)=−s(1−s²), not the quotient itself. At s=1/4, the actual quotient has rank 1 while the code model has rank 0. The completed scan of all 119 coprime pairs finds 0 actual rank-zero cases and 119 positive-rank cases; all 54 code-model rank-zero cases are mismatches. This corrects the rank-scan evidence, not Peschmann's main theorem.
 
 - [M-201 derivation and scope](M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md)
 - [Exact single-specialization PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578)
 - [119-specialization comparison workflow](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598)
+
+---
+
+## M-202 — the actual \(E_A'\) family has generic rank at least one
+
+The actual quotient has the rational section
+\[
+P(s)=\left(-4,\frac{32s(1-s^2)}{(1+s^2)^2}\right).
+\]
+Its specialization at \(s=1/4\) is nontorsion (reductions have orders 8 mod 19 and 10 mod 31), so this section is nontorsion over \(\mathbb Q(s)\). Therefore the generic rank of the actual \(E_A'\) family is at least one. The full 119-pair scan confirms every actual specialization has positive rank.
+
+- [M-202 proof and exact scan](M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md)
+- [Successful 119-pair PARI audit](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598)
 
 ---
 
