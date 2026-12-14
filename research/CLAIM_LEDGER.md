@@ -203,6 +203,22 @@ c_6(F_{\rm code})/c_6(F_{\rm actual})=-1/(8V^3)
 \]
 modulo rational squares. Thus the code model is a nontrivial quadratic twist of the actual quotient for every rational \(0<s<1\).
 
-At \(s=1/4\), PARI gives rank one for the actual quotient, with point \((-4,1920/289)\), and rank zero for the code model. The actual 2-isogenous target likewise has rank one, while the code target has rank zero. The paper's main nonexistence theorem is not refuted; its rank scan is computational evidence, not the unconditional proof.
+At \(s=1/4\), PARI gives rank one for the actual quotient, with point \((-4,1920/289)\), and rank zero for the code model. The full 119-pair audit finds 0 actual rank-zero cases, 119 positive-rank cases, 54 code-model rank-zero cases, and all 54 are mismatches. The actual 2-isogenous target likewise has rank one at \(s=1/4\), while the code target has rank zero. The paper's main nonexistence theorem is not refuted; its rank scan is computational evidence, not the unconditional proof.
 
-Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181578578. Full 119-pair scan: [workflow run 49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598), queued pending log review.
+Proof: [M-201](../M201_PESCHMANN_EAP_COMPANION_MODEL_TWIST_DISCREPANCY_2026-12-13.md). Single-specialization audit: run 49181578578. Successful full scan: [workflow run 49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598).
+
+
+## M-202 — the actual \(E_A'\) family has generic rank at least one
+
+The actual quotient Jacobian is
+\[
+F_s:y^2=x^3+8x^2+(16-4V(s)^2)x,\qquad
+V(s)=\frac{8s(1-s^2)}{(1+s^2)^2}.
+\]
+It has the rational section \(P(s)=(-4,4V(s))\). At \(s=1/4\), \(P_0=(-4,1920/289)\). Modulo 19, the good reduction has \(P_0\) of order 8; modulo 31, the good reduction has \(P_0\) of order 10. By Mazur's rational torsion theorem and injectivity of prime-to-\(p\) torsion under good reduction, \(P_0\) is nontorsion. Hence \(P(s)\) is nontorsion over \(\mathbb Q(s)\), proving
+\[
+\operatorname{rank}E_A'(\mathbb Q(s))\ge1.
+\]
+The 119-pair PARI scan independently confirms all 119 actual quotient specializations have positive rank.
+
+Proof and references: [M-202](../M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md). PARI workflow: [49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598).
