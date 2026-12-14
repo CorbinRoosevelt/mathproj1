@@ -228,6 +228,37 @@ The section and specialization checks are reproduced in the companion audit scri
 - Ando's genus-five/Prym fibration is another relevant prior route. No birational identification with (1) has been established.
 - The result is about \(\mathbb Q(r)\)-rational sections. It does **not** show that every rational specialization \(r=r_0\) has only degenerate points. Specialized elliptic ranks can jump, and a perfect cuboid would give a point on one special fiber, not a section over the function field. The universal E1 obstruction remains open.
 
-## 7. Next mathematical target
+
+## 8. Exact specialization criterion on the elliptic quotient
+
+The inverse of the degree-two map in Section 2 gives
+[
+t=y^2=rac{qX}{(2q-1)X+1-q}.
+]
+For a rational specialization (rinmathbb Qsetminus{0,pm1}), substitute
+[
+q=rac{4r^2}{(1+r^2)^2}
+]
+to obtain
+[
+t=rac{4r^2X}{(1-r^2)^2-(r^4-6r^2+1)X}.
+]
+The prefactor (4r^2) is a rational square. Therefore, away from the exceptional points where the displayed numerator or denominator vanishes, a rational point ((X,Y)) on
+[
+E_r:quad Y^2=X(X-1)(X-h^2)
+]
+lifts to a rational point of (D_r) precisely when
+[
+oxed{
+Xigl((1-r^2)^2-(r^4-6r^2+1)Xigr)
+	ext{ is a rational square.}
+}
+]
+Indeed, this is equivalent to (t) being a square; once (y^2=t) is chosen, the inverse birational formula recovers (winmathbb Q). The branch/degenerate cases must be checked separately and are exactly the cases already listed in Section 4.
+
+This turns the specialization problem into a concrete arithmetic filter on (E_r(mathbb Q)): non-torsion points are not automatically relevant; their (X)-coordinates must satisfy this additional square condition. It does not prove that no such point exists. A practical next step is to combine a rigorous Mordell--Weil computation for selected (r) with this square-class test, then determine whether the resulting pattern admits a uniform descent or sieve.
+
+
+## 9. Next mathematical target
 
 The new bottleneck is now sharply stated: control the exceptional rational specializations of the rank-zero elliptic quotient \(E_r\), or use the rank-one generic Jacobian and the explicit torsion-preimage description to build a relative Chabauty argument uniform in \(r\). First test whether a specialization can produce a nondegenerate point on \(D_{r_0}\); do not infer a uniform result from the generic rank calculation.
