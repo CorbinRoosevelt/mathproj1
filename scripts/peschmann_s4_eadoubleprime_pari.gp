@@ -19,7 +19,11 @@ Ep = ellinit([0,431,0,-23520,0]);
 print("E_A' global root number = ", ellrootno(Ep));
 print("E_A' ellrank effort 10 = ", ellrank(Ep,10));
 
+print("LMFDB/Cremona identification E = ", ellidentify(E));
+print("LMFDB/Cremona identification F1 = ", ellidentify(F1));
+print("LMFDB/Cremona identification F2 = ", ellidentify(F2));
 J = ellinit([0,3448,0,4477456,0]);
+print("LMFDB/Cremona identification J = ", ellidentify(J));
 print("M-196 Jacobian J = ", J);
 /* Exact Jacobian of the paper's quartic quotient
    E'_A: u^2=eta^4-4 eta^2+(A+2), from
