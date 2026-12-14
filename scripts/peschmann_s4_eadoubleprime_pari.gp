@@ -31,6 +31,17 @@ F1_rank = ellrank(F1);
 F2_rank = ellrank(F2);
 print("Actual quartic Jacobian ellrank = ", F1_rank);
 print("Actual quartic 2-isogenous target ellrank = ", F2_rank);
+/* PARI's identities: C=T+R+S and r2=C-T-s.
+   Hence S=r2+s-R.  Vanishing S rules out all 2-primary Sha,
+   not just elements killed by 2. */
+T_F1 = 2;
+T_F2 = 1;
+S_F1 = F1_rank[2] + F1_rank[3] - F1_rank[1];
+S_F2 = F2_rank[2] + F2_rank[3] - F2_rank[1];
+print("Actual F1 Sha data [T,R,s,S] = ", [T_F1,F1_rank[1],F1_rank[3],S_F1]);
+print("Actual F2 Sha data [T,R,s,S] = ", [T_F2,F2_rank[1],F2_rank[3],S_F2]);
+if(S_F1 != 0, error("unexpected F1 Sha[2] dimension"), 0);
+if(S_F2 != 0, error("unexpected F2 Sha[2] dimension"), 0);
 if(F1_rank[1] != 1, error("unexpected F1 lower rank"), 0);
 if(F1_rank[2] != 1, error("unexpected F1 upper rank"), 0);
 if(F1_rank[3] != 0, error("unexpected F1 Sha invariant"), 0);
