@@ -125,7 +125,7 @@ For the M-199 twist pair, \(T_E=2,T_J=1\), \(R=0\), and the descent outputs give
 \]
 The order-four subgroup on \(J\) follows by lifting a basis of \(\Sha(J)[2]\) through multiplication by 2.
 
-The actual quartic-quotient rank-one generators displayed by PARI are
+The returned rank-one points displayed by PARI are
 \[
 P_1=(-4,1920/289)\in F_1(\mathbb Q),\qquad
 P_2=(4,2704/289)\in F_2(\mathbb Q).
