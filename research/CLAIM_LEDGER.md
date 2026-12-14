@@ -1,3 +1,21 @@
+## M-204 — two-rotation genus-five family: no nondegenerate function-field sections
+
+**Theorem.** For the family \(C_r\) in [the two-rotation note](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md), the genus-two quotient \(D_r\) has exactly six \(\mathbb Q(r)\)-points:
+\[
+D_r(\mathbb Q(r))=\{(0,\pm z/h),(\pm1,0),(\pm h/z,0)\}.
+\]
+The proof maps \(D_r\) to \(E_r:Y^2=X(X-1)(X-h^2)\), proves geometric rank zero from the six \(I_4\) fibers, determines \(E_r(\mathbb Q(r))_{\rm tors}\cong\mathbb Z/2\times\mathbb Z/4\), and checks all torsion preimages. All six points are degenerate, so \(C_r\) has no nondegenerate rational section.
+
+**Additional structural result.** The five elliptic character quotients yield
+\[
+\operatorname{rank}J(C_r)(\mathbb Q(r))=1,\qquad
+\operatorname{rank}J(C_r)(\overline{\mathbb Q}(r))=4.
+\]
+The finite-field certificates are in scripts/two_rotation_finite_field_audit.py.
+
+**Scope.** This excludes a rational family/section, not rational points on every specialized fiber. The universal E1 obstruction remains open. The relationship with the AMRAL fixed-\(n\) Twin-\(\Psi\) genus-five fiber is not fully resolved; one quotient \(j\)-function agrees, and no general novelty claim is made for five-factor splitting.
+
+
 ## Peschmann program closeout — 2026-12-13
 
 The Peschmann-facing audit is consolidated in [PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md).
