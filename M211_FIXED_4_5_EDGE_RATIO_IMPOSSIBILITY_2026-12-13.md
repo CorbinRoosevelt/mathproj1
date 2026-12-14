@@ -270,9 +270,11 @@ so \(7\) and \(11\) are primes of good reduction. Direct counting gives
 \[
 \#E(\mathbb F_7)=8,\qquad \#E(\mathbb F_{11})=16.
 \]
-For each prime \(\ell\), choose one of \(7,11\) different from \(\ell\);
-the prime-to-residue-characteristic torsion injects under good reduction.
-It follows that the order of \(E(\mathbb Q)_{\rm tors}\) divides
+For the 7-primary torsion, reduction at 11 shows it is trivial, since
+\(7\nmid16\); for the 11-primary torsion, reduction at 7 shows it is
+trivial, since \(11\nmid8\). For every other prime \(\ell\), the
+\(\ell\)-primary torsion injects at both 7 and 11, so its order divides
+both 8 and 16. Hence the full rational torsion order divides
 \(\gcd(8,16)=8\).
 
 The following eight distinct rational points lie on \(E\):
