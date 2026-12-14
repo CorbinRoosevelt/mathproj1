@@ -78,7 +78,7 @@ def main():
     # At s=2, the family has good reduction over Q((s-2)).
     # The torsion specialization map is injective because the formal group
     # over the characteristic-zero local field has no nonzero torsion.
-    primes = [3, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53]
+    primes = [11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79]
     counts = [(p, count_curve_mod(p)) for p in primes]
     bound = torsion_order_bound(counts)
     assert bound == 8, (counts, bound)
