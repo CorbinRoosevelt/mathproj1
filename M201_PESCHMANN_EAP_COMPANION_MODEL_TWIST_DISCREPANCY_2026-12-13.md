@@ -152,7 +152,7 @@ s^4+12s^3+2s^2-12s+1=0,
 \]
 which has no rational root (the only possible rational roots are \(\pm1\), neither of which is a root). Thus the \(c_6\)-ratio determines the quadratic-twist class throughout the rational scan range.
 
-The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. The first full-scan attempt (run 49181687102) emitted PARI parser diagnostics on stderr and is discarded. The script and workflow were corrected to use a GP function and capture stderr; the replacement 119-specialization audit is queued as run 49182232276. Aggregate counts will be added only after its logs are inspected.
+The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. The first two full-scan attempts (runs 49181687102 and 49182232276) emitted PARI parser diagnostics and are discarded. The GP function definition has now been corrected and the workflow captures stderr; the replacement 119-specialization audit is queued as run 49182477762. Aggregate counts will be added only after its logs are inspected.
 
 ## 4. What this does and does not invalidate
 
