@@ -552,3 +552,11 @@ Prior-art checks:
 
 The result claimed here is the explicit function-field no-section classification for the displayed \(D_r\), together with the rank calculation and its exact scope. It does not control isolated rational points on specialized fibers and is not a proof of the universal E1 obstruction.
 
+
+
+### Follow-up comparison: AMRAL R5--R7 (2026-12-13)
+
+A more exact comparison with the AMRAL R5--R7 decomposition shows that the elliptic quotient \(E_{1+z^2}\) in the two-rotation genus-two curve is not merely equal in \(j\): after \(z=2n/(1-n^2)\), it is \(\mathbb Q(n)\)-isomorphic to the AMRAL \(E_f(n^2)\) model. The short-Weierstrass \(c_4,c_6\) ratios are \(d^2,d^3\) with \(d=1/[9(1-n^2)^2]\). This is an existing factor, not a novelty claim.
+
+The other displayed factors do not match the AMRAL \(E_0,E_-\) factors by the same-parameter \(j\)-identification checked here. The two-rotation genus-two quotient \(D_r\) has not been identified with the canonical genus-two quotient \(G_n\) in R6/R7. Those notes explicitly state that they do not classify \(G_n(\mathbb Q)\); the torsion-preimage classification in the two-rotation note is therefore a candidate complementary result, but the quotient comparison must be completed before asserting that it fills that exact gap.
+
