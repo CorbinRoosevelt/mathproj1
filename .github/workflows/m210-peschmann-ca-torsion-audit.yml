@@ -1,0 +1,22 @@
+name: M-210 generic genus-three section audit
+
+on:
+  push:
+    paths:
+      - "M210_PESCHMANN_CA_NO_GENERIC_NONDEGENERATE_SECTION_2026-12-13.md"
+      - "scripts/m210_peschmann_ca_torsion_audit.py"
+      - ".github/workflows/m210-peschmann-ca-torsion-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-symbolic-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install symbolic arithmetic
+        run: python -m pip install sympy
+      - name: Verify torsion lift values
+        run: python scripts/m210_peschmann_ca_torsion_audit.py
