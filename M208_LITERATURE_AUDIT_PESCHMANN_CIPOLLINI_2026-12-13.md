@@ -176,3 +176,45 @@ Source and code:
 - Paper: https://arxiv.org/abs/2605.00573
 - Full HTML: https://arxiv.org/html/2605.00573v1
 - Companion code: https://github.com/renpe/euler-brick-obstructions/tree/main/paper2
+
+
+## 8. Internal torsion-label consistency check in Peschmann §5.4
+
+A close reading of arXiv:2604.09328 reveals a likely index swap in the proof of Theorem 5.4(c). The theorem's conclusion may still be correct, but the displayed choice of generator is incompatible with the paper's own 2-torsion labels.
+
+The paper defines
+\[
+T_1=(-A,0),\qquad T_2=(2,0),\qquad T_3=(-2,0)
+\]
+on
+\[
+E_A:y^2=(x+A)(x-2)(x+2),\qquad A=2-4c^2,
+\]
+and records
+\[
+1-c^2=\left(\frac{4s(s^2-1)}{(1+s^2)^2}\right)^2.
+\]
+For a full-rational-2-torsion model \(y^2=(x-e_1)(x-e_2)(x-e_3)\), the standard halving criterion says that \((e_i,0)\) is in \(2E(K)\) precisely when both \(e_i-e_j\) and \(e_i-e_k\) are squares in \(K\).
+
+Here the differences have squareclasses:
+\[
+\begin{array}{c|cc}
+ & e_i-e_j & e_i-e_k\\
+T_1 & -4(1-c^2)\sim -1 & 4c^2\sim 1\\
+T_2 & 4(1-c^2)\sim 1 & 4\sim 1\\
+T_3 & -4c^2\sim -1 & -4\sim -1.
+\end{array}
+\]
+Since \(-1\) is not a square in \(\mathbb Q(s)\), \(T_2\) is the unique nonzero 2-torsion point divisible by 2 over \(\mathbb Q(s)\). Thus every rational order-four point \(T_4\) has
+\[
+2T_4=T_2,
+\]
+not \(2T_4=T_1\).
+
+In the proof of Theorem 5.4(c), the sentence “we carry out the computation for \(2T_4=T_1\)” and the subsequent identities \(T_1=2T_4\), \(T_3=2T_4+T_2\) should therefore read
+\[
+2T_4=T_2,\qquad T_3=T_1+2T_4.
+\]
+With this correction, the support of the translated divisor still consists of eight distinct 4-torsion points with coefficients \(\pm1\), so the parity-of-divisor argument appears to go through unchanged. This is therefore a likely typographical/indexing error in the proof, not evidence that the theorem's conclusion is false.
+
+Before relying on the published proof verbatim, check the corrected divisor calculation and confirm that the theorem's quantifier over rational order-four points is intended over \(\mathbb Q(s)\). The independent M-207 uniform order-four lift exclusion in our model does not rely on this Kummer-character argument.
