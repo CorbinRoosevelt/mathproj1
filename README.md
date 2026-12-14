@@ -53,7 +53,7 @@ The actual Peschmann quartic quotient Jacobian F_1 and its 2-isogenous target F_
 
 ## M-199 — contrasting Sha[2] divisibility profiles in one 2-isogeny class
 
-The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. Exact PARI 2-descent gives
+The rank-zero curve E: y²=x(x−49)(x−529) and the M-196 Jacobian J: Y²=X³+3448X²+4477456X are rationally 2-isogenous. PARI identifies them as 4830bh3 and 4830bh6, respectively, in Cremona/LMFDB isogeny class 4830.bh. Exact PARI 2-descent gives
 - E: ellrank = [0,0,2,[]], dim Sha(E)[2]=2, and Sha(E)[2∞] ≅ (Z/2Z)^2;
 - J: ellrank = [0,2,0,[]], dim Sha(J)[2]=2, and 2 Sha(J)[4]=Sha(J)[2].
 
