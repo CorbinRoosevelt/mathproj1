@@ -1,3 +1,12 @@
+## M-204 — new two-rotation function-field fibration (2026-12-13)
+
+An auxiliary E1 line now has an exact no-section theorem. Fixing one Pythagorean rotation and allowing the second to vary gives a genus-five curve \(C_r\), with a genus-two quotient \(D_r\) mapping to a rank-zero Legendre elliptic surface. Exact torsion-preimage analysis gives
+\(D_r(\mathbb Q(r))=\{(0,\pm z/h),(\pm1,0),(\pm h/z,0)\}\), all degenerate. Thus there is no nondegenerate \(\mathbb Q(r)\)-section. The five elliptic quotient calculation gives generic Jacobian ranks 1 over \(\mathbb Q(r)\) and 4 over \(\overline{\mathbb Q}(r)\).
+
+This is not a uniform specialization theorem: isolated rational points on fibers remain possible, and the universal E1 obstruction is still open. The new next target is to control rank jumps/specializations of the rank-zero elliptic quotient. Full proof and finite-field audit: [two-rotation note](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md), [audit script](../scripts/two_rotation_finite_field_audit.py).
+
+
+
 ## Peschmann program — final audit disposition (2026-12-13)
 
 See [Peschmann program final closeout](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md). Paper 1's (E_A') companion rank scan is on the wrong quadratic twist; M-201/M-202 correct the model and prove generic rank at least one for the actual quotient. Paper 2's universal blocker/E1 remain conjectures. Paper 3 plus Cipollini cover all 2,040 admissible master-tuple fibres with max(m,n)<=100, subject to the explicitly un-audited all-order p-adic tail derivation in Cipollini's companion package. This is bounded coverage only. No Peschmann result transfers automatically to the fixed (s=4) genus-five (T_4) problem; the unbounded master-fibre tail remains open.
