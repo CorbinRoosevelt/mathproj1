@@ -19,7 +19,7 @@ F_1:\quad y^2=x\left(x+\frac{196}{289}\right)
                  \left(x+\frac{2116}{289}\right).
 \tag{1}
 \]
-It has exact Mordell–Weil rank one, with PARI returning the generator
+It has exact Mordell–Weil rank one, with PARI returning the rank-one point
 \[
 P=(-4,1920/289).
 \]
