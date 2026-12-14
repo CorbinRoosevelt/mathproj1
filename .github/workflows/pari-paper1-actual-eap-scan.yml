@@ -19,7 +19,7 @@ jobs:
           sudo apt-get install -y pari-gp
       - name: Compare actual quotient and companion-code twist on all 119 specializations
         run: |
-          set -o pipefail
+          set -euo pipefail
           gp -q scripts/peschmann_paper1_actual_eap_rank_scan.gp 2>&1 | tee paper1-actual-eap-scan.log
           if grep -F '***' paper1-actual-eap-scan.log; then
             echo 'PARI/GP reported an error; failing the audit.'
