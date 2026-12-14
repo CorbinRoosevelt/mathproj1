@@ -40,7 +40,11 @@ As in M-201, it gives
 \[
 y^2=x\bigl((x+4)^2-4(A+2)\bigr).
 \]
-Since \(A+2=V^2\), this is \(F_s\).
+The parameter identity is
+\[
+A+2=4(1-c(s)^2)=\frac{64s^2(1-s^2)^2}{(1+s^2)^4}=V(s)^2,
+\]
+so this is exactly \(F_s\).
 
 At \(x=-4\),
 \[
