@@ -257,7 +257,7 @@ M-201 gives the general discrepancy explicitly: with \(V=8s(1-s^2)/(1+s^2)^2\), 
 \[
 d(s)=-s(1-s^2).
 \]
-At \(s=1/4\), the actual quotient has rank one and the code model rank zero. This affects the interpretation of the Paper 1 rank scan, but not its unconditional nonexistence theorem. The actual quotient has the explicit point \((-4,1920/289)\), and PARI proves rank exactly one. This is independently consistent with Paper 1 §6.4, which gives the Weierstrass roots \(0,-(\alpha-\beta)^2,-(\alpha+\beta)^2\) for \(E_A'\); at this parameter those are \(0,-2116/289,-196/289\). The code model's rank-zero output therefore does not match the quotient model explicitly written in the paper. The companion script's separate (E_A) Weierstrass model matches the paper's (E_A) quotient, so this audit does not affect its reported 42 rank-zero specializations. The completed 119-specialization PARI workflow finds no rank-zero actual quotient among the 119 tested: all 119 actual ranks are certified positive, while the code model has 54 rank-zero cases, all mismatches (run 49182956598). M-202 strengthens this finite audit to a generic statement: the actual (E_A') family has a rational section (P(s)=(-4,4V(s))) that is non-torsion, so its generic rank is at least one.
+At \(s=1/4\), the actual quotient has rank one and the code model rank zero. This affects the interpretation of the Paper 1 rank scan, but not its unconditional nonexistence theorem. The actual quotient has the explicit point \((-4,1920/289)\), and PARI proves rank exactly one. This is independently consistent with Paper 1 §6.4, which gives the Weierstrass roots \(0,-(\alpha-\beta)^2,-(\alpha+\beta)^2\) for \(E_A'\); at this parameter those are \(0,-2116/289,-196/289\). The code model's rank-zero output therefore does not match the quotient model explicitly written in the paper. The companion script's separate (E_A) Weierstrass model matches the paper's (E_A) quotient, so this audit does not affect its reported 42 rank-zero specializations. The completed 119-specialization PARI workflow finds no rank-zero actual quotient among the 119 tested: all 119 actual ranks are certified positive, while the code model has 54 rank-zero cases, all mismatches (run 49182956598). M-203 strengthens this finite audit to a generic statement: the actual (E_A') family has a rational section (P(s)=(-4,4V(s))) that is non-torsion, so its generic rank is at least one.
 
 M-199/M-200 concern the Sha[2] structure of the rank-zero \(E_A''\) factor and its 2-isogenous partner. The actual \(E_A'\) quartic quotient at \(c=161/289\) has rank one; its Jacobian and 2-isogenous target are the common \(-1\)-twists of the M-199 pair. M-201 identifies a separate \(-15\)-twist used by the Paper 1 companion rank-scan script, which is not the quotient Jacobian. These are elliptic arithmetic results at the same parameter value; they are not any of the 2,040 master-tuple fiber nonexistence certificates, and should not be counted as additional eliminated \((m,n)\)-fibers.
 
@@ -268,7 +268,7 @@ The literature tree now relevant to this project is:
 2. Peschmann Paper 2 (arXiv:2605.00573): exponent-one blockers and bounded Master-Hit/Mordell–Weil database construction.
 3. Peschmann Paper 3 (arXiv:2604.28072): structural master-tuple converse and 1,072 fiber eliminations.
 4. Cipollini (arXiv:2609.14526): complementary 968 eliminations; together with Paper 3 covers all 2,040 fibers through \(m=100\).
-5. The repository's M-191 and M-195–M-202: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
+5. The repository's M-191 and M-195–M-203: a fixed \(s=4\) genus-five classification, a separate d=2 torsor obstruction, and the Sha/twist refinements. These are not a global perfect-cuboid proof.
 
 
 ## M-200 strengthening — full 2-primary vanishing on the actual quartic quotient pair
@@ -309,12 +309,12 @@ Thus the displayed natural elliptic quotient of \(C_{T_4}\) is not either of the
 Accordingly, M-191's exact 16-point classification does **not** currently solve the \(C_{T_4}\) rational-point problem posed in Paper 1, §10. The two genus-five curves must remain separate objects in the project map until an explicit birational/isomorphism or a stronger non-isomorphism argument is supplied. M-199/M-200 concern the elliptic quotients and their quadratic twists; they do not compute \(J(C_{T_4})(\mathbb Q)\) or its Prym rank.
 
 
-### M-202 update: an explicit 2-isogenous elliptic quotient
+### M-203 update: an explicit 2-isogenous elliptic quotient
 
 The M-191 fibre product has a further involution
 \[
 (h,\alpha,\beta)\mapsto(-1/h,-\alpha/h^2,-\beta/h^2)
 \]
-whose quotient is the genus-one quartic \(y^2=q^4-8q^2+16c^2\). Its Jacobian is \(y^2=x(x+1024)(x+3600)\), a 2-isogenous curve to Peschmann's \(E_A''\) factor \(y^2=x(x-49)(x-529)\). This gives M-191 a second rank-zero elliptic descent and an independent proof of its 16-point classification; see [M-202](M202_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md).
+whose quotient is the genus-one quartic \(y^2=q^4-8q^2+16c^2\). Its Jacobian is \(y^2=x(x+1024)(x+3600)\), a 2-isogenous curve to Peschmann's \(E_A''\) factor \(y^2=x(x-49)(x-529)\). This gives M-191 a second rank-zero elliptic descent and an independent proof of its 16-point classification; see [M-203](M203_S4_GENUS_FIVE_THREE_ELLIPTIC_QUOTIENTS_AND_SECOND_RANK_ZERO_DESCENT_2026-12-13.md).
 
 This improves the structural connection to Paper 1, but the quotient is the 2-isogenous partner of \(E_A''\), not \(E_A\). The Paper 1 curve \(C_{T_4}\to E_A\) therefore remains a distinct covering problem unless a separate birational or isogeny-of-coverings argument is supplied. The new quotient does not yet determine the Prym rank left open in Paper 1, §10.
