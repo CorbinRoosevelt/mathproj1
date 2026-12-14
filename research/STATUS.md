@@ -1,3 +1,7 @@
+## Peschmann program — final audit disposition (2026-12-13)
+
+See [Peschmann program final closeout](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md). Paper 1's (E_A') companion rank scan is on the wrong quadratic twist; M-201/M-202 correct the model and prove generic rank at least one for the actual quotient. Paper 2's universal blocker/E1 remain conjectures. Paper 3 plus Cipollini cover all 2,040 admissible master-tuple fibres with max(m,n)<=100, subject to the explicitly un-audited all-order p-adic tail derivation in Cipollini's companion package. This is bounded coverage only. No Peschmann result transfers automatically to the fixed (s=4) genus-five (T_4) problem; the unbounded master-fibre tail remains open.
+
 ## Literature scan — master-tuple tail (2026-12-12)
 
 The three-coupled-Pythagorean restart is subsumed by Peschmann's complete two-Euclid-pair master-tuple parametrization; M-191 is only a useful gcd crosswalk. Peschmann claims 1,072 fibres with max(m,n)≤100; Cipollini claims the remaining 968, but an external machine review identifies the deferred all-order p-adic tail bound as a load-bearing audit target for 52 fibres. Yi Yu's new prime-cofactor edge bound and Shuma Sato's Bombieri–Lang/low-genus curve classification are AI-assisted and unaudited here. The unbounded master-fibre tail remains the actual arithmetic frontier.
