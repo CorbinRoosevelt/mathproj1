@@ -311,7 +311,7 @@ Accordingly, M-191's exact 16-point classification does **not** currently solve 
 
 ### M-203 update: an explicit 2-isogenous elliptic quotient
 
-The M-191 fibre product has a further involution
+The M-191 fibre product has three further involutions with genus-one quotients
 \[
 (h,\alpha,\beta)\mapsto(-1/h,-\alpha/h^2,-\beta/h^2)
 \]
