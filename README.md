@@ -7,6 +7,7 @@ E:\quad Y^2=u^3+u^2-u.
 An exact 2-isogeny descent gives rank zero; reductions at 3 and 7 bound the torsion, and an explicit point has order 6. The six rational points show that the only order-four square-lift specializations are the degenerate values \(r=\pm1\). Together with M-205 and the explicit 2-torsion branches, this uniformly excludes **all eight generic elliptic-quotient torsion points** as sources of nondegenerate rational points on every specialized genus-two quotient. Any remaining point must map to a non-torsion point on a rank-jumping specialized elliptic curve; that problem remains open.
 
 - [Full 2-isogeny descent and uniform exclusion](M207_UNIFORM_ORDER_FOUR_TORSION_LIFT_EXCLUSION_2026-12-13.md)
+- [Exact arithmetic audit](scripts/m207_order_four_elliptic_quotient_audit.py); [CI workflow](.github/workflows/m207-order-four-elliptic-quotient-audit.yml)
 
 ---
 
