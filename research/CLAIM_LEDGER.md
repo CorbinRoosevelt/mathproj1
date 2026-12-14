@@ -1,3 +1,17 @@
+## M-211 — exclusion of the fixed edge/body-diagonal ratio 4/5
+
+**Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to 4/5.
+
+**Proof route.** After primitive normalization and two primitive Pythagorean parametrizations with common hypotenuse, either parity case yields q²=25p⁴+14p²+25 with p>1. The quartic maps birationally on the relevant chart to E: w²=x(x−64)(x+36). Explicit two-isogeny coverings show |alpha(E)|=|alpha'(E')|=2, so rank(E(Q))=0. Good reductions at 7 and 11 bound the torsion order by 8; eight explicit rational points exhaust E(Q). Their inverse quartic parameters are only 0 or ±1, while the two exceptional 2-torsion points are outside the finite-p chart. Contradiction.
+
+**Status:** hand_proof_in_scope.
+
+**Scope.** This excludes only the fixed ratio 4/5. It is not a proof of the general perfect-cuboid conjecture.
+
+**Evidence.** The rank descent lists every squareclass and excludes the remaining classes by explicit congruences modulo 25, 9, and 16. The companion standard-library audit reproduces the residue sets, the point counts #E(F7)=8 and #E(F11)=16, and the eight rational points. See [M-211](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) and [the audit script](../scripts/m211_fixed_4_5_ratio_audit.py).
+
+**Remaining boundary.** No implication to arbitrary edge/body-diagonal ratios has been established; the unrestricted perfect-cuboid problem remains open.
+
 ## M-204 — two-rotation genus-five family: no nondegenerate function-field sections
 
 **Theorem.** For the family \(C_r\) in [the two-rotation note](../TWO_ROTATION_GENUS5_NO_SECTION_AND_RANK1_2026-12-13.md), the genus-two quotient \(D_r\) has exactly six \(\mathbb Q(r)\)-points:
