@@ -218,3 +218,6 @@ In the proof of Theorem 5.4(c), the sentence “we carry out the computation for
 With this correction, the support of the translated divisor still consists of eight distinct 4-torsion points with coefficients \(\pm1\), so the parity-of-divisor argument appears to go through unchanged. This is therefore a likely typographical/indexing error in the proof, not evidence that the theorem's conclusion is false.
 
 Before relying on the published proof verbatim, check the corrected divisor calculation and confirm that the theorem's quantifier over rational order-four points is intended over \(\mathbb Q(s)\). The independent M-207 uniform order-four lift exclusion in our model does not rely on this Kummer-character argument.
+
+
+M-210 uses the M-209 rank-zero theorem plus an independently certified rational torsion classification to exclude every nondegenerate \(\mathbb Q(s)\)-section of Peschmann's genus-three \(C_A\). It still leaves isolated rational points on special fibres open.
