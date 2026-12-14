@@ -152,7 +152,18 @@ s^4+12s^3+2s^2-12s+1=0,
 \]
 which has no rational root (the only possible rational roots are \(\pm1\), neither of which is a root). Thus the \(c_6\)-ratio determines the quadratic-twist class throughout the rational scan range.
 
-The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. The first three full-scan attempts (runs 49181687102, 49182232276, and 49182477762) emitted PARI parser/type diagnostics and are discarded. The fourth version avoids GP loop/function scoping entirely by generating 119 explicit top-level exact calls; stderr capture and fail-fast handling are enabled. This audit is queued as run 49182956598. Aggregate counts will be added only after its logs are inspected.
+The full audit of all 119 coprime pairs \(1\le a<b\le19\) confirms the discrepancy quantitatively:
+\[
+\#\{\text{actual quotient rank }0\}=0,\quad
+\#\{\text{actual quotient rank }>0\}=119,
+\]
+\[
+\#\{\text{code-model rank }0\}=54,\quad
+\#\{\text{code rank }0\text{ but actual rank }>0\}=54.
+\]
+All actual ranks were determined exactly by PARI's lower/upper bounds. See M-202 for the universal non-torsion section proving generic rank at least one.
+
+The single specialization \(s=1/4\) already shows the practical consequence: the actual quotient has rank one, while the companion model has rank zero. The first three full-scan attempts (runs 49181687102, 49182232276, and 49182477762) emitted PARI parser/type diagnostics and are discarded. The fourth version uses 119 explicit top-level exact calls, captures stderr, and passes CI. Its completed log (run 49182956598) gives 119 actual quotient ranks certified positive, 0 rank-zero, 0 uncertain; the companion-code model has 54 rank-zero cases, and all 54 are mismatches with positive actual quotient rank. The detailed theorem and generic section are recorded in M-202.
 
 ## 4. What this does and does not invalidate
 
@@ -166,8 +177,11 @@ The M-200 computation uses the actual quartic Jacobian \(F_1\), not the companio
 
 ## 5. Reproducibility
 
-The updated PARI/GP script computes the actual quartic Jacobian, the companion-code model, both 2-isogenous targets, their exact rank bounds, and the \(c_6\)-ratio. Successful GitHub Actions audit:
+The updated PARI/GP script computes the actual quartic Jacobian, the companion-code model, both 2-isogenous targets, their exact rank bounds, and the \(c_6\)-ratio. Successful single-specialization model/twist audit:
 https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578
+
+Successful all-119-pair audit:
+https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598
 
 References:
 - Peschmann, *Quartic reductions and elliptic obstructions for perfect Euler bricks*, especially §4.1, §6.4, and Remark 4.3: https://arxiv.org/abs/2604.09328
