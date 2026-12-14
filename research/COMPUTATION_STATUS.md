@@ -1,3 +1,12 @@
+## Peschmann audit closeout — 2026-12-13
+
+The final literature/code disposition is in [PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md](../PESCHMANN_PROGRAM_FINAL_CLOSEOUT_2026-12-13.md).
+
+- Paper 1 actual (E_A'): exact 119-pair comparison completed. The paper's companion script computes the twist (d(s)=-s(1-s^2)), not the actual quartic quotient. Actual ranks: 0 zero, 119 positive, 0 uncertain; code-model rank-zero cases: 54, all mismatches. The generic family has a proved non-torsion section (rank >=1), but exact generic rank is unknown. CI: [49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598); model/twist check: [49181578578](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578).
+- Paper 2 full database was not rebuilt because the PostgreSQL data/factorisation artifacts are external; universal blocker/E1 claims remain conjectures, not computation-status upgrades.
+- Paper 3's public full scan is internally consistent: 2,040 records, 1,072 proven (827 E3, 245 EuV). Cipollini's complementary 968-fibre result is recorded as a published claim; the all-order p-adic height-tail proof in the companion package has not been independently re-derived here.
+- The bounded 2,040-fibre result does not resolve the unbounded parameter tail or the fixed (s=4) genus-five problem.
+
 ## M-200 — base-versus-twist Sha[2] audit
 
 The successful PARI workflow 49184008505 checks the actual Peschmann quartic quotient Jacobian and its 2-isogenous target:
