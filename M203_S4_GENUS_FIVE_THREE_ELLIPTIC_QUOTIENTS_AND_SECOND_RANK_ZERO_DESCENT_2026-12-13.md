@@ -153,7 +153,7 @@ Peschmann's Paper 1, §10, constructs a genus-five double cover \(C_{T_4}\to E_A
 
 ## Reproducibility
 
-The exact quotient identities, quartic factorization, Weierstrass transformation, 2-isogeny coefficients, good-reduction counts, and order-four point are checked in scripts/m191_s4_rank_zero_quartic_audit.py. The underlying rank-zero input for \(E_A''\) is checked in scripts/peschmann_s4_eadoubleprime_pari.gp.
+The exact quotient identities, quartic factorization, Weierstrass transformation, 2-isogeny coefficients, good-reduction counts, and order-four point are checked in scripts/m191_s4_rank_zero_quartic_audit.py. The exact-arithmetic audit passed in [GitHub Actions run 49183703427](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49183703427). The underlying rank-zero input for \(E_A''\) is checked in scripts/peschmann_s4_eadoubleprime_pari.gp.
 
 Scope: this is an independent proof of the same fixed-fibre rational-point classification, not a global perfect-cuboid result.
 
