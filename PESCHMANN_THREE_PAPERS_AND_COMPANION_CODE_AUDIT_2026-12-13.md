@@ -276,3 +276,34 @@ The literature tree now relevant to this project is:
 The exact rank-one PARI outputs for the actual quartic Jacobian pair are [1,1,0,[point]] on both curves. Their rational 2-torsion dimensions are T=2 and T=1. Using PARI's \(r_2=C-T-s\) and \(C=T+R+S\), with R=1 and s=0, gives S=dim Sha[2]=0 on each curve. This implies the stronger unconditional statement Sha(F_1)[2∞]=Sha(F_2)[2∞]=0: any nonzero 2-primary torsion element would have a nonzero multiple of order two. No finiteness conjecture is used.
 
 This is a specific twist comparison, not a new general phenomenon: quadratic twists with varying rank and Selmer rank are a classical subject (Mazur–Rubin, *Ranks of twists of elliptic curves and Hilbert's tenth problem*, Invent. Math. 181 (2010), https://link.springer.com/article/10.1007/s00222-010-0252-0). The exact arithmetic for the Peschmann specialization is recorded in [M-200](M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+
+
+## 10. Important genus-five distinction: M-191 is not yet Peschmann's \(C_{T_4}\)
+
+Paper 1, §10, defines the genus-five curve
+\[
+C_{T_4}:\quad z^2=\frac{f(P+T_4)}{f(P)}
+\]
+as a double cover of the specialized elliptic curve \(E_A\). Its distinguished deck involution has elliptic quotient \(E_A\), and the paper leaves the rank of its Jacobian/Prym factor unresolved.
+
+The repository's M-191 curve is a different genus-five construction:
+\[
+C_{\mathrm{biq}}:\quad
+\alpha^2=h^4+2ch^2+1,\qquad
+\beta^2=h^4-2ch^2+1.
+\]
+It is a biquadratic fibre product over \(\mathbb P^1_h\), with a natural degree-two quotient to the genus-three curve \(C_A\) and two other natural elliptic quotients
+\[
+Q_\pm:\quad y^2=h^4\pm2ch^2+1.
+\]
+At \(c=161/289\), the exact \(j\)-invariants are
+\[
+j(Q_+)=j(Q_-)=\frac{330240275458561}{67652010000},
+\]
+whereas the elliptic base \(E_A:y^2=(x+A)(x-2)(x+2)\), \(A=2-4c^2\), of Peschmann's \(C_{T_4}\) has
+\[
+j(E_A)=\frac{164810665209657549410090824321}{60743509039087274201760000}.
+\]
+Thus the displayed natural elliptic quotient of \(C_{T_4}\) is not either of the displayed natural elliptic quotients \(Q_\pm\) of M-191. This rules out identifying the two *as these displayed double-cover models*; it is not, by itself, a proof that the abstract genus-five curves cannot be isomorphic under some other involution.
+
+Accordingly, M-191's exact 16-point classification does **not** currently solve the \(C_{T_4}\) rational-point problem posed in Paper 1, §10. The two genus-five curves must remain separate objects in the project map until an explicit birational/isomorphism or a stronger non-isomorphism argument is supplied. M-199/M-200 concern the elliptic quotients and their quadratic twists; they do not compute \(J(C_{T_4})(\mathbb Q)\) or its Prym rank.
