@@ -1,14 +1,14 @@
 ## M-200 — base-versus-twist Sha[2] audit
 
 The successful PARI workflow 49181578578 checks the actual Peschmann quartic quotient Jacobian and its 2-isogenous target:
-- F₁: ellrank=[1,1,0,[[-4,1920/289]]], T=2, rank=1, s=0, hence dim Sha[2]=0;
+- F₁: ellrank=[1,1,0,[[-4,1920/289]]], T=2, rank=1, s=0, hence Sha[2∞]=0;
 - F₂: ellrank=[1,1,0,[[4,2704/289]]], T=1, rank=1, s=0, hence dim Sha[2]=0.
 
 The same audit verifies that the companion-code model is a -15 twist of F₁, has rank zero, and is not Q-isomorphic to the quotient. It then rechecks the common -1 twist:
 - E: ellrank=[0,0,2,[]], T=2, rank=0, dim Sha[2]=2, 2Sha[4]=0;
 - J: ellrank=[0,2,0,[]], T=1, rank=0 by 2-isogeny, dim Sha[2]=2, 2Sha[4]=Sha[2].
 
-The script verifies the exact j-invariant matches, the c6 twist ratio, and outputs the descent records. No PARI diagnostics; [run 49181578578](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578) passed. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
+The script verifies the exact j-invariant matches, the c6 twist ratio, and outputs the descent records. No PARI diagnostics; [strengthened run 49184008505](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505) passed. It also prints database labels F1=38640cf4, F2=38640cf5, E=4830bh3, J=4830bh6. Full derivation: [M-200](../M200_PESCHMANN_S4_QUADRATIC_TWIST_SHA_ACTIVATION_2026-12-13.md).
 
 ## M-199 — exact comparison of Sha[2] divisibility in a 2-isogeny pair
 
@@ -16,7 +16,7 @@ The PARI script prints ellrank(E)=[0,0,2,[]] for E:y²=x(x−49)(x−529) and el
 - E: [T,C,S,s,dim(2 Sha[4])] = [2,4,2,2,0];
 - J: [T,C,S,s,dim(2 Sha[4])] = [1,3,2,0,2].
 
-This proves equal Sha[2] dimension 2 but 2 Sha(E)[4]=0 and 2 Sha(J)[4]=Sha(J)[2]. The 2-isogeny is given by E_A'' ≅ E0:y²=x³−1724x²−376320x followed by the standard quotient isogeny to J. The updated script and exact outputs are checked by [successful PARI workflow run 49181578578](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49181578578). The log confirms E Sha data [2,4,2,2,0] and J Sha data [1,3,2,0,2], with no PARI diagnostics. Since 2 Sha(E)[4]=0, the entire 2-primary subgroup of Sha(E) is (Z/2)^2; since 2 Sha(J)[4]=Sha(J)[2], Sha(J) contains (Z/4)^2.
+This proves equal Sha[2] dimension 2 but 2 Sha(E)[4]=0 and 2 Sha(J)[4]=Sha(J)[2]. The 2-isogeny is given by E_A'' ≅ E0:y²=x³−1724x²−376320x followed by the standard quotient isogeny to J. The updated script and exact outputs are checked by [successful PARI workflow run 49184008505](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49184008505). The log confirms E Sha data [2,4,2,2,0] and J Sha data [1,3,2,0,2], with no PARI diagnostics. Since 2 Sha(E)[4]=0, the entire 2-primary subgroup of Sha(E) is (Z/2)^2; since 2 Sha(J)[4]=Sha(J)[2], Sha(J) contains (Z/4)^2.
 ## M-196 Jacobian 2-Selmer basis enumeration
 
 PARI `ell2cover(J)` returns a three-element basis of everywhere locally
