@@ -1,15 +1,12 @@
-## M-214 — fixed edge/body-diagonal ratio 7/25 (Magma replay pending)
+## M-214 — fixed edge/body-diagonal ratio 7/25 (user Magma replay recorded)
 
 The \(7/25\) rational-diagonal problem reduces to two linked points on
-\(E:Y^2=X(X-49)(X+625)\). The uploaded Magma V2.30-1 output reports a certified
-full Mordell–Weil group of rank one; the exact rational height and finite-point
-audit is independently reproducible. The full-MW Magma computation has not yet
-been independently replayed, so this entry remains labelled
-**not independently verified**.
+\(E:Y^2=X(X-49)(X+625)\). The user has replayed the full Mordell–Weil computation, CPS height bounds, finite search, and equal-index discriminant checks in Magma V2.30-1; verbatim output is archived below. The exact rational height and finite-point audit is independently reproducible. The Magma run is user-reproduced but has not been independently executed by the repository maintainer; the evidence label remains **user-replayed; independent replay pending**.
 
 - [M-214 proof and evidence boundary](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md)
 - [Exact rational audit](scripts/m214_fixed_7_25_exact_audit.py)
-- [Magma full-group and finite-search certificate](scripts/m214_fixed_7_25_magma_certificate.m)
+- [Magma full-group, height, equal-index, and finite-search certificate](scripts/m214_fixed_7_25_magma_certificate.m)
+- [Verbatim user-run Magma V2.30-1 transcript](M214_FIXED_7_25_MAGMA_TRANSCRIPT_2026-12-14.md)
 - [Audit workflow](.github/workflows/m214-fixed-7-25-audit.yml)
 
 ---
