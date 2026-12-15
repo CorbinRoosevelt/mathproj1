@@ -16,7 +16,7 @@ Normalize the space diagonal to \(1\), and let the perpendicular lengths be \(7/
 \[
 x^2+y^2=576.
 \]
-The two face diagonals involving \(7/25\) are rational exactly when
+The two face diagonals involving \\(7/25\\), after multiplication by \\(25\\), are rational exactly when
 \[
 p^2=x^2+49,\qquad q^2=y^2+49
 \]
@@ -24,7 +24,7 @@ for rational \(p,q\). Adding gives
 \[
 p^2+q^2=674.
 \]
-Conversely these equations give all three rational face diagonals, the remaining one being \(24\).
+Conversely these equations give all three rational face diagonals, the remaining one being \\(24/25\\) (its scaled value is \\(24\\)).
 
 Choose signs \(p>0,q<0\). Since \(x,y\ne0\), \(p>7,q<-7\).
 
