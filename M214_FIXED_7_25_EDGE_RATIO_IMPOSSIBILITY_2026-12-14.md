@@ -110,7 +110,7 @@ The reported CPS height bounds on this model are
 L=-6.88640306691676866640144668220,\quad
 U=8.42140102937966757126792074795,
 \]
-so we use \(L>-6.887,\ U<8.422\). Magma defines these as bounds for \(h(x(Q))-\widehat h(Q)\); see its height documentation.
+so we use \(L>-6.887,\ U<8.422\). Magma defines these as bounds for \(h(x(Q))-\widehat h(Q)\); ([height-difference and CPS bounds documentation](https://magma.maths.usyd.edu.au/magma/handbook/text/1568)).
 
 ## 5. Height bound on the generator indices
 
