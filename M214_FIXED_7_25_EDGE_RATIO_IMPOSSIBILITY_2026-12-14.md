@@ -4,7 +4,7 @@
 
 This is a fixed-ratio result only; it does not address arbitrary ratios or the unrestricted perfect-cuboid problem.
 
-The uploaded Magma V2.30-1 transcript reports a certified full Mordell–Weil group for
+The user has replayed the Mordell–Weil and CPS commands in Magma V2.30-1 in this conversation; verbatim outputs are archived in `M214_FIXED_7_25_MAGMA_TRANSCRIPT_2026-12-14.md`. This is a user-run reproduction, not an independent maintainer run. It reports a certified full Mordell–Weil group for
 \[
 E:\quad Y^2=X(X-49)(X+625)
 \]
@@ -42,7 +42,7 @@ q+7=\frac{2(7-25t)}{1+t^2},
 \]
 the chosen arc \(p>7,q<-7\) is exactly \(t>16/9\). Set
 \[
-r=t,\qquad u=\frac{x(1+r^2)}2,\qquad v=\frac{y(1+r^2)}2.
+r=t,\qquad u=\frac{y(1+r^2)}2,\qquad v=\frac{x(1+r^2)}2.
 \]
 Direct substitution gives
 \[
@@ -197,6 +197,6 @@ The Magma companion script checks these with exact rational point arithmetic. Th
 
 Every rational configuration with lengths \(7/25,b,c\), rational \(b,c\ne0\), rational face diagonals, and space diagonal \(1\) would give \(R,S\) satisfying (3.1)–(3.2). Conditional on reproducing the reported full Mordell–Weil certificate, §§5–7 rule out every such pair. This excludes the fixed ratio \(7/25\).
 
-**Evidence boundary:** the rational reductions, exact height arithmetic after the reported CPS bounds, torsion algebra, and finite enumeration are independently checked in Python. The full Mordell–Weil flags and CPS outputs remain a user-supplied Magma V2.30-1 computation pending independent replay. Do not remove this qualification until the Magma script has been run and its complete output archived.
+**Evidence boundary:** the rational reductions, exact height arithmetic after the reported CPS bounds, torsion algebra, and finite enumeration are independently checked in Python. The full Mordell–Weil flags and CPS outputs have now been replayed by the user in Magma V2.30-1 and archived verbatim; they have not been independently rerun by the repository maintainer. Do not remove this qualification until the Magma script has been run and its complete output archived.
 
 This is a fixed-ratio exclusion only; it does not solve the unrestricted perfect-cuboid problem.
