@@ -8,7 +8,7 @@ The user has replayed the Mordell–Weil and CPS commands in Magma V2.30-1 in th
 \[
 E:\quad Y^2=X(X-49)(X+625)
 \]
-with \(E(\mathbb Q)\cong\mathbb Z\oplus(\mathbb Z/2)^2\) and free generator \(P=(-175,4200)\). That output was supplied by the user and has not been independently rerun in this session. The exact rational height arithmetic and bounded point-pair search have been independently checked in the companion Python audit. The repository claim therefore remains labelled **not independently verified** until the Magma certificate is replayed.
+with \(E(\mathbb Q)\cong\mathbb Z\oplus(\mathbb Z/2)^2\) and free generator \(P=(-175,4200)\). That output was supplied by the user and has not been independently rerun in this session. The exact rational height arithmetic and bounded point-pair search have been independently checked in the companion Python audit. The evidence status is **user-replayed; independent maintainer replay pending**. The Magma transcript records the user's actual run; this repository audit has checked the mathematics and exact-rational companion code but has not itself executed Magma.
 
 ## 1. Geometric reduction
 
@@ -195,7 +195,7 @@ The Magma companion script checks these with exact rational point arithmetic. Th
 
 ## 8. Conclusion and reproducibility boundary
 
-Every rational configuration with lengths \(7/25,b,c\), rational \(b,c\ne0\), rational face diagonals, and space diagonal \(1\) would give \(R,S\) satisfying (3.1)–(3.2). Conditional on reproducing the reported full Mordell–Weil certificate, §§5–7 rule out every such pair. This excludes the fixed ratio \(7/25\).
+Every rational configuration with lengths \(7/25,b,c\), rational \(b,c\ne0\), rational face diagonals, and space diagonal \(1\) would give \(R,S\) satisfying (3.1)–(3.2). Conditional on the reported full Mordell–Weil certificate being correct, §§5–7 rule out every such pair. This excludes the fixed ratio \(7/25\).
 
 **Evidence boundary:** the rational reductions, exact height arithmetic after the reported CPS bounds, torsion algebra, and finite enumeration are independently checked in Python. The full Mordell–Weil flags and CPS outputs have now been replayed by the user in Magma V2.30-1 and archived verbatim; they have not been independently rerun by the repository maintainer. Do not remove this qualification until the Magma script has been run and its complete output archived.
 
