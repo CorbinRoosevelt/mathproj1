@@ -1,0 +1,41 @@
+name: M-214 SageMath Mordell-Weil cross-check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/m214_fixed_7_25_sage_mw_audit.py"
+      - ".github/workflows/m214-fixed-7-25-sage.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sage-mordell-weil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up SageMath
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: sage
+          create-args: >-
+            sage
+            python=3.13
+          init-shell: bash
+          cache-environment: true
+      - name: Certify rank, generators, and torsion
+        shell: bash -el {0}
+        run: |
+          set -o pipefail
+          micromamba run --name sage sage -python scripts/m214_fixed_7_25_sage_mw_audit.py 2>&1 | tee m214-sage-mw-audit.log
+      - name: Upload Sage audit log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m214-sage-mw-audit-log
+          path: m214-sage-mw-audit.log
+          if-no-files-found: ignore
+          retention-days: 30
