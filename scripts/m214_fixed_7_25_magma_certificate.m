@@ -25,7 +25,7 @@ assert U lt 8.422;
 "Canonical height:", CanonicalHeight(P);
 
 // Equal-absolute-index case: exact discriminants and rational-root checks.
-R<x> := PolynomialRing(Rationals());
+PR<x> := PolynomialRing(Rationals());
 equalIndexPolys := [
     x^2 + 30625,
     8*x^2 + 1575*x - 245000,
