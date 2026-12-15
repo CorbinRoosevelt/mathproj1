@@ -22,7 +22,22 @@ assert U lt 8.422;
 "Full group certified:", groupKnown;
 "Generators:", gens;
 "CPS height bounds:", L, U;
-"Canonical height (diagnostic only):", Height(P);
+"Canonical height:", CanonicalHeight(P);
+
+// Equal-absolute-index case: exact discriminants and rational-root checks.
+R<x> := PolynomialRing(Rationals());
+equalIndexPolys := [
+    x^2 + 30625,
+    8*x^2 + 1575*x - 245000,
+    9*x^2 - 5600*x - 275625
+];
+equalIndexDiscriminants := [-122500, 175^2*337, 4*175^2*337];
+for i in [1..#equalIndexPolys] do
+    assert Discriminant(equalIndexPolys[i]) eq equalIndexDiscriminants[i];
+    assert #Roots(equalIndexPolys[i]) eq 0;
+end for;
+"Equal-index discriminants:", [ Discriminant(q) : q in equalIndexPolys ];
+"Equal-index rational-root checks: PASS";
 
 cutoff := Rationals()!2800 / 9;
 tors := [E!0, E![49, 0, 1], E![0, 0, 1], E![-625, 0, 1]];
