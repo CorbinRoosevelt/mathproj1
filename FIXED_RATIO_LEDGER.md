@@ -28,7 +28,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(3\) | \(n=5\) | Excluded | Modulo-16 divisibility followed by modulo-5 descent |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | Excluded in M-211 | Quartic-to-elliptic-curve map and two-isogeny descent |
-| \(7\) | \(n=25\) | Candidate exclusion; Magma full-MW output user-reported, replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
+| \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
 
 The rows for \(r=4\) together exclude every reduced ratio \(4/n\) with \(n>4\). Ratios that are not reduced must first be simplified; for example \(4/6=2/3\), which is covered by the \(r=2\) row.
 
