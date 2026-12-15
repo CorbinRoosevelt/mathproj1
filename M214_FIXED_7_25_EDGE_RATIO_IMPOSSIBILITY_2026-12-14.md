@@ -103,7 +103,7 @@ E(\mathbb Q)=\mathbb ZP\oplus E(\mathbb Q)[2],\quad P=(-175,4200),
 \[
 E(\mathbb Q)[2]=\{O,(0,0),(49,0),(-625,0)\}. \tag{4.1}
 \]
-Magma documents the first Boolean as certification of the rank and the second as certification that the returned group is the full Mordell–Weil group. See the Magma V2.30-1 handbook entry for MordellWeilGroup.
+Magma documents the first Boolean as certification of the rank and the second as certification that the returned group is the full Mordell–Weil group ([Magma V2.30-1 handbook, Mordell–Weil groups](https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html)).
 
 The reported CPS height bounds on this model are
 \[
