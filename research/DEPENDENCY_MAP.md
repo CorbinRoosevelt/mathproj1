@@ -1,3 +1,16 @@
+## M-214 — fixed 7/25 ratio candidate
+
+The rational geometry reduces the problem to \(R,S\in E(\mathbb Q)\), where
+\(E:Y^2=X(X-49)(X+625)\), \(x(R)>2800/9\), and
+\(x(S)=-175(x(R)+175)/(x(R)-175)\). If the reported Magma full-MW certificate
+is reproduced, \(E(\mathbb Q)=\mathbb Z(-175,4200)\oplus(\mathbb Z/2)^2\).
+CPS height bounds force unequal generator indices into \([-8,8]\); the
+equal-absolute-index torsion translates are excluded algebraically. The exact
+finite rational audit finds no admissible pair. Evidence status remains
+not_independently_verified until the Magma group computation is replayed.
+See M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md and the two
+companion scripts.
+
 ## M-211 — fixed 4/5 ratio exclusion
 
 A hypothetical primitive cuboid with a/d=4/5 gives two primitive Pythagorean triples with common hypotenuse k:

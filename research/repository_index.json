@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f3707769f307dc9617c1868aa47991fcdc3f8f0a",
-  "count": 618,
+  "snapshot_commit": "c573ce0213d7da4be5c996f2b4374eb9ffd9fb6a",
+  "count": 623,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2597,8 +2597,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "05e9503307d928ccb93b20838d6a64ba192eed2e",
-      "size_bytes": 53385,
+      "blob_sha": "b36bc68bb81d3949d70e49dbc8e8a7c04a371666",
+      "size_bytes": 74802,
       "category": "documentation"
     },
     {
@@ -2663,32 +2663,32 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "9e1d904ce6354b11576933f161eb0f20f0a220e4",
-      "size_bytes": 9450,
+      "blob_sha": "cc1054eb9b812b607a6716819d05dae56cb14ea4",
+      "size_bytes": 21903,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "c14709f44853446b1ca44c6aa14ffc964764c8d0",
-      "size_bytes": 308083,
+      "blob_sha": "2b4750b723e6c6bf98891fb02159be503240dfbf",
+      "size_bytes": 310045,
       "category": "knowledge_base"
     },
     {
       "path": "research/COMPUTATION_STATUS.md",
-      "blob_sha": "5490a79f36acc22ba7beedfb16d559f8e7b282c0",
-      "size_bytes": 21148,
+      "blob_sha": "0d96f772179a6ad13a8246d9314a507c861723c5",
+      "size_bytes": 30370,
       "category": "research_note"
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "8c47d6722831add8649caa003b2e92ba054627ce",
-      "size_bytes": 121774,
+      "blob_sha": "ebefafffcde224dcc4ce40d076b074d0dcb464e7",
+      "size_bytes": 126488,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "f0d7e079903e7abeaea354cb5493e43dd790d94c",
-      "size_bytes": 123551,
+      "blob_sha": "9aa8075b8323b5bf15cb51b3160fa676b4e53007",
+      "size_bytes": 129024,
       "category": "knowledge_base"
     },
     {
@@ -2705,8 +2705,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "463349088b951762cf35c6418a0863821542c4e4",
-      "size_bytes": 224279,
+      "blob_sha": "135bc2e20f80b0eb14e4a39cb62a1be9b838442b",
+      "size_bytes": 230478,
       "category": "knowledge_base"
     },
     {
@@ -3710,6 +3710,36 @@
       "blob_sha": "aec5db27d238e1f38dfb3a8dc3fd947dd2c55dd1",
       "size_bytes": 11432,
       "category": "research_note"
+    },
+    {
+      "path": "FIXED_RATIO_LEDGER.md",
+      "blob_sha": "ba4c521e979363a48967819206bd19400e131315",
+      "size_bytes": 10192,
+      "category": "research_note"
+    },
+    {
+      "path": "M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md",
+      "blob_sha": "0dfc9af4f6c65667cb303478c8f2df3c897aa8e1",
+      "size_bytes": 7213,
+      "category": "research_note"
+    },
+    {
+      "path": "scripts/m214_fixed_7_25_exact_audit.py",
+      "blob_sha": "32bd498a126f7f697f00e9a41ebec3e0de0da439",
+      "size_bytes": 3444,
+      "category": "python_source"
+    },
+    {
+      "path": "scripts/m214_fixed_7_25_magma_certificate.m",
+      "blob_sha": "aeeed37d175ee2282393c22e0bcc8ebba42ed243",
+      "size_bytes": 1959,
+      "category": "magma_source"
+    },
+    {
+      "path": ".github/workflows/m214-fixed-7-25-audit.yml",
+      "blob_sha": "5e3f9a1e5fce4a4922ad7fa55989e53772e8a4b0",
+      "size_bytes": 552,
+      "category": "workflow"
     }
   ]
 }

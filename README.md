@@ -1,3 +1,19 @@
+## M-214 — fixed edge/body-diagonal ratio 7/25 (Magma replay pending)
+
+The \(7/25\) rational-diagonal problem reduces to two linked points on
+\(E:Y^2=X(X-49)(X+625)\). The uploaded Magma V2.30-1 output reports a certified
+full Mordell–Weil group of rank one; the exact rational height and finite-point
+audit is independently reproducible. The full-MW Magma computation has not yet
+been independently replayed, so this entry remains labelled
+**not independently verified**.
+
+- [M-214 proof and evidence boundary](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md)
+- [Exact rational audit](scripts/m214_fixed_7_25_exact_audit.py)
+- [Magma full-group and finite-search certificate](scripts/m214_fixed_7_25_magma_certificate.m)
+- [Audit workflow](.github/workflows/m214-fixed-7-25-audit.yml)
+
+---
+
 ## M-213 — numerator-five fixed-ratio family and the 5/13 frontier
 
 The opposite-face square condition excludes every feasible reduced ratio 5/n except 5/13. The remaining case reduces exactly to the simultaneous system `U²+V²=k²`, `x²=169U²+25V²`, `y²=25U²+169V²`, with `gcd(U,V)=1` and opposite parity. No impossibility proof for this system is claimed.

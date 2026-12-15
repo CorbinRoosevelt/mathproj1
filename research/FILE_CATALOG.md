@@ -1,3 +1,9 @@
+## M-214 — fixed 7/25 edge/body-diagonal ratio candidate
+- [Proof and evidence boundary](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md) — rational circle parametrization, linked points on \(Y^2=X(X-49)(X+625)\), CPS height reduction, torsion-translation elimination, and bounded exact point-pair search. Full-MW Magma replay remains pending.
+- [Exact rational audit](../scripts/m214_fixed_7_25_exact_audit.py) — verifies height constants, the exact height lower bound, equal-index discriminants, and 4,096 bounded configurations using rational arithmetic.
+- [Magma certificate](../scripts/m214_fixed_7_25_magma_certificate.m) — asserts full-MW certification and runs the exact finite search.
+- [Audit workflow](../.github/workflows/m214-fixed-7-25-audit.yml).
+
 ## M-212 — fixed 2/3 edge/body-diagonal ratio exclusion
 - [Elementary proof](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) — one-line reduction to an impossible square (5k^2).
 

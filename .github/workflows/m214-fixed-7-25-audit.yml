@@ -1,0 +1,23 @@
+name: M-214 fixed 7/25 exact rational audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/m214_fixed_7_25_exact_audit.py"
+      - ".github/workflows/m214-fixed-7-25-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-rational-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact rational height and point-pair audit
+        run: python scripts/m214_fixed_7_25_exact_audit.py

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "statuses": [
     "external_theorem_reported",
     "hand_proof_in_scope",
@@ -26,6 +26,24 @@
     "proved_exact_integer_identity"
   ],
   "claims": [
+    {
+      "id": "M-214",
+      "statement": "The fixed edge-to-space-diagonal ratio 7/25 is excluded, conditional on reproducing the reported full Mordell-Weil certificate for E: Y^2=X(X-49)(X+625).",
+      "status": "not_independently_verified",
+      "scope": "Fixed-ratio exclusion only. The full-MW Magma V2.30-1 output was supplied by the user and has not yet been independently replayed; the exact rational height and finite point-pair checks have been independently audited.",
+      "evidence": "The rational-diagonal geometry gives r>16/9 and two linked points R,S on E with x(S)=-175(x(R)+175)/(x(R)-175). The reported Magma output gives E(Q) ~= Z direct-sum (Z/2)^2 with free generator P=(-175,4200), rankKnown=true and groupKnown=true. The CPS bounds are L=-6.886403066916768..., U=8.421401029379667.... An exact rational audit proves hhat(P)>1.606 using the 45,729-digit height of x(256P), proves |n^2-m^2|<16, excludes equal absolute indices by torsion-translation discriminants 175^2*337 and 4*175^2*337, and checks all 4,096 bounded index/torsion configurations with zero admissible matches.",
+      "depends_on": [],
+      "source_files": [
+        "M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md",
+        "scripts/m214_fixed_7_25_exact_audit.py",
+        "scripts/m214_fixed_7_25_magma_certificate.m",
+        ".github/workflows/m214-fixed-7-25-audit.yml"
+      ],
+      "gaps": [
+        "Independently replay the Magma V2.30-1 full-Mordell-Weil computation and archive the complete output.",
+        "No conclusion for other fixed ratios or the unrestricted perfect-cuboid problem."
+      ]
+    },
     {
       "id": "M-211",
       "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 4/5.",

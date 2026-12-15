@@ -1,3 +1,26 @@
+## M-214 — proposed exclusion of the fixed edge/body-diagonal ratio 7/25
+
+**Claim.** The fixed ratio \(7/25\) is excluded if the reported Magma V2.30-1
+full Mordell–Weil certificate for \(E:Y^2=X(X-49)(X+625)\) is reproduced.
+
+**Status:** not_independently_verified.
+
+**Evidence.** The geometric reduction, circle parametrization, elliptic-point
+relation, projective-height comparison, equal-index torsion equations, and
+exact rational finite search are recorded in
+[M-214](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md).
+The exact Python audit independently checks the rational height lower bound
+and the 4,096 bounded index/torsion configurations (826 admissible exact
+equality comparisons, zero matches). The uploaded Magma output reports
+rankKnown=true and groupKnown=true, with generator \((-175,4200)\), but that
+Magma computation has not been independently replayed in this session.
+
+**Scope.** Fixed ratio only. No conclusion for other ratios or the unrestricted
+perfect-cuboid problem.
+
+**Gap.** Replay scripts/m214_fixed_7_25_magma_certificate.m in Magma V2.30-1
+or later and archive the complete output.
+
 ## M-212 — exclusion of the fixed edge/body-diagonal ratio 2/3
 
 **Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to 2/3 (hence none has ratio 4/6).

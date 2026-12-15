@@ -1,3 +1,16 @@
+## M-214 — fixed 7/25 ratio: elliptic-curve candidate (2026-12-14)
+
+The \(7/25\) rational-diagonal problem reduces to linked points on
+\(E:Y^2=X(X-49)(X+625)\). The uploaded Magma V2.30-1 transcript reports a
+certified full Mordell–Weil group of rank one. Exact rational checks of the
+height-index bound and remaining finite point-pair search are recorded in
+scripts/m214_fixed_7_25_exact_audit.py; the Magma script is
+scripts/m214_fixed_7_25_magma_certificate.m.
+
+**Evidence status:** not independently verified until the reported full-MW
+Magma computation is replayed. This is a fixed-ratio auxiliary result only;
+the universal E1 priority and unrestricted perfect-cuboid problem are unchanged.
+
 ## M-212 — fixed 2/3 ratio exclusion (2026-12-13)
 
 The ratio 4/6 reduces to 2/3. If a/d=2/3 then a=2k,d=3k, and the opposite face diagonal satisfies f²=5k², impossible by the parity of its 5-adic valuation. Full elementary proof: [M-212](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md). This is a fixed-ratio result only.

@@ -1,3 +1,22 @@
+## M-214 fixed 7/25 elliptic-curve audit
+
+The independent standard-library Python script
+scripts/m214_fixed_7_25_exact_audit.py was executed with exact
+fractions.Fraction arithmetic. It checks the equal-index discriminants,
+rational Taylor bounds for log(10)>2.302 and log(30800)<10.336, the exact
+45,729-digit numerator/denominator height of x(256P), the rational lower bound
+hhat(P)>1.606, and |n^2-m^2|<16. It scans 4,096 bounded index/torsion
+configurations, performs 826 admissible exact x-coordinate comparisons, and
+finds zero matches. This verifies the finite arithmetic conditional on the
+supplied Mordell-Weil basis and CPS bounds; it does not certify the group.
+
+The accompanying Magma script
+scripts/m214_fixed_7_25_magma_certificate.m asserts both rankKnown and
+groupKnown, the reported generators, the CPS bounds, and the same finite
+search. The full Magma output in the uploaded proof was user-supplied and
+has not yet been independently replayed. The Python workflow is
+.github/workflows/m214-fixed-7-25-audit.yml.
+
 ## M-211 fixed 4/5 ratio arithmetic audit (2026-12-13)
 
 The companion standard-library audit checks all eight quartic-cover residue enumerations used in the hand two-isogeny descent:

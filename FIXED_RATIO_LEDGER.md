@@ -28,6 +28,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(3\) | \(n=5\) | Excluded | Modulo-16 divisibility followed by modulo-5 descent |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | Excluded in M-211 | Quartic-to-elliptic-curve map and two-isogeny descent |
+| \(7\) | \(n=25\) | Candidate exclusion; Magma full-MW output user-reported, replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
 
 The rows for \(r=4\) together exclude every reduced ratio \(4/n\) with \(n>4\). Ratios that are not reduced must first be simplified; for example \(4/6=2/3\), which is covered by the \(r=2\) row.
 
@@ -231,7 +232,34 @@ No descent or local obstruction excluding all primitive solutions of (5.2) is es
 **Status:** \(5/n\) is proved impossible for all feasible \(n\ne13\); the exceptional \(5/13\) case is open in this project ledger.
 
 
-## 6. How to extend this ledger
+## 6. Numerator \(7\): the exceptional denominator \(25\)
+
+For \(r=7\), the opposite-face condition is
+\[
+m^2=n^2-49,\qquad (n-m)(n+m)=49.
+\]
+The factor pair \((1,49)\) gives \((n,m)=(25,24)\), so \(7/25\) is an exceptional case not eliminated by the opposite face alone.
+
+M-214 reduces the remaining face-diagonal conditions to linked rational points on
+\[
+E:\quad Y^2=X(X-49)(X+625),\qquad
+x(S)=-175\frac{x(R)+175}{x(R)-175},\quad x(R)>2800/9.
+\]
+The reported Magma V2.30-1 computation gives a certified full Mordell–Weil group
+\(\mathbb Z\oplus(\mathbb Z/2)^2\), with free generator \((-175,4200)\).
+CPS height bounds reduce the unequal-index cases to \(|n|,|m|\le8\);
+the equal-index cases are excluded by explicit torsion-translation quadratics.
+An exact-rational audit checks all 4,096 bounded index/torsion configurations
+and finds no admissible pair.
+
+**Evidence status:** the algebra, rational height inequalities after the
+reported CPS bounds, and bounded point-pair enumeration have been independently
+checked. The full-Mordell–Weil Magma output remains user-reported and is awaiting
+an independent replay. See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md),
+the [Python audit](scripts/m214_fixed_7_25_exact_audit.py), and the
+[Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m).
+
+## 7. How to extend this ledger
 
 For a new numerator \(r\):
 
