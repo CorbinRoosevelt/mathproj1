@@ -245,17 +245,18 @@ M-214 reduces the remaining face-diagonal conditions to linked rational points o
 E:\quad Y^2=X(X-49)(X+625),\qquad
 x(S)=-175\frac{x(R)+175}{x(R)-175},\quad x(R)>2800/9.
 \]
-The reported Magma V2.30-1 computation gives a certified full Mordell–Weil group
+The user-replayed Magma V2.30-1 computation gives a certified full Mordell–Weil group
 \(\mathbb Z\oplus(\mathbb Z/2)^2\), with free generator \((-175,4200)\).
 CPS height bounds reduce the unequal-index cases to \(|n|,|m|\le8\);
 the equal-index cases are excluded by explicit torsion-translation quadratics.
 An exact-rational audit checks all 4,096 bounded index/torsion configurations
 and finds no admissible pair.
 
-**Evidence status:** the algebra, rational height inequalities after the
-reported CPS bounds, and bounded point-pair enumeration have been independently
-checked. The full-Mordell–Weil Magma output remains user-reported and is awaiting
-an independent replay. See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md),
+**Evidence status:** the user has replayed the full-group, CPS-height, finite-search,
+and equal-index discriminant commands in Magma V2.30-1; verbatim output is archived.
+The exact rational height inequalities and bounded point-pair enumeration have
+also been independently checked in Python. The Magma computations have not been
+independently rerun by the repository maintainer. See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md),
 the [Python audit](scripts/m214_fixed_7_25_exact_audit.py), and the
 [Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m).
 
