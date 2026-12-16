@@ -29,6 +29,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | Excluded in M-211 | Quartic-to-elliptic-curve map and two-isogeny descent |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
+| \(11\) | \(n=61\) | Open after exact reduction (M-215) | Primitive Pythagorean system; local condition \(399\mid ab\) |
 
 The rows for \(r=4\) together exclude every reduced ratio \(4/n\) with \(n>4\). Ratios that are not reduced must first be simplified; for example \(4/6=2/3\), which is covered by the \(r=2\) row.
 
@@ -277,3 +278,22 @@ For a new numerator \(r\):
 ## Scope
 
 These are fixed-ratio exclusions. Even excluding every ratio in a finite or infinite family of forms does not by itself prove that no perfect cuboid exists. The general perfect-cuboid existence problem remains a separate open problem.
+
+
+## 8. Numerator \(11\): the exceptional denominator \(61\)
+
+The opposite-face condition is
+\[
+m^2=n^2-121,\qquad (n-m)(n+m)=121.
+\]
+The factor pair \((1,121)\) gives \((n,m)=(61,60)\), so \(11/61\) is the exceptional feasible ratio not eliminated by the opposite-face square alone.
+
+M-215 gives the exact equivalent system
+\[
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+\]
+A local residue calculation at \(3,7,19\) proves \(399\mid ab\). This is a necessary condition only. No descent or rational-point computation excluding every solution of this system is established. See [M-215](M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md).
+
+**Status:** the \(11/61\) fixed-ratio case is reduced exactly but remains open.
+
