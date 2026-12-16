@@ -1,0 +1,163 @@
+# M-215 — fixed edge/body-diagonal ratio 11/61: exact reduction and local support condition
+
+**Date:** 2026-12-16  
+**Status:** exact Diophantine reduction proved; nonexistence remains open in this note.  
+**Scope:** one fixed edge/body-diagonal ratio only.
+
+## 1. Target
+
+Determine whether a perfect cuboid can have one edge \(A\) and space diagonal \(D\) with
+\[
+\frac{A}{D}=\frac{11}{61}.
+\]
+Since \(\gcd(11,61)=1\), write \(A=11k\), \(D=61k\), with \(k\in\mathbb Z_{>0}\).
+
+The face diagonal opposite \(A\) must satisfy
+\[
+F^2=B^2+C^2=D^2-A^2=(61^2-11^2)k^2=3600k^2.
+\]
+Thus \(F=60k\), and
+\[
+B^2+C^2=3600k^2. \tag{1.1}
+\]
+
+This is an exceptional ratio for the elementary square-gap test: \(61^2-11^2=60^2\). The opposite-face diagonal alone does not rule it out.
+
+## 2. Exact integer-system reduction
+
+**Lemma.** If a rational number \(q\) has \(q^2\in\mathbb Z\), then \(q\in\mathbb Z\). Indeed, writing \(q=r/s\) in lowest terms, \(s^2\mid r^2\), so \(s=1\).
+
+Let \(g=\gcd(B,C)\), and write
+\[
+B=ga,\qquad C=gb,\qquad \gcd(a,b)=1.
+\]
+Equation (1.1) gives
+\[
+a^2+b^2=(60k/g)^2.
+\]
+The right-hand square root is rational, while its square is an integer. Hence
+\[
+H=60k/g\in\mathbb Z_{>0},\qquad a^2+b^2=H^2. \tag{2.1}
+\]
+
+Let \(U,V\in\mathbb Z_{>0}\) be the two remaining face diagonals:
+\[
+U^2=(11k)^2+(ga)^2,\qquad
+V^2=(11k)^2+(gb)^2.
+\]
+Set \(M=60U/g\) and \(N=60V/g\), initially rational. Since \(60k/g=H\),
+\[
+\begin{aligned}
+M^2
+&=121H^2+3600a^2\\
+&=121(a^2+b^2)+3600a^2\\
+&=3721a^2+121b^2,
+\end{aligned}
+\]
+and similarly
+\[
+N^2=121a^2+3721b^2.
+\]
+Both right sides are integers, so the lemma implies \(M,N\in\mathbb Z\).
+
+Therefore every such cuboid gives a positive integer solution of
+\[
+\boxed{
+\begin{aligned}
+a^2+b^2&=H^2,\\
+M^2&=3721a^2+121b^2,\\
+N^2&=121a^2+3721b^2,\\
+\gcd(a,b)&=1.
+\end{aligned}}
+\tag{R}
+\]
+
+Conversely, every positive integer solution of (R) gives a perfect cuboid with edges
+\[
+(11H,\ 60a,\ 60b)
+\]
+and space diagonal \(61H\). The opposite face diagonal is \(60H\), while the other two face diagonals are \(M,N\), since
+\[
+\begin{aligned}
+(11H)^2+(60a)^2
+&=121(a^2+b^2)+3600a^2\\
+&=3721a^2+121b^2=M^2,
+\end{aligned}
+\]
+and analogously for \(N\).
+
+Thus (R) is an **exact equivalence**, not merely a necessary reduction.
+
+After interchanging \(a,b\), we may assume \(a\) odd and \(b\) even. Then \((a,b,H)\) is a primitive Pythagorean triple.
+
+## 3. A local support restriction: \(399\mid ab\)
+
+For \(p\in\{3,7,19\}\), suppose \(p\nmid ab\). Define
+\[
+t\equiv a^2b^{-2}\pmod p.
+\]
+Then \(t\) is a nonzero quadratic residue. Dividing the three square conditions in (R) by \(b^2\) gives the additional requirements that
+\[
+1+t,\qquad 3721t+121,\qquad 121t+3721
+\]
+are quadratic residues modulo \(p\).
+
+The following table lists the four necessary sets. All residues are modulo the indicated prime; zero is included among the quadratic residues, but \(t\) itself is required to be nonzero.
+
+| \(p\) | Nonzero square \(t\) | \(1+t\) square | \(3721t+121\) square | \(121t+3721\) square | Common intersection |
+|---:|---|---|---|---|---|
+| 3 | \(\{1\}\) | \(\{2\}\) | \(\{2\}\) | \(\{2\}\) | \(\varnothing\) |
+| 7 | \(\{1,2,4\}\) | \(\{1,3,6\}\) | \(\{3,4,5\}\) | \(\{2,5,6\}\) | \(\varnothing\) |
+| 19 | \(\{1,4,5,6,7,9,11,16,17\}\) | \(\{3,4,5,6,8,10,15,16,18\}\) | \(\{1,2,3,5,7,12,13,15,16\}\) | \(\{1,2,4,6,11,12,14,15,18\}\) | \(\varnothing\) |
+
+In each case the intersection is empty. Therefore \(a,b\) cannot both be units modulo any of \(3,7,19\). Hence
+\[
+3\mid ab,\qquad 7\mid ab,\qquad 19\mid ab.
+\]
+Since \(\gcd(a,b)=1\), each prime divides exactly one of \(a,b\), and
+\[
+\boxed{399=3\cdot7\cdot19\mid ab.} \tag{3.1}
+\]
+By the pigeonhole principle, at least two of \(3,7,19\) divide the same one of \(a,b\). Thus at least one of
+\[
+21\mid a\text{ or }b,\qquad
+57\mid a\text{ or }b,\qquad
+133\mid a\text{ or }b
+\]
+must hold.
+
+This is a strict necessary condition for (R). It is **not** a contradiction: for each of these primes, the coordinate-axis cases \(a\equiv0\pmod p\) or \(b\equiv0\pmod p\) survive the local square tests.
+
+## 4. Status and next bottleneck
+
+What is proved here:
+
+1. The fixed ratio \(11/61\) is equivalent to the positive primitive integer system (R).
+2. Any solution of (R) satisfies \(399\mid ab\).
+3. The opposite-face square condition is exactly the primitive Pythagorean relation \(a^2+b^2=H^2\).
+
+What is **not** proved:
+
+- that (R) has no positive integer solutions;
+- that the local support condition (3.1) is incompatible with the two remaining square conditions;
+- any Mordell–Weil rank or rational-point classification for the associated curve.
+
+The single arithmetic bottleneck is now: eliminate all primitive Pythagorean triples \((a,b,H)\) with \(399\mid ab\) for which both weighted norms \(3721a^2+121b^2\) and \(121a^2+3721b^2\) are squares.
+
+The general perfect-cuboid problem is not addressed by this fixed-ratio reduction.
+
+## 5. Audit disposition of the earlier Gaussian exploration
+
+The earlier conversational Gaussian-integer route is **not used** in this note. Its full unit/conjugation/sign coverage was not established in the written derivation, and some subsequent modulo-9 statements overclaimed exact valuations. In particular, divisibility of a square parameter by \(3\) does not imply that its quotient by \(3\) is a \(3\)-adic unit. The identity
+\[
+5(15X+8Y)+2(39X-20Y)=153X
+\]
+is correct, but it does not by itself determine the valuations of the individual summands.
+
+Do not treat the earlier Family I/II square-class assertions or their modulo-9 eliminations as proved premises until they are independently rederived and all Gaussian unit cases are checked.
+
+## 6. Repository cross-references
+
+- M-214, the fixed \(7/25\) case, is a useful methodological comparison: it converts a rational-diagonal condition into linked rational points on an elliptic curve, then uses a certified Mordell–Weil group and height bounds. No analogous curve/rank computation has yet been completed for M-215.
+- The central [fixed-ratio ledger](FIXED_RATIO_LEDGER.md) records the \(11/61\) exception and its current open status.
+- The global research priority remains the universal master-tuple E1 obstruction; M-215 is an auxiliary fixed-ratio problem and does not change that priority.
