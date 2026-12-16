@@ -1,3 +1,16 @@
+## M-215 — fixed edge/body-diagonal ratio 11/61: exact reduction, nonexistence open
+
+The ratio \(11/61\) is an exceptional square-gap case because \(61^2-11^2=60^2\). M-215 proves an exact equivalence with
+\[
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+\]
+A direct residue calculation further proves \(399\mid ab\). This is a rigorous reduction and necessary condition, **not** an impossibility proof; the fixed \(11/61\) case remains open in this repository.
+
+- [M-215 exact reduction and audit boundary](M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md)
+
+---
+
 ## M-214 — fixed edge/body-diagonal ratio 7/25 (user Magma replay recorded)
 
 The \(7/25\) rational-diagonal problem reduces to two linked points on
