@@ -1,3 +1,12 @@
+## M-215 — fixed 11/61 ratio: exact reduction; nonexistence open (2026-12-16)
+
+The fixed ratio \(11/61\) is exactly equivalent to the positive primitive integer system
+\[
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+\]
+The reduction is reversible: a solution gives edges \((11H,60a,60b)\) and body diagonal \(61H\). A direct local calculation at \(3,7,19\) proves \(399\mid ab\). Neither the system nor its remaining cases have been eliminated. This is an auxiliary fixed-ratio track and does not change the primary universal master-tuple E1 priority. Full derivation and explicit audit boundary: [M-215](../M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md).
+
 ## M-214 — fixed 7/25 ratio: elliptic-curve candidate (2026-12-14)
 
 The \(7/25\) rational-diagonal problem reduces to linked points on
