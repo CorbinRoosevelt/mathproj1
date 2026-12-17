@@ -1465,3 +1465,8 @@ The exceptional \(3/5\) case is now excluded by a hand-checked factorization and
 ## Fixed ratio 5/13 — genus-five fiber-product route (2026-12-16)
 
 The exact genus-five curve has been birationally rewritten as a fiber product of two coprime quartics, each with a useful quadratic factorization over Q(i). The four genus-one quotients have two distinct explicitly computed Jacobians. This matches the hypotheses and architecture of González-Jiménez's covering-collection / elliptic-Chabauty method; Stoll's more general Prym covering method is a fallback. The required rank bound is <2 over Q(i), and it has not yet been established. The 5/13 case remains open. Full derivation: [route note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact standard-library audit: [script](scripts/5_13_genus5_fiber_product_audit.py).
+
+
+## Fixed ratio 5/13 — all quartic root pairings enumerated (2026-12-16)
+
+All nine combinations of the three root pairings of each monic quartic have been enumerated exactly. The only rational factorization field is Q for (A,A); the other eight are Q(i). Four combinations have all four auxiliary Jacobians defined over Q: (A,A), (A,B), (B,B), (C,B). These offer the best first rank targets because rank over Q(i) splits into the rank of E and its -1 quadratic twist over Q. No rank or nonexistence result is claimed. Exact audit: [all-pairings script](scripts/5_13_genus5_all_root_pairings.py); full method note: [literature route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
