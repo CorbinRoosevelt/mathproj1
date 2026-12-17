@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a376670cd33cd127653e0a99c14be4b4f29dce4b",
-  "count": 629,
+  "snapshot_commit": "56f3735308aa6321eff4aec9739e748ecb0d79e0",
+  "count": 630,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -2737,6 +2737,12 @@
       "path": "research/scripts/11_61_eh_extended_search.cpp",
       "blob_sha": "76dadac54a752eeb17e1414e4e4158bb40d92a78",
       "size_bytes": 5355,
+      "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/11_61_eh_higher_2power_magma.m",
+      "blob_sha": "48e31d7deb5812a4d4bb53c0c67058b01eec0d6c",
+      "size_bytes": 1704,
       "category": "computational_script"
     },
     {
