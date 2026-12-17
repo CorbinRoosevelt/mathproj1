@@ -1470,3 +1470,8 @@ The exact genus-five curve has been birationally rewritten as a fiber product of
 ## Fixed ratio 5/13 — all quartic root pairings enumerated (2026-12-16)
 
 All nine combinations of the three root pairings of each monic quartic have been enumerated exactly. The only rational factorization field is Q for (A,A); the other eight are Q(i). Four combinations have all four auxiliary Jacobians defined over Q: (A,A), (A,B), (B,B), (C,B). These offer the best first rank targets because rank over Q(i) splits into the rank of E and its -1 quadratic twist over Q. No rank or nonexistence result is claimed. Exact audit: [all-pairings script](scripts/5_13_genus5_all_root_pairings.py); full method note: [literature route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
+
+
+## Fixed ratio 5/13 — rank of one auxiliary sign quotient
+
+For the (C,B) quartic pairing, the ++ and -- sign quotients have Jacobian Q-isomorphic to the plus congruent-number curve with parameter 1342, 2-isogenous to E_671. Monsky's matrix and an explicit rational triangle prove rank E_671(Q)=1, hence rank of this auxiliary Jacobian over Q(i) is exactly 2. This prevents using those two signs for the trivial twist, but does not rule out the pairing: the covering method needs only one sign quotient of rank <2 for each twist class. The other signs and twists remain open. Exact audit: [Monsky/rank script](scripts/5_13_congruent_671_monsky_audit.py).
