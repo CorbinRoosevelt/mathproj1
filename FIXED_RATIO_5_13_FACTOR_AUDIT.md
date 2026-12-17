@@ -1,0 +1,90 @@
+# Fixed ratio 5/13 — factorization audit of the exact system
+
+**Status: exploratory.** The exact simultaneous-square reduction is established, and the two face-diagonal equations admit a useful paired factorization. The remaining squarefree branches have not been eliminated. No impossibility claim is made.
+
+## 1. Exact starting system
+
+For a hypothetical perfect cuboid with edge/body-diagonal ratio \(5/13\), the opposite face diagonal is \(12k\). The standard exact reduction is
+\[
+U^2+V^2=k^2,\qquad
+x^2=169U^2+25V^2,\qquad
+y^2=25U^2+169V^2,
+\]
+where \(U,V,k,x,y\) are positive integers, \(\gcd(U,V)=1\), and \(U,V\) have opposite parity. Conversely, every such solution gives a cuboid with edges \((5k,12U,12V)\) and space diagonal \(13k\).
+
+The primitive Pythagorean condition gives \(k\) odd and
+\[
+\gcd(U,k)=\gcd(V,k)=1,\qquad 3\nmid k.
+\]
+Also \(x,y\) are odd, and
+\[
+x^2-25k^2=144U^2,\qquad
+y^2-25k^2=144V^2.
+\]
+
+## 2. Factor both face-diagonal equations
+
+Since \(x>5k\) and \(x,5k\) are odd, define
+\[
+P_-=\frac{x-5k}{2},\qquad P_+=\frac{x+5k}{2}.
+\]
+They are positive integers of opposite parity, and
+\[
+P_-P_+=36U^2,\qquad P_-+P_+=x.
+\]
+
+If an odd prime \(q\) divides both \(P_-,P_+\), then \(q\mid x,5k\), and \(q\mid36U^2\). If \(q\ne3,5\), then \(q\mid U,k\), contradicting \(\gcd(U,k)=1\). Thus every common odd prime divisor is \(3\) or \(5\). Since the product \(36U^2\) is a square, the two factors have the same positive squarefree part \(d\), supported on \(3,5\). The even factor has even 2-adic valuation because the product is a square and the other factor is odd. Hence
+\[
+P_-=d r^2,\qquad P_+=d s^2
+\]
+for positive integers \(r,s\) of opposite parity, with \(s>r\), and
+\[
+\boxed{x=d(r^2+s^2),\quad 5k=d(s^2-r^2),\quad 6U=drs,\quad d\mid15.} \tag{2.1}
+\]
+
+The same argument applied to \(y^2-25k^2=144V^2\) gives positive \(u,v\) of opposite parity, \(v>u\), and
+\[
+\boxed{y=d'(u^2+v^2),\quad 5k=d'(v^2-u^2),\quad 6V=d'uv,\quad d'\mid15.} \tag{2.2}
+\]
+
+## 3. Eliminate the factors divisible by 3
+
+If \(3\mid d\), then \(5k=d(s^2-r^2)\) forces \(3\mid k\), impossible for a primitive Pythagorean triple \(U^2+V^2=k^2\). Similarly \(3\nmid d'\). Thus
+\[
+d,d'\in\{1,5\}.
+\]
+
+The pair \((d,d')=(5,5)\) is impossible, because (2.1)–(2.2) would give \(5\mid U,V\), contradicting \(\gcd(U,V)=1\). The only possible squarefree branches are therefore
+\[
+\boxed{(d,d')=(1,1),\ (1,5),\ (5,1).} \tag{3.1}
+\]
+
+This is a complete necessary branch reduction. None of these three branches has yet been excluded.
+
+## 4. Further exact consequences
+
+- In the \((1,5)\) branch, \(5\mid V\) and \(5\nmid U\); in the \((5,1)\) branch, \(5\mid U\) and \(5\nmid V\). The nondivisibility follows from \(\gcd(U,V)=1\).
+- In the \((1,1)\) branch, neither leg is forced to be divisible by \(5\).
+- The two difference-of-squares equations are
+  \[
+  s^2-r^2=5k,\qquad v^2-u^2=5k
+  \]
+  in the \((1,1)\) branch;
+  \[
+  s^2-r^2=5k,\qquad v^2-u^2=k
+  \]
+  in the \((1,5)\) branch; and
+  \[
+  s^2-r^2=k,\qquad v^2-u^2=5k
+  \]
+  in the \((5,1)\) branch.
+
+These identities, together with \(6U=drs\), \(6V=d'uv\), and \(U^2+V^2=k^2\), are the current exact factorization form.
+
+## 5. Audit status and next task
+
+**Proved:** the exact equivalent system; primitivity consequences; both factorization identities; the restriction \(d,d'\mid15\); elimination of all \(3\)-divisible squarefree factors; and the three-branch list (3.1).
+
+**Unresolved:** whether any of the three branches is globally soluble; no local obstruction or descent has yet been proved.
+
+**Next task:** exploit the coprimality of \(U,V\) against the product identities \(6U=drs\), \(6V=d'uv\), and the common-difference equations. In particular, analyze the allocation of prime factors among \(r,s,u,v\) and the 2- and 3-adic valuations before attempting a global curve descent.
