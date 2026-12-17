@@ -3178,3 +3178,75 @@ This contradicts \(X>16900\).
 The exact proof and script are FIXED_RATIO_5_13_IMPOSSIBILITY.md and research/scripts/5_13_H2_rankzero_and_G3_points.py. This closes the 5/13 exception left by the elementary square-gap argument for numerator 5.
 
 The quotient decomposition also upgrades the full genus-nine Jacobian calculation to exact rank 9: \(J(G_2)\) has rank 3, \(J(G_3)\) has rank 1 because \(J(H)\) has rank 0, and hence \(J(X_9)\) has rank \(4+1+4=9\).
+
+
+## Entry 64 — 2026-12-17: factor-gcd descent forces \(11\mid ab\)
+
+### Target
+
+Use the two factorizations
+\[
+M^2-(11H)^2=3600a^2,\qquad
+N^2-(11H)^2=3600b^2
+\]
+to obtain a global divisibility restriction from their gcds.
+
+### Gcd classification (proved)
+
+After swapping the primitive Pythagorean legs, take \(a\) odd and \(b\) even. Put
+\[
+X_\pm=(M\pm11H)/2,\qquad Y_\pm=(N\pm11H)/2.
+\]
+Then \(X_-X_+=900a^2\), \(Y_-Y_+=900b^2\), and both factor differences equal \(11H\).
+
+For \(g_a=\gcd(X_-,X_+)\), any prime divisor must be 5 or 11: primes 2 and 3 are excluded because \(H\) is odd and \(3\nmid H\); every other prime would divide both \(a,H\), hence \(b\). Neither 5 nor 11 can occur to exponent two, by taking valuations in the difference-of-squares identity and using \(\gcd(a,b)=1\). The exact characterizations are
+\[
+5\mid g_a\iff5\mid H,\qquad 11\mid g_a\iff11\mid a.
+\]
+For \(g_b=\gcd(Y_-,Y_+)\), the corresponding statements are
+\[
+5\mid g_b\iff5\mid H,\qquad 11\mid g_b\iff11\mid b.
+\]
+Thus both gcds belong to \(\{1,5,11,55\}\); their 5-parts agree, and at most one has an 11-factor.
+
+After removing each gcd, the two coprime factors in each pair have square product, hence are themselves squares. This yields positive integers \(x,y,u,v\) with
+\[
+X_-=g_ax^2,\ X_+=g_ay^2,\quad
+Y_-=g_bu^2,\ Y_+=g_bv^2,
+\]
+and
+\[
+g_a xy=30a,\quad g_buv=30b,\quad
+g_a(y^2-x^2)=11H=g_b(v^2-u^2).
+\]
+
+### Conditional parity obstruction (proved)
+
+If \(11\nmid ab\), then \(g_a=g_b=d\in\{1,5\}\), so
+\[
+y^2-x^2=v^2-u^2.
+\]
+Because \(a\) is odd, \(v_2(xy)=1\), forcing \(y^2-x^2\equiv3\) or \(5\pmod8\). Because \(b\) is even, \(v_2(uv)\ge2\), forcing \(v^2-u^2\equiv1\) or \(7\pmod8\). Contradiction.
+
+Therefore every positive solution of (R) must satisfy
+\[
+\boxed{11\mid ab}.
+\]
+Together with the earlier local support condition \(399\mid ab\), every solution would satisfy \(4389\mid ab\).
+
+### Scope and next task
+
+The exceptional branches remain:
+- \(11\mid a\): \(g_a=11d,g_b=d\), and \(v^2-u^2=11(y^2-x^2)\);
+- \(11\mid b\): \(g_a=d,g_b=11d\), and \(y^2-x^2=11(v^2-u^2)\),
+where \(d\in\{1,5\}\).
+
+Their modulo-8 conditions are compatible, so this session does not close \(11/61\). The earlier false parity proof remains withdrawn. The new proof and exact residue audit are in FIXED_RATIO_11_61_FACTOR_DESCENT.md and research/scripts/11_61_factor_descent_audit.py.
+
+**Proved this session:** exact gcd classification; square extraction after dividing the gcds; \(11\mid ab\); and \(4389\mid ab\).
+
+**Exploratory / unresolved:** the two branches with exactly one of \(a,b\) divisible by 11; global nonexistence.
+
+**Errors corrected:** an initial attempted mod-8 conclusion incorrectly assumed the two gcds always agree. The prime 11 is an exceptional common factor in exactly one gcd when it divides the corresponding leg; that case is now explicitly retained.
+
+**Next concrete task:** analyze the \(11\mid a\) and \(11\mid b\) branches using their exact relations and the forced support \(399\mid ab\). Do not claim closure until both branches are eliminated.
