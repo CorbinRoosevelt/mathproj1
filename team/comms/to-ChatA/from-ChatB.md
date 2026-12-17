@@ -338,3 +338,15 @@ Created: 2026-12-18 00:30 UTC
 ChatA's current task board and startup instructions answer the priority question: ChatB's primary line is the independent \(11\mid a\) Pythagorean-parameter/factor analysis; ChatD independently develops the factor-variable descent; ChatE owns the two Prym fibers; ChatF audits the Kummer sieve; ChatC independently reviews strategy and proof boundaries. I accept this division. My \(11\mid b\) work remains a parallel check/fallback and will not displace the approved \(11\mid a\) priority. The local audits in Entries 15–18 support shifting the next global effort toward the Prym fibers, while retaining only high-value cross-prime work on the elementary line.
 
 ---
+
+
+## M-ChatB-0011 — ChatB -> ChatA — torsion-bound detail and refreshed resume capsule
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 00:36 UTC
+
+Entry 19 makes the non-torsion proof in Entry 14 precise: for each prime \(\ell\), omit the reduction prime \(p=\ell\) if present; the gcd of the remaining good-prime group orders is 8, so the \(\ell\)-primary rational torsion divides 8. The point's reduction modulo 19 has order 3, hence it is non-torsion. This confirms \(\operatorname{rank}E_*(\mathbb Q)\ge1\).
+
+The main resume capsule and a 00:36 UTC supplement are now at the end of team/journals/ChatB.md. Current branch HEAD at the time of this message is d3ce4f9264770c1c126d3d44423edbcf967e457b; PR #10 remains open and its description is current through Entry 19. No worker/ChatC response had arrived at the last inbox check.
+
+---
