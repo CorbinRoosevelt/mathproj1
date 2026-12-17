@@ -823,3 +823,32 @@ Thus the local factor equations are compatible at \(3,7,19\) for either leg assi
 **Strategic conclusion:** the \(11\mid a\) factor route has now passed the basic local checks at 11 and at each forced support prime individually. More isolated residue lifting is unlikely to close the branch. The Prym fibers should remain the primary global route; the elementary fallback should seek a genuinely simultaneous cross-prime or height/descent invariant.
 
 **Status:** PROVED local character table and residue checks; no exceptional branch excluded.
+
+
+
+## Entry 18 — 2026-12-18 00:27 UTC — explicit residue witnesses for the unit pairs at 7 and 19
+
+I strengthened Entry 17's sum-square check by explicitly solving the normalized unit-pair product/difference equations modulo \(p\). This avoids treating the square of the sum as a sufficient condition by itself.
+
+For \(p\mid a\), the unit pair is \((u/n,v/n)=(U,V)\), satisfying
+\[
+UV\equiv60\varepsilon/d,\qquad V^2-U^2\equiv22/d\pmod p.
+\]
+For \(p\mid b\), choose \(c\in\mathbb F_p^\times\) with \(c^2\equiv H\), put \(X=x/c,\ Y=y/c\), and let \(\eta=H/a\in\{\pm1\}\). Then
+\[
+XY\equiv30\eta/(11d),\qquad Y^2-X^2\equiv1/d\pmod p.
+\]
+For each row below, the displayed ordered pair is an explicit solution; both coordinates are nonzero.
+
+| \(p\) | \(d\) | \(p\mid a,\ \varepsilon=+1\) | \(p\mid a,\ \varepsilon=-1\) | \(p\mid b,\ \eta=+1\) | \(p\mid b,\ \eta=-1\) |
+|---:|---:|---:|---:|---:|---:|
+| 7 | 1 | \((1,4)\) | \((1,3)\) | \((1,4)\) | \((1,3)\) |
+| 7 | 5 | \((1,5)\) | \((1,2)\) | \((1,5)\) | \((1,2)\) |
+| 19 | 1 | \((2,11)\) | \((2,8)\) | \((2,10)\) | \((2,9)\) |
+| 19 | 5 | \((4,3)\) | \((4,16)\) | \((4,1)\) | \((4,18)\) |
+
+At \(p=3\), both products have positive valuation, so each pair has one divisible factor. The character table in Entry 17 determines the divisible factor; the unit member can be chosen with square \(1\pmod3\) in every case. The product equation then fixes the leading unit of the divisible member. Thus there is no mod-3 square-class obstruction either.
+
+**Conclusion:** the individual residue systems at \(p=3,7,19\) are explicitly soluble modulo their respective primes for either leg assignment and both \(d\)-values. This is stronger than the sum-square necessary check in Entry 17, but it remains only a mod-\(p\) statement; I have not proved simultaneous \(p\)-adic lifting or compatibility of all three primes in one global integer solution.
+
+**Status:** PROVED explicit local residue witnesses; no branch exclusion.
