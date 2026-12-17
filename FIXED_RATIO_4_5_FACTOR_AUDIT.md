@@ -263,23 +263,36 @@ lie on \(E\), so they exhaust \(E(\mathbb Q)\). Under (7), the points other than
 
 **Conclusion for this part:** all four branches with exactly one of \(a,b\) divisible by \(5\) are impossible.
 
-## 8. The sole remaining branch
+## 8. Eliminate the apparent \((3,3)\), \((3,15)\), and \((15,3)\) branches modulo 3
 
-The only surviving squarefree branch is
+The 5-adic subsection above examined \((3,3)\) and found \(5\mid H\). That calculation is correct but missed the simpler decisive obstruction: whenever \(3\mid d\), equation (2) gives
 \[
-(d,d')=(3,3).
+5H=d(x^2+y^2)\quad\Longrightarrow\quad3\mid H.
 \]
-It has
+But \(a^2+b^2=H^2\) with \(\gcd(a,b)=1\) makes \(3\nmid H\). Indeed, if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\); since the only square residues modulo \(3\) are \(0,1\), this forces \(3\mid a,b\), a contradiction.
+
+Thus all three remaining modulo-\(16\) branches with \(3\mid d\),
 \[
-a=uv,\quad b=2xy,\quad
-5H=3(x^2+y^2),\quad
-10H=3(u^2+v^2),
+(3,3),\qquad(3,15),\qquad(15,3),
 \]
-with \(x,y\) of opposite parity, \(u,v\) odd, and \(\gcd(a,b)=1\). The 5-adic analysis above shows \(5\mid H\), while all \(x,y,u,v\) are 5-adic units. The modulo-25 condition \((u/x)^4\equiv21\pmod{25}\) is soluble and does not eliminate this branch.
+are impossible. The branch \((1,1)\) was already eliminated by the two-factor modulo-\(3\) comparison in §5. Consequently the only possible squarefree branches are
+\[
+\boxed{(d,d')=(1,5)\quad\text{or}\quad(5,1).}
+\]
 
-Thus the 4/5 problem has been reduced to this single branch, but it is **not solved**. The old quartic descent proves the four \(5\nmid H\) branches impossible; it does not apply to the remaining \(5\mid H\) branch.
+In either surviving branch exactly one of \(a,b\) is divisible by \(5\): \(d'=5\) forces \(5\mid a\) in the first, while \(d=5\) forces \(5\mid b\) in the second. Coprimality makes the other leg a 5-adic unit, so \(5\nmid H\). These are precisely the two cases already excluded by the quartic descent in §7.
 
-## 9. Audit status and next target
+Therefore every branch of the exact factorization has been eliminated. The exceptional fixed ratio \(4/5\) is impossible.
+
+## 9. Final audit status and scope
+
+**Proved:** the exact reversible system (1); both factorizations; common odd prime support \(\{3,5\}\); squarefree parameters \(d,d'\mid15\); the modulo-\(16\) branch list; the modulo-\(3\) elimination of \((1,1)\); the modulo-\(3\) elimination of every branch with \(3\mid d\); and the hand-checked 2-isogeny descent excluding the two remaining branches \((1,5),(5,1)\).
+
+**Theorem:** no perfect cuboid has edge-to-space-diagonal ratio \(4/5\).
+
+**Scope:** this is a fixed-ratio exclusion only. It does not solve the unrestricted perfect-cuboid problem.
+
+**Audit note:** the 5-adic analysis of the \((3,3)\) branch in §6 is a correct but unnecessary detour; §8 eliminates that branch immediately modulo \(3\). The modulo-\(25\) fourth-power condition is soluble and is not used as an obstruction.## 9. Audit status and next target
 
 **Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); squarefree parameters \(d,d'\mid15\); the modulo-\(16\) branch list; the modulo-\(3\) elimination of \((1,1)\); the initial 5-adic analysis; and the exclusion of the four branches with exactly one of \(a,b\) divisible by \(5\), using the fully audited quartic and hand-checked 2-isogeny descent.
 
