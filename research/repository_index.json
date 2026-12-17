@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ac45f57691ce73b03fda14f441aca0556901db08",
+  "snapshot_commit": "794e08dee32c8ad5ee72743163d198173b81883d",
   "count": 624,
   "entries": [
     {
@@ -2597,8 +2597,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d4e928d90cb7273dac52d195302f082ff7d8b4f6",
-      "size_bytes": 76464,
+      "blob_sha": "578a2189596aa1d6ae07403526fbe0561dc2ce97",
+      "size_bytes": 76413,
       "category": "documentation"
     },
     {
@@ -2663,14 +2663,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "46940dd5a2c48060f9c03ab9f3675e74af4d220b",
-      "size_bytes": 24028,
+      "blob_sha": "cc1054eb9b812b607a6716819d05dae56cb14ea4",
+      "size_bytes": 23035,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "7d390cb8536664eafba537f6791cc8c25f5a66e6",
-      "size_bytes": 313169,
+      "blob_sha": "10bcb81a7c9f27ad0ec695a593300ddf4f7bd6ef",
+      "size_bytes": 311673,
       "category": "knowledge_base"
     },
     {
@@ -2681,14 +2681,14 @@
     },
     {
       "path": "research/DEPENDENCY_MAP.md",
-      "blob_sha": "87b720573ba8b24472a1de4a000d82c49734bd1f",
-      "size_bytes": 127614,
+      "blob_sha": "a89a3aac85a5ac17bad4ad46f57ad31739e654cd",
+      "size_bytes": 127989,
       "category": "knowledge_base"
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "6decb4501d699ce018ed9f2a50de4c2087f2e12e",
-      "size_bytes": 130137,
+      "blob_sha": "20ac71d50e2789c46e2b28d312d42f3dda8f5497",
+      "size_bytes": 130417,
       "category": "knowledge_base"
     },
     {
@@ -2705,8 +2705,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "0a7cf1d287221648166426b4be03323143454141",
-      "size_bytes": 231881,
+      "blob_sha": "f6dbe09d782bad3fda6a13b153748eb0fae97e6e",
+      "size_bytes": 231838,
       "category": "knowledge_base"
     },
     {
@@ -3713,8 +3713,8 @@
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "9c4eb9522df3af58502d0f57c048d6274811fbdf",
-      "size_bytes": 12703,
+      "blob_sha": "c422d1d66a622999242ea45b760a2810856be63d",
+      "size_bytes": 13480,
       "category": "research_note"
     },
     {
