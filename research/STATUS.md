@@ -1,3 +1,11 @@
+## 11/61 fixed-ratio research update
+
+The persistent [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) now records an audited smooth genus-5 model, five explicit smooth genus-one quotients, their three distinct elliptic Jacobians, non-torsion points on two quotient Jacobians, the isogeny decomposition
+\[
+\operatorname{Jac}(C)\sim_{\mathbb Q}E_{ab}^{2}\times E_H\times E_{MN}^{2},
+\]
+and the five omitted-coordinate square conditions required for lifting quotient points. The Jacobian rank is therefore at least 4. The fixed-ratio case remains open: exact ranks and common-lift compatibility have not been determined.
+
 ## 11/61 fixed-ratio research journal
 
 The persistent session-to-session research log and standing mathematical audit protocol are now in [`research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md`](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md). Every future 11/61 session should read that journal, the [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md), and the [exact reduction note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) before continuing. The journal explicitly distinguishes proved results from exploratory curve geometry and records the next concrete task.
