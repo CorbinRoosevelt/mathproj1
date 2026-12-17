@@ -89,10 +89,9 @@ implemented by the standard-library script
 In brief, the three squareclass parameters are supported on
 \(\{2,5,7,337\}\). There are 64 signed squarefree triples with square product.
 A primitive-solubility sieve modulo \(2^6,5^2,7^2,337\) leaves exactly eight;
-explicit rational covering points show all eight are globally soluble.
-At every other prime, the coverings have smooth genus-one reduction and
-Hasse's bound supplies a point. Hence the 2-Selmer group has exactly eight
-elements. Since \(E(\mathbb Q)[2]\) has order four, the 2-Selmer inequality
+explicit rational covering points show all eight are globally soluble. Every
+other candidate is ruled out at one of these four primes. Hence the 2-Selmer
+group has exactly eight elements. Since \(E(\mathbb Q)[2]\) has order four, the 2-Selmer inequality
 gives rank at most one. The point \(P=(-175,4200)\) is non-torsion, so
 \[
 \operatorname{rank}E(\mathbb Q)=1.
