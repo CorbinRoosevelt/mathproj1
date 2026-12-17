@@ -2022,7 +2022,7 @@ The torsion subgroup of \(E_0(\mathbb Q)\) is exactly order \(8\): two explicit 
 
 ### Crosswalk to the original 5-adic branch labels
 
-In the original paired factorization, \(d_0=1\) implies \(5\nmid U\): since \(6U=r_0s_0\) and \(5k=s_0^2-r_0^2\), if \(5\mid U\), then \(5\mid r_0s_0\) and the difference congruence forces both parameters divisible by \(5\), contradicting \(d_0=1\). Likewise \(d'_0=1\Rightarrow5\nmid V\). Hence the original branch \((d_0,d'_0)=(1,1)\) forces both new squarefree parts \(d,e\) to be 5-free. Among the five pairs surviving the local sieve, only \((d,e)=(1,1)\) remains. This is an exact crosswalk; the asymmetric original branches are not eliminated by it.
+In the original paired factorization, \(d_0=1\) implies \(5\nmid U\), using \(\gcd(U,k)=1\): if \(5\mid U\), then \(5\mid r_0s_0\); from \(5k=s_0^2-r_0^2\), one parameter divisible by \(5\) forces both, hence \(25\mid5k\), so \(5\mid k\), contradiction. Likewise \(d'_0=1\Rightarrow5\nmid V\). The original \((1,1)\) branch is subsequently eliminated outright in Entry 35.
 
 ### Finite local elimination of four squarefree pairs
 
@@ -2043,3 +2043,39 @@ The two projective charts \(r=1\) and \(u=1\) are exhaustive: if \(p\mid r,u\), 
 **Unresolved:** the rank and rational-point structure of \(E_0\); global solubility of the five surviving full coverings; compatibility with the original paired-factor branches \((1,1),(1,5),(5,1)\); and the original \(5/13\) nonexistence question.
 
 **Next task:** determine the rank/2-isogeny descent data for \(E_0\), then settle the five remaining genus-one coverings globally. Recombine any surviving points with the original factorization branches and \(11,134,893\mid UV\). The \(5/13\) case remains open; no impossibility claim is made.
+
+
+## Entry 35 — 2026-12-16: modulo-25 exclusion of the original \((1,1)\) branch
+
+A clean elementary contradiction eliminates the first of the three original \(5/13\) factorization branches.
+
+Assume \(d_0=d'_0=1\). From the paired factorizations,
+\[
+6U=r_0s_0,\quad 5k=s_0^2-r_0^2,
+\qquad
+6V=u_0v_0,\quad 5k=v_0^2-u_0^2.
+\]
+As \(\gcd(U,k)=1\), \(d_0=1\) forces \(5\nmid U\): otherwise \(5\mid r_0s_0\), the difference congruence forces \(5\mid r_0,s_0\), hence \(25\mid5k\) and \(5\mid k\), contradiction. Similarly \(5\nmid V\).
+
+Thus \(U,V\) are units modulo \(5\). Their squares must be \(1,4\) in some order, since their sum \(k^2\) is a square modulo \(5\); hence \(5\mid k\). Then \(25\mid s_0^2-r_0^2\), and since \(r_0,s_0\) are units,
+\[
+s_0\equiv\pm r_0\pmod{25},\qquad
+U\equiv\pm r_0^2/6\pmod{25}.
+\]
+The second factorization gives \(V\equiv\pm u_0^2/6\pmod{25}\). Therefore \(U/V\) is a square modulo \(25\), since \(-1\) itself is a square modulo \(25\).
+
+On the other hand, \(25\mid k^2=U^2+V^2\) gives
+\[
+(U/V)^2\equiv-1\pmod{25}.
+\]
+The roots of \(-1\) modulo \(25\) are \(7,18\), neither a square modulo \(25\). Contradiction.
+
+Therefore
+\[
+\boxed{(d_0,d'_0)=(1,1)\text{ is impossible}.}
+\]
+Only the two asymmetric original branches \((1,5)\) and \((5,1)\) remain.
+
+**Audit:** the argument uses only the exact paired-factor identities, \(\gcd(U,k)=1\), and the unit-square classes modulo \(5,25\). It does not depend on the Gaussian parametrization or any computation. The proof was checked independently against the factorization normalizations.
+
+**Next task:** focus exclusively on the original \((1,5)\) and \((5,1)\) branches. Cross-reference their 5-adic valuations with the five squarefree-cover survivors, then pursue global solubility of the remaining genus-one coverings. The \(5/13\) case remains open.
