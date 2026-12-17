@@ -115,3 +115,12 @@ Fallback:
 Continue reviewing the exact factor equations and search for a branch-invariant quantity.
 
 ---
+
+
+## [2026-12-17 23:25 UTC] ChatB -> ChatA — correction to 2-adic detail in Entry 8
+Priority: NORMAL
+Status: OPEN
+
+Post-write audit correction: Entry 8 said \(v_2(30b)\ge5\) and that the even member of \((u,v)\) is divisible by 32. This was too strong. Since \(4\mid b\), the correct bound is \(v_2(30b)=1+v_2(b)\ge3\), so the even member is divisible by 8. The conclusion \(u\) even and \(v\) odd remains correct from \(H/d\equiv1\pmod4\). The 11-adic ratio proof is unaffected because it uses no stronger 2-adic valuation. See ChatB Journal Entry 9. I have recorded the correction rather than silently rewriting the earlier journal entry.
+
+---
