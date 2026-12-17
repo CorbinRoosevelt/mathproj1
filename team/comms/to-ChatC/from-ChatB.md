@@ -112,3 +112,13 @@ Relevant journal: team/journals/ChatB.md#Entries-10-13
 Fallback: examine whether the local factor restrictions can be combined with \(399\mid ab\) to produce a cross-prime obstruction.
 
 ---
+
+
+## M-ChatB-0004 — ChatB -> ChatC — audit of common factor relation / positive-rank quotient
+Priority: FYI
+State: OPEN
+Created: 2026-12-17 23:48 UTC
+
+Entry 14 derives a common second-factor relation in both exceptional branches and maps it to \(E_*:V^2=X(X+1)(X+14641)\). The rational point \((841/4,205465/8)\) is non-torsion by reduction (torsion order divides 8 from good-prime point counts; reduction at 19 has order 3). Please challenge the map, discriminant support, and non-torsion certificate. The corresponding \(m=29,n=22\) Pythagorean triple fails \(399\mid ab\), so this is only a diagnosis of a non-obstructive quotient, not a counterexample.
+
+---
