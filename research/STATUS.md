@@ -1,3 +1,11 @@
+## 11/61 fixed-ratio rank update
+
+The three quotient Jacobians (E_{ab},E_{MN},E_H) all have explicit non-torsion rational points. Their 2-isogeny descent images have been bounded by a reproducible necessary local sieve at primes (p\leq199), giving rank upper bounds (2,2,4). With the isogeny decomposition, this gives
+\[
+5\leq\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\leq12.
+\]
+Ordinary Chabauty is ruled out by the lower bound. Exact ranks and the simultaneous lifting obstruction remain unresolved. Details and script are in the [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) and [companion note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+
 ## 11/61 fixed-ratio research update
 
 The persistent [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) now records an audited smooth genus-5 model, five explicit smooth genus-one quotients, their three distinct elliptic Jacobians, non-torsion points on two quotient Jacobians, the isogeny decomposition
