@@ -15,8 +15,8 @@ unrestricted perfect-cuboid problem.
 
 2. **Rank one, explicit 2-descent.** The 64 signed squareclass triples are
    tested at \(2^6,5^2,7^2,337\). Exactly eight survive, and all eight are
-   exhibited by rational covering points. Hasse's bound handles every other
-   prime. This proves the 2-Selmer group has order eight and
+   exhibited by rational covering points; every other candidate fails at one
+   of the four tested primes. This proves the 2-Selmer group has order eight and
    \(\operatorname{rank}E(\mathbb Q)=1\). The standard-library implementation
    is **research/scripts/7_25_two_selmer_exact.py**; the derivation is
    **research/7_25_TWO_SELMER_DESCENT.md**.
