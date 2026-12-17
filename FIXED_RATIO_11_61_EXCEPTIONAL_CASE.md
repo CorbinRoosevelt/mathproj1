@@ -252,3 +252,43 @@ Y^2=X^3-362076507X+2642079980106.
 The point becomes ((15882,947430)), and (947430^2) does not divide (|4A^3+27B^2|=1396208053837040384160000) (remainder (458951427000)). It too is non-torsion.
 
 Consequently two of the three distinct quotient Jacobians have positive rank. No full rank, Selmer group, complete rational-point list, or common-lift obstruction has yet been computed. This rules out the naive hope that all quotient Jacobians are rank zero; the unresolved arithmetic is the compatibility of points under the degree-two maps from the genus-five curve.
+
+
+## 9. Jacobian decomposition and lifting conditions
+
+The five quotient Jacobians reduce to three models:
+[
+E_{ab}:y^2=x(x-121)(x+3721)
+quad(D_a,D_b);
+]
+[
+E_H:y^2=x(x-14641)(x+13831200)
+quad(D_H);
+]
+[
+E_{MN}:y^2=x(x-121)(x+3600)
+quad(D_M,D_N).
+]
+The models are obtained from the exact binary-quartic pencil determinants by the invariants (I=12AE-3BD+C^2), (J=72ACE+9BCD-27AD^2-27B^2E-2C^3), and Jacobian equation (y^2=x^3-27Ix-27J).
+
+There are non-torsion rational points ((671,40260)) on (E_{ab}) and ((605,35090)) on (E_{MN}). Lutz–Nagell proves non-torsion after transforming to integral short Weierstrass models. Hence both these elliptic curves have rank at least one; their exact ranks are not determined here.
+
+The sign-change group (Gcong(mathbb Z/2)^4) acts on (C). Since (K_Ccongmathcal O_C(1)), the five coordinate sections give five distinct one-dimensional characters under the canonical linearization. The five coordinate sign involutions therefore give the five elliptic quotient factors, and the character decomposition yields
+[
+oxed{operatorname{Jac}(C)sim_{mathbb Q}E_{ab}^{,2}	imes E_H	imes E_{MN}^{,2}.}
+]
+Thus the Jacobian rank is at least four. Classical Chabauty for genus five could only be used if the total rank is exactly four, requiring (E_{ab}) and (E_{MN}) each to have rank one and (E_H) to have rank zero. These rank conditions have not been established.
+
+For a rational point on each quotient, the omitted coordinate is recovered by:
+[
+egin{array}{c|c}
+D_a&H^2-b^2	ext{ square}\
+D_b&H^2-a^2	ext{ square}\
+D_H&a^2+b^2	ext{ square}\
+D_M&3721a^2+121b^2	ext{ square}\
+D_N&121a^2+3721b^2	ext{ square}.
+end{array}
+]
+These are the exact double-cover lifting conditions (zero permitted on the boundary). A positive point on (C) must satisfy all five simultaneously. This is the remaining compatibility obstruction; separate rational-point lists on the elliptic quotients do not settle it.
+
+No exact elliptic ranks, complete rational-point lists, or global nonexistence proof are claimed in this note.
