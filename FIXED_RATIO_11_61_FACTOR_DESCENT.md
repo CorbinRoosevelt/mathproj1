@@ -14,7 +14,7 @@ with all variables positive integers. See [the reduction note](FIXED_RATIO_11_61
 
 ## 1. Factor both Pythagorean identities
 
-Since \((a,b,H)\) is a primitive Pythagorean triple, \(H\) is odd and the legs have opposite parity. Swap the two legs if necessary so that \(a\) is odd and \(b\) is even. From (R),
+Since \((a,b,H)\) is a primitive Pythagorean triple, \(H\) is odd and the legs have opposite parity. Swap the two legs if necessary so that \(a\) is odd and \(b\) is even. Moreover, \(4\mid b\): if \(b\equiv2\pmod4\), then modulo 8 the sum \(a^2+b^2\) would be 5, whereas every odd square is 1 modulo 8. From (R),
 \[
 M^2=(11H)^2+(60a)^2,\qquad
 N^2=(11H)^2+(60b)^2.
@@ -123,15 +123,19 @@ Combined with the independently established local support condition \(399\mid ab
 
 The only cases not covered by the mod-8 contradiction are:
 
-- If \(11\mid a\), then \(g_a=11d,\ g_b=d\), where \(d\in\{1,5\}\), and (7) becomes
+- If \(11\mid a\), then \(g_a=11d,\ g_b=d\), where \(d\in\{1,5\}\), and
   \[
-  v^2-u^2=11(y^2-x^2).
+  v^2-u^2=11(y^2-x^2),\qquad H=d(y^2-x^2).
   \]
 - If \(11\mid b\), then \(g_a=d,\ g_b=11d\), where \(d\in\{1,5\}\), and
   \[
-  y^2-x^2=11(v^2-u^2).
+  y^2-x^2=11(v^2-u^2),\qquad H=d(v^2-u^2).
   \]
 
-These are exact necessary reductions. The final mod-8 residue sets are compatible in both exceptional branches, so the argument above does not eliminate them. No claim of \(11/61\) nonexistence is made.
+The congruence \(H\equiv1\pmod4\) sharpens the parity orientation. In the \(11\mid a\) branch, \(d\equiv1\pmod4\) and \(v_2(xy)=1\), so \(H=d(y^2-x^2)\equiv1\pmod4\) forces \(x\) even. Consequently \(y^2-x^2\equiv5\pmod8\), hence \(v^2-u^2\equiv7\pmod8\), forcing \(v\) even. Since \(v_2(uv)\ge3\), in fact \(8\mid v\).
+
+In the \(11\mid b\) branch, \(d\equiv1\pmod4\) and \(v_2(uv)\ge3\), so \(H=d(v^2-u^2)\equiv1\pmod4\) forces \(u\) even. Then \(v^2-u^2\equiv1\pmod8\), so \(y^2-x^2\equiv3\pmod8\), forcing \(y\) even.
+
+These orientation restrictions still do not eliminate either branch. No claim of \(11/61\) nonexistence is made.
 
 The companion elliptic/Selmer calculations remain auxiliary; this factorization argument uses none of them. The next task is to analyze the two \(11\)-divisible branches, retaining the primitive Pythagorean condition and the already proved \(399\mid ab\).
