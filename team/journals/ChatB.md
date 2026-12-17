@@ -92,3 +92,28 @@ Since gcd(x,y)=1, at most one of x,y is divisible by 11. Therefore if v_11(a)=1,
 ### Proof boundary and next test
 
 The exact valuation-one condition on v²-u² is a useful branch constraint derived directly from the factor identities and 11 does not divide H. It does not prove that the branch is empty. Next I will combine the two primitive Pythagorean parameters with the exact 11-adic factorization of a, and check whether the surviving sign cases force a contradiction modulo a higher power or instead exhibit locally compatible classes. No global nonexistence claim is made.
+
+
+## Entry 3 — 2026-12-17 23:xx UTC — the Pythagorean sign fixes the 11-adic square-root branch
+
+Continue in the 11|a case with a=m²−n², b=2mn, H=m²+n², gcd(m,n)=1, and exactly one of m−n,m+n divisible by 11. Put ε=+1 if m≡n (mod 11), and ε=−1 if m≡−n (mod 11). Since n is a unit modulo 11, m n≡ε n² (mod 11), and H≡2n² (mod 11).
+
+The exact product identity duv=30b=60mn gives
+\[
+uv\equiv (60/d)mn\equiv (5\varepsilon/d)n^2\pmod{11}.
+\]
+The exact difference identity d(v²−u²)=11H gives v²≡u² (mod 11). Both u and v are units modulo 11 because uv is a unit. Thus v≡σu (mod 11) for a sign σ∈{+1,−1}. Substituting into the product congruence yields
+\[
+u^2\equiv (5\sigma\varepsilon/d)n^2\pmod{11}.
+\]
+For d=1, 5 is a square modulo 11 whereas −5=6 is a nonsquare; for d=5, 5/d≡1 and −1 is a nonsquare. In either case the square condition forces σ ε=+1. Therefore
+\[
+\boxed{v\equiv\varepsilon u\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.}
+\]
+The valuation statement follows from Entry 2: the unique factor among v−u,v+u divisible by 11 has valuation exactly one, and the sign is now identified by the primitive Pythagorean parameter. This is sharper than the unsigned congruence there.
+
+The other difference identity gives the compatible but distinct condition
+\[
+y^2-x^2\equiv (2/d)n^2\pmod{11},
+\]
+which is 2n² for d=1 and 7n² for d=5. Neither residue is zero. This is consistent with the established fact that x² and y² are unequal modulo 11. At this stage the sign constraint on (v,u) is proved, but no contradiction with the remaining equations has been obtained. Next check the relation at modulus 121, where v−εu has exact valuation one, against the Pythagorean identity and the product uv=60mn/d.
