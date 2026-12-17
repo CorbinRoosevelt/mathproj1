@@ -142,6 +142,7 @@ For future research runs:
 - Keep an attempt ledger: method, exact output, verification, and disposition. If two independent attempts return the same result, freeze it and move to the next mathematical question rather than rerunning it.
 - No task may be described as “in progress” across sessions unless a durable partial result or explicit next operation is recorded in the repository.
 - On a failed route, record the failure mode and switch methods. Do not spin on an unresolved factorization without changing the mathematical object or the proof obligation.
+- For each literature method, record its hypotheses, the exact objects in this problem to which they apply, and the remaining obligations. A published method is a candidate strategy, not a template that must be followed when its rank or field conditions are poor.
 
 
 
