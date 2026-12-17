@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b7d489dd407db1cc12399a2c167cfd403f6ea7ad",
-  "count": 751,
+  "snapshot_commit": "ad85e7c671d2c54b39ce92939024692a70bfd12c",
+  "count": 753,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1630,9 +1630,15 @@
       "category": "research_note"
     },
     {
+      "path": "FIXED_RATIO_5_13_FACTOR_AUDIT.md",
+      "blob_sha": "c6b51e19b6baa1a431bbfadec2a5d44b39dff6fa",
+      "size_bytes": 7511,
+      "category": "research_note"
+    },
+    {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "27e2e6244e7875b4d5a423ea6911f1483ff2ae87",
-      "size_bytes": 19408,
+      "blob_sha": "378464348cc0fa81a59a097cb957ba6b575012b6",
+      "size_bytes": 19793,
       "category": "research_note"
     },
     {
@@ -2357,8 +2363,8 @@
     },
     {
       "path": "M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md",
-      "blob_sha": "90479417508af6e293b7b6bb95859c43a195bd42",
-      "size_bytes": 2330,
+      "blob_sha": "983c51322fd274bfedb6931ed431cd21bd462ada",
+      "size_bytes": 2668,
       "category": "research_note"
     },
     {
@@ -3197,8 +3203,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "60ce53ed27b64a80a532fd1d24162e88572418ec",
-      "size_bytes": 76714,
+      "blob_sha": "861e58e4a7aa43815ffbd5be8e5635324bdb14e8",
+      "size_bytes": 76964,
       "category": "documentation"
     },
     {
@@ -3287,14 +3293,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "5dfe423e5dc505a57dbeb952c2db2f6f0b2dc0d7",
-      "size_bytes": 134291,
+      "blob_sha": "d783c3c6f5f64875e6b94f1bb8f63e35b4ce7abe",
+      "size_bytes": 135015,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "2167d2ec629b3b1d7a0aac81c82949e8e650a75a",
-      "size_bytes": 100417,
+      "blob_sha": "7f48d57cb557b7ce564fe98860df26c2b1f6cc17",
+      "size_bytes": 105757,
       "category": "research"
     },
     {
@@ -3334,6 +3340,12 @@
       "category": "script"
     },
     {
+      "path": "research/scripts/5_13_local_residue_screen.py",
+      "blob_sha": "0628ce520356ab5e95f3c5646850d9d22eea4b6e",
+      "size_bytes": 1605,
+      "category": "computational_script"
+    },
+    {
       "path": "research/sources.json",
       "blob_sha": "6d437935beb282891604a7626cebd7ba8e0fe7d5",
       "size_bytes": 163022,
@@ -3341,8 +3353,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "915642baf4aee4d410c294352409dae7d1e861c4",
-      "size_bytes": 238480,
+      "blob_sha": "741ee665ee9beb3215e5cfa2d8c5c5d3cc10d2a3",
+      "size_bytes": 239477,
       "category": "research_note"
     },
     {
