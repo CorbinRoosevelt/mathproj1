@@ -146,7 +146,9 @@ P=(-175,4200).} \tag{5.1}
 
 ## 6. Height bound and finite index range
 
-For the minimal model \(\widetilde E\), SageMath's Silverman bound is
+For a rational number \(z=a/b\) in lowest terms, set
+\(h(z)=\log\max(|a|,b)\). For the minimal model \(\widetilde E\), SageMath's
+Silverman bound is
 \[
 |h(x(Q))-\widehat h(Q)|\le B,\qquad
 B=13.372366912947014\ldots<13.373
@@ -187,7 +189,14 @@ The integer matrix
 A=\begin{pmatrix}17&-67489\\1&-367\end{pmatrix}
 \]
 and its adjugate have maximum absolute row sums \(67506\) and \(67856\),
-respectively. The standard projective-height estimate therefore gives
+respectively. For a primitive integer column \(v\), write \(Av=g w\) with
+\(w\) primitive. Then \(g\mid\det A\), since \(v\) extends to a unimodular
+integer basis. The bounds for \(A\) and \(\operatorname{adj}(A)\) give
+\[
+h([Av])\le h([v])+\log 67506,\qquad
+h([v])\le h([Av])+\log 67856.
+\]
+Thus the standard projective-height estimate gives
 \[
 |h(F(z))-h(z)|\le\log(67856)<11.126. \tag{6.3}
 \]
