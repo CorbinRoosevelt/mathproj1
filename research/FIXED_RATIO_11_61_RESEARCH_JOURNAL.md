@@ -1609,3 +1609,37 @@ The derivation is recorded in [FIXED_RATIO_4_5_FACTOR_AUDIT.md](../FIXED_RATIO_4
 **Errors corrected:** none in the new derivation. The old false modulo-5 inference remains explicitly withdrawn and is not used.
 
 **Next concrete task:** analyze the six branches using \(3\mid dxy\), \(3\mid d'uv\), coprimality, and the original Pythagorean identity. Determine whether valuations at \(3\) and \(5\) yield a complete further branch reduction before attempting a global descent.
+
+## Entry 26 — 2026-12-16: eliminate the 4/5 squarefree branch (1,1)
+
+### New exact local restriction
+
+The six pairs left by the modulo-16 test in Entry 25 were
+\[
+(1,1),(1,5),(3,3),(3,15),(5,1),(15,3).
+\]
+The integrality conditions in the factorization require \(3\mid xy\) when \(3\nmid d\), and \(3\mid uv\) when \(3\nmid d'\).
+
+For \((d,d')=(1,1)\), at least one of \(x,y\) and at least one of \(u,v\) is divisible by \(3\). The two sum equations reduce to
+\[
+2H\equiv x^2+y^2\pmod3,\qquad
+H\equiv u^2+v^2\pmod3.
+\]
+If exactly one variable in each pair is divisible by \(3\), these force \(H\equiv2\) and \(H\equiv1\pmod3\), contradiction. If both variables in one pair are divisible by \(3\), equality forces both variables in the other pair to be divisible too. Then \(a=uv/3\) and \(b=2xy/3\) are both divisible by \(3\), contradicting \(\gcd(a,b)=1\). Hence \((1,1)\) is impossible.
+
+For \((1,5)\), the same reduction allows exactly one multiple of \(3\) in each pair and gives \(H\equiv2\pmod3\). For \((5,1)\), it gives \(H\equiv1\pmod3\). The branches \((3,3),(3,15),(15,3)\) all have \(3\mid H\) automatically and are not eliminated.
+
+Thus five branches remain:
+\[
+\boxed{(1,5),(3,3),(3,15),(5,1),(15,3).}
+\]
+
+### Audit and disposition
+
+This is a complete exclusion of the \((1,1)\) squarefree branch, not a proof of the \(4/5\) case. The other five branches remain possible; the old quartic reduction is still not justified for all of them. The result and derivation are integrated into FIXED_RATIO_4_5_FACTOR_AUDIT.md.
+
+**Proved this entry:** the \((1,1)\) branch is impossible.
+
+**Still exploratory:** all five surviving branches, especially their 5-adic structure and any global descent.
+
+**Next task:** analyze the 5-adic valuations and the coprimality constraints in the five remaining branches, without assuming the old M-211 parametrization.
