@@ -19,3 +19,5 @@ jobs:
             sage research/scripts/7_25_sage_certificate.sage
 
 # Trigger fresh no-Magma SageMath run.
+
+# Trigger run with supported Silverman bound call.
