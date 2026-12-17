@@ -135,11 +135,11 @@ The quartic \(Q(t)=(t-5184)^4+18720^2t^2\) is squarefree; its discriminant is
 \[
 2^{68}3^{32}5^6 13^6 97^2.
 \]
-Since the exact rank of \(J(C_2)\) is 3, this proves
+The exact 2-isogeny descent in [the rank-four note](5_13_D_GENUS3_JACOBIAN_RANK4.md) proves \(\operatorname{rank}E_Q(\mathbb Q)=1\). Together with the exact \(\operatorname{rank}J(C_2)(\mathbb Q)=3\), this gives
 \[
-\operatorname{rank}J(D)(\mathbb Q)\ge3.
+\boxed{\operatorname{rank}J(D)(\mathbb Q)=4.}
 \]
-The rank of \(E_Q\) is not yet determined. In particular, ordinary Chabauty on the genus-three curve D is not available from the current rank information: its Jacobian rank is already at least its genus.
+Since \(g(D)=3\), ordinary Chabauty on D is unavailable.
 
 The sign changes of \(z,z_0\) on the full fiber product also give an alternative V4 quotient decomposition of \(X_9\). The third quotient is the genus-five curve
 \[
