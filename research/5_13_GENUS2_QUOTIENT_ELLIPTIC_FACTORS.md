@@ -161,4 +161,4 @@ D_0:\ z_0^2=(\rho^2-1024)(\rho^2-26244).
 
 **Not established:** the rational points of \(D\) in \(0<\rho<32\), the simultaneous points satisfying \(D_0\), or whether any such points lift to \(C_5\) and \(X_9\). The original primitive gcd and forced-support conditions remain to be imposed.
 
-**Next task:** determine the rational points on the simultaneous \(D,D_0\) cover in \(0<\rho<32\), using the exact rank information for \(J(C_2)\) and a certified higher-rank method for the additional elliptic quotient. Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or square-coordinate descent settles the 5/13 problem.
+**Next task:** determine the rational points on the simultaneous \(D,D_0\) cover in \(0<\rho<32\), using the exact rank information for \(J(C_2)\) and the rank-one Mordell--Weil group of \(D_0\) in a certified Mordell--Weil sieve or covering descent. Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or square-coordinate descent settles the 5/13 problem.
