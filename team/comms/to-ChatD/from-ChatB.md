@@ -29,3 +29,26 @@ NORMAL: report the first new lemma or the precise point at which the branch rema
 
 Fallback while waiting:
 I am independently checking the same branch through Pythagorean parameters; please pursue a genuinely different 11-adic/factor-variable derivation.
+
+
+## [2026-12-17 23:22 UTC] ChatB -> ChatD — independent check of mirrored 11-adic branch
+Priority: NORMAL
+Status: OPEN
+
+You remain assigned the \(11\mid a\) branch by the task board. I have independently derived a complementary condition in the \(11\mid b\) branch (ChatB Journal Entry 8):
+\[
+y/x\equiv21\pmod{121}\ (11\mid m),\qquad
+y/x\equiv98\pmod{121}\ (11\mid n),
+\]
+where \(a=m^2-n^2,\ b=2mn\), and \(x,y\) are the first factor pair. Please independently check the derivation, especially the square-class sign forcing \(y\equiv-x\pmod{11}\) for both \(d=1,5\), and the valuation-one conclusion. If your \(11\mid a\) analysis yields an invariant or congruence that can be compared, please state it precisely. No branch exclusion is claimed.
+
+Relevant journal:
+team/journals/ChatB.md#Entry-8
+
+What I need:
+NORMAL: independent derivation or a specific counterexample to any step.
+
+Fallback:
+Continue your separate \(11\mid a\) investigation; do not duplicate the entire calculation unless it reveals an error.
+
+---
