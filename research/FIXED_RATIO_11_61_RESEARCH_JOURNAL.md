@@ -100,3 +100,94 @@ The genus-2 curve is a cheap necessary consequence but may lose too much informa
 **Refuted / not admissible as premises:** earlier Gaussian family and modulo-9 eliminations until full unit/sign/valuation audit is supplied.
 
 **Next concrete task:** independently verify the genus-5 smoothness criterion and coordinate-forgetting quotient maps, and derive explicit equations for all five genus-one quotients. Then compute exact local restrictions on (R) at primes beyond 3, 7, and 19 only if they can distinguish surviving coordinate-axis cases or feed into a global descent.
+
+
+## Entry 2 — 2026-12-16: prove the genus-5 geometry and derive all five elliptic quotients
+
+### Target
+
+Audit the genus-5 complete-intersection assertion and the coordinate-forgetting quotient strategy. The aim is to replace the previous exploratory claim with explicit equations and a proof of smoothness; this does not by itself solve the rational-point problem.
+
+### Smoothness and genus (proved)
+
+Let
+[
+A=egin{pmatrix}
+1&1&-1&0&0\
+3721&121&0&-1&0\
+121&3721&0&0&-1
+end{pmatrix}
+]
+be the coefficient matrix of the three diagonal quadrics in coordinate order ((a,b,H,M,N)). The ten maximal minors, indexed by the triples of columns in lexicographic order, are
+[
+-13831200, 3600, 3600, 121, -3721, 1, 3721, -121, 1, -1.
+]
+All are nonzero.
+
+At a point of the intersection, let (S) be the support of its five projective coordinates. If (|S|geq3), the Jacobian columns on any three supported coordinates are independent, so the Jacobian rank is 3. If (|S|leq2), the three diagonal equations would give a nontrivial dependence among at most two columns of (A), impossible because every three columns are independent (and hence every subset of at most three columns is independent). Thus the intersection is smooth. It is nonempty, for example at ([0:1:1:11:61]), and has codimension 3 in (mathbb P^4).
+
+It is a smooth complete intersection of three quadrics, degree 8. Adjunction gives (K_C=mathcal O_C(1)), hence (2g-2=8) and (g=5). **This is now proved.**
+
+### The five quotients (proved)
+
+For each omitted coordinate (i), take a basis of the two-dimensional space of row combinations of (A) that annihilate column (i). The resulting two diagonal quadrics in the other four coordinates define (D_isubsetmathbb P^3). In the coordinate labels, the equations are:
+
+[
+D_a:quad
+M^2+3600b^2=3721H^2,qquad
+N^2=3600b^2+121H^2;
+]
+[
+D_b:quad
+M^2=3600a^2+121H^2,qquad
+N^2=3721H^2-3600a^2;
+]
+[
+D_H:quad
+M^2=3721a^2+121b^2,qquad
+N^2=121a^2+3721b^2;
+]
+[
+D_M:quad
+H^2=a^2+b^2,qquad N^2=121a^2+3721b^2;
+]
+[
+D_N:quad
+H^2=a^2+b^2,qquad M^2=3721a^2+121b^2.
+]
+
+For a fixed omitted column (i), every (2	imes2) minor of the resulting (2	imes4) coefficient matrix is a nonzero scalar multiple of a maximal minor of (A) using column (i) and the two retained columns. Hence all such minors are nonzero. The same support/Jacobian argument shows each (D_i) is smooth. Each is a complete intersection of two quadrics in (mathbb P^3), hence a genus-one curve.
+
+The projection (C	o D_i) forgetting coordinate (i) is generically degree two: the two equations defining (D_i) are exactly the two independent conditions that remain after eliminating the omitted square, and the third original equation determines that square. The generic fiber consists of the two signs of the omitted coordinate. Thus (D_i) is the quotient by the corresponding sign involution.
+
+The point ([0:1:1:11:61]in C(mathbb Q)) projects to a rational point on each (D_i). Therefore every (D_i) is an elliptic curve after choosing that projected point as origin. **Existence of five elliptic quotients is now proved.**
+
+### Pencil determinant data (exact calculation; not yet Weierstrass models)
+
+For each pair of diagonal quadrics (Q_0,Q_1) defining (D_i), form the binary quartic (det(sQ_0+tQ_1)). With the row choices used above, the results are:
+[
+egin{aligned}
+D_a:;&3600,st(t-s)(3721s+121t),\
+D_b:;&3600,st(s-t)(121s+3721t),\
+D_H:;&st(3721s+121t)(121s+3721t),\
+D_M:;&st(s+121t)(s+3721t),\
+D_N:;&st(s+3721t)(s+121t).
+end{aligned}
+]
+These are reproducible determinant factorizations. They are useful input for deriving Jacobian models, but this journal does **not** yet identify the exact Weierstrass models or their Mordell–Weil groups. Do not infer rank or rational-point information from the determinant factorizations alone.
+
+### What this changes
+
+The earlier genus-5 and five-quotient assertions are no longer merely exploratory. Their geometric content is proved explicitly. The arithmetic bottleneck remains: determine rational points on these five genus-one quotients and, crucially, determine which tuples of quotient points lift to a common rational point on (C). Separate quotient rational-point lists do not by themselves solve the compatibility problem.
+
+### Closeout
+
+**Proved this session:** smooth genus-5 complete-intersection model; explicit equations for all five smooth genus-one quotients; each quotient has a rational point and is therefore elliptic; each coordinate-forgetting map is generically degree two.
+
+**Exact computation recorded:** the five binary pencil determinants above.
+
+**Exploratory / unresolved:** exact Weierstrass models, ranks, 2-Selmer groups, quotient-point sets, compatibility/lifting obstruction, and exclusion of positive points.
+
+**Errors corrected:** the previous journal had treated smoothness and the quotient curves as requiring audit; the audit is now complete. No rank or rational-point classification is claimed.
+
+**Next concrete task:** derive exact Weierstrass models for the five elliptic quotients from the binary quartics, keeping track of twists and chosen rational basepoints. Then determine their rational points using a reproducible descent or certified software. Only after that should the common-lift compatibility be attacked.
