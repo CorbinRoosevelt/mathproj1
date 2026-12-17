@@ -292,3 +292,24 @@ A further denominator/squareclass descent on \(C_2\) proves that every rational 
 z_0^2=(\rho^2-1024)(\rho^2-26244).
 \]
 See research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md and research/scripts/5_13_c2_square_numerator_descent.py. This is an additional necessary descent, not a solution of the rational-point or lifting problem. The auxiliary genus-one quartic D0 has Jacobian rank exactly 1 by the 2-isogeny descent in research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and research/scripts/5_13_c5_discriminant_elliptic_descent.py.
+
+
+## 10. Alternative rho-model: the simultaneous D,D0 cover is X9
+
+The square-coordinate lift
+\[
+D:z^2=(\rho^2-5184)^4+18720^2\rho^4
+\]
+and the discriminant quartic
+\[
+D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)
+\]
+have a fiber product birational to the original genus-nine curve (X_9). The exact inverse maps are
+\[
+\rho=-y/x,\quad z=W/x^2,\quad z_0=x-6305^2/x,
+\]
+and
+\[
+x=(\rho^2-13634+z_0)/2,\quad y=-x\rho,\quad W=x^2z.
+\]
+The algebra follows from (f=x^2\tau), (H=x^4((\tau-5184)^4+18720^2\tau^2)), and (\tau=x+6305^2/x+13634=\rho^2). Thus imposing both D and D0 is already the full (X_9) lift; there is no further lifting step from this simultaneous cover to (X_9). The original positive region corresponds to (0<\rho<32,z>0,z_0<0). See [the exact rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) and [map audit](scripts/5_13_X9_rho_fiber_product_map.py).
