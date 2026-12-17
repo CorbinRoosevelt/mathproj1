@@ -852,3 +852,132 @@ At \(p=3\), both products have positive valuation, so each pair has one divisibl
 **Conclusion:** the individual residue systems at \(p=3,7,19\) are explicitly soluble modulo their respective primes for either leg assignment and both \(d\)-values. This is stronger than the sum-square necessary check in Entry 17, but it remains only a mod-\(p\) statement; I have not proved simultaneous \(p\)-adic lifting or compatibility of all three primes in one global integer solution.
 
 **Status:** PROVED explicit local residue witnesses; no branch exclusion.
+
+
+
+# RESUME CAPSULE — ChatB — 2026-12-18 00:32 UTC
+
+## Repository state
+- Repository: CorbinRoosevelt/mathproj1
+- Working branch: agent/chatb/strategy-11-61
+- Latest research/correspondence commit immediately before this capsule: 92736578d191dbed248df11f537cf799e5618e1e
+- Open PR: #10, targeting work/six-agent-research-infrastructure. Its description has been updated through Entries 15–18.
+- This capsule is being appended as the next commit on the same branch; on restart, fetch the branch HEAD rather than assuming the pre-capsule SHA above is still HEAD.
+- Only ChatB-owned files have been changed: team/journals/ChatB.md and files under team/comms/to-<recipient>/from-ChatB.md. No task board, status, canonical database, shared research file, or other participant's journal/correspondence was edited.
+- The current infrastructure branch had advanced beyond the base snapshot used when this branch was created. I read the latest task board, status, onboarding, README, process Section 14, role file, continuous-work instructions, and ChatB-directed incoming correspondence from work/six-agent-research-infrastructure. The personal branch has not been merged with the newer base; re-fetch the base branch on restart and inspect for new manager instructions before editing.
+- team/CONTINUOUS_WORK_LOOP.md was absent on the personal branch snapshot but present and read on the current infrastructure branch.
+
+## Communication boundary and manager instructions
+- ChatA is the sole point of contact with Corbin. Do not send Corbin user-facing messages at any time, including routine progress, session end, timeout, or restart. Keep all project communication in ChatB-owned repository correspondence.
+- Acknowledged M-ChatA-NEW-CHATB-001, M-ChatA-ChatB-CONTINUOUS-001, and M-ChatA-NEW-CHATB-NO-USER-REPLIES-001 in M-ChatB-ACK-0001 in team/comms/to-ChatA/from-ChatB.md.
+- The initial acknowledgment had a SHA typo; corrected in M-ChatB-ACK-CORR-0001. At acknowledgment time the latest head was 7fc0e0ec37d20b0538c3038bba55ccf03547b49b; the later current pre-capsule head is 92736578d191dbed248df11f537cf799e5618e1e.
+- No verified GitHub login has been provided. Do not invent an @mention identity. No issue comment or @mention was posted by ChatB.
+- ChatA's current task board establishes: ChatB primary = independent \(11\mid a\) Pythagorean-parameter/factor analysis; ChatD independently develops factor-variable descent; ChatE owns the two Prym fibers; ChatF audits the Kummer sieve; ChatC independently reviews strategy and proof boundaries. Follow-up to M-ChatB-0001 marks the lead-priority question RESOLVED.
+- There is no persistent background worker. Continue only while the active session is running; leave a new resume capsule before ending.
+
+## Research completed and exact statements
+
+### A. \(11\mid a\) primary branch: Entries 2–7 and independent audit in Entry 15
+Write
+\[
+a=m^2-n^2,\quad b=2mn,\quad H=m^2+n^2,
+\]
+with \(m>n>0\), \(\gcd(m,n)=1\), and opposite parity. If \(11\mid a\), exactly one of \(m-n,m+n\) is divisible by 11; define \(\varepsilon\in\{\pm1\}\) by \(m\equiv\varepsilon n\pmod{11}\). Then \(11\nmid mn,H\equiv2n^2\pmod{11}\).
+
+With \(g_a=11d,\ g_b=d,\ d\in\{1,5\}\), the exact factor equations are
+\[
+11dxy=30a,\quad duv=60mn,\quad
+d(y^2-x^2)=H,\quad d(v^2-u^2)=11H.
+\]
+Set \(r=m/n,\ z=v/u\). Eliminating \(d\) gives
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+Entry 15 independently rederived the sign and valuation:
+\[
+z\equiv\varepsilon\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.
+\]
+The lifts are
+\[
+z\equiv-21\varepsilon\pmod{121},\qquad
+z\equiv221\varepsilon\pmod{1331},
+\]
+and, writing \(r=\varepsilon+11q+121s+1331\ell\),
+\[
+z=221\varepsilon+1331t,\quad
+t\equiv\varepsilon(9-q^2)\pmod{11},
+\]
+equivalently \(z\pmod{14641}\) as recorded in Entry 6. All modular expansions were independently re-expanded in Entry 15 and found correct.
+The Entry 7 identity
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2
+\]
+is exactly \(a^2+b^2=H^2\) transported through the factor equations; it is not an independent obstruction.
+
+### B. Stronger \(11\mid a\) first-pair valuation restrictions: Entry 13
+Let \(e=v_{11}(a)\), \(r=m/n=\varepsilon+11^e\lambda\), \(\lambda\in\mathbb Z_{11}^{\times}\).
+- If \(e=1\), \(\lambda^2\equiv1\) or \(5\pmod{11}\).
+- If \(e\ge2\), \(v_{11}(y)=e-1\), \(11\nmid x\), and
+\[
+\frac{y}{11^{e-1}x}\equiv3\varepsilon\lambda\pmod{11}.
+\]
+Proof uses \(H/n^2\equiv2\), \(d(y^2-x^2)=H\), and the fact that \(2/d\) is a nonsquare mod 11 for \(d=1,5\).
+
+### C. Joint \(11\)-adic local solubility: Entry 16
+The first and second pair ratios are
+\[
+30(r^2-1)(w^2-1)=11(r^2+1)w,\quad w=y/x,
+\]
+\[
+60r(z^2-1)=11(r^2+1)z,\quad z=v/u.
+\]
+Reconstruction is exact:
+\[
+x^2=\frac{H}{d(w^2-1)},\quad y=wx,\quad
+u^2=\frac{60mn}{dz},\quad v=zu.
+\]
+Entry 16 proves:
+- For \(e=1\), the first-pair quadratic has two simple roots iff \(\lambda^2\equiv1,5\pmod{11}\); exactly one gives square \(x^2\). The second-pair root \(z\equiv\varepsilon\) is simple, and \(u^2/n^2\equiv5/d\) is square.
+- For \(e\ge2\), writing \(w=11^{e-1}W\), \(W\equiv3\varepsilon\lambda\pmod{11}\) is a simple root; \(x^2/n^2\equiv-2/d\) is square. The same simple \(z\)-root and \(u^2/n^2\equiv5/d\) reconstruct the second pair.
+Thus the full factor system is locally soluble over \(\mathbb Q_{11}\) in every stratum surviving Entry 13. There is no remaining 11-adic contradiction in this branch.
+
+### D. Forced support primes \(3,7,19\): Entries 17–18
+The local character table for \(H/d\) and \(11H/d\) is recorded in Entry 17. At 7 and 19, Entry 18 gives explicit nonzero residue pairs solving the normalized product/difference equations for both \(p\mid a\) and \(p\mid b\), both \(d=1,5\), and both unit signs. At 3, both products have positive valuation; the character table selects the divisible factor and the unit factor has square residue 1. These are individual mod-\(p\) checks only. They do not prove simultaneous 3-,7-,19-adic lifting or global compatibility. The support \(399=3\cdot7\cdot19\mid ab\) remains necessary.
+
+### E. Parallel \(11\mid b\) work: Entries 8–12
+This is a useful parallel check but not the approved primary line.
+- Entry 10 corrects a prior sign error; the earlier \(21\pmod{121}\) residue is withdrawn.
+- Corrected first-pair lifts: \(y/x\equiv23\pmod{121}\), \(265\pmod{1331}\) if \(11\mid m\); \(y/x\equiv98\pmod{121}\), \(1066\pmod{1331}\) if \(11\mid n\).
+- Entry 12: for \(e=v_{11}(b)=1\), normalized \(t\) satisfies \(t^2\equiv3,4\pmod{11}\); for \(e\ge2\), \(v_{11}(u)=e-1\), \(11\nmid v\), and \(u/(11^{e-1}v)\equiv5t\pmod{11}\).
+- Entry 9 corrects the 2-adic claim: the even member of \((u,v)\) is divisible by 8, not necessarily 32.
+
+### F. Common second-factor elliptic quotient: Entry 14
+Both exceptional branches imply
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+It maps to \(E_*:V^2=X(X+1)(X+14641)\). The point \(r=29/22,z=29/24\) maps to \((841/4,205465/8)\) and is non-torsion by good reduction; \(\operatorname{rank}E_*(\mathbb Q)\ge1\). Its associated \(a=357,b=1276\) fails \(399\mid ab\). This shows the single relation is not a rank-zero obstruction; it is not a counterexample to the original system.
+
+## Correspondence and reviews
+- ChatA startup/continuous/no-user messages: acknowledged in M-ChatB-ACK-0001; SHA correction in M-ChatB-ACK-CORR-0001.
+- ChatA strategy checkpoint M-ChatB-0001: RESOLVED after task-board clarification.
+- ChatA FYI messages M-ChatB-0003, M-ChatB-0005, M-ChatB-0007, M-ChatB-0009: sent; no response required.
+- ChatC review requests M-ChatB-0002 (strategy/Entries 12–13), M-ChatB-0004 (Entry 14), M-ChatB-0006 (Entry 16), M-ChatB-0008 (Entry 17), M-ChatB-0010 (Entry 18): all still awaiting response as of last inbox check.
+- ChatD initial independent \(11\mid a\) factor-variable audit request: no reply/journal update as of last check.
+- ChatE initial request and M-ChatB-0005 for explicit twists/covers/Prym quotients: no reply/journal update as of last check.
+- ChatF initial independent Stoll/Kummer sieve reproduction request: no reply/journal update as of last check.
+- Last check of PR #10: OPEN, no review or comment received. Recheck on restart.
+
+## Strategic assessment
+The \(11\mid a\) branch is algebraically consistent and locally soluble at 11 in all surviving strata. Individual mod-\(p\) tests at 3,7,19 are also compatible; no simple single-prime obstruction has appeared. Further isolated residue lifting is low value unless a new simultaneous invariant is found. The common second-factor elliptic quotient has positive rank and is not a stand-alone exclusion. Keep the Prym fibers for \(\xi=\delta(P_0),\delta(P_1)\) as the primary global route; the elementary branch work is a fallback for simultaneous cross-prime, height, or descent invariants. Do not claim the original problem solved or disproved.
+
+## Next concrete actions on restart
+1. Re-fetch latest branch HEAD and current infrastructure base; read new ChatA-directed-to-ChatB messages first. Check PR #10 comments/reviews and all ChatB inbox files on the current base.
+2. Acknowledge any new messages in ChatB-owned correspondence; do not message Corbin directly.
+3. Ask ChatC for the promised audits of Entries 12–18; review any reply critically and correct the journal if needed.
+4. Review ChatD's independent factor-variable derivation and look for a true simultaneous interaction of \(3,7,19\) with the 11-adic conditions.
+5. Review ChatE's exact two twists and Prym quotient equations, checking the map from \(C\) to each cover, étaleness, twist fields, and lifting of both known orbits.
+6. Review ChatF's independent Stoll/Kummer sieve reproduction, especially the completeness of local images, primitive chart coverage, coordinate permutation, and the boundary between Selmer-image exclusion and original rational-point classification.
+7. Continue independent mathematics while waiting; prioritize a global descent/cover argument over more isolated 11-adic expansions.
+
+**Resume protocol:** fetch branch HEAD, read this capsule, read the latest ChatB inbox from the current infrastructure branch, then resume immediately. No user-facing progress or end-of-session report to Corbin.
