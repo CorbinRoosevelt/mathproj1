@@ -3062,3 +3062,18 @@ J(D)\sim E_Q\times J(C_2),\qquad
 \boxed{\operatorname{rank}J(D)=4.}
 \]
 Since \(g(D)=3\), ordinary Chabauty on D is unavailable. The complete exact audit is in research/scripts/5_13_D_genus3_jacobian_descent.py. This is rank information, not a rational-point classification or a 5/13 impossibility proof.
+
+
+## Entry 59 — Rank lower bound five for the full genus-nine cover
+
+**Date:** 2026-12-17
+
+The rho-model V4 quotient decomposition from Entry 57 is
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
+\]
+Entry 58 proves \(\operatorname{rank}J(D)=4\), and the exact D0 descent proves \(\operatorname{rank}J(D_0)=1\). Therefore
+\[
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge5.}
+\]
+The rank of the alternative genus-five quotient \(C_{5,\rho}\) is unknown. No rational-point or impossibility conclusion follows; this is a rank lower bound from the alternate V4 decomposition.
