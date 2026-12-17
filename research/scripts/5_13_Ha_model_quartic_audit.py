@@ -106,8 +106,8 @@ q4b = [r(-121, 5184), k(), r(1)]
 p4_monic = pmul(q4a, q4b)
 
 # Non-rational pairing of p3 over Q(sqrt(3842)).
-q3_plus = [r(7381, 219600), k(F(-11, 1830)), r(1)]
-q3_minus = [r(7381, 219600), k(F(11, 1830)), r(1)]
+q3_plus = [r(7381, 219600), k(0, F(-11, 1830)), r(1)]
+q3_minus = [r(7381, 219600), k(0, F(11, 1830)), r(1)]
 assert pmul(q3_plus, q3_minus) == p3_monic
 assert pmul(q4a, q4b) == p4_monic
 
