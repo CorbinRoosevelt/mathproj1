@@ -161,3 +161,52 @@ Do not treat the earlier Family I/II square-class assertions or their modulo-9 e
 - M-214, the fixed \(7/25\) case, is a useful methodological comparison: it converts a rational-diagonal condition into linked rational points on an elliptic curve, then uses a certified Mordell–Weil group and height bounds. No analogous curve/rank computation has yet been completed for this ratio.
 - The central [fixed-ratio ledger](FIXED_RATIO_LEDGER.md) records the \(11/61\) exception and its current open status.
 - The global research priority remains the universal master-tuple E1 obstruction; the 11/61 slice is an auxiliary fixed-ratio problem and does not change that priority.
+
+
+## 7. Genus-five curve and its five elliptic quotients
+
+The projective closure of (R) in coordinates ([a:b:H:M:N]) is the intersection of the three diagonal quadrics with coefficient matrix
+[
+A=egin{pmatrix}
+1&1&-1&0&0\
+3721&121&0&-1&0\
+121&3721&0&0&-1
+end{pmatrix}.
+]
+Its ten (3\times3) minors are
+[
+-13831200,\ 3600,\ 3600,\ 121,\ -3721,\ 1,\ 3721,\ -121,\ 1,\ -1,
+]
+all nonzero. At a point of the curve, if at least three coordinates are nonzero, the corresponding Jacobian columns have rank 3. If at most two coordinates are nonzero, the diagonal equations would give a dependence among at most two columns of (A), which is impossible. Thus the intersection is smooth. It is nonempty, for example at ([0:1:1:11:61]), and is a smooth complete intersection of three quadrics in (mathbb P^4). Its degree is 8; adjunction gives (K_C=\mathcal O_C(1)), so (2g-2=8) and (g=5).
+
+For each coordinate, forgetting that coordinate gives a degree-two quotient by its sign involution. The five quotient curves in (mathbb P^3) are:
+[
+D_a:\quad M^2+3600b^2=3721H^2,\quad N^2=3600b^2+121H^2;
+]
+[
+D_b:\quad M^2=3600a^2+121H^2,\quad N^2=3721H^2-3600a^2;
+]
+[
+D_H:\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2;
+]
+[
+D_M:\quad H^2=a^2+b^2,\quad N^2=121a^2+3721b^2;
+]
+[
+D_N:\quad H^2=a^2+b^2,\quad M^2=3721a^2+121b^2.
+]
+For each quotient, every (2\times2) minor of its diagonal coefficient matrix is a nonzero scalar multiple of one of the ten maximal minors of (A). The same support/Jacobian argument proves each quotient smooth. Each is a smooth intersection of two quadrics in (mathbb P^3), hence genus one. The rational point ([0:1:1:11:61]) on (C) projects to a rational point on every quotient, so all five are elliptic curves over (mathbb Q) after choosing basepoints.
+
+For the two quadrics (Q_0,Q_1) in each quotient, the binary pencil determinants are:
+[
+egin{aligned}
+D_a:&\quad 3600st(t-s)(3721s+121t),\\
+D_b:&\quad 3600st(s-t)(121s+3721t),\\
+D_H:&\quad st(3721s+121t)(121s+3721t),\\
+D_M:&\quad st(s+121t)(s+3721t),\\
+D_N:&\quad st(s+3721t)(s+121t).
+end{aligned}
+]
+These determinant factorizations are exact input for the next Jacobian-model calculation. They are not, by themselves, a Mordell–Weil computation or a rational-point classification. In particular, no rank, Selmer group, or common-lift obstruction is claimed here.
+
+The five quotient curves are a genuine geometric reduction, but their rational points must be made compatible: rational points on the five quotients separately need not lift to one common point of the genus-five curve.
