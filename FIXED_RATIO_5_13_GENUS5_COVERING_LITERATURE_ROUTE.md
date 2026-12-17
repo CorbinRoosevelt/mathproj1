@@ -444,7 +444,7 @@ The literature is being used as a source of constructions and exact lemmas, not 
 
 **Not proved:** that any auxiliary curve has rank at most one over \(\mathbb Q(i)\); that the covering Selmer sets are small; that the relevant twists have rational points; or that the original positive 5/13 system is impossible.
 
-**Next concrete task:** enumerate the remaining root pairings and compute certified rank bounds for their four auxiliary elliptic curves over the associated factorization fields, beginning with the \(\mathbb Q(i)\) pairing above. No Magma.
+**Next concrete task (superseded by §11):** construct the five quotient maps and Kummer functions, compute the three distinct quotient-curve 2-Selmer groups, and determine \(H_0,H_1,H'_0\). Defer the remaining root-pairing and Prym rank computations until the surviving Selmer-image classes are known. No Magma.
 
 
 ## 11. Corrected Stoll execution order (2026-12-17)
