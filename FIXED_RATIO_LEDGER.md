@@ -151,9 +151,9 @@ Writing \(b=2c\), the two factorizations give squarefree parameters \(d,d'\mid15
 5H=d(x^2+y^2),\quad b=2dxy/3;\qquad
 10H=d'(u^2+v^2),\quad a=d'uv/3,
 \]
-where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\) and coprimality leave six necessary pairs
+where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\) and coprimality leave six pairs; a further modulo-\(3\) argument eliminates \((d,d')=(1,1)\). Five necessary branches remain:
 \[
-(d,d')\in\{(1,1),(1,5),(3,3),(3,15),(5,1),(15,3)\}.
+(d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
 \]
 This is a partial branch reduction, not an exclusion. Full derivation: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
 
