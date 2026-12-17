@@ -354,3 +354,72 @@ The quotient Jacobians are not all rank zero: two have positive rank. Their rati
 **Unresolved:** exact elliptic ranks; rational-point sets; simultaneous lift compatibility; exclusion or construction of a positive point on (C).
 
 **Next concrete task:** compute certified Mordell–Weil ranks and generators for (E_{ab},E_H,E_{MN}), preferably by a transparent 2-descent. In parallel, express the five lifting square classes on the elliptic models and test whether the common-lift condition yields a finite covering obstruction. If the Jacobian rank is 4, pursue Chabauty; if it is at least 5, investigate quadratic Chabauty or a Mordell–Weil sieve instead.
+
+
+## Entry 5 — 2026-12-16: determine the torsion subgroup of (E_H)
+
+### Target
+
+The rank of (E_H) is the remaining unknown in the possible rank-four Chabauty scenario. First determine its rational torsion exactly, so that the obvious boundary points on (D_H) can be identified.
+
+### An explicit order-four point (proved)
+
+On
+[
+E_H:y^2=x(x-14641)(x+13831200),
+]
+the point
+[
+P=(464882,1729825922)
+]
+satisfies the equation. The curve in the form (y^2=x^3+A x^2+B x) has
+[
+A=13831200-14641=13816559,qquad
+B=-14641cdot13831200.
+]
+The exact tangent slopes at (P) give:
+[
+2P=(14641,0).
+]
+Thus (P) has order four. The point (Q=(0,0)) is a distinct point of order two and is not (2P), so (langle P,Qanglecongmathbb Z/4mathbb Z	imesmathbb Z/2mathbb Z) has order eight.
+
+### Upper bound for rational torsion (proved)
+
+The discriminant of the displayed model is
+[
+Delta=2^{14}3^4 5^4 11^8 17^2 61^8 113^2.
+]
+Thus (7,13,19,23,29,31) are good primes. Exact finite-field counts are:
+[
+egin{array}{c|rrrrrr}
+p&7&13&19&23&29&31\hline
+#E_H(mathbb F_p)&8&16&16&16&32&40.
+end{array}
+]
+These counts were obtained by the exact formula
+[
+#E(mathbb F_p)=p+1+sum_{xinmathbb F_p}
+left(rac{x(x-14641)(x+13831200)}pight),
+]
+with the Legendre symbol interpreted as zero when the argument is zero.
+
+For each prime (ell), choose two good reduction primes among this list that are different from (ell). The gcd of the corresponding group orders can be taken to be 8 (for (ell=7), use 13 and 31; for (ell=13), use 7 and 19; for (ell=19), use 7 and 13; for other (ell), use 7 and 13). The prime-to-(p) injectivity of reduction therefore shows that every (ell)-primary rational torsion subgroup has order dividing 8. Hence the full rational torsion order divides 8.
+
+Combining with the subgroup of order eight:
+[
+oxed{E_H(mathbb Q)_{m tors}cong
+mathbb Z/4mathbb Z	imesmathbb Z/2mathbb Z.}
+]
+
+### Consequence and limitation
+
+The eight obvious rational points on (D_H) arising from the two coordinate axes are consistent with this torsion subgroup. If (operatorname{rank}E_H(mathbb Q)=0), they would exhaust (D_H(mathbb Q)), which would immediately exclude a point with both (a,b
+e0). But the rank has **not** been proved to be zero. Torsion classification alone does not exclude non-torsion rational points.
+
+### Closeout
+
+**Proved this session:** exact order-four point on (E_H); exact torsion subgroup (mathbb Z/4	imesmathbb Z/2); exact good-prime point counts used for the torsion bound.
+
+**Unresolved:** (operatorname{rank}E_H(mathbb Q)), and therefore whether (D_H(mathbb Q)) contains non-boundary points.
+
+**Next concrete task:** compute a certified upper bound for (operatorname{rank}E_H(mathbb Q)), preferably via explicit 2-isogeny descent or full 2-descent. Rank zero would close the original 11/61 problem immediately; a positive rank would require the common-lift conditions from Entry 4.
