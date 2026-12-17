@@ -49,15 +49,29 @@ The two factorizations yield squarefree parameters \(e,e'\in\{1,5\}\). Modulo \(
 
 **Evidence.** Full two-branch derivation and descent: [M-215 proof](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The arithmetic branch identities, local residue exclusions, point counts, and rational-point substitutions were independently checked and recorded in [the research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
-## M-211 — attempted exclusion of the fixed edge/body-diagonal ratio 4/5 (withdrawn)
+## M-211 — exclusion of the fixed edge/body-diagonal ratio 4/5
 
-**Claim status:** withdrawn; the former proof does not establish the \(4/5\) exclusion.
+**Theorem.** No perfect cuboid has edge-to-space-diagonal ratio \(4/5\).
 
-**Audit.** The initial reduction infers \(5\nmid k\) from the false assertion that \(-1\) is a nonsquare modulo \(5\). In fact \(2^2\equiv-1\pmod5\). Thus the subsequent claim that exactly one of the other edges is divisible by \(5\), and the resulting two-Pythagorean-triples/quartic reduction, are not established for every hypothetical cuboid. The elliptic descent only analyzes the quartic conditional on that missing reduction.
+**Proof.** The exact simultaneous-square system is
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+16b^2,\quad N^2=16a^2+25b^2.
+\]
+Factoring both weighted-square identities gives common squarefree parts \(d,d'\mid15\). Modulo \(16\) and coprimality leave six pairs. Modulo \(3\) eliminates \((1,1)\) and all pairs with \(3\mid d\), leaving only \((1,5)\) and \((5,1)\). In these two branches exactly one of \(a,b\) is divisible by \(5\), and \(5\nmid H\).
 
-**Status:** withdrawn. The \(4/5\) case remains open pending a repaired reduction.
+The remaining face diagonals yield two primitive Pythagorean triples with common hypotenuse. Euclid parametrization in both parity cases gives a rational solution with \(p>1\) of
+\[
+q^2=25p^4+14p^2+25.
+\]
+A hand-checked 2-isogeny descent on \(E:y^2=x(x-64)(x+36)\) proves rank zero and determines all eight rational points; none maps back with \(p>1\). This contradiction proves the theorem.
 
-**Evidence.** [Annotated former attempt](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md), [audit script](../scripts/m211_fixed_4_5_ratio_audit.py), and [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+**Status:** hand_proof_in_scope.
+
+**Audit history.** The original M-211 proof attempt is withdrawn: its initial assertion that \(-1\) is a nonsquare modulo \(5\) was false. The quartic reduction is now justified for the only two surviving branches by the independent complete branch analysis; the original invalid step is not used.
+
+**Evidence.** [Full two-factor proof and elliptic descent](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [exact residue/point-count audit script](../scripts/m211_fixed_4_5_ratio_audit.py), [annotated former attempt](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md), and [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+
+**Scope.** This is a fixed-ratio exclusion only; the unrestricted perfect-cuboid problem remains open.
 
 
 ## M-204 — two-rotation genus-five family: no nondegenerate function-field sections
