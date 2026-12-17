@@ -4,7 +4,7 @@ The three quotient Jacobians (E_{ab},E_{MN},E_H) all have explicit non-torsion r
 \[
 7\leq\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\leq9.
 \]
-The exact rank of E_H remains undetermined. Ordinary Chabauty is ruled out by the lower bound. These are not full Selmer computations; exact ranks and simultaneous lifting remain unresolved. Details and script are in the [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) and [companion note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+The exact rank of E_H remains undetermined. Ordinary Chabauty is ruled out by the lower bound. These are not full Selmer computations for E_H; its exact rank and the simultaneous lifting obstruction remain unresolved. Details and script are in the [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) and [companion note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
 
 ## 11/61 fixed-ratio research update
 
@@ -12,7 +12,7 @@ The persistent [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) n
 \[
 \operatorname{Jac}(C)\sim_{\mathbb Q}E_{ab}^{2}\times E_H\times E_{MN}^{2},
 \]
-and the five omitted-coordinate square conditions required for lifting quotient points. The Jacobian rank is now bounded between 7 and 9. The fixed-ratio case remains open: exact ranks and common-lift compatibility have not been determined.
+and the five omitted-coordinate square conditions required for lifting quotient points. The Jacobian rank is now bounded between 7 and 9. The fixed-ratio case remains open: the exact rank of E_H and common-lift compatibility have not been determined.
 
 ## 11/61 fixed-ratio research journal
 
