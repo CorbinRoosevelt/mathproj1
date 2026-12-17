@@ -338,7 +338,7 @@ For each of the nine ordered coprime pairs
 \[
 (d,e)\in\{(1,1),(1,5),(1,13),(1,65),(5,1),(5,13),(13,1),(13,5),(65,1)\}
 \]
-and both signs \(\delta\), I tested the full projective two-quadric system (8-I) and (8-II). A \(p\)-adic point would give a primitive projective solution; because \(d,e\) are squarefree, \(r,u\) cannot both be divisible by \(p\), so the two charts \(r=1\) and \(u=1\) are exhaustive.
+and both signs \(\delta\), I tested the full projective two-quadric system (8-I) and (8-II). The pencil quartics have four distinct roots: the only possible collision of the two finite nonzero roots would require \(tq=-5184\), whereas \(tq=4225\). Thus these are smooth genus-one intersections of two quadrics. A \(p\)-adic point gives a primitive projective solution. If \(p\mid r,u\), the two equations and squarefreeness of \(d,e\) force \(p\mid s,v\) as well, contradicting primitiveness. Hence at least one of \(r,u\) is a unit, and the two charts \(r=1\) and \(u=1\) are exhaustive.
 
 Exact residue enumeration modulo \(2^5=32\) and \(97^2=9409\) shows that, for **each** of the two cases and **each** sign, the four pairs
 \[
