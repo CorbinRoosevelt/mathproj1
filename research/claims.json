@@ -29,9 +29,9 @@
     {
       "id": "M-216",
       "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 5/13.",
-      "status": "hand_proof_in_scope",
-      "scope": "Fixed-ratio exclusion only: the ratio 5/13 is impossible. Together with the elementary square-gap argument, every feasible reduced ratio 5/n is excluded. No conclusion is made for the unrestricted perfect-cuboid problem.",
-      "evidence": "A hypothetical 5/13 solution yields tau=rho^2 with 0<rho<32 by the exact square-coordinate descent. The rational discriminant of the C5 lift gives z0^2=(rho^2-1024)(rho^2-26244). Multiplying with z^2=Q(rho^2) yields a rational point on eta^2=Q(t)(t-1024)(t-26244) with 0<t<1024. Its reciprocal quotient maps to E:y^2=x^3+704545920^2*x with x=780420096*(1-37636/u), u=(t+5184)^2/t, so the interval forces x>0. This E is Q-isomorphic to Y^2=X^3+X, which has rank zero and rational points exactly O,(0,0), contradiction. Exact proof and arithmetic script are in FIXED_RATIO_5_13_IMPOSSIBILITY.md and research/scripts/5_13_G2_rankzero_obstruction.py.",
+      "status": "open",
+      "scope": "Fixed-ratio exclusion only. The ratio 5/13 remains an open target; no conclusion is made for other ratios or the unrestricted perfect-cuboid problem.",
+      "evidence": "The exact reduction and square-coordinate descent give tau=rho^2 with 0<rho<32 and the discriminant condition z0^2=(rho^2-1024)(rho^2-26244). Their product yields the genus-two curve eta^2=Q(t)(t-1024)(t-26244), 0<t<1024. Its reciprocal quotient maps to E_130:y^2=x^3+130^2*x, which has exact rank 2 by a 2-isogeny descent. The quotient interval is 0<x<144; rational quotient points exist there, so the quotient rank does not obstruct the problem. The rational lift back to the genus-two curve remains unresolved.",
       "depends_on": [],
       "source_files": [
         "M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md",
@@ -42,12 +42,16 @@
         "research/scripts/5_13_squarefree_cover_local_sieve.py",
         "research/scripts/5_13_shared_jacobian_audit.py",
         "research/scripts/5_13_E0_isogeny_descent.py",
-        "FIXED_RATIO_5_13_IMPOSSIBILITY.md",
-        "research/scripts/5_13_G2_rankzero_obstruction.py",
         "research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md",
-        "research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md"
+        "research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md",
+        "FIXED_RATIO_5_13_IMPOSSIBILITY.md",
+        "research/scripts/5_13_G2_elliptic_quotient_rank2.py"
       ],
-      "gaps": []
+      "gaps": [
+        "Determine the rational points on eta^2=Q(t)(t-1024)(t-26244) in 0<t<1024, including the rational lifting condition from E_130.",
+        "Reinstate the original primitive gcd and forced-support constraints, or prove the genus-two interval has no rational points.",
+        "No proof of nonexistence or existence for ratio 5/13 is currently established."
+      ]
     },
     {
       "id": "M-214",
