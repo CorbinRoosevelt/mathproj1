@@ -155,7 +155,7 @@ where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients
 \[
 (d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
 \]
-This is a partial branch reduction, not an exclusion. Full derivation: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
+This is a partial branch reduction, not an exclusion. The four branches with one squarefree parameter divisible by (5) force exactly one of (a,b) divisible by (5). The remaining ((3,3)) branch forces (5mid H) and a soluble condition ((u/x)^4equiv21pmod{25}); no 5-adic contradiction has been obtained. Full derivation and audit: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
 
 **Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case remains open. The former quartic has not been shown to cover all six branches.
 ## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
