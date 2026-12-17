@@ -3250,3 +3250,23 @@ Their modulo-8 conditions are compatible, so this session does not close \(11/61
 **Errors corrected:** an initial attempted mod-8 conclusion incorrectly assumed the two gcds always agree. The prime 11 is an exceptional common factor in exactly one gcd when it divides the corresponding leg; that case is now explicitly retained.
 
 **Next concrete task:** analyze the \(11\mid a\) and \(11\mid b\) branches using their exact relations and the forced support \(399\mid ab\). Do not claim closure until both branches are eliminated.
+
+
+## Entry 65 — 2026-12-17: refine the two exceptional branches using \(H\equiv1\pmod4\)
+
+Every prime divisor of the hypotenuse \(H\) of a primitive Pythagorean triple is \(1\pmod4\): a prime \(p\equiv3\pmod4\) dividing \(H\) would divide both legs. Hence \(H\equiv1\pmod4\).
+
+Also, the even leg \(b\) is divisible by 4, so the factorization relation \(g_buv=30b\) gives \(v_2(uv)\ge3\), strengthening the earlier \(v_2(uv)\ge2\).
+
+These facts fix the parity orientation in the remaining branches:
+
+- If \(11\mid a\), then \(H=d(y^2-x^2)\), with \(d\in\{1,5\}\equiv1\pmod4\). Since \(v_2(xy)=1\), the condition \(H\equiv1\pmod4\) forces \(x\) even. Then \(y^2-x^2\equiv5\pmod8\), so \(v^2-u^2\equiv7\pmod8\), forcing \(v\) even; in fact \(8\mid v\).
+- If \(11\mid b\), then \(H=d(v^2-u^2)\). Since \(v_2(uv)\ge3\), \(H\equiv1\pmod4\) forces \(u\) even. Then \(v^2-u^2\equiv1\pmod8\), so \(y^2-x^2\equiv3\pmod8\), forcing \(y\) even.
+
+The audit script now uses the stronger divisibility-by-eight condition for the even member of \(u,v\). This refines the unresolved branches but does not eliminate them.
+
+**Proved:** \(H\equiv1\pmod4\), \(4\mid b\), and the stated even-variable orientations in each exceptional branch.
+
+**Unresolved:** the global arithmetic of either \(11\)-divisible branch.
+
+**Next task:** retain these parity orientations while deriving a smaller quotient or a local/global descent for the remaining branch equations.
