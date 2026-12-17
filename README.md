@@ -627,3 +627,13 @@ The implementation-level literature supplement has been reconciled against the f
 
 
 - [M-189: gap-variable linked quadratic norms](M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable equations for a primitive cuboid, three difference-of-squares identities, and two algebraically linked norms in Z[√−2]. Exploratory only: the norms are dependent, common factors are not excluded, and no descent or nonexistence conclusion is claimed.
+
+
+## 5/13 — literature-guided genus-five covering route
+
+The exact simultaneous-square curve is now birationally expressed as a fiber product of two coprime quartics over Q:
+\[
+Y_1^2=(z^2+121)(121z^2+1),\qquad
+Y_2^2=(61z^2+120z+61)(61z^2-120z+61).
+\]
+Both quartics factor into quadratics over Q(i) under a useful root pairing. The four resulting auxiliary genus-one curves have two distinct Jacobians, explicitly recorded with exact binary-quartic invariants. This opens the covering-collection / elliptic-Chabauty method of González-Jiménez (2015); Stoll's diagonal genus-five Prym method is a fallback. This is a new exact model, not a 5/13 exclusion. Full derivation and the no-loop protocol: [literature route note](FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact audit: [Python script](research/scripts/5_13_genus5_fiber_product_audit.py). The 5/13 case remains open.
