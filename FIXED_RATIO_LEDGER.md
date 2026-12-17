@@ -336,12 +336,24 @@ The three remaining \(E_H\) representative coverings \(d=5,22,110\) pass the exa
 ### 5.3 [WITHDRAWN] Earlier E130 quotient attempt
 
 The following attempted closure is withdrawn and must not be cited. It identified the elliptic curve
-[
-E:y^2=x^3+704545920^2x
-]
-with (Y^2=X^3+X), but (704545920=130cdot2328^2), so the correct twist is (Y^2=X^3+130^2X), which has rank two. The claimed positive-x contradiction is invalid. The reciprocal quotient map and the reduction to the genus-two curve remain valid, but this attempted rank-zero argument proves no exclusion.
 
-The independent replacement proof is recorded below and in FIXED_RATIO_5_13_IMPOSSIBILITY.md. Its terminal elliptic curve is a different curve, (E_H:y^2=x(x-25)(x+144)), and it does not use the false twist identification.
+    E: y^2 = x^3 + 704545920^2 x
+
+with the rank-zero curve
+
+    Y^2 = X^3 + X,
+
+but 704545920 = 130 * 2328^2, so the correct twist is
+
+    Y^2 = X^3 + 130^2 X,
+
+which has rank two. The claimed positive-x contradiction is invalid. The reciprocal quotient map and the reduction to the genus-two curve remain valid, but this attempted rank-zero argument proves no exclusion.
+
+The independent replacement proof is recorded below and in FIXED_RATIO_5_13_IMPOSSIBILITY.md. Its terminal elliptic curve is a different curve,
+
+    E_H: y^2 = x(x-25)(x+144),
+
+and it does not use the false twist identification.
 
 ### 5/13 proof-status correction — replacement genus-two quotient (2026-12-17)
 
