@@ -50,7 +50,7 @@ If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=
 
 ## M-211 — withdrawn attempted proof for the fixed ratio 4/5
 
-A fresh two-factor analysis leaves five squarefree branches. The quartic descent is now rigorously linked to and excludes the four branches with 5 not dividing the scale. The sole remaining branch has 5 dividing the scale and is reduced to (d,d')=(3,3); it remains open. Full branch and descent audit: [4/5 factorization note](FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](FIXED_RATIO_LEDGER.md). The former proof remains annotated as withdrawn because its original coverage argument was incomplete.
+A fresh two-factor analysis leaves six squarefree branches modulo 16. A modulo-3 argument eliminates (1,1) and every branch with 3 dividing the first squarefree part, leaving only (1,5) and (5,1). Both yield a rational parameter p>1 on q²=25p⁴+14p²+25, which is excluded by a hand-checked 2-isogeny descent. Thus the 4/5 ratio is now proved impossible. Full branch and descent audit: [4/5 factorization note](FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](FIXED_RATIO_LEDGER.md). The original M-211 proof remains annotated as withdrawn because its original coverage argument was incomplete.
 
 - [Annotated attempted proof (withdrawn)](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
 - [Exact finite-arithmetic audit](scripts/m211_fixed_4_5_ratio_audit.py); [CI workflow](.github/workflows/m211-fixed-4-5-ratio-audit.yml); [successful audit run 49217534048](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49217534048)
