@@ -16,6 +16,7 @@
 
 - [`scripts/11_61_two_isogeny_local_sieve.py`](scripts/11_61_two_isogeny_local_sieve.py) — reproducible finite local sieve for the three elliptic quotient Jacobians; checks necessary quartic-cover solubility modulo every prime up to 199 and outputs coarse 2-isogeny rank upper bounds. It does not compute full descent images or exact ranks.
 
+- [Genus-five fiber-product literature route](../FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md) — preserved Stoll/González-Jiménez route for the 11/61 diagonal genus-five curve; historical implementation filenames containing 5_13 are explicitly marked as misattributed and are not 5/13 evidence.
 ## Fixed ratio 11/61 — persistent research journal
 - [Session journal and mathematical audit protocol](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — durable context for successive research sessions; records the exact reduction, proved local condition, audit boundaries, and next mathematical task. Not a numbered claim or proof of nonexistence.
 
