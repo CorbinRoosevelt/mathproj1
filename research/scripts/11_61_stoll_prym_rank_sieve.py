@@ -150,55 +150,55 @@ def base_orbit(P):
     raise AssertionError(("model base point is not in a known orbit", P))
 
 
-def positive_divisors(factorization):
-    values = [1]
-    for p, exponent in factorization.items():
-        values = [
-            value * (p ** k)
-            for value in values
-            for k in range(exponent + 1)
-        ]
-    return sorted(set(values))
+def eval_poly_ascending(poly, x):
+    return sum(F(a) * x ** i for i, a in enumerate(poly))
 
 
-def rational_roots_of_jacobian(I, J):
-    """Find all rational roots of x^3-27*I*x-27*J by the rational-root theorem."""
-    linear = -27 * F(I)
-    constant = -27 * F(J)
-    if constant == 0:
-        roots = [F(0)]
-        q = -linear
-        if q >= 0:
-            s = MODELS.sqrt_fraction(q)
-            if s is not None:
-                roots.extend((s, -s))
-        return sorted(set(roots))
-
-    D = lcm(linear.denominator, constant.denominator)
-    Aint = linear * D * D
-    Bint = constant * D * D * D
-    assert Aint.denominator == 1 and Bint.denominator == 1
-    factors = MODELS.factor_integer(abs(int(Bint)))
-    roots = []
-    for divisor in positive_divisors(factors):
-        for X in (divisor, -divisor):
-            if X ** 3 + int(Aint) * X + int(Bint) == 0:
-                roots.append(F(X, D))
-    return sorted(set(roots))
+def transform_quadratic(poly, c):
+    values = list(poly) + [F(0)] * (3 - len(poly))
+    return [
+        values[2],
+        values[1] + 2 * c * values[2],
+        values[0] + c * values[1] + c * c * values[2],
+    ]
 
 
-def jacobian_2torsion_models(result):
+def jacobian_2torsion_models(result, factors):
     kind, inds, P, gamma, quartic, I, J, j = result
-    roots = rational_roots_of_jacobian(I, J)
-    assert roots, ("no rational 2-torsion root found", kind, inds, I, J)
-    out = []
-    for root in roots:
-        assert root ** 3 - 27 * I * root - 27 * J == 0
-        A = 3 * root
-        B = 3 * root * root - 27 * I
-        Ai, Bi, scale = minimal_scaling(A, B)
-        out.append((base_orbit(P), kind, inds, j, root, Ai, Bi, scale))
-    return out
+    L1, L2 = factors
+    # If an affine factor has degree one, infinity is one of its two
+    # projective roots. Move infinity to a rational non-branch point c:
+    # t=c+1/s makes both factors quadratic without changing I,J.
+    c = 0
+    while eval_poly_ascending(L1, F(c)) == 0 or \
+          eval_poly_ascending(L2, F(c)) == 0:
+        c += 1
+    Q1 = transform_quadratic(L1, F(c))
+    Q2 = transform_quadratic(L2, F(c))
+    assert Q1[-1] != 0 and Q2[-1] != 0
+
+    low = MODELS.pscale(1 / gamma, MODELS.pmul(Q1, Q2))
+    low += [F(0)] * (5 - len(low))
+    high = list(reversed(low))
+    I2, J2 = MODELS.quartic_invariants(high)
+    assert I2 == I and J2 == J, ("GL2 invariant mismatch", kind, inds)
+
+    # If f=a*z^4+b*z^3+c*z^2+d*z+e and f=L1*L2/gamma,
+    # the resolvent root for the factor partition is
+    # r1*r2+r3*r4 = Q1[0]/Q1[2]+Q2[0]/Q2[2].
+    # The corresponding root of x^3-27*I*x-27*J is
+    # x_T = 3*c - 9*a*(r1*r2+r3*r4); the leading coefficient a
+    # is essential because scaling f by lambda twists the Jacobian.
+    resolvent_root = F(Q1[0], Q1[-1]) + F(Q2[0], Q2[-1])
+    root = 3 * high[2] - 9 * high[0] * resolvent_root
+    assert root ** 3 - 27 * I * root - 27 * J == 0, (
+        "resolvent 2-torsion root failed", kind, inds, root,
+        high, Q1, Q2, resolvent_root
+    )
+    A = 3 * root
+    B = 3 * root * root - 27 * I
+    Ai, Bi, scale = minimal_scaling(A, B)
+    return (base_orbit(P), kind, inds, j, root, Ai, Bi, scale)
 
 def rank_upper_bound(A, B):
     Aprime = -2 * A
@@ -226,8 +226,8 @@ def rank_upper_bound(A, B):
 
 def main():
     models = []
-    for result in MODELS.results:
-        models.extend(jacobian_2torsion_models(result))
+    for result, factors in zip(MODELS.results, MODELS.factor_pairs):
+        models.append(jacobian_2torsion_models(result, factors))
 
     # Keep distinct integral models, but retain all Prym representations.
     cache = {}
