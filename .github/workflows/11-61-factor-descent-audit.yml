@@ -5,11 +5,13 @@ on:
     paths:
       - "research/scripts/11_61_factor_descent_audit.py"
       - "research/scripts/11_61_kummer_maps.py"
+      - "research/scripts/11_61_stoll_selmer_sieve.py"
       - ".github/workflows/11-61-factor-descent-audit.yml"
   pull_request:
     paths:
       - "research/scripts/11_61_factor_descent_audit.py"
       - "research/scripts/11_61_kummer_maps.py"
+      - "research/scripts/11_61_stoll_selmer_sieve.py"
       - ".github/workflows/11-61-factor-descent-audit.yml"
   workflow_dispatch:
 
@@ -25,3 +27,4 @@ jobs:
         run: |
           python research/scripts/11_61_factor_descent_audit.py
           python research/scripts/11_61_kummer_maps.py
+          python research/scripts/11_61_stoll_selmer_sieve.py
