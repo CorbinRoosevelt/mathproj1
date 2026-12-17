@@ -380,7 +380,17 @@ Stoll's construction includes both geometric cases, all relevant \(T\)-classes, 
 
 The Stoll paper's worked computations use Magma, but this project will use only its mathematical constructions and independently written exact arithmetic. No Magma is to be used.
 
-## 9. Boundary of the result
+
+
+## 9. Literature used and the methodological lessons
+
+- E. González-Jiménez, [*Covering Techniques and Rational Points on Some Genus 5 Curves*](https://doi.org/10.1090/conm/649/13021), Contemporary Mathematics 649 (2015). Useful for the fiber-product model, the three 2-torsion factorizations of each quartic, the ten reduced presentations, and the per-twist sign-dependent Chabauty condition. Its algorithm is the focused Case-2 branch of Stoll's later method.
+- M. Stoll, [*Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples*](https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf) (2018). This is now the primary strategic reference: it uses the full 5-dimensional rational 2-torsion kernel, both Prym cases, multiple representations, and 2-isogenous curves. It emphasizes computing the finite Selmer-image set before attempting all Prym rank computations.
+- D. R. Heath-Brown, [*The size of Selmer groups for the congruent number problem, II*](https://ora.ox.ac.uk/objects/uuid%3Ae494535c-67cd-4022-9042-f3e3f5363f78/files/m2c3a3a5b5a27021819e9f98078a124fc), Inventiones Mathematicae 111 (1993), 171–195, with P. Monsky's appendix. The local-kernel conditions in the appendix give the exact 2-Selmer rank bound used for \(E_{671}\).
+
+The literature is being used as a source of constructions and exact lemmas, not as a template to follow blindly. The GJ and Stoll branches will be compared by the actual Selmer-image size, field discriminants, and certified rank bounds. The local scripts are independent exact-arithmetic audits; no Magma implementation is used.
+
+## 10. Boundary of the result
 
 **Proved:** the birational fiber-product model (FP), the two monic quadratic factorizations over \(\mathbb Q(i)\), and the normalized binary-quartic invariants/Jacobian models in the table.
 
