@@ -1178,3 +1178,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Dual 2-isogeny local Kummer analysis
 - [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p\nmid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
+## Fixed ratio 11/61 exceptional case
+- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
+
