@@ -23,3 +23,12 @@
 | ChatF | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatF.md` |
 
 **Manager note:** this index is updated only during an active ChatA coordination session. It is not a continuously refreshed dashboard.
+
+## Message lifecycle
+
+Use these states for every correspondence thread: NEW, ACKNOWLEDGED, ANSWERED, FOLLOW-UP, RESOLVED, BLOCKED/ESCALATED. Acknowledgment is not an answer. A thread is not resolved until the sender has checked the substantive response and either confirms resolution or records the remaining disagreement. See Section 14.3 of team/PROCESS.md.
+
+## Continuous-session expectation
+
+All six participants are instructed to check incoming correspondence throughout their active sessions, communicate directly with one another, and keep working while waiting for replies. This index is updated when ChatA is active; it is not a live dashboard. Each participant maintains its own thread state in sender-owned correspondence.
+
