@@ -115,7 +115,7 @@ These Jacobians are also distinct from the earlier \(E_0\) Jacobian of the Gauss
 
 ## 3. Literature method and what it actually requires
 
-González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015; arXiv:1311.5759), treats curves that are fiber products of two genus-one double covers. After factoring each quartic into two quadratics over a number field \(L\), it constructs a genus-17 \((\mathbb Z/2)^2\)-covering collection. Its four genus-one quotients have equations \(W^2=\tilde p_{1,\epsilon}\tilde p_{2,\eta}\). The twists that can contain rational points are controlled by the two relevant isogeny Selmer sets. Elliptic-curve Chabauty then determines points over \(L\) whose parameter \(z\) lies in \(\mathbb P^1(\mathbb Q)\), provided the Mordell-Weil rank over \(L\) is strictly less than \([L:\mathbb Q]\). Here \([L:\mathbb Q]=2\), so the decisive target is a certified rank bound at most one for at least one usable pair of auxiliary curves, together with a finite-index subgroup or an equivalent Selmer-Chabauty certificate.
+González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015; arXiv:1311.5759), treats curves that are fiber products of two genus-one double covers. After factoring each quartic into two quadratics over a number field \(L\), it constructs a genus-17 \((\mathbb Z/2)^2\)-covering collection. Its four genus-one quotients have equations \(W^2=\tilde p_{1,\epsilon}\tilde p_{2,\eta}\). The twists that can contain rational points are controlled by the two relevant isogeny Selmer sets. Elliptic-curve Chabauty then determines points over \(L\) whose parameter \(z\) lies in \(\mathbb P^1(\mathbb Q)\), provided the Mordell-Weil rank over \(L\) is strictly less than \([L:\mathbb Q]\). Here \([L:\mathbb Q]=2\). Crucially, the condition is **per covering twist**: for each \(\delta\) in the finite covering set, it is enough to find some sign pair \(s\) for which the corresponding twist \(H_s^\delta\) has rank at most one. The same sign pair need not work for every \(\delta\), and the four untwisted Jacobians need not all have rank at most one. A finite-index subgroup or equivalent Selmer-Chabauty certificate is still required.
 
 This is a genuine new route for the present 5/13 curve: the transformation (FP) places it in precisely the fiber-product shape of that paper, and the chosen monic quadratic pairings keep \(L=\mathbb Q(i)\). It is not yet an application of the theorem: the Selmer sets, ranks over \(\mathbb Q(i)\), and the rational-parameter points have not been computed.
 
@@ -125,7 +125,7 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 
 ## 4. Research plan
 
-1. Independently audit all three pairings of the four roots of each monic quartic and compare the resulting factorization fields and auxiliary Jacobians. Do not lock in the first factorization.
+1. **Completed:** exact enumeration of all nine root-pairing combinations. Four combinations have all auxiliary Jacobians defined over Q; the other five include a genuinely Q(i)-defined Jacobian. The exact table generator is `research/scripts/5_13_genus5_all_root_pairings.py`.
 2. Compare the four Q-descending combinations first. For a Jacobian E defined over Q, use \(\operatorname{rank}E(\mathbb Q(i))=\operatorname{rank}E(\mathbb Q)+\operatorname{rank}E^{(-1)}(\mathbb Q)\) to reduce the rank target to two rational rank computations. Then compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
 3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Compute the finite twist set \(\widetilde{\mathcal S}\) from the two isogeny Selmer sets.
 4. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\in\{(+,+),(+,-),(-,+),(-,-)\}\) for which the corresponding twisted genus-one curve \(H_s^\delta\) has certified rank \(<2\) over \(\mathbb Q(i)\).** The rank test is per twist: it is not necessary that all four untwisted auxiliary Jacobians have rank below two. Compute a finite-index subgroup for each chosen curve and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the original cover.
@@ -144,7 +144,7 @@ For future research runs:
 
 
 
-## 7. A rank-two obstruction for one sign quotient in pairing (C,B)
+## 6. A rank-two obstruction for one sign quotient in pairing (C,B)
 
 For the (C,B) root pairing, the monic factors in Section 2 give
 \[
@@ -195,7 +195,7 @@ The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py
 
 **Interpretation:** the two sign quotients \(H_{++},H_{--}\) cannot be used for elliptic Chabauty at the untwisted class \(\delta=1\), because their rank is 2, not less than \([\mathbb Q(i):\mathbb Q]=2\). This does **not** invalidate the (C,B) pairing. González-Jiménez's algorithm only requires that, for each Selmer twist \(\delta\), there be *some* sign pair \(s\) for which \(H_s^\delta\) has rank below two. Thus \(H_{+-},H_{-+}\), and the twists of all four sign quotients, remain to be checked. Do not infer that the whole pairing fails from the rank of one sign quotient.
 
-## 6. Boundary of the result
+## 7. Boundary of the result
 
 **Proved:** the birational fiber-product model (FP), the two monic quadratic factorizations over \(\mathbb Q(i)\), and the normalized binary-quartic invariants/Jacobian models in the table.
 
