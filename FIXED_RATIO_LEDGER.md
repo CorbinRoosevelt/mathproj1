@@ -223,7 +223,7 @@ Conversely, any positive integer solution of (5.2) gives the three face-diagonal
 A paired factorization of the two face-diagonal equations gives squarefree parameters \(d,d'\mid15\), then eliminates the 3-divisible factors and the \((5,5)\) pair, leaving \((d,d')=(1,1),(1,5),(5,1)\); see [the factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md). A finite residue sieve through \(p\le500\) proves \(11,134,893\mid UV\). A coprime Gaussian parametrization gives \(k=m^2+n^2\), and the full unit/conjugate audit strengthens \(36\mid AB\) to \(72\mid AB\), where \(A=m^2-n^2\), \(B=2mn\). Thus either \(A=9a,B=8b\) or \(A=a,B=72b\), and the resulting square products have factor gcd supported on \(5,13\). Splitting those factors gives smooth genus-one coverings (two quadrics in \(\mathbb P^3\)) with common Jacobian \(E_0:y^2=x(x+65^2)(x+97^2)\), whose rational torsion has order 8 and whose rank is proved exactly 1 by a 2-isogeny descent and an explicit non-torsion point. Exact local enumeration modulo 32 and 97² removes four of the nine coprime squarefree pairs \((d,e)\), leaving five pairs in each normal form/sign; all five pass the projective tests modulo every prime \(p\le500\) and the recorded higher prime powers. The original branch \((d_0,d'_0)=(1,1)\) is eliminated by a modulo-25 contradiction. The two asymmetric branches force at least one new squarefree part to contain \(5\), removing the new pair \((1,1)\); four new pairs \((1,65),(5,13),(13,5),(65,1)\) remain. The product-only quotient has positive rank, and each of the four remaining full coverings has a rational boundary point and rank-one Jacobian, hence infinitely many rational points. A bare rational-point nonexistence argument cannot finish the case. These are still necessary reductions only; the rank-one result describes the auxiliary Jacobian and does not exclude all primitive solutions of (5.2). Do **not** mark \(5/13\) impossible.
 
 
-Further exact progress (2026-12-17) is documented in [the full-cover map/genus-five note](research/5_13_FULL_COVER_E0_AND_GENUS5.md) and checked by [its standard-library script](research/scripts/5_13_full_cover_E0_maps.py). All sixteen remaining full-cover models map birationally to E0; positivity is exactly -9409<x<-6305, y>0. Restoring the omitted Pythagorean condition on the Gaussian legs gives a universal genus-three curve C3, genus-five quotient C5, and genus-nine fiber product X9. Every original solution gives a point on C5 in that interval and a lift to X9. The genus-five quotient C5 further maps to the genus-two curve C2: v^2=tau((tau-5184)^4+18720^2*tau^2), with the positive region 0<tau<1024 and v<0. J(C2) is isogenous to E+ x E-. Exact 2-isogeny descents give rank(E+)=1 and rank(E-)=2, so rank J(C2)=3; ordinary genus-two Chabauty does not apply. The quotient and exact rank certificates are in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md, research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md, and their scripts. The exact ranks, rational points, lifting condition, and primitive/support constraints remain unresolved.
+Further exact progress (2026-12-17) is documented in [the full-cover map/genus-five note](research/5_13_FULL_COVER_E0_AND_GENUS5.md) and checked by [its standard-library script](research/scripts/5_13_full_cover_E0_maps.py). All sixteen remaining full-cover models map birationally to E0; positivity is exactly -9409<x<-6305, y>0. Restoring the omitted Pythagorean condition on the Gaussian legs gives a universal genus-three curve C3, genus-five quotient C5, and genus-nine fiber product X9. Every original solution gives a point on C5 in that interval and a lift to X9. The genus-five quotient C5 further maps to the genus-two curve C2: v^2=tau((tau-5184)^4+18720^2*tau^2), with the positive region 0<tau<1024 and v<0. J(C2) is isogenous to E+ x E-. Exact 2-isogeny descents give rank(E+)=1 and rank(E-)=2, so rank J(C2)=3; ordinary genus-two Chabauty does not apply. The quotient and exact rank certificates are in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md, research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md, and their scripts. This former open status is superseded by the rank-zero elliptic obstruction in [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
 Attribution correction: the earlier 5/13 diagonal genus-five/Stoll route used coefficients 61^2,11^2 and belongs to 11/61. It is preserved as FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md and is not evidence for 5/13.
 
@@ -366,3 +366,23 @@ The three remaining \(E_H\) representative coverings \(d=5,22,110\) pass the exa
 - [5/13 C2 square-coordinate descent](research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md) — proves every rational C2 point has square tau; positive points lift to a genus-three curve and the C5 lift imposes an additional genus-one quartic.
 
 - [C5 discriminant elliptic descent](research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md) — exact rank one of the genus-one quartic D0, with a reproducible 2-isogeny certificate.
+
+
+### 5.3 Final exclusion of the exceptional ratio \(5/13\)
+
+The square-coordinate descent proves \(\tau=\rho^2\) with \(0<\rho<32\). The rational discriminant condition from the \(C_5\) lift supplies \(z_0^2=(\rho^2-1024)(\rho^2-26244)\). Multiplying this by the \(D\)-equation gives a rational point on the genus-two curve
+\[
+\eta^2=Q(t)(t-1024)(t-26244),\qquad t=\rho^2\in(0,1024).
+\]
+Its reciprocal involution quotient maps to
+\[
+E:y^2=x^3+704545920^2x,
+\]
+with elliptic x-coordinate
+\[
+x=780420096\left(1-\frac{37636}{u}\right),\qquad
+u=\frac{(t+5184)^2}{t}.
+\]
+For \(0<t<1024\), one has \(u>37636\), hence \(x>0\). But E is Q-isomorphic to \(Y^2=X^3+X\), which has rank zero and rational points only \(O,(0,0)\). Neither has positive finite x-coordinate. Contradiction.
+
+Full proof and exact arithmetic audit: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md), [verification script](research/scripts/5_13_G2_rankzero_obstruction.py).
