@@ -161,7 +161,7 @@ A hand-checked 2-isogeny descent on \(E:y^2=x(x-64)(x+36)\) proves rank zero and
 Full proof, residue audits, point counts, and rational-point substitutions: [4/5 factorization and elliptic descent](FIXED_RATIO_4_5_FACTOR_AUDIT.md). The old M-211 argument remains annotated as withdrawn; the present proof is independent of its invalid first step.
 
 **Status:** \(4/5\) is excluded. Together with §4.1, every feasible ratio \(4/n\) is now excluded.
-## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
+## 5. Numerator \\(5\\): every feasible ratio \\(5/n\\) is excluded
 
 ### 5.1 The elementary denominator reduction
 
