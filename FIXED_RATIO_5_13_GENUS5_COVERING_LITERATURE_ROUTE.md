@@ -127,8 +127,8 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 
 1. Independently audit all three pairings of the four roots of each monic quartic and compare the resulting factorization fields and auxiliary Jacobians. Do not lock in the first factorization.
 2. Compare the four Q-descending combinations first. For a Jacobian E defined over Q, use \(\operatorname{rank}E(\mathbb Q(i))=\operatorname{rank}E(\mathbb Q)+\operatorname{rank}E^{(-1)}(\mathbb Q)\) to reduce the rank target to two rational rank computations. Then compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
-3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Determine certified rank upper bounds over the factorization field. The target is rank \(<2\), not merely a low numerical rank.
-4. If a pairing gives rank \(\le1\), compute a finite-index subgroup and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the required twists and to the original curve.
+3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Compute the finite twist set \(\widetilde{\mathcal S}\) from the two isogeny Selmer sets.
+4. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\in\{(+,+),(+,-),(-,+),(-,-)\}\) for which the corresponding twisted genus-one curve \(H_s^\delta\) has certified rank \(<2\) over \(\mathbb Q(i)\).** The rank test is per twist: it is not necessary that all four untwisted auxiliary Jacobians have rank below two. Compute a finite-index subgroup for each chosen curve and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the original cover.
 5. If no quadratic factorization yields a usable rank bound, move to Stoll's more general Prym/covering collection route, choosing among the 90 candidates by field degree, discriminant, and 2-Selmer rank.
 
 ## 5. Anti-loop / subtask control
@@ -141,6 +141,59 @@ For future research runs:
 - Keep an attempt ledger: method, exact output, verification, and disposition. If two independent attempts return the same result, freeze it and move to the next mathematical question rather than rerunning it.
 - No task may be described as “in progress” across sessions unless a durable partial result or explicit next operation is recorded in the repository.
 - On a failed route, record the failure mode and switch methods. Do not spin on an unresolved factorization without changing the mathematical object or the proof obligation.
+
+
+
+## 7. A rank-two obstruction for one sign quotient in pairing (C,B)
+
+For the (C,B) root pairing, the monic factors in Section 2 give
+\[
+H_{++},H_{--}:\quad
+E_A:y^2=x^3+(64800/671)^2x.
+\]
+This curve is Q-isomorphic to \(y^2=x^3+1342^2x\), since
+\[
+64800/671=1342(180/671)^2.
+\]
+The latter curve is 2-isogenous over Q to
+\[
+E_{2684}:y^2=x^3-2684^2x,
+\]
+and, because \(2684=4\cdot671\), the substitution \(x=4X, y=8Y\) identifies \(E_{2684}\) with the congruent-number curve
+\[
+E_{671}:y^2=x^3-671^2x.
+\]
+
+The rank of \(E_{671}(\mathbb Q)\) is exactly one by a fully explicit 2-descent bound plus a point:
+- The prime factors are 11 and 61. The Legendre-symbol data give
+\[
+A=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
+D_2=I_2,\quad D_{-2}=\operatorname{diag}(0,1).
+\]
+- Monsky's odd-n formula gives
+\[
+M_{671}=\begin{pmatrix}
+1&1&1&0\\
+1&0&0&1\\
+1&0&0&1\\
+0&1&1&0
+\end{pmatrix},
+\quad \operatorname{rank}_{\mathbb F_2}M_{671}=3.
+\]
+Thus the 2-Selmer rank is \(4-3=1\), so the Mordell-Weil rank is at most one.
+- Euclid parameters \((m,n)=(36,25)\) give the integer right triangle \((671,1800,1921)\). Scaling by 1/30 gives a rational right triangle of area 671, hence the point
+\[
+P=\left(\frac{24156}{25},\frac{6\cdot671^2}{125}\right)\in E_{671}(\mathbb Q).
+\]
+It is non-torsion: \(\#E_{671}(\mathbb F_7)=8\) and \(\#E_{671}(\mathbb F_{13})=20\), so the rational torsion order divides 4; the curve already has all four rational 2-torsion points. Hence rank is at least one.
+
+Therefore \(\operatorname{rank}E_A(\mathbb Q)=1\). Since \(E_A\) has j-invariant 1728 and its quadratic twist by -1 is the same Q-model, the quadratic-extension rank decomposition gives
+\[
+\operatorname{rank}E_A(\mathbb Q(i))=2.
+\]
+The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py`; the Monsky matrix formula is from the full 2-descent literature, including Monsky's appendix to Heath-Brown's work.
+
+**Interpretation:** the two sign quotients \(H_{++},H_{--}\) cannot be used for elliptic Chabauty at the untwisted class \(\delta=1\), because their rank is 2, not less than \([\mathbb Q(i):\mathbb Q]=2\). This does **not** invalidate the (C,B) pairing. González-Jiménez's algorithm only requires that, for each Selmer twist \(\delta\), there be *some* sign pair \(s\) for which \(H_s^\delta\) has rank below two. Thus \(H_{+-},H_{-+}\), and the twists of all four sign quotients, remain to be checked. Do not infer that the whole pairing fails from the rank of one sign quotient.
 
 ## 6. Boundary of the result
 
