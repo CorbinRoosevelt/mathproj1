@@ -1205,3 +1205,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 11/61 — audited reduction (nonexistence open)
 - [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — exact reversible reduction and the necessary condition (399\mid ab). The former §22 parity exclusion was withdrawn after finding the false factorization (3721=121\cdot31).
 - [Session journal, Entry 20](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — records the proof audits of (3/5), (4/5), and (11/61), plus the universal simultaneous-Pythagorean reduction (Entries 20–21).
+
+
+## Fixed ratio 3/5 — complete exclusion proof
+
+- [FIXED_RATIO_3_5_IMPOSSIBILITY.md](../FIXED_RATIO_3_5_IMPOSSIBILITY.md) — exact simultaneous-square reduction; factorization forcing \(5\mid b\); reduction to \(Y^2=X(X+9)(X+25)\); hand-checked 2-isogeny descent proving rank zero and a torsion-point classification. No Magma or computer algebra.
+- [Research journal Entry 22](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — records the derivation, proof audit, and next task.
