@@ -2536,3 +2536,71 @@ A second point from the source matters for the Kummer step: Stoll's \(H_0\) is a
 **Errors corrected:** the previous closeout made the 12 rational Jacobian ranks sound like the immediate next task. They are not. They should be computed only after \(H'_0/H_1\) identifies which covering classes actually need them.
 
 **Next concrete task:** construct and verify explicit maps \(C\to F_j\to E_j\) for the three distinct quotient isomorphism classes, derive their two Kummer squareclass functions, and evaluate those functions on the full sign-orbits of \(P_0,P_1\). In parallel, compute exact 2-Selmer upper bounds for those three \(E_j\). Then assemble the compatible global \(H_0\) and begin local \(H'_0\) sieving. Do not rank the 12 Prym Jacobians until this finite Selmer-image stage is complete.
+
+
+## Entry 48 — 2026-12-17: handoff checkpoint, execution discipline, and immediate mathematical task
+
+This entry is the authoritative handoff for the next research run. Read this entry and the end of the route note before doing any mathematics. The user explicitly wants sustained, autonomous repo-first work: do not send a progress message or stop merely because one subtask or one response-sized unit is complete. Continue working in the repository across as many tool calls as the environment permits. Respond to the user only when there is a genuinely important result, a serious blocker/error, or a completed handoff/solution. Do not claim the ability to work after a response has ended; instead, keep the current run active while productive work remains. Tool/runtime limits are real, so checkpoint durable work frequently rather than promising indefinite execution.
+
+### User's operating expectations (must carry forward)
+
+1. Work primarily in the repository. The conversational response should be brief and reserved for major successes, serious problems, or a necessary clarification. Most intermediate reasoning, calculations, audits, literature notes, and next steps belong in versioned files.
+2. At the beginning of every run, read this journal's latest entry and the current research route/status before starting. At the end of every run, update this journal with what was actually done, what was proved, what failed, and the single next concrete task. Never skip the read-first or write-at-end discipline.
+3. Maintain a compact running conversation with the next researcher (the next ChatGPT run): preserve decisions, definitions, exact file paths, commands/scripts, proof dependencies, failed approaches and why they failed. Do not bloat the journal with raw exploratory output. Compress older material when necessary, but never delete the only record of a proof, correction, or important failed approach.
+4. Do not stop after a small subtask while useful mathematical work remains. Do not send performative progress reports. A run is not "done" because a script ran or a calculation produced data. Work until a meaningful mathematical milestone, a rigorously diagnosed blocker, or an external execution limit. If a tool call fails, diagnose and retry appropriately; do not silently treat it as progress.
+5. Audit proofs several times. Separate exact proved statements, conditional statements, computational observations, heuristics, and unresolved claims. Verify formulas independently, check exceptional/degenerate cases, and ensure every computational assertion has reproducible exact code or a written certificate. Never overstate a rank, Selmer, Chabauty, or nonexistence conclusion.
+6. Do not use Magma. The user explicitly requires an intelligent mathematical proof, not a long black-box computation. Use literature frequently and critically: read the relevant theorem/algorithm, check hypotheses and definitions in the source, borrow useful ideas without assuming previously tried approaches must work. No claim of literature review unless the source was actually read.
+7. The user expects autonomous choice of when a response is warranted. Do not ask the user to say "continue" after each subtask. The response should be the exception, not the primary work surface.
+
+### Current mathematical target and exact status
+
+Target: prove that the fixed ratio 5/13 is impossible (the corresponding positive-integer simultaneous-square problem in this repository). It is NOT solved. No rank-zero theorem for the Prym Jacobians, no complete Selmer-image calculation, and no Chabauty conclusion has been established.
+
+Completed and reproducibly checked:
+- The genus-five curve is represented as the relevant diagonal/fiber-product curve; see the route note and earlier journal entries.
+- Stoll's F_2 divisor-class combinatorics: 30 represented nonzero T-classes, 15 in Case 1 and 15 in Case 2; their genus-one model count is 60+30=90. The exact script is `research/scripts/5_13_stoll_prym_class_enumeration.py`.
+- All 90 models' defining fields and fundamental discriminants have been screened exactly. Distribution: 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)). Of the 82 models of degree at most two, 54 are Case 1 and 28 Case 2. Exact assertions are in `research/scripts/5_13_stoll_field_screen.py`.
+- All 22 rational-field genus-one models have explicit conic parametrizations, gamma twists, binary quartics, and exact I,J invariants. They yield 12 distinct rational Jacobian j-invariants, each with rational 2-torsion. Exact script: `research/scripts/5_13_stoll_rational_quotients.py`.
+- The five quotient curves in Stoll's construction reduce to three Q-isomorphism classes, all with full rational 2-torsion. Exact models, discriminants, j-invariants and pivot-minor checks: `research/scripts/5_13_stoll_quotient_curves.py`.
+- Known rational points/sign-orbits are P0=(0:1:1:11:61) and P1=(1:0:1:61:11), each with an orbit of eight points under the sign group.
+- Literature: González-Jiménez's covering method and Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples* (arXiv:1711.00500 / Acta Arith. 190 (2019)); also Stoll, *Chabauty without the Mordell-Weil group* (2017). See route-note bibliography. Stoll §2's algorithm has been reread: compute quotient-curve Selmer data and local images first, then Prym ranks only for surviving classes.
+
+### Critical dependency order — do not regress
+
+The next task is NOT to rank the 12 rational Prym Jacobians. Entry 47 corrected that mistaken priority. Stoll's logical order is:
+
+1. Construct and verify the five quotient maps C -> F_j -> E_j, keeping track of the repeated isomorphism classes E_0 ~= E_1 and E_3 ~= E_4 (three distinct curves up to Q-isomorphism).
+2. Derive the explicit Kummer squareclass functions for the quotient maps. Evaluate them on the complete sign-orbits of P0 and P1. Do not infer H_1 merely from the number of known orbits: calculate their actual Kummer images and the relations among them.
+3. Compute exact 2-Selmer groups (or sufficiently strong, independently certified Mordell-Weil-mod-2 data) for the three distinct quotient elliptic curves. The five quotient contributions are not independent: assemble the isogeny-compatible global image H_0. Multiplying the five individual Selmer cardinalities is NOT a valid substitute.
+4. Compute local images at selected places and intersect with H_0 to obtain H'_0. Explain why the chosen places suffice for the claimed elimination; local solubility is only a necessary condition unless the global argument proves more.
+5. Compute H_1 generated by the actual images of the known sign-orbits and reduce to representatives of H'_0/H_1.
+6. Only for surviving classes xi compute the relevant Prym genus-one curves, including the 2-isogenous alternatives, and establish rank bounds over their actual fields. Required Chabauty bound is rank < [K:Q]: rank zero over Q, at most one over a quadratic field, at most three over the biquadratic field.
+7. Perform the corresponding elliptic-Chabauty/lifting argument and verify that every rational point on the original curve is accounted for. Then translate back to the original positive-integer problem, checking zero coordinates, signs, primitive scaling and all exceptional cases.
+
+If H'_0/H_1 is trivial, the known sign-orbits may already settle the rational-point question without any Prym rank computations. This is a possibility to test, not a conclusion.
+
+### Start-here instructions for the next run
+
+Read, in this order:
+1. This Entry 48 and Entry 47 immediately above.
+2. `FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md`, especially §11 and its references.
+3. `research/scripts/5_13_stoll_quotient_curves.py`.
+4. Earlier derivations in this journal for the original diagonal curve, the five quotient curves, and P0/P1.
+
+Then inspect the repository for any existing quotient-map/Kummer work before writing new code. Search for `Kummer`, `H_0`, `H_1`, `H'_0`, `Stoll`, and quotient-map formulas. Do not duplicate existing work. The immediate deliverable should be a mathematical note deriving the quotient maps and Kummer functions from first principles, with exact symbolic checks in a small standard-library Python script where useful. Begin with one quotient map and verify it completely before generalizing to the other four.
+
+For a full rational 2-torsion curve E: y^2=(x-e_1)(x-e_2)(x-e_3), the usual Kummer coordinates are the squareclasses of x-e_i (with their product equal to a square); at 2-torsion points use the standard limiting definitions rather than naively substituting x=e_i. Derive how the quotient map from C lands in these coordinates, including any coordinate scalings and twists. Do not assume this generic formula alone gives the global isogeny-compatible H_0: explicitly derive the induced map and its relations.
+
+### Audit warnings / do not repeat
+
+- Earlier exploratory calculations tried naive local quartic sieves and rank/torsion screens on some Prym Jacobians. These were not a complete Selmer computation and did not establish rank zero. Do not promote those exploratory outputs to results.
+- A torsion bound from a few good reductions is not a rank bound. A rational point is not automatically non-torsion; prove non-torsion (e.g. by a valid reduction argument or a height argument) before using it.
+- A local-solubility sieve at finitely many primes only eliminates classes failing those local tests. It does not prove global solubility of survivors or identify the exact Selmer group unless all required places and sufficiency arguments are supplied.
+- Stoll's H_0 has compatibility conditions from the isogeny map. Do not multiply separate Selmer group sizes and call the product H_0.
+- The previous note's §11 correctly supersedes the older suggestion to rank all 12 rational Prym Jacobians first. Preserve that correction.
+- No Magma, and no black-box claim. Prefer transparent hand derivations and exact reproducible certificates.
+
+### End-of-run protocol
+
+Before responding to the user, append a concise new journal entry stating: (i) exact files read/changed; (ii) exact mathematical work completed; (iii) claims proved versus unresolved; (iv) any failed avenue and the mathematical reason; (v) literature actually consulted; (vi) the next single concrete task. Update the route note/status/catalog if the work changes the roadmap. Verify the resulting Git commit and reread the end of the journal. Never say the problem is solved unless the full proof and its translation to the original problem have been audited.
+
