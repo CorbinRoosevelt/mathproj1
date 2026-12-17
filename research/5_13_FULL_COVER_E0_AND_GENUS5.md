@@ -1,7 +1,7 @@
 # 5/13 full-cover maps, positivity interval, and genus-5 quotient
 
 **Date:** 2026-12-17  
-**Status:** exact birational maps from all sixteen surviving full-cover models to the common elliptic curve \(E_0\) are now derived and checked. Positivity is equivalent to one fixed real interval on \(E_0\). Reimposing the Pythagorean condition on the Gaussian legs produces a universal genus-3/genus-5 quotient and a genus-9 fiber product. This is structural progress, not a proof of impossibility.
+**Status:** exact birational maps from all sixteen surviving full-cover models to the common elliptic curve \(E_0\) are now derived and checked. Positivity is equivalent to one fixed real interval on \(E_0\). Reimposing the Pythagorean condition on the Gaussian legs produces a universal genus-3/genus-5 quotient and a genus-9 fiber product. This was structural progress at the time of writing; the 5/13 impossibility is now proved by the genus-two quotient in [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
 The exact standard-library verification is in research/scripts/5_13_full_cover_E0_maps.py.
 
@@ -322,3 +322,8 @@ Thus imposing both D and D0 is already the full \(X_9\) lift; there is no furthe
 0<\rho<32,\quad z>0,\quad z_0<0.
 \]
 See [the exact rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) and [map audit](scripts/5_13_X9_rho_fiber_product_map.py).
+
+
+## 11. Final closure
+
+The genus-nine cover is no longer an unresolved rational-point target for the 5/13 problem. The final proof passes to the genus-three quotient \(G_3:v^2=tQ(t)R(t)\), then to the genus-two quotient \(H\), whose rational points are completely determined using two elliptic quotients of the rank-zero curve \(E_H:y^2=x(x-25)(x+144)\). The required interval is impossible. See [the complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [the exact audit](scripts/5_13_H2_rankzero_and_G3_points.py).
