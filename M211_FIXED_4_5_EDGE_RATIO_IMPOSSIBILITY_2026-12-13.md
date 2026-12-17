@@ -1,11 +1,16 @@
-# The edge/body-diagonal ratio 4/5 is impossible
+# Former attempted proof of the edge/body-diagonal ratio 4/5 exclusion
+
+> **Audit correction (2026-12-16): this proof is withdrawn and does not establish the \(4/5\) exclusion.**
+>
+> Section 1 asserts that \(-1\) is a quadratic nonresidue modulo \(5\). This is false: \(2^2\equiv-1\pmod5\). Therefore the claim \(5\nmid k\) is not proved. The subsequent claim that exactly one of \(b,c\) is divisible by \(5\), the construction of the two primitive Pythagorean triples, and the quartic reduction all depend on that missing step. The elliptic-curve descent in later sections may be valid for the displayed quartic, but the link from an arbitrary hypothetical cuboid to that quartic is not established. The fixed ratio \(4/5\) is open pending a repaired reduction.
+
 
 **Date:** 2026-12-13  
 **Scope:** a fixed-ratio theorem only. This does not solve the unrestricted perfect-cuboid problem.
 
-## Theorem
+## Withdrawn theorem claim
 
-There is no perfect cuboid with an edge \(a\) and space diagonal \(d\) satisfying
+The following statement was claimed, but the proof below is invalid as explained in the audit correction above. There is currently no proof here that a perfect cuboid cannot have an edge \(a\) and space diagonal \(d\) satisfying
 \[
 \frac a d=\frac45.
 \]
@@ -302,14 +307,9 @@ when it is in the birational chart. In particular, no point has \(p>1\).
 
 This contradicts the necessary inequality \(p>1\) from Section 2.
 
-## Conclusion
+## Conclusion — withdrawn
 
-\[
-\boxed{\text{No perfect cuboid has an edge/body-diagonal ratio }4/5.}
-\]
-
-The result concerns only this fixed ratio. It does not settle the general
-perfect-cuboid problem.
+The argument does not establish the (4/5) exclusion. The quartic descent is conditional on a reduction whose initial modulo-5 step is invalid. The fixed ratio (4/5) remains open in this project.
 
 ## Reproducibility and references
 
