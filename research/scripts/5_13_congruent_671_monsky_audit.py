@@ -78,22 +78,22 @@ Dm2 = [
     [0, bit_symbol(-2, primes[1])],
 ]
 
-# Monsky's odd-n matrix, in the block ordering
-# [[A + D_{-2}, D_2], [D_2, A + D_2]].
+# Monsky's standard odd-n matrix:
+# [[A + D_2, D_2], [D_2, A + D_{-2}]].
 def madd(X, Y):
     return [[(X[i][j] ^ Y[i][j]) for j in range(2)] for i in range(2)]
 
 
-top = madd(A, Dm2)
-bottom = madd(A, D2)
+top = madd(A, D2)
+bottom = madd(A, Dm2)
 M = [top[0] + D2[0], top[1] + D2[1],
      D2[0] + bottom[0], D2[1] + bottom[1]]
 assert A == [[1, 1], [1, 1]]
 assert D2 == [[1, 0], [0, 1]]
 assert Dm2 == [[0, 0], [0, 1]]
-assert M == [[1, 1, 1, 0],
+assert M == [[0, 1, 1, 0],
              [1, 0, 0, 1],
-             [1, 0, 0, 1],
+             [1, 0, 1, 1],
              [0, 1, 1, 0]]
 matrix_rank = rank_f2(M)
 selmer_rank = 2 * len(primes) - matrix_rank
