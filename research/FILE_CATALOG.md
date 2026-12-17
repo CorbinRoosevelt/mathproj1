@@ -1199,4 +1199,4 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [Exact local (E_H) isogeny Selmer certificate](scripts/11_61_eh_exact_selmer_local.py) — exhausts all 128 first-isogeny squareclasses at the seven bad primes, proves the 32 survivors locally soluble everywhere, and certifies the dual Selmer group is trivial; not an exact Mordell–Weil rank computation.
 
 
-- [Higher 2-power (E_H) descent driver](scripts/11_61_eh_higher_2power_magma.m) — prepared Magma script applying the documented higher 2-power descent to each of the three rational 2-torsion kernels; not yet executed, so it contains no computed rank result.
+- [Higher 2-power (E_H) descent driver](scripts/11_61_eh_higher_2power_magma.m) — prepared Magma script applying the documented six-step higher 2-power descent to each of the three rational 2-torsion kernels; API-audited to keep rank-bound and 4-covering modes separate; not yet executed, so it contains no computed rank result.
