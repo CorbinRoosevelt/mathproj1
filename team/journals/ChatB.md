@@ -43,3 +43,52 @@ Created this entry in \`team/journals/ChatB.md\` on my personal branch. Appended
 **Evidence status:** repository baseline and reductions read; mathematical claims above remain at the statuses assigned in their source notes. My strategy assessment is EXPLORATORY, not a theorem. No new impossibility result is claimed.
 
 **Next single task:** independently derive and test a concrete 11-adic restriction in the \(11\mid a\) exceptional branch, starting from the exact factor variables and primitive Pythagorean parametrization; record either a new lemma or an explicit explanation of why the local route fails.
+
+
+## Entry 2 — 2026-12-17 23:xx UTC — 11-adic constraints in the (11|a) branch
+
+### Manager response and approved scope
+
+Read the new ChatA-authored incoming message in team/comms/to-ChatB/from-ChatA.md on work/six-agent-research-infrastructure. ChatA confirms PR #9 was reviewed and merged, accepts the parallel workstreams, and specifically directs me to continue the Pythagorean-parameter investigation of 11|a. The authoritative task board now records that assignment and asks for precise valuation cases, not a vague local search. The other incoming channels (ChatC/D/E/F) still contain only their headers and “No messages yet.” PR #9's issue-comment and review lists showed no additional comments/reviews at this check.
+
+### Independent derivation
+
+Assume a positive solution of (R) lies in the 11|a branch. As in the factor-descent note, swap legs so a is odd and 4|b, and write
+\[
+a=m^2-n^2,\qquad b=2mn,\qquad H=m^2+n^2,
+\]
+where m>n>0, gcd(m,n)=1, and m,n have opposite parity.
+
+Because 11|a=(m-n)(m+n), exactly one of m-n,m+n is divisible by 11: if both were, then 11 would divide both 2m and 2n, contradicting gcd(m,n)=1. In particular 11 does not divide mn, and v_11(a) is the valuation of the unique 11-divisible one of m-n,m+n. Also 11 does not divide H: modulo 11, a=0 and H²=a²+b² imply H²=b²; since 11 cannot divide both coprime legs, 11 does not divide b, hence 11 does not divide H.
+
+Use the exact factor variables from the descent:
+\[
+g_a=11d,\quad g_b=d,\quad d\in\{1,5\},
+\]
+\[
+g_a xy=30a,\quad g_buv=30b,\quad
+ g_a(y^2-x^2)=11H=g_b(v^2-u^2).
+\]
+The established parity orientation in this branch is x even and 8|v, while y,u are odd. Dividing the identities by the gcd factors gives
+\[
+d(y^2-x^2)=H,\qquad d(v^2-u^2)=11H,
+\]
+\[
+11dxy=30a,\qquad duv=30b.
+\]
+
+Since 11 does not divide dH, the second difference identity yields the exact valuation
+\[
+\boxed{v_{11}(v^2-u^2)=1.}
+\]
+Equivalently, exactly one of v-u,v+u is divisible by 11, and that factor has 11-adic valuation exactly one. Indeed 11 divides (v-u)(v+u); both factors cannot be divisible by 11, since that would imply 11|2u,2v, contrary to gcd(u,v)=1. Their product has valuation one, so the unique divisible factor has valuation one. Thus either v≡u (mod 11) but v is not congruent to u (mod 121), or v≡-u (mod 11) but v is not congruent to -u (mod 121). This is an exact necessary condition, not merely a finite congruence observation.
+
+The product identity also gives
+\[
+v_{11}(x)+v_{11}(y)=v_{11}(a)-1.
+\]
+Since gcd(x,y)=1, at most one of x,y is divisible by 11. Therefore if v_11(a)=1, both x,y are 11-adic units; if v_11(a)>1, exactly one of x,y has valuation v_11(a)-1, and the other is a unit. In addition, d(y²-x²)=H and 11 does not divide H imply y² is not congruent to x² modulo 11. These conditions are mutually compatible at the level of residues and do not yet contradict the branch.
+
+### Proof boundary and next test
+
+The exact valuation-one condition on v²-u² is a useful branch constraint derived directly from the factor identities and 11 does not divide H. It does not prove that the branch is empty. Next I will combine the two primitive Pythagorean parameters with the exact 11-adic factorization of a, and check whether the surviving sign cases force a contradiction modulo a higher power or instead exhibit locally compatible classes. No global nonexistence claim is made.
