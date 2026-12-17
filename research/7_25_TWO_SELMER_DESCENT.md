@@ -14,28 +14,23 @@ write
 \[
 x-e_i=d_i(U_i/U_0)^2,
 \]
-where each \(d_i\) is a signed squarefree integer. The product
-\(d_1d_2d_3\) is a square. At a prime not dividing
+where each \(d_i\) is a signed squarefree integer. The product \(d_1d_2d_3\) is a square. The covering equations are
 \[
-2(e_1-e_2)(e_1-e_3)(e_2-e_3),
+d_iU_i^2-d_jU_j^2=(e_j-e_i)U_0^2
 \]
-the three factors have even valuations: if \(v_p(x)<0\), all three valuations
-equal \(v_p(x)\) and their sum is even; if \(v_p(x)\ge0\), at most one factor
-can have positive valuation and the product being a square forces it even.
-Consequently the squareclasses are supported on \(\{2,5,7,337\}\).
-For completeness, this support restriction also holds for every locally
-soluble 2-covering, not just for rational points. If an odd prime \(p\) outside
-this set divided one \(d_i\), the square-product condition would force it to
-divide exactly two, say \(d_1,d_2\). Since \(p\) divides none of the root
-differences, all three differences are \(p\)-adic units. The pair-difference
-equations give \(U_0\equiv U_3\equiv0\pmod p\). In the second equation, the
-right side and the \(d_3U_3^2\) term then have valuation at least two, so
-\(d_1U_1^2\) has valuation at least two; as \(v_p(d_1)=1\), this forces
-\(U_1\equiv0\pmod p\). The first equation then forces
-\(U_2\equiv0\pmod p\). This contradicts primitivity. Relabeling the three
-indices handles whichever pair of \(d_i\) is divisible by \(p\). Thus no
-such prime divides any \(d_i.
-
+for each pair \(i,j\). Suppose a prime \(p\) divides \(d_i\). Since the
+\(d_i\) are squarefree and their product is a square, \(p\) divides exactly
+one other \(d_j\); let \(d_k\) be the remaining \(p\)-adic unit. If
+\(p\nmid(e_i-e_j)(e_i-e_k)\), the two pair-difference equations with anchor
+\(i\), reduced modulo \(p\), force \(U_0\equiv U_k\equiv0\pmod p\). In the
+equation for the pair \(i,k\), the right side and \(d_kU_k^2\) then have
+valuation at least two, so \(d_iU_i^2\) has valuation at least two; since
+\(v_p(d_i)=1\), this forces \(U_i\equiv0\pmod p\). The equation for \(i,j\)
+then forces \(U_j\equiv0\pmod p\). This contradicts primitivity. Therefore
+every prime dividing \(d_i\) divides
+\(b_i=(e_i-e_j)(e_i-e_k)\), so \(d_i\) is a signed squarefree divisor of
+\(b_i\). In particular the only possible prime support is
+\(\{2,5,7,337\}\).
 The three squarefree divisor sets are
 \[
 \begin{aligned}
