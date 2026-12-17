@@ -62,18 +62,18 @@
     },
     {
       "id": "M-211",
-      "statement": "The former attempted proof does not establish that no perfect cuboid has edge-to-space-diagonal ratio 4/5.",
-      "status": "withdrawn",
-      "scope": "Fixed ratio 4/5 only. The quartic descent is conditional on an incomplete cuboid-to-quartic reduction; the omitted 5-divisibility branch prevents the claimed conclusion.",
-      "evidence": "The initial reduction assumes 5 does not divide the scaling parameter by using the false assertion that -1 is a nonsquare modulo 5. Since 2^2=-1 mod 5, that inference fails. The subsequent primitive Pythagorean parametrization and quartic are not shown to cover every hypothetical cuboid.",
+      "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 4/5.",
+      "status": "hand_proof_in_scope",
+      "scope": "Fixed-ratio exclusion only. The original M-211 proof attempt is withdrawn, but a new complete two-factor branch analysis and hand-checked elliptic descent proves the theorem. This does not solve the unrestricted perfect-cuboid problem.",
+      "evidence": "Exact reduction to a^2+b^2=H^2, M^2=25a^2+16b^2, N^2=16a^2+25b^2. Factoring both weighted-square equations gives squarefree parts d,d' dividing 15. Modulo 16 and coprimality leave six pairs. Modulo 3 eliminates (1,1) and every pair with 3|d, leaving only (1,5),(5,1). These force exactly one of a,b divisible by 5 and 5∤H. The two remaining face diagonals yield two primitive Pythagorean triples with common hypotenuse; Euclid parametrization in both parity cases gives q^2=25p^4+14p^2+25 with p>1. A hand-checked 2-isogeny descent on E:y^2=x(x-64)(x+36) proves rank zero; reduction at 7,11 and eight explicit points determine E(Q), and no point maps back with p>1.",
       "depends_on": [],
       "source_files": [
+        "FIXED_RATIO_4_5_FACTOR_AUDIT.md",
+        "FIXED_RATIO_LEDGER.md",
         "M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md",
-        "scripts/m211_fixed_4_5_ratio_audit.py",
-        "FIXED_RATIO_LEDGER.md"
+        "scripts/m211_fixed_4_5_ratio_audit.py"
       ],
       "gaps": [
-        "Repair the missing branch or find an independent proof of the 4/5 exclusion.",
         "No conclusion for the unrestricted perfect-cuboid problem."
       ]
     },
