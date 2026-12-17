@@ -27,7 +27,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(3\) | \(n=5\) | Open after audit | The recorded modulo-5 argument used the false claim that \(-1\) is a nonsquare modulo \(5\) |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
-| \(4\) | \(n=5\) | Recorded elliptic-descent exclusion | Quartic-to-elliptic-curve map and two-isogeny descent; detailed independent re-audit not performed in this session |
+| \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo 5 |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
 | \(11\) | \(n=61\) | Open after audit | Exact simultaneous-Pythagorean system; local condition \(399\mid ab\) |
 
@@ -44,4 +44,11 @@ If \(U,V\) are the remaining face diagonals and \(M=sU/g,\ N=sV/g\), the rationa
 Conversely, every positive integer solution gives a perfect cuboid with edges \((rH,sa,sb)\) and space diagonal \(nH\). Thus this is an exact equivalent system for every exceptional ratio.
 
 The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The common structure is real, but the residual simultaneous-square system is not uniformly eliminated by the methods presently recorded. In particular, \(3/5\) and \(11/61\) must not be listed as proved impossible on the basis of the withdrawn arguments.
+### 4.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+
+The former M-211 argument is withdrawn. Its first reduction asserts that \(5\nmid k\), because \(b^2+c^2\equiv0\pmod5\) would force \(5\mid b,c\) when \(5\mid k\). That implication is false: \(-1\) is a square modulo \(5\), since \(2^2\equiv-1\pmod5\). Nonzero solutions to \(b^2+c^2\equiv0\pmod5\) exist.
+
+The subsequent assertion that exactly one of \(b,c\) is divisible by \(5\), and hence the later two-Pythagorean-triples/quartic reduction, depends on the unproved condition \(5\nmid k\). The elliptic descent may correctly analyze its quartic, but it cannot exclude \(4/5\) without a valid derivation of that quartic from every hypothetical cuboid.
+
+**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case is open in this project pending a repaired reduction.
 
