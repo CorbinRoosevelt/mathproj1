@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "283008d9359bd6c2b17317b4745f7d8eb39c3b8c",
-  "count": 755,
+  "snapshot_commit": "7bdc580a6af4de7212a57b86582a9e89e125f2ae",
+  "count": 757,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1637,14 +1637,14 @@
     },
     {
       "path": "FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md",
-      "blob_sha": "ae3522311355695cbce7c2697a140fcc40ff5e8b",
-      "size_bytes": 4229,
+      "blob_sha": "7d0c84538813baec21f84b44090efb4025da517e",
+      "size_bytes": 12656,
       "category": "research_note"
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "865c0605aeec617348322713573de3fca15d131b",
-      "size_bytes": 19992,
+      "blob_sha": "17a7f36bfd6937bef241e4517481bbff08c29a9d",
+      "size_bytes": 20421,
       "category": "research_note"
     },
     {
@@ -3209,8 +3209,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "1a3c4977d85f49345186d27f223cfdc2fba09995",
-      "size_bytes": 77181,
+      "blob_sha": "602cd8c5d3831fcd64777f5edf6f3692b233a673",
+      "size_bytes": 77385,
       "category": "documentation"
     },
     {
@@ -3299,14 +3299,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "8b7e1e1d1ef67c1277da290fbff63ae04481492f",
-      "size_bytes": 135244,
+      "blob_sha": "62756f0c0dd7f37f5d55b2fc6588b0949ff97711",
+      "size_bytes": 135631,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "dc0f48a7fbf205b09fd872933721f5a9f44f41e7",
-      "size_bytes": 109165,
+      "blob_sha": "0a2d15bea0427a831383fdc5aaf4c686255bcaf5",
+      "size_bytes": 113988,
       "category": "research"
     },
     {
@@ -3347,14 +3347,26 @@
     },
     {
       "path": "research/scripts/5_13_gaussian_product_audit.py",
-      "blob_sha": "3a2816dc50b17ea0bab9784210df1232d8ba42d6",
-      "size_bytes": 1508,
+      "blob_sha": "855265a52223810d248f7c96767f4feffe902d78",
+      "size_bytes": 3103,
       "category": "computational_script"
     },
     {
       "path": "research/scripts/5_13_local_residue_screen.py",
       "blob_sha": "0628ce520356ab5e95f3c5646850d9d22eea4b6e",
       "size_bytes": 1605,
+      "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/5_13_shared_jacobian_audit.py",
+      "blob_sha": "1da8e1b60c1eef7b8b7fce0898ead26862d2d83b",
+      "size_bytes": 3442,
+      "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/5_13_squarefree_cover_local_sieve.py",
+      "blob_sha": "689452ccfadd81189648248d5380c795739be01a",
+      "size_bytes": 2545,
       "category": "computational_script"
     },
     {
@@ -3365,8 +3377,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "0a2352c0a5410516dfbfd62c37cfc0c4d38131e2",
-      "size_bytes": 239537,
+      "blob_sha": "164adccce64be86e6ed5563068bf0831e196b4d2",
+      "size_bytes": 239925,
       "category": "research_note"
     },
     {
