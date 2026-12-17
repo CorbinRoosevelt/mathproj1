@@ -392,3 +392,28 @@ Together with the non-torsion points already exhibited, each rank is at least on
 oxed{5leqoperatorname{rank}operatorname{Jac}(C)(mathbb Q)leq12.}
 ]
 The upper bounds use only necessary congruences at primes up to 199 and are therefore valid, but coarse. They are not full Selmer computations or exact rank determinations.
+
+
+## 13. Prime-square strengthening of the 2-isogeny rank bounds
+
+The local descent test in §12 has been strengthened to primitive projective solubility modulo (p^2), for every prime (ple199). For a primitive pair ((U,V)mod p^2), either (V) is a unit and one scales to ((u,1)), or (pmid V) and primitivity forces (U) to be a unit, giving the chart ((1,ps)). The updated script enumerates both charts completely.
+
+The resulting survivor supersets for the two descent images are:
+[
+egin{array}{c|rr|r}
+&#alpha_E	ext{ survivors}&#alpha_{E'}	ext{ survivors}&r(E)	ext{ upper bound}\
+hline
+E_{ab}&4&4&2\
+E_{MN}&8&1&1\
+E_H&32&1&3
+end{array}
+]
+These are still supersets, not actual descent images. Since image sizes are powers of two, the standard 2-isogeny rank formula gives the displayed rigorous upper bounds. The already established non-torsion points then give
+[
+r(E_{ab})in{1,2},quad r(E_{MN})=1,quad r(E_H)in{1,2,3},
+]
+and hence
+[
+oxed{5leoperatorname{rank}operatorname{Jac}(C)(mathbb Q)le10.}
+]
+The updated reproducible script is research/scripts/11_61_two_isogeny_local_sieve.py. It tests every prime (ple199) modulo (p^2), and does not claim a full Selmer computation. The (p^3) spot-check at (p=2,3,5,7,11,13,17,19) removed no further classes.
