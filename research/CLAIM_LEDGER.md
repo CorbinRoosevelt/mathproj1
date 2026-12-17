@@ -460,25 +460,43 @@ the exact ranks \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\
 **Evidence.** [rho-model decomposition](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [D rank-four proof](../5_13_D_GENUS3_JACOBIAN_RANK4.md); [D0 rank-one proof](../5_13_D0_EXPLICIT_NONTORSION_POINT.md).
 
 
-## M-220 — No perfect cuboid has edge/body-diagonal ratio 5/13
+## M-220 — Withdrawn attempted 5/13 exclusion
 
-**Claim.** The fixed ratio \(5/13\) is impossible.
+**Claim:** an earlier attempted proof asserted that the 5/13 case was impossible by mapping the required interval to positive finite x-coordinates on a rank-zero elliptic curve.
 
-**Status:** hand_proof_in_scope.
+**Status:** withdrawn.
 
-**Proof.** The exact square-coordinate descent gives \(\tau=\rho^2\), \(0<\rho<32\), and the rational quadratic discriminant gives \(z_0^2=(\rho^2-1024)(\rho^2-26244)\). Put \(t=\rho^2\), \(Q(t)=(t-5184)^4+18720^2t^2\), and \(R(t)=(t-1024)(t-26244)\). Then \(\eta=zz_0\) is rational and satisfies \(\eta^2=Q(t)R(t)\) with \(0<t<1024\).
+**Error:** the asserted isomorphism was false. Since \(704545920=130\cdot2328^2\), the curve \(y^2=x^3+704545920^2x\) is Q-isomorphic to \(E_{130}:Y^2=X^3+130^2X\), not to \(Y^2=X^3+X\). The corrected elliptic factor has rank exactly 2 and rational points in the relevant image interval. The attempted contradiction is invalid.
 
-The genus-two curve has reciprocal quotient (with \(s=t+5184^2/t\), \(w=\eta(t+5184)/t^2\))
+**Evidence:** [withdrawal/correction note](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [corrected rank-two script](../scripts/5_13_G2_elliptic_quotient_rank2.py).
+
+## M-221 — Exact rank-two elliptic quotient of the 5/13 genus-two curve
+
+**Claim.** The reciprocal quotient of
 \[
-w^2=(s+10368)(s-27268)((s-10368)^2+18720^2).
+G:\eta^2=Q(t)(t-1024)(t-26244),\quad
+Q(t)=(t-5184)^4+18720^2t^2
 \]
-After \(u=s+10368\), \(X=-1/u\), \(Y=w/u^2\), a rational scaling and translation give
+maps to
 \[
-E:y^2=x^3+704545920^2x,\qquad
-x=780420096\left(1-\frac{37636}{u}\right).
+E_{130}:Y^2=X^3+130^2X,
 \]
-The interval \(0<t<1024\) forces \(u>37636\), hence \(x>0\). But \(E\) is Q-isomorphic to \(Y^2=X^3+X\). A 2-isogeny descent gives rank zero: the two Kummer image sizes are \(1\) and \(4\). Good reductions at 3 and 5 bound torsion by 4; the duplication formula excludes order 4, so the only rational points are \(O,(0,0)\). This contradicts \(x>0\).
+and \(\operatorname{rank}E_{130}(\mathbb Q)=2\).
 
-**Evidence.** [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact map and arithmetic certificate](../scripts/5_13_G2_rankzero_obstruction.py); [square-coordinate descent](../5_13_C2_SQUARE_NUMERATOR_DESCENT.md).
+**Status:** exact_2_isogeny_descent_verified.
 
-**Scope.** This excludes the fixed ratio \(5/13\) and, with the elementary square-gap argument, every feasible reduced ratio \(5/n\). It does not solve the unrestricted perfect-cuboid problem.
+**Map.** Put \(s=t+5184^2/t\), \(w=\eta(t+5184)/t^2\), \(u=s+10368\). Then
+\[
+w^2=u(u-37636)((u-20736)^2+18720^2).
+\]
+The Weierstrass transformation gives
+\[
+X=144(1-37636/u),\qquad Y^2=X^3+130^2X.
+\]
+For \(0<t<1024\), this implies \(0<X<144\).
+
+**Rank certificate.** The first-isogeny Kummer image is exactly \(\{1,10,26,65\}\), represented by \(O\), \((26,676)\), and the quartic covering solutions \((M,e,N)=(197,9,122770)\), \((73,28,44785)\). Modulo \(2^8\), the dual-isogeny image is exactly \(\{1,-1,65,-65\}\), represented by the four rational 2-torsion points. The 2-isogeny formula gives \(2^r=4\cdot4/4=4\), so \(r=2\).
+
+**Scope.** This does not classify the rational points of \(G\) or settle the required interval. The quotient has rational points in \(0<X<144\); the rational lifting condition back to \(G\) remains open.
+
+**Evidence.** [Corrected quotient/rank note](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact script](../scripts/5_13_G2_elliptic_quotient_rank2.py).
