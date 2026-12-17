@@ -23,6 +23,13 @@ the three factors have even valuations: if \(v_p(x)<0\), all three valuations
 equal \(v_p(x)\) and their sum is even; if \(v_p(x)\ge0\), at most one factor
 can have positive valuation and the product being a square forces it even.
 Consequently the squareclasses are supported on \(\{2,5,7,337\}\).
+For completeness, this support restriction also holds for every locally
+soluble 2-covering, not just for rational points. If an odd prime \(p\) outside
+this set divided one \(d_i\), the square-product condition would force it to
+divide exactly two, say \(d_1,d_2\). Reducing (1) modulo \(p\) gives
+\(U_0\equiv U_3\equiv0\pmod p\). The second equation then forces
+\(U_1\equiv0\pmod p\), and the first forces \(U_2\equiv0\pmod p\), contrary
+to primitivity. Thus no such prime divides any \(d_i\).
 
 The three squarefree divisor sets are
 \[
@@ -87,12 +94,9 @@ are the rational 2-torsion points, and the last four are \(P+T\) for
 \(T\in E[2]\). In particular all eight coverings have rational points, not
 merely points modulo the tested primes.
 
-At every prime outside \(\{2,5,7,337\}\), the curve and these coverings have
-good reduction: all \(d_i\) are units and the three branch points remain
-distinct. A smooth genus-one curve over \(\mathbb F_p\) has at least
-\(p+1-2\sqrt p>0\) points by Hasse's bound, and a smooth point lifts by
-Hensel's lemma. Thus no further local conditions occur. The eight classes
-are exactly the 2-Selmer group.
+All eight survivors have explicit rational points, so they are locally
+soluble at every place. Every other candidate fails at one of the four tested
+bad primes. Thus the eight classes are exactly the 2-Selmer group.
 
 ## 4. Rank
 
