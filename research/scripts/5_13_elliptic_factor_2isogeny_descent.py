@@ -98,7 +98,7 @@ Delta_E65_dual=16*bp*bp*(ap*ap-4*bp)
 assert abs(Delta_E65)==2**6*5**6*13**6
 assert abs(Delta_E65_dual)==2**12*5**6*13**6
 E65_d=sf_divisors([5,13])
-E65_dual_d=sf_divisors([5,13])
+E65_dual_d=sf_divisors([2,5,13])
 # On E65, +/-5 and +/-13 fail modulo 16.
 assert_obstructed(a,b,[5,-5,13,-13],2,4)
 E65_survivors={1,-1,65,-65}
@@ -106,15 +106,21 @@ E65_survivors={1,-1,65,-65}
 assert 65**3-65**2*65==0
 assert (-65)**3-65**2*(-65)==0
 
-# On E65', negative d have no nontrivial real solution. d=5 fails mod 25
-# at p=5; d=13 fails mod 169 at p=13. d=65 has (M,e,N)=(1,2,65).
+# On E65', negative d have no nontrivial real solutions. Positive d=5
+# fails mod 25 at p=5; d=13 fails mod 169 at p=13; d=130 fails mod 25
+# at p=5; d=2 fails mod 125 at p=5. Survivors 1,10,26,65 all have
+# explicit rational representatives.
 assert_obstructed(ap,bp,[5],5,2)
 assert_obstructed(ap,bp,[13],13,2)
-E65_dual_survivors={1,65}
+assert_obstructed(ap,bp,[130],5,2)
+assert_obstructed(ap,bp,[2],5,3)
+E65_dual_survivors={1,10,26,65}
+# d=10: (M,e,N)=(3,1,50); d=26: (1,1,26); d=65: (1,2,65).
+assert 50**2==10*3**4+(16900//10)*1**4
+assert 26**2==26*1**4+(16900//26)*1**4
 assert 65**2==65*1**4+(16900//65)*2**4
-x=F(65,4)
-y=F(4225,8)
-assert y*y==x**3+16900*x
+for x,y in [(F(90),F(1500)),(F(26),F(676)),(F(65,4),F(4225,8))]:
+    assert y*y==x**3+16900*x
 
 # Discriminant bad-prime supports: E+ and E+' use {2,5,13,97};
 # E65 and E65' use {2,5,13}. All local tests above are at bad primes.
@@ -126,10 +132,10 @@ assert len(E65_survivors)==4 and len(E65_dual_survivors)==4
 assert len(Eplus_survivors)*len(Eplus_dual_survivors)//4==2
 assert len(E65_survivors)*len(E65_dual_survivors)//4==4
 rank_Eplus=1
-rank_E65=1
+rank_E65=2
 rank_Eminus=rank_E65  # E- is 2-isogenous to E65.
 rank_J_C2=rank_Eplus+rank_Eminus
 assert rank_J_C2==3
 
 print("PASS: exact 2-isogeny image sets for E+ and E65.")
-print("      rank(E+)=rank(E65)=rank(E-)=1; rank(J(C2))=2.")
+print("      rank(E+)=1, rank(E65)=rank(E-)=2; rank(J(C2))=3.")
