@@ -104,7 +104,7 @@ Thus exactly one of \(x,y\) is even, and that even number is \(2\pmod4\). Since 
 \[
 y^2-x^2\equiv3\text{ or }5\pmod8.
 \]
-Exactly one of \(u,v\) is even and it is divisible by \(4\), so
+Exactly one of \(u,v\) is even and it is divisible by \(8\), so
 \[
 v^2-u^2\equiv7\text{ or }1\pmod8.
 \]
