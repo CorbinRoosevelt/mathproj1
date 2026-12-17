@@ -1,13 +1,15 @@
-## Fixed ratio \(11/61\): exact reduction; nonexistence remains open
+## Fixed ratio \(11/61\): exact reduction and a remaining divisibility branch
 
-The ratio \(11/61\) is an exceptional square-gap case because \(61^2-11^2=60^2\). The exact equivalent primitive system is
+The exact simultaneous-square system is
 \[
 a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
-N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+N^2=121a^2+3721b^2,\quad\gcd(a,b)=1.
 \]
-A direct residue calculation proves the necessary condition \(399\mid ab\). This is a rigorous reduction, **not** an impossibility proof.
+A factor-gcd descent proves the necessary condition \(11\mid ab\), which combines with the earlier local restriction \(399\mid ab\) to give \(4389\mid ab\). The remaining cases \(11\mid a\) or \(11\mid b\) are open; no nonexistence claim is made.
 
-- [Detailed derivation and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
+- [Exact reduction and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
+- [Factor-gcd descent and remaining branches](FIXED_RATIO_11_61_FACTOR_DESCENT.md)
+- [Exact residue audit](research/scripts/11_61_factor_descent_audit.py)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
