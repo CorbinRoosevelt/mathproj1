@@ -355,3 +355,40 @@ Consequently all three distinct elliptic factors have positive rank, and
 operatorname{rank}operatorname{Jac}(C)(mathbb Q)geq5=g(C).
 ]
 Classical Chabauty on the genus-five curve is therefore unavailable. This refutes the earlier rank-zero (E_H) shortcut. Quadratic Chabauty or a Mordell–Weil sieve may still be possible, but exact ranks and the common-lift obstruction remain unresolved.
+
+
+## 12. Coarse 2-isogeny rank bounds for the three factors
+
+For (E:y^2=x^3+Ax^2+Bx), let
+[
+E':y^2=x^3-2Ax^2+(A^2-4B)x.
+]
+The standard 2-isogeny rank formula is
+[
+2^{r(E)+2}=|operatorname{Im}alpha_E|,
+|operatorname{Im}alpha_{E'}|.
+]
+Every class in the descent image is represented by a signed squarefree divisor (d) of (B) (or (B'=A^2-4B)), and requires a rational solution of
+[
+N^2=dU^4+A U^2V^2+(B/d)V^4.
+]
+The [reproducible local sieve](research/scripts/11_61_two_isogeny_local_sieve.py) checks this necessary condition projectively modulo every prime (pleq199). Its survivors are supersets of the true descent images, not the images themselves. For the isogenous curves (E'), the quadratic factor has discriminant (16B<0), so (xgeq0) and only positive squareclasses are tested.
+
+The coefficient pairs and resulting survivor counts are:
+[
+egin{array}{c|rr|rr|r}
+& A&B&A'&B'&(#E	ext{ survivors},#E'	ext{ survivors})\hline
+E_{ab}&3600&-450241&-7200&14760964&(4,4)\
+E_{MN}&3479&-435600&-6958&13845841&(16,1)\
+E_H&13816559&-202502599200&-27633118&191707312997281&(64,1)
+end{array}
+]
+The 2-isogeny rank formula therefore gives
+[
+r(E_{ab})leq2,qquad r(E_{MN})leq2,qquad r(E_H)leq4.
+]
+Together with the non-torsion points already exhibited, each rank is at least one. Hence
+[
+oxed{5leqoperatorname{rank}operatorname{Jac}(C)(mathbb Q)leq12.}
+]
+The upper bounds use only necessary congruences at primes up to 199 and are therefore valid, but coarse. They are not full Selmer computations or exact rank determinations.
