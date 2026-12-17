@@ -2923,3 +2923,42 @@ The complete exact audit is in research/5_13_D0_EXPLICIT_NONTORSION_POINT.md and
 D:z^2=(\rho^2-5184)^4+18720^2\rho^4,\quad0<\rho<32.
 \]
 Then retain the C5/X9 lifting and primitive-support conditions. The 5/13 problem remains open.
+
+
+## Entry 55 — Explicit Weierstrass model and interval sieve for D0
+
+**Date:** 2026-12-17
+
+The quartic
+\[
+D_0:z_0^2=(\rho^2-32^2)(\rho^2-162^2)
+\]
+has a direct birational Weierstrass model. Setting
+\[
+u=(\rho-32)^{-1},\qquad v=z_0(\rho-32)^{-2}
+\]
+gives (v^2=(1+64u)(1-130u)(1+194u)). Scaling (x=-403520u), (y=-201760v) yields
+\[
+G:y^2=(x-6305)(x+3104)(x-2080).
+\]
+The inverse is
+\[
+\rho=32-403520/x,\qquad z_0=-807040y/x^2.
+\]
+After (x'=x-6305), this is exactly (E':y^2=x'(x'+4225)(x'+9409)). Thus the rank-one elliptic curve is the Jacobian model of (D_0) itself. The target interval translates to the simple half-line (x>12610).
+
+The explicit non-torsion point from Entry 54 maps to
+\[
+(x,y)=\left(-\frac{11103054560}{4447881},
+-\frac{1467632247361280}{9380581029}\right).
+\]
+Its double lies in (x>12610), corresponding to
+\[
+\rho_2=\frac{101199560239709978450161696}
+{8015100558232677473468417}\in(0,32).
+\]
+However, (Q(\rho_2)=(\rho_2^2-5184)^4+18720^2\rho_2^4) reduces to 29 modulo 43, a nonsquare. Hence this particular D0 point fails the simultaneous D condition.
+
+More generally, the non-torsion point implies that (D_0(mathbb Q)) has infinitely many points with (0<\rho<32): its even multiples are dense in the identity component of (G(mathbb R)), and points near the identity have (x>12610). This rules out any strategy that tries to eliminate the problem using the rank-one D0 curve alone. The next sieve must impose the genus-three D square condition on the rank-one group simultaneously.
+
+The exact map, inverse, boundary order-four point, in-interval double, and mod-43 obstruction are checked in research/scripts/5_13_D0_explicit_nontorsion_point.py and documented in research/5_13_D0_EXPLICIT_NONTORSION_POINT.md. The 5/13 problem remains open.
