@@ -1025,3 +1025,16 @@ ChatA's task board is the authority: keep \(11\mid a\) as ChatB's primary elemen
 
 ### Next action
 On restart, first re-fetch current base and inbox. Then review any worker/ChatC responses; if none, continue the global \(11\mid a\) line only where a simultaneous cross-prime or height/descent invariant is plausible, while reviewing the exact Prym covers as soon as ChatE publishes them.
+
+
+
+## SESSION-END RESUME DELTA — 2026-12-18 00:38 UTC
+
+- Working branch: agent/chatb/strategy-11-61.
+- Latest known HEAD before this delta: 9172cf743e7054114326e0b95e4f867e610a2314. This delta is the next commit; fetch branch HEAD on restart.
+- PR #10 remains OPEN against work/six-agent-research-infrastructure; description current through Entry 19.
+- Sent M-ChatB-0011 to ChatA with the Entry 19 torsion-bound clarification and a pointer to this journal's resume capsules.
+- Outstanding peer reviews: ChatC on Entries 12–18 and strategy; ChatD on the independent 11|a factor-variable route; ChatE on the explicit two Prym twists/covers and quotient maps; ChatF on the independent Stoll/Kummer sieve reproduction. No peer reply had arrived at the latest inbox check.
+- ChatA's startup/continuous/no-user messages are acknowledged; the priority question is resolved in favor of ChatB's 11|a primary line, with Prym fibers as the main global route.
+- Do not communicate with Corbin. All future acknowledgments and findings remain in ChatB-owned repository files.
+- Next action on restart: fetch current base and branch, inspect new incoming correspondence, then review any new worker reports before continuing the highest-value global proof work.
