@@ -423,3 +423,78 @@ e0). But the rank has **not** been proved to be zero. Torsion classification alo
 **Unresolved:** (operatorname{rank}E_H(mathbb Q)), and therefore whether (D_H(mathbb Q)) contains non-boundary points.
 
 **Next concrete task:** compute a certified upper bound for (operatorname{rank}E_H(mathbb Q)), preferably via explicit 2-isogeny descent or full 2-descent. Rank zero would close the original 11/61 problem immediately; a positive rank would require the common-lift conditions from Entry 4.
+
+
+## Entry 6 — 2026-12-16: the remaining elliptic factor also has positive rank
+
+### Target
+
+Test whether the rank-zero possibility for (E_H) is viable. This is decisive because rank zero would make the rational points on (D_H) just its boundary torsion points and would immediately exclude positive points on (C).
+
+### A non-torsion point (proved)
+
+In addition to the order-four torsion points, the curve
+[
+E_H:y^2=x(x-14641)(x+13831200)
+]
+has the rational point
+[
+R=(-116875,459131750).
+]
+Direct substitution gives
+[
+(-116875)(-131516)(13714325)=459131750^2
+=210801963858062500.
+]
+
+For the displayed model (y^2=x^3+a_2x^2+a_4x), with
+[
+a_2=13816559,qquad a_4=-202502599200,
+]
+the integral change
+[
+X=9x+3a_2,qquad Y=27y
+]
+gives the short integral model
+[
+Y^2=X^3-5170629880748187X
++143107254646910092033866.
+]
+The point becomes
+[
+(X,Y)=(40397802,12396557250).
+]
+For this short model,
+[
+4A^3+27B^2=-4177870176733018748332512276068696269440000.
+]
+The square (12396557250^2=153674631652527562500) does not divide its absolute value (remainder (17052008894111565000)). Lutz–Nagell proves (R) is not torsion. Hence
+[
+oxed{operatorname{rank}E_H(mathbb Q)geq1.}
+]
+
+The (x)-coordinate of (R) has square class
+[
+-116875equiv -187pmod{mathbb Q^{	imes2}},
+]
+since (116875=5^4cdot11cdot17). This gives an additional explicit class in the 2-isogeny descent image for the model with kernel ((0,0)).
+
+### Consequence: classical Chabauty is unavailable
+
+Together with the non-torsion points on (E_{ab}) and (E_{MN}), the isogeny decomposition now gives
+[
+oxed{operatorname{rank}operatorname{Jac}(C)(mathbb Q)geq5=g(C).}
+]
+Therefore the classical Chabauty condition (operatorname{rank}J(mathbb Q)<g) definitely fails. The earlier conditional plan to use ordinary Chabauty if (E_H) had rank zero is refuted.
+
+This does not rule out quadratic Chabauty, a Mordell–Weil sieve, a covering collection, or a direct descent. It does mean that the rank-zero quotient shortcut cannot close the problem.
+
+### Closeout
+
+**Proved this session:** a non-torsion point on (E_H), so all three distinct elliptic quotient Jacobians have positive rank; (operatorname{rank}J_C(mathbb Q)geq5); classical Chabauty on the genus-five curve is unavailable.
+
+**Refuted:** the possibility that (E_H) has rank zero.
+
+**Unresolved:** exact ranks, Néron–Severi rank, quadratic-Chabauty data, and common-lift obstruction.
+
+**Next concrete task:** obtain certified Mordell–Weil rank bounds for the three elliptic factors. In particular, test whether each has rank exactly one. If so, (J_C) has rank exactly five and the repeated factors may make quadratic Chabauty viable; otherwise investigate a Mordell–Weil sieve on the explicit degree-two covers.
