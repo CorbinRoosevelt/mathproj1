@@ -646,3 +646,6 @@ The 5/13 search now covers all ten diagonal presentations described in the genus
 
 
 A concrete second genus-five covering model over Q(sqrt(3842)) has now been constructed, with exact quartics and two Q-defined auxiliary Jacobians. Its rank problem reduces to four rational full-2-torsion curves; see the research catalog for the exact audit.
+
+
+The next 5/13 branch now follows Stoll's full Prym covering collection rather than only the earlier GJ Case-2 family. The five quotient elliptic curves reduce to three Q-isomorphism classes; see the research catalog for exact models and the next Selmer/Kummer tasks.
