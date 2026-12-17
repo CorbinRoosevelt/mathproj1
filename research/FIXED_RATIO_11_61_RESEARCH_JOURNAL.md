@@ -2423,3 +2423,38 @@ The exact standard-library audit is research/scripts/5_13_Ha_model_quartic_audit
 **Not proved:** any rank bound for the four rational twists, Selmer sets for this presentation, or nonexistence of a 5/13 cuboid.
 
 **Next concrete task:** perform a certified full 2-descent on those four rational curves. The common Legendre-type model has full rational 2-torsion and small root differences (1,120,121), making it a better rank target than the original Q(i) candidate. Then compute the Selmer twist set and apply the per-twist rank condition.
+
+
+## Entry 44 — 2026-12-16: Stoll's full Prym covering collection is a better next branch
+
+I read Stoll's 2018 paper on diagonal genus-five curves, which improves and extends the González-Jiménez method. The crucial distinction: GJ considers only Case 2 of Stoll's construction. Stoll uses the full 5-dimensional rational 2-torsion kernel G of the Jacobian isogeny, and every nonzero T in G gives an étale double cover. Thirty of the 31 nonzero classes admit the two explicit Prym constructions (15 in each case). Different representations of a given T, and the 2-isogenous elliptic curve, can yield different rank bounds and different fields. This is a wider and more flexible search than the one-model GJ route.
+
+For each locally surviving Selmer image xi, Stoll's method needs some T with
+\[
+\operatorname{rank}F_{T,xi}(K)<[K:\mathbb Q],
+\]
+which is rank at most 3 over a generic biquadratic field. It also uses the action of the sign group A on the image of C(Q) in the product of the five elliptic 2-Selmer groups; one representative per H1-coset suffices. This makes our known rational sign-orbits important, not merely convenient.
+
+I computed the five quotient elliptic curves of the original 5/13 model:
+\[
+E_0=E_1:y^2=x(x-435600)(x+13395600),
+\]
+\[
+E_2:y^2=x(x+3721^2)(x+121^2),
+\]
+\[
+E_3=E_4:y^2=x(x+121)(x+3721).
+\]
+All have full rational 2-torsion, and there are three Q-isomorphism classes. The exact standard-library script checks the models, discriminants, j-invariants, and all ten nonzero 3x3 pivot minors: research/scripts/5_13_stoll_quotient_curves.py.
+
+The two known rational points
+\[
+P_0=(0:1:1:11:61),\qquad P_1=(1:0:1:61:11)
+\]
+have distinct sign-orbits, each of size eight because one coordinate is zero. These should be fed into the Stoll map to determine H1 and the locally surviving H0'.
+
+**Proved:** the five quotient models, their three isomorphism classes, and the nonvanishing of all ten pivot minors.
+
+**Not proved:** the quotient 2-Selmer groups, Kummer-image subgroups H0/H1/H0', any Prym rank bound, or 5/13 nonexistence.
+
+**Next concrete task:** compute full 2-Selmer groups of the three quotient elliptic curves and derive explicit Kummer maps from C to their squareclass pairs. Evaluate on both known sign-orbits, then use local images at good primes to determine H0'. Only after this finite covering set is known should we enumerate the Prym curves.
