@@ -60,8 +60,10 @@ def soluble_mod_p2(d, a, b, p):
     return False
 
 
-def survivors(a, b, support, bad_primes):
+def survivors(a, b, support, bad_primes, positive_only=False):
     candidates = signed_squarefree_divisors(support)
+    if positive_only:
+        candidates = [d for d in candidates if d > 0]
     return sorted(d for d in candidates
                   if all(soluble_mod_p2(d, a, b, p) for p in bad_primes))
 
@@ -159,7 +161,7 @@ def main():
 
     # Dual isogeny: real solubility forces d>0.  Since B'=61^8,
     # the only candidates are 1 and 61; 61 fails mod 11^2 and 17^2.
-    dual = survivors(AP, BP, (61,), BAD)
+    dual = survivors(AP, BP, (61,), BAD, positive_only=True)
     assert dual == [1], dual
     assert not soluble_mod_p2(61, AP, BP, 11)
     assert not soluble_mod_p2(61, AP, BP, 17)
