@@ -54,8 +54,24 @@ where \(U,V,k,x,y\) are positive integers, \(\gcd(U,V)=1\), and \(U,V\) have opp
 
 Conversely, any solution of this system gives a perfect cuboid with edges \(5k,12U,12V\) and space diagonal \(13k\): the displayed equations give the space diagonal and all three face diagonals. Thus this is an exact reformulation of the exceptional fixed-ratio problem.
 
-## Current frontier
+## Current frontier (updated 2026-12-16)
 
-The reduction above is rigorous, but it does not establish that the simultaneous system has no positive primitive solutions. No complete descent, local obstruction, or rational-point computation proving that assertion is supplied in this note. A paired factorization of \(x^2-25k^2\) and \(y^2-25k^2\) now reduces their squarefree parts to three branches \((d,d')=(1,1),(1,5),(5,1)\); see [the factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md). A finite residue sieve through \(p\le500\) proves the necessary condition \(11\,134\,893\mid UV\), but this is not a contradiction.
+The exact simultaneous system above remains the definitive target. Subsequent work has substantially sharpened it:
 
-**Conclusion:** all feasible reduced ratios \(5/n\) with \(n\ne13\) are excluded by the opposite-face square condition. The ratio \(5/13\) remains unresolved in this project ledger. This is a fixed-ratio question and makes no claim about the unrestricted perfect-cuboid problem.
+- Paired factorization leaves original squarefree branches \((d_0,d'_0)=(1,1),(1,5),(5,1)\). The \((1,1)\) branch is now rigorously excluded modulo \(25\); only \((1,5)\) and \((5,1)\) remain.
+- A finite projective residue sieve through \(p\le500\) proves \(11\cdot134\cdot893\mid UV\).
+- Gaussian-integer parametrization gives \(R+iS=\varepsilon(9\pm4i)(m+in)^2\), with \(k=m^2+n^2\), and strengthens the auxiliary leg divisibility to \(72\mid AB\).
+- Retaining both squarefree equations and cross-referencing the two asymmetric original branches leaves four full genus-one coverings, with new squarefree pairs
+  \[
+  (d,e)=(1,65),(5,13),(13,5),(65,1).
+  \]
+  Each has a rational boundary point.
+- Their common Jacobian is
+  \[
+  E_0:y^2=x(x+65^2)(x+97^2),
+  \]
+  with torsion order \(8\) and rank exactly \(1\), proved by an explicit 2-isogeny descent and a non-torsion point. Consequently the four bare coverings have infinitely many rational points; rational-point nonexistence on those curves cannot finish the problem.
+
+The remaining task is to combine the rank-one group structure with the original asymmetric paired-factor identities, positivity, primitive gcd conditions, and the forced prime support. Full derivations are in the [factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md) and [Gaussian/squarefree-cover audit](FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md); the exact rank computation is reproduced in [the 2-isogeny descent script](research/scripts/5_13_E0_isogeny_descent.py), and the full history is in the [research journal](research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
+
+**Conclusion:** all feasible reduced ratios \(5/n\) with \(n\ne13\) are excluded. The \(5/13\) case remains open in this project ledger. This is a fixed-ratio question and makes no claim about the unrestricted perfect-cuboid problem.
