@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "research/scripts/11_61_factor_descent_audit.py"
+      - "research/scripts/11_61_kummer_maps.py"
       - ".github/workflows/11-61-factor-descent-audit.yml"
   pull_request:
     paths:
@@ -20,4 +21,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run exact standard-library audit
-        run: python research/scripts/11_61_factor_descent_audit.py
+        run: |
+          python research/scripts/11_61_factor_descent_audit.py
+          python research/scripts/11_61_kummer_maps.py
