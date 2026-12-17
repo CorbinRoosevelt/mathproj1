@@ -1297,3 +1297,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — final impossibility proof
 - [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — reduces a hypothetical solution to \(G_3\), maps to the genus-two curve \(H\), proves \(H(\mathbb Q)\) consists only of four rational Weierstrass points using two elliptic quotients of the rank-zero curve \(E_H\), and excludes the required real interval.
 - [Exact verification script](scripts/5_13_H2_rankzero_and_G3_points.py) — checks the 2-isogeny descent for \(E_H\), the torsion enumeration, the two quotient maps, and the interval obstruction.
+
+
+## Fixed ratio 7/25 — independent exact audit
+- [Independent audit](FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md) — reruns the exact-rational height and 4,096-case point-pair audit, rechecks the geometric substitutions, and preserves the qualification that the full Mordell–Weil/CPS certificate is user-replayed.
+- [Research journal](FIXED_RATIO_7_25_RESEARCH_JOURNAL.md) — records the current proof status, verified computations, and next independent-certification task.
+- [Exact-rational audit script](../scripts/m214_fixed_7_25_exact_audit.py) and [Magma certificate](../scripts/m214_fixed_7_25_magma_certificate.m).
