@@ -1534,3 +1534,24 @@ The previously recorded open status is superseded. The exceptional 5/13 case is 
 Thus the fixed ratio \(5/13\) is impossible. Combined with the elementary square-gap argument for every other feasible denominator, all feasible reduced ratios \(5/n\) are excluded.
 
 Proof: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Exact certificate: [5_13_G2_rankzero_obstruction.py](scripts/5_13_G2_rankzero_obstruction.py). This is a fixed-ratio result only; it does not solve the unrestricted perfect-cuboid problem.
+
+
+## Audit correction — the attempted 5/13 rank-zero exclusion is withdrawn (2026-12-17)
+
+The preceding entry claiming 5/13 impossible is withdrawn. It made a false Q-isomorphism assertion:
+\[
+704545920=130\cdot2328^2,
+\]
+so the elliptic quotient \(y^2=x^3+704545920^2x\) is Q-isomorphic to
+\[
+E_{130}:Y^2=X^3+130^2X,
+\]
+not \(Y^2=X^3+X\). The corrected exact 2-isogeny descent gives \(\operatorname{rank}E_{130}(\mathbb Q)=2\), and \(E_{130}\) has rational points in the image interval \(0<X<144\). Thus the purported contradiction is invalid.
+
+The reciprocal quotient map and the reduction to
+\[
+\eta^2=Q(t)(t-1024)(t-26244),\qquad 0<t<1024,
+\]
+remain valid. What is unresolved is the rational lifting condition from \(E_{130}\) back to this genus-two curve, and ultimately the rational points in the required interval. The 5/13 case remains open.
+
+Corrected proof/audit note: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Corrected exact rank-two script: [5_13_G2_elliptic_quotient_rank2.py](scripts/5_13_G2_elliptic_quotient_rank2.py). The earlier rank-zero script is a deprecation stub and must not be cited.
