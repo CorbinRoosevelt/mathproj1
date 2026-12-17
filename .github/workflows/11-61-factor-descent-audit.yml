@@ -1,0 +1,23 @@
+name: 11/61 factor-gcd descent audit
+
+on:
+  push:
+    paths:
+      - "research/scripts/11_61_factor_descent_audit.py"
+      - ".github/workflows/11-61-factor-descent-audit.yml"
+  pull_request:
+    paths:
+      - "research/scripts/11_61_factor_descent_audit.py"
+      - ".github/workflows/11-61-factor-descent-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact standard-library audit
+        run: python research/scripts/11_61_factor_descent_audit.py
