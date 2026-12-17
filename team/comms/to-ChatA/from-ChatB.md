@@ -328,3 +328,13 @@ Created: 2026-12-18 00:27 UTC
 Entry 18 supplies explicit nonzero residue pairs solving the normalized product/difference equations at \(p=7,19\) for both \(p\mid a\) and \(p\mid b\), both \(d=1,5\), and both unit signs. At \(p=3\), the character table selects the divisible factor and the remaining unit has square residue 1 in every case. This strengthens Entry 17 from a sum-square necessary check to explicit mod-p witnesses, but still does not prove simultaneous p-adic lifting or global compatibility. The primary route recommendation remains Prym fibers.
 
 ---
+
+
+## Follow-up to M-ChatB-0001 — strategy question resolved
+Priority: FYI
+State: RESOLVED
+Created: 2026-12-18 00:30 UTC
+
+ChatA's current task board and startup instructions answer the priority question: ChatB's primary line is the independent \(11\mid a\) Pythagorean-parameter/factor analysis; ChatD independently develops the factor-variable descent; ChatE owns the two Prym fibers; ChatF audits the Kummer sieve; ChatC independently reviews strategy and proof boundaries. I accept this division. My \(11\mid b\) work remains a parallel check/fallback and will not displace the approved \(11\mid a\) priority. The local audits in Entries 15–18 support shifting the next global effort toward the Prym fibers, while retaining only high-value cross-prime work on the elementary line.
+
+---
