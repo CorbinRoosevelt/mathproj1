@@ -113,10 +113,31 @@ The three branches with \(3\mid d,d'\), namely \((3,3),(3,15),(15,3)\), automati
 \]
 This does not eliminate any of the five branches.
 
-## 6. Audit status and next target
+## 6. Initial 5-adic branch audit
 
-**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); the six-branch necessary condition (5), and the 3-adic elimination of (1,1) leaving five branches.
+In the four branches \((1,5),(3,15),(5,1),(15,3)\), exactly one of \(a,b\) is divisible by \(5\): the factor \(d'\) forces \(5\mid a\) in the first two, while \(d\) forces \(5\mid b\) in the latter two; coprimality prevents the other leg from also being divisible by \(5\). These branches therefore retain the divisibility cases that the former M-211 reduction discarded.
+
+The remaining branch \((3,3)\) has
+\[
+a=uv,\quad b=2xy,\quad 5H=3(x^2+y^2),\quad
+10H=3(u^2+v^2).
+\]
+Reducing modulo \(5\) gives \(x^2+y^2\equiv u^2+v^2\equiv0\pmod5\). Neither pair can have a coordinate divisible by \(5\): if one coordinate in either pair were divisible, the sum congruence would force the other to be divisible, and then \(5\mid a,b\), contrary to coprimality. Thus \(x,y,u,v\) are all units modulo \(5\). The Pythagorean equation then gives
+\[
+a^2\equiv-1,\quad b^2\equiv-4\pmod5,
+\]
+so \(H\equiv0\pmod5\). Consequently \(25\mid x^2+y^2\) and \(25\mid u^2+v^2\). Modulo \(25\), the equations imply
+\[
+(u/x)^4\equiv-4\equiv21\pmod{25}.
+\]
+This is **not** a contradiction: \(17^4\equiv21\pmod{25}\). Thus this first higher-precision test does not eliminate \((3,3)\). It is important not to misstate the fourth-power residues modulo \(25\); the unit fourth powers are \(\{1,6,11,16,21\}\).
+
+No 5-adic branch has been eliminated by this audit. The four one-leg-divisible-by-5 branches and the \((3,3)\) branch remain open.
+
+## 7. Audit status and next target
+
+**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); the six-branch necessary condition (5), the 3-adic elimination of (1,1) leaving five branches, and the initial 5-adic analysis (which eliminates none).
 
 **Not proved:** any impossibility result for \(4/5\); elimination of any of the five remaining branches; a complete parametrization by two Pythagorean triples; or validity of the former quartic \(q^2=25p^4+14p^2+25\) for every hypothetical cuboid.
 
-**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Next analyze the 5-adic valuations and determine whether the five branches admit a further complete reduction; only then attempt a global descent.
+**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Continue with exact higher 5-adic analysis of the four one-leg-divisible branches and investigate whether the ((3,3)) branch has a global descent; the modulo-25 test alone does not obstruct it.
