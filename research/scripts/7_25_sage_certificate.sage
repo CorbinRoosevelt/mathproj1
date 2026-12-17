@@ -10,7 +10,7 @@ from sage.all import *
 E = EllipticCurve(QQ, [0, 576, 0, -30625, 0])
 P = E(QQ(-175), QQ(4200))
 assert E.discriminant() == 16 * (-30625)**2 * (576**2 + 4*30625)
-assert E.is_minimal_model()
+assert E.is_minimal()
 
 print("Sage version:", version())
 print("Curve:", E)
