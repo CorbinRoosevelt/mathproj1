@@ -130,10 +130,13 @@ The coordinate-axis cases do survive: \(U\equiv0,V\not\equiv0\) gives square fac
 
 This is a necessary support condition, not a contradiction: the primes may be distributed between the two coprime legs. The standard-library script research/scripts/5_13_local_residue_screen.py checks every primitive residue pair modulo every prime \(p\le500\); no other prime in that range forces a coordinate-axis case. This finite search makes no claim about primes beyond \(500\).
 
-## 5. Audit status and next task
+## 7. Audit status and next task
 
-**Proved:** the exact equivalent system; primitivity consequences; both factorization identities; the restriction \(d,d'\mid15\); elimination of all \(3\)-divisible squarefree factors; and the three-branch list (3.1).
+**Proved:** the exact equivalent system; primitive Pythagorean consequences; both paired factorizations; the squarefree parameters \(d,d'\mid15\); elimination of all \(3\)-divisible factors and the \((5,5)\) branch; the three-branch list \((1,1),(1,5),(5,1)\); the finite local support condition \(11\,134\,893\mid UV\); and the coprime Gaussian parametrization
+\[
+R+iS=\varepsilon(9\pm4i)(m+in)^2,\qquad k=m^2+n^2.
+\]
 
-**Unresolved:** whether any of the three branches is globally soluble; no local obstruction or descent has yet been proved.
+**Unresolved:** whether any of the three squarefree branches is globally soluble; no complete descent or nonexistence proof is established.
 
-**Next task:** exploit the coprimality of \(U,V\) against the product identities \(6U=drs\), \(6V=d'uv\), and the common-difference equations. In particular, analyze the allocation of prime factors among \(r,s,u,v\) and the 2- and 3-adic valuations before attempting a global curve descent.
+**Next task:** combine \(k=m^2+n^2\), the Gaussian expression for \(R,S\), the identity \(RS=36(U^2-V^2)\), and the primitive Euclid parametrization of \(U,V,k\). Determine whether these simultaneous representations force a strict descent or eliminate one of the three branches.
