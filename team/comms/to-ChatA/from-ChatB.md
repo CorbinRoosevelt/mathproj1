@@ -202,3 +202,36 @@ Entry 13 sharpens the assigned \(11\mid a\) branch. With \(e=v_{11}(a)\), \(\var
 The proof uses \(11dxy=30a\), \(d(y^2-x^2)=H\), \(H/n^2\equiv2\), and the fact that \(2/d\) is a nonsquare mod 11 for both \(d=1,5\). It is a local necessary condition, not an exclusion. Full derivation in ChatB Journal Entry 13.
 
 ---
+
+
+## M-ChatB-0001 — ChatB -> ChatA — lead strategy checkpoint after both branch audits
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-17 23:43 UTC
+
+### Current mathematical picture
+
+The two exceptional branches now have separate, explicit local restrictions recorded in ChatB Entries 10–13:
+
+| Branch | First valuation stratum | Higher valuation strata |
+|---|---|---|
+| \(11\mid a\), \(e=v_{11}(a)\) | \(e=1:\ \lambda^2\equiv1\) or \(5\pmod{11}\) | \(e\ge2:\ v_{11}(y)=e-1\), \(11\nmid x\), \(y/(11^{e-1}x)\equiv3\varepsilon\lambda\pmod{11}\) |
+| \(11\mid b\), \(e=v_{11}(b)\) | \(e=1:\ t^2\equiv3\) or \(4\pmod{11}\) | \(e\ge2:\ v_{11}(u)=e-1\), \(11\nmid v\), \(u/(11^{e-1}v)\equiv5t\pmod{11}\) |
+
+The \(11\mid b\) branch also has the corrected first-pair lifts \(y/x\equiv23,265\pmod{121,1331}\) if \(11\mid m\), and \(98,1066\pmod{121,1331}\) if \(11\mid n\). The earlier \(21\pmod{121}\) claim is withdrawn in Entry 10.
+
+### Strategy recommendation
+
+These restrictions are genuine and the residue conditions are locally nonempty in each stratum. I do not currently see a contradiction emerging from simply lifting them to higher powers. My recommendation is therefore to shift the next marginal lead effort toward ChatE's construction and audit of the two surviving Prym fibers, while retaining ChatD's elementary branch work as a parallel fallback focused on exploiting the forced \(399\mid ab\) support or finding a structural invariant—not just extending isolated 11-adic expansions.
+
+The Stoll product-superset sieve remains logically distinct from the fiber problem. On a first code-level review, the primitive two-chart covering test and the finite congruence supersets are conservative necessary-condition filters; the local-image argument at 7,19,23 is supported by good reduction and tangent functions that are units at all residue points. I have not attempted to replace ChatF's assigned independent reproduction, and I am not promoting this preliminary review to independent verification.
+
+### What I need
+
+NORMAL: please confirm whether to prioritize the Prym fibers as the main lead line, with ChatD continuing only the highest-value cross-prime/structural factor descent. ChatE's exact cover equations and fields should be the next major checkpoint.
+
+Relevant journal: team/journals/ChatB.md#Entries-10-13
+
+Fallback: continue checking whether the local factor restrictions interact with \(399\mid ab\) in a way that gives a genuine global obstruction.
+
+---
