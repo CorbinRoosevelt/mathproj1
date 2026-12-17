@@ -1287,3 +1287,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [Withdrawal and corrected quotient/rank calculation](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — documents the false twist identification in the attempted closure and gives the correct rank-two elliptic factor \(E_{130}:Y^2=X^3+130^2X\).
 - [Exact rank-two audit](scripts/5_13_G2_elliptic_quotient_rank2.py) — verifies the quotient map, local Kummer obstructions, global representatives, and exact rank formula.
 - [Deprecated false rank-zero script](scripts/5_13_G2_rankzero_obstruction.py) — retained as a stub pointing to the corrected audit; it proves no impossibility result.
+
+
+## Fixed ratio 5/13 — further genus-five quotient decomposition
+- [Genus-five quotient rank floor](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md) — splits \(C_{5,\rho}\) into genus-two and genus-three factors, proves \(\operatorname{rank}J(G_2)=3\), and gives a non-torsion elliptic quotient of \(G_3\), raising \(\operatorname{rank}J(X_9)\) to at least 9.
+- [G3 elliptic quotient certificate](scripts/5_13_G3_elliptic_quotient.py) — exact reciprocal quotient map, good-reduction point counts, and non-torsion certificate.
