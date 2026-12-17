@@ -58,18 +58,25 @@ N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
 The reduction is reversible: a solution gives edges \((11H,60a,60b)\) and body diagonal \(61H\). A direct local calculation at \(3,7,19\) proves \(399\mid ab\). Neither the system nor its remaining cases have been eliminated. This is an auxiliary fixed-ratio result, not a solution of the unrestricted perfect-cuboid problem. Full derivation: [fixed ratio 11/61](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
 
 
-## M-214 — fixed 7/25 ratio: elliptic-curve candidate (2026-12-14)
+## M-214 — fixed 7/25 ratio: closed without Magma (2026-12-17)
 
-The \(7/25\) rational-diagonal problem reduces to linked points on
-\(E:Y^2=X(X-49)(X+625)\). The uploaded Magma V2.30-1 transcript reports a
-certified full Mordell–Weil group of rank one. Exact rational checks of the
-height-index bound and remaining finite point-pair search are recorded in
-scripts/m214_fixed_7_25_exact_audit.py; the Magma script is
-scripts/m214_fixed_7_25_magma_certificate.m.
+The fixed ratio \(7/25\) is proved impossible. The rational-diagonal system
+reduces to linked points on \(E:Y^2=X(X-49)(X+625)\). An explicit 2-Selmer
+calculation proves rank one; SageMath 10.10 proof mode with database lookup
+disabled and the mwrank library certifies the full Mordell–Weil basis and
+saturation. The absolute Silverman height bound \(B<13.373\), exact
+45,729-digit height calculation, torsion-translation exclusions, and
+9,216-case rational point-pair search complete the contradiction.
 
-**Evidence status:** not independently verified until the reported full-MW
-Magma computation is replayed. This is a fixed-ratio auxiliary result only;
-the universal E1 priority and unrestricted perfect-cuboid problem are unchanged.
+All no-Magma certificate steps passed in
+[GitHub Actions job 50130650189](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189).
+Full proof: [M-214](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md).
+Exact 2-Selmer derivation: [research/7_25_TWO_SELMER_DESCENT.md](7_25_TWO_SELMER_DESCENT.md).
+Finite arithmetic: [7_25_no_magma_exact_audit.py](scripts/7_25_no_magma_exact_audit.py).
+Sage/mwrank certificate: [7_25_sage_certificate.sage](scripts/7_25_sage_certificate.sage).
+
+This closes only the fixed ratio \(7/25\); the unrestricted perfect-cuboid
+problem remains open.
 
 ## M-212 — fixed 2/3 ratio exclusion (2026-12-13)
 
