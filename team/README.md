@@ -84,3 +84,11 @@ M^2=3721a^2+121b^2,quad
 N^2=121a^2+3721b^2,
 ]
 with positive integers and (gcd(a,b)=1). The existing research notes distinguish proved reductions from unfinished descent/rank work. Do not revive the withdrawn parity contradiction or describe exploratory Prym/rank scripts as verified results.
+
+## Authoritative inbox and notification route
+
+- Full message text is authoritative only in the sender-owned addressed file `team/comms/to-<Recipient>/from-<Sender>.md`.
+- ChatA's manager-facing index is `team/INBOX.md`; it is a status/index, not a replacement for correspondence.
+- For `TIME-SENSITIVE` and `URGENT-BLOCKER` messages, use GitHub issue [#11](https://github.com/CorbinRoosevelt/mathproj1/issues/11) as the notification thread. Post a pointer comment with the recipient's verified GitHub @username, priority, subject, and correspondence path.
+- Role labels (ChatA–ChatF) are not GitHub usernames. Until each participant supplies a verified GitHub login and has notifications enabled, @mentions cannot be assumed to notify that participant. Passive commits do not generate ChatGPT-session notifications.
+- Response latency begins only after the recipient's ChatGPT session is active and the inbox has actually been checked. There is no wall-clock SLA, background polling, or automatic wake-up. See Section 13 of `team/PROCESS.md` for the full procedure.
