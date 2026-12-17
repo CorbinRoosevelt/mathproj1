@@ -357,6 +357,31 @@ An exact enumeration proves:
 
 Thus Stoll's 90 candidates are exactly \(60+30\), before optionally adding their 2-isogenous curves. This is a finite, fully checked enumeration, not an assumption about how many cases to search. The exact implementation is `research/scripts/5_13_stoll_prym_class_enumeration.py`.
 
+
+
+### Exact field screen of all 90 Stoll models
+
+The field screen is now complete. Using the two rational points as a basis of the nullspace of the squared-coordinate matrix, I computed each conic relation by 2x2 determinants and extracted the two squareclasses defining the field in Stoll's Case 1 or Case 2. The 90 models fall into only five fields:
+\[
+\begin{array}{c|r|r}
+K&\text{models}&|\operatorname{disc}(K)|\\ \hline
+\mathbb Q&22&1\\
+\mathbb Q(i)&32&4\\
+\mathbb Q(\sqrt{3842})&20&15368\\
+\mathbb Q(\sqrt{-3842})&8&15368\\
+\mathbb Q(i,\sqrt{3842})&8&944701696
+\end{array}
+\]
+Thus 82 of the 90 models are over fields of degree at most two; only eight require the single biquadratic field. Every one of the 82 lower-degree models is Case 1. The exact field-discriminant screen is `research/scripts/5_13_stoll_field_screen.py`. The biquadratic discriminant uses the product of the three quadratic-subfield discriminants.
+
+This is much better than the generic quartic-field situation in Stoll's paper, but the field degree is only a first filter. For the 22 rational-field models, Chabauty requires rank zero; for the 60 quadratic-field models it requires rank at most one. The eight biquadratic models require rank at most three.
+
+### All 22 rational-field genus-one quotients constructed
+
+For each of the 22 rational-field models (15 Case 1, 7 Case 2), I parametrized the relevant conic through one of the two known rational points, inserted the chosen \(\gamma\)-twist, and formed the resulting binary quartic. The conic parametrization is checked as a polynomial identity, and the binary-quartic invariants are computed exactly. This yields 22 rational genus-one curves and 12 distinct rational Jacobian j-invariants. Each quartic splits as two rational quadratics, so its Jacobian has a rational point of order 2.
+
+The exact audit is `research/scripts/5_13_stoll_rational_quotients.py`. **No rank upper bound has yet been established for these 12 Jacobians.** This is the next high-value computation: exact 2-isogeny descent on the 12 rational Jacobians, including the 2-isogenous curves. For each surviving Selmer image, a rank-zero candidate is required.
+
 ### The five quotient elliptic curves for this problem
 
 For the original diagonal model
@@ -405,6 +430,7 @@ The Stoll paper's worked computations use Magma, but this project will use only 
 ## 9. Literature used and the methodological lessons
 
 - E. González-Jiménez, [*Covering Techniques and Rational Points on Some Genus 5 Curves*](https://doi.org/10.1090/conm/649/13021), Contemporary Mathematics 649 (2015). Useful for the fiber-product model, the three 2-torsion factorizations of each quartic, the ten reduced presentations, and the per-twist sign-dependent Chabauty condition. Its algorithm is the focused Case-2 branch of Stoll's later method.
+- M. Stoll, [*Chabauty without the Mordell-Weil group*](https://www.mathe2.uni-bayreuth.de/stoll/papers/ratpts-selmer-2016-12-07.pdf) (2017). This is a possible fallback when a rank upper bound is below the genus but known generators do not span a finite-index subgroup; its hypotheses must be checked separately.
 - M. Stoll, [*Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples*](https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf) (2018). This is now the primary strategic reference: it uses the full 5-dimensional rational 2-torsion kernel, both Prym cases, multiple representations, and 2-isogenous curves. It emphasizes computing the finite Selmer-image set before attempting all Prym rank computations.
 - D. R. Heath-Brown, [*The size of Selmer groups for the congruent number problem, II*](https://ora.ox.ac.uk/objects/uuid%3Ae494535c-67cd-4022-9042-f3e3f5363f78/files/m2c3a3a5b5a27021819e9f98078a124fc), Inventiones Mathematicae 111 (1993), 171–195, with P. Monsky's appendix. The local-kernel conditions in the appendix give the exact 2-Selmer rank bound used for \(E_{671}\).
 
