@@ -4,7 +4,7 @@ The three quotient Jacobians (E_{ab},E_{MN},E_H) all have explicit non-torsion r
 \[
 7\leq\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\leq9.
 \]
-The exact rank of E_H remains undetermined. Ordinary Chabauty is ruled out by the lower bound. These are not full Selmer computations for E_H; its exact rank and the simultaneous lifting obstruction remain unresolved. Details and script are in the [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) and [companion note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+The exact rank of E_H remains undetermined. Its 32 local survivor classes persist through p<=2000; the remaining 24 covering quartics have no primitive integer points in the box U,V<=5000, which is finite evidence only. Ordinary Chabauty is ruled out by the lower bound. These are not full Selmer computations for E_H; its exact rank and the simultaneous lifting obstruction remain unresolved. Details and script are in the [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) and [companion note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
 
 ## 11/61 fixed-ratio research update
 
