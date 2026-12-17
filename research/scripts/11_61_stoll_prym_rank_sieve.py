@@ -70,21 +70,79 @@ def pollard_rho(n):
     if n % 2 == 0:
         return 2
     c = 1
-    while True:
+    for _attempt in range(200):
         x = y = 2
         divisor = 1
-        while divisor == 1:
+        for _step in range(200000):
             x = (x * x + c) % n
             y = (y * y + c) % n
             y = (y * y + c) % n
             divisor = gcd(abs(x - y), n)
-        if divisor != n:
+            if divisor != 1:
+                break
+        if divisor != n and divisor != 1:
             return divisor
         c += 1
+    raise ArithmeticError("Pollard rho did not split the composite")
+
+
+def is_probable_prime(n):
+    if n < 2 ** 64:
+        return is_prime64(n)
+    small = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71)
+    for p in small:
+        if n % p == 0:
+            return n == p
+    d, s = n - 1, 0
+    while d % 2 == 0:
+        d //= 2
+        s += 1
+    for a in small:
+        x = pow(a, d, n)
+        if x in (1, n - 1):
+            continue
+        for _ in range(s - 1):
+            x = x * x % n
+            if x == n - 1:
+                break
+        else:
+            return False
+    return True
+
+
+_PRIME_CACHE = {}
+
+
+def is_prime_exact(n):
+    n = int(n)
+    if n in _PRIME_CACHE:
+        return _PRIME_CACHE[n]
+    if n < 2 ** 64:
+        answer = is_prime64(n)
+        _PRIME_CACHE[n] = answer
+        return answer
+    if not is_probable_prime(n):
+        _PRIME_CACHE[n] = False
+        return False
+    # Pocklington certificate using the complete factorization of n-1.
+    # The recursion terminates because every factor of n-1 is smaller than n.
+    factors_nm1 = factorint_exact(n - 1)
+    for q in factors_nm1:
+        found = False
+        for a in range(2, min(n, 10000)):
+            if pow(a, n - 1, n) == 1 and \
+               gcd(pow(a, (n - 1) // q, n) - 1, n) == 1:
+                found = True
+                break
+        if not found:
+            _PRIME_CACHE[n] = False
+            return False
+    _PRIME_CACHE[n] = True
+    return True
 
 
 def factorint_exact(n):
-    """Exact factorization; deterministic Miller-Rabin for all <2^64."""
+    """Exact factorization, with deterministic primality certificates."""
     n = abs(int(n))
     if n < 2:
         return {}
@@ -93,29 +151,25 @@ def factorint_exact(n):
     def split(m):
         if m == 1:
             return
-        if m < 2 ** 64 and is_prime64(m):
+        if is_prime_exact(m):
             factors[m] = factors.get(m, 0) + 1
             return
-        # Trial division removes small factors before Pollard rho.
         for p in (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37):
             if m % p == 0:
                 factors[p] = factors.get(p, 0) + 1
                 split(m // p)
                 return
         d = pollard_rho(m)
-        if d == m:
-            raise ArithmeticError("Pollard rho failed to split a composite")
         split(d)
         split(m // d)
 
     split(n)
     product_check = 1
     for p, e in factors.items():
-        assert p < 2 ** 64 and is_prime64(p)
+        assert is_prime_exact(p)
         product_check *= p ** e
     assert product_check == n
     return factors
-
 
 def positive_divisors(factorization):
     values = [1]
