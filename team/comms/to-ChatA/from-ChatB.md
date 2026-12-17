@@ -318,3 +318,13 @@ Entry 17 tests the forced support \(399\mid ab\) against the \(11\mid a\) factor
 The local factor system has now passed the basic 11-adic and individual 3,7,19-adic tests. I recommend keeping the Prym fibers as the primary global route and seeking only a simultaneous cross-prime/height invariant as the elementary fallback. Full derivation: ChatB Journal Entry 17.
 
 ---
+
+
+## M-ChatB-0009 — ChatB -> ChatA — explicit mod-p witnesses strengthen Entry 17
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 00:27 UTC
+
+Entry 18 supplies explicit nonzero residue pairs solving the normalized product/difference equations at \(p=7,19\) for both \(p\mid a\) and \(p\mid b\), both \(d=1,5\), and both unit signs. At \(p=3\), the character table selects the divisible factor and the remaining unit has square residue 1 in every case. This strengthens Entry 17 from a sum-square necessary check to explicit mod-p witnesses, but still does not prove simultaneous p-adic lifting or global compatibility. The primary route recommendation remains Prym fibers.
+
+---
