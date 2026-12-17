@@ -1352,3 +1352,95 @@ The \(3/5\) and \(4/5\) proofs both used the same mistaken quadratic-character f
 **Open:** \(3/5,4/5,5/13,11/61\). The \(7/25\) argument retains its stated user-replayed, independently-not-yet-replayed certificate status. The elementary nonexceptional denominator exclusions remain intact.
 
 **Next concrete task:** seek a correct treatment of the \(5\mid k\) branch in the \(4/5\) reduction. Do not discard the quartic/elliptic calculation, but do not use it as a cuboid exclusion until the missing branch and the full converse/coverage of the parametrization are repaired.
+
+
+## Entry 22 — 2026-12-16: prove the exceptional ratio 3/5 impossible without computer algebra
+
+### Result
+
+**The fixed ratio \(3/5\) is now proved impossible.** This supersedes Entry 20's statement that \(3/5\) was open after the audit. The old modulo-5 proof remains withdrawn; the new proof does not use its false quadratic-character assertion.
+
+### Exact reduction and first factorization
+
+A hypothetical cuboid with chosen edge \(3k\), space diagonal \(5k\), and opposite face diagonal \(4k\) gives the exact reversible system
+\[
+a^2+b^2=H^2,\quad
+M^2=25a^2+9b^2,\quad
+N^2=9a^2+25b^2,\quad \gcd(a,b)=1.
+\]
+Interchange \(a,b\) so \(a\) is odd and \(b\) even. Then \(H\) is odd and
+\[
+M^2+16b^2=N^2+16a^2=25H^2.
+\]
+
+The factors \((5H-M)/2,(5H+M)/2\) are positive integers with sum \(5H\), product \(4b^2\), and opposite parity. Their common odd prime divisors can only be 5: any common prime \(q\ne5\) divides \(M,5H,b\), hence \(H,b,a\), contradicting primitivity. Thus their squarefree parts coincide and are either 1 or 5. The value 1 would give \(5H=x^2+4y^2\equiv1\pmod8\), whereas \(5H\equiv5\pmod8\). Therefore
+\[
+5\mid b,\qquad b=5xy,\qquad H=x^2+4y^2,
+\]
+with \(x\) odd and \(y\) even.
+
+Applying the same factorization to \(N\), and using \(5\nmid a\), gives odd positive integers \(u,v\) with \(a=uv\) and \(5H=u^2+4v^2\).
+
+### The second-square reduction
+
+The Pythagorean identity now gives
+\[
+a^2=(x^2+4y^2)^2-25x^2y^2
+=(x^2-y^2)(x^2-16y^2).
+\]
+One has \(\gcd(x,y)=1\), and the gcd of the two factors divides 15. Their common signed squarefree part is therefore in \(\{\pm1,\pm3\}\): a factor 5 would imply \(5\mid a\), already excluded by \(5\mid b\). Modulo 8, \(x^2-16y^2\equiv1\), and the product is \(a^2\equiv1\), so \(x^2-y^2\equiv1\). The common squarefree part must be 1. Hence
+\[
+x^2-y^2=R^2,\qquad x^2-16y^2=S^2
+\]
+for positive integers \(R>S\).
+
+Set \(t=(R-S)/y\ne0\). From \((R-S)(R+S)=15y^2\), one obtains
+\[
+w^2=t^4+34t^2+225=(t^2+9)(t^2+25),
+\quad w=2tx/y.
+\]
+Thus the cuboid would give a rational point on
+\[
+E:\quad Y^2=X(X+9)(X+25),\qquad X=t^2>0.
+\]
+
+### Hand-checked 2-isogeny descent
+
+Write \(E:y^2=x^3+34x^2+225x\). Its 2-isogenous curve is
+\[
+E':y^2=x^3-68x^2+256x=x(x-4)(x-64).
+\]
+The real locus of \(E'\) has \(x\ge0\), and its descent coefficient 256 is a square, so its 2-isogeny descent image is exactly \(\{1\}\).
+
+For \(E\), the possible signed squareclasses are \(\pm1,\pm3,\pm5,\pm15\). For a class \(d=\pm3,\pm5\), a rational point would give a primitive integer solution of
+\[
+Z^2=dU^4+34U^2V^2+(225/d)V^4.
+\]
+If \(U,V\) have opposite parity, the right side is 3 or 5 modulo 8. If both are odd, write \(U^2=1+8r,V^2=1+8s\pmod{64}\); the right side is respectively
+\[
+48,\quad20+32(r+s),\quad20+32(r+s),\quad48
+\pmod{64}
+\]
+for \(d=3,-3,5,-5\). None is a square modulo 64. Hence these four classes are absent.
+
+The classes \(1,-1,15,-15\) are represented by \(O,(-9,0),(15,120),(-15,30)\), respectively. The first descent image has size 4. The rank formula gives
+\[
+2^{\operatorname{rank}E(\mathbb Q)}=4\cdot1/4=1,
+\]
+so \(\operatorname{rank}E(\mathbb Q)=0\).
+
+The discriminant is \(2^{12}3^45^4\), and direct counts give \(\#E(\mathbb F_7)=\#E(\mathbb F_{11})=8\). Reduction bounds the rational torsion order by 8. The eight points
+\[
+O,(0,0),(-9,0),(-25,0),(15,\pm120),(-15,\pm30)
+\]
+are therefore all of \(E(\mathbb Q)\). Its only positive \(x\)-coordinates are 0 and 15. Neither can equal \(t^2>0\), because 15 is not a rational square. Contradiction.
+
+### Closeout
+
+**Proved this session:** the \(3/5\) fixed ratio is impossible; the reduction, factorization forcing \(5\mid b\), quartic-to-elliptic map, exact 2-isogeny image calculation, rank-zero conclusion, and rational-point classification are all included in FIXED_RATIO_3_5_IMPOSSIBILITY.md.
+
+**Exploratory / unresolved:** the same argument has not yet been transferred to \(4/5\), \(5/13\), or \(11/61\). Each has different coefficients; no automatic transfer is claimed.
+
+**Errors corrected:** Entry 20's \(3/5\)-open status is superseded. The old modulo-5 nonsquare argument remains invalid and is not used.
+
+**Next concrete task:** audit whether the factorization/squarefree-part argument can be adapted to the \(4/5\) system, paying particular attention to the branch previously lost when \(5\mid k\). No Magma or computer algebra is to be used.
