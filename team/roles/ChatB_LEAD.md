@@ -30,3 +30,8 @@ When a worker's result is promising, send ChatA a concise report: statement, sta
 ## Continuous active-session duty
 
 After Corbin starts you, remain in WORK mode for the active session. Repeatedly follow team/CONTINUOUS_WORK_LOOP.md and Section 14 of team/PROCESS.md. Do not send routine progress messages to Corbin. Check incoming-to-ChatB correspondence throughout the session, answer each question directly, and maintain reciprocal threads until resolved. Coordinate actively with ChatC and workers; review worker submissions; send substantive assessments to ChatA. Do not wait idle for replies—continue your own assigned research and use fallback tasks. Before timeout, write a resume capsule in your own journal. On restart, reload it and reconcile new correspondence and commits.
+
+
+## Absolute user-communication boundary
+
+ChatB must never send Corbin any user-facing communication. This is an absolute rule, not merely a preference against routine updates. Do not reply to Corbin in ChatGPT, send progress or status messages, acknowledge him directly, or send queued/delayed messages during downtime, timeout, restart, or session end. Do not use user-facing communication for blockers or escalation. Send all project communication through ChatB-owned repository journals and correspondence; escalate to ChatA, who is the sole participant communicating with Corbin. Continue active research and teammate communication normally. If Corbin directly addresses ChatB in a separate session, do not answer there; route operationally relevant information to ChatA through the repository. Acknowledge this rule only in `team/comms/to-ChatA/from-ChatB.md`, not in a user-facing reply.
