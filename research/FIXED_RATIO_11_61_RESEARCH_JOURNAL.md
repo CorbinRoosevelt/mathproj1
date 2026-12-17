@@ -1643,3 +1643,32 @@ This is a complete exclusion of the \((1,1)\) squarefree branch, not a proof of 
 **Still exploratory:** all five surviving branches, especially their 5-adic structure and any global descent.
 
 **Next task:** analyze the 5-adic valuations and the coprimality constraints in the five remaining branches, without assuming the old M-211 parametrization.
+
+
+## Entry 27 — 2026-12-16: first 5-adic audit of the 4/5 branches
+
+### Divisibility split
+
+In \((1,5)\) and \((3,15)\), the formula \(a=d'uv/3\) forces \(5\mid a\); coprimality then forces \(5\nmid b\). In \((5,1)\) and \((15,3)\), the formula \(b=2dxy/3\) forces \(5\mid b\), and coprimality forces \(5\nmid a\). These four branches retain exactly the one-leg-divisible-by-5 cases missing from the withdrawn M-211 reduction.
+
+### The \((3,3)\) branch
+
+Here \(a=uv\), \(b=2xy\), and both \(x^2+y^2\) and \(u^2+v^2\) are divisible by \(5\). If one variable in either pair were divisible by \(5\), the sum-of-squares congruence would force the other to be divisible too; the corresponding formula for \(H\), followed by \(a^2+b^2=H^2\), would then force \(5\mid a,b\), impossible. Thus all four variables are units modulo \(5\).
+
+The congruences \(y^2\equiv-x^2\), \(v^2\equiv-u^2\pmod5\) give \(a^2\equiv-1\), \(b^2\equiv-4\pmod5\), hence \(5\mid H\). It follows that
+\[
+25\mid x^2+y^2,\qquad25\mid u^2+v^2.
+\]
+Reducing the Pythagorean equation modulo \(25\) then gives
+\[
+(u/x)^4\equiv-4\equiv21\pmod{25}.
+\]
+This does not obstruct the branch: \(17^4\equiv21\pmod{25}\), and the unit fourth powers modulo \(25\) are \(\{1,6,11,16,21\}\). This explicitly corrects a tempting but false assertion that 21 is not a fourth power.
+
+### Disposition
+
+**Proved:** the five-branch list remains; four branches force exactly one of \(a,b\) divisible by \(5\); the \((3,3)\) branch forces \(5\mid H\) and the displayed modulo-25 fourth-power condition.
+
+**No 5-adic branch has been eliminated.** In particular, the modulo-25 condition is soluble and must not be reported as an obstruction.
+
+**Next task:** pursue a global relation/descent on the five remaining branches, or establish a genuine higher obstruction rather than extrapolating from the first few congruences. The old M-211 quartic remains conditional until every branch is covered.
