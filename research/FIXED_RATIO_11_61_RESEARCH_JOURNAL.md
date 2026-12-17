@@ -1114,3 +1114,48 @@ The 2-isogeny rank inequality gives \(r(E_H)\le3\); the known non-torsion point 
 **Reproducibility:** added `research/scripts/11_61_eh_exact_selmer_local.py`, which enumerates all 128 first-isogeny classes and both dual candidates, verifies the bad-prime congruences, the explicit Hensel witnesses, the 2-adic square tests, and the four-coset partition.
 
 **Next task:** stop increasing search boxes. The useful next computation is a genuine global descent/Cassels–Tate or higher-isogeny calculation on these exact Selmer classes, to determine which of the three remaining cosets are represented by rational points.
+
+
+## Entry 17 — 2026-12-16: prepare a higher 2-power descent across all three rational 2-torsion kernels
+
+### Mathematical target
+
+The exact isogeny Selmer computation in Entry 16 leaves three globally undecided cosets. The next useful step is not another search over the quartics, but a higher 2-power descent on the elliptic curve
+\[
+E_H:y^2=x^3+13816559x^2-202502599200x.
+\]
+This curve has full rational 2-torsion at
+\[
+(0,0),\quad(14641,0),\quad(-13831200,0),
+\]
+and also the rational point
+\[
+P=(464882,1729825922),\qquad 2P=(14641,0).
+\]
+Thus there are three non-equivalent rational 2-isogeny kernels to test. A higher 2-power descent using each kernel may improve the upper bound and, more importantly, expose which locally soluble coverings lift through the next descent.
+
+### Reproducible Magma driver added
+
+Added `research/scripts/11_61_eh_higher_2power_magma.m`. It:
+- constructs the exact integral model of \(E_H\);
+- verifies the three rational 2-torsion points and the visible order-four point;
+- calls `TwoPowerIsogenyDescentRankBound(E,T : MaxSteps:=5, ReturnFourCoverings:=true)` for each of the three kernels;
+- records each returned rank upper bound and the number of four-coverings returned, then prints the minimum bound.
+
+The routine and its arguments are documented in the Magma handbook. This script is a **prepared computation only**: Magma is not installed in the current execution environment, and the script has not been run. No output, improved rank bound, or global non-solubility conclusion is claimed.
+
+### Strategic boundary
+
+The full 2-torsion makes it important to compare all three kernel choices rather than assume the kernel at \((0,0)\) is optimal. A smaller rank bound would be a real advance; if the bound remains 3, the returned four-coverings may still help distinguish the three Selmer cosets. If the routine only returns a bound and not a global point decision, the next stage is to apply the handbook's descent/lifting routines to the surviving coverings, or use the Cassels–Tate pairing on their full 2-coverings.
+
+### Closeout
+
+**Proved this session:** no new theorem; the exact 2-torsion coordinates and the order-four relation are retained from the audited curve model.
+
+**Prepared, not executed:** a Magma higher 2-power descent over all three rational 2-torsion kernels.
+
+**Exploratory / unresolved:** exact rank of \(E_H\); global status of the three classes \(5,22,110\); simultaneous lifting on the genus-five curve; existence or nonexistence of a positive solution of (R).
+
+**Errors corrected:** none. The driver is explicitly labelled unrun, so no Magma output is represented as evidence.
+
+**Next concrete task:** execute the driver in Magma, audit all three rank bounds and returned coverings, then pursue the lowest-bound direction and its surviving four-coverings. Do not revert to larger brute-force boxes unless a returned covering supplies a new, mathematically justified search parameter.
