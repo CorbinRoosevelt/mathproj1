@@ -637,3 +637,6 @@ Y_1^2=(z^2+121)(121z^2+1),\qquad
 Y_2^2=(61z^2+120z+61)(61z^2-120z+61).
 \]
 Both quartics factor into quadratics over Q(i) under a useful root pairing. The four resulting auxiliary genus-one curves have two distinct Jacobians, explicitly recorded with exact binary-quartic invariants. This opens the covering-collection / elliptic-Chabauty method of González-Jiménez (2015); Stoll's diagonal genus-five Prym method is a fallback. This is a new exact model, not a 5/13 exclusion. Full derivation and the no-loop protocol: [literature route note](FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact audit: [Python script](research/scripts/5_13_genus5_fiber_product_audit.py). The 5/13 case remains open.
+
+
+The (C,B) root pairing has two sign quotients with a certified rank-two Jacobian over Q(i), so those signs cannot serve at the trivial covering twist. The literature method requires only one suitable sign per twist, so the pairing remains live. Exact rank audit is catalogued in the research scripts.
