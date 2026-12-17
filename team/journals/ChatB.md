@@ -564,3 +564,66 @@ Dividing the second congruence by the first yields
 These restrictions are compatible with the previously derived \(v/u\) lifts, but I have not found a contradiction. They identify the divisible factor in the \(11\mid a\) branch and give a finite residue restriction in the first valuation stratum.
 
 **Status:** PROVED necessary local conditions conditional on the factor-descent equations; neither \(11\mid a\) nor \(11\mid b\) is eliminated.
+
+
+
+## Entry 14 — 2026-12-17 23:48 UTC — the common second-factor relation is an elliptic curve of positive rank
+
+The second-factor equations in both exceptional branches give the same necessary relation. In \(11\mid a\),
+\[
+duv=60mn,\qquad d(v^2-u^2)=11H;
+\]
+in \(11\mid b\),
+\[
+11duv=60mn,\qquad d(v^2-u^2)=H.
+\]
+In either case, eliminating \(d\) gives
+\[
+60mn(v^2-u^2)=11Huv.
+\]
+With \(r=m/n>1\) and \(z=v/u>1\), this is
+\[
+60r(z^2-1)=11(r^2+1)z. \tag{14.1}
+\]
+
+This relation alone is not a contradiction. Put
+\[
+x=11r,\qquad y=120xz-x^2-121.
+\]
+A direct completion of the quadratic discriminant in \(z\) gives
+\[
+y^2=(x^2+1)(x^2+121^2).
+\]
+Then \(X=x^2,\ V=xy\) lies on the elliptic curve
+\[
+E_*:\quad V^2=X(X+1)(X+14641).
+\]
+The positive rational point
+\[
+r=\frac{29}{22},\quad z=\frac{29}{24}
+\]
+satisfies (14.1), and maps to
+\[
+(X,V)=\left(\frac{841}{4},\frac{205465}{8}\right)\in E_*(\mathbb Q).
+\]
+Exact substitution verifies the point.
+
+It is non-torsion. The discriminant is
+\[
+\Delta(E_*)=16\cdot14641^2\cdot(14642^2-4\cdot14641),
+\]
+whose prime support is \(\{2,3,5,11,61\}\). Exact finite-field counts give
+\[
+\#E_*(\mathbb F_7)=8,\quad
+\#E_*(\mathbb F_{13})=16,\quad
+\#E_*(\mathbb F_{17})=16,\quad
+\#E_*(\mathbb F_{19})=24,\quad
+\#E_*(\mathbb F_{23})=24.
+\]
+Thus rational torsion order divides 8. At \(p=19\), the displayed point reduces to \((6,7)\), whose double is \((6,12)=-(6,7)\), so its reduction has order 3. Since 19 is a good prime and any rational torsion point has order prime to 19, reduction is injective on the torsion subgroup. The point is therefore non-torsion and \(\operatorname{rank}E_*(\mathbb Q)\ge1\).
+
+For the associated primitive Pythagorean parameters \(m=29,n=22\), one has \(a=357=3\cdot7\cdot17\) and \(b=1276=4\cdot11\cdot29\). This point fails the necessary support condition \(399\mid ab\), since 19 divides neither leg. It is not a counterexample to the original system. It does show that the common second-factor relation, even with \(r,z>1\) and the correct parity orientation for \(11\mid b\), has positive-rank rational geometry and cannot by itself eliminate the exceptional branches.
+
+**Strategic disposition:** retain (14.1) as a possible quotient for a future Mordell–Weil sieve incorporating \(399\mid ab\) and the first-factor equation, but do not spend further effort trying to turn this single relation into a rank-zero obstruction. The two Prym fibers remain the higher-priority global route.
+
+**Status:** the relation and non-torsion point are PROVED; no original solution or impossibility conclusion follows.
