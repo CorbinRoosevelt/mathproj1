@@ -285,3 +285,10 @@ C_2:\quad v^2=\tau\bigl((\tau-5184)^4+18720^2\tau^2\bigr),
 \qquad \tau=x+\frac{6305^2}{x}+13634.
 \]
 The positive region maps to \(0<\tau<1024,\ v<0\). This genus-two curve has a reciprocal involution and its Jacobian is isogenous to a product of two elliptic curves \(E_+\times E_-\); the exact 2-isogeny descents give \(\operatorname{rank}E_+=1\) and \(\operatorname{rank}E_-=2\), hence \(\operatorname{rank}J(C_2)=3\). Full equations, quotient maps, and rank certificates are documented in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md and research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md, and checked by research/scripts/5_13_genus2_quotient_audit.py and research/scripts/5_13_elliptic_factor_2isogeny_descent.py.
+
+
+A further denominator/squareclass descent on \(C_2\) proves that every rational point has \(\tau\in\mathbb Q^2\). The proof writes \(\tau=m/n\), shows \(n\) is a square and the squarefree part of \(m\) lies in \(\{1,2,3,6\}\), eliminates \(3,6\) by the two-squares theorem and \(2\) over \(\mathbb Q_5\). Thus \(\tau=\rho^2\), and the positive region has \(0<\rho<32\). For a point lifting through \(C_5\), the quadratic equation defining \(\tau=x+6305^2/x+13634\) also forces
+\[
+z_0^2=(\rho^2-1024)(\rho^2-26244).
+\]
+See research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md and research/scripts/5_13_c2_square_numerator_descent.py. This is an additional necessary descent, not a solution of the rational-point or lifting problem.
