@@ -3146,3 +3146,35 @@ Together with \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\),
 \boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge9=g(X_9).}
 \]
 Ordinary Chabauty on the full curve is unavailable. The 5/13 rational-point problem remains open. Full note and exact scripts: research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md.
+
+
+## Entry 63 — Final exclusion of the fixed-ratio 5/13 case
+
+**Date:** 2026-12-17
+
+The remaining 5/13 case is now proved impossible. The square-coordinate descent gives \(\tau=\rho^2\) with \(0<\rho<32\), and the \(C_5\) discriminant condition gives \(z_0^2=R(\rho^2)\), while the \(C_2\) equation gives \(z^2=Q(\rho^2)\). Thus \(G_3:v^2=tQ(t)R(t)\) has a rational point with \(0<t<1024\).
+
+The quotient
+\[
+s=t+5184^2/t,\quad X=s-10368,\quad
+\omega=v(t^2-5184^2)/t^3
+\]
+maps \(G_3\) to
+\[
+H:\omega^2=X(X+20736)(X-16900)(X^2+18720^2).
+\]
+The interval implies \(X>16900\).
+
+Two commuting involutions on H have elliptic quotients both Q-isomorphic to
+\[
+E_H:y^2=x(x-25)(x+144).
+\]
+The exact 2-isogeny descent gives \(\operatorname{rank}E_H=0\), with Kummer image sizes 4 and 1. Good reduction at 7 and 11 and eight explicit torsion points determine all of \(E_H(\mathbb Q)\). The two quotient x-coordinates satisfy \(x_-=(169/25)x_+-144\), forcing
+\[
+H(\mathbb Q)=\{(-20736,0),(0,0),(16900,0),\infty\}.
+\]
+This contradicts \(X>16900\).
+
+The exact proof and script are FIXED_RATIO_5_13_IMPOSSIBILITY.md and research/scripts/5_13_H2_rankzero_and_G3_points.py. This closes the 5/13 exception left by the elementary square-gap argument for numerator 5.
+
+The quotient decomposition also upgrades the full genus-nine Jacobian calculation to exact rank 9: \(J(G_2)\) has rank 3, \(J(G_3)\) has rank 1 because \(J(H)\) has rank 0, and hence \(J(X_9)\) has rank \(4+1+4=9\).
