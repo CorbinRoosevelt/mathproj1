@@ -119,9 +119,20 @@ assert original[3] == [-1, 1, -1]
 assert original[4] == [-1, -1, 1]
 
 total = Counter()
+field_classes = Counter()
 for free, piv, R, alpha3, alpha4, degrees in records:
     total.update(degrees)
-    print("\nfree =", tuple(LABELS[j] for j in free),
+    for u, v in product(alpha3, alpha4):
+        if u == 1 and v == 1:
+            field = 1
+        elif u == 1:
+            field = v
+        elif v == 1 or u == v:
+            field = u
+        else:
+            field = (u, v)
+        field_classes[field] += 1
+    print("\\nfree =", tuple(LABELS[j] for j in free),
           "pivot =", tuple(LABELS[j] for j in piv))
     print("R_C =", R)
     print("alpha3 squareclasses =", alpha3)
@@ -129,5 +140,7 @@ for free, piv, R, alpha3, alpha4, degrees in records:
     print("field-degree counts =", dict(degrees))
 
 assert total == Counter({1: 37, 2: 53})
-print("\nTotal across 10 presentations:", dict(total))
+assert field_classes == Counter({1: 37, 3842: 27, -1: 17, -3842: 9})
+print("\\nTotal degree counts across 90 choices:", dict(total))
+print("Quadratic field counts:", dict(field_classes))
 print("All 10 reduced matrices and 90 field-degree choices verified.")
