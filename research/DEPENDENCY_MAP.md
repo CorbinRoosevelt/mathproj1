@@ -1,7 +1,3 @@
-The fixed-ratio problem is exactly equivalent to the primitive integer system
-\(a^2+b^2=H^2\), \(M^2=3721a^2+121b^2\), \(N^2=121a^2+3721b^2\).
-A local residue calculation forces \(399\mid ab\). This auxiliary fixed-ratio node has no dependency on the universal E1 line and is not closed: the simultaneous-square system remains open. See M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md.
-
 ## M-214 — fixed 7/25 ratio candidate
 
 The rational geometry reduces the problem to \(R,S\in E(\mathbb Q)\), where
