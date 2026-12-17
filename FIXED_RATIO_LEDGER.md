@@ -25,7 +25,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(1\) | \(n\geq2\) | Excluded | \(n^2-1\) lies strictly between consecutive squares |
 | \(2\) | \(n\geq3\) | Excluded | \((n-m)(n+m)=4\) has no admissible solution |
 | \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
-| \(3\) | \(n=5\) | **Excluded** | Factorization forces (5\mid b); a 2-isogeny descent proves rank zero for (Y^2=X(X+9)(X+25)) |
+| \(3\) | \(n=5\) | **Excluded** | Two-factor branch split reduces either case to a positive square coordinate on a rank-zero elliptic curve |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo \(5\) |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
