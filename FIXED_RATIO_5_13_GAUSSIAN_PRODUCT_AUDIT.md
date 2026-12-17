@@ -314,11 +314,15 @@ Under the rational scaling \(x_*=9x+40902,\ y_*=27y\), this is isomorphic to the
 \]
 The pencil invariants above are the exact common-Jacobian calculation. The rank of \(E_0\) is not determined here.
 
-The torsion subgroup of \(E_0(\mathbb Q)\) is exactly of order \(8\). The point
+The torsion subgroup of \(E_0(\mathbb Q)\) is exactly of order \(8\). The points
 \[
-P_0=(6305,1021410)
+P_0=(6305,1021410),\qquad Q_0=(-6305,201760)
 \]
-lies on \(E_0\) and doubles to \((0,0)\). Along with the three nonzero rational 2-torsion points and \(O\), this gives eight distinct torsion points. The discriminant is
+lie on \(E_0\), and direct group-law calculation gives
+\[
+2P_0=2Q_0=(0,0).
+\]
+Together with the other two nonzero rational 2-torsion points \((-4225,0),(-9409,0)\) and \(O\), these give eight distinct torsion points. The discriminant is
 \[
 2^{16}3^85^413^497^4,
 \]
