@@ -1050,3 +1050,67 @@ because \(A\equiv3\pmod4\) and \(4\mid B/2\). Hence \(w_2(E_H)=-1\). Combined wi
 **Status:** the global root number is now computed unconditionally. Under the standard parity conjecture (in particular, under the usual finiteness-of-\(\Sha\) hypothesis that implies rank parity), this predicts odd rank, narrowing \(r(E_H)\in\{1,2,3\}\) to \(\{1,3\}\). This is not recorded as an unconditional Mordell–Weil rank deduction: no unconditional parity input or finiteness of \(\Sha(E_H/\mathbb Q)\) has been established here.
 
 **Next task:** decide between ranks 1 and 3 by a genuine global descent on one of the three representative coverings, or obtain an unconditional parity theorem applicable to this specific curve.
+
+
+## Entry 16 — 2026-12-16: exact local Selmer groups, not just a finite sieve
+
+This is the main upgrade from today's work. The earlier \(p^2\) sieve can be made exhaustive: every possible squareclass is supported on finitely many primes, and outside the discriminant support every covering has smooth genus-one reduction. By Hasse's bound it has an \(\mathbb F_p\)-point, which lifts to a \(\mathbb Q_p\)-point. Thus only the explicitly listed bad primes need checking.
+
+### First isogeny on \(E_H\)
+
+For \(A=13816559\), \(B=-202502599200\), the quartic attached to a signed squarefree divisor \(d\mid B\) is
+\[
+C_d:\quad N^2=dU^4+A U^2V^2+(B/d)V^4.
+\]
+Its discriminant is \(16B(A^2-4B)^2\), whose prime support is exactly
+\[
+\{2,3,5,11,17,61,113\}.
+\]
+There are 128 signed squarefree divisors of \(B\). Exhaustive primitive projective tests modulo \(p^2\), on both charts, at just these seven bad primes leave exactly the 32 classes already listed in Entries 10–13. In fact all 128 classes pass at \(p=2,5,11,17,113\); the intersection of the \(p=3\) and \(p=61\) survivors is exactly those 32.
+
+To prove that every one of the 32 survivors is genuinely locally soluble, use the known rational-point subgroup
+\[
+G_0=\{\pm1,\pm3842,\pm187,\pm2486\}
+\]
+and the three coset representatives \(d=5,22,110\). The rational points \((0,0)\), \((464882,1729825922)\), and \((-116875,459131750)\) generate \(G_0\); the local Kummer images are subgroups, so it suffices to prove local solubility for those three representatives.
+
+For every odd bad prime, the following \((U,V,N)\) is a nonsingular solution modulo \(p\) (the listed \(N\) is nonzero, so \(\partial(N^2-f)/\partial N=2N\ne0\)):
+\[
+\begin{array}{c|rrrrrr}
+d\backslash p&3&5&11&17&61&113\\\hline
+5&(1,1,1)&(1,1,2)&(1,0,4)&(1,1,1)&(0,1,7)&(1,2,38)\\
+22&(1,0,1)&(1,1,1)&(1,1,3)&(1,1,1)&(0,1,5)&(1,0,19)\\
+110&(1,1,1)&(1,1,2)&(1,1,3)&(1,0,5)&(0,1,26)&(1,3,41)
+\end{array}
+\]
+At \(p=2\), the exact right-hand sides at the indicated pairs are
+\[
+\begin{array}{c|c|r|r|r}
+d&(U,V)&f(U,V)&v_2(f)&f/2^{v_2(f)}\
+\hline
+5&(1,2)&-647953051199&0&-647953051199\
+22&(4,3)&-743588161472&6&-11618565023\
+110&(0,1)&-1840932720&4&-115058295
+\end{array}
+\]
+Each final odd unit is \(1\pmod8\), so each right-hand side is a square in \(\mathbb Q_2\). The representatives are positive, hence real-soluble. Together with the smooth-reduction/Hasse argument at every other prime, this proves that all 32 surviving classes are locally soluble everywhere.
+
+Therefore the first-isogeny Selmer group is **exactly** of order 32, not merely bounded above by 32.
+
+### Dual isogeny
+
+For \(E_H': y^2=x^3-27633118x^2+61^8x\), real solubility forces the Kummer squareclass to be positive. The only candidates are \(1,61\). The class \(61\) fails the necessary primitive projective test modulo \(11^2\) and \(17^2\); class 1 is trivial. The discriminant support is again contained in \(\{2,3,5,11,17,61,113\}\), so the same good-reduction/Hasse argument covers every other prime. Thus the dual-isogeny Selmer group is **exactly** trivial.
+
+### Consequence and boundary
+
+The exact Selmer orders are
+\[
+|\operatorname{Sel}^{(\phi)}(E_H/\mathbb Q)|=32,
+\qquad
+|\operatorname{Sel}^{(\hat\phi)}(E_H'/\mathbb Q)|=1.
+\]
+The 2-isogeny rank inequality gives \(r(E_H)\le3\); the known non-torsion point gives \(r(E_H)\ge1\). This does **not** decide whether the three nontrivial cosets contain global rational points: that is the remaining \(\Sha[\phi]\)/global Kummer-image question. The root number \(-1\) predicts odd Mordell–Weil rank only under the rank-parity conjecture (e.g. finiteness of \(\Sha\)); it is not used as an unconditional rank argument.
+
+**Reproducibility:** added `research/scripts/11_61_eh_exact_selmer_local.py`, which enumerates all 128 first-isogeny classes and both dual candidates, verifies the bad-prime congruences, the explicit Hensel witnesses, the 2-adic square tests, and the four-coset partition.
+
+**Next task:** stop increasing search boxes. The useful next computation is a genuine global descent/Cassels–Tate or higher-isogeny calculation on these exact Selmer classes, to determine which of the three remaining cosets are represented by rational points.
