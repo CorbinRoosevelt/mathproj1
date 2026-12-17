@@ -167,7 +167,7 @@ Do not treat the earlier Family I/II square-class assertions or their modulo-9 e
 
 The projective closure of (R) in coordinates ([a:b:H:M:N]) is the intersection of the three diagonal quadrics with coefficient matrix
 [
-A=egin{pmatrix}
+A=\begin{pmatrix}
 1&1&-1&0&0\
 3721&121&0&-1&0\
 121&3721&0&0&-1
@@ -199,7 +199,7 @@ For each quotient, every (2\times2) minor of its diagonal coefficient matrix is 
 
 For the two quadrics (Q_0,Q_1) in each quotient, the binary pencil determinants are:
 [
-egin{aligned}
+\begin{aligned}
 D_a:&\quad 3600st(t-s)(3721s+121t),\\
 D_b:&\quad 3600st(s-t)(121s+3721t),\\
 D_H:&\quad st(3721s+121t)(121s+3721t),\\
@@ -275,18 +275,18 @@ There are non-torsion rational points ((671,40260)) on (E_{ab}) and ((605,35090)
 
 The sign-change group (Gcong(mathbb Z/2)^4) acts on (C). Since (K_Ccongmathcal O_C(1)), the five coordinate sections give five distinct one-dimensional characters under the canonical linearization. The five coordinate sign involutions therefore give the five elliptic quotient factors, and the character decomposition yields
 [
-oxed{operatorname{Jac}(C)sim_{mathbb Q}E_{ab}^{,2}	imes E_H	imes E_{MN}^{,2}.}
+\boxed{operatorname{Jac}(C)sim_{mathbb Q}E_{ab}^{,2}\times E_H\times E_{MN}^{,2}.}
 ]
 Thus the Jacobian rank is at least four. Classical Chabauty for genus five could only be used if the total rank is exactly four, requiring (E_{ab}) and (E_{MN}) each to have rank one and (E_H) to have rank zero. These rank conditions have not been established.
 
 For a rational point on each quotient, the omitted coordinate is recovered by:
 [
-egin{array}{c|c}
-D_a&H^2-b^2	ext{ square}\
-D_b&H^2-a^2	ext{ square}\
-D_H&a^2+b^2	ext{ square}\
-D_M&3721a^2+121b^2	ext{ square}\
-D_N&121a^2+3721b^2	ext{ square}.
+\begin{array}{c|c}
+D_a&H^2-b^2\text{ square}\
+D_b&H^2-a^2\text{ square}\
+D_H&a^2+b^2\text{ square}\
+D_M&3721a^2+121b^2\text{ square}\
+D_N&121a^2+3721b^2\text{ square}.
 end{array}
 ]
 These are the exact double-cover lifting conditions (zero permitted on the boundary). A positive point on (C) must satisfy all five simultaneously. This is the remaining compatibility obstruction; separate rational-point lists on the elliptic quotients do not settle it.
@@ -304,7 +304,7 @@ the point (P=(464882,1729825922)) lies on the curve and has
 [
 2P=(14641,0).
 ]
-The point (Q=(0,0)) is independent 2-torsion. Thus (E_H(mathbb Q)_{m tors}) contains (mathbb Z/4	imesmathbb Z/2), of order 8.
+The point (Q=(0,0)) is independent 2-torsion. Thus (E_H(mathbb Q)_{\rm tors}) contains (mathbb Z/4\timesmathbb Z/2), of order 8.
 
 The displayed model has discriminant
 [
@@ -312,14 +312,14 @@ The displayed model has discriminant
 ]
 Exact counts at good primes are:
 [
-egin{array}{c|rrrrrr}
+\begin{array}{c|rrrrrr}
 p&7&13&19&23&29&31\hline
 #E_H(mathbb F_p)&8&16&16&16&32&40.
 end{array}
 ]
 For every prime (ell), two primes from this list different from (ell) can be chosen so that the gcd of their group orders is 8. Prime-to-(p) injectivity of reduction bounds each (ell)-primary torsion subgroup by 8; hence the total torsion order divides 8. Therefore
 [
-oxed{E_H(mathbb Q)_{m tors}congmathbb Z/4mathbb Z	imesmathbb Z/2mathbb Z.}
+\boxed{E_H(mathbb Q)_{\rm tors}congmathbb Z/4mathbb Z\timesmathbb Z/2mathbb Z.}
 ]
 
 This does not determine the rank. If the rank were zero, the rational points on (D_H) would consist only of its eight torsion points, which are precisely the expected axis-boundary points; that would rule out a positive solution of (R). But no rank-zero claim is made until a descent certifies it.
