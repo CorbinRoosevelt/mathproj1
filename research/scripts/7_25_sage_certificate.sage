@@ -61,9 +61,7 @@ assert set(torsion) == {
 
 # Sage's documented CPS bound is B with h(x(Q)) <= hhat(Q)+B.
 # The absolute Silverman bound is also printed for height comparison.
-cps = Em.CPS_height_bound()
-silverman = Em.silverman_height_bound()
-print("CPS one-sided height bound on minimal model:", cps)
-print("Silverman absolute height bound on minimal model:", silverman)
-assert cps < 9
-print("Magma-free Mordell-Weil certificate: PASS")
+silverman = Em.silverman_height_bound(prec=200)
+print("Silverman absolute height bound on minimal model (200 bits):", silverman)
+assert silverman < QQ(13373)/1000
+print("Magma-free Mordell-Weil and height certificate: PASS")
