@@ -127,10 +127,12 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 
 1. **Completed:** exact enumeration of the ten diagonal presentations and all 90 GJ factorization-field choices. Every field has degree at most two; distribution and script are in Section 7.
 2. **Completed:** the original \((a,b)\) fiber product and one additional \((H,a)\) presentation over \(\mathbb Q(\sqrt{3842})\) have explicit quartics and auxiliary Jacobians.
-3. **Primary next branch — Stoll's covering collection:** compute the five quotient elliptic curves and their full 2-Selmer groups; derive the Kummer maps; determine \(H_0,H_1,H_0'\) using the two known rational sign-orbits and local images.
-4. Enumerate the 30 representable nonzero \(T\)-classes in both Prym cases, including alternative representations and 2-isogenous elliptic curves. For each surviving \(\xi\), find one \(T\) with a certified rank bound below \([K:\mathbb Q]\), then perform elliptic Chabauty.
-5. In parallel or if the Prym route stalls, continue the GJ ten-presentation route: construct the remaining quartics, compute their isogeny Selmer twist sets, and use the per-twist rank condition \(\operatorname{rank}H_s^\delta<[L:\mathbb Q]\). For \(L=\mathbb Q\) this requires rank zero; for quadratic \(L\), rank at most one.
-6. If rank upper bounds are usable but the known subgroup has smaller rank, explicitly search for missing generators or use Selmer-group Chabauty; do not silently treat a rank gap as a proof.
+3. **Primary Stoll Selmer task:** compute the five quotient elliptic curves' full 2-Selmer groups; derive the explicit Kummer maps; determine \(H_0,H_1,H_0'\) using the two known rational sign-orbits and local images.
+4. **Completed:** enumerate all 30 representable nonzero \(T\)-classes (15 in each Prym case) and all 90 genus-one models. Their fields are classified; 22 rational-field quartics and Jacobians are exact. **Next:** 2-isogeny descent on the 12 distinct rational Jacobians, including the 2-isogenous curves. A rational-field Chabauty candidate needs rank zero.
+5. Construct and rank-bound the 60 quadratic-field models. Over a quadratic field the Chabauty condition is rank at most one; exploit descent to rational twists whenever the Jacobian descends to \(\mathbb Q\).
+6. Analyze the eight biquadratic models only after the lower-degree models have been tested. Their rank bound must be at most three.
+7. For each surviving Selmer image \(\xi\), find one \(T\) with a certified rank bound below \([K:\mathbb Q]\), then perform elliptic Chabauty and test which points lift to the original curve.
+8. If rank upper bounds are usable but the known subgroup has smaller rank, search for missing generators or use Selmer-group Chabauty; do not silently treat a rank gap as a proof.
 
 ## 5. Anti-loop / subtask control
 
