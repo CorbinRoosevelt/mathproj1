@@ -574,3 +574,71 @@ This is a genuine narrowing, but not enough to decide whether quadratic Chabauty
 **Not proved:** exact ranks or exact 2-isogeny descent images. The sieve does not assert that every surviving quartic has a rational point.
 
 **Next concrete task:** strengthen the local/covering analysis to determine the actual images, especially for (E_H), whose coarse bound 4 dominates the rank interval. A certified 2-isogeny descent in Magma/Sage or an explicit global analysis of the remaining quartics is required before choosing a quadratic-Chabauty or Mordell–Weil-sieve route.
+
+
+## Entry 8 — 2026-12-16: strengthen the 2-isogeny sieve from mod p to mod p²
+
+### Target
+
+A rational point on a descent quartic must give a primitive projective solution modulo every prime power. The target was to test modulo (p^2), retaining every projective residue class, and determine whether this reduces the image supersets and the Jacobian rank interval.
+
+### Prime-square projective test (proved necessary; finite computation)
+
+For
+[
+N^2=dU^4+A U^2V^2+(B/d)V^4,
+]
+clear denominators in a rational point and divide (U,V) by their gcd. The quartic is homogeneous of degree four in (U,V), so the corresponding (N) rescales quadratically. We may take (U,V) coprime integers; the right side is then an integer square in (mathbb Q), hence an integer square.
+
+Modulo (q=p^2), a primitive pair ((U,V)) lies in one of two charts:
+- If (V) is a unit, scale to ((u,1)), with (umod q).
+- If (V) is not a unit, primitivity forces (U) to be a unit; scale to ((1,ps)), with (smod p).
+
+The updated script enumerates both charts completely and tests whether the quartic right side is a square modulo (p^2). This is necessary, not sufficient, and is not a full Selmer computation.
+
+### Reproducible result (computationally verified)
+
+For every prime (ple199), the updated script tests all primitive projective classes modulo (p^2). The survivor counts are:
+
+| Factor | (alpha_E) survivor superset | (alpha_{E'}) survivor superset | Product bound | Rank upper bound |
+|---|---:|---:|---:|---:|
+| (E_{ab}) | 4 | 4 | 16 | 2 |
+| (E_{MN}) | 8 | 1 | 8 | 1 |
+| (E_H) | 32 | 1 | 32 | 3 |
+
+The full lists are printed by the updated script. Relative to the mod-(p) sieve, the (E_{MN}) first-image superset drops from 16 to 8, and the (E_H) first-image superset drops from 64 to 32. The (E_{ab}) and dual-image counts are unchanged.
+
+The standard formula
+[
+2^{r(E)+2}=|operatorname{Im}alpha_E|,|operatorname{Im}alpha_{E'}|
+]
+and the fact that each image has power-of-two cardinality imply:
+[
+r(E_{ab})le2,quad r(E_{MN})le1,quad r(E_H)le3.
+]
+The explicit non-torsion points already recorded give rank at least one for all three factors. Therefore:
+[
+oxed{r(E_{ab})in{1,2},quad r(E_{MN})=1,quad r(E_H)in{1,2,3}.}
+]
+Using the isogeny decomposition with multiplicities (2,2,1):
+[
+oxed{5le operatorname{rank}operatorname{Jac}(C)(mathbb Q)le10.}
+]
+
+### Independent checks and scope
+
+I independently implemented the two-chart (p^2) test in exact integer arithmetic and reproduced the survivor counts. I also tested (p^3) at (p=2,3,5,7,11,13,17,19); none of those additional finite tests removed a class surviving the (p^2) sieve. That is only a statement about those specified primes and exponent three.
+
+The sieve proves the rank upper bounds because every global descent-image class must pass every tested local condition. It does not identify the actual images. In particular, the exact ranks of (E_{ab}) and (E_H) remain unknown. The rank of (E_{MN}) is now exactly one because its upper and lower bounds agree.
+
+### Closeout
+
+**Proved this session:** the two-chart projective criterion modulo (p^2) is necessary; the rank-bound implication from the computed survivor cardinalities is valid under the standard 2-isogeny formula.
+
+**Computationally verified:** exact survivor counts for all primes (ple199) modulo (p^2), and no additional eliminations from the stated (p^3) tests.
+
+**Exploratory / unresolved:** exact ranks of (E_{ab}) and (E_H); actual descent images; common-lift compatibility on the genus-five curve; existence/nonexistence of positive solutions of (R).
+
+**Errors corrected:** the previous rank interval ([5,12]) is superseded by ([5,10]). The previous mod-(p) survivor counts remain valid for that weaker sieve but are no longer the strongest current bounds. No exact Selmer computation is claimed.
+
+**Next concrete task:** compute genuine global 2-isogeny images rather than congruence supersets. Prioritize (E_{ab}) and (E_H), whose ranks remain ambiguous, then investigate how the degree-two quotient projections constrain a common rational point of (C`.
