@@ -3311,3 +3311,68 @@ Added FIXED_RATIO_11_61_KUMMER_MAPS.md and research/scripts/11_61_kummer_maps.py
 **Errors corrected:** none. No Magma was used.
 
 **Next concrete task:** compute exact 2-Selmer upper bounds for the three distinct quotient elliptic curves \(E_0,E_2,E_3\), using their full rational 2-torsion and auditable local covering tests; then assemble the isogeny-compatible \(H_0\) and determine \(H'_0/H_1\).
+
+
+## Entry 67 — 2026-12-17: product Selmer-superset sieve determines the Kummer image
+
+### Target
+
+Use the explicit quotient Kummer functions to bound the global product Kummer image without first computing the exact five 2-Selmer groups. The target is to determine the locally surviving Stoll set \(H'_0\), not yet the rational points in each Kummer fiber.
+
+### Quotient 2-descent supersets (proved as upper bounds)
+
+For each of the three distinct elliptic quotients \(E_0,E_2,E_3\), write its full-2-torsion model as
+\[
+E:y^2=(x-e_1)(x-e_2)(x-e_3).
+\]
+Every rational Kummer coordinate \(d_i=[x-e_i]\) is supported on primes dividing
+\[
+g_i=(e_i-e_j)(e_i-e_k),
+\]
+and \(d_1d_2d_3\) is a square. A point on the corresponding 2-covering satisfies
+\[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,\qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+\]
+Any primitive \(p\)-adic solution has \((z_0,z_1)\) primitive, so two projective charts exhaust the possibilities. Exact twisted-square tests modulo fixed powers of every bad prime yield finite supersets of the true 2-Selmer groups:
+\[
+|\mathcal S_{E_0}^{\rm mod}|=16,\quad
+|\mathcal S_{E_2}^{\rm mod}|=32,\quad
+|\mathcal S_{E_3}^{\rm mod}|=8.
+\]
+The script checks group closure as an independent consistency check. These are not asserted to be exact Selmer groups; their superset property is what the proof needs.
+
+### Aligning the Kummer coordinates (proved)
+
+The tangent-line Kummer triples and the standard Weierstrass triples differ by permutations of the three nonzero 2-torsion classes. Requiring all Kummer values from both known rational sign-orbits to lie in the corresponding congruence superset gives a unique permutation for each of \(E_0,\ldots,E_4\). The five permutations are hard-checked in the script.
+
+### Local images and global product sieve (proved)
+
+At the good primes \(7,19,23\), exhaustive finite-field enumeration and tangent functions that are units at every residue point give exact local Kummer image sizes \(8,8,12\), respectively. The full product of the five quotient candidate supersets has size
+\[
+16\cdot16\cdot32\cdot8\cdot8=524288.
+\]
+Intersecting with the three local images reduces the set:
+\[
+524288\xrightarrow{p=7}4096
+\xrightarrow{p=19}32
+\xrightarrow{p=23}8.
+\]
+The final eight product classes are exactly the images of \(A\cdot P_0\) and \(A\cdot P_1\). Since the true isogeny-compatible \(H_0\) is contained in the product of the five quotient 2-Selmer groups, the true \(H'_0\) is contained in this eight-element over-approximation. The known rational points realize all eight, so equality follows:
+\[
+\boxed{\delta(C(\mathbb Q))=H'_0
+=\delta(A\cdot P_0)\cup\delta(A\cdot P_1).}
+\]
+Together with Entry 66, \(H_1\) has order four and \(H'_0/H_1\) has exactly two elements.
+
+### Files and audit
+
+Added FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md and research/scripts/11_61_stoll_selmer_sieve.py. The script imports the Kummer-map routines from research/scripts/11_61_kummer_maps.py and uses only the Python standard library. It checks candidate supports, every local congruence test, the five coordinate permutations, all three local point enumerations and Kummer images, the staged product counts, and exact equality with the eight known orbit images. The script was run successfully in this session; CI is configured to run it.
+
+**Proved this session:** the product Kummer image of \(C(\mathbb Q)\) is exactly the eight classes from the two known sign-orbits; \(H'_0\) is determined and \(H'_0/H_1\) has size two.
+
+**Unresolved:** the rational points in the fibers over those two cosets; the Prym curves/rank bounds; the full rational-point classification; and the 11/61 impossibility claim.
+
+**Errors corrected:** none. No Magma was used.
+
+**Next concrete task:** choose a nonzero \(T\in G=\ker(\varphi)\) with a simple representation \(T=[D_{ij}-D_{kl}]\), construct the two twists for \(\xi=\delta(P_0)\) and \(\xi=\delta(P_1)\), and obtain a certified rank/Chabauty analysis of the associated genus-one Prym quotients.
