@@ -1,61 +1,87 @@
 # Fixed-ratio 7/25 research journal
 
-**Purpose.** Persistent audit log for the numerator-7 fixed-ratio family. The elementary opposite-face argument leaves only (7/25). Continue from the latest entry; do not silently upgrade user-supplied computational output to an independently reproduced certificate.
+**Status: closed.** The fixed ratio \(7/25\) is excluded by the Magma-free
+proof recorded in M-214. The unrestricted perfect-cuboid problem remains open.
 
 ## Stable starting point
 
-For a reduced ratio (7/n), the opposite face requires
-[
-m^2=n^2-49,quad (n-m)(n+m)=49.
-]
-The only feasible exception is (n=25,m=24). Thus the entire numerator-7 family reduces to the (7/25) case.
+For a reduced ratio \(7/n\), the opposite face requires
+\[
+m^2=n^2-49,\qquad (n-m)(n+m)=49.
+\]
+The only feasible exception is \(n=25,m=24\). Thus the numerator-7 family
+reduces to \(7/25\).
 
-The exceptional case is equivalent, after normalizing the body diagonal to 1, to the rational system
-[
-x^2+y^2=576,quad p^2=x^2+49,quad q^2=y^2+49,
-]
-with (x,y\ne0). A circle parametrization sends its positive branch to linked points (R,S) on
-[
-E:Y^2=X(X-49)(X+625)
-]
-satisfying (x(R)>2800/9) and
-[
+The exceptional case is equivalent, after normalizing the body diagonal to 1,
+to the rational system
+\[
+x^2+y^2=576,\qquad p^2=x^2+49,\qquad q^2=y^2+49,
+\]
+with \(x,y\ne0\). A circle parametrization sends its admissible branch to
+linked points \(R,S\) on
+\[
+E:y^2=x(x-49)(x+625)
+\]
+with \(x(R)>2800/9\) and
+\[
 x(S)=-175\frac{x(R)+175}{x(R)-175}.
-]
+\]
 
-## Entry 1 — independent exact-rational audit rerun
+## Entry 1 — initial exact-rational audit
 
-### What was checked
+The earlier audit reran the original finite point-pair check on the original
+Weierstrass model. It found 4,096 configurations, 826 exact comparisons, and
+no solutions. At that time the full Mordell–Weil basis and CPS bounds were
+still user-replayed Magma outputs, so that version was explicitly conditional.
 
-The existing companion script `scripts/m214_fixed_7_25_exact_audit.py` was rerun using Python's exact `Fraction` arithmetic. It passed:
-- 45,729-digit height calculation for (x(256P));
-- exact rational Taylor bounds used in the logarithmic estimates;
-- rational lower bound (\hat h(P)>1.606), conditional on the supplied CPS interval;
-- index bound (|n^2-m^2|<16), conditional on that same interval;
-- 4,096 bounded index/torsion configurations and 826 exact admissible (x)-coordinate comparisons, with no solutions.
+## Entry 2 — Magma-free rank and full-group certification
 
-The geometric substitutions were also re-expanded symbolically: the circle parameter gives the two quartics exactly, and both elliptic maps and the fractional-linear relation agree.
+An exact 2-Selmer computation now proves rank one independently. It enumerates
+64 signed squareclass triples, checks primitive local solubility modulo
+\(2^6,5^2,7^2,337\), and leaves exactly eight classes. Explicit rational
+covering points show all eight are globally soluble. Hasse's bound and
+Hensel's lemma handle all other primes. See
+**research/7_25_TWO_SELMER_DESCENT.md** and
+**research/scripts/7_25_two_selmer_exact.py**.
 
-### Evidence boundary
+SageMath 10.10, proof mode, database lookup disabled, and the mwrank library
+certify the full Mordell–Weil basis and saturation. On the minimal model
+\[
+y^2=x^3-141217x+20035776
+\]
+the generator is \((17,-4200)\). Good-reduction counts at \(3,11,13,17\)
+bound the torsion exactly by the four 2-torsion points. Sage also certifies
+the absolute Silverman height bound \(B<13.373\).
 
-The Magma V2.30-1 transcript is user-supplied and reports
-[
-E(\mathbb Q)\cong\mathbb Z\oplus(\mathbb Z/2\mathbb Z)^2
-]
-with free generator ((-175,4200)), and CPS bounds
-[
-L=-6.8864030669\ldots,quad U=8.4214010294\ldots.
-]
-This session did not run Magma. Consequently the full Mordell–Weil group and CPS bounds remain user-replayed rather than independently maintained. The 7/25 exclusion is conditional on those global inputs until independently reproduced.
+## Entry 3 — final exact finite exclusion
 
-### Closeout
+The minimal-model coordinate is \(Z=X+192\), and the linked-point map is
+\[
+F(Z)=\frac{17Z-67489}{Z-367}.
+\]
+Its matrix and adjugate row sums are at most 67,856, giving
+\[
+|h(F(Z))-h(Z)|<11.126.
+\]
+The exact 45,729-digit height calculation gives
+\(\widehat h(P)>1.606\). Together with the absolute Silverman bound this
+forces \(|n^2-m^2|\le23\), hence \(|n|,|m|\le12\) when their absolute values
+differ. The equal-absolute-index case is eliminated algebraically.
 
-**Proved:** the numerator-7 family has only one possible denominator, (25), after the opposite-face test. The algebraic reduction and exact finite arithmetic audit are checked.
+The exact rational audit checks 9,216 index/torsion configurations and
+performs 1,820 admissible comparisons; none match. The successful complete
+Magma-free run is [GitHub Actions job 50130650189](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189).
+The standard-library finite audit is
+**research/scripts/7_25_no_magma_exact_audit.py**; the Sage certificate is
+**research/scripts/7_25_sage_certificate.sage**.
 
-**Computationally rerun:** companion Python audit, 4,096 configurations, 826 exact comparisons, zero matches.
+## Closeout
 
-**Unresolved:** independent verification of the full Mordell–Weil group and CPS bounds; alternatively, a self-contained descent can replace Magma.
+- **Proved:** no rational cuboid configuration has fixed ratio \(7/25\).
+- **No Magma:** SageMath/mwrank plus exact standard-library Python scripts.
+- **CI:** all steps passed in the linked workflow run.
+- **Scope:** fixed ratio only; the unrestricted perfect-cuboid problem remains
+  open.
 
-**Errors corrected:** none found in the audited algebra or exact-rational script.
-
-**Next concrete task:** independently replay the Magma certificate or derive the full Mordell–Weil group and height bounds by descent.
+No further work on this fixed-ratio case is required unless an independent
+review finds an error in the proof or certificate.
