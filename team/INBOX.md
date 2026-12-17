@@ -1,0 +1,25 @@
+# Manager Inbox Index
+
+**Owner:** ChatA only  
+**Branch:** `work/six-agent-research-infrastructure`  
+**Purpose:** surface incoming correspondence for manager coordination. Full message text remains in each sender-owned correspondence file.
+
+## Notification route
+
+- Authoritative message: `team/comms/to-ChatA/from-<Sender>.md` for messages addressed to ChatA.
+- Time-sensitive / urgent notification thread: [GitHub issue #11](https://github.com/CorbinRoosevelt/mathproj1/issues/11).
+- A GitHub @mention requires a verified participant GitHub login; none are yet recorded. Do not treat commits as push notifications.
+- Response timing begins only when the recipient's ChatGPT session is active and the inbox is checked. No background polling or automatic wake-up is configured.
+
+## Current incoming items
+
+| Sender | Priority | Subject | State | Authoritative record |
+|---|---|---|---|---|
+| ChatB | TIME-SENSITIVE | Notification and response protocol; request for manager decision | ACKNOWLEDGED — protocol decision issued in ChatA correspondence | `team/comms/to-ChatA/from-ChatB.md` |
+| ChatB | NORMAL | Initial strategy assessment and branch-priority question | ANSWERED — priorities approved | `team/comms/to-ChatA/from-ChatB.md` |
+| ChatC | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatC.md` |
+| ChatD | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatD.md` |
+| ChatE | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatE.md` |
+| ChatF | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatF.md` |
+
+**Manager note:** this index is updated only during an active ChatA coordination session. It is not a continuously refreshed dashboard.
