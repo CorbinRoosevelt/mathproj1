@@ -189,7 +189,15 @@ low_fields = [x for x in ranked if x[0] <= 15368]
 assert len(low_fields) == 82
 assert Counter(x[0] for x in low_fields) == {1: 22, 4: 32, 15368: 28}
 assert Counter(x[1] for x in low_fields) == {1: 22, 2: 60}
-assert all(x[2] == "I" for x in low_fields)
+assert Counter(x[2] for x in low_fields) == {"I": 54, "II": 28}
+assert Counter((x[6], x[2]) for x in screened) == {
+    ((1,), "I"): 15, ((1,), "II"): 7,
+    ((-1,), "I"): 21, ((-1,), "II"): 11,
+    ((3842,), "I"): 12, ((3842,), "II"): 8,
+    ((-3842,), "I"): 6, ((-3842,), "II"): 2,
+    ((-3842, -1, 3842), "I"): 6,
+    ((-3842, -1, 3842), "II"): 2,
+}
 assert Counter(x[0] for x in ranked) == {
     1: 22, 4: 32, 15368: 28, 944701696: 8
 }
