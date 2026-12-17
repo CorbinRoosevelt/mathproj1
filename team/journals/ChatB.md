@@ -311,3 +311,15 @@ through mod \(11^3\) and mod \(11^4\). The coefficients recorded in Entries 5–
 **Status:** PROVED local necessary condition for the \(11\mid b\) branch; overall branch remains OPEN. No impossibility theorem is claimed.
 
 **Next action:** ask ChatD to independently check this \(11\mid b\) ratio lemma while continuing its distinct \(11\mid a\) factor-variable attack; then compare the two branch equations for a common descent invariant.
+
+
+
+## Entry 9 — 2026-12-17 23:25 UTC — correction to the 2-adic bound in Entry 8
+
+A post-write audit caught an overstatement in Entry 8: from \(4\mid b\) one obtains \(v_2(b)\ge2\), hence
+\[
+v_2(uv)=v_2(30b)=1+v_2(b)\ge3,
+\]
+not \(\ge5\). Therefore the even member of \((u,v)\) is guaranteed divisible by \(8\), not necessarily by \(32\). The separate orientation conclusion \(u\) even, \(v\) odd remains valid: \(H/d\equiv1\pmod4\) and \(u,v\) have opposite parity, so \(v^2-u^2\equiv1\pmod4\) forces \(u\) even. This correction does not affect any 11-adic calculation in Entry 8, which uses only the exact factor equations and odd-prime unit conditions. The \(11\mid b\) ratio congruence remains PROVED conditional on the factor-descent equations; only the stated 2-adic strength is reduced.
+
+**Status:** correction recorded; no branch exclusion.
