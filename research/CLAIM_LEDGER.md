@@ -33,19 +33,32 @@ or later and archive the complete output.
 
 **Evidence.** [M-212 proof](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md).
 
-## M-211 — exclusion of the fixed edge/body-diagonal ratio 4/5
+## M-215 — exclusion of the fixed edge/body-diagonal ratio 3/5
 
-**Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to 4/5.
+**Theorem.** No perfect cuboid has an edge-to-space-diagonal ratio equal to \(3/5\).
 
-**Proof route.** After primitive normalization and two primitive Pythagorean parametrizations with common hypotenuse, either parity case yields q²=25p⁴+14p²+25 with p>1. The quartic maps birationally on the relevant chart to E: w²=x(x−64)(x+36). Explicit two-isogeny coverings show |alpha(E)|=|alpha'(E')|=2, so rank(E(Q))=0. Good reductions at 7 and 11 bound the torsion order by 8; eight explicit rational points exhaust E(Q). Their inverse quartic parameters are only 0 or ±1, while the two exceptional 2-torsion points are outside the finite-p chart. Contradiction.
+**Proof route.** The exact cuboid reduction gives the primitive simultaneous-square system
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+9b^2,\quad N^2=9a^2+25b^2.
+\]
+The two factorizations yield squarefree parameters \(e,e'\in\{1,5\}\). Modulo \(8\) and coprimality leave precisely \((e,e')=(5,1)\) or \((1,5)\). Each branch yields a pair of integer squares with difference \(15h^2\), hence a rational point with positive square abscissa \(X=t^2\) on \(E:Y^2=X(X+9)(X+25)\). The 2-isogenous curve \(E':y^2=x(x-4)(x-64)\) has possible positive descent classes \(1,2\); class \(2\) is excluded modulo \(3\). The descent images have sizes \(4\) and \(1\), so \(E\) has rank zero. Reduction at \(7,11\) and eight explicit points determine \(E(\mathbb Q)\); no positive square abscissa occurs.
 
 **Status:** hand_proof_in_scope.
 
-**Scope.** This excludes only the fixed ratio 4/5. It is not a proof of the general perfect-cuboid conjecture.
+**Scope.** Fixed ratio only; this does not solve the unrestricted perfect-cuboid problem.
 
-**Evidence.** The rank descent lists every squareclass and excludes the remaining classes by explicit congruences modulo 25, 9, and 16. The companion standard-library audit reproduces the residue sets, the point counts #E(F7)=8 and #E(F11)=16, and the eight rational points. See [M-211](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) and [the audit script](../scripts/m211_fixed_4_5_ratio_audit.py).
+**Evidence.** Full two-branch derivation and descent: [M-215 proof](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The arithmetic branch identities, local residue exclusions, point counts, and rational-point substitutions were independently checked and recorded in [the research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
-**Remaining boundary.** No implication to arbitrary edge/body-diagonal ratios has been established; the unrestricted perfect-cuboid problem remains open.
+## M-211 — attempted exclusion of the fixed edge/body-diagonal ratio 4/5 (withdrawn)
+
+**Claim status:** withdrawn; the former proof does not establish the \(4/5\) exclusion.
+
+**Audit.** The initial reduction infers \(5\nmid k\) from the false assertion that \(-1\) is a nonsquare modulo \(5\). In fact \(2^2\equiv-1\pmod5\). Thus the subsequent claim that exactly one of the other edges is divisible by \(5\), and the resulting two-Pythagorean-triples/quartic reduction, are not established for every hypothetical cuboid. The elliptic descent only analyzes the quartic conditional on that missing reduction.
+
+**Status:** withdrawn. The \(4/5\) case remains open pending a repaired reduction.
+
+**Evidence.** [Annotated former attempt](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md), [audit script](../scripts/m211_fixed_4_5_ratio_audit.py), and [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+
 
 ## M-204 — two-rotation genus-five family: no nondegenerate function-field sections
 
