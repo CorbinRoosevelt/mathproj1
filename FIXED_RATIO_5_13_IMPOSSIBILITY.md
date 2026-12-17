@@ -6,35 +6,81 @@
 
 The proof reduces any hypothetical solution to a rational point on a genus-three curve in a strict real interval. A degree-two quotient maps that curve to a genus-two curve \(H\). Two elliptic quotient maps from \(H\), together with an exact rank-zero 2-isogeny descent, determine \(H(\mathbb Q)\) and exclude the interval.
 
-## 1. From a hypothetical solution to \(G_3\)
+## 1. From the original integer system to \(G_3\)
 
-Set
+The exact reduction of a hypothetical \(5/13\) cuboid is
 \[
-Q(t)=(t-5184)^4+18720^2t^2,\qquad
-R(t)=(t-1024)(t-26244).
+U^2+V^2=k^2,\qquad
+x_1^2=169U^2+25V^2,\qquad
+y_1^2=25U^2+169V^2,
 \]
-The square-coordinate descent on the genus-two quotient \(C_2\) proves that its rational coordinate \(\tau\) is a square. On the positive branch of the original problem, write
-\[
-\tau=\rho^2,\qquad 0<\rho<32.
-\]
-The exact \(C_5\) discriminant condition supplies a rational \(z_0\) with
-\[
-z_0^2=R(\rho^2),
-\]
-while the \(C_2\) equation supplies a rational \(z\) with
-\[
-z^2=Q(\rho^2).
-\]
-These two reductions, including their derivations, are documented in [the square-coordinate descent](research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md) and [the \(C_5\) discriminant descent](research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md).
+with positive integers \(U,V,k,x_1,y_1\), \(\gcd(U,V)=1\), and \(U,V\) of opposite parity. Conversely, every such solution gives a \(5/13\) cuboid. The paired-factor/Gaussian reduction and its sixteen full-cover models are derived in [the factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md), [the Gaussian product audit](FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), and [the full-cover map note](research/5_13_FULL_COVER_E0_AND_GENUS5.md).
 
-Put
+The full-cover map sends every original solution to a rational point \((\xi,Y,\Omega)\) on
+\[
+X_9:\qquad Y^2=f(\xi),\qquad \Omega^2=\mathcal H(\xi),
+\]
+where
+\[
+f(\xi)=\xi(\xi+4225)(\xi+9409),
+\]
+\[
+\mathcal D(\xi)=(\xi+4225)^2+4680^2,\qquad
+\mathcal H(\xi)=\mathcal D(\xi)^4+18720^2f(\xi)^2.
+\]
+The positive cuboid branch is exactly
+\[
+-9409<\xi<-6305,\qquad Y>0,\quad \Omega>0.
+\]
+These are the explicit positive-arc conditions proved for all sixteen models in §5–§7 of the full-cover map note.
+
+Put \(\kappa=6305^2=4225\cdot9409\) and
+\[
+\tau=\xi+\frac{\kappa}{\xi}+13634.
+\]
+The identities
+\[
+f(\xi)=\xi^2\tau,\qquad
+\mathcal D(\xi)=\xi(\tau-5184)
+\]
+are direct expansions. Since \(-9409<\xi<-6305\), the function \(\tau\) increases strictly from \(0\) to \(1024\): its derivative is \(1-\kappa/\xi^2>0\), and its endpoint values are \(0\) and \(1024\). Hence \(0<\tau<1024\).
+
+Define rational numbers
+\[
+\rho=-\frac{Y}{\xi},\qquad
+z=\frac{\Omega}{\xi^2},\qquad
+z_0=\xi-\frac{\kappa}{\xi}.
+\]
+Then
+\[
+\rho^2=\frac{Y^2}{\xi^2}=\tau,\qquad 0<\rho<32.
+\]
+Moreover,
+\[
+z^2=\frac{\mathcal H(\xi)}{\xi^4}
+=(\tau-5184)^4+18720^2\tau^2=Q(\rho^2),
+\]
+and
+\[
+z_0^2
+=\left(\xi+\frac{\kappa}{\xi}\right)^2-4\kappa
+=(\tau-13634)^2-4\cdot6305^2
+=(\tau-1024)(\tau-26244)=R(\rho^2).
+\]
+Thus every hypothetical positive cuboid gives rational \(\rho,z,z_0\) satisfying
+\[
+z^2=Q(\rho^2),\qquad z_0^2=R(\rho^2),\qquad 0<\rho<32.
+\]
+
+Now put
 \[
 t=\rho^2,\qquad \eta=zz_0,\qquad v=\rho\eta.
 \]
-Then a hypothetical solution gives a rational point on
+We obtain a rational point on
 \[
 \boxed{G_3:\quad v^2=tQ(t)R(t),\qquad 0<t<1024.}
 \]
+This direct map from the original positive branch is all that is needed below. The separate square-coordinate descent on \(C_2\) and the rank-one descent on \(D_0\) are independent supporting results, not hidden assumptions in this implication.
 
 ## 2. Map \(G_3\) to a genus-two curve
 
