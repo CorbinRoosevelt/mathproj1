@@ -126,8 +126,8 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 ## 4. Research plan
 
 1. **Completed for the first model:** exact enumeration of all nine root-pairing combinations. **Completed for all ten models:** exact reduced matrices and quadratic-field degrees for all 90 \((\mathcal R_C,j_3,j_4)\) choices; all fields have degree at most two. See `research/scripts/5_13_ten_diagonal_models.py`.
-2. Construct the two quartics \(p_3(t),p_4(t)\) for all ten reduced matrices using an independently checked parametrization of the first conic through a known rational point. Verify the resulting fiber-product model is birational to the original curve.
-3. For each of the 90 \((\mathcal R_C,j_3,j_4)\) choices, factor the two quartics over the corresponding field \(L\), compute the four auxiliary genus-one quotients, and record their exact Jacobians. Prefer small discriminant and simple bad-prime sets, but do not choose on field degree alone.
+2. **Completed for one new model:** the (H,a) presentation over Q(sqrt(3842)) now has explicit quartics, a non-rational quadratic factorization, and two exact auxiliary Jacobians. Extend this construction to the other nine presentations using the same independently checked conic parametrization; verify each fiber product is birational to the original curve.
+3. For each of the 90 \((\mathcal R_C,j_3,j_4)\) choices, factor the two quartics over the corresponding field \(L\), compute the four auxiliary genus-one quotients, and record their exact Jacobians. For the (H,a) candidate, reduce the four rank questions to the four rational twists \(E_{671},E_{671\cdot3842},E_{-671},E_{-671\cdot3842}\) of \(y^2=x(x+1)(x+121)\). Prefer small discriminant and simple bad-prime sets, but do not choose on field degree alone.
 4. Compute the two isogeny Selmer sets and the finite twist set \(\widetilde{\mathcal S}\) for each promising choice. Use the sign-orbit of known rational points to reduce the twist representatives when the theorem permits it.
 5. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\) for which \(H_s^\delta\) has certified rank \(<[L:\mathbb Q]\).** Thus the required bound is rank zero for \(L=\mathbb Q\), and rank at most one for quadratic \(L\). The sign pair may depend on \(\delta\). Compute a finite-index subgroup and carry out elliptic Chabauty for rational \(t\), then test which points lift to the original curve.
 6. If no candidate among the 90 choices gives a usable rank bound for every twist, move to Stoll's more general Prym/covering collection route.
@@ -225,6 +225,102 @@ and **none** of the 90 choices has degree-four factorization field. The 3842 is 
 This means the first fiber product (free coordinates \(a,b\), field \(\mathbb Q(i)\)) is only one of many admissible models. The next search should construct the quartics and auxiliary genus-one quotients for the ten presentations, then compare the actual Selmer twist sets and per-twist rank conditions. A model with field \(\mathbb Q(\sqrt{3842})\) or \(\mathbb Q(\sqrt{-3842})\) may outperform the initial \(\mathbb Q(i)\) model; no field should be preferred on degree alone.
 
 **Important boundary:** the script computes reduced matrices, radicand squareclasses, and field degrees only. It does not yet construct the quartics for all ten models, compute Selmer groups, or establish any rank bound for the new fields.
+
+
+
+### Worked candidate: free coordinates (H,a), field Q(sqrt(3842))
+
+One of the new degree-two presentations has free coordinates \((H,a)\), pivot coordinates \((M,N,b)\), and reduced matrix
+\[
+\mathcal R_C=
+\begin{pmatrix}
+121&3600\\
+3721&-3600\\
+1&-1
+\end{pmatrix}.
+\]
+Thus
+\[
+M^2=121H^2+3600a^2,\quad
+N^2=3721H^2-3600a^2,\quad
+b^2=H^2-a^2.
+\]
+The rational point \((H,a,M,N,b)=(1,0,11,61,1)\) lies on this model. A direct line parametrization of the first conic through this point is
+\[
+H(t)=3600t^2-121,\quad a(t)=-242t,\quad
+M(t)=11(3600t^2+121).
+\]
+The identities are exact:
+\[
+121H(t)^2+3600a(t)^2=M(t)^2.
+\]
+The remaining two square coordinates give
+\[
+p_3(t)=
+(219600t^2-14520t-7381)(219600t^2+14520t-7381),
+\]
+\[
+p_4(t)=(50t-11)(50t+11)(72t-11)(72t+11).
+\]
+Their leading coefficients are squares, so divide by \(219600^2\) and \(3600^2\) to make them monic.
+
+Choose the non-rational pairing of the roots of \(p_3\):
+\[
+q_{3,+}=t^2-\frac{11\sqrt{3842}}{1830}t+\frac{7381}{219600},
+\quad
+q_{3,-}=t^2+\frac{11\sqrt{3842}}{1830}t+\frac{7381}{219600}.
+\]
+For \(p_4\), choose
+\[
+q_{4,+}=t^2-\frac{121}{2500},\qquad
+q_{4,-}=t^2-\frac{121}{5184}.
+\]
+The products are exactly the two normalized quartics. The field is
+\(K=\mathbb Q(\sqrt{3842})\).
+
+The four auxiliary curves \(W^2=q_{3,\epsilon}q_{4,\eta}\) have rational binary-quartic invariants despite being defined over K. There are two distinct Jacobians:
+\[
+E_1:\quad
+y^2=x^3-\frac{25724837281}{1116300000000}x
++\frac{67623581830189}{50233500000000000},
+\]
+\[
+E_2:\quad
+y^2=x^3-\frac{25724837281}{2314759680000}x
+-\frac{67623581830189}{149996427264000000}.
+\]
+The ++ and -+ signs give \(E_1\); the +- and -- signs give \(E_2\). They are quadratic twists of one another by -1:
+\[
+A_2=(-25/36)^2A_1,\qquad B_2=(-25/36)^3B_1.
+\]
+The cubic of \(E_1\) factors over Q as
+\[
+\frac{(15000x-1331)(1830000x-158389)(1830000x+320771)}
+{50233500000000000},
+\]
+so it has full rational 2-torsion.
+
+A further rational change of variables identifies \(E_1\) with the quadratic twist
+\[
+y^2=671\,u(u+1)(u+121).
+\]
+Indeed, the difference between the first two cubic roots is
+\(D=1331/610000=671(11/6100)^2\). Thus over K,
+\[
+\operatorname{rank}E_1(K)
+=\operatorname{rank}E_{671}(\mathbb Q)
++\operatorname{rank}E_{671\cdot3842}(\mathbb Q),
+\]
+where \(E_d:y^2=d\,u(u+1)(u+121)\). Similarly,
+\[
+\operatorname{rank}E_2(K)
+=\operatorname{rank}E_{-671}(\mathbb Q)
++\operatorname{rank}E_{-671\cdot3842}(\mathbb Q).
+\]
+This converts the rank question to four rational full-2-torsion curves. No rank bound for these four curves has yet been proved.
+
+Exact conic, quartic, factorization, invariant, and twist checks are in
+`research/scripts/5_13_Ha_model_quartic_audit.py`.
 
 ## 9. Boundary of the result
 
