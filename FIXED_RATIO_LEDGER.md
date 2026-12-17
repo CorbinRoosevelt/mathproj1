@@ -303,6 +303,25 @@ The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation i
 **Status:** exact reduction and local support condition proved; the rank interval is now (7\le\operatorname{rank}J(\mathbb Q)\le9); exclusion of all positive solutions remains open.
 
 
+
+### 7.1 Final exclusion by an elementary parity contradiction
+
+The fixed ratio is now **proved impossible**; the earlier elliptic-curve rank bottleneck is superseded. From (R), coprimality makes ((a,b,H)) a primitive Pythagorean triple. Choose (a) odd, (b) even, so (H) is odd. Since
+[
+M^2=121(31a^2+b^2),qquad N^2=121(a^2+31b^2),
+]
+we have (11mid M,N). Put (m=M/11,n=N/11). Then
+[
+m^2+n^2=32H^2,qquad m^2-n^2=30(a^2-b^2).
+]
+The first identity modulo (16) forces (4mid m,n); writing (m=4r,n=4s), it becomes (r^2+s^2=2H^2), which modulo (8) forces (r,s) odd. The second identity then gives
+[
+8(r^2-s^2)=15(a^2-b^2).
+]
+The left side is divisible by (8), whereas the right side is odd. Contradiction.
+
+Therefore (R) has no positive integer solutions, and no perfect cuboid can have edge/body-diagonal ratio (11/61). This proof is elementary and independent of the elliptic-curve computations. Full proof: §22 of [the companion note](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+
 ## 8. How to extend this ledger
 
 For a new numerator \(r\):
