@@ -4336,6 +4336,20 @@
         "Enforce the original primitive gcd and forced-support conditions.",
         "No proof of nonexistence or existence for ratio 5/13 is established."
       ]
+    },
+    {
+      "id": "M-223",
+      "statement": "The fixed-ratio 5/13 perfect-cuboid case is impossible.",
+      "status": "hand_proof_in_scope",
+      "scope": "This closes only the fixed-ratio 5/13 case. It does not solve the unrestricted perfect-cuboid problem.",
+      "evidence": "A hypothetical solution gives a rational point on G3:v^2=tQ(t)R(t) with 0<t<1024. The degree-two quotient H has X>16900. Two elliptic quotient maps from H both land on E_H:y^2=x(x-25)(x+144). Exact 2-isogeny descent proves rank(E_H)=0 and reduction determines E_H(Q); the relation between the two quotient x-coordinates forces H(Q) to its four rational Weierstrass points, none with X>16900. Contradiction.",
+      "source_files": [
+        "FIXED_RATIO_5_13_IMPOSSIBILITY.md",
+        "research/scripts/5_13_H2_rankzero_and_G3_points.py",
+        "research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md",
+        "research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md"
+      ],
+      "gaps": []
     }
   ],
   "consolidation": {
