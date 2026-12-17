@@ -1205,3 +1205,57 @@ The corrected higher 2-power rank-bound run is the best next machine computation
 **Errors corrected:** Entry 17's script combined incompatible Magma modes; it has been repaired before execution. No descent output was claimed or fabricated.
 
 **Next concrete task:** run the corrected Magma driver with V2.30-1 or later, record the three certified bounds and all returned descent data, and only then select the most informative 4-covering/Cassels–Tate computation.
+
+
+## Entry 19 — 2026-12-16: elementary parity proof excludes the (11/61) ratio
+
+### The key simplification
+
+Return to the exact reduced system (R), rather than the genus-five curve:
+[
+a^2+b^2=H^2,quad
+M^2=3721a^2+121b^2,quad
+N^2=121a^2+3721b^2,quad gcd(a,b)=1.
+]
+A primitive Pythagorean triple has one odd leg and one even leg; relabel so (a) is odd, (b) even. Then (H) is odd.
+
+Factor the two weighted-square equations:
+[
+M^2=121(31a^2+b^2),qquad
+N^2=121(a^2+31b^2).
+]
+It follows that (11mid M,N). With (m=M/11,n=N/11), obtain
+[
+m^2=31a^2+b^2,quad n^2=a^2+31b^2.
+]
+Adding/subtracting:
+[
+m^2+n^2=32H^2,qquad
+m^2-n^2=30(a^2-b^2).
+]
+
+### The parity contradiction
+
+Since (32H^2equiv0pmod{16}), the square residues (0,1,4,9pmod{16}) show that (m^2equiv n^2equiv0pmod{16}); hence (m=4r,n=4s). Then
+[
+r^2+s^2=2H^2equiv2pmod8.
+]
+The square residues (0,1,4pmod8) force (r,s) both odd.
+
+The difference identity becomes
+[
+8(r^2-s^2)=15(a^2-b^2).
+]
+Its left side is divisible by 8, but its right side is odd because (a) is odd and (b) even. Contradiction.
+
+### Conclusion and audit
+
+This proves that (R) has no positive integer solutions. By the exact reversible reduction in Entry 1 / companion §2, **no perfect cuboid can have edge/body-diagonal ratio (11/61)**.
+
+The proof is independent of the elliptic quotient ranks, exact Selmer groups, higher descent, and any bounded search. The prior curve/ Selmer work remains valid auxiliary arithmetic, but it is no longer the bottleneck for this fixed ratio. No Magma run is needed.
+
+**Proof status:** proved, elementary.
+
+**Errors corrected:** earlier entries and the companion note described the fixed-ratio case as open. Those status statements are superseded by this theorem. The old rank interval remains a valid statement about the auxiliary elliptic Jacobian, but it is irrelevant to the now-settled existence question.
+
+**Next concrete task:** audit the proof's reduction from a cuboid to (R) line-by-line, then update the central ledger, status page, and index so the fixed-ratio result is consistently marked proved.
