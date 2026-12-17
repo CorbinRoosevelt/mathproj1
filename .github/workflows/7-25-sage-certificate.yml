@@ -1,4 +1,4 @@
-name: 7-25 SageMath certificate (no Magma)
+name: 7-25 Magma-free SageMath and exact proof certificate
 on:
   push:
     branches:
@@ -17,7 +17,3 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/repo" -w /repo sagemath/sagemath:10.10 \
             sage research/scripts/7_25_sage_certificate.sage
-
-# Trigger fresh no-Magma SageMath run.
-
-# Trigger run with supported Silverman bound call.
