@@ -1292,3 +1292,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — further genus-five quotient decomposition
 - [Genus-five quotient rank floor](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md) — splits \(C_{5,\rho}\) into genus-two and genus-three factors, proves \(\operatorname{rank}J(G_2)=3\), and gives a non-torsion elliptic quotient of \(G_3\), raising \(\operatorname{rank}J(X_9)\) to at least 9.
 - [G3 elliptic quotient certificate](scripts/5_13_G3_elliptic_quotient.py) — exact reciprocal quotient map, good-reduction point counts, and non-torsion certificate.
+
+
+## Fixed ratio 5/13 — final impossibility proof
+- [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — reduces a hypothetical solution to \(G_3\), maps to the genus-two curve \(H\), proves \(H(\mathbb Q)\) consists only of four rational Weierstrass points using two elliptic quotients of the rank-zero curve \(E_H\), and excludes the required real interval.
+- [Exact verification script](scripts/5_13_H2_rankzero_and_G3_points.py) — checks the 2-isogeny descent for \(E_H\), the torsion enumeration, the two quotient maps, and the interval obstruction.
