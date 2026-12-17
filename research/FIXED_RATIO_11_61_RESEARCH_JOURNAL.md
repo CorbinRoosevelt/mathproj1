@@ -774,3 +774,8 @@ for every one of those 24 classes, over all coprime nonnegative integers \(0\le 
 The first attempt at this finite scan used a symbolic-algebra gcd inside the innermost loop and was interrupted; the completed run used the integer gcd routine and covered the full stated box. No mathematical conclusion is drawn from the interrupted attempt.
 
 **Disposition:** these additional computations do not improve the proven rank interval \([7,9]\). They identify the remaining global task more sharply: decide whether any of the 24 non-obvious \(E_H\) covering classes has a rational point, or prove that none does.
+
+
+### Repository audit note
+
+A final text-integrity pass repaired legacy escaped-LaTeX control characters in this journal and the companion note. This was a formatting-only repair; no mathematical statements or calculations were changed. The newly written entries were re-fetched and checked to contain no remaining control characters.
