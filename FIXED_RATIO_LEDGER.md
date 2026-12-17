@@ -161,7 +161,7 @@ A hand-checked 2-isogeny descent on \(E:y^2=x(x-64)(x+36)\) proves rank zero and
 Full proof, residue audits, point counts, and rational-point substitutions: [4/5 factorization and elliptic descent](FIXED_RATIO_4_5_FACTOR_AUDIT.md). The old M-211 argument remains annotated as withdrawn; the present proof is independent of its invalid first step.
 
 **Status:** \(4/5\) is excluded. Together with §4.1, every feasible ratio \(4/n\) is now excluded.
-## 5. Numerator \\(5\\): all feasible ratios except the exceptional \\(5/13\\) remain subject to the separate case proof
+## 5. Numerator \\(5\\): all feasible ratios except \\(5/13\\) are excluded; \\(5/13\\) remains open
 
 ### 5.1 The elementary denominator reduction
 
@@ -227,7 +227,7 @@ Further exact progress (2026-12-17) is documented in [the full-cover map/genus-f
 
 Attribution correction: the earlier 5/13 diagonal genus-five/Stoll route used coefficients 61^2,11^2 and belongs to 11/61. It is preserved as FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md and is not evidence for 5/13.
 
-**Status:** \(5/n\) is proved impossible for all feasible \(n\ne13\); the exceptional \(5/13\) case is excluded by [the exact genus-two-to-elliptic quotient proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
+**Status:** all feasible reduced ratios \\(5/n\\) with \\(n\\ne13\\) are excluded by the opposite-face square argument; the exceptional 5/13 case remains open.
 
 
 ## 6. Numerator \(7\): the exceptional denominator \(25\)
