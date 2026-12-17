@@ -15,3 +15,5 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/repo" -w /repo sagemath/sagemath:10.10 \
             sage research/scripts/7_25_sage_certificate.sage
+
+# Trigger fresh no-Magma SageMath run.
