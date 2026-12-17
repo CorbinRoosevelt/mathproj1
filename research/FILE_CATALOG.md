@@ -1311,3 +1311,5 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - [Factor-gcd descent](../FIXED_RATIO_11_61_FACTOR_DESCENT.md) — proves the gcd classification for the two factorizations and the necessary condition `11 | ab`; the two 11-divisible branches remain open.
 - [`scripts/11_61_factor_descent_audit.py`](scripts/11_61_factor_descent_audit.py) — exact standard-library audit of constants and residue cases modulo 8; finite audit only, with the universal gcd argument proved in the note.
+
+- [CI workflow](../.github/workflows/11-61-factor-descent-audit.yml) — runs the exact standard-library factor-descent residue audit.
