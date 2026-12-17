@@ -119,6 +119,20 @@ T4 = (F(12610), F(-1021410))
 assert add_G(T4, T4) == (F(6305), F(0))
 assert add_G(add_G(T4, T4), add_G(T4, T4)) is None
 
+# The non-torsion point has a multiple on the target interval.
+# Its double on G corresponds to 0<rho<32, but fails the D condition
+# already modulo 43. This is a concrete check of the simultaneous sieve.
+Q2 = add_G((xG, yG), (xG, yG))
+rho2 = 32-403520/Q2[0]
+z02 = -807040*Q2[1]/(Q2[0]*Q2[0])
+assert rho2 == F(101199560239709978450161696, 8015100558232677473468417)
+assert z02*z02 == (rho2*rho2-1024)*(rho2*rho2-26244)
+assert 0 < rho2 < 32
+D2 = (rho2*rho2-5184)**4 + 18720**2*rho2**4
+assert D2.denominator % 43 != 0
+D2_mod_43 = D2.numerator * pow(D2.denominator, -1, 43) % 43
+assert D2_mod_43 == 29 and pow(D2_mod_43, 21, 43) == 42
+
 # For each prime ell, choose good reduction primes p != ell.
 # These three group orders force every rational torsion order to divide 8:
 # no odd prime can divide all applicable orders, and v_2 is at most 3.
@@ -126,5 +140,6 @@ assert add_G(add_G(T4, T4), add_G(T4, T4)) is None
 print("PASS: D0 point (rho,z0) is rational and satisfies the quartic.")
 print(f"      Jac(D0) model G: (xG,yG)=({xG},{yG}); target interval iff xG>12610.")
 print("      Boundary rho=0 gives a point of order 4 on G.")
+print(f"      2P gives rho={rho2} in (0,32), but D is nonsquare mod 43 (residue 29).")
 print(f"rho={rho}; z0={z0}; reduction orders={orders}; [8]P != O.")
 print("Therefore Jac(D0)(Q) has an explicit non-torsion point.")
