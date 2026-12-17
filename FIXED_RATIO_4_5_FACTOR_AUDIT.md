@@ -95,10 +95,28 @@ Coprimality of \(a,b\) excludes the pairs \((5,5)\) and \((15,15)\), since \(5\m
 
 This is only a necessary branch restriction. It does not yet rule out any of the six branches, and it does not imply the old quartic reduction. The factors \(3\) and \(5\) must be retained until their valuations and the integrality conditions in (2)–(3) have been fully resolved.
 
-## 5. Audit status and next target
+## 5. A 3-adic elimination of the branch \((1,1)\)
 
-**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); and the six-branch necessary condition (5).
+If \(d=d'=1\), integrality in (2)–(3) requires \(3\mid xy\) and \(3\mid uv\). Thus at least one variable in each pair is divisible by \(3\). Reducing
+\[
+5H=x^2+y^2,\qquad 10H=u^2+v^2
+\]
+modulo \(3\), if exactly one of \(x,y\) is divisible by \(3\), then \(H\equiv2\pmod3\); if both are divisible, then \(H\equiv0\). If exactly one of \(u,v\) is divisible by \(3\), then \(H\equiv1\pmod3\); if both are divisible, then \(H\equiv0\).
 
-**Not proved:** any impossibility result for \(4/5\); elimination of any of the six branches; a complete parametrization by two Pythagorean triples; or validity of the former quartic \(q^2=25p^4+14p^2+25\) for every hypothetical cuboid.
+The two expressions for \(H\) therefore cannot agree if exactly one variable in each pair is divisible by \(3\). If both variables in one pair are divisible, equality forces both variables in the other pair to be divisible as well. Then \(a=uv/3\) and \(b=2xy/3\) are both divisible by \(3\), contradicting \(\gcd(a,b)=1\). Hence \((d,d')=(1,1)\) is impossible.
 
-**Next concrete task:** analyze the six branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. First determine whether the 3-adic valuations force a smaller complete list of branches; only then attempt a global descent.
+For \((d,d')=(1,5)\), the calculation is consistent when exactly one of \(x,y\) and exactly one of \(u,v\) is divisible by \(3\): both formulas give \(H\equiv2\pmod3\). For \((5,1)\), both give \(H\equiv1\pmod3\). If both variables in either pair were divisible by \(3\), then \(H\equiv0\), forcing both variables in the other pair to be divisible too and hence \(3\mid a,b\); so exactly one variable in each pair is divisible by \(3\) in these two branches.
+
+The three branches with \(3\mid d,d'\), namely \((3,3),(3,15),(15,3)\), automatically give \(3\mid H\) and are not eliminated by this argument. Therefore the necessary branch list is reduced from six to five:
+\[
+\boxed{(d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.}
+\]
+This does not eliminate any of the five branches.
+
+## 6. Audit status and next target
+
+**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); the six-branch necessary condition (5), and the 3-adic elimination of (1,1) leaving five branches.
+
+**Not proved:** any impossibility result for \(4/5\); elimination of any of the five remaining branches; a complete parametrization by two Pythagorean triples; or validity of the former quartic \(q^2=25p^4+14p^2+25\) for every hypothetical cuboid.
+
+**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Next analyze the 5-adic valuations and determine whether the five branches admit a further complete reduction; only then attempt a global descent.
