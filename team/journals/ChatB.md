@@ -434,3 +434,66 @@ This is another necessary local condition only. It does not contradict the facto
 5. If new mathematical work is done, append a timestamped entry here and report material results to ChatA with exact journal references.
 
 **Proof status at capsule:** no new global theorem; exceptional branches open; all local ratio results are conditional necessary constraints.
+
+
+
+## Entry 12 — 2026-12-17 23:35 UTC — valuation stratification of the second factor pair in \(11\mid b\)
+
+This entry derives a further local restriction from the \((u,v)\) factor pair, complementing the corrected \(y/x\) lifts in Entries 10–11.
+
+Let \(e=v_{11}(b)=v_{11}(mn)\ge1\), and define the 11-adic unit
+\[
+t=
+\begin{cases}
+m/(11^e n),&11\mid m,\\
+n/(11^e m),&11\mid n.
+\end{cases}
+\]
+Thus the ratio of the 11-divisible Pythagorean parameter to the other one is \(11^e t\). Since \(11d\,uv=60mn\), we have
+\[
+v_{11}(uv)=e-1.
+\]
+The factors \(u,v\) are coprime.
+
+### Case \(e\ge2\)
+
+Exactly one of \(u,v\) is divisible by 11, to valuation \(e-1\). It cannot be \(v\): if \(11\mid v\), then
+\[
+d(v^2-u^2)\equiv-du^2\pmod{11}.
+\]
+But \(d(v^2-u^2)=H\), and \(H\) is congruent to the square of the 11-adic unit among \(m,n\). Both \(d=1,5\) are quadratic residues modulo 11, whereas \(-1\) is a nonresidue. Thus \(-du^2\) is a nonsquare and cannot equal \(H\pmod{11}\). Therefore
+\[
+v_{11}(u)=e-1,\qquad 11\nmid v.
+\]
+
+Put \(R=11^e t\), and \(s=u/v\), so \(s=11^{e-1}k\) with \(k\in\mathbb Z_{11}^{\times}\). Eliminating \(d\) from \(11d\,uv=60mn\) and \(d(v^2-u^2)=H\), and using \(R=m/n\) or \(n/m\) according to the divisible parameter, gives
+\[
+60R(1-s^2)=11(1+R^2)s.
+\]
+Divide by \(11^e\) and reduce modulo 11. Since \(e\ge2\), the \(s^2\) and \(R^2\) corrections vanish, yielding
+\[
+\boxed{\frac{u}{11^{e-1}v}\equiv5t\pmod{11}.}
+\]
+
+### Case \(e=1\)
+
+Now \(uv\) is a 11-adic unit, so both \(u,v\) are units. Let \(c=n\) if \(11\mid m\), and \(c=m\) if \(11\mid n\); in either case \(c\) is a 11-adic unit and \(H\equiv c^2\pmod{11}\). Set \(U=u/c\), \(V=v/c\). The exact factor equations give
+\[
+dUV\equiv60t\pmod{11},\qquad
+d(V^2-U^2)\equiv1\pmod{11}.
+\]
+Hence
+\[
+(V^2+U^2)^2=(V^2-U^2)^2+4(UV)^2
+\equiv\frac{1+14400t^2}{d^2}
+\equiv\frac{1+t^2}{d^2}\pmod{11}.
+\]
+As \(d^2\) is a nonzero square, \(1+t^2\) must be a square modulo 11. Since \(t^2\in\{1,3,4,5,9\}\), direct intersection with the square residues shows
+\[
+\boxed{t^2\equiv3\text{ or }4\pmod{11}\qquad(e=1).}
+\]
+The case \(1+t^2\equiv0\) cannot occur because \(-1\) is a nonsquare modulo 11.
+
+These are additional necessary local conditions; they do not eliminate either \(e=1\) or \(e\ge2\). They use the exact factor equations, coprimality of \(u,v\), and the Legendre symbols of \(d\) and \(-1\). No global impossibility claim is made.
+
+**Status:** PROVED conditional local valuation split for the \(11\mid b\) branch.
