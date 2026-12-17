@@ -2079,3 +2079,22 @@ Only the two asymmetric original branches \((1,5)\) and \((5,1)\) remain.
 **Audit:** the argument uses only the exact paired-factor identities, \(\gcd(U,k)=1\), and the unit-square classes modulo \(5,25\). It does not depend on the Gaussian parametrization or any computation. The proof was checked independently against the factorization normalizations.
 
 **Next task:** focus exclusively on the original \((1,5)\) and \((5,1)\) branches. Cross-reference their 5-adic valuations with the five squarefree-cover survivors, then pursue global solubility of the remaining genus-one coverings. The \(5/13\) case remains open.
+
+
+## Entry 36 — 2026-12-16: 5-adic crosswalk leaves four full-cover pairs
+
+The original asymmetric branches can be combined with the new squarefree split. Write
+\[
+L_1=\alpha a+65\delta b,\qquad L_2=\beta b-65\delta a,
+\]
+with \((\alpha,\beta)=(81,64)\) or \((1,5184)\). Thus \(\alpha\equiv1\) and \(\beta\equiv-1\pmod5\).
+
+For original branch \((d_0,d'_0)=(1,5)\), \(U\) is a 5-unit and \(5\mid V\). If \(U^2=aL_1\), then \(a,L_1\) are units, and \(V^2=bL_2\) forces \(b,L_2\) both divisible by 5. The relation \(L_2=\beta b-65\delta a\) shows their valuations are both odd: if \(v_5(b)\ge2\), then \(v_5(L_2)=1\); if \(v_5(b)=1\), evenness of \(v_5(V^2)\) forces \(v_5(L_2)\) odd. Hence \(5\mid e\). If the assignment is swapped, the same argument with \(L_1\) shows \(5\mid d\). Branch \((5,1)\) is symmetric and forces the new squarefree part attached to \(U^2\) to contain \(5\).
+
+Thus at least one of \(d,e\) contains \(5\) in either surviving original branch. Combining with Entry 34's local sieve and Entry 35's exclusion of the original \((1,1)\) branch removes the new pair \((1,1)\), leaving exactly
+\[
+\boxed{(1,65),\ (5,13),\ (13,5),\ (65,1).}
+\]
+No one of these four pairs is yet eliminated.
+
+**Next task:** resolve the four remaining full genus-one coverings, keeping track of the two possible assignments of \(U^2,V^2\) to \(aL_1,bL_2\). The original \(5/13\) case remains open.
