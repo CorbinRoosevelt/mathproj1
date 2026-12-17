@@ -26,10 +26,15 @@ Consequently the squareclasses are supported on \(\{2,5,7,337\}\).
 For completeness, this support restriction also holds for every locally
 soluble 2-covering, not just for rational points. If an odd prime \(p\) outside
 this set divided one \(d_i\), the square-product condition would force it to
-divide exactly two, say \(d_1,d_2\). Reducing (1) modulo \(p\) gives
-\(U_0\equiv U_3\equiv0\pmod p\). The second equation then forces
-\(U_1\equiv0\pmod p\), and the first forces \(U_2\equiv0\pmod p\), contrary
-to primitivity. Thus no such prime divides any \(d_i\).
+divide exactly two, say \(d_1,d_2\). Since \(p\) divides none of the root
+differences, all three differences are \(p\)-adic units. The pair-difference
+equations give \(U_0\equiv U_3\equiv0\pmod p\). In the second equation, the
+right side and the \(d_3U_3^2\) term then have valuation at least two, so
+\(d_1U_1^2\) has valuation at least two; as \(v_p(d_1)=1\), this forces
+\(U_1\equiv0\pmod p\). The first equation then forces
+\(U_2\equiv0\pmod p\). This contradicts primitivity. Relabeling the three
+indices handles whichever pair of \(d_i\) is divisible by \(p\). Thus no
+such prime divides any \(d_i$.
 
 The three squarefree divisor sets are
 \[
