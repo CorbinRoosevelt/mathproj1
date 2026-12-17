@@ -1555,3 +1555,30 @@ The reciprocal quotient map and the reduction to
 remain valid. What is unresolved is the rational lifting condition from \(E_{130}\) back to this genus-two curve, and ultimately the rational points in the required interval. The 5/13 case remains open.
 
 Corrected proof/audit note: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Corrected exact rank-two script: [5_13_G2_elliptic_quotient_rank2.py](scripts/5_13_G2_elliptic_quotient_rank2.py). The earlier rank-zero script is a deprecation stub and must not be cited.
+
+
+## Further quotient decomposition — full X9 Jacobian rank floor is at least nine (2026-12-17)
+
+The genus-five quotient \(C_{5,\rho}\) further splits under \(\rho\mapsto-\rho\) into a genus-two curve
+\[
+G_2:\eta^2=Q(t)R(t)
+\]
+and a genus-three curve
+\[
+G_3:v^2=tQ(t)R(t).
+\]
+The reciprocal involutions show \(J(G_2)\sim E_{130}\times E_-\), where \(\operatorname{rank}E_{130}=2\) by the corrected exact descent and \(E_-\) is the rank-one elliptic factor from \(C_2\). Thus \(\operatorname{rank}J(G_2)=3\).
+
+The genus-three factor \(G_3\) has elliptic quotient
+\[
+E_3:y^2=x^3+33800x^2+636048400x.
+\]
+The rational point \((624260,506797200)\) is non-torsion: \(\#E_3(\mathbb F_p)\) at \(p=7,11,17,19\) is \(4,8,20,28\), and its reduction modulo 11 has order 8, while the torsion order is bounded by 4. Hence \(\operatorname{rank}J(G_3)\ge1\).
+
+It follows that \(\operatorname{rank}J(C_{5,\rho})\ge4\) and
+\[
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge4+1+4=9.}
+\]
+This equals the genus of \(X_9\); ordinary Chabauty on the full genus-nine curve is unavailable. This rank floor is structural progress only; the rational points in the required real region and the original primitive conditions remain unresolved.
+
+Details: [genus-five quotient rank-floor note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [E130 rank-two audit](scripts/5_13_G2_elliptic_quotient_rank2.py), [E3 non-torsion audit](scripts/5_13_G3_elliptic_quotient.py).
