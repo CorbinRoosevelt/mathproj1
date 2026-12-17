@@ -1,3 +1,7 @@
+## Fixed ratio 5/13 — paired factorization and local support
+- [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md) — exact paired factorization of both face-diagonal equations; squarefree branches reduce to \((1,1),(1,5),(5,1)\); no branch is yet globally excluded.
+- [Finite local residue screen](scripts/5_13_local_residue_screen.py) — exhaustive projective residue check for every prime \(p\le500\), proving the necessary support condition \(11\,134\,893\mid UV\). Finite necessary condition only.
+
 ## Fixed ratio 4/5 — complete impossibility proof and factorization audit
 - [Two-factor branch analysis](../FIXED_RATIO_4_5_FACTOR_AUDIT.md) — exact reversible cuboid reduction; two factorizations with common squarefree parts dividing 15; modulo-16 leaves six branches; modulo 3 eliminates (1,1) and all branches with 3|d, leaving (1,5) and (5,1), both excluded by the hand-checked quartic 2-isogeny descent. This is the complete 4/5 impossibility proof.
 
