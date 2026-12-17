@@ -357,63 +357,44 @@ operatorname{rank}operatorname{Jac}(C)(mathbb Q)geq5=g(C).
 Classical Chabauty on the genus-five curve is therefore unavailable. This refutes the earlier rank-zero (E_H) shortcut. Quadratic Chabauty or a Mordell–Weil sieve may still be possible, but exact ranks and the common-lift obstruction remain unresolved.
 
 
-## 12. Coarse 2-isogeny rank bounds for the three factors
+## 12. Initial mod-\(p\) 2-isogeny rank bounds (superseded by §13)
 
-For (E:y^2=x^3+Ax^2+Bx), let
-[
+For \(E:y^2=x^3+Ax^2+Bx\), let
+\[
 E':y^2=x^3-2Ax^2+(A^2-4B)x.
-]
+\]
 The standard 2-isogeny rank formula is
-[
-2^{r(E)+2}=|operatorname{Im}alpha_E|,
-|operatorname{Im}alpha_{E'}|.
-]
-Every class in the descent image is represented by a signed squarefree divisor (d) of (B) (or (B'=A^2-4B)), and requires a rational solution of
-[
+\[
+2^{r(E)+2}=|\operatorname{Im}\alpha_E|\,|\operatorname{Im}\alpha_{E'}|.
+\]
+Every class in the descent image is represented by a signed squarefree divisor \(d\) of \(B\) (or \(B'=A^2-4B\)), and requires a rational solution of
+\[
 N^2=dU^4+A U^2V^2+(B/d)V^4.
-]
-The [reproducible local sieve](research/scripts/11_61_two_isogeny_local_sieve.py) checks this necessary condition projectively modulo every prime (pleq199). Its survivors are supersets of the true descent images, not the images themselves. For the isogenous curves (E'), the quadratic factor has discriminant (16B<0), so (xgeq0) and only positive squareclasses are tested.
+\]
+The original script tested this necessary condition projectively modulo every prime \(p\le199\). Its survivor counts were \((4,4)\), \((16,1)\), and \((64,1)\) for \(E_{ab},E_{MN},E_H\), respectively. These gave the preliminary upper bounds \((2,2,4)\) and the preliminary Jacobian interval \([5,12]\).
 
-The coefficient pairs and resulting survivor counts are:
-[
-egin{array}{c|rr|rr|r}
-& A&B&A'&B'&(#E	ext{ survivors},#E'	ext{ survivors})\hline
-E_{ab}&3600&-450241&-7200&14760964&(4,4)\
-E_{MN}&3479&-435600&-6958&13845841&(16,1)\
-E_H&13816559&-202502599200&-27633118&191707312997281&(64,1)
-end{array}
-]
-The 2-isogeny rank formula therefore gives
-[
-r(E_{ab})leq2,qquad r(E_{MN})leq2,qquad r(E_H)leq4.
-]
-Together with the non-torsion points already exhibited, each rank is at least one. Hence
-[
-oxed{5leqoperatorname{rank}operatorname{Jac}(C)(mathbb Q)leq12.}
-]
-The upper bounds use only necessary congruences at primes up to 199 and are therefore valid, but coarse. They are not full Selmer computations or exact rank determinations.
-
+Those bounds are valid but have been strictly improved by the prime-square sieve in §13. This section is retained as the audit trail for the earlier, weaker calculation.
 
 ## 13. Prime-square strengthening of the 2-isogeny rank bounds
 
-The local descent test in §12 has been strengthened to primitive projective solubility modulo (p^2), for every prime (ple199). For a primitive pair ((U,V)mod p^2), either (V) is a unit and one scales to ((u,1)), or (pmid V) and primitivity forces (U) to be a unit, giving the chart ((1,ps)). The updated script enumerates both charts completely.
+The local descent test is now primitive projective solubility modulo \(p^2\), for every prime \(p\le199\). For a primitive pair \((U,V)\bmod p^2\), either \(V\) is a unit and one scales to \((u,1)\), or \(p\mid V\) and primitivity forces \(U\) to be a unit, giving the chart \((1,ps)\). The updated script enumerates both charts completely.
 
 The resulting survivor supersets for the two descent images are:
-[
-egin{array}{c|rr|r}
-&#alpha_E	ext{ survivors}&#alpha_{E'}	ext{ survivors}&r(E)	ext{ upper bound}\
-hline
-E_{ab}&4&4&2\
-E_{MN}&8&1&1\
+\[
+\begin{array}{c|rr|r}
+&\#\alpha_E\text{ survivors}&\#\alpha_{E'}\text{ survivors}&r(E)\text{ upper bound}\\
+\hline
+E_{ab}&4&4&2\\
+E_{MN}&8&1&1\\
 E_H&32&1&3
-end{array}
-]
+\end{array}
+\]
 These are still supersets, not actual descent images. Since image sizes are powers of two, the standard 2-isogeny rank formula gives the displayed rigorous upper bounds. The already established non-torsion points then give
-[
-r(E_{ab})in{1,2},quad r(E_{MN})=1,quad r(E_H)in{1,2,3},
-]
+\[
+r(E_{ab})\in\{1,2\},\quad r(E_{MN})=1,\quad r(E_H)\in\{1,2,3\},
+\]
 and hence
-[
-oxed{5leoperatorname{rank}operatorname{Jac}(C)(mathbb Q)le10.}
-]
-The updated reproducible script is research/scripts/11_61_two_isogeny_local_sieve.py. It tests every prime (ple199) modulo (p^2), and does not claim a full Selmer computation. The (p^3) spot-check at (p=2,3,5,7,11,13,17,19) removed no further classes.
+\[
+\boxed{5\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le10.}
+\]
+The updated reproducible script is research/scripts/11_61_two_isogeny_local_sieve.py. It tests every prime \(p\le199\) modulo \(p^2\), and does not claim a full Selmer computation. The \(p^3\) spot-check at \(p=2,3,5,7,11,13,17,19\) removed no further classes.
