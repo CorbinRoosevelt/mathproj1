@@ -68,6 +68,26 @@ for case in (1, 2):
         )
         print(f"case={case}, sign={delta}: survivors={survivors}")
 
+def primes_up_to(limit):
+    sieve = [True] * (limit + 1)
+    sieve[0:2] = [False, False]
+    for p in range(2, int(limit**0.5) + 1):
+        if sieve[p]:
+            for multiple in range(p*p, limit + 1, p):
+                sieve[multiple] = False
+    return [p for p, is_prime in enumerate(sieve) if is_prime]
+
+
+# No additional projective obstruction occurs modulo any prime <= 500.
+for case in (1, 2):
+    for delta in (1, -1):
+        for d, e in EXPECTED_SURVIVORS:
+            for p in primes_up_to(500):
+                assert local_point(case, d, e, delta, p, 1), (
+                    "unexpected prime-modulus obstruction",
+                    case, delta, d, e, p
+                )
+
 # The remaining five pairs also have projective solutions at these
 # additional finite moduli. This is not a proof of p-adic solubility.
 EXTRA_MODULI = ((2, 6), (2, 7), (3, 3), (3, 4), (5, 3), (13, 3), (97, 3))
@@ -82,4 +102,4 @@ for case in (1, 2):
 
 print("The four pairs (1,5), (1,13), (5,1), (13,1) are excluded")
 print("for both cases and both signs by failure modulo 2^5 and 97^2.")
-print("The five survivors also pass the listed higher finite moduli; no p-adic conclusion is inferred.")
+print("The five survivors pass all prime moduli <=500 and the listed higher prime powers; no p-adic conclusion is inferred.")
