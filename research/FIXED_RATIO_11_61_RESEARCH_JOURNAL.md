@@ -1753,7 +1753,7 @@ In \((1,5)\), \(5\mid a\); in \((5,1)\), \(5\mid b\). Coprimality makes the othe
 
 **Theorem proved:** no perfect cuboid has edge-to-space-diagonal ratio \(4/5\).
 
-The full branch-by-branch proof, including the exact quartic map, both 2-isogeny descent images, finite-field torsion bound, and complete rational-point list, is in FIXED_RATIO_4_5_FACTOR_AUDIT.md. No Magma was used.
+The full branch-by-branch proof, including the exact quartic map, both 2-isogeny descent images, finite-field torsion bound, and complete rational-point list, is in FIXED_RATIO_4_5_FACTOR_AUDIT.md. No Magma was used. The standard-library audit script scripts/m211_fixed_4_5_ratio_audit.py now also checks the exact modulo-16 squarefree branch enumeration and final two-branch set.
 
 ### Audit status
 
