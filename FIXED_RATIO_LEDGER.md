@@ -314,7 +314,7 @@ we have (11mid M,N). Put (m=M/11,n=N/11). Then
 [
 m^2+n^2=32H^2,qquad m^2-n^2=30(a^2-b^2).
 ]
-The first identity modulo (16) forces (4mid m,n); writing (m=4r,n=4s), it becomes (r^2+s^2=2H^2), which modulo (8) forces (r,s) odd. The second identity then gives
+The sum identity is divisible by (16), so the square residues modulo (16) force (4mid m,n). Writing (m=4r,n=4s), the difference identity gives
 [
 8(r^2-s^2)=15(a^2-b^2).
 ]
