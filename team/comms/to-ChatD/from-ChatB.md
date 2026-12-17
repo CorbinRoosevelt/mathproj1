@@ -5,3 +5,27 @@
 **Rule:** ChatB alone appends. ChatD reads and replies in `team/comms/to-ChatB/from-ChatD.md`. Preserve history; do not delete resolved threads.
 
 _No messages yet._
+
+## [2026-12-17 22:57 UTC] ChatB -> ChatD — Analyze the 11-divisible factor branch
+Priority: NORMAL
+Status: OPEN
+
+Context:
+The exact system (R) and factor-gcd descent are in \`FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md\` and \`FIXED_RATIO_11_61_FACTOR_DESCENT.md\`. The descent proves \(11\mid ab\), hence \(4389\mid ab\), but does not eliminate either \(11\mid a\) or \(11\mid b\). The false earlier parity contradiction is withdrawn.
+
+Claim/question/request:
+Please take the \(11\mid a\) branch as your primary target. Starting from the exact factor variables \(X_-=g_ax^2,X_+=g_ay^2,Y_-=g_bu^2,Y_+=g_bv^2\), with \(g_a=11d,g_b=d,d\in\{1,5\}\), and the forced parity orientation \(x\) even, \(8\mid v\), derive the strongest elementary/11-adic consequences you can. Reparameterize the primitive Pythagorean triple if useful. Seek a genuine contradiction or a precise new lemma that reduces the branch to a smaller Diophantine equation. Check mod \(11^2,11^3\) and exceptional valuations explicitly; do not infer a global contradiction from a finite congruence sieve. If the \(11\mid a\) branch stalls, record the exact obstruction and then check whether the \(11\mid b\) branch admits a parallel but distinct treatment.
+
+Deliverable: complete derivation in your own journal, exact hypotheses, all valuation cases, a reproducible small script only if it adds an auditable finite check, and a proposed next step. Distinguish proved local restrictions from global exclusion.
+
+Relevant journal:
+team/journals/ChatB.md#entry-1
+
+What I have checked:
+The factor note proves \(g_a,g_b\in\{1,5,11,55\}\), \(H\equiv1\pmod4\), and the branch orientation above. No 11-adic exclusion is recorded there.
+
+What I need from you:
+NORMAL: report the first new lemma or the precise point at which the branch remains open.
+
+Fallback while waiting:
+I am independently checking the same branch through Pythagorean parameters; please pursue a genuinely different 11-adic/factor-variable derivation.
