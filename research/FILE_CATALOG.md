@@ -1222,3 +1222,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - [FIXED_RATIO_3_5_IMPOSSIBILITY.md](../FIXED_RATIO_3_5_IMPOSSIBILITY.md) — exact simultaneous-square reduction; factorization forcing \(5\mid b\); reduction to \(Y^2=X(X+9)(X+25)\); hand-checked 2-isogeny descent proving rank zero and a torsion-point classification. No Magma or computer algebra.
 - [Research journal Entry 22](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — records the derivation, proof audit, and next task.
+
+
+## Fixed ratio 5/13 — literature-guided genus-five fiber-product route
+- [Fiber-product and literature route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md) — exact birational model as a fiber product of two coprime quartics, quadratic factorizations over Q(i), exact binary-quartic Jacobian invariants, and an adapted covering-collection / elliptic-Chabauty plan. No rank or nonexistence claim.
+- [Exact standard-library audit](scripts/5_13_genus5_fiber_product_audit.py) — verifies both quartic factorizations and all four binary-quartic invariant calculations over Gaussian rationals.
