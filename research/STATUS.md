@@ -1485,3 +1485,8 @@ The literature method permits ten choices of the conic presentation, not only th
 ## Fixed ratio 5/13 — explicit Q(sqrt(3842)) candidate (2026-12-16)
 
 The (H,a) diagonal presentation now has explicit quartics and a non-rational pairing over Q(sqrt(3842)). The four auxiliary genus-one quotients have two Q-defined Jacobians, related by the -1 twist. Their rank over the quadratic field reduces to four rational full-2-torsion curves E_d with d=±671 and d=±671·3842. These ranks and the Selmer set remain open. Exact audit: [H,a model script](scripts/5_13_Ha_model_quartic_audit.py); full route: [literature note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
+
+
+## Fixed ratio 5/13 — Stoll Prym-covering route (2026-12-16)
+
+The literature review identified a more general route than the GJ four-sign-quotient method. Stoll uses the full 5-dimensional rational 2-torsion kernel of the genus-five Jacobian isogeny, giving 30 nonzero T-classes in two Prym cases, with multiple field representations and 2-isogenous curves. The five quotient elliptic curves for this problem reduce to three Q-isomorphism classes, all with full rational 2-torsion. Exact audit: [Stoll quotient curves](scripts/5_13_stoll_quotient_curves.py). Next: compute their full 2-Selmer groups and Kummer maps, then determine the finite locally surviving covering set using the two known sign-orbits.
