@@ -30,13 +30,15 @@ The \(7/25\) rational-diagonal problem reduces to two linked points on
 The opposite-face square condition excludes every feasible reduced ratio 5/n except 5/13. The remaining case reduces exactly to the simultaneous system `U²+V²=k²`, `x²=169U²+25V²`, `y²=25U²+169V²`, with `gcd(U,V)=1` and opposite parity. No impossibility proof for this system is claimed.
 
 - [Reduction and open frontier](M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md)
+- [Paired factorization, Gaussian parametrization, and local support audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md)
+- [Finite local residue screen through 500](research/scripts/5_13_local_residue_screen.py)
 - [Central fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
 
 ## Fixed-ratio exclusion ledger
 
-A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the audited two-branch elliptic descent excluding 3/5, and the 4/n family. The former 4/5 elliptic reduction is withdrawn because its reduction from a cuboid omitted a case. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
+A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the audited two-branch elliptic descents excluding 3/5 and 4/5, and the 4/n family. The original M-211 4/5 proof attempt is withdrawn for its invalid first step, but a new complete two-factor branch proof now excludes 4/5. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
 
 ---
 
