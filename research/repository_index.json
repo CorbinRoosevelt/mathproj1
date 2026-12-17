@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2ed64a36043b6a9909a450b2010d38f03c732890",
-  "count": 625,
+  "snapshot_commit": "eb3d2d1e7423a2dd15e5c224bc82fa8844b673ee",
+  "count": 626,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1475,8 +1475,8 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "49b0c4396bdd2ac28bed9de03c9c842c7b765bfc",
-      "size_bytes": 12651,
+      "blob_sha": "a5f97148ec6044fd7adec5412a5fc6c193137b23",
+      "size_bytes": 16359,
       "category": "research_note"
     },
     {
@@ -2717,8 +2717,8 @@
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "375cc60c9e5e3ddd9d5fbbdf852cf03c3b8d4b41",
-      "size_bytes": 21569,
+      "blob_sha": "97798cecd76a0a971791ef3080c82805728c9444",
+      "size_bytes": 30489,
       "category": "research"
     },
     {
@@ -2726,6 +2726,12 @@
       "blob_sha": "3dbbbb1efeb22dd46a28d5a7efef058e36fed05e",
       "size_bytes": 123605,
       "category": "structured_data"
+    },
+    {
+      "path": "research/scripts/11_61_two_isogeny_local_sieve.py",
+      "blob_sha": "df62f2b059ed4092ab8ee284aae893096a1481fd",
+      "size_bytes": 2984,
+      "category": "script"
     },
     {
       "path": "research/sources.json",
