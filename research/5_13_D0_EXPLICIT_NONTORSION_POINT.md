@@ -62,6 +62,67 @@ Exact elliptic-curve addition on E gives \([8]P\ne O\) for the image P of the di
 
 The exact rational substitutions, group additions, good-reduction checks, and point counts are implemented using only the Python standard library in [the companion script](scripts/5_13_D0_explicit_nontorsion_point.py).
 
+## The quartic's explicit Weierstrass model
+
+There is a particularly useful birational map from (D_0) to its own Jacobian. Put
+[
+u=\frac1{\rho-32},\qquad v=\frac{z_0}{(\rho-32)^2}.
+]
+Using (32^2=1024) and (162^2=26244), the quartic becomes
+[
+v^2=(1+64u)(1-130u)(1+194u).
+]
+After the scaling
+[
+x=-403520u,\qquad y=-201760v,
+]
+this is the elliptic curve
+[
+oxed{G:\quad y^2=(x-6305)(x+3104)(x-2080).}
+]
+The inverse map is
+[
+\rho=32-\frac{403520}{x},\qquad
+z_0=-\frac{807040y}{x^2}.
+]
+In particular (G) is (mathbb Q)-isomorphic to the dual curve (E') above: set (x'=x-6305), giving
+[
+y^2=x'(x'+4225)(x'+9409).
+]
+Thus the rank-one descent is directly a rank-one Mordell--Weil group for (D_0), not merely an isogenous auxiliary model.
+
+The interval condition has a simple exact translation:
+[
+0<\rho<32\quad\Longleftrightarrow\quad x>12610.
+]
+The boundary point ((\rho,z_0)=(0,5184)) maps to ((12610,-1021410)), whose double is ((6305,0)); hence it is a point of order four. The boundary itself is excluded, but this identifies a visible torsion point on (G).
+
+The explicit non-torsion point above maps to
+[
+(x,y)=\left(
+-\frac{11103054560}{4447881},
+-\frac{1467632247361280}{9380581029}
+\right).
+]
+Its double has (x>12610), so it yields a rational (D_0)-point with (0<\rho<32). Explicitly,
+[
+\rho_2=\frac{101199560239709978450161696}
+{8015100558232677473468417}.
+]
+This particular point does not satisfy the other necessary condition (D): substituting it into
+[
+Q(\rho)=(\rho^2-5184)^4+18720^2\rho^4
+]
+gives
+[
+Q(\rho_2)\equiv 29\pmod{43}
+]
+after reducing the rational number modulo 43. Since 29 is a nonsquare modulo 43, (Q(\rho_2)) is not a rational square. This is a concrete successful rejection by the *simultaneous* sieve, not a global obstruction.
+
+In fact (D_0) alone has infinitely many rational points in the interval. The non-torsion point gives a non-torsion element of (G(mathbb Q)); its even multiples lie in the identity component of (G(mathbb R)), and their cyclic subgroup is dense in that real circle. Points sufficiently close to the identity have (x>12610), so infinitely many even multiples correspond to (0<\rho<32). Therefore the rank-one (D_0) condition cannot by itself reduce the problem to finitely many candidates. The genus-three square condition (D) must be imposed simultaneously.
+
+The exact transformations, boundary torsion calculation, double-point substitution, and mod-43 obstruction are included in [the companion script](scripts/5_13_D0_explicit_nontorsion_point.py).
+
 ## Scope
 
 This makes the rank-one elliptic group concrete, but does not determine all points of \(D_0\), and the displayed point is outside the target interval. The unresolved problem remains to combine the rank-one group with
