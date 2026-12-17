@@ -1,3 +1,11 @@
+## Fixed ratio 5/13 — paired factorization and local support (2026-12-16)
+
+The exact system remains
+\[
+U^2+V^2=k^2,\quad x^2=169U^2+25V^2,\quad y^2=25U^2+169V^2,
+\]
+with \(\gcd(U,V)=1\) and opposite parity. Factoring \(x^2-25k^2=144U^2\) and \(y^2-25k^2=144V^2\) gives squarefree parameters \(d,d'\mid15\); primitivity removes all 3-divisible parameters, and coprimality removes \((5,5)\). Three branches remain: \((1,1),(1,5),(5,1)\). A finite residue sieve through \(p\le500\) proves \(11\,134\,893\mid UV\). This is necessary support only; the \(5/13\) case remains open. Details: [factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [local residue screen](scripts/5_13_local_residue_screen.py), [central ledger](../FIXED_RATIO_LEDGER.md).
+
 ## Fixed ratio 4/5 — impossibility proved (2026-12-16)
 
 The exact two-factor analysis leaves six squarefree pairs modulo \(16\). A modulo-\(3\) comparison eliminates \((1,1)\); primitivity of \(a^2+b^2=H^2\) eliminates all three branches with \(3\mid d\). The only remaining pairs are \((1,5)\) and \((5,1)\), each forcing exactly one of \(a,b\) divisible by \(5\) and \(5\nmid H\). Both yield two primitive Pythagorean triples with common hypotenuse, hence a rational \(p>1\) on \(q^2=25p^4+14p^2+25\). A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) proves rank zero and classifies all rational points, none permitting \(p>1\). Therefore no perfect cuboid has edge/body-diagonal ratio \(4/5\). Full proof and arithmetic audit: [4/5 factorization and elliptic descent](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
