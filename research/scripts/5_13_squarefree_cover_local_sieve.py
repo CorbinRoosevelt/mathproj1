@@ -68,6 +68,18 @@ for case in (1, 2):
         )
         print(f"case={case}, sign={delta}: survivors={survivors}")
 
+# The remaining five pairs also have projective solutions at these
+# additional finite moduli. This is not a proof of p-adic solubility.
+EXTRA_MODULI = ((2, 6), (2, 7), (3, 3), (3, 4), (5, 3), (13, 3), (97, 3))
+for case in (1, 2):
+    for delta in (1, -1):
+        for d, e in EXPECTED_SURVIVORS:
+            for p, exponent in EXTRA_MODULI:
+                assert local_point(case, d, e, delta, p, exponent), (
+                    "unexpected higher-modulus obstruction",
+                    case, delta, d, e, p, exponent
+                )
+
 print("The four pairs (1,5), (1,13), (5,1), (13,1) are excluded")
 print("for both cases and both signs by failure modulo 2^5 and 97^2.")
-print("The five surviving pairs remain only locally tested at these moduli.")
+print("The five survivors also pass the listed higher finite moduli; no p-adic conclusion is inferred.")
