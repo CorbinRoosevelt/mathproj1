@@ -81,6 +81,23 @@ This is a complete necessary branch reduction. None of these three branches has 
 
 These identities, together with \(6U=drs\), \(6V=d'uv\), and \(U^2+V^2=k^2\), are the current exact factorization form.
 
+## 5. Finite local support sieve through \(p\le500\)
+
+For a prime \(p\), if \(p\nmid UV\), set \(t=U^2V^{-2}\pmod p\). Then \(t\) is a nonzero square and the three equations require
+\[
+1+t,\qquad169t+25,\qquad25t+169
+\]
+all to be quadratic residues modulo \(p\). Exhaustive enumeration of the nonzero square classes \(t\) shows that the intersection is empty for
+\[
+p\in\{3,7,11,19,43,59\}.
+\]
+The coordinate-axis cases do survive: \(U\equiv0,V\not\equiv0\) gives square factors \(V^2,25V^2,169V^2\), and the other axis is symmetric. Since \(\gcd(U,V)=1\), exactly one of \(U,V\) is divisible by each of these six primes. Therefore
+\[
+\boxed{3\cdot7\cdot11\cdot19\cdot43\cdot59=11\,134\,893\mid UV.}
+\]
+
+This is a necessary support condition, not a contradiction: the primes may be distributed between the two coprime legs. The standard-library script research/scripts/5_13_local_residue_screen.py checks every primitive residue pair modulo every prime \(p\le500\); no other prime in that range forces a coordinate-axis case. This finite search makes no claim about primes beyond \(500\).
+
 ## 5. Audit status and next task
 
 **Proved:** the exact equivalent system; primitivity consequences; both factorization identities; the restriction \(d,d'\mid15\); elimination of all \(3\)-divisible squarefree factors; and the three-branch list (3.1).
