@@ -1,5 +1,5 @@
 ## Fixed ratio 4/5 — exact factorization audit
-- [Two-factor branch analysis](../FIXED_RATIO_4_5_FACTOR_AUDIT.md) — exact reversible cuboid reduction; two factorizations with common squarefree parts dividing 15; modulo-16 and coprimality leave six branches, then modulo 3 eliminates (1,1); a hand-checked 2-isogeny descent excludes the four branches with exactly one of a,b divisible by 5. Only the (3,3), 5|H branch remains open.
+- [Two-factor branch analysis](../FIXED_RATIO_4_5_FACTOR_AUDIT.md) — exact reversible cuboid reduction; two factorizations with common squarefree parts dividing 15; modulo-16 leaves six branches; modulo 3 eliminates (1,1) and all branches with 3|d, leaving (1,5) and (5,1), both excluded by the hand-checked quartic 2-isogeny descent. This is the complete 4/5 impossibility proof.
 
 ## Fixed ratio 3/5 — audited impossibility proof
 - [Two-branch factorization and elliptic descent](../FIXED_RATIO_3_5_IMPOSSIBILITY.md) — exact reversible cuboid reduction; complete split of the two squarefree branches; both branches yield a positive square \(X=t^2\) on a rank-zero elliptic curve; the dual descent class \(2\) is excluded modulo \(3\); rational points are classified by reduction at \(7,11\).
