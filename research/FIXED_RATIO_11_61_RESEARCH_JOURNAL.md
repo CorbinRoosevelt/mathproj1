@@ -2476,3 +2476,35 @@ The exact script is research/scripts/5_13_stoll_prym_class_enumeration.py. It ch
 **Not proved:** any of the 90 rank bounds, the Selmer-image set H0', or the 5/13 result.
 
 **Next:** build the 90 models from the actual coefficient matrix, starting with those whose field algebra has degree 1 or 2, then compare exact discriminants and rational 2-isogeny Selmer bounds. This is now a concrete, bounded task, not an open-ended retry.
+
+
+## Entry 46 — 2026-12-16: field screen of all 90 Stoll genus-one models; all rational models constructed
+
+Using the two known rational points, the squared-coordinate nullspace has basis
+\[
+(0,1,1,121,3721),\quad(1,0,1,3721,121).
+\]
+For each triple of coordinates, its conic equation is the unique relation among the corresponding two-column vectors, computed by 2x2 determinants. Substituting these relations into Stoll's Case-1 and Case-2 formulas gives all 90 genus-one models: 60 Case 1 and 30 Case 2.
+
+Exact squareclass extraction and fundamental discriminants show that the 90 models are defined over only five fields:
+\[
+\begin{array}{c|r|r}
+K&\#&|\mathrm{disc}(K)|\\ \hline
+\mathbb Q&22&1\\
+\mathbb Q(i)&32&4\\
+\mathbb Q(\sqrt{3842})&20&15368\\
+\mathbb Q(\sqrt{-3842})&8&15368\\
+\mathbb Q(i,\sqrt{3842})&8&944701696
+\end{array}
+\]
+The field-screen script is research/scripts/5_13_stoll_field_screen.py. All 82 models over Q or a quadratic field are Case 1; the eight remaining models are over the single biquadratic field.
+
+I then constructed all 22 rational-field models (15 Case 1, 7 Case 2) by parametrizing their defining conic through P0 or P1. For every model, the conic parametrization is verified by exact polynomial identity, the gamma twist is nonzero, and the binary quartic invariants are computed exactly. The 22 quartics give 12 distinct rational Jacobian j-invariants. Since each quartic is a product of two rational quadratics, each Jacobian has rational 2-torsion. Script: research/scripts/5_13_stoll_rational_quotients.py.
+
+**Proved:** the 90 field assignments and discriminants; the 22 rational quartic models and their exact binary-quartic invariants; 12 distinct rational Jacobians.
+
+**Not proved:** any rank bound for those 12 Jacobians; the 2-Selmer groups of the five quotient curves; the Selmer image set H0'; any Chabauty computation or 5/13 impossibility.
+
+I also read Stoll's *Chabauty without the Mordell-Weil group* (2017). Its Selmer-group Chabauty method may be useful if the rank bound is small but known points do not generate a finite-index subgroup. It is a possible fallback, not an automatic replacement: the Selmer and local-disk hypotheses still have to be verified.
+
+**Next concrete task:** compute exact 2-isogeny Selmer bounds for the 12 rational Jacobians (and their 2-isogenous curves), beginning with the models of smallest integral discriminant. A candidate only counts as useful for the rational-field Chabauty step if its rank is proved to be zero.
