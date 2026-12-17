@@ -1528,7 +1528,7 @@ The rank formula then gives \(|\alpha_E|=4\), \(|\alpha_{E'}|=1\), hence rank ze
 
 ### Repository disposition
 
-The complete proof has been rewritten in FIXED_RATIO_3_5_IMPOSSIBILITY.md with both branches and the missing dual-class obstruction. The central FIXED_RATIO_LEDGER.md, research/STATUS.md, research/FILE_CATALOG.md, and README.md have been synchronized; the README's old 4/5 claim was also corrected to withdrawn. The repository index still needs refreshing after the file updates.
+The complete proof has been rewritten in FIXED_RATIO_3_5_IMPOSSIBILITY.md with both branches and the missing dual-class obstruction. The central FIXED_RATIO_LEDGER.md, research/STATUS.md, research/FILE_CATALOG.md, and README.md have been synchronized; the README's old 4/5 claim was also corrected to withdrawn. The exact repository index was rebuilt from the live recursive Git tree: 750 non-index blobs are listed, with every path, blob SHA, and byte size matching the indexed snapshot.
 
 ### Closeout
 
@@ -1538,4 +1538,4 @@ The complete proof has been rewritten in FIXED_RATIO_3_5_IMPOSSIBILITY.md with b
 
 **Independent checks:** exact branch algebra, all stated local residue calculations, finite-field counts, and the rational-point list were rechecked separately.
 
-**Next concrete task:** refresh and verify the repository's exact path/blob/size index, then continue with the open \(4/5\) system using the same audit standard.
+**Next concrete task:** continue with the open \(4/5\) system using the same two-branch factorization and adversarial-audit standard; do not rely on the withdrawn quartic reduction until its omitted branch is repaired.
