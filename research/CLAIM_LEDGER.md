@@ -400,10 +400,43 @@ The proof is the pair of identities \(f=x^2\tau\), \(H=x^4Q(\tau)\), where \(\ta
 
 ## M-217 — V4 quotient decomposition of the rho-model genus-three curve
 
-**Claim.** For (D:z^2=Q(ho^2)), with (Q(t)=(t-5184)^4+18720^2t^2), the two involutions ((ho,z)mapsto(-ho,z)) and ((ho,z)mapsto(-ho,-z)) have quotient curves (E_Q:Z^2=Q(t)) and (C_2:v^2=tQ(t)), respectively. Their product is the hyperelliptic involution.
+**Claim.** For
+\[
+D:z^2=Q(\rho^2),\qquad Q(t)=(t-5184)^4+18720^2t^2,
+\]
+the involutions
+\[
+\alpha:(\rho,z)\mapsto(-\rho,z),\qquad
+\beta:(\rho,z)\mapsto(-\rho,-z)
+\]
+have quotient curves \(E_Q:Z^2=Q(t)\) and \(C_2:v^2=tQ(t)\), respectively. Their product is the hyperelliptic involution.
 
 **Status:** exact_quotient_maps_verified.
 
-**Consequence.** Kani--Rosen gives (J(D)sim E_Q	imes J(C_2)). Since (operatorname{rank}J(C_2)(mathbb Q)=3), (operatorname{rank}J(D)(mathbb Q)ge3=g(D)). The rank of (E_Q) remains open, and ordinary Chabauty on D is unavailable.
+**Consequence.** Kani--Rosen gives \(J(D)\sim E_Q\times J(C_2)\). The exact rank of \(E_Q\) is one (M-218), while \(\operatorname{rank}J(C_2)=3\), so \(\operatorname{rank}J(D)=4>g(D)=3\). Ordinary Chabauty on D is unavailable.
 
 **Evidence.** [rho-model X9 note](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md).
+
+## M-218 — Exact rank-one descent for the elliptic quotient E_Q
+
+**Claim.** The genus-one quartic
+\[
+Z^2=(t-5184)^4+18720^2t^2
+\]
+is birational to
+\[
+E_Q:y^2=x(x+84240)(x+510705),
+\]
+and \(\operatorname{rank}E_Q(\mathbb Q)=1\).
+
+**Status:** exact_2_isogeny_descent_verified.
+
+**Proof certificate.** For \(E_Q:y^2=x^3+594945x^2+43021789200x\), the first-isogeny Kummer image has exactly eight classes
+\[
+\{1,97,13,1261,-5,-485,-65,-6305\}.
+\]
+All are represented by explicit rational points. The other locally surviving coset is excluded because \(-1\) has no primitive covering solution modulo \(3^9\). On the dual curve, all nontrivial candidate classes are excluded modulo \(2^8,5^3,13^2\), so the dual image is trivial. The 2-isogeny rank formula gives \(2^r=8/4=2\), hence \(r=1\).
+
+A non-torsion point is \(P=(105300,-110880900)\); good reduction at \(7,11,17,19\) bounds rational torsion by 4, while \(P\bmod7\) has order 6.
+
+**Evidence.** [Full proof](../5_13_D_GENUS3_JACOBIAN_RANK4.md); [exact script](../scripts/5_13_D_genus3_jacobian_descent.py).
