@@ -1444,3 +1444,27 @@ are therefore all of \(E(\mathbb Q)\). Its only positive \(x\)-coordinates are 0
 **Errors corrected:** Entry 20's \(3/5\)-open status is superseded. The old modulo-5 nonsquare argument remains invalid and is not used.
 
 **Next concrete task:** audit whether the factorization/squarefree-part argument can be adapted to the \(4/5\) system, paying particular attention to the branch previously lost when \(5\mid k\). No Magma or computer algebra is to be used.
+
+
+## Entry 23 — 2026-12-16: adopt repository-first, long-run research workflow
+
+### User's operating instruction
+
+The user wants research turns used primarily for substantive work in the repository, not narrated in chat. Chat reports should be reserved for consequential outcomes: a significant proof or breakthrough, a serious error or failed route, or a genuine blocker. Do not send routine progress commentary or ask for permission to continue after each small task.
+
+### Continuity and context protocol
+
+- At the start of each research run, read this journal first, then the other standing reference files named in the header, and inspect the current repository state.
+- Treat the repository as the durable working memory: put derivations, exact calculations, failed attempts, code, and next steps there.
+- Update durable files at meaningful checkpoints, especially before a tool-heavy or potentially long sequence and before ending a run.
+- At closeout, reread this journal and verify that the latest entry, claim statuses, and next task are present.
+- Keep the journal a compact research log, not a transcript. When it becomes unwieldy, consolidate repeated historical detail into stable companion notes, retain concise dated outcomes and links here, and remove superseded duplicated exposition only after verifying that no unique result or failure warning is lost. Preserve the audit trail for retracted proofs and serious errors.
+- Never claim work continues in the background after a response ends. During an active turn, continue with available tools and repository work for as long as the execution environment permits; do not voluntarily stop merely because a small subtask is complete. A platform-imposed turn, context, or tool limit can still end execution, and a new turn is required to resume.
+
+### Closeout
+
+**Established:** repository-first work, sparse consequential user reporting, frequent durable checkpoints, explicit no-background-work limitation, and eventual journal compression are now the standing workflow.
+
+**Mathematical result:** none; this entry records process only.
+
+**Next concrete task:** resume the mathematical queue from Entry 22, but first independently audit the 3/5 elliptic-descent step that claims the dual 2-isogeny descent image is exactly {1}. The real-locus argument alone only restricts the image to positive squareclasses; it does not by itself exclude the class 2. Do not treat the 3/5 impossibility claim as established until this gap is repaired or the proof is replaced. Then continue with the 4/5 exceptional system.
