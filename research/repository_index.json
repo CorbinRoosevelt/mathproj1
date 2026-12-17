@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b0a894310bd74ba3415c6d1579374770745bdba8",
-  "count": 750,
+  "snapshot_commit": "383e2aff2818f913dcb3076290a3457c1796034f",
+  "count": 751,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1624,9 +1624,15 @@
       "category": "research_note"
     },
     {
+      "path": "FIXED_RATIO_4_5_FACTOR_AUDIT.md",
+      "blob_sha": "ed544c8fea93ed0e76b4561567242d45dd2dd732",
+      "size_bytes": 8220,
+      "category": "research_note"
+    },
+    {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "cd6fdbd17963b466a77c18e29f28b876f91d386b",
-      "size_bytes": 18665,
+      "blob_sha": "cd9357b912bf80bd16a754f815b6bac16cf5a19f",
+      "size_bytes": 19306,
       "category": "research_note"
     },
     {
@@ -3281,14 +3287,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "2195ed32f8b39b9e35f590c70e0beac504aeca83",
-      "size_bytes": 133821,
+      "blob_sha": "02497b15bd9898c316669795efdc9bdcc86267ae",
+      "size_bytes": 134224,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "96a87538268bc7ad4b0b257acf24d68f3513f7ed",
-      "size_bytes": 87981,
+      "blob_sha": "a5669603090d963b79e10d63c955769eac33570a",
+      "size_bytes": 95264,
       "category": "research"
     },
     {
@@ -3335,8 +3341,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "48c4f1c234f4f711f5c61542483515c2b72125e0",
-      "size_bytes": 237612,
+      "blob_sha": "f4846540cd61a42dba1e9eab61aaed475658e43b",
+      "size_bytes": 238517,
       "category": "research_note"
     },
     {
