@@ -1276,3 +1276,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — genus-three D Jacobian
 - [Exact rank-four proof](5_13_D_GENUS3_JACOBIAN_RANK4.md) — identifies the elliptic quotient \(E_Q:y^2=x(x+84240)(x+510705)\), proves its rank is one by 2-isogeny descent, and combines it with \(\operatorname{rank}J(C_2)=3\) to obtain \(\operatorname{rank}J(D)=4\).
 - [Exact descent and point-count script](scripts/5_13_D_genus3_jacobian_descent.py) — checks the quartic-to-Weierstrass map, local covering obstructions, rational Kummer representatives, and non-torsion certificate.
+
+
+## Fixed ratio 5/13 — final impossibility proof
+- [Complete fixed-ratio exclusion](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — combines the square-coordinate descent, the discriminant quartic, a reciprocal genus-two quotient, and the rank-zero curve \(Y^2=X^3+X\) to rule out the required real interval.
+- [Exact verification script](scripts/5_13_G2_rankzero_obstruction.py) — checks the quotient identities, all Weierstrass constants, the elliptic rank/torsion certificate, and the interval-to-positive-x implication.
