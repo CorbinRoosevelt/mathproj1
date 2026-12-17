@@ -1305,7 +1305,7 @@ Their common structure is therefore not a coincidence: each is a primitive Pytha
 
 1. The square-gap factorization \((n-s)(n+s)=r^2\) is a complete first filter. For prime odd \(r\), its only feasible exceptional denominator is \(n=(r^2+1)/2\), with \(s=(r^2-1)/2\).
 2. Once the exception survives, one must use the *other two* face diagonals. A local obstruction can work when a prime divisor produces a genuinely nonsquare coefficient (the \(3/5\) attempt did not: its quadratic-character assertion was reversed).
-3. The \(4/5\) proof uses a global elliptic-curve descent; the \(7/25\) record uses a linked-point argument with a user-replayed Magma certificate whose independent maintainer replay is still pending. These are structurally different methods, not instances of a single established local lemma.
+3. The former \(4/5\) proof attempted a global elliptic-curve descent, but Entry 21 shows that its reduction from a cuboid is invalid. The \(7/25\) record uses a linked-point argument with a user-replayed Magma certificate whose independent maintainer replay is still pending. These are structurally different methods, not instances of a single established local lemma.
 4. The \(11/61\) local condition \(399\mid ab\) is a valid necessary support restriction as recorded earlier, but it does not eliminate the axis cases or prove a descent.
 5. A theorem excluding every primitive-triple system in the boxed family would exclude every perfect cuboid: every perfect cuboid supplies such a ratio by its opposite-face diagonal. Thus proving the universal statement is essentially the unrestricted perfect-cuboid problem, not a modest corollary of the finite list of examples.
 
@@ -1317,7 +1317,7 @@ Their common structure is therefore not a coincidence: each is a primitive Pytha
 
 **Still requiring independent audit:** the detailed \(4/5\) elliptic descent and the \(7/25\) Magma/height certificate. No claim is made here that those proofs have been fully reverified line by line in this session.
 
-**Open:** the exceptional ratios \(3/5,5/13,7/25,11/61\), with \(7/25\) carrying the recorded user-replayed computational certificate but not yet independent maintainer replay. The \(4/5\) entry remains the recorded global-descent exclusion.
+**Open:** the exceptional ratios \(3/5,4/5,5/13,11/61\). The \(7/25\) entry carries the recorded user-replayed computational certificate, but independent maintainer replay remains pending.
 
 **Next concrete task:** work on the universal simultaneous-Pythagorean system, beginning with the prime-divisor/valuation structure of \(n\) and \(r\) in
 \(M^2=n^2a^2+r^2b^2,\ N^2=r^2a^2+n^2b^2\). Do not assume a local obstruction exists: classify the exact quadratic-character cases first, then test whether the two equations and \(a^2+b^2=H^2\) force a genuine global descent.
@@ -1341,7 +1341,7 @@ The subsequent claim that exactly one of \(b,c\) is divisible by \(5\) is made o
 
 ### Cross-case lesson
 
-The \(3/5\) and \(4/5\) proofs both used the same mistaken quadratic-character fact. They are not two independent successful modular arguments. In fact, for every prime \(q\equiv1\pmod4\), \(-1\) is a square modulo \(q\); any proof that needs \(-1\) to be a nonsquare must use a different modulus or a different character calculation. The quartic descent for \(4/5\) remains potentially useful only after a valid derivation of its quartic model is supplied.
+The \(3/5\) and \(4/5\) proofs both used the same mistaken quadratic-character fact. They are not two independent successful modular arguments. There is a stronger structural explanation: in any primitive Pythagorean triple \((r,s,n)\) with odd hypotenuse \(n\), every prime \(q\mid n\) is \(1\pmod4\). Indeed, if \(q\mid n\), then \(r,s\) are nonzero modulo \(q\), and \((r s^{-1})^2\equiv-1\pmod q\). Thus \(-1\) is automatically a square modulo every prime divisor of the odd hypotenuse. For the examples \(3/5,4/5,5/13,11/61\), the tempting modulus \(5,5,13,61\), respectively, cannot produce a \(-1\)-nonsquare contradiction. A different prime, valuation, or global relation is needed. The quartic descent for \(4/5\) remains potentially useful only after a valid derivation of its quartic model is supplied.
 
 ### Closeout
 
