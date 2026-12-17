@@ -3077,3 +3077,28 @@ Entry 58 proves \(\operatorname{rank}J(D)=4\), and the exact D0 descent proves \
 \boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge5.}
 \]
 The rank of the alternative genus-five quotient \(C_{5,\rho}\) is unknown. No rational-point or impossibility conclusion follows; this is a rank lower bound from the alternate V4 decomposition.
+
+
+## Entry 60 — 5/13 case closed by a rank-zero elliptic quotient
+
+**Date:** 2026-12-17
+
+A hypothetical 5/13 solution yields \(0<\rho<32\), \(z^2=Q(\rho^2)\), and \(z_0^2=(\rho^2-1024)(\rho^2-26244)\). Setting \(t=\rho^2\), \(\eta=zz_0\) gives a rational point on
+\[
+G:\eta^2=Q(t)(t-1024)(t-26244),\qquad 0<t<1024.
+\]
+The reciprocal involution \(t\mapsto5184^2/t\) has quotient
+\[
+w^2=(s+10368)(s-27268)((s-10368)^2+18720^2),
+\quad s=t+5184^2/t.
+\]
+With \(u=s+10368\), \(X=-1/u\), \(Y=w/u^2\), and the exact scaling/translation in the proof note, this maps to
+\[
+E:y^2=x^3+704545920^2x,\quad
+x=780420096(1-37636/u).
+\]
+For the required interval, \(u>37636\), so \(x>0\).
+
+The curve E is Q-isomorphic to \(Y^2=X^3+X\). Its 2-isogeny descent has Kummer image sizes 1 and 4, giving rank zero. Good reductions at 3 and 5 bound torsion by 4; the duplication formula excludes a rational point of order 4. Hence \(E(\mathbb Q)=\{O,(0,0)\}\), contradicting the positive finite x-coordinate.
+
+This closes the exceptional 5/13 case. Together with the elementary denominator argument, every feasible reduced ratio \(5/n\) is excluded. Full proof: FIXED_RATIO_5_13_IMPOSSIBILITY.md; exact script: research/scripts/5_13_G2_rankzero_obstruction.py. The unrestricted perfect-cuboid problem remains open.
