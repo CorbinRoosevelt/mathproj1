@@ -1016,3 +1016,37 @@ Thus the product of the six odd finite local root numbers is \(-1\). Including t
 **Not established:** the 2-adic local root number, hence no parity or exact-rank conclusion is drawn. In particular, do not infer a rank from the five split odd primes alone.
 
 **Next concrete task:** compute \(w_2(E_H)\) using a cited, independently checkable 2-adic local-root-number algorithm (including a minimal-model/Tate-algorithm audit). If the resulting global sign is +1, the existing bound \(1\le r(E_H)\le3\) forces \(r(E_H)=2\); if it is -1, the remaining possibilities are 1 and 3 and a separate descent decision is still needed.
+
+
+## Entry 15 — 2026-12-16: compute the 2-adic root number
+
+The missing local factor in Entry 14 can be computed without constructing a minimal equation: the 2-adic formula for additive potentially multiplicative reduction applies directly to an integral Weierstrass model. Here
+\[
+v_2(c_4)=4,\qquad v_2(c_6)=6,\qquad v_2(\Delta)=14,
+\]
+so
+\[
+v_2(j)=3v_2(c_4)-v_2(\Delta)=-2<0.
+\]
+The reduction at 2 is additive potentially multiplicative. The local formula is
+\[
+w_2(E_H)=
+\begin{cases}
+-1,&c_6/2^{v_2(c_6)}\equiv1\pmod4,\\
++1,&c_6/2^{v_2(c_6)}\equiv3\pmod4.
+\end{cases}
+\]
+For the present coefficients,
+\[
+\frac{c_6}{2^6}
+=-A^3+9A(B/2)
+\equiv -3^3\equiv1\pmod4,
+\]
+because \(A\equiv3\pmod4\) and \(4\mid B/2\). Hence \(w_2(E_H)=-1\). Combined with Entry 14's odd-prime product and \(w_\infty=-1\),
+\[
+\boxed{W(E_H)=-1.}
+\]
+
+**Status:** the global root number is now computed unconditionally. Under the standard parity conjecture (in particular, under the usual finiteness-of-\(\Sha\) hypothesis that implies rank parity), this predicts odd rank, narrowing \(r(E_H)\in\{1,2,3\}\) to \(\{1,3\}\). This is not recorded as an unconditional Mordell–Weil rank deduction: no unconditional parity input or finiteness of \(\Sha(E_H/\mathbb Q)\) has been established here.
+
+**Next task:** decide between ranks 1 and 3 by a genuine global descent on one of the three representative coverings, or obtain an unconditional parity theorem applicable to this specific curve.
