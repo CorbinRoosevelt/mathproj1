@@ -1321,3 +1321,34 @@ Their common structure is therefore not a coincidence: each is a primitive Pytha
 
 **Next concrete task:** work on the universal simultaneous-Pythagorean system, beginning with the prime-divisor/valuation structure of \(n\) and \(r\) in
 \(M^2=n^2a^2+r^2b^2,\ N^2=r^2a^2+n^2b^2\). Do not assume a local obstruction exists: classify the exact quadratic-character cases first, then test whether the two equations and \(a^2+b^2=H^2\) force a genuine global descent.
+
+
+## Entry 21 — 2026-12-16: the same modulo-5 error invalidates the recorded 4/5 reduction
+
+### Audit
+
+A line-by-line check of M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md finds the same false assertion as the \(3/5\) argument: it says \(-1\) is a quadratic nonresidue modulo \(5\). Since \(2^2\equiv-1\pmod5\), this is false.
+
+The proof uses this claim to infer \(5\nmid k\) from
+\[
+b^2+c^2=9k^2.
+\]
+If \(5\mid k\), the congruence is \(b^2+c^2\equiv0\pmod5\), which does not force both \(b,c\) to be divisible by \(5\); for example, \(1^2+2^2\equiv0\pmod5\). Thus the proof has not excluded \(5\mid k\).
+
+The subsequent claim that exactly one of \(b,c\) is divisible by \(5\) is made only after the unsupported \(5\nmid k\) assertion. Consequently the substitutions \(b=15U,c=3C\), the construction of the two primitive Pythagorean triples, and the quartic \(q^2=25p^4+14p^2+25\) have not been shown to follow from every hypothetical \(4/5\) cuboid. The elliptic-curve descent later in M-211 may correctly analyze that quartic, but it cannot repair the missing implication from the cuboid to the quartic.
+
+**Disposition:** withdraw the claimed \(4/5\) theorem. The fixed ratio \(4/5\) is open pending a corrected reduction. M-211 has been annotated with this warning; the ledger, status page, and catalog have been corrected.
+
+### Cross-case lesson
+
+The \(3/5\) and \(4/5\) proofs both used the same mistaken quadratic-character fact. They are not two independent successful modular arguments. In fact, for every prime \(q\equiv1\pmod4\), \(-1\) is a square modulo \(q\); any proof that needs \(-1\) to be a nonsquare must use a different modulus or a different character calculation. The quartic descent for \(4/5\) remains potentially useful only after a valid derivation of its quartic model is supplied.
+
+### Closeout
+
+**Proved this session:** the modulo-5 step in the recorded \(4/5\) reduction is invalid; the conclusion of that proof does not follow. The universal exceptional-ratio system in Entry 20 remains an exact reversible reduction.
+
+**Withdrawn:** the \(4/5\) exclusion as recorded in M-211. This supersedes Entry 20's provisional statement that \(4/5\) remained a recorded global-descent exclusion.
+
+**Open:** \(3/5,4/5,5/13,11/61\). The \(7/25\) argument retains its stated user-replayed, independently-not-yet-replayed certificate status. The elementary nonexceptional denominator exclusions remain intact.
+
+**Next concrete task:** seek a correct treatment of the \(5\mid k\) branch in the \(4/5\) reduction. Do not discard the quartic/elliptic calculation, but do not use it as a cuboid exclusion until the missing branch and the full converse/coverage of the parametrization are repaired.
