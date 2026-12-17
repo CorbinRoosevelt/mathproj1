@@ -1511,3 +1511,26 @@ A further exact descent proves every rational C2 point has square tau. For a pos
 The auxiliary genus-one quartic D0: z0^2=(rho^2-1024)(rho^2-26244) has Jacobian rank exactly 1, by the 2-isogeny descent in research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and its script. An explicit non-torsion point is (rho,z0)=(10656754/55031, 61364718669408/3028410961), with rho>32. The quartic is birational to G:y^2=(x-6305)(x+3104)(x-2080), with 0<rho<32 equivalent to x>12610; its non-torsion point has a double in the interval, rejected by the D condition modulo 43. The exact model, map, and audit are in research/5_13_D0_EXPLICIT_NONTORSION_POINT.md and research/scripts/5_13_D0_explicit_nontorsion_point.py.
 
 5/13 remains open. The simultaneous D,D0 fiber product is birational to the full genus-nine X9, via rho=-y/x, z=W/x^2, z0=x-6305^2/x and inverse x=(rho^2-13634+z0)/2, y=-x*rho, W=x^2*z. Thus there is no separate C5/X9 lifting step after both D and D0 conditions are imposed. The original positive branch is 0<rho<32, z>0, z0<0, equivalently -9409<x<-6305, y>0, W>0. The D quotient has an additional V4 decomposition J(D) ~ E_Q x J(C2); an exact 2-isogeny descent gives rank(E_Q)=1 and hence rank J(D)=4, exceeding its genus 3. Together with rank J(D0)=1, the alternate V4 decomposition gives rank J(X9) >= 5. Ordinary Chabauty on D is unavailable. See research/5_13_D_GENUS3_JACOBIAN_RANK4.md and its script. The remaining tasks are rational-point control on X9 in this region and the original primitive gcd/forced-support condition 11134893 | UV. Do not infer impossibility from rank(E0)=1, rank J(C2)=3, rank J(D)=4, the lower bound rank J(X9)>=5, or square tau alone. Full map and exact audit: research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md and research/scripts/5_13_X9_rho_fiber_product_map.py.
+
+
+## Final correction — fixed ratio 5/13 proved impossible (2026-12-17)
+
+The previously recorded open status is superseded. The exceptional 5/13 case is now excluded by a short quotient argument:
+
+1. The exact square-coordinate descent gives \(\tau=\rho^2\), \(0<\rho<32\), for any hypothetical positive solution.
+2. The rational discriminant of the \(C_5\) quadratic lift gives \(z_0^2=(\rho^2-1024)(\rho^2-26244)\).
+3. Multiplying the two square equations gives a rational point on the genus-two curve
+   \[
+   \eta^2=Q(t)(t-1024)(t-26244),\quad t=\rho^2\in(0,1024).
+   \]
+4. Its reciprocal quotient maps to \(E:y^2=x^3+704545920^2x\), with
+   \[
+   x=780420096\left(1-\frac{37636}{u}\right),\quad
+   u=\frac{(t+5184)^2}{t}.
+   \]
+   The interval forces \(u>37636\), hence \(x>0\).
+5. The elliptic curve is isomorphic to \(Y^2=X^3+X\), whose rank is zero and whose rational points are exactly \(O,(0,0)\). Contradiction.
+
+Thus the fixed ratio \(5/13\) is impossible. Combined with the elementary square-gap argument for every other feasible denominator, all feasible reduced ratios \(5/n\) are excluded.
+
+Proof: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Exact certificate: [5_13_G2_rankzero_obstruction.py](scripts/5_13_G2_rankzero_obstruction.py). This is a fixed-ratio result only; it does not solve the unrestricted perfect-cuboid problem.
