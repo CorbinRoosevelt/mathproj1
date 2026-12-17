@@ -2348,3 +2348,25 @@ This rules out H_{++} and H_{--} as the Chabauty quotient for the trivial twist 
 **Not proved:** rank of E_B over Q(i), rank of any nontrivial twist H_s^δ, or failure/success of the (C,B) covering algorithm.
 
 **Next concrete task:** compute the isogeny Selmer sets for (C,B), thereby obtaining the actual finite set of covering twist classes \(\widetilde{\mathcal S}\). For each \(\delta\), test the four sign quotients and find at least one with certified rank at most one over Q(i). Do not demand all four signs have low rank.
+
+
+## Entry 42 — 2026-12-16: extend from one fiber product to all ten diagonal presentations
+
+A further reading of González-Jiménez's algorithm makes clear that the first fiber-product model is only one of ten possible diagonal presentations of the same genus-five curve. For each reduced matrix \(\mathcal R_C\), there are three nonzero 2-torsion choices on each of the two elliptic quotients, so the full search space has 90 candidate pairs \((\mathcal R_C,j_3,j_4)\). The generic article retains 60 candidates whose factorization field has degree at most two.
+
+I enumerated all ten reduced matrices exactly from the original 3x5 diagonal matrix, using Fraction arithmetic and no CAS. For each I computed the three \(\alpha_3\) and three \(\alpha_4\) squareclasses from the paper's formulas. Across all 90 pairs, this particular curve has no degree-four field at all:
+\[
+37\text{ choices over }\mathbb Q,\quad
+27\text{ over }\mathbb Q(\sqrt{3842}),\quad
+17\text{ over }\mathbb Q(i),\quad
+9\text{ over }\mathbb Q(\sqrt{-3842}).
+\]
+Here 3842=2·17·113 is squarefree. Exact implementation and assertions: research/scripts/5_13_ten_diagonal_models.py.
+
+This is a substantial widening of the search. It also guards against overfitting to the first Q(i) factorization: other presentations offer two different quadratic fields, and the rank/Selmer behavior may be much better there. Field degree alone does not decide which one to use.
+
+**Proved:** the ten exact reduced matrices, the 90 radicand pairs, and the above field-degree distribution.
+
+**Not proved:** the quartic models for all ten presentations, their Selmer sets, or any rank condition in the two new quadratic fields.
+
+**Next concrete task:** use the correct conic parametrization through the known rational point to construct p_3(t),p_4(t) for each of the ten reduced matrices. Factor them according to each j_3,j_4, compute the four auxiliary genus-one Jacobians, and rank the 90 candidates by field discriminant, Selmer size, and per-twist rank. Start with the three models whose fields are Q(√3842) or Q(√−3842); keep Q(i) as a baseline.
