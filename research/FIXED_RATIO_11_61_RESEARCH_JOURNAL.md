@@ -2098,3 +2098,52 @@ Thus at least one of \(d,e\) contains \(5\) in either surviving original branch.
 No one of these four pairs is yet eliminated.
 
 **Next task:** resolve the four remaining full genus-one coverings, keeping track of the two possible assignments of \(U^2,V^2\) to \(aL_1,bL_2\). The original \(5/13\) case remains open.
+
+
+## Entry 37 — 2026-12-16: exact rank one of the full-cover Jacobian
+
+The rank of
+\[
+E_0:\ y^2=x(x^2+13634x+6305^2)
+\]
+is now proved to be exactly \(1\), resolving the rank uncertainty recorded in Entry 34.
+
+Its 2-isogenous curve is
+\[
+E_0':\ y^2=x(x^2-27268x+5184^2)
+=x(x-1024)(x-26244).
+\]
+For the standard 2-isogeny descent, a class \(d\) in either \(\alpha\)-image requires a rational point on
+\[
+N^2=d u^4+A_Eu^2v^2+(B_E/d)v^4.
+\]
+For \(E_0\), the signed squarefree candidates are
+\[
+\pm1,\pm5,\pm13,\pm65,\pm97,\pm485,\pm1261,\pm6305.
+\]
+Exact projective residue tests exclude \(d=5,13,485,1261\) modulo \(32\), and \(d=-5,-13,-485,-1261\) modulo \(64\). Hence \(|\alpha_{E_0}|\le8\).
+
+For \(E_0'\), the real locus has \(x\ge0\), so the only candidates are \(1,2,3,6\). Modulo \(5\), the projective quartic values for \(d=2,3\) are nonsquares; modulo \(13\), all projective values for \(d=6\) are nonsquares. Thus \(|\alpha_{E_0'}|=1\). The standard formula
+\[
+2^r=\frac{|\alpha_{E_0}||\alpha_{E_0'}|}{4}
+\]
+gives \(r\le1\).
+
+A rational point on the \(d=65\) covering is found from
+\[
+65(2212)^4+13634(2212)^2(67)^2+611585(67)^4=(43219737)^2.
+\]
+It maps to
+\[
+P=\left(\frac{318041360}{4489},
+\frac{6214133785860}{300763}\right)\in E_0(\mathbb Q),
+\]
+whose \(x\)-coordinate is not a torsion \(x\)-coordinate. Thus \(r\ge1\), and
+\[
+\boxed{\operatorname{rank}E_0(\mathbb Q)=1.}
+\]
+The finite descent checks and exact point identity are reproduced in research/scripts/5_13_E0_isogeny_descent.py.
+
+**Consequence:** each of the four remaining full-cover intersections (pairs \((1,65),(5,13),(13,5),(65,1)\), both cases and signs) has a rational boundary point and Jacobian \(E_0\) of rank one. Each therefore has infinitely many rational points. A bare rational-point nonexistence argument on these four coverings cannot finish the cuboid problem.
+
+**Next task:** use the rank-one group structure and explicit maps from the four coverings to \(E_0\), then impose the original asymmetric paired-factor conditions, primitive gcd constraints, and \(11,134,893\mid UV\). The \(5/13\) cuboid case remains open.
