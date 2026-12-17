@@ -111,7 +111,23 @@ where \(\varepsilon\in\{\pm1,\pm i\}\) and \(m,n\in\mathbb Z\). Taking norms giv
 \[
 \boxed{k=m^2+n^2.}
 \]
-This is an exact parametrization of the \(R,S\) pair, not yet a solution: it must still be combined with \(U^2+V^2=k^2\) and \(RS=36(U^2-V^2)\). It may provide a useful route to a global descent.
+Also \(\gcd(m,n)=1\), since a common prime divisor would divide both \(R,S\), and \(m,n\) have opposite parity because \(k\) is odd. Put
+\[
+A=m^2-n^2,\qquad B=2mn.
+\]
+Then \((A,B,k)\) is itself a primitive Pythagorean triple, and
+\[
+R+iS=\varepsilon(9\pm4i)(A+iB).
+\]
+For example, with \(\varepsilon=1\) and the plus sign,
+\[
+R=9A-4B,\qquad S=4A+9B.
+\]
+The remaining compatibility condition is
+\[
+RS=36(U^2-V^2),
+\]
+where \((U,V,k)\) is a second primitive Pythagorean triple. Thus the Gaussian factorization converts the problem into a relation between two primitive Pythagorean triples with the same hypotenuse. This is an exact parametrization, not yet a solution.
 
 ## 6. Finite local support sieve through \(p\le500\)
 
