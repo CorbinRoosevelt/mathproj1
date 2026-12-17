@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ad85e7c671d2c54b39ce92939024692a70bfd12c",
-  "count": 753,
+  "snapshot_commit": "f1b5055c492f09625fb10cbe270cc6accfda6f5f",
+  "count": 755,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -1636,9 +1636,15 @@
       "category": "research_note"
     },
     {
+      "path": "FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md",
+      "blob_sha": "ae3522311355695cbce7c2697a140fcc40ff5e8b",
+      "size_bytes": 4229,
+      "category": "research_note"
+    },
+    {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "378464348cc0fa81a59a097cb957ba6b575012b6",
-      "size_bytes": 19793,
+      "blob_sha": "865c0605aeec617348322713573de3fca15d131b",
+      "size_bytes": 19992,
       "category": "research_note"
     },
     {
@@ -3203,8 +3209,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "861e58e4a7aa43815ffbd5be8e5635324bdb14e8",
-      "size_bytes": 76964,
+      "blob_sha": "1a3c4977d85f49345186d27f223cfdc2fba09995",
+      "size_bytes": 77181,
       "category": "documentation"
     },
     {
@@ -3293,14 +3299,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "d783c3c6f5f64875e6b94f1bb8f63e35b4ce7abe",
-      "size_bytes": 135015,
+      "blob_sha": "8b7e1e1d1ef67c1277da290fbff63ae04481492f",
+      "size_bytes": 135244,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "7f48d57cb557b7ce564fe98860df26c2b1f6cc17",
-      "size_bytes": 105757,
+      "blob_sha": "4003580bb9f74bd1bb0871ff8a91427664cb54fd",
+      "size_bytes": 109020,
       "category": "research"
     },
     {
@@ -3340,6 +3346,12 @@
       "category": "script"
     },
     {
+      "path": "research/scripts/5_13_gaussian_product_audit.py",
+      "blob_sha": "3a2816dc50b17ea0bab9784210df1232d8ba42d6",
+      "size_bytes": 1508,
+      "category": "computational_script"
+    },
+    {
       "path": "research/scripts/5_13_local_residue_screen.py",
       "blob_sha": "0628ce520356ab5e95f3c5646850d9d22eea4b6e",
       "size_bytes": 1605,
@@ -3353,8 +3365,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "741ee665ee9beb3215e5cfa2d8c5c5d3cc10d2a3",
-      "size_bytes": 239477,
+      "blob_sha": "da6f6485e6b00127590b2031fb675d5e71d03763",
+      "size_bytes": 239536,
       "category": "research_note"
     },
     {
