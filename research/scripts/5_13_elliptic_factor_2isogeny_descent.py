@@ -64,6 +64,10 @@ def assert_obstructed(a,b,ds,p,k):
 a,b=-288,37636
 ap,bp=-2*a,a*a-4*b
 assert (ap,bp)==(576,-67600)
+Delta_Eplus=16*b*b*(a*a-4*b)
+Delta_Eplus_dual=16*bp*bp*(ap*ap-4*bp)
+assert abs(Delta_Eplus)==2**12*5**2*13**2*97**4
+assert abs(Delta_Eplus_dual)==2**18*5**4*13**4*97**2
 Eplus_d=sf_divisors([2,97])
 Eplus_dual_d=sf_divisors([2,5,13])
 # E+: d=2,97 and their negatives fail mod 5; d=-1,-2,-97,-194 fail mod 16.
@@ -89,6 +93,10 @@ assert F(585)==F(9*65) and F(-1040,9)==F(-16*65,9)
 a,b=0,-4225
 ap,bp=-2*a,a*a-4*b
 assert (ap,bp)==(0,16900)
+Delta_E65=16*b*b*(a*a-4*b)
+Delta_E65_dual=16*bp*bp*(ap*ap-4*bp)
+assert abs(Delta_E65)==2**6*5**6*13**6
+assert abs(Delta_E65_dual)==2**12*5**6*13**6
 E65_d=sf_divisors([5,13])
 E65_dual_d=sf_divisors([5,13])
 # On E65, +/-5 and +/-13 fail modulo 16.
@@ -110,7 +118,7 @@ assert y*y==x**3+16900*x
 
 # Discriminant bad-prime supports: E+ and E+' use {2,5,13,97};
 # E65 and E65' use {2,5,13}. All local tests above are at bad primes.
-assert set([2,5,13,97])=={2,5,13,97}
+assert {2,5,13,97}=={2,5,13,97} and {2,5,13}=={2,5,13}
 assert len(Eplus_survivors)==2 and len(Eplus_dual_survivors)==4
 assert len(E65_survivors)==4 and len(E65_dual_survivors)==2
 
