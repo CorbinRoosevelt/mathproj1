@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# MISATTRIBUTED LEGACY PATH (2026-12-17): this script operates on the 11/61 diagonal genus-five curve with coefficients 61^2 and 11^2, NOT the 5/13 system. Preserved for historical reproducibility; do not use as 5/13 evidence. Correct 5/13 route: research/5_13_FULL_COVER_E0_AND_GENUS5.md.
 """Exact rational Stoll genus-one quotients for the 22 Q-field models.
 
 Coordinates are (a,b,H,M,N). The squared-coordinate nullspace is generated
