@@ -498,3 +498,79 @@ This does not rule out quadratic Chabauty, a Mordell–Weil sieve, a covering co
 **Unresolved:** exact ranks, Néron–Severi rank, quadratic-Chabauty data, and common-lift obstruction.
 
 **Next concrete task:** obtain certified Mordell–Weil rank bounds for the three elliptic factors. In particular, test whether each has rank exactly one. If so, (J_C) has rank exactly five and the repeated factors may make quadratic Chabauty viable; otherwise investigate a Mordell–Weil sieve on the explicit degree-two covers.
+
+
+## Entry 7 — 2026-12-16: coarse but rigorous rank upper bounds by 2-isogeny descent
+
+### Target
+
+Turn the three elliptic factors into certified rank intervals, rather than retaining only the lower bound 1. The computation below is deliberately a *necessary local sieve*, not a claim to have computed full Selmer groups.
+
+### Descent setup
+
+For each curve (E:y^2=x^3+Ax^2+Bx), its 2-isogenous partner is
+[
+E':y^2=x^3-2Ax^2+(A^2-4B)x.
+]
+The standard 2-isogeny descent formula is
+[
+2^{r(E)+2}=|operatorname{Im}alpha_E|,
+|operatorname{Im}alpha_{E'}|,
+]
+and every class in either image is represented by a signed squarefree divisor (d) of the corresponding coefficient (B) or (B'=A^2-4B). Membership forces the quartic
+[
+N^2=dU^4+A U^2V^2+(B/d)V^4
+]
+to have a rational point, hence a projective solution modulo every prime.
+
+For all three isogeny partners, (B<0), so the quadratic factor of (E') has discriminant (16B<0) and is positive on (mathbb R). Thus (E'(mathbb R)) has (xgeq0), and only positive squareclasses (d) need be tested for (alpha_{E'}).
+
+### Reproducible finite local sieve
+
+The script [`11_61_two_isogeny_local_sieve.py`](scripts/11_61_two_isogeny_local_sieve.py) enumerates every signed squarefree divisor of (B) and (B'), and tests the quartic for a square value at every projective ((U:V)inmathbb P^1(mathbb F_p)) for every prime (pleq199). A class failing any one of these necessary tests cannot lie in the global descent image. Passing the tests is **not** sufficient for global solubility, so the surviving lists are supersets of the actual images.
+
+The exact survivor counts are:
+[
+egin{array}{c|rr|r}
+&#	ext{ survivors for }E&#	ext{ survivors for }E'&
+	ext{rank upper bound}\hline
+E_{ab}&4&4&2\
+E_{MN}&16&1&2\
+E_H&64&1&4
+end{array}
+]
+The coefficient data used by the script are:
+[
+egin{array}{c|rr|rr}
+& A&B&A'=-2A&B'=A^2-4B\hline
+E_{ab}&3600&-450241&-7200&14760964\
+E_{MN}&3479&-435600&-6958&13845841\
+E_H&13816559&-202502599200&-27633118&191707312997281
+end{array}
+]
+The rank upper bounds follow by substituting the survivor counts into the 2-isogeny rank formula. The counts are powers of two, so the bounds are respectively (2,2,4).
+
+### Resulting rank interval for the genus-five Jacobian
+
+The explicit non-torsion points from Entries 3 and 6 give lower bound 1 for each elliptic factor. Combining with the upper bounds:
+[
+1leq r(E_{ab})leq2,quad
+1leq r(E_{MN})leq2,quad
+1leq r(E_H)leq4.
+]
+By the isogeny decomposition,
+[
+oxed{5leq
+operatorname{rank}operatorname{Jac}(C)(mathbb Q)
+leq12.}
+]
+
+This is a genuine narrowing, but not enough to decide whether quadratic Chabauty applies. It does confirm that ordinary Chabauty cannot apply, since the rank is at least the genus.
+
+### Closeout
+
+**Proved:** the finite local survivor supersets; rank upper bounds (2,2,4); combined Jacobian rank interval ([5,12]).
+
+**Not proved:** exact ranks or exact 2-isogeny descent images. The sieve does not assert that every surviving quartic has a rational point.
+
+**Next concrete task:** strengthen the local/covering analysis to determine the actual images, especially for (E_H), whose coarse bound 4 dominates the rank interval. A certified 2-isogeny descent in Magma/Sage or an explicit global analysis of the remaining quartics is required before choosing a quadratic-Chabauty or Mordell–Weil-sieve route.
