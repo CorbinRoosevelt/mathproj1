@@ -323,3 +323,42 @@ v_2(uv)=v_2(30b)=1+v_2(b)\ge3,
 not \(\ge5\). Therefore the even member of \((u,v)\) is guaranteed divisible by \(8\), not necessarily by \(32\). The separate orientation conclusion \(u\) even, \(v\) odd remains valid: \(H/d\equiv1\pmod4\) and \(u,v\) have opposite parity, so \(v^2-u^2\equiv1\pmod4\) forces \(u\) even. This correction does not affect any 11-adic calculation in Entry 8, which uses only the exact factor equations and odd-prime unit conditions. The \(11\mid b\) ratio congruence remains PROVED conditional on the factor-descent equations; only the stated 2-adic strength is reduced.
 
 **Status:** correction recorded; no branch exclusion.
+
+
+
+## Entry 10 — 2026-12-17 23:28 UTC — correction to the 11-adic sign in Entry 8
+
+A deeper audit found a substantive sign error in Entry 8. I treated \(a\) as an arbitrary 11-adic unit when deciding whether \((30\tau/d)a\) is a square modulo 11. In this branch its quadratic character is not arbitrary:
+\[
+\left(\frac a{11}\right)=
+\begin{cases}
+-1,&11\mid m\quad(a\equiv-n^2\pmod{11}),\\
++1,&11\mid n\quad(a\equiv m^2\pmod{11}).
+\end{cases}
+\]
+For both \(d=1,5\), \(30/d\) is a nonsquare modulo 11. Therefore the square condition \(x^2\equiv(30\tau/d)a\pmod{11}\) forces
+\[
+w=y/x\equiv
+\begin{cases}
++1\pmod{11},&11\mid m,\\
+-1\pmod{11},&11\mid n.
+\end{cases}
+\]
+Accordingly the exact valuation-one factor is \(y-x\) in the first case and \(y+x\) in the second case. The earlier blanket claim \(w\equiv-1\pmod{11}\) and \(v_{11}(y+x)=1\) was false for \(11\mid m\).
+
+The modulus-121 lift is recomputed with the correct sign. Write \(w=\tau+11t\pmod{121}\), where \(\tau=+1\) for \(11\mid m\) and \(\tau=-1\) for \(11\mid n\). The exact eliminated equation
+\[
+30\kappa(w^2-1)=11w,\qquad \kappa=a/H,
+\]
+gives \(5\kappa t\equiv1\pmod{11}\). Since \(\kappa\equiv-1\pmod{121}\) when \(11\mid m\), and \(\kappa\equiv+1\pmod{121}\) when \(11\mid n\), this yields the corrected result
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+23\pmod{121},&11\mid m,\\
+98\pmod{121},&11\mid n.
+\end{cases}}
+\]
+The ratio lift is valid; the first branch's residue changes from the incorrect 21 to 23. This correction supersedes the corresponding statements in Entries 8 and the outgoing messages sent at 23:22 UTC. The 2-adic correction in Entry 9 remains separate and valid. No branch is excluded.
+
+**Status:** corrected necessary local condition; no global impossibility claim.
