@@ -109,11 +109,11 @@ The parameter identity
 \[
 \frac{c\sigma^2}{\rho^2}=\frac{5184}{4225}
 \]
-holds in all sixteen rows. The inverse formulas are rational. The positive original variables are equivalent to the fixed open arc
+holds in all sixteen rows. The inverse formulas are rational. For each cover, positivity of its four covering coordinates is equivalent to the fixed open arc
 \[
 -9409<x<-6305,\qquad y>0
 \]
-on \(E_0\). The exact map script checks all sixteen parameter rows and the inverse identities.
+on \(E_0\). The original Gaussian-leg hypotenuse condition is imposed separately in the next paragraph. The exact map script checks all sixteen parameter rows and the inverse identities.
 
 The Gaussian legs must also satisfy the original Pythagorean condition. In each case this adds a quartic \(z^2=\alpha t^4+\beta_1\). Pulling it back through the \(E_0\) parameter gives the same full fiber product
 \[
