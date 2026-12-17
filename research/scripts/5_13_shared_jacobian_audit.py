@@ -77,6 +77,23 @@ assert count_points_mod_p(11) == 8
 # Product-only quartic Jacobian E*: y^2=x(x+625)(x+28561).
 A1 = 625 + 28561
 B1 = 625 * 28561
+P1_tors = (Fraction(-4225), Fraction(608400))
+Q1_tors = (Fraction(4225), Fraction(819650))
+for P in (P1_tors, Q1_tors):
+    x, y = P
+    assert y*y == x**3 + A1*x*x + B1*x
+    assert add_point(P, P, A1, B1) == (Fraction(0), Fraction(0))
+
+def count_points_model(p, A, B):
+    count = 1
+    for x in range(p):
+        rhs = (x**3 + A*x*x + B*x) % p
+        count += sum(1 for y in range(p) if y*y % p == rhs)
+    return count
+
+assert count_points_model(7, A1, B1) == 8
+assert count_points_model(11, A1, B1) == 8
+
 x1, y1 = 291785, 165324510
 assert y1*y1 == x1**3 + A1*x1*x1 + B1*x1
 
