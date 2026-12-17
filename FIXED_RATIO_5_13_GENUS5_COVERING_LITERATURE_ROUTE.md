@@ -461,3 +461,12 @@ The immediate task is therefore now:
 5. Only then rank the Prym curves required by the surviving classes, including their 2-isogenous alternatives.
 
 The 90-model field screen and 22 rational quartics remain completed precomputations; no previous arithmetic result is withdrawn. This is a dependency-order correction, not a new rank or nonexistence claim.
+
+
+## 12. Handoff and execution discipline (2026-12-17)
+
+The authoritative run-by-run handoff and user expectations are recorded in research journal Entry 48 (with Entry 47 immediately preceding it). Read those entries before any new work. In particular, work repo-first and autonomously; do not stop after a small subtask or send routine progress reports. At the end of every run, record exact work, proof status, errors/corrections, consulted literature, and the next single task in the journal. Do not claim background work continues after a response ends.
+
+**Immediate mathematical task:** derive and verify the five quotient maps C -> F_j -> E_j and their Kummer squareclass functions; evaluate them on both known eight-point sign-orbits; compute the three distinct quotient elliptic curves' exact 2-Selmer data; assemble the compatible global H_0, then local H'_0 and H_1. Only surviving classes in H'_0/H_1 justify Prym rank computations. The 12 rational Prym Jacobians are not the next task.
+
+**Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians are completed exact precomputations. No quotient-map Kummer image, complete quotient Selmer group, H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 5/13 impossibility proof has yet been established. Exploratory rank/torsion and finite local sieves are not certificates. No Magma.
