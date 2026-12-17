@@ -136,10 +136,11 @@ assert 16900==676*25 and 16900==100*169
 assert 97344==144*676
 assert 14400==144*100
 
-# H2: Y^2=F(X), F=X(X+d)(X-e)(X^2+b^2).
+# H2: omega^2=F(X), F=X(X+d)(X-e)(X^2+b^2).
 # f(X)=(b^2-dX)/(X+d), with
-# F(f(X))/F(X)=C^2/(X+d)^6.
-# The two lifts (X,Y)->(f(X), +/- C Y/(X+d)^3) are involutions.
+# f(f(X))=X and F(f(X))/F(X)=C^2/(X+d)^6.
+# The lifts (X,omega)->(f(X), +/- C omega/(X+d)^3) are
+# commuting involutions; their product is the hyperelliptic involution.
 # Their common invariant is r=(X^2+b^2)/(X+d).
 # Quotient maps:
 #   W+ = Y/(X+48672)^3,  W+^2 (r+97344)^3 = r(r-16900);
@@ -154,12 +155,25 @@ def f_H(X):
 def r_H(X):
     return (X*X+b*b)/(X+d)
 for X in (F(1),F(7,3),F(-100),F(7201),F(20000),F(50000)):
-    assert f_H(f_H(X))==X
-    assert F_H(f_H(X))==C*C*F_H(X)/(X+d)**6
-    assert r_H(f_H(X))==r_H(X)
+    f=f_H(X)
+    assert f_H(f)==X
+    assert F_H(f)==C*C*F_H(X)/(X+d)**6
+    assert f+d==F(L*L,X+d)
+    assert f+48672==F(L*(X+48672),X+d)
+    assert f-7200==F(-L*(X-7200),X+d)
+    assert r_H(f)==r_H(X)
     r=r_H(X)
+    assert r+97344==F((X+48672)**2,X+d)
+    assert r-14400==F((X-7200)**2,X+d)
     assert F_H(X)*(r+97344)**3/(X+48672)**6==r*(r-e)
     assert F_H(X)*(r-14400)**3/(X-7200)**6==r*(r-e)
+    # After the square rescalings, both quotient images lie on E_H.
+    Vp2=F_H(X)*(r+97344)**4/(X+48672)**6
+    Vm2=F_H(X)*(r-14400)**4/(X-7200)**6
+    xp=F(r,676); xm=F(r,100)-144
+    assert Vp2/(26**6)==xp*(xp-25)*(xp+144)
+    assert Vm2/(1000**2)==xm*(xm-25)*(xm+144)
+    assert xm==F(169,25)*xp-144
 
 # The finite x-coordinates of E_H(Q) are exactly this set.
 S={F(0),F(25),F(-144),F(-40),F(90)}
@@ -172,6 +186,10 @@ assert set(allowed)=={
     (F(0),F(-144)),
     (F(25),F(25)),
 }
+# The fixed field of either involution is Q(r,V_+/-): X satisfies
+# X^2-r*X+(b^2-r*d)=0, so Q(X)/Q(r) has degree two; V_+ or V_-
+# is invariant under the corresponding lift. Thus these are the
+# degree-two elliptic quotient maps, not merely auxiliary identities.
 # If either quotient image is O, then r=infinity; otherwise the only
 # possible common invariant values are r=0 and r=16900.
 # r=0 gives X^2=-b^2, impossible over Q.
