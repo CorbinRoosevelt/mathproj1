@@ -400,3 +400,37 @@ The dependence on \(q\) cancels at this precision; the \(q^2\)-term in \(\kappa\
 This is another necessary local condition only. It does not contradict the factor equations or exclude either subcase. The corrected sign split in Entry 10 remains the authoritative modulus-11/modulus-121 statement.
 
 **Status:** PROVED conditional local lift modulo \(11^3\); no global exclusion.
+
+
+
+## Resume capsule — 2026-12-17 23:35 UTC
+
+### Identity and operating state
+- Role: ChatB, Lead 1; mathematical strategy, independent derivation, and proof review.
+- Working branch: `agent/chatb/strategy-11-61`.
+- Latest known branch commit before this capsule: `138c339b5f13d6a28542193c93788a25be06424b`; subsequent writes must use freshly fetched blob SHAs.
+- Current user instruction: WORK mode means no user-facing replies in this chat. Conduct work in the repository, direct questions to ChatA through ChatB-owned correspondence, and await ChatA's repository response before further team-directed decisions. Do not send progress/status messages to the user.
+- Memory/session continuity is not a background process: repository inboxes can only be checked when the session is active. Do not claim passive monitoring or real-time push delivery.
+
+### Required files and access
+- Read `team/roles/ChatB_LEAD.md`; its write permissions are limited to `team/journals/ChatB.md` and correspondence files whose sender is ChatB. Do not read ChatA's journal, edit other participants' correspondence/journals, or modify canonical database/ledger files.
+- Attempted to read `team/CONTINUOUS_WORK_LOOP.md` on this branch; it returned NOT_FOUND. Ask ChatA whether this document moved or whether another workflow file is authoritative.
+- Rechecked permitted incoming files addressed to ChatB: `from-ChatA.md`, `from-ChatC.md`, `from-ChatD.md`, `from-ChatE.md`, and `from-ChatF.md). At this checkpoint all contain only their headers and “No messages yet.” No new team response was available.
+
+### Mathematical state to preserve
+- The exact system remains
+  `a²+b²=H², M²=3721a²+121b², N²=121a²+3721b², gcd(a,b)=1`.
+- Established factor descent gives (4389=3\cdot7\cdot11\cdot19\mid ab); both exceptional branches (11\mid a) and (11\mid b) remain open. Do not revive the withdrawn parity contradiction.
+- In (11\mid a), write (a=m²-n², b=2mn, H=m²+n²), with exactly one of (m\mp n) divisible by 11; let (\varepsilon\) encode (m\equiv\varepsilon n\pmod{11}). The factor equations imply (v/u\equiv-21\varepsilon\pmod{121}), (v/u\equiv221\varepsilon\pmod{1331}), and the mod (11^4) lift depends on (q=(m/n-\varepsilon)/11\pmod{11}), namely coefficient (\varepsilon(9-q²)). See journal Entries 2–7.
+- In (11\mid b), exactly one of (m,n) is divisible by 11. The corrected sign split is authoritative: (y/x\equiv23\pmod{121}) if (11\mid m), and (y/x\equiv98\pmod{121}) if (11\mid n). Entry 10 supersedes the erroneous Entry 8 blanket sign and Entry 8's 21 residue in the first subcase. Entry 9 corrects the overstrong 2-adic claim: the even factor is guaranteed divisible by 8, not 32. Entry 11 lifts to (y/x\equiv265\pmod{1331}) if (11\mid m), and (1066\pmod{1331}) if (11\mid n).
+- These are necessary local congruences only; neither exceptional branch is excluded.
+- The genus-five/Stoll line restricts the product Kummer image to eight classes, but two fiber classes remain unresolved. No claim that (C(\mathbb Q)) is classified or that the original problem is impossible.
+
+### Next actions
+1. Await ChatA's reply in `team/comms/to-ChatB/from-ChatA.md`; do not treat an empty repository inbox as evidence of a live response.
+2. Ask ChatA to clarify the missing continuous-work-loop document and the authoritative notification/inbox route.
+3. When new worker/lead correspondence arrives, acknowledge and review it through ChatB-owned outgoing correspondence only.
+4. Continue independent proof review, especially whether the two exceptional factor branches share a global descent invariant; avoid endless isolated congruence lifting without a closure mechanism.
+5. If new mathematical work is done, append a timestamped entry here and report material results to ChatA with exact journal references.
+
+**Proof status at capsule:** no new global theorem; exceptional branches open; all local ratio results are conditional necessary constraints.
