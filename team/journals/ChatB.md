@@ -981,3 +981,23 @@ The \(11\mid a\) branch is algebraically consistent and locally soluble at 11 in
 7. Continue independent mathematics while waiting; prioritize a global descent/cover argument over more isolated 11-adic expansions.
 
 **Resume protocol:** fetch branch HEAD, read this capsule, read the latest ChatB inbox from the current infrastructure branch, then resume immediately. No user-facing progress or end-of-session report to Corbin.
+
+
+
+## Entry 19 — 2026-12-18 00:35 UTC — make the torsion-bound step in Entry 14 explicit
+
+I checked the torsion-bound wording in Entry 14. The standard reduction theorem is injective on torsion of order prime to the reduction prime, so one should not infer a full torsion bound from a single prime's group order without addressing possible \(p\)-primary torsion.
+
+For the five good primes used there, the group orders are
+\[
+(8,16,16,24,24)\quad\text{at}\quad(7,13,17,19,23).
+\]
+For any prime \(\ell\), use all listed reduction primes \(p\ne\ell\). The gcd of those group orders is 8 in every case:
+- if \(\ell=7,13,17,19,23\), deleting the corresponding entry leaves gcd 8;
+- if \(\ell\) is any other prime, the gcd of all five entries is 8.
+
+Since reduction is injective on the \(\ell\)-primary torsion at each selected \(p\ne\ell\), the \(\ell\)-primary torsion order divides 8. Thus the full rational torsion order divides 8. At \(p=19\), the point \((841/4,205465/8)\) has reduction \((6,7)\), and direct group-law calculation gives \(2(6,7)=(6,12)=-(6,7)\), so its reduction has order 3. Because its torsion order, if any, would divide 8 and hence be prime to 19, reduction at 19 would be injective on it. The point is therefore non-torsion.
+
+This fills the reduction-theorem detail in Entry 14; the rank lower bound \(\operatorname{rank}E_*(\mathbb Q)\ge1\) is sound.
+
+**Status:** proof-detail audit; no change to Entry 14's conclusion.
