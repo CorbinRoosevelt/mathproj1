@@ -217,11 +217,14 @@ and finds no admissible pair.
 
 **Evidence status:** the user has replayed the full-group, CPS-height, finite-search,
 and equal-index discriminant commands in Magma V2.30-1; verbatim output is archived.
-The exact rational height inequalities and bounded point-pair enumeration have
-also been independently checked in Python. The Magma computations have not been
-independently rerun by the repository maintainer. See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md),
-the [Python audit](scripts/m214_fixed_7_25_exact_audit.py), and the
-[Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m).
+The exact-rational height inequalities and bounded point-pair enumeration have
+now also been rerun independently by the repository-side Python audit (4,096
+configurations, 826 exact comparisons, no solutions). The Magma full-group flags
+and CPS bounds have not yet been independently rerun by the repository maintainer.
+See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md), the
+[Python audit](scripts/m214_fixed_7_25_exact_audit.py), the
+[Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m), and the
+[new independent audit note](research/FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md).
 
 ## 7. Numerator \(11\): the exceptional denominator \(61\)
 
