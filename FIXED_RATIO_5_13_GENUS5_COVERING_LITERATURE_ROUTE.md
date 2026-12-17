@@ -1,0 +1,119 @@
+# 5/13: genus-five fiber-product model and literature-guided covering route
+
+**Status:** exact birational model and quartic factorizations proved; the covering/elliptic-Chabauty strategy is identified from the literature; Selmer sets, ranks over the factorization field, and rational-point determination remain open. No Magma is used.
+
+## 1. Exact conversion to a fiber product of two quartics
+
+Start from the exact genus-five curve
+\[
+C:\quad H^2=a^2+b^2,\quad
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2.
+\]
+On the chart \(a\ne0\), put
+\[
+t=b/a,\quad h=H/a,\quad m=M/a,\quad n=N/a.
+\]
+Then \(h^2-t^2=1\). The rational parameter
+\[
+z=h+t
+\]
+is nonzero and satisfies
+\[
+h-t=z^{-1},\qquad
+h=\frac{z+z^{-1}}2,\qquad
+t=\frac{z-z^{-1}}2.
+\]
+Define \(Y_1=2zm\) and \(Y_2=2zn\). Direct substitution gives
+\[
+Y_1^2=4z^2(3721+121t^2)
+=121z^4+14642z^2+121
+=(z^2+121)(121z^2+1),
+\]
+and
+\[
+Y_2^2=4z^2(121+3721t^2)
+=3721z^4-6958z^2+3721
+=(61z^2+120z+61)(61z^2-120z+61).
+\]
+Thus the same smooth projective genus-five curve is birational to the fiber product
+\[
+\boxed{
+Y_1^2=p_1(z)=(z^2+121)(121z^2+1),\qquad
+Y_2^2=p_2(z)=(61z^2+120z+61)(61z^2-120z+61).
+}
+\tag{FP}
+\]
+The inverse formulas above recover \((t,h,m,n)\) from \((z,Y_1,Y_2)\), so this is birational, not merely a necessary quotient condition. The boundary point \([a:b:H:M:N]=[0:1:1:11:61]\) is the point at \(z=\infty\); the leading coefficients of \(p_1,p_2\) are \(11^2,61^2\), respectively, so it is rational on the smooth projective model.
+
+The two quartics are separable and coprime. Each quadratic factor displayed in (FP) has discriminant \(-484\). To check coprimality, a common root would satisfy both \(p_1(z)=0\) and \(p_2(z)=0\). At \(z^2=-121\) or \(z^2=-1/121\), the value of \(p_2\) is nonzero (all terms in its expression \(3721z^4-6958z^2+3721\) become positive rational numbers). Hence \(\gcd(p_1,p_2)=1\).
+
+## 2. A useful quadratic factorization field
+
+The rational quadratic factors in (FP) are not the only pairings of their four roots. Pairing one root from each rational quadratic gives factorizations over \(L=\mathbb Q(i)\):
+\[
+p_1(z)=
+(11z^2+122iz-11)(11z^2-122iz-11),
+\]
+\[
+p_2(z)=
+(61z^2+22iz-61)(61z^2-22iz-61).
+\]
+Each identity is exact by difference of squares. Thus the common factorization field has degree two, not four. Other pairings of the roots are also available; they must be compared rather than assuming this pairing is optimal.
+
+For signs \(\epsilon,\eta\in\{+,-\}\), let
+\[
+H_{\epsilon\eta}:\quad
+W^2=p_{1,\epsilon}(z)p_{2,\eta}(z)
+\]
+over \(L\), using the two displayed factors. These are genus-one curves. Applying the binary-quartic invariants
+\[
+I=12ae-3bd+c^2,\qquad
+J=72ace+9bcd-27ad^2-27b^2e-2c^3
+\]
+to \(az^4+bz^3+cz^2+dz+e\), with Jacobian model
+\(y^2=x^3-27Ix-27J\), gives:
+
+| Cover | \(I\) | \(J\) | Jacobian |
+|---|---:|---:|---|
+| \(H_{++},H_{--}\) | \(-155520000\) | \(0\) | \(y^2=x^3+4199040000x\) |
+| \(H_{+-},H_{-+}\) | \(-148316144\) | \(2543164379008\) | \(y^2=x^3+4004535888x-68665438233216\) |
+
+The invariants are exactly recomputed in `research/scripts/5_13_genus5_fiber_product_audit.py`. These are Jacobians of the four auxiliary genus-one curves, **not** the earlier \(E_0\) Jacobian of the Gaussian squarefree-cover intersections. Do not conflate those different curves.
+
+## 3. Literature method and what it actually requires
+
+González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015; arXiv:1311.5759), treats curves that are fiber products of two genus-one double covers. After factoring each quartic into two quadratics over a number field \(L\), it constructs a genus-17 \((\mathbb Z/2)^2\)-covering collection. Its four genus-one quotients have equations \(W^2=p_{1,\epsilon}p_{2,\eta}\). The twists that can contain rational points are controlled by the two relevant isogeny Selmer sets. Elliptic-curve Chabauty then determines points over \(L\) whose parameter \(z\) lies in \(\mathbb P^1(\mathbb Q)\), provided the Mordell-Weil rank over \(L\) is strictly less than \([L:\mathbb Q]\). Here \([L:\mathbb Q]=2\), so the decisive target is a certified rank bound at most one for at least one usable pair of auxiliary curves, together with a finite-index subgroup or an equivalent Selmer-Chabauty certificate.
+
+This is a genuine new route for the present 5/13 curve: the transformation (FP) places it in precisely the fiber-product shape of that paper, and the chosen quadratic pairings keep \(L=\mathbb Q(i)\). It is not yet an application of the theorem: the Selmer sets, ranks over \(\mathbb Q(i)\), and the rational-parameter points have not been computed.
+
+Stoll, *Diagonal genus 5 curves, elliptic curves over \(\mathbb Q(t)\), and rational diophantine quintuples* (2018), gives a more general complementary route for diagonal genus-five curves. It uses the rational \((\mathbb Z/2)^4\) sign group, the five elliptic quotient factors, a rational 2-torsion kernel of dimension five, covering collections, and Prym varieties that are Weil restrictions of elliptic curves over quartic étale algebras. It proposes up to 90 auxiliary elliptic curves and elliptic Chabauty when a rank bound below four is found. Our curve satisfies the diagonal genus-five hypotheses exactly. This route is a fallback and a cross-check; the simpler \(\mathbb Q(i)\) fiber-product model (FP) should be tested first.
+
+Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general covering-collection principle: rational points lift to one of finitely many twists, and local solubility of every twist is a necessary filter. The lesson is not to confuse a surviving local twist with a global point, or a finite local sieve with a complete rational-point determination.
+
+## 4. Research plan
+
+1. Independently audit all three pairings of the four roots of each quartic and compare the resulting factorization fields and auxiliary Jacobians. Do not lock in the first factorization.
+2. For each promising pairing, compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
+3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Determine certified rank upper bounds over the factorization field. The target is rank \(<2\), not merely a low numerical rank.
+4. If a pairing gives rank \(\le1\), compute a finite-index subgroup and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the required twists and to the original curve.
+5. If no quadratic factorization yields a usable rank bound, move to Stoll's more general Prym/covering collection route, choosing among the 90 candidates by field degree, discriminant, and 2-Selmer rank.
+
+## 5. Anti-loop / subtask control
+
+The previous repeated “recomputing corrected invariant and polynomial factorization” task is now closed as a workflow failure, not left running as an open mathematical task. Its stable replacement is the exact displayed derivation and the executable invariant audit above.
+
+For future research runs:
+- Every subtask must have a one-sentence target, a named input identity, and a specific possible mathematical payoff before work begins.
+- A repeated calculation is not a new attempt. A retry is permitted only after identifying a changed hypothesis, a new independent derivation, a counterexample, or a precise defect in the prior calculation.
+- Keep an attempt ledger: method, exact output, verification, and disposition. If two independent attempts return the same result, freeze it and move to the next mathematical question rather than rerunning it.
+- No task may be described as “in progress” across sessions unless a durable partial result or explicit next operation is recorded in the repository.
+- On a failed route, record the failure mode and switch methods. Do not spin on an unresolved factorization without changing the mathematical object or the proof obligation.
+
+## 6. Boundary of the result
+
+**Proved:** the birational fiber-product model (FP), the two displayed quadratic factorizations over \(\mathbb Q(i)\), and the binary-quartic invariants/Jacobian models in the table.
+
+**Not proved:** that any auxiliary curve has rank at most one over \(\mathbb Q(i)\); that the covering Selmer sets are small; that the relevant twists have rational points; or that the original positive 5/13 system is impossible.
+
+**Next concrete task:** enumerate the remaining root pairings and compute certified rank bounds for their four auxiliary elliptic curves over the associated factorization fields, beginning with the \(\mathbb Q(i)\) pairing above. No Magma.
