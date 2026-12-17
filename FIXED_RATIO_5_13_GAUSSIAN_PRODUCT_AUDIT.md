@@ -334,13 +334,37 @@ Reduction bounds the rational torsion by \(8\), proving the claim. No rank asser
 
 ### Compatibility with the original \((d_0,d'_0)\) branches
 
-The old squarefree parameter \(d_0=1\) in the \(U\)-factorization forces \(5\nmid U\). Indeed, \(6U=r_0s_0\) and \(5k=s_0^2-r_0^2\); if \(5\mid U\), then \(5\mid r_0s_0\), and the congruence \(r_0^2\equiv s_0^2\pmod5\) forces both \(r_0,s_0\) divisible by \(5\). Then both paired factors have common squarefree part divisible by \(5\), contrary to \(d_0=1\). The same argument gives \(d'_0=1\Rightarrow5\nmid V\).
+The old squarefree parameter \(d_0=1\) in the \(U\)-factorization forces \(5\nmid U\), but the reason uses \(\gcd(U,k)=1\), not merely the squarefree kernel. Indeed, \(6U=r_0s_0\) and \(5k=s_0^2-r_0^2\). If \(5\mid U\), then one of \(r_0,s_0\) is divisible by \(5\); the difference congruence forces the other to be divisible by \(5\) as well. Then \(25\mid s_0^2-r_0^2=5k\), so \(5\mid k\), contradicting \(\gcd(U,k)=1\). Similarly \(d'_0=1\Rightarrow5\nmid V\).
 
-If the original branch is \((d_0,d'_0)=(1,1)\), then \(5\nmid U,V\). Whichever assignment in (4) holds, the new squarefree parts attached to \(U^2\) and \(V^2\) are both \(5\)-free. Among the five pairs surviving the local sieve, only
+Consequently the original \((1,1)\) branch has \(5\nmid U,V\). The modulo-\(25\) contradiction below now eliminates that entire branch, so its conditional reduction to the new pair \((d,e)=(1,1)\) is moot. The asymmetric original branches \((1,5)\) and \((5,1)\) remain.
+
+### Modulo-\(25\) elimination of the original \((d_0,d'_0)=(1,1)\) branch (proved)
+
+Assume \(d_0=d'_0=1\). The preceding argument gives \(5\nmid U,V\). Since \(U^2+V^2=k^2\), reducing modulo \(5\) shows the two unit squares must be \(1\) and \(4\), so \(5\mid k\).
+
+The first paired factorization has
 \[
-\boxed{(d,e)=(1,1)}
+6U=r_0s_0,\qquad 5k=s_0^2-r_0^2.
 \]
-has both entries \(5\)-free. Thus the original \((1,1)\) branch is reduced to the single new covering pair \((1,1)\). The asymmetric original branches \((1,5)\) and \((5,1)\) are not yet eliminated by this crosswalk.
+As \(5\nmid r_0s_0\) and \(25\mid5k\), one has
+\[
+(s_0/r_0)^2\equiv1\pmod{25},
+\]
+hence \(s_0\equiv\pm r_0\pmod{25}\). Therefore
+\[
+U\equiv\pm r_0^2/6\pmod{25}.
+\]
+The second paired factorization similarly gives \(V\equiv\pm u_0^2/6\pmod{25}\). Taking the ratio, and using that \(-1\equiv7^2\pmod{25}\), proves that \(U/V\) is a square modulo \(25\).
+
+But \(25\mid k^2\) and \(U^2+V^2=k^2\) imply
+\[
+(U/V)^2\equiv-1\pmod{25}.
+\]
+The only roots of \(-1\) modulo \(25\) are \(7,18\), neither of which is a square modulo \(25\) (the unit squares are \(1,4,6,9,11,14,16,19,21,24\)). Contradiction. Thus
+\[
+\boxed{(d_0,d'_0)=(1,1)\text{ is impossible}.}
+\]
+This leaves only the original asymmetric branches \((1,5)\) and \((5,1)\).
 
 ### Finite local elimination among the squarefree pairs (computationally verified)
 
