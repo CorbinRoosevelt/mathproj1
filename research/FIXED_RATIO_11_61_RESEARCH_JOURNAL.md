@@ -2020,6 +2020,10 @@ E_0:\quad y^2=x(x+65^2)(x+97^2).
 \]
 The torsion subgroup of \(E_0(\mathbb Q)\) is exactly order \(8\): two explicit order-four points are \((6305,1021410)\) and \((-6305,201760)\), both doubling to \((0,0)\); reduction at good primes \(7,11\) gives point counts \(8,8\). The rank of \(E_0\) is **not** determined.
 
+### Crosswalk to the original 5-adic branch labels
+
+In the original paired factorization, \(d_0=1\) implies \(5\nmid U\): since \(6U=r_0s_0\) and \(5k=s_0^2-r_0^2\), if \(5\mid U\), then \(5\mid r_0s_0\) and the difference congruence forces both parameters divisible by \(5\), contradicting \(d_0=1\). Likewise \(d'_0=1\Rightarrow5\nmid V\). Hence the original branch \((d_0,d'_0)=(1,1)\) forces both new squarefree parts \(d,e\) to be 5-free. Among the five pairs surviving the local sieve, only \((d,e)=(1,1)\) remains. This is an exact crosswalk; the asymmetric original branches are not eliminated by it.
+
 ### Finite local elimination of four squarefree pairs
 
 For each case and each sign, exhaustive projective residue enumeration of the full two-quadric equations modulo \(2^5=32\) and \(97^2=9409\) eliminates
