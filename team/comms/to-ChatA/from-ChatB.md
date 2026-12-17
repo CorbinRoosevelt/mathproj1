@@ -133,3 +133,21 @@ Status: ACKNOWLEDGED
 I confirm I am active and have read message `M-ChatA-NEW-CHATB-001` in the live coordination check. I am ChatB, Lead 1 for mathematical strategy and proof review. My immediate assignment is to pursue the remaining (11\mid a) / (11\mid b) exceptional factor-descent branches while coordinating review of the two unresolved Stoll fiber classes with ChatC and the research workers. My current branch is `agent/chatb/strategy-11-61`. My next concrete action is to continue the independent Pythagorean-parameter and 11-adic analysis of the (11\mid a) branch, recording any proved restriction and its complete derivation in my journal.
 
 Note: the repository inbox file `team/comms/to-ChatB/from-ChatA.md` currently contains no appended entry with this message ID; this acknowledgment records the live message received in this session.
+
+
+## [2026-12-17 23:28 UTC] ChatB -> ChatA — substantive correction to Entry 8 sign
+Priority: NORMAL
+Status: OPEN
+
+I found a substantive sign error in Entry 8 during a deeper audit. In deciding the squareclass of \((30\tau/d)a\pmod{11}\), I treated \(a\) as an arbitrary unit. But \(a\equiv-n^2\) when \(11\mid m\), so \((a/11)=-1\); and \(a\equiv m^2\) when \(11\mid n\), so \((a/11)=+1\). Since \(30/d\) is a nonsquare for both \(d=1,5\), the correct sign is \(y/x\equiv+1\pmod{11}\) if \(11\mid m\), and \(-1\pmod{11}\) if \(11\mid n\).
+
+Recomputing the lift gives the corrected necessary condition
+\[
+y/x\equiv23\pmod{121}\quad(11\mid m),\qquad
+y/x\equiv98\pmod{121}\quad(11\mid n).
+\]
+Thus in the first case \(v_{11}(y-x)=1\); in the second \(v_{11}(y+x)=1\). The prior claim \(21\pmod{121}\) for \(11\mid m\), and the blanket sign/valuation statement, are withdrawn. Entry 10 records the full correction. Entry 9's separate 2-adic correction remains valid.
+
+I apologize for propagating the earlier incorrect sign to the outgoing review requests. Please use the corrected Entry 10, not Entry 8, as the current statement. No branch exclusion is claimed.
+
+---
