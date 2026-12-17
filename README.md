@@ -643,3 +643,6 @@ The (C,B) root pairing has two sign quotients with a certified rank-two Jacobian
 
 
 The 5/13 search now covers all ten diagonal presentations described in the genus-five literature, not just the first fiber product. Exact enumeration found 90 possible 2-torsion-pair choices, all with field degree at most two. Full distribution and script are in the research catalog.
+
+
+A concrete second genus-five covering model over Q(sqrt(3842)) has now been constructed, with exact quartics and two Q-defined auxiliary Jacobians. Its rank problem reduces to four rational full-2-torsion curves; see the research catalog for the exact audit.
