@@ -134,10 +134,155 @@ This is **not** a contradiction: \(17^4\equiv21\pmod{25}\). Thus this first high
 
 No 5-adic branch has been eliminated by this audit. The four one-leg-divisible-by-5 branches and the \((3,3)\) branch remain open.
 
-## 7. Audit status and next target
+## 7. Exclude the four branches with \(5\mid a\) or \(5\mid b\)
+
+The four branches
+\[
+(1,5),\quad(3,15),\quad(5,1),\quad(15,3)
+\]
+force exactly one of \(a,b\) to be divisible by \(5\). In each, the other leg is not divisible by \(5\), by \(\gcd(a,b)=1\). Hence
+\[
+H^2=a^2+b^2\not\equiv0\pmod5,
+\]
+so \(5\nmid H\).
+
+The converse cuboid associated to (1) has edges \((4H,3a,3b)\). It is primitive: \(3\nmid H\), since \(3\mid H\) and \(H^2=a^2+b^2\) would force \(3\mid a,b\); and any common prime divisor of all three edges would then divide \(a,b\), or be \(2\), which is excluded by \(a\) odd. Thus we may apply the following reduction directly with \(k=H\).
+
+Let \(B\) be the one of \(a,b\) divisible by \(5\), and let \(C\) be the other. Write \(B=5U\). Then
+\[
+C^2+(5U)^2=H^2,\qquad \gcd(C,U)=1,\qquad5\nmid C.
+\]
+The face diagonal on the face with edges \(4H,3C\) has square
+\[
+16H^2+9C^2=25(C^2+16U^2).
+\]
+It follows that \(v^2=C^2+16U^2\) for an integer \(v>0\), and therefore
+\[
+v^2+(3U)^2=H^2.
+\]
+Both Pythagorean triples
+\[
+(C,5U,H),\qquad(v,3U,H)
+\]
+are primitive. For the second, if a prime divided \(v,3U\), the identity \(v^2=C^2+16U^2\) would force it to divide \(C,U\), contradicting \(\gcd(C,U)=1\).
+
+We now parameterize these two primitive triples, treating both parities of \(U\).
+
+### \(U\) even
+
+For coprime opposite-parity positive integers \(m>n\), \(r>s\), Euclid's parametrization gives
+\[
+5U=2mn,\quad C=m^2-n^2,\quad H=m^2+n^2,
+\]
+\[
+3U=2rs,\quad v=r^2-s^2,\quad H=r^2+s^2.
+\]
+Set \(T=H/(mn)\), \(A=C/(mn)\), \(B_0=v/(rs)\). Since \(rs=3mn/5\),
+\[
+A^2=T^2-4,\qquad B_0^2=\frac{25}{9}T^2-4.
+\]
+With \(p=(T+A)/2=m/n>1\), we have \(T=p+p^{-1}\). Substitution yields
+\[
+(3pB_0)^2=25p^4+14p^2+25.
+\]
+
+### \(U\) odd
+
+Euclid's parametrization instead gives
+\[
+C=2mn,\quad 5U=m^2-n^2,\quad H=m^2+n^2,
+\]
+\[
+v=2rs,\quad 3U=r^2-s^2,\quad H=r^2+s^2.
+\]
+Set \(T=H/(5U)\), \(A=C/(5U)\), \(B_0=v/(3U)\). Then
+\[
+A^2=T^2-1,\qquad B_0^2=\frac{25}{9}T^2-1.
+\]
+With \(p=T+A=(m+n)/(m-n)>1\), \(T=(p+p^{-1})/2\), and
+\[
+(6pB_0)^2=25p^4+14p^2+25.
+\]
+
+Thus every one of these four branches yields a rational solution with \(p>1\) of
+\[
+q^2=25p^4+14p^2+25. \tag{6}
+\]
+
+### Hand-checked descent for the quartic
+
+The birational map
+\[
+X=\frac{q+5}{p^2},\qquad Y=(X^2-25)p,\qquad
+x=10X+14,\quad w=10Y
+\]
+sends (6), for \(p\ne0\), to
+\[
+E:\quad w^2=x(x-64)(x+36).
+\]
+The inverse parameter is
+\[
+p=\frac{10w}{(x-14)^2-2500}. \tag{7}
+\]
+The exceptional denominator points \(x=64,-36\) correspond to \(X=5,-5\), neither of which can arise from (6) with finite \(p\ne0\).
+
+Write \(E:y^2=x^3-28x^2-2304x\). Its 2-isogenous curve is
+\[
+E':y^2=x^3+56x^2+10000x.
+\]
+For \(E\), the possible signed squareclasses are \(\pm1,\pm2,\pm3,\pm6\). The classes \(1,-1\) occur at \(O,(0,0)\). The quartic covering for each of \(d=\pm2\) has, modulo \(25\), right-hand residues
+\[
+\{2,3,7,8,12,13,17,18,22,23\},
+\]
+disjoint from the square residues modulo \(25\). For each of \(d=\pm3,\pm6\), the right-hand residues modulo \(9\) are
+\[
+\{2,3,5,6,8\},
+\]
+disjoint from the square residues modulo \(9\). Hence \(|\alpha_E|=2\).
+
+For \(E'\), the quadratic factor \(x^2+56x+10000\) is everywhere positive, so real points have \(x\ge0\); the only possible classes are \(1,2,5,10\). Classes \(1,5\) occur at \(O\) and \((20,480)\). For \(d=2,10\), the covering quartics have right-hand residues modulo \(16\), respectively,
+\[
+\{2,8\},\qquad\{8,10\},
+\]
+neither containing a square residue. Thus \(|\alpha_{E'}|=2\). The 2-isogeny rank formula gives
+\[
+2^{\operatorname{rank}E(\mathbb Q)+2}=2\cdot2,
+\qquad \operatorname{rank}E(\mathbb Q)=0.
+\]
+
+The discriminant is \(2^{24}3^45^4\). Direct counts give
+\[
+\#E(\mathbb F_7)=8,\qquad \#E(\mathbb F_{11})=16.
+\]
+Prime-to-characteristic injectivity of reduction bounds the rational torsion subgroup by \(8\). The eight distinct points
+\[
+O,\ (0,0),\ (64,0),\ (-36,0),\
+(144,\pm1440),\ (-16,\pm160)
+\]
+lie on \(E\), so they exhaust \(E(\mathbb Q)\). Under (7), the points other than \(x=64,-36\) give only \(p=0,\pm1\). Therefore no point on (6) has \(p>1\), contradiction.
+
+**Conclusion for this part:** all four branches with exactly one of \(a,b\) divisible by \(5\) are impossible.
+
+## 8. The sole remaining branch
+
+The only surviving squarefree branch is
+\[
+(d,d')=(3,3).
+\]
+It has
+\[
+a=uv,\quad b=2xy,\quad
+5H=3(x^2+y^2),\quad
+10H=3(u^2+v^2),
+\]
+with \(x,y\) of opposite parity, \(u,v\) odd, and \(\gcd(a,b)=1\). The 5-adic analysis above shows \(5\mid H\), while all \(x,y,u,v\) are 5-adic units. The modulo-25 condition \((u/x)^4\equiv21\pmod{25}\) is soluble and does not eliminate this branch.
+
+Thus the 4/5 problem has been reduced to this single branch, but it is **not solved**. The old quartic descent proves the four \(5\nmid H\) branches impossible; it does not apply to the remaining \(5\mid H\) branch.
+
+## 9. Audit status and next target
 
 **Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); the six-branch necessary condition (5), the 3-adic elimination of (1,1) leaving five branches, and the initial 5-adic analysis (which eliminates none).
 
 **Not proved:** any impossibility result for \(4/5\); elimination of any of the five remaining branches; a complete parametrization by two Pythagorean triples; or validity of the former quartic \(q^2=25p^4+14p^2+25\) for every hypothetical cuboid.
 
-**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Continue with exact higher 5-adic analysis of the four one-leg-divisible branches and investigate whether the ((3,3)) branch has a global descent; the modulo-25 test alone does not obstruct it.
+**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Develop a global descent for the remaining ((3,3)) branch, preserving the conditions (a=uv), (b=2xy), (5H=3(x^2+y^2)), (10H=3(u^2+v^2)), and (gcd(a,b)=1).
