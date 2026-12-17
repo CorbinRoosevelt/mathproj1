@@ -125,12 +125,12 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 
 ## 4. Research plan
 
-1. **Completed for the first model:** exact enumeration of all nine root-pairing combinations. **Completed for all ten models:** exact reduced matrices and quadratic-field degrees for all 90 \((\mathcal R_C,j_3,j_4)\) choices; all fields have degree at most two. See `research/scripts/5_13_ten_diagonal_models.py`.
-2. **Completed for one new model:** the (H,a) presentation over Q(sqrt(3842)) now has explicit quartics, a non-rational quadratic factorization, and two exact auxiliary Jacobians. The first (a,b) presentation is also complete at the quartic/factorization level. Extend the construction to the other eight presentations and the remaining factorization pairs in the (H,a) presentation; verify each fiber product is birational to the original curve.
-3. For each promising \((\mathcal R_C,j_3,j_4)\) choice, compute the four auxiliary genus-one quotients and record their exact Jacobians. For the (H,a) candidate, reduce the four rank questions to the rational twists \(E_{671},E_{671\cdot3842},E_{-671},E_{-671\cdot3842}\) of \(y^2=x(x+1)(x+121)\). Prefer small discriminant and simple bad-prime sets, but do not choose on field degree alone.
-4. Compute the two isogeny Selmer sets and the finite twist set \(\widetilde{\mathcal S}\) for each promising choice. Use the sign-orbit of known rational points to reduce the twist representatives when the theorem permits it.
-5. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\) for which \(H_s^\delta\) has certified rank \(<[L:\mathbb Q]\).** Thus the required bound is rank zero for \(L=\mathbb Q\), and rank at most one for quadratic \(L\). The sign pair may depend on \(\delta\). Compute a finite-index subgroup and carry out elliptic Chabauty for rational \(t\), then test which points lift to the original curve.
-6. If none of the 90 candidates gives a usable rank bound for every twist, move to Stoll's more general Prym/covering collection route, selecting the candidate by field discriminant, Selmer size, and rank behavior.
+1. **Completed:** exact enumeration of the ten diagonal presentations and all 90 GJ factorization-field choices. Every field has degree at most two; distribution and script are in Section 7.
+2. **Completed:** the original \((a,b)\) fiber product and one additional \((H,a)\) presentation over \(\mathbb Q(\sqrt{3842})\) have explicit quartics and auxiliary Jacobians.
+3. **Primary next branch — Stoll's covering collection:** compute the five quotient elliptic curves and their full 2-Selmer groups; derive the Kummer maps; determine \(H_0,H_1,H_0'\) using the two known rational sign-orbits and local images.
+4. Enumerate the 30 representable nonzero \(T\)-classes in both Prym cases, including alternative representations and 2-isogenous elliptic curves. For each surviving \(\xi\), find one \(T\) with a certified rank bound below \([K:\mathbb Q]\), then perform elliptic Chabauty.
+5. In parallel or if the Prym route stalls, continue the GJ ten-presentation route: construct the remaining quartics, compute their isogeny Selmer twist sets, and use the per-twist rank condition \(\operatorname{rank}H_s^\delta<[L:\mathbb Q]\). For \(L=\mathbb Q\) this requires rank zero; for quadratic \(L\), rank at most one.
+6. If rank upper bounds are usable but the known subgroup has smaller rank, explicitly search for missing generators or use Selmer-group Chabauty; do not silently treat a rank gap as a proof.
 
 ## 5. Anti-loop / subtask control
 
@@ -197,7 +197,7 @@ The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py
 
 
 
-## 8. The ten diagonal presentations: a wider search than the first fiber product
+## 7. The ten diagonal presentations: a wider search than the first fiber product
 
 The González-Jiménez algorithm is not restricted to one choice of the three quadrics as the conic to parametrize. There are ten choices of two free squared coordinates, hence ten reduced matrices \(\mathcal R_C\). For each matrix there are three choices of the relevant nonzero 2-torsion point on each of the two elliptic quotients, giving 90 candidate pairs \((\mathcal R_C,j_3,j_4)\). The generic paper retains 60 choices with field degree at most two; this particular curve is more favorable.
 
@@ -319,6 +319,66 @@ This converts the rank question to four rational full-2-torsion curves. No rank 
 
 Exact conic, quartic, factorization, invariant, and twist checks are in
 `research/scripts/5_13_Ha_model_quartic_audit.py`.
+
+
+
+## 8. Stoll's Prym covering collection: a more general branch
+
+I read Stoll's 2018 treatment of diagonal genus-five curves after the González-Jiménez paper. This is not merely another implementation of the same four sign quotients. Stoll constructs the full rational 2-torsion kernel
+\[
+G=\ker\bigl(J\longrightarrow E_0\times\cdots\times E_4\bigr),
+\qquad \dim_{\mathbb F_2}G=5,
+\]
+and uses every nonzero \(T\in G\) to form an étale double cover of the genus-five curve. All but one of the 31 nonzero classes can be represented as differences of the conic divisors \(D_{ij}\). There are two geometric cases, each accounting for 15 classes. The Prym is isogenous to a Weil restriction of an elliptic curve over an étale quartic algebra, generically a biquadratic field. Stoll explicitly notes that González-Jiménez's earlier algorithm treats only Case 2.
+
+For each rational-point Selmer image \(\xi\), the method seeks some \(T\) for which the corresponding elliptic curve \(F_{T,\xi}\) over \(K\) has
+\[
+\operatorname{rank}F_{T,\xi}(K)<[K:\mathbb Q].
+\]
+In the generic biquadratic case this means rank at most 3. It then performs elliptic Chabauty on the map \(F_{T,\xi}(K)\to\mathbb P^1(K)\), whose rational points from the original cover have rational parameter. One may choose among the different representations of \(T\), and also the 2-isogenous elliptic curve, to get a friendlier field or a better Selmer rank bound. This is a genuinely broader search than fixing one GJ pairing.
+
+### The five quotient elliptic curves for this problem
+
+For the original diagonal model
+\[
+H^2=a^2+b^2,\quad
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,
+\]
+the five elliptic quotients obtained by omitting one coordinate are
+\[
+E_0=E_1:\quad y^2=x(x-435600)(x+13395600),
+\]
+\[
+E_2:\quad y^2=x(x+3721^2)(x+121^2),
+\]
+\[
+E_3=E_4:\quad y^2=x(x+121)(x+3721).
+\]
+Each has full rational 2-torsion. Up to Q-isomorphism, these are three curves:
+\[
+y^2=x(x-1)\left(x+\left(\frac{61}{11}\right)^2\right),
+\quad
+y^2=x(x+1)\left(x+\left(\frac{61}{11}\right)^2\right),
+\quad
+y^2=x(x+1)\left(x+\left(\frac{61}{11}\right)^4\right).
+\]
+The exact models, discriminants, j-invariants, and all ten nonzero 3x3 pivot minors are checked in `research/scripts/5_13_stoll_quotient_curves.py`.
+
+There are at least two distinct rational sign-orbits already known:
+\[
+P_0=(a:b:H:M:N)=(0:1:1:11:61),\qquad
+P_1=(1:0:1:61:11).
+\]
+Each has an 8-point orbit under the sign automorphism group (the zero coordinate gives a stabilizer of order two). These orbits should be used to compute the subgroup \(H_1\) of Selmer images and to test whether the known points surject onto the locally surviving set \(H_0'\).
+
+### Why this branch is now prioritized
+
+Stoll's construction includes both geometric cases, all relevant \(T\)-classes, multiple representations, and the 2-isogenous curves. The GJ ten-presentation search remains useful, but it only explores a restricted family of Case-2-style covers. The more general Prym route should therefore be tested before spending effort on all remaining GJ presentations.
+
+**Next tasks:** (i) compute the full 2-Selmer groups of the three distinct quotient elliptic curves; (ii) derive the explicit Kummer maps from the five quotient maps and evaluate them on both known sign-orbits; (iii) compute the local images at a small set of good primes to determine \(H_0'\) and quotient by \(H_1\); (iv) enumerate the Case 1 and Case 2 Prym curves for the surviving \((T,\xi)\), including 2-isogenous models; (v) rank-bound them over their quartic fields and select one with rank below the field degree.
+
+The Stoll paper's worked computations use Magma, but this project will use only its mathematical constructions and independently written exact arithmetic. No Magma is to be used.
 
 ## 9. Boundary of the result
 
