@@ -156,4 +156,4 @@ For an original positive solution, the branch is
 \]
 Thus the square-coordinate descent plus the D0 discriminant condition already reconstructs the full \(X_9\) point. There is no further C5/X9 lifting step after both conditions are imposed. The primitive gcd and forced-support constraints remain to be imposed.
 
-**Next task:** determine the rational points on \(X_9\) in this real branch using the elliptic/genus-three/genus-five quotient structure, then reinstate the original primitive/support conditions. The 5/13 problem remains open.
+**Historical scope update:** at the time of this note, the simultaneous \(D,D_0\) rational-point problem was open. It is now solved by the genus-two quotient \(H\) in [the final 5/13 impossibility proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). The square-coordinate descent here remains a necessary first step in that proof.
