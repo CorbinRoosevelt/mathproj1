@@ -16,6 +16,11 @@
 ## Fixed ratio 3/5 — audited impossibility proof
 - [Two-branch factorization and elliptic descent](../FIXED_RATIO_3_5_IMPOSSIBILITY.md) — exact reversible cuboid reduction; complete split of the two squarefree branches; both branches yield a positive square \(X=t^2\) on a rank-zero elliptic curve; the dual descent class \(2\) is excluded modulo \(3\); rational points are classified by reduction at \(7,11\).
 
+## 11/61 explicit quotient Kummer maps
+
+- [Kummer maps and known-orbit images](../FIXED_RATIO_11_61_KUMMER_MAPS.md) — tangent-line functions for the five elliptic quotients; exact \(H_1\) and \(P_1\)-coset; exhaustive local images at 7 and 19. The global Selmer set \(H_0\) and rational-point classification remain open.
+- [Standard-library Kummer audit](scripts/11_61_kummer_maps.py) — exact rational squareclasses, \(\mathbb F_2\)-linear algebra, and finite-field local-image checks.
+
 ## 11/61 quotient rank-sieve script
 
 - [`scripts/11_61_two_isogeny_local_sieve.py`](scripts/11_61_two_isogeny_local_sieve.py) — reproducible finite local sieve for the three elliptic quotient Jacobians; checks necessary quartic-cover solubility modulo every prime up to 199 and outputs coarse 2-isogeny rank upper bounds. It does not compute full descent images or exact ranks.
