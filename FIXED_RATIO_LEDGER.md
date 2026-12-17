@@ -290,7 +290,7 @@ t,\quad 1+t,\quad 3721t+121,\quad 121t+3721
 \]
 must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty intersection for each of the three primes; the full sets and calculations are recorded in [the attached derivation](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md). Since \(\gcd(a,b)=1\), the divisibility by each prime is assigned to exactly one leg. This is a necessary condition only.
 
-A necessary local 2-isogeny descent sieve on the three elliptic Jacobian factors, strengthened to primitive projective tests modulo (p^2) for every prime (p\le199), gives
+The two-isogeny descents on the three elliptic Jacobian factors give
 [
 r(E_{ab})=2,\qquad r(E_{MN})=1,\qquad 1\le r(E_H)\le3,
 ]
@@ -298,7 +298,7 @@ and therefore
 [
 7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
 ]
-These are rank bounds from supersets of the global descent images, not exact Selmer groups; the ranks of (E_{ab}) and (E_{MN}) are determined exactly by saturating their local survivor sets with rational points and the rank formula. Full details and reproducible code are in the companion note's §13 and the research journal.
+The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation is now an exact Selmer computation, not merely a bounded prime sieve: the first-isogeny Selmer group has order 32 and the dual-isogeny Selmer group order 1. The remaining gap is between these Selmer classes and the global Kummer image (equivalently, the relevant possible (Sha)[phi] classes), so the Mordell–Weil rank of (E_H) is still only bounded between 1 and 3. Full details and reproducible code are in the companion note's §§20–21 and the research journal.
 
 **Status:** exact reduction and local support condition proved; the rank interval is now (7\le\operatorname{rank}J(\mathbb Q)\le9); exclusion of all positive solutions remains open.
 
