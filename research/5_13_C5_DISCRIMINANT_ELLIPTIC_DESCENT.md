@@ -161,10 +161,6 @@ This is the dual curve \(E'\) after the translation \(x'=x-6305\). In particular
 \]
 over \(\mathbb Q\), and the target interval \(0<\rho<32\) is exactly \(x>12610\). The full inverse and an explicit interval-point sieve are recorded in [the direct-model note](5_13_D0_EXPLICIT_NONTORSION_POINT.md).
 
-## 7. Scope
+## 7. Scope and final use
 
-This determines the rank of the auxiliary genus-one curve \(D_0\) and gives its direct Weierstrass model. The simultaneous fiber product of \(D_0\) with
-\[
-D:\quad z^2=(\rho^2-5184)^4+18720^2\rho^4
-\]
-is birational to the full genus-nine curve \(X_9\), as shown in [the rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md). The rank-one result supplies the \(E_0\) quotient group for a Mordell--Weil sieve on \(X_9\); it does not determine the rational points in the required real region or prove impossibility.
+This note proves the rank-one result for the auxiliary genus-one discriminant quartic \(D_0\). Its discriminant condition combines with the square-coordinate descent to produce the rational point on \(G_3\) used in the final 5/13 proof. The simultaneous rational-point obstruction is now completed by the genus-two quotient \(H\); see [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md).
