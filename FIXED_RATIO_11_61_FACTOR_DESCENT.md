@@ -34,7 +34,10 @@ X_-X_+=900a^2,\quad X_+-X_-=11H, \tag{1}
 Y_-Y_+=900b^2,\quad Y_+-Y_-=11H. \tag{2}
 \]
 
-Also \(3\nmid H\): if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\), which forces \(3\mid a,b\), contradicting primitivity.
+Also \(3\nmid H\): if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\), which forces \(3\mid a,b\), contradicting primitivity. In fact, every prime divisor (p) of (H) is (1pmod4): if (pequiv3pmod4) divided (H), then (a^2equiv-b^2pmod p) would force (pmid a,b). Since (H) is odd, it follows that
+\[
+H\equiv1\pmod4. \tag{3}
+\]
 
 ## 2. Exact gcd classification
 
@@ -95,7 +98,7 @@ y^2-x^2=v^2-u^2. \tag{8}
 Because \(d\) is odd, (6) and the parity of \(a,b\) imply
 \[
 v_2(xy)=v_2(30a)=1,\qquad
-v_2(uv)=v_2(30b)\ge2.
+v_2(uv)=v_2(30b)\ge3,
 \]
 Thus exactly one of \(x,y\) is even, and that even number is \(2\pmod4\). Since the other is odd,
 \[
