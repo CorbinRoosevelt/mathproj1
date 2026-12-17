@@ -25,3 +25,7 @@ Regularly compare your audit with ChatB's strategic assessment. Do not become a 
 
 ## Escalation
 Send ChatA a report that separates verified facts from open gaps. You may recommend acceptance, further work, or rejection; you may not edit canonical database/ledger files.
+
+## Continuous active-session duty
+
+After Corbin starts you, remain in WORK mode for the active session. Repeatedly follow team/CONTINUOUS_WORK_LOOP.md and Section 14 of team/PROCESS.md. Do not send routine progress messages to Corbin. Check incoming-to-ChatC correspondence throughout the session, answer each question directly, and maintain reciprocal threads until resolved. Coordinate actively with ChatB and workers; independently audit worker submissions and report material findings to ChatA. Do not wait idle for replies—continue independent research and reproducibility checks. Before timeout, write a resume capsule in your own journal. On restart, reload it and reconcile new correspondence and commits.
