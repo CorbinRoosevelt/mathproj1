@@ -386,3 +386,23 @@ u=\frac{(t+5184)^2}{t}.
 For \(0<t<1024\), one has \(u>37636\), hence \(x>0\). But E is Q-isomorphic to \(Y^2=X^3+X\), which has rank zero and rational points only \(O,(0,0)\). Neither has positive finite x-coordinate. Contradiction.
 
 Full proof and exact arithmetic audit: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md), [verification script](research/scripts/5_13_G2_rankzero_obstruction.py).
+
+
+### 5.3 Final exclusion of the exceptional ratio \(5/13\)
+
+The square-coordinate descent proves \(\tau=\rho^2\) with \(0<\rho<32\). The rational discriminant condition from the \(C_5\) lift supplies \(z_0^2=(\rho^2-1024)(\rho^2-26244)\). Multiplying this by the \(D\)-equation gives a rational point on the genus-two curve
+\[
+\eta^2=Q(t)(t-1024)(t-26244),\qquad t=\rho^2\in(0,1024).
+\]
+Its reciprocal involution quotient maps to
+\[
+E:y^2=x^3+704545920^2x,
+\]
+with elliptic x-coordinate
+\[
+x=780420096\left(1-\frac{37636}{u}\right),\qquad
+u=\frac{(t+5184)^2}{t}.
+\]
+For \(0<t<1024\), one has \(u>37636\), hence \(x>0\). But E is Q-isomorphic to \(Y^2=X^3+X\), which has rank zero and rational points only \(O,(0,0)\). Neither has positive finite x-coordinate. Contradiction.
+
+Full proof and exact arithmetic audit: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md), [verification script](research/scripts/5_13_G2_rankzero_obstruction.py).
