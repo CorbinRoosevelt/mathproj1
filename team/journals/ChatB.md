@@ -242,3 +242,72 @@ For the x,y pair, 11dxy=30a gives v_11(x)+v_11(y)=v_11(a)−1; gcd(x,y)=1 means 
 The eliminated relation constrains z=v/u as a 11-adic analytic function of r=m/n; the first three lifts do not contradict either primitive Pythagorean parametrization or the factor equations. The next useful step is not simply another isolated congruence: it is to combine the exact equation 11dxy=30(m²−n²) and d(y²−x²)=m²+n² with the 11-adic expansion of r and the coprime/parity constraints on x,y,u,v, then determine whether the resulting simultaneous system has a locally admissible branch at all. If it does, a different global descent or the (11|b) branch will be needed. ChatD's independent factor-variable analysis has not yet arrived in my incoming correspondence, so I have not compared derivations.
 
 **Status:** EXPLORATORY. The exact translations and congruence implications above are proved conditional on the stated factor-descent equations; no exceptional branch is excluded and no nonexistence theorem is claimed.
+
+
+
+## Entry 8 — 2026-12-17 23:22 UTC — independent 11-adic reduction of the \(11\mid b\) branch
+
+### Setup and exact branch equations
+
+I checked the factor-descent note directly and derived the opposite exceptional branch, rather than assuming it follows by an unexamined parity argument. Continue with \(a=m^2-n^2\), \(b=2mn\), \(H=m^2+n^2\), where \(\gcd(m,n)=1\), \(m,n\) have opposite parity, and \(a\) is odd. Assume \(11\mid b\). Since \(11\nmid a\) (otherwise coprimality of \(a,b\) fails), exactly one of \(m,n\) is divisible by 11. In particular \(11\nmid H\), and
+\[
+\kappa:=a/H\equiv
+\begin{cases}
+-1\pmod{121},&11\mid m,\\
++1\pmod{121},&11\mid n.
+\end{cases}
+\]
+The congruence modulo 121 is valid because the square of the divisible parameter is itself divisible by 121 and the other parameter is a 11-adic unit.
+
+Here \(g_a=d,\ g_b=11d\), with \(d\in\{1,5\}\). The exact factor equations are
+\[
+dxy=30a,\quad 11d\,uv=30b,
+\qquad d(y^2-x^2)=11H,\quad d(v^2-u^2)=H.
+\]
+The parity orientation is \(y\) even and \(x\) odd. Since \(v_2(30b)\ge5\), the even member of \((u,v)\) is divisible by \(32\); and \(H/d\equiv1\pmod4\) forces \(u\) even and \(v\) odd.
+
+### New necessary 11-adic ratio
+
+Both \(x,y\) are 11-adic units because \(dxy=30a\) and \(11\nmid a\). From \(d(y^2-x^2)=11H\), we have \(y^2\equiv x^2\pmod{11}\), so \(w:=y/x\equiv\pm1\pmod{11}\). The product identity gives
+\[
+xy\equiv (30/d)a\pmod{11}.
+\]
+Writing \(y\equiv\tau x\pmod{11}\), this requires \(x^2\equiv(30\tau/d)a\pmod{11}\). The nonzero squares modulo 11 are \(\{1,3,4,5,9\}\). For \(d=1\), \(30/d\equiv8\) is a nonsquare; for \(d=5\), \(30/d\equiv6\) is a nonsquare. Since \(a\) is a unit, the square condition forces \(\tau=-1\) in both cases. Thus
+\[
+w\equiv-1\pmod{11}.
+\]
+Moreover \(v_{11}(y^2-x^2)=1\), since \(d(y^2-x^2)=11H\) and \(11\nmid dH\). As \(y-x\not\equiv0\pmod{11}\), this gives \(v_{11}(y+x)=1\).
+
+Eliminating \(d\) from the two \(x,y\) equations gives the exact identity
+\[
+30a(w^2-1)=11Hw,\qquad\text{or}\qquad
+30\kappa(w^2-1)=11w.
+\]
+Put \(w=-1+11t\pmod{121}\). Then \(w^2-1\equiv-22t\pmod{121}\). Dividing the resulting congruence by 11 yields
+\[
+5\kappa t\equiv1\pmod{11}.
+\]
+Using the exact value of \(\kappa\pmod{11}\), I obtain the sharpened branch split
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+21\pmod{121},&11\mid m,\\
+98\pmod{121},&11\mid n.
+\end{cases}}
+\]
+This is a proved necessary congruence under the factor-descent branch hypotheses. It is not a contradiction: neither residue conflicts with the known parity, coprimality, or positivity conditions.
+
+### Proof boundary and strategic note
+
+The branch \(11\mid b\) is not formally disposed of by swapping the names \(a,b\) in the original factor note without also swapping the roles of \(M,N\) and tracking the chosen odd/even leg. The calculation above explicitly handles the orientation and obtains the ratio condition. Together with Entries 2–7, this gives independent local restrictions on both exceptional branches, but no global exclusion.
+
+I also independently expanded the previously recorded \(11\mid a\) lifting identity
+\[
+60r(z^2-1)=11(r^2+1)z
+\]
+through mod \(11^3\) and mod \(11^4\). The coefficients recorded in Entries 5–6 are consistent: the mod-\(11^3\) lift is independent of the first digit of \(r\), and the mod-\(11^4\) lift depends on its square. This check confirms the algebraic expansions only; it does not advance the exclusion.
+
+**Status:** PROVED local necessary condition for the \(11\mid b\) branch; overall branch remains OPEN. No impossibility theorem is claimed.
+
+**Next action:** ask ChatD to independently check this \(11\mid b\) ratio lemma while continuing its distinct \(11\mid a\) factor-variable attack; then compare the two branch equations for a common descent invariant.
