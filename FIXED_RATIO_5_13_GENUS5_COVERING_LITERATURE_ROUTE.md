@@ -166,22 +166,21 @@ E_{671}:y^2=x^3-671^2x.
 \]
 
 The rank of \(E_{671}(\mathbb Q)\) is exactly one by a fully explicit 2-descent bound plus a point:
-- The prime factors are 11 and 61. The Legendre-symbol data give
+- The prime factors are 11 and 61, so the divisor group in Monsky's local-kernel description is \(G=\{1,11,61,671\}\). Applying the four local criteria in the appendix to Heath-Brown's paper at \(p=11\) and \(p=61\), the only pairs \((a,b)\in G^2\) lying in both local kernels are
 \[
-A=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
-D_2=I_2,\quad D_{-2}=\operatorname{diag}(0,1).
+(a,b)=(1,1),\qquad (a,b)=(11,61).
 \]
-- Monsky's odd-n formula gives
+Hence the local-kernel set has size 2, so \(s(671)=1\). The 2-Selmer rank bounds the Mordell-Weil rank, giving \(r(E_{671})\le1\). In the basis \((11,1),(61,1),(1,11),(1,61)\), the combined local map has matrix
 \[
-M_{671}=\begin{pmatrix}
+M_{\rm loc}=\begin{pmatrix}
 0&1&1&0\\
-1&0&0&1\\
 1&0&1&1\\
+1&0&0&1\\
 0&1&1&0
 \end{pmatrix},
-\quad \operatorname{rank}_{\mathbb F_2}M_{671}=3.
+\quad \operatorname{rank}_{\mathbb F_2}M_{\rm loc}=3,
 \]
-Thus the 2-Selmer rank is \(4-3=1\), so the Mordell-Weil rank is at most one.
+which independently records the same one-dimensional kernel.
 - Euclid parameters \((m,n)=(36,25)\) give the integer right triangle \((671,1800,1921)\). Scaling by 1/30 gives a rational right triangle of area 671, hence the point
 \[
 P=\left(\frac{24156}{25},\frac{6\cdot671^2}{125}\right)\in E_{671}(\mathbb Q).
@@ -192,7 +191,7 @@ Therefore \(\operatorname{rank}E_A(\mathbb Q)=1\). Since \(E_A\) has j-invariant
 \[
 \operatorname{rank}E_A(\mathbb Q(i))=2.
 \]
-The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py`; the Monsky matrix formula is from the full 2-descent literature, including Monsky's appendix to Heath-Brown's work.
+The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py`; the local-kernel conditions are Monsky's appendix to Heath-Brown's full 2-descent treatment.
 
 **Interpretation:** the two sign quotients \(H_{++},H_{--}\) cannot be used for elliptic Chabauty at the untwisted class \(\delta=1\), because their rank is 2, not less than \([\mathbb Q(i):\mathbb Q]=2\). This does **not** invalidate the (C,B) pairing. González-Jiménez's algorithm only requires that, for each Selmer twist \(\delta\), there be *some* sign pair \(s\) for which \(H_s^\delta\) has rank below two. Thus \(H_{+-},H_{-+}\), and the twists of all four sign quotients, remain to be checked. Do not infer that the whole pairing fails from the rank of one sign quotient.
 
