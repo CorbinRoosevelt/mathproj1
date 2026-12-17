@@ -1,6 +1,3 @@
-## M-215 — fixed 11/61 edge/body-diagonal ratio
-- [Exact Diophantine reduction and local support condition](../M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
-
 ## M-214 — fixed 7/25 edge/body-diagonal ratio candidate
 - [Proof and evidence boundary](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md) — rational circle parametrization, linked points on \(Y^2=X(X-49)(X+625)\), CPS height reduction, torsion-translation elimination, and bounded exact point-pair search. Full-MW Magma replay remains pending.
 - [Exact rational audit](../scripts/m214_fixed_7_25_exact_audit.py) — verifies height constants, the exact height lower bound, equal-index discriminants, and 4,096 bounded configurations using rational arithmetic.
@@ -1178,6 +1175,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Dual 2-isogeny local Kummer analysis
 - [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p\nmid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
+## Fixed ratio 11/61 exceptional case
+- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
+
 ## Fixed ratio 11/61 exceptional case
 - [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
 
