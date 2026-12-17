@@ -146,7 +146,20 @@ Using prime-to-(p) injectivity at these three primes shows that every rational t
 
 All substitutions, group additions, and point counts are checked in [the explicit-point script](scripts/5_13_D0_explicit_nontorsion_point.py).
 
-## 6. Scope
+## 6. Direct model for the quartic
+
+The quartic is itself birational to
+\[
+G:y^2=(x-6305)(x+3104)(x-2080),
+\]
+under
+\[
+x=-\frac{403520}{\rho-32},\quad
+y=-\frac{201760z_0}{(\rho-32)^2}.
+\]
+This is the dual curve (E') after the translation (x'=x-6305). In particular (operatorname{Jac}(D_0)cong E') over (mathbb Q), and the target interval (0<\rho<32) is exactly (x>12610). The full inverse and an explicit interval-point sieve are recorded in [the direct-model note](5_13_D0_EXPLICIT_NONTORSION_POINT.md).
+
+## 7. Scope
 
 This determines the rank of the auxiliary genus-one curve \(D_0\). It does **not** determine \(D_0(\mathbb Q)\), nor the rational points on the simultaneous cover with
 \[
