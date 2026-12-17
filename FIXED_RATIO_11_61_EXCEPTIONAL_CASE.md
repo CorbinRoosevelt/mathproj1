@@ -1,7 +1,7 @@
 # Fixed ratio 11/61 — exact reduction and local support condition
 
 **Date:** 2026-12-16  
-**Status:** fixed-ratio nonexistence proved by the elementary parity contradiction in §22. The exact Diophantine reduction is in §2.  
+**Status:** exact Diophantine reduction and local condition proved; nonexistence remains open. The former §22 parity argument is withdrawn because of a false factorization.  
 **Scope:** one fixed edge/body-diagonal ratio only.
 
 ## 1. Target
@@ -608,43 +608,24 @@ for each of the three kernels. The optional sixth step is the documented 8-desce
 \]
 
 
-## 22. Elementary parity contradiction: the (11/61) case is impossible
+## 22. Audit correction: the former parity contradiction is invalid
 
-The elliptic-curve descent above is unnecessary for the final exclusion. The reduced integer system (R) already contains a short parity contradiction.
+The former version of this section claimed that (R) has no positive integer solutions. That claim is withdrawn.
 
-**Theorem.** There is no positive integer solution of (R). Consequently no perfect cuboid has an edge-to-space-diagonal ratio of (11/61).
+The argument asserted
+\[
+3721=121\cdot31.
+\]
+This is an arithmetic error:
+\[
+3721=61^2,\qquad 121\cdot31=3751.
+\]
+Therefore the equations
+\[
+M^2=3721a^2+121b^2,\qquad N^2=121a^2+3721b^2
+\]
+do **not** imply (11\mid M,N). The integers (M/11,N/11) were not justified, so the subsequent sum-of-squares modulo (16) argument does not apply.
 
-**Proof.** Since (gcd(a,b)=1) and (a^2+b^2=H^2), the Pythagorean triple is primitive. Its legs have opposite parity and (H) is odd. Interchange (a,b), if necessary, so that (a) is odd and (b) is even.
+The exact reduction (R) in §2 and the local necessary condition (399\mid ab) in the earlier sections are unaffected. They do not, however, prove nonexistence.
 
-The last two equations of (R) read
-[
-M^2=121(31a^2+b^2),qquad
-N^2=121(a^2+31b^2).
-]
-Thus (121mid M^2,N^2), which implies (11mid M,N). Put (m=M/11) and (n=N/11), both integers. Then
-[
-m^2=31a^2+b^2,qquad n^2=a^2+31b^2.
-]
-Adding and subtracting, and using (a^2+b^2=H^2), gives
-[
-m^2+n^2=32H^2, 	ag{22.1}
-]
-[
-m^2-n^2=30(a^2-b^2). 	ag{22.2}
-]
-
-The right side of (22.1) is divisible by (16). The square residues modulo (16) are (0,1,4,9), and the only way two such residues sum to (0pmod{16}) is (0+0). Hence (4mid m) and (4mid n). Write (m=4r,n=4s), with integers (r,s).
-
-Substitute into (22.2):
-[
-16(r^2-s^2)=30(a^2-b^2),
-]
-so
-[
-8(r^2-s^2)=15(a^2-b^2).
-]
-The left side is divisible by (8). The right side is odd, because (a,b) have opposite parity. Contradiction. (square)
-
-**Conclusion.** The fixed ratio (11/61) is rigorously excluded. This proof uses only the exact reduction (R), elementary divisibility, and square residues modulo (16). It does not depend on the elliptic-curve rank computations, Selmer calculations, Magma, or any unbounded search.
-
-The earlier sections on the genus-five curve and its elliptic quotients remain valid as historical auxiliary analysis, but their rank bottleneck is now superseded for the fixed-ratio existence question by this direct contradiction.
+**Current status:** the (11/61) fixed-ratio problem remains open in this project. The elliptic-curve and Selmer computations recorded earlier are auxiliary; they do not settle the remaining simultaneous-square system.
