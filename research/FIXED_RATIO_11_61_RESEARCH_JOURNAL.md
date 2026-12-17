@@ -1762,3 +1762,57 @@ The full branch-by-branch proof, including the exact quartic map, both 2-isogeny
 **Corrections:** the modulo-\(25\) analysis of \((3,3)\) in Entry 27 was correct but unnecessary; the branch is already impossible because it forces \(3\mid H\). Entry 28's description of \((3,3)\) as the sole unresolved branch is superseded by this entry.
 
 **Next mathematical target:** move to \(5/13\), starting from its exact simultaneous-square system in the ledger; preserve the repository-first workflow and do not use Magma.
+
+
+## Entry 30 — 2026-12-16: begin 5/13 with paired factorization and local support
+
+### Exact system and paired factorization
+
+The \(5/13\) system is
+\[
+U^2+V^2=k^2,\quad
+x^2=169U^2+25V^2,\quad
+y^2=25U^2+169V^2,
+\]
+with \(\gcd(U,V)=1\) and opposite parity. Thus \(k,x,y\) are odd and \(\gcd(U,k)=\gcd(V,k)=1\), \(3\nmid k\).
+
+Factor
+\[
+x^2-25k^2=144U^2,\qquad
+y^2-25k^2=144V^2.
+\]
+The positive half-factors \((x\pm5k)/2\) have product \(36U^2\), and any common odd prime divisor must be \(3\) or \(5\), using \(\gcd(U,k)=1\). Their common squarefree part is \(d\mid15\), giving
+\[
+x=d(r^2+s^2),\quad5k=d(s^2-r^2),\quad6U=drs,
+\]
+with \(r,s\) opposite parity. The second factorization similarly gives
+\[
+y=d'(u^2+v^2),\quad5k=d'(v^2-u^2),\quad6V=d'uv,
+\]
+with \(u,v\) opposite parity and \(d'\mid15\).
+
+Since \(3\nmid k\), neither \(d\) nor \(d'\) can be divisible by \(3\). Since \(U,V\) are coprime, \(d=d'=5\) is impossible. Exactly three squarefree branches remain:
+\[
+(d,d')=(1,1),(1,5),(5,1).
+\]
+These are recorded in FIXED_RATIO_5_13_FACTOR_AUDIT.md. No one of the three branches is yet excluded.
+
+### Finite local support condition
+
+A direct projective residue sieve for the original simultaneous-square system, over every prime \(p\le500\), finds that the unit-unit case \(p\nmid UV\) is impossible at
+\[
+p=3,7,11,19,43,59.
+\]
+The axis cases survive, so exactly one of \(U,V\) is divisible by each such prime. Consequently
+\[
+\boxed{11\,134\,893\mid UV.}
+\]
+The exact standard-library audit is research/scripts/5_13_local_residue_screen.py. This is a necessary support restriction only; it is not a contradiction.
+
+### Closeout
+
+**Proved:** paired factorization; squarefree parameters \(d,d'\mid15\); elimination of 3-divisible factors and the \((5,5)\) branch; the three-branch list; and the finite local support condition \(11\,134\,893\mid UV\).
+
+**Exploratory / unresolved:** all three squarefree branches; the allocation of the six forced primes between \(U,V\); and any global descent.
+
+**Next task:** combine the coprimality of \(U,V\) with the product identities \(6U=drs\), \(6V=d'uv\), and the primitive Euclid parametrization of \(U,V,k\). Track the six forced primes through \(r,s,u,v\) and determine whether the branch \((1,1)\) or either asymmetric branch can be eliminated. No Magma.
