@@ -224,7 +224,7 @@ E_*:\quad y^2=x^3-21553309467x+1215909724566474
 \]
 This common Jacobian is a useful structural compression of the two Gaussian normal forms. It does **not** by itself exclude either case.
 
-### Torsion of the common Jacobian (proved; rank unresolved)
+### Torsion and positive rank of the product-curve Jacobian (proved)
 
 The points
 \[
@@ -242,9 +242,108 @@ The reduction bound therefore shows
 \[
 \boxed{\#E_*(\mathbb Q)_{\rm tors}=8.}
 \]
-No rank is claimed. Determining the rank and the rational points on \(C_I,C_{II}\), then checking whether any can satisfy \(r,s,u,v>0\), is the next global arithmetic task.
+
+There is also a non-torsion point on the isomorphic model
+\[
+E_1:\quad y^2=x(x+625)(x+28561)
+=x^3+29186x^2+17850625x.
+\]
+The isomorphism to \(E_*\) is \(x_*=9x+87558,\ y_*=27y\). The point
+\[
+P_1=(291785,165324510)
+\]
+lies on \(E_1\). Its ordinate factors as
+\[
+165324510=2\cdot3^3\cdot5\cdot13\cdot19\cdot37\cdot67.
+\]
+After the integral short-model change \(X=9x+3\cdot29186,\ Y=27y\), the discriminant is
+\[
+3^{12}\cdot 2^{14}3^45^813^897^2,
+\]
+which has no factors \(19,37,67\). Thus \(Y^2\) does not divide the short-model discriminant, and Lutz--Nagell proves \(P_1\) is non-torsion. Hence
+\[
+\boxed{\operatorname{rank}E_*(\mathbb Q)\ge1.}
+\]
+In particular, the product-only genus-one curves \(C_I,C_{II}\) have infinitely many rational points; the product equation alone cannot give a finite-point obstruction. The separate squarefree equations must be retained.
 
 This is a new exact reduction of the two Gaussian branches to two pairs of square products with gcd supported on \(\{5,13\}\). It is **not yet** a contradiction: neither Case I nor Case II has been eliminated, and the signs/assignment in (4) must be retained in any further descent.
+
+## Retaining both squarefree equations: a second common Jacobian and a local sieve
+
+The product equations above lose the ratio \(e/d\). Retain it. With
+\[
+a=dr^2,\quad L_1=ds^2,\qquad b=eu^2,\quad L_2=ev^2,
+\]
+where \(d,e\in\{1,5,13,65\}\) and \(\gcd(d,e)=1\), the full equations are intersections of two quadrics in \(\mathbb P^3\).
+
+In Case I they are
+\[
+d s^2-81d r^2-\delta65e u^2=0,\qquad
+e v^2-64e u^2+\delta65d r^2=0.
+\tag{8-I}
+\]
+In Case II they are
+\[
+d s^2-d r^2-\delta65e u^2=0,\qquad
+e v^2-5184e u^2+\delta65d r^2=0.
+\tag{8-II}
+\]
+For \(t=\delta65e/d\) and \(q=\delta65d/e\), one has \(tq=4225\). Dividing the two quadrics by \(d,e\), their pencil determinants, up to a nonzero square factor, are
+\[
+f_I(\lambda,\mu)=\lambda\mu(-81\lambda+q\mu)(-t\lambda-64\mu),
+\]
+\[
+f_{II}(\lambda,\mu)=\lambda\mu(-\lambda+q\mu)(-t\lambda-5184\mu).
+\]
+Expanding either quartic gives coefficients \((0,B_1,959,D_1,0)\), with
+\[
+B_1D_1=-5184tq=-5184\cdot4225.
+\]
+Therefore both binary quartics have the same invariants
+\[
+I=66626881,\qquad J=-190803562558.
+\]
+Their common Jacobian is
+\[
+E_0:\quad y^2=x^3-1798925787x+514? 
+\]
+or, after the rational scaling \(x_*=9x+40902,\ y_*=27y\), the simpler integral model
+\[
+\boxed{E_0:\quad y^2=x(x+65^2)(x+97^2).}
+\]
+The displayed factorization is the convenient model; the pencil invariants above are the exact common-Jacobian calculation. The rank of \(E_0\) is not determined here.
+
+The torsion subgroup of \(E_0(\mathbb Q)\) is exactly of order \(8\). The point
+\[
+P_0=(6305,1021410)
+\]
+lies on \(E_0\) and doubles to \((0,0)\). Along with the three nonzero rational 2-torsion points and \(O\), this gives eight distinct torsion points. The discriminant is
+\[
+2^{16}3^85^413^497^4,
+\]
+so \(7,11\) are good primes; direct counts give
+\[
+\#E_0(\mathbb F_7)=\#E_0(\mathbb F_{11})=8.
+\]
+Reduction bounds the rational torsion by \(8\), proving the claim. No rank assertion is made.
+
+### Finite local elimination among the squarefree pairs (computationally verified)
+
+For each of the nine ordered coprime pairs
+\[
+(d,e)\in\{(1,1),(1,5),(1,13),(1,65),(5,1),(5,13),(13,1),(13,5),(65,1)\}
+\]
+and both signs \(\delta\), I tested the full projective two-quadric system (8-I) and (8-II). A \(p\)-adic point would give a primitive projective solution; because \(d,e\) are squarefree, \(r,u\) cannot both be divisible by \(p\), so the two charts \(r=1\) and \(u=1\) are exhaustive.
+
+Exact residue enumeration modulo \(2^5=32\) and \(97^2=9409\) shows that, for **each** of the two cases and **each** sign, the four pairs
+\[
+(1,5),\ (1,13),\ (5,1),\ (13,1)
+\]
+have no projective solution at either modulus. Thus only
+\[
+\boxed{(d,e)\in\{(1,1),(1,65),(5,13),(13,5),(65,1)\}}
+\]
+survive these two local tests. Reproducible standard-library enumeration: research/scripts/5_13_squarefree_cover_local_sieve.py. This is a finite local exclusion only; the five surviving pairs remain unresolved.
 
 ## Audit scope and next task
 
