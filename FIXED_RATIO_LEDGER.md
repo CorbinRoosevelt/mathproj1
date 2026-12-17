@@ -290,7 +290,17 @@ t,\quad 1+t,\quad 3721t+121,\quad 121t+3721
 \]
 must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty intersection for each of the three primes; the full sets and calculations are recorded in [the attached derivation](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md). Since \(\gcd(a,b)=1\), the divisibility by each prime is assigned to exactly one leg. This is a necessary condition only.
 
-**Status:** exact reduction and local support condition proved; exclusion of all positive solutions remains open. No elliptic-curve rank computation or complete rational-point classification is claimed.
+A necessary local 2-isogeny descent sieve on the three elliptic Jacobian factors, strengthened to primitive projective tests modulo (p^2) for every prime (p\le199), gives
+[
+r(E_{ab})\le2,\qquad r(E_{MN})=1,\qquad r(E_H)\le3,
+]
+and therefore
+[
+5\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le10.
+]
+These are rank bounds from supersets of the global descent images, not exact Selmer groups; only the (E_{MN}) rank is determined exactly by matching its known lower and upper bounds. Full details and reproducible code are in the companion note's §13 and the research journal.
+
+**Status:** exact reduction and local support condition proved; the rank interval is now (5\le\operatorname{rank}J(\mathbb Q)\le10); exclusion of all positive solutions remains open.
 
 
 ## 8. How to extend this ledger
