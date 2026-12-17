@@ -258,7 +258,7 @@ lies on \(E_1\). Its ordinate factors as
 \]
 After the integral short-model change \(X=9x+3\cdot29186,\ Y=27y\), the discriminant is
 \[
-3^{12}\cdot 2^{14}3^45^813^897^2,
+3^{12}\cdot2^{14}\cdot3^4\cdot5^8\cdot13^8\cdot97^2,
 \]
 which has no factors \(19,37,67\). Thus \(Y^2\) does not divide the short-model discriminant, and Lutz--Nagell proves \(P_1\) is non-torsion. Hence
 \[
@@ -324,7 +324,7 @@ lie on \(E_0\), and direct group-law calculation gives
 \]
 Together with the other two nonzero rational 2-torsion points \((-4225,0),(-9409,0)\) and \(O\), these give eight distinct torsion points. The discriminant is
 \[
-2^{16}3^85^413^497^4,
+2^{16}\cdot3^8\cdot5^4\cdot13^4\cdot97^4,
 \]
 so \(7,11\) are good primes; direct counts give
 \[
