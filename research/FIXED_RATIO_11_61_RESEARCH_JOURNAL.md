@@ -1159,3 +1159,49 @@ The full 2-torsion makes it important to compare all three kernel choices rather
 **Errors corrected:** none. The driver is explicitly labelled unrun, so no Magma output is represented as evidence.
 
 **Next concrete task:** execute the driver in Magma, audit all three rank bounds and returned coverings, then pursue the lowest-bound direction and its surviving four-coverings. Do not revert to larger brute-force boxes unless a returned covering supplies a new, mathematically justified search parameter.
+
+
+
+## Entry 18 — 2026-12-16: audit and repair the higher-descent driver; independently replay the exact Selmer certificate
+
+### API audit and correction
+
+The Magma V2.30 handbook specifies that
+`TwoPowerIsogenyDescentRankBound(E,T : ...)` returns three values: a rank upper bound and two sequences of descent data. It also specifies a crucial mode switch: when `ReturnFourCoverings:=true`, the routine performs only the minimum descent sequence needed to produce the 4-coverings; **MaxSteps and Cutoff are ignored**. Thus Entry 17's driver, which combined `MaxSteps:=5` with `ReturnFourCoverings:=true`, did not actually request the advertised five-step rank-bound computation. The script had not been run, so no false numerical result was reported, but its stated intent was mismatched to the API.
+
+Repaired `research/scripts/11_61_eh_higher_2power_magma.m`:
+- the rank-bound calls now leave `ReturnFourCoverings` false;
+- use `MaxSteps:=6`, the documented optional sixth step available when E or its 2-isogenous curve has full rational 2-torsion;
+- use `Cutoff:=0` to prevent early exit at a bound of 0 or 1;
+- retain all three rational 2-torsion kernel choices;
+- print both returned descent-data sequences;
+- document a separate optional `ReturnFourCoverings:=true` call and explicitly warn that it ignores MaxSteps.
+
+This is a correction to the proposed experiment, not a computed descent. Magma is not available in the present execution environment; the corrected driver remains **prepared, not executed**.
+
+### Independent replay of the exact local Selmer certificate
+
+I independently reimplemented the finite arithmetic in `11_61_eh_exact_selmer_local.py` in a separate Python calculation:
+1. regenerated all 128 signed squarefree divisors supported on \(2,3,5,11,17,113\);
+2. enumerated both primitive projective charts modulo \(p^2\) at all seven bad primes;
+3. recovered exactly the same 32 first-isogeny survivors;
+4. checked every listed odd-prime witness for \(d=5,22,110\), including the nonzero \(N\) derivative condition;
+5. recomputed all three 2-adic right-hand sides, valuations \(0,6,4\), and odd parts congruent to 1 modulo 8.
+
+The independent survivor count and set agree exactly with Entry 16 and the repository script. This audits the finite congruence/witness arithmetic. It does not independently prove the surrounding global Selmer argument's good-reduction lemma, and it does not turn Selmer classes into rational points.
+
+### Strategic update
+
+The corrected higher 2-power rank-bound run is the best next machine computation. If it reduces the upper bound from 3 to 1, the known non-torsion point fixes \(r(E_H)=1\), and the three extra isogeny-Selmer cosets are all globally absent. If the bound remains 3, its returned data may still identify a useful 4-covering or Cassels–Tate pairing calculation. If it returns 2, the root number \(-1\) is suggestive but does not unconditionally force odd rank.
+
+### Closeout
+
+**Proved / computationally audited this session:** the corrected interpretation of the Magma API; independent exact reproduction of the 32-class local sieve and all nine odd-prime witnesses plus three 2-adic square witnesses.
+
+**Prepared, not executed:** the corrected three-kernel Magma rank-bound driver.
+
+**Exploratory / unresolved:** exact \(E_H\) rank; global Kummer-image status of classes \(5,22,110\); common-lift problem on the genus-five curve; positive solutions of (R).
+
+**Errors corrected:** Entry 17's script combined incompatible Magma modes; it has been repaired before execution. No descent output was claimed or fabricated.
+
+**Next concrete task:** run the corrected Magma driver with V2.30-1 or later, record the three certified bounds and all returned descent data, and only then select the most informative 4-covering/Cassels–Tate computation.
