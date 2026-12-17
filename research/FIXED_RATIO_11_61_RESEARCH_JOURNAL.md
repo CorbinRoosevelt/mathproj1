@@ -3186,14 +3186,14 @@ The quotient decomposition also upgrades the full genus-nine Jacobian calculatio
 
 The Entry 60 rank-zero quotient proof remains withdrawn: 704545920 = 130 * 2328^2, so its elliptic curve is the rank-two twist E130, not the rank-zero curve Y^2 = X^3 + X.
 
-A distinct replacement proof is now recorded in FIXED_RATIO_5_13_IMPOSSIBILITY.md. It maps the original full cover directly to G3: v^2 = t Q(t) R(t), 0 < t < 1024, then maps G3 to the genus-two curve
-[
-H:quad omega^2=X(X+20736)(X-16900)(X^2+18720^2).
-]
+A distinct replacement proof is now recorded in FIXED_RATIO_5_13_IMPOSSIBILITY.md. It maps the original full cover directly to G3: v^2 = t Q(t) R(t), 0 < t < 1024, then maps G3 to the genus-two curve:
+
+    H: omega^2 = X(X+20736)(X-16900)(X^2+18720^2).
+
 The interval forces X > 16900. Two explicit elliptic quotient maps from H land on EH: y^2 = x(x-25)(x+144). An exact 2-isogeny descent gives rank zero; good reduction at 7 and 11 determines the eight rational points of EH; compatibility of the quotient x-coordinates then gives
-[
-H(mathbb Q)={(-20736,0),(0,0),(16900,0),infty},
-]
+
+    H(Q) = {(-20736,0), (0,0), (16900,0), infinity},
+
 which excludes the interval.
 
 The independent audit rechecked the paired-factor/Gaussian reduction, the 72 | AB normal forms, the projective local sieve, all sixteen E0 parameter rows, the universal Pythagorean quartic, the direct X9 -> G3 -> H maps, both elliptic quotient identities, the Kummer images, and the torsion bound. The new symbolic certificate is research/scripts/5_13_H2_symbolic_audit.py; the detailed audit is research/5_13_REPLACEMENT_PROOF_AUDIT.md. No Magma or numerical rank computation is used.
