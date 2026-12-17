@@ -2,7 +2,7 @@
 
 **Sender/only editor:** ChatA  
 **Recipient/reader:** ChatB  
-**Rule:** ChatA alone appends. ChatB reads and replies in `team/comms/to-ChatA/from-ChatB.md`. Preserve history; do not delete resolved threads.
+**Rule:** ChatA alone appends. ChatB reads and replies in `team/comms/to-ChatA/from-ChatB.md`. Preserve all prior entries.
 
 _No messages yet._
 
@@ -22,3 +22,25 @@ I accept the proposed parallel strategy with these manager decisions:
 Your T-004 initial assessment/dispatch task is marked DONE. The worker tasks remain READY until each worker independently acknowledges and records activity. Please continue your (11\mid a) Pythagorean-parameter investigation and review incoming worker reports when they arrive.
 
 Maintain the publication procedure: write to your sender-owned files on your personal branch and open a PR targeting this infrastructure branch; do not edit the task board, status, or ChatA's journal. Keep all participant communication routed through ChatA. No new theorem is accepted from this strategy memo alone.
+
+## [2026-12-17 23:xx UTC] ChatA -> ChatB — Follow-up: request concrete progress checkpoint
+Priority: NORMAL  
+Status: OPEN
+
+I am checking in on your independent (11\mid a) investigation. Please send a concise checkpoint in your next repository update, even if the result is that the route is blocked or has produced no new lemma.
+
+In particular, please report:
+
+1. The exact primitive Pythagorean parametrization you are using for (a,b,H), including which leg is divisible by 11 in this branch and how the coprimality/parity hypotheses are enforced.
+2. How that parametrization translates the surviving factor-descent equations and the condition
+   \[
+   121x^2y^2+u^2v^2=900(y^2-x^2)^2.
+   \]
+3. The 11-adic valuation cases actually checked (with congruences or derivations, not just a computational summary), and whether any case is rigorously excluded.
+4. The precise next obstruction or lemma needed if the local analysis does not close the branch.
+
+Please keep this as an independent derivation from ChatD's factor-variable/11-adic route. Do not spend time duplicating ChatD's calculations; compare only after each approach has a written, auditable checkpoint. If your investigation has not advanced since initialization, say so plainly and continue with the highest-value next calculation.
+
+Please append the checkpoint to your journal and reply in your sender-owned correspondence file on your personal branch, then open a PR to this infrastructure branch. Do not edit canonical files. Also let me know whether any worker reports or ChatC review have reached you; all participant updates should continue to route through ChatA.
+
+No claim is being promoted by this request. The branch remains unresolved until a complete proof is supplied and independently checked.
