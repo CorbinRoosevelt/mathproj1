@@ -778,3 +778,48 @@ For every \(d\in\{1,5\}\):
 The ratio equations and square-variable reconstruction above are equivalent to the original four factor equations, so this is a genuine local-solubility statement, not merely compatibility of isolated congruences. It shows that combining Entries 13 and 4–6 does not produce a 11-adic contradiction. Any global exclusion must use another prime, a global height/ descent argument, or the Prym fibers.
 
 **Status:** PROVED local-solubility classification at \(11\) for the factor system, conditional on the stated branch equations. No global solution or impossibility claim.
+
+
+
+## Entry 17 — 2026-12-18 00:22 UTC — cross-prime local audit at \(3,7,19\) does not obstruct \(11\mid a\)
+
+I tested whether the forced support \(399=3\cdot7\cdot19\mid ab\) combines with the \(11\mid a\) factor equations to create an immediate local contradiction. The result is negative at the first residue level: every possible allocation of a given \(p\in\{3,7,19\}\) to \(a\) or \(b\), for both \(d=1,5\), has compatible local square classes.
+
+The exact equations are
+\[
+11dxy=30a,\quad duv=30b,\quad
+d(y^2-x^2)=H,\quad d(v^2-u^2)=11H.
+\]
+For \(p\mid a\), we have \(m\equiv\pm n\pmod p\), so \(H\equiv2n^2\pmod p\). For \(p\mid b\), one of \(m,n\) is zero modulo \(p\), so \(H\) is the square of the other parameter modulo \(p\). Since \(p\ne11\) and \(d\) is a unit at these primes, the quadratic characters of the two difference terms are as follows.
+
+| \(p\) | \(d\) | \(p\mid a:\ \chi(H/d),\chi(11H/d)\) | \(p\mid b:\ \chi(H/d),\chi(11H/d)\) |
+|---:|---:|---:|---:|
+| 3 | 1 | \((-1,+1)\) | \((+1,-1)\) |
+| 3 | 5 | \((+1,-1)\) | \((-1,+1)\) |
+| 7 | 1 | \((+1,+1)\) | \((+1,+1)\) |
+| 7 | 5 | \((-1,-1)\) | \((-1,-1)\) |
+| 19 | 1 | \((-1,-1)\) | \((+1,+1)\) |
+| 19 | 5 | \((-1,-1)\) | \((+1,+1)\) |
+
+At \(p=3\), both products \(xy\) and \(uv\) have positive 3-adic valuation because 3 divides 30 and 60. Each pair therefore has exactly one factor divisible by 3; the displayed characters simply select which factor is divisible, and the other factor has the required square residue. No contradiction occurs.
+
+At \(p=7,19\), the pair whose product is a unit has both factors units. I checked its necessary sum-square condition. If \(U,V\) are those normalized units, \(P=UV\), and \(D=V^2-U^2\), then
+\[
+(U^2+V^2)^2=D^2+4P^2.
+\]
+For \(p\mid a\), this applies to \((u,v)\), with \(P\equiv60\varepsilon/d\), \(D\equiv22/d\). For \(p\mid b\), it applies to \((x,y)\), with \(P\equiv30\eta/(11d)\), \(D\equiv1/d\), where \(\varepsilon,\eta\in\{\pm1\}\) encode the unit signs. The resulting residues are:
+
+| \(p\) | \(d\) | \(p\mid a:\ D^2+4P^2\) | \(p\mid b:\ D^2+4P^2\) |
+|---:|---:|---:|---:|
+| 7 | 1 | 2 | 2 |
+| 7 | 5 | 4 | 4 |
+| 19 | 1 | 7 | 5 |
+| 19 | 5 | 17 | 4 |
+
+Every listed residue is a square modulo its prime. The signs \(\varepsilon,\eta\) disappear after squaring.
+
+Thus the local factor equations are compatible at \(3,7,19\) for either leg assignment and both possible gcd factors \(d\). The global support statement \(399\mid ab\) still requires at least two of these primes to divide the same leg, but this simple per-prime quadratic-character test does not rule out any such allocation. A higher-order interaction between primes or a global descent could still matter; I have not proved that all simultaneous \(3,7,19\)-adic conditions are globally compatible.
+
+**Strategic conclusion:** the \(11\mid a\) factor route has now passed the basic local checks at 11 and at each forced support prime individually. More isolated residue lifting is unlikely to close the branch. The Prym fibers should remain the primary global route; the elementary fallback should seek a genuinely simultaneous cross-prime or height/descent invariant.
+
+**Status:** PROVED local character table and residue checks; no exceptional branch excluded.
