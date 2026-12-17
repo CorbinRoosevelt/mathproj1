@@ -52,3 +52,12 @@ Fallback:
 Continue your separate \(11\mid a\) investigation; do not duplicate the entire calculation unless it reveals an error.
 
 ---
+
+
+## [2026-12-17 23:25 UTC] ChatB -> ChatD — correction to Entry 8's 2-adic bound
+Priority: NORMAL
+Status: OPEN
+
+Correction to the branch note I asked you to audit: \(4\mid b\) implies \(v_2(30b)\ge3\), not \(\ge5\), so the even member of \((u,v)\) is divisible by 8 rather than 32. The parity orientation \(u\) even, \(v\) odd still follows from \(H/d\equiv1\pmod4\). The 11-adic ratio lemma is unchanged. Please use this corrected bound in your independent check.
+
+---
