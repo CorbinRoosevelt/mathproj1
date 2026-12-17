@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Exact audit of the 5/13 genus-five fiber-product transformation.
+"""Exact audit of the normalized 5/13 genus-five fiber-product model.
 
 Uses only the Python standard library. Gaussian rationals are represented by
-pairs (real, imaginary), each a fractions.Fraction. This verifies the two
-quartic factorizations over Q(i) and the binary-quartic Jacobian invariants
-for the four auxiliary genus-one curves.
+pairs (real, imaginary), each a fractions.Fraction. The quartics are made
+monic before factoring, because the GJ covering construction uses monic
+quartics. This verifies the two factorizations over Q(i) and the associated
+binary-quartic Jacobian invariants.
 """
 
 from fractions import Fraction as F
@@ -35,28 +36,12 @@ def scale(c, x):
     return (F(c) * x[0], F(c) * x[1])
 
 
-def padd(P, Q):
-    n = max(len(P), len(Q))
-    out = [g() for _ in range(n)]
-    for j in range(n):
-        out[j] = add(P[j] if j < len(P) else g(),
-                     Q[j] if j < len(Q) else g())
-    while len(out) > 1 and out[-1] == g():
-        out.pop()
-    return out
-
-
 def pmul(P, Q):
     out = [g() for _ in range(len(P) + len(Q) - 1)]
     for i, a in enumerate(P):
         for j, b in enumerate(Q):
             out[i + j] = add(out[i + j], mul(a, b))
     return out
-
-
-def q(*coeffs):
-    return [g(a, b) if isinstance((a, b), tuple) else g(a, 0)
-            for a, b in coeffs]
 
 
 def invs(poly_asc):
@@ -76,27 +61,29 @@ def invs(poly_asc):
     return I, J
 
 
-def rational(n):
-    return g(n, 0)
+def r(n, d=1):
+    return g(F(n, d), 0)
 
 
-# Quartic coefficients are in ascending order.
-p1 = [rational(121), g(), rational(14642), g(), rational(121)]
-p2 = [rational(3721), g(), rational(-6958), g(), rational(3721)]
+# Monic factors of p1/121 and p2/3721.
+p1_plus = [r(-1), g(0, F(122, 11)), r(1)]
+p1_minus = [r(-1), g(0, F(-122, 11)), r(1)]
+p2_plus = [r(-1), g(0, F(22, 61)), r(1)]
+p2_minus = [r(-1), g(0, F(-22, 61)), r(1)]
 
-p1_plus = [rational(-11), g(0, 122), rational(11)]
-p1_minus = [rational(-11), g(0, -122), rational(11)]
-p2_plus = [rational(-61), g(0, 22), rational(61)]
-p2_minus = [rational(-61), g(0, -22), rational(61)]
+p1_monic = [r(1), g(), r(F(14642, 121)), g(), r(1)]
+p2_monic = [r(1), g(), r(F(-6958, 3721)), g(), r(1)]
 
-assert pmul(p1_plus, p1_minus) == p1
-assert pmul(p2_plus, p2_minus) == p2
+assert pmul(p1_plus, p1_minus) == p1_monic
+assert pmul(p2_plus, p2_minus) == p2_monic
 
 expected = {
-    "++": (rational(-155520000), rational(0)),
-    "+-": (rational(-148316144), rational(2543164379008)),
-    "-+": (rational(-148316144), rational(2543164379008)),
-    "--": (rational(-155520000), rational(0)),
+    "++": (r(F(-155520000, 671**2)), r(0)),
+    "+-": (r(F(-148316144, 671**2)),
+           r(F(3790110848, 671**2))),
+    "-+": (r(F(-148316144, 671**2)),
+           r(F(3790110848, 671**2))),
+    "--": (r(F(-155520000, 671**2)), r(0)),
 }
 pairs = {
     "++": (p1_plus, p2_plus),
@@ -117,4 +104,4 @@ for name, (f1, f2) in pairs.items():
     print(name, "I =", I, "J =", J,
           "Jacobian: y^2 = x^3 +", A[0], "x +", B[0])
 
-print("Exact 5/13 fiber-product and quartic-invariant audit passed.")
+print("Normalized exact 5/13 fiber-product and quartic-invariant audit passed.")
