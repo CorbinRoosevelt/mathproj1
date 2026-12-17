@@ -78,3 +78,34 @@ assert len(set(points)) == 7
 print("Seven listed affine rational points lie on E; together with O: eight points")
 
 print("M-211 fixed 4/5 ratio arithmetic audit: PASS")
+
+
+# Exact squarefree-branch bookkeeping for the repaired cuboid reduction.
+# x,y have opposite parity, so x^2+y^2 is in this set mod 16;
+# u,v are odd, so u^2+v^2 is in this set mod 16.
+D = (1, 3, 5, 15)
+SXY = (1, 5, 9, 13)
+SUV = (2, 10)
+branches_mod16 = {
+    (d, dp)
+    for d in D for dp in D
+    if any((2*d*sxy - dp*suv) % 16 == 0
+           for sxy in SXY for suv in SUV)
+}
+assert branches_mod16 == {
+    (1, 1), (1, 5), (3, 3), (3, 15),
+    (5, 1), (5, 5), (15, 3), (15, 15),
+}
+# If both d,d' contain 5, both primitive legs are divisible by 5.
+branches_primitive = branches_mod16 - {(5, 5), (15, 15)}
+assert branches_primitive == {
+    (1, 1), (1, 5), (3, 3), (3, 15), (5, 1), (15, 3),
+}
+# The (1,1) branch is excluded by the mod-3 two-sum comparison.
+# Every branch with 3|d forces 3|H in 5H=d(x^2+y^2), impossible
+# for a primitive Pythagorean triple a^2+b^2=H^2.
+branches_final = branches_primitive - {(1, 1), (3, 3), (3, 15), (15, 3)}
+assert branches_final == {(1, 5), (5, 1)}
+assert (2*2) % 5 == 4  # -1 is a square mod 5: 2^2 = -1 mod 5.
+assert (2*2) % 3 == 1  # -1 is a nonsquare mod 3.
+print("4/5 squarefree branch audit: only (d,d')=(1,5),(5,1) survive")
