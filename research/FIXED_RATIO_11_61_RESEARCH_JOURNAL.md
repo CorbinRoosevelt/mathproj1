@@ -2772,3 +2772,70 @@ The genus-two quotient \(C_2\) has genus 2 but Jacobian rank 3, so ordinary Chab
 ### Files added or updated
 
 Added research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md and research/scripts/5_13_elliptic_factor_2isogeny_descent.py. Updated research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md, research/5_13_FULL_COVER_E0_AND_GENUS5.md, research/STATUS.md, research/CLAIM_LEDGER.md, FIXED_RATIO_LEDGER.md, README.md, and research/FILE_CATALOG.md to record the exact rank 3 and the new next task.
+
+
+## Entry 52 — Square-coordinate descent on the 5/13 genus-two quotient
+
+**Date:** 2026-12-17
+
+### Exact denominator/squareclass argument
+
+For
+\[
+C_2:\quad v^2=\tau((\tau-5184)^4+18720^2\tau^2),
+\]
+write a nonzero rational \(\tau=m/n\) in lowest terms, \(n>0\), and put
+\[
+Q_h=(m-5184n)^4+18720^2m^2n^2.
+\]
+Then
+\[
+(n^3v)^2=mnQ_h\in\mathbb Z.
+\]
+The two exact gcd identities are
+\[
+\gcd(n,Q_h)=\gcd(n,m^4)=1,\qquad
+\gcd(m,Q_h)=\gcd(m,5184^4).
+\]
+Thus \(n\) is a square and the squarefree part \(d\) of \(m\) is supported on the primes dividing \(5184=2^6 3^4\):
+\[
+n=s^2,\quad m=dr^2,\quad d\in\{1,2,3,6\}.
+\]
+After removing the square factor \(r^2s^2\), the curve equation implies
+\[
+(\tau-5184)^4+18720^2\tau^2=d w^2.
+\]
+
+For \(d=3,6\), the left side is \(A^2+B^2\) with \(A=(\tau-5184)^2\), \(B=18720\tau\). Since neither 3 nor 6 is a sum of two rational squares (the prime 3 has odd valuation), these cases are impossible.
+
+For \(d=2\), the quartic twist has no \(\mathbb Q_5\)-point. If \(\tau\in\mathbb Z_5\) and \(\tau\not\equiv4\pmod5\), then \(Q(\tau)/2\equiv(\tau-4)^4/2\pmod5\), a nonsquare. If \(\tau=4+5h\), then
+\[
+Q(\tau)=25\{25(h-1036)^4+3744^2(4+5h)^2\},
+\]
+and the bracket is \(1\bmod5\), so after removing the square factor \(25\) the unit part divided by 2 is \(3\bmod5\), again a nonsquare. If \(v_5(\tau)<0\), put \(t=1/\tau\in5\mathbb Z_5\); then \(Q(\tau)/\tau^4=(1-5184t)^4+18720^2t^2\equiv1\pmod5\), and division by 2 is again nonsquare. Thus d=2 is excluded.
+
+Only d=1 remains, proving the exact statement
+\[
+\boxed{\tau\in\mathbb Q^2\quad\text{for every rational point of }C_2.}
+\]
+The boundary point \(\tau=0\) is already a square. For a positive point, write \(\tau=\rho^2\); the interval \(0<\tau<1024\) becomes \(0<\rho<32\). The point lifts to the genus-three curve
+\[
+D:\quad z^2=(\rho^2-5184)^4+18720^2\rho^4.
+\]
+
+### Extra C5 discriminant condition
+
+For a point arising from C5, \(\tau=x+6305^2/x+13634\). Since \(\tau=\rho^2\), rationality of x forces the discriminant
+\[
+(\rho^2-13634)^2-4\cdot6305^2
+=(\rho^2-1024)(\rho^2-26244)
+\]
+to be a rational square. Thus every original solution also maps to
+\[
+D_0:\quad z_0^2=(\rho^2-32^2)(\rho^2-162^2),\quad0<\rho<32.
+\]
+The exact algebra/residue audit is research/scripts/5_13_c2_square_numerator_descent.py; the proof and the relation to C5 are in research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md.
+
+### Consequence and next task
+
+This is a genuine global descent on C2, but it does not determine the rational points on D or the simultaneous D,D0 cover, and it does not prove the C5/X9 lift impossible. The next task is to determine rational points on the simultaneous D,D0 cover in \(0<\rho<32\), then impose the original primitive gcd and forced-support conditions. The 5/13 problem remains open.
