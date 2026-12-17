@@ -1468,3 +1468,74 @@ The user wants research turns used primarily for substantive work in the reposit
 **Mathematical result:** none; this entry records process only.
 
 **Next concrete task:** resume the mathematical queue from Entry 22, but first independently audit the 3/5 elliptic-descent step that claims the dual 2-isogeny descent image is exactly {1}. The real-locus argument alone only restricts the image to positive squareclasses; it does not by itself exclude the class 2. Do not treat the 3/5 impossibility claim as established until this gap is repaired or the proof is replaced. Then continue with the 4/5 exceptional system.
+
+
+## Entry 24 — 2026-12-16: repair and independently audit the 3/5 proof
+
+### Audit findings against Entry 22
+
+Entry 22's elliptic reduction contained two real gaps, so its original proof as written was not valid:
+
+1. It asserted that \(5H\equiv5\pmod8\) merely because \(H\) is odd. That is false: an odd \(H\) can occupy any odd residue class modulo \(8\). Consequently the first factorization did not, by itself, force its squarefree part to be \(5\).
+2. On the dual 2-isogenous curve \(E':y^2=x(x-4)(x-64)\), the real-locus argument only implies that the descent class is positive. Since \(256\) has squarefree divisor classes \(1,2\), it did not exclude class \(2\).
+
+Both gaps have now been repaired, not assumed away.
+
+### Correct two-factor branch analysis
+
+With \(a\) odd, \(b\) even, both factorizations give
+\[
+b=e xy,\quad 5H=e(x^2+4y^2),\qquad
+a=e'uv,\quad 5H=e'(u^2+4v^2),
+\]
+where \(e,e'\in\{1,5\}\), \(x,u\) are odd, \(y\) is even, and \(u,v\) are odd.
+
+The four formal branch pairs reduce as follows:
+
+- \((e,e')=(1,1)\) is impossible modulo \(8\): the first sum gives \(H\equiv5\pmod8\), while the second gives \(H\equiv1\pmod8\).
+- \((e,e')=(5,5)\) makes both \(a,b\) divisible by \(5\), contrary to primitivity.
+- Thus exactly \((5,1)\) or \((1,5)\) occurs.
+
+For \((5,1)\), \(a^2=(x^2-y^2)(x^2-16y^2)\); the gcd and modulo-\(8\) argument forces both factors to be squares. For \((1,5)\), the symmetric identity is \(b^2=(u^2-v^2)(u^2-16v^2)\); here \(u,v\) are odd, the second factor is \(1\pmod8\), and the same gcd/squarefree argument forces both factors to be squares. Thus **both** surviving branches yield \(R>S>0\) and
+\[
+(R-S)(R+S)=15h^2,\qquad z^2=R^2+h^2,
+\]
+with positive integers \(z,h\). Setting \(t=(R-S)/h\) gives a rational point with \(X=t^2>0\) on
+\[
+E:Y^2=X(X+9)(X+25).
+\]
+
+### Correct dual descent
+
+On \(E'\), real points have \(x\ge0\), so the only possible descent squareclasses are \(1,2\). For class \(2\), the covering quartic is
+\[
+Z^2=2U^4-68U^2V^2+128V^4.
+\]
+For every primitive projective pair \((U:V)\in\mathbb P^1(\mathbb F_3)\), the right side is \(2\pmod3\): the coefficients reduce to \(2,1,2\), and every nonzero fourth power is \(1\). Since \(2\) is a nonsquare modulo \(3\), class \(2\) is impossible. Hence the dual image really is \(\{1\}\).
+
+### Independent arithmetic audit
+
+I separately checked:
+- both branch identities by expansion;
+- the gcd supports and the parity of the squarefree parts in each branch;
+- all opposite-parity residues modulo \(8\) for \(d=\pm3,\pm5\);
+- the full modulo-\(64\) residue sets in the odd/odd case: \(48\) for \(d=3,-5\), and \(\{20,52\}\) for \(d=-3,5\), none square modulo \(64\);
+- the dual class-\(2\) obstruction at every primitive projective pair modulo \(3\);
+- the curve discriminant \(2^{12}3^45^4\), and the point counts \(\#E(\mathbb F_7)=\#E(\mathbb F_{11})=8\);
+- direct substitution of the eight listed rational points.
+
+The rank formula then gives \(|\alpha_E|=4\), \(|\alpha_{E'}|=1\), hence rank zero. The reduction bound gives at most eight rational torsion points, and the eight explicit points exhaust \(E(\mathbb Q)\). None has a positive square \(x\)-coordinate. The original cuboid is impossible.
+
+### Repository disposition
+
+The complete proof has been rewritten in FIXED_RATIO_3_5_IMPOSSIBILITY.md with both branches and the missing dual-class obstruction. The central FIXED_RATIO_LEDGER.md, research/STATUS.md, research/FILE_CATALOG.md, and README.md have been synchronized; the README's old 4/5 claim was also corrected to withdrawn. The repository index still needs refreshing after the file updates.
+
+### Closeout
+
+**Proved:** no perfect cuboid has edge/body-diagonal ratio \(3/5\), subject to the standard 2-isogeny descent theorem stated and applied in the proof.
+
+**Errors corrected:** Entry 22's single-branch inference from oddness of \(H\), and its incomplete dual descent. Both were genuine gaps. The revised proof no longer uses either inference.
+
+**Independent checks:** exact branch algebra, all stated local residue calculations, finite-field counts, and the rational-point list were rechecked separately.
+
+**Next concrete task:** refresh and verify the repository's exact path/blob/size index, then continue with the open \(4/5\) system using the same audit standard.
