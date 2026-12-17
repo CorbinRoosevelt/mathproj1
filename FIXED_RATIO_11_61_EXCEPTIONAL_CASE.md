@@ -292,3 +292,34 @@ end{array}
 These are the exact double-cover lifting conditions (zero permitted on the boundary). A positive point on (C) must satisfy all five simultaneously. This is the remaining compatibility obstruction; separate rational-point lists on the elliptic quotients do not settle it.
 
 No exact elliptic ranks, complete rational-point lists, or global nonexistence proof are claimed in this note.
+
+
+## 10. Exact torsion subgroup of the remaining quotient Jacobian
+
+For
+[
+E_H:y^2=x(x-14641)(x+13831200),
+]
+the point (P=(464882,1729825922)) lies on the curve and has
+[
+2P=(14641,0).
+]
+The point (Q=(0,0)) is independent 2-torsion. Thus (E_H(mathbb Q)_{m tors}) contains (mathbb Z/4	imesmathbb Z/2), of order 8.
+
+The displayed model has discriminant
+[
+2^{14}3^4 5^4 11^8 17^2 61^8 113^2.
+]
+Exact counts at good primes are:
+[
+egin{array}{c|rrrrrr}
+p&7&13&19&23&29&31\hline
+#E_H(mathbb F_p)&8&16&16&16&32&40.
+end{array}
+]
+For every prime (ell), two primes from this list different from (ell) can be chosen so that the gcd of their group orders is 8. Prime-to-(p) injectivity of reduction bounds each (ell)-primary torsion subgroup by 8; hence the total torsion order divides 8. Therefore
+[
+oxed{E_H(mathbb Q)_{m tors}congmathbb Z/4mathbb Z	imesmathbb Z/2mathbb Z.}
+]
+
+This does not determine the rank. If the rank were zero, the rational points on (D_H) would consist only of its eight torsion points, which are precisely the expected axis-boundary points; that would rule out a positive solution of (R). But no rank-zero claim is made until a descent certifies it.
