@@ -1249,3 +1249,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - [Stoll 90-model field screen](scripts/5_13_stoll_field_screen.py) — exact conic-radical squareclasses and fundamental discriminants for all 60 Case-1 and 30 Case-2 models; finds 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)).
 - [Rational Stoll genus-one quotients](scripts/5_13_stoll_rational_quotients.py) — exact conic parametrizations, gamma twists, binary quartics, invariants I,J, and 12 distinct Jacobian j-invariants for all 22 rational-field models.
+
+
+## 5/13 Stoll handoff — 2026-12-17
+- [Research journal Entry 48](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — authoritative next-run handoff, operating expectations, proof-status boundaries, exact start instructions, and corrected dependency order: quotient maps/Kummer functions and compatible Selmer images before any Prym rank computations.
