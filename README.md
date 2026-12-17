@@ -657,3 +657,8 @@ The next 5/13 branch now follows Stoll's full Prym covering collection rather th
 
 
 The Stoll Prym route now has an exact field screen for all 90 genus-one models and exact quartics/Jacobians for the 22 rational-field models. See the research catalog for scripts and the journal for the discriminant distribution.
+
+
+## Fixed ratio 5/13 — explicit point on the discriminant quartic
+
+The rank-one auxiliary quartic (D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)) now has an explicit non-torsion rational point, with a reduction-based non-torsion certificate. The point lies outside the required interval (0<\rho<32), so it is a structural milestone rather than an impossibility proof. See [the derivation](research/5_13_D0_EXPLICIT_NONTORSION_POINT.md) and [exact script](research/scripts/5_13_D0_explicit_nontorsion_point.py).
