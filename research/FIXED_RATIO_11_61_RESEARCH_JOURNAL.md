@@ -2664,3 +2664,60 @@ The explicit factorization, squarefreeness checks, and genus-nine V4 fiber produ
 Read and cross-checked: M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md; FIXED_RATIO_5_13_FACTOR_AUDIT.md; FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md; FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md; research/STATUS.md; research/FILE_CATALOG.md; research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md; FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md; the existing 5_13 Stoll scripts and E0/local-sieve scripts.
 
 Added: research/5_13_FULL_COVER_E0_AND_GENUS5.md; research/scripts/5_13_full_cover_E0_maps.py. Removed the two transient files that had incorrectly been added under the 5_13 Stoll label. The exact map script checks all sixteen maps, inverse identities, Kummer translation, positivity endpoints, the universal quartic coefficient, and squarefreeness/genus of C3 and C5.
+
+
+## Entry 50 — Genus-two quotient of the corrected 5/13 genus-five curve
+
+**Date:** 2026-12-17
+
+### Exact quotient derivation
+
+Starting from the corrected 5/13 genus-five quotient C5 in research/5_13_FULL_COVER_E0_AND_GENUS5.md, set
+\[
+c=6305^2=4225\cdot9409,\quad u=x+c/x,\quad
+\tau=u+13634,\quad v=V/x^3.
+\]
+The identities \(f=x^2(u+13634)\) and \(\mathscr D=x(u+8450)\) transform C5 into
+\[
+C_2:\quad v^2=\tau((\tau-5184)^4+18720^2\tau^2).
+\]
+This is a squarefree degree-five genus-two model. The positive region maps exactly to \(0<\tau<1024,\ v<0\); the upper boundary point is \((1024,-826408960)\).
+
+The curve has the reciprocal involution
+\[
+(\tau,v)\mapsto(5184^2/\tau,5184^3v/\tau^3).
+\]
+With \(s=\tau+5184^2/\tau\), the two degree-two elliptic quotient maps are
+\[
+w_+=v(\tau+5184)/\tau^2,\qquad
+w_-=v(\tau-5184)/\tau^2,
+\]
+giving
+\[
+E_+:\ w_+^2=(s+10368)((s-10368)^2+18720^2),
+\]
+\[
+E_-:\ w_-^2=(s-10368)((s-10368)^2+18720^2).
+\]
+Thus \(J(C_2)\) is isogenous to \(E_+\times E_-\). In Weierstrass form,
+\[
+E_+:\ y^2=x(x^2-41472x+780420096),\qquad
+E_-:\ y^2=x^3+18720^2x.
+\]
+The latter is the 2-isogenous curve to \(E_{65}:y^2=x^3-9360^2x\).
+
+### Exact rank lower bounds
+
+The endpoint \((\tau,v)=(1024,-826408960)\) maps to \((37636,-4892680)\) on \(E_+\) and \((16900,3278600)\) on \(E_-\). The E+ point reduces at the good prime 23 to order 14. By Mazur's theorem and injectivity of reduction on rational torsion at 23, it is non-torsion, so rank E+ is at least one.
+
+The standard congruent-number model \(y^2=x^3-65^2x\) has point (169,2028). Its reductions at good primes 23 and 29 have orders 3 and 10, so it is non-torsion (again using Mazur and injectivity). Hence E65, and therefore its 2-isogenous curve E-, has positive rank. The j-invariant of E+ is \(26902916593344/374036212225\), a rational non-integer, while E- has j=1728; they are non-isogenous. It follows that
+\[
+\operatorname{rank}J(C_2)(\mathbb Q)\ge2.
+\]
+The exact audit is research/scripts/5_13_genus2_quotient_audit.py; the derivation and real-region constraints are in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md.
+
+### Consequence and next task
+
+The genus-two quotient is a necessary image of a 5/13 solution, not an equivalent model: a C2 rational point need not lift to C5. Since its Jacobian rank is already at least the genus, ordinary Chabauty on C2 is unavailable. Quadratic Chabauty, a Mordell--Weil sieve, or a stronger descent/lifting argument is needed. The exact ranks of E+, E-, J(C2), J(C3), and J(C5), and the rational points in the positive interval, remain unknown. 5/13 remains unsolved.
+
+Next concrete task: compute exact 2-isogeny descents for E+ and E- and determine their Mordell--Weil groups; then exploit the two simultaneous elliptic quotient maps to determine C2 rational points in \(0<\tau<1024\). Retain the C5/X9 lifting and original primitive-support conditions.
