@@ -464,3 +464,25 @@ For each candidate \(d\), a bounded exact search of the covering quartic
 N^2=dU^4+13816559U^2V^2+\frac{-202502599200}{d}V^4
 \]
 over coprime nonnegative integers \(U,V\le1000\) found no solution. This is exploratory finite evidence only; it does not exclude rational points with larger primitive coordinates and does not improve the rank interval \([7,9]\).
+
+
+
+## 16. Extended \(E_H\) prime-square and covering searches
+
+The three rational points
+\[
+(0,0),\quad (464882,1729825922),\quad(-116875,459131750)
+\]
+give descent classes \(-3842,3842,-187\), respectively. These generate the known eight-element subgroup
+\[
+\{1,-1,3842,-3842,187,-187,2486,-2486\}
+\subseteq\operatorname{Im}\alpha_{E_H}.
+\]
+
+The primitive projective \(p^2\) sieve was extended to every prime \(p\le2000\). Its 32 survivors are unchanged from the earlier \(p\le199\) calculation. Removing the known eight classes leaves the same 24 candidates listed in §15.
+
+The 24 remaining quartics were searched exactly over coprime nonnegative integers \(0\le U,V\le5000\). No point was found. The computation uses signed 128-bit integer arithmetic and exact square verification. This is only a bounded search and does not establish that any of the quartics is globally insoluble. It does not improve
+\[
+7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
+\]
+The reproducible program is research/scripts/11_61_eh_extended_search.cpp; compile with c++ -O3 -std=c++17. Its defaults are prime limit 2000 and coordinate box 5000.
