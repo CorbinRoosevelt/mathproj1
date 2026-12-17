@@ -88,6 +88,7 @@ torsion_points=[
 ]
 for P in torsion_points[1:]:
     assert on_EH(*P)
+assert len(set(torsion_points))==8
 assert 3600==60**2
 assert -40==-10*2**2
 assert 90==10*3**2
