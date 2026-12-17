@@ -513,3 +513,24 @@ G_0={}&\{\pm1,\pm3842,\pm187,\pm2486\},\\
 Since the Kummer image is a subgroup, membership is constant on each coset. It is therefore enough to decide the three representative classes \(5,22,110\), rather than 24 separate classes. With the dual image trivial, the possible image sizes are \(8,16,32\), giving \(r(E_H)=1,2,3\), respectively.
 
 The three representative quartics were searched over coprime nonnegative integers \(0\le U,V\le10000\); no point was found. This is bounded evidence only. An attempted extension to 20000 timed out and is excluded. The exact rank remains undetermined.
+
+
+
+## 19. Higher prime-power tests on the three representative coverings
+
+The three representatives \(d=5,22,110\) were tested for primitive projective solubility modulo \(p^e\), using both projective charts, at:
+\[
+\begin{array}{c|l}
+p&e\\\hline
+2&7,8,9,10,11,12\\
+3&7,8,9,10\\
+5&7,8\\
+11&5,6\\
+17&5,6\\
+61&4\\
+113&4
+\end{array}
+\]
+All three pass every completed test. These finite congruence checks are necessary conditions only and do not prove \(p\)-adic solubility.
+
+An attempted test at \(61^5=844,596,301\) timed out before producing a result and is excluded. Reproducible source: research/scripts/11_61_eh_local_precision.cpp.
