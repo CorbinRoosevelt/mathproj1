@@ -210,3 +210,45 @@ end{aligned}
 These determinant factorizations are exact input for the next Jacobian-model calculation. They are not, by themselves, a Mordell–Weil computation or a rational-point classification. In particular, no rank, Selmer group, or common-lift obstruction is claimed here.
 
 The five quotient curves are a genuine geometric reduction, but their rational points must be made compatible: rational points on the five quotients separately need not lift to one common point of the genus-five curve.
+
+
+## 8. Explicit Jacobian models of the five elliptic quotients
+
+For a binary quartic (f(s,t)=A s^4+B s^3t+C s^2t^2+D st^3+E t^4), set
+[
+I=12AE-3BD+C^2,qquad
+J=72ACE+9BCD-27AD^2-27B^2E-2C^3.
+]
+The Jacobian model is (y^2=x^3-27Ix-27J). Applying this to the five pencil determinants in §7 (removing the square factor (3600) from the first two) and factoring gives three distinct elliptic Jacobians:
+[
+operatorname{Jac}(D_a)congoperatorname{Jac}(D_b):
+quad y^2=x(x-121)(x+3721);
+]
+[
+operatorname{Jac}(D_H):
+quad y^2=x(x-14641)(x+13831200);
+]
+[
+operatorname{Jac}(D_M)congoperatorname{Jac}(D_N):
+quad y^2=x(x-121)(x+3600).
+]
+The equalities here are equalities of Jacobian models; they do not assert that the corresponding quotient curves have identical chosen embeddings or lifting maps.
+
+There are verified non-torsion points on the first and third models:
+[
+(671,40260)in E_{ab}(mathbb Q),qquad
+(605,35090)in E_{MN}(mathbb Q).
+]
+For the first, translate (x=z-1200) to the short integral model
+[
+y^2=z^3-4770241z+3996289200.
+]
+The point becomes ((1871,40260)), and (40260^2) does not divide (|4A^3+27B^2|=2992297720423150084) (remainder (866263684)). Lutz–Nagell proves it is non-torsion.
+
+For the third, use (X=9x+10437, Y=27y), obtaining
+[
+Y^2=X^3-362076507X+2642079980106.
+]
+The point becomes ((15882,947430)), and (947430^2) does not divide (|4A^3+27B^2|=1396208053837040384160000) (remainder (458951427000)). It too is non-torsion.
+
+Consequently two of the three distinct quotient Jacobians have positive rank. No full rank, Selmer group, complete rational-point list, or common-lift obstruction has yet been computed. This rules out the naive hope that all quotient Jacobians are rank zero; the unresolved arithmetic is the compatibility of points under the degree-two maps from the genus-five curve.
