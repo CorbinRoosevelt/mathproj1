@@ -1188,3 +1188,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 11/61 exceptional case
 - [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
 
+
+
+- [Extended \(E_H\) finite descent audit](scripts/11_61_eh_extended_search.cpp) — exact primitive projective \(p^2\) checks through a configurable prime bound and bounded exact searches of the 24 remaining covering quartics; no global Selmer or non-solubility claim.
