@@ -1,5 +1,3 @@
-## M-215 — exact reduction for the fixed ratio 11/61
-
 **Result.** A perfect cuboid with a chosen edge/body-diagonal ratio \(11/61\) exists if and only if there are positive integers \(a,b,H,M,N\) satisfying
 \[
 a^2+b^2=H^2,\quad
