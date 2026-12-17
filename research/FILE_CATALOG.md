@@ -1242,3 +1242,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Stoll quotient elliptic curves](scripts/5_13_stoll_quotient_curves.py) — exact five quotient models (three Q-isomorphism classes), discriminants, j-invariants, full rational 2-torsion, and all ten nonzero 3x3 pivot minors for the Stoll Prym-covering route.
+
+
+- [Stoll Prym class enumeration](scripts/5_13_stoll_prym_class_enumeration.py) — exact F2 quotient of the ten D_ij classes; verifies 30 represented nonzero classes, 15 in each Prym case, representation multiplicities 1 and 2, the omitted K4 class, and the 60+30=90 genus-one model count.
