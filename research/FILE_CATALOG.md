@@ -1261,3 +1261,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## 5/13 Stoll handoff — 2026-12-17
 - [Research journal Entry 48](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — authoritative next-run handoff, operating expectations, proof-status boundaries, exact start instructions, and corrected dependency order: quotient maps/Kummer functions and compatible Selmer images before any Prym rank computations.
+
+
+## Fixed ratio 5/13 — explicit D0 rational point
+- [Explicit non-torsion point on the discriminant quartic](5_13_D0_EXPLICIT_NONTORSION_POINT.md) — constructs a rational point on (D_0) from the (d=97) dual-descent covering and certifies non-torsion using good reductions at 41, 43, 47.
+- [Exact verification script](scripts/5_13_D0_explicit_nontorsion_point.py) — checks the quartic substitution, dual-isogeny map, reductions, and ([8]P\ne O).
