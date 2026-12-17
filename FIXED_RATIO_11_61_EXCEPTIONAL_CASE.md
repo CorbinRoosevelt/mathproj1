@@ -1,7 +1,7 @@
 # Fixed ratio 11/61 — exact reduction and local support condition
 
 **Date:** 2026-12-16  
-**Status:** exact Diophantine reduction and local condition proved; nonexistence remains open. The former §22 parity argument is withdrawn because of a false factorization.  
+**Status:** exact Diophantine reduction and local conditions proved; the fixed-ratio nonexistence question remains open. The former §22 parity argument was withdrawn; a separate factor-gcd descent now proves the additional necessary condition (11\mid ab), but leaves the (11\mid a) and (11\mid b) branches unresolved. See [the factor-descent note](FIXED_RATIO_11_61_FACTOR_DESCENT.md).
 **Scope:** one fixed edge/body-diagonal ratio only.
 
 ## 1. Target
@@ -128,11 +128,11 @@ must hold.
 
 This is a strict necessary condition for (R). It is **not** a contradiction: for each of these primes, the coordinate-axis cases \(a\equiv0\pmod p\) or \(b\equiv0\pmod p\) survive the local square tests.
 
-## 4. Status: the fixed ratio is excluded
+## 4. Status: the fixed ratio remains open
 
-The exact reduction (R) is not merely a necessary condition: §2 proves it is equivalent to the existence of a cuboid with this ratio. The elementary argument in §22 proves that (R) has no positive integer solutions. Therefore the fixed ratio (11/61) is impossible.
+The exact reduction (R), the local condition \(399\mid ab\), and the factor-gcd descent are valid. The latter proves \(11\mid ab\), hence \(4389\mid ab\), but leaves the two branches \(11\mid a\) and \(11\mid b\) unresolved. See [the factor-gcd descent note](FIXED_RATIO_11_61_FACTOR_DESCENT.md).
 
-The earlier local-support condition (399\mid ab), genus-five model, elliptic quotients, and Selmer calculations are correct auxiliary results, but none is needed for the final exclusion. In particular, the unresolved Mordell–Weil rank of (E_H) does not affect the conclusion.
+No impossibility proof is claimed in this file.
 
 ## 5. Audit disposition of the earlier Gaussian exploration
 
@@ -610,22 +610,8 @@ for each of the three kernels. The optional sixth step is the documented 8-desce
 
 ## 22. Audit correction: the former parity contradiction is invalid
 
-The former version of this section claimed that (R) has no positive integer solutions. That claim is withdrawn.
+The former parity argument asserted \(3721=121\cdot31\), but in fact \(3721=61^2\) and \(121\cdot31=3751\). Thus the claimed divisibility \(11\mid M,N\) and the resulting modulo-16 contradiction were unsupported. That proof is withdrawn.
 
-The argument asserted
-\[
-3721=121\cdot31.
-\]
-This is an arithmetic error:
-\[
-3721=61^2,\qquad 121\cdot31=3751.
-\]
-Therefore the equations
-\[
-M^2=3721a^2+121b^2,\qquad N^2=121a^2+3721b^2
-\]
-do **not** imply (11\mid M,N). The integers (M/11,N/11) were not justified, so the subsequent sum-of-squares modulo (16) argument does not apply.
+A later, independent factor-gcd descent is recorded in [FIXED_RATIO_11_61_FACTOR_DESCENT.md](FIXED_RATIO_11_61_FACTOR_DESCENT.md). It rigorously proves \(11\mid ab\) for any solution of (R), and combines with \(399\mid ab\) to give \(4389\mid ab\). It does **not** eliminate the branches \(11\mid a\) or \(11\mid b\).
 
-The exact reduction (R) in §2 and the local necessary condition (399\mid ab) in the earlier sections are unaffected. They do not, however, prove nonexistence.
-
-**Current status:** the (11/61) fixed-ratio problem remains open in this project. The elliptic-curve and Selmer computations recorded earlier are auxiliary; they do not settle the remaining simultaneous-square system.
+**Current status:** the fixed ratio \(11/61\) remains open. The exact reduction, necessary divisibility conditions, and auxiliary genus-five/elliptic computations do not yet prove nonexistence.
