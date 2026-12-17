@@ -1490,3 +1490,6 @@ The (H,a) diagonal presentation now has explicit quartics and a non-rational pai
 ## Fixed ratio 5/13 — Stoll Prym-covering route (2026-12-16)
 
 The literature review identified a more general route than the GJ four-sign-quotient method. Stoll uses the full 5-dimensional rational 2-torsion kernel of the genus-five Jacobian isogeny, giving 30 nonzero T-classes in two Prym cases, with multiple field representations and 2-isogenous curves. The five quotient elliptic curves for this problem reduce to three Q-isomorphism classes, all with full rational 2-torsion. Exact audit: [Stoll quotient curves](scripts/5_13_stoll_quotient_curves.py). Next: compute their full 2-Selmer groups and Kummer maps, then determine the finite locally surviving covering set using the two known sign-orbits.
+
+
+The Stoll Prym class combinatorics are now checked exactly: 15 disjoint-edge classes give 60 Case-1 genus-one models; 15 adjacent-edge classes with two representations give 30 Case-2 models. One nonzero class (the K4 class) is omitted. Total: 90, before 2-isogenous alternatives. See [exact F2 enumeration](scripts/5_13_stoll_prym_class_enumeration.py).
