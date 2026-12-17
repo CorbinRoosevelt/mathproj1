@@ -57,7 +57,15 @@ with \(\varepsilon\in\{\pm1,\pm i\}\). Put \(A=m^2-n^2\), \(B=2mn\). Auditing al
 36(U^2-V^2)=36\tau(A^2-B^2)+65\delta AB
 \]
 for signs \(\tau,\delta\in\{\pm1\}\). Combining this with
-\(U^2+V^2=A^2+B^2\) forces \(72\mid AB\). Since \(A\) is odd, \(4\mid B\), and \(\gcd(A,B)=1\), there are exactly two normal forms:
+\(U^2+V^2=A^2+B^2\) gives
+\[
+U^2=
+\begin{cases}
+A^2+\delta65AB/72,&\tau=1,\\
+B^2+\delta65AB/72,&\tau=-1.
+\end{cases}
+\]
+The left side and the base square are integers, so \(72\mid65AB\), hence \(72\mid AB\). Since \(A\) is odd, \(4\mid B\), and \(\gcd(A,B)=1\), there are exactly two normal forms:
 \[
 \mathrm I:\quad A=9a,\ B=8b;\qquad
 \mathrm{II}:\quad A=a,\ B=72b.
@@ -115,7 +123,12 @@ holds in all sixteen rows. The inverse formulas are rational. For each cover, po
 \]
 on \(E_0\). The original Gaussian-leg hypotenuse condition is imposed separately in the next paragraph. The exact map script checks all sixteen parameter rows and the inverse identities.
 
-The Gaussian legs must also satisfy the original Pythagorean condition. In each case this adds a quartic \(z^2=\alpha t^4+\beta_1\). Pulling it back through the \(E_0\) parameter gives the same full fiber product
+The covering equations alone have discarded the requirement that the two Gaussian legs \(A,B\) have the common hypotenuse \(k\). In Case I they are \(A=9dr^2,B=8eu^2\); in Case II they are \(A=dr^2,B=72eu^2\). Reimposing \(A^2+B^2=k^2\) gives, in the relevant parameter \(t\), a quartic \(z^2=\alpha t^4+\beta_1\). For each of the sixteen rows the full-cover inverse has
+\[
+t=C_t\frac{y}{\mathcal D(x)},\qquad C_t=\frac{130\sigma}{\sqrt\gamma},
+\qquad \frac{\sqrt\alpha C_t^2}{\sqrt{\beta_1}}=18720.
+\]
+Thus setting \(\Omega=z\mathcal D(x)^2/\sqrt{\beta_1}\) gives the same full fiber product
 \[
 X_9:\quad Y^2=f(\xi),\quad \Omega^2=\mathcal H(\xi),
 \]
