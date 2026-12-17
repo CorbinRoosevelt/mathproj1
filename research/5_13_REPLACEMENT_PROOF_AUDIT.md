@@ -14,7 +14,7 @@ is not \(\mathbb Q\)-isomorphic to \(Y^2=X^3+X\), because
 \[
 704545920=130\cdot2328^2.
 \]
-The correct twist is \(Y^2=X^3+130^2X\), which has rank two. The positive-x argument on the rank-zero twist therefore proves nothing. Entry 61 correctly withdraws that proof.
+The correct twist is \(Y^2=X^3+130^2X\); the repository's corrected exact descent gives it rank two. In any event, it is not the rank-zero curve used by the attempted contradiction. Entry 61 correctly withdraws that proof.
 
 The replacement proof does **not** use that elliptic curve, its claimed rank, or its false isomorphism. It uses a different genus-two curve \(H\) and the rank-zero elliptic curve
 \[
