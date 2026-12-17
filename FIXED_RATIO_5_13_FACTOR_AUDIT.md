@@ -81,7 +81,39 @@ This is a complete necessary branch reduction. None of these three branches has 
 
 These identities, together with \(6U=drs\), \(6V=d'uv\), and \(U^2+V^2=k^2\), are the current exact factorization form.
 
-## 5. Finite local support sieve through \(p\le500\)
+## 5. A Gaussian-integer parametrization of the two face diagonals
+
+The identities give
+\[
+x^2+y^2=194k^2,\qquad x^2-y^2=144(U^2-V^2).
+\]
+In fact,
+\[
+\gcd(x,y)=1.
+\]
+To see this, let an odd prime \(q\) divide both \(x,y\). Then \(q^2\mid194k^2\), which forces \(q\mid k\), including \(q=97\) because \(194=2\cdot97\). If \(q=3\), this contradicts \(3\nmid k\). Otherwise \(q\nmid144\), so the difference identity gives \(q\mid U^2-V^2\); together with \(q\mid k\) and \(U^2+V^2=k^2\), this forces \(q\mid U,V\), contradiction. Since \(x,y\) are odd, no factor \(2\) divides their gcd.
+
+Put
+\[
+R=\frac{x+y}{2},\qquad S=\frac{x-y}{2}.
+\]
+Then \(\gcd(R,S)=1\), \(R,S\) have opposite parity, and
+\[
+R^2+S^2=97k^2,\qquad RS=36(U^2-V^2).
+\]
+Because \(97=9^2+4^2=(9+4i)(9-4i)\) splits into Gaussian primes and \(R+iS,R-iS\) are coprime in \(\mathbb Z[i]\), unique factorization gives
+\[
+\boxed{R+iS=\varepsilon(9+4i)(m+in)^2
+\quad\text{or}\quad
+R+iS=\varepsilon(9-4i)(m+in)^2,}
+\]
+where \(\varepsilon\in\{\pm1,\pm i\}\) and \(m,n\in\mathbb Z\). Taking norms gives
+\[
+\boxed{k=m^2+n^2.}
+\]
+This is an exact parametrization of the \(R,S\) pair, not yet a solution: it must still be combined with \(U^2+V^2=k^2\) and \(RS=36(U^2-V^2)\). It may provide a useful route to a global descent.
+
+## 6. Finite local support sieve through \(p\le500\)
 
 For a prime \(p\), if \(p\nmid UV\), set \(t=U^2V^{-2}\pmod p\). Then \(t\) is a nonzero square and the three equations require
 \[
