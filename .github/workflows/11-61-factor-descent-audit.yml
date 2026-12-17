@@ -9,6 +9,7 @@ on:
   pull_request:
     paths:
       - "research/scripts/11_61_factor_descent_audit.py"
+      - "research/scripts/11_61_kummer_maps.py"
       - ".github/workflows/11-61-factor-descent-audit.yml"
   workflow_dispatch:
 
