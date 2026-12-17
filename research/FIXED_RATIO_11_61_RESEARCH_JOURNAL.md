@@ -1816,3 +1816,39 @@ The exact standard-library audit is research/scripts/5_13_local_residue_screen.p
 **Exploratory / unresolved:** all three squarefree branches; the allocation of the six forced primes between \(U,V\); and any global descent.
 
 **Next task:** combine the coprimality of \(U,V\) with the product identities \(6U=drs\), \(6V=d'uv\), and the primitive Euclid parametrization of \(U,V,k\). Track the six forced primes through \(r,s,u,v\) and determine whether the branch \((1,1)\) or either asymmetric branch can be eliminated. No Magma.
+
+
+## Entry 31 — 2026-12-16: coprime Gaussian parametrization for 5/13
+
+### A further exact consequence
+
+The two face-diagonal equations imply
+\[
+x^2+y^2=194k^2,\qquad x^2-y^2=144(U^2-V^2).
+\]
+I checked that \(\gcd(x,y)=1\). If an odd prime \(q\) divided both, then \(q^2\mid194k^2\), forcing \(q\mid k\) (also for \(q=97\), since \(194=2\cdot97\)). If \(q=3\), this contradicts \(3\nmid k\). Otherwise \(q\nmid144\), so the difference equation gives \(q\mid U^2-V^2\); together with \(q\mid k\) and \(U^2+V^2=k^2\), this forces \(q\mid U,V\), contradiction. Since \(x,y\) are odd, their gcd is one.
+
+Set \(R=(x+y)/2\), \(S=(x-y)/2\). Then \(\gcd(R,S)=1\), \(R,S\) have opposite parity, and
+\[
+R^2+S^2=97k^2,\qquad RS=36(U^2-V^2).
+\]
+The Gaussian integers \(R+iS\) and \(R-iS\) are coprime. Since \(97=(9+4i)(9-4i)\) splits into Gaussian primes, unique factorization yields
+\[
+R+iS=\varepsilon(9+4i)(m+in)^2
+\quad\text{or}\quad
+R+iS=\varepsilon(9-4i)(m+in)^2,
+\]
+with \(\varepsilon\in\{\pm1,\pm i\}\). Norms give the exact relation
+\[
+k=m^2+n^2.
+\]
+
+This is an exact parametrization, not a contradiction. It couples a second sum-of-two-squares representation of the primitive Pythagorean hypotenuse \(k\) to the original legs through \(RS=36(U^2-V^2)\).
+
+### Updated disposition
+
+**Proved this entry:** \(\gcd(x,y)=1\); the Gaussian factorization above; \(k=m^2+n^2\).
+
+**Still open:** all three squarefree branches \((1,1),(1,5),(5,1)\). The six-prime support condition \(11\,134\,893\mid UV\) remains necessary but not contradictory.
+
+**Next task:** combine the Gaussian parameterization with Euclid's parametrization of the primitive triple \(U^2+V^2=k^2\), and exploit \(RS=36(U^2-V^2)\). Look for a strict descent or a finite set of compatible Gaussian prime allocations; do not claim an exclusion from the current reductions.
