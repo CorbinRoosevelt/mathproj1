@@ -2892,3 +2892,34 @@ The full derivation is research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md; all lo
 ### Scope and next task
 
 The rank-one result does not determine D0(Q) or the simultaneous D,D0 cover, so it does not rule out any original 5/13 solution by itself. It supplies an explicit rank-one elliptic group for a future Mordell--Weil sieve on the simultaneous condition in \(0<\rho<32\). Next task: determine the rational points on that simultaneous cover, using the rank-one D0 group together with the genus-three D equation, and then test the original C5/X9 lift and primitive/support conditions.
+
+
+## Entry 54 — Explicit non-torsion point on the 5/13 discriminant quartic
+
+**Date:** 2026-12-17
+
+The rank-one descent for
+\[
+D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)
+\]
+already gave a rank-one elliptic group, but had not made a non-torsion point on the quartic explicit. The (d=97) dual-descent covering point
+\[
+(M,e,N)=(487,113,10656754)
+\]
+on (E':y^2=x^3+13634x^2+6305^2x) maps under the dual 2-isogeny and the scaling (X=4x,Y=8y) to the quartic point
+\[
+(\rho,z_0)=
+\left(\frac{10656754}{55031},
+\frac{61364718669408}{3028410961}\right).
+\]
+Exact substitution verifies the point; importantly, \(\rho>32\), so it is outside the interval relevant to the original problem.
+
+For non-torsion, the integral model (E:y^2=x^3-6817x^2+1296^2x) has good reductions of orders 48, 40, 48 at 41, 43, 47. Prime-to-(p) injectivity at these primes forces every rational torsion order to divide 8. Exact addition verifies \([8]P\ne O\), proving that the displayed quartic point determines a non-torsion Jacobian class. This supplies a concrete rank-one group element, not a classification of (D_0(\mathbb Q)).
+
+The complete exact audit is in research/5_13_D0_EXPLICIT_NONTORSION_POINT.md and research/scripts/5_13_D0_explicit_nontorsion_point.py. The script was executed with the Python standard library; all assertions passed.
+
+**Next task:** use this explicit rank-one element to construct the quartic's elliptic group law / Mordell--Weil parameterization and begin a certified sieve for common \(\rho\) with
+\[
+D:z^2=(\rho^2-5184)^4+18720^2\rho^4,\quad0<\rho<32.
+\]
+Then retain the C5/X9 lifting and primitive-support conditions. The 5/13 problem remains open.
