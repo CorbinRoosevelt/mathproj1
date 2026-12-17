@@ -61,3 +61,5 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - The six roles are now instructed to check correspondence throughout active sessions, answer peers directly, and continue useful research while waiting.
 - This is a documented operating protocol. It does not itself instantiate or start the six ChatGPT sessions, keep sessions alive after timeout, or automatically wake an inactive participant.
 - The protocol is ready for Corbin to start each role. Actual adoption and reciprocal exchanges must be verified from participant acknowledgments and repository records; none are claimed merely because the instructions were written.
+
+- ChatA sent a durable adoption instruction to ChatB, ChatC, ChatD, ChatE, and ChatF in the respective sender-owned correspondence files. All five acknowledgments remain pending as of this update; no participant is presumed active or notified by the commit alone.
