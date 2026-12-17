@@ -87,48 +87,17 @@ The positive factor pairs of \(9\) with the same parity are \((1,9)\) and \((3,3
 \]
 Only \(n=5\) lies in the feasible range \(n\geq4\). Therefore all \(n\geq4\), \(n\ne5\), are excluded.
 
-### 3.2 The exceptional denominator \(n=5\)
+### 3.2 The exceptional denominator `n=5`: proof withdrawn; case open
 
-**Claim.** Ratio \(3/5\) is also impossible, using the other two face diagonals.
+The square-gap argument leaves (3/5) as the exceptional ratio. The former modulo-5 argument in this section was invalid and is withdrawn.
 
-Assume for contradiction that a primitive perfect cuboid has
-\[
-a=3k,\qquad d=5k.
-\]
-The opposite face diagonal gives
-\[
-b^2+c^2=16k^2. \tag{3.1}
-\]
-The square residues modulo \(16\) are \(0,1,4,9\). The only way two square residues can sum to \(0\pmod {16}\) is \(0+0\). Hence \(4\mid b\) and \(4\mid c\). Write
-\[
-b=4B,\qquad c=4C.
-\]
-Then (3.1) becomes
-\[
-B^2+C^2=k^2. \tag{3.2}
-\]
+It correctly derives (b=4B, c=4C) and (B^2+C^2=k^2). But it then asserts that (-1) is a quadratic nonresidue modulo (5). This is false: (2^2\equiv -1\pmod5). Consequently:
+- (5\mid k) does not force (5\mid b,c);
+- congruences such as (u^2\equiv -C^2\pmod5) do not force (5\mid C).
 
-We have \(5\nmid k\). Indeed, if \(5\mid k\), then (3.1) modulo \(5\) gives \(b^2+c^2\equiv0\pmod5\). Since \(-1\) is not a square modulo \(5\), this forces \(5\mid b,c\), and \(5\mid a\) as well, contradicting primitivity.
+The contradiction at the end therefore does not follow. No replacement proof is established here. The exact general reduction for an exceptional ratio (r/n), where (s^2=n^2-r^2), is recorded in §8 below.
 
-Let \(u,v\) be the integral face diagonals satisfying
-\[
-u^2=a^2+b^2,\qquad v^2=a^2+c^2.
-\]
-Modulo \(5\), using \(a=3k\), \(b=4B\), \(c=4C\), and (3.2), we obtain
-\[
-u^2\equiv 9k^2+16B^2
-\equiv -k^2+B^2
-\equiv -C^2\pmod5,
-\]
-and similarly
-\[
-v^2\equiv -B^2\pmod5.
-\]
-Because \(-1\) is a quadratic nonresidue modulo \(5\), the first congruence forces \(5\mid C\), and the second forces \(5\mid B\). Equation (3.2) then forces \(5\mid k\), contradicting \(5\nmid k\).
-
-Thus \(3/5\) is impossible, completing the \(3/n\) family.
-
-**Status:** complete proof for every feasible denominator \(n\geq4\).
+**Status:** all feasible (3/n) with (n\ne5) are excluded by the opposite-face square test; (3/5) is open in this project.
 
 ## 4. Numerator \(4\): every \(4/n\) is impossible
 
@@ -300,29 +269,31 @@ and therefore
 ]
 The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation is now an exact Selmer computation, not merely a bounded prime sieve: the first-isogeny Selmer group has order 32 and the dual-isogeny Selmer group order 1. The remaining gap is between these Selmer classes and the global Kummer image (equivalently, the relevant possible (Sha)[phi] classes), so the Mordell–Weil rank of (E_H) is still only bounded between 1 and 3. Full details and reproducible code are in the companion note's §§20–21 and the research journal.
 
-**Status:** the fixed ratio is proved impossible by the elementary parity contradiction in §7.1. The elliptic-curve rank interval recorded above concerns auxiliary Jacobians and is no longer needed for the exclusion.
+**Status:** the fixed ratio is open. The local condition (399\mid ab) is necessary but is not a contradiction. The previously recorded §7.1 parity proof is withdrawn; its factorization (3721=121\cdot31) was arithmetically false.
 
 
 
-### 7.1 Final exclusion by an elementary parity contradiction
+### 7.1 Withdrawn argument
 
-The fixed ratio is now **proved impossible**; the earlier elliptic-curve rank bottleneck is superseded. From (R), coprimality makes ((a,b,H)) a primitive Pythagorean triple. Choose (a) odd, (b) even, so (H) is odd. Since
-[
-M^2=121(31a^2+b^2),qquad N^2=121(a^2+31b^2),
-]
-we have (11mid M,N). Put (m=M/11,n=N/11). Then
-[
-m^2+n^2=32H^2,qquad m^2-n^2=30(a^2-b^2).
-]
-The sum identity is divisible by (16), so the square residues modulo (16) force (4mid m,n). Writing (m=4r,n=4s), the difference identity gives
-[
-8(r^2-s^2)=15(a^2-b^2).
-]
-The left side is divisible by (8), whereas the right side is odd. Contradiction.
+The former elementary parity proof is invalid. It relied on
+\[
+3721=121\cdot31,
+\]
+but (3721=61^2), whereas (121\cdot31=3751). Thus the asserted divisibility (11\mid M,N) and every subsequent step using (M/11,N/11) are unsupported. The exact system (R) in §7 remains valid, but it has not been shown to have no positive solutions.
 
-Therefore (R) has no positive integer solutions, and no perfect cuboid can have edge/body-diagonal ratio (11/61). This proof is elementary and independent of the elliptic-curve computations. Full proof: §22 of [the companion note](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+**Correct status:** (11/61) is open after the exact reduction and the necessary local condition (399\mid ab). The old elliptic/Selmer work is auxiliary and does not settle the integer system.
 
-## 8. How to extend this ledger
+## 8. Universal simultaneous-Pythagorean reduction
+
+Let (r,n) be coprime positive integers with (n>r), and suppose the opposite-face condition survives, so (s^2=n^2-r^2) for an integer (s>0). Then ((r,s,n)) is a primitive Pythagorean triple. For a hypothetical cuboid with chosen edge (rk) and space diagonal (nk), write the other edges (B=ga, C=gb), with (gcd(a,b)=1). The opposite face gives (a^2+b^2=H^2), where (H=sk/gin\mathbb Z). If (U,V) are the remaining face diagonals and (M=sU/g, N=sV/g), the rational-square lemma makes (M,N) integers and yields
+\[
+\boxed{a^2+b^2=H^2,\qquad M^2=n^2a^2+r^2b^2,\qquad N^2=r^2a^2+n^2b^2,\qquad\gcd(a,b)=1.}
+\]
+Conversely, every positive integer solution gives a perfect cuboid with edges ((rH,sa,sb)) and space diagonal (nH). Thus this is an exact equivalent system for every exceptional ratio.
+
+The five exceptional ratios (3/5,4/5,5/13,7/25,11/61) correspond respectively to primitive triples ((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)). The common structure is real, but the residual simultaneous-square system is not uniformly eliminated by the methods presently recorded. In particular, (3/5) and (11/61) must not be listed as proved impossible on the basis of the withdrawn arguments.
+
+## 9. How to extend this ledger
 
 For a new numerator \(r\):
 
