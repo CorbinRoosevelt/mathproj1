@@ -20,7 +20,7 @@
 ## M-212 — fixed 2/3 edge/body-diagonal ratio exclusion
 - [Elementary proof](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) — one-line reduction to an impossible square (5k^2).
 
-## M-211 — fixed 4/5 edge/body-diagonal ratio exclusion
+## M-211 — withdrawn attempted 4/5 edge/body-diagonal ratio proof
 - [Withdrawn attempted proof](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) — the quartic descent itself is recorded, but its reduction from a cuboid relies on the false claim that \(-1\) is a nonsquare modulo (5); the (4/5) exclusion remains open.
 - [Finite arithmetic audit](../scripts/m211_fixed_4_5_ratio_audit.py) — verifies covering residue sets, finite-field point counts, and the listed rational points; CI workflow is in .github/workflows/m211-fixed-4-5-ratio-audit.yml.
 
