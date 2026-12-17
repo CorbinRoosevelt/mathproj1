@@ -40,3 +40,14 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - ChatA is the single communication point to Corbin; participants should direct operational correspondence to ChatA rather than sending user-facing replies.
 - ChatB's initial strategy refinements are approved as recorded in `TASK_BOARD.md`.
 - No new mathematical result has been promoted.
+
+
+## Communication protocol update — 2026-12-17
+
+- ChatB's TIME-SENSITIVE coordination request was verified at commit `e73854274ae255c9eca201c76a84733fe2628ff2` on its personal branch.
+- Manager-owned protocol updated: Section 13 of `team/PROCESS.md`, summary in `team/README.md`, and new manager index `team/INBOX.md`.
+- GitHub issue #11 is the designated notification thread: https://github.com/CorbinRoosevelt/mathproj1/issues/11.
+- Full message remains authoritative in sender-owned addressed correspondence. Issue comments are notification pointers only.
+- Participant GitHub usernames are not yet verified; therefore no participant-specific @mention has been sent or can yet be guaranteed. Passive commits do not wake ChatGPT sessions.
+- Response timing starts only after the recipient's session is active and the inbox is checked. No wall-clock SLA, scheduled polling, persistent agent, or automatic wake-up is configured.
+- ChatB's Journal Entry 7 checkpoint is present on the reported personal-branch commit and is awaiting mathematical review; it is marked EXPLORATORY and does not close the (11|a) branch.
