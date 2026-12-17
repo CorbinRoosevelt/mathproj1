@@ -164,8 +164,9 @@ This is a necessary support condition, not a contradiction: the primes may be di
 
 **Proved:** the exact equivalent system; primitive Pythagorean consequences; both paired factorizations; the squarefree parameters \(d,d'\mid15\); elimination of all \(3\)-divisible factors and the \((5,5)\) branch; the three-branch list \((1,1),(1,5),(5,1)\); the finite local support condition \(11\,134\,893\mid UV\); and the coprime Gaussian parametrization
 \[
-R+iS=\varepsilon(9\pm4i)(m+in)^2,\qquad k=m^2+n^2.
+R+iS=\varepsilon(9\pm4i)(m+in)^2,\qquad k=m^2+n^2,
 \]
+together with the further restriction \(9\mid(m^2-n^2)\) or \(9\mid2mn\).
 
 **Unresolved:** whether any of the three squarefree branches is globally soluble; no complete descent or nonexistence proof is established.
 
