@@ -11,6 +11,7 @@ A factor-gcd descent proves the necessary condition \(11\mid ab\), which combine
 - [Factor-gcd descent and remaining branches](FIXED_RATIO_11_61_FACTOR_DESCENT.md)
 - [Exact residue audit](research/scripts/11_61_factor_descent_audit.py); [CI workflow](.github/workflows/11-61-factor-descent-audit.yml)
 - [Explicit quotient Kummer maps and local images](FIXED_RATIO_11_61_KUMMER_MAPS.md); [exact audit script](research/scripts/11_61_kummer_maps.py)
+- [Stoll-compatible Selmer-superset sieve](FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md); [exact audit script](research/scripts/11_61_stoll_selmer_sieve.py)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
