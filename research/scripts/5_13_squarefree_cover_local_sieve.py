@@ -55,9 +55,13 @@ for case in (1, 2):
     for delta in (1, -1):
         survivors = []
         for d, e in PAIRS:
-            if local_point(case, d, e, delta, 2, 5) and local_point(
-                case, d, e, delta, 97, 2
-            ):
+            at_2 = local_point(case, d, e, delta, 2, 5)
+            at_97 = local_point(case, d, e, delta, 97, 2)
+            if (d, e) in EXPECTED_SURVIVORS:
+                assert at_2 and at_97, (case, delta, d, e, at_2, at_97)
+            else:
+                assert not at_2 and not at_97, (case, delta, d, e, at_2, at_97)
+            if at_2 and at_97:
                 survivors.append((d, e))
         assert tuple(survivors) == EXPECTED_SURVIVORS, (
             case, delta, survivors
