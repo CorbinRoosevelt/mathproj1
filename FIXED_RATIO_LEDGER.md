@@ -300,7 +300,7 @@ and therefore
 ]
 The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation is now an exact Selmer computation, not merely a bounded prime sieve: the first-isogeny Selmer group has order 32 and the dual-isogeny Selmer group order 1. The remaining gap is between these Selmer classes and the global Kummer image (equivalently, the relevant possible (Sha)[phi] classes), so the Mordell–Weil rank of (E_H) is still only bounded between 1 and 3. Full details and reproducible code are in the companion note's §§20–21 and the research journal.
 
-**Status:** exact reduction and local support condition proved; the rank interval is now (7\le\operatorname{rank}J(\mathbb Q)\le9); exclusion of all positive solutions remains open.
+**Status:** the fixed ratio is proved impossible by the elementary parity contradiction in §7.1. The elliptic-curve rank interval recorded above concerns auxiliary Jacobians and is no longer needed for the exclusion.
 
 
 
