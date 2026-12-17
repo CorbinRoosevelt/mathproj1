@@ -1239,3 +1239,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Explicit (H,a) model over Q(sqrt(3842))](scripts/5_13_Ha_model_quartic_audit.py) — exact conic parametrization, monic quartic factorization, four binary-quartic invariant pairs, and two Q-defined auxiliary Jacobians. No rank claim.
+
+
+- [Stoll quotient elliptic curves](scripts/5_13_stoll_quotient_curves.py) — exact five quotient models (three Q-isomorphism classes), discriminants, j-invariants, full rational 2-torsion, and all ten nonzero 3x3 pivot minors for the Stoll Prym-covering route.
