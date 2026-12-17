@@ -140,3 +140,25 @@ Using mn≡εn² and H≡2n² (mod 11), with n a unit, yields w≡−2ε (mod 11
 \boxed{v/u\equiv -21\varepsilon\pmod{121},\quad\text{equivalently }v\equiv-21\varepsilon u\pmod{121}.}
 \]
 This recovers the exact valuation-one statement because −21ε−ε=−22ε has 11-adic valuation one. It is a more precise forced congruence, independent of d∈{1,5}. The derivation is algebraic and complete under the branch hypotheses; it is not itself a contradiction. It narrows any candidate branch solution to one residue class for v/u modulo 121, with the sign tied to which Pythagorean factor m−n or m+n is divisible by 11.
+
+
+## Entry 5 — 2026-12-17 23:xx UTC — lifting the forced ratio to modulus 1331
+
+The eliminated relation from Entry 4 can be normalized by n², which is a unit modulo every power of 11:
+\[
+60r(z^2-1)=11(r^2+1)z,\qquad r=m/n,\quad z=v/u.
+\]
+Here r≡ε (mod 11), z≡ε (mod 11), and Entry 4 gives z≡−21ε (mod 121). Write
+\[
+r=\varepsilon+11q+121s,\qquad
+z=-21\varepsilon+121t\pmod{1331},
+\]
+with q,s,t taken modulo 11 and ε²=1. Substitution into the displayed relation and reduction modulo 1331 gives
+\[
+-121t+242\varepsilon\equiv0\pmod{1331}.
+\]
+Thus t≡2ε (mod 11), and consequently
+\[
+\boxed{v/u\equiv221\varepsilon\pmod{1331}.}
+\]
+I checked the expansion separately for ε=+1 and ε=−1; in each case all q- and s-dependent terms vanish modulo 1331. This is a lift of the forced unit ratio, not an independent assumption about the Pythagorean parameters. It remains compatible with the earlier exact valuation-one condition, since 221ε−ε=220ε has 11-adic valuation exactly one. The result is a necessary congruence modulo 11³, not a contradiction or a global exclusion.
