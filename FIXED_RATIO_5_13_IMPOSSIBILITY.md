@@ -118,7 +118,7 @@ W_+^2(r+97344)^3=r(r-16900),
 \[
 W_-^2(r-14400)^3=r(r-16900).
 \]
-After clearing the displayed cubic factors, the two quotient elliptic curves are
+Set (V_+=W_+(r+97344)^2) and (V_-=W_-(r-14400)^2). After clearing the displayed cubic factors, the two quotient elliptic curves are
 \[
 E_+:\quad V_+^2=r(r-16900)(r+97344),
 \]
@@ -195,7 +195,7 @@ Checking the five possible finite values in \(S\), the other three give
 -40\mapsto-\frac{10360}{25},\qquad
 90\mapsto\frac{11610}{25},
 \]
-none of which belongs to \(S\). the only compatible pairs are
+none of which belongs to \(S\). The only compatible pairs are
 \[
 (x_+,x_-)=(0,-144),\qquad (25,25).
 \]
