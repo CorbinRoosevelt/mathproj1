@@ -77,10 +77,54 @@ def curve_order_mod(p):
 orders = {p: curve_order_mod(p) for p in (41, 43, 47)}
 assert orders == {41: 48, 43: 40, 47: 48}
 
+# Birationally identify D0 with its own Weierstrass/Jacobian model.
+# Set u=1/(rho-32), v=z0/(rho-32)^2. Then
+# v^2=(1+64u)(1-130u)(1+194u).
+# With x=-403520*u, y=-201760*v:
+# G: y^2=(x-6305)(x+3104)(x-2080).
+xG = -403520/(rho-32)
+yG = -201760*z0/(rho-32)**2
+assert yG**2 == (xG-6305)*(xG+3104)*(xG-2080)
+assert xG == F(-11103054560, 4447881)
+assert yG == F(-1467632247361280, 9380581029)
+assert rho == 32-403520/xG
+assert z0 == -807040*yG/(xG*xG)
+
+# The target interval 0<rho<32 is exactly xG>12610.
+assert (0 < rho < 32) == (xG > 12610)
+
+# The boundary point (rho,z0)=(0,5184) is (12610,-1021410) on G.
+# It has order four: its double is (6305,0), a nontrivial 2-torsion point.
+AG, BG = -5281, -12912640
+def add_G(P, Q):
+    if P is None:
+        return Q
+    if Q is None:
+        return P
+    x1, y1 = P
+    x2, y2 = Q
+    if x1 == x2 and y1 == -y2:
+        return None
+    if P != Q:
+        lam = (y2-y1)/(x2-x1)
+    else:
+        if y1 == 0:
+            return None
+        lam = (3*x1*x1+2*AG*x1+BG)/(2*y1)
+    x3 = lam*lam-AG-x1-x2
+    y3 = -y1+lam*(x1-x3)
+    return x3, y3
+
+T4 = (F(12610), F(-1021410))
+assert add_G(T4, T4) == (F(6305), F(0))
+assert add_G(add_G(T4, T4), add_G(T4, T4)) is None
+
 # For each prime ell, choose good reduction primes p != ell.
 # These three group orders force every rational torsion order to divide 8:
 # no odd prime can divide all applicable orders, and v_2 is at most 3.
 # Since [8]P != O, P is non-torsion.
 print("PASS: D0 point (rho,z0) is rational and satisfies the quartic.")
+print(f"      Jac(D0) model G: (xG,yG)=({xG},{yG}); target interval iff xG>12610.")
+print("      Boundary rho=0 gives a point of order 4 on G.")
 print(f"rho={rho}; z0={z0}; reduction orders={orders}; [8]P != O.")
 print("Therefore Jac(D0)(Q) has an explicit non-torsion point.")
