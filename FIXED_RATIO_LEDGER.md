@@ -261,7 +261,7 @@ independently rerun by the repository maintainer. See [M-214](M214_FIXED_7_25_ED
 the [Python audit](scripts/m214_fixed_7_25_exact_audit.py), and the
 [Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m).
 
-## 8. Numerator \(11\): the exceptional denominator \(61\)
+## 7. Numerator \(11\): the exceptional denominator \(61\)
 
 The opposite-face condition is
 \[
