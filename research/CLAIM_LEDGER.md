@@ -500,3 +500,27 @@ For \(0<t<1024\), this implies \(0<X<144\).
 **Scope.** This does not classify the rational points of \(G\) or settle the required interval. The quotient has rational points in \(0<X<144\); the rational lifting condition back to \(G\) remains open.
 
 **Evidence.** [Corrected quotient/rank note](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact script](../scripts/5_13_G2_elliptic_quotient_rank2.py).
+
+
+## M-222 — Rank lower bound nine for the full 5/13 genus-nine cover
+
+**Claim.** The full curve \(X_9\) has \(\operatorname{rank}J(X_9)(\mathbb Q)\ge9\).
+
+**Status:** exact_isogeny_decomposition_and_non_torsion_certificate.
+
+**Proof structure.** The existing decomposition is
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}),
+\]
+with exact ranks \(4\) and \(1\) for the first two factors. The genus-five factor decomposes as
+\[
+J(C_{5,\rho})\sim J(G_2)\times J(G_3),
+\]
+where \(G_2:\eta^2=Q(t)R(t)\) and \(G_3:v^2=tQ(t)R(t)\). The reciprocal quotient decomposition gives \(\operatorname{rank}J(G_2)=2+1=3\): the factors are \(E_{130}\) of exact rank 2 and the known rank-one \(E_+\) factor of \(C_2\). The curve \(G_3\) has elliptic quotient \(E_3:y^2=x^3+33800x^2+636048400x\), with non-torsion point \((624260,506797200)\), so \(\operatorname{rank}J(G_3)\ge1\). Therefore
+\[
+\operatorname{rank}J(X_9)\ge4+1+3+1=9.
+\]
+
+**Scope.** Since \(g(X_9)=9\), ordinary Chabauty on \(X_9\) is unavailable. This does not settle the rational points in the required real region or the 5/13 case.
+
+**Evidence.** [Full quotient/rank note](../5_13_GENUS5_QUOTIENT_RANK_FLOOR.md); [E130 descent](../scripts/5_13_G2_elliptic_quotient_rank2.py); [E3 non-torsion certificate](../scripts/5_13_G3_elliptic_quotient.py).
