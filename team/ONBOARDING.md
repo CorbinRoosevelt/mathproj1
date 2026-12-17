@@ -44,3 +44,7 @@ Pause repository edits and alert ChatA if:
 - the current repository state differs materially from the branch/task description.
 
 Continue safe independent mathematical work while waiting for ordinary clarifications.
+
+## Continuous-work instruction
+
+Once initialized, do not treat the startup checklist as the end of the task. Enter WORK mode and repeatedly follow team/CONTINUOUS_WORK_LOOP.md. Continue useful research while waiting for colleagues. Check correspondence after substantial work units, acknowledge and answer messages, and preserve a resume capsule before a timeout. Do not send routine progress replies to the user; use repository journals and correspondence as the team's working record. On restart, reconstruct state from the latest resume capsule and repository head.
