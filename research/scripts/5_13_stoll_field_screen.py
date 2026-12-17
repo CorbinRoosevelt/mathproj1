@@ -111,7 +111,8 @@ def squareclass(q):
 
 
 def fundamental_discriminant(d):
-    d = squareclass(F(d))
+    # Inputs here are already squarefree signed radicands.
+    d = int(d)
     return d if d % 4 == 1 else 4*d
 
 
@@ -122,7 +123,10 @@ def field_data(d1, d2):
     if d2 == 1 or d1 == d2:
         d = d2 if d1 == 1 else d1
         return 2, (d,), abs(fundamental_discriminant(d))
-    d3 = squareclass(F(d1*d2))
+    # d1,d2 are squarefree; their product squareclass is obtained by
+    # removing the square of their gcd, avoiding a large semiprime factor.
+    g = gcd(abs(d1), abs(d2))
+    d3 = (d1*d2) // (g*g)
     disc = abs(fundamental_discriminant(d1)
                * fundamental_discriminant(d2)
                * fundamental_discriminant(d3))
@@ -176,7 +180,7 @@ small = [x for x in ranked if x[0] <= 15368]
 assert len(small) == 8
 assert all(x[1] == 2 and x[2] == "I" for x in small)
 assert [x[0] for x in small] == [4]*4 + [15368]*4
-assert all(x[4:] [0] == -1 and x[5] == 1 for x in small[:4])
+assert all(x[4] == -1 and x[5] == 1 for x in small[:4])
 assert all(x[4] == 3842 and x[5] == 1 for x in small[4:])
 
 print("Stoll genus-one models:", len(models), "(60 Case 1 + 30 Case 2)")
