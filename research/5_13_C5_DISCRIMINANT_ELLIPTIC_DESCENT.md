@@ -161,8 +161,8 @@ This is the dual curve (E') after the translation (x'=x-6305). In particular (op
 
 ## 7. Scope
 
-This determines the rank of the auxiliary genus-one curve \(D_0\). It does **not** determine \(D_0(\mathbb Q)\), nor the rational points on the simultaneous cover with
+This determines the rank of the auxiliary genus-one curve \(D_0\) and gives its direct Weierstrass model. The simultaneous fiber product of \(D_0\) with
 \[
-D:\quad z^2=(\rho^2-5184)^4+18720^2\rho^4.
+D:\quad z^2=(\rho^2-5184)^4+18720^2\rho^4
 \]
-The 5/13 problem remains open. The rank-one result supplies an explicit elliptic group for a future Mordell--Weil sieve on the simultaneous \(D,D_0\) condition; it is not itself a proof that the interval \(0<\rho<32\) contains no relevant rational points.
+is birational to the full genus-nine curve \(X_9\), as shown in [the rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md). The rank-one result supplies the \(E_0\) quotient group for a Mordell--Weil sieve on \(X_9\); it does not determine the rational points in the required real region or prove impossibility.
