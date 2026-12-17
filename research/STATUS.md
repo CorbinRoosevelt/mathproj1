@@ -1,11 +1,6 @@
-## Fixed ratio 4/5 — four branches excluded; one remains (2026-12-16)
+## Fixed ratio 4/5 — impossibility proved (2026-12-16)
 
-The exact two-factor analysis leaves five squarefree branches. A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) excludes the four branches with exactly one of \(a,b\) divisible by \(5\). The only remaining branch is \((d,d')=(3,3)\):
-\[
-a=uv,\quad b=2xy,\quad
-5H=3(x^2+y^2),\quad10H=3(u^2+v^2),\quad5\mid H.
-\]
-The old quartic reduction is now justified for the four \(5\nmid H\) branches, but not for this \(5\mid H\) branch. The \(4/5\) case remains open. Full derivation and descent audit: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+The exact two-factor analysis leaves six squarefree pairs modulo \(16\). A modulo-\(3\) comparison eliminates \((1,1)\); primitivity of \(a^2+b^2=H^2\) eliminates all three branches with \(3\mid d\). The only remaining pairs are \((1,5)\) and \((5,1)\), each forcing exactly one of \(a,b\) divisible by \(5\) and \(5\nmid H\). Both yield two primitive Pythagorean triples with common hypotenuse, hence a rational \(p>1\) on \(q^2=25p^4+14p^2+25\). A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) proves rank zero and classifies all rational points, none permitting \(p>1\). Therefore no perfect cuboid has edge/body-diagonal ratio \(4/5\). Full proof and arithmetic audit: [4/5 factorization and elliptic descent](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
 
 ## Fixed ratio 3/5 — exclusion proof audited and repaired (2026-12-16)
 
