@@ -443,3 +443,24 @@ Combining with \(1\le r(E_H)\le3\), the genus-five Jacobian rank is now
 \boxed{7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.}
 \]
 The exact rank of \(E_H\) remains open.
+
+
+
+## 15. Further finite local and covering searches
+
+The \(p^3\) test was extended to all primes dividing \(2BB'\) in the three isogeny pairs, \(2,3,5,11,17,61,113\), and the \(p^4\) test was run at \(2,3,5,11,17\). Neither precision increase removed any class from the prime-square survivor sets. These are finite congruence checks only, not a proof of \(p\)-adic solubility.
+
+For \(E_H\), the known points give the eight actual image classes
+\[
+\{1,-1,3842,-3842,187,-187,2486,-2486\}.
+\]
+The 24 remaining local candidates are
+\[
+\pm5,\ \pm22,\ \pm34,\ \pm110,\ \pm113,\ \pm170,\ \pm565,\ \pm935,\
+\pm12430,\ \pm19210,\ \pm21131,\ \pm105655.
+\]
+For each candidate \(d\), a bounded exact search of the covering quartic
+\[
+N^2=dU^4+13816559U^2V^2+\frac{-202502599200}{d}V^4
+\]
+over coprime nonnegative integers \(U,V\le1000\) found no solution. This is exploratory finite evidence only; it does not exclude rational points with larger primitive coordinates and does not improve the rank interval \([7,9]\).
