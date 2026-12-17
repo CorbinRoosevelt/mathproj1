@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e37aef66f99ff4abadf74ad9b4ca2b6cb4bad1af",
-  "count": 627,
+  "snapshot_commit": "7d09687b51b486f277c7ae50afa666aa44a37673",
+  "count": 628,
   "entries": [
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -587,14 +587,14 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "2ef4c72f9ac181e20c7e970e7534552a10a517d6",
-      "size_bytes": 22118,
+      "blob_sha": "a335c150a95984545f6b75a1f8eb996aa0a43343",
+      "size_bytes": 22753,
       "category": "research_note"
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "5da92df2d455a8c6940c4ff5f328d5b7ee5d40f3",
-      "size_bytes": 15209,
+      "blob_sha": "84a0d6333c708729303b0e6ee5e2241011ad7b10",
+      "size_bytes": 15665,
       "category": "research_note"
     },
     {
@@ -3119,20 +3119,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "8726c328850c93a685aa80640e83f038cbd19651",
-      "size_bytes": 131438,
+      "blob_sha": "a4ed5a844ea292d6377b444c0e958499cb74bd84",
+      "size_bytes": 131684,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "dc767e5b8ef6047aa63dc1c5bef6b9fc0941c74d",
-      "size_bytes": 50016,
+      "blob_sha": "b8c3dd5ebdc7b54e1cee675c26a9cab73d61135a",
+      "size_bytes": 52067,
       "category": "research"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "807341a9ca2454370a0099809c1cd99a9e5557ec",
-      "size_bytes": 234021,
+      "blob_sha": "578c92af79f77942804c1fb4128a2483f3fc1b0d",
+      "size_bytes": 234103,
       "category": "research_note"
     },
     {
@@ -3152,6 +3152,12 @@
       "blob_sha": "76dadac54a752eeb17e1414e4e4158bb40d92a78",
       "size_bytes": 5355,
       "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/11_61_eh_local_precision.cpp",
+      "category": "computational_script",
+      "blob_sha": "bda7f6915bdf3ed041967c9fc26571ef95d0c0d3",
+      "size_bytes": 2166
     },
     {
       "path": "research/scripts/11_61_two_isogeny_local_sieve.py",
