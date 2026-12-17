@@ -1245,3 +1245,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Stoll Prym class enumeration](scripts/5_13_stoll_prym_class_enumeration.py) — exact F2 quotient of the ten D_ij classes; verifies 30 represented nonzero classes, 15 in each Prym case, representation multiplicities 1 and 2, the omitted K4 class, and the 60+30=90 genus-one model count.
+
+
+- [Stoll 90-model field screen](scripts/5_13_stoll_field_screen.py) — exact conic-radical squareclasses and fundamental discriminants for all 60 Case-1 and 30 Case-2 models; finds 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)).
+- [Rational Stoll genus-one quotients](scripts/5_13_stoll_rational_quotients.py) — exact conic parametrizations, gamma twists, binary quartics, invariants I,J, and 12 distinct Jacobian j-invariants for all 22 rational-field models.
