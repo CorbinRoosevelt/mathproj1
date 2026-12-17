@@ -323,3 +323,35 @@ For every prime (ell), two primes from this list different from (ell) can be cho
 ]
 
 This does not determine the rank. If the rank were zero, the rational points on (D_H) would consist only of its eight torsion points, which are precisely the expected axis-boundary points; that would rule out a positive solution of (R). But no rank-zero claim is made until a descent certifies it.
+
+
+## 11. The remaining quotient Jacobian has positive rank
+
+The curve
+[
+E_H:y^2=x(x-14641)(x+13831200)
+]
+has the rational point
+[
+R=(-116875,459131750).
+]
+Direct substitution gives
+[
+(-116875)(-131516)(13714325)=459131750^2
+=210801963858062500.
+]
+The integral change (X=9x+3(13816559), Y=27y) gives
+[
+Y^2=X^3-5170629880748187X+143107254646910092033866,
+]
+and (R) maps to ((40397802,12396557250)). Here
+[
+4A^3+27B^2=-4177870176733018748332512276068696269440000,
+]
+while (12396557250^2) has remainder (17052008894111565000) modulo its absolute value. Lutz–Nagell proves (R) is non-torsion. Thus (operatorname{rank}E_H(mathbb Q)geq1).
+
+Consequently all three distinct elliptic factors have positive rank, and
+[
+operatorname{rank}operatorname{Jac}(C)(mathbb Q)geq5=g(C).
+]
+Classical Chabauty on the genus-five curve is therefore unavailable. This refutes the earlier rank-zero (E_H) shortcut. Quadratic Chabauty or a Mordell–Weil sieve may still be possible, but exact ranks and the common-lift obstruction remain unresolved.
