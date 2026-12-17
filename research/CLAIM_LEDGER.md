@@ -524,3 +524,43 @@ where \(G_2:\eta^2=Q(t)R(t)\) and \(G_3:v^2=tQ(t)R(t)\). The reciprocal quotient
 **Scope.** Since \(g(X_9)=9\), ordinary Chabauty on \(X_9\) is unavailable. This does not settle the rational points in the required real region or the 5/13 case.
 
 **Evidence.** [Full quotient/rank note](../5_13_GENUS5_QUOTIENT_RANK_FLOOR.md); [E130 descent](../scripts/5_13_G2_elliptic_quotient_rank2.py); [E3 non-torsion certificate](../scripts/5_13_G3_elliptic_quotient.py).
+
+
+## M-223 — Fixed-ratio 5/13 is impossible
+
+**Claim.** No positive-integer solution exists in the fixed-ratio 5/13 perfect-cuboid case.
+
+**Status:** proved_exact_quotient_and_2_isogeny_descent.
+
+**Reduction.** The square-coordinate descent gives \(\tau=\rho^2\) with \(0<\rho<32\). The \(C_5\) discriminant condition and the \(C_2\) equation give rational \(z_0,z\) with
+\[
+z_0^2=R(\rho^2),\qquad z^2=Q(\rho^2).
+\]
+Thus \(G_3:v^2=tQ(t)R(t)\) has a rational point with \(0<t<1024\). The degree-two quotient
+\[
+s=t+5184^2/t,\quad X=s-10368,\quad
+\omega=v(t^2-5184^2)/t^3
+\]
+maps to
+\[
+H:\omega^2=X(X+20736)(X-16900)(X^2+18720^2).
+\]
+The interval forces \(X>16900\).
+
+**Elliptic quotient certificate.** Two commuting involutions on \(H\) give elliptic quotient curves both Q-isomorphic to
+\[
+E_H:y^2=x(x-25)(x+144).
+\]
+An exact 2-isogeny descent gives \(|\operatorname{Im}\alpha_E|=4\), \(|\operatorname{Im}\alpha_{E'}|=1\), and hence \(\operatorname{rank}E_H=0\). Good reduction at 7 and 11, together with eight explicit rational torsion points, gives
+\[
+E_H(\mathbb Q)=\{O,(0,0),(25,0),(-144,0),(-40,\pm520),(90,\pm1170)\}.
+\]
+The quotient x-coordinates satisfy \(x_-=(169/25)x_+-144\), so the only compatible pairs force \(r\in\{0,16900,\infty\}\). Substitution into \(r=(X^2+18720^2)/(X+20736)\) yields
+\[
+H(\mathbb Q)=\{(-20736,0),(0,0),(16900,0),\infty\}.
+\]
+No point has \(X>16900\), contradiction.
+
+**Conclusion.** The 5/13 case is impossible. This closes the exceptional denominator left by the opposite-face square-gap argument for numerator 5.
+
+**Evidence.** [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact local descent, torsion and quotient audit](../scripts/5_13_H2_rankzero_and_G3_points.py).
