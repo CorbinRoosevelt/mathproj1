@@ -132,6 +132,7 @@ C=L**3
 assert b*b==d*e
 assert L*L==b*b+d*d
 assert 16900==e
+assert 16900==676*25 and 16900==100*169
 assert 97344==144*676
 assert 14400==144*100
 
@@ -189,6 +190,17 @@ assert c==1024+26244
 assert c-2*a==16900
 # Its quotient by (t,v)->(a^2/t,-a^4*v/t^4) has
 # s=t+a^2/t, X=s-2a, omega=v(t^2-a^2)/t^3 and equation H2.
+# Verify the G3 -> H quotient identity exactly at rational test values.
+def Q_poly(t):
+    return (t-a)**4+b*b*t*t
+def R_poly(t):
+    return (t-1024)*(t-26244)
+for t in (F(1),F(17,3),F(500),F(1024),F(26244)):
+    s=t+F(a*a,t)
+    X=s-2*a
+    omega_sq=t*Q_poly(t)*R_poly(t)*(t*t-a*a)**2/t**6
+    assert omega_sq==F_H(X)
+    assert s-c==R_poly(t)/t
 # For 0<t<1024, s-c=R(t)/t>0, so X>16900.
 # But H2(Q) has only X=-20736,0,16900,infinity.
 assert c-2*a==16900
