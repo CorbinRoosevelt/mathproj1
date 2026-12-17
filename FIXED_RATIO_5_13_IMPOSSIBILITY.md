@@ -94,9 +94,9 @@ as well as
 f(X)+48672=\frac{L(X+48672)}{X+20736},\qquad
 f(X)-7200=-\frac{L(X-7200)}{X+20736}.
 \]
-Consequently the two maps
+Consequently
 \[
-(X,\omega)\longmapsto
+\sigma_\pm(X,\omega)=
 \left(f(X),\ \pm\frac{L^3\omega}{(X+20736)^3}\right)
 \]
 are commuting involutions of \(H\), whose product is the hyperelliptic involution.
