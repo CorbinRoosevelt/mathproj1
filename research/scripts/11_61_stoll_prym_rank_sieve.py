@@ -37,6 +37,97 @@ with redirect_stdout(io.StringIO()):
 
 assert len(MODELS.results) == 22
 
+MR64_BASES = (2, 325, 9375, 28178, 450775, 9780504, 1795265022)
+
+
+def is_prime64(n):
+    if n < 2:
+        return False
+    small = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
+    for p in small:
+        if n % p == 0:
+            return n == p
+    d, s = n - 1, 0
+    while d % 2 == 0:
+        d //= 2
+        s += 1
+    for a in MR64_BASES:
+        if a % n == 0:
+            continue
+        x = pow(a, d, n)
+        if x in (1, n - 1):
+            continue
+        for _ in range(s - 1):
+            x = x * x % n
+            if x == n - 1:
+                break
+        else:
+            return False
+    return True
+
+
+def pollard_rho(n):
+    if n % 2 == 0:
+        return 2
+    c = 1
+    while True:
+        x = y = 2
+        divisor = 1
+        while divisor == 1:
+            x = (x * x + c) % n
+            y = (y * y + c) % n
+            y = (y * y + c) % n
+            divisor = gcd(abs(x - y), n)
+        if divisor != n:
+            return divisor
+        c += 1
+
+
+def factorint_exact(n):
+    """Exact factorization; deterministic Miller-Rabin for all <2^64."""
+    n = abs(int(n))
+    if n < 2:
+        return {}
+    factors = {}
+
+    def split(m):
+        if m == 1:
+            return
+        if m < 2 ** 64 and is_prime64(m):
+            factors[m] = factors.get(m, 0) + 1
+            return
+        # Trial division removes small factors before Pollard rho.
+        for p in (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37):
+            if m % p == 0:
+                factors[p] = factors.get(p, 0) + 1
+                split(m // p)
+                return
+        d = pollard_rho(m)
+        if d == m:
+            raise ArithmeticError("Pollard rho failed to split a composite")
+        split(d)
+        split(m // d)
+
+    split(n)
+    product_check = 1
+    for p, e in factors.items():
+        assert p < 2 ** 64 and is_prime64(p)
+        product_check *= p ** e
+    assert product_check == n
+    return factors
+
+
+def positive_divisors(factorization):
+    values = [1]
+    for p, exponent in factorization.items():
+        values = [
+            value * (p ** k)
+            for value in values
+            for k in range(exponent + 1)
+        ]
+    return sorted(set(values))
+
+
 
 def v_p(n, p):
     n = abs(int(n))
@@ -52,7 +143,7 @@ def minimal_scaling(A, B):
     denoms = (F(A).denominator, F(B).denominator)
     primes = set()
     for d in denoms:
-        primes.update(MODELS.factor_integer(d))
+        primes.update(factorint_exact(d))
     u = 1
     for p in primes:
         eA = v_p(denoms[0], p)
@@ -66,7 +157,7 @@ def minimal_scaling(A, B):
 
 
 def signed_squarefree_divisors(n):
-    primes = list(MODELS.factor_integer(abs(int(n))))
+    primes = list(factorint_exact(abs(int(n))))
     out = []
     for mask in range(1 << len(primes)):
         d = 1
@@ -205,8 +296,8 @@ def rank_upper_bound(A, B):
     Bprime = A * A - 4 * B
     support = sorted(
         {2} |
-        set(MODELS.factor_integer(abs(B))) |
-        set(MODELS.factor_integer(abs(Bprime)))
+        set(factorint_exact(abs(B))) |
+        set(factorint_exact(abs(Bprime)))
     )
     _, alpha = alpha_superset(A, B, support)
     _, alpha_dual = alpha_superset(Aprime, Bprime, support)
