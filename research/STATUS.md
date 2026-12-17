@@ -1480,3 +1480,8 @@ For the (C,B) quartic pairing, the ++ and -- sign quotients have Jacobian Q-isom
 ## Fixed ratio 5/13 — ten diagonal presentations (2026-12-16)
 
 The literature method permits ten choices of the conic presentation, not only the initial (a,b) fiber product. All ten reduced matrices and all 90 pairs of 2-torsion choices have been enumerated exactly. Every factorization field has degree at most two: 37 choices over Q, 27 over Q(sqrt(3842)), 17 over Q(i), and 9 over Q(sqrt(-3842)). This creates two new quadratic-field search branches. The quartics and Selmer sets for these other presentations remain to be constructed. Exact audit: [ten-model script](scripts/5_13_ten_diagonal_models.py).
+
+
+## Fixed ratio 5/13 — explicit Q(sqrt(3842)) candidate (2026-12-16)
+
+The (H,a) diagonal presentation now has explicit quartics and a non-rational pairing over Q(sqrt(3842)). The four auxiliary genus-one quotients have two Q-defined Jacobians, related by the -1 twist. Their rank over the quadratic field reduces to four rational full-2-torsion curves E_d with d=±671 and d=±671·3842. These ranks and the Selmer set remain open. Exact audit: [H,a model script](scripts/5_13_Ha_model_quartic_audit.py); full route: [literature note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
