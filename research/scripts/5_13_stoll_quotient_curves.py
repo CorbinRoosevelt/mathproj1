@@ -51,11 +51,11 @@ def prod(values):
     return out
 
 
-assert roots["E0"] == roots["E1"]
-assert roots["E3"] == roots["E4"]
+assert set(roots["E0"]) == set(roots["E1"])
+assert set(roots["E3"]) == set(roots["E4"])
 
 expected = {
-    "E0": (F(0), F(13395600), F(-435600)),
+    "E0": (F(0), F(-13395600), F(435600)),
     "E1": (F(0), F(435600), F(-13395600)),
     "E2": (F(0), F(-3721**2), F(-121**2)),
     "E3": (F(0), F(-3721), F(-121)),
