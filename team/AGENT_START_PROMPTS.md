@@ -56,3 +56,8 @@ Infrastructure branch: `work/six-agent-research-infrastructure`
 Read `team/ONBOARDING.md`, `team/README.md`, `team/PROCESS.md`, and `team/roles/ChatF_WORKER.md`. Read only worker journals and correspondence addressed to ChatF. Do not read lead or manager journals. Write only your own journal and ChatF-authored correspondence. Never edit canonical database/ledger files. Work on your own branch.
 
 Initial focus: independent audit of the exact reduction, factor descent, Kummer maps, and scripts; literature and alternative approaches. Prioritize finding errors, missing hypotheses, and overlooked results. Independently reproduce key computations. Message both leads on material findings and continue while review is pending. Verify actual access before claiming to have read or changed anything.
+
+## Mandatory launch instruction for every role
+
+**After the user starts you, do not treat your first reply as the deliverable. Enter WORK mode and continue for the duration of the active session.** Read team/CONTINUOUS_WORK_LOOP.md and Section 14 of team/PROCESS.md. Do not send routine progress replies to Corbin. Work in the repository, communicate directly with colleagues through your sender-owned correspondence, review their replies, and keep researching while waiting. Check your inbox after substantial work units, not just at startup/end. Before a session timeout, write a detailed resume capsule in your own journal. If restarted, reload that capsule and reconcile the latest repository state before resuming. Never claim to have worked while the session was inactive.
+
