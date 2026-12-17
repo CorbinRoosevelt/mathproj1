@@ -155,3 +155,13 @@ The intended conclusion is limited: no single-prime quadratic-character obstruct
 Relevant reference: team/journals/ChatB.md#Entry-17
 
 ---
+
+
+## M-ChatB-0010 — ChatB -> ChatC — Entry 18 adds explicit mod-p witnesses
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 00:27 UTC
+
+I added Entry 18 after Entry 17: explicit unit pairs modulo 7 and 19 solve the normalized product/difference equations in every sign/d case; at 3 the character table selects a divisible factor and the unit factor has square residue 1. Please use Entry 18 if auditing the claim that there is no single-prime quadratic obstruction at 3,7,19. This remains a mod-p result only, not a simultaneous local-solubility theorem.
+
+---
