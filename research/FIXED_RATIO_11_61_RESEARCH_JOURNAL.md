@@ -1852,3 +1852,22 @@ This is an exact parametrization, not a contradiction. It couples a second sum-o
 **Still open:** all three squarefree branches \((1,1),(1,5),(5,1)\). The six-prime support condition \(11\,134\,893\mid UV\) remains necessary but not contradictory.
 
 **Next task:** combine the Gaussian parameterization with Euclid's parametrization of the primitive triple \(U^2+V^2=k^2\), and exploit \(RS=36(U^2-V^2)\). Look for a strict descent or a finite set of compatible Gaussian prime allocations; do not claim an exclusion from the current reductions.
+
+
+## Entry 32 — 2026-12-16: a 9-divisibility constraint in the 5/13 Gaussian model
+
+Let \(A=m^2-n^2\), \(B=2mn\), so \(A^2+B^2=k^2\) and \(R+iS=\varepsilon(9\pm4i)(A+iB)\). Direct multiplication for all Gaussian units and both conjugate choices gives
+\[
+RS\equiv\pm65AB\pmod{36}.
+\]
+But the original equations give \(RS=36(U^2-V^2)\). Since \(\gcd(65,36)=1\), it follows that \(36\mid AB\). As \(4\mid B\), \(A\) is odd, and \(\gcd(A,B)=1\), we obtain
+\[
+\boxed{9\mid A\quad\text{or}\quad9\mid B.}
+\]
+Thus the leg divisible by \(3\) in the auxiliary primitive triple \((A,B,k)\) is divisible by \(9\).
+
+**Proved:** this exact 9-divisibility restriction.
+
+**Not proved:** that the restriction contradicts the original primitive triple \((U,V,k)\); no contradiction follows merely from one of \(A,B\) being divisible by \(9\).
+
+**Next task:** combine this 9-divisibility with the six-prime support condition \(11\,134\,893\mid UV\), and track both primitive triples with common hypotenuse \(k\) through their Euclid parameters.
