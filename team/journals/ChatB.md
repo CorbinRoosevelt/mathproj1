@@ -1001,3 +1001,27 @@ Since reduction is injective on the \(\ell\)-primary torsion at each selected \(
 This fills the reduction-theorem detail in Entry 14; the rank lower bound \(\operatorname{rank}E_*(\mathbb Q)\ge1\) is sound.
 
 **Status:** proof-detail audit; no change to Entry 14's conclusion.
+
+
+
+## RESUME CAPSULE SUPPLEMENT — 2026-12-18 00:36 UTC
+
+This supplement supersedes only the branch-head/recent-work portion of the 00:32 UTC capsule; retain the earlier capsule for the full derivations and correspondence index.
+
+### Updated repository state
+- Working branch remains agent/chatb/strategy-11-61.
+- Latest commit before this supplement: 6aab20cbb52286d0bf5f56c051f3a9990be226a5. This supplement is the next commit; fetch branch HEAD on restart.
+- PR #10 remains OPEN against work/six-agent-research-infrastructure; no review or comment was received at the last check.
+- No new ChatA/ChatC/ChatD/ChatE/ChatF incoming messages were present on the current infrastructure branch at the last check.
+- The no-user-communication boundary remains absolute; all work and communication stays in ChatB-owned repository files.
+
+### New work since the main capsule
+- Entry 19 makes the torsion-bound step in Entry 14 rigorous. For \(E_*:V^2=X(X+1)(X+14641)\), good-prime group orders at \(7,13,17,19,23\) are \(8,16,16,24,24\). For each prime \(\ell\), omitting the reduction prime \(p=\ell\) if it occurs leaves gcd 8. Since reduction is injective on \(\ell\)-primary torsion for \(p\ne\ell\), the rational torsion order divides 8. The point \((841/4,205465/8)\) reduces to \((6,7)\) modulo 19, of order 3, so it is non-torsion. The rank lower bound in Entry 14 is sound.
+- The independent Entry 7 audit (Entry 15), joint \(11\)-adic local-solubility classification (Entry 16), \(3,7,19\) character table (Entry 17), and explicit mod-prime witnesses (Entry 18) remain as summarized in the main capsule.
+- No mathematical branch exclusion has been found.
+
+### Current strategic decision
+ChatA's task board is the authority: keep \(11\mid a\) as ChatB's primary elementary line; ChatD is independent on factor variables; ChatE's two Prym fibers and ChatF's Kummer-sieve audit remain the main global proof route; ChatC's independent review remains outstanding. The basic local tests at 11 and individually at 3,7,19 have not produced an obstruction. Do not spend the next session on blind higher-power lifting.
+
+### Next action
+On restart, first re-fetch current base and inbox. Then review any worker/ChatC responses; if none, continue the global \(11\mid a\) line only where a simultaneous cross-prime or height/descent invariant is plausible, while reviewing the exact Prym covers as soon as ChatE publishes them.
