@@ -39,8 +39,8 @@ still user-replayed Magma outputs, so that version was explicitly conditional.
 An exact 2-Selmer computation now proves rank one independently. It enumerates
 64 signed squareclass triples, checks primitive local solubility modulo
 \(2^6,5^2,7^2,337\), and leaves exactly eight classes. Explicit rational
-covering points show all eight are globally soluble. Hasse's bound and
-Hensel's lemma handle all other primes. See
+covering points show all eight are globally soluble; every other candidate
+fails at one of the four tested primes. See
 **research/7_25_TWO_SELMER_DESCENT.md** and
 **research/scripts/7_25_two_selmer_exact.py**.
 
