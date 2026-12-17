@@ -150,8 +150,26 @@ Thus
 \[
 J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
 \]
-Since \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\), this gives the exact lower bound
+The genus-five factor further splits. Its involution \((\rho,\eta)\mapsto(-\rho,\eta)\) has quotient
 \[
-\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge5.}
+G_2:\eta^2=Q(t)R(t),\qquad t=\rho^2,
 \]
-The rank of \(J(C_{5,\rho})\) is not yet determined. This is an alternative quotient presentation; no identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
+and the composition with the hyperelliptic involution has quotient
+\[
+G_3:v^2=tQ(t)R(t),\qquad v=\rho\eta.
+\]
+Thus \(J(C_{5,\rho})\sim J(G_2)\times J(G_3)\).
+
+The reciprocal involutions on these two factors give:
+- \(J(G_2)\sim E_{130}\times E_-\), with \(\operatorname{rank}E_{130}=2\) by the corrected 2-isogeny descent and \(E_-\) equal to the rank-one \(E_+\) factor of \(C_2\). Hence \(\operatorname{rank}J(G_2)=3\).
+- \(J(G_3)\) has elliptic quotient \(E_3:y^2=x^3+33800x^2+636048400x\). The point \((624260,506797200)\) is non-torsion: good-reduction orders at \(7,11,17,19\) are \(4,8,20,28\), while its reduction modulo \(11\) has order \(8\). Thus \(\operatorname{rank}J(G_3)\ge1\).
+
+Consequently
+\[
+\operatorname{rank}J(C_{5,\rho})\ge3+1=4
+\]
+and, since \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\),
+\[
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge4+1+4=9.}
+\]
+This meets the genus \(g(X_9)=9\), so ordinary Chabauty on \(X_9\) is unavailable. The quotient decompositions and exact arithmetic are recorded in [the genus-five rank-floor note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [the corrected \(E_{130}\) descent](scripts/5_13_G2_elliptic_quotient_rank2.py), and [the \(E_3\) point certificate](scripts/5_13_G3_elliptic_quotient.py). No birational identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
