@@ -6,6 +6,8 @@ U^2+V^2=k^2,\quad x^2=169U^2+25V^2,\quad y^2=25U^2+169V^2,
 \]
 with \(\gcd(U,V)=1\) and opposite parity. Paired factorization leaves the three squarefree branches \((1,1),(1,5),(5,1)\), while a finite residue sieve through \(p\le500\) proves \(11,134,893\mid UV\). The coprime Gaussian parametrization \(R+iS=\varepsilon(9\pm4i)(m+in)^2\), with \(k=m^2+n^2\), now gives the stronger exact restriction \(72\mid AB\), where \(A=m^2-n^2\), \(B=2mn\). Thus either \(A=9a,B=8b\) or \(A=a,B=72b\), and the resulting square products have factor gcd supported on \(5,13\). Retaining both squarefree equations produces smooth genus-one coverings with common Jacobian \(E_0:y^2=x(x+65^2)(x+97^2)\), whose rational torsion has order 8 and whose rank is proved exactly 1 by a 2-isogeny descent plus an explicit non-torsion point. A finite exact sieve modulo 32 and 97² eliminates four of the nine coprime squarefree pairs \((d,e)\), leaving five pairs for each case/sign; those five also pass all prime moduli \(p\le500\) and the recorded higher prime powers. The original paired-factor branch \((1,1)\) is eliminated modulo 25. The asymmetric branches force one new squarefree part to contain \(5\), leaving four full-cover pairs: \((1,65),(5,13),(13,5),(65,1)\). Each of the four remaining coverings has an explicit rational boundary point; since \(E_0\) has rank one, each has infinitely many rational points. The remaining obstruction must use the original positivity, primitive-factor, and divisibility conditions, not rational-point nonexistence on the bare coverings. The \(5/13\) case remains open. Details: [factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [Gaussian product audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), [squarefree-cover local sieve](scripts/5_13_squarefree_cover_local_sieve.py), [shared-Jacobian audit](scripts/5_13_shared_jacobian_audit.py), [exact 2-isogeny rank proof](scripts/5_13_E0_isogeny_descent.py), [central ledger](../FIXED_RATIO_LEDGER.md).
 
+
+**Correction (2026-12-17):** the later genus-five/Stoll block previously labelled 5/13 was based on the 61/11 curve and is not part of this 5/13 problem. The correct 5/13 full-cover maps and genus-five quotient are documented in research/5_13_FULL_COVER_E0_AND_GENUS5.md; see the audit correction at the end of this status file.
 ## Fixed ratio 4/5 — impossibility proved (2026-12-16)
 
 The exact two-factor analysis leaves six squarefree pairs modulo \(16\). A modulo-\(3\) comparison eliminates \((1,1)\); primitivity of \(a^2+b^2=H^2\) eliminates all three branches with \(3\mid d\). The only remaining pairs are \((1,5)\) and \((5,1)\), each forcing exactly one of \(a,b\) divisible by \(5\) and \(5\nmid H\). Both yield two primitive Pythagorean triples with common hypotenuse, hence a rational \(p>1\) on \(q^2=25p^4+14p^2+25\). A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) proves rank zero and classifies all rational points, none permitting \(p>1\). Therefore no perfect cuboid has edge/body-diagonal ratio \(4/5\). Full proof and arithmetic audit: [4/5 factorization and elliptic descent](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
@@ -1462,44 +1464,45 @@ The previously recorded (11/61) parity proof is withdrawn: it used the false ide
 The exceptional \(3/5\) case is now excluded by a hand-checked factorization and 2-isogeny descent; no computer algebra is used. This supersedes the earlier audit entries marking \(3/5\) open. The former modulo-5 nonsquare proof remains withdrawn. Full derivation: [FIXED_RATIO_3_5_IMPOSSIBILITY.md](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The current fixed-ratio ledger has been updated.
 
 
-## Fixed ratio 5/13 — genus-five fiber-product route (2026-12-16)
+## Audit correction — 5/13 genus-five/Stoll block was actually 11/61 (2026-12-17)
 
-The exact genus-five curve has been birationally rewritten as a fiber product of two coprime quartics, each with a useful quadratic factorization over Q(i). The four genus-one quotients have two distinct explicitly computed Jacobians. This matches the hypotheses and architecture of González-Jiménez's covering-collection / elliptic-Chabauty method; Stoll's more general Prym covering method is a fallback. The required rank bound is <2 over Q(i), and it has not yet been established. The 5/13 case remains open. Full derivation: [route note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact standard-library audit: [script](scripts/5_13_genus5_fiber_product_audit.py).
+A direct comparison of the exact reduction notes found a material target conflation. The diagonal genus-five curve
+\[
+H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2
+\]
+is the 11/61 fixed-ratio curve, as recorded in FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md. It is not the 5/13 system
+\[
+U^2+V^2=k^2,\quad X^2=169U^2+25V^2,\quad Y^2=25U^2+169V^2.
+\]
+The previous 5/13 genus-five route note and the associated 5_13_stoll_*, 5_13_ten_diagonal_models.py, and 5_13_Ha_model_quartic_audit.py calculations are therefore misattributed and must not be used as evidence for 5/13. Entry 48 of the research journal is superseded on this point. The earlier 11/61 material remains a separate research record.
 
+The correct 5/13 path is the paired-factorization/Gaussian-product reduction at the beginning of this status file, together with the exact map calculation in research/5_13_FULL_COVER_E0_AND_GENUS5.md and research/scripts/5_13_full_cover_E0_maps.py.
 
-## Fixed ratio 5/13 — all quartic root pairings enumerated (2026-12-16)
+### Exact 5/13 full-cover map milestone (2026-12-17)
 
-All nine combinations of the three root pairings of each monic quartic have been enumerated exactly. The only rational factorization field is Q for (A,A); the other eight are Q(i). Four combinations have all four auxiliary Jacobians defined over Q: (A,A), (A,B), (B,B), (C,B). These offer the best first rank targets because rank over Q(i) splits into the rank of E and its -1 quadratic twist over Q. No rank or nonexistence result is claimed. Exact audit: [all-pairings script](scripts/5_13_genus5_all_root_pairings.py); full method note: [literature route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
+All sixteen surviving full-cover models (four (d,e) pairs, two cases, two signs) now have explicit rational birational maps to
+\[
+E_0:\ y^2=x(x+4225)(x+9409).
+\]
+The boundary point maps to (-9409,0); the normalized Kummer functions are [x+9409] and [-x(x+9409)]. Positivity is exactly
+\[
+-9409<x<-6305,\qquad y>0.
+\]
+The exact standard-library script checks the maps, inverse identities, Kummer translation, and the positivity endpoints.
 
+Reinstating the original Pythagorean condition on the Gaussian legs gives a quartic with Jacobian
+\[
+E_{65}:\ \mathcal Y^2=\mathcal X^3-9360^2\mathcal X.
+\]
+Its pullback to E0 is universal across the sixteen models and yields the squarefree genus-three curve C3 and genus-five quotient C5:
+\[
+C_3:\ W^2=H(x),\qquad
+C_5:\ V^2=x(x+4225)(x+9409)H(x),
+\]
+\[
+H(x)=((x+4225)^2+4680^2)^4+
+18720^2[x(x+4225)(x+9409)]^2.
+\]
+The full fiber product X9 has genus nine and Jacobian isogenous to E0 x J(C3) x J(C5). Every original solution yields a rational point on C5 in the positive interval and a lift to X9. C5 alone is a necessary quotient; rational points need not lift.
 
-## Fixed ratio 5/13 — rank of one auxiliary sign quotient
-
-For the (C,B) quartic pairing, the ++ and -- sign quotients have Jacobian Q-isomorphic to the plus congruent-number curve with parameter 1342, 2-isogenous to E_671. Monsky's matrix and an explicit rational triangle prove rank E_671(Q)=1, hence rank of this auxiliary Jacobian over Q(i) is exactly 2. This prevents using those two signs for the trivial twist, but does not rule out the pairing: the covering method needs only one sign quotient of rank <2 for each twist class. The other signs and twists remain open. Exact audit: [Monsky/rank script](scripts/5_13_congruent_671_monsky_audit.py).
-
-
-## Fixed ratio 5/13 — ten diagonal presentations (2026-12-16)
-
-The literature method permits ten choices of the conic presentation, not only the initial (a,b) fiber product. All ten reduced matrices and all 90 pairs of 2-torsion choices have been enumerated exactly. Every factorization field has degree at most two: 37 choices over Q, 27 over Q(sqrt(3842)), 17 over Q(i), and 9 over Q(sqrt(-3842)). This creates two new quadratic-field search branches. The quartics and Selmer sets for these other presentations remain to be constructed. Exact audit: [ten-model script](scripts/5_13_ten_diagonal_models.py).
-
-
-## Fixed ratio 5/13 — explicit Q(sqrt(3842)) candidate (2026-12-16)
-
-The (H,a) diagonal presentation now has explicit quartics and a non-rational pairing over Q(sqrt(3842)). The four auxiliary genus-one quotients have two Q-defined Jacobians, related by the -1 twist. Their rank over the quadratic field reduces to four rational full-2-torsion curves E_d with d=±671 and d=±671·3842. These ranks and the Selmer set remain open. Exact audit: [H,a model script](scripts/5_13_Ha_model_quartic_audit.py); full route: [literature note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
-
-
-## Fixed ratio 5/13 — Stoll Prym-covering route (2026-12-16)
-
-The literature review identified a more general route than the GJ four-sign-quotient method. Stoll uses the full 5-dimensional rational 2-torsion kernel of the genus-five Jacobian isogeny, giving 30 nonzero T-classes in two Prym cases, with multiple field representations and 2-isogenous curves. The five quotient elliptic curves for this problem reduce to three Q-isomorphism classes, all with full rational 2-torsion. Exact audit: [Stoll quotient curves](scripts/5_13_stoll_quotient_curves.py). Next: compute their full 2-Selmer groups and Kummer maps, then determine the finite locally surviving covering set using the two known sign-orbits.
-
-
-The Stoll Prym class combinatorics are now checked exactly: 15 disjoint-edge classes give 60 Case-1 genus-one models; 15 adjacent-edge classes with two representations give 30 Case-2 models. One nonzero class (the K4 class) is omitted. Total: 90, before 2-isogenous alternatives. See [exact F2 enumeration](scripts/5_13_stoll_prym_class_enumeration.py).
-
-
-## Fixed ratio 5/13 — all Stoll fields screened; rational genus-one quotients constructed (2026-12-16)
-
-The 90 Stoll models fall into five fields: 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)). The 22 rational-field models have been explicitly parametrized and converted to binary quartics, yielding 12 rational Jacobians with rational 2-torsion. Exact scripts: [field screen](scripts/5_13_stoll_field_screen.py) and [rational quotients](scripts/5_13_stoll_rational_quotients.py). The 12 rational Jacobians are enumerated, but their rank bounds are deferred until after the quotient-map/Kummer and compatible Selmer-image stage; see the corrected handoff below.
-
-
-## Fixed ratio 5/13 — corrected Stoll handoff (2026-12-17)
-
-The 90-model enumeration, exact five-field screen, and 22 rational genus-one quartics/12 rational Jacobians are completed precomputations. **Do not rank the 12 Prym Jacobians yet.** Stoll's dependency order requires quotient maps and Kummer functions first; compute the three distinct quotient curves' 2-Selmer data, assemble the compatible global H_0, determine H_1 from the actual images of both known sign-orbits, and intersect local images to obtain H'_0. Only surviving classes in H'_0/H_1 justify Prym rank work. No H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 5/13 impossibility proof is established. No Magma. The complete handoff, exact start files, audit warnings, and user's repo-first autonomous-work expectations are in [journal Entry 48](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md); the roadmap is §12 of [the covering route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
+5/13 remains open. The ranks/Selmer groups of J(C3) and J(C5), rational points on C5/X9, lifting, primitive gcd conditions, and the forced support 11134893 | UV remain unresolved. Do not infer impossibility from rank(E0)=1 alone. Next task: compute independently certified Selmer/rank information for J(C3) and J(C5), then combine it with the positive interval and forced-support constraints.
