@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "794e08dee32c8ad5ee72743163d198173b81883d",
+  "snapshot_commit": "7051a7ba9a7af1ffaf6687af3fb8b29a5bd8e450",
   "count": 624,
   "entries": [
     {
@@ -3713,7 +3713,7 @@
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "c422d1d66a622999242ea45b760a2810856be63d",
+      "blob_sha": "dcfdc1e4a90168bc09e6f4faf74a6f69835c2351",
       "size_bytes": 13480,
       "category": "research_note"
     },
