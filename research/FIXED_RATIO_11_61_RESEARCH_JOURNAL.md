@@ -2962,3 +2962,41 @@ However, (Q(\rho_2)=(\rho_2^2-5184)^4+18720^2\rho_2^4) reduces to 29 modulo 43, 
 More generally, the non-torsion point implies that (D_0(mathbb Q)) has infinitely many points with (0<\rho<32): its even multiples are dense in the identity component of (G(mathbb R)), and points near the identity have (x>12610). This rules out any strategy that tries to eliminate the problem using the rank-one D0 curve alone. The next sieve must impose the genus-three D square condition on the rank-one group simultaneously.
 
 The exact map, inverse, boundary order-four point, in-interval double, and mod-43 obstruction are checked in research/scripts/5_13_D0_explicit_nontorsion_point.py and documented in research/5_13_D0_EXPLICIT_NONTORSION_POINT.md. The 5/13 problem remains open.
+
+
+## Entry 56 — The simultaneous D,D0 cover is the full X9
+
+**Date:** 2026-12-17
+
+A key model-identification issue is now settled. The two conditions
+\[
+D:z^2=(\rho^2-5184)^4+18720^2\rho^4,
+\qquad
+D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)
+\]
+are not merely independent necessary tests followed by another lift. Their fiber product over the rho-line is birational to the full genus-nine (X_9) from the original paired-factor/Gaussian construction.
+
+Starting from (X_9:y^2=f(x), W^2=H(x)), with (c=6305^2) and (\tau=x+c/x+13634), the exact identities are
+\[
+f(x)=x^2\tau,\qquad
+H(x)=x^4((\tau-5184)^4+18720^2\tau^2).
+\]
+The map is
+\[
+\rho=-y/x,\quad z=W/x^2,\quad z_0=x-c/x.
+\]
+Conversely, from a simultaneous D,D0 point,
+\[
+x=(\rho^2-13634+z_0)/2,\quad y=-x\rho,\quad W=x^2z.
+\]
+The discriminant identity in D0 is exactly what makes the inverse x-coordinate rational. Both compositions are inverse on dense open sets.
+
+For the original positive branch, the sign/interval conditions are
+\[
+0<\rho<32,\quad z>0,\quad z_0<0,
+\]
+equivalent to (-9409<x<-6305,y>0,W>0). Thus the earlier wording that a separate C5/X9 lift must follow the simultaneous D,D0 analysis is corrected: that simultaneous fiber product already is X9. What remains is to determine its rational points in the specified real region and enforce the primitive gcd and forced-support condition (11134893\mid UV).
+
+Exact derivation and checks: research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md and research/scripts/5_13_X9_rho_fiber_product_map.py. The script's exact identities and boundary-map assertions were run successfully.
+
+**Next task:** exploit the now-explicit E0 rank-one quotient and the genus-three D quotient to set up a certified Mordell--Weil sieve on X9 in the branch (0<\rho<32,z>0,z_0<0), then reinstate primitive/support conditions. 5/13 remains open.
