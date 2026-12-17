@@ -610,12 +610,11 @@ P=(464882,1729825922),\qquad 2P=(14641,0),
 \]
 so one of these 2-torsion points is twice a rational point of order four. Because the three nonzero rational 2-torsion points define three distinct 2-isogeny directions, a higher 2-power descent should compare all three rather than privilege the kernel at \((0,0)\).
 
-A Magma driver has been added at `research/scripts/11_61_eh_higher_2power_magma.m`. It verifies the displayed torsion coordinates and invokes
-`TwoPowerIsogenyDescentRankBound(E,T : MaxSteps:=5, ReturnFourCoverings:=true)`
-for each kernel. The Magma handbook documents this routine as a higher 2-power descent that returns a rank upper bound and covering data.
+A Magma driver is maintained at `research/scripts/11_61_eh_higher_2power_magma.m`. It verifies the displayed torsion coordinates and calls
+`TwoPowerIsogenyDescentRankBound(E,T : MaxSteps:=6, Cutoff:=0)`
+for each of the three kernels. The optional sixth step is the documented 8-descent step available when the curve or its 2-isogenous partner has full rational 2-torsion. The rank-bound mode leaves `ReturnFourCoverings` false. **Important API detail:** setting `ReturnFourCoverings:=true` switches to a separate minimum descent sequence for producing 4-coverings and ignores `MaxSteps` and `Cutoff`; the driver documents this as a separate optional call rather than combining the modes.
 
-**Execution status:** prepared but not run. Magma is not installed in the current execution environment. Consequently this section reports no computed rank improvement and no decision on the three global cosets. The exact rank interval remains
+**Execution status:** prepared but not run; Magma is not installed in the present environment. No computed rank improvement or global-coset decision is claimed. The exact rank interval remains
 \[
 1\le r(E_H)\le3.
 \]
-The next action is to execute the script, audit the three outputs, and use the surviving four-coverings for a further descent or Cassels–Tate calculation.
