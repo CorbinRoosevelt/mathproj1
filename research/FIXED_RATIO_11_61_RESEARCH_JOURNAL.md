@@ -1672,3 +1672,58 @@ This does not obstruct the branch: \(17^4\equiv21\pmod{25}\), and the unit fourt
 **No 5-adic branch has been eliminated.** In particular, the modulo-25 condition is soluble and must not be reported as an obstruction.
 
 **Next task:** pursue a global relation/descent on the five remaining branches, or establish a genuine higher obstruction rather than extrapolating from the first few congruences. The old M-211 quartic remains conditional until every branch is covered.
+
+
+## Entry 28 — 2026-12-16: exclude four of the five 4/5 branches
+
+### Branch interpretation
+
+For \((1,5),(3,15)\), \(5\mid a\); for \((5,1),(15,3)\), \(5\mid b\). Coprimality ensures the other leg is a 5-adic unit, so \(5\nmid H\). These are precisely the branches in which the missing M-211 assumption \(5\nmid k\) holds: the exact converse cuboid has chosen edge \(4H\) and space diagonal \(5H\), so \(k=H\).
+
+### Repaired quartic reduction for those four branches
+
+Assume \(5\mid b\), after swapping \(a,b\) if necessary, and write \(b=5U\), \(a=C\). Then
+\[
+C^2+(5U)^2=H^2.
+\]
+The face diagonal on the \(4H,3C\) face has square
+\[
+16H^2+9C^2=25(C^2+16U^2),
+\]
+so \(v^2=C^2+16U^2\) for an integer \(v\). Hence
+\[
+C^2+(5U)^2=H^2,\qquad v^2+(3U)^2=H^2.
+\]
+Both triples are primitive: \(\gcd(C,U)=1\), \(5\nmid C\), and any prime dividing \(v,3U\) would also divide \(C,U\).
+
+Applying Euclid's parametrization to both triples, with the two parity cases \(U\) even and \(U\) odd, gives in either case a rational \(p>1\) satisfying
+\[
+q^2=25p^4+14p^2+25.
+\]
+The exact substitutions are now recorded in the companion audit note.
+
+### Independent audit of the quartic descent
+
+The quartic maps birationally (away from its explicitly excluded exceptional points) to
+\[
+E:y^2=x(x-64)(x+36).
+\]
+For \(E\), the descent candidates are \(\pm1,\pm2,\pm3,\pm6\). Direct exhaustive primitive-residue enumeration confirms that the covering quartics for \(\pm2\) have no square right-hand side modulo \(25\), and those for \(\pm3,\pm6\) have none modulo \(9\); the classes \(1,-1\) are represented. Thus the first descent image has size \(2\).
+
+The 2-isogenous curve is \(E':y^2=x(x^2+56x+10000)\). Its real locus restricts to positive classes \(1,2,5,10\); classes \(1,5\) are represented, and the quartic coverings for \(2,10\) are excluded modulo \(16\). The dual image also has size \(2\). The rank formula gives rank zero.
+
+The discriminant is \(2^{24}3^45^4\); exact point counts are \(\#E(\mathbb F_7)=8\) and \(\#E(\mathbb F_{11})=16\). These bound rational torsion by \(8\). The eight displayed points in the companion note exhaust \(E(\mathbb Q)\); their inverse quartic parameters are only \(0,\pm1\), while the two exceptional elliptic points are not images of finite quartic parameters. Thus no quartic point has \(p>1\).
+
+### Result and remaining case
+
+**Proved:** the four branches \((1,5),(3,15),(5,1),(15,3)\) are impossible.
+
+The only remaining branch is
+\[
+(d,d')=(3,3),\quad
+a=uv,\ b=2xy,\quad
+5H=3(x^2+y^2),\quad10H=3(u^2+v^2),
+\]
+where \(5\mid H\). The modulo-\(25\) condition \((u/x)^4\equiv21\pmod{25}\) is soluble (for example \(17^4\equiv21\)), so it is not a local obstruction.
+
+**Next concrete task:** attack the sole \((3,3)\), \(5\mid H\) branch globally. Do not claim the 4/5 case proved until this last branch is excluded or explicitly shown to contain a valid cuboid.
