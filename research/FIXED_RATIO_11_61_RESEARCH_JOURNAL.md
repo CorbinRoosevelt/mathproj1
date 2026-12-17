@@ -1985,3 +1985,57 @@ I also checked both divisibility normal forms and the \(T=65ab\) normalization i
 **Errors corrected:** Entry 32's \(36\mid AB\) was valid but not sharp; the common-hypotenuse sum had not been fully exploited. No prior conclusion is withdrawn.
 
 **Next concrete task:** split the two square products into squarefree parts \(1,5,13,65\), then combine those classes with the three original factorization branches. Seek a strict descent or a complete branch exclusion; do not claim \(5/13\) impossible from the present conditions.
+
+
+## Entry 34 — 2026-12-16: squarefree-cover genus-one reduction and local pair elimination
+
+### Squarefree split and two different elliptic curves
+
+From Entry 33, write the two square products as \(P=aL_1\) and \(Q=bL_2\). Their factor gcds divide \(65\), so there are squarefree parts
+\[
+d,e\in\{1,5,13,65\},\qquad \gcd(d,e)=1,
+\]
+and positive integers \(r,s,u,v\) with
+\[
+a=dr^2,\quad L_1=ds^2,\qquad b=eu^2,\quad L_2=ev^2.
+\]
+There are nine ordered coprime pairs \((d,e)\).
+
+Multiplying the two linear equations cancels \(d/e\) and gives the product-only genus-one quartics
+\[
+C_I:Z^2=(X^2-81)(64X^2-9409),\qquad
+C_{II}:Z^2=(X^2-1)(5184X^2-9409).
+\]
+Both have the same Jacobian \(E_*:y^2=x^3-21553309467x+1215909724566474\). This curve has torsion order \(8\) and positive rank: it is isomorphic to \(y^2=x(x+625)(x+28561)\), which has the non-torsion point \((291785,165324510)\), certified by Lutz--Nagell after an integral short-model change. Therefore the product-only curves have infinitely many rational points; they cannot alone exclude the cuboid.
+
+### Retain both equations: common Jacobian of the full coverings
+
+The full equations are the smooth intersections of two quadrics (8-I), (8-II) in the dedicated [Gaussian product audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md). Their pencil determinant quartics have identical invariants
+\[
+I=66626881,\qquad J=-190803562558,
+\]
+independent of the case, sign, and ratio \(d/e\). Their common Jacobian is isomorphic to
+\[
+E_0:\quad y^2=x(x+65^2)(x+97^2).
+\]
+The torsion subgroup of \(E_0(\mathbb Q)\) is exactly order \(8\): two explicit order-four points are \((6305,1021410)\) and \((-6305,201760)\), both doubling to \((0,0)\); reduction at good primes \(7,11\) gives point counts \(8,8\). The rank of \(E_0\) is **not** determined.
+
+### Finite local elimination of four squarefree pairs
+
+For each case and each sign, exhaustive projective residue enumeration of the full two-quadric equations modulo \(2^5=32\) and \(97^2=9409\) eliminates
+\[
+(1,5),\ (1,13),\ (5,1),\ (13,1).
+\]
+The five remaining pairs are
+\[
+\boxed{(1,1),\ (1,65),\ (5,13),\ (13,5),\ (65,1).}
+\]
+The two projective charts \(r=1\) and \(u=1\) are exhaustive: if \(p\mid r,u\), squarefreeness of \(d,e\) forces \(p\mid s,v\), contradicting primitiveness. The finite test is reproducible in research/scripts/5_13_squarefree_cover_local_sieve.py. The exact pencil invariants, torsion points, and finite-field counts are checked in research/scripts/5_13_shared_jacobian_audit.py. Both scripts were independently replayed in Python during this run.
+
+### Closeout and boundary
+
+**Proved:** the squarefree split; both common-Jacobian calculations; positive rank of the product-only Jacobian; exact order-eight torsion of the full-cover Jacobian; and the four local exclusions modulo \(32\) and \(9409\).
+
+**Unresolved:** the rank and rational-point structure of \(E_0\); global solubility of the five surviving full coverings; compatibility with the original paired-factor branches \((1,1),(1,5),(5,1)\); and the original \(5/13\) nonexistence question.
+
+**Next task:** determine the rank/2-isogeny descent data for \(E_0\), then settle the five remaining genus-one coverings globally. Recombine any surviving points with the original factorization branches and \(11,134,893\mid UV\). The \(5/13\) case remains open; no impossibility claim is made.
