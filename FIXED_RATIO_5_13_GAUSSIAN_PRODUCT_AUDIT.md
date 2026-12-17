@@ -305,13 +305,14 @@ I=66626881,\qquad J=-190803562558.
 \]
 Their common Jacobian is
 \[
-E_0:\quad y^2=x^3-1798925787x+514? 
+E_{\rm cov}:\quad y^2=x^3-1798925787x+5151696189066
+=(x-40902)(x-2877)(x+43779).
 \]
-or, after the rational scaling \(x_*=9x+40902,\ y_*=27y\), the simpler integral model
+Under the rational scaling \(x_*=9x+40902,\ y_*=27y\), this is isomorphic to the simpler integral model
 \[
 \boxed{E_0:\quad y^2=x(x+65^2)(x+97^2).}
 \]
-The displayed factorization is the convenient model; the pencil invariants above are the exact common-Jacobian calculation. The rank of \(E_0\) is not determined here.
+The pencil invariants above are the exact common-Jacobian calculation. The rank of \(E_0\) is not determined here.
 
 The torsion subgroup of \(E_0(\mathbb Q)\) is exactly of order \(8\). The point
 \[
