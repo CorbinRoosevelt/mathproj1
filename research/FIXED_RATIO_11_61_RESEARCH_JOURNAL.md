@@ -2458,3 +2458,21 @@ have distinct sign-orbits, each of size eight because one coordinate is zero. Th
 **Not proved:** the quotient 2-Selmer groups, Kummer-image subgroups H0/H1/H0', any Prym rank bound, or 5/13 nonexistence.
 
 **Next concrete task:** compute full 2-Selmer groups of the three quotient elliptic curves and derive explicit Kummer maps from C to their squareclass pairs. Evaluate on both known sign-orbits, then use local images at good primes to determine H0'. Only after this finite covering set is known should we enumerate the Prym curves.
+
+
+## Entry 45 — 2026-12-16: exact F2 enumeration of Stoll's Prym classes
+
+I translated the divisor relations in Stoll §2 into an explicit F2 quotient. Let the ten D_ij be the edges of K5. Differences are even-weight vectors in F2^10, and the four independent relations are star_i+star_0 for i=1,...,4, expressing that each star sum is 2L. The quotient has dimension five.
+
+Enumerating all 45 unordered pairs of distinct D_ij gives exactly 30 distinct nonzero classes. They split into:
+- 15 disjoint-edge classes (Case 1), each with one representation. Each has four choices of endpoint representatives, hence 60 genus-one curves.
+- 15 adjacent-edge classes (Case 2), each with two representations, hence 30 genus-one curves.
+The one missing nonzero class is represented by all six edges of a K4. Thus the 90 genus-one models in Stoll's algorithm are exactly 60+30. The optional 2-isogenous alternatives are additional.
+
+The exact script is research/scripts/5_13_stoll_prym_class_enumeration.py. It checks relation rank, quotient dimension, the 30 represented classes, both 15/15 case counts, representation multiplicities, and the K4 description of the omitted class.
+
+**Proved:** the exact combinatorial enumeration and count of Stoll's 90 candidate genus-one models.
+
+**Not proved:** any of the 90 rank bounds, the Selmer-image set H0', or the 5/13 result.
+
+**Next:** build the 90 models from the actual coefficient matrix, starting with those whose field algebra has degree 1 or 2, then compare exact discriminants and rational 2-isogeny Selmer bounds. This is now a concrete, bounded task, not an open-ended retry.
