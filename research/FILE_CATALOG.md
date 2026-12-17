@@ -5,6 +5,7 @@
 
 - [Exact full-cover maps and genus-5 quotient](5_13_FULL_COVER_E0_AND_GENUS5.md) — explicit rational maps for all sixteen surviving full-cover models to \(E_0:y^2=x(x+65^2)(x+97^2)\), common Kummer functions, exact positive interval, the omitted Pythagorean quartic, and the universal genus-three/genus-five/genus-nine pullback models.
 - [Full-cover map verification](scripts/5_13_full_cover_E0_maps.py) — standard-library exact check of all sixteen maps and inverse identities, Kummer translation, positivity endpoints, the common \(E_{65}\) quartic coefficient, and squarefreeness/genus of the universal \(C_3,C_5\) models.
+- [Genus-two quotient and elliptic factors](5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md) — the positive interval becomes 0<tau<1024; the genus-two Jacobian splits up to isogeny as E+ x E-, with both factors of positive rank. Exact audit: scripts/5_13_genus2_quotient_audit.py.
 
 ## Fixed ratio 4/5 — complete impossibility proof and factorization audit
 - [Two-factor branch analysis](../FIXED_RATIO_4_5_FACTOR_AUDIT.md) — exact reversible cuboid reduction; two factorizations with common squarefree parts dividing 15; modulo-16 leaves six branches; modulo 3 eliminates (1,1) and all branches with 3|d, leaving (1,5) and (5,1), both excluded by the hand-checked quartic 2-isogeny descent. This is the complete 4/5 impossibility proof.
