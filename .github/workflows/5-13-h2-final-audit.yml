@@ -1,0 +1,22 @@
+name: 5/13 final quotient audit
+
+on:
+  push:
+    paths:
+      - "research/scripts/5_13_H2_rankzero_and_G3_points.py"
+      - ".github/workflows/5-13-h2-final-audit.yml"
+  pull_request:
+    paths:
+      - "research/scripts/5_13_H2_rankzero_and_G3_points.py"
+      - ".github/workflows/5-13-h2-final-audit.yml"
+
+jobs:
+  exact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact standard-library audit
+        run: python research/scripts/5_13_H2_rankzero_and_G3_points.py
