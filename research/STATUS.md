@@ -1,3 +1,11 @@
+## Fixed ratio 3/5 — exclusion proof audited and repaired (2026-12-16)
+
+The exceptional ratio \(3/5\) is excluded. The proof reduces a hypothetical cuboid to
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+9b^2,\quad N^2=9a^2+25b^2,\quad \gcd(a,b)=1.
+\]
+The two factorizations produce squarefree parameters \(e,e'\in\{1,5\}\). The modulo-8 and coprimality arguments leave exactly two branches, \((e,e')=(5,1)\) and \((1,5)\); both yield a pair of squares whose difference is \(15h^2\), hence a rational point with positive square \(X=t^2\) on \(E:Y^2=X(X+9)(X+25)\). A hand-checked 2-isogeny descent gives rank zero. In the dual descent, the positive class \(2\) is explicitly excluded modulo \(3\); the real-locus argument alone is not used to discard it. Reduction at \(7,11\) classifies the eight rational points, none with positive square \(x\)-coordinate. Full proof and audit: [3/5 proof](../FIXED_RATIO_3_5_IMPOSSIBILITY.md), [ledger](../FIXED_RATIO_LEDGER.md).
+
 ## 11/61 fixed-ratio rank update
 
 The three quotient Jacobians (E_{ab},E_{MN},E_H) all have explicit non-torsion rational points. Exact 2-isogeny images prove r(E_ab)=2 and r(E_MN)=1; the local prime-square sieve bounds 1<=r(E_H)<=3. Thus
