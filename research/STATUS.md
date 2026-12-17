@@ -1590,3 +1590,10 @@ It follows that \(\operatorname{rank}J(C_{5,\rho})\ge4\) and
 This equals the genus of \(X_9\); ordinary Chabauty on the full genus-nine curve is unavailable. This rank floor is structural progress only; the rational points in the required real region and the original primitive conditions remain unresolved.
 
 Details: [genus-five quotient rank-floor note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [E130 rank-two audit](scripts/5_13_G2_elliptic_quotient_rank2.py), [E3 non-torsion audit](scripts/5_13_G3_elliptic_quotient.py).
+
+
+## Replacement proof audit — fixed ratio 5/13 (2026-12-17)
+
+The earlier Entry 60 / E130-to-rank-zero closure remains withdrawn and is not evidence for 5/13. The current replacement proof in FIXED_RATIO_5_13_IMPOSSIBILITY.md is a distinct argument: it maps the full genus-nine cover to G3, then to the genus-two curve H, and determines H(Q) using two elliptic quotients of the rank-zero curve E_H:y^2=x(x-25)(x+144). The required positive branch forces X>16900, while H(Q) consists only of (-20736,0), (0,0), (16900,0), and infinity.
+
+An independent audit of the original paired-factor/Gaussian reduction, all sixteen full-cover models, the G3-to-H map, the two quotient maps, the 2-isogeny descent, and the torsion bound is recorded in research/5_13_REPLACEMENT_PROOF_AUDIT.md. Exact symbolic rational-function checks and the finite descent are in research/scripts/5_13_H2_symbolic_audit.py. The replacement proof supersedes the stale "5/13 remains open" statements above; the false E130 proof remains withdrawn. This closes only the fixed-ratio 5/13 case, not the unrestricted perfect-cuboid problem.

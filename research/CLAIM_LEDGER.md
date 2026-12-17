@@ -566,3 +566,14 @@ No point has \(X>16900\), contradiction.
 **Conclusion.** The 5/13 case is impossible. This closes the exceptional denominator left by the opposite-face square-gap argument for numerator 5.
 
 **Evidence.** [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact local descent, torsion and quotient audit](../scripts/5_13_H2_rankzero_and_G3_points.py).
+
+
+## M-224 — Independent audit of the replacement 5/13 obstruction
+
+**Claim.** The fixed-ratio 5/13 case is excluded by the replacement genus-three/genus-two quotient proof in FIXED_RATIO_5_13_IMPOSSIBILITY.md.
+
+**Status:** independently_audited_exact_quotient_and_2_isogeny_descent.
+
+**Proof distinction.** The false E130-to-Y^2=X^3+X identification in the earlier attempted closure remains withdrawn. The replacement proof does not use E130. It maps the original positive branch to G3: v^2=tQ(t)R(t), 0<t<1024, then to H: omega^2=X(X+20736)(X-16900)(X^2+18720^2), with X>16900. Two elliptic quotients of H land on EH: y^2=x(x-25)(x+144). The exact 2-isogeny descent and good-reduction torsion bound determine EH(Q), and the quotient-coordinate relation determines H(Q) as four branch points, none in the required interval.
+
+**Independent certificate.** research/5_13_REPLACEMENT_PROOF_AUDIT.md and research/scripts/5_13_H2_symbolic_audit.py. The latter checks the quotient and genus-three maps as exact rational-function identities and reproduces the finite descent and point counts.

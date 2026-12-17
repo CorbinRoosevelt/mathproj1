@@ -298,3 +298,8 @@ This contradiction proves
 \]
 
 The proof uses the corrected rank-two \(E_{130}\) quotient only as structural context; the actual obstruction is the rank-zero elliptic curve \(E_H\) and the two quotient maps of \(H\). The earlier false twist identification has no role in this proof.
+
+
+## Independent audit
+
+The original reduction, all sixteen covering models, the direct map to G3, the genus-two quotient maps, and the terminal 2-isogeny descent are independently audited in [research/5_13_REPLACEMENT_PROOF_AUDIT.md](research/5_13_REPLACEMENT_PROOF_AUDIT.md). The standard-library symbolic certificate is [research/scripts/5_13_H2_symbolic_audit.py](research/scripts/5_13_H2_symbolic_audit.py). The withdrawn E130-twist attempt has no role in this proof.
