@@ -332,6 +332,16 @@ so \(7,11\) are good primes; direct counts give
 \]
 Reduction bounds the rational torsion by \(8\), proving the claim. No rank assertion is made.
 
+### Compatibility with the original \((d_0,d'_0)\) branches
+
+The old squarefree parameter \(d_0=1\) in the \(U\)-factorization forces \(5\nmid U\). Indeed, \(6U=r_0s_0\) and \(5k=s_0^2-r_0^2\); if \(5\mid U\), then \(5\mid r_0s_0\), and the congruence \(r_0^2\equiv s_0^2\pmod5\) forces both \(r_0,s_0\) divisible by \(5\). Then both paired factors have common squarefree part divisible by \(5\), contrary to \(d_0=1\). The same argument gives \(d'_0=1\Rightarrow5\nmid V\).
+
+If the original branch is \((d_0,d'_0)=(1,1)\), then \(5\nmid U,V\). Whichever assignment in (4) holds, the new squarefree parts attached to \(U^2\) and \(V^2\) are both \(5\)-free. Among the five pairs surviving the local sieve, only
+\[
+\boxed{(d,e)=(1,1)}
+\]
+has both entries \(5\)-free. Thus the original \((1,1)\) branch is reduced to the single new covering pair \((1,1)\). The asymmetric original branches \((1,5)\) and \((5,1)\) are not yet eliminated by this crosswalk.
+
 ### Finite local elimination among the squarefree pairs (computationally verified)
 
 For each of the nine ordered coprime pairs
