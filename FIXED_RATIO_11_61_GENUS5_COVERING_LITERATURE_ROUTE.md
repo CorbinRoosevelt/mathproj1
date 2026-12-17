@@ -470,6 +470,24 @@ The 90-model field screen and 22 rational quartics remain completed precomputati
 
 The authoritative run-by-run handoff and user expectations are recorded in research journal Entry 48 (with Entry 47 immediately preceding it). Read those entries before any new work. In particular, work repo-first and autonomously; do not stop after a small subtask or send routine progress reports. At the end of every run, record exact work, proof status, errors/corrections, consulted literature, and the next single task in the journal. Do not claim background work continues after a response ends.
 
-**Immediate mathematical task:** derive and verify the five quotient maps C -> F_j -> E_j and their Kummer squareclass functions; evaluate them on both known eight-point sign-orbits; compute the three distinct quotient elliptic curves' exact 2-Selmer data; assemble the compatible global H_0, then local H'_0 and H_1. Only surviving classes in H'_0/H_1 justify Prym rank computations. The 12 rational Prym Jacobians are not the next task.
+**Immediate mathematical task:** analyze the fibers over the two now-determined classes in H'_0/H_1. The explicit Kummer maps, H_1, and the product Selmer-superset sieve are in FIXED_RATIO_11_61_KUMMER_MAPS.md and FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md. Choose a nonzero T in ker(phi), construct the two twists D_{T,xi} for representatives xi=delta(P0),delta(P1), and seek a certified Prym/elliptic-Chabauty rank bound. Exact quotient 2-Selmer groups are not needed for the already-proved eight-class Kummer-image bound.
 
-**Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians are completed exact precomputations. No quotient-map Kummer image, complete quotient Selmer group, H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 11/61 impossibility proof has yet been established. Exploratory rank/torsion and finite local sieves are not certificates. No Magma.
+**Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians remain completed exact precomputations. In addition, the five quotient Kummer maps, H_1, and the exact eight-element Stoll local-intersection set H'_0 are now proved by a product of certified 2-Selmer supersets and local images at 7, 19, and 23. The rational-point Kummer image is exactly the two known sign-orbit images. No Prym rank bound, Chabauty result, fiber classification, or 11/61 impossibility proof has yet been established. No Magma.
+
+
+## 13. Kummer image determined by a product Selmer-superset sieve (2026-12-17)
+
+The five quotient Kummer maps and \(H_1\) are derived in FIXED_RATIO_11_61_KUMMER_MAPS.md. A new independent standard-library script, research/scripts/11_61_stoll_selmer_sieve.py, computes finite congruence supersets of the three distinct quotient 2-Selmer groups. These are deliberately over-approximations: every rational Kummer class satisfies the support bound and all imposed p-adic covering congruences, but passing the finite tests is not claimed to prove local solubility.
+
+The resulting candidate-set sizes are 16 for \(E_0\), 32 for \(E_2\), and 8 for \(E_3\). After accounting for the repeated quotient models and the uniquely determined coordinate permutations, their full product has \(524288=2^{19}\) elements. Exact local Kummer images at the good primes \(7,19,23\) cut this down in stages:
+\[
+524288\longrightarrow4096\longrightarrow32\longrightarrow8.
+\]
+The final eight classes are exactly the Kummer images of the two known eight-point sign-orbits \(A\cdot P_0\) and \(A\cdot P_1\).
+
+This proves
+\[
+\delta(C(\mathbb Q))
+=\delta(A\cdot P_0)\cup\delta(A\cdot P_1),
+\]
+and hence determines Stoll's locally surviving set \(H'_0\) as these eight classes, with \(H_1\simeq(\mathbb Z/2)^2\) and \(H'_0/H_1\) of size two. Exact quotient 2-Selmer groups are not required for this upper-bound argument. The remaining task is to analyze the two fibers represented by \(\xi=\delta(P_0)\) and \(\xi=\delta(P_1)\), using an étale double cover and its Prym genus-one quotient. This still does not classify \(C(\mathbb Q)\) or exclude 11/61.
