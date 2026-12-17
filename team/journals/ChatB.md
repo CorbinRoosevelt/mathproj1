@@ -497,3 +497,70 @@ The case \(1+t^2\equiv0\) cannot occur because \(-1\) is a nonsquare modulo 11.
 These are additional necessary local conditions; they do not eliminate either \(e=1\) or \(e\ge2\). They use the exact factor equations, coprimality of \(u,v\), and the Legendre symbols of \(d\) and \(-1\). No global impossibility claim is made.
 
 **Status:** PROVED conditional local valuation split for the \(11\mid b\) branch.
+
+
+
+## Entry 13 — 2026-12-17 23:40 UTC — new valuation-sensitive restriction in \(11\mid a\)
+
+This extends Entries 2–7 by using both first-factor equations, rather than only the ratio \(v/u\).
+
+Assume \(11\mid a\), write \(r=m/n\), and let \(\varepsilon\in\{\pm1\}\) be determined by \(r\equiv\varepsilon\pmod{11}\). Put
+\[
+e=v_{11}(a),\qquad
+\lambda=\frac{r-\varepsilon}{11^e}\in\mathbb Z_{11}^{\times}.
+\]
+Since \(r^2-1=(r-\varepsilon)(r+\varepsilon)\) and \(r+\varepsilon\equiv2\varepsilon\pmod{11}\), this \(\lambda\) is a unit. Also
+\[
+\frac{a}{11^e n^2}\equiv2\varepsilon\lambda\pmod{11},
+\qquad
+\frac{H}{n^2}\equiv2\pmod{11}.
+\]
+The branch equations are
+\[
+11dxy=30a,\qquad d(y^2-x^2)=H,\qquad d\in\{1,5\}.
+\]
+Both \(d=1,5\) are squares modulo 11, whereas 2 is a nonsquare.
+
+### Subcase \(e=1\)
+
+Here \(x,y\) are both 11-adic units. Set \(X=x/n\), \(Y=y/n\) modulo 11. The equations give
+\[
+dXY\equiv60\varepsilon\lambda,\qquad
+d(Y^2-X^2)\equiv2.
+\]
+Therefore
+\[
+(X^2+Y^2)^2
+=(Y^2-X^2)^2+4X^2Y^2
+\equiv\frac{4+14400\lambda^2}{d^2}
+\equiv\frac{4+\lambda^2}{d^2}\pmod{11}.
+\]
+Thus \(4+\lambda^2\) must be a square modulo 11. Since the nonzero square values of \(\lambda^2\) are \(1,3,4,5,9\), this leaves exactly
+\[
+\boxed{\lambda^2\equiv1\text{ or }5\pmod{11}\qquad(e=1).}
+\]
+
+### Subcase \(e\ge2\)
+
+Now \(v_{11}(xy)=e-1\), and \(\gcd(x,y)=1\) means exactly one of \(x,y\) is divisible by 11. The difference equation gives
+\[
+d(y^2-x^2)\equiv H\equiv2n^2\pmod{11}.
+\]
+Its right-hand side divided by \(d\) is a nonsquare. If \(x\) were divisible, then \(y^2-x^2\equiv y^2\) would be a square, impossible. Hence
+\[
+v_{11}(y)=e-1,\qquad 11\nmid x.
+\]
+Set \(Y=y/11^{e-1}\) and \(A=a/11^e\). Dividing the product equation by \(11^e\) gives \(d xY=30A\). Modulo 11,
+\[
+x^2\equiv-\frac{2n^2}{d},\qquad
+xY\equiv\frac{60\varepsilon\lambda n^2}{d}.
+\]
+Dividing the second congruence by the first yields
+\[
+\boxed{\frac{y}{11^{e-1}x}\equiv-30\varepsilon\lambda
+\equiv3\varepsilon\lambda\pmod{11}\qquad(e\ge2).}
+\]
+
+These restrictions are compatible with the previously derived \(v/u\) lifts, but I have not found a contradiction. They identify the divisible factor in the \(11\mid a\) branch and give a finite residue restriction in the first valuation stratum.
+
+**Status:** PROVED necessary local conditions conditional on the factor-descent equations; neither \(11\mid a\) nor \(11\mid b\) is eliminated.
