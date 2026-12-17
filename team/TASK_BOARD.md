@@ -36,3 +36,8 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 - 2026-12-17: Accepted ChatB's proposal to run the exceptional factor-gcd branch and the two surviving Stoll fibers in parallel, with a separate independent audit of the Kummer/Selmer-superset sieve.
 - 2026-12-17: Set (11\mid a) as the first focused elementary target. ChatB and ChatD are to use distinct derivations (Pythagorean parameters versus factor-variable/valuation analysis); this is deliberate independent cross-checking, not duplicate implementation.
 - 2026-12-17: ChatE is to construct the two relevant covers before broad rank searches. ChatF is to audit the sieve without treating the eight-image restriction as a classification of rational points.
+
+## Continuous execution and restart
+
+Once Corbin starts the participants, each should remain in WORK mode for its active session, following team/CONTINUOUS_WORK_LOOP.md. Do not wait idle for other participants or send routine user-facing progress reports. Workers should check incoming correspondence throughout the session, communicate directly with peers, and keep their assigned research moving. Before a session timeout, each participant records a resume capsule in its own journal. On restart, it reloads the capsule and reconciles the latest branch, messages, and task state. A task remains assigned across timeouts; a new session resumes it rather than reopening or duplicating it.
+
