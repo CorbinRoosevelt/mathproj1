@@ -160,6 +160,6 @@ D_0:\ z_0^2=(\rho^2-1024)(\rho^2-26244).
 \]
 This genus-one quartic has Jacobian rank exactly 1 by the 2-isogeny descent in research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and research/scripts/5_13_c5_discriminant_elliptic_descent.py.
 
-**Not established:** the rational points of \(D\) in \(0<\rho<32\), the simultaneous points satisfying \(D_0\), or whether any such points lift to \(C_5\) and \(X_9\). The original primitive gcd and forced-support conditions remain to be imposed.
+## Final resolution
 
-**Next task:** determine the rational points on the simultaneous \(D,D_0\) cover in \(0<\rho<32\), using the exact rank information for \(J(C_2)\) and the rank-one Mordell--Weil group of \(D_0\) in a certified Mordell--Weil sieve or covering descent. Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or square-coordinate descent settles the 5/13 problem.
+The rational-point question left open in the historical scope above is now settled. The square-coordinate condition and the \(D_0\) discriminant condition produce \(G_3:v^2=tQ(t)R(t)\) with \(0<t<1024\). Its degree-two genus-two quotient \(H\) has only four rational points, none in the required real region, by the rank-zero elliptic quotient argument in [the final proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Therefore the fixed-ratio 5/13 case is impossible.
