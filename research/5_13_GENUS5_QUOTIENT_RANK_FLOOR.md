@@ -70,7 +70,7 @@ This curve has two commuting elliptic quotient maps, both Q-isomorphic to
 \[
 E_H:\quad y^2=x(x-25)(x+144).
 \]
-The exact 2-isogeny descent gives \(\operatorname{rank}E_H(\mathbb Q)=0\). The two quotient x-coordinates are related by
+The exact 2-isogeny descent gives \(\operatorname{rank}E_H(\mathbb Q)=0\). Kani--Rosen gives \(J(H)\sim E_H\times E_H\), so \(\operatorname{rank}J(H)=0\). The two quotient x-coordinates are related by
 \[
 x_-=\frac{169}{25}x_+-144.
 \]
