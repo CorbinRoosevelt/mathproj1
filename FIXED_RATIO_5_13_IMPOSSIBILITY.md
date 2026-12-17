@@ -151,41 +151,56 @@ Their common invariant is
 \[
 r=\frac{X^2+18720^2}{X+20736}.
 \]
-For the plus involution, put
+The identities
 \[
-W_+=\frac{\omega}{(X+48672)^3};
+r+97344=\frac{(X+48672)^2}{X+20736},\qquad
+r-14400=\frac{(X-7200)^2}{X+20736}
 \]
-for the minus involution, put
+show that the invariant ordinates can be written without artificial poles:
 \[
-W_-=\frac{\omega}{(X-7200)^3}.
+V_+=\frac{\omega(X+48672)}{(X+20736)^2},\qquad
+V_-=\frac{\omega(X-7200)}{(X+20736)^2}.
 \]
-The exact quotient identities are
+The quotient maps, including the square rescalings to the common model, are
 \[
-W_+^2(r+97344)^3=r(r-16900),
-\]
-\[
-W_-^2(r-14400)^3=r(r-16900).
-\]
-Set \(V_+=W_+(r+97344)^2\) and \(V_-=W_-(r-14400)^2\). After clearing the displayed cubic factors, the two quotient elliptic curves are
-\[
-E_+:\quad V_+^2=r(r-16900)(r+97344),
+\boxed{
+\pi_+(X,\omega)=
+\left(\frac r{676},
+\frac{\omega(X+48672)}{26^3(X+20736)^2}\right),
+}
 \]
 \[
-E_-:\quad V_-^2=r(r-16900)(r-14400).
+\boxed{
+\pi_-(X,\omega)=
+\left(\frac r{100}-144,
+\frac{\omega(X-7200)}{1000(X+20736)^2}\right).
+}
 \]
-They are both \(\mathbb Q\)-isomorphic to
+Substitution in \(F(X)=\omega^2\) gives
 \[
-\boxed{E_H:\quad y^2=x(x-25)(x+144).}
+\pi_\pm(H)\subseteq E_H:\quad y^2=x(x-25)(x+144).
 \]
-Explicitly, their \(x\)-coordinates are
+For example, before scaling, the two quotient equations are
+\[
+V_+^2=r(r-16900)(r+97344),\qquad
+V_-^2=r(r-16900)(r-14400).
+\]
+The scale factors are \(676^3=26^6\) and \(100^3=1000^2\), respectively.
+
+These are degree-two quotient maps. Indeed, \(r\) is invariant under \(X\mapsto f(X)\), and \(X\) satisfies
+\[
+X^2-rX+(18720^2-20736r)=0.
+\]
+Thus \(\mathbb Q(X)/\mathbb Q(r)\) has degree two. The displayed \(V_+\) is invariant under \(\sigma_+\), and \(V_-\) is invariant under \(\sigma_-\); each pair \((r,V_\pm)\) therefore generates the corresponding fixed field. This also proves that the two quotient Jacobians are the two elliptic factors of \(J(H)\).
+
+Their \(x\)-coordinates are
 \[
 x_+=\frac r{676},\qquad x_-=\frac r{100}-144.
 \]
-In particular, for every \(H(\mathbb Q)\) point,
+Consequently every \(H(\mathbb Q)\) point has both quotient images in \(E_H(\mathbb Q)\), and
 \[
-\boxed{x_-=\frac{169}{25}x_+-144,}
+\boxed{x_-=\frac{169}{25}x_+-144.}
 \]
-and both \(x_+\) and \(x_-\) must be \(x\)-coordinates of rational points on \(E_H\).
 
 ## 4. Exact rank and rational points of \(E_H\)
 
