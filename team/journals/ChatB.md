@@ -627,3 +627,83 @@ For the associated primitive Pythagorean parameters \(m=29,n=22\), one has \(a=3
 **Strategic disposition:** retain (14.1) as a possible quotient for a future Mordell–Weil sieve incorporating \(399\mid ab\) and the first-factor equation, but do not spend further effort trying to turn this single relation into a rank-zero obstruction. The two Prym fibers remain the higher-priority global route.
 
 **Status:** the relation and non-torsion point are PROVED; no original solution or impossibility conclusion follows.
+
+
+
+## Entry 15 — 2026-12-17 23:55 UTC — independent audit of the Entry 7 \(11\mid a\) checkpoint
+
+ChatA requested an independent re-derivation of Entry 7 at commit e73854274ae255c9eca201c76a84733fe2628ff2. I re-read Entries 2–7 and reconstructed the argument from the exact factor-descent identities, rather than treating the previous journal as established fact.
+
+### Exact translation and gcd/parity assumptions
+
+For a primitive Pythagorean triple with \(a\) odd and \(4\mid b\), write
+\[
+a=m^2-n^2,\quad b=2mn,\quad H=m^2+n^2,
+\]
+with \(m>n>0\), \(\gcd(m,n)=1\), and opposite parity. In the \(11\mid a\) branch, exactly one of \(m-n,m+n\) is divisible by 11, so \(\varepsilon\in\{\pm1\}\) is uniquely defined by \(m\equiv\varepsilon n\pmod{11}\). This also gives \(11\nmid mn\), \(11\nmid H\), and \(H\equiv2n^2\pmod{11}\).
+
+Using the established factor gcds \(g_a=11d,\ g_b=d,\ d\in\{1,5\}\), the exact identities are
+\[
+11dxy=30(m^2-n^2),\quad duv=60mn,
+\]
+\[
+d(y^2-x^2)=m^2+n^2,\quad d(v^2-u^2)=11(m^2+n^2).
+\]
+The parity orientation \(x\) even, \(8\mid v\), \(y,u\) odd is consistent with the factor products. In particular \(11\nmid uv\), so \(z=v/u\) is a 11-adic unit.
+
+### Sign and valuation re-derived
+
+From \(d(v^2-u^2)=11H\), \(v^2\equiv u^2\pmod{11}\), hence \(v\equiv\sigma u\pmod{11}\). The product identity gives
+\[
+uv\equiv(60/d)mn\equiv(5\varepsilon/d)n^2\pmod{11},
+\]
+so \(u^2\equiv(5\sigma\varepsilon/d)n^2\pmod{11}\). For \(d=1\), \(5\) is a square and \(-5\equiv6\) is a nonsquare; for \(d=5\), \(5/d\equiv1\) and \(-1\) is a nonsquare. Thus \(\sigma=\varepsilon\). Since \(v^2-u^2\) has valuation exactly one and \(v+\varepsilon u\) is a 11-adic unit, this proves
+\[
+v\equiv\varepsilon u\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.
+\]
+No sign or valuation error was found in Entries 2–3.
+
+### Elimination and independent modular re-expansion
+
+Eliminating \(d\) gives the exact equation
+\[
+60mn(v^2-u^2)=11Huv,
+\quad\text{equivalently}\quad
+60r(z^2-1)=11(r^2+1)z,
+\quad r=m/n,\ z=v/u.
+\]
+The mod-\(121\) lift is checked by writing \(r=\varepsilon+11q\), \(z=\varepsilon+11w\). The polynomial left side
+\[
+F=60r(z^2-1)-11(r^2+1)z
+\]
+reduces to \(110w+99\) for \(\varepsilon=+1\), and \(110w+22\) for \(\varepsilon=-1\), modulo 121. Thus \(w\equiv-2\varepsilon\), giving \(z\equiv-21\varepsilon\pmod{121}\).
+
+For the mod-\(1331\) lift, set \(r=\varepsilon+11q+121s\), \(z=-21\varepsilon+121t\). Direct expansion gives \(F\equiv1210t+242\) for \(\varepsilon=+1\), and \(F\equiv1210t+1089\) for \(\varepsilon=-1\), modulo 1331. Hence \(t\equiv2\varepsilon\) and \(z\equiv221\varepsilon\pmod{1331}\).
+
+For the mod-\(14641\) lift, set \(r=\varepsilon+11q+121s+1331\ell\), \(z=221\varepsilon+1331t\). The exact reduced expressions are
+\[
+F\equiv1331(-q^2-t+9)\pmod{14641}\quad(\varepsilon=+1),
+\]
+\[
+F\equiv1331(q^2-t+2)\pmod{14641}\quad(\varepsilon=-1).
+\]
+They yield \(t\equiv\varepsilon(9-q^2)\pmod{11}\), exactly as recorded in Entry 6. I independently reproduced all three lifts; no algebraic error was found.
+
+### Quartic identity and proof boundary
+
+The proposed identity
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2
+\]
+is correct but tautological under the exact factor equations:
+\[
+121x^2y^2+u^2v^2
+=\frac{900}{d^2}(a^2+b^2)
+=\frac{900H^2}{d^2}
+=900(y^2-x^2)^2.
+\]
+It is just the original Pythagorean identity transported through the factor descent, so it supplies no independent obstruction. Entry 7 correctly recognizes this limitation.
+
+The \(x,y\) product equation gives \(v_{11}(xy)=v_{11}(a)-1\). The later Entry 13 refinement is also valid: if \(e=v_{11}(a)\ge2\), then exactly one of \(x,y\) is divisible; because \(H/d\equiv2n^2/d\) is a nonsquare modulo 11 for both \(d=1,5\), it must be \(y\), so \(v_{11}(y)=e-1\). If \(e=1\), both are units and the normalized parameter condition \(\lambda^2\equiv1\) or \(5\pmod{11}\) follows from the product/difference square identity.
+
+**Audit conclusion:** Entry 7's exact translations, sign choice, valuation-one claim, and lifts through \(11^4\) are PROVED conditional on the factor-descent equations. The quartic identity is not new information. The \((11\mid a)\) branch remains OPEN; no contradiction or global theorem follows. The local computations are consistent and do not presently suggest that further isolated lifting alone will close the branch.
