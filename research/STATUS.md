@@ -1505,4 +1505,6 @@ H(x)=((x+4225)^2+4680^2)^4+
 \]
 The full fiber product X9 has genus nine and Jacobian isogenous to E0 x J(C3) x J(C5). Every original solution yields a rational point on C5 in the positive interval and a lift to X9. C5 alone is a necessary quotient; rational points need not lift.
 
-5/13 remains open. The ranks/Selmer groups of J(C3) and J(C5), rational points on C5/X9, lifting, primitive gcd conditions, and the forced support 11134893 | UV remain unresolved. Do not infer impossibility from rank(E0)=1 alone. Next task: compute independently certified Selmer/rank information for J(C3) and J(C5), then combine it with the positive interval and forced-support constraints.
+The genus-five quotient C5 has a further genus-two quotient C2: v^2=tau((tau-5184)^4+18720^2*tau^2), with positive solutions mapping to 0<tau<1024, v<0. Its Jacobian is isogenous to E+ x E-, where both elliptic factors have positive rank; hence rank J(C2)>=2 and ordinary genus-two Chabauty is not available. Exact maps and certificates are in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md and research/scripts/5_13_genus2_quotient_audit.py.
+
+5/13 remains open. The exact ranks and rational points on E+, E-, J(C2), J(C3), J(C5), and X9; the lifting conditions; and the primitive gcd and forced support 11134893 | UV remain unresolved. Do not infer impossibility from rank(E0)=1 alone. Next task: compute exact 2-isogeny descents for E+ and E-, then use their simultaneous quotient maps to determine C2(Q) in 0<tau<1024; in parallel retain the C3/C5 Selmer and lifting problem.
