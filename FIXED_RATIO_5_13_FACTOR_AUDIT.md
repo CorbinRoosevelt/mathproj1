@@ -127,7 +127,21 @@ The remaining compatibility condition is
 \[
 RS=36(U^2-V^2),
 \]
-where \((U,V,k)\) is a second primitive Pythagorean triple. Thus the Gaussian factorization converts the problem into a relation between two primitive Pythagorean triples with the same hypotenuse. This is an exact parametrization, not yet a solution.
+where \((U,V,k)\) is a second primitive Pythagorean triple. For the two choices \(9\pm4i\) and the four units, direct multiplication shows
+\[
+RS\equiv \pm65AB\pmod{36}.
+\]
+Since \(RS\) is divisible by \(36\) and \(\gcd(65,36)=1\), it follows that
+\[
+36\mid AB.
+\]
+Now \(B=2mn\) is divisible by \(4\), while \(\gcd(A,B)=1\). Hence
+\[
+\boxed{9\mid A\quad\text{or}\quad9\mid B.}
+\]
+Equivalently, in the primitive Pythagorean triple \((A,B,k)\), the leg divisible by \(3\) is in fact divisible by \(9\). This is an additional exact 3-adic restriction, not a contradiction.
+
+Thus the Gaussian factorization converts the problem into a relation between two primitive Pythagorean triples with the same hypotenuse, one of whose legs is divisible by \(9\). This is an exact parametrization, not yet a solution.
 
 ## 6. Finite local support sieve through \(p\le500\)
 
