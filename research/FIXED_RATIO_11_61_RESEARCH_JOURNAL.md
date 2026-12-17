@@ -1942,6 +1942,32 @@ a(a\pm65b),\qquad b(5184b\mp65a).
 \]
 In each product the gcd of the two factors divides \(65\). Therefore its common squarefree part is supported on \(5,13\), giving a new pair of squarefree decompositions in each case. This is a necessary reduction only; no case is eliminated yet.
 
+### Exact local valuation refinements (proved)
+
+Write the two squares as \(P=aL_1\), \(Q=bL_2\), with
+\[
+(L_1,L_2)=
+(81a+\delta65b,\ 64b-\delta65a)
+\]
+in Case I, and
+\[
+(L_1,L_2)=
+(a+\delta65b,\ 5184b-\delta65a)
+\]
+in Case II.
+
+At \(2\), if \(b\) is even, \(P\equiv a(a+\delta b)\pmod8\) is an odd square, so \(8\mid b\); since \(L_2\) is odd and \(Q=bL_2\) is a square, \(v_2(b)\) is even, hence \(16\mid b\). If \(b\) is odd, \(Q\equiv-\delta ab\pmod8\) forces \(\delta ab\equiv-1\pmod8\), whence \(8\mid L_1\); the square \(P=aL_1\), with \(a\) odd, forces \(v_2(L_1)\) even, hence \(16\mid L_1\). Therefore
+\[
+2\mid b\Rightarrow16\mid b,\qquad
+2\nmid b\Rightarrow16\mid L_1.
+\]
+
+At \(3\), Case I has \(3\nmid b\). If \(3\mid a\), then \(L_1\) is a 3-adic unit and \(P\) square forces \(9\mid a\). If \(3\nmid a\), \(P\) square modulo 3 forces \(2\delta ab\equiv1\pmod3\), which makes \(3\mid L_2\); then \(Q\) square forces \(9\mid L_2\). Thus Case I requires \(9\mid a\) or \(9\mid(64b-\delta65a)\).
+
+Case II has \(3\nmid a\). If \(3\mid b\), then \(L_2\) is a 3-adic unit and \(Q\) square forces \(9\mid b\). If \(3\nmid b\), \(Q\) square modulo 3 forces \(\delta ab\equiv1\pmod3\), which makes \(3\mid L_1\); then \(P\) square forces \(9\mid L_1\). Thus Case II requires \(9\mid b\) or \(9\mid(a+\delta65b)\).
+
+These are valuation arguments, not just finite residue observations. They narrow both normal forms but eliminate neither.
+
 ### Independent audit
 
 I independently enumerated both Gaussian conjugate factors and all four units over a range of odd \(A\) and \(B\equiv0\pmod4\), confirming the complete sign set
