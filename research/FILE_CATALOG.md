@@ -1236,3 +1236,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Ten diagonal presentations and 90 field choices](scripts/5_13_ten_diagonal_models.py) — exact row reduction for all ten choices of free squared coordinates; computes all alpha squareclasses and verifies the field-degree distribution 37 over Q, 27 over Q(sqrt(3842)), 17 over Q(i), and 9 over Q(sqrt(-3842)). Does not yet construct quartics or Selmer sets.
+
+
+- [Explicit (H,a) model over Q(sqrt(3842))](scripts/5_13_Ha_model_quartic_audit.py) — exact conic parametrization, monic quartic factorization, four binary-quartic invariant pairs, and two Q-defined auxiliary Jacobians. No rank claim.
