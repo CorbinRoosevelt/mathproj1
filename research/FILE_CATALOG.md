@@ -1281,3 +1281,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — final impossibility proof
 - [Complete fixed-ratio exclusion](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — combines the square-coordinate descent, the discriminant quartic, a reciprocal genus-two quotient, and the rank-zero curve \(Y^2=X^3+X\) to rule out the required real interval.
 - [Exact verification script](scripts/5_13_G2_rankzero_obstruction.py) — checks the quotient identities, all Weierstrass constants, the elliptic rank/torsion certificate, and the interval-to-positive-x implication.
+
+
+## Fixed ratio 5/13 — corrected reciprocal elliptic quotient
+- [Withdrawal and corrected quotient/rank calculation](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — documents the false twist identification in the attempted closure and gives the correct rank-two elliptic factor \(E_{130}:Y^2=X^3+130^2X\).
+- [Exact rank-two audit](scripts/5_13_G2_elliptic_quotient_rank2.py) — verifies the quotient map, local Kummer obstructions, global representatives, and exact rank formula.
+- [Deprecated false rank-zero script](scripts/5_13_G2_rankzero_obstruction.py) — retained as a stub pointing to the corrected audit; it proves no impossibility result.
