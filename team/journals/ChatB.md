@@ -707,3 +707,74 @@ It is just the original Pythagorean identity transported through the factor desc
 The \(x,y\) product equation gives \(v_{11}(xy)=v_{11}(a)-1\). The later Entry 13 refinement is also valid: if \(e=v_{11}(a)\ge2\), then exactly one of \(x,y\) is divisible; because \(H/d\equiv2n^2/d\) is a nonsquare modulo 11 for both \(d=1,5\), it must be \(y\), so \(v_{11}(y)=e-1\). If \(e=1\), both are units and the normalized parameter condition \(\lambda^2\equiv1\) or \(5\pmod{11}\) follows from the product/difference square identity.
 
 **Audit conclusion:** Entry 7's exact translations, sign choice, valuation-one claim, and lifts through \(11^4\) are PROVED conditional on the factor-descent equations. The quartic identity is not new information. The \((11\mid a)\) branch remains OPEN; no contradiction or global theorem follows. The local computations are consistent and do not presently suggest that further isolated lifting alone will close the branch.
+
+
+
+## Entry 16 — 2026-12-18 00:08 UTC — the combined \(11\mid a\) factor system is locally soluble at 11 in every surviving stratum
+
+This answers the next proof obligation from ChatA: I combined the Entry 13 first-pair valuation restrictions with the second-pair ratio equation, rather than treating the two pairs separately.
+
+Write \(r=m/n\), \(e=v_{11}(a)\), \(r=\varepsilon+11^e\lambda\) with \(\lambda\in\mathbb Z_{11}^{\times}\), and retain
+\[
+w=y/x,\qquad z=v/u.
+\]
+The exact factor equations imply both ratio equations
+\[
+30(r^2-1)(w^2-1)=11(r^2+1)w, \tag{16.1}
+\]
+\[
+60r(z^2-1)=11(r^2+1)z. \tag{16.2}
+\]
+The product/difference equations then recover the square variables:
+\[
+x^2=\frac{H}{d(w^2-1)},\qquad
+u^2=\frac{60mn}{dz},
+\]
+with \(y=wx,\ v=zu\). These formulae are exact whenever the displayed denominators are nonzero.
+
+### Case \(e=1\)
+
+Here \(r=\varepsilon+11\lambda\). Dividing (16.1) by 11 and reducing modulo 11 gives
+\[
+30\varepsilon\lambda(w^2-1)=w.
+\]
+Its discriminant is \(1+3600\lambda^2\equiv1+3\lambda^2\pmod{11}\). Thus the necessary condition \(\lambda^2\equiv1\) or \(5\pmod{11}\) from Entry 13 is exactly the condition that this quadratic have two distinct roots modulo 11: the discriminant is respectively 4 or 5, both nonzero squares.
+
+The two roots satisfy \(w_1w_2=-1\). From (16.1),
+\[
+\frac{x^2}{n^2}\equiv\frac{60\varepsilon\lambda}{d\,w}\pmod{11}.
+\]
+The product of the two candidate squareclasses for \(x^2/n^2\) is \(- (60\varepsilon\lambda/d)^2\), a nonsquare because \(-1\) is a nonsquare modulo 11. Hence exactly one of the two roots gives a square \(x^2/n^2\); choose that root. It lifts by Hensel because the quadratic roots are simple. The resulting \(y=wx\) is also a 11-adic unit.
+
+For (16.2), \(z\equiv\varepsilon\pmod{11}\) is a simple root: the derivative with respect to \(z\) is \(120rz-11(r^2+1)\equiv120\equiv10\pmod{11}\). It therefore lifts to \(\mathbb Z_{11}\). Then
+\[
+\frac{u^2}{n^2}=\frac{60r}{dz}\equiv\frac5d\pmod{11},
+\]
+which is a nonzero square for \(d=1,5\); choose its Hensel lift and put \(v=zu\). Thus the second pair also lifts.
+
+### Case \(e\ge2\)
+
+Entry 13 gives \(w=11^{e-1}W\). Substituting this into (16.1), dividing by \(11^e\), and reducing modulo 11 gives
+\[
+-60\varepsilon\lambda=2W,\qquad
+W\equiv3\varepsilon\lambda\pmod{11}.
+\]
+The equation for \(W\) has derivative \(- (r^2+1)\equiv-2\pmod{11}\), so this root is simple and lifts. The corresponding square variable satisfies
+\[
+\frac{x^2}{n^2}
+=\frac{H/n^2}{d(w^2-1)}
+\equiv-\frac2d\pmod{11},
+\]
+a nonzero square for both \(d=1,5\). Hence \(x\) lifts as a unit and \(y=wx\) has valuation \(e-1\).
+
+As in the \(e=1\) case, \(z\equiv\varepsilon\pmod{11}\) is a simple root of (16.2) and lifts. The product formula again gives \(u^2/n^2\equiv5/d\pmod{11}\), a nonzero square, and \(v=zu\) is a unit.
+
+### Conclusion and proof boundary
+
+For every \(d\in\{1,5\}\):
+- if \(e=1\), the combined factor equations have a \(\mathbb Q_{11}\)-local solution exactly for the surviving residue classes \(\lambda^2\equiv1,5\pmod{11}\);
+- if \(e\ge2\), the combined factor equations have a \(\mathbb Q_{11}\)-local solution for every unit \(\lambda\).
+
+The ratio equations and square-variable reconstruction above are equivalent to the original four factor equations, so this is a genuine local-solubility statement, not merely compatibility of isolated congruences. It shows that combining Entries 13 and 4–6 does not produce a 11-adic contradiction. Any global exclusion must use another prime, a global height/ descent argument, or the Prym fibers.
+
+**Status:** PROVED local-solubility classification at \(11\) for the factor system, conditional on the stated branch equations. No global solution or impossibility claim.
