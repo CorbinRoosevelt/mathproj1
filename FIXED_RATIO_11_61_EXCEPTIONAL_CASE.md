@@ -486,3 +486,9 @@ The 24 remaining quartics were searched exactly over coprime nonnegative integer
 7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
 \]
 The reproducible program is research/scripts/11_61_eh_extended_search.cpp; compile with c++ -O3 -std=c++17. Its defaults are prime limit 2000 and coordinate box 5000.
+
+
+
+## 17. Incomplete larger-box attempt
+
+An attempted extension of the 24-covering integer search from \(U,V\le5000\) to \(U,V\le10000\) exceeded the available execution time and terminated without a result. This is not a completed search and supplies no evidence either way. The last completed bound remains 5000, with no points found. No rank or global solubility claim changes.
