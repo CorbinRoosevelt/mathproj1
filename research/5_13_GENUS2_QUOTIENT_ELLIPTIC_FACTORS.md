@@ -1,9 +1,9 @@
 # 5/13 genus-two quotient and its elliptic factors
 
 **Date:** 2026-12-17  
-**Status:** exact quotient maps from the genus-five curve \(C_5\) to a genus-two curve \(C_2\), and from \(C_2\) to two elliptic curves, are derived and checked. The positive region becomes the bounded interval \(0<\tau<1024\). Both elliptic factors have positive rank, so the genus-two Jacobian has rank at least two; this does not yet solve the rational-point problem.
+**Status:** exact quotient maps from the genus-five curve \(C_5\) to a genus-two curve \(C_2\), and from \(C_2\) to two elliptic curves, are derived and checked. The positive region becomes the bounded interval \(0<\tau<1024\). Exact 2-isogeny descents give ranks 1 and 2 for the elliptic factors, hence rank J(C2)=3; this does not yet solve the rational-point problem.
 
-Exact standard-library checks are in research/scripts/5_13_genus2_quotient_audit.py.
+Quotient-map checks are in research/scripts/5_13_genus2_quotient_audit.py; exact elliptic ranks are in research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md and research/scripts/5_13_elliptic_factor_2isogeny_descent.py.
 
 ## 1. Quotient of the correct 5/13 genus-five curve
 
