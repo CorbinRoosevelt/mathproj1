@@ -81,7 +81,7 @@ Because \(A\) is odd, \(B\) is even, and \(\gcd(A,B)=1\), (3) has exactly two fo
 \]
 or
 \[
-\boxed{\text{II. }A=a,\ B=72b,\quad \gcd(a,b)=1.}
+\boxed{\text{II. }A=a,\ B=72b,\quad \gcd(a,b)=1,\ 3\nmid a;}
 \]
 Here \(a,b\) are positive integers; in Case I, \(a\) is odd and \(b\) is unrestricted in parity, while in Case II, \(a\) is odd.
 
