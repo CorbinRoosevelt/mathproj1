@@ -1727,3 +1727,38 @@ a=uv,\ b=2xy,\quad
 where \(5\mid H\). The modulo-\(25\) condition \((u/x)^4\equiv21\pmod{25}\) is soluble (for example \(17^4\equiv21\)), so it is not a local obstruction.
 
 **Next concrete task:** attack the sole \((3,3)\), \(5\mid H\) branch globally. Do not claim the 4/5 case proved until this last branch is excluded or explicitly shown to contain a valid cuboid.
+
+
+## Entry 29 — 2026-12-16: finish the 4/5 proof by a missed modulo-3 obstruction
+
+### Critical correction to Entry 28
+
+Entry 28 correctly identified the \((3,3)\) branch as the only case not covered by the quartic descent, but it did not use the original primitive Pythagorean equation at the final step. In fact, this branch—and the two other branches with \(3\mid d\)—are immediately impossible.
+
+Whenever \(3\mid d\), the first factorization identity
+\[
+5H=d(x^2+y^2)
+\]
+forces \(3\mid H\). But \(a^2+b^2=H^2\) with \(\gcd(a,b)=1\) implies \(3\nmid H\): if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\), and the square residues \(0,1\) force \(3\mid a,b\), contradiction.
+
+This eliminates \((3,3),(3,15),(15,3)\). Entry 26 already eliminated \((1,1)\). Thus only
+\[
+(d,d')=(1,5)\quad\text{or}\quad(5,1)
+\]
+can occur.
+
+### Completion
+
+In \((1,5)\), \(5\mid a\); in \((5,1)\), \(5\mid b\). Coprimality makes the other leg a 5-adic unit, so \(5\nmid H\). The repaired two-primitive-Pythagorean-triples reduction and the hand-checked elliptic descent in Entry 28 therefore apply to both remaining branches and exclude them.
+
+**Theorem proved:** no perfect cuboid has edge-to-space-diagonal ratio \(4/5\).
+
+The full branch-by-branch proof, including the exact quartic map, both 2-isogeny descent images, finite-field torsion bound, and complete rational-point list, is in FIXED_RATIO_4_5_FACTOR_AUDIT.md. No Magma was used.
+
+### Audit status
+
+**Proved:** all branches eliminated: \((1,1)\) by the two-factor modulo-\(3\) comparison; the three branches with \(3\mid d\) by primitivity of the Pythagorean triple; and \((1,5),(5,1)\) by the quartic/elliptic descent.
+
+**Corrections:** the modulo-\(25\) analysis of \((3,3)\) in Entry 27 was correct but unnecessary; the branch is already impossible because it forces \(3\mid H\). Entry 28's description of \((3,3)\) as the sole unresolved branch is superseded by this entry.
+
+**Next mathematical target:** move to \(5/13\), starting from its exact simultaneous-square system in the ledger; preserve the repository-first workflow and do not use Magma.
