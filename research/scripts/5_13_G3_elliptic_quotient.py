@@ -69,7 +69,7 @@ assert surv_E=={1,65}
 cand_Ep=signed_squarefree_divisors((2,3,5,13))
 surv_Ep={d for d in cand_Ep
          if all(has_projective_solution_mod(Ap,Bp,d,p,k)
-                for p,k in ((2,12),(3,3),(5,3),(13,3)))}
+                for p,k in ((2,12),(3,3),(5,3),(13,3),(97,1)))}
 assert surv_Ep=={1,-1,65,-65}
 
 # Global representatives:
