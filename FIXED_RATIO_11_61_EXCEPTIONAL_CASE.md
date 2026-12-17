@@ -534,3 +534,61 @@ p&e\\\hline
 All three pass every completed test. These finite congruence checks are necessary conditions only and do not prove \(p\)-adic solubility.
 
 An attempted test at \(61^5=844,596,301\) timed out before producing a result and is excluded. Reproducible source: research/scripts/11_61_eh_local_precision.cpp.
+
+
+## 20. Exact local Selmer groups for the \(E_H\) isogeny
+
+The earlier finite \(p^2\) sieve is now upgraded to an exact Selmer calculation. For
+\[
+E_H:y^2=x^3+13816559x^2-202502599200x,
+\]
+the first-isogeny covering for a signed squarefree divisor \(d\mid B\) is
+\[
+N^2=dU^4+13816559U^2V^2+\frac{-202502599200}{d}V^4.
+\]
+Its discriminant has prime support \(\{2,3,5,11,17,61,113\}\). At every other prime the curve has smooth genus-one reduction; the Hasse bound supplies a finite-field point, and smoothness lifts it to a local point. Thus only those seven primes need explicit analysis.
+
+Exhaustive primitive projective tests modulo \(p^2\), on both charts, over all 128 signed squarefree divisors of \(B\), leave exactly
+\[
+\begin{gathered}
+\pm1,\ \pm5,\ \pm22,\ \pm110,\ \pm34,\ \pm170,\ \pm187,\ \pm935,\\
+\pm113,\ \pm565,\ \pm2486,\ \pm12430,\ \pm3842,\ \pm19210,\ \pm21131,\ \pm105655.
+\end{gathered}
+\]
+All 128 classes pass the tests at \(p=2,5,11,17,113\); the intersection of the \(p=3\) and \(p=61\) survivors is the 32-element set above.
+
+The eight classes
+\[
+G_0=\{\pm1,\pm3842,\pm187,\pm2486\}
+\]
+come from the known rational points \((0,0)\), \((464882,1729825922)\), and \((-116875,459131750)\). The remaining three cosets have representatives \(d=5,22,110\). For each representative, nonsingular points modulo all odd bad primes are:
+
+\[
+\begin{array}{c|rrrrrr}
+d\backslash p&3&5&11&17&61&113\\\hline
+5&(1,1,1)&(1,1,2)&(1,0,4)&(1,1,1)&(0,1,7)&(1,2,38)\\
+22&(1,0,1)&(1,1,1)&(1,1,3)&(1,1,1)&(0,1,5)&(1,0,19)\\
+110&(1,1,1)&(1,1,2)&(1,1,3)&(1,0,5)&(0,1,26)&(1,3,41)
+\end{array}
+\]
+Each entry is \((U,V,N)\) modulo the column prime, with \(N\ne0\), so Hensel's criterion applies. At 2, the pairs \((U,V)=(1,2),(4,3),(0,1)\) for \(d=5,22,110\) give right-hand sides respectively
+\[
+-647953051199,\quad -743588161472,\quad -1840932720.
+\]
+Their 2-adic valuations are \(0,6,4\), and their odd parts are all \(1\pmod8\); hence they are squares in \(\mathbb Q_2\). The representatives are real-soluble, and the local Kummer images are subgroups, so every class in all four cosets is locally soluble everywhere.
+
+Consequently,
+\[
+\boxed{|\operatorname{Sel}^{(\phi)}(E_H/\mathbb Q)|=32.}
+\]
+
+For the dual curve
+\[
+E_H':y^2=x^3-27633118x^2+61^8x,
+\]
+real solubility leaves only positive classes \(1,61\). The class 61 fails modulo \(11^2\) and \(17^2\), while 1 is trivial; the same good-reduction argument covers all other primes. Hence
+\[
+\boxed{|\operatorname{Sel}^{(\hat\phi)}(E_H'/\mathbb Q)|=1.}
+\]
+
+The standard 2-isogeny inequality now gives \(1\le r(E_H)\le3\). This is an exact Selmer computation, not an exact Mordell–Weil rank: the three remaining cosets may or may not contain global rational points. The rank-parity prediction from root number \(-1\) remains conditional on the parity conjecture. The reproducible calculation is in `research/scripts/11_61_eh_exact_selmer_local.py`.
