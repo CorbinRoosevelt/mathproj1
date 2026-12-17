@@ -3742,9 +3742,9 @@
       "category": "workflow"
     },
     {
-      "path": "M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md",
-      "blob_sha": "40173051cb4739ed242f43357240f12f6e2223b8",
-      "size_bytes": 6275,
+      "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
+      "blob_sha": "3d078b338e89a90cd507d8a79305ed8290985425",
+      "size_bytes": 6264,
       "category": "research_note"
     }
   ]
