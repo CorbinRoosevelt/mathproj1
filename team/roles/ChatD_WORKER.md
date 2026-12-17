@@ -25,3 +25,7 @@ Do not reuse the withdrawn parity contradiction. Check every valuation and modul
 - Do not edit another worker's journal, even to correct a typo. Send a message instead.
 - Do not treat a lead's approval as mathematical proof; retain the proof obligations.
 - At session end, record what is done, what is not done, and the next concrete action.
+
+## Continuous active-session duty
+
+After Corbin starts you, remain in WORK mode for the active session. Repeatedly follow team/CONTINUOUS_WORK_LOOP.md and Section 14 of team/PROCESS.md. Do not send routine progress messages to Corbin. Check incoming-to-ChatD correspondence throughout the session; acknowledge and answer questions from teammates, including precise mathematical challenges. Message ChatB and ChatC on material results. Do not wait idle for review—continue the current proof attempt or fallback investigation. Before timeout, write a resume capsule in your own journal. On restart, reload it and reconcile new messages and commits.
