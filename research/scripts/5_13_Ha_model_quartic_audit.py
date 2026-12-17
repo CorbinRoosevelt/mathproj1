@@ -43,6 +43,18 @@ def pmul(P, Q):
     return out
 
 
+def padd(P, Q):
+    return [add(a, b) for a, b in zip(P, Q)]
+
+
+def psub(P, Q):
+    return [sub(a, b) for a, b in zip(P, Q)]
+
+
+def pscale(c, P):
+    return [scale(c, a) for a in P]
+
+
 def r(n, d=1):
     return k(F(n, d), 0)
 
@@ -94,22 +106,25 @@ for i in range(3):
 rhs = pmul(M, M)
 assert lhs == rhs
 
-# The other two square coordinates yield the quartics p3 and p4.
-# p3=(219600t^2-14520t-7381)(219600t^2+14520t-7381).
+# The other two square coordinates yield quartics p3=N(t)^2 and p4=b(t)^2.
+p3_from_conic = psub(pscale(3721, pmul(H, H)),
+                     pscale(3600, pmul(a, a)))
+p4_from_conic = psub(pmul(H, H), pmul(a, a))
+p3_monic = pscale(F(1, 219600**2), p3_from_conic)
+p4_monic = pscale(F(1, 3600**2), p4_from_conic)
+
+# Rational factorization of p3 and p4, used as independent checks.
 q3a = [r(-7381, 219600), r(-14520, 219600), r(1)]
 q3b = [r(-7381, 219600), r(14520, 219600), r(1)]
-p3_monic = pmul(q3a, q3b)
-
-# p4=(50t-11)(50t+11)(72t-11)(72t+11), normalized to monic.
 q4a = [r(-121, 2500), k(), r(1)]
 q4b = [r(-121, 5184), k(), r(1)]
-p4_monic = pmul(q4a, q4b)
+assert pmul(q3a, q3b) == p3_monic
+assert pmul(q4a, q4b) == p4_monic
 
 # Non-rational pairing of p3 over Q(sqrt(3842)).
 q3_plus = [r(7381, 219600), k(0, F(-11, 1830)), r(1)]
 q3_minus = [r(7381, 219600), k(0, F(11, 1830)), r(1)]
 assert pmul(q3_plus, q3_minus) == p3_monic
-assert pmul(q4a, q4b) == p4_monic
 
 expected = {
     "++": (
