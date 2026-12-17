@@ -3015,20 +3015,25 @@ has commuting involutions
 \alpha:(\rho,z)\mapsto(-\rho,z),\qquad
 \beta:(\rho,z)\mapsto(-\rho,-z).
 \]
-The alpha quotient is the genus-one quartic (E_Q:Z^2=Q(t)), (t=\rho^2). The beta quotient is exactly (C_2:v^2=tQ(t)), (v=\rho z), whose Jacobian rank is exactly 3. The product involution is hyperelliptic, with quotient (mathbb P^1). Kani--Rosen therefore gives
+The alpha quotient is the genus-one quartic \(E_Q:Z^2=Q(t)\), \(t=\rho^2\). The beta quotient is exactly \(C_2:v^2=tQ(t)\), \(v=\rho z\), whose Jacobian rank is exactly 3. The product involution is hyperelliptic, with quotient \(\mathbb P^1\). Kani--Rosen therefore gives
 \[
 J(D)\sim E_Q\times J(C_2).
 \]
-The quartic (Q) is squarefree, with discriminant (2^{68}3^{32}5^6 13^6 97^2). Hence (operatorname{rank}J(D)(mathbb Q)ge3=g(D)); the rank of (E_Q) remains undetermined, and ordinary Chabauty on D is unavailable.
+The quartic \(Q\) is squarefree, with discriminant \(2^{68}3^{32}5^6 13^6 97^2\).
+
+Entry 58 supplies the exact rank-one descent for \(E_Q\), yielding \(\operatorname{rank}J(D)=4>g(D)=3\). Thus ordinary Chabauty on D is unavailable.
 
 On the full D,D0 fiber product, sign changes of z and z0 give a second V4 quotient decomposition. The product quotient is the genus-five curve
 \[
 C_{5,\rho}:\quad \eta^2=Q(\rho^2)(\rho^2-1024)(\rho^2-26244),\quad \eta=zz_0.
 \]
-Thus (J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho})). This is recorded as an alternate quotient model; no birational identification of (C_{5,\rho}) with the earlier x-coordinate (C_5) is asserted.
+Thus
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
+\]
+This is recorded as an alternate quotient model; no birational identification of \(C_{5,\rho}\) with the earlier x-coordinate \(C_5\) is asserted.
 
-The derivation is in research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md. This provides a new rank floor and a simpler alternative genus-five quotient, but does not settle rational points in the positive region.
-
+The derivation is in research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md. This provides an alternate decomposition of X9 but does not settle rational points in the positive region.
 
 ## Entry 58 — Exact rank four of the genus-three D Jacobian
 
