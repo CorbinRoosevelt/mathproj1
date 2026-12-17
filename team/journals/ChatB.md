@@ -117,3 +117,26 @@ The other difference identity gives the compatible but distinct condition
 y^2-x^2\equiv (2/d)n^2\pmod{11},
 \]
 which is 2n² for d=1 and 7n² for d=5. Neither residue is zero. This is consistent with the established fact that x² and y² are unequal modulo 11. At this stage the sign constraint on (v,u) is proved, but no contradiction with the remaining equations has been obtained. Next check the relation at modulus 121, where v−εu has exact valuation one, against the Pythagorean identity and the product uv=60mn/d.
+
+
+## Entry 4 — 2026-12-17 23:xx UTC — exact ratio v/u modulo 121
+
+The two equations involving u,v can be combined to remove d entirely:
+\[
+duv=60mn,\qquad d(v^2-u^2)=11H
+\quad\Longrightarrow\quad
+60mn(v^2-u^2)=11Huv.
+\]
+Since 11 does not divide uv, put z=v/u in the unit group modulo 121. The Pythagorean sign result gives z≡ε (mod 11), where m≡εn (mod 11), ε=±1. Write z=ε+11w modulo 121. Reducing the eliminated identity modulo 121 gives
+\[
+60mn(z^2-1)\equiv11Hz\pmod{121}.
+\]
+Now z²−1≡22εw (mod 121), and 60·22≡−11 (mod 121), so after dividing the congruence by 11,
+\[
+-mn\varepsilon w\equiv H\varepsilon\pmod{11}.
+\]
+Using mn≡εn² and H≡2n² (mod 11), with n a unit, yields w≡−2ε (mod 11). Therefore
+\[
+\boxed{v/u\equiv -21\varepsilon\pmod{121},\quad\text{equivalently }v\equiv-21\varepsilon u\pmod{121}.}
+\]
+This recovers the exact valuation-one statement because −21ε−ε=−22ε has 11-adic valuation one. It is a more precise forced congruence, independent of d∈{1,5}. The derivation is algebraic and complete under the branch hypotheses; it is not itself a contradiction. It narrows any candidate branch solution to one residue class for v/u modulo 121, with the sign tied to which Pythagorean factor m−n or m+n is divisible by 11.
