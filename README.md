@@ -677,3 +677,6 @@ The genus-three curve \(D:z^2=Q(\rho^2)\) has \(J(D)\sim E_Q\times J(C_2)\). An 
 ## Fixed ratio 5/13 — corrected genus-two elliptic quotient
 
 The reciprocal quotient of the genus-two curve maps to \(E_{130}:y^2=x^3+130^2x\), which has exact rank 2 by a 2-isogeny descent. The former rank-zero argument was withdrawn: \(704545920=130\cdot2328^2\), so the quotient is a twist of \(y^2=x^3+x\), not isomorphic to it. The required interval maps to \(0<x<144\), and this elliptic factor alone does not rule it out. The 5/13 case remains open. See the [correction and corrected quotient proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact rank-two audit](research/scripts/5_13_G2_elliptic_quotient_rank2.py).
+
+
+The full genus-nine \(X_9\) Jacobian has a stronger structural rank lower bound \(\operatorname{rank}J(X_9)\ge9\), equal to its genus. This comes from a further split of the genus-five quotient into genus-two and genus-three factors. It is not a rational-point classification; see [the quotient decomposition and rank certificate](research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md).
