@@ -396,3 +396,14 @@ The proof is the pair of identities \(f=x^2\tau\), \(H=x^4Q(\tau)\), where \(\ta
 **Scope.** The original positive region is (0<\rho<32,z>0,z_0<0), equivalently (-9409<x<-6305,y>0,W>0). This does not prove nonexistence; the rational points in that region and the primitive gcd/forced-support conditions remain unresolved.
 
 **Evidence.** [Full derivation](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [exact map audit](../scripts/5_13_X9_rho_fiber_product_map.py).
+
+
+## M-217 — V4 quotient decomposition of the rho-model genus-three curve
+
+**Claim.** For (D:z^2=Q(ho^2)), with (Q(t)=(t-5184)^4+18720^2t^2), the two involutions ((ho,z)mapsto(-ho,z)) and ((ho,z)mapsto(-ho,-z)) have quotient curves (E_Q:Z^2=Q(t)) and (C_2:v^2=tQ(t)), respectively. Their product is the hyperelliptic involution.
+
+**Status:** exact_quotient_maps_verified.
+
+**Consequence.** Kani--Rosen gives (J(D)sim E_Q	imes J(C_2)). Since (operatorname{rank}J(C_2)(mathbb Q)=3), (operatorname{rank}J(D)(mathbb Q)ge3=g(D)). The rank of (E_Q) remains open, and ordinary Chabauty on D is unavailable.
+
+**Evidence.** [rho-model X9 note](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md).
