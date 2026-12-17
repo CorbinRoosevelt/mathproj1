@@ -742,3 +742,35 @@ The prime-cube projective test was extended to every prime dividing \(2BB'\) amo
 **Errors corrected:** the rank interval \([5,10]\) from Entry 8 is superseded by \([7,9]\). The remaining upper bound \(r(E_H)\le3\) still comes from local survivor supersets, not a complete Selmer computation.
 
 **Next concrete task:** determine whether \(r(E_H)\) is \(1\), \(2\), or \(3\). Its dual descent image is already forced to be trivial by the one-class local superset; the remaining task is to sharpen or determine \(\operatorname{Im}\alpha_{E_H}\), currently bounded between 8 and 32 classes. Then return to the simultaneous lifting conditions on the genus-five curve.
+
+
+
+### Entry 9 addendum — further local precision and a bounded covering search
+
+After the rank deductions above, I extended the local computations for all three isogeny pairs:
+
+- Modulo \(p^3\), every class surviving the \(p^2\) sieve was retested at every prime dividing \(2BB'\) in the three pairs, namely \(p\in\{2,3,5,11,17,61,113\}\). No class was removed.
+- Modulo \(p^4\), all surviving classes were retested at \(p\in\{2,3,5,11,17\}\). Again, no class was removed.
+
+These are finite-precision checks, not proofs of \(\mathbb Q_p\)-solubility.
+
+For \(E_H\), the known rational points yield an eight-element subgroup of \(\operatorname{Im}\alpha_{E_H}\), represented by
+\[
+\{1,-1,3842,-3842,187,-187,2486,-2486\}.
+\]
+The 32-element \(p^2\)-survivor set leaves the following 24 candidate classes outside that known subgroup:
+\[
+\begin{gathered}
+\pm5,\ \pm22,\ \pm34,\ \pm110,\ \pm113,\ \pm170,\ \pm565,\ \pm935,\\
+\pm12430,\ \pm19210,\ \pm21131,\ \pm105655.
+\end{gathered}
+\]
+I searched the associated quartic coverings
+\[
+N^2=dU^4+13816559U^2V^2+\frac{-202502599200}{d}V^4
+\]
+for every one of those 24 classes, over all coprime nonnegative integers \(0\le U,V\le1000\). No solution was found. The sign of \(U,V\) is immaterial because only even powers occur. This is only a bounded search and does not rule out rational points with larger primitive coordinates.
+
+The first attempt at this finite scan used a symbolic-algebra gcd inside the innermost loop and was interrupted; the completed run used the integer gcd routine and covered the full stated box. No mathematical conclusion is drawn from the interrupted attempt.
+
+**Disposition:** these additional computations do not improve the proven rank interval \([7,9]\). They identify the remaining global task more sharply: decide whether any of the 24 non-obvious \(E_H\) covering classes has a rational point, or prove that none does.
