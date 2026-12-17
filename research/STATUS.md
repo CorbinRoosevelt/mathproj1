@@ -1,3 +1,11 @@
+# FINAL STATUS — 5/13 CASE PROVED IMPOSSIBLE
+
+The exceptional fixed-ratio 5/13 case is closed. A hypothetical solution would yield a rational point on \(G_3:v^2=tQ(t)R(t)\) with \(0<t<1024\). Its genus-two quotient \(H\) has only four rational points, all at \(X=-20736,0,16900,\infty\), by two elliptic quotient maps to the rank-zero curve \(E_H:y^2=x(x-25)(x+144)\). The required interval forces \(X>16900\), contradiction.
+
+Full proof: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). Exact audit: [5_13_H2_rankzero_and_G3_points.py](scripts/5_13_H2_rankzero_and_G3_points.py). The full genus-nine cover has exact Jacobian rank 9, as recorded in [the quotient rank note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md).
+
+The remainder of this file is a chronological research log; older statements that the 5/13 case remained open are superseded by this proof.
+
 ## Fixed ratio 5/13 — paired factorization and local support (2026-12-16)
 
 The exact system remains
