@@ -1,3 +1,7 @@
+## 11/61 fixed-ratio research journal
+
+The persistent session-to-session research log and standing mathematical audit protocol are now in [`research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md`](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md). Every future 11/61 session should read that journal, the [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md), and the [exact reduction note](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) before continuing. The journal explicitly distinguishes proved results from exploratory curve geometry and records the next concrete task.
+
 ## Fixed ratio 11/61 — exact reduction; nonexistence open (2026-12-16)
 
 The fixed ratio \(11/61\) is exactly equivalent to the positive primitive integer system
