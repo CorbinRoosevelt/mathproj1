@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "55b82375ba7a72061e4dc57346934b8de0df2252",
+  "snapshot_commit": "df97639673cc8a98862f19dce06907fd7f47ba72",
   "count": 630,
   "entries": [
     {
@@ -1481,8 +1481,8 @@
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "8a6de362fa04160af2a4e5de8c3d533902491bae",
-      "size_bytes": 4496,
+      "blob_sha": "592e6cfcaa67d2b5bc218d84b178bb4bb3025d07",
+      "size_bytes": 17807,
       "category": "research_note"
     },
     {
@@ -2711,14 +2711,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "2c2952654ecd237af1d7863cd7c67f3592a49dee",
-      "size_bytes": 132915,
+      "blob_sha": "89cdb1dc36c6248a7655a028ac522eea235f32c6",
+      "size_bytes": 132929,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "481d9e28aadc4ba8d322af43c724dffd482f1b9a",
-      "size_bytes": 76190,
+      "blob_sha": "744fe85bfbc582801d7a1f7e6c399c532de39054",
+      "size_bytes": 76569,
       "category": "research"
     },
     {
