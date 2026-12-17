@@ -640,3 +640,6 @@ Both quartics factor into quadratics over Q(i) under a useful root pairing. The 
 
 
 The (C,B) root pairing has two sign quotients with a certified rank-two Jacobian over Q(i), so those signs cannot serve at the trivial covering twist. The literature method requires only one suitable sign per twist, so the pairing remains live. Exact rank audit is catalogued in the research scripts.
+
+
+The 5/13 search now covers all ten diagonal presentations described in the genus-five literature, not just the first fiber product. Exact enumeration found 90 possible 2-torsion-pair choices, all with field degree at most two. Full distribution and script are in the research catalog.
