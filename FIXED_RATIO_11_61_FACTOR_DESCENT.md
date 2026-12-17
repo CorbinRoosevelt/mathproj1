@@ -34,10 +34,10 @@ X_-X_+=900a^2,\quad X_+-X_-=11H, \tag{1}
 Y_-Y_+=900b^2,\quad Y_+-Y_-=11H. \tag{2}
 \]
 
-Also \(3\nmid H\): if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\), which forces \(3\mid a,b\), contradicting primitivity. In fact, every prime divisor (p) of (H) is (1pmod4): if (pequiv3pmod4) divided (H), then (a^2equiv-b^2pmod p) would force (pmid a,b). Since (H) is odd, it follows that
-\[
-H\equiv1\pmod4. \tag{3}
-\]
+Also \(3\nmid H\): if \(3\mid H\), then \(a^2+b^2\equiv0\pmod3\), which forces \(3\mid a,b\), contradicting primitivity. In fact, every prime divisor $p$ of $H$ is congruent to $1$ modulo $4$: if a prime $p\equiv3\pmod4$ divided $H$, then $a^2\equiv-b^2\pmod p$ would force $p$ to divide both legs. Since $H$ is odd, it follows that
+\\[
+H\\equiv1\\pmod4. \\tag{3}
+\\]
 
 ## 2. Exact gcd classification
 
