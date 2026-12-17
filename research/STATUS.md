@@ -1493,3 +1493,8 @@ The literature review identified a more general route than the GJ four-sign-quot
 
 
 The Stoll Prym class combinatorics are now checked exactly: 15 disjoint-edge classes give 60 Case-1 genus-one models; 15 adjacent-edge classes with two representations give 30 Case-2 models. One nonzero class (the K4 class) is omitted. Total: 90, before 2-isogenous alternatives. See [exact F2 enumeration](scripts/5_13_stoll_prym_class_enumeration.py).
+
+
+## Fixed ratio 5/13 — all Stoll fields screened; rational genus-one quotients constructed (2026-12-16)
+
+The 90 Stoll models fall into five fields: 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)). The 22 rational-field models have been explicitly parametrized and converted to binary quartics, yielding 12 rational Jacobians with rational 2-torsion. Exact scripts: [field screen](scripts/5_13_stoll_field_screen.py) and [rational quotients](scripts/5_13_stoll_rational_quotients.py). Rank bounds for these 12 Jacobians are the next task.
