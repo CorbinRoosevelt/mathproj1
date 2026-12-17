@@ -76,10 +76,10 @@ to \(az^4+bz^3+cz^2+dz+e\), with Jacobian model
 
 | Cover | \(I\) | \(J\) | Jacobian |
 |---|---:|---:|---|
-| \(H_{++},H_{--}\) | \(-155520000\) | \(0\) | \(y^2=x^3+4199040000x\) |
-| \(H_{+-},H_{-+}\) | \(-148316144\) | \(2543164379008\) | \(y^2=x^3+4004535888x-68665438233216\) |
+| \(H_{++},H_{--}\) | \(-155520000/671^2\) | \(0\) | \(y^2=x^3+(64800/671)^2x\) |
+| \(H_{+-},H_{-+}\) | \(-148316144/671^2\) | \(3790110848/671^2\) | \(y^2=x^3+(4004535888/671^2)x-(102332992896/671^2)\) |
 
-The invariants are exactly recomputed in `research/scripts/5_13_genus5_fiber_product_audit.py`. These are Jacobians of the four auxiliary genus-one curves, **not** the earlier \(E_0\) Jacobian of the Gaussian squarefree-cover intersections. Do not conflate those different curves.
+The invariants are exactly recomputed in `research/scripts/5_13_genus5_fiber_product_audit.py`. **Normalization matters:** using the nonmonic factors \(11\tilde p_{1,\pm}\) and \(61\tilde p_{2,\pm}\) multiplies each product quartic by 671, which is not a square in \(\mathbb Q(i)\). That produces the quadratic twists by 671, not the Jacobians of the monic-cover models required in the González-Jiménez construction. The earlier integer-coefficient table was therefore a twist table and is superseded by the normalized table above. These are also distinct from the earlier \(E_0\) Jacobian of the Gaussian squarefree-cover intersections.
 
 ## 3. Literature method and what it actually requires
 
