@@ -1498,3 +1498,8 @@ The Stoll Prym class combinatorics are now checked exactly: 15 disjoint-edge cla
 ## Fixed ratio 5/13 — all Stoll fields screened; rational genus-one quotients constructed (2026-12-16)
 
 The 90 Stoll models fall into five fields: 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)). The 22 rational-field models have been explicitly parametrized and converted to binary quartics, yielding 12 rational Jacobians with rational 2-torsion. Exact scripts: [field screen](scripts/5_13_stoll_field_screen.py) and [rational quotients](scripts/5_13_stoll_rational_quotients.py). Rank bounds for these 12 Jacobians are the next task.
+
+
+## Fixed ratio 5/13 — corrected Stoll handoff (2026-12-17)
+
+The 90-model enumeration, exact five-field screen, and 22 rational genus-one quartics/12 rational Jacobians are completed precomputations. **Do not rank the 12 Prym Jacobians yet.** Stoll's dependency order requires quotient maps and Kummer functions first; compute the three distinct quotient curves' 2-Selmer data, assemble the compatible global H_0, determine H_1 from the actual images of both known sign-orbits, and intersect local images to obtain H'_0. Only surviving classes in H'_0/H_1 justify Prym rank work. No H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 5/13 impossibility proof is established. No Magma. The complete handoff, exact start files, audit warnings, and user's repo-first autonomous-work expectations are in [journal Entry 48](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md); the roadmap is §12 of [the covering route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md).
