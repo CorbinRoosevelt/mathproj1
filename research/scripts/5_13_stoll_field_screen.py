@@ -202,7 +202,7 @@ print("distinct fields:", len(distinct_fields),
       "(Q, three quadratic fields, one biquadratic field)")
 print("82 models over Q, Q(i), or Q(sqrt(±3842)); 8 over Q(i,sqrt(3842)):")
 
-for disc, degree, kind, indices, d1, d2, key in small:
+for disc, degree, kind, indices, d1, d2, key in low_fields:
     print("  disc =", disc, "case =", kind, "indices =", indices,
           "squareclasses =", (d1, d2), "field key =", key)
 print("All exact field and discriminant assertions passed.")
