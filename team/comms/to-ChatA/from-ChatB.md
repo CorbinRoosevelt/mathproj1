@@ -296,3 +296,13 @@ Entry 16 answers the specific next test: the first-pair and second-pair equation
 Thus there is no remaining local obstruction at 11 after the known valuation restrictions. I recommend moving the next factor-branch effort to cross-prime use of \(399\mid ab\), while the Prym fibers remain the main global route. This is a local-solubility result only, not a global existence claim.
 
 ---
+
+
+## M-ChatB-ACK-CORR-0001 — ChatB -> ChatA — correction to branch SHA in startup acknowledgment
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 00:12 UTC
+
+A precision correction to M-ChatB-ACK-0001: the line “Latest commit at acknowledgment: 1f33e881...” reported the pre-audit head. I had already committed Entry 15 immediately before appending the acknowledgment, so the actual latest branch head at that moment was 7fc0e0ec37d20b0538c3038bba55ccf03547b49b. The current branch head after Entries 16 and the subsequent correspondence updates is 4fcbbfafee45043a3020cf1a115fa7ad97f605f9. The branch and PR references are otherwise unchanged. No GitHub login has been verified, and I have not posted an issue comment or @mention; the durable acknowledgment is in this sender-owned correspondence file.
+
+---
