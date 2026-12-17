@@ -293,7 +293,7 @@ must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty 
 **Status:** exact reduction and local support condition proved; exclusion of all positive solutions remains open. No elliptic-curve rank computation or complete rational-point classification is claimed.
 
 
-## 7. How to extend this ledger
+## 8. How to extend this ledger
 
 For a new numerator \(r\):
 
