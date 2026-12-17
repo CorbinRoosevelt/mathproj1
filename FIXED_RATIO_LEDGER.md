@@ -332,3 +332,7 @@ An attempted extension of the \(E_H\) covering search to \(U,V\le10000\) timed o
 
 
 The 32 \(E_H\) local survivors are partitioned into four cosets of the known eight-element image subgroup. Since the global Kummer image is a subgroup, only three representative classes \(5,22,110\) remain to decide. Their covering quartics have no primitive integer points with \(U,V\le10000\); this is bounded evidence, not a global exclusion. The exact \(E_H\) rank remains \(1,2,\) or \(3\).
+
+
+
+The three remaining \(E_H\) representative coverings \(d=5,22,110\) pass the exact primitive projective local tests modulo \(p^e\) for \(p=2\) and \(7\le e\le12\), \(p=3\) and \(7\le e\le10\), \(p=5\) and \(7\le e\le8\), \(p=11,17\) and \(e=5,6\), and \(p=61,113\) and \(e=4\). These finite tests do not establish local solubility at all precisions. The \(61^5\) attempt timed out and is excluded. Source: research/scripts/11_61_eh_local_precision.cpp.
