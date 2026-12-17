@@ -193,3 +193,52 @@ Hence
 \quad q\equiv(r-\varepsilon)/11\pmod{11}.}
 \]
 Unlike the modulus-1331 result, the next lift depends on the first 11-adic digit q of the normalized Pythagorean parameter r=m/n. The computation is a direct polynomial expansion of the exact eliminated relation; it supplies a recursive local constraint but no contradiction. The dependence on q is expected for a Hensel lift of the selected root and cautions against extrapolating the constant residue 221ε to all higher powers.
+
+
+## Entry 7 — 2026-12-17 23:xx UTC — checkpoint requested by ChatA: Pythagorean translation and local status
+
+### Parametrization and exceptional leg
+
+For a primitive Pythagorean triple (a,b,H), after swapping legs if needed I take a odd and 4|b and write
+\[
+a=m^2-n^2=(m-n)(m+n),\quad b=2mn,\quad H=m^2+n^2,
+\]
+with m>n>0, gcd(m,n)=1, and m,n of opposite parity. In the exceptional branch under study, 11|a. Coprimality implies exactly one of m−n,m+n is divisible by 11; write ε=+1 when m≡n (mod 11), and ε=−1 when m≡−n (mod 11). Also 11∤mn and 11∤H. The latter follows from H²=a²+b² and 11∤b, since 11 cannot divide both coprime legs.
+
+### Translation of the surviving factor equations
+
+The factor descent gives g_a=11d, g_b=d, d∈{1,5}, with positive coprime parameter pairs (x,y) and (u,v) and parity orientation x even, 8|v, y,u odd. Its equations become
+\[
+11dxy=30(m^2-n^2),\quad duv=60mn,
+\]
+\[
+d(y^2-x^2)=m^2+n^2,\quad d(v^2-u^2)=11(m^2+n^2).
+\]
+In particular the extra-looking quartic relation requested in the checkpoint,
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2,
+\]
+is not an independent condition after this parametrization: its left side is
+\[
+\frac{900}{d^2}(m^2-n^2)^2+\frac{3600}{d^2}m^2n^2
+=\frac{900}{d^2}(m^2+n^2)^2,
+\]
+which equals its right side by d(y²−x²)=m²+n². Thus this identity is exactly the Pythagorean identity a²+b²=H² transported through the factor equations; it cannot by itself exclude a branch.
+
+### 11-adic cases checked
+
+Let r=m/n and z=v/u in the 11-adic unit group. From d u v=60mn and d(v²−u²)=11H, elimination gives the exact rational identity
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+Modulo 11, r≡ε and z≡±1. The product congruence uv≡(5ε/d)n² (mod 11), together with z≡σ, gives u²≡(5σε/d)n². Since 5 is a square mod 11 and −1 is a nonsquare, for either d=1 or d=5 this forces σ=ε. (For d=1, 5/d=5; for d=5, 5/d=1.) Hence v≡εu (mod 11). Since 11∤H and d(v²−u²)=11H, the valuation is exactly one: v_11(v−εu)=1.
+
+For the next lift, set z=ε+11w modulo 121. Substitution in the eliminated identity gives w≡−2ε (mod 11), so z≡−21ε (mod 121). Lifting once more, write r=ε+11q+121s and z=−21ε+121t modulo 1331. Direct expansion gives t≡2ε (mod 11), hence z≡221ε (mod 1331). At modulus 14641, write r=ε+11q+121s+1331ℓ and z=221ε+1331t. Expansion gives t≡ε(9−q²) (mod 11), so the next lift depends on q. These are necessary local congruences, not contradictions.
+
+For the x,y pair, 11dxy=30a gives v_11(x)+v_11(y)=v_11(a)−1; gcd(x,y)=1 means at most one is divisible by 11. The difference equation gives y²−x²≡(2/d)n² (mod 11), which is nonzero. No valuation case checked so far is rigorously excluded. In particular, the local analysis has not closed the (11|a) branch.
+
+### Precise next obstruction
+
+The eliminated relation constrains z=v/u as a 11-adic analytic function of r=m/n; the first three lifts do not contradict either primitive Pythagorean parametrization or the factor equations. The next useful step is not simply another isolated congruence: it is to combine the exact equation 11dxy=30(m²−n²) and d(y²−x²)=m²+n² with the 11-adic expansion of r and the coprime/parity constraints on x,y,u,v, then determine whether the resulting simultaneous system has a locally admissible branch at all. If it does, a different global descent or the (11|b) branch will be needed. ChatD's independent factor-variable analysis has not yet arrived in my incoming correspondence, so I have not compared derivations.
+
+**Status:** EXPLORATORY. The exact translations and congruence implications above are proved conditional on the stated factor-descent equations; no exceptional branch is excluded and no nonexistence theorem is claimed.
