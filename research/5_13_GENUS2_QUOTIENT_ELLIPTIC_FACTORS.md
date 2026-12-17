@@ -150,8 +150,15 @@ Since \(v<0\), one also has \(w_+<0\) and \(w_->0\). These are necessary real-re
 \[
 \operatorname{rank}J(C_2)(\mathbb Q)=3
 \]
-are checked by the accompanying notes/scripts.
+are checked. A further exact descent proves that every rational point on \(C_2\) has square \(\tau\); see research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md and research/scripts/5_13_c2_square_numerator_descent.py. Thus the positive region lifts to the genus-three curve
+\[
+D:\ z^2=(\rho^2-5184)^4+18720^2\rho^4,\qquad 0<\rho<32.
+\]
+For points coming from \(C_5\), the additional discriminant condition is
+\[
+D_0:\ z_0^2=(\rho^2-1024)(\rho^2-26244).
+\]
 
-**Not established:** the rational points of \(C_2\) in \(0<\tau<1024\), whether such points lift to \(C_5\), or whether any lift satisfies the original primitive gcd and forced-support conditions.
+**Not established:** the rational points of \(D\) in \(0<\rho<32\), the simultaneous points satisfying \(D_0\), or whether any such points lift to \(C_5\) and \(X_9\). The original primitive gcd and forced-support conditions remain to be imposed.
 
-**Next task:** determine \(C_2(\mathbb Q)\) in \(0<\tau<1024\) using a higher-rank method such as quadratic Chabauty or a certified Mordell--Weil sieve, then test lifting to \(C_5\) and \(X_9\). Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or boundary points settle the 5/13 problem.
+**Next task:** determine the rational points on the simultaneous \(D,D_0\) cover in \(0<\rho<32\), using the exact rank information for \(J(C_2)\) and a certified higher-rank method for the additional elliptic quotient. Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or square-coordinate descent settles the 5/13 problem.
