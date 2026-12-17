@@ -1,94 +1,83 @@
-# Independent audit of the fixed-ratio 7/25 argument
+# Fixed ratio 7/25 — independent Magma-free closeout
 
-**Scope.** This note records an independent exact-rational rerun of the companion audit and a fresh algebraic check of the geometric reduction. It does not upgrade the Magma Mordell–Weil certificate: the reported full-group certification remains user-replayed, not independently rerun by the repository maintainer.
+**Closed: fixed ratio 7/25 is impossible.**
 
-## 1. Elementary reduction for numerator 7
+This is a fixed-ratio result only. It does not address arbitrary ratios or the
+unrestricted perfect-cuboid problem.
 
-For a reduced edge/body-diagonal ratio (7/n), write the chosen edge and space diagonal as (7k,nk). The opposite face diagonal (m k) must satisfy
-[
-m^2=n^2-49,qquad (n-m)(n+m)=49.
-]
-The positive same-parity factor pairs of 49 are ((1,49)) and ((7,7)), giving ((n,m)=(25,24)) and ((7,0)). Since a cuboid has (n>7), only (n=25) survives. Thus every feasible reduced ratio (7/n), except (7/25), is excluded by the opposite face alone.
+## Verified proof chain
 
-## 2. Recheck of the rational geometry
+1. **Geometric reduction.** The rational-diagonal conditions reduce to linked
+   rational points on \(E:y^2=x(x-49)(x+625)\), with
+   \(x(R)>2800/9\) and
+   \(x(S)=-175(x(R)+175)/(x(R)-175)\). The complete reversible derivation is
+   in the main proof, M-214.
 
-Normalize the space diagonal to 1 and write the selected edge as (7/25). If the other edges are (b,c), put (x=25b), (y=25c). The remaining conditions are equivalent to
-[
-x^2+y^2=576,qquad p^2=x^2+49,qquad q^2=y^2+49.
-]
-Choosing signs (p>0,q<0) gives (p>7,q<-7), and addition gives (p^2+q^2=674).
+2. **Rank one, explicit 2-descent.** The 64 signed squareclass triples are
+   tested at \(2^6,5^2,7^2,337\). Exactly eight survive, and all eight are
+   exhibited by rational covering points. Hasse's bound handles every other
+   prime. This proves the 2-Selmer group has order eight and
+   \(\operatorname{rank}E(\mathbb Q)=1\). The standard-library implementation
+   is **research/scripts/7_25_two_selmer_exact.py**; the derivation is
+   **research/7_25_TWO_SELMER_DESCENT.md**.
 
-The rational circle parametrization
-[
-p=\frac{25r^2-14r-25}{1+r^2},qquad
-q=\frac{7-50r-7r^2}{1+r^2}
-]
-satisfies (p^2+q^2=674). Its arc conditions are
-[
-p-7=\frac{2(9r-16)(r+1)}{1+r^2},qquad
-q+7=\frac{2(14-50r)}{1+r^2}.
-]
-Together, (p>7) and (q<-7) imply (r>16/9). Setting
-[
-u=\frac{y(1+r^2)}2,qquad v=\frac{x(1+r^2)}2
-]
-gives, by direct factorization,
-[
-u^2=r(25r-7)(7r+25),qquad
-v^2=(r^2-1)(16r+9)(9r-16).
-]
-The substitutions are reversible on the admissible arc.
+3. **Full Mordell–Weil basis, no database.** SageMath 10.10 in proof mode,
+   with database lookup disabled, certifies the full mwrank basis and
+   saturation. On the reduced minimal model
+   \[
+   \widetilde E:y^2=x^3-141217x+20035776,
+   \]
+   the generator is \((17,-4200)\), corresponding to the negative of the
+   image of \((-175,4200)\). The mwrank transcript says the points were
+   already saturated and the rank and full Mordell–Weil basis were determined
+   unconditionally. The rational torsion is exactly \(E[2]\), as independently
+   bounded by good reductions \(3,11,13,17\).
 
-With (X=175r,Y=175u), the first equation becomes
-[
-E:quad Y^2=X(X-49)(X+625),qquad X>2800/9.
-]
-The second gives another point (Sin E(\mathbb Q)), and the two points satisfy
-[
-x(S)=f(x(R)),qquad f(X)=-175\frac{X+175}{X-175}.
-]
-The rational-function identity and the two elliptic substitutions were independently expanded and checked exactly.
+4. **Height and finite search.** Sage certifies the absolute Silverman height
+   bound \(B=13.372366912947014\ldots<13.373\) on the minimal model. Exact
+   rational arithmetic gives a canonical-height lower bound \(>1.606\), a
+   fractional-linear height bound \(<11.126\), and hence
+   \(|n^2-m^2|\le23\). The equal-absolute-index case is excluded by explicit
+   torsion-translation quadratics. The remaining range is
+   \(-12\le n,m\le12\), \(|n|\ne|m|\).
 
-## 3. Exact-rational companion audit rerun
+5. **Exhaustive exact check.** The standard-library script
+   **research/scripts/7_25_no_magma_exact_audit.py** checks all 9,216
+   index/torsion configurations using fractions.Fraction. It makes 1,820
+   admissible exact \(x\)-coordinate comparisons and finds zero matches.
 
-I reran `scripts/m214_fixed_7_25_exact_audit.py` using Python's `fractions.Fraction` arithmetic. The run completed successfully and printed:
+## Reproducible run
 
-```text
-M-214 exact rational audit: PASS
-Configurations: 4096 comparisons: 826 solutions: 0 digits: 45729
-```
+[GitHub Actions job 50130650189 — success](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189)
 
-The run independently verifies:
-- the curve equation for (P=(-175,4200)) and the four listed 2-torsion points;
-- the two equal-index discriminant factorizations;
-- rational Taylor-series bounds used for (log(10)>2.302) and (log(30800)<10.336);
-- the 45,729-digit height numerator/denominator maximum for (x(256P));
-- the strict rational lower bound (\hat h(P)>1.606), conditional on the supplied CPS upper bound (U<8.422);
-- the deduction (|n^2-m^2|<16) from the supplied CPS interval;
-- all 4,096 bounded index/torsion configurations, including the 826 admissible exact (x)-coordinate comparisons, with no match.
+The successful run executed, in order:
+- exact 2-Selmer local sieve;
+- exact rational height and 9,216-case point-pair audit;
+- SageMath 10.10 / mwrank full-group, saturation, torsion, and Silverman-bound
+  certificate.
 
-No floating-point arithmetic is used in this Python audit.
+The key finite-search output was:
 
-## 4. Remaining proof dependency
+~~~text
+7/25 exact rational finite-search audit: PASS
+x(256P) height maximum digits: 45729
+Canonical-height lower bound: > 1.606
+Index range: -12 <= n,m <= 12
+Bounded configurations: 9216
+Admissible exact x comparisons: 1820
+Solutions: 0
+~~~
 
-The crucial global input is
-[
-E(\mathbb Q)=\mathbb Z(-175,4200)\oplus(\mathbb Z/2\mathbb Z)^2,
-]
-with the reported Magma V2.30-1 flags certifying both the rank and the full Mordell–Weil group, together with the CPS height interval
-[
--6.8864030669ldots < h(x(Q))-\widehat h(Q)
-<8.4214010294ldots.
-]
-The user-supplied Magma transcript records those outputs. The current audit did not execute Magma and therefore does not independently certify those global inputs. The exact finite search is a proof only after the full Mordell–Weil generation and CPS bounds are established.
+The mwrank output includes:
 
-Magma's handbook defines the CPS bounds as bounds for naive logarithmic (x)-height minus canonical height; see [Magma handbook, height difference bounds](https://magma.maths.usyd.edu.au/magma/handbook/text/1568). The canonical height convention is the limit (4^{-j}h(x(2^jP))), as used in the height estimate; see [Magma handbook, canonical height](https://magma.maths.usyd.edu.au/magma/handbook/text/1567).
+~~~text
+points were already saturated.
+Generator 1 is [17:-4200:1]
+The rank and full Mordell-Weil basis have been determined unconditionally.
+Silverman absolute height bound on minimal model: 13.372366912947014
+Magma-free Mordell-Weil and height certificate: PASS
+~~~
 
-## 5. Status and next task
-
-- **Proved elementary:** all feasible reduced ratios (7/n) with (n\ne25) are excluded.
-- **Independently rerun:** the exact-rational height arithmetic and bounded point-pair search in the companion Python script.
-- **Still conditional on user-replayed Magma output:** the full Mordell–Weil group and CPS bounds for (E).
-- **Not claimed:** unrestricted perfect-cuboid nonexistence.
-
-**Next concrete task:** obtain an independent Magma V2.30-1 replay of `scripts/m214_fixed_7_25_magma_certificate.m`, or replace that dependency with a transparent descent proving the full Mordell–Weil group and a certified height interval.
+**No Magma commands, outputs, or databases are used in this proof.** The
+historical Magma transcript remains in the repository but is not a dependency
+of this closeout.
