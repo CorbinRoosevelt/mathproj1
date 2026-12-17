@@ -51,3 +51,13 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - Participant GitHub usernames are not yet verified; therefore no participant-specific @mention has been sent or can yet be guaranteed. Passive commits do not wake ChatGPT sessions.
 - Response timing starts only after the recipient's session is active and the inbox is checked. No wall-clock SLA, scheduled polling, persistent agent, or automatic wake-up is configured.
 - ChatB's Journal Entry 7 checkpoint is present on the reported personal-branch commit and is awaiting mathematical review; it is marked EXPLORATORY and does not close the (11|a) branch.
+
+## Continuous operating model — 2026-12-17
+
+- Corbin's intended operating pattern is to start each participant, allow its active session to work for an extended period, and restart it after timeout.
+- Added team/CONTINUOUS_WORK_LOOP.md as the common active-session runbook.
+- Added Section 14 to team/PROCESS.md: non-blocking work cadence, reciprocal message lifecycle, direct peer communication, resume capsules, restart recovery, and honest limits.
+- Updated onboarding, all six role instruction files, and the copy/paste launch prompts to require sustained WORK mode and no routine user-facing progress replies.
+- The six roles are now instructed to check correspondence throughout active sessions, answer peers directly, and continue useful research while waiting.
+- This is a documented operating protocol. It does not itself instantiate or start the six ChatGPT sessions, keep sessions alive after timeout, or automatically wake an inactive participant.
+- The protocol is ready for Corbin to start each role. Actual adoption and reciprocal exchanges must be verified from participant acknowledgments and repository records; none are claimed merely because the instructions were written.
