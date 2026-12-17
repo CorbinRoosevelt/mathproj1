@@ -105,33 +105,32 @@ E_{65}:\quad y^2=x^3-9360^2x
 \]
 from the Pythagorean quartic in the preceding note: quotienting \(E_{65}\) by \((0,0)\) gives \(y^2=x^3+4\cdot9360^2x=y^2=x^3+18720^2x\).
 
-## 3. Both elliptic factors have positive rank
+## 3. Exact ranks of the two elliptic factors
 
-The boundary point \((\tau,v)=(1024,-826408960)\) maps to
+The quotient elliptic curves are
 \[
-s=27268,\qquad
-(X,w_+)=(37636,-4892680)\in E_+(\mathbb Q),
+E_+:\ y^2=x(x^2-41472x+780420096)
 \]
+and
 \[
-(Z,w_-)=(16900,3278600)\in E_-(\mathbb Q).
+E_-:\ y^2=x^3+18720^2x.
 \]
-For \(E_+\), the point \((37636,4892680)\) reduces modulo the good prime \(23\) to a point of order \(14\). By Mazur's theorem, a rational torsion point has order at most \(12\); since reduction at \(23\) is injective on rational torsion, this point is non-torsion. Hence
-\[
-\operatorname{rank}E_+(\mathbb Q)\ge1.
-\]
+The exact 2-isogeny descents are recorded in research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md and checked by research/scripts/5_13_elliptic_factor_2isogeny_descent.py.
 
-For \(E_{65}:y^2=x^3-65^2x\), the point \((169,2028)\) is non-torsion: its reductions at the good primes \(23\) and \(29\) have orders \(3\) and \(10\), respectively. A rational torsion point has order at most \(12\), and reduction is injective at both primes, so these two orders cannot occur for a torsion point. Therefore \(E_{65}\), and hence its 2-isogenous curve \(E_-\), has positive rank.
-
-The \(j\)-invariant of \(E_+\) is
+The first factor has rank
 \[
-\frac{26902916593344}{374036212225},
+\operatorname{rank}E_+(\mathbb Q)=1.
 \]
-a rational non-integer, whereas \(j(E_-)=1728\). Thus \(E_+\) is non-CM and cannot be isogenous to the CM curve \(E_-\). The two factors are distinct, and the isogeny decomposition gives
+For the second factor, \(E_-\) is 2-isogenous (after the scaling recorded in the descent note) to the congruent-number curve \(y^2=x^3-65^2x\), whose exact 2-isogeny descent gives
 \[
-\boxed{\operatorname{rank}J(C_2)(\mathbb Q)\ge2.}
+\operatorname{rank}E_-(\mathbb Q)=2.
 \]
+The two factors are non-isogenous: \(j(E_+)=26902916593344/374036212225\) is a rational non-integer, while \(j(E_-)=1728\).
 
-This lower bound is already equal to the genus of \(C_2\). Ordinary Chabauty on \(C_2\), which requires rank strictly less than genus, therefore cannot be applied on the basis of these factors. This does not rule out quadratic Chabauty, a Mordell--Weil sieve, or a more refined lifting argument.
+The two quotient maps induce a \((2,2)\)-isogeny \(J(C_2)\sim_{\mathbb Q}E_+\times E_-\). Therefore the exact rank is
+\[
+\boxed{\operatorname{rank}J(C_2)(\mathbb Q)=1+2=3.}
+\]
 
 ## 4. Real region on the elliptic quotients
 
@@ -147,8 +146,12 @@ Since \(v<0\), one also has \(w_+<0\) and \(w_->0\). These are necessary real-re
 
 ## 5. Current boundary and next task
 
-**Established:** the exact genus-two quotient \(C_2\), its bounded positive interval, its reciprocal involution, the two elliptic quotient maps, and the lower bound \(\operatorname{rank}J(C_2)\ge2\) are checked by the accompanying script.
+**Established:** the exact genus-two quotient \(C_2\), its bounded positive interval, its reciprocal involution, the two elliptic quotient maps, and the exact rank
+\[
+\operatorname{rank}J(C_2)(\mathbb Q)=3
+\]
+are checked by the accompanying notes/scripts.
 
-**Not established:** the exact ranks of \(E_+\) and \(E_-\), the rational points of \(C_2\) in \(0<\tau<1024\), whether such points lift to \(C_5\), or whether any lift satisfies the original primitive gcd and forced-support conditions.
+**Not established:** the rational points of \(C_2\) in \(0<\tau<1024\), whether such points lift to \(C_5\), or whether any lift satisfies the original primitive gcd and forced-support conditions.
 
-**Next task:** determine the exact Mordell--Weil groups of \(E_+\) and \(E_-\) by transparent 2-isogeny descents, then use the two quotient maps together (or quadratic Chabauty/Mordell--Weil sieve) to determine \(C_2(\mathbb Q)\) in the interval \(0<\tau<1024\). Do not claim that the rank lower bound or the boundary point settles the 5/13 problem.
+**Next task:** determine \(C_2(\mathbb Q)\) in \(0<\tau<1024\) using a higher-rank method such as quadratic Chabauty or a certified Mordell--Weil sieve, then test lifting to \(C_5\) and \(X_9\). Ordinary Chabauty on \(C_2\) is unavailable because its Jacobian rank is 3. Do not claim that the exact rank or boundary points settle the 5/13 problem.
