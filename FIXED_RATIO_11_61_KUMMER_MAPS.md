@@ -171,3 +171,8 @@ The script checks the conic equations, tangent construction, rational squareclas
 ## Literature
 
 M. Stoll, *Diagonal genus 5 curves, elliptic curves over \(\mathbb Q(t)\), and rational diophantine quintuples*, arXiv:1711.00500, §2 (especially the construction of \(F_i\), \(Q_{ij}\), the divisors \(D_{ij}\), and the Kummer map). The method's dependency order—quotient 2-Selmer groups, local images, \(H_1\), then Prym curves—is followed here.
+
+
+## 6. Product Selmer-superset sieve
+
+The new note [FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md](FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md) and script research/scripts/11_61_stoll_selmer_sieve.py extend the local Kummer analysis to \(p=23\) and combine it with finite congruence supersets of the three distinct quotient 2-Selmer groups. The \(2^{19}\)-element product candidate set is reduced by the exact local images at \(7,19,23\) to the eight known Kummer classes. Consequently the product Kummer image of \(C(\mathbb Q)\) is now determined, although its fibers are not.
