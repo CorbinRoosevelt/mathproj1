@@ -2259,3 +2259,52 @@ This correction does not affect the birational fiber-product model or its quadra
 **Withdrawn/superseded:** Entry 38's unnormalized auxiliary Jacobian models as candidates for the González-Jiménez Chabauty computation. They remain valid Jacobians of the corresponding scaled twists, but are not the required monic-cover models.
 
 **Next task:** independently enumerate all root pairings with the monic quartics and compute their correct Jacobians before attempting any rank or Selmer calculation. Do not reuse the superseded table.
+
+
+## Entry 40 — 2026-12-16: exact enumeration of all quadratic root pairings
+
+The monic quartics \(\tilde p_1,\tilde p_2\) each have exactly three pairings of their four roots into two unordered quadratic factors. I enumerated all nine combinations using exact Gaussian rationals, not floating-point arithmetic.
+
+For \(\tilde p_1\), the three pairings are:
+\[
+A:(z^2+121)(z^2+1/121),
+\]
+\[
+B:(z^2-(120/11)iz+1)(z^2+(120/11)iz+1),
+\]
+\[
+C:(z^2-(122/11)iz-1)(z^2+(122/11)iz-1).
+\]
+For \(\tilde p_2\), they are:
+\[
+A:(z^2-(120/61)z+1)(z^2+(120/61)z+1),
+\]
+\[
+B:(z^2-(22/61)iz-1)(z^2+(22/61)iz-1),
+\]
+\[
+C:\left(z^2-\frac{3479+1320i}{3721}\right)
+\left(z^2-\frac{3479-1320i}{3721}\right).
+\]
+All nine products were checked to equal the original monic quartics exactly.
+
+The combination (A,A) has factorization field Q; the other eight have field Q(i). The four combinations for which all four auxiliary binary-quartic invariant pairs (I,J) are rational are exactly
+\[
+\boxed{(A,A),\ (A,B),\ (B,B),\ (C,B).}
+\]
+For the other five combinations at least one auxiliary Jacobian is genuinely defined only over Q(i). The exact script prints every distinct invariant pair for all four sign choices and asserts the nine-case summary:
+research/scripts/5_13_genus5_all_root_pairings.py.
+
+This is strategically useful because a Q-defined auxiliary Jacobian E has
+\[
+\operatorname{rank}E(\mathbb Q(i))
+=\operatorname{rank}E(\mathbb Q)
++\operatorname{rank}E^{(-1)}(\mathbb Q).
+\]
+Thus the four Q-descending pairings reduce the degree-two Chabauty rank target to two rational rank computations for each auxiliary curve. (A,A) is less attractive because its factorization field is Q and the Chabauty rank condition is then rank zero; the other three Q-descending pairings retain the more useful degree-two field.
+
+**Proved:** all nine exact root pairings, their factorization fields, and the rational-versus-Q(i) descent classification of their auxiliary Jacobian invariants.
+
+**Not proved:** any rank bound, Selmer set, Chabauty computation, or 5/13 exclusion.
+
+**Next concrete task:** compute certified rational rank bounds for the auxiliary Jacobians in (A,B), (B,B), and (C,B), including their negative quadratic twists. Prefer a pairing whose every relevant curve has rank sum at most one over Q(i). If none works, examine the five remaining pairings with genuinely Q(i)-defined Jacobians. No Magma.
