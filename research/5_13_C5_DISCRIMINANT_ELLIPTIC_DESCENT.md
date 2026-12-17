@@ -115,49 +115,51 @@ so
 
 ## 5. An explicit non-torsion point
 
-The dual-descent representative for (d=97),
-[
+The dual-descent representative for \(d=97\),
+\[
 (M,e,N)=(487,113,10656754),
-]
-gives a point on (E')
-[
+\]
+gives a point on \(E'\)
+\[
 (x',y')=\left(\frac{23005393}{12769},
 \frac{503414402206}{1442897}\right).
-]
-Applying the dual 2-isogeny to (E), then (X=4x, Y=8y) to (E_D), yields the following exact point on (D_0):
-[
-\boxed{(\rho,z_0)=
+\]
+Applying the dual 2-isogeny to \(E\), then \(X=4x,\ Y=8y\) to \(E_D\), yields the exact point on \(D_0\)
+\[
+\boxed{
+(\rho,z_0)=
 \left(\frac{10656754}{55031},
-\frac{61364718669408}{3028410961}\right).}
-]
-Substitution verifies the quartic equation, and
-[
-\rho=\frac{10656754}{55031}>32.
-]
-Thus this particular point lies outside the interval required by a 5/13 solution.
+\frac{61364718669408}{3028410961}\right).
+}
+\]
+Substitution verifies the quartic, and \(\rho>32\), so this particular point is outside the interval required by a 5/13 solution.
 
-For completeness, this point is non-torsion. On the integral model (E), good reductions give
-[
+For non-torsion, the integral model \(E\) has good reductions
+\[
 \#E(\mathbb F_{41})=48,\quad
 \#E(\mathbb F_{43})=40,\quad
 \#E(\mathbb F_{47})=48.
-]
-Using prime-to-(p) injectivity at these three primes shows that every rational torsion order divides (8). Exact addition gives ([8]P\ne O) for the corresponding point (P\in E(\mathbb Q)). Therefore (P) is non-torsion. The image of the quartic base point ((32,0)) is the 2-torsion point ((1024,0)), so translating by the base point preserves non-torsion; the displayed point gives a non-torsion class in (\operatorname{Jac}(D_0)(\mathbb Q)).
+\]
+Prime-to-\(p\) injectivity at these three primes forces every rational torsion order to divide \(8\). Exact addition gives \([8]P\ne O\) for the corresponding point \(P\in E(\mathbb Q)\). Therefore \(P\) is non-torsion. The image of the quartic base point \((32,0)\) is the 2-torsion point \((1024,0)\), so translating by the base point preserves non-torsion; the displayed point gives a non-torsion class in \(\operatorname{Jac}(D_0)(\mathbb Q)\).
 
 All substitutions, group additions, and point counts are checked in [the explicit-point script](scripts/5_13_D0_explicit_nontorsion_point.py).
 
 ## 6. Direct model for the quartic
 
-The quartic is itself birational to
+The quartic is birational to
 \[
-G:y^2=(x-6305)(x+3104)(x-2080),
+G:\quad y^2=(x-6305)(x+3104)(x-2080),
 \]
 under
 \[
-x=-\frac{403520}{\rho-32},\quad
+x=-\frac{403520}{\rho-32},\qquad
 y=-\frac{201760z_0}{(\rho-32)^2}.
 \]
-This is the dual curve (E') after the translation (x'=x-6305). In particular (operatorname{Jac}(D_0)cong E') over (mathbb Q), and the target interval (0<\rho<32) is exactly (x>12610). The full inverse and an explicit interval-point sieve are recorded in [the direct-model note](5_13_D0_EXPLICIT_NONTORSION_POINT.md).
+This is the dual curve \(E'\) after the translation \(x'=x-6305\). In particular,
+\[
+\operatorname{Jac}(D_0)\cong E'
+\]
+over \(\mathbb Q\), and the target interval \(0<\rho<32\) is exactly \(x>12610\). The full inverse and an explicit interval-point sieve are recorded in [the direct-model note](5_13_D0_EXPLICIT_NONTORSION_POINT.md).
 
 ## 7. Scope
 
