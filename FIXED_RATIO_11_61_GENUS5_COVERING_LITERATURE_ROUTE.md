@@ -1,0 +1,475 @@
+# 11/61: genus-five fiber-product model and literature-guided covering route
+
+
+**Target-attribution correction (2026-12-17):** this note's diagonal model with coefficients \(61^2,11^2\) is the 11/61 problem, not 5/13. The original filename and the historical implementation paths containing 5_13 were misattributed. Those scripts operate on this 11/61 model. They are retained as historical files but must not be used as 5/13 evidence. The correct 5/13 covering work is in research/5_13_FULL_COVER_E0_AND_GENUS5.md.
+
+**Status:** exact birational model, monic quartic factorizations, and normalized binary-quartic Jacobians proved; the covering/elliptic-Chabauty strategy is identified from the literature; Selmer sets, ranks over the factorization field, and rational-point determination remain open. No Magma is used.
+
+## 1. Exact conversion to a fiber product of two quartics
+
+Start from the exact genus-five curve
+\[
+C:\quad H^2=a^2+b^2,\quad
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2.
+\]
+On the chart \(a\ne0\), put
+\[
+t=b/a,\quad h=H/a,\quad m=M/a,\quad n=N/a.
+\]
+Then \(h^2-t^2=1\). The rational parameter
+\[
+z=h+t
+\]
+is nonzero and satisfies
+\[
+h-t=z^{-1},\qquad
+h=\frac{z+z^{-1}}2,\qquad
+t=\frac{z-z^{-1}}2.
+\]
+Define \(Y_1=2zm\) and \(Y_2=2zn\). Direct substitution gives
+\[
+Y_1^2=4z^2(3721+121t^2)
+=121z^4+14642z^2+121
+=(z^2+121)(121z^2+1),
+\]
+and
+\[
+Y_2^2=4z^2(121+3721t^2)
+=3721z^4-6958z^2+3721
+=(61z^2+120z+61)(61z^2-120z+61).
+\]
+Thus the same smooth projective genus-five curve is birational to the fiber product
+\[
+Y_1^2=p_1(z)=(z^2+121)(121z^2+1),\qquad
+Y_2^2=p_2(z)=(61z^2+120z+61)(61z^2-120z+61).
+\tag{FP}
+\]
+The inverse formulas above recover \((t,h,m,n)\) from \((z,Y_1,Y_2)\), so this is birational, not merely a necessary quotient condition. The boundary point \([a:b:H:M:N]=[0:1:1:11:61]\) is the point at \(z=\infty\); the leading coefficients of \(p_1,p_2\) are \(11^2,61^2\), respectively.
+
+The two quartics are separable and coprime. Each quadratic factor displayed in (FP) has discriminant \(-484\). A common root would have \(z^2=-121\) or \(z^2=-1/121\); substituting either value into \(p_2(z)=3721z^4-6958z^2+3721\) gives a nonzero positive rational number. Hence \(\gcd(p_1,p_2)=1\).
+
+## 2. Monic normalization and quadratic factorization field
+
+The covering construction in González-Jiménez is stated for monic quartics. The leading coefficients in (FP) are rational squares, so normalize without changing the original curve:
+\[
+\tilde p_1=p_1/121=z^4+(14642/121)z^2+1,
+\]
+\[
+\tilde p_2=p_2/3721=z^4-(6958/3721)z^2+1,
+\]
+and scale the square-root coordinates by 11 and 61.
+
+A useful non-rational pairing of the four roots gives monic factors over \(L=\mathbb Q(i)\):
+\[
+\tilde p_1(z)=
+\left(z^2+\frac{122}{11}iz-1\right)
+\left(z^2-\frac{122}{11}iz-1\right),
+\]
+\[
+\tilde p_2(z)=
+\left(z^2+\frac{22}{61}iz-1\right)
+\left(z^2-\frac{22}{61}iz-1\right).
+\]
+Thus \([L:\mathbb Q]=2\). There are exactly three unordered pairings for each quartic. Label them A, B, C as follows:
+\[
+\begin{array}{c|c}
+p_1\text{ pairing}&\text{two monic factors}\\
+A&(z^2+121)(z^2+1/121)\\
+B&(z^2-(120/11)iz+1)(z^2+(120/11)iz+1)\\
+C&(z^2-(122/11)iz-1)(z^2+(122/11)iz-1)
+\end{array}
+\]
+and
+\[
+\begin{array}{c|c}
+p_2\text{ pairing}&\text{two monic factors}\\
+A&(z^2-(120/61)z+1)(z^2+(120/61)z+1)\\
+B&(z^2-(22/61)iz-1)(z^2+(22/61)iz-1)\\
+C&\left(z^2-\frac{3479+1320i}{3721}\right)
+\left(z^2-\frac{3479-1320i}{3721}\right)
+\end{array}
+\]
+An exact Gaussian-rational enumeration of all nine combinations is in `research/scripts/5_13_genus5_all_root_pairings.py`. The only combination with factorization field \(\mathbb Q\) is (A,A); the other eight have field \(\mathbb Q(i)\). Four combinations have all four auxiliary Jacobians defined over \(\mathbb Q\): (A,A), (A,B), (B,B), and (C,B). The other five have at least one genuinely \(\mathbb Q(i)\)-defined Jacobian. Thus there is no reason to commit to (C,B) before comparing rank bounds.
+
+For signs \(\epsilon,\eta\in\{+,-\}\), let
+\[
+H_{\epsilon\eta}:\quad
+W^2=\tilde p_{1,\epsilon}(z)\tilde p_{2,\eta}(z)
+\]
+over \(L\), using the monic factors above. These are genus-one curves. Applying the binary-quartic invariants
+\[
+I=12ae-3bd+c^2,\qquad
+J=72ace+9bcd-27ad^2-27b^2e-2c^3
+\]
+to \(az^4+bz^3+cz^2+dz+e\), with Jacobian model
+\(y^2=x^3-27Ix-27J\), gives:
+
+| Cover | \(I\) | \(J\) | Jacobian |
+|---|---:|---:|---|
+| \(H_{++},H_{--}\) | \(-155520000/671^2\) | \(0\) | \(y^2=x^3+(64800/671)^2x\) |
+| \(H_{+-},H_{-+}\) | \(-148316144/671^2\) | \(3790110848/671^2\) | \(y^2=x^3+(4004535888/671^2)x-(102332992896/671^2)\) |
+
+The invariants are exactly recomputed in `research/scripts/5_13_genus5_fiber_product_audit.py`.
+
+**Normalization warning.** If instead one uses the nonmonic factors with leading coefficients 11 and 61, each product quartic is multiplied by 671. Since 671 is not a square in \(\mathbb Q(i)\), this changes the genus-one curves by a quadratic twist. The resulting integer-coefficient Jacobian table is a table for those twists, not for the monic-cover models required in the González-Jiménez construction. Entry 38 of the journal records the initial table; Entry 39 corrects it. All future rank and Selmer work must use the normalized models above.
+
+These Jacobians are also distinct from the earlier \(E_0\) Jacobian of the Gaussian squarefree-cover intersections. Do not conflate those different auxiliary curves.
+
+## 3. Literature method and what it actually requires
+
+González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015; arXiv:1311.5759), treats curves that are fiber products of two genus-one double covers. After factoring each quartic into two quadratics over a number field \(L\), it constructs a genus-17 \((\mathbb Z/2)^2\)-covering collection. Its four genus-one quotients have equations \(W^2=\tilde p_{1,\epsilon}\tilde p_{2,\eta}\). The twists that can contain rational points are controlled by the two relevant isogeny Selmer sets. Elliptic-curve Chabauty then determines points over \(L\) whose parameter \(z\) lies in \(\mathbb P^1(\mathbb Q)\), provided the Mordell-Weil rank over \(L\) is strictly less than \([L:\mathbb Q]\). Here \([L:\mathbb Q]=2\). Crucially, the condition is **per covering twist**: for each \(\delta\) in the finite covering set, it is enough to find some sign pair \(s\) for which the corresponding twist \(H_s^\delta\) has rank at most one. The same sign pair need not work for every \(\delta\), and the four untwisted Jacobians need not all have rank at most one. A finite-index subgroup or equivalent Selmer-Chabauty certificate is still required.
+
+This is a genuine new route for the present 11/61 curve: the transformation (FP) places it in precisely the fiber-product shape of that paper, and the chosen monic quadratic pairings keep \(L=\mathbb Q(i)\). It is not yet an application of the theorem: the Selmer sets, ranks over \(\mathbb Q(i)\), and the rational-parameter points have not been computed.
+
+Stoll, *Diagonal genus 5 curves, elliptic curves over \(\mathbb Q(t)\), and rational diophantine quintuples* (2018), gives a more general complementary route for diagonal genus-five curves. It uses the rational \((\mathbb Z/2)^4\) sign group, the five elliptic quotient factors, a rational 2-torsion kernel of dimension five, covering collections, and Prym varieties that are Weil restrictions of elliptic curves over quartic étale algebras. It proposes up to 90 auxiliary elliptic curves and elliptic Chabauty when a rank bound below four is found. Our curve satisfies the diagonal genus-five hypotheses exactly. This route is a fallback and a cross-check; the simpler \(\mathbb Q(i)\) fiber-product model (FP) should be tested first.
+
+Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general covering-collection principle: rational points lift to one of finitely many twists, and local solubility of every twist is a necessary filter. The lesson is not to confuse a surviving local twist with a global point, or a finite local sieve with a complete rational-point determination.
+
+## 4. Research plan
+
+1. **Completed:** exact enumeration of the ten diagonal presentations and all 90 GJ factorization-field choices. Every field has degree at most two; distribution and script are in Section 7.
+2. **Completed:** the original \((a,b)\) fiber product and one additional \((H,a)\) presentation over \(\mathbb Q(\sqrt{3842})\) have explicit quartics and auxiliary Jacobians.
+3. **Primary Stoll Selmer task:** compute the five quotient elliptic curves' full 2-Selmer groups; derive the explicit Kummer maps; determine \(H_0,H_1,H_0'\) using the two known rational sign-orbits and local images.
+4. **Completed:** enumerate all 30 representable nonzero \(T\)-classes (15 in each Prym case) and all 90 genus-one models. Their fields are classified; 22 rational-field quartics and Jacobians are exact. **Next:** 2-isogeny descent on the 12 distinct rational Jacobians, including the 2-isogenous curves. A rational-field Chabauty candidate needs rank zero.
+5. Construct and rank-bound the 60 quadratic-field models. Over a quadratic field the Chabauty condition is rank at most one; exploit descent to rational twists whenever the Jacobian descends to \(\mathbb Q\).
+6. Analyze the eight biquadratic models only after the lower-degree models have been tested. Their rank bound must be at most three.
+7. For each surviving Selmer image \(\xi\), find one \(T\) with a certified rank bound below \([K:\mathbb Q]\), then perform elliptic Chabauty and test which points lift to the original curve.
+8. If rank upper bounds are usable but the known subgroup has smaller rank, search for missing generators or use Selmer-group Chabauty; do not silently treat a rank gap as a proof.
+
+## 5. Anti-loop / subtask control
+
+The previous repeated “recomputing corrected invariant and polynomial factorization” task is now closed as a workflow failure, not left running as an open mathematical task. Its stable replacement is the exact displayed derivation and the executable invariant audit above.
+
+For future research runs:
+- Every subtask must have a one-sentence target, a named input identity, and a specific possible mathematical payoff before work begins.
+- A repeated calculation is not a new attempt. A retry is permitted only after identifying a changed hypothesis, a new independent derivation, a counterexample, or a precise defect in the prior calculation.
+- Keep an attempt ledger: method, exact output, verification, and disposition. If two independent attempts return the same result, freeze it and move to the next mathematical question rather than rerunning it.
+- No task may be described as “in progress” across sessions unless a durable partial result or explicit next operation is recorded in the repository.
+- On a failed route, record the failure mode and switch methods. Do not spin on an unresolved factorization without changing the mathematical object or the proof obligation.
+- For each literature method, record its hypotheses, the exact objects in this problem to which they apply, and the remaining obligations. A published method is a candidate strategy, not a template that must be followed when its rank or field conditions are poor.
+
+
+
+## 6. A rank-two obstruction for one sign quotient in pairing (C,B)
+
+For the (C,B) root pairing, the monic factors in Section 2 give
+\[
+H_{++},H_{--}:\quad
+E_A:y^2=x^3+(64800/671)^2x.
+\]
+This curve is Q-isomorphic to \(y^2=x^3+1342^2x\), since
+\[
+64800/671=1342(180/671)^2.
+\]
+The latter curve is 2-isogenous over Q to
+\[
+E_{2684}:y^2=x^3-2684^2x,
+\]
+and, because \(2684=4\cdot671\), the substitution \(x=4X, y=8Y\) identifies \(E_{2684}\) with the congruent-number curve
+\[
+E_{671}:y^2=x^3-671^2x.
+\]
+
+The rank of \(E_{671}(\mathbb Q)\) is exactly one by a fully explicit 2-descent bound plus a point:
+- The prime factors are 11 and 61, so the divisor group in Monsky's local-kernel description is \(G=\{1,11,61,671\}\). Applying the four local criteria in the appendix to Heath-Brown's paper at \(p=11\) and \(p=61\), the only pairs \((a,b)\in G^2\) lying in both local kernels are
+\[
+(a,b)=(1,1),\qquad (a,b)=(11,61).
+\]
+Hence the local-kernel set has size 2, so \(s(671)=1\). The 2-Selmer rank bounds the Mordell-Weil rank, giving \(r(E_{671})\le1\). In the basis \((11,1),(61,1),(1,11),(1,61)\), the combined local map has matrix
+\[
+M_{\rm loc}=\begin{pmatrix}
+0&1&1&0\\
+1&0&1&1\\
+1&0&0&1\\
+0&1&1&0
+\end{pmatrix},
+\quad \operatorname{rank}_{\mathbb F_2}M_{\rm loc}=3,
+\]
+which independently records the same one-dimensional kernel.
+- Euclid parameters \((m,n)=(36,25)\) give the integer right triangle \((671,1800,1921)\). Scaling by 1/30 gives a rational right triangle of area 671, hence the point
+\[
+P=\left(\frac{24156}{25},\frac{6\cdot671^2}{125}\right)\in E_{671}(\mathbb Q).
+\]
+It is non-torsion: \(\#E_{671}(\mathbb F_7)=8\) and \(\#E_{671}(\mathbb F_{13})=20\), so the rational torsion order divides 4; the curve already has all four rational 2-torsion points. Hence rank is at least one.
+
+Therefore \(\operatorname{rank}E_A(\mathbb Q)=1\). Since \(E_A\) has j-invariant 1728 and its quadratic twist by -1 is the same Q-model, the quadratic-extension rank decomposition gives
+\[
+\operatorname{rank}E_A(\mathbb Q(i))=2.
+\]
+The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py`; the local-kernel conditions are Monsky's appendix to Heath-Brown's full 2-descent treatment.
+
+**Interpretation:** the two sign quotients \(H_{++},H_{--}\) cannot be used for elliptic Chabauty at the untwisted class \(\delta=1\), because their rank is 2, not less than \([\mathbb Q(i):\mathbb Q]=2\). This does **not** invalidate the (C,B) pairing. González-Jiménez's algorithm only requires that, for each Selmer twist \(\delta\), there be *some* sign pair \(s\) for which \(H_s^\delta\) has rank below two. Thus \(H_{+-},H_{-+}\), and the twists of all four sign quotients, remain to be checked. Do not infer that the whole pairing fails from the rank of one sign quotient.
+
+
+
+## 7. The ten diagonal presentations: a wider search than the first fiber product
+
+The González-Jiménez algorithm is not restricted to one choice of the three quadrics as the conic to parametrize. There are ten choices of two free squared coordinates, hence ten reduced matrices \(\mathcal R_C\). For each matrix there are three choices of the relevant nonzero 2-torsion point on each of the two elliptic quotients, giving 90 candidate pairs \((\mathcal R_C,j_3,j_4)\). The generic paper retains 60 choices with field degree at most two; this particular curve is more favorable.
+
+I performed exact row reduction for all ten choices, using the coordinate order \((H,M,N,a,b)\), and computed the three squareclasses of each set of radicands
+\[
+-cd,\quad -c(ad-bc),\quad d(ad-bc),
+\]
+\[
+-ef,\quad -e(af-be),\quad f(af-be).
+\]
+The results are in `research/scripts/5_13_ten_diagonal_models.py`. The field-degree distribution over all 90 choices is
+\[
+\begin{array}{c|r}
+L&\text{number of choices}\\
+\mathbb Q&37\\
+\mathbb Q(\sqrt{3842})&27\\
+\mathbb Q(i)&17\\
+\mathbb Q(\sqrt{-3842})&9
+\end{array}
+\]
+and **none** of the 90 choices has degree-four factorization field. The 3842 is squarefree: \(3842=2\cdot17\cdot113\).
+
+This means the first fiber product (free coordinates \(a,b\), field \(\mathbb Q(i)\)) is only one of many admissible models. The next search should construct the quartics and auxiliary genus-one quotients for the ten presentations, then compare the actual Selmer twist sets and per-twist rank conditions. A model with field \(\mathbb Q(\sqrt{3842})\) or \(\mathbb Q(\sqrt{-3842})\) may outperform the initial \(\mathbb Q(i)\) model; no field should be preferred on degree alone.
+
+**Important boundary:** the script computes reduced matrices, radicand squareclasses, and field degrees only. It does not yet construct the quartics for all ten models, compute Selmer groups, or establish any rank bound for the new fields.
+
+
+
+### Worked candidate: free coordinates (H,a), field Q(sqrt(3842))
+
+One of the new degree-two presentations has free coordinates \((H,a)\), pivot coordinates \((M,N,b)\), and reduced matrix
+\[
+\mathcal R_C=
+\begin{pmatrix}
+121&3600\\
+3721&-3600\\
+1&-1
+\end{pmatrix}.
+\]
+Thus
+\[
+M^2=121H^2+3600a^2,\quad
+N^2=3721H^2-3600a^2,\quad
+b^2=H^2-a^2.
+\]
+The rational point \((H,a,M,N,b)=(1,0,11,61,1)\) lies on this model. A direct line parametrization of the first conic through this point is
+\[
+H(t)=3600t^2-121,\quad a(t)=-242t,\quad
+M(t)=11(3600t^2+121).
+\]
+The identities are exact:
+\[
+121H(t)^2+3600a(t)^2=M(t)^2.
+\]
+The remaining two square coordinates give
+\[
+p_3(t)=
+(219600t^2-14520t-7381)(219600t^2+14520t-7381),
+\]
+\[
+p_4(t)=(50t-11)(50t+11)(72t-11)(72t+11).
+\]
+Their leading coefficients are squares, so divide by \(219600^2\) and \(3600^2\) to make them monic.
+
+Choose the non-rational pairing of the roots of \(p_3\):
+\[
+q_{3,+}=t^2-\frac{11\sqrt{3842}}{1830}t+\frac{7381}{219600},
+\quad
+q_{3,-}=t^2+\frac{11\sqrt{3842}}{1830}t+\frac{7381}{219600}.
+\]
+For \(p_4\), choose
+\[
+q_{4,+}=t^2-\frac{121}{2500},\qquad
+q_{4,-}=t^2-\frac{121}{5184}.
+\]
+The products are exactly the two normalized quartics. The field is
+\(K=\mathbb Q(\sqrt{3842})\).
+
+The four auxiliary curves \(W^2=q_{3,\epsilon}q_{4,\eta}\) have rational binary-quartic invariants despite being defined over K. There are two distinct Jacobians:
+\[
+E_1:\quad
+y^2=x^3-\frac{25724837281}{1116300000000}x
++\frac{67623581830189}{50233500000000000},
+\]
+\[
+E_2:\quad
+y^2=x^3-\frac{25724837281}{2314759680000}x
+-\frac{67623581830189}{149996427264000000}.
+\]
+The ++ and -+ signs give \(E_1\); the +- and -- signs give \(E_2\). They are quadratic twists of one another by -1:
+\[
+A_2=(-25/36)^2A_1,\qquad B_2=(-25/36)^3B_1.
+\]
+The cubic of \(E_1\) factors over Q as
+\[
+\frac{(15000x-1331)(1830000x-158389)(1830000x+320771)}
+{50233500000000000},
+\]
+so it has full rational 2-torsion.
+
+A further rational change of variables identifies \(E_1\) with the quadratic twist
+\[
+y^2=671\,u(u+1)(u+121).
+\]
+Indeed, the difference between the first two cubic roots is
+\(D=1331/610000=671(11/6100)^2\). Thus over K,
+\[
+\operatorname{rank}E_1(K)
+=\operatorname{rank}E_{671}(\mathbb Q)
++\operatorname{rank}E_{671\cdot3842}(\mathbb Q),
+\]
+where \(E_d:y^2=d\,u(u+1)(u+121)\). Similarly,
+\[
+\operatorname{rank}E_2(K)
+=\operatorname{rank}E_{-671}(\mathbb Q)
++\operatorname{rank}E_{-671\cdot3842}(\mathbb Q).
+\]
+This converts the rank question to four rational full-2-torsion curves. No rank bound for these four curves has yet been proved.
+
+Exact conic, quartic, factorization, invariant, and twist checks are in
+`research/scripts/5_13_Ha_model_quartic_audit.py`.
+
+
+
+## 8. Stoll's Prym covering collection: a more general branch
+
+I read Stoll's 2018 treatment of diagonal genus-five curves after the González-Jiménez paper. This is not merely another implementation of the same four sign quotients. Stoll constructs the full rational 2-torsion kernel
+\[
+G=\ker\bigl(J\longrightarrow E_0\times\cdots\times E_4\bigr),
+\qquad \dim_{\mathbb F_2}G=5,
+\]
+and uses every nonzero \(T\in G\) to form an étale double cover of the genus-five curve. All but one of the 31 nonzero classes can be represented as differences of the conic divisors \(D_{ij}\). There are two geometric cases, each accounting for 15 classes. The Prym is isogenous to a Weil restriction of an elliptic curve over an étale quartic algebra, generically a biquadratic field. Stoll explicitly notes that González-Jiménez's earlier algorithm treats only Case 2.
+
+For each rational-point Selmer image \(\xi\), the method seeks some \(T\) for which the corresponding elliptic curve \(F_{T,\xi}\) over \(K\) has
+\[
+\operatorname{rank}F_{T,\xi}(K)<[K:\mathbb Q].
+\]
+In the generic biquadratic case this means rank at most 3. It then performs elliptic Chabauty on the map \(F_{T,\xi}(K)\to\mathbb P^1(K)\), whose rational points from the original cover have rational parameter. One may choose among the different representations of \(T\), and also the 2-isogenous elliptic curve, to get a friendlier field or a better Selmer rank bound. This is a genuinely broader search than fixing one GJ pairing.
+
+
+
+### Exact enumeration of the 30 Prym classes and 90 genus-one models
+
+I translated Stoll's divisor relations into linear algebra over \(\mathbb F_2\). Index the ten divisors \(D_{ij}\) by the edges of \(K_5\). In the even-weight subspace of \(\mathbb F_2^{10}\), differences \(D_{ij}-D_{kl}\) are represented by \(e_{ij}+e_{kl}\). The four independent relations are
+\[
+\sum_{j\ne i}D_{ij}=2L
+\quad (i=1,2,3,4)\quad\text{relative to }i=0,
+\]
+i.e. the four vectors \(\operatorname{star}(i)+\operatorname{star}(0)\). The quotient has dimension five and therefore 32 classes.
+
+An exact enumeration proves:
+- exactly 30 nonzero classes are represented by a difference of two \(D_{ij}\);
+- 15 classes are represented by disjoint edges (Case 1), each with one edge-pair representation; Stoll's four choices of endpoint representatives give \(15\cdot4=60\) curves;
+- 15 classes are represented by adjacent edges (Case 2), each with two edge-pair representations; this gives \(15\cdot2=30\) curves;
+- the sole omitted nonzero class is represented by the sum of all six edges of a \(K_4\).
+
+Thus Stoll's 90 candidates are exactly \(60+30\), before optionally adding their 2-isogenous curves. This is a finite, fully checked enumeration, not an assumption about how many cases to search. The exact implementation is `research/scripts/5_13_stoll_prym_class_enumeration.py`.
+
+
+
+### Exact field screen of all 90 Stoll models
+
+The field screen is now complete. Using the two rational points as a basis of the nullspace of the squared-coordinate matrix, I computed each conic relation by 2x2 determinants and extracted the two squareclasses defining the field in Stoll's Case 1 or Case 2. The 90 models fall into only five fields:
+\[
+\begin{array}{c|r|r}
+K&\text{models}&|\operatorname{disc}(K)|\\ \hline
+\mathbb Q&22&1\\
+\mathbb Q(i)&32&4\\
+\mathbb Q(\sqrt{3842})&20&15368\\
+\mathbb Q(\sqrt{-3842})&8&15368\\
+\mathbb Q(i,\sqrt{3842})&8&944701696
+\end{array}
+\]
+Thus 82 of the 90 models are over fields of degree at most two; only eight require the single biquadratic field. Among the 82 lower-degree models, 54 are Case 1 and 28 are Case 2. The exact field-discriminant screen is `research/scripts/5_13_stoll_field_screen.py`. The biquadratic discriminant uses the product of the three quadratic-subfield discriminants.
+
+This is much better than the generic quartic-field situation in Stoll's paper, but the field degree is only a first filter. For the 22 rational-field models, Chabauty requires rank zero; for the 60 quadratic-field models it requires rank at most one. The eight biquadratic models require rank at most three.
+
+### All 22 rational-field genus-one quotients constructed
+
+For each of the 22 rational-field models (15 Case 1, 7 Case 2), I parametrized the relevant conic through one of the two known rational points, inserted the chosen \(\gamma\)-twist, and formed the resulting binary quartic. The conic parametrization is checked as a polynomial identity, and the binary-quartic invariants are computed exactly. This yields 22 rational genus-one curves and 12 distinct rational Jacobian j-invariants. Each quartic splits as two rational quadratics, so its Jacobian has a rational point of order 2.
+
+The exact audit is `research/scripts/5_13_stoll_rational_quotients.py`. **No rank upper bound has yet been established for these 12 Jacobians.** This is the next high-value computation: exact 2-isogeny descent on the 12 rational Jacobians, including the 2-isogenous curves. For each surviving Selmer image, a rank-zero candidate is required.
+
+### The five quotient elliptic curves for this problem
+
+For the original diagonal model
+\[
+H^2=a^2+b^2,\quad
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,
+\]
+the five elliptic quotients obtained by omitting one coordinate are
+\[
+E_0=E_1:\quad y^2=x(x-435600)(x+13395600),
+\]
+\[
+E_2:\quad y^2=x(x+3721^2)(x+121^2),
+\]
+\[
+E_3=E_4:\quad y^2=x(x+121)(x+3721).
+\]
+Each has full rational 2-torsion. Up to Q-isomorphism, these are three curves:
+\[
+y^2=x(x-1)\left(x+\left(\frac{61}{11}\right)^2\right),
+\quad
+y^2=x(x+1)\left(x+\left(\frac{61}{11}\right)^2\right),
+\quad
+y^2=x(x+1)\left(x+\left(\frac{61}{11}\right)^4\right).
+\]
+The exact models, discriminants, j-invariants, and all ten nonzero 3x3 pivot minors are checked in `research/scripts/5_13_stoll_quotient_curves.py`.
+
+There are at least two distinct rational sign-orbits already known:
+\[
+P_0=(a:b:H:M:N)=(0:1:1:11:61),\qquad
+P_1=(1:0:1:61:11).
+\]
+Each has an 8-point orbit under the sign automorphism group (the zero coordinate gives a stabilizer of order two). These orbits should be used to compute the subgroup \(H_1\) of Selmer images and to test whether the known points surject onto the locally surviving set \(H_0'\).
+
+### Why this branch is now prioritized
+
+Stoll's construction includes both geometric cases, all relevant \(T\)-classes, multiple representations, and the 2-isogenous curves. The GJ ten-presentation search remains useful, but it only explores a restricted family of Case-2-style covers. The more general Prym route should therefore be tested before spending effort on all remaining GJ presentations.
+
+**Next tasks:** (i) compute the full 2-Selmer groups of the three distinct quotient elliptic curves; (ii) derive the explicit Kummer maps from the five quotient maps and evaluate them on both known sign-orbits; (iii) compute the local images at a small set of good primes to determine \(H_0'\) and quotient by \(H_1\); (iv) enumerate the Case 1 and Case 2 Prym curves for the surviving \((T,\xi)\), including 2-isogenous models; (v) rank-bound them over their quartic fields and select one with rank below the field degree.
+
+The Stoll paper's worked computations use Magma, but this project will use only its mathematical constructions and independently written exact arithmetic. No Magma is to be used.
+
+
+
+## 9. Literature used and the methodological lessons
+
+- E. González-Jiménez, [*Covering Techniques and Rational Points on Some Genus 5 Curves*](https://doi.org/10.1090/conm/649/13021), Contemporary Mathematics 649 (2015). Useful for the fiber-product model, the three 2-torsion factorizations of each quartic, the ten reduced presentations, and the per-twist sign-dependent Chabauty condition. Its algorithm is the focused Case-2 branch of Stoll's later method.
+- M. Stoll, [*Chabauty without the Mordell-Weil group*](https://www.mathe2.uni-bayreuth.de/stoll/papers/ratpts-selmer-2016-12-07.pdf) (2017). This is a possible fallback when a rank upper bound is below the genus but known generators do not span a finite-index subgroup; its hypotheses must be checked separately.
+- M. Stoll, [*Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples*](https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf) (2018). This is now the primary strategic reference: it uses the full 5-dimensional rational 2-torsion kernel, both Prym cases, multiple representations, and 2-isogenous curves. It emphasizes computing the finite Selmer-image set before attempting all Prym rank computations.
+- D. R. Heath-Brown, [*The size of Selmer groups for the congruent number problem, II*](https://ora.ox.ac.uk/objects/uuid%3Ae494535c-67cd-4022-9042-f3e3f5363f78/files/m2c3a3a5b5a27021819e9f98078a124fc), Inventiones Mathematicae 111 (1993), 171–195, with P. Monsky's appendix. The local-kernel conditions in the appendix give the exact 2-Selmer rank bound used for \(E_{671}\).
+
+The literature is being used as a source of constructions and exact lemmas, not as a template to follow blindly. The GJ and Stoll branches will be compared by the actual Selmer-image size, field discriminants, and certified rank bounds. The local scripts are independent exact-arithmetic audits; no Magma implementation is used.
+
+## 10. Boundary of the result
+
+**Proved:** the birational fiber-product model (FP), the two monic quadratic factorizations over \(\mathbb Q(i)\), and the normalized binary-quartic invariants/Jacobian models in the table.
+
+**Not proved:** that any auxiliary curve has rank at most one over \(\mathbb Q(i)\); that the covering Selmer sets are small; that the relevant twists have rational points; or that the original positive 11/61 system is impossible.
+
+**Next concrete task (superseded by §11):** construct the five quotient maps and Kummer functions, compute the three distinct quotient-curve 2-Selmer groups, and determine \(H_0,H_1,H'_0\). Defer the remaining root-pairing and Prym rank computations until the surviving Selmer-image classes are known. No Magma.
+
+
+## 11. Corrected Stoll execution order (2026-12-17)
+
+A direct rereading of Stoll §2, especially the algorithm on pp. 7–8, establishes that the 12 rational-field Prym Jacobian ranks are **not** the next task. The algorithm first computes the five quotient elliptic 2-Selmer groups (or their Mordell–Weil groups modulo 2), assembles the isogeny-compatible upper bound \(H_0\), computes the local images and \(H'_0\), and quotients by the subgroup \(H_1\) generated by the known sign-orbit points. Only the resulting representatives \(\xi\in H'_0/H_1\) require Prym rank computations.
+
+This order can materially shorten the proof: if the known sign-orbits exhaust \(H'_0\), the rational points on the genus-five curve are determined without any Prym rank calculation. Conversely, a product of the five separate Selmer cardinalities is not a valid substitute for \(H_0\), because the isogeny-induced image has compatibility conditions.
+
+The immediate task is therefore now:
+1. Construct and verify the five maps \(C\to F_j\to E_j\), taking account of the repeated isomorphism classes \(E_0\simeq E_1\) and \(E_3\simeq E_4\).
+2. Derive the two Kummer squareclass functions on each \(E_j\) and evaluate them on the complete sign-orbits of \(P_0,P_1\).
+3. Compute exact 2-Selmer upper bounds for the three distinct quotient elliptic curves.
+4. Assemble the compatible \(H_0\), determine \(H_1\), and compute local images at good primes to obtain \(H'_0\).
+5. Only then rank the Prym curves required by the surviving classes, including their 2-isogenous alternatives.
+
+The 90-model field screen and 22 rational quartics remain completed precomputations; no previous arithmetic result is withdrawn. This is a dependency-order correction, not a new rank or nonexistence claim.
+
+
+## 12. Handoff and execution discipline (2026-12-17)
+
+The authoritative run-by-run handoff and user expectations are recorded in research journal Entry 48 (with Entry 47 immediately preceding it). Read those entries before any new work. In particular, work repo-first and autonomously; do not stop after a small subtask or send routine progress reports. At the end of every run, record exact work, proof status, errors/corrections, consulted literature, and the next single task in the journal. Do not claim background work continues after a response ends.
+
+**Immediate mathematical task:** derive and verify the five quotient maps C -> F_j -> E_j and their Kummer squareclass functions; evaluate them on both known eight-point sign-orbits; compute the three distinct quotient elliptic curves' exact 2-Selmer data; assemble the compatible global H_0, then local H'_0 and H_1. Only surviving classes in H'_0/H_1 justify Prym rank computations. The 12 rational Prym Jacobians are not the next task.
+
+**Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians are completed exact precomputations. No quotient-map Kummer image, complete quotient Selmer group, H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 11/61 impossibility proof has yet been established. Exploratory rank/torsion and finite local sieves are not certificates. No Magma.
