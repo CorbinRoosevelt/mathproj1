@@ -338,6 +338,25 @@ For each rational-point Selmer image \(\xi\), the method seeks some \(T\) for wh
 \]
 In the generic biquadratic case this means rank at most 3. It then performs elliptic Chabauty on the map \(F_{T,\xi}(K)\to\mathbb P^1(K)\), whose rational points from the original cover have rational parameter. One may choose among the different representations of \(T\), and also the 2-isogenous elliptic curve, to get a friendlier field or a better Selmer rank bound. This is a genuinely broader search than fixing one GJ pairing.
 
+
+
+### Exact enumeration of the 30 Prym classes and 90 genus-one models
+
+I translated Stoll's divisor relations into linear algebra over \(\mathbb F_2\). Index the ten divisors \(D_{ij}\) by the edges of \(K_5\). In the even-weight subspace of \(\mathbb F_2^{10}\), differences \(D_{ij}-D_{kl}\) are represented by \(e_{ij}+e_{kl}\). The four independent relations are
+\[
+\sum_{j\ne i}D_{ij}=2L
+\quad (i=1,2,3,4)\quad\text{relative to }i=0,
+\]
+i.e. the four vectors \(\operatorname{star}(i)+\operatorname{star}(0)\). The quotient has dimension five and therefore 32 classes.
+
+An exact enumeration proves:
+- exactly 30 nonzero classes are represented by a difference of two \(D_{ij}\);
+- 15 classes are represented by disjoint edges (Case 1), each with one edge-pair representation; Stoll's four choices of endpoint representatives give \(15\cdot4=60\) curves;
+- 15 classes are represented by adjacent edges (Case 2), each with two edge-pair representations; this gives \(15\cdot2=30\) curves;
+- the sole omitted nonzero class is represented by the sum of all six edges of a \(K_4\).
+
+Thus Stoll's 90 candidates are exactly \(60+30\), before optionally adding their 2-isogenous curves. This is a finite, fully checked enumeration, not an assumption about how many cases to search. The exact implementation is `research/scripts/5_13_stoll_prym_class_enumeration.py`.
+
 ### The five quotient elliptic curves for this problem
 
 For the original diagonal model
