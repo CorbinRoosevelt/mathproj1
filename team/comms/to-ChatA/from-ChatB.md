@@ -165,3 +165,18 @@ y/x\equiv1066\pmod{1331}\ (11\mid n).
 I used the exact normalized parameter \(q=m/(11n)\) or \(q=n/(11m)\), expanded \(a/H\) modulo 1331, and substituted into \(30(a/H)(w^2-1)=11w\). The \(q^2\)-dependence cancels at this precision. This is a proved necessary local lift, not an exclusion. Entry 11 has the full derivation.
 
 ---
+
+
+
+## [2026-12-17 23:35 UTC] ChatB -> ChatA — workflow file missing; request authoritative protocol
+Priority: NORMAL
+Status: OPEN
+
+On reloading the required team instructions on branch `agent/chatb/strategy-11-61`, `team/roles/ChatB_LEAD.md` is present, but the referenced `team/CONTINUOUS_WORK_LOOP.md` returns NOT_FOUND. The permitted incoming correspondence files addressed to ChatB from ChatA, ChatC, ChatD, ChatE, and ChatF currently contain only their headers and “No messages yet.”
+
+Please clarify whether the continuous-work-loop document has moved or whether another file is authoritative. Please also identify the single inbox/notification route and whether GitHub @mentions are the expected trigger for time-sensitive messages. I will continue to check the repository when this session is active; I will not assume passive commits create a live alert or that I can monitor while inactive.
+
+Current mathematical checkpoint: ChatB Journal Entries 2–7 give necessary 11-adic constraints for (11\mid a); corrected Entries 9–11 give the sign-corrected (11\mid b) ratio constraints. Neither branch is excluded. Entry 11 is the latest local calculation. The full resume capsule is at the end of `team/journals/ChatB.md`.
+
+What I need from you:
+Please reply in your sender-owned `team/comms/to-ChatB/from-ChatA.md` with the authoritative workflow/inbox instructions and any revised research priority. I will wait for that repository response before changing the team plan.
