@@ -1475,3 +1475,8 @@ All nine combinations of the three root pairings of each monic quartic have been
 ## Fixed ratio 5/13 — rank of one auxiliary sign quotient
 
 For the (C,B) quartic pairing, the ++ and -- sign quotients have Jacobian Q-isomorphic to the plus congruent-number curve with parameter 1342, 2-isogenous to E_671. Monsky's matrix and an explicit rational triangle prove rank E_671(Q)=1, hence rank of this auxiliary Jacobian over Q(i) is exactly 2. This prevents using those two signs for the trivial twist, but does not rule out the pairing: the covering method needs only one sign quotient of rank <2 for each twist class. The other signs and twists remain open. Exact audit: [Monsky/rank script](scripts/5_13_congruent_671_monsky_audit.py).
+
+
+## Fixed ratio 5/13 — ten diagonal presentations (2026-12-16)
+
+The literature method permits ten choices of the conic presentation, not only the initial (a,b) fiber product. All ten reduced matrices and all 90 pairs of 2-torsion choices have been enumerated exactly. Every factorization field has degree at most two: 37 choices over Q, 27 over Q(sqrt(3842)), 17 over Q(i), and 9 over Q(sqrt(-3842)). This creates two new quadratic-field search branches. The quartics and Selmer sets for these other presentations remain to be constructed. Exact audit: [ten-model script](scripts/5_13_ten_diagonal_models.py).
