@@ -328,3 +328,7 @@ The \(E_H\) local sieve has now been extended through \(p\le2000\) with no reduc
 
 
 An attempted extension of the \(E_H\) covering search to \(U,V\le10000\) timed out before producing a result and is explicitly excluded from completed evidence. The last completed bound remains 5000.
+
+
+
+The 32 \(E_H\) local survivors are partitioned into four cosets of the known eight-element image subgroup. Since the global Kummer image is a subgroup, only three representative classes \(5,22,110\) remain to decide. Their covering quartics have no primitive integer points with \(U,V\le10000\); this is bounded evidence, not a global exclusion. The exact \(E_H\) rank remains \(1,2,\) or \(3\).
