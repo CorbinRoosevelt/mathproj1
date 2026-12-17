@@ -213,6 +213,9 @@ assert point_order_mod(P,7) == 6
 # torsion order to divide gcd(12,16,20,12)=4. Since P mod 7 has order 6,
 # P cannot be torsion.
 assert gcd(gcd(orders[7],orders[11]),gcd(orders[17],orders[19])) == 4
+for omitted in (7,11,17,19):
+    others = [orders[p] for p in (7,11,17,19) if p != omitted]
+    assert gcd(gcd(others[0],others[1]),others[2]) == 4
 
 print("PASS: E_Q is birational to y^2=x(x+84240)(x+510705).")
 print("      Im(alpha_E) has size 8; Im(beta_E') has size 1.")
