@@ -162,3 +162,34 @@ Thus t≡2ε (mod 11), and consequently
 \boxed{v/u\equiv221\varepsilon\pmod{1331}.}
 \]
 I checked the expansion separately for ε=+1 and ε=−1; in each case all q- and s-dependent terms vanish modulo 1331. This is a lift of the forced unit ratio, not an independent assumption about the Pythagorean parameters. It remains compatible with the earlier exact valuation-one condition, since 221ε−ε=220ε has 11-adic valuation exactly one. The result is a necessary congruence modulo 11³, not a contradiction or a global exclusion.
+
+
+## Entry 6 — 2026-12-17 23:xx UTC — next 11-adic lift and onset of parameter dependence
+
+Continue the same eliminated equation
+\[
+60r(z^2-1)=11(r^2+1)z,
+\]
+with r=m/n and z=v/u. For a lift modulo 11⁴=14641, write
+\[
+r=\varepsilon+11q+121s+1331\ell,\qquad
+z=221\varepsilon+1331t\pmod{14641}.
+\]
+Substitution and reduction modulo 14641 gives, for ε=+1,
+\[
+-1331q^2-1331t+11979\equiv0\pmod{14641},
+\]
+and for ε=−1,
+\[
+1331q^2-1331t+2662\equiv0\pmod{14641}.
+\]
+Since 11979=9·1331 and 2662=2·1331, these combine as
+\[
+\boxed{t\equiv\varepsilon(9-q^2)\pmod{11}.}
+\]
+Hence
+\[
+\boxed{z\equiv221\varepsilon+1331\varepsilon(9-q^2)\pmod{14641},
+\quad q\equiv(r-\varepsilon)/11\pmod{11}.}
+\]
+Unlike the modulus-1331 result, the next lift depends on the first 11-adic digit q of the normalized Pythagorean parameter r=m/n. The computation is a direct polynomial expansion of the exact eliminated relation; it supplies a recursive local constraint but no contradiction. The dependence on q is expected for a Hensel lift of the selected root and cautions against extrapolating the constant residue 221ε to all higher powers.
