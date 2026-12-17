@@ -642,3 +642,103 @@ The sieve proves the rank upper bounds because every global descent-image class 
 **Errors corrected:** the previous rank interval \([5,12]\) is superseded by \([5,10]\). The previous mod-\(p\) survivor counts remain valid for that weaker sieve but are no longer the strongest current bounds. No exact Selmer computation is claimed.
 
 **Next concrete task:** compute genuine global 2-isogeny images rather than congruence supersets. Prioritize \(E_{ab}\) and \(E_H\), whose ranks remain ambiguous, then investigate how the degree-two quotient projections constrain a common rational point of \(C\).
+
+
+
+## Entry 9 — 2026-12-16: determine two elliptic ranks and exact descent images
+
+### Target
+
+Use explicit rational points to saturate the prime-square survivor supersets where possible. The 2-isogeny rank formula fixes the product of the two descent-image cardinalities once the rank is known, while exhibited points can force one or both images to attain their local upper bounds.
+
+### Exact images and rank of \(E_{ab}\) (proved)
+
+For
+\[
+E_{ab}:y^2=x(x-121)(x+3721)=x^3+3600x^2-450241x,
+\]
+the local prime-square sieve gives
+\[
+S_E=\{1,-1,671,-671\}
+\]
+as a four-element superset for \(\operatorname{Im}\alpha_E\). The point \(T=(0,0)\) has image class
+\[
+[B]=[-450241]=[-1],
+\]
+since \(450241=671^2\). The non-torsion point \(P=(671,40260)\) has image class \([671]\). Together with the identity class these generate all four members of \(S_E\). Therefore
+\[
+\operatorname{Im}\alpha_E=S_E,\qquad |\operatorname{Im}\alpha_E|=4.
+\]
+
+The 2-isogenous curve is
+\[
+E'_{ab}:y^2=x^3-7200x^2+14760964x.
+\]
+The exact points
+\[
+Q_1=(306,62220),\qquad Q_2=(28928,4313888)
+\]
+lie on \(E'_{ab}\), by direct substitution. Their x-coordinate squareclasses are
+\[
+[306]=[34],\qquad [28928]=[113].
+\]
+These generate the four classes \(\{1,34,113,3842\}\), exactly the four-element local survivor set for \(\operatorname{Im}\alpha_{E'_{ab}}\). Hence this dual image also has exact size four. The rank formula gives
+\[
+2^{r(E_{ab})+2}=4\cdot4=16,
+\qquad\boxed{r(E_{ab})=2.}
+\]
+
+### Exact rank and images of \(E_{MN}\) (proved)
+
+For \(E_{MN}\), the prime-square survivor sets have cardinalities \(8\) for \(\alpha_E\) and \(1\) for \(\alpha_{E'}\). The latter image contains the identity class and is contained in a singleton, so
+\[
+|\operatorname{Im}\alpha_{E'_{MN}}|=1.
+\]
+The previously verified non-torsion point \((605,35090)\) proves \(r(E_{MN})\ge1\). The rank formula therefore forces
+\[
+2^{r(E_{MN})+2}
+=|\operatorname{Im}\alpha_{E_{MN}}|\cdot1
+\ge8.
+\]
+But the first image is contained in an eight-element survivor set, so equality holds throughout:
+\[
+r(E_{MN})=1,\quad
+|\operatorname{Im}\alpha_{E_{MN}}|=8.
+\]
+Consequently its actual first descent image is exactly the eight-element survivor set
+\[
+\{1,-1,5,-5,22,-22,110,-110\}.
+\]
+This follows from the rank formula and matching cardinality bounds; it does not require separately finding rational points on all eight covering quartics.
+
+### Updated Jacobian rank interval (proved)
+
+The isogeny decomposition is
+\[
+\operatorname{Jac}(C)\sim_{\mathbb Q}E_{ab}^{2}\times E_H\times E_{MN}^{2}.
+\]
+The ranks now known are
+\[
+r(E_{ab})=2,\qquad r(E_{MN})=1,\qquad 1\le r(E_H)\le3.
+\]
+Therefore
+\[
+\boxed{7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.}
+\]
+The exact rank of \(E_H\) is the remaining elliptic-rank uncertainty in this decomposition.
+
+### Extended prime-cube audit
+
+The prime-cube projective test was extended to every prime dividing \(2BB'\) among the three isogeny pairs, namely \(2,3,5,11,17,61,113\). For every previously surviving class, none of these \(p^3\) tests removed it. This is a finite computational statement only; it does not prove \(p\)-adic solubility at all precisions.
+
+### Closeout
+
+**Proved this session:** exact descent images and rank \(2\) for \(E_{ab}\); exact rank \(1\) and both descent-image cardinalities for \(E_{MN}\); updated Jacobian rank interval \([7,9]\).
+
+**Computationally verified:** the two displayed points on \(E'_{ab}\), their squareclasses, and the extended \(p^3\) tests at all listed bad primes.
+
+**Exploratory / unresolved:** exact rank and full descent image of \(E_H\); common-lift compatibility on \(C\); existence/nonexistence of positive integer solutions of (R).
+
+**Errors corrected:** the rank interval \([5,10]\) from Entry 8 is superseded by \([7,9]\). The remaining upper bound \(r(E_H)\le3\) still comes from local survivor supersets, not a complete Selmer computation.
+
+**Next concrete task:** determine whether \(r(E_H)\) is \(1\), \(2\), or \(3\). Its dual descent image is already forced to be trivial by the one-class local superset; the remaining task is to sharpen or determine \(\operatorname{Im}\alpha_{E_H}\), currently bounded between 8 and 32 classes. Then return to the simultaneous lifting conditions on the genus-five curve.
