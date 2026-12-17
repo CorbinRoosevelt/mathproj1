@@ -52,7 +52,7 @@ If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=
 
 The elliptic descent in this note analyzes a quartic, but the derivation of that quartic from an arbitrary hypothetical 4/5 cuboid omits the branch where 5 divides the scaling parameter. The argument therefore does not prove the 4/5 exclusion. The case remains open; see the audit in [the fixed-ratio ledger](FIXED_RATIO_LEDGER.md).
 
-- [Full hand proof and descent](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
+- [Annotated attempted proof (withdrawn)](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
 - [Exact finite-arithmetic audit](scripts/m211_fixed_4_5_ratio_audit.py); [CI workflow](.github/workflows/m211-fixed-4-5-ratio-audit.yml); [successful audit run 49217534048](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49217534048)
 
 ---
