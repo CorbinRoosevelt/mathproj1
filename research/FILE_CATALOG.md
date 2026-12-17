@@ -1,3 +1,7 @@
+## 11/61 quotient rank-sieve script
+
+- [`scripts/11_61_two_isogeny_local_sieve.py`](scripts/11_61_two_isogeny_local_sieve.py) — reproducible finite local sieve for the three elliptic quotient Jacobians; checks necessary quartic-cover solubility modulo every prime up to 199 and outputs coarse 2-isogeny rank upper bounds. It does not compute full descent images or exact ranks.
+
 ## Fixed ratio 11/61 — persistent research journal
 - [Session journal and mathematical audit protocol](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — durable context for successive research sessions; records the exact reduction, proved local condition, audit boundaries, and next mathematical task. Not a numbered claim or proof of nonexistence.
 
