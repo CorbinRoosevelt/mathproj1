@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9711c163674a585dee03db5c0d488802ced1b1ef",
+  "snapshot_commit": "e37aef66f99ff4abadf74ad9b4ca2b6cb4bad1af",
   "count": 627,
   "entries": [
     {
@@ -587,14 +587,14 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "01028a9ee1de229344c94ca2ebb29d6f39e7357e",
-      "size_bytes": 21105,
+      "blob_sha": "2ef4c72f9ac181e20c7e970e7534552a10a517d6",
+      "size_bytes": 22118,
       "category": "research_note"
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "40269426b4f259954a274fa7f5e02106b4fa7a86",
-      "size_bytes": 14810,
+      "blob_sha": "5da92df2d455a8c6940c4ff5f328d5b7ee5d40f3",
+      "size_bytes": 15209,
       "category": "research_note"
     },
     {
@@ -3119,20 +3119,20 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "cea0602338781d8ba31991860c73ca275c605d49",
-      "size_bytes": 131414,
+      "blob_sha": "8726c328850c93a685aa80640e83f038cbd19651",
+      "size_bytes": 131438,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "bea27141d595dd1ae1b6499dd104f5d0a54d062b",
-      "size_bytes": 46479,
+      "blob_sha": "dc767e5b8ef6047aa63dc1c5bef6b9fc0941c74d",
+      "size_bytes": 50016,
       "category": "research"
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "52b6859fc7da5f7cdf3c67cf5806d671dbb31676",
-      "size_bytes": 233912,
+      "blob_sha": "807341a9ca2454370a0099809c1cd99a9e5557ec",
+      "size_bytes": 234021,
       "category": "research_note"
     },
     {
@@ -3149,8 +3149,8 @@
     },
     {
       "path": "research/scripts/11_61_eh_extended_search.cpp",
-      "blob_sha": "bc8f391cac5d37aa5721cbfd33721572b90e70bd",
-      "size_bytes": 4870,
+      "blob_sha": "76dadac54a752eeb17e1414e4e4158bb40d92a78",
+      "size_bytes": 5355,
       "category": "computational_script"
     },
     {
