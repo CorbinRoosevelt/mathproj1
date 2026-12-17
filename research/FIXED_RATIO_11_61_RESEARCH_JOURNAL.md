@@ -2320,18 +2320,17 @@ E_A:y^2=x^3+(64800/671)^2x.
 \]
 It is Q-isomorphic to \(y^2=x^3+1342^2x\), 2-isogenous to \(E_{2684}:y^2=x^3-2684^2x\), and Q-isomorphic to \(E_{671}:y^2=x^3-671^2x\).
 
-I computed the exact Monsky matrix for n=671=11·61:
+I applied the local-kernel criteria in Monsky's appendix to Heath-Brown's full 2-descent paper for n=671=11·61. The divisor group is G={1,11,61,671}. Checking the four local cases at p=11 and p=61 leaves exactly
 \[
-A=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
-D_2=I_2,\quad D_{-2}=\operatorname{diag}(0,1),
+(a,b)=(1,1),\qquad (a,b)=(11,61).
 \]
+The local-kernel set therefore has size 2, so the 2-Selmer rank bound is s(671)=1 and the Mordell-Weil rank is at most one. In the basis ((11,1),(61,1),(1,11),(1,61)), the combined local map has matrix
 \[
-M_{671}=\begin{pmatrix}
-0&1&1&0\\1&0&0&1\\1&0&1&1\\0&1&1&0
+M_{\rm loc}=\begin{pmatrix}
+0&1&1&0\\1&0&1&1\\1&0&0&1\\0&1&1&0
 \end{pmatrix},
-\quad \operatorname{rank}_{\mathbb F_2}M_{671}=3.
-\]
-Monsky's formula gives 2-Selmer rank 1, hence rank at most one. The Euclid triple (671,1800,1921), scaled by 1/30, is a rational right triangle of area 671 and yields
+\quad \operatorname{rank}_{\mathbb F_2}M_{\rm loc}=3.
+\] The Euclid triple (671,1800,1921), scaled by 1/30, is a rational right triangle of area 671 and yields
 \[
 P=(24156/25,\;6\cdot671^2/125)\in E_{671}(\mathbb Q).
 \]
