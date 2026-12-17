@@ -1439,7 +1439,7 @@ A direct parity argument now proves that no perfect cuboid can have edge/body-di
 [
 m^2+n^2=32H^2,qquad m^2-n^2=30(a^2-b^2),
 ]
-where (a) is odd, (b) even, and (H) odd. The first identity modulo 16 forces (4mid m,n); after dividing by 16, reduction modulo 8 forces (m/4,n/4) odd. The difference identity then yields
+where (a) is odd, (b) even, and (H) odd. The sum identity modulo 16 forces (4mid m,n). Writing (m=4r,n=4s), the difference identity then yields
 [
 8(r^2-s^2)=15(a^2-b^2),
 ]
