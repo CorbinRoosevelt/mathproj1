@@ -348,10 +348,10 @@ have no projective solution at either modulus. Thus only
 \[
 \boxed{(d,e)\in\{(1,1),(1,65),(5,13),(13,5),(65,1)\}}
 \]
-survive these two local tests. Reproducible standard-library enumeration: research/scripts/5_13_squarefree_cover_local_sieve.py. This is a finite local exclusion only; the five surviving pairs remain unresolved.
+survive these two local tests. Reproducible standard-library enumeration: research/scripts/5_13_squarefree_cover_local_sieve.py. The pencil-invariant, torsion, and rank-lower-bound arithmetic is checked in research/scripts/5_13_shared_jacobian_audit.py. This is a finite local exclusion only; the five surviving pairs remain unresolved.
 
 ## Audit scope and next task
 
 The coordinate products were checked by direct complex multiplication for all four units and both conjugate factors; the standard-library script records this finite sign audit. The universal divisibility (3) follows from the displayed algebra, not from a bounded search.
 
-**Next task:** split the two square products in (5) and (6) into their common squarefree parts (1,5,13,65), then combine those classes with the original paired-factor branches ((d,d')=(1,1),(1,5),(5,1)). Seek a strict descent or eliminate a complete branch; do not promote the present necessary conditions to nonexistence.
+**Next task:** analyze the five surviving squarefree pairs in the full genus-one coverings (8-I) and (8-II), starting with higher local powers and an exact 2-isogeny/2-descent on E0. Then combine any surviving covering points with the original paired-factor branches ((1,1),(1,5),(5,1)) and the forced support 11,134,893 | UV. The 5/13 case remains open; no nonexistence claim is justified yet.
