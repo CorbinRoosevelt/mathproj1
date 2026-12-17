@@ -633,22 +633,18 @@ m^2+n^2=32H^2, 	ag{22.1}
 m^2-n^2=30(a^2-b^2). 	ag{22.2}
 ]
 
-Because (H) is odd, the right side of (22.1) is divisible by (32), in particular by (16). The square residues modulo (16) are (0,1,4,9), and the only way two such residues sum to (0pmod{16}) is (0+0). Hence (4mid m) and (4mid n). Write (m=4r,n=4s). Equation (22.1) becomes
-[
-r^2+s^2=2H^2.
-]
-Modulo (8), its right side is (2), since (H) is odd. The square residues modulo (8) are (0,1,4); the only way two of them sum to (2pmod8) is (1+1). Therefore (r,s) are both odd.
+The right side of (22.1) is divisible by (16). The square residues modulo (16) are (0,1,4,9), and the only way two such residues sum to (0pmod{16}) is (0+0). Hence (4mid m) and (4mid n). Write (m=4r,n=4s), with integers (r,s).
 
-Substitute (m=4r,n=4s) into (22.2):
+Substitute into (22.2):
 [
 16(r^2-s^2)=30(a^2-b^2),
 ]
-or
+so
 [
-oxed{8(r^2-s^2)=15(a^2-b^2).} 	ag{22.3}
+8(r^2-s^2)=15(a^2-b^2).
 ]
-The left side is divisible by (8). The right side is odd, because (a) is odd and (b) is even. This is impossible. (square)
+The left side is divisible by (8). The right side is odd, because (a,b) have opposite parity. Contradiction. (square)
 
-**Conclusion.** The fixed ratio (11/61) is rigorously excluded. This proof uses only the exact reduction (R), elementary divisibility, and square residues modulo (16) and (8). It does not depend on the elliptic-curve rank computations, Selmer calculations, Magma, or any unbounded search.
+**Conclusion.** The fixed ratio (11/61) is rigorously excluded. This proof uses only the exact reduction (R), elementary divisibility, and square residues modulo (16). It does not depend on the elliptic-curve rank computations, Selmer calculations, Magma, or any unbounded search.
 
 The earlier sections on the genus-five curve and its elliptic quotients remain valid as historical auxiliary analysis, but their rank bottleneck is now superseded for the fixed-ratio existence question by this direct contradiction.
