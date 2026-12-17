@@ -27,7 +27,7 @@ The \(7/25\) rational-diagonal problem reduces to two linked points on
 
 ## M-213 — numerator-five fixed-ratio family and the 5/13 frontier
 
-The opposite-face square condition excludes every feasible reduced ratio 5/n except 5/13. The remaining case reduces exactly to the simultaneous system `U²+V²=k²`, `x²=169U²+25V²`, `y²=25U²+169V²`, with `gcd(U,V)=1` and opposite parity. No impossibility proof for this system is claimed. The original paired-factor branch (1,1) is now excluded modulo 25; the two asymmetric branches reduce to four full-cover squarefree pairs, still unresolved.
+The opposite-face square condition excludes every feasible reduced ratio 5/n except 5/13. The remaining case reduces exactly to the simultaneous system `U²+V²=k²`, `x²=169U²+25V²`, `y²=25U²+169V²`, with `gcd(U,V)=1` and opposite parity. No impossibility proof for this system is claimed. The original paired-factor branch (1,1) is now excluded modulo 25; the two asymmetric branches reduce to four full-cover squarefree pairs. Their common Jacobian has rank exactly 1, so each bare covering has infinitely many rational points; the remaining challenge is to enforce the original primitive-factor and divisibility constraints.
 
 - [Reduction and open frontier](M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md)
 - [Paired factorization, Gaussian parametrization, and local support audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md)
