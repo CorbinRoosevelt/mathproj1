@@ -218,10 +218,17 @@ N^2=dM^4+119M^2e^2+\frac{-3600}{d}e^4
 \]
 and the corresponding dual coverings. The squarefree-divisor candidates for \(E_H\) are the signed divisors supported on \(\{2,3,5\}\); those for \(E_H'\) are \(\{\pm1,\pm13\}\).
 
-Exhaustive primitive-chart tests modulo \(2^8,3^3,5^3,13^2\) leave precisely
+The quartic coverings are tested on the two primitive charts \(e=1\) and \(M=1\), which exhaust projective pairs modulo each prime power. The exact local obstructions are:
+| Curve | Candidate squareclasses excluded | Obstructing modulus |
+|---|---|---:|
+| \(E_H\) | \(\{\pm3,\pm6,\pm15,\pm30\}\) | \(3^3\) |
+| \(E_H\) | \(\{\pm2,\pm5\}\) | \(13^2\) |
+| \(E_H'\) | \(\{-1,13,-13\}\) | \(2^8\) |
+
+The only surviving candidates are therefore
 \[
-\operatorname{Im}\alpha_{E_H}=\{1,-1,10,-10\},\qquad
-\operatorname{Im}\alpha_{E_H'}=\{1\}.
+\operatorname{Im}\alpha_{E_H}\subseteq\{1,-1,10,-10\},\qquad
+\operatorname{Im}\alpha_{E_H'}\subseteq\{1\}.
 \]
 Every surviving first-image class is globally represented: \(1\) by \(O\), \(-1\) by \((0,0)\), \(-10\) by \((-40,520)\), and \(10\) by \((90,1170)\). The dual image is represented by \(O\), since \(28561=169^2\). Thus the 2-isogeny rank formula gives
 \[
@@ -235,7 +242,7 @@ For completeness, good reduction gives
 \[
 \#E_H(\mathbb F_7)=8,\qquad \#E_H(\mathbb F_{11})=16.
 \]
-The second count rules out 7-primary rational torsion; the first then bounds the entire rational torsion group by 8. The following eight distinct points are on \(E_H\):
+The second count rules out 7-primary rational torsion, since 7-primary torsion injects at good reduction modulo 11. Every other primary torsion subgroup injects modulo 7, so the entire rational torsion group has order dividing 8. The following eight distinct points are on \(E_H\):
 \[
 O,\ (0,0),\ (25,0),\ (-144,0),\
 (-40,\pm520),\ (90,\pm1170).
