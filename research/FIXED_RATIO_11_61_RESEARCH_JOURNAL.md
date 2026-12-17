@@ -2320,7 +2320,7 @@ E_A:y^2=x^3+(64800/671)^2x.
 \]
 It is Q-isomorphic to \(y^2=x^3+1342^2x\), 2-isogenous to \(E_{2684}:y^2=x^3-2684^2x\), and Q-isomorphic to \(E_{671}:y^2=x^3-671^2x\).
 
-I applied the local-kernel criteria in Monsky's appendix to Heath-Brown's full 2-descent paper for n=671=11·61. The divisor group is G={1,11,61,671}. Checking the four local cases at p=11 and p=61 leaves exactly
+I applied the local-kernel criteria in Paul Monsky's appendix to D. R. Heath-Brown, *The size of Selmer groups for the congruent number problem, II*, Invent. Math. 111 (1993), for n=671=11·61. The divisor group is G={1,11,61,671}. Checking the four local cases at p=11 and p=61 leaves exactly
 \[
 (a,b)=(1,1),\qquad (a,b)=(11,61).
 \]
@@ -2427,7 +2427,7 @@ The exact standard-library audit is research/scripts/5_13_Ha_model_quartic_audit
 
 ## Entry 44 — 2026-12-16: Stoll's full Prym covering collection is a better next branch
 
-I read Stoll's 2018 paper on diagonal genus-five curves, which improves and extends the González-Jiménez method. The crucial distinction: GJ considers only Case 2 of Stoll's construction. Stoll uses the full 5-dimensional rational 2-torsion kernel G of the Jacobian isogeny, and every nonzero T in G gives an étale double cover. Thirty of the 31 nonzero classes admit the two explicit Prym constructions (15 in each case). Different representations of a given T, and the 2-isogenous elliptic curve, can yield different rank bounds and different fields. This is a wider and more flexible search than the one-model GJ route.
+I read Michael Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples* (2018), which improves and extends Enrique González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015). The crucial distinction: GJ considers only Case 2 of Stoll's construction. Stoll uses the full 5-dimensional rational 2-torsion kernel G of the Jacobian isogeny, and every nonzero T in G gives an étale double cover. Thirty of the 31 nonzero classes admit the two explicit Prym constructions (15 in each case). Different representations of a given T, and the 2-isogenous elliptic curve, can yield different rank bounds and different fields. This is a wider and more flexible search than the one-model GJ route.
 
 For each locally surviving Selmer image xi, Stoll's method needs some T with
 \[
