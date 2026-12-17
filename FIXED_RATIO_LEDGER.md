@@ -177,7 +177,7 @@ The second is the infeasible boundary \(n=5\). Thus every feasible denominator \
 
 ### 5.2 The exceptional ratio \(5/13\): reduced simultaneous-square system
 
-The elementary square-gap argument leaves only \(5/13\). The following reduction leads to the final elliptic obstruction in [the proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
+The elementary square-gap argument leaves only \(5/13\). The following reduction sets up the unresolved genus-two lifting problem; the attempted rank-zero obstruction in [the correction note](FIXED_RATIO_5_13_IMPOSSIBILITY.md) was withdrawn.
 
 Assume a primitive perfect cuboid has
 \[
