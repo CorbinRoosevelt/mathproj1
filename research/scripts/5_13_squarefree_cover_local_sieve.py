@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Finite local sieve for the 5/13 squarefree Gaussian coverings.
+
+For each squarefree pair (d,e) with d,e | 65 and gcd(d,e)=1, and each
+sign/case, test the two diagonal quadrics modulo 2^5 and 97^2.
+A rational p-adic point would yield a primitive projective solution; because
+d,e are squarefree, r,u cannot both be divisible by p, so the charts r=1
+and u=1 cover every possible local point.
+
+This is a finite local obstruction only. It does not eliminate all 5/13
+branches or prove global nonexistence.
+"""
+
+from math import gcd
+
+SQUAREFREE_DIVISORS_65 = (1, 5, 13, 65)
+PAIRS = tuple(
+    (d, e)
+    for d in SQUAREFREE_DIVISORS_65
+    for e in SQUAREFREE_DIVISORS_65
+    if gcd(d, e) == 1
+)
+
+
+def local_point(case, d, e, delta, p, exponent):
+    modulus = p**exponent
+    squares = {(z * z) % modulus for z in range(modulus)}
+    d_squares = {(d * z) % modulus for z in squares}
+    e_squares = {(e * z) % modulus for z in squares}
+
+    if case == 1:
+        alpha, beta = 81, 64
+    else:
+        alpha, beta = 1, 5184
+
+    # Projective chart r=1, u=t.
+    for t in range(modulus):
+        rhs_s = (alpha * d + delta * 65 * e * t * t) % modulus
+        rhs_v = (beta * e * t * t - delta * 65 * d) % modulus
+        if rhs_s in d_squares and rhs_v in e_squares:
+            return True
+
+    # Projective chart u=1, r=t.
+    for t in range(modulus):
+        rhs_s = (alpha * d * t * t + delta * 65 * e) % modulus
+        rhs_v = (beta * e - delta * 65 * d * t * t) % modulus
+        if rhs_s in d_squares and rhs_v in e_squares:
+            return True
+
+    return False
+
+
+EXPECTED_SURVIVORS = ((1, 1), (1, 65), (5, 13), (13, 5), (65, 1))
+for case in (1, 2):
+    for delta in (1, -1):
+        survivors = []
+        for d, e in PAIRS:
+            if local_point(case, d, e, delta, 2, 5) and local_point(
+                case, d, e, delta, 97, 2
+            ):
+                survivors.append((d, e))
+        assert tuple(survivors) == EXPECTED_SURVIVORS, (
+            case, delta, survivors
+        )
+        print(f"case={case}, sign={delta}: survivors={survivors}")
+
+print("The four pairs (1,5), (1,13), (5,1), (13,1) are excluded")
+print("for both cases and both signs by failure modulo 2^5 and 97^2.")
+print("The five surviving pairs remain only locally tested at these moduli.")
