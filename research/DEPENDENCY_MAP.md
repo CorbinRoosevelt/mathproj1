@@ -1,5 +1,3 @@
-## M-215 — fixed 11/61 ratio
-
 The fixed-ratio problem is exactly equivalent to the primitive integer system
 \(a^2+b^2=H^2\), \(M^2=3721a^2+121b^2\), \(N^2=121a^2+3721b^2\).
 A local residue calculation forces \(399\mid ab\). This auxiliary fixed-ratio node has no dependency on the universal E1 line and is not closed: the simultaneous-square system remains open. See M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md.
@@ -1166,6 +1164,12 @@ The Paper 1 companion-code Weierstrass model is the quadratic twist by \(d(s)=-s
 ## M-202 — generic rank of the actual \(E_A'\) family
 
 The quotient Jacobian has the rational section \(P(s)=(-4,4V(s))\). Its \(s=1/4\) specialization is nontorsion by reductions of orders 8 and 10 modulo good primes 19 and 31, together with Mazur's torsion theorem. Thus the generic rank is at least one. Proof: M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md. The full 119-pair PARI audit is run 49182956598.
+## Fixed ratio 11/61
+
+The fixed-ratio problem is exactly equivalent to the primitive integer system
+\(a^2+b^2=H^2\), \(M^2=3721a^2+121b^2\), \(N^2=121a^2+3721b^2\).
+A local residue calculation forces \(399\mid ab\). This auxiliary fixed-ratio item has no dependency on the universal E1 line and is not closed: the simultaneous-square system remains open. See FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md.
+
 ## Fixed ratio 11/61
 
 The fixed-ratio problem is exactly equivalent to the primitive integer system
