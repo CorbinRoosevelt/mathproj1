@@ -1873,89 +1873,89 @@ Thus the leg divisible by \(3\) in the auxiliary primitive triple \((A,B,k)\) is
 **Next task:** combine this 9-divisibility with the six-prime support condition \(11\,134\,893\mid UV\), and track both primitive triples with common hypotenuse \(k\) through their Euclid parameters.
 
 
-## Entry 33 — 2026-12-16: strengthen the 5/13 Gaussian restriction to 72 | AB
+
+
+## Entry 33 — 2026-12-16: strengthen the 5/13 Gaussian restriction to \(72\mid AB\)
 
 ### Target
 
-Use both the sum and difference of the two primitive Pythagorean triples with common hypotenuse (k), rather than using only the product congruence modulo (36). The aim is a stronger exact divisibility statement that may split into useful square-product equations.
+Use both the sum and difference of the two primitive Pythagorean triples with common hypotenuse \(k\), rather than using only the product congruence modulo \(36\). The aim is a stronger exact divisibility statement that may split into useful square-product equations.
 
 ### Full Gaussian sign audit (proved)
 
 Retain
-[
-R^2+S^2=97k^2,quad RS=36(U^2-V^2),
-]
+\[
+R^2+S^2=97k^2,\quad RS=36(U^2-V^2),
+\]
 and
-[
-R+iS=arepsilon(9pm4i)(A+iB),quad
-A^2+B^2=k^2,quad gcd(A,B)=1,quad A	ext{ odd},quad B	ext{ even}.
-]
+\[
+R+iS=\varepsilon(9\pm4i)(A+iB),\quad
+A^2+B^2=k^2,\quad \gcd(A,B)=1,\quad A\text{ odd},\quad B\text{ even}.
+\]
 Direct multiplication gives the coordinate products
-[
-(9+4i)(A+iB):quad RS=36(A^2-B^2)+65AB,
-]
-[
-(9-4i)(A+iB):quad RS=-36(A^2-B^2)+65AB.
-]
-The four Gaussian units either preserve or negate these products. Thus, with independent signs (	au,deltain{pm1}),
-[
-36(U^2-V^2)=36	au(A^2-B^2)+65delta AB.
-]
-The common-hypotenuse identity (U^2+V^2=A^2+B^2) now gives
-[
+\[
+(9+4i)(A+iB):\quad RS=36(A^2-B^2)+65AB,
+\]
+\[
+(9-4i)(A+iB):\quad RS=-36(A^2-B^2)+65AB.
+\]
+The four Gaussian units either preserve or negate these products. Thus, with independent signs \(\tau,\delta\in\{\pm1\}\),
+\[
+36(U^2-V^2)=36\tau(A^2-B^2)+65\delta AB.
+\]
+The common-hypotenuse identity \(U^2+V^2=A^2+B^2\) now gives
+\[
 U^2=
-egin{cases}
-A^2+delta65AB/72,&	au=1,\
-B^2+delta65AB/72,&	au=-1.
-end{cases}
-]
-Since (U^2) and the base term are integers and (gcd(65,72)=1), this proves
-[
-oxed{72mid AB.}
-]
-This is stronger than Entry 32's (36mid AB). The earlier result remains correct but is superseded by this stronger divisibility.
+\begin{cases}
+A^2+\delta65AB/72,&\tau=1,\\
+B^2+\delta65AB/72,&\tau=-1.
+\end{cases}
+\]
+Since \(U^2\) and the base term are integers and \(\gcd(65,72)=1\), this proves
+\[
+\boxed{72\mid AB.}
+\]
+This is stronger than Entry 32's \(36\mid AB\). The earlier result remains correct but is superseded by this stronger divisibility.
 
-As (A) is odd, (B) is even, and (gcd(A,B)=1), there are exactly two normal forms:
-[
-(A,B)=(9a,8b),quad gcd(a,b)=1,quad 3
-mid b,
-]
+As \(A\) is odd, \(B\) is even, and \(\gcd(A,B)=1\), there are exactly two normal forms:
+\[
+(A,B)=(9a,8b),\quad \gcd(a,b)=1,\quad 3\nmid b,
+\]
 or
-[
-(A,B)=(a,72b),quad gcd(a,b)=1,quad 3
-mid a.
-]
+\[
+(A,B)=(a,72b),\quad \gcd(a,b)=1,\quad 3\nmid a.
+\]
 The sign/assignment-independent square equations are
-[
-{U^2,V^2}={A^2+T,B^2-T}
-quadhbox{or}quad
-{B^2+T,A^2-T},
-quad T=pm65AB/72.
-]
+\[
+\{U^2,V^2\}=\{A^2+T,B^2-T\}
+\quad\hbox{or}\quad
+\{B^2+T,A^2-T\},
+\quad T=\pm65AB/72.
+\]
 In the first normal form the two products become
-[
-a(81apm65b),qquad b(64bmp65a);
-]
+\[
+a(81a\pm65b),\qquad b(64b\mp65a);
+\]
 in the second they become
-[
-a(apm65b),qquad b(5184bmp65a).
-]
-In each product the gcd of the two factors divides (65). Therefore its common squarefree part is supported on (5,13), giving a new pair of squarefree decompositions in each case. This is a necessary reduction only; no case is eliminated yet.
+\[
+a(a\pm65b),\qquad b(5184b\mp65a).
+\]
+In each product the gcd of the two factors divides \(65\). Therefore its common squarefree part is supported on \(5,13\), giving a new pair of squarefree decompositions in each case. This is a necessary reduction only; no case is eliminated yet.
 
 ### Independent audit
 
-I independently enumerated both Gaussian conjugate factors and all four units over a range of odd (A) and (Bequiv0pmod4), confirming the complete sign set
-[
-{pm(36(A^2-B^2)+65AB), pm(-36(A^2-B^2)+65AB)}.
-]
-I also checked both divisibility normal forms and the (T=65ab) normalization in exact integer arithmetic. The universal (72mid AB) conclusion is from the algebra above, not from the finite test. The reproducible script is `research/scripts/5_13_gaussian_product_audit.py`.
+I independently enumerated both Gaussian conjugate factors and all four units over a range of odd \(A\) and \(B\equiv0\pmod4\), confirming the complete sign set
+\[
+\{\pm(36(A^2-B^2)+65AB),\ \pm(-36(A^2-B^2)+65AB)\}.
+\]
+I also checked both divisibility normal forms and the \(T=65ab\) normalization in exact integer arithmetic. The universal \(72\mid AB\) conclusion is from the algebra above, not from the finite test. The reproducible script is research/scripts/5_13_gaussian_product_audit.py.
 
 ### Closeout
 
-**Proved this entry:** the complete unit/conjugate product formula; (72mid AB); the two normal forms; and the resulting square-product factorizations with gcd supported on (5,13).
+**Proved this entry:** the complete unit/conjugate product formula; \(72\mid AB\); the two normal forms; and the resulting square-product factorizations with gcd supported on \(5,13\).
 
-**Exploratory / unresolved:** both normal forms, all sign/assignment possibilities, their compatibility with the original paired-factor branches ((1,1),(1,5),(5,1)), and the global (5/13) existence question.
+**Exploratory / unresolved:** both normal forms, all sign/assignment possibilities, their compatibility with the original paired-factor branches \((1,1),(1,5),(5,1)\), and the global \(5/13\) existence question.
 
-**Errors corrected:** Entry 32's (36mid AB) was valid but not sharp; the common-hypotenuse sum had not been fully exploited. No prior conclusion is withdrawn.
+**Errors corrected:** Entry 32's \(36\mid AB\) was valid but not sharp; the common-hypotenuse sum had not been fully exploited. No prior conclusion is withdrawn.
 
-**Next concrete task:** split the two square products into squarefree parts (1,5,13,65), then combine those classes with the three original factorization branches. Seek a strict descent or a complete branch exclusion; do not claim (5/13) impossible from the present conditions.
+**Next concrete task:** split the two square products into squarefree parts \(1,5,13,65\), then combine those classes with the three original factorization branches. Seek a strict descent or a complete branch exclusion; do not claim \(5/13\) impossible from the present conditions.
