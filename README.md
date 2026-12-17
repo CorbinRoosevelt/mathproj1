@@ -667,3 +667,8 @@ The rank-one auxiliary quartic \(D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)\) is bira
 ## Fixed ratio 5/13 — simultaneous square conditions give the full X9
 
 The genus-three square-coordinate curve D and the rank-one quartic D0 have a fiber product birational to the full genus-nine X9. The maps in both directions are explicit, and the original positive branch becomes (0<\rho<32, z>0, z_0<0). This corrects the earlier description of a separate lift after imposing both conditions. See [the derivation](research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) and [exact audit](research/scripts/5_13_X9_rho_fiber_product_map.py).
+
+
+## Fixed ratio 5/13 — exact rank of the genus-three rho quotient
+
+The genus-three curve \(D:z^2=Q(\rho^2)\) has \(J(D)\sim E_Q\times J(C_2)\). An exact 2-isogeny descent proves \(\operatorname{rank}E_Q=1\); since \(\operatorname{rank}J(C_2)=3\), this gives \(\operatorname{rank}J(D)=4\). Ordinary Chabauty on D is therefore unavailable. See [the proof](research/5_13_D_GENUS3_JACOBIAN_RANK4.md) and [exact script](research/scripts/5_13_D_genus3_jacobian_descent.py).
