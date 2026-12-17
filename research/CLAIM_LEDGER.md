@@ -458,3 +458,27 @@ the exact ranks \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\
 **Scope.** The rank of \(J(C_{5,\rho})\) and the rational points in the original positive region remain unresolved; no 5/13 impossibility conclusion is claimed.
 
 **Evidence.** [rho-model decomposition](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [D rank-four proof](../5_13_D_GENUS3_JACOBIAN_RANK4.md); [D0 rank-one proof](../5_13_D0_EXPLICIT_NONTORSION_POINT.md).
+
+
+## M-220 — No perfect cuboid has edge/body-diagonal ratio 5/13
+
+**Claim.** The fixed ratio \(5/13\) is impossible.
+
+**Status:** hand_proof_in_scope.
+
+**Proof.** The exact square-coordinate descent gives \(\tau=\rho^2\), \(0<\rho<32\), and the rational quadratic discriminant gives \(z_0^2=(\rho^2-1024)(\rho^2-26244)\). Put \(t=\rho^2\), \(Q(t)=(t-5184)^4+18720^2t^2\), and \(R(t)=(t-1024)(t-26244)\). Then \(\eta=zz_0\) is rational and satisfies \(\eta^2=Q(t)R(t)\) with \(0<t<1024\).
+
+The genus-two curve has reciprocal quotient (with \(s=t+5184^2/t\), \(w=\eta(t+5184)/t^2\))
+\[
+w^2=(s+10368)(s-27268)((s-10368)^2+18720^2).
+\]
+After \(u=s+10368\), \(X=-1/u\), \(Y=w/u^2\), a rational scaling and translation give
+\[
+E:y^2=x^3+704545920^2x,\qquad
+x=780420096\left(1-\frac{37636}{u}\right).
+\]
+The interval \(0<t<1024\) forces \(u>37636\), hence \(x>0\). But \(E\) is Q-isomorphic to \(Y^2=X^3+X\). A 2-isogeny descent gives rank zero: the two Kummer image sizes are \(1\) and \(4\). Good reductions at 3 and 5 bound torsion by 4; the duplication formula excludes order 4, so the only rational points are \(O,(0,0)\). This contradicts \(x>0\).
+
+**Evidence.** [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md); [exact map and arithmetic certificate](../scripts/5_13_G2_rankzero_obstruction.py); [square-coordinate descent](../5_13_C2_SQUARE_NUMERATOR_DESCENT.md).
+
+**Scope.** This excludes the fixed ratio \(5/13\) and, with the elementary square-gap argument, every feasible reduced ratio \(5/n\). It does not solve the unrestricted perfect-cuboid problem.
