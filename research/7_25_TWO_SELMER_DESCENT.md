@@ -34,7 +34,7 @@ right side and the \(d_3U_3^2\) term then have valuation at least two, so
 \(U_1\equiv0\pmod p\). The first equation then forces
 \(U_2\equiv0\pmod p\). This contradicts primitivity. Relabeling the three
 indices handles whichever pair of \(d_i\) is divisible by \(p\). Thus no
-such prime divides any \(d_i$.
+such prime divides any \(d_i.
 
 The three squarefree divisor sets are
 \[
