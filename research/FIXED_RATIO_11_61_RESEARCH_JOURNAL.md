@@ -3102,3 +3102,27 @@ For the required interval, \(u>37636\), so \(x>0\).
 The curve E is Q-isomorphic to \(Y^2=X^3+X\). Its 2-isogeny descent has Kummer image sizes 1 and 4, giving rank zero. Good reductions at 3 and 5 bound torsion by 4; the duplication formula excludes a rational point of order 4. Hence \(E(\mathbb Q)=\{O,(0,0)\}\), contradicting the positive finite x-coordinate.
 
 This closes the exceptional 5/13 case. Together with the elementary denominator argument, every feasible reduced ratio \(5/n\) is excluded. Full proof: FIXED_RATIO_5_13_IMPOSSIBILITY.md; exact script: research/scripts/5_13_G2_rankzero_obstruction.py. The unrestricted perfect-cuboid problem remains open.
+
+
+## Entry 61 — Withdrawal of the attempted 5/13 rank-zero obstruction; corrected rank-two quotient
+
+**Date:** 2026-12-17
+
+Entry 60's claimed 5/13 exclusion is withdrawn. The scaling error was
+\[
+704545920=130\cdot2328^2,
+\]
+so \(y^2=x^3+704545920^2x\) is Q-isomorphic to \(E_{130}:Y^2=X^3+130^2X\), not \(Y^2=X^3+X\). The latter rank-zero curve was the wrong twist.
+
+The corrected quotient map is
+\[
+X=144(1-37636/u),\qquad
+u=(t+5184)^2/t,
+\]
+and maps the interval \(0<t<1024\) to \(0<X<144\). The correct elliptic factor has exact rank two. Its first Kummer image is \(\{1,10,26,65\}\), its dual image is \(\{1,-1,65,-65\}\), and the 2-isogeny formula gives rank 2. The rational point \((26,676)\) lies in the quotient interval, though it fails the discriminant square needed to lift to G.
+
+Thus no contradiction has been proved. The 5/13 case remains open; the unresolved step is a complete rational-point/lifting analysis on
+\[
+\eta^2=Q(t)(t-1024)(t-26244),\quad 0<t<1024.
+\]
+See FIXED_RATIO_5_13_IMPOSSIBILITY.md (withdrawal/correction note) and research/scripts/5_13_G2_elliptic_quotient_rank2.py.
