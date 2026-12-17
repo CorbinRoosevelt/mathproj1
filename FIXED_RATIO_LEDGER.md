@@ -151,11 +151,11 @@ Writing \(b=2c\), the two factorizations give squarefree parameters \(d,d'\mid15
 5H=d(x^2+y^2),\quad b=2dxy/3;\qquad
 10H=d'(u^2+v^2),\quad a=d'uv/3,
 \]
-where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\) and coprimality leave six pairs; a further modulo-\(3\) argument eliminates \((d,d')=(1,1)\). Five necessary branches remain:
+where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\), coprimality, and a modulo-\(3\) argument leave five branches:
 \[
 (d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
 \]
-This is a partial branch reduction, not an exclusion. The four branches with one squarefree parameter divisible by (5) force exactly one of (a,b) divisible by (5). The remaining ((3,3)) branch forces (5mid H) and a soluble condition ((u/x)^4equiv21pmod{25}); no 5-adic contradiction has been obtained. Full derivation and audit: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
+A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) excludes the four branches with exactly one of \(a,b\) divisible by \(5\). The sole remaining branch is \((d,d')=(3,3)\), in which \(a=uv\), \(b=2xy\), and \(5\mid H\). The quartic descent does not cover this \(5\mid H\) branch. Full derivation and audit: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
 
 **Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case remains open. The former quartic has not been shown to cover all six branches.
 ## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
