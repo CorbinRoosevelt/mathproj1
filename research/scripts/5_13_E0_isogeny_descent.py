@@ -2,6 +2,7 @@
 """Exact 2-isogeny descent and explicit rank-one point for the 5/13 Jacobian."""
 
 from math import gcd
+from fractions import Fraction
 
 A = 65**2 + 97**2
 B = (65 * 97) ** 2
@@ -70,8 +71,8 @@ y_den = n**3
 assert (x_num, x_den, y_num, y_den) == (
     318041360, 4489, 6214133785860, 300763
 )
-x = x_num / x_den
-y = y_num / y_den
+x = Fraction(x_num, x_den)
+y = Fraction(y_num, y_den)
 assert y*y == x*(x+65**2)*(x+97**2)
 # Its x-coordinate is not any of the rational torsion x-coordinates.
 assert x_num * 1 != 0
