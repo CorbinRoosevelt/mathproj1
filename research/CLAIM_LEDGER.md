@@ -1,18 +1,3 @@
-**Result.** A perfect cuboid with a chosen edge/body-diagonal ratio \(11/61\) exists if and only if there are positive integers \(a,b,H,M,N\) satisfying
-\[
-a^2+b^2=H^2,\quad
-M^2=3721a^2+121b^2,\quad
-N^2=121a^2+3721b^2,\quad
-\gcd(a,b)=1.
-\]
-Every such solution gives the cuboid with edges \((11H,60a,60b)\) and body diagonal \(61H\). In addition, every solution satisfies \(399\mid ab\), by incompatible nonzero-square residue conditions at \(3,7,19\).
-
-**Status:** hand_proof_in_scope for the exact equivalence and necessary condition; the nonexistence question is open.
-
-**Scope.** This is a fixed-ratio reduction only. It does not prove that the displayed system has no positive solutions and does not affect the universal perfect-cuboid priority.
-
-**Evidence.** [M-215 exact derivation](../M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md). No elliptic-curve rank computation or complete rational-point classification is claimed.
-
 ## M-214 — proposed exclusion of the fixed edge/body-diagonal ratio 7/25
 
 **Claim.** The fixed ratio \(7/25\) is excluded if the reported Magma V2.30-1
