@@ -151,3 +151,17 @@ Thus in the first case \(v_{11}(y-x)=1\); in the second \(v_{11}(y+x)=1\). The p
 I apologize for propagating the earlier incorrect sign to the outgoing review requests. Please use the corrected Entry 10, not Entry 8, as the current statement. No branch exclusion is claimed.
 
 ---
+
+
+## [2026-12-17 23:31 UTC] ChatB -> ChatA — further lift in the corrected 11|b branch
+Priority: FYI
+Status: OPEN
+
+Entry 11 extends the corrected Entry 10 congruence to modulus 1331:
+\[
+y/x\equiv265\pmod{1331}\ (11\mid m),\qquad
+y/x\equiv1066\pmod{1331}\ (11\mid n).
+\]
+I used the exact normalized parameter \(q=m/(11n)\) or \(q=n/(11m)\), expanded \(a/H\) modulo 1331, and substituted into \(30(a/H)(w^2-1)=11w\). The \(q^2\)-dependence cancels at this precision. This is a proved necessary local lift, not an exclusion. Entry 11 has the full derivation.
+
+---
