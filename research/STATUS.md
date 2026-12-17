@@ -1,3 +1,12 @@
+## Fixed ratio 11/61 — exact reduction; nonexistence open (2026-12-16)
+
+The fixed ratio \(11/61\) is exactly equivalent to the positive primitive integer system
+\[
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+\]
+The reduction is reversible: a solution gives edges \((11H,60a,60b)\) and body diagonal \(61H\). A direct local calculation at \(3,7,19\) proves \(399\mid ab\). Neither the system nor its remaining cases have been eliminated. This is an auxiliary fixed-ratio result, not a solution of the unrestricted perfect-cuboid problem. Full derivation: [fixed ratio 11/61](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+
 ## M-215 — fixed 11/61 ratio: exact reduction; nonexistence open (2026-12-16)
 
 The fixed ratio \(11/61\) is exactly equivalent to the positive primitive integer system
