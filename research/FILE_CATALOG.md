@@ -1183,10 +1183,10 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Dual 2-isogeny local Kummer analysis
 - [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p\nmid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
 ## Fixed ratio 11/61 exceptional case
-- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
+- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open after audit.
 
 ## Fixed ratio 11/61 exceptional case
-- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open.
+- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open after audit.
 
 
 
@@ -1202,5 +1202,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [Higher 2-power (E_H) descent driver](scripts/11_61_eh_higher_2power_magma.m) — prepared Magma script applying the documented six-step higher 2-power descent to each of the three rational 2-torsion kernels; API-audited to keep rank-bound and 4-covering modes separate; not yet executed, so it contains no computed rank result.
 
 
-## Fixed ratio 11/61 — completed exclusion
-- [Elementary parity proof](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md#22-elementary-parity-contradiction-the-1161-case-is-impossible) — proves the exact reduced integer system has no positive solutions, hence excludes the fixed ratio. See companion §22 and journal Entry 19.
+## Fixed ratio 11/61 — audited reduction (nonexistence open)
+- [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — exact reversible reduction and the necessary condition (399\mid ab). The former §22 parity exclusion was withdrawn after finding the false factorization (3721=121\cdot31).
+- [Session journal, Entry 20](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — records the proof audit, the separate (3/5) modulo-5 error, and the universal simultaneous-Pythagorean reduction.
