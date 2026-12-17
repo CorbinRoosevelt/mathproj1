@@ -68,7 +68,26 @@ A useful non-rational pairing of the four roots gives monic factors over \(L=\ma
 \left(z^2+\frac{22}{61}iz-1\right)
 \left(z^2-\frac{22}{61}iz-1\right).
 \]
-Thus \([L:\mathbb Q]=2\). Other pairings of the four roots are also available; they must be compared rather than assuming this pairing is optimal.
+Thus \([L:\mathbb Q]=2\). There are exactly three unordered pairings for each quartic. Label them A, B, C as follows:
+\[
+\begin{array}{c|c}
+p_1\text{ pairing}&\text{two monic factors}\\
+A&(z^2+121)(z^2+1/121)\\
+B&(z^2-(120/11)iz+1)(z^2+(120/11)iz+1)\\
+C&(z^2-(122/11)iz-1)(z^2+(122/11)iz-1)
+\end{array}
+\]
+and
+\[
+\begin{array}{c|c}
+p_2\text{ pairing}&\text{two monic factors}\\
+A&(z^2-(120/61)z+1)(z^2+(120/61)z+1)\\
+B&(z^2-(22/61)iz-1)(z^2+(22/61)iz-1)\\
+C&\left(z^2-\frac{3479+1320i}{3721}\right)
+\left(z^2-\frac{3479-1320i}{3721}\right)
+\end{array}
+\]
+An exact Gaussian-rational enumeration of all nine combinations is in `research/scripts/5_13_genus5_all_root_pairings.py`. The only combination with factorization field \(\mathbb Q\) is (A,A); the other eight have field \(\mathbb Q(i)\). Four combinations have all four auxiliary Jacobians defined over \(\mathbb Q\): (A,A), (A,B), (B,B), and (C,B). The other five have at least one genuinely \(\mathbb Q(i)\)-defined Jacobian. Thus there is no reason to commit to (C,B) before comparing rank bounds.
 
 For signs \(\epsilon,\eta\in\{+,-\}\), let
 \[
@@ -107,7 +126,7 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 ## 4. Research plan
 
 1. Independently audit all three pairings of the four roots of each monic quartic and compare the resulting factorization fields and auxiliary Jacobians. Do not lock in the first factorization.
-2. For each promising pairing, compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
+2. Compare the four Q-descending combinations first. For a Jacobian E defined over Q, use \(\operatorname{rank}E(\mathbb Q(i))=\operatorname{rank}E(\mathbb Q)+\operatorname{rank}E^{(-1)}(\mathbb Q)\) to reduce the rank target to two rational rank computations. Then compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
 3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Determine certified rank upper bounds over the factorization field. The target is rank \(<2\), not merely a low numerical rank.
 4. If a pairing gives rank \(\le1\), compute a finite-index subgroup and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the required twists and to the original curve.
 5. If no quadratic factorization yields a usable rank bound, move to Stoll's more general Prym/covering collection route, choosing among the 90 candidates by field degree, discriminant, and 2-Selmer rank.
