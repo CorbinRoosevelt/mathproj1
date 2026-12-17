@@ -1266,3 +1266,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — explicit D0 rational point
 - [Explicit non-torsion point on the discriminant quartic](5_13_D0_EXPLICIT_NONTORSION_POINT.md) — constructs a rational point on (D_0) from the (d=97) dual-descent covering and certifies non-torsion using good reductions at 41, 43, 47.
 - [Exact verification script](scripts/5_13_D0_explicit_nontorsion_point.py) — checks the quartic substitution, dual-isogeny map, reductions, and ([8]P\ne O).
+
+
+## Fixed ratio 5/13 — full genus-nine cover in rho coordinates
+- [Simultaneous D,D0 fiber product is X9](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) — explicit birational maps (X_9leftrightarrow D\times_{\mathbb P^1_\rho}D_0), with the original real branch (0<\rho<32,z>0,z_0<0).
+- [Exact map audit](scripts/5_13_X9_rho_fiber_product_map.py) — checks the rational-function identities and inverse maps at exact boundary points.
