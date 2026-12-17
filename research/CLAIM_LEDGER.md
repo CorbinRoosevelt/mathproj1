@@ -440,3 +440,21 @@ All are represented by explicit rational points. The other locally surviving cos
 A non-torsion point is \(P=(105300,-110880900)\); good reduction at \(7,11,17,19\) bounds rational torsion by 4, while \(P\bmod7\) has order 6.
 
 **Evidence.** [Full proof](../5_13_D_GENUS3_JACOBIAN_RANK4.md); [exact script](../scripts/5_13_D_genus3_jacobian_descent.py).
+
+
+## M-219 — Rank lower bound five for the 5/13 full genus-nine cover
+
+**Claim.** In the rho-model V4 decomposition
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}),
+\]
+the exact ranks \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\) imply
+\[
+\operatorname{rank}J(X_9)(\mathbb Q)\ge5.
+\]
+
+**Status:** exact_isogeny_rank_lower_bound_verified.
+
+**Scope.** The rank of \(J(C_{5,\rho})\) and the rational points in the original positive region remain unresolved; no 5/13 impossibility conclusion is claimed.
+
+**Evidence.** [rho-model decomposition](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [D rank-four proof](../5_13_D_GENUS3_JACOBIAN_RANK4.md); [D0 rank-one proof](../5_13_D0_EXPLICIT_NONTORSION_POINT.md).
