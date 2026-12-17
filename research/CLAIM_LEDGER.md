@@ -72,9 +72,13 @@ E_0:y^2=x(x+65^2)(x+97^2).
 \]
 Its rational torsion has order \(8\), and a 2-isogeny descent plus an explicit non-torsion point proves \(\operatorname{rank}E_0(\mathbb Q)=1\). Thus the remaining coverings have infinitely many rational points; rational-point nonexistence on the bare coverings cannot settle the problem.
 
-**Remaining gap.** Reconcile the four rank-one coverings with the original asymmetric paired-factor conditions, primitive gcd constraints, and the forced prime support. No existence or nonexistence result for ratio \(5/13\) is established.
+**Exact full-cover maps and positivity.** All sixteen full-cover models now have explicit rational birational maps to \(E_0\), with common normalized Kummer functions \([x+9409]\) and \([-x(x+9409)]\). The positive region is exactly \(-9409<x<-6305,\ y>0\). The full-cover equations omit the condition that the Gaussian legs themselves form a Pythagorean pair. Reinstating it gives a quartic with Jacobian \(E_{65}:Y^2=X^3-9360^2X\). Pullback to \(E_0\) yields a universal genus-three curve \(C_3\), genus-five quotient \(C_5\), and genus-nine fiber product \(X_9\). Every original solution yields a rational point on \(C_5\) in the stated interval and a lift to \(X_9\); a \(C_5\) point need not lift.
 
-**Evidence.** [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [Gaussian/squarefree-cover audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), [local cover sieve](../research/scripts/5_13_squarefree_cover_local_sieve.py), [shared-Jacobian audit](../research/scripts/5_13_shared_jacobian_audit.py), [exact rank-one 2-isogeny descent](../research/scripts/5_13_E0_isogeny_descent.py), and [research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
+**Remaining gap.** Determine independently certified Selmer/rank information for \(J(C_3)\) and \(J(C_5)\), the rational points in the positive interval, and the lifting condition to \(X_9\). Then impose the primitive gcd and forced-support conditions. No existence or nonexistence result for ratio \(5/13\) is established.
+
+**Evidence.** [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [Gaussian/squarefree-cover audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), [local cover sieve](../research/scripts/5_13_squarefree_cover_local_sieve.py), [shared-Jacobian audit](../research/scripts/5_13_shared_jacobian_audit.py), [exact rank-one 2-isogeny descent](../research/scripts/5_13_E0_isogeny_descent.py), [full-cover maps and genus-five quotient](../research/5_13_FULL_COVER_E0_AND_GENUS5.md), [exact map verification](../research/scripts/5_13_full_cover_E0_maps.py), and [research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
+
+**Attribution correction (2026-12-17).** The previously labelled 5/13 diagonal genus-five/Stoll curve with coefficients \(61^2,11^2\) is the 11/61 curve, not this 5/13 system. Its literature route is preserved as FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md; it is not evidence for M-216.
 
 **Scope.** Fixed ratio only; this says nothing about other ratios or the unrestricted perfect-cuboid conjecture.
 
