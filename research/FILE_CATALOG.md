@@ -1191,3 +1191,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Extended \(E_H\) finite descent audit](scripts/11_61_eh_extended_search.cpp) — exact primitive projective \(p^2\) checks through a configurable prime bound and bounded exact searches of the three remaining coset-representative covering quartics; no global Selmer or non-solubility claim.
+
+
+- [Higher-precision \(E_H\) local tests](scripts/11_61_eh_local_precision.cpp) — exact primitive projective solubility tests for the three remaining descent representatives modulo the specified prime powers; finite necessary conditions only.
