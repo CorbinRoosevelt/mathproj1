@@ -45,11 +45,10 @@ the universal E1 priority and unrestricted perfect-cuboid problem are unchanged.
 
 The ratio 4/6 reduces to 2/3. If a/d=2/3 then a=2k,d=3k, and the opposite face diagonal satisfies f²=5k², impossible by the parity of its 5-adic valuation. Full elementary proof: [M-212](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md). This is a fixed-ratio result only.
 
-## Auxiliary fixed-ratio theorem — 4/5 (2026-12-13)
+## Audit correction — 4/5 proof withdrawn (2026-12-16)
 
-A separate fixed-ratio argument now proves that no perfect cuboid has an edge/body-diagonal ratio 4/5. The reduction gives q²=25p⁴+14p²+25 with p>1; an explicit two-isogeny descent on E: w²=x(x−64)(x+36) gives rank zero and a complete rational-point list, excluding p>1. Full proof: [M-211](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md); finite arithmetic audit: [script](../scripts/m211_fixed_4_5_ratio_audit.py).
-
-This is a narrow fixed-ratio result and does not change the primary research priority or settle the unrestricted perfect-cuboid problem.
+The former M-211 argument does not prove the (4/5) exclusion. Its initial claim that (-1) is a nonsquare modulo (5) is false, so (5
+mid k) and the subsequent quartic reduction are not established. The elliptic descent only addresses the quartic conditional on that missing reduction. The fixed ratio (4/5) is open pending repair. See the [annotated former proof](../M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) and [research journal Entry 21](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
 ## M-204 — new two-rotation function-field fibration (2026-12-13)
 
