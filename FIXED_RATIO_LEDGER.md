@@ -142,10 +142,22 @@ Since a cuboid requires \(n>4\), the only feasible exceptional denominator is \(
 
 The former M-211 argument is withdrawn. Its first reduction asserts that \(5\nmid k\), because \(b^2+c^2\equiv0\pmod5\) would force \(5\mid b,c\) when \(5\mid k\). That implication is false: \(-1\) is a square modulo \(5\), since \(2^2\equiv-1\pmod5\). Nonzero solutions to \(b^2+c^2\equiv0\pmod5\) exist.
 
-The subsequent assertion that exactly one of \(b,c\) is divisible by \(5\), and hence the later two-Pythagorean-triples/quartic reduction, depends on the unproved condition \(5\nmid k\). The elliptic descent may correctly analyze its quartic, but it cannot exclude \(4/5\) without a valid derivation of that quartic from every hypothetical cuboid.
+A fresh exact factorization audit starts from the reversible system
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+16b^2,\quad N^2=16a^2+25b^2.
+\]
+Writing \(b=2c\), the two factorizations give squarefree parameters \(d,d'\mid15\):
+\[
+5H=d(x^2+y^2),\quad b=2dxy/3;\qquad
+10H=d'(u^2+v^2),\quad a=d'uv/3,
+\]
+where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\) and coprimality leave six necessary pairs
+\[
+(d,d')\in\{(1,1),(1,5),(3,3),(3,15),(5,1),(15,3)\}.
+\]
+This is a partial branch reduction, not an exclusion. Full derivation: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
 
-**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case is open in this project pending a repaired reduction.
-
+**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case remains open. The former quartic has not been shown to cover all six branches.
 ## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
 
 ### 5.1 The elementary denominator reduction
