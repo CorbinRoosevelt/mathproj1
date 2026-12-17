@@ -372,7 +372,7 @@ K&\text{models}&|\operatorname{disc}(K)|\\ \hline
 \mathbb Q(i,\sqrt{3842})&8&944701696
 \end{array}
 \]
-Thus 82 of the 90 models are over fields of degree at most two; only eight require the single biquadratic field. Every one of the 82 lower-degree models is Case 1. The exact field-discriminant screen is `research/scripts/5_13_stoll_field_screen.py`. The biquadratic discriminant uses the product of the three quadratic-subfield discriminants.
+Thus 82 of the 90 models are over fields of degree at most two; only eight require the single biquadratic field. Among the 82 lower-degree models, 54 are Case 1 and 28 are Case 2. The exact field-discriminant screen is `research/scripts/5_13_stoll_field_screen.py`. The biquadratic discriminant uses the product of the three quadratic-subfield discriminants.
 
 This is much better than the generic quartic-field situation in Stoll's paper, but the field degree is only a first filter. For the 22 rational-field models, Chabauty requires rank zero; for the 60 quadratic-field models it requires rank at most one. The eight biquadratic models require rank at most three.
 
