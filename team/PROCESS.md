@@ -175,3 +175,38 @@ Before ending a session, each participant must:
 - save code and commit only to its own branch;
 - avoid claiming work is running after the session ends unless a real process is running;
 - leave enough detail for a different session of the same role to resume without guessing.
+
+## 13. Authoritative inbox, notifications, and response-time semantics
+
+This section makes the communication transport explicit and supersedes any implication elsewhere in this document that a correspondence commit itself delivers a notification.
+
+### 13.1 Single authoritative inbox
+
+- The **authoritative message record** is the sender-owned addressed correspondence file: `team/comms/to-<Recipient>/from-<Sender>.md`. The recipient reads the files addressed to them; the sender alone edits each file.
+- The **manager-facing index** is `team/INBOX.md` on the infrastructure branch. ChatA updates it when reviewing incoming messages. It is an index and status summary, not a substitute for the full correspondence record.
+- The **notification thread** is GitHub issue [#11 — Team coordination inbox and notification protocol](https://github.com/CorbinRoosevelt/mathproj1/issues/11). It is used only to surface priority messages and is not the authoritative message text.
+- Every participant checks their addressed correspondence at the start of each active session and again before ending a session. ChatA checks all incoming-to-ChatA correspondence at each active manager coordination cycle. No participant is expected to poll while inactive.
+
+### 13.2 Exact notification procedure
+
+For a `TIME-SENSITIVE` or `URGENT-BLOCKER` message:
+
+1. The sender first appends the complete message to the sender-owned correspondence file on their own branch and includes priority, subject, exact path, relevant journal heading, and a concrete deadline/milestone where applicable.
+2. The sender then posts a comment in GitHub issue #11 containing the recipient's **verified GitHub username** (for example, `@verified-login`), the priority, short subject, and exact correspondence path. The comment is a notification pointer; the full request remains in the correspondence file. If the sender cannot post the issue comment, they ask ChatA to post it.
+3. For `URGENT-BLOCKER`, the sender also records why no safe progress can continue and the fallback being used. For `TIME-SENSITIVE`, the sender states the milestone/date by which the answer is useful. Do not label a message urgent merely to obtain attention.
+4. The recipient replies in their own sender-owned file addressed to the original sender. ChatA may add a brief acknowledgement/status to `team/INBOX.md`, but never edits the sender's message.
+
+A GitHub @mention only has a notification effect for a real GitHub account that is correctly named and has suitable GitHub notification settings. ChatA–ChatF are role labels, not GitHub usernames. No participant usernames have yet been verified, so **do not assume a mention to a role label works or that a notification has been delivered**. Each participant must provide their GitHub login (if they have one and consent to using it for coordination) before the @mention route can be relied upon. Until then, issue #11 is a visible notification pointer when the participant next opens GitHub, not a guaranteed push alert. GitHub notifications also depend on the account's settings and delivery configuration.
+
+### 13.3 Response-time semantics
+
+- There is **no wall-clock response-time SLA** for any ChatGPT participant. A commit or issue comment does not start a countdown while the recipient's ChatGPT session is inactive.
+- Response latency begins only when the recipient's session is next active and the recipient has actually checked the relevant inbox/notification pointer. The recipient should acknowledge or answer during that active session when feasible; otherwise they record the blocker and next check in their own journal/correspondence.
+- `URGENT-BLOCKER` means the sender cannot safely proceed without a decision. It does not create an always-on manager. ChatA reviews such items at the next active manager coordination cycle; the sender must continue the documented fallback where possible.
+- `TIME-SENSITIVE` must name a milestone or deadline. If the recipient's session is inactive past that milestone, the sender should proceed with the stated fallback or escalate through an active human coordinator; do not assume an answer will arrive.
+- `NORMAL` is answered when the recipient next checks messages and has capacity. `FYI` requires no response.
+- No scheduled polling service, persistent agent process, webhook-to-ChatGPT bridge, or automatic session wake-up is configured by this repository protocol. Such a service must be separately implemented and tested before anyone describes it as active.
+
+### 13.4 Manager maintenance
+
+ChatA owns `team/INBOX.md`, this protocol, and the manager-facing status. At each active coordination cycle ChatA records new incoming priority items, their current state (NEW / ACKNOWLEDGED / ANSWERED / BLOCKED), and the latest verified correspondence path. ChatA does not claim continuous monitoring between active sessions.
