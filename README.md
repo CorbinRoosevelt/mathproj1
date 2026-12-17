@@ -36,7 +36,7 @@ The opposite-face square condition excludes every feasible reduced ratio 5/n exc
 
 ## Fixed-ratio exclusion ledger
 
-A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the exceptional 3/5 descent, and the 4/n family including the elliptic-curve treatment of 4/5. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
+A consolidated index of the proven numerator families is maintained in [FIXED_RATIO_LEDGER.md](FIXED_RATIO_LEDGER.md). It explains the elementary square-gap obstruction for numerators 1, 2, and 3, the audited two-branch elliptic descent excluding 3/5, and the 4/n family. The former 4/5 elliptic reduction is withdrawn because its reduction from a cuboid omitted a case. The ledger distinguishes complete family proofs from exceptional cases and records the scope of each result.
 
 ---
 
@@ -48,9 +48,9 @@ If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=
 
 ---
 
-## M-211 — the fixed edge/body-diagonal ratio 4/5 is impossible
+## M-211 — withdrawn attempted proof for the fixed ratio 4/5
 
-A primitive cuboid with an edge/body-diagonal ratio 4/5 would give a rational point with parameter p>1 on q²=25p⁴+14p²+25. This quartic maps to E: w²=x(x−64)(x+36). An explicit two-isogeny descent gives rank zero; the eight rational points are determined by good reduction at 7 and 11, and none maps back with p>1. This is a fixed-ratio theorem only; the unrestricted perfect-cuboid problem remains open.
+The elliptic descent in this note analyzes a quartic, but the derivation of that quartic from an arbitrary hypothetical 4/5 cuboid omits the branch where 5 divides the scaling parameter. The argument therefore does not prove the 4/5 exclusion. The case remains open; see the audit in [the fixed-ratio ledger](FIXED_RATIO_LEDGER.md).
 
 - [Full hand proof and descent](M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md)
 - [Exact finite-arithmetic audit](scripts/m211_fixed_4_5_ratio_audit.py); [CI workflow](.github/workflows/m211-fixed-4-5-ratio-audit.yml); [successful audit run 49217534048](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49217534048)
