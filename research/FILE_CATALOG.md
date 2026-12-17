@@ -1271,3 +1271,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — full genus-nine cover in rho coordinates
 - [Simultaneous D,D0 fiber product is X9](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) — explicit birational maps (X_9leftrightarrow D\times_{\mathbb P^1_\rho}D_0), with the original real branch (0<\rho<32,z>0,z_0<0).
 - [Exact map audit](scripts/5_13_X9_rho_fiber_product_map.py) — checks the rational-function identities and inverse maps at exact boundary points.
+
+
+## Fixed ratio 5/13 — genus-three D Jacobian
+- [Exact rank-four proof](5_13_D_GENUS3_JACOBIAN_RANK4.md) — identifies the elliptic quotient \(E_Q:y^2=x(x+84240)(x+510705)\), proves its rank is one by 2-isogeny descent, and combines it with \(\operatorname{rank}J(C_2)=3\) to obtain \(\operatorname{rank}J(D)=4\).
+- [Exact descent and point-count script](scripts/5_13_D_genus3_jacobian_descent.py) — checks the quartic-to-Weierstrass map, local covering obstructions, rational Kummer representatives, and non-torsion certificate.
