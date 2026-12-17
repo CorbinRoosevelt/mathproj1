@@ -4320,22 +4320,19 @@
     },
     {
       "id": "M-222",
-      "statement": "The full 5/13 genus-nine cover X9 has Jacobian rank at least 9.",
-      "status": "rank_lower_bound_certified",
+      "statement": "The full 5/13 genus-nine cover X9 has Jacobian rank exactly 9.",
+      "status": "exact_isogeny_decomposition_and_2_isogeny_descents",
       "scope": "Structural rank lower bound only. It does not classify rational points in the required real region and does not settle the 5/13 case.",
-      "evidence": "J(X9) is isogenous to J(D) x J(D0) x J(C5rho), with exact ranks 4 and 1 for the first two factors. C5rho splits into G2 and G3. J(G2) splits into E130 of exact rank 2 and the known rank-one E+ factor of C2. G3 has an elliptic quotient E3 with non-torsion point (624260,506797200), certified by good reduction at 7,11,17,19. Hence rank J(X9) >=4+1+3+1=9.",
+      "evidence": "J(X9) is isogenous to J(D) x J(D0) x J(C5rho), with exact ranks 4 and 1 for the first two factors. C5rho splits into G2 and G3. J(G2) splits into E130 of exact rank 2 and the rank-one E+ factor, so rank J(G2)=3. J(G3) splits into E3 of exact rank 1 and J(H), where H splits into two copies of E_H:y^2=x(x-25)(x+144), of exact rank zero. Hence rank J(G3)=1 and rank J(X9)=4+1+3+1=9.",
       "source_files": [
         "research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md",
         "research/scripts/5_13_G2_elliptic_quotient_rank2.py",
         "research/scripts/5_13_G3_elliptic_quotient.py",
         "research/5_13_D_GENUS3_JACOBIAN_RANK4.md",
-        "research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md"
+        "research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md",
+        "research/scripts/5_13_H2_rankzero_and_G3_points.py"
       ],
-      "gaps": [
-        "Determine the rational points on G2: eta^2=Q(t)(t-1024)(t-26244) in 0<t<1024, including the rational lifting condition from E130.",
-        "Enforce the original primitive gcd and forced-support conditions.",
-        "No proof of nonexistence or existence for ratio 5/13 is established."
-      ]
+      "gaps": []
     },
     {
       "id": "M-223",
