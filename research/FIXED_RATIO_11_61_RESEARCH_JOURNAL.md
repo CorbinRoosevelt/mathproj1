@@ -969,3 +969,50 @@ Added research/scripts/11_61_eh_local_precision.cpp. It tests exactly the comple
 **Errors corrected:** the \(p=61,e=5\) attempt is recorded as interrupted, not as a passed or failed local test.
 
 **Next concrete task:** obtain a certified global descent on the three representative quartics. Further brute-force increases in local precision are unlikely to settle the question without a full \(p\)-adic or global argument.
+
+
+## Entry 14 — 2026-12-16: isolate the remaining root-number calculation
+
+### Target and exact odd-prime audit
+
+The remaining rank alternatives are \(r(E_H)=1,2,3\). A certified global root number, combined with the parity theorem over \(\mathbb Q\), would distinguish rank 2 (even) from ranks 1 or 3 (odd). I therefore audited the odd bad primes first, leaving the delicate 2-adic calculation isolated.
+
+For
+\[
+E_H:y^2=x^3+Ax^2+Bx,\quad
+A=13816559,\quad B=-202502599200,
+\]
+the invariants are
+\[
+c_4=16(A^2-3B),\quad
+c_6=-64A^3+288AB,\quad
+\Delta=16B^2(A^2-4B).
+\]
+Exact factorization gives
+\[
+A^2-4B=61^8,\qquad
+|\Delta|=2^{14}3^4 5^4 11^8 17^2 61^8 113^2.
+\]
+At each odd prime dividing \(\Delta\), \(c_4\not\equiv0\pmod p\), so the reduction is multiplicative. The split test is whether \(-c_6\) is a square modulo \(p\):
+
+| \(p\) | \(-c_6\bmod p\) | split? | local root number |
+|---:|---:|---|---:|
+| 3 | 2 | no | +1 |
+| 5 | 1 | yes | -1 |
+| 11 | 5 | yes | -1 |
+| 17 | 1 | yes | -1 |
+| 61 | 3 | yes | -1 |
+| 113 | 7 | yes | -1 |
+
+Thus the product of the six odd finite local root numbers is \(-1\). Including the real place, whose local root number is \(-1\), the global root number is exactly the still-unknown 2-adic local root number:
+\[
+\boxed{W(E_H)=w_2(E_H).}
+\]
+
+### Disposition
+
+**Proved by exact arithmetic:** the discriminant factorization, multiplicative reduction at all odd bad primes, the split/nonsplit table, and the reduction of the global sign to \(w_2\).
+
+**Not established:** the 2-adic local root number, hence no parity or exact-rank conclusion is drawn. In particular, do not infer a rank from the five split odd primes alone.
+
+**Next concrete task:** compute \(w_2(E_H)\) using a cited, independently checkable 2-adic local-root-number algorithm (including a minimal-model/Tate-algorithm audit). If the resulting global sign is +1, the existing bound \(1\le r(E_H)\le3\) forces \(r(E_H)=2\); if it is -1, the remaining possibilities are 1 and 3 and a separate descent decision is still needed.
