@@ -201,30 +201,34 @@ For \(r=7\), the opposite-face condition is
 \[
 m^2=n^2-49,\qquad (n-m)(n+m)=49.
 \]
-The factor pair \((1,49)\) gives \((n,m)=(25,24)\), so \(7/25\) is an exceptional case not eliminated by the opposite face alone.
+The only feasible exception is \((n,m)=(25,24)\), so all other reduced
+ratios \(7/n\) are excluded immediately.
 
-M-214 reduces the remaining face-diagonal conditions to linked rational points on
+For \(7/25\), the rational-diagonal conditions reduce to linked rational
+points on
 \[
-E:\quad Y^2=X(X-49)(X+625),\qquad
+E:Y^2=X(X-49)(X+625),\qquad
 x(S)=-175\frac{x(R)+175}{x(R)-175},\quad x(R)>2800/9.
 \]
-The user-replayed Magma V2.30-1 computation gives a certified full Mordell–Weil group
-\(\mathbb Z\oplus(\mathbb Z/2)^2\), with free generator \((-175,4200)\).
-CPS height bounds reduce the unequal-index cases to \(|n|,|m|\le8\);
-the equal-index cases are excluded by explicit torsion-translation quadratics.
-An exact-rational audit checks all 4,096 bounded index/torsion configurations
-and finds no admissible pair.
+An explicit 2-Selmer computation proves \(\operatorname{rank}E(\mathbb Q)=1\).
+SageMath 10.10 in proof mode, with database lookup disabled, certifies the
+full Mordell–Weil basis and saturation using mwrank; the generator is
+\((-175,4200)\), with torsion \((\mathbb Z/2)^2\). Sage's absolute Silverman
+height bound on the minimal model is \(B<13.373\).
 
-**Evidence status:** the user has replayed the full-group, CPS-height, finite-search,
-and equal-index discriminant commands in Magma V2.30-1; verbatim output is archived.
-The exact-rational height inequalities and bounded point-pair enumeration have
-now also been rerun independently by the repository-side Python audit (4,096
-configurations, 826 exact comparisons, no solutions). The Magma full-group flags
-and CPS bounds have not yet been independently rerun by the repository maintainer.
-See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md), the
-[Python audit](scripts/m214_fixed_7_25_exact_audit.py), the
-[Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m), and the
-[new independent audit note](research/FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md).
+The exact height argument bounds unequal indices by
+\(-12\le n,m\le12\). Equal-absolute-index pairs are excluded by explicit
+torsion-translation quadratics. A standard-library rational-arithmetic script
+checks all 9,216 index/torsion configurations, makes 1,820 admissible exact
+comparisons, and finds no solutions.
+
+**Evidence status: proved impossible without Magma.** The exact 2-Selmer
+sieve, Sage/mwrank full-group certificate, height bound, and finite search
+all pass in [GitHub Actions job 50130650189](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189).
+Full proof: [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md).
+Supporting documents: [2-Selmer proof](research/7_25_TWO_SELMER_DESCENT.md),
+[independent closeout](research/FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md), and
+[research journal](research/FIXED_RATIO_7_25_RESEARCH_JOURNAL.md).
 
 ## 7. Numerator \(11\): the exceptional denominator \(61\)
 
