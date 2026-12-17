@@ -398,3 +398,48 @@ and hence
 \boxed{5\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le10.}
 \]
 The updated reproducible script is research/scripts/11_61_two_isogeny_local_sieve.py. It tests every prime \(p\le199\) modulo \(p^2\), and does not claim a full Selmer computation. The \(p^3\) spot-check at \(p=2,3,5,7,11,13,17,19\) removed no further classes.
+
+
+
+## 14. Exact 2-isogeny images and ranks of \(E_{ab}\) and \(E_{MN}\)
+
+The prime-square survivor supersets in §13 can be saturated for two of the three elliptic factors.
+
+For \(E_{ab}\), the first-image survivor set is
+\[
+\{1,-1,671,-671\}.
+\]
+The rational 2-torsion point \((0,0)\) maps to \([-1]\), because \(450241=671^2\); the non-torsion point \((671,40260)\) maps to \([671]\). Thus the first descent image has exactly four elements.
+
+Its 2-isogenous curve is
+\[
+E'_{ab}:y^2=x^3-7200x^2+14760964x.
+\]
+Direct substitution verifies
+\[
+(306,62220),\qquad(28928,4313888)
+\]
+on \(E'_{ab}\). Their x-coordinate squareclasses are \(34\) and \(113\), which generate the four-element survivor set
+\[
+\{1,34,113,3842\}.
+\]
+Thus both descent images have size four, and the 2-isogeny formula proves
+\[
+\boxed{r(E_{ab})=2.}
+\]
+
+For \(E_{MN}\), the dual-image survivor set is the singleton \(\{1\}\), so its actual dual image is trivial. The known non-torsion point gives \(r(E_{MN})\ge1\). The rank formula then forces the first image to have size at least eight; its local survivor set has exactly eight elements. Hence its actual first image is that entire set,
+\[
+\{1,-1,5,-5,22,-22,110,-110\},
+\]
+and
+\[
+\boxed{r(E_{MN})=1.}
+\]
+This is an exact image/rank deduction, not a claim that the local sieve alone computed the images.
+
+Combining with \(1\le r(E_H)\le3\), the genus-five Jacobian rank is now
+\[
+\boxed{7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.}
+\]
+The exact rank of \(E_H\) remains open.
