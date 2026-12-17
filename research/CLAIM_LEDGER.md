@@ -366,3 +366,33 @@ It has the rational section \(P(s)=(-4,4V(s))\). At \(s=1/4\), \(P_0=(-4,1920/28
 The 119-pair PARI scan independently confirms all 119 actual quotient specializations have positive rank.
 
 Proof and references: [M-202](../M202_PESCHMANN_EAP_GENERIC_RANK_ONE_SECTION_AND_SCAN_CORRECTION_2026-12-13.md). PARI workflow: [49182956598](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/49182956598).
+
+
+## M-216 — rho-model identification of the 5/13 full cover
+
+**Claim.** The simultaneous fiber product of
+\[
+z^2=(\rho^2-5184)^4+18720^2\rho^4,qquad
+z_0^2=(\rho^2-1024)(\rho^2-26244)
+\]
+is birational over \(\mathbb Q\) to the full genus-nine curve
+\[
+X_9:y^2=f(x),\quad W^2=H(x)
+\]
+from the 5/13 paired-factor/Gaussian reduction.
+
+**Status:** exact_birational_identity_verified.
+
+**Maps.** With \(c=6305^2\),
+\[
+\rho=-y/x,\ z=W/x^2,\ z_0=x-c/x,
+\]
+and inverse
+\[
+x=(\rho^2-13634+z_0)/2,\ y=-x\rho,\ W=x^2z.
+\]
+The proof is the pair of identities \(f=x^2\tau\), \(H=x^4Q(\tau)\), where \(\tau=x+c/x+13634=\rho^2\). The D0 equation is exactly the quadratic discriminant needed for rational x.
+
+**Scope.** The original positive region is (0<\rho<32,z>0,z_0<0), equivalently (-9409<x<-6305,y>0,W>0). This does not prove nonexistence; the rational points in that region and the primitive gcd/forced-support conditions remain unresolved.
+
+**Evidence.** [Full derivation](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [exact map audit](../scripts/5_13_X9_rho_fiber_product_map.py).
