@@ -27,6 +27,29 @@
   ],
   "claims": [
     {
+      "id": "M-216",
+      "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 5/13.",
+      "status": "open",
+      "scope": "Fixed-ratio exclusion only. This is a research target, not a proved exclusion; no conclusion is made for other ratios or the unrestricted perfect-cuboid problem.",
+      "evidence": "An exact reversible reduction gives U^2+V^2=k^2, x^2=169U^2+25V^2, y^2=25U^2+169V^2, with gcd(U,V)=1. The original paired-factor branch (1,1) is excluded by a modulo-25 contradiction. A Gaussian-integer parametrization and squarefree-cover descent reduce the two asymmetric branches to four full genus-one coverings with pairs (d,e)=(1,65),(5,13),(13,5),(65,1). Their common Jacobian E0:y^2=x(x+65^2)(x+97^2) has torsion order 8 and rank exactly 1, proved by a 2-isogeny descent and an explicit non-torsion point. The original local sieve forces 11,134,893 to divide UV; the four coverings pass the recorded projective tests modulo all primes <=500 and selected higher prime powers.",
+      "depends_on": [],
+      "source_files": [
+        "M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md",
+        "FIXED_RATIO_5_13_FACTOR_AUDIT.md",
+        "FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md",
+        "research/scripts/5_13_local_residue_screen.py",
+        "research/scripts/5_13_gaussian_product_audit.py",
+        "research/scripts/5_13_squarefree_cover_local_sieve.py",
+        "research/scripts/5_13_shared_jacobian_audit.py",
+        "research/scripts/5_13_E0_isogeny_descent.py"
+      ],
+      "gaps": [
+        "Resolve the four remaining full genus-one coverings together with the original asymmetric paired-factor conditions.",
+        "Exploit the primitive gcd constraints and the forced support 11,134,893 | UV to obtain a strict descent or contradiction.",
+        "No proof of nonexistence or existence for ratio 5/13 is currently established."
+      ]
+    },
+    {
       "id": "M-214",
       "statement": "The fixed edge-to-space-diagonal ratio 7/25 is excluded, conditional on reproducing the reported full Mordell-Weil certificate for E: Y^2=X(X-49)(X+625).",
       "status": "not_independently_verified",
