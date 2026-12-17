@@ -49,6 +49,35 @@ The two factorizations yield squarefree parameters \(e,e'\in\{1,5\}\). Modulo \(
 
 **Evidence.** Full two-branch derivation and descent: [M-215 proof](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The arithmetic branch identities, local residue exclusions, point counts, and rational-point substitutions were independently checked and recorded in [the research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
+## M-216 — fixed edge/body-diagonal ratio 5/13 (open)
+
+**Target.** No perfect cuboid has edge-to-space-diagonal ratio \(5/13\).
+
+**Status:** open. This is a research target, not a proved exclusion.
+
+**Exact reduction.** A reversible reduction gives
+\[
+U^2+V^2=k^2,\quad x^2=169U^2+25V^2,\quad
+y^2=25U^2+169V^2,\quad \gcd(U,V)=1.
+\]
+The original paired-factor branch \((d_0,d'_0)=(1,1)\) is excluded modulo \(25\). The two asymmetric branches \((1,5),(5,1)\), after Gaussian-integer parametrization and a squarefree-cover sieve, reduce to four full genus-one coverings with squarefree pairs
+\[
+(d,e)=(1,65),(5,13),(13,5),(65,1).
+\]
+The original local screen also forces \(11\cdot134\cdot893\mid UV\).
+
+**Jacobian.** The four remaining coverings have common Jacobian
+\[
+E_0:y^2=x(x+65^2)(x+97^2).
+\]
+Its rational torsion has order \(8\), and a 2-isogeny descent plus an explicit non-torsion point proves \(\operatorname{rank}E_0(\mathbb Q)=1\). Thus the remaining coverings have infinitely many rational points; rational-point nonexistence on the bare coverings cannot settle the problem.
+
+**Remaining gap.** Reconcile the four rank-one coverings with the original asymmetric paired-factor conditions, primitive gcd constraints, and the forced prime support. No existence or nonexistence result for ratio \(5/13\) is established.
+
+**Evidence.** [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [Gaussian/squarefree-cover audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), [local cover sieve](../research/scripts/5_13_squarefree_cover_local_sieve.py), [shared-Jacobian audit](../research/scripts/5_13_shared_jacobian_audit.py), [exact rank-one 2-isogeny descent](../research/scripts/5_13_E0_isogeny_descent.py), and [research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
+
+**Scope.** Fixed ratio only; this says nothing about other ratios or the unrestricted perfect-cuboid conjecture.
+
 ## M-211 — exclusion of the fixed edge/body-diagonal ratio 4/5
 
 **Theorem.** No perfect cuboid has edge-to-space-diagonal ratio \(4/5\).
