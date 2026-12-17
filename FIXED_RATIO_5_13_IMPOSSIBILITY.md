@@ -118,7 +118,7 @@ W_+^2(r+97344)^3=r(r-16900),
 \[
 W_-^2(r-14400)^3=r(r-16900).
 \]
-Set (V_+=W_+(r+97344)^2) and (V_-=W_-(r-14400)^2). After clearing the displayed cubic factors, the two quotient elliptic curves are
+Set \(V_+=W_+(r+97344)^2\) and \(V_-=W_-(r-14400)^2\). After clearing the displayed cubic factors, the two quotient elliptic curves are
 \[
 E_+:\quad V_+^2=r(r-16900)(r+97344),
 \]
