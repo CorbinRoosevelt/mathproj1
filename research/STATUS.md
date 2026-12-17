@@ -1,3 +1,11 @@
+## Fixed ratio 4/5 — exact factorization audit (2026-12-16)
+
+The exceptional \(4/5\) case remains open. Starting from the exact reversible system, the two weighted-square identities factor into squarefree parts \(d,d'\mid15\). A modulo-\(16\) comparison and coprimality reduce the possible pairs to six:
+\[
+(d,d')\in\{(1,1),(1,5),(3,3),(3,15),(5,1),(15,3)\}.
+\]
+The integral divisibility conditions \(3\mid dxy\), \(3\mid d'uv\) remain part of the system. No branch is yet excluded, and the withdrawn quartic reduction is not assumed to cover them. Full derivation: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+
 ## Fixed ratio 3/5 — exclusion proof audited and repaired (2026-12-16)
 
 The exceptional ratio \(3/5\) is excluded. The proof reduces a hypothetical cuboid to
