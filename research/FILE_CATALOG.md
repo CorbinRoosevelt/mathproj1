@@ -1194,3 +1194,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Higher-precision \(E_H\) local tests](scripts/11_61_eh_local_precision.cpp) — exact primitive projective solubility tests for the three remaining descent representatives modulo the specified prime powers; finite necessary conditions only.
+
+
+- [Exact local (E_H) isogeny Selmer certificate](scripts/11_61_eh_exact_selmer_local.py) — exhausts all 128 first-isogeny squareclasses at the seven bad primes, proves the 32 survivors locally soluble everywhere, and certifies the dual Selmer group is trivial; not an exact Mordell–Weil rank computation.
