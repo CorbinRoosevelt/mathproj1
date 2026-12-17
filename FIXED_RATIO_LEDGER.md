@@ -27,7 +27,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(3\) | \(n=5\) | **Excluded** | Two-factor branch split reduces either case to a positive square coordinate on a rank-zero elliptic curve |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
-| \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo \(5\) |
+| \\(4\\) | \\(n=5\\) | **Excluded** | Two-factor squarefree descent leaves two branches, both excluded by the audited quartic and 2-isogeny descent |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
 | \(11\) | \(n=61\) | Open after audit | Exact simultaneous-Pythagorean system; local condition \(399\mid ab\) |
 
@@ -138,26 +138,29 @@ The positive same-parity factor pairs of \(16\) are \((2,8)\) and \((4,4)\). The
 \]
 Since a cuboid requires \(n>4\), the only feasible exceptional denominator is \(n=5\). Hence every \(4/n\) with \(n\geq5\), \(n\ne5\), is excluded by the opposite face diagonal alone.
 
-### 4.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+### 4.2 The exceptional denominator \(n=5\): excluded
 
-The former M-211 argument is withdrawn. Its first reduction asserts that \(5\nmid k\), because \(b^2+c^2\equiv0\pmod5\) would force \(5\mid b,c\) when \(5\mid k\). That implication is false: \(-1\) is a square modulo \(5\), since \(2^2\equiv-1\pmod5\). Nonzero solutions to \(b^2+c^2\equiv0\pmod5\) exist.
+The former M-211 proof was invalid because it incorrectly claimed that \(-1\) is a nonsquare modulo \(5\). That original argument remains withdrawn. The theorem is now proved by a different, complete branch analysis.
 
-A fresh exact factorization audit starts from the reversible system
+Starting from
 \[
-a^2+b^2=H^2,\quad M^2=25a^2+16b^2,\quad N^2=16a^2+25b^2.
+a^2+b^2=H^2,\quad M^2=25a^2+16b^2,\quad N^2=16a^2+25b^2,
 \]
-Writing \(b=2c\), the two factorizations give squarefree parameters \(d,d'\mid15\):
+factor both weighted-square identities. Their common squarefree parts \(d,d'\) divide \(15\), and the modulo-\(16\) comparison and coprimality leave six pairs. A modulo-\(3\) argument eliminates \((1,1)\); the three pairs with \(3\mid d\) are impossible because \(5H=d(x^2+y^2)\) forces \(3\mid H\), contrary to primitivity of \(a^2+b^2=H^2\). Thus only
 \[
-5H=d(x^2+y^2),\quad b=2dxy/3;\qquad
-10H=d'(u^2+v^2),\quad a=d'uv/3,
+(d,d')=(1,5)\quad\text{or}\quad(5,1)
 \]
-where \(x,y\) have opposite parity, \(u,v\) are odd, and the displayed quotients are integral. Modulo \(16\), coprimality, and a modulo-\(3\) argument leave five branches:
-\[
-(d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
-\]
-A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) excludes the four branches with exactly one of \(a,b\) divisible by \(5\). The sole remaining branch is \((d,d')=(3,3)\), in which \(a=uv\), \(b=2xy\), and \(5\mid H\). The quartic descent does not cover this \(5\mid H\) branch. Full derivation and audit: [4/5 factorization audit](FIXED_RATIO_4_5_FACTOR_AUDIT.md).
+remain.
 
-**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case remains open. The former quartic has not been shown to cover all six branches.
+In these two cases exactly one of \(a,b\) is divisible by \(5\), and \(5\nmid H\). The two other face diagonals then give two primitive Pythagorean triples with common hypotenuse \(H\). Euclid parametrization in both parity cases yields
+\[
+q^2=25p^4+14p^2+25,\qquad p>1.
+\]
+A hand-checked 2-isogeny descent on \(E:y^2=x(x-64)(x+36)\) proves rank zero and determines all eight rational points; the inverse quartic parameter is only \(0,\pm1\), never \(p>1\). This contradiction excludes both surviving branches.
+
+Full proof, residue audits, point counts, and rational-point substitutions: [4/5 factorization and elliptic descent](FIXED_RATIO_4_5_FACTOR_AUDIT.md). The old M-211 argument remains annotated as withdrawn; the present proof is independent of its invalid first step.
+
+**Status:** \(4/5\) is excluded. Together with §4.1, every feasible ratio \(4/n\) is now excluded.
 ## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
 
 ### 5.1 The elementary denominator reduction
