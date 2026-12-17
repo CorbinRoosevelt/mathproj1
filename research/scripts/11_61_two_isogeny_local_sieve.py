@@ -3,7 +3,7 @@
 
 This does NOT compute the actual descent images or ranks. It produces
 supersets for the two alpha-images by checking necessary projective
-solubility modulo every prime p <= 199. The resulting rank bounds are
+solubility modulo p^2 for every prime p <= 199. The resulting rank bounds are
 therefore upper bounds, using the standard 2-isogeny rank formula.
 
 For E: y^2 = x^3 + A*x^2 + B*x, the descent covering for a squareclass d
@@ -43,6 +43,36 @@ def projective_local_solubility(d, A, B, p):
     return d % p in squares
 
 
+def projective_local_solubility_prime_power(d, A, B, p, exponent=2):
+    """Necessary test on P^1(Z/p^e), using primitive projective pairs.
+
+    If V is a unit, scale to (U:V)=(u:1). Otherwise U is a unit,
+    scale to (1:p*s). These two charts cover every primitive pair.
+    """
+    modulus = p ** exponent
+    squares = {n * n % modulus for n in range(modulus)}
+    b_over_d = B // d
+
+    # V is a unit: normalize V=1.
+    for u in range(modulus):
+        rhs = (
+            d * pow(u, 4, modulus)
+            + A * pow(u, 2, modulus)
+            + b_over_d
+        ) % modulus
+        if rhs in squares:
+            return True
+
+    # V is divisible by p, so primitivity forces U to be a unit.
+    # Normalize U=1 and write V=p*s, with s modulo p^(e-1).
+    for s in range(p ** (exponent - 1)):
+        v = p * s
+        rhs = (d + A * v * v + b_over_d * pow(v, 4, modulus)) % modulus
+        if rhs in squares:
+            return True
+    return False
+
+
 def surviving_classes(A, B, support, positive_only=False):
     candidates = signed_squarefree_divisors(support)
     if positive_only:
@@ -52,7 +82,8 @@ def surviving_classes(A, B, support, positive_only=False):
     ps = primes_upto(199)
     return [
         d for d in candidates
-        if all(projective_local_solubility(d, A, B, p) for p in ps)
+        if all(projective_local_solubility_prime_power(d, A, B, p, 2)
+               for p in ps)
     ]
 
 
