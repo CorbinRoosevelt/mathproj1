@@ -661,7 +661,7 @@ The Stoll Prym route now has an exact field screen for all 90 genus-one models a
 
 ## Fixed ratio 5/13 — explicit point on the discriminant quartic
 
-The rank-one auxiliary quartic (D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)) now has an explicit non-torsion rational point, with a reduction-based non-torsion certificate. The point lies outside the required interval (0<\rho<32), so it is a structural milestone rather than an impossibility proof. See [the derivation](research/5_13_D0_EXPLICIT_NONTORSION_POINT.md) and [exact script](research/scripts/5_13_D0_explicit_nontorsion_point.py).
+The rank-one auxiliary quartic \(D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)\) is birational to \(G:y^2=(x-6305)(x+3104)(x-2080)\), with \(0<\rho<32\) equivalent to \(x>12610\). An explicit non-torsion point and an in-interval multiple rejected modulo 43 by the other square condition are certified. D0 alone has infinitely many points in the interval. See [the derivation](research/5_13_D0_EXPLICIT_NONTORSION_POINT.md) and [the exact X9 identification](research/5_13_X9_RHO_FIBER_PRODUCT_MODEL.md).
 
 
 ## Fixed ratio 5/13 — simultaneous square conditions give the full X9
