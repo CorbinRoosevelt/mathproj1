@@ -1426,3 +1426,8 @@ Added [dual-isogeny local analysis](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALY
 ## Fixed ratio 11/61 — exact isogeny Selmer calculation (2026-12-16)
 
 The (E_H) first-isogeny Selmer group has now been computed exactly: it has 32 classes, all locally soluble everywhere. Exhaustive (p^2) checks over all 128 signed squarefree divisors at the seven bad primes eliminate every other class; explicit Hensel witnesses, 2-adic square witnesses, and the Hasse bound at good primes certify local solubility of all survivors. The dual-isogeny Selmer group is exactly trivial. Thus (1le r(E_H)le3); the remaining issue is global rational solubility of the three nontrivial coset representatives, not further local testing. The exact certificate is [here](scripts/11_61_eh_exact_selmer_local.py), with the full derivation in [the fixed-ratio companion](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
+
+
+## Fixed ratio 11/61 — higher 2-power descent prepared (2026-12-16)
+
+A Magma driver has been added to run `TwoPowerIsogenyDescentRankBound` on all three rational 2-torsion kernels of (E_H). This is a prepared, unexecuted computation; Magma is unavailable in the current environment. No new rank bound is claimed. The exact established interval remains (1\le r(E_H)\le3), with the three global Kummer cosets unresolved. See [the driver](scripts/11_61_eh_higher_2power_magma.m) and [journal Entry 17](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
