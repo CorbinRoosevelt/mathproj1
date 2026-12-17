@@ -1,6 +1,6 @@
-# Additional quotient factors and a stronger rank floor for X9
+# Exact quotient decomposition and rank of the full genus-nine cover
 
-This note refines the genus-five factor in the rho-model decomposition of \(X_9\). It does **not** classify rational points or prove 5/13 impossible.
+This note records the exact quotient decomposition used in the final 5/13 proof. The full impossibility argument is in [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
 ## 1. Split the genus-five quotient
 
@@ -23,7 +23,7 @@ of genus three. Kani--Rosen gives
 J(C_{5,\rho})\sim_{\mathbb Q}J(G_2)\times J(G_3).
 \]
 
-## 2. The genus-two factor has rank three
+## 2. Exact rank of the genus-two factor G2
 
 Put \(a=5184,b=18720,c=27268\). The reciprocal involution
 \[
@@ -45,76 +45,65 @@ The composition of the reciprocal involution with the hyperelliptic involution h
 w_-^2=(s-2a)(s-c)((s-2a)^2+b^2),
 \qquad s=t+\frac{a^2}{t}.
 \]
-Writing \(u=s-2a\), then \(X=-1/u\), \(Y=w_-/u^2\), and applying the exact scaling/translation gives
-\[
-E_-:\quad y^2=x^3-41472x^2+780420096x.
-\]
-This is precisely the rank-one elliptic factor \(E_+\) from the earlier \(C_2\) decomposition (see [the exact factor note](5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md)). Hence
+It is Q-isomorphic to the rank-one elliptic factor \(E_+\) from the earlier \(C_2\) decomposition (see [the exact factor note](5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md)). Thus
 \[
 \boxed{\operatorname{rank}J(G_2)(\mathbb Q)=2+1=3.}
 \]
 
-## 3. The genus-three factor has an elliptic quotient of positive rank
+## 3. Exact rank of the genus-three factor G3
 
-The curve
+The reciprocal involution
 \[
-G_3:\quad v^2=tQ(t)R(t)
+(t,v)\mapsto(a^2/t,a^4v/t^4)
 \]
-has reciprocal involution
+has quotient
 \[
-(t,v)\mapsto(a^2/t,a^4v/t^4).
+E_3:\quad y^2=x^3+33800x^2+636048400x.
 \]
-Its invariant functions are
-\[
-s=t+\frac{a^2}{t},\qquad w=\frac{v}{t^2}.
-\]
-Using
-\[
-Q(t)=t^2((s-2a)^2+b^2),\qquad R(t)=t(s-c),
-\]
-the quotient is
-\[
-w^2=(s-c)((s-2a)^2+b^2).
-\]
-Set \(X=s-2a\) and \(x=X-16900\). The elliptic quotient is
-\[
-\boxed{E_3:\quad y^2=x^3+33800x^2+636048400x.}
-\]
-It has the rational point
-\[
-P=(624260,506797200).
-\]
-An exact 2-isogeny descent gives \(\operatorname{rank}E_3(\mathbb Q)=1\): the first Kummer image is \(\{1,65\}\), and the dual image is \(\{1,-1,65,-65\}\), with the 97-adic obstruction needed in the dual descent. The good reductions satisfy
-\[
-\#E_3(\mathbb F_7)=4,\quad
-\#E_3(\mathbb F_{11})=8,\quad
-\#E_3(\mathbb F_{17})=20,\quad
-\#E_3(\mathbb F_{19})=28.
-\]
-For each of these four primes, the gcd of the other three group orders is \(4\). Prime-to-\(p\) injectivity therefore bounds the rational torsion order by \(4\). But \(P\bmod11\) has order \(8\), so \(P\) is non-torsion. Consequently \(\operatorname{rank}J(G_3)(\mathbb Q)\ge1\), with the elliptic quotient's rank now exact.
-The exact quotient identities, point count, and modular group addition are checked in [the script](scripts/5_13_G3_elliptic_quotient.py).
+An exact 2-isogeny descent gives \(\operatorname{rank}E_3(\mathbb Q)=1\). Its first Kummer image is \(\{1,65\}\), and its dual image is \(\{1,-1,65,-65\}\); the 97-adic local obstruction is needed in the dual descent. The exact script is [here](scripts/5_13_G3_elliptic_quotient.py).
 
-## 4. Updated lower bound for the full genus-nine cover
-
-The previous rho-model decomposition is
+The other quotient, by the composition with the hyperelliptic involution, is the genus-two curve
 \[
-J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
+H:\quad \omega^2=X(X+20736)(X-16900)(X^2+18720^2).
 \]
-We already have
+This curve has two commuting elliptic quotient maps, both Q-isomorphic to
+\[
+E_H:\quad y^2=x(x-25)(x+144).
+\]
+The exact 2-isogeny descent gives \(\operatorname{rank}E_H(\mathbb Q)=0\). The two quotient x-coordinates are related by
+\[
+x_-=\frac{169}{25}x_+-144.
+\]
+Using \(E_H(\mathbb Q)\) exactly, this determines
+\[
+H(\mathbb Q)=\{(-20736,0),(0,0),(16900,0),\infty\}.
+\]
+The local descent, torsion enumeration, and rational-point argument are checked in [the final exact script](scripts/5_13_H2_rankzero_and_G3_points.py) and proved in [the impossibility note](../FIXED_RATIO_5_13_IMPOSSIBILITY.md).
+
+Since \(J(G_3)\sim E_3\times J(H)\), it follows that
+\[
+\boxed{\operatorname{rank}J(G_3)(\mathbb Q)=1.}
+\]
+
+## 4. Exact rank of the genus-nine cover
+
+The rho-model decomposition is
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}),
+\]
+with
 \[
 \operatorname{rank}J(D)=4,\qquad
 \operatorname{rank}J(D_0)=1.
 \]
-The new decomposition gives
+From the two genus-five quotients,
 \[
 \operatorname{rank}J(C_{5,\rho})
 =\operatorname{rank}J(G_2)+\operatorname{rank}J(G_3)
-\ge3+1=4.
+=3+1=4.
 \]
 Therefore
 \[
-\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge4+1+4=9.}
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)=4+1+4=9.}
 \]
-Since \(g(X_9)=9\), ordinary Chabauty on \(X_9\) is not available from this rank bound. This explains why the rational-point problem is not yielding to a straightforward genus-nine Chabauty computation.
-
-The 5/13 case remains open. The missing step is still the rational-point/lifting analysis on \(G_2\) in \(0<t<1024\), together with the original primitive conditions.
+This equals \(g(X_9)=9\), so ordinary Chabauty on the full genus-nine curve is unavailable. The 5/13 impossibility proof instead uses the rank-zero genus-two quotient \(H\) and its two elliptic maps.
