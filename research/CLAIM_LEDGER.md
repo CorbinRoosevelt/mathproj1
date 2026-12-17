@@ -49,11 +49,11 @@ The two factorizations yield squarefree parameters \(e,e'\in\{1,5\}\). Modulo \(
 
 **Evidence.** Full two-branch derivation and descent: [M-215 proof](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The arithmetic branch identities, local residue exclusions, point counts, and rational-point substitutions were independently checked and recorded in [the research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
-## M-216 — fixed edge/body-diagonal ratio 5/13 (open)
+## M-216 — fixed edge/body-diagonal ratio 5/13 (proved impossible)
 
 **Target.** No perfect cuboid has edge-to-space-diagonal ratio \(5/13\).
 
-**Status:** open. This is a research target, not a proved exclusion.
+**Status:** hand_proof_in_scope. The final obstruction is M-223 and is proved in [the complete note](../FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
 **Exact reduction.** A reversible reduction gives
 \[
@@ -80,7 +80,7 @@ Its rational torsion has order \(8\), and a 2-isogeny descent plus an explicit n
 
 **Auxiliary elliptic rank.** The genus-one quartic D0: z0^2=(rho^2-1024)(rho^2-26244) maps by degree two to E_D: y^2=x(x-1024)(x-26244). An exact 2-isogeny descent proves rank Jac(D0)=rank E_D=1; see research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and research/scripts/5_13_c5_discriminant_elliptic_descent.py. This does not determine D0(Q) or the simultaneous cover.
 
-**Remaining gap.** Determine the rational points on the simultaneous D,D0 cover in 0<rho<32; then test lifts to C5 and X9. The ranks/points on J(C3), J(C5), and X9, and the original primitive gcd and forced-support conditions, remain unresolved. No existence or nonexistence result for ratio 5/13 is established.
+**Final closure.** The simultaneous D,D0 conditions produce (G_3:v^2=tQ(t)R(t)) with (0<t<1024). Its genus-two quotient (H) has only four rational points, determined by two elliptic quotient maps to (E_H:y^2=x(x-25)(x+144)). Exact 2-isogeny descent gives (operatorname{rank}E_H=0), and the two quotient x-coordinates force (Xin{-20736,0,16900,infty}), contradicting the required (X>16900). Thus the 5/13 case is impossible; see M-223.
 
 **Evidence.** [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [Gaussian/squarefree-cover audit](../FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md), [local cover sieve](../research/scripts/5_13_squarefree_cover_local_sieve.py), [shared-Jacobian audit](../research/scripts/5_13_shared_jacobian_audit.py), [exact rank-one 2-isogeny descent](../research/scripts/5_13_E0_isogeny_descent.py), [full-cover maps and genus-five quotient](../research/5_13_FULL_COVER_E0_AND_GENUS5.md), [exact map verification](../research/scripts/5_13_full_cover_E0_maps.py), [genus-two quotient and elliptic factors](../research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md), [genus-two quotient audit](../research/scripts/5_13_genus2_quotient_audit.py), [exact elliptic-factor 2-isogeny descent](../research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md), [2-isogeny descent script](../research/scripts/5_13_elliptic_factor_2isogeny_descent.py), [square-coordinate descent](../research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md), [square-coordinate script](../research/scripts/5_13_c2_square_numerator_descent.py), [D0 rank-one descent](../research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md), [D0 descent script](../research/scripts/5_13_c5_discriminant_elliptic_descent.py), and [research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
 
@@ -393,7 +393,7 @@ x=(\rho^2-13634+z_0)/2,\ y=-x\rho,\ W=x^2z.
 \]
 The proof is the pair of identities \(f=x^2\tau\), \(H=x^4Q(\tau)\), where \(\tau=x+c/x+13634=\rho^2\). The D0 equation is exactly the quadratic discriminant needed for rational x.
 
-**Scope.** The original positive region is (0<\rho<32,z>0,z_0<0), equivalently (-9409<x<-6305,y>0,W>0). This does not prove nonexistence; the rational points in that region and the primitive gcd/forced-support conditions remain unresolved.
+**Scope.** The original positive region is (0<\rho<32,z>0,z_0<0), equivalently (-9409<x<-6305,y>0,W>0). The rational points in this region are now excluded by the genus-two quotient proof in M-223; the primitive gcd/forced-support conditions are therefore moot for this fixed-ratio case.
 
 **Evidence.** [Full derivation](../5_13_X9_RHO_FIBER_PRODUCT_MODEL.md); [exact map audit](../scripts/5_13_X9_rho_fiber_product_map.py).
 
