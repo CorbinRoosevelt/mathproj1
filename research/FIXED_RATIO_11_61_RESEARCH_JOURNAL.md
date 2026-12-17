@@ -191,3 +191,88 @@ The earlier genus-5 and five-quotient assertions are no longer merely explorator
 **Errors corrected:** the previous journal had treated smoothness and the quotient curves as requiring audit; the audit is now complete. No rank or rational-point classification is claimed.
 
 **Next concrete task:** derive exact Weierstrass models for the five elliptic quotients from the binary quartics, keeping track of twists and chosen rational basepoints. Then determine their rational points using a reproducible descent or certified software. Only after that should the common-lift compatibility be attacked.
+
+
+## Entry 3 — 2026-12-16: derive the three elliptic Jacobians and test for trivial quotients
+
+### Target
+
+Turn the five pencil determinants from Entry 2 into explicit elliptic Jacobian models, and test whether any quotient is immediately rank zero. The intended value is to identify the actual arithmetic objects and falsify an overly optimistic rank-zero strategy early.
+
+### Jacobian models (proved from binary-quartic invariants)
+
+For a binary quartic
+[
+f(s,t)=A s^4+B s^3t+C s^2t^2+D st^3+E t^4,
+]
+use the standard invariants
+[
+I=12AE-3BD+C^2,qquad
+J=72ACE+9BCD-27AD^2-27B^2E-2C^3.
+]
+Its Jacobian has Weierstrass model
+[
+y^2=x^3-27Ix-27J.
+]
+Applying this to the determinant quartics in Entry 2 (dividing out the square factor (3600=60^2) for (D_a,D_b)) and factoring the resulting cubics gives only three distinct Jacobians:
+[
+E_{ab}:quad y^2=x(x-121)(x+3721),
+]
+for (D_a,D_b);
+[
+E_H:quad y^2=x(x-14641)(x+13831200),
+]
+for (D_H);
+[
+E_{MN}:quad y^2=x(x-121)(x+3600),
+]
+for (D_M,D_N).
+The coincidence of the two Jacobians in each indicated pair follows from equality of their quartic invariants (I,J), not from an assertion that the quotient curves themselves are identical.
+
+### Nontrivial rational points on two Jacobians (proved)
+
+On (E_{ab}), the point
+[
+(x,y)=(671,40260)
+]
+satisfies the equation. Translating (x=z-1200) gives the integral short model
+[
+y^2=z^3-4770241z+3996289200,
+]
+and the point becomes ((z,y)=(1871,40260)). For this short model,
+[
+4A^3+27B^2=-2992297720423150084.
+]
+The square (40260^2=1620867600) does not divide the absolute value of this integer (remainder (866263684)). By Lutz–Nagell, the point is not torsion. Thus (E_{ab}(mathbb Q)) has positive rank.
+
+On (E_{MN}), the point
+[
+(x,y)=(605,35090)
+]
+satisfies the equation. The integral change (X=9x+10437, Y=27y) gives the short model
+[
+Y^2=X^3-362076507X+2642079980106,
+]
+and the point becomes ((X,Y)=(15882,947430)). Here
+[
+4A^3+27B^2=-1396208053837040384160000,
+]
+and (947430^2=897623604900) does not divide its absolute value (remainder (458951427000)). Lutz–Nagell again proves the point is non-torsion. Thus (E_{MN}(mathbb Q)) has positive rank.
+
+These rank lower bounds are exact. They do **not** determine the full ranks or the rational points of the genus-one quotient curves.
+
+### Strategic consequence
+
+A simplistic strategy of hoping that the quotient Jacobians all have rank zero is already false: two of the three distinct Jacobians have positive rank. The genus-five problem is therefore not likely to collapse merely by showing that each quotient has only its visible boundary points.
+
+The common-lift condition remains the central issue. The degree-two maps (C	o D_i) impose square conditions on the omitted coordinates; arbitrary rational points on (D_i), even infinitely many, need not lift to (C(mathbb Q)).
+
+### Closeout
+
+**Proved this session:** exact three Weierstrass models for the five quotient Jacobians; (E_{ab}) and (E_{MN}) each have a verified non-torsion rational point and hence positive rank.
+
+**Exploratory / unresolved:** rank of (E_H); full ranks and rational-point sets of all three Jacobians; explicit covering maps and common-lift conditions; exclusion of positive points on (C).
+
+**Errors corrected:** a rank-zero quotient shortcut cannot work for all five quotients, since two distinct quotient Jacobians provably have positive rank.
+
+**Next concrete task:** derive explicit maps from (C) to the three Jacobians and write the square-class conditions for lifting rational points. Then determine whether a 2-covering or simultaneous descent can make the compatibility obstruction finite and certifiable.
