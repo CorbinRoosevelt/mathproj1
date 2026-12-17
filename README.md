@@ -37,6 +37,7 @@ The opposite-face square condition excludes every feasible reduced ratio 5/n exc
 - [Shared Jacobian and torsion arithmetic audit](research/scripts/5_13_shared_jacobian_audit.py)
 - [Exact 2-isogeny descent and rank-one point](research/scripts/5_13_E0_isogeny_descent.py)
 - [Finite local residue screen through 500](research/scripts/5_13_local_residue_screen.py)
+- [Exact full-cover maps and corrected genus-five quotient](research/5_13_FULL_COVER_E0_AND_GENUS5.md) — all sixteen maps to E0, common Kummer functions, positive interval, the omitted Pythagorean quartic, and the universal C3/C5/X9 models; verified by [standard-library script](research/scripts/5_13_full_cover_E0_maps.py).
 - [Central fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
