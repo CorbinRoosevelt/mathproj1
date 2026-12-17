@@ -649,3 +649,6 @@ A concrete second genus-five covering model over Q(sqrt(3842)) has now been cons
 
 
 The next 5/13 branch now follows Stoll's full Prym covering collection rather than only the earlier GJ Case-2 family. The five quotient elliptic curves reduce to three Q-isomorphism classes; see the research catalog for exact models and the next Selmer/Kummer tasks.
+
+
+The Stoll Prym route now has an exact field screen for all 90 genus-one models and exact quartics/Jacobians for the 22 rational-field models. See the research catalog for scripts and the journal for the discriminant distribution.
