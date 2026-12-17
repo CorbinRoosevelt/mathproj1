@@ -1227,3 +1227,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — literature-guided genus-five fiber-product route
 - [Fiber-product and literature route](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md) — exact birational model as a fiber product of two coprime quartics, quadratic factorizations over Q(i), exact binary-quartic Jacobian invariants, and an adapted covering-collection / elliptic-Chabauty plan. No rank or nonexistence claim.
 - [Exact standard-library audit](scripts/5_13_genus5_fiber_product_audit.py) — verifies both quartic factorizations and all four binary-quartic invariant calculations over Gaussian rationals.
+
+
+- [All nine exact root pairings](scripts/5_13_genus5_all_root_pairings.py) — exact Gaussian-rational enumeration of the three pairings for each monic quartic; records the eight Q(i) combinations and identifies the four combinations whose auxiliary Jacobians all descend to Q. No rank calculation.
