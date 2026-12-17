@@ -3178,3 +3178,201 @@ This contradicts \(X>16900\).
 The exact proof and script are FIXED_RATIO_5_13_IMPOSSIBILITY.md and research/scripts/5_13_H2_rankzero_and_G3_points.py. This closes the 5/13 exception left by the elementary square-gap argument for numerator 5.
 
 The quotient decomposition also upgrades the full genus-nine Jacobian calculation to exact rank 9: \(J(G_2)\) has rank 3, \(J(G_3)\) has rank 1 because \(J(H)\) has rank 0, and hence \(J(X_9)\) has rank \(4+1+4=9\).
+
+
+## Entry 64 — 2026-12-17: factor-gcd descent forces \(11\mid ab\)
+
+### Target
+
+Use the two factorizations
+\[
+M^2-(11H)^2=3600a^2,\qquad
+N^2-(11H)^2=3600b^2
+\]
+to obtain a global divisibility restriction from their gcds.
+
+### Gcd classification (proved)
+
+After swapping the primitive Pythagorean legs, take \(a\) odd and \(b\) even. Put
+\[
+X_\pm=(M\pm11H)/2,\qquad Y_\pm=(N\pm11H)/2.
+\]
+Then \(X_-X_+=900a^2\), \(Y_-Y_+=900b^2\), and both factor differences equal \(11H\).
+
+For \(g_a=\gcd(X_-,X_+)\), any prime divisor must be 5 or 11: primes 2 and 3 are excluded because \(H\) is odd and \(3\nmid H\); every other prime would divide both \(a,H\), hence \(b\). Neither 5 nor 11 can occur to exponent two, by taking valuations in the difference-of-squares identity and using \(\gcd(a,b)=1\). The exact characterizations are
+\[
+5\mid g_a\iff5\mid H,\qquad 11\mid g_a\iff11\mid a.
+\]
+For \(g_b=\gcd(Y_-,Y_+)\), the corresponding statements are
+\[
+5\mid g_b\iff5\mid H,\qquad 11\mid g_b\iff11\mid b.
+\]
+Thus both gcds belong to \(\{1,5,11,55\}\); their 5-parts agree, and at most one has an 11-factor.
+
+After removing each gcd, the two coprime factors in each pair have square product, hence are themselves squares. This yields positive integers \(x,y,u,v\) with
+\[
+X_-=g_ax^2,\ X_+=g_ay^2,\quad
+Y_-=g_bu^2,\ Y_+=g_bv^2,
+\]
+and
+\[
+g_a xy=30a,\quad g_buv=30b,\quad
+g_a(y^2-x^2)=11H=g_b(v^2-u^2).
+\]
+
+### Conditional parity obstruction (proved)
+
+If \(11\nmid ab\), then \(g_a=g_b=d\in\{1,5\}\), so
+\[
+y^2-x^2=v^2-u^2.
+\]
+Because \(a\) is odd, \(v_2(xy)=1\), forcing \(y^2-x^2\equiv3\) or \(5\pmod8\). Because \(b\) is even, \(v_2(uv)\ge2\), forcing \(v^2-u^2\equiv1\) or \(7\pmod8\). Contradiction.
+
+Therefore every positive solution of (R) must satisfy
+\[
+\boxed{11\mid ab}.
+\]
+Together with the earlier local support condition \(399\mid ab\), every solution would satisfy \(4389\mid ab\).
+
+### Scope and next task
+
+The exceptional branches remain:
+- \(11\mid a\): \(g_a=11d,g_b=d\), and \(v^2-u^2=11(y^2-x^2)\);
+- \(11\mid b\): \(g_a=d,g_b=11d\), and \(y^2-x^2=11(v^2-u^2)\),
+where \(d\in\{1,5\}\).
+
+Their modulo-8 conditions are compatible, so this session does not close \(11/61\). The earlier false parity proof remains withdrawn. The new proof and exact residue audit are in FIXED_RATIO_11_61_FACTOR_DESCENT.md and research/scripts/11_61_factor_descent_audit.py.
+
+**Proved this session:** exact gcd classification; square extraction after dividing the gcds; \(11\mid ab\); and \(4389\mid ab\).
+
+**Exploratory / unresolved:** the two branches with exactly one of \(a,b\) divisible by 11; global nonexistence.
+
+**Errors corrected:** an initial attempted mod-8 conclusion incorrectly assumed the two gcds always agree. The prime 11 is an exceptional common factor in exactly one gcd when it divides the corresponding leg; that case is now explicitly retained.
+
+**Next concrete task:** analyze the \(11\mid a\) and \(11\mid b\) branches using their exact relations and the forced support \(399\mid ab\). Do not claim closure until both branches are eliminated.
+
+
+## Entry 65 — 2026-12-17: refine the two exceptional branches using \(H\equiv1\pmod4\)
+
+Every prime divisor of the hypotenuse \(H\) of a primitive Pythagorean triple is \(1\pmod4\): a prime \(p\equiv3\pmod4\) dividing \(H\) would divide both legs. Hence \(H\equiv1\pmod4\).
+
+Also, the even leg \(b\) is divisible by 4, so the factorization relation \(g_buv=30b\) gives \(v_2(uv)\ge3\), strengthening the earlier \(v_2(uv)\ge2\).
+
+These facts fix the parity orientation in the remaining branches:
+
+- If \(11\mid a\), then \(H=d(y^2-x^2)\), with \(d\in\{1,5\}\equiv1\pmod4\). Since \(v_2(xy)=1\), the condition \(H\equiv1\pmod4\) forces \(x\) even. Then \(y^2-x^2\equiv5\pmod8\), so \(v^2-u^2\equiv7\pmod8\), forcing \(v\) even; in fact \(8\mid v\).
+- If \(11\mid b\), then \(H=d(v^2-u^2)\). Since \(v_2(uv)\ge3\), \(H\equiv1\pmod4\) forces \(u\) even. Then \(v^2-u^2\equiv1\pmod8\), so \(y^2-x^2\equiv3\pmod8\), forcing \(y\) even.
+
+The audit script now uses the stronger divisibility-by-eight condition for the even member of \(u,v\). This refines the unresolved branches but does not eliminate them.
+
+**Proved:** \(H\equiv1\pmod4\), \(4\mid b\), and the stated even-variable orientations in each exceptional branch.
+
+**Unresolved:** the global arithmetic of either \(11\)-divisible branch.
+
+**Next task:** retain these parity orientations while deriving a smaller quotient or a local/global descent for the remaining branch equations.
+
+
+## Entry 66 — 2026-12-17: explicit quotient Kummer maps and known-orbit images
+
+### Target
+
+Carry out the next Stoll-method dependency: derive the five quotient Kummer maps explicitly, compute the Kummer images of the two known sign-orbits, and obtain exact local images at good primes. This does not yet compute \(H_0\) or \(H'_0\).
+
+### Construction (proved)
+
+For the diagonal curve in coordinates \((a,b,H,M,N)\), the nullspace of the \(3\times5\) diagonal coefficient matrix is generated by
+\[
+V=(0,1,1,121,3721),\qquad W=(1,0,1,3721,121).
+\]
+For each pair \(i,j\), the conic \(Q_{ij}\) obtained by eliminating \(u_i,u_j\) has diagonal coefficients given by the cyclic \(2\times2\) minors of the corresponding columns \((V_k,W_k)\). Its ten exact equations are recorded in FIXED_RATIO_11_61_KUMMER_MAPS.md.
+
+For a rational point \(R_{ij}\in Q_{ij}(\mathbb Q)\), let \(\ell_{ij}\) be the tangent line at \(R_{ij}\). On \(F_i=C/\langle\sigma_i\rangle\), the divisor of \(\ell_{ij}/\ell_{ik}\) is \(2(D_{ij}-D_{ik})\), where \(D_{ij}\) is the degree-two fiber over \(R_{ij}\). These divisor classes are the three nonzero points of \(E_i[2]\). Normalizing at \(P_0\) gives explicit Kummer functions. The derivation follows Stoll, *Diagonal genus 5 curves...*, arXiv:1711.00500, §2.
+
+### Exact orbit images (proved)
+
+Using exact rational tangent points and squareclass arithmetic, the \(P_0\)-orbit image is exactly
+\[
+H_1=\langle\delta(\sigma_M P_0),\delta(\sigma_N P_0)\rangle\cong(\mathbb Z/2)^2.
+\]
+The \(P_1\)-orbit image is one distinct coset \(\delta(P_1)+H_1\). Thus the combined known-orbit image has eight elements and \(\mathbb F_2\)-rank three. The complete five-quotient Kummer table is in the new note.
+
+### Exact local images (proved)
+
+The curve has good reduction at \(p=7,19\), since none of the ten maximal minors vanishes modulo either prime. Exhaustive enumeration via \([a:b]\in\mathbb P^1(\mathbb F_p)\) gives exactly 16 points on \(C(\mathbb F_p)\) at each prime, and they are precisely the reductions of the two known sign-orbits. Choosing rational tangent points whose lines avoid every residue point makes all Kummer functions units there. The local Kummer image is therefore exactly eight classes at each prime: four from each known orbit, in two distinct cosets.
+
+### Files and audit
+
+Added FIXED_RATIO_11_61_KUMMER_MAPS.md and research/scripts/11_61_kummer_maps.py. The script uses only the Python standard library and checks all conic/tangent identities, rational squareclasses, the \(H_1\) span and \(P_1\)-coset, good reduction, all \(\mathbb F_7\) and \(\mathbb F_{19}\) points, and local Kummer image sizes. It was run successfully in the current session.
+
+**Proved this session:** explicit Kummer functions for the five quotient maps; exact \(H_1\) and the \(P_1\)-coset; and exact local Kummer images at 7 and 19.
+
+**Unresolved:** the five quotient 2-Selmer groups, the compatible global upper bound \(H_0\), the intersection \(H'_0\), and the rational-point classification. The local results do not prove that the two known orbits exhaust \(C(\mathbb Q)\).
+
+**Errors corrected:** none. No Magma was used.
+
+**Next concrete task:** compute exact 2-Selmer upper bounds for the three distinct quotient elliptic curves \(E_0,E_2,E_3\), using their full rational 2-torsion and auditable local covering tests; then assemble the isogeny-compatible \(H_0\) and determine \(H'_0/H_1\).
+
+
+## Entry 67 — 2026-12-17: product Selmer-superset sieve determines the Kummer image
+
+### Target
+
+Use the explicit quotient Kummer functions to bound the global product Kummer image without first computing the exact five 2-Selmer groups. The target is to determine the locally surviving Stoll set \(H'_0\), not yet the rational points in each Kummer fiber.
+
+### Quotient 2-descent supersets (proved as upper bounds)
+
+For each of the three distinct elliptic quotients \(E_0,E_2,E_3\), write its full-2-torsion model as
+\[
+E:y^2=(x-e_1)(x-e_2)(x-e_3).
+\]
+Every rational Kummer coordinate \(d_i=[x-e_i]\) is supported on primes dividing
+\[
+g_i=(e_i-e_j)(e_i-e_k),
+\]
+and \(d_1d_2d_3\) is a square. A point on the corresponding 2-covering satisfies
+\[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,\qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+\]
+Any primitive \(p\)-adic solution has \((z_0,z_1)\) primitive, so two projective charts exhaust the possibilities. Exact twisted-square tests modulo fixed powers of every bad prime yield finite supersets of the true 2-Selmer groups:
+\[
+|\mathcal S_{E_0}^{\rm mod}|=16,\quad
+|\mathcal S_{E_2}^{\rm mod}|=32,\quad
+|\mathcal S_{E_3}^{\rm mod}|=8.
+\]
+The script checks group closure as an independent consistency check. These are not asserted to be exact Selmer groups; their superset property is what the proof needs.
+
+### Aligning the Kummer coordinates (proved)
+
+The tangent-line Kummer triples and the standard Weierstrass triples differ by permutations of the three nonzero 2-torsion classes. Requiring all Kummer values from both known rational sign-orbits to lie in the corresponding congruence superset gives a unique permutation for each of \(E_0,\ldots,E_4\). The five permutations are hard-checked in the script.
+
+### Local images and global product sieve (proved)
+
+At the good primes \(7,19,23\), exhaustive finite-field enumeration and tangent functions that are units at every residue point give exact local Kummer image sizes \(8,8,12\), respectively. The full product of the five quotient candidate supersets has size
+\[
+16\cdot16\cdot32\cdot8\cdot8=524288.
+\]
+Intersecting with the three local images reduces the set:
+\[
+524288\xrightarrow{p=7}4096
+\xrightarrow{p=19}32
+\xrightarrow{p=23}8.
+\]
+The final eight product classes are exactly the images of \(A\cdot P_0\) and \(A\cdot P_1\). Since the true isogeny-compatible \(H_0\) is contained in the product of the five quotient 2-Selmer groups, the true \(H'_0\) is contained in this eight-element over-approximation. The known rational points realize all eight, so equality follows:
+\[
+\boxed{\delta(C(\mathbb Q))=H'_0
+=\delta(A\cdot P_0)\cup\delta(A\cdot P_1).}
+\]
+Together with Entry 66, \(H_1\) has order four and \(H'_0/H_1\) has exactly two elements.
+
+### Files and audit
+
+Added FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md and research/scripts/11_61_stoll_selmer_sieve.py. The script imports the Kummer-map routines from research/scripts/11_61_kummer_maps.py and uses only the Python standard library. It checks candidate supports, every local congruence test, the five coordinate permutations, all three local point enumerations and Kummer images, the staged product counts, and exact equality with the eight known orbit images. The script was run successfully in this session; CI is configured to run it.
+
+**Proved this session:** the product Kummer image of \(C(\mathbb Q)\) is exactly the eight classes from the two known sign-orbits; \(H'_0\) is determined and \(H'_0/H_1\) has size two.
+
+**Unresolved:** the rational points in the fibers over those two cosets; the Prym curves/rank bounds; the full rational-point classification; and the 11/61 impossibility claim.
+
+**Errors corrected:** none. No Magma was used.
+
+**Next concrete task:** choose a nonzero \(T\in G=\ker(\varphi)\) with a simple representation \(T=[D_{ij}-D_{kl}]\), construct the two twists for \(\xi=\delta(P_0)\) and \(\xi=\delta(P_1)\), and obtain a certified rank/Chabauty analysis of the associated genus-one Prym quotients.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7bdc580a6af4de7212a57b86582a9e89e125f2ae",
-  "count": 757,
+  "snapshot_commit": "255d1e431661133eaa8aa601c909488decf26c49",
+  "count": 762,
   "entries": [
     {
       "path": "_branch_archive/ccr/.gitignore",
@@ -266,6 +266,12 @@
       "blob_sha": "ba420644fb8b98a9f859e639c395830bd7b810d2",
       "size_bytes": 12747,
       "category": "branch_archive"
+    },
+    {
+      "path": ".github/workflows/11-61-factor-descent-audit.yml",
+      "blob_sha": "65e468b98d5a0adaec7f00fa7181baeb579835cd",
+      "size_bytes": 797,
+      "category": "workflow"
     },
     {
       "path": ".github/workflows/build-research-handoff-pdf.yml",
@@ -1613,8 +1619,20 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "7fa97d5488b2b8cf0876fb0cef771d6b4ca96f61",
-      "size_bytes": 27862,
+      "blob_sha": "785ef82a7dfe49f4418998ddf4556e90ac95c439",
+      "size_bytes": 29122,
+      "category": "research_note"
+    },
+    {
+      "path": "FIXED_RATIO_11_61_FACTOR_DESCENT.md",
+      "blob_sha": "0b124bd4003825140d87c37da050eee8171b228c",
+      "size_bytes": 5994,
+      "category": "research_note"
+    },
+    {
+      "path": "FIXED_RATIO_11_61_KUMMER_MAPS.md",
+      "blob_sha": "02aeb6a4c697026920b344d8d356ace30ded78da",
+      "size_bytes": 9443,
       "category": "research_note"
     },
     {
@@ -1643,8 +1661,8 @@
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "17a7f36bfd6937bef241e4517481bbff08c29a9d",
-      "size_bytes": 20421,
+      "blob_sha": "af591424b18843d0572761fa1ad69b00a7f0cb24",
+      "size_bytes": 20224,
       "category": "research_note"
     },
     {
@@ -3209,8 +3227,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "602cd8c5d3831fcd64777f5edf6f3692b233a673",
-      "size_bytes": 77385,
+      "blob_sha": "ab40290e8f29019dbd2ed985ddad9b5e45ce5523",
+      "size_bytes": 84310,
       "category": "documentation"
     },
     {
@@ -3299,14 +3317,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "62756f0c0dd7f37f5d55b2fc6588b0949ff97711",
-      "size_bytes": 135631,
+      "blob_sha": "ab1eeb5e2e973ebfbdf75a78b018f047571c66b8",
+      "size_bytes": 147323,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "0a2d15bea0427a831383fdc5aaf4c686255bcaf5",
-      "size_bytes": 113988,
+      "blob_sha": "1e28caf9ddea44e0cb28a657e7c4df513c8073a3",
+      "size_bytes": 194994,
       "category": "research"
     },
     {
@@ -3338,6 +3356,18 @@
       "blob_sha": "bda7f6915bdf3ed041967c9fc26571ef95d0c0d3",
       "size_bytes": 2166,
       "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/11_61_factor_descent_audit.py",
+      "blob_sha": "3577e993cfd94f7955336d4dcca779a49b087f05",
+      "size_bytes": 1981,
+      "category": "computational_script"
+    },
+    {
+      "path": "research/scripts/11_61_kummer_maps.py",
+      "blob_sha": "a17092255dae1a547c281f812f78b42f9c64931a",
+      "size_bytes": 12631,
+      "category": "script"
     },
     {
       "path": "research/scripts/11_61_two_isogeny_local_sieve.py",
@@ -3377,8 +3407,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "164adccce64be86e6ed5563068bf0831e196b4d2",
-      "size_bytes": 239925,
+      "blob_sha": "0216f9102b6afab8e9325f00526f226badce9904",
+      "size_bytes": 251266,
       "category": "research_note"
     },
     {

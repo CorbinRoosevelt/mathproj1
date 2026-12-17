@@ -232,56 +232,24 @@ Supporting documents: [2-Selmer proof](research/7_25_TWO_SELMER_DESCENT.md),
 
 ## 7. Numerator \(11\): the exceptional denominator \(61\)
 
-The opposite-face condition is
+The opposite-face condition leaves only \(n=61,m=60\). The exact reversible integer system is
 \[
-m^2=n^2-121,\qquad (n-m)(n+m)=121.
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
 \]
-The factor pair \((1,121)\) gives \((n,m)=(61,60)\). Thus \(11/61\) is the exceptional denominator not excluded by the opposite-face square test.
-
-For this ratio, write the chosen edge and body diagonal as \(11k\) and \(61k\). The opposite face diagonal is \(60k\). Dividing the other two edges by their gcd gives the exact equivalent system
+A factor-gcd descent writes
 \[
-\boxed{
-a^2+b^2=H^2,\quad
-M^2=3721a^2+121b^2,\quad
-N^2=121a^2+3721b^2,\quad
-\gcd(a,b)=1.
-}
+X_\pm=(M\pm11H)/2,\qquad Y_\pm=(N\pm11H)/2.
 \]
-Conversely, every positive solution gives a cuboid with edges \((11H,60a,60b)\), face diagonals \(60H,M,N\), and space diagonal \(61H\).
+It proves that the pairwise gcds have prime support only in \(\{5,11\}\), with each gcd in \(\{1,5,11,55\}\). Their 5-parts agree; the 11-part of the first gcd occurs exactly when \(11\mid a\), and that of the second exactly when \(11\mid b\). Removing these gcds makes all four factors squares.
 
-A direct residue test proves \(3\mid ab\), \(7\mid ab\), and \(19\mid ab\), hence
+If \(11\nmid ab\), the two gcds are equal, and the resulting square variables give incompatible residues modulo 8. Therefore every solution must satisfy
 \[
-\boxed{399\mid ab.}
+\boxed{11\mid ab}.
 \]
-For each \(p\in\{3,7,19\}\), if \(p\nmid ab\), then \(t=a^2b^{-2}\) is a nonzero square and the four quantities
-\[
-t,\quad 1+t,\quad 3721t+121,\quad 121t+3721
-\]
-must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty intersection for each of the three primes; the full sets and calculations are recorded in [the attached derivation](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md). Since \(\gcd(a,b)=1\), the divisibility by each prime is assigned to exactly one leg. This is a necessary condition only.
+Together with the previously proved \(399\mid ab\), this gives \(4389\mid ab\).
 
-The two-isogeny descents on the three elliptic Jacobian factors give
-[
-r(E_{ab})=2,\qquad r(E_{MN})=1,\qquad 1\le r(E_H)\le3,
-]
-and therefore
-[
-7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
-]
-The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation is now an exact Selmer computation, not merely a bounded prime sieve: the first-isogeny Selmer group has order 32 and the dual-isogeny Selmer group order 1. The remaining gap is between these Selmer classes and the global Kummer image (equivalently, the relevant possible (Sha)[phi] classes), so the Mordell–Weil rank of (E_H) is still only bounded between 1 and 3. Full details and reproducible code are in the companion note's §§20–21 and the research journal.
-
-**Status:** the fixed ratio is open. The local condition (399\mid ab) is necessary but is not a contradiction. The previously recorded §7.1 parity proof is withdrawn; its factorization (3721=121\cdot31) was arithmetically false.
-
-
-
-### 7.1 Withdrawn argument
-
-The former elementary parity proof is invalid. It relied on
-\[
-3721=121\cdot31,
-\]
-but \(3721=61^2\), whereas \(121\cdot31=3751\). Thus the asserted divisibility \(11\mid M,N\) and every subsequent step using \(M/11,N/11\) are unsupported. The exact system (R) in §7 remains valid, but it has not been shown to have no positive solutions.
-
-**Correct status:** \(11/61\) is open after the exact reduction and the necessary local condition \(399\mid ab\). The old elliptic/Selmer work is auxiliary and does not settle the integer system.
+**Status:** the fixed ratio remains open. The argument reduces it to the two exceptional branches \(11\mid a\) or \(11\mid b\); their exact square-variable relations are recorded in [the factor-gcd descent note](FIXED_RATIO_11_61_FACTOR_DESCENT.md), with a standard-library residue audit at [the companion script](research/scripts/11_61_factor_descent_audit.py). No impossibility claim is made.
 
 ## 8. Universal simultaneous-Pythagorean reduction
 
@@ -295,7 +263,7 @@ If \(U,V\) are the remaining face diagonals and \(M=sU/g,\ N=sV/g\), the rationa
 \]
 Conversely, every positive integer solution gives a perfect cuboid with edges \((rH,sa,sb)\) and space diagonal \(nH\). Thus this is an exact equivalent system for every exceptional ratio.
 
-The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The \(3/5\) system is now excluded by the audited two-branch elliptic descent in §3.2. The \(4/5,11/61\) systems remain open in this ledger; the \(5/13\) system is now proved impossible in §5; the \(7/25\) entry retains its user-replayed, independently-not-yet-replayed certificate status.
+The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The \(3/5\) system is now excluded by the audited two-branch elliptic descent in §3.2. The \(4/5,11/61\) systems remain open in this ledger; the \(5/13\) system is now proved impossible in §5; the \(7/25\) entry retains its user-replayed, independently-not-yet-replayed certificate status. For \(11/61\), the factor-gcd descent now forces \(4389\mid ab\), and explicit tangent-line Kummer maps determine the known-orbit subgroup \(H_1\) and local images at 7 and 19; see [the Kummer-map note](FIXED_RATIO_11_61_KUMMER_MAPS.md) and [the Stoll-compatible Selmer-superset sieve](FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md). The Kummer image of (C(mathbb Q)) is now determined; the Prym/fiber step remains open.
 
 
 ## 9. How to extend this ledger
