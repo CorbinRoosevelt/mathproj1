@@ -39,6 +39,7 @@ The opposite-face square condition excludes every feasible reduced ratio 5/n exc
 - [Finite local residue screen through 500](research/scripts/5_13_local_residue_screen.py)
 - [Exact full-cover maps and corrected genus-five quotient](research/5_13_FULL_COVER_E0_AND_GENUS5.md) — all sixteen maps to E0, common Kummer functions, positive interval, the omitted Pythagorean quartic, and the universal C3/C5/X9 models; verified by [standard-library script](research/scripts/5_13_full_cover_E0_maps.py).
 - [Genus-two quotient and elliptic factors](research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md) — reduces the positive interval to 0<tau<1024, gives two explicit elliptic quotients, and proves rank(J(C2))>=2; exact checks: [script](research/scripts/5_13_genus2_quotient_audit.py).
+- [Exact 2-isogeny descents for the genus-two factors](research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md) — proves rank(E+)=1, rank(E-)=2, and rank(J(C2))=3; exact residue checks: [script](research/scripts/5_13_elliptic_factor_2isogeny_descent.py).
 - [Central fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
