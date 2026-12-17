@@ -281,8 +281,14 @@ Thus the 4/5 problem has been reduced to this single branch, but it is **not sol
 
 ## 9. Audit status and next target
 
-**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); the squarefree parameters \(d,d'\mid15\); the six-branch necessary condition (5), the 3-adic elimination of (1,1) leaving five branches, and the initial 5-adic analysis (which eliminates none).
+**Proved here:** the exact reversible system (1); both factorizations; the restriction of common odd prime divisors to \(3,5\); squarefree parameters \(d,d'\mid15\); the modulo-\(16\) branch list; the modulo-\(3\) elimination of \((1,1)\); the initial 5-adic analysis; and the exclusion of the four branches with exactly one of \(a,b\) divisible by \(5\), using the fully audited quartic and hand-checked 2-isogeny descent.
 
-**Not proved:** any impossibility result for \(4/5\); elimination of any of the five remaining branches; a complete parametrization by two Pythagorean triples; or validity of the former quartic \(q^2=25p^4+14p^2+25\) for every hypothetical cuboid.
+**Not proved:** impossibility of the remaining \((3,3)\) branch. This branch has \(5\mid H\), so the old quartic reduction does not apply. No global descent for it has yet been found.
 
-**Next concrete task:** analyze the five branches with the divisibility constraints \(3\mid dxy\), \(3\mid d'uv\), \(\gcd(a,b)=1\), and the original Pythagorean identity. Develop a global descent for the remaining ((3,3)) branch, preserving the conditions (a=uv), (b=2xy), (5H=3(x^2+y^2)), (10H=3(u^2+v^2)), and (gcd(a,b)=1).
+**Next concrete task:** develop a global descent for the remaining \((3,3)\) branch, preserving
+\[
+a=uv,\quad b=2xy,\quad
+5H=3(x^2+y^2),\quad 10H=3(u^2+v^2),\quad
+a^2+b^2=H^2,\quad\gcd(a,b)=1.
+\]
+The modulo-\(25\) condition \((u/x)^4\equiv21\pmod{25}\) is soluble and is not an obstruction.
