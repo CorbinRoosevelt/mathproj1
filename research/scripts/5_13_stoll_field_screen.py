@@ -120,8 +120,6 @@ def field_data(d1, d2):
     d1, d2 = squareclass(F(d1)), squareclass(F(d2))
     if d1 == 1 and d2 == 1:
         return 1, (1,), 1
-    if d1 == 1 and d2 == 1:
-        return 1, (1,), 1
     if d1 == 1:
         return 2, (d2,), abs(fundamental_discriminant(d2))
     if d2 == 1 or d1 == d2:
