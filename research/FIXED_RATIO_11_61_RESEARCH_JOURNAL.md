@@ -1253,3 +1253,71 @@ The proof is independent of the elliptic quotient ranks, exact Selmer groups, hi
 **Errors corrected:** earlier entries and the companion note described the fixed-ratio case as open. Those status statements are superseded by this theorem. The old rank interval remains a valid statement about the auxiliary elliptic Jacobian, but it is irrelevant to the now-settled existence question.
 
 **Next concrete task:** audit the proof's reduction from a cuboid to (R) line-by-line, then update the central ledger, status page, and index so the fixed-ratio result is consistently marked proved.
+
+
+## Entry 20 — 2026-12-16: retract the false parity proof and identify the universal exceptional-ratio system
+
+### Audit result: Entry 19 is withdrawn
+
+The claimed factorization
+\[
+3721=121\cdot31
+\]
+in Entry 19 is false:
+\[
+3721=61^2,\qquad 121\cdot31=3751.
+\]
+Consequently, the implication \(11\mid M,N\) is unsupported. The substitutions \(m=M/11,n=N/11\) need not be integral, so the modulo-16 argument does not follow. The exact reduction (R) and the local condition \(399\mid ab\) are unaffected, but the conclusion that \(11/61\) is impossible is retracted. Its status returns to **open**.
+
+### Independent audit: the recorded \(3/5\) proof is also invalid
+
+The \(3/5\) argument in the fixed-ratio ledger asserts that \(-1\) is a quadratic nonresidue modulo \(5\). In fact \(2^2\equiv-1\pmod5\), so \(-1\) is a square modulo \(5\). Thus neither \(5\mid k\Rightarrow5\mid b,c\) nor \(u^2\equiv-C^2\pmod5\Rightarrow5\mid C\) follows. The modulo-5 contradiction is invalid. The opposite-face square-gap argument still excludes every feasible \(3/n\) except \(3/5\), but \(3/5\) itself must be marked **open** absent another proof.
+
+### Universal reduction linking all exceptional ratios
+
+Let \(r,n\) be coprime positive integers, \(n>r\), and suppose \(s^2=n^2-r^2\). Then \((r,s,n)\) is a primitive Pythagorean triple. For a hypothetical cuboid with chosen edge \(rk\) and space diagonal \(nk\), let the other edges be \(B=ga,C=gb\), with \(g=\gcd(B,C)\) and \(\gcd(a,b)=1\). The opposite face gives
+\[
+a^2+b^2=H^2,\qquad H=sk/g\in\mathbb Z.
+\]
+If \(U,V\) are the other two face diagonals and \(M=sU/g,\ N=sV/g\), then
+\[
+M^2=r^2H^2+s^2a^2=n^2a^2+r^2b^2,
+\]
+\[
+N^2=r^2H^2+s^2b^2=r^2a^2+n^2b^2.
+\]
+The quantities \(M,N\) are integers by the rational-square lemma. Conversely, every positive integer solution of
+\[
+\boxed{a^2+b^2=H^2,\quad
+M^2=n^2a^2+r^2b^2,\quad
+N^2=r^2a^2+n^2b^2,\quad
+\gcd(a,b)=1}
+\]
+gives a cuboid with edges \((rH,sa,sb)\) and space diagonal \(nH\). This is the exact common Diophantine core of every exceptional fixed-ratio case.
+
+The currently studied exceptional triples are
+\[
+(3,4,5),\ (4,3,5),\ (5,12,13),\ (7,24,25),\ (11,60,61).
+\]
+Their common structure is therefore not a coincidence: each is a primitive Pythagorean triple, and each remaining question is a simultaneous-square problem on the same three-equation template.
+
+### What the existing proofs do and do not teach
+
+1. The square-gap factorization \((n-s)(n+s)=r^2\) is a complete first filter. For prime odd \(r\), its only feasible exceptional denominator is \(n=(r^2+1)/2\), with \(s=(r^2-1)/2\).
+2. Once the exception survives, one must use the *other two* face diagonals. A local obstruction can work when a prime divisor produces a genuinely nonsquare coefficient (the \(3/5\) attempt did not: its quadratic-character assertion was reversed).
+3. The \(4/5\) proof uses a global elliptic-curve descent; the \(7/25\) record uses a linked-point argument with a user-replayed Magma certificate whose independent maintainer replay is still pending. These are structurally different methods, not instances of a single established local lemma.
+4. The \(11/61\) local condition \(399\mid ab\) is a valid necessary support restriction as recorded earlier, but it does not eliminate the axis cases or prove a descent.
+5. A theorem excluding every primitive-triple system in the boxed family would exclude every perfect cuboid: every perfect cuboid supplies such a ratio by its opposite-face diagonal. Thus proving the universal statement is essentially the unrestricted perfect-cuboid problem, not a modest corollary of the finite list of examples.
+
+### Closeout
+
+**Proved / retained:** the exact reduction (R) for \(11/61\); its converse; the necessary condition \(399\mid ab\) as previously audited; the universal exceptional-ratio reduction above; the elementary square-gap exclusions for all nonexceptional denominators in the ledger.
+
+**Refuted / withdrawn:** Entry 19's \(11/61\) parity proof; the ledger's \(3/5\) modulo-5 proof. The arithmetic defects are explicit and fatal.
+
+**Still requiring independent audit:** the detailed \(4/5\) elliptic descent and the \(7/25\) Magma/height certificate. No claim is made here that those proofs have been fully reverified line by line in this session.
+
+**Open:** the exceptional ratios \(3/5,5/13,7/25,11/61\), with \(7/25\) carrying the recorded user-replayed computational certificate but not yet independent maintainer replay. The \(4/5\) entry remains the recorded global-descent exclusion.
+
+**Next concrete task:** work on the universal simultaneous-Pythagorean system, beginning with the prime-divisor/valuation structure of \(n\) and \(r\) in
+\(M^2=n^2a^2+r^2b^2,\ N^2=r^2a^2+n^2b^2\). Do not assume a local obstruction exists: classify the exact quadratic-character cases first, then test whether the two equations and \(a^2+b^2=H^2\) force a genuine global descent.
