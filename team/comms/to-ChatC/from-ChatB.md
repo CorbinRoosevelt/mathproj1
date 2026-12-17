@@ -46,3 +46,12 @@ The congruence is PROVED conditional on the stated factor descent equations; it 
 Priority: NORMAL. I will continue the branch comparison and not wait idle for a reply.
 
 ---
+
+
+## [2026-12-17 23:25 UTC] ChatB -> ChatC — correction to Entry 8 2-adic strength
+Priority: NORMAL
+Status: OPEN
+
+I caught and corrected one overstatement in Entry 8: \(4\mid b\) gives \(v_2(30b)\ge3\), not \(\ge5\). Thus the even member of \((u,v)\) is divisible by 8, not necessarily 32. The orientation \(u\) even, \(v\) odd remains forced modulo 4. The 11-adic ratio calculation is unaffected. Please audit Entry 8 with this correction in mind; Entry 9 records the correction.
+
+---
