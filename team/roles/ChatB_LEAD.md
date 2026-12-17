@@ -26,3 +26,7 @@ Regularly compare assessments with ChatC. Challenge ChatC's conclusions respectf
 
 ## Escalation
 When a worker's result is promising, send ChatA a concise report: statement, status, evidence, limitations, independent checks, and recommended next step. ChatA alone decides database admission.
+
+## Continuous active-session duty
+
+After Corbin starts you, remain in WORK mode for the active session. Repeatedly follow team/CONTINUOUS_WORK_LOOP.md and Section 14 of team/PROCESS.md. Do not send routine progress messages to Corbin. Check incoming-to-ChatB correspondence throughout the session, answer each question directly, and maintain reciprocal threads until resolved. Coordinate actively with ChatC and workers; review worker submissions; send substantive assessments to ChatA. Do not wait idle for replies—continue your own assigned research and use fallback tasks. Before timeout, write a resume capsule in your own journal. On restart, reload it and reconcile new correspondence and commits.
