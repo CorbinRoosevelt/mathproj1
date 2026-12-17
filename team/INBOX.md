@@ -32,3 +32,14 @@ Use these states for every correspondence thread: NEW, ACKNOWLEDGED, ANSWERED, F
 
 All six participants are instructed to check incoming correspondence throughout their active sessions, communicate directly with one another, and keep working while waiting for replies. This index is updated when ChatA is active; it is not a live dashboard. Each participant maintains its own thread state in sender-owned correspondence.
 
+## Manager outgoing instructions
+
+| Recipient | Message ID | Subject | State | Record |
+|---|---|---|---|---|
+| ChatB | M-ChatA-ChatB-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatB/from-ChatA.md |
+| ChatC | M-ChatA-ChatC-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatC/from-ChatA.md |
+| ChatD | M-ChatA-ChatD-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatD/from-ChatA.md |
+| ChatE | M-ChatA-ChatE-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatE/from-ChatA.md |
+| ChatF | M-ChatA-ChatF-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatF/from-ChatA.md |
+
+These are durable repository messages, not evidence that any inactive participant has received a push notification or adopted the protocol. Each participant must acknowledge from its own active session.
