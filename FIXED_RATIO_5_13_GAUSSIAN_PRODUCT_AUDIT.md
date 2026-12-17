@@ -312,7 +312,7 @@ Under the rational scaling \(x_*=9x+40902,\ y_*=27y\), this is isomorphic to the
 \[
 \boxed{E_0:\quad y^2=x(x+65^2)(x+97^2).}
 \]
-The pencil invariants above are the exact common-Jacobian calculation. The rank of \(E_0\) is not determined here.
+The pencil invariants above are the exact common-Jacobian calculation. In fact, a separate 2-isogeny descent proves \(\operatorname{rank}E_0(\mathbb Q)=1\), as detailed below.
 
 The torsion subgroup of \(E_0(\mathbb Q)\) is exactly of order \(8\). The points
 \[
@@ -381,6 +381,61 @@ The branch \((d_0,d'_0)=(5,1)\) is symmetric: \(5\mid U\), \(V\) is a unit, and 
 \boxed{(1,65),\ (5,13),\ (13,5),\ (65,1).}
 \]
 The assignment of which entry contains \(5\) depends on the Gaussian sign \(\tau\) and on which original asymmetric branch is taken; no one of these four pairs is yet eliminated.
+
+### Exact rank of the full-cover Jacobian: \(\operatorname{rank}E_0=1\) (proved)
+
+Write
+\[
+E_0:\ y^2=x(x^2+Ax+B),\quad A=13634,\quad B=6305^2.
+\]
+Its 2-isogenous curve is
+\[
+E_0':\ y^2=x(x^2-27268x+5184^2)
+=x(x-1024)(x-26244).
+\]
+For the standard 2-isogeny descent maps \(\alpha_E,\alpha_{E'}\), a squareclass \(d\) in either image must make the quartic
+\[
+N^2=d\,u^4+A_Eu^2v^2+(B_E/d)v^4
+\tag{9}
+\]
+have a rational point.
+
+For \(E_0\), the candidates are the signed squarefree divisors of \(B\):
+\[
+d\in\{\pm1,\pm5,\pm13,\pm65,\pm97,\pm485,\pm1261,\pm6305\}.
+\]
+Exact projective residue enumeration in the two charts \(u=1\) and \(v=1\) gives no square value modulo \(32\) for \(d=5,13,485,1261\), and no square value modulo \(64\) for \(d=-5,-13,-485,-1261\). Thus
+\[
+|\alpha_{E_0}(E_0(\mathbb Q))|\le8.
+\]
+
+For \(E_0'\), the real locus has \(x\ge0\), so only \(d=1,2,3,6\) can occur. Modulo \(5\), the projective quartic values for \(d=2\) and \(d=3\) are contained in \(\{2,3\}\), which are nonsquares. Modulo \(13\), the projective quartic values for \(d=6\) are contained in \(\{2,5,6,7,8\}\), also all nonsquares. Since \(d=1\) occurs, this proves
+\[
+|\alpha_{E_0'}(E_0'(\mathbb Q))|=1.
+\]
+The standard 2-isogeny rank formula
+\[
+2^{\operatorname{rank}E_0(\mathbb Q)}
+=\frac{|\alpha_{E_0}(E_0(\mathbb Q))|\,
+|\alpha_{E_0'}(E_0'(\mathbb Q))|}{4}
+\]
+therefore gives \(\operatorname{rank}E_0(\mathbb Q)\le1\).
+
+There is an explicit non-torsion point. The exact identity
+\[
+65(2212)^4+13634(2212)^2(67)^2+611585(67)^4
+=(43219737)^2
+\]
+gives
+\[
+P=\left(\frac{318041360}{4489},
+\frac{6214133785860}{300763}\right)\in E_0(\mathbb Q).
+\]
+Its \(x\)-coordinate is not one of the torsion \(x\)-coordinates \(0,-4225,-9409,6305,-6305\), so \(P\) is non-torsion. Hence
+\[
+\boxed{\operatorname{rank}E_0(\mathbb Q)=1.}
+\]
+All finite quartic residue checks and the explicit point identity are reproducible in research/scripts/5_13_E0_isogeny_descent.py.
 
 ### Finite local elimination among the squarefree pairs (computationally verified)
 
