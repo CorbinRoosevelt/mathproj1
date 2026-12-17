@@ -84,17 +84,14 @@ It has the rational point
 \[
 P=(624260,506797200).
 \]
-The good reductions satisfy
+An exact 2-isogeny descent gives \(\operatorname{rank}E_3(\mathbb Q)=1\): the first Kummer image is \(\{1,65\}\), and the dual image is \(\{1,-1,65,-65\}\), with the 97-adic obstruction needed in the dual descent. The good reductions satisfy
 \[
 \#E_3(\mathbb F_7)=4,\quad
 \#E_3(\mathbb F_{11})=8,\quad
 \#E_3(\mathbb F_{17})=20,\quad
 \#E_3(\mathbb F_{19})=28.
 \]
-For each of these four primes, the gcd of the other three group orders is \(4\). Prime-to-\(p\) injectivity therefore bounds the rational torsion order by \(4\). But \(P\bmod11\) has order \(8\), so \(P\) is non-torsion. Consequently
-\[
-\operatorname{rank}J(G_3)(\mathbb Q)\ge1.
-\]
+For each of these four primes, the gcd of the other three group orders is \(4\). Prime-to-\(p\) injectivity therefore bounds the rational torsion order by \(4\). But \(P\bmod11\) has order \(8\), so \(P\) is non-torsion. Consequently \(\operatorname{rank}J(G_3)(\mathbb Q)\ge1\), with the elliptic quotient's rank now exact.
 The exact quotient identities, point count, and modular group addition are checked in [the script](scripts/5_13_G3_elliptic_quotient.py).
 
 ## 4. Updated lower bound for the full genus-nine cover
