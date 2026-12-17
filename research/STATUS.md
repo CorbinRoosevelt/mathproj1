@@ -8,7 +8,7 @@ In particular rank(E_MN)=1, while rank(E_ab) and rank(E_H) remain undetermined. 
 
 ## 11/61 fixed-ratio research update
 
-The persistent [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) now records an audited smooth genus-5 model, five explicit smooth genus-one quotients, their three distinct elliptic Jacobians, non-torsion points on two quotient Jacobians, the isogeny decomposition
+The persistent [11/61 research journal](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) now records an audited smooth genus-5 model, five explicit smooth genus-one quotients, their three distinct elliptic Jacobians, non-torsion points on all three distinct quotient Jacobians, the isogeny decomposition
 \[
 \operatorname{Jac}(C)\sim_{\mathbb Q}E_{ab}^{2}\times E_H\times E_{MN}^{2},
 \]
