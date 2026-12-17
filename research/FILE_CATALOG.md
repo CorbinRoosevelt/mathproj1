@@ -8,6 +8,7 @@
 - [Genus-two quotient and elliptic factors](5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md) — the positive interval becomes 0<tau<1024; the genus-two Jacobian splits up to isogeny as E+ x E-, with both factors of positive rank. Exact audit: scripts/5_13_genus2_quotient_audit.py.
 - [Exact 2-isogeny descents for genus-two elliptic factors](5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md) — exact image sets and ranks 1,2 for E+,E-, proving rank J(C2)=3; checked by scripts/5_13_elliptic_factor_2isogeny_descent.py.
 - [C2 square-coordinate descent](5_13_C2_SQUARE_NUMERATOR_DESCENT.md) — every rational C2 point has square tau; positive points map to a genus-three cover and a C5 discriminant quartic. Exact check: scripts/5_13_c2_square_numerator_descent.py.
+- [C5 discriminant elliptic descent](5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md) — exact rank 1 for the genus-one quartic D0; checked by scripts/5_13_c5_discriminant_elliptic_descent.py.
 
 ## Fixed ratio 4/5 — complete impossibility proof and factorization audit
 - [Two-factor branch analysis](../FIXED_RATIO_4_5_FACTOR_AUDIT.md) — exact reversible cuboid reduction; two factorizations with common squarefree parts dividing 15; modulo-16 leaves six branches; modulo 3 eliminates (1,1) and all branches with 3|d, leaving (1,5) and (5,1), both excluded by the hand-checked quartic 2-isogeny descent. This is the complete 4/5 impossibility proof.
