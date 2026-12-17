@@ -1,10 +1,11 @@
-## Fixed ratio 4/5 — exact factorization audit (2026-12-16)
+## Fixed ratio 4/5 — four branches excluded; one remains (2026-12-16)
 
-The exceptional \(4/5\) case remains open. Starting from the exact reversible system, the two weighted-square identities factor into squarefree parts \(d,d'\mid15\). A modulo-\(16\) comparison and coprimality initially leave six pairs; a further modulo-\(3\) argument eliminates \((1,1)\). Five branches remain:
+The exact two-factor analysis leaves five squarefree branches. A hand-checked 2-isogeny descent on \(y^2=x(x-64)(x+36)\) excludes the four branches with exactly one of \(a,b\) divisible by \(5\). The only remaining branch is \((d,d')=(3,3)\):
 \[
-(d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
+a=uv,\quad b=2xy,\quad
+5H=3(x^2+y^2),\quad10H=3(u^2+v^2),\quad5\mid H.
 \]
-The integral divisibility conditions \(3\mid dxy\), \(3\mid d'uv\) remain part of the system. Four branches force exactly one of \(a,b\) divisible by \(5\); the \((3,3)\) branch forces \(5\mid H\) and a soluble modulo-\(25\) fourth-power condition. No 5-adic branch is yet excluded, and the withdrawn quartic reduction is not assumed to cover them. Full derivation: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+The old quartic reduction is now justified for the four \(5\nmid H\) branches, but not for this \(5\mid H\) branch. The \(4/5\) case remains open. Full derivation and descent audit: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
 
 ## Fixed ratio 3/5 — exclusion proof audited and repaired (2026-12-16)
 
