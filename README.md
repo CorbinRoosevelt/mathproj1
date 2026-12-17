@@ -33,7 +33,7 @@ The opposite-face square condition excludes every feasible reduced ratio 5/n exc
 - [Paired factorization, Gaussian parametrization, and local support audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md)
 - [Strengthened Gaussian product audit: 72 divides the auxiliary leg product](FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md)
 - [Gaussian unit/conjugate sign-audit script](research/scripts/5_13_gaussian_product_audit.py)
-- [Squarefree-cover local sieve modulo 32 and 97²](research/scripts/5_13_squarefree_cover_local_sieve.py)
+- [Squarefree-cover local sieve through primes 500 and higher powers](research/scripts/5_13_squarefree_cover_local_sieve.py)
 - [Shared Jacobian and torsion arithmetic audit](research/scripts/5_13_shared_jacobian_audit.py)
 - [Finite local residue screen through 500](research/scripts/5_13_local_residue_screen.py)
 - [Central fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
