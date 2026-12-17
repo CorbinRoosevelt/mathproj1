@@ -304,7 +304,7 @@ and the discriminant quartic
 \[
 D_0:z_0^2=(\rho^2-1024)(\rho^2-26244)
 \]
-have a fiber product birational to the original genus-nine curve (X_9). The exact inverse maps are
+have a fiber product birational to the original genus-nine curve \(X_9\). The exact maps are
 \[
 \rho=-y/x,\quad z=W/x^2,\quad z_0=x-6305^2/x,
 \]
@@ -312,4 +312,13 @@ and
 \[
 x=(\rho^2-13634+z_0)/2,\quad y=-x\rho,\quad W=x^2z.
 \]
-The algebra follows from (f=x^2\tau), (H=x^4((\tau-5184)^4+18720^2\tau^2)), and (\tau=x+6305^2/x+13634=\rho^2). Thus imposing both D and D0 is already the full (X_9) lift; there is no further lifting step from this simultaneous cover to (X_9). The original positive region corresponds to (0<\rho<32,z>0,z_0<0). See [the exact rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) and [map audit](scripts/5_13_X9_rho_fiber_product_map.py).
+The algebra follows from
+\[
+f=x^2\tau,\qquad H=x^4((\tau-5184)^4+18720^2\tau^2),\qquad
+\tau=x+6305^2/x+13634=\rho^2.
+\]
+Thus imposing both D and D0 is already the full \(X_9\) lift; there is no further lifting step from this simultaneous cover to \(X_9\). The original positive region corresponds to
+\[
+0<\rho<32,\quad z>0,\quad z_0<0.
+\]
+See [the exact rho-model note](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md) and [map audit](scripts/5_13_X9_rho_fiber_product_map.py).
