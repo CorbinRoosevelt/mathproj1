@@ -1475,14 +1475,14 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "8900dd2defb252bbfb93a15c02d1d4d7c5fc75f5",
-      "size_bytes": 27127,
+      "blob_sha": "11d673f6c63c3f2950d896339b53577a3d122f20",
+      "size_bytes": 29061,
       "category": "research_note"
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "72bb425b74659baf5ebac9511638575e9b0978fb",
-      "size_bytes": 16728,
+      "blob_sha": "dd7d5fc8b57ddf80e0f03730888bb18a12f91cac",
+      "size_bytes": 17737,
       "category": "research_note"
     },
     {
@@ -2711,14 +2711,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "900125b5fdb06e303c4e9933ba7c8502ec4890f0",
-      "size_bytes": 132328,
+      "blob_sha": "d8ef587a06340d0660d049e7efb35a37145281ed",
+      "size_bytes": 132652,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "91693d922facb607515d612d1c500b7e0987fe03",
-      "size_bytes": 66540,
+      "blob_sha": "5bb562eb9d2c3b73aab1c35fa0e7156cb9aab70d",
+      "size_bytes": 68606,
       "category": "research"
     },
     {
@@ -2765,8 +2765,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "2e630f8f893b419b05785c3fca8cc86ac10920bd",
-      "size_bytes": 235740,
+      "blob_sha": "43fcac8414683570ea15a95165ab4e9b296b94a1",
+      "size_bytes": 236595,
       "category": "research_note"
     },
     {
