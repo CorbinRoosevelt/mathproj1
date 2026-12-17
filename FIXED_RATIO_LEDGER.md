@@ -161,74 +161,39 @@ A hand-checked 2-isogeny descent on \(E:y^2=x(x-64)(x+36)\) proves rank zero and
 Full proof, residue audits, point counts, and rational-point substitutions: [4/5 factorization and elliptic descent](FIXED_RATIO_4_5_FACTOR_AUDIT.md). The old M-211 argument remains annotated as withdrawn; the present proof is independent of its invalid first step.
 
 **Status:** \(4/5\) is excluded. Together with §4.1, every feasible ratio \(4/n\) is now excluded.
-## 5. Numerator \\(5\\): all feasible ratios except \\(5/13\\) are excluded; \\(5/13\\) remains open
+## 5. Numerator \(5\): the exceptional ratio \(5/13\) is excluded
 
-### 5.1 The elementary denominator reduction
-
-For a reduced ratio \(5/n\), feasibility requires \(n>5\). The opposite-face condition is
+For a reduced ratio \(5/n\), the opposite-face condition is
 \[
 m^2=n^2-25,\qquad (n-m)(n+m)=25.
 \]
-The positive factor pairs of \(25\) with the same parity are \((1,25)\) and \((5,5)\). They give
+The positive factor pairs of \(25\) with the same parity give \((n,m)=(13,12)\) and the infeasible boundary \((5,0)\). Thus every feasible denominator \(n>5\), except \(n=13\), is excluded immediately.
+
+The exceptional \(5/13\) case is now also proved impossible. The established square-coordinate descent gives \(\tau=\rho^2\) with \(0<\rho<32\); the \(C_5\) discriminant condition gives \(z_0^2=R(\rho^2)\), while the \(C_2\) equation gives \(z^2=Q(\rho^2)\). Setting \(t=\rho^2\), \(\eta=zz_0\), and \(v=\rho\eta\) gives
 \[
-(n,m)=(13,12),\qquad(n,m)=(5,0).
+G_3:\quad v^2=tQ(t)R(t),\qquad 0<t<1024.
 \]
-The second is the infeasible boundary \(n=5\). Thus every feasible denominator \(n>5\), except \(n=13\), is ruled out by the opposite face diagonal.
-
-### 5.2 The exceptional ratio \(5/13\): reduced simultaneous-square system
-
-The elementary square-gap argument leaves only \(5/13\). The following reduction sets up the unresolved genus-two lifting problem; the attempted rank-zero obstruction in [the correction note](FIXED_RATIO_5_13_IMPOSSIBILITY.md) was withdrawn.
-
-Assume a primitive perfect cuboid has
+A degree-two quotient maps \(G_3\) to
 \[
-a=5k,\qquad d=13k.
+H:\quad \omega^2=X(X+20736)(X-16900)(X^2+18720^2),
 \]
-The opposite face diagonal gives
+and the real interval forces \(X>16900\).
+
+The curve \(H\) has two elliptic quotient maps to the same elliptic curve
 \[
-b^2+c^2=144k^2.
+E_H:\quad y^2=x(x-25)(x+144).
 \]
-Modulo \(3\), a sum of two squares is zero only when both terms are zero, so \(3\mid b,c\). Write \(b=3B,c=3C\). Then
+An exact 2-isogeny descent proves \(\operatorname{rank}E_H(\mathbb Q)=0\); good reduction and explicit torsion points give all eight rational points of \(E_H\). The two quotient \(x\)-coordinates satisfy \(x_-=(169/25)x_+-144\), which forces
 \[
-B^2+C^2=16k^2.
+H(\mathbb Q)=\{(-20736,0),(0,0),(16900,0),\infty\}.
 \]
-Modulo \(16\), the only way two square residues sum to zero is \(0+0\), so \(4\mid B,C\). Write
-\[
-b=12U,\qquad c=12V.
-\]
-It follows that
-\[
-\boxed{U^2+V^2=k^2.} \tag{5.1}
-\]
+There is no rational point with \(X>16900\), contradiction. Hence the exceptional ratio is excluded.
 
-Moreover \(\gcd(U,V)=1\): a prime dividing both \(U,V\) also divides \(k\) by (5.1), and hence divides all three edges \(5k,12U,12V\), contradicting primitivity. Thus \(U,V\) are coprime and of opposite parity.
+**Status:** every feasible reduced ratio \(5/n\) is impossible.
 
-Let \(x,y\) be the two face diagonals involving the edge \(a=5k\). Their integrality requires
-\[
-x^2=25k^2+144U^2,\qquad
-y^2=25k^2+144V^2.
-\]
-Using (5.1), these become
-\[
-\boxed{
-x^2=169U^2+25V^2,\qquad
-y^2=25U^2+169V^2,\qquad
-U^2+V^2=k^2,
-}
-\tag{5.2}
-\]
-with positive coprime \(U,V\) of opposite parity.
+**Full proof:** [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
-Conversely, any positive integer solution of (5.2) gives the three face-diagonal conditions and space diagonal for the candidate edges \((5k,12U,12V)\). Thus (5.2) is an exact equivalent Diophantine system for this ratio after the stated normalization.
-
-A paired factorization of the two face-diagonal equations gives squarefree parameters \(d,d'\mid15\), then eliminates the 3-divisible factors and the \((5,5)\) pair, leaving \((d,d')=(1,1),(1,5),(5,1)\); see [the factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md). A finite residue sieve through \(p\le500\) proves \(11,134,893\mid UV\). A coprime Gaussian parametrization gives \(k=m^2+n^2\), and the full unit/conjugate audit strengthens \(36\mid AB\) to \(72\mid AB\), where \(A=m^2-n^2\), \(B=2mn\). Thus either \(A=9a,B=8b\) or \(A=a,B=72b\), and the resulting square products have factor gcd supported on \(5,13\). Splitting those factors gives smooth genus-one coverings (two quadrics in \(\mathbb P^3\)) with common Jacobian \(E_0:y^2=x(x+65^2)(x+97^2)\), whose rational torsion has order 8 and whose rank is proved exactly 1 by a 2-isogeny descent and an explicit non-torsion point. Exact local enumeration modulo 32 and 97² removes four of the nine coprime squarefree pairs \((d,e)\), leaving five pairs in each normal form/sign; all five pass the projective tests modulo every prime \(p\le500\) and the recorded higher prime powers. The original branch \((d_0,d'_0)=(1,1)\) is eliminated by a modulo-25 contradiction. The two asymmetric branches force at least one new squarefree part to contain \(5\), removing the new pair \((1,1)\); four new pairs \((1,65),(5,13),(13,5),(65,1)\) remain. The product-only quotient has positive rank, and each of the four remaining full coverings has a rational boundary point and rank-one Jacobian, hence infinitely many rational points. A bare rational-point nonexistence argument cannot finish the case. These are still necessary reductions only; the rank-one result describes the auxiliary Jacobian and does not exclude all primitive solutions of (5.2). A proposed elliptic obstruction was withdrawn after correcting a twist error; see the audit note [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
-
-
-Further exact progress (2026-12-17) is documented in [the full-cover map/genus-five note](research/5_13_FULL_COVER_E0_AND_GENUS5.md) and checked by [its standard-library script](research/scripts/5_13_full_cover_E0_maps.py). All sixteen remaining full-cover models map birationally to E0; positivity is exactly -9409<x<-6305, y>0. Restoring the omitted Pythagorean condition on the Gaussian legs gives a universal genus-three curve C3, genus-five quotient C5, and genus-nine fiber product X9. Every original solution gives a point on C5 in that interval and a lift to X9. The genus-five quotient C5 further maps to the genus-two curve C2: v^2=tau((tau-5184)^4+18720^2*tau^2), with the positive region 0<tau<1024 and v<0. J(C2) is isogenous to E+ x E-. Exact 2-isogeny descents give rank(E+)=1 and rank(E-)=2, so rank J(C2)=3; ordinary genus-two Chabauty does not apply. The quotient and exact rank certificates are in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md, research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md, and their scripts. This open status remains. The attempted rank-zero elliptic obstruction was withdrawn after correcting the twist; see the audit note [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
-
-Attribution correction: the earlier 5/13 diagonal genus-five/Stoll route used coefficients 61^2,11^2 and belongs to 11/61. It is preserved as FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md and is not evidence for 5/13.
-
-**Status:** all feasible reduced ratios \\(5/n\\) with \\(n\\ne13\\) are excluded by the opposite-face square argument; the exceptional 5/13 case remains open.
-
+**Exact audit:** [H rank-zero descent and \(G_3\) interval obstruction](research/scripts/5_13_H2_rankzero_and_G3_points.py). The preceding square-coordinate and discriminant reductions are documented in [the \(C_2\) descent](research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md) and [the \(C_5\) discriminant descent](research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md).
 
 ## 6. Numerator \(7\): the exceptional denominator \(25\)
 
