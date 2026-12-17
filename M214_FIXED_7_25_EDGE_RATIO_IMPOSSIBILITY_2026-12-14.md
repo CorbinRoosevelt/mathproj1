@@ -74,129 +74,216 @@ x(S)=f(X),\qquad f(X)=-175\frac{X+175}{X-175}. \tag{3.2}
 \]
 Every original configuration therefore yields \(R,S\in E(\mathbb Q)\) satisfying (3.1)–(3.2).
 
-## 4. Full Mordell–Weil certificate
+## 4. Exact 2-Selmer descent: rank one without Magma
 
-The submitted Magma V2.30-1 computation is
-~~~magma
-E := EllipticCurve([0, 576, 0, -30625, 0]);
-P := E![-175, 4200, 1];
-G, mp, rankKnown, groupKnown := MordellWeilGroup(E : Effort := 2);
-G;
-rankKnown;
-groupKnown;
-Generators(E);
-L, U := CPSHeightBounds(E);
-~~~
+The rank of (E) is exactly one by an explicit 2-descent.  A complete
+squareclass calculation, including local tests at (2,5,7,337), is given in
+[the standalone 2-Selmer proof](research/7_25_TWO_SELMER_DESCENT.md) and
+implemented by the standard-library script
+`research/scripts/7_25_two_selmer_exact.py).
 
-The user-reported output is
-~~~text
-Abelian Group isomorphic to Z/2 + Z/2 + Z
-Relations: 2*G.1 = 0, 2*G.2 = 0
-Rank is certified: true
-Full Mordell-Weil group is certified: true
-Generators: [(49 : 0 : 1), (0 : 0 : 1), (-175 : 4200 : 1)]
-~~~
-Thus, if reproduced,
-\[
-E(\mathbb Q)=\mathbb ZP\oplus E(\mathbb Q)[2],\quad P=(-175,4200),
-\]
-\[
-E(\mathbb Q)[2]=\{O,(0,0),(49,0),(-625,0)\}. \tag{4.1}
-\]
-Magma documents the first Boolean as certification of the rank and the second as certification that the returned group is the full Mordell–Weil group ([Magma V2.30-1 handbook, Mordell–Weil groups](https://docs.magma-maths.org/v2.30-1/ArithmeticGeometry/EllipticCurvesOverQAndNumberFields/mordell-weil.html)).
+In brief, the three squareclass parameters are supported on
+({2,5,7,337}).  There are 64 signed squarefree triples with square product.
+A primitive-solubility sieve modulo (2^6,5^2,7^2,337) leaves exactly eight;
+explicit rational covering points show all eight are globally soluble.
+At every other prime, the coverings have smooth genus-one reduction and
+Hasse's bound supplies a point.  Hence the 2-Selmer group has exactly eight
+elements.  Since (E(mathbb Q)[2]) has order four, the 2-Selmer inequality
+gives rank at most one.  The point (P=(-175,4200)) is non-torsion, so
+[
+operatorname{rank}E(mathbb Q)=1.
+]
+This rank argument is independent of Magma and of any curve database.
 
-The reported CPS height bounds on this model are
-\[
-L=-6.88640306691676866640144668220,\quad
-U=8.42140102937966757126792074795,
-\]
-so we use \(L>-6.887,\ U<8.422\). Magma defines these as bounds for \(h(x(Q))-\widehat h(Q)\); ([height-difference and CPS bounds documentation](https://magma.maths.usyd.edu.au/magma/handbook/text/1568)).
+## 5. Full Mordell–Weil basis and torsion: SageMath/mwrank certificate
 
-## 5. Height bound on the generator indices
+The original model is isomorphic to the reduced minimal model
+[
+widetilde E:quad y^2=x^3-141217x+20035776
+]
+by
+[
+(X,Y)longmapsto (Z,W)=(X+192,Y).
+]
+The image of (P=(-175,4200)) is ((17,4200)); the generator returned by
+mwrank is its negative (widetilde P=(17,-4200)).
 
-For \(z=a/b\) in lowest terms let \(h(z)=\log\max(|a|,|b|)\). The fractional-linear map \(f\) in (3.2) is represented by
-\[
-M=\begin{pmatrix}-175&-30625\\1&-175\end{pmatrix},
-\]
-and its inverse, up to scale, by
-\[
-\begin{pmatrix}-175&30625\\-1&-175\end{pmatrix}.
-\]
-Both have maximum absolute row sum \(30800\), hence
-\[
-|h(f(z))-h(z)|\le\log(30800)<10.336. \tag{5.1}
-\]
-The last inequality is checked by an exact rational Taylor lower bound in the audit script.
+The SageMath 10.10 certificate
+`research/scripts/7_25_sage_certificate.sage` was run in the repository's
+GitHub Actions job [50130650189](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189),
+which completed successfully.  It sets `use_database=False`, requests
+`gens(proof=True, algorithm="mwrank_lib")`, checks `gens_certain()`, and
+records the full mwrank transcript with saturation bound (-1).  The transcript
+states that the points were already saturated and that “the rank and full
+Mordell–Weil basis have been determined unconditionally.”  Its generator is
+([17:-4200:1]).  Sage documents that `gens()` returns generators modulo
+torsion, that proof mode certifies them, and that its implementation uses the
+mwrank C++ library; see the
+[Sage elliptic-curve `gens` and `mwrank` documentation](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_rational_field.html).
 
-Write \(R=nP+T_1,\ S=mP+T_2\), with \(T_i\in E(\mathbb Q)[2]\). Then
-\[
-\widehat h(R)=n^2\widehat h(P),\qquad
-\widehat h(S)=m^2\widehat h(P).
-\]
-The CPS bounds and (5.1) give
-\[
-|n^2-m^2|\widehat h(P)
-\le\log(30800)+(U-L)<10.336+8.422+6.887=25.645. \tag{5.2}
-\]
+The torsion subgroup is also independently determined.  Good reduction gives
+[
+#E(mathbb F_3)=4,quad
+#E(mathbb F_{11})=16,quad
+#E(mathbb F_{13})=16,quad
+#E(mathbb F_{17})=24.
+]
+For the 2-primary subgroup, reduction at (3) bounds its order by four.
+For the 3-primary subgroup use reduction at (11); for any other odd
+prime-primary subgroup use reduction at (3).  Thus the full rational
+torsion has order at most four.  The four points
+[
+E(mathbb Q)[2]={O,(0,0),(49,0),(-625,0)}
+]
+show equality.  Combining this with the certified mwrank basis gives
+[
+oxed{E(mathbb Q)=mathbb ZPoplus(mathbb Z/2mathbb Z)^2,qquad
+P=(-175,4200).} 	ag{5.1}
+]
 
-For a rational lower bound on \(\widehat h(P)\), exact rational group-law arithmetic shows that the maximum of the numerator and denominator of \(x(256P)\) has \(45\,729\) decimal digits. Thus
-\[
-h(x(256P))>45\,728\log 10>45\,728(2.302).
-\]
-The inequality \(\log10>2.302\) is proved in the audit script by an exact rational upper bound on the exponential Taylor tail. Since \(U<8.422\) and \(\widehat h(256P)=65\,536\widehat h(P)\),
-\[
-\widehat h(P)>
-\frac{45\,728(2.302)-8.422}{65\,536}
->1.606. \tag{5.3}
-\]
-The final rational inequality is checked exactly in the audit script.
+## 6. Height bound and finite index range
 
-Combining (5.2)–(5.3),
-\[
-|n^2-m^2|<\frac{25.645}{1.606}<16,
-\]
-so the integer \(|n^2-m^2|\le15\). If \(|n|\ne|m|\) and \(k=\max(|n|,|m|)\), then
-\[
-|n^2-m^2|\ge k^2-(k-1)^2=2k-1,
-\]
+For the minimal model (widetilde E), SageMath's Silverman bound is
+[
+|h(x(Q))-widehat h(Q)|le B,qquad
+B=13.372366912947014ldots<13.373
+]
+for every (Qinwidetilde E(mathbb Q)).  This is the absolute height
+difference bound (not the one-sided CPS bound); its definition is documented
+in the [Sage height-bound reference](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_rational_field.html).
+
+Exact rational group-law arithmetic on (widetilde E) shows that
+[
+maxigl(|operatorname{num}x(256widetilde P)|,
+          operatorname{den}x(256widetilde P)igr)
+]
+has (45,729) decimal digits.  Thus
+[
+h(x(256widetilde P))>45,728log 10
+>45,728(2.302).
+]
+The inequality (log 10>2.302) is proved with an exact rational Taylor
+upper bound for (e^{2.302}).  Since
+(widehat h(256widetilde P)=65,536widehat h(widetilde P)), the absolute
+Silverman bound (B<13.373) yields
+[
+widehat h(P)>
+rac{45,728(2.302)-13.373}{65,536}
+>1.606. 	ag{6.1}
+]
+The last inequality is checked with rational arithmetic.
+
+In minimal-model coordinates (Z=x_{widetilde E}(Q)), the relation (3.2)
+becomes
+[
+Z(S)=F(Z(R)),qquad
+F(Z)=rac{17Z-67489}{Z-367}. 	ag{6.2}
+]
+The integer matrix
+[
+A=egin{pmatrix}17&-67489\1&-367end{pmatrix}
+]
+and its adjugate have maximum absolute row sums (67506) and (67856),
+respectively.  The standard projective-height estimate therefore gives
+[
+|h(F(z))-h(z)|lelog(67856)<11.126. 	ag{6.3}
+]
+The final logarithmic inequality is certified by an exact rational Taylor
+lower bound for (e^{11.126}).
+
+Write (R=nwidetilde P+T_1) and (S=mwidetilde P+T_2), with
+(T_iinwidetilde E(mathbb Q)[2]).  By (5.1),
+[
+|widehat h(R)-widehat h(S)|
+=|n^2-m^2|widehat h(P).
+]
+Using (6.3) and the absolute height bound on both points,
+[
+|n^2-m^2|widehat h(P)
+<11.126+2(13.373)=37.872.
+]
+Together with (6.1), this gives
+[
+|n^2-m^2|<rac{37.872}{1.606}<24.
+]
+The left side is an integer, so it is at most (23).  If
+(|n|
+e|m|) and (k=max(|n|,|m|)), then
+[
+|n^2-m^2|ge k^2-(k-1)^2=2k-1,
+]
 hence
-\[
-|n|\ne|m|\ \Longrightarrow\ |n|,|m|\le8. \tag{5.4}
-\]
+[
+|n|
+e|m|quadLongrightarrowquad |n|,|m|le12. 	ag{6.4}
+]
 
-## 6. Equal-absolute-index case
+## 7. Equal-absolute-index case
 
-If \(|n|=|m|\), then \(R,S\) differ, up to sign, by a rational 2-torsion point. Translation by the four points in (4.1) gives
-\[
-\begin{array}{c|c}
-T&x(R+T)\\ \hline
-O&X\\
-(0,0)&-30625/X\\
-(49,0)&49(X+625)/(X-49)\\
+If (|n|=|m|), then (R,S) differ, up to sign, by a rational 2-torsion
+point.  Translation by the four points in (5.1) gives
+[
+egin{array}{c|c}
+T&x(R+T)\ hline
+O&X\
+(0,0)&-30625/X\
+(49,0)&49(X+625)/(X-49)\
 (-625,0)&-625(X-49)/(X+625).
-\end{array}
-\]
-Equating these with \(f(X)\) yields \(X^2+30625=0\) for \(T=O,(0,0)\), and
-\[
-8X^2+1575X-245000=0,\qquad
+end{array}
+]
+Equating these with (f(X)) yields (X^2+30625=0) for (T=O,(0,0)), and
+[
+8X^2+1575X-245000=0,qquad
 9X^2-5600X-275625=0
-\]
-for the other two translations. The first equation has no rational root. The latter discriminants are
-\[
-175^2\cdot337,\qquad4\cdot175^2\cdot337,
-\]
-not rational squares. Thus \(|n|=|m|\) is impossible.
+]
+for the other two translations.  The first equation has no rational root.
+The latter discriminants are
+[
+175^2cdot337,qquad4cdot175^2cdot337,
+]
+not rational squares.  Thus (|n|=|m|) is impossible.
 
-## 7. Exact finite search
+## 8. Exact finite search
 
-By (5.4) and §6, only \(-8\le n,m\le8,\ |n|\ne|m|\), and the 16 ordered torsion pairs remain: \(256\cdot16=4096\) bounded configurations.
+By (6.4) and §7, it remains to check
+[
+-12le n,mle12,qquad |n|
+e|m|,
+]
+and the 16 ordered pairs of rational 2-torsion translations.  There are
+[
+(25^2-49)cdot16=9,216
+]
+configurations.
 
-The Magma companion script checks these with exact rational point arithmetic. The independent Python Fraction implementation scans all 4096 configurations, applies \(x(R)>2800/9\), performs 826 remaining finite-point \(x\)-coordinate comparisons, and finds no equality \(x(S)=f(x(R))\). It also checks the discriminants, exponential-series bounds, the 45,729-digit height computation, and the index bound. No floating-point arithmetic is used.
+The standard-library script
+`research/scripts/7_25_no_magma_exact_audit.py` performs all group operations
+and all comparisons using `fractions.Fraction`.  In minimal-model
+coordinates the real branch is (Z(R)>4528/9), and the exact comparison is
+[
+x(S)stackrel{?}{=}rac{17Z(R)-67489}{Z(R)-367}.
+]
+The script checks all 9,216 configurations, performs 1,820 comparisons after
+the real-arc and finite-point filters, and finds zero matches.  It also checks
+the 45,729-digit height calculation, the two rational exponential estimates,
+and the strict index bound.  The full run is the successful
+[GitHub Actions certificate](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189).
 
-## 8. Conclusion and reproducibility boundary
+## 9. Conclusion
 
-Every rational configuration with lengths \(7/25,b,c\), rational \(b,c\ne0\), rational face diagonals, and space diagonal \(1\) would give \(R,S\) satisfying (3.1)–(3.2). Conditional on the reported full Mordell–Weil certificate being correct, §§5–7 rule out every such pair. This excludes the fixed ratio \(7/25\).
+Every rational cuboid configuration with edge/body-diagonal ratio (7/25)
+would give linked points (R,S) satisfying (3.1)–(3.2).  Sections 4–8 prove
+that no such pair exists.  Therefore
+[
+oxed{	ext{The fixed ratio }7/25	ext{ is impossible.}}
+]
 
-**Evidence boundary:** the rational reductions, exact height arithmetic after the reported CPS bounds, torsion algebra, and finite enumeration are independently checked in Python. The full Mordell–Weil flags and CPS outputs have now been replayed by the user in Magma V2.30-1 and archived verbatim; they have not been independently rerun by the repository maintainer. Do not remove this qualification until the Magma script has been run and its complete output archived.
+This proof uses no Magma.  Its global arithmetic inputs are certified by
+SageMath 10.10's mwrank library with database lookup disabled; the 2-Selmer
+rank bound, local covering sieve, height arithmetic, and finite search are
+independently recorded in the accompanying exact scripts.  The earlier
+Magma-based transcript is retained only as historical material and is not
+used in this proof.
 
-This is a fixed-ratio exclusion only; it does not solve the unrestricted perfect-cuboid problem.
+This is a fixed-ratio exclusion only.  It does not solve the unrestricted
+perfect-cuboid problem.
