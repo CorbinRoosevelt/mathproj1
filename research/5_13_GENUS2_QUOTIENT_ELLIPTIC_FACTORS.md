@@ -158,6 +158,7 @@ For points coming from \(C_5\), the additional discriminant condition is
 \[
 D_0:\ z_0^2=(\rho^2-1024)(\rho^2-26244).
 \]
+This genus-one quartic has Jacobian rank exactly 1 by the 2-isogeny descent in research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and research/scripts/5_13_c5_discriminant_elliptic_descent.py.
 
 **Not established:** the rational points of \(D\) in \(0<\rho<32\), the simultaneous points satisfying \(D_0\), or whether any such points lift to \(C_5\) and \(X_9\). The original primitive gcd and forced-support conditions remain to be imposed.
 
