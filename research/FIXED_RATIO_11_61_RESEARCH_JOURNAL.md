@@ -926,3 +926,46 @@ An attempted extension of these three representative searches to \(U,V\le20000\)
 **Errors corrected:** Entry 11's timed-out 10000-box run referred to the un-reduced 24-covering brute-force scan. The later coset reduction makes a three-representative search feasible and that reduced search was completed through 10000. The attempted 20000-box representative search timed out and is not counted.
 
 **Next concrete task:** use a certified 2-isogeny descent or a global argument on the three representative quartics \(d=5,22,110\). The exact \(E_H\) rank is now reduced to deciding membership of these three squareclasses.
+
+
+
+## Entry 13 — 2026-12-16: higher-precision local tests on the three remaining coverings
+
+### Completed local tests
+
+After the coset reduction in Entry 12, I tested the three representative quartics \(d=5,22,110\) modulo higher prime powers. For each \((p,e)\), both primitive projective charts modulo \(p^e\) were enumerated exactly. All three representatives passed every completed test:
+
+\[
+\begin{array}{c|l}
+p&\text{tested exponents }e\\\hline
+2&7,8,9,10,11,12\\
+3&7,8,9,10\\
+5&7,8\\
+11&5,6\\
+17&5,6\\
+61&4\\
+113&4
+\end{array}
+\]
+
+No local obstruction was found. These are necessary finite-precision checks only; passing modulo \(p^e\) at the listed exponents does not establish \(\mathbb Q_p\)-solubility.
+
+### Interrupted higher-precision attempt
+
+I also attempted \(p=61,e=5\), for which the modulus is \(61^5=844,596,301\). The computation exceeded the execution limit before producing a result. It is not counted as a completed test and gives no conclusion.
+
+### Reproducibility
+
+Added research/scripts/11_61_eh_local_precision.cpp. It tests exactly the completed \((p,e)\) list above, both projective charts, and the three representatives. Build with c++ -O3 -std=c++17. The tests use integer arithmetic and are necessary local conditions, not a Selmer computation.
+
+### Closeout
+
+**Proved this session:** no new global theorem; the coset reduction from Entry 12 remains the exact structural reduction.
+
+**Computationally verified:** all three representatives are locally soluble modulo every prime power listed above.
+
+**Exploratory / unresolved:** exact \(E_H\) rank; rational solubility of the three representative quartics; simultaneous lifting on \(C\); positive integer solutions of (R).
+
+**Errors corrected:** the \(p=61,e=5\) attempt is recorded as interrupted, not as a passed or failed local test.
+
+**Next concrete task:** obtain a certified global descent on the three representative quartics. Further brute-force increases in local precision are unlikely to settle the question without a full \(p\)-adic or global argument.
