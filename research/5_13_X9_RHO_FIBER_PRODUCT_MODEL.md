@@ -150,4 +150,8 @@ Thus
 \[
 J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
 \]
-This is an alternative quotient presentation; no identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
+Since \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\), this gives the exact lower bound
+\[
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge5.}
+\]
+The rank of \(J(C_{5,\rho})\) is not yet determined. This is an alternative quotient presentation; no identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
