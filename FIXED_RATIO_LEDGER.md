@@ -375,8 +375,8 @@ Full proof and exact arithmetic audit: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED
 
 ### 5/13 proof-status correction — replacement genus-two quotient (2026-12-17)
 
-The earlier E130 quotient closure is withdrawn. The identity (704545920=130\cdot2328^2) shows that the curve in that attempted proof is a rank-two twist, not the rank-zero curve (Y^2=X^3+X). Do not cite that argument.
+The earlier E130 quotient closure is withdrawn. The identity 704545920 = 130 * 2328^2 shows that the curve in that attempted proof is a rank-two twist, not the rank-zero curve Y^2 = X^3 + X. Do not cite that argument.
 
-A separate replacement proof now excludes the fixed-ratio 5/13 case. It maps the original full cover to (G_3:v^2=tQ(t)R(t)), then to (H:omega^2=X(X+20736)(X-16900)(X^2+18720^2)), with the required interval implying (X>16900). Two elliptic quotients of H map to (E_H:y^2=x(x-25)(x+144)); the exact 2-isogeny descent gives rank zero, and the quotient-coordinate compatibility determines all of (H(\mathbb Q)), excluding that interval. See FIXED_RATIO_5_13_IMPOSSIBILITY.md, research/5_13_REPLACEMENT_PROOF_AUDIT.md, and research/scripts/5_13_H2_symbolic_audit.py.
+A separate replacement proof now excludes the fixed-ratio 5/13 case. It maps the original full cover to G3: v^2=tQ(t)R(t), then to H: omega^2=X(X+20736)(X-16900)(X^2+18720^2), with the required interval implying X>16900. Two elliptic quotients of H map to EH: y^2=x(x-25)(x+144); the exact 2-isogeny descent gives rank zero, and the quotient-coordinate compatibility determines all of H(Q), excluding that interval. See FIXED_RATIO_5_13_IMPOSSIBILITY.md, research/5_13_REPLACEMENT_PROOF_AUDIT.md, and research/scripts/5_13_H2_symbolic_audit.py.
 
 This is a fixed-ratio result only; it does not solve the unrestricted perfect-cuboid problem.
