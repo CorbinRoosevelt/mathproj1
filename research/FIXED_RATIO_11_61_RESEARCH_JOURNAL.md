@@ -2034,7 +2034,7 @@ The five remaining pairs are
 \[
 \boxed{(1,1),\ (1,65),\ (5,13),\ (13,5),\ (65,1).}
 \]
-The two projective charts \(r=1\) and \(u=1\) are exhaustive: if \(p\mid r,u\), squarefreeness of \(d,e\) forces \(p\mid s,v\), contradicting primitiveness. The finite test is reproducible in research/scripts/5_13_squarefree_cover_local_sieve.py. The exact pencil invariants, torsion points, and finite-field counts are checked in research/scripts/5_13_shared_jacobian_audit.py. Both scripts were independently replayed in Python during this run.
+The two projective charts \(r=1\) and \(u=1\) are exhaustive: if \(p\mid r,u\), squarefreeness of \(d,e\) forces \(p\mid s,v\), contradicting primitiveness. The finite test is reproducible in research/scripts/5_13_squarefree_cover_local_sieve.py. The five survivors also have projective solutions modulo \(2^6,2^7,3^3,3^4,5^3,13^3,97^3\); this is finite evidence only and does not prove compatible \(p\)-adic lifts. The exact pencil invariants, torsion points, and finite-field counts are checked in research/scripts/5_13_shared_jacobian_audit.py. Both scripts were independently replayed in Python during this run.
 
 ### Closeout and boundary
 
