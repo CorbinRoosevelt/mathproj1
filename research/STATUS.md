@@ -1460,3 +1460,8 @@ The previously recorded (11/61) parity proof is withdrawn: it used the false ide
 ## Fixed ratio 3/5 — proved impossible (2026-12-16)
 
 The exceptional \(3/5\) case is now excluded by a hand-checked factorization and 2-isogeny descent; no computer algebra is used. This supersedes the earlier audit entries marking \(3/5\) open. The former modulo-5 nonsquare proof remains withdrawn. Full derivation: [FIXED_RATIO_3_5_IMPOSSIBILITY.md](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The current fixed-ratio ledger has been updated.
+
+
+## Fixed ratio 5/13 — genus-five fiber-product route (2026-12-16)
+
+The exact genus-five curve has been birationally rewritten as a fiber product of two coprime quartics, each with a useful quadratic factorization over Q(i). The four genus-one quotients have two distinct explicitly computed Jacobians. This matches the hypotheses and architecture of González-Jiménez's covering-collection / elliptic-Chabauty method; Stoll's more general Prym covering method is a fallback. The required rank bound is <2 over Q(i), and it has not yet been established. The 5/13 case remains open. Full derivation: [route note](../FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact standard-library audit: [script](scripts/5_13_genus5_fiber_product_audit.py).
