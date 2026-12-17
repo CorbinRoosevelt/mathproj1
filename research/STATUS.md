@@ -4,7 +4,7 @@ The exact system remains
 \[
 U^2+V^2=k^2,\quad x^2=169U^2+25V^2,\quad y^2=25U^2+169V^2,
 \]
-with \(\gcd(U,V)=1\) and opposite parity. Factoring \(x^2-25k^2=144U^2\) and \(y^2-25k^2=144V^2\) gives squarefree parameters \(d,d'\mid15\); primitivity removes all 3-divisible parameters, and coprimality removes \((5,5)\). Three branches remain: \((1,1),(1,5),(5,1)\). A finite residue sieve through \(p\le500\) proves \(11\,134\,893\mid UV\). This is necessary support only; the \(5/13\) case remains open. Details: [factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [local residue screen](scripts/5_13_local_residue_screen.py), [central ledger](../FIXED_RATIO_LEDGER.md).
+with \(\gcd(U,V)=1\) and opposite parity. Factoring \(x^2-25k^2=144U^2\) and \(y^2-25k^2=144V^2\) gives squarefree parameters \(d,d'\mid15\); primitivity removes all 3-divisible parameters, and coprimality removes \((5,5)\). Three branches remain: \((1,1),(1,5),(5,1)\). A finite residue sieve through \(p\le500\) proves \(11\,134\,893\mid UV\). Also, \(\gcd(x,y)=1\) gives a coprime Gaussian parametrization \(R+iS=\varepsilon(9\pm4i)(m+in)^2\), with \(k=m^2+n^2\); compatibility with the original Pythagorean triple forces \(9\mid A\) or \(9\mid B\), where \(A=m^2-n^2\), \(B=2mn\). These are necessary conditions only; the \(5/13\) case remains open. Details: [factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md), [local residue screen](scripts/5_13_local_residue_screen.py), [central ledger](../FIXED_RATIO_LEDGER.md).
 
 ## Fixed ratio 4/5 — impossibility proved (2026-12-16)
 
