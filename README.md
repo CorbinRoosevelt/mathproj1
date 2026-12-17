@@ -634,14 +634,14 @@ The implementation-level literature supplement has been reconciled against the f
 - [M-189: gap-variable linked quadratic norms](M189_GAP_VARIABLE_LINKED_QUADRATIC_NORMS_2026-12-12.md) — exact gap-variable equations for a primitive cuboid, three difference-of-squares identities, and two algebraically linked norms in Z[√−2]. Exploratory only: the norms are dependent, common factors are not excluded, and no descent or nonexistence conclusion is claimed.
 
 
-## 5/13 — literature-guided genus-five covering route
+## 11/61 — literature-guided genus-five covering route
 
 The exact simultaneous-square curve is now birationally expressed as a fiber product of two coprime quartics over Q:
 \[
 Y_1^2=(z^2+121)(121z^2+1),\qquad
 Y_2^2=(61z^2+120z+61)(61z^2-120z+61).
 \]
-Both quartics factor into quadratics over Q(i) under a useful root pairing. The four resulting auxiliary genus-one curves have two distinct Jacobians, explicitly recorded with exact binary-quartic invariants. This opens the covering-collection / elliptic-Chabauty method of González-Jiménez (2015); Stoll's diagonal genus-five Prym method is a fallback. This is a new exact model, not a 5/13 exclusion. Full derivation and the no-loop protocol: [literature route note](FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md); exact audit: [Python script](research/scripts/5_13_genus5_fiber_product_audit.py). The 5/13 case remains open.
+Both quartics factor into quadratics over Q(i) under a useful root pairing. The four resulting auxiliary genus-one curves have two distinct Jacobians, explicitly recorded with exact binary-quartic invariants. This opens the covering-collection / elliptic-Chabauty method of González-Jiménez (2015); Stoll's diagonal genus-five Prym method is a fallback. This is a new exact model, not a 5/13 exclusion. This is the 11/61 curve, not 5/13. Full derivation: [11/61 literature route note](FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md); historical implementation filenames are documented as misattributed.
 
 
 The (C,B) root pairing has two sign quotients with a certified rank-two Jacobian over Q(i), so those signs cannot serve at the trivial covering twist. The literature method requires only one suitable sign per twist, so the pairing remains live. Exact rank audit is catalogued in the research scripts.
@@ -672,3 +672,8 @@ The genus-three square-coordinate curve D and the rank-one quartic D0 have a fib
 ## Fixed ratio 5/13 — exact rank of the genus-three rho quotient
 
 The genus-three curve \(D:z^2=Q(\rho^2)\) has \(J(D)\sim E_Q\times J(C_2)\). An exact 2-isogeny descent proves \(\operatorname{rank}E_Q=1\); since \(\operatorname{rank}J(C_2)=3\), this gives \(\operatorname{rank}J(D)=4\). Ordinary Chabauty on D is therefore unavailable. See [the proof](research/5_13_D_GENUS3_JACOBIAN_RANK4.md) and [exact script](research/scripts/5_13_D_genus3_jacobian_descent.py).
+
+
+## Fixed ratio 5/13 — proved impossible
+
+The exceptional 5/13 case is now excluded by a genus-two reciprocal quotient mapping the required real interval to positive finite x-coordinates on \(E:y^2=x^3+704545920^2x\). This elliptic curve is isomorphic to \(Y^2=X^3+X\), which has rank zero and only two rational points. The required interval maps to neither. See [the complete proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact verification script](research/scripts/5_13_G2_rankzero_obstruction.py). This closes every feasible reduced numerator-5 ratio, but does not solve the unrestricted perfect-cuboid problem.
