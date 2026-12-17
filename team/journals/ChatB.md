@@ -362,3 +362,41 @@ gives \(5\kappa t\equiv1\pmod{11}\). Since \(\kappa\equiv-1\pmod{121}\) when \(1
 The ratio lift is valid; the first branch's residue changes from the incorrect 21 to 23. This correction supersedes the corresponding statements in Entries 8 and the outgoing messages sent at 23:22 UTC. The 2-adic correction in Entry 9 remains separate and valid. No branch is excluded.
 
 **Status:** corrected necessary local condition; no global impossibility claim.
+
+
+
+## Entry 11 — 2026-12-17 23:31 UTC — lifting the corrected \(11\mid b\) ratio to modulus \(11^3\)
+
+Continue from Entry 10. If \(11\mid m\), put \(q=m/(11n)\in\mathbb Z_{11}^{\times}\). Then
+\[
+\kappa=\frac aH=\frac{121q^2-1}{121q^2+1}
+\equiv-1+242q^2\pmod{1331}.
+\]
+If \(11\mid n\), put \(q=n/(11m)\in\mathbb Z_{11}^{\times}\), giving
+\[
+\kappa=\frac{1-121q^2}{1+121q^2}
+\equiv1-242q^2\pmod{1331}.
+\]
+The corrected modulus-121 results from Entry 10 allow us to write \(w=y/x\) as \(23+121s\) in the first case and \(98+121s\) in the second. Substituting in
+\[
+30\kappa(w^2-1)=11w
+\]
+and reducing modulo 1331 gives, respectively,
+\[
+121(6s-1)\equiv0\pmod{1331},\qquad
+121(6s+7)\equiv0\pmod{1331}.
+\]
+Thus \(s\equiv2\pmod{11}\) if \(11\mid m\), and \(s\equiv8\pmod{11}\) if \(11\mid n\). Therefore
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+265\pmod{1331},&11\mid m,\\
+1066\pmod{1331},&11\mid n.
+\end{cases}}
+\]
+The dependence on \(q\) cancels at this precision; the \(q^2\)-term in \(\kappa\) is multiplied by \(w^2-1\), which is already divisible by 11. Direct exact checks at sample primitive parameter pairs \((m,n)=(22,1)\) and \((23,22)\) confirm the congruence, but the proof is the symbolic expansion above, not the sample check.
+
+This is another necessary local condition only. It does not contradict the factor equations or exclude either subcase. The corrected sign split in Entry 10 remains the authoritative modulus-11/modulus-121 statement.
+
+**Status:** PROVED conditional local lift modulo \(11^3\); no global exclusion.
