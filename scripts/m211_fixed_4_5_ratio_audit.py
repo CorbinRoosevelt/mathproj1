@@ -107,5 +107,5 @@ assert branches_primitive == {
 branches_final = branches_primitive - {(1, 1), (3, 3), (3, 15), (15, 3)}
 assert branches_final == {(1, 5), (5, 1)}
 assert (2*2) % 5 == 4  # -1 is a square mod 5: 2^2 = -1 mod 5.
-assert (2*2) % 3 == 1  # -1 is a nonsquare mod 3.
+assert 2 not in {x*x % 3 for x in range(3)}  # -1 = 2 is a nonsquare mod 3.
 print("4/5 squarefree branch audit: only (d,d')=(1,5),(5,1) survive")
