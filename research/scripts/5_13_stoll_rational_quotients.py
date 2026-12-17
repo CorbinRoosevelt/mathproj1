@@ -198,6 +198,7 @@ for i in range(5):
         models.append(("II", (i, j, k, l, m), A, B, bp, bpp))
 
 results = []
+factor_pairs = []  # exact quadratic factors L1,L2 for each quartic, in ascending order
 for kind, inds, A, B, r1, r2 in models:
     s1, s2 = sqrt_fraction(r1), sqrt_fraction(r2)
     if s1 is None or s2 is None:
@@ -228,6 +229,7 @@ for kind, inds, A, B, r1, r2 in models:
     quartic_low = pscale(1/gamma, pmul(L1, L2))
     quartic_low += [F(0)]*(5-len(quartic_low))
     quartic_high = list(reversed(quartic_low))
+    factor_pairs.append((list(L1), list(L2)))
     I, J = quartic_invariants(quartic_high)
     j = j_invariant(I, J)
     results.append((kind, inds, P, gamma, quartic_high, I, J, j))
