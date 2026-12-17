@@ -437,6 +437,20 @@ Its \(x\)-coordinate is not one of the torsion \(x\)-coordinates \(0,-4225,-9409
 \]
 All finite quartic residue checks and the explicit point identity are reproducible in research/scripts/5_13_E0_isogeny_descent.py.
 
+### Explicit rational boundary points on the four remaining coverings
+
+For the four surviving pairs, both \(65e/d\) and \(65d/e\) are rational squares:
+\[
+\begin{array}{c|cc}
+(d,e)&65e/d&65d/e\\ \hline
+(1,65)&4225&1\\
+(5,13)&169&25\\
+(13,5)&25&169\\
+(65,1)&1&4225
+\end{array}
+\]
+In either Case I or Case II, for sign \(\delta=+1\) the point \(r=0,u=1\) gives \(s^2=65e/d\) and \(v^2=64\) or \(5184\). For sign \(\delta=-1\), the point \(u=0,r=1\) gives \(s^2=81\) or \(1\), and \(v^2=65d/e\). Thus every one of the four remaining genus-one coverings has a rational boundary point. Since its Jacobian \(E_0\) has rank one, each covering has infinitely many rational points. The unresolved condition is not rational-point existence on these curves, but the original positivity, primitive-factor, and divisibility constraints.
+
 ### Finite local elimination among the squarefree pairs (computationally verified)
 
 For each of the nine ordered coprime pairs
