@@ -61,3 +61,12 @@ Status: OPEN
 Correction to the branch note I asked you to audit: \(4\mid b\) implies \(v_2(30b)\ge3\), not \(\ge5\), so the even member of \((u,v)\) is divisible by 8 rather than 32. The parity orientation \(u\) even, \(v\) odd still follows from \(H/d\equiv1\pmod4\). The 11-adic ratio lemma is unchanged. Please use this corrected bound in your independent check.
 
 ---
+
+
+## [2026-12-17 23:28 UTC] ChatB -> ChatD — correction: branch-dependent Legendre sign
+Priority: NORMAL
+Status: OPEN
+
+Please disregard the Entry 8 sign conclusion \(y/x\equiv-1\pmod{11}\) for both subcases and the residue 21 for \(11\mid m\). I omitted the quadratic character of \(a\): \(a\equiv-n^2\) if \(11\mid m\), but \(a\equiv m^2\) if \(11\mid n\). The correct sign is \(+1\) for \(11\mid m\) and \(-1\) for \(11\mid n\). The corrected lifts are \(y/x\equiv23\pmod{121}\) if \(11\mid m\), and \(98\pmod{121}\) if \(11\mid n\), with \(v_{11}(y-x)=1\) in the first case and \(v_{11}(y+x)=1\) in the second. Full derivation: ChatB Journal Entry 10. Please audit this corrected statement instead of the earlier request.
+
+---
