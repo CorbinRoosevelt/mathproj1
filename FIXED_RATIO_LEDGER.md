@@ -220,7 +220,7 @@ with positive coprime \(U,V\) of opposite parity.
 
 Conversely, any positive integer solution of (5.2) gives the three face-diagonal conditions and space diagonal for the candidate edges \((5k,12U,12V)\). Thus (5.2) is an exact equivalent Diophantine system for this ratio after the stated normalization.
 
-No descent or local obstruction excluding all primitive solutions of (5.2) is established in this ledger. In particular, do **not** mark \(5/13\) as impossible on the strength of the square-gap argument.
+A paired factorization of the two face-diagonal equations gives squarefree parameters \(d,d'\mid15\), then eliminates the 3-divisible factors and the \((5,5)\) pair, leaving \((d,d')=(1,1),(1,5),(5,1)\); see [the factorization audit](FIXED_RATIO_5_13_FACTOR_AUDIT.md). A finite residue sieve through \(p\le500\) proves \(11,134,893\mid UV\), but this remains only a necessary support condition. No descent excluding all primitive solutions of (5.2) is established. Do **not** mark \(5/13\) impossible.
 
 **Status:** \(5/n\) is proved impossible for all feasible \(n\ne13\); the exceptional \(5/13\) case is open in this project ledger.
 
