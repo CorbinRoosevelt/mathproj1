@@ -215,7 +215,6 @@ assert req(lhs_minus, rhs_minus)
 # The exact scalings send both quotient equations to E_H.
 assert 676**3 == 26**6
 assert 100**3 == 1000**2
-x_plus = (F(1, 676), [F(1)])  # placeholder is replaced below by rational-function pair
 x_plus = (pscale(F(1, 676), r[0]), r[1])
 x_minus = radd((pscale(F(1, 100), r[0]), r[1]),
                ([F(-144)], [F(1)]))
@@ -259,7 +258,6 @@ Q = [F(a**4), F(-4*a**3), F(6*a*a + b*b), F(-4*a), F(1)]
 # Q(t)=(t-a)^4+b^2*t^2
 R = [F(1024*26244), F(-(1024+26244)), F(1)]
 # R(t)=(t-1024)(t-26244)
-X_t = (ppow([F(a*a), F(-2*a), F(1)], 1), [F(0), F(1)])
 # X=(t-a)^2/t = t+a^2/t-2a
 X_t = ([F(a*a), F(-2*a), F(1)], [F(0), F(1)])
 X_plus_4a = radd(X_t, ([F(4*a)], [F(1)]))
