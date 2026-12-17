@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "17ac4b2fc14d2a61156be33b8fe3cdea03f3cf61",
+  "snapshot_commit": "b0a894310bd74ba3415c6d1579374770745bdba8",
   "count": 750,
   "entries": [
     {
@@ -3191,8 +3191,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "3b54cced6d9676fe7d9511237ff5f84f1d56a61d",
-      "size_bytes": 76410,
+      "blob_sha": "f874828a1cc229296ca3c12814957529d21da16b",
+      "size_bytes": 76420,
       "category": "documentation"
     },
     {
@@ -3257,14 +3257,14 @@
     },
     {
       "path": "research/CLAIM_LEDGER.md",
-      "blob_sha": "cc1054eb9b812b607a6716819d05dae56cb14ea4",
-      "size_bytes": 23035,
+      "blob_sha": "4319382d911e3c765272727cf836d734cabaa307",
+      "size_bytes": 23875,
       "category": "knowledge_base"
     },
     {
       "path": "research/claims.json",
-      "blob_sha": "10bcb81a7c9f27ad0ec695a593300ddf4f7bd6ef",
-      "size_bytes": 311673,
+      "blob_sha": "2a0369892c468dba71b8bb83fa29ddcbe5dafca5",
+      "size_bytes": 312577,
       "category": "knowledge_base"
     },
     {
@@ -3287,8 +3287,8 @@
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "185b7a0ea62811be8298a9ff1f050e88c4b87a73",
-      "size_bytes": 87815,
+      "blob_sha": "96a87538268bc7ad4b0b257acf24d68f3513f7ed",
+      "size_bytes": 87981,
       "category": "research"
     },
     {
