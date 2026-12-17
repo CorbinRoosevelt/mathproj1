@@ -25,7 +25,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(1\) | \(n\geq2\) | Excluded | \(n^2-1\) lies strictly between consecutive squares |
 | \(2\) | \(n\geq3\) | Excluded | \((n-m)(n+m)=4\) has no admissible solution |
 | \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
-| \(3\) | \(n=5\) | Open after audit | The recorded modulo-5 argument used the false claim that \(-1\) is a nonsquare modulo \(5\) |
+| \(3\) | \(n=5\) | **Excluded** | Factorization forces (5\mid b); a 2-isogeny descent proves rank zero for (Y^2=X(X+9)(X+25)) |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo \(5\) |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
@@ -88,17 +88,33 @@ The positive factor pairs of \(9\) with the same parity are \((1,9)\) and \((3,3
 \]
 Only \(n=5\) lies in the feasible range \(n\geq4\). Therefore all \(n\geq4\), \(n\ne5\), are excluded.
 
-### 3.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+### 3.2 The exceptional denominator \(n=5\): excluded
 
-The square-gap argument leaves \(3/5\) as the exceptional ratio. The former modulo-5 argument in this section was invalid and is withdrawn.
+The former modulo-5 proof was invalid and remains withdrawn. It is replaced by the proof in [FIXED_RATIO_3_5_IMPOSSIBILITY.md](FIXED_RATIO_3_5_IMPOSSIBILITY.md).
 
-It correctly derives \(b=4B,\ c=4C\) and \(B^2+C^2=k^2\). But it then asserts that \(-1\) is a quadratic nonresidue modulo \(5\). This is false: \(2^2\equiv-1\pmod5\). Consequently:
-- \(5\mid k\) does not force \(5\mid b,c\);
-- congruences such as \(u^2\equiv-C^2\pmod5\) do not force \(5\mid C\).
+The exact simultaneous-square system is
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+9b^2,\quad N^2=9a^2+25b^2,\quad \gcd(a,b)=1.
+\]
+Taking \(a\) odd and \(b\) even, factorization of
+\[
+M^2+16b^2=N^2+16a^2=25H^2
+\]
+shows that the two factors of \(25H^2-M^2\) have common odd prime divisors only at \(5\). Their squarefree parts must coincide; parity modulo \(8\) rules out squarefree part \(1\), forcing
+\[
+5\mid b,\qquad b=5xy,\qquad H=x^2+4y^2.
+\]
+The other diagonal similarly gives \(a=uv\). Combining the equations yields
+\[
+a^2=(x^2-y^2)(x^2-16y^2).
+\]
+A gcd and modulo-8 argument forces both factors to be squares. This produces a rational point with positive square \(X=t^2\) on
+\[
+E:\quad Y^2=X(X+9)(X+25).
+\]
+A hand-checked 2-isogeny descent gives \(\operatorname{rank}E(\mathbb Q)=0\), and reduction at \(7,11\) shows that its rational points have positive \(X\)-coordinate only \(15\), which is not a rational square. Contradiction.
 
-The contradiction at the end therefore does not follow. No replacement proof is established here. The exact general reduction for an exceptional ratio \(r/n\), where \(s^2=n^2-r^2\), is recorded in §8 below.
-
-**Status:** all feasible \(3/n\) with \(n\ne5\) are excluded by the opposite-face square test; \(3/5\) is open in this project.
+**Status:** \(3/5\) is excluded. Together with §3.1, every feasible ratio \(3/n\) is now excluded.
 
 ## 4. Numerator \(4\): every \(4/n\) is impossible
 
