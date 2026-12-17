@@ -2604,3 +2604,63 @@ For a full rational 2-torsion curve E: y^2=(x-e_1)(x-e_2)(x-e_3), the usual Kumm
 
 Before responding to the user, append a concise new journal entry stating: (i) exact files read/changed; (ii) exact mathematical work completed; (iii) claims proved versus unresolved; (iv) any failed avenue and the mathematical reason; (v) literature actually consulted; (vi) the next single concrete task. Update the route note/status/catalog if the work changes the roadmap. Verify the resulting Git commit and reread the end of the journal. Never say the problem is solved unless the full proof and its translation to the original problem have been audited.
 
+
+
+## Entry 49 — Correct the 5/13–11/61 conflation; derive the actual 5/13 full-cover maps
+
+**Date:** 2026-12-17
+
+### Critical correction to Entry 48 and the earlier 5/13 route
+
+A direct comparison of the exact reduction notes shows that the genus-five diagonal curve used in the supposed 5/13 Stoll route,
+\[
+H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2,
+\]
+is the 11/61 fixed-ratio curve. It is the curve treated in FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md. The actual 5/13 reduction is instead
+\[
+U^2+V^2=k^2,\quad X^2=169U^2+25V^2,\quad Y^2=25U^2+169V^2.
+\]
+No derivation identifying the 61/11 curve with the 5/13 system exists in the repository. Entry 48's proposed Stoll/Prym workstream, and the file FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md as then written, were therefore misattributed. The associated scripts named 5_13_stoll_*, 5_13_ten_diagonal_models.py, and 5_13_Ha_model_quartic_audit.py compute on the 61/11 curve, not on the 5/13 curve. They are not evidence for 5/13. The two erroneous new files created during this run were removed rather than retained under the wrong target name.
+
+This is a material correction, not a change in the 5/13 target. The valid 5/13 work remains the paired-factorization and Gaussian-product route documented in FIXED_RATIO_5_13_FACTOR_AUDIT.md, FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md, and M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md.
+
+### Exact 5/13 map calculation completed
+
+Starting from the sixteen full-cover models (four pairs (d,e)=(1,65),(5,13),(13,5),(65,1), two cases, and two signs), derived explicit rational birational maps to
+\[
+E_0:\ y^2=x(x+4225)(x+9409).
+\]
+The generic transformation and all sixteen parameter specializations are documented in research/5_13_FULL_COVER_E0_AND_GENUS5.md and checked by research/scripts/5_13_full_cover_E0_maps.py.
+
+The boundary point t=0 maps to (-9409,0). After translation by this 2-torsion point, the common Kummer functions are [x+9409] and [-x(x+9409)]. Exact positivity analysis shows that all four covering coordinates are positive precisely on the arc
+\[
+-9409<x<-6305,\qquad y>0.
+\]
+Thus the rank-one result for E0 alone does not exclude positive rational points.
+
+### Reinstating the missing Pythagorean condition
+
+The bare full-cover equations impose the two squarefree paired-factor equations, but not by themselves the requirement that the Gaussian legs have a common hypotenuse. In Case I the legs are 9dr^2 and 8eu^2; in Case II they are dr^2 and 72eu^2. Imposing their sum-of-squares condition gives a quartic z^2=alpha t^4+beta whose Jacobian is the congruent-number curve
+\[
+E_{65}:\ \mathcal Y^2=\mathcal X^3-9360^2\mathcal X.
+\]
+Pulling this quartic back through the E0 map yields the same squarefree genus-three curve C3 and genus-five quotient C5 in all sixteen cases:
+\[
+C_3:\ W^2=H(x),\qquad C_5:\ V^2=x(x+4225)(x+9409)H(x),
+\]
+where
+\[
+H(x)=((x+4225)^2+4680^2)^4+
+18720^2[x(x+4225)(x+9409)]^2.
+\]
+The explicit factorization, squarefreeness checks, and genus-nine V4 fiber product X9 are in the new note/script. Every original solution yields a rational point on C5 in the interval -9409<x<-6305, V>0, and a lift to X9. C5 is only a necessary quotient until the lifting condition is addressed.
+
+### Current proof boundary and next task
+
+5/13 remains **unsolved**. No rank or Selmer result for J(C3) or J(C5), no Chabauty result, and no rational-point completeness statement has been established. The exact next task is to compute independently certified Selmer/rank information for J(C3) and J(C5), exploit the V4 quotient decomposition of X9, and combine it with the primitive gcd and forced-support condition 11134893 | UV. Do not resume the 61/11 Stoll/Prym calculations as if they applied to 5/13.
+
+### Files read or changed this run
+
+Read and cross-checked: M213_FIXED_5_13_RATIO_REDUCTION_2026-12-13.md; FIXED_RATIO_5_13_FACTOR_AUDIT.md; FIXED_RATIO_5_13_GAUSSIAN_PRODUCT_AUDIT.md; FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md; research/STATUS.md; research/FILE_CATALOG.md; research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md; FIXED_RATIO_5_13_GENUS5_COVERING_LITERATURE_ROUTE.md; the existing 5_13 Stoll scripts and E0/local-sieve scripts.
+
+Added: research/5_13_FULL_COVER_E0_AND_GENUS5.md; research/scripts/5_13_full_cover_E0_maps.py. Removed the two transient files that had incorrectly been added under the 5_13 Stoll label. The exact map script checks all sixteen maps, inverse identities, Kummer translation, positivity endpoints, the universal quartic coefficient, and squarefreeness/genus of C3 and C5.
