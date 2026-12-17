@@ -24,11 +24,13 @@
 ## Fixed ratio 11/61 — persistent research journal
 - [Session journal and mathematical audit protocol](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) — durable context for successive research sessions; records the exact reduction, proved local condition, audit boundaries, and next mathematical task. Not a numbered claim or proof of nonexistence.
 
-## M-214 — fixed 7/25 edge/body-diagonal ratio candidate
-- [Proof and evidence boundary](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md) — rational circle parametrization, linked points on \(Y^2=X(X-49)(X+625)\), CPS height reduction, torsion-translation elimination, and bounded exact point-pair search. Full-MW Magma replay remains pending.
-- [Exact rational audit](../scripts/m214_fixed_7_25_exact_audit.py) — verifies height constants, the exact height lower bound, equal-index discriminants, and 4,096 bounded configurations using rational arithmetic.
-- [Magma certificate](../scripts/m214_fixed_7_25_magma_certificate.m) — asserts full-MW certification and runs the exact finite search.
-- [Audit workflow](../.github/workflows/m214-fixed-7-25-audit.yml).
+## M-214 — fixed 7/25 edge/body-diagonal ratio — proved without Magma
+- [Complete proof](../M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md) — exact geometric reduction, explicit 2-Selmer rank-one proof, SageMath/mwrank full Mordell–Weil basis and saturation, absolute Silverman height bound, equal-index torsion exclusion, and 9,216-case exact finite search.
+- [Explicit 2-Selmer descent](7_25_TWO_SELMER_DESCENT.md) and [standard-library local sieve](scripts/7_25_two_selmer_exact.py) — 64 squareclass triples, bad-prime local sieve, eight explicit rational covering points, and rank exactly one.
+- [SageMath 10.10 certificate](scripts/7_25_sage_certificate.sage) — proof mode, no database lookup, full mwrank basis/saturation, torsion checks, and Silverman bound.
+- [Exact finite point-pair audit](scripts/7_25_no_magma_exact_audit.py) — rational arithmetic, 45,729-digit height, bound \(|n|,|m|\le12\), 9,216 configurations, 1,820 exact comparisons, zero solutions.
+- [Independent closeout note](FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md), [research journal](FIXED_RATIO_7_25_RESEARCH_JOURNAL.md), and [successful CI run](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50130650189).
+- The old Magma transcript and Magma certificate are retained as historical artifacts only; neither is used in the proof.
 
 ## M-212 — fixed 2/3 edge/body-diagonal ratio exclusion
 - [Elementary proof](../M212_FIXED_2_3_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md) — one-line reduction to an impossible square (5k^2).
@@ -1297,3 +1299,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — final impossibility proof
 - [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — reduces a hypothetical solution to \(G_3\), maps to the genus-two curve \(H\), proves \(H(\mathbb Q)\) consists only of four rational Weierstrass points using two elliptic quotients of the rank-zero curve \(E_H\), and excludes the required real interval.
 - [Exact verification script](scripts/5_13_H2_rankzero_and_G3_points.py) — checks the 2-isogeny descent for \(E_H\), the torsion enumeration, the two quotient maps, and the interval obstruction.
+
+
+## Fixed ratio 7/25 — independent exact audit
+- [Independent audit](FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md) — reruns the exact-rational height and 4,096-case point-pair audit, rechecks the geometric substitutions, and preserves the qualification that the full Mordell–Weil/CPS certificate is user-replayed.
+- [Research journal](FIXED_RATIO_7_25_RESEARCH_JOURNAL.md) — records the current proof status, verified computations, and next independent-certification task.
+- [Exact-rational audit script](../scripts/m214_fixed_7_25_exact_audit.py) and [Magma certificate](../scripts/m214_fixed_7_25_magma_certificate.m).

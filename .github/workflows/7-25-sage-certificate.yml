@@ -1,0 +1,19 @@
+name: 7-25 Magma-free SageMath and exact proof certificate
+on:
+  push:
+    branches:
+      - work/7-25-independent-audit
+  workflow_dispatch:
+jobs:
+  exact-descent-and-mw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run exact 2-Selmer local sieve
+        run: python3 research/scripts/7_25_two_selmer_exact.py
+      - name: Run exact finite point-pair search
+        run: python3 research/scripts/7_25_no_magma_exact_audit.py
+      - name: Run SageMath and mwrank certificate
+        run: |
+          docker run --rm -v "$PWD:/repo" -w /repo sagemath/sagemath:10.10 \
+            sage research/scripts/7_25_sage_certificate.sage
