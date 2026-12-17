@@ -66,7 +66,7 @@ for P in (P0, Q0):
 def count_points_mod_p(p):
     count = 1  # point at infinity
     for x in range(p):
-        rhs = (x**3 + A0 * x*x + B0) % p
+        rhs = (x**3 + A0 * x*x + B0 * x) % p
         count += sum(1 for y in range(p) if y*y % p == rhs)
     return count
 
