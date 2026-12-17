@@ -177,7 +177,7 @@ The second is the infeasible boundary \(n=5\). Thus every feasible denominator \
 
 ### 5.2 The exceptional ratio \(5/13\): reduced simultaneous-square system
 
-The elementary square-gap argument does **not** decide \(5/13\). The following is a further reduction, not a proof of impossibility.
+The elementary square-gap argument leaves only \(5/13\). The following reduction leads to the final elliptic obstruction in [the proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md).
 
 Assume a primitive perfect cuboid has
 \[
