@@ -10,6 +10,7 @@ A factor-gcd descent proves the necessary condition \(11\mid ab\), which combine
 - [Exact reduction and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
 - [Factor-gcd descent and remaining branches](FIXED_RATIO_11_61_FACTOR_DESCENT.md)
 - [Exact residue audit](research/scripts/11_61_factor_descent_audit.py); [CI workflow](.github/workflows/11-61-factor-descent-audit.yml)
+- [Explicit quotient Kummer maps and local images](FIXED_RATIO_11_61_KUMMER_MAPS.md); [exact audit script](research/scripts/11_61_kummer_maps.py)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 
 ---
