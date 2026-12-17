@@ -1230,3 +1230,6 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [All nine exact root pairings](scripts/5_13_genus5_all_root_pairings.py) — exact Gaussian-rational enumeration of the three pairings for each monic quartic; records the eight Q(i) combinations and identifies the four combinations whose auxiliary Jacobians all descend to Q. No rank calculation.
+
+
+- [Congruent-number rank audit for the (C,B) sign quotient](scripts/5_13_congruent_671_monsky_audit.py) — exact Monsky matrix, 2-Selmer rank bound, explicit area-671 triangle, reduction-based torsion bound, and rank-two conclusion over Q(i).
