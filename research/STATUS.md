@@ -1421,3 +1421,8 @@ Added [M-192](../M-192_MINUS_FACTOR_2ADIC_KUMMER_CONGRUENCE_2026-12-12.md). For 
 
 ## Dual 2-isogeny local Kummer analysis (2026-12-12)
 Added [dual-isogeny local analysis](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md). At an odd prime \(p\mid a\), \(p\nmid b\), with \(p\mid\delta\), the dual quartic is locally soluble exactly when \(V\) is a unit and \(v_p(U)<2v_p(a)\); this is a coordinate valuation bound, not a restriction \(p\equiv1\pmod4\). At 2, even \(\delta\) forces \(U\) even and \(V\) odd; for odd \(\delta\), the cases \((U,V)\equiv(1,0),(1,1)\pmod2\) force respectively \(\delta\equiv1,5\pmod8\). These are local necessary conditions and do not determine the global Kummer image.
+
+
+## Fixed ratio 11/61 — exact isogeny Selmer calculation (2026-12-16)
+
+The (E_H) first-isogeny Selmer group has now been computed exactly: it has 32 classes, all locally soluble everywhere. Exhaustive (p^2) checks over all 128 signed squarefree divisors at the seven bad primes eliminate every other class; explicit Hensel witnesses, 2-adic square witnesses, and the Hasse bound at good primes certify local solubility of all survivors. The dual-isogeny Selmer group is exactly trivial. Thus (1le r(E_H)le3); the remaining issue is global rational solubility of the three nontrivial coset representatives, not further local testing. The exact certificate is [here](scripts/11_61_eh_exact_selmer_local.py), with the full derivation in [the fixed-ratio companion](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md).
