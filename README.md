@@ -674,9 +674,8 @@ The genus-three square-coordinate curve D and the rank-one quartic D0 have a fib
 The genus-three curve \(D:z^2=Q(\rho^2)\) has \(J(D)\sim E_Q\times J(C_2)\). An exact 2-isogeny descent proves \(\operatorname{rank}E_Q=1\); since \(\operatorname{rank}J(C_2)=3\), this gives \(\operatorname{rank}J(D)=4\). Ordinary Chabauty on D is therefore unavailable. See [the proof](research/5_13_D_GENUS3_JACOBIAN_RANK4.md) and [exact script](research/scripts/5_13_D_genus3_jacobian_descent.py).
 
 
-## Fixed ratio 5/13 — corrected genus-two elliptic quotient
+## Fixed ratio 5/13 — proved impossible
 
-The reciprocal quotient of the genus-two curve maps to \(E_{130}:y^2=x^3+130^2x\), which has exact rank 2 by a 2-isogeny descent. The former rank-zero argument was withdrawn: \(704545920=130\cdot2328^2\), so the quotient is a twist of \(y^2=x^3+x\), not isomorphic to it. The required interval maps to \(0<x<144\), and this elliptic factor alone does not rule it out. The 5/13 case remains open. See the [correction and corrected quotient proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact rank-two audit](research/scripts/5_13_G2_elliptic_quotient_rank2.py).
+The exceptional fixed-ratio 5/13 case is now closed. The square-coordinate and discriminant descents reduce a hypothetical solution to a rational point on \(G_3:v^2=tQ(t)R(t)\) with \(0<t<1024\). A degree-two quotient maps \(G_3\) to a genus-two curve \(H\). Two elliptic quotient maps from \(H\), together with an exact rank-zero 2-isogeny descent on \(E_H:y^2=x(x-25)(x+144)\), prove that \(H(\mathbb Q)\) consists only of its four rational Weierstrass points. None lies in the required real region. See the [complete proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact verification script](research/scripts/5_13_H2_rankzero_and_G3_points.py).
 
-
-The full genus-nine \(X_9\) Jacobian has a stronger structural rank lower bound \(\operatorname{rank}J(X_9)\ge9\), equal to its genus. This comes from a further split of the genus-five quotient into genus-two and genus-three factors. It is not a rational-point classification; see [the quotient decomposition and rank certificate](research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md).
+The full genus-nine cover is also now structurally understood to have \(\operatorname{rank}J(X_9)(\mathbb Q)=9\); see [the quotient decomposition and exact rank calculation](research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md). This rank calculation is supplementary to the direct genus-two quotient obstruction.
