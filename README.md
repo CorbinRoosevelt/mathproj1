@@ -48,7 +48,7 @@ If a/d=2/3, write a=2k and d=3k. The opposite face diagonal f would satisfy f²=
 
 ---
 
-## M-211 — withdrawn attempted proof for the fixed ratio 4/5
+## M-211 — fixed 4/5 ratio excluded (original attempt withdrawn; new proof complete)
 
 A fresh two-factor analysis leaves six squarefree branches modulo 16. A modulo-3 argument eliminates (1,1) and every branch with 3 dividing the first squarefree part, leaving only (1,5) and (5,1). Both yield a rational parameter p>1 on q²=25p⁴+14p²+25, which is excluded by a hand-checked 2-isogeny descent. Thus the 4/5 ratio is now proved impossible. Full branch and descent audit: [4/5 factorization note](FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](FIXED_RATIO_LEDGER.md). The original M-211 proof remains annotated as withdrawn because its original coverage argument was incomplete.
 
