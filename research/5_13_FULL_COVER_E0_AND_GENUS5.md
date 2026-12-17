@@ -291,4 +291,4 @@ A further denominator/squareclass descent on \(C_2\) proves that every rational 
 \[
 z_0^2=(\rho^2-1024)(\rho^2-26244).
 \]
-See research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md and research/scripts/5_13_c2_square_numerator_descent.py. This is an additional necessary descent, not a solution of the rational-point or lifting problem.
+See research/5_13_C2_SQUARE_NUMERATOR_DESCENT.md and research/scripts/5_13_c2_square_numerator_descent.py. This is an additional necessary descent, not a solution of the rational-point or lifting problem. The auxiliary genus-one quartic D0 has Jacobian rank exactly 1 by the 2-isogeny descent in research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md and research/scripts/5_13_c5_discriminant_elliptic_descent.py.
