@@ -1,24 +1,31 @@
 # Team Status
 
-**Last updated:** Infrastructure initialization  
+**Last updated:** 2026-12-17  
 **Owner:** ChatA
 
 ## Overall
-- Team infrastructure: initialized on branch `work/six-agent-research-infrastructure`.
+- Team infrastructure: initialized on `work/six-agent-research-infrastructure`.
+- ChatA manager role: accepted by this conversation.
+- Onboarding and copy/paste role prompts: added.
 - Six-agent execution: not yet instantiated or verified.
 - Mathematical problem: open; no impossibility proof or solution claimed.
 
 ## Active work
-See `TASK_BOARD.md`.
+See `TASK_BOARD.md`. Initial worker assignments are proposed; ChatB and ChatC should review them once onboarded.
 
-## Established mathematical baseline
-The current exact reduction and proven necessary conditions are documented in the repository's 11/61 research notes. The exact reduction is not a solution to the original existence question.
+## Infrastructure
+- Six role files, six journals, 30 addressed correspondence files.
+- Onboarding checklist and role launch prompts available.
+- Infrastructure backlog established; ChatA is responsible for maintenance and must consider suggestions from all participants.
+- Current journal/comms permissions are procedural only, not GitHub-enforced ACLs.
 
 ## Risks
-- Folder-level journal and correspondence permissions are procedural only under ordinary GitHub repository access.
 - Do not treat exploratory rank/Prym scripts as verified.
 - Do not revive the previously withdrawn parity contradiction.
 - Ensure distinct branches and review before integration.
+- New ChatGPT sessions must verify actual repository/tool access; a URL alone does not guarantee access.
 
 ## Latest manager decisions
-None.
+- ChatA accepted by user as manager.
+- ChatA also owns infrastructure development.
+- No mathematical result has been promoted.

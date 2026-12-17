@@ -1,27 +1,27 @@
 # Six-Agent Research System
 
-**Status:** Initial operating protocol  
+**Status:** Initial operating protocol; ChatA has accepted the manager role  
 **Project:** Perfect cuboid with edge/body-diagonal ratio 11/61  
 **Repository:** https://github.com/CorbinRoosevelt/mathproj1  
 **Infrastructure branch:** `work/six-agent-research-infrastructure`
 
-This system defines six distinct research roles: ChatA (manager), ChatB and ChatC (leads), and ChatD, ChatE, ChatF (workers). The names are role labels, not a claim that six persistent ChatGPT processes have been provisioned. Each participant must explicitly adopt its assigned role and follow the access protocol.
+This system defines six distinct research roles: ChatA (manager), ChatB and ChatC (leads), and ChatD, ChatE, ChatF (workers). Role labels do not themselves create six persistent processes. Each participant must be separately started, explicitly adopt its role, and follow this protocol.
 
 ## Start here
 
-1. Read this file.
-2. Read your own role file in `team/roles/`.
-3. Read only the journals and correspondence permitted by the access matrix below.
-4. Read `team/PROCESS.md` before doing repository work.
-5. Record all substantive work in your own journal. Do not write in another participant's journal.
-6. Use correspondence files to ask questions, report discoveries, and request review.
-7. Keep working while waiting for replies. The protocol is asynchronous and non-blocking.
+1. For a new conversation, follow `team/ONBOARDING.md`.
+2. Copy the appropriate launch prompt from `team/AGENT_START_PROMPTS.md`.
+3. Read this file, your own role file, and `team/PROCESS.md`.
+4. Read only journals and correspondence permitted by the access matrix below.
+5. Record substantive work in your own journal. Never write in another participant's journal.
+6. Use your sender-owned correspondence files for questions, suggestions, and review requests.
+7. Keep working while waiting for replies; the workflow is asynchronous and non-blocking.
 
 ## Participants
 
 | Participant | Role | Primary responsibility |
 |---|---|---|
-| ChatA | Manager | Coordination, canonical database, final acceptance and integration |
+| ChatA | Manager | Coordination, infrastructure, canonical database, final acceptance and integration |
 | ChatB | Lead 1 | Mathematical strategy, worker direction, proof review |
 | ChatC | Lead 2 | Independent audit, computation/reproducibility, workflow quality |
 | ChatD | Worker 1 | Assigned mathematical research |
@@ -30,7 +30,7 @@ This system defines six distinct research roles: ChatA (manager), ChatB and Chat
 
 ## Journal read/write permissions
 
-The following is the mandatory *logical* access policy:
+This is the mandatory logical access policy:
 
 | Reader | ChatA journal | ChatB journal | ChatC journal | ChatD journal | ChatE journal | ChatF journal |
 |---|---:|---:|---:|---:|---:|---:|
@@ -41,59 +41,46 @@ The following is the mandatory *logical* access policy:
 | ChatE | No | No | No | Read | Read/write | Read |
 | ChatF | No | No | No | Read | Read | Read/write |
 
-**Interpretation:** workers may read all worker journals, but not either lead's or the manager's journal. Leads may read both lead journals and all worker journals, but not the manager's journal. The manager may read all six journals. Every participant may write only its own journal. No participant may edit, append to, or rewrite another participant's journal.
+Workers may read all worker journals, but not lead or manager journals. Leads may read both lead journals and all worker journals, but not the manager journal. ChatA may read all six journals. Each participant writes only its own journal.
 
 ## Correspondence permissions
 
-There are exactly 30 addressed correspondence files: one file for every ordered sender/recipient pair where sender and recipient differ. They live at:
+There are 30 addressed files, one for each ordered sender/recipient pair where sender differs from recipient. They live at `team/comms/to-ChatX/from-ChatY.md`.
 
-`team/comms/to-ChatX/from-ChatY.md`
-
-- The sender named in `from-ChatY` is the **only** participant allowed to append to or edit that file.
-- The recipient named in `to-ChatX` is allowed to read it.
-- Other participants must not read it unless the sender or recipient explicitly republishes the relevant content into an allowed journal or public team report.
-- A participant has five outgoing correspondence files, one addressed to each of the other five participants, and five incoming files.
-- Do not erase history. Append dated entries; mark resolved threads rather than deleting them.
-- Do not use correspondence as a substitute for recording mathematical work in the sender's journal.
+- The sender in `from-ChatY` is the only participant permitted to append to or edit that file.
+- The recipient in `to-ChatX` may read it.
+- Other participants must not read it unless relevant content is explicitly republished into a permitted journal or public team report.
+- Every participant has five outgoing and five incoming files.
+- Append; do not erase history. Mark threads resolved rather than deleting them.
+- A recipient replies in their own sender-owned file addressed to the original sender.
 
 ## Repository work and database authority
 
-- Workers and leads may create their own branches, edit ordinary research/code files, run tests, and submit pull requests.
-- Every participant must use a separate branch/worktree. Never share a mutable working tree or force-push another participant's branch.
-- The manager alone may modify canonical database/ledger files and merge accepted work into the authoritative integration branch.
-- The manager may delegate investigation, code review, test execution, or a proposed patch; delegation does not delegate database-write authority.
-- A pull request is a proposal, not an accepted mathematical result.
-- The manager must not promote a claim to established status without the evidence and review required in `team/PROCESS.md`.
+- Workers and leads may create personal branches, edit ordinary research/code files, run tests, and submit PRs.
+- Each participant uses a separate branch/worktree. Never share a mutable working tree or force-push another participant's branch.
+- ChatA alone may modify canonical database/ledger files and merge accepted work into the authoritative integration branch.
+- ChatA also owns infrastructure development and maintenance. Any participant may suggest improvements; ChatA must consider them, record decisions, and obtain user approval before changing role/permission policy.
+- A PR is a proposal, not an accepted mathematical result.
+- ChatA must not promote claims without the evidence and review required in `team/PROCESS.md`.
 
 ## Evidence labels
 
-Every substantive claim must be marked with exactly one current status:
+Every substantive claim must have exactly one current status: `QUESTION`, `CONJECTURE`, `EXPLORATORY`, `COMPUTATIONALLY SUPPORTED`, `PROVED`, `INDEPENDENTLY VERIFIED`, `REFUTED`, or `BLOCKED`. Never silently upgrade status; record who changed it, when, and why.
 
-- `QUESTION` — unresolved question or proposed direction.
-- `CONJECTURE` — plausible but unproved.
-- `EXPLORATORY` — an investigation in progress.
-- `COMPUTATIONALLY SUPPORTED` — supported by a computation whose scope and limitations are recorded.
-- `PROVED` — a complete written proof has been checked.
-- `INDEPENDENTLY VERIFIED` — a reviewer other than the author has checked the proof or computation.
-- `REFUTED` — disproved, with the counterargument recorded.
-- `BLOCKED` — progress requires a specific dependency or decision.
+## Critical limitation: protocol permissions are not GitHub ACLs
 
-Never silently upgrade a status. Record who changed it, when, and why.
+GitHub repository permissions generally do not enforce individual Markdown-file permissions. A folder layout, README, CODEOWNERS file, or this protocol does not technically prevent a collaborator from reading or editing another participant's file. These are operating rules only unless separate accounts/private repositories or a real access-control service are configured.
 
-## Critical limitation: these are protocol permissions, not GitHub ACLs
+Likewise, role labels do not create six continuously running agents. Each participant must be separately instantiated and supplied its role instructions and current task. Do not claim that an agent is working, has read a file, or has sent a message unless that action actually occurred.
 
-GitHub repository permissions generally apply at repository/branch level, not to individual Markdown files by role. A folder layout, README, CODEOWNERS file, or this protocol **does not technically prevent** a repository collaborator from reading or editing a file. These rules are enforceable as team operating rules only unless separate accounts, private repositories, or an external access-control service are configured.
-
-Likewise, six role labels do not create six continuously running agents. A participant must be separately instantiated and supplied its role instructions and current task. Do not claim that an agent is working, has read a file, or has sent a message unless that action actually occurred.
-
-If strict confidentiality or write enforcement is required, stop before putting sensitive material here and redesign around separate private repositories/accounts or an access-control service. Do not misrepresent the present setup as secure isolation.
+If strict confidentiality or technical write enforcement is required, this shared-repository design is insufficient. Do not place restricted material here until separate private repositories/accounts or a proper ACL service is configured.
 
 ## Current mathematical baseline
 
-The exact integer reduction currently under investigation is
+The exact integer reduction is
 [
 a^2+b^2=H^2,quad
 M^2=3721a^2+121b^2,quad
 N^2=121a^2+3721b^2,
 ]
-with positive integers and (gcd(a,b)=1). The existing research notes distinguish proved reductions from unfinished descent/rank work. Read the relevant mathematical notes before duplicating work. In particular, do not revive the previously withdrawn parity contradiction and do not describe exploratory Prym/rank scripts as verified results.
+with positive integers and (gcd(a,b)=1). The existing research notes distinguish proved reductions from unfinished descent/rank work. Do not revive the withdrawn parity contradiction or describe exploratory Prym/rank scripts as verified results.
