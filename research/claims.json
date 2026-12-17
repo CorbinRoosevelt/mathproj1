@@ -27,22 +27,6 @@
   ],
   "claims": [
     {
-      "id": "M-215",
-      "statement": "A perfect cuboid with a chosen edge/body-diagonal ratio 11/61 exists if and only if there are positive integers a,b,H,M,N with a^2+b^2=H^2, M^2=3721a^2+121b^2, N^2=121a^2+3721b^2, and gcd(a,b)=1; every such solution also satisfies 399|ab.",
-      "status": "hand_proof_in_scope",
-      "scope": "Exact fixed-ratio equivalence and a necessary local support condition only. The nonexistence of positive solutions to the reduced system is open; no conclusion for the unrestricted perfect-cuboid problem.",
-      "evidence": "Write the fixed edge and body diagonal as 11k and 61k. The opposite face diagonal is 60k. Divide the other two edges by their gcd g; the rational-square-is-an-integer lemma gives H=60k/g in Z and yields the displayed weighted-square system. Conversely, a solution constructs edges (11H,60a,60b) and body diagonal 61H. For p=3,7,19, direct enumeration of nonzero square residues shows that a,b cannot both be units modulo p, so p|ab; coprimality gives 399|ab.",
-      "depends_on": [],
-      "source_files": [
-        "M215_FIXED_11_61_EDGE_RATIO_REDUCTION_2026-12-16.md"
-      ],
-      "gaps": [
-        "Eliminate all positive primitive solutions of the displayed simultaneous-square system, or exhibit one.",
-        "No elliptic-curve rank computation or complete rational-point classification has been carried out.",
-        "This fixed-ratio result does not settle the unrestricted perfect-cuboid problem."
-      ]
-    },
-    {
       "id": "M-214",
       "statement": "The fixed edge-to-space-diagonal ratio 7/25 is excluded, conditional on reproducing the reported full Mordell-Weil certificate for E: Y^2=X(X-49)(X+625).",
       "status": "not_independently_verified",
