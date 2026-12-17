@@ -1435,3 +1435,8 @@ A Magma driver has been added to run `TwoPowerIsogenyDescentRankBound` on all th
 ## Fixed-ratio audit correction (2026-12-16)
 
 The previously recorded (11/61) parity proof is withdrawn: it used the false identity (3721=121\cdot31). The exact reduction and (399\mid ab) local support condition remain valid, but (11/61) is **open**. The (3/5) modulo-5 proof in the fixed-ratio ledger is also withdrawn: (-1) is a square modulo (5), not a nonsquare, so that argument proves no contradiction. See [research journal Entry 20](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) for the complete audit and the universal exceptional-ratio system.
+
+
+## Fixed ratio 3/5 — proved impossible (2026-12-16)
+
+The exceptional \(3/5\) case is now excluded by a hand-checked factorization and 2-isogeny descent; no computer algebra is used. This supersedes the earlier audit entries marking \(3/5\) open. The former modulo-5 nonsquare proof remains withdrawn. Full derivation: [FIXED_RATIO_3_5_IMPOSSIBILITY.md](../FIXED_RATIO_3_5_IMPOSSIBILITY.md). The current fixed-ratio ledger has been updated.
