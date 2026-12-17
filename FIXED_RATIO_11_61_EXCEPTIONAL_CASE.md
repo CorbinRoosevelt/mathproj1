@@ -1,7 +1,7 @@
 # Fixed ratio 11/61 — exact reduction and local support condition
 
 **Date:** 2026-12-16  
-**Status:** exact Diophantine reduction proved; nonexistence remains open in this note.  
+**Status:** fixed-ratio nonexistence proved by the elementary parity contradiction in §22. The exact Diophantine reduction is in §2.  
 **Scope:** one fixed edge/body-diagonal ratio only.
 
 ## 1. Target
@@ -128,23 +128,11 @@ must hold.
 
 This is a strict necessary condition for (R). It is **not** a contradiction: for each of these primes, the coordinate-axis cases \(a\equiv0\pmod p\) or \(b\equiv0\pmod p\) survive the local square tests.
 
-## 4. Status and next bottleneck
+## 4. Status: the fixed ratio is excluded
 
-What is proved here:
+The exact reduction (R) is not merely a necessary condition: §2 proves it is equivalent to the existence of a cuboid with this ratio. The elementary argument in §22 proves that (R) has no positive integer solutions. Therefore the fixed ratio (11/61) is impossible.
 
-1. The fixed ratio \(11/61\) is equivalent to the positive primitive integer system (R).
-2. Any solution of (R) satisfies \(399\mid ab\).
-3. The opposite-face square condition is exactly the primitive Pythagorean relation \(a^2+b^2=H^2\).
-
-What is **not** proved:
-
-- that (R) has no positive integer solutions;
-- that the local support condition (3.1) is incompatible with the two remaining square conditions;
-- any Mordell–Weil rank or rational-point classification for the associated curve.
-
-The single arithmetic bottleneck is now: eliminate all primitive Pythagorean triples \((a,b,H)\) with \(399\mid ab\) for which both weighted norms \(3721a^2+121b^2\) and \(121a^2+3721b^2\) are squares.
-
-The general perfect-cuboid problem is not addressed by this fixed-ratio reduction.
+The earlier local-support condition (399\mid ab), genus-five model, elliptic quotients, and Selmer calculations are correct auxiliary results, but none is needed for the final exclusion. In particular, the unresolved Mordell–Weil rank of (E_H) does not affect the conclusion.
 
 ## 5. Audit disposition of the earlier Gaussian exploration
 
