@@ -126,9 +126,11 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 ## 4. Research plan
 
 1. **Completed for the first model:** exact enumeration of all nine root-pairing combinations. **Completed for all ten models:** exact reduced matrices and quadratic-field degrees for all 90 \((\mathcal R_C,j_3,j_4)\) choices; all fields have degree at most two. See `research/scripts/5_13_ten_diagonal_models.py`.
-2. Compare the four Q-descending combinations first. For a Jacobian E defined over Q, use \(\operatorname{rank}E(\mathbb Q(i))=\operatorname{rank}E(\mathbb Q)+\operatorname{rank}E^{(-1)}(\mathbb Q)\) to reduce the rank target to two rational rank computations. Then compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
-3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Compute the finite twist set \(\widetilde{\mathcal S}\) from the two isogeny Selmer sets.
-4. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\in\{(+,+),(+,-),(-,+),(-,-)\}\) for which the corresponding twisted genus-one curve \(H_s^\delta\) has certified rank \(<2\) over \(\mathbb Q(i)\).** The rank test is per twist: it is not necessary that all four untwisted auxiliary Jacobians have rank below two. Compute a finite-index subgroup for each chosen curve and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the original cover.
+2. Construct the two quartics \(p_3(t),p_4(t)\) for all ten reduced matrices using an independently checked parametrization of the first conic through a known rational point. Verify the resulting fiber-product model is birational to the original curve.
+3. For each of the 90 \((\mathcal R_C,j_3,j_4)\) choices, factor the two quartics over the corresponding field \(L\), compute the four auxiliary genus-one quotients, and record their exact Jacobians. Prefer small discriminant and simple bad-prime sets, but do not choose on field degree alone.
+4. Compute the two isogeny Selmer sets and the finite twist set \(\widetilde{\mathcal S}\) for each promising choice. Use the sign-orbit of known rational points to reduce the twist representatives when the theorem permits it.
+5. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\) for which \(H_s^\delta\) has certified rank \(<[L:\mathbb Q]\).** Thus the required bound is rank zero for \(L=\mathbb Q\), and rank at most one for quadratic \(L\). The sign pair may depend on \(\delta\). Compute a finite-index subgroup and carry out elliptic Chabauty for rational \(t\), then test which points lift to the original curve.
+6. If no candidate among the 90 choices gives a usable rank bound for every twist, move to Stoll's more general Prym/covering collection route.
 5. If no quadratic factorization yields a usable rank bound, move to Stoll's more general Prym/covering collection route, choosing among the 90 candidates by field degree, discriminant, and 2-Selmer rank.
 
 ## 5. Anti-loop / subtask control
@@ -224,7 +226,7 @@ This means the first fiber product (free coordinates \(a,b\), field \(\mathbb Q(
 
 **Important boundary:** the script computes reduced matrices, radicand squareclasses, and field degrees only. It does not yet construct the quartics for all ten models, compute Selmer groups, or establish any rank bound for the new fields.
 
-## 7. Boundary of the result
+## 9. Boundary of the result
 
 **Proved:** the birational fiber-product model (FP), the two monic quadratic factorizations over \(\mathbb Q(i)\), and the normalized binary-quartic invariants/Jacobian models in the table.
 
