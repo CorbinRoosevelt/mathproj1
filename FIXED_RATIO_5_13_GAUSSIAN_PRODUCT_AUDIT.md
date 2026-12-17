@@ -154,6 +154,96 @@ In Case II, \(3\nmid a\). If \(3\mid b\), then \(L_2\) is a 3-adic unit and \(Q=
 \]
 These are exact valuation consequences, not merely checks modulo \(8\) or \(9\). They narrow the normal forms but do not eliminate either one.
 
+## A shared genus-one curve after the squarefree split
+
+Let \(d\) be the common squarefree part of \(a,L_1\), and \(e\) the common squarefree part of \(b,L_2\). Since the factor gcds divide \(65\),
+\[
+d,e\in\{1,5,13,65\},\qquad \gcd(d,e)=1,
+\]
+and write
+\[
+a=dr^2,\quad L_1=ds^2,\qquad
+b=eu^2,\quad L_2=ev^2.
+\]
+The linear identities defining \(L_1,L_2\) give, in Case I,
+\[
+d(s^2-81r^2)=\delta65e u^2,\qquad
+e(64u^2-v^2)=\delta65d r^2,
+\]
+and, in Case II,
+\[
+d(s^2-r^2)=\delta65e u^2,\qquad
+e(5184u^2-v^2)=\delta65d r^2.
+\]
+Multiplication cancels \(d,e,\delta\) and yields
+\[
+(s^2-81r^2)(64u^2-v^2)=65^2r^2u^2
+\tag{7-I}
+\]
+or
+\[
+(s^2-r^2)(5184u^2-v^2)=65^2r^2u^2.
+\tag{7-II}
+\]
+With \(X=s/r\) and \(Y=v/u\), these become
+\[
+(X^2-81)(64-Y^2)=4225
+\]
+and
+\[
+(X^2-1)(5184-Y^2)=4225.
+\]
+Consequently, setting \(Z=Y(X^2-81)\) in Case I and \(Z=Y(X^2-1)\) in Case II gives the genus-one quartics
+\[
+C_I:\quad Z^2=(X^2-81)(64X^2-9409),
+\]
+\[
+C_{II}:\quad Z^2=(X^2-1)(5184X^2-9409).
+\]
+Each has a rational boundary point: respectively \((X,Z)=(97/8,0)\) and \((97/72,0)\).
+
+### Their common Jacobian (exact invariant calculation)
+
+For a binary quartic \(f(X,1)=\alpha X^4+\gamma X^2+\eta\), use
+\[
+I=12\alpha\eta+\gamma^2,\qquad
+J=72\alpha\gamma\eta-2\gamma^3,
+\]
+whose Jacobian model is \(y^2=x^3-27Ix-27J\).
+
+For \(C_I\), \((\alpha,\gamma,\eta)=(64,-14593,81\cdot9409)\); for \(C_{II}\), \((5184,-14593,9409)\). Both give exactly
+\[
+I=798270721,\qquad J=-45033693502462.
+\]
+Thus both quartics have the same Jacobian
+\[
+E_*:\quad y^2=x^3-21553309467x+1215909724566474
+\]
+\[
+\phantom{E_*:}\quad=(x-87558)(x-81933)(x+169491).
+\]
+This common Jacobian is a useful structural compression of the two Gaussian normal forms. It does **not** by itself exclude either case.
+
+### Torsion of the common Jacobian (proved; rank unresolved)
+
+The points
+\[
+P=(49533,16426800),\qquad Q=(125583,22130550)
+\]
+lie on \(E_*\), and direct group-law calculation gives
+\[
+2P=2Q=(87558,0).
+\]
+Together with the three nonzero rational 2-torsion points and \(O\), these give eight distinct rational torsion points. The cubic has good reduction at \(7,11\), with
+\[
+\#E_*(\mathbb F_7)=\#E_*(\mathbb F_{11})=8.
+\]
+The reduction bound therefore shows
+\[
+\boxed{\#E_*(\mathbb Q)_{\rm tors}=8.}
+\]
+No rank is claimed. Determining the rank and the rational points on \(C_I,C_{II}\), then checking whether any can satisfy \(r,s,u,v>0\), is the next global arithmetic task.
+
 This is a new exact reduction of the two Gaussian branches to two pairs of square products with gcd supported on \(\{5,13\}\). It is **not yet** a contradiction: neither Case I nor Case II has been eliminated, and the signs/assignment in (4) must be retained in any further descent.
 
 ## Audit scope and next task
