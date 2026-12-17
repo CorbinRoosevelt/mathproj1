@@ -4,7 +4,7 @@ The exceptional \(4/5\) case remains open. Starting from the exact reversible sy
 \[
 (d,d')\in\{(1,5),(3,3),(3,15),(5,1),(15,3)\}.
 \]
-The integral divisibility conditions \(3\mid dxy\), \(3\mid d'uv\) remain part of the system. No branch is yet excluded, and the withdrawn quartic reduction is not assumed to cover them. Full derivation: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
+The integral divisibility conditions \(3\mid dxy\), \(3\mid d'uv\) remain part of the system. Four branches force exactly one of \(a,b\) divisible by \(5\); the \((3,3)\) branch forces \(5\mid H\) and a soluble modulo-\(25\) fourth-power condition. No 5-adic branch is yet excluded, and the withdrawn quartic reduction is not assumed to cover them. Full derivation: [4/5 factorization audit](../FIXED_RATIO_4_5_FACTOR_AUDIT.md), [fixed-ratio ledger](../FIXED_RATIO_LEDGER.md).
 
 ## Fixed ratio 3/5 — exclusion proof audited and repaired (2026-12-16)
 
