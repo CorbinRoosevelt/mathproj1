@@ -844,3 +844,27 @@ Added research/scripts/11_61_eh_extended_search.cpp. It accepts optional command
 **Errors corrected:** none to the rank interval or subgroup list. The finite search range is now 5000 rather than 1000; this is not promoted to a global non-solubility statement.
 
 **Next concrete task:** replace bounded coordinate search by a certified global 2-isogeny descent on \(E_H\), including a complete local-solubility/Selmer computation or a rigorous descent argument for the 24 remaining quartics. If the rank can be determined exactly, then decide whether the common-lift problem on \(C\) can be attacked by a Mordell–Weil sieve.
+
+
+
+## Entry 11 — 2026-12-16: attempted extension of the \(E_H\) covering box
+
+### Run record
+
+After completing the exact coprime search through \(U,V\le5000\) in Entry 10, I attempted to extend the same 24-covering search to \(U,V\le10000\). The process exceeded the available execution time and was terminated before producing a result.
+
+**No conclusion is drawn from this interrupted run.** In particular, it does not mean that no points were found, nor that the full box was searched. The last completed and reproducible bound remains \(U,V\le5000\), with no points found.
+
+### Disposition
+
+The search through 10000 is recorded as an incomplete attempt, not as evidence. The exact local sieve through \(p\le2000\) and the completed exact covering scan through 5000 remain unchanged. No rank bound or mathematical claim is altered.
+
+**Proved this session:** no new theorem.
+
+**Computationally verified:** the previous completed results remain those in Entry 10.
+
+**Exploratory / unresolved:** a complete search through 10000; exact \(E_H\) rank; global solubility of the 24 remaining quartics; simultaneous lifting on \(C\).
+
+**Errors corrected:** none. The timed-out attempt is explicitly excluded from the completed-search record.
+
+**Next concrete task:** improve the covering-search implementation with modular square-residue filters or a certified descent, rather than simply increasing the brute-force box.
