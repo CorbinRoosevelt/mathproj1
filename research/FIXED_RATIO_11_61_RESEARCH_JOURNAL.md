@@ -2721,3 +2721,54 @@ The exact audit is research/scripts/5_13_genus2_quotient_audit.py; the derivatio
 The genus-two quotient is a necessary image of a 5/13 solution, not an equivalent model: a C2 rational point need not lift to C5. Since its Jacobian rank is already at least the genus, ordinary Chabauty on C2 is unavailable. Quadratic Chabauty, a Mordell--Weil sieve, or a stronger descent/lifting argument is needed. The exact ranks of E+, E-, J(C2), J(C3), and J(C5), and the rational points in the positive interval, remain unknown. 5/13 remains unsolved.
 
 Next concrete task: compute exact 2-isogeny descents for E+ and E- and determine their Mordell--Weil groups; then exploit the two simultaneous elliptic quotient maps to determine C2 rational points in \(0<\tau<1024\). Retain the C5/X9 lifting and original primitive-support conditions.
+
+
+## Entry 51 — Exact ranks of the genus-two quotient's elliptic factors
+
+**Date:** 2026-12-17
+
+### Exact 2-isogeny descents
+
+Read A. Dujella, “15.5 Rank of elliptic curves,” pp. 507–512, especially the 2-isogeny maps, quartic coverings, rank formula \(2^r=|\operatorname{Im}\alpha||\operatorname{Im}\beta|/4\), and the local-solubility discussion:
+https://web.math.pmf.unizg.hr/~duje/pdf/section15-5.pdf.
+The source explicitly warns that local solubility of quartics does not imply rational solubility. No such implication is used here: all surviving squareclasses have explicit rational representatives; every excluded class has a finite-prime obstruction.
+
+For
+\[
+E_+:\ y^2=x^3-288x^2+37636x,\qquad
+E_+':\ y^2=x^3+576x^2-67600x,
+\]
+the local tests leave
+\[
+\operatorname{Im}\alpha_+=\{1,194\},\qquad
+\operatorname{Im}\beta_+=\{1,-1,65,-65\}.
+\]
+The class 194 is represented by \((M,e,N)=(1,1,10)\), giving \((194,1940)\) on \(E_+\). The four dual classes are represented by \(O,(0,0),(585,18915),(-1040/9,100880/27)\). Thus rank \(E_+=1\).
+
+For
+\[
+E_{65}:\ y^2=x^3-65^2x,\qquad
+E_{65}':\ y^2=x^3+4\cdot65^2x,
+\]
+the exact image sets are
+\[
+\operatorname{Im}\alpha_{65}=\{1,-1,65,-65\},\qquad
+\operatorname{Im}\beta_{65}=\{1,10,26,65\}.
+\]
+The first set is represented by the four rational 2-torsion points; the second by \(O,(90,1500),(26,676),(65/4,4225/8)\). The quartic representatives for the nontrivial positive classes are \((M,e,N)=(3,1,50),(1,1,26),(1,2,65)\). Hence rank \(E_{65}=2\).
+
+The exact exhaustive residue tests modulo \(5\), \(16\), \(25\), \(125\), \(169\), and \(256\), together with discriminant supports and all rational representatives, are in research/scripts/5_13_elliptic_factor_2isogeny_descent.py. The full derivation is in research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md.
+
+Since \(E_-\) is 2-isogenous to the 9360-scaled congruent-number curve, which is \(\mathbb Q\)-isomorphic to \(E_{65}\), rank \(E_-=2\). With the \((2,2)\)-isogeny \(J(C_2)\sim E_+\times E_-\), this gives the exact rank
+\[
+\boxed{\operatorname{rank}J(C_2)(\mathbb Q)=1+2=3.}
+\]
+This sharpens Entry 50's lower bound \(\ge2\) to an exact value.
+
+### Consequence and next task
+
+The genus-two quotient \(C_2\) has genus 2 but Jacobian rank 3, so ordinary Chabauty cannot be used. The rational points in \(0<\tau<1024\), lifting to \(C_5\) and \(X_9\), and the original primitive gcd/forced-support conditions remain unresolved. Next task: determine \(C_2(\mathbb Q)\) in the interval using quadratic Chabauty or a certified Mordell--Weil sieve, then impose the lifting and original arithmetic conditions.
+
+### Files added or updated
+
+Added research/5_13_ELLIPTIC_FACTOR_2ISOGENY_DESCENT.md and research/scripts/5_13_elliptic_factor_2isogeny_descent.py. Updated research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md, research/5_13_FULL_COVER_E0_AND_GENUS5.md, research/STATUS.md, research/CLAIM_LEDGER.md, FIXED_RATIO_LEDGER.md, README.md, and research/FILE_CATALOG.md to record the exact rank 3 and the new next task.
