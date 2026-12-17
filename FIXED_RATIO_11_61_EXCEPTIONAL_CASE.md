@@ -492,3 +492,24 @@ The reproducible program is research/scripts/11_61_eh_extended_search.cpp; compi
 ## 17. Incomplete larger-box attempt
 
 An attempted extension of the 24-covering integer search from \(U,V\le5000\) to \(U,V\le10000\) exceeded the available execution time and terminated without a result. This is not a completed search and supplies no evidence either way. The last completed bound remains 5000, with no points found. No rank or global solubility claim changes.
+
+
+
+## 18. Coset reduction of the remaining \(E_H\) descent
+
+The known eight-element subgroup
+\[
+G_0=\{1,-1,3842,-3842,187,-187,2486,-2486\}
+\]
+is contained in \(\operatorname{Im}\alpha_{E_H}\). The 32 local survivors split into exactly four cosets:
+\[
+\begin{aligned}
+G_0={}&\{\pm1,\pm3842,\pm187,\pm2486\},\\
+5G_0={}&\{\pm5,\pm935,\pm12430,\pm19210\},\\
+22G_0={}&\{\pm22,\pm34,\pm113,\pm21131\},\\
+110G_0={}&\{\pm110,\pm170,\pm565,\pm105655\}.
+\end{aligned}
+\]
+Since the Kummer image is a subgroup, membership is constant on each coset. It is therefore enough to decide the three representative classes \(5,22,110\), rather than 24 separate classes. With the dual image trivial, the possible image sizes are \(8,16,32\), giving \(r(E_H)=1,2,3\), respectively.
+
+The three representative quartics were searched over coprime nonnegative integers \(0\le U,V\le10000\); no point was found. This is bounded evidence only. An attempted extension to 20000 timed out and is excluded. The exact rank remains undetermined.
