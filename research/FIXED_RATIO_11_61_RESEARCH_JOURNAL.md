@@ -2327,7 +2327,7 @@ D_2=I_2,\quad D_{-2}=\operatorname{diag}(0,1),
 \]
 \[
 M_{671}=\begin{pmatrix}
-1&1&1&0\\1&0&0&1\\1&0&0&1\\0&1&1&0
+0&1&1&0\\1&0&0&1\\1&0&1&1\\0&1&1&0
 \end{pmatrix},
 \quad \operatorname{rank}_{\mathbb F_2}M_{671}=3.
 \]
