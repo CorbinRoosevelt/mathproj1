@@ -2212,3 +2212,50 @@ For subsequent work, each subtask must have a named input identity, one-sentence
 ### Next concrete task
 
 Enumerate all root pairings of p_1 and p_2, compare factorization fields and the resulting four auxiliary Jacobians, and seek a pairing for which the necessary elliptic curves have certified rank at most one over the factorization field. Begin with Q(i), then move to Stoll's Prym covering collection only if this route has no rank gap. No Magma.
+
+
+## Entry 39 — 2026-12-16: normalization audit corrects the auxiliary Jacobian twists
+
+A second audit caught a subtle but material normalization issue in Entry 38's auxiliary Jacobian table.
+
+The quartics in the fiber-product model have leading coefficients 121=11^2 and 3721=61^2. To apply the monic-quartic covering construction, first replace
+\[
+p_1\mapsto \tilde p_1=p_1/121,\qquad
+p_2\mapsto \tilde p_2=p_2/3721,
+\]
+and correspondingly scale the square-root coordinates by 11 and 61. The correct monic factors over Q(i) are
+\[
+\tilde p_{1,\pm}=z^2\pm(122/11)iz-1,
+\qquad
+\tilde p_{2,\pm}=z^2\pm(22/61)iz-1.
+\]
+Their products are exactly the monic quartics. The previous factor polynomials with leading coefficients 11 and 61 had product scale 671; since 671 is not a square in Q(i), that scale changes the genus-one curves by a quadratic twist. The earlier integer-coefficient Jacobian table was therefore a twist table, not the Jacobians of the normalized covering curves. It is superseded.
+
+Recomputing the binary-quartic invariants for the monic factors gives:
+\[
+H_{++},H_{--}:\quad
+I=-155520000/671^2,\quad J=0,
+\]
+with Jacobian
+\[
+y^2=x^3+(64800/671)^2x;
+\]
+and
+\[
+H_{+-},H_{-+}:\quad
+I=-148316144/671^2,\quad
+J=3790110848/671^2,
+\]
+with Jacobian
+\[
+y^2=x^3+(4004535888/671^2)x-(102332992896/671^2).
+\]
+The standard-library script was rewritten to use exact Gaussian rationals and the monic factors. Its algebra was independently replayed in Python; all four invariant pairs agree with the formulas above.
+
+This correction does not affect the birational fiber-product model or its quadratic splitting field. It does affect every subsequent rank and Selmer calculation, which must use the normalized Jacobians above. This is precisely why the rank work was not started from the earlier table.
+
+**Proved:** the normalization correction and the two corrected Jacobian models.
+
+**Withdrawn/superseded:** Entry 38's unnormalized auxiliary Jacobian models as candidates for the González-Jiménez Chabauty computation. They remain valid Jacobians of the corresponding scaled twists, but are not the required monic-cover models.
+
+**Next task:** independently enumerate all root pairings with the monic quartics and compute their correct Jacobians before attempting any rank or Selmer calculation. Do not reuse the superseded table.
