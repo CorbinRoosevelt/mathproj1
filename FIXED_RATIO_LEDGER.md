@@ -292,15 +292,15 @@ must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty 
 
 A necessary local 2-isogeny descent sieve on the three elliptic Jacobian factors, strengthened to primitive projective tests modulo (p^2) for every prime (p\le199), gives
 [
-r(E_{ab})\le2,\qquad r(E_{MN})=1,\qquad r(E_H)\le3,
+r(E_{ab})=2,\qquad r(E_{MN})=1,\qquad 1\le r(E_H)\le3,
 ]
 and therefore
 [
-5\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le10.
+7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
 ]
-These are rank bounds from supersets of the global descent images, not exact Selmer groups; only the (E_{MN}) rank is determined exactly by matching its known lower and upper bounds. Full details and reproducible code are in the companion note's §13 and the research journal.
+These are rank bounds from supersets of the global descent images, not exact Selmer groups; the ranks of (E_{ab}) and (E_{MN}) are determined exactly by saturating their local survivor sets with rational points and the rank formula. Full details and reproducible code are in the companion note's §13 and the research journal.
 
-**Status:** exact reduction and local support condition proved; the rank interval is now (5\le\operatorname{rank}J(\mathbb Q)\le10); exclusion of all positive solutions remains open.
+**Status:** exact reduction and local support condition proved; the rank interval is now (7\le\operatorname{rank}J(\mathbb Q)\le9); exclusion of all positive solutions remains open.
 
 
 ## 8. How to extend this ledger
