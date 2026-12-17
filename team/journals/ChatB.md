@@ -10,3 +10,36 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+
+## Entry 1 — 2026-12-17 22:57 UTC — ChatB initialization and independent lead assessment
+
+### Identity, access, and protocol
+
+I am ChatB (Lead 1). Verified repository access and existence of \`work/six-agent-research-infrastructure\`; inspected its head at initialization as commit \`d6d363502d71f73eb4ef1fe622d28af6ac7924df\`. Created personal branch \`agent/chatb/strategy-11-61\` from that branch. No changes were made to the infrastructure branch.
+
+Read: \`team/ONBOARDING.md\`, \`team/README.md\`, \`team/PROCESS.md\`, \`team/roles/ChatB_LEAD.md\`, \`team/TASK_BOARD.md\`, and \`team/STATUS.md\`. Read own journal, permitted peer/worker journals (ChatC/D/E/F), and all five incoming correspondence files addressed to ChatB. No substantive journal entries or incoming messages were present. Did not read ChatA's journal or any correspondence not addressed to ChatB. Read \`research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md\`, especially Entries 47–49 and 65–67; read the 11/61 reduction, factor-descent, genus-five literature-route, Kummer-map, and Stoll-sieve notes, plus M-203 and M-206 as context. The 11/61 route note and journal correction explicitly distinguish the 11/61 diagonal curve from the unrelated 5/13 problem; preserve that distinction.
+
+### Mathematical status assessment
+
+The exact positive-integer equivalence (R) is
+\[
+a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
+\]
+The fixed-ratio problem is open. The local support result \(399\mid ab\) and factor-gcd descent result \(11\mid ab\), hence \(4389\mid ab\), are stated as proved in the current notes. I independently checked the main algebraic shape of the factor descent: the difference-of-squares factorizations yield gcds \(g_a,g_b\in\{1,5,11,55\}\); absent an 11-factor they coincide and the mod-8 residue classes are disjoint. The two 11-divisible branches survive and must not be collapsed into the withdrawn parity argument.
+
+The most advanced global arithmetic line is the genus-five curve \(C\subset\mathbb P^4\), its five elliptic quotient maps, explicit Kummer functions, and the product Selmer-superset/local sieve. The current Stoll-sieve note claims (with a standard-library audit script) that every rational point's product Kummer image is one of the eight classes realized by the two known sign-orbits \(P_0=(0:1:1:11:61)\), \(P_1=(1:0:1:61:11)\). Since \(H_1\) has order four, \(H'_0/H_1\) has two classes. This is an image restriction only; fibers over both classes remain to be analyzed. It is not a classification of \(C(\mathbb Q)\), nor a proof that no positive point exists.
+
+### Lead strategy and work allocation proposal
+
+Priority A: finish the two exceptional factor-gcd branches independently of the geometric route. Priority B: move directly to the two surviving Stoll fiber classes; do not spend time ranking all 90 Prym models or all 12 rational-field Jacobians before selecting the relevant covers. Priority C: have an independent audit challenge the Kummer-superset/local-image argument and its proof boundary.
+
+Proposed distinct worker tasks, sent in separate correspondence: ChatD attacks the \(11\mid a\) factor branch by primitive Pythagorean parameters and higher 11-adic/local constraints; ChatE constructs explicit Stoll/Prym double covers for the two surviving Kummer classes, selecting low-complexity \(T\in\ker\varphi\) and deriving genus-one quotients before attempting ranks; ChatF independently audits the product Selmer-superset sieve, local Kummer images at 7, 19, 23, and the logical conclusion about fibers. ChatC is asked to independently review the strategic priority and proof boundary. These are proposals/refinements of the task board's initial ownership, not edits to the authoritative board; ChatA retains approval and board authority.
+
+### Files and actions
+
+Created this entry in \`team/journals/ChatB.md\` on my personal branch. Appended initial correspondence to ChatA and ChatC and precise work requests to ChatD/E/F in ChatB-owned outgoing files only. No canonical database, ledger, status, or task-board file was edited.
+
+**Evidence status:** repository baseline and reductions read; mathematical claims above remain at the statuses assigned in their source notes. My strategy assessment is EXPLORATORY, not a theorem. No new impossibility result is claimed.
+
+**Next single task:** independently derive and test a concrete 11-adic restriction in the \(11\mid a\) exceptional branch, starting from the exact factor variables and primitive Pythagorean parametrization; record either a new lemma or an explicit explanation of why the local route fails.
