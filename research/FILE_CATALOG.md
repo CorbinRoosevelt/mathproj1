@@ -1200,3 +1200,7 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 - [Higher 2-power (E_H) descent driver](scripts/11_61_eh_higher_2power_magma.m) — prepared Magma script applying the documented six-step higher 2-power descent to each of the three rational 2-torsion kernels; API-audited to keep rank-bound and 4-covering modes separate; not yet executed, so it contains no computed rank result.
+
+
+## Fixed ratio 11/61 — completed exclusion
+- [Elementary parity proof](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md#22-elementary-parity-contradiction-the-1161-case-is-impossible) — proves the exact reduced integer system has no positive solutions, hence excludes the fixed ratio. See companion §22 and journal Entry 19.
