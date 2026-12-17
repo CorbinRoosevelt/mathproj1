@@ -3178,3 +3178,24 @@ This contradicts \(X>16900\).
 The exact proof and script are FIXED_RATIO_5_13_IMPOSSIBILITY.md and research/scripts/5_13_H2_rankzero_and_G3_points.py. This closes the 5/13 exception left by the elementary square-gap argument for numerator 5.
 
 The quotient decomposition also upgrades the full genus-nine Jacobian calculation to exact rank 9: \(J(G_2)\) has rank 3, \(J(G_3)\) has rank 1 because \(J(H)\) has rank 0, and hence \(J(X_9)\) has rank \(4+1+4=9\).
+
+
+## Entry 64 — Independent audit of the replacement 5/13 proof
+
+**Date:** 2026-12-17
+
+The Entry 60 rank-zero quotient proof remains withdrawn: (704545920=130cdot2328^2), so its elliptic curve is the rank-two twist (E_{130}), not (Y^2=X^3+X).
+
+A distinct replacement proof is now recorded in FIXED_RATIO_5_13_IMPOSSIBILITY.md. It maps the original full cover directly to (G_3:v^2=tQ(t)R(t)), (0<t<1024), then maps (G_3) to the genus-two curve
+\[
+H:\quad omega^2=X(X+20736)(X-16900)(X^2+18720^2).
+\]
+The interval forces (X>16900). Two explicit elliptic quotient maps from H land on (E_H:y^2=x(x-25)(x+144)). An exact 2-isogeny descent gives rank zero; good reduction at 7 and 11 determines the eight rational points of (E_H); compatibility of the quotient x-coordinates then gives
+\[
+H(\mathbb Q)=\{(-20736,0),(0,0),(16900,0),\infty\},
+\]
+which excludes the interval.
+
+The independent audit rechecked the paired-factor/Gaussian reduction, the (72\mid AB) normal forms, the projective local sieve, all sixteen (E_0) parameter rows, the universal Pythagorean quartic, the direct (X_9\to G_3\to H) maps, both elliptic quotient identities, the Kummer images, and the torsion bound. The new symbolic certificate is research/scripts/5_13_H2_symbolic_audit.py; the detailed audit is research/5_13_REPLACEMENT_PROOF_AUDIT.md. No Magma or numerical rank computation is used.
+
+The replacement proof supersedes the stale open-status statements in earlier entries. The E130 proof is still withdrawn and must not be cited. This result concerns only the fixed-ratio 5/13 case.
