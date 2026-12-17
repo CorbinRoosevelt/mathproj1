@@ -1539,3 +1539,73 @@ The complete proof has been rewritten in FIXED_RATIO_3_5_IMPOSSIBILITY.md with b
 **Independent checks:** exact branch algebra, all stated local residue calculations, finite-field counts, and the rational-point list were rechecked separately.
 
 **Next concrete task:** continue with the open \(4/5\) system using the same two-branch factorization and adversarial-audit standard; do not rely on the withdrawn quartic reduction until its omitted branch is repaired.
+
+## Entry 25 — 2026-12-16: restart the 4/5 case from the exact system
+
+### Target
+
+Continue the next open exceptional case, \(4/5\), without relying on the withdrawn M-211 quartic reduction. Read the standing journal and fixed-ratio ledger first. The objective was to derive a complete factorization of the exact simultaneous-square system and identify every surviving squarefree branch.
+
+### Exact reduction (rederived)
+
+A hypothetical cuboid with edge \(4k\) and space diagonal \(5k\) has opposite face diagonal \(3k\). Dividing the other two edges by their gcd gives the exact reversible system
+\[
+a^2+b^2=H^2,\quad M^2=25a^2+16b^2,\quad
+N^2=16a^2+25b^2,\quad \gcd(a,b)=1.
+\]
+Conversely, a positive solution gives edges \((4H,3a,3b)\) and space diagonal \(5H\). Swap the two legs so \(a\) is odd and \(b=2c\) is even. Then \(H,M\) are odd and \(N\) is even.
+
+### Two factorizations (proved)
+
+The first identity gives
+\[
+\frac{5H-M}{2}\frac{5H+M}{2}=9c^2,\qquad
+\frac{5H-M}{2}+\frac{5H+M}{2}=5H.
+\]
+The factors are positive integers of opposite parity. Any common odd prime divisor is \(3\) or \(5\): a common \(q\ne3,5\) divides \(c,H\), hence \(a\), contradicting \(\gcd(a,2c)=1\). Since the product is a square, both factors have the same squarefree part \(d\), supported on \(3,5\), so \(d\in\{1,3,5,15\}\). The even factor has even 2-adic valuation. Thus
+\[
+5H=d(x^2+y^2),\qquad b=2dxy/3,
+\]
+with \(x,y\) of opposite parity and \(3\mid dxy\).
+
+The second identity gives
+\[
+(5H-N)(5H+N)=9a^2,\qquad
+(5H-N)+(5H+N)=10H.
+\]
+Both factors are positive odd integers. Any common odd prime divisor is again \(3\) or \(5\), by the same argument using \(H^2=a^2+b^2\). Hence their common squarefree part is \(d'\in\{1,3,5,15\}\), and
+\[
+10H=d'(u^2+v^2),\qquad a=d'uv/3,
+\]
+with \(u,v\) odd and \(3\mid d'uv\).
+
+These are exact necessary parametrizations of both factorizations; neither assumes \(5\nmid k\).
+
+### Modulo-16 branch restriction (proved)
+
+Equating the expressions for \(H\) yields
+\[
+2d(x^2+y^2)=d'(u^2+v^2).
+\]
+The possible residues are \(x^2+y^2\in\{1,5,9,13\}\pmod{16}\) and \(u^2+v^2\in\{2,10\}\pmod{16}\). Exhausting these residues leaves
+\[
+(d,d')\in\{(1,1),(1,5),(3,3),(3,15),(5,1),(5,5),(15,3),(15,15)\}.
+\]
+Coprimality excludes \((5,5)\) and \((15,15)\), because those pairs force both \(5\mid a\) and \(5\mid b\). Exactly six necessary branches remain:
+\[
+(1,1),(1,5),(3,3),(3,15),(5,1),(15,3).
+\]
+
+### Repository disposition
+
+The derivation is recorded in [FIXED_RATIO_4_5_FACTOR_AUDIT.md](../FIXED_RATIO_4_5_FACTOR_AUDIT.md). The old M-211 quartic argument remains withdrawn. No branch has yet been eliminated by the new analysis, and no \(4/5\) impossibility claim is made.
+
+### Closeout
+
+**Proved this session:** exact reversible reduction; both factorization identities; restriction of common odd prime divisors to \(3,5\); squarefree parameters \(d,d'\mid15\); and the six-branch necessary condition.
+
+**Exploratory / unresolved:** the six branches; their 3-adic valuation structure; any valid reduction to an elliptic curve; and the \(4/5\) existence question.
+
+**Errors corrected:** none in the new derivation. The old false modulo-5 inference remains explicitly withdrawn and is not used.
+
+**Next concrete task:** analyze the six branches using \(3\mid dxy\), \(3\mid d'uv\), coprimality, and the original Pythagorean identity. Determine whether valuations at \(3\) and \(5\) yield a complete further branch reduction before attempting a global descent.
