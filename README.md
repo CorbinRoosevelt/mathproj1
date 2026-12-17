@@ -674,6 +674,6 @@ The genus-three square-coordinate curve D and the rank-one quartic D0 have a fib
 The genus-three curve \(D:z^2=Q(\rho^2)\) has \(J(D)\sim E_Q\times J(C_2)\). An exact 2-isogeny descent proves \(\operatorname{rank}E_Q=1\); since \(\operatorname{rank}J(C_2)=3\), this gives \(\operatorname{rank}J(D)=4\). Ordinary Chabauty on D is therefore unavailable. See [the proof](research/5_13_D_GENUS3_JACOBIAN_RANK4.md) and [exact script](research/scripts/5_13_D_genus3_jacobian_descent.py).
 
 
-## Fixed ratio 5/13 — proved impossible
+## Fixed ratio 5/13 — corrected genus-two elliptic quotient
 
-The exceptional 5/13 case is now excluded by a genus-two reciprocal quotient mapping the required real interval to positive finite x-coordinates on \(E:y^2=x^3+704545920^2x\). This elliptic curve is isomorphic to \(Y^2=X^3+X\), which has rank zero and only two rational points. The required interval maps to neither. See [the complete proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact verification script](research/scripts/5_13_G2_rankzero_obstruction.py). This closes every feasible reduced numerator-5 ratio, but does not solve the unrestricted perfect-cuboid problem.
+The reciprocal quotient of the genus-two curve maps to \(E_{130}:y^2=x^3+130^2x\), which has exact rank 2 by a 2-isogeny descent. The former rank-zero argument was withdrawn: \(704545920=130\cdot2328^2\), so the quotient is a twist of \(y^2=x^3+x\), not isomorphic to it. The required interval maps to \(0<x<144\), and this elliptic factor alone does not rule it out. The 5/13 case remains open. See the [correction and corrected quotient proof](FIXED_RATIO_5_13_IMPOSSIBILITY.md) and [exact rank-two audit](research/scripts/5_13_G2_elliptic_quotient_rank2.py).
