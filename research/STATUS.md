@@ -1597,3 +1597,8 @@ It follows that \(\operatorname{rank}J(C_{5,\rho})\ge4\) and
 This equals the genus of \(X_9\); ordinary Chabauty on the full genus-nine curve is unavailable. This rank floor is structural progress only; the rational points in the required real region and the original primitive conditions remain unresolved.
 
 Details: [genus-five quotient rank-floor note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [E130 rank-two audit](scripts/5_13_G2_elliptic_quotient_rank2.py), [E3 non-torsion audit](scripts/5_13_G3_elliptic_quotient.py).
+
+
+## 11/61 fixed-ratio update (2026-12-17)
+
+The exact reduction remains open. A factor-gcd descent now proves the necessary condition `11 | ab`, hence `4389 | ab` together with the previously proved `399 | ab`. The remaining branches `11 | a` and `11 | b` are not eliminated. See [factor-descent note](../FIXED_RATIO_11_61_FACTOR_DESCENT.md) and [exact audit](scripts/11_61_factor_descent_audit.py).
