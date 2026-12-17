@@ -2497,7 +2497,7 @@ K&\#&|\mathrm{disc}(K)|\\ \hline
 \mathbb Q(i,\sqrt{3842})&8&944701696
 \end{array}
 \]
-The field-screen script is research/scripts/5_13_stoll_field_screen.py. All 82 models over Q or a quadratic field are Case 1; the eight remaining models are over the single biquadratic field.
+The field-screen script is research/scripts/5_13_stoll_field_screen.py. Of the 82 models over Q or a quadratic field, 54 are Case 1 and 28 are Case 2; the eight remaining models are over the single biquadratic field.
 
 I then constructed all 22 rational-field models (15 Case 1, 7 Case 2) by parametrizing their defining conic through P0 or P1. For every model, the conic parametrization is verified by exact polynomial identity, the gamma twist is nonzero, and the binary quartic invariants are computed exactly. The 22 quartics give 12 distinct rational Jacobian j-invariants. Since each quartic is a product of two rational quadratics, each Jacobian has rational 2-torsion. Script: research/scripts/5_13_stoll_rational_quotients.py.
 
