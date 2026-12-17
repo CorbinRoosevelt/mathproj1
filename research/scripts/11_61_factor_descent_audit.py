@@ -30,7 +30,7 @@ assert {(x, y) for x in squares3 for y in squares3
 
 odd = range(1, 8, 2)
 even_v2_exactly_one = (2, 6)
-even_divisible_by_four = (0, 4)
+even_divisible_by_eight = (0,)
 sq8 = lambda x: x*x % 8
 
 Da = {
@@ -42,10 +42,10 @@ Da = {
 }
 Db = {
     (sq8(v)-sq8(u)) % 8
-    for u in odd for v in even_divisible_by_four
+    for u in odd for v in even_divisible_by_eight
 } | {
     (sq8(v)-sq8(u)) % 8
-    for u in even_divisible_by_four for v in odd
+    for u in even_divisible_by_eight for v in odd
 }
 assert Da == {3, 5}
 assert Db == {1, 7}
@@ -55,6 +55,13 @@ assert Da.isdisjoint(Db)
 # Da = 11*Db mod 8. Thus neither exceptional branch is excluded here.
 assert {11*x % 8 for x in Da} == Db
 assert {11*x % 8 for x in Db} == Da
+
+# H is 1 mod 4 because every prime divisor of a primitive Pythagorean
+# hypotenuse is 1 mod 4. This fixes the even variables in the two branches.
+# 11|a: x even gives D_a=5 mod 8 and D_b=7, so v even.
+# 11|b: u even gives D_b=1 mod 8 and D_a=3, so y even.
+assert 11 * 5 % 8 == 7
+assert 11 * 1 % 8 == 3
 
 print("11/61 factor-descent audit: PASS")
 print("11∤ab difference residues:", sorted(Da), sorted(Db))
