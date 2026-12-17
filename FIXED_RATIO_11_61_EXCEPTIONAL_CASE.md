@@ -592,3 +592,30 @@ real solubility leaves only positive classes \(1,61\). The class 61 fails modulo
 \]
 
 The standard 2-isogeny inequality now gives \(1\le r(E_H)\le3\). This is an exact Selmer computation, not an exact Mordell–Weil rank: the three remaining cosets may or may not contain global rational points. The rank-parity prediction from root number \(-1\) remains conditional on the parity conjecture. The reproducible calculation is in `research/scripts/11_61_eh_exact_selmer_local.py`.
+
+
+## 21. Next global step: higher 2-power descent on all rational 2-torsion kernels
+
+The curve
+\[
+E_H:y^2=x^3+13816559x^2-202502599200x
+\]
+has full rational 2-torsion at
+\[
+(0,0),\quad(14641,0),\quad(-13831200,0).
+\]
+It also has the rational point
+\[
+P=(464882,1729825922),\qquad 2P=(14641,0),
+\]
+so one of these 2-torsion points is twice a rational point of order four. Because the three nonzero rational 2-torsion points define three distinct 2-isogeny directions, a higher 2-power descent should compare all three rather than privilege the kernel at \((0,0)\).
+
+A Magma driver has been added at `research/scripts/11_61_eh_higher_2power_magma.m`. It verifies the displayed torsion coordinates and invokes
+`TwoPowerIsogenyDescentRankBound(E,T : MaxSteps:=5, ReturnFourCoverings:=true)`
+for each kernel. The Magma handbook documents this routine as a higher 2-power descent that returns a rank upper bound and covering data.
+
+**Execution status:** prepared but not run. Magma is not installed in the current execution environment. Consequently this section reports no computed rank improvement and no decision on the three global cosets. The exact rank interval remains
+\[
+1\le r(E_H)\le3.
+\]
+The next action is to execute the script, audit the three outputs, and use the surviving four-coverings for a further descent or Cassels–Tate calculation.
