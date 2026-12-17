@@ -45,18 +45,36 @@
       ]
     },
     {
-      "id": "M-211",
-      "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 4/5.",
+      "id": "M-215",
+      "statement": "No perfect cuboid has an edge-to-space-diagonal ratio of 3/5.",
       "status": "hand_proof_in_scope",
-      "scope": "Fixed-ratio exclusion only. The unrestricted perfect-cuboid problem remains open.",
-      "evidence": "Primitive normalization and two primitive Pythagorean triples with common hypotenuse reduce either parity case to q^2=25p^4+14p^2+25 with p>1. The quartic maps on the relevant chart to E: w^2=x(x-64)(x+36). For E, the 2-isogeny descent images have sizes 2 and 2: the candidates for E are signed squarefree divisors of -2304, with d=±2 excluded modulo 25 and d=±3,±6 excluded modulo 9; for the isogenous curve E': y^2=x(x^2+56x+10000), negative classes are excluded by real positivity, d=2,10 are excluded modulo 16, and classes 1,5 occur. The rank formula gives rank 0. Good reductions at 7 and 11 have orders 8 and 16, and eight explicit rational points exhaust E(Q); their inverse quartic parameters are 0 or ±1, with the two exceptional points outside the finite-p chart. The companion arithmetic audit checks the residue enumerations, point counts, and point substitutions.",
+      "scope": "Fixed-ratio exclusion only. This does not solve the unrestricted perfect-cuboid problem.",
+      "evidence": "An exact reversible reduction gives a^2+b^2=H^2, M^2=25a^2+9b^2, N^2=9a^2+25b^2, gcd(a,b)=1. Factoring both weighted-square identities yields e,e' in {1,5}; modulo 8 and coprimality leave exactly (e,e')=(5,1) or (1,5). In either branch a gcd and squarefree-part argument gives R^2-S^2=15h^2 and z^2=R^2+h^2, hence a rational point with X=t^2>0 on E:Y^2=X(X+9)(X+25). The 2-isogenous curve E':y^2=x(x-4)(x-64) has possible positive descent classes 1,2; class 2 is excluded modulo 3. The first descent image has exactly four classes, the dual image is trivial, so rank(E)=0. Good reduction at 7 and 11 bounds rational torsion by 8; eight explicit points exhaust E(Q), with no positive square x-coordinate.",
+      "depends_on": [],
+      "source_files": [
+        "FIXED_RATIO_3_5_IMPOSSIBILITY.md",
+        "FIXED_RATIO_LEDGER.md",
+        "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md"
+      ],
+      "gaps": [
+        "No conclusion for other fixed ratios or for the unrestricted perfect-cuboid problem."
+      ]
+    },
+    {
+      "id": "M-211",
+      "statement": "The former attempted proof does not establish that no perfect cuboid has edge-to-space-diagonal ratio 4/5.",
+      "status": "withdrawn",
+      "scope": "Fixed ratio 4/5 only. The quartic descent is conditional on an incomplete cuboid-to-quartic reduction; the omitted 5-divisibility branch prevents the claimed conclusion.",
+      "evidence": "The initial reduction assumes 5 does not divide the scaling parameter by using the false assertion that -1 is a nonsquare modulo 5. Since 2^2=-1 mod 5, that inference fails. The subsequent primitive Pythagorean parametrization and quartic are not shown to cover every hypothetical cuboid.",
       "depends_on": [],
       "source_files": [
         "M211_FIXED_4_5_EDGE_RATIO_IMPOSSIBILITY_2026-12-13.md",
-        "scripts/m211_fixed_4_5_ratio_audit.py"
+        "scripts/m211_fixed_4_5_ratio_audit.py",
+        "FIXED_RATIO_LEDGER.md"
       ],
       "gaps": [
-        "No conclusion for any other edge-to-space-diagonal ratio or for the unrestricted perfect-cuboid problem."
+        "Repair the missing branch or find an independent proof of the 4/5 exclusion.",
+        "No conclusion for the unrestricted perfect-cuboid problem."
       ]
     },
     {
