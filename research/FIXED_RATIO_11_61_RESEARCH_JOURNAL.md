@@ -2308,3 +2308,43 @@ Thus the four Q-descending pairings reduce the degree-two Chabauty rank target t
 **Not proved:** any rank bound, Selmer set, Chabauty computation, or 5/13 exclusion.
 
 **Next concrete task:** compute certified rational rank bounds for the auxiliary Jacobians in (A,B), (B,B), and (C,B), including their negative quadratic twists. Prefer a pairing whose every relevant curve has rank sum at most one over Q(i). If none works, examine the five remaining pairings with genuinely Q(i)-defined Jacobians. No Magma.
+
+
+## Entry 41 — 2026-12-16: per-twist Chabauty condition and one certified rank-two quotient
+
+A closer reading of González-Jiménez's algorithm (2015), especially its lines corresponding to the construction of the four quotients H_s and the inclusion of rational parameters, corrected an over-strong rank target in the previous plan. For each locally soluble covering twist \(\delta\), it is enough to find **some** sign pair \(s\) for which the twisted quotient \(H_s^\delta\) has rank strictly below [L:Q]. The choice of s may depend on \(\delta\). It is not necessary that all four untwisted auxiliary Jacobians have rank below two.
+
+For the (C,B) pairing, one of the two distinct auxiliary Jacobians is
+\[
+E_A:y^2=x^3+(64800/671)^2x.
+\]
+It is Q-isomorphic to \(y^2=x^3+1342^2x\), 2-isogenous to \(E_{2684}:y^2=x^3-2684^2x\), and Q-isomorphic to \(E_{671}:y^2=x^3-671^2x\).
+
+I computed the exact Monsky matrix for n=671=11·61:
+\[
+A=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
+D_2=I_2,\quad D_{-2}=\operatorname{diag}(0,1),
+\]
+\[
+M_{671}=\begin{pmatrix}
+1&1&1&0\\1&0&0&1\\1&0&0&1\\0&1&1&0
+\end{pmatrix},
+\quad \operatorname{rank}_{\mathbb F_2}M_{671}=3.
+\]
+Monsky's formula gives 2-Selmer rank 1, hence rank at most one. The Euclid triple (671,1800,1921), scaled by 1/30, is a rational right triangle of area 671 and yields
+\[
+P=(24156/25,\;6\cdot671^2/125)\in E_{671}(\mathbb Q).
+\]
+At good primes 7 and 13, the point counts are 8 and 20. Their gcd is 4, while E_671 has full rational 2-torsion of order four; thus the displayed point with nonzero y is non-torsion. The rank is exactly one.
+
+Consequently \(\operatorname{rank}E_A(\mathbb Q)=1\). The -1 twist of this j=1728 model is itself, so
+\[
+\operatorname{rank}E_A(\mathbb Q(i))=2.
+\]
+This rules out H_{++} and H_{--} as the Chabauty quotient for the trivial twist \(\delta=1\) in pairing (C,B). It does **not** rule out the pairing: the other two signs may have rank below two, and for nontrivial \(\delta\) the twist ranks can change. The exact arithmetic is in research/scripts/5_13_congruent_671_monsky_audit.py.
+
+**Proved:** rank E_671(Q)=1 and rank E_A(Q(i))=2.
+
+**Not proved:** rank of E_B over Q(i), rank of any nontrivial twist H_s^δ, or failure/success of the (C,B) covering algorithm.
+
+**Next concrete task:** compute the isogeny Selmer sets for (C,B), thereby obtaining the actual finite set of covering twist classes \(\widetilde{\mathcal S}\). For each \(\delta\), test the four sign quotients and find at least one with certified rank at most one over Q(i). Do not demand all four signs have low rank.
