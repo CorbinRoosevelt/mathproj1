@@ -139,10 +139,7 @@ is non-torsion. The good reductions have
 \#E_Q(\mathbb F_{17})=20,\quad
 \#E_Q(\mathbb F_{19})=12.
 \]
-Prime-to-\(p\) injectivity at these four primes forces every rational torsion order to divide
-\[
-\gcd(12,16,20,12)=4.
-\]
+For each of the four primes, the gcd of the other three group orders is also \(4\). Prime-to-\(p\) injectivity therefore excludes \(7,11,17,19\) as torsion primes, while the gcd of all four orders excludes every other odd prime and bounds the 2-primary part by \(4\). Hence every rational torsion order divides \(4\).
 But \(P\bmod7\) has order \(6\), so \(P\) cannot be torsion. The exact point counts and modular group addition are checked in the script.
 
 ## 4. Consequence for the genus-three curve D
