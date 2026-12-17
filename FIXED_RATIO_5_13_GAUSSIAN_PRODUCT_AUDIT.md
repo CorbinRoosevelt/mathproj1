@@ -366,6 +366,22 @@ The only roots of \(-1\) modulo \(25\) are \(7,18\), neither of which is a squar
 \]
 This leaves only the original asymmetric branches \((1,5)\) and \((5,1)\).
 
+### The asymmetric original branches force one new squarefree part to contain \(5\)
+
+Write the two linear factors uniformly as
+\[
+L_1=\alpha a+65\delta b,\qquad L_2=\beta b-65\delta a,
+\]
+where \((\alpha,\beta)=(81,64)\) in Case I and \((1,5184)\) in Case II. In either case \(\alpha\equiv1\pmod5\) and \(\beta\equiv-1\pmod5\).
+
+If the original branch is \((d_0,d'_0)=(1,5)\), then \(U\) is a 5-adic unit and \(5\mid V\). If \(U^2=aL_1\), then \(a,L_1\) are units; because \(V^2=bL_2\) is divisible by \(25\), both \(b,L_2\) are divisible by \(5\). Moreover, \(L_2=\beta b-65\delta a\) with \(a\) a unit: if \(v_5(b)\ge2\), then \(v_5(L_2)=1\); if \(v_5(b)=1\), the evenness of \(v_5(bL_2)=v_5(V^2)\) forces \(v_5(L_2)\) odd. Thus \(v_5(b)\) and \(v_5(L_2)\) are both odd, so \(5\mid e\). If instead \(U^2=bL_2\) and \(V^2=aL_1\), the same argument with \(L_1=\alpha a+65\delta b\) shows \(5\mid d\).
+
+The branch \((d_0,d'_0)=(5,1)\) is symmetric: \(5\mid U\), \(V\) is a unit, and the new squarefree part attached to \(U^2\) must contain \(5\). Consequently, in either surviving asymmetric original branch, at least one of \(d,e\) is divisible by \(5\). This removes \((d,e)=(1,1)\) from the five local survivors, leaving exactly
+\[
+\boxed{(1,65),\ (5,13),\ (13,5),\ (65,1).}
+\]
+The assignment of which entry contains \(5\) depends on the Gaussian sign \(\tau\) and on which original asymmetric branch is taken; no one of these four pairs is yet eliminated.
+
 ### Finite local elimination among the squarefree pairs (computationally verified)
 
 For each of the nine ordered coprime pairs
