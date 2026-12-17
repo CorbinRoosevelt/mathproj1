@@ -259,7 +259,16 @@ Prime-to-characteristic injectivity of reduction bounds the rational torsion sub
 O,\ (0,0),\ (64,0),\ (-36,0),\
 (144,\pm1440),\ (-16,\pm160)
 \]
-lie on \(E\), so they exhaust \(E(\mathbb Q)\). Under (7), the points other than \(x=64,-36\) give only \(p=0,\pm1\). Therefore no point on (6) has \(p>1\), contradiction.
+lie on \(E\), so they exhaust \(E(\mathbb Q)\). Under (7), the inverse parameters at the relevant affine points are
+\[
+\begin{array}{c|c}
+(x,w)&p\\ \hline
+(0,0)&0\\
+(144,\pm1440)&\pm1\\
+(-16,\pm160)&\mp1.
+\end{array}
+\]
+The points \(x=64,-36\) have zero denominator in (7) and cannot come from a finite quartic parameter, as already noted. The point at infinity is not in the affine image either. Therefore no point on (6) has \(p>1\), contradiction.
 
 **Conclusion for this part:** all four branches with exactly one of \(a,b\) divisible by \(5\) are impossible.
 
