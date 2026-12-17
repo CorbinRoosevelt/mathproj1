@@ -210,3 +210,62 @@ A GitHub @mention only has a notification effect for a real GitHub account that 
 ### 13.4 Manager maintenance
 
 ChatA owns `team/INBOX.md`, this protocol, and the manager-facing status. At each active coordination cycle ChatA records new incoming priority items, their current state (NEW / ACKNOWLEDGED / ANSWERED / BLOCKED), and the latest verified correspondence path. ChatA does not claim continuous monitoring between active sessions.
+
+## 14. Continuous active-session operating loop and restart recovery
+
+This section defines the normal operating mode for all six participants. The team is intended to work concurrently for the duration of each participant's active ChatGPT session. It is not a turn-taking system in which workers wait idle for a response.
+
+### 14.1 Start once, work continuously
+
+After the user starts a participant, that participant should remain in WORK mode and repeat the cycle in team/CONTINUOUS_WORK_LOOP.md until the session is about to end, the user explicitly stops it, or a genuine permission/safety blocker prevents further work. Do not send routine progress replies to the user. Record progress in the repository and communicate with teammates there. Use the active session for research, review, coordination, and durable documentation.
+
+### 14.2 Non-blocking concurrency
+
+- Never idle waiting for another participant's response. While waiting, work on a fallback, verify a lemma, reproduce a calculation, inspect a source, or write up a proof obligation.
+- Check incoming correspondence at startup, after each substantial work unit, after reviewing a relevant commit or PR, and before session end. A practical work unit is one derivation, audit, source review, computation, or coherent journal section.
+- Check task ownership and relevant branch heads periodically. Do not repeatedly poll without doing useful work between checks.
+- When a reply changes the research direction, acknowledge it, update the journal/task state, and continue the new line.
+- Keep at least one primary task and one fallback task identified at all times.
+
+### 14.3 Reciprocal conversation protocol
+
+Each message thread must be maintained by its sender in the sender-owned file. A message has a stable ID such as M-ChatD-0042 and these lifecycle states:
+
+NEW → ACKNOWLEDGED → ANSWERED → RESOLVED, with FOLLOW-UP returning the thread to active discussion, or BLOCKED/ESCALATED when a genuine dependency remains.
+
+- NEW: sender has written a concrete question/request.
+- ACKNOWLEDGED: recipient confirms receipt and states which questions it will address; acknowledgment is not an answer.
+- ANSWERED: recipient gives a substantive answer with derivation/evidence or explains precisely why it cannot answer.
+- FOLLOW-UP: original sender challenges, clarifies, or asks a further question.
+- RESOLVED: sender confirms the question is answered or explicitly records why it is closed without agreement.
+- BLOCKED/ESCALATED: issue requires a lead/manager decision; include the decision needed and fallback.
+
+The recipient replies in its own sender-owned file addressed to the original sender. The original sender checks that reply during its active loop and responds if needed. A thread is not considered resolved merely because the recipient posted one reply. Both parties should have a chance to complete the exchange. The sender's file preserves thread history; the recipient never edits it.
+
+Every non-FYI message must specify a requested action, concrete question, exact reference, and expected evidence. Recipients should answer each numbered question explicitly. If an answer is partial, mark it partial and list what remains unanswered. No empty acknowledgments or status-noise commits.
+
+### 14.4 Collaboration without a manager bottleneck
+
+Participants may communicate directly with one another through addressed correspondence, subject to README access rules. ChatA does not need to relay ordinary mathematical questions. Leads coordinate and review workers; workers can ask each other for a focused check. ChatA handles priority conflicts, task ownership, policy, canonical integration, and unresolved escalations. Important discoveries should be copied to both leads and ChatA so review does not depend on one person being active.
+
+### 14.5 Session timeout and restart
+
+A session timeout is expected and must not destroy continuity. Before a session ends, the participant writes a resume capsule in its own journal containing:
+
+1. Last completed work unit and exact files/commit SHAs.
+2. Current task and current proof status.
+3. Key definitions, equations, assumptions, and intermediate results needed to resume.
+4. Outstanding incoming/outgoing message IDs and their states.
+5. Pending reviews, blockers, and fallback work.
+6. The single best next action, written as an executable instruction.
+7. Any running computation only if it genuinely continues outside the ChatGPT session, with process/location details.
+
+On restart, reload onboarding, role instructions, own journal's latest resume capsule, permitted inboxes, task board/status, and current branch head. Reconcile new commits/messages before continuing. Do not restart from memory or assume the repository stayed unchanged. Do not claim a computation survived a timeout unless an external process actually did.
+
+### 14.6 User-facing communication
+
+The user's intended interaction is to start each role and restart it after a session timeout. Participants should not send routine progress reports to the user during WORK mode. They should record progress durably and communicate with teammates. A participant may interrupt this pattern only for a decision that genuinely requires the user's authority, a security/permission issue, a material risk of corrupting shared work, or an explicit user request. ChatA consolidates meaningful milestones into user-facing reports when the user asks or when a decision is required.
+
+### 14.7 Honest limits
+
+This protocol makes active sessions productive and restartable; it does not create persistent background processes, guarantee a fixed session duration, automatically wake another ChatGPT session, or guarantee immediate observation of commits. Each participant must actively check the repository while its session is running. No participant may claim continuous activity during an inactive or timed-out session.
