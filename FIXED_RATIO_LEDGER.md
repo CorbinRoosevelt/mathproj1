@@ -96,23 +96,31 @@ The exact simultaneous-square system is
 \[
 a^2+b^2=H^2,\quad M^2=25a^2+9b^2,\quad N^2=9a^2+25b^2,\quad \gcd(a,b)=1.
 \]
-Taking \(a\) odd and \(b\) even, factorization of
+Take \(a\) odd and \(b\) even. Factoring both identities
 \[
 M^2+16b^2=N^2+16a^2=25H^2
 \]
-shows that the two factors of \(25H^2-M^2\) have common odd prime divisors only at \(5\). Their squarefree parts must coincide; parity modulo \(8\) rules out squarefree part \(1\), forcing
+gives two common squarefree factors \(e,e'\in\{1,5\}\), with
 \[
-5\mid b,\qquad b=5xy,\qquad H=x^2+4y^2.
+b=e xy,\quad 5H=e(x^2+4y^2),\qquad
+a=e'uv,\quad 5H=e'(u^2+4v^2),
 \]
-The other diagonal similarly gives \(a=uv\). Combining the equations yields
+where \(x,u\) are odd, \(y\) is even, and \(u,v\) are odd. Modulo \(8\), the case \((e,e')=(1,1)\) is impossible; coprimality excludes \((5,5)\). Thus the only cases are \((5,1)\) and \((1,5)\).
+
+In the first case,
 \[
-a^2=(x^2-y^2)(x^2-16y^2).
+a^2=(x^2-y^2)(x^2-16y^2);
 \]
-A gcd and modulo-8 argument forces both factors to be squares. This produces a rational point with positive square \(X=t^2\) on
+in the second,
+\[
+b^2=(u^2-v^2)(u^2-16v^2).
+\]
+In each case a gcd and modulo-\(8\) argument forces both factors to be integer squares. Writing the roots as \(R>S>0\) gives a rational point with \(X=t^2>0\) on
 \[
 E:\quad Y^2=X(X+9)(X+25).
 \]
-A hand-checked 2-isogeny descent gives \(\operatorname{rank}E(\mathbb Q)=0\), and reduction at \(7,11\) shows that its rational points have positive \(X\)-coordinate only \(15\), which is not a rational square. Contradiction.
+
+A hand-checked 2-isogeny descent proves \(\operatorname{rank}E(\mathbb Q)=0\). An essential detail is that the dual curve \(E':y^2=x(x-4)(x-64)\) has possible positive descent classes \(1,2\); class \(2\), not excluded by the real-locus argument alone, is ruled out modulo \(3\). Reduction at \(7,11\) then gives the complete rational-point set, whose only positive \(x\)-coordinate is \(15\), not a rational square. This contradicts \(X=t^2>0\). Full two-branch proof and descent audit: [FIXED_RATIO_3_5_IMPOSSIBILITY.md](FIXED_RATIO_3_5_IMPOSSIBILITY.md).
 
 **Status:** \(3/5\) is excluded. Together with §3.1, every feasible ratio \(3/n\) is now excluded.
 
