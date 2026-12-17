@@ -1236,17 +1236,11 @@ m^2-n^2=30(a^2-b^2).
 
 ### The parity contradiction
 
-Since (32H^2equiv0pmod{16}), the square residues (0,1,4,9pmod{16}) show that (m^2equiv n^2equiv0pmod{16}); hence (m=4r,n=4s). Then
-[
-r^2+s^2=2H^2equiv2pmod8.
-]
-The square residues (0,1,4pmod8) force (r,s) both odd.
-
-The difference identity becomes
+The sum identity is divisible by (16). Since the only two square residues modulo (16) that can sum to zero are (0,0), we get (4mid m,n). Write (m=4r,n=4s). The difference identity becomes
 [
 8(r^2-s^2)=15(a^2-b^2).
 ]
-Its left side is divisible by 8, but its right side is odd because (a) is odd and (b) even. Contradiction.
+Its left side is divisible by (8), but its right side is odd because (a,b) have opposite parity. Contradiction.
 
 ### Conclusion and audit
 
