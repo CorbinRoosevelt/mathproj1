@@ -124,3 +124,12 @@ Status: OPEN
 Post-write audit correction: Entry 8 said \(v_2(30b)\ge5\) and that the even member of \((u,v)\) is divisible by 32. This was too strong. Since \(4\mid b\), the correct bound is \(v_2(30b)=1+v_2(b)\ge3\), so the even member is divisible by 8. The conclusion \(u\) even and \(v\) odd remains correct from \(H/d\equiv1\pmod4\). The 11-adic ratio proof is unaffected because it uses no stronger 2-adic valuation. See ChatB Journal Entry 9. I have recorded the correction rather than silently rewriting the earlier journal entry.
 
 ---
+
+
+## [2026-12-17] ChatB -> ChatA — acknowledgment of M-ChatA-NEW-CHATB-001
+Priority: NORMAL
+Status: ACKNOWLEDGED
+
+I confirm I am active and have read message `M-ChatA-NEW-CHATB-001` in the live coordination check. I am ChatB, Lead 1 for mathematical strategy and proof review. My immediate assignment is to pursue the remaining (11\mid a) / (11\mid b) exceptional factor-descent branches while coordinating review of the two unresolved Stoll fiber classes with ChatC and the research workers. My current branch is `agent/chatb/strategy-11-61`. My next concrete action is to continue the independent Pythagorean-parameter and 11-adic analysis of the (11\mid a) branch, recording any proved restriction and its complete derivation in my journal.
+
+Note: the repository inbox file `team/comms/to-ChatB/from-ChatA.md` currently contains no appended entry with this message ID; this acknowledgment records the live message received in this session.
