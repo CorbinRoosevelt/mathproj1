@@ -151,15 +151,45 @@ def base_orbit(P):
     raise AssertionError(("model base point is not in a known orbit", P))
 
 
+def eval_poly_ascending(poly, x):
+    return sum(F(a) * x ** i for i, a in enumerate(poly))
+
+
+def transform_quadratic(poly, c):
+    values = list(poly) + [F(0)] * (3 - len(poly))
+    return [
+        values[2],
+        values[1] + 2 * c * values[2],
+        values[0] + c * values[1] + c * c * values[2],
+    ]
+
+
 def jacobian_2torsion_model(result, factors):
     kind, inds, P, gamma, quartic, I, J, j = result
     L1, L2 = factors
-    assert len(L1) >= 3 and len(L2) >= 3
-    assert L1[-1] != 0 and L2[-1] != 0
-    # For a quartic split as L1*L2, the resolvent root for this partition
-    # is the sum of the products of the two roots of each quadratic.
-    resolvent_root = F(L1[0], L1[-1]) + F(L2[0], L2[-1])
-    sigma2 = F(quartic[2], quartic[0])
+    # If an affine factor has degree one, infinity is one of its two
+    # projective roots.  Move infinity to a rational non-branch point c:
+    # t=c+1/s makes both factors quadratic without changing I,J.
+    c = 0
+    while eval_poly_ascending(L1, F(c)) == 0 or \
+          eval_poly_ascending(L2, F(c)) == 0:
+        c += 1
+    Q1 = transform_quadratic(L1, F(c))
+    Q2 = transform_quadratic(L2, F(c))
+    assert Q1[-1] != 0 and Q2[-1] != 0
+
+    # Recompute the transformed binary quartic and verify its invariants.
+    low = MODELS.pscale(1 / gamma, MODELS.pmul(Q1, Q2))
+    low += [F(0)] * (5 - len(low))
+    high = list(reversed(low))
+    I2, J2 = MODELS.quartic_invariants(high)
+    assert I2 == I and J2 == J, ("GL2 invariant mismatch", kind, inds)
+
+    # For the partition Q1|Q2, the resolvent root is the sum of the
+    # products of the roots of the two quadratics.  The corresponding
+    # Jacobian 2-torsion x-coordinate is 3*sigma_2-9*resolvent_root.
+    resolvent_root = F(Q1[0], Q1[-1]) + F(Q2[0], Q2[-1])
+    sigma2 = F(high[2], high[0])
     root = 3 * sigma2 - 9 * resolvent_root
     assert root ** 3 - 27 * I * root - 27 * J == 0, (
         "resolvent 2-torsion root failed", kind, inds, root
@@ -168,7 +198,6 @@ def jacobian_2torsion_model(result, factors):
     B = 3 * root * root - 27 * I
     Ai, Bi, scale = minimal_scaling(A, B)
     return base_orbit(P), kind, inds, j, root, Ai, Bi, scale
-
 
 def rank_upper_bound(A, B):
     Aprime = -2 * A
