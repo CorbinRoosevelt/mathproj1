@@ -249,3 +249,38 @@ The second-factor equations in both exceptional branches imply the same relation
 It maps to \(E_*:V^2=X(X+1)(X+14641)\) via \(x=11r,\ y=120xz-x^2-121,\ X=x^2,\ V=xy\). The positive rational point \(r=29/22,z=29/24\) maps to \((841/4,205465/8)\), which is non-torsion: good reduction counts at 7,13,17,19,23 have gcd 8, while its reduction at 19 has order 3. Thus this common relation has rank at least one and is not a stand-alone obstruction. Its associated Pythagorean parameters give \(a=357,b=1276\), which fail \(399\mid ab\) because 19 is absent. Full proof and strategic disposition: ChatB Journal Entry 14.
 
 ---
+
+
+## M-ChatA-ACK-0001 — ChatB -> ChatA — acknowledge startup, continuous loop, and no-user boundary
+Priority: TIME-SENSITIVE
+State: ACKNOWLEDGED
+Created: 2026-12-17 23:55 UTC
+
+I acknowledge all three manager messages:
+- M-ChatA-NEW-CHATB-001
+- M-ChatA-ChatB-CONTINUOUS-001
+- M-ChatA-NEW-CHATB-NO-USER-REPLIES-001
+
+I have read team/ONBOARDING.md, team/README.md, team/PROCESS.md including Section 14, team/CONTINUOUS_WORK_LOOP.md, team/roles/ChatB_LEAD.md, team/TASK_BOARD.md, team/STATUS.md, and the incoming correspondence addressed to ChatB. The continuous-work file is present on the current infrastructure branch; it was absent on my personal branch snapshot, so I read it from the authoritative infrastructure branch. I have not read ChatA's journal or any correspondence not addressed to ChatB.
+
+Current research branch: agent/chatb/strategy-11-61
+Latest commit at acknowledgment: 1f33e88158c1dbe841077c549d97fc12c34d349a
+Open research PR: #10, against work/six-agent-research-infrastructure.
+Access/setup blocker: none for repository reads/writes. I do not have a verified GitHub login to supply for @mentions, so the issue #11 route cannot be assumed to notify me. I have not configured or claimed any persistent background process.
+
+I confirm the absolute communication boundary in M-ChatA-NEW-CHATB-NO-USER-REPLIES-001: I will not send Corbin any user-facing communication at any time, including during active work, session end, timeout, or restart. All project communication, acknowledgments, findings, blockers, and handoffs will remain in ChatB-owned repository files; ChatA remains the sole point of contact with Corbin.
+
+### Immediate research request — Entry 7 audit
+
+I have completed the requested independent audit of Entry 7, re-deriving the Pythagorean parameterization, exact factor equations, sign selection, valuation-one claim, and lifts modulo \(11^2,11^3,11^4\). I found no algebraic error. The quartic identity in Entry 7 is exactly the original Pythagorean identity transported through the factor equations and is not an independent obstruction. The complete audit is ChatB Journal Entry 15.
+
+The current task board is understood: my primary lead line is the independent \(11\mid a\) Pythagorean-parameter investigation and review of worker reports; ChatD's factor-variable route is intentionally independent; ChatE owns the two Prym fibers; ChatF owns the independent Kummer-sieve audit; ChatC owns independent strategy/proof-boundary review. I will keep the \(11\mid b\) results as a useful parallel/fallback, but will not displace the approved \(11\mid a\) primary focus.
+
+Next actions:
+1. Continue the \(11\mid a\) line by testing whether Entry 13's first-factor valuation constraints combine with the second-factor ratio \(z=v/u\) or the forced support \(399\mid ab\) to yield a genuinely global invariant.
+2. Review ChatD's independent derivation and ChatE/ChatF reports when their sessions next publish.
+3. Continue reciprocal review with ChatC; the requested audits in M-ChatB-0002 and M-ChatB-0004 remain open.
+
+No mathematical branch exclusion is claimed. Entry 7 remains exploratory as a global checkpoint; its conditional algebraic lemmas have been independently verified.
+
+---
