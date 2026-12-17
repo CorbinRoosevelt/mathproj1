@@ -110,3 +110,44 @@ and the interval \(0<\rho<32\) corresponds to \(x>12610\). Since G has a non-tor
 The first explicit in-interval multiple of the non-torsion point found in the companion audit is rejected by the D condition modulo 43. That is a local sieve example, not a proof for all points.
 
 Exact checks: [rho-model map script](scripts/5_13_X9_rho_fiber_product_map.py), [D0 group model and point audit](5_13_D0_EXPLICIT_NONTORSION_POINT.md).
+
+
+## 6. Quotient decomposition of the rho-model
+
+The curve D has two commuting involutions
+\[
+\alpha:(\rho,z)\mapsto(-\rho,z),\qquad
+\beta:(\rho,z)\mapsto(-\rho,-z).
+\]
+Their quotient curves are
+\[
+D/\langle\alpha\rangle:\quad Z^2=Q(t),\quad t=\rho^2,
+\]
+a genus-one quartic with a rational point at \((t,Z)=(0,5184^2)\), and
+\[
+D/\langle\beta\rangle:\quad v^2=tQ(t),\quad t=\rho^2,\ v=\rho z,
+\]
+which is exactly the genus-two curve \(C_2\). The product \(\alpha\beta\) is the hyperelliptic involution, with quotient \(\mathbb P^1\). The V4 quotient decomposition therefore gives
+\[
+J(D)\sim E_Q\times J(C_2),\qquad E_Q:\ Z^2=Q(t).
+\]
+The quartic \(Q(t)=(t-5184)^4+18720^2t^2\) is squarefree; its discriminant is
+\[
+2^{68}3^{32}5^6 13^6 97^2.
+\]
+Since the exact rank of \(J(C_2)\) is 3, this proves
+\[
+\operatorname{rank}J(D)(\mathbb Q)\ge3.
+\]
+The rank of \(E_Q\) is not yet determined. In particular, ordinary Chabauty on the genus-three curve D is not available from the current rank information: its Jacobian rank is already at least its genus.
+
+The sign changes of \(z,z_0\) on the full fiber product also give an alternative V4 quotient decomposition of \(X_9\). The third quotient is the genus-five curve
+\[
+C_{5,\rho}:\quad \eta^2=Q(\rho^2)(\rho^2-1024)(\rho^2-26244),
+\qquad \eta=zz_0.
+\]
+Thus
+\[
+J(X_9)\sim J(D)\times J(D_0)\times J(C_{5,\rho}).
+\]
+This is an alternative quotient presentation; no identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
