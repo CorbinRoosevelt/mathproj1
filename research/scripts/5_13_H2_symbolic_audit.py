@@ -91,6 +91,11 @@ torsion = [
 assert all(on_EH(*P) for P in torsion[1:])
 assert len(set(torsion)) == 8
 # Rank zero plus the torsion bound proves this is all of E_H(Q).
+# Explicit rational points represent every surviving first-isogeny class.
+assert B == -1 * 60**2
+assert F(-40) == F(-10) * 2**2
+assert F(90) == F(10) * 3**2
+# The dual image class 1 is represented by the identity.
 
 # --------------------------------------------------------------------
 # Polynomial and rational-function arithmetic over Q.
@@ -206,6 +211,22 @@ rhs_plus = rmul(rmul(r, r_minus_e), r_plus_97344)
 rhs_minus = rmul(rmul(r, r_minus_e), r_minus_14400)
 assert req(lhs_plus, rhs_plus)
 assert req(lhs_minus, rhs_minus)
+
+# The exact scalings send both quotient equations to E_H.
+assert 676**3 == 26**6
+assert 100**3 == 1000**2
+x_plus = (F(1, 676), [F(1)])  # placeholder is replaced below by rational-function pair
+x_plus = (pscale(F(1, 676), r[0]), r[1])
+x_minus = radd((pscale(F(1, 100), r[0]), r[1]),
+               ([F(-144)], [F(1)]))
+xplus_minus_25 = radd(x_plus, ([F(-25)], [F(1)]))
+xplus_plus_144 = radd(x_plus, ([F(144)], [F(1)]))
+xminus_minus_25 = radd(x_minus, ([F(-25)], [F(1)]))
+xminus_plus_144 = radd(x_minus, ([F(144)], [F(1)]))
+yplus_sq = (rhs_plus[0], pscale(26**6, rhs_plus[1]))
+yminus_sq = (rhs_minus[0], pscale(1000**2, rhs_minus[1]))
+assert req(yplus_sq, rmul(rmul(x_plus, xplus_minus_25), xplus_plus_144))
+assert req(yminus_sq, rmul(rmul(x_minus, xminus_minus_25), xminus_plus_144))
 
 # Exact square identities used to remove apparent poles.
 assert req(r_plus_97344,
