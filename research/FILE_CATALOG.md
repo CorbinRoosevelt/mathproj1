@@ -1305,3 +1305,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 - [Independent audit](FIXED_RATIO_7_25_INDEPENDENT_AUDIT.md) — reruns the exact-rational height and 4,096-case point-pair audit, rechecks the geometric substitutions, and preserves the qualification that the full Mordell–Weil/CPS certificate is user-replayed.
 - [Research journal](FIXED_RATIO_7_25_RESEARCH_JOURNAL.md) — records the current proof status, verified computations, and next independent-certification task.
 - [Exact-rational audit script](../scripts/m214_fixed_7_25_exact_audit.py) and [Magma certificate](../scripts/m214_fixed_7_25_magma_certificate.m).
+
+
+## Fixed ratio 11/61 — factor-gcd descent
+
+- [Factor-gcd descent](../FIXED_RATIO_11_61_FACTOR_DESCENT.md) — proves the gcd classification for the two factorizations and the necessary condition `11 | ab`; the two 11-divisible branches remain open.
+- [`scripts/11_61_factor_descent_audit.py`](scripts/11_61_factor_descent_audit.py) — exact standard-library audit of constants and residue cases modulo 8; finite audit only, with the universal gcd argument proved in the note.
