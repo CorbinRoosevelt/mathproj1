@@ -2370,3 +2370,57 @@ This is a substantial widening of the search. It also guards against overfitting
 **Not proved:** the quartic models for all ten presentations, their Selmer sets, or any rank condition in the two new quadratic fields.
 
 **Next concrete task:** use the correct conic parametrization through the known rational point to construct p_3(t),p_4(t) for each of the ten reduced matrices. Factor them according to each j_3,j_4, compute the four auxiliary genus-one Jacobians, and rank the 90 candidates by field discriminant, Selmer size, and per-twist rank. Start with the three models whose fields are Q(√3842) or Q(√−3842); keep Q(i) as a baseline.
+
+
+## Entry 43 — 2026-12-16: explicit second diagonal model over Q(sqrt(3842))
+
+I constructed a concrete non-Q(i) candidate from the ten-model enumeration. Take free coordinates (H,a), with pivot coordinates (M,N,b). The reduced matrix is
+\[
+R_C=\begin{pmatrix}121&3600\\3721&-3600\\1&-1\end{pmatrix}.
+\]
+The rational point (H,a,M,N,b)=(1,0,11,61,1) lies on it. Direct parametrization of the conic gives
+\[
+H=3600t^2-121,\quad a=-242t,\quad M=11(3600t^2+121).
+\]
+Then
+\[
+p_3=(219600t^2-14520t-7381)(219600t^2+14520t-7381),
+\]
+\[
+p_4=(50t-11)(50t+11)(72t-11)(72t+11).
+\]
+After square-leading-coefficient normalization, a non-rational pairing of p3 is
+\[
+q_{3,\pm}=t^2\mp\frac{11\sqrt{3842}}{1830}t+\frac{7381}{219600},
+\]
+and a rational pairing of p4 is
+\[
+q_{4,+}=t^2-121/2500,\qquad q_{4,-}=t^2-121/5184.
+\]
+Thus K=Q(sqrt(3842)).
+
+Exact binary-quartic invariants give two Q-defined Jacobians:
+\[
+E_1:y^2=x^3-\frac{25724837281}{1116300000000}x
++\frac{67623581830189}{50233500000000000},
+\]
+\[
+E_2:y^2=x^3-\frac{25724837281}{2314759680000}x
+-\frac{67623581830189}{149996427264000000}.
+\]
+Signs ++ and -+ give E1; signs +- and -- give E2. E2 is the -1 quadratic twist of E1. E1 has full rational 2-torsion and is Q-isomorphic to
+\[
+E_{671}:y^2=671u(u+1)(u+121).
+\]
+Consequently, over K the two Chabauty rank questions reduce to four rational ranks:
+\[
+r(E_{671}),\quad r(E_{671\cdot3842}),\quad
+r(E_{-671}),\quad r(E_{-671\cdot3842}).
+\]
+The exact standard-library audit is research/scripts/5_13_Ha_model_quartic_audit.py.
+
+**Proved:** the conic parametrization, the two monic quartic factorizations, the four auxiliary invariant pairs, the two Jacobian models, and the twist/isomorphism reductions.
+
+**Not proved:** any rank bound for the four rational twists, Selmer sets for this presentation, or nonexistence of a 5/13 cuboid.
+
+**Next concrete task:** perform a certified full 2-descent on those four rational curves. The common Legendre-type model has full rational 2-torsion and small root differences (1,120,121), making it a better rank target than the original Q(i) candidate. Then compute the Selmer twist set and apply the per-twist rank condition.
