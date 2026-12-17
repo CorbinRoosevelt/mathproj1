@@ -191,7 +191,7 @@ These are degree-two quotient maps. Indeed, \(r\) is invariant under \(X\mapsto 
 \[
 X^2-rX+(18720^2-20736r)=0.
 \]
-Thus \(\mathbb Q(X)/\mathbb Q(r)\) has degree two. The displayed \(V_+\) is invariant under \(\sigma_+\), and \(V_-\) is invariant under \(\sigma_-\); each pair \((r,V_\pm)\) therefore generates the corresponding fixed field. This also proves that the two quotient Jacobians are the two elliptic factors of \(J(H)\).
+Thus \(\mathbb Q(X)/\mathbb Q(r)\) has degree two and \([\mathbb Q(H):\mathbb Q(r)]=4\). Each cubic right-hand side has three distinct roots, so \(V_\pm\notin\mathbb Q(r)\) and \([\mathbb Q(r,V_\pm):\mathbb Q(r)]=2\). The displayed \(V_+\) is invariant under \(\sigma_+\), and \(V_-\) is invariant under \(\sigma_-\); hence each pair \((r,V_\pm)\) generates the corresponding index-two fixed field. This proves that these are the two elliptic quotient maps and that their Jacobians are the two elliptic factors of \(J(H)\).
 
 Their \(x\)-coordinates are
 \[
