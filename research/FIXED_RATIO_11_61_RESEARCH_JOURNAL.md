@@ -2839,3 +2839,56 @@ The exact algebra/residue audit is research/scripts/5_13_c2_square_numerator_des
 ### Consequence and next task
 
 This is a genuine global descent on C2, but it does not determine the rational points on D or the simultaneous D,D0 cover, and it does not prove the C5/X9 lift impossible. The next task is to determine rational points on the simultaneous D,D0 cover in \(0<\rho<32\), then impose the original primitive gcd and forced-support conditions. The 5/13 problem remains open.
+
+
+## Entry 53 — Exact rank one of the C5 discriminant quartic
+
+**Date:** 2026-12-17
+
+### Elliptic model and descent
+
+The C5-lift discriminant condition from Entry 52 is the genus-one quartic
+\[
+D_0:\quad z_0^2=(\rho^2-1024)(\rho^2-26244).
+\]
+It has rational points, e.g. \((32,0)\), and maps by
+\[
+X=\rho^2,\quad Y=\rho z_0
+\]
+with degree two to
+\[
+E_D:\quad Y^2=X(X-1024)(X-26244).
+\]
+Scaling \(X=4x,\ Y=8y\) gives
+\[
+E:\quad y^2=x^3-6817x^2+1296^2x.
+\]
+The 2-isogenous curve is
+\[
+E':\quad y^2=x^3+13634x^2+6305^2x.
+\]
+
+For E, squarefree divisor candidates are \(\{\pm1,\pm2,\pm3,\pm6\}\). The classes \(\pm2\) fail modulo 5; \(\pm3,\pm6\) fail modulo \(3^8\); \(d=-1\) is impossible over \(\mathbb R\) because its quartic right side is strictly negative. The class 1 is represented by O. Thus \(|\operatorname{Im}\alpha_E|=1\).
+
+For E', the candidates are
+\[
+\{\pm1,\pm5,\pm13,\pm65,\pm97,\pm485,\pm1261,\pm6305\}.
+\]
+Modulo \(2^9\), classes \(5,13,485,1261\) are obstructed; modulo \(2^{10}\), their negatives are obstructed. The eight survivors \(\pm1,\pm65,\pm97,\pm6305\) are all global:
+- \(1\): O;
+- \(-1\): \((-4225,0)\);
+- \(6305\): \((6305,1021410)\);
+- \(-6305\): \((-6305,201760)\);
+- \(97\): quartic solution \((M,e,N)=(487,113,10656754)\);
+- the classes \(\pm65,\pm97\) follow by multiplication in the squareclass image.
+
+Hence \(|\operatorname{Im}\beta_{E'}|=8\), and the exact 2-isogeny rank formula gives
+\[
+2^r=\frac{1\cdot8}{4}=2,\qquad
+\boxed{\operatorname{rank}E_D(\mathbb Q)=\operatorname{rank}\operatorname{Jac}(D_0)(\mathbb Q)=1.}
+\]
+The full derivation is research/5_13_C5_DISCRIMINANT_ELLIPTIC_DESCENT.md; all local obstructions and rational representatives are checked by research/scripts/5_13_c5_discriminant_elliptic_descent.py. The 2-isogeny formulas are from Dujella, “15.5 Rank of elliptic curves,” pp. 507–512.
+
+### Scope and next task
+
+The rank-one result does not determine D0(Q) or the simultaneous D,D0 cover, so it does not rule out any original 5/13 solution by itself. It supplies an explicit rank-one elliptic group for a future Mordell--Weil sieve on the simultaneous condition in \(0<\rho<32\). Next task: determine the rational points on that simultaneous cover, using the rank-one D0 group together with the genus-three D equation, and then test the original C5/X9 lift and primitive/support conditions.
