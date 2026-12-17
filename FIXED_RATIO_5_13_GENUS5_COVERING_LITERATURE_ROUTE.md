@@ -125,7 +125,7 @@ Bruin–Stoll's *Two-cover descent on hyperelliptic curves* supplies the general
 
 ## 4. Research plan
 
-1. **Completed:** exact enumeration of all nine root-pairing combinations. Four combinations have all auxiliary Jacobians defined over Q; the other five include a genuinely Q(i)-defined Jacobian. The exact table generator is `research/scripts/5_13_genus5_all_root_pairings.py`.
+1. **Completed for the first model:** exact enumeration of all nine root-pairing combinations. **Completed for all ten models:** exact reduced matrices and quadratic-field degrees for all 90 \((\mathcal R_C,j_3,j_4)\) choices; all fields have degree at most two. See `research/scripts/5_13_ten_diagonal_models.py`.
 2. Compare the four Q-descending combinations first. For a Jacobian E defined over Q, use \(\operatorname{rank}E(\mathbb Q(i))=\operatorname{rank}E(\mathbb Q)+\operatorname{rank}E^{(-1)}(\mathbb Q)\) to reduce the rank target to two rational rank computations. Then compute the two isogeny Selmer sets over the factorization field, starting with \(\mathbb Q(i)\). Record exact bad places, local images, and every representative; no rank claim from point searches alone.
 3. Construct the four auxiliary genus-one curves and their maps from the genus-17 cover explicitly. Compute the finite twist set \(\widetilde{\mathcal S}\) from the two isogeny Selmer sets.
 4. **For each twist class \(\delta\in\widetilde{\mathcal S}\), choose at least one sign pair \(s\in\{(+,+),(+,-),(-,+),(-,-)\}\) for which the corresponding twisted genus-one curve \(H_s^\delta\) has certified rank \(<2\) over \(\mathbb Q(i)\).** The rank test is per twist: it is not necessary that all four untwisted auxiliary Jacobians have rank below two. Compute a finite-index subgroup for each chosen curve and carry out elliptic Chabauty for rational \(z\); then test which resulting points lift to the original cover.
@@ -194,6 +194,35 @@ Therefore \(\operatorname{rank}E_A(\mathbb Q)=1\). Since \(E_A\) has j-invariant
 The exact calculation is in `research/scripts/5_13_congruent_671_monsky_audit.py`; the Monsky matrix formula is from the full 2-descent literature, including Monsky's appendix to Heath-Brown's work.
 
 **Interpretation:** the two sign quotients \(H_{++},H_{--}\) cannot be used for elliptic Chabauty at the untwisted class \(\delta=1\), because their rank is 2, not less than \([\mathbb Q(i):\mathbb Q]=2\). This does **not** invalidate the (C,B) pairing. González-Jiménez's algorithm only requires that, for each Selmer twist \(\delta\), there be *some* sign pair \(s\) for which \(H_s^\delta\) has rank below two. Thus \(H_{+-},H_{-+}\), and the twists of all four sign quotients, remain to be checked. Do not infer that the whole pairing fails from the rank of one sign quotient.
+
+
+
+## 8. The ten diagonal presentations: a wider search than the first fiber product
+
+The González-Jiménez algorithm is not restricted to one choice of the three quadrics as the conic to parametrize. There are ten choices of two free squared coordinates, hence ten reduced matrices \(\mathcal R_C\). For each matrix there are three choices of the relevant nonzero 2-torsion point on each of the two elliptic quotients, giving 90 candidate pairs \((\mathcal R_C,j_3,j_4)\). The generic paper retains 60 choices with field degree at most two; this particular curve is more favorable.
+
+I performed exact row reduction for all ten choices, using the coordinate order \((H,M,N,a,b)\), and computed the three squareclasses of each set of radicands
+\[
+-cd,\quad -c(ad-bc),\quad d(ad-bc),
+\]
+\[
+-ef,\quad -e(af-be),\quad f(af-be).
+\]
+The results are in `research/scripts/5_13_ten_diagonal_models.py`. The field-degree distribution over all 90 choices is
+\[
+\begin{array}{c|r}
+L&\text{number of choices}\\
+\mathbb Q&37\\
+\mathbb Q(\sqrt{3842})&27\\
+\mathbb Q(i)&17\\
+\mathbb Q(\sqrt{-3842})&9
+\end{array}
+\]
+and **none** of the 90 choices has degree-four factorization field. The 3842 is squarefree: \(3842=2\cdot17\cdot113\).
+
+This means the first fiber product (free coordinates \(a,b\), field \(\mathbb Q(i)\)) is only one of many admissible models. The next search should construct the quartics and auxiliary genus-one quotients for the ten presentations, then compare the actual Selmer twist sets and per-twist rank conditions. A model with field \(\mathbb Q(\sqrt{3842})\) or \(\mathbb Q(\sqrt{-3842})\) may outperform the initial \(\mathbb Q(i)\) model; no field should be preferred on degree alone.
+
+**Important boundary:** the script computes reduced matrices, radicand squareclasses, and field degrees only. It does not yet construct the quartics for all ten models, compute Selmer groups, or establish any rank bound for the new fields.
 
 ## 7. Boundary of the result
 
