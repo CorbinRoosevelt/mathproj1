@@ -1475,14 +1475,14 @@
     },
     {
       "path": "FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md",
-      "blob_sha": "a335c150a95984545f6b75a1f8eb996aa0a43343",
-      "size_bytes": 22753,
+      "blob_sha": "8900dd2defb252bbfb93a15c02d1d4d7c5fc75f5",
+      "size_bytes": 27127,
       "category": "research_note"
     },
     {
       "path": "FIXED_RATIO_LEDGER.md",
-      "blob_sha": "84a0d6333c708729303b0e6ee5e2241011ad7b10",
-      "size_bytes": 15665,
+      "blob_sha": "72bb425b74659baf5ebac9511638575e9b0978fb",
+      "size_bytes": 16728,
       "category": "research_note"
     },
     {
@@ -2711,14 +2711,14 @@
     },
     {
       "path": "research/FILE_CATALOG.md",
-      "blob_sha": "a4ed5a844ea292d6377b444c0e958499cb74bd84",
-      "size_bytes": 131684,
+      "blob_sha": "900125b5fdb06e303c4e9933ba7c8502ec4890f0",
+      "size_bytes": 132328,
       "category": "research_note"
     },
     {
       "path": "research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md",
-      "blob_sha": "b8c3dd5ebdc7b54e1cee675c26a9cab73d61135a",
-      "size_bytes": 52067,
+      "blob_sha": "91693d922facb607515d612d1c500b7e0987fe03",
+      "size_bytes": 66540,
       "category": "research"
     },
     {
@@ -2741,8 +2741,8 @@
     },
     {
       "path": "research/scripts/11_61_eh_higher_2power_magma.m",
-      "blob_sha": "6ff813ae20f2f1108daf575e43a246356d304931",
-      "size_bytes": 1342,
+      "blob_sha": "b2c82bafcf0b7957de15663dc8e002b96ada185e",
+      "size_bytes": 1888,
       "category": "computational_script"
     },
     {
@@ -2765,8 +2765,8 @@
     },
     {
       "path": "research/STATUS.md",
-      "blob_sha": "578c92af79f77942804c1fb4128a2483f3fc1b0d",
-      "size_bytes": 234103,
+      "blob_sha": "2e630f8f893b419b05785c3fca8cc86ac10920bd",
+      "size_bytes": 235740,
       "category": "research_note"
     },
     {
