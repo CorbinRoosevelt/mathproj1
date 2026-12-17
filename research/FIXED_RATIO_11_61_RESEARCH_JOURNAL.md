@@ -2147,3 +2147,68 @@ The finite descent checks and exact point identity are reproduced in research/sc
 **Consequence:** each of the four remaining full-cover intersections (pairs \((1,65),(5,13),(13,5),(65,1)\), both cases and signs) has a rational boundary point and Jacobian \(E_0\) of rank one. Each therefore has infinitely many rational points. A bare rational-point nonexistence argument on these four coverings cannot finish the cuboid problem.
 
 **Next task:** use the rank-one group structure and explicit maps from the four coverings to \(E_0\), then impose the original asymmetric paired-factor conditions, primitive gcd constraints, and \(11,134,893\mid UV\). The \(5/13\) cuboid case remains open.
+
+
+## Entry 38 — 2026-12-16: literature-guided genus-five fiber-product model for 5/13
+
+### Literature read and strategic lesson
+
+I read the relevant sections of:
+- N. Bruin and M. Stoll, *Two-cover descent on hyperelliptic curves* (2009): rational points lift to a finite covering collection; local solubility filters the twists, but a locally soluble twist is not thereby globally soluble.
+- E. González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves* (Contemporary Mathematics 649, 2015; arXiv:1311.5759): a genus-five curve that is a fiber product of two genus-one double covers can be attacked by factoring the two quartics into quadratics, computing the associated isogeny Selmer sets, and applying elliptic-curve Chabauty to genus-one quotients over the factorization field.
+- M. Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples* (2018): the more general diagonal-genus-five method uses the sign group (Z/2)^4, the five elliptic quotients, its rational 2-torsion kernel, covering collections, and Prym varieties that are Weil restrictions of elliptic curves over quartic étale algebras. Up to 90 auxiliary elliptic curves can be compared; the useful Chabauty condition is rank less than four over the quartic field.
+
+The literature is unusually close to our exact geometry. The key new decision is to try the simpler fiber-product method first, rather than continuing to iterate on the rank-one Gaussian genus-one coverings. The Stoll Prym route is retained as a fallback, not assumed to be superior.
+
+### Exact birational conversion
+
+Starting from
+\[
+H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,
+\]
+put t=b/a, h=H/a, m=M/a, n=N/a on a ne0. Since h^2-t^2=1, z=h+t satisfies h-t=z^{-1}. Hence
+\[
+h=(z+z^{-1})/2,\qquad t=(z-z^{-1})/2.
+\]
+With Y_1=2zm and Y_2=2zn, direct expansion gives
+\[
+\boxed{Y_1^2=(z^2+121)(121z^2+1),}
+\]
+\[
+\boxed{Y_2^2=(61z^2+120z+61)(61z^2-120z+61).}
+\]
+The inverse formulas recover t,h,m,n, so this is a birational model of the same genus-five curve as a fiber product of two coprime separable quartics. The known rational boundary point [0:1:1:11:61] is z=infinity; the leading coefficients are 11^2 and 61^2. The two quartics are coprime: substituting z^2=-121 or z^2=-1/121 into p_2 gives a nonzero positive rational value.
+
+### Quadratic factorization and auxiliary Jacobians
+
+A useful non-rational pairing of roots gives
+\[
+p_1=(11z^2+122iz-11)(11z^2-122iz-11),
+\]
+\[
+p_2=(61z^2+22iz-61)(61z^2-22iz-61),
+\]
+over L=Q(i), with [L:Q]=2.
+
+For the four genus-one quotients W^2=p_{1,epsilon}p_{2,eta}, exact binary-quartic invariants give:
+- ++ and --: I=-155520000, J=0, Jacobian y^2=x^3+4199040000x.
+- +- and -+: I=-148316144, J=2543164379008, Jacobian y^2=x^3+4004535888x-68665438233216.
+
+The exact identities and invariant calculations are reproduced in research/scripts/5_13_genus5_fiber_product_audit.py. This is a different auxiliary family from E_0 in Entry 37; their Jacobians must not be conflated.
+
+### What is proved, and what is not
+
+**Proved:** the birational fiber-product model, the two quadratic factorizations over Q(i), and the four auxiliary Jacobian models/invariants.
+
+**Not proved:** any rank upper bound over Q(i), any Selmer-set computation for these coverings, any elliptic-Chabauty output, or nonexistence of a positive 5/13 cuboid. The rank condition needed by the González-Jiménez method is rank <2 over Q(i), not merely a low rank guessed from point searches.
+
+### Anti-loop control adopted
+
+The former repeated “recomputing corrected invariant and polynomial factorization” task is closed as a workflow failure. Its replacement is the exact derivation above plus a standard-library verification script.
+
+For subsequent work, each subtask must have a named input identity, one-sentence target, and a specified possible payoff. A retry is allowed only after a changed hypothesis, a genuinely independent derivation, a counterexample, or a precise defect in the previous calculation. After two independent attempts agree, freeze the result and move to a new proof obligation. No repeated “recompute” task without a changed method or mathematical object. Every unresolved task must have a durable next operation; no background task is claimed to persist between sessions.
+
+### Next concrete task
+
+Enumerate all root pairings of p_1 and p_2, compare factorization fields and the resulting four auxiliary Jacobians, and seek a pairing for which the necessary elliptic curves have certified rank at most one over the factorization field. Begin with Q(i), then move to Stoll's Prym covering collection only if this route has no rank gap. No Magma.
