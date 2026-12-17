@@ -358,7 +358,7 @@ have no projective solution at either modulus. Thus only
 \[
 \boxed{(d,e)\in\{(1,1),(1,65),(5,13),(13,5),(65,1)\}}
 \]
-survive these two local tests. Reproducible standard-library enumeration: research/scripts/5_13_squarefree_cover_local_sieve.py. The pencil-invariant, torsion, and rank-lower-bound arithmetic is checked in research/scripts/5_13_shared_jacobian_audit.py. This is a finite local exclusion only; the five surviving pairs remain unresolved.
+survive these two local tests. Reproducible standard-library enumeration: research/scripts/5_13_squarefree_cover_local_sieve.py. The five survivors also have projective solutions at the additional finite moduli \(2^6,2^7,3^3,3^4,5^3,13^3,97^3\); this does not establish compatible \(p\)-adic lifts. The pencil-invariant, torsion, and rank-lower-bound arithmetic is checked in research/scripts/5_13_shared_jacobian_audit.py. This is a finite local exclusion only; the five surviving pairs remain unresolved.
 
 ## Audit scope and next task
 
