@@ -120,6 +120,40 @@ In each displayed product, the gcd of the two factors divides 65:
 \]
 and similarly with 81,64 replaced by 1,5184 in Case II. This follows from \(\gcd(a,b)=1\) and \(\gcd(65,81)=\gcd(65,64)=\gcd(65,5184)=1\). Hence each square product has a common squarefree factor supported only on \(5,13\).
 
+## Local 2-adic and 3-adic refinements
+
+Write the two square products in either normal form as
+\[
+P=aL_1,\qquad Q=bL_2,
+\]
+where
+\[
+(L_1,L_2)=
+\begin{cases}
+(81a+\delta65b,\ 64b-\delta65a),&\text{Case I},\\
+(a+\delta65b,\ 5184b-\delta65a),&\text{Case II}.
+\end{cases}
+\]
+Both \(P\) and \(Q\) are integer squares, \(a\) is odd, and \(\delta=\pm1\).
+
+**At 2.** If \(b\) is even, then \(P\) is odd and \(P\equiv a(a+\delta b)\pmod8\). Since an odd square is \(1\bmod8\), \(8\mid b\). Also \(L_2\) is odd, so \(v_2(Q)=v_2(b)\) is even; hence \(16\mid b\). If \(b\) is odd, then \(Q\equiv-\delta ab\pmod8\), so \(\delta ab\equiv-1\pmod8\). This forces \(L_1\equiv0\pmod8\). Since \(a\) is odd and \(P=aL_1\) is a square, \(v_2(L_1)\) is even; hence \(16\mid L_1\). Thus the exact necessary alternative is
+\[
+\boxed{2\mid b\Rightarrow16\mid b;\qquad
+2\nmid b\Rightarrow16\mid L_1.}
+\]
+
+**At 3.** In Case I, \(3\nmid b\). If \(3\mid a\), then \(L_1\) is a 3-adic unit and \(P=aL_1\) square forces \(9\mid a\). If \(3\nmid a\), the condition that \(P\) be a square modulo 3 gives \(2\delta ab\equiv1\pmod3\), which makes \(3\mid L_2\); then \(Q=bL_2\) square forces \(9\mid L_2\). Hence
+\[
+\boxed{\text{Case I: }9\mid a\quad\text{or}\quad
+9\mid(64b-\delta65a).}
+\]
+In Case II, \(3\nmid a\). If \(3\mid b\), then \(L_2\) is a 3-adic unit and \(Q=bL_2\) square forces \(9\mid b\). If \(3\nmid b\), the condition that \(Q\) be a square modulo 3 makes \(3\mid L_1\), and \(P=aL_1\) square forces \(9\mid L_1\). Thus
+\[
+\boxed{\text{Case II: }9\mid b\quad\text{or}\quad
+9\mid(a+\delta65b).}
+\]
+These are exact valuation consequences, not merely checks modulo \(8\) or \(9\). They narrow the normal forms but do not eliminate either one.
+
 This is a new exact reduction of the two Gaussian branches to two pairs of square products with gcd supported on \(\{5,13\}\). It is **not yet** a contradiction: neither Case I nor Case II has been eliminated, and the signs/assignment in (4) must be retained in any further descent.
 
 ## Audit scope and next task
