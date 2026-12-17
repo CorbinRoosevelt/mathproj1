@@ -86,6 +86,8 @@ Direct algebra gives
 \[
 f(f(X))=X,\qquad
 F(f(X))=\frac{L^6}{(X+20736)^6}F(X),
+\qquad
+f(X)+20736=\frac{L^2}{X+20736},
 \]
 as well as
 \[
