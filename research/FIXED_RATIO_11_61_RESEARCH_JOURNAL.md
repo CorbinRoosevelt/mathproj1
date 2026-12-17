@@ -3126,3 +3126,23 @@ Thus no contradiction has been proved. The 5/13 case remains open; the unresolve
 \eta^2=Q(t)(t-1024)(t-26244),\quad 0<t<1024.
 \]
 See FIXED_RATIO_5_13_IMPOSSIBILITY.md (withdrawal/correction note) and research/scripts/5_13_G2_elliptic_quotient_rank2.py.
+
+
+## Entry 62 — Full genus-nine X9 Jacobian has rank at least nine
+
+**Date:** 2026-12-17
+
+The genus-five factor \(C_{5,\rho}\) splits into
+\[
+G_2:\eta^2=Q(t)R(t),\qquad
+G_3:v^2=tQ(t)R(t),
+\]
+and \(J(C_{5,\rho})\sim J(G_2)\times J(G_3)\).
+
+The reciprocal involutions give \(J(G_2)\sim E_{130}\times E_-\), with exact ranks \(2\) and \(1\), hence \(\operatorname{rank}J(G_2)=3\). The curve \(G_3\) has elliptic quotient \(E_3:y^2=x^3+33800x^2+636048400x\) and non-torsion point \((624260,506797200)\), certified by good reductions at \(7,11,17,19\). Thus \(\operatorname{rank}J(G_3)\ge1\).
+
+Together with \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\), this gives
+\[
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge9=g(X_9).}
+\]
+Ordinary Chabauty on the full curve is unavailable. The 5/13 rational-point problem remains open. Full note and exact scripts: research/5_13_GENUS5_QUOTIENT_RANK_FLOOR.md.
