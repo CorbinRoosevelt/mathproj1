@@ -1431,3 +1431,16 @@ The (E_H) first-isogeny Selmer group has now been computed exactly: it has 32 cl
 ## Fixed ratio 11/61 — higher 2-power descent prepared (2026-12-16)
 
 A Magma driver has been added to run `TwoPowerIsogenyDescentRankBound` on all three rational 2-torsion kernels of (E_H). This is a prepared, unexecuted computation; Magma is unavailable in the current environment. No new rank bound is claimed. The exact established interval remains (1\le r(E_H)\le3), with the three global Kummer cosets unresolved. The driver has since been API-audited and corrected: its rank-bound mode now uses `MaxSteps:=6`, `Cutoff:=0`, and leaves `ReturnFourCoverings` false (the latter is a separate mode that ignores the step limit). It remains prepared but unexecuted. No new rank bound is claimed. See [the corrected driver](scripts/11_61_eh_higher_2power_magma.m) and [journal Entry 18](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
+
+
+## Fixed ratio 11/61 — proved impossible (2026-12-16)
+
+A direct parity argument now proves that no perfect cuboid can have edge/body-diagonal ratio 11/61. From the exact reduced system, write (M=11m,N=11n). The sum and difference identities are
+[
+m^2+n^2=32H^2,qquad m^2-n^2=30(a^2-b^2),
+]
+where (a) is odd, (b) even, and (H) odd. The first identity modulo 16 forces (4mid m,n); after dividing by 16, reduction modulo 8 forces (m/4,n/4) odd. The difference identity then yields
+[
+8(r^2-s^2)=15(a^2-b^2),
+]
+whose left side is divisible by 8 and right side odd. Contradiction. The fixed-ratio result is proved; the earlier elliptic/Selmer rank work is auxiliary and unnecessary for this conclusion. Full derivation: [companion §22](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md); proof recorded in [journal Entry 19](FIXED_RATIO_11_61_RESEARCH_JOURNAL.md).
