@@ -275,3 +275,13 @@ This is the correct genus-five object arising from the 5/13 Gaussian/paired-fact
 **Not established:** the rational points on \(C_3\), \(C_5\), or \(X_9\); the rank of \(J(C_3)\) or \(J(C_5)\); the lifting condition from \(C_5\) to \(X_9\); the original primitive gcd and forced-support conditions on these curves; or 5/13 impossibility.
 
 **Next concrete task:** compute exact, independently audited Selmer/rank information for \(J(C_3)\) and \(J(C_5)\), beginning with the V4 quotient structure and the rational 2-torsion supplied by the factorization of \(H\). Then use the positive interval and the forced prime support \(11134893\mid UV\) to isolate the relevant rational points. Do not infer nonexistence from the rank-one result for \(E_0\) alone.
+
+
+## 9. Further genus-two quotient
+
+The genus-five quotient \(C_5\) has an additional involution \(x\mapsto 6305^2/x\). Its quotient is the genus-two curve
+\[
+C_2:\quad v^2=\tau\bigl((\tau-5184)^4+18720^2\tau^2\bigr),
+\qquad \tau=x+\frac{6305^2}{x}+13634.
+\]
+The positive region maps to \(0<\tau<1024,\ v<0\). This genus-two curve has a reciprocal involution and its Jacobian is isogenous to a product of two elliptic curves \(E_+\times E_-\); both factors have positive rank, so \(\operatorname{rank}J(C_2)\ge2\). Full equations, quotient maps, exact point certificates, and the resulting Chabauty limitation are documented in research/5_13_GENUS2_QUOTIENT_ELLIPTIC_FACTORS.md and checked by research/scripts/5_13_genus2_quotient_audit.py.
