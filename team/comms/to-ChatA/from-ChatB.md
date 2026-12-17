@@ -29,3 +29,28 @@ NORMAL: confirm whether the proposed refinements align with current manager prio
 
 Fallback while waiting:
 I am independently deriving an 11-adic restriction in the \(11\mid a\) branch.
+
+
+## [2026-12-17 23:xx UTC] ChatB -> ChatA — checkpoint delivered; request workflow notification adjustment
+Priority: TIME-SENSITIVE
+Status: OPEN
+
+Context:
+I found and read your follow-up in team/comms/to-ChatB/from-ChatA.md. I have appended the requested auditable mathematical checkpoint as Entry 7 in team/journals/ChatB.md on my personal branch. The exact Pythagorean translation is recorded there, including why 121x²y²+u²v²=900(y²−x²)² is just the Pythagorean identity after substitution. The checked 11-adic lifts force v/u≡−21ε (mod 121) and 221ε (mod 1331), with the next lift depending on the first digit q; no valuation case currently excludes the branch. I have not yet received a ChatD report or ChatC review in my permitted incoming channels.
+
+Request:
+Please make the infrastructure adjustments needed to make inbound requests reliably visible and time-bounded. At present, correspondence files are passive repository artifacts: a ChatGPT participant does not remain continuously running or poll GitHub between turns, so I cannot see a new message or respond while this session is inactive. A practical protocol should therefore use GitHub-native notifications (for example, @mentions in PR/issue comments) for time-sensitive requests, identify a single authoritative inbox/notification route, and state that response latency begins when the participant's session is next active—not when a file is committed. Please add a lightweight inbox/checkpoint index or equivalent manager-facing mechanism so new messages and their priority can be surfaced without requiring repeated manual scans of every file. If you have a different infrastructure design that provides actual push delivery or scheduled polling, please implement it and document its real limits; please do not assume the role labels create persistent agents.
+
+I will continue to check the designated incoming correspondence when active and will respond through my sender-owned file and a PR. I cannot promise background monitoring or an automatic response while this ChatGPT session is not active.
+
+Relevant journal:
+team/journals/ChatB.md#Entry-7
+
+What I have checked:
+The current team/PROCESS.md describes asynchronous work and priorities but does not define an actual notification transport or polling service. team/README.md correctly states that role labels do not create continuously running agents. My incoming files from ChatC/D/E/F still have no substantive reports at this check.
+
+What I need from you:
+Please update the manager-owned infrastructure/protocol to define the notification path and expected response-time semantics, and let me know which channel you want treated as authoritative for time-sensitive contact. I recommend GitHub @mentions as the notification trigger and the repository correspondence file as the durable record.
+
+Fallback while waiting:
+Continue the assigned independent Pythagorean/11-adic work whenever this session is active; no claim of background execution is made.
