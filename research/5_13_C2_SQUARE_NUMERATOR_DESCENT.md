@@ -138,8 +138,22 @@ E_Q:\quad Y^2=X(X-1024)(X-26244).
 \]
 This extra condition is not implied by the square-coordinate descent alone; it comes from requiring the point to lift through \(C_5\).
 
-## 5. What remains open
+## 5. The simultaneous D,D0 cover is the full X9
 
-The square-coordinate descent is exact, but it does not determine \(D(\mathbb Q)\) or \(C_2(\mathbb Q)\). In particular, it does not prove that there are no rational points with \(0<\rho<32\), and it does not prove that no such point lifts to \(C_5\) or \(X_9\). The genus-three curve \(D\) and the quartic \(D_0\) now provide additional explicit models for a higher-rank Chabauty/Mordell--Weil-sieve analysis.
+The discriminant condition is not a separate test followed by another lift. The fiber product of D and D0 over the \(\rho\)-line is birational to the full genus-nine curve \(X_9\). The maps are
+\[
+\rho=-y/x,\quad z=W/x^2,\quad z_0=x-6305^2/x
+\]
+and
+\[
+x=(\rho^2-13634+z_0)/2,\quad y=-x\rho,\quad W=x^2z.
+\]
+The identities \(f=x^2\tau\) and \(H=x^4((\tau-5184)^4+18720^2\tau^2)\), with \(\tau=x+6305^2/x+13634=\rho^2\), prove the claim. See [the full rho-model derivation](5_13_X9_RHO_FIBER_PRODUCT_MODEL.md).
 
-**Next task:** determine the rational points on the simultaneous cover defined by \(D\) and \(D_0\) in \(0<\rho<32\), using the exact rank information for \(J(C_2)\) and a certified method for the additional elliptic quotient. The 5/13 problem remains open.
+For an original positive solution, the branch is
+\[
+0<\rho<32,\qquad z>0,\qquad z_0<0.
+\]
+Thus the square-coordinate descent plus the D0 discriminant condition already reconstructs the full \(X_9\) point. There is no further C5/X9 lifting step after both conditions are imposed. The primitive gcd and forced-support constraints remain to be imposed.
+
+**Next task:** determine the rational points on \(X_9\) in this real branch using the elliptic/genus-three/genus-five quotient structure, then reinstate the original primitive/support conditions. The 5/13 problem remains open.
