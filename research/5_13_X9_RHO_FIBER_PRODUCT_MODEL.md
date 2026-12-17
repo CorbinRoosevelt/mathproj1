@@ -160,16 +160,20 @@ G_3:v^2=tQ(t)R(t),\qquad v=\rho\eta.
 \]
 Thus \(J(C_{5,\rho})\sim J(G_2)\times J(G_3)\).
 
-The reciprocal involutions on these two factors give:
+The reciprocal involutions give:
 - \(J(G_2)\sim E_{130}\times E_-\), with \(\operatorname{rank}E_{130}=2\) by the corrected 2-isogeny descent and \(E_-\) equal to the rank-one \(E_+\) factor of \(C_2\). Hence \(\operatorname{rank}J(G_2)=3\).
-- \(J(G_3)\) has elliptic quotient \(E_3:y^2=x^3+33800x^2+636048400x\). The point \((624260,506797200)\) is non-torsion: good-reduction orders at \(7,11,17,19\) are \(4,8,20,28\), while its reduction modulo \(11\) has order \(8\). Thus \(\operatorname{rank}J(G_3)\ge1\).
+- \(J(G_3)\sim E_3\times J(H)\), where \(E_3:y^2=x^3+33800x^2+636048400x\) has exact rank 1 and
+\[
+H:\omega^2=X(X+20736)(X-16900)(X^2+18720^2).
+\]
+The genus-two curve H has two elliptic quotient maps, both Q-isomorphic to \(E_H:y^2=x(x-25)(x+144)\). An exact 2-isogeny descent proves \(\operatorname{rank}E_H=0\), so \(J(H)\sim E_H^2\) has rank 0. Thus \(\operatorname{rank}J(G_3)=1\).
 
 Consequently
 \[
-\operatorname{rank}J(C_{5,\rho})\ge3+1=4
+\operatorname{rank}J(C_{5,\rho})=3+1=4
 \]
 and, since \(\operatorname{rank}J(D)=4\) and \(\operatorname{rank}J(D_0)=1\),
 \[
-\boxed{\operatorname{rank}J(X_9)(\mathbb Q)\ge4+1+4=9.}
+\boxed{\operatorname{rank}J(X_9)(\mathbb Q)=4+1+4=9.}
 \]
-This meets the genus \(g(X_9)=9\), so ordinary Chabauty on \(X_9\) is unavailable. The quotient decompositions and exact arithmetic are recorded in [the genus-five rank-floor note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [the corrected \(E_{130}\) descent](scripts/5_13_G2_elliptic_quotient_rank2.py), and [the \(E_3\) point certificate](scripts/5_13_G3_elliptic_quotient.py). No birational identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
+This equals \(g(X_9)=9\), so ordinary Chabauty on \(X_9\) is unavailable. The exact rank decompositions are recorded in [the genus-five quotient note](5_13_GENUS5_QUOTIENT_RANK_FLOOR.md), [the corrected \(E_{130}\) descent](scripts/5_13_G2_elliptic_quotient_rank2.py), [the \(E_3\) descent](scripts/5_13_G3_elliptic_quotient.py), and [the \(H\) rank-zero descent](scripts/5_13_H2_rankzero_and_G3_points.py). The final 5/13 obstruction is in [FIXED_RATIO_5_13_IMPOSSIBILITY.md](../FIXED_RATIO_5_13_IMPOSSIBILITY.md). No identification of \(C_{5,\rho}\) with the previously displayed \(x\)-model \(C_5\) is asserted here.
