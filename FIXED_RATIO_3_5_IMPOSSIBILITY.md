@@ -151,7 +151,7 @@ The class \(2\) is impossible. Its covering quartic would require a primitive pr
 \[
 Z^2=2U^4-68U^2V^2+128V^4.
 \]
-Modulo \(3\), every nonzero pair \((U,V)\) gives the right side congruent to \(2\): if exactly one coordinate is nonzero this is immediate, and if both are nonzero it is \(2-2+2=2\). But \(2\) is not a square modulo \(3\). Thus class \(2\) is absent. The identity class is present, so
+Modulo \(3\), every nonzero pair \((U,V)\) gives the right side congruent to \(2\): if exactly one coordinate is nonzero this is immediate, and if both are nonzero it is \(2+1+2=5\equiv2\pmod3\). But \(2\) is not a square modulo \(3\). Thus class \(2\) is absent. The identity class is present, so
 \[
 |\alpha_{E'}(E'(\mathbb Q))|=1. \tag{11}
 \]
