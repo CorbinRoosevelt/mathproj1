@@ -1297,3 +1297,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 ## Fixed ratio 5/13 — final impossibility proof
 - [Complete proof](../FIXED_RATIO_5_13_IMPOSSIBILITY.md) — reduces a hypothetical solution to \(G_3\), maps to the genus-two curve \(H\), proves \(H(\mathbb Q)\) consists only of four rational Weierstrass points using two elliptic quotients of the rank-zero curve \(E_H\), and excludes the required real interval.
 - [Exact verification script](scripts/5_13_H2_rankzero_and_G3_points.py) — checks the 2-isogeny descent for \(E_H\), the torsion enumeration, the two quotient maps, and the interval obstruction.
+
+
+## Fixed ratio 5/13 — replacement proof independent audit
+- [Replacement proof and independent audit](5_13_REPLACEMENT_PROOF_AUDIT.md) — distinguishes the withdrawn E130 twist error from the separate genus-three/genus-two quotient proof; records the original reduction, sixteen covers, terminal elliptic quotients, rank-zero descent, torsion bound, and final interval contradiction.
+- [Symbolic exact audit script](scripts/5_13_H2_symbolic_audit.py) — standard-library certificate for the 2-isogeny Kummer images, good-reduction counts, both elliptic quotient identities, and the (G_3\to H) rational-function identity.
