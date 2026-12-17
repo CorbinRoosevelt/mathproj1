@@ -27,9 +27,235 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(3\) | \(n\geq4,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(3\) | \(n=5\) | Open after audit | The recorded modulo-5 argument used the false claim that \(-1\) is a nonsquare modulo \(5\) |
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
-| \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo 5 |
+| \(4\) | \(n=5\) | Open after audit | The recorded quartic reduction relies on the false claim that \(-1\) is a nonsquare modulo \(5\) |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
 | \(11\) | \(n=61\) | Open after audit | Exact simultaneous-Pythagorean system; local condition \(399\mid ab\) |
+
+
+The rows for \(r=4\) together exclude every reduced ratio \(4/n\) with \(n>4\). Ratios that are not reduced must first be simplified; for example \(4/6=2/3\), which is covered by the \(r=2\) row.
+
+---
+
+## 1. Numerator \(1\): every \(1/n\) is impossible
+
+**Claim.** No perfect cuboid has a chosen edge-to-space-diagonal ratio \(1/n\) for any integer \(n\geq2\).
+
+Write \(a=k\), \(d=nk\). Equation (0.1) gives
+\[
+ f^2=(n^2-1)k^2.
+\]
+Hence \(n^2-1\) would have to be a perfect square. But for every \(n\geq2\),
+\[
+ (n-1)^2<n^2-1<n^2,
+\]
+so it lies strictly between consecutive integer squares. Contradiction.
+
+The value \(n=1\) is not a possible cuboid ratio in the first place: \(d>a\) because the other two edges are positive.
+
+**Status:** complete elementary proof for the entire family.
+
+## 2. Numerator \(2\): every \(2/n\) is impossible
+
+**Claim.** No perfect cuboid has a chosen edge-to-space-diagonal ratio \(2/n\) for any integer \(n\geq3\).
+
+Write \(a=2k\), \(d=nk\). Then
+\[
+ f^2=(n^2-4)k^2,
+\]
+so \(m^2=n^2-4\) for some integer \(m\geq0\). Factoring gives
+\[
+ (n-m)(n+m)=4.
+\]
+The two factors are positive integers of the same parity. The only same-parity factor pair of \(4\) is \((2,2)\), which gives \(n=2,m=0\), contrary to \(n\geq3\). Thus no admissible square exists.
+
+**Status:** complete elementary proof for the entire family.
+
+**Example of simplification:** \(4/6\) reduces to \(2/3\), so it is excluded here.
+
+## 3. Numerator \(3\): every \(3/n\) is impossible
+
+### 3.1 All denominators except \(n=5\)
+
+**Claim.** If \(n\geq4\) and \(n\ne5\), ratio \(3/n\) is impossible from the opposite face diagonal alone.
+
+The necessary square equation is
+\[
+m^2=n^2-9,\qquad (n-m)(n+m)=9.
+\]
+The positive factor pairs of \(9\) with the same parity are \((1,9)\) and \((3,3)\). They give respectively
+\[
+(n,m)=(5,4),\qquad (3,0).
+\]
+Only \(n=5\) lies in the feasible range \(n\geq4\). Therefore all \(n\geq4\), \(n\ne5\), are excluded.
+
+### 3.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+
+The square-gap argument leaves \(3/5\) as the exceptional ratio. The former modulo-5 argument in this section was invalid and is withdrawn.
+
+It correctly derives \(b=4B,\ c=4C\) and \(B^2+C^2=k^2\). But it then asserts that \(-1\) is a quadratic nonresidue modulo \(5\). This is false: \(2^2\equiv-1\pmod5\). Consequently:
+- \(5\mid k\) does not force \(5\mid b,c\);
+- congruences such as \(u^2\equiv-C^2\pmod5\) do not force \(5\mid C\).
+
+The contradiction at the end therefore does not follow. No replacement proof is established here. The exact general reduction for an exceptional ratio \(r/n\), where \(s^2=n^2-r^2\), is recorded in §8 below.
+
+**Status:** all feasible \(3/n\) with \(n\ne5\) are excluded by the opposite-face square test; \(3/5\) is open in this project.
+
+## 4. Numerator \(4\): every \(4/n\) is impossible
+
+### 4.1 All denominators except \(n=5\)
+
+The necessary square equation is
+\[
+m^2=n^2-16,\qquad (n-m)(n+m)=16.
+\]
+The positive same-parity factor pairs of \(16\) are \((2,8)\) and \((4,4)\). They give
+\[
+(n,m)=(5,3),\qquad (4,0).
+\]
+Since a cuboid requires \(n>4\), the only feasible exceptional denominator is \(n=5\). Hence every \(4/n\) with \(n\geq5\), \(n\ne5\), is excluded by the opposite face diagonal alone.
+
+### 4.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+
+The former M-211 argument is withdrawn. Its first reduction asserts that \(5\nmid k\), because \(b^2+c^2\equiv0\pmod5\) would force \(5\mid b,c\) when \(5\mid k\). That implication is false: \(-1\) is a square modulo \(5\), since \(2^2\equiv-1\pmod5\). Nonzero solutions to \(b^2+c^2\equiv0\pmod5\) exist.
+
+The subsequent assertion that exactly one of \(b,c\) is divisible by \(5\), and hence the later two-Pythagorean-triples/quartic reduction, depends on the unproved condition \(5\nmid k\). The elliptic descent may correctly analyze its quartic, but it cannot exclude \(4/5\) without a valid derivation of that quartic from every hypothetical cuboid.
+
+**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case is open in this project pending a repaired reduction.
+
+## 5. Numerator \(5\): all denominators except \(n=13\) are excluded; \(5/13\) remains open here
+
+### 5.1 The elementary denominator reduction
+
+For a reduced ratio \(5/n\), feasibility requires \(n>5\). The opposite-face condition is
+\[
+m^2=n^2-25,\qquad (n-m)(n+m)=25.
+\]
+The positive factor pairs of \(25\) with the same parity are \((1,25)\) and \((5,5)\). They give
+\[
+(n,m)=(13,12),\qquad(n,m)=(5,0).
+\]
+The second is the infeasible boundary \(n=5\). Thus every feasible denominator \(n>5\), except \(n=13\), is ruled out by the opposite face diagonal.
+
+### 5.2 The exceptional ratio \(5/13\): reduced simultaneous-square system
+
+The elementary square-gap argument does **not** decide \(5/13\). The following is a further reduction, not a proof of impossibility.
+
+Assume a primitive perfect cuboid has
+\[
+a=5k,\qquad d=13k.
+\]
+The opposite face diagonal gives
+\[
+b^2+c^2=144k^2.
+\]
+Modulo \(3\), a sum of two squares is zero only when both terms are zero, so \(3\mid b,c\). Write \(b=3B,c=3C\). Then
+\[
+B^2+C^2=16k^2.
+\]
+Modulo \(16\), the only way two square residues sum to zero is \(0+0\), so \(4\mid B,C\). Write
+\[
+b=12U,\qquad c=12V.
+\]
+It follows that
+\[
+\boxed{U^2+V^2=k^2.} \tag{5.1}
+\]
+
+Moreover \(\gcd(U,V)=1\): a prime dividing both \(U,V\) also divides \(k\) by (5.1), and hence divides all three edges \(5k,12U,12V\), contradicting primitivity. Thus \(U,V\) are coprime and of opposite parity.
+
+Let \(x,y\) be the two face diagonals involving the edge \(a=5k\). Their integrality requires
+\[
+x^2=25k^2+144U^2,\qquad
+y^2=25k^2+144V^2.
+\]
+Using (5.1), these become
+\[
+\boxed{
+x^2=169U^2+25V^2,\qquad
+y^2=25U^2+169V^2,\qquad
+U^2+V^2=k^2,
+}
+\tag{5.2}
+\]
+with positive coprime \(U,V\) of opposite parity.
+
+Conversely, any positive integer solution of (5.2) gives the three face-diagonal conditions and space diagonal for the candidate edges \((5k,12U,12V)\). Thus (5.2) is an exact equivalent Diophantine system for this ratio after the stated normalization.
+
+No descent or local obstruction excluding all primitive solutions of (5.2) is established in this ledger. In particular, do **not** mark \(5/13\) as impossible on the strength of the square-gap argument.
+
+**Status:** \(5/n\) is proved impossible for all feasible \(n\ne13\); the exceptional \(5/13\) case is open in this project ledger.
+
+
+## 6. Numerator \(7\): the exceptional denominator \(25\)
+
+For \(r=7\), the opposite-face condition is
+\[
+m^2=n^2-49,\qquad (n-m)(n+m)=49.
+\]
+The factor pair \((1,49)\) gives \((n,m)=(25,24)\), so \(7/25\) is an exceptional case not eliminated by the opposite face alone.
+
+M-214 reduces the remaining face-diagonal conditions to linked rational points on
+\[
+E:\quad Y^2=X(X-49)(X+625),\qquad
+x(S)=-175\frac{x(R)+175}{x(R)-175},\quad x(R)>2800/9.
+\]
+The user-replayed Magma V2.30-1 computation gives a certified full Mordell–Weil group
+\(\mathbb Z\oplus(\mathbb Z/2)^2\), with free generator \((-175,4200)\).
+CPS height bounds reduce the unequal-index cases to \(|n|,|m|\le8\);
+the equal-index cases are excluded by explicit torsion-translation quadratics.
+An exact-rational audit checks all 4,096 bounded index/torsion configurations
+and finds no admissible pair.
+
+**Evidence status:** the user has replayed the full-group, CPS-height, finite-search,
+and equal-index discriminant commands in Magma V2.30-1; verbatim output is archived.
+The exact rational height inequalities and bounded point-pair enumeration have
+also been independently checked in Python. The Magma computations have not been
+independently rerun by the repository maintainer. See [M-214](M214_FIXED_7_25_EDGE_RATIO_IMPOSSIBILITY_2026-12-14.md),
+the [Python audit](scripts/m214_fixed_7_25_exact_audit.py), and the
+[Magma certificate](scripts/m214_fixed_7_25_magma_certificate.m).
+
+## 7. Numerator \(11\): the exceptional denominator \(61\)
+
+The opposite-face condition is
+\[
+m^2=n^2-121,\qquad (n-m)(n+m)=121.
+\]
+The factor pair \((1,121)\) gives \((n,m)=(61,60)\). Thus \(11/61\) is the exceptional denominator not excluded by the opposite-face square test.
+
+For this ratio, write the chosen edge and body diagonal as \(11k\) and \(61k\). The opposite face diagonal is \(60k\). Dividing the other two edges by their gcd gives the exact equivalent system
+\[
+\boxed{
+a^2+b^2=H^2,\quad
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2,\quad
+\gcd(a,b)=1.
+}
+\]
+Conversely, every positive solution gives a cuboid with edges \((11H,60a,60b)\), face diagonals \(60H,M,N\), and space diagonal \(61H\).
+
+A direct residue test proves \(3\mid ab\), \(7\mid ab\), and \(19\mid ab\), hence
+\[
+\boxed{399\mid ab.}
+\]
+For each \(p\in\{3,7,19\}\), if \(p\nmid ab\), then \(t=a^2b^{-2}\) is a nonzero square and the four quantities
+\[
+t,\quad 1+t,\quad 3721t+121,\quad 121t+3721
+\]
+must all be quadratic residues modulo \(p\). Exhaustive residue sets have empty intersection for each of the three primes; the full sets and calculations are recorded in [the attached derivation](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md). Since \(\gcd(a,b)=1\), the divisibility by each prime is assigned to exactly one leg. This is a necessary condition only.
+
+The two-isogeny descents on the three elliptic Jacobian factors give
+[
+r(E_{ab})=2,\qquad r(E_{MN})=1,\qquad 1\le r(E_H)\le3,
+]
+and therefore
+[
+7\le\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\le9.
+]
+The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation is now an exact Selmer computation, not merely a bounded prime sieve: the first-isogeny Selmer group has order 32 and the dual-isogeny Selmer group order 1. The remaining gap is between these Selmer classes and the global Kummer image (equivalently, the relevant possible (Sha)[phi] classes), so the Mordell–Weil rank of (E_H) is still only bounded between 1 and 3. Full details and reproducible code are in the companion note's §§20–21 and the research journal.
+
+**Status:** the fixed ratio is open. The local condition (399\mid ab) is necessary but is not a contradiction. The previously recorded §7.1 parity proof is withdrawn; its factorization (3721=121\cdot31) was arithmetically false.
+
+
 
 ## 8. Universal simultaneous-Pythagorean reduction
 
@@ -43,12 +269,51 @@ If \(U,V\) are the remaining face diagonals and \(M=sU/g,\ N=sV/g\), the rationa
 \]
 Conversely, every positive integer solution gives a perfect cuboid with edges \((rH,sa,sb)\) and space diagonal \(nH\). Thus this is an exact equivalent system for every exceptional ratio.
 
-The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The common structure is real, but the residual simultaneous-square system is not uniformly eliminated by the methods presently recorded. In particular, \(3/5\) and \(11/61\) must not be listed as proved impossible on the basis of the withdrawn arguments.
-### 4.2 The exceptional denominator \(n=5\): proof withdrawn; case open
+The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The common structure is real, but the residual simultaneous-square system is not uniformly eliminated by the methods presently recorded. In particular, \(3/5,4/5,11/61\) must not be listed as proved impossible on the basis of the withdrawn arguments.
 
-The former M-211 argument is withdrawn. Its first reduction asserts that \(5\nmid k\), because \(b^2+c^2\equiv0\pmod5\) would force \(5\mid b,c\) when \(5\mid k\). That implication is false: \(-1\) is a square modulo \(5\), since \(2^2\equiv-1\pmod5\). Nonzero solutions to \(b^2+c^2\equiv0\pmod5\) exist.
+### 7.1 Withdrawn argument
 
-The subsequent assertion that exactly one of \(b,c\) is divisible by \(5\), and hence the later two-Pythagorean-triples/quartic reduction, depends on the unproved condition \(5\nmid k\). The elliptic descent may correctly analyze its quartic, but it cannot exclude \(4/5\) without a valid derivation of that quartic from every hypothetical cuboid.
+The former elementary parity proof is invalid. It relied on
+\[
+3721=121\cdot31,
+\]
+but \(3721=61^2\), whereas \(121\cdot31=3751\). Thus the asserted divisibility \(11\mid M,N\) and every subsequent step using \(M/11,N/11\) are unsupported. The exact system (R) in §7 remains valid, but it has not been shown to have no positive solutions.
 
-**Status:** the opposite-face square test excludes all feasible \(4/n\) with \(n\ne5\); the exceptional \(4/5\) case is open in this project pending a repaired reduction.
+**Correct status:** \(11/61\) is open after the exact reduction and the necessary local condition \(399\mid ab\). The old elliptic/Selmer work is auxiliary and does not settle the integer system.
 
+## 9. How to extend this ledger
+
+For a new numerator \(r\):
+
+1. Reduce the proposed ratio to coprime positive integers \(r/n\).
+2. Require \(n>r\).
+3. Test whether \(n^2-r^2\) can be a square by factoring
+   \[
+   (n-m)(n+m)=r^2.
+   \]
+4. Record every exceptional denominator where this elementary obstruction vanishes.
+5. For each exception, use the remaining face-diagonal equations; do not infer impossibility merely because the opposite-face test is inconclusive.
+6. Give every claim a status: **proved**, **conditional**, **computational evidence only**, or **open**. Keep a separate proof file for non-elementary cases.
+
+## Scope
+
+These are fixed-ratio exclusions. Even excluding every ratio in a finite or infinite family of forms does not by itself prove that no perfect cuboid exists. The general perfect-cuboid existence problem remains a separate open problem.
+
+
+
+The \(E_H\) local sieve has now been extended through \(p\le2000\) with no reduction of its 32 survivor classes. The eight known classes are generated by the rational points \((0,0)\), \((464882,1729825922)\), and \((-116875,459131750)\). The other 24 covering quartics have no primitive integer point with \(0\le U,V\le5000\); this is bounded evidence only and leaves the rank interval \(7\le\operatorname{rank}J(\mathbb Q)\le9\) unchanged. Reproducible code: research/scripts/11_61_eh_extended_search.cpp.
+
+
+
+An attempted extension of the \(E_H\) covering search to \(U,V\le10000\) timed out before producing a result and is explicitly excluded from completed evidence. The last completed bound remains 5000.
+
+
+
+The 32 \(E_H\) local survivors are partitioned into four cosets of the known eight-element image subgroup. Since the global Kummer image is a subgroup, only three representative classes \(5,22,110\) remain to decide. Their covering quartics have no primitive integer points with \(U,V\le10000\); this is bounded evidence, not a global exclusion. The exact \(E_H\) rank remains \(1,2,\) or \(3\).
+
+
+
+The three remaining \(E_H\) representative coverings \(d=5,22,110\) pass the exact primitive projective local tests modulo \(p^e\) for \(p=2\) and \(7\le e\le12\), \(p=3\) and \(7\le e\le10\), \(p=5\) and \(7\le e\le8\), \(p=11,17\) and \(e=5,6\), and \(p=61,113\) and \(e=4\). These finite tests do not establish local solubility at all precisions. The \(61^5\) attempt timed out and is excluded. Source: research/scripts/11_61_eh_local_precision.cpp.
+
+
+**Exact Selmer upgrade (2026-12-16):** the 32 first-isogeny (E_H) classes are now proved locally soluble at every place, not merely survivors of a bounded prime sieve. The proof checks all 128 signed squarefree divisors modulo (p^2) at the seven bad primes, gives explicit Hensel witnesses for the three nontrivial coset representatives at odd bad primes, explicit (2)-adic square witnesses, and uses smooth genus-one reduction plus Hasse's bound at all other primes. The dual-isogeny Selmer group is exactly trivial (the only positive candidate besides (1), namely (61), fails modulo (11^2) and (17^2)). Thus the exact Selmer orders are (32) and (1), respectively, giving (1le r(E_H)le3). This still does not decide which remaining classes are global points; the Mordell–Weil rank and the original (11/61) cuboid question remain open. Reproducible source: [exact local Selmer certificate](research/scripts/11_61_eh_exact_selmer_local.py).
