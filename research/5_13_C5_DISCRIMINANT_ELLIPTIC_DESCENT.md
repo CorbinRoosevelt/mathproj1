@@ -113,7 +113,40 @@ so
 =\operatorname{rank}\operatorname{Jac}(D_0)(\mathbb Q)=1.}
 \]
 
-## 5. Scope
+## 5. An explicit non-torsion point
+
+The dual-descent representative for (d=97),
+[
+(M,e,N)=(487,113,10656754),
+]
+gives a point on (E')
+[
+(x',y')=\left(\frac{23005393}{12769},
+\frac{503414402206}{1442897}\right).
+]
+Applying the dual 2-isogeny to (E), then (X=4x, Y=8y) to (E_D), yields the following exact point on (D_0):
+[
+\boxed{(\rho,z_0)=
+\left(\frac{10656754}{55031},
+\frac{61364718669408}{3028410961}\right).}
+]
+Substitution verifies the quartic equation, and
+[
+\rho=\frac{10656754}{55031}>32.
+]
+Thus this particular point lies outside the interval required by a 5/13 solution.
+
+For completeness, this point is non-torsion. On the integral model (E), good reductions give
+[
+\#E(\mathbb F_{41})=48,\quad
+\#E(\mathbb F_{43})=40,\quad
+\#E(\mathbb F_{47})=48.
+]
+Using prime-to-(p) injectivity at these three primes shows that every rational torsion order divides (8). Exact addition gives ([8]P\ne O) for the corresponding point (P\in E(\mathbb Q)). Therefore (P) is non-torsion. The image of the quartic base point ((32,0)) is the 2-torsion point ((1024,0)), so translating by the base point preserves non-torsion; the displayed point gives a non-torsion class in (\operatorname{Jac}(D_0)(\mathbb Q)).
+
+All substitutions, group additions, and point counts are checked in [the explicit-point script](scripts/5_13_D0_explicit_nontorsion_point.py).
+
+## 6. Scope
 
 This determines the rank of the auxiliary genus-one curve \(D_0\). It does **not** determine \(D_0(\mathbb Q)\), nor the rational points on the simultaneous cover with
 \[
