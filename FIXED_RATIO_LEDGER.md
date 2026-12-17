@@ -257,6 +257,16 @@ The ranks of (E_{ab}) and (E_{MN}) are exact. For (E_H), the local calculation i
 
 
 
+### 7.1 Withdrawn argument
+
+The former elementary parity proof is invalid. It relied on
+\[
+3721=121\cdot31,
+\]
+but \(3721=61^2\), whereas \(121\cdot31=3751\). Thus the asserted divisibility \(11\mid M,N\) and every subsequent step using \(M/11,N/11\) are unsupported. The exact system (R) in §7 remains valid, but it has not been shown to have no positive solutions.
+
+**Correct status:** \(11/61\) is open after the exact reduction and the necessary local condition \(399\mid ab\). The old elliptic/Selmer work is auxiliary and does not settle the integer system.
+
 ## 8. Universal simultaneous-Pythagorean reduction
 
 Let \(r,n\) be coprime positive integers with \(n>r\), and suppose the opposite-face condition survives, so \(s^2=n^2-r^2\) for an integer \(s>0\). Then \((r,s,n)\) is a primitive Pythagorean triple. For a hypothetical cuboid with chosen edge \(rk\) and space diagonal \(nk\), write the other edges \(B=ga,\ C=gb\), with \(\gcd(a,b)=1\). The opposite face gives
@@ -271,15 +281,6 @@ Conversely, every positive integer solution gives a perfect cuboid with edges \(
 
 The five exceptional ratios \(3/5,4/5,5/13,7/25,11/61\) correspond respectively to primitive triples \((3,4,5),(4,3,5),(5,12,13),(7,24,25),(11,60,61)\). The common structure is real, but the residual simultaneous-square system is not uniformly eliminated by the methods presently recorded. In particular, \(3/5,4/5,11/61\) must not be listed as proved impossible on the basis of the withdrawn arguments.
 
-### 7.1 Withdrawn argument
-
-The former elementary parity proof is invalid. It relied on
-\[
-3721=121\cdot31,
-\]
-but \(3721=61^2\), whereas \(121\cdot31=3751\). Thus the asserted divisibility \(11\mid M,N\) and every subsequent step using \(M/11,N/11\) are unsupported. The exact system (R) in §7 remains valid, but it has not been shown to have no positive solutions.
-
-**Correct status:** \(11/61\) is open after the exact reduction and the necessary local condition \(399\mid ab\). The old elliptic/Selmer work is auxiliary and does not settle the integer system.
 
 ## 9. How to extend this ledger
 
