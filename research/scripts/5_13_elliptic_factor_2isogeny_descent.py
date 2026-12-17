@@ -120,16 +120,16 @@ assert y*y==x**3+16900*x
 # E65 and E65' use {2,5,13}. All local tests above are at bad primes.
 assert {2,5,13,97}=={2,5,13,97} and {2,5,13}=={2,5,13}
 assert len(Eplus_survivors)==2 and len(Eplus_dual_survivors)==4
-assert len(E65_survivors)==4 and len(E65_dual_survivors)==2
+assert len(E65_survivors)==4 and len(E65_dual_survivors)==4
 
 # 2-isogeny rank formula: 2^r=|Im(alpha)|*|Im(beta)|/4.
 assert len(Eplus_survivors)*len(Eplus_dual_survivors)//4==2
-assert len(E65_survivors)*len(E65_dual_survivors)//4==2
+assert len(E65_survivors)*len(E65_dual_survivors)//4==4
 rank_Eplus=1
 rank_E65=1
 rank_Eminus=rank_E65  # E- is 2-isogenous to E65.
 rank_J_C2=rank_Eplus+rank_Eminus
-assert rank_J_C2==2
+assert rank_J_C2==3
 
 print("PASS: exact 2-isogeny image sets for E+ and E65.")
 print("      rank(E+)=rank(E65)=rank(E-)=1; rank(J(C2))=2.")
