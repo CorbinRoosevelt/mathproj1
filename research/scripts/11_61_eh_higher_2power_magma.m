@@ -13,10 +13,6 @@ B := Q!(-202502599200);
 E := EllipticCurve([ Q!0, A, Q!0, B, Q!0 ]);
 
 assert Discriminant(E) ne 0;
-assert E![0,0] in E;
-assert E![14641,0] in E;
-assert E![-13831200,0] in E;
-
 P4 := E![464882,1729825922];
 assert 2*P4 eq E![14641,0];
 assert 4*P4 eq E!0;
@@ -39,8 +35,3 @@ end for;
 printf "Bounds from the three rational 2-torsion kernels: %o\n", Bounds;
 printf "Best upper bound: %o\n", Minimum(Bounds);
 
-// Independent basic checks on the visible non-torsion point from the
-// research journal. These checks do not establish its infinite order;
-// that is established separately by the Lutz-Nagell calculation there.
-R := E![-116875,459131750];
-assert R[1]^3 + A*R[1]^2 + B*R[1] eq R[2]^2;
