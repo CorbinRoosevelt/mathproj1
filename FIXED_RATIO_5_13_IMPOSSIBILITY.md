@@ -189,7 +189,13 @@ For any \(P\in H(\mathbb Q)\), both quotient images lie in \(E_H(\mathbb Q)\). T
 \[
 x_-=\frac{169}{25}x_+-144.
 \]
-Checking the five possible finite values in \(S\), the only compatible pairs are
+Checking the five possible finite values in \(S\), the other three give
+\[
+-144\mapsto-\frac{27936}{25},\qquad
+-40\mapsto-\frac{10360}{25},\qquad
+90\mapsto\frac{11610}{25},
+\]
+none of which belongs to \(S\). the only compatible pairs are
 \[
 (x_+,x_-)=(0,-144),\qquad (25,25).
 \]
