@@ -615,3 +615,18 @@ The former parity argument asserted \(3721=121\cdot31\), but in fact \(3721=61^2
 A later, independent factor-gcd descent is recorded in [FIXED_RATIO_11_61_FACTOR_DESCENT.md](FIXED_RATIO_11_61_FACTOR_DESCENT.md). It rigorously proves \(11\mid ab\) for any solution of (R), and combines with \(399\mid ab\) to give \(4389\mid ab\). It does **not** eliminate the branches \(11\mid a\) or \(11\mid b\).
 
 **Current status:** the fixed ratio \(11/61\) remains open. The exact reduction, necessary divisibility conditions, and auxiliary genus-five/elliptic computations do not yet prove nonexistence.
+
+
+## 23. Explicit Kummer maps and local images
+
+The new note [FIXED_RATIO_11_61_KUMMER_MAPS.md](FIXED_RATIO_11_61_KUMMER_MAPS.md) derives the tangent-line Kummer functions for all five quotient elliptic curves from the ten conics \(Q_{ij}\). It computes the images of the two known rational sign-orbits exactly:
+
+- the \(P_0\)-orbit generates \(H_1\simeq(\mathbb Z/2)^2\), with generators given by changing the signs of \(M\) and \(N\);
+- the \(P_1\)-orbit is one distinct \(H_1\)-coset;
+- the combined known-orbit image has eight elements and \(\mathbb F_2\)-rank three.
+
+At the good primes \(7\) and \(19\), exhaustive enumeration gives exactly 16 points on \(C(\mathbb F_p)\), all reductions of the two known sign-orbits. The exact local Kummer image has eight elements, split as four from each orbit. This is a local constraint, not a global rational-point classification.
+
+Reproducible standard-library audit: research/scripts/11_61_kummer_maps.py. The script checks the conic/tangent identities, all squareclasses, \(H_1\), the \(P_1\)-coset, good reduction, and both finite-field enumerations.
+
+**Status:** the quotient Kummer maps, \(H_1\), and the local images at \(7,19\) are proved. The five quotient 2-Selmer groups, compatible global \(H_0\), and \(H'_0/H_1\) remain unresolved. No nonexistence claim is made.
