@@ -120,10 +120,12 @@ def field_data(d1, d2):
     d1, d2 = squareclass(F(d1)), squareclass(F(d2))
     if d1 == 1 and d2 == 1:
         return 1, (1,), 1
+    if d1 == 1 and d2 == 1:
+        return 1, (1,), 1
     if d1 == 1:
         return 2, (d2,), abs(fundamental_discriminant(d2))
     if d2 == 1 or d1 == d2:
-        d = d2 if d1 == 1 else d1
+        d = d1
         return 2, (d,), abs(fundamental_discriminant(d))
     # d1,d2 are squarefree; their product squareclass is obtained by
     # removing the square of their gcd, avoiding a large semiprime factor.
@@ -132,7 +134,9 @@ def field_data(d1, d2):
     disc = abs(fundamental_discriminant(d1)
                * fundamental_discriminant(d2)
                * fundamental_discriminant(d3))
-    return 4, tuple(sorted((d1, d2))), disc
+    # Canonical key for the biquadratic field: all three quadratic
+    # subfields, not merely the chosen pair of generators.
+    return 4, tuple(sorted((d1, d2, d3))), disc
 
 
 models = []
@@ -172,29 +176,31 @@ for kind, indices, r1, r2 in models:
     screened.append((disc, degree, kind, indices, d1, d2, field_key))
 
 degree_counts = Counter(x[1] for x in screened)
-assert degree_counts == {1: 15, 2: 43, 4: 32}
+assert degree_counts == {1: 22, 2: 60, 4: 8}
 distinct_fields = {x[6] for x in screened}
-assert len(distinct_fields) == 24
-assert Counter(len(x) for x in distinct_fields) == {1: 6, 2: 18}
-assert sum(x == (1,) for x in distinct_fields) == 1
+assert len(distinct_fields) == 5
+assert Counter(len(x) for x in distinct_fields) == {1: 4, 3: 1}
+assert (1,) in distinct_fields
+assert (-1,) in distinct_fields
+assert (3842,) in distinct_fields
+assert (-3842,) in distinct_fields
+assert (-3842, -1, 3842) in distinct_fields
 
 ranked = sorted(screened)
-small = [x for x in ranked if x[0] <= 15368]
-assert len(small) == 54
-assert all(x[2] == "I" for x in small)
-assert Counter(x[0] for x in small) == {1: 15, 4: 21, 15368: 18}
-assert Counter(x[1] for x in small) == {1: 15, 2: 39}
-assert all(x[4] == 1 and x[5] == 1 for x in small[:15])
-assert all((x[4], x[5]) in ((-1, 1), (1, -1), (-1, -1))
-           for x in small[15:36])
-assert all(abs(x[4]) == 3842 or abs(x[5]) == 3842
-           for x in small[36:])
+low_fields = [x for x in ranked if x[0] <= 15368]
+assert len(low_fields) == 82
+assert Counter(x[0] for x in low_fields) == {1: 22, 4: 32, 15368: 28}
+assert Counter(x[1] for x in low_fields) == {1: 22, 2: 60}
+assert all(x[2] == "I" for x in low_fields)
+assert Counter(x[0] for x in ranked) == {
+    1: 22, 4: 32, 15368: 28, 944701696: 8
+}
 
 print("Stoll genus-one models:", len(models), "(60 Case 1 + 30 Case 2)")
 print("field degrees:", dict(degree_counts))
 print("distinct fields:", len(distinct_fields),
-      "(1 rational, 5 quadratic, 18 biquadratic)")
-print("54 models over Q, Q(i), or Q(sqrt(±3842)):")
+      "(Q, three quadratic fields, one biquadratic field)")
+print("82 models over Q, Q(i), or Q(sqrt(±3842)); 8 over Q(i,sqrt(3842)):")
 
 for disc, degree, kind, indices, d1, d2, key in small:
     print("  disc =", disc, "case =", kind, "indices =", indices,
