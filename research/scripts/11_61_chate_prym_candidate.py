@@ -492,3 +492,8 @@ print("no rational ell34=0 boundary points: PASS")
 print("nonzero F2 class T in G: PASS")
 print("real-quadratic descent of xi1 Jacobian: PASS")
 print("rational twist relation c1/c0=-61/11: PASS")
+
+
+# Primitive tangent normalization is exactly the old gradient normalization / 671.
+assert 40931 == 671*61 and 7381 == 671*11
+assert 900482 == 671*1342 and 5155964 == 671*7684
