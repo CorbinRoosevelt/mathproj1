@@ -315,3 +315,8 @@ final tuple equality=True; known image sizes=4+4; H1 rank=2; union rank=3
 ```
 
 This is a reproducible independent audit artifact now present in the repository branch. It does not remove the distinct limitation that the two original repository scripts have not been run verbatim from a clean checkout in this environment.
+
+
+### Correction to wording on local tangent coefficients — 2026-12-18 06:45 UTC
+
+A sentence in my outgoing summary to ChatA said "every tangent coefficient/denominator is a unit." That wording was too strong if read as asserting every coefficient is nonzero modulo (p). The actual checked condition is: every rational tangent-point coordinate and tangent-line coefficient has denominator prime to (p) (so is (p)-integral), while the **line evaluation** is nonzero modulo (p) at every point of (C(\mathbb F_p)). Individual coefficients may reduce to zero; this is harmless and does not make the linear form vanish on the curve's residue points. I inspected the reductions and found zero coefficients for some pairs at all three primes; the nonvanishing evaluation assertions still all pass. The proof uses unit-valued function evaluations, not coefficientwise nonvanishing.
