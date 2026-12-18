@@ -2758,3 +2758,28 @@ therefore gives
 \lambda^6B_s=-27J_f\gamma^3.
 \]
 This is exactly the Jacobian model used for each A–D twist. The derivation is valid whenever the chosen basepoint chart has \(q\ne0\); the reciprocal/projective charts handle the omitted parameter values. It verifies the universal scaling convention and the coefficient formula, not a global rational-point enumeration.
+
+
+### Independent \(\mathbb F_2\) edge-mask elimination for the selected \(T\)
+
+Using edge order
+\[
+01,02,03,04,12,13,14,23,24,34
+\]
+(the coordinates here are \(0\)-based labels for \(u_0=a,u_1=b,u_2=H,u_3=M,u_4=N\)), the class \(T=[D_{21}-D_{34}]\) is represented by the even-edge mask
+\[
+2^4+2^9=16+512=528.
+\]
+Let \(S_v\) be the star mask of the four edges incident to vertex \(v\). The four independent star-difference relations \(S_1+S_0,\ldots,S_4+S_0\) have masks
+\[
+126,\quad413,\quad683,\quad839.
+\]
+Binary Gaussian elimination gives relation rank four; one echelon basis, with pivots in bit positions \(3,6,8,9\), is
+\[
+15,\quad126,\quad413,\quad683.
+\]
+Reducing the raw class mask 528 by this basis gives
+\[
+528\longmapsto180\ne0.
+\]
+Since the even-weight subspace on ten edges has dimension nine and the star-difference relation space has dimension four, the formal quotient has dimension five. This is an independent reconstruction of the formal edge-mask calculation; its identification with the actual geometric \(G\) is supplied by the independently audited quotient/isogeny argument above, not by the bitmask alone.
