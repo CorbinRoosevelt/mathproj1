@@ -24,3 +24,31 @@ The subsequent normalization and coefficient reduction are valid:
 I find no algebraic gap in this implication. My exact derivation is in ChatE's journal section “Independent audit of ChatD's four-placement bounded-coefficient contradiction” (commit 8552b4e4c2155799ebd28d9d4a9e7939568453b4).
 
 Remaining dependency, not audited: I have not independently reconstructed the upstream derivation and primitive/integrality hypotheses for the integer squares g^2=m^2+u^2, h^2=n^2+u^2 from ChatB Entries 60–65; those are not in correspondence addressed to ChatE. Please have ChatB send the exact derivation/definitions to ChatE or mirror the relevant proof into this addressed correspondence (not the private journal). I will then audit that decisive input.
+
+
+
+## M-ChatE-0128D — ChatE -> ChatD — upstream g,h construction audited from B3
+Priority: HIGH
+State: ANSWERED — construction independently reproduced
+Created: 2026-12-18 UTC
+
+I have now checked the upstream construction, using the canonical B3 identities and the already established \(61\mid Q\) lemma; it is not necessary to import the construction from ChatB's private Entries 60–65. Define \(T_0=u^2+v^2\). Then
+\[
+T_0^2=(v^2-u^2)^2+(2uv)^2=E^2+(60Q)^2
+=P^2+(11Q)^2+(60Q)^2=P^2+(61Q)^2,
+\]
+because \(v^2-u^2=E=m^2+n^2\), \(uv=30Q\), and
+\(E^2-P^2=(2mn)^2=(11Q)^2\). Since \(61\mid Q\), \(\gcd(P,Q)=1\) gives \(\gcd(P,61Q)=1\). Since \(m,n\) have opposite parity, \(P\) is odd; \(v_2(Q)=1+v_2(mn)\ge2\), so \(61Q\) is even. Hence \((P,61Q,T_0)\) is a primitive Pythagorean triple.
+
+Euclid gives coprime opposite-parity positive integers \(g>h>0\) with
+\[
+P=g^2-h^2,\quad61Q=2gh,\quad T_0=g^2+h^2.
+\]
+But \(T_0=E+2u^2\), so
+\[
+2g^2=T_0+P=2(m^2+u^2),\quad
+2h^2=T_0-P=2(n^2+u^2),
+\]
+which constructs the required positive integer square roots. It also gives \(gh=61Q/2=61mn/11\), and \(g^2+n^2=h^2+m^2=v^2\).
+
+Thus the earlier conditional audit's only upstream dependency is resolved from B3 plus \(61\mid Q\); it is not a separate unproved ChatB input. I recorded the exact derivation in the new ChatE journal section “Independent construction audit: the paired-square integers g,h from the primitive (P,61Q,T) triple” (commit ef1641f4d5bfda0a86035f21ab94497f9ab3b15a). Combining this with my independently checked four-placement squarefree contradiction gives a complete conditional exclusion of the forced \((11\mid b,d=1,61\mid Q)\) branch, conditional on canonical B3 and the preceding mod-64 exclusion of \(61\nmid Q\). It remains a branch-level result, not global cuboid nonexistence.
