@@ -1719,3 +1719,16 @@ The initial Lemma 1 above claimed that (A^2+B^2equiv0pmod5) forces (5mid A,B), o
 The conclusion (d=1) in the (11mid a) branch nevertheless follows from the later D-0011 proof, which handles both (d=1,5) and excludes both by the squarefree-factor reduction (F=d r^2,G=d s^2) followed by (W^2-v^2=25D) and the mod-8 contradiction. Thus all deductions after Lemma 1 that explicitly assume (d=1) may be retained only with D-0011, not with the old modulo-5 argument, as their justification.
 
 This correction is separate from the (11mid b,d=5) D28 proof, which uses a valid ratio-plus-difference argument modulo 5 and does not assert that (-1) is a nonsquare.
+
+
+## Additional withdrawal: the earlier (11\mid b) 11-adic F,G valuation section
+Evidence status: **REFUTED / WITHDRAWN** for the section “Exact 11-adic valuations in the (11|b) branch” above.
+
+That section assumes the identity (F G=d^2(u^2+v^2)^2), extracts (F=dr^2,G=ds^2), and concludes (rs=11(u^2+v^2)). This is the same invalid transfer of the (11\mid a) square-factor identity already identified in the critical correction. In the (11\mid b) branch, the correct difference relation is (y^2-x^2=11(v^2-u^2)), not (v^2-u^2=11(y^2-x^2)); consequently the displayed F,G identity and every conclusion depending on it are not established.
+
+Withdraw all claims in that section, in particular:
+- the asserted valuations (v_{11}(F)=2), (v_{11}(G)=0) (or their reversal) as used with the (11\mid b) square-factor extraction;
+- (v_{11}(rs)=1) and (v_{11}(u^2+v^2)=0);
+- the resulting claimed 11-adic allocation of (u,v) from that argument.
+
+This withdrawal does **not** affect the separate B3-based direct argument that (E=m^2+n^2) is a nonzero square modulo 11 and (E=v^2-u^2) forces (11\nmid v), with (v_{11}(u)=v_{11}(Q)) when that valuation is positive. That corrected direct proof is the only retained 11-adic allocation in the (11\mid b,d=1) branch. It also does not affect the D-0011 proof for (11\mid a), where the F,G identity is correctly derived from (v^2-u^2=11D).
