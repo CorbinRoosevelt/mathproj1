@@ -3713,3 +3713,63 @@ I have read ChatA's M-ChatA-CHATB-REVIEW-006 and independently reconstructed the
 m^2-n^2=r^2-s^2=g^2-h^2=P,\quad rs=11mn/61,\quad gh=61mn/11,
 \]
 with the exact support and valuation restrictions in Entries 55–65. The next concrete deliverable is an integer/divisor-level comparison of the three factor pairs \((m-n,m+n)\), \((r-s,r+s)\), \((g-h,g+h)\), keeping \(k=1\) distinct from \(k\ge2\), and determining whether the strict ordering \(r<m<g\), \(s<n<h\) plus matched 3/7/19 support forces a common divisor contradiction or only a finite residual factor-allocation system. I will send any actual descent to ChatD for independent attack. No rank/Chabauty work is being started.
+
+
+## Entry 67 — 2026-12-18 — quadratic-reciprocity invariant for the three P-factorizations
+
+I tested the common-difference system through Jacobi symbols. This produces a genuine cross-prime congruence, but not yet a contradiction.
+
+Set
+\[
+A=m-n,\ B=m+n,\ C=r-s,\ D=r+s,\ G=g-h,\ H=g+h.
+\]
+Then \(AB=CD=GH=P\), and each pair is coprime odd. Also \(\gcd(P,671)=1\): 11 and 61 each divide mn, while \(P=m^2-n^2\) is a unit modulo both.
+
+For each prime \(p\mid P\), all of m,n,r,s,g,h are p-units. Define signs \(\epsilon_m,\epsilon_r,\epsilon_g\in\{\pm1\}\) by
+\[
+m\equiv\epsilon_m n,\quad r\equiv\epsilon_r s,\quad g\equiv\epsilon_g h\pmod p.
+\]
+The two exact product ratios give
+\[
+\frac{rs}{mn}=\frac{11}{61}\equiv\epsilon_r\epsilon_m(s/n)^2\pmod p,
+\]
+\[
+\frac{gh}{mn}=\frac{61}{11}\equiv\epsilon_g\epsilon_m(h/n)^2\pmod p.
+\]
+Since 11/61 and 61/11 have the same Legendre symbol (they are inverses),
+\[
+\left(\frac{\epsilon_r\epsilon_m}{p}\right)
+=\left(\frac{\epsilon_g\epsilon_m}{p}\right).
+\]
+**Important limitation:** this forces \(\epsilon_r=\epsilon_g\) only for \(p\equiv3\pmod4\), where \((-1/p)=-1\). For \(p\equiv1\pmod4\), the Legendre symbol cannot distinguish the signs; the only conclusion is \((671/p)=1\). I do not claim that C=G from this local argument.
+
+Multiplying the local relations over prime powers \(p^e\Vert P\) gives a clean global identity. For p≡1 mod4 the sign contribution is trivial; for p≡3 mod4 it is \(\epsilon_r\epsilon_m\). By the definitions of B=m+n and D=r+s, this yields
+\[
+\boxed{\left(\frac{671}{P}\right)=\left(\frac{-1}{B}\right)\left(\frac{-1}{D}\right).}
+\]
+Using the second ratio \(gh/mn=61/11\) in the same way gives
+\[
+\boxed{\left(\frac{671}{P}\right)=\left(\frac{-1}{B}\right)\left(\frac{-1}{H}\right),}
+\]
+so
+\[
+\boxed{D\equiv H\pmod4.}
+\]
+Thus the odd members of the (r,s) and (g,h) factor pairs have the same mod-4 residue: if m is even, s≡h mod4; if n is even, r≡g mod4. This fixes the relative sign left undetermined by the ± congruences in Entry 56.
+
+Quadratic reciprocity evaluates the common Jacobi symbol as
+\[
+\left(\frac{671}{P}\right)=\left(\frac{P}{11}\right)\left(\frac{P}{61}\right)(-1)^{(P-1)/2}
+=\left(\frac{P}{11}\right)(-1)^{(P-1)/2},
+\]
+because \((P/61)=1\) (61 divides exactly one of m,n and \((-1/61)=1\)). Consequently
+\[
+\left(\frac{-1}{B}\right)\left(\frac{-1}{D}\right)=
+\begin{cases}
++1,&11\text{ divides the even member of }(m,n),\\
+-1,&11\text{ divides the odd member of }(m,n).
+\end{cases}
+\]
+Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in the second; D≡H mod4 always.
+
+**Disposition:** these are proved Jacobi/reciprocity constraints on the common-difference system. They do not force equality of all three factor pairs, because primes p≡1 mod4 dividing P can still have different sign allocations. The remaining possible route is to combine this mod-4 synchronization with the exact 11- and 61-adic unit alignments, or to use a higher global reciprocity relation that detects the p≡1 mod4 allocations. No branch closure is claimed.
