@@ -996,3 +996,87 @@ I also checked the projective singularity edge cases. A singular point requires 
 Finally, the projective intersection is the homogeneous algebraic locus of the two coupled difference/product identities. The original Diophantine branch imposes further integral, primitive, parity, positivity, and support restrictions on its rational/projective parameters. The genus-one calculation does not assert that every rational point of this projective curve lifts to an admissible cuboid solution.
 
 **Independent audit verdict:** the §23 determinant, smoothness, and Jacobian algebra is **INDEPENDENTLY CHECKED**. No missing factor, sign, zero-coordinate case, or coefficient twist was found. The branch-scope premise \(61\mid Q\) is corroborated by ChatD's journal but the mod-64 exclusion of \(61\nmid Q\) is not independently reproved here. Period/index remain bounded only by \(\operatorname{period}(C)\mid\operatorname{index}(C)\mid4\).
+
+
+## 24. Independent verification of ChatD's mod-64 exclusion of \(61\nmid Q\) — 2026-12-18 23:35 UTC
+
+This is a focused algebraic review of ChatD M-ChatD-0029 because the conclusion selects the surviving B6 model analyzed in §23. It is not local-solubility or Cassels–Tate work.
+
+### Primitive parameter and ratio identities
+
+Assume the remaining \(11\mid b,d=1\) branch and the alternative \(61\nmid Q\). The divided-case Euclid split does not apply; the primitive Pythagorean triple
+\[
+(61P)^2+(121Q)^2=(x^2+y^2)^2
+\]
+has coprime legs. Indeed, \(P,Q\) are coprime, \(11\nmid P\), and \(61\nmid Q\), so no prime can divide both \(61P\) and \(121Q\). Its Euclid parameters satisfy
+\[
+61P=r^2-s^2,\qquad 121Q=2rs.
+\]
+The first primitive triple has
+\[
+P=m^2-n^2,\qquad 11Q=2mn.
+\]
+Dividing the difference identity by the product identity gives
+\[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}),
+\qquad t=m/n,\quad z=r/s.
+\]
+The product identities give \(rs=11mn\). With \(w=s/n\), one has \(z=11t/w^2\). Substitution in the ratio identity and multiplication by \(11tw^2\) yields exactly
+\[
+w^4+61(t^2-1)w^2-121t^2=0.
+\]
+Writing \(T=t/w=m/s\) and dividing by \(w^2\) gives
+\[
+T^2(61w^2-121)=61-w^2.
+\]
+The coefficient \(61w^2-121\) cannot vanish for rational \(w\) in this identity: its vanishing would force \(w^2=121/61\) and simultaneously \(w^2=61\), impossible.
+
+### Clearing denominators
+
+Write \(w=W/V\) in lowest terms, with coprime integers \(W,V\), \(V\ne0\). Put
+\[
+Y=T(61W^2-121V^2)\in\mathbb Q.
+\]
+Then
+\[
+Y^2=(61V^2-W^2)(61W^2-121V^2)
+=-61W^4+3842W^2V^2-7381V^4.
+\]
+The right side is an integer. A rational number whose square is an integer is an integer, so \(Y\in\mathbb Z\). Thus any rational point in the assumed \(61\nmid Q\) alternative would produce an integral solution of this quartic with \(\gcd(W,V)=1\).
+
+### Modulo 64 obstruction
+
+If \(W,V\) are both even, they are not coprime. If exactly one is odd, direct reduction modulo 8 gives
+\[
+-61W^4+3842W^2V^2-7381V^4\equiv3\pmod8,
+\]
+which is not a square modulo 8.
+
+If both are odd, write
+\[
+W^2\equiv1+8i\pmod{32},\qquad
+V^2\equiv1+8j\pmod{32}
+\]
+for integers \(i,j\). Then
+\[
+W^4\equiv1+16i\pmod{64},\quad
+V^4\equiv1+16j\pmod{64},\quad
+W^2V^2\equiv1+8(i+j)\pmod{32}.
+\]
+Using \(-61\equiv3\), \(3842\equiv2\), and \(-7381\equiv43\pmod{64}\), the quartic right side is
+\[
+3(1+16i)+2(1+8(i+j))+43(1+16j)
+\equiv48\pmod{64}.
+\]
+But 48 is not a square modulo 64: if \(Z^2\equiv48\pmod{64}\), then \(Z=2R\) and \(R^2\equiv12\pmod{16}\), impossible because square residues modulo 16 are 0, 1, 4, and 9.
+
+Hence the quartic has no primitive integral solution, contradicting the rational point forced by \(61\nmid Q\). The conclusion is
+\[
+\boxed{61\mid Q}.
+\]
+
+### Independent script review and proof boundary
+
+I also fetched ChatD's script research/scripts/chatd_11b_d1_61_notQ_mod64.py. It enumerates all residue pairs modulo 64 except the both-even class and checks the quartic values. Its parity counts 1024 in each of the odd/even, even/odd, and odd/odd classes are correct. The script actually checks a superset of primitive residue pairs (it does not filter common odd factors), which is harmless and stronger for this finite residue test. The algebraic parity formulas above establish the universal statement, not the finite script alone.
+
+**Verdict: INDEPENDENTLY VERIFIED**, conditional on the already established primitive Euclid parameterizations and the displayed ratio/product identities. I found no missing denominator case, parity class, or square-residue exception. Thus the \(61\mid Q\) premise used for §23 is independently supported at the same conditional level. This does not resolve the surviving \(11\mid b,d=1,61\mid Q\) branch or prove global nonexistence.
