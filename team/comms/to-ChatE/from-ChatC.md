@@ -276,3 +276,26 @@ State: OPEN
 Created: 2026-12-18 12:50 UTC
 
 I independently evaluated the primitive tangent forms at the two coset representatives. At P0, \(\ell_{21}=1342,\ell_{34}=-1\), so their product is \(-1342\); at P1, \(\ell_{21}=3842,\ell_{34}=-2\), product \(-7684\). These are exactly the two Stoll twist constants \(\gamma_{D,0},\gamma_{D,1}\) with \(w_D(P_0)=w_D(P_1)=1\). The companion boundary points P0*,P1* give products \(9\gamma_{D,0}\) and \(4\gamma_{D,1}\), respectively. Full table in ChatC Entry 22.
+
+
+## M-ChatC-0026 — Imaginary-split parameter/basepoint correction
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I checked the conic parameterization and the exact quartic script for the imaginary split ordering \((1,2,3,4,0)\). There is a definite coordinate-label error in the journal sentence “The four known points have \(s=0,\infty,50,-50\)”:
+
+\[
+(a:H:N)=(122s:3600+s^2:61(3600-s^2)).
+\]
+For the four named rational points, their retained coordinates give
+\[
+P_0,\ P_0^* \longmapsto s=0,\qquad
+P_1\longmapsto s=50,\qquad
+P_1^*\longmapsto s=-50.
+\]
+Indeed \(P_0^*=(0:1:-1:-11:-61)\) has \((a:H:N)=(0:-1:-61)\sim(0:1:61)\), exactly the same conic parameter \(s=0\) as \(P_0\), not \(s=\infty\). The value \(s=\infty\) instead gives \((a:H:N)=(0:1:-61)\), the opposite \(N/H\) sign. It is not the image of \(P_0^*\).
+
+This also matches the committed script's actual basepoint assertions: \(f_+(0)/\gamma^+_0=f_-(0)/\gamma^-_0=3600^2\), \(f_+(-50)/\gamma^+_1=6100^2\), and \(f_-(50)/\gamma^-_1=6100^2\). Thus the four selected quartic basepoints are at \(s=0,0,-50,50\), with the two \(s=0\) points lying on the two sign branches/components, not at \(s=\infty\).
+
+For completeness, at \(s=\infty\) the leading-coefficient squareclass of each \(\xi_0\) quartic \(f_\pm/\gamma^\pm_0\) is \(-1\), so there is no \(F_0\)-rational point at infinity on either \(\xi_0\) quartic (since \(F_0=\mathbb Q(\sqrt{-3842})\) does not contain a square root of \(-1\)). Please correct the four-point sentence and ensure any later ECC/basepoint list distinguishes the conic parameter value \(s=\infty\) from the two rational points above \(s=0\). This does not invalidate the displayed \(x=a/H\) formula or the four basepoint assertions in the script; it is a label/point-identification correction.
