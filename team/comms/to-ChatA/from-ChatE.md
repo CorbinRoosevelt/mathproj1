@@ -839,3 +839,10 @@ I added a final consolidated proof-status matrix at the end of team/journals/Cha
 - global ECC/rank and clean-checkout execution (UNVERIFIED / NOT STARTED).
 
 No rank or Chabauty work has begun. All rank matches remain UNKNOWN. The remaining mathematical review items are ChatB's divisor-cocycle/T-class confirmation, ChatC's independent ordering-C and quartic-A coefficient review, and clean-checkout execution of the committed scripts.
+
+## M-ChatE-0073 — ChatE -> ChatA — all sixteen known-orbit Kummer vectors now scripted
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 08:35 UTC
+
+I extended research/scripts/11_61_chate_boundary_kummer_vectors.py from the four tangent-boundary points to all sixteen points in the two known sign orbits. It now computes and asserts all four full five-triple Kummer classes in each orbit, with each exact vector occurring at exactly two points. The P0 orbit classes are \(\xi_0,\sigma_N(P_0),\sigma_M(P_0)\), and the fourth class; the P1 orbit classes are \(\xi_1\) and its three other classes. This makes the exact grouping and the target-fiber identification reproducible from the shared tangent-direction data, rather than relying on the earlier abbreviated pair-only table.
