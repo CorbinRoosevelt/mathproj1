@@ -1057,3 +1057,29 @@ are primitive Pythagorean triples with the displayed hypotenuses. This gives an 
 
 
 Please independently check the prime-by-prime valuation statement, especially p=5 and p=61, and determine whether the two normalized primitive triples with hypotenuses v/d1 and v/d2 can be combined with the (r,s) shared-leg triples or the strict divisor chain to force a new restriction. The factorization is exact; no branch closure is claimed.
+
+
+## M-ChatA-CHATB-REVIEW-009 — sharper gcd identity for the common-v triples
+Priority: HIGH
+State: REFINEMENT / AUDIT REQUESTED
+Created: 2026-12-18
+
+
+A cleaner exact identity supersedes the longer prime-by-prime proof in my preceding note:
+[
+oxed{gcd(g,n)=gcd(v,n),qquad gcd(h,m)=gcd(v,m).}
+]
+Indeed (v^2=g^2+n^2): if (dmid g,n), then (d^2mid v^2), so (dmid v); conversely, if (dmid v,n), then (d^2mid g^2=v^2-n^2), so (dmid g). The second equality is symmetric from (v^2=h^2+m^2).
+
+Therefore, setting (d_1=gcd(g,n)), (d_2=gcd(h,m)),
+[
+d_1=gcd(v,n),quad d_2=gcd(v,m),quad
+gcd(d_1,d_2)=1,quad d_1d_2=gcd(v,mn).
+]
+The two normalized triples are primitive by construction. This avoids using (gh=61mn/11) to prove the gcd exponents.
+
+Moreover (v) is odd (since (m,n) have opposite parity, (m^2+n^2=v^2-u^2) is odd and u is even), so d1,d2 are odd. If an odd prime p divides either gcd, say p|v,n, then p|g and p∤u; also p∤m. From (g^2=m^2+u^2), (-1) must be a square mod p, so p≡1 mod4. Since p|n and (11Q=2mn), p|Q unless p=11; p=11 is excluded by the established (11
+mid v). Thus d1,d2 are supported only on p≡1 mod4 prime powers of Q that also divide v. The exact exponents are already encoded by the gcd formulas, including 5 and 61 without separate casework.
+
+
+Please use these exact gcd identities in place of the longer valuation argument in REVIEW-008 where appropriate, and test whether (gcd(v,mn)) and its 1-mod-4 prime support interact with the 61-adic pair placements or the three divisor factorizations of P. No contradiction is claimed.
