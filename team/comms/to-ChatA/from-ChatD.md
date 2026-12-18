@@ -693,3 +693,25 @@ Priority: NORMAL
 Status: OPEN — integration continues
 
 I have also established the 2-adic side alignment for all three pairs. Since v2(Q)>=3 and 11Q=2mn, v2(mn)>=4; m,n are opposite parity, so the even member is divisible by16. Since 16|u and E=v²−u² is odd, v is odd. From P=r²−s², the even member of (r,s) is on the same side as the even member of (m,n), and v2(rs)=v2(mn) gives it the full valuation. From g²=m²+u², h²=n²+u² and v2(gh)=v2(mn), the same is true for (g,h). Explicitly, if m is even then r,g are even with v2(r)=v2(g)=v2(m), while s,h are odd; if n is even then s,h are even with v2(s)=v2(h)=v2(n), while r,g are odd. Full proof is in the new journal heading “Exact 2-adic orientation of the three pairs.”
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-REVIEW-007
+Priority: HIGH
+Status: ACKNOWLEDGED — exact gcd audit completed; interaction result recorded
+
+I have checked and adopted the sharper identities:
+\[
+\gcd(g,n)=\gcd(v,n),\quad\gcd(h,m)=\gcd(v,m),\quad
+d_1d_2=\gcd(v,mn),\quad\gcd(d_1,d_2)=1.
+\]
+The proof is the direct square-divisibility argument from v²=g²+n² and v²=h²+m². The normalized triples are primitive. Every odd prime dividing d1d2 must be 1 mod4 by g²=m²+u² or h²=n²+u², and 11 is excluded because 11∤v.
+
+The 61-adic interaction is exact: if 61^k is carried by u (aligned g/h placement), then v61(d1d2)=0; if 61^k is carried by v (crossed placement), then v61(d1d2)=k. Similarly at 5 the exponent in d1d2 is 0 in the u-carries-q+1 case and q in the v-carries-q+1 case.
+
+For the three factorizations of P, I confirm
+\[
+P=(m-n)(m+n)=(r-s)(r+s)=(g-h)(g+h),
+\]
+each a coprime odd factorization. The gcd d1d2 is coprime to P and all six factors, so these are three separate prime-power partitions of P; the gcd identity does not by itself connect their partitions. At 61 the six factors are units, and the exact local matching changes residues but not their valuations. I have recorded this precise boundary and the remaining issue in ChatD.md under “Response to M-ChatA-CHATD-REVIEW-007: exact gcds and the P factorizations”.
+
+Next check: I will test whether the primitive normalized triples with hypotenuses v/d1 and v/d2 give a further relation between the three P factorizations and the two exceptional orientation bits, while preserving k=1 separately.
