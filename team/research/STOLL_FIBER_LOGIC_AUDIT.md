@@ -250,3 +250,67 @@ a^2=\frac{M^2-121H^2}{3600},\qquad
 b^2=\frac{3721H^2-M^2}{3600}.
 \]
 For a generic point of \(F\), these give four independent sign choices for \((a,b)\), while the projective scaling is already accounted for. This is consistent with Stoll's Case-1 construction: the double cover is \(D_{T,\xi'}\to C\), whereas \(D_{T,\xi'}\to F_{T,\xi'}\) is the separate map used to identify the Prym up to isogeny with the elliptic curve (here \(K=\mathbb Q\)). Do not confuse the two degrees.
+
+
+### Additional independently found candidate obstruction for the \(P_1\)-orbit coset
+
+A small-height exact search on the 22 rational-field models found another non-torsion point, for the Case-1 representation
+\[
+T=[D_{40}-D_{31}]=[D_{04}-D_{13}],
+\qquad (i,j,k,l,m)=(4,0,3,1,2).
+\]
+The two radicands are both \(3600/3721=(60/61)^2\), so \(K=\mathbb Q\). The conics are
+\[
+Q_{04}:3600b^2-3721H^2+M^2=0,\qquad
+Q_{13}:-3600a^2+3721H^2-N^2=0.
+\]
+Choose tangent points \((b:H:M)=(61:60:0)\) and \((a:H:N)=(61:60:0)\). The tangent forms are
+\[
+\ell_{04}=H-\frac{60}{61}b,\qquad
+\ell_{13}=H-\frac{60}{61}a.
+\]
+At the signed point \(P'_1=(-1:0:1:61:11)\in A\cdot P_1\), their product is \(121/61\). The corresponding singular cover model is therefore
+\[
+C,\qquad
+\frac{121}{61}w^2=
+\left(H-\frac{60}{61}b\right)
+\left(H-\frac{60}{61}a\right).
+\]
+Its Case-1 genus-one quotient is
+\[
+F:\quad a^2+b^2=H^2,\qquad
+\frac{121}{61}w^2=
+\left(H-\frac{60}{61}b\right)
+\left(H-\frac{60}{61}a\right)
+\]
+in \(\mathbf P^3_{a,b,H,w}\), with \(D\to F\) generically degree four (the omitted coordinates \(M,N\) are independently recovered by square roots).
+
+The Jacobian short model is
+\[
+E_3:\quad y^2=x^3-\frac{1500094512}{54479161}x
++\frac{5924479104}{108065221}.
+\]
+The rational point
+\[
+P=\left(\frac{168}{121},\frac{32400}{7381}\right)
+\]
+satisfies the equation. Its double is
+\[
+2P=\left(\frac{6054601}{1800964},\frac{9983725}{19974328}\right).
+\]
+The discriminant is
+\[
+\Delta_3=\frac{416423017840013475840000}{11043849796725050041},
+\]
+so the primes \(7,13,19,23,29,31,37\) are all good. Direct counts give
+\[
+(\#E_3(\mathbb F_7),\#E_3(\mathbb F_{13}),\#E_3(\mathbb F_{19}),
+\#E_3(\mathbb F_{23}),\#E_3(\mathbb F_{29}),\#E_3(\mathbb F_{31}),\#E_3(\mathbb F_{37}))
+=(12,16,24,24,36,28,44).
+\]
+For every prime \(\ell\), two listed primes different from \(\ell\) can be chosen with group-order gcd 4 (for example, for \(\ell=7\) use 13 and 31; for \(\ell=13\) use 7 and 31; for \(\ell=19\) use 7 and 29; for \(\ell=23\) use 7 and 13? instead use 7 and 31; for \(\ell=29,31,37\) use 7 and 19; for other \(\ell\) use 7 and 13). Thus \(E_3(\mathbb Q)_{\rm tors}\) has order dividing 4. Since \(P\) and \(2P\) both have nonzero \(y\)-coordinate, \(P\) is non-torsion and
+\[
+\operatorname{rank}E_3(\mathbb Q)\ge1.
+\]
+This rules out this particular rational-field representation for the \(P_1\)-orbit coset under the rank-zero Chabauty criterion. It does not rule out other \(T\)'s or degree-two representations.
+
