@@ -3620,3 +3620,70 @@ The square roots of 7 modulo 9 are ±4, so
 This is compatible with the existing local conditions; I have not derived a contradiction from it.
 
 **Disposition:** \(\gcd(U,V)=1\), the coprime factorization of E, \(v_3(y)=1\), and \(x\equiv\pm4v\pmod9\) are proved conditional on the canonical B3/B4 equations and support facts. The 5-adic split and the full branch remain open.
+
+
+## Entry 64 — 2026-12-18 — a third primitive Pythagorean triple and two simultaneous square conditions
+
+A second use of B3 produces another primitive triple, distinct from the divided B4 triple of parameters (r,s). Let \(T=u^2+v^2\). Since \(E=v^2-u^2\), \(uv=30Q\), and \(E^2=P^2+121Q^2\),
+\[
+T^2=E^2+(2uv)^2=P^2+(121+3600)Q^2=P^2+(61Q)^2.
+\]
+In the forced \(61\mid Q\) branch, \(\gcd(P,61Q)=1\), P is odd and 61Q is even. Hence this is a primitive Pythagorean triple. Write its Euclid parameters as \(g,h\):
+\[
+P=g^2-h^2,\qquad 61Q=2gh,\qquad T=g^2+h^2,
+\qquad \gcd(g,h)=1.
+\]
+Together with the existing pairs,
+\[
+P=m^2-n^2=r^2-s^2=g^2-h^2,
+\]
+\[
+rs=\frac{11mn}{61},\qquad gh=\frac{61mn}{11},\qquad (rs)(gh)=(mn)^2.
+\]
+Thus there are now three primitive Euclid pairs for the same odd leg P, with an exact reciprocal product scaling by \((61/11)^2\) between (r,s) and (g,h).
+
+More importantly, adding/subtracting the equations for T and P gives two exact squares:
+\[
+\begin{aligned}
+2g^2&=T+P=u^2+v^2+m^2-n^2\\
+&=2u^2+2m^2,\\
+2h^2&=T-P=u^2+v^2-m^2+n^2=2u^2+2n^2.
+\end{aligned}
+\]
+So
+\[
+\boxed{g^2=m^2+u^2,\qquad h^2=n^2+u^2.}
+\]
+This is a new pair of simultaneous Pythagorean conditions with common leg u. It is stronger than the product identity alone; the product \(gh=61mn/11\) follows consistently from the displayed squares and the B3 product relation.
+
+### Exact support consequences for (g,h)
+- For p=3,7,19, Entry 61–62 gives p|u and exactly one of m,n has p-valuation \(q_p=v_p(Q)\), matched to r or s. If p|m, then p|g; if p|n, then p|h. The valuations are exact: for p=3, v3(u)=q3+1 so the m² term dominates; for p=7,19, v_p(m)=v_p(u)=q_p and \(-1\) is a nonsquare, so the sum of the two unit squares after dividing by p^(2q_p) is nonzero. Thus v_p(g)=v_p(m) or v_p(h)=v_p(n).
+- For p=11, put q11=v11(Q). If q11>0, the direct B3 fact gives v11(u)=q11, while exactly one of m,n has valuation q11+1. Hence the corresponding one of g,h has valuation exactly q11 and the other is a 11-unit. If q11=0, both g,h are 11-units.
+- For p=5, put q5=v5(Q)≥1. ChatD's exact split says exactly one of m,n has valuation q5 and exactly one of u,v has valuation q5+1. The square equations determine the allocation in (g,h):
+  * (5|m,5|u): v5(g)=q5, h is a unit;
+  * (5|m,5|v): g is a unit, v5(h)=q5;
+  * (5|n,5|u): v5(h)=q5, g is a unit;
+  * (5|n,5|v): v5(g)=q5, h is a unit.
+  This follows by comparing the valuations of the two terms in g² or h²; the other member is then fixed by v5(gh)=q5.
+
+### New 61-adic placement of (g,h)
+Let k=v61(Q)≥1. Exactly one of m,n and exactly one of u,v has valuation k. Since gh=61mn/11, exactly one of g,h has valuation k+1. The square equations give the complete placement:
+\[
+\begin{array}{c|c|c}
+\text{61-divisible first parameter}&\text{61-divisible B3 factor}&\text{61-divisible new parameter}\
+ m&u&g\
+ n&u&h\
+ m&v&h\
+ n&v&g
+\end{array}
+\qquad v_{61}(\text{divisible member of }(g,h))=k+1.
+\]
+For example, if 61|m and 61|u, then h²=n²+u² is a unit, and the product gh has valuation k+1, so v61(g)=k+1. If 61|m and 61|v, then u is a unit, so g²=m²+u² is a unit and h carries valuation k+1. The other rows are symmetric. In all four cases the unit part of the 61-divisible member of (m,n) satisfies
+\[
+\frac{m}{61^k}\equiv\pm11\frac{u}{61^{v_{61}(u)}}\pmod{61}\quad(61\mid m),
+\]
+or the analogous congruence with n if 61|n; this is exactly the condition that the appropriate sum of two squares be divisible by 61.
+
+This is a new distinction from (r,s): when k=1, r,s are both 61-units, whereas one of g,h is already divisible by 61^2. For k≥2, the divisible member of (r,s) has valuation k−1, while the divisible member of (g,h) has valuation k+1. The two parameter pairs have the same difference P but opposite two-step 61-adic shifts in their products.
+
+**Disposition:** the third primitive triple, the simultaneous square identities, the support allocations above, and the exact 61-placement table are proved conditional on the canonical B3/B4 equations and the retained gcd/support facts. This is a new global coupling of the 61-adic split to the B3 factor u. It does not yet force a contradiction; the next task is to compare (r,s) and (g,h) through their common difference P, while retaining k=1 separately.
