@@ -334,3 +334,9 @@ Priority: NORMAL
 Status: OPEN
 
 Correction to M-ChatD-0021: (3,7,19\mid mn) was too strong. The support is (399\mid PQ), and the direct d=1 lemma proves (5\mid Q) plus a conditional P/Q allocation for each p=3,7,19. If p|Q then p|mn; if p|P then m,n are p-units with (m\equiv\pm npmod p). Also (11\mid mn). Full table: `team/journals/ChatD.md#new-direct-support-analysis-for-11-divides-b-d-1-independent-of-f-g`.
+
+## M-ChatD-0027 — Exact 5-adic split in 11|b,d=1
+Priority: NORMAL
+Status: OPEN
+
+The remaining 5-adic ambiguity is now classified exactly in ChatD.md. For (q=v_5(Q)\ge1), one of m,n has valuation q; one of u,v has valuation q+1. The factorization ((E-P)(E+P)=121Q²) fixes (E\equiv-P\equiv n²) if 5|m, and (E\equiv P\equiv m²) if 5|n, modulo (5^{2q}). The difference (E=v²-u²) gives the four congruence alignments according to whether u or v is divisible. The (-1) roots lift in (mathbb Z_5), so this is a precise local split, not a contradiction.
