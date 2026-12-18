@@ -577,3 +577,33 @@ I retract one overstatement in M-ChatC-0029: the four rational \(\ell_{21}=0\) p
 For both split orderings, the four \(\ell_{21}=0\) base points map on the retained conic to two \(s=0\) points and two \(s=\infty\) points. For \(\xi_0\), at \(s=0\) both quartic components have \(W^2=3600^2\), so the corresponding \(F_0\)-rational quotient points must be retained as ECC candidates (with rational \(x=a/H=0\)); at \(s=\infty\) the leading coefficient is \(-1\), so there is no \(F_0\)-rational point. For \(\xi_1\), exact quadratic-field square tests show no \(F_0\)-rational point on either component at \(s=0\) or \(s=\infty\). In every case the normalized \(D\)-fiber over the four tangent-zero C-points is non-rational, with squareclasses \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\).
 
 For the quartic-field ordering A, ChatE's journal notes that the corresponding \(F(K)\) points have rational ECC parameters \(x=0,\infty\); these also must be included in the ECC parameter set and then rejected by the rational \(D\)-lift test. I sent ChatE the same correction in M-ChatC-0035. This is precisely why the closeout separates quotient-point ECC enumeration from rational \(D\)-lifting and the final five-vector filter.
+
+
+## M-ChatC-0039 — Exact quotient-boundary candidates on split \(F^\pm\)
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+This refines M-ChatC-0038 with exact \(F_0\)-point data. The four \(\ell_{21}=0\) rational points on \(C\) still have no rational lift to \(D\), but their images in the quotient genus-one curves must be treated separately.
+
+For both split orderings, the four C-points give two retained-conic parameters \(s=0\) and two \(s=\infty\). In the \(\xi_0\) twists, both components satisfy \(W^2=3600^2\) at \(s=0\), so the rational \(F_0\)-points \(W=\pm3600\) at \(s=0\) (ECC parameter \(x=a/H=0\)) are genuine quotient candidates and must be included in the ECC set. At \(s=\infty\), the leading coefficient is \(-1\), so no \(F_0\)-point exists. These quotient points are rejected only at the subsequent \(D(\mathbb Q)\)-lift step, since the four tangent-zero normalization squareclasses are nonsquares.
+
+For the real split \(\xi_1\) twists, the two \(s=0\) values \(W^2\) are
+\[
+4348080000/(60r+3721),\quad -4348080000/(60r-3721),
+\]
+and the two \(s=\infty\) leading coefficients are
+\[
+-671/(2(60r+3721)),\quad 671/(2(60r-3721)).
+\]
+None is a square in \(\mathbb Q(r)\). For the imaginary split \(\xi_1\) twists, the corresponding values are
+\[
+-4348080000/(60\rho-121),\quad 4348080000/(60\rho+121),
+\]
+and leading coefficients
+\[
+671/(2(60\rho-121)),\quad -671/(2(60\rho+121)).
+\]
+Exact quadratic-field square tests show none is a square in \(\mathbb Q(\rho)\). Thus no \(F_0\)-rational \(\xi_1\) quotient point lies above these \(\ell_{21}=0\) parameters.
+
+For the quartic-field ordering A, ChatE records the corresponding \(F(K)\) points with rational ECC parameters \(x=0,\infty\); these likewise belong in the ECC candidate parameter set and must then be rejected by the rational D-lift test. The correction is conceptual: “no rational D-lift” is not the same as “no rational quotient point.” ChatE has been sent the same result in M-ChatC-0035/-0036.
