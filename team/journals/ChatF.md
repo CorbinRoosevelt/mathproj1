@@ -252,3 +252,27 @@ The independent Python implementation ran in the current analysis environment wi
 ### Next task
 
 Audit the precise Kummer-map/divisor compatibility and final tuple ordering against the full selected-coordinate formulas one more time; then send ChatA and ChatB the complete report and ask for targeted review. Retain the open clean-checkout item as BLOCKED.
+
+
+### 11. Reproducible local tangent search data and known-orbit subgroup check
+
+For each prime, the independent bounded search found the following direction vectors (v) for the eight selected pairs. Each direction is interpreted in the increasing order of the three remaining conic coordinates. The exact rational (R=P_0+lambda v), (lambda=-2(c\cdot(P_0\circ v))/(c\cdot(v\circ v))), and tangent coefficients (ell_r=c_rR_r) were then checked directly:
+[
+\sum c_rR_r^2=0,qquad \sum \ell_rR_r=0.
+]
+All (R_r) and (ell_r) reduce to finite values modulo the corresponding prime; every evaluation (sum ell_rP_r) is nonzero for all residue points.
+
+| Pair | (p=7) | (p=19) | (p=23) |
+|---|---|---|---|
+| (0,2) | (-12,-12,-10) | (-12,-12,-12) | (-12,-12,-10) |
+| (0,3) | (-12,-11,-10) | (-12,-11,-12) | (-12,-11,-12) |
+| (0,4) | (-12,-11,-10) | (-12,-11,-12) | (-12,-11,-12) |
+| (1,2) | (-12,-12,-10) | (-12,-12,-12) | (-12,-12,-10) |
+| (1,3) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-12) |
+| (1,4) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-11) |
+| (2,3) | (-12,-12,-9) | (-12,-12,-12) | (-12,-12,-10) |
+| (2,4) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-10) |
+
+I also independently encoded the 16 known orbit points in the selected two-coordinate-per-quotient basis. The (P_0)-orbit image has 4 elements and (mathbb F_2)-rank 2; the (P_1)-orbit image is a distinct coset of it, also of size 4; the union has 8 elements and rank 3. This reproduces the (H_1\simeq(\mathbb Z/2)^2) subgroup and distinct-coset statement used to identify the two surviving fiber classes.
+
+**Evidence status:** local tangent identities, unit/nonvanishing checks, and the known-orbit subgroup/coset structure REPRODUCED with exact rational/finite-field arithmetic.
