@@ -1987,3 +1987,12 @@ n&v&u^2\equiv-m^2pmod{5^{2q}}
 end{array}
 ]
 The latter two square-root congruences are locally possible because (-1) has a square root modulo every (5^r) (Hensel lifting from (2^2\equiv-1pmod5)). Thus the exact 5-adic analysis does not decide whether u or v carries the (5^{q+1}) factor. It sharpens the unresolved split but yields no contradiction by itself.
+
+
+### Clarification to D-0011 Step 2: both F and G are divisible by 5 when d=5
+The sentence “F is divisible by 5, so (delta=5)” should explicitly include the corresponding G divisibility. If d=5, (m^2+n^2=5D), and
+[
+F=m^2+121n^2=(m^2+n^2)+120n^2,qquad
+G=121m^2+n^2=(m^2+n^2)+120m^2.
+]
+Thus (5\mid F) **and** (5\mid G), so (5\midgcd(F,G)=delta). Since the mod-11 squareclass step already restricted (delta) to ({1,5}), this proves (delta=5). The d=1 case remains as written: (F\equiv D\not\equiv0pmod5), so (delta=1). This is a proof-detail clarification; it does not change D-0011's conclusion.
