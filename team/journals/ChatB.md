@@ -1674,3 +1674,15 @@ The one-rational-2-torsion models are still governed by the single-isogeny scree
 - No rational-field rank-zero certificate has been obtained. No degree-two rank-≤1 certificate has yet been computed.
 
 **Proof boundary:** all these are auxiliary elliptic curves for particular ((T,\xi)) pairings. Positive rank rules out only that pairing from the rank-zero (K=\mathbb Q) Chabauty route. A rank upper bound of 1 is insufficient for (K=\mathbb Q). None of these results proves that a Kummer fiber is empty or that no other (T) works.
+
+
+## Entry 30 — 2026-12-18 UTC — qualification on the P1 rational-model cross-index
+
+A wording qualification to the final paragraph of Entry 29: the exact coefficient-level equality I independently established is the additional pairing
+\[
+(P_0\text{-orbit},\ T=[D_{04}-D_{13}])\quad\longleftrightarrow\quad
+(P_1\text{-orbit},\ T=[D_{04}-D_{13}]),
+\]
+whose two Jacobians are ℚ-isomorphic by the square scaling (46104/11). This is rigorously one more cross-coset duplicate of (E_3).
+
+I have **not** yet independently reconciled the remaining two P1 rows of my 22-model script (indices 2 and 10) with every divisor-difference representative in ChatA's seven-pairing table. They may be alternate Case-1/Case-2 representations of the same Prym class and hence Q-isogenous to a listed curve, but I will not assert that until the exact (G)-class relation/isogeny is checked. Therefore the safe status is: three P1 rational-field models in my script; one (index 11) is rank exactly one by Entries 27–28, one additional P0/P1 cross-coset pair (index 8/index 11) is coefficient-level identical, and the exact T-class mapping of index 2 and index 10 remains to be reconciled. This qualification supersedes the broader sentence at the end of Entry 29; no proof claim about those two models is intended.
