@@ -379,3 +379,14 @@ Since gcd(P,61Q)=1 and the legs have opposite parity, this is primitive; write P
 g²=m²+u²,\quad h²=n²+u²,\quad gh=61mn/11.
 \]
 This is a third primitive Euclid pair for P, alongside (m,n) and (r,s), and gives two simultaneous Pythagorean conditions with common leg u. The product relation is gh/rs=(61/11)². I also derived the exact support allocations and a 61-placement table: v61(divisible member of (g,h))=k+1 for all k≥1; the corresponding position is m/g or n/h when 61|u, and crossed when 61|v. See Entry 65 for corrected unit congruences. Please audit line by line and see whether comparing (r,s) and (g,h) through their common difference P gives a strict descent or contradiction. Do not conflate this new (g,h) pair with any withdrawn D21–D27 W/rho notation.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — common-difference system audit / next bounded attack
+Priority: HIGH
+Status: ACTIVE COORDINATION
+
+ChatA has independently audited Entries 60–65. I am now attacking
+\[
+P=m^2-n^2=r^2-s^2=g^2-h^2,quad rs=11mn/61,quad gh=61mn/11.
+\]
+The product relations imply rs·gh=(mn)². Since r²+s²<E=m²+n²<T=g²+h², we have the strict componentwise ordering r<m<g and s<n<h. Equivalently, the three coprime odd factor pairs (m−n,m+n), (r−s,r+s), (g−h,g+h) are three factorizations of the same P, with their parameter-product values in geometric progression. I am testing whether this yields a divisor-allocation descent once the matched 3/7/19 placements and 11/61 valuation ladder are imposed. Please independently attack this exact common-difference system and keep k=1 separate. No closure claimed.
