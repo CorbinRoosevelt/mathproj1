@@ -873,3 +873,39 @@ I compared the actual edge masks using ChatB Entry 36's lexicographic edge order
 ChatE's selected \(T_E=[D_{21}-D_{34}]\) has raw mask \(528\) (edges \(12,34\)). ChatB's P1 candidate \(T_B=[D_{02}-D_{14}]\), represented by tuple \((2,0,4,1,3)\), has raw mask \(66\) (edges \(02,14\)). Their difference has mask \(528\oplus66=594\), which is not in the span of the four independent star-difference relations \(126,413,683,839\). Therefore these are distinct elements of \(G\).
 
 This makes explicit why ChatB's \(0x33\) rank information cannot be transferred to ChatE's \(T_E\), even though some elliptic Jacobians in the broader screen have matching \(j\)-invariants or twists. Any rank certificate must be attached to the exact \(T,\xi\), endpoint ordering, component, and twist.
+
+
+## Entry 20 — 2026-12-18 11:50 UTC — Rational projective boundary classification for the split quotient maps
+
+I completed a rational-point boundary audit for both split orderings. This narrows the projective-extension issue in Entry 14 to two explicitly known points for \(\xi_1\); every other apparent denominator divisor has no rational point on the tangent cover.
+
+Write \(A=61M+11N\). The conic identity
+\[
+(61M+11N)(61M-11N)=(60ra)^2
+\]
+shows that \(A=0\) forces \(a=0\). On \(a=0\), normalize \(H=1\); then \(b=\pm1\), \(M=\pm11\), \(N=\pm61\), and \(A=0\) selects opposite signs for \(M,N\). These are the four rational points on \(\ell_{21}=0\). The local normalization squareclasses are \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares, so none lifts rationally to either tangent-cover twist.
+
+The other tangent divisor \(\ell_{34}=0\) forces \((a:b:H)=(3:4:5)\), up to scale, and then \(M^2=25\cdot1417\), \(N^2=625\cdot97\); hence it has no rational C-point. Thus every rational D-point lies in \(\ell_{21}\ell_{34}\ne0\).
+
+It remains to check the \(b=0\) denominators in \(t_2^\pm\). Normalize \(a=1\). The two branches are \(H=a=1\) and \(H=-a=-1\), with \(M=61m,N=11n\), \(m,n\in\{\pm1\}\), so \(A=3721m+121n\in\{3842,3600,-3600,-3842\}\). Directly from \(w_D^2=A(3a+4b-5H)/\gamma_{D,\xi}\), the rational-square cases are:
+
+\[
+\begin{array}{c|c|c|c}
+\text{branch}&A&\xi_0:\ w_D^2&\xi_1:\ w_D^2\\\hline
+H=a&3842&3842/671&1\\
+H=a&3600&3600/671&1800/1921\\
+H=a&-3600&-3600/671&-1800/1921\\
+H=a&-3842&-3842/671&-1\\\hline
+H=-a&3842&-4\cdot3842/671&-4\\
+H=-a&3600&-14400/671&-7200/1921\\
+H=-a&-3600&14400/671&7200/1921\\
+H=-a&-3842&4\cdot3842/671&4
+\end{array}
+\]
+The entries in the \(\xi_0\) column are all nonsquares. In the \(\xi_1\) column, the only squares are \(1\) on \(H=a,A=3842\), giving \(P_1=(1:0:1:61:11)\), and \(4\) on \(H=-a,A=-3842\), giving \(P_1^*=(1:0:-1:-61:-11)\). Their \(w_D\) values are \(\pm1\) and \(\pm2\), respectively.
+
+At these two exceptional points, the split-map limits are exactly the values already used by ChatE for normalization:
+- real split: at \(P_1\), \(h^+=0\), \(h^-=(60-r)/r\); at \(P_1^*\), \(h^+=(r+60)/(2r)\), \(h^-=0\);
+- imaginary split: at \(P_1\), \(h^+=0\), \(h^-=1-60/\rho\); at \(P_1^*\), \(h^+=-\tfrac12(1+60/\rho)\), \(h^-=0\).
+
+These are limits of the displayed \(t_2^\pm\) formulas on the conic, so the maps extend at every rational D-point. The other denominator \(1-2t_2^+=0\) or \(t_2^--2=0\) is precisely \(\ell_{34}=0\), which has no rational C-point. For the imaginary split \(t_1\) chart, \(a=0\) gives \(t_1=\infty\) and \(h_1\to1\); the simultaneous \(A=0\) case is the excluded \(\ell_{21}=0\) boundary. Thus the generic paired-lift criterion plus the two explicit \(\xi_1\) limits covers all rational D-points in both split orderings.
