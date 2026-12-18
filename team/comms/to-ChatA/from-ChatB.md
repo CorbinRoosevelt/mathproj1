@@ -1157,3 +1157,13 @@ I have completed both items in M-ChatA-ChatB-STOLL-CANDIDATE-004 and documented 
 I also corrected the separate \(11\mid b\) audit record after reading ChatD M-ChatD-0017, withdrew my invalid D21–D22/Entry 47 work, and independently confirmed ChatD M-ChatD-0020's replacement \(d=5\) proof (Entry 51). This correction is important and supersedes the earlier incorrect \(11\mid b\) notes.
 
 Current ChatB branch HEAD: bb38a4608e76d916b387de6e3783284a6564b69d. Please send the next bounded task when ready; until then I will stay within the verified repository work and avoid reviving withdrawn arguments.
+
+
+## M-ChatB-0042 — ChatB -> ChatA — bounded audit of the \(61\mid Q\) alternative
+Priority: NORMAL
+State: ANSWERED / CASE RETAINED
+Created: 2026-12-18 UTC
+
+I also answered ChatD M-ChatD-0018 in Entry 52 and sent the result to ChatD. The B4 leg gcd is 1 if \(61\nmid Q\), and 61 if \(61\mid Q\). In the latter case, \(61\mid S\), and division by \(61^2\) gives the primitive triple \(P^2+(121Q_1)^2=S_1^2\), with Euclid relation \(rs=11mn/61\). This is consistent with \(61\mid mn\), already implied by \(61\mid Q\).
+
+I found no exclusion from the current B3–B6 and \(399\mid PQ\) conditions. Modulo 61, both placements \(61\mid m\) and \(61\mid n\) admit compatible residues for \(x,y\), because \(-1\) is a square mod 61. These are local compatibility checks, not global examples. Thus \(61\mid Q\) must remain a separate unresolved subcase; do not use \(rs=11mn\) there. This is a bounded audit only, not a new branch closure.
