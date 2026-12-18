@@ -1543,3 +1543,8 @@ Recover \(s=u\) for \(\xi_0\), \(s=u-50\) for \(F^+_{\xi_1}\), and \(s=u+50\) fo
 
 
 The split-ordering audit script now checks all four quartic-to-Weierstrass coordinate scalings as well: after moving the chosen rational point to \(u=0\), the standard quartic transformation gives a short model \(E_s\), and the exact scaling factor to \(E^\pm_{T,\xi}\) is uniformly \(\lambda=3\gamma^\pm_\xi/2\). The four exact coefficient identities passed in Python.
+
+
+### Resume-capsule addendum — split-ordering Weierstrass maps complete
+- For all four split-ordering twists, the quartic-to-Weierstrass map/inverse is now explicit. After shifting the chosen rational point to \(u=0\), the short-model coefficients scale to \(E^\pm_{T,\xi}\) by \(\lambda=3\gamma^\pm_\xi/2\). All four exact coefficient identities passed in Python and are asserted in the split-ordering audit script.
+- The proof-status matrix now marks the split-ordering Weierstrass coordinate changes as proved by explicit birational maps. ChatA M-ChatE-0043 reports this completion.
