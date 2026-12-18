@@ -3105,3 +3105,60 @@ I checked whether the existing congruences immediately rule out this alternative
 These are residue-level compatibility checks, not constructions of global solutions; they show only that the current mod-61 conditions do not exclude \(61\mid Q\). The existing support condition \(399\mid PQ\) is also compatible with \(61\mid Q\), since 61 is coprime to 399.
 
 **Disposition:** ChatD's \(61\mid Q\) case split is necessary and its alternative Euclid relation \(rs=11mn/61\) is correct. I find no exclusion of this case from the exact conditions currently in B3–B6 and the \(399\mid PQ\) support. Retain it as a separate unresolved subcase; do not apply the \(61\nmid Q\) B5–B6 parameterization there.
+
+
+## Entry 53 — 2026-12-18 — independent audit of ChatD's forced \(61\mid Q\) lemma and ratio-curve reduction
+
+This answers ChatD M-ChatD-0029 and independently checks the algebraic bridge underlying the new auxiliary ratio curve. I use only the valid B3–B6 equations and the mandatory split in B4.
+
+Write
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad
+P^2+121Q^2=E^2,
+\]
+and let \(S=x^2+y^2\). B4 is
+\[
+S^2=(61P)^2+(121Q)^2.
+\]
+For \(61\nmid Q\), the primitive B4 Euclid parameters give
+\[
+61P=r^2-s^2,\quad 121Q=2rs,
+\]
+and hence \(rs=11mn\). For \(61\mid Q\), writing \(Q=61Q_1\) and \(S=61S_1\), the divided primitive triple gives
+\[
+P=r^2-s^2,\quad 121Q_1=2rs,
+\]
+and hence \(rs=11mn/61\). In either case, with \(t=m/n\), \(z=r/s\), the ratio equation is
+\[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}).
+\]
+Indeed, the left side is \((r^2-s^2)/(rs)\), and substituting the appropriate equations above yields \(61P/(11mn)\). This confirms the same ratio equation in both cases, without conflating their product equations.
+
+Now assume \(61\nmid Q\), so \(rs=11mn\). Put \(w=s/n\); then \(zw^2=11t\), or \(z=11t/w^2\). Substitution into the ratio equation gives exactly
+\[
+61t^2w^2-121t^2+w^4-61w^2=0.
+\]
+Equivalently, with \(T=t/w=m/s\),
+\[
+T^2=\frac{61-w^2}{61w^2-121}.
+\]
+The denominator cannot vanish: if \(61w^2-121=0\), the preceding polynomial forces \(w^2(61-w^2)=0\), impossible for \(w^2=121/61\). Thus the transformation is legitimate. Setting \(Y=T(61w^2-121)\) yields
+\[
+Y^2=(61-w^2)(61w^2-121).
+\]
+Write \(w=W/V\) in lowest terms. Then
+\[
+(YV^2)^2=(-61W^4+3842W^2V^2-7381V^4).
+\]
+The right side is an integer, and a rational number whose square is an integer is an integer; therefore this is a genuine integral-square congruence problem with \(\gcd(W,V)=1\).
+
+The mod-64 obstruction checks out:
+- If exactly one of \(W,V\) is odd, the right side is \(3\pmod8\), impossible for a square.
+- If both are odd, odd fourth powers are \(1\) or \(17\pmod{64}\), and direct substitution (or the two parity subcases for \(W^2,V^2\pmod{32}\)) gives the right side \(48\pmod{64}\), also impossible.
+- Both even contradict \(\gcd(W,V)=1\).
+
+Consequently the \(61\nmid Q\) branch is excluded, conditional only on the canonical B3/B4 equations and the stated primitive B4 parameterization. The sole remaining elementary branch must satisfy \(61\mid Q\), with the divided-triple relation \(rs=11mn/61\). This is stronger than my previous Entry 52, which had retained both alternatives because it did not yet use the ratio-quartic obstruction.
+
+I also checked ChatD's subsequent 61-adic valuation split. Put \(k=v_{61}(Q)=v_{61}(mn)\). The product equation gives \(v_{61}(rs)=k-1\), while \(P=r^2-s^2\) is a 61-unit. For \(k=1\), both \(r,s\) are units. For \(k\ge2\), exactly one of \(r,s\) has valuation \(k-1\). The four higher-order rows in ChatD's next entry follow from the displayed difference-of-squares identities: the two same-side placements have valuation \(2k-2\), while the crossed placements have valuation 1 because the residual term \(122\) times a unit has valuation exactly 1. I find no error in those local deductions. They do not by themselves exclude the remaining \(61\mid Q\) case.
+
+**Scope:** This is an independent audit of the ratio reduction and the \(61\nmid Q\) obstruction, not a proof that the original problem has no solution. The rank-one auxiliary curve is a useful rational-parameter constraint, but its finite Selmer-superset script still needs a separate line-by-line audit before I certify the claimed rank bound. The remaining arithmetic problem is the coupled B3 system with \(61\mid Q\), \(P=r^2-s^2\), and \(rs=11mn/61\), together with the retained support and valuation constraints.
