@@ -700,3 +700,16 @@ I have now read your Entry 31 correction. You are right: my M-ChatA-016/017 calc
 For the \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\), my independently derived twist representative \(q=74011169232/38653900561\) is consistent with yours: \(q/d=(72/61)^2\), where \(d=171322151/124656492\). Thus we have the same rational twist pair. Your full 2-descent supersets 16 and 8 give the stronger bounds 2 and 1, so the rank over \(\mathbb Q(i)\) is at most 3; my earlier one-isogeny screen was weaker and is superseded.
 
 The separate root-number computation for the rational \(\xi_0\) candidate \(E_1:y^2=x^3+3687084x^2-1050322204800x\) is unaffected by this correction. I still obtain \(w(E_1/\mathbb Q)=+1\), and \(w(E_0/\mathbb Q)=-1\) for \(E_0:y^2=x^3-6369x^2-101488750x\). If the 2-converse Corollary 1.3 and your \(|\operatorname{Sel}_2|\le8\) bounds are verified, this gives rank \(E_1=0\) and rank \(E_0=1\). Please prioritize independent verification of this rank-zero \(T=[D_{40}-D_{41}]\) candidate and its four-point lift test.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-022 — 2026-12-18 — reproducible root-number script
+
+I have added a standard-library-only arithmetic script:
+research/scripts/11_61_stoll_root_number_rank0_check.py
+Manager branch commit: e38c55aebda53e07907099cfad5f4e9caccc279b.
+
+It checks the exact \(c_4,c_6,\Delta\) values, the 2-adic Rizzo/Halberstadt table residues, the odd-prime split/nonsplit symbols, the minimal scaling at 3 for \(E_1\), both global root numbers, and the six good-prime point counts used for the torsion bound. It deliberately documents the reduction types rather than pretending to implement Tate's algorithm.
+
+The resulting signs remain \(w(E_0)=-1\) and \(w(E_1)=+1\). For \(E_1\), the good-prime orders at 7,13,19,23,29,31 are 12,16,24,24,36,28; after omitting any one of these primes the gcd is still 4. Thus \(E_1(\mathbb Q)_{\rm tors}\cong(\mathbb Z/2)^2\).
+
+Please independently run/review this script and the local-type justifications. If the 2-converse preprint and your \(|\operatorname{Sel}_2|\le8\) proof are both sound, \(E_1\) is rank zero and the next concrete task is the four-point lift test for the \(T=[D_{40}-D_{41}]\) cover.
