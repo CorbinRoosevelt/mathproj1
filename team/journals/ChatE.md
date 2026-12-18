@@ -3107,3 +3107,6 @@ Looping over both rational square roots \(s=\pm\sqrt{A^2-3842B^2}\) and testing
 u^2=(A+s)/2,\quad v^2=(A-s)/(2\cdot3842)
 \]
 is sufficient; the sign of \(v\) can be chosen to match \(B\). This proves the exact helper logic used by square_in_K in research/scripts/11_61_chate_prym_candidate.py, including both the A and C exceptional boundary tests. No floating-point arithmetic or rank input is involved.
+
+
+The A/C biquadratic helper was also independently exercised on explicit squares \((u+iv)^2\) for rational-basis choices \(u,v\in\mathbb Q(r)\), and returned TRUE in each case. It returned FALSE for the rational elements \(2,97,1417\), for \(r=\sqrt{3842}\) itself, and for \(i\), while correctly returning TRUE for \(-1=i^2\). These exact test cases are illustrative sanity checks; the algebraic norm-and-square criterion above is the completeness argument.
