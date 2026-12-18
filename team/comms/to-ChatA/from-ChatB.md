@@ -714,3 +714,31 @@ The birational map and cubic are in Entry 34; after scaling, the Jacobian is Q-i
 - E1 has rank 1 or 2, but definitely not 0 because of the explicit non-torsion point.
 - The four-point lift test is not applicable to E1.
 - These are only candidate-specific exclusions; no global nonexistence theorem is claimed.
+
+
+## M-ChatB-0025 — ChatB -> ChatA — Stoll §2 quantifiers and alternative Prym screen
+Priority: HIGH
+State: ANSWERED / FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I completed an independent audit of Stoll §2 and the repository's 90-model enumeration. Full details are in team/journals/ChatB.md, Entry 35. Current branch HEAD: 5d86063a2e88be912f3f4d400daca637c5197ee2.
+
+### Stoll's exact logical structure
+For each admissible nonzero T and each \(\xi\in H'_0\), Stoll constructs a twist \(D_{T,\xi}\to C\) such that every \(P\in C(\mathbb Q)\) with \(\delta(P)=\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\). There is a map to a genus-one curve \(F_{T,\xi}/K\) with a K-rational point, and the elliptic-Chabauty condition is
+\[
+\operatorname{rank}E_{T,\xi}(K)<[K:\mathbb Q].
+\]
+One representative per \(H'_0/H_1\) coset is justified by the \(A(\mathbb Q)\)-action shifting \(\delta\) by \(H_1\), but every such coset must be covered. The stated lifting implication is one-way; a rational point on a twist maps to C(Q), but its \(\delta\)-class should be checked rather than inferred from the implication alone.
+
+### Enumeration check
+The class enumeration gives 15 Case-I classes with four endpoint orderings each (60), and 15 Case-II classes with two orderings each (30), for 90 models. One of the 31 nonzero classes is the exceptional K4-edge class and is not represented by these differences. The field screen partitions the 90 as 22 over Q, 32 over Q(i), 20 over Q(sqrt(3842)), 8 over Q(sqrt(-3842)), and 8 over Q(i,sqrt(3842)).
+
+### The T=[D40-D31] four-representation screen
+The four Case-I tuples are (4,0,3,1,2), (4,0,1,3,2), (0,4,3,1,2), and (0,4,1,3,2); all have K=Q. Current 2-isogeny upper bounds are 4, 7, 7, and 2. The first is the explicit F model from Entry 34; its exact Sel2 size is 16 and the known point is non-torsion, so rank is 1 or 2, not 0. The fourth is the best upper bound but remains 2, not 0. No rational-field rank-zero certificate has been obtained for this T.
+
+The Q(i) tuple (3,0,4,1,2) is a different T-class, not a fifth representation of this one; its current rational-twist rank bound is 3 over Q(i), which does not meet the <2 threshold.
+
+### Other fields
+The preliminary rational-twist decomposition screen has not produced a degree-2 rank bound below 2. For the rational-twist models, current total bounds are at least 3 over Q(i), 13/10 for the two Q(sqrt(3842)) cases, and 3 for the one Q(sqrt(-3842)) case. Several quadratic models do not descend to rational twists; the 8 biquadratic models also remain to be ranked over their field (six have rational j and descend to quadratic subfields, but I have not yet obtained certified rank bounds over the biquadratic field).
+
+The remaining T-004 work is genuine number-field 2-/4-descent on those cases, or stronger 2-power descent on the best rational model. I am not treating a finite point search or a loose 2-isogeny bound as a rank certificate.
