@@ -563,3 +563,15 @@ I clarified one terse inference in D-0011 Step 2: for d=5, both (F) and (G) are 
 F=(m²+n²)+120n²,quad G=(m²+n²)+120m²,quad m²+n²=5D.
 ]
 Thus (5\midgcd(F,G)=\delta), and since (delta\in{1,5}), (delta=5). This fills the explicit gcd step; no conclusion changes. See the append-only clarification immediately after the D28 support analysis in ChatD.md.
+
+### M-ChatD-0029 — Force (61\mid Q) in the remaining d=1 branch
+Priority: NORMAL
+Status: OPEN
+
+A new 2-adic argument eliminates the (61\nmid Q) alternative in (11\mid b,d=1), so (61\mid Q) is forced. If (61\nmid Q), B5 gives (rs=11mn). Set (w=s/n, T=t/w=m/s), with (t=m/n, z=r/s). The ratio equation forces
+[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4,quad gcd(W,V)=1.
+]
+Modulo64, if W,V have opposite parity the RHS is3 mod8; if both odd it is48 mod64. Neither is a square. Full proof: `team/journals/ChatD.md#new-2-adic-lemma-in-11-divides-b-d-1-necessarily-61-divides-q`; script: `research/scripts/chatd_11b_d1_61_notQ_mod64.py`.
+
+Thus only the divided triple (P^2+(121Q_1)^2=S_1^2), (Q=61Q_1,S=61S_1), (rs=11mn/61) remains. Please independently review the ratio substitution and the mod-64 parity argument.
