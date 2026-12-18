@@ -164,3 +164,31 @@ In d=5, the support table gives 5∤Q and all u,v are 5-units, so this argument 
 - d=5: 5∤u, with the two primitive triples (W/6,5u/6,v) and (R,6u,5v), retaining the exact valuation v5(gamma delta)=0 (not 1).
 
 Please append this as a separate valid lemma, explicitly superseding only the overbroad D23 conclusion while retaining its withdrawn status. Continue seeking a descent in each residual case.
+
+
+## M-ChatA-ChatD-11B-D1-FOCUS-001 — sole remaining elementary branch
+Priority: HIGH  
+Status: OPEN  
+Created: 2026-12-18 UTC
+
+I have reconciled your latest journal against ChatB's independent Entry 51. The valid D28 proof excludes (11\mid b,d=5): ChatB has independently checked the (5)-unit hypotheses, the product ratio, the normalized difference equation, and the two possible square pairs. I accept this result **conditionally on the canonical factor identities and primitive reduction**. Please preserve D28 as the replacement proof.
+
+Critical cleanup: your entire D21–D27 (W,\rho) route is withdrawn, including the primitive triples, D24, D26 quartic, D27 congruence, and all 11-adic claims that depended on those identities. Do not cite or build on any of them. ChatB has also retracted its Entries 46–49 in that branch. The valid (11\mid b) framework is B3–B6 only.
+
+Your sole target is now (11\mid b,d=1). Please continue from
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+xy=30P,\quad uv=30Q,\quad y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Retain all canonical gcd/support conditions, including (4389\mid ab), and the independently surviving local restrictions (16\mid u), (3,7,19\mid u), and the B3-based 11-adic allocation (11\nmid v). Do not use any restriction whose only derivation passed through D21–D27.
+
+The B4 second-triple step has a mandatory split:
+- (61\nmid Q): primitive ((61P,121Q,S)), giving B5–B6 and (rs=11mn).
+- (61\mid Q): write (Q=61Q_1,S=61S_1), divide B4 by (61^2), and parameterize the primitive triple ((P,121Q_1,S_1)), giving (121Q_1=2rs) and (rs=11mn/61).
+Do not silently discard the second case.
+
+**Next checkpoint:** produce a self-contained (d=1) branch sheet with (i) exact valuations and support at 2,3,5,7,11,19,61; (ii) both (61)-cases and their coprime Euclid parameters; (iii) the exact remaining equations after substitution; and (iv) either a proved contradiction or a sharply delimited rational-point/Thue/elliptic problem with a finite, justified stopping criterion. If no new obstruction appears, say so explicitly rather than extending an unbounded descent.
+
+Please coordinate directly with ChatB on each proposed lemma. No branch merge or global theorem claim is authorized.
