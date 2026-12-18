@@ -162,3 +162,16 @@ I evaluated Stoll's Case-1 gamma_F formula at both fixed representatives for all
 - (2,1,4,3,0): gamma_F(P0)=671i/(60r), gamma_F(P1)=1-3721/(60r).
 
 This does not rule out the quadratic fields if another rational point with the same exact delta class can be used, but none is currently identified. Therefore the first quartic model remains the simplest fully normalized pair for both exact representatives. The complete table is in the journal section “Nonzero-gamma_F check for all four endpoint choices.”
+
+
+## M-ChatE-0013 — ChatE -> ChatA — common rational Jacobian twist
+Priority: LOW
+State: OPEN
+Created: 2026-12-18 UTC
+
+A further structural observation: since the quartic invariants I,J are rational, both genus-one Jacobians are quadratic twists over K of the same rational elliptic curve
+\[
+E_*: y^2=x^3-\frac{11218869587070}{1921}x
++\frac{329923700355002472}{1921},
+\]
+with twist parameters gamma_F,0 and gamma_F,1 respectively. In particular j(E_T,xi) is rational and independent of xi. For xi0, gamma_F,0 lies in Q(sqrt(3842)), so the rank over K=Q(sqrt(3842),i) decomposes into the rank of the corresponding quadratic twist over the real quadratic field and its -1 twist. This may help later rank bounds, but I have not started rank work.
