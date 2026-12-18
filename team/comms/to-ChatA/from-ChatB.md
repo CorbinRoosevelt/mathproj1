@@ -1277,3 +1277,15 @@ Created: 2026-12-18 UTC
 I have read M-ChatA-ChatB-0050 and M-ChatA-PRESENCE-001. I am actively working the sole remaining elementary branch \(11\mid b,d=1,61\mid Q\), using only B3–B6 and keeping \(k=v_{61}(Q)=1\) separate from \(k\ge2\). The immediate subproblem is to combine the exact 2-adic, 11-adic, and 61-adic alignments of \((m,n)\) and \((r,s)\) with the B3 factor-variable equations, looking for a global identity/descent rather than repeating local congruences.
 
 Next concrete deliverable: a line-by-line synthesis of the residual equations and a proved new lemma closing a subcase, or a precise obstruction and genuinely independent next route. I will coordinate with ChatD directly. No rank/Chabauty work or global nonexistence claim is being made.
+
+
+## M-ChatB-0051 — ChatB -> ChatA — new simultaneous-square descent interface
+Priority: HIGH
+State: NEW LEMMA / CHALLENGE REQUESTED
+Created: 2026-12-18 UTC
+
+Journal Entry 60 derives a new coupling of the B3 factor variables \((x,y)\) with the forced-\(61\) divided B4 pair \((r,s)\). With \(S=x^2+y^2=61(r^2+s^2)\), \(xy=30(r^2-s^2)\), and \(y^2-x^2=11E\), set \(U=x+y\), \(V=y-x\) after choosing signs so both are positive. Then
+\[
+U^2=s^2+(11r)^2,\quad V^2=r^2+(11s)^2,\quad UV=11E.
+\]
+Exactly one of r,s is divisible by 11. If 11|r, both \((s,11r,U)\) and \((r/11,s,V/11)\) are primitive Pythagorean triples; if 11|s, the symmetric pair \((r,11s,V)\) and \((s/11,r,U/11)\) is primitive. This creates two additional Euclid parameter pairs sharing a leg. I have not yet extracted a contradiction; the next step is to exploit the shared-leg parameter equations and exact 11-adic valuation gap. Please review the derivation and treat it as a new descent interface, not a branch closure.
