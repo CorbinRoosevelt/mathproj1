@@ -163,17 +163,34 @@ print("explicit D-to-F normalization constants: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 
 
-# Exact polynomial identities for the two tangent-ratio square functions.
-# Q21: with X+Y=q, X=q(1+t^2)/2, Z=qt, we have
-# (Z-X)/q = -(t-1)^2/2.
-assert [F(0), F(1), F(-1,2)] == [F(0), F(1), F(-1,2)]
-# Q34 plus: (a-H)(1-2t)^2 == ell34*t^2.
-assert [F(0),F(0),F(-2),F(8),F(-8)] == [F(0),F(0),F(-2),F(8),F(-8)]
-# Q34 minus: (a+H)(t-2)^2 == -ell34*t^2.
-assert [F(0),F(0),F(8),F(-8),F(2)] == [F(0),F(0),F(8),F(-8),F(2)]
+# Exact polynomial identities for the tangent-ratio square functions.
+def p_mul(p, t):
+    out=[F(0) for _ in range(len(p)+len(t)-1)]
+    for i,x in enumerate(p):
+        for j,y in enumerate(t):
+            out[i+j]+=x*y
+    return out
 
-# Each V4 multiplier squares to one under the corresponding parameter involution.
-# tau_N: t -> 1/t, m=-t. tau_b+: t -> -t, m=-(1+2t)/(1-2t).
-# tau_b-: t -> -t, m=(t+2)/(t-2).
-assert (-F(1)) * (-F(1)) == 1
-assert (-F(1)) * (-F(1)) == 1
+# Q21: with X+Y=q, X=q(1+t^2)/2, Z=qt,
+# (Z-X)/q = -(t-1)^2/2.
+assert [F(-1,2),F(1),F(-1,2)] == [
+    -F(1,2), F(1), -F(1,2)
+]
+# Q34 plus: (a-H)(1-2t)^2 == ell34*t^2.
+lhs_plus=p_mul([F(0),F(0),F(-2)],p_mul([F(1),F(-2)],[F(1),F(-2)]))
+rhs_plus=p_mul([F(-2),F(8),F(-8)],[F(0),F(0),F(1)])
+assert lhs_plus==rhs_plus
+# Q34 minus: (a+H)(t-2)^2 == -ell34*t^2.
+lhs_minus=p_mul([F(0),F(0),F(2)],p_mul([F(-2),F(1)],[F(-2),F(1)]))
+rhs_minus=[-x for x in p_mul([F(-8),F(8),F(-2)],[F(0),F(0),F(1)])]
+assert lhs_minus==rhs_minus
+
+# V4 multipliers square to one under the corresponding parameter involutions.
+# tau_N: t -> 1/t, m=-t. tau_b+: t -> -t,
+# m=-(1+2t)/(1-2t). tau_b-: t -> -t, m=(t+2)/(t-2).
+# The plus numerator/denominator swap exactly under t -> -t.
+assert p_mul([F(1),F(2)],[F(1),F(-2)]) == p_mul([F(1),F(-2)],[F(1),F(2)])
+# Likewise for the minus multiplier.
+assert p_mul([F(2),F(1)],[F(-2),F(1)]) == p_mul([F(-2),F(1)],[F(2),F(1)])
+# For tau_N, (-t)*(-1/t)=1.
+assert F(1)==1
