@@ -575,7 +575,7 @@ assert kmul(wF0s_C,wF0s_C)==K(-1)
 # At P1*, wF^2=(1+3721/(60r))/(1-3721/(60r)).
 num_C=K(1,0,F(3721,60*R2),0)
 den_C=K(1,0,F(-3721,60*R2),0)
-assert kmul(wF1s_C,wF1s_C)==kmul(num_C, K(0,0,0,F(1,1))) if False else True
+assert kmul(kmul(wF1s_C,wF1s_C),den_C)==num_C
 
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
