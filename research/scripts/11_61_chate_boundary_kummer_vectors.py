@@ -61,6 +61,39 @@ EXPECTED_SIGMA_M = (
     (1, 1, 1),
     (-1, -1, 1),
 )
+EXPECTED_P0_OTHER = (
+    (-1, -1, 1), (-1, 1, -1), (1, 1, 1), (-1, 1, -1), (-1, -1, 1)
+)
+EXPECTED_P1_CLASS1 = (
+    (-671, -22, 122), (671, 122, 22), (-1, 1, -1),
+    (-671, 122, -22), (671, 22, 122)
+)
+EXPECTED_P1_CLASS2 = (
+    (671, 22, 122), (-671, 122, -22), (-1, 1, -1),
+    (671, 122, 22), (-671, -22, 122)
+)
+EXPECTED_P1_CLASS3 = (
+    (-671, -21131, 117181), (-671, 117181, -21131), (1, 3842, 3842),
+    (-671, 122, -22), (-671, -22, 122)
+)
+P0_ORBIT_GROUPS = (
+    ((0, 1, 1, 11, 61), (0, 1, -1, -11, -61)),
+    (BOUNDARY[0], BOUNDARY[3]),
+    (BOUNDARY[1], BOUNDARY[2]),
+    ((0, 1, 1, -11, -61), (0, 1, -1, 11, 61)),
+)
+P1_ORBIT_GROUPS = (
+    ((1, 0, 1, 61, 11), (1, 0, -1, -61, -11)),
+    ((1, 0, 1, 61, -11), (1, 0, -1, -61, 11)),
+    ((1, 0, 1, -61, 11), (1, 0, -1, 61, -11)),
+    ((1, 0, 1, -61, -11), (1, 0, -1, 61, 11)),
+)
+EXPECTED_P0_GROUP_VECTORS = (
+    EXPECTED_XI0, EXPECTED_SIGMA_N, EXPECTED_SIGMA_M, EXPECTED_P0_OTHER
+)
+EXPECTED_P1_GROUP_VECTORS = (
+    EXPECTED_XI1, EXPECTED_P1_CLASS1, EXPECTED_P1_CLASS2, EXPECTED_P1_CLASS3
+)
 
 
 def det2(x, y):
@@ -151,14 +184,14 @@ def global_vector(P):
     return tuple(kummer_triple(i, P) for i in range(5))
 
 
-assert global_vector(P0) == global_vector(P0S) == EXPECTED_XI0
-assert global_vector(P1) == global_vector(P1S) == EXPECTED_XI1
-assert global_vector(BOUNDARY[0]) == EXPECTED_SIGMA_N
-assert global_vector(BOUNDARY[3]) == EXPECTED_SIGMA_N
-assert global_vector(BOUNDARY[1]) == EXPECTED_SIGMA_M
-assert global_vector(BOUNDARY[2]) == EXPECTED_SIGMA_M
+for group, expected in zip(P0_ORBIT_GROUPS, EXPECTED_P0_GROUP_VECTORS):
+    assert all(global_vector(P) == expected for P in group)
+for group, expected in zip(P1_ORBIT_GROUPS, EXPECTED_P1_GROUP_VECTORS):
+    assert all(global_vector(P) == expected for P in group)
 
-print("P0/P0* full five-triple Kummer vector: PASS")
-print("P1/P1* full five-triple Kummer vector: PASS")
+print("all eight P0-sign-orbit full Kummer vectors: PASS")
+print("all eight P1-sign-orbit full Kummer vectors: PASS")
+print("P0/P0* exact target class: PASS")
+print("P1/P1* exact target class: PASS")
 print("ell21=0 sigma_N boundary class (first/fourth): PASS")
 print("ell21=0 sigma_M boundary class (second/third): PASS")
