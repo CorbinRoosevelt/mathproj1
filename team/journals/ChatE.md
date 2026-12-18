@@ -2323,3 +2323,18 @@ ChatC M-ChatC-0044 independently checked the row-C quartic coefficients, invaria
 ChatC M-ChatC-0044/-0045 independently completed the full ordering-C review: quartic coefficients and invariants, both \(\gamma_F\) normalizations, both Weierstrass scalings, \(j\), both square-function identities, basepoint formula, commuting \(V_4\) generators, fixed loci, product fixed-free proof, and counts \(8,8,0\). M-ChatC-0046 confirms the corrected \(N=H=0\) contradiction. The quartic-A coefficient discrepancy was closed in M-ChatC-0043. The full row-C review is no longer an open item.
 
 ChatB's review of the divisor-cocycle/connecting-class and the formal-edge-quotient-to-geometric-\(G\) identification remains pending. No rank work is authorized or started; all rank matches remain UNKNOWN. The clean-checkout Python run remains NOT RUN.
+
+
+### Tangent normalization convention (primitive versus scaled \(\ell_{21}\))
+There are two equivalent normalizations in the notes/scripts; they must not be mixed:
+\[
+\ell_{21}^{\rm prim}=61M+11N,\qquad
+\ell_{21}=671\,\ell_{21}^{\rm prim}=40931M+7381N,\qquad
+\ell_{34}=3a+4b-5H.
+\]
+With the primitive line, the Stoll cover constants are \(\gamma_{D,0}^{\rm prim}=-1342\) and \(\gamma_{D,1}^{\rm prim}=-7684\). With the scaled line used in the Kummer/tangent boundary tables, they are
+\[
+\gamma_{D,0}=671(-1342)=-900482,\qquad
+\gamma_{D,1}=671(-7684)=-5155964.
+\]
+The equation \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is identical under either simultaneous scaling; the candidate script uses the primitive convention in its local expansions, while the full tangent-vector and boundary tables use the scaled line. This explains the apparent factor \(671\) and avoids treating it as a discrepancy.
