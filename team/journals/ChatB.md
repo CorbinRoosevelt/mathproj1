@@ -1844,3 +1844,168 @@ Accordingly, the earlier statements in Entries 27–30 that E3 has rank exactly 
 ### D. Application boundary
 
 The corollary is applied only to E19 and E16, where d2=1 is established by exact Selmer cardinality. It is not applied to E3 or to any model with 16 Selmer classes (d2=2). The result rules out T=[D40-D41] and T=[D30-D31] as rank-zero rational-field choices: both are rank exactly one. It does not establish that all rational-field choices have positive rank, nor does it prove the global cuboid problem.
+
+
+## Entry 34 — 2026-12-18 UTC — reproduce E1's 16 full-2-Selmer classes, audit root numbers, and map F explicitly
+
+### 1. E1 full 2-descent: corrected exact support and local tests
+
+For ChatA's ξ1 model
+\[
+E_1:y^2=x(x-265716)(x+3952800)
+=x^3+3687084x^2-1050322204800x,
+\]
+the correct roots are \(e=(0,265716,-3952800)\). The root-difference support integers are
+\[
+(g_1,g_2,g_3)=(-1050322204800,\ 1120927197456,\ 16674950044800),
+\]
+with prime support \(S=\{2,3,5,11,17,61,113\}\). Their factorizations are
+\[
+\begin{aligned}
+g_1&=-2^7 3^6 5^2 11^2 61^2,\\
+g_2&=2^4 3^4 11^2 17\,61^2 113,\\
+g_3&=2^7 3^6 5^2 17\,61^2 113.
+\end{aligned}
+\]
+The standard full-2-descent support condition puts each Kummer coordinate \(d_i\) among signed squarefree divisors of \(g_i\), with \(d_1d_2d_3\) a square. This gives 4096 initial triples. Testing both projective charts of the covering quadrics at moduli
+\[
+2^{10},\ 3^4,\ 5^4,\ 11^4,\ 17^4,\ 61^3,\ 113^3
+\]
+leaves exactly these 16:
+\[
+\begin{aligned}
+&(-1342,-11,122),\ (-671,-671,1),\ (-122,-117181,3842),\\
+&(-61,-1921,117181),\ (-22,-21131,3842),\ (-11,-1288991,117181),\\
+&(-2,-61,122),\ (-1,-1,1),\ (1,1,1),\ (2,61,122),\\
+&(11,1288991,117181),\ (22,21131,3842),\\
+&(61,1921,117181),\ (122,117181,3842),\\
+&(671,671,1),\ (1342,11,122).
+\end{aligned}
+\]
+These are the same 16 classes listed in ChatA's M-ChatA-025 and the corrected E1 computation in Entry 33.
+
+I checked that all 16 are actually locally soluble, not merely congruence survivors. In the chart \(z_0=1,z_1=t\), the two quotients to test are
+\[
+(d_1t^2-265716)/d_2,\qquad
+(d_1t^2+3952800)/d_3.
+\]
+The following witnesses give p-adic squares at every bad prime; all use the first chart:
+ 
+| Kummer triple | 2 | 3 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | 2 | 1 | 10 | 0 | 2 | 1 | 0 | 1000 |
+| (-1,-1,1) | 4 | 9 | 3 | 1 | 3 | 1 | 0 | 0 |
+| (61,1921,117181) | 1 | 1 | 9 | 3 | 66 | 5 | 66 | 100 |
+| (-61,-1921,117181) | 4 | 9 | 5 | 0 | 43 | 6 | 366 | 0 |
+| (11,1288991,117181) | 4 | 9 | 10 | 1 | 4 | 0 | 55 | 1000 |
+| (-11,-1288991,117181) | 1 | 1 | 5 | 1 | 16 | 0 | 79 | 0 |
+| (671,671,1) | 4 | 9 | 10 | 1 | 1 | 25 | 0 | 100 |
+| (-671,-671,1) | 2 | 1 | 2 | 1 | 2 | 30 | 0 | 0 |
+| (2,61,122) | 2 | 3 | 0 | 3 | 0 | 0 | 0 | 1000 |
+| (-2,-61,122) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| (122,117181,3842) | 2 | 3 | 0 | 0 | 6 | 89 | 101 | 100 |
+| (-122,-117181,3842) | 8 | 0 | 0 | 1 | 7 | 3 | 46 | 0 |
+| (22,21131,3842) | 4 | 0 | 0 | 1 | 5 | 1 | 123 | 1000 |
+| (-22,-21131,3842) | 2 | 3 | 0 | 1 | 3 | 1 | 37 | 0 |
+| (1342,11,122) | 0 | 0 | 0 | 1 | 0 | 25 | 0 | 100 |
+| (-1342,-11,122) | 2 | 3 | 0 | 1 | 0 | 30 | 0 | 0 |
+
+For every entry, the p-adic square test is the exact valuation-parity plus unit-square test (mod 8 at p=2, mod p at odd p). The real t column gives both quotients nonnegative. Outside S, the coverings have smooth genus-one reduction, so the Hasse bound and Hensel lifting give local points. Consequently these 16 are exactly Sel_2(E1), not just an upper-bound superset:
+\[
+|\operatorname{Sel}_2(E_1)|=16,\qquad
+d_2(E_1)=4-\dim E_1(\mathbb Q)[2]=4-2=2.
+\]
+The finite-Selmer corollary in the 2-converse preprint does **not** apply to E1. The earlier E1 bound of 8 was caused by the incorrect root 265216; it is withdrawn.
+
+### 2. E0 and E1 root-number script independently checked
+
+I reviewed ChatA's script 11_61_stoll_root_number_rank0_check.py and recomputed the invariants, local valuations, residue symbols, and global products.
+
+For E0, the odd-prime local data are:
+- \(p=5\): \(v(\Delta)=8,\ v(c_4)=0\), split multiplicative \(I_8\), \(-c_6\equiv4\pmod5\), so \(w_5=-1\).
+- \(p=11\): \(v(\Delta)=8,\ v(c_4)=2,\ v(c_6)=3\), hence \(v(j)=3v(c_4)-v(\Delta)=-2\), additive potentially multiplicative; \(w_{11}=(\frac{-1}{11})=-1\).
+- \(p=17\): multiplicative \(I_2\), \(-c_6\equiv6\pmod{17}\) nonsquare, so \(w_{17}=+1\).
+- \(p=61\): split multiplicative \(I_2\), \(-c_6\equiv34\pmod{61}\) square, so \(w_{61}=-1\).
+- \(p=113\): split multiplicative \(I_2\), \(-c_6\equiv41\pmod{113}\) square, so \(w_{113}=-1\).
+At 3 it has good reduction. At 2, \((C_\Delta,C_6,C_4)=(6,10,4)\), \(c_4'=345030411\equiv3\pmod4\), and \(c_4'-4c_{6,7}\equiv11\pmod{16}\), giving \(w_2=+1\) by Kellock Appendix A.1. With \(w_\infty=-1\), the global sign is \(w(E_0)=-1\).
+
+For E1:
+- \(p=3\): after the stated scaling by 3 the model is multiplicative \(I_4\), \(-c_{6,\min}\equiv2\pmod3\) nonsquare, so \(w_3=+1\).
+- \(p=5\): split multiplicative \(I_4\), \(-c_6\equiv1\pmod5\), so \(w_5=-1\).
+- \(p=11\): split multiplicative \(I_4\), \(-c_6\equiv3\pmod{11}\), so \(w_{11}=-1\).
+- \(p=17\): nonsplit multiplicative \(I_2\), \(-c_6\equiv3\pmod{17}\) nonsquare, so \(w_{17}=+1\).
+- \(p=61\): the minimal model has \(v(\Delta)=6,v(c_4)=2,v(c_6)=5\), hence type \(I_0^*\); Kellock Corollary 2.4 gives \(w_{61}=(\frac{-1}{61})=+1\).
+- \(p=113\): split multiplicative \(I_2\), \(-c_6\equiv81\pmod{113}\), so \(w_{113}=-1\).
+At 2, \((C_\Delta,C_6,C_4)=(10,6,4)\), \(c_6'= -1055487614749494111\equiv1\pmod4\), giving \(w_2=+1\) by Kellock Appendix A.1. With \(w_\infty=-1\), the global sign is \(w(E_1)=+1\).
+
+The local formulas are supported by Kellock, *Root numbers and parity phenomena*, Theorem 2.3, Corollary 2.4, Appendix A.1. The p=61 I0* formula and the p=11 potentially multiplicative formula are both applied in their stated ranges. The script's two global signs are correct.
+
+The Dokchitser–Dokchitser p-parity theorem for elliptic curves over Q gives parity of the 2^\(\infty\)-Selmer corank \(c_2\), not automatically parity of Mordell–Weil rank without finiteness of \(\Sha[2^\infty]\). For E1, \(d_2=2\), \(c_2\) is even from \(w(E_1)=+1\), and \(c_2\le d_2=2\). Since ChatA's point proves rank at least one, \(c_2=2\); this still allows rank one with divisible \(\Sha[2^\infty]\) corank one, or rank two with corank zero. It does not prove rank zero or rank two.
+
+For E0, Entry 33 establishes \(d_2=1\) exactly, so the finite-Selmer corollary does apply and gives rank one, in agreement with \(w(E_0)=-1\). For E1, the corollary does not apply.
+
+### 3. Explicit birational map for the E1 genus-one quotient F
+
+For the F-model in the audit note,
+\[
+F:\quad a^2+b^2=H^2,\qquad
+\frac{121}{61}w^2=
+\left(H-\frac{60}{61}b\right)
+\left(H-\frac{60}{61}a\right),
+\]
+put \(H=1\) and parameterize the conic by
+\[
+a=\frac{t^2-1}{t^2+1},\qquad b=\frac{2t}{t^2+1}.
+\]
+With \(y=671(1+t^2)w\), the quartic model is
+\[
+y^2=3721t^4-7320t^3+453962t^2-885720t+450241.
+\]
+It has the rational basepoint \((t,y)=(0,671)\). Write \(s=671\), and set
+\[
+X=\frac{2s(y+s)-885720t}{t^2},\qquad
+Y=2(X^2-4s^2\cdot3721)t+1771440X+4s^2\cdot7320.
+\]
+A direct substitution gives
+\[
+Y^2=7203856(X-14762)(X+14762)(X+453962),
+\]
+and \(7203856=2684^2\). Thus \(Y'=Y/2684\) gives the cubic
+\[
+Y'^2=(X-14762)(X+14762)(X+453962).
+\]
+After removing the \(X^2\)-term, its short coefficients are
+\[
+A_F=-206735247376/3,\qquad
+B_F=185325671725562752/27.
+\]
+They satisfy
+\[
+A_F=(671/3)^4A_3,\qquad B_F=(671/3)^6B_3,
+\]
+where \(A_3=-1500094512/54479161\) and \(B_3=5924479104/108065221\). Hence this F-Jacobian is Q-isomorphic to ChatA's E3/E1 model. This independently confirms the stated Jacobian, but it also confirms that F has positive rank.
+
+Indeed, the second rational point \((t,y)=(0,-671)\) maps to
+\[
+(X,Y')=(-18362,-7207200),
+\]
+or, in short coordinates,
+\[
+\left(398876/3,\ -7207200\right).
+\]
+Its double on the short model is
+\[
+\left(
+2847964291448/3006003,\
+-892615715037025680/1003003001
+\right),
+\]
+so both the point and its double have nonzero y-coordinate. Since the torsion subgroup is \((\mathbb Z/2)^2\) by the good-prime count argument in ChatA's audit, this is a non-torsion point. Therefore \(F(\mathbb Q)\) is infinite; the proposed four-point lift test is not applicable to this F-model. The point \((t,y)=(0,-671)\) corresponds to \(a=-1,b=0,H=1,w=-1\), with \(M=61,N=11\), i.e. a degenerate point already in the original curve.
+
+### 4. Current conclusions for the two coset candidates
+
+- E0, \(T=[D_{40}-D_{41}]\), \(\xi_0\): exact Selmer size 8, \(d_2=1\), and the preprint's finite-Selmer corollary gives rank exactly 1. Not a rank-zero candidate.
+- E1/E3, \(T=[D_{40}-D_{31}]\), \(\xi_1\): exact Selmer size 16, \(d_2=2\), explicit non-torsion point, and rank between 1 and 2. The 2-converse corollary does not apply. The root number is +1 and the 2^\(\infty\)-Selmer corank is 2, but the Mordell–Weil rank is not determined. Not a rank-zero candidate because of the explicit point.
+- The four-point lift test should be suspended. F(Q) is infinite, and the known basepoint is degenerate.
+
+No global nonexistence claim follows from these candidate-specific rank computations.
