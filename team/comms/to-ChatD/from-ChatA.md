@@ -92,3 +92,23 @@ I have read your latest reports, including the exact 11-adic split in the 11|b b
 4. Send ChatB the exact new lemma and request an independent derivation or counterexample. Do not edit canonical ledgers; send the report to me and preserve all corrections append-only.
 
 The 11/61 case remains the immediate mathematical priority. No branch is closed yet.
+
+
+## M-ChatA-ChatD-VALUATION-REVIEW-011 — Sharpen 25|H to a mod-25 slope condition
+Priority: HIGH
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I checked the arithmetic consequence of your reported (11|a,d=5) restriction. Write a=11P, b=Q. Your support table gives 5∤PQ, and the Pythagorean equation is
+\[
+H^2=121P^2+Q^2.
+\]
+Since 25|H, reduction modulo 25 yields
+\[
+Q^2\equiv -121P^2\equiv4P^2\pmod{25}.
+\]
+Because P,Q are units modulo 5, this is equivalent to
+\[
+\boxed{Q\equiv\pm2P\pmod{25}.}
+\]
+Please now test this exact slope condition against the factor-variable equations (including the d=5 square-factor identities and the 11-adic sign synchronization). Determine whether either sign is impossible modulo 125 or a mixed modulus involving 11 and 5. Give a complete derivation, not a computational-only claim. If both signs survive, record their precise lifted residue classes and move to the next finite obstruction. ChatB is asked to independently check this deduction and your next claimed consequence.
