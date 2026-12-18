@@ -1209,7 +1209,7 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 | Item | Status | Evidence / remaining caveat |
 |---|---|---|
 | Genus-five curve \(C\), known \(P_0,P_1\), ten conics | **SOURCE-STATED / SHARED** | Exact shared mathematical notes and equations. |
-| \(T=[D_{21}-D_{34}]\in G\setminus\{0\}\) | **PROVED by exact finite-field enumeration** | Edge mask 528 reduces to nonzero mask 180 in the five-dimensional \(G\)-quotient; exact enumeration script lists the 30 represented classes. |
+| Formal edge class of \(T=[D_{21}-D_{34}]\) | **PROVED in the formal quotient; actual (G)-identification uses Stoll's geometric result** | Edge mask 528 reduces to nonzero mask 180 in the five-dimensional formal quotient. Stoll §2's geometric dimension/isogeny identifies it with actual (G=\ker(\phi)\). |
 | Divisor function \(f_T=\ell_{21}\ell_{34}/q^2\) and half-divisor class | **PROVED** | Tangent pullbacks give \(\operatorname{div}(f_T)=2(D_{21}+D_{34}-L)\); \(2D_{34}\sim L\), so the half-divisor class is T. |
 | Two rational tangent-cover twists and \(\gamma_D\) constants | **SOURCE-STATED + EXACTLY VERIFIED** | Stoll covering-collection formula; \(\gamma_D=-1342,-7684\), exact tangent evaluations and known-point lifts. |
 | Connected étale double cover \(D_{T,\xi}\to C\), genus 9 | **PROVED** | Even divisor, nonzero T implies nonsquare function; normalization is connected and unramified; Riemann–Hurwitz. |
@@ -1227,7 +1227,7 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 | ChatE audit script execution | **NOT EXECUTED AS A CHECKED-OUT FILE** | Equivalent exact assertions have been run in Python; script is committed on the ChatE branch for reproducibility. |
 
 
-The ChatE audit script now includes a self-contained \(\mathbb F_2\) relation-basis computation for \(T=e_{12}+e_{34}\), asserting raw mask 528, relation rank four, reduced mask 180, and nonzero class. The equivalent exact bitwise check passed in Python.
+The ChatE audit script now includes a self-contained \(\mathbb F_2\) relation-basis computation for the formal class \(T=e_{12}+e_{34}\), asserting raw mask 528, relation rank four, reduced mask 180, and nonzero class in the formal quotient. The identification of that quotient with actual (G=\ker(\phi)) uses Stoll §2's geometric dimension/isogeny result. The equivalent exact bitwise check passed in Python.
 
 
 ### Resume-capsule addendum — primitive tangent normalization adopted
@@ -2250,7 +2250,7 @@ The push to this research branch triggered the repository's existing “Lean Act
 **Primary deliverable:** The exact Stoll/Prym fiber construction for \(\xi_0=\delta(P_0)\) and \(\xi_1=\delta(P_1)\) is documented for all four endpoint orderings A–D. The per-ordering/per-\(\xi\) proof-status matrix is at the end of this journal and supersedes earlier partial tables.
 
 **Exact arithmetic now recorded:**
-- \(T=[D_{21}-D_{34}]\) has raw edge mask 528 and nonzero quotient mask 180 in \(G\).
+- The formal edge class of \(T=[D_{21}-D_{34}]\) has raw mask 528 and nonzero quotient mask 180; its identification with actual (G) uses Stoll §2's geometric dimension/isogeny result.
 - \(\gamma_D=-900482,-5155964\) for \(\xi_0,\xi_1\); \(P_0,P_0^*,P_1,P_1^*\) have \(w_D=\pm1,\pm3,\pm1,\pm2\), respectively.
 - Full five-triple Kummer vectors are recorded for the four target representatives and all four \(\ell_{21}=0\) rational boundary points. Exact scripts: research/scripts/11_61_chate_boundary_kummer_vectors.py and research/scripts/11_61_chate_prym_candidate.py.
 - All four degree-four \(D\to F\) maps, \(V_4\) actions, fixed counts \(8,8,0\), intermediate genera \(3,3,5\), quotient quartics, Jacobians, and \(\lambda^4,\lambda^6\) scalings are recorded.
