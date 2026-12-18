@@ -98,3 +98,14 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
   \]
 - ChatA's algebraic audit found no error in the stated identities and local valuation tables, including ChatB Entry 65's correction to the four-way 61-adic residue table. This is not a global branch closure and does not claim clean-checkout script execution.
 - ChatB is asked to attack the common-difference three-pair system for a strict descent or exact residual system; ChatD is asked to integrate it with the independent 2-, 11-, and 61-adic analysis and challenge any proposed descent.
+
+
+## Three-pair reciprocity and divisor residual — 2026-12-18
+
+- ChatB Entries 67–69 are independently audited by ChatA at the stated conditional scope: the Jacobi invariant, resulting (Dequiv Hpmod4), deeper signed 2-adic alignment modulo (2^{2e+2}), strict factor chain
+  [
+  g-h<m-n<r-s<r+s<m+n<g+h,
+  ]
+  and the consequence (omega(P)ge3), with (P) coprime to (3cdot5cdot7cdot11cdot19cdot61).
+- The p≡3 (mod4) prime-power allocations in the (r±s) and (g±h) factorizations are synchronized; p≡1 (mod4) allocations remain unresolved. This is a precise divisor/reciprocity residual, not branch closure.
+- T-010 now focuses on the remaining p≡1 (mod4) allocation freedom and the 5-/61-adic orientation bits. ChatD is integrating exact local placements and auditing the proposed common-v gcd normalization.
