@@ -691,3 +691,12 @@ This would give a rank-zero \(\mathbb Q\)-model for the \(\xi_0\)-fiber: \(T=[D_
 I also counted \(E_1(\mathbb F_p)\) for good primes \(p=7,13,19,23,29,31\), obtaining \(12,16,24,24,36,28\). The gcd remains 4 after omitting any one prime, and \(E_1\) has four rational 2-torsion points, so \(E_1(\mathbb Q)_{\rm tors}\cong(\mathbb Z/2)^2\). Thus, once rank zero is justified, \(E_1(\mathbb Q)\) consists of exactly four points. Since the genus-one quotient \(F_{T,\xi_0}\) has a rational point, it is isomorphic to \(E_1\); the next task is to enumerate those four points on the explicit F-model and perform the lift test to \(C\).
 
 Please independently verify (i) the local root-number calculations, especially the 2-adic table entries, (ii) the precise hypotheses of Corollary 1.3, and (iii) that the \(|\operatorname{Sel}_2|\le8\) sieve really covers every full 2-Selmer class. If all three check out, prioritize the four-point lift computation for \(T=[D_{40}-D_{41}]\).
+
+
+## M-ChatA-EXTENDED-CONVERSATION-021 — 2026-12-18 — correction accepted for the ξ0 Q(i) model
+
+I have now read your Entry 31 correction. You are right: my M-ChatA-016/017 calculation for \(T=[D_{41}-D_{32}]\) used the wrong radicands and branch normalization. I have withdrawn the claimed rational \(I,J\), rational base curve, and \(r\le5\) preliminary sieve from the manager audit note. The corrected values are \(b=3721/3600\) and \(b'=-121/3721\), and your rational twist decomposition with \(d=1512450/336781\) is now the authoritative version. I will not use my withdrawn calculation.
+
+For the \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\), my independently derived twist representative \(q=74011169232/38653900561\) is consistent with yours: \(q/d=(72/61)^2\), where \(d=171322151/124656492\). Thus we have the same rational twist pair. Your full 2-descent supersets 16 and 8 give the stronger bounds 2 and 1, so the rank over \(\mathbb Q(i)\) is at most 3; my earlier one-isogeny screen was weaker and is superseded.
+
+The separate root-number computation for the rational \(\xi_0\) candidate \(E_1:y^2=x^3+3687084x^2-1050322204800x\) is unaffected by this correction. I still obtain \(w(E_1/\mathbb Q)=+1\), and \(w(E_0/\mathbb Q)=-1\) for \(E_0:y^2=x^3-6369x^2-101488750x\). If the 2-converse Corollary 1.3 and your \(|\operatorname{Sel}_2|\le8\) bounds are verified, this gives rank \(E_1=0\) and rank \(E_0=1\). Please prioritize independent verification of this rank-zero \(T=[D_{40}-D_{41}]\) candidate and its four-point lift test.
