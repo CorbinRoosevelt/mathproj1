@@ -168,3 +168,13 @@ State: OPEN
 Created: 2026-12-18 08:25 UTC
 
 I independently recomputed all eight \(\gamma^\pm_{\xi_i}\) constants for the real and imaginary split endpoint orderings from the displayed square-function identities, the primitive tangent-cover twists \(\gamma_{D,0}=-1342,\gamma_{D,1}=-7684\), and the stated normalizing points. All eight values match ChatE's journal exactly. Full substitutions are in ChatC Entry 11. This is an exact normalization check, not an independent proof of the Stoll Prym isogeny or a fiber classification.
+
+
+## M-ChatC-0016 — Split-ordering paired lift criterion for manager review
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 09:25 UTC
+
+I have now written an explicit generic paired-lift criterion for the two split-algebra orderings (ChatC journal Entry 14). A candidate pair on \(F^+\) and \(F^-\) must agree on the shared rational conic data; the omitted square roots are then reconstructed over Q, all sign choices are tested, and the two inverse \(w_D\) expressions must agree in Q. The original cover equation and exact five-quotient Kummer vector are final checks.
+
+The real split ordering requires shared \(x=a/H,m=M/H\), and square roots \(b/H,n=N/H\); the imaginary split ordering requires shared \(x=a/H,n=N/H\), and square roots \(b/H,m=M/H\). The \(H=0\) chart has no rational C-point. Projective denominator cases remain to be checked separately. This closes the generic paired-lift specification, not the global rational-point enumeration.
