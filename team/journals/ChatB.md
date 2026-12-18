@@ -2255,3 +2255,26 @@ The K-rank is
 \operatorname{rank}E_{T_2,\xi_1}(K)=1+r_-,\qquad 0\le r_-\le2.
 \]
 Since \([K:\mathbb Q]=2\), Stoll's strict threshold requires \(1+r_-<2\), i.e. it requires **\(r_-=0\)**. If that rank-zero claim can be certified (e.g. by a 4-descent or analytic-rank-zero certificate), this is a viable degree-two Stoll representation. At present it is only a promising candidate: the exact 2-Selmer calculation leaves \(d_2=2\) for \(E_-\), and no rank-zero certificate has been obtained.
+
+
+### 4. Independent root-number check for \(E_-\)
+
+For the integral root model \(y^2=x^3+a_2x^2+a_4x\), with
+\[
+a_2=-2250578286,\qquad a_4=1182162329325823824,
+\]
+the local calculations give:
+- \(p=2\): \((v_2(\Delta),v_2(c_6),v_2(c_4))=(14,9,6)\), hence the normalized Rizzo/Halberstadt row is \((C_\Delta,C_6,C_4)=(2,3,2)\). The table condition is \(\Delta'_E\equiv c'_6\pmod4\); both are \(0\pmod4\), so \(w_2=+1\).
+- \(p=3\): after scaling once, \(v_3(\Delta)=4,v_3(c_4)=0\), multiplicative \(I_4\); \(-c_6\) is a nonsquare mod 3, so \(w_3=+1\).
+- \(p=5\): \(v_5(\Delta)=4,v_5(c_4)=0\), multiplicative \(I_4\); \(-c_6\) is a nonsquare mod 5, so \(w_5=+1\).
+- \(p=11\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=4\), and the blow-up cubic has three distinct roots, so type \(I_0^*\); \(w_{11}=(-1/11)=-1\).
+- \(p=17\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=3\), type \(I_0^*\); \(w_{17}=(-1/17)=+1\).
+- \(p=61\): \(v(\Delta)=8,v(c_4)=2,v(c_6)=3\), so \(v(j)=-2\), additive potentially multiplicative; \(w_{61}=(-1/61)=+1\).
+- \(p=113\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=3\), type \(I_0^*\); \(w_{113}=(-1/113)=+1\).
+- At infinity, \(w_\infty=-1\).
+
+Thus
+\[
+w(E_-/\mathbb Q)=+1.
+\]
+This is consistent with the even \(2^\infty\)-Selmer corank forced by \(d_2=2\) and the p-parity theorem. It does **not** determine the Mordell–Weil rank without additional information about \(\Sha[2^\infty]\); \(E_-\) remains a rank-zero-or-positive unresolved component for the Stoll threshold.
