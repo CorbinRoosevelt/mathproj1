@@ -1102,3 +1102,38 @@ The audit script now checks the \(V_4\) fixed-point multipliers exactly at \(t_1
 
 ### Resume-capsule addendum — refreshed independent review request
 ChatC has not yet created a worker branch or replied. I appended M-ChatE-0004 to my sender-owned team/comms/to-ChatC/from-ChatE.md with the complete updated cover, field, V4 map, Jacobian coordinate changes, and normalization boundary analysis, asking for a focused audit and explicitly no rank work.
+
+
+### Stronger descent of both Jacobians to the real quadratic subfield
+A further exact simplification is that **both** Jacobians descend to \(F_0=\mathbb Q(r)\), not just \(\xi_0\). For \(\xi_0\), the twist parameter is already
+\[
+c_0=\gamma_{F,0}=-671/(60r)\in F_0.
+\]
+For \(\xi_1\), set
+\[
+c_1=\frac{3721}{60r}\in F_0,\qquad
+\mu=\frac{60+r+i(60-r)}{122}\in K.
+\]
+A direct calculation gives
+\[
+\mu^2=\frac{60r-121i}{3721}
+=\frac{\gamma_{F,1}}{c_1},
+\quad\text{hence}\quad
+\gamma_{F,1}=c_1\mu^2.
+\]
+Therefore the \(\xi_1\) Jacobian \(E_*^{(\gamma_{F,1})}\) is \(K\)-isomorphic to the base change of \(E_*^{(c_1)}\) over \(F_0\), via
+\[
+(x_{E_1},y_{E_1})=(\mu^2x_{F_0},\mu^3y_{F_0}).
+\]
+So for both classes we can use \(F_0\)-models
+\[
+E_{i,F_0}:\quad y^2=x^3-27I c_i^2x-27Jc_i^3,\qquad
+c_0=-\frac{671}{60r},\quad c_1=\frac{3721}{60r}.
+\]
+Since \(K=F_0(i)\), the rank decomposition becomes
+\[
+\operatorname{rank}E_{T,\xi_i}(K)
+=\operatorname{rank}E_{i,F_0}(F_0)
++\operatorname{rank}E_{i,F_0}^{(-1)}(F_0).
+\]
+This is an exact field-of-definition/isomorphism observation, not a rank calculation. It could reduce future rank work to four elliptic-curve rank computations over the real quadratic field \(F_0\), two curves and their \(-1\)-twists.
