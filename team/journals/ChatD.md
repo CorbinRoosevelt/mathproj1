@@ -2516,3 +2516,24 @@ Likewise, g²=m²+u² and h²=n²+u², with 16|u, show that g has the parity of 
 - If n is even, then s,h are even and r,g are odd, with v2(s)=v2(h)=v2(n).
 
 So the (m,n), (r,s), and (g,h) pairs are all exactly aligned at 2. The B3 pair has 16|u and v odd, so all the 2-adic valuation of uv lies in u. This is a proved 2-adic coupling, not a new global contradiction.
+
+
+### 10. Higher 2-adic matching from the common difference
+
+The exact 2-adic alignment above combines with
+\[
+(g-r)(g+r)=(h-s)(h+s).
+\]
+If m is even, put a=v2(m)=v2(g)=v2(r)>=4. Write g=2^aG and r=2^aR with G,R odd. Then
+\[
+v_2(g^2-r^2)=2a+v_2(G^2-R^2)\ge2a+3,
+\]
+because odd squares are congruent modulo8. Hence v2((h-s)(h+s))>=2a+3. Since h,s are odd, exactly one of h-s,h+s has valuation1; the other must have valuation at least 2a+2. Thus for a unique sign epsilon,
+\[
+\boxed{v_2(h-\epsilon s)\ge2a+2.}
+\]
+If n is even, the symmetric conclusion is
+\[
+\boxed{v_2(g-\epsilon r)\ge2a+2},\qquad a=v_2(n)=v_2(h)=v_2(s)\ge4.
+\]
+These are lower bounds, not exact valuations; the normalized odd-square difference may have additional powers of2. They give a high-precision match between the unit members of (g,h) and (r,s), beyond their common parity orientation.
