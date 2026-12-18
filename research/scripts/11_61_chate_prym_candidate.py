@@ -10,7 +10,8 @@ Pure Python standard library only.  This checks:
 * the V4 quotient transformation identities;
 * the explicit quartic-to-Weierstrass maps and scalings for both twists;
 * known-orbit rational lifts and local normalization at the P0 tangent divisor;
-* the two additional F(K) points with rational ECC parameters.
+* the two additional F(K) points with rational ECC parameters;
+* boundary limits of the D-to-F map at P0* and P1*.
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
