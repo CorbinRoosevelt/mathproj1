@@ -2087,3 +2087,12 @@ Thus Q61 has no rational point, contradicting the point forced by the assumed br
 in the remaining (11\mid b,d=1) branch. The 61-divisible alternative is consequently the only case: (Q=61Q_1, S=61S_1), (P^2+(121Q_1)^2=S_1^2), and (rs=11mn/61).
 
 This proof uses the ratio/product identities, not the invalid D21–D27 route. The local mod-64 audit is in `research/scripts/chatd_11b_d1_61_notQ_mod64.py`.
+
+
+### Reproducibility for the (61\nmid Q) obstruction
+Executed `research/scripts/chatd_11b_d1_61_notQ_mod64.py` with Python 3. It checks all primitive parity classes modulo64 and reports:
+```
+no primitive (W,V) modulo 64 gives a square right-hand side
+parity cases checked: {'odd-even': 1024, 'even-odd': 1024, 'odd-odd': 1024}
+```
+The script is a finite audit of the mod-64 proof, not a substitute for the parity argument.
