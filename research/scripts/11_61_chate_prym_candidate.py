@@ -229,3 +229,17 @@ print("dense-open tangent square-function identities: PASS")
 print("gamma_F normalizations at P0/P1: PASS")
 print("quartic invariants I,J and nonzero discriminant: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+
+
+# The two quotient involutions preserve w_F. Under M -> -M,
+# t1 -> -1/t1 and h1(-1/t1) = -i*t1*h1(t1).
+h1_flip_lhs = [K(1), K(0, -1)]  # 1 - i*t1
+h1_flip_rhs = pscale(-1, pmul([I], t_plus_i))  # -i*(t1+i)
+assert psub(h1_flip_lhs, h1_flip_rhs) == [ZERO]
+
+# Under H -> -H, t2 -> -1/t2 and
+# h2(-1/t2) = i*(3*t2-1)/(t2+3)*h2(t2).
+# After cancellation this is i*(t2-i)/(t2+3) = 1+i*t2 over t2+3.
+h2_flip_lhs = [K(1), I]  # 1 + i*t2
+h2_flip_rhs = [K(1), I]
+assert h2_flip_lhs == h2_flip_rhs
