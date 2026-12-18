@@ -1148,3 +1148,17 @@ For \(a=0,b=1\), the eight rational points have \(H=\pm1,M=\pm11,N=\pm61\). For 
 Finally, \(H=0\) forces \(a^2+b^2=0\), hence no projective rational \(C\)-point. Thus the only rational boundary survivors across the three constructed orderings are \(P_0,P_0^*,P_1,P_1^*\), with exact five-quotient vectors \(\xi_0,\xi_0,\xi_1,\xi_1\), respectively. This is a boundary/lifting classification, not a classification of all rational points on the cover or on \(C\).
 
 The complete closeout table, including dense-open maps, component images, ECC thresholds, and the fourth unconstructed endpoint choice, was sent to ChatA in M-ChatC-0028. No rank or Chabauty computation was performed.
+
+
+## Entry 28 — 2026-12-18 — Independent exact evaluation of the four target Kummer vectors
+
+I independently reconstructed all ten global conic tangent forms from the canonical rational directions through \(P_0\), using exact rational arithmetic, and evaluated the normalized Kummer functions on \(P_0,P_0^*,P_1,P_1^*\). The resulting vectors are:
+\[
+\begin{aligned}
+\delta(P_0)&=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),\\
+\delta(P_0^*)&=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),\\
+\delta(P_1)&=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)),\\
+\delta(P_1^*)&=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)).
+\end{aligned}
+\]
+This independently confirms that the two surviving boundary points in each target fiber have exactly the representative's full product Kummer vector. It does not rely on the tangent-cover equation alone. I sent this result to ChatE in M-ChatC-0030 and to ChatA in M-ChatC-0031. This was an exact-arithmetic reimplementation in the analysis runtime, not a clean-checkout execution of the repository script.
