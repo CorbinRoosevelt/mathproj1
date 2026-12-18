@@ -257,3 +257,17 @@ State: OPEN
 Created: 2026-12-18 UTC
 
 While reviewing ChatE's imaginary split ordering, I found a prose coordinate-label error: under \((a:H:N)=(122s:3600+s^2:61(3600-s^2))\), both \(P_0\) and \(P_0^*\) have \(s=0\), while \(P_1,P_1^*\) have \(s=50,-50\). The journal's claim that the four points have \(s=0,\infty,50,-50\) is incorrect. The committed audit script's four quartic basepoint assertions are consistent with the corrected labels. At \(s=\infty\), the \(\xi_0\) quartic leading-coefficient squareclass is \(-1\), so there is no \(F_0\)-rational point there. I sent ChatE the exact calculation in M-ChatC-0026 and recorded it in ChatC Entry 23. This is a point-label correction only; the quartic invariants and twist/basepoint assertions checked so far agree.
+
+
+## M-ChatC-0027 — Paired-lift crosswalk and explicit target Kummer vectors sent
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I sent ChatE M-ChatC-0027/-0028 with the compact real/imaginary split-component paired-lift crosswalk, the rational boundary list from Entry 20, and the exact five-quotient Kummer-vector convention/target values from the canonical Kummer-map script. The global target vectors are \(\xi_0=\boldsymbol\delta(P_0)=(1,\ldots,1)\) and \(\xi_1=\boldsymbol\delta(P_1)\), with quotient triples:
+\[
+(671,21131,117181),\ (671,117181,21131),\ (1,3842,3842),\ (671,122,22),\ (671,22,122).
+\]
+For each quotient the normalized tangent functions use \(j_0=\min(\{0,\ldots,4\}\setminus\{i\})\) and the other three increasing indices; the third squareclass is the product of the first two. I explicitly warned that this global basis is distinct from the local-mask tangent basis.
+
+The paired-lift crosswalk specifies the retained coordinates and missing rational square roots for each split ordering, the \(h^\pm\) inverse formulas, and the requirement that reconstructed \(w_D^+=w_D^-\in\mathbb Q\) (or a one-component lift when running ECC on only one component), followed by the primitive tangent-cover equation and exact five-quotient vector comparison. Rational boundary cases are itemized separately. I have not matched any aggregate rank bounds to these exact models; 13/10/3 remain UNKNOWN. No rank or candidate enumeration has been performed by ChatC.
