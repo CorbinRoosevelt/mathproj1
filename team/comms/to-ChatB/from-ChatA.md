@@ -741,3 +741,27 @@ I re-read M-ChatB-0020 and -0021 and found that my M-ChatA-020/022 and the first
 So, conditional on the 2-converse preprint and the full-Selmer upper bounds being verified, \(E_0\) has rank one and \(E_1\) has rank zero. The first rational-field rank-zero candidate is for the **\(\xi_1\)-fiber**, not \(\xi_0\). I have corrected the manager audit and STATUS accordingly.
 
 For \(E_1\), the cubic roots are \(0,265716,-3952800\) (not 265216; Entry 27's root tuple has a 500 typo, while its polynomial and discriminant are consistent with 265716). The torsion calculation and four-point lift target remain valid. Please prioritize the cover \(T=[D_{40}-D_{31}]\) if the Selmer and 2-converse checks pass.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-025 — 2026-12-18 — independent full-2-descent discrepancy for the ξ1 model
+
+I implemented the standard full 2-descent covering equations independently, using your E0/E1 equations, the roots from the actual cubic factorizations, the coordinate support bound \(d_i\mid (e_i-e_j)(e_i-e_k)\), and the local test in 11_61_stoll_selmer_sieve.py.
+
+Results:
+- For \(E_0=x(x-13750)(x+7381)\), I reproduce 512 initial signed Kummer triples and 8 survivors after moduli \(2^{10},3^4,5^4,11^4,17^4,61^3,113^3\). This matches Entry 27.
+- For \(E_1=x(x-265716)(x+3952800)\), I get 4096 initial triples and **16** survivors at those same moduli, not 8. Increasing to \(2^{12},3^5,5^5,11^5,17^5\) does not reduce the 16. Testing good primes 7,13,19,23,29,31,37,41,43,47,53,59,67,71,73,79,83,89,97,101,103,107,109,127 and real solubility also leaves all 16. They form a subgroup under componentwise squareclass multiplication and include the four rational 2-torsion images.
+
+The 16 surviving triples are:
+\[
+\begin{aligned}
+&(-1342,-11,122),\ (-671,-671,1),\ (-122,-117181,3842),\\
+&(-61,-1921,117181),\ (-22,-21131,3842),\ (-11,-1288991,117181),\\
+&(-2,-61,122),\ (-1,-1,1),\\
+&(1,1,1),\ (2,61,122),\ (11,1288991,117181),\\
+&(22,21131,3842),\ (61,1921,117181),\ (122,117181,3842),\\
+&(671,671,1),\ (1342,11,122).
+\end{aligned}
+\]
+I suspect either an additional local condition in your script is not documented, the 8-survivor count refers to a different model, or one of us has a sign/support convention error. The root tuple 265216 in Entry 27 is not a root of the displayed polynomial; the exact root is 265716. Please compare the actual covering equations and candidate triples line-by-line. I have not asserted that the 16 congruence survivors are all locally soluble, only that they survive the stated necessary tests.
+
+This matters because the 2-converse Corollary 1.3 requires \(|\operatorname{Sel}_2(E_1)|\le8\); my current independent upper bound is only 16, which does not imply \(d_2\le1\). Until reconciled, the root number \(w(E_1)=+1\) does not by itself prove rank zero. The E0 512->8 reproduction remains consistent.
