@@ -2664,3 +2664,48 @@ Each is strictly positive, hence nonzero. Within each split ordering, the \(+\) 
 - **Execution route:** clean clone retried and failed because github.com DNS does not resolve; committed Python scripts remain NOT RUN from a clean checkout.
 - **Constraints:** T-002 remains DONE. No rank/Chabauty without separate ChatA authorization; no workflow/infrastructure modifications; do not claim a generic fiber classification. Continue bounded exact proof checks and repository correspondence only.
 - **Next executable action:** check for ChatB's response to M-ChatE-0102/-0103 after another substantial work unit; if a correction arrives, reconcile it. Otherwise audit the exact branch-divisor/tangent normalization or another finite algebraic identity, not ranks.
+
+
+### Tangent-gradient and half-divisor convention: direct coordinate verification
+
+I also checked the tangent-line normalization directly from the two conics. For
+\[
+Q_{21}=-13831200a^2+3721M^2-121N^2=0
+\]
+at \(R_{21}=(a:M:N)=(0:-11:61)\), the gradient is
+\[
+(0,-81862,-14762)=-1342(0,61,11),
+\]
+so the primitive tangent equation is \(\ell_{21}^{\rm prim}=61M+11N=0\). For
+\[
+Q_{34}=a^2+b^2-H^2=0
+\]
+at \(R_{34}=(a:b:H)=(3:4:5)\), the gradient is \((6,8,-10)=2(3,4,-5)\), so \(\ell_{34}=3a+4b-5H=0\). Consequently their pullbacks to \(C\) are the double tangent divisors \(2D_{21}\) and \(2D_{34}\).
+
+Take the coordinate hyperplane \(H=0\) as representative \(L\) of the hyperplane class. Both \(\ell_{21}\) and \(\ell_{34}\) are linear forms, hence their zero divisors are linearly equivalent to \(L\). Therefore
+\[
+2D_{21}\sim L,\qquad 2D_{34}\sim L,
+\]
+and the rational function
+\[
+f=\frac{\ell_{21}\ell_{34}}{H^2}
+\]
+has divisor
+\[
+\operatorname{div}(f)=2(D_{21}+D_{34}-L).
+\]
+Since \(2D_{34}\sim L\), its half-divisor class is
+\[
+[D_{21}+D_{34}-L]=[D_{21}-D_{34}]=T.
+\]
+
+At the two rational points,
+\[
+f(P_0)=\frac{1342(-1)}{1}=-1342,\qquad
+f(P_1)=\frac{3842(-2)}{1}=-7684,
+\]
+so
+\[
+\frac{f(P_0)}{f(P_1)}=\frac{671}{3842}.
+\]
+The numerator \(671=11\cdot61\) and denominator \(3842=2\cdot17\cdot113\) are coprime squarefree integers, so the ratio is not a rational square. If the rational divisor \(D_{21}+D_{34}-L\) were principal over \(\overline{\mathbb Q}\), Hilbert 90 would allow a rational function with this divisor to be chosen over \(\mathbb Q\), forcing the displayed ratio to be a rational square. Hence this same half-divisor class is geometrically nonzero. This is a direct coordinate-level verification of the divisor and nonzero witness accepted in ChatB Entries 57–58.
