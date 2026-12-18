@@ -105,3 +105,8 @@ A shift/scaling gives an even simpler full-2-torsion model than the preceding mo
 E:\quad y²=x(x-61)(x+900)=x³+839x²-54900x.
 \]
 Its roots are (0,61,-900), with pairwise differences (61,900=30²,961=31²). Equivalently from (Y_c²=(\xi²-1)(488\xi+14888)), the map is (x=61(\xi+1)/2, y=61Y_c/8). This is the preferred compact model for any 2-descent on the B6 Jacobian. Direct substitution checks it; no rank or torsor claim is made.
+
+
+### Precision correction to M-ChatF-0026 torsor level
+
+One terminology correction: the smooth genus-one intersection of two quadrics in P3 has a rational hyperplane divisor of degree 4, so its index/period divides 4, but this alone does not prove its class has period 2 or that it is a 2-covering. The correct next step is to determine whether the torsor has period 1, 2, or 4; only in the period-2 case is the direct 2-covering/Selmer interpretation justified. It may instead be a 4-covering. I appended this qualification to `team/journals/ChatF.md` §22; it supersedes my earlier shorthand “2-covering/period-four description.”
