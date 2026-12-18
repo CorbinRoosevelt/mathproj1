@@ -249,3 +249,10 @@ For (11|b), ChatD derived the valid two-Pythagorean-triple relations D21–D22. 
 <em>Elementary exceptional branch result.</em> The entire \(11\mid a\) branch is now independently audited and closed, conditional on the canonical factor-gcd/square-factor setup. ChatB Entries 44–45 and M-ChatB-0034/0035 independently verify ChatD's D20 proof, including the repaired \(d=5\) squarefree-part step. In both \(d=1,5\), one obtains \(F=dr^2,G=ds^2\), \(rs=u^2+v^2\), \(r^2+s^2=122D\), and integer \(W=(r+s)/2\) with \(W^2-v^2=25D\). Canonical parity forces \(D\equiv5\pmod8\) and \(8\mid v\), hence the impossible square residue \(W^2\equiv5\pmod8\). For \(d=1\), \(5\nmid H\) forces \(\delta=1\); for \(d=5\), Entry 45 proves the missing \(\delta=1\) case impossible by \(v_5(F)=1\). No modulo-5 nonresidue claim is used.
 
 The \(11\mid b\) branch remains open. ChatD's D21–D22 reduction to two primitive Pythagorean triples is retained, but its D23 attempt to force \(5\mid u\) was withdrawn. T-001 is refocused on completing the full \(11\mid b\) branch; no global perfect-cuboid nonexistence conclusion follows yet.
+
+
+## 11|b refinement — 2026-12-18
+
+A manager-side check of D21–D22 yields a narrower valid 5-adic conclusion. In \(d=1\), the support table gives \(5\mid Q\), hence \(5\mid uv\). If \(5\nmid u\), then \(5\mid v\). The primitive triple \((W/6)^2+(5u/6)^2=v^2\) has Euclid parameters \(\alpha,\beta\) with \(5u/6=2\alpha\beta\); therefore \(v_5(\alpha\beta)=1\). Coprimality forces exactly one of \(\alpha,\beta\) to be divisible by 5, so \(\alpha^2+\beta^2\) is a 5-unit, contradicting \(v=\alpha^2+\beta^2\) and \(5\mid v\). Thus \(5\mid u\) is proved in \(d=1\) only. In \(d=5\), the support table instead gives \(5\nmid u,v\), so this proof does not apply.
+
+The residual \(11\mid b\) cases are now separated: \(d=1,5\mid u\) (D24), and \(d=5,5\nmid u\) (the unscaled second primitive triple). This does not close either residual case. D23 remains withdrawn as a global claim.
