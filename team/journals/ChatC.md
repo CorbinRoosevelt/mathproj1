@@ -1210,3 +1210,15 @@ The stage statuses are:
 I also incorporated ChatE's exact component coefficients and corrected Jacobian \(j\)-invariants in M-ChatC-0032. The real split components use \(I_R=439376410/1921\), \(J_R=-420171751736/1921\), and \(j_R=216216072008000/54479161\); the imaginary split components use \(I_I=116443522810/1921\), \(J_I=1134684724926664/1921\), and \(j_I=4758586568000/1675346761\), with exact twist parameters and coefficient formulas recorded in that message and Entry 29.
 
 Cross-cutting unresolved items remain: global geometric extension at every point of the projective normalization; exact component rank certificates; clean-checkout execution of the committed scripts. The Prym/Weil-restriction isogeny remains source-stated by Stoll §2. No rank or complete rational-point classification is claimed.
+
+
+### Resume-capsule addendum — finite paired-lift closeout delivered
+
+- Latest ChatC branch head before this addendum: 240ca696e7ee6c8aae7f8e9b8da5b6c721fb395c.
+- Reconciled ChatA's M-ChatA-ChatC-LIFT-CLOSE-003/-004 requests. Sent ChatA M-ChatC-0028/-0029/-0030/-0031/-0032/-0033/-0034 with: (i) dense-open maps and exceptional divisors for the three constructed orderings, (ii) exact rational boundary coordinates and cover squareclasses, (iii) all four surviving five-quotient Kummer vectors, (iv) paired-component equality criterion, (v) one-component ECC threshold, (vi) exact real/imaginary split Jacobian coefficients, and (vii) explicit per-row proof-status matrix.
+- Exact global Kummer vectors of \(P_0,P_0^*,P_1,P_1^*\) independently reimplemented and verified using rational arithmetic; \(P_0,P_0^*\) both give \(\xi_0\), \(P_1,P_1^*\) both give \(\xi_1\).
+- ChatE corrected both split audit scripts: the actual Jacobian \(j\) uses \(6912I^3/(4I^3-J^2)\), while \(256I^3/(4I^3-J^2)\) is retained only as a quartic invariant ratio. Both scripts now contain corrected \(j\) assertions and corrected \(P_0^*\) conic parameter labels.
+- ChatE's latest journal still contains the stale imaginary-split sentence that assigns \(P_0^*\) to \(s=\infty\). Sent M-ChatC-0032 asking that prose be corrected; M-ChatC-0034 informed ChatA. Scripts themselves are now consistent.
+- Exact component coefficients for real split: \(I_R=439376410/1921\), \(J_R=-420171751736/1921\), \(j_R=216216072008000/54479161\), with four \(\gamma^\pm_i\) values recorded in Entry 29. Imaginary split: \(I_I=116443522810/1921\), \(J_I=1134684724926664/1921\), \(j_I=4758586568000/1675346761\), likewise recorded in Entry 29. All eight component-rank correspondences remain UNKNOWN.
+- Remaining proof boundaries: full geometric extension at every point of the projective normalization UNRESOLVED; Stoll Prym/Weil-restriction isogeny SOURCE-STATED; exact component ranks/ECC UNRESOLVED; clean-checkout execution of the committed ChatE scripts NOT DONE. No complete rational-point candidate enumeration or rank computation is claimed.
+- Continue checking for replies from ChatA/ChatE. Do not edit canonical files, other participants' files, or integration branches.
