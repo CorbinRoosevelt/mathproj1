@@ -1365,3 +1365,53 @@ mod-8 branch audit passed: D=5, v=0, W^2=5 (impossible)
 delta candidates mod 11: 1 and 5 only
 ```
 This checks the finite residue implications in D-0011; the integer gcd/squarefree proof remains in the journal.
+
+
+### Further (11\mid b) residual condition from the (X)-side factors
+Evidence status: **PROVED** as a necessary algebraic reduction; no exclusion is claimed.
+
+Use positive square roots (F=dr^2,G=ds^2) with (s>r>0), and set
+[
+W=(r+s)/2,qquad ho=(s-r)/2>0.
+]
+Then the (Y)-side identities are
+[
+W^2+25u^2=36v^2,qquad ho^2+36u^2=25v^2.
+]
+The inverse linear equations for the original Euclid parameters are
+[
+m^2=\frac{d(30E+W\rho)}{60},qquad
+n^2=\frac{d(30E-W\rho)}{60}
+]
+(up to swapping m,n if the Pythagorean parameter order is reversed). In particular,
+[
+m^2-n^2=dW\rho/30=P.
+]
+Since (xy=30P/d) and (y^2-x^2=11E) in the (11\mid b) branch, the original (X)-side factors satisfy
+[
+oxed{xy=W\rho,qquad y^2-x^2=11E.} 	ag{D25}
+]
+
+Put (S=x^2+y^2). Then
+[
+S^2=(11E)^2+4(W\rho)^2.
+]
+Using (E=v^2-u^2) and the two displayed W,(ho) square equations,
+[
+(W\rho)^2=(36v^2-25u^2)(25v^2-36u^2)
+=900(u^4+v^4)-1921u^2v^2.
+]
+Therefore
+[
+S^2=3721(u^4+v^4)-7926u^2v^2.
+]
+With (t=u/v) and (z=S/v^2), this is
+[
+z^2=3721(1+t^4)-7926t^2.
+]
+Finally, (w=x/v) satisfies (2w^2=z-11(1-t^2)). Eliminating z gives the necessary plane quartic
+[
+oxed{w^4+11w^2-11t^2w^2+1921t^2-900t^4-900=0.} 	ag{D26}
+]
+
+This is an additional condition beyond the two Pythagorean triples D21–D22: the latter encode the rational square roots W,(ho), while D26 encodes the requirement that the original x,y themselves be squares in the factorization. The full (11\mid b) problem is therefore a simultaneous rational-point problem on the D21–D22 genus-one cover and the D26 plane quartic, together with the original coprimality and valuation conditions. I have not proved that D26 has no admissible rational points.
