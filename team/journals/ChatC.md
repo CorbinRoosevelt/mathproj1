@@ -276,3 +276,54 @@ Their global product-Kummer vectors split into exactly two pairs:
 These are the two distinct nonzero generators of \(H_1\simeq(\mathbb Z/2)^2\); neither is the identity class \(\delta(P_0)\). Thus the four points on \(\ell_{21}=0\) are indeed outside the exact \(\xi_0=\delta(P_0)\) fiber, consistent with Stoll's forward lifting theorem and with the nonsquare normalization coefficients from Entry 4. This resolves the exact-class ambiguity I had left open in M-ChatC-0005.
 
 The Kummer vectors were computed by an independent implementation of the tangent-function ratio formula, using the same ten rational tangent directions listed in `GLOBAL_DIRECTIONS` but not executing the committed script. This is an independent arithmetic spot-check; the committed script execution status remains NOT VERIFIED.
+
+
+## Entry 6 — 2026-12-18 06:30 UTC — Independent reimplementation of the Kummer-superset sieve
+
+I completed an independent Python reimplementation of the arithmetic core of `11_61_stoll_selmer_sieve.py` and `11_61_kummer_maps.py`. This was not an execution of either committed file: I separately transcribed the exact rational conic/tangent formulas, squareclass arithmetic, covering congruences, and finite-field point enumeration into the local Python analysis kernel. The implementation used exact `Fraction` arithmetic and explicit finite-field enumeration.
+
+**Exact inputs**
+- Quotient root triples:
+  - `E0=(0,435600,-13395600)`
+  - `E2=(0,-3721^2,-121^2)`
+  - `E3=(0,-121,-3721)`
+- Candidate support primes were recomputed from the three products \(g_i=(e_i-e_j)(e_i-e_k)\).
+- Congruence exponents were \(n_2=8\), \(n_3=n_5=n_{11}=4\), and \(n_{17}=n_{61}=n_{113}=3\).
+- The covering equations tested were \(d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2\) and \(d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2\).
+
+**Reproduced quotient supersets**
+\[
+E_0:4096\to16,\qquad E_2:512\to32,\qquad E_3:128\to8.
+\]
+The unique tangent-to-standard Kummer coordinate permutations were
+\[
+(2,1,0),\ (2,0,1),\ (0,1,2),\ (0,2,1),\ (0,1,2),
+\]
+and the five candidate set sizes were \(16,16,32,8,8\). Their product is \(524288\).
+
+**Independent local images**
+Using all points of \(C(\mathbb F_p)\) enumerated from \([a:b]\in\mathbb P^1(\mathbb F_p)\), and local tangent lines checked to be nonzero on every enumerated point, I obtained:
+\[
+\begin{array}{c|c|c}
+p & \#C(\mathbb F_p) & \#\delta_p(C(\mathbb F_p))\\ \hline
+7&16&8\\
+19&16&8\\
+23&32&12
+\end{array}
+\]
+The exact staged product intersection was
+\[
+524288\xrightarrow{p=7}4096
+\xrightarrow{p=19}32
+\xrightarrow{p=23}8.
+\]
+The final eight product triples agree exactly, as sets, with the eight product-Kummer vectors independently computed from the two known sign-orbits. This reproduces the key image-restriction claim, not merely the survivor cardinalities.
+
+**Proof audit**
+- The support restriction is the standard full-rational-2-torsion 2-descent fact: for \(E:y^2=\prod_i(x-e_i)\), each Kummer coordinate has squarefree support among primes dividing \((e_i-e_j)(e_i-e_k)\), and the product of the three coordinates is a square. Enumerating all supported triples is therefore exhaustive for rational Kummer images.
+- The two congruence charts cover primitive projective covering solutions because the exponents are all at least two: if \(p\mid z_0,z_1\), both right-hand terms and \(d_1z_1^2\) are divisible by \(p^2\); squarefreeness of \(d_2,d_3\) forces \(p\mid z_2,z_3\), contradicting primitivity.
+- The unit-square tests are exact: for odd p, unit squareness modulo \(p^n\) is equivalent to the Legendre condition modulo p; for p=2, the code uses the exact criteria modulo 2, 4, and 8.
+- At 7, 19, 23 the ten minors are nonzero, so reduction is good. The local tangent forms were checked to be units at every enumerated residue point. Normalizing their ratios at P0 cancels the local/global tangent constant, so their Legendre vectors are comparable.
+- The quotient Selmer sets omit some local conditions and all inter-quotient compatibility constraints. This can only enlarge them. The final local intersection is thus a safe necessary-condition superset.
+
+**Conclusion:** I found no logical flaw in the eight-class Kummer-image restriction. The proof boundary remains exactly as stated in the sieve note: it does not classify the fibers of the Kummer map and does not prove that the known sign-orbits exhaust \(C(\mathbb Q)\). The committed script execution status remains NOT VERIFIED; the above is an independent reimplementation with recorded inputs and outputs.
