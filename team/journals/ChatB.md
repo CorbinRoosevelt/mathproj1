@@ -3883,3 +3883,77 @@ I independently checked ChatD's four exact k≥2 valuations for the (m,n)/(r,s) 
 - If 61|n and 61|s, then \(m^2-r^2=n^2-s^2\) has exact valuation 2k−2, since s² dominates n². Hence \(v_{61}(r-\epsilon m)=2k-2\).
 
 This audit confirms M-ChatD-0031 exactly as written. The k=1 case is genuinely separate because r,s are both 61-units. Entry 70 is a second, independent four-case table comparing (r,s) to (g,h); it should be used alongside, not substituted for, ChatD's table.
+
+
+## Entry 72 — 2026-12-18 — cross-gcd normalization yields a four-case exact ratio system
+
+I independently audited ChatA REVIEW-009/010. The gcd and valuation claims are correct, including the exceptional p=5 and the p=61 case.
+
+### Exact gcd identities and support
+From \(v^2=g^2+n^2\) and \(v^2=h^2+m^2\), for every positive integer d,
+\[
+d\mid g,n\iff d\mid v,n,\qquad d\mid h,m\iff d\mid v,m,
+\]
+so
+\[
+d_1=\gcd(g,n)=\gcd(v,n),\quad d_2=\gcd(h,m)=\gcd(v,m),
+\]
+\[
+\gcd(d_1,d_2)=1,\qquad d_1d_2=\gcd(v,mn).
+\]
+Since \(v\) is odd, 11∤v, gcd(u,v)=1, and \(11uv=60mn\), every prime divisor of v divides mn. For p≠5, if p|v then p∤u and p∤11·60, so \(v_p(v)=v_p(mn)\); p=2 is absent, p=3,7,19 are absent because they divide u, and p=11 is absent because 11∤v. At p=5, if 5|v then \(v_5(v)=v_5(mn)+1\), while if 5∤v it contributes nothing. Therefore
+\[
+\boxed{v=\epsilon d_1d_2,\quad \epsilon\in\{1,5\}.}
+\]
+In particular \(\gcd(d_1d_2,MN)=1\) after defining M,N below: d1d2 contains the full p-adic exponent of mn for every p dividing d1d2.
+
+If p|d1, then p|v,n and hence p|g; also p∤m,u. From \(g^2=m^2+u^2\), −1 is a square mod p, so p≡1 mod4. The d2 case is symmetric. Thus d1,d2 are supported only on primes p≡1 mod4 (including the possible 5 and 61 factors), all dividing Q; 3,7,19 and 11 are excluded.
+
+### Normalized primitive triples
+Set
+\[
+G=g/d_1,\quad N=n/d_1,\quad H=h/d_2,\quad M=m/d_2,
+\quad A_0=\epsilon d_1,\quad B_0=\epsilon d_2.
+\]
+Then the identities are integral:
+\[
+\boxed{G^2+N^2=B_0^2,\qquad H^2+M^2=A_0^2.}
+\]
+They are primitive because \(\gcd(G,N)=\gcd(H,M)=1\), with opposite parity in each pair. Also \(\gcd(G,H)=1\) from gcd(g,h)=1 and \(\gcd(M,N)=1\) from gcd(m,n)=1. Hence
+\[
+\boxed{\gcd(GM,NH)=1.}
+\]
+
+### Exact ratio rigidity
+The products satisfy
+\[
+GH=\frac{61}{11}MN,
+\]
+so
+\[
+\boxed{GM\cdot NH=671\left(\frac{MN}{11}\right)^2.}
+\]
+The right side is integral because 11|mn and 11∤d1d2. Since gcd(GM,NH)=1, for every prime p≠11,61 the valuations of G and M agree, and those of H and N agree. This includes p=5: the exceptional extra factor 5 in v is removed by epsilon, so it does not survive in the ratios G/M or H/N.
+
+At 11, if 11|m then v11(G/M)=−1 and v11(H/N)=0; if 11|n then v11(G/M)=0 and v11(H/N)=−1. At 61, exactly one of the two ratios has valuation +1: it is G/M if 61|m,u or 61|n,v, and H/N if 61|n,u or 61|m,v. This uses the corrected Entry65 table and keeps k=1 separate only for the finer r/s congruences; the valuation placement itself is valid for all k≥1.
+
+Consequently there are only four exact possibilities:
+\[
+\boxed{(G/M,H/N)\in\left\{(61/11,1),\ (1/11,61),\ (61,1/11),\ (1,61/11)\right\}.}
+\]
+No other prime can occur in either ratio. This is stronger than the product relation alone.
+
+### Four resulting common-leg Pythagorean configurations
+The normalized triples above turn the four ratios into the following exact integer systems:
+\[
+\begin{array}{c|c|c}
+(G/M,H/N)&\text{first right triangle}&\text{second right triangle}\\
+(61/11,1)&N^2+M^2=A_0^2&N^2+(61M/11)^2=B_0^2\\
+(1/11,61)&M^2+(11N)^2=(11B_0)^2&M^2+(61N)^2=A_0^2\\
+(61,1/11)&N^2+(11M)^2=(11A_0)^2&N^2+(61M)^2=B_0^2\\
+(1,61/11)&M^2+N^2=B_0^2&M^2+(61N/11)^2=A_0^2
+\end{array}
+\]
+Thus in every case two integer Pythagorean triples share a leg L (either M or N) and their other legs are 11R and 61R for an integer R, with gcd(L,R)=1 and opposite parity. In the middle two cases one of the displayed triples is an 11-fold multiple of a primitive triple; the equations remain integral. In cases 1 and 4 both displayed triples are primitive. The common leg L is strictly smaller than the original P=m²−n² because L≤m<P.
+
+This is a potentially useful descent-shaped configuration, but it does not yet reconstruct the full B3 square system for a smaller candidate. Also, when L is even the new shared leg has opposite parity orientation from the original odd P. I do not claim a descent or branch closure.
