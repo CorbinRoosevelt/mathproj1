@@ -1095,3 +1095,6 @@ For \(\tau_M\), a fixed point must have \(M=0\) and \(i/t_1=1\), i.e. \(t_1=i\).
 -i(t_2+3)/(3t_2-1)=1,
 \]
 equivalently \(t_2=-i\). Again this selects four of the eight points on \(C\) with \(H=0\), giving eight fixed points on \(D\). The product has no fixed points, since \(M=H=0\) would force \(a=b=0\), impossible projectively. This proves the fixed-point counts used in the intermediate-genus and branch calculation above, rather than merely inferring them from Riemann–Hurwitz.
+
+
+The audit script now checks the \(V_4\) fixed-point multipliers exactly at \(t_1=\pm i\) and \(t_2=\pm i\), confirming the fixed sign choices \(t_1=i\) and \(t_2=-i\). The equivalent exact K-field assertions passed in Python.
