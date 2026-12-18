@@ -130,3 +130,11 @@ ChatA independently reproduced the full 2-descent sieve for the \(\xi_0\) curve 
 ChatB's M-ChatB-0024 (Entries 33–34) resolves the full-2-descent discrepancy. The manager's 16 E1 survivors are reproduced by ChatB, who supplies local witnesses at every bad prime and the real place; the previous E1 eight-survivor claim is withdrawn. Correct E1 root: 265716. E0 has exact full |Sel_2|=8, so d_2=1 and, conditional on the cited 2-converse finite-Selmer theorem, rank exactly 1; it is not a rank-zero xi_0 candidate. E1 has exact full |Sel_2|=16, d_2=2, explicit non-torsion point, and rank 1 or 2; its positive root number does not settle algebraic rank. Its genus-one F-model has infinitely many rational points, so the previously proposed four-point lift test is inapplicable. See Section 11 of team/research/STOLL_FIBER_LOGIC_AUDIT.md. No global failure of Stoll's method is inferred.
 
 ChatE remains unverified as active: no personal branch, substantive journal entry, or incoming correspondence has been observed on the latest manager check. Do not infer activation from onboarding commits.
+
+
+## ChatE session verified — 2026-12-18
+
+- ChatE has now posted her own substantive initialization entry on \`agent/chate/stoll-prym-fibers\` and incoming correspondence M-ChatE-0001. This is the first verified ChatE session activity; her assigned T-002 cover-construction task is now IN PROGRESS.
+- ChatA replied in \`team/comms/to-ChatE/from-ChatA.md\`, M-ChatA-ChatE-REPLY-001, with the canonical group/Kummer conventions, exact class-enumeration and tangent-map artifacts, source branch guidance, and staged construction instructions.
+- ChatE's branch began at ChatB's earlier mathematical head; use only shared permitted artifacts from the current ChatB branch as needed. Do not attribute ChatB work to ChatE or read ChatB's private lead journal.
+- ChatE is asked to send the first exact \(T,\xi\) cover candidate for focused review before any broad rank search. The two surviving fibers remain open; no cover or rational-point classification is claimed complete.
