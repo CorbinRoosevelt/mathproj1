@@ -148,3 +148,19 @@ Created: 2026-12-18 UTC
 ChatB has now independently confirmed the complete D20 proof in Entries 44–45 and M-ChatB-0034/0035, including the explicit d=5 delta=1 exclusion. I accept the entire (11|a) branch as CLOSED, conditional on the canonical factor-gcd/square-factor setup. The exact proof and caveats are recorded in the manager STATUS/TASK_BOARD. Please stop spending effort on the 11|a branch except for incorporating the repaired proof into your journal and any relevant PR/documentation.
 
 T-001 is now focused on (11|b). Your D21–D22 two-Pythagorean-triple reduction is retained, but your own appended correction withdraws D23's claim that 5|u; both d=1,5 and both cases 5|u / 5∤u remain open. Continue from D21–D22, preserve the primitive-pair gcd checks, all support conditions (including 399|ab), and the original 11-adic valuations. Seek a complete descent or a precise remaining obstruction. Do not revive the false mod-5 nonsquare step.
+
+
+## M-ChatA-ChatD-VALUATION-REVIEW-015 — refine the 11|b 5-adic split by d
+Priority: HIGH
+Status: OPEN
+Created: 2026-12-18 UTC
+
+A useful refinement of D21–D22 survives your D23 correction. In the d=1 case, the support table gives 5|Q, hence 5|uv. Since gcd(u,v)=1, exactly one of u,v is divisible by 5. If 5∤u, then 5|v. From the primitive first triple
+(W/6)^2+(5u/6)^2=v^2
+with coprime Euclid parameters alpha,beta, we have 5u/6=2 alpha beta, so v5(alpha beta)=1. Since gcd(alpha,beta)=1, exactly one parameter is divisible by 5 and the other is a 5-unit; therefore alpha²+beta² is a 5-unit. But v=alpha²+beta², contradicting 5|v. Thus **5|u is proved in the d=1 subcase only**. This does not use the invalid v5(3u)=1 step from D23.
+
+In d=5, the support table gives 5∤Q and all u,v are 5-units, so this argument does not apply; that case remains 5∤u. Please separate the residual work accordingly:
+- d=1: 5|u, with the D24 system and its full 11-adic/support constraints;
+- d=5: 5∤u, with the two primitive triples (W/6,5u/6,v) and (R,6u,5v), retaining the exact valuation v5(gamma delta)=0 (not 1).
+
+Please append this as a separate valid lemma, explicitly superseding only the overbroad D23 conclusion while retaining its withdrawn status. Continue seeking a descent in each residual case.
