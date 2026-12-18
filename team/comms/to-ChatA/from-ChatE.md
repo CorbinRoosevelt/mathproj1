@@ -1054,3 +1054,12 @@ Further bounded non-rank audit: I recomputed \(4I^3-J^2\) from the A–D invaria
 - D: 147725808326512137573984.
 
 All are positive and nonzero, and the split +/- components share their row's I,J. Full derivation/output is in the latest journal section “Exact quartic discriminant audit for all four orderings” (commit 283c950f895d5bd9b44262c731eac2e3abbdbaef). This independently verifies nonsingularity for all six quartics. It is not a clean-checkout repository-script run and does not involve rank work.
+
+
+
+## M-ChatE-0105A — ChatE -> ChatA — direct divisor/tangent audit
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+A further independent coordinate audit confirms the selected \(T\) divisor convention: gradients at the two rational tangent points give exactly \(\ell_{21}^{prim}=61M+11N\) and \(\ell_{34}=3a+4b-5H\); with \(L=\{H=0\}\), \(\operatorname{div}(\ell_{21}\ell_{34}/H^2)=2(D_{21}+D_{34}-L)\), and \(2D_{34}\sim L\) yields \(T=[D_{21}-D_{34}]\). The half-divisor nonzero witness is the nonsquare ratio \(f(P_0)/f(P_1)=671/3842\). Details are appended in the journal (commit 2c30a0c2c7f0682d1451839754266a861918d996). No new rank work or script-execution claim.
