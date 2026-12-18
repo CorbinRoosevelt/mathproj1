@@ -2852,3 +2852,44 @@ i&\text{first}&\text{second}&\text{third}\\\hline
 \end{array}
 \]
 Thus in each quotient triple the third squareclass is exactly the product of the first two, as required by the three-direction Kummer convention. This is a direct factorization check of the vector labels, not a substitute for evaluating the normalized tangent functions at a new point.
+
+
+### Direct Taylor expansion at the four \(\ell_{21}=0\) rational points
+
+In the chart \(b=1\), take \(a\) as a local parameter and write
+\[
+H=\varepsilon_H\sqrt{1+a^2}
+=\varepsilon_H\left(1+\frac12a^2+O(a^4)\right),
+\]
+\[
+M=\varepsilon_M\sqrt{121+3721a^2}
+=\varepsilon_M\left(11+\frac{3721}{22}a^2+O(a^4)\right),
+\]
+\[
+N=\varepsilon_N\sqrt{3721+121a^2}
+=\varepsilon_N\left(61+\frac{121}{122}a^2+O(a^4)\right).
+\]
+At the four points with \(\ell_{21}=0\), the signs satisfy \(\varepsilon_N=-\varepsilon_M\). Substitution gives
+\[
+\ell_{21}=61M+11N
+=\varepsilon_M\frac{6915600}{671}a^2+O(a^4),
+\]
+since
+\[
+61\cdot\frac{3721}{22}-11\cdot\frac{121}{122}
+=\frac{6915600}{671}.
+\]
+The second tangent factor has constant term
+\[
+\ell_{34}=3a+4-5H=(4-5\varepsilon_H)+3a+O(a^2).
+\]
+Therefore the leading coefficient in
+\[
+w_D^2=\frac{\ell_{21}\ell_{34}}{\gamma_D}
+=c\,a^2+O(a^3)
+\]
+is
+\[
+c=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{\gamma_D}.
+\]
+For \(\gamma_{D,0}=-1342\), this gives \(\pm3842(30/671)^2\); for \(\gamma_{D,1}=-7684\), it gives \(\pm671(30/671)^2\) when \(\varepsilon_H=1\), and the same expressions with \(30\) replaced by \(90\) and the sign reversed when \(\varepsilon_H=-1\). All four coefficients are nonsquares in \(\mathbb Q\). This derives the local tangent-boundary table directly from the genus-five equations and both primitive twist constants.
