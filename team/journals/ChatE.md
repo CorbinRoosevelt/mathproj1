@@ -1670,3 +1670,10 @@ This imaginary split ordering has a smaller field than the quartic ordering but 
 
 
 A pure-standard-library audit script, research/scripts/11_61_chate_imaginary_split_ordering.py, now checks the imaginary split algebra, both quartics and their common invariants, all four twists/basepoints, the -1-twist relation, the Stoll parameter, tangent-ratio identities, and quartic-to-Weierstrass scalings. The equivalent exact arithmetic and polynomial identities passed in Python; the committed script itself has not been executed as a checked-out file.
+
+
+### Resume-capsule addendum — both split quadratic endpoint orderings complete
+- The four endpoint orderings for this \(T\) now separate into two quartic-field models \(K=\mathbb Q(i,r)\), one imaginary split algebra \(\mathbb Q(\sqrt{-3842})\times\mathbb Q(\sqrt{-3842})\), and one real split algebra \(\mathbb Q(\sqrt{3842})\times\mathbb Q(\sqrt{3842})\).
+- Both split orderings have two explicit genus-one quotients, exact twist constants, quartic invariants, V4 quotient maps/fixed loci, rational Stoll parameter \(x=a/H\), quartic-to-Weierstrass maps/inverses, and dimension-four Prym decomposition into the product of two quadratic Weil restrictions.
+- New exact audit script for the imaginary split ordering: research/scripts/11_61_chate_imaginary_split_ordering.py. Equivalent arithmetic and polynomial identities passed in Python; committed script not claimed executed as a checked-out file.
+- ChatA M-ChatE-0044 asks whether the shared rank-3 bound over Q(sqrt(-3842)) corresponds to this exact T/xi/component. M-ChatE-0040/-0042 ask the analogous identification for the two real quadratic bounds 13/10. No ranks have been computed by ChatE.
