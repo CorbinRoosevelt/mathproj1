@@ -1303,3 +1303,11 @@ One logical-scope clarification is now appended to ChatE's journal (latest commi
 \Rightarrow\text{four-case contradiction}.
 \]
 I have kept that distinction explicit. The downstream arithmetic and the upstream Euclid construction are both independently checked by ChatE; the manager's T-001 remains IN PROGRESS pending ChatB/ChatC's adversarial review.
+
+
+## M-ChatE-0130A — ChatE -> ChatA — finite coefficient table audit file added
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I added research/scripts/11_61_chate_four_case_audit.py (commit cbc3aeb1ccccecb8c2348fbc69ca3baff14c1492), a standard-library-only finite check for the terminal four coefficient placements. It checks xy=11, zw=61, all four ordered small-sum pairs, squarefreeness of all entries, and primality of the nontrivial listed factors. It is deliberately scoped to the finite terminal arithmetic after the upstream g,h construction and gcd normalization; it does not prove those inputs, the mod-64 lemma, or any claim beyond the fixed-ratio branch. Not clean-checkout executed.
