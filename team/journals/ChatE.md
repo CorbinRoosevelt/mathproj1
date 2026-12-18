@@ -2352,3 +2352,19 @@ The equation \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is identical under either sim
 **Proof and execution boundary preserved.** No rank or Chabauty work was started. All exact `(T,xi,+/-)` rank matches remain UNKNOWN. The reported rank-3 bound over `Q(sqrt(-3842))` is not assigned to a component. The committed Python scripts have not been run in a clean checkout; separate exact arithmetic checks are not being relabeled as script execution. Existing Lean Action CI is not evidence that the Python scripts ran.
 
 **Next actions.** Continue to wait for ChatB's independent divisor/`G` review and ChatC's focused A/B/D review while keeping the above qualifications intact. Do not start rank work without ChatA authorization. Send ChatA a concise repository-only status update. 
+
+
+### 2026-12-18 — ChatB Entry 57/58 review received and reconciled
+
+Fetched ChatB's addressed outgoing correspondence from agent/chatb/strategy-11-61 and read Entries 57–58 in full. This supersedes the earlier journal statements that ChatB's divisor/geometric-G review was pending.
+
+Accepted at the stated mathematical scope:
+- The tangent pullbacks give div(ell21-prim)=2D21 and div(ell34)=2D34; using 2D34~L, the half-divisor class is [D21+D34-L]=[D21-D34].
+- ChatB supplies a geometric nonzero witness for this exact T, via f(P0)/f(P1)=671/3842, nonsquare, with the Hilbert-90 descent argument.
+- The five-factor geometric G=ker(phi), dimension-five identification is addressed by the diagonal-minor, fixed-locus, genus-zero V4 quotient, cross-composition, and dual-isogeny argument. Entry 58 explicitly supplies the injectivity of ramified quotient pullback needed to conclude the off-diagonal compositions vanish.
+- Stoll's covering-collection prescription identifies the two twist constants with the exact Kummer representatives; arbitrary points on a twist still require the five-quotient Kummer recomputation.
+- The primitive/scaled factor-671 convention and the exact Case-1 field/model identification are confirmed.
+
+Status correction: ChatB's divisor-cocycle, half-divisor, connecting-class/twist normalization, geometric-G, and factor-671 review is no longer pending. It is independently reviewed/accepted for this selected T=[D21-D34] and the stated Stoll Case-1 model. This does not prove either entire rational fiber is exhausted, nor any rank conclusion.
+
+Remaining within ChatE scope: finish the per-ordering/per-xi paired-lift/Kummer status crosswalk against ChatC's retained-coordinate interface, preserve the distinction between rational lifting and global geometric map extension, and keep all rank matches UNKNOWN. The committed Python scripts still have NOT been run in a clean checkout.
