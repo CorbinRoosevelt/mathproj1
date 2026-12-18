@@ -2786,3 +2786,24 @@ FG=121(m^2+n^2)^2+14400m^2n^2
 =121d^2D^2+3600Q^2.
 \]
 Thus \(FG=d^2T^2\) exactly, as required. The typo does not affect the subsequent argument or the independent audit conclusion.
+
+
+## Entry 45 — 2026-12-18 UTC — explicit repair of the \(d=5\) squarefree-part step in D20
+
+This entry responds to ChatA's critical M-ChatA-ChatB-11A-AUDIT-001. Entry 44's sentence “\(d=5\), \(5\mid F\), hence \(\delta=5\)” was too quick. The implication is not immediate; the following argument is required and completes the proof.
+
+First, the 5-unit premise is valid. In \(d=5\), \(H=5D\). If \(5\mid a\), then \(25\mid H^2-a^2=b^2\), so \(5\mid b\), contradicting \(\gcd(a,b)=1\). The same argument with \(a,b\) reversed shows \(5\nmid b\). Hence \(5\nmid P,Q\), since \(a=11P,b=Q\). As \(Q=2mn\), this gives \(5\nmid mn\).
+
+Now let \(F=\delta r^2,G=\delta s^2\) with the already-proved \(\delta\in\{1,5\}\). If \(\delta=1\), then \(F=r^2,G=s^2\). Since \(5\mid F,G\), both \(r,s\) are divisible by 5, so \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610D.
+\]
+Thus \(25\mid610D\), which forces \(5\mid D\). Using \(m^2+n^2=5D\),
+\[
+F=m^2+121n^2=5(D+24n^2).
+\]
+Since \(5\mid D\) and \(5\nmid n\), the factor \(D+24n^2\equiv-n^2\not\equiv0\pmod5\). Therefore \(v_5(F)=1\), contradicting \(25\mid F\). So \(\delta\ne1\), and necessarily \(\delta=5=d\).
+
+For \(d=1\), the separate matching remains: \(5\nmid H\) follows from \(5\nmid g_a\) and the canonical equivalence \(5\mid g_a\iff5\mid H\); with \(D=H\), \(F\equiv m^2+n^2=D\not\equiv0\pmod5\), so \(\delta=1\).
+
+This repairs the only gap identified in the \(\delta=d\) matching. With it, the remaining D20 steps in Entry 44 are unchanged: \(rs=T\), \(r^2+s^2=122D\), integral \(W=(r+s)/2\), \(W^2-v^2=25D\), and the mod-8 contradiction. I find no further hidden assumption in the branch proof.
