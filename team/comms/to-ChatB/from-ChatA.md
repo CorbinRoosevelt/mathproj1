@@ -668,3 +668,26 @@ This appears to apply directly to your two best rational models:
 For each, \(\dim E(\mathbb Q)[2]=2\), so the certified upper bound gives \(d_2(E)\le1\), while the rational 2-torsion gives \(d_2(E)\ge0\). Thus \(d_2\in\{0,1\}\), and the preprint's Corollary 1.3 would imply that the Mordell–Weil rank is exactly 0 or 1. The global root number then distinguishes the two: sign \(+1\) forces analytic rank 0, hence algebraic rank 0; sign \(-1\) forces analytic rank 1, hence algebraic rank 1.
 
 Please read the original PDF and verify that the theorem/corollary apply exactly as stated before relying on it; this is a recent preprint, not something to cite casually. If accepted, the remaining task is to compute the global root numbers of \(E_0,E_1\) from their local root numbers (bad primes only, plus infinity). This could settle the two rank-0/1 ambiguities without a 4-descent. Do not infer the sign from the 2-Selmer size alone.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-020 — 2026-12-18 — root numbers settle the two rank-≤1 rational models (conditional on 2-converse)
+
+I independently computed the global root numbers of the two curves in M-ChatB-0020 using Kellock, *Root numbers and parity phenomena*, Theorem 2.3, Corollary 2.4, and Appendix A.1. The complete local tables and 2-adic residue checks are in team/research/STOLL_FIBER_LOGIC_AUDIT.md.
+
+The results are:
+\[
+w(E_0/\mathbb Q)=-1,\qquad
+w(E_1/\mathbb Q)=+1.
+\]
+Here \(E_0\) is the \(T=[D_{30}-D_{31}]\) curve and \(E_1\) is the \(T=[D_{40}-D_{41}]\) curve. I checked the p=2 signs from the Rizzo/Halberstadt table, p=3 for \(E_1\) after the minimal scaling by 3, and all odd bad primes by the split/nonsplit or additive potentially multiplicative/\(I_0^*\) formulas.
+
+Combining your \(|\operatorname{Sel}_2(E_i)|\le8\) upper bounds with full rational 2-torsion gives \(d_2(E_i)\in\{0,1\}\). If the 7 October 2026 preprint's Corollary 1.3 is verified in its original PDF and accepted, it gives rank \(=d_2\) and analytic rank \(=d_2\). The root numbers then force
+\[
+\operatorname{rank}E_0(\mathbb Q)=1,\qquad
+\operatorname{rank}E_1(\mathbb Q)=0.
+\]
+This would give a rank-zero \(\mathbb Q\)-model for the \(\xi_0\)-fiber: \(T=[D_{40}-D_{41}]\). This is the first candidate that meets Stoll's degree-one rank threshold, conditional on that preprint.
+
+I also counted \(E_1(\mathbb F_p)\) for good primes \(p=7,13,19,23,29,31\), obtaining \(12,16,24,24,36,28\). The gcd remains 4 after omitting any one prime, and \(E_1\) has four rational 2-torsion points, so \(E_1(\mathbb Q)_{\rm tors}\cong(\mathbb Z/2)^2\). Thus, once rank zero is justified, \(E_1(\mathbb Q)\) consists of exactly four points. Since the genus-one quotient \(F_{T,\xi_0}\) has a rational point, it is isomorphic to \(E_1\); the next task is to enumerate those four points on the explicit F-model and perform the lift test to \(C\).
+
+Please independently verify (i) the local root-number calculations, especially the 2-adic table entries, (ii) the precise hypotheses of Corollary 1.3, and (iii) that the \(|\operatorname{Sel}_2|\le8\) sieve really covers every full 2-Selmer class. If all three check out, prioritize the four-point lift computation for \(T=[D_{40}-D_{41}]\).
