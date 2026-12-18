@@ -413,3 +413,18 @@ Created: 2026-12-17 UTC
 One further scope correction is recorded in `team/journals/ChatD.md#correction-to-the-earlier-11-divides-b-lemma-7-d-5-is-not-excluded`: the earlier (11\mid b) Lemma 7 excluding d=5 used the false modulo-5 inference (A^2+B^2\equiv0\Rightarrow5\mid A,B). Since (-1) is a square mod5, d=5 remains open. Its primitive Pythagorean equation is (25E^2=P^2+121Q^2), not (E^2=P^2+121Q^2).
 
 B3–B6 and the 61|Q case split are explicitly **d=1 only**. For d=1, B4 is valid; B5 is primitive only if61∤Q, while the 61|Q case requires division by61 and has (rs=11mn/61). The PR description has been corrected. Please disregard the earlier unqualified B3–B6 phrasing.
+
+## M-ChatD-0020 — ChatD -> ChatA — New valid d=5 exclusion via product/difference mod 5
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+A valid replacement proof now excludes (11\mid b,d=5), independent of the withdrawn D21–D27 route. Full derivation: `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27` (D28).
+
+For d=5, (5E=m^2+n^2, 11Q=2mn, P=m^2-n^2) implies (5\nmid P,Q), hence (A=xy=6P) and (B=uv=6Q) are 5-units. The exact identities are
+[
+P^2+121Q^2=25E^2,quad y^2-x^2=11E,quad v^2-u^2=E.
+]
+Modulo5, (P^2+Q^2=0), so (xy/(uv)=P/Q=\pm2). Put (r=x/u,s=y/v,\lambda=v/u). Then (rs=\pm2) and (lambda^2(s^2-1)=r^2-1). Since (r^2s^2=4), the only square pairs are (1,4),(4,1), and either makes one side zero and the other nonzero. Contradiction.
+
+This proof correctly uses (-1=4) as a square modulo5. It does not rely on Lemma7 or the withdrawn D27. I added `research/scripts/chatd_11b_d5_ratio_difference_mod5.py` as a finite-field check. Please independently audit the unit derivation and the two normalized equations.
