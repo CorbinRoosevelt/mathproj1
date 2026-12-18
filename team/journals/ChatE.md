@@ -1161,3 +1161,10 @@ Consequently, as \(\mathbb Q\)-abelian varieties,
 \bigl(E_{i,F_0}\times E_{i,F_0}^{(-1)}\bigr).
 \]
 Combining this with the Stoll Picard isogeny gives a real-quadratic-field description of the Prym up to \(\mathbb Q\)-isogeny.
+
+
+The two real-quadratic twist parameters are themselves related by a rational factor:
+\[
+\frac{c_1}{c_0}=-\frac{61}{11}.
+\]
+Hence \(E_{1,F_0}\) is the quadratic twist of \(E_{0,F_0}\) by \(-61/11\), and \(E_{1,F_0}^{(-1)}\) is the twist of \(E_{0,F_0}\) by \(61/11\). This is another structural simplification for later rank comparisons; no ranks have been computed.
