@@ -3372,3 +3372,7 @@ Therefore the forced (11|b,d=1,61|Q) branch is excluded under the canonical B3 e
 
 ### Sign convention in consolidated proof v2
 The positivity needed for Euclid's orientation is explicit: the d=1 factor reduction has xy=30P with x,y positive, so P>0. Also uv=30Q with u,v positive gives Q>0. Hence the primitive triple (P,61Q,T) has positive legs, and Euclid's parameters can be chosen g>h>0 as stated.
+
+
+### Exact squarefree certificate for the four-case table
+For completeness, 1861 is prime: it has no divisor among the primes 2,3,5,7,11,13,17,19,23,29,31,37,41,43, which exhaust the primes at most sqrt(1861)<44. Also 113 is prime (no divisor 2,3,5,7), 61 is prime (no divisor 2,3,5,7), and 17 is prime. Hence 2, 122=2·61, 3722=2·1861, and 3842=2·17·113 are all squarefree, with no unverified factorization assumption.
