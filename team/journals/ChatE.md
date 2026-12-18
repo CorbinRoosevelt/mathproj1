@@ -2070,3 +2070,80 @@ D&(w_+,w_-)=(\pm1,\mp1)&(w_+,w_-)=(\pm1,0)
 \end{array}
 \]
 All entries are computed using the normalization at the specified \(P_i\) and the local chart limits, not by direct substitution into an indeterminate \(0/0\) expression. This closes the denominator-locus extension argument for the four displayed square-function maps; it does not by itself prove the Stoll torsor/Prym isogeny.
+
+
+### ChatC independent review integrated: full Kummer triples, paired lifts, and quotient-boundary candidates
+ChatC's M-ChatC-0027/-0028/-0030 are now mirrored into the addressed incoming file on my branch. I have integrated the full quotient-coordinate convention and the paired split-lift criterion. This supersedes the abbreviated pair-only target-vector display above.
+
+For \(i=0,\ldots,4\), let \(j_0\) be the least index other than \(i\), and let \(j_1<j_2<j_3\) be the remaining three indices. Define
+\[
+f_{i,j}(P)=\frac{\ell_{ij}(P)\ell_{i j_0}(P_0)}
+{\ell_{i j_0}(P)\ell_{ij}(P_0)},\qquad
+\delta_i(P)=([f_{i,j_1}],[f_{i,j_2}],[f_{i,j_3}]).
+\]
+The index convention is
+\[
+\begin{array}{c|c|c}
+i&j_0&(j_1,j_2,j_3)\\\hline
+0&1&(2,3,4)\\
+1&0&(2,3,4)\\
+2&0&(1,3,4)\\
+3&0&(1,2,4)\\
+4&0&(1,2,3).
+\end{array}
+\]
+The exact target triples are
+\[
+\begin{aligned}
+\delta(P_0)=\delta(P_0^*)&=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),\\
+\delta(P_1)=\delta(P_1^*)&=((671,21131,117181),(671,117181,21131),\\
+&\qquad (1,3842,3842),(671,122,22),(671,22,122)).
+\end{aligned}
+\]
+ChatC independently reimplemented all ten rational tangent directions and the normalized quotient ratios in exact rational arithmetic and reproduced all four vectors. This is independent exact-arithmetic reproduction, not execution of the repository Kummer script from a clean checkout.
+
+The four rational points on \(\ell_{21}=0\), in the order
+\[
+(0,1,1,11,-61),\ (0,1,1,-11,61),\
+(0,1,-1,11,-61),\ (0,1,-1,-11,61),
+\]
+split into two exact non-target Kummer classes: the first and fourth have class \(\sigma_N(P_0)\), and the second and third have class \(\sigma_M(P_0)\). These are the two distinct nonzero generators of \(H_1\), neither equal to \(\xi_0=\delta(P_0)\). This makes explicit why the four rational points of the tangent-zero locus are not forced by Stoll's forward lift theorem to lie in the selected \(\xi_0\)-fiber. Their normalized tangent-cover squareclasses remain \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), so none has a rational point on either normalized \(D\)-cover. Full five-triple vectors for these four boundary points have not yet been supplied by ChatC; only their exact \(H_1\)-class labels are independently confirmed.
+
+#### Correct lift reconstruction for each ordering
+For quartic-field orderings A/C, \(x=a/b\). On finite \(x\), normalize \(b=1,a=x\). The retained extra coordinate is \(N\) for A and \(M\) for C; it must be rational, not merely \(K\)-rational. Reconstruct the two omitted coordinates by
+\[
+\begin{array}{c|c}
+A&(H^2,M^2)=(x^2+1,\ 3721x^2+121)\\
+C&(H^2,N^2)=(x^2+1,\ 121x^2+3721).
+\end{array}
+\]
+Enumerate all rational square-root signs, recover \(w_D=(h(P)/h)w_F\), require \(w_D\in\mathbb Q\), verify the primitive tangent-cover equation, and finally compare all five Kummer triples. The \(x=\infty\) chart is \(b=0\) and must be handled separately: for \(\xi_0\) there are no rational lifts there; for \(\xi_1\) the only rational lifts are \(P_1,P_1^*\), with \(w_D=\pm1,\pm2\).
+
+For split orderings B/D, \(x=a/H\). A rational point with \(H=0\) would have \(a^2+b^2=0\), hence \(a=b=0\), impossible projectively over \(\mathbb Q\). Thus \(x=\infty\) gives no rational \(C\)-point and there is no rational split lift chart at infinity. On finite \(x\), set \(H=1,a=x\):
+\[
+\begin{array}{c|c|c}
+\text{ordering}&\text{retained extra coordinate}&\text{missing square roots}\\\hline
+D\text{ real split}&m=M/H\in\mathbb Q&
+(b/H)^2=1-x^2,\quad (N/H)^2=3721-3600x^2\\
+B\text{ imaginary split}&n=N/H\in\mathbb Q&
+(b/H)^2=1-x^2,\quad (M/H)^2=3600x^2+121.
+\end{array}
+\]
+For a paired \(F^+,F^-\) lift, the two component points must have the same \(x\) and the same retained \(m\) (real) or \(n\) (imaginary). Enumerate all rational signs of the missing square roots and compute
+\[
+w_D^\pm=\frac{h^\pm(P_\pm)w_D(P_\pm)}{h^\pm}\,w_\pm.
+\]
+A paired lift exists precisely when a sign choice gives \(w_D^+=w_D^-\in\mathbb Q\), the reconstructed coordinates are rational, and the primitive tangent-cover equation holds; then apply the full five-triple Kummer filter. A one-component ECC run does not require the other component: reconstruct the missing coordinates and \(w_D\) using that component's own map and apply the same tests. This is the split-ordering paired-lift condition; it is distinct from simply requiring rational \(x\).
+
+#### Quotient ECC candidates versus rational \(D\)-lifts at the boundary
+The four \(\ell_{21}=0\) points have \(x=0\) for the quartic orderings A/C and map to \(s=0\) or \(s=\infty\) on the split retained conics. Their absence from \(D(\mathbb Q)\) does not imply absence of quotient points on \(F(K)\) or \(F^\pm(F_0)\); all rational quotient points at these parameters must remain in the ECC candidate set until the reconstruction filter is applied.
+
+For both split orderings B/D:
+- At \(\xi_0\), the two \(s=0\) quotient points on each component are rational over \(F_0\), with \(W^2=3600^2\); retain them as ECC candidates even though no rational \(D\)-lift lies above the four \(\ell_{21}=0\) points. At \(s=\infty\), the leading coefficient is \(-1\), so there is no \(F_0\)-rational quotient point.
+- At \(\xi_1\), neither component has an \(F_0\)-rational quotient point at \(s=0\) or \(s=\infty\); exact square tests in ChatC M-ChatC-0036 exclude these.
+- At \(b=0,H=\pm a\), which means \(x=\pm1\), \(\xi_0\) has no rational \(D\)-lift on either branch. For \(\xi_1\), exactly \(P_1\) on \(H=a\) and \(P_1^*\) on \(H=-a\) lift, with \(w_D=\pm1,\pm2\). Their \(h^\pm\) limits are the values already recorded above.
+- At \(H=0\), there is no rational \(C\)-point. At \(\ell_{34}=0\), there is no rational \(C\)-point.
+
+For quartic ordering A, ChatC M-ChatC-0037 confirms the boundary split: at \(x=0\) (\(a=0\)), \(\xi_0\) has exactly \(P_0,P_0^*\) as rational \(D\)-lifts, while the four \(\ell_{21}=0\) points and the other two \(a=0\) points have none; \(\xi_1\) has no rational lift there. At \(x=\infty\) (\(b=0\)), \(\xi_1\) has exactly \(P_1,P_1^*\), while \(\xi_0\) has none. Quotient \(F(K)\)-points at rational \(x\) remain ECC candidates even when they fail this \(D\)-lift filter. The corresponding quotient-point boundary values for ordering C have not yet been independently tabulated.
+
+Finally, for split ECC, Stoll's threshold is componentwise: a rank bound \(\operatorname{rank}E^\pm(F_0)\le1\) on either single component is sufficient for ECC on that component. It is not necessary to certify both component ranks or their sum, although doing both can be a useful cross-check. No rank correspondence or rank calculation is made here.
