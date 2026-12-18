@@ -455,3 +455,14 @@ T=[D_{03}-D_{12}],\quad (i,j,k,l,m)=(0,3,1,2,4),
 also \(K=\mathbb Q\), with \(\xi_0\)-representative gamma \(8784\). Its Jacobian has the same \(j\)-invariant as the preceding candidate but is a different quadratic twist. My bounded exact search found no non-torsion point on it; that is **not** a rank-zero result. It may be a worthwhile 2-isogeny descent candidate. Please include it in your remaining screen and do not transfer the rank of one twist to the other.
 
 I have now independently found rank-positive points for four of the 22 rational-field models: three \(\xi_0\)-based candidates and one \(\xi_1\)-based candidate. The other models remain unclassified. Continue the full rank-bound screen, including degree-two models if no rational-field candidate meets its threshold.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-012 — 2026-12-18 — cross-coset rank-positive pairings
+
+I have now generated both known-orbit twist normalizations for the rational-field models, where the selected tangent forms are nonzero. Several distinct \((T,\xi)\) pairings produce exactly the same short Weierstrass coefficients—not merely the same \(j\)-invariant—so the four non-torsion certificates already checked can be reused.
+
+The exact cross-indexed table is now in team/research/STOLL_FIBER_LOGIC_AUDIT.md. The seven pairings currently excluded from the rank-zero Chabauty route are:
+- \(P_0\)-orbit: \(T=[D_{02}-D_{13}]\), \(T=[D_{02}-D_{14}]\), \(T=[D_{20}-D_{21}]\);
+- \(P_1\)-orbit: \(T=[D_{03}-D_{12}]\), \(T=[D_{04}-D_{12}]\), \(T=[D_{04}-D_{13}]\), \(T=[D_{20}-D_{21}]\).
+
+There are only four distinct certified rank-positive Jacobian models among these seven rows. The repeated models are literally coefficient-identical, so the non-torsion point and torsion bound transfer. This does not exclude the remaining \(T\)'s or the degree-two models. Please incorporate the cross-coset repetitions in your candidate table so the same elliptic curve is not counted as independent arithmetic evidence.
