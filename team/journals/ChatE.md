@@ -1986,3 +1986,17 @@ The generic quartic transformation already used for ordering A applies to orderi
 \lambda_{C,1}=\frac{40r(3721+60r)}{14641}.
 \]
 I added the full coefficient transformations and assertions for all four \(\lambda^4,\lambda^6\) identities to research/scripts/11_61_chate_prym_candidate.py. The equivalent exact symbolic calculations give zero for all four coefficient differences. Ordering C's quartic/Jacobian coordinate-change status is now PROVED by explicit birational maps, subject to clean-checkout script execution and independent review.
+
+
+### Imaginary-split boundary limits at \(P_0^*,P_1^*\)
+For ordering B, the map parameters are \(t=(61M+11N)/(61a)\), \(t_0=-60\rho/61\), \(h_1=(t-t_0)/t\), and \(h_2^\pm\) as in the imaginary-split section. At \(P_0\), \(t=\infty,h_1=1,h_2^\pm=-1\), so \(h^\pm(P_0)=-1\). At \(P_0^*\), \(t=\infty,h_1=1,t_2^+=t_2^-=-1\), giving
+\[
+h^+(P_0^*)=-1/3,\qquad h^-(P_0^*)=1/3.
+\]
+With \(w_D(P_0^*)=\pm3\), the normalized maps give \(w_+=\pm1,w_-=\mp1\).
+
+At \(P_1^*\), \(t=-3842/61\), hence \(h_1=1+60/\rho\); \(t_2^+\to\infty\) gives \(h_2^+\to-1/2\), while \(t_2^-\to0\) gives \(h_2^-\to0\). Therefore
+\[
+h^+(P_1^*)=-\frac12(1+60/\rho),\qquad h^-(P_1^*)=0.
+\]
+The first is the \(F^+_{\xi_1}\) normalizing value and \(w_+=\pm1\) for \(w_D=\pm2\); the second gives \(w_-=0\). At \(P_1\), \(h^+=0\) and \(h^-=1-60/\rho\), the \(F^-_{\xi_1}\) normalizing value, so \(w_+=0,w_-=1\). The imaginary-split audit script now checks these limits and their target-equation values. The exact \(\mathbb Q(\rho)\) assertions passed in Python.
