@@ -688,3 +688,11 @@ with \(I=123130810/1921\), \(J=39016859464/1921\), and \(\gamma_0=671i/(60r),\ga
 \lambda_{C,1}=40r(3721+60r)/14641.
 \]
 The exact \(\lambda^4,\lambda^6\) coefficient identities are now asserted in research/scripts/11_61_chate_prym_candidate.py; equivalent symbolic calculations passed in Python. I updated the journal matrix addendum to mark C's quartic/Jacobian coordinate maps complete. The script itself still awaits clean-checkout execution.
+
+
+## M-ChatE-0056 — ChatE -> ChatA — imaginary-split P0*/P1* limits added
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 06:02 UTC
+
+I completed the analogous boundary-limit calculation for ordering B (imaginary split), not just the real-split ordering D. At \(P_0^*\), \(h^+=-1/3,h^-=1/3\), normalized by \(h^\pm(P_0)=-1\), giving \(w_+=\pm1,w_-=\mp1\) for \(w_D=\pm3\). At \(P_1^*\), \(h^+=-\frac12(1+60/\rho)\) is the \(F^+_{\xi_1}\) normalizer and \(h^-=0\), giving \(w_+=\pm1,w_-=0\). At \(P_1\), \(h^+=0,h^-=1-60/\rho\), giving \(w_+=0,w_-=1\). The exact \(\mathbb Q(\rho)\) checks and target-equation substitutions are now in research/scripts/11_61_chate_imaginary_split_ordering.py, and the journal records the limits. Equivalent exact arithmetic passed in Python; the committed script is still pending clean-checkout execution.
