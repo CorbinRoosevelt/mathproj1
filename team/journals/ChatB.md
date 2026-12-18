@@ -3721,9 +3721,9 @@ I tested the common-difference system through Jacobi symbols. This produces a ge
 
 Set
 \[
-A=m-n,\ B=m+n,\ C=r-s,\ D=r+s,\ G=g-h,\ H=g+h.
+A=m-n,\ B=m+n,\ C=r-s,\ D=r+s,\ J=g-h,\ K=g+h.
 \]
-Then \(AB=CD=GH=P\), and each pair is coprime odd. Also \(\gcd(P,671)=1\): 11 and 61 each divide mn, while \(P=m^2-n^2\) is a unit modulo both.
+Then \(AB=CD=JK=P\), and each pair is coprime odd. Also \(\gcd(P,671)=1\): 11 and 61 each divide mn, while \(P=m^2-n^2\) is a unit modulo both.
 
 For each prime \(p\mid P\), all of m,n,r,s,g,h are p-units. Define signs \(\epsilon_m,\epsilon_r,\epsilon_g\in\{\pm1\}\) by
 \[
@@ -3770,7 +3770,7 @@ because \((P/61)=1\) (61 divides exactly one of m,n and \((-1/61)=1\)). Conseque
 -1,&11\text{ divides the odd member of }(m,n).
 \end{cases}
 \]
-Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in the second; D≡H mod4 always.
+Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in the second; D≡K mod4 always.
 
 **Disposition:** these are proved Jacobi/reciprocity constraints on the common-difference system. They do not force equality of all three factor pairs, because primes p≡1 mod4 dividing P can still have different sign allocations. The remaining possible route is to combine this mod-4 synchronization with the exact 11- and 61-adic unit alignments, or to use a higher global reciprocity relation that detects the p≡1 mod4 allocations. No branch closure is claimed.
 
@@ -3823,13 +3823,13 @@ G=g-h,\ A=m-n,\ C=r-s,\ D=r+s,\ B=m+n,\ H=g+h
 \]
 therefore satisfy the strict chain
 \[
-\boxed{G<A<C<D<B<H.}
+\boxed{J<A<C<D<B<K.}
 \]
-For the first inequality, g²−m²=h²−n²=u² and g+m>h+n imply g−m<h−n, hence G<A. For A<C, use m²−r²=n²−s² and m+r>n+s to get m−r<n−s. The middle C<D is immediate; D<B follows from r<m,s<n; B<H follows from g>m,h>n.
+For the first inequality, g²−m²=h²−n²=u² and g+m>h+n imply g−m<h−n, hence G<A. For A<C, use m²−r²=n²−s² and m+r>n+s to get m−r<n−s. The middle C<D is immediate; D<B follows from r<m,s<n; B<K follows from g>m,h>n.
 
 At the same time,
 \[
-GH=AB=CD=P,
+JK=AB=CD=P,
 \]
 and each of the three pairs is coprime: gcd(G,H)=gcd(g-h,g+h)=1, and similarly for (A,B),(C,D), because the corresponding Euclid parameters are coprime and opposite parity. Thus P has at least three distinct unordered coprime factor-pair decompositions. A number with at most two distinct prime divisors has at most two such decompositions (the trivial pair (1,P) and, if there are two primes, the unique split into their full prime-power blocks). Therefore
 \[
