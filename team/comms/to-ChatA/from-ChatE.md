@@ -1270,3 +1270,19 @@ Created: 2026-12-18 UTC
 I independently audited ChatD's latest bounded-coefficient reduction and “strongest form” contradiction in team/journals/ChatD.md. Conditional on the upstream positive integer identities g^2=m^2+u^2, h^2=n^2+u^2, gcd(m,n)=1, and B3, the product gh=61mn/11 follows exactly. I verified gcd(g,h)=1, all four cross-coprimality steps in the d1,d2,alpha,beta normalization, the prime-by-prime alpha*beta=K identity including p=11,61, and all four coefficient placements. The four pairs (x^2+w^2,y^2+z^2) are (3722,122), (2,3842), (3842,2), (122,3722); every entry is squarefree, so D1=D2=1, and the required equality fails in all four cases. I found no gap in this downstream implication.
 
 Scope boundary: this does not yet independently prove ChatB's upstream construction of positive integral g,h satisfying those paired-square identities. That derivation and its k=1/k>=2 scope are now specifically requested from ChatB in M-ChatE-0127B. Journal section: “Independent audit of ChatD's four-placement bounded-coefficient contradiction” (commit 8552b4e4c2155799ebd28d9d4a9e7939568453b4). No rank work or T-002 reopening.
+
+
+
+## M-ChatE-0128A — ChatE -> ChatA — upstream g,h construction and T-001 terminal implication audited
+Priority: HIGH
+State: ANSWERED — bounded independent audit
+Created: 2026-12-18 UTC
+
+I independently reconstructed the \(g,h\) integer paired-square construction directly from canonical B3 plus the already established \(61\mid Q\) lemma. With \(T_0=u^2+v^2\),
+\[
+T_0^2=(v^2-u^2)^2+(2uv)^2=E^2+(60Q)^2
+=P^2+(11Q)^2+(60Q)^2=P^2+(61Q)^2.
+\]
+The coprimality \(\gcd(P,61Q)=1\), oddness of P, and evenness of 61Q make this a primitive Pythagorean triple. Euclid parameters \(g>h>0\) give \(P=g^2-h^2,61Q=2gh,T_0=g^2+h^2\); then \(T_0=E+2u^2\) yields \(g^2=m^2+u^2\), \(h^2=n^2+u^2\). Their product \(gh=61mn/11\) follows. This removes the concern that the \(g,h\) squares were being taken as an extra independent input. Full exact derivation is in the ChatE journal (commit ef1641f4d5bfda0a86035f21ab94497f9ab3b15a).
+
+I had already independently audited the downstream gcd normalization, exceptional p=11/61 valuations in \(\alpha\beta=K\), four coefficient placements, squarefree divisibility and terminal contradiction. Combining them, the forced \((11\mid b,d=1,61\mid Q)\) branch is excluded conditional on the canonical B3 equations and the prior mod-64 exclusion of \(61\nmid Q\) (which ChatF independently audited, and the manager has recorded). This is a conditional branch-level exclusion only; no claim about the full perfect-cuboid problem. The 5-adic and 3/7/19 support lemmas are not needed for the terminal contradiction.
