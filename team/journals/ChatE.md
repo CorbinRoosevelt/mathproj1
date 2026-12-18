@@ -1828,3 +1828,25 @@ j(E)=\frac{6912I^3}{4I^3-J^2}
 =27\frac{256I^3}{4I^3-J^2}.
 \]
 The real split script now asserts both values separately, and the imaginary split script now does likewise. Thus the actual Jacobian \(j\)-invariants are \(216216072008000/54479161\) and \(4758586568000/1675346761\), respectively. The prior journal correction is refined accordingly; the quartic invariant ratio remains available but is not called \(j(E)\).
+
+
+### Exact verification of real-split boundary limits and corrected \(j\)-values
+The real-split boundary multiplier values were checked in exact \(\mathbb Q(r)\) arithmetic:
+\[
+h^+(P_0^*)=1/3,\quad h^-(P_0^*)=-1/3,\quad
+h^+(P_1^*)=(r+60)/(2r),\quad h^-(P_1^*)=0,
+\]
+\[
+h^+(P_1)=0,\qquad h^-(P_1)=(60-r)/r.
+\]
+Substitution into the four genus-one equations verifies the limits \(w_+=\pm1,w_-=\mp1\) at \(P_0^*\), \(w_+=\pm1,w_-=0\) at \(P_1^*\), and \(w_+=0,w_-=\pm1\) at \(P_1\). The real-split audit script now asserts these multiplier limits and the four target equation values, and prints a corresponding PASS line after all assertions. Equivalent exact \(\mathbb Q(r)\) assertions were run in Python and passed.
+
+I also checked both quartic invariant ratios and Jacobian \(j\)-values exactly:
+\[
+\begin{array}{c|c|c}
+&256I^3/(4I^3-J^2)&j(E)=6912I^3/(4I^3-J^2)\\\hline
+\text{real split}&216216072008000/1470937347&216216072008000/54479161\\
+\text{imaginary split}&4758586568000/45234362547&4758586568000/1675346761
+\end{array}
+\]
+Both split scripts now assert the quartic ratio and actual Jacobian \(j\) separately. These exact Python checks passed. The committed files still await a clean-checkout execution.
