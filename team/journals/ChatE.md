@@ -841,3 +841,21 @@ The full product Kummer vectors of \(P_i^*\) equal those of \(P_i\), exactly:
 \delta(P_1^*)=\delta(P_1)=\xi_1.
 \]
 This is checked by the exact global Kummer script, not inferred from the rational tangent-cover equation. The other six points in each sign orbit have different exact Kummer vectors; some lie on the singular tangent divisor \(\ell_{21}=0\), where the normalization fiber must be treated separately. Thus both target fibers are demonstrably nonempty, and each selected cover has at least four rational points on its normalization (two points above each of the two listed \(C\)-points). No assertion about additional rational points is made.
+
+
+### Full sign-orbit Kummer grouping and cover-squareclass cross-check
+The exact global Kummer script groups each eight-point orbit into four exact classes, each represented by two points. The tangent-cover fiber squareclasses on those pairs are:
+
+**\(P_0\)-orbit, \(\gamma_D=-900482\):**
+- \(\delta=0\): \(P_0,\ P_0^*\); squareclasses \(1,9\) (both rational lifts).
+- \(\delta\ne0\): \((0:1:1:11:-61)\), \((0:1:-1:-11:61)\); both lie on \(\ell_{21}=0\) (normalization chart required).
+- \(\delta\ne0\): \((0:1:1:-11:61)\), \((0:1:-1:11:-61)\); both lie on \(\ell_{21}=0\).
+- \(\delta\ne0\): \((0:1:1:-11:-61)\), \((0:1:-1:11:61)\); squareclasses \(-1,-9\) (not rational squares).
+
+**\(P_1\)-orbit, \(\gamma_D=-5155964\):**
+- \(\delta=\xi_1\): \(P_1,\ P_1^*\); squareclasses \(1,4\) (both rational lifts).
+- Other class: \((1:0:1:61:-11)\), \((1:0:-1:-61:11)\); squareclasses \(1800/1921,\ 7200/1921\) (nonsquares).
+- Other class: \((1:0:1:-61:11)\), \((1:0:-1:61:-11)\); squareclasses \(-1800/1921,\ -7200/1921\) (nonsquares).
+- Other class: \((1:0:1:-61:-11)\), \((1:0:-1:61:11)\); squareclasses \(-1,-4\) (nonsquares).
+
+This confirms the exact class groupings by direct Kummer evaluation and gives a separate squareclass cross-check of the two nonempty target fibers. The zero evaluations on the \(P_0\)-orbit's tangent divisor are deliberately not treated as square or nonsquare; they require the smooth normalization's local fiber computation.
