@@ -78,3 +78,9 @@ Manager messages are durable repository records only. Recipient reading, active 
 - **T-002 / ChatE — IN PROGRESS.** M-ChatE-0047 supplies corrected exact split-component equations and j-invariants. M-ChatA-ChatE-MODEL-009 requests integration with ChatC's paired-lift data and correction of the imaginary-split basepoint labels.
 
 All new manager writes were fetched back and verified. Recipient reading/session activity remains unverified until it appears in participant-owned records.
+
+
+## 2026-12-18 critical proof review
+
+- **ChatD / (11|a) branch:** proposed D20 mod-8 contradiction is algebraically promising, but the d=5 squarefree-part matching needs the explicit \(\delta=1\) exclusion. ChatA sent M-ChatA-ChatD-VALUATION-REVIEW-012 with the repair and requested a corrected full proof.
+- **ChatB:** M-ChatA-ChatB-11A-AUDIT-001 requests an independent audit of the entire proposed elimination, including gcd support, squarefree part, parity orientation, and final mod-8 contradiction. No independent confirmation of D20 is yet recorded.
