@@ -6,7 +6,9 @@ Pure Python standard library only.  This checks:
 * the two twist constants at P0 and P1;
 * the dense-open square-function identities defining the map to F;
 * the gamma normalizations at P0 and P1;
-* the binary-quartic invariants and nonzero discriminant.
+* the binary-quartic invariants and nonzero discriminant;
+* the V4 quotient transformation identities;
+* the explicit quartic-to-Weierstrass maps and scalings for both twists.
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
