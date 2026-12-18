@@ -39,7 +39,7 @@ Known rational points are \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), each 
 4. Continue while waiting; no rank scan until maps and lift conditions are checked.
 
 
-### Candidate-T-0001 — explicit Case-1 cover, quotient, and Jacobian (RECONSTRUCTED; review pending)
+### Candidate-T-0001 / Ordering A — quartic-field Case-1 cover, quotient, and Jacobian (RECONSTRUCTED; review pending)
 **Date:** 2026-12-18 01:40 UTC  
 **Evidence status:** RECONSTRUCTED. Exact identities below have been derived; independent review of the divisor-class indexing and morphism is pending. No rank, rational-point classification, or emptiness statement is claimed.
 
@@ -53,7 +53,7 @@ Q_{21}:\ -13831200a^2+3721M^2-121N^2=0,
 \quad Q_{34}:\ a^2+b^2-H^2=0,
 \quad Q_{23}:\ 121a^2+3721b^2-N^2=0.
 \]
-This is Stoll Case 1 (four distinct indices). Stoll §2 identifies the 15 disjoint-pair classes as nonzero elements of \(G=\ker\varphi\); independent confirmation for this exact indexing is pending.
+This is one Stoll Case-1 endpoint ordering (four distinct indices). Stoll §2 identifies the 15 disjoint-pair classes as nonzero elements of \(G=\ker\varphi\); independent confirmation for this exact indexing is pending.
 
 The required conic normalization is
 \[
