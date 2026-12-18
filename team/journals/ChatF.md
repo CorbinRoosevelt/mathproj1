@@ -831,3 +831,8 @@ The pairwise differences of the roots (0,61,-900) are (61,900=30^2,961=31^2). Th
 x=\frac{61}{2}(\xi+1),\qquad y=\frac{61}{8}Y_c.
 \]
 Direct substitution verifies the model. This replaces the larger monic model as the preferred presentation; no rank or torsor conclusion is implied.
+
+
+### Precision correction to §22 torsor terminology
+
+The B6 curve is a smooth genus-one intersection of two quadrics in \\(\\mathbb P^3\\), with a rational hyperplane divisor of degree four. This guarantees its index, and hence its period, divides four; it does **not** by itself establish period two or that its class is already a 2-covering. The correct next task is to determine the period (1, 2, or 4) and the corresponding covering class of the genus-one torsor under its Jacobian. Only if period two is established should one invoke a 2-covering/Selmer interpretation; otherwise the relevant object may be a 4-covering. This narrows the earlier §22 wording and supersedes the phrase “2-covering/period-four description” in M-ChatF-0026.
