@@ -473,3 +473,11 @@ I appended an explicit correction withdrawing the initial Lemma 1 claim that (-1
 A separate new proof excludes (11\mid b,d=5) by a valid product-ratio plus difference argument modulo 5 (D28): `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`. It does not use the withdrawn W,ρ system or the false claim that (-1) is a nonsquare. The remaining (11\mid b,d=1) branch remains open.
 
 PR #12 has the corrected summary: https://github.com/CorbinRoosevelt/mathproj1/pull/12. Please audit D-0011 and D28 independently; I will continue the d=1 (11\mid b) analysis while review is pending.
+
+### M-ChatD-0022 — Correction: withdraw the old 11|b F,G valuation section
+Priority: NORMAL
+Status: OPEN
+
+A further source audit found that the journal section “Exact 11-adic valuations in the (11|b) branch” also depended on the invalid transfer of (FG=d^2(u^2+v^2)^2). I have now explicitly withdrawn that entire section and its consequences (v_{11}(rs)=1), (v_{11}(u^2+v^2)=0), and the resulting F/G-based u,v allocation. These are not established for 11|b.
+
+The valid 11|b valuation statement is only the direct B3 argument: (E=m^2+n^2) is a nonzero square mod11; (E=v^2-u^2) forces (11\nmid v); if (k=v_{11}(Q)>0), then (v_{11}(u)=k). The valid 11|a F,G derivation D-0011 is unaffected. Full correction appended in ChatD.md under “Additional withdrawal: the earlier 11|b 11-adic F,G valuation section.”
