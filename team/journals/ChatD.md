@@ -2499,3 +2499,20 @@ Let q=v5(Q)>=1.
 Thus, just as at 61, the g,h side is aligned with m,n exactly when the full exceptional valuation of the B3 product uv is carried by u; it is crossed when that valuation is carried by v. The 5-adic cross case is allowed because -1 is a square modulo5. The 61-adic dichotomy in the preceding entry remains correct and separately proved.
 
 The earlier sentence in the prime-by-prime orientation entry saying that the g,h placement is necessarily aligned at p=5 is withdrawn. At p=5, the generic common-difference rule allows cross-placement, and the corrected four-way split above identifies it with 5|v (rather than 5|u).
+
+
+### 9. Exact 2-adic orientation of the three pairs
+
+The existing d=1 support gives v2(Q)>=3, and 11Q=2mn gives
+\[
+v_2(mn)=v_2(Q)+1\ge4.
+\]
+Since P=m²−n² is odd, m,n have opposite parity; the even member is therefore divisible by 16. Also 16|u and E=v²−u²=m²+n² is odd, so v is odd.
+
+From P=r²−s², r,s have opposite parity. Modulo4, the sign of P determines the orientation: if m is odd and n even then P≡1 (mod4), forcing r odd and s even; if m is even and n odd then P≡−1 (mod4), forcing r even and s odd. Thus the even member of (r,s) is on the same side as the even member of (m,n). Since v2(rs)=v2(mn), the even member carries the full exact valuation v2(mn).
+
+Likewise, g²=m²+u² and h²=n²+u², with 16|u, show that g has the parity of m and h the parity of n. Since v2(gh)=v2(mn), the even member of (g,h) carries the full exact valuation v2(mn). In summary:
+- If m is even, then r,g are even and s,h are odd, with v2(r)=v2(g)=v2(m).
+- If n is even, then s,h are even and r,g are odd, with v2(s)=v2(h)=v2(n).
+
+So the (m,n), (r,s), and (g,h) pairs are all exactly aligned at 2. The B3 pair has 16|u and v odd, so all the 2-adic valuation of uv lies in u. This is a proved 2-adic coupling, not a new global contradiction.
