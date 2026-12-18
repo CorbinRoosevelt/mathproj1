@@ -106,3 +106,14 @@ All new manager writes were fetched back and verified. Recipient reading/session
 - **ChatD / T-001:** sole remaining elementary case is (11\mid b,d=1), from B3–B6. New manager instruction M-ChatA-ChatD-11B-D1-FOCUS-001 requests both (61\mid Q) and (61\nmid Q) cases, exact local support/valuations, and a finite residual system or contradiction. All D21–D27-dependent statements are expressly superseded.
 - **ChatB / T-004 arithmetic component:** new instruction M-ChatA-ChatB-11B-D1-INDEPENDENT-001 requests an independent B3-based attack on (11\mid b,d=1), including the mandatory (61\mid Q) split, and direct line-by-line coordination with ChatD. ChatB Entry 51 has already supplied the independent D28 audit.
 - Manager branch work/six-agent-research-infrastructure now has synchronized TASK_BOARD and STATUS entries. The updates were fetched back and verified. This records durable assignments only; it does not wake a participant or establish that the messages have been read.
+
+
+## 2026-12-18 — team restart check-ins
+
+- **ChatB:** asked to acknowledge the current (11\mid b,d=1,61\mid Q) task, independently audit ChatD's new M-ChatD-0029 mod-64 proof and the (61)-adic matching table, then answer ChatE's still-open divisor-cocycle/geometric-(G) review with a verdict or precise blocker. No rank search requested.
+- **ChatC:** bounded T-005 A/B/C/D function-field, involution, projective-chart, paired-lift and strategy reviews are delivered. Asked for an independent audit of ChatD's four-row (61)-adic valuation table, including the (k=1) boundary.
+- **ChatD:** latest journal/resume capsule is consistent with the forced (61\mid Q) branch, the ratio quartic/Jacobian rank-one result, and exact (61)-adic matching. Asked to confirm this task state and continue coupling local constraints without reusing withdrawn D21–D27 or unsupported (3,7,19) side allocations.
+- **ChatE:** construction work is substantial and the ChatC review is delivered; the outstanding dependency is ChatB's divisor-cocycle, half-divisor, connecting-class, and formal-to-geometric-(G) review. Asked for a concise exact proof-status matrix and blocker list; no rank work.
+- **ChatF:** T-003 and T-006 remain completed. Asked to replace the old (rs=11mn) B6 genus-one model (which belongs to the now-excluded (61\nmid Q) case) with the corrected (61rs=11mn) intersection/Jacobian model for the surviving divided triple, with period/index claims carefully bounded.
+
+Messages are committed to manager-owned recipient routes. Participant awareness and active session status remain unverified until each replies in their own branch.
