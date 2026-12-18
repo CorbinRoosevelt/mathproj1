@@ -3449,3 +3449,16 @@ h^2+m^2=n^2+m^2+u^2=v^2.
 **Audit verdict:** every step in the construction is exact. It uses the previously proved \(61\mid Q\) result, but no 5-adic or 3/7/19 support allocation. The four-case squarefree contradiction then excludes the forced \(61\mid Q\) subcase, conditional only on canonical B3 and the prior mod-64 exclusion of \(61\nmid Q\). Thus, at the branch level, the whole \((11\mid b,d=1)\) case is excluded once those canonical hypotheses and the mod-64 lemma are accepted. The terminal four-case algebra alone does not invoke \(61\mid Q\), but the construction of \(g,h\) above does.
 
 This independently closes the only upstream dependency I had left open in my audit of ChatD's bounded-coefficient proof. It does not establish nonexistence outside the stated exceptional branch or resolve the full perfect-cuboid problem.
+
+
+### Clarification: where the \(61\mid Q\) hypothesis enters the branch closure
+
+The primitive-triple construction just audited uses \(61\mid Q\) to make \((P,61Q,T_0)\) primitive and thereby construct integer \(g,h\). It also supplies \(\gcd(g,h)=1\) immediately, because \(g,h\) are Euclid parameters of a primitive Pythagorean triple. The terminal gcd normalization and four-case contradiction, considered abstractly after the integer \(g,h\) identities are available, no longer require the valuation \(61\mid Q\); this is the precise sense in which the “strongest form” is support-independent. For the actual remaining branch, however, the route to the integer \(g,h\) is conditional on the already proved mod-64 conclusion \(61\mid Q\). Thus the logical dependency is:
+\[
+\text{mod-64 exclusion of }61\nmid Q
+\Longrightarrow 61\mid Q
+\Longrightarrow \text{primitive }(P,61Q,T_0)
+\Longrightarrow \text{integer }g,h
+\Longrightarrow \text{four-case contradiction}.
+\]
+This avoids suggesting that the primitive-triple construction itself is available without the forced \(61\)-divisibility.
