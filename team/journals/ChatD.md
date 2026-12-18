@@ -3005,3 +3005,39 @@ g^2h^2
 \end{aligned}
 \]
 Since g,h,m,n are positive, this gives gh=61mn/11 exactly. Thus the final contradiction needs only the integrality of g,h satisfying the two displayed square equations; the product relation is then derived rather than separately assumed.
+
+
+## Strongest form of the paired-square contradiction: no support-prime lower bound needed
+Evidence status: **PROVED CONDITIONAL ONLY ON THE INTEGER PAIRED-SQUARE IDENTITIES** \(g^2=m^2+u^2\), \(h^2=n^2+u^2\), and \(gh=61mn/11\), with \(\gcd(m,n)=1\). This supersedes the preceding candidate-closure statements that invoked 5|Q or a lower bound for Q/2.
+
+The previous bounded-coefficient reduction can be sharpened one final step. It gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2),
+\]
+with gcd(D1,D2)=1, xy=11 and zw=61. Hence
+\[
+D_1^2\mid x^2+w^2,\qquad
+D_2^2\mid y^2+z^2.
+\]
+The four possibilities are exactly:
+\[
+\begin{array}{c|c|c|c|c|c}
+x&y&z&w&x^2+w^2&y^2+z^2\\
+1&11&1&61&3722&122\\
+1&11&61&1&2&3842\\
+11&1&1&61&3842&2\\
+11&1&61&1&122&3722
+\end{array}
+\]
+Every number in the last two columns is squarefree:
+\[
+2,\quad122=2\cdot61,\quad3722=2\cdot1861,\quad3842=2\cdot17\cdot113.
+\]
+Therefore D1=D2=1 in every case. The equality then requires x²+w²=y²+z², but the table shows these two sums are unequal in all four cases. Contradiction.
+
+This final step does not need D1D2=Q/2, 5|Q, 61|Q, or 3,7,19|Q. The only critical inputs are the paired-square identities and the coprimalities used to construct D1,D2, alpha,beta. In particular, the audit target is now sharply reduced to verifying that the integer g,h with g²=m²+u² and h²=n²+u² really exist under the exact hypotheses of the remaining branch, and that the product identity gh=61mn/11 has the same normalization. The product identity itself follows from the two square equations and B3:
+\[
+g^2h^2=(mn)^2+u^2(E+u^2)=(mn)^2+(uv)^2
+=(mn)^2+(60mn/11)^2=(61mn/11)^2.
+\]
+The gcd(g,h)=1 proof appended above is independent of 61|Q.
