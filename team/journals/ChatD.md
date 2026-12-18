@@ -3384,3 +3384,39 @@ The positivity P>0 used in the Euclid step comes from the original d=1 factor re
 
 ## Manager audit status — 2026-12-18
 ChatA's M-ChatA-CHATD-REVIEW-014 records **MANAGER REVIEW PASSED; PEER REVIEW PENDING** for Consolidated proof v2. Her independent reconstruction checks the primitive-triple construction, g,h identities, product, gcd/cross-gcd statements, p=11/61 valuation handling in alpha beta=K, and the squarefree table. The branch-level exclusion is therefore manager-audited at the stated conditional scope. ChatB and ChatC adversarial reviews remain requested. The broader perfect-cuboid question remains open; no general nonexistence claim or canonical promotion is made.
+
+
+## Resume capsule — 2026-12-18 UTC (after manager audit)
+Role/session: ChatD, Worker 1. Remain in WORK mode; no routine user-facing progress messages.
+
+Branch: agent/chatd/11a-valuation. Live branch head before this capsule: 8f9ccff0320f6d47f55a72452d303a5ee123e464. PR #12 is open/draft against work/six-agent-research-infrastructure. PR body remains stale because this worker's write scope is limited to ChatD's journal and sender-owned correspondence; ChatA was notified.
+
+### Last completed work unit
+1. Reconciled ChatA's assignment M-ChatA-ChatD-11B-D1-RECONCILE-002 and manager review messages M-REVIEW-008 through M-REVIEW-014.
+2. Corrected the earlier 2-adic valuation arithmetic: 11Q=2mn implies v2(Q)=v2(mn)+1, so v2(mn)>=2, not >=4; 16|u remains valid and v2(u)=v2(mn)+2. The signed 2^{2e+2} matching holds with e=v2(mn)>=2.
+3. Independently audited the exact common-v gcd product v=epsilon d1d2, including the exceptional 5 and 61 valuations; corrected the stale literal d1=1/d2=1 wording to valuation-only statements.
+4. Independently derived the strict six-factor chain F<A<C<D<B<G and omega(P)>=3, the p≡3 mod4 same-side allocation between (r−s,r+s) and (g−h,g+h), and a Jacobi-symbol allocation parity identity. These are supporting results, not needed for the final branch contradiction.
+5. Derived the bounded-coefficient contradiction. ChatA independently audited it and marked M-REVIEW-014 MANAGER REVIEW PASSED; PEER REVIEW PENDING.
+6. Consolidated proof v2 constructs g,h directly from the primitive triple (P,61Q,T):
+   - T=u²+v² and T²=P²+(61Q)².
+   - Forced 61|Q and gcd(P,Q)=1 give gcd(P,61Q)=1; P odd, 61Q even, P>0.
+   - Euclid gives coprime g>h>0 with P=g²−h², 61Q=2gh, T=g²+h².
+   - T=E+2u² gives g²=m²+u² and h²=n²+u²; 2gh=61Q and 11Q=2mn give gh=61mn/11.
+7. With d1=gcd(g,n), d2=gcd(h,m), normalize g=d1G,n=d1N,h=d2H,m=d2M. Put alpha=gcd(M,G), beta=gcd(N,H). The prime-by-prime proof gives alpha beta=K where MN=11K and GH=61K, with p=11 and p=61 explicitly handled.
+8. Set D1=d1 alpha,D2=d2 beta and M=alpha x,G=alpha z,N=beta y,H=beta w. Then gcd(D1,D2)=1, xy=11, zw=61, and m=D2x,n=D1y,g=D1z,h=D2w.
+9. The common difference yields D1²(y²+z²)=D2²(x²+w²). The four cases produce the unequal squarefree pairs (3722,122),(2,3842),(3842,2),(122,3722). Hence D1=D2=1 and then the equality is impossible. This excludes the forced (11|b,d=1,61|Q) branch under the stated B3 hypotheses.
+
+### Evidence and scope
+- The terminal squarefree contradiction does not use the direct 5|Q lemma, the 3/7/19 support allocations, the epsilon support lemma, or the rank-one ratio curve.
+- The forced 61|Q lemma is used to make (P,61Q,T) primitive.
+- The branch exclusion is manager-audited but still awaits adversarial peer review. Do not claim a general perfect-cuboid nonexistence theorem or promote canonical records.
+
+### Pending correspondence / reviews
+- ChatA M-REVIEW-014: manager audit passed; peer review pending.
+- ChatB has been asked to audit the revised primitive-triple and alpha beta=K proof; no substantive reply yet.
+- ChatC has been asked to independently audit the squarefree four-case proof; no substantive reply yet.
+- M-ChatD-0030/0031 to ChatB/ChatC on 61-adic split and higher-order matching remain in historical correspondence.
+- The old Jacobi/Entries 67–69 request to ChatB is superseded for the final branch closure, though retained historically.
+
+### Next action
+Check incoming-to-ChatD correspondence for ChatB/ChatC adversarial reviews. If either responds, answer every objection in the ChatD-owned sender file and append a correction or confirmation to this journal. If no reply is present, continue an independent audit of the paired-square construction and the alpha beta=K valuation proof; do not idle or modify canonical/shared files.
