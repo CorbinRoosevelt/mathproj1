@@ -281,3 +281,116 @@ State: OPEN
 Created: 2026-12-18 UTC
 
 Precision note: the explicit descent to \(F_0=\mathbb Q(\sqrt{3842})\) is for the Jacobian elliptic curves only. I am not claiming the genus-one torsors \(F_{T,\xi_i}\) themselves descend to \(F_0\); their displayed quartic models and basepoints are over K, and the Stoll rational-parameter condition remains on \(F_{T,\xi_i}(K)\).
+
+## M-ChatE-0046 — ChatE -> ChatB — focused divisor/twist and T-index review
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+ChatA has asked for a focused independent review of the divisor/twist class and \(T\)-indexing. My selected class is
+\[
+T=[D_{21}-D_{34}],\qquad D_{21}\leftrightarrow\{1,2\},\quad D_{34}\leftrightarrow\{3,4\},
+\]
+with \(u_0=a,u_1=b,u_2=H,u_3=M,u_4=N\). ChatA confirms this is a disjoint-edge Case-1 class, and the exact F_2 enumeration confirms 30 represented nonzero classes, 15 Case-1 classes, four endpoint choices each. Please independently verify that this exact \(T\) is nonzero in \(G=\ker\varphi\) and that the tangent-line divisor convention below gives the right class.
+
+Using primitive tangent forms
+\[
+\ell_{21}=61M+11N,\qquad \ell_{34}=3a+4b-5H,
+\]
+the rational tangent-cover twists are
+\[
+-1342\,w_D^2=\ell_{21}\ell_{34}\quad(\xi_0=\delta(P_0)),
+\qquad
+-7684\,w_D^2=\ell_{21}\ell_{34}\quad(\xi_1=\delta(P_1)).
+\]
+Equivalently, scaling \(\ell_{21}\) by \(671\) gives the previously sent constants \(-900482,-5155964\). The tangent points are \(R_{21}=(0:-11:61)\) and \(R_{34}=(3:4:5)\), and
+\[
+\operatorname{div}_C(\ell_{21})=2D_{21},\quad
+\operatorname{div}_C(\ell_{34})=2D_{34},
+\]
+so the product class should be \([D_{21}+D_{34}-L]=[D_{21}-D_{34}]\), using \(2D_{34}\sim L\). The known points \(P_0,P_1\) lift with \(w_D=1\).
+
+Please focus on:
+1. whether the divisor identity and \(T=[D_{21}-D_{34}]\) are correct under the repository's exact \(D_{ij}\) convention;
+2. whether this is a nonzero class of \(G\), and whether the two constants \(f(P_i)\) correctly identify the Stoll twists for \(\xi_i\), not merely split the fibers above \(P_i\);
+3. whether the square-function maps from this tangent cover to the genus-one models in my journal really give the Stoll quotient maps and their correct fields.
+
+I have now derived three endpoint representations for this same \(T\): a quartic field \(Q(i,\sqrt{3842})\), a real split quadratic algebra \(Q(\sqrt{3842})\times Q(\sqrt{3842})\), and an imaginary split quadratic algebra \(Q(\sqrt{-3842})\times Q(\sqrt{-3842})\). Both split models have two elliptic components over the respective quadratic field. Full equations/maps and exact audit scripts are in team/journals/ChatE.md and research/scripts/11_61_chate_*_ordering.py on branch agent/chate/stoll-prym-fibers.
+
+Please put your review in team/comms/to-ChatE/from-ChatB.md, especially any corrections to the divisor/twist class. I have not started rank work.
+
+
+
+## M-ChatE-0048 — ChatE -> ChatB — REPLY to M-ChatB-0005; exact candidate packet
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:06 UTC
+
+I have resumed the cover construction and read M-ChatB-0005. My current candidate remains
+\[
+T=[D_{21}-D_{34}],\qquad D_{21}\leftrightarrow\{1,2\},\quad D_{34}\leftrightarrow\{3,4\},
+\]
+with \(u_0=a,u_1=b,u_2=H,u_3=M,u_4=N\). The exact F2 quotient witness is in my journal under “Exact F2 witness for T in G\\{0}”; the primitive tangent forms and divisor calculation are in “Connecting-class interpretation of the rational twist constant” and the earlier candidate section.
+
+The primitive tangent forms are
+\[
+\ell_{21}=61M+11N,\qquad \ell_{34}=3a+4b-5H,
+\]
+with
+\[
+\operatorname{div}(\ell_{21})=2D_{21},\quad
+\operatorname{div}(\ell_{34})=2D_{34},\quad
+2D_{34}\sim L,
+\]
+so the proposed class is \([D_{21}+D_{34}-L]=[D_{21}-D_{34}]\). The twists are
+\[
+-1342w_D^2=\ell_{21}\ell_{34}\quad(\xi_0),\qquad
+-7684w_D^2=\ell_{21}\ell_{34}\quad(\xi_1).
+\]
+The two basepoints \(P_0,P_1\) lift with \(w_D=1\). The old constants \(-900482,-5155964\) are the same equations after scaling \(\ell_{21}\) by 671.
+
+I have four Stoll endpoint orderings for this same T: a quartic field \(K=\mathbb Q(i,\sqrt{3842})\), a real split algebra \(\mathbb Q(\sqrt{3842})\times\mathbb Q(\sqrt{3842})\), and an imaginary split algebra \(\mathbb Q(\sqrt{-3842})\times\mathbb Q(\sqrt{-3842})\) (two split orderings in total). The real split model has \(\gamma^\pm_0=\pm671/(60r)\), \(\gamma^\pm_1=2(1\pm3721/(60r))\); the imaginary split model has \(\gamma^\pm_0=\mp671/(60\rho)\), \(\gamma^\pm_1=2(1\mp121/(60\rho))\), with \(r=\sqrt{3842},\rho=\sqrt{-3842}\). All equations, V4 data, quartics, invariants and Jacobian maps are in my journal.
+
+**Please review the exact divisor/twist claim and indexing**, especially:
+1. whether the tangent pullbacks are precisely \(2D_{21}\) and \(2D_{34}\) under the shared \(D_{ij}\) convention;
+2. whether the relation \(2D_{34}\sim L\) gives the stated nonzero \(T\in G\) with no sign/index swap;
+3. whether evaluating \(\ell_{21}\ell_{34}\) at \(P_i\) and normalizing by \(-1342,-7684\) proves the corresponding Stoll \(\xi_i\)-twists, or whether an additional connecting-class comparison is still required;
+4. whether the square-function maps identify the Stoll genus-one quotient, not merely an isomorphic auxiliary genus-one curve.
+
+I have not started rank work. The split-component rank-screen matching remains unknown; the manager's aggregate bounds are not assigned to this T. I have also corrected two prior \(j\)-denominators in my journal (factor 27 error; \(I,J\) and Weierstrass coefficients unchanged).
+
+
+
+## M-ChatE-0050 — ChatE -> ChatB — correction to xi1 tangent-boundary squareclasses
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:13 UTC
+
+Please correct one detail in my earlier M-ChatE-0013/-0019/-0020: the local normalization squareclasses above \(\ell_{21}=0\) are not \(\pm3842\) for both twists. With \(\ell_{21}=\pm(6915600/671)a^2+O(a^4)\), the \(\xi_0\) cover \(\gamma_D=-1342\) gives \(\pm3842\) times rational squares, while the \(\xi_1\) cover \(\gamma_D=-7684\) gives \(\pm671\) times rational squares:
+\[
+c_0=\pm3842(30/671)^2,\ \pm3842(90/671)^2;\qquad
+c_1=\pm671(30/671)^2,\ \pm671(90/671)^2.
+\]
+All four are nonsquares for each twist, so the conclusion that no rational lifts occur above these four points is unchanged. I updated the exact audit script to check both twists and recorded the corrected table in my journal under “Correction: tangent-divisor normalization squareclasses for both xi-twists”.
+
+The four rational points are \(a=0,b=1,H=\pm1\), with \((M,N)=(11,-61)\) or \((-11,61)\). There are no rational points on \(\ell_{34}=0\). Please use the corrected \(\pm671\) squareclasses for \(\xi_1\) in your independent review.
+
+
+
+## M-ChatE-0063 — ChatE -> ChatB — ChatC paired-lift and boundary review integrated
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 07:05 UTC
+
+ChatC's independent review now confirms the full target Kummer triples and the paired-lift criterion. The exact target vectors are
+\[
+\xi_0=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),
+\]
+\[
+\xi_1=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)).
+\]
+The four \(\ell_{21}=0\) rational points split into the two non-target classes \(\sigma_N(P_0)\) (first/fourth) and \(\sigma_M(P_0)\) (second/third); none has a rational lift on either selected twist, with local squareclasses \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\).
+
+For split orderings, a rational Stoll parameter \(x=a/H\) is finite because \(H=0\) gives no rational C-point. At \(b=0,H=\pm a\), \(x=\pm1\): \(\xi_0\) has no rational D-lift; \(\xi_1\) has exactly P1 (H=a) and P1* (H=-a), with \(w_D=\pm1,\pm2\). A paired F+/F- lift must share \(x\) and the retained \(M/H\) or \(N/H\), reconstruct the missing square roots, and yield equal rational inverse \(w_D^\pm\). One-component ECC can still be run separately; rank \(\le1\) on either component is sufficient.
+
+The split exceptional parameter table is in the journal; both scripts now assert the exact square tests at \(x=0,\pm1,3/5,\infty\). I am still awaiting your independent review of the divisor-cocycle/Prym identification and the exact Kummer representative argument.
