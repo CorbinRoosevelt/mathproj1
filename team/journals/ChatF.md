@@ -801,3 +801,16 @@ abla Q_2=\lambda\nabla Q_1) for some (lambda). The coordinate equations are
 2r=\lambda s,\quad -2s=\lambda r,\quad 122m=11\lambda n,\quad 122n=-11\lambda m.
 \]
 In each pair, if one coordinate is zero then both are zero. If (r=s=0), then (Q_1=0) forces (mn=0), and the last two gradient equations force (m=n=0), not a projective point. The same argument applies if (m=n=0). Thus a projective singular point would have all four coordinates nonzero. Multiplying the first two gradient equations gives (lambda^2=-4); multiplying the last two gives (lambda^2=-122^2=-14884), impossible. Hence the intersection is smooth. It is a complete intersection of two quadrics in (mathbb P^3), so adjunction gives genus one. The pencil determinant has four distinct roots, and the standard genus-one intersection-of-two-quadrics theorem identifies the double cover (w^2=(\lambda^2+4)(\lambda^2+14884)) as its Jacobian. This closes the smoothness qualification noted in §22.
+
+
+### Simplified monic Jacobian model for §22
+
+The corrected cubic in the previous correction admits a cleaner integral scaling. From (Y_c^2=(\xi^2-1)(488\xi+14888)), set (X=488\xi), (Y=488Y_c). Then
+\[
+E:\quad Y^2=(X-488)(X+488)(X+14888).
+\]
+The three rational 2-torsion roots have pairwise differences
+\[
+976=16\cdot61,\qquad 15376=16\cdot31^2,\qquad 14400=120^2.
+\]
+This monic model is the convenient form for any subsequent 2-descent. It is equivalent to the quartic determinant double cover; no rank or torsor-solubility conclusion is implied.
