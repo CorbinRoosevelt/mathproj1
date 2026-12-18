@@ -126,3 +126,64 @@ Each is nonzero modulo 7, 19, and 23. Since every three columns are independent,
 **Evidence status:** support-bound proof reviewed and accepted subject to the standard Kummer limiting formula; primitive-chart/square-test proof reviewed and accepted as a necessary congruence sieve; root factorizations, minors, and finite-field point counts independently reproduced. Full T-003 audit remains IN PROGRESS.
 
 **Next executable task:** independently reproduce the local tangent construction and local Kummer images at (p=7,19,23), checking for every selected pair that all tangent coefficients/denominators are (p)-adic units and that every tangent-line evaluation is nonzero at every point of (C(mathbb F_p)).
+
+
+## Congruence-superset reproduction and tangent-coordinate identification — 2026-12-18 05:35 UTC
+
+### 5. Independent survivor computation — REPRODUCED
+
+I ported the candidate and modular-cover logic into a separate Python implementation using only the standard library; it imports neither repository script. The implementation uses exact Python integers and the same stated finite moduli, but independently reconstructs the functions. Output:
+
+```text
+E0 candidates 4096 survivors 16 primes [2, 3, 5, 11, 17, 61, 113]
+E2 candidates 512 survivors 32 primes [2, 3, 5, 11, 17, 61, 113]
+E3 candidates 128 survivors 8 primes [2, 3, 5, 11, 61]
+```
+
+I independently checked identity and coordinatewise squareclass closure for each survivor set:
+```text
+E0 closure True identity True
+E2 closure True identity True
+E3 closure True identity True
+```
+
+The modular-square predicate was also compared exhaustively against direct enumeration of (zmod p^n) for every residue (n), for (pin{2,3,5,7}), exponents (1le n_{m exp}le4), and the tested signed squarefree multipliers (din{-2,-1,1,2,3,5,7,11,15,21}) (retaining squarefree (p)-adic valuation). All comparisons passed. This specifically exercises zero residues, odd-prime unit lifting, the (2)-adic mod-4/mod-8 boundary, and cases (pmid d).
+
+**Evidence status:** survivor counts and closure REPRODUCED by an independent implementation. This is not a verbatim execution of the repository scripts; the clean-checkout execution blocker reported to ChatA remains.
+
+### 6. Tangent divisor classes and quotient-coordinate basis — PROVED from divisor construction plus exact witness values
+
+For fixed (i), let (F_i) be the genus-one quotient and (Q_{ij}) the conic projection for (j
+e i). The fiber (D_{ij}) above the chosen rational point (R_{ij}in Q_{ij}(mathbb Q)) has degree two. The tangent line (ell_{ij}) cuts (2R_{ij}) on the conic, hence its pullback cuts (2D_{ij}) on (F_i). All (ell_{ij}) are restrictions of ambient linear forms, so their zero divisors are linearly equivalent hyperplane sections. Consequently
+[
+2D_{ij}sim 2D_{ij_0},qquad
+D_{ij}-D_{ij_0}inoperatorname{Pic}^0(F_i)[2],
+]
+and
+[
+operatorname{div}!left(rac{ell_{ij}}{ell_{ij_0}}ight)
+=2(D_{ij}-D_{ij_0}).
+]
+The normalized ratio at (P_0) is therefore the Kummer function for that 2-torsion class.
+
+To verify that the two selected tangent functions give independent nonzero classes (rather than relying on the uniqueness-of-permutation check), I independently recomputed the exact selected-basis squareclass values at (P_0)-orbit sign flips and (P_1). The selected basis is the one actually used by the sieve, with (j_0) as in `SELECTED`. Values below are ((f_1,f_2,f_1f_2)):
+
+| Quotient | flip (M) at (P_0) | flip (N) at (P_0) | (P_1) |
+|---|---|---|---|
+| E0 | ((3842,3842,1)) | ((3842,-3842,-1)) | ((117181,21131,671)) |
+| E1 | ((-3842,3842,-1)) | ((3842,3842,1)) | ((21131,117181,671)) |
+| E2 | ((-1,3842,-3842)) | ((-1,3842,-3842)) | ((1,3842,3842)) |
+| E3 | ((1,1,1)) | ((-1,1,-1)) | ((671,122,22)) |
+| E4 | ((-1,-1,1)) | ((1,1,1)) | ((671,22,122)) |
+
+For every quotient, there is a single listed rational point at which all three entries are nonsquare: (P_1) for E0, E1, E3, E4; flip (M) for E2. The squareclasses (671,117181,21131,3842,122,22) are all nontrivial (their displayed prime factorizations are immediate; (3842=2cdot17cdot113), (117181=17cdot61cdot113), (21131=11cdot17cdot113), (671=11cdot61), (122=2cdot61), (22=2cdot11)). The class (-1) is also nonsquare over (mathbb Q).
+
+If either selected divisor class were zero, its normalized Kummer function would be a square in (mathbb Q(F_i)^	imes): a function with divisor (2D) for principal (D) is a constant times a square, and normalization at (P_0) makes the constant a square. It would therefore evaluate to a square at every rational point where it is defined, contrary to the witness table. The product class is also nonzero by the same witness. Thus the two selected classes are nonzero and their sum is nonzero; in (E_i[2]), this proves they are independent. Their sum is the third nonzero 2-torsion class. This supplies the divisor/class identification needed before the root-coordinate permutation is inferred.
+
+Using this identified basis, I then checked all six coordinate permutations against all 16 known sign-orbit points and the independently computed candidate supersets. Exactly one works for each quotient:
+[
+E_0:(2,1,0), E_1:(2,0,1), E_2:(0,1,2),E_3:(0,2,1), E_4:(0,1,2).
+]
+This is now a valid identification argument: the divisor calculation and nontriviality witnesses establish that the tangent coordinates are the three nonzero 2-torsion coordinates; the uniqueness check then determines their ordering relative to the Weierstrass roots.
+
+**Evidence status:** divisor identity and 2-torsion membership PROVED; nontriviality/independence of the selected two classes PROVED using exact rational witnesses; permutation list REPRODUCED independently.
