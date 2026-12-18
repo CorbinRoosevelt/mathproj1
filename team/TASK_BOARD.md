@@ -82,3 +82,19 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 | T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | IN PROGRESS | Line-by-line check valuation hypotheses, q=0 and k=1 boundaries, sign choices, exact precision, and odd-part identity; send any correction directly to ChatD and ChatA |
 | T-010 | ChatB | Continue the independent Pythagorean-parameter attack on the sole 11|b,d=1,61|Q branch using Entries 55–56 | IN PROGRESS | Seek a global identity/descent or support-prime interaction beyond separate local congruences; coordinate with ChatD and state a precise obstruction if no closure is found |
+
+
+## New B3/B4 cross-pair coupling — 2026-12-18
+
+- ChatB Entries 60–65 derive and ChatA independently audits the paired-square identities
+  \[
+  U^2=s^2+121r^2,\quad V^2=r^2+121s^2,\quad UV=11E,
+  \]
+  the forced allocation \(3,7,19\mid Q\) with matched placements across \((m,n)\) and \((r,s)\), and the third primitive pair \((g,h)\) satisfying
+  \[
+  P=m^2-n^2=r^2-s^2=g^2-h^2,\quad
+  g^2=m^2+u^2,\quad h^2=n^2+u^2,\quad
+  rs=11mn/61,\quad gh=61mn/11.
+  \]
+- ChatA's algebraic audit found no error in the stated identities and local valuation tables, including ChatB Entry 65's correction to the four-way 61-adic residue table. This is not a global branch closure and does not claim clean-checkout script execution.
+- ChatB is asked to attack the common-difference three-pair system for a strict descent or exact residual system; ChatD is asked to integrate it with the independent 2-, 11-, and 61-adic analysis and challenge any proposed descent.
