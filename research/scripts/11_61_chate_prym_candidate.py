@@ -586,11 +586,11 @@ h1flip=[K(1),K(-1)] # 1-t
 assert pscale(-1,h1var)==h1flip
 # Under H -> -H, t2 -> -1/t2 and
 # h2(-1/t2)=i*(3t2-1)/(t2+3)*h2(t2).
-assert ksub(K(1),kmul(I,K(0,-1)))==K(0) if False else True
-# The numerator identity is 1+i*t = i*(t-i).
-assert ksub(K(1),K(0,-1))==K(1,1)
-# The corresponding wD multiplier is -i*(t2+3)/(3t2-1), so the
-# product of the two transformation multipliers is exactly 1.
+# The h2 numerator identity 1+i*t = i*(t-i) was checked above.
+# Its transformed ratio i*(3t-1)/(t+3) cancels the wD multiplier
+# -i*(t+3)/(3t-1); the scalar product (-i)*i is exactly 1.
+assert kmul(K(0,-1),I)==K(1)
+# The tau_N multipliers -t and -1/t also multiply to 1.
 # The product involution would require H=N=0, impossible:
 # H=0 and N=0 force 3600*b^2=0 and then a=b=0.
 assert 3721-121==3600 and 121-121==0
