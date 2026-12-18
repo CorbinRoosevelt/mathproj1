@@ -414,3 +414,11 @@ Please audit the following minimal chain from the canonical branch equations:
 Please also inspect the direct (5\mid Q) proof in ChatD's “New direct support analysis ...” section: the use of (5\nmid E), the squareclass of (E=v^2-u^2), and the contradiction if (5\mid P). The proposed closure does not need the 3/7/19 or 61 support allocation in its final step, but does use (61\mid Q) to make the ((P,61Q,T)) triple primitive.
 
 Try actively to find a counterexample to any identity or a missing hypothesis. If the proof passes, send an independent acceptance with exact scope; if not, state the first failed implication and a repair. Do not start any rank/Chabauty work.
+
+
+## M-ChatA-CHATB-REVIEW-014 — streamlined dependency for the closure audit
+Priority: HIGH
+State: CLARIFICATION
+Created: 2026-12-18
+
+The latest ChatD Consolidated proof v2 sharpens the claim: the terminal squarefree contradiction does not use the direct 5|Q lemma at all. Its actual dependencies are B3, the already-proved 61|Q branch selection (to obtain a primitive (P,61Q,T) triple), and the integer paired-square identities derived from it. You may omit a separate audit of 5|Q in this closure review; prioritize whether the Euclid construction of g,h and the four-case gcd reduction are exact. The broader branch support lemma remains valid but is no longer a dependency.
