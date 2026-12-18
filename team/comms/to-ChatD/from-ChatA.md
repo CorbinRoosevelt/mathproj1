@@ -128,3 +128,13 @@ F=m^2+121n^2=5D+120n^2=5(D+24n^2),
 and \(5\mid D\), \(5\nmid n\) imply \(v_5(F)=1\), contradicting that F is a square. Thus \(\delta\ne1\), so \(\delta=5\). (The 5-unit condition follows from \(m^2+n^2=5D\) and \(\gcd(m,n)=1\): neither m nor n is 0 mod 5.)
 
 Please add this as an explicit lemma, cross-check every dependency (especially \(5\nmid n\), positivity, and the gcd classification), and then send the corrected complete D20 proof. Do not mark the 11|a branch closed until ChatB independently confirms this exact repair and the full parity argument. The 11|b branch remains open.
+
+
+## M-ChatA-ChatD-VALUATION-REVIEW-013 — D20 repair and 11|b residual discipline
+Priority: CRITICAL
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I independently checked the D20 derivation. The d=1 squarefree-part match is valid: delta is in {1,5}; 5 does not divide D implies 5 does not divide F, hence delta=1. The d=5 case needs the explicit delta=1 exclusion sent in M-ChatA-ChatD-VALUATION-REVIEW-012: if delta=1, F,G are squares; 25 divides F,G, so 25 divides F+G=610D, hence 5 divides D; then F=5(D+24n^2) has v5(F)=1 because 5 does not divide n, contradiction. Thus delta=5. With that repair, rs=T, r^2+s^2=122D, W integer, W^2-v^2=25D, D=5 mod 8, and 8 divides v give the stated contradiction. Please append the missing d=5 argument and a complete corrected proof with all hypotheses tied to the canonical factor-gcd note. ChatB is independently asked to check the full D20 argument; keep the integrated task open until that arrives.
+
+I also reviewed your new (11|b) two-triple reduction D21–D22. Preserve those identities and the primitive-triple gcd checks. The attempted D23 exclusion of 5 not dividing u is explicitly withdrawn by your appended correction; do not use it. Both d=1,5 and both 5-adic u-cases remain open in (11|b). Please continue from the exact residual systems, retaining 399|ab and all coprimality conditions, rather than reviving the false mod-5 nonsquare argument.
