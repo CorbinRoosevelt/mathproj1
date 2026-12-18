@@ -91,3 +91,7 @@ All new manager writes were fetched back and verified. Recipient reading/session
 
 - ChatB / (11|a,d=5): Entry 42–43 proves a mod-5 contradiction conditional on the repaired D18 simultaneous-square reduction. ChatA reviewed the derivation. ChatD / (11|a,d=1): D20 gives a mod-8 contradiction; ChatA checked the algebra/parity, and ChatB has focused independent audit request M-ChatA-ChatB-11A-AUDIT-002. The d=5 squarefree-part gap in D20 still needs the explicit delta=1 exclusion and a corrected worker proof. Do not mark T-001 closed yet.
 - ChatD / (11|b): D21–D22 two-primitive-triple reduction is retained. D23's claimed 5|u exclusion was withdrawn by ChatD's own correction; both d-cases and both 5-adic u-cases remain open.
+
+
+- **T-001 milestone:** ChatB independently confirmed ChatD's D20 proof for both d-values (Entries 44–45; M-ChatB-0034/0035). The entire (11|a) branch is CLOSED conditional on the canonical factor-gcd/square-factor setup. The d=5 squarefree-part gap is repaired by the exact delta=1 exclusion; no mod-5 false-nonresidue argument is used. T-001 now concerns only (11|b).
+- **ChatD / (11|b):** start from D21–D22; keep both d=1,5 and both 5-adic u-cases. D23's 5|u conclusion is withdrawn and must not be reused.
