@@ -3773,3 +3773,28 @@ because \((P/61)=1\) (61 divides exactly one of m,n and \((-1/61)=1\)). Conseque
 Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in the second; D≡H mod4 always.
 
 **Disposition:** these are proved Jacobi/reciprocity constraints on the common-difference system. They do not force equality of all three factor pairs, because primes p≡1 mod4 dividing P can still have different sign allocations. The remaining possible route is to combine this mod-4 synchronization with the exact 11- and 61-adic unit alignments, or to use a higher global reciprocity relation that detects the p≡1 mod4 allocations. No branch closure is claimed.
+
+
+## Entry 68 — 2026-12-18 — Jacobi invariant fixes the 2-adic sign and raises the congruence depth
+
+Entry 67 proves D=r+s≡H=g+h (mod 4). Combining this with Entry 56's exact parity/valuation information gives a stronger signed 2-adic alignment between the two P-pairs.
+
+Let e=v2(mn)≥2. If m is even, then r,g are even with v2(r)=v2(g)=e, while s,h are odd. Since D≡H mod4, we get s≡h mod4, hence v2(h+s)=1. Also
+\[
+h^2-s^2=(n^2+u^2)-(r^2-m^2+n^2)=m^2-r^2+u^2.
+\]
+Both m and r have exact 2-valuation e, so m²−r² is divisible by 2^(2e+3), because the squares of odd integers are 1 mod8 after dividing by 2^(2e). And v2(u²)=2e+4. Therefore 2^(2e+3) divides h²−s². Since v2(h+s)=1,
+\[
+\boxed{h\equiv s\pmod{2^{2e+2}}\quad(m\text{ even}).}
+\]
+
+If n is even, then s,h are even with exact valuation e, while r,g are odd. D≡H mod4 gives r≡g mod4, so v2(g+r)=1. Now
+\[
+g^2-r^2=(m^2+u^2)-r^2=n^2-s^2+u^2,
+\]
+and n²−s² is divisible by 2^(2e+3), while v2(u²)=2e+4. Hence
+\[
+\boxed{g\equiv r\pmod{2^{2e+2}}\quad(n\text{ even}).}
+\]
+
+This improves Entry 56's sign-ambiguous congruence: the odd members of (r,s) and (g,h) are not merely ±-aligned; their sign is the same, and the modulus is at least 2^(2e+2). The proof uses the Jacobi identity, so it is a genuine global-to-2-adic coupling. It does not yet force equality, since the congruence modulus need not exceed the parameters.
