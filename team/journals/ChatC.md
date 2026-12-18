@@ -374,3 +374,40 @@ Using the same independently computed global Kummer vectors, I also checked the 
 - the union of the two orbit images has F2-rank 3.
 
 Thus \(H'_0/H_1\) has exactly the two represented cosets in the computed image restriction. This confirms the input for Stoll's two-fiber step, not the rational points in those fibers.
+
+
+## Entry 8 — 2026-12-18 07:30 UTC — Split-algebra ECC lifting obligation
+
+The quartic-field ordering ((2,1,3,4,0)) has an explicit generic lift test in ChatE's journal: (x=a/binmathbb P^1(mathbb Q)), reconstruct (H,M,N) as rational square roots, compute (w_D), and compare the exact five-factor Kummer vector. I have reviewed that criterion and the rational tangent-divisor boundary cases.
+
+The two split-algebra orderings ((1,2,4,3,0)) and ((1,2,3,4,0)) instead use (x=a/H), and Stoll's etale algebra has two genus-one components (F^+,F^-) over the quadratic field. The current ChatE journal gives both component maps and the rational parameter but does not yet state the full generic **paired** lift test from the split Chabauty output to (D(mathbb Q)).
+
+The necessary reconstruction conditions are:
+
+**Real split ordering ((1,2,4,3,0)).** Both (F^pm) share
+[
+M^2=3600a^2+121H^2.
+]
+For (x=a/Hinmathbb Q), (H
+e0), normalize (H=1,a=x). A point of (D(mathbb Q)) must have
+[
+M^2=3600x^2+121,quad
+b^2=1-x^2,quad
+N^2=3721-3600x^2
+]
+all rational squares, with (M,b,Ninmathbb Q). The (F^+) and (F^-) Chabauty candidates must represent the same (x) and the same (M/H), since both quotient maps retain (a,H,M). Their (w_+,w_-) coordinates must be compatible with a single rational (w_D) under the two explicit formulas (w_pm=h^pm w_D/(h^pm(P)w_D(P))). Finally check the rational tangent-cover equation and the exact Kummer vector. If (H=0), then (a^2+b^2=0); no nonzero rational ((a:b)) exists, so (x=infty) gives no rational (C)-lift.
+
+**Imaginary split ordering ((1,2,3,4,0)).** Both (F^pm) share
+[
+N^2=3721H^2-3600a^2.
+]
+For (x=a/Hinmathbb Q), (H
+e0), normalize (H=1,a=x). A rational (D)-lift must have
+[
+N^2=3721-3600x^2,quad
+b^2=1-x^2,quad
+M^2=121+3600x^2
+]
+all rational squares. The two component candidates must have the same (x) and (N/H); their (w_pm) values must reconstruct the same rational (w_D). Then check the cover equation and the exact Kummer vector. Again (H=0) yields no rational (C)-point.
+
+These are necessary conditions and a concrete route to a sufficient paired test, but I have not independently verified the complete projective extension of both (w_pm) formulas at all split-ordering denominator divisors. This is a remaining proof obligation before a split-algebra Chabauty computation can be called complete. The quartic-field ordering's (x=a/b) lift test is separate and should not be mixed with these (a/H) conditions.
