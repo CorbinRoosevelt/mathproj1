@@ -77,18 +77,18 @@ where \(3842=2\cdot17\cdot113\) is squarefree and
 
 Choose rational tangent points \(R_{21}=(0:-11:61)\in Q_{21}\) and \(R_{34}=(3:4:5)\in Q_{34}\). Their tangent forms, up to rational scaling, are
 \[
-\ell_{21}=40931M+7381N,\qquad \ell_{34}=3a+4b-5H.
+\ell_{21}=61M+11N,\qquad \ell_{34}=3a+4b-5H.
 \]
 They give
 \[
-(\ell_{21}\ell_{34})(P_0)=-900482,\qquad
-(\ell_{21}\ell_{34})(P_1)=-5155964.
+(\ell_{21}\ell_{34})(P_0)=-1342,\qquad
+(\ell_{21}\ell_{34})(P_1)=-7684.
 \]
 Thus the twists are
 \[
-D_{T,\xi_0}:\ C,\quad -900482\,w^2=\ell_{21}\ell_{34},
+D_{T,\xi_0}:\ C,\quad -1342\,w^2=\ell_{21}\ell_{34},
 \qquad
-D_{T,\xi_1}:\ C,\quad -5155964\,w^2=\ell_{21}\ell_{34}.
+D_{T,\xi_1}:\ C,\quad -7684\,w^2=\ell_{21}\ell_{34}.
 \]
 The respective known points \(P_0,P_1\) lift with \(w=1\). Both constants are nonzero.
 
@@ -139,20 +139,20 @@ h_1=\frac{t_1+i}{t_1},\quad h_2=\frac{t_2-i}{3t_2-1},\quad h=h_1h_2.
 \]
 The conic identities give
 \[
-\frac{a-\alpha N}{40931M+7381N}
-=-\frac{i}{60r\cdot1342}h_1^2,\qquad
+\frac{a-\alpha N}{61M+11N}
+=-\frac{i}{120r}h_1^2,\qquad
 \frac{a-i b}{3a+4b-5H}=-i h_2^2.
 \]
 Consequently
 \[
 \frac{(a-\alpha N)(a-i b)}{\ell_{21}\ell_{34}}
-=-\frac{h^2}{60r\cdot1342}.
+=-\frac{h^2}{120r}.
 \]
 For \(P=P_0,P_1\), respectively, direct substitution gives
 \[
-\gamma_\xi=-\frac{\gamma_D}{60r\cdot1342}h(P)^2,
+\gamma_\xi=-\frac{\gamma_D}{120r}h(P)^2,
 \]
-where \(\gamma_D=-900482,-5155964\), respectively. The induced rational map on the dense open set is
+where \(\gamma_D=-1342,-7684\), respectively. The induced rational map on the dense open set is
 \[
 (a,b,H,M,N,w_D)\longmapsto
 (a,b,N,\ w_F=(h/h(P))w_D).
@@ -214,19 +214,19 @@ t_1=\frac{60ra}{61M-11N},\qquad t_2=\frac{a}{H+b},
 \]
 Then
 \[
-\frac{a-\frac{11i}{60r}N}{40931M+7381N}
-=-\frac{i}{80520r}h_1^2,\qquad
+\frac{a-\frac{11i}{60r}N}{61M+11N}
+=-\frac{i}{120r}h_1^2,\qquad
 \frac{a-ib}{3a+4b-5H}=-i h_2^2,
 \]
 and hence
 \[
 \frac{(a-\frac{11i}{60r}N)(a-ib)}
-{(40931M+7381N)(3a+4b-5H)}
-=-\frac{h^2}{80520r}.
+{(61M+11N)(3a+4b-5H)}
+=-\frac{h^2}{120r}.
 \]
 For \(P_0\), \(t_1=\infty\) on the conic parameter chart and \(t_2=0\), so \(h(P_0)=i\). For \(P_1\), \(t_1=r/60\), \(t_2=1\), so \(h(P_1)=(1+60i/r)(1-i)/2\). Thus
 \[
-\gamma_{\xi}=-\frac{\gamma_D}{80520r}h(P)^2
+\gamma_{\xi}=-\frac{\gamma_D}{120r}h(P)^2
 \]
 gives exactly \(\gamma_{\xi_0}=-671/(60r)\) and \(\gamma_{\xi_1}=1-121i/(60r)\). This is the algebraic verification of the displayed map formula
 \[
@@ -268,7 +268,7 @@ h_2=\frac{t_2-i}{3t_2-1},\quad t_2=\frac{a}{H+b}.
 \]
 The following identities are useful for all boundary charts:
 \[
-\ell_{21}=40931M+7381N=40260\,r\,a\,t_1,
+\ell_{21}=61M+11N=60\,r\,a\,t_1,
 \]
 \[
 \ell_{34}=3a+4b-5H=-\frac{a(3t_2-1)^2}{2t_2}.
@@ -320,7 +320,7 @@ This also confirms the exact ECC map \(x=u_m/u_j=a/b\in\mathbb P^1\), as opposed
 
 The rational tangent-cover constants are exactly Stoll's prescribed \(\gamma_D=\ell_{21}(P)\ell_{34}(P)\):
 \[
-\gamma_{D,0}=-900482,\qquad \gamma_{D,1}=-5155964.
+\gamma_{D,0}=-1342,\qquad \gamma_{D,1}=-7684.
 \]
 The special algebraic-tangent constants are exactly Stoll's Case-1 formula:
 \[
@@ -475,7 +475,7 @@ The corresponding \(M\)-flip tangent ratio is \(\ell_{21}(-M)/\ell_{21}(M)=-1/t_
 |---|---|---|
 | Rational point \(P\) | \((0:1:1:11:61)\) | \((1:0:1:61:11)\) |
 | \(T\) | \([D_{21}-D_{34}]\) | \([D_{21}-D_{34}]\) |
-| \(\gamma_D=\ell_{21}(P)\ell_{34}(P)\) | \(-900482\) | \(-5155964\) |
+| \(\gamma_D=\ell_{21}(P)\ell_{34}(P)\) | \(-1342\) | \(-7684\) |
 | \(h(P)\) | \(i\) | \((1+60i/r)(1-i)/2\) |
 | \(\gamma_F\) | \(-671/(60r)\) | \(1-121i/(60r)\) |
 | \(F\)-point \((a:b:N;w_F)\) | \((0:1:61;1)\) | \((1:0:11;1)\) |
@@ -510,9 +510,9 @@ E_{T,\xi_i}:\quad y^2=x^3-27I\gamma_{F,i}^{\,2}x-27J\gamma_{F,i}^{\,3}.
   \(Q_{21}:-13831200a^2+3721M^2-121N^2=0\);
   \(Q_{34}:a^2+b^2-H^2=0\);
   \(Q_{23}:121a^2+3721b^2-N^2=0\).
-- Rational tangent points \(R_{21}=(0:-11:61)\), \(R_{34}=(3:4:5)\), tangent forms \(\ell_{21}=40931M+7381N\), \(\ell_{34}=3a+4b-5H\).
+- Rational tangent points \(R_{21}=(0:-11:61)\), \(R_{34}=(3:4:5)\), tangent forms \(\ell_{21}=61M+11N\), \(\ell_{34}=3a+4b-5H\).
 - Rational tangent cover twists:
-  \(\gamma_{D,0}=-900482\), \(\gamma_{D,1}=-5155964\), with \(\gamma_D w_D^2=\ell_{21}\ell_{34}\). The representatives \(P_0,P_1\) lift with \(w_D=1\).
+  \(\gamma_{D,0}=-1342\), \(\gamma_{D,1}=-7684\), with \(\gamma_D w_D^2=\ell_{21}\ell_{34}\). The representatives \(P_0,P_1\) lift with \(w_D=1\).
 - Stoll coefficient normalization:
   \(a_1=3721/13831200,b_1=-121/13831200\);
   \(a_2=1,b_2=-1\);
@@ -745,8 +745,8 @@ On the affine chart \(q(P)=1\), its fiber over P is \(w_D=1\). Crucially, the id
 
 For the two representatives, this source formula gives exactly
 \[
-\gamma_{D,0}=\ell_{21}(P_0)\ell_{34}(P_0)=-900482,\qquad
-\gamma_{D,1}=\ell_{21}(P_1)\ell_{34}(P_1)=-5155964.
+\gamma_{D,0}=\ell_{21}(P_0)\ell_{34}(P_0)=-1342,\qquad
+\gamma_{D,1}=\ell_{21}(P_1)\ell_{34}(P_1)=-7684.
 \]
 This closes the requested divisor-function/twist comparison at the level of Stoll's theorem. The independent review of the precise pullback-divisor notation remains useful, but the construction is no longer justified merely by point membership.
 
@@ -830,10 +830,10 @@ I evaluated all eight points of each known sign orbit using the exact function d
 
 | Fiber | Point on \(C(\mathbb Q)\) | \(\ell_{21}\) | \(\ell_{34}\) | \(\ell_{21}\ell_{34}/\gamma_D\) | \(w_D\) |
 |---|---|---:|---:|---:|---:|
-| \(\xi_0\) | \(P_0=(0:1:1:11:61)\) | \(900482\) | \(-1\) | \(1\) | \(\pm1\) |
-| \(\xi_0\) | \(P_0^*=(0:1:-1:-11:-61)\) | \(-900482\) | \(9\) | \(9\) | \(\pm3\) |
-| \(\xi_1\) | \(P_1=(1:0:1:61:11)\) | \(2577982\) | \(-2\) | \(1\) | \(\pm1\) |
-| \(\xi_1\) | \(P_1^*=(1:0:-1:-61:-11)\) | \(-2577982\) | \(8\) | \(4\) | \(\pm2\) |
+| \(\xi_0\) | \(P_0=(0:1:1:11:61)\) | \(1342\) | \(-1\) | \(1\) | \(\pm1\) |
+| \(\xi_0\) | \(P_0^*=(0:1:-1:-11:-61)\) | \(-1342\) | \(9\) | \(9\) | \(\pm3\) |
+| \(\xi_1\) | \(P_1=(1:0:1:61:11)\) | \(3842\) | \(-2\) | \(1\) | \(\pm1\) |
+| \(\xi_1\) | \(P_1^*=(1:0:-1:-61:-11)\) | \(-3842\) | \(8\) | \(4\) | \(\pm2\) |
 
 The full product Kummer vectors of \(P_i^*\) equal those of \(P_i\), exactly:
 \[
@@ -846,13 +846,13 @@ This is checked by the exact global Kummer-map function definitions from the sha
 ### Full sign-orbit Kummer grouping and cover-squareclass cross-check
 The exact global Kummer script groups each eight-point orbit into four exact classes, each represented by two points. The tangent-cover fiber squareclasses on those pairs are:
 
-**\(P_0\)-orbit, \(\gamma_D=-900482\):**
+**\(P_0\)-orbit, \(\gamma_D=-1342\):**
 - \(\delta=0\): \(P_0,\ P_0^*\); squareclasses \(1,9\) (both rational lifts).
 - \(\delta\ne0\): \((0:1:1:11:-61)\), \((0:1:-1:-11:61)\); both lie on \(\ell_{21}=0\) (normalization chart required).
 - \(\delta\ne0\): \((0:1:1:-11:61)\), \((0:1:-1:11:-61)\); both lie on \(\ell_{21}=0\).
 - \(\delta\ne0\): \((0:1:1:-11:-61)\), \((0:1:-1:11:61)\); squareclasses \(-1,-9\) (not rational squares).
 
-**\(P_1\)-orbit, \(\gamma_D=-5155964\):**
+**\(P_1\)-orbit, \(\gamma_D=-7684\):**
 - \(\delta=\xi_1\): \(P_1,\ P_1^*\); squareclasses \(1,4\) (both rational lifts).
 - Other class: \((1:0:1:61:-11)\), \((1:0:-1:-61:11)\); squareclasses \(1800/1921,\ 7200/1921\) (nonsquares).
 - Other class: \((1:0:1:-61:11)\), \((1:0:-1:61:-11)\); squareclasses \(-1800/1921,\ -7200/1921\) (nonsquares).
@@ -896,12 +896,12 @@ At \(\ell_{21}=0\), the two possible sign pairs are \((M,N)=(11,-61)\) and \((-1
 \[
 \ell_{21}=
 \begin{cases}
-6915600\,a^2+O(a^4),&(M,N)=(11,-61),\\
--6915600\,a^2+O(a^4),&(M,N)=(-11,61).
+\frac{6915600}{671}a^2+O(a^4),&(M,N)=(11,-61),\\
+-\frac{6915600}{671}a^2+O(a^4),&(M,N)=(-11,61).
 \end{cases}
 \]
 Since \(\ell_{34}=4-5H\), the leading coefficient \(c\) in
-\(w_D^2=c\,a^2+O(a^4)\), for \(\gamma_{D,0}=-900482\), is:
+\(w_D^2=c\,a^2+O(a^4)\), for \(\gamma_{D,0}=-1342\), is:
 \[
 \begin{array}{c|c|c}
 (M,N)&H&c\\\hline
@@ -957,7 +957,7 @@ k_0=\frac{i(671+60r)}{11},\qquad k_1=122-11i.
 
 
 ### Resume-capsule addendum — final known-orbit checks and script scope
-- The P0 tangent-divisor local expansion was independently symbolically checked: \(\ell_{21}=\pm6915600a^2+O(a^4)\), and the four normalized leading coefficients have nonsquareclasses \(\pm3842\). The exact rational-lift audit on both known sign orbits is complete.
+- The P0 tangent-divisor local expansion was independently symbolically checked: \(\ell_{21}=\pm(6915600/671)a^2+O(a^4)\), and the four normalized leading coefficients have nonsquareclasses \(\pm3842\). The exact rational-lift audit on both known sign orbits is complete.
 - The audit script now asserts all target and non-target orbit ratios, the local P0 normalization squareclasses, and the quartic-to-Weierstrass maps. Success messages are placed after every assertion. Exact equivalent Python assertions passed.
 - The global Kummer vectors were computed by evaluating exact function definitions/tangent data copied from the shared Kummer script; the shared script itself was not executed as a file. The ChatE audit script also has not been executed as a checked-out file.
 - Latest outgoing messages to ChatA: M-ChatE-0021 (normalization boundary), -0022 (Kummer execution precision). Latest to ChatB: -0013 (normalization boundary), -0014 (precision). All are mirrored to recipient branches.
@@ -1211,7 +1211,7 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 | Genus-five curve \(C\), known \(P_0,P_1\), ten conics | **SOURCE-STATED / SHARED** | Exact shared mathematical notes and equations. |
 | \(T=[D_{21}-D_{34}]\in G\setminus\{0\}\) | **PROVED by exact finite-field enumeration** | Edge mask 528 reduces to nonzero mask 180 in the five-dimensional \(G\)-quotient; exact enumeration script lists the 30 represented classes. |
 | Divisor function \(f_T=\ell_{21}\ell_{34}/q^2\) and half-divisor class | **PROVED** | Tangent pullbacks give \(\operatorname{div}(f_T)=2(D_{21}+D_{34}-L)\); \(2D_{34}\sim L\), so the half-divisor class is T. |
-| Two rational tangent-cover twists and \(\gamma_D\) constants | **SOURCE-STATED + EXACTLY VERIFIED** | Stoll covering-collection formula; \(\gamma_D=-900482,-5155964\), exact tangent evaluations and known-point lifts. |
+| Two rational tangent-cover twists and \(\gamma_D\) constants | **SOURCE-STATED + EXACTLY VERIFIED** | Stoll covering-collection formula; \(\gamma_D=-1342,-7684\), exact tangent evaluations and known-point lifts. |
 | Connected étale double cover \(D_{T,\xi}\to C\), genus 9 | **PROVED** | Even divisor, nonzero T implies nonsquare function; normalization is connected and unramified; Riemann–Hurwitz. |
 | Case-1 field \(K=\mathbb Q(i,\sqrt{3842})\), degree 4 | **PROVED by exact arithmetic** | \(b_1=-121/13831200,b_2=-1\), squarefree \(3842=2\cdot17\cdot113\). |
 | Genus-one quotient \(F_{T,\xi_i}\), quartics and \(\gamma_F\) | **RECONSTRUCTED from Stoll Case 1; exact arithmetic checked** | Equations, quartic coefficients, \(I,J\), nonzero discriminant, and rational basepoints are recorded. |
