@@ -553,3 +553,20 @@ e1). **Missing lemma:** a nontrivial composition law on cuboid solutions that is
 - **One bounded experiment:** use the known (3)-(4)-(5) face triangle as a toy instance. Build its finite relation tensor and factor graph, compute coordinate projection collisions, flattening/slice ranks, and the exact sum of mean-width wire costs for a few planar placements. Then test the cyclic three-permutation variant. The goal is to see whether the proposed representation ever produces a strict gap between output shared-label cost and wire-network cost. A non-strict inequality is expected from geometric subadditivity; this experiment can quickly confirm that the obvious incidence construction adds no arithmetic obstruction before attempting a six-variable cuboid tensor.
 
 **Conclusion:** no proved ATG-to-cuboid bridge has been found. The only plausible route is a concrete finite incidence tensor with a nontrivial asymptotic low-cost wire representation; neither the tensor nor the required strict price gap is currently available. No claim about existence or nonexistence of a perfect cuboid follows.
+
+
+### 16a. Executed toy factor-graph check: the normalized 3-4-5 face
+
+The simplest exact incidence tensor is already instructive. Restrict the normalized face equation (x^2+y^2=1) to alphabets (A=B={3/5,4/5}). Its only solutions are
+[
+(3/5,4/5,1),qquad(4/5,3/5,1).
+]
+After suppressing the constant (d=1) factor, the relation tensor is
+[
+T=e_{3/5}otimes e_{4/5}+e_{4/5}otimes e_{3/5},
+]
+which is a two-label diagonal tensor (D_{{A,B}}(2)) after swapping the basis at the second site. Put the equation constraint at the midpoint of output sites (A,B), whose separation is (L). The two equality wires each have alphabet two and length (L/2), so the exact network cost is
+[
+(L/2)log_2 2+(L/2)log_2 2=L.
+]
+The target shared-label cost is also (Llog_2 2=L). Thus this natural equation-incidence encoding attains equality in the geometric bound; it gives no strict deficit and no arithmetic obstruction. This is a genuine small test of the proposed bridge, not a perfect-cuboid example. It supports the caution that a useful cuboid application needs a more subtle approximation or a multi-equation construction with a strict price gap, not just the incidence tensor of one Pythagorean equation.
