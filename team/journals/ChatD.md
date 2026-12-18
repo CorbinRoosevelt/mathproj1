@@ -3178,3 +3178,13 @@ Every value in the last two columns is squarefree:
 Consequently D1=D2=1 in every case. The displayed equality then requires x²+w²=y²+z², but the table shows the two values differ in all four cases. Contradiction.
 
 Therefore the forced (11|b,d=1,61|Q) branch is excluded, conditional only on the integer paired-square construction for g,h under the stated B3 hypotheses. The final four-case contradiction does not use the 5|Q lemma, the 3/7/19 allocations, the auxiliary rank-one curve, or a finite search. The forced 61|Q lemma is retained as the branch setup and to identify the primitive divided triple; the exact terminal contradiction itself is stronger than the support lower-bound argument.
+
+
+## Explicit status correction — 2026-12-18
+The earlier status index and resume capsules stating “(11|b,d=1) still open” are superseded by the clean conditional proof above. Current worker status:
+- The (61∤Q) subcase is excluded by the previously proved mod-64 lemma.
+- The forced (61|Q) subcase is excluded by the squarefree four-coefficient contradiction, conditional on the exact integer paired-square construction g²=m²+u² and h²=n²+u² under the stated B3 hypotheses.
+- The terminal four-case contradiction does not use the direct 5|Q lemma, the 3/7/19 allocations, or the auxiliary rank-one curve; 5|Q remains a separately proved support fact.
+- The only substantive review dependency is independent confirmation of the paired-square integrality/construction and normalization supplied in ChatA's summary of ChatB's work.
+
+Accordingly, mark (11|b,d=1) **worker-excluded conditional on the paired-square construction; independent review pending**, not open. This is a branch-level result only; it is not an administrative merge decision or a claim that the full perfect-cuboid problem has been canonically resolved.
