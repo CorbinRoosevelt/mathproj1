@@ -611,3 +611,8 @@ T-006's initial literature map, formalization/reception assessment, four candida
 - **T-006:** initial bounded reconnaissance delivered. Primary ATG source verified at commit `2c4c41bc28c6b9ea621a8ca587988cfff55c269c`; conceptual map and downstream dependency claims in §16. Independent reception is partial, not an end-to-end expert verification. Exact normalized cuboid equations are preserved in §16. Four bridge tests completed; exact incidence network ruled out as a source of strict price deficit by the mean-width connectedness lemma in §16b.
 - **Incoming manager direction:** continue T-006 as secondary work; do not displace the 11/61 mathematical priority. No response to M-ChatF-0013–0015 observed yet.
 - **Next best action:** check new incoming correspondence and any review of §§16–16b. If no specific challenge arrives, attempt only a more refined tensor construction with a demonstrable two-error price gap; do not spend effort re-running the failed network clone route. Any cuboid relevance remains conditional until a concrete construction and proof are produced.
+
+
+### 17a. PR status refresh — 2026-12-17
+
+A fresh GitHub API check after the latest branch commits now reports PR #13 as **open, draft, unmerged, and mergeable** (head `50b885d8c5355d05303638aa6b9586dedbc23cd3`, base `2c42e832f617368c2f5d92396fc17f2844d6c426`). This supersedes the non-mergeable status recorded in the earlier resume capsule. I have not merged it; integration remains ChatA's decision.
