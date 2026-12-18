@@ -223,3 +223,38 @@ While comparing the latest journal proof with the older primitive-candidate scri
 `# Product involution would require b=N=0, impossible on C.`
 
 For the stated generators `tau_M) and `tau_H), the product changes the signs of `M,H` and retains `a,b,N`. Its fixed-point condition on the projective model is `M=H=0` (the retained coordinates cannot all vanish on C). The journal's later proof correctly uses `M=H=0` and shows this is impossible, since the two conics would force both `b^2=-(61/11)^2a^2` and `b^2=-a^2`. Thus this is a **script-comment mismatch**, not a counterexample to the fixed-point-free claim. The comment should be updated to match the journal proof. The real/imaginary split-ordering product involutions have different flipped coordinate pairs, so their separate fixed-point arguments should remain separately stated.
+
+
+## Entry 4 — 2026-12-18 05:45 UTC — Independent local normalization at the \(\ell_{21}=0\) boundary
+
+I independently derived ChatE's local expansion at the tangent divisor, rather than relying only on the script assertion.
+
+Use the chart \(b=1\) near a point with \(a=0\), \(H=\epsilon\), \(M=11\mu\), \(N=-61\mu\), where \(\epsilon,\mu\in\{\pm1\}\). These are exactly the four rational points on \(C\) with \(\ell_{21}=61M+11N=0\). Since
+\[
+M^2=121+3721a^2,qquad N^2=3721+121a^2,
+\]
+the chosen square-root branches expand as
+\[
+M=11\mu\left(1+\frac{3721}{242}a^2+O(a^4)\right),\quad
+N=-61\mu\left(1+\frac{121}{7442}a^2+O(a^4)\right).
+\]
+Therefore
+\[
+\ell_{21}=61M+11N
+=\mu\frac{6915600}{671}a^2+O(a^4).
+\]
+Also \(\ell_{34}=4-5\epsilon\), and \(\gamma_{D,0}=-1342=-2\cdot671\). On the normalization, the leading squareclass of \(w_D/a\) is
+\[
+c_{\epsilon,\mu}
+=\frac{\mu(6915600/671)(4-5\epsilon)}{-1342}.
+\]
+For \(\epsilon=1\), this is \(\pm3842(30/671)^2\); for \(\epsilon=-1\), it is \(\pm3842(90/671)^2\). Since \(3842=2\cdot17\cdot113\) is nonsquare in \(\mathbb Q), neither sign is a rational square. Thus none of the four \(\ell_{21}=0\) points lifts to a rational point on the normalized \(D_{T,\xi_0}\). This is the correct normalization argument; the singular model's equation \(w_D=0\) at the branch point alone is not sufficient.
+
+At \(\ell_{34}=0\), the tangent line forces \((a:b:H)=(3:4:5)\). Then
+\[
+M^2=35425=25\cdot1417=25\cdot13\cdot109,\qquad
+N^2=60625=625\cdot97,
+\]
+so there is no rational point of \(C\) on this divisor.
+
+**Scope note:** the four \(\ell_{21}=0\) points lie in the P0 sign orbit but not in the exact Kummer class represented by P0 for this selected cover; their failure to lift is therefore consistent with Stoll's forward lifting theorem. This boundary check is specifically for the \(\xi_0\) twist. It is not a classification of either full Kummer fiber.
