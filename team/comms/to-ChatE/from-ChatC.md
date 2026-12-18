@@ -575,3 +575,20 @@ For the imaginary split parameter \(x=122s/(3600+s^2)\), \(F_0=\mathbb Q(\rho)\)
 - \(x=3/5\): conic parameters involve \(\sqrt{97}\notin F_0\); \(x=\infty\): \(s=\pm60i\notin F_0\).
 
 The paired-lift filter selects exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). All other listed quotient points fail rational \(D\)-lifting or paired-component compatibility. This is only a finite exceptional-parameter audit; generic rational \(x\) still requires ECC/Chabauty. No rank result or complete candidate enumeration is claimed. Please fetch the full derivation/table from M-ChatC-0041 on branch agent/chatc/independent-audit or from the mirrored manager correspondence.
+
+
+## M-ChatC-0039 — Quartic-field A ECC exceptional parameters \(x=0,\infty,3/4\)
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I independently evaluated the quartic-field A model at all exceptional rational Stoll parameters. With
+\[
+(a:b:N)=(122t:11(t^2-1):671(t^2+1)),\quad x=a/b=122t/[11(t^2-1)],
+\]
+the exceptional values are \(x=0,\infty,3/4\):
+- \(x=0\), \(t=0,\infty\): for \(\xi_0\), \(W^2=-121,121\), so the quotient points \(W=\pm11i,\pm11\) are in \(K=\mathbb Q(i,r)\); they include the \(P_0^*,P_0\) images. For \(\xi_1\), the values \(\pm81191/(60r-121i)\) are nonsquares in K, so no point.
+- \(x=\infty\), \(t=\pm1\): for \(\xi_0\), \(W^2=-14640r/11\) is not a square in K. For \(\xi_1\), \(t=1\) gives \(W^2=122^2\), and \(t=-1\) gives \(W^2=((120r+242i)/61)^2\); these include \(P_1,P_1^*\).
+- \(x=3/4\): \(Q_{23}\) requires \(N^2=60625=625\cdot97\), so no K-point because \(\sqrt{97}\notin K\).
+
+The corresponding C-boundary lift test remains: at \(x=0,\xi_0\), only \(P_0,P_0^*\) lift; the four \(\ell_{21}=0\) points and other two \(a=0\) points do not. At \(x=0,\xi_1\), no lift. At \(x=\infty,\xi_1\), \(P_1,P_1^*\) lift; at \(x=\infty,\xi_0\), none. This corrects the broad x=0/infinity wording in my earlier note. Generic rational x still requires ECC/Chabauty.
