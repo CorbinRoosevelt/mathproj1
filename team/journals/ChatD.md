@@ -38,3 +38,129 @@ Thus the earlier equality of the two square differences was an algebraic error a
 - Next action: locate the exact factor-descent source notes via repository search/tree discovery; then derive all (11)-adic valuation cases directly from (X_\pm,Y_\pm), checking (11^2) and (11^3) and preserving the independent square-difference relation.
 - Open messages: M-ChatD-0001 to ChatA (NORMAL; awaiting reply); incoming ChatB request (to be answered after source-note audit).
 - Not verified: the asserted parity orientation (x) even, (8\mid v); all cross-coprimality constraints; any exclusion of (d=1).
+
+
+### 2026-12-17 — First exact (11)-adic descent in the (11\mid a) branch
+Evidence status: **PROVED** for the lemmas and congruence identities below, conditional only on the factor-gcd setup (R1)–(R7) already proved in `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. The global branch remains **EXPLORATORY / OPEN**.
+
+Set
+[
+A=xy,quad B=uv,quad D=y^2-x^2>0.
+]
+In the (11\mid a) branch the source note gives
+[
+g_a=11d,quad g_b=d,quad d\in\{1,5\},
+]
+[
+30a=11dA,quad 30b=dB,quad
+H=dD,quad v^2-u^2=11D,
+]
+and the primitive Pythagorean equation (a^2+b^2=H^2). Therefore
+[
+121A^2+B^2=900D^2. 	ag{D1}
+]
+Also, from the exact gcd of the original legs,
+[
+30=\gcd(30a,30b)
+=\gcd(11dA,dB)=d\gcd(11A,B),
+]
+so
+[
+\gcd(11A,B)=30/d. 	ag{D2}
+]
+
+#### Lemma 1: the common 5-part is impossible in this branch; hence (d=1)
+Suppose (d=5). Then (D2) says (\gcd(11A,B)=6). Reducing (D1) modulo 5 gives
+[
+A^2+B^2\equiv0\pmod5,
+]
+because (121\equiv1\pmod5) and (900\equiv0\pmod5). Since (-1) is a quadratic nonresidue modulo 5, the only way two squares sum to zero is (A\equiv B\equiv0\pmod5). Thus (5\mid\gcd(11A,B)), contradicting that this gcd is 6. Consequently
+[
+oxed{d=1.}
+]
+This excludes the (g_a=55,g_b=5) subcase outright.
+
+With (d=1), (D2) becomes (\gcd(11A,B)=30). As (11\) is invertible modulo 30, this implies (30\mid A) and (30\mid B). Write
+[
+A=30P,quad B=30Q.
+]
+Then
+[
+\gcd(11P,Q)=1,qquad D^2=121P^2+Q^2. 	ag{D3}
+]
+The parity orientation in the source note is (x\) even, (y\) odd, (u\) odd, (8\mid v). Since (v_2(A)=1), (P) is odd; since (8\mid B=uv), (v_2(B)\ge3), so (4\mid Q). Thus (D3) is a primitive Pythagorean triple with odd leg (11P) and even leg (Q).
+
+#### Lemma 2: exact 11-adic units and the first valuation split
+Because (\gcd(11A,B)=30), we have (11\nmid B), hence (11\nmid u,v). Reducing (D1) modulo 11 gives
+[
+B^2\equiv900D^2\equiv9D^2\pmod{11}.
+]
+As (11\nmid B), this forces (11\nmid D). Hence
+[
+v_{11}(v^2-u^2)=v_{11}(11D)=1.
+]
+Since (\gcd(u,v)=1), the two odd/even factors (v-u) and (v+u) cannot both be divisible by 11 (their gcd divides 2). Exactly one has 11-adic valuation 1 and the other has valuation 0. Equivalently,
+[
+v\equiv u\pmod{11},quad v\not\equiv u\pmod{121},
+]
+or
+[
+v\equiv-u\pmod{11},quad v\not\equiv-u\pmod{121}.
+]
+This is a proved first-order split, not a contradiction.
+
+#### Lemma 3: a stronger exact valuation on a linear factor
+Rearranging (D1),
+[
+(30D-B)(30D+B)=900D^2-B^2=121A^2. 	ag{D4}
+]
+Both (30D) and (B) are 11-adic units. Exactly one of (30D-B) and (30D+B) is divisible by 11, because their sum is (60D), a 11-adic unit. The other factor is a unit. Taking valuations in (D4), the divisible factor therefore has valuation exactly
+[
+oxed{2+2v_{11}(A).} 	ag{D5}
+]
+In particular, (B\equiv\pm30D\pmod{11^{2+2v_{11}(A)}}).
+
+Using (11D=v^2-u^2) and (B=uv), multiply the divisible factor in (D4) by 11. The two possible expressions factor over the integers:
+[
+30(v^2-u^2)-11uv=(5v-6u)(6v+5u),
+]
+[
+30(v^2-u^2)+11uv=(5v+6u)(6v-5u).
+]
+Thus one of these two products has 11-adic valuation exactly
+[
+oxed{3+2v_{11}(xy).} 	ag{D6}
+]
+For either displayed pair, the gcd of its two linear factors divides 61: for the first pair,
+[
+5(6v+5u)-6(5v-6u)=61u,quad
+6(6v+5u)+5(5v-6u)=61v,
+]
+and (\gcd(u,v)=1); the second pair has the same determinant 61. Since (11\nmid61), at most one factor in the selected pair is divisible by 11. Therefore **one individual linear form among**
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u
+]
+has valuation exactly (3+2v_{11}(xy)), and its paired form is a 11-adic unit. In particular one of these four forms is divisible by (11^3). This is a sharp, exact valuation statement; it does not by itself contradict coprimality or parity.
+
+#### Lemma 4: Euclid parameters for the primitive triple
+From (D3), choose coprime (m>n>0) of opposite parity such that
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2. 	ag{D7}
+]
+Since (11\nmid Q), both (m,n) are 11-adic units. The first identity gives (m^2\equiv n^2\pmod{11}), so
+[
+m\equiv\pm n\pmod{11}.
+]
+Also (D\equiv2n^2\not\equiv0\pmod{11}), consistent with Lemma 2. The original four variables therefore satisfy the coupled system
+[
+xy=30P=\frac{30}{11}(m^2-n^2),quad
+uv=30Q=60mn,
+]
+[
+y^2-x^2=m^2+n^2,quad
+v^2-u^2=11(m^2+n^2). 	ag{D8}
+]
+This is the clean reduced target after removing the (d=5) case. No contradiction has yet been obtained from (D8) or (D6).
+
+#### Scope and next step
+The new proved contribution is: (d=5) is impossible; (d=1) is forced; the remaining variables obey the primitive Euclid parametrization (D7) plus the exact 11-adic valuation condition (D6). The route remains open because the 11-adic approximation of (v/u) to one of the four slopes (6/5,-5/6,-6/5,5/6) is compatible with the currently known parity and coprimality conditions. Next investigate whether (D6) can be combined with (uv=60mn), (m\equiv\pm n\pmod{11}), and the two square-difference equations in (D8) to force an impossible valuation or a smaller curve.
