@@ -806,3 +806,20 @@ This identifies the actual homomorphism (not just its source and target dimensio
 - The exact short-model scaling constants are \(\lambda_0=40r/671\) and \(\lambda_1=(9220800+4840ir)/13845841\); exact K arithmetic verifies both \(A_s=\lambda^4(-27I\gamma^2)\) and \(B_s=\lambda^6(-27J\gamma^3)\).
 - Added the Picard-functoriality homomorphism \(\Psi:\operatorname{Res}_{K/\mathbb Q}\operatorname{Jac}(F)\to\operatorname{Jac}(D)\) as the sum of pullbacks along the four conjugate \(D\to F^\sigma\) maps; Stoll §2 p. 6 states its image is the Prym and it is an isogeny onto it.
 - Sent M-ChatE-0017 to ChatA and M-ChatE-0011 to ChatB, with mirrored correspondence files on their respective branches. Still no incoming responses as of the latest check.
+
+
+### Exact Kummer vector for the two representatives
+The shared Kummer-map note fixes the quotient order \(E_0,\ldots,E_4\) and the three squareclasses per quotient. It gives
+\[
+\delta(P_0)=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1))=0,
+\]
+and
+\[
+\delta(P_1)=
+((671,21131,117181),\,
+(671,117181,21131),\,
+(1,3842,3842),\,
+(671,122,22),\,
+(671,22,122)).
+\]
+All entries are in \(\mathbb Q^\times/\mathbb Q^{\times2}\). The two generators of \(H_1\) are the Kummer images of the \(M\)-flip and \(N\)-flip of \(P_0\), and the full \(P_0\)-orbit image is exactly \(H_1\); the full \(P_1\)-orbit image is exactly \(\delta(P_1)+H_1\). These vectors are the reference data for the final exact-fiber check after any cover point is reconstructed.
