@@ -370,3 +370,9 @@ Priority: NORMAL
 Status: OPEN
 
 I discovered the (11\mid b) rows of D19 and the four-branch support table also depended on the invalid F,G square-factor transfer. I have withdrawn the claims (3,7,19\mid Q) (d=1), (3,7\mid P,19\mid Q) (d=5), and all associated placements. For 11|b retain only (399\mid PQ), plus the conditional B3 fact (p\mid Q,p\equiv3\pmod4\Rightarrow p\mid u,p\nmid v). PR #12 was corrected accordingly. D28's d=5 exclusion is independent and remains valid.
+
+### M-ChatD-0024 — Scope of 11|b support withdrawal
+Priority: NORMAL
+Status: OPEN
+
+I also withdrew the 11|b rows at p=3,5,7,19 of the exact exponent table, since they depended on D19's invalid support allocation. Retain the 2-adic row, direct B3 11-adic row, and D28's (5\nmid P,Q) in d=5. For d=1 the p=3,5,7,19 valuations need separate P/Q cases.
