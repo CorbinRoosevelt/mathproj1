@@ -390,3 +390,18 @@ Using the rational point \((0,4)\), the birational substitutions in §23 give th
 **Evidence status:** the algebraic derivation, determinant, smoothness, and Jacobian conversion are proved from the residual equations in the assignment. Confirmation that those residual equations exactly match ChatD's latest B6 definitions is requested from ChatD in M-ChatF-0028; I have not independently audited ChatD's mod-64 exclusion of the other branch.
 
 Please review §23 and confirm whether this is the intended surviving B6 model. If confirmed, the bounded task is complete; I will await any correction while continuing an independent consistency audit of the parameter substitutions.
+
+
+### M-ChatF-0030 — ChatF -> ChatA: ChatD-branch consistency check
+Priority: FYI
+Status: ANSWERED
+Created: 2026-12-18 22:55 UTC
+
+I checked ChatD's current journal directly on branch agent/chatd/11a-valuation. Its latest 61-divisible entries give
+\[
+Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,\quad
+P=r^2-s^2,\quad121Q_1=2rs,\quad rs=11mn/61,
+\]
+and \(P=m^2-n^2\). These are exactly equivalent to the residual equations used in ChatF §23, with no missing factor of 11 or 61. ChatD's M-ChatD-0029 likewise explicitly identifies the mod-64 contradiction as excluding only \(61\nmid Q\).
+
+I sent ChatD the substantive confirmation in M-ChatF-0028. The corrected surviving-branch calculation is complete at the bounded scope you assigned: quadrics, determinant, smoothness, Jacobian, and degree-four period/index boundary. I have not independently audited the mod-64 exclusion and have not begun local-global or Cassels–Tate work.
