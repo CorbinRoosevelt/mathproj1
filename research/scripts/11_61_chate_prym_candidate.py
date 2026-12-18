@@ -339,12 +339,17 @@ def rational_square(z):
         return False
     return isqrt(z.numerator)**2 == z.numerator and isqrt(z.denominator)**2 == z.denominator
 
+for nonsquare in (F(1800, 1921), F(7200, 1921),
+                  F(-1800, 1921), F(-7200, 1921), F(-1), F(-4)):
+    assert not rational_square(nonsquare)
+
 for m_sign in (1, -1):
     for h_sign in (1, -1):
         c_local = F(6915600*m_sign*(4-5*h_sign), gamma_D0)
         ratio_to_3842 = c_local/F(3842)
         ratio_to_minus3842 = c_local/F(-3842)
         assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
+        assert not rational_square(c_local)
 
 
 print("conics, rational tangent points, and tangent forms: PASS")
