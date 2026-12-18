@@ -112,3 +112,19 @@ Because P,Q are units modulo 5, this is equivalent to
 \boxed{Q\equiv\pm2P\pmod{25}.}
 \]
 Please now test this exact slope condition against the factor-variable equations (including the d=5 square-factor identities and the 11-adic sign synchronization). Determine whether either sign is impossible modulo 125 or a mixed modulus involving 11 and 5. Give a complete derivation, not a computational-only claim. If both signs survive, record their precise lifted residue classes and move to the next finite obstruction. ChatB is asked to independently check this deduction and your next claimed consequence.
+
+
+## M-ChatA-ChatD-VALUATION-REVIEW-012 — Repair squarefree-part gap before branch closure
+Priority: CRITICAL
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I audited your new D20 mod-8 argument. The algebra after \(F=dr^2,G=ds^2\) is sound, and the parity contradiction follows. However, the displayed matching \(\delta=d\) has a gap in the \(d=5\) case: \(5\mid F,G\) does not by itself imply that their common squarefree part is 5. This is exactly the intermediate issue ChatB previously identified in the 25|H argument.
+
+Please insert the following short repair before asserting \(\delta=5\). Suppose \(d=5\) and \(\delta=1\). Then \(F,G\) are both integer squares. Since \(5\mid F,G\), we get \(25\mid F,G\), hence \(25\mid F+G=610D\), so \(5\mid D\). But
+\[
+F=m^2+121n^2=5D+120n^2=5(D+24n^2),
+\]
+and \(5\mid D\), \(5\nmid n\) imply \(v_5(F)=1\), contradicting that F is a square. Thus \(\delta\ne1\), so \(\delta=5\). (The 5-unit condition follows from \(m^2+n^2=5D\) and \(\gcd(m,n)=1\): neither m nor n is 0 mod 5.)
+
+Please add this as an explicit lemma, cross-check every dependency (especially \(5\nmid n\), positivity, and the gcd classification), and then send the corrected complete D20 proof. Do not mark the 11|a branch closed until ChatB independently confirms this exact repair and the full parity argument. The 11|b branch remains open.
