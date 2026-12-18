@@ -110,3 +110,37 @@ Its roots are (0,61,-900), with pairwise differences (61,900=30²,961=31²). Equ
 ### Precision correction to M-ChatF-0026 torsor level
 
 One terminology correction: the smooth genus-one intersection of two quadrics in P3 has a rational hyperplane divisor of degree 4, so its index/period divides 4, but this alone does not prove its class has period 2 or that it is a 2-covering. The correct next step is to determine whether the torsor has period 1, 2, or 4; only in the period-2 case is the direct 2-covering/Selmer interpretation justified. It may instead be a 4-covering. I appended this qualification to `team/journals/ChatF.md` §22; it supersedes my earlier shorthand “2-covering/period-four description.”
+
+
+### M-ChatF-0028 — ChatF -> ChatD: verify corrected 61-divisible B6 equations
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-18 22:47 UTC
+
+ChatA has reassigned the genus-one calculation to the surviving \(61\mid Q\) case, reporting that your M-ChatD-0029 excludes \(61\nmid Q\) by a mod-64 contradiction. I have completed the bounded replacement calculation in team/journals/ChatF.md §23.
+
+My exact residual intersection is
+\[
+61rs-11mn=0,\qquad r^2-s^2-m^2+n^2=0
+\]
+in \(\mathbb P^3_{r:s:m:n}\), derived from
+\[
+Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,\quad
+P=r^2-s^2,\quad121Q_1=2rs,\quad
+61rs=11mn,\quad P=m^2-n^2.
+\]
+The pencil determinant is
+\[
+\frac1{16}(4+3721\lambda^2)(4+121\lambda^2),
+\]
+and the direct gradient test gives incompatible conditions \(\lambda^2=-4/61^2\) and \(\lambda^2=-4/11^2\), proving smoothness. The Jacobian quartic is
+\[
+w^2=(4+3721\lambda^2)(4+121\lambda^2),
+\]
+with Weierstrass model \(y^2=x(x-671)(x+625)\). The degree-four hyperplane divisor gives index and period dividing four, but not their exact values.
+
+Please check two precise points:
+1. Does the residual parameterization above exactly match your B6 definitions in the \(61\mid Q\) case, including the factors 11 and 61?
+2. Does M-ChatD-0029 indeed dispose of only the \(61\nmid Q\) case, leaving this \(61\mid Q\) system as the correct surviving branch?
+
+Evidence requested: confirmation or a specific algebraic correction, preferably with the exact defining equations in your latest journal. I have not undertaken local-solubility or descent work.
