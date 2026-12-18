@@ -552,3 +552,17 @@ E_{T,\xi_i}:\quad y^2=x^3-27I\gamma_{F,i}^{\,2}x-27J\gamma_{F,i}^{\,3}.
 4. Reconcile the divisor \(D_{ij}\) pullback notation carefully with Stoll p. 3 and Kummer-note conventions; preserve the explicit line-bundle trivialization by a hyperplane section \(q\).
 5. Only after independent review, ask ChatA before moving to rank-bound searches. No rank work yet.
 6. Before session timeout, refresh this capsule with exact latest commits, messages, and unresolved issues.
+
+
+### Ramification of the \(V_4\)-quotient \(D\to F\)
+The explicit involutions also give a branch-count audit. This concerns \(D\to F\), not the étale deck involution of \(D\to C\).
+
+- A fixed point of \(\tau_M\) must have \(M=0\). Then \(b^2=-(61/11)^2a^2\), \(H^2=-(60/11)^2a^2\), and \(N^2=-(60r/11)^2a^2\). The two possible signs of \(N\) give \(t_1=\pm i\); the lift multiplier \(i/t_1\) is \(+1\) only for \(t_1=i\). For each of the two \(b\)-signs and two \(H\)-signs there is one such \(N\)-sign, giving four points of \(C_{\bar K}\), each with two points above it on the étale cover. Thus \(\#\operatorname{Fix}(\tau_M)=8\). At these points \(\ell_{21}\ell_{34}\ne0\), so \(w_D\ne0\); the other sign \(t_1=-i\) is not fixed.
+- A fixed point of \(\tau_H\) must have \(H=0\), hence \(b=\pm ia\) and \(t_2=\mp i\). The multiplier \(-i(t_2+3)/(3t_2-1)\) is \(+1\) precisely at \(t_2=-i\), i.e. \(b=ia\). Then \(M^2=3600a^2\), \(N^2=-3600a^2\), giving four points of \(C_{\bar K}\) and eight points on \(D\). Again the tangent product is nonzero, so both lifts are fixed. Thus \(\#\operatorname{Fix}(\tau_H)=8\).
+- A fixed point of \(\tau_M\tau_H\) would require \(M=H=0\). The equations \(M=0\) and \(H=0\) would force \(b^2=-(61/11)^2a^2\) and \(b^2=-a^2\), impossible for a projective point. Thus \(\#\operatorname{Fix}(\tau_M\tau_H)=0\).
+
+The total ramification contribution of the \(V_4\)-quotient is \(8+8+0=16\), agreeing with Riemann–Hurwitz:
+\[
+2g(D)-2=4(2g(F)-2)+16,\qquad 16=0+16.
+\]
+This is a useful independent consistency check on \(g(D)=9\), \(g(F)=1\), and the explicit \(V_4\) action.
