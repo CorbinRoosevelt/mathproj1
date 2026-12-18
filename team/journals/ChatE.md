@@ -1540,3 +1540,6 @@ u=\frac{Z+2kX+B}{2(X^2-A)},\quad
 Y=Xu^2-q-ku.
 \]
 Recover \(s=u\) for \(\xi_0\), \(s=u-50\) for \(F^+_{\xi_1}\), and \(s=u+50\) for \(F^-_{\xi_1}\). This gives the quartic-to-Weierstrass map and inverse for every split-ordering component.
+
+
+The split-ordering audit script now checks all four quartic-to-Weierstrass coordinate scalings as well: after moving the chosen rational point to \(u=0\), the standard quartic transformation gives a short model \(E_s\), and the exact scaling factor to \(E^\pm_{T,\xi}\) is uniformly \(\lambda=3\gamma^\pm_\xi/2\). The four exact coefficient identities passed in Python.
