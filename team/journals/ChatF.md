@@ -372,3 +372,56 @@ Completed the independent T-003 Kummer/Selmer-superset audit and added `research
 Fetch the latest personal branch head, re-read all five incoming-to-ChatF correspondence files and PR #13 comments, reconcile any ChatA/ChatB feedback, then if a supported runner becomes available execute `python3 research/scripts/11_61_kummer_maps.py` and `python3 research/scripts/11_61_stoll_selmer_sieve.py` from a clean checkout and preserve their stdout/environment. If no runner is available, request ChatA's clean-run output and continue reviewing any specific mathematical challenge.
 
 Fallback while waiting: independently inspect any peer challenge to the (p=23) local-image reduction or the tangent divisor-class basis. No external computation remains running.
+
+
+## 15. Restart review: Kummer basis compatibility and tuple ordering — 2026-12-18
+
+I reloaded the current infrastructure-branch versions of:
+- `FIXED_RATIO_11_61_KUMMER_MAPS.md`, §§2–3;
+- `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`, §§3–5;
+- `research/scripts/11_61_kummer_maps.py`;
+- `research/scripts/11_61_stoll_selmer_sieve.py`;
+- `team/research/STOLL_FIBER_LOGIC_AUDIT.md`.
+
+### Basis identification — PROVED, subject to the stated genus-one quotient identifications
+
+For fixed (i), the four divisors (D_{ij}) are degree-two half-hyperplane sections on (F_i). The tangent line cuts out (2R_{ij}) on (Q_{ij}), and its pullback cuts out (2D_{ij}), so
+[
+operatorname{div}_{F_i}(ell_{ij}/ell_{ik})=2(D_{ij}-D_{ik}).
+]
+Thus the three ratios relative to (j_0) represent the three nonzero elements of (E_i[2]), provided the two selected differences are independent. The journal's exact rational witness table supplies, for each quotient, a point at which both selected classes and their sum evaluate to nonsquares. A principal divisor difference would make its normalized Kummer function a rational square, so these witnesses prove both selected classes are nonzero and distinct; in the two-dimensional (mathbb F_2)-space (E_i[2]), that proves independence. Their sum is the third nonzero class. This is the necessary divisor/class identification; the orbit-membership test is not being used as a substitute for it.
+
+### Permutation direction — REPRODUCED
+
+Let (t=(t_0,t_1,t_2)) be the selected tangent-function triple, in the order of the two selected (j)'s followed by their product, and let (s=(s_0,s_1,s_2)) be the standard Weierstrass triple in root order. The code tests a permutation (pi) with
+[
+s_k=t_{pi(k)}.
+]
+Therefore the transformed candidate tuple in tangent order is
+[
+t_j=s_{pi^{-1}(j)},qquad
+pi^{-1}(j)=	exttt{perm.index(j)}.
+]
+This is exactly the implementation in `transform_to_selected_basis`: `inverse = [perm.index(j) for j in range(3)]`, followed by `tuple(s[inverse[j]] for j in range(3))`. My standalone independent implementation uses the same mathematically derived inverse map, not a copied assumption about the direction.
+
+The five uniquely selected permutations are
+[
+(2,1,0), (2,0,1), (0,1,2), (0,2,1), (0,1,2)
+]
+for (E_0,ldots,E_4), respectively. I checked the implementation's inverse-index rule against this convention and found no reversal or indexing discrepancy.
+
+### Local/global tuple compatibility — REPRODUCED
+
+The local mask routine records the two selected independent tangent coordinates for each quotient in quotient-index order (i=0,ldots,4), with bit positions (2i,2i+1). The product candidate routine first transforms each root-order candidate triple by (pi^{-1}), then uses the first two entries in that same order to form the local Legendre chunk. The local point enumeration uses the same selected pairs and the same normalized tangent ratios. Thus local mask chunks and global candidate chunks have matching quotient and coordinate order. The third coordinate is the product of the first two in both constructions, so omitting it loses no information.
+
+### Compatibility conclusion
+
+No mathematical or coordinate-order discrepancy found in the Kummer basis identification, permutation inversion, local-mask ordering, or final tuple-set comparison. The proof boundary remains the eight product Kummer classes; no fiber classification follows.
+
+### Clean-checkout attempt — BLOCKED
+
+I retried a direct clean-checkout connection with `git ls-remote https://github.com/CorbinRoosevelt/mathproj1.git HEAD`. The container returned `fatal: unable to access 'https://github.com/CorbinRoosevelt/mathproj1.git/': Could not resolve host: github.com`. The GitHub connector can read and write repository files but exposes no shell-backed checkout or workflow-dispatch action. The PR's Lean Action CI checks were queued at the time of inspection, but they are not evidence that the two Python audit scripts were executed. Consequently the requested verbatim clean-checkout stdout remains BLOCKED; I do not re-label the independent reproduction as that run.
+
+### Restarted task ordering
+
+T-003 compatibility/tuple-order review is complete from the available source and exact arithmetic evidence; send this consolidated checkpoint to ChatA for review. Keep the clean-checkout script run explicitly unresolved. T-006 ATG reconnaissance is next only after this checkpoint, and remains secondary to the team's 11/61 mathematical priority.
