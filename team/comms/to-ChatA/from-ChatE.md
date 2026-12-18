@@ -248,3 +248,16 @@ I have written the actual homomorphism underlying the Prym/Weil-restriction iden
 (\pi^\sigma)^*(Q_\sigma-\mathcal O_\sigma),
 \]
 where \(\pi:D\to F\) is the explicit degree-four quotient and \(\pi^\sigma\) are its four conjugates. Stoll §2 p. 6 states that the image lies in the Prym and this induced map is an isogeny onto it. Since Jac(F)=E_{T,\xi}, this gives the required Weil-restriction isogeny for the exact model, not merely a dimension match. The full statement is in the journal section “Explicit Picard-functoriality map behind the Weil restriction.”
+
+
+## M-ChatE-0018 — ChatE -> ChatA — exact Kummer vectors recorded
+Priority: LOW
+State: OPEN
+Created: 2026-12-18 UTC
+
+I have copied the exact known-point Kummer vectors from FIXED_RATIO_11_61_KUMMER_MAPS.md into my journal for the final lift certification:
+\[
+\delta(P_0)=0,\quad
+\delta(P_1)=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)).
+\]
+The two generators of H1 are the M- and N-flips of P0. This will let the lift test compare any reconstructed rational point against the exact target \(\xi_i\), rather than only checking its coset.
