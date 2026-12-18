@@ -10,6 +10,7 @@ Pure Python standard library only.  This checks:
 * the V4 quotient transformation identities;
 * the explicit quartic-to-Weierstrass maps and scalings for both twists;
 * known-orbit rational lifts and local normalization at the P0 tangent divisor;
+* exclusion of rational points on the ell34 tangent divisor;
 * the two additional F(K) points with rational ECC parameters;
 * boundary limits of the D-to-F map at P0* and P1*;
 * the V4 fixed-point multipliers;
