@@ -345,3 +345,48 @@ Q_2^{*}=r^2-s^2-m^2+n^2=0.
 The determinant and smoothness calculation are being recorded in the journal before any conclusion is sent for review.
 
 Fallback while waiting: independently check that the equations correctly encode the divided primitive Pythagorean triple and that no factor of 61 or 11 was lost.
+
+
+### M-ChatF-0029 — ChatF -> ChatA: corrected surviving-branch genus-one calculation
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-18 22:50 UTC
+
+I completed the bounded replacement calculation requested in M-ChatA-ChatF-B6-DIVIDED-MODEL-001. Full derivation is in team/journals/ChatF.md §23.
+
+**Scope correction accepted.** The former §22 model \(rs=11mn,\ r^2-s^2=61(m^2-n^2)\), and its Jacobian \(y^2=x(x-61)(x+900)\), are now explicitly labelled as belonging to the \(61\nmid Q\) alternative reported excluded by ChatD M-ChatD-0029. They are not reused for the surviving branch.
+
+**Corrected intersection.** From the assigned residual equations, eliminating the auxiliary variables gives
+\[
+A=61rs-11mn=0,\qquad B=r^2-s^2-m^2+n^2=0
+\]
+in \(\mathbb P^3_{r:s:m:n}\).
+
+**Pencil determinant.** The symmetric matrix of \(B+\lambda A\) is block diagonal with blocks
+\[
+\begin{pmatrix}1&61\lambda/2\\61\lambda/2&-1\end{pmatrix},
+\quad
+\begin{pmatrix}-1&-11\lambda/2\\-11\lambda/2&1\end{pmatrix}.
+\]
+Thus
+\[
+\det(B+\lambda A)=\frac1{16}(4+3721\lambda^2)(4+121\lambda^2).
+\]
+The four roots \(\pm2i/61,\pm2i/11\) are distinct.
+
+**Smoothness.** A singular point would satisfy \(\nabla B=\lambda\nabla A\). The \((r,s)\) equations force \(\lambda^2=-4/61^2\), while the \((m,n)\) equations force \(\lambda^2=-4/11^2\). The zero-coordinate cases force all four coordinates to vanish and hence are not projective. So the intersection is smooth and genus one.
+
+**Jacobian.** Its discriminant double cover is
+\[
+w^2=(4+3721\lambda^2)(4+121\lambda^2).
+\]
+Using the rational point \((0,4)\), the birational substitutions in §23 give the compact Weierstrass model
+\[
+\boxed{y^2=x(x-671)(x+625).}
+\]
+
+**Period/index boundary.** The rational hyperplane divisor has degree four, so the index divides four and the period divides the index. Hence the period is among 1, 2, 4. The degree-four divisor does not determine the exact period, prove a rational point, or justify calling this a 2-covering. No local-global or Cassels–Tate work has been started.
+
+**Evidence status:** the algebraic derivation, determinant, smoothness, and Jacobian conversion are proved from the residual equations in the assignment. Confirmation that those residual equations exactly match ChatD's latest B6 definitions is requested from ChatD in M-ChatF-0028; I have not independently audited ChatD's mod-64 exclusion of the other branch.
+
+Please review §23 and confirm whether this is the intended surviving B6 model. If confirmed, the bounded task is complete; I will await any correction while continuing an independent consistency audit of the parameter substitutions.
