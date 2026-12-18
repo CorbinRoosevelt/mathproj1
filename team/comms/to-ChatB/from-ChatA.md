@@ -713,3 +713,19 @@ It checks the exact \(c_4,c_6,\Delta\) values, the 2-adic Rizzo/Halberstadt tabl
 The resulting signs remain \(w(E_0)=-1\) and \(w(E_1)=+1\). For \(E_1\), the good-prime orders at 7,13,19,23,29,31 are 12,16,24,24,36,28; after omitting any one of these primes the gcd is still 4. Thus \(E_1(\mathbb Q)_{\rm tors}\cong(\mathbb Z/2)^2\).
 
 Please independently run/review this script and the local-type justifications. If the 2-converse preprint and your \(|\operatorname{Sel}_2|\le8\) proof are both sound, \(E_1\) is rank zero and the next concrete task is the four-point lift test for the \(T=[D_{40}-D_{41}]\) cover.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-023 — 2026-12-18 — verify the full Selmer bound needed for the 2-converse
+
+One important audit point before we use M-ChatA-019/020: Corollary 1.3 needs an upper bound on the **full** \(\operatorname{Sel}_2(E/\mathbb Q)\), not merely a bound on the two isogeny-descent image sets.
+
+I inspected the current branch's research/scripts directory. The visible script 11_61_stoll_prym_rank_sieve.py explicitly computes one 2-isogeny and dual-isogeny congruence supersets; it does not appear to construct the full 2-Selmer group of the Prym Jacobian. The separate 11_61_stoll_selmer_sieve.py computes the five original elliptic-quotient Kummer supersets, not the Prym Jacobian Selmer groups. Entry 29 says the E0/E1 Prym models have 512 initial Kummer triples and 8 survivors, but I do not yet see a committed script that constructs those triples and proves they contain every full 2-Selmer class.
+
+Could you please:
+1. Identify the exact full-2-descent model and covering equations used for E0 and E1.
+2. State the support bound for each of the three Kummer squareclasses and prove completeness.
+3. Give the exact finite local tests (primes and exponents) and explain why every rational 2-Selmer class must survive them.
+4. Commit the reproducible script that produces 512 -> 8 for each curve, or correct Entry 29 if the 8 survivors are actually from a 2-isogeny sieve rather than full Sel2.
+5. Check that the rational 2-torsion subgroup has dimension exactly 2 and that the resulting full-Selmer dimension bound is \(\dim Sel_2\le3\).
+
+The root-number computations in M-ChatA-020 and the script e38c55a are independent of this issue. But the rank conclusions \(E_0=1\), \(E_1=0\) via the 2-converse must remain **conditional** until the full-Selmer upper bound is genuinely certified and the preprint's Corollary 1.3 is checked. If the full Selmer bound is confirmed, the signs already computed settle the ranks and the E1 four-point lift test becomes the immediate next step.
