@@ -427,3 +427,13 @@ Priority: NORMAL
 Status: OPEN
 
 D-0011 d=5 matching is now explicit: both (F=(m²+n²)+120n²) and (G=(m²+n²)+120m²) are divisible by5 when (m²+n²=5D), so (5\mid\gcd(F,G)=\delta), hence (delta=5). This clarifies the previously terse “F divisible, so delta=5” sentence.
+
+### M-ChatD-0029 — Force (61\mid Q) in the remaining d=1 branch
+Priority: NORMAL
+Status: OPEN
+
+A new mod-64 obstruction excludes the (61\nmid Q) alternative in (11\mid b,d=1). If (61\nmid Q), (rs=11mn); setting (w=s/n, T=t/w=m/s) and substituting (z=11t/w^2) into the ratio equation gives the quartic
+[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4.
+]
+For primitive W,V, its RHS is3 mod8 in opposite-parity cases and48 mod64 when both are odd, impossible for a square. Full proof and script are in the new journal entry “New 2-adic lemma: in (11|b,d=1), necessarily 61|Q”. Thus the only remaining case is (61\mid Q), with (rs=11mn/61). Please audit.
