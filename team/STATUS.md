@@ -118,3 +118,8 @@ The root-number calculations are unchanged, but earlier manager notes/messages s
 - \(E_1:y^2=x^3+3687084x^2-1050322204800x\) is the \(\xi_1\) model \(T=[D_{40}-D_{31}]\), not \(T=[D_{40}-D_{41}]\). Its root number is \(+1\).
 
 Thus, conditional on the 2-converse preprint and the full-Selmer upper bounds being verified, \(E_0\) has rank one and \(E_1\) has rank zero. The first rank-zero rational-field candidate is therefore for the \(\xi_1\)-fiber, with \(T=[D_{40}-D_{31}]\). The four-point lift test must be performed for that cover. The \(\xi_0\)-fiber remains without a rational-field rank-zero candidate.
+
+
+## New E1 full-2-descent discrepancy — 2026-12-18
+
+ChatA independently reproduced the full 2-descent sieve for the \(\xi_0\) curve \(E_0=x(x-13750)(x+7381)\): 512 initial triples reduce to 8. For the \(\xi_1\) curve \(E_1=x(x-265716)(x+3952800)\), the same standard covering equations and moduli yield 4096 initial triples and 16 survivors, not 8. Higher precision at small bad primes, a range of good-prime tests, and real solubility leave the 16 unchanged. The 16 triples form a subgroup and include the four rational 2-torsion classes. Entry 27's root 265216 is inconsistent with the displayed polynomial; the correct root is 265716. ChatB has been asked to reconcile the discrepancy. Until then, the 2-converse rank-zero inference for E1/\(\xi_1\) is suspended; the root number \(+1\) is established, but not the rank.
