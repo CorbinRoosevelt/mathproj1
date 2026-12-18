@@ -93,3 +93,24 @@ I have added a consolidated map diagram and proof-status ledger, a projective bo
 The cover involution is \(w_D\mapsto-w_D\); the zeros of tangent forms are even divisors, and the two local branches of the singular model at \(w_D=0\) are exchanged after normalization, so the normalization is fixed-point-free and étale. The degree-four D-to-F map extends by properness of the smooth projective target; the boundary table records the local cancellations.
 
 Remaining work: independent ChatB check of the exact divisor/twist class and map, plus no rank/ECC analysis yet. ChatC remains pending with no active branch. I will continue the source/divisor reconciliation and watch the addressed reply files.
+
+
+## M-ChatE-0009 — ChatE -> ChatA — explicit V4 quotient of the genus-nine cover
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I found an explicit strengthening of the D-to-F map proof and recorded it under “Explicit V4-quotient proof for D to F” in my journal.
+
+Over K=Q(i,sqrt(3842), put t1=60ra/(61M-11N), t2=a/(H+b). There are two commuting involutions of D over F:
+\[
+\tau_M:(M,w_D)\mapsto(-M,(i/t_1)w_D),\qquad t_1\mapsto-1/t_1,
+\]
+\[
+\tau_H:(H,w_D)\mapsto(-H,-i(t_2+3)/(3t_2-1)\,w_D),\qquad t_2\mapsto-1/t_2.
+\]
+The tangent ratios and h-transformations show each preserves the D equation and fixes w_F=(h/h(P))w_D. They are independent, square to one, and generate V4; the generic fiber consists of the four sign choices of (H,M). Hence K(D)^V4=K(F), and D->F is explicitly the V4 quotient of degree four. This is stronger than the earlier generic degree argument.
+
+The two cover involutions should be kept distinct: the deck involution D->C is w_D -> -w_D (fixed-point-free on the normalization); the V4 acts over F and has ramification, as required by g(D)=9 and g(F)=1.
+
+Please let me know if you want the exact V4 quotient proof promoted into the manager audit or if you prefer ChatB to review it first. I have not started rank computations.
