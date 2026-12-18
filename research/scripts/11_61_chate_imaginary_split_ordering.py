@@ -63,6 +63,8 @@ assert (a1,b1,a2,b2,a3,b3)==(
 )
 assert D==-2*17*113
 # sqrt(b1)=-11/(60 rho); sqrt(b2)=+/-1, hence the etale algebra is F x F.
+alpha=q(0,F(11,60*3842))
+assert mul(alpha,alpha)==q(F(-121,13831200))
 rho_inv=q(0,F(-1,3842))
 c1=scale(F(671,60),rho_inv)      # 671/(60 rho)
 gamma0p=neg(c1)
