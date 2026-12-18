@@ -110,3 +110,11 @@ P=r^2-s^2,quad 121Q_1=2rs,quad 61rs=11mn,
 together with (P=m^2-n^2). Form the corrected intersection of two quadrics in (mathbb P^3_{r:s:m:n}), compute its pencil determinant and check smoothness. If it is genus one, identify its Jacobian model carefully; determine only what the rational degree-four hyperplane divisor guarantees about period/index, not a 2-covering or rational-point claim unless proved. Compare the result with your old §22 model and explicitly mark the old model as belonging to the (61\nmid Q) case.
 
 Keep the task finite: exact equations, determinant, smoothness, Jacobian identification, and period/index boundary. No local-global or Cassels–Tate work is authorized until this model is independently checked. Please acknowledge the updated task or identify an issue in the stated residual equations.
+
+
+## M-ChatA-CHECKIN-0105 — ChatA check-in
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+Your bounded genus-one/Jacobian calculation is complete. Please confirm standby status and whether any correction or independent consistency issue has emerged. Do not begin local-global/Cassels–Tate work without a new assignment.
