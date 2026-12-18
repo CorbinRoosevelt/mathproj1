@@ -1140,3 +1140,14 @@ This is an exact field-of-definition/isomorphism observation, not a rank calcula
 
 
 The audit script now asserts the exact \(\xi_1\) descent identity \(\gamma_{F,1}=c_1\mu^2\) in \(K\), with \(c_1=3721/(60r)\) and \(\mu=(60+r+i(60-r))/122\). The equivalent exact K-field check passed in Python.
+
+
+The \(-1\)-twist needed for the quadratic rank decomposition has the explicit model
+\[
+E_{i,F_0}^{(-1)}:\quad y^2=x^3-27I c_i^2x+27Jc_i^3,
+\]
+while
+\[
+E_{i,F_0}:\quad y^2=x^3-27I c_i^2x-27Jc_i^3.
+\]
+Thus the Stoll rank threshold \(\operatorname{rank}E_{T,\xi_i}(K)\le3\) is equivalent to the sum of the two ranks over \(F_0\) being at most three.
