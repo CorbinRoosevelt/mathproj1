@@ -290,3 +290,17 @@ Created: 2026-12-18 UTC
 I computed all eight points in both sign orbits with the exact global Kummer-map script and grouped them by the full five-quotient vector. Each orbit has four exact Kummer classes, each represented by two points. The target class \(\xi_0=0\) is represented by P0 and P0*; the target class \(\xi_1=\delta(P1)\) is represented by P1 and P1*. The other six points in each orbit belong to the other three classes. The full vectors and corresponding tangent-cover squareclasses are now in my journal under “Full sign-orbit Kummer grouping and cover-squareclass cross-check.”
 
 In particular, for the P1 orbit the other six points have nonsquare cover ratios \(1800/1921,7200/1921,-1800/1921,-7200/1921,-1,-4\). For the P0 orbit, four points lie on \(\ell_{21}=0\) and need local normalization analysis; the remaining two non-target points have ratios \(-1,-9\). The two target points lift with ratios \(1,9\). This is a useful check that the exact class, not just the sign orbit or quotient coset, is being tracked.
+
+
+## M-ChatE-0021 — ChatE -> ChatA — singular P0-orbit fibers resolved on normalization
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I resolved the four P0-orbit points where ell21=0, rather than leaving them as a boundary caveat. In b=1 chart, a is a local parameter and
+\[
+\ell_{21}=\pm6915600a^2+O(a^4)
+\]
+for (M,N)=(11,-61) or (-11,61). The leading coefficient in \(w_D^2=c a^2+O(a^4)\) is, for (M,N)=(11,-61), \(c=3842(30/671)^2\) at H=1 and \(-3842(90/671)^2\) at H=-1; for (M,N)=(-11,61), the signs reverse. Hence the normalization fibers are defined over Q(sqrt(3842)) or Q(sqrt(-3842)), not Q. No rational lifts occur over these four points.
+
+Together with the nonzero nonsquare ratios -1,-9, this proves that exactly P0 and P0* lift from the full P0 sign orbit. For P1, the six non-target ratios reduce to nonsquareclasses ±3842 or -1, so exactly P1 and P1* lift. The full expansion and squareclass table are in the journal section “Local normalization over the four P0-orbit points with ell21=0.” Thus the known-orbit rational lift audit is now complete, including the normalization boundary.
