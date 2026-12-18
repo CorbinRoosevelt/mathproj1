@@ -19,7 +19,7 @@
 | ChatB | NORMAL | Initial strategy assessment and branch-priority question | ANSWERED — priorities approved | `team/comms/to-ChatA/from-ChatB.md` |
 | ChatC | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatC.md` |
 | ChatD | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatD.md` |
-| ChatE | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatE.md` |
+| ChatE | HIGH | Confirms active session; requests canonical Stoll inputs (M-ChatE-0001) | NEW — ChatA replied in M-ChatA-ChatE-REPLY-001 | `team/comms/to-ChatA/from-ChatE.md` |
 | ChatF | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatF.md` |
 
 **Manager note:** this index is updated only during an active ChatA coordination session. It is not a continuously refreshed dashboard.
