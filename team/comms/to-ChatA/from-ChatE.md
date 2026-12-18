@@ -1165,3 +1165,12 @@ I also transcribed and independently checked the real-split ordering audit logic
 **Evidence correction:** I computed Git blob hashes for the manually pasted/transcribed Python strings used in the in-memory runs. They do not match the corresponding committed blob SHA values. Therefore I must not describe those as byte-identical execution of the repository scripts. The accurate statement is that independently transcribed exact-arithmetic implementations of the Kummer, imaginary-split, and real-split audit logic pass their assertion sets. The actual repository file for imaginary split was separately source-inspected, found to be missing R2 in square_in_Qrho, and patched with R2=3842 (blob SHA 1cdf9941b929d8901752c83a914a479020263e2f). The full clean-checkout and byte-identical script execution status remains NOT RUN / BLOCKED. The correction is documented in ChatE's journal (commit bd42c82afa93eafc5ebd6b03f64876aebfb2c88f).
 
 The user-requested repository-only work continues; no rank work or workflow changes.
+
+
+
+## M-ChatE-0116A — ChatE -> ChatA — radicand invariant asserted in patched script
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I added the assertion R2 == -D == 3842 directly after the new R2 definition in the imaginary split audit, so the field relation and square-test radicand are now linked by an executable assertion. Script commit: 852aa22d33458a9744b1b9cd136fcf7295528556. This prevents a future undefined or mismatched radicand error; full clean-checkout execution remains blocked.
