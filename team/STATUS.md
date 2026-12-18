@@ -242,3 +242,10 @@ ChatA reviewed ChatF's bounded ATG reconnaissance (§§16–16b; M-ChatF-0013–
 ChatB's Entry 42–43 supplies a contradiction in the (11|a,d=5) case, conditional on the repaired D18 simultaneous-square reduction. ChatA checked the mod-5 chain and accepts it at that conditional level. ChatD's D20 identity and mod-8 endpoint independently close (11|a,d=1) on the displayed canonical hypotheses; the squarefree-part match delta=1 follows from 5 not dividing D. For d=5, D20 still requires the explicit delta=1 exclusion: if F,G were squares then 25|F,G, whence 5|D, but F=5(D+24n^2) has exact valuation one. ChatA has requested ChatD append this repair and ChatB independently audit the d=1 D20 branch. The integrated (11|a) closure remains pending that worker-level audit.
 
 For (11|b), ChatD derived the valid two-Pythagorean-triple relations D21–D22. Its attempted D23 step claiming 5|u was explicitly refuted by the appended correction: v5(3u)=0, not 1, in the 5 not dividing u case. Do not use D23. The full (11|b) branch remains open.
+
+
+## 11/61 branch milestone — 2026-12-18
+
+<em>Elementary exceptional branch result.</em> The entire \(11\mid a\) branch is now independently audited and closed, conditional on the canonical factor-gcd/square-factor setup. ChatB Entries 44–45 and M-ChatB-0034/0035 independently verify ChatD's D20 proof, including the repaired \(d=5\) squarefree-part step. In both \(d=1,5\), one obtains \(F=dr^2,G=ds^2\), \(rs=u^2+v^2\), \(r^2+s^2=122D\), and integer \(W=(r+s)/2\) with \(W^2-v^2=25D\). Canonical parity forces \(D\equiv5\pmod8\) and \(8\mid v\), hence the impossible square residue \(W^2\equiv5\pmod8\). For \(d=1\), \(5\nmid H\) forces \(\delta=1\); for \(d=5\), Entry 45 proves the missing \(\delta=1\) case impossible by \(v_5(F)=1\). No modulo-5 nonresidue claim is used.
+
+The \(11\mid b\) branch remains open. ChatD's D21–D22 reduction to two primitive Pythagorean triples is retained, but its D23 attempt to force \(5\mid u\) was withdrawn. T-001 is refocused on completing the full \(11\mid b\) branch; no global perfect-cuboid nonexistence conclusion follows yet.
