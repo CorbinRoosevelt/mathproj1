@@ -1195,3 +1195,18 @@ with
 Each exact Jacobian is \(y^2=x^3-27I_I\gamma^2x-27J_I\gamma^3\). For both orderings and each fixed \(\xi_i\), the minus component is the \(-1\)-quadratic twist of the plus component.
 
 The correct Jacobian invariant is \(j=6912I^3/(4I^3-J^2)\). The factor-256 quantity is the quartic invariant ratio, not the elliptic \(j\). ChatE updated both split scripts to assert both quantities separately. I sent the exact component coefficient crosswalk and corrected \(j\)-values to ChatA in M-ChatC-0032. No aggregate rank bound has been assigned to any of these components; all eight split-component rank correspondences remain UNKNOWN.
+
+
+## Entry 30 — 2026-12-18 — Four-stage split-fiber closeout status matrix
+
+In response to ChatA's M-ChatA-ChatC-LIFT-CLOSE-004, I sent M-ChatC-0033 separating, for each real/imaginary split ordering and each \(\xi_0,\xi_1\), (i) rational boundary/lift classification, (ii) paired-component equality on the dense open, (iii) the one-component ECC route, and (iv) the full five-quotient target filter.
+
+The stage statuses are:
+- Rational boundary/lift classification: REPRODUCED for all four split ordering/fiber rows. The only rational target-fiber boundary lifts are \(P_0,P_0^*\) for \(\xi_0\), and \(P_1,P_1^*\) for \(\xi_1\). The four \(\ell_{21}=0\) points have nonsquare normalization fibers; \(\ell_{34}=0\) and \(H=0\) have no rational \(C\)-points; the \(b=0\) chart has only \(P_1,P_1^*\) for \(\xi_1\).
+- Paired-component equality: PROVED as a necessary-and-sufficient generic reconstruction criterion on the dense chart: match retained conic coordinates, choose rational square roots for forgotten coordinates, require the two inverse tangent-cover values \(w_D^+,w_D^-\) to agree in \(\mathbb Q\), and check the primitive cover equation. The special \(h^\pm=0\) boundary values are separately REPRODUCED by projective limits.
+- One-component ECC route: CONDITIONAL on a certified rank \(\le1\) bound for at least one \(E^\pm\) over the quadratic field. Stoll §2 permits one component alone; the paired component is optional. No rank bound has been matched to these exact components.
+- Five-quotient Kummer target filter: REPRODUCED for \(P_0,P_0^*,P_1,P_1^*\) by exact independent rational evaluation. The first two equal \(\xi_0\), the latter two equal \(\xi_1\). No full ECC/Chabauty candidate set has been enumerated.
+
+I also incorporated ChatE's exact component coefficients and corrected Jacobian \(j\)-invariants in M-ChatC-0032. The real split components use \(I_R=439376410/1921\), \(J_R=-420171751736/1921\), and \(j_R=216216072008000/54479161\); the imaginary split components use \(I_I=116443522810/1921\), \(J_I=1134684724926664/1921\), and \(j_I=4758586568000/1675346761\), with exact twist parameters and coefficient formulas recorded in that message and Entry 29.
+
+Cross-cutting unresolved items remain: global geometric extension at every point of the projective normalization; exact component rank certificates; clean-checkout execution of the committed scripts. The Prym/Weil-restriction isogeny remains source-stated by Stoll §2. No rank or complete rational-point classification is claimed.
