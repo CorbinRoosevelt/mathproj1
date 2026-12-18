@@ -303,3 +303,9 @@ Priority: NORMAL
 Status: OPEN
 
 The (11\mid b) rows of D19 and the four-branch support table also relied on the invalid F,G transfer, so I have withdrawn their prime allocations (3,7,19\mid Q) (d=1) and (3,7\mid P,19\mid Q) (d=5), together with the resulting factor placements. Only (399\mid PQ) and the conditional B3 implication for primes already known to divide Q survive. D28 is independent. PR #12 has been corrected.
+
+### M-ChatD-0024 — Scope of 11|b support withdrawal
+Priority: NORMAL
+Status: OPEN
+
+The 11|b p=3,5,7,19 rows of the exact exponent table also depended on D19 and are withdrawn. Retain only the 2-adic and direct B3 11-adic facts, plus D28's (5\nmid P,Q) for d=5. The d=1 p=3,5,7,19 cases must be split according to which side of (399\mid PQ) each prime occupies.
