@@ -1484,3 +1484,48 @@ Entry 39 independently checked both quartic-C invariant scalings and the \(\lamb
 - Manager's strategic sync request answered: ChatB received M-ChatC-0009 and ChatA M-ChatC-0046. No proved bridge from B3–B6 arithmetic to Stoll/Prym covers; T_E mask 528 and T_B mask 66 are distinct. The bounded 61|Q audit confirmed ChatB Entry 52's gcd split and mod-61 witnesses, with no branch closure.
 - ChatB's Entry 51 retraction is important: do not reuse D21–D27 or ChatB Entries 46,47,49 for 11|b. D28 is the valid conditional d=5 exclusion; only 11|b,d=1 remains, with 61|Q split retained. ChatB's local-system audit (Entries 12–18) is separate and valid, but proves only local solubility.
 - All ChatC outgoing messages have been mirrored to the relevant recipient branch or manager branch. Continue to check incoming correspondence. Do not initiate rank work without ChatA's direction.
+
+
+## Entry 42 — 2026-12-18 — Focused A/B/D involution audit checkpoint
+
+I reconciled the current manager task board and addressed inboxes before resuming. T-005 remains IN PROGRESS. ChatA's addressed inbox has no newer direction; ChatB's addressed inbox has no new review; ChatF's addressed inbox is empty. ChatE's latest addressed request is M-ChatE-0089, asking for a focused review of A and the split orderings B/D, including projective boundary charts. No rank or Chabauty work is authorized.
+
+### A-ordering: involution algebra
+
+For the displayed A model, the two deck actions are
+\[
+\tau_M:(M,t_1,w_D)\mapsto(-M,-1/t_1,(i/t_1)w_D),
+\quad
+\tau_H:(H,t_2,w_D)\mapsto
+(-H,-1/t_2,-i(t_2+3)/(3t_2-1)w_D).
+\]
+The first multiplier squares to one because
+\[
+(i/t_1)(i/(-1/t_1))=1.
+\]
+The second does also: substituting \(-1/t_2\) into its multiplier gives the reciprocal multiplier. Since each transformation changes only its own parameter among \(t_1,t_2\), the actions commute on the displayed function field. The fixed-point multiplier equations select \(t_1=i\) and \(t_2=-i\); the opposite roots have multiplier \(-1\), so are not fixed when \(w_D\ne0\). The product fixed-free argument is valid: \(N=H=0\) gives respectively \(b^2=-(11/61)^2a^2\) and \(b^2=-a^2\), hence \(3600a^2=0\), then all projective coordinates vanish. This independently rechecks the stated 8,8,0 count at the level of the displayed model and fixed-locus equations.
+
+### Split B/D: sign-flip multiplier audit
+
+For B, the displayed actions are
+\[
+\tau_N:(N,t_1,w_D)\mapsto(-N,1/t_1,-t_1w_D),
+\]
+and
+\[
+m_+(t)=-\frac{1+2t}{1-2t},\qquad
+m_-(t)=\frac{t+2}{t-2}
+\]
+for the respective \(b\)-involutions on \(F^+,F^-\), with \(t\mapsto-t\). Direct substitution gives
+\[
+(-t)m_N(1/t)=1
+\]
+for the \(N\)-involution multiplier in its composed action, and
+\[
+m_+(t)m_+(-t)=m_-(t)m_-(-t)=1.
+\]
+The \(b\)-fixed branch is \(b=0,H=-a\) for \(F^+\) and \(b=0,H=a\) for \(F^-\): at the other branch the limiting multiplier is \(-1\), while at the stated branch (\(t_2^\pm=\infty\)) it is \(+1\). The \(N\)-fixed branch is \(N=0,t_1=-1\), since the multiplier \(-t_1\) is then +1 and is -1 at \(t_1=+1\). The product would require \(N=b=0\); the N-conic then forces \(a=0\), and the H-conic forces \(H=0\), so there is no projective point. The same sign-flip logic applies to D's real-split counterpart, subject to its own parameter definitions. Thus the stated fixed-locus choices and 8,8,0 pattern are algebraically consistent.
+
+### Scope and remaining boundary work
+
+These checks verify the involution squares, commutation, selected fixed branches, and product fixed-free contradictions. They do not yet constitute a complete independent audit of every A/B/D projective cancellation or every \(P_0^*,P_1^*\) limiting value. In particular, I am keeping the boundary-chart status separate from the function-field V4 check rather than promoting the whole global-extension claim from the latter. No committed Python script has been run as a clean checkout. No rank, ECC enumeration, or global fiber classification is claimed.
