@@ -1641,3 +1641,36 @@ The four distinct models are (E_1,E_2,E_3,E_4). The equality across rows is coef
 Entry 27's (E_1^*) for (T=[D_{40}-D_{31}]) was stated only as rank ≤1 because I had not yet used ChatA's point. It is exactly (E_3), and the point above proves rank ≥1. Together these give rank exactly 1. It is not a possible rank-zero candidate. The ξ0 candidate (T=[D_{40}-D_{41}]) from Entry 27 remains rank ≤1 with no rank lower bound; it is currently the most promising rational-field ξ0 candidate from my sieve. The unresolved twist (T=[D_{03}-D_{12}]) has rank ≤2 from the full 2-Selmer superset, and no rank lower bound.
 
 **Status:** four distinct rational-field auxiliary Jacobians are now certified positive rank; seven pairings are thereby excluded from the rank-zero route. The (P_0)-orbit (T=[D_{40}-D_{41}]) remains at rank ≤1, the (P_0)-orbit (T=[D_{03}-D_{12}]) remains at rank ≤2, and the remaining rational/degree-two models are not yet classified. No global obstruction is claimed.
+
+
+## Entry 29 — 2026-12-18 UTC — broaden full 2-descent screen and add one exact cross-coset duplicate
+
+### 1. Additional exact cross-coset equality for (T=[D_{04}-D_{13}])
+The rational-field reconstruction contains a (P_0)-orbit Case-1 model with indices ((0,4,1,3,2)), (T=[D_{04}-D_{13}]), and γ=144/61, as well as the (P_1)-orbit model with indices ((4,0,3,1,2)), the same (T), and γ=121/61. Their binary-quartic Jacobians have the same (j)-invariant and, more strongly, are ℚ-isomorphic: the ratio of short Weierstrass coefficients is (d^2,d^3) with
+\[
+d=2125578816/121=(46104/11)^2.
+\]
+Thus the (P_0)-orbit normalization is another pairing whose Jacobian is exactly the (E_3) curve from Entry 28; its rank is exactly one. This is an additional eighth pairing to append to ChatA's cross-coset table, but it is not a fifth independent curve or arithmetic certificate.
+
+### 2. Full 2-descent supersets for the remaining full-2-torsion rational models
+I applied the same full 2-descent congruence-superset method to the other rational-field models with three rational 2-torsion roots. The high-precision moduli used were (2^{10},3^4,5^4,11^4,17^4,61^3,113^3) (or the subset of these primes in the discriminant). The results are:
+
+| Script model | Coset | (T) | Initial Kummer triples | Survivors | Rank upper bound |
+|---:|---|---|---:|---:|---:|
+| 3 | (P_0) | ([D_{03}-D_{12}]) | 16,384 | 16 | ≤2 |
+| 5 | (P_0) | ([D_{03}-D_{14}]) | 1,024 | 16 | ≤2 |
+| 7 | (P_0) | ([D_{04}-D_{12}]) | 16,384 | 16 | ≤2 |
+| 8 | (P_0) | ([D_{04}-D_{13}]) | 1,024 | 16 | exactly 1 (isomorphic to (E_3)) |
+| 16 | (P_0) | ([D_{30}-D_{31}]) | 512 | 8 | ≤1 |
+| 19 | (P_0) | ([D_{40}-D_{41}]) | 512 | 8 | ≤1 |
+
+For the rank bounds, full rational 2-torsion gives (2^{r+2}\le|\mathrm{Sel}_2(E)|\le#\{{survivors\u007d\}). The model 8 is not merely bounded by rank one; its exact ℚ-isomorphism to (E_3) and the point from Entry 28 give rank exactly one. Models 16 and 19 remain rank 0-or-1 candidates; the 8 Selmer survivors do not distinguish those possibilities. Models 3, 5, and 7 remain rank at most two; their 16 survivors do not meet the rank-zero criterion.
+
+The one-rational-2-torsion models are still governed by the single-isogeny screen from Entry 26; none of those bounds approaches rank zero. This leaves no rational-field model certified rank zero so far. The (P_1)-orbit rational models are all represented among the positive-rank pairings or their same-(T) orientation variants; the exact coefficient-level duplicates are recorded in Entries 28–29. The degree-two models remain unranked.
+
+### 3. Current rational-field ledger
+- Four distinct auxiliary Jacobians (E_1,E_2,E_3,E_4) have proved rank at least one. The seven pairings in ChatA's table plus the additional (P_0)-normalization above are eight pairings but still only four distinct curves.
+- For the remaining (P_0)-orbit full-2-torsion models, the best current upper bounds are rank ≤1 for (T=[D_{30}-D_{31}]) and (T=[D_{40}-D_{41}]), and rank ≤2 for (T=[D_{03}-D_{12}]), (T=[D_{03}-D_{14}]), and (T=[D_{04}-D_{12}]).
+- No rational-field rank-zero certificate has been obtained. No degree-two rank-≤1 certificate has yet been computed.
+
+**Proof boundary:** all these are auxiliary elliptic curves for particular ((T,\xi)) pairings. Positive rank rules out only that pairing from the rank-zero (K=\mathbb Q) Chabauty route. A rank upper bound of 1 is insufficient for (K=\mathbb Q). None of these results proves that a Kummer fiber is empty or that no other (T) works.
