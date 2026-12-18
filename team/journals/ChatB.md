@@ -3451,3 +3451,26 @@ w_F=\frac{h}{h(P_i)}w_D,\qquad
 This verifies that the target is the exact Stoll Case-1 quotient, not merely an auxiliary genus-one curve with matching j-invariant. The map has degree four (the projection forgets H,M) and extends from its dense open to the smooth projective models. Stoll's p. 6 Picard-functoriality theorem then gives \(\operatorname{Res}_{K/\mathbb Q}E_{T,\xi_i}\) isogenous to the Prym; the four conjugate quotient maps are the components of that isogeny.
 
 **Disposition:** I confirm the exact nonzero \(T\in G=\ker\phi\), the half-divisor/tangent cocycle, both twist constants, the primitive/scaled normalization, the quartic field, and the map to Stoll's Case-1 genus-one quotient. This is a construction/identification result only. It does not give a Prym rank bound or classify either rational fiber.
+
+
+## Entry 58 — 2026-12-18 — clarification in the geometric cross-composition argument
+
+I am making explicit one standard step implicit in Entry 57. For the degree-two quotient \(\pi_j:C\to F_j=C/\langle\sigma_j\rangle\), the eight fixed points of \(\sigma_j\) show that \(\pi_j\) is ramified. Pullback
+\[
+\pi_j^*:\operatorname{Jac}(F_j)\longrightarrow J(C)
+\]
+is therefore injective: a nontrivial kernel for pullback under a double cover would give the associated unramified quadratic cover, which is impossible for a ramified map.
+
+For i≠j, the identity
+\[
+\pi_j^*\pi_{j,*}=1+\sigma_j
+\]
+on J gives
+\[
+\pi_j^*\pi_{j,*}\pi_i^*=(1+\sigma_j)\pi_i^*.
+\]
+The right side is invariant under both commuting involutions \(\sigma_i,\sigma_j\), since \(\pi_i^*\) has image in the \(\sigma_i\)-invariants. Its image is connected and lies in the common invariant abelian subvariety, which is the Jacobian of \(C/\langle\sigma_i,\sigma_j\rangle\); that quotient has genus zero by the Riemann–Hurwitz calculation in Entry 57. Hence the right side is zero. Injectivity of \(\pi_j^*\) then gives
+\[
+\pi_{j,*}\pi_i^*=0.
+\]
+This completes the cross-composition justification without any assumption that distinct elliptic quotients are nonisogenous.
