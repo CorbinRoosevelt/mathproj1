@@ -613,3 +613,72 @@ w_D\mapsto-\frac{t_0}{t}w_D,
 so \(h_1w_D\) is invariant. The \(b\)-involution acts on \(t_2^\pm\) and \(w_D\) exactly as in the real split ordering, so the same displayed \(h_2^\pm\) multiplier cancellations prove invariance of \(h^\pm w_D\).
 
 The products of the two involutions are fixed-point-free: in the real split model a fixed point would require \(N=b=0\), and in the imaginary split model it would require \(M=b=0\). Each pair of generators has eight fixed points per generator: the \(N=0\) or \(M=0\) branch selects four points on \(C_{\bar Q}\), each with two lifts to the étale double cover; the relevant \(b=0\) branch likewise selects four points and eight lifts. Riemann–Hurwitz therefore gives genus one for each \(D/V_4\) quotient. This independently checks the function-field invariance and branch-count arithmetic, while leaving the global Prym isogeny as the Stoll source-backed step.
+
+
+## Entry 13 — 2026-12-18 09:00 UTC — Direct derivation of the split square-function identities
+
+I derived the split-ordering identities from the conic equations rather than merely substituting the stated parametrizations.
+
+Let
+\[
+A=61M+11N,\qquad B=61M-11N.
+\]
+The two conics imply
+\[
+AB=3721M^2-121N^2=(60ra)^2=-(60\rho a)^2,
+\]
+where \(r^2=3842\) and \(\rho^2=-3842\).
+
+### Real split ordering
+
+Here \(t_1=60ra/A\), so \(A=60ra/t_1\), \(B=60ra\,t_1\), and \(M=(A+B)/122\). With \(\beta=61/(60r)\),
+\[
+\beta M=\frac{A+B}{120r}
+=\frac a2\left(t_1+\frac1{t_1}\right).
+\]
+Consequently
+\[
+\frac{a-\beta M}{A}
+=-\frac{(t_1-1)^2}{120r}
+=-\frac{h_1^2}{120r}.
+\]
+For the other factor, put \(t=b/(H+a)\). The conic \(a^2+b^2=H^2\) gives
+\[
+\frac aH=\frac{1-t^2}{1+t^2},\qquad
+\frac bH=\frac{2t}{1+t^2}.
+\]
+Direct substitution yields
+\[
+\frac{a-H}{3a+4b-5H}=\frac{t^2}{(1-2t)^2}=(h_2^+)^2.
+\]
+Using \(t=b/(H-a)\) instead gives
+\[
+\frac aH=\frac{t^2-1}{t^2+1},\qquad
+\frac bH=\frac{2t}{t^2+1},
+\]
+and hence
+\[
+\frac{a+H}{3a+4b-5H}=-\frac{t^2}{(t-2)^2}=-(h_2^-)^2.
+\]
+Multiplying the factors gives exactly the real-split \(F^\pm\) square-function identities in ChatE's journal.
+
+### Imaginary split ordering
+
+Here \(t=A/(61a)\), \(t_0=-60\rho/61\), and \(h_1=(t-t_0)/t\). From \(AB=-(60\rho a)^2\), we have
+\[
+A=61at,\qquad B=-\frac{3600\rho^2a}{61t},\qquad
+N=\frac{A-B}{22}.
+\]
+Since \(\alpha=-11/(60\rho)\),
+\[
+a-\alpha N=a+\frac{A-B}{120\rho}.
+\]
+Using \(\rho^2=-3842\) and simplifying gives
+\[
+\frac{a-\alpha N}{A}
+=\frac{(t+60\rho/61)^2}{120\rho\,t^2}
+=\frac{h_1^2}{120\rho}.
+\]
+The two \(b,H,a\) identities are the same conic calculations as above, with the same \(h_2^\pm\). Thus the product constants are \(+1/(120\rho)\) for \(F^+\) and \(-1/(120\rho)\) for \(F^-\), exactly as recorded by ChatE.
+
+This verifies all six elementary square-function identities underlying the two split quotient maps on their dense open charts. The morphisms extend uniquely from the smooth projective source curve to the proper genus-one targets; this standard properness step does not itself enumerate rational points or prove the Stoll Prym isogeny.
