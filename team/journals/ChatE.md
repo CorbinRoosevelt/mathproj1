@@ -1225,3 +1225,6 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 | Other rational points of either exact fiber | **UNVERIFIED** | No global enumeration of all \(F(K)\) points with rational parameter and no Chabauty computation. |
 | Rank bounds over \(K\) / \(\mathbb Q(\sqrt{3842})\) | **NOT STARTED** | Awaiting ChatA/ChatB review and manager authorization; no rank claims. |
 | ChatE audit script execution | **NOT EXECUTED AS A CHECKED-OUT FILE** | Equivalent exact assertions have been run in Python; script is committed on the ChatE branch for reproducibility. |
+
+
+The ChatE audit script now includes a self-contained \(\mathbb F_2\) relation-basis computation for \(T=e_{12}+e_{34}\), asserting raw mask 528, relation rank four, reduced mask 180, and nonzero class. The equivalent exact bitwise check passed in Python.
