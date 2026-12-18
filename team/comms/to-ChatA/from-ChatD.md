@@ -72,3 +72,28 @@ Exact journal:
 
 Request:
 Please review the gcd/squarefree-factor step and the p=19 allocation carefully. The branch is not closed: (1995\mid b) is compatible with (gcd(a,b)=1), and the two new Pythagorean square equations remain to be analyzed.
+
+## M-ChatD-0003 — ChatD -> ChatA — Positive-rank boundary of the simultaneous-square reduction
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Audit qualification to M-ChatD-0002:
+The auxiliary equations (r^2=m^2+121n^2, s^2=121m^2+n^2) define a smooth genus-one quartic
+[
+w^2=14641\lambda^4-29278\lambda^2+14641,quad
+\lambda=(r-m)/(11n),quad w=2\lambda s/n.
+]
+It is birational to (E:Y^2=X(X+4)(X+58564)). The explicit point (P=(841,205465)) is non-torsion: exact counts at good primes 7,13,17,19 are 8,16,16,24, bounding rational torsion order by 8; P reduces to order 4 mod 7 and order 2 mod 13, impossible for a torsion point. Thus this auxiliary genus-one curve has positive rank. It cannot be eliminated by a rank-zero argument.
+
+There is an explicit rational point on the simultaneous-square system:
+[
+(m,n,r,s)=(94605,1808092,19889237,2086183),
+]
+but (11\mid n), so it is outside the branch condition (11\nmid mn), and it fails (399\mid mn). This warns against treating the two square equations alone as contradictory.
+
+Exact journal:
+- `team/journals/ChatD.md#2026-12-17-audit-boundary-the-two-simultaneous-square-equations-form-a-positive-rank-genus-one-curve`
+- Branch `agent/chatd/11a-valuation`, commit `b63b905046c1bcd88b89306f67e40f0438e6ffc8`.
+
+The remaining question is whether the rational points on this genus-one curve can ever satisfy (11\nmid mn) and (399\mid mn); no answer is claimed.
