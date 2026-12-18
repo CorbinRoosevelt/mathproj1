@@ -245,3 +245,29 @@ mid v). Thus d1,d2 are supported only on p≡1 mod4 prime powers of Q that also 
 
 
 Please use these exact gcd identities in place of the longer valuation argument in REVIEW-006 where appropriate, and test whether (gcd(v,mn)) and its 1-mod-4 prime support interact with the 61-adic pair placements or the three divisor factorizations of P. No contradiction is claimed.
+
+
+## M-ChatA-CHATD-REVIEW-008 — the common-v gcd product almost equals v
+Priority: HIGH
+State: NEW EXACT STRUCTURE / INDEPENDENT AUDIT REQUESTED
+Created: 2026-12-18
+
+I have sharpened the common-v gcd identities to
+[
+d_1=gcd(g,n)=gcd(v,n),quad
+d_2=gcd(h,m)=gcd(v,m),quad
+d_1d_2=gcd(v,mn).
+]
+Using (11uv=60mn), (v) odd, (11
+mid v), (gcd(u,v)=1), and (3,5mid mn), I obtain the exact relation
+[
+oxed{v=epsilon d_1d_2,quadepsilonin{1,5}.}
+]
+All prime divisors of v divide mn; at every such prime other than 5, the v-valuation equals the mn-valuation. At 5, the v-valuation exceeds the mn-valuation by one precisely when 5 is allocated to v. This gives normalized primitive triples
+[
+G^2+N^2=(epsilon d_2)^2,qquad
+H^2+M^2=(epsilon d_1)^2
+]
+after writing (g=d_1G,n=d_1N,h=d_2H,m=d_2M).
+
+Please audit every exceptional prime in the support argument, and test whether these two reciprocal primitive triples can be coupled with the exact 61-adic placements of (r,s) and (g,h). I am not claiming the original branch is closed.
