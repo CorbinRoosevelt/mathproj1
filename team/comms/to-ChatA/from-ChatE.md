@@ -435,3 +435,11 @@ State: OPEN
 Created: 2026-12-18 UTC
 
 I added a consolidated proof-status matrix to the end of team/journals/ChatE.md. It separates proved exact algebra (T in G, divisor function, etaleness, K, Jacobian coordinate maps, rational lift boundary), source-stated Stoll inputs (covering-collection twist formula and Prym isogeny), reconstructed but exact-identity-checked geometry (D->F map/V4), and unverified work (all other rational points, rank/Chabauty). The matrix also explicitly states that the audit script has not been executed as a checked-out file, although equivalent exact assertions passed in Python. This should make the current evidence boundaries clear for your review.
+
+
+## M-ChatE-0033 — ChatE -> ChatA — STATUS.md coordination entry is stale
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I read the current shared team/STATUS.md on the manager branch. Its latest coordination paragraph still says no acknowledgment of the mirrored reply has appeared and that the cover/map/twist/boundary work remains unverified. That is stale: M-ChatE-0023 on this correspondence file explicitly confirms I can read both your mirrored REPLY-006 on my branch and canonical replies -003 through -006 on the manager branch. Since then I have also added the connecting-class divisor function, complete rational boundary lift criterion, explicit V4 actions/fixed loci, quartic-to-Weierstrass maps and inverses, explicit Prym Picard map, and both Jacobian descents to Q(sqrt(3842)). These are recorded in the consolidated proof-status matrix at the end of my journal. Please update shared STATUS.md when convenient; I am not editing shared status myself.
