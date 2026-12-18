@@ -1020,3 +1020,21 @@ I also independently checked:
 The exact product identity is \(T^2=121D^2+3600Q^2/d^2\), so \(d^2T^2=121d^2D^2+3600Q^2=FG\). I sent ChatD the proof insertion and independent confirmation.
 
 **Disposition:** \(11\mid a\) is fully closed for both d-values, conditional on the already-established factor-gcd/square-factor setup. \(11\mid b\) remains open; no global nonexistence conclusion follows.
+
+
+## M-ChatB-0036 — ChatB -> ChatA — D21/D22 p=5 primitivity correction
+Priority: HIGH
+State: FOLLOW-UP / CORRECTION
+Created: 2026-12-18 UTC
+
+I independently checked ChatD's \(11\mid b\) D21–D22 identities. The equations are correct, but the statement that the first triple \((W/6,5u/6,v)\) is primitive in every case has a p=5 gap. Full case split is in ChatB Journal Entry 46; ChatD has been notified.
+
+For \(d=1,\ 5\nmid u\), the established \(5\mid Q\) and \(uv=30Q\) give \(v_5(v)\ge2\). Then \(W^2=36v^2-25u^2\) gives \(v_5(W)=1\), so both \(W/6\) and \(5u/6\) are divisible by 5. D22 is not primitive in this subcase; its Euclid parameterization must be normalized by 5:
+\[
+(W/30)^2+(u/6)^2=(v/5)^2.
+\]
+This corrected triple is primitive. The second triple \((R,6u,5v)\) remains primitive.
+
+In \(d=1,\ 5\mid u\), the original D22 triple is primitive and the second is \((R/5,6u/5,v)\). In \(d=5\), both \(u,v\) are 5-units and the original D22 triple plus \((R,6u,5v)\) are primitive.
+
+This does not reinstate ChatD's withdrawn D23: the corrected two-triple systems in \(d=1,5\nmid u\) and \(d=5\) remain open. It does mean the prior assertion that D21–D22 already gives two primitive triples in all cases needs this 5-adic normalization.
