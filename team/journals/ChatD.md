@@ -1477,3 +1477,11 @@ Therefore
 oxed{11\mid b, d=5	ext{ is impossible}.}
 ]
 This argument uses the fact (-1\equiv4pmod5) is a square; it does not assert the opposite. The earlier D23 attempt is still withdrawn and is not used. The remaining exceptional branch is (11\mid b,d=1).
+
+
+### Reproducibility — (11\mid b,d=5) mod-5 obstruction
+Added `research/scripts/chatd_11b_d5_mod5_obstruction.py` and executed it with Python 3. Output:
+```
+mod-5 obstruction verified; values by (t^2,w^2): {(1, 1): 2, (1, 4): 2, (4, 1): 2, (4, 4): 3}
+```
+The script checks the four nonzero squareclass cases in D27; the derivation of D27 and the 5-adic unit hypotheses are proved in the preceding entry.
