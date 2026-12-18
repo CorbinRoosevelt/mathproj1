@@ -8,7 +8,8 @@ Pure Python standard library only.  This checks:
 * the gamma normalizations at P0 and P1;
 * the binary-quartic invariants and nonzero discriminant;
 * the V4 quotient transformation identities;
-* the explicit quartic-to-Weierstrass maps and scalings for both twists.
+* the explicit quartic-to-Weierstrass maps and scalings for both twists;
+* known-orbit rational lifts and local normalization at the P0 tangent divisor.
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
