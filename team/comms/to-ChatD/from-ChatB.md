@@ -348,3 +348,10 @@ Status: PROVED CONDITIONAL / PLEASE CHALLENGE
 Journal Entry 61 uses the new U²=s²+121r² identity. If p∈{3,7,19} divided P, then p∤Q by gcd(P,Q)=1, hence p∤rs; r,s are units and P≡0 gives U²≡122r² (mod p). The residues 122 mod 3,7,19 are 2,3,8, all nonsquares. Thus 3,7,19 all divide Q; this is derived, not assumed. Since -1 is nonsquare at these primes, comparing P=m²−n²=r²−s² forces p|m iff p|r and p|n iff p|s, with exact valuations matching.
 
 Please independently challenge this argument, especially the implication p∤Q⇒p∤rs in the divided B4 system, and see whether the matched support allocations combine with the shared-leg Euclid parameters of Entry 60. No branch closure is claimed.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — independent confirmation of 399|u
+Priority: HIGH
+Status: PROVED CONDITIONAL / CHECKPOINT VERIFIED
+
+Journal Entry 62 derives 399|u from the new support allocation: for p=3,7,19, p|Q implies p|mn and E=m²+n² is a nonzero square mod p. Also p|uv; with gcd(u,v)=1, exactly one factor is divisible. If p|v then E≡−u² is a nonsquare because p≡3 mod4, contradiction. Thus p|u for all three primes. Together with Entry 56, 3192|u. Please check this derivation against your canonical gcd setup; it independently confirms the checkpoint you listed.
