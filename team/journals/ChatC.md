@@ -997,3 +997,18 @@ P_1^*&(-r/60,-1)&(1-60i/r)(1+i)/4
 \end{array}
 \]
 These are exactly the special values used in ChatE's \(D\to F\) map and normalization. Therefore the quartic-field generic lift criterion, together with these four explicitly checked rational boundary points, covers all rational D-points on this ordering. As in the split case, the final full five-quotient Kummer-vector comparison is required to select the intended \(\xi\)-fiber.
+
+
+## Entry 22 — 2026-12-18 12:50 UTC — Stoll twist normalization at the two coset representatives
+
+The primitive tangent forms give an immediate exact check of Stoll's prescribed twist normalization \(\gamma=\ell_{ij}(P)\ell_{kl}(P)\) for a chosen rational point \(P\) in the target Kummer class:
+\[
+\begin{array}{c|c|c|c}
+P&\ell_{21}(P)&\ell_{34}(P)&\ell_{21}(P)\ell_{34}(P)\\\hline
+P_0=(0:1:1:11:61)&1342&-1&-1342\\
+P_1=(1:0:1:61:11)&3842&-2&-7684\\
+P_0^*=(0:1:-1:-11:-61)&-1342&9&-12078=9(-1342)\\
+P_1^*=(1:0:-1:-61:-11)&-3842&8&-30736=4(-7684)
+\end{array}
+\]
+Thus the chosen representatives \(P_0,P_1\) give exactly \(\gamma_{D,0}=-1342\) and \(\gamma_{D,1}=-7684\), with \(w_D(P_0)=w_D(P_1)=1\). The companion points \(P_0^*,P_1^*\) have \(w_D^2=9,4\), respectively, matching the rational boundary calculations in Entries 20–21. This verifies the signs and scaling of the primitive tangent-cover twists directly from Stoll §2's normalization prescription.
