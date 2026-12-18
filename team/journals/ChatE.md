@@ -279,7 +279,7 @@ They follow directly from \( (61M)^2-(11N)^2=(60ra)^2 \) and \(H^2-b^2=a^2\). In
 |---|---|---|
 | \(61M-11N=0\), \(a\ne0\) | \(t_1=\infty\); use \(u_1=1/t_1\), so \(h_1=1+i u_1\) | regular |
 | \(H+b=0\), \(a\ne0\) | \(t_2=\infty\); use \(u_2=1/t_2\), so \(h_2=(1-iu_2)/(3-u_2)\) | regular |
-| \(a=0,\ 61M+11N\ne0\) | \(t_1=0\) to first order; \(\ell_{21}\) vanishes to order two and \(w_D\) to order one | the pole of \(h_1\) cancels the zero of \(w_D\) |
+| \(a=0,\ 61M+11N=0\) | \(t_1=0\) to first order; \(\ell_{21}\) vanishes to order two and \(w_D\) to order one | the pole of \(h_1\) cancels the zero of \(w_D\) |
 | \(a=0,\ 61M-11N=0\) | \(t_1=\infty\) in the conic chart | \(h_1\) is regular |
 | \(3t_2-1=0\) | \(\ell_{34}=-a(3t_2-1)^2/(2t_2)\); \(w_D\) vanishes to first order | the pole of \(h_2\) cancels the zero of \(w_D\) |
 | \(t_1+i=0\) or \(t_2-i=0\) | a factor of \(h\) vanishes; the corresponding factor on the \(F\)-equation vanishes | \(w_F=0\), a finite branch point |
