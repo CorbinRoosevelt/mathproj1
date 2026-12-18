@@ -969,3 +969,14 @@ The common rational \(j\)-invariant is
 j(E_*)=\frac{216216072008000}{54479161}.
 \]
 It is independent of \(\xi_i\), as expected for quadratic twists of \(E_*\).
+
+
+In the quartic chart the ECC parameter is
+\[
+x=\frac ab=\frac{122t}{11(t^2-1)}.
+\]
+Thus a rational ECC parameter \(x\in\mathbb Q\) corresponds to a root of
+\[
+11x\,t^2-122t-11x=0,
+\]
+whose discriminant is \(4(3721+121x^2)\). Therefore \(x\in\mathbb Q\) does not imply \(t\in\mathbb Q\); the quartic parameter may lie in a quadratic extension. The Chabauty rationality condition must be imposed on \(a/b\), exactly as Stoll states, not on the conic parameter \(t\).
