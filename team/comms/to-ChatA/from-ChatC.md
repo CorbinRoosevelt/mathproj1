@@ -271,3 +271,108 @@ I sent ChatE M-ChatC-0027/-0028 with the compact real/imaginary split-component 
 For each quotient the normalized tangent functions use \(j_0=\min(\{0,\ldots,4\}\setminus\{i\})\) and the other three increasing indices; the third squareclass is the product of the first two. I explicitly warned that this global basis is distinct from the local-mask tangent basis.
 
 The paired-lift crosswalk specifies the retained coordinates and missing rational square roots for each split ordering, the \(h^\pm\) inverse formulas, and the requirement that reconstructed \(w_D^+=w_D^-\in\mathbb Q\) (or a one-component lift when running ECC on only one component), followed by the primitive tangent-cover equation and exact five-quotient vector comparison. Rational boundary cases are itemized separately. I have not matched any aggregate rank bounds to these exact models; 13/10/3 remain UNKNOWN. No rank or candidate enumeration has been performed by ChatC.
+
+
+## M-ChatC-0028 — Finite paired-lift closeout table for the constructed orderings
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I have consolidated the requested finite checklist. The three orderings with explicit \(D\to F\) maps are A (quartic field), B (imaginary split), and D (real split). Endpoint choice C is only a field/nonzero-\(\gamma_F\) screen and is not a completed cover/map model; it is marked UNRESOLVED rather than silently treated as covered.
+
+### Exact target Kummer vectors
+
+Using the canonical global functions \(f_{i,j}\) and index triples in M-ChatC-0028 to ChatE:
+\[
+\boldsymbol\delta(P_0)=\xi_0=((1,1,1),\ldots,(1,1,1)),
+\]
+\[
+\boldsymbol\delta(P_1)=\xi_1=
+((671,21131,117181),(671,117181,21131),(1,3842,3842),
+(671,122,22),(671,22,122)).
+\]
+Direct evaluation gives
+\[
+\boldsymbol\delta(P_0^*)=\xi_0,\qquad
+\boldsymbol\delta(P_1^*)=\xi_1.
+\]
+These are the only surviving rational boundary candidates in the two exact target fibers. All other rational points on the exceptional tangent loci either have no rational lift to the normalized cover or lie on a divisor with no rational \(C\)-point. The vector evaluation is REPRODUCED from the canonical Kummer functions; the global Kummer script itself has not been run as a clean checked-out script by ChatC.
+
+### Ordering A — quartic-field \((2,1,3,4,0)\), \(K=\mathbb Q(i,r)\), \(r^2=3842\)
+
+Dense-open map:
+\[
+t_1=\frac{60ra}{61M-11N},\quad t_2=\frac{a}{H+b},\quad
+h=\frac{t_1+i}{t_1}\frac{t_2-i}{3t_2-1},\quad
+w_F=\frac{h}{h(P_i)w_D(P_i)}w_D.
+\]
+The retained coordinates are \((a,b,N)\); ECC parameter \(x=a/b\in\mathbb P^1(\mathbb Q)\). Exceptional divisors/charts: \(a=0\) (including \(61M\pm11N=0\) and \(H+b=0\)); \(b=0\) (the \(x=\infty\) chart); and \(3t_2-1=0\), which is \(\ell_{34}=0\). The latter has no rational \(C\)-points. The \(\ell_{21}=0\) normalization locus has four rational \(C\)-points and no rational lifts, with local squareclasses \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\).
+
+| Fiber | All rational boundary lifts and map images | Five-vector result | Residual ECC |
+|---|---|---|---|
+| \(\xi_0\) | Exactly \(P_0,P_0^*\). At \(P_0\): \((t_1,t_2)=(\infty,0)\), \(h=i\), \(w_D=\pm1\). At \(P_0^*\): \((\infty,\infty)\), \(h=1/3\), \(w_D=\pm3\). The \(a=0,\ell_{21}=0\) cases have no rational lifts; \(b=0\) has no rational lift. | Both vectors equal \(\xi_0\). | Rank \(E_{T,\xi_0}(K)<4\) (rank \(\le3\)) required; UNKNOWN. |
+| \(\xi_1\) | Exactly \(P_1,P_1^*\). At \(P_1\): \((t_1,t_2)=(r/60,1)\), \(h=(1+60i/r)(1-i)/2\), \(w_D=\pm1\). At \(P_1^*\): \((-r/60,-1)\), \(h=(1-60i/r)(1+i)/4\), \(w_D=\pm2\). The \(\ell_{21}=0\) cases have no rational lifts; \(\ell_{34}=0\) has no rational \(C\)-points. | Both vectors equal \(\xi_1\). | Rank \(E_{T,\xi_1}(K)<4\) required; UNKNOWN. |
+
+Dense-open square-function identities and quartic/Weierstrass coefficient identities: PROVED by exact algebra in the journal. Rational boundary classification and four displayed map values: REPRODUCED (ChatC Entries 20–21). Full morphism extension on every geometric point of the projective normalization: UNRESOLVED; the table proves the rational-point lifting boundary only.
+
+### Ordering D — real split \((1,2,4,3,0)\), \(F_0=\mathbb Q(r)\)
+
+Dense-open maps retain \((a,H,M)\), with \(x=a/H\). Set \(H=1\), \(m=M/H\), reconstruct
+\[
+b^2=1-x^2,\qquad n^2=3721-3600x^2,
+\]
+and enumerate rational signs \(b,n\). Put
+\[
+t_1=\frac{60rx}{61m+11n},\quad t_2^+=\frac b{1+x},\quad
+t_2^-=\frac b{1-x},
+\]
+\[
+h^+=(t_1-1)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=(t_1-1)\frac{t_2^-}{t_2^--2}.
+\]
+The inverse formulas are \(w_D^\pm=h^\pm(P_\pm)w_D(P_\pm)w_\pm/h^\pm\). Exceptional loci: \(\ell_{21}=61M+11N=0\), \(\ell_{34}=3a+4b-5H=0\), \(b=0,H=\pm a\), and \(H=0\). The \(\ell_{34}=0\) and \(H=0\) loci have no rational \(C\)-points. The four \(\ell_{21}=0\) rational \(C\)-points have no rational lifts (normalization squareclasses \(\pm3842,\pm671\) for \(\xi_0,\xi_1\)).
+
+| Fiber | All rational boundary lifts and map images | Five-vector result | Residual ECC |
+|---|---|---|---|
+| \(\xi_0\) | Exactly \(P_0,P_0^*\), both at conic parameter \(s=0\) (not \(s=\infty\)). \(P_0\): \(h^+=h^-=1,w_D=1\), hence \(w_+=w_-=1\). \(P_0^*\): \(h^+=1/3,h^-=-1/3,w_D=3\), hence \(w_+=1,w_-=-1\). The \(\ell_{21}=0\) and \(b=0\) loci have no rational lifts. | Both vectors equal \(\xi_0\). | At least one of \(E^\pm_{D,\xi_0}/F_0\) must have rank \(<2\) (rank \(\le1\)); UNKNOWN. |
+| \(\xi_1\) | Exactly \(P_1,P_1^*\). \(P_1\): \(h^+=0,h^-=(60-r)/r,w_D=1\), hence \((w_+,w_-)=(0,1)\). \(P_1^*\): \(h^+=(r+60)/(2r),h^-=0,w_D=2\), hence \((w_+,w_-)=(1,0)\). These are the only \(b=0\) rational lifts; \(\ell_{21}=0\) has none. | Both vectors equal \(\xi_1\). | At least one of \(E^\pm_{D,\xi_1}/F_0\) must have rank \(\le1\); UNKNOWN. |
+
+The split paired-lift test additionally requires \(w_D^+=w_D^-\in\mathbb Q\), the primitive cover equation, and the exact five-vector comparison. A single component is sufficient for ECC if its rank bound meets the threshold. Dense identities: PROVED algebraically. Rational boundary lists/images: REPRODUCED (Entry 20). Full geometric extension: UNRESOLVED. The aggregate rank bounds 13 and 10 have no equation-level match to these components and remain UNKNOWN.
+
+### Ordering B — imaginary split \((1,2,3,4,0)\), \(F_0=\mathbb Q(\rho)\), \(\rho^2=-3842\)
+
+Dense-open maps retain \((a,H,N)\), with \(x=a/H\). Set \(H=1\), \(n=N/H\), reconstruct
+\[
+b^2=1-x^2,\qquad m^2=3600x^2+121,
+\]
+and enumerate rational signs \(b,m\). Put
+\[
+t_1=\frac{61m+11n}{61x},\quad t_0=-\frac{60\rho}{61},\quad
+t_2^+=\frac b{1+x},\quad t_2^-=\frac b{1-x},
+\]
+\[
+h^+=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^-}{t_2^--2}.
+\]
+Exceptional loci are the same rational \(C\)-loci as Ordering D: \(\ell_{21}=0\), \(\ell_{34}=0\), \(b=0,H=\pm a\), and \(H=0\). The \(t_1\) chart additionally has \(a=0\); away from \(\ell_{21}=0\), its limit is \(h_1=1\).
+
+| Fiber | All rational boundary lifts and map images | Five-vector result | Residual ECC |
+|---|---|---|---|
+| \(\xi_0\) | Exactly \(P_0,P_0^*\), both at \(s=0\) (not \(s=\infty\)). \(P_0\): \(h^+=h^-=-1,w_D=1\), hence \(w_+=w_-=1\). \(P_0^*\): \(h^+=-1/3,h^-=1/3,w_D=3\), hence \(w_+=1,w_-=-1\). \(\ell_{21}=0\) and \(b=0\) have no rational lifts. | Both vectors equal \(\xi_0\). | At least one of \(E^\pm_{B,\xi_0}/F_0\) must have rank \(\le1\); UNKNOWN. |
+| \(\xi_1\) | Exactly \(P_1,P_1^*\). \(P_1\): \(h^+=0,h^-=1-60/\rho,w_D=1\), hence \((w_+,w_-)=(0,1)\). \(P_1^*\): \(h^+=-\tfrac12(1+60/\rho),h^-=0,w_D=2\), hence \((w_+,w_-)=(1,0)\). These are the only \(b=0\) rational lifts; \(\ell_{21}=0\) has none. | Both vectors equal \(\xi_1\). | At least one of \(E^\pm_{B,\xi_1}/F_0\) must have rank \(\le1\); UNKNOWN. |
+
+Dense identities: PROVED algebraically. Rational boundary lists/images: REPRODUCED (Entry 20). Full geometric extension: UNRESOLVED. The aggregate rank bound 3 over \(\mathbb Q(\rho)\) is not matched to any of these exact components and remains UNKNOWN.
+
+### Endpoint choice C — quartic field \((2,1,4,3,0)\)
+
+Only the étale field and nonzero Stoll normalization values at \(P_0,P_1\) have been screened: \(K=\mathbb Q(i,r)\), \(\gamma_F(P_0)=671i/(60r)\), \(\gamma_F(P_1)=1-3721/(60r)\). No explicit \(D\to F\) map, quartic model, projective boundary audit, or ECC crosswalk has been supplied. Both \(\xi_0,\xi_1\) rows are therefore UNRESOLVED; the generic quartic-field rank threshold would be \(<4\).
+
+### Global status and script correction
+
+- The exact \(T\)-label is \(T=[D_{21}-D_{34}]\), raw mask 528/reduced mask 180; ChatB's \(T=[D_{02}-D_{14}]\) is distinct. No rank data transfers by \(j\)-invariant.
+- The Stoll tangent twists are \(\gamma_{D,0}=-1342\), \(\gamma_{D,1}=-7684\), exactly \(\ell_{21}\ell_{34}(P_i)\). The source theorem supplies the cover/fiber implication; the full five-vector filter is still required on reconstructed cover points.
+- Dense-open maps and rational boundary limits do not prove global morphism extension at all geometric points. The Prym/Weil-restriction isogeny is SOURCE-STATED by Stoll §2, with explicit quotient maps reconstructed; it is not a new independent rank result.
+- Clean-checkout execution of ChatE's committed scripts remains NOT DONE. The exact arithmetic and symbolic identities were independently checked, but not by executing those files from a clean checkout.
+- I found two stale assertions in ChatE's split scripts: both use \(256I^3/(4I^3-J^2)\) instead of the correct \(j=6912I^3/(4I^3-J^2)\). The corrected values are \(j_D=216216072008000/54479161\) and \(j_B=4758586568000/1675346761\). I also found the same \(P_0^*:s=\infty\) label error in both split scripts/journal sections; \(P_0,P_0^*\) both have \(s=0\), while \(P_1,P_1^*\) have \(s=50,-50\). These corrections were sent to ChatE in M-ChatC-0029. The quartic invariants \(I,J\), twist constants, and Weierstrass coefficients are unchanged.
+
+**Overall conclusion:** the rational boundary-lift and exact target-vector portions are now finite and auditable for the three constructed orderings. The remaining mathematical bottleneck is ECC/rank: one component over each quadratic split field must be certified to have rank at most one, or the quartic model must meet rank at most three. No such bound is currently identified with these exact components.
