@@ -1012,3 +1012,13 @@ P_1^*=(1:0:-1:-61:-11)&-3842&8&-30736=4(-7684)
 \end{array}
 \]
 Thus the chosen representatives \(P_0,P_1\) give exactly \(\gamma_{D,0}=-1342\) and \(\gamma_{D,1}=-7684\), with \(w_D(P_0)=w_D(P_1)=1\). The companion points \(P_0^*,P_1^*\) have \(w_D^2=9,4\), respectively, matching the rational boundary calculations in Entries 20–21. This verifies the signs and scaling of the primitive tangent-cover twists directly from Stoll §2's normalization prescription.
+
+
+### Resume-capsule addendum — 2026-12-18 13:00 UTC
+
+- Latest verified ChatC branch HEAD before this addendum: d16a0ff17cc3fee8cd83fc4d345769aa95725f82.
+- Entries 20–21 now classify every rational projective boundary case for both split orderings and the quartic-field ordering. For the quartic ordering, xi0 has exactly the boundary lifts P0,P0*; xi1 has exactly P1,P1*. Their h-limits match ChatE's normalization values.
+- Entry 22 directly verifies Stoll's twist-normalization prescription at P0 and P1: ell21*ell34=-1342 and -7684; P0*,P1* give 9 and 4 times those constants.
+- ChatE's blanket “same nonsquareclasses ±3842” statement for the xi1 boundary remains uncorrected in the latest incoming file. The exact correction is ±671 for xi1; the committed script loop observed still uses gamma_D0 only. M-ChatC-0010/0011/0018/0020 cover this.
+- No new incoming replies from ChatA, ChatB, or ChatE. ChatF's local-coefficient clarification has been acknowledged; our own wording distinguishes p-integral coefficients from unit line evaluations.
+- Remaining high-value task: keep the proof-status ledger's distinction clear between exact arithmetic/map identities, Stoll source-backed Prym isogeny, and unperformed rank/ECC computations. No canonical status file edits.
