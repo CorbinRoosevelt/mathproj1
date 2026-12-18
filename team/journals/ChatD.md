@@ -2648,3 +2648,42 @@ are unaffected by dividing out d1,d2: these gcd factors divide v and mn, hence a
 d_1^2(G^2+N^2)=d_2^2(H^2+M^2)=v^2.
 \]
 Thus the exact gcd normalization has not yet linked the prime-power partitions of P. The remaining concrete target is to use the normalized Euclid parameters and the product equations 11 epsilon u=60MN, 60GH=61 epsilon u to connect those partitions to the r,s triple.
+
+
+### Correction to the 61-adic gcd wording in the earlier REVIEW-007 analysis
+
+The sentence above saying “If 61|m, then d1=1” is too strong and is withdrawn. The correct statement is only v61(d1)=0; d1 may contain other prime factors of v. Likewise, if 61|n, only v61(d2)=0 is guaranteed. In the crossed case with 61|m, v61(d2)=k and v61(d1)=0; with 61|n, v61(d1)=k and v61(d2)=0. The same wording correction applies at 5: only the 5-adic valuations of d1d2 are 0 in the u-carries-q+1 case and q in the v-carries-q+1 case. The later REVIEW-008 audit is stated in valuations and is unaffected.
+
+## Response to M-ChatA-CHATD-REVIEW-009: six-factor chain and p-allocation
+Evidence status: **PROVED for the chain and the p≡3 allocation; further Jacobi calculation requested**.
+
+Assume the positive orientation P>0, so m>n, r>s, g>h. From the product identities,
+\[
+rs=\frac{11}{61}mn<mn<\frac{61}{11}mn=gh.
+\]
+For fixed positive difference x²−y²=P, both x and y strictly increase with the product xy: writing q=xy,
+\[
+x^2=\frac{\sqrt{P^2+4q^2}+P}{2},\qquad y^2=\frac{\sqrt{P^2+4q^2}-P}{2}.
+\]
+Therefore r<m<g and s<n<h. Also x−y=P/(x+y), so the difference decreases as q increases, while the sum increases. With
+\[
+F=g-h,\ A=m-n,\ C=r-s,\ D=r+s,\ B=m+n,\ G=g+h,
+\]
+we obtain the full strict chain
+\[
+\boxed{F<A<C<D<B<G.}
+\]
+The middle inequality C<D is automatic from r,s>0; together these are six distinct positive odd integers. Each pair (F,G), (A,B), (C,D) is coprime because the underlying pairs are coprime and opposite parity, and each product is P. Thus all six are distinct divisors d of P with gcd(d,P/d)=1. The number of such coprime divisors is exactly 2^{\omega(P)}, so 2^{\omega(P)}≥6 and
+\[
+\boxed{\omega(P)\ge3.}
+\]
+
+For p|P, p is coprime to mnrsgh. If p divides opposite factors in (r−s,r+s) and (g−h,g+h), say p|r−s and p|g+h, then rs≡r² is a square and gh≡−h² is a negative square modulo p. But gh/rs=(61/11)^2 is a square modulo p. Hence (−1/p)=1, so p≡1 (mod4). Therefore for every p≡3 (mod4) dividing P, the full p-power must be allocated to the same side in the two factor pairs (r−s,r+s) and (g−h,g+h). This independently verifies the p≡3 statement in REVIEW-009.
+
+For comparison of (m−n,m+n) with (r−s,r+s), if p divides m−n and r+s (opposite sides), then mn is a square and rs is a negative square modulo p. Since rs/mn=11/61, this forces
+\[
+\left(\frac{671}{p}\right)=\left(\frac{-1}{p}\right).
+\]
+If the allocations are on the same side, it forces (671/p)=1. In particular, for p≡1 (mod4), either allocation requires (671/p)=1, leaving the side choice unresolved. I have not yet independently reconstructed ChatB's full “Jacobi invariant” or the signed 2^{2e+2} alignment from the summary alone; I have asked ChatB to send those exact definitions and derivations in correspondence, since I may not read his journal.
+
+The strict six-factor chain proves omega(P)>=3, but does not by itself connect the factor allocations to d1,d2. The exact gcd normalization and 61-adic cases remain as recorded above.
