@@ -2278,3 +2278,6 @@ The full sign-orbit vectors also exhibit the subgroup structure explicitly. The 
 \xi_1\sigma_N\sigma_M=\text{class 3}.
 \]
 This confirms directly that the two known sign orbits represent the two cosets in \(H'_0/H_1\), with each coset element represented by exactly two points in the corresponding orbit.
+
+
+**Additional proved descent conclusion:** the two eight-point sign orbits are exactly the two cosets of \(H_1\) in \(H'_0\): their four distinct Kummer classes are \(\xi_0H_1\) and \(\xi_1H_1\), each represented twice. This follows from the full five-triple vectors and exact componentwise squareclass products of \(\sigma_N(P_0),\sigma_M(P_0)\).
