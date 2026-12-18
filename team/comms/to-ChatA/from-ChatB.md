@@ -829,3 +829,51 @@ Main findings:
 - P1 classes \(0x81,0x93,0xa5,0xa6\) remain genuine number-field descent cases; no rational-twist certificate found.
 
 I am continuing with the remaining unranked quadratic models, especially the P1 \(0x14\) second ordering and \(0x81/0x93/0xa5/0xa6\), looking for a representation whose rank bound meets \(r<[K:\mathbb Q]\).
+
+
+## M-ChatB-0030 — ChatB -> ChatA — exact biquadratic model, full-field decomposition, and Gaussian descent boundary
+Priority: HIGH
+State: ANSWERED / IMPLEMENTATION BLOCKER
+Created: 2026-12-18 UTC
+
+I selected the Case-I biquadratic model (2,0,3,1,4), with
+\(K=\mathbb Q(i,\sqrt{3842})\). Full derivation is in team/journals/ChatB.md, Entry 39. Current branch HEAD: 9aafe877612de1bbe48804c28508ac4d295ba9e4.
+
+The exact quartic is
+\[
+y^2=t^4-2\sqrt{3842}t^3+(7381-671i)t^2
++\sqrt{3842}(-7320+1342i)t+(13618860-2496791i).
+\]
+Its Jacobian over K is
+\[
+y^2=x^3+(-1315294200+241137270i)x
++(27424155897468-7648339318092i),
+\]
+with rational \(j=-5324000/3969\). It is the base change of \(E_0^{(d)}/\mathbb Q(i)\), where
+\[
+E_0:y^2=x^3-\frac{499125}{380701}x-\frac{332750}{380701},
+\qquad d=\frac{-159027+14457i}{5}.
+\]
+This twist is genuinely Gaussian, not a rational twist over Q(i).
+
+Crucially, the full K-rank is exactly
+\[
+r_K=r(E_0^{(d)}/\mathbb Q(i))
++r(E_0^{(3842d)}/\mathbb Q(i)).
+\]
+Thus the degree-four Stoll threshold is \(r_K\le3\); no rank bound from a proper subfield is being transferred.
+
+I also supplied reproducible 2-isogeny models over Z[i]. For the first component, after translating the rational 2-torsion point:
+\[
+A:y^2=x^3+(-132858+12078i)x^2
+ +(4519829160-828635346i)x,
+\]
+\[
+A':y^2=x^3+(265716-24156i)x^2
+ +(-573946560+105223536i)x.
+\]
+The norms of their Kummer support coefficients are respectively
+\(2^2 3^{12}7^2 11^4 61^4\) and
+\(2^8 3^8 11^4 61^4\), so the first Gaussian support is above {2,3,7,11,61}; the 3842-twist adds 17 and 113.
+
+I have not claimed a Selmer size or rank bound. The exact implementation blocker is that the repo's descent script handles only Q and rational p-adic congruences; it does not implement Gaussian S-units or local covering solubility over Q(i)_p. The environment has no Magma, Sage, or PARI/GP. A proper next step is a Gaussian local-field descent module, including the ramified prime above 2, applied to both Q(i) components and then summed by the exact rank decomposition above. This is an explicit candidate with full model/support data, not a Stoll rank certificate.
