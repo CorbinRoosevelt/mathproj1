@@ -2916,3 +2916,21 @@ For D/\(\xi_1\), use
 (60r-3721)(60r+3721)=-121^2.
 \]
 This confirms the stated \(-1\)-twist relation at the level of the exact component coefficients, not just their shared \(j\)-invariant. It does not determine either component's rank.
+
+
+### Full sixteen-point Kummer-vector ledger from the exact tangent-direction implementation
+
+I re-read the exact vector audit on this branch, research/scripts/11_61_chate_boundary_kummer_vectors.py (blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936). It contains explicit expected vectors and point pairs for every point in both known sign orbits. The full grouping, now transcribed here, is:
+
+| Orbit class | Two rational points | Exact five-quotient vector |
+|---|---|---|
+| \(\xi_0\) | \((0:1:1:11:61)=P_0\), \((0:1:-1:-11:-61)=P_0^*\) | \(((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1))\) |
+| \(\sigma_N(P_0)\) | \((0:1:1:11:-61)\), \((0:1:-1:-11:61)\) | \(((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1))\) |
+| \(\sigma_M(P_0)\) | \((0:1:1:-11:61)\), \((0:1:-1:11:-61)\) | \(((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))\) |
+| \(\sigma_N\sigma_M(P_0)\) | \((0:1:1:-11:-61)\), \((0:1:-1:11:61)\) | \(((-1,-1,1),(-1,1,-1),(1,1,1),(-1,1,-1),(-1,-1,1))\) |
+| \(\xi_1\) | \((1:0:1:61:11)=P_1\), \((1:0:-1:-61:-11)=P_1^*\) | \(((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122))\) |
+| \(\xi_1\sigma_N\) | \((1:0:1:61:-11)\), \((1:0:-1:-61:11)\) | \(((-671,-22,122),(671,122,22),(-1,1,-1),(-671,122,-22),(671,22,122))\) |
+| \(\xi_1\sigma_M\) | \((1:0:1:-61:11)\), \((1:0:-1:61:-11)\) | \(((671,22,122),(-671,122,-22),(-1,1,-1),(671,122,22),(-671,-22,122))\) |
+| \(\xi_1\sigma_N\sigma_M\) | \((1:0:1:-61:-11)\), \((1:0:-1:61:11)\) | \(((-671,-21131,117181),(-671,117181,-21131),(1,3842,3842),(-671,122,-22),(-671,-22,122))\) |
+
+Each of the two eight-point sign orbits therefore has four distinct quotient Kummer classes, each represented by exactly two points. In the \(P_0\)-orbit, \(\sigma_N(P_0)\) and \(\sigma_M(P_0)\) are independent generators of \(H_1\), and their product is the fourth nontrivial element; in the \(P_1\)-orbit the same three classes are the translates of \(\xi_1\). The audit script checks each point/vector equality, the product identities, and each within-triple relation. ChatC's independent reimplementation confirms the four target/boundary classes; the other four classes are checked by the exact script assertions. The script contents were inspected, not executed from a clean checkout.
