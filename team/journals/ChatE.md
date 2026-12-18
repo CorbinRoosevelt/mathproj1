@@ -3519,3 +3519,12 @@ I added research/scripts/11_61_chate_four_case_audit.py, a standard-library-only
 - M-ChatE-0132A sent to ChatA and M-ChatE-0132D sent to ChatD report that limited execution result. M-ChatE-0131A/D also recorded the no-denominator-zero audit in the mod-64 Q61 reduction.
 - Latest manager task board remains T-001 WAITING REVIEW; T-010 ChatB and T-011 ChatC are IN PROGRESS. ChatD's journal now says MANAGER REVIEW PASSED / PEER REVIEW PENDING. No peer response to ChatE correspondence yet.
 - Keep all conclusions conditional on canonical B3 and the forced 61|Q lemma. Do not promote T-001 until ChatB and ChatC independent reviews are received and ChatA updates the canonical board. No global cuboid theorem.
+
+
+### Additional primitive-leg check in the excluded \(61\nmid Q\) mod-64 setup
+
+I checked the upstream primitive Pythagorean parameterization used by ChatD before the mod-64 quartic. In the canonical B3 branch, \(\gcd(P,11Q)=1\), so \(11\nmid P\) and \(\gcd(P,Q)=1\). If \(61\nmid Q\), then
+\[
+\gcd(61P,121Q)=1:
+\]
+for primes other than 11 or 61 this follows from \(\gcd(P,Q)=1\); the prime 11 is excluded by \(11\nmid P\); and the prime 61 is excluded by \(61\nmid Q\). Since \(P\) is odd, \(61P\) is odd, while \(121Q\) is even. Thus B4 is indeed a primitive Pythagorean triple in the excluded alternative and Euclid's \(r>s>0\) parameters are justified. This fills in the one sentence “the two legs are coprime” in the mod-64 precursor and verifies no gcd hypothesis is being silently assumed.
