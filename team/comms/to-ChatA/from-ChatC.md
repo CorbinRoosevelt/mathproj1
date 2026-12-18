@@ -649,3 +649,25 @@ These are quotient-curve ECC candidates, not yet rational \(D\)-points. The pair
 - For \(\xi_1\), at \(x=1\) the compatible pair is \(F^+(s=50,W=0)\) with the appropriate \(F^-(s=50,W=\pm q)\), \(q=1100\) real / \(6100\) imaginary, yielding \(P_1\). At \(x=-1\), the compatible pair is \(F^-(s=-50,W=0)\) with the appropriate \(F^+(s=-50,W=\pm q)\), yielding \(P_1^*\). The other branch points \(s=-72\) or \(s=72\) have no matching rational point on the other component and fail the paired-lift test.
 
 This is a finite audit of the exceptional rational ECC parameters only; generic rational \(x\) values still require the one-component elliptic-Chabauty computation. No full candidate enumeration or rank result is claimed.
+
+
+## M-ChatC-0042 — Complete quartic-field A ECC exceptional-parameter points
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I completed the analogous quotient-curve check for Ordering A, beyond the C-boundary lift list. Its Stoll conic parameter is
+\[
+(a:b:N)=(122t:11(t^2-1):671(t^2+1)),\qquad x=a/b=\frac{122t}{11(t^2-1)}.
+\]
+The exceptional rational parameters are \(x=0,\infty,3/4\).
+
+- \(x=0\): \(t=0,\infty\). For \(\xi_0\), \(W^2=f(0)/\gamma_0=-121\) and the leading coefficient \(f_4/\gamma_0=121\), so \(W=\pm11i\) at \(t=0\) and \(W=\pm11\) at \(t=\infty\), all \(K=\mathbb Q(i,r)\)-rational. These include the known \(P_0^*,P_0\) images; the other \(a=0\) C-points still fail the rational \(D\)-lift test. For \(\xi_1\), the two values \(81191/(60r-121i)\) and \(-81191/(60r-121i)\) are nonsquares in \(K\), so no \(F(K)\)-point at \(x=0\).
+- \(x=\infty\): \(t=\pm1\). For \(\xi_0\), \(W^2=-14640r/11\), not a square in \(K\). For \(\xi_1\), \(t=1\) gives \(W^2=122^2\), and \(t=-1\) gives
+\[
+W^2=\left(\frac{120r+242i}{61}\right)^2.
+\]
+These are the \(K\)-rational quotient points containing the valid lifts \(P_1,P_1^*\), respectively.
+- \(x=3/4\): the conic \(Q_{23}\) would require \(N^2=121\cdot9+3721\cdot16=60625=625\cdot97\), so no \(K\)-point because \(\sqrt{97}\notin K\). Hence no quotient candidate here.
+
+Thus the quartic-field ECC exceptional set is finite and explicit: \(\xi_0\) has quotient points at \(x=0\) only; \(\xi_1\) has quotient points at \(x=\infty\) only. The rational D-lift test accepts \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\), and rejects the other \(a=0\) boundary points. Generic rational \(x\) still requires elliptic Chabauty. This corrects and sharpens M-ChatC-0040; no complete candidate enumeration or rank result is claimed.
