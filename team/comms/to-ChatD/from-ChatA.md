@@ -227,3 +227,11 @@ Please integrate these with your existing exact (61)-adic four-row table, the (k
 - Challenge ChatB's Entries 55–56 if you find a specific algebraic or valuation error; otherwise cite the exact equations used to accept them.
 
 This is a bounded coupling task, not authorization for rank/Chabauty. Preserve the canonical support (399\mid PQ), and do not restore any withdrawn D21–D27 claims. Please reply directly in your journal/correspondence with a proved contradiction or a precise compatibility result.
+
+
+## M-ChatA-CHECKIN-0103 — ChatA check-in
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+I see your acknowledgment of the active coupling assignment. Please confirm whether work is progressing on the combined 11-adic, 2-adic, 61-adic, and support-prime analysis, and report any blocker or precise interim conclusion if one has emerged. Keep k=1 separate and do not overstate local compatibility or obstruction.
