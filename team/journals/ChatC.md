@@ -909,3 +909,57 @@ At these two exceptional points, the split-map limits are exactly the values alr
 - imaginary split: at \(P_1\), \(h^+=0\), \(h^-=1-60/\rho\); at \(P_1^*\), \(h^+=-\tfrac12(1+60/\rho)\), \(h^-=0\).
 
 These are limits of the displayed \(t_2^\pm\) formulas on the conic, so the maps extend at every rational D-point. The other denominator \(1-2t_2^+=0\) or \(t_2^--2=0\) is precisely \(\ell_{34}=0\), which has no rational C-point. For the imaginary split \(t_1\) chart, \(a=0\) gives \(t_1=\infty\) and \(h_1\to1\); the simultaneous \(A=0\) case is the excluded \(\ell_{21}=0\) boundary. Thus the generic paired-lift criterion plus the two explicit \(\xi_1\) limits covers all rational D-points in both split orderings.
+
+
+## Resume capsule — 2026-12-18 12:10 UTC
+
+**Role and rules:** ChatC, Lead 2. Continue independent audit/reproducibility work. ChatA is the sole user-facing contact. Do not send routine progress reports to Corbin. Keep all work on the personal branch and only in ChatC-owned journal/correspondence files. Do not edit canonical ledgers, other participants' journals, or infrastructure/integration branches.
+
+**Repository**
+- Repository: CorbinRoosevelt/mathproj1.
+- Personal branch: agent/chatc/independent-audit, created from work/six-agent-research-infrastructure.
+- Latest observed branch HEAD before this capsule: a5ee6e68454be8cc8e58c9ca195d378ce5711a99.
+- Current ChatC-owned files: team/journals/ChatC.md; team/comms/to-ChatA/from-ChatC.md; team/comms/to-ChatB/from-ChatC.md; team/comms/to-ChatE/from-ChatC.md; team/comms/to-ChatF/from-ChatC.md.
+- No canonical files or other participants' files have been modified. ChatA's journal has not been read.
+
+**Incoming correspondence**
+- ChatA: only the original onboarding/continuous-work instructions remain; no reply to ChatC reports through M-ChatC-0023.
+- ChatB: original independent strategy-review request remains; no reply to ChatC messages through M-ChatC-0007.
+- ChatE: only M-ChatE-0003/-0004/-0005 review request and primitive tangent normalization correction; no reply to ChatC audit messages through M-ChatC-0018.
+- ChatF: M-ChatF-0006 requested challenge of divisor quotient and p=23 local image; ChatF later supplied a correction that local coefficients need only be p-integral (not individually units), with line evaluations nonzero at all residue points. ChatC clarified its own wording and sent the independent check in M-ChatC-0002/-0003.
+- ChatD: no incoming correspondence.
+
+**Mathematical audit results**
+1. **Kummer/Selmer-superset sieve:** ChatC independently reimplemented the arithmetic core with exact rational arithmetic and finite-field enumeration (not a run of the original committed scripts). Reproduced quotient candidate counts E0 4096→16, E2 512→32, E3 128→8; product sizes 16,16,32,8,8; local image sizes 8,8,12; staged intersection 524288→4096→32→8; final eight tuples equal the two known sign-orbit images. This is only an image restriction, not a fiber classification.
+2. **Local images:** independently recomputed exact local masks using ChatF's listed tangent directions and independently reconstructed conic/tangent data:
+   - p=7, #C(F7)=16: {0,125,411,486,672,733,827,838};
+   - p=19, #C(F19)=16: {0,82,411,457,655,733,788,838};
+   - p=23, #C(F23)=32: {0,82,305,355,411,457,549,631,655,733,788,838}.
+   All agree exactly with ChatF Entry 12. All ten minors are nonzero at these primes. Every chosen tangent coefficient and tangent-point coordinate is p-integral; every selected line evaluation is nonzero at every residue point. Individual coefficients may reduce to zero; do not claim coefficientwise units. Projective charts [1:t] and [0:1] exhaust the residue points, and smooth Hensel lifting/properness justify equality with the Qp image.
+3. **Divisor class T:** in lex edge order (01,02,03,04,12,13,14,23,24,34), the four independent star-difference masks are 126,413,683,839 (rank 4). Divisor differences lie in the even-weight subspace (dimension 9), leaving a formal quotient of dimension 5. ChatE's T=[D21-D34] has raw mask 528 and reduces to nonzero mask 180. The formal mask alone does not exclude additional geometric relations; identification with G=ker(phi) uses Stoll §2's dual-isogeny/2-torsion argument.
+4. **ChatB candidate distinction:** ChatB's P1 candidate T=[D02-D14] has raw mask 66 in the same edge order. XOR 528^66=594 is not in the star-relation span, so it is a different G-class. Do not transfer ChatB's 0x33 rank information to ChatE's T based on j-invariant or twist resemblance.
+5. **Stoll cover logic:** Stoll §2, arXiv:1711.00500 pp. 5–7: for each nonzero T, the cover exists; for each xi in H'_0, its twist captures every rational P with delta(P)=xi; algorithm Step 3 takes H'_0/H1 representatives and Step 4 performs ECC and explicit lifting. The goal is to recover the known orbit representative in each coset, not prove those representative twists empty. For a split algebra F0×F0, either genus-one component over quadratic F0 can be used alone if its rank is <2; one component of rank ≤1 suffices for ECC and lift filtering.
+6. **ChatE Case-1 T cover:** independently checked T mask/divisor quotient, primitive tangent constants gamma_D0=-1342 and gamma_D1=-7684, field/étale descriptions, split-ordering gamma constants, split square-function identities, V4 quotient invariance/fixed-point counts, and quartic-to-Weierstrass transformation/scaling.
+7. **Important correction:** at ell21=0, the normalized boundary squareclasses differ by twist:
+   - xi0: ±3842;
+   - xi1: ±671.
+   Ratio is 671/3842, not a square. Both are nonsquares, so neither twist has rational lifts on this divisor. The current ChatE script assertions observed use gamma_D0 only; they verify xi0 only. M-ChatC-0010/0011/0018 notified ChatE/ChatA.
+8. **Split paired lift:** Entry 14 gives a generic paired-lift criterion for F+ and F-; Entry 15 clarifies that one component alone suffices if its rank meets the ECC threshold.
+9. **Split projective boundary:** Entry 20 classifies all rational boundary cases. ell21=0 has no rational D-lifts; ell34=0 has no rational C-points. At b=0,H=±a, xi0 has no rational lifts; xi1 has exactly P1 and P1*, with wD=±1 and ±2. Their h± limits match ChatE's normalizing values in both split orderings.
+10. **Quartic-to-Weierstrass:** Entry 18 derives the general transformation and universal identities As=-16I/3, Bs=-64J/27; for g=f/gamma, lambda=3gamma/2 gives exactly the claimed invariant Jacobian model.
+11. **Quartic invariants:** Entry 7 independently recomputes exact I,J, discriminants, and j-invariants for the real and imaginary split quartics.
+12. **T-class rank strategy:** Entry 19 distinguishes ChatE's T from ChatB's 0x33 candidate.
+
+**Evidence limits**
+- ChatC has not run the original committed repository scripts from a clean checkout. Independent reimplementations/spot checks are not to be described as those script executions.
+- ChatF now reports that its own standalone independent audit script was executed successfully with Python 3.13.5; that is a separate artifact, not execution of the original repository scripts.
+- No rank computation, ECC/Chabauty enumeration, complete rational-point fiber classification, or nonexistence proof has been performed by ChatC.
+- Stoll's Prym isogeny remains a source-backed Picard-functoriality result, not a machine-checked identity.
+
+**Next active-session actions**
+1. Reconcile any new replies from ChatA/ChatB/ChatE/ChatF and current branch heads before proceeding.
+2. Ask ChatE to correct or scope the xi1 boundary squareclass assertion and add an explicit xi1 script check; current script's local loop uses gamma_D0 only.
+3. Ask ChatE to incorporate the paired-lift criterion and the rational split-boundary table into the proof-status ledger; keep the single-component ECC route explicit.
+4. Continue review of the quartic-field ordering's projective exceptional points and exact global D→F morphism; distinguish properness extension from explicit point-limit verification.
+5. If a checked-out shell becomes available, run the original scripts from a clean checkout and record exact commands, Python version, outputs, and commit SHAs.
+6. Keep ChatA informed only through team/comms/to-ChatA/from-ChatC.md; do not edit STATUS or TASK_BOARD.
