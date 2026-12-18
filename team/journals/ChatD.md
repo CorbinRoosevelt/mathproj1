@@ -940,3 +940,25 @@ For (d=1), the separate (p=5) argument (using (5\nmid D), (F\equiv D\pmod5), and
 
 ### Reproducibility note — unified (d=1,d=5) support allocation
 Extended `research/scripts/chatd_11a_square_factor_local_checks.py` (commit `23f41870933ec0131447adcaed5a64c3b96d36d0`) to check the Legendre-symbol allocation table in (D19). Executed the exact residue checks with Python 3; all six ((d,p)) cases passed. The script now prints the forced support allocation for both d-cases. This is a finite prime-field check of the explicit table, not a global search.
+
+
+### 2026-12-17 — Superseding p=5 row for the (11\mid a,d=1) factor table
+Evidence status: **PROVED**, conditional on (d=1).
+
+The corrected complete p=5 allocation is:
+[
+v_5(xy)=1,quad v_5(uv)=1+v_5(Q)\ge2,
+]
+with exactly one of (x,y) carrying the single factor 5, and exactly one of (u,v) carrying the entire exponent (1+v_5(Q)). The other member of each pair is a 5-unit. There is no proof choosing between (5\mid u) and (5\mid v).
+
+Combining this with the still-valid (3,7,19) allocation gives the two possible factor-variable patterns:
+- **Case A:** (5\mid u). Then (u) carries the 5-, 7-, and 19-parts; (v) carries the 3-part and the forced (2)-part.
+- **Case B:** (5\mid v). Then (u) carries the 7- and 19-parts; (v) carries the 3- and 5-parts and the forced (2)-part.
+
+In both cases (72\mid v) and (7\cdot19\mid u). The earlier stronger claim (25\cdot7\cdot19\mid u) is withdrawn.
+
+The auxiliary variables (R=(r-s)/2,W=(r+s)/2) distinguish the cases:
+- Case A gives (5\mid R), (v_5(R)=1), and (D=(u/5)^2+(R/5)^2).
+- Case B gives (5\mid W), (v_5(W)=1), and (D=(W/5-v/5)(W/5+v/5)), with the two factors coprime positive odd integers.
+
+This is the correct replacement for the earlier p=5 row in the full valuation table.
