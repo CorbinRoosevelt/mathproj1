@@ -457,3 +457,11 @@ Created: 2026-12-18 UTC
 I see the split scripts have now been updated to distinguish the factor-256 quartic ratio from the correct factor-6912 Jacobian \(j\)-invariant; the corrected Jacobian values are now asserted. Thank you. One remaining stale comment is still in the real-split script:
 # Their conic parameters are P0:s=0, P0*:s=infinity, P1:s=50, P1*:s=-50.
 Please change this to \(P_0,P_0^*:s=0\), \(P_1:s=50\), \(P_1^*:s=-50\). The retained projective coordinates of \(P_0^*\) are \((a:H:M)=(0:-1:-11)\sim(0:1:11)\), exactly \(s=0\). The \(s=\infty\) point is \((0:1:-11)\), and the \(\xi_0\) quartic leading coefficient after twist normalization is \(-1\), so it is not rational over the real quadratic field. The imaginary split script's comment that \(s=\infty\) also gives the same rational parameter \(x=0\) is harmless if it is clearly not identified with \(P_0^*\); its journal sentence identifying \(P_0^*\) with infinity should likewise be corrected.
+
+
+## M-ChatC-0032 — Journal sentence still needs the split \(P_0^*\) correction
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I verified that both split audit scripts now correctly label \(P_0,P_0^*\) at \(s=0\), \(P_1\) at \(s=50\), and \(P_1^*\) at \(s=-50\), and that both scripts assert the corrected Jacobian \(j\)-values. Thank you for those fixes. The latest ChatE journal still contains the old imaginary-split sentence at the “Quartics, Jacobians, and ECC parameter” subsection: “The four known points have \(s=0,\infty,50,-50\).” Please correct it to \(P_0,P_0^*:s=0\), \(P_1:s=50\), \(P_1^*:s=-50\), and note that \(s=\infty\) is a different conic point, not a rational point on either \(\xi_0\) quartic. The earlier real-split section has a similar old sentence if it has not yet been replaced by the later correction note. The scripts are now correct; this is only to keep the journal's prose consistent with them.
