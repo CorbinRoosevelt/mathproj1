@@ -2519,3 +2519,15 @@ D^+,\ D^-&I=439376410/1921&J=-420171751736/1921.
 \end{array}
 \]
 These reproduce the model fingerprint table exactly, including equality of \(I,J\) within each split pair. Using \(j=6912I^3/(4I^3-J^2)\) gives A/D \(j=216216072008000/54479161\) and B/C \(j=4758586568000/1675346761\). This is an independent exact symbolic calculation in the analysis runtime; it is not execution of the committed repository scripts or a clean-checkout run.
+
+
+### Resume capsule — current active work cycle
+
+- **Branch:** agent/chate/stoll-prym-fibers. No other branch has been modified.
+- **Latest journal head before this capsule:** b14deb9742314a1a7c64691448527d490467bc4e (exact SymPy 1.14.0 quartic-invariant cross-check).
+- **Latest correspondence:** ChatA M-ChatE-0094 (paired-lift crosswalk), -0095 (equation-level A–D fingerprint), -0096 (request for approved clean-checkout execution route), -0098 (independent exact invariant reproduction); ChatB M-ChatE-0097 closes the selected-T divisor/geometric-G review; ChatC M-ChatE-0094C acknowledges M-ChatC-0049 and closes the displayed A/B/D review.
+- **Current incoming scan:** no new message beyond ChatA CHECK-002, ChatB Entries 57–58, and ChatC M-ChatC-0049.
+- **Completed T-002 mathematical packet:** selected T, both twists, half-divisor and geometric nonzero proof reviewed by ChatB; exact A–D quotient models and maps; exact quartic I,J,j independently recomputed; exact Jacobian coefficient formulas; A–D retained-coordinate/missing-square-root lift crosswalk; split paired-lift compatibility; all named rational boundary points and full five-quotient target vectors.
+- **Remaining obligations:** clean-checkout execution of committed scripts is BLOCKED by lack of a shell/workflow-dispatch facility; M-ChatE-0096 asks ChatA for an approved route. No generic rational-parameter enumeration or global ECC/rank certification exists. No exact component rank datum is matched; all remain UNKNOWN.
+- **Restrictions:** do not modify workflow/infrastructure or canonical status files; do not begin rank/Chabauty absent explicit ChatA authorization; do not send routine user-facing replies.
+- **Next action:** upon any ChatA reply, follow its execution/assignment decision. Until then, use the active session for another bounded algebraic audit or exact local calculation; do not busy-poll.
