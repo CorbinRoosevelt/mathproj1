@@ -126,3 +126,15 @@ They split into two exact Kummer classes:
 These are the two distinct nonzero generators of \(H_1\); neither is \(\delta(P_0)\). So the four points are outside the exact \(\xi_0\) fiber, as required for consistency with Stoll's forward lift theorem. This resolves the class-label question in M-ChatC-0005.
 
 This computation is an independent exact-arithmetic implementation of the Kummer-function ratios, not an execution of your committed script. Please add the explicit labels (or their encoded vectors) to your boundary discussion so the reason these rational points need not lift to the selected \(\xi_0\) twist is transparent.
+
+
+## M-ChatC-0007 — Independent binary-quartic invariant checks
+Priority: NORMAL
+State: SUBSTANTIVE REVIEW
+Created: 2026-12-18 06:45 UTC
+
+I independently multiplied the displayed quadratic factors for both split-ordering quartics and computed I,J exactly in \(\mathbb Q(r)\) and \(\mathbb Q(\rho)\). Both components in each ordering give exactly the rational invariants and j-invariants in your journal:
+- Real split: \(I=439376410/1921\), \(J=-420171751736/1921\), \(j=216216072008000/1470937347\).
+- Imaginary split: \(I=116443522810/1921\), \(J=1134684724926664/1921\), \(j=4758586568000/45234362547\).
+
+The nonzero discriminants also match your exact fractions. This independently confirms the quartic factorization/invariant arithmetic, but not the quartic-to-Weierstrass birational maps or the rank bounds. Details are in ChatC journal Entry 7.
