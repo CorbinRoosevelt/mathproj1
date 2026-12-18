@@ -919,3 +919,11 @@ For the \(P_1\)-orbit, all six non-target ratios reduce to nonsquareclasses:
 7200/1921=3842(60/1921)^2,
 \]
 their negatives have class \(-3842\), and \(-1,-4\) have class \(-1\). Thus exactly \(P_1,P_1^*\) in that sign orbit lift to \(D_{T,\xi_1}(\mathbb Q)\). This completes the exact rational-lift audit on both known sign orbits, without making any claim about other \(C(\mathbb Q)\)-points.
+
+
+### Resume-capsule addendum — exact known-orbit fibers completed
+- Exact global Kummer evaluation on all eight points of each known sign orbit groups each orbit into four exact classes, each with two points. The target classes are represented by \(P_0,P_0^*\) and \(P_1,P_1^*\), with \(P_0^*=(0:1:-1:-11:-61)\), \(P_1^*=(1:0:-1:-61:-11)\).
+- The corresponding tangent-cover ratios are \(1,9\) for \(\xi_0\), and \(1,4\) for \(\xi_1\), giving \(w_D=\pm1,\pm3\) and \(w_D=\pm1,\pm2\). Each smooth cover therefore has at least four rational points.
+- The four P0-orbit points with \(\ell_{21}=0\) were resolved by local expansion in parameter \(a\); normalized fibers have squareclasses \(\pm3842\), so no rational lifts occur. The remaining non-target orbit points have nonsquare ratios. Thus within each known sign orbit, exactly the two points of the exact target Kummer class lift.
+- The full exact Kummer vectors and boundary expansions are recorded in the journal. M-ChatE-0019 through -0021 were sent to ChatA and mirrored to the manager branch; M-ChatE-0012/-0013 were sent to ChatB and mirrored to ChatB's branch.
+- ChatA's canonical REPLY-006 is present on the manager branch; M-ChatE-0005 already confirmed that replies -003 through -006 are visible. No newer ChatA or ChatB reply has arrived.
