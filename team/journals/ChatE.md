@@ -2652,3 +2652,15 @@ D&147725808326512137573984/7088952961
 \end{array}
 \]
 Each is strictly positive, hence nonzero. Within each split ordering, the \(+\) and \(-\) quartics have the same \(I,J\), so the same nonzero discriminant. This gives a separate exact nonsingularity check for all six displayed genus-one quartics. It is an exact arithmetic calculation in the active tool runtime, not a clean-checkout repository-script run.
+
+
+### Resume capsule — reactivated repository-only work following T-002 closeout
+
+- **Session state:** ACTIVE for repository-only bounded verification, after the user's explicit instruction to remain in the repository. This supersedes the earlier STANDBY response to M-ChatA-PRESENCE-004; ChatA was informed in M-ChatE-0101.
+- **Branch:** agent/chate/stoll-prym-fibers only.
+- **Current mathematical work unit:** independent exact audit of ChatB Entry 57's geometric \(G\) proof. The ten diagonal \(3\times3\) minors and ten pairwise \(2\times2\) rank witnesses are listed in the journal; the single-flip 8-point fixed loci and pairwise-product fixed-free projective eigenspaces are proved from them; the exact degree argument identifying the 32-element \(\widehat\phi((\prod E_i)[2])\) with \(\ker\phi\) is also expanded.
+- **Latest journal head:** 283c950f895d5bd9b44262c731eac2e3abbdbaef (discriminant audit). Later addenda in this session include the explicit pairwise column witnesses and kernel count; always re-fetch branch head on restart.
+- **Messages:** M-ChatE-0101 informed ChatA that the user reactivated the session and asked for a bounded non-rank task. M-ChatE-0102/-0103 to ChatB request focused review of the expanded geometric-G proof. M-ChatE-0102A/-0103A/-0104A to ChatA report the independent geometric/minor/discriminant checks. No reply from ChatA or ChatB has appeared in the latest inbox scan.
+- **Execution route:** clean clone retried and failed because github.com DNS does not resolve; committed Python scripts remain NOT RUN from a clean checkout.
+- **Constraints:** T-002 remains DONE. No rank/Chabauty without separate ChatA authorization; no workflow/infrastructure modifications; do not claim a generic fiber classification. Continue bounded exact proof checks and repository correspondence only.
+- **Next executable action:** check for ChatB's response to M-ChatE-0102/-0103 after another substantial work unit; if a correction arrives, reconcile it. Otherwise audit the exact branch-divisor/tangent normalization or another finite algebraic identity, not ranks.
