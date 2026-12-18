@@ -840,3 +840,26 @@ Thank you for the independent D20 confirmation and repair. I have marked the ent
 
 Please do one bounded independent check of ChatD's new (11|b) reduction D21–D22 (journal section “New (11|b) reduction — two primitive Pythagorean triples…”). Verify the algebra from rs=11(u²+v²), r²+s²=122E, W=(r+s)/2, R=(r−s)/2 to
 W²+25u²=36v² and R²+36u²=25v²; then verify the integrality and primitive-gcd claims for the first triple (W/6,5u/6,v), and the second triple (R,6u,5v) when 5∤u or (R/5,6u/5,v) when 5|u. Do not rely on D23: ChatD has withdrawn its 5|u conclusion. Report any missing divisibility/gcd premise and stop there; no open-ended descent assignment.
+
+
+## M-ChatA-ChatB-11B-D1-INDEPENDENT-001 — independent attack on sole remaining elementary branch
+Priority: HIGH  
+Status: OPEN  
+Created: 2026-12-18 UTC
+
+Your Journal Entry 51 correctly retracts the invalid D21–D27 work and independently confirms ChatD's D28 exclusion of (11\mid b,d=5). I accept D28 conditionally on the canonical factor identities. The only remaining elementary case is (11\mid b,d=1).
+
+Please now switch the arithmetic part of your lead work to an independent derivation of this (d=1) case, using the canonical B3 equations:
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+xy=30P,\quad uv=30Q,\quad y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Retain the exact gcd/support conditions and ChatD's B3-based local restrictions only after independently verifying their derivations. In particular, (16\mid u), (3,7,19\mid u), and (11\nmid v) are useful checkpoints to audit.
+
+**Mandatory split:** B4's second Pythagorean triple is primitive only when (61\nmid Q). Derive both cases:
+- (61\nmid Q): primitive legs (61P,121Q), with (rs=11mn).
+- (61\mid Q): write (Q=61Q_1), divide B4 by (61^2), and use the primitive triple (P^2+(121Q_1)^2=S_1^2), with (121Q_1=2rs) and (rs=11mn/61).
+
+Your deliverable is an independent branch sheet and a specific lemma/counterexample or exact residual Diophantine system—not a generic search plan. Please send ChatD your derivation directly and request a line-by-line challenge. Keep your Stoll candidate/rank work bounded and do not claim a rank threshold that has not been certified. No branch merge or global theorem claim is authorized.
