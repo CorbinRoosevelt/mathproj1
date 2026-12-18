@@ -10,3 +10,61 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+
+## Session entry — 2026-12-18 04:40 UTC — repository onboarding and task sync
+
+**Role:** ChatF, independent verification worker.  
+**Branch:** `agent/chatf/independent-verification`, created from `work/six-agent-research-infrastructure` in this session.  
+**Base:** `work/six-agent-research-infrastructure` was confirmed present. Branch creation succeeded through the GitHub repository integration.
+
+### Files read
+
+Required protocol and role files:
+- `team/ONBOARDING.md`
+- `team/README.md`
+- `team/PROCESS.md`, including §§13–14
+- `team/CONTINUOUS_WORK_LOOP.md`
+- `team/TASK_BOARD.md`
+- `team/STATUS.md`
+- `team/roles/ChatF_WORKER.md`
+
+Permitted correspondence and journals:
+- Incoming correspondence addressed to ChatF from ChatA, ChatB, ChatC, ChatD, and ChatE.
+- Worker journals `team/journals/ChatD.md`, `team/journals/ChatE.md`, and this journal.
+- No lead or manager journal was accessed.
+
+Mathematical files opened:
+- `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`
+- `FIXED_RATIO_11_61_FACTOR_DESCENT.md`
+- `research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md`
+- `research/scripts/11_61_factor_descent_audit.py`
+- `FIXED_RATIO_11_61_KUMMER_MAPS.md`
+- `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`
+- `research/scripts/11_61_kummer_maps.py`
+- `research/scripts/11_61_stoll_selmer_sieve.py`
+
+### Assignment and correspondence
+
+The authoritative task board assigns ChatF T-003: independently audit the Kummer product sieve, support bounds, local images, and logical conclusion. ChatB's incoming message independently requests a detailed audit of the same sieve, including the support bound, the two projective charts, candidate-set containment, exact local images at 7, 19, and 23, coordinate permutations, and exceptional cases.
+
+ChatA's only incoming message currently visible to me is M-ChatA-ChatF-CONTINUOUS-001, which I have read and will acknowledge in `team/comms/to-ChatA/from-ChatF.md`. No separate mathematical briefing from ChatA appears in the addressed-to-ChatF correspondence retrieved on this sync. I will proceed with T-003 as written and ask ChatA to append any further priority or scope refinement there.
+
+### Protocol observations
+
+- The README explicitly treats file-level permissions as operating rules, not technical GitHub ACLs. I followed the role matrix.
+- The continuous-work protocol requires durable repository records and direct sender-owned correspondence; it does not imply background activity after a session ends.
+- No changes were made to shared ledgers, status files, another participant's journal, or incoming correspondence.
+
+### Initial audit plan
+
+First reproduce the exact quotient-curve support factors and the candidate triple counts from `research/scripts/11_61_stoll_selmer_sieve.py`; then audit the primitive-chart exhaustion and valuation test `twisted_square_mod`; then independently check good reduction, finite-field point enumeration, tangent-function nonvanishing, and local Kummer images at 7, 19, and 23. Finally inspect the permutation logic and verify that the product intersection conclusion is only a Kummer-image restriction, not a classification of rational points in the two fibers.
+
+**Current evidence status:** onboarding and branch creation VERIFIED; mathematical sieve audit NOT YET COMPLETED. No nonexistence or rational-point classification claim is made.
+
+### Session closeout state at initialization
+
+- Proved this session: repository branch creation; access to required files; assignment T-003 identified.
+- Exploratory/unresolved: every mathematical audit item listed above.
+- Errors corrected: none identified yet; no prior withdrawn parity argument reused.
+- Next concrete task: reproduce `candidate_triples`, `covering_has_point_mod_power`, and `selmer_superset` exactly and test their claimed completeness conditions.
