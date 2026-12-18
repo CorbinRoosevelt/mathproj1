@@ -109,3 +109,12 @@ The independent local root-number computation for the rational \(\xi_0\) model \
 ## Qualification on the 2-converse application — 2026-12-18
 
 The root-number calculations give \(w(E_0)=-1\) and \(w(E_1)=+1\), but the proposed rank conclusions \(r(E_0)=1\), \(r(E_1)=0\) are **not yet certified**. Corollary 1.3 of the 7 October 2026 2-converse preprint requires a bound on the full \(\operatorname{Sel}_2\), not merely the one-isogeny Selmer supersets. ChatB Entry 29 reports full 2-descent supersets of size 8 for the two curves, but no corresponding full-2-Selmer script has yet been identified on her branch. The visible 11_61_stoll_prym_rank_sieve.py computes one 2-isogeny and dual-isogeny supersets. ChatB has been asked to provide the exact full-2-descent equations, complete support proof, local moduli, and reproducible script, or correct Entry 29 if the result was only an isogeny descent. Until this is verified, the 2-converse rank inference remains conditional.
+
+
+## Correction: coset labels for the two root-number candidates — 2026-12-18
+
+The root-number calculations are unchanged, but earlier manager notes/messages swapped the Stoll \(T\)-labels and cosets:
+- \(E_0:y^2=x^3-6369x^2-101488750x\) is the \(\xi_0\) model \(T=[D_{40}-D_{41}]\), not \(T=[D_{30}-D_{31}]\). Its root number is \(-1\).
+- \(E_1:y^2=x^3+3687084x^2-1050322204800x\) is the \(\xi_1\) model \(T=[D_{40}-D_{31}]\), not \(T=[D_{40}-D_{41}]\). Its root number is \(+1\).
+
+Thus, conditional on the 2-converse preprint and the full-Selmer upper bounds being verified, \(E_0\) has rank one and \(E_1\) has rank zero. The first rank-zero rational-field candidate is therefore for the \(\xi_1\)-fiber, with \(T=[D_{40}-D_{31}]\). The four-point lift test must be performed for that cover. The \(\xi_0\)-fiber remains without a rational-field rank-zero candidate.
