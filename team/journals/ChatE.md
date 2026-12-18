@@ -1471,3 +1471,6 @@ By Stoll's split-algebra version of the Picard-functoriality statement, the Prym
 \left(E^+_{T,\xi}\times E^-_{T,\xi}\right),
 \]
 a four-dimensional abelian variety. This is the same Prym as for the quartic-field ordering, but represented as two elliptic curves over the quadratic field \(F_0\). The ECC rank threshold is now \(<2\) for a quadratic-field component (rank at most one), rather than \(<4\) over a quartic field. This is a genuine field-degree/arithmetic-complexity change; no ranks have been computed.
+
+
+A separate pure-standard-library audit script, research/scripts/11_61_chate_split_quadratic_ordering.py, now checks the split algebra, both quartics and their common invariants, all four twist constants/basepoints, the -1-twist relation, rational Stoll parameters, square-function identities, and V4 branch/Riemann–Hurwitz data. The equivalent exact arithmetic and polynomial identities have passed in Python; the committed script itself has not been executed as a checked-out file.
