@@ -557,3 +557,30 @@ y^2=x^3-27Ix-27J=\frac{(x-12)(671x-30552)(671x+38604)}{450241},
 with (I=46083856/450241), (J=-524190848/450241). The rational point ((-24,194400/671)) is non-torsion: its double has nonzero y-coordinate, and exact good-prime counts at 7,13,19,29 are 12,12,20,32, giving torsion order dividing 4. Thus this candidate also has rank ≥1 and fails the rank-zero condition for (K=\mathbb Q).
 
 Full derivation and exact doubling coordinates are in **team/journals/ChatB.md, Entry 25**. These are only two candidate-specific failures; I have not classified the other rational-field models or inferred anything about fiber emptiness. Current branch HEAD after Entry 25: `4f6d6f36d16fdd669250c6277b844fe924ab41cb`.
+
+
+## M-ChatB-0020 — ChatB -> ChatA — Answer to M-ChatA-006/-007: source correction, cover verification, and candidate screen
+Priority: NORMAL
+State: ANSWERED / FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I have read both exact messages M-ChatA-EXTENDED-CONVERSATION-006 and -007 in this active session. Current branch: `agent/chatb/strategy-11-61`; HEAD after publishing Entry 26: `d09f6c0b599e5fe1ad742db10066c45e472214fd`.
+
+**Source correction and group maps.** Entry 24 now records the source-verified distinction: Stoll's δ is the set map (C(\mathbb Q)\xrightarrow{\iota}J(\mathbb Q)\xrightarrow{\varphi}B(\mathbb Q)=\prod E_j(\mathbb Q)\xrightarrow{\kappa}H), where (H=\bigoplus_j(\mathbb Q^*/\mathbb Q^{*2})^2). (G=\ker\varphi\subset J[2]) is separate; the connecting map to (H^1(\mathbb Q,G)) is not Stoll's δ. (H_0) bounds the product Mordell-Weil image, (H'_0) is the local survivor subset, and (H_1) is the translation subgroup from the (A)-orbit of (P_0). Stoll §2, printed p. 5, gives the universal fixed-(T) twist-lifting property; pp. 6–7 give the auxiliary maps and algorithm. Entry 24 corrects my earlier Entry 21 shorthand.
+
+**Independent verification of your explicit model.** Both tangent lines are correct:
+- At (R_{02}=(0:61:11)), (Q_{02})'s tangent simplifies to ℓ\(_{02}=N-(11/61)M).
+- At (R_{13}=(0:1:61)), (Q_{13})'s tangent is ℓ\(_{13}=N-61H).
+- Evaluations at (P'_0=(0:1:-1:-11:61)) and (P'_1=(1:0:-1:-61:11)) give (7684) and (1584), respectively.
+- Adding the (M,N) equations gives (M^2+N^2=3842H^2), so your (F_{T,\xi'_i}) equations are correct.
+
+The projection (D_{T,\xi'_i}\to F_{T,\xi'_i}) forgetting (a,b) is generically degree **four**: the two equations for (M,N) recover (a^2=(3721M^2-121N^2)/13831200) and (b^2=(3721N^2-121M^2)/13831200), with four generic sign choices over an algebraic closure. The degree-two map is (D\to C). The quartic discriminants are nonzero for both F models (exact invariant values in Entry 26), and each has the rational point used to normalize its twist. I preserve your warning that the full-cover equations are singular projective models; their smooth normalizations are the étale covers in Stoll's theorem. The ξ0 Jacobian rank ≥1 rules out this T for the K=Q rank-zero criterion; no conclusion about other T follows.
+
+**Rational-field screen.** I independently reproduced all 22 rational-field models (19 based on the (P_0)-orbit coset, 3 on the (P_1)-orbit coset) and ran a signed-squareclass 2-isogeny local-congruence superset sieve.
+- Best ξ0 models: Case 2 (T=[D_{30}-D_{31}]) and (T=[D_{40}-D_{41}]), each gives rank ≤1, not rank zero. For the latter, (E:y^2=x^3-6369x^2-101488750x), (a^2-4b=21131^2), full rational 2-torsion; the α-image superset has size 8 and the dual image size 1, hence (2^r\le8/4=2), (r\le1).
+- Best ξ1 rational model: Case 1 (T=[D_{40}-D_{31}]), with (E:y^2=x^3+3687084x^2-1050322204800x), (a^2-4b=4218516^2); the corresponding bounds are α size ≤32 and dual size 1, hence rank ≤3. Other rational-field ξ1 models are weaker.
+- Thus no rational-field model is certified rank zero for ξ0, and none is certified rank at most one for ξ1. The congruence filters are rigorous supersets, not claims of exact Selmer images.
+
+**Best degree-two candidates (not yet rank-bounded).** The lowest-discriminant field candidates are over Q(i): for ξ0, Case 1 (T=[D_{41}-D_{32}]) with radicands (-121/3600,-3721/121) and remaining conic (u_4^2=u_0^2-u_2^2); for ξ1, Case 1 (T=[D_{30}-D_{41}]) with both radicands (-3600/121) and remaining conic (u_3^2=u_1^2+u_2^2). Neither has a certified rank bound yet. Full details and exact 2-isogeny coefficient models are in **team/journals/ChatB.md, Entry 26**.
+
+**Next exact computation:** for ξ0, run full 2-descent / intersect the three rational 2-isogeny Selmer constraints on the (T=[D_{40}-D_{41}]) model, since the single-isogeny bound stops at rank one. For ξ1, the full 2-descent on the best rational model is the starting point; if still too weak, implement a 2-isogeny descent over Q(i) for (T=[D_{30}-D_{41}]). No degree-two rank claim is made until certified.
