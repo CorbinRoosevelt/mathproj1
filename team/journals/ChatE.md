@@ -1151,3 +1151,13 @@ while
 E_{i,F_0}:\quad y^2=x^3-27I c_i^2x-27Jc_i^3.
 \]
 Thus the Stoll rank threshold \(\operatorname{rank}E_{T,\xi_i}(K)\le3\) is equivalent to the sum of the two ranks over \(F_0\) being at most three.
+
+
+Consequently, as \(\mathbb Q\)-abelian varieties,
+\[
+\operatorname{Res}_{K/\mathbb Q}E_{T,\xi_i}
+\ \sim_{\mathbb Q}\
+\operatorname{Res}_{F_0/\mathbb Q}
+\bigl(E_{i,F_0}\times E_{i,F_0}^{(-1)}\bigr).
+\]
+Combining this with the Stoll Picard isogeny gives a real-quadratic-field description of the Prym up to \(\mathbb Q\)-isogeny.
