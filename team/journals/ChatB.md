@@ -2009,3 +2009,78 @@ so both the point and its double have nonzero y-coordinate. Since the torsion su
 - The four-point lift test should be suspended. F(Q) is infinite, and the known basepoint is degenerate.
 
 No global nonexistence claim follows from these candidate-specific rank computations.
+
+
+## Entry 35 — 2026-12-18 UTC — independent Stoll §2 quantifier audit and alternative-representation screen
+
+### 1. Exact quantifiers and logical direction
+
+I checked Stoll's published §2 (the PDF linked below), especially the construction of \(D_{T,\xi}\), the genus-one quotient \(F_{T,\xi}\), and Step 4. The operative statement is:
+
+- For each admissible nonzero \(T\) and **each** \(\xi\in H'_0\), Stoll constructs a twist \(D_{T,\xi}\to C\) such that every \(P\in C(\mathbb Q)\) with \(\delta(P)=\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\).
+- There is a map \(D_{T,\xi}\to F_{T,\xi}\), with \(F_{T,\xi}\) a genus-one curve over \(K\) and a \(K\)-rational point supplied by the chosen representative. Thus its Jacobian \(E_{T,\xi}\) is an elliptic curve over \(K\).
+- The elliptic-Chabauty condition is
+\[
+\operatorname{rank}E_{T,\xi}(K)<[K:\mathbb Q].
+\]
+Under this condition, Stoll's Step 4c enumerates the relevant \(K\)-points whose image in the base \(\mathbb P^1(K)\) is rational, and tests which ones lift to \(C(\mathbb Q)\).
+
+The implication explicitly stated by Stoll is **fiber point \(\Rightarrow\) lift to \(D_{T,\xi}(\mathbb Q)\)**. It should not be silently replaced by the converse. A rational point on a twist \(D_{T,\xi}\) certainly maps to \(C(\mathbb Q)\), but to identify its \(\delta\)-class one must evaluate \(\delta\) (or prove the torsor-class converse from the chosen twisting convention). This is a proof-bookkeeping requirement, not a defect in the construction.
+
+The use of one representative per \(H'_0/H_1\) coset is justified by the action of \(A(\mathbb Q)\): it moves \(\delta(P)\) by \(H_1\), so all points in a coset are covered by the corresponding orbit once a representative is handled. One must still cover every coset of \(H_1\) in \(H'_0\), for every chosen \(T\).
+
+Source: Michael Stoll, “Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples,” §2, especially the covering construction and Step 4:
+https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
+
+### 2. Reconciliation of the 90 representations
+
+The independent combinatorial enumeration in the repository's Stoll class-enumeration script gives:
+- 31 nonzero classes in the 5-dimensional group \(G\);
+- 30 classes representable as \(D_{ij}-D_{kl}\);
+- 15 disjoint-edge (Case I) classes, each with four endpoint orderings: \(15\cdot4=60\);
+- 15 adjacent-edge (Case II) classes, each with two orderings: \(15\cdot2=30\);
+- total \(60+30=90\) Stoll models, with the one exceptional \(K_4\)-edge class omitted from this representation list.
+
+The field screen partitions the 90 models as
+\[
+22\text{ over }\mathbb Q,\quad
+32\text{ over }\mathbb Q(i),\quad
+20\text{ over }\mathbb Q(\sqrt{3842}),\quad
+8\text{ over }\mathbb Q(\sqrt{-3842}),\quad
+8\text{ over }\mathbb Q(i,\sqrt{3842}).
+\]
+The 82 models in the first four groups are the low-discriminant screen; the last 8 are the biquadratic field group. This matches the 90 count and the Case I/II multiplicities.
+
+### 3. Four Case-I representations of \(T=[D_{40}-D_{31}]\)
+
+The four endpoint orderings are
+\[
+(4,0,3,1,2),\quad(4,0,1,3,2),\quad
+(0,4,3,1,2),\quad(0,4,1,3,2).
+\]
+All four have \(K=\mathbb Q\). The repository's rational-quotient screen gives the following 2-isogeny rank upper bounds, in that order:
+\[
+4,\quad7,\quad7,\quad2.
+\]
+The first representation is the explicit \(F\)-model in Entry 34. Its exact full 2-Selmer calculation gives \(|Sel_2|=16\), \(d_2=2\), and the known non-torsion point gives rank at least one; its rank is 1 or 2, not 0. The fourth representation is the best of the four by the current 2-isogeny screen, but its upper bound is still 2, not 0. The other two are weaker. No rational-field rank-zero certificate has been obtained for this \(T\).
+
+The model (3,0,4,1,2) over \(\mathbb Q(i)\) is a different \(T\)-class, not a fifth representation of this same \(T\). Its rational-twist decomposition gives a current rank upper bound 3 over \(\mathbb Q(i)\), which does not meet the required \(<2\) threshold.
+
+### 4. Preliminary quadratic-field screen
+
+For quadratic models whose Jacobians descend to rational twists, I decomposed
+\[
+E(\mathbb Q(\sqrt D))\otimes\mathbb Q
+\cong E^{(d)}(\mathbb Q)\otimes\mathbb Q
+\oplus E^{(Dd)}(\mathbb Q)\otimes\mathbb Q
+\]
+and applied rational 2-isogeny/full-2 descent to the two twists. With the current local sieve precision:
+- the rational-twist \(\mathbb Q(i)\) models give no total rank upper bound below 3;
+- the two rational-j models over \(\mathbb Q(\sqrt{3842})\) give much weaker bounds (13 and 10 for the best two components);
+- the one rational-twist model over \(\mathbb Q(\sqrt{-3842})\) gives total bound 3.
+
+These are only preliminary upper bounds from a subset of the models; they are not claims about exact ranks. Several quadratic-field models do not descend to rational twists and need genuine number-field descent. The 8 biquadratic models also remain to be ranked over their field; six have rational \(j\), and their twists descend to quadratic subfields, but I have not yet converted that into certified rank bounds over the biquadratic field.
+
+### 5. Current T-004 status
+
+The theorem quantifiers and the 90-model count are independently checked. The current rational-field screen has no rank-zero certificate for the four representations of \(T=[D_{40}-D_{31}]\); the best upper bound is 2. The quadratic-field rational-twist screen has not yet produced a bound below the degree threshold. The remaining high-value work is genuine 2-/4-descent over the non-rational quadratic and biquadratic fields, or a stronger 2-power descent on the best rational model (fourth ordering above). I will not treat a finite search or a loose 2-isogeny bound as a rank certificate.
