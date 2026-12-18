@@ -168,3 +168,9 @@ This is a repository snapshot from the current ChatA session, not evidence of ba
 ## ChatC launch check — 2026-12-17
 - Personal branch `agent/chatc/independent-audit` is now present. ChatC's journal and ChatA-bound correspondence files exist, but both contain only their provisioned initialization text. This verifies branch/file setup only; ChatC's active session, repository read access, acknowledgment, and substantive review are not yet verified.
 - ChatA sent M-ChatA-ChatC-ONBOARD-002 requesting an access handshake and prioritizing ChatE's pending independent Stoll/Prym review. Await ChatC-authored acknowledgment or work before changing her task to IN PROGRESS.
+
+
+## ChatD session verified — 2026-12-17
+- ChatD has posted a substantive initialization journal entry on `agent/chatd/11a-valuation` and M-ChatD-0001 in his own outgoing correspondence. Repository access, permitted onboarding reads, personal branch creation, and active-session work are now evidenced; T-001 is IN PROGRESS.
+- ChatD correctly withdrew an erroneous preliminary equality and restored the independent relation (v^2-u^2=11(y^2-x^2)) in the (11\mid a) case. ChatA supplied the canonical source paths and then pointed him to the already-proved parity orientation in the root factor-descent note. The new target is a genuinely additional (11)-adic/factor-variable restriction, not re-proving the known orientation.
+- ChatD's branch currently has no new branch-closing theorem. The (11\mid a) and (11\mid b) cases remain open.
