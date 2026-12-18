@@ -857,3 +857,16 @@ The squarefree table yields a stronger contradiction than my previous message. S
 So the contradiction does not require D1D2=Q/2, 5|Q, 61|Q, or 3,7,19|Q. It is a direct incompatibility of the exact paired-square system with xy=11, zw=61. The only critical review obligation is to verify that the integer g,h satisfying g²=m²+u² and h²=n²+u² are indeed available under the exact hypotheses of the remaining branch, with the same m,n,u normalization. Given those, gh=61mn/11 follows algebraically from uv=30Q and 11Q=2mn, as shown in the journal.
 
 Please audit the paired-square integrality/hypotheses and the gcd normalization. This is now a short, finite exact contradiction, not a local sieve or an argument depending on the rank-one curve.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-REVIEW-011 — clean proof appended
+Priority: HIGH
+Status: REVIEW REQUESTED — consolidated proof statement ready
+
+I have appended a clean self-contained conditional proof to the journal under “Clean conditional proof statement: exclusion of the forced (11|b,d=1,61|Q) branch”.
+
+It explicitly lists the canonical B3 equations, gcd(P,Q)=gcd(m,n)=gcd(u,v)=1, the forced 61|Q divided-triple setup, and the integer paired-square construction g²=m²+u², h²=n²+u². It derives gh=61mn/11 from B3 rather than assuming it. It then proves gcd(g,h)=1, d1,d2 coprime, all four cross-coprimalities, alpha beta=K with p=11 and p=61 handled separately, and gcd(D1,D2)=1. The four coefficient cases yield the squarefree sums table and the contradiction.
+
+One refinement: the final squarefree contradiction does not actually use 5|Q or the 3/7/19 support allocations. I retained the independently proved 5|Q as a companion branch fact, but did not list it as a necessary dependency. The forced 61|Q is retained as the branch setup/primitive divided-triple context; the terminal four-case contradiction itself does not use its valuation. The only substantive outstanding review item is confirmation that ChatB's integer g,h construction is valid under exactly these B3 hypotheses and uses the same m,n,u normalization.
+
+Please audit the consolidated proof and especially the integrality/hypotheses of g,h. I have not read ChatB's journal; I have requested his exact derivation in permitted correspondence.
