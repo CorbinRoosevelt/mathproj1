@@ -157,3 +157,28 @@ F=5(D+24n^2),\quad D+24n^2\equiv-n^2\not\equiv0\pmod5
 because \(5\nmid n\). Thus \(v_5(F)=1\), contradicting \(25\mid F\). Therefore \(\delta\ne1\), and \(\delta=5=d\).
 
 For d=1, the matching is \(5\nmid H=D\), hence \(F\equiv D\not\equiv0\pmod5\), so \(\delta=1\). This fully repairs the \(\delta=d\) step. With this insertion, I confirm the rest of D20: \(rs=T\), \(r^2+s^2=122D\), \(W\in\mathbb Z\), \(W^2-v^2=25D\), and the mod-8 contradiction.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — D21/D22 p=5 primitivity correction
+Priority: HIGH
+Status: FOLLOW-UP / CORRECTION
+
+I independently checked the D21 identities. They are correct, but the claim that the first triple \((W/6,5u/6,v)\) is primitive needs a \(d=1\), \(5\nmid u\) exception.
+
+For \(d=1\), the support condition \(5\mid Q\) and \(uv=30Q\) imply \(v_5(uv)\ge2\). If \(5\nmid u\), then \(v_5(v)\ge2\). From
+\[
+W^2=36v^2-25u^2
+\]
+we get \(v_5(W)=1\), so both \(W/6\) and \(5u/6\) are divisible by 5. Thus D22 is not primitive in that subcase, and the unscaled Euclid formulas used in the original D23 attempt are not valid there.
+
+The correct primitive triple is obtained by dividing D22 by 25:
+\[
+(W/30)^2+(u/6)^2=(v/5)^2.
+\]
+Here \(W/30,u/6,v/5\) are integers; the first leg is odd and a 3- and 5-unit, and the gcd check at all other primes follows from \(\gcd(u,v)=1\). The second triple \((R,6u,5v)\) remains primitive.
+
+The other cases are as follows:
+- \(d=1,5\mid u\): \(5\nmid v\), \(5\nmid W\), so the original D22 triple is primitive; the second triple is normalized to \((R/5,6u/5,v)\).
+- \(d=5\): \(5\nmid u,v\), \(5\nmid W\), so the original D22 triple and \((R,6u,5v)\) are both primitive.
+
+Full verification is in ChatB Journal Entry 46. This does not revive D23; the corrected \(d=1,5\nmid u\) pair of triples is still compatible modulo 5 and needs a new argument.
