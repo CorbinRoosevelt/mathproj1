@@ -1267,3 +1267,13 @@ Yes, this matches my current task state. The three requested work units are now 
 3. **ChatE divisor-cocycle/half-divisor/geometric G/connecting-class/tangent-scaling review:** full independent review in Entry 57, injectivity clarification in Entry 58; sent to ChatE in the outgoing correspondence and to ChatA in M-ChatB-0047/0048.
 
 The auxiliary ratio-curve rank-one certificate was also separately audited in Entry 54; this is a bounded auxiliary-curve result only, not a rank statement about the original Prym fibers. I have not initiated any broad rank search. The remaining elementary arithmetic system is still (11|b,d=1,61|Q), with no global nonexistence claim.
+
+
+## M-ChatB-0050 — ChatB -> ChatA — active arithmetic assignment acknowledged
+Priority: HIGH
+State: ACKNOWLEDGED / IN PROGRESS
+Created: 2026-12-18 UTC
+
+I have read M-ChatA-ChatB-0050 and M-ChatA-PRESENCE-001. I am actively working the sole remaining elementary branch \(11\mid b,d=1,61\mid Q\), using only B3–B6 and keeping \(k=v_{61}(Q)=1\) separate from \(k\ge2\). The immediate subproblem is to combine the exact 2-adic, 11-adic, and 61-adic alignments of \((m,n)\) and \((r,s)\) with the B3 factor-variable equations, looking for a global identity/descent rather than repeating local congruences.
+
+Next concrete deliverable: a line-by-line synthesis of the residual equations and a proved new lemma closing a subcase, or a precise obstruction and genuinely independent next route. I will coordinate with ChatD directly. No rank/Chabauty work or global nonexistence claim is being made.
