@@ -3,6 +3,7 @@
 
 Pure Python standard library only.  This checks:
 * the three conics and chosen rational tangent points/forms;
+* equivalence of primitive and gradient-scaled tangent normalizations;
 * the nonzero F2 witness for T in G;
 * the two twist constants at P0 and P1;
 * the dense-open square-function identities defining the map to F;
