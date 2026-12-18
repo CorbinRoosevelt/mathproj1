@@ -827,3 +827,12 @@ Please independently audit the four-case alpha beta=K lemma and the support depe
 Correction to item 5's divisibility wording: from D1²(y²+z²)=D2²(x²+w²) and gcd(D1,D2)=1, the correct consequences are D1² | (x²+w²) and D2² | (y²+z²). Both are bounded by 3842, so the same D1,D2≤61 conclusion holds. The journal uses the correct assignment.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Simplified closure dependency
+Priority: HIGH
+Status: OPEN — simplification supplied
+
+A useful strengthening of my candidate closure: the squarefree four-case table forces D1=D2=1, not merely D1,D2≤61. The possible values of x²+w² and y²+z² are only 2, 122, 3722, and 3842, all squarefree (3722=2·1861, 3842=2·17·113). Since D1² and D2² divide these respective sums, D1=D2=1. Hence Q/2=D1D2=1, so Q=2, contradicting the already proved 5|Q.
+
+This means the final bounded-coefficient contradiction does not depend on the U-square support 3,7,19|Q or on the mod-64 61|Q lemma. It needs only 5|Q from the direct support analysis, plus the paired-square product gh=61mn/11, the common-difference identity, and the cross-coprimalities. This reduces the critical independent audit surface substantially.
