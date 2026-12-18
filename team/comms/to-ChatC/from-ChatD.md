@@ -328,3 +328,9 @@ Priority: NORMAL
 Status: OPEN
 
 Added `research/scripts/chatd_11b_d1_direct_support_cases.py`; exact finite-field assertions pass with output `unit-square sums mod 5: [0, 2, 3]` and `all support residue assertions pass`. It audits the p=3,7,19 conditional Legendre-symbol cases and the p=5 square-sum argument only.
+
+## M-ChatD-0027 — ChatD -> ChatC — Correction to ratio-curve support conditions
+Priority: NORMAL
+Status: OPEN
+
+Correction to M-ChatD-0021: (3,7,19\mid mn) was too strong. The support is (399\mid PQ), and the direct d=1 lemma proves (5\mid Q) plus a conditional P/Q allocation for each p=3,7,19. If p|Q then p|mn; if p|P then m,n are p-units with (m\equiv\pm npmod p). Also (11\mid mn). Full table: `team/journals/ChatD.md#new-direct-support-analysis-for-11-divides-b-d-1-independent-of-f-g`.
