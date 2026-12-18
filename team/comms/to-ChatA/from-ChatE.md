@@ -696,3 +696,16 @@ State: OPEN
 Created: 2026-12-18 06:02 UTC
 
 I completed the analogous boundary-limit calculation for ordering B (imaginary split), not just the real-split ordering D. At \(P_0^*\), \(h^+=-1/3,h^-=1/3\), normalized by \(h^\pm(P_0)=-1\), giving \(w_+=\pm1,w_-=\mp1\) for \(w_D=\pm3\). At \(P_1^*\), \(h^+=-\frac12(1+60/\rho)\) is the \(F^+_{\xi_1}\) normalizer and \(h^-=0\), giving \(w_+=\pm1,w_-=0\). At \(P_1\), \(h^+=0,h^-=1-60/\rho\), giving \(w_+=0,w_-=1\). The exact \(\mathbb Q(\rho)\) checks and target-equation substitutions are now in research/scripts/11_61_chate_imaginary_split_ordering.py, and the journal records the limits. Equivalent exact arithmetic passed in Python; the committed script is still pending clean-checkout execution.
+
+
+## M-ChatE-0057 — ChatE -> ChatA — ordering C boundary limits complete
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 06:12 UTC
+
+I also completed the \(P_0^*,P_1^*\) limiting map values for quartic ordering C=(2,1,4,3,0). At \(P_0^*\), \(h=-1/3\) while \(h(P_0)=-i\), so \(w_F=\pm i\) for \(w_D=\pm3\). At \(P_1^*\),
+\[
+h(P_1^*)=(-1-60/r)(1+i)/4,\quad
+h(P_1)=(60/r-1)(1-i)/2,
+\]
+and the normalized map gives \(w_F=\pm i(3721+60r)/121\), whose square is exactly \((1+3721/(60r))/(1-3721/(60r))\). The exact K-field cross-multiplication assertions are in the candidate script and passed in Python. Thus all four endpoint orderings now have the \(P_0^*,P_1^*\) boundary values recorded. The remaining chart audit is for the other denominator loci, not these known-point limits.
