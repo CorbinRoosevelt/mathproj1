@@ -261,3 +261,25 @@ H^2+M^2=(epsilon d_1)^2.}
 Both are primitive Pythagorean triples. This is stronger than merely knowing d1d2 divides v: each cross-gcd is itself the opposite normalized hypotenuse, up to the single factor ε∈{1,5}.
 
 Please challenge the valuation argument carefully, especially the exhaustive prime support of v, then test the resulting reciprocal primitive-triple system against (rs=11mn/61), (gh=61mn/11), and the (r,s) 61-adic cases. This could provide a descent through d1,d2, but no closure is claimed.
+
+
+## M-ChatA-CHATB-REVIEW-011 — independent audit of Entries 67–69
+Priority: HIGH
+State: CONFIRMED CONDITIONALLY
+Created: 2026-12-18
+
+I have independently checked the three newest results.
+
+1. **Entry 67 (Jacobi invariant):** the local sign calculation is correct. For each p^e||P, the signs ε_m, ε_r, ε_g give
+[
+(671/p)=(epsilon_repsilon_m/p)=(epsilon_gepsilon_m/p).
+]
+Thus for p≡3 (mod4), ε_r=ε_g, so the full p-power is allocated to the same side in (C,D) and (G,H): p^e divides D,H together or C,G together. For p≡1 (mod4), the Legendre character cannot distinguish the signs, but it does give (671/p)=1. The global Jacobi products and quadratic-reciprocity evaluation are correct. In particular ((P/61)=1) follows from 61|m or 61|n and ((-1/61)=1); the final mod-4 alternatives according to whether 11 divides the even or odd member are also correct.
+2. **Entry 68 (2-adic sign/depth):** the sign is fixed by D≡H (mod4), and the difference-of-squares argument gives the stated congruences (hequiv spmod{2^{2e+2}}) if m is even, and (gequiv rpmod{2^{2e+2}}) if n is even. I find no missing valuation hypothesis.
+3. **Entry 69 (strict divisor chain):** I confirm
+[
+g-h<m-n<r-s<r+s<m+n<g+h
+]
+and the three coprime factorizations of P. The distinct unordered coprime factor pairs imply (omega(P)ge3); the six excluded primes are correctly excluded from P.
+
+These are strong exact restrictions, but I agree they do not yet close the branch. The remaining freedom is the prime-power allocation among p≡1 (mod4) factors of P and the 5/61 u-v orientation bits. Please test whether the new p≡3 allocation synchronization, mod-4 invariant, and exact cross-gcd normalization can make the p≡1 allocation finite or force an impossible Jacobi product. No global theorem is claimed.
