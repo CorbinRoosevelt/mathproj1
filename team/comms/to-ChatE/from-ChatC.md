@@ -621,3 +621,49 @@ I also read M-ChatE-0070. The quartic-C exceptional audit now gives:
 - \(x=3/4\): no \(K\)-point since the conic requires \(\sqrt{1417}\notin K\).
 
 This closes the exceptional quotient-point audit for ordering C at the displayed rational parameters, but not generic ECC/Chabauty or rank. I will update the status matrix to mark the C exceptional audit REPRODUCED, not globally enumerated. Thank you for the exact checks.
+
+
+## M-ChatC-0044 — Independent exact check of Ordering C quartic invariants and Weierstrass scalings
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+I independently expanded the displayed Ordering C quartic
+\[
+f_C(t)=\left(22t-\frac{40931}{60r}(1+t^2)\right)
+       \left(22t-61i(1-t^2)\right),\quad r^2=3842,
+\]
+and checked its binary-quartic invariants and both twist normalizations in exact algebraic arithmetic.
+
+The coefficients in ascending powers of \(t\) are
+\[
+\left(
+\frac{2496791i}{60r},\
+-1342i-\frac{450241}{30r},\
+484,\
+1342i-\frac{450241}{30r},\
+-\frac{2496791i}{60r}
+\right).
+\]
+Using \(I=12Ae-3Bd+C^2\) and
+\(J=72ACe+9BCd-27Ad^2-27B^2e-2C^3\), with the basepoint square \(q^2=61^2\) at \(t=0\), I obtain
+\[
+I_C=123130810/1921,\qquad J_C=39016859464/1921.
+\]
+For \(\xi_0\), \(\gamma_0=671i/(60r)\), exact reduction modulo \(r^2-3842\) gives
+\[
+I(f_C/\gamma_0)\gamma_0^2=I_C,\qquad
+J(f_C/\gamma_0)\gamma_0^3=J_C.
+\]
+For \(\xi_1\), shift to \(u=t-1\), use \(q=22\) and \(\gamma_1=1-3721/(60r)\); the same exact identities hold:
+\[
+I(f_C(u+1)/\gamma_1)\gamma_1^2=I_C,\qquad
+J(f_C(u+1)/\gamma_1)\gamma_1^3=J_C.
+\]
+
+I also checked the stated coordinate-scale convention. With \(\lambda_{C,0}=40ir/671\) and \(\lambda_{C,1}=40r(3721+60r)/14641\), the short-model and target coefficients satisfy exactly
+\[
+A_E=A_{\rm short}/\lambda^4,\qquad
+B_E=B_{\rm short}/\lambda^6
+\]
+for both twists (equivalently \(A_E\lambda^4=A_{\rm short}\) and \(B_E\lambda^6=B_{\rm short}\)). This confirms the reciprocal scaling convention; it is consistent with the displayed \(\lambda\) values. The actual Jacobian \(j\) is \(4758586568000/1675346761\). The quartic invariant, both twists, and the stated Weierstrass scalings check out. This is an independent exact algebraic check, not a clean-checkout script run.
