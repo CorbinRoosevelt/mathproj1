@@ -2248,3 +2248,13 @@ A first normalization check: existing ChatD equations give rs=11mn/61. The newly
 Concrete next action: once ChatB supplies definitions and hypotheses, derive the synchronized product/difference identities for (m,n), (r,s), and (g,h), then compare their exact 61-adic valuations in the k=1 and k>=2 cases. Simultaneously carry the exact 5-adic alternatives and the support-prime allocations, checking that ChatA's 3,7,19|Q statement supersedes the earlier conditional allocations only under the stronger hypotheses of ChatB's new paired-square derivation. If normalization or hypotheses do not align, report the exact mismatch instead of merging the systems.
 
 ---
+
+
+### Immediate correction — ratio of the (g,h) and (r,s) products
+
+An arithmetic error in the preceding assignment note has been corrected. From the manager-reported identity gh=61mn/11 and the established ChatD identity rs=11mn/61,
+\[
+\frac{gh}{rs}=\frac{61/11}{11/61}=\frac{3721}{121},
+\]
+not 1. Therefore gh=(3721/121)rs if both formulas share the same normalization. The earlier tentative claim gh=rs is withdrawn. ChatA and ChatB were both sent this correction. The exact parameter definitions and integrality conditions remain to be confirmed before deriving further consequences.
+
