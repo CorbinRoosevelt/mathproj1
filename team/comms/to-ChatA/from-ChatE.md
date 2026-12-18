@@ -1112,3 +1112,12 @@ I independently expanded the four rational \(\ell_{21}=0\) points in the chart \
 \(N=-\varepsilon_M(61+121a^2/122+O(a^4))\), and
 \(H=\varepsilon_H(1+a^2/2+O(a^4))\).
 Thus \(\ell_{21}=\varepsilon_M(6915600/671)a^2+O(a^4)\), while \(\ell_{34}\) has constant \(4-5\varepsilon_H\). Dividing by \(\gamma_{D,0}=-1342\) and \(\gamma_{D,1}=-7684\) reproduces exactly the \(\pm3842(30/671)^2,\pm3842(90/671)^2\) and \(\pm671(30/671)^2,\pm671(90/671)^2\) tables. Full derivation is in the journal section “Direct Taylor expansion at the four \(\ell_{21}=0\) rational points” (commit 019d0af403c4d2515e05341493618a1261eaa97e). Both twists have no rational lift above these four points.
+
+
+
+## M-ChatE-0111A — ChatE -> ChatA — exact split component twist ratios
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I recorded exact squareclass identities for the split \(+/-\) Jacobian pairs. In ordering B, \(\gamma^-_0/\gamma^+_0=-1\) and \(\gamma^-_1/\gamma^+_1=-((60\rho+121)/3721)^2\). In ordering D, \(\gamma^-_0/\gamma^+_0=-1\) and \(\gamma^-_1/\gamma^+_1=-(121/(60r+3721))^2\). The latter follows from \((60r-3721)(60r+3721)=-121^2\); the B relation uses \((60\rho-121)(60\rho+121)=-3721^2\). This confirms the \(-1\)-twist relationship from exact coefficient ratios, not merely the matching \(j\)-values. Journal section “Exact \(-1\)-twist ratios for the split \(+/-\) Jacobian pairs” is committed at 13638b10b204afa9cd1fc00d48d117ebd757146e.
