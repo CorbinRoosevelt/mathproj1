@@ -1599,3 +1599,7 @@ E=m^2+n^2
 is a nonzero square modulo 11. If (11\mid v), then (gcd(u,v)=1) gives (11\nmid u), and (E=v^2-u^2\equiv-u^2pmod{11}), a nonsquare because (-1) is a nonsquare modulo 11. Contradiction.
 
 Thus (11\nmid v). With (k=v_{11}(Q)\ge0) and (uv=30Q), if k=0 then u,v are both 11-units; if k>0 then (v_{11}(u)=k) and v remains a 11-unit. This replaces the invalid W,(ho)-based argument above.
+
+
+### Scope clarification for the D21–D24 withdrawal
+The conditional (5\mid u) Euclid-parameter system labelled D24 was also derived from the invalid D21–D22 W,(ho) equations. It is therefore withdrawn in its entirety, not merely downgraded to a surviving subcase. No conclusion about either 5-split in (11\mid b) follows from D21–D24. The only valid (11\mid b) two-triple reduction used in this journal is B3–B6 above.
